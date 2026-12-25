@@ -7,12 +7,18 @@ const marker = /<sup class="fn" data-fn="(\d+)"><\/sup>/g;
 function sentences(html) {
   // Retain footnotes. A cited stop after e.g. "Jr." is unambiguous even when
   // the card splitter would normally hold the abbreviation across a space.
-  const text = String(html || "").replace(/<(?!\/?sup\b)[^>]+>/gi, "")
+  const text = String(html || "")
+    // Punctuation in italic titles such as “Avanti! was the daily newspaper”.
+    .replace(/([!?])(?=<\/i>(?:<\/b>)?\s+\p{Ll})/gu, p => p === "!" ? "\uE100" : "\uE101")
+    .replace(/<(?!\/?sup\b)[^>]+>/gi, "")
     .replace(/&nbsp;|\s+/gi, " ").trim()
-    .replace(/\b(?:c|ca)\.(?= ?\d)|\b(?:e\.g|i\.e)\./gi, s => s.replaceAll(".", "․"))
+    .replace(/\b(?:c|ca|r|no)\.(?= ?\d)|\b(?:e\.g|i\.e)\./gi, s => s.replaceAll(".", "\uE102"))
+    .replace(/(?:\b[ap]\.m|\bCo|&c)\.(?= \p{Ll})|\bInc\. v\.(?= \p{Lu})|\b\p{Lu}\.(?= [‘“"]\p{Lu})/gu,
+      s => s.replaceAll(".", "\uE102"))
     .replace(/([.!?][’”"')]*)(\s*(?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g,
       (_, stop, notes) => stop + notes.trim() + "\n");
-  return text.split("\n").flatMap(t => pieces(t.trim())).map(s => s.trim()).filter(Boolean);
+  return text.split("\n").flatMap(t => pieces(t.trim()))
+    .map(s => s.trim().replaceAll("\uE102", ".").replaceAll("\uE100", "!").replaceAll("\uE101", "?")).filter(Boolean);
 }
 
 function inspect(html, sources) {

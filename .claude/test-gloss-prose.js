@@ -18,6 +18,8 @@ for (const n of [2, 3, 4, 5]) {
   check("valid", html, refs);
 }
 assert.throws(() => check("long", sample.join(" "), refs), /overFive/);
+check("titles", "<i>Avanti!</i> was founded at 4:31 a.m. on a Friday." + fn(1) +
+  " Law no. 24 was passed under Aurelian (r. 270–275)." + fn(2), refs);
 assert.throws(() => check("missing", "First. Second." + fn(1) + fn(2), refs), /uncited/);
 assert.throws(() => check("bad", "Test." + fn(0) + fn(3), refs), /badRef, unused/);
 assert.throws(() => check("bad", 'Test.<sup class="fn" data-fn="x"></sup>', refs), /malformed/);

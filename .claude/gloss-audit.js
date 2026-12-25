@@ -22,7 +22,7 @@ const option = key => args.find(a => a.startsWith("--" + key + "="))?.split("=")
 const hash = data => crypto.createHash("sha256").update(JSON.stringify(data)).digest("hex").slice(0, 20);
 const group = (map, key, value) => (map[key] ||= []).push(value);
 const dict = () => Object.create(null);
-const pilot = new Set(["Albert_Einstein", "Light-year", "Moon", "Solar_eclipse", "Stonehenge", "René_Descartes", "Discourse_on_the_Method"]);
+const pilot = new Set(["Albert_Einstein", "Light-year", "Moon", "Solar_eclipse", "Stonehenge", "René_Descartes", "Discourse_on_the_Method", "Totality_(eclipse)", "Shang_Yang"]);
 
 // Use the site's three passes, case rules and answer map. Capture losing surfaces too.
 // Do not execute its enormous regex in Node (see docs/reference.md on check-gloss-links).
@@ -89,8 +89,14 @@ for (const c of cards) {
 }
 for (const k of keys) scan(G[k], k, k);
 
-function subject(tags) {
+function subject(tags, win) {
   const kind = tags[0];
+  // Most modern countries have only place/geography/history tags.
+  if (win?.[2] === "country") return "country";
+  if (win?.[2] === "capital") return "capital";
+  if (["state","dynasty","empire","kingdom","polity"].includes(kind)) return "state";
+  if (["animal","plant","fossil","hominin","era","deity","law","treaty"].includes(kind))
+    return ["fossil","hominin"].includes(kind) ? "palaeontology" : kind;
   if (locationClass(tags) === "place") {
     for (const t of ["country","city","capital","archaeology","building","river","island","mountain"])
       if (tags.includes(t)) return t;
@@ -135,8 +141,9 @@ function screen(k) {
     (date.match(/\d{4}/g)||[]).some(y => !c.answerDate.includes(y))),"cardDate");
   const bits = [im,ids[k],win,date,aliases.length].map((v,i) => v ? "IPWDA"[i] : "-").join("");
   const digest = hash([...tables.map(t => w[t][k]), ids[k],win,target(k),paired.map(c => c.id)]);
-  return { slug:k, title:title(k), category:subject(tags), digest, words:n, sentences:count, sources:src.length,
-    bits, cards:paired.map(c => c.id), flags:issues, mentions:inbound[k]?.length || 0 };
+  return { slug:k, title:title(k), category:subject(tags, win), digest, words:n, sentences:count, sources:src.length,
+    bits, cards:paired.map(c => c.id), cardDigest:paired.length ? hash(paired) : null,
+    flags:issues, mentions:inbound[k]?.length || 0 };
 }
 const rows = keys.sort().map(screen);
 const prior = new Map(), batches = dict();
@@ -154,17 +161,20 @@ function priority(r) {
 }
 const groups = dict();
 for (const r of rows) {
-  r.batch = prior.get(r.slug)?.[2] || (pilot.has(r.slug) ? "pilot" : null);
+  r.batch = pilot.has(r.slug) ? "pilot" : prior.get(r.slug)?.[2];
   if (!r.batch) group(groups,r.category,r);
 }
 for (const [category,list] of Object.entries(groups)) {
   list.sort((a,b) => priority(a)-priority(b));
-  let i = 0;
-  const size = Math.ceil(list.length / Math.ceil(list.length/40));
+  // Balance a new subject once. Later additions fill its existing batches first.
+  let i = 1;
+  const fresh = !batches[category + "-001"];
+  const n = Math.ceil(list.length/40);
+  const size = () => fresh ? Math.floor(list.length/n) + Number(i <= list.length % n) : 40;
   for (const r of list) {
-    let name;
-    do { name = category + "-" + String(1+Math.floor(i++/size)).padStart(3,"0"); }
-    while ((batches[name]?.length || 0) >= size);
+    const batch = () => category + "-" + String(i).padStart(3,"0");
+    while ((batches[batch()]?.length || 0) >= size()) i++;
+    const name = batch();
     r.batch = name;
     group(batches,name,r.slug);
   }
@@ -177,22 +187,27 @@ for (const r of rows) {
   const line = [k,r.category,r.batch,r.digest,r.words,r.sentences,r.sources,r.bits,r.cards,r.flags];
   lines.push(JSON.stringify(line));
   if (!old || JSON.stringify(old) !== JSON.stringify(line)) changes.push([old ? "changed" : "new", k, ...r.flags.filter(f => !old?.[9]?.includes(f))]);
+  const stale = rev && (rev.digest !== r.digest || (rev.cardDigest ?? null) !== r.cardDigest);
   if (rev) {
-    if (rev.digest !== r.digest) changes.push(["stale review",k]);
+    if (stale) changes.push(["stale review",k]);
     else if (rev.status === "complete") {
-      if (!rev.date || !rev.notes || rev.issues?.length || fields.some(f => !["ok","improved","na"].includes(rev[f])) ||
+      if (!rev.reviewedOn || !rev.notes || !rev.action || rev.issues?.length ||
+          fields.some(f => !["ok","improved","na"].includes(rev[f])) ||
+          ["description","facts","citations","links","image","atlas","tags","aliases"].some(f => rev[f] === "na") ||
+          (r.bits.includes("I") && rev.imageCheck === "na") || (r.bits.includes("W") && rev.window === "na") ||
+          (r.bits.includes("D") && rev.date === "na") || (r.cards.length && rev.cards === "na") ||
           r.flags.some(f => ["empty","overFive","uncited","badRef","unused","fewSources","short","long","malformed","fewTags"].includes(f)))
         throw Error("Incomplete review marked complete: " + k);
       complete++;
     } else pending++;
   }
-  r.status = rev ? rev.digest === r.digest ? rev.status : "stale" : "screened";
+  r.status = stale ? "stale" : rev?.status || "screened";
   for (const f of r.flags) totals[f] = (totals[f]||0)+1;
   distribution[r.sentences] = (distribution[r.sentences]||0)+1;
 }
 for (const k of new Set([...prior.keys(),...Object.keys(reviews)])) if (!Object.hasOwn(G,k)) changes.push(["removed",k]);
 if (args.includes("--write")) fs.writeFileSync(file,lines.join("\n")+"\n");
-if (option("out")) fs.writeFileSync(option("out"),JSON.stringify({rows,unmatched,ambiguous,collisions,twins,inbound}));
+if (option("out")) fs.writeFileSync(option("out"),JSON.stringify({rows,changes,unmatched,ambiguous,collisions,twins,inbound}));
 if (args.includes("--check") && changes.length) { console.error(changes.slice(0,30)); process.exitCode = 1; }
 const count = f => rows.filter(f).length;
 console.log({terms:rows.length,batches:new Set(rows.map(r=>r.batch)).size,complete,pending,changes:changes.length,

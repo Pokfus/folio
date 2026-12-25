@@ -64,14 +64,10 @@ ev.forEach((e) => {
 /* 4. glossary draft */
 const g = out.glossary;
 if (g) {
-  const plain = (s) => String(s || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
-  const w = plain(g.description).replace(/\s*\((?=[^)]*\d)[^)]*\)/g, "").split(" ").filter((x) => /[\p{L}\p{N}]/u.test(x)).length;
+  const w = require("../gloss-length").words(g.description);
   if (w < 90 || w > 110) fail("glossary description " + w + " words (90–110)");
-  const marks = (g.description.match(/<sup class="fn" data-fn="\d+"><\/sup>/g) || []).length;
-  const sents = plain(g.description).split(/(?<=[.!?])\s+(?=[A-Z<])/).length;
-  if (sents !== 3) console.log("  note glossary looks like " + sents + " sentences (3 wanted) — check by eye");
-  if (!marks) fail("glossary has no markers");
-  if (!Array.isArray(g.sources) || g.sources.length < 2) fail("glossary needs ≥2 sources");
+  try { require("../gloss-prose").check(g.slug, g.description, g.sources || []); }
+  catch (e) { fail(e.message); }
   if (!g.slug) fail("glossary has no slug");
 }
 console.log(bad ? id + ": " + bad + " problem(s)" : id + ": OK");

@@ -78,6 +78,12 @@ cataracts); Spanish Texas and Roman Africa (the item's point is not the province
 not map (geological formations, a plantation, a prison, a hippodrome… — `add-place.js` refuses those too). About 170 slugs are not a
 Wikipedia title and 175 items have no coordinate (mostly generic terms: an agora, a stoa, a dolmen); they remain without a window.
 
+**25 December 2026 · Arbon.** The reviewed table now links Arbon to `pl:q64156`. A Swiss city can inherit
+Q1048835 (political territorial entity) through its municipal classification. The place helper checks
+the migration's settlement kind before accepting that shared ancestor. Direct territory classes,
+other polity classes and peoples still block registration. See `test-places.js` and the current
+counts in [the glossary audit](glossary-audit.md).
+
 ## 1. What the window would be (the design, as examined before building)
 
 **The contract, as asked.** Inside a glossary popup (`.gloss-win`, 375 px wide on a desktop, a sheet on a phone), a map

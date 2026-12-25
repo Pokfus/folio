@@ -177,9 +177,10 @@ pass of the same shape: what a source will bear, which hosts answer, which route
 | file | state |
 |---|---|
 | `citation-plan.md` | **Complete** — the cards, at 5 citations each. |
-| `glossary-citation-plan.md` | **Complete** — all glossary terms, batches G1–G11, P1–P7, C0–C12, D1–D3, N1–N10. |
+| `glossary-audit.md` | Current term register, individual reviews, priorities, baseline and handover. |
+| `glossary-citation-plan.md` | **Historical pass complete** — all glossary terms, batches G1–G11, P1–P7, C0–C12, D1–D3, N1–N10. |
 | `artefact-citation-plan.md` | **Complete** — all 200 artefacts at 3 works each; the second hundred was written cited rather than cited afterwards. Its reachable-host survey is the reusable half. |
-| `glossary-length-plan.md` | **Complete** — every description at 100 words ±10%. |
+| `glossary-length-plan.md` | Historical length pass and current 90–110 word standard. See the live audit for exceptions. |
 | `units-plan.md` | **Complete** — metric first with the imperial in brackets, across cards and glossary. |
 | `card-glossary-pairing.md` | **Complete** — every shipped card's answer term has a glossary entry. The rule stays in force. |
 | `artefact-expansion-plan.md` | **Complete** — the pool is 200, at 116 common / 52 rare / 25 epic / 7 legendary, which is the rarity budget's target shape exactly. Its value now is the findings: forty-odd batches of measured host reachability, the search order that emerged, and the two PDF ciphers. |

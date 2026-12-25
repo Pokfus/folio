@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":{"terms":1840,"points":1604,"countries":236,"windows":2941,"faces":463,"years":125},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b9ef67a50507689d","counts":{"terms":1841,"points":1605,"countries":236,"windows":2942,"faces":463,"years":125},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -97,6 +97,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":
 "Aquileia":"pl:q53216",
 "Arabian_Peninsula":"reg:1159104333",
 "Aravalli_Range":"reg:1730071631",
+"Arbon":"pl:q64156",
 "Archanes":"pl:q632418",
 "Ardennes":"reg:1159103101",
 "Argentina":"adm0:arg",
@@ -1990,6 +1991,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":
 "Arabian_Peninsula":[47.492,20.097,"region",0,0,0],
 "Aral_Sea":[60,45,"coord",0,0,0],
 "Aravalli_Range":[73.156,25.789,"range",0,0,0],
+"Arbon":[9.433,47.517,"city",0,0,0],
 "Arch_of_Constantine":[12.481,41.898,"coord",0,0,0],
 "Arch_of_Septimius_Severus":[12.481,41.898,"coord",0,0,0],
 "Arch_of_Titus":[12.481,41.898,"coord",0,0,0],

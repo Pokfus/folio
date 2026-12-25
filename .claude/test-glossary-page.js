@@ -177,6 +177,21 @@ function serve() {
   });
   check("...and leaving it makes no copy of a live canvas", !fromAtlas);
 
+  // Check real backgrounds after the answer and its lazy text have arrived. In
+  // negative cases a positive control prevents a missing background passing.
+  for (const [id, key, links] of [
+    ["astro-077", "Totality_(eclipse)", true],
+    ["phi-098", "Totality_(eclipse)", false],
+    ["astro-149", "Moon", false],
+    ["astro-076", "Moon", true]
+  ]) {
+    await page.goto(base + "#card/" + id);
+    await page.waitForTimeout(800);
+    await page.waitForSelector(".ttip[data-k]");
+    const found = await page.locator('.ttip[data-k="' + key + '"]').count();
+    check(id + (links ? " links " : " excludes ") + key, !!found === links);
+  }
+
   check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
   await page.close();
   await browser.close();

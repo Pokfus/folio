@@ -18,7 +18,7 @@ finish at different times.
 **A gloss popup is met cold.** The reader has tapped a word in the middle of somebody else's
 sentence and may never have heard of it, so the FIRST sentence has to say what the thing IS —
 its class, and what separates it from the other things of that class. Only then may the
-remaining two sentences say anything about it.
+remaining sentences say anything about it.
 
 What this pass hunts is the description that opens on a SPECIFIC CONTEXT, a piece of research,
 or one famous example, and never gets round to the definition. `Tin` is the case the request
@@ -333,7 +333,7 @@ Berlin and its record states Munich, so the caption follows the record.
 
 Unchanged, and this pass does not relax them:
 
-- **three sentences, 90–110 words** (`gloss-length.js`);
+- **up to five sentences, 90–110 words** (`gloss-length.js`);
 - **at least two citations**, each ending in an openable URL, each pointed at by an empty
   `<sup class="fn">` marker (`add-glossary.js` refuses less);
 - **at least three tags**, reusing the established vocabulary;

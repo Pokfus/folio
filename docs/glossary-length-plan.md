@@ -19,11 +19,10 @@ the glossary to a tighter PROSE budget than the cards for no reason but its subj
 `.claude/gloss-length.js` is the measure, and it is the only measure — do not count by eye, and do not count
 the HTML.
 
-Three things the bar does **not** change, and they are what keeps this a length pass rather than a rewrite:
+The current rule supersedes the sentence counts in the historical batch notes.
 
-- **Still exactly three sentences.** The three-sentence rule is what makes a gloss popup a glance instead of
-  a page, and 100 words across three sentences is ~33 words each — the same average a card's abstract runs
-  at, which is a rhythm the corpus already reads well in.
+- **Up to five sentences.** Keep three where they read naturally. Split overloaded sentences and cite
+  each resulting claim. Never pad a description. Raise a genuine word-budget problem for discussion.
 - **Still impartial, deck-agnostic and self-contained.** Every rule in CLAUDE.md's "Add a glossary term"
   section stands. A term padded to length with a comparison to a sibling term has been made worse, not
   longer.
@@ -63,7 +62,7 @@ states is quick and safe, where growing one is where fabrication gets in.
 **TRIM (403 terms).** A description at 135 words has about 30 words that are doing no work: a second example
 where one served, a subordinate clause restating the main one, a date already on the term's own date line.
 Cut those first, before touching a claim. If the term is still over after the padding is gone, drop the
-*weakest* claim entire rather than shaving every sentence — three full sentences beat three clipped ones.
+*weakest* claim entire rather than shaving every sentence — keep the remaining sentences clear.
 
 **GROW (10 terms).** These are the definitional ones (`Archaeology` 43, `Paleolithic` 68,
 `Australopithecus` 68, `Iron_Age` 75, `Bronze_Age` 78) and they are short because their subjects are
@@ -101,7 +100,7 @@ Roughly 35–70 terms a batch; L1–L4 are the big formulaic ones and can go fas
 1. `node .claude/gloss-length.js --over` (or `--under`) for the batch's list and current counts.
 2. Read the term **with its sources open**. The trim is against what the cited works state, not against what
    the sentence sounds like it could lose.
-3. Rewrite in place, keeping three sentences and every footnote marker on the claim it belongs to. **A marker
+3. Rewrite in place, keeping within five sentences and leaving every footnote marker on the claim it belongs to. **A marker
    whose sentence was cut has to move or go** — a marker pointing at a claim that is no longer there is the
    `wh-098` failure, and the audit cannot see it.
 4. Re-measure. 90–110 or it does not ship.
@@ -113,8 +112,8 @@ Roughly 35–70 terms a batch; L1–L4 are the big formulaic ones and can go fas
 
 ## Things to check before each batch closes
 
-- **Sentence count is still three, in every term touched.** `node .claude/split-abstract.js` is the check;
-  a trim that merges two sentences is the commonest way to end up at two.
+- Run `node .claude/gloss-length.js --sentences` and `node .claude/gloss-source-audit.js --issues`.
+  Inspect all boundaries and supporting passages on edited terms.
 - **No marker orphaned and no source unreferenced** (`add-sources.js` refuses both).
 - **The date line was not absorbed into the prose.** A term with a `GLOSSARY_DATES` entry should not spend
   words restating it — that is free length to reclaim, and it is the first place to look on a term at 130.

@@ -319,6 +319,10 @@ jobs:
       - name: check-history (Atlas v2, the step topology)
         if: ${{ !cancelled() }}
         run: node --max-old-space-size=4000 .claude/atlas-build/check-history.js
+      - name: Glossary description limits
+        run: |
+          node .claude/test-gloss-prose.js
+          node .claude/gloss-length.js --sentences
       # The glossary's citations and illustrations live in the lazy glossary-extra.js. If either
       # table ever reappears in glossary.js it goes straight back onto the eager path -- 1.29 MB
       # for every visitor -- and the only symptom is a slower site.

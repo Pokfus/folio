@@ -172,10 +172,8 @@ if (batch.glossary && Object.keys(batch.glossary).length) {
     if (bad.length) die("term " + slug + " points at source " + bad[0] + ", but lists " + src.length + ". A marker with no entry behind it is dropped at render time.");
     const unused = src.map((_, i) => i + 1).filter((n) => marks.indexOf(n) < 0);
     if (unused.length) die("term " + slug + ": source " + unused.join(", ") + " is never referenced from the description. Every citation is a footnote to a specific claim — add a marker, or drop the source.");
+    require("./gloss-prose").check(slug, desc, src);
     SOURCES[slug] = src;
-    // the term bar (GLOSS_SRC_TARGET in app.js). Lower than a card's because a description is three
-    // sentences, not ten — but a single work behind three sentences is a reading list, not an apparatus.
-    if (src.length < GLOSS_TARGET) console.warn("WARNING: term " + slug + " ends with " + src.length + " source(s), under the bar of " + GLOSS_TARGET + " (docs/glossary-citation-plan.md).");
     if (typeof u.description === "string") GLOSS[slug] = u.description;
     slugs.push(slug);
   }

@@ -9285,7 +9285,7 @@ say so.
 
 **The 226 capitals are the opposite case: almost none of them exists.** Of the first twenty capitals in
 the running order only `Berlin` is in the glossary. So a capital card carries the full pairing rule — a
-new term, three sentences, 90–110 words, at least two citations with markers, written to the glossary's
+new term, up to five sentences, 90–110 words, at least two citations with markers, written to the glossary's
 own rules rather than as a companion to the card. That is the bulk of the writing in this collection.
 
 **Three collisions are already known and none should be settled quietly.** `Georgia` is an alias of
