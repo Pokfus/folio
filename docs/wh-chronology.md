@@ -912,10 +912,10 @@ Filled batch by batch, from the source each row names.
 | Invasion of Poland: German attack / Soviet attack / last surrender | 1 September 1939 / 17 September 1939 / 6 October 1939 CE | the Holocaust Museum; Kennedy 1956 (`wh-918`) |
 | Blitzkrieg: early printed use / chief success / failure outside Moscow | October 1938 / 1940 / December 1941 CE | Citino 2011; the Holocaust Museum (`wh-919`) |
 | Battle of France: attack began / Meuse crossed / Paris fell / armistice signed / in force | 10 May 1940 / 13 May 1940 / 14 June 1940 / 22 June 1940 / 25 June 1940 CE | House; the Holocaust Museum; the German report of July 1940 (`wh-920`) |
-| Dunkirk evacuation: Operation Dynamo | 26 May – 4 June 1940 CE | Ramsay's despatch; Ellis (`wh-921`) |
-| Battle of Britain: British dating / Eagle Day | 10 July – 31 October 1940 / 13 August 1940 CE | Collier; Boog (`wh-922`); Dowding dates it differently, see the card |
-| The Blitz: began / Coventry raid / worst raid on London | 7 September 1940 / 14 November 1940 / 10 – 11 May 1941 CE | the RAF Museum; Collier (`wh-923`) |
-| Operation Barbarossa: Directive 21 / launched / Soviet counter-attack | 18 December 1940 / 22 June 1941 / 6 December 1941 CE | Hitler's directive; the Holocaust Museum (`wh-924`) |
+| Dunkirk evacuation: Operation Dynamo | 26 May – 4 June 1940 CE | Ellis; English Heritage (`wh-921`) |
+| Battle of Britain: British dating / Eagle Day | 10 July – 31 October 1940 / 13 August 1940 CE | Collier; Boog (`wh-922`); Dowding and German historians date it differently |
+| The Blitz: began / Coventry raid / last great raid on London | 7 September 1940 / 14 – 15 November 1940 / 10 – 11 May 1941 CE | Collier; Titmuss for the dead (`wh-923`); a last raid on Birmingham followed on 16 May |
+| Operation Barbarossa: directive / invasion / Soviet counter-attack | 18 December 1940 / 22 June 1941 / 5 December 1941 CE | Directive No. 21; USHMM; Murray (`wh-924`); others date the counter-offensive from 6 December |
 | Siege of Leningrad: besieged / corridor opened | 8 September 1941 – 27 January 1944 / January 1943 CE | Bidlack; Ziemke (`wh-925`) |
 | Battle of Stalingrad: start (Soviet) / city bombed / encircled / surrendered | 17 July 1942 / 23 August 1942 / 19 – 23 November 1942 / 31 January – 2 February 1943 CE | Ziemke; Bondarenko; Deutsches Historisches Museum (`wh-926`) |
 | Second Sino-Japanese War: began / Tribunal’s start / ended | 7 July 1937 / 18 September 1931 / 2 September 1945 CE | the Tokyo judgment; Reed; Matson (`wh-927`) |
@@ -1895,11 +1895,11 @@ wh-917: 23 August 1939; 22 June 1941; 24 December 1989
 wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600
 wh-919: October 1938; 1940; December 1941
 wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 90,000
-wh-921: 26; 4; 1940; 338,226
-wh-922: 10; 31; 1940; 449
-wh-923: 7; 1940; 14; 23,767; 19,918; 1941; 16
-wh-924: 18; 1940; 22; 1941; 6; 3
-wh-925: 8; 1941; 27; 1944; 632,253; 1
+wh-921: 26 May; 4 June 1940; 338,226
+wh-922: 10 July; 31 October 1940; 449; 1,636
+wh-923: 7 September 1940; 14; 10; 11 May 1941; 43,685
+wh-924: 18 December 1940; 22 June 1941; 5 December; 3.3 million of 5.7 million
+wh-925: 8 September 1941; 27 January 1944; 872; 632,253; 1 million
 wh-926: 17; 1942; 2; 1943; 400,000; 91,000
 wh-927: 7 July 1937; 2 September 1945; 14; 20; 95.4
 wh-928: 13; 1937; 1938; 200,000; 300,000; 20,000
