@@ -983,13 +983,15 @@ Filled batch by batch, from the source each row names.
 | European Union: Maastricht signed / created / United Kingdom left / Bulgaria adopts the euro | 7 February 1992 / 1 November 1993 / 31 January 2020 / 2026 CE | Fiszer; Craig; the European Central Bank (`wh-989`) |
 | Reform and opening up: plenum / zones approved / WTO joined | 18 – 22 December 1978 / 26 August 1980 / 11 December 2001 CE | Cai, Garnaut and Song; the regulations; the WTO (`wh-990`) |
 | Yugoslav Wars: Slovenia and Croatia independent / Srebrenica / Dayton signed / NATO air war / Ohrid agreement | 25 June 1991 / July 1995 / 14 December 1995 / 24 March – 10 June 1999 / 13 August 2001 CE | the tribunal; Crnić-Grotić; the Dayton agreement; Mammadli; Ragaru (`wh-991`) |
-| Rwandan genocide: dated by the ICTR / tribunal set up / Akayesu verdict | 6 April – 17 July 1994 / 8 November 1994 / 2 September 1998 CE | the appeals judges' judicial notice; the UN outreach page ends it on 4 July (`wh-992`) |
-| Internet: first message / TCP/IP switch | 29 October 1969 / 1 January 1983 CE | Kleinrock; RFC 801; the Internet Society (`wh-994`) |
-| September 11 attacks | 11 September 2001 CE | the Commission (`wh-995`) |
+| Rwandan genocide: plane shot down / killing begins / UN force cut / killing ends / tribunal set up | 6 April 1994 / 7 April 1994 / 21 April 1994 / mid July 1994 (4, 17, 18 or 19 July by different sources) / 8 November 1994 CE | Lemarchand; the Akayesu judgment; the UN outreach page; McDoom (`wh-992`) |
+| Globalisation: first wave / second wave / World Trade Organization set up / newest trade share | 19th century – 1914 / from 1945 / 1 January 1995 / 2024 CE | WTO; Our World in Data; World Bank (`wh-993`) |
+| Internet: first message / TCP/IP switch / Web made free / newest user figure | 29 October 1969 / 1 January 1983 / 30 April 1993 / 2026 CE | Kleinrock; DARPA; RFC 801; Berners-Lee 1993; ITU 2026 (`wh-994`) |
+| September 11 attacks / strikes on Afghanistan begin | 11 September 2001 / 7 October 2001 CE | the 9/11 Commission; Bush 2001 (`wh-995`) |
 | War on terror: Bush’s address to Congress / attack on Afghanistan / invasion of Iraq / last American forces leave Kabul | 20 September 2001 / 7 October 2001 / 20 March 2003 / 30 August 2021 CE | the address; 9/11 Commission; Jenkins 2026; AJIL 2021 (`wh-996`) |
 | Arab Spring: Bouazizi sets himself on fire / Ben Ali falls / Mubarak resigns / Morsi removed / Rabaa killings / Assad overthrown | 17 December 2010 / 14 January 2011 / 11 February 2011 / 3 July 2013 / 14 August 2013 / 8 December 2024 CE | Lotan et al. 2011; Human Rights Watch 2014; SWP 2025 (`wh-997`) |
 | Climate change: Foote / Tyndall / Arrhenius / Keeling / Paris Agreement adopted / second withdrawal of the United States in effect | 1856 / 1859 / 1896 / 1960 / 12 December 2015 / 27 January 2026 CE | Weart 2026; Paris Agreement 2015; Harvard EELP 2026 (`wh-998`) |
 | COVID-19 pandemic: reported to WHO / emergency declared / called pandemic / emergency ended | 31 December 2019 / 30 January 2020 / 11 March 2020 / 5 May 2023 CE | Independent Panel 2021; WHO 2023 (`wh-999`) |
+| Anthropocene: start proposed / term launched / rejected as an epoch | 1952 / 2000 / 4 March 2024 CE | the working group; Crutzen and Stoermer; Rull 2025 (`wh-1000`) |
 
 ## Chronology pins
 
@@ -1972,13 +1974,13 @@ wh-988: 18 March 1990; 1 July 1990; 12 September 1990; 3 October 1990; 3
 wh-989: 7 February 1992; 1 November 1993; 31 January 2020; 27; 451
 wh-990: 18 – 22 December 1978; 26 August 1980; 11 December 2001; 800
 wh-991: 25 June 1991; July 1995; 13 August 2001
-wh-992: 6; 17; 1994; 8; 500,000; 1,074,017; 1.2
-wh-993: 1820; 1914; 1960; 1; 1995; 61; 2007
-wh-994: 29; 1969; 1; 1983; 30; 1993; 6; 2025; 74
-wh-995: 11; 2001; 2,977; 19
+wh-992: 21 April 1994; 8 November 1994
+wh-993: 1914; 1945; 1 January 1995
+wh-994: 29 October 1969; 1 January 1983; 30 April 1993
+wh-995: 11 September 2001; 2,977; 90; 19; 7 October 2001
 wh-996: 20 September 2001; 7 October 2001; 20 March 2003; 30 August 2021; 940,000
 wh-997: 17 December 2010; 14 January 2011; 11 February 2011; 8 December 2024
 wh-998: 12 December 2015
 wh-999: 30 January 2020; 11 March 2020; 5 May 2023; 14.9 million; 7 million
-wh-1000: 1952; 2000; 4; 2024
+wh-1000: 1952; 2000; 4 March 2024; 12 votes to 4
 ```
