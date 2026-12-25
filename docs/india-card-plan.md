@@ -385,7 +385,7 @@ description that must not be written from one tradition's usage alone.
     in-048  Jana, the Vedic tribe
     in-049  Battle of the Ten Kings
     in-050  Sapta Sindhu
-    in-051  Historical Vedic religion
+    in-051  Vedic religion
     in-052  Indra
     in-053  Agni
     in-054  Varuna
