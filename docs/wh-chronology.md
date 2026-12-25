@@ -932,11 +932,11 @@ Filled batch by batch, from the source each row names.
 | Battle of the Bulge: began / Bastogne relieved / German line restored | 16 December 1944 / 26 December 1944 / 28 January 1945 CE | Cole 1965; MacDonald 1973; the US National Archives (`wh-938`) |
 | Battle of Berlin: began / city surrounded / Hitler’s suicide / city surrendered | 16 April / 25 April / 30 April / 2 May 1945 CE | Ziemke 1968; Deutsches Historisches Museum (`wh-939`) |
 | Atomic bombings: Hiroshima / Nagasaki / surrender broadcast | 6 August 1945 / 9 August 1945 / 15 August 1945 CE | US Department of Energy; Hasegawa 2007 (`wh-940`) |
-| Surrender of Japan: terms accepted / broadcast / instrument signed | 14 August 1945 / 15 August 1945 / 2 September 1945 CE | Truman's news conference; Avalon (`wh-941`) |
-| Nuremberg trials: tribunal made / main trial / later trials | 8 August 1945 / 20 November 1945 – 1 October 1946 / December 1946 – April 1949 CE | the London Agreement; the Nuremberg municipal museum (`wh-942`); the Holocaust Museum gives April 1948 for the end of the later trials |
-| Displaced persons: DP camps | 1945 – 1952 CE | the Holocaust Museum (`wh-943`) |
-| United Nations: Charter signed / in force | 26 June 1945 / 24 October 1945 CE | the UN San Francisco page (`wh-944`) |
-| Universal Declaration of Human Rights: adopted | 10 December 1948 CE | the General Assembly record A/PV.183 (`wh-945`) |
+| Surrender of Japan: demanded / first offer / terms accepted / broadcast / instrument signed | 26 July 1945 / 10 August 1945 / 14 August 1945 / 15 August 1945 / 2 September 1945 CE | Potsdam Declaration; National Security Archive; Bix; Avalon (`wh-941`) |
+| Nuremberg trials: tribunal made / main trial / executions / later trials | 8 August 1945 / 20 November 1945 – 1 October 1946 / 16 October 1946 / 1946 – 1949 CE | the Charter; the Holocaust Museum (which gives April 1948 for the end of the later trials); Caldwell (`wh-942`) |
+| Displaced persons: estimate / returned / International Refugee Organization / emigrated | May 1945 / September 1945 / July 1947 / end of 1951 CE | the Arolsen Archives (`wh-943`) |
+| United Nations: Charter signed / in force / 193rd member | 26 June 1945 / 24 October 1945 / 2011 CE | the UN San Francisco and membership pages (`wh-944`) |
+| Universal Declaration of Human Rights: adopted / two covenants adopted / in force | 10 December 1948 / 1966 / 1976 CE | the General Assembly record A/PV.183; Harvard working paper RWP09-024 (`wh-945`) |
 | Cold War: State Department span / Orwell's essay / Bush's declaration | 1947 – 1989 / 19 October 1945 / 25 December 1991 CE | the State Department; Orwell Foundation; American Presidency Project (`wh-946`); the card says historians date it differently |
 | Truman Doctrine: announced / Senate vote / House vote / signed | 12 March 1947 / 22 April 1947 / 9 May 1947 / 22 May 1947 CE | Truman's address; FRUS (`wh-948`) |
 | Marshall Plan: proposed / Act signed | 5 June 1947 / 3 April 1948 CE | the Marshall Foundation (`wh-949`) |
@@ -1916,11 +1916,11 @@ wh-937: 6 June 1944; 4,436
 wh-938: 16 December 1944; 28 January 1945; 19,276
 wh-939: 16 April; 2 May 1945; 30 April 1945; 350,000
 wh-940: 6 August 1945; 9 August 1945; 110,000; 210,000
-wh-941: 14; 1945; 15; 2
-wh-942: 8; 1945; 20; 1; 1946; 1949; 19; 12
-wh-943: 10; 12; 1945; 6; 1948; 700,000; 1951
-wh-944: 1; 1942; 26; 1945; 24; 51
-wh-945: 10; 1948; 48; 8; 30
+wh-941: 26 July 1945; 10 August 1945; 14 August 1945; 15 August 1945; 2 September 1945
+wh-942: 8 August 1945; 20 November 1945 – 1 October 1946; 16 October 1946; 11 December 1946; 1946 – 1949
+wh-943: May 1945; September 1945; February 1946; July 1947; 1948; 1951
+wh-944: 26 June 1945; 24 October 1945; 1960; 1971; 1994; 1995; 2011
+wh-945: 10 December 1948; 1966; 1976
 wh-946: 19; 1945; 1947; 1989; 25; 1991
 wh-947: 1920; 5; 1946; 13; 1961; 11; 1989
 wh-948: 12; 1947; 22; 400
