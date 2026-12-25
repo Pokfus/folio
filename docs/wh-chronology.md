@@ -977,12 +977,12 @@ Filled batch by batch, from the source each row names.
 | Nelson Mandela: born / life sentence / released / president / died | 18 July 1918 / 12 June 1964 / 11 February 1990 / 10 May 1994 – 16 June 1999 / 5 December 2013 CE | the Nelson Mandela Foundation; his farewell speech of 16 June 1999 (`wh-983`); the Rivonia conviction was on 11 June; Parliament chose his successor on 14 June, who was sworn in on 16 June |
 | Iranian Revolution: unrest begins / Shah left / monarchy fell / republic declared | 8 January 1978 / 16 January 1979 / 11 February 1979 / 1 April 1979 CE | an American document chronology (`wh-984`); the timeline runs from the Qom shootings to the fall of the last royal government; some writers begin in 1977 with open letters and poetry evenings; the referendum was on 30 – 31 March 1979 |
 | Ujamaa: pamphlet / Arusha Declaration / compulsory villages / Nyerere stepped aside | 1962 / 5 February 1967 / 1973 – 1976 / 1985 CE | Nyerere’s pamphlet; the Declaration (`wh-985`); the party ruled in September 1973 that living in villages was national policy, and the order was to be complete by the end of 1976 |
-| Tiananmen Square protests: began / martial law / crackdown | 15 April 1989 / 20 May 1989 / 3 – 4 June 1989 CE | the State Department; Calhoun (`wh-986`); Calhoun dates martial law at midnight on 19 May |
-| Dissolution of the Soviet Union: coup attempt / Minsk agreement / Gorbachev resigned / declared ended | 19 – 21 August 1991 / 8 December 1991 / 25 December 1991 / 26 December 1991 CE | the speech; the Council of the Republics' declaration (`wh-987`) |
-| German reunification: treaty / Two Plus Four / unified | 31 August 1990 / 12 September 1990 / 3 October 1990 CE | the treaties (`wh-988`) |
-| European Union: created / Maastricht signed | 1 November 1993 / 7 February 1992 CE | the European Parliament fact sheets; Craig (`wh-989`) |
-| Reform and opening up: plenum / zones approved | 18 – 22 December 1978 / 26 August 1980 CE | the communiqué; the regulations (`wh-990`) |
-| Yugoslav Wars: fought / Srebrenica / Dayton signed / NATO air war | 1991 – 2001 / July 1995 / 14 December 1995 / 24 March – 10 June 1999 CE | the tribunal; the ICJ; OHR; NATO (`wh-991`) |
+| Tiananmen Square protests: began / martial law / crackdown | 15 April 1989 / 20 May 1989, 10 AM / 3 – 4 June 1989 CE | Brown, chronology; Su; the State Department (`wh-986`); Calhoun and Walder and Gong put the announcement of martial law at midnight on 19 May |
+| Dissolution of the Soviet Union: Lithuania declares independence / referendum / coup attempt / Ukraine votes / Minsk agreement / Gorbachev resigned / declared ended | 11 March 1990 / 17 March 1991 / 19 – 21 August 1991 / 1 December 1991 / 8 December 1991 / 25 December 1991 / 26 December 1991 CE | CIA chronology; Siegelbaum; Yekelchyk; the Minsk agreement; Encyclopedia of Ukraine (`wh-987`) |
+| German reunification: election / currency union / unity treaty / Two Plus Four / unified | 18 March 1990 / 1 July 1990 / 31 August 1990 / 12 September 1990 / 3 October 1990 CE | Jaggi; Jarausch and Welsh; Gerbet; the Two Plus Four Treaty (`wh-988`) |
+| European Union: Maastricht signed / created / United Kingdom left / Bulgaria adopts the euro | 7 February 1992 / 1 November 1993 / 31 January 2020 / 2026 CE | Fiszer; Craig; the European Central Bank (`wh-989`) |
+| Reform and opening up: plenum / zones approved / WTO joined | 18 – 22 December 1978 / 26 August 1980 / 11 December 2001 CE | Cai, Garnaut and Song; the regulations; the WTO (`wh-990`) |
+| Yugoslav Wars: Slovenia and Croatia independent / Srebrenica / Dayton signed / NATO air war / Ohrid agreement | 25 June 1991 / July 1995 / 14 December 1995 / 24 March – 10 June 1999 / 13 August 2001 CE | the tribunal; Crnić-Grotić; the Dayton agreement; Mammadli; Ragaru (`wh-991`) |
 | Rwandan genocide: dated by the ICTR / tribunal set up / Akayesu verdict | 6 April – 17 July 1994 / 8 November 1994 / 2 September 1998 CE | the appeals judges' judicial notice; the UN outreach page ends it on 4 July (`wh-992`) |
 | Internet: first message / TCP/IP switch | 29 October 1969 / 1 January 1983 CE | Kleinrock; RFC 801; the Internet Society (`wh-994`) |
 | September 11 attacks | 11 September 2001 CE | the Commission (`wh-995`) |
@@ -1965,12 +1965,12 @@ wh-982: 26 May 1948; 21 March 1960; 16 June 1976; 27 April 1994
 wh-983: 18 July 1918; 12 June 1964; 11 February 1990; 10 May 1994 – 16 June 1999; 5 December 2013
 wh-984: 8 January 1978; 16 January 1979; 11 February 1979; 1 April 1979
 wh-985: 1962; 5 February 1967; 1985
-wh-986: 15; 1989; 20; 3; 4
-wh-987: 19; 21; 1991; 8; 25; 26
-wh-988: 1; 1990; 31; 12; 3
-wh-989: 7; 1992; 1; 1993; 31; 2020; 27
-wh-990: 18; 22; 1978; 26; 1980; 14; 1984; 8.9
-wh-991: 1; 1991; 14; 1995; 13; 2001
+wh-986: 15 April 1989; 20 May 1989; 4 June 1989
+wh-987: 21 August 1991; 8 December 1991; 25 December 1991; 26 December 1991
+wh-988: 18 March 1990; 1 July 1990; 12 September 1990; 3 October 1990; 3
+wh-989: 7 February 1992; 1 November 1993; 31 January 2020; 27; 451
+wh-990: 18 – 22 December 1978; 26 August 1980; 11 December 2001; 800
+wh-991: 25 June 1991; July 1995; 13 August 2001
 wh-992: 6; 17; 1994; 8; 500,000; 1,074,017; 1.2
 wh-993: 1820; 1914; 1960; 1; 1995; 61; 2007
 wh-994: 29; 1969; 1; 1983; 30; 1993; 6; 2025; 74
