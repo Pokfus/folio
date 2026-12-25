@@ -31459,7 +31459,8 @@
     "Social security system in Russia",
     "Gytha of Wessex",
     "Coat of arms of Russia"
-   ]
+   ],
+   "manual": true
   },
   "ru-074": {
    "answer": "Cumans",
@@ -31469,7 +31470,7 @@
    "status": "ok"
   },
   "ru-075": {
-   "answer": "Mstislav I of Kiev",
+   "answer": "Mstislav I of Kyiv",
    "title": "Mstislav I of Kiev",
    "url": "https://en.wikipedia.org/wiki/Mstislav_I_of_Kiev",
    "via": "glossary",

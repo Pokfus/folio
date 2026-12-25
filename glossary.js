@@ -19037,11 +19037,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rota_system": "11th – 13th century CE",
 "Saqaliba": "9th – 11th century CE",
 "Sermon_on_Law_and_Grace": "1037 or 1049 CE",
-"Council_of_Liubech": "1097 CE",
-"Vladimir_II_Monomakh": "ruled 1113 – 1125 CE",
-"Instruction_of_Vladimir_Monomakh": "written c. 1099 CE",
-"Cumans": "11th – 13th century",
-"Mstislav_I_of_Kiev": "ruled 1125 – 1132 CE",
+"Council_of_Liubech": "1097",
+"Vladimir_II_Monomakh": "ruled 1113 – 1125",
+"Instruction_of_Vladimir_Monomakh": "c. 1099 – 1125",
+"Cumans": "11th – 13th centuries",
+"Mstislav_I_of_Kiev": "ruled 1125 – 1132",
 "Novgorod_Republic": "1136 – 1471 CE",
 "Yugra": "first named c. 1096 CE",
 "Vladimir-Suzdal": "12th – 13th century",
@@ -27442,7 +27442,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Birch_bark_manuscript": ["birch bark letter","birch bark letters","birchbark letter","birchbark letters","birch bark document","birch bark documents"],
 "Vladimir_II_Monomakh": ["Vladimir Monomakh","Monomakh"],
 "Cumans": ["Cuman","Polovtsy","Polovtsian","Polovtsians"],
-"Mstislav_I_of_Kiev": ["Mstislav the Great","Mstislav I"],
+"Mstislav_I_of_Kiev": ["Mstislav I of Kyiv","Mstislav I of Kiev","Mstislav the Great","Mstislav I"],
 "Vladimir-Suzdal": ["Vladimir-Suzdal Principality","grand princedom of Vladimir","Grand Principality of Vladimir"],
 "Andrey_Bogolyubsky": ["Andrei Bogolyubsky","Bogolyubsky"],
 "All-Russian_nation": ["all-Russian nation"],
@@ -36564,7 +36564,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Choice_of_faiths": ["choice of faiths","testing of the faiths","choice of faith"],
 "Kyiv_Pechersk_Lavra": ["Kyiv Pechersk Lavra","Kiev Pechersk Lavra","Kyivan Cave Monastery","Kiev Monastery of the Caves","Monastery of the Caves"],
 "Old_East_Slavic": ["Old East Slavic","Old Russian","Old Rusian","Old East Slavic language"],
-"Church_Slavonic": ["Church Slavonic","Old Church Slavonic","Church Slavic","Old Slavonic"]
+"Church_Slavonic": ["Church Slavonic","Old Church Slavonic","Church Slavic","Old Slavonic"],
+"Council_of_Liubech": ["Congress of Liubech","Liubech congress"],
+"Instruction_of_Vladimir_Monomakh": ["Testament of Vladimir Monomakh","Pouchenie"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
