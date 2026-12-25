@@ -22273,7 +22273,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Holodomor": "1932–1933",
 "1989_Tiananmen_Square_protests_and_massacre": "1989",
 "German_reunification": "1989–1990",
-"Arab_Spring": "2010–2012",
+"Arab_Spring": "from December 2010",
 "Ulpian": "c. 165 – 223 CE",
 "Africa_(Roman_province)": "146 BCE – 439 CE",
 "Roman_Syria": "64 BCE – 638 CE",

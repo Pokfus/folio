@@ -986,9 +986,10 @@ Filled batch by batch, from the source each row names.
 | Rwandan genocide: dated by the ICTR / tribunal set up / Akayesu verdict | 6 April – 17 July 1994 / 8 November 1994 / 2 September 1998 CE | the appeals judges' judicial notice; the UN outreach page ends it on 4 July (`wh-992`) |
 | Internet: first message / TCP/IP switch | 29 October 1969 / 1 January 1983 CE | Kleinrock; RFC 801; the Internet Society (`wh-994`) |
 | September 11 attacks | 11 September 2001 CE | the Commission (`wh-995`) |
-| War on terror: Bush's address to Congress | 20 September 2001 CE | the address (`wh-996`) |
-| Arab Spring: self-immolation / Ben Ali fled / Mubarak resigned / Libya mandate | 17 December 2010 / 14 January 2011 / 11 February 2011 / 17 March 2011 CE | UN texts (`wh-997`) |
-| COVID-19 pandemic: reported to WHO / called pandemic / emergency ended | 31 December 2019 / 11 March 2020 / 5 May 2023 CE | WHO (`wh-999`) |
+| War on terror: Bush’s address to Congress / attack on Afghanistan / invasion of Iraq / last American forces leave Kabul | 20 September 2001 / 7 October 2001 / 20 March 2003 / 30 August 2021 CE | the address; 9/11 Commission; Jenkins 2026; AJIL 2021 (`wh-996`) |
+| Arab Spring: Bouazizi sets himself on fire / Ben Ali falls / Mubarak resigns / Morsi removed / Rabaa killings / Assad overthrown | 17 December 2010 / 14 January 2011 / 11 February 2011 / 3 July 2013 / 14 August 2013 / 8 December 2024 CE | Lotan et al. 2011; Human Rights Watch 2014; SWP 2025 (`wh-997`) |
+| Climate change: Foote / Tyndall / Arrhenius / Keeling / Paris Agreement adopted / second withdrawal of the United States in effect | 1856 / 1859 / 1896 / 1960 / 12 December 2015 / 27 January 2026 CE | Weart 2026; Paris Agreement 2015; Harvard EELP 2026 (`wh-998`) |
+| COVID-19 pandemic: reported to WHO / emergency declared / called pandemic / emergency ended | 31 December 2019 / 30 January 2020 / 11 March 2020 / 5 May 2023 CE | Independent Panel 2021; WHO 2023 (`wh-999`) |
 
 ## Chronology pins
 
@@ -1975,9 +1976,9 @@ wh-992: 6; 17; 1994; 8; 500,000; 1,074,017; 1.2
 wh-993: 1820; 1914; 1960; 1; 1995; 61; 2007
 wh-994: 29; 1969; 1; 1983; 30; 1993; 6; 2025; 74
 wh-995: 11; 2001; 2,977; 19
-wh-996: 20; 2001; 7; 31; 2021; 2003; 940,000
-wh-997: 17; 2010; 14; 2011; 11
-wh-998: 1960; 1988; 1997; 12; 2015
-wh-999: 31; 2019; 11; 2020; 14.9; 18.2; 2021; 5; 2023
+wh-996: 20 September 2001; 7 October 2001; 20 March 2003; 30 August 2021; 940,000
+wh-997: 17 December 2010; 14 January 2011; 11 February 2011; 8 December 2024
+wh-998: 12 December 2015
+wh-999: 30 January 2020; 11 March 2020; 5 May 2023; 14.9 million; 7 million
 wh-1000: 1952; 2000; 4; 2024
 ```
