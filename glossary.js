@@ -16726,7 +16726,8 @@ window.GLOSSARY = {
 "Ancient_Egyptian_shipbuilding": "",
 "Glassmaking": "",
 "Khazar_conversion_to_Judaism": "",
-"Slavic_migrations": ""
+"Slavic_migrations": "",
+"Rus'–Byzantine_wars": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -19003,10 +19004,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Staraya_Ladoga": "8th century CE – present",
 "Veliky_Novgorod": "9th century CE onwards",
 "Volga_trade_route": "c. 800 – 12th century CE",
-"Askold_and_Dir": "c. 862 – 882 CE",
+"Askold_and_Dir": "d. 882 CE, by the chronicle",
 "De_Ceremoniis": "mid-10th century CE",
 "Igor_of_Kiev": "c. 913 – 945 CE",
-"Oleg_the_Wise": "c. 879 – 912 CE",
+"Oleg_the_Wise": "d. 912 CE, by the chronicle",
 "Olga_of_Kiev": "c. 890 – 969 CE",
 "Pereyaslavets": "967 – 971 CE",
 "Rus'–Byzantine_Treaty": "911 – 971 CE",
@@ -24925,7 +24926,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bosporan_Kingdom": "c. 480 BCE – 4th century CE",
 "Kurgan": "c. 4500 BCE – 13th century CE",
 "Khazar_conversion_to_Judaism": "c. 740 – 861 CE, disputed",
-"Slavic_migrations": "6th – 8th centuries CE"
+"Slavic_migrations": "6th – 8th centuries CE",
+"Rus'–Byzantine_wars": "860 – 1043"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27410,11 +27412,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Volga_trade_route": ["Volga route","Volga trade route"],
 "Askold_and_Dir": ["Askold"],
 "De_Ceremoniis": ["De cerimoniis","Book of Ceremonies","De cerimoniis aulae Byzantinae"],
-"Igor_of_Kiev": ["Igor","Igor of Kyiv","Ingor"],
+"Igor_of_Kiev": ["Igor of Kyiv","Igor","Ingor","Igor of Kiev"],
 "Oleg_the_Wise": ["Oleg","Oleg of Novgorod","Oleg the Seer"],
 "Olga_of_Kiev": ["Olga","Olga of Kyiv","Saint Olga","Princess Olga"],
 "Pereyaslavets": ["Pereiaslavets"],
-"Rus'–Byzantine_Treaty": ["Rus'-Byzantine treaty","Rus'–Byzantine treaties","Russo-Byzantine treaties"],
+"Rus'–Byzantine_Treaty": ["Rus'–Byzantine treaties","Rus'-Byzantine treaty","Rus'-Byzantine treaties","Russo-Byzantine treaties"],
 "Sarkel": ["Belaya Vezha"],
 "Sviatoslav_I": ["Sviatoslav","Svyatoslav","Sviatoslav Igorevich","Sphendosthlavos"],
 "Anna_Porphyrogenita": ["Anna of Byzantium"],
@@ -36543,7 +36545,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Glassmaking": ["glass production","glass making"],
 "Khazar_conversion_to_Judaism": ["Khazar conversion to Judaism","Conversion of the Khazars"],
 "Slavs": ["Slav","Slavic peoples","early Slavs"],
-"Slavic_migrations": ["Slavic migration","migrations of the Slavs","Slavic expansion"]
+"Slavic_migrations": ["Slavic migration","migrations of the Slavs","Slavic expansion"],
+"Rus'–Byzantine_wars": ["Rus'–Byzantine wars","Rus'-Byzantine wars","Rus'–Byzantine war","Rus' raids on Constantinople","Russo-Byzantine wars"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53631,7 +53634,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_shipbuilding": ["practice","technology","egypt"],
 "Glassmaking": ["practice","technology","craft"],
 "Khazar_conversion_to_Judaism": ["event","history","religion","judaism"],
-"Slavic_migrations": ["event","history","migration","genetics","europe"]
+"Slavic_migrations": ["event","history","migration","genetics","europe"],
+"Rus'–Byzantine_wars": ["war","history","kievan rus","byzantium","warfare","europe"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

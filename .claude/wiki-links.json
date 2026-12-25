@@ -31221,7 +31221,7 @@
    "status": "ok"
   },
   "ru-043": {
-   "answer": "Rus'–Byzantine Treaty",
+   "answer": "Rus'–Byzantine treaties",
    "title": null,
    "url": null,
    "via": null,
@@ -31231,17 +31231,19 @@
     "Rus'–Byzantine Treaty (907)",
     "Rus'–Byzantine Treaty (911)",
     "Rus'–Byzantine Treaty (945)"
-   ]
+   ],
+   "manual": true
   },
   "ru-044": {
-   "answer": "Greek fire",
-   "title": "Greek fire",
-   "url": "https://en.wikipedia.org/wiki/Greek_fire",
+   "answer": "Rus'–Byzantine wars",
+   "title": "List of Rus'–Byzantine Wars",
+   "url": "https://en.wikipedia.org/wiki/List_of_Rus'%E2%80%93Byzantine_Wars",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-045": {
-   "answer": "Igor of Kiev",
+   "answer": "Igor of Kyiv",
    "title": "Igor of Kiev",
    "url": "https://en.wikipedia.org/wiki/Igor_of_Kiev",
    "via": "glossary",
