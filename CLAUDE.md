@@ -194,6 +194,11 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 
 ## Generating cards & glossary entries
 
+**Glossary descriptions only** use up to five sentences and normally 100–120 words. Define the subject first.
+Use four or five sentences when that makes a dense explanation easier to follow. Cite each sentence, using
+at least two suitable works overall. Run `node .claude/gloss-audit.js --check` after changes and follow
+`docs/glossary-audit.md` to reconcile the register. A screen alone never counts as individual review.
+
 **📖 `docs/card-authoring.md` — READ BEFORE WRITING A CARD OR A GLOSSARY TERM.** It is the complete,
 self-contained spec (every field, every length, every style rule, a worked example) — the same file
 the user pastes into ChatGPT, so the two always agree. Then read **only the section of the

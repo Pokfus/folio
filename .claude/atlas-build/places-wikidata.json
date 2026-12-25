@@ -97997,6 +97997,18 @@
    ],
    "label": "Battle of Narva",
    "title": "Battle of Narva (1700)"
+  },
+  "Q64156": {
+   "coord": [
+    9.4333,
+    47.5167
+   ],
+   "classes": [
+    "Q70208",
+    "Q54935504"
+   ],
+   "label": "Arbon",
+   "title": "Arbon"
   }
  },
  "links": {

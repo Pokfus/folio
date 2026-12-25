@@ -377,7 +377,7 @@ Three traps. **A term whose surface is an ordinary English word** — `Union`, `
 `GLOSSARY_CASESENSITIVE` or a narrower head word, and this collection has a great many. **A Native
 nation needs its aliases the day it ships**, both directions: `Muscogee` with *Creek*, `Lakota` with
 *Sioux*, `Diné` with *Navajo*, `Haudenosaunee` with *Iroquois*, or half the cards in deck 1 will link
-to nothing. And **the slavery and civil-rights terms need particular care in three sentences**: a
+to nothing. And **the slavery and civil-rights terms need particular care in a short description**: a
 glossary entry is the shortest thing on the site and the least room in which to be careless, so draft
 those from museum and institutional definitions — the National Museum of African American History and
 Culture and the Library of Congress both publish them — which exist precisely because the wording

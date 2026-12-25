@@ -5365,6 +5365,8 @@
      collection root is listed (pass the card's id as `cardId`), and in a glossary popup only when the term being
      read is itself tagged with one of `tags`; everywhere else it stays plain text. A hand-written data-k still links. */
   const GLOSS_ONLY_IN = {
+    // “The totality of natural numbers” is unrelated to eclipses.
+    "Totality_(eclipse)": { roots: ["astro"], tags: ["astronomy", "eclipses"], text: /\beclipses?\b/i },
     Sense: { roots: ["psych", "bio"], tags: ["psychology", "biology", "neuroscience"] },
     Pain: { roots: ["psych", "bio"], tags: ["psychology", "biology", "neuroscience", "medicine"] },
     /* "behaviour" in a history card ("his behaviour at court") is not the science term (2026-11-14, on request: "'behaviour' should only ever be a gloss link within the biology and psychology collections") */
@@ -46147,7 +46149,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = c && typeof c.difficulty === "number" ? c.difficulty : 0;
     return SRC_TARGET_BY_DIFFICULTY[n] || SRC_TARGET;
   }
-  /* The same bar for a curated GLOSSARY term, and lower for a reason: a description is three sentences
+  /* The same bar for a curated GLOSSARY term, and lower for a reason: a description allows up to five sentences
      where a card's abstract is ten, so two works behind it is a full apparatus rather than a token one.
      Read out of here by .claude/gloss-source-audit.js and .claude/add-sources.js, exactly as SRC_TARGET
      is, so this file and the scripts can never disagree about what the bar is. docs/glossary-citation-plan.md
@@ -51807,7 +51809,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the place's own panel, Timeline reveals every date — those two named the answer and moved on.
 
      THE EXPLANATION IS THE ANSWER TERM'S GLOSSARY ENTRY, and reaching for that rather than writing a new
-     field is the whole of the design. It is three sentences, impartial, self-contained and written to be
+     field is the whole of the design. It is at most five sentences, impartial, self-contained and written to be
      read on its own away from any card — which is exactly the brief here — it is already cited at the
      bar, it is what a reader would meet by tapping the term anywhere else on the site, and, because of
      the card→glossary pairing rule, a card ships with one for its own answer. So there is nothing to
@@ -51816,7 +51818,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      roughly 300 words — a wall of prose between a guess and the next round — so it would have to be cut
      to its first sentence, and splitting a sentence off English prose is the thing `split-abstract.js`
      exists for and needed a dozen guards to get right (initials, `c. 2600 BCE`, abbreviated binomials, a
-     sentence closing on a quotation). A three-sentence field that needs no splitting beats a 300-word one
+     sentence closing on a quotation). A short field that needs no splitting beats a 300-word one
      that does.
      WHERE THERE IS NO TERM, NOTHING IS SHOWN — never a manufactured sentence. `fallbackSentence` would
      happily produce "X is a person, place, or concept referenced in this card's background", which
@@ -57232,7 +57234,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function serializeGlossaryI18n(lang) {
     const G = window.GLOSSARY_I18N || {}, flat = {};
     Object.keys(G).forEach((k) => { if (G[k] && G[k][lang]) flat[k] = G[k][lang]; });
-    return "/* Glossary descriptions translated into " + lang + " (slug -> text; same three-sentence rules as the English in\n" +
+    return "/* Glossary descriptions translated into " + lang + " (slug -> text; same five-sentence maximum as the English in\n" +
       "   glossary.js). Lazy: fetched by the `glossI18n:" + lang + "` data bundle only when the site language is " + lang + ".\n" +
       "   The bundle's `after` hook in app.js drains window.GLOSSARY_I18N_IN into the shipped baseline\n" +
       "   (PRISTINE_GLOSS_I18N) and layers any admin edits on top, producing window.GLOSSARY_I18N[slug][lang] —\n" +
@@ -58634,7 +58636,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   /* The same chip on a curated glossary term, against the lower GLOSS_SRC_TARGET bar. Two states, not the
      cards' three: there is no `sourcesBlocked` on a term, because five qualifying works for one card is a
-     research finding worth recording on the card and two for a three-sentence description is not — a term
+     research finding worth recording on the card and two for a glossary description is not — a term
      that genuinely cannot reach the bar belongs in the batch log, in prose. Deck terms are skipped: the
      bar is Folio's editorial standard for its own glossary, and a stranger's deck is not held to it. */
   function glossSourceChip(k) {
@@ -60525,7 +60527,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               '<button type="button" class="af-src-toggle" data-src-toggle="glossdesc"><span class="afs-chev">&#9656;</span> HTML source</button>' +
               '<textarea class="af-src" data-src-for="glossdesc" spellcheck="false" hidden></textarea></div>' +
             (gEn
-              ? '<div class="admin-field-note">Appears in the popup. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
+              ? '<div class="admin-field-note">Use up to five sentences and aim for 100–120 words. Cite each sentence with a footnote and use at least two sources overall. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
                 '<label class="admin-field"><span class="af-label">aliases</span><input class="af-input" id="adminGlossAliases" type="text" spellcheck="false" placeholder="e.g. culture heroes, divine ancestors" /></label>' +
                 '<div class="admin-field-note">Comma-separated alternative spellings in card backgrounds that open this same popup. Plural forms (e.g. dragons for dragon) are linked automatically.</div>' +
                 '<label class="admin-field"><span class="af-label">tags</span><input class="af-input" id="adminGlossTags" type="text" spellcheck="false" placeholder="e.g. person, ruler, han dynasty" /></label>' +

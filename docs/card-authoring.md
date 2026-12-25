@@ -361,11 +361,17 @@ Every card's answer term gets one, keyed by its English Wikipedia article slug.
 | field | what it is |
 |---|---|
 | `slug` | the Wikipedia article slug, spaces → underscores, diacritics kept (`Eleusinian_Mysteries`) |
-| `description` | **exactly 3 sentences, 90–110 words**, each ending with a footnote marker |
+| `description` | **up to 5 sentences, 100–120 words**, each ending with a footnote marker |
 | `date` | optional — a lifespan or span like `"c. 145–86 BCE"` or `"1644–1912"` |
 | `tags` | at least 3, same vocabulary as card tags |
 | `aliases` | optional — other spellings or the card's exact answer if it differs from the title |
 | `sources` | at least 2 citations, same rules as card sources; every one pointed at by a marker |
+
+Define the subject immediately. Explain what distinguishes it, how it works or what happened, and
+why that matters. Use only as many sentences as help. Prefer four or five clear sentences to three
+overloaded ones. Count rendered English words with `.claude/gloss-length.js`, excluding conversions.
+If essential information genuinely will not fit, flag the problem and propose a change before exceeding
+the range. Support every sentence with one or more matching footnotes, including after a sentence split.
 
 The description must be **impartial and self-contained**: define the term on its own, as a neutral
 encyclopedia would — never in terms of a particular card, never by comparing it to another glossary
@@ -433,7 +439,7 @@ with no single country attached. Same style rules as cards.
       also in the background — or `""`.
 - [ ] 3–8 tags, kind first; difficulty 1–5; `undatable` set where required.
 - [ ] No `why` set (only the owner's curated sets ship).
-- [ ] One glossary entry per answer term: 3 sentences, 90–110 words, ≥2 sources, markers.
+- [ ] One glossary entry per answer term: up to 5 sentences, 100–120 words, ≥2 sources, markers.
 - [ ] British spelling, BCE/CE, metric first, numerals for centuries, no parentheses except
       measurements.
 - [ ] Anything uncertain listed in `notes`.
