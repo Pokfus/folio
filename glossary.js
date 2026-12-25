@@ -20553,7 +20553,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chogha_Golan": "c. 11,700–9,600 years ago",
 "Cao_Song": "d. 193 CE",
 "Six_Dynasties": "222 – 589 CE",
-"Vedas": "c. 1500 – 600 BCE",
+"Vedas": "c. 1500 – 500 BCE",
 "Pew_Research_Center": "founded 2004",
 "Ryurikovo_Gorodishche": "9th – 10th century CE",
 "Hedeby": "8th – 11th century CE",
@@ -24944,7 +24944,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kalibangan": "c. 2600 – 1900 BCE",
 "Ochre_Coloured_Pottery_culture": "c. 2600–1200 BCE",
 "Ancestral_North_Indians": "2nd millennium BCE",
-"Indo-Aryan_languages": "from c. 1500 BCE"
+"Indo-Aryan_languages": "from c. 1500 BCE",
+"South_Indian_megaliths": "c. 1200 – 300 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
