@@ -957,11 +957,11 @@ Filled batch by batch, from the source each row names.
 | Apollo 11: launched / landed / first step / splashdown | 16 July 1969, 13:32 UTC / 20 July 1969, 20:17 UTC / 21 July 1969, 02:56 UTC / 24 July 1969, 16:50 UTC | the Mission Report; NASA (`wh-963`); 20 July on the report's Eastern clock |
 | Vietnam War: US legal start / Tonkin vote / peace signed / fall of Saigon | 1 November 1955 / 7 August 1964 / 27 January 1973 / 30 April 1975 CE | the statute; the National Archives; the Agreement (`wh-964`); no single start date exists |
 | Prague Spring: Dubček elected / Action Programme / invasion / Moscow Protocol | January 1968 / 5 April 1968 / 20 – 21 August 1968 / 26 August 1968 CE | Kramer; the Programme; FRUS; the Czech Academy's edition (`wh-965`) |
-| Détente (State Department span) / ABM Treaty / Basic Principles / Final Act | 1969 – 1979 / 26 May 1972 / 29 May 1972 / 1 August 1975 CE | Office of the Historian; the texts (`wh-966`); no single beginning or end |
-| Great Leap Forward: campaign / famine | 1958 – 1960 / 1959 – 1961 CE | the 1981 resolution; Meng, Qian and Yared (`wh-967`) |
-| Cultural Revolution: dated by the Party / most killings | May 1966 – October 1976 / 1968 – 1971 CE | the 1981 resolution; Walder and Su (`wh-968`) |
-| Soviet–Afghan War: began (US view) / entry (UN) / Accords signed / troops out | 24 December 1979 / 27 December 1979 / 14 April 1988 / 15 February 1989 CE | State Department history; the UN history; Pravda (`wh-969`) |
-| Fall of the Berlin Wall: border opened | 9 November 1989 CE | Hertle; the CWIHP Bulletin (`wh-970`) |
+| Détente (State Department span) / SALT I with the ABM Treaty / Helsinki Final Act | 1969 – 1979 / 26 May 1972 / 1 August 1975 CE | Office of the Historian; Peterson 2009; the Final Act (`wh-966`); other historians use late 1960s – early or late 1970s |
+| Great Leap Forward: campaign / famine | 1958 – 1960 / 1959 – 1961 (some count 1958 – 1962) CE | the 1981 resolution; Zhou 2016; Bianco 2016, 2021 (`wh-967`); announced January 1958, general line May 1958, reversed from winter 1960 |
+| Cultural Revolution: circular / deadliest phase / end | 16 May 1966 / 1968 – 1971 / October 1976 CE | the circular; the 1981 resolution; Walder 2014 (`wh-968`) |
+| Soviet–Afghan War: first landings / border crossed / Amin killed / Accords signed / troops out | 24 December 1979 / 25 December 1979 / 27 December 1979 / 14 April 1988 / 15 February 1989 CE | Halliday; Greentree; Swartz; the UN history (which gives 27 December for the entry); National Security Archive (`wh-969`) |
+| Berlin Wall: begun / border opened / Germany united | 13 August 1961 / 9 November 1989 / 3 October 1990 CE | Haubold-Stolle and Klausmeier; Hertle; the Unification Treaty (`wh-970`) |
 | Indian independence movement: the Museum's start / dominions set up | 1857 / 15 August 1947 CE | the National Army Museum; the Indian Independence Act (`wh-972`); the movement has no agreed start |
 | Mahatma Gandhi: lived | 2 October 1869 – 30 January 1948 CE | the Collected Works editors; the Nobel page (`wh-973`) |
 | Partition of India: plan announced / Act passed / Award dated / dominions set up | 3 June 1947 / 18 July 1947 / 12 August 1947 / 15 August 1947 CE | the plan; the Act; the Boundary Commission's Award (`wh-974`) |
@@ -1943,11 +1943,11 @@ wh-962: 4; 1957; 12; 1961; 20; 1969; 17; 1975
 wh-963: 16; 1969; 20; 24
 wh-964: 1; 1955; 7; 1964; 30; 1975; 58,220
 wh-965: 1968; 5; 20; 21; 26
-wh-966: 1969; 1979; 26; 1972; 1; 1975
-wh-967: 1958; 1960; 1959; 1961; 16.5; 45
-wh-968: 1966; 1976; 1968; 1971; 500,000; 8
-wh-969: 24; 1979; 14; 1988; 15; 1989; 13,833
-wh-970: 9; 1989; 3; 1990; 11; 30
+wh-966: 1969; 1979; 26 May 1972; 1 August 1975
+wh-967: 1958; 1960; 1959; 1961; 15; 55
+wh-968: 16 May 1966; October 1976; 1968; 1971; 500,000; 8
+wh-969: 24; 1979; 14; 15; 1989; 14,500
+wh-970: 9; 1989; 3; 1990; 11; 30; 13; 1961; 140
 wh-971: 1945; 1960; 6; 1957; 80
 wh-972: 1857; 1885; 12; 1930; 15; 1947
 wh-973: 2; 1869; 1893; 1914; 12; 1930; 30; 1948
