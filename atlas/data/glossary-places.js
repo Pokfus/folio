@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":{"terms":1840,"points":1604,"countries":236,"windows":2941,"faces":463,"years":125},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7011d68e5b758427","counts":{"terms":1840,"points":1604,"countries":236,"windows":2943,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2490,6 +2490,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":
 "Dura-Europos_church":[40.73,34.747,"coord",0,0,0],
 "Dushanbe":[68.774,38.56,"capital",0,0,0],
 "Dykh-Tau":[43.133,43.05,"coord",0,0,0],
+"Dzungar_Khanate":[83.234,41.626,"polity","pol:dzungar",1702,4.13,73.38,35.387,95.903,49.649],
 "Düsseldorf":[6.78,51.22,"city",0,0,0],
 "East_Africa":[36.847,-1.3,"region",0,0,0],
 "East_China_Sea":[126.025,29.836,"sea",0,0,0],
@@ -3321,6 +3322,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":
 "Madjedbebe":[132.883,-12.5,"coord",0,0,0],
 "Madrid":[-3.685,40.402,"capital",0,0,0],
 "Madurai":[78.118,9.922,"city",0,0,0],
+"Madurai_Nayak_dynasty":[78.039,9.833,"polity","pol:madurai_nayaks",1709,22,77.153,8.084,79.418,11.198],
 "Maebashi":[139.073,36.393,"town",0,0,0],
 "Magadan":[153.797,62.626,"admin1","adm1:rus:ru-mag",0,7.94,144.719,58.833,163.461,66.359],
 "Magadan_Oblast":[153.797,62.626,"admin1","adm1:rus:ru-mag",0,7.94,144.719,58.833,163.461,66.359],
@@ -3559,7 +3561,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c5353fc3b31f0e31","counts":
 "Mount_Yari":[137.648,36.342,"coord",0,0,0],
 "Mount_Zaō":[140.443,38.141,"coord",0,0,0],
 "Mozambique":[37.84,-13.94,"country","adm0:moz",0,4.18,30.21,-26.85,40.85,-10.47],
-"Mughal_Empire":[77.33,26.392,"polity","pol:mughal",1700,2.49,65.554,10.932,92.472,38.416],
+"Mughal_Empire":[77.331,26.393,"polity","pol:mughal",1700,2.49,65.554,10.934,92.472,38.416],
 "Mumbai":[72.855,19.019,"city",0,0,0],
 "Munich":[11.573,48.132,"city",0,0,0],
 "Murmansk":[34.321,67.961,"admin1","adm1:rus:ru-mur",0,4.85,28.41,66.055,41.39,80.175],

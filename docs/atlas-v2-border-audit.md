@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**369 seats** (121 capital statements, 248 card-place years) over the card-linked polities; **118 (polity, seat, step) rows fail**, which is **49 entries over 41 polities** once steps are merged into year intervals.
+**480 seats** (125 capital statements, 355 card-place years) over the card-linked polities; **122 (polity, seat, step) rows fail**, which is **51 entries over 43 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 48 | 114 |
+| source | 50 | 118 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -101,6 +101,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
 | joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
 | kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
+| madurai_nayaks | Aravidu dynasty (card, in-361) | 1616 CE, 1672 CE | 321.1 | 321.1 | source | the raw row leaves it 321.1 km outside |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
@@ -112,6 +113,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 27.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside; the point lies in uk_1920 |
 | ottoman | Didymoteicho (capital, wh-687) | 1361 CE–1363 CE | 67.6–107.4 | 67.6 | source | the raw row leaves it 111.5 km outside; the point lies in byzantium |
 | ottoman | Edirne (capital, wh-687) | 1365 CE–1374 CE | 98.8 | 98.8 | source | the raw row leaves it 98.8 km outside; the point lies in byzantium |
+| oyo_empire | Abomey (card, wh-737) | 1724 CE, 1727 CE | 91.0 | 90.9 | source | the raw row leaves it 90.9 km outside |
 | pagan | Bagan (capital, wh-558) | 850 CE–859 CE | 6.1 | 6.1 | source | the raw row leaves it 6.1 km outside; the point lies in pyu_city_states |
 | portuguese_empire | Lisbon (capital, wh-675) | 1582 CE–1639 CE | 5529.0–7410.8 | 5526.5 | source | the raw row leaves it 7403.8 km outside; the point lies in spanish_empire; **the build adds 2.5 km** |
 | ptolemaic | Alexandria (capital, gr-767) | 171 BCE–166 BCE | 6.3 | 14.0 | source | the raw row leaves it 14.0 km outside; the point lies in seleucid |

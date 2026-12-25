@@ -8508,6 +8508,742 @@
    "end": [],
    "state": false,
    "people": false
+  },
+  "Q3037": {
+   "label": "Kathmandu",
+   "desc": "capital of Nepal",
+   "enwiki": "Kathmandu",
+   "classes": [
+    "big city",
+    "city",
+    "federal capital",
+    "largest city",
+    "municipality"
+   ],
+   "start": [
+    "0723-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q68518": {
+   "label": "Iroquois",
+   "desc": "confederacy of northeast Native American people",
+   "enwiki": "Haudenosaunee",
+   "classes": [
+    "hexad",
+    "nation"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q148499": {
+   "label": "Margraviate of Brandenburg",
+   "desc": "Holy Roman Empire principality (1157–1806)",
+   "enwiki": "Margraviate of Brandenburg",
+   "classes": [
+    "historical country",
+    "historical period"
+   ],
+   "start": [
+    "1157-06-18"
+   ],
+   "end": [
+    "1806-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q153091": {
+   "label": "Duchy of Prussia",
+   "desc": "historical state (1525–1701)",
+   "enwiki": "Duchy of Prussia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1525-01-01"
+   ],
+   "end": [
+    "1618-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q155019": {
+   "label": "Duchy of Lorraine",
+   "desc": "former state",
+   "enwiki": "Duchy of Lorraine",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0959-01-01"
+   ],
+   "end": [
+    "1766-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q157367": {
+   "label": "Brandenburg-Prussia",
+   "desc": "former country (1618–1701)",
+   "enwiki": "Brandenburg–Prussia",
+   "classes": [
+    "historical country",
+    "personal union",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1618-01-01"
+   ],
+   "end": [
+    "1701-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q170072": {
+   "label": "Dutch Republic",
+   "desc": "predecessor state of the Netherlands (1581–1795)",
+   "enwiki": "Dutch Republic",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1581-08-05"
+   ],
+   "end": [
+    "1795-01-19"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q170604": {
+   "label": "New France",
+   "desc": "area colonized by France in North America",
+   "enwiki": "New France",
+   "classes": [
+    "colony",
+    "viceroyalty"
+   ],
+   "start": [
+    "1534-01-01"
+   ],
+   "end": [
+    "1763-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q172107": {
+   "label": "Polish–Lithuanian Commonwealth",
+   "desc": "historical multinational monarchist state in Eastern Europe (Crown of the Kingdom of Poland and the Grand Duchy of Lithuania)",
+   "enwiki": "Polish–Lithuanian Commonwealth",
+   "classes": [
+    "historical country",
+    "rump state",
+    "sovereign state"
+   ],
+   "start": [
+    "1569-06-21"
+   ],
+   "end": [
+    "1795-10-24"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q186096": {
+   "label": "Tsardom of Russia",
+   "desc": "Russian state from 1547 to 1721",
+   "enwiki": "Tsardom of Russia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1547-01-01"
+   ],
+   "end": [
+    "1721-11-02"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q195972": {
+   "label": "Kingdom of Kartli",
+   "desc": "late medieval monarchy in the Caucasus",
+   "enwiki": "Kingdom of Kartli",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "vassal state"
+   ],
+   "start": [
+    "1466-01-01"
+   ],
+   "end": [
+    "1762-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q200229": {
+   "label": "House of Savoy",
+   "desc": "royal dynasty of Southern Europe",
+   "enwiki": "House of Savoy",
+   "classes": [
+    "noble family"
+   ],
+   "start": [
+    "1003-01-01"
+   ],
+   "end": [
+    "1946-06-12"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q210163": {
+   "label": "Astrakhan Khanate",
+   "desc": "Tatar khanate on the lower Volga (1466–1556)",
+   "enwiki": "Astrakhan Khanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1466-01-01"
+   ],
+   "end": [
+    "1556-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q221283": {
+   "label": "Cape Coast",
+   "desc": "capital city of Central Region in Ghana",
+   "enwiki": "Cape Coast",
+   "classes": [
+    "big city",
+    "metropolitan area"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q230791": {
+   "label": "Kingdom of Scotland",
+   "desc": "historic sovereign kingdom on the British Isles from the 9th century and up to 1707",
+   "enwiki": "Kingdom of Scotland",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0843-01-01"
+   ],
+   "end": [
+    "1707-04-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q266923": {
+   "label": "Kingdom of Mysore",
+   "desc": "monarchy in India (1399–1947)",
+   "enwiki": "Kingdom of Mysore",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "princely state",
+    "vassal state"
+   ],
+   "start": [
+    "1399-01-01"
+   ],
+   "end": [
+    "1950-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q287996": {
+   "label": "Kingdom of Blambangan",
+   "desc": "Javanese Hindu kingdom (c. 13th-18th centuries CE)",
+   "enwiki": "Blambangan Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [
+    "1743-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q402145": {
+   "label": "Mataram Sultanate",
+   "desc": "former sovereign state in Java",
+   "enwiki": "Mataram Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1586-01-01"
+   ],
+   "end": [
+    "1755-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q435583": {
+   "label": "Old Swiss Confederacy",
+   "desc": "confederation of cantons (1291-1798)",
+   "enwiki": "Old Swiss Confederacy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1291-08-01"
+   ],
+   "end": [
+    "1798-03-05"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q465960": {
+   "label": "Jesuit missions among the Guaraní",
+   "desc": "Catholic missionary initiative and set of missions in Paraguay, Argentina and Brazil",
+   "enwiki": "Jesuit missions among the Guaraní",
+   "classes": [
+    "cultural heritage",
+    "mission station",
+    "transboundary site"
+   ],
+   "start": [
+    "1609-12-29"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q519718": {
+   "label": "Taungoo dynasty",
+   "desc": "ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752",
+   "enwiki": "Toungoo dynasty",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "1485-01-01"
+   ],
+   "end": [
+    "1752-03-23"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q577668": {
+   "label": "Khanate of Bukhara",
+   "desc": "former state (16th–18th century) in Central Asia, centered on Bukhara",
+   "enwiki": "Khanate of Bukhara",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1500-01-01"
+   ],
+   "end": [
+    "1785-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q598570": {
+   "label": "Sloboda Ukraine",
+   "desc": "historical region, now located in northeastern Ukraine and southwestern Russia",
+   "enwiki": "Sloboda Ukraine",
+   "classes": [
+    "Euroregion",
+    "Ukrainian historical regions",
+    "region"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q617219": {
+   "label": "English overseas possession",
+   "desc": "overseas territories that were colonised, conquered, or otherwise acquired by the former Kingdom of England",
+   "enwiki": "English overseas possessions",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1580-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q631210": {
+   "label": "Nogai Horde",
+   "desc": "Turkic confederation north of the Caspian Sea (1440–1634)",
+   "enwiki": "Nogai Horde",
+   "classes": [
+    "historical country",
+    "horde"
+   ],
+   "start": [
+    "1440-01-01"
+   ],
+   "end": [
+    "1634-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q770776": {
+   "label": "Dutch Gold Coast",
+   "desc": "Dutch possession in Western Africa between 1598 and 1872",
+   "enwiki": "Dutch Gold Coast",
+   "classes": [
+    "colony",
+    "historical country"
+   ],
+   "start": [
+    "1598-01-01"
+   ],
+   "end": [
+    "1872-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q770833": {
+   "label": "Danish Gold Coast",
+   "desc": "Danish colony in Africa from 1658 to 1850",
+   "enwiki": "Danish Gold Coast",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1658-01-01"
+   ],
+   "end": [
+    "1850-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q841364": {
+   "label": "Ayutthaya Kingdom",
+   "desc": "1350–1767 Siamese kingdom in Southeast Asia",
+   "enwiki": "Ayutthaya Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1350-01-01"
+   ],
+   "end": [
+    "1767-04-07"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q853477": {
+   "label": "Lan Xang",
+   "desc": "unified kingdom from 1354 to 1707, one of the largest kingdoms in Southeast Asia",
+   "enwiki": "Lan Xang",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1354-01-01"
+   ],
+   "end": [
+    "1707-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1076173": {
+   "label": "Zaporozhian Cossacks",
+   "desc": "group of Cossacks prominent in Central Ukraine in the 16th, 17th, and 18th centuries",
+   "enwiki": "Zaporozhian Cossacks",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q1122980": {
+   "label": "Comtat Venaissin",
+   "desc": "historical countship",
+   "enwiki": "Comtat Venaissin",
+   "classes": [
+    "countship",
+    "enclave",
+    "historical country",
+    "parçan of Occitania",
+    "vassal state"
+   ],
+   "start": [
+    "1274-01-01"
+   ],
+   "end": [
+    "1791-09-14"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1136188": {
+   "label": "Saadi dynasty",
+   "desc": "ruling dynasty of Morocco (1549–1659)",
+   "enwiki": "Saadi Sultanate",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1549-01-01"
+   ],
+   "end": [
+    "1659-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1530762": {
+   "label": "Kingdom of Kandy",
+   "desc": "former Sinhalese kingdom in Sri Lanka",
+   "enwiki": "Kingdom of Kandy",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1469-01-01"
+   ],
+   "end": [
+    "1815-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1530838": {
+   "label": "Madurai Nayak dynasty",
+   "desc": "Telugu dynasty in southern India (16th–18th centuries)",
+   "enwiki": "Madurai Nayak dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q1752110": {
+   "label": "Yaruba dynasty",
+   "desc": "rulers of Oman between 1624 and 1742",
+   "enwiki": "Ya'rubids",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [
+    "1742-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q1841483": {
+   "label": "Dutch Ceylon",
+   "desc": "period of Dutch control of Ceylon",
+   "enwiki": "Dutch Ceylon",
+   "classes": [
+    "colony",
+    "historical period"
+   ],
+   "start": [
+    "1640-01-01"
+   ],
+   "end": [
+    "1796-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1923401": {
+   "label": "Dzungar Khanate",
+   "desc": "Oirat Mongolian Khanate based in Dzungaria from 1634–1758, referred as the Last great Nomadic empire",
+   "enwiki": "Dzungar Khanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1634-01-01"
+   ],
+   "end": [
+    "1758-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2267508": {
+   "label": "Trịnh lords",
+   "desc": "noble feudal Vietnamese clan",
+   "enwiki": "Trịnh lords",
+   "classes": [],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q3332217": {
+   "label": "Gorkha Kingdom",
+   "desc": "former kingdom located in present-day western Nepal",
+   "enwiki": "Gorkha kingdom",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1559-01-01"
+   ],
+   "end": [
+    "1768-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3530610": {
+   "label": "Thanjavur Maratha kingdom",
+   "desc": "Maratha principality in what is now Tamil Nadu, India",
+   "enwiki": "Thanjavur Maratha kingdom",
+   "classes": [
+    "historical country",
+    "kingdom",
+    "princely state",
+    "principality"
+   ],
+   "start": [
+    "1674-01-01"
+   ],
+   "end": [
+    "1855-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4210248": {
+   "label": "Kalmyk Khanate",
+   "desc": "former Oirat khanate on the Eurasian steppe",
+   "enwiki": "Kalmyk Khanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1630-01-01"
+   ],
+   "end": [
+    "1771-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q4807130": {
+   "label": "Dutch Cape Colony",
+   "desc": "Dutch colony in Southern Africa, 1652–1795 and 1802–1806",
+   "enwiki": "Dutch Cape Colony",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1652-04-06"
+   ],
+   "end": [
+    "1795-08-07"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q6365496": {
+   "label": "Kantipur",
+   "desc": "kingdom in Medieval Nepal",
+   "enwiki": "Kingdom of Kantipur",
+   "classes": [],
+   "start": [
+    "1560-01-01"
+   ],
+   "end": [
+    "1826-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q10791211": {
+   "label": "Kingdom of Mrauk U",
+   "desc": "kingdom in Arakan, Myanmar (1429–1785)",
+   "enwiki": "Kingdom of Mrauk U",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1429-01-01"
+   ],
+   "end": [
+    "1785-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q17500081": {
+   "label": "Ganden Phodrang",
+   "desc": "last period of monarchic and theocratic Tibet",
+   "enwiki": "Ganden Phodrang",
+   "classes": [
+    "historical period",
+    "organization",
+    "theocracy"
+   ],
+   "start": [
+    "1642-01-01"
+   ],
+   "end": [
+    "1959-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q23039102": {
+   "label": "First Toungoo Empire",
+   "desc": "16th-century Southeast Asian kingdom",
+   "enwiki": "First Toungoo Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1510-10-26"
+   ],
+   "end": [
+    "1599-12-19"
+   ],
+   "state": true,
+   "people": true
   }
  }
 }

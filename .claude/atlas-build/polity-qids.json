@@ -117,6 +117,19 @@
   {"series": "terengganu", "from": {"qid": "Q5769444", "wiki": "Sultan of Terengganu"}, "to": {"qid": "Q122179269", "wiki": "Terengganu Sultanate"}, "basis": "label", "note": "2026-12-19, the 1900 CE year audit: Cliopatria’s item is the office of Sultan of Terengganu; the state is the Terengganu Sultanate (Wikidata label; no dates)."}
  ],
  "allow": [
+  {"id": "pol:kantipur", "qid": "Q6365496", "rules": ["class"], "reason": "Q6365496 names the medieval Nepalese kingdom and has no direct class. The dated selection starts in 1560 and avoids the modern Kathmandu city item. (1700 audit)"},
+  {"id": "pol:madurai_nayaks", "qid": "Q1530838", "rules": ["class"], "reason": "The source names the rulers of the territory centred on Madurai. The item identifies that dynasty, distinct from the separate Thanjavur realm. (1700 audit)"},
+  {"id": "pol:jesuit_reductions", "qid": "Q465960", "rules": ["class"], "reason": "The group of missions includes San Ignacio Miní. These are settlements under a common administration. A separate footprint does not assert independent sovereignty. (1700 audit)"},
+  {"id": "pol:astrakhan_khanate", "qid": "Q210163", "rules": ["dates"], "reason": "UNRESOLVED. The khanate ended in 1556. The 1670–1762 polygon lies in the Don basin and misses Astrakhan. Retained for review without inferring a successor. (1700 audit)"},
+  {"id": "pol:saadi", "qid": "Q1136188", "rules": ["dates"], "reason": "UNRESOLVED. The dynasty ended in 1659. The 1670–1737 remnant south of the Morocco row is retained for review without transferring it to Meknes. (1700 audit)"},
+  {"id": "pol:sloboda_ukraine", "qid": "Q598570", "rules": ["class"], "reason": "UNRESOLVED. The item identifies the region on the frontier. The separate footprint preserves the source distinction without claiming an independent kingdom. (1700 audit)"},
+  {"id": "pol:trinh_lords", "qid": "Q2267508", "rules": ["class"], "reason": "The item names the ruling family of the northern territory containing Hanoi. Preserve its separate administration alongside the Nguyễn lords and the Đại Việt strip. (1700 audit)"},
+  {"id": "pol:zaporozhian_cossacks", "qid": "Q1076173", "rules": ["class"], "reason": "UNRESOLVED. The item names the Cossack host as a group. Keep the Zaporizhzhia footprint distinct from Kyiv without asserting a boundary of the whole Hetmanate. (1700 audit)"},
+  {"id": "pol:haudenosaunee", "qid": "Q68518", "rules": ["class"], "reason": "The item describes the confederacy at Onondaga, classified as a nation. Its agreement at Montreal in 1701 did not transfer title to New France. (1700 audit)"},
+  {"id": "pol:small_horde", "qid": "Q631210", "rules": ["dates"], "reason": "UNRESOLVED. The broader Nogai Horde item ends in 1634. Preserve the 1691–1733 North Caucasus steppe polygon for review of the Small Horde identification. (1700 audit)"},
+  {"id": "pol:ducal_prussia", "qid": "Q153091", "rules": ["dates"], "reason": "UNRESOLVED. The item describes the duchy to 1701 but its statement ends in 1618. It identifies the detached Königsberg lands in 1700. The dated royal title uses Q27306 from 1701. (1700 audit)"},
+  {"id": "pol:ganden_phodrang", "qid": "Q17500081", "rules": ["class"], "reason": "The item describes the Tibetan administration at Lhasa from 1642. Its period and theocracy classes fit this series more closely than the general history of Tibet. (1700 audit)"},
+  {"id": "pol:yarubid", "qid": "Q1752110", "rules": ["class"], "reason": "The dynasty item identifies the rulers of Oman in the interval covering Muscat and the former Portuguese possession at Mombasa. (1700 audit)"},
   {"id": "pol:terengganu_sultanate", "qid": "Q122179269", "rules": ["class"], "reason": "The English sitelink and label identify the Terengganu Sultanate exactly. The item has no direct class. The former item was the ruler’s office."},
   {"id": "pol:sultanate_of_selangor", "qid": "Q140570478", "rules": ["class"], "reason": "The English sitelink and label identify the Selangor Sultanate exactly. Wikidata gives it no class. The ruler’s title cannot stand for this territory."},
   {"id": "pol:kingdom_of_bhutan", "qid": "Q917", "rules": ["dates"], "reason": "The country item starts at the 1949 treaty. The row represents the earlier Bhutanese polity, with the same territorial name and no change of identity established here. See the 1800 audit."},
@@ -173,6 +186,8 @@
   {"id": "pol:terengganu", "qid": "Q122179269", "rules": ["class"], "reason": "2026-12-19, an UNLINKED state (the year audit of 1900 CE). Q122179269 \"Terengganu Sultanate\" is the polity (taken by this audit's `label` fix from the sultan's office, Q5769444) but carries no class on Wikidata. Kept; no popup shows the item."}
  ],
  "doubtful": [
+  {"id": "pol:dutch_gold_coast", "qid": "Q770776", "note": "Elmina belongs to the Dutch holdings, but the polygon extends to English Cape Coast Castle. The WIC label cannot establish title to each fort in 1700."},
+  {"id": "pol:dzungar", "qid": "Q1923401", "note": "The 1696–1708 source polygon includes Hami. Kumul submitted to the Qing in 1696 and lacks a separate source boundary here."},
   {"id": "pol:hre_minor_states", "qid": "Q12548", "note": "The item covers the whole empire. This feature represents only the combined minor states, the granularity chosen for 1800."},
   {"id": "pol:post_angkor", "qid": "Q4919413", "note": "Cliopatria names the medieval Khmer Empire at Phnom Penh in 1800. The period item is shared with a separate delta row. The intended division is doubtful."},
   {"id": "pol:cambodia_delta", "qid": "Q4919413", "note": "The period item matches the source name, but the footprint covers the Mekong delta, while Phnom Penh lies in the separate Khmer row. See the 1800 audit, issue 17."},
