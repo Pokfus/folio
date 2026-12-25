@@ -1886,6 +1886,27 @@
    },
    "cards": 1
   },
+  "pl:q1147286": {
+   "name": "Tell Sabi Abyad",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q1147286",
+   "at": [
+    39.093,
+    36.504
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Tell Sabi Abyad",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Tell Sabi Abyad. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1147780": {
    "name": "Cithaeron",
    "kind": "range",
@@ -2771,6 +2792,29 @@
     "km": 41.4
    },
    "cards": 2
+  },
+  "pl:q12122293": {
+   "name": "Mezhyrich",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q12122293",
+   "at": [
+    31.427,
+    49.6326
+   ],
+   "within": "",
+   "aliases": [
+    "Mezhyrich Archaeoligical Site"
+   ],
+   "wiki": "",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Mezhyrich. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q4443227"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q1217726": {
    "name": "Ngorongoro Conservation Area",
@@ -12051,6 +12095,27 @@
    },
    "cards": 1
   },
+  "pl:q2342280": {
+   "name": "Stellmoor",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2342280",
+   "at": [
+    10.2061,
+    53.643
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Stellmoor. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2344806": {
    "name": "Hakata Bay",
    "kind": "gulf",
@@ -17405,6 +17470,30 @@
     "via": "add-place"
    }
   },
+  "pl:q4241204": {
+   "name": "Krisa",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q4241204",
+   "at": [
+    22.4639,
+    38.466
+   ],
+   "within": "",
+   "aliases": [
+    "Crisa"
+   ],
+   "wiki": "Crissa",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Krisa. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q15661340"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q42462": {
    "name": "York",
    "kind": "city",
@@ -18814,6 +18903,27 @@
     "via": "add-place"
    }
   },
+  "pl:q492822": {
+   "name": "Hantan River",
+   "kind": "river",
+   "sub": "",
+   "qid": "Q492822",
+   "at": [
+    127.0108,
+    38.0047
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Hantan River",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Hantan River. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q4022"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q49364942": {
    "name": "Sagres",
    "kind": "town",
@@ -18867,6 +18977,27 @@
     "km": 1.7
    },
    "cards": 1
+  },
+  "pl:q495534": {
+   "name": "Imjin River",
+   "kind": "river",
+   "sub": "",
+   "qid": "Q495534",
+   "at": [
+    126.66,
+    37.79
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Imjin River",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Imjin River. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q4022"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q49693597": {
    "name": "Mesa Verde",
@@ -19764,6 +19895,29 @@
     "via": "add-place"
    }
   },
+  "pl:q5597783": {
+   "name": "Grave Circle A",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q5597783",
+   "at": [
+    22.7564,
+    37.7306
+   ],
+   "within": "",
+   "aliases": [
+    "Grave Circle A, Mycenae"
+   ],
+   "wiki": "Grave Circle A, Mycenae",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Grave Circle A. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q173387"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q559801": {
    "name": "San Cristóbal, Cuba",
    "kind": "city",
@@ -20277,6 +20431,31 @@
     "km": 3.9
    },
    "cards": 1
+  },
+  "pl:q5849431": {
+   "name": "Daisenryō Kofun",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q5849431",
+   "at": [
+    135.4873,
+    34.5639
+   ],
+   "within": "",
+   "aliases": [
+    "Daisen Kofun"
+   ],
+   "wiki": "Daisen Kofun",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Daisenryō Kofun. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q1141225",
+     "Q11268718",
+     "Q17218816"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q58576": {
    "name": "Xingtai",
@@ -21110,6 +21289,28 @@
     "km": 0
    },
    "cards": 1
+  },
+  "pl:q619970": {
+   "name": "Ljubljana Marshes",
+   "kind": "region",
+   "sub": "",
+   "qid": "Q619970",
+   "at": [
+    14.4575,
+    46.0006
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Ljubljana Marsh",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Ljubljana Marshes. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q166735",
+     "Q473972"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q620864": {
    "name": "Cilicia",
@@ -22080,6 +22281,27 @@
     "via": "add-place"
    }
   },
+  "pl:q667920": {
+   "name": "Pavlov",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q667920",
+   "at": [
+    16.6723,
+    48.8742
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Pavlov (Břeclav District)",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Pavlov. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q5153359"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q670003": {
    "name": "Saint-Acheul",
    "kind": "town",
@@ -22242,6 +22464,29 @@
     "km": 1
    },
    "cards": 3
+  },
+  "pl:q68136": {
+   "name": "Sion",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q68136",
+   "at": [
+    7.3661,
+    46.2305
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Sion, Switzerland",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Sion. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q70208",
+     "Q14770218",
+     "Q54935504"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q6829": {
    "name": "Speyer",
@@ -23875,6 +24120,27 @@
    },
    "cards": 0
   },
+  "pl:q788080": {
+   "name": "Kommos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q788080",
+   "at": [
+    24.7608,
+    35.0133
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Kommos (Crete)",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Kommos. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q788556": {
    "name": "Ryurikovo Gorodishche",
    "kind": "site",
@@ -25164,6 +25430,28 @@
      "Q8502",
      "Q1640361",
      "Q2459045"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q926195": {
+   "name": "Kumma",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q926195",
+   "at": [
+    30.9667,
+    21.4667
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Kumma (Nubia)",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Kumma. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q57821",
+     "Q839954"
     ],
     "via": "add-place"
    }

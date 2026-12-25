@@ -51641,6 +51641,39 @@
     "Q2221906",
     "Q82794"
    ]
+  },
+  "Q14770218": {
+   "label": "cantonal capital of Switzerland",
+   "tops": [
+    "Q2221906"
+   ]
+  },
+  "Q1141225": {
+   "label": "kofun",
+   "tops": [
+    "Q5003624",
+    "Q4989906",
+    "Q2221906",
+    "Q839954"
+   ]
+  },
+  "Q11268718": {
+   "label": "zenpō-kōen-fun",
+   "tops": [
+    "Q839954",
+    "Q5003624",
+    "Q4989906",
+    "Q2221906"
+   ]
+  },
+  "Q17218816": {
+   "label": "imperial mausoleum",
+   "tops": [
+    "Q2221906",
+    "Q5003624",
+    "Q4989906",
+    "Q41176"
+   ]
   }
  },
  "labels": {
@@ -98066,6 +98099,156 @@
    ],
    "label": "Preseli Hills",
    "title": "Preseli Mountains"
+  },
+  "Q12122293": {
+   "coord": [
+    31.427,
+    49.6326
+   ],
+   "classes": [
+    "Q4443227"
+   ],
+   "label": "Mezhyrich Archaeoligical Site",
+   "title": ""
+  },
+  "Q667920": {
+   "coord": [
+    16.6723,
+    48.8742
+   ],
+   "classes": [
+    "Q5153359"
+   ],
+   "label": "Pavlov",
+   "title": "Pavlov (Břeclav District)"
+  },
+  "Q68136": {
+   "coord": [
+    7.3661,
+    46.2305
+   ],
+   "classes": [
+    "Q70208",
+    "Q14770218",
+    "Q54935504"
+   ],
+   "label": "Sion",
+   "title": "Sion, Switzerland"
+  },
+  "Q2342280": {
+   "coord": [
+    10.2061,
+    53.643
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Stellmoor",
+   "title": ""
+  },
+  "Q1147286": {
+   "coord": [
+    39.093,
+    36.504
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Tell Sabi Abyad",
+   "title": "Tell Sabi Abyad"
+  },
+  "Q5849431": {
+   "coord": [
+    135.4873,
+    34.5639
+   ],
+   "classes": [
+    "Q1141225",
+    "Q11268718",
+    "Q17218816"
+   ],
+   "label": "Daisen Kofun",
+   "title": "Daisen Kofun"
+  },
+  "Q5597783": {
+   "coord": [
+    22.7564,
+    37.7306
+   ],
+   "classes": [
+    "Q173387"
+   ],
+   "label": "Grave Circle A, Mycenae",
+   "title": "Grave Circle A, Mycenae"
+  },
+  "Q492822": {
+   "coord": [
+    127.0108,
+    38.0047
+   ],
+   "classes": [
+    "Q4022"
+   ],
+   "label": "Hantan River",
+   "title": "Hantan River"
+  },
+  "Q495534": {
+   "coord": [
+    126.66,
+    37.79
+   ],
+   "classes": [
+    "Q4022"
+   ],
+   "label": "Imjin River",
+   "title": "Imjin River"
+  },
+  "Q788080": {
+   "coord": [
+    24.7608,
+    35.0133
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Kommos",
+   "title": "Kommos (Crete)"
+  },
+  "Q4241204": {
+   "coord": [
+    22.4639,
+    38.466
+   ],
+   "classes": [
+    "Q839954",
+    "Q15661340"
+   ],
+   "label": "Crisa",
+   "title": "Crissa"
+  },
+  "Q926195": {
+   "coord": [
+    30.9667,
+    21.4667
+   ],
+   "classes": [
+    "Q57821",
+    "Q839954"
+   ],
+   "label": "Kumma",
+   "title": "Kumma (Nubia)"
+  },
+  "Q619970": {
+   "coord": [
+    14.4575,
+    46.0006
+   ],
+   "classes": [
+    "Q166735",
+    "Q473972"
+   ],
+   "label": "Ljubljana Marshes",
+   "title": "Ljubljana Marsh"
   }
  },
  "links": {
