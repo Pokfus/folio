@@ -24947,7 +24947,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indo-Aryan_languages": "from c. 1500 BCE",
 "South_Indian_megaliths": "c. 1200 – 300 BCE",
 "Later_Vedic_period": "c. 1000 – 500 BCE",
-"Shyama_ayas": "c. 1200 BCE"
+"Shyama_ayas": "c. 1200 BCE",
+"Great_Bath,_Mohenjo-daro": "c. 2600 – 1900 BCE",
+"Sanitation_of_the_Indus_Valley_Civilisation": "c. 2600 – 1900 BCE",
+"Indus_craft_production": "c. 2600 – 1900 BCE",
+"Indus_seals": "c. 2600 – 1900 BCE",
+"Pashupati_seal": "c. 2600 – 1900 BCE",
+"Brahmana": "c. 900 – 700 BCE",
+"Yajurveda": "c. 1200 – 800 BCE",
+"Atharvaveda": "c. 1200 – 1000 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
