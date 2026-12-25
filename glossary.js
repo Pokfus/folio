@@ -17716,7 +17716,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cell_theory": "stated by 1840",
 "Micrographia": "1665",
 "Constitution_of_the_Athenians": "c. 328 – 325 BCE",
-"Animal_style": "8th – 2nd century BCE",
+"Animal_style": "late 9th – 2nd century BCE",
 "Cimmerians": "c. 720 – 600 BCE",
 "Sarmatians": "c. 300 BCE – 400 CE",
 "Scythians": "c. 700 – 300 BCE",
