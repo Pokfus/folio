@@ -31650,10 +31650,11 @@
   },
   "ru-098": {
    "answer": "siege of Kyiv",
-   "title": "Siege of Kyiv (1658)",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Kyiv_(1658)",
+   "title": "Siege of Kiev (1240)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
    "via": "search",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-099": {
    "answer": "Mongol invasion of Europe",
