@@ -5833,6 +5833,30 @@
     "via": "add-place"
    }
   },
+  "pl:q155726": {
+   "name": "Battle of Narva (1700)",
+   "kind": "site",
+   "sub": "battle",
+   "qid": "Q155726",
+   "at": [
+    28.18,
+    59.375
+   ],
+   "within": "",
+   "aliases": [
+    "Narva",
+    "Battle of Narva"
+   ],
+   "wiki": "Battle of Narva (1700)",
+   "manual": true,
+   "reason": "Battle of Narva in 1700 (ru-288), Wikidata Q155726 dated 30 November 1700",
+   "evidence": {
+    "classes": [
+     "Q178561"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q155921": {
    "name": "Bletchley Park",
    "kind": "site",
