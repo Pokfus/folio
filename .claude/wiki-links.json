@@ -31555,11 +31555,12 @@
    "status": "ok"
   },
   "ru-087": {
-   "answer": "cross-in-square",
-   "title": "Cross-in-square",
-   "url": "https://en.wikipedia.org/wiki/Cross-in-square",
+   "answer": "architecture of Kievan Rus'",
+   "title": "Architecture in Kievan Rus'",
+   "url": "https://en.wikipedia.org/wiki/Architecture_in_Kievan_Rus'",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-088": {
    "answer": "Church of the Intercession on the Nerl",
@@ -31576,11 +31577,12 @@
    "status": "ok"
   },
   "ru-090": {
-   "answer": "All-Russian nation",
-   "title": "All-Russian nation",
-   "url": "https://en.wikipedia.org/wiki/All-Russian_nation",
+   "answer": "legacy of Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-082": {
    "answer": "Vsevolod the Big Nest",

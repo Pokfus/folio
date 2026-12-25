@@ -16735,7 +16735,9 @@ window.GLOSSARY = {
 "Choice_of_faiths": "",
 "Novgorod_Land": "",
 "Towns_of_Kievan_Rus'": "",
-"Slave_trade_in_Kievan_Rus'": ""
+"Slave_trade_in_Kievan_Rus'": "",
+"Architecture_in_Kievan_Rus'": "",
+"Legacy_of_Kievan_Rus'": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -19049,13 +19051,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yugra": "first named c. 1096 CE",
 "Vladimir-Suzdal": "12th – 14th century",
 "Andrey_Bogolyubsky": "c. 1111/1112 – 1174",
-"Church_of_the_Intercession_on_the_Nerl": "12th century",
+"Church_of_the_Intercession_on_the_Nerl": "c. 1165",
 "Kingdom_of_Galicia–Volhynia": "1199 – 1340",
 "Principality_of_Chernigov": "11th – 14th centuries",
 "Principality_of_Polotsk": "10th century – c. 1307",
 "Sack_of_Kiev_(1169)": "12 March 1169",
-"The_Tale_of_Igor's_Campaign": "campaign 1185; first printed 1800",
-"Varangian_Guard": "9th – 11th century",
+"The_Tale_of_Igor's_Campaign": "written c. 1185–1187; first printed 1800",
+"Varangian_Guard": "988 CE – c. 1400",
 "Vsevolod_the_Big_Nest": "1154 – 1212",
 "Battle_of_the_Kalka_River": "31 May 1223 CE",
 "Batu_Khan": "fl. 1237 – 1246 CE",
@@ -24944,7 +24946,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Veche": "10th – 16th century",
 "Novgorod_Land": "10th century – 1478",
 "Towns_of_Kievan_Rus'": "9th – 13th century",
-"Slave_trade_in_Kievan_Rus'": "9th – 13th century"
+"Slave_trade_in_Kievan_Rus'": "9th – 13th century",
+"Architecture_in_Kievan_Rus'": "10th – 13th centuries",
+"Legacy_of_Kievan_Rus'": "from the 13th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36584,7 +36588,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rota_system": ["rota system","rota","lestvitsa system","ladder system"],
 "Vsevolod_the_Big_Nest": ["Vsevolod the Big Nest","Vsevolod III of Vladimir","Vsevolod Yurievich"],
 "Principality_of_Polotsk": ["Principality of Polotsk","Polotsk principality","Duchy of Polotsk"],
-"Principality_of_Chernigov": ["Principality of Chernigov","Chernihiv principality","Principality of Chernihiv"]
+"Principality_of_Chernigov": ["Principality of Chernigov","Chernihiv principality","Principality of Chernihiv"],
+"Architecture_in_Kievan_Rus'": ["architecture of Kievan Rus'","architecture of Rus'","Architecture of Kievan Rus'","Old Rus architecture"],
+"Church_of_the_Intercession_on_the_Nerl": ["Church of the Intercession on the Nerl","Pokrova na Nerli"],
+"Varangian_Guard": ["Varangian Guard"],
+"Legacy_of_Kievan_Rus'": ["legacy of Kievan Rus'","inheritance of Rus'","legacy of Kyivan Rus'","heritage of Kievan Rus'"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -41162,7 +41170,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Principality_of_Polotsk": ["state","history","kievan rus","belarus","europe"],
 "Sack_of_Kiev_(1169)": ["event","battle","warfare","history","kievan rus"],
 "The_Tale_of_Igor's_Campaign": ["text","literature","history","kievan rus"],
-"Varangian_Guard": ["institution","warfare","history","byzantium"],
+"Varangian_Guard": ["institution","warfare","history","kievan rus","byzantium"],
 "Vsevolod_the_Big_Nest": ["person","ruler","history","kievan rus","russia"],
 "Battle_of_the_Kalka_River": ["battle","event","warfare","history","kievan rus"],
 "Batu_Khan": ["person","ruler","history","warfare","politics"],
@@ -53681,7 +53689,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Choice_of_faiths": ["legend","religion","history","text","kievan rus"],
 "Novgorod_Land": ["place","geography","history","trade","novgorod"],
 "Towns_of_Kievan_Rus'": ["concept","urbanism","history","kievan rus","trade","fortification"],
-"Slave_trade_in_Kievan_Rus'": ["institution","slavery","trade","history","kievan rus","economy"]
+"Slave_trade_in_Kievan_Rus'": ["institution","slavery","trade","history","kievan rus","economy"],
+"Architecture_in_Kievan_Rus'": ["architecture","building","art","religion","history","kievan rus"],
+"Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
