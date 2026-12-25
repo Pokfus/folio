@@ -104,7 +104,7 @@ const CARD = () => {
       dashboard: !!document.querySelector(".spark-head, .daily-quote, .games-sec, .review-group"),
       fits: document.documentElement.scrollWidth <= innerWidth &&
         document.querySelector('[data-demo="show"]').getBoundingClientRect().bottom <= innerHeight,
-      subjects: [...document.querySelectorAll(".welcome-subject")].map(b => b.dataset.sample),
+      subjects: [...document.querySelectorAll(".welcome-subject")].map(b => b.dataset.subject),
       version: !!document.querySelector(".home-foot .site-ver")
     }));
     check("first paint shows the card without overlays or dashboard at " + viewport.width, !start.blocked && !start.dashboard && start.fits);
@@ -114,24 +114,62 @@ const CARD = () => {
       check("the answer and four ratings are visible", await page.isVisible(".welcome-answer") &&
         await page.locator(".welcome-grades button:visible").count() === 4);
       await page.click('[data-demo="' + grade + '"]');
-      check(grade + " previews an interval", /Next review in [0-9]/.test(await page.innerText(".welcome-demo")));
+      check(grade + " previews an interval", /In daily study, you’d see this card again in [0-9]/.test(await page.innerText(".welcome-demo")));
       await page.click('[data-demo="reset"]');
     }
     check("no study record created", await page.evaluate(() =>
       !Object.keys(JSON.parse(localStorage.folio_v1 || "{}").cards || {}).length));
+    check("every subject offers a start and a separate preview", await page.locator(".welcome-subject:has([data-start]):has([data-sample])").count() === 3);
+    const tabs = () => page.locator(".tab:visible .tab-label").allTextContents();
+    const before = await tabs();
     await page.click('[data-sample="col-8"]');
     await page.waitForSelector("#smpShow");
     check("the subject opens the real ten-card preview", await page.evaluate(() => location.hash === "#sample/col-8"));
+    check("the navigation stays consistent", before.includes("Subjects") && before.join() === (await tabs()).join());
+    await page.click("#smpShow");
+    check("preview ratings explain each choice and details start folded", await page.locator(".smp-ratings button span:visible").count() === 4 &&
+      await page.isVisible(".smp-more:not([open]) summary"));
+    await page.click(".smp-more summary");
+    await page.evaluate(() => window.scrollBy(0, 900));
+    check("the controls stay visible above the phone bar", await page.evaluate(() => {
+      const bottom = document.querySelector(".tabbar").getBoundingClientRect().top || innerHeight;
+      return ["#smpNext","#smpStart"].every(sel => {
+        const r = document.querySelector(sel).getBoundingClientRect();
+        return r.top >= 0 && r.bottom <= bottom + 1 && r.right <= innerWidth;
+      });
+    }));
+    await page.click('.smp-ratings [data-demo="good"]');
+    check("a preview rating explains the interval without adding the subject or recording a grade", await page.evaluate(() => {
+      const state = JSON.parse(localStorage.folio_v1 || "{}");
+      return /In daily study/.test(document.querySelector(".smp-ratings").textContent) &&
+        !(state.active || []).includes("col-8") && !Object.keys(state.cards || {}).length;
+    }));
+    await page.click("#smpNext");
+    await page.waitForSelector("#smpShow");
+    check("the next card starts at the top", await page.evaluate(() => window.scrollY < 2 && document.querySelector(".page-head h1").textContent === "Card 2 of 10"));
     await page.goBack();
     await page.waitForSelector(".welcome-demo");
     await page.click("#b-addfirst");
     await page.waitForSelector(".collection-list");
-    check("View all opens Collections", await page.evaluate(() => location.hash === "#decks"));
+    check("Browse all subjects opens Subjects", await page.evaluate(() => location.hash === "#decks" && document.querySelector(".page-head h1").textContent === "Subjects"));
     await page.goBack();
     await page.waitForSelector(".welcome-demo");
     await page.reload();
+    await page.waitForSelector(".welcome-short");
+    check("returning before studying leads to the subject choices", !await page.locator(".welcome-demo").count() && await page.isVisible("[data-start]"));
+    await page.click("[data-example]");
+    await page.waitForSelector(".welcome-demo");
+    const id = viewport === PHONE ? "astro" : "geo-world";
+    if (viewport === PHONE) {
+      await page.click('[data-sample="' + id + '"]');
+      await page.click("#smpStart");
+    } else await page.click('[data-start="' + id + '"]');
+    await page.waitForSelector("#reveal-btn");
+    check("Start learning adds the chosen subject and deals a real card", await page.evaluate(id =>
+      location.hash === "#study" && JSON.parse(localStorage.folio_v1).active.includes(id), id));
+    await page.evaluate(() => { location.hash = "home"; });
     await page.waitForSelector(".spark-head");
-    check("a later visit retains the dashboard even before studying", !(await page.locator(".welcome").count()));
+    check("the dashboard returns immediately after starting", !await page.locator(".welcome").count());
     await page.evaluate(() => { location.hash = "settings"; });
     await page.waitForSelector("#replayTour", { state: "attached" });
     check("the walkthrough is reachable from Settings", !!(await page.$("#replayTour")));
@@ -320,8 +358,8 @@ const CARD = () => {
     });
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    check("a reader with study history is not offered a beginners' tour",
-      await page.evaluate(() => !document.querySelector(".tour-offer")));
+    check("a reader with study history keeps the dashboard",
+      await page.evaluate(() => !!document.querySelector(".spark-head") && !document.querySelector(".tour-offer, .welcome")));
     await page.close();
   }
 
@@ -430,11 +468,14 @@ const CARD = () => {
     await page.addInitScript(() => localStorage.setItem("folio_v1", "{}"));
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.waitForTimeout(1300);
+    check("an empty save gets the shorter invitation", await page.isVisible(".welcome-short"));
+    await page.click("#welcome-dashboard");
+    await page.waitForSelector(".spark-head");
     const hero = await page.evaluate(() => {
       const b = document.querySelector(".banner.hero");
       return b ? (b.querySelector(".cta .btn") || {}).textContent : null;
     });
-    check("a returning reader with no decks keeps the existing hero", !!hero, String(hero));
+    check("a reader without decks can still open the full dashboard", !!hero, String(hero));
     // Oct 2026, on request: no "Not sure yet? Try ten cards" line under the hero, and the reading box is a Suggested reading box
     check("...with no \"Not sure yet? Try ten cards\" line under it", await page.evaluate(() => !document.querySelector(".hero-sample") && !document.querySelector("#heroSample")));
     const sug = await page.evaluate(() => { const b = document.querySelector("#b-reading"); return b ? { k: (b.querySelector(".hb-k") || {}).textContent, book: b.dataset.book, suggest: b.dataset.suggest, title: (b.querySelector(".hb-body b") || {}).textContent, empty: !!b.querySelector(".hb-empty") } : null; });

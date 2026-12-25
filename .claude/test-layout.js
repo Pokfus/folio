@@ -145,7 +145,7 @@ function scrimCheck() {
   /* …and suppresses the LIBRARY's first-visit coach marks (Aug 2026). They are a full-screen overlay on
      document.body, and the swipe section below lands on #library — a scrim there swallows every gesture
      after it, which reads as the swipe having broken rather than as an overlay being in the way. The
-     dashboard and its six phone tabs are for returning readers. test-tour.js covers the first visit. */
+     home page uses the same phone tabs before and after the first study session. */
   /* …AND THE MARKER'S OWN COACH MARKS (Sep 2026). They open the first time the marker's panel is opened
      and they are a full-screen card on `document.body`, so from the second press onward every click aimed
      at the marker landed on the card instead: section 5d's "putting the tools away leaves the pen down"
@@ -156,7 +156,7 @@ function scrimCheck() {
   const watch = (p) => {
     p.on("pageerror", (e) => errs.push("pageerror: " + e));
     p.on("console", (m) => { const t = m.text(); if (m.type() === "error" && !isNoise(t)) errs.push("console: " + t.slice(0, 300)); });
-    return p.addInitScript(() => { try { localStorage.setItem("folio_home_seen_v1", "1"); localStorage.setItem("folio_library_tour_v1", "1"); localStorage.setItem("folio_marker_tour_v1", "1"); } catch (e) {} });
+    return p.addInitScript(() => { try { localStorage.setItem("folio_library_tour_v1", "1"); localStorage.setItem("folio_marker_tour_v1", "1"); } catch (e) {} });
   };
 
   /* ================= 1. the bottom tab bar ================= */
@@ -928,6 +928,7 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
+    await page.addInitScript(() => { if (!localStorage.folio_v1) localStorage.folio_v1 = JSON.stringify({ active: ["egypt"] }); });
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1600);
     const h = await page.evaluate(() => {
@@ -1676,6 +1677,7 @@ function scrimCheck() {
     const asked = [];
     const page = await browser.newPage({ viewport: DESKTOP });
     await watch(page);
+    await page.addInitScript(() => { if (!localStorage.folio_v1) localStorage.folio_v1 = JSON.stringify({ active: ["egypt"] }); });
     page.on("request", (r) => asked.push(r.url()));
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(2500);

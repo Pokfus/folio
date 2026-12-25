@@ -421,7 +421,7 @@ function crosswordForPage(cells) {
        RULE and not on a stale copy of it. */
     const [ctx, page] = await fresh();
     watch(page, "[home]");
-    await page.addInitScript(() => localStorage.setItem("folio_home_seen_v1", "1"));  // returning dashboard
+    await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"] })));  // returning dashboard
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1400);
     const home = await page.evaluate(() => ({
@@ -456,7 +456,7 @@ function crosswordForPage(cells) {
       await p2.addInitScript(() => {
         const d = new Date();
         const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-        localStorage.setItem("folio_v1", JSON.stringify({ games: { thread: { date: t, played: true, won: false }, pie: { date: t, played: true, won: true } } }));
+        localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"], games: { thread: { date: t, played: true, won: false }, pie: { date: t, played: true, won: true } } }));
       });
       await p2.goto(base, { waitUntil: "load" });
       await p2.waitForTimeout(1400);
@@ -830,7 +830,7 @@ function crosswordForPage(cells) {
       await page.goto(base + hash, { waitUntil: "load" });
       await page.reload({ waitUntil: "load" });
       await page.waitForTimeout(900);
-      const at2 = await page.evaluate((s) => ({ hash: location.hash, game: !!document.querySelector(s), home: !!document.querySelector(".game-grid") }), sel);
+      const at2 = await page.evaluate((s) => ({ hash: location.hash, game: !!document.querySelector(s), home: !!document.querySelector(".welcome-subjects, .game-grid") }), sel);
       check("[dormant] a " + hash + " link at boot lands on home", !at2.game && at2.home, JSON.stringify(at2));
       await ctx.close();
     }
@@ -841,7 +841,7 @@ function crosswordForPage(cells) {
       const d = new Date();
       const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
       const games = {}; keys.forEach((k) => { games[k] = { date: t, played: true, won: false }; });
-      localStorage.setItem("folio_v1", JSON.stringify({ games: games }));
+      localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"], games: games }));
     }, r.daily);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1400);
