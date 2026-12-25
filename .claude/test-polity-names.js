@@ -90,6 +90,12 @@ const server = http.createServer((req, res) => { let p = decodeURIComponent(req.
   const l1500 = await lake(1500), l1660 = await lake(1660), l1960 = await lake(1960);
   check("the water reads Zuiderzee on the map at 1500 and 1660 (not the post-1932 IJsselmeer)", l1500.join() === "Zuiderzee" && l1660.join() === "Zuiderzee", JSON.stringify([l1500, l1660]));
   check("and IJsselmeer at 1960", l1960.join() === "IJsselmeer", JSON.stringify(l1960));
+  await at(1800, -4, 54, 2);
+  const oldNames = await page.evaluate(() => {
+    const atlas = document.querySelector(".atlas2").__atlas2;
+    return ["city:1159151609", "city:1159151599", "city:1159146363", "pol:georgia"].map((id) => atlas.rowName(id));
+  });
+  check("the page applies the names of 1800 to places and states", oldNames.join("|") === "Edo|Batavia|Cap-Français|Kingdom of Kartli-Kakheti", oldNames.join(", "));
   check("no page error", errors.length === 0, errors.join(" | "));
   await browser.close(); server.close();
   console.log(`\n${pass} ok, ${fail} failed\n`); process.exit(fail ? 1 : 0);
