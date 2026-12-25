@@ -31368,11 +31368,12 @@
    "status": "ok"
   },
   "ru-062": {
-   "answer": "Sermon on Law and Grace",
-   "title": "Sermon on Law and Grace",
-   "url": "https://en.wikipedia.org/wiki/Sermon_on_Law_and_Grace",
+   "answer": "Hilarion of Kyiv",
+   "title": "Hilarion of Kiev",
+   "url": "https://en.wikipedia.org/wiki/Hilarion_of_Kiev",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-063": {
    "answer": "Old East Slavic",
