@@ -17128,7 +17128,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Etruscan_Campania": "c. 900 – 423 BCE",
 "Magna_Graecia": "Settled mid-8th century – 443 BCE<br>Tarentum falls to Rome 272 BCE",
 "Coinage": "First western coins c. 660 – 630 BCE<br>First Athenian silver c. 540 – 500 BCE",
-"Electrum": "In Egyptian jewellery by c. 1900 – 1840 BCE<br>In coins from the 7th century BCE",
+"Electrum": "In Lydian coinage from the 7th century BCE",
 "Croesus": "Reigned c. 560 – 547 BCE<br>Sardis sacked 547 or 546 BCE",
 "Olympic_Games": "Traditionally from 776 BCE<br>Held until at least 385 CE",
 "Messenian_Wars": "Conquest 8th – 7th century BCE<br>Messenia freed 370 – 369 BCE",
@@ -17865,7 +17865,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kofun_period": "c. 250 – 600 CE",
 "Kofun": "c. 250 – 600 CE",
 "Daisenryō_Kofun": "Mozu group c. 350 – 525 CE",
-"Haniwa": "c. 250 – 525 CE",
+"Haniwa": "Mid-3rd to 6th century CE",
 "Yamato_polity": "c. 250 – 600 CE",
 "Uji_(clan)": "c. 400 – 700 CE",
 "Horse-rider_theory": "proposed 1948",
@@ -18755,7 +18755,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Royal_Society": "est. 1660, chartered 1662",
 "Age_of_Discovery": "c. 1415 – 1600",
 "Henry_the_Navigator": "1394 – 1460",
-"Caravel": "13th – 16th centuries",
+"Caravel": "Recorded in Portuguese from 1255",
 "Cape_Route": "from 1497 – 1498",
 "Vasco_da_Gama": "c. 1460 or c. 1469 – 1524",
 "Christopher_Columbus": "1451 – 1506",
@@ -19860,7 +19860,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ethnic_Classification_Project": "1953 – 1979",
 "Rouran_Khaganate": "402–555 CE",
 "Manchu_people": "named 1635",
-"Golden_Urn": "1792",
+"Golden_Urn": "Procedure ordered in 1792",
 "Xinjiang_Production_and_Construction_Corps": "1954–1975, 1981–",
 "Baiyue": "3rd century BCE",
 "Willow_Palisade": "1654 – 1683",
@@ -24838,7 +24838,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Macellum": "known at Rome from 209 BCE",
 "Curatores_alvei_Tiberis": "15 CE",
 "Glassblowing": "from c. 50 BCE",
-"As_(Roman_coin)": "from c. 280 – 264 BCE",
+"As_(Roman_coin)": "From the 3rd century BCE",
 "Banking_in_ancient_Rome": "from c. 310 BCE",
 "Roman_cursive": "1st century BCE – early Middle Ages",
 "Electoral_programma": "1st century BCE – 79 CE at Pompeii",
@@ -24962,7 +24962,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nanda_Empire": "c. 345 – 321 BCE",
 "Dipylon_Gate": "c. 478 BCE – 267 CE",
 "Pompeion": "c. 400–86 BCE",
-"Tomb_of_Nebamun": "c. 1350 BCE"
+"Tomb_of_Nebamun": "c. 1350 BCE",
+"Fabi_(currency)": "Introduced in November 1935",
+"HMS_Royal_Oak_(08)": "Sunk on 14 October 1939",
+"Huizi_(currency)": "Government issues from 1160"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -25231,7 +25234,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cave_of_Altamira": ["Altamira","Altamira Cave","Cueva de Altamira"],
 "Sungir": ["Sunghir"],
 "Bronze": ["tin bronze"],
-"Iron": ["wrought iron"],
 "Chronology": ["chronological","chronologies"],
 "Swabia": ["Schwaben"],
 "Jens_Jacob_Worsaae": ["Worsaae","J. J. A. Worsaae","Jens Jacob Asmussen Worsaae"],
@@ -25809,7 +25811,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tomb_of_the_Lions": ["Lion Tomb"],
 "Plinth": ["plinths"],
 "Fresco": ["frescoes"],
-"Amphora": ["amphorae"],
+"Amphora": ["amphorae","amphoras"],
 "Kouloura": ["kouloures"],
 "Kouros": ["kouroi"],
 "Kore": ["korai"],
@@ -27757,7 +27759,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vexillum": ["vexilla"],
 "Disciplina": ["disciplina militaris"],
 "Decimation_(punishment)": ["decimation"],
-"Civic_Crown": ["corona civica"],
+"Civic_Crown": ["corona civica","civic crowns"],
 "Marching_camp": ["marching camps"],
 "Legionary_fortress": ["legionary fortresses"],
 "Battering_ram": ["battering rams"],
@@ -28972,7 +28974,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Fish-scale_registers": ["Yulin tuce","Fish-scale maps"],
 "Rent_resistance": ["Kangzu"],
 "Banliang": ["Ban liang","Pan Liang"],
-"Great_Ming_Treasure_Note": ["Da Ming baochao","Ming baochao"],
+"Great_Ming_Treasure_Note": ["Da Ming baochao","Ming baochao","Great Ming Circulating Treasure Note"],
 "Hankou": ["Hankow"],
 "Shu_brocade": ["Shu jin","Shujin"],
 "Tea_Horse_Road": ["Tea-Horse Road","Ancient Tea Horse Road","Chamadao"],
@@ -29890,7 +29892,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Gozen_Kaigi": ["gozen kaigi"],
 "Hull_note": ["Hull Note"],
 "Flying_Tigers": ["American Volunteer Group"],
-"Fabi_(currency)": ["fabi","fapi"],
+"Fabi_(currency)": ["fabi","fapi","Chinese National Currency"],
 "Absolute_National_Defense_Sphere": ["Absolute National Defence Sphere"],
 "Leapfrogging_(strategy)": ["Leapfrogging","island hopping","island-hopping"],
 "Chester_W._Nimitz": ["Chester Nimitz","Admiral Nimitz"],
@@ -30307,7 +30309,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Astronomical_unit": ["astronomical units"],
 "Light-year": ["light-years","light year"],
 "Parsec": ["parsecs"],
-"Double_star": ["double stars","optical double"],
+"Double_star": ["double stars"],
 "Twinkling": ["stellar scintillation","astronomical scintillation"],
 "Celestial_pole": ["celestial poles","north celestial pole","south celestial pole"],
 "Horizontal_coordinate_system": ["altitude-azimuth system","alt-azimuth system","horizon coordinate system"],
@@ -30574,7 +30576,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "War_crime": ["war crimes"],
 "Romani_Holocaust": ["Porajmos","Roma genocide"],
 "Hadamar_killing_centre": ["Hadamar Euthanasia Centre"],
-"Hell_ship": ["hell ships","prison ship"],
+"Hell_ship": ["hell ships"],
 "Kempeitai": ["Kenpeitai"],
 "War_economy": ["war economies"],
 "Home_Guard_(United_Kingdom)": ["Local Defence Volunteers","LDV","Home Guard"],
@@ -36586,7 +36588,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shivta": ["Subeita","Sobata"],
 "Pavlov_(Břeclav_District)": ["Pavlov in Moravia","Pavlov, Moravia"],
 "Imjin_River": ["Imjingang"],
-"Krisa": ["Crisa","Crissa"]
+"Krisa": ["Crisa","Crissa"],
+"Carnelian": ["cornelian"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -36946,7 +36949,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Ie_(Japanese_family_system)": true,
 "Higher_Civil_Service_Examination": true,
 "Han_system": true,
-"Moon": true
+"Moon": true,
+"Huizi_(currency)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -38783,7 +38787,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kylix": ["object","archaeology","greece","art"],
 "Hydria": ["object","archaeology","greece","history"],
 "Lekythos": ["object","archaeology","greece","religion"],
-"Alabastron": ["object","archaeology","greece","bronze age"],
+"Alabastron": ["object","archaeology","greece","pottery"],
 "Aryballos": ["object","archaeology","greece","archaic"],
 "Skyphos": ["object","archaeology","greece","history"],
 "Kantharos": ["object","archaeology","greece","bronze age"],
