@@ -36,24 +36,24 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2169 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2172 |
 |---|---:|---:|---:|
-| Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,725 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,602 / 7,121 / 2 |
+| Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,726 / 0 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,603 / 7,121 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.5 / 48 / 125 |
 | Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,667 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 26 / 31 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 3,866 / 12,859 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,949 / 13,776 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 26 / 32 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 3,867 / 12,859 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,949 / 13,777 |
 | Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,846 / 0 / 1,103 |
 | Both image and window | 1,212 | 1,213 | 1,217 |
-| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,494 / 5,110 |
+| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,494 / 5,111 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 28 |
 | Possible missing sentence markers | 556 | 554 | 552 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 1 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,167 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,240 / 1,932 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,241 / 1,932 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
@@ -61,7 +61,7 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Discovery.** Of 13,782 cards, 13,477 have a literal case-folded answer match, 305 lack one and 62 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,088 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 214 terms share a claimed surface, 222 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,262 terms. A further check flags 871 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
 * **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 505 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 814, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 3,153 under a conservative first-tag test.
+* **Atlas and images.** 820 place candidates lacked a window, now 815, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 3,153 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -70,6 +70,10 @@ The current standard is **100–120 rendered words inclusive**, still at most fi
 The first ten reviewed entries were below 100 words. Each has been revised against the cited passages, including the comparison of moving clocks, the full set of rules in the Discourse, the 29.5-day lunar phase cycle and the sample of 39 cattle teeth at Arbon. The two writing helpers warn on out-of-range prose. The audit requires a term to be in range for sign-off. Source-only and metadata edits can still proceed without rewriting unrelated prose.
 
 ## Review log
+
+### Ancient Egypt · 1.2172
+
+`eg-841` now pairs with the new illustrated `Tomb_of_Nebamun` entry. The earlier cuisine entry remains available. The [British Museum’s account](https://courses.lumenlearning.com/suny-ncc-zeliart/chapter/new-kingdom-the-tomb-chapel-of-nebamun/) places the chapel opposite Thebes but says its exact location is uncertain, so the new entry has no Atlas pin. The register still flags it as a building without a window.
 
 ### Mixed pilot · complete
 
