@@ -5682,7 +5682,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   'Polish Corridor'"):** the LIGHT field `card.timeline` — `{ at: "1919-06-28" }` an event, `{ from: "1937-07-07",
   to: "1945-09-02" }` a period; YYYY, YYYY-MM or YYYY-MM-DD, a leading "-" for BCE, the precision kept ("1925" runs
   to the end of 1925). It is the ONE switch: a card that carries it gets the Timeline section on its answer side
-  (`cardTimelineHTML`, emitted by `buildBack` above the causal strip) AND is a candidate neighbour on every card of
+  (`cardTimelineHTML`, emitted by `buildBack` after the Atlas) AND is a candidate neighbour on every card of
   its collection; a card without it is neither. NOTHING IS INFERRED FROM THE DATE LINE: its rows describe several
   dated things (a treaty's signing and its coming into force, a war's two beginnings and its end) and no rule tells
   a period from an event among them — the first draft tried "the basis row holds a range" and called the Second
@@ -5710,7 +5710,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `touch-action:pan-y`, which a browser may or may not exempt a nested scroller from; now `.tl-scroll.can-scroll` is
   `touch-action:pan-y pinch-zoom` itself and `tlDrag` moves it for every pointer (finger, pen, mouse), with a glide after a
   flick; a drag that starts vertical is the page's, one past 5 px swallows its click. **MOVED AGAIN 2026-12-15, on request** ("move the timeline section to just below the Atlas section"): emitted
-  directly after `cardLocatorHTML` in `buildBack`, above the causal strip; a card with no Atlas box has it after the Background / worked example. Re-run after touching: `test-card-timeline.js`
+  directly after `cardLocatorHTML` in `buildBack`, with “What came of this” immediately before the Atlas. Without an Atlas box the timeline follows those links when present. Re-run after touching: `test-card-timeline.js`
   (its §4b drives a real touch through CDP). THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
   an event / a period, with the date boxes that follow it) writes the delta `ADMIN_EDITS.cardTimeline[id]` —
   "none" takes a shipped card off every timeline, an object sets its dates, no key means as shipped — which
@@ -8430,8 +8430,8 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   reads a sentence ending on a LONE CAPITAL as an initial (the deliberate `V. Gordon Childe` guard),
   which is how `gr-639`'s "the letters A and N." counted as one sentence — **reword so the stop follows
   a word** rather than reaching for the splitter. `node .claude/card-length.js` reports the whole corpus's
-  shapes at the foot of its output. Information-heavy and precise, at the 17-year-old register set out above. **The only `<b>` bold is the answer term, at its first mention
-  opening the background**; use `<i>` for titles (and foreign terms). **No parenthetical asides** —
+  shapes at the foot of its output. Information-heavy and precise, at the 17-year-old register set out above. **The only authored `<b>` bold is the answer term, at its first mention
+  opening the background**. `boldBackgroundNames` adds emphasis to alternate and full names when rendering cards and glosses. Use `<i>` for titles (and foreign terms). **No parenthetical asides** —
   never put information between parentheses. **No glossary links** — plain text only (`cnh-001`
   still uses the old `ttip`/`data-k` links and bolded facts; new cards omit both).
   **COVER THE WHOLE ANSWER TERM, not the part the sources talk about most** (Aug 2026, on request).
@@ -8582,7 +8582,7 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   single-question shape, `{ "q": …, "at": 1|2 }`, is refused by both tools; app.js still renders one, for
   a live cloud overlay's sake.)
 - `leadsTo` — **OPTIONAL: at most three `{ id, how }` edges to cards this one led to** — the causal strip
-  at the foot of the answer (see the same bullet). **Four rules, all enforced by `.claude/card-links.js`
+  immediately above the Atlas window, outside the Background fold. **Four rules, all enforced by `.claude/card-links.js`
   and none of them visible to an author when broken**: the target must exist (a dangling edge draws
   nothing at all), must be in the SAME collection, must be LATER by `cardStartYear` (which catches an edge
   written the wrong way round — it renders perfectly while asserting that the later thing caused the

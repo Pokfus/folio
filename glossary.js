@@ -16725,7 +16725,8 @@ window.GLOSSARY = {
 "Ancient_Egyptian_tools": "",
 "Ancient_Egyptian_shipbuilding": "",
 "Glassmaking": "",
-"Totality_(eclipse)": ""
+"Totality_(eclipse)": "",
+"Tomb_of_Nebamun": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24960,7 +24961,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Second_urbanisation": "c. 600 – 300 BCE",
 "Nanda_Empire": "c. 345 – 321 BCE",
 "Dipylon_Gate": "c. 478 BCE – 267 CE",
-"Pompeion": "c. 400–86 BCE"
+"Pompeion": "c. 400–86 BCE",
+"Tomb_of_Nebamun": "c. 1350 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -53670,7 +53672,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_shipbuilding": ["practice","technology","egypt"],
 "Glassmaking": ["practice","technology","craft"],
 "Totality_(eclipse)": ["concept","science","astronomy","eclipses","moon","sun"],
-"Shang_Yang": ["person","history","politics","law","china","qin"]
+"Shang_Yang": ["person","history","politics","law","china","qin"],
+"Tomb_of_Nebamun": ["building","history","egypt","new kingdom","daily life","art"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

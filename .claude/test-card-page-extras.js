@@ -439,6 +439,35 @@ const srv = http.createServer((rq, rs) => {
   check("wh-191's map: Babylon the capital's square on the Neo-Babylonian Empire of 575 BCE", bb.role === "capital" && bb.year === -575 && bb.ids.join() === "pol:neo_babylonia", JSON.stringify([bb.role, bb.year, bb.ids]));
   check("wh-191's data section carries its pinned reigns and its fall", bb.dates, String(bb.dates));
   check("wh-191 links Ishtar_Gate, Processional_Way, Marduk, Esagila, Etemenanki, Amorites and Code_of_Hammurabi, not Inanna", ["Ishtar_Gate", "Processional_Way", "Marduk", "Esagila", "Etemenanki", "Amorites", "Code_of_Hammurabi"].every((k) => bb.all.includes(k)) && !bb.all.includes("Inanna"), JSON.stringify(bb.all));
+  await open("rm-092");
+  check("What came of this immediately precedes the Atlas window", await page.locator("#cpgBack .leadsto + .card-loc").count() === 1);
+  check("a plural is not a second answer name", (await page.locator("#cpgBack .abstract .ans-term").allTextContents()).join() === "consul");
+  check("the language tag or a mention alone does not add a tree", !await page.locator("#cpgBack .card-langtree").count());
+
+  await open("rm-179");
+  const tree = page.locator("#cpgBack .card-langtree");
+  const latin = await tree.textContent();
+  check("Latin has a focused branch, local forms, relatives and descendants", await tree.locator(".lang-focus").textContent() === "Latin" &&
+    ["Indo-European", "Italic", "Faliscan", "Oscan", "Umbrian", "Praeneste", "Romanian"].every((x) => latin.includes(x)), latin);
+  await page.setViewportSize({ width: 360, height: 800 });
+  check("the language tree fits a phone", await tree.evaluate((el) => el.scrollWidth <= el.clientWidth && el.getBoundingClientRect().right <= innerWidth));
+  await page.setViewportSize({ width: 900, height: 1000 });
+  await open("eg-644");
+  check("Coptic has a language tree without a language deck promotion", await page.locator("#cpgBack .lang-focus").textContent() === "Coptic" &&
+    (await tree.textContent()).includes("Sahidic") && !await page.locator("#cpgBack .card-langpromo").count());
+
+  const names = () => page.locator("#cpgBack .abstract .ans-term").allTextContents();
+  await open("rm-309");
+  check("a full Roman name is bold and another consul stays linked", (await names()).join() === "Sulla,Lucius Cornelius Sulla" &&
+    !!await page.locator('#cpgBack .abstract [data-k="Gaius_Marius"]').count(), JSON.stringify(await names()));
+  await open("eg-093");
+  check("each name appears in bold once across the whole background", (await names()).join() === "Djoser,Netjerikhet,Tosorthros", JSON.stringify(await names()));
+  await open("eg-092");
+  await page.locator('#cpgBack .abstract [data-k="Djoser"]').first().click();
+  await page.waitForSelector(".gloss-win .gloss-desc b");
+  const popupNames = await page.locator(".gloss-win .gloss-desc b").allTextContents();
+  check("the glossary shows the same names in bold", popupNames.join() === "Djoser,Netjerikhet,Tosorthros", JSON.stringify(popupNames));
+
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
