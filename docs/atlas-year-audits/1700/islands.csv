@@ -1,0 +1,98 @@
+edition,region,lon,lat,km2,assigned,installed
+before,British Isles,-6.07875,57.3615,62.08,england,pol:england
+before,British Isles,-6.1405,56.89225,30.26,england,pol:england
+before,East Indies,122.10475,14.822,92.73,spanish_empire,pol:spanish_empire
+before,Mediterranean,27.774,36.597,56.97,ottoman,pol:ottoman
+before,Mediterranean,27.302,36.42175,61.45,ottoman,pol:ottoman
+before,Mediterranean,26.0215,39.8395,37.4,ottoman,pol:ottoman
+before,Mediterranean,25.4655,40.459,181.11,ottoman,pol:ottoman
+before,British Isles,-2.89175,59.2755,47.76,england,pol:england
+before,British Isles,-2.99575,59.1335,47.5,england,pol:england
+before,Mediterranean,23.43175,39.147,47.97,ottoman,pol:ottoman
+before,Mediterranean,23.3345,40.1065,352.14,ottoman,pol:ottoman
+before,Mediterranean,25.11025,37.008,197.19,ottoman,pol:ottoman
+before,Mediterranean,24.36975,37.31075,99.1,ottoman,pol:ottoman
+before,Mediterranean,25.56975,38.58625,38.36,ottoman,pol:ottoman
+before,Mediterranean,25.0185,39.51975,41.58,ottoman,pol:ottoman
+before,Caribbean,-82.32625,9.40625,62.35,spanish_empire,pol:spanish_empire
+before,Caribbean,-87.96275,17.9735,111.93,spanish_empire,pol:spanish_empire
+before,Caribbean,-68.772,18.16925,108.73,spanish_empire,pol:spanish_empire
+before,British Isles,-6.1485,56.12125,41.62,england,pol:england
+before,East Indies,125.51,-8.27475,140.86,portuguese_empire,pol:portuguese_empire
+before,East Indies,127.1435,-8.06575,81.08,portuguese_empire,pol:portuguese_empire
+before,East Indies,116.024,-3.7,2098.09,sultanate_of_banjar,pol:sultanate_of_banjar
+before,East Indies,107.36625,-2.90425,119.72,sultanate_of_palembang,pol:sultanate_of_palembang
+before,East Indies,106.7215,-2.973,213.61,sultanate_of_palembang,pol:sultanate_of_palembang
+before,East Indies,107.05875,-2.86775,48.44,sultanate_of_palembang,pol:sultanate_of_palembang
+before,East Indies,123.61875,13.915,31.62,spanish_empire,pol:spanish_empire
+before,Mediterranean,25.055,36.969,34.76,ottoman,pol:ottoman
+before,Caribbean,-79.613,22.79725,88.4,spanish_empire,pol:spanish_empire
+before,Caribbean,-80.91,23.24,40.24,spanish_empire,pol:spanish_empire
+before,Caribbean,-80.31925,23.12375,79.89,spanish_empire,pol:spanish_empire
+before,Mediterranean,26.5975,37.69175,477.41,ottoman,pol:ottoman
+before,East Indies,121.28775,18.85225,95.95,spanish_empire,pol:spanish_empire
+before,East Indies,125.33475,5.3875,53.64,spanish_empire,pol:spanish_empire
+before,Mediterranean,26.89175,37.0705,109.95,ottoman,pol:ottoman
+before,British Isles,-6.443,57.0055,106.27,england,pol:england
+before,East Indies,125.669,10.76425,103.81,spanish_empire,pol:spanish_empire
+before,East Indies,117.242,8.29725,38.22,sultanate_of_brunei,pol:sultanate_of_brunei
+before,East Indies,105.1105,-6.6105,123.18,sultanate_of_banten,pol:sultanate_of_banten
+before,East Indies,122.3145,14.67925,51.41,spanish_empire,pol:spanish_empire
+before,East Indies,125.1275,10.08325,203.12,spanish_empire,pol:spanish_empire
+before,Mediterranean,27.1775,36.59125,41.01,ottoman,pol:ottoman
+before,Mediterranean,1.393,38.64825,80.19,spanish_empire,pol:spanish_empire
+before,Mediterranean,8.2255,39.14625,51.31,spanish_empire,pol:spanish_empire
+before,British Isles,-6.96975,56.46225,78.26,england,pol:england
+before,Mediterranean,16.21275,43.387,56.44,venice,pol:venice
+before,Caribbean,-71.52075,17.58675,41.2,spanish_empire,pol:spanish_empire
+before,Mediterranean,11.134,34.67325,100.95,ottoman,pol:ottoman
+before,Mediterranean,11.07025,34.64925,47.89,ottoman,pol:ottoman
+before,Caribbean,-63.993,10.7815,54.98,spanish_empire,pol:spanish_empire
+before,Mediterranean,10.74825,33.72125,512.53,ottoman,pol:ottoman
+before,Caribbean,-82.1555,9.162,50.9,spanish_empire,pol:spanish_empire
+before,East Indies,115.458,-8.7365,196.55,bali_kingdom,pol:bali_kingdom
+before,British Isles,-9.6695,53.129,31.56,england,pol:england
+before,Caribbean,-62.30075,9.9645,51.96,spanish_empire,pol:spanish_empire
+before,Mediterranean,13.8905,40.722,46.27,spanish_empire,pol:spanish_empire
+before,Caribbean,-60.68975,9.12625,45.73,spanish_empire,pol:spanish_empire
+before,Mediterranean,23.60175,39.20225,95.75,ottoman,pol:ottoman
+before,Mediterranean,25.265,36.72725,108.61,ottoman,pol:ottoman
+before,East Indies,110.598,20.86925,49.85,qing,pol:qing
+before,Caribbean,-78.31325,22.40225,296.03,spanish_empire,pol:spanish_empire
+before,British Isles,-10.2375,53.9815,148.86,england,pol:england
+before,Mediterranean,25.76275,36.77825,121.2,ottoman,pol:ottoman
+before,East Indies,124.28025,10.59375,97.07,spanish_empire,pol:spanish_empire
+before,Mediterranean,14.9495,38.4765,37.2,spanish_empire,pol:spanish_empire
+before,Mediterranean,15.311,43.81425,32.2,venice,pol:venice
+before,East Indies,117.269,8.20525,121.84,sultanate_of_brunei,pol:sultanate_of_brunei
+before,Caribbean,-62.33925,9.84575,47.23,spanish_empire,pol:spanish_empire
+before,East Indies,103.247,-0.69125,77.58,sultanate_of_jambi,pol:sultanate_of_jambi
+before,East Indies,95.2255,5.882,121.9,sultanate_of_aceh,pol:sultanate_of_aceh
+before,Mediterranean,14.66825,44.7845,86.31,venice,pol:venice
+before,Mediterranean,16.439,43.3165,395.04,venice,pol:venice
+before,British Isles,-2.239,49.1815,119.91,france,pol:france
+before,East Indies,95.01975,5.73125,59.23,sultanate_of_aceh,pol:sultanate_of_aceh
+before,East Indies,120.2085,11.9295,72.43,spanish_empire,pol:spanish_empire
+before,East Indies,119.722,11.47475,98.83,spanish_empire,pol:spanish_empire
+before,East Indies,123.92025,13.268,89.45,spanish_empire,pol:spanish_empire
+before,East Indies,124.06825,13.20625,63.89,spanish_empire,pol:spanish_empire
+before,Caribbean,-82.1985,9.34525,49.38,spanish_empire,pol:spanish_empire
+before,East Indies,119.591,11.0635,42.15,spanish_empire,pol:spanish_empire
+before,East Indies,121.0395,12.2345,74.57,spanish_empire,pol:spanish_empire
+before,Mediterranean,14.99675,44.0775,111.51,venice,pol:venice
+before,East Indies,124.5245,10.75,33.52,spanish_empire,pol:spanish_empire
+before,East Indies,124.7335,11.66775,94.7,spanish_empire,pol:spanish_empire
+before,Mediterranean,15.21525,44.0485,49.21,venice,pol:venice
+before,East Indies,121.3505,12.091,76.53,spanish_empire,pol:spanish_empire
+before,East Indies,123.84575,13.3465,68.17,spanish_empire,pol:spanish_empire
+before,Mediterranean,8.21925,40.99225,51.22,spanish_empire,pol:spanish_empire
+before,East Indies,125.46925,5.39975,34.83,spanish_empire,pol:spanish_empire
+before,East Indies,124.40325,10.632,96.39,spanish_empire,pol:spanish_empire
+before,East Indies,120.86775,13.65325,32.72,spanish_empire,pol:spanish_empire
+before,British Isles,-5.20175,55.88825,121.71,england,pol:england
+before,East Indies,125.65725,9.8375,46.29,spanish_empire,pol:spanish_empire
+before,Mediterranean,27.53825,40.6035,114.66,ottoman,pol:ottoman
+before,British Isles,-6.686,56.57175,73.06,england,pol:england
+before,Caribbean,-65.5585,18.08675,134.19,spanish_empire,pol:spanish_empire
+before,East Indies,119.00625,-8.2355,154.01,sultanate_of_bima,pol:sultanate_of_bima
+before,East Indies,123.6975,11.22925,113.61,spanish_empire,pol:spanish_empire
