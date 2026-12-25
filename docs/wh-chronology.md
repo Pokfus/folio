@@ -1900,9 +1900,9 @@ wh-914: 15 September 1935; 14 November 1935
 wh-915: June 1935; 7 March 1936; 29 – 30 September 1938; 15 March 1939
 wh-916: 1 September 1939; 2 September 1945; 55; 75
 wh-917: 23 August 1939; 22 June 1941; 24 December 1989
-wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600
+wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600; 70,000
 wh-919: October 1938; 1940; December 1941
-wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 90,000
+wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 92,000; 100,000
 wh-921: 26 May; 4 June 1940; 338,226
 wh-922: 10 July; 31 October 1940; 449; 1,636
 wh-923: 7 September 1940; 14; 10; 11 May 1941; 43,685
