@@ -952,11 +952,11 @@ Filled batch by batch, from the source each row names.
 | Hungarian Revolution: began / neutrality declared / Soviet attack / general fighting ended | 23 October 1956 / 1 November 1956 / 4 November 1956 / 11 November 1956 CE | the UN Special Committee; the cabinet minutes; Kramer (`wh-958`) |
 | Berlin Wall: stood | 13 August 1961 – 9 November 1989 CE | Haubold-Stolle and Klausmeier; Hertle (`wh-959`) |
 | Cuban Revolution: Moncada / landing / Batista fled | 26 July 1953 / 2 December 1956 / 1 January 1959 CE | FIU chronology; Guevara; FRUS (`wh-960`) |
-| Cuban Missile Crisis: Soviet warheads (National Security Archive) / photographed / US "thirteen days" / quarantine ended | 4 October – 1 December 1962 CE / 14 October 1962 CE / 16 – 28 October 1962 CE / 20 November 1962 CE | the Archive; FRUS; the Kennedy Library (`wh-961`); the Washington count, Moscow seven hours ahead |
-| Space Race (usual start) | 4 October 1957 CE | the State Department's Office of the Historian (`wh-962`) |
-| Apollo 11: launched / landed / first step / splashdown | 16 July 1969, 13:32 UTC / 20 July 1969, 20:17 UTC / 21 July 1969, 02:56 UTC / 24 July 1969, 16:50 UTC | the Mission Report; NASA (`wh-963`); 20 July on the report's Eastern clock |
-| Vietnam War: US legal start / Tonkin vote / peace signed / fall of Saigon | 1 November 1955 / 7 August 1964 / 27 January 1973 / 30 April 1975 CE | the statute; the National Archives; the Agreement (`wh-964`); no single start date exists |
-| Prague Spring: Dubček elected / Action Programme / invasion / Moscow Protocol | January 1968 / 5 April 1968 / 20 – 21 August 1968 / 26 August 1968 CE | Kramer; the Programme; FRUS; the Czech Academy's edition (`wh-965`) |
+| Cuban Missile Crisis: sites photographed / the 13 days / quarantine announced – ended / US missiles out of Turkey / Soviet warheads in Cuba | 14 October 1962 CE / 16 – 28 October 1962 CE / 22 October – 20 November 1962 CE / April 1963 CE / 4 October – 1 December 1962 CE | Glaeser 2025; US Office of the Historian; National Security Archive BB 809; Washington dates (`wh-961`) |
+| Space Race: usual start / Gagarin / Moon landing (one end) / Apollo–Soyuz docking (the other end) | 4 October 1957 CE / 12 April 1961 CE / 20 July 1969 CE / 17 July 1975 CE | US Office of the Historian; Launius; Portree; Geppert 2025 (`wh-962`) |
+| Apollo 11: launched / landed / first step / splashdown | 16 July 1969, 13:32 UTC / 20 July 1969, 20:17 UTC / 21 July 1969, 02:56 UTC / 24 July 1969, 16:50 UTC | the Mission Report; Lunar Surface Journal; Launius (`wh-963`); 20 July by American time for the first step |
+| Vietnam War: American legal start / peace agreement / fall of Saigon | 1 November 1955 / 27 January 1973 / 30 April 1975 CE | 38 CFR § 3.2; Office of the Historian; Brown 2023 (`wh-964`); no single start date exists, the North’s turn to armed revolt is January 1959 |
+| Prague Spring: Dubček chosen / Action Programme / invasion / Husák replaces Dubček | 5 January 1968 / 5 April 1968 / 20 – 21 August 1968 / April 1969 CE | Poláčková and van Duin 2019; the Programme; Office of the Historian (`wh-965`) |
 | Détente (State Department span) / SALT I with the ABM Treaty / Helsinki Final Act | 1969 – 1979 / 26 May 1972 / 1 August 1975 CE | Office of the Historian; Peterson 2009; the Final Act (`wh-966`); other historians use late 1960s – early or late 1970s |
 | Great Leap Forward: campaign / famine | 1958 – 1960 / 1959 – 1961 (some count 1958 – 1962) CE | the 1981 resolution; Zhou 2016; Bianco 2016, 2021 (`wh-967`); announced January 1958, general line May 1958, reversed from winter 1960 |
 | Cultural Revolution: circular / deadliest phase / end | 16 May 1966 / 1968 – 1971 / October 1976 CE | the circular; the 1981 resolution; Walder 2014 (`wh-968`) |
@@ -1938,11 +1938,11 @@ wh-957: December 1963; 26 May 1972
 wh-958: 23 October 1956; 1 November 1956; 4 November 1956; 11 November 1956
 wh-959: 13 August 1961; 9 November 1989
 wh-960: 26 July 1953; 2 December 1956; 1 January 1959
-wh-961: 4; 1; 1962; 16; 28; 22; 20
-wh-962: 4; 1957; 12; 1961; 20; 1969; 17; 1975
-wh-963: 16; 1969; 20; 24
-wh-964: 1; 1955; 7; 1964; 30; 1975; 58,220
-wh-965: 1968; 5; 20; 21; 26
+wh-961: 14 October 1962; 16; 28; 22 October; 20 November 1962; April 1963
+wh-962: 4 October 1957; 12 April 1961; 20 July 1969; 17 July 1975
+wh-963: 16 July 1969; 20 July; 21 July 1969; 24 July 1969
+wh-964: 1 November 1955; 27 January 1973; 30 April 1975
+wh-965: 5 January 1968; 5 April 1968; 137
 wh-966: 1969; 1979; 26 May 1972; 1 August 1975
 wh-967: 1958; 1960; 1959; 1961; 15; 55
 wh-968: 16 May 1966; October 1976; 1968; 1971; 500,000; 8
