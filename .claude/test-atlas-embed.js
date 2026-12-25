@@ -254,7 +254,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     check("the board deals the day's five rounds", v2r.length === 5 && v2r.every((r) => r.n), JSON.stringify(v2r.map((r) => r.n)));
     check("the cartouche reads TODAY on a country round", (await page.textContent("#mapCartouche")) === "TODAY");
     check("a round opens with nothing picked: Guess and Clear are collapsed and the score is 0", (await page.isHidden("#mgConfirm")) && (await page.isHidden("#mgClear")) && (await page.textContent("#mgScore")) === "0 found");
-    const settleBoard = async () => { await page.waitForFunction(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h._finditApi.win(); return w && w.isSettled(); }, null, { timeout: 60000 }).catch(() => {}); await sleep(300); };
+    const settleBoard = async (boardPage = page) => { await boardPage.waitForFunction(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h._finditApi.win(); return w && w.isSettled(); }, null, { timeout: 60000 }).catch(() => {}); await sleep(300); };
     const viewTo = async (lon, lat, zoom) => { await sleep(1000); await page.evaluate(([a, b, z]) => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); h._finditApi.win().setView(a, b, z); }, [lon, lat, zoom]); await settleBoard(); };
     const tapCentre = async () => { const bx = await (await page.$("#fi2Board")).boundingBox(); await page.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2); await sleep(400); };
     const faces = await page.evaluate(() => window.ATLAS_CARD_FACES.layers.world);
@@ -311,7 +311,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     await rm.page.waitForFunction(() => { const m = document.querySelector("#mapGame"); return m && !m.hidden && document.querySelector("#findit2"); }, null, { timeout: 180000 });
     const rr = await rm.page.evaluate(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const a = h._finditApi, c = window.ATLAS_CARD_FACES.layers.world[a.rounds()[0].n]; return { lon: c[1], lat: c[2] }; });
     await rm.page.evaluate(([a, b]) => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); h._finditApi.win().setView(a, b, 1.8); }, [rr.lon, rr.lat]);
-    await sleep(2500);
+    await settleBoard(rm.page);   // The terrain may still be loading when the board first appears.
     const bx2 = await (await rm.page.$("#fi2Board")).boundingBox(); await rm.page.mouse.click(bx2.x + bx2.width / 2, bx2.y + bx2.height / 2); await sleep(400); await rm.page.click("#mgConfirm"); await sleep(120);
     const rv = await rm.page.evaluate(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h._finditApi.win(), c = window.ATLAS_CARD_FACES.layers.world[h._finditApi.rounds()[0].n]; return { lon: w.st.lon, lat: w.st.lat, tl: c[1], tb: c[2] }; });
     check("under reduced motion the reveal's fly is instant (the view is already at the answer 120 ms after the guess)", Math.abs(rv.lon - rv.tl) < 0.01 && Math.abs(rv.lat - rv.tb) < 0.01, JSON.stringify(rv));

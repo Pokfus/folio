@@ -1300,7 +1300,66 @@
     "us-879": ["White_movement"], "us-880": ["Gene", "New_York_City"],
     "us-867": ["Republic_of_China_(1912–1949)", "Senate", "Republic"], "us-882": ["Bernard_Montgomery"], "us-885": ["Dog"], "us-888": ["Anderson_shelter"],
     "us-886": ["New_York_City"], "us-891": ["Rice", "Savanna", "Mongolia"], "us-892": ["Homer", "White_movement"], "us-894": ["Leonidas_I", "Border_states_(American_Civil_War)", "Senate"], "us-895": ["John_Calvin"],
-    "us-806": ["Senate"], "us-826": ["Senate"], "us-829": ["Senate"], "us-862": ["Senate"], "us-868": ["Senate"], "us-869": ["Senate"], "us-898": ["Senate"]
+    "us-806": ["Senate"], "us-826": ["Senate"], "us-829": ["Senate"], "us-862": ["Senate"], "us-868": ["Senate"], "us-869": ["Senate"], "us-898": ["Senate"],
+    "us-903": ["Bernard_Montgomery", "Senate"],
+    "us-904": ["Senate", "White_movement"],
+    "us-905": ["Castle"],
+    "us-906": ["Council"],
+    "us-908": ["Common_sunflower"],
+    "us-909": ["Bernard_Montgomery", "Council"],
+    "us-910": ["Bernard_Montgomery"],
+    "us-911": ["Bernard_Montgomery", "Senate"],
+    "us-912": ["Senate", "Crusades"],
+    "us-913": ["Richmond", "Alexandria", "Ice"],
+    "us-914": ["White_movement"],
+    "us-915": ["Bernard_Montgomery"],
+    "us-917": ["Memorial_(society)", "Tribute"],
+    "us-918": ["Memorial_(society)", "White_movement"],
+    "us-919": ["Mississippian_culture"],
+    "us-920": ["Mississippian_culture", "Horace", "Jordan"],
+    "us-921": ["Senate", "Filibuster_(military)"],
+    "us-922": ["Bloody_Sunday_(1905)"],
+    "us-924": ["Pilgrims_(Plymouth_Colony)"],
+    "us-925": ["Isaac_Newton"],
+    "us-930": ["Latin"],
+    "us-931": ["United_Nations_Security_Council"],
+    "us-932": ["Senate"],
+    "us-933": ["Historiē"],
+    "us-935": ["Tian_(Chinese_religion)"],
+    "us-937": ["Medes"],
+    "us-941": ["Senate", "John_Smith_(explorer)"],
+    "us-945": ["Truth", "Memorial_(society)"],
+    "us-947": ["New_York_City"],
+    "us-948": ["Tian_(Chinese_religion)"],
+    "us-949": ["Memorial_(society)"],
+    "us-950": ["Memorial_(society)", "Maya_civilisation", "James_Watt"],
+    "us-954": ["Senate"],
+    "us-955": ["New_York_City"],
+    "us-956": ["Latin", "Crusades"],
+    "us-957": ["New_York_City"],
+    "us-958": ["Council"],
+    "us-960": ["Cat"],
+    "us-964": ["Senate"],
+    "us-966": ["Senate"],
+    "us-970": ["New_York_City"],
+    "us-971": ["Senate"],
+    "us-976": ["Senate"],
+    "us-978": ["Senate"],
+    "us-981": ["United_Nations_Security_Council"],
+    "us-982": ["Flint"],
+    "us-984": ["Hostis", "Tsar"],
+    "us-985": ["Senate"],
+    "us-986": ["Senate"],
+    "us-987": ["Senate"],
+    "us-988": ["Senate", "Maya_civilisation"],
+    "us-989": ["Senate"],
+    "us-991": ["Senate"],
+    "us-993": ["Medes"],
+    "us-994": ["Mass_deportation", "Senate"],
+    "us-995": ["Senate"],
+    "us-996": ["Senate"],
+    "us-997": ["Senate"],
+    "us-999": ["New_York_City"]
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
@@ -23576,6 +23635,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        `route()` are all covered by one line. `warofages` joins `admin`: the tab is hidden for everybody
        else (applyMode), but a hidden tab is not a guard — the address is typeable. */
     if (ADMIN_ROUTES.indexOf(name) >= 0 && !isAdmin()) name = "home";
+    // Reset on navigation only. Repainting an open editor must keep its section.
+    // PAGES.admin applies any explicit card, glossary or tab target after this.
+    if (name === "admin") { adminState.tab = "dashboard"; adminState.preview = false; }
     if (DORMANT_GAMES.indexOf(name) >= 0) name = "home";   // a dormant game's address is typeable too (see DAILY_GAMES)
     if (name !== "gamearchive") GAME_DAY = null;   // leaving the games archive leaves its sandbox (PAGES.gamearchive sets it again)
     /* THE FIRST SESSION ON A DECK ASKS HOW IT SHOULD BE DEALT (see PAGES.order). One choke point rather
@@ -45672,7 +45734,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (isDeck && !first && !newlyLearned) return "";
       const studied = learned + newlyLearned + learning + first;
       const title = adOwnTitle(e) || entryInfo(e).title;
-      const gain = [first ? "+" + first + " studied" : "", newlyLearned ? "+" + newlyLearned + " learned" : ""].filter(Boolean).join(" · ");
+      const gain = [
+        first ? "+" + first + " studied" : "",
+        newlyLearned ? '<span class="sc-learn-new">+' + newlyLearned + ' learned</span>' : "",
+      ].filter(Boolean).join(" · ");
       const parts = [
         ["learn", "Previously learned", learned],
         ["learn-new", "Learned this session", newlyLearned],
@@ -45692,7 +45757,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
       return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
-          (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
+          (gain ? ' <b class="sc-prog-gain">' + gain + "</b>" : "") + "</span></div>" +
         '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
     }
 
@@ -58540,7 +58605,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the CARD variant is pressed from inside a session, so the record is taken before route() clears it;
       // the plain one is pressed from the home page and has nothing to hold
       studyHold = cardId ? readStudySession() : null;
-      route("admin", cardId ? { card: cardId, tab: "cards" } : { tab: "cards" });
+      route("admin", cardId ? { card: cardId } : undefined);
     });
     document.body.appendChild(b);
   }
@@ -58593,33 +58658,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return arr; // "order" keeps natural order of appearance
   }
 
-  // tab: the Dashboard is where the editor OPENS (Aug 2026, on request) — a fresh session lands on the
-  // whole-site figures rather than in the middle of a deck. A session that was interrupted mid-edit still
-  // comes back to the card it was on; see restoreAdminUI, which exists because auto-save can live-reload
-  // the page between keystrokes.
+  // A cold load of #admin starts here. Later visits enter through route().
   const adminState = { tab: "dashboard", node: null, card: null, search: "", treeCollapsed: false, glossKey: null, glossTag: null, expanded: {}, selected: new Set(), sort: "order", glossSort: "az", lastSelId: null, preview: false };
   const CARD_I18N_LANGS = ["es", "fr", "de", "it", "nl", "ru", "ar", "zh", "ja"];   // the 9 site languages a card can carry (en = the base fields)
   const CARD_I18N_FIELDS = { question: 1, answer: 1, answerDate: 1, abstract: 1, answerText: 1 };   // translated per language; everything else is shared
-  // Remember where the editor was (open card / deck / tab / search / scroll) across FULL page reloads. Auto-save-to-files can make a
-  // file-watching dev server live-reload the page after every edit; without this you'd land back at the top of the deck each time.
+  // Keep the editor's working context without letting a previous section override the dashboard.
   const ADMIN_UI_KEY = "folio_admin_ui_v1";
   function loadAdminUI() { try { return JSON.parse(localStorage.getItem(ADMIN_UI_KEY)); } catch (e) { return null; } }
   let _adminUIT = 0;
   function saveAdminUINow() {
     const s = adminState, li = document.getElementById("adminListItems");
     if (li && li.clientHeight) s._scroll = li.scrollTop;   // keep the latest admin scroll cached, so a save fired from another page still has it
-    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ tab: s.tab, pane: s.pane, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, preview: !!s.preview, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
+    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ pane: s.pane, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
   }
   function saveAdminUI() { clearTimeout(_adminUIT); _adminUIT = setTimeout(saveAdminUINow, 200); }   // debounced; also flushed on pagehide below
   (function restoreAdminUI() {   // seed adminState from the last session (card/node validity is re-checked at render, once the tree is built)
     const u = loadAdminUI(); if (!u || typeof u !== "object") return;
-    // "accounts" is a retired tab (replaced by Feedback) — a session saved before that lands on Cards
-    if (typeof u.tab === "string" && u.tab !== "accounts") adminState.tab = u.tab;
     if (u.pane === "list" || u.pane === "editor") adminState.pane = u.pane;
     if (typeof u.search === "string") adminState.search = u.search;
     if (typeof u.sort === "string") adminState.sort = u.sort;
     if (typeof u.glossSort === "string") adminState.glossSort = u.glossSort;
-    if (typeof u.preview === "boolean") adminState.preview = u.preview;
     if (u.expanded && typeof u.expanded === "object") adminState.expanded = u.expanded;
     adminState.node = u.node != null ? u.node : null;
     adminState.card = u.card || null;
@@ -62346,11 +62404,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const b = root.querySelector("#fbTabBadge");
       if (b && n) { b.textContent = String(n); b.hidden = false; }
     });
-    // after a reload, restore the list scroll and bring the previously-open card / term back into view (so you don't have to
-    // re-browse to the card you were editing), and keep the saved scroll fresh as you browse.
+    // A previous list position belongs to the editor. Always show the dashboard from the top.
     requestAnimationFrame(() => {
       const li = root.querySelector("#adminListItems");
-      if (li && adminState._scroll) li.scrollTop = adminState._scroll;
+      if (li && adminState.tab !== "dashboard" && adminState._scroll) li.scrollTop = adminState._scroll;
       const esc2 = (v) => (window.CSS && CSS.escape ? CSS.escape(v) : String(v).replace(/["\\]/g, "\\$&"));
       const activeRow = root.querySelector(".admin-card-row.active") || (adminState.glossKey ? root.querySelector('[data-gkey="' + esc2(adminState.glossKey) + '"]') : null);
       if (activeRow) activeRow.scrollIntoView({ block: "center" });

@@ -31,6 +31,7 @@ const check=(name,ok,extra)=>{console.log((ok?"ok    ":"FAIL  ")+name+(extra?"  
 
 // 1) admin editor: open a card, confirm the live fields + auto-linked abstract render
 await p.goto("http://127.0.0.1:5603/#admin",{waitUntil:"load"});await p.waitForTimeout(1200);
+check("a fresh Admin visit opens the dashboard", await p.isVisible(".dsh-wrap"));
 // the editor opens on the Dashboard tab now — ask for Cards, as a reader would
 await p.evaluate(()=>{const t=document.querySelector('.admin-tab[data-atab="cards"]'); if(t) t.click();});
 await p.waitForTimeout(600);
@@ -93,6 +94,7 @@ check("popup nests further gloss links", !!g && g.nested>0, g?"nested="+g.nested
 
 // 3) Open an actual term and wait for the lazy fields.
 await p.goto("http://127.0.0.1:5603/#admin",{waitUntil:"load"});await p.waitForTimeout(1000);
+check("returning to Admin leaves the previous Cards section", await p.isVisible(".dsh-wrap"));
 await p.click('[data-atab="glossary"]');
 await p.locator(".gloss-row[data-gkey]").first().click();
 await p.waitForSelector("#adminGlossTitle",{timeout:60000});
@@ -102,16 +104,16 @@ check("glossary tab opens a term editor", await p.isVisible("#adminGlossTitle"))
       derived from the shipped files — exact, instant, no network. The People panel needs the account
       database and is covered where a session can be mocked; what is asserted here is that the panel exists
       and says plainly what row-level security will not let it count. */
-// A FRESH session: the remembered position has to be cleared in an init script, not by evaluate — the
-// editor flushes its live position over that key on pagehide, so a clear before the reload is undone by
-// the reload itself. And a reload, not a goto: a goto differing only in the #fragment is a same-document
-// navigation and the editor would keep whatever tab it is already on in memory (CLAUDE.md, Testing).
-await p.addInitScript(()=>{try{localStorage.removeItem("folio_admin_ui_v1");}catch(e){}});
+// Older versions saved the last tab and scroll offset on pagehide. Simulate that record on reload.
+await p.addInitScript(()=>localStorage.setItem("folio_admin_ui_v1",JSON.stringify({
+  tab:"glossary",pane:"editor",glossKey:"Archaeology",scroll:800
+})));
 await p.reload({waitUntil:"load"});await p.waitForTimeout(1600);
 const dash=await p.evaluate(()=>({
   first:(document.querySelector(".admin-tab")||{}).dataset.atab,
   active:(document.querySelector(".admin-tab.active")||{}).dataset.atab,
   wrap:!!document.querySelector(".dsh-wrap"),
+  scroll:document.querySelector("#adminListItems").scrollTop,
   cards:[...document.querySelectorAll(".dsh-card h3")].map(h=>h.textContent),
   cardCount:(document.querySelector(".dsh-tile b")||{}).textContent,
   real:(window.CARD_DATA||[]).length.toLocaleString("en"),
@@ -123,7 +125,7 @@ const dash=await p.evaluate(()=>({
     .map(c=>c.querySelectorAll(".dsh-tile").length)[0],
 }));
 check("Dashboard is the first tab", dash.first==="dashboard", dash.first);
-check("...and a fresh session opens on it", dash.active==="dashboard"&&dash.wrap, JSON.stringify(dash.active));
+check("...and a reload opens it at the top even with a saved editor", dash.active==="dashboard"&&dash.wrap&&dash.scroll===0, JSON.stringify([dash.active,dash.scroll]));
 check("...carrying the content panels", dash.cards.includes("Content")&&dash.cards.includes("Glossary")&&dash.cards.includes("Citations"), JSON.stringify(dash.cards));
 check("...counted from the real data", dash.cardCount===dash.real, dash.cardCount+" vs "+dash.real);
 check("...and inventing no figures before the database has answered", dash.peopleFigures===0, String(dash.peopleFigures));
@@ -157,6 +159,9 @@ await p.fill(".pool-search input","");
 await p.locator("[data-qopen]").first().click();
 check("the quote form fits the mobile pane", await p.isVisible("#qForm") && await p.locator("#adminListItems").evaluate(el=>el.scrollWidth<=el.clientWidth));
 await p.click("#qCancel");
+await p.click('.tabbar [data-route="home"]');
+await p.click("#admin-edit-fab");
+check("the phone's Admin button opens the dashboard after visiting Quotes", await p.isVisible(".dsh-wrap"));
 await p.setViewportSize(desktop);
 
 /* 5) ONE DECK PER CARD. The picker was checkboxes and a card could be cross-listed into any number of

@@ -27,8 +27,8 @@
      3  RELIEF IN THE CARD WINDOWS FOLLOWS THE ATLAS (the owner: "if relief is turned on in the personal Atlas, it should also be on in the Atlas windows, at the
         opacity the user set"): with the Atlas's saved layers saying relief on, a map card's window (geo-002) fetches the relief files and its land pixels carry the
         hillshade (they differ from the same window drawn with relief off); with it off nothing of the relief is requested and the two draws are the same; at strength
-        1 the shade is stronger than at 0.4; a window that is open when the setting changes (the `atlas2:layers` event the Atlas sends) redraws with relief; Find it
-        never fetches the relief, whatever the setting says.
+        1 the shade is stronger than at 0.4; a window that is open when the setting changes (the `atlas2:layers` event the Atlas sends) redraws with relief; both games
+        load relief and vegetation even with the Atlas relief switch off.
      4  A STATE HAS NO FILL (2026-10-18 c): at 276 CE over East Asia, relief on and off, light and night, every probed point inside a state reads exactly the present-day pixel of
         the same place (no state, nothing drawn over the land or the relief); every point under no state and no people reads 0.5 x it (see section 4's own comment).
    Before the change the states sampled to sixteen golden-angle hues, each people had a hue of its own, empty land was the land, and a window had no relief. */
@@ -207,7 +207,7 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     await ctx.close();
   }
 
-  sect("3) relief in a card window follows the Atlas's switch and strength; Find it never draws it");
+  sect("3) relief in a card window follows the Atlas's switch and strength; game boards load relief and vegetation independently");
   {
     const LAYERS = (on, strength) => `localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ relief: ${on}, strength: ${strength} }));`;
     const openCard = async (id, on, strength) => {
@@ -248,17 +248,21 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     const rLive = reliefReqs(fromLive);
     check(`an open window follows the switch: after the Atlas's layers event it fetched the relief (${rLive.length} requests) and ${(dLive.share * 100).toFixed(1)} % of its pixels changed`, rLive.length >= 4 && dLive.share > 0.1);
     await off1.ctx.close();
-    // Find it: never
-    {
+    for (const game of ["findit", "howfar"]) {
       const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
-      await ctx.addInitScript(TOURS + LAYERS(true, 1));
-      const page = await ctx.newPage(); const from = requests.length;
-      await page.goto(`http://127.0.0.1:${PORT}/#findit`, { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
-      await page.waitForFunction(() => { const m = document.querySelector("#mapGame"); return m && !m.hidden && document.querySelector("#findit2") && document.querySelector("#mgQ").textContent.length > 3; }, null, { timeout: 180000 }).catch(() => {});
-      await page.waitForFunction(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h && h._finditApi.win(); return w && w.isSettled(); }, null, { timeout: 60000 }).catch(() => {});
-      await sleep(1000);
-      const r = reliefReqs(from);
-      check(`Find it, with the Atlas's relief on: the board asks for none of the relief (${r.length} requests)`, r.length === 0, r.slice(0, 3).join(" "));
+      await ctx.addInitScript(TOURS + LAYERS(false, 0.7));
+      const page = await ctx.newPage();
+      await page.goto(`http://127.0.0.1:${PORT}/#${game}`, { waitUntil: "load" });
+      await page.waitForFunction((key) => {
+        const host = [...document.querySelectorAll("*")].find((e) => e[key]);
+        const board = host && host[key].win();
+        return board && board.isSettled();
+      }, "_" + game + "Api", { timeout: 180000 });
+      const layers = await page.evaluate(() => {
+        const { relief, biome } = AtlasEmbed.hub().ctl.view;
+        return { relief: relief.on, biome: biome.on };
+      });
+      check(`${game} draws relief and vegetation with Atlas relief off`, layers.relief && layers.biome, JSON.stringify(layers));
       await ctx.close();
     }
   }
