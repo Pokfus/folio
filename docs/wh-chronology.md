@@ -942,11 +942,11 @@ Filled batch by batch, from the source each row names.
 | Truman Doctrine: announced / law signed / Stalin tells the Yugoslavs to end the Greek rising | 12 March 1947 / 22 May 1947 / February 1948 CE | Truman’s address; Public Law 75; Horncastle 2016 (`wh-948`) |
 | Marshall Plan: proposed / Act signed / agency closed / last funds | 5 June 1947 / 3 April 1948 / end of 1951 / 30 June 1952 CE | Marshall’s speech; Public Law 472; CRS R45079 (`wh-949`) |
 | Berlin Blockade: blockade / airlift / Western currency | 24 June 1948 – 12 May 1949 / 26 June 1948 – 30 September 1949 / 20 June 1948 CE | Miller 1998; the four-power communiqué, FRUS (`wh-950`) |
-| NATO: signed / in force | 4 April 1949 / 24 August 1949 CE | the North Atlantic Treaty; Truman's address (`wh-951`) |
-| Warsaw Pact: signed / military cooperation ended / protocol signed | 14 May 1955 / 25 February 1991 / 1 July 1991 CE | the treaty; Czarnecka; the protocol (`wh-952`); the protocol took effect in 1993 by one page |
-| Chinese Communist Revolution (the party's account) | 1921 – 1949 CE | the 1981 resolution (`wh-953`) |
-| Mao Zedong: born / died | 1893 / 9 September 1976 CE | Snow; *Peking Review* (`wh-954`) |
-| Korean War: began / armistice | 25 June 1950 / 27 July 1953 CE | FRUS; the Armistice Agreement (`wh-955`); 24 June in Washington |
+| NATO: treaty signed / Article 5 invoked / 32nd member | 4 April 1949 / 12 September 2001 / 7 March 2024 CE | the North Atlantic Treaty; NATO member and Article 5 pages (`wh-951`) |
+| Warsaw Pact: signed / invasion of Czechoslovakia / Albania leaves / protocol ending the treaty signed | 14 May 1955 / 20–21 August 1968 / 12 September 1968 / 1 July 1991 CE | the treaty; Smaçi 2023; the protocol, in force from 18 February 1993 (`wh-952`) |
+| Chinese Communist Revolution: party founded / Nanchang rising / all-out civil war / People’s Republic proclaimed | 1921 / 1 August 1927 / summer 1946 / 1 October 1949 CE | the 1981 resolution; Hsu 2012; Bjorge 2003; the proclamation (`wh-953`) |
+| Mao Zedong: born / party leader / People’s Republic proclaimed / died | 26 December 1893 / January 1935 / 1 October 1949 / 9 September 1976 CE | Wylie; the 1981 resolution; *Peking Review* 1976 (`wh-954`) |
+| Korean War: began / China enters / armistice | 25 June 1950 / 19 October 1950 / 27 July 1953 CE | Matray 2012; Li in Blaxland and others 2020; the Armistice Agreement (`wh-955`); 24 June in Washington |
 | Nuclear arms race: Soviet A-bomb / US thermonuclear test / FAS peak / INF signed | 29 August 1949 / 1 November 1952 / 1986 / 8 December 1987 CE | the Department of Energy history; FAS (`wh-956`) |
 | Hungarian Revolution: began / neutrality declared / Soviet attack | 23 October 1956 / 1 November 1956 / 4 November 1956 CE | the UN Special Committee; the cabinet minutes (`wh-958`) |
 | Berlin Wall: ordered / stood | 12 August 1961 / 13 August 1961 – 9 November 1989 CE | the Council of Ministers' resolution; the Berlin Wall Foundation (`wh-959`) |
@@ -1927,11 +1927,11 @@ wh-947: 5 March 1946; 11 September 1989
 wh-948: 12 March 1947; 22 May 1947
 wh-949: 5 June 1947; 3 April 1948; 1952
 wh-950: 24 June 1948; 12 May 1949; 26 June 1948; 30 September 1949
-wh-951: 4; 1949; 24; 2001; 12
-wh-952: 14; 1955; 25; 1991; 1
-wh-953: 1921; 1949; 1935; 1
-wh-954: 26; 1893; 20; 1943; 9; 1976; 1; 1949
-wh-955: 25; 1950; 27; 1953; 36,576; 137,899
+wh-951: 4 April 1949; 12 September 2001; 7 March 2024; 32
+wh-952: 14 May 1955; 20 – 21 August 1968; 1 July 1991; 8
+wh-953: 1 August 1927; 1946; 1 October 1949; 1.2 million
+wh-954: 26 December 1893; January 1935; 1 October 1949; 9 September 1976
+wh-955: 25 June 1950; 19 October 1950; 27 July 1953; 3 million
 wh-956: 29; 1949; 1; 1952; 70,300; 1986; 8; 1987
 wh-957: 1963; 1969; 26; 1972
 wh-958: 23; 1956; 1; 4; 2,500; 3,000
