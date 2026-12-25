@@ -31295,11 +31295,12 @@
    "status": "ok"
   },
   "ru-052": {
-   "answer": "Dazhbog",
-   "title": "Dazhbog",
-   "url": "https://en.wikipedia.org/wiki/Dazhbog",
+   "answer": "Vladimir's pagan reform",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-053": {
    "answer": "Christianisation of Kievan Rus'",
@@ -31310,11 +31311,12 @@
    "from": "Christianisation of Kievan Rus'"
   },
   "ru-054": {
-   "answer": "Anna Porphyrogenita",
-   "title": "Anna Porphyrogenita",
-   "url": "https://en.wikipedia.org/wiki/Anna_Porphyrogenita",
+   "answer": "choice of faiths",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-055": {
    "answer": "Church of the Tithes",

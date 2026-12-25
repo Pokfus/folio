@@ -16730,7 +16730,9 @@ window.GLOSSARY = {
 "Rus'–Byzantine_wars": "",
 "Baptism_of_Olga": "",
 "Fall_of_Khazaria": "",
-"Sviatoslav's_invasion_of_Bulgaria": ""
+"Sviatoslav's_invasion_of_Bulgaria": "",
+"Vladimir's_pagan_reform": "",
+"Choice_of_faiths": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -19018,12 +19020,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sviatoslav_I": "c. 942 – 972 CE",
 "Anna_Porphyrogenita": "died between 1008 and 1011",
 "Boris_and_Gleb": "killed 1015",
-"Christianization_of_Kievan_Rus'": "988 or 989",
-"Church_of_the_Tithes": "989 – 996",
+"Christianization_of_Kievan_Rus'": "988 or 989 CE",
+"Church_of_the_Tithes": "989 – 996 CE",
 "Metropolis_of_Kyiv": "from c. 988",
 "Russkaya_Pravda": "11th – 12th centuries",
 "Saint_Sophia_Cathedral,_Kyiv": "founded 1037 or earlier",
-"Vladimir_the_Great": "c. 958 – 1015",
+"Vladimir_the_Great": "c. 956 – 1015",
 "Yaroslav_the_Wise": "c. 978 – 1054",
 "Birch_bark_manuscript": "11th – 15th century",
 "Church_Slavonic": "from the 9th century CE",
@@ -24933,7 +24935,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rus'–Byzantine_wars": "860 – 1043",
 "Baptism_of_Olga": "946, 955 or 957 CE, disputed",
 "Fall_of_Khazaria": "965 – 969 CE",
-"Sviatoslav's_invasion_of_Bulgaria": "967/968 – 971 CE"
+"Sviatoslav's_invasion_of_Bulgaria": "967/968 – 971 CE",
+"Vladimir's_pagan_reform": "980 – 988 CE, by the chronicle",
+"Choice_of_faiths": "set in 986 – 987 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27428,7 +27432,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Anna_Porphyrogenita": ["Anna of Byzantium"],
 "Boris_and_Gleb": ["Saints Boris and Gleb"],
 "Christianization_of_Kievan_Rus'": ["Christianisation of Kievan Rus'","baptism of Rus'"],
-"Church_of_the_Tithes": ["Desyatinnaya Church","Tithe Church"],
+"Church_of_the_Tithes": ["Desyatinnaya Church","Desiatynna Church","Tithe Church"],
 "Dazhbog": ["Dazhdbog","Dažbog"],
 "Metropolis_of_Kyiv": ["Metropolitanate of Kyiv","Metropolitanate of Kievan Rus'"],
 "Russkaya_Pravda": ["Russkaia Pravda","Pravda Russkaia"],
@@ -36555,7 +36559,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rus'–Byzantine_wars": ["Rus'–Byzantine wars","Rus'-Byzantine wars","Rus'–Byzantine war","Rus' raids on Constantinople","Russo-Byzantine wars"],
 "Baptism_of_Olga": ["baptism of Olga","Baptism of Olga","Olga's baptism"],
 "Fall_of_Khazaria": ["fall of Khazaria","Fall of Khazaria","fall of the Khazar khaganate"],
-"Sviatoslav's_invasion_of_Bulgaria": ["Sviatoslav's invasion of Bulgaria","Rus' invasion of Bulgaria","Svyatoslav's invasion of Bulgaria"]
+"Sviatoslav's_invasion_of_Bulgaria": ["Sviatoslav's invasion of Bulgaria","Rus' invasion of Bulgaria","Svyatoslav's invasion of Bulgaria"],
+"Vladimir's_pagan_reform": ["Vladimir's pagan reform","pagan reform of Vladimir","Vladimir's pantheon"],
+"Choice_of_faiths": ["choice of faiths","testing of the faiths","choice of faith"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53647,7 +53653,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Rus'–Byzantine_wars": ["war","history","kievan rus","byzantium","warfare","europe"],
 "Baptism_of_Olga": ["event","religion","history","kievan rus","christianity","byzantium"],
 "Fall_of_Khazaria": ["event","warfare","history","khazars","kievan rus"],
-"Sviatoslav's_invasion_of_Bulgaria": ["war","history","warfare","kievan rus","byzantium","bulgaria"]
+"Sviatoslav's_invasion_of_Bulgaria": ["war","history","warfare","kievan rus","byzantium","bulgaria"],
+"Vladimir's_pagan_reform": ["event","religion","politics","history","kievan rus"],
+"Choice_of_faiths": ["legend","religion","history","text","kievan rus"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
