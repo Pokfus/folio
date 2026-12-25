@@ -172,6 +172,19 @@
     "why": "the raw row leaves it 166.0 km outside"
    }
   ],
+  "pol:joseon|Beijing|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1645,
+      1645
+     ]
+    ],
+    "buildAddsKm": 3.5,
+    "why": "the raw row leaves it 671.9 km outside"
+   }
+  ],
   "pol:kanem_bornu|Kanem-Bornu|card": [
    {
     "cause": "source",
@@ -267,6 +280,22 @@
      ]
     ],
     "why": "the raw row leaves it 29.9 km outside"
+   }
+  ],
+  "pol:nepal_1800|Beijing|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1796,
+      1796
+     ],
+     [
+      1799,
+      1799
+     ]
+    ],
+    "why": "the raw row leaves it 2757.6 km outside"
    }
   ],
   "pol:northern_wei|Pingcheng|capital": [
@@ -467,10 +496,6 @@
      [
       224,
       224
-     ],
-     [
-      226,
-      226
      ]
     ],
     "why": "the raw row leaves it 347.7 km outside"
@@ -561,11 +586,15 @@
     "cause": "source",
     "years": [
      [
+      589,
+      589
+     ],
+     [
       711,
       711
      ]
     ],
-    "why": "the raw row leaves it 63.8 km outside"
+    "why": "the raw row leaves it 63.5 km outside"
    }
   ],
   "pol:vladimir_suzdal|Vladimir-Suzdal|card": [

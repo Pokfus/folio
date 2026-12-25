@@ -1,0 +1,1976 @@
+{
+ "map": {
+  "europe": {
+   "names": {
+    "lost": [
+     "cap:pol:portuguese_empire:Lisbon Lisbon",
+     "cap:pol:spanish_empire:Madrid Madrid",
+     "pol:spanish_empire SPANISH EMPIRE",
+     "reg:1159104115 MESOPOTAMIA",
+     "river:1159112177 Seine",
+     "river:1159116751 Douro",
+     "river:1159129677 Loire"
+    ],
+    "added": [
+     "cap:pol:ottoman:Constantinople Constantinople",
+     "cap:pol:portugal_1800:Lisbon Lisbon",
+     "cap:pol:spain_1800:Madrid Madrid",
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:hre_minor_states HOLY ROMAN EMPIRE MINOR STATES",
+     "pol:naples_1800 KINGDOM OF NAPLES",
+     "pol:papal_states PAPAL STATES",
+     "pol:qajar_persia QAJAR IRAN",
+     "pol:spain_1800 KINGDOM OF SPAIN",
+     "river:1159112275 Tigris"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [
+     "cap:pol:portuguese_empire:Lisbon Lisbon",
+     "cap:pol:spanish_empire:Madrid Madrid"
+    ],
+    "added": [
+     "cap:pol:ottoman:Constantinople Constantinople",
+     "cap:pol:portugal_1800:Lisbon Lisbon",
+     "cap:pol:spain_1800:Madrid Madrid"
+    ]
+   }
+  },
+  "britain": {
+   "names": {
+    "lost": [
+     "reg:1159103345 NORMANDY"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "britain-1801": {
+   "names": {
+    "lost": [
+     "pol:great_britain KINGDOM OF GREAT BRITAIN",
+     "pol:ireland_1800 KINGDOM OF IRELAND"
+    ],
+    "added": [
+     "pol:uk_1801 UNITED KINGDOM OF GREAT BRITAIN AND IRELAND",
+     "reg:1159104133 Great Britain"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "hre": {
+   "names": {
+    "lost": [
+     "reg:1159103099 ORE MOUNTAINS",
+     "reg:1159103345 NORMANDY"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "reg:1159103091 HARZ",
+     "reg:1159103093 VOSGES MOUNTAINS"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "italy": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE",
+     "reg:1159103081 BÖHMERWALD",
+     "reg:1159103095 SUDETES",
+     "reg:1159103307 GREAT HUNGARIAN PLAIN",
+     "reg:1159103939 APPENNINO LIGURE",
+     "river:1159113895 Mur",
+     "sea:1159118439 Ligurian Sea"
+    ],
+    "added": [
+     "pol:cispadane_republic CISPADANE REPUBLIC",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "pol:naples_1800 KINGDOM OF NAPLES",
+     "pol:papal_states PAPAL STATES",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caribbean": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "gulf": {
+   "names": {
+    "lost": [
+     "reg:1159103285 DASHT-E MARGO"
+    ],
+    "added": [
+     "pol:durrani_empire DURRANI EMPIRE",
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:omani_empire OMANI EMPIRE",
+     "pol:qajar_persia QAJAR IRAN",
+     "pol:yemeni_zaidi_state YEMENI ZAIDI STATE",
+     "reg:1730073417 HEJAZ MOUNTAINS"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "deccan": {
+   "names": {
+    "lost": [
+     "reg:1159103917 EASTERN GHATS",
+     "river:1159122683 Penner"
+    ],
+    "added": [
+     "pol:awadh AWADH",
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE",
+     "pol:omani_empire OMANI EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:khanate_of_khiva KHANATE OF KHIVA",
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus-1801": {
+   "names": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi",
+     "pol:georgia KINGDOM OF KARTLI-KAKHETI",
+     "reg:1730071999 STAVROPOL UPLAND"
+    ],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi"
+    ],
+    "added": []
+   }
+  },
+  "egypt": {
+   "names": {
+    "lost": [
+     "reg:1159103261 NEGEV",
+     "reg:1159103505 NILE DELTA",
+     "river:1159114369 Jordan"
+    ],
+    "added": [
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:french_republic FRENCH FIRST REPUBLIC"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "ceylon": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "indies": {
+   "names": {
+    "lost": [
+     "pol:batavian_republic BATAVIAN REPUBLIC",
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:cambodia_delta CAMBODIA",
+     "pol:spanish_overseas SPANISH COLONIES",
+     "pol:sultanate_of_malacca SULTANATE OF MALACCA",
+     "reg:1159103787 Java"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "usa": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:british_colonies_1800 BRITISH COLONIES",
+     "pol:spanish_overseas SPANISH COLONIES",
+     "reg:1730073629 MEXICAN PLATEAU"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "louisiana": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:french_louisiana FRENCH LOUISIANA",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "guinea": {
+   "names": {
+    "lost": [
+     "reg:1159103323 GOLD COAST"
+    ],
+    "added": [
+     "pol:bamana_empire BAMANA EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-venice": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE",
+     "river:1159115107 Rhône"
+    ],
+    "added": [
+     "pol:cispadane_republic CISPADANE REPUBLIC",
+     "pol:grand_duchy_of_tuscany GRAND DUCHY OF TUSCANY",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "pol:papal_states PAPAL STATES",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-malta": {
+   "names": {
+    "lost": [
+     "reg:1159103809 Sicily"
+    ],
+    "added": [
+     "pol:naples_1800 KINGDOM OF NAPLES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-edo": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-batavia": {
+   "names": {
+    "lost": [
+     "pol:batavian_republic BATAVIAN REPUBLIC"
+    ],
+    "added": [
+     "pol:dutch_indies_1800 DUTCH EAST INDIES",
+     "pol:sultanate_of_malacca SULTANATE OF MALACCA"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-cap": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:british_colonies_1800 BRITISH COLONIES",
+     "pol:saint_domingue SAINT-DOMINGUE",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-washington": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-mysore": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-tehran": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-calcutta": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  }
+ },
+ "full": {
+  "europe": {
+   "names": {
+    "lost": [
+     "cap:pol:portuguese_empire:Lisbon Lisbon",
+     "cap:pol:spanish_empire:Madrid Madrid",
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "cap:pol:portugal_1800:Lisbon Lisbon",
+     "cap:pol:spain_1800:Madrid Madrid",
+     "pol:qajar_persia QAJAR IRAN",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [
+     "cap:pol:portuguese_empire:Lisbon Lisbon",
+     "cap:pol:spanish_empire:Madrid Madrid"
+    ],
+    "added": [
+     "cap:pol:portugal_1800:Lisbon Lisbon",
+     "cap:pol:spain_1800:Madrid Madrid"
+    ]
+   }
+  },
+  "britain": {
+   "names": {
+    "lost": [
+     "pol:saxony_1800 ELECTORATE OF SAXONY",
+     "sea:1159116535 English Channel"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "river:1159112751 Elbe"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "britain-1801": {
+   "names": {
+    "lost": [
+     "pol:great_britain KINGDOM OF GREAT BRITAIN",
+     "pol:ireland_1800 KINGDOM OF IRELAND"
+    ],
+    "added": [
+     "pol:uk_1801 UNITED KINGDOM OF GREAT BRITAIN AND IRELAND",
+     "sea:1159115921 Sea of the Hebrides"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "hre": {
+   "names": {
+    "lost": [
+     "pol:saxony_1800 ELECTORATE OF SAXONY",
+     "reg:1159103243 MASSIF CENTRAL",
+     "river:1159112519 Rhine"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "reg:1159103095 SUDETES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "italy": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE",
+     "reg:1159103095 SUDETES",
+     "reg:1159103307 GREAT HUNGARIAN PLAIN",
+     "river:1159112519 Rhine",
+     "river:1159113895 Mur"
+    ],
+    "added": [
+     "pol:bavaria_1800 ELECTORATE OF BAVARIA",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caribbean": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "gulf": {
+   "names": {
+    "lost": [
+     "reg:1159103285 DASHT-E MARGO"
+    ],
+    "added": [
+     "pol:durrani_empire DURRANI EMPIRE",
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:omani_empire OMANI EMPIRE",
+     "pol:qajar_persia QAJAR IRAN",
+     "pol:yemeni_zaidi_state YEMENI ZAIDI STATE",
+     "reg:1730073417 HEJAZ MOUNTAINS"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "deccan": {
+   "names": {
+    "lost": [
+     "reg:1159103917 EASTERN GHATS",
+     "river:1159122683 Penner"
+    ],
+    "added": [
+     "pol:awadh AWADH",
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:khanate_of_khiva KHANATE OF KHIVA",
+     "pol:principality_of_mingrelia PRINCIPALITY OF MINGRELIA",
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus-1801": {
+   "names": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi",
+     "pol:georgia KINGDOM OF KARTLI-KAKHETI",
+     "reg:1730071999 STAVROPOL UPLAND"
+    ],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi"
+    ],
+    "added": []
+   }
+  },
+  "egypt": {
+   "names": {
+    "lost": [
+     "reg:1159103261 NEGEV"
+    ],
+    "added": [
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:french_republic FRENCH FIRST REPUBLIC"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "ceylon": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "indies": {
+   "names": {
+    "lost": [
+     "pol:batavian_republic BATAVIAN REPUBLIC",
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:cambodia_delta CAMBODIA",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "usa": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:british_colonies_1800 BRITISH COLONIES",
+     "pol:spanish_overseas SPANISH COLONIES",
+     "reg:1730073629 MEXICAN PLATEAU"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "louisiana": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:french_louisiana FRENCH LOUISIANA",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "guinea": {
+   "names": {
+    "lost": [
+     "reg:1159103323 GOLD COAST"
+    ],
+    "added": [
+     "pol:bamana_empire BAMANA EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-venice": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:cispadane_republic CISPADANE REPUBLIC",
+     "pol:grand_duchy_of_tuscany GRAND DUCHY OF TUSCANY",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "pol:papal_states PAPAL STATES",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-malta": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:naples_1800 KINGDOM OF NAPLES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-edo": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-batavia": {
+   "names": {
+    "lost": [
+     "pol:batavian_republic BATAVIAN REPUBLIC"
+    ],
+    "added": [
+     "pol:dutch_indies_1800 DUTCH EAST INDIES",
+     "pol:sultanate_of_malacca SULTANATE OF MALACCA"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-cap": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:british_colonies_1800 BRITISH COLONIES",
+     "pol:saint_domingue SAINT-DOMINGUE",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-washington": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-mysore": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-tehran": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-calcutta": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  }
+ },
+ "map-phone": {
+  "europe": {
+   "names": {
+    "lost": [
+     "pol:portuguese_empire PORTUGUESE EMPIRE",
+     "pol:spanish_empire SPANISH EMPIRE",
+     "pol:wallachia_1800 PRINCIPALITY OF WALLACHIA",
+     "river:1159115107 Rhône"
+    ],
+    "added": [
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:portugal_1800 KINGDOM OF PORTUGAL",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "britain": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:french_republic FRENCH FIRST REPUBLIC"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "britain-1801": {
+   "names": {
+    "lost": [
+     "pol:great_britain KINGDOM OF GREAT BRITAIN",
+     "pol:ireland_1800 KINGDOM OF IRELAND"
+    ],
+    "added": [
+     "pol:uk_1801 UNITED KINGDOM OF GREAT BRITAIN AND IRELAND"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "hre": {
+   "names": {
+    "lost": [
+     "pol:bavaria_1800 ELECTORATE OF BAVARIA",
+     "reg:1159103939 APPENNINO LIGURE",
+     "river:1159112751 Elbe",
+     "river:1159120541 Tiber",
+     "river:1159129685 Drava"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "pol:naples_1800 KINGDOM OF NAPLES",
+     "pol:papal_states PAPAL STATES",
+     "pol:saxony_1800 ELECTORATE OF SAXONY",
+     "river:1159122705 Weser"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "italy": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE",
+     "river:1159112751 Elbe",
+     "river:1159120541 Tiber",
+     "river:1159129685 Drava"
+    ],
+    "added": [
+     "pol:cispadane_republic CISPADANE REPUBLIC",
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "pol:naples_1800 KINGDOM OF NAPLES",
+     "pol:papal_states PAPAL STATES",
+     "pol:saxony_1800 ELECTORATE OF SAXONY",
+     "river:1159112201 Oder",
+     "river:1159122705 Weser"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caribbean": {
+   "names": {
+    "lost": [
+     "pol:portuguese_empire PORTUGUESE EMPIRE",
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "gulf": {
+   "names": {
+    "lost": [
+     "river:1159123947 Euphrates"
+    ],
+    "added": [
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:khanate_of_khiva KHANATE OF KHIVA",
+     "pol:qajar_persia QAJAR IRAN",
+     "pol:yemeni_zaidi_state YEMENI ZAIDI STATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "deccan": {
+   "names": {
+    "lost": [
+     "reg:1159103915 WESTERN GHATS",
+     "reg:1159104073 THAR DESERT",
+     "river:1159116095 Krishna",
+     "river:1159116821 Narmada",
+     "river:1159116961 Chenab",
+     "river:1159122493 Tapti",
+     "river:1159122683 Penner"
+    ],
+    "added": [
+     "pol:awadh AWADH",
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE",
+     "pol:durrani_empire DURRANI EMPIRE",
+     "pol:sikh_empire SIKH EMPIRE",
+     "river:1159113319 Godavari River"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus-1801": {
+   "names": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi",
+     "pol:georgia KINGDOM OF KARTLI-KAKHETI"
+    ],
+    "added": [
+     "pol:kingdom_of_imereti KINGDOM OF IMERETI"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi"
+    ],
+    "added": []
+   }
+  },
+  "egypt": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:french_republic FRENCH FIRST REPUBLIC"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "ceylon": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "indies": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:cambodia_delta CAMBODIA",
+     "pol:dutch_indies_1800 DUTCH EAST INDIES",
+     "pol:spanish_overseas SPANISH COLONIES",
+     "pol:tay_son_dynasty TÂY SƠN DYNASTY"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "usa": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "louisiana": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "guinea": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:bamana_empire BAMANA EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-venice": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:cispadane_republic CISPADANE REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:papal_states PAPAL STATES",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-malta": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:naples_1800 KINGDOM OF NAPLES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-edo": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-batavia": {
+   "names": {
+    "lost": [
+     "pol:batavian_republic BATAVIAN REPUBLIC"
+    ],
+    "added": [
+     "pol:dutch_indies_1800 DUTCH EAST INDIES",
+     "pol:sultanate_of_malacca SULTANATE OF MALACCA"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-cap": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:saint_domingue SAINT-DOMINGUE",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-washington": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-mysore": {
+   "names": {
+    "lost": [
+     "reg:1159103915 WESTERN GHATS"
+    ],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-tehran": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-calcutta": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  }
+ },
+ "full-phone": {
+  "europe": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:spain_1800 KINGDOM OF SPAIN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "britain": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:french_republic FRENCH FIRST REPUBLIC"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "britain-1801": {
+   "names": {
+    "lost": [
+     "pol:ireland_1800 KINGDOM OF IRELAND"
+    ],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "hre": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:hre_minor_states HOLY ROMAN EMPIRE MINOR STATES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "italy": {
+   "names": {
+    "lost": [
+     "river:1159112751 Elbe",
+     "river:1159129685 Drava"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:naples_1800 KINGDOM OF NAPLES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caribbean": {
+   "names": {
+    "lost": [
+     "pol:portuguese_empire PORTUGUESE EMPIRE",
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "gulf": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:first_saudi_state FIRST SAUDI STATE",
+     "pol:khanate_of_khiva KHANATE OF KHIVA",
+     "pol:qajar_persia QAJAR IRAN",
+     "pol:yemeni_zaidi_state YEMENI ZAIDI STATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "deccan": {
+   "names": {
+    "lost": [
+     "river:1159116095 Krishna",
+     "river:1159116961 Chenab",
+     "river:1159118227 Jhelum",
+     "river:1159122493 Tapti"
+    ],
+    "added": [
+     "pol:awadh AWADH",
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE",
+     "pol:durrani_empire DURRANI EMPIRE",
+     "pol:sikh_empire SIKH EMPIRE",
+     "river:1159115241 Sutlej"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "caucasus-1801": {
+   "names": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi",
+     "pol:georgia KINGDOM OF KARTLI-KAKHETI"
+    ],
+    "added": [
+     "pol:kingdom_of_imereti KINGDOM OF IMERETI"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [
+     "cap:pol:georgia:Tbilisi Tbilisi"
+    ],
+    "added": []
+   }
+  },
+  "egypt": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:french_republic FRENCH FIRST REPUBLIC"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "ceylon": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "indies": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:cambodia_delta CAMBODIA",
+     "pol:dutch_indies_1800 DUTCH EAST INDIES",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "usa": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "louisiana": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "guinea": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:bamana_empire BAMANA EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-venice": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:cispadane_republic CISPADANE REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:papal_states PAPAL STATES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-malta": {
+   "names": {
+    "lost": [
+     "reg:1159103809 Sicily"
+    ],
+    "added": [
+     "pol:naples_1800 KINGDOM OF NAPLES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-edo": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-batavia": {
+   "names": {
+    "lost": [
+     "pol:batavian_republic BATAVIAN REPUBLIC"
+    ],
+    "added": [
+     "pol:dutch_indies_1800 DUTCH EAST INDIES",
+     "pol:sultanate_of_malacca SULTANATE OF MALACCA"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-cap": {
+   "names": {
+    "lost": [
+     "pol:spanish_empire SPANISH EMPIRE"
+    ],
+    "added": [
+     "pol:saint_domingue SAINT-DOMINGUE",
+     "pol:spanish_overseas SPANISH COLONIES"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-washington": {
+   "names": {
+    "lost": [],
+    "added": []
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-mysore": {
+   "names": {
+    "lost": [
+     "reg:1159103915 WESTERN GHATS"
+    ],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE",
+     "pol:carnatic_sultanate CARNATIC SULTANATE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-tehran": {
+   "names": {
+    "lost": [],
+    "added": [
+     "pol:qajar_persia QAJAR IRAN"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  },
+  "z-calcutta": {
+   "names": {
+    "lost": [
+     "river:1159120977 Sapt"
+    ],
+    "added": [
+     "pol:british_empire_1800 BRITISH EMPIRE"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  }
+ },
+ "map-dark": {
+  "hre": {
+   "names": {
+    "lost": [
+     "reg:1159103099 ORE MOUNTAINS",
+     "reg:1159103345 NORMANDY"
+    ],
+    "added": [
+     "pol:electorate_of_hanover ELECTORATE OF HANOVER",
+     "pol:french_republic FRENCH FIRST REPUBLIC",
+     "pol:habsburg_1800 HABSBURG MONARCHY",
+     "pol:helvetic_republic HELVETIC REPUBLIC",
+     "pol:kingdom_of_sardinia KINGDOM OF SARDINIA",
+     "reg:1159103091 HARZ",
+     "reg:1159103093 VOSGES MOUNTAINS"
+    ]
+   },
+   "marks": {
+    "lost": [],
+    "added": []
+   },
+   "capitals": {
+    "lost": [],
+    "added": []
+   }
+  }
+ }
+}

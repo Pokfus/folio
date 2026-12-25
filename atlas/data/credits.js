@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-25T02:04:01.562Z",
+ "generated": "2026-12-25T06:53:48.791Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 695,
  "sources": [
@@ -220,6 +220,36 @@ window.ATLAS_CREDITS = {
        "date": "2026-12-19",
        "what": "Luxembourg, 1890–1914: Cliopatria's own Luxembourg ring, unchanged, drawn over its Netherlands row of 1871–1916 where the two overlap.",
        "doc": "docs/atlas-v2-border-audit.md §7"
+      },
+      {
+       "series": "dutch_indies_1800",
+       "date": "2026-12-24",
+       "what": "Dutch East Indies, 1800–1802. The colonial row takes precedence where the Batavian Republic also holds its land.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "french_india",
+       "date": "2026-12-24",
+       "what": "French India, 1800–1802. The colonial row takes precedence where the Consulate repeats its islands.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "great_britain",
+       "date": "2026-12-24",
+       "what": "Kingdom of Great Britain, 1799–1800. Leave the Irish polygon to the Kingdom of Ireland until the Union.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ireland_1800",
+       "date": "2026-12-24",
+       "what": "Kingdom of Ireland, 1799–1800. Use the complete polygon containing Dublin from the Great Britain row.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "russia_1800",
+       "date": "2026-12-24",
+       "what": "Russian Empire, 1801–1802. Add the entire eastern Georgian polygon of 1800–1802 after annexation.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],
      "files": [

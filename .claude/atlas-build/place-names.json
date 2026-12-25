@@ -24,6 +24,94 @@
    "name": "Serbia",
    "qid": "Q403",
    "evidence": "Wikidata Q403, English label \"Serbia\", and its English Wikipedia title \"Serbia\" (wiki-sitelinks.json); the gazetteer carries Natural Earth's long form \"Republic of Serbia\", the only present-day country so named on the map (owner's request, 2026-12-05). From 2006, the year the state took the name Republic of Serbia after Montenegro's independence: the present-day countries are named only in the present."
+  },
+  {
+   "id": "city:1159151609",
+   "from": 1603,
+   "to": 1867,
+   "name": "Edo",
+   "qid": "Q215646",
+   "evidence": "Edo was the shogunate’s seat from 1603. Wikidata Q1490 dates the end of 江戸 to 1868-09-03 and Q215646 gives its English spelling (SPARQL, CC0). English Wikipedia contributors, https://en.wikipedia.org/wiki/Edo (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151599",
+   "from": 1619,
+   "to": 1941,
+   "name": "Batavia",
+   "qid": "Q1199713",
+   "evidence": "Wikidata Q3630 names Batavia from 1619 (SPARQL, CC0). Limit this run to the years before the Japanese occupation and renaming in 1942. English Wikipedia contributors, https://en.wikipedia.org/wiki/Batavia,_Dutch_East_Indies (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159146363",
+   "from": 1670,
+   "to": 1803,
+   "name": "Cap-Français",
+   "qid": "Q216835",
+   "evidence": "The settlement bore the French name at its founding in 1670. Cover the colonial period through the last year before Haitian independence. English Wikipedia contributors, https://en.wikipedia.org/wiki/Cap-Ha%C3%AFtien (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151281",
+   "from": 1624,
+   "to": 1876,
+   "name": "Christiania",
+   "qid": "Q585",
+   "evidence": "Christian IV rebuilt the city after the 1624 fire. Government usage changed to Kristiania in 1877. English Wikipedia contributors, https://en.wikipedia.org/wiki/Oslo (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151281",
+   "from": 1877,
+   "to": 1924,
+   "name": "Kristiania",
+   "qid": "Q585",
+   "evidence": "Government spelling from 1877 until the change to Oslo in 1925. English Wikipedia contributors, https://en.wikipedia.org/wiki/Oslo (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151579",
+   "from": 1453,
+   "to": 1929,
+   "name": "Constantinople",
+   "qid": "Q406",
+   "evidence": "English usage during Ottoman rule and until Turkey urged use of the Turkish name abroad in 1930. The gazetteer row starts in 1453. English Wikipedia contributors, https://en.wikipedia.org/wiki/Constantinople (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151617",
+   "from": 1690,
+   "to": 2000,
+   "name": "Calcutta",
+   "qid": "Q1348",
+   "evidence": "English usage from the Company settlement of 1690 to the change of official name in 2001. English Wikipedia contributors, https://en.wikipedia.org/wiki/Kolkata (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151611",
+   "from": 1661,
+   "to": 1994,
+   "name": "Bombay",
+   "qid": "Q1156",
+   "evidence": "From the transfer to the English Crown in 1661 to the November 1995 change to Mumbai. Wikidata Q1156 also dates the change to 1995 (SPARQL, CC0). English Wikipedia contributors, https://en.wikipedia.org/wiki/Bombay (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151431",
+   "from": 1639,
+   "to": 1995,
+   "name": "Madras",
+   "qid": "Q1352",
+   "evidence": "The name was recorded in the 1639 lease. Chennai became official in July 1996 (also Wikidata Q1352, SPARQL, CC0). English Wikipedia contributors, https://en.wikipedia.org/wiki/Madras (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151253",
+   "from": 1698,
+   "to": 1861,
+   "name": "Gia Định",
+   "qid": "Q1854",
+   "evidence": "The Nguyễn name dates from 1698. Use the 1862 cession for the transition to the French colonial name. English Wikipedia contributors, https://en.wikipedia.org/wiki/Ho_Chi_Minh_City (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159151253",
+   "from": 1862,
+   "to": 1975,
+   "name": "Saigon",
+   "qid": "Q1854",
+   "evidence": "The city was ceded to France in 1862 and renamed in 1976. Wikidata Q1854 also records Sài Gòn until 1976-07-02 (SPARQL, CC0). English Wikipedia contributors, https://en.wikipedia.org/wiki/Ho_Chi_Minh_City (CC BY-SA 4.0, checked 2026-12-24)."
   }
  ]
 }

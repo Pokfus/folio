@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**292 seats** (117 capital statements, 175 card-place years) over the card-linked polities; **115 (polity, seat, step) rows fail**, which is **47 entries over 39 polities** once steps are merged into year intervals.
+**369 seats** (121 capital statements, 248 card-place years) over the card-linked polities; **118 (polity, seat, step) rows fail**, which is **49 entries over 41 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 46 | 111 |
+| source | 48 | 114 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -99,6 +99,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | han | Chang'an (capital, cnh-213) | 6 CE–9 CE | 763.8 | 763.8 | source | the raw row leaves it 763.8 km outside; the point lies in xin |
 | inca | Cusco (capital, wh-612) | 1440 CE–1449 CE, 1540 CE–1571 CE | 7.2–121.8 | 7.2 | source | the raw row leaves it 7.2 km outside; the point lies in spanish_empire |
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
+| joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
 | kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
@@ -106,6 +107,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | maratha | Maratha Empire (card, wh-707) | 1719 CE | 66.3 | 66.3 | source | the raw row leaves it 66.3 km outside; the point lies in mughal |
 | mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside |
 | mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside |
+| nepal_1800 | Beijing (card, wh-718) | 1796 CE, 1799 CE | 2757.6 | 2757.6 | source | the raw row leaves it 2757.6 km outside; the point lies in qing |
 | northern_wei | Pingcheng (capital, cnh-330) | 402 CE–533 CE | 48.7 | 48.7 | source | the raw row leaves it 48.7 km outside |
 | ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 27.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside; the point lies in uk_1920 |
 | ottoman | Didymoteicho (capital, wh-687) | 1361 CE–1363 CE | 67.6–107.4 | 67.6 | source | the raw row leaves it 111.5 km outside; the point lies in byzantium |
@@ -121,14 +123,14 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | rome | Rome (capital, rm-091) | 481 BCE–339 BCE, 407 CE–413 CE, 455 CE–457 CE | 2.8–23.6 | 2.8 | source | the raw row leaves it 2.8 km outside |
 | rus | Kyiv (capital, ru-036) | 1236 CE–1240 CE | 711.8 | 711.1 | source | the raw row leaves it 711.1 km outside |
 | safavid | Safavid Empire (card, wh-695) | 1736 CE | 758.4 | 758.4 | source | the raw row leaves it 758.4 km outside |
-| sasanian | Sasanian Empire (card, rm-553) | 224 CE, 226 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
+| sasanian | Sasanian Empire (card, rm-553) | 224 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
 | seleucid | Antioch (capital, gr-769) | 240 BCE–220 BCE | 25.2 | 25.2 | source | the raw row leaves it 25.2 km outside; the point lies in ptolemaic |
 | song_state | Song (card, cnh-157) | 639 BCE, 547 BCE, 287 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
 | songhai | Gao (capital, wh-572) | 1595 CE–1608 CE | 387.8–388.7 | 387.8 | source | the raw row leaves it 388.7 km outside |
 | spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
 | sumer | Sumer (card, wh-172) | 2005 BCE | 109.9 | 110.0 | source | the raw row leaves it 110.0 km outside |
-| visigoths | Visigothic Kingdom (card, rm-626) | 711 CE | 63.8 | 63.8 | source | the raw row leaves it 63.8 km outside |
+| visigoths | Visigothic Kingdom (card, rm-626) | 589 CE, 711 CE | 63.5–63.8 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in franks |
 | vladimir_suzdal | Vladimir-Suzdal (card, ru-079) | 1200 CE | 10.3 | 10.3 | source | the raw row leaves it 10.3 km outside; the point lies in rus |
 | western_jin | Jin dynasty (card, cnh-293) | 311 CE, 316 CE–317 CE | 125.5 | 125.9 | source | the raw row leaves it 125.9 km outside; the point lies in han_zhao |
 | yan | Yan (card, ko-056) | 301 BCE | 46.4 | 46.4 | source | the raw row leaves it 46.4 km outside |
@@ -477,6 +479,45 @@ bytes; `check-history.js`'s coarse-crossings base 1,148 → 2,433 (`docs/atlas-y
 
 The same audit added 72 series (3 linked: the Congo Free State, the British Raj, Qajar Iran; 69 unlinked) and raised `build-history.js`'s stop rule
 from 12 to 24 MB (`HIST_STOP_BYTES`, the owner). `history.bin` 11,296,500 → 11,623,512 bytes (`docs/atlas-year-audits/1900.md`).
+
+### 8.5 Ireland before the Union (1799–1800)
+
+In the [1800 audit](atlas-year-audits/1800.md) the owner chose the existing Irish polygon. Cliopatria v0.2.0 (CC BY 4.0)
+includes it in both Kingdom of Great Britain rows, 1799 and 1800–19. `ireland-before-union` selects the **one whole component**
+containing Dublin (6.26° W, 53.35° N) for `ireland_1800`. The two original coordinate arrays have separate SHA-256 pins.
+The build rejects a changed source, a point in a hole, a second match or an edge within 1 km. The only new line on the map is
+the existing coastline. The ordinary island rule still applies offshore.
+
+### 8.6 Great Britain before the Union (1799–1800)
+
+`britain-before-union` uses the complement of §8.5 on exactly the same two rows, with the same hashes and Dublin check.
+Malta stays with the 1800 row. From 1801 `uk_1801` uses the full source through 1819. Wikidata (CC0, SPARQL checked
+2026-12-24) dates the ends of Q161885 and Q215530 and the start of Q174193 to 1 January 1801. The Atlas shows 31 December.
+The row dates alone would miss this change entirely.
+
+### 8.7 Dutch East Indies (1800–02)
+
+`dutch-indies-1800` keeps all the Dutch East Indies components. The checked point is Batavia (106.82° E, 6.18° S).
+Where the Batavian Republic also holds a piece, the colonial row prevails. The Netherlands remains separately selectable.
+At 1800 the build resolves 164 pieces covering 188,920.38 km² after snapping to the coast. This precedence does not extend to
+the Sultanate of Bima. As in §8.5, the check pins the source array and requires a unique containing polygon and a 1 km margin.
+
+### 8.8 French India (1800–02)
+
+`french-india-1800` uses the same whole-row check on Réunion (55.53° E, 21.12° S), one of the islands Cliopatria
+puts in French India. That row prevails over the French Consulate on three pieces (4,379.84 km² at 1800).
+The two rules in §§8.7–8.8 assign duplicate land once, leaving the other neighbours' claims untouched. Both retain the
+source's grouping of possessions under a single name. Neither resolves the history of occupation within that group.
+
+### 8.9 Kartli-Kakheti (1801–02)
+
+`russia-kartli-1801` uses `derive.row` on Cliopatria's Kingdom of Georgia of 1800–02. The box 42–48° E, 40–44° N selects
+one complete ring, 36 vertices and 54,638.2 km². No box edge becomes a border. Tbilisi is 89.2 km inside. The Russian
+Empire's source row spans 1799–1802, so the build pins that entire row and checks applicability against each of its two
+steps. Only the second gains the ring (+54,616.2 km² before snapping). The Georgian series ends with 1800.
+Wikidata Q282475 (CC0) supplies the dated name from 1762 through 1800. The annexation year is 1801
+([Kingdom of Kartli-Kakheti](https://en.wikipedia.org/wiki/Kingdom_of_Kartli-Kakheti), English Wikipedia contributors,
+CC BY-SA 4.0, checked 2026-12-24). The owner approved this transfer. The western Georgian rows keep their own borders.
 
 ## 9. Islands with no owner (2026-12-06)
 

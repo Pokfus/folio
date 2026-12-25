@@ -161,7 +161,8 @@
   "Q80702": "Spanish Empire",
   "Q83618": "Maratha Empire",
   "Q173282": "Khazars",
-  "Q188712": "Empire of Japan"
+  "Q188712": "Empire of Japan",
+  "Q282475": "Kingdom of Kartli-Kakheti"
  },
  "statements": {
   "Q17427": [
@@ -1985,6 +1986,13 @@
     "item": "Q147909",
     "inc": "1908-01-01",
     "dis": "1946-09-15"
+   }
+  ],
+  "Kingdom of Kartli-Kakheti": [
+   {
+    "item": "Q282475",
+    "inc": "1762-01-01",
+    "dis": "1801-01-01"
    }
   ]
  }

@@ -352,12 +352,14 @@ for (const [key, p] of Object.entries(spec.polities)) {
     from = Math.max(from, Y0); to = Math.min(to, Y1);
     if (from > to) continue;
     // `exceptYears` [a, b] (2026-10-25): the series stands aside in those years for a series that draws the same ground more exactly (Spain alone in 1920, not the Spanish empire's composite)
-    if (p.exceptYears && from <= p.exceptYears[1] && to >= p.exceptYears[0]) {
-      if (from < p.exceptYears[0]) rows.push({ f, from, to: p.exceptYears[0] - 1, name });
-      if (to > p.exceptYears[1]) rows.push({ f, from: p.exceptYears[1] + 1, to, name });
-      continue;
+    // A series can stand aside more than once (Spain in 1800–02 and again in 1920).
+    const gaps = !p.exceptYears ? [] : Array.isArray(p.exceptYears[0]) ? p.exceptYears : [p.exceptYears];
+    for (const [a, b] of gaps) {
+      if (from > b || to < a) continue;
+      if (from < a) rows.push({ f, from, to: a - 1, name });
+      from = b + 1;
     }
-    rows.push({ f, from, to, name });
+    if (from <= to) rows.push({ f, from, to, name });
   }
   /* `rowsAt` (2026-10-25, the League of Nations' window on the borders of 1920): [from, to, rowYear?] — the series is drawn in [from, to] by its Cliopatria row
      alive in `rowYear` (default `from`). With no `years`, these are the series' only steps. A rowYear other than `from` BORROWS a later row for an earlier year,
@@ -430,7 +432,7 @@ for (const fx of ADD_FIXES) {
   fx.rowsUsed = []; fx.km2Added = []; fx.edgeM = Infinity;
 }
 for (const fx of GEOM_FIXES) {
-  if (fx.add) continue;
+  if (fx.add || fx.parts) continue;
   if (!spec.polities[fx.series] || !(spec.polities[fx.series].cliopatria || []).includes(fx.name)) throw new Error(`geometry-fixes.json: ${fx.series} has no Cliopatria row named "${fx.name}" in polity-spec.json`);
   const c = fx.check, km2 = ringKm2Deg(fx.ring), km2From = ringKm2Deg(fx.from), inside = ringHoldsDeg(fx.ring, c.point), edge = ringEdgeM(fx.ring, c.point);
   if (!inside || edge < c.minInsideM) throw new Error(`geometry-fixes.json: ${fx.series}: ${c.name} is ${inside ? "" : "NOT "}inside the corrected ring, ${(edge / 1000).toFixed(2)} km from its edge (at least ${c.minInsideM / 1000} km asked)`);
@@ -444,14 +446,32 @@ function prepareRow(s, r) {
   let rs = r.rings;
   if (!rs) {
     const g = r.f.geometry; let polys = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
-    const adds = ADD_FIXES.filter((x) => x.series === s.key && x.name === r.name && r.f.properties.FromYear <= x.years[1] && r.f.properties.ToYear >= x.years[0]);
+    // Whole components only. Select the unique polygon containing the check point, or retain
+    // all parts for an ownership correction. Never cut a polygon or modify the shared source.
+    for (const fx of GEOM_FIXES) {
+      if (!fx.parts || fx.series !== s.key || fx.name !== r.name) continue;
+      const P = r.f.properties, c = fx.check;
+      const sha = crypto.createHash("sha256").update(JSON.stringify(g.coordinates)).digest("hex");
+      if (fx.rows[P.FromYear + ".." + P.ToYear] !== sha || !["only", "except", "all"].includes(fx.parts))
+        throw new Error(fx.id + ": stale source geometry or unknown component rule");
+      const hits = polys.filter((p) => ringHoldsDeg(p[0], c.point) && !p.slice(1).some((h) => ringHoldsDeg(h, c.point)));
+      if (hits.length !== 1 || hits[0].some((ring) => ringEdgeM(ring, c.point) < c.minInsideM))
+        throw new Error(fx.id + ": expected one polygon enclosing " + c.name + " with the specified margin");
+      if (fx.parts !== "all") polys = polys.filter((p) => (p === hits[0]) === (fx.parts === "only"));
+      if (!polys.length || fx.over.some((k) => !spec.polities[k])) throw new Error(fx.id + ": empty selection or unknown neighbour");
+      r.over = fx.over;
+      fx.used++;
+    }
+    // A rowsAt step can start or end inside a source row (the annexation of Kartli-Kakheti).
+    // Check the step's dates but still pin the entire original row by its dates and hash.
+    const adds = ADD_FIXES.filter((x) => x.series === s.key && x.name === r.name && r.from <= x.years[1] && r.to >= x.years[0]);
     const nSrc = polys.length;   // the polygons from nSrc on are `add` rings: they always count FOR the row (rowRings' sign), never as a hole
     if (adds.length) {
       const P = r.f.properties, key = P.FromYear + ".." + P.ToYear, sha = crypto.createHash("sha256").update(JSON.stringify(g.coordinates)).digest("hex");
       const multiKm2 = (mp) => mp.reduce((t, poly) => t + poly.reduce((u, ring, i) => u + (i ? -1 : 1) * ringKm2Deg(ring.slice(0, -1)), 0), 0);
       let over = [];
       for (const fx of adds) {
-        if (P.FromYear < fx.years[0] || P.ToYear > fx.years[1]) throw new Error(`geometry-fixes.json: ${fx.id}: the row ${key} straddles the fix's years ${fx.years.join("..")}`);
+        if (r.from < fx.years[0] || r.to > fx.years[1]) throw new Error(`geometry-fixes.json: ${fx.id}: the row ${key} straddles the fix's years ${fx.years.join("..")}`);
         if (fx.rows[key] !== sha) throw new Error(`geometry-fixes.json: ${fx.id}: the source's row ${key} is no longer the geometry the fix was derived against (stale fix; run derive-awmc-fixes.js --write and read the result)`);
         /* the ring is APPENDED as one more part of the row, never unioned into it: the source's rows overlap themselves (the Empire's parts of 91–105 by 19,600 km²)
            and a boolean union would redraw the whole row by the even-odd rule. A row holds a point by the non-zero rule over its rings, a ring counting against only
@@ -471,7 +491,7 @@ function prepareRow(s, r) {
       }
       r.over = [...new Set(over)]; r.adds = adds.map((fx) => fx.id);
     }
-    const fx = GEOM_FIXES.find((x) => !x.add && x.series === s.key && x.name === r.name);
+    const fx = GEOM_FIXES.find((x) => !x.add && !x.parts && x.series === s.key && x.name === r.name);
     if (fx) {
       if (polys.length !== 1 || polys[0].length !== 1) throw new Error(`geometry-fixes.json: ${fx.series}: the row ${r.from}..${r.to} is not one ring (stale fix)`);
       const src = polys[0][0].slice(); if (src.length > 1 && src[0][0] === src[src.length - 1][0] && src[0][1] === src[src.length - 1][1]) src.pop();
@@ -1662,6 +1682,12 @@ if (!PACK) {   // a pack names no period capitals: its cards carry their own mar
   const byTitle = new Map();
   for (const s of keptSeries) { if (s.unlinked) continue;   // an unlinked state takes no card's capitals: it carries no card
     byTitle.set(s.label.toLowerCase(), s.key); for (const n of s.rows.map((r) => r.name)) byTitle.set(n.toLowerCase(), s.key); }
+  // An overseas component may carry the old composite name in the source. Keep its
+  // capital with the original series and, in the gap, the named home component.
+  for (const s of keptSeries) {
+    const parent = spec.polities[s.key]?.capitalFrom;
+    if (parent) byTitle.set(spec.polities[parent].label.toLowerCase(), parent);
+  }
   for (const [a, k] of Object.entries(ALIAS)) if (keptSeries.find((s) => s.key === k)) byTitle.set(a, k);
   const seen = new Set();
   const mapping = [];
@@ -1676,7 +1702,18 @@ if (!PACK) {   // a pack names no period capitals: its cards carry their own mar
       const from = Math.max(f0 == null ? span[0] : f0, span[0]), to = Math.min(t0r == null ? span[1] : t0r, span[1]);
       if (from > to) continue;
       const k = [key, name, from, to, lon, lat].join("|"); if (seen.has(k)) continue; seen.add(k);
-      cities.push({ entity: "pol:" + key, name, lon, lat, from, to, card });
+      const home = keptSeries.filter((x) => spec.polities[x.key]?.capitalFrom === key);
+      let start = from;
+      for (const x of home) for (const r of x.rows) {
+        const a = Math.max(start, r.from), b = Math.min(to, r.to);
+        if (a > b) continue;
+        if (s.rows.some((p) => p.from <= b && p.to >= a) || x.unlinked || !x.cards.includes(card))
+          throw new Error(x.key + ": a capital can only follow its card into a gap in " + key);
+        if (start < a) cities.push({ entity: "pol:" + key, name, lon, lat, from: start, to: a - 1, card });
+        cities.push({ entity: "pol:" + x.key, name, lon, lat, from: a, to: b, card });
+        start = b + 1;
+      }
+      if (start <= to) cities.push({ entity: "pol:" + key, name, lon, lat, from: start, to, card });
     }
   }
   cities.sort((a, b) => a.entity.localeCompare(b.entity) || a.from - b.from || a.name.localeCompare(b.name));
@@ -1698,7 +1735,7 @@ const same = (p, seg) => { const l = []; for (let L = 0; L + 1 < LOD_M.length; L
 const jpos = arcsOut.map((a) => (a.core ? { a: JPOS_OUT.get(a.va.join(",")) || same(a.va, a.core.segA), b: JPOS_OUT.get(a.vb.join(",")) || same(a.vb, a.core.segB) } : null));
 const sources = [clioSrc, coastSrc, adm0Src].map((s) => ({ id: s.id, name: s.name, version: s.version, url: s.url, licence: s.licence, licenceUrl: s.licenceUrl, attribution: s.attribution, retrieved: s.retrieved, sha256: s.sha256 }));
 // Folio's adaptations of Cliopatria's CC BY 4.0 rows (geometry-fixes.json): named here so the credits page, which reads only the files' headers, says so too
-if (GEOM_FIXES.length) sources[0].adaptations = GEOM_FIXES.map((fx) => ({ series: fx.series, date: fx.date, what: fx.what, doc: fx.add ? "docs/atlas-v2-border-audit.md §8" : "docs/atlas-v2-border-audit.md §7" }));
+if (GEOM_FIXES.length) sources[0].adaptations = GEOM_FIXES.map((fx) => ({ series: fx.series, date: fx.date, what: fx.what, doc: fx.add || fx.parts ? "docs/atlas-v2-border-audit.md §8" : "docs/atlas-v2-border-audit.md §7" }));
 // the retrieval date of the capitals: the day the generated state-capitals.js was last committed, frozen with the table (Phase 5 deleted the file; docs/atlas-v2-phase5-plan.md §4.6)
 const scRetrieved = FROZEN_CAPS.retrieved; if (!/^\d{4}-\d{2}-\d{2}$/.test(scRetrieved || "")) throw new Error("frozen/state-capitals.json has no retrieval date");
 sources.push({ id: SRC.wd, name: "Wikidata — the period capitals of the pilot polities (each state's P36 statements with their qualifiers, via state-capitals.js)", version: "state-capitals.js as committed", url: "https://www.wikidata.org/", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/", attribution: "Wikidata, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).", retrieved: scRetrieved });
@@ -1744,7 +1781,7 @@ for (const [key, p] of Object.entries(spec.polities)) { if (!p.cliopatria) conti
 const HIST_STOP_BYTES = 24e6;
 const perStep = bytes.length / Math.max(1, stepsOut.length), forecast = perStep * allSteps;
 const sourceSteps = allRows.length;
-report.result = { entities: entsOut.length, steps: stepsOut.length, sourceRows: sourceSteps, faces: facesOut.length, contestedFaces: facesOut.filter((f) => f.cls === CLS.CONTESTED).length, nestedFaces: facesOut.filter((f) => f.cls === CLS.NESTED).length, arcs: arcsOut.length, arcsCoastRef: arcsOut.filter((a) => a.core && a.kind === KIND.COAST).length, arcsBorderRef: arcsOut.filter((a) => a.core && a.kind === KIND.BORDER).length, arcsOwn: arcsOut.filter((a) => !a.core).length, ownVertices: arcsOut.filter((a) => !a.core).reduce((s, a) => s + a.own.length, 0), bytes: bytes.length, sha256: sha, snaps: log.summary(), d1: stat.d1, d1Capped: stat.d1Capped, d2Capped: stat.d2Capped, d3Capped: stat.d3Capped, d2: stat.d2, d3: stat.d3, runsDropped: stat.runsDropped, runsBorder: stat.runsBorder, crossings: stat.crossings, slivers: stat.slivers, sliverKm2: Math.round(stat.sliverKm2), geometryFixes: GEOM_FIXES.map((fx) => fx.add ? { id: fx.id, series: fx.series, name: fx.name, date: fx.date, rows: fx.used, rowsUsed: fx.rowsUsed, km2Added: fx.km2Added, insideM: Math.round(fx.edgeM), prevailsAll: stat.fixPrevails || 0, prevailsKm2All: Math.round(stat.fixPrevailsKm2 || 0) } : { series: fx.series, name: fx.name, date: fx.date, rows: fx.used, km2From: +fx.km2From.toFixed(1), km2: +fx.km2.toFixed(1), insideM: Math.round(fx.edgeM), prevails: stat.fixPrevails || 0, prevailsKm2: Math.round(stat.fixPrevailsKm2 || 0), d2Refused: stat.d2Fixed || 0 }), islands: { nearM: ISLAND_NEAR_M, minKm2: ISLAND_MIN_KM2, maxKm2: ISLAND_MAX_KM2, candidatesOverEpochs: stat.islandCandidates || 0, assignedOverEpochs: stat.islands || 0, km2OverEpochs: Math.round(stat.islandKm2 || 0), sharedOverEpochs: stat.islandsShared || 0, foreignOverEpochs: stat.islandsForeign || 0 }, unmappedGapPiecesOverEpochs: stat.unmappedPieces, unmappedGapKm2OverEpochs: Math.round(stat.unmappedKm2), continentRemainderPiecesOverEpochs: stat.remainderPieces || 0, refCut: stat.refCut || 0, series: keptSeries.map((s) => s.key), droppedSeries: droppedSeries.map((s) => s.key) };
+report.result = { entities: entsOut.length, steps: stepsOut.length, sourceRows: sourceSteps, faces: facesOut.length, contestedFaces: facesOut.filter((f) => f.cls === CLS.CONTESTED).length, nestedFaces: facesOut.filter((f) => f.cls === CLS.NESTED).length, arcs: arcsOut.length, arcsCoastRef: arcsOut.filter((a) => a.core && a.kind === KIND.COAST).length, arcsBorderRef: arcsOut.filter((a) => a.core && a.kind === KIND.BORDER).length, arcsOwn: arcsOut.filter((a) => !a.core).length, ownVertices: arcsOut.filter((a) => !a.core).reduce((s, a) => s + a.own.length, 0), bytes: bytes.length, sha256: sha, snaps: log.summary(), d1: stat.d1, d1Capped: stat.d1Capped, d2Capped: stat.d2Capped, d3Capped: stat.d3Capped, d2: stat.d2, d3: stat.d3, runsDropped: stat.runsDropped, runsBorder: stat.runsBorder, crossings: stat.crossings, slivers: stat.slivers, sliverKm2: Math.round(stat.sliverKm2), geometryFixes: GEOM_FIXES.map((fx) => fx.parts ? { id: fx.id, series: fx.series, parts: fx.parts, rows: fx.used } : fx.add ? { id: fx.id, series: fx.series, name: fx.name, date: fx.date, rows: fx.used, rowsUsed: fx.rowsUsed, km2Added: fx.km2Added, insideM: Math.round(fx.edgeM), prevailsAll: stat.fixPrevails || 0, prevailsKm2All: Math.round(stat.fixPrevailsKm2 || 0) } : { series: fx.series, name: fx.name, date: fx.date, rows: fx.used, km2From: +fx.km2From.toFixed(1), km2: +fx.km2.toFixed(1), insideM: Math.round(fx.edgeM), prevails: stat.fixPrevails || 0, prevailsKm2: Math.round(stat.fixPrevailsKm2 || 0), d2Refused: stat.d2Fixed || 0 }), islands: { nearM: ISLAND_NEAR_M, minKm2: ISLAND_MIN_KM2, maxKm2: ISLAND_MAX_KM2, candidatesOverEpochs: stat.islandCandidates || 0, assignedOverEpochs: stat.islands || 0, km2OverEpochs: Math.round(stat.islandKm2 || 0), sharedOverEpochs: stat.islandsShared || 0, foreignOverEpochs: stat.islandsForeign || 0 }, unmappedGapPiecesOverEpochs: stat.unmappedPieces, unmappedGapKm2OverEpochs: Math.round(stat.unmappedKm2), continentRemainderPiecesOverEpochs: stat.remainderPieces || 0, refCut: stat.refCut || 0, series: keptSeries.map((s) => s.key), droppedSeries: droppedSeries.map((s) => s.key) };
 { const pd = stat.pieceDist || []; const gaps = pd.filter((p) => p[0] === 0), overlaps = pd.filter((p) => p[0] > 1); const h = (vals) => { const bins = [1, 5, 20, 50, 120, 300, 1000, 5000, Infinity]; const out = {}; let lo = 0; for (const b of bins) { out[(b === Infinity ? "beyond" : lo + "–" + b) + " km²"] = vals.filter((v) => v >= lo && v < b).length; lo = b; } return out; }; report.pieces = { gapsByArea: h(gaps.map((p) => p[1])), overlapsByArea: h(overlaps.map((p) => p[1])), overlapsOver120: overlaps.filter((p) => p[1] >= 120).length, gapsOver120: gaps.filter((p) => p[1] >= 120).length }; console.log("gap pieces by area: " + JSON.stringify(report.pieces.gapsByArea)); console.log("overlap pieces by area: " + JSON.stringify(report.pieces.overlapsByArea)); }
 report.forecast = { bytesPerStep: Math.round(perStep), stepsPilot: stepsOut.length, sourceRowsPilot: sourceSteps, stepsAllSeries: allSteps, seriesWithRows: allNames, bytes: Math.round(forecast), mb: +(forecast / 1e6).toFixed(2), stop: forecast > HIST_STOP_BYTES };
 say(`forecast: ${Math.round(perStep)} bytes/step × ${allSteps} steps of every spec series = ${(forecast / 1e6).toFixed(2)} MB decimal${forecast > HIST_STOP_BYTES ? ` — OVER ${HIST_STOP_BYTES / 1e6} MB: STOP RULE` : ""}`);

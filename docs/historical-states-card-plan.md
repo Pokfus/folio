@@ -130,7 +130,7 @@ shape or year proves indefensible when its turn comes is deferred here with the 
 Within a deck, **by the area the Atlas draws, largest first**. The largest states of a period are the best known and
 the easiest shapes, so the first cards of every deck are the ones a new reader can already half-answer, and a deck
 grows harder as it goes; the rule is arithmetic, so nobody has to rank fame. The deck is the period of the MAP YEAR
-(the Qing are filed at 1794, in the early modern deck, though the dynasty lasted to 1912).
+(the Qing are filed at 1796, in the early modern deck, though the dynasty lasted to 1912).
 
 ## As written
 
@@ -428,7 +428,7 @@ Each deck: its running order (the id and the card's answer), then a table of eve
 
 | id | key | map year | area as drawn |
 |---|---|---|---|
-| `hs-501` | Qing Dynasty | 1794 | 12.47M km² |
+| `hs-501` | Qing Dynasty | 1796 | 12.47M km² |
 | `hs-502` | Ottoman Empire | 1595 | 4.27M km² |
 | `hs-503` | Mughal Empire | 1700 | 3.74M km² |
 | `hs-504` | Safavid Empire | 1512 | 2.84M km² |
