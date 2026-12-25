@@ -1466,9 +1466,20 @@
     "eg-965": ["Assur"], "eg-967": ["Greek_altar"], "eg-970": ["Taste"], "eg-979": ["Compass"], "eg-980": ["Akhet_(hieroglyph)"], "eg-987": ["Academy"],
     "eg-989": ["Cataracts_of_the_Nile"], "eg-997": ["Melting_pot"], "eg-1000": ["Earth_and_water"],
   };
+  /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
+     languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet). */
+  const GLOSS_OFF_CARD_IN = {
+    "in-004": ["Millet_(Ottoman_Empire)"], "in-012": ["Greek_altar"], "in-014": ["Greek_altar"], "in-024": ["Millet_(Ottoman_Empire)"],
+    "in-026": ["Shu_(Egyptian_god)"], "in-027": ["Greek_altar"], "in-028": ["Princely_state", "Council"], "in-030": ["Millet_(Ottoman_Empire)"],
+    "in-032": ["Red_Fort"], "in-037": ["Battle_of_Munda"], "in-044": ["Battle_of_Munda"], "in-045": ["Ghana"], "in-048": ["Porus", "Suda"],
+    "in-049": ["Porus", "Suda", "Kabul"], "in-050": ["Princely_state", "Kabul"], "in-063": ["Taste"], "in-066": ["Princely_state", "Porus"],
+    "in-070": ["Council"], "in-073": ["Greek_altar"], "in-075": ["Taste"], "in-076": ["Taste"], "in-083": ["Princely_state"],
+    "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda", "Council", "Wooden_wall_oracle"], "in-092": ["Oiran"],
+    "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-096": ["Puranas"], "in-097": ["Symposium", "Jain_literature", "Historiē"], "in-098": ["Maya_civilisation"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
