@@ -11111,6 +11111,9 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .sc-prog-t{font-weight:600; overflow-wrap:anywhere;}
 .sc-prog-n{font-family:var(--mono); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint);}
 .sc-prog-gain{color:var(--ochre); font-weight:600;}
+/* Darken the bar's green on light backgrounds for small text. */
+.sc-prog-gain .sc-learn-new{color:color-mix(in srgb,var(--segment) 55%,black);}
+.night .sc-prog-gain .sc-learn-new{color:var(--segment);}
 .sc-key{display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:10px; font-size:calc(12px * var(--fs)); color:var(--ink-soft);}
 .sc-key button{padding:0; border:0; background:none; color:inherit; font:inherit; display:inline-flex; align-items:center; gap:5px;}
 .sc-key button::before{content:""; width:10px; height:10px; background:var(--segment); border-radius:3px;}
@@ -11299,8 +11302,7 @@ body[data-theme="spark"] .oi{
 
 @media (max-width:640px){
   .games-sec .game-grid{grid-auto-rows:1fr; gap:10px;}
-  .games-sec button.game-tile, .games-sec .game-tile, body.night .games-sec button.game-tile, body.night .games-sec .game-tile,
-  .games-sec .game-tile.done, .games-sec .game-tile.won, body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
+  .games-sec button.game-tile, .games-sec .game-tile, body.night .games-sec button.game-tile, body.night .games-sec .game-tile{
     position:relative; overflow:hidden; min-height:calc(124px * var(--fs)); padding:16px 10px 14px; border-radius:18px;
     border:1px solid color-mix(in srgb, var(--gt-accent) 34%, var(--rule));
     background:

@@ -35,13 +35,19 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2155", released: "2026-12-25T00:02Z" };
+window.FOLIO_VERSION = { v: "1.2160", released: "2026-12-25T02:01Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-25",
-    t: "The Atlas in 1800",
+    t: "The United States collection, checked to the end",
     items: [
+      "Corrected the picture descriptions on two <b>World History</b> cards.",
+      "Corrected a distance on one <b>United States</b> card for readers who use miles.",
+      "Rechecked the last 100 <b>United States</b> cards, from civil rights to today, adding tables, 75 new pictures and what earlier versions left out.",
+      "On phones, completed tiles in <b>Daily games</b> now stay the same height in night mode.",
+      "The maps in <b>Find it</b> and <b>How far?</b> now show shaded relief and vegetation.",
+      "The session summary now shows newly learned cards in green so you can tell them apart from cards first studied.",
       "The <b>Atlas</b> now shows 122 states in 1800 and uses period names for 9 more cities.",
     ],
   },
@@ -62,7 +68,7 @@ window.CHANGELOG = [
       "Rechecked 300 <b>United States</b> cards, from emancipation to the Cold War and Jim Crow, adding tables, 196 new pictures and what earlier versions left out.",
       "Tables on some <b>United States</b> cards no longer show stray code around names.",
       "<b>Spark</b> is now the only theme, and chests still award artefacts until your collection is complete.",
-      "The <b>Admin</b> dashboard now searches cards and glossary terms, and phone editors open full screen with a way back to your results.",
+      "<b>Admin</b> now opens on the dashboard every time, with search for cards and glossary terms and full-screen editing on phones.",
     ],
   },
   {
