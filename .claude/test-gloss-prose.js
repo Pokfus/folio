@@ -1,0 +1,26 @@
+"use strict";
+const assert = require("node:assert/strict");
+const { inspect, check } = require("./gloss-prose");
+const { words } = require("./gloss-length");
+const fn = n => '<sup class="fn" data-fn="' + n + '"></sup>';
+const refs = ["one", "two"];
+const sample = [
+  "<b>Dr. J. R. Smith</b> lived c. 1900 CE.",
+  "He measured 3.14 metres (10.3 feet).",
+  "Did he name <i>S. fatalis</i>?",
+  "He wrote ‘No.’",
+  "It was 10<sup>3</sup> times larger.",
+  "This is too much."
+].map((s, i) => s + fn(i % 2 + 1));
+for (const n of [2, 3, 4, 5]) {
+  const html = sample.slice(0, n).join("  ");
+  assert.deepEqual(inspect(html, refs), { count: n, issues: [] });
+  check("valid", html, refs);
+}
+assert.throws(() => check("long", sample.join(" "), refs), /overFive/);
+assert.throws(() => check("missing", "First. Second." + fn(1) + fn(2), refs), /uncited/);
+assert.throws(() => check("bad", "Test." + fn(0) + fn(3), refs), /badRef, unused/);
+assert.throws(() => check("bad", 'Test.<sup class="fn" data-fn="x"></sup>', refs), /malformed/);
+assert.throws(() => check("short", "Test." + fn(1), ["one"]), /fewSources/);
+assert.equal(words("A <i>road</i> of 8 kilometres (5 miles)." + fn(2)), 5);
+console.log("Glossary prose checks passed");

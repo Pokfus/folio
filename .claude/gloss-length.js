@@ -15,15 +15,10 @@
  * is a script and not a `wc -w`.
  */
 "use strict";
-const path = require("path");
+const { sentences, MAX } = require("./gloss-prose.js");
 
 const WANT = 100, MARGIN = 0.1;
 const LO = Math.round(WANT * (1 - MARGIN)), HI = Math.round(WANT * (1 + MARGIN));
-
-global.window = {};
-require(path.join(__dirname, "..", "glossary.js"));
-const G = global.window.GLOSSARY || {};
-const TAGS = global.window.GLOSSARY_TAGS || {};
 
 /* An IMPERIAL conversion does not count, exactly as it does not on a card — the identical pattern lives in
    add-card.js and add-questions.js, and the rule is written down in CLAUDE.md ("THE WORD LIMITS DO NOT
@@ -65,11 +60,15 @@ function words(html) {
     .filter((w) => COUNTS_AS_WORD.test(w)).length;
 }
 
+module.exports = { words, LO, HI };
+if (require.main !== module) return;
+
+const { GLOSSARY: G, GLOSSARY_TAGS: TAGS } = require("./gloss-io.js").loadGlossary();
 const args = process.argv.slice(2);
 const tagArg = (args.find((a) => a.startsWith("--tag=")) || "").slice(6).toLowerCase();
 const only = args.includes("--over") ? "over" : args.includes("--under") ? "under" : args.includes("--list") ? "list" : "";
 
-let rows = Object.keys(G).map((k) => ({ k, n: words(G[k]), tag: (TAGS[k] || [])[0] || "—" }));
+let rows = Object.keys(G).map((k) => ({ k, n: words(G[k]), sentences: sentences(G[k]).length, tag: (TAGS[k] || [])[0] || "—" }));
 if (tagArg) rows = rows.filter((r) => r.tag === tagArg);
 rows.sort((a, b) => a.n - b.n || a.k.localeCompare(b.k));
 
@@ -77,6 +76,12 @@ const under = rows.filter((r) => r.n < LO);
 const over = rows.filter((r) => r.n > HI);
 const at = rows.length - under.length - over.length;
 
+const excess = rows.filter(r => r.sentences > MAX);
+if (args.includes("--sentences")) {
+  for (const r of excess) console.log(r.sentences, r.k);
+  console.log(excess.length + " over " + MAX + " sentences");
+  process.exit(excess.length ? 1 : 0);
+}
 if (only === "over" || only === "under" || only === "list") {
   const list = only === "over" ? over.slice().reverse() : only === "under" ? under : rows;
   list.forEach((r) => console.log(String(r.n).padStart(4) + "  " + r.k + "  [" + r.tag + "]"));
@@ -90,6 +95,7 @@ if (tagArg) console.log("scope: first tag = " + tagArg);
 console.log("");
 console.log("  terms      " + rows.length);
 console.log("  at the bar " + at + "   (" + (rows.length ? Math.round((at / rows.length) * 100) : 0) + "%)");
+console.log("  over " + MAX + " sentences " + excess.length);
 console.log("  under      " + under.length);
 console.log("  over       " + over.length);
 if (rows.length) {
