@@ -25,10 +25,10 @@ record’s extra fields before showing its form. Source and media statistics cou
 
 ## Admin → Dashboard (2026-09-11)
 
-- **Admin → Dashboard: Folio in numbers (Aug 2026, on request).** The editor's FIRST tab and the one a fresh
-session opens on (`adminState.tab` defaults to `"dashboard"`; a session interrupted mid-edit still comes back
-to the card it was on — `restoreAdminUI` exists because auto-save can live-reload the page between
-keystrokes, and losing that would be a worse regression than gaining this). It takes over the admin area the
+- **Admin → Dashboard.** Every ordinary visit and reload opens at the top of the dashboard.
+`route()` resets the section on navigation so a repaint can keep the current editor open.
+Explicit Edit buttons still take you straight to the selected card or glossary term.
+The dashboard takes over the admin area the
 way Feedback and Timeline do (`.dash-mode`, the same hide list). **Its tab is PURPLE and spans both columns
 of `.admin-tabs`** (Aug 2026, on request) — it is the only one of the five that describes the whole site
 rather than a kind of content, so it sits above the four as a header rather than beside them as a fifth
@@ -189,11 +189,9 @@ API (Chrome over `http://localhost`) then prunes the overlay + reloads. **"Auto-
 IndexedDB (`folio-fs`), and since `applyAdminEdits` is idempotent (created-card guard + set-based) the untouched overlay re-applies
 cleanly on reload. Chrome's write permission is per-session, so after a reload the toggle shows an amber **"reconnect"** state you
 click (a user gesture) to re-grant. Only works in real Chrome over localhost — not `file://` or the Claude Code preview webview.
-Because a file-watching dev server may **live-reload** the page after each auto-save, the editor **persists its position**
-(open card/deck/term, tab, search, sort, tree-expansion, list scroll) to `localStorage["folio_admin_ui_v1"]` (`saveAdminUI`, on
-every navigation + `pagehide`) and **restores it on load** (`restoreAdminUI` seeds `adminState`; `PAGES.admin` re-validates the
-saved card/node/term against the rebuilt tree and scrolls it back into view) — so a reload lands you back on the card you were
-editing instead of the top of the deck.
+`saveAdminUI` keeps the selected card, deck and term, search, sort, tree expansion and list position in
+`localStorage["folio_admin_ui_v1"]`. `restoreAdminUI` ignores the tab and preview flags from older versions.
+Even a reload triggered by a file watcher opens the dashboard. Edits live in the separate overlay.
 
 ## Save to the card files (2026-12-17, on request) — phase 1
 
