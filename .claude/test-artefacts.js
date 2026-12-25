@@ -214,6 +214,33 @@ function syntheticPool() {
     await spark.close();
   }
 
+  // Hold back the descriptions and pictures until after the chest has rolled its only possible find.
+  {
+    const cold = await browser.newPage({ viewport: { width: 820, height: 1180 }, reducedMotion: "reduce" });
+    const id = "great-isaiah-scroll";
+    const owned = require("./artefact-io.js").loadArtefacts().filter((a) => a.id !== id).map((a) => a.id);
+    await cold.addInitScript((ids) => {
+      localStorage.folio_v1 = JSON.stringify({ active: ["egypt"], chests: 1, artefacts: Object.fromEntries(ids.map((k) => [k, 1])) });
+    }, owned);
+    let release;
+    const held = new Promise((resolve) => { release = resolve; });
+    await cold.route((u) => !u.href.startsWith(base), (r) => r.abort());
+    await cold.route((u) => u.pathname === "/artefacts-extra.js", async (r) => { await held; await r.continue(); });
+    await cold.goto(base + "#home", { waitUntil: "domcontentloaded" });
+    await cold.click("#cbOpen");
+    await cold.click("#chestBtn");
+    check("a cold chest waits for the artefact details", await cold.isHidden("#chestReveal"));
+    release();
+    await cold.waitForSelector("#chestReveal .chest-name");
+    check("the first chest shows the selected artefact's illustration and description", await cold.evaluate(async (id) => {
+      const img = document.querySelector("#chestReveal .chest-art img");
+      if (!img || img.getAttribute("src") !== "artefacts/" + id + ".webp") return false;
+      await img.decode();
+      return img.naturalWidth > 0 && !!document.querySelector("#chestReveal .chest-lede")?.textContent;
+    }, id));
+    await cold.close();
+  }
+
   // The cover and reference photo have different sources, credits and zoom targets.
   {
     const illustrated = require("./artefact-io.js").loadArtefacts().filter((a) => a.illustration);

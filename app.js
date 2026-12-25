@@ -31813,7 +31813,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function settleChestItem(item) {
     if (item.kind !== "artefact") return item;
     const skip = {};
-    let cur = item;
+    // The roll may predate artefactExtra. Its ingest rebuilds the pool, so fetch the same find
+    // by id for both the picture preload and the reveal's description.
+    let cur = { kind: "artefact", artefact: ARTEFACT_BY_ID[item.artefact.id] || item.artefact };
     for (let i = 0; i < CHEST_IMG_TRIES; i++) {
       if (await preloadArtefactImage(cur.artefact)) return cur;
       skip[cur.artefact.id] = 1;
@@ -31849,7 +31851,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        appears rather than when the lid is tapped: the reader has to read the hint and reach for the
        chest, which is the whole of the head start this needs. The tap then awaits — a plate revealed
        with an empty description is the one outcome worth a spinner. */
-    ensureData("artefactExtra");
+    const details = ensureData("artefactExtra");
     const src = nextChestSrc(opts.src);
     const why = chestSrcLine(src);
     const ov = document.createElement("div");
@@ -31859,8 +31861,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        if it fails, a replacement tried) while the reader reads the hint, so the tap rarely waits on the network. The tap uses this roll. */
     const preItem = rollChestItem(src), nothingLeft = preItem.kind === "mark";
     let preSettled = null;
-    const preSettle = () => preSettled || (preSettled = (preItem.kind === "artefact" ? ensureData("artefactExtra") : Promise.resolve()).then(() => settleChestItem(preItem)));
-    if (preItem.kind === "artefact") setTimeout(() => { if (_chestClose === close) preSettle(); }, 0);
+    const preSettle = () => preSettled || (preSettled = settleChestItem(preItem));
+    // A failed download leaves the lid free to retry without caching an incomplete find.
+    if (preItem.kind === "artefact") details.then((ok) => { if (ok && _chestClose === close) preSettle(); });
     const many = bannerChestCount();
     ov.innerHTML =
       '<div class="chest-stage" role="dialog" aria-live="polite">' +
