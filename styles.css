@@ -11299,8 +11299,7 @@ body[data-theme="spark"] .oi{
 
 @media (max-width:640px){
   .games-sec .game-grid{grid-auto-rows:1fr; gap:10px;}
-  .games-sec button.game-tile, .games-sec .game-tile, body.night .games-sec button.game-tile, body.night .games-sec .game-tile,
-  .games-sec .game-tile.done, .games-sec .game-tile.won, body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
+  .games-sec button.game-tile, .games-sec .game-tile, body.night .games-sec button.game-tile, body.night .games-sec .game-tile{
     position:relative; overflow:hidden; min-height:calc(124px * var(--fs)); padding:16px 10px 14px; border-radius:18px;
     border:1px solid color-mix(in srgb, var(--gt-accent) 34%, var(--rule));
     background:
