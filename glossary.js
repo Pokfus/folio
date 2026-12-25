@@ -19051,9 +19051,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Andrey_Bogolyubsky": "c. 1111/1112 – 1174",
 "Church_of_the_Intercession_on_the_Nerl": "12th century",
 "Kingdom_of_Galicia–Volhynia": "1199 – 1340",
-"Principality_of_Chernigov": "from 1054",
-"Principality_of_Polotsk": "from 988",
-"Sack_of_Kiev_(1169)": "8 – 12 March 1169",
+"Principality_of_Chernigov": "11th – 14th centuries",
+"Principality_of_Polotsk": "10th century – c. 1307",
+"Sack_of_Kiev_(1169)": "12 March 1169",
 "The_Tale_of_Igor's_Campaign": "campaign 1185; first printed 1800",
 "Varangian_Guard": "9th – 11th century",
 "Vsevolod_the_Big_Nest": "1154 – 1212",
@@ -27454,7 +27454,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Andrey_Bogolyubsky": ["Andrei Bogolyubsky","Andrei Bogoliubsky","Bogolyubsky"],
 "All-Russian_nation": ["all-Russian nation"],
 "Cross-in-square": ["cross-in-square church","cross-in-square plan"],
-"Kingdom_of_Galicia–Volhynia": ["Galicia–Volhynia","Galicia-Volhynia","Galician–Volhynian principality","Galician-Volhynian principality"],
+"Kingdom_of_Galicia–Volhynia": ["Galicia–Volhynia","Galicia-Volhynia","Galician–Volhynian principality","Galician-Volhynian principality","Kingdom of Galicia–Volhynia"],
 "Sack_of_Kiev_(1169)": ["sack of Kyiv","sack of Kiev"],
 "The_Tale_of_Igor's_Campaign": ["Tale of Igor's Campaign","Lay of Igor's Campaign","Slovo o polku Igoreve"],
 "Sakhalin_Oblast": ["Sakhalin"],
@@ -36581,7 +36581,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Towns_of_Kievan_Rus'": ["towns of Kievan Rus'","towns of Rus'","Old Russian towns","Gardariki","Garðaríki"],
 "Slave_trade_in_Kievan_Rus'": ["slave trade in Kievan Rus'","slave trade of Rus'","Rus' slave trade","Kievan Rus' slave trade"],
 "Grivna": ["grivna","grivnas","grivny","hryvnia of Rus'"],
-"Rota_system": ["rota system","rota","lestvitsa system","ladder system"]
+"Rota_system": ["rota system","rota","lestvitsa system","ladder system"],
+"Vsevolod_the_Big_Nest": ["Vsevolod the Big Nest","Vsevolod III of Vladimir","Vsevolod Yurievich"],
+"Principality_of_Polotsk": ["Principality of Polotsk","Polotsk principality","Duchy of Polotsk"],
+"Principality_of_Chernigov": ["Principality of Chernigov","Chernihiv principality","Principality of Chernihiv"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -41157,7 +41160,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kingdom_of_Galicia–Volhynia": ["state","history","kievan rus","ukraine","europe"],
 "Principality_of_Chernigov": ["state","history","kievan rus","ukraine","europe"],
 "Principality_of_Polotsk": ["state","history","kievan rus","belarus","europe"],
-"Sack_of_Kiev_(1169)": ["event","warfare","history","kievan rus"],
+"Sack_of_Kiev_(1169)": ["event","battle","warfare","history","kievan rus"],
 "The_Tale_of_Igor's_Campaign": ["text","literature","history","kievan rus"],
 "Varangian_Guard": ["institution","warfare","history","byzantium"],
 "Vsevolod_the_Big_Nest": ["person","ruler","history","kievan rus","russia"],
