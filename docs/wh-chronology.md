@@ -922,11 +922,11 @@ Filled batch by batch, from the source each row names.
 | Nanjing Massacre: city fell / tribunal’s span | 13 December 1937 / 13 December 1937 – early February 1938 CE | the Tokyo judgment; Askew (`wh-928`) |
 | Attack on Pearl Harbor: fleet sailed / attacked | 26 November 1941 / 7 December 1941 CE (8 December in Japan) | the congressional inquiry; Morton (`wh-929`) |
 | Pacific War: began / Potsdam terms accepted / surrender signed | 7 December 1941 (8 December in Asia) / 14 August 1945 / 2 September 1945 CE | Morton; Frank; Avalon (`wh-930`) |
-| Battle of Midway: first contact / carriers hit / Yorktown sunk | 3 June 1942 / 4 June 1942 / 7 June 1942 CE | Nimitz's report; the National WWII Museum (`wh-931`) |
-| North African campaign: Italy invades Egypt / Rommel lands / Torch landings / last surrender | 13 September 1940 / 11 February 1941 / 8 November 1942 / 13 May 1943 CE | the National Army Museum; Alexander's despatch (`wh-932`) |
-| Second Battle of El Alamein | 23 October – 4 November 1942 CE | the National Army Museum; Alexander (`wh-933`) |
-| The Holocaust (Holocaust Museum's span) | 1933 – 1945 CE | the Holocaust Museum (`wh-934`) |
-| Auschwitz: first prisoners / gassing began / liberated | 14 June 1940 / March 1942 / 27 January 1945 CE | the Holocaust Museum, Key Dates (`wh-935`) |
+| Battle of Midway: battle / carriers hit / Yorktown sunk | 4 – 7 June 1942 / 4 June 1942 / 7 June 1942 CE (the first contact, with the invasion transports, was on 3 June) | Nimitz’s report; Cox, H-Gram 006; Judge 2011 (`wh-931`) |
+| North African campaign: Italy declares war / invades Egypt / Alamein won / last surrender | 10 June 1940 / 13 September 1940 / 4 November 1942 / 13 May 1943 CE (dated from the invasion of Egypt, as in `ww2-569`) | Playfair 1954; Hammond 2013; Alexander’s despatch; Howe 1957 (`wh-932`) |
+| Second Battle of El Alamein | 23 October – 4 November 1942 CE (some works count the pursuit, to 11 November) | the National Army Museum; Alexander’s despatch; O’Connor 2020 (`wh-933`) |
+| The Holocaust (persecution and murder; mass murder from June 1941) | 1933 – 1945 CE | the Holocaust Museum; Burzlaff 2026 on the narrower and wider spans (`wh-934`) |
+| Auschwitz: first prisoners / mass gassing at Birkenau / liberated | 14 June 1940 / March 1942 / 27 January 1945 CE | the Holocaust Museum; Dąbrowski 2020 (`wh-935`) |
 | Normandy landings: landings / campaign (Canadian War Museum) | 6 June 1944 / 6 June – 21 August 1944 CE | the National Army Museum; the Canadian War Museum (`wh-937`) |
 | Battle of the Bulge: began / Bastogne relieved / end (National WWII Museum) | 16 December 1944 / 26 December 1944 / 25 January 1945 CE | the National WWII Museum; Cole (`wh-938`) |
 | Battle of Berlin | 16 April – 2 May 1945 CE | Ziemke; the Holocaust Museum (`wh-939`) |
@@ -1905,10 +1905,10 @@ wh-927: 7 July 1937; 2 September 1945; 14; 20; 95.4
 wh-928: 13; 1937; 1938; 200,000; 300,000; 20,000
 wh-929: 7; 1941; 2,403; 1,177
 wh-930: 7 December 1941; June 1942; 2 September 1945; 3; 21
-wh-931: 3; 7; 1942
-wh-932: 1940; 1942; 13; 1943
-wh-933: 23; 4; 1942; 190,000; 116,000
-wh-934: 1933; 1945; 20; 1942; 6
+wh-931: 7 June 1942
+wh-932: 13 September 1940; 13 May 1943
+wh-933: 23 October; 4 November 1942; 13,500
+wh-934: 1933; 1941; 1945; 6
 wh-935: 14; 1940; 1942; 27; 1945; 1.1
 wh-936: 1943
 wh-937: 6; 1944; 10,300; 4,436
