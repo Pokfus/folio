@@ -17372,7 +17372,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indus_script": "c. 2600 – 1900 BCE",
 "Indus_urban_planning": "c. 2600 – 1900 BCE",
 "Dholavira": "c. 3000 – 1500 BCE",
-"Lothal": "c. 2450 – 1700 BCE",
+"Lothal": "c. 2400 – 1600 BCE",
 "Decline_of_the_Indus_civilisation": "c. 1900 – 1300 BCE",
 "Indo-Aryan_migrations": "c. 2100 – 1500 BCE",
 "Vedic_period": "c. 1500 – 500 BCE",
@@ -24939,7 +24939,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "War_on_drugs": "1971–present",
 "War_on_terror": "from 2001",
 "Political_polarization_in_the_United_States": "late 1970s–present",
-"American_exceptionalism": "1630–present"
+"American_exceptionalism": "1630–present",
+"Rakhigarhi": "c. 2600 – 1900 BCE",
+"Kalibangan": "c. 2600 – 1900 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
