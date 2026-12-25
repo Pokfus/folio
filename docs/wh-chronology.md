@@ -917,11 +917,11 @@ Filled batch by batch, from the source each row names.
 | The Blitz: began / Coventry raid / worst raid on London | 7 September 1940 / 14 November 1940 / 10 – 11 May 1941 CE | the RAF Museum; Collier (`wh-923`) |
 | Operation Barbarossa: Directive 21 / launched / Soviet counter-attack | 18 December 1940 / 22 June 1941 / 6 December 1941 CE | Hitler's directive; the Holocaust Museum (`wh-924`) |
 | Siege of Leningrad: besieged / corridor opened | 8 September 1941 – 27 January 1944 / January 1943 CE | Bidlack; Ziemke (`wh-925`) |
-| Battle of Stalingrad: start (Soviet) / city bombed / encircled / surrendered | 17 July 1942 / 23 August 1942 / 19 – 23 November 1942 / 31 January – 2 February 1943 CE | Ziemke; Siegelbaum (`wh-926`) |
-| Second Sino-Japanese War: began / Tribunal's start / ended | 7 July 1937 / 18 September 1931 / 2 September 1945 CE | the Tokyo judgment; Reed (`wh-927`) |
-| Nanjing Massacre: city fell / tribunal's span / Kasahara's span | 13 December 1937 / 13 December 1937 – early February 1938 / 4 December 1937 – 28 March 1938 CE | the Tokyo judgment; Yoshida (`wh-928`) |
-| Attack on Pearl Harbor: fleet sailed / attacked | 26 November 1941 / 7 December 1941 CE | the Strategic Bombing Survey; Matloff (`wh-929`) |
-| Pacific War: began (Tokyo's date) / Potsdam terms accepted / surrender signed | 8 December 1941 / 14 August 1945 / 2 September 1945 CE | JACAR; Avalon (`wh-930`) |
+| Battle of Stalingrad: start (Soviet) / city bombed / encircled / surrendered | 17 July 1942 / 23 August 1942 / 19 – 23 November 1942 / 31 January – 2 February 1943 CE | Ziemke; Bondarenko; Deutsches Historisches Museum (`wh-926`) |
+| Second Sino-Japanese War: began / Tribunal’s start / ended | 7 July 1937 / 18 September 1931 / 2 September 1945 CE | the Tokyo judgment; Reed; Matson (`wh-927`) |
+| Nanjing Massacre: city fell / tribunal’s span | 13 December 1937 / 13 December 1937 – early February 1938 CE | the Tokyo judgment; Askew (`wh-928`) |
+| Attack on Pearl Harbor: fleet sailed / attacked | 26 November 1941 / 7 December 1941 CE (8 December in Japan) | the congressional inquiry; Morton (`wh-929`) |
+| Pacific War: began / Potsdam terms accepted / surrender signed | 7 December 1941 (8 December in Asia) / 14 August 1945 / 2 September 1945 CE | Morton; Frank; Avalon (`wh-930`) |
 | Battle of Midway: first contact / carriers hit / Yorktown sunk | 3 June 1942 / 4 June 1942 / 7 June 1942 CE | Nimitz's report; the National WWII Museum (`wh-931`) |
 | North African campaign: Italy invades Egypt / Rommel lands / Torch landings / last surrender | 13 September 1940 / 11 February 1941 / 8 November 1942 / 13 May 1943 CE | the National Army Museum; Alexander's despatch (`wh-932`) |
 | Second Battle of El Alamein | 23 October – 4 November 1942 CE | the National Army Museum; Alexander (`wh-933`) |
@@ -1900,11 +1900,11 @@ wh-922: 10; 31; 1940; 449
 wh-923: 7; 1940; 14; 23,767; 19,918; 1941; 16
 wh-924: 18; 1940; 22; 1941; 6; 3
 wh-925: 8; 1941; 27; 1944; 632,253; 1
-wh-926: 17; 1942; 2; 1943; 220,000; 300,000
-wh-927: 7; 1937; 2; 1945; 14
-wh-928: 13; 1937; 1938; 100,000; 300,000; 20,000
-wh-929: 7; 1941; 2,402
-wh-930: 8; 1941; 1942; 2; 1945
+wh-926: 17; 1942; 2; 1943; 400,000; 91,000
+wh-927: 7 July 1937; 2 September 1945; 14; 20; 95.4
+wh-928: 13; 1937; 1938; 200,000; 300,000; 20,000
+wh-929: 7; 1941; 2,403; 1,177
+wh-930: 7 December 1941; June 1942; 2 September 1945; 3; 21
 wh-931: 3; 7; 1942
 wh-932: 1940; 1942; 13; 1943
 wh-933: 23; 4; 1942; 190,000; 116,000
