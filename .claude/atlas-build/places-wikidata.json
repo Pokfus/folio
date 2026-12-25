@@ -98009,6 +98009,63 @@
    ],
    "label": "Arbon",
    "title": "Arbon"
+  },
+  "Q3708916": {
+   "coord": [
+    23.719,
+    37.9786
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Dipylon",
+   "title": "Dipylon"
+  },
+  "Q3820171": {
+   "coord": [
+    45.45,
+    33.8833
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Choga Mami",
+   "title": "Choga Mami"
+  },
+  "Q3117102": {
+   "coord": [
+    4.7714,
+    44.4696
+   ],
+   "classes": [
+    "Q35509",
+    "Q1149405"
+   ],
+   "label": "Mandrin cave",
+   "title": "Mandrin Cave"
+  },
+  "Q2037692": {
+   "coord": [
+    34.63,
+    30.88
+   ],
+   "classes": [
+    "Q839954",
+    "Q1814183"
+   ],
+   "label": "Shivta",
+   "title": "Shivta"
+  },
+  "Q638763": {
+   "coord": [
+    -4.7736,
+    51.9467
+   ],
+   "classes": [
+    "Q46831"
+   ],
+   "label": "Preseli Hills",
+   "title": "Preseli Mountains"
   }
  },
  "links": {
