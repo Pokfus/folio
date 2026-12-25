@@ -6,17 +6,29 @@
 > is fetched by every visitor). The Atlas's content comes from generated files (`docs/atlas.md` §3), not from the editor. Everything below that names the Timeline tab describes the removed v1 editor.
 
 
-**Read this before adding a tab to the admin area or a figure to the Dashboard.** `CLAUDE.md`'s "How the
-app is wired" carries the rules each tab is held to — the ≤860px panel-cap exception list, the pair of
-colour rules every `data-atab` needs, and what the database may and may not be asked. This file carries
-the accounts behind them, moved out of CLAUDE.md verbatim.
+## Navigation and editing on phones (2026-12-24)
+
+`ADMIN_SECTIONS` supplies the desktop navigation and the **Sections** menu. Each section has an
+`adminIcon` and an accent colour for its resting and active states. Cards and Glossary share the
+resizable deck or tag tree, results and editor. At 960px and below, `adminPane` shows one at a time.
+Back returns to the mounted results with the search and selection intact. Open the deck or tag
+selector to reach the tree and its project controls. The other sections use the full available height.
+The old 300px cap and its exceptions, described in the history below, have been removed.
+
+In the card editor, tap text on a phone, double-click on desktop or focus the field and press Enter.
+Links and footnotes keep their own tap actions. Expand **Card details** for metadata. The same fields,
+preview, save handlers and local overlay serve both layouts.
+
+Dashboard search uses card answers, IDs and glossary titles and keys. The editor waits for the selected
+record’s extra fields before showing its form. Source and media statistics count only loaded records.
+**Load full statistics** requests the remaining card, glossary and Atlas data on demand.
 
 ## Admin → Dashboard (2026-09-11)
 
-- **Admin → Dashboard: Folio in numbers (Aug 2026, on request).** The editor's FIRST tab and the one a fresh
-session opens on (`adminState.tab` defaults to `"dashboard"`; a session interrupted mid-edit still comes back
-to the card it was on — `restoreAdminUI` exists because auto-save can live-reload the page between
-keystrokes, and losing that would be a worse regression than gaining this). It takes over the admin area the
+- **Admin → Dashboard.** Every ordinary visit and reload opens at the top of the dashboard.
+`route()` resets the section on navigation so a repaint can keep the current editor open.
+Explicit Edit buttons still take you straight to the selected card or glossary term.
+The dashboard takes over the admin area the
 way Feedback and Timeline do (`.dash-mode`, the same hide list). **Its tab is PURPLE and spans both columns
 of `.admin-tabs`** (Aug 2026, on request) — it is the only one of the five that describes the whole site
 rather than a kind of content, so it sits above the four as a header rather than beside them as a fifth
@@ -54,8 +66,7 @@ browser language, both labelled as such and neither sent anywhere.
 
 ## Admin → Quotes, and the two rules every later tab is held to (2026-09-11)
 
-**Read this before adding a tab to the admin area.** CLAUDE.md keeps both rules — lift the ≤860px panel cap
-and give the tab a colour pair. This is the bullet as it stood there, with both bug reports in full.
+The notes below record the original layout bugs. See “Navigation and editing on phones” above for the current layout.
 
 - **Admin → Quotes: the home page's daily quote, seen, edited and PLANNED (Aug 2026, on request).**
 `adminRenderQuotes`, a fifth tab taking over the admin area the way Feedback, Timeline and the Dashboard
@@ -178,11 +189,9 @@ API (Chrome over `http://localhost`) then prunes the overlay + reloads. **"Auto-
 IndexedDB (`folio-fs`), and since `applyAdminEdits` is idempotent (created-card guard + set-based) the untouched overlay re-applies
 cleanly on reload. Chrome's write permission is per-session, so after a reload the toggle shows an amber **"reconnect"** state you
 click (a user gesture) to re-grant. Only works in real Chrome over localhost — not `file://` or the Claude Code preview webview.
-Because a file-watching dev server may **live-reload** the page after each auto-save, the editor **persists its position**
-(open card/deck/term, tab, search, sort, tree-expansion, list scroll) to `localStorage["folio_admin_ui_v1"]` (`saveAdminUI`, on
-every navigation + `pagehide`) and **restores it on load** (`restoreAdminUI` seeds `adminState`; `PAGES.admin` re-validates the
-saved card/node/term against the rebuilt tree and scrolls it back into view) — so a reload lands you back on the card you were
-editing instead of the top of the deck.
+`saveAdminUI` keeps the selected card, deck and term, search, sort, tree expansion and list position in
+`localStorage["folio_admin_ui_v1"]`. `restoreAdminUI` ignores the tab and preview flags from older versions.
+Even a reload triggered by a file watcher opens the dashboard. Edits live in the separate overlay.
 
 ## Save to the card files (2026-12-17, on request) — phase 1
 

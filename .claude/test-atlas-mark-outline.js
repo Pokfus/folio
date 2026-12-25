@@ -61,7 +61,7 @@ async function open(browser, theme) {
   return { ctx, page };
 }
 async function show(page, year, relief) {
-  await A(page, (c, s) => { c.setLayers({ relief: s.relief }); c.setYear(s.year); c.setView(12.5, 41.9, 1.5); }, { year, relief });
+  await A(page, (c, s) => { c.setLayers({ relief: s.relief }); c.setYear(s.year); c.setView(12.5, 41.9, 1.52); }, { year, relief });   // 1.52, not 1.5 (2026-12-24): with 17 sites at Rome the fan stood beside the one stack that was clear to read at 1.5
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.tilesSettled() && c.waterSettled() && c.historySettled(); }, null, { timeout: 120000 }).catch(() => {});
   await A(page, (c) => c.layoutNow()); await sleep(1200); await A(page, (c) => c.layoutNow()); await sleep(400);
   await A(page, (c) => c.invalidate()); await sleep(700);

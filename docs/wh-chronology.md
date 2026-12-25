@@ -787,87 +787,111 @@ Filled batch by batch, from the source each row names.
 | Electrical telegraph: Gauss and Weber / Cooke and Wheatstone’s patent / Morse’s line / lasting Atlantic cable | May 1833 / June 1837 (10 or 12 June, sources differ) / 24 May 1844 / 27 July 1866 CE (Schilling: a model by 1830, the date 1832 is doubtful) | Göttingen University; Roberts; Fahie; US Senate; Fessenden (`wh-798`) |
 | Steamship: Charlotte Dundas / Fulton’s voyage / Sirius and Great Western at New York / Great Britain launched | 1802 / 17 August 1807 / 22 and 23 April 1838 / 1843 CE (the card is `undatable`) | RMG; Wiggins; Smil; Hatton (`wh-799`) |
 | Suez Canal: digging began / blessed at Port Said / opened / Egypt’s shares sold to Britain / company nationalised / closed by war | 25 April 1859 / 16 November 1869 / 17 November 1869 / 25 November 1875 / 26 July 1956 / 1967 – 1975 CE | Piquet, BnF; Nicole; Hefler; Foreign Office Historians; Goldschmidt (`wh-800`, `wh-977`) |
-| Unification of Italy: war began / proclaimed / Venetia ceded / Rome taken | 26 April 1859 / 17 March 1861 / 3 October 1866 / 20 September 1870 CE | King; Hertslet; the Camera dei deputati (`wh-802`; `wh-801` is `undatable`) |
-| Giuseppe Garibaldi: born / Marsala landing / died | 4 July 1807 / 11 May 1860 / 2 June 1882 CE | Monsagrati (Treccani) (`wh-803`) |
-| Unification of Germany: span / proclaimed | 1866 – 1871 / 18 January 1871 CE | German History in Documents and Images; Versailles (`wh-804`) |
-| Otto von Bismarck: born / premier / chancellor / died | 1 April 1815 / 1862 / 1871 – 1890 / 30 July 1898 CE | LeMO; Headlam (`wh-805`) |
-| Franco-Prussian War: declared / Sedan / armistice / Frankfurt treaty | 19 July 1870 / 1 September 1870 / 28 January 1871 / 10 May 1871 CE | Moltke; Hertslet; LeMO (`wh-806`) |
-| Austria-Hungary: in existence | 1867 – 1918 CE | Solsten (Library of Congress) (`wh-807`) |
-| Tanzimat: edict read / Altınay's span | 3 November 1839 / 1839 – 1876 CE (Aytemiz ends a first stage in 1856 and follows the practices to 1924) | Engelhardt; Aytemiz; Altınay (`wh-808`) |
-| Crimean War: Ottoman declaration / British and French declaration / siege / Treaty of Paris | October 1853 / 28 March 1854 / October 1854 – September 1855 / 30 March 1856 CE | Kinglake; Sorokina; National Army Museum (`wh-809`; `wh-810` is `undatable`) |
-| Emancipation reform of 1861: signed / proclaimed | 19 February (Old Style) = 3 March 1861 / 5 March (Old Style) = 17 March 1861 CE | Wallace; Kropotkin; the manifesto (`wh-811`) |
-| American Civil War: began / Lee surrenders / Smith surrenders | 12 April 1861 / 9 April 1865 / 2 June 1865 CE | the Freedmen and Southern Society Project; National Park Service; Texas State Library (`wh-812`) |
-| Abraham Lincoln: lived / in office | 12 February 1809 – 15 April 1865 / 4 March 1861 – 15 April 1865 CE | National Park Service; the Freedmen and Southern Society Project (`wh-813`) |
-| Emancipation Proclamation: preliminary / issued | 22 September 1862 / 1 January 1863 CE | the National Archives; the Freedmen and Southern Society Project (`wh-814`) |
-| Reconstruction era: Foner's dating / National Park Service span / 14th Amendment / 15th Amendment | 1865 – 1877 / 1861 – 1900 / 9 July 1868 / 3 February 1870 CE | Foner; National Archives; House Office of the Historian (`wh-815`) |
-| Manifest destiny: first use in print (Pratt) / Oregon use | July – August 1845 / 27 December 1845 CE | Pratt (`wh-816`) |
-| Trail of Tears: Choctaw removal / treaty signed / Cherokee removal | 1831 – 1832 / 29 December 1835 / May 1838 – March 1839 CE | Oklahoma Historical Society; the treaty text; National Park Service (`wh-817`) |
-| Mary Wollstonecraft: lived / *Rights of Men* / *Rights of Woman* | 27 April 1759 – 10 September 1797 / 1790 / 1792 CE | Stanford Encyclopedia; Godwin (`wh-819`; `wh-818` and `wh-820` are `undatable`) |
-| Germ theory of disease | none: `undatable`; Pasteur 1878 paper, Lister 1867, Koch 1876 and 24 March 1882 are given in the prose by their owners | Cavaillon and Legout; Lister; Koch (`wh-821`) |
-| Charles Darwin: born / *Beagle* voyage / *Origin* published / died | 12 February 1809 / 27 December 1831 – 2 October 1836 / 24 November 1859 / 19 April 1882 CE | Westminster Abbey; the Darwin Correspondence Project; Sloan (`wh-822`) |
-| On the Origin of Species: published / sixth edition | 24 November 1859 (offered to the trade 22 November) / February 1872 CE | Freeman; the Darwin Correspondence Project (`wh-823`) |
-| Compulsory education | none: `undatable`; Prussia 12 August 1763, Massachusetts 1852, England 1870 / 1876 / 1880, France 28 March 1882 are in the prose | the decree; Katz; the statutes (`wh-824`) |
+| Nation state (concept, undatable): Italy united / Germany united / Greek–Turkish exchange signed / Westphalia, disputed origin | 1861 / 1871 / 30 January 1923 / 1648 CE | Kinder; Office of the Historian; Schwartz; Osiander (`wh-801`) |
+| Unification of Italy: war began / proclaimed / Venetia ceded / Rome taken | 26 April 1859 / 17 March 1861 / 3 October 1866 / 20 September 1870 CE | King; Osborne; Hertslet; Davis (`wh-802`) |
+| Giuseppe Garibaldi: born / Marsala landing / Teano meeting / died | 4 July 1807 / 11 May 1860 / 26 October 1860 / 2 June 1882 CE | Monsagrati (Treccani); Davis (`wh-803`) |
+| Unification of Germany: span / Königgrätz / northern union / proclaimed / constitution | 1866 – 1871 / 3 July 1866 / 1867 / 18 January 1871 / 16 April 1871 CE | German History in Documents and Images; Rogasch and Scriba; Hertslet (`wh-804`) |
+| Otto von Bismarck: born / Prussian premier / chancellor / died | 1 April 1815 / from 23 September 1862 / 21 March 1871 – 20 March 1890 / 30 July 1898 CE (resignation offered 18 March 1890) | Blume, Deutsches Historisches Museum (`wh-805`) |
+| Franco-Prussian War: declared / Sedan battle and capitulation / siege of Paris / Frankfurt treaty | 19 July 1870 / 1 – 2 September 1870 / 19 September 1870 – 28 January 1871 / 10 May 1871 CE | Moltke; German History in Documents and Images; Hertslet (`wh-806`) |
+| Austria-Hungary: Compromise / coronation in Hungary / Bosnia occupied, annexed / Karl gives up state affairs | 1867 / 8 June 1867 / 1878, 1908 / 11 November 1918 CE | Gruber (World of the Habsburgs); Georg; World of the Habsburgs (`wh-807`) |
+| Tanzimat: Gülhane decree / reform edict / constitution as the usual end | 3 November 1839 / 18 February 1856 / 23 December 1876 CE (some histories carry it into Abdülhamid II’s reign) | Hertslet; Aytekin; Elfenbein (`wh-808`) |
+| Crimean War: Russians enter the Principalities / Ottoman declaration of war / British and French declaration / siege of Sevastopol / Treaty of Paris | 3 July 1853 / 4 October 1853 / 28 March 1854 / 17 October 1854 – 9 September 1855 / 30 March 1856 CE (New Style; Old Style is 12 days earlier) | Köremezli; Sorokina; National Army Museum; Hertslet (`wh-809`) |
+| Serfdom: Russian law code / landowners’ serfs among country people / end in Prussia / end in Russia | 1649 / about 55% in 1783 / 1807 / 3 March 1861, 19 February Old Style | Markevich and Zhuravskaya; Kornilov; Zakharov and others; Wallace (`wh-810`) |
+| Emancipation reform of 1861: signed / read out / payments end | 19 February (Old Style) = 3 March 1861 / 5 March (Old Style) = 17 March 1861 / January 1907 CE | Wallace; Kropotkin; Kornilov (`wh-811`) |
+| American Civil War: began / Lee surrenders / Smith signs / Watie surrenders / declared over / slavery abolished | 12 April 1861 / 9 April 1865 / 2 June 1865 / 23 June 1865 / 20 August 1866 / 6 December 1865 CE | Freedmen and Southern Society Project; Plante; Texas State Library; National Archives (`wh-812`) |
+| Abraham Lincoln: lived / in office / Emancipation Proclamation | 12 February 1809 – 15 April 1865 / 4 March 1861 – 15 April 1865 / 1 January 1863 CE | National Park Service; the Freedmen and Southern Society Project (`wh-813`) |
+| Emancipation Proclamation: shown to cabinet / preliminary / final | 22 July 1862 / 22 September 1862 / 1 January 1863 CE | National Park Service; the Freedmen and Southern Society Project; National Archives (`wh-814`) |
+| Reconstruction era: usual dating / its presidential stage / 14th Amendment / 15th Amendment | 1865 – 1877 / 1865 – 1867 / 9 July 1868 / 3 February 1870 CE | Foner; National Archives; House Office of the Historian (`wh-815`) |
+| Manifest destiny: phrase in print / made famous over Oregon / Mexican cession | July – August 1845 / 27 December 1845 / 2 February 1848 CE | the Democratic Review; Scholnick; National Archives (`wh-816`) |
+| Trail of Tears: Removal Act / Choctaw removal / Cherokee removal | 28 May 1830 / 1831 – 1833 / May 1838 – March 1839 CE | Library of Congress; Encyclopedia of Arkansas; National Park Service (`wh-817`) |
+| Women’s suffrage: Seneca Falls / New Zealand / Britain in part / United States | 1848 / 19 September 1893 / 6 February 1918 / 18 August 1920 CE (no beginning or end agreed: undatable) | National WWI Museum; Ministry for Women; Crawford; National Archives (`wh-818`) |
+| Mary Wollstonecraft: lived / <i>Rights of Men</i> / <i>Rights of Woman</i> | 27 April 1759 – 10 September 1797 / November 1790 / 1792 CE | Stanford Encyclopedia; Godwin (`wh-819`) |
+| Sanitary movement: Chadwick’s report / first Public Health Act / Great Stink / later Acts | July 1842 / 1848 / summer 1858 / 1872 and 1875 CE (no beginning or end agreed: undatable) | Chadwick; Bastos; Hansard; Nosrati and others; Nagashima (`wh-820`) |
+| Germ theory of disease | none: `undatable`; Semmelweis 1847, Snow 1854, Lister 1867, Koch 1876 and 24 March 1882 stand in the text by their owners | Cavaillon and Legout; Lister; Nobel biography; Sravanthi (`wh-821`) |
+| Charles Darwin: born / *Beagle* voyage / joint papers / *Origin* published / died | 12 February 1809 / 27 December 1831 – 2 October 1836 / 1 July 1858 / 24 November 1859 / 19 April 1882 CE | Westminster Abbey; the *Autobiography*; the Darwin Correspondence Project; Freeman (`wh-822`) |
+| On the Origin of Species: published / “survival of the fittest” added / sixth edition | 24 November 1859 (offered to the trade 22 November) / 1869, fifth edition / February 1872 CE | Freeman; the Darwin Correspondence Project (`wh-823`) |
+| Compulsory education | none: `undatable`; Weimar 1619, Prussia 12 August 1763, Massachusetts 1642 and 1852, Japan 4 September 1872, England 26 August 1880, France 28 March 1882 are in the prose | the decree; Cubberley; Katz; the statutes; the Japanese education ministry (`wh-824`) |
 | Penny press: first issue of the *Sun* | 3 September 1833 CE | O'Brien (`wh-825`) |
-| New Imperialism | none: `undatable`; the Scramble from the late 1870s (Reid), Hobson's 1884 – 1900 peak (via Lenin) | Reid; Lenin (`wh-826`) |
-| Scramble for Africa: period | c. 1880 – 1914 CE | Reid (`wh-827`) |
-| Berlin Conference: opened / Act signed | 15 November 1884 / 26 February 1885 CE | the German Foreign Office archive; Hertslet (`wh-828`) |
+| Moon hoax in the *Sun* | 25 – 31 August 1835 CE | Salas Abad; O'Brien (`wh-825`) |
+| Penny press: end of the British newspaper stamp | passed mid-June 1855, in force at the end of June | Fox Bourne; Liverpool Newspaper Heritage (`wh-825`) |
+| New Imperialism: usual dates / Africa held by colonial powers | c. 1870 – 1914 CE, a convention (1871 – 1914 Wadsworth, 1875 – 1914 Encyclopedia of Western Colonialism) / 10.8% in 1876, 90.4% in 1900 | Wadsworth; Encyclopedia of Western Colonialism; Lenin, from Supan (`wh-826`) |
+| Scramble for Africa: usual dates / Africa held / Berlin Conference / Adwa | c. 1880 – 1914 CE, a convention / 10.8% in 1876, 90.4% in 1900 / 15 November 1884 – 26 February 1885 / 1 March 1896 CE | Reid; Uzoigwe; Lenin, from Supan; Long and Schulz; Jonas (`wh-827`) |
+| Berlin Conference: opened / Act signed | 15 November 1884 / 26 February 1885 CE | Long and Schulz; Hertslet (`wh-828`) |
 | Congo Free State: existed | 1 July 1885 – 15 November 1908 CE | Keith (`wh-829`) |
 | Cecil Rhodes: born / Cape premier / died | 5 July 1853 / 17 July 1890 – January 1896 / 26 March 1902 CE | Williams; Stead (`wh-830`) |
-| Anglo-Zulu War: main fighting / ultimatum / partition | 11 January – 4 July 1879 / 11 December 1878 / September 1879 CE | Colenso; South African History Online (`wh-831`) |
-| Second Boer War: fought | 11 October 1899 – 31 May 1902 CE | Pretorius (`wh-832`) |
-| Battle of Adwa: fought / Ethiopian date | 1 March 1896 / 23 Yekatit 1888 CE | Sohier (Geneva museum text) (`wh-833`) |
-| Herero and Nama genocide: committed / German statement | 1904 – 1908 / 28 May 2021 CE (the order 2 October, withdrawn 9 December 1904) | the German Foreign Office; the Bundestag research service (`wh-834`) |
-| Maji Maji Rebellion: fought | July 1905 – August 1907 CE | Wright (`wh-835`) |
-| Battle of Plassey: fought | 23 June 1757 CE | National Army Museum (`wh-836`) |
-| British Raj: proclamation / Empress of India / dominions | 1 November 1858 / 1 January 1877 / 15 August 1947 CE | Keith; Library of Congress (`wh-837`) |
-| Indian Rebellion of 1857: began / Delhi retaken / Gwalior retaken | 10 May 1857 / 14 – 21 September 1857 / 19 June 1858 CE | National Army Museum (`wh-838`) |
-| Indian National Congress: founded / Surat split / Lucknow scheme | 28 December 1885 / 27 December 1907 / 29 December 1916 CE | Besant; Nevinson; the scheme's title (`wh-839`) |
-| Opium Wars: first / second / Nanjing treaty | 1839 – 1842 / 1856 – 1860 / 29 August 1842 CE | Perdue; Perdue and Sebring (`wh-840`) |
-| Taiping Rebellion: fought / Nanjing taken / Nanjing retaken | 1851 – 1864 / 19 March 1853 / 19 July 1864 CE | Morse; Orlandi (`wh-842`; `wh-841` is `undatable`) |
-| Boxer Rebellion: rising (Klein) / legations siege / Protocol signed | 1899 – 1901 (1898 in other sources) / 20 June – 14 August 1900 / 7 September 1901 CE | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
-| Meiji Restoration: restoration / Boshin War / Charter Oath / domains ended | 3 January 1868 / 1868 – June 1869 / April 1868 (6 or 7 April by source) / 29 August 1871 CE | Wachutka; Nippon.com; Walker (`wh-844`; `wh-845` is `undatable`) |
-| First Sino-Japanese War: naval clash / war declared / treaty signed / powers' note | 25 July 1894 / 1 August 1894 / 17 April 1895 / 23 April 1895 CE | Morse; Zachmann (`wh-846`) |
-| Russo-Japanese War: fighting began / Tsushima / treaty signed | 8 February 1904 / 27 – 28 May 1905 / 5 September 1905 CE | Semenoff; the treaty text (`wh-847`; `wh-848` is `undatable`) |
-| Indian indenture system: first colony / abolished / Fiji cancelled | 1834 (Mauritius) / 12 March 1917 / 2 January 1920 CE | Lal; Hansard (`wh-849`) |
-| Uganda Railway: construction / reached the lake | 1896 – 1901 / 20 December 1901 CE | Jedwab; the Memoranda of 1902 (`wh-850`) |
-| First Fleet: sailed / arrived / flag raised | 13 May 1787 / 18 – 20 January 1788 (Botany Bay) / 26 January 1788 (Sydney Cove) CE | Sturgess; Phillip's *Voyage* (`wh-853`; `wh-851`, `wh-852`, `wh-855`, `wh-856`, `wh-857` and `wh-860` are `undatable`) |
-| Treaty of Waitangi: signed / proclaimed (South Island) | 6 February 1840 / 21 May 1840 CE | the Waitangi Tribunal; Buick (`wh-854`) |
-| Immigration to Argentina: mass migration (by one study) | 1850 – 1913 CE | Droller and others (`wh-858`) |
-| War of the Pacific: fought / Chile lands / Treaty of Ancón / Bolivian truce | 1879 – 1884 / 14 February 1879 / 20 October 1883 / 4 April 1884 CE | Library of Congress; FRUS (`wh-859`) |
-| Mexican Revolution: rising called / Constitution / end (Library of Congress timeline) | 20 November 1910 / 5 February 1917 / 30 November 1920 CE | the Library of Congress; the Constitution (`wh-861`) |
-| Lei Áurea: signed | 13 May 1888 CE | the Senate's news agency; Fischer and Grinberg (`wh-862`) |
-| Qajar Iran: dynasty began (Bakhash) / crowned (Sykes) / constitution signed / deposed | 1794 / 1796 / 30 December 1906 / 31 October 1925 CE | Bakhash; Sykes (`wh-863`) |
-| Chulalongkorn: born / reigned / crowned / died | 20 September 1853 / 1868 – 1910 / 1873 / 23 October 1910 CE (24 October in Wood) | *Twentieth Century Impressions of Siam*; Frankfurter; Wood (`wh-864`) |
-| Young Turk Revolution: constitution restored / parliament met | 23 – 24 July 1908 / 17 December 1908 CE | Doygun; Buxton; FRUS (`wh-865`; `wh-866`, `wh-867` and `wh-870` are `undatable`) |
-| Transatlantic telegraph cable: first completed / lasting link | 5 August 1858 / 27 July 1866 CE | Bright; Field (`wh-868`) |
-| World's fair: Great Exhibition | 1 May – 11 October 1851 CE | the Commissioners' report; the V&A (`wh-869`) |
-| First World War: first declared / armistice / treaty signed | 28 July 1914 / 11 November 1918 / 28 June 1919 CE | the Library of Congress; Powell (`wh-871`) |
-| Triple Entente: completed | 31 August 1907 CE (1904 as the first step in one reference) | the Foreign Office historians; Keleher and Imholte (`wh-872`) |
-| Assassination of Archduke Franz Ferdinand | 28 June 1914 CE | Fay; Myers (`wh-873`) |
-| July Crisis: span | 28 June – 4 August 1914 CE | Fata; Otte (`wh-874`) |
-| Schlieffen Plan: memorandum dated / finished (O'Neil) | December 1905 / February 1906 CE | the memorandum (GHDI); O'Neil (`wh-875`; `wh-877` is `undatable`) |
-| Western Front: fought / Race to the Sea / Hundred Days | August 1914 – 11 November 1918 / late September – November 1914 / 8 August – 11 November 1918 CE | National Army Museum; Canadian War Museum (`wh-876`) |
-| First Battle of the Marne: National Army Museum / Musée de l'Armée | 5 – 12 September 1914 / 6 – 11 September 1914 CE | the two museums (`wh-878`) |
-| Battle of Verdun: fought | 21 February – 18 December 1916 CE | the Mémorial de Verdun (`wh-879`) |
-| Battle of the Somme: fought | 1 July – 18 November 1916 CE | Canadian War Museum (`wh-880`) |
-| Gallipoli campaign: naval attack / landings / evacuation | 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | National Army Museum; the Gallipoli Association (`wh-881`) |
-| Eastern Front: began / Treaty of Brest-Litovsk signed | August 1914 / 3 March 1918 CE | Walsh; the treaty text (`wh-882`) |
-| Unrestricted submarine warfare: war zone proclaimed / resumption | 4 February 1915 (effective 18 February) / 1 February 1917 (announced 31 January) CE | FRUS; the Bernstorff note (`wh-883`) |
-| Chemical warfare: first large gas attack | 22 April 1915 CE | the OPCW; the Canadian War Museum (`wh-884`; `wh-885` and `wh-886` are `undatable`) |
-| Armenian genocide: arrests / deportations | 24 April 1915 / 1915 – 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
-| Arab Revolt: began (Erickson) / began (Library of Congress) / Aqaba / Damascus | 10 June 1916 / 5 June 1916 / 6 July 1917 / 1 October 1918 CE | Erickson; the Library of Congress; the Australian War Memorial (`wh-888`) |
-| Sykes–Picot Agreement: concluded / made public | 16 May 1916 / November 1917 CE | Loevy (`wh-889`) |
-| Balfour Declaration: issued | 2 November 1917 CE | the text; the Peel Commission (`wh-890`) |
-| American entry into the First World War: war message / war declared / draft law | 2 April 1917 / 6 April 1917 / 18 May 1917 CE | the National Archives; Wilson's address (`wh-891`) |
-| Armistice of 11 November 1918: talks began / signed (text) / signed (UK blog) / ceasefire | 8 November 1918 / 11 November 1918, 5 a.m. / 11 November 1918, 5:10 a.m. / 11 November 1918, 11 a.m. CE | FRUS; House of Commons; Finn (`wh-892`) |
-| Treaty of Versailles: signed / in force | 28 June 1919 / 10 January 1920 CE | the German Historical Museum (`wh-893`) |
-| League of Nations: came into being / dissolved | 10 January 1920 / 19 April 1946 CE | the UN Office at Geneva; the National WWII Museum (`wh-894`) |
-| Spanish flu: pandemic / deadliest wave | 1918 – 1919 / September – November 1918 CE | Taubenberger and Morens (`wh-895`) |
-| Russian Revolution: tsar abdicated / October rising / Assembly closed | 2 March 1917 (Old Style) = 15 March / 25 October 1917 (Old Style) = 7 November / 6 January 1918 (Old Style) = 19 January CE | Curtis (Library of Congress); Nicholas II's manifesto; Lenin's decree (`wh-896`) |
-| Vladimir Lenin: lived | 22 April 1870 – 21 January 1924 CE | Reshetar (`wh-897`) |
-| Bolsheviks: split / Prague break / renamed | 1903 / January 1912 / March 1918 CE | Bilinsky and Holubnychy; Lenin (`wh-898`) |
-| Russian Civil War: fought (Werth) / Czech clashes / evacuation order / Kronstadt | 1918 – 1921 / May 1918 / 13 November 1920 / 18 March 1921 CE | Werth; the US consuls' reports (`wh-899`) |
-| Soviet Union: founded / constitution / dissolved | 30 December 1922 / 31 January 1924 / 26 December 1991 CE | the Fundamental Law; Siegelbaum; the *Encyclopedia of Ukraine* (`wh-900`) |
+| Anglo-Zulu War: ultimatum / invasion to Ulundi / king captured | 11 December 1878 / 11 January – 4 July 1879 / 28 August 1879 CE | Colenso; National Army Museum; South African History Online (`wh-831`) |
+| Second Boer War: fought / Pretoria taken | 11 October 1899 – 31 May 1902 / 5 June 1900 CE | Pretorius; the peace treaty (`wh-832`) |
+| Battle of Adwa: treaty of Wuchale / battle / peace | 2 May 1889 / 1 March 1896 / 26 October 1896 CE | Hertslet; Davis (`wh-833`) |
+| Herero and Nama genocide: years / rising / Waterberg / order / Nama rise / order withdrawn / war declared over / German statement | 1904–1908 / 12 January 1904 / 11 August 1904 / 2 October 1904 / 3 October 1904 / 9 December 1904 / 31 March 1907 / 28 May 2021 CE | Gewald; Graf; Bundestag WD; South African History Online (`wh-834`) |
+| Maji Maji Rebellion: outbreak / Kinjikitile hanged / Mahenge / end | late July 1905 / 4 August 1905 / 30 August 1905 / August 1907 CE | Wright; Götzen (`wh-835`) |
+| Battle of Plassey: fought / Siraj ud-Daulah killed | 23 June 1757 / 2 July 1757 CE | National Army Museum; Clive’s letter of 26 July 1757 (`wh-836`) |
+| British Raj: proclamation / Empress of India / dominions | 1 November 1858 / 1 January 1877 / 15 August 1947 CE | Keith; Library of Congress; Indian Independence Act 1947 (`wh-837`) |
+| Indian Rebellion of 1857: began / Delhi stormed / Gwalior retaken / peace proclaimed | 10 May 1857 / 14 September 1857 / 19 June 1858 (fort 20 June) / 8 July 1859 CE | National Army Museum; Holmes; Imperial Gazetteer (`wh-838`) |
+| Indian National Congress: founded / swaraj asked for / Surat split | 28 December 1885 / December 1906 / 27 December 1907 CE | Besant; Ranjan; Nevinson (`wh-839`) |
+| Opium Wars: first / Nanjing treaty / second / Summer Palace burned / Convention of Peking | 3 November 1839 – 29 August 1842 / 29 August 1842 / 8 October 1856 – 24 October 1860 / 18 October 1860 / 24 October 1860 CE | Morse; Perdue; Perdue and Sebring; Mayers (`wh-840`) |
+| Unequal treaties in China: first treaty / slogan / given up by Britain and the USA | 29 August 1842 / 1923 / 11 January 1943; Japan’s foreign courts ended 1899 | Perdue; Tse; Ma; NDL (`wh-841`) |
+| Taiping Rebellion: kingdom proclaimed at Jintian / Nanjing taken / Nanjing retaken | 11 January 1851 / 19 March 1853 / 19 July 1864 | Theobald; Kikuchi; Têng dates the outbreak July 1850 (`wh-842`) |
+| Boxer Rebellion: rising spreads / legations siege / Protocol signed | 1899 (first attacks 1898 by Perdue and Sebring) / 20 June – 14 August 1900 / 7 September 1901 | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
+| Meiji Restoration: palace coup / Boshin War ended / domains ended | 3 January 1868 / 27 June 1869 / 29 August 1871 | Wachutka; Seizelet; Nippon.com (`wh-844`) |
+| Zaibatsu: Mitsubishi’s first firm / Mitsui’s holding company / break-up plan approved | 1870 / 1909 / 6 November 1945 | Mitsubishi Electric; Okazaki; SCAPIN-244 (`wh-845`) |
+| First Sino-Japanese War: naval clash / war declared / Port Arthur taken / treaty signed / powers’ note | 25 July 1894 / 1 August 1894 / 21 November 1894 / 17 April 1895 / 23 April 1895 CE | JACAR; Morse; the treaty text; Zachmann (`wh-846`) |
+| Russo-Japanese War: fighting began / war declared / Port Arthur surrendered / Tsushima / treaty signed | 8 February 1904 (26 January Old Style) / 10 February 1904 / 2 January 1905 / 27 – 28 May 1905 / 5 September 1905 CE | Dower; Raichurkar; Kowner; the treaty text (`wh-847`) |
+| Cash crops: Virginia tobacco / Java’s forced system / Gold Coast leads in cocoa / cocoa hold-up | 1612 / 1830s – 1870s / 1911 / November 1937 – April 1938 CE | NPS; de Zwart and others; Amoah-Boampong (`wh-848`) |
+| Indian indenture system: first colony / banned / reopened / abolished / Fiji cancelled | 1834 (Mauritius) / 1838 / 1842 / 12 March 1917 / 2 January 1920 CE | Lal; National Archives; Hansard (`wh-849`) |
+| Uganda Railway: construction / Nairobi depot / reached the lake / Maasai moved / Koitalel killed | 1896 – 1901 / 1899 / 20 December 1901 / 1904 – 1905 / October 1905 CE | Jedwab; the Memoranda of 1902; Hughes; Ashly (`wh-850`) |
+| Christian mission: Church of the East in China / London Missionary Society / Crowther consecrated | 635 / 1795 / 29 June 1864 CE | Sun; Karmawan; Page (`wh-851`) |
+| Settler colonialism: Algiers taken / Natives Land Act / Wolfe’s book | 5 July 1830 / 19 June 1913 / 1999 CE | Bennoune; SAHO; Kohn and Reddy (`wh-852`) |
+| First Fleet: sailed / arrived / flag raised / smallpox | 13 May 1787 / 18 – 20 January 1788 (Botany Bay) / 26 January 1788 (Sydney Cove) / April 1789 CE | Phillip’s Voyage; HRNSW (`wh-853`) |
+| Treaty of Waitangi: signed / proclaimed | 6 February 1840 / 21 May 1840 CE | the Waitangi Tribunal; Buick (`wh-854`) |
+| Scientific racism: Blumenbach / eugenics named / Nazi sterilisation law / UNESCO statement | 1775 / 1883 / 14 July 1933 / July 1950 CE | SEP; Mohsen; USHMM; UNESCO (`wh-855`) |
+| European emigration: estimate / recorded departures / Irish famine flight / US literacy test, quotas | 1860 – 1914 / 1846 – 1924 / 1845 – 1855 / 1917, 1921, 1924 CE | Strikwerda; Ferenczi; Ó Murchadha; Office of the Historian (`wh-856`) |
+| Overseas Chinese: Batavia massacre / Convention of Peking / US Exclusion Act / Qing ban ends | October 1740 / 24 October 1860 / 6 May 1882 / 1893 CE | Blussé (Leiden); treaty text; National Archives; Han (`wh-857`) |
+| Immigration to Argentina: Age of Mass Migration (convention of economic historians) / constitution / about 6 million Europeans | 1850 – 1913 / 1 May 1853 / roughly 1870 – 1930 CE | Pérez; Wallace; Maier (`wh-858`) |
+| War of the Pacific: Antofagasta seized / war declared / Lima entered / Treaty of Ancón / Bolivian truce / peace with Bolivia | 14 February 1879 / 5 April 1879 / 17 January 1881 / 20 October 1883 / 4 April 1884 / 1904 CE | Marini; Markham; Tacna-Arica award; FRUS (`wh-859`) |
+| Caudillo: Rosas first governor / fell; Páez leaves Gran Colombia; Carrera rules Guatemala; Santa Anna overthrown; Franco’s title ends with his death | 1829 / 1852; 1830; 1839 – 1865; 1855; 1975 CE | Wallace; Roithmann; García Calderón; Carter; Lincoln Papers; SNL (`wh-860`) |
+| Mexican Revolution: rising called / Constitution / end by convention (Obregón sworn in at midnight, term from 1 December) | 20 November 1910 / 5 February 1917 / 30 November 1920 CE | Haggerty, *Mexico: A Country Study*; Archontology (`wh-861`) |
+| Lei Áurea: Free Womb Law / signed | 28 September 1871 / 13 May 1888 CE | Jarvis to Bayard, FRUS 1888; Fischer and Grinberg (`wh-862`) |
+| Qajar Iran: Zand ruler beaten / founder crowned / constitution signed / dynasty abolished | 1794 / 1796 / 30 December 1906 / 31 October 1925 CE | Bakhash; Sykes; FRUS 1925 (`wh-863`) |
+| Chulalongkorn: born / king / crowned in his own right / Laos ceded / died | 20 September 1853 / 1 October 1868 / 16 November 1873 / 3 October 1893 / 23 October 1910 CE (24 October in Wood) | *Encyclopedia of World Biography*; Nguyen and Bui; FRUS 1893 (`wh-864`) |
+| Young Turk Revolution: Niyazi’s revolt / ultimatum / constitution restored / parliament / mutiny / sultan deposed / coup | 3 July (4 July in consular reports) / 23 July / 24 July / 17 December 1908 / 13 April / 27 April 1909 / 23 January 1913 CE | Shidara; Psilos; Buxton; Akşin; Ahmetoğlu; FRUS 1908–1909 (`wh-865`) |
+| Zionism: <i>Der Judenstaat</i> / First Zionist Congress / Israel declared | 14 February 1896 / 29 – 31 August 1897 / 14 May 1948 CE | Herzl; Deutsch; the Declaration (`wh-866`) |
+| Gold standard: Britain resumes / Germany adopts / Britain leaves / United States leaves | 1821 / 1871 – 1873 / 21 September 1931 / 20 April 1933 CE | Hetzel; Keynes; Morrison; Richardson et al. (`wh-867`) |
+| Transatlantic telegraph cable: first completed / royal message / lasting link | 5 August 1858 / 16 August 1858 / 27 July 1866 CE | Bright; World Heritage Ireland; Fessenden (`wh-868`) |
+| World's fair: Great Exhibition / convention on exhibitions | 1 May – 11 October 1851 / 22 November 1928 CE | V&A; Geppert (`wh-869`) |
+| Great power: term new at the Congress of Vienna / France joins the four / UN permanent five | 1814–1815 / 1818 / 24 October 1945 CE | LaRoche; Hertslet; United Nations (`wh-870`) |
+| First World War: first declared / United States joins / armistice / treaty signed | 28 July 1914 / 6 April 1917 / 11 November 1918 / 28 June 1919 CE | Library of Congress; Powell (`wh-871`) |
+| Triple Entente: France–Russia / Britain–France / Britain–Russia / alliance signed in London | 4 January 1894 / 8 April 1904 / 31 August 1907 / 5 September 1914 CE | Keleher and King; Avalon Project; Foreign Office historians; Hansard 1915 (`wh-872`) |
+| Assassination of Archduke Franz Ferdinand / Austria-Hungary declares war on Serbia | 28 June 1914 / 28 July 1914 CE | Fay; Myers; Library of Congress (`wh-873`) |
+| July Crisis: murder / blank cheque / ultimatum / Russian general mobilisation / Britain at war | 28 June / 5–6 July / 23 July / 30 July / 4 August 1914 CE | Fay; Collected Diplomatic Documents (`wh-874`) |
+| Schlieffen Plan: memorandum dated / finished (O’Neil) / German troops enter Belgium / defeat at the Marne, retreat ordered | December 1905 / February 1906 / 4 August 1914 / 5–12 September 1914, 9 September 1914 CE | the memorandum (GHDI); O’Neil; Collected Diplomatic Documents; National Army Museum; Tyng (`wh-875`) |
+| Western Front: trench line formed / Allied attacks, largest from 8 August / armistice | September – November 1914 / 18 July 1918, 8 August 1918 / 11 November 1918 CE | Gaudet; Sinnema; Powell; Veterans Affairs Canada (`wh-876`) |
+| Western Front: length | over 600 kilometres / about 700 kilometres | National Army Museum; Saint-Fuscien (`wh-876`) |
+| Trench warfare: Petersburg / Russo-Japanese War / Western Front | 1864 – 1865 / 1904 – 1905 / from autumn 1914 CE | American Battlefield Trust; Dykstra; National Army Museum (`wh-877`) |
+| Trench warfare: Canadian spell in the front line | 4 to 6 days, then equal spells behind | Canadian War Museum (`wh-877`) |
+| First Battle of the Marne: first clashes to the Aisne / general attack / French army’s own dating | 5 – 12 September 1914 / 6 September 1914 / 6 – 11 September 1914 CE | National Army Museum; Saint-Fuscien; Musée de l’Armée (`wh-878`) |
+| Battle of Verdun: fought / Fort Douaumont lost, retaken | 21 February – 18 December 1916 / 25 February, 24 October 1916 CE | the Mémorial de Verdun (`wh-879`) |
+| Battle of the Somme: fought / first tanks | 1 July – 18 November 1916 / 15 September 1916 CE | the centenary programme; National Army Museum (`wh-880`) |
+| Gallipoli campaign: main naval attack opens / attempt on the strait / landings / evacuation | 19 February 1915 / 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | the Gallipoli Association; the National Army Museum; Winter (`wh-881`) |
+| Eastern Front: Russian army crosses into East Prussia / Gorlice-Tarnów / Brusilov offensive / Treaty of Brest-Litovsk signed | 17 August 1914 / May 1915 / 4 June 1916 / 3 March 1918 CE | Walsh; LeMO; Jones; the treaty text (`wh-882`) |
+| Unrestricted submarine warfare: war zone proclaimed / <i>Sussex</i> pledge / resumption | 4 February 1915 (effective 18 February) / 4 May 1916 / 1 February 1917 (announced 31 January) CE | FRUS; the Office of the Historian (`wh-883`) |
+| Chemical warfare: Hague Declaration / first large gas attack / Geneva Protocol | 29 July 1899 / 22 April 1915 / 17 June 1925 CE | Avalon Project; the OPCW; the Canadian War Museum (`wh-884`) |
+| Home front: Defence of the Realm Act becomes law / turnip winter / British national rationing | 8 August 1914 (Bill introduced 7 August) / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`; `undatable`) |
+| Munitionettes: Treasury Agreement / Silvertown / Chilwell | 19 March 1915 / 19 January 1917 / 1 July 1918 CE | War Cabinet Committee 1919; Historic England (`wh-886`; `undatable`) |
+| Armenian genocide: arrests / deportation law announced / main killings | 24 April 1915 / 27 May 1915 / spring 1915 – autumn 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
+| Arab Revolt: began at Medina / at Mecca / Aqaba / Damascus | 5 June 1916 / 10 June 1916 / 6 July 1917 / 1 October 1918 CE | Hamm; the Library of Congress; Erickson; the Australian War Memorial (`wh-888`) |
+| Sykes–Picot Agreement: letters / made public in Britain / San Remo | 9 and 16 May 1916 / 26 November 1917 / April 1920 CE | Grey to Cambon; Donaldson; Loevy; the Library of Congress (`wh-889`) |
+| Balfour Declaration: approved / issued / in the mandate | 31 October 1917 / 2 November 1917 / 24 July 1922 CE | the letter; the Palestine Mandate; the Palestine Royal Commission (`wh-890`) |
+| American entry into the First World War: war message / war declared / draft law | 2 April 1917 / 6 April 1917 / 18 May 1917 CE | Office of the Historian; Army Center of Military History (`wh-891`) |
+| Armistice of 11 November 1918: talks began / signed (text) / signed (Foreign Office Historians) / ceasefire | 8 November 1918 / 11 November 1918, 5:00 AM / 11 November 1918, 5:10 AM / 11 November 1918, 11:00 AM CE | FRUS; Finn (`wh-892`) |
+| Treaty of Versailles: signed / in force / reparations set | 28 June 1919 / 10 January 1920 / 27 April 1921 CE | the German Historical Museum; Luebke (`wh-893`) |
+| League of Nations: came into being / first Assembly / dissolution voted / dissolved | 10 January 1920 / 15 November 1920 / 18 April 1946 / 19 April 1946 CE | the UN Office at Geneva; FRUS, annotated Covenant (`wh-894`) |
+| Spanish flu: first wave / deadliest wave / third wave | from March 1918 / September–November 1918 / early 1919 CE | Taubenberger and Morens 2006 (`wh-895`) |
+| Spanish flu: deaths | about 17.4 million; at least 50, perhaps 100 million | Spreeuwenberg et al. 2018; Johnson and Mueller 2002, both through Roser (`wh-895`) |
+| Russian Revolution: began / tsar abdicated / Bolsheviks took power / Assembly closed | 23 February (Old Style) = 8 March / 2 March (Old Style) = 15 March / 25 October (Old Style) = 7 November 1917 / 6 January (Old Style) = 19 January 1918 CE | Wade; Rabinowitch; Nicholas II’s manifesto; Lenin’s decree (`wh-896`) |
+| Vladimir Lenin: born / head of government / Red Terror / died | 10 April (Old Style) = 22 April 1870 / 26 October (Old Style) = 8 November 1917 / 5 September 1918 / 21 January 1924 CE | Read; Reed; Frame; von Geldern (`wh-897`) |
+| Bolsheviks: split / Prague conference / took power / renamed | July – August 1903 / January 1912 / 25 October (Old Style) = 7 November 1917 / 8 March 1918 CE | Koenker; Coombs; Rabinowitch; the Seventh Congress (`wh-898`) |
+| Russian Civil War: main war / Whites stopped at Orel / Kronstadt crushed / dead | May 1918 – November 1920 (wider count October 1917 – 1922) / October 1919 / 18 March 1921 CE / 7–10 million in 1917–21, an estimate | Raleigh; Frame; Kopisto; von Geldern (`wh-899`) |
+| Soviet Union: founded / constitution / war dead / Sputnik 1 / Gorbachev resigned / dissolved | 30 December 1922 / 31 January 1924 / 26–27 million in 1941–45 / 4 October 1957 / 25 December 1991 / 26 December 1991 CE | Siegelbaum; Brainerd; NASA; Encyclopedia of Ukraine; Office of the Historian (`wh-900`) |
 | Joseph Stalin: general secretary / died | 1922 / 5 March 1953 CE | the *Encyclopedia of Ukraine*; Siegelbaum (`wh-901`); no birth date, no source read settles it |
 | Five-year plans: first plan / declared fulfilled / second plan | 1928 – 1932 / 7 January 1933 / 1933 – 1937 CE | Siegelbaum; Stalin's report; the resolution of January 1932 (`wh-902`) |
 | Holodomor: famine / exit from Ukraine and the Kuban banned | 1932 – 1933 / 22 January 1933 CE | Klid and Makuch; Werth (`wh-903`) |
@@ -1748,106 +1772,106 @@ wh-797: 1881; 4; 1882; 1910; 1930
 wh-798: 1833; 1837; 24; 1844; 27; 1866
 wh-799: 17; 1807; 1838; 1843
 wh-800: 25; 1859; 17; 1869; 1875; 26; 1956
-wh-801: 1648; 1861; 1871
+wh-801: 1648; 1861; 1871; 30 January 1923
 wh-802: 26; 1859; 17; 1861; 20; 1870
 wh-803: 4; 1807; 11; 1860; 26; 2; 1882
 wh-804: 1867; 18; 1871; 16
 wh-805: 1; 1815; 1862; 1871; 1890; 30; 1898
-wh-806: 19; 1870; 2; 104,000; 28; 1871
-wh-807: 1867; 1918
+wh-806: 19 July 1870; 104,000; 2 September 1870; 28 January 1871; 10 May 1871
+wh-807: 1867; 1908; 11 November 1918
 wh-808: 3; 1839; 18; 1856; 1876
 wh-809: 1853; 1854; 1855; 30; 1856
-wh-810: 1649; 55; 1783; 1861
-wh-811: 3; 1861; 19; 17; 5; 20; 6; 49
-wh-812: 12; 1861; 9; 1865; 618,222; 750,000
+wh-810: 1649; 1783; 55; 1807; 3; 1861; 19
+wh-811: 3; 1861; 19; 17; 5; 49; 1907; 20
+wh-812: 12; 1861; 9; 1865; 6; 618,222; 750,000
 wh-813: 12; 1809; 4; 1861; 15; 1865; 1; 1863
 wh-814: 22; 1862; 1; 1863
 wh-815: 1865; 1877; 9; 1868; 3; 1870
-wh-816: 1845; 29; 2; 1848
-wh-817: 28; 1830; 1831; 1832; 1838; 1839; 4,000
-wh-818: 1848; 19; 1893; 1918; 30; 18; 1920
+wh-816: 1845; 27; 2; 1848; 55%
+wh-817: 28; 1830; 1831; 1833; 1838; 1839; 4,000 – 5,000
+wh-818: 1848; 19; 1893; 6; 1918; 30; 1928; 18; 1920
 wh-819: 27; 1759; 1790; 1792; 10; 1797
-wh-820: 1842; 1848; 1875
-wh-821: 1857; 1876; 24; 1882
-wh-822: 12; 1809; 27; 1831; 2; 1836; 24; 1859; 19; 1882
-wh-823: 24; 1859; 1872; 1,250
-wh-824: 12; 1763; 1852; 28; 1882; 6; 13
+wh-820: 1842; 1848; 1858; 1872; 1875
+wh-821: 1857; 1867; 1876; 24 March 1882
+wh-822: 12; 1809; 27; 1831; 2; 1836; 1 July 1858; 24; 1859; 19; 1882
+wh-823: 24; 1859; 1869; 1872; 1,250
+wh-824: 12; 1763; 1852; 4 September 1872; 28; 1882; 6; 13
 wh-825: 3; 1833; 1835
-wh-826: 10.8; 1876; 90.4; 1900; 1884
-wh-827: 1880; 1914; 1884; 1885; 1896; 90.4; 1900
+wh-826: 1870; 1914; 10.8; 1876; 90.4; 1884; 1900
+wh-827: 10.8; 1876; 90.4; 1900; 1880; 1914; 15; 1884; 26; 1885; 1; 1896
 wh-828: 15; 1884; 26; 1885
 wh-829: 1; 1885; 15; 1908
 wh-830: 5; 1853; 1888; 17; 1890; 1896; 26; 1902
-wh-831: 11; 1879; 22; 1,300; 4
-wh-832: 11; 1899; 31; 1902; 22,000
-wh-833: 1; 1896; 100,000; 18,000; 20,000
+wh-831: 11; 1878; 22; 1879; 1,300; 4
+wh-832: 11; 1899; 31; 1902; 22,000; 28,000; 20,000
+wh-833: 2; 1889; 1; 1896; 26; 4,000 – 6,000; 5,600
 wh-834: 1904; 1908; 2; 28; 2021; 80; 50
 wh-835: 1905; 1907; 75,000; 300,000
-wh-836: 23; 1757; 3,000; 50,000
-wh-837: 1; 1858; 1877; 15; 1947; 700
-wh-838: 10; 1857; 19; 1858
-wh-839: 28; 1885; 1906; 1907
-wh-840: 1839; 1842; 29; 1856; 1860
-wh-841: 1842; 1899; 11; 1943
-wh-842: 1851; 19; 1853; 1864; 20
-wh-843: 1898; 1899; 20; 14; 1900; 7; 1901; 450
-wh-844: 3; 1868; 29; 1871
-wh-845: 1870; 6; 1945
-wh-846: 25; 1894; 16; 17; 1895
-wh-847: 8; 1904; 27; 28; 1905; 5
-wh-848: 1911; 1937; 1938
+wh-836: 23 June 1757; 2 July 1757; 3,000; 50,000
+wh-837: 1 November 1858; 1 January 1877; 15 August 1947; 700
+wh-838: 10 May 1857; 14 September 1857; 19 June 1858; 8 July 1859
+wh-839: 28 December 1885; 1906; 27 December 1907
+wh-840: 3 November 1839; 29 August 1842; 1856; 24 October 1860
+wh-841: 29 August 1842; 1899; 1923; 11 January 1943
+wh-842: 11 January 1851; 19 March 1853; 19 July 1864; 20 to 30 million
+wh-843: 1898; 1899; 20 June – 14 August 1900; 7 September 1901; 450 million
+wh-844: 3 January 1868; 27 June 1869; 29 August 1871; 261
+wh-845: 1870; 6 November 1945
+wh-846: 25 July 1894; 16 September 1894; 17 April 1895
+wh-847: 8 February 1904; 27 – 28 May 1905; 5 September 1905
+wh-848: 1612; 1911; 1937; 1938
 wh-849: 1834; 12; 1917; 2; 1920; 1
 wh-850: 1896; 1901; 20; 940; 32,000
-wh-851: 1795; 1799; 29; 1864; 9; 1910; 63; 2010
-wh-852: 5; 1830; 1913; 1999
-wh-853: 13; 1787; 18; 20; 1788; 26; 11
-wh-854: 6; 1840; 21; 500; 1975
-wh-855: 1775; 1883; 1950
-wh-856: 50; 1846; 1924; 1917; 1921
+wh-851: 635; 1795; 1799; 29; 1864; 9; 1910; 63; 2010
+wh-852: 5; 1830; 19; 1913; 1999
+wh-853: 13; 1787; 18; 20; 1788; 26; 11; 732
+wh-854: 6; 1840; 21; 500; 39; 1975
+wh-855: 1775; 1883; 14; 1933; 1950
+wh-856: 1845; 1855; 50; 1846; 1924; 52; 1860; 1914; 1917; 1921
 wh-857: 1860; 6; 1882; 1893; 45
-wh-858: 1850; 1913; 1853; 25; 6
-wh-859: 14; 1879; 20; 1883; 4; 1884
+wh-858: 1850; 1913; 1853; 25; 6; 1870; 1930
+wh-859: 14; 1879; 17; 1881; 20; 1883; 4; 1884
 wh-860: 1829; 1852; 1975
 wh-861: 20; 1910; 5; 1917; 30; 1920; 1.9; 3.5
-wh-862: 13; 1888; 600,000
-wh-863: 1794; 1796; 30; 1906; 31; 1925
-wh-864: 20; 1853; 1; 1868; 23; 1910; 1874; 1905
-wh-865: 24; 1908; 17; 27; 1909; 281
-wh-866: 1882; 1896; 29; 31; 1897; 14; 1948
-wh-867: 1821; 1871; 1931
-wh-868: 5; 1858; 27; 1866
+wh-862: 28; 1871; 13; 1888; 600,000
+wh-863: 1794; 1796; 1813; 1828; 30; 1906; 31; 1925
+wh-864: 20; 1853; 1; 1868; 1874; 1905; 3; 1893; 23; 1910
+wh-865: 3; 24; 1908; 17; 27; 1909
+wh-866: 1882; 14; 1896; 29; 31; 1897; 1948; 726,000
+wh-867: 1717; 1821; 1871; 1873; 21; 1931; 20 April 1933
+wh-868: 5; 1858; 16; 27; 1866
 wh-869: 1851; 48,240,765; 1900; 1928; 6
 wh-870: 1818
-wh-871: 28; 1914; 11; 1918; 65; 10
-wh-872: 4; 1894; 8; 1904; 31; 1907
+wh-871: 28; 1914; 6; 1917; 11; 1918; 65; 10
+wh-872: 4; 1894; 8; 1904; 31; 1907; 5; 1914
 wh-873: 28; 1914; 19
 wh-874: 28; 1914; 5; 6; 23; 48; 4
-wh-875: 1905; 1914; 5
-wh-876: 1914; 8; 1918; 11; 600
-wh-877: 1864; 1914; 4; 6
+wh-875: 1905; 4; 1914; 5; 12; 9
+wh-876: 1914; 18; 8; 1918; 11; 600
+wh-877: 1864; 1865; 1914; 4; 6
 wh-878: 5; 12; 1914
 wh-879: 21; 18; 1916; 700,000
 wh-880: 1; 18; 1916; 57,470; 12
-wh-881: 18; 1915; 25; 9; 1916
-wh-882: 1914; 1916; 3; 1918
-wh-883: 4; 1915; 7; 1,198; 1; 1917
-wh-884: 1899; 22; 1915; 17; 1925; 1; 1.3
-wh-885: 7; 1914; 1916; 1917
-wh-886: 1915; 19; 1917; 73; 1; 1918; 134; 700,000
-wh-887: 1915; 1916; 24; 664,000; 1.5
-wh-888: 10; 1916; 6; 1917; 1; 1918
-wh-889: 1916; 26; 1917; 1920
-wh-890: 31; 1917; 2; 24; 1922
-wh-891: 2; 1917; 4; 82; 6; 18
-wh-892: 8; 1918; 11; 5; 10; 00
+wh-881: 19; 18; 1915; 25; 9; 1916; 58,000; 78,000; 87,000
+wh-882: 17; 1914; 1915; 4; 1916; 3; 1918
+wh-883: 4; 1915; 7; 1,198; 1916; 1; 1917
+wh-884: 29; 1899; 22; 1915; 17; 1925; 1; 1.3
+wh-885: 8; 1914; 1916; 1917; 14; 1918
+wh-886: 19; March 1915; January 1917; 73; 1; July 1918; 134; 700,000
+wh-887: 24; April 1915; 27; May 1915; 1916; 664,000; 1.5
+wh-888: 5; June 1916; 10; 6; July 1917; 1; October 1918
+wh-889: 9; 16; May 1916; 26; November 1917; April 1920
+wh-890: 31; October 1917; 2; November 1917; 24; July 1922
+wh-891: 2; 1917; 4; 82; 6; 18; 116,516
+wh-892: 8; 1918; 11; 5; 10; 00; 11,000
 wh-893: 28; 1919; 10; 1920; 132; 1921; 100,000
-wh-894: 10; 1920; 19; 1946; 63
-wh-895: 1918; 1919; 500; 50
-wh-896: 15; 1917; 2; 7; 25; 19; 1918
-wh-897: 22; 1870; 1917; 1924; 21
-wh-898: 1903; 1912; 7; 1917; 1918
-wh-899: 1918; 1920; 18; 1921
-wh-900: 30; 1922; 31; 1924; 26; 1991; 15
+wh-894: 10; 1920; 15; 19; 1946; 63; 60
+wh-895: 1918; 1919; 500; 17; 100; 50
+wh-896: 8 March 1917; 23 February; 15 March 1917; 2 March; 7 November 1917; 25 October; 19 January 1918; 6 January
+wh-897: 22 April 1870; 10 April; 8 November 1917; 5 September 1918; March 1921; 21 January 1924
+wh-898: 1903; January 1912; 7 November 1917; 25 October; 8 March 1918
+wh-899: May 1918; October 1919; November 1920; 18 March 1921; 7 to 10 million
+wh-900: 30 December 1922; 31 January 1924; 26 December 1991; 15
 wh-901: 18; 1878; 3; 1922; 16; 1952; 1936; 1938; 5; 1953
 wh-902: 1928; 1932; 7; 1933; 1937
 wh-903: 1932; 1933; 22; 2.6; 7

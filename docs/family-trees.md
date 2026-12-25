@@ -71,6 +71,16 @@ The first trees (2026-12-10) were gr-897 Apollo, gr-938 Oedipus, rm-904 Jupiter,
 subject was already a person in one of them were pointed in (Zeus, Hera, Mars, Juno, Mark Antony, Nero …). Those 31 subjects are not
 `full`: their own trees are still to be researched.
 
+The Greek gods' tree was widened in the audit of `gr-801`–`900` (the Titans, the children of Cronus and of Zeus). On 2026-12-24 the audit
+of `gr-901`–`1000` made it "The Greek gods and heroes": 200 people, with the monsters of the *Theogony*, Prometheus to Hellen, the sons
+of Aeolus, Perseus to Heracles, Minos, Theseus, Jason and Medea, the houses of Aeacus, Priam, Tyndareus and Pelops, and Odysseus. The same
+audit gave `thebes` the king of Argos, Amphiaraus and his sons, and pointed 34 more cards in. Every relation was read off the cited passage;
+where writers disagree a `notes` row says so. The theoi.com links of the two Greek families became the same translations at Perseus.
+- **Cadmus is left out on purpose.** He is the father of Semele and Autonoe (`greek-gods`) and the ancestor of Labdacus (`thebes`); adding him
+  would join the two families, which must then be merged into one. Their notes say "daughter of Cadmus of Thebes" instead.
+- **Aeneas lives in `roman-gods` only**, so `gr-965` and `rm-055` share that tree (a person is never copied into a second family). His
+  father, Anchises, was added there.
+
 ## The explorer (`cardFamilyHTML`, `mountCardFamily`, `famMount` in app.js)
 
 `cardFamilyHTML` writes a placeholder directly below the reader's note (2026-12-15, on request; from 2026-12-13 it sat directly above the Sources, and before that between the Overview and the Background); `mountCardFamily` (called from `mountCardMaps`, so every

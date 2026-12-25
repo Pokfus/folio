@@ -31,8 +31,9 @@ const TERM = new Map();   // normalised surface → glossary key
 for (const k of Object.keys(G.GLOSSARY || {})) {
   if (!k.includes("(") || !TERM.has(norm(k))) TERM.set(norm(k), k);   // a bare key beats a qualified namesake ("Battle_of_Thermopylae" vs "…_(191_BCE)")
   const t = (G.GLOSSARY_TITLES || {})[k]; if (t) TERM.set(norm(t), k);
-  ((G.GLOSSARY_ALIASES || {})[k] || []).forEach((a) => TERM.set(norm(a), k));
 }
+for (const k of Object.keys(G.GLOSSARY || {}))   // and a key or title beats an alias ("Indian National Congress (Organisation)" is an alias of Syndicate_Congress)
+  ((G.GLOSSARY_ALIASES || {})[k] || []).forEach((a) => { if (!TERM.has(norm(a))) TERM.set(norm(a), k); });
 const years = (s) => new Set([...String(s || "").replace(/<[^>]*>/g, " ").matchAll(/\b\d+(?:\.\d+)?\b/g)].map((m) => m[0]));
 
 function extraChecks(c, finding) {
