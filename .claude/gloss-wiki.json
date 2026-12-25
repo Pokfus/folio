@@ -4881,7 +4881,7 @@
 "Eyre_Crowe_memorandum":{"s":"missing"},
 "Fa-Hien_Lena":{"s":"ok","t":"Fa Hien Cave","m":true},
 "Fabergé_egg":{"s":"ok"},
-"Fabi_(currency)":{"s":"broader","t":"Chinese National Currency","rc":"none"},
+"Fabi_(currency)":{"s":"ok","t":"Chinese National Currency","m":true},
 "Fabian_strategy":{"s":"ok"},
 "Fabri_tignarii":{"s":"missing"},
 "Fabula_palliata":{"s":"ok"},
