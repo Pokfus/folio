@@ -927,10 +927,11 @@ Filled batch by batch, from the source each row names.
 | Second Battle of El Alamein | 23 October – 4 November 1942 CE (some works count the pursuit, to 11 November) | the National Army Museum; Alexander’s despatch; O’Connor 2020 (`wh-933`) |
 | The Holocaust (persecution and murder; mass murder from June 1941) | 1933 – 1945 CE | the Holocaust Museum; Burzlaff 2026 on the narrower and wider spans (`wh-934`) |
 | Auschwitz: first prisoners / mass gassing at Birkenau / liberated | 14 June 1940 / March 1942 / 27 January 1945 CE | the Holocaust Museum; Dąbrowski 2020 (`wh-935`) |
-| Normandy landings: landings / campaign (Canadian War Museum) | 6 June 1944 / 6 June – 21 August 1944 CE | the National Army Museum; the Canadian War Museum (`wh-937`) |
-| Battle of the Bulge: began / Bastogne relieved / end (National WWII Museum) | 16 December 1944 / 26 December 1944 / 25 January 1945 CE | the National WWII Museum; Cole (`wh-938`) |
-| Battle of Berlin | 16 April – 2 May 1945 CE | Ziemke; the Holocaust Museum (`wh-939`) |
-| Atomic bombings: Hiroshima / Nagasaki | 6 August 1945 / 9 August 1945 CE | the National Archives; Truman's statement (`wh-940`) |
+| Resistance movements: span / Kragujevac shootings / Warsaw ghetto rising | 1937–1945 / 19–21 October 1941 / April–May 1943 CE | Kochanski 2022; Esherick 2017; Tomanić 2020; USHMM (`wh-936`) |
+| Normandy landings: landings / campaign | 6 June 1944 / 6 June – 21 August 1944 CE | the National Army Museum; the Canadian War Museum (`wh-937`) |
+| Battle of the Bulge: began / Bastogne relieved / German line restored | 16 December 1944 / 26 December 1944 / 28 January 1945 CE | Cole 1965; MacDonald 1973; the US National Archives (`wh-938`) |
+| Battle of Berlin: began / city surrounded / Hitler’s suicide / city surrendered | 16 April / 25 April / 30 April / 2 May 1945 CE | Ziemke 1968; Deutsches Historisches Museum (`wh-939`) |
+| Atomic bombings: Hiroshima / Nagasaki / surrender broadcast | 6 August 1945 / 9 August 1945 / 15 August 1945 CE | US Department of Energy; Hasegawa 2007 (`wh-940`) |
 | Surrender of Japan: terms accepted / broadcast / instrument signed | 14 August 1945 / 15 August 1945 / 2 September 1945 CE | Truman's news conference; Avalon (`wh-941`) |
 | Nuremberg trials: tribunal made / main trial / later trials | 8 August 1945 / 20 November 1945 – 1 October 1946 / December 1946 – April 1949 CE | the London Agreement; the Nuremberg municipal museum (`wh-942`); the Holocaust Museum gives April 1948 for the end of the later trials |
 | Displaced persons: DP camps | 1945 – 1952 CE | the Holocaust Museum (`wh-943`) |
@@ -1898,7 +1899,7 @@ wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 90,000
 wh-921: 26 May; 4 June 1940; 338,226
 wh-922: 10 July; 31 October 1940; 449; 1,636
 wh-923: 7 September 1940; 14; 10; 11 May 1941; 43,685
-wh-924: 18 December 1940; 22 June 1941; 5 December; 3.3 million of 5.7 million
+wh-924: 22 June 1941; 5 December
 wh-925: 8 September 1941; 27 January 1944; 872; 632,253; 1 million
 wh-926: 17; 1942; 2; 1943; 400,000; 91,000
 wh-927: 7 July 1937; 2 September 1945; 14; 20; 95.4
@@ -1910,11 +1911,11 @@ wh-932: 13 September 1940; 13 May 1943
 wh-933: 23 October; 4 November 1942; 13,500
 wh-934: 1933; 1941; 1945; 6
 wh-935: 14; 1940; 1942; 27; 1945; 1.1
-wh-936: 1943
-wh-937: 6; 1944; 10,300; 4,436
-wh-938: 16; 1944; 25; 1945; 19,250
-wh-939: 16; 2; 1945; 2.5; 6,250
-wh-940: 6; 1945; 9; 110,000; 210,000
+wh-936: 1937–1945; 19–21 October 1941; April–May 1943
+wh-937: 6 June 1944; 4,436
+wh-938: 16 December 1944; 28 January 1945; 19,276
+wh-939: 16 April; 2 May 1945; 30 April 1945; 350,000
+wh-940: 6 August 1945; 9 August 1945; 110,000; 210,000
 wh-941: 14; 1945; 15; 2
 wh-942: 8; 1945; 20; 1; 1946; 1949; 19; 12
 wh-943: 10; 12; 1945; 6; 1948; 700,000; 1951
