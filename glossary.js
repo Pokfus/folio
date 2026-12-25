@@ -24955,7 +24955,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pashupati_seal": "c. 2600 – 1900 BCE",
 "Brahmana": "c. 900 – 700 BCE",
 "Yajurveda": "c. 1200 – 800 BCE",
-"Atharvaveda": "c. 1200 – 1000 BCE"
+"Atharvaveda": "c. 1200 – 1000 BCE",
+"Second_urbanisation": "c. 600 – 300 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
