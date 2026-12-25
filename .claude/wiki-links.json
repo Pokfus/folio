@@ -2236,7 +2236,7 @@
    "status": "ok"
   },
   "gr-167": {
-   "answer": "votive dedication",
+   "answer": "early Greek votive dedication",
    "title": null,
    "url": null,
    "via": null,
@@ -22698,7 +22698,7 @@
    "status": "ok"
   },
   "gr-601": {
-   "answer": "Medea",
+   "answer": "Medea (play)",
    "title": "Medea (play)",
    "url": "https://en.wikipedia.org/wiki/Medea_(play)",
    "via": "glossary",
@@ -35205,10 +35205,11 @@
   },
   "gr-909": {
    "answer": "narthex",
-   "title": "Narthex",
-   "url": "https://en.wikipedia.org/wiki/Narthex",
+   "title": "Ferula communis",
+   "url": "https://en.wikipedia.org/wiki/Ferula_communis",
    "via": "answer",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "gr-910": {
    "answer": "Pandora",
@@ -44303,11 +44304,11 @@
   },
   "rm-916": {
    "answer": "feriae",
-   "title": "Feria",
-   "url": "https://en.wikipedia.org/wiki/Feria",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Feriae"
+   "title": "Roman festivals",
+   "url": "https://en.wikipedia.org/wiki/Roman_festivals",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-917": {
    "answer": "Saturnalia",
@@ -44371,11 +44372,11 @@
   },
   "rm-925": {
    "answer": "Augustales",
-   "title": "Sodales Augustales",
-   "url": "https://en.wikipedia.org/wiki/Sodales_Augustales",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Augustales"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "rm-926": {
    "answer": "consecratio",
@@ -44452,7 +44453,7 @@
    "status": "ok"
   },
   "rm-935": {
-   "answer": "fabula palliata",
+   "answer": "Roman comedy",
    "title": "Fabula palliata",
    "url": "https://en.wikipedia.org/wiki/Fabula_palliata",
    "via": "glossary",
@@ -44473,7 +44474,7 @@
    "status": "ok"
   },
   "rm-938": {
-   "answer": "satura",
+   "answer": "Roman satire",
    "title": null,
    "url": null,
    "via": null,
@@ -44917,17 +44918,11 @@
   },
   "rm-1000": {
    "answer": "Four Books of Architecture",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "I quattro libri dell'architettura",
-    "Ancient Roman architecture",
-    "Rome",
-    "Biblical canon",
-    "Etruscan architecture"
-   ]
+   "title": "I quattro libri dell'architettura",
+   "url": "https://en.wikipedia.org/wiki/I_quattro_libri_dell'architettura",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "cnh-502": {
    "answer": "Northern Yuan",
@@ -78234,10 +78229,11 @@
   },
   "us-804": {
    "answer": "Hundred Days",
-   "title": "Hundred Days",
-   "url": "https://en.wikipedia.org/wiki/Hundred_Days",
-   "via": "answer",
-   "status": "ok"
+   "title": "First 100 days of Franklin D. Roosevelt's presidency",
+   "url": "https://en.wikipedia.org/wiki/First_100_days_of_Franklin_D._Roosevelt%27s_presidency",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-805": {
    "answer": "New Deal",
@@ -86518,11 +86514,12 @@
    "status": "ok"
   },
   "eg-906": {
-   "answer": "Immortality of Writers",
-   "title": "The Immortality of Writers",
-   "url": "https://en.wikipedia.org/wiki/The_Immortality_of_Writers",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian literature",
+   "title": "Ancient Egyptian literature",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_literature",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-907": {
    "answer": "wisdom literature",
@@ -86588,18 +86585,12 @@
    "status": "ok"
   },
   "eg-915": {
-   "answer": "Hymns to Senusret III",
+   "answer": "ancient Egyptian hymn",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Senusret III",
-    "List of pharaohs deified during lifetime",
-    "Ramesses II",
-    "Isis",
-    "Ancient Egyptian literature"
-   ]
+   "manual": true
   },
   "eg-916": {
    "answer": "Hymn to the Nile",
@@ -86609,18 +86600,12 @@
    "status": "ok"
   },
   "eg-917": {
-   "answer": "Cairo Vase",
+   "answer": "ancient Egyptian love songs",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egypt",
-    "Egyptian Museum",
-    "Fawzia of Egypt",
-    "Poppy Flowers",
-    "Cleopatra"
-   ]
+   "manual": true
   },
   "eg-918": {
    "answer": "Lamentations of Isis and Nephthys",
@@ -86637,39 +86622,28 @@
    ]
   },
   "eg-919": {
-   "answer": "Bakenkhonsu",
-   "title": "Bakenkhonsu",
-   "url": "https://en.wikipedia.org/wiki/Bakenkhonsu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian autobiography",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-920": {
-   "answer": "Königsnovelle",
+   "answer": "ancient Egyptian royal inscription",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egyptian nationalism",
-    "Solomon",
-    "Kingdom of Israel (united monarchy)",
-    "Abgig obelisk",
-    "2 Samuel 7"
-   ]
+   "manual": true
   },
   "eg-921": {
-   "answer": "model letter",
+   "answer": "ancient Egyptian letter",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "K",
-    "Tau cross",
-    "Gimel",
-    "Amarna letter EA 10",
-    "Ancient Egypt"
-   ]
+   "manual": true
   },
   "eg-922": {
    "answer": "Calendar of Lucky and Unlucky Days",
@@ -86686,25 +86660,20 @@
    ]
   },
   "eg-923": {
-   "answer": "Onomasticon of Amenope",
-   "title": "Onomasticon of Amenope",
-   "url": "https://en.wikipedia.org/wiki/Onomasticon_of_Amenope",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-924": {
-   "answer": "House of Books",
+   "answer": "onomasticon",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "House of Knowledge",
-    "List of presidents of Egypt",
-    "Egypt",
-    "Freedom House",
-    "Ancient Egyptian architecture"
-   ]
+   "manual": true
+  },
+  "eg-924": {
+   "answer": "temple library",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-925": {
    "answer": "colophon",
@@ -86722,17 +86691,12 @@
    "from": "Papyrus roll"
   },
   "eg-927": {
-   "answer": "Inaros–Petubastis cycle",
+   "answer": "Demotic literature",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "List of pharaohs",
-    "Ramesses II",
-    "Index of ancient Egypt–related articles",
-    "List of wars involving Iran (before 1979)"
-   ]
+   "manual": true
   },
   "eg-928": {
    "answer": "Setne Khamwas and Si-Osire",
@@ -86757,12 +86721,12 @@
    "from": "Ramesseum Papyri"
   },
   "eg-931": {
-   "answer": "Ancient Egyptian art",
+   "answer": "ancient Egyptian art",
    "title": "Art of ancient Egypt",
    "url": "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Ancient Egyptian art"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-932": {
    "answer": "hierarchical proportion",
@@ -86826,18 +86790,12 @@
    ]
   },
   "eg-939": {
-   "answer": "copper statues of Pepi I",
+   "answer": "ancient Egyptian statue",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Pepi I Meryre",
-    "Pepi II Neferkare",
-    "Sixth Dynasty of Egypt",
-    "Pyramid of Pepi I",
-    "Merenre Nemtyemsaf I"
-   ]
+   "manual": true
   },
   "eg-940": {
    "answer": "Kaaper",
@@ -86847,12 +86805,12 @@
    "status": "ok"
   },
   "eg-951": {
-   "answer": "cavetto cornice",
-   "title": "Cavetto",
-   "url": "https://en.wikipedia.org/wiki/Cavetto",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Cavetto cornice"
+   "answer": "ancient Egyptian architecture",
+   "title": "Ancient Egyptian architecture",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_architecture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-952": {
    "answer": "mudbrick",
@@ -86869,18 +86827,12 @@
    "status": "ok"
   },
   "eg-954": {
-   "answer": "Hathor column",
+   "answer": "ancient Egyptian column",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Hathor",
-    "Dendera temple complex",
-    "Mortuary temple of Hatshepsut",
-    "Memphis, Egypt",
-    "Horus"
-   ]
+   "manual": true
   },
   "eg-955": {
    "answer": "pylon",
@@ -86912,32 +86864,27 @@
   },
   "eg-958": {
    "answer": "dromos",
-   "title": "Chumbi Valley",
-   "url": "https://en.wikipedia.org/wiki/Chumbi_Valley",
-   "via": "variant",
-   "status": "redirect-broader",
-   "from": "Dromo"
-  },
-  "eg-959": {
-   "answer": "Temple of Derr",
-   "title": "Temple of Derr",
-   "url": "https://en.wikipedia.org/wiki/Temple_of_Derr",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-960": {
-   "answer": "Palace of Apries",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Memphis, Egypt",
-    "List of palaces in Egypt",
-    "Amasis II",
-    "List of palaces",
-    "Conspiracies in ancient Egypt"
-   ]
+   "manual": true
+  },
+  "eg-959": {
+   "answer": "rock-cut temple",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "eg-960": {
+   "answer": "ancient Egyptian palace",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-961": {
    "answer": "Kumma",
@@ -87015,12 +86962,12 @@
    ]
   },
   "eg-971": {
-   "answer": "Egyptian mathematics",
+   "answer": "ancient Egyptian mathematics",
    "title": "Ancient Egyptian mathematics",
    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_mathematics",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Egyptian mathematics"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-972": {
    "answer": "Egyptian numerals",
@@ -87051,22 +86998,20 @@
    "status": "ok"
   },
   "eg-976": {
-   "answer": "aroura",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Aroura",
-   "suggestions": [
-    "Aroura (Xenakis)"
-   ]
+   "answer": "ancient Egyptian geometry",
+   "title": "Egyptian geometry",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_geometry",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-977": {
-   "answer": "Ancient Egyptian units of measurement",
+   "answer": "ancient Egyptian units of measurement",
    "title": "Ancient Egyptian units of measurement",
    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_units_of_measurement",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-978": {
    "answer": "cubit",
@@ -87076,20 +87021,20 @@
    "status": "ok"
   },
   "eg-979": {
-   "answer": "Egyptian astronomy",
+   "answer": "ancient Egyptian astronomy",
    "title": "Egyptian astronomy",
    "url": "https://en.wikipedia.org/wiki/Egyptian_astronomy",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-980": {
    "answer": "Egyptian civil calendar",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Egyptian civil calendar",
-   "target": "Ancient Egyptian calendar#Civil calendar"
+   "title": "Ancient Egyptian calendar",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_calendar",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-981": {
    "answer": "Sothic cycle",
@@ -87113,11 +87058,12 @@
    "status": "ok"
   },
   "eg-984": {
-   "answer": "unequal hours",
-   "title": "Unequal hours",
-   "url": "https://en.wikipedia.org/wiki/Unequal_hours",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian timekeeping",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-985": {
    "answer": "ancient Egyptian medicine",
@@ -87127,12 +87073,12 @@
    "status": "ok"
   },
   "eg-986": {
-   "answer": "swnw",
-   "title": "Ancient Egyptian medicine",
-   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_medicine",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Swnw"
+   "answer": "ancient Egyptian physician",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-987": {
    "answer": "Edwin Smith Papyrus",
@@ -87149,33 +87095,36 @@
    "status": "ok"
   },
   "eg-989": {
-   "answer": "splint",
-   "title": "Splint (medicine)",
-   "url": "https://en.wikipedia.org/wiki/Splint_(medicine)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian surgery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-990": {
-   "answer": "castor oil",
-   "title": "Castor oil",
-   "url": "https://en.wikipedia.org/wiki/Castor_oil",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian pharmacology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-991": {
-   "answer": "Hesy-Ra",
-   "title": "Hesy-Ra",
-   "url": "https://en.wikipedia.org/wiki/Hesy-Ra",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian dentistry",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-992": {
-   "answer": "Papyrus Berlin 3027",
-   "title": "Erman Papyrus",
-   "url": "https://en.wikipedia.org/wiki/Erman_Papyrus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Papyrus Berlin 3027"
+   "answer": "healing spell",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-993": {
    "answer": "bow drill",
@@ -87185,11 +87134,12 @@
    "status": "ok"
   },
   "eg-994": {
-   "answer": "adze",
-   "title": "Adze",
-   "url": "https://en.wikipedia.org/wiki/Adze",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian tools",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-995": {
    "answer": "mortise and tenon",
@@ -87199,18 +87149,20 @@
    "status": "ok"
   },
   "eg-996": {
-   "answer": "Dahshur boats",
-   "title": "Dahshur boats",
-   "url": "https://en.wikipedia.org/wiki/Dahshur_boats",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian shipbuilding",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-997": {
-   "answer": "cobalt glass",
-   "title": "Cobalt glass",
-   "url": "https://en.wikipedia.org/wiki/Cobalt_glass",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "glassmaking",
+   "title": "Glass production",
+   "url": "https://en.wikipedia.org/wiki/Glass_production",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-998": {
    "answer": "electrum",
@@ -87234,27 +87186,28 @@
    "status": "ok"
   },
   "eg-941": {
-   "answer": "Colossi of Biahmu",
-   "title": "Pedestals of Biahmu",
-   "url": "https://en.wikipedia.org/wiki/Pedestals_of_Biahmu",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Colossi of Biahmu"
+   "answer": "colossal statue",
+   "title": "Colossal statue",
+   "url": "https://en.wikipedia.org/wiki/Colossal_statue",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-942": {
-   "answer": "androsphinx",
+   "answer": "sphinx",
    "title": "Sphinx",
    "url": "https://en.wikipedia.org/wiki/Sphinx",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Androsphinx"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-943": {
-   "answer": "Ostracon of Senenmut",
-   "title": "Ostracon of Senenmut",
-   "url": "https://en.wikipedia.org/wiki/Ostracon_of_Senenmut",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "figured ostracon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-944": {
    "answer": "Tomb of Two Brothers",
@@ -87264,11 +87217,12 @@
    "status": "ok"
   },
   "eg-945": {
-   "answer": "Treasure of El Lahun",
-   "title": "Treasure of El Lahun",
-   "url": "https://en.wikipedia.org/wiki/Treasure_of_El_Lahun",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian metalwork",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-946": {
    "answer": "core-formed glass",
@@ -87293,32 +87247,28 @@
    "from": "William the Hippo"
   },
   "eg-948": {
-   "answer": "Throne of Princess Sitamun",
-   "title": "Throne of Princess Sitamun",
-   "url": "https://en.wikipedia.org/wiki/Throne_of_Princess_Sitamun",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-949": {
-   "answer": "Iuty",
-   "title": "Iuty",
-   "url": "https://en.wikipedia.org/wiki/Iuty",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-950": {
-   "answer": "ka statue of Awibre Hor",
+   "answer": "ancient Egyptian furniture",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Hor Awibre",
-    "Ka statue",
-    "Art of ancient Egypt",
-    "Hatshepsut",
-    "Ramesses II"
-   ]
+   "manual": true
+  },
+  "eg-949": {
+   "answer": "ancient Egyptian artist",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "eg-950": {
+   "answer": "ka statue",
+   "title": "Ka statue",
+   "url": "https://en.wikipedia.org/wiki/Ka_statue",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-701": {
    "answer": "Hungarian Revolution of 1956",

@@ -6,10 +6,22 @@
 > is fetched by every visitor). The Atlas's content comes from generated files (`docs/atlas.md` §3), not from the editor. Everything below that names the Timeline tab describes the removed v1 editor.
 
 
-**Read this before adding a tab to the admin area or a figure to the Dashboard.** `CLAUDE.md`'s "How the
-app is wired" carries the rules each tab is held to — the ≤860px panel-cap exception list, the pair of
-colour rules every `data-atab` needs, and what the database may and may not be asked. This file carries
-the accounts behind them, moved out of CLAUDE.md verbatim.
+## Navigation and editing on phones (2026-12-24)
+
+`ADMIN_SECTIONS` supplies the desktop navigation and the **Sections** menu. Each section has an
+`adminIcon` and an accent colour for its resting and active states. Cards and Glossary share the
+resizable deck or tag tree, results and editor. At 960px and below, `adminPane` shows one at a time.
+Back returns to the mounted results with the search and selection intact. Open the deck or tag
+selector to reach the tree and its project controls. The other sections use the full available height.
+The old 300px cap and its exceptions, described in the history below, have been removed.
+
+In the card editor, tap text on a phone, double-click on desktop or focus the field and press Enter.
+Links and footnotes keep their own tap actions. Expand **Card details** for metadata. The same fields,
+preview, save handlers and local overlay serve both layouts.
+
+Dashboard search uses card answers, IDs and glossary titles and keys. The editor waits for the selected
+record’s extra fields before showing its form. Source and media statistics count only loaded records.
+**Load full statistics** requests the remaining card, glossary and Atlas data on demand.
 
 ## Admin → Dashboard (2026-09-11)
 
@@ -54,8 +66,7 @@ browser language, both labelled as such and neither sent anywhere.
 
 ## Admin → Quotes, and the two rules every later tab is held to (2026-09-11)
 
-**Read this before adding a tab to the admin area.** CLAUDE.md keeps both rules — lift the ≤860px panel cap
-and give the tab a colour pair. This is the bullet as it stood there, with both bug reports in full.
+The notes below record the original layout bugs. See “Navigation and editing on phones” above for the current layout.
 
 - **Admin → Quotes: the home page's daily quote, seen, edited and PLANNED (Aug 2026, on request).**
 `adminRenderQuotes`, a fifth tab taking over the admin area the way Feedback, Timeline and the Dashboard

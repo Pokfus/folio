@@ -7681,6 +7681,33 @@
    },
    "cards": 1
   },
+  "pl:q180212": {
+   "name": "Roman Forum",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q180212",
+   "at": [
+    12.4852,
+    41.8922
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Roman Forum",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q133444874",
+     "Q1200957",
+     "Q1062780",
+     "Q839954",
+     "Q684740",
+     "Q174782"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q180422": {
    "name": "Golden Temple",
    "kind": "site",
@@ -15128,6 +15155,31 @@
      "Q15661340",
      "Q5999924",
      "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
+  "pl:q333906": {
+   "name": "Capitoline Museums",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q333906",
+   "at": [
+    12.4828,
+    41.8931
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Capitoline Museums",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q124830213",
+     "Q3329412",
+     "Q207694",
+     "Q33506"
     ],
     "via": "title",
     "km": 0
