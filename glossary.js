@@ -16732,7 +16732,10 @@ window.GLOSSARY = {
 "Fall_of_Khazaria": "",
 "Sviatoslav's_invasion_of_Bulgaria": "",
 "Vladimir's_pagan_reform": "",
-"Choice_of_faiths": ""
+"Choice_of_faiths": "",
+"Novgorod_Land": "",
+"Towns_of_Kievan_Rus'": "",
+"Slave_trade_in_Kievan_Rus'": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -19030,11 +19033,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Birch_bark_manuscript": "11th–15th century",
 "Church_Slavonic": "from 863 CE",
 "Detinets": "9th – 15th century CE",
-"Druzhina": "9th – 12th century CE",
-"Grivna": "11th – 14th century CE",
+"Druzhina": "9th – 12th century",
+"Grivna": "11th – 14th century",
 "Kyiv_Pechersk_Lavra": "from 1051",
 "Old_East_Slavic": "11th–14th century",
-"Rota_system": "11th – 13th century CE",
+"Rota_system": "11th – 13th century",
 "Saqaliba": "9th – 11th century CE",
 "Sermon_on_Law_and_Grace": "1037 or 1049 CE",
 "Council_of_Liubech": "1097",
@@ -19042,10 +19045,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Instruction_of_Vladimir_Monomakh": "c. 1099 – 1125",
 "Cumans": "11th – 13th centuries",
 "Mstislav_I_of_Kiev": "ruled 1125 – 1132",
-"Novgorod_Republic": "1136 – 1471 CE",
+"Novgorod_Republic": "1136 – 1478",
 "Yugra": "first named c. 1096 CE",
-"Vladimir-Suzdal": "12th – 13th century",
-"Andrey_Bogolyubsky": "ruled 1157 – 1174 CE",
+"Vladimir-Suzdal": "12th – 14th century",
+"Andrey_Bogolyubsky": "c. 1111/1112 – 1174",
 "Church_of_the_Intercession_on_the_Nerl": "12th century",
 "Kingdom_of_Galicia–Volhynia": "1199 – 1340",
 "Principality_of_Chernigov": "from 1054",
@@ -24937,7 +24940,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fall_of_Khazaria": "965 – 969 CE",
 "Sviatoslav's_invasion_of_Bulgaria": "967/968 – 971 CE",
 "Vladimir's_pagan_reform": "980 – 988 CE, by the chronicle",
-"Choice_of_faiths": "set in 986 – 987 CE"
+"Choice_of_faiths": "set in 986 – 987 CE",
+"Veche": "10th – 16th century",
+"Novgorod_Land": "10th century – 1478",
+"Towns_of_Kievan_Rus'": "9th – 13th century",
+"Slave_trade_in_Kievan_Rus'": "9th – 13th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27444,7 +27451,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cumans": ["Cuman","Polovtsy","Polovtsian","Polovtsians"],
 "Mstislav_I_of_Kiev": ["Mstislav I of Kyiv","Mstislav I of Kiev","Mstislav the Great","Mstislav I"],
 "Vladimir-Suzdal": ["Vladimir-Suzdal Principality","grand princedom of Vladimir","Grand Principality of Vladimir"],
-"Andrey_Bogolyubsky": ["Andrei Bogolyubsky","Bogolyubsky"],
+"Andrey_Bogolyubsky": ["Andrei Bogolyubsky","Andrei Bogoliubsky","Bogolyubsky"],
 "All-Russian_nation": ["all-Russian nation"],
 "Cross-in-square": ["cross-in-square church","cross-in-square plan"],
 "Kingdom_of_Galicia–Volhynia": ["Galicia–Volhynia","Galicia-Volhynia","Galician–Volhynian principality","Galician-Volhynian principality"],
@@ -36566,7 +36573,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Old_East_Slavic": ["Old East Slavic","Old Russian","Old Rusian","Old East Slavic language"],
 "Church_Slavonic": ["Church Slavonic","Old Church Slavonic","Church Slavic","Old Slavonic"],
 "Council_of_Liubech": ["Congress of Liubech","Liubech congress"],
-"Instruction_of_Vladimir_Monomakh": ["Testament of Vladimir Monomakh","Pouchenie"]
+"Instruction_of_Vladimir_Monomakh": ["Testament of Vladimir Monomakh","Pouchenie"],
+"Novgorod_Republic": ["Republic of Novgorod","Novgorodian Republic"],
+"Veche": ["veche","Vieche","Viche"],
+"Novgorod_Land": ["Novgorodian Land","Novgorod Lands","Land of Novgorod"],
+"Druzhina": ["druzhina","druzhyna","druzhinas","druzhinniki"],
+"Towns_of_Kievan_Rus'": ["towns of Kievan Rus'","towns of Rus'","Old Russian towns","Gardariki","Garðaríki"],
+"Slave_trade_in_Kievan_Rus'": ["slave trade in Kievan Rus'","slave trade of Rus'","Rus' slave trade","Kievan Rus' slave trade"],
+"Grivna": ["grivna","grivnas","grivny","hryvnia of Rus'"],
+"Rota_system": ["rota system","rota","lestvitsa system","ladder system"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -41119,11 +41134,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Birch_bark_manuscript": ["object","writing","language","history","kievan rus"],
 "Church_Slavonic": ["language","religion","literature","christianity","kievan rus"],
 "Detinets": ["building","warfare","architecture","history","urbanism"],
-"Druzhina": ["institution","warfare","politics","history","aristocracy"],
-"Grivna": ["object","trade","economy","money","history"],
+"Druzhina": ["institution","warfare","politics","history","kievan rus","aristocracy"],
+"Grivna": ["object","trade","economy","money","history","kievan rus"],
 "Kyiv_Pechersk_Lavra": ["institution","religion","kievan rus","ukraine","christianity"],
 "Old_East_Slavic": ["language","history","kievan rus","literature"],
-"Rota_system": ["concept","politics","succession","history","law"],
+"Rota_system": ["concept","politics","succession","history","law","kievan rus"],
 "Saqaliba": ["people","trade","slavery","history","islam"],
 "Sermon_on_Law_and_Grace": ["text","religion","christianity","literature","rhetoric"],
 "Council_of_Liubech": ["event","politics","history","kievan rus","succession"],
@@ -53660,7 +53675,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Fall_of_Khazaria": ["event","warfare","history","khazars","kievan rus"],
 "Sviatoslav's_invasion_of_Bulgaria": ["war","history","warfare","kievan rus","byzantium","bulgaria"],
 "Vladimir's_pagan_reform": ["event","religion","politics","history","kievan rus"],
-"Choice_of_faiths": ["legend","religion","history","text","kievan rus"]
+"Choice_of_faiths": ["legend","religion","history","text","kievan rus"],
+"Novgorod_Land": ["place","geography","history","trade","novgorod"],
+"Towns_of_Kievan_Rus'": ["concept","urbanism","history","kievan rus","trade","fortification"],
+"Slave_trade_in_Kievan_Rus'": ["institution","slavery","trade","history","kievan rus","economy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

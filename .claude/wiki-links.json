@@ -31402,35 +31402,40 @@
    "title": "Druzhina",
    "url": "https://en.wikipedia.org/wiki/Druzhina",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-067": {
-   "answer": "detinets",
-   "title": "Detinets",
-   "url": "https://en.wikipedia.org/wiki/Detinets",
+   "answer": "towns of Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-068": {
-   "answer": "Saqaliba",
-   "title": "Saqaliba",
-   "url": "https://en.wikipedia.org/wiki/Saqaliba",
+   "answer": "slave trade in Kievan Rus'",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-069": {
    "answer": "grivna",
    "title": "Grivna",
    "url": "https://en.wikipedia.org/wiki/Grivna",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-070": {
    "answer": "rota system",
    "title": "Rota system",
    "url": "https://en.wikipedia.org/wiki/Rota_system",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-071": {
    "answer": "Council of Liubech",
@@ -31491,11 +31496,12 @@
    "status": "ok"
   },
   "ru-078": {
-   "answer": "Yugra",
-   "title": "Yugra",
-   "url": "https://en.wikipedia.org/wiki/Yugra",
+   "answer": "Novgorod Land",
+   "title": "Novgorod Land",
+   "url": "https://en.wikipedia.org/wiki/Novgorod_Land",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-079": {
    "answer": "Vladimir-Suzdal",
