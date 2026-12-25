@@ -421,6 +421,7 @@ function crosswordForPage(cells) {
        RULE and not on a stale copy of it. */
     const [ctx, page] = await fresh();
     watch(page, "[home]");
+    await page.addInitScript(() => localStorage.setItem("folio_home_seen_v1", "1"));  // returning dashboard
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1400);
     const home = await page.evaluate(() => ({

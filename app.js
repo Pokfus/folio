@@ -2498,6 +2498,8 @@
   /* ---------- state / persistence ---------- */
   cardDeltaPruneAndStore();   // saved edits the shipped files now carry leave the overlay (see cardDeltaPrune)
   const STORE_KEY = "folio_v1";
+  const TOUR_KEY = "folio_tour_v1";
+  const HOME_SEEN_KEY = "folio_home_seen_v1";
   const DEFAULT_THEME = "spark";
   function defaultState() {
     return {
@@ -2746,6 +2748,9 @@
       if (JSON.stringify(now) !== was) st[k] = now;
     });
   }
+  // Remember the state on arrival, before boot or a preview can save preferences.
+  // Keep the welcome page available across hash navigation during this visit.
+  let firstVisit = true;
   let S = load();
   migrateDinoIds(S);
   if (S.settings && !S.settings.home) S.settings.home = { name: "Netherlands", lon: 5.32, lat: 52.1 };   // back-fill for saves made before Home location existed (settings are shallow-merged, so an older save's settings object lacks it)
@@ -2850,6 +2855,7 @@
   function load() {
     try {
       const raw = localStorage.getItem(STORE_KEY);
+      firstVisit = !raw && !localStorage.getItem(HOME_SEEN_KEY) && !localStorage.getItem(TOUR_KEY);
       if (!raw) return defaultState();
       return Object.assign(defaultState(), JSON.parse(raw));
     } catch (e) {
@@ -23831,6 +23837,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const root = view.firstElementChild;
     _renderFrom = _renderLast; _renderLast = current.name;
     (PAGES[current.name] || PAGES.home)(root, current.params);
+    const welcome = root.classList.contains("welcome");
+    if (document.body.classList.contains("first-home") !== welcome) {
+      document.body.classList.toggle("first-home", welcome);
+      document.querySelectorAll('.tab[data-route="decks"] .tab-label').forEach((label) => {
+        label.textContent = welcome ? "Flashcards" : "Collections";
+      });
+    }
     // one system of measurement, the reader's — see the units block above
     unitizeTree(root);
     // …and one system of spelling, likewise. Deliberately AFTER the units pass: `kilometres` becomes
@@ -26840,7 +26853,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <figcaption>Each review lands just before you would forget, and each one makes the memory last longer.</figcaption>
     </figure>`;
   }
-  const TOUR_KEY = "folio_tour_v1";
   function tourSeen() { try { return localStorage.getItem(TOUR_KEY) === "1"; } catch (e) { return true; } }
   function setTourSeen() { try { localStorage.setItem(TOUR_KEY, "1"); } catch (e) {} }
   const TOUR_PEN =
@@ -34468,6 +34480,114 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   document.addEventListener("focusin", dismissSparkProgress);
   document.addEventListener("keydown", dismissSparkProgress);
 
+  // This is a practice example of eg-002, separate from the study queue. Only the
+  // interval preview is shared with real study. A grade here must never call grade().
+  function firstHome(root) {
+    try { localStorage.setItem(HOME_SEEN_KEY, "1"); } catch (e) { /* private browsing */ }
+    root.classList.add("welcome");
+    const subjects = [
+      ["col-8", "From pharaohs to empires"],
+      ["geo-world", "Countries and their capitals"],
+      ["astro", "Planets, moons and stars"],
+    ].map(([id, description]) => {
+      const node = NODE_BY_ID[id];
+      if (!node || isComingSoon(node) || !nodeCardCount(id)) return "";
+      const art = sparkStudyPaths(id);
+      return `<button class="welcome-subject" type="button" data-sample="${id}">
+        <span class="welcome-scene"><img src="${art.phone}" alt=""><img src="${art.subject}" alt=""></span>
+        <span class="welcome-caption"><b>${esc(nodeTitle(node))}</b><span>${description}</span>
+          <span class="welcome-action">Try 10 cards <span aria-hidden="true">→</span></span></span>
+      </button>`;
+    }).join("");
+    const icon = (path) => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+    const question = `<h2>Which river gave ancient Egypt the rich soil it needed for farming?</h2>
+      <p>Think of your answer first.</p>
+      <button class="welcome-action" type="button" data-demo="show">${icon("M2 7H14Q16 7 16 9V19Q16 21 14 21H4Q2 21 2 19ZM10 3H17Q21 3 21 7V12M18 10L21 13 24 10")} Show answer</button>`;
+    root.innerHTML = `
+      <div class="welcome-phone welcome-wrap">${homeBrandHTML()}
+        <a href="#account">${icon("M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19Q4 14 12 14T20 19V21")} Account</a>
+      </div>
+      <section class="welcome-hero"><div class="welcome-wrap">
+        <div class="welcome-copy">
+          <div class="welcome-label">${icon("M10 4Q10 12 2 13Q10 14 10 22Q11 14 18 13Q11 12 10 4ZM19 2V8M16 5H22")} Daily flashcards</div>
+          <h1>Learn a little.<br><span>Remember more.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffc933" d="M1 12Q126 -8 294 7Q302 10 294 13Q151 5 5 17Q-1 18 1 12Z"/></svg></span></h1>
+          <p>Study with flashcards for a few minutes a day. Folio brings tricky cards back more often.</p>
+          <button type="button" class="welcome-link" data-subjects>Explore subjects <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="welcome-stack">
+          <img class="welcome-friend" src="spark/book.webp" alt="">
+          <div class="welcome-card">
+            <div class="welcome-desert"><span class="welcome-label">${icon("M2 9V7L12 2L22 7V9ZM5 12V17M10 12V17M15 12V17M20 12V17M2 21H22")} Ancient Egypt</span></div>
+            <div class="welcome-demo" aria-live="polite">${question}</div>
+          </div>
+        </div>
+      </div></section>
+      <section class="welcome-wrap welcome-subjects">
+        <div class="welcome-row"><h2 tabindex="-1">Choose a subject</h2>
+          <a class="welcome-link" id="b-addfirst" href="#decks">View all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="welcome-grid">${subjects}</div>
+      </section>
+      <section class="welcome-more"><div class="welcome-wrap"><h2>More ways to learn</h2>
+        <div class="welcome-grid">
+          <a href="#findit">${ICON.findit}<span><b>Play Find it</b>Locate places in a daily map game.</span></a>
+          <a href="#map">${icon("M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2C6 7 6 17 12 22C18 17 18 7 12 2")}<span><b>Explore the Atlas</b>See how borders changed over time.</span></a>
+          <a href="#library">${ICON.review}<span><b>Visit the Library</b>Read or listen to classic books.</span></a>
+        </div>
+      </div></section>
+      <footer class="home-foot welcome-wrap">
+        <a class="home-about" href="#mission" id="b-about">About Folio</a>
+        <button class="home-about" id="welcome-tour" type="button">Walkthrough</button>
+        <a class="home-about" href="#settings">Settings</a>
+        <a class="home-about" href="#credits" id="b-credits">Credits</a>
+        ${versionLineHTML()}
+      </footer>`;
+
+    const demo = root.querySelector(".welcome-demo");
+    const grades = ["Again", "Hard", "Good", "Easy"];
+    function chooseSubject() {
+      const heading = root.querySelector(".welcome-subjects h2");
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ block: "center", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    }
+    root.querySelector("[data-subjects]").addEventListener("click", chooseSubject);
+    root.querySelectorAll("[data-sample]").forEach((btn) => {
+      btn.addEventListener("click", () => route("sample", { id: btn.dataset.sample }));
+    });
+    root.querySelector("#welcome-tour").addEventListener("click", () => {
+      // The walkthrough points at the standard dashboard and Collections tab.
+      firstVisit = false;
+      renderInPlace();
+      tourStart(0);
+    });
+    demo.addEventListener("click", (e) => {
+      const button = e.target.closest("[data-demo]");
+      if (!button) return;
+      const action = button.dataset.demo;
+      if (action === "subjects") return chooseSubject();
+      if (action === "reset") {
+        demo.innerHTML = question;
+      } else if (action === "show") {
+        demo.innerHTML = `<h2 class="welcome-answer">The Nile</h2><p>Its floods left rich silt on the fields.</p>
+          <strong>How easily did you remember?</strong>
+          <div class="welcome-grades">${grades.map((g) =>
+            `<button type="button" data-demo="${g.toLowerCase()}">${g}</button>`).join("")}</div>
+          <small>Your choice sets the next review in daily study.</small>`;
+      } else {
+        const days = preview("eg-002")[action];
+        const unit = days >= 1 ? "day" : days >= 1 / 24 ? "hour" : "minute";
+        const amount = Math.max(1, Math.round(days * (unit === "day" ? 1 : unit === "hour" ? 24 : 1440)));
+        const interval = amount + " " + unit + (amount === 1 ? "" : "s");
+        demo.innerHTML = `<h2>Next review in ${interval}</h2>
+          <p>That’s when Folio would show this card again in daily study. This example won’t affect your progress.</p>
+          <button class="welcome-action" type="button" data-demo="subjects">Choose a subject</button>
+          <button class="welcome-link" type="button" data-demo="reset">Try again</button>`;
+      }
+      demo.querySelector("button").focus({ preventScroll: true });
+    });
+  }
+
   PAGES.home = function (root) {
     // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
     if (!_homeBootSettled) {
@@ -34487,6 +34607,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
       return;
     }
+    // Resetting progress must leave the deck list visible. A pending language
+    // deck needs its Download button even before it supplies any cards.
+    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
+      !(S.active || []).some((id) => entryPending(id));
+    if (firstVisit && fresh && guestNow() && !tourRunning()) return firstHome(root);
+    firstVisit = false;
     /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
        used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
        and finally by the About line alone — each of which was brought into line on request, always in the
@@ -35258,27 +35384,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ${tile({ id: "g-whoisthis", key: "whoisthis", cls: "g-whoisthis", color: GAME_HUE.whoisthis, glyph: ICON.whoisthis, title: "Who is this?", sub: gameSub("whoisthis"), done: playedWhoIsThisToday, won: wonToday.whoisthis })}
     </div>`;
 
-    /* A FIRST-TIME VISITOR IS ONE WITH NO HISTORY *AND* NOTHING TO STUDY (Aug 2026, on a bug report: a
-       reader who used Settings → Reset progress was handed the first-run hero and lost the list of decks
-       under it). `fresh` was `S.cards` being empty, which is true of a genuine first-timer and equally true
-       of someone who has been here for months and has just cleared their schedule on purpose — and it does
-       not merely change the wording, it HIDES the deck list below (see reviewGroup), so the one thing that
-       reader wanted back was the one thing taken away.
-       Adding `!activeCardIds().length` distinguishes them without a new flag, because a first-timer's
-       shipped `S.active` is a single deck of the coming-soon China collection, which `activeCardIds`
-       filters out through `availableCardIdSet` — so they still get the hero, exactly as before. Anyone with
-       a studiable deck in their daily review gets the ordinary banner and their decks, whether they arrived
-       there by resetting or by adding a collection before turning a single card over. That second case is
-       an improvement rather than a side effect: someone who has just pressed "+ Add decks" is better served
-       by their own pile and a Start button than by being told again what Folio is for. */
-    /* …AND A DECK THAT IS ADDED BUT NOT YET DOWNLOADED COUNTS AS "not fresh" TOO (Aug 2026, added with
-       the Add/Download split). Such an entry yields no cards — that is the whole point of it — so
-       `activeCardIds()` is legitimately empty and a reader whose only choice so far is a pending language
-       deck would meet the first-run hero, which HIDES the deck list and with it the Download button: the
-       one control that can turn that entry into cards. Being unable to reach it is the same failure the
-       clause above was written for, one step further along. */
-    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
-      !(S.active || []).some((id) => entryPending(id));
     /* THE DISCOVERY ROW IS GONE — the card of the day, the gloss of the day and the Atlas teaser with it
        (Aug 2026, on request). It went from the phone first, on the grounds that a phone's home page is the
        day's work; the request a fortnight later was to bring the desktop into line with the phone rather

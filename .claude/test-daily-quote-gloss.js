@@ -56,6 +56,7 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   const browser = await chromium.launch(LAUNCH);
   const page = await browser.newPage({ viewport: { width: 1000, height: 900 } });
   await page.clock.install();
+  await page.addInitScript(() => localStorage.setItem("folio_home_seen_v1", "1"));  // returning dashboard
   await page.goto("http://localhost:" + PORT + "/index.html#home");
   await page.clock.runFor(3000);
   await page.waitForSelector(".daily-quote figcaption");
