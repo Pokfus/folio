@@ -1407,9 +1407,23 @@
     "eg-965": ["Assur"], "eg-967": ["Greek_altar"], "eg-970": ["Taste"], "eg-979": ["Compass"], "eg-980": ["Akhet_(hieroglyph)"], "eg-987": ["Academy"],
     "eg-989": ["Cataracts_of_the_Nile"], "eg-997": ["Melting_pot"], "eg-1000": ["Earth_and_water"],
   };
+  /* …and Russia's ru-001 to ru-100 (2026-12-25, docs/full-audits/ru-001-100.md): a later prince who shares the name of Igor, Oleg, Sviatoslav
+     or Yaroslav, the Slovene of Lake Ilmen, townsmen who are not Japan's chōnin, an elder brother, and everyday words. */
+  const GLOSS_OFF_CARD_RU = {
+    "ru-005": ["State_of_Palestine"], "ru-013": ["Achaemenid_army"], "ru-015": ["Chōnin"], "ru-017": ["Rashid"], "ru-023": ["Slovenia"],
+    "ru-024": ["Starets"], "ru-025": ["Greek_altar"], "ru-027": ["Water"], "ru-029": ["Chōnin", "Water"], "ru-030": ["Water"],
+    "ru-031": ["Academy"], "ru-032": ["Chōnin"], "ru-039": ["Slovenia"], "ru-040": ["Chōnin"], "ru-046": ["Chōnin", "Siege_of_Kiev_(1240)"],
+    "ru-055": ["Water"], "ru-056": ["Starets"], "ru-057": ["Sviatoslav_I", "Council"], "ru-058": ["Water"], "ru-059": ["Greek_altar"],
+    "ru-061": ["Cell_(biology)"], "ru-062": ["Water"], "ru-064": ["Hadrian"], "ru-066": ["Starets", "Council"],
+    "ru-070": ["Starets", "Igor_of_Kiev", "Sviatoslav_I"],
+    "ru-071": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I", "Yaroslav_the_Wise", "Council"], "ru-072": ["American_bison", "Warren_Hastings"],
+    "ru-075": ["Oleg_the_Wise", "Sviatoslav_I"], "ru-076": ["Chōnin"], "ru-077": ["Chōnin", "Council"], "ru-079": ["Yaroslav_the_Wise"],
+    "ru-081": ["Chōnin"], "ru-082": ["Starets"], "ru-083": ["Yaroslav_the_Wise"], "ru-084": ["Chōnin"],
+    "ru-085": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_RU[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
