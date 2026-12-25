@@ -577,14 +577,37 @@
   },
   "Sestertius": {
     "reviewedOn": "2026-12-25",
-    "digest": "4ff556d567affd2cab7b",
+    "digest": "f28fdfcb46d4d6e6f4af",
     "cardDigest": "c05b4156ce7baaed2094",
-    "status": "research",
-    "action": "screened",
-    "citations": "research",
-    "notes": "Source and illustration investigation only. Checked unused source 5, Berlin Münzkabinett 18204487, against rm-747. The catalogue identifies a memorial sestertius of Titus (81–82 CE). The card’s reverse photograph loads and shows the Colosseum and spectators. Public Domain Mark 1.0, Reinhard Saczewski. A good candidate to illustrate an example supported by source 5.",
-    "issues": [
-      "Verify the remaining coin chronology and sources, including the last regular issue. The HTTPS version of the Smith link returned 503, inconclusive. Review all metadata and links before using the photograph or changing the notes."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "improved",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Rowan pp. 1–6, especially tables 1 and 2, distinguishes the unit of account from the coins in circulation. The four-to-one example also follows Augustus’s 300 sestertii and 75 denarii. Named the Roman Republic in full to link the period. Compared rm-747, rm-270, Denarius, As_(Roman_coin), Postumus and Colosseum. Di Fazio et al. date the reform to 23 BCE and Berlin gives 18 BCE. Keep the reign. Read the article at PMC6722059 after Nature returned 503. Estiot dates the end of regular western bronze to 262 under Postumus, separately from the Italian withdrawal in 269–70 and Aurelian’s reissue. The Smith HTTP text opened, HTTPS returned 503. Retired it in favour of the modern accounts. Berlin object 18204487 confirms the authority of Domitian, seated Titus and the reverse view of the crowd. Reused the rm-747 reverse. A denomination has no single date or location.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "status": "research",
+        "notes": "Source and illustration investigation only. Checked unused source 5, Berlin Münzkabinett 18204487, against rm-747. The catalogue identifies a memorial sestertius of Titus (81–82 CE). The card’s reverse photograph loads and shows the Colosseum and spectators. Public Domain Mark 1.0, Reinhard Saczewski. A good candidate to illustrate an example supported by source 5.",
+        "issues": [
+          "Verify the remaining coin chronology and sources, including the last regular issue. The HTTPS version of the Smith link returned 503, inconclusive. Review all metadata and links before using the photograph or changing the notes."
+        ]
+      }
     ]
   },
   "Amnisos": {

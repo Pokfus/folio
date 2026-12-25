@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**25 December 2026 · Folio 1.2172 · ongoing.** All 16,725 live terms screened. **47 fully reviewed (0.281%)** including one new term, 3 partially investigated (0.018%), 16,675 screened only (99.701%). Of the 16,678 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
+**25 December 2026 · Folio 1.2173 · ongoing.** All 16,725 live terms screened. **48 fully reviewed (0.287%)** including one new term, 2 partially investigated (0.012%), 16,675 screened only (99.701%). Of the 16,677 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
 
 ## Resume here
 
-Start `object-001` with `Sestertius`. Its five works include an unused one. Then check the possible missing markers starting with Alabastron. Escalate known factual contradictions ahead of this order. Jeongok-ri in archaeology 008 and Pompeion in archaeology 002 were reviewed early. Reopen Fa-Hien Lena and Yuchanyan Cave when independent site coordinates can be reconciled with the Atlas registry. The map decisions and the evidence required are below.
+Resume `object-001` with `Alabastron`, then Alloy and Aryballos. Sestertius is complete. Investigate the 12 possible sentence marker gaps and cover all 38 remaining entries individually. Escalate known factual contradictions ahead of this order. Jeongok-ri in archaeology 008 and Pompeion in archaeology 002 were reviewed early. Reopen Fa-Hien Lena and Yuchanyan Cave when independent site coordinates can be reconciled with the Atlas registry. The map decisions and the evidence required are below.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -36,14 +36,14 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2172 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2173 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,725 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,615 / 7,108 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.5 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,637 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 26 / 61 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 3,877 / 12,848 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,636 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 26 / 62 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 3,878 / 12,847 |
 | With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,960 / 13,765 |
 | Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,859 / 0 / 1,101 |
 | Both image and window | 1,212 | 1,213 | 1,230 |
@@ -51,17 +51,17 @@ The baseline is the complete data at `716a53aaa`, inventoried before editing in 
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
 | Possible missing sentence markers | 556 | 554 | 539 |
-| Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 1 |
+| Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,167 |
 | No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,238 / 1,934 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
-* **Citations.** 291 terms repeat a first URL, sometimes for different passages. 1,089 need URL inspection for format, insecure links, home pages or known problematic hosts. 109 have more than half explicitly paywalled. The existing source audit separately flags 314 at or above the source threshold with open counts no higher than paid counts, and 107 with missing labels. The stricter end-of-note pattern flags 148. Investigate formatting and qualifying exceptions individually.
+* **Citations.** 291 terms repeat a first URL, sometimes for different passages. 1,088 need URL inspection for format, insecure links, home pages or known problematic hosts. 109 have more than half explicitly paywalled. The existing source audit separately flags 314 at or above the source threshold with open counts no higher than paid counts, and 107 with missing labels. The stricter end-of-note pattern flags 148. Investigate formatting and qualifying exceptions individually.
 * **Discovery.** Of 13,782 cards, 13,477 have a literal case-folded answer match, 305 lack one and 62 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,087 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 214 terms share a claimed surface, 221 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,261 terms. A further check flags 869 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
 * **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 505 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 803, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 3,153 under a conservative first-tag test.
+* **Atlas and images.** 820 place candidates lacked a window, now 803, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 3,152 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -119,7 +119,7 @@ Added five pins and five windows. Four site dots use zoom 4 for regional context
 
 ### Archaeology 001 and Jeongok-ri · 1.2172
 
-Resumed from merged #1232 and #1237. The live register agreed with the 16,725 entries on intake. No glossary work overlapped in #1238 or #1239. Rechecked the 32 outstanding entries, plus Jeongok-ri in archaeology 008. Thirty rewrites of 100–109 words, all five sentences. The 76 works became 78 listings. Eleven pictures added, 14 metadata revisions, three illustrations retained, two deliberate omissions among those rewrites. No renames, additions, removals or merges. Individual evidence, including earlier partial investigations, is in `.claude/gloss-reviews.json`.
+Resumed from merged #1232 and #1237. The live register agreed with the 16,725 entries on intake. No glossary work overlapped in #1238 or #1239. Rechecked the 32 outstanding entries, plus Jeongok-ri in archaeology 008. Thirty rewrites of 100–109 words, all five sentences. The 76 citation listings became 78. Eleven pictures added, 14 metadata revisions, three illustrations retained, two deliberate omissions among those rewrites. No renames, additions, removals or merges. Individual evidence, including earlier partial investigations, is in `.claude/gloss-reviews.json`.
 
 * **Mezhyrich, Pavlov, Sion, Stellmoor and Tell Sabi Abyad.** All five now have at least two works. Dating bones does not establish that people slept inside the structures. The clay mammoth illustrates possible learning, without assigning an age to the maker. Distinguished early plough marks from Arbon’s later yoke and documented wooden shafts from possible survivors. The open Leiden paper distinguishes early mineral additions from later plant matter in pots.
 * **Amnisos, Anemospilia, Archanes, Gla, Gournia, Kalapodi, Kommos, Kouloura and Krisa.** Distinguished tradition from excavation, including competing explanations of a death and two possible sanctuary identifications. The contents of filled pits cannot establish their first use. Kouloura describes a type, so no single window. Corrected the Krisa and Kommos Wikipedia destinations.
@@ -141,6 +141,19 @@ Resumed from merged #1232 and #1237. The live register agreed with the 16,725 en
 * Inspected the 31 changed index rows and affected card fingerprints before writing the register. A fresh check reports no drift. Ten of the 89 distinct links redirected off host, 77 answered normally and two were inconclusive. The Manchester report returned 403 to the batch sweep and the Japanese catalogue timed out. Both returned readable text on separate GETs. No checker-confirmed break. The Gournia project home page flagged by the audit contains the site description. The only new flag was the deliberate suppression of the Mezhyrich village tile.
 * Opened the 33 entries from search in Chromium at 1280 and 390 pixels, light and dark. Checked Enter on footnotes, source counts, scrolling, image enlargement and Escape, labels, pin presence, map controls and horizontal fit. Used locally replayed image bytes from the individual downloads. Checked card links from wh-084, wh-128, wh-165, wh-082, wh-166, ko-022, gr-061 and eg-194 and followed the Mezhyrich and Ljubljana pins. The popup sweep preceded final source and wording edits. Retested the card routes on the updated branch.
 * Ran the card and glossary split checks, Wikipedia generation, length, sources, style, questions, plans, standards, house numbers and sizes. The style report includes legacy findings. The Crossref helper checked one work each for jp-049 and ko-022 without a mismatch and left five each outside its coverage. Keep the individual source notes alongside these automated results.
+
+### Object 001 · Sestertius · 1.2173
+
+Revised the first entry to five sentences and 108 words. Rowan’s tables and the two versions of Augustus’s account explain how a sum in sestertii could be paid in denarii. The precise year of the Augustan reform differs between the metallurgical study and the museum. Estiot separates the end of regular western issues in 262 CE from the Italian withdrawal of old coins and the revival under Aurelian. Compared rm-747, Denarius, As, Postumus and Colosseum. No map for a denomination.
+
+Read all five original works. Smith’s HTTP page answered, HTTPS returned 503. Retired the older dictionary and replaced the blocked Nature route with the full article on PubMed Central. The Berlin catalogue now supports a specific coin, including the spectators visible on its reverse. Reused the rm-747 photograph with Saczewski’s credit. The four final works were accessible. No unused work remains in the live register.
+
+The first batch sweep found 117 distinct URLs. After the edit, 93 of 116 answered normally, 13 redirected off host, nine returned 403 and one returned 503. None of the ten inconclusive results belongs to Sestertius. The Alabastron, Aryballos and Hydria responses warrant attention. These are leads only. No other object entry has been signed off.
+
+### Final checks at 1.2173
+
+* The Sestertius row was the only change after the archaeology commit. Rechecked its four notes, the link from rm-270, its link to Roman Republic, the absence of a map and the museum image at 1280 and 390 pixels. One mobile load timed out. A fresh run decoded the 822 by 794 image, opened the viewer and returned to the entry. The final index check reported 48 complete, two blocked, no changes or stale records.
+* Place migration, generation and study checks passed after regenerating the dates from eg-961. The Atlas derives the approximate start of 1870 BCE from the card. The registry suite passed 154 checks with subprocess access and the study suite passed 158. Glossary page, image and book suites passed. The Atlas window suite passed its table, map and phone checks but timed out in the no-WebGL2 section. Ran that section separately with a longer timeout. All four checks passed, including the point and the suppressed historical window. Left the test files unchanged.
 
 ### Pilot validation
 

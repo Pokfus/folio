@@ -13351,7 +13351,7 @@
 ["Sesostris","ruler","ruler-006","58024affc08e79ec0da5",98,3,3,"----A",[],["short","checkDate","visual"]]
 ["Sesshō_and_Kampaku","politics","politics-013","53218ab805944c3eaa02",94,3,3,"----A",["jp-116"],["short"]]
 ["Sesshū_Tōyō","person","person-032","60345902021a4a220b9e",97,3,2,"---DA",["jp-299"],["short","visual"]]
-["Sestertius","object","object-001","4ff556d567affd2cab7b",112,3,5,"----A",["rm-747"],["unused","checkURL","visual"]]
+["Sestertius","object","object-001","f28fdfcb46d4d6e6f4af",108,5,4,"I---A",["rm-747"],[]]
 ["Set_(deity)","deity","deity-005","7ad07cf46126a32e9b6e",103,3,4,"I---A",["eg-670"],["overlap"]]
 ["Set_(psychology)","general","general-009","0ae3b698e2157a6fa38f",104,3,3,"----A",["ps-350"],["overlap"]]
 ["Set_theory","philosophy","philosophy-005","562d7845e4ed4c5dd8cb",101,3,2,"-----",["phi-075"],[]]
