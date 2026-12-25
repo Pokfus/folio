@@ -459,6 +459,9 @@ function run() {
       "pol:rome|pol:ptolemaic|20.8,42.4": "the Ptolemaic Kingdom's row of -31 reaches the Balkan coast at 20.8 E 42.4 N, within 135 m of the Roman border without sharing its line (a near-coincident pair of source borders)",
       "pol:byzantium|pol:venice|22.7,37.6": "the Venetian enclave at Methoni/Koroni (1395–1429) lies inside the Byzantine Morea, the two borders within 135 m of each other and unshared (a near-coincident pair of source borders)",
       "pol:ottoman|pol:venice|22.7,37.6": "the same Venetian enclave in 1402, bordering the Ottoman row",
+      // Atlas 1700, 2026-12-25. Cliopatria rows 9236 and 9356 share the line. In the 1696 and 1700 alive sets
+      // the 418 m open edge (67275) at 27.539750,58.526375 runs 57 m from Sweden's 67273. The 133 m probe crosses it.
+      "pol:tsardom_russia|pol:swedish_empire|27.5,58.5": "Lake Peipus, 1696–1701. The Swedish and Russian edges diverge at the start of their shared arc (1700 audit C6).",
       "pol:ussr|pol:estonia_1918|27.5,58.5": "the Soviet row of 1922–1934 and Estonia's meet along the Narva–Pskov line within 135 m without sharing it (a near-coincident pair of source borders)",
       "pol:scandinavian_kingdoms|self|16.9,68.1": "an unlinked state (the year audit of 600 CE): in Cliopatria's 'Scandinavian minor kingdoms' rows of 793–869 the point lies inside one polygon on both sides of the arc, so the conflation leaves a seam inside the face (as Macedon's above); not traced further",
       "pol:soviet_1920|pol:estonia_1918|27.5,58.5": "the same line in 1920: Cliopatria's Soviet republics of 1920 (the League window's states) and Estonia meet along the Narva–Pskov line within 135 m without sharing it",
@@ -629,11 +632,20 @@ function run() {
     const mil = (y) => (y <= 0 ? -Math.ceil((1 - y) / 1000) : Math.ceil(y / 1000));   // −1: 1000–1 BCE, 1: 1–1000 CE
     for (const c of cities) {
       const years = [...new Set([c.from, Math.round((c.from + c.to) / 2), c.to])];
+      // Atlas 1700 C6. Changing Lisbon's first interval from 1502–1799 to 1502–1699 moves its midpoint to
+      // 1601. Keep the former 1651 test too. Both binaries and raw aggregate 8517 put the 1601 sample in Spain.
+      const lisbon = c.entity === "pol:portuguese_empire" && c.name === "Lisbon" && c.from === 1502 && c.to === 1699;
+      if (lisbon) years.push(1651);
       for (const y of years) {
         const found = entityAt(c.lon, c.lat, y); const inside = holds(c.entity, found);
         const m = mil(y); const t = byM.get(m) || { n: 0, ok: 0, known: 0 }; t.n++; byM.set(m, t);
         if (inside) { okN++; t.ok++; continue; }
         const k = `${c.name} ${y} in ${c.entity}`;
+        // This is the existing 1582–1639 source fault in seats-known.json. Require the exact point and sole owner.
+        if (lisbon && y === 1601 && c.lon === -9.139 && c.lat === 38.708 && found.length === 1 && found[0].id === "pol:spanish_empire") {
+          known++; t.known++; note(`known source fault (capital, ${c.card}): ${k} — Spanish aggregate 8517, outside Portuguese aggregate 8538`);
+          continue;
+        }
         if (KNOWN_CAPITAL_FAULTS[k]) { known++; t.known++; note(`known source fault (capital, ${c.card}): ${k} — ${KNOWN_CAPITAL_FAULTS[k]} (found: ${found.map((e) => e.id).join(", ") || "nobody"})`); }
         else failed.push(`${k} (card ${c.card}; found: ${found.map((e) => e.id).join(", ") || "nobody"})`);
       }
