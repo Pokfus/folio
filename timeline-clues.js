@@ -5600,7 +5600,7 @@ window.TIMELINE_CLUES = {
   "eg-838": "Where Nile families lived",
   "eg-839": "A Nile settlement",
   "eg-840": "Hard pillow for sleepers",
-  "eg-841": "food of the Nile valley",
+  "eg-841": "painted Theban burial chapel",
   "eg-842": "staple food from emmer",
   "eg-843": "staple brewed drink",
   "eg-844": "linen dress of the Nile",

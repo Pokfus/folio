@@ -1456,6 +1456,7 @@
   /* …and Ancient Egypt's eg-801 to eg-900 (2026-12-24, docs/full-audits/eg-801-900.md). `Overseer` is the American plantation's manager, so no
      Egypt card may open it for an Egyptian official's title. */
   const GLOSS_OFF_CARD_EG = {
+    "eg-841": ["Hatshepsut"],   // Nebamun’s wife shares the pharaoh’s name
     "eg-806": ["Maya_civilisation"], "eg-812": ["Prophet"], "eg-815": ["Prophet"], "eg-822": ["State_of_Palestine"], "eg-828": ["Raga"],
     "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
     "eg-869": ["Akhet_(hieroglyph)"], "eg-871": ["Allotment"], "eg-877": ["Jordan"], "eg-888": ["Chōnin"], "eg-898": ["Perception"],
@@ -46007,7 +46008,75 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return html;
   }
 
-  // Prepare the rendered Background: bold only the answer term (the first bold), then
+  /* Cards and glossary entries use the same names. Do this before auto-linking so a full
+     name is never broken up by links to its parts. Keep the seen set across a book quote. */
+  function boldBackgroundNames(paragraphs, key, title, scope) {
+    if (!paragraphs.length || !title) return;
+    const first = paragraphs[0].querySelector("b, strong");
+    if (first) first.classList.add("ans-term");
+    const names = new Set([title, title.replace(/\s*\([^)]*\)\s*$/, "").trim()]);
+    if (key) {
+      names.add(glossTitle(key));
+      if (!isDeckGlossKey(key)) names.add(glossKeyTitle(key));
+      const index = glossIndexFor(scope);
+      for (const alias of glossSourcesFor(scope).A[key] || []) {
+        // Some aliases name one member of a pair. Keep that person's own glossary link
+        // (e.g. Gaius Marius on Sulla's card, which also matches Marius_and_Sulla).
+        const owner = index.byAnySurface[alias.toLowerCase()];
+        if (!owner || owner === key || glossKeyTitle(owner).toLowerCase() !== alias.toLowerCase()) names.add(alias);
+      }
+    }
+    // A name introduced directly after the subject need not be a site-wide linking alias
+    // (e.g. two emperors can have the same full Roman name).
+    const opening = paragraphs[0].textContent.trim().replace(/^(?:The|An?) /i, "");
+    const subject = first ? first.textContent : title;
+    if (opening.toLowerCase().startsWith(subject.toLowerCase())) {
+      const extra = /^, (?:in full|born|also called|often called|also known as|better known as|whose full name was) (\p{Lu}[\p{L}\p{M}’'-]*(?: (?:of |the )?\p{Lu}[\p{L}\p{M}’'-]*)*)(?=,| in | on | was | is |\.|$)/u.exec(opening.slice(subject.length));
+      if (extra) names.add(extra[1]);
+    }
+    const seen = new Set();
+    function remember(name) {
+      const lower = name.toLowerCase();
+      seen.add(lower);
+      pluralForms(lower).forEach((p) => seen.add(p));
+      // A repeated surname or a singular/plural variation is not another name.
+      for (const n of names) {
+        const part = n.toLowerCase();
+        if ((" " + lower + " ").includes(" " + part + " ") || pluralForms(part).includes(lower)) seen.add(part);
+      }
+    }
+    if (first) remember(first.textContent.trim());
+    const forms = [...names].filter(Boolean).sort((a, b) => b.length - a.length);
+    if (forms.every((n) => seen.has(n.toLowerCase()))) return;
+    const exact = new Set(forms.filter(isProperCS).map((n) => n.toLowerCase()));
+    const pattern = forms.map((s) => s.replace(/[.*+?^$()|[\]\\{}]/g, "\\$&")).join("|");
+    const rx = new RegExp("(?<![\\p{L}\\p{M}\\p{N}_])(?:" + pattern + ")(?![\\p{L}\\p{M}\\p{N}_])", "giu");
+    for (const p of paragraphs) {
+      const walk = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+      const hits = [];
+      let node;
+      while ((node = walk.nextNode())) {
+        if (node.parentElement.closest("a, .ttip, b, strong, sup, .verbatim")) continue;
+        for (const m of node.data.matchAll(rx)) {
+          const term = m[0];
+          if (seen.has(term.toLowerCase()) || (exact.has(term.toLowerCase()) && !names.has(term))) continue;
+          hits.push({ node, start: m.index, end: m.index + term.length });
+          remember(term);
+        }
+      }
+      // Work backwards so splitting a text node leaves the earlier offsets valid.
+      for (const hit of hits.reverse()) {
+        const range = document.createRange();
+        range.setStart(hit.node, hit.start);
+        range.setEnd(hit.node, hit.end);
+        const b = document.createElement("b");
+        b.className = "ans-term";
+        range.surroundContents(b);
+      }
+    }
+  }
+
+  // Prepare the rendered Background: mark the answer and its other names, then
   // auto-link glossary terms (first occurrence each; never the answer term). Auto-generated
   // links (data-auto) are unwrapped so they can be re-derived; hand-added links the editor
   // placed (no data-auto) are kept, except any pointing at a term that no longer exists.
@@ -46023,12 +46092,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the second as already taken. The quotation itself is left alone (it is verbatim). */
     const absAll = Array.from(container.querySelectorAll(".abstract"));
     const absTaken = off ? off.slice() : [];
-    absAll.forEach((abs, i) => {
-      if (i === 0) {
-        const first = abs.querySelector("b, strong");
-        if (first) first.classList.add("ans-term");
-      }
-      const G = glossSourcesFor(scope).G;
+    const G = glossSourcesFor(scope).G;
+    absAll.forEach((abs) => {
       abs.querySelectorAll(".ttip").forEach((el) => {
         const k = el.getAttribute("data-k");
         // `k in G`, never `G[k]`: the eager glossary.js carries every key with an EMPTY text until the lazy
@@ -46036,7 +46101,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(document.createTextNode(el.textContent));
       });
       abs.normalize();
-      autoLinkGlossary(abs, card && card.answer, absTaken, scope, card && card.id);
+    });
+    const answer = card && (card.answerText || card.answer);
+    const key = answer && glossIndexFor(scope).byAnySurface[answer.trim().toLowerCase()];
+    boldBackgroundNames(absAll, key, answer, scope);
+    absAll.forEach((abs) => {
+      autoLinkGlossary(abs, answer, absTaken, scope, card && card.id);
       abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
     });
     /* THE "THINK IT THROUGH" ANSWERS LINK THEIR TERMS TOO (Sep 2026, on request: "add gloss links in the
@@ -49547,6 +49617,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        (2026-12-15, on request: "move the family tree section back to near the top, to just below the notes section"; from
        2026-12-13 it sat just above the Sources, and before that between the Overview and the Background) */
     html += cardFamilyHTML(c);
+    html += cardLanguageTreeHTML(c);
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
@@ -49591,22 +49662,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += "</div></div>";
     }
     html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
-    /* Where the place is, at the foot of the card and OUTSIDE the Background fold: it is not prose, so it
-       does not belong under that heading, and a reader who has shut the fold to see only the answer has not
-       asked to lose it. The citations still come last, being the one thing checked after everything else. */
-    /* WHAT CAME OF THIS — the causal strip (see cardLeadsTo). OUTSIDE the Background fold and above the
-       locator, for the reason the locator is outside it: this is not prose, it is a set of links, and a
-       reader who has shut the fold to see only the answer has not asked to lose it. */
-    /* THE ATLAS WINDOW COMES FIRST, directly under the Background (Oct 2026, on request: "put the atlas sections of cards right below the background section, so above the timeline and nearby and sources sections"). */
-    /* A WORKED EXAMPLE (2026-11-20, on request: phi-049's truth table "between the background section and
-       sources section") — directly under the Background fold, above the Atlas box. See cardExampleHTML. */
+    // Keep the causal links immediately above the Atlas and the timeline immediately below it.
+    // All four sections are optional and stay visible with the Background closed.
     html += cardExampleHTML(c);
-    html += cardLocatorHTML(c);
-    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the Atlas box
-       (2026-12-15, on request: "move the timeline section to just below the Atlas section"; from 2026-12-13 it sat
-       below the note), so above the causal strip; on a card with no Atlas box it follows the worked example. */
-    html += cardTimelineHTML(c);
     html += cardLeadsToHTML(c);
+    html += cardLocatorHTML(c);
+    html += cardTimelineHTML(c);
     /* …and the cards nearest this one, which is the same slot's other half (see relatedCardsHTML).
        Only for a CURATED card: a community deck has no tags to rank on and no collection to stay
        inside. Suppressed inside a game round, where a rail of other cards is a distraction from the
@@ -50262,6 +50323,129 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       try { if (document.fonts && document.fonts.status !== "loaded" && document.fonts.ready) document.fonts.ready.then(() => { if (el.isConnected) tlLayout(el); }); } catch (e) {}
     });
   }
+  /* Language subjects share a tree across collections. Match the whole answer, never the broad
+     "language" tag (also used for scripts and literature). Branches name the relationship where
+     we show periods, registers or dialects alongside genetic groupings. Leaves are examples. */
+  const LANGUAGE_TREES = [
+    { subjects: ["Latin", "Old Latin", "Oscan"], root: "Indo-European › Italic", branches: {
+      "Latino-Faliscan": {
+        Latin: {
+          "Historical forms": ["Old Latin", "Classical Latin", "Late Latin"],
+          "Local varieties": ["Roman Latin", "Latin of Praeneste"],
+          "Romance descendants of Vulgar Latin": ["Italian", "French", "Spanish", "Portuguese", "Romanian"]
+        },
+        Faliscan: null
+      },
+      Sabellic: ["Oscan", "Umbrian"]
+    }},
+    { subjects: ["Etruscan language"], root: "Tyrsenian", branches: {
+      Etruscan: ["Northern Etruscan", "Southern Etruscan"], Raetic: null, Lemnian: null
+    }},
+    { subjects: ["Eteocretan"], root: "Unclassified", branches: {
+      Eteocretan: "No relatives or dialect divisions have been securely identified."
+    }},
+    { subjects: ["Greek dialects", "Mycenaean Greek", "Arcadocypriot"], root: "Indo-European › Hellenic", branches: {
+      "Earliest written Greek": ["Mycenaean Greek"],
+      "Greek dialects": {
+        Arcadocypriot: ["Arcadian", "Cypriot"],
+        "Attic-Ionic": ["Attic", "Ionic"],
+        Aeolic: ["Lesbian", "Boeotian", "Thessalian"],
+        "West Greek": ["Doric", "Northwest Greek"]
+      }
+    }},
+    { subjects: ["Indo-European languages"], root: "Proto-Indo-European", branches: {
+      "Indo-European languages": {
+        Italic: ["Latin", "Oscan"], Hellenic: ["Greek"], "Indo-Iranian": ["Sanskrit", "Persian"],
+        "Balto-Slavic": ["Lithuanian", "Russian"], Germanic: ["English", "German"], Celtic: ["Irish", "Welsh"],
+        "Other branches": ["Anatolian", "Tocharian", "Armenian", "Albanian"]
+      }
+    }},
+    { subjects: ["Proto-Slavic", "Old East Slavic", "Church Slavonic"], root: "Indo-European › Balto-Slavic", branches: {
+      "Proto-Slavic": {
+        "East Slavic": { "Old East Slavic": ["Belarusian", "Russian", "Ukrainian"] },
+        "South Slavic": { "Old Church Slavonic": { "Church Slavonic": ["Russian recension", "Serbian recension"] },
+          "Modern languages": ["Bulgarian", "Serbian", "Slovene"] },
+        "West Slavic": ["Polish", "Czech", "Slovak"]
+      }
+    }},
+    { subjects: ["Afroasiatic languages", "Egyptian language", "Middle Egyptian", "Late Egyptian", "Demotic", "Coptic language"],
+      root: "Afroasiatic languages", branches: {
+        Egyptian: {
+          "Earlier stages": ["Old Egyptian", "Middle Egyptian"],
+          "Later stages": ["Late Egyptian", "Demotic", "Coptic"],
+          "Coptic dialects": ["Sahidic", "Bohairic", "Akhmimic", "Fayyumic"]
+        },
+        "Other branches": ["Semitic", "Berber", "Cushitic", "Chadic"]
+      }},
+    { subjects: ["Aramaic"], root: "Afroasiatic › Semitic › Northwest Semitic", branches: {
+      Aramaic: {
+        "Western varieties": ["Jewish Palestinian Aramaic", "Western Neo-Aramaic"],
+        "Eastern varieties": ["Syriac", "Mandaic", "Jewish Babylonian Aramaic"]
+      },
+      Canaanite: ["Hebrew", "Phoenician"]
+    }},
+    { subjects: ["Indo-Aryan languages", "Sanskrit", "Vedic Sanskrit", "Prakrit", "Pali", "Apabhramsha"],
+      root: "Indo-European › Indo-Iranian", branches: {
+        "Indo-Aryan languages": {
+          "Old Indo-Aryan": { Sanskrit: ["Vedic Sanskrit", "Classical Sanskrit"] },
+          "Middle Indo-Aryan": { Prakrit: ["Maharashtri", "Shauraseni", "Magadhi"], Pali: null, Apabhramsha: null },
+          "Modern Indo-Aryan": ["Hindi", "Urdu", "Bengali", "Marathi", "Punjabi"]
+        },
+        Iranian: ["Persian", "Avestan"]
+      }},
+    { subjects: ["Urdu", "Hindi", "Braj Bhasha", "Dakhini"], root: "Indo-European › Indo-Iranian › Indo-Aryan", branches: {
+      "Western Hindi": { Hindustani: { "Standard forms": ["Hindi", "Urdu"], "Deccan variety": ["Dakhini"] },
+        "Braj Bhasha": null, "Kannauji": null },
+      "Other Indo-Aryan languages": ["Marathi", "Punjabi", "Bengali"]
+    }},
+    { subjects: ["Persian language in the Indian subcontinent"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
+      Persian: { "Historical stages": ["Old Persian", "Middle Persian", "New Persian"],
+        "Modern varieties": ["Iranian Persian", "Dari", "Tajik"] },
+      "Other Iranian languages": ["Kurdish", "Pashto"]
+    }},
+    { subjects: ["Dravidian languages", "Tamil"], root: "Dravidian languages", branches: {
+      "South Dravidian": { Tamil: ["Indian Tamil", "Sri Lankan Tamil"], Malayalam: null, Kannada: null },
+      "South-Central Dravidian": ["Telugu", "Gondi"], "Central Dravidian": ["Kolami"], "North Dravidian": ["Brahui", "Kurukh"]
+    }},
+    { subjects: ["Munda languages"], root: "Austroasiatic", branches: {
+      "Munda languages": { "North Munda": ["Santali", "Mundari", "Ho", "Korku"], "South Munda": ["Sora", "Gutob"] },
+      "Other Austroasiatic languages": ["Khmer", "Vietnamese"]
+    }},
+    { subjects: ["Classical Chinese"], root: "Sino-Tibetan › Sinitic", branches: {
+      "Old Chinese": { "Classical Chinese": "Written language of the ancient classics" },
+      "Modern spoken groups": ["Mandarin", "Wu", "Yue", "Min", "Hakka"]
+    }},
+    { subjects: ["Koreanic"], root: "Koreanic", branches: {
+      Korean: { "Historical stages": ["Old Korean", "Middle Korean"], "Regional varieties": ["Seoul", "Gyeongsang", "Hamgyong"] },
+      Jeju: null
+    }},
+    { subjects: ["Japanese language", "classical Japanese", "Japanese dialects", "Ryukyuan languages", "Okinawan language"],
+      root: "Japonic", branches: {
+        Japanese: { "Literary tradition": ["Classical Japanese"], "Japanese dialects": ["Tokyo", "Kansai", "Kagoshima"] },
+        "Ryukyuan languages": { "Northern Ryukyuan": ["Amami", "Kunigami", "Okinawan"], "Southern Ryukyuan": ["Miyako", "Yaeyama", "Yonaguni"] }
+      }},
+    { subjects: ["Ainu language"], root: "Ainu", branches: {
+      "Regional varieties": ["Hokkaido Ainu", "Sakhalin Ainu", "Kuril Ainu"],
+      "External relatives": "No relationship to another language family has been established."
+    }}
+  ];
+  function cardLanguageTreeHTML(c) {
+    const subject = (c.answerText || "").trim();
+    const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
+    if (!tree || isCommunityCard(c.id)) return "";
+    const focus = (tree.focus || subject.replace(/ language$/, "")).toLowerCase();
+    const name = (s) => s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
+    function branch(children) {
+      if (!children) return "";
+      if (typeof children === "string") return '<span class="lang-examples">' + esc(children) + "</span>";
+      if (Array.isArray(children)) return '<span class="lang-examples">' + children.map(name).join(" · ") + "</span>";
+      return "<ul>" + Object.entries(children).map(([label, group]) =>
+        "<li>" + name(label) + branch(group) + "</li>").join("") + "</ul>";
+    }
+    return '<section class="card-langtree" aria-label="Language tree"><span class="label">Language tree</span>' +
+      '<div class="lang-root">' + name(tree.root) + "</div>" + branch(tree.branches) + "</section>";
+  }
+
   /* THE EXAMPLE SECTION (2026-11-20, on request). An optional HEAVY field (CARD_EXTRA_FIELDS) for a card whose
      subject is best shown worked through — a truth table for "truth table". It is DATA, not markup:
        example: { intro?: "<sentence, b/i/sup allowed>", table: { head: ["p", "q", …], rows: [["T", "F", …], …] }, note?: "…" }
@@ -59080,8 +59264,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function glossScopeForKey(k) { const u = uGlossParse(k); return u ? "deck:" + u.deckId : GLOSS_SCOPE_SITE; }
   function renderGlossDesc(el, key, descText) {
     el.innerHTML = descText || "";
-    autoLinkGlossary(el, "", [key].concat(glossOffList(key)), glossScopeForKey(key));
-    boldFirstTerm(el, glossTitle(key));
+    const scope = glossScopeForKey(key), title = glossTitle(key);
+    // Reapply an authored title in reading order. An earlier unmarked mention wins, and a
+    // longer form containing the title must be matched before the short one (Granodiorite).
+    const marked = el.querySelector("b, strong");
+    if (marked && marked.textContent.trim().toLowerCase() === title.toLowerCase()) {
+      marked.replaceWith(...marked.childNodes);
+      el.normalize();
+    }
+    boldBackgroundNames([el], key, title, scope);
+    autoLinkGlossary(el, "", [key].concat(glossOffList(key)), scope);
   }
   // a term's illustration OR its video, floated to the top-right of its popup — one frame, like a card's.
   // Both reuse .card-img, so the delegated listener that opens the fullscreen viewer from any card image
@@ -59092,33 +59284,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const vid = im ? null : glossVideo(key);
     el.innerHTML = im ? cardImageHTML(im) : vid ? cardVideoHTML(vid) : "";
     el.hidden = !im && !vid;
-  }
-  /* Bold the term's FIRST mention in its own gloss description, and ONLY that one (like the answer term
-     opening a card background). Fixed 2026-11-13, on a report (Granodiorite): about 1,500 descriptions
-     carry an authored `<b>` already, and the old walk SKIPPED bold text — so it passed the authored
-     "<b>granodiorite</b>" and bolded "Half Dome Granodiorite" as well, and where the authored bold sat on a
-     later mention the first one stayed plain. Now one walk in document order: the authored bold is kept
-     when it comes first; a plain mention that comes earlier is bolded instead and the authored bold is
-     unwrapped. A title's trailing "(qualifier)" is matched without it ("Mencius (book)" → "Mencius"). */
-  function boldFirstTerm(el, title) {
-    if (!el || !title) return;
-    const q = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const bare = String(title).replace(/\s*\([^)]*\)\s*$/, "").trim();
-    const alts = [q(title)].concat(bare && bare !== title ? [q(bare)] : []);
-    const rx = new RegExp("(?:^|\\W)(" + alts.join("|") + ")(?:\\W|$)", "i");
-    const authored = el.querySelector("b, strong");
-    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
-    let node;
-    while ((node = walk.nextNode())) {
-      if (authored && authored.contains(node)) return;                      // the authored bold comes first: keep it alone
-      if (node.parentElement && node.parentElement.closest("a, .ttip")) continue;   // skip linked text
-      const m = rx.exec(node.nodeValue); if (!m) continue;
-      const start = m.index + m[0].indexOf(m[1]);
-      const range = document.createRange(); range.setStart(node, start); range.setEnd(node, start + m[1].length);
-      const b = document.createElement("b"); try { range.surroundContents(b); } catch (e) { return; }
-      if (authored) authored.replaceWith(...authored.childNodes);           // an earlier plain mention wins: unbold the later one
-      return;
-    }
   }
   // ---- click a gloss word in a rich field → bubble to view / change / remove its glossary link ----
   function closeGlossBubble() {

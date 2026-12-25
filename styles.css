@@ -8858,6 +8858,18 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
    colour. The winner is on the left in blue, the loser on the right in red, including the share bars. */
 .card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(11.5px * var(--fs));   /* the date line's size (.dt-v), on request 2026-12-03 */}
 .card-overview > .label{display:block; margin-bottom:9px;}
+/* A compact outline keeps related branches and their examples together at phone widths. */
+.card-langtree{margin:0 0 22px; padding:14px 16px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(14px * var(--fs)); line-height:1.55; overflow-wrap:anywhere;}
+.card-langtree .label{display:block; margin-bottom:8px;}
+.lang-root{font-weight:700;}
+.card-langtree ul{list-style:none; margin:0 0 0 .4em; padding:0;}
+.card-langtree li{position:relative; margin:0; padding:.4em 0 0 1.15em; font-weight:600;}
+.card-langtree li::before, .card-langtree li::after{content:""; position:absolute; left:0; border-left:1px solid var(--ink-quiet);}
+.card-langtree li::before{top:0; height:1.15em; width:.8em; border-bottom:1px solid var(--ink-quiet); border-radius:0 0 0 4px;}
+.card-langtree li:not(:last-child)::after{top:1.15em; bottom:0;}
+.lang-examples{display:block; font-weight:400; color:var(--ink-soft);}
+.lang-focus{display:inline; background:var(--indigo-wash); color:var(--indigo); padding:.08em .35em; border-radius:4px; font-weight:700;}
+
 /* the family tree — the explorer (cardFamilyHTML / famMount, 2026-12-12): one generation up and one down around the focus, the lines an SVG under the names */
 .card-family{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(12.5px * var(--fs));}
 .card-family > .label{display:block; margin-bottom:9px;}

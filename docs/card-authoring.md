@@ -117,8 +117,13 @@ Reindex remaining markers, including dates, family, tables and overview, when re
 - **Exactly 10 sentences, 270–330 words (aim ~300), in two blocks of five** joined by ` <br><br> `
   (space, two `<br>`, space). Sentences 1–5: what the term is, in general. Sentences 6–10: the point
   this card's question is about.
-- The first mention of the answer term opens the background and is the ONLY bold:
+- The first mention of the answer term opens the background and takes the only authored bold:
   `The <b>Eleusinian Mysteries</b> were …` — the article goes OUTSIDE the `<b>`.
+  Include other names and fuller forms used in the prose in the term’s glossary `aliases` when unambiguous.
+  Folio bolds each name on first mention in both the card and the glossary.
+- For a card about a language or dialect, check its exact answer against `LANGUAGE_TREES` in `app.js`.
+  Reuse the family’s branches or add a sourced tree. Distinguish dialects and historical stages from
+  descendants, and say when a language has no established relatives.
 - **Cover the whole term**, not only the best-documented part of it. If the evidence is lopsided,
   say so.
 - Every sentence ends with a footnote marker pointing at the source that supports it:

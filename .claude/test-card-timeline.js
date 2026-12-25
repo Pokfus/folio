@@ -16,7 +16,7 @@
      not a button, while every neighbour is a `data-kin` button like the "Nearby" rail's.
    · TWO DESIGNS: the rail (one axis, lanes) wide — the date behind the name on a desktop, under it on a
      tablet (641 – 1024 px) — and, since 2026-12-05, the rail on a phone too (the ledger is gone); in none does a name overlap another.
-   · THE SECTION SITS DIRECTLY BELOW THE ANSWER BOX (2026-12-13), a neighbour's name opens its GLOSSARY TERM (`data-tlterm`), and the
+   · THE SECTION SITS DIRECTLY BELOW THE ATLAS WINDOW, a neighbour's name opens its GLOSSARY TERM (`data-tlterm`), and the
      ADMIN EDITOR's switch (`#adminTlMode`, the `ADMIN_EDITS.cardTimeline` delta) turns a card's place on the
      timelines on or off and sets its dates, which the card page then draws.
        node .claude/test-card-timeline.js
@@ -53,7 +53,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       const loc = document.querySelector(".card-loc"), kin = document.querySelector(".kin"), lt = document.querySelector(".leadsto");
       return { fs: parseFloat(getComputedStyle(document.body).getPropertyValue("--fs")) || 1,   // Large (1.14) is the default text size now, so a height is read at the Medium scale (2026-12-22)
         laid: ol.classList.contains("laid"), items, overlaps, axis: !!ol.querySelector(".tl-axis"), spine: !!ol.querySelector(".tl-spine"),
-        order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", prev2: ((tl.previousElementSibling || {}).previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), belowLoc: !loc || after(tl, loc), locPrev: !loc || tl.previousElementSibling === loc, aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
+        order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", prev2: ((tl.previousElementSibling || {}).previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), belowLoc: !loc || after(tl, loc), locPrev: !loc || tl.previousElementSibling === loc, belowLeads: !lt || (loc ? loc.previousElementSibling === lt : tl.previousElementSibling === lt), aboveKin: !kin || after(kin, tl) },
         terms: [...ol.querySelectorAll("[data-tlterm]")].map((b) => b.dataset.tlterm),
         ticks: [...ol.querySelectorAll(".tl-tick-l, .tl-ytick")].map((t) => t.textContent), height: ol.getBoundingClientRect().height,
         wider: ol.scrollWidth <= ol.clientWidth + 1,
@@ -85,7 +85,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...the axis has year ticks across the seven", v.ticks.some((t) => /^\d{4}$/.test(t)), v.ticks.join(", "));
     check("...and nothing runs past the box", v.wider);
     check("...it opens with the card's own name in the middle of the box (2026-12-13)", Math.abs(v.offCentre) <= 2, v.offCentre + " px");
-    check("...the section sits below the note and the Background, directly below the Atlas box where there is one, above the causal strip and the Nearby rail (2026-12-15)", v.order.prev.split(" ")[0] !== "cardnote" && v.order.belowLoc && v.order.locPrev && v.order.aboveLeads && v.order.aboveKin, JSON.stringify(v.order));
+    check("...the section sits below the note and the Background, after the causal links and Atlas box where present", v.order.prev.split(" ")[0] !== "cardnote" && v.order.belowLoc && v.order.locPrev && v.order.belowLeads && v.order.aboveKin, JSON.stringify(v.order));
     check("...every neighbour's name is its glossary term", v.terms.length === 6 && v.terms.some((k) => /^Paris_Peace_Conference/.test(k)), v.terms.join(" "));
     const gw = await page.evaluate(async () => {
       const b = document.querySelector('.tl [data-tlterm^="Paris_Peace_Conference"]'); if (!b) return null;
