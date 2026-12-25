@@ -152,7 +152,7 @@ const imgKey = (src) => {
   if (mk) return "ikmk/" + mk[1].toLowerCase();
   const seg = String(src).split("?")[0].split("/");
   if (seg.length > 5 && /^default\.\w+$/.test(seg[seg.length - 1])) return seg[seg.length - 5].toLowerCase();
-  const name = /\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
+  const name = /wikimedia\.org\/.*\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
   return decodeURIComponent(name).replace(/^\d+px-/, "").replace(/_/g, " ").toLowerCase();
 };
 for (const c of cards) if (c.image && c.image.src) {
