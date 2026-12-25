@@ -327,7 +327,7 @@ The owner (2026-10-18): "if relief is turned on in the personal Atlas, it should
 
 **The mask passes draw no relief.** The outline's mask pass (`outline`: the shape white on black, read back) and `landMask` run with `view.relief.on` off and put it back after: with relief in the window the hillshade lit the black land and the mask read the mountains as the shape (the first relief-on shot of Texas had the gold outline round the Rockies and the Sierra Madre), and a shadowed slope would punch a hole in the land mask.
 
-**Where it stays off.** Find it: its specs never ask (its pixel tests read exact tints, and a hillshade would change them). The Canvas 2D fallback (`atlas-canvas.js`): it has no relief at all — `setup()` leaves `layers.relief` off on a `canvas2d` hub; the window is the same as before. With the setting off nothing changes: no relief file is requested and a window's bytes and first paint are what they were (`test-atlas-neutral.js` §3 asserts zero relief requests and an identical picture).
+**Game boards.** Find it and How far? request relief and vegetation on every round, independently of the card window switches. The Canvas 2D fallback (`atlas-canvas.js`): it has no relief at all — `setup()` leaves `layers.relief` off on a `canvas2d` hub; the window is the same as before. With the setting off nothing changes: no relief file is requested and a window's bytes and first paint are what they were (`test-atlas-neutral.js` §3 asserts zero relief requests and an identical picture).
 
 **Measured** (`.claude/measure-atlas-embed.js geo-002` and `--relief`, this session's software GL): see the row the thread's report quotes; the relief-on figures include relief.json, the three L0 planes (9.3 MB as served) and the L1 patches the view needs.
 

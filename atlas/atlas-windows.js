@@ -306,9 +306,9 @@
     const sibOutline = (cardId) => { const T = window.ATLAS_AREA_OUTLINES; return T && cardId ? outlineOf((T.cards || {})[cardId]) : null; };
     /* RELIEF FOLLOWS THE ATLAS (2026-10-18, the owner's decision c): a map card, a locator and a war window draw relief when the reader has it on in the Atlas's Legend, at the
        strength set there (AtlasEmbed.reliefSetting: the Atlas's saved layers, re-read on change), and never under light mode or on a cellular connection — the idle warm-up's own
-       two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. Find it never asks for it. */
+       two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. */
     const onCellular = (() => { try { return !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.type === "cellular"); } catch (e) { return false; } })();
-    /* THE BIOMES (2026-12-05; off by default since 2026-12-06): a card or glossary window draws the biome tint only when the reader turned the windows' own switch on (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js), never for Find it */
+    /* THE BIOMES (2026-12-05; off by default since 2026-12-06): a card or glossary window draws the biome tint only when the reader turned the windows' own switch on (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js) */
     const biomeNow = () => !lightReader && !!(window.AtlasEmbed && window.AtlasEmbed.biomeSetting && window.AtlasEmbed.biomeSetting());
     const reliefNow = () => { const r = !lightReader && !onCellular && window.AtlasEmbed && window.AtlasEmbed.reliefSetting ? window.AtlasEmbed.reliefSetting() : null; return r && r.on ? { relief: true, strength: r.strength } : { relief: false }; };
     const subdiv = sibCard ? (CMAP_SUBDIV[(root0 || {}).id] || null) : null;
@@ -1479,6 +1479,11 @@
     }
   }
 
+  // Both games show terrain independently of the switches on card and glossary maps.
+  function gameLayers(area = false) {
+    return { borders: true, provinces: false, relief: true, strength: 0.7, biome: true, peoples: area ? "all" : "off", flat: area };
+  }
+
   /* ---------- (2) FIND IT ON THE ATLAS v2 ENGINE (Oct 2026, Atlas v2 Phase 4; docs/atlas-v2-card-windows.md, docs/minigames.md) ----------
      STAGE A, behind the preview switch like the card windows: with `atlas2Preview()` on, `PAGES.findit` plays the day on a board drawn by the engine (atlas-embed.js, one context) instead of
      on the v1 Atlas page in game mode. NOTHING ABOUT THE GAME MOVES: the day's five rounds are dealt by a copy of `finditPools` / `buildGameRounds` (same seeds, same pools, same bars —
@@ -1699,7 +1704,7 @@
     function specNow() {
       const r = roundNow(), area = r && r.kind === "area";
       const hl = []; for (const m of marks) if (m.ids && m.ids.length) hl.push({ ids: m.ids, rgb: m.tint.rgb, a: m.tint.a, exact: true, line: m.tint.line || "rgba(" + m.tint.rgb.join(",") + ",1)", lineWidth: 2.6, glow: m.tint.glow || "rgba(" + m.tint.rgb.join(",") + ",0.7)", glowBlur: 9 });
-      return { layers: { borders: true, provinces: false, peoples: area ? "all" : "off", flat: area }, year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
+      return { layers: gameLayers(area), year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
     }
     let flyId = 0;   // a reader who touches the board mid-flight takes it over: the flight stops
     function fly(lon, lat, zoom) {
@@ -1972,7 +1977,7 @@
       return window.AtlasEmbed.ensure({ host: {} }).then((hub) => {
         if (!root.isConnected) return; if (!hub) { fail(); return; }
         loadEl.hidden = true;
-        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
+        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: gameLayers(), highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
         for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
         root.querySelectorAll("[data-hf]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-hf"); if (w === "home") frame(true); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
         formEl.addEventListener("submit", (e) => { e.preventDefault(); commit(); });

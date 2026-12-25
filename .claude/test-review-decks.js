@@ -1766,6 +1766,11 @@ const SETTINGS = {
       JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
       JSON.stringify(rows));
     const bar = page.locator(".sc-progress > .sc-prog");
+    const distinct = await bar.locator(".sc-prog-gain").evaluate((gain) => {
+      const learned = gain.querySelector(".sc-learn-new");
+      return learned && learned.textContent === "+1 learned" && getComputedStyle(learned).color !== getComputedStyle(gain).color;
+    });
+    check("learned and studied gains use different colours in the session summary", distinct);
     const labels = await bar.locator(".sc-seg").evaluateAll((buttons) => buttons.map((b) => b.getAttribute("aria-label")));
     check("progress splits learned, first studied and untouched cards without double counting",
       labels.includes("Learned this session · 1 card") && labels.includes("First studied this session · 2 cards") &&
