@@ -972,11 +972,11 @@ Filled batch by batch, from the source each row names.
 | Algerian War: began / Philippeville attacks / de Gaulle’s offer / generals’ revolt / Évian Accords / ceasefire / referendum / independence day | 1 November 1954 / 20 August 1955 / 16 September 1959 / April 1961 / 18 March 1962 / 19 March 1962 / 1 July 1962 / 5 July 1962 CE | Evans 2017; Leake 2025; Love 2026; Éduscol; Office of the Historian (`wh-978`) |
 | Year of Africa: first independence, Cameroon / Macmillan in Cape Town / Congo / Somalia / Nigeria / last, Mauritania / UN declaration | 1 January 1960 / 3 February 1960 / 30 June 1960 / 1 July 1960 / 1 October 1960 / 28 November 1960 / 14 December 1960 CE | Ogunsuyi 2021; Office of the Historian; Barabanov 2026 (`wh-979`) |
 | Kwame Nkrumah: born / freed / prime minister / independence / president / overthrown / died | 21 September 1909 (a priest’s guess) / 12 February 1951 / 21 March 1952 / 6 March 1957 / 1 July 1960 / 24 February 1966 / 27 April 1972 CE | Lawson 2010; Harvey 1966 (`wh-980`) |
-| Non-Aligned Movement: first summit (Belgrade) / Lusaka summit | September 1961 / September 1970 CE | the State Department; Stubbs (`wh-981`) |
-| Apartheid (policy began / Acts in force / ended, Dugard) | 26 May 1948 / 7 July 1950 / 1990 CE | the Truth and Reconciliation Commission; the Acts; Dugard (`wh-982`) |
-| Nelson Mandela: born / sentenced / released / inaugurated | 18 July 1918 / 12 June 1964 / 11 February 1990 / 10 May 1994 CE | the Nobel biography; the UN edition (`wh-983`); the Rivonia conviction was on 11 June |
-| Iranian Revolution: span / Shah left / government fell / referendum | 1978 – 1979 / 16 January 1979 / 11 February 1979 / 30 – 31 March 1979 CE | the State Department; the referendum record (`wh-984`); the republic was declared on 1 April |
-| Ujamaa: pamphlet / Arusha Declaration | April 1962 / 5 February 1967 CE | Nyerere's pamphlet; the Declaration (`wh-985`) |
+| Non-Aligned Movement: first summit (Belgrade) / organised at Lusaka | 1–6 September 1961 / September 1970 CE | Vukman 2012; Bogetić 2021; Stubbs 2022 (`wh-981`) |
+| Apartheid: National Party elected / Sharpeville / Soweto rising begins / first election open to all | 26 May 1948 / 21 March 1960 / 16 June 1976 / 27 April 1994 CE | Waddy 2010; Clark and Worger 2023; Truth and Reconciliation Commission; Marschall 2010 (`wh-982`) |
+| Nelson Mandela: born / life sentence / released / president / died | 18 July 1918 / 12 June 1964 / 11 February 1990 / 10 May 1994 – 16 June 1999 / 5 December 2013 CE | the Nelson Mandela Foundation; his farewell speech of 16 June 1999 (`wh-983`); the Rivonia conviction was on 11 June; Parliament chose his successor on 14 June, who was sworn in on 16 June |
+| Iranian Revolution: unrest begins / Shah left / monarchy fell / republic declared | 8 January 1978 / 16 January 1979 / 11 February 1979 / 1 April 1979 CE | an American document chronology (`wh-984`); the timeline runs from the Qom shootings to the fall of the last royal government; some writers begin in 1977 with open letters and poetry evenings; the referendum was on 30 – 31 March 1979 |
+| Ujamaa: pamphlet / Arusha Declaration / compulsory villages / Nyerere stepped aside | 1962 / 5 February 1967 / 1973 – 1976 / 1985 CE | Nyerere’s pamphlet; the Declaration (`wh-985`); the party ruled in September 1973 that living in villages was national policy, and the order was to be complete by the end of 1976 |
 | Tiananmen Square protests: began / martial law / crackdown | 15 April 1989 / 20 May 1989 / 3 – 4 June 1989 CE | the State Department; Calhoun (`wh-986`); Calhoun dates martial law at midnight on 19 May |
 | Dissolution of the Soviet Union: coup attempt / Minsk agreement / Gorbachev resigned / declared ended | 19 – 21 August 1991 / 8 December 1991 / 25 December 1991 / 26 December 1991 CE | the speech; the Council of the Republics' declaration (`wh-987`) |
 | German reunification: treaty / Two Plus Four / unified | 31 August 1990 / 12 September 1990 / 3 October 1990 CE | the treaties (`wh-988`) |
@@ -1960,11 +1960,11 @@ wh-977: 26 July 1956; 29 October 1956; 8 March 1957
 wh-978: 1 November 1954; 19 March 1962; 5 July 1962
 wh-979: 1 January 1960; 30 June 1960; 28 November 1960
 wh-980: 21 September 1909; 21 March 1952; 6 March 1957; 1 July 1960; 24 February 1966; 27 April 1972
-wh-981: 1961; 25; 53; 1970
-wh-982: 26; 1948; 7; 1950; 21; 1960; 1990
-wh-983: 18; 1918; 11; 1990; 10; 1994; 14; 1999; 5; 2013
-wh-984: 1978; 1979; 16; 1
-wh-985: 1962; 5; 1967
+wh-981: 1 – 6 September 1961; 25
+wh-982: 26 May 1948; 21 March 1960; 16 June 1976; 27 April 1994
+wh-983: 18 July 1918; 12 June 1964; 11 February 1990; 10 May 1994 – 16 June 1999; 5 December 2013
+wh-984: 8 January 1978; 16 January 1979; 11 February 1979; 1 April 1979
+wh-985: 1962; 5 February 1967; 1985
 wh-986: 15; 1989; 20; 3; 4
 wh-987: 19; 21; 1991; 8; 25; 26
 wh-988: 1; 1990; 31; 12; 3
