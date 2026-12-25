@@ -903,10 +903,10 @@ Filled batch by batch, from the source each row names.
 | New Deal: name / bank holiday / Recovery Act / Social Security Act / minimum wage law | 2 July 1932 / 6 March 1933 / 16 June 1933 / 14 August 1935 / 25 June 1938 CE | Roosevelt’s speech; Jabaily; National Archives; CRS R42713 (`wh-909`) |
 | Fascism: first movement / power in Italy / invasion of Ethiopia | 1919 / October 1922 / 3 October 1935 CE | Forlenza 2026; Holocaust Encyclopedia; Buelli 2023 (`wh-910`) |
 | Benito Mussolini: born / Fascism founded / in power / died | 29 July 1883 / 23 March 1919 / 31 October 1922 – 25 July 1943 / 28 April 1945 CE | Gentile, *Dizionario Biografico*; the Holocaust Museum (`wh-911`) |
-| Adolf Hitler: born / chancellor / Führer / died | 20 April 1889 / 30 January 1933 / August 1934 / 30 April 1945 CE | the Holocaust Museum; Kurlander 2021; Goeschel 2023 (`wh-912`) |
+| Adolf Hitler: born / chancellor / Führer / died | 20 April 1889 / 30 January 1933 / 2 August 1934 / 30 April 1945 CE | the Holocaust Museum; Kurlander 2021; Goeschel 2023 (`wh-912`) |
 | Nazi seizure of power: Hitler appointed / Enabling Act / one legal party / completed | 30 January 1933 / 23 March 1933 / 14 July 1933 / 2 August 1934 CE | German Bundestag; the Nuremberg judgment; Goeschel 2023 (`wh-913`) |
 | Nuremberg Laws: announced / Jew defined | 15 September 1935 / 14 November 1935 CE | GHDI; Lenaerts 2012; the Holocaust Museum (`wh-914`) |
-| Appeasement: naval agreement / Rhineland / Munich / Prague occupied | June 1935 / 7 March 1936 / 29–30 September 1938 / March 1939 CE | the Holocaust Museum; Trubowitz and Harris 2015 (`wh-915`) |
+| Appeasement: naval agreement / Rhineland / Munich / Prague occupied | June 1935 / 7 March 1936 / 29–30 September 1938 / 15 March 1939 CE | the Holocaust Museum; Trubowitz and Harris 2015 (`wh-915`) |
 | Second World War: began, Asia / began, Europe / ended, Europe / ended, Asia | 7 July 1937 / 1 September 1939 / 8 May 1945 / 2 September 1945 CE | the State Department; the Holocaust Museum; Avalon (`wh-916`) |
 | Molotov-Ribbentrop Pact: dated / ended / condemned | 23 August 1939 (protocol settled in the night of 23–24 August) / 22 June 1941 / 24 December 1989 CE | Avalon; the Holocaust Museum; Cienciala 2003 (`wh-917`) |
 | Invasion of Poland: German attack / Soviet attack / last surrender | 1 September 1939 / 17 September 1939 / 6 October 1939 CE | the Holocaust Museum; Kennedy 1956 (`wh-918`) |
@@ -1894,10 +1894,10 @@ wh-908: August 1929; March 1933; 1932; 1941
 wh-909: 2 July 1932; 6 March 1933; 16 June 1933; 14 August 1935; 25 June 1938
 wh-910: 1919; October 1922; 3 October 1935
 wh-911: 29 July 1883; 23 March 1919; 31 October 1922; 25 July 1943; 28 April 1945
-wh-912: 20 April 1889; 30 January 1933; August 1934; 30 April 1945
+wh-912: 20 April 1889; 30 January 1933; 2 August 1934; 30 April 1945
 wh-913: 30 January 1933; 23 March 1933; 14 July 1933; 2 August 1934
 wh-914: 15 September 1935; 14 November 1935
-wh-915: June 1935; 7 March 1936; 29 – 30 September 1938; March 1939
+wh-915: June 1935; 7 March 1936; 29 – 30 September 1938; 15 March 1939
 wh-916: 1 September 1939; 2 September 1945; 55; 75
 wh-917: 23 August 1939; 22 June 1941; 24 December 1989
 wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600
