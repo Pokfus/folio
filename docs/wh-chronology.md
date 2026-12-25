@@ -1911,7 +1911,7 @@ wh-932: 13 September 1940; 13 May 1943
 wh-933: 23 October; 4 November 1942; 13,500
 wh-934: 1933; 1941; 1945; 6
 wh-935: 14; 1940; 1942; 27; 1945; 1.1
-wh-936: 1937–1945; 19–21 October 1941; April–May 1943
+wh-936: 1937–1945; 19 – 21 October 1941; April – May 1943
 wh-937: 6 June 1944; 4,436
 wh-938: 16 December 1944; 28 January 1945; 19,276
 wh-939: 16 April; 2 May 1945; 30 April 1945; 350,000
