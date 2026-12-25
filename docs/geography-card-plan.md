@@ -704,8 +704,8 @@ terms that already exist**. Each was measured, and none should be settled quietl
 - **`Alaska` already existed and was not about the state — SETTLED with `geo-005`.** It had been written
   for the prehistory deck and framed Alaska as the far north-western extremity of North America across the
   Bering Strait from Siberia; `wh-097` Beringia links it. It was **rewritten to serve both**, and the shape
-  of that rewrite is the one to copy at `geo-027` Georgia: a glossary description is exactly three sentences
-  and 90–110 words, so extending one is not adding a sentence but **re-cutting all three**. The state's
+  of that rewrite is the one to copy at `geo-027` Georgia: a glossary description allows up to five sentences
+  in 100–120 words, so make room by selecting the most useful facts. The state's
   figures and its 1867 purchase and 1959 statehood came in; the land-bridge flooding and the terminal
   Pleistocene genome — the two claims `wh-097` needs — stayed; and the St Paul Island mammoths went, with
   their citation, because a claim cut from a term whose sources are one-per-claim **orphans that source and

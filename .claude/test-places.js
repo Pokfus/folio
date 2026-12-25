@@ -252,6 +252,11 @@ console.log("\n2c) Phase 3c: island and polis, Wikidata-linked period settlement
 console.log("\n2d) decision e (2026-10-17): a living city never becomes a site because it carries \"tourist destination\" or \"ancient city\"\n");
 {
   const real = M.loadCache().classes, K = (cls) => M.kindOf({ classes: real }, cls);
+  const { entityConflict } = require("./atlas-build/add-place.js");
+  const arbon = ["Q70208", "Q54935504"];
+  const blocked = (extra, kind = "city") => entityConflict({ classes: real }, arbon.concat(extra), kind);
+  check("Arbon inherits a territorial class and still qualifies as a city", !blocked([]) && blocked([], "region"));
+  check("a directly asserted territory, state or people still blocks a city", ["Q1048835", "Q7275", "Q41710"].every(q => blocked([q])));
   const POLIS = "Q148837", ANCIENT = "Q15661340", TOURIST = "Q1200957", CITY = "Q515", BIG = "Q1549591", COMUNE = "Q747074", ARCH = "Q839954";
   check("Taranto and Syracuse (city, polis, comune, tourist destination, big city) are cities, not sites of the tourist-destination top", K([CITY, POLIS, COMUNE, TOURIST, BIG]).kind === "city");
   check("Trier (an urban district and urban municipality of Germany, an ancient city, a big city) is a city: the ancient-city class and what it reaches are set aside for a living city", K(["Q85632032", "Q42744322", ANCIENT, BIG, "Q134626"]).kind === "city");

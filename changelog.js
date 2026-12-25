@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2163", released: "2026-12-25T21:43Z" };
+window.FOLIO_VERSION = { v: "1.2167", released: "2026-12-25T21:45Z" };
 
 window.CHANGELOG = [
   {
@@ -46,11 +46,14 @@ window.CHANGELOG = [
       "Corrected a distance on one <b>United States</b> card for readers who use miles.",
       "Rechecked the last 100 <b>United States</b> cards, from civil rights to today, adding tables, 75 new pictures and what earlier versions left out.",
       "On phones, completed tiles in <b>Daily games</b> now stay the same height in night mode.",
-      "The maps in <b>Find it</b> and <b>How far?</b> now show shaded relief and vegetation.",
+      "On larger screens, <b>Find it</b> and <b>How far?</b> show shaded relief and vegetation unless you choose Use less data.",
       "The session summary now shows newly learned cards in green so you can tell them apart from cards first studied.",
       "Rewrote and rechecked the first 100 <b>India</b> cards, from the Stone Age to the Buddha, adding tables, new sources and 71 pictures.",
       "The <b>Atlas</b> now shows 122 states in 1800 and uses period names for 9 more cities.",
-      "The <b>Atlas</b> adds 1 battle marker, 2 period city names, 1 water label correction and 1 place date correction for 1700.",
+      "The <b>Atlas</b> now shows 110 states and groups in 1700, with 1 new battle marker, 2 period city names, 1 corrected water label and 1 corrected place date.",
+      "Expanded 9 <b>Glossary</b> entries and added one for Astronomy under the new 100–120 word standard, with 6 new pictures and one Atlas window.",
+      "Corrected two <b>Astronomy</b> cards and refined automatic links for two glossary entries.",
+      "<b>Find it</b> saves every guess, content updates leave games and study sessions open, and phones load less data and use lighter maps in both Atlas games.",
       "Removed the <b>Flag</b> and <b>Time</b> buttons above study cards.",
     ],
   },

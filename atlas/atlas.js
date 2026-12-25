@@ -325,6 +325,9 @@
   const idbGet = (key) => idbOpen().then((db) => new Promise((res, rej) => { const q = db.transaction("core").objectStore("core").get(key); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => { db.close(); rej(q.error); }; }));
   const idbPut = (key, val) => idbOpen().then((db) => new Promise((res, rej) => { const t = db.transaction("core", "readwrite"); t.objectStore("core").put(val, key); t.oncomplete = () => { db.close(); res(true); }; t.onerror = () => { db.close(); rej(t.error); }; t.onabort = () => { db.close(); rej(t.error); }; }));
 
+  // PHONE also covers a handset rotated into landscape.
+  const narrowWindow = root.matchMedia && root.matchMedia("(max-width:640px)");
+  function compactWindows() { return PHONE || !!(narrowWindow && narrowWindow.matches); }
   function mount(host, opts) {
     opts = opts || {};
     const dataUrl = opts.dataUrl || "atlas/data/topology.bin";
@@ -517,6 +520,10 @@
        the names, the label layout, the animation loop. The hub is never drawn to the screen; atlas-embed.js sets its size and view per window, asks for one frame (`plan` then the renderer) and copies
        the canvas into the window's own 2D canvas, so any number of windows share one WebGL context. */
     const EMBED = !!opts.embed;
+    // Keep fewer off-screen tiles and old borders in the shared phone renderer.
+    // The full Atlas and all currently visible tiles retain their original detail.
+    const compact = EMBED && compactWindows();
+    const meshBudget = compact ? MESH_BYTES / 3 : MESH_BYTES;
     let embedHook = null;   // atlas-embed.js: told when a tile, a water level or the history has arrived (the hub has no frame loop of its own)
     const layers = EMBED ? Object.assign({}, DEFAULT_LAYERS, { countries: false, places: false, physical: false, cities: false, relief: false, graticule: false, rivers: false, lakes: false, peoples: "off", biomes: false }, opts.layers || {}) : loadLayers();
     const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0 }, biome: { on: false, tiles: [] }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
@@ -699,12 +706,25 @@
       const cache = new Map(), pending = new Map(), queue = [];
       let bytes = 0, fetched = 0, evicted = 0, errors = 0;
       const touch = (key) => { const t = cache.get(key); if (t) { cache.delete(key); cache.set(key, t); } };
+      // A pinned tile (especially the world relief sheet) can be the oldest.
+      // Evict the oldest *unused* tile instead. A view larger than the budget
+      // may keep what it needs until the next pan.
+      function trim(arriving) {
+        if (cache.size <= spec.cacheSize) return;
+        const visible = spec.wanted();
+        for (const k of cache.keys()) {
+          if (k === arriving || visible.has(k)) continue;
+          cache.delete(k); spec.drop(k); evicted++;
+          if (cache.size <= spec.cacheSize) break;
+        }
+      }
       function want(keys) {
+        trim();
         for (const k of keys) { if (cache.has(k)) { touch(k); continue; } if (pending.has(k) || queue.includes(k)) continue; queue.push(k); }
         pump();
       }
       function pump() {
-        while (queue.length && pending.size < TILE_PARALLEL) {
+        while (!disposed && queue.length && pending.size < TILE_PARALLEL) {
           const key = queue.shift();
           if (!spec.wanted().has(key)) continue;   // the view moved on
           const ac = typeof AbortController === "function" ? new AbortController() : null;
@@ -717,7 +737,7 @@
       function arrived(key, entry) {
         pending.delete(key);
         cache.set(key, entry);
-        while (cache.size > spec.cacheSize) { const oldest = cache.keys().next().value; if (spec.wanted().has(oldest)) break; cache.delete(oldest); spec.drop(oldest); evicted++; }
+        trim(key);   // some uploads follow arrived(), so never drop the incoming key here
         pump(); invalidate();
       }
       function failed(key) { pending.delete(key); errors++; pump(); }
@@ -729,19 +749,19 @@
     const landTiles = TileLoader({
       fetch: (key, ac) => { const [z, xy] = key.split(":"); return fetchBin(tileUrl + z + "/" + xy + ".bin", ac); },
       toWorker: (key, p) => postToWorker({ type: "tile", key, buffer: p.buffer }, [p.buffer]),
-      wanted: () => new Set([...view.tiles, ...view.parents]), cacheSize: TILE_CACHE, drop: (k) => R.dropTile(k),
+      wanted: () => new Set([...view.tiles, ...view.parents]), cacheSize: compact ? 24 : TILE_CACHE, drop: (k) => R.dropTile(k),
     });
     let waterIndex = null;            // from the water header: { cols, rows, present: Set }
     const waterTiles = TileLoader({
       fetch: (key, ac) => fetchBin(waterTileUrl + key.slice(2) + ".bin", ac),
       toWorker: (key, p) => postToWorker({ type: "water-tile", key, buffer: p.buffer }, [p.buffer]),
-      wanted: () => new Set(view.waterTiles), cacheSize: WATER_TILE_CACHE, drop: (k) => R.dropWaterTile(k),
+      wanted: () => new Set(view.waterTiles), cacheSize: compact ? 16 : WATER_TILE_CACHE, drop: (k) => R.dropWaterTile(k),
     });
     let reliefIndex = null;           // relief.json
     const reliefTiles = TileLoader({
       fetch: (key, ac) => fetchRelief(key, ac),
       toWorker: (key, p) => postToWorker({ type: "relief", key, w: p.w, h: p.h, hi: p.hi, lo: p.lo, sh: p.sh }, [p.hi, p.lo, p.sh]),
-      wanted: () => new Set(["0", ...view.relief.tiles]), cacheSize: RELIEF_CACHE, drop: (k) => R.dropRelief(k),
+      wanted: () => new Set(["0", ...view.relief.tiles]), cacheSize: compact ? 3 : RELIEF_CACHE, drop: (k) => R.dropRelief(k),
       // the first-use cost of a relief patch (Phase 1d, the frame gate reports it ungated): fetch + decode, the
       // worker's compose, the main thread's upload — per key, in `stats.reliefCost`
       cost: (key, c) => { stats.reliefCost.push(Object.assign({ key }, c)); if (stats.reliefCost.length > 60) stats.reliefCost.shift(); },
@@ -764,7 +784,7 @@
         bracket(() => R.setReliefDetail(key, { w: p.bitmap.width, h: p.bitmap.height, bitmap: p.bitmap, tile }), "reliefDetail");
         detailTiles.arrived(key, { tile });
       },
-      wanted: () => new Set(view.relief.detail), cacheSize: RELIEF_DETAIL_CACHE, drop: (k) => R.dropReliefDetail(k),
+      wanted: () => new Set(view.relief.detail), cacheSize: compact ? 12 : RELIEF_DETAIL_CACHE, drop: (k) => R.dropReliefDetail(k),
     });
     /* the biomes (2026-12-05): biomes.json, then B0.png; the 10° tiles one grey PNG each, uploaded as they are (atlas-gl.js setBiomeTile) */
     let biomeIndex = null, biomeStarted = false, biomeFailed = false, biomeB0 = false;
@@ -2078,9 +2098,9 @@
       time.pending = Math.max(0, time.pending - 1);
       bracket(() => { for (const mesh of m.meshes) { const key = mesh.face + ":" + mesh.level; time.wanted.delete(key); R.setHistoryMesh(key, mesh); time.resident.add(key); if (time.restAsked) time.restAsked.delete(key); time.lru.push(key); const b = mesh.pos.byteLength + mesh.idx.byteLength + (mesh.coast ? mesh.coast.byteLength : 0); time.meshBytes.set(key, b); time.meshTotal += b; } }, "histMesh");
       for (const fi of m.faces || []) time.wanted.delete(fi + ":" + m.level);
-      // the LRU, by bytes: drop the oldest meshes the year does not draw until the resident set fits MESH_BYTES
+      // the LRU, by bytes: drop the oldest meshes the year does not draw until the resident set fits this renderer’s budget
       const evicted = []; let spins = 0;
-      while (time.meshTotal > MESH_BYTES && time.lru.length && spins++ < time.lru.length * 2) { const key = time.lru.shift(); const fi = Number(key.split(":")[0]); if (time.aliveSet.has(fi) || time.pSet.has(fi)) { time.lru.push(key); continue; } R.dropHistoryMesh(key); time.resident.delete(key); if (time.restAsked) time.restAsked.delete(key); time.meshTotal -= time.meshBytes.get(key) || 0; time.meshBytes.delete(key); evicted.push(key); }
+      while (time.meshTotal > meshBudget && time.lru.length && spins++ < time.lru.length * 2) { const key = time.lru.shift(); const fi = Number(key.split(":")[0]); if (time.aliveSet.has(fi) || time.pSet.has(fi)) { time.lru.push(key); continue; } R.dropHistoryMesh(key); time.resident.delete(key); if (time.restAsked) time.restAsked.delete(key); time.meshTotal -= time.meshBytes.get(key) || 0; time.meshBytes.delete(key); evicted.push(key); }
       if (evicted.length) postToWorker({ type: "history-evict", keys: evicted });
       invalidate();
     }
@@ -3756,7 +3776,7 @@
       if (tapTimer) clearTimeout(tapTimer);
       clearTimeout(TOUR.timer);
       if (longObs) { try { longObs.disconnect(); } catch (e) {} }
-      landTiles.abortAll(); waterTiles.abortAll(); reliefTiles.abortAll();
+      landTiles.abortAll(); waterTiles.abortAll(); reliefTiles.abortAll(); detailTiles.abortAll(); biomeTiles.abortAll();
       if (worker) { try { worker.terminate(); } catch (e) {} worker = null; }
       R.dispose();
     }
@@ -3891,5 +3911,5 @@
     return controller;
   }
 
-  root.AtlasV2 = { mount, layersStored: loadLayers };   // layersStored (2026-10-18): the Atlas's saved layers as the page would load them — the card windows read the relief switch and its strength from it (atlas-embed.js reliefSetting)
+  root.AtlasV2 = { mount, compactWindows, layersStored: loadLayers };   // layersStored (2026-10-18): the Atlas's saved layers as the page would load them — the card windows read the relief switch and its strength from it (atlas-embed.js reliefSetting)
 })(typeof window !== "undefined" ? window : globalThis);

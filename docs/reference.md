@@ -417,7 +417,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `check-claims.js` measures figures, and this was prose. **So the answer is a command rather than a
   sentence: `node .claude/check-reach.js`.**
 - `docs/glossary-citation-plan.md` — the batch plan for **citing the glossary**, the sibling of
-  the card plan above. The bar is **at least 2 citations per term** (a description is three sentences, where
+  the card plan above. The bar is **at least 2 citations per term** (a description allows up to five sentences, where
   a card's abstract is ten), and the acceptable sources are academic, museum, government or reputable
   NGO/IGO — **plus, since 2026-08-03 and on request, an encyclopedia that cites its own sources**, tested
   per article rather than per publisher (see N9's finding in that file: most do not).
@@ -2975,22 +2975,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
 - `docs/card-glossary-pairing.md` — the rule that **a new card ships with a glossary entry for its own answer term**,
   and the backfill plan for the 77 of 119 shipped cards that have none. Its P9/P10 (the ten Ancient Greece terms) come
   first. Not part of the site.
-- `docs/glossary-length-plan.md` — **every glossary description at 100 words (±10%)**, on request (Aug 2026): the
-  bar, the measured baseline, the eleven batches, the per-term workflow and the batch log. **L0 (the tooling)
-  L1–L10 and the L-audit have ALL SHIPPED — **THE PASS IS COMPLETE: EVERY term is inside the bar, and
-  every kind of term is 0 outside it.** It closed at 477 of 477, over the 197 countries, L5's caves,
-  type sites, continents, oceans and regions, L6's people (the 45 US presidents plus nine antiquarians,
-  archaeologists and a poet), L7's periods and stone industries, L8's taxa, fossils and animals, L9's
-  tools, artworks, cultures and peoples, and L10's concepts with the four singleton kinds.
+- `docs/glossary-length-plan.md` — **100–120 rendered words per glossary description**. The first
+  length pass closed at 477 terms under the previous range. See `docs/glossary-audit.md` for current coverage.
   **`node .claude/gloss-length.js` is the measure and the place to read the figures** — the count, the
   mean and the range — rather than quoting any of them here, with `--over` / `--under` / `--tag=<kind>`
-  / `--list`. **What keeps it true is the rule, not the
-  measure**: a new term ships at 90–110 words, three sentences, cited at the bar, exactly as it ships with its
-  citations — so **re-run `gloss-length.js` after `add-sources.js` and after `add-glossary.js`**, since both
-  write prose and neither measures it. Three things the bar does not
-  change and which the pass must not quietly relax: still exactly three sentences, still impartial and
-  self-contained, and **still no claim past what the citations carry** — a term padded to length is the one way
-  this pass can do real damage. Two rules L1 established and the later batches should just apply:
+  / `--list`. Keep each entry impartial, self-contained and supported throughout, with up to five
+  sentences. Re-run the measure after editing prose through `add-sources.js` or `add-glossary.js`.
+  Two rules from the original pass still apply. In counting the prose,
   **an imperial conversion does not count** (`gloss-length.js` strips it, exactly as `add-card.js` does — the
   measure counted them at first, which held the glossary to a tighter prose budget than the cards for no reason
   but its subject matter), and **the border list is the first thing to cut** on a country term, worth 9–13 words
@@ -8168,7 +8159,7 @@ small place within the city, but the city zoomed out, as a skyline or aerial vie
 request).** Not afterwards and not in a later batch: a card's answer is exactly the word its siblings will
 use in their own backgrounds, and a term with no entry auto-links to nothing. Write it **cited, at the
 `GLOSS_SRC_TARGET` bar**, while the card's research is still open — that is how the glossary pass stayed at
-401/401 through sixty-eight new terms — and to the GLOSSARY's rules rather than the card's: three sentences,
+401/401 through sixty-eight new terms — and to the GLOSSARY's rules rather than the card's: up to five sentences,
 impartial, deck-agnostic, self-contained, never written as a companion to the card that prompted it. Where
 the answer is a phrase the glossary would never head, give the entry the head noun and add the card's exact
 answer as an **alias**. **THE BACKFILL IS COMPLETE: every shipped card has such an entry** (42 of 119 did when the rule was written),
@@ -8723,20 +8714,18 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   language matches (`cardLocalized()` in app.js); English is the fallback. With `REQUIRE_TRANSLATIONS`
   back on, `add-card.js` refuses a new card with a missing language/field.
 
-**Add a glossary term** — write `{ "slug": "Wikipedia_Article_Slug", "description": "<3 sentences>",
+**Add a glossary term** — write `{ "slug": "Wikipedia_Article_Slug", "description": "<up to 5 sentences>",
 "date": "<optional>", "tags": ["<kind>", "<subject>", "<specific>"],
 "sources": ["<Chicago note-form citation>", …],
-"translations": { "es": "<3 sentences>", "fr": …, "de": …, "it": …, "nl": …, "ru": …, "ar": …, "zh": …, "ja": … } }`
-(translations OPTIONAL while the site is English-only, and required again when it isn't — the description
-in all 9 site languages, same three-sentence, impartial, self-contained rules; they land in
-`i18n/gloss-<lang>.js` → `window.GLOSSARY_I18N`) to a temp `.json` file, then run:
+"aliases": ["<optional alternative>"] }`
+to a temp `.json` file, then run:
 
 ```
 node .claude/add-glossary.js <entry.json>
 ```
 
 The key is the Wikipedia article slug (spaces → underscores, keep diacritics, e.g. `Nüwa`). The
-description is **exactly three sentences**, and must stay **impartial and deck-agnostic** — a gloss
+description is **up to five sentences**, and must stay **impartial and deck-agnostic** — a gloss
 popup is shared across every deck, so define the term on its own terms the way a neutral encyclopedia
 would, never within the context of a particular deck, card, or example. A term that is not *inherently*
 Chinese (a general concept like *culture hero*, *creation myth*, or *dynasty*, or a comparative one
@@ -8758,7 +8747,7 @@ that is banned, not every mention. Include `date` only when relevant (a
 lifespan, dynasty, or dated event), e.g. `"c. 145–86 BCE"` or `"1644–1912"` — it lands in
 `window.GLOSSARY_DATES`.
 
-**Every new term carries `"sources"`** — Chicago note-form citations for its three sentences, in the same
+**Every new term carries `"sources"`** — Chicago note-form citations for every sentence, in the same
 form and under the same rules as a card's (see the `sources` bullet under "Add a card": real scholarship,
 never Wikipedia, never an invented page number). They land in `window.GLOSSARY_SOURCES` and show as a
 numbered fold at the foot of the popup. **Markers are REQUIRED, exactly as on a card** (they were optional
@@ -8769,9 +8758,7 @@ written while the site is English-only is none — since a language that loses t
 in-text links and a language that carries a different set points at the wrong work.
 `add-sources.js` refuses a term with no marker, a marker past the end of the list, or a source nothing
 points at, and `node .claude/gloss-source-audit.js` reports both over the whole glossary. (The
-per-language marker-parity warning went with the translations in Sep 2026.) **`split-abstract.js` exports `pieces()` and `mark()`** for exactly this: split
-each language into its three sentences and apply one sentence-index → source-number map to all ten at once,
-after checking that every language really does split into three. The citations themselves are not
+per-language marker-parity warning went with the translations in Sep 2026.) Use `.claude/gloss-prose.js` to check boundaries and marker coverage. The citations themselves are not
 translated (a citation names an edition that exists in one language). Escape hatch: `"skipSources": true`,
 only for a maintenance edit of an older term.
 

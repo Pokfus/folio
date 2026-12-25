@@ -205,6 +205,22 @@
     "why": "the raw row leaves it 312.5 km outside"
    }
   ],
+  "pol:madurai_nayaks|Aravidu dynasty|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1616,
+      1616
+     ],
+     [
+      1672,
+      1672
+     ]
+    ],
+    "why": "the raw row leaves it 321.1 km outside"
+   }
+  ],
   "pol:makuria|Old Dongola|capital": [
    {
     "cause": "source",
@@ -344,6 +360,22 @@
      ]
     ],
     "why": "the raw row leaves it 98.8 km outside"
+   }
+  ],
+  "pol:oyo_empire|Abomey|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1724,
+      1724
+     ],
+     [
+      1727,
+      1727
+     ]
+    ],
+    "why": "the raw row leaves it 90.9 km outside"
    }
   ],
   "pol:pagan|Bagan|capital": [

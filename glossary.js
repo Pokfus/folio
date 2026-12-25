@@ -16724,7 +16724,8 @@ window.GLOSSARY = {
 "Healing_spell": "",
 "Ancient_Egyptian_tools": "",
 "Ancient_Egyptian_shipbuilding": "",
-"Glassmaking": ""
+"Glassmaking": "",
+"Totality_(eclipse)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -30346,7 +30347,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "IAU_Working_Group_on_Star_Names": ["Working Group on Star Names","WGSN"],
 "Henry_Draper_Catalogue": ["Henry Draper Catalog","HD catalogue"],
 "Sirius": ["Alpha Canis Majoris"],
-"Solar_eclipse": ["solar eclipses","eclipse of the Sun","eclipses of the Sun","totality","path of totality"],
+"Solar_eclipse": ["solar eclipses","eclipse of the Sun","eclipses of the Sun"],
 "Lunar_eclipse": ["lunar eclipses","eclipse of the Moon","eclipses of the Moon"],
 "Lunar_node": ["lunar nodes"],
 "Saros_(astronomy)": ["saros","saros cycle"],
@@ -36572,7 +36573,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Healing_spell": ["healing spell","healing spells","medical spell"],
 "Ancient_Egyptian_tools": ["ancient Egyptian tools","Egyptian tools","Egyptian tool"],
 "Ancient_Egyptian_shipbuilding": ["Egyptian shipbuilding","ancient Egyptian boatbuilding","ancient Egyptian ships"],
-"Glassmaking": ["glass production","glass making"]
+"Glassmaking": ["glass production","glass making"],
+"Albert_Einstein": ["Einstein"],
+"René_Descartes": ["Descartes","Rene Descartes"],
+"Discourse_on_the_Method": ["Discourse on Method","Discours de la méthode"],
+"Totality_(eclipse)": ["totality","path of totality"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -36931,7 +36936,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Six_Codes": true,
 "Ie_(Japanese_family_system)": true,
 "Higher_Civil_Service_Examination": true,
-"Han_system": true
+"Han_system": true,
+"Moon": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -52457,7 +52463,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Salisbury_Plain": ["place","geography","britain","england","prehistory"],
 "Altar_Stone_(Stonehenge)": ["archaeology","prehistory","stone","britain","monument"],
 "Sion,_Switzerland": ["place","switzerland","archaeology","prehistory","neolithic"],
-"Arbon": ["place","switzerland","archaeology","prehistory","neolithic"],
+"Arbon": ["place","switzerland","archaeology","prehistory","neolithic","city","geography"],
 "Ox": ["animal","agriculture","technology","prehistory","history"],
 "Yoke": ["object","technology","agriculture","prehistory","history"],
 "Ridge_and_furrow": ["agriculture","history","landscape","archaeology","medieval"],
@@ -53486,8 +53492,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Trial_of_the_generals": ["event","politics","greece","athens","history"],
 "Lord_Byron": ["person","poet","england","romanticism"],
 "Childe_Harold's_Pilgrimage": ["work","poetry","england","romanticism"],
-"Albert_Einstein": ["person","physicist","relativity"],
-"René_Descartes": ["person","philosopher","mathematics","france"],
+"Albert_Einstein": ["person","physicist","relativity","science","physics"],
+"René_Descartes": ["person","philosopher","mathematics","france","philosophy"],
 "Discourse_on_the_Method": ["work","philosophy","france","mathematics"],
 "John_Dewey": ["person","philosopher","education","pragmatism"],
 "Thomas_Henry_Huxley": ["person","biologist","education","england"],
@@ -53658,7 +53664,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Healing_spell": ["religion","medicine","magic"],
 "Ancient_Egyptian_tools": ["egypt","technology","tool","craft"],
 "Ancient_Egyptian_shipbuilding": ["practice","technology","egypt"],
-"Glassmaking": ["practice","technology","craft"]
+"Glassmaking": ["practice","technology","craft"],
+"Totality_(eclipse)": ["concept","science","astronomy","eclipses","moon","sun"],
+"Shang_Yang": ["person","history","politics","law","china","qin"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

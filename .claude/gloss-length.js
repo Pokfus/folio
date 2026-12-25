@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* gloss-length.js — how long every glossary description is, against the 100-word bar.
+/* gloss-length.js — how long every glossary description is, against the 100–120 word range.
  *
  *   node .claude/gloss-length.js              the distribution + the standing
  *   node .claude/gloss-length.js --over       only the terms above the bar, longest first
@@ -7,7 +7,7 @@
  *   node .claude/gloss-length.js --tag=place  restrict to terms whose FIRST tag is this (a batch's scope)
  *   node .claude/gloss-length.js --list       every term, sorted by length
  *
- * The bar is 100 words ±10% — see docs/glossary-length-plan.md. Not part of the site.
+ * The endpoints are inclusive — see docs/glossary-length-plan.md. Not part of the site.
  *
  * What is counted is the RENDERED PROSE, not the stored HTML: tags out, footnote markers out (a `<sup>`
  * carries no words but its digit would count as one), entities resolved. Counting the HTML would make a
@@ -15,15 +15,12 @@
  * is a script and not a `wc -w`.
  */
 "use strict";
-const path = require("path");
+const { sentences, MAX } = require("./gloss-prose.js");
 
-const WANT = 100, MARGIN = 0.1;
-const LO = Math.round(WANT * (1 - MARGIN)), HI = Math.round(WANT * (1 + MARGIN));
-
-global.window = {};
-require(path.join(__dirname, "..", "glossary.js"));
-const G = global.window.GLOSSARY || {};
-const TAGS = global.window.GLOSSARY_TAGS || {};
+const LO = 100, HI = 120;
+function lengthIssue(n) {
+  return n < LO ? "short" : n > HI ? "long" : null;
+}
 
 /* An IMPERIAL conversion does not count, exactly as it does not on a card — the identical pattern lives in
    add-card.js and add-questions.js, and the rule is written down in CLAUDE.md ("THE WORD LIMITS DO NOT
@@ -65,18 +62,32 @@ function words(html) {
     .filter((w) => COUNTS_AS_WORD.test(w)).length;
 }
 
+function warnLength(slug, html) {
+  const n = words(html);
+  if (lengthIssue(n)) console.warn(`WARNING: ${slug} has ${n} words. Aim for ${LO}–${HI} and record unresolved exceptions in the audit.`);
+}
+module.exports = { words, LO, HI, lengthIssue, warnLength };
+if (require.main !== module) return;
+
+const { GLOSSARY: G, GLOSSARY_TAGS: TAGS } = require("./gloss-io.js").loadGlossary();
 const args = process.argv.slice(2);
 const tagArg = (args.find((a) => a.startsWith("--tag=")) || "").slice(6).toLowerCase();
 const only = args.includes("--over") ? "over" : args.includes("--under") ? "under" : args.includes("--list") ? "list" : "";
 
-let rows = Object.keys(G).map((k) => ({ k, n: words(G[k]), tag: (TAGS[k] || [])[0] || "—" }));
+let rows = Object.keys(G).map((k) => ({ k, n: words(G[k]), sentences: sentences(G[k]).length, tag: (TAGS[k] || [])[0] || "—" }));
 if (tagArg) rows = rows.filter((r) => r.tag === tagArg);
 rows.sort((a, b) => a.n - b.n || a.k.localeCompare(b.k));
 
-const under = rows.filter((r) => r.n < LO);
-const over = rows.filter((r) => r.n > HI);
+const under = rows.filter((r) => lengthIssue(r.n) === "short");
+const over = rows.filter((r) => lengthIssue(r.n) === "long");
 const at = rows.length - under.length - over.length;
 
+const excess = rows.filter(r => r.sentences > MAX);
+if (args.includes("--sentences")) {
+  for (const r of excess) console.log(r.sentences, r.k);
+  console.log(excess.length + " over " + MAX + " sentences");
+  process.exit(excess.length ? 1 : 0);
+}
 if (only === "over" || only === "under" || only === "list") {
   const list = only === "over" ? over.slice().reverse() : only === "under" ? under : rows;
   list.forEach((r) => console.log(String(r.n).padStart(4) + "  " + r.k + "  [" + r.tag + "]"));
@@ -85,11 +96,12 @@ if (only === "over" || only === "under" || only === "list") {
 }
 
 const sum = rows.reduce((a, r) => a + r.n, 0);
-console.log("Glossary description length — the bar is " + WANT + " words ±" + Math.round(MARGIN * 100) + "% (" + LO + "–" + HI + ")");
+console.log("Glossary description length — " + LO + "–" + HI + " rendered words");
 if (tagArg) console.log("scope: first tag = " + tagArg);
 console.log("");
 console.log("  terms      " + rows.length);
 console.log("  at the bar " + at + "   (" + (rows.length ? Math.round((at / rows.length) * 100) : 0) + "%)");
+console.log("  over " + MAX + " sentences " + excess.length);
 console.log("  under      " + under.length);
 console.log("  over       " + over.length);
 if (rows.length) {
@@ -114,7 +126,7 @@ if (!tagArg) {
   console.log("\n  by kind (the first tag — a batch's scope)");
   Object.keys(by).sort((a, b) => by[b].length - by[a].length).forEach((t) => {
     const g = by[t];
-    const need = g.filter((r) => r.n < LO || r.n > HI).length;
+    const need = g.filter((r) => lengthIssue(r.n)).length;
     if (g.length < 2 && !need) return;
     console.log("    " + t.padEnd(16) + String(g.length).padStart(4) + " terms, " + String(need).padStart(4) +
       " outside the bar, mean " + (g.reduce((a, r) => a + r.n, 0) / g.length).toFixed(0));

@@ -24,14 +24,9 @@ glossary, and the batches.
 
 ## How many
 
-**At least two citations per term.** A glossary description is exactly three sentences; two works behind
-three sentences is an honest apparatus, where two works behind a card's ten-sentence abstract was not — which
-is why the card bar was raised to five and this one is not.
-
-Two is a floor, not a target. Where a term's three sentences genuinely rest on three or four separable
-claims — a date, a measurement, a naming — cite what they rest on and let the list run to four or five.
-Where one authoritative work carries all three sentences, cite it and one corroborating work rather than
-padding to a number.
+**At least two useful sources per term.** Cite every sentence of the description, up to five
+sentences in all. Use several markers where claims rely on different works. Recheck support whenever
+a sentence is split. Older batch logs describe the former three-sentence rule.
 
 ## What counts as a source
 
@@ -83,24 +78,8 @@ considered choice. The economy was real, but it was being paid for by the reader
 
 </details>
 
-**A corrected description costs nine translations, and so does a marker.** Glossary descriptions live per-language in
-`i18n/gloss-<lang>.js`, and `add-sources.js` does not touch them — it writes the English description and the
-sources, and nothing else. So a term whose prose has to change needs a **second command in the same batch**:
-
-```
-node .claude/add-sources.js  <batch>.json     # sources (+ the corrected English description)
-node .claude/add-lang.js     <lang>.json      # the same correction in es/fr/de/it/nl/ru/ar/zh/ja
-```
-
-Leaving that out strands nine languages on a claim the English no longer makes, which is worse than the
-state we started in. Budget for it: on the cards, every batch produced corrections, and the count went up
-rather than down as the pass got better at looking.
-
-Markers ride the same road, and there is a tool for it: **`split-abstract.js` exports `pieces()` and
-`mark()`**, so a term can be split into its three sentences in each language and the SAME map of sentence
-index → source numbers applied to all ten at once. That is only safe when every language splits into
-exactly three sentences, which is what `pieces()` is for — **check it before placing anything**, and if a
-language splits differently, repair the splitter rather than writing a per-language map (batch 23's rule).
+English only while `MULTILANG` is false. Use `.claude/gloss-prose.js` for sentence checks.
+The original multilingual batches below are historical.
 
 **A description is shared across every deck and must stay deck-agnostic.** The house rule in CLAUDE.md — a
 gloss popup defines a term on its own terms, never within the context of one card or culture — binds a
@@ -113,9 +92,8 @@ gloss popup defines a term on its own terms, never within the context of one car
    are already opened, formatted and labelled.
 2. **Find** two qualifying sources, or one plus a corroborating record.
 3. **Open each one.** Confirm it supports the specific sentences. Record the locator in the register.
-4. **Reconcile the three sentences against what the sources actually say.** Correct, soften, or cut what
-   they do not bear out. If the prose changes, the nine translations change with it.
-5. **Apply** with `node .claude/add-sources.js <batch>.json`, then `add-lang.js` if anything moved.
+4. **Reconcile each sentence against the sources.** Correct, soften or cut unsupported claims.
+5. Apply with `node .claude/add-sources.js <batch>.json` and check for unused references.
 6. **Log** the batch below, including what could not be sourced and what was dropped.
 
 ## Tooling — batch G0 — **DONE (2026-08-01)**
@@ -131,12 +109,12 @@ Four gaps, none of them blocking, all of them cheap, and all four closed before 
   reports two things the card audit does not need to — the terms whose list is **not majority-open**, and the
   terms carrying a citation with **no access label at all**, which is the failure mode a two-source list
   makes easy.
-- **`add-sources.js` warns a short term** and its running coverage line now reports the glossary against the
+- **`add-sources.js` rejects a term below the source minimum** and its running coverage line now reports the glossary against the
   bar, not merely as cited/uncited.
 - **The admin glossary list carries the coverage chip**, so the pass can be worked straight down the list the
   way the card pass was. Two states rather than the cards' three: there is no `sourcesBlocked` equivalent on
   a term, because five qualifying works for one card is a research finding worth recording on the card and
-  two for a three-sentence description is not — a term that genuinely cannot reach the bar belongs in a batch
+  two for a glossary description is not — a term that genuinely cannot reach the bar belongs in a batch
   log below, in prose. **Deck terms are skipped**: the bar is Folio's editorial standard for its own
   glossary, and a stranger's deck is not held to it.
 
