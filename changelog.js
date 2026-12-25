@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2171", released: "2026-12-25T22:37Z" };
+window.FOLIO_VERSION = { v: "1.2172", released: "2026-12-25T22:49Z" };
 
 window.CHANGELOG = [
   {
@@ -51,8 +51,8 @@ window.CHANGELOG = [
       "Rewrote and rechecked the first 100 <b>India</b> cards, from the Stone Age to the Buddha, adding tables, new sources and 71 pictures.",
       "The <b>Atlas</b> now shows 122 states in 1800 and uses period names for 9 more cities.",
       "The <b>Atlas</b> now shows 110 states and groups in 1700, with 1 new battle marker, 2 period city names, 1 corrected water label and 1 corrected place date.",
-      "Expanded 18 <b>Glossary</b> entries and added one for Astronomy under the new 100–120 word standard, with 12 new pictures and 6 new Atlas windows.",
-      "Corrected two <b>Astronomy</b> cards and refined automatic links for two glossary entries.",
+      "Revised 48 <b>Glossary</b> entries and added one for Astronomy under the new 100–120 word standard, with 23 new pictures and 17 new Atlas windows.",
+      "Corrected two <b>Astronomy</b> cards, one <b>Japan</b> card and one <b>Korea</b> card, and updated glossary links and the map link on one <b>Ancient Egypt</b> card.",
       "<b>Find it</b> saves every guess, content updates leave games and study sessions open, and phones load less data and use lighter maps in both Atlas games.",
       "Removed the <b>Flag</b> and <b>Time</b> buttons above study cards.",
       "New visitors can try a flashcard on the home page and preview ten cards in history, geography or astronomy.",
