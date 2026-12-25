@@ -4467,6 +4467,13 @@
       }
     }, 4000);
   }
+  function playingGame() { return current.name === "gamearchive" || !!GAME_NAMES[current.name]; }
+  // A slow first download can finish after Home's loading timeout. Apply the data now,
+  // but leave a live board or study session intact. The next navigation uses the new data.
+  function repaintAfterOverrides() {
+    if (!current || current.name === "study" || playingGame()) return;
+    render();
+  }
   async function cloudBootOverrides() {
     /* TWO REQUESTS, AND THE FIRST IS A TIMESTAMP (Aug 2026). This selected `data` up front, which
        downloads the WHOLE published overlay on every page load before anything has decided whether it
@@ -4487,7 +4494,7 @@
     if (surelyNotAdmin && CARD_FILE_KINDS.some((k) => ADMIN_EDITS[k] && Object.keys(ADMIN_EDITS[k]).length)) {
       reapplyAdminOverlay(overlayFromCloud(ADMIN_EDITS, false));
       try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); } catch (e) {}
-      if (current) render();
+      repaintAfterOverrides();
     }
     let baseline = null; try { baseline = localStorage.getItem(CLOUD_TS_KEY); } catch (e) {}
     const fresh = head.data[0].updated_at !== baseline;
@@ -4502,7 +4509,7 @@
       reapplyAdminOverlay(overlayFromCloud(row.data || {}, cloudCanPublish()));
       try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); localStorage.setItem(CLOUD_TS_KEY, row.updated_at); } catch (e) {}
       _cloudLastSent = remote;
-      if (current) render();
+      repaintAfterOverrides();
     } else {
       _cloudLastSent = remote;
       if (cloudCanPublish() && stableJson(overlayForCloud(ADMIN_EDITS)) !== remote) cloudQueuePush();   // this admin device edited while offline → publish
@@ -6050,10 +6057,8 @@
       if (!dataReady("glossWiki") && !isDeckGlossKey(key)) ensureData("glossWiki").then(() => { if (win.isConnected) ws.innerHTML = glossWikiHTML(key); }); }
     /* The description, the picture and the Sources fold are fed by the lazy `glossExtra` bundle
        (glossary-extra.js: the texts since Oct 2026, GLOSSARY_IMAGES + GLOSSARY_SOURCES since Sep).
-       It is warmed at idle after boot, so in practice it is already here — but a reader who opens
-       a term within a second of first paint would otherwise get a popup with an empty paragraph, no
-       picture and no Sources fold, and NOTHING would say so or ever put them there. So: fill now with
-       whatever is loaded, and fill the three slots again if the bundle lands afterwards.
+       On a phone the first popup usually starts the download. Fill whatever is already
+       loaded, then fill the three slots again when the bundle lands.
        It re-fills the SLOTS rather than re-opening the popup, which would take away a scroll
        position, a drag and any nested term the reader had already opened. `win.isConnected`
        because the popup may be long closed by the time the file arrives. */
@@ -13293,7 +13298,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function warmActiveCardExtra() {
     whenIdleAfterGlobe(() => {
       try {
-        if (lightMode()) return;
+        if (!shouldWarmExtras()) return;
         const pre = new Set();
         activeEntryIds().forEach((eid) => entryCardIds(eid).slice(0, 400).forEach((id) => {
           const p = cardExtraPrefix(id);
@@ -33320,13 +33325,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const k = dataReady("glossExtra") ? homeTermPick() : null;
     return '<button class="home-box home-term" id="b-term" type="button"' + (k ? ' data-k="' + esc(k) + '"' : "") + ">" + homeTermInner(k) + "</button>";
   }
+  // The term box is hidden up to 1024px. A hidden box must not fetch the entire glossary.
+  const smallScreenMQ = matchMedia("(max-width:1024px)");
+  function fillHomeTerm(b) {
+    if (!b || b.dataset.k || smallScreenMQ.matches) return;
+    ensureData("glossExtra").then(() => {
+      if (!b.isConnected) return;
+      const k = homeTermPick(); if (!k) return;
+      b.dataset.k = k; b.innerHTML = homeTermInner(k);
+    }).catch(() => {});
+  }
+  const refreshHomeTerm = () => fillHomeTerm(document.getElementById("b-term"));
+  if (smallScreenMQ.addEventListener) smallScreenMQ.addEventListener("change", refreshHomeTerm);
+  else if (smallScreenMQ.addListener) smallScreenMQ.addListener(refreshHomeTerm);
   function homeTermWire(root) {
     const b = root.querySelector("#b-term");
     if (!b) return;
-    if (!b.dataset.k) ensureData("glossExtra").then(() => {
-      const k = homeTermPick(); if (!k || !b.isConnected) return;
-      b.dataset.k = k; b.innerHTML = homeTermInner(k);
-    }).catch(() => {});
+    fillHomeTerm(b);
     b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); });
   }
   /* ---------- ON THIS DAY (2026-11-15, on request) ----------
@@ -47304,7 +47319,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { get S() { return S; }, study: atlas2StudyHost(), sanitizeHTML, PAGES, CARDS, CARD_BY_ID, CARD_MAP_LAYERS, CMAP_ANCHOR, CMAP_DEG, CMAP_HIRES, CMAP_LAYER_HIRES, CMAP_SEG, CMAP_SUBDIV, CMAP_ZLOC, CMAP_ZMAX, CMAP_ZMIN, DATA_BUNDLES, TINT_SEL, TINT_LATE, TINT_THIRD, TINT_AREA1, TINT_AREA2, GAME_MAX_DIFFICULTY,
       cardCollectionRoot, cardLocator, cardMapSpec, cardMapKeys, cardSpanYears, cardWar, cardWarYears, ensureData, gameCapFirst, locatorSiblings, paintSwords, ringsBBox, sectionOf, wrapLon,
       availableCardIdSet, cardDifficulty, cardDifficultyRank, checkAchievements, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, save, seededShuffle, sfx, unitSystem, gameProgress, setGameProgress,
-      todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
+      lightMode, todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
   }
   PAGES.findit2 = function (root) {
     root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five places</strong></div>';
@@ -51523,7 +51538,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      still that reader's run: leaving the page and coming back must resume it rather than deal the same
      questions again with the answers now known. The record rides in `S.games[key]` — the row that already
      holds today's date, score and lock, is already a PROGRESS_FIELD and so already syncs — as `prog`, an
-     array of booleans, one per round answered. Three things follow.
+     array of booleans, one per round answered. Find it keeps its share marks (first try, second
+     try or missed) and optionally one unfinished guess, so a reload cannot buy a third try.
      · **THE DATE ON THE ROW IS WHAT SCOPES IT.** `markGamePlayed` already replaces the row when the day
        turns, so a stale `prog` from yesterday can never be read as today's — and `gameProgress` checks
        the date itself, for the reader who leaves a game open across their own day boundary.
@@ -51536,7 +51552,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (GAME_DAY) return null;   // an archived run always starts afresh and is never resumed
     const g = (S.games && S.games[key]) || null;
     if (!g || g.date !== todayStr() || !Array.isArray(g.prog)) return null;
-    return g.prog.map((x) => !!x);
+    return key === "findit" ? g.prog.slice() : g.prog.map((x) => !!x);
   }
   function setGameProgress(key, results) {
     if (GAME_DAY) return;   // the archive writes nothing
@@ -51544,7 +51560,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const t = todayStr();
     let g = S.games[key];
     if (!g || g.date !== t) g = { date: t, played: false, won: false };
-    if (results && results.length) g.prog = results.map((x) => !!x); else delete g.prog;
+    if (results && results.length) g.prog = key === "findit" ? results.slice() : results.map((x) => !!x);
+    else delete g.prog;
     S.games[key] = g;
     save();
   }
@@ -62856,21 +62873,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // …and the pooled card counters behind the community difficulty rating, at idle: nothing on the first
   // paint depends on them, and a card without them simply shows the editorial rating it always did
   whenIdle(() => { cardStatsLoad(); });
-  /* …and the glossary's citations + illustrations (glossary-extra.js, 1.29 MB), which used to sit on
-     the EAGER path inside glossary.js and be downloaded by every visitor before they could flip a card.
-     Warmed at idle rather than fetched on the first popup, because popups are COMMON — the goal is to
-     stop it blocking first paint, not to make a reader wait for a definition. A reader who beats the
-     warm still gets both: openGlossWin re-fills its picture and Sources slots when the file lands.
-     Skipped under Save-Data, like the mini globe was. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) { ensureData("glossExtra"); ensureData("glossWiki"); } });
-  /* The card windows and Find-it run on the engine, so the engine is warmed at idle — its code bundle, the card-faces join, and topology.bin (3 MB, into the HTTP
-     cache, so the first window does not wait on the network) — and never awaited. Light mode (the reader's "use less data" or the browser's save-data hint) skips the warm, exactly as it skips the other
-     warms: the first window then pays for the engine when it is shown. */
+  // The glossary alone is over 28 MB before parsing. On small screens and in games,
+  // let the popup, card or game request its own files instead of warming unrelated data.
+  function shouldWarmExtras() {
+    return !smallScreenMQ.matches && !lightMode() && !onCellular() && !playingGame();
+  }
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) { ensureData("glossExtra"); ensureData("glossWiki"); } });
+  // Only warm a spare Atlas engine on larger screens. The Atlas page has its own controller.
   whenIdle(() => {
-    /* Phase 4b: the preview's engine is warmed at idle — the bytes (as before) AND the hub itself (the worker parses topology.bin and builds the coarse levels while the reader reads), so the first
-       window the reader meets is a draw and not a parse. Not under lightMode() (the reader asked for less data); the hub is disposed again after a minute with no window. */
-    if (lightMode() || onCellular() || current.name === "map") return;   // nor on a cellular connection (Stage B, item 2), nor on the Atlas page itself, which has a controller of its own
-    Promise.all([ensureData("atlas2"), ensureData("atlas2embed")]).then((ok) => { if (ok.every(Boolean) && window.AtlasEmbed && window.AtlasEmbed.warm && !lightMode() && !onCellular() && current.name !== "map") window.AtlasEmbed.warm({ host: {} }, 60000); });
+    if (!shouldWarmExtras() || current.name === "map") return;
+    Promise.all([ensureData("atlas2"), ensureData("atlas2embed")]).then((ok) => {
+      if (ok.every(Boolean) && window.AtlasEmbed && window.AtlasEmbed.warm && shouldWarmExtras() && current.name !== "map") window.AtlasEmbed.warm({ host: {} }, 60000);
+    });
     ensureData("atlas2cards");
   });
   /* …and two tables a few KB each, always: the glossary popup's pin needs to know at once whether a term has a place, and the countries meter, two badges and the Settings picker read the country list (which also runs the one
@@ -62882,21 +62896,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      — see CARD_EXTRA_FIELDS. A reader who opens a card before the warm lands simply waits for
      that one file; showAnswer handles it. */
   warmActiveCardExtra();
-  /* …and the ARTWORK collection's prose unconditionally, which is the one collection whose lazy half a
-     reader needs without having studied it: the picture round draws from the artwork cards and the
-     artefacts together, and an artwork card's background IS that round's reveal. It is 0.04 MB across
-     ten cards — the whole collection — so warming it for everybody costs less than the branch that
-     would avoid it. The artefacts' own half is warmed on the line above for the same reason. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) ensureCardExtra("art-000"); });
-  /* …and the artefact pool's descriptions, citations and pictures (artefacts-extra.js), which used to
-     sit on the EAGER path inside artefacts.js and were 94% of it. Same bargain as the line above: a
-     chest arrives unasked, in the middle of a study session, and the reader should not watch a spinner
-     at the one moment the site is congratulating them — but it has no business blocking first paint
-     either. The four surfaces that render an artefact's prose or picture await the bundle for the
-     reader who beats the warm. Skipped under Save-Data. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) ensureData("artefactExtra"); });
-  // the daily games' pools (Nov 2026): off the eager path, warmed here so a tile opens on a ready game; the game pages wait on them otherwise
-  whenIdleAfterGlobe(() => { if (!lightMode()) [["truefalse", "truefalse"], ["quotegame", "whosaid"], ["crossword", "crossword"], ["whatyear", "whatyear"]].forEach((b) => { if (!gameDormant(b[1])) ensureData(b[0]); }); });   // a dormant game's pool is not warmed (see DORMANT_GAMES)
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) ensureCardExtra("art-000"); });
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) ensureData("artefactExtra"); });
+  // Dormant games have no tile to warm.
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) [["truefalse", "truefalse"], ["quotegame", "whosaid"], ["crossword", "crossword"], ["whatyear", "whatyear"]].forEach((b) => { if (!gameDormant(b[1])) ensureData(b[0]); }); });
 
   /* THE OLD ADDRESS SENDS READERS TO THE NEW ONE (Oct 2026, on request — Folio moved to folio.study).
      A strip, not an automatic redirect, because browser storage belongs to one hostname: a reader who

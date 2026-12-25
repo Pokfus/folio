@@ -1479,9 +1479,22 @@
     }
   }
 
-  // Both games show terrain independently of the switches on card and glossary maps.
-  function gameLayers(area = false) {
-    return { borders: true, provinces: false, relief: true, strength: 0.7, biome: true, peoples: area ? "all" : "off", flat: area };
+  // Terrain is decorative on a game board. Keep the borders, history and picking on every device.
+  function gameLayers(X, area = false) {
+    const terrain = !(W.AtlasV2.compactWindows && W.AtlasV2.compactWindows()) && !(X.lightMode && X.lightMode());
+    return { borders: true, provinces: false, relief: terrain, strength: 0.7, biome: terrain, peoples: area ? "all" : "off", flat: area };
+  }
+
+  // The router replaces the page. A body observer left connected would retain the board
+  // and restart the shared engine's idle timer on every subsequent DOM change.
+  function watchBoard(board, stop) {
+    const observer = new MutationObserver(() => {
+      if (board.isConnected) return;
+      observer.disconnect();
+      stop();
+      board.width = board.height = 0;
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
   }
 
   /* ---------- (2) FIND IT ON THE ATLAS v2 ENGINE (Oct 2026, Atlas v2 Phase 4; docs/atlas-v2-card-windows.md, docs/minigames.md) ----------
@@ -1493,7 +1506,7 @@
      PASS — the entity ids under the tap, asked of the engine, against the entity the round names — where v1 hit-tested a polygon list and `pointInRings`'d a dated outline. A place is still
      scored by distance, and an authored extent with no entity (no polity behind the card) by the card's own ring, as before. */
   function findIt(rootEl, X) {
-    const { CARDS, CARD_BY_ID, GAME_MAX_DIFFICULTY, availableCardIdSet, cardDifficulty, cardDifficultyRank, cardMapSpec, cardSpanYears, cardWar, cardWarYears, checkAchievements, ensureData, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, save, seededShuffle, sfx, todayStr } = X;
+    const { CARDS, CARD_BY_ID, GAME_MAX_DIFFICULTY, availableCardIdSet, cardDifficulty, cardDifficultyRank, cardMapSpec, cardSpanYears, cardWar, cardWarYears, checkAchievements, ensureData, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, seededShuffle, sfx, todayStr } = X;
   const FI2_AREA_MAX_DIFFICULTY = 3;   // = FINDIT_AREA_MAX_DIFFICULTY inside PAGES.map: "known to the interested"
   const fi2Hav = (lon1, lat1, lon2, lat2) => { const DEG = Math.PI / 180, dLa = (lat2 - lat1) * DEG, dLo = (lon2 - lon1) * DEG; const a = Math.sin(dLa / 2) * Math.sin(dLa / 2) + Math.cos(lat1 * DEG) * Math.cos(lat2 * DEG) * Math.sin(dLo / 2) * Math.sin(dLo / 2); return 2 * 6371 * Math.asin(Math.sqrt(a)); };
   /* ---------- FIND IT'S POOL: the register of every place any card names (moved here from app.js in Phase 5; it was v1's Personal-Atlas register, `atlasRegister`, and Find it's pools were its only reader once v1's page went) ----------
@@ -1631,11 +1644,11 @@
   const FI2_AREA_FLOOR = 0.01, FI2_AREA_SOUND = 0.25;
   const fi2RingArea = (ring) => { let a = 0; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { let dx = ring[i][0] - ring[j][0]; if (dx > 180) dx -= 360; else if (dx < -180) dx += 360; a += dx * Math.cos((ring[i][1] + ring[j][1]) * Math.PI / 360) * (ring[i][1] + ring[j][1]); } return Math.abs(a / 2); };   // deg² of a lon/lat ring, the longitude scaled by cos(lat): enough for a ratio
   const fi2VecRing = (v) => { const out = []; for (let k = 0; k + 2 < v.length; k += 3) out.push([Math.atan2(v[k + 1], v[k]) * 180 / Math.PI, Math.asin(Math.max(-1, Math.min(1, v[k + 2]))) * 180 / Math.PI]); return out; };
-  function fi2AreaSound(hub, r) {   // Promise of true / false; true whenever it cannot tell (no history, the still renderer, no frozen rings)
+  function fi2AreaSound(hub, r, cancelled) {   // Promise of true / false; true whenever it cannot tell (no history, the still renderer, no frozen rings)
     if (!hub || hub.canvas2d || !hub.entityRings || !r.slugs || !r.slugs.length || !r.rings || !r.rings.length) return Promise.resolve(true);
     const want = r.rings.reduce((t, g) => t + fi2RingArea(g), 0); if (!(want > 0)) return Promise.resolve(true);
     const t0 = Date.now();
-    const ask = () => hub.entityRings(r.slugs.map((s) => "pol:" + s), r.shown, 0).then((res) => {
+    const ask = () => cancelled() ? Promise.resolve(true) : hub.entityRings(r.slugs.map((s) => "pol:" + s), r.shown, 0).then((res) => {
       if (!res || (hub.historyKind && hub.historyKind() !== "full")) { if (Date.now() - t0 > 20000 || (hub.historyFailed && hub.historyFailed())) return true; return new Promise((ok) => setTimeout(ok, 250)).then(ask); }   // the history is not in yet
       const got = (res.rings || []).reduce((t, v) => t + fi2RingArea(fi2VecRing(v)), 0);
       return got >= FI2_AREA_FLOOR && got >= want * FI2_AREA_SOUND;
@@ -1666,18 +1679,20 @@
         <div class="data-loading fi2-loading fi2-veil" id="fi2Veil" role="status" aria-live="polite" hidden><span class="dl-globe" aria-hidden="true"></span><strong id="fi2VeilMsg"></strong></div>
       </div>`;
     const board = root.querySelector("#fi2Board"), cart = root.querySelector("#mapCartouche"), mgEl = root.querySelector("#mapGame"), roundEl = root.querySelector("#mgRound"), scoreEl = root.querySelector("#mgScore"), qEl = root.querySelector("#mgQ"), fbEl = root.querySelector("#mgFeedback"), nextEl = root.querySelector("#mgNext"), confirmEl = root.querySelector("#mgConfirm"), clearEl = root.querySelector("#mgClear"), loadEl = root.querySelector("#fi2Loading"), veilEl = root.querySelector("#fi2Veil"), veilMsg = root.querySelector("#fi2VeilMsg");
-    let shareGrid = [];   // one mark a round for the shared result: "1" first try, "2" second, "0" missed
+    const shareGrid = [];   // one mark a round for the shared result: "1" first try, "2" second, "0" missed
+    let dealtDay, pendingMiss = null;
     let rounds = [], ri = 0, tries = 0, found = 0, firstTry = 0, lock = false, over = false, pick = null, win = null, hubRef = null, marks = [], pin = null, pickPin = null, pulse = null, disposed = false, shown = null, named = null, waiting = false, veilT = 0, veilGiveUp = 0;   // waiting: the round's map is not drawn yet (veil); named: an area round's other states, named after the reveal (stateNames); shown: an area round's rings, drawn by the window on the still renderer
     const reduced = () => prefersReducedMotion();
-    const MAXY2 = new Date().getFullYear();
     const need = [ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2cards"), ensureData("atlas2prose"), ensureData("atlas2findit"), ensureData("atlas2countries"), ensureData("atlas2places")];   // atlas2places: a world map card's country is its places (cardMapKeys, 2026-11-15)
     const fail = () => { if (!root.isConnected) return; root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>Find it could not be set up</strong><span class="dl-note">The map did not load. Check your connection and try again.</span><button class="btn" type="button" id="fi2Retry">Reload</button></div>'; const b = root.querySelector("#fi2Retry"); if (b) b.addEventListener("click", () => location.reload()); };   // the engine could not start at all (a refused bundle): a sentence, never a blank page
     Promise.all(need).then((ok) => {
       if (!root.isConnected) return;
       if (!ok.every(Boolean) || !window.AtlasEmbed) { fail(); return; }
       return window.AtlasEmbed.ensure({ host: {}, needHistory: "full" }).then((hub) => {
-        if (!root.isConnected) return; if (!hub) { fail(); return; }
-        hubRef = hub; rounds = fi2Rounds(); root._finditRounds = () => rounds.map((r) => ({ kind: r.kind, n: r.n, year: r.year })); root._finditApi = { waiting: () => waiting, names: () => namedNow.slice(), panel: (r) => revealPanel(r), win: () => win, rounds: () => rounds, round: () => ri };   // read by test-atlas-embed.js
+        if (disposed || !root.isConnected) { if (hub) window.AtlasEmbed.release(); return; }
+        if (!hub) { fail(); return; }
+        hubRef = hub; dealtDay = todayStr(); rounds = fi2Rounds();
+        root._finditRounds = () => rounds.map((r) => ({ kind: r.kind, n: r.n, year: r.year })); root._finditApi = { waiting: () => waiting, names: () => namedNow.slice(), panel: (r) => revealPanel(r), win: () => win, rounds: () => rounds, round: () => ri };   // read by test-atlas-embed.js
         if (!rounds.length) { route("map"); return; }
         loadEl.hidden = true;
         win = window.AtlasEmbed.view(board, {
@@ -1695,16 +1710,31 @@
         confirmEl.addEventListener("click", commit);
         clearEl.addEventListener("click", () => { clearPick(); win.schedule(); });
         board.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); if (pick && !confirmEl.hidden) commit(); else if (!pick) tapAt({ clientX: board.getBoundingClientRect().left + board.clientWidth / 2, clientY: board.getBoundingClientRect().top + board.clientHeight / 2 }); } });
-        mgEl.hidden = false; verifyAreas(); showRound();
+        // Save only outcomes and the one outstanding miss. Rebuild the score from the
+        // marks, including a fifth answer saved before "See your score" was pressed.
+        const held = (X.gameProgress && X.gameProgress("findit")) || [];
+        for (const mark of held.slice(0, rounds.length)) {
+          if (mark !== "0" && mark !== "1" && mark !== "2") {
+            if (mark && typeof mark.miss === "string") pendingMiss = mark;
+            break;
+          }
+          shareGrid.push(mark);
+          if (mark !== "0") found++;
+          if (mark === "1") firstTry++;
+        }
+        ri = shareGrid.length;
+        mgEl.hidden = false;
+        if (ri === rounds.length) end();
+        else { verifyAreas(); showRound(); }
       });
     }).catch(() => { if (!disposed) fail(); });
-    new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
+    watchBoard(board, () => { disposed = true; endWait(); if (win) win.stop(); });
     // ---- the board ----
     const roundNow = () => rounds[ri] || null;
     function specNow() {
       const r = roundNow(), area = r && r.kind === "area";
       const hl = []; for (const m of marks) if (m.ids && m.ids.length) hl.push({ ids: m.ids, rgb: m.tint.rgb, a: m.tint.a, exact: true, line: m.tint.line || "rgba(" + m.tint.rgb.join(",") + ",1)", lineWidth: 2.6, glow: m.tint.glow || "rgba(" + m.tint.rgb.join(",") + ",0.7)", glowBlur: 9 });
-      return { layers: gameLayers(area), year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
+      return { layers: gameLayers(X, area), year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
     }
     let flyId = 0;   // a reader who touches the board mid-flight takes it over: the flight stops
     function fly(lon, lat, zoom) {
@@ -1774,7 +1804,7 @@
       let chain = Promise.resolve();
       rounds.forEach((r0, i) => {
         if (r0.kind !== "area") return;
-        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r).then((ok) => {
+        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r, () => disposed).then((ok) => {
           if (disposed) return; if (ok) { r.sound = true; return; }
           const alt = rounds.spare && rounds.spare(); if (!alt) { r.sound = true; return; }   // nothing left to deal: keep it rather than lose the round
           rounds[i] = alt; return chk();
@@ -1799,6 +1829,14 @@
       qEl.innerHTML = r.kind === "area" ? "Find <b>" + esc(r.n) + "</b> — as it stood in " + fi2Year(r.shown) : (r.kind === "point" && r.cap ? "Find the city of <b>" + esc(r.n) + "</b>" : "Find <b>" + esc(fi2Name(r.n)) + "</b>") + " on today's map";
       cart.textContent = r.kind === "area" ? "FULL ATLAS · " + fi2Year(r.shown) : "TODAY";
       fbEl.hidden = true; nextEl.hidden = true;
+      if (pendingMiss) {
+        if (pendingMiss.miss === r.n) {
+          const ids = pendingMiss.ids;
+          if (Array.isArray(ids) && ids.length && ids.every((id) => typeof id === "string")) marks.push({ ids, tint: TINT.miss });
+          showMiss(pendingMiss.km);
+        }
+        pendingMiss = null;
+      }
       fly(15, 20, 1);   // every round starts on the whole earth: flying to an area round's state gave the answer away (Nov 2026, on request)
       startWait(r.kind === "area" ? "Drawing the world of " + fi2Year(r.shown) + "…" : "Drawing today’s map…");
       win.schedule();
@@ -1829,6 +1867,14 @@
       confirmEl.textContent = "Guess"; confirmEl.hidden = false; clearEl.hidden = false; sfx("click"); win.schedule();   // one full frame: the fill, its outline and its glow arrive together (Nov 2026, on request: a fast fills-only frame first left the outline a beat behind)
     }
     function edgeKm(rings, lon, lat) { let best = Infinity; for (const ring of rings) for (const q of ring) { const d = fi2Hav(lon, lat, q[0], q[1]); if (d < best) best = d; } return best; }
+    function checkpoint(miss) {
+      if (X.setGameProgress && todayStr() === dealtDay) X.setGameProgress("findit", miss ? shareGrid.concat(miss) : shareGrid);
+    }
+    function showMiss(km) {
+      tries = 1;
+      fbEl.textContent = (Number.isFinite(km) ? Math.round(km).toLocaleString("en-US") + " km away — " : "Not there — ") + "one more try!";
+      fbEl.hidden = false;
+    }
     function commit() {
       const r = roundNow(); if (!r || over || lock || !pick) return;
       const ll = pick.ll, ids = pick.ids, country = pick.country; clearPick();
@@ -1851,13 +1897,16 @@
       if (correct) { found++; if (tries === 0) firstTry++; sfx("good"); reveal(r, true); return; }
       if (r.kind === "entity" && country && !marks.some((m) => m.ids[0] === country)) marks.push({ ids: [country], tint: TINT.miss });
       if (r.kind === "area") { const s = ids.filter((id) => /^(pol|ext):/.test(id) && targetIds(r).indexOf(id) < 0); if (s.length) marks.push({ ids: s, tint: TINT.miss }); }
-      if (tries === 0) { tries = 1; sfx("bad"); fbEl.textContent = (distKm != null ? Math.round(distKm).toLocaleString("en-US") + " km away — " : "Not there — ") + "one more try!"; fbEl.hidden = false; win.schedule(); }
-      else { sfx("bad"); reveal(r, false); }
+      if (tries === 0) {
+        checkpoint({ miss: r.n, km: distKm, ids: marks.length ? marks[0].ids : [] });
+        showMiss(distKm); sfx("bad"); win.schedule();
+      } else { sfx("bad"); reveal(r, false); }
     }
     function fi2Target(r) { if (r.kind !== "entity") return [r.lon, r.lat]; const L = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.layers.world, g = L && L[r.n]; return g ? [g[1], g[2]] : null; }
     function reveal(r, ok) {
       lock = true; clearPick();
       shareGrid[ri] = ok ? (tries === 0 ? "1" : "2") : "0";
+      checkpoint();
       const tgt = fi2Target(r), tint = ok ? TINT.found : TINT.answer, col = ok ? GREEN : GOLD;
       if (r.kind === "entity") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); }
       else if (r.kind === "area") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); else if (hubRef && hubRef.canvas2d && r.rings) shown = { rings: r.rings, tint }; named = { year: r.shown, skip: new Set(t), states: null, rows: null, asked: "" }; }
@@ -1878,7 +1927,11 @@
     }
     function end() {
       over = true; const n = rounds.length, perfect = n >= 5 && found >= n;
-      markGamePlayed("findit", perfect, found, n); save(); checkAchievements();
+      if (todayStr() === dealtDay && !(X.gameArchiveOn && X.gameArchiveOn())) {
+        markGamePlayed("findit", perfect, found, n);
+        X.setGameProgress("findit", null);   // saves the final score and clears the checkpoint together
+        checkAchievements();
+      }
       roundEl.textContent = "Done!"; scoreEl.textContent = "";
       qEl.innerHTML = "<b>" + found + " / " + n + "</b> found" + (perfect ? " — perfect!" : ".");
       const fiNext = X.gameNextLine ? X.gameNextLine("Come back tomorrow for five new places.") : "Come back tomorrow for five new places.";
@@ -1886,7 +1939,6 @@
         (X.gameShareHTML ? X.gameShareHTML("findit", found, n, rounds.map((_, i) => shareGrid[i] || "0").join("")) : ""); fbEl.hidden = false;
       nextEl.textContent = "Back to Home"; nextEl.hidden = false;
     }
-    void MAXY2;
     }
     run(rootEl);
   }
@@ -1975,9 +2027,10 @@
       if (rounds.length < HF_ROUNDS) { fail(); return; }
       root._howfarApi = { rounds: () => rounds.map((r) => ({ a: r.a.n, b: r.b.n, km: r.km })), round: () => ri, win: () => win };   // read by the suite
       return window.AtlasEmbed.ensure({ host: {} }).then((hub) => {
-        if (!root.isConnected) return; if (!hub) { fail(); return; }
+        if (disposed || !root.isConnected) { if (hub) window.AtlasEmbed.release(); return; }
+        if (!hub) { fail(); return; }
         loadEl.hidden = true;
-        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: gameLayers(), highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
+        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: gameLayers(X), highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
         for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
         root.querySelectorAll("[data-hf]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-hf"); if (w === "home") frame(true); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
         formEl.addEventListener("submit", (e) => { e.preventDefault(); commit(); });
@@ -1988,7 +2041,7 @@
         if (ri >= rounds.length) end(); else showRound();
       });
     }).catch(() => { if (!disposed) fail(); });
-    new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
+    watchBoard(board, () => { disposed = true; if (win) win.stop(); });
     const won = () => results.filter(Boolean).length;
     /* the view that shows the whole line in the board's FREE area, above the card: zoomed so each end sits at 0.36 of that area's short side from the line's midpoint (the globe's radius is
        0.46 × the board's short side × zoom, and an end lies radius × sin(half the arc) from the midpoint), and the centre moved south so the midpoint stands in the middle of the free area */
