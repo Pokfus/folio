@@ -16727,7 +16727,10 @@ window.GLOSSARY = {
 "Glassmaking": "",
 "Khazar_conversion_to_Judaism": "",
 "Slavic_migrations": "",
-"Rus'–Byzantine_wars": ""
+"Rus'–Byzantine_wars": "",
+"Baptism_of_Olga": "",
+"Fall_of_Khazaria": "",
+"Sviatoslav's_invasion_of_Bulgaria": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -19008,18 +19011,18 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "De_Ceremoniis": "mid-10th century CE",
 "Igor_of_Kiev": "c. 913 – 945 CE",
 "Oleg_the_Wise": "d. 912 CE, by the chronicle",
-"Olga_of_Kiev": "c. 890 – 969 CE",
+"Olga_of_Kiev": "d. 969 CE",
 "Pereyaslavets": "967 – 971 CE",
 "Rus'–Byzantine_Treaty": "911 – 971 CE",
 "Sarkel": "c. 830s – 965 CE",
-"Sviatoslav_I": "c. 943 – 972 CE",
+"Sviatoslav_I": "c. 942 – 972 CE",
 "Anna_Porphyrogenita": "died between 1008 and 1011",
 "Boris_and_Gleb": "killed 1015",
 "Christianization_of_Kievan_Rus'": "988 or 989",
 "Church_of_the_Tithes": "989 – 996",
 "Metropolis_of_Kyiv": "from c. 988",
-"Russkaya_Pravda": "11th century",
-"Saint_Sophia_Cathedral,_Kyiv": "founded 1017 or 1037",
+"Russkaya_Pravda": "11th – 12th centuries",
+"Saint_Sophia_Cathedral,_Kyiv": "founded 1037 or earlier",
 "Vladimir_the_Great": "c. 958 – 1015",
 "Yaroslav_the_Wise": "c. 978 – 1054",
 "Birch_bark_manuscript": "11th – 15th century",
@@ -24927,7 +24930,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kurgan": "c. 4500 BCE – 13th century CE",
 "Khazar_conversion_to_Judaism": "c. 740 – 861 CE, disputed",
 "Slavic_migrations": "6th – 8th centuries CE",
-"Rus'–Byzantine_wars": "860 – 1043"
+"Rus'–Byzantine_wars": "860 – 1043",
+"Baptism_of_Olga": "946, 955 or 957 CE, disputed",
+"Fall_of_Khazaria": "965 – 969 CE",
+"Sviatoslav's_invasion_of_Bulgaria": "967/968 – 971 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27414,11 +27420,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "De_Ceremoniis": ["De cerimoniis","Book of Ceremonies","De cerimoniis aulae Byzantinae"],
 "Igor_of_Kiev": ["Igor of Kyiv","Igor","Ingor","Igor of Kiev"],
 "Oleg_the_Wise": ["Oleg","Oleg of Novgorod","Oleg the Seer"],
-"Olga_of_Kiev": ["Olga","Olga of Kyiv","Saint Olga","Princess Olga"],
+"Olga_of_Kiev": ["Olga","Olga of Kyiv","Olga of Kiev","Saint Olga","Princess Olga"],
 "Pereyaslavets": ["Pereiaslavets"],
 "Rus'–Byzantine_Treaty": ["Rus'–Byzantine treaties","Rus'-Byzantine treaty","Rus'-Byzantine treaties","Russo-Byzantine treaties"],
 "Sarkel": ["Belaya Vezha"],
-"Sviatoslav_I": ["Sviatoslav","Svyatoslav","Sviatoslav Igorevich","Sphendosthlavos"],
+"Sviatoslav_I": ["Sviatoslav I","Sviatoslav","Svyatoslav","Sviatoslav Igorevich","Sphendosthlavos"],
 "Anna_Porphyrogenita": ["Anna of Byzantium"],
 "Boris_and_Gleb": ["Saints Boris and Gleb"],
 "Christianization_of_Kievan_Rus'": ["Christianisation of Kievan Rus'","baptism of Rus'"],
@@ -36546,7 +36552,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Khazar_conversion_to_Judaism": ["Khazar conversion to Judaism","Conversion of the Khazars"],
 "Slavs": ["Slav","Slavic peoples","early Slavs"],
 "Slavic_migrations": ["Slavic migration","migrations of the Slavs","Slavic expansion"],
-"Rus'–Byzantine_wars": ["Rus'–Byzantine wars","Rus'-Byzantine wars","Rus'–Byzantine war","Rus' raids on Constantinople","Russo-Byzantine wars"]
+"Rus'–Byzantine_wars": ["Rus'–Byzantine wars","Rus'-Byzantine wars","Rus'–Byzantine war","Rus' raids on Constantinople","Russo-Byzantine wars"],
+"Baptism_of_Olga": ["baptism of Olga","Baptism of Olga","Olga's baptism"],
+"Fall_of_Khazaria": ["fall of Khazaria","Fall of Khazaria","fall of the Khazar khaganate"],
+"Sviatoslav's_invasion_of_Bulgaria": ["Sviatoslav's invasion of Bulgaria","Rus' invasion of Bulgaria","Svyatoslav's invasion of Bulgaria"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53635,7 +53644,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Glassmaking": ["practice","technology","craft"],
 "Khazar_conversion_to_Judaism": ["event","history","religion","judaism"],
 "Slavic_migrations": ["event","history","migration","genetics","europe"],
-"Rus'–Byzantine_wars": ["war","history","kievan rus","byzantium","warfare","europe"]
+"Rus'–Byzantine_wars": ["war","history","kievan rus","byzantium","warfare","europe"],
+"Baptism_of_Olga": ["event","religion","history","kievan rus","christianity","byzantium"],
+"Fall_of_Khazaria": ["event","warfare","history","khazars","kievan rus"],
+"Sviatoslav's_invasion_of_Bulgaria": ["war","history","warfare","kievan rus","byzantium","bulgaria"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

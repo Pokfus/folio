@@ -31250,18 +31250,19 @@
    "status": "ok"
   },
   "ru-046": {
-   "answer": "Olga of Kiev",
+   "answer": "Olga of Kyiv",
    "title": "Olga of Kiev",
    "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev",
    "via": "glossary",
    "status": "ok"
   },
   "ru-047": {
-   "answer": "De Ceremoniis",
-   "title": "De Ceremoniis",
-   "url": "https://en.wikipedia.org/wiki/De_Ceremoniis",
+   "answer": "baptism of Olga",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-048": {
    "answer": "Sviatoslav I",
@@ -31271,18 +31272,20 @@
    "status": "ok"
   },
   "ru-049": {
-   "answer": "Sarkel",
-   "title": "Sarkel",
-   "url": "https://en.wikipedia.org/wiki/Sarkel",
+   "answer": "fall of Khazaria",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-050": {
-   "answer": "Pereyaslavets",
-   "title": "Pereyaslavets",
-   "url": "https://en.wikipedia.org/wiki/Pereyaslavets",
+   "answer": "Sviatoslav's invasion of Bulgaria",
+   "title": "Sviatoslav's invasion of Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Sviatoslav's_invasion_of_Bulgaria",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-051": {
    "answer": "Vladimir the Great",
