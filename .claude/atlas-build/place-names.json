@@ -112,6 +112,30 @@
    "name": "Saigon",
    "qid": "Q1854",
    "evidence": "The city was ceded to France in 1862 and renamed in 1976. Wikidata Q1854 also records Sài Gòn until 1976-07-02 (SPARQL, CC0). English Wikipedia contributors, https://en.wikipedia.org/wiki/Ho_Chi_Minh_City (CC BY-SA 4.0, checked 2026-12-24)."
+  },
+  {
+   "id": "city:1159150877",
+   "from": 1248,
+   "to": 1917,
+   "name": "Reval",
+   "qid": "Q1770",
+   "evidence": "The town had Lübeck rights as Reval in 1248. International use shifted gradually after independence in 1918. Use independence as the display transition. English Wikipedia contributors, https://en.wikipedia.org/wiki/Tallinn (CC BY-SA 4.0, checked 2026-12-25)."
+  },
+  {
+   "id": "city:1159149527",
+   "from": 1255,
+   "to": 1945,
+   "name": "Königsberg",
+   "qid": "Q1829",
+   "evidence": "Founded in 1255 and known in English as Königsberg until the change to Kaliningrad in 1946. English Wikipedia contributors, https://en.wikipedia.org/wiki/Kaliningrad (CC BY-SA 4.0, checked 2026-12-25)."
+  },
+  {
+   "id": "sea:1159120003",
+   "from": -10000,
+   "to": 9999,
+   "name": "Curonian Lagoon",
+   "qid": "Q5596",
+   "evidence": "Wikidata Q5596, Curonian Lagoon, 21.011 E 55.123 N. English Wikipedia contributors, https://en.wikipedia.org/wiki/Curonian_Lagoon (CC BY-SA 4.0, checked 2026-12-25), location, map and history. The water label at 20.969 E 55.040 N follows the lagoon north behind the spit. Kaliningrad is the city to the southwest and the name of the modern oblast. Use the English feature name for the entire Atlas display range, as the same modern water is drawn throughout. These bounds do not date the formation or naming of the lagoon."
   }
  ]
 }

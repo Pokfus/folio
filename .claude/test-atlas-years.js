@@ -142,6 +142,19 @@ const PRESENT = new Date().getUTCFullYear();
       check(`${pk.name}: ${PRESENT}, it is marked`, shown(s));
     }
 
+    const lalibela = prow.get("pl:q207590");
+    const town = await view(page, 1699, lalibela.at, 0.3);
+    check("Lalibela is visible before the spurious 1700 start", town.year === 1699 &&
+      town.marks.some((m) => m.id === lalibela.id) && town.labels.some((l) => l.id === lalibela.id && l.text === "Lalibela"));
+
+    const narva = battles.find((b) => b.card === "ru-288");
+    check("Narva resolves to the 1700 battle site", narva && narva.place === "pl:q155726" && narva.y0 === 1700 && narva.y1 === 1700);
+    for (const y of [1699, 1700, 1701]) {
+      const scene = await view(page, y, [28.18, 59.375], 0.6);
+      const mark = scene.marks.find((m) => m.id === "btl:pl:q155726:1700");
+      check(y + " at Narva, a saltire in 1700 only", scene.year === y && (y === 1700 ? mark && mark.shape === "cross" : !mark));
+    }
+
     console.log("\n\x1b[1m3  a battle in its year: " + PICK.name + ", " + PICK.y0 + "\x1b[0m");
     const Y = PICK.y0, bid = "btl:" + PICK.place + ":" + Y;
     s = await view(page, Y, BAT.at, 2);

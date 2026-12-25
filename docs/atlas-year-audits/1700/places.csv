@@ -1,0 +1,32 @@
+year,id,registry,rowName,direct_or_stacked_mark,visible_matching_label_ids,label_text,keyboard_entry
+1700,pl:q16869,Constantinople,Constantinople,pl:q16869,pl:q16869,Constantinople,"Constantinople, City"
+1700,pl:q34404,New Orleans,New Orleans,—,—,—,—
+1717,pl:q34404,New Orleans,New Orleans,—,—,—,—
+1718,pl:q34404,New Orleans,New Orleans,pl:q34404,pl:q34404,New Orleans,"New Orleans, City"
+1700,pl:q207590,Lalibela,Lalibela,pl:q207590,pl:q207590,Lalibela,"Lalibela, Town"
+1699,pl:q207590,Lalibela,Lalibela,pl:q207590,pl:q207590,Lalibela,"Lalibela, Town"
+1700,pl:q938699,"Yorktown, Virginia","Yorktown, Virginia",pl:q938699,pl:q938699,Yorktown,"Yorktown, Virginia, Town"
+1690,pl:q938699,"Yorktown, Virginia","Yorktown, Virginia",—,—,—,—
+1691,pl:q938699,"Yorktown, Virginia","Yorktown, Virginia",pl:q938699,pl:q938699,Yorktown,"Yorktown, Virginia, Town"
+1700,city:1159151599,Jakarta,Batavia,—,—,—,—
+1700,city:1159151609,Tokyo,Edo,—,cap:pol:tokugawa:Edo,Edo,—
+1700,city:1159151573,Washington,Washington,—,—,—,—
+1789,city:1159151573,Washington,Washington,—,—,—,—
+1790,city:1159151573,Washington,Washington,—,—,—,—
+1700,city:1159151281,Oslo,Christiania,—,—,—,—
+1700,city:1159150855,Kingston,Kingston,—,—,—,—
+1691,city:1159150855,Kingston,Kingston,—,—,—,—
+1692,city:1159150855,Kingston,Kingston,—,—,—,—
+1700,city:1159150877,Tallinn,Reval,—,—,—,—
+1700,city:1159151579,Istanbul,Constantinople,—,pl:q16869,Constantinople,—
+1700,city:1159151617,Kolkata,Calcutta,—,—,—,—
+1700,city:1159151611,Mumbai,Bombay,—,—,—,—
+1700,city:1159151431,Chennai,Madras,—,—,—,—
+1700,city:1159151245,Detroit,Detroit,—,—,—,—
+1701,city:1159151245,Detroit,Detroit,—,—,—,—
+1700,city:1159151253,Ho Chi Minh City,Gia Định,—,—,—,—
+1700,city:1159151291,Saint Petersburg,Saint Petersburg,—,—,—,—
+1702,city:1159151291,Saint Petersburg,Saint Petersburg,—,—,—,—
+1703,city:1159151291,Saint Petersburg,Saint Petersburg,—,—,—,—
+1700,city:1159149527,Kaliningrad,Königsberg,—,sea:1159120003,Kaliningrad,—
+1700,city:1159146363,Cap-Haïtien,Cap-Français,—,—,—,—

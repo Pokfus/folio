@@ -1,0 +1,114 @@
+fid,source,first,last,source_km2,source_qid,before,name,qid,layer,disposition,notes
+5211,Kathmandu,1202,1743,660.82,Q3037,—,—,—,—,skipped,"Kathmandu valley, city item"
+7055,Republic of Ragusa,1429,1771,1539.52,Q208169,—,—,—,—,skipped,No matching series at this date
+7966,Sultanate of Banjar,1526,1858,39178.1,Q1660566,pol:sultanate_of_banjar,Sultanate of Banjar,Q1660566,unlinked,drawn-unlinked,Direct source
+8298,Nayaks of Madurai,1572,1712,48150.18,Q1530838,—,—,—,—,skipped,No matching series at this date
+8437,Gorkha Kingdom,1588,1717,148031.56,Q3332217,—,—,—,—,skipped,No matching series at this date
+8446,Khanate of Khiva,1588,1717,125086.87,Q491106,—,—,—,—,skipped,No matching series at this date
+8513,Republic of Florence,1600,1708,19731.41,Q148540,pol:florence,Florence,Q148540,linked,drawn-linked,"Tuscany, republican item ends before this row"
+8582,Tokugawa Shogunate,1609,1798,328728.11,Q205662,pol:tokugawa,Tokugawa shogunate,Q205662,linked,drawn-linked,Direct source
+8598,Sultanate of Perak,1609,1821,23820.27,Q2649311,pol:perak_sultanate,Perak Sultanate,Q188953,unlinked,drawn-unlinked,Direct source
+8606,Principality of Guria,1612,1726,4659.14,Q2195101,—,—,—,—,skipped,No matching series at this date
+8614,Sultanate of Maguindanao,1612,1848,372.51,Q248572,pol:sultanate_of_maguindanao,Sultanate of Maguindanao,Q248572,unlinked,drawn-unlinked,Direct source
+8615,Kingdom of Kartli,1612,1701,14859.59,Q195972,—,—,—,—,skipped,No matching series at this date
+8634,Sultanate of Sukadana,1619,1829,11473.12,Q3446232,pol:sultanate_of_sukadana,Sultanate of Sukadana,Q3446232,unlinked,drawn-unlinked,Direct source
+8637,Sultanate of Sambas,1619,1819,5901.86,Q3109927,pol:sultanate_of_sambas,Sultanate of Sambas,Q3109927,unlinked,drawn-unlinked,Direct source
+8638,Sultanate of Mempawah,1619,1824,2936.87,Q19746028,—,—,—,—,skipped,Predates Q19746028 start in 1740
+8675,Blambangan Kingdom,1622,1740,15619.3,Q287996,—,—,—,—,skipped,No matching series at this date
+8706,Sultanate of Bima,1626,1865,10403.45,Q2817348,pol:sultanate_of_bima,Sultanate of Bima,Q2817348,unlinked,drawn-unlinked,Direct source
+8793,Kalmyk Khanate,1636,1737,163059.31,Q4210248,—,—,—,—,skipped,No matching series at this date
+8805,Duchy of Bavaria,1636,1701,46437.8,Q47261,—,—,—,—,skipped,"Munich, electorate from 1623"
+8806,Wadai Empire,1636,1889,279942.95,Q1132786,pol:wadai_empire,Wadai Empire,Q1132786,unlinked,drawn-unlinked,Direct source
+8810,Funj Sultanate,1636,1768,626187.5,Q1475713,—,—,—,—,skipped,No matching series at this date
+8818,Bornu Empire,1636,1804,338577.41,Q1139762,pol:kanem_bornu,Bornu Empire,Q1139762,linked,drawn-linked,Direct source
+8827,Sultanate of Darfur,1636,1821,294426.92,Q1474791,pol:sultanate_of_darfur,Sultanate of Darfur,Q1474791,unlinked,drawn-unlinked,Direct source
+8830,Ethiopian Empire,1636,1768,587413.81,Q207521,—,—,—,—,skipped,No matching series at this date
+8848,Sultanate of Aceh,1640,1861,42008.61,Q1061057,pol:sultanate_of_aceh,Sultanate of Aceh,Q1061057,unlinked,drawn-unlinked,Direct source
+8855,Joseon,1640,1859,231658.35,Q28405,pol:joseon,Joseon,Q28179,linked,drawn-linked,Direct source
+8862,Kingdom of Portugal,1640,1705,101052.63,Q45670,—,—,—,—,skipped,No matching series at this date
+8865,Jesuit Reducciones,1640,1737,241874.43,Q465960,—,—,—,—,skipped,No matching series at this date
+8905,County of Urgell,1642,1701,308.8,Q1514510,—,—,—,—,skipped,"Pyrenean remnant near Andorra, county ended 1413"
+8910,Principality of Monaco,1645,1793,164.43,Q235,—,—,—,—,skipped,No matching series at this date
+8924,Republic of Genoa,1645,1708,14609.9,Q174306,pol:genoa,Genoa,Q174306,linked,drawn-linked,Direct source
+8976,Safavid Dynasty,1648,1705,2617498.63,Q161205,pol:safavid,Safavid Empire,Q18234383,linked,drawn-linked,Direct source
+8986,Kutai Kingdom,1648,1726,6765.8,Q1794655,—,—,—,—,skipped,No matching series at this date
+9002,Papal States,1653,1708,41740.75,Q170174,pol:papal_states,Papal States,Q170174,linked,drawn-linked,Direct source
+9037,Lan Xang,1659,1705,375316.13,Q853477,—,—,—,—,skipped,No matching series at this date
+9049,Danish India,1659,1733,976.21,Q912382,—,—,—,—,skipped,Two West African parts only
+9093,Sloboda Ukraine,1670,1751,98599.11,Q598570,—,—,—,—,skipped,No matching series at this date
+9098,Denmark-Norway,1670,1708,521233.65,Q62651,—,—,—,—,skipped,No matching series at this date
+9103,Kingdom of Mrauk U,1670,1740,58854.75,Q10791211,—,—,—,—,skipped,No matching series at this date
+9120,Sultanate of Palembang,1670,1808,75015.97,Q3503555,pol:sultanate_of_palembang,Sultanate of Palembang,Q3503555,unlinked,drawn-unlinked,Direct source
+9125,Astrakhan Khanate,1670,1762,124767.18,Q210163,—,—,—,—,skipped,"Don basin, misses Astrakhan, khanate ended 1556"
+9131,Sultanate of Bone,1670,1856,1983.21,Q43292,pol:bone_sultanate,Bone Sultanate,Q892292,unlinked,drawn-unlinked,Direct source
+9134,Sultanate of Jambi,1670,1821,27639.19,Q1679856,pol:sultanate_of_jambi,Sultanate of Jambi,Q1679856,unlinked,drawn-unlinked,Direct source
+9141,Saadi Sultanate,1670,1737,678.94,Q1136188,—,—,—,—,skipped,"Southern Moroccan remnant, dynasty ended 1659"
+9155,Sultanate of Sulu,1673,1747,48009.73,Q422065,—,—,—,—,skipped,No matching series at this date
+9156,Sultanate of Brunei,1673,1841,68549.81,Q887803,pol:sultanate_of_brunei,Sultanate of Brunei,Q887803,unlinked,drawn-unlinked,Direct source
+9190,French India,1677,1720,17789.93,Q646374,—,—,—,—,skipped,"Includes Réunion, Comoros and Madagascar coast"
+9212,Comtat Venaissin,1677,1701,2319.0,Q1122980,—,—,—,—,skipped,No matching series at this date
+9215,Trịnh lords,1677,1708,113217.3,Q2267508,—,—,—,—,skipped,No matching series at this date
+9216,Sultanate of Banten,1677,1806,63650.92,Q734867,pol:sultanate_of_banten,Sultanate of Banten,Q734867,unlinked,drawn-unlinked,Direct source
+9222,Qasimids,1683,1733,165847.94,Q5261548,—,—,—,—,skipped,No matching series at this date
+9224,Oyo Empire,1683,1733,43618.62,Q849623,—,—,—,—,skipped,No matching series at this date
+9225,Mataram Sultanate,1683,1705,54649.88,Q402145,—,—,—,—,skipped,No matching series at this date
+9226,Kingdom of Bhutan,1683,1787,40266.46,Q917,—,—,—,—,skipped,No matching series at this date
+9236,Swedish Empire,1683,1701,919088.51,Q215443,—,—,—,—,skipped,No matching series at this date
+9247,Zaporozhian Cossacks,1683,1751,120041.68,Q1076173,—,—,—,—,skipped,No matching series at this date
+9255,Đại Việt,1683,1793,3548.51,Q1317991,—,—,—,—,skipped,"Phan Rang strip, Mạc item ends 1677"
+9265,First Toungoo Empire,1683,1733,633636.59,Q23039102,—,—,—,—,skipped,"Ava, First empire ended 1599"
+9271,Khanate of Bukhara,1687,1708,427456.63,Q577668,—,—,—,—,skipped,No matching series at this date
+9278,Dutch Ceylon,1687,1768,44121.15,Q1841483,—,—,—,—,skipped,"Inland Kandy, excludes Colombo"
+9289,Morocco,1687,1740,384867.08,Q1028,—,—,—,—,skipped,No matching series at this date
+9290,Haudenosaunee,1687,1701,533134.87,Q68518,—,—,—,—,skipped,Treaty in 1701 does not transfer title
+9295,Crimean Khanate,1687,1737,59075.0,Q160440,pol:crimean_khanate,Crimean Khanate,Q160440,linked,drawn-linked,Direct source
+9299,Bali,1687,1848,7719.03,Q3125978,pol:bali_kingdom,Bali Kingdom,Q12491027,unlinked,drawn-unlinked,Direct source
+9305,Kazakh Khanate,1687,1717,2213881.88,Q1433867,—,—,—,—,skipped,No matching series at this date
+9307,Ayutthaya Kingdom,1691,1708,393603.79,Q841364,—,—,—,—,skipped,No matching series at this date
+9310,Sultanate of Malacca,1691,1743,59384.75,Q46652,—,—,—,—,skipped,"Includes Sumatra and Java, misses Malacca, sultanate ended 1511"
+9312,Kingdom of England,1691,1705,341675.6,Q179876,pol:england,England,Q179876,linked,drawn-linked,"Includes Wales, Scotland and Ireland"
+9315,Kingdom of Mysore,1691,1708,90906.0,Q266923,—,—,—,—,skipped,No matching series at this date
+9316,New Netherland,1691,1701,43484.72,Q382593,—,—,—,—,skipped,"Guianas and ABC islands, excludes New York"
+9318,Small Horde,1691,1733,83110.62,Q631210,—,—,—,—,skipped,"North Caucasus steppe, Nogai item ends 1634"
+9322,Sultanate of Johor,1691,1726,179224.56,Q1150344,—,—,—,—,skipped,No matching series at this date
+9332,Sultanate of Kedah,1691,1799,13083.04,Q1317579,—,—,—,—,skipped,No matching series at this date
+9355,Principality of Moldavia,1696,1712,81703.97,Q10957559,—,—,—,—,skipped,No matching series at this date
+9356,Tsardom of Russia,1696,1701,13703395.49,Q186096,—,—,—,—,skipped,Includes Azov before recognition
+9358,Swiss Confederation,1696,1733,43769.91,Q39,—,—,—,—,skipped,No matching series at this date
+9361,Principality of Wallachia,1696,1717,74188.21,Q171393,—,—,—,—,skipped,No matching series at this date
+9368,Dzungar Khanate,1696,1708,2050858.27,Q1923401,—,—,—,—,skipped,No matching series at this date
+9372,House of Savoy,1696,1701,41315.72,Q200229,—,—,—,—,skipped,No matching series at this date
+9373,Cambodia,1700,1756,85545.07,Q424,—,—,—,—,skipped,Delta separate from Phnom Penh
+9374,Duchy of Lorraine,1700,1701,17478.39,Q155019,—,—,—,—,skipped,No matching series at this date
+9375,Portuguese Empire,1700,1705,1135353.22,Q200464,—,—,—,—,skipped,No matching series at this date
+9376,Holy Roman Empire Minor States,1700,1701,238714.96,Q12548,—,—,—,—,skipped,Combined minor states only
+9377,Yarubid dynasty,1700,1717,120599.38,Q1752110,—,—,—,—,skipped,No matching series at this date
+9378,Tibet,1700,1701,1604860.82,Q521263,—,—,—,—,skipped,No matching series at this date
+9379,New France,1700,1701,140655.02,Q170604,—,—,—,—,skipped,Also African and Caribbean possessions
+9380,Kingdom of France,1700,1701,532958.15,Q207162,pol:france,France,Q70972,linked,drawn-linked,Direct source
+9381,Principality of Mingrelia,1700,1720,8303.05,Q2907860,—,—,—,—,skipped,No matching series at this date
+9382,Qing Dynasty,1700,1701,8886173.75,Q8733,pol:qing,Qing Dynasty,Q8733,linked,drawn-linked,Direct source
+9383,Kingdom of Imereti,1700,1720,11490.18,Q1069959,—,—,—,—,skipped,No matching series at this date
+9384,Principality of Abkhazia,1700,1726,10254.78,Q1760473,—,—,—,—,skipped,No matching series at this date
+9385,Thanjavur Maratha Kingdom,1700,1712,14103.86,Q3530610,—,—,—,—,skipped,No matching series at this date
+9386,(Portuguese Empire),1700,1705,1258906.97,Q200464,pol:portuguese_empire,Portuguese Empire,Q200464,linked,drawn-linked,Bracket of Portuguese Colonies;Portuguese Empire;Kingdom of Portugal
+9387,(Kingdom of England),1700,1701,563385.85,Q179876,—,—,—,—,skipped,Bracket of Kingdom of England;English Colonial Empire
+9388,Spanish Empire,1700,1701,6905916.84,Q80702,—,—,—,—,skipped,No matching series at this date
+9389,Nguyễn lords,1700,1701,97843.48,Q2301908,—,—,—,—,skipped,No matching series at this date
+9390,Republic of Venice,1700,1708,64632.19,Q4948,pol:venice,Venice,Q4948,linked,drawn-linked,Direct source
+9391,Ottoman Empire,1700,1705,3438225.63,Q12560,pol:ottoman,Ottoman Empire,Q12560,linked,drawn-linked,Direct source
+9392,Khmer Empire,1700,1701,184854.13,Q201705,—,—,—,—,skipped,"Phnom Penh, medieval item ends 1431"
+9393,Brandenburg-Prussia,1700,1717,124775.2,Q157367,—,—,—,—,skipped,"Includes Brandenburg, Prussia and a Gold Coast outlier"
+9394,English Colonial Empire,1700,1701,221710.25,Q617219,—,—,—,—,skipped,No matching series at this date
+9395,Mughal Empire,1700,1705,3760244.45,Q33296,pol:mughal,Mughal Empire,Q33296,linked,drawn-linked,Direct source
+9396,Habsburg Monarchy,1700,1701,527200.72,Q66504140,—,—,—,—,skipped,No matching series at this date
+9397,Polish-Lithuanian Commonwealth,1700,1701,791369.52,Q172107,—,—,—,—,skipped,Dresden is a detached polygon
+9398,(Dutch Republic),1700,1701,337230.42,Q170072,—,—,—,—,skipped,Bracket of Dutch Ceylon;Dutch Republic;Dutch Cape Coast
+9399,(Kingdom of France),1700,1701,680775.86,Q207162,—,—,—,—,skipped,Bracket of New France;French India;Kingdom of France
+9400,(Habsburg Monarchy),1700,1701,527200.72,Q66504140,—,—,—,—,skipped,Bracket of Habsburg Monarchy
+9401,(Spanish Empire),1700,1701,7563420.46,Q80702,pol:spanish_empire,Spanish Empire,Q80702,linked,drawn-linked,Bracket of Kingdom of Spain;Spanish Empire
+9402,Kingdom of Spain,1700,1701,657503.62,Q29,—,—,—,—,skipped,No matching series at this date
+9403,Dutch Republic,1700,1701,263166.73,Q170072,—,—,—,—,skipped,Includes Colombo and Batavia
+9404,(Holy Roman Empire),1700,1701,238714.96,Q12548,—,—,—,—,skipped,Bracket of Holy Roman Empire Minor States
+9405,Dutch Cape Coast,1700,1720,29942.53,Q221283,—,—,—,—,skipped,Includes Cape Town and Gold Coast
+9406,Portuguese Colonies,1700,1705,27087.11,Q200464,—,—,—,—,skipped,No matching series at this date

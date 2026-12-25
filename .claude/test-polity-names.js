@@ -90,6 +90,19 @@ const server = http.createServer((req, res) => { let p = decodeURIComponent(req.
   const l1500 = await lake(1500), l1660 = await lake(1660), l1960 = await lake(1960);
   check("the water reads Zuiderzee on the map at 1500 and 1660 (not the post-1932 IJsselmeer)", l1500.join() === "Zuiderzee" && l1660.join() === "Zuiderzee", JSON.stringify([l1500, l1660]));
   check("and IJsselmeer at 1960", l1960.join() === "IJsselmeer", JSON.stringify(l1960));
+  await at(1700, 20.497, 54.7, 0.3);
+  const lagoon = await page.evaluate(() => document.querySelector(".atlas2").__atlas2.labels()
+    .filter((p) => p.id === "sea:1159120003").map((p) => p.text));
+  check("the water near Königsberg reads Curonian Lagoon in 1700", lagoon.join() === "Curonian Lagoon", lagoon.join());
+  await at(1700, 24, 57, 2);
+  const baltic = await page.evaluate(() => {
+    const atlas = document.querySelector(".atlas2").__atlas2;
+    return ["city:1159150877", "city:1159149527", "city:1159151253"].map((id) => atlas.rowName(id));
+  });
+  check("the registry in 1700 uses Reval, Königsberg and Gia Định", baltic.join("|") === "Reval|Königsberg|Gia Định", baltic.join(", "));
+  check("Reval and Königsberg give way to the modern names",
+    nameIn("city:1159150877", 1917, "") === "Reval" && !nameIn("city:1159150877", 1918, "") &&
+    nameIn("city:1159149527", 1945, "") === "Königsberg" && !nameIn("city:1159149527", 1946, ""));
   await at(1800, -4, 54, 2);
   const oldNames = await page.evaluate(() => {
     const atlas = document.querySelector(".atlas2").__atlas2;
