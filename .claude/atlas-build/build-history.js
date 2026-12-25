@@ -361,13 +361,14 @@ for (const [key, p] of Object.entries(spec.polities)) {
     }
     if (from <= to) rows.push({ f, from, to, name });
   }
-  /* `rowsAt` (2026-10-25, the League of Nations' window on the borders of 1920): [from, to, rowYear?] — the series is drawn in [from, to] by its Cliopatria row
-     alive in `rowYear` (default `from`). With no `years`, these are the series' only steps. A rowYear other than `from` BORROWS a later row for an earlier year,
+  /* `rowsAt` (2026-10-25, the League of Nations' window on the borders of 1920): [from, to, rowYear?, sourceName?] — the series is drawn in [from, to] by its Cliopatria row
+     alive in `rowYear` (default `from`). A sourceName confines the lookup to one row name for that step only.
+     Saxony needs the Commonwealth's component in 1700–01 without also selecting the Commonwealth in 1791–93. With no `years`, these are the series' only steps. A rowYear other than `from` BORROWS a later row for an earlier year,
      for a state Cliopatria folds into an empire in that year (Canada, South Africa and New Zealand inside the British colonial empire of 1920; Haiti and the
      Dominican Republic under American occupation): only where the state's borders did not change between the two years, and the entity's note says so. */
   for (const ra of p.rowsAt || []) {
     const ry = ra.length > 2 ? ra[2] : ra[0];
-    const hits = []; for (const name of p.cliopatria) for (const f of byName.get(name) || []) if (f.properties.FromYear <= ry && f.properties.ToYear >= ry) hits.push({ f, name });
+    const hits = []; for (const name of ra[3] ? [ra[3]] : p.cliopatria) for (const f of byName.get(name) || []) if (f.properties.FromYear <= ry && f.properties.ToYear >= ry) hits.push({ f, name });
     if (hits.length !== 1) throw new Error(`series ${key}: rowsAt ${JSON.stringify(ra)} finds ${hits.length} Cliopatria row(s) alive in ${ry}`);
     const from = Math.max(ra[0], Y0), to = Math.min(ra[1], Y1); if (from > to) continue;
     rows.push({ f: hits[0].f, from, to, name: hits[0].name, borrowed: ry !== ra[0] ? ry : undefined });
@@ -450,6 +451,12 @@ function prepareRow(s, r) {
     // all parts for an ownership correction. Never cut a polygon or modify the shared source.
     for (const fx of GEOM_FIXES) {
       if (!fx.parts || fx.series !== s.key || fx.name !== r.name) continue;
+      // A series can reuse the same source name in separate audit windows (Ireland, Britain, French India).
+      // Filter the selected step, not the dates of a borrowed polygon. A partial match must be split at the edge.
+      if (fx.years) {
+        if (r.to < fx.years[0] || r.from > fx.years[1]) continue;
+        if (r.from < fx.years[0] || r.to > fx.years[1]) throw new Error(fx.id + ": component step straddles the fix's years");
+      }
       const P = r.f.properties, c = fx.check;
       const sha = crypto.createHash("sha256").update(JSON.stringify(g.coordinates)).digest("hex");
       if (fx.rows[P.FromYear + ".." + P.ToYear] !== sha || !["only", "except", "all"].includes(fx.parts))
@@ -1554,7 +1561,7 @@ for (const e of entsOut) {
     if (isPresenceKind(e.kind)) { e.src = s.srcId; if (PRESENCE_NOTES[s.key]) e.note = PRESENCE_NOTES[s.key]; if (e.kind === "front") { e.unit = "date"; e.front = s.fronts; e.srcs = [SRC.control, SRC.atlas]; e.note = "A front is the line of a redrawn map: the Atlas shows each plate of the Second World War as its source drew it, standing from its date until the next plate replaces it — monthly to 1942, fortnightly from July 1943, nothing for January–June 1943 (no source). Every plate carries its own uncertainty on the place card."; delete e.sourceNames; delete e.qid; delete e.wiki; } else if (e.kind === "extent" && s.derived) { e.authored = false; e.derived = true; e.srcs = s.derived.src.slice(); e.note = s.derived.note; delete e.qid; delete e.wiki; delete e.sourceNames; } else if (e.kind === "extent") { e.authored = true; e.note = "An authored extent: Folio’s own approximation of where this side’s ground lay in the war’s years, drawn from no dataset and without a border line. No open source draws it (docs/atlas-v2-coverage.md)."; delete e.qid; delete e.wiki; delete e.sourceNames; } }
     e.cards = s.cards;
     if (s.unlinked) { if (e.cards.length) throw new Error("the unlinked series " + s.key + " has cards"); e.unlinked = true; }   // 2026-12-05: a state no card links (unlinked-series.json)
-    { const bw = (s.rows || []).filter((r) => r.borrowed); if (bw.length && !e.note) e.note = "Cliopatria folds this state into another polity in " + bw.map((r) => r.from + (r.to !== r.from ? "–" + r.to : "")).join(", ") + "; the Atlas draws it there with Cliopatria's own row of " + [...new Set(bw.map((r) => r.borrowed))].join(", ") + ", the borders being the same in both years (polity-spec.json `rowsAt`)."; }   // the cards that link this polity (polity-spec.json links): Phase 3's `places` field, nothing drawn from them yet
+    { const bw = (s.rows || []).filter((r) => r.borrowed); if (bw.length && !e.note) e.note = spec.polities[s.key]?.borrowNote || "Cliopatria folds this state into another polity in " + bw.map((r) => r.from + (r.to !== r.from ? "–" + r.to : "")).join(", ") + "; the Atlas draws it there with Cliopatria's own row of " + [...new Set(bw.map((r) => r.borrowed))].join(", ") + ", the borders being the same in both years (polity-spec.json `rowsAt`)."; }   // the cards that link this polity (polity-spec.json links): Phase 3's `places` field, nothing drawn from them yet
     delete e.key;
   }
 }

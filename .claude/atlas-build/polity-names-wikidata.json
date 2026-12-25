@@ -162,7 +162,20 @@
   "Q83618": "Maratha Empire",
   "Q173282": "Khazars",
   "Q188712": "Empire of Japan",
-  "Q282475": "Kingdom of Kartli-Kakheti"
+  "Q282475": "Kingdom of Kartli-Kakheti",
+  "Q154849": "Grand Duchy of Tuscany",
+  "Q27306": "Kingdom of Prussia",
+  "Q256961": "Electorate of Bavaria",
+  "Q4919413": "Post-Angkor Cambodia",
+  "Q519718": "Taungoo dynasty",
+  "Q770833": "Danish Gold Coast",
+  "Q1530762": "Kingdom of Kandy",
+  "Q4807130": "Dutch Cape Colony",
+  "Q770776": "Dutch Gold Coast",
+  "Q161885": "Kingdom of Great Britain",
+  "Q215530": "Kingdom of Ireland",
+  "Q230791": "Kingdom of Scotland",
+  "Q156199": "Electorate of Saxony"
  },
  "statements": {
   "Q17427": [
@@ -1993,6 +2006,97 @@
     "item": "Q282475",
     "inc": "1762-01-01",
     "dis": "1801-01-01"
+   }
+  ],
+  "Grand Duchy of Tuscany": [
+   {
+    "item": "Q154849",
+    "inc": "1569-09-06",
+    "dis": "1860-01-01"
+   }
+  ],
+  "Kingdom of Prussia": [
+   {
+    "item": "Q27306",
+    "inc": "1701-01-18",
+    "dis": "1918-11-09"
+   }
+  ],
+  "Electorate of Bavaria": [
+   {
+    "item": "Q256961",
+    "inc": "1623-02-25",
+    "dis": "1805-12-31"
+   }
+  ],
+  "Post-Angkor Cambodia": [
+   {
+    "item": "Q4919413",
+    "inc": "1431-01-01",
+    "dis": "1863-01-01"
+   }
+  ],
+  "Taungoo dynasty": [
+   {
+    "item": "Q519718",
+    "inc": "1485-01-01",
+    "dis": "1752-03-23"
+   }
+  ],
+  "Danish Gold Coast": [
+   {
+    "item": "Q770833",
+    "inc": "1658-01-01",
+    "dis": "1850-01-01"
+   }
+  ],
+  "Kingdom of Kandy": [
+   {
+    "item": "Q1530762",
+    "inc": "1469-01-01",
+    "dis": "1815-01-01"
+   }
+  ],
+  "Dutch Cape Colony": [
+   {
+    "item": "Q4807130",
+    "inc": "1652-04-06",
+    "dis": "1795-08-07"
+   }
+  ],
+  "Dutch Gold Coast": [
+   {
+    "item": "Q770776",
+    "inc": "1598-01-01",
+    "dis": "1872-01-01"
+   }
+  ],
+  "Kingdom of Great Britain": [
+   {
+    "item": "Q161885",
+    "inc": "1707-05-12",
+    "dis": "1801-01-01"
+   }
+  ],
+  "Kingdom of Ireland": [
+   {
+    "item": "Q215530",
+    "inc": "1542-01-01",
+    "dis": "1801-01-01"
+   }
+  ],
+  "Kingdom of Scotland": [
+   {
+    "item": "Q230791",
+    "inc": "0843-01-01",
+    "dis": "1707-04-30"
+   }
+  ],
+  "Electorate of Saxony": [
+   {
+    "item": "Q156199",
+    "inc": "1356-01-01",
+    "dis": "1806-12-19"
    }
   ]
  }

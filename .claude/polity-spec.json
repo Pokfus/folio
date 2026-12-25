@@ -269,6 +269,10 @@
       "label": "England",
       "cliopatria": [
         "Kingdom of England"
+      ],
+      "years": [
+        936,
+        1706
       ]
     },
     "france": {
@@ -950,6 +954,10 @@
       ],
       "exceptYears": [
         [
+          1700,
+          1701
+        ],
+        [
           1800,
           1802
         ],
@@ -965,8 +973,14 @@
         "(Portuguese Empire)"
       ],
       "exceptYears": [
-        1800,
-        1802
+        [
+          1700,
+          1705
+        ],
+        [
+          1800,
+          1802
+        ]
       ]
     },
     "ottoman": {
@@ -2122,7 +2136,13 @@
         1800,
         1802
       ],
-      "capitalFrom": "portuguese_empire"
+      "capitalFrom": "portuguese_empire",
+      "rowsAt": [
+        [
+          1700,
+          1705
+        ]
+      ]
     },
     "oyo_empire": {
       "label": "Oyo Empire",
@@ -2132,6 +2152,12 @@
       "years": [
         1769,
         1819
+      ],
+      "rowsAt": [
+        [
+          1683,
+          1733
+        ]
       ]
     },
     "morocco_1800": {
@@ -2142,6 +2168,12 @@
       "years": [
         1769,
         1860
+      ],
+      "rowsAt": [
+        [
+          1687,
+          1740
+        ]
       ]
     },
     "portuguese_overseas": {
@@ -2152,6 +2184,12 @@
       "years": [
         1800,
         1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1705
+        ]
       ]
     },
     "saxony_1800": {
@@ -2162,6 +2200,14 @@
       "years": [
         1791,
         1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1701,
+          1700,
+          "Polish-Lithuanian Commonwealth"
+        ]
       ]
     },
     "regency_of_algiers": {
@@ -2212,6 +2258,12 @@
       "years": [
         1797,
         1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1701
+        ]
       ]
     },
     "russia_1800": {
@@ -2248,6 +2300,12 @@
       "years": [
         1800,
         1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1701
+        ]
       ]
     },
     "spain_1800": {
@@ -2259,7 +2317,13 @@
         1800,
         1802
       ],
-      "capitalFrom": "spanish_empire"
+      "capitalFrom": "spanish_empire",
+      "rowsAt": [
+        [
+          1700,
+          1701
+        ]
+      ]
     },
     "sikh_empire": {
       "label": "Sikh Empire",
@@ -2289,6 +2353,12 @@
       "years": [
         1800,
         1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1705
+        ]
       ]
     },
     "durrani_empire": {
@@ -2324,11 +2394,22 @@
     "great_britain": {
       "label": "Kingdom of Great Britain",
       "cliopatria": [
-        "Kingdom of Great Britain"
+        "Kingdom of Great Britain",
+        "Kingdom of England"
       ],
       "years": [
         1799,
         1800
+      ],
+      "rowsAt": [
+        [
+          1707,
+          1708
+        ],
+        [
+          1709,
+          1756
+        ]
       ]
     },
     "habsburg_1800": {
@@ -2339,6 +2420,12 @@
       "years": [
         1800,
         1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1701
+        ]
       ]
     },
     "sikh_confederacy": {
@@ -2379,6 +2466,12 @@
       "years": [
         1792,
         1806
+      ],
+      "rowsAt": [
+        [
+          1696,
+          1712
+        ]
       ]
     },
     "wallachia_1800": {
@@ -2389,6 +2482,12 @@
       "years": [
         1792,
         1804
+      ],
+      "rowsAt": [
+        [
+          1696,
+          1717
+        ]
       ]
     },
     "nepal_1800": {
@@ -2429,6 +2528,12 @@
       "years": [
         1775,
         1806
+      ],
+      "rowsAt": [
+        [
+          1670,
+          1708
+        ]
       ]
     },
     "emirate_of_bukhara": {
@@ -2479,6 +2584,12 @@
       "years": [
         1800,
         1802
+      ],
+      "rowsAt": [
+        [
+          1683,
+          1793
+        ]
       ]
     },
     "naples_1800": {
@@ -2489,6 +2600,330 @@
       "years": [
         1800,
         1802
+      ]
+    },
+    "bavaria_1800": {
+      "label": "Electorate of Bavaria",
+      "cliopatria": [
+        "Duchy of Bavaria"
+      ],
+      "years": [
+        1797,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1636,
+          1701
+        ]
+      ]
+    },
+    "khanate_of_khiva": {
+      "label": "Khanate of Khiva",
+      "cliopatria": [
+        "Khanate of Khiva"
+      ],
+      "years": [
+        1800,
+        1821
+      ],
+      "rowsAt": [
+        [
+          1588,
+          1717
+        ]
+      ]
+    },
+    "kingdom_of_imereti": {
+      "label": "Kingdom of Imereti",
+      "cliopatria": [
+        "Kingdom of Imereti"
+      ],
+      "years": [
+        1775,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1720
+        ]
+      ]
+    },
+    "scotland": {
+      "label": "Kingdom of Scotland",
+      "cliopatria": [
+        "Kingdom of Scotland"
+      ],
+      "rowsAt": [
+        [
+          1691,
+          1706,
+          1608
+        ]
+      ],
+      "borrowNote": "The map uses Cliopatria’s 1608 Scottish boundary without its Ulster component for 1691–1706. It puts Berwick on the Scottish side in error."
+    },
+    "ireland_1800": {
+      "label": "Kingdom of Ireland",
+      "cliopatria": [
+        "Kingdom of Great Britain",
+        "Kingdom of England"
+      ],
+      "years": [
+        1799,
+        1800
+      ],
+      "rowsAt": [
+        [
+          1691,
+          1705
+        ],
+        [
+          1706,
+          1708
+        ],
+        [
+          1709,
+          1756
+        ]
+      ]
+    },
+    "brandenburg_electorate": {
+      "label": "Electoral Brandenburg and dependencies",
+      "cliopatria": [
+        "Brandenburg-Prussia"
+      ],
+      "years": [
+        1700,
+        1717
+      ]
+    },
+    "polish_lithuanian_commonwealth": {
+      "label": "Polish–Lithuanian Commonwealth",
+      "cliopatria": [
+        "Polish-Lithuanian Commonwealth"
+      ],
+      "years": [
+        1700,
+        1701
+      ]
+    },
+    "dutch_republic": {
+      "label": "Dutch Republic",
+      "cliopatria": [
+        "Dutch Republic"
+      ],
+      "years": [
+        1700,
+        1701
+      ]
+    },
+    "kandy": {
+      "label": "Kingdom of Kandy",
+      "cliopatria": [
+        "Dutch Ceylon"
+      ],
+      "years": [
+        1687,
+        1768
+      ]
+    },
+    "duchy_of_savoy": {
+      "label": "Duchy of Savoy",
+      "cliopatria": [
+        "House of Savoy"
+      ],
+      "years": [
+        1696,
+        1701
+      ]
+    },
+    "madurai_nayaks": {
+      "label": "Madurai Nayaks",
+      "cliopatria": [
+        "Nayaks of Madurai"
+      ],
+      "years": [
+        1572,
+        1712
+      ]
+    },
+    "gorkha_kingdom": {
+      "label": "Gorkha Kingdom",
+      "cliopatria": [
+        "Gorkha Kingdom"
+      ],
+      "years": [
+        1588,
+        1717
+      ]
+    },
+    "kalmyk_khanate": {
+      "label": "Kalmyk Khanate",
+      "cliopatria": [
+        "Kalmyk Khanate"
+      ],
+      "years": [
+        1636,
+        1737
+      ]
+    },
+    "lan_xang": {
+      "label": "Lan Xang",
+      "cliopatria": [
+        "Lan Xang"
+      ],
+      "years": [
+        1659,
+        1705
+      ]
+    },
+    "trinh_lords": {
+      "label": "Trịnh lords",
+      "cliopatria": [
+        "Trịnh lords"
+      ],
+      "years": [
+        1677,
+        1708
+      ]
+    },
+    "swedish_empire": {
+      "label": "Swedish Empire",
+      "cliopatria": [
+        "Swedish Empire"
+      ],
+      "years": [
+        1683,
+        1701
+      ]
+    },
+    "zaporozhian_cossacks": {
+      "label": "Zaporozhian Cossacks",
+      "cliopatria": [
+        "Zaporozhian Cossacks"
+      ],
+      "years": [
+        1683,
+        1751
+      ]
+    },
+    "haudenosaunee": {
+      "label": "Haudenosaunee",
+      "cliopatria": [
+        "Haudenosaunee"
+      ],
+      "years": [
+        1687,
+        1701
+      ]
+    },
+    "ayutthaya": {
+      "label": "Ayutthaya Kingdom",
+      "cliopatria": [
+        "Ayutthaya Kingdom"
+      ],
+      "years": [
+        1691,
+        1708
+      ]
+    },
+    "mysore": {
+      "label": "Kingdom of Mysore",
+      "cliopatria": [
+        "Kingdom of Mysore"
+      ],
+      "years": [
+        1691,
+        1708
+      ]
+    },
+    "tsardom_russia": {
+      "label": "Tsardom of Russia",
+      "cliopatria": [
+        "Tsardom of Russia"
+      ],
+      "years": [
+        1696,
+        1701
+      ]
+    },
+    "dzungar": {
+      "label": "Dzungar Khanate",
+      "cliopatria": [
+        "Dzungar Khanate"
+      ],
+      "years": [
+        1696,
+        1708
+      ]
+    },
+    "new_france": {
+      "label": "New France",
+      "cliopatria": [
+        "New France"
+      ],
+      "years": [
+        1700,
+        1701
+      ]
+    },
+    "english_colonies": {
+      "label": "English overseas possessions",
+      "cliopatria": [
+        "English Colonial Empire"
+      ],
+      "years": [
+        1700,
+        1701
+      ]
+    },
+    "nguyen_lords": {
+      "label": "Nguyễn lords",
+      "cliopatria": [
+        "Nguyễn dynasty",
+        "Nguyễn lords"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1701
+        ]
+      ]
+    },
+    "ducal_prussia": {
+      "label": "Duchy of Prussia",
+      "cliopatria": [
+        "Brandenburg-Prussia"
+      ],
+      "years": [
+        1700,
+        1717
+      ]
+    },
+    "thanjavur_maratha": {
+      "label": "Thanjavur Maratha Kingdom",
+      "cliopatria": [
+        "Thanjavur Maratha Kingdom"
+      ],
+      "years": [
+        1700,
+        1712
+      ]
+    },
+    "monaco_1700": {
+      "label": "Principality of Monaco",
+      "cliopatria": [
+        "Principality of Monaco"
+      ],
+      "years": [
+        1645,
+        1793
       ]
     }
   },
@@ -3066,6 +3501,9 @@
     "us-071": {
       "v": [
         "usa"
+      ],
+      "area": [
+        "haudenosaunee"
       ]
     },
     "us-072": {
@@ -3360,7 +3798,8 @@
     },
     "wh-556": {
       "area": [
-        "khmer"
+        "khmer",
+        "ayutthaya"
       ]
     },
     "wh-558": {
@@ -3371,7 +3810,9 @@
     "wh-559": {
       "area": [
         "dai_viet",
-        "dai_viet_1800"
+        "dai_viet_1800",
+        "trinh_lords",
+        "nguyen_lords"
       ]
     },
     "wh-565": {
@@ -3482,7 +3923,8 @@
     },
     "wh-710": {
       "area": [
-        "crimean_khanate"
+        "crimean_khanate",
+        "polish_lithuanian_commonwealth"
       ]
     },
     "wh-711": {
@@ -3678,7 +4120,8 @@
     "wh-497": {
       "area": [
         "saxony_1800",
-        "hre_minor_states"
+        "hre_minor_states",
+        "brandenburg_electorate"
       ]
     },
     "wh-757": {
@@ -3712,12 +4155,15 @@
     "ru-377": {
       "area": [
         "prussia_1800",
-        "habsburg_1800"
+        "habsburg_1800",
+        "polish_lithuanian_commonwealth"
       ]
     },
     "ru-296": {
       "area": [
-        "russia_1800"
+        "russia_1800",
+        "dutch_republic",
+        "tsardom_russia"
       ]
     },
     "ru-378": {
@@ -3731,7 +4177,8 @@
     "ru-810": {
       "area": [
         "russia_1800",
-        "georgia"
+        "georgia",
+        "kingdom_of_imereti"
       ]
     },
     "in-491": {
@@ -3857,7 +4304,8 @@
     },
     "in-523": {
       "area": [
-        "carnatic_sultanate"
+        "carnatic_sultanate",
+        "mysore"
       ]
     },
     "us-321": {
@@ -3945,6 +4393,561 @@
     "wh-739": {
       "area": [
         "omani_empire"
+      ]
+    },
+    "wh-647": {
+      "area": [
+        "bavaria_1800",
+        "hre_minor_states",
+        "brandenburg_electorate",
+        "dutch_republic"
+      ]
+    },
+    "ru-457": {
+      "area": [
+        "khanate_of_khiva"
+      ]
+    },
+    "ru-481": {
+      "area": [
+        "khanate_of_khiva"
+      ]
+    },
+    "wh-624": {
+      "area": [
+        "florence"
+      ]
+    },
+    "fl-021": {
+      "area": [
+        "scotland",
+        "ireland_1800",
+        "england"
+      ]
+    },
+    "fd-021": {
+      "area": [
+        "scotland",
+        "ireland_1800",
+        "england"
+      ]
+    },
+    "gw-021": {
+      "area": [
+        "scotland",
+        "great_britain"
+      ]
+    },
+    "gw-042": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-161": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-166": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-207": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-208": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-209": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-226": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-234": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-242": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-249": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-254": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-266": {
+      "area": [
+        "polish_lithuanian_commonwealth",
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-268": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-269": {
+      "area": [
+        "polish_lithuanian_commonwealth",
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-270": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-360": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-361": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-362": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-363": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-820": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "wh-755": {
+      "area": [
+        "dutch_republic",
+        "haudenosaunee"
+      ]
+    },
+    "wh-788": {
+      "area": [
+        "dutch_republic"
+      ]
+    },
+    "us-121": {
+      "area": [
+        "dutch_republic",
+        "english_colonies"
+      ]
+    },
+    "ru-276": {
+      "area": [
+        "dutch_republic",
+        "tsardom_russia"
+      ]
+    },
+    "fl-061": {
+      "area": [
+        "kandy"
+      ]
+    },
+    "fd-061": {
+      "area": [
+        "kandy"
+      ]
+    },
+    "gw-325": {
+      "area": [
+        "kandy"
+      ]
+    },
+    "wh-639": {
+      "area": [
+        "duchy_of_savoy"
+      ]
+    },
+    "in-266": {
+      "area": [
+        "madurai_nayaks"
+      ]
+    },
+    "in-345": {
+      "area": [
+        "madurai_nayaks"
+      ]
+    },
+    "in-349": {
+      "area": [
+        "madurai_nayaks"
+      ]
+    },
+    "in-361": {
+      "area": [
+        "madurai_nayaks"
+      ]
+    },
+    "in-362": {
+      "area": [
+        "madurai_nayaks",
+        "thanjavur_maratha"
+      ]
+    },
+    "in-363": {
+      "area": [
+        "madurai_nayaks"
+      ]
+    },
+    "gw-551": {
+      "area": [
+        "gorkha_kingdom"
+      ]
+    },
+    "ru-818": {
+      "area": [
+        "kalmyk_khanate"
+      ]
+    },
+    "fl-103": {
+      "area": [
+        "lan_xang"
+      ]
+    },
+    "fd-103": {
+      "area": [
+        "lan_xang"
+      ]
+    },
+    "ru-286": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia",
+        "polish_lithuanian_commonwealth",
+        "saxony_1800",
+        "denmark_norway"
+      ]
+    },
+    "ru-288": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-292": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-293": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-295": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-303": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-271": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-364": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-366": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-765": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "wh-131": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "wh-681": {
+      "area": [
+        "haudenosaunee",
+        "new_france"
+      ]
+    },
+    "us-036": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-037": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-051": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-052": {
+      "area": [
+        "haudenosaunee",
+        "new_france"
+      ]
+    },
+    "us-053": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-054": {
+      "area": [
+        "haudenosaunee",
+        "english_colonies"
+      ]
+    },
+    "us-064": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-069": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-070": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-114": {
+      "area": [
+        "haudenosaunee",
+        "new_france"
+      ]
+    },
+    "us-117": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-196": {
+      "area": [
+        "haudenosaunee",
+        "english_colonies"
+      ]
+    },
+    "us-198": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-200": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-269": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "wh-753": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "gin-508": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-493": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-494": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-520": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-524": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-527": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "ru-246": {
+      "area": [
+        "tsardom_russia"
+      ]
+    },
+    "ru-306": {
+      "area": [
+        "tsardom_russia"
+      ]
+    },
+    "wh-717": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-545": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-546": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-547": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-785": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "gru-817": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "gru-904": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "ru-813": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "us-062": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-113": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-115": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-116": {
+      "area": [
+        "new_france",
+        "haudenosaunee"
+      ]
+    },
+    "us-118": {
+      "area": [
+        "new_france",
+        "haudenosaunee"
+      ]
+    },
+    "us-197": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-201": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-203": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-122": {
+      "area": [
+        "english_colonies"
+      ]
+    },
+    "us-160": {
+      "area": [
+        "english_colonies"
+      ]
+    },
+    "wh-824": {
+      "area": [
+        "ducal_prussia"
+      ]
+    },
+    "gw-214": {
+      "area": [
+        "monaco_1700"
+      ]
+    },
+    "us-038": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-065": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-182": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "geo-511": {
+      "area": [
+        "haudenosaunee"
       ]
     }
   }

@@ -19271,7 +19271,11 @@
      53.35
     ],
     "minInsideM": 1000
-   }
+   },
+   "years": [
+    1799,
+    1800
+   ]
   },
   {
    "id": "britain-before-union",
@@ -19295,7 +19299,11 @@
      53.35
     ],
     "minInsideM": 1000
-   }
+   },
+   "years": [
+    1799,
+    1800
+   ]
   },
   {
    "id": "dutch-indies-1800",
@@ -19345,7 +19353,11 @@
      -21.12
     ],
     "minInsideM": 1000
-   }
+   },
+   "years": [
+    1800,
+    1802
+   ]
   },
   {
    "id": "russia-kartli-1801",
@@ -19535,6 +19547,374 @@
     "1799..1802": "083910650006757bda06894ec3384a243aa4feb1460d94375d0fe8703f205b5b"
    },
    "pins": {}
+  },
+  {
+   "id": "england-1691",
+   "series": "england",
+   "name": "Kingdom of England",
+   "date": "2026-12-25",
+   "what": "Remove the separately selected Irish component from England through 1706.",
+   "years": [
+    1691,
+    1706
+   ],
+   "parts": "except",
+   "rows": {
+    "1691..1705": "d5dd5296528c676149e70fa7e376674b5cba0745a255a03706281d50702b4c3f",
+    "1706..1708": "dff7b19b44a8437dc54c1dc7689f266875d7e16f71cb62790c1a35e639642d63"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "ireland-1691",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "date": "2026-12-25",
+   "what": "Select Ireland from the England rows before and after the Anglo-Scottish union.",
+   "years": [
+    1691,
+    1708
+   ],
+   "parts": "only",
+   "rows": {
+    "1691..1705": "d5dd5296528c676149e70fa7e376674b5cba0745a255a03706281d50702b4c3f",
+    "1706..1708": "dff7b19b44a8437dc54c1dc7689f266875d7e16f71cb62790c1a35e639642d63"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "britain-1707",
+   "series": "great_britain",
+   "name": "Kingdom of England",
+   "date": "2026-12-25",
+   "what": "Use the British mainland and islands excluding Ireland from the union of 1707.",
+   "years": [
+    1707,
+    1708
+   ],
+   "parts": "except",
+   "rows": {
+    "1706..1708": "dff7b19b44a8437dc54c1dc7689f266875d7e16f71cb62790c1a35e639642d63"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "ireland-1709",
+   "series": "ireland_1800",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-25",
+   "what": "Separate the Irish component from Great Britain on the 1709–56 row (only Ireland).",
+   "years": [
+    1709,
+    1756
+   ],
+   "parts": "only",
+   "rows": {
+    "1709..1756": "20ec4dd234b5c5d2a735fc3af5e1fb0e6383a7a46ae4193912832117e6e60ff5"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "britain-1709",
+   "series": "great_britain",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-25",
+   "what": "Separate the Irish component from Great Britain on the 1709–56 row (except Ireland).",
+   "years": [
+    1709,
+    1756
+   ],
+   "parts": "except",
+   "rows": {
+    "1709..1756": "20ec4dd234b5c5d2a735fc3af5e1fb0e6383a7a46ae4193912832117e6e60ff5"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "scotland-1691",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "date": "2026-12-25",
+   "what": "Use the 1608 Scottish boundary through 1706 without its Ulster component. The generalised border misplaces Berwick.",
+   "years": [
+    1691,
+    1706
+   ],
+   "parts": "except",
+   "rows": {
+    "1602..1608": "6a0e701bb04d7da0b69a68a32698b1c5b3e2be92b3b6ea396dfc4e3313184172"
+   },
+   "over": [
+    "england"
+   ],
+   "check": {
+    "name": "Belfast",
+    "point": [
+     -5.93,
+     54.6
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "brandenburg_electorate-1700",
+   "series": "brandenburg_electorate",
+   "name": "Brandenburg-Prussia",
+   "date": "2026-12-25",
+   "what": "Berlin and the electoral possessions remain distinct from the duchy. The title change at Königsberg did not annex Brandenburg.",
+   "years": [
+    1700,
+    1717
+   ],
+   "parts": "except",
+   "rows": {
+    "1700..1717": "bd275f6818464822d8747216bb92df45032efd7122b784553e8c8f6fa870a49e"
+   },
+   "over": [],
+   "check": {
+    "name": "Königsberg",
+    "point": [
+     20.5,
+     54.71
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "ducal_prussia-1700",
+   "series": "ducal_prussia",
+   "name": "Brandenburg-Prussia",
+   "date": "2026-12-25",
+   "what": "The Königsberg component is the Duchy of Prussia. The royal title from 1701 is a dated override on the same component.",
+   "years": [
+    1700,
+    1717
+   ],
+   "parts": "only",
+   "rows": {
+    "1700..1717": "bd275f6818464822d8747216bb92df45032efd7122b784553e8c8f6fa870a49e"
+   },
+   "over": [],
+   "check": {
+    "name": "Königsberg",
+    "point": [
+     20.5,
+     54.71
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "saxony-1700",
+   "series": "saxony_1800",
+   "name": "Polish-Lithuanian Commonwealth",
+   "date": "2026-12-25",
+   "what": "Separate the Dresden polygon, identical to the Saxon electorate in 1699 (only Saxony).",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "only",
+   "rows": {
+    "1700..1701": "3410a0df8cc28a5c6e5dad02764607c491670a8707a7012e4153b2755961339e"
+   },
+   "over": [],
+   "check": {
+    "name": "Dresden",
+    "point": [
+     13.73,
+     51.05
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "commonwealth-1700",
+   "series": "polish_lithuanian_commonwealth",
+   "name": "Polish-Lithuanian Commonwealth",
+   "date": "2026-12-25",
+   "what": "Separate the Dresden polygon, identical to the Saxon electorate in 1699 (except Saxony).",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "except",
+   "rows": {
+    "1700..1701": "3410a0df8cc28a5c6e5dad02764607c491670a8707a7012e4153b2755961339e"
+   },
+   "over": [],
+   "check": {
+    "name": "Dresden",
+    "point": [
+     13.73,
+     51.05
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "portugal-1700",
+   "series": "portugal_1800",
+   "name": "Kingdom of Portugal",
+   "date": "2026-12-25",
+   "what": "Remove the duplicate Muscat component wholly in the Yarubid row. Portuguese rule ended in 1650.",
+   "years": [
+    1700,
+    1705
+   ],
+   "parts": "except",
+   "rows": {
+    "1640..1705": "910322155df40952fd03046e2e740ad3692249c710620a24ba02e6fe0adc1613"
+   },
+   "over": [],
+   "check": {
+    "name": "Muscat component",
+    "point": [
+     58.73,
+     23.32
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "dutch_cape-1700",
+   "series": "dutch_cape",
+   "name": "Dutch Cape Coast",
+   "date": "2026-12-25",
+   "what": "Only the Cape Town polygon belongs to the VOC Cape Colony. The West African holdings were administered separately.",
+   "years": [
+    1700,
+    1720
+   ],
+   "parts": "only",
+   "rows": {
+    "1700..1720": "996175188c724b58ef2240dfdef2f94f932d371509a8dbb0c0d3e824a879504a"
+   },
+   "over": [],
+   "check": {
+    "name": "Cape Town",
+    "point": [
+     18.5,
+     -33.95
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "dutch_gold_coast-1700",
+   "series": "dutch_gold_coast",
+   "name": "Dutch Cape Coast",
+   "date": "2026-12-25",
+   "what": "The West African remainder covers the WIC Gold Coast, including Elmina. Cape Coast Castle itself was English.",
+   "years": [
+    1700,
+    1720
+   ],
+   "parts": "except",
+   "rows": {
+    "1700..1720": "996175188c724b58ef2240dfdef2f94f932d371509a8dbb0c0d3e824a879504a"
+   },
+   "over": [],
+   "check": {
+    "name": "Cape Town",
+    "point": [
+     18.5,
+     -33.95
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "lorraine-1700",
+   "series": "lorraine",
+   "name": "Duchy of Lorraine",
+   "date": "2026-12-25",
+   "what": "Retain restored Lorraine over the overlapping French claim.",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "all",
+   "rows": {
+    "1700..1701": "b3f61fc6ec4b072400c1d52d1c911b09719251291aae739f0c9033fb1e55efe9"
+   },
+   "over": [
+    "france"
+   ],
+   "check": {
+    "name": "Nancy",
+    "point": [
+     6.21,
+     48.69
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "comtat-1700",
+   "series": "comtat_venaissin",
+   "name": "Comtat Venaissin",
+   "date": "2026-12-25",
+   "what": "Give the papal Comtat precedence over the overlapping French claim.",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "all",
+   "rows": {
+    "1677..1701": "7af05dc992136683ad861ac771a5aac4b1878a42a36cb6dc05cb0f18b6e72431"
+   },
+   "over": [
+    "france"
+   ],
+   "check": {
+    "name": "Carpentras",
+    "point": [
+     5,
+     44.07
+    ],
+    "minInsideM": 100
+   }
   }
  ]
 }
