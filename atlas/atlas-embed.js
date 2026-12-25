@@ -16,7 +16,7 @@
      AtlasEmbed.stats()            { live, created, disposed, windows, draws } — a suite counts the contexts
      AtlasEmbed.release()          the last window went away: the hub is disposed after IDLE_MS, and recreated by the next `ensure()`
 
-   WHAT A SPEC IS. { w, h (CSS px), lon, lat, zoom, layers: { borders, provinces, rivers, lakes, relief, strength }, year (omitted = today), highlights: [{ ids: [entity ids],
+   WHAT A SPEC IS. { w, h (CSS px), lon, lat, zoom, layers: { borders, provinces, rivers, lakes, relief, strength, biome }, year (omitted = today), highlights: [{ ids: [entity ids],
    rgb: [0–255], a: fill alpha, line: css colour, lineWidth, glow: css colour, glowBlur }] }. A highlight's FILL is the face colour of the Atlas's own
    selection mechanism (R.highlight: one texel per face), blended with the palette's land at `a` so that it reads exactly as a translucent tint over
    land; its OUTLINE and GLOW are drawn here from a mask pass — the same view rendered with only the highlighted faces white — because the renderer's
@@ -162,10 +162,10 @@
     /* RELIEF IN A WINDOW (2026-10-18; the owner: "if relief is turned on in the personal Atlas, it should also be on in the Atlas windows, at the opacity the user set"). A spec
        says `relief: true, strength` when the window wants it (atlas-windows.js reads the Atlas's own saved layers through `reliefSetting()` below); the controller then fetches
        relief.json, the L0 sheet and the L1 patches of the window's view exactly as the page does (atlas.js startRelief / plan), lazily, on the first draw that asks. Never on
-       the still renderer (it has no relief), never for Find it (its spec never asks: its pixel tests read exact tints). With no spec asking, nothing is fetched — same bytes. */
+       the still renderer (it has no relief). With no spec asking, nothing is fetched — same bytes. */
     L.relief = !!lay.relief && !h.canvas2d; if (lay.relief && lay.strength > 0) L.strength = Math.max(0.2, Math.min(1, Number(lay.strength) || 0.7));
-    /* THE BIOMES IN A WINDOW (2026-12-05): `biome: true` in a spec draws the biome tint (atlas-windows.js asks through biomeSetting() below: the window's
-       own switch, off unless the reader turned it on — since 2026-12-06); never on the still renderer, never for Find it (its spec never asks: its tests read exact tints) */
+    /* THE BIOMES IN A WINDOW (2026-12-05): `biome: true` in a spec draws the biome tint (card and glossary maps ask through biomeSetting() below: the window's
+       own switch, off unless the reader turned it on — since 2026-12-06); never on the still renderer */
     L.biomes = !!lay.biome && !h.canvas2d;
     v.graticule = false; v.rivers = L.rivers; v.lakes = L.lakes;
     v.riverLevelBias = lay.riverFine ? 1 : 0;   // Phase 4c: the Atlas's own density by default; one resident level finer only for a card whose subject is water (atlas-windows.js)
