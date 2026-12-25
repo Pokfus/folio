@@ -318,7 +318,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 | ru-424 | Censorship under Nicholas I | cast-iron statute | censorship (rm-117) | the statute is a real term |
 | ru-399 | Battle of Smolensk, 1812 | 1812 Battle of Smolensk | Battle of Smolensk (ww2-272) | a qualifier only |
 | ru-042 | The seizure of Kyiv | Askold and Dir | Kyiv (glossary, gw-541) | an event line |
-| ru-062 | Hilarion of Kyiv | Sermon on Law and Grace | Hilarion | glossary-only cause |
+| ru-062 | Hilarion of Kyiv | Sermon on Law and Grace | Hilarion | glossary-only cause; **settled Dec 2026**: the card now answers *Hilarion of Kyiv* |
 | gr-524 | The Corcyra affair | Epidamnus | Corcyra (glossary only) | |
 | gr-570 | The fleet at Samos | Athenian fleet at Samos | Samos (glossary only) | near-equivalent |
 | rm-454 | The death of Nero | Hostis | death of Nero / Nero | ⚠ twins rm-439 if that becomes *Nero* |
