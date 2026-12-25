@@ -967,10 +967,11 @@ Filled batch by batch, from the source each row names.
 | Mahatma Gandhi: lived / Salt March / assassinated | 2 October 1869 – 30 January 1948 / 12 March – 5 April 1930 CE | South African History Online; Sitaramayya 1935; Khan 2011 (`wh-973`) |
 | Partition of India: plan announced / Act passed / dominions set up / border published | 3 June 1947 / 18 July 1947 / 15 August 1947 / 17 August 1947 CE | Hansard; the Act; Chatterji 1999 (`wh-974`); the Award is dated 12 August |
 | Indonesian National Revolution: proclaimed / recognised | 17 August 1945 / 27 December 1949 CE | Frederick & Worden 2011 (`wh-975`) |
-| Suez Crisis: nationalised / Israel attacked / ceasefire / last withdrawal | 26 July 1956 / 29 October 1956 / 6 November 1956 / 8 March 1957 CE | FRUS; Hansard; the protocol (`wh-977`) |
-| Algerian War: began / Évian Accords / referendum / independence day | 1 November 1954 / 18 March 1962 / 1 July 1962 / 5 July 1962 CE | the Front's proclamation; the Accords; the UN resolution (`wh-978`) |
-| Year of Africa: independences / joined the UN | 1 January – 28 November 1960 / 20 September – 7 October 1960 CE | CBC; the UN's list (`wh-979`) |
-| Kwame Nkrumah: born / independence / overthrown / died | 1909 / 6 March 1957 / 24 February 1966 / 27 April 1972 CE | the Schomburg guide; Hansard (`wh-980`); the day of birth is disputed, the line gives the year |
+| Arab–Israeli conflict: partition vote / Israel declared / 1948 refugees / Six-Day War / Oslo accord / Hamas attack / Gaza ceasefire | 29 November 1947 / 14 May 1948 / 726,000 (UN, 1949; not the 774,000 maximum, which includes 48,000 inside Israel) / 5–10 June 1967 / 13 September 1993 / 7 October 2023 / 10 October 2025 CE | US Office of the Historian; UN Survey Mission 1949; Mall-Dibiasi 2012; CRS 2026; OCHA 17 December 2026 (`wh-976`) |
+| Suez Crisis: canal company nationalised / Sèvres deal / Israel attacked / Port Said landings / ceasefire / British and French out / last Israeli troops out / canal reopened | 26 July 1956 / 24 October 1956 / 29 October 1956 / 5 November 1956 / midnight GMT, 6 November 1956 / 22 December 1956 / 8 March 1957 / April 1957 CE | FRUS vol. 16; UN Peacekeeping; Cormier 2017; IWM (`wh-977`) |
+| Algerian War: began / Philippeville attacks / de Gaulle’s offer / generals’ revolt / Évian Accords / ceasefire / referendum / independence day | 1 November 1954 / 20 August 1955 / 16 September 1959 / April 1961 / 18 March 1962 / 19 March 1962 / 1 July 1962 / 5 July 1962 CE | Evans 2017; Leake 2025; Love 2026; Éduscol; Office of the Historian (`wh-978`) |
+| Year of Africa: first independence, Cameroon / Macmillan in Cape Town / Congo / Somalia / Nigeria / last, Mauritania / UN declaration | 1 January 1960 / 3 February 1960 / 30 June 1960 / 1 July 1960 / 1 October 1960 / 28 November 1960 / 14 December 1960 CE | Ogunsuyi 2021; Office of the Historian; Barabanov 2026 (`wh-979`) |
+| Kwame Nkrumah: born / freed / prime minister / independence / president / overthrown / died | 21 September 1909 (a priest’s guess) / 12 February 1951 / 21 March 1952 / 6 March 1957 / 1 July 1960 / 24 February 1966 / 27 April 1972 CE | Lawson 2010; Harvey 1966 (`wh-980`) |
 | Non-Aligned Movement: first summit (Belgrade) / Lusaka summit | September 1961 / September 1970 CE | the State Department; Stubbs (`wh-981`) |
 | Apartheid (policy began / Acts in force / ended, Dugard) | 26 May 1948 / 7 July 1950 / 1990 CE | the Truth and Reconciliation Commission; the Acts; Dugard (`wh-982`) |
 | Nelson Mandela: born / sentenced / released / inaugurated | 18 July 1918 / 12 June 1964 / 11 February 1990 / 10 May 1994 CE | the Nobel biography; the UN edition (`wh-983`); the Rivonia conviction was on 11 June |
@@ -1954,11 +1955,11 @@ wh-972: 28 December 1885; 12 March 1930; 8 August 1942; 15 August 1947
 wh-973: 2 October 1869; 1893; 1914; 12 March 1930; 30 January 1948
 wh-974: 3 June 1947; 15 August 1947
 wh-975: 17 August 1945; 27 December 1949
-wh-976: 29; 1947; 14; 1948; 5; 10; 1967; 13; 1993
-wh-977: 26; 1956; 29; 6; 8; 1957
-wh-978: 1; 1954; 19; 1962; 5; 300,000; 1.5
-wh-979: 1; 28; 1960; 30; 14; 17
-wh-980: 18; 21; 1909; 1952; 24; 1966; 6; 1957; 27; 1972
+wh-976: 14 May 1948; 7 October 2023; 10 October 2025
+wh-977: 26 July 1956; 29 October 1956; 8 March 1957
+wh-978: 1 November 1954; 19 March 1962; 5 July 1962
+wh-979: 1 January 1960; 30 June 1960; 28 November 1960
+wh-980: 21 September 1909; 21 March 1952; 6 March 1957; 1 July 1960; 24 February 1966; 27 April 1972
 wh-981: 1961; 25; 53; 1970
 wh-982: 26; 1948; 7; 1950; 21; 1960; 1990
 wh-983: 18; 1918; 11; 1990; 10; 1994; 14; 1999; 5; 2013
