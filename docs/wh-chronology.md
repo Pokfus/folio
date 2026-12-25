@@ -962,10 +962,11 @@ Filled batch by batch, from the source each row names.
 | Cultural Revolution: circular / deadliest phase / end | 16 May 1966 / 1968 – 1971 / October 1976 CE | the circular; the 1981 resolution; Walder 2014 (`wh-968`) |
 | Soviet–Afghan War: first landings / border crossed / Amin killed / Accords signed / troops out | 24 December 1979 / 25 December 1979 / 27 December 1979 / 14 April 1988 / 15 February 1989 CE | Halliday; Greentree; Swartz; the UN history (which gives 27 December for the entry); National Security Archive (`wh-969`) |
 | Berlin Wall: begun / border opened / Germany united | 13 August 1961 / 9 November 1989 / 3 October 1990 CE | Haubold-Stolle and Klausmeier; Hertle; the Unification Treaty (`wh-970`) |
-| Indian independence movement: the Museum's start / dominions set up | 1857 / 15 August 1947 CE | the National Army Museum; the Indian Independence Act (`wh-972`); the movement has no agreed start |
-| Mahatma Gandhi: lived | 2 October 1869 – 30 January 1948 CE | the Collected Works editors; the Nobel page (`wh-973`) |
-| Partition of India: plan announced / Act passed / Award dated / dominions set up | 3 June 1947 / 18 July 1947 / 12 August 1947 / 15 August 1947 CE | the plan; the Act; the Boundary Commission's Award (`wh-974`) |
-| Indonesian National Revolution: proclaimed / recognised | 17 August 1945 / 27 December 1949 CE | Library of Congress; the Round Table charter (`wh-975`) |
+| Decolonisation: Ghana independent / UN declaration (resolution 1514) / Angola and Mozambique independent / last trust territory | 6 March 1957 / 14 December 1960 / 1975 / 1994 CE; no agreed start or end | Office of the Historian; Leake & Manela 2026; Newitt 2024; UN (`wh-971`) |
+| Indian independence movement: Congress first meets / Salt March sets out / Quit India / dominions set up | 28 December 1885 / 12 March 1930 / 8 August 1942 / 15 August 1947 CE; no agreed start (the National Army Museum begins with 1857) | Sitaramayya 1935; Huacuja Alonso 2023; the Indian Independence Act (`wh-972`) |
+| Mahatma Gandhi: lived / Salt March / assassinated | 2 October 1869 – 30 January 1948 / 12 March – 5 April 1930 CE | South African History Online; Sitaramayya 1935; Khan 2011 (`wh-973`) |
+| Partition of India: plan announced / Act passed / dominions set up / border published | 3 June 1947 / 18 July 1947 / 15 August 1947 / 17 August 1947 CE | Hansard; the Act; Chatterji 1999 (`wh-974`); the Award is dated 12 August |
+| Indonesian National Revolution: proclaimed / recognised | 17 August 1945 / 27 December 1949 CE | Frederick & Worden 2011 (`wh-975`) |
 | Suez Crisis: nationalised / Israel attacked / ceasefire / last withdrawal | 26 July 1956 / 29 October 1956 / 6 November 1956 / 8 March 1957 CE | FRUS; Hansard; the protocol (`wh-977`) |
 | Algerian War: began / Évian Accords / referendum / independence day | 1 November 1954 / 18 March 1962 / 1 July 1962 / 5 July 1962 CE | the Front's proclamation; the Accords; the UN resolution (`wh-978`) |
 | Year of Africa: independences / joined the UN | 1 January – 28 November 1960 / 20 September – 7 October 1960 CE | CBC; the UN's list (`wh-979`) |
@@ -1948,11 +1949,11 @@ wh-967: 1958; 1960; 1959; 1961; 15; 55
 wh-968: 16 May 1966; October 1976; 1968; 1971; 500,000; 8
 wh-969: 24; 1979; 14; 15; 1989; 14,500
 wh-970: 9; 1989; 3; 1990; 11; 30; 13; 1961; 140
-wh-971: 1945; 1960; 6; 1957; 80
-wh-972: 1857; 1885; 12; 1930; 15; 1947
-wh-973: 2; 1869; 1893; 1914; 12; 1930; 30; 1948
-wh-974: 3; 1947; 15; 500,000; 2; 10; 14
-wh-975: 17; 1945; 1947; 1948; 27; 1949; 100,000; 250,000
+wh-971: 1945; 6 March 1957; 1960; 14 December 1960
+wh-972: 28 December 1885; 12 March 1930; 8 August 1942; 15 August 1947
+wh-973: 2 October 1869; 1893; 1914; 12 March 1930; 30 January 1948
+wh-974: 3 June 1947; 15 August 1947
+wh-975: 17 August 1945; 27 December 1949
 wh-976: 29; 1947; 14; 1948; 5; 10; 1967; 13; 1993
 wh-977: 26; 1956; 29; 6; 8; 1957
 wh-978: 1; 1954; 19; 1962; 5; 300,000; 1.5
