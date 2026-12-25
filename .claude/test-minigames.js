@@ -492,6 +492,14 @@ function crosswordForPage(cells) {
          has to keep the one element that names it. */
       check("[home] the state is still stated in words", /played/i.test(st.played.named) && /perfect/i.test(st.perfect.named),
         st.played.named + " / " + st.perfect.named);
+      // A taller completed tile stretches its unplayed neighbour too, so compare across modes.
+      const heights = () => p2.locator(".game-tile.done").evaluateAll(tiles => tiles.map(t => t.offsetHeight));
+      const light = await heights();
+      await p2.emulateMedia({ colorScheme: "dark" });
+      await p2.waitForSelector("body.night");
+      const night = await heights();
+      check("[home] played and perfect tiles keep their height in night mode on a phone",
+        light.length === 2 && light.every((h, i) => h === night[i]), JSON.stringify({ light, night }));
       await c2.close();
     }
     for (const g of NEW_GAMES) {
