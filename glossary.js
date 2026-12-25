@@ -21386,7 +21386,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mask_of_Sargon": "c. 2300 – 2159 BCE",
 "Victory_Stele_of_Naram-Sin": "c. 2254 – 2218 BCE",
 "Gudea_statue_B": "c. 2130 – 2090 BCE",
-"Priest-King_(sculpture)": "c. 2000 – 1900 BCE",
+"Priest-King_(sculpture)": "c. 2000 BCE",
 "Spring_Fresco": "c. 1600 – 1500 BCE",
 "Lioness_Devouring_a_Boy": "c. 900–700 BCE",
 "Discovery_of_Neptune": "1846",
@@ -21715,9 +21715,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "The_Tale_of_the_Heike": "13th–14th centuries",
 "Emperor_Go-Shirakawa": "1127–1192",
 "Archaeological_Survey_of_India": "1861–present",
-"Indus_weights": "c. 2600–1900 BCE",
-"Indus_agriculture": "c. 2600–1900 BCE",
-"Indus–Mesopotamia_relations": "c. 2600–1900 BCE",
+"Indus_weights": "c. 2600 – 1900 BCE",
+"Indus_agriculture": "c. 2600 – 1900 BCE",
+"Indus–Mesopotamia_relations": "c. 2400 – 2000 BCE",
 "Meluhha": "c. 2400 – 2000 BCE",
 "Indus_religion": "c. 2600 – 1900 BCE",
 "Indus_political_organisation": "c. 2600 – 1900 BCE",
@@ -24941,7 +24941,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Political_polarization_in_the_United_States": "late 1970s–present",
 "American_exceptionalism": "1630–present",
 "Rakhigarhi": "c. 2600 – 1900 BCE",
-"Kalibangan": "c. 2600 – 1900 BCE"
+"Kalibangan": "c. 2600 – 1900 BCE",
+"Ochre_Coloured_Pottery_culture": "c. 2600–1200 BCE",
+"Ancestral_North_Indians": "2nd millennium BCE",
+"Indo-Aryan_languages": "from c. 1500 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
