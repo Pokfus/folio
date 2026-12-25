@@ -206,7 +206,10 @@ console.log("\n6) search across years: only years the data holds\n");
   const Bp = require("./atlas-build/build-polity-index.js");
   const ix = Bp.indexOf({ entities: [{ id: "pol:a", name: "A", kind: "polity", span: [0, 30], sourceNames: ["A", "Ancient A"] }, { id: "pol:b", name: "B", kind: "contested", span: [0, 5] }], steps: [[0, 0, 9, 1], [0, 10, 19, 2], [0, 25, 30, 3], [0, 12, 14, 4]], cities: [{ entity: "pol:a", name: "Aville", lon: 1, lat: 2, from: 0, to: 30 }, { entity: "pol:b", name: "Bville", lon: 1, lat: 2, from: 0, to: 5 }] });
   check("the index joins consecutive and overlapping steps, keeps a real gap, and lists only polities (and their capitals)", JSON.stringify(ix.polities) === JSON.stringify([["pol:a", "A", ["Ancient A"], 0, 30, [[0, 19], [25, 30]], ""]]) && ix.capitals.length === 1, JSON.stringify(ix.polities));
-  check("atlas/data/polity-index.js is exactly what history.bin's header builds", Bp.build({ check: true, log: () => {} }).ok);
+  const builtIndex = Bp.build({ check: true, log: () => {} });
+  check("atlas/data/polity-index.js is exactly what history.bin's header builds", builtIndex.ok);
+  check("the compact search index restores every range, name and capital from the history header",
+    JSON.stringify(PX.ATLAS_POLITY_INDEX) === JSON.stringify(builtIndex.index));
   /* 40,000 bytes until the year audit of 1900 CE (2026-12-19): its 72 new polities took the index from 39,959 to 46,041 bytes, and the owner has more
      states to come ("we'll add many more maps and states"), so the cap is 60,000 — still about 1 % of history.bin, which a keystroke never fetches. */
   check("…and is small (the history file is not fetched by a keystroke)", fs.statSync(Bp.TARGET).size < 60000, fs.statSync(Bp.TARGET).size + " bytes");

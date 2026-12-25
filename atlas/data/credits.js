@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-25T17:11:16.927Z",
+ "generated": "2026-12-25T18:06:25.502Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 695,
  "sources": [
@@ -249,6 +249,96 @@ window.ATLAS_CREDITS = {
        "series": "russia_1800",
        "date": "2026-12-24",
        "what": "Russian Empire, 1801–1802. Add the entire eastern Georgian polygon of 1800–1802 after annexation.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "brandenburg_electorate",
+       "date": "2026-12-25",
+       "what": "Berlin and the electoral possessions remain distinct from the duchy. The title change at Königsberg did not annex Brandenburg.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "comtat_venaissin",
+       "date": "2026-12-25",
+       "what": "Give the papal Comtat precedence over the overlapping French claim.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ducal_prussia",
+       "date": "2026-12-25",
+       "what": "The Königsberg component is the Duchy of Prussia. The royal title from 1701 is a dated override on the same component.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "dutch_cape",
+       "date": "2026-12-25",
+       "what": "Only the Cape Town polygon belongs to the VOC Cape Colony. The West African holdings were administered separately.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "dutch_gold_coast",
+       "date": "2026-12-25",
+       "what": "The West African remainder covers the WIC Gold Coast, including Elmina. Cape Coast Castle itself was English.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "england",
+       "date": "2026-12-25",
+       "what": "Remove the separately selected Irish component from England through 1706.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "great_britain",
+       "date": "2026-12-25",
+       "what": "Use the British mainland and islands excluding Ireland from the union of 1707.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "great_britain",
+       "date": "2026-12-25",
+       "what": "Separate the Irish component from Great Britain on the 1709–56 row (except Ireland).",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ireland_1800",
+       "date": "2026-12-25",
+       "what": "Select Ireland from the England rows before and after the Anglo-Scottish union.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ireland_1800",
+       "date": "2026-12-25",
+       "what": "Separate the Irish component from Great Britain on the 1709–56 row (only Ireland).",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "lorraine",
+       "date": "2026-12-25",
+       "what": "Retain restored Lorraine over the overlapping French claim.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "polish_lithuanian_commonwealth",
+       "date": "2026-12-25",
+       "what": "Separate the Dresden polygon, identical to the Saxon electorate in 1699 (except Saxony).",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "portugal_1800",
+       "date": "2026-12-25",
+       "what": "Remove the duplicate Muscat component wholly in the Yarubid row. Portuguese rule ended in 1650.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "saxony_1800",
+       "date": "2026-12-25",
+       "what": "Separate the Dresden polygon, identical to the Saxon electorate in 1699 (only Saxony).",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "scotland",
+       "date": "2026-12-25",
+       "what": "Use the 1608 Scottish boundary through 1706 without its Ulster component. The generalised border misplaces Berwick.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],

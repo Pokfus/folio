@@ -34,6 +34,9 @@ const NBw = {}; new Function("window", fs.readFileSync(path.join(ROOT, "atlas/da
 const NBR = (NBw.ATLAS_CARD_NEIGHBOURS.layers || {})["past-states"] || {};
 const CARDS = require("./card-io.js").loadCards().cards.filter((c) => c.map && c.map.layer === "past-states");
 const byEntity = new Map(Object.entries(LAYER).map(([k, row]) => [row[0], { key: k, row }]));
+const unlinked = Object.keys(require("./atlas-build/unlinked-series.json").polities);
+check("card windows exclude every unlinked state, including Lorraine in 1700",
+  unlinked.includes("lorraine") && unlinked.every((key) => !byEntity.has("pol:" + key)));
 const rowOf = (c) => { const ids = (c.places || []).filter((id) => byEntity.has(id)); return ids.length === 1 ? byEntity.get(ids[0]) : null; };
 
 async function open(browser, base, id, o) {
