@@ -22527,7 +22527,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Shiloh": "1862",
 "Cowles_Foundation": "founded 1932",
 "Painted_Grey_Ware_culture": "c. 1100 – 500 BCE",
-"Northern_Black_Polished_Ware": "c. 700 – 200 BCE",
+"Northern_Black_Polished_Ware": "c. 600 – 200 BCE",
 "Freedmen's_Bureau": "1865–1872",
 "Battle_of_Perire": "c. 1208 BCE",
 "Harem_conspiracy": "c. 1153 BCE",
@@ -24956,7 +24956,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Brahmana": "c. 900 – 700 BCE",
 "Yajurveda": "c. 1200 – 800 BCE",
 "Atharvaveda": "c. 1200 – 1000 BCE",
-"Second_urbanisation": "c. 600 – 300 BCE"
+"Second_urbanisation": "c. 600 – 300 BCE",
+"Nanda_Empire": "c. 345 – 321 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31617,7 +31618,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Northern_Black_Polished_Ware": ["NBPW","Northern Black Polished ware","N.B.P. Ware"],
 "Punch-marked_coins": ["Punch-marked coin","punch-marked coinage","karshapana","kahapana"],
 "Shreni": ["shreni","Sreni","sreni","shrenis"],
-"Śramaṇa": ["Sramana","Shramana","sramana","sramanas","Samana"],
+"Śramaṇa": ["Sramana","Shramana","shramana","shramanas","sramana","sramanas","Samana"],
 "Great_Renunciation": ["Great Departure","great renunciation"],
 "Four_Noble_Truths": ["Four noble truths","four noble truths","Four Truths"],
 "Noble_Eightfold_Path": ["Eightfold Path","Noble Eightfold path","eightfold path"],
