@@ -22526,7 +22526,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Fort_Donelson": "1862",
 "Battle_of_Shiloh": "1862",
 "Cowles_Foundation": "founded 1932",
-"Painted_Grey_Ware_culture": "c. 1200 – 600 BCE",
+"Painted_Grey_Ware_culture": "c. 1100 – 500 BCE",
 "Northern_Black_Polished_Ware": "c. 700 – 200 BCE",
 "Freedmen's_Bureau": "1865–1872",
 "Battle_of_Perire": "c. 1208 BCE",
@@ -24945,7 +24945,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ochre_Coloured_Pottery_culture": "c. 2600–1200 BCE",
 "Ancestral_North_Indians": "2nd millennium BCE",
 "Indo-Aryan_languages": "from c. 1500 BCE",
-"South_Indian_megaliths": "c. 1200 – 300 BCE"
+"South_Indian_megaliths": "c. 1200 – 300 BCE",
+"Later_Vedic_period": "c. 1000 – 500 BCE",
+"Shyama_ayas": "c. 1200 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
