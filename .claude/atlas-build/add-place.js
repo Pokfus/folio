@@ -26,7 +26,19 @@ const DRY = argv.includes("--dry"), REPLACE = argv.includes("--replace");
 const die = (m) => { console.error("add-place: " + m); process.exit(1); };
 
 /* the taxonomy's tops, as migrate-places.js maps them (the one table; required from there so the two cannot drift) */
-const TOPS = require(path.join(ROOT, ".claude", "migrate-places.js")).TOPS;
+const { TOPS, kindOf } = require(path.join(ROOT, ".claude", "migrate-places.js"));
+
+// Q1048835 (political territorial entity) is shared by region and polity.
+// Swiss cities inherit it through municipality. Accept a settlement only when
+// the migration independently picks that kind and no other entity top matches.
+function entityConflict(cache, classes, kind) {
+  const reached = new Set(classes.flatMap(c => [c, ...(cache.classes[c]?.tops || [])]));
+  const settlement = ["city", "town"].includes(kind) && kindOf(cache, classes)?.kind === kind;
+  return TOPS.some(([k, , tops]) => (k === "people" || k === "polity") &&
+    tops.some(t => reached.has(t) && !(settlement && t === "Q1048835" && !classes.includes(t))));
+}
+module.exports = { entityConflict };
+if (require.main !== module) return;
 
 const spec = B.loadSpec(); spec.rows = spec.rows || {};
 const cache = B.loadCache(); cache.items = cache.items || {}; cache.classes = cache.classes || {};
@@ -72,7 +84,7 @@ const given = TOPS.filter(([, , tops]) => tops.some((t) => reached.has(t))).map(
 const classText = classes.map((c) => c + (cache.classes[c] && cache.classes[c].label ? " (" + cache.classes[c].label + ")" : "")).join(", ") || "none";
 if (!given.length) die(qid + " (" + (label || title) + ") has no class the taxonomy maps — classes: " + classText + "; refused rather than guessed");
 if (!given.some((g) => g.split("/")[0] === kind)) die(qid + " (" + (label || title) + ") is not a " + kind + " by its classes (" + classText + " → " + given.join(", ") + "); refused");
-if (given.some((g) => g.startsWith("polity") || g.startsWith("people"))) die(qid + " is a state or a people (" + classText + "): a polity is an entity of the history file, linked through polity-spec.json, not a place row");
+if (entityConflict(cache, classes, kind)) die(qid + " is a state or a people (" + classText + "): a polity is an entity of the history file, linked through polity-spec.json, not a place row");
 const name = flag("--name") || title || label;
 if (!name) die("the item has no English title or label; pass --name");
 const sub = flag("--sub") || (given.find((g) => g.startsWith(kind + "/")) || "").split("/")[1] || "";

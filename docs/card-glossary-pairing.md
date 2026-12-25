@@ -23,7 +23,7 @@ Two things follow from that:
 - **The term is written cited, at the `GLOSS_SRC_TARGET` bar (2 sources with in-text markers).** The card's
   research is already open on the desk; writing the term from it costs a fraction of what coming back later
   costs. This is how the glossary pass stayed at 401/401 while sixty-eight new Palaeolithic terms were added.
-- **The description obeys the glossary's own rules, not the card's.** Three sentences, impartial,
+- **The description obeys the glossary's own rules, not the card's.** Up to five sentences, impartial,
   deck-agnostic, self-contained — a gloss popup is shared across every deck, so it must not be written as a
   companion to the card that prompted it. In particular it must not say "as this card explains" or define
   the term by contrast with a sibling term.

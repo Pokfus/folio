@@ -8,9 +8,10 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-25","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":165,"site":442,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-25","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":138,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":165,"site":442,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
+["pl:q64156","Arbon","city",0,64156,0,[9.4333,47.5167],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1,[-15,null]],
 ["pl:q186040","Ayodhya","city",0,186040,0,[82.2044,26.7992],0,1],
 ["pl:q290097","Baiae","city",0,290097,0,[14.0697,40.8167],0,1,[-330,null]],

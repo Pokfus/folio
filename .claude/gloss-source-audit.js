@@ -9,7 +9,7 @@
 //
 // Two states, not the cards' three: a term has met the bar or it has not. There is no `sourcesBlocked`
 // equivalent on a term — the cards needed one because five qualifying works for one card is a research
-// finding worth recording, and two for a three-sentence description is not. A term that genuinely cannot
+// finding worth recording, and two for a glossary description is not. A term that genuinely cannot
 // reach two belongs in the batch log in docs/glossary-citation-plan.md, in prose.
 //
 // It also reports the majority-open rule, which the plan holds this pass to exactly as the card pass is
@@ -55,7 +55,7 @@ const rows = Object.keys(GLOSS)
     const pay = src.filter((s) => /\[Paywalled\]/.test(s)).length;
     const want = markersOf(GLOSS[slug]);
     const drift = Object.keys(TRANS).filter((lang) => TRANS[lang][slug] !== undefined && markersOf(TRANS[lang][slug]) !== want);
-    return { slug, n: src.length, open, pay, tags: (TAGS[slug] || []).join(" · "), met: src.length >= TARGET,
+    return { slug, issues: require("./gloss-prose").inspect(GLOSS[slug], src).issues, n: src.length, open, pay, tags: (TAGS[slug] || []).join(" · "), met: src.length >= TARGET,
              marks: want ? want.split(",").length : 0, drift };
   })
   .sort((a, b) => a.n - b.n || a.slug.localeCompare(b.slug));
@@ -101,3 +101,7 @@ if (drifted.length) {
 if (short.length) { console.log("BELOW THE BAR (" + short.length + ")"); show(short); console.log(""); }
 if (process.argv.includes("--all") && met.length) { console.log("AT THE BAR (" + met.length + ")"); show(met); console.log(""); }
 else if (met.length) console.log("(" + met.length + " term" + (met.length === 1 ? "" : "s") + " at the bar — pass --all to list them)");
+
+const flagged = rows.filter(r => r.issues.length);
+console.log("\nSentence and citation checks: " + flagged.length + " terms with findings (use --issues for details)");
+if (process.argv.includes("--issues")) for (const r of flagged) console.log(r.slug, r.issues.join(", "));
