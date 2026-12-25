@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**25 December 2026 · Folio 1.2163 · ongoing.** All 16,725 live terms screened. **10 fully reviewed (0.060%)**, including one new term. 16,715 remain. The pilot is complete. Archaeology batch 001 is open, 1 of 38 complete. A link check alone has been logged for Dipylon Gate.
+**25 December 2026 · Folio 1.2164 · ongoing.** All 16,725 live terms screened. **10 fully reviewed (0.060%)**, including one new term. 16,715 remain. The pilot is complete. Archaeology batch 001 is open, 1 of 38 complete. A link check alone has been logged for Dipylon Gate.
 
 ## Resume here
 
@@ -28,7 +28,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 ### Review workflow
 
 1. Read CLAUDE.md and the indexed authoring, sources, media, pairing and Atlas rules. Load the complete data through `.claude/gloss-io.js` and `.claude/card-io.js`. Empty eager descriptions are intentional. Read the actual prose, notes, metadata and related entries before editing. Search the code and data for aliases, manual links, suppressed links, variants and competing senses.
-2. Identify the subject, period, defining characteristics, mechanism and significance. Verify each claim against the relevant passages. Check chronology, places, measurements and uncertainty across the site. Keep excellent prose where it works. Write up to five sentences, normally 90–110 rendered words. Support every sentence with markers and every term with at least two suitable works. Raise a genuine space problem here before changing the limit. No pilot entry required an exception.
+2. Identify the subject, period, defining characteristics, mechanism and significance. Verify each claim against the relevant passages. Check chronology, places, measurements and uncertainty across the site. Keep excellent prose where it works. Write up to five sentences, normally 100–120 rendered words. Support every sentence with markers and every term with at least two suitable works. Raise a genuine space problem here before changing the limit. No pilot entry required an exception.
 3. Inspect media visually, including at popup size. Check existing card assets first. Follow the established authoring helpers. Preserve unedited fields. Keep stable slugs. Rebuild generated Wikipedia and geography data with their own tools. Use the reviewed input or fix the upstream registry for eligible locations. Never edit generated output.
 4. Check the actual reader path on desktop and phone, including search, other entry points, keyboard and scrolling, images, footnotes, maps, controls, navigation, themes and accessibility. Run the tests below, inspect the diff for unrelated loss and complete the review records. Record disagreements, blocked sources and work deferred even if the prose is improved.
 
@@ -39,7 +39,7 @@ The baseline is the complete data at `716a53aaa`, inventoried before editing in 
 | Measure | Baseline | After pilot and Arbon |
 |---|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 |
-| Words in range / short / long | 16,340 / 239 / 145 | 16,343 / 238 / 144 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 |
 | Two / three sentences | 3 / 16,680 | 2 / 16,675 |
 | Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 |
@@ -63,11 +63,17 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 505 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
 * **Atlas and images.** 820 place candidates lacked a window, now 819, plus 807 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 3,153 under a conservative first-tag test.
 
+## Word range change · 25 December 2026
+
+The current standard is **100–120 rendered words inclusive**, still at most five sentences. Both columns above use the new range. The original baseline had 16,340 entries in the former range, 239 short and 145 long. The shift in outstanding work reflects the new standard. Keep the existing queues and assess each entry individually. Ramayana and Su Qin are the two entries over 120 words.
+
+All ten reviewed entries were below 100 words. Each has been revised against the cited passages, including the comparison of moving clocks, the full set of rules in the Discourse, the 29.5-day lunar phase cycle and the sample of 39 cattle teeth at Arbon. The two writing helpers warn on out-of-range prose. The audit requires a term to be in range for sign-off. Source-only and metadata edits can still proceed without rewriting unrelated prose.
+
 ## Review log
 
 ### Mixed pilot · complete
 
-Eight existing descriptions substantially revised, one new answer term, none retained unchanged. Eight use five sentences and one uses four. All have 90–99 words. The 20 original citations became 31. Six works were replaced within their respective entries, 11 citations added net and two further source links changed from XML to readable full text. All 28 distinct final destinations opened and were inspected. No old URL was declared dead on the strength of a blocked request. The retired NASA fact sheet returned 503 and the retired Wiley route 403. Eight Wikipedia articles matched. Totality redirects to the solar event only, so the broader term deliberately has no tile.
+Eight existing descriptions substantially revised, one new answer term, none retained unchanged. Eight use five sentences and one uses four. All now have 101–111 words. The 20 original citations became 31. Six works were replaced within their respective entries, 11 citations added net and two further source links changed from XML to readable full text. All 28 distinct final destinations opened and were inspected. No old URL was declared dead on the strength of a blocked request. The retired NASA fact sheet returned 503 and the retired Wiley route 403. Eight Wikipedia articles matched. Totality redirects to the solar event only, so the broader term deliberately has no tile.
 
 * **Light-year.** The previous claim put the other naked-eye stars hundreds to thousands of light-years away. Sirius is only 8.6 light-years away. The revision uses it to explain why distance also tells us how far back we see. The related card now specifies 365.25 days instead of any Julian calendar year.
 * **Moon.** A permanently fixed view gave way to nearly the same face. The card explains how libration reveals the edges of the far side and distinguishes an extremely thin atmosphere from a complete absence of air. The 27.3-day orbit and 29.5-day phase cycle are distinct. Capitalisation now prevents Saturn’s moons linking to Earth’s Moon.
@@ -81,7 +87,7 @@ Five images added, none replaced, two existing metadata sets improved, one statu
 
 ### Archaeology 001 · in progress
 
-**Arbon** went from 39 to 95 words, one to three sources and two to five sentences. The new text distinguishes the Swiss town from the excavated village, explains how tree rings dated the houses and how teeth reveal seasonal grazing. The cited paper supports the paired-yoke claim in Yoke. Dating the town itself to the occupation of that village would mislead. Added one aerial photograph, city and geography tags, one pin and one window. No dates, aliases or cards changed. No windows removed or corrected.
+**Arbon** went from 39 to 101 words, one to three sources and two to five sentences. The new text distinguishes the Swiss town from the excavated village, explains how tree rings dated the houses and how teeth reveal seasonal grazing. The cited paper supports the paired-yoke claim in Yoke. Dating the town itself to the occupation of that village would mislead. Added one aerial photograph, city and geography tags, one pin and one window. No dates, aliases or cards changed. No windows removed or corrected.
 
 The first place lookup rejected a living Swiss city because the broad territorial class also occurs under polity. The helper now accepts the inherited shared class only where the migration selects the same settlement kind and no other entity classification blocks it. The generator and tests retain the rule for actual states and peoples. Both reviewed points open at the engine's default zoom 4, useful for continental orientation. Local detail requires zooming.
 

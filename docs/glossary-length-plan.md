@@ -1,4 +1,4 @@
-# Glossary length plan — every description at 100 words (±10%)
+# Glossary length plan — 100–120 rendered words per description
 
 **Opened Aug 2026, on request:** *"Although all glosses are currently three sentences, they vary widely in
 length. I want each to be 100 words with a 10% margin. Plan batches to convert the current glosses to that
@@ -11,7 +11,7 @@ ships.
 
 ## The bar
 
-**90–110 words**, counted on the rendered prose of the ENGLISH description: tags stripped, footnote markers
+**100–120 words**, counted on the rendered prose of the ENGLISH description: tags stripped, footnote markers
 stripped, entities resolved, and — as on a card — **an imperial conversion not counted**. That last is the
 house rule already written down in CLAUDE.md, and it matters here more than anywhere: a country term states
 an area, and often a height and a length too, at three words of conversion each, so counting them would hold
@@ -19,14 +19,14 @@ the glossary to a tighter PROSE budget than the cards for no reason but its subj
 `.claude/gloss-length.js` is the measure, and it is the only measure — do not count by eye, and do not count
 the HTML.
 
-The current rule supersedes the sentence counts in the historical batch notes.
+The current word range and sentence limit supersede the historical batch notes. See [the live audit](glossary-audit.md) for current counts and assignments.
 
 - **Up to five sentences.** Keep three where they read naturally. Split overloaded sentences and cite
   each resulting claim. Never pad a description. Raise a genuine word-budget problem for discussion.
 - **Still impartial, deck-agnostic and self-contained.** Every rule in CLAUDE.md's "Add a glossary term"
   section stands. A term padded to length with a comparison to a sibling term has been made worse, not
   longer.
-- **Still cited, and still at `GLOSS_SRC_TARGET`.** All 477 terms are at the bar today. A sentence that
+- **Still cited, and still at `GLOSS_SRC_TARGET`.** A sentence that
   grows past what its marked source states needs a new source or a smaller claim — **the length is not a
   licence to assert more than the citations carry.** This is the single most likely way for the pass to do
   damage, and it is the thing to check on every term.
@@ -69,7 +69,7 @@ Cut those first, before touching a claim. If the term is still over after the pa
 *definitions*, which is exactly the class G8 found the literature does not pay for. **Do not pad them from
 memory.** What a definitional term can honestly gain is the material the pass already has sources for: a
 date range, a type site, the scheme it belongs to, the discipline's own statement of scope. If a term
-cannot reach 90 words on what its sources bear out, **leave it short, record it here, and say so** — an
+cannot reach 100 words on what its sources bear out, **leave it short, record it here, and say so** — an
 under-length term is a known gap; an invented sentence is a lie in a study tool.
 
 ## Batches
@@ -103,7 +103,7 @@ Roughly 35–70 terms a batch; L1–L4 are the big formulaic ones and can go fas
 3. Rewrite in place, keeping within five sentences and leaving every footnote marker on the claim it belongs to. **A marker
    whose sentence was cut has to move or go** — a marker pointing at a claim that is no longer there is the
    `wh-098` failure, and the audit cannot see it.
-4. Re-measure. 90–110 or it does not ship.
+4. Re-measure against the 100–120 word range. Record any unresolved exception in the audit register.
 5. `node .claude/add-sources.js` for the prose (it writes the English description), then
    `node .claude/gloss-source-audit.js` to confirm the citation standing did not move.
 6. **English only, while `MULTILANG` is false.** The nine translations keep their current text; when
@@ -820,11 +820,11 @@ to 110 (`Y-chromosomal_Adam`), and **every one of the eighteen kinds is 0 outsid
 (11), `animal` (10), `people` (6), `practice` (6), `culture` (5), `event` (4), `building` (2) and the
 four singletons `landform`, `plant`, `institution` and `theory`. Nothing is over and nothing is under.
 
-**What keeps it true is the rule, not the measure.** A new glossary term ships at 90–110 words, three
-sentences, cited at the `GLOSS_SRC_TARGET` bar — the same way the citation pass stayed at 477/477
-through sixty-eight new terms. `node .claude/gloss-length.js` is the check to run after any batch of new
-terms or any prose correction; `--over` / `--under` / `--tag=<kind>` / `--list` narrow it. **Re-run it
-after `add-sources.js` and after `add-glossary.js`**, since both write prose and neither measures it.
+**Current authoring rule.** A new glossary term uses 100–120 rendered words in up to five
+sentences, each cited, with at least two suitable works overall. Both `add-sources.js` and
+`add-glossary.js` warn when edited prose falls outside this range. Recheck the whole glossary with
+`node .claude/gloss-length.js` after a batch. Use `--over`, `--under`, `--tag=<kind>` or `--list`
+to inspect individual counts.
 
 **The seven checks the ten batches made standing**, in the order they pay: run the whole-corpus split
 audit BEFORE drafting (L8); grep the batch's terms against each other for long shared runs (L9), and

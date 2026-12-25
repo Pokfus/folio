@@ -1,7 +1,7 @@
 "use strict";
 const assert = require("node:assert/strict");
 const { inspect, check } = require("./gloss-prose");
-const { words } = require("./gloss-length");
+const { words, lengthIssue } = require("./gloss-length");
 const fn = n => '<sup class="fn" data-fn="' + n + '"></sup>';
 const refs = ["one", "two"];
 const sample = [
@@ -25,4 +25,8 @@ assert.throws(() => check("bad", "Test." + fn(0) + fn(3), refs), /badRef, unused
 assert.throws(() => check("bad", 'Test.<sup class="fn" data-fn="x"></sup>', refs), /malformed/);
 assert.throws(() => check("short", "Test." + fn(1), ["one"]), /fewSources/);
 assert.equal(words("A <i>road</i> of 8 kilometres (5 miles)." + fn(2)), 5);
+for (const [n, expected] of [[99, "short"], [100, null], [120, null], [121, "long"]]) {
+  const html = "word ".repeat(n - 2) + "<b>8 kilometres</b> (5 miles)." + fn(1);
+  assert.equal(lengthIssue(words(html)), expected);
+}
 console.log("Glossary prose checks passed");

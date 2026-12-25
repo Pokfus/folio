@@ -2975,22 +2975,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
 - `docs/card-glossary-pairing.md` — the rule that **a new card ships with a glossary entry for its own answer term**,
   and the backfill plan for the 77 of 119 shipped cards that have none. Its P9/P10 (the ten Ancient Greece terms) come
   first. Not part of the site.
-- `docs/glossary-length-plan.md` — **every glossary description at 100 words (±10%)**, on request (Aug 2026): the
-  bar, the measured baseline, the eleven batches, the per-term workflow and the batch log. **L0 (the tooling)
-  L1–L10 and the L-audit have ALL SHIPPED — **THE PASS IS COMPLETE: EVERY term is inside the bar, and
-  every kind of term is 0 outside it.** It closed at 477 of 477, over the 197 countries, L5's caves,
-  type sites, continents, oceans and regions, L6's people (the 45 US presidents plus nine antiquarians,
-  archaeologists and a poet), L7's periods and stone industries, L8's taxa, fossils and animals, L9's
-  tools, artworks, cultures and peoples, and L10's concepts with the four singleton kinds.
+- `docs/glossary-length-plan.md` — **100–120 rendered words per glossary description**. The first
+  length pass closed at 477 terms under the previous range. See `docs/glossary-audit.md` for current coverage.
   **`node .claude/gloss-length.js` is the measure and the place to read the figures** — the count, the
   mean and the range — rather than quoting any of them here, with `--over` / `--under` / `--tag=<kind>`
-  / `--list`. **What keeps it true is the rule, not the
-  measure**: a new term ships at 90–110 words, up to five sentences, cited at the bar, exactly as it ships with its
-  citations — so **re-run `gloss-length.js` after `add-sources.js` and after `add-glossary.js`**, since both
-  write prose and neither measures it. Three things the bar does not
-  change and which the pass must not quietly relax: up to five sentences, still impartial and
-  self-contained, and **still no claim past what the citations carry** — a term padded to length is the one way
-  this pass can do real damage. Two rules L1 established and the later batches should just apply:
+  / `--list`. Keep each entry impartial, self-contained and supported throughout, with up to five
+  sentences. Re-run the measure after editing prose through `add-sources.js` or `add-glossary.js`.
+  Two rules from the original pass still apply. In counting the prose,
   **an imperial conversion does not count** (`gloss-length.js` strips it, exactly as `add-card.js` does — the
   measure counted them at first, which held the glossary to a tighter prose budget than the cards for no reason
   but its subject matter), and **the border list is the first thing to cut** on a country term, worth 9–13 words

@@ -333,7 +333,7 @@ Berlin and its record states Munich, so the caption follows the record.
 
 Unchanged, and this pass does not relax them:
 
-- **up to five sentences, 90–110 words** (`gloss-length.js`);
+- **up to five sentences, 100–120 words** (`gloss-length.js`);
 - **at least two citations**, each ending in an openable URL, each pointed at by an empty
   `<sup class="fn">` marker (`add-glossary.js` refuses less);
 - **at least three tags**, reusing the established vocabulary;

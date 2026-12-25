@@ -60527,7 +60527,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               '<button type="button" class="af-src-toggle" data-src-toggle="glossdesc"><span class="afs-chev">&#9656;</span> HTML source</button>' +
               '<textarea class="af-src" data-src-for="glossdesc" spellcheck="false" hidden></textarea></div>' +
             (gEn
-              ? '<div class="admin-field-note">Use up to five sentences and aim for 90–110 words. Cite each sentence with a footnote and use at least two sources overall. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
+              ? '<div class="admin-field-note">Use up to five sentences and aim for 100–120 words. Cite each sentence with a footnote and use at least two sources overall. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
                 '<label class="admin-field"><span class="af-label">aliases</span><input class="af-input" id="adminGlossAliases" type="text" spellcheck="false" placeholder="e.g. culture heroes, divine ancestors" /></label>' +
                 '<div class="admin-field-note">Comma-separated alternative spellings in card backgrounds that open this same popup. Plural forms (e.g. dragons for dragon) are linked automatically.</div>' +
                 '<label class="admin-field"><span class="af-label">tags</span><input class="af-input" id="adminGlossTags" type="text" spellcheck="false" placeholder="e.g. person, ruler, han dynasty" /></label>' +

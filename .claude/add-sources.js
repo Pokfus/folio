@@ -173,6 +173,7 @@ if (batch.glossary && Object.keys(batch.glossary).length) {
     const unused = src.map((_, i) => i + 1).filter((n) => marks.indexOf(n) < 0);
     if (unused.length) die("term " + slug + ": source " + unused.join(", ") + " is never referenced from the description. Every citation is a footnote to a specific claim — add a marker, or drop the source.");
     require("./gloss-prose").check(slug, desc, src);
+    if (desc !== GLOSS[slug]) require("./gloss-length").warnLength(slug, desc);
     SOURCES[slug] = src;
     if (typeof u.description === "string") GLOSS[slug] = u.description;
     slugs.push(slug);

@@ -82,8 +82,8 @@ name, figure, quote, DOI, URL, page number or author first name (read names off 
 - **undatable**: required (true/false) when difficulty ≤ 2 and tag 1 is concept/practice/object/people/
   technology/place/animal/…: say whether the term is located at a time.
 - **glossary**: the entry in cur/<id>.json must agree with the new card (dates, figures, claims). If it
-  contradicts the card or carries an unsourced claim, draft a corrected entry: description EXACTLY 3
-  sentences, 90–110 words, each ending in an explicit marker, impartial, self-contained, never mentioning
+  contradicts the card or carries an unsourced claim, draft a corrected entry: description up to five
+  sentences, 100–120 words, each ending in an explicit marker, impartial, self-contained, never mentioning
   a card or a sibling term; ≥ 2 sources (same rules; may reuse card sources); keep slug, tags, aliases,
   image unless wrong. If it is fine, `"glossary": null`.
 

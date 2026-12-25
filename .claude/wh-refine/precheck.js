@@ -64,8 +64,9 @@ ev.forEach((e) => {
 /* 4. glossary draft */
 const g = out.glossary;
 if (g) {
-  const w = require("../gloss-length").words(g.description);
-  if (w < 90 || w > 110) fail("glossary description " + w + " words (90–110)");
+  const { words, lengthIssue, LO, HI } = require("../gloss-length");
+  const w = words(g.description);
+  if (lengthIssue(w)) fail(`glossary description ${w} words (${LO}–${HI})`);
   try { require("../gloss-prose").check(g.slug, g.description, g.sources || []); }
   catch (e) { fail(e.message); }
   if (!g.slug) fail("glossary has no slug");

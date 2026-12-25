@@ -94,6 +94,7 @@ if (e.delete) {
   if (isNew || e.description !== GLOSS[e.slug] || "sources" in e) {
     const sources = "sources" in e ? e.sources : SOURCES[e.slug];
     require("./gloss-prose").check(e.slug, e.description, sources || [], !isNew && e.skipSources);
+    if (isNew || e.description !== GLOSS[e.slug]) require("./gloss-length").warnLength(e.slug, e.description);
   }
   if (isNew && REQUIRE_TRANSLATIONS && !e.skipTranslations) {
     const tr = e.translations || {};

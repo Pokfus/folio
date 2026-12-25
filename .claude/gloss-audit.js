@@ -2,7 +2,7 @@
 /* Offline, never shipped. See docs/glossary-audit.md for the schema and review workflow. */
 "use strict";
 const fs = require("node:fs"), path = require("node:path"), crypto = require("node:crypto");
-const { words, LO, HI } = require("./gloss-length");
+const { words, lengthIssue } = require("./gloss-length");
 const { inspect } = require("./gloss-prose");
 const { locationClass, PLACE_TAGS } = require("./atlas-build/build-glossary-places");
 const file = path.join(__dirname, "gloss-audit.jsonl");
@@ -112,7 +112,8 @@ function screen(k) {
   const date = w.GLOSSARY_DATES[k], im = w.GLOSSARY_IMAGES[k], win = windows[k], cls = locationClass(tags);
   const { count, issues } = inspect(G[k], src), n = words(G[k]);
   const flag = (test, name) => { if (test) issues.push(name); };
-  flag(n < LO, "short"); flag(n > HI, "long");
+  const length = lengthIssue(n);
+  if (length) issues.push(length);
   const urls = src.map(s => s.match(/https?:\/\/[^\s<>"]+/)?.[0].replace(/\.$/,""));
   flag(urls.some(u => !u || !URL.canParse(u) || !u.startsWith("https://") || /(?:wikipedia\.org|cia\.gov\/the-world-factbook|hal\.science)|^https:\/\/[^/]+\/?$/.test(u)), "checkURL");
   flag(new Set(urls.filter(Boolean)).size < urls.filter(Boolean).length, "duplicateURL");
