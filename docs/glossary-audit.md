@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2275 · ongoing.** All 16,730 terms screened. **910 fully reviewed (5.439%)**, 108 blocked (0.646%) and 15,712 screened only (93.915%). Of the 15,820 unfinished terms, two investigations belong to archaeology 001 and 106 to archaeology 002–005. No records remain in the research state.
+**26 December 2026 · Folio 1.2276 · ongoing.** All 16,730 terms screened. **910 fully reviewed (5.439%)**, 108 blocked (0.646%) and 15,712 screened only (93.915%). Of the 15,820 unfinished terms, two investigations belong to archaeology 001 and 106 to archaeology 002–005. No records remain in the research state.
 
 ## Resume here
 
@@ -36,7 +36,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2274 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2276 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,999 / 6,729 / 2 |
@@ -44,9 +44,9 @@ The baseline is the complete data at `716a53aaa`, inventoried before editing in 
 | Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,669 |
 | Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,035 / 0 |
 | With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,468 / 12,262 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,939 / 13,791 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,082 |
-| Both image and window | 1,212 | 1,213 | 1,236 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,932 / 13,798 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,075 |
+| Both image and window | 1,212 | 1,213 | 1,230 |
 | No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
@@ -430,6 +430,8 @@ Imagery references in this pass give zoom, row and column in [Esri World Imagery
 **Mycenae and the remaining archaeology 002 leads.** The short and long approaches distinguish Aegisthus and Clytemnestra even where a window rounds to the same centre as the gate. Both tombs passed the reader checks. Keep the Lions masonry chronology open. For Noguni B obtain Okinawa Prefectural Board of Education report 57. The Acropolis property line cannot establish the extent of the Pelargikon. The two British frontier surveys do not furnish a single provincial boundary. See the individual records for the conflicting Cretan positions and the other survey leads.
 
 **Archaeology 003.** All outstanding records now include the follow-up. For Daegok-ri use the southern symbol on WHC 222346. For El Castillo consult p. 9 of WHC 101175. The two OS grid references for Durrington lie almost due east–west, while Woodhenge is south. The Boncuklu archive expressly excludes its images from the recent paper’s licence. The connected heritage polygons at Anyang do not trace the excavated city walls.
+
+**Seven Atlas windows withdrawn in 1.2276.** The offline exclusions cover Amaravati, the Great Bath, the Labyrinth at Hawara, MMA 507, Templo Mayor, Tomb 100 and the Toumba building. All seven stay blocked. Check the original locators before reinstatement. The distinct Lefkandi registry pin currently falls within the roofed Toumba footprint. Compare gr-116 and gr-117 together before changing this shared row. Only the seven expected window removals and matching review fingerprints changed in the register.
 
 #### Continuation prompt
 

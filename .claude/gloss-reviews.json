@@ -21753,7 +21753,7 @@
   },
   "Amaravati_Stupa": {
     "reviewedOn": "2026-12-26",
-    "digest": "b853353d9cc8b2f2083f",
+    "digest": "d387d6a413cddbd1fceb",
     "cardDigest": "546d49a8bb3bf3b7b2bb",
     "status": "blocked",
     "action": "improved",
@@ -21767,15 +21767,15 @@
     "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin. Esri World Imagery 15/14853/23698 shows a ring west of the museum grounds. At 17/59414/94792 its centre is near pixel (233,245), approximately 80.3565 E, 16.5758 N. Checked the masonry ring at 18/118829/189585. The in-804 point projects to (116,35) in 17/59415/94793, about 165 m east-southeast of the ring by the museum. Its rounded window falls even further south. Pleiades 49855 places a settlement far outside this precinct.",
+    "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin. Esri World Imagery 15/14853/23698 shows a ring west of the museum grounds. At 17/59414/94792 its centre is near pixel (233,245), approximately 80.3565 E, 16.5758 N. Checked the masonry ring at 18/118829/189585. The in-804 point projects to (116,35) in 17/59415/94793, about 165 m east-southeast of the ring by the museum. Its rounded window falls even further south. Pleiades 49855 places a settlement far outside this precinct. The in-804 point by the museum would mark a different feature even though its label says Amaravati Stupa. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Identify the ring against a registered survey of the mound and museum before moving in-804 or its derived frame. The article repeats the card point."
+      "Register the drum on an independently controlled N-AP-54 plan and reconcile the in-804 locator before restoring a window."
     ],
     "history": [
       {
@@ -21830,6 +21830,33 @@
         "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin.",
         "issues": [
           "The 1882 survey establishes the relative position. Confirm the modern in-804 point against a georeferenced plan of N-AP-54 before signing off."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b853353d9cc8b2f2083f",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin. Esri World Imagery 15/14853/23698 shows a ring west of the museum grounds. At 17/59414/94792 its centre is near pixel (233,245), approximately 80.3565 E, 16.5758 N. Checked the masonry ring at 18/118829/189585. The in-804 point projects to (116,35) in 17/59415/94793, about 165 m east-southeast of the ring by the museum. Its rounded window falls even further south. Pleiades 49855 places a settlement far outside this precinct.",
+        "issues": [
+          "Identify the ring against a registered survey of the mound and museum before moving in-804 or its derived frame. The article repeats the card point."
         ]
       }
     ]
@@ -22213,9 +22240,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity. Follow-up. Inspected Oxford’s Map of Cemeteries (https://lefkandi.classics.ox.ac.uk/cemeteries.html). It shows Toumba west of Palia Perivolia and Skoubris farther north. Its modern property lines do not furnish geographic coordinates. The text places the cemeteries on the low hill north of the harbour, about 500 m from Xeropolis.",
+    "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity. Follow-up. Inspected Oxford’s Map of Cemeteries (https://lefkandi.classics.ox.ac.uk/cemeteries.html). It shows Toumba west of Palia Perivolia and Skoubris farther north. Its modern property lines do not furnish geographic coordinates. The text places the cemeteries on the low hill north of the harbour, about 500 m from Xeropolis. Pleiades 176836030 gives the Toumba footprint around 23.67255–23.67312 E, 38.41308–38.41333 N. The long roof across Esri tiles 18/100733/148309–10 agrees with that orientation. The raw Q634655 point at 23.6728 E, 38.4132 N falls inside the hall, while the coarse position of Xeropolis in Pleiades 540909 is to the east. The term covers the settlement and cemeteries. The pin is a named registry link also used by cards, so suppressing a card coordinate cannot correct it. Both layouts showed the existing site pin.",
     "issues": [
-      "Check Q634655 (23.673 E, 38.413 N) against a georeferenced plan of Xeropolis, the village and Toumba before sign-off."
+      "Compare the settlement and cemetery limits on a joint survey before deciding whether the shared Q634655 pin should move. Check gr-116 and gr-117 together."
     ],
     "history": [
       {
@@ -22241,6 +22268,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity.",
+        "issues": [
+          "Check Q634655 (23.673 E, 38.413 N) against a georeferenced plan of Xeropolis, the village and Toumba before sign-off."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a93604ddb1bb28e4a5b1",
+        "cardDigest": "e45b1d4d964ddf46857c",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity. Follow-up. Inspected Oxford’s Map of Cemeteries (https://lefkandi.classics.ox.ac.uk/cemeteries.html). It shows Toumba west of Palia Perivolia and Skoubris farther north. Its modern property lines do not furnish geographic coordinates. The text places the cemeteries on the low hill north of the harbour, about 500 m from Xeropolis.",
         "issues": [
           "Check Q634655 (23.673 E, 38.413 N) against a georeferenced plan of Xeropolis, the village and Toumba before sign-off."
         ]
@@ -25709,7 +25763,7 @@
   },
   "Great_Bath,_Mohenjo-daro": {
     "reviewedOn": "2026-12-26",
-    "digest": "522c51f2ed253292492e",
+    "digest": "df02c1a77ee009bc4e1a",
     "cardDigest": "8b69d3ff4fe6130f3f91",
     "status": "blocked",
     "action": "improved",
@@ -25723,15 +25777,15 @@
     "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the tank section in Mackay with Marshall and Kenoyer’s interpretation. The heading covers the urban phase on in-010. Confirmed the Great Bath redirect and Saqib Qayyum’s CC BY-SA 3.0 photograph. WHC 103320 is a 1:50,000 environs map. The card coordinates fall in the vicinity of the enclosed urban ruins west of the Indus. Marshall explicitly places the Great Bath west of the stupa in SD. Esri World Imagery at 68.139 E, 27.329 N shows open ground beside a road rather than the tank. The environs outline cannot establish the tank axis. Check in-010 separately.",
+    "notes": "Compared the tank section in Mackay with Marshall and Kenoyer’s interpretation. The heading covers the urban phase on in-010. Confirmed the Great Bath redirect and Saqib Qayyum’s CC BY-SA 3.0 photograph. WHC 103320 is a 1:50,000 environs map. The card coordinates fall in the vicinity of the enclosed urban ruins west of the Indus. Marshall explicitly places the Great Bath west of the stupa in SD. Esri World Imagery at 68.139 E, 27.329 N shows open ground beside a road rather than the tank. The environs outline cannot establish the tank axis. Check in-010 separately. The card labels its point Mohenjo-daro, and the 1:50,000 heritage map covers the wider city. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Check the SD area survey against the inherited coordinates at 68.139 E, 27.329 N. Distinguish the tank from the urban site."
+      "Find the tank west of the stupa on a registered SD excavation plan before restoring a dedicated window."
     ],
     "history": [
       {
@@ -25764,6 +25818,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Compared the tank section in Mackay with Marshall and Kenoyer’s interpretation. The heading covers the urban phase on in-010. Confirmed the Great Bath redirect and Saqib Qayyum’s CC BY-SA 3.0 photograph.",
+        "issues": [
+          "Check the SD area survey against the inherited coordinates at 68.139 E, 27.329 N. Distinguish the tank from the urban site."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "522c51f2ed253292492e",
+        "cardDigest": "8b69d3ff4fe6130f3f91",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the tank section in Mackay with Marshall and Kenoyer’s interpretation. The heading covers the urban phase on in-010. Confirmed the Great Bath redirect and Saqib Qayyum’s CC BY-SA 3.0 photograph. WHC 103320 is a 1:50,000 environs map. The card coordinates fall in the vicinity of the enclosed urban ruins west of the Indus. Marshall explicitly places the Great Bath west of the stupa in SD. Esri World Imagery at 68.139 E, 27.329 N shows open ground beside a road rather than the tank. The environs outline cannot establish the tank axis. Check in-010 separately.",
         "issues": [
           "Check the SD area survey against the inherited coordinates at 68.139 E, 27.329 N. Distinguish the tank from the urban site."
         ]
@@ -26621,7 +26702,7 @@
   },
   "Labyrinth_of_Egypt": {
     "reviewedOn": "2026-12-26",
-    "digest": "4ce077271179e19f1398",
+    "digest": "6a9a6453241450f8142c",
     "cardDigest": "fb86bcf472f2436922bb",
     "status": "blocked",
     "action": "improved",
@@ -26635,15 +26716,15 @@
     "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Read Blom-Böer on the remains against Petrie, Strabo and Herodotus. Confirmed the alternate article. The public domain Kircher print on eg-197 is explicitly an imagined plan.",
+    "notes": "Read Blom-Böer on the remains against Petrie, Strabo and Herodotus. Confirmed the alternate article. The public domain Kircher print on eg-197 is explicitly an imagined plan. The geophysical abstract doi:10.3997/1873-0604.2010004 places the complex south of the pyramid and gives 2 m between profiles and stations. It supplies no geographic origin for that grid. Esri imagery puts the rounded Hawara marker east of the canal. Kircher’s imaginary plan cannot align the grid. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Check the temple south of the pyramid against the Hawara excavation plan before accepting the window at 30.899 E, 29.274 N. The illustration supplies no survey control."
+      "Tie the VLF survey grid and Petrie’s temple plan to the pyramid and canal before restoring the Labyrinth window."
     ],
     "history": [
       {
@@ -26652,6 +26733,33 @@
         "cardDigest": "fb86bcf472f2436922bb",
         "status": "research",
         "notes": "Compare the German fragment study with the temple position on the Hawara plan and eg-197. Herodotus’ total includes rooms he did not enter. Check what he actually saw and distinguish Strabo’s report from evidence of administrative use."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4ce077271179e19f1398",
+        "cardDigest": "fb86bcf472f2436922bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Blom-Böer on the remains against Petrie, Strabo and Herodotus. Confirmed the alternate article. The public domain Kircher print on eg-197 is explicitly an imagined plan.",
+        "issues": [
+          "Check the temple south of the pyramid against the Hawara excavation plan before accepting the window at 30.899 E, 29.274 N. The illustration supplies no survey control."
+        ]
       }
     ]
   },
@@ -26903,7 +27011,7 @@
   },
   "MMA_507": {
     "reviewedOn": "2026-12-26",
-    "digest": "bab4e21282ed9e03043b",
+    "digest": "caab7e6b9931334f043a",
     "cardDigest": "fabdf22099670834d1bd",
     "status": "blocked",
     "action": "improved",
@@ -26917,15 +27025,15 @@
     "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Winlock’s siege reconstruction with the Met’s revised dating and the reported television hypothesis. Matched the public domain guard to accession 27.3.135 on eg-158.",
+    "notes": "Compared Winlock’s siege reconstruction with the Met’s revised dating and the reported television hypothesis. Matched the public domain guard to accession 27.3.135 on eg-158. Stupko-Lubczynska (doi:10.37343/uw.2083-537X.PAM34.3.03), p. 81 fig. 1, shows MMA 507 between 506 and the west side of TT 311’s court, with MMA 509 to the east. Note 27 places 505–507 after Mentuhotep II. This bears on the early Twelfth Dynasty dating of the tombs, not necessarily the deaths. The drawing has orientation and scale but no geographic grid. The Met’s 27.3.135 confirms the specific find context. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Confirm the specific entrance beside Khety on a surveyed Theban plan. Deir el-Bahari at 32.608 E, 25.738 N is insufficient."
+      "Register the labelled entrance west of Khety on a controlled plan. The eg-158 point names the whole Deir el-Bahari area."
     ],
     "history": [
       {
@@ -26934,6 +27042,33 @@
         "cardDigest": "fabdf22099670834d1bd",
         "status": "research",
         "notes": "The Met dates the wrist guard to Dynasty 12. Compare the linen evidence with the original siege interpretation and the much earlier television date before assigning a reign. Verify the tomb near Khety independently of eg-158’s Deir el-Bahari point."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bab4e21282ed9e03043b",
+        "cardDigest": "fabdf22099670834d1bd",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Winlock’s siege reconstruction with the Met’s revised dating and the reported television hypothesis. Matched the public domain guard to accession 27.3.135 on eg-158.",
+        "issues": [
+          "Confirm the specific entrance beside Khety on a surveyed Theban plan. Deir el-Bahari at 32.608 E, 25.738 N is insufficient."
+        ]
       }
     ]
   },
@@ -28197,7 +28332,7 @@
   },
   "Templo_Mayor": {
     "reviewedOn": "2026-12-26",
-    "digest": "8cb9fa9a78b0e30d29cb",
+    "digest": "900f10c9965e4f2a90cb",
     "cardDigest": null,
     "status": "blocked",
     "action": "improved",
@@ -28211,15 +28346,15 @@
     "imageChange": "omitted",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the twin shrines in Britannica with the project sequence and analysed offerings. Cross-checked the green obsidian against Sierra de las Navajas. No cleared view showing the shrines.",
+    "notes": "Compared the twin shrines in Britannica with the project sequence and analysed offerings. Cross-checked the green obsidian against Sierra de las Navajas. No cleared view showing the shrines. Traced the coordinate to wh-607 (Aztec religion), which names the temple in its locator. Esri imagery puts its -99.1328, 19.4333 inside the modern plaza. Britannica describes a site just off the plaza, consistent with the excavated platform to the northeast. WHC 128431 is a historic centre map and the Complex A fish study (doi:10.15366/archaeofauna2018.27.002) is about offerings. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Compare the window at 99.133 W, 19.433 N with the surveyed platform east of the main square. A city centre is insufficient."
+      "Find a controlled project plan of the platform and a cleared image explaining the successive temple stages. Review the wh-607 locator separately."
     ],
     "history": [
       {
@@ -28228,6 +28363,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "First address returned 403. The second account’s additional obsidian sources are distinct from construction phases. Verify each building campaign against the excavation project and the point against the twin shrines east of the main square."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8cb9fa9a78b0e30d29cb",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the twin shrines in Britannica with the project sequence and analysed offerings. Cross-checked the green obsidian against Sierra de las Navajas. No cleared view showing the shrines.",
+        "issues": [
+          "Compare the window at 99.133 W, 19.433 N with the surveyed platform east of the main square. A city centre is insufficient."
+        ]
       }
     ]
   },
@@ -28344,7 +28506,7 @@
   },
   "Tomb_100": {
     "reviewedOn": "2026-12-26",
-    "digest": "c966c3b33a9eb28596a5",
+    "digest": "c1db4562ffdcc08487d3",
     "cardDigest": "f4a8b33424927cf855fd",
     "status": "blocked",
     "action": "improved",
@@ -28358,15 +28520,15 @@
     "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked the expedition account against Green’s description and Friedman’s reading. Added the public domain 1902 copy from eg-037. Distinguished it from the original plaster.",
+    "notes": "Checked the expedition account against Green’s description and Friedman’s reading. Added the public domain 1902 copy from eg-037. Distinguished it from the original plaster. Pleiades 786037 is Nekhen at 32.779728 E, 25.097743 N. The close match to the eg-037 locator supports the settlement identity only. Do not assign the findspot of the paintings to a city centre or to the separate namesake record 727126. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Locate the lost grave on the original cemetery survey before accepting the general Hierakonpolis window."
+      "Register Green’s cemetery plan independently. Keep the lost grave unplaced unless its position can be established."
     ],
     "history": [
       {
@@ -28375,6 +28537,33 @@
         "cardDigest": "f4a8b33424927cf855fd",
         "status": "research",
         "notes": "The first work identifies an early smiting scene. Check whether the other passage describes a different object of Naqada IC. Resolve repeated URLs and verify the reconstruction of dancers and officials. Check the status of the tomb’s findspot against eg-037."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c966c3b33a9eb28596a5",
+        "cardDigest": "f4a8b33424927cf855fd",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the expedition account against Green’s description and Friedman’s reading. Added the public domain 1902 copy from eg-037. Distinguished it from the original plaster.",
+        "issues": [
+          "Locate the lost grave on the original cemetery survey before accepting the general Hierakonpolis window."
+        ]
       }
     ]
   },
@@ -28562,7 +28751,7 @@
   },
   "Toumba_building": {
     "reviewedOn": "2026-12-26",
-    "digest": "781f4a0e8a6dc9eae8b0",
+    "digest": "fbf0dcc922301f2ab45d",
     "cardDigest": "2c258a9d5d8a57a9da94",
     "status": "blocked",
     "action": "improved",
@@ -28576,15 +28765,15 @@
     "imageChange": "metadata",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Read Oxford’s plan and burial sequence against ARTEX and Herdt’s abstract. Credited Landon’s CC0 view and distinguished building and later cemetery from gr-117’s wider settlement.",
+    "notes": "Read Oxford’s plan and burial sequence against ARTEX and Herdt’s abstract. Credited Landon’s CC0 view and distinguished building and later cemetery from gr-117’s wider settlement. Pleiades 176836030 gives the Toumba footprint around 23.67255–23.67312 E, 38.41308–38.41333 N. The long roof across Esri tiles 18/100733/148309–10 agrees with that orientation. Even the rounded centre of the gr-117 window lies about 164 m east of the nearest edge. The registry row for the broader Lefkandi site lies within the hall footprint, which may explain the competing points. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
     "issues": [
-      "Compare the window at 23.675 E, 38.413 N with the excavated hall on the Lefkandi plan before accepting the focus."
+      "Check the roof against the excavated wall lines on a controlled Lefkandi plan before giving the hall a dedicated window."
     ],
     "history": [
       {
@@ -28593,6 +28782,33 @@
         "cardDigest": "2c258a9d5d8a57a9da94",
         "status": "research",
         "notes": "One source reconstructs a wooden veranda. The second returned 403. Check the alternative reconstruction, measurements and sequence of burials and demolition. Compare gr-117 and the Toumba cemetery with the separate settlement at Lefkandi."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "781f4a0e8a6dc9eae8b0",
+        "cardDigest": "2c258a9d5d8a57a9da94",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Oxford’s plan and burial sequence against ARTEX and Herdt’s abstract. Credited Landon’s CC0 view and distinguished building and later cemetery from gr-117’s wider settlement.",
+        "issues": [
+          "Compare the window at 23.675 E, 38.413 N with the excavated hall on the Lefkandi plan before accepting the focus."
+        ]
       }
     ]
   },
