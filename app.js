@@ -1505,6 +1505,8 @@
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
     Lung: ["Air_sac"],
+    Mask_of_Tutankhamun: ["White_movement"],
+    Mask_of_Sargon: ["Akkadian_language"],
     Prometheus: ["Iapetus_(moon)"],
     "gw-320": ["Iapetus_(moon)"],
     "gw-698": ["Iapetus_(moon)"],
@@ -5498,7 +5500,7 @@
     /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §3): in a Roman card "Spain" is Hispania, "Syria" Roman
        Syria, "Britain" Roman Britain, "Greek(s)" the ancient Greeks, "Egypt" ancient Egypt and a capitalised "Earth" the goddess Terra (Tellus, Mother
        Earth) — GLOSS_REDIRECT_ANCIENT reached only the dated cards; the few sentences that mean the modern sense opt out in GLOSS_OFF_CARD_RM */
-    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", Italy: "Roman_Italy", Spain: "Hispania", Syria: "Roman_Syria", Great_Britain: "Roman_Britain",
+    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", "Mars_(planet)": "Mars_(mythology)", Italy: "Roman_Italy", Spain: "Hispania", Syria: "Roman_Syria", Great_Britain: "Roman_Britain",
       Greece: "Ancient_Greece", Egypt: "Ancient_Egypt", Earth: "Terra_(mythology)" },   /* 2026-12-10, on request (rm-716): "Italian should be an alias for Italia throughout the ancient Rome collection" */
     /* 2026-12-10, on request (gr-899: "Sun (collection specific gloss, only capitalised links)"): a capitalised "Sun" in a Greek card is the god Helios — the
        star's key is case-sensitive, so "the sun" stays plain; gr-826 (Aristarchus' Sizes and Distances of the Sun and Moon) is the star and opts out */
