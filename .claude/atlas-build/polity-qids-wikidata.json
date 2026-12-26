@@ -9244,6 +9244,376 @@
    ],
    "state": true,
    "people": true
+  },
+  "Q28025": {
+   "label": "Ryukyu Kingdom",
+   "desc": "historical kingdom in parts of present-day Japan",
+   "enwiki": "Ryukyu Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1429-01-01"
+   ],
+   "end": [
+    "1879-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q83821": {
+   "label": "Bijapur Sultanate",
+   "desc": "sultanate in southern India (1490-1686); based in the city of Bijapur",
+   "enwiki": "Bijapur Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1686-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q204023": {
+   "label": "Sengoku period",
+   "desc": "period of Japanese history from 1467 to 1615",
+   "enwiki": "Sengoku period",
+   "classes": [
+    "historical period"
+   ],
+   "start": [
+    "1467-01-01"
+   ],
+   "end": [
+    "1590-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q377350": {
+   "label": "Iberian Union",
+   "desc": "union of Castile, Aragon and Portugal, 1580–1640",
+   "enwiki": "Iberian Union",
+   "classes": [
+    "dynastic union",
+    "historical country",
+    "historical period",
+    "personal union"
+   ],
+   "start": [
+    "1580-09-22"
+   ],
+   "end": [
+    "1640-12-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q400998": {
+   "label": "Ahmadnagar Sultanate",
+   "desc": "southern Indian kingdom (1490–1636)",
+   "enwiki": "Ahmadnagar Sultanate",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1490-01-01"
+   ],
+   "end": [
+    "1636-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q584435": {
+   "label": "Patani Kingdom",
+   "desc": "former Malay sultanate in what is now southern Thailand",
+   "enwiki": "Patani Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1516-01-01"
+   ],
+   "end": [
+    "1902-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q606377": {
+   "label": "Itza people",
+   "desc": "ethnic group",
+   "enwiki": "Itza people",
+   "classes": [
+    "ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q622783": {
+   "label": "Spanish Netherlands",
+   "desc": "parts of the Netherlands held by the Spanish crown (1581-1714)",
+   "enwiki": "Spanish Netherlands",
+   "classes": [
+    "personal union",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "1581-01-01"
+   ],
+   "end": [
+    "1714-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q655621": {
+   "label": "Principality of Transylvania",
+   "desc": "semi-independent principality in Eastern Europe between 1570 and 1711",
+   "enwiki": "Principality of Transylvania (1570–1711)",
+   "classes": [
+    "historical country",
+    "principality",
+    "vassal and tributary state of the Ottoman Empire",
+    "vassal state"
+   ],
+   "start": [
+    "1111-01-01",
+    "1570-08-26"
+   ],
+   "end": [
+    "1711-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q669317": {
+   "label": "Bidar Sultanate",
+   "desc": "Deccan sultanate in India",
+   "enwiki": "Bidar Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1527-01-01"
+   ],
+   "end": [
+    "1619-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q841337": {
+   "label": "Japanese archipelago",
+   "desc": "East Asian archipelago in the North Pacific Ocean",
+   "enwiki": "Japanese archipelago",
+   "classes": [
+    "archipelago"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q1057292": {
+   "label": "Don Cossacks",
+   "desc": "ethnic group that originated in Southern Russia",
+   "enwiki": "Don Cossacks",
+   "classes": [
+    "branch of service",
+    "cossack host",
+    "dependent territory",
+    "ethnic group",
+    "social group"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q1059707": {
+   "label": "Lanna",
+   "desc": "Indianized state centered in present-day Northern Thailand from the 13th to 18th centuries",
+   "enwiki": "Lanna Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1292-01-01"
+   ],
+   "end": [
+    "1775-01-15"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1148042": {
+   "label": "Qutb Shahi dynasty",
+   "desc": "Muslim royal dynasty, rulers of the Golconda Sultanate from 1518-1687",
+   "enwiki": "Qutb Shahi dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "1518-01-01"
+   ],
+   "end": [
+    "1687-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q1188459": {
+   "label": "Yarkent Khanate",
+   "desc": "former khanate in Central Asia, ruled by descendants of Chagatai Khan",
+   "enwiki": "Yarkent Khanate",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1514-01-01"
+   ],
+   "end": [
+    "1679-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1191125": {
+   "label": "Moghulistan",
+   "desc": "Mongol breakaway khanate of the Chagatai Khanate",
+   "enwiki": "Moghulistan",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "1347-01-01"
+   ],
+   "end": [
+    "1570-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1408641": {
+   "label": "Sultanate of Gowa",
+   "desc": "former kingdom in South Sulawesi, Indonesia",
+   "enwiki": "Sultanate of Gowa",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1320-01-01"
+   ],
+   "end": [
+    "1911-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1588434": {
+   "label": "Thanjavur Nayak kingdom",
+   "desc": "Telugu kingdom and rulers of Thanjavur principality of Tamil Nadu in the 16th and 17th centuries",
+   "enwiki": "Thanjavur Nayak kingdom",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1532-01-01"
+   ],
+   "end": [
+    "1673-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1709007": {
+   "label": "Portuguese Ceylon",
+   "desc": "former Portuguese possession in Southern Asia",
+   "enwiki": "Portuguese Ceylon",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1505-01-01"
+   ],
+   "end": [
+    "1658-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1794352": {
+   "label": "Electorate of Trier",
+   "desc": "former archdiocese and state of the Holy Roman Empire (898–1801)",
+   "enwiki": "Electorate of Trier",
+   "classes": [
+    "Prince-Archbishopric",
+    "electoral principate",
+    "historical country",
+    "state in the Holy Roman Empire"
+   ],
+   "start": [
+    "0898-01-01"
+   ],
+   "end": [
+    "1801-11-29"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2077648": {
+   "label": "Sultanate of Cirebon",
+   "desc": "15th century Sultanate in Java",
+   "enwiki": "Sultanate of Cirebon",
+   "classes": [
+    "historical country",
+    "sultanate"
+   ],
+   "start": [
+    "1447-01-01"
+   ],
+   "end": [
+    "1677-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3402317": {
+   "label": "Tumed",
+   "desc": "ethnic group",
+   "enwiki": "Tumed",
+   "classes": [
+    "isolated human group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q4526612": {
+   "label": "Sri Lanka",
+   "desc": "main island in the nation of Sri Lanka",
+   "enwiki": "Sri Lanka (island)",
+   "classes": [
+    "island"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
   }
  }
 }

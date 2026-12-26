@@ -185,6 +185,7 @@ function qidCheck(H, bad) {
     if (x.basis === "title" && norm(x.from.wiki) !== norm(x.to.wiki)) bad.push(`${x.series}: a title fix keeps Cliopatria's own title (${x.from.wiki} / ${x.to.wiki})`);
     if (!["title", "label"].includes(x.basis)) bad.push(`${x.series}: basis must be title or label`);
     if (x.basis === "label" && !(x.note && x.note.length > 60)) bad.push(`${x.series}: a label fix needs a note saying why this item and no other`);
+    if (x.secondaryOnly && (e.qid || e.wiki || (e.alsoWiki || []).length !== 1)) bad.push(x.series + ": geographic reference must appear only as the single secondary pair");
     const carries = (e.qid === x.to.qid && e.wiki === x.to.wiki) || (e.alsoWiki || []).some((w) => w.qid === x.to.qid && w.wiki === x.to.wiki);
     const stale = (e.qid === x.from.qid && e.wiki === x.from.wiki) || (e.alsoWiki || []).some((w) => w.qid === x.from.qid && w.wiki === x.from.wiki);
     if (stale || !carries) bad.push(`${x.series}: history.bin still carries ${stale ? "the replaced pair " + x.from.qid + " \"" + x.from.wiki + "\"" : "no " + x.to.qid + " \"" + x.to.wiki + "\""} — rebuild it (build-history.js --install)`);

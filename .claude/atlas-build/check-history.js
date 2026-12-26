@@ -56,6 +56,8 @@ const note = (m) => { if (!quiet) console.log(`        \x1b[2m${m}\x1b[0m`); };
    against Cliopatria's faces; a failure names a fault of the source or of the conflation, never a fact to bend. */
 const ASSERT = [
   // [place, lon, lat, year, "in" | "out", entity id]
+  ["Lisbon", -9.139, 38.708, 1601, "in", "pol:portugal_1800"], ["Lisbon", -9.139, 38.708, 1651, "in", "pol:portuguese_empire"],
+  ["Gao", -0.05, 16.2667, 1594, "in", "pol:songhai"], ["Gao", -0.05, 16.2667, 1608, "out", "pol:songhai"],
   ["Rome", 12.48, 41.90, -300, "in", "pol:rome"], ["Rome", 12.48, 41.90, -100, "in", "pol:rome"], ["Rome", 12.48, 41.90, 100, "in", "pol:rome"], ["Rome", 12.48, 41.90, 300, "in", "pol:rome"],
   ["Naples", 14.25, 40.85, -200, "in", "pol:rome"], ["Naples", 14.25, 40.85, 200, "in", "pol:rome"],
   ["Milan", 9.19, 45.46, -150, "in", "pol:rome"], ["Milan", 9.19, 45.46, 350, "in", "pol:rome"],
@@ -153,7 +155,6 @@ const KNOWN_CAPITAL_FAULTS = {
   "Kyiv 1240 in pol:rus": "Cliopatria's row(s) of rus alive in 1240 leave Kyiv outside the polygon (checked against the raw row) (ru-036)",
   "Babylon -312 in pol:seleucid": "Cliopatria has no row of this polity alive in -312; the point lies in macedon (gr-769)",
   "Babylon -308 in pol:seleucid": "Cliopatria has no row of this polity alive in -308; the point lies in macedon (gr-769)",
-  "Gao 1608 in pol:songhai": "Cliopatria's row(s) of songhai alive in 1608 leave Gao outside the polygon (checked against the raw row) (wh-572)",
   "Chang'an 627 in pol:sui": "Cliopatria's row(s) of sui alive in 627 leave Chang'an outside the polygon (checked against the raw row); the point lies in tang (wh-521)",
 };
 const KNOWN_FAULTS = {
@@ -472,7 +473,11 @@ function run() {
     // 2026-12-11, the year audit of 600 CE: 53 more series (the Anglo-Saxon and Welsh kingdoms, the Scandinavian minor kingdoms, the Korean, Japanese and
     // Indochinese states, the Franks, the Lombards …), most of them coastal, took the coarse residue from 1,325 to 2,433 (149 → 199 distinct arc pairs × LOD;
     // level 2 still exact), so the measured base is the new file's
-    const COARSE_MEASURED = 2433, COARSE_BUDGET = Math.ceil(COARSE_MEASURED * 1.25); const fine = crossByLod[LODS - 1], coarse = crossBad - fine;
+    // Atlas 1600 C5 (crossing-changes.csv). 3038 → 3058 exceeds the former 3042 ceiling. In the 1600
+    // set the two coarse levels now have 11 + 10 crossings instead of 2 + 4. The new 1603 set repeats 5.
+    // 1904/1154 coarse, 254 distinct pairs × LOD. No changed segments beyond 1595–1608, no new finest
+    // crossings. Preserve the two exact Greenland exceptions and the existing quarter-margin formula.
+    const COARSE_MEASURED = 3058, COARSE_BUDGET = Math.ceil(COARSE_MEASURED * 1.25); const fine = crossByLod[LODS - 1], coarse = crossBad - fine;
     (fine || coarse > COARSE_BUDGET) ? bad("per epoch: no two drawn segments of the alive faces cross at the finest level, and under " + COARSE_BUDGET + " at the coarser levels", `${crossBad} (${crossSites.size} distinct arc pairs × LOD; per LOD ${crossByLod.join("/")}); ${(verbose ? samples : samples.slice(0, 6)).filter((s) => s.startsWith("crossing")).join("; ")}`) : ok("per epoch: no two drawn segments of the alive faces cross at the finest level; coarser levels within budget", `${coarse} coarse-level crossings over all alive sets (budget ${COARSE_BUDGET}; per LOD ${crossByLod.join("/")}, ${crossSites.size} distinct arc pairs × LOD)`);
     contestedBad ? bad("per epoch: a contested face's partners are alive", `${contestedBad}`) : ok("per epoch: a contested face's partners are alive");
   }
@@ -486,7 +491,14 @@ function run() {
      file — Cliopatria's own overlaps and near-coincident rows, each with its cause — and a new one fails; a listed one that no longer fires fails too. */
   {
     const OFF_DEG = 0.0012, MIN_SEG_M = 300;
+    // Atlas 1600 C5. Rows 8506 and 8521 share the raw edge. The 419 m open Russian arc (62490)
+    // has its midpoint 64 m from the Commonwealth line (62488). The check looks 133 m across it.
+    // Pin both ends independently of arc numbering and direction, and only the 1600–01 alive set.
+    const peipus = "pol:tsardom_russia|pol:polish_lithuanian_commonwealth|27.5,58.5";
+    const lineKey = (ends) => ends.map((pt) => pt.join(",")).sort().join("/");
+    const peipusLine = lineKey([[27.5395, 58.5245], [27.54, 58.52825]].map((pt) => pt.map((v) => Math.round(v / Q))));
     const KNOWN_ONE_SIDED = {
+      [peipus]: "Lake Peipus, 1600–01. The Russian and Commonwealth edges separate just north of the shared arc.",
       "pol:macedon|self|73.5,35.7": "Cliopatria carries the Macedonian Empire's polygon twice in -323..-319 (the rows \"(Macedonian Empire)\" and \"Macedonian Empire\" both hold the point): the conflation leaves a seam inside the face",
       "pol:rome|pol:ptolemaic|20.8,42.4": "the Ptolemaic Kingdom's row of -31 reaches the Balkan coast at 20.8 E 42.4 N, within 135 m of the Roman border without sharing its line (a near-coincident pair of source borders)",
       "pol:byzantium|pol:venice|22.7,37.6": "the Venetian enclave at Methoni/Koroni (1395–1429) lies inside the Byzantine Morea, the two borders within 135 m of each other and unshared (a near-coincident pair of source borders)",
@@ -531,7 +543,8 @@ function run() {
         else if (fa || fb) { const pt = fa ? B : A; for (const fj of faces) if (fj !== own && inFace(pt[0], pt[1], fj)) { other = H.entities[T.faces[fj].entity].id; why = "the other side lies inside " + other; break; } }
         if (!why) continue;
         const ent = H.entities[T.faces[own].entity].id;
-        const rk = `${ent}|${other}|${(Math.round(mx * Q * 10) / 10).toFixed(1)},${(Math.round(my * Q * 10) / 10).toFixed(1)}`;
+        let rk = `${ent}|${other}|${(Math.round(mx * Q * 10) / 10).toFixed(1)},${(Math.round(my * Q * 10) / 10).toFixed(1)}`;
+        if (rk === peipus && (y !== 1600 || years[yi + 1] !== 1602 || lineKey(g) !== peipusLine)) rk += "|unexpected";
         let e = found.get(rk); if (!e) found.set(rk, e = { why, arc: a, years: [] }); e.years.push(y);
       }
     }
@@ -666,18 +679,21 @@ function run() {
     const mil = (y) => (y <= 0 ? -Math.ceil((1 - y) / 1000) : Math.ceil(y / 1000));   // −1: 1000–1 BCE, 1: 1–1000 CE
     for (const c of cities) {
       const years = [...new Set([c.from, Math.round((c.from + c.to) / 2), c.to])];
-      // Atlas 1700 C6. Changing Lisbon's first interval from 1502–1799 to 1502–1699 moves its midpoint to
-      // 1601. Keep the former 1651 test too. Both binaries and raw aggregate 8517 put the 1601 sample in Spain.
-      const lisbon = c.entity === "pol:portuguese_empire" && c.name === "Lisbon" && c.from === 1502 && c.to === 1699;
-      if (lisbon) years.push(1651);
+      // Atlas 1600 C4. The restored 1600–08 home face now passes its own 1601 test. Retain the former
+      // 1502–1799 midpoint (1651) and the 1502–1699 endpoint checks, alongside both new intervals.
+      const lisbon = c.entity === "pol:portuguese_empire" && c.name === "Lisbon" && c.lon === -9.139 && c.lat === 38.708;
+      if (lisbon && c.from === 1609 && c.to === 1699) years.push(1651);
       for (const y of years) {
         const found = entityAt(c.lon, c.lat, y); const inside = holds(c.entity, found);
         const m = mil(y); const t = byM.get(m) || { n: 0, ok: 0, known: 0 }; t.n++; byM.set(m, t);
         if (inside) { okN++; t.ok++; continue; }
         const k = `${c.name} ${y} in ${c.entity}`;
-        // This is the existing 1582–1639 source fault in seats-known.json. Require the exact point and sole owner.
-        if (lisbon && y === 1601 && c.lon === -9.139 && c.lat === 38.708 && found.length === 1 && found[0].id === "pol:spanish_empire") {
-          known++; t.known++; note(`known source fault (capital, ${c.card}): ${k} — Spanish aggregate 8517, outside Portuguese aggregate 8538`);
+        // Original and installed binaries both return Spain alone on these two newly sampled edges.
+        // Iberian Union 8496 / 8573 is inseparable in the unsplit parent rows before and after the fix.
+        const parent = c.from === 1502 && c.to === 1599 && y === 1599 ? 8474 :
+          c.from === 1609 && c.to === 1699 && y === 1609 ? 8592 : null;
+        if (lisbon && parent && found.length === 1 && found[0].id === "pol:spanish_empire") {
+          known++; t.known++; note(`known source fault (capital, ${c.card}): ${k} — Spanish aggregate ${parent} includes Lisbon`);
           continue;
         }
         if (KNOWN_CAPITAL_FAULTS[k]) { known++; t.known++; note(`known source fault (capital, ${c.card}): ${k} — ${KNOWN_CAPITAL_FAULTS[k]} (found: ${found.map((e) => e.id).join(", ") || "nobody"})`); }

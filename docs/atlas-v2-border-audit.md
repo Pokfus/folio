@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**480 seats** (125 capital statements, 355 card-place years) over the card-linked polities; **122 (polity, seat, step) rows fail**, which is **51 entries over 43 polities** once steps are merged into year intervals.
+**532 seats** (129 capital statements, 403 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 43 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 50 | 118 |
+| source | 51 | 120 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -88,9 +88,12 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | polity | seat (source, card) | years | built km from the face | raw km from the row | cause | note |
 |---|---|---|---|---|---|---|
 | abbasid | Baghdad (capital, wh-469) | 947 CE–969 CE | 186.1 | 186.1 | source | the raw row leaves it 186.1 km outside |
+| ahmadnagar | Aurangabad (card, in-378) | 1600 CE | 3.8 | 3.9 | source | the raw row leaves it 3.9 km outside; the point lies in mughal |
 | aztec | Tenochtitlan (capital, wh-605) | 1429 CE–1439 CE | 6.4 | 6.4 | source | the raw row leaves it 6.4 km outside |
 | baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom, silla_kingdom |
 | byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; **the build adds 7.1 km** |
+| champa | Nanjing (card, cnh-506) | 1380 CE, 1390 CE, 1393 CE | 2040.8 | 2033.3 | source | the raw row leaves it 2033.3 km outside; the point lies in ming; **the build adds 7.5 km** |
+| champa | Tây Đô, the Hồ capital (card, cnh-798) | 1406 CE–1407 CE | 491.2 | 491.2 | source | the raw row leaves it 491.2 km outside; the point lies in dai_viet, ming |
 | chola | Puhar (capital, wh-547) | 850 CE–897 CE, 1241 CE–1259 CE | 15.2–291.7 | 2.8 | source | the raw row leaves it 79.7 km outside; **the build adds 12.4 km** |
 | fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside |
 | georgia | Kutaisi (capital, wh-454) | 1085 CE–1098 CE | 27.2 | 27.1 | source | the raw row leaves it 27.1 km outside; the point lies in seljuk |
@@ -99,13 +102,12 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | han | Chang'an (capital, cnh-213) | 6 CE–9 CE | 763.8 | 763.8 | source | the raw row leaves it 763.8 km outside; the point lies in xin |
 | inca | Cusco (capital, wh-612) | 1440 CE–1449 CE, 1540 CE–1571 CE | 7.2–121.8 | 7.2 | source | the raw row leaves it 7.2 km outside; the point lies in spanish_empire |
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
+| japan_transition | Battle of Sekigahara (card, jp-406) | 1600 CE | 40.3 | 40.3 | source | the raw row leaves it 40.3 km outside; the point lies in japan_west |
 | joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
 | kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
-| madurai_nayaks | Aravidu dynasty (card, in-361) | 1616 CE, 1672 CE | 321.1 | 321.1 | source | the raw row leaves it 321.1 km outside |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
-| maratha | Maratha Empire (card, wh-707) | 1719 CE | 66.3 | 66.3 | source | the raw row leaves it 66.3 km outside; the point lies in mughal |
 | mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside |
 | mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside |
 | nepal_1800 | Beijing (card, wh-718) | 1796 CE, 1799 CE | 2757.6 | 2757.6 | source | the raw row leaves it 2757.6 km outside; the point lies in qing |
@@ -115,7 +117,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | ottoman | Edirne (capital, wh-687) | 1365 CE–1374 CE | 98.8 | 98.8 | source | the raw row leaves it 98.8 km outside; the point lies in byzantium |
 | oyo_empire | Abomey (card, wh-737) | 1724 CE, 1727 CE | 91.0 | 90.9 | source | the raw row leaves it 90.9 km outside |
 | pagan | Bagan (capital, wh-558) | 850 CE–859 CE | 6.1 | 6.1 | source | the raw row leaves it 6.1 km outside; the point lies in pyu_city_states |
-| portuguese_empire | Lisbon (capital, wh-675) | 1582 CE–1639 CE | 5529.0–7410.8 | 5526.5 | source | the raw row leaves it 7403.8 km outside; the point lies in spanish_empire; **the build adds 2.5 km** |
+| portuguese_empire | Lisbon (capital, wh-675) | 1582 CE–1599 CE, 1609 CE–1639 CE | 5529.0–7410.8 | 5526.5 | source | the raw row leaves it 7403.8 km outside; the point lies in spanish_empire; **the build adds 2.5 km** |
 | ptolemaic | Alexandria (capital, gr-767) | 171 BCE–166 BCE | 6.3 | 14.0 | source | the raw row leaves it 14.0 km outside; the point lies in seleucid |
 | qin | Xianyang (capital, cnh-191) | 751 BCE–352 BCE | 11.8–51.5 | 11.4 | other | the Xianyang row of the Qin-dynasty card (cnh-191) has no start or end qualifier and is read across the whole series (750 BCE on), while the dated Wikidata statement for the Qin state (cnh-155) reads 350–221 BCE: before 350 BCE the registry itself does not say Xianyang was Qin's seat |
 | qin | Xianyang (capital, cnh-191) | 351 BCE–317 BCE | 51.5 | 51.5 | source | the raw row leaves it 51.5 km outside |
@@ -128,7 +130,6 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | sasanian | Sasanian Empire (card, rm-553) | 224 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
 | seleucid | Antioch (capital, gr-769) | 240 BCE–220 BCE | 25.2 | 25.2 | source | the raw row leaves it 25.2 km outside; the point lies in ptolemaic |
 | song_state | Song (card, cnh-157) | 639 BCE, 547 BCE, 287 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
-| songhai | Gao (capital, wh-572) | 1595 CE–1608 CE | 387.8–388.7 | 387.8 | source | the raw row leaves it 388.7 km outside |
 | spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
 | sumer | Sumer (card, wh-172) | 2005 BCE | 109.9 | 110.0 | source | the raw row leaves it 110.0 km outside |
@@ -607,6 +608,68 @@ encloses English Cape Coast Castle. There is no separate castle polygon to remov
 
 `comtat-1700` checks the Carpentras area and retains the complete papal territory over the French claim (2,319 km²).
 The 1677–1701 source interval is split before 1700 so the new precedence can apply only in the two approved years.
+
+### 8.25 Papal Comtat Venaissin (1600–01)
+
+For this and §§8.26–39 see the [1600 review and dated sources](atlas-year-audits/1600.md). The [rule ledger](atlas-year-audits/1600/rules.csv) identifies **every** component check by its exact geometry-fixes ID, source index, dates, SHA-256, interior point, minimum distance, action and precedence. [Dependencies](atlas-year-audits/1600/dependencies.csv) includes retained components, their areas and comparison with neighbouring outlines. All are adaptations of Cliopatria v0.2.0, CC BY 4.0. No guessed line. Indices start at zero.
+
+Keep 7544 whole over France 8480, which covers all 2,320.898 km². The county was papal. The competing Dutch fragment at Orange is outside the home selection. This rule expires before the separate §8.24 interval.
+
+### 8.26 Dutch Republic (1600–01)
+
+Only 8516.2. Keep the 35,402 km² home area including Amsterdam and Ostend. Component 0 near Pulicat anticipates a Dutch holding. Component 1 is Orange, the stadholder's separate principality. No Orange border is supplied independently.
+
+### 8.27 Ottoman Chios (1600–01)
+
+8504 takes precedence over Genoa where the two overlap on Chios (26.02 E, 38.32 N). The island capitulated in 1566. Genoese row 8241 spans that change. Outside this interval the disputed face remains.
+
+### 8.28 Japan before the shogunate (1600–02)
+
+Exclude components 0–3 from both 8503 and 8550. The remaining land goes to the transition series. In 1600–01, 8523 remains independently selectable with normal handling of the six intersections. In 1602 only 8550 supplies Japan. No rule equates the two polygons to the armies at Sekigahara.
+
+### 8.29 Tokugawa shogunate (1603–08)
+
+Continue the four component exclusions on 8550 after the change of government. Ieyasu's appointment and Edo seat begin in 1603. No edit to 1609 or the Osaka campaign years.
+
+### 8.30 Ryukyu (1600–08)
+
+Use the complement of the Japanese selections in §§8.28–29. The four polygons have identical counterparts in both sources. Their approximate areas from south to north are 405, 431, 2,184 and 1,372 km². Shuri belongs here. Stop at the next source change in 1609.
+
+### 8.31 Scotland (1595–1608)
+
+In 8358 and 8548 exclude only component 0 in north-east Ireland. Its area is 3,516.262 km² and its geometry is identical across the two steps. The restriction ends before any later borrowing of 8548.
+
+### 8.32 England and Wales (1595–1608)
+
+Remove parts 1 and 3 of 8481 and parts 0 and 3 of 8525 and 8542 from England. Keep Wales and the source's Man component. The accession of James VI in England in 1603 does not cause a merger.
+
+### 8.33 Kingdom of Ireland (1595–1608)
+
+Start with the three main Irish parts from §8.32 in their own years. Seven checked `derive.row` additions restore detached Antrim and the north-east from §8.31 in each step, plus 8547.10 (1,026.457 km² around Cork) in 1602–08. The Kinsale expedition conferred no province. Dungannon, Armagh and Baltimore still lack land coverage here. No reconstructed wartime frontier. Earlier and later runs remain separate.
+
+### 8.34 Kingdom of Portugal (1600–08)
+
+Use 8253 at its last year, 1581, with priority over the shared peninsula. Its mainland is exactly reproduced in 8206 and 8862. Preserve 222.73 km² outside the union mainland at the coast. Madeira and the Azores match the Portuguese aggregates on both sides. Retain the Muscat group, omit the 68,798 km² Arabian interior component 2 and remove Bahrain component 1 from 1602. The point at Lisbon is unchanged.
+
+### 8.35 Spain (1600–08)
+
+Use the remainder of 8540 and 8547 after Portuguese precedence. Exclude components 0–4, 10–11 and 19 in 8540 and 0–4, 10–12 and 20 in 8547. Those parts cover the Portuguese island and Gulf groups, the southern Netherlands and, on the second row, Cork. Neither a shared ruler nor an occupation elsewhere in Europe joins this selection to the Austrian Habsburgs.
+
+### 8.36 Spanish Netherlands (1600–08)
+
+Use 8540.19 and 8547.20 as the distinct southern group under Albert and Isabella. Brussels and Antwerp select it. No border transfer after Nieuwpoort or at the start of the siege of Ostend.
+
+### 8.37 Portuguese Ceylon (1600–08)
+
+Only 8535.59, containing Colombo and Galle. Its 19,015.394 km² are disjoint from 8509. That interior wrongly titled Portuguese Ceylon in the source is inseparable into Kandy and Jaffna. Keep one geographic selection there.
+
+### 8.38 Other Portuguese possessions (1600–08)
+
+From 8535 retain 22–24, 26–33, 41, 44–58, 60–63 and 65–71. Separate geographic components include the Brazilian coast, Atlantic islands, African and Indian Ocean holdings, Malacca and Macao. Keep the two 8511 components in their own series. Flags on reach and timing, especially Goa, Ambon and Timor, are in A3 of the audit.
+
+### 8.39 Spanish overseas possessions (1600–08)
+
+Keep the other 52 parts of 8535, excluding every part in §§8.37–38. These include the American mainland group, the Caribbean, Canaries and Philippines. The union of the three complementary sets recovers all 91 original parts exactly. The parent series resumes in 1609.
 
 ## 9. Islands with no owner (2026-12-06)
 

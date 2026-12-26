@@ -12095,6 +12095,27 @@
    },
    "cards": 1
   },
+  "pl:q234188": {
+   "name": "Battle of Sekigahara",
+   "kind": "site",
+   "sub": "battle",
+   "qid": "Q234188",
+   "at": [
+    136.4616,
+    35.3705
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Battle of Sekigahara",
+   "manual": true,
+   "reason": "Battle of Sekigahara, 21 October 1600. The battle card jp-406 needs a dated site for its Atlas mark.",
+   "evidence": {
+    "classes": [
+     "Q178561"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2342280": {
    "name": "Stellmoor",
    "kind": "site",

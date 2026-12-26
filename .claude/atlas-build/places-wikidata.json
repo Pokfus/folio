@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-25",
+ "retrieved": "2026-12-26",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -98249,6 +98249,17 @@
    ],
    "label": "Ljubljana Marshes",
    "title": "Ljubljana Marsh"
+  },
+  "Q234188": {
+   "coord": [
+    136.4616,
+    35.3705
+   ],
+   "classes": [
+    "Q178561"
+   ],
+   "label": "Battle of Sekigahara",
+   "title": "Battle of Sekigahara"
   }
  },
  "links": {

@@ -43,7 +43,8 @@ A card is a **map card** (📖 `docs/map-cards.md`) on a layer of its own, **`pa
   `entityExtent` in `build-glossary-places.js`, the glossary windows' own rule (the first year in which the area of
   the state's faces is largest), so a term's window and a card's window of one state show the same year.
 - **The key is authored and then dropped** like every map card's: `add-card.js` validates it, writes the registry id
-  (`pol:rome`) into the card's `places` and removes `map.key`. A studied card therefore discovers its state on the
+  (`pol:rome`) into the card's `places` and removes `map.key` when the places alone recover the answer.
+  The Yuan question retains its key because it also links Champa in the background. A studied card discovers its state on the
   reader's Personal Atlas.
 - **The window** (`atlas/atlas-windows.js`, `pastLayer`; the layer is flagged `past` in `CARD_MAP_LAYERS`) asks the
   hub for the whole history, as a glossary window's state does, and draws that year: the state in the selection
@@ -429,7 +430,7 @@ Each deck: its running order (the id and the card's answer), then a table of eve
 | id | key | map year | area as drawn |
 |---|---|---|---|
 | `hs-501` | Qing Dynasty | 1796 | 12.47M km² |
-| `hs-502` | Ottoman Empire | 1595 | 4.27M km² |
+| `hs-502` | Ottoman Empire | 1600 | 4.27M km² |
 | `hs-503` | Mughal Empire | 1700 | 3.74M km² |
 | `hs-504` | Safavid Empire | 1512 | 2.84M km² |
 | `hs-505` | Mamluk Sultanate | 1516 | 1.85M km² |

@@ -53,6 +53,12 @@ const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name)
 const in1600 = [1600, 1601], inUnion = [...in1600, 1602, 1603, 1608];
 const seated = (key, name, y) => H.cities.some((c) => c.entity === "pol:" + key && c.name === name && c.from <= y && y <= c.to);
 const visible = (key, y) => H.steps.some(([i, a, z]) => H.entities[i].id === "pol:" + key && a <= y && y <= z);
+check("the archipelago stays a place, with a secondary reference from both Japanese selections",
+  ["pol:japan_transition", "pol:japan_west"].every((key) => {
+    const e = byId.get(key);
+    return e && !e.qid && !e.wiki && e.alsoWiki?.length === 1 && e.alsoWiki[0].qid === "Q841337" &&
+      e.alsoWiki[0].wiki === "Japanese archipelago";
+  }) && require("./places-registry.js").loadRegistry().rows.get("pl:q841337")?.kind === "island-group");
 check("after Sekigahara, two Japanese selections through 1601 and one in 1602, before the Edo shogunate",
   in1600.every((y) => holds(y, 139.77, 35.68, "japan_transition") && holds(y, 135.5, 34.69, "japan_west") &&
     holds(y, 136.4669, 35.3655, "japan_west") && !visible("tokugawa", y) && !seated("tokugawa", "Edo", y)) &&
