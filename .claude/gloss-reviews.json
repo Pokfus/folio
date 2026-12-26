@@ -22326,5 +22326,159 @@
     "issues": [
       "Property 1114 gives 36°7′ N, 114°18′ E for Yin Xu overall. The camera point is near one tomb. Verify the two cemetery groups against a georeferenced excavation plan before mapping them."
     ]
+  },
+  "Mirgissa": {
+    "reviewedOn": "2026-12-26",
+    "digest": "b307afd44b0d1d02d349",
+    "cardDigest": "fbb660acbbcc0fdee6ba",
+    "status": "research",
+    "notes": "Ferreira’s fortress comparison gives Mirgissa dimensions separately from Buhen and Askut. Graves lists all three among the threatened sites. Check the Iken identification and boat track against the French mission plan before retaining the “town” classification on Q1571695."
+  },
+  "Mount_Juktas": {
+    "reviewedOn": "2026-12-26",
+    "digest": "57bc1be3943ac45dfed9",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter identifies Iuktas at 811 m and explicitly treats service to Knossos as an inference. Keep the Knossos court alignment separate from the sanctuary’s excavated terraces. Verify the peak position of Q3321879 against the excavation plan."
+  },
+  "Mycenae": {
+    "reviewedOn": "2026-12-26",
+    "digest": "95269c132625d4021fbb",
+    "cardDigest": "dacecc7fe02df8f2af4e",
+    "status": "research",
+    "notes": "Nomination 941 and Dickinson support the citadel and the Lion Gate phase. The nomination also records much earlier occupation, so 1650 BCE needs a scope label. Reconcile the attribution to Agamemnon with the separate grave entries. Source 7 returned 503."
+  },
+  "Nichoria": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6b94bb62b2209beefe6e",
+    "cardDigest": "9e8b4c490f9eec2bdea2",
+    "status": "research",
+    "notes": "McDonald’s report distinguishes apsidal Unit IV-1 from the Mycenaean houses IV-3 and IV-7. The plan can support a curved end without proving the resident’s rank. Compare the ridge on fig. 1 with Q1595514 and check how the population estimates were calculated."
+  },
+  "Noguni_shell_middens": {
+    "reviewedOn": "2026-12-26",
+    "digest": "9f1fbe5925f03c4264aa",
+    "cardDigest": "9c6bbbae298afb1281de",
+    "status": "research",
+    "notes": "Takahashi explicitly says 7200–4400 uncalibrated BP, with separate Noguni and Noguni B samples. Smaller molars do not resolve the origin of the pigs. Separate the much earlier maritime crossing. Dennell returned 503."
+  },
+  "Pacific_Northwest_Coast": {
+    "reviewedOn": "2026-12-26",
+    "digest": "45973f9bb59f8757f377",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Smith and colleagues compare ownership of concentrated salmon and plant resources. The current characterisation generalises about all foragers. Check variation within the cultural area and the southern limit before choosing any regional outline."
+  },
+  "Pelargikon": {
+    "reviewedOn": "2026-12-26",
+    "digest": "ee6aeb91ccfb47a6a529",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Thucydides describes the prohibited ground below the citadel. That passage alone cannot fix the extent of the wall or the date of the stork wordplay. Check Bérard’s plan and whether Pelasgikon names the same feature throughout."
+  },
+  "Phaistos": {
+    "reviewedOn": "2026-12-26",
+    "digest": "85e720c90ef3320fd41c",
+    "cardDigest": "750dc7278ec82adcca7f",
+    "status": "research",
+    "notes": "Rutter gives a palace area of about 6,500 square metres, distinct from the central court. Separate the two west fronts, the disk find and the attribution of the last destruction. Caloi returned 403. Check Q249707 against the Italian mission survey."
+  },
+  "Psychro_Cave": {
+    "reviewedOn": "2026-12-26",
+    "digest": "8130fb6f5ec0508e6c5a",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter places Psychro on the west side of Lasithi and lists it among cult caves. Check the date of the first securely ritual assemblage independently of earlier pottery. Retain uncertainty over the literary Diktaean cave and confirm which entrance Q1643807 marks."
+  },
+  "Quartier_Mu": {
+    "reviewedOn": "2026-12-26",
+    "digest": "1e101ce83b2ac1fd0094",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The French School’s Malia history places Mu 300 m west of the palace and describes the clay seal left by the fire. Its 1965 start and the glossary’s 1966 clearance need a scope check. Compare Poursat’s glyptic corpus with individual seal finds. Do not copy the palace pin."
+  },
+  "Roman_Britain": {
+    "reviewedOn": "2026-12-26",
+    "digest": "09f39fc7d93829b8df0b",
+    "cardDigest": "d831e5610b2e3c59647b",
+    "status": "research",
+    "notes": "The frontier material illustrates one phase. A present-day regional label on Q185103 cannot represent all Roman provinces or the changing frontier from 43 to 410. Check whether a province layer exists, and the disputed destination of the Honorius rescript. Source 2 returned 503."
+  },
+  "Semna_(Nubia)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f1e4c59107cf2253c597",
+    "cardDigest": "8ca18fda5d87c69a9a95",
+    "status": "research",
+    "notes": "The Semna flood record and the salvage account concern different evidence. Check the original west-bank fort against Kumma and the relocated temple, then distinguish the year eight trading exceptions from the year 16 injunction. Compare eg-194 and the earlier Kumma review."
+  },
+  "Shaft_Grave_V": {
+    "reviewedOn": "2026-12-26",
+    "digest": "2f948e84d706c8192c77",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The 941 inventory identifies the grave circle as a whole. It does not by itself establish the position of the mask within shaft V. Check the burial inventory and gold totals against the field record. Graziadio returned 503. Avoid a point shared with Circle B."
+  },
+  "Shipshed": {
+    "reviewedOn": "2026-12-26",
+    "digest": "abb657fa4a330e2f46db",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Dinsmoor p. 242 distinguishes the ship sheds from the arsenal and names Zea and Mounichia. The Perseus address produced a cookie challenge. Seek an independent harbour excavation for ramp levels and reconstruction of the roof. A general building type needs no single harbour pin."
+  },
+  "Tachikawa_Loam": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e70fb06940938cadfb3a",
+    "cardDigest": "25956bdb513604bd3fe4",
+    "status": "research",
+    "notes": "The two J-STAGE destinations resolve to Hudson and Ono. Check the proposed four tests in the Japanese text. Keep the age of the formation separate from the earliest accepted occupation and from the 2000 exposure of planted finds. A regional deposit needs more than a point."
+  },
+  "Tomb_of_Aegisthus": {
+    "reviewedOn": "2026-12-26",
+    "digest": "1dcd59aa0062521da26e",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter puts Aegisthus in group I. Pausanias 2.16.7 describes a tradition of burial outside the walls. Neither the name nor the later facing securely dates an occupant. Check Q16611485 against the adjacent tombs and gate on the site plan."
+  },
+  "Tomb_of_Clytemnestra": {
+    "reviewedOn": "2026-12-26",
+    "digest": "c64ad694e9688a413c3e",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter places Clytemnestra in group III with Atreus, while the passage in Pausanias concerns a legendary burial. Verify the phase of the theatre over the approach and the chamber diameter. Mylonas returned 403. Distinguish Q16831618 from Aegisthus."
+  },
+  "Tomb_of_the_Lions": {
+    "reviewedOn": "2026-12-26",
+    "digest": "22a8f22f24ebbd247c01",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter assigns the Lion Tomb to group II and discusses pivot sockets. Check the claim of uniqueness across all three groups, the origin of the modern name and the robbed context. Distinguish the tomb from the Lion Gate."
+  },
+  "West_Turkana": {
+    "reviewedOn": "2026-12-26",
+    "digest": "689191c3488e91d94152",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785, place early Oldowan finds at Nyayanga around 2.9 Ma. Reconcile the fixed 700,000-year gap here with the revised Lomekwi 3. TBI confirms Turkwel in 2012. Harmand returned 403 and Lepre 503. Check the fossil association and the regional extent."
+  },
+  "Willendorf_in_der_Wachau": {
+    "reviewedOn": "2026-12-26",
+    "digest": "cf9912d8f8bc36c62472",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Antl-Weiser describes seven layers exposed by railway work at Willendorf II. Keep these separate from seven localities and from the specific figurine horizon. Check the proposed early occupation against a dated stratigraphic study. Weber returned 503. The town pin cannot identify a trench."
+  },
+  "Yoshinogari": {
+    "reviewedOn": "2026-12-26",
+    "digest": "eb961fb77bebdbff344d",
+    "cardDigest": "d0acd55dd9bdd8f5fa6c",
+    "status": "research",
+    "notes": "The park gives about 700 years across the Yayoi period, while the current label spans about 600. Compare the specific occupation interval, the burial mound construction and the sequence of ditches with jp-037 and jp-038. Verify the archaeological site rather than the municipality."
+  },
+  "Zakros": {
+    "reviewedOn": "2026-12-26",
+    "digest": "46264e0780cdaa45efaf",
+    "cardDigest": "7f2094004e7f458e40b4",
+    "status": "research",
+    "notes": "Vander Beken treats the palace in the Neopalatial context. Separate an initial building date from the main construction phase, and the house sealings from the palace tablets. Check Q60218 against Kato Zakros harbour rather than the inland settlement."
   }
 }
