@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* audit-polity-names.js — do the names Cliopatria gave the polities of history.bin agree with Wikidata? (Atlas v2 Phase 4, task 0c)
 
-     node .claude/atlas-build/audit-polity-names.js [--fetch] [--fetch-qids] [--report] [--check] [--qid-table [--check]]
+     node .claude/atlas-build/audit-polity-names.js [--fetch] [--fetch-qids [--missing-only]] [--report] [--check] [--qid-table [--check]]
 
    WHAT IT DOES. Every polity entity of atlas/data/history.bin carries the Wikidata item (`qid`) its card-linked series was matched to. For each, the English LABEL of that item is
    compared with the entity's name (folded: case, accents, a leading "the", punctuation). A disagreement is then looked at against what Wikidata can say about the SPAN:
@@ -117,6 +117,12 @@ async function fetchQids() {
   for (const e of H.entities) { if (e.qid) qids.add(e.qid); for (const a of e.alsoWiki || []) if (a.qid) qids.add(a.qid); }
   for (const f of QS.fixes) { qids.add(f.from.qid); qids.add(f.to.qid); }
   for (const a of QS.allow.concat(QS.doubtful)) { qids.add(a.qid); for (const c of a.candidates || []) qids.add(c); }
+  // A year audit adds evidence only for items without a record. Keep the existing snapshot intact.
+  const prior = process.argv.includes("--missing-only") ? JSON.parse(fs.readFileSync(QCACHE, "utf8")) : null;
+  if (prior) {
+    if (JSON.stringify([prior.state_classes, prior.people_classes]) !== JSON.stringify([STATE_CLASSES, PEOPLE_CLASSES])) throw new Error("The cached class definitions differ");
+    for (const q of Object.keys(prior.items)) qids.delete(q);
+  }
   const Q = [...qids].sort((a, b) => Number(a.slice(1)) - Number(b.slice(1))), items = {};
   for (const q of Q) items[q] = { label: null, desc: null, enwiki: null, classes: [], start: [], end: [], state: false, people: false };
   const dt = (v) => (/^http/.test(v) ? null : String(v).split("T")[0]);   // a "somevalue" date comes back as a URL: no date
@@ -143,6 +149,14 @@ async function fetchQids() {
     }
   }
   for (const it of Object.values(items)) { it.classes.sort(); it.start.sort(); it.end.sort(); }
+  if (prior) {
+    const absent = Q.filter((id) => !items[id].label);
+    if (absent.length) throw new Error("Missing Wikidata labels for " + absent.join(", "));
+    Object.assign(prior.items, items);
+    fs.writeFileSync(QCACHE, JSON.stringify(prior, null, 1) + "\n");
+    console.log("qid cache additions:", Q.length, "items", Q.join(", "));
+    return;
+  }
   fs.writeFileSync(QCACHE, JSON.stringify({ retrieved: new Date().toISOString().slice(0, 10), source: "query.wikidata.org (Wikidata, CC0): for every item a polity of history.bin points at (or pointed at, or could point at): English label and description, direct classes (P31), inception/start and dissolution/end dates, the English Wikipedia sitelink, and whether a class of P31/P279* is one of the polity classes (state) or the people classes (people) named in audit-polity-names.js", state_classes: STATE_CLASSES, people_classes: PEOPLE_CLASSES, items }, null, 1) + "\n");
   console.log("qid cache written:", Q.length, "items");
 }

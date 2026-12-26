@@ -147,6 +147,18 @@ const PRESENT = new Date().getUTCFullYear();
     check("Lalibela is visible before the spurious 1700 start", town.year === 1699 &&
       town.marks.some((m) => m.id === lalibela.id) && town.labels.some((l) => l.id === lalibela.id && l.text === "Lalibela"));
 
+    const seki = battles.find((b) => b.card === "jp-406");
+    check("Sekigahara has one 1600 site and neither company charter is a battle",
+      seki && seki.place === "pl:q234188" && seki.y0 === 1600 && seki.y1 === 1600 &&
+      !battles.some((b) => ["wh-676", "wh-677", "in-501"].includes(b.card)));
+    for (const y of [1599, 1600, 1601]) {
+      const scene = await view(page, y, [136.46, 35.37], 0.6);
+      const mark = scene.marks.find((m) => m.id === "btl:pl:q234188:1600");
+      check(y + " at Sekigahara, a saltire in 1600 only", scene.year === y && (y === 1600 ? mark && mark.shape === "cross" : !mark));
+    }
+    const ny = await view(page, 1600, [-74.01, 40.7], 0.34);
+    check("no New Amsterdam mark or name in 1600", !ny.marks.some((m) => m.id === "pl:q223308") &&
+      !ny.labels.some((l) => l.text === "New Amsterdam"));
     const narva = battles.find((b) => b.card === "ru-288");
     check("Narva resolves to the 1700 battle site", narva && narva.place === "pl:q155726" && narva.y0 === 1700 && narva.y1 === 1700);
     for (const y of [1699, 1700, 1701]) {
