@@ -22737,5 +22737,144 @@
     "cardDigest": "a1d41f5e2086ec2d0316",
     "status": "research",
     "notes": "The third download did not yield a readable copy. Reconcile wh-616 with the road system’s dates and pre-Inca components. Distinguish total network estimates from the lengths inscribed in 2014. Avoid a point at Cusco."
+  },
+  "Jinsha_site": {
+    "reviewedOn": "2026-12-26",
+    "digest": "9ed37df69b264e01bda3",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Check Jinsha Museum’s precinct against the larger settlement spread. Confirm that the proposed sequence after Sanxingdui, the ivory weight and 2007 opening refer to the same site. Third address returned 503. Seek a plan of the excavated area in Chengdu."
+  },
+  "KV5": {
+    "reviewedOn": "2026-12-26",
+    "digest": "78d41e1075c858d6b4ee",
+    "cardDigest": "a02ff977375886de8b2c",
+    "status": "research",
+    "notes": "All three links returned 403. Obtain the Theban Mapping Project’s KV5 survey and dated progress report for the changing room total. Distinguish named and depicted sons from burials. The Valley of the Kings point in eg-354 also appears on KV55. Withdrew the fallback at 32.602° E, 25.74° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "KV55": {
+    "reviewedOn": "2026-12-26",
+    "digest": "4ac704a235cdbe9b0564",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Second link returned 403. Check pl:q133423 against the named tomb entrance on the valley survey. Separate the damaged coffin’s original owner, the skeleton’s genetic relationship and the disputed identification with Akhenaten. Check the access label."
+  },
+  "Kastri_(Syros)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "a22708e0607b7e5a067b",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Compare the Syros description of Chalandriani with the defences on Kastri’s own plan. Attribute the attack hypothesis, check the industrial finds against the cemetery inventory and seek dates specific to occupation of the hill."
+  },
+  "Kfar_HaHoresh": {
+    "reviewedOn": "2026-12-26",
+    "digest": "d0831417ae70d485e49c",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Compare the dental evidence and the PLOS account of burials beneath floors. Identify the alternative to seasonal ritual use and distinguish primary interments from redeposited remains. Check the hill site independently of the modern community."
+  },
+  "King's_Chamber": {
+    "reviewedOn": "2026-12-26",
+    "digest": "1358dc08b165e042d9e0",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First link returned 503. Check Petrie’s internal measurements and coffer estimate. Qualify “highest” in light of the five spaces above. Compare the Grand Gallery route and the later shaft. An interior needs a different treatment from a pyramid point."
+  },
+  "Kokiselei": {
+    "reviewedOn": "2026-12-26",
+    "digest": "afb65de46bfdfed7e390",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First address returned 503. The Konso comparison gives overlapping ages. Check the dating method for KS4 itself, separate the complex from the assemblage and qualify the dispersal inference against evidence outside Africa."
+  },
+  "Kom_K_and_Kom_W": {
+    "reviewedOn": "2026-12-26",
+    "digest": "811b9870b1ef8ac34fdf",
+    "cardDigest": "13a56384f54cde2da1f2",
+    "status": "research",
+    "notes": "The faunal study gives 4850–4250 BCE. Compare chapter 6 and eg-020 for the position of the basket-lined pits relative to Kom K. Check the cattle sample and the limits of negative evidence for houses. Two mounds need separate survey positions."
+  },
+  "Konso": {
+    "reviewedOn": "2026-12-26",
+    "digest": "aaa596751484c683959a",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First address returned 503. Compare Beyene’s section and the younger occurrences with the stated sediment span. Separate a tuff age from the inferred age of overlying tools and reconcile the 1.74 and 1.75 million year estimates with Kokiselei."
+  },
+  "Kushinagar": {
+    "reviewedOn": "2026-12-26",
+    "digest": "ec885864b7634f3fb73b",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The Kusinara account locates the last days in a grove of the Mallas. Check Cunningham’s distance argument and local name separately from the textual tradition. Locate the excavated monuments independently of Kasia."
+  },
+  "Labyrinth_of_Egypt": {
+    "reviewedOn": "2026-12-26",
+    "digest": "0f51b7558604defed488",
+    "cardDigest": "fb86bcf472f2436922bb",
+    "status": "research",
+    "notes": "Compare the German fragment study with the temple position on the Hawara plan and eg-197. Herodotus’ total includes rooms he did not enter. Check what he actually saw and distinguish Strabo’s report from evidence of administrative use."
+  },
+  "Layer_Pyramid": {
+    "reviewedOn": "2026-12-26",
+    "digest": "203a987a5028b855357f",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Check pl:q740691 against the two pyramid locations at Zawiyet el-Aryan. Vessels from nearby mastabas give an indirect association with Khaba. Revisit the projected steps and the inference of non-use from empty chambers."
+  },
+  "Leang_Bulu'_Sipong_4": {
+    "reviewedOn": "2026-12-26",
+    "digest": "d52be9bc47f283700eff",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First link returned 503. Compare the sampled calcite and lower bounds of 43,900 and 50,200 years in the two studies. Separate the observed grouping from the reading as a hunt. Check access labels and the panel identifier against the Maros survey."
+  },
+  "Leang_Tedongnge": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e0b9b604b87ee4235367",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Check the warty pig measurements and the position of the dated growth. The 45,500 years is a minimum. Revisit the 2021 priority claim in light of later Sulawesi results and distinguish the site from Leang Bulu’ Sipong 4."
+  },
+  "Lelang": {
+    "reviewedOn": "2026-12-26",
+    "digest": "120988c4e2c9d081280d",
+    "cardDigest": "f1a27ec1e8fcec4d7628",
+    "status": "research",
+    "notes": "The household study identifies Chuyuan year four. Verify the calendar conversion, the basis for the local population percentage and the different dates given for the commandery’s fall (313 or 314). Compare ko-072 and avoid projecting a single boundary over four centuries."
+  },
+  "Liaodong": {
+    "reviewedOn": "2026-12-26",
+    "digest": "7606fda857d47e6cf3b7",
+    "cardDigest": "7136d64644cf01ba1b7e",
+    "status": "research",
+    "notes": "The border study covers northern Liaodong. Compare its reconstruction with ko-043 and the distribution of iron and daggers. Separate river geography, administrative territory and the debated outer fortifications before selecting a historical layer."
+  },
+  "Lower_Germanic_Limes": {
+    "reviewedOn": "2026-12-26",
+    "digest": "c13d1cbd6a5df3f1c9d2",
+    "cardDigest": "68e4545bb6ad7b8703f3",
+    "status": "research",
+    "notes": "The World Heritage account gives endpoints at Remagen and Katwijk. Check the dated phases of the line against the province and rm-753. A single coordinate fails to convey the extent or the separate components of the serial property. Withdrew the fallback at 5.863° E, 51.848° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "MMA_507": {
+    "reviewedOn": "2026-12-26",
+    "digest": "4a0d498c5924a5bf96df",
+    "cardDigest": "fabdf22099670834d1bd",
+    "status": "research",
+    "notes": "The Met dates the wrist guard to Dynasty 12. Compare the linen evidence with the original siege interpretation and the much earlier television date before assigning a reign. Verify the tomb near Khety independently of eg-158’s Deir el-Bahari point."
+  },
+  "Mead_site": {
+    "reviewedOn": "2026-12-26",
+    "digest": "b3d0de46caaba68369d3",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Check dates of the worked ivory against those for charcoal in the relevant occupation. Distinguish the three bluff sites and qualify regional priority. Seek a survey specific to Mead without publishing sensitive find locations."
   }
 }
