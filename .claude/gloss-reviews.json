@@ -17504,7 +17504,7 @@
   "Why_We_Fight": {
     "reviewedOn": "2026-12-26",
     "digest": "cc0fa1b655b083b023f7",
-    "cardDigest": "aec9251b6892374fae9f",
+    "cardDigest": "e079da190e9892867782",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -17521,9 +17521,9 @@
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Bohn and Britannica on the final film’s 1945 date against ww2-840’s 1944 endpoint. Read Hovland on one experiment and verified the US Army title frame at the working size.",
+    "notes": "Checked Bohn and Britannica on the final film’s 1945 date against ww2-840’s 1944 endpoint. Read Hovland on one experiment and verified the US Army title frame at the working size. Cardwell lists 1944. Corrected the release range and the date of War Comes to America on ww2-840 using Bohn and Britannica, with Bohn as card note 8. Four inherited card links about British and German propaganda failed local requests. None supports the new date.",
     "issues": []
   },
   "Wig": {
