@@ -31478,7 +31478,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dōkyō": ["Dokyo","Yuge no Dōkyō"],
 "Prince_Nagaya": ["Nagaya","Nagaya-ō","Nagaya-o","Prince Nagaya"],
 "Nagaoka-kyō": ["Nagaoka-kyo","Nagaokakyo","Nagaoka"],
-"Mokkan": ["mokkan","wooden tablets"],
+"Mokkan": ["mokkan","Japanese wooden tablets"],
 "Heian-kyō": ["Heian-kyo","Heiankyo","Heian-kyō"],
 "Emperor_Kanmu": ["Kanmu","Kammu","Emperor Kammu","Kwammu"],
 "Kurōdo-dokoro": ["Kurodo-dokoro","Kurando-dokoro","Office of the Chamberlains"],
