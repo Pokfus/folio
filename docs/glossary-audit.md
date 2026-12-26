@@ -247,7 +247,9 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2210 · Iron pillar of Delhi through K-ration.** 13 reviews brought the total to 411. Checked the Delhi inscription against Fleet’s translation and the phosphate account against the corrosion study. The Korean annals corroborate the guards’ relay. Webb follows a halo orbit. Checked all 13 in search on desktop and phone, including 11 images. The two omissions are documented individually.
 
-**1.2211 · Ka statue through Kritios Boy.** 13 reviews brought the total to 424. Both widths passed, including searches for the two cards sharing the Kritios Boy. The portal for the Kraak thesis gave only a shell. Used both V&A records. The scene of Ramesses swinging a sword appears in Sabbahy’s chapter rather than the chapter previously cited.
+**1.2211 · Ka statue through Kritios Boy.** 13 reviews brought the total to 424. Both widths passed, including a search for the Kritios Boy, shared by two cards. The portal for the Kraak thesis gave only a shell. Used both V&A records. The scene of Ramesses swinging a sword appears in Sabbahy’s chapter rather than the chapter previously cited.
+
+**1.2212 · Kuiper belt through Lingam.** 13 reviews brought the total to 437. Merged the upstream wh-317 edit and verified the register remained current. Both widths passed. Suppressed the links to the Titans from Saturn’s moon and to alcohol as a drug from lignin and biomass. Retested the affected passages. The Met’s censer has lost its offering hand. Digital Karnak and Munich differ on height and year for the Lateran Obelisk.
 
 #### Continuation prompt
 
