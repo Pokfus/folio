@@ -1490,6 +1490,7 @@
     Dream_Stele: ["Sphinx"],
     Dunhuang_Star_Chart: ["Great_Britain"],
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
+    Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
     "Europa_(moon)": ["Galileo_Galilei"],
     Cancelleria_Reliefs: ["Vatican_City"],
     Charioteer_of_Delphi: ["Via_Sacra"],
