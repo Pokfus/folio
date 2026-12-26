@@ -180,6 +180,12 @@ function serve() {
   // Check real backgrounds after the answer and its lazy text have arrived. In
   // negative cases a positive control prevents a missing background passing.
   for (const [id, key, links] of [
+    ["astro-148", "Titan_(moon)", true],
+    ["astro-148", "Enceladus_(moon)", true],
+    ["astro-182", "Titan_(moon)", true],
+    ["astro-182", "Rhea_(mythology)", false],
+    ["gr-886", "Rhea_(mythology)", true],
+    ["gr-889", "Titans", true],
     ["astro-077", "Totality_(eclipse)", true],
     ["phi-098", "Totality_(eclipse)", false],
     ["astro-149", "Moon", false],

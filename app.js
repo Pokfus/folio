@@ -1540,6 +1540,7 @@
     "Microscope": ["Mark_Antony"],
     "Polychrome_Ceiling_of_Altamira": ["American_bison"],
     "Pig_iron": ["Pig"],
+    "Serpent_Column": ["Pausanias"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
@@ -5533,8 +5534,8 @@
      Collection root id → { the key a surface resolves to: the key it opens instead }. Applied to a card's own
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
-    // In Astronomy, the tilt, rings and satellites of Uranus belong to the planet.
-    astro: { "Uranus_(mythology)": "Uranus_(planet)" },
+    // These names refer to Solar System bodies in Astronomy.
+    astro: { "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
@@ -5638,7 +5639,7 @@
       return !(r.text && text && r.text.test(text));
     });
   }
-  function autoLinkGlossary(rootEl, answerText, offKeys, scope, cardId) {
+  function autoLinkGlossary(rootEl, answerText, offKeys, scope, cardId, hostKey) {
     if (!rootEl) return;
     const idx = glossIndexFor(scope);
     if (!idx || !idx.re) return;
@@ -5669,6 +5670,9 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
+    // A glossary popup has no card collection. Limit the moon readings to
+    // the exact names in astronomy entries, leaving mythological plurals alone.
+    const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
@@ -5689,6 +5693,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
+        if (astronomy && (surface === "Titan" || surface === "Rhea")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
            Go-Shirakawa at its SECOND mention). The pattern is case-insensitive, so "emperor Go-Shirakawa" matched the
@@ -59354,7 +59359,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.normalize();
     }
     boldBackgroundNames([el], key, title, scope);
-    autoLinkGlossary(el, "", [key].concat(glossOffList(key)), scope);
+    autoLinkGlossary(el, "", [key].concat(glossOffList(key)), scope, null, key);
   }
   // a term's illustration OR its video, floated to the top-right of its popup — one frame, like a card's.
   // Both reuse .card-img, so the delegated listener that opens the fullscreen viewer from any card image
