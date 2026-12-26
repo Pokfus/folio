@@ -24466,9 +24466,9 @@
     "aliases": "ok",
     "cards": "blocked",
     "related": "ok",
-    "notes": "Read ICOMOS 1740 against the gridded property map and ko-041. The date spans the two-site tradition, not a single panel. Dropped the count of paddlers and the reading of shamans. Kept the museum’s CC BY-SA 3.0 view and corrected the stream. No separate article. Inspected both Korean National Geographic Information Institute sheets (WHC 222346, 2025, GRS80/TM, 1:10,000). The green Daegok-ri symbol is on the southern bend, about 1.2 km in a straight line from the orange Cheonjeon-ri marker upstream. The cited distance follows the stream. Neither the common property coordinate nor the endpoints of the tradition date the single face to the narrower ko-041 range.",
+    "notes": "Read ICOMOS 1740 against the gridded property map and ko-041. The date spans the two-site tradition, not a single panel. Dropped the count of paddlers and the reading of shamans. Kept the museum’s CC BY-SA 3.0 view and corrected the stream. No separate article. Inspected both Korean National Geographic Information Institute sheets (WHC 222346, 2025, GRS80/TM, 1:10,000). The green Daegok-ri symbol is on the southern bend, about 1.2 km in a straight line from the orange Cheonjeon-ri marker upstream. The cited distance follows the stream. Neither the common property coordinate nor the endpoints of the tradition date the single face to the narrower ko-041 range. Korea Heritage Service 1112602850000 (https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaMnm1=%EB%B0%98%EA%B5%AC%EB%8C%80) gives 129.177843 E, 35.603815 N. Compared Esri World Imagery 16/25823/56284. The national treasure record describes the 4.5 by 8 m rock at Daegok-ri. Its coordinate falls at the wooded stream bend, 621 m southeast of the WHC property reference. This independently identifies the correct bend. Its late Neolithic to Bronze Age attribution does not settle the earlier work or ko-041.",
     "issues": [
-      "The published property point 35°36′30.42″ N, 129°10′26.39″ E covers both panels. Confirm the Daegok-ri face independently and reconcile the narrower card range."
+      "Reconcile the panel phases and ko-041 chronology before enabling a site window. Match the panel to the national coordinate on the gridded map."
     ],
     "history": [
       {
@@ -24501,6 +24501,33 @@
         "cards": "blocked",
         "related": "ok",
         "notes": "Read ICOMOS 1740 against the gridded property map and ko-041. The date spans the two-site tradition, not a single panel. Dropped the count of paddlers and the reading of shamans. Kept the museum’s CC BY-SA 3.0 view and corrected the stream. No separate article.",
+        "issues": [
+          "The published property point 35°36′30.42″ N, 129°10′26.39″ E covers both panels. Confirm the Daegok-ri face independently and reconcile the narrower card range."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a3c1dc07f7dfbe5571cd",
+        "cardDigest": "c1c95811dd41eb7384b3",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Read ICOMOS 1740 against the gridded property map and ko-041. The date spans the two-site tradition, not a single panel. Dropped the count of paddlers and the reading of shamans. Kept the museum’s CC BY-SA 3.0 view and corrected the stream. No separate article. Inspected both Korean National Geographic Information Institute sheets (WHC 222346, 2025, GRS80/TM, 1:10,000). The green Daegok-ri symbol is on the southern bend, about 1.2 km in a straight line from the orange Cheonjeon-ri marker upstream. The cited distance follows the stream. Neither the common property coordinate nor the endpoints of the tradition date the single face to the narrower ko-041 range.",
         "issues": [
           "The published property point 35°36′30.42″ N, 129°10′26.39″ E covers both panels. Confirm the Daegok-ri face independently and reconcile the narrower card range."
         ]
@@ -25198,9 +25225,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the academy’s district and double tomb records with ko-179. Omitted the count pending agreement on precinct limits. Verified dokaspar’s CC BY-SA 3.0 view and alternate article. UNESCO 976-003 covers three groups. Compared WHC 104790 map 2 (PDF p. 5, 1:15,000) with the Seokguram protection map 103161. The first shows urban planning and protection zones, the second is centred outside the tumuli precinct. Neither is a measured burial plan. Do not derive mound positions from the coloured blocks or the ko-234 city point.",
+    "notes": "Compared the academy’s district and double tomb records with ko-179. Omitted the count pending agreement on precinct limits. Verified dokaspar’s CC BY-SA 3.0 view and alternate article. UNESCO 976-003 covers three groups. Compared WHC 104790 map 2 (PDF p. 5, 1:15,000) with the Seokguram protection map 103161. The first shows urban planning and protection zones, the second is centred outside the tumuli precinct. Neither is a measured burial plan. Do not derive mound positions from the coloured blocks or the ko-234 city point. Korea Heritage Service 1333705120000 (https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaMnm1=%EB%8C%80%EB%A6%89%EC%9B%90) gives 129.215781 E, 35.835486 N. Compared Esri World Imagery 16/25772/56291. The national address refers to the district as a whole. Its point at the top left of the tile falls north of the cluster of circular mounds visible below it and 967 m west of the separate palace record. A point for a multipart historic site still cannot establish the park limits.",
     "issues": [
-      "Resolve precinct boundaries against an excavation survey. The Tumuli Park component and the city centre are not individual mound positions."
+      "Compare the protected district polygons with the burial survey. Keep the common city locator suppressed."
     ],
     "history": [
       {
@@ -25236,6 +25263,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Compared the academy’s district and double tomb records with ko-179. Omitted the count pending agreement on precinct limits. Verified dokaspar’s CC BY-SA 3.0 view and alternate article. UNESCO 976-003 covers three groups.",
+        "issues": [
+          "Resolve precinct boundaries against an excavation survey. The Tumuli Park component and the city centre are not individual mound positions."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "70ff40a30797f1926e3a",
+        "cardDigest": "3c04f126f066df7f7da9",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the academy’s district and double tomb records with ko-179. Omitted the count pending agreement on precinct limits. Verified dokaspar’s CC BY-SA 3.0 view and alternate article. UNESCO 976-003 covers three groups. Compared WHC 104790 map 2 (PDF p. 5, 1:15,000) with the Seokguram protection map 103161. The first shows urban planning and protection zones, the second is centred outside the tumuli precinct. Neither is a measured burial plan. Do not derive mound positions from the coloured blocks or the ko-234 city point.",
         "issues": [
           "Resolve precinct boundaries against an excavation survey. The Tumuli Park component and the city centre are not individual mound positions."
         ]
@@ -25361,9 +25415,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Read the fourteenth and nineteenth years separately from the exposed features. Compared ko-234 and UNESCO 976-002 with the separate Tumuli Park Belt. Verified the alternate article. No image on the paired card. The 2024 tile study doi:10.65509/jshs.2024.08.61.233 distinguishes a majority of late seventh- to early tenth-century material from Goryeo roof ends with sun-halo motifs. WHC 104790 map 2 shows the city protection zones. Neither the later tile finds nor this zoning map fixes a Silla building footprint. Keep the reconstructed pavilion distinct from the original stone edge.",
+    "notes": "Read the fourteenth and nineteenth years separately from the exposed features. Compared ko-234 and UNESCO 976-002 with the separate Tumuli Park Belt. Verified the alternate article. No image on the paired card. The 2024 tile study doi:10.65509/jshs.2024.08.61.233 distinguishes a majority of late seventh- to early tenth-century material from Goryeo roof ends with sun-halo motifs. WHC 104790 map 2 shows the city protection zones. Neither the later tile finds nor this zoning map fixes a Silla building footprint. Keep the reconstructed pavilion distinct from the original stone edge. Korea Heritage Service 1333700180000 (https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaMnm1=%EB%8F%99%EA%B6%81%EA%B3%BC) gives 129.226486 E, 35.834718 N. Compared Esri World Imagery 16/25772/56292–3. This record is distinct from the tumuli district farther west. The coordinate sits at the west side of a building near the top right of the tile. The open water and irregular shore are farther east. Do not equate the official point with the centre of the pond.",
     "issues": [
-      "Check the pond and palace footprints on a Silla excavation plan and locate a cleared view separating reconstruction from surviving stonework."
+      "Obtain a scaled plan of the shoreline and palace remains and verify rights for a view distinguishing rebuilt pavilions from excavated stonework."
     ],
     "history": [
       {
@@ -25399,6 +25453,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Read the fourteenth and nineteenth years separately from the exposed features. Compared ko-234 and UNESCO 976-002 with the separate Tumuli Park Belt. Verified the alternate article. No image on the paired card.",
+        "issues": [
+          "Check the pond and palace footprints on a Silla excavation plan and locate a cleared view separating reconstruction from surviving stonework."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d8e723aa207085a77bf2",
+        "cardDigest": "70a86a43548b65646268",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the fourteenth and nineteenth years separately from the exposed features. Compared ko-234 and UNESCO 976-002 with the separate Tumuli Park Belt. Verified the alternate article. No image on the paired card. The 2024 tile study doi:10.65509/jshs.2024.08.61.233 distinguishes a majority of late seventh- to early tenth-century material from Goryeo roof ends with sun-halo motifs. WHC 104790 map 2 shows the city protection zones. Neither the later tile finds nor this zoning map fixes a Silla building footprint. Keep the reconstructed pavilion distinct from the original stone edge.",
         "issues": [
           "Check the pond and palace footprints on a Silla excavation plan and locate a cleared view separating reconstruction from surviving stonework."
         ]
@@ -28706,9 +28787,9 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image. Reopened Bae’s Cambridge PDF, doi:10.1017/S0033822200031842, table 1 rows 6–8. All three samples repeat the site coordinate (127.19167 E, 36.44306 N). AERIK-5 is cultural layer 11, 30,690 ± 3,000 BP. AERIK-8 is layer 12, 20,830 ± 1,880 BP. These are sample provenances. The Seokjangni Museum profile counts thirteen archaeological layers and opened in 2006. Neither a sample row nor the facility supplies an independent trench location. Keep both counting conventions attributed.",
+    "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image. Reopened Bae’s Cambridge PDF, doi:10.1017/S0033822200031842, table 1 rows 6–8. All three samples repeat the site coordinate (127.19167 E, 36.44306 N). AERIK-5 is cultural layer 11, 30,690 ± 3,000 BP. AERIK-8 is layer 12, 20,830 ± 1,880 BP. These are sample provenances. The Seokjangni Museum profile counts thirteen archaeological layers and opened in 2006. Neither a sample row nor the facility supplies an independent trench location. Keep both counting conventions attributed. Korea Heritage Service 1333403340000 (https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaMnm1=%EC%84%9D%EC%9E%A5%EB%A6%AC) gives 127.190014 E, 36.446623 N. Compared Esri World Imagery 16/25634/55922. This official position is on the developed north bank of the Geum about 423 m northwest of Bae’s table coordinate. The national record dates charcoal in a dwelling to about 25,000–30,000 years ago without correlating the layer numbers. Neither gazetteer point can yet stand in for the trench.",
     "issues": [
-      "Reconcile Bae’s 36°26′35″ N, 127°11′30″ E with an independent Gongju excavation plan before mapping. Check the different layer counts."
+      "Locate the excavation on a plotted plan and reconcile Sohn’s cultural layers with the museum sequence."
     ],
     "history": [
       {
@@ -28741,6 +28822,33 @@
         "cards": "na",
         "related": "ok",
         "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image.",
+        "issues": [
+          "Reconcile Bae’s 36°26′35″ N, 127°11′30″ E with an independent Gongju excavation plan before mapping. Check the different layer counts."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9af71e7cea024c4c8a1d",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image. Reopened Bae’s Cambridge PDF, doi:10.1017/S0033822200031842, table 1 rows 6–8. All three samples repeat the site coordinate (127.19167 E, 36.44306 N). AERIK-5 is cultural layer 11, 30,690 ± 3,000 BP. AERIK-8 is layer 12, 20,830 ± 1,880 BP. These are sample provenances. The Seokjangni Museum profile counts thirteen archaeological layers and opened in 2006. Neither a sample row nor the facility supplies an independent trench location. Keep both counting conventions attributed.",
         "issues": [
           "Reconcile Bae’s 36°26′35″ N, 127°11′30″ E with an independent Gongju excavation plan before mapping. Check the different layer counts."
         ]
@@ -28895,9 +29003,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state. The Korean heritage notice locates stone cist 1 north of the post rows and names the lute-shaped dagger, chisel and tubular beads. The reproduced museum group in the second source numbers 33 objects. The group count supplies no individual accession or independent survey tie. Keep the chronology and object-level check open.",
+    "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state. The Korean heritage notice locates stone cist 1 north of the post rows and names the lute-shaped dagger, chisel and tubular beads. The reproduced museum group in the second source numbers 33 objects. The group count supplies no individual accession or independent survey tie. Keep the chronology and object-level check open. Korea Heritage Service 1333402490000 (https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaMnm1=%EC%86%A1%EA%B5%AD%EB%A6%AC) gives 127.031357 E, 36.260745 N. Compared Esri World Imagery 16/25676/55893. The historic site is identifiable independently of Buyeo. The point falls on a rectangular developed plot among fields, with circular features south of the road. It is not labelled as the dagger cist.",
     "issues": [
-      "Check the site chronology and dagger accession against the excavation catalogue. Register the terraces independently of modern Buyeo."
+      "Match the archaeological terraces to the site plan. Check the chronology and individual dagger accession before sign-off."
     ],
     "history": [
       {
@@ -28930,6 +29038,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state.",
+        "issues": [
+          "Check the site chronology and dagger accession against the excavation catalogue. Register the terraces independently of modern Buyeo."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6166f9a7768531a95c05",
+        "cardDigest": "5dd8be629269fb3b43e3",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "blocked",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state. The Korean heritage notice locates stone cist 1 north of the post rows and names the lute-shaped dagger, chisel and tubular beads. The reproduced museum group in the second source numbers 33 objects. The group count supplies no individual accession or independent survey tie. Keep the chronology and object-level check open.",
         "issues": [
           "Check the site chronology and dagger accession against the excavation catalogue. Register the terraces independently of modern Buyeo."
         ]
