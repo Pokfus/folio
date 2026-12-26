@@ -426,6 +426,7 @@ window.GLOSSARY_WIKI = {
 "Ptolemaic_Egypt": "Ptolemaic Kingdom",
 "Pungnaptoseong": "P'ungnapt'osŏng",
 "Puteoli": "Pozzuoli",
+"Pyxis": "Pyxis (vessel)",
 "Quaternary_extinction_event": "Late Pleistocene extinctions",
 "Quinacrine": "Mepacrine",
 "Raleigh": "Raleigh, North Carolina",
