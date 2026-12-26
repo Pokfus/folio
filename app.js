@@ -1491,6 +1491,7 @@
     Dunhuang_Star_Chart: ["Great_Britain"],
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
+    "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
     "Europa_(moon)": ["Galileo_Galilei"],
     Cancelleria_Reliefs: ["Vatican_City"],
     Charioteer_of_Delphi: ["Via_Sacra"],
