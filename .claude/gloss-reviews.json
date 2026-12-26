@@ -24286,62 +24286,288 @@
   },
   "Easter_Island": {
     "reviewedOn": "2026-12-26",
-    "digest": "5b591e62f391cb110c00",
+    "digest": "33688135fc15afc172d2",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The old account describes Polynesian inhabitants. Two later sources returned 503 and 403. Recheck settlement chronology and the destinations of the 1860s captives. The island needs its own outline independent of the national park."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Verified the readable PMC copy of Sear. UNESCO 715 preserves an older 300 CE estimate, so cited the park for monuments only. The article identifies the island. No paired landscape image.",
+    "issues": [
+      "Check the island extent against a geographic survey separately from the national park polygons. Select a landscape showing the setting of an ahu."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "5b591e62f391cb110c00",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The old account describes Polynesian inhabitants. Two later sources returned 503 and 403. Recheck settlement chronology and the destinations of the 1860s captives. The island needs its own outline independent of the national park."
+      }
+    ]
   },
   "El-Kurru": {
     "reviewedOn": "2026-12-26",
-    "digest": "fbfa38434c2e3caa99d3",
+    "digest": "3436ef75cc325cfdc564",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The cemetery account gives 12 km downstream from Jebel Barkal. Verify late use after the move to Nuri before asserting that burials ended with the 25th Dynasty. Distinguish labelled royal tombs from secure identifications."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Nuri and the guide’s early royal sequence with Ku. 1 on p. 61 of the field report. Limited the heading to the early phase. The article is site-specific.",
+    "issues": [
+      "UNESCO 1073-002 gives 18°24′36″ N, 31°46′17″ E for 4.5 ha. Check against an independent georeferenced cemetery survey and verify rights to the plan."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "fbfa38434c2e3caa99d3",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The cemetery account gives 12 km downstream from Jebel Barkal. Verify late use after the move to Nuri before asserting that burials ended with the 25th Dynasty. Distinguish labelled royal tombs from secure identifications."
+      }
+    ]
   },
   "El_Gigante_rockshelter": {
     "reviewedOn": "2026-12-26",
-    "digest": "7be564a60c28fc068952",
+    "digest": "84fe377127ad85245e3d",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Kennett’s maize study and the later crop chronology ask different questions. Separate first recovered cobs from the origin of domestication. Check the hiatus and the count of dated samples against the chronological model."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the direct cob study with the longer sequence. The hiatus describes deposition at this shelter. No exact article or matching photograph on file.",
+    "issues": [
+      "The two papers report the same rounded coordinate pair, 88.06 W and 14.22 N, and share authors. Seek independent field control and check disclosure conditions for the shelter."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7be564a60c28fc068952",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Kennett’s maize study and the later crop chronology ask different questions. Separate first recovered cobs from the origin of domestication. Check the hiatus and the count of dated samples against the chronological model."
+      }
+    ]
   },
   "Elephanta_Island": {
     "reviewedOn": "2026-12-26",
-    "digest": "8884b14534e0d1477f0c",
+    "digest": "7942f601776426c88362",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The older account gives Gharapuri. Check the stone elephant’s removal history and the evidence for Puri independently. The World Heritage cave group and the whole island require different framing."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared UNESCO 244 with the historic description under Elephanta Isle. Omitted the competing removal dates and the identification with Puri. The article is for the island.",
+    "issues": [
+      "Verify the island outline separately from the caves and the former landing place. Seek a cleared view that shows the island itself."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8884b14534e0d1477f0c",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The older account gives Gharapuri. Check the stone elephant’s removal history and the evidence for Puri independently. The World Heritage cave group and the whole island require different framing."
+      }
+    ]
   },
   "Grand_Gallery": {
     "reviewedOn": "2026-12-26",
-    "digest": "de44bf6ee7cd4a8848d3",
+    "digest": "24aabd6203e08c883c7e",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Verify the corbelled masonry and slab seats from the pyramid survey. The ScanPyramids void is a measurement above the gallery, without an established function. Sources 2 and 3 returned 503. A surface point for the pyramid cannot locate an internal space."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Verified Petrie’s ladder observations through the digitised volume, Morishima’s abstract and Procureur’s diagram. Distinguished the large void from the later north corridor. A surface point for the pyramid or a general pyramid article does not identify this interior passage. No cleared cross section in the paired material.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "de44bf6ee7cd4a8848d3",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Verify the corbelled masonry and slab seats from the pyramid survey. The ScanPyramids void is a measurement above the gallery, without an established function. Sources 2 and 3 returned 503. A surface point for the pyramid cannot locate an internal space."
+      }
+    ]
   },
   "Great_Bath,_Mohenjo-daro": {
     "reviewedOn": "2026-12-26",
-    "digest": "fc2dd64822ea3338192d",
+    "digest": "522c51f2ed253292492e",
     "cardDigest": "8b69d3ff4fe6130f3f91",
-    "status": "research",
-    "notes": "Mackay’s SD area report distinguishes the tank, masonry and drains. Confirm the measured depth and waterproofing from the section. A suggested ritual use and the date of the city as a whole need separate qualifications. Check the offset from in-010’s city position."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the tank section in Mackay with Marshall and Kenoyer’s interpretation. The heading covers the urban phase on in-010. Confirmed the Great Bath redirect and Saqib Qayyum’s CC BY-SA 3.0 photograph.",
+    "issues": [
+      "Check the SD area survey against the inherited coordinates at 68.139 E, 27.329 N. Distinguish the tank from the urban site."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "fc2dd64822ea3338192d",
+        "cardDigest": "8b69d3ff4fe6130f3f91",
+        "status": "research",
+        "notes": "Mackay’s SD area report distinguishes the tank, masonry and drains. Confirm the measured depth and waterproofing from the section. A suggested ritual use and the date of the city as a whole need separate qualifications. Check the offset from in-010’s city position."
+      }
+    ]
   },
   "Great_Wall_of_China": {
     "reviewedOn": "2026-12-26",
-    "digest": "f8bdffbddf23e023c16e",
+    "digest": "283b44db3b08bc9d6c06",
     "cardDigest": "22a96fda9a5c7cc5d174",
-    "status": "research",
-    "notes": "The Chinese discussion reports 21,196.18 km for all periods in 2012, distinct from the Ming total. Compare wh-407, cnh-722 and Qin long walls. No single wall or year represents the entire surveyed system."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Checked the Chinese survey total against the separate Ming figure and distinguished the early platforms from hollow towers. Compared wh-407, cnh-722 and the CC BY-SA 3.0 Han wall view near Dunhuang. The alternate article opened. No single pin or static frontier represents the network across dynasties.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f8bdffbddf23e023c16e",
+        "cardDigest": "22a96fda9a5c7cc5d174",
+        "status": "research",
+        "notes": "The Chinese discussion reports 21,196.18 km for all periods in 2012, distinct from the Ming total. Compare wh-407, cnh-722 and Qin long walls. No single wall or year represents the entire surveyed system."
+      }
+    ]
   },
   "Great_house_(Chacoan)": {
     "reviewedOn": "2026-12-26",
-    "digest": "43cbb34dbf92e54b593e",
+    "digest": "062d12b3e94593b77fd8",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The regional study distinguishes great houses and great kivas. Limited residence is an interpretation. Check the count and chronological scope across the Four Corners. One Chaco Canyon coordinate is inappropriate for the type. Withdrew the fallback at 107.962° W, 36.061° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the regional chronology in Pinotti’s full text with the National Park Service description of construction and interpretation. Dropped the count without a common definition. The generic type spans multiple communities. Kept the article and single-site window absent. No paired building image.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "43cbb34dbf92e54b593e",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The regional study distinguishes great houses and great kivas. Limited residence is an interpretation. Check the count and chronological scope across the Four Corners. One Chaco Canyon coordinate is inappropriate for the type. Withdrew the fallback at 107.962° W, 36.061° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Gusuku": {
     "reviewedOn": "2026-12-26",
