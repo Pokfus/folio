@@ -109,7 +109,6 @@ window.GLOSSARY_WIKI = {
 "Consul_(representative)": "Consul (diplomacy)",
 "Coptic_alphabet": "Coptic script",
 "Correlation_(statistics)": "Correlation",
-"Cosmetics": "Beauty and cosmetics in ancient Egypt",
 "Cowherd_and_Weaver_Girl": "The Cowherd and the Weaver Girl",
 "Cross-Strait_relations": "Cross-strait relations",
 "Crown_Dependency": "Crown Dependencies",

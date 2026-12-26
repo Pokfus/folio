@@ -21324,7 +21324,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bukhansan_Monument": "555 or 568",
 "Queen_Seondeok_of_Silla": "r. 632–647",
 "Cheomseongdae": "632–647",
-"Crowns_of_Silla": "c. 400–600",
+"Crowns_of_Silla": "c. 400–600 CE",
 "Hwangnyongsa": "553 – 1238 CE",
 "Jindeok_of_Silla": "reigned 647 – 654 CE",
 "Muyeol_of_Silla": "reigned 654 – 661 CE",
