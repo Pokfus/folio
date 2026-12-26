@@ -1689,6 +1689,9 @@ if (!PACK) {   // a pack names no period capitals: its cards carry their own mar
   const byTitle = new Map();
   for (const s of keptSeries) { if (s.unlinked) continue;   // an unlinked state takes no card's capitals: it carries no card
     byTitle.set(s.label.toLowerCase(), s.key); for (const n of s.rows.map((r) => r.name)) byTitle.set(n.toLowerCase(), s.key); }
+  // Splitting the Ryukyu islands and the 1600–02 transition reuses the shogunate's source title.
+  // Keep the Edo statement on the actual government even if a component was registered last.
+  if (keptSeries.some((s) => s.key === "tokugawa")) byTitle.set("tokugawa shogunate", "tokugawa");
   // An overseas component may carry the old composite name in the source. Keep its
   // capital with the original series and, in the gap, the named home component.
   for (const s of keptSeries) {
@@ -1745,7 +1748,15 @@ const same = (p, seg) => { const l = []; for (let L = 0; L + 1 < LOD_M.length; L
 const jpos = arcsOut.map((a) => (a.core ? { a: JPOS_OUT.get(a.va.join(",")) || same(a.va, a.core.segA), b: JPOS_OUT.get(a.vb.join(",")) || same(a.vb, a.core.segB) } : null));
 const sources = [clioSrc, coastSrc, adm0Src].map((s) => ({ id: s.id, name: s.name, version: s.version, url: s.url, licence: s.licence, licenceUrl: s.licenceUrl, attribution: s.attribution, retrieved: s.retrieved, sha256: s.sha256 }));
 // Folio's adaptations of Cliopatria's CC BY 4.0 rows (geometry-fixes.json): named here so the credits page, which reads only the files' headers, says so too
-if (GEOM_FIXES.length) sources[0].adaptations = GEOM_FIXES.map((fx) => ({ series: fx.series, date: fx.date, what: fx.what, doc: fx.add || fx.parts ? "docs/atlas-v2-border-audit.md §8" : "docs/atlas-v2-border-audit.md §7" }));
+if (GEOM_FIXES.length) {
+  // A correction may require many separate component checks. Keep every distinct credit in source order.
+  const credits = new Map();
+  for (const fx of GEOM_FIXES) {
+    const credit = { series: fx.series, date: fx.date, what: fx.what, doc: fx.add || fx.parts ? "docs/atlas-v2-border-audit.md §8" : "docs/atlas-v2-border-audit.md §7" };
+    credits.set(JSON.stringify(credit), credit);
+  }
+  sources[0].adaptations = [...credits.values()];
+}
 // the retrieval date of the capitals: the day the generated state-capitals.js was last committed, frozen with the table (Phase 5 deleted the file; docs/atlas-v2-phase5-plan.md §4.6)
 const scRetrieved = FROZEN_CAPS.retrieved; if (!/^\d{4}-\d{2}-\d{2}$/.test(scRetrieved || "")) throw new Error("frozen/state-capitals.json has no retrieval date");
 sources.push({ id: SRC.wd, name: "Wikidata — the period capitals of the pilot polities (each state's P36 statements with their qualifiers, via state-capitals.js)", version: "state-capitals.js as committed", url: "https://www.wikidata.org/", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/", attribution: "Wikidata, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).", retrieved: scRetrieved });
