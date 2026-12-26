@@ -1,17 +1,17 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2205 · ongoing.** All 16,726 live terms screened. **346 fully reviewed (2.069%)**, including one new term, 2 partially investigated (0.012%), 16,378 screened only (97.919%). Of the 16,380 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
+**26 December 2026 · Folio 1.2206 · ongoing.** All 16,726 live terms screened. **359 fully reviewed (2.146%)**, including one new term, 2 partially investigated (0.012%), 16,365 screened only (97.842%). Of the 16,367 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
 
 ## Resume here
 
-**object-006** has 39 of 39 complete. **object-007** has 39 of 39 complete. **object-008** has 26 of 39 complete. **object-009** has 0 of 39 complete. Continue at object-008 with Gilt-bronze Incense Burner of Baekje. Objects 001–005 are complete. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
+**object-006** has 39 of 39 complete. **object-007** has 39 of 39 complete. **object-008** has 39 of 39 complete. **object-009** has 0 of 39 complete. Continue at object-009 with Grave goods. Objects 001–005 are complete. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
 ```sh
-node .claude/gloss-audit.js --check --batch=object-008 --out=/tmp/folio-audit.json
-node .claude/check-links.js --batch=object-008
-node -e 'const a=require("/tmp/folio-audit.json");console.log(a.rows.filter(r=>r.batch==="object-008"&&r.status!=="complete"))'
+node .claude/gloss-audit.js --check --batch=object-009 --out=/tmp/folio-audit.json
+node .claude/check-links.js --batch=object-009
+node -e 'const a=require("/tmp/folio-audit.json");console.log(a.rows.filter(r=>r.batch==="object-009"&&r.status!=="complete"))'
 ```
 
 With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --batch=pilot`. A batch bypasses the monthly link cache. Inspect actual GET responses, redirects, article contents, dates and access conditions. Treat the link checker's “broken” bucket as leads. Record the observed failure separately from the editorial decision.
@@ -36,14 +36,14 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2205 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2206 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,726 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,739 / 6,985 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,745 / 6,979 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,339 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 361 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,110 / 12,616 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,326 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 374 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,122 / 12,604 |
 | With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,960 / 13,766 |
 | Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,859 / 0 / 1,101 |
 | Both image and window | 1,212 | 1,213 | 1,230 |
@@ -53,7 +53,7 @@ The baseline is the complete data at `716a53aaa`, inventoried before editing in 
 | Possible missing sentence markers | 556 | 554 | 504 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,168 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,238 / 1,938 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,238 / 1,939 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
@@ -61,7 +61,7 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Discovery.** Of 13,782 cards, 13,477 have a literal case-folded answer match, 305 lack one and 61 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,087 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 212 terms share a claimed surface, 221 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,258 terms. A further check flags 866 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
 * **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 504 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 804, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 2,921 under a conservative first-tag test.
+* **Atlas and images.** 820 place candidates lacked a window, now 804, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 2,909 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -218,9 +218,15 @@ Started at merged #1243 (`a3d908485`). A fresh comparison reproduced 16,726 term
 
 Tested both groups through search, keyboard activation, source notes, scrolling and the image viewer at 1280 and 390 CSS pixels in light and dark themes. Used downloaded image responses for repeatability. Retested the village of Mut, the Ding glaze, the Sphinx, the British Library, the museum at Cerveteri and the Galileo spacecraft after addressing misleading links. Echinus goes to no Wikipedia tile because the architectural sense has a section of a broader article. No geography change. The Dream Stele is the inscribed slab, distinct from the Great Sphinx.
 
+**1.2204–1.2206 · Eye of Horus through Goryeo ware.** Reviewed 39 entries in three groups of 13, with 35 new illustrations, one retained shield, one improved fresco credit and two omissions. The three groups took the register to 333, 346 and 359 complete. Each reader check used both widths. Rechecked Naples, Nangnang, Buyeo, the Three Kingdoms of Korea, the royal title at Chungju and the Gommateshwara statue after correcting links. In the last case the reader had offered rice for a historian and the Ganges for a dynasty.
+
+The Neungsan-ri article names different museums in its caption and summary, so the burner’s description gives the findspot. The Gangnido illustration is a later copy. The two dated accounts of the Gommateshwara statue differ by two years. The Goguryeo tombs cover multiple groups in two countries, confirmed against both UNESCO listings. The Ji’an card locator would misrepresent them as one site. No Atlas changes.
+
+The glossary page (27), images (44), book rules (17), deck glossary (22) and Atlas windows (44) passed. The first Atlas run timed out closing Olduvai Gorge with other tests running. The independent rerun completed without changing the suite or the application to accommodate the timeout.
+
 #### Continuation prompt
 
-> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 346 complete, two blocked and 16,378 screened only. Preserve previous evidence and assignments. Resume at object-008 with Gilt-bronze Incense Burner of Baekje. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
+> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 359 complete, two blocked and 16,365 screened only. Preserve previous evidence and assignments. Resume at object-009 with Grave goods. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
 
 
 ### Pilot validation
