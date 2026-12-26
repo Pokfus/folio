@@ -18180,7 +18180,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Praying_town": "1651 – 1675",
 "Pueblo_Revolt": "10 August 1680",
 "Reconquest_of_New_Mexico": "1692 – 1696",
-"Wampum": "c. 1600 – 1700",
+"Wampum": "17th century as colonial currency",
 "Battle_of_Oriskany": "6 August 1777",
 "Deerskin_trade": "c. 1670 – 1820",
 "Indian_slave_trade": "c. 1492 – 1867",
