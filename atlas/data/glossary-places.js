@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdc3479c43167c6f","counts":{"terms":1857,"points":1621,"countries":236,"windows":2930,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2380d66e0f6849cf","counts":{"terms":1857,"points":1621,"countries":236,"windows":2927,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2006,7 +2006,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdc3479c43167c6f","counts":
 "Arch_of_Constantine":[12.481,41.898,"coord",0,0,0],
 "Arch_of_Septimius_Severus":[12.481,41.898,"coord",0,0,0],
 "Arch_of_Titus":[12.481,41.898,"coord",0,0,0],
-"Archaic_temple":[22.993,37.915,"coord",0,0,0],
 "Archanes":[25.164,35.237,"town",0,0,0],
 "Archbasilica_of_Saint_John_Lateran":[12.481,41.898,"coord",0,0,0],
 "Arctic_Ocean":[-3.239,79.139,"coord",0,0,0],
@@ -2097,7 +2096,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdc3479c43167c6f","counts":
 "Bamako":[-8.002,12.652,"capital",0,0,0],
 "Ban_Gioc–Detian_Falls":[106.722,22.856,"region",0,0,0],
 "Bandar_Seri_Begawan":[114.933,4.883,"capital",0,0,0],
-"Banditaccia_necropolis":[12.108,42.002,"coord",0,0,0],
 "Bangkok":[100.515,13.752,"capital",0,0,0],
 "Bangladesh":[89.68,24.21,"country","adm0:bgd",0,11.65,88.02,20.74,92.63,26.62],
 "Bangui":[18.558,4.367,"capital",0,0,0],
@@ -2127,7 +2125,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdc3479c43167c6f","counts":
 "Belgorod":[37.277,50.876,"admin1","adm1:rus:ru-bel",0,27.06,35.282,49.803,39.272,51.421],
 "Belgorod_Oblast":[37.277,50.876,"admin1","adm1:rus:ru-bel",0,27.06,35.282,49.803,39.272,51.421],
 "Belgrade":[20.466,44.821,"capital",0,0,0],
-"Belitung_shipwreck":[107.917,-2.833,"coord",0,0,0],
 "Belize":[-88.71,17.2,"country","adm0:blz",0,26.35,-89.24,15.88,-87.79,18.48],
 "Belmopan":[-88.767,17.252,"capital",0,0,0],
 "Belukha_Mountain":[86.59,49.808,"coord",0,0,0],

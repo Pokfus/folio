@@ -1345,7 +1345,7 @@
 "Axon":{"s":"ok"},
 "Ay_(pharaoh)":{"s":"ok"},
 "Ayia_Irini":{"s":"disambig","t":"Agia Eirini"},
-"Ayia_Triada":{"s":"disambig","t":"Agia Triada"},
+"Ayia_Triada":{"s":"ok","t":"Hagia Triada","m":true},
 "Ayia_Triada_sarcophagus":{"s":"ok","t":"Hagia Triada Sarcophagus","m":true},
 "Ayn_Ghazal_statues":{"s":"ok"},
 "Ayurbarwada_Buyantu_Khan":{"s":"ok"},
