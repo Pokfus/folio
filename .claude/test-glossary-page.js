@@ -198,6 +198,17 @@ function serve() {
     check(id + (links ? " links " : " excludes ") + key, !!found === links);
   }
 
+  // Search opens a popup without a card id, so it has to use the host term's
+  // subject. Check both the destination and the repeated name in the prose.
+  await page.goto(base + "#search");
+  await page.locator("#srchInput").fill("Rhea");
+  await page.locator('[data-sterm="Rhea_(moon)"]').press("Enter");
+  const description = page.locator(".gloss-win .gloss-desc");
+  await description.locator('.ttip[data-k="Titan_(moon)"]').waitFor();
+  check("Rhea's moon entry links Titan to the moon", await description.locator('.ttip[data-k="Titan_(moon)"]').count() === 1);
+  check("Rhea's moon entry skips its own name and the goddess", !await description.locator('.ttip[data-k^="Rhea_("]').count());
+  await page.locator(".gloss-win .gloss-close").press("Enter");
+
   check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
   await page.close();
   await browser.close();
