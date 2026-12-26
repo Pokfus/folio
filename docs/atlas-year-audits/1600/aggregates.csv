@@ -1,0 +1,10 @@
+fid,name,components,equal,identical_coordinates,bracket_km2,union_km2,pair_intersection_km2,only_bracket,only_parts,xor_km2,extra_at,missing_at
+8475,(Kingdom of France),8480,True,False,461565.889708083,461565.889708083,0,0,0,0,,
+8510,(Alliance between Papal States and Spanish Empire),8522+8517,True,False,7220807.71968312,7220807.71968312,0,0,0,0,,
+8515,(Holy Roman Empire),8529,True,False,293665.823572028,293665.823572028,0,0,0,0,,
+8517,(Spanish Empire),8535+8540,True,False,7179062.612394507,7179062.612394507,0,0,0,0,,
+8518,(Habsburg Monarchy),8502,True,False,351731.328167517,351731.328167517,0,0,0,0,,
+8520,(Dutch Republic),8516,True,False,36446.852492928,36446.852492928,0,0,0,0,,
+8536,(Kingdom of England),8525,True,False,215576.444914246,215576.444914246,0,0,0,0,,
+8538,(Portuguese Empire),8511+8509,True,False,55568.95418551,55568.95418551,0,0,0,0,,
+8510,(Alliance between Papal States and Spanish Empire),8522+8535+8540,True,False,7220807.71968312,7220807.71968312,0,0,0,0,,
