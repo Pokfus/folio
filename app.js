@@ -1485,7 +1485,8 @@
     Altar_of_Victory: ["Greek_altar"],
     CSS_Alabama: ["Alabama"],
     Cancelleria_Reliefs: ["Vatican_City"],
-    Charioteer_of_Delphi: ["Via_Sacra"]
+    Charioteer_of_Delphi: ["Via_Sacra"],
+    Bombard: ["Turkey"]
   });
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
