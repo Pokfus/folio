@@ -1495,6 +1495,8 @@
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
     "Goguryeo_Monument,_Chungju": ["Goryeo"],
     Gommateshwara_statue: ["Ganges", "Rice"],
+    Handscroll: ["Colophon_(publishing)"],
+    Hansatsu: ["Fukui_(city)"],
     "Europa_(moon)": ["Galileo_Galilei"],
     Cancelleria_Reliefs: ["Vatican_City"],
     Charioteer_of_Delphi: ["Via_Sacra"],
