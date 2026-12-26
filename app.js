@@ -1504,6 +1504,7 @@
     Lakes_and_rivers_of_Titan: ["Titans"],
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
+    Lung: ["Air_sac"],
     Prometheus: ["Iapetus_(moon)"],
     "gw-320": ["Iapetus_(moon)"],
     "gw-698": ["Iapetus_(moon)"],
