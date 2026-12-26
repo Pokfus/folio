@@ -3750,5 +3750,30 @@
     "related": "ok",
     "notes": "Compared eg-882 with Hamdan’s floodplain assemblage and the Aswan workshop report. The 850–900 °C estimate applies to the samples, not all Egyptian kilns. Checked the rounded conversion from 1,562–1,652 °F. Cleveland 1915.61 gives the marl fabric and Middle Kingdom context. Verified the dedicated article and kept the two study areas separate from the general ware.",
     "issues": []
+  },
+  "Bull_Headed_Lyre_of_Ur": {
+    "reviewedOn": "2026-12-26",
+    "digest": "3bf7a3ba01a6ba49f5af",
+    "cardDigest": "c1c5cba006ef9acecd47",
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "improved",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "improved",
+    "related": "ok",
+    "notes": "Checked U.10556, PG 789 and B17694 against Hansen cat. 58, pp. 105–6 and Woolley’s excavation report and plate list, 105–107. The Met catalogue describes a bear supporting the instrument. Corrected the dance claim in art-046 and replaced the fragile terminal-period archive address in all four card references and here. The CC BY 2.0 Harrsch view shows the surviving head and panels. The Royal Cemetery link leads to the findspot. The object itself needs no window.",
+    "issues": []
   }
 }
