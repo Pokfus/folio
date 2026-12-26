@@ -1513,6 +1513,7 @@
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],
     "Sterol": ["Alcohol_(drug)"],
+    "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
     Rings_of_Saturn: ["Equator"],
     Plaster: ["Paris"],
     Pensive_Bodhisattva: ["Somatosensory_system"],

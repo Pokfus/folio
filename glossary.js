@@ -21384,7 +21384,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Black_Obelisk_of_Shalmaneser_III": "c. 828 – 827 BCE",
 "Khorsabad_Lamassu": "c. 713 – 706 BCE",
 "Harp_Player_of_Keros": "c. 2800–2200 BCE",
-"Tell_Asmar_Worshipper": "c. 2900–2550 BCE",
+"Tell_Asmar_Worshipper": "c. 2900–2600 BCE",
 "Standard_of_Ur": "c. 2600–2400 BCE",
 "Ram_in_a_Thicket": "c. 2600–2400 BCE",
 "Bull_Headed_Lyre_of_Ur": "c. 2550–2400 BCE",
