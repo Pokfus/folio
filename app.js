@@ -1535,6 +1535,7 @@
     "Electrical_telegraph": ["Pulse_(legume)"],
     "Enceladus_(moon)": ["Tide"],
     "Fawn_with_Birds": ["Meshwesh"],
+    "Io_(moon)": ["Tide"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
