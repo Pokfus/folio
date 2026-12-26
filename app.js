@@ -1510,6 +1510,8 @@
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
     "SS_Exodus": ["State_of_Palestine"],
     "Servant_statue": ["Somatosensory_system"],
+    "Shepherd_moon": ["Uranus_(mythology)"],
+    "Shuriken": ["Iga_Province"],
     Rings_of_Saturn: ["Equator"],
     Plaster: ["Paris"],
     Pensive_Bodhisattva: ["Somatosensory_system"],
