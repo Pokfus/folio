@@ -1536,6 +1536,8 @@
     "Enceladus_(moon)": ["Tide"],
     "Fawn_with_Birds": ["Meshwesh"],
     "Io_(moon)": ["Tide"],
+    "Metope": ["Somatosensory_system"],
+    "Microscope": ["Mark_Antony"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
