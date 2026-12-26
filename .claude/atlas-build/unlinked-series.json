@@ -139,6 +139,7 @@
     "montenegro": { "label": "Montenegro", "cliopatria": ["Montenegro"], "years": [1885,1910], "unlinked": true, "by": "atlas year audit 1900 CE" },
     "kelantan": { "label": "Kelantan", "cliopatria": ["Kelantan"], "years": [1900,1904], "unlinked": true, "by": "atlas year audit 1900 CE" },
     "cretan_state": { "label": "Cretan State", "cliopatria": ["Cretan State"], "years": [1898,1904], "unlinked": true, "by": "atlas year audit 1900 CE" },
+    "bali": { "label": "Bali", "cliopatria": ["Bali"], "years": [1849,1904], "unlinked": true, "by": "atlas year audit 1900 CE" },
     "luxembourg": { "label": "Luxembourg", "cliopatria": ["Luxembourg"], "years": [1890,1914], "unlinked": true, "by": "atlas year audit 1900 CE" },
     "perlis": { "label": "Perlis", "cliopatria": ["Kedah-Perlis District"], "years": [1842,1907], "unlinked": true, "by": "atlas year audit 1900 CE" },
     "andorra": { "label": "Andorra", "cliopatria": ["Principality of Andorra"], "years": [1840,1919], "unlinked": true, "by": "atlas year audit 1900 CE" },
