@@ -3278,7 +3278,7 @@
   },
   "National_Loaf": {
     "reviewedOn": "2026-12-26",
-    "digest": "97ed0d8125211de48eac",
+    "digest": "bd8806ac6e775ef7dd17",
     "cardDigest": "e8c3f9e232a968626ea1",
     "status": "complete",
     "action": "improved",
@@ -3298,7 +3298,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked ww2-565 against the March debate and Hancock and Gowing on shipping. Distinguished the 85 per cent milling yield from the transitional allowance of up to a quarter white flour from existing stocks. IWM D 6567 shows the bakery queue in London. No individual loaf can be identified with confidence, so the public-domain image gives shopping context only. A national bread policy has no site.",
+    "notes": "Checked ww2-565 against the March debate and Hancock and Gowing on shipping. Distinguished the 85 per cent milling yield from the transitional allowance of up to a quarter white flour from existing stocks. IWM D 6567 shows the bakery queue in London. No individual loaf can be identified with confidence, so the public-domain image gives shopping context only. A national bread policy has no site. Checked that the 85% extraction target and 25% mixing allowance remain distinct after the units edit.",
     "issues": []
   },
   "Ophiuchus": {
@@ -4328,7 +4328,7 @@
   },
   "Atmosphere_of_Earth": {
     "reviewedOn": "2026-12-26",
-    "digest": "f07cc9ce4f098ed01223",
+    "digest": "1a92a6994685a16c1e4b",
     "cardDigest": "f18bf662b372029e2567",
     "status": "complete",
     "action": "improved",
@@ -4348,7 +4348,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked the rounded dry volume fractions against Williams and the layer order, weather and ozone against NASA Science and astro-123. Verified the crescent and horizon in the NASA Earth Observatory photograph without claiming boundaries are visible. Checked exosphere and Earth links, notes and zoom at both widths. Global envelope without a pin.",
+    "notes": "Checked the rounded dry volume fractions against Williams and the layer order, weather and ozone against NASA Science and astro-123. Verified the crescent and horizon in the NASA Earth Observatory photograph without claiming boundaries are visible. Checked exosphere and Earth links, notes and zoom at both widths. Global envelope without a pin. Confirmed that 78% and 21% refer to volume in dry air and checked their rendering.",
     "issues": []
   },
   "Carbon": {
@@ -4428,7 +4428,7 @@
   },
   "Amber": {
     "reviewedOn": "2026-12-26",
-    "digest": "313f2fc60cbf21553306",
+    "digest": "be419b673270e2511b1e",
     "cardDigest": null,
     "status": "complete",
     "action": "improved",
@@ -4448,7 +4448,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the GIA account of fossil resin and inclusions and checked the four analyses of one bead in Murillo-Barroso et al. The date describes the burial context. Verified the resin link and chose Lanzi’s CC BY-SA 3.0 group for colour variation after checking two Commons options. Tested zoom and notes in both layouts. The Iberian find is an example, not an origin pin.",
+    "notes": "Read the GIA account of fossil resin and inclusions and checked the four analyses of one bead in Murillo-Barroso et al. The date describes the burial context. Verified the resin link and chose Lanzi’s CC BY-SA 3.0 group for colour variation after checking two Commons options. Tested zoom and notes in both layouts. The Iberian find is an example, not an origin pin. Retested the 4th millennium BCE date after correcting the era suffix.",
     "issues": []
   },
   "Antimony": {
@@ -5528,7 +5528,7 @@
   },
   "Bamboo_and_wooden_slips": {
     "reviewedOn": "2026-12-26",
-    "digest": "53a047639c2c25d1b182",
+    "digest": "c62aa4d870bc1ec4e8f8",
     "cardDigest": "83a3922f71582825c17c",
     "status": "complete",
     "action": "improved",
@@ -5548,7 +5548,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Liu on the main period of use and Staack on bindings and disrupted sequences support the comparison with cnh-936. The start label is approximate. Marked Gary Todd’s CC0 Warring States display as a copy. Tested China, notes and the enlarged columns in both layouts. Many finds, no single location.",
+    "notes": "Liu on the main period of use and Staack on bindings and disrupted sequences support the comparison with cnh-936. The start label is approximate. Marked Gary Todd’s CC0 Warring States display as a copy. Tested China, notes and the enlarged columns in both layouts. Many finds, no single location. Checked the 5th century BCE and 4th century CE forms in both layouts.",
     "issues": []
   },
   "Banliang": {
@@ -5753,7 +5753,7 @@
   },
   "Apadana_tribute-bearers_relief": {
     "reviewedOn": "2026-12-26",
-    "digest": "e6a27ce50e0aa1adf6ab",
+    "digest": "c99f0efb4fc9c122dd31",
     "cardDigest": "58dba153fbda3cd0dca7",
     "status": "complete",
     "action": "improved",
@@ -5773,7 +5773,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Read Schmidt on the paired stairs and Khatchadourian on the three registers, twenty-three delegations and gifts. Checked art-096 and the era of the works. Examined A.Davey’s CC BY 2.0 east stairway panel and tested the Persepolis link, zoom and references in both layouts. Two stairways, no single verified panel pin or dedicated article.",
+    "notes": "Read Schmidt on the paired stairs and Khatchadourian on the three registers, twenty-three delegations and gifts. Checked art-096 and the era of the works. Examined A.Davey’s CC BY 2.0 east stairway panel and tested the Persepolis link, zoom and references in both layouts. Two stairways, no single verified panel pin or dedicated article. Retested the numeral for the 23 groups on the staircase.",
     "issues": []
   },
   "Argo": {

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2196 · ongoing.** All 16,726 live terms screened. **242 fully reviewed (1.447%)**, including one new term, 2 partially investigated (0.012%), 16,482 screened only (98.541%). Of the 16,484 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
+**26 December 2026 · Folio 1.2197 · ongoing.** All 16,726 live terms screened. **242 fully reviewed (1.447%)**, including one new term, 2 partially investigated (0.012%), 16,482 screened only (98.541%). Of the 16,484 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
 
 ## Resume here
 
@@ -36,7 +36,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2196 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2197 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,726 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,697 / 7,027 / 2 |
@@ -178,7 +178,7 @@ Started on merged #1241 after #1232 and #1237. The initial check returned 48 com
 * **Fa-Hien Lena.** [Premathilake and Erandathee Kumari](https://doi.org/10.29173/anlk656), figs. 1 and 3b, distinguish the excavation east of the larger chamber. [Stock et al.](https://doi.org/10.29173/anlk637), figs. 1–2, show the regional setting and burial FH8 in context 248 of the 2012 section. Neither anchors Shelter B to a surveyed latitude and longitude. Q3721993 cites an import from English Wikipedia. Seek a georeferenced field plan or control point for the excavated shelter and independent agreement with the registry. Do not shift the visitor marker east by an estimated distance.
 * **Yuchanyan Cave.** [Boaretto et al.](https://doi.org/10.1073/pnas.0900539106), fig. 1, show the entrance, a local excavation grid and a height mark. There is no horizontal geographic tie. The national inset cannot resolve a 2.9 km discrepancy. Q915738 still has no source for its coordinate. Wiley did not return the full [micromorphology study](https://doi.org/10.1002/gea.21771). Seek a surveyed entrance or a grid tied to a known datum and an agreeing registry source. Used the published spelling Daoxian to avoid linking the county to Tao.
 
-### Objects 002–005 · 1.2196
+### Objects 002–005 · 1.2197
 
 Started at merged #1242 (`f9b6438ac`). The live comparison reproduced 16,726 terms, 86 complete, two blocked, 16,638 screened only and no drift. All 438 batch assignments remain fixed. The final comparison found 242 complete, two blocked, 16,482 screened only and no stale or changed rows. All 86 previous completions were unchanged. The two open records retain their earlier findings.
 
@@ -202,7 +202,7 @@ Started at merged #1242 (`f9b6438ac`). The live comparison reproduced 16,726 ter
 * Fa-Hien Lena — rechecked the excavation layout and section views in Premathilake and Erandathee Kumari and Stock et al. [Wedage’s dissertation](https://doi.org/10.22032/dbt.46905) reproduces the methods giving 6°38′55″ N, 80°12′55″ E for the site as a whole. It describes both chambers together. The less precise position in the lithics paper describes the village. Neither supplies a separate georeferenced survey of the Shelter B entrance. A Wikipedia import is not corroboration.
 * Yuchanyan Cave — revisited the earlier Boaretto plan finding. Its elevation and local grid lack a horizontal control tie. The publisher and repository checks did not recover an accessible copy of the Wiley micromorphology paper, and the coordinate in Q915738 still lacks a reference. Obtain an independently surveyed entrance or a plan tied to identified control points and a known datum before changing either location.
 
-**Integration checks.** The non-browser job on [#1242](https://github.com/Pokfus/folio/actions/runs/51866444352) passed. The frame gate, phone job and all seven browser shards failed there. The recorded frame discrepancy was 802 × 637 against 796 × 647 with an eight-pixel tolerance. Keep the upstream failures separate from this branch’s results. Local glossary page, book rules, image, source, window, discovery, era and deck glossary runs passed. The full Atlas performance run timed out at 650 seconds in fixed views on SwiftShader. The 154 registry checks, card face generation and place checks passed. Split, Wikipedia, question, documentation, plan, standards, date citation, number and size checks passed. Style still reports advisory findings outside the reviewed material. The Atlas study suite passed 146 of 147 checks. The search for “hills” returned mountain ranges ahead of the expected result, also reproduced on an isolated copy of #1242. The admin editor timed out waiting for `#admin-edit-fab` at line 163, also seen in the upstream logs. Kept the existing Atlas baselines. See [#1243](https://github.com/Pokfus/folio/pull/1243) for hosted checks.
+**Integration checks.** The non-browser job on [#1242](https://github.com/Pokfus/folio/actions/runs/51866444352) passed. The frame gate, phone job and all seven browser shards failed there. The recorded frame discrepancy was 802 × 637 against 796 × 647 with an eight-pixel tolerance. Keep the upstream failures separate from this branch’s results. Local glossary page, book rules, image, source, window, discovery, era and deck glossary runs passed. The full Atlas performance run timed out at 650 seconds in fixed views on SwiftShader. The 154 registry checks, card face generation and place checks passed. Split, Wikipedia, question, documentation, plan, standards, date citation, number and size checks passed. Comparing the style report against #1242 caught new number, percentage and era warnings on five entries. Corrected these and repeated both reader layouts. No new style findings remain. The Atlas study suite passed 146 of 147 checks. The search for “hills” returned mountain ranges ahead of the expected result, also reproduced on an isolated copy of #1242. The admin editor timed out waiting for `#admin-edit-fab` at line 163, also seen in the upstream logs. Kept the existing Atlas baselines. See [#1243](https://github.com/Pokfus/folio/pull/1243) for hosted checks.
 
 #### Continuation prompt
 
