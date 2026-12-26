@@ -1512,6 +1512,7 @@
     "Servant_statue": ["Somatosensory_system"],
     "Shepherd_moon": ["Uranus_(mythology)"],
     "Shuriken": ["Iga_Province"],
+    "Sterol": ["Alcohol_(drug)"],
     Rings_of_Saturn: ["Equator"],
     Plaster: ["Paris"],
     Pensive_Bodhisattva: ["Somatosensory_system"],

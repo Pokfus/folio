@@ -289,6 +289,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2225 · Sirius through Sphingomyelin.** 13 entries reviewed on both layouts, bringing the total to 606. Checked Sirius in visible light and X-rays, the layout of Giza offering tablets and the experimental comparison of spear speeds. Omitted an unreadable molecular chart and an unconfirmed stellar grouping.
 
+**1.2226 · Sphinx of Taharqo through Streptavidin.** 13 entries reviewed on both layouts, bringing the total to 619. Used a century date for Karomama after comparing the Louvre and card ranges. Verified the portrait, name and alloys. Retested the link on alcohol in the chemical definition.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 554 complete, two blocked and 16,170 screened only. Preserve previous evidence and assignments. Resume at object-014 with Rock-carved triad buddha in Seosan. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.

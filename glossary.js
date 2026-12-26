@@ -22622,7 +22622,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "High_Priest_of_Amun": "New Kingdom to 25th Dynasty; governed the south c. 1069–945 BCE",
 "Bab_el-Gasus": "c. 1069–945 BCE; opened 1891",
 "Greenfield_Papyrus": "c. 1069–945 BCE, probably near the end",
-"Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun": "c. 874–825 BCE",
+"Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun": "9th century BCE",
 "Hoshea": "c. 732–722 BCE",
 "Osorkon_Bust": "c. 924–889 BCE",
 "Battle_of_Qarqar": "853 BCE",
