@@ -26805,58 +26805,257 @@
   },
   "Tomb_100": {
     "reviewedOn": "2026-12-26",
-    "digest": "445431003ee2a376ed69",
+    "digest": "c966c3b33a9eb28596a5",
     "cardDigest": "f4a8b33424927cf855fd",
-    "status": "research",
-    "notes": "The first work identifies an early smiting scene. Check whether the other passage describes a different object of Naqada IC. Resolve repeated URLs and verify the reconstruction of dancers and officials. Check the status of the tomb’s findspot against eg-037."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Checked the expedition account against Green’s description and Friedman’s reading. Added the public domain 1902 copy from eg-037. Distinguished it from the original plaster.",
+    "issues": [
+      "Locate the lost grave on the original cemetery survey before accepting the general Hierakonpolis window."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "445431003ee2a376ed69",
+        "cardDigest": "f4a8b33424927cf855fd",
+        "status": "research",
+        "notes": "The first work identifies an early smiting scene. Check whether the other passage describes a different object of Naqada IC. Resolve repeated URLs and verify the reconstruction of dancers and officials. Check the status of the tomb’s findspot against eg-037."
+      }
+    ]
   },
   "Tomb_U-j": {
     "reviewedOn": "2026-12-26",
-    "digest": "53ffb7eb870f1c26f715",
+    "digest": "f47320b84c121dfd2c0f",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The first two addresses lead to the same text and the third returned 503. Obtain an independent report on the radiocarbon range. Distinguish labels from vessels and the proposed phonetic readings from signs of ownership. Check whether Q853955 identifies the whole cemetery."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "removed",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Dreyer’s chapter and plans with Wengrow’s separate chapter and Stevenson’s open manuscript. Broadened the title date. Removed the pin for the entire Umm el-Qa’ab cemetery. No cleared detail of the tags.",
+    "issues": [
+      "Register Dreyer’s figures 14.2–3 and the DAI plan in Stevenson figure 4 independently. Q853955 identifies the larger cemetery."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "53ffb7eb870f1c26f715",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The first two addresses lead to the same text and the third returned 503. Obtain an independent report on the radiocarbon range. Distinguish labels from vessels and the proposed phonetic readings from signs of ownership. Check whether Q853955 identifies the whole cemetery."
+      }
+    ]
   },
   "Tomb_of_Alexander_the_Great": {
     "reviewedOn": "2026-12-26",
-    "digest": "ab80b6eb6cd49e2841f5",
+    "digest": "ec67416240bbb5e33341",
     "cardDigest": "2a5b9987116979417a74",
-    "status": "research",
-    "notes": "Two translations of Strabo use Soma and Sema. They represent one ancient account. Check the evidence for a stage at Memphis and the later visitors separately. The palaces do not locate the lost tomb at eg-566’s Alexandria coordinate. Withdrew the fallback at 29.893° E, 31.198° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Erskine and Pausanias with the single Strabo account and Blakemore’s report. The public domain illustration from eg-566 imagines the carriage. Kept the Alexandria proxy suppressed because the grave is lost. No traceable point or footprint warrants a map.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ab80b6eb6cd49e2841f5",
+        "cardDigest": "2a5b9987116979417a74",
+        "status": "research",
+        "notes": "Two translations of Strabo use Soma and Sema. They represent one ancient account. Check the evidence for a stage at Memphis and the later visitors separately. The palaces do not locate the lost tomb at eg-566’s Alexandria coordinate. Withdrew the fallback at 29.893° E, 31.198° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Tomb_of_Dangun": {
     "reviewedOn": "2026-12-26",
-    "digest": "6d9de6466c461b4bdb9d",
+    "digest": "ad50caf8b9cfcf9cb1f1",
     "cardDigest": "f81112d5139f30710c12",
-    "status": "research",
-    "notes": "The account distinguishes the 1993–94 excavation from the other founders’ tomb renovations. Compare ko-062 and the identification claimed by North Korea. Verify the modern monument without assigning a prehistoric date to its occupant."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Lee and Kim’s excavation chronology with Soo-ja Kim on the legend and ko-062. Kept modern dates distinct from the disputed claim. Laika ac’s photograph shows the stepped structure.",
+    "issues": [
+      "Confirm the monument’s location in Kangdong from an independent survey. No prehistoric layer follows from the attribution."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6d9de6466c461b4bdb9d",
+        "cardDigest": "f81112d5139f30710c12",
+        "status": "research",
+        "notes": "The account distinguishes the 1993–94 excavation from the other founders’ tomb renovations. Compare ko-062 and the identification claimed by North Korea. Verify the modern monument without assigning a prehistoric date to its occupant."
+      }
+    ]
   },
   "Tomb_of_King_Tongmyong": {
     "reviewedOn": "2026-12-26",
-    "digest": "4feae8f8eeddc9528283",
+    "digest": "2b065e55d43df5270ac9",
     "cardDigest": "0b378f5c85b0c2cc3125",
-    "status": "research",
-    "notes": "The Academy and the study of the founders’ tombs both give 1974. Check the 1993 reconstruction and distinguish the attribution to Jumong from the documented location. Property 1091 component 001 gives 38°53′22″ N, 125°55′47″ E, well away from ko-132’s Pyongyang centre. Withdrew the fallback at 125.753° E, 39.021° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the Academy account, Lee and Kim, UNESCO 1091 component 001 and ko-132. Sgnpkd’s photograph shows the approach. Its camera position differs from the component reference. The city point remains suppressed.",
+    "issues": [
+      "Identify the mound within the grouped Tongmyong and Jinpha-ri property on a second surveyed plan. Do not equate the group coordinate with the entrance."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4feae8f8eeddc9528283",
+        "cardDigest": "0b378f5c85b0c2cc3125",
+        "status": "research",
+        "notes": "The Academy and the study of the founders’ tombs both give 1974. Check the 1993 reconstruction and distinguish the attribution to Jumong from the documented location. Property 1091 component 001 gives 38°53′22″ N, 125°55′47″ E, well away from ko-132’s Pyongyang centre. Withdrew the fallback at 125.753° E, 39.021° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Tophet": {
     "reviewedOn": "2026-12-26",
-    "digest": "d0c498d1ca9a010fdd7b",
+    "digest": "8d4a9fe59042c21bfca9",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The osteological paper disputes systematic sacrifice at Carthage. Two links returned 503. Obtain the contrary analysis before summarising the age evidence. Separate biblical usage from the modern archaeological category."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Schwartz’s age distribution with Quinn’s contrary argument reported by Oxford and Hirsch and Price on biblical usage. The linked article covers both senses. No site pin or historical border suits this category. No cleared image showing both urns and markers in context.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d0c498d1ca9a010fdd7b",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The osteological paper disputes systematic sacrifice at Carthage. Two links returned 503. Obtain the contrary analysis before summarising the age evidence. Separate biblical usage from the modern archaeological category."
+      }
+    ]
   },
   "Toumba_building": {
     "reviewedOn": "2026-12-26",
-    "digest": "f013ce5046d7060dfec6",
+    "digest": "781f4a0e8a6dc9eae8b0",
     "cardDigest": "2c258a9d5d8a57a9da94",
-    "status": "research",
-    "notes": "One source reconstructs a wooden veranda. The second returned 403. Check the alternative reconstruction, measurements and sequence of burials and demolition. Compare gr-117 and the Toumba cemetery with the separate settlement at Lefkandi."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read Oxford’s plan and burial sequence against ARTEX and Herdt’s abstract. Credited Landon’s CC0 view and distinguished building and later cemetery from gr-117’s wider settlement.",
+    "issues": [
+      "Compare the window at 23.675 E, 38.413 N with the excavated hall on the Lefkandi plan before accepting the focus."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f013ce5046d7060dfec6",
+        "cardDigest": "2c258a9d5d8a57a9da94",
+        "status": "research",
+        "notes": "One source reconstructs a wooden veranda. The second returned 403. Check the alternative reconstruction, measurements and sequence of burials and demolition. Compare gr-117 and the Toumba cemetery with the separate settlement at Lefkandi."
+      }
+    ]
   },
   "Tower_of_Jericho": {
     "reviewedOn": "2026-12-26",

@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"365d1816bcc0fb69","counts":{"terms":1858,"points":1622,"countries":236,"windows":2940,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"5ef6e7dcbc93eee7","counts":{"terms":1857,"points":1621,"countries":236,"windows":2939,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1661,7 +1661,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"365d1816bcc0fb69","counts":
 "Tokushima_(city)":"city:1159130271",
 "Tokyo":"city:1159151609",
 "Tomakomai":"city:1159141281",
-"Tomb_U-j":"pl:q853955",
 "Tomb_of_Aegisthus":"pl:q16611485",
 "Tomb_of_Clytemnestra":"pl:q16831618",
 "Tomb_of_Perneb":"pl:q192134",
@@ -4487,7 +4486,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"365d1816bcc0fb69","counts":
 "Tolbachik":[160.326,55.831,"coord",0,0,0],
 "Tomakomai":[141.55,42.65,"town",0,0,0],
 "Tomb_100":[32.779,25.097,"coord",0,0,0],
-"Tomb_U-j":[31.908,26.175,"site",0,0,0],
 "Tomb_of_Aegisthus":[22.756,37.731,"site",0,0,0],
 "Tomb_of_Amenhotep_II":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Clytemnestra":[22.755,37.731,"site",0,0,0],
