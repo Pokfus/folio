@@ -241,6 +241,12 @@ The glossary page (27), images (44), book rules (17), deck glossary (22) and Atl
 
 A later five-suite pass repeated the first four successes. In the Atlas suite the no-WebGL2 fallback rendered the point, then the Olduvai close action again reached the 30-second limit. The earlier independent run passed all 44 checks. Keep this intermittent timeout visible when comparing CI.
 
+### Objects 010–013
+
+Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 batches, 398 complete, two blocked, 16,326 screened only and zero drift. All 156 assignments in this run were screened only.
+
+**1.2210 · Iron pillar of Delhi through K-ration.** 13 reviews brought the total to 411. Checked the Delhi inscription against Fleet’s translation and the phosphate account against the corrosion study. The Korean annals corroborate the guards’ relay. Webb follows a halo orbit. Checked all 13 in search on desktop and phone, including 11 images. The two omissions are documented individually.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 398 complete, two blocked and 16,326 screened only. Preserve previous evidence and assignments. Resume at object-010 with Iron pillar of Delhi. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
