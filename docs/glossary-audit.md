@@ -1,12 +1,12 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2279 · ongoing.** All 16,730 terms screened. **922 fully reviewed (5.511%)**, 122 blocked (0.729%) and 15,686 screened only (93.760%). Of the 15,808 unfinished terms, two investigations belong to archaeology 001 and 105 to archaeology 002–005 and 15 to archaeology 006. No records remain in the research state.
+**26 December 2026 · Folio 1.2280 · ongoing.** All 16,730 terms screened. **924 fully reviewed (5.523%)**, 132 blocked (0.789%) and 15,674 screened only (93.688%). Of the 15,806 unfinished terms, two investigations belong to archaeology 001 and 105 to archaeology 002–005 and 25 to archaeology 006. No records remain in the research state.
 
 ## Resume here
 
 **All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 47 are complete and 105 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
 
-**Archaeology 006 has 38 assignments.** 11 complete, 15 blocked and 12 screened only. Read the notes for this batch below before proceeding.
+**Archaeology 006 has 38 assignments.** 13 complete, 25 blocked and 0 screened only. Read the notes for this batch below before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -38,17 +38,17 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2279 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2280 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,006 / 6,722 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,008 / 6,720 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,643 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,061 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,480 / 12,250 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,927 / 13,803 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,070 |
-| Both image and window | 1,212 | 1,213 | 1,237 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,631 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,073 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,484 / 12,246 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,923 / 13,807 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,066 |
+| Both image and window | 1,212 | 1,213 | 1,238 |
 | No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
@@ -447,9 +447,11 @@ Imagery references in this pass give zoom, row and column in [Esri World Imagery
 
 **Archaeology 006, Archaic temple to Borobudur.** Eleven rewrites. Restored Hagia Triada and added pictures for the excavations, the Belitung cargo and Boeotia. Withdrew the Isthmia, Caere and Belitung island proxies. Check the survey offsets on wh-033 and wh-561. The Bhimbetka age of occupation does not date a painting. The Bluefish age is calibrated and the interpretation of the marks remains contested.
 
+**Archaeology 006, Bruniquel Cave through Zoo Rock.** All 38 now have individual records. Closed Canaba as a class of settlement and Chaco Canyon as a region. Withdrew four proxies, corrected four links and replaced the Altamira copy on both surfaces with a licensed museum photograph. The Altamira and Chauvet points need checks against WHC 141063 and 132372. The chronology of a panel at Zoo Rock cannot be inferred from dates for the wider site.
+
 #### Continuation prompt
 
-> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 922 complete, 122 blocked, zero in research and 15,686 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 105 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
+> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 924 complete, 132 blocked, zero in research and 15,674 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 105 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
 ### Pilot validation
 

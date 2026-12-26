@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2380d66e0f6849cf","counts":{"terms":1857,"points":1621,"countries":236,"windows":2927,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f2aa29079f9929c3","counts":{"terms":1857,"points":1621,"countries":236,"windows":2923,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2248,7 +2248,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2380d66e0f6849cf","counts":
 "Campania":[14.95,40.75,"region",0,0,0],
 "Camulodunum":[0.898,51.892,"site",0,0,0],
 "Canaan":[35.333,32.767,"region",0,0,0],
-"Canaba":[16.861,48.113,"coord",0,0,0],
 "Canada":[-101.91,60.32,"country","adm0:can",0,1.68,-141.01,41.67,-55.62,81.38],
 "Canal_of_the_Pharaohs":[31.964,30.549,"coord",0,0,0],
 "Canberra":[149.129,-35.283,"capital",0,0,0],
@@ -2267,7 +2266,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2380d66e0f6849cf","counts":
 "Carpathian_Mountains":[24.696,46.585,"range",0,0,0],
 "Carsulae":[12.557,42.64,"site",0,0,0],
 "Carthage":[10.324,36.853,"site",0,0,0],
-"Casa_Romuli":[12.481,41.898,"coord",0,0,0],
 "Cascade_Range":[-120.947,48.534,"range",0,0,0],
 "Caspian_Depression":[49,47.53,"coord",0,0,0],
 "Caspian_Sea":[50.5,42,"coord",0,0,0],
@@ -2279,7 +2277,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2380d66e0f6849cf","counts":
 "Caucasus":[43.093,43.155,"range",0,0,0],
 "Cave_of_Altamira":[-4.117,43.383,"site",0,0,0],
 "Cayman_Islands":[-81.24,19.32,"country","adm0:cym",0,40,-81.42,19.26,-79.73,19.76],
-"Cemetery_U":[31.908,26.175,"coord",0,0,0],
 "Central_African_Republic":[20.91,6.99,"country","adm0:caf",0,5.28,14.39,2.25,27.44,11],
 "Central_Asia":[63.9,45.3,"region",0,0,0],
 "Central_Europe":[10,51,"coord",0,0,0],
@@ -2334,7 +2331,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2380d66e0f6849cf","counts":
 "Choga_Mami":[45.45,33.883,"site",0,0,0],
 "Chogha_Golan":[46.271,33.377,"site",0,0,0],
 "Chola_dynasty":[78.401,13.82,"polity","pol:chola",1028,3.64,74.639,5.944,93.911,18.286],
-"Cholbon":[125.417,41.328,"coord",0,0,0],
 "Chongming_Island":[121.553,31.618,"island",0,0,0],
 "Chongqing":[106.593,29.567,"city",0,0,0],
 "Chu_(state)":[112.173,30.423,"coord",0,0,0],
