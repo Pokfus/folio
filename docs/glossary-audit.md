@@ -1,17 +1,17 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2236 · ongoing.** All 16,730 live terms screened. **710 fully reviewed (4.244%)**, including one new term, 2 partially investigated (0.012%), 16,018 screened only (95.744%). Archaeology 001 now includes Aguada Fénix alongside the 38 previously reviewed terms, 36 signed off and two blocked on geography.
+**26 December 2026 · Folio 1.2248 · ongoing.** All 16,730 live terms screened. **865 fully reviewed (5.170%)**, including one new term, 2 partially investigated (0.012%), 15,863 screened only (94.818%). Archaeology 001 now includes Aguada Fénix alongside the 38 previously reviewed terms, 36 signed off and two blocked on geography.
 
 ## Resume here
 
-**Objects 001–017 are complete.** Each of the four latest batches has 39 signed reviews. Continue at **object-018** with Bronze mirror, Bucchero and Bull-leaping fresco. The remaining four object batches contain 39, 39, 39 and 38 entries. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
+**All 818 assignments in objects 001–021 are complete.** The last four batches contain 39, 39, 39 and 38 signed reviews. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. The next suggested batch is **archaeology-002**, with 38 screened entries beginning with Amaravati Stupa, Anak Tomb No. 3 and Ancient Tombs at Longtou Mountain.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
 ```sh
-node .claude/gloss-audit.js --check --batch=object-018 --out=/tmp/folio-audit.json
-node .claude/check-links.js --batch=object-018
-node -e 'const a=require("/tmp/folio-audit.json");console.log(a.rows.filter(r=>r.batch==="object-018"&&r.status!=="complete"))'
+node .claude/gloss-audit.js --check --batch=archaeology-002 --out=/tmp/folio-audit.json
+node .claude/check-links.js --batch=archaeology-002
+node -e 'const a=require("/tmp/folio-audit.json");console.log(a.rows.filter(r=>r.batch==="archaeology-002"&&r.status!=="complete"))'
 ```
 
 With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --batch=pilot`. A batch bypasses the monthly link cache. Inspect actual GET responses, redirects, article contents, dates and access conditions. Treat the link checker's “broken” bucket as leads. Record the observed failure separately from the editorial decision.
@@ -36,32 +36,32 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2236 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2248 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,914 / 6,814 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,957 / 6,771 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,975 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 729 / 0 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,820 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 884 / 0 |
 | With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,437 / 12,293 |
 | With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,959 / 13,771 |
 | Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,859 / 0 / 1,100 |
 | Both image and window | 1,212 | 1,213 | 1,229 |
-| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,104 |
+| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
 | Possible missing sentence markers | 556 | 554 | 504 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
-| Distinct terms matching answers | 12,166 | 12,167 | 12,171 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,241 / 1,943 |
+| Distinct terms matching answers | 12,166 | 12,167 | 12,172 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,241 / 1,946 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
-* **Citations.** 278 terms repeat a first URL, sometimes for different passages. 1,069 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 309 at or above the source threshold with open counts no higher than paid counts, and 103 with missing labels. The stricter end-of-note pattern flags 142. Investigate formatting and qualifying exceptions individually.
-* **Discovery.** Of 13,782 cards, 13,477 have a literal case-folded answer match, 305 lack one and 61 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,089 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
-* **Names.** 212 terms share a claimed surface, 216 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,256 terms. A further check flags 865 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
-* **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 503 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 806, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 2,597 under a conservative first-tag test.
+* **Citations.** 278 terms repeat a first URL, sometimes for different passages. 1,069 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 306 at or above the source threshold with open counts no higher than paid counts, and 103 with missing labels. The stricter end-of-note pattern flags 142. Investigate formatting and qualifying exceptions individually.
+* **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,087 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
+* **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,253 terms. A further check flags 864 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
+* **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 503 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
+* **Atlas and images.** 820 place candidates lacked a window, now 806, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 21. Strong visual subjects without pictures went from 3,155 to 2,597 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -71,9 +71,9 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
-### History cards · 1.2236
+### History cards · 1.2248
 
-Added Aguada Fénix, Cassava, Ankh and Bucephalus to the register and linked the singular “squash” to the plant. The Maya civilisation card now shades the region. The glossary no longer shows a point in Egypt for this civilisation, as the Egyptian official Maya and the civilisation have conflicting coordinates. Thebes gives geographic context for Nebamun’s tomb on the card only. The tomb’s exact site remains unknown.
+Added Aguada Fénix, Cassava, Ankh and Bucephalus to the register and linked the singular “squash” to the plant. The Maya civilisation card now shades the region. The glossary no longer shows a point in Egypt for this civilisation, as the Egyptian official Maya and the civilisation have conflicting coordinates. Thebes gives geographic context for Nebamun’s tomb on the card only. The tomb’s exact site remains unknown. The Mayflower card maps the approximate 1620 voyage. Rechecked its link to the glossary entry and retained the existing illustration and prose.
 
 ### Ancient Egypt · 1.2172
 
@@ -325,9 +325,38 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **Validation.** Passed register, prose, sentences, both splits, Wikipedia, questions, card plans and standards, house numbers, deployment sizes, docs, place generation and migration. Style dropped one advisory and still flags the title *Thirty-Six Views of Mount Fuji*. Outside these batches 23 entries fall below two sources, 309 lack an open majority at the threshold and 103 lack access labels. Passed 154 place checks and the glossary page (27), images (44), sources (77), Atlas window (44), book linking (17), deck glossary (22) and daily quote (7) suites. The admin editor passed 28 checks, then timed out waiting for `#admin-edit-fab` after returning from Quotes to Home on a phone. An isolated copy of the #1245 merge reproduced the same timeout at line 163 after the same 28 checks.
 
+### Objects 018–021 · 26 December 2026
+
+**Reconciliation.** PR #1246 merged at `f01aa332a`. Reviewed the subsequent edit to gr-720 at `1e13536b8` before starting. The live comparison gave 710 complete, two blocked and 16,014 screened only. Merged the later question edit on ww2-176 at `a20fe4643` and checked Blitzkrieg, which remains screened only. The other open Atlas work was separate. No change to either cave investigation. All 712 previous records are unchanged, as are the 16,726 slug assignments. Every entry in these four batches had an individual review, including the 58 with no initial findings.
+
+| Release | Entries | Complete | Decisions |
+|---|---|---:|---|
+| 1.2236 | Bronze mirror through Comb-pattern pottery | 723 | Compared Han mirrors, the black and grey fabrics of Bucchero and the separate fragments behind the Bull-leaping fresco. Checked the medieval date debate over the Capitoline Wolf. |
+| 1.2237 | Compass through Dipylon Amphora | 736 | Compared descriptions of floating and suspended needles. Checked the food residues and weights of Chinese vessels. |
+| 1.2238 | Divje Babe flute through Gebel el-Arak Knife | 749 | Matched Enceladus to astro-175. Checked the knife handle against Louvre E 11517. Object-018 complete. |
+| 1.2239 | Geometric pottery through Jupiter | 762 | Compared the Sphinx chronology with the dynasty dates. Kept the short name Io searchable and checked its explicit link from Jupiter. |
+| 1.2240 | Kamares ware through Liaoning bronze dagger | 775 | Distinguished lacquer from lacquerware and Lapis Niger from a building. Compared blade typology with cultural chronology. |
+| 1.2241 | Lion-man through Mumun pottery | 788 | Checked metope counts and the microscope’s optics. Kept the Mumun period distinct from the pottery. Object-019 complete. |
+| 1.2242 | Musket through Palaikastro Kouros | 801 | Checked ignition and rifling separately. Two descriptions disagree on the stone of the kouros, so the entry gives only the colour. |
+| 1.2243 | Parthenon frieze through Praroditeljka | 814 | Checked the subjects of the Corfu and Parthenon sculptures. Distinguished a dated calcite deposit from the paint beneath at Altamira. |
+| 1.2244 | Printing press through Shang jade | 827 | Tested both the PDF and DOI on the Pyrgi note. Checked Rhea and Titan in cards and popups. Kept the commander Pausanias separate from the writer. Object-020 complete. |
+| 1.2245 | Shell bead through Sun | 840 | Compared the Qafzeh wear experiment and the competing Shigir dates. Checked the partial restoration of the smaller Knossos figure. Removed the link from the steamer Sirius to the star. |
+| 1.2246 | Swimming Reindeer through Venus | 853 | Checked evidence that a tsunami moved Theran ash, the two dates of the Athenian statue groups and the identification of the trireme reconstruction Olympias. |
+| 1.2247 | Venus figurines through Yurt | 865 | Distinguished Korean mokgan from Japanese mokkan. The British Museum gives 118 BCE and four grams for the wuzhu, de Crespigny 119 BCE and 3.25 grams. Attributed the year and explained the denomination. Object-021 complete. |
+
+**Evidence.** All 155 descriptions have five sentences, 100–112 rendered words and sentence-level notes. The 398 citations comprise 84 entries with two works, 55 with three, 15 with four and one with five. Of these citations, 23 identify another language and six are marked paywalled. Every entry has a majority of open sources. The permanent records in `.claude/gloss-reviews.json` identify the comparisons, conflicts and decisions. No original batch changed, including the entries whose tags or aliases changed.
+
+**Links.** The checker covered 100, 97, 97 and 99 addresses respectively, including 43 redirects. The two Europe PMC texts for Comb-pattern pottery and Cowrie shell timed out. The Labrys passage at Perseus and the Kamares ware DOI returned 503. The Pediment paper gave a 404, Pratt on Stirrup jar gave 429 and Dickinson on the Vapheio cups timed out. All seven had readable direct GET responses. Two downloads of the Pediment PDF matched byte for byte. Six Wikipedia decisions now point to the exact subject. The Liaoning dagger and Mumun pottery no longer lead to wider cultural subjects.
+
+**Discovery.** 140 entries have 170 literal answer matches. The only change to these sets was the addition of astro-175 to Enceladus. The Greek giant in gr-913 stays plain. The audit’s literal matching still includes rm-909 with Venus the planet and assigns Titan and Rhea to mythological names. Checked astronomy and mythology separately, including gr-886, gr-889, astro-148, astro-173 and astro-182. Rechecked the Rhea popup through search. Removing the duplicate mokkan alias cleared the collision flag on Mokkan in object-011. Its text, digest, card jp-110, batch and signed record are unchanged. The only other paired fingerprint change across the site was Blitzkrieg.
+
+**Media and Atlas.** All 155 entries already had illustrations. Changed 23 image URLs, revised metadata alone on 72 and retained 60 as supplied. Checked the pictured subjects, original or copy, captions, alt text and rights. A findspot, museum, celestial body or portable dwelling would not justify an Atlas location for the object. No pin or window changed. Opened every entry through keyboard search in Chromium at 1280 pixels with light preference and 390 with dark. Checked popup links, article destinations or omissions, width, scrolling, absence of maps, source counts and URLs, keyboard activation of the first marker, decoding, enlargement and Escape. Tests used saved image responses from the inspected URLs. Other devices, every possible route and continuing external availability fall outside this check.
+
+**Validation.** The final register check reported zero changes. Prose, sentences, both data splits, Wikipedia, questions, card plans and standards, house numbers, documentation, deployment sizes, place generation and migration passed. Style still reports advisory findings outside these batches. Elsewhere in the glossary, 23 entries fall below two sources, 306 lack an open majority at the threshold and 103 lack access labels. Passed 154 registry checks and the glossary page (35), image (44), source (77), book linking (17), deck glossary (22) and daily quote (7) suites. The Atlas window suite passed 41 checks before timing out on the Olduvai Gorge close button with WebGL disabled. The isolated fallback section repeated the timeout at 30 seconds, then passed all four checks with a 120-second local timeout. The repository test is unchanged. The admin editor passed 28 checks, then timed out waiting for `#admin-edit-fab` on the phone after returning from Quotes to Home at line 163, the same step recorded for objects 014–017.
+
 #### Continuation prompt
 
-> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 710 complete, two blocked and 16,014 screened only. Preserve previous evidence and assignments. Resume at object-018 with Bronze mirror, Bucchero and Bull-leaping fresco. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
+> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 865 complete, two blocked and 15,859 screened only. Preserve previous evidence and assignments. Objects 001–021 are complete. The suggested next batch is archaeology-002, starting with Amaravati Stupa, Anak Tomb No. 3 and Ancient Tombs at Longtou Mountain. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
 
 
 ### Pilot validation
