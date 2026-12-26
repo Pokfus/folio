@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2207 · ongoing.** All 16,726 live terms screened. **372 fully reviewed (2.224%)**, including one new term, 2 partially investigated (0.012%), 16,352 screened only (97.764%). Of the 16,354 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
+**26 December 2026 · Folio 1.2208 · ongoing.** All 16,726 live terms screened. **385 fully reviewed (2.302%)**, including one new term, 2 partially investigated (0.012%), 16,339 screened only (97.686%). Of the 16,341 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
 
 ## Resume here
 
-**object-006** has 39 of 39 complete. **object-007** has 39 of 39 complete. **object-008** has 39 of 39 complete. **object-009** has 13 of 39 complete. Continue at object-009 with Harp Player of Keros. Objects 001–005 are complete. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
+**object-006** has 39 of 39 complete. **object-007** has 39 of 39 complete. **object-008** has 39 of 39 complete. **object-009** has 26 of 39 complete. Continue at object-009 with Ice sheet. Objects 001–005 are complete. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -36,14 +36,14 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2207 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2208 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,726 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,752 / 6,972 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,756 / 6,968 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,313 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 387 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,134 / 12,592 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,300 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 400 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,147 / 12,579 |
 | With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,960 / 13,766 |
 | Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,859 / 0 / 1,101 |
 | Both image and window | 1,212 | 1,213 | 1,230 |
@@ -53,7 +53,7 @@ The baseline is the complete data at `716a53aaa`, inventoried before editing in 
 | Possible missing sentence markers | 556 | 554 | 504 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,168 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,238 / 1,940 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,237 / 1,942 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
@@ -61,7 +61,7 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Discovery.** Of 13,782 cards, 13,477 have a literal case-folded answer match, 305 lack one and 61 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,087 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 212 terms share a claimed surface, 221 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,258 terms. A further check flags 866 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
 * **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 504 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 804, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 2,897 under a conservative first-tag test.
+* **Atlas and images.** 820 place candidates lacked a window, now 804, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 2,884 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -226,7 +226,7 @@ The glossary page (27), images (44), book rules (17), deck glossary (22) and Atl
 
 #### Continuation prompt
 
-> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 372 complete, two blocked and 16,352 screened only. Preserve previous evidence and assignments. Resume at object-009 with Harp Player of Keros. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
+> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 385 complete, two blocked and 16,339 screened only. Preserve previous evidence and assignments. Resume at object-009 with Ice sheet. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
 
 
 ### Pilot validation
