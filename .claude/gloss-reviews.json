@@ -23113,80 +23113,395 @@
   },
   "Bangudae": {
     "reviewedOn": "2026-12-26",
-    "digest": "9188159e6825ed66b358",
+    "digest": "a3c1dc07f7dfbe5571cd",
     "cardDigest": "c1c95811dd41eb7384b3",
-    "status": "research",
-    "notes": "Shin returned a browser challenge. Distinguish the Daegok-ri panel from the wider river landscape, and counts of paddlers from proposed ritual identities. Revisit the range with the World Heritage documentation before dating an individual figure."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "blocked",
+    "related": "ok",
+    "notes": "Read ICOMOS 1740 against the gridded property map and ko-041. The date spans the two-site tradition, not a single panel. Dropped the count of paddlers and the reading of shamans. Kept the museum’s CC BY-SA 3.0 view and corrected the stream. No separate article.",
+    "issues": [
+      "The published property point 35°36′30.42″ N, 129°10′26.39″ E covers both panels. Confirm the Daegok-ri face independently and reconcile the narrower card range."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9188159e6825ed66b358",
+        "cardDigest": "c1c95811dd41eb7384b3",
+        "status": "research",
+        "notes": "Shin returned a browser challenge. Distinguish the Daegok-ri panel from the wider river landscape, and counts of paddlers from proposed ritual identities. Revisit the range with the World Heritage documentation before dating an individual figure."
+      }
+    ]
   },
   "Beloozero": {
     "reviewedOn": "2026-12-26",
-    "digest": "e38249afa55a3e9cca10",
+    "digest": "06cbd7dce2f0658cc3b5",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Zakharov returned 503. Check the right-bank excavation site before inundation against the subsequent Belozersk settlement. The chronicle tradition alone cannot date the earliest deposits."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the two chronicle translations with Zakharov’s museum inventory of 2010. The figure counts one collection. Omitted the unsupported total and inundation year. Kept the modern city article suppressed.",
+    "issues": [
+      "Locate the right-bank excavation on a pre-reservoir plan and establish the first occupied horizon. Basel chapter 471 timed out. Check rights to the museum icon."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e38249afa55a3e9cca10",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Zakharov returned 503. Check the right-bank excavation site before inundation against the subsequent Belozersk settlement. The chronicle tradition alone cannot date the earliest deposits."
+      }
+    ]
   },
   "Boncuklu_Höyük": {
     "reviewedOn": "2026-12-26",
-    "digest": "6e97fb94fbc7690fd7cf",
+    "digest": "e11949704bd6d2e72536",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The Cambridge record concerns possible early pottery. Verify firing and the distinction from unfired basins. The second source returned 403. Scope any claim of local origin to the enamel sample and isotope baseline."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read Fletcher’s cautious identification and Pearson’s full study on PMC. Restricted the inference to the dental sample and compared the local baseline with Çatalhöyük. Omitted the unsupported account of unfired basins.",
+    "issues": [
+      "Check a site plan against the settlement coordinates and clear an excavation photograph. The distribution map in Pearson fig. 1 is regional."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6e97fb94fbc7690fd7cf",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The Cambridge record concerns possible early pottery. Verify firing and the distinction from unfired basins. The second source returned 403. Scope any claim of local origin to the enamel sample and isotope baseline."
+      }
+    ]
   },
   "Bonghwang-dong": {
     "reviewedOn": "2026-12-26",
-    "digest": "e5c602ff2575056f451c",
+    "digest": "1d34158256996a96e849",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The comparative study discusses Analects tablets. Separate the settlement and burial deposits from the much later inscribed stick, and check the number of sticks against Gyeyang District and the Korean excavation inventory."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Matched Kim’s Ponghwangdong and Kimhae with Oh’s table and Jeong’s Korean abstract on the two sticks. Removed the supposed total of three and the proposed Japanese link. No separate article or matched illustration.",
+    "issues": [
+      "Verify the shell mounds and later wooden find against the excavation plan. A municipal point could place the site in the wrong period or neighbourhood."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e5c602ff2575056f451c",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The comparative study discusses Analects tablets. Separate the settlement and burial deposits from the much later inscribed stick, and check the number of sticks against Gyeyang District and the Korean excavation inventory."
+      }
+    ]
   },
   "Brauron": {
     "reviewedOn": "2026-12-26",
-    "digest": "d04fdd6a2527a99d989f",
+    "digest": "6bdc0cd1a71452225483",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Pausanias explicitly identifies the Iphigenia account as legend. Herodotus reports abduction at the festival. Separate literary evidence from sanctuary stratigraphy and locate the sanctuary independently of modern Vravrona. Works 1 and 4 returned 403."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the three literary passages and removed the festival interval and village etymology. Pausanias separates his own judgement from a local tradition. The article covers the sanctuary.",
+    "issues": [
+      "Distinguish the ancient town from the sanctuary on an Attic survey and check a cleared image of the sanctuary."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d04fdd6a2527a99d989f",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Pausanias explicitly identifies the Iphigenia account as legend. Herodotus reports abduction at the festival. Separate literary evidence from sanctuary stratigraphy and locate the sanctuary independently of modern Vravrona. Works 1 and 4 returned 403."
+      }
+    ]
   },
   "Broken_Mammoth": {
     "reviewedOn": "2026-12-26",
-    "digest": "0ca92bf33128c3dd4ffe",
+    "digest": "4c4111382c63b01f8e32",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The Alaska account groups Broken Mammoth, Mead and Swan Point. Check the Shaw Creek bluff separately. Compare the measured ages of charcoal and ivory before inferring either live mammoths or a hunt. Keep radiocarbon years distinct from calendar dates."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked the Alaska project chronology against Bourgeon’s comparison of the three sites. Retained the distinction between fossil ivory and younger collagen without claiming a kill. Article identifies the correct site.",
+    "issues": [
+      "Confirm which bluff and which excavation area the report illustrates. Check site disclosure and reuse conditions before mapping or illustrating."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0ca92bf33128c3dd4ffe",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The Alaska account groups Broken Mammoth, Mead and Swan Point. Check the Shaw Creek bluff separately. Compare the measured ages of charcoal and ivory before inferring either live mammoths or a hunt. Keep radiocarbon years distinct from calendar dates."
+      }
+    ]
   },
   "Byrsa": {
     "reviewedOn": "2026-12-26",
-    "digest": "9b09bfe37c46c30b0f94",
+    "digest": "12d83e389b63c4ff29b5",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The ancient accounts locate the acropolis and describe the assault on Byrsa. Attribute the surrender number to the narrative. Verify the 8th-century layers and priority claim from the slope excavations rather than the summit."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Separated Strabo’s description of the hill from Appian’s story of the name and his surrender total. Omitted the priority claim for the earliest deposits. Compared the Cothon and Carthage.",
+    "issues": [
+      "Establish the Punic hill’s limits apart from the Roman summit and the modern museum on an excavation plan. Seek a phase-specific view."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9b09bfe37c46c30b0f94",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The ancient accounts locate the acropolis and describe the assault on Byrsa. Attribute the surrender number to the narrative. Verify the 8th-century layers and priority claim from the slope excavations rather than the summit."
+      }
+    ]
   },
   "Cao_Cao_Mausoleum": {
     "reviewedOn": "2026-12-26",
-    "digest": "bf4e29fc2e6b15de47dd",
+    "digest": "2739e7eed801de74f485",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The museum material concerns the modern institution. Check the excavators’ attribution of Gaoling against inscriptions, skeletal estimates and the robbed context. The date of the museum opening cannot date the tomb."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Wang’s 2025 account of the identification with the provincial announcement of the museum. Kept the attribution qualified and omitted the unsupported building sequence. Article opened in alternate view.",
+    "issues": [
+      "Compare the reported identification with the excavation inventory of inscribed objects. Verify the tomb location separately from the museum and check permissions for a chamber view."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf4e29fc2e6b15de47dd",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The museum material concerns the modern institution. Check the excavators’ attribution of Gaoling against inscriptions, skeletal estimates and the robbed context. The date of the museum opening cannot date the tomb."
+      }
+    ]
   },
   "Central_Plain": {
     "reviewedOn": "2026-12-26",
-    "digest": "dfde33a9a19cd6132e3f",
+    "digest": "9758bb329d83ab080ebc",
     "cardDigest": "a9056a0dd51c6e9f7a0b",
-    "status": "research",
-    "notes": "Li et al. examine the Central Plain over six millennia. Separate the Luoyang–Zhengzhou core from the wider region. Treat Erlitou’s identification with Xia as an interpretation. Source 3 returned 202. A site photograph needs a caption distinguishing the object from the regional extent."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read Han’s discussion of competing regional models in Chinese alongside Li’s defined study area and cnh-052. Omitted the Xia equation. The CC0 Erlitou plaques are examples from the region. The disambiguation article and a single pin would imply a fixed boundary where definitions vary.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "dfde33a9a19cd6132e3f",
+        "cardDigest": "a9056a0dd51c6e9f7a0b",
+        "status": "research",
+        "notes": "Li et al. examine the Central Plain over six millennia. Separate the Luoyang–Zhengzhou core from the wider region. Treat Erlitou’s identification with Xia as an interpretation. Source 3 returned 202. A site photograph needs a caption distinguishing the object from the regional extent."
+      }
+    ]
   },
   "Columbarium": {
     "reviewedOn": "2026-12-26",
-    "digest": "1f113dddbef5d4c0d5fa",
+    "digest": "058da549dde824e246d3",
     "cardDigest": "0daf397317e0bbb30b0b",
-    "status": "research",
-    "notes": "The Roman account describes communal chambers. Separate the literal pigeon-house analogy from evidence for who financed the tombs. Source 1 returned 503. Check the chronological restriction against rm-825 and avoid a single building pin."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Mayer on the inscriptions with the city’s monument entry and rm-825. Removed the speculative investors and fixed end date. Checked the Cleveland record for Piranesi 1923.184, CC0. The general tomb type has no single map location. Confirmed the alternate article view.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1f113dddbef5d4c0d5fa",
+        "cardDigest": "0daf397317e0bbb30b0b",
+        "status": "research",
+        "notes": "The Roman account describes communal chambers. Separate the literal pigeon-house analogy from evidence for who financed the tombs. Source 1 returned 503. Check the chronological restriction against rm-825 and avoid a single building pin."
+      }
+    ]
   },
   "Cothon": {
     "reviewedOn": "2026-12-26",
-    "digest": "946b7ce66b63a994e571",
+    "digest": "f46af1d47e12d418243c",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Appian 8.96 describes connected harbours. The other ancient account uses Cothon for the island. Attribute capacity to the literary description and check Motya’s disputed basin function separately. Source 2 returned 403."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Appian’s capacities with Strabo’s use of the name for the island and Nigro’s excavations at Motya. The article also covers the wider harbour type. Compared Shipshed and Byrsa.",
+    "issues": [
+      "Establish the Punic basin and island on a survey before choosing a point or view. Do not copy the Motya pool or the modern shoreline."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "946b7ce66b63a994e571",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Appian 8.96 describes connected harbours. The other ancient account uses Cothon for the island. Attribute capacity to the literary description and check Motya’s disputed basin function separately. Source 2 returned 403."
+      }
+    ]
   },
   "Cretan_cult_cave": {
     "reviewedOn": "2026-12-26",

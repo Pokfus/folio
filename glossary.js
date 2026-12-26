@@ -17733,7 +17733,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gochang_Dolmen_Site": "inscribed 2000",
 "Liaoning_bronze_dagger": "c. 800 – 400 BCE",
 "Songgungni": "c. 800 – 400 BCE",
-"Bangudae": "c. 3500 – 1000 BCE",
+"Bangudae": "Regional carving tradition, c. 5000 BCE – 9th century CE",
 "Yayoi_period": "c. 400 BCE – 300 CE",
 "Gojoseon": "c. 300 – 108 BCE",
 "Dangun": "traditionally from 2333 BCE",
