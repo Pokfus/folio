@@ -27059,45 +27059,219 @@
   },
   "Tower_of_Jericho": {
     "reviewedOn": "2026-12-26",
-    "digest": "55b966e01df86c6038dc",
+    "digest": "62e272e0b7201437425f",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The solstice study presents a hypothesis about the mountain’s shadow. First address returned 503. Verify staircase orientation and wall height against Kenyon’s section before weighing the alternatives. Locate the tower within Tell es-Sultan."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Wang and colleagues with Liran and Barkai on height and alignment. The published figures are over 8.5 and 8.25 metres. The Tell es-Sultan entry covers the mound. No cleared detail of the staircase.",
+    "issues": [
+      "Verify the position and height against Kenyon’s section before locating the tower separately from the mound."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "55b966e01df86c6038dc",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The solstice study presents a hypothesis about the mountain’s shadow. First address returned 503. Verify staircase orientation and wall height against Kenyon’s section before weighing the alternatives. Locate the tower within Tell es-Sultan."
+      }
+    ]
   },
   "Tucson_Basin": {
     "reviewedOn": "2026-12-26",
-    "digest": "9ca66790f8fdbec5a57f",
+    "digest": "57fe97cb3b81f4c5c4c9",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The first study describes interpreted canals of 1750–1500 calibrated BCE. Second address returned 403. Separate the dated maize, ceramics and later field networks at the different sites. Recheck any comparative priority beyond the basin."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Merrill’s calibrated site table with the regional geography. Distinguished isolated channels and networks. Omitted unsupported comparative priority. No licensed survey image showing the basin.",
+    "issues": [
+      "Check the catchment boundary and the archaeological study area against basin mapping before framing. Verify the channel sequence with the excavation reports."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9ca66790f8fdbec5a57f",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The first study describes interpreted canals of 1750–1500 calibrated BCE. Second address returned 403. Separate the dated maize, ceramics and later field networks at the different sites. Recheck any comparative priority beyond the basin."
+      }
+    ]
   },
   "Tura": {
     "reviewedOn": "2026-12-26",
-    "digest": "ac8995f01ceb65b1a78b",
+    "digest": "12d293851af23a0e10f9",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Separate Strabo’s Trojan tradition from the physical quarries. Recheck Petrie’s 1883 argument about the bulk stone against modern evidence of quarrying on the Giza plateau. Distinguish Tura and nearby working faces. Suppressed the link from the Egyptian village to Anatolian Troy."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Petrie’s Turra and Masara with Lehner’s volume calculation and Strabo. Confirmed no link from the Egyptian village to Anatolian Troy. The disambiguation page is unsuitable. No verified quarry photograph.",
+    "issues": [
+      "Separate the Tura and Masara workings on an independent quarry survey before mapping."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ac8995f01ceb65b1a78b",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Separate Strabo’s Trojan tradition from the physical quarries. Recheck Petrie’s 1883 argument about the bulk stone against modern evidence of quarrying on the Giza plateau. Distinguish Tura and nearby working faces. Suppressed the link from the Egyptian village to Anatolian Troy."
+      }
+    ]
   },
   "Ufa-II_(hillfort)": {
     "reviewedOn": "2026-12-26",
-    "digest": "193d56563c9ac73349a6",
+    "digest": "824ec11a3240d7ce8f09",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Third address returned 503. Compare the faunal sequence and the excavated settlement around the citadel with the medieval market hypothesis. Test the continuity claim against the chronology of Golden Horde deposits. Check the hillfort within modern Ufa."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the 2018 and 2021 survey with the Russian report of mixing in the 2023 trench. Removed the unsupported market and continuous occupation claims. No verified plan image.",
+    "issues": [
+      "Check the limits of the fort and surrounding settlement against a georeferenced Ufa excavation plan."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "193d56563c9ac73349a6",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Third address returned 503. Compare the faunal sequence and the excavated settlement around the citadel with the medieval market hypothesis. Test the continuity claim against the chronology of Golden Horde deposits. Check the hillfort within modern Ufa."
+      }
+    ]
   },
   "Upward_Sun_River_site": {
     "reviewedOn": "2026-12-26",
-    "digest": "13d5b7b275e6e2afcfeb",
+    "digest": "1efdfae6f82a579a1d2b",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The genetic account identifies USR1 as the high-coverage sample. Distinguish individual genomes from inferred population divergence. Verify the order of the hearth and interments, local name and restrictions on publishing burial locations."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read Potter’s sequence with Moreno-Mayar’s USR1 result. Distinguished the genome of one child from modelled population history. No burial photographs used.",
+    "issues": [
+      "Review public location guidance with the responsible custodians before mapping the burial site. Establish an appropriate regional frame independently."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "13d5b7b275e6e2afcfeb",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The genetic account identifies USR1 as the high-coverage sample. Distinguish individual genomes from inferred population divergence. Verify the order of the hearth and interments, local name and restrictions on publishing burial locations."
+      }
+    ]
   },
   "Vallum": {
     "reviewedOn": "2026-12-26",
-    "digest": "c59fcb665c18a1fbed15",
+    "digest": "a1287dcdb17067cdbee7",
     "cardDigest": null,
-    "status": "research",
-    "notes": "All three links returned 503. Check the ditch measurements and crossing totals against current sections. Date the civil-boundary interpretation explicitly and distinguish the earthwork from the curtain and its later modifications."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Replaced three unavailable works with Historic England’s frontier description, English Heritage’s Benwell crossing and Britannica. Omitted fixed dimensions and crossing totals. No cleared view showing the full section.",
+    "issues": [
+      "Check a corridor frame against surveyed stretches of the earthwork. The course of the curtain wall cannot substitute for the Vallum."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c59fcb665c18a1fbed15",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "All three links returned 503. Check the ditch measurements and crossing totals against current sections. Date the civil-boundary interpretation explicitly and distinguish the earthwork from the curtain and its later modifications."
+      }
+    ]
   },
   "Vasiliki": {
     "reviewedOn": "2026-12-26",
