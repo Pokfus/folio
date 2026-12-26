@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2280 · ongoing.** All 16,730 terms screened. **924 fully reviewed (5.523%)**, 132 blocked (0.789%) and 15,674 screened only (93.688%). Of the 15,806 unfinished terms, two investigations belong to archaeology 001 and 105 to archaeology 002–005 and 25 to archaeology 006. No records remain in the research state.
+**26 December 2026 · Folio 1.2281 · ongoing.** All 16,730 terms screened. **924 fully reviewed (5.523%)**, 132 blocked (0.789%) and 15,674 screened only (93.688%). Of the 15,806 unfinished terms, two investigations belong to archaeology 001 and 105 to archaeology 002–005 and 25 to archaeology 006. No records remain in the research state.
 
 ## Resume here
 
@@ -38,7 +38,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2280 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2281 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,008 / 6,720 / 2 |
@@ -62,7 +62,7 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Citations.** 276 terms repeat a first URL, sometimes for different passages. 1,060 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 303 at or above the source threshold with open counts no higher than paid counts, and 101 with missing labels. The stricter end-of-note pattern flags 137. Investigate formatting and qualifying exceptions individually.
 * **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,088 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,254 terms. A further check flags 863 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
-* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 504 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
+* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 503 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. Adding the death date to ru-505 cleared the year mismatch for Vladimir Lenin, who also gained his full birth name as an alias. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
 * **Atlas and images.** 820 place candidates lacked a window, now 831, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026

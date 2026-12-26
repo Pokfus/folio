@@ -6149,7 +6149,8 @@
     if (dates) dEl.innerHTML = glossDatesHTML(dates); else dEl.remove();
     let descText = glossText(key);
     if (dates) descText = stripDupDates(descText, glossDatesFlat(dates)); // drop a parenthetical date identical to the label
-    renderGlossDesc(win.querySelector(".gloss-desc"), key, descText);   // render its HTML + auto-link other terms
+    const desc = win.querySelector(".gloss-desc");
+    renderGlossDesc(desc, key, descText);   // render its HTML + auto-link other terms
     renderGlossImage(win.querySelector(".gloss-imgslot"), key);         // the term's illustration, floated top-right
     // the works behind the description, as a compact fold under it. It sits AFTER the floated image slot
     // in the flow, so it clears the picture rather than wrapping beside it.
@@ -6164,6 +6165,14 @@
     { const ws = win.querySelector(".gloss-wikislot");
       ws.innerHTML = glossWikiHTML(key);
       if (!dataReady("glossWiki") && !isDeckGlossKey(key)) ensureData("glossWiki").then(() => { if (win.isConnected) ws.innerHTML = glossWikiHTML(key); }); }
+    function showLoadingBefore(anchor) {
+      const status = document.createElement("div");
+      status.className = "data-loading gloss-loading";
+      status.setAttribute("role", "status");
+      status.innerHTML = '<span class="dl-globe" aria-hidden="true"></span>Loading…';
+      anchor.before(status);
+      return status;
+    }
     /* The description, the picture and the Sources fold are fed by the lazy `glossExtra` bundle
        (glossary-extra.js: the texts since Oct 2026, GLOSSARY_IMAGES + GLOSSARY_SOURCES since Sep).
        On a phone the first popup usually starts the download. Fill whatever is already
@@ -6171,12 +6180,15 @@
        It re-fills the SLOTS rather than re-opening the popup, which would take away a scroll
        position, a drag and any nested term the reader had already opened. `win.isConnected`
        because the popup may be long closed by the time the file arrives. */
-    if (!dataReady("glossExtra")) {
-      ensureData("glossExtra").then(() => {
+    if (!dataReady("glossExtra") && !isDeckGlossKey(key)) {
+      const loading = !descText && showLoadingBefore(desc);
+      ensureData("glossExtra").then((ok) => {
         if (!win.isConnected) return;
+        if (loading) loading.remove();
         let late = glossText(key);
         if (dates) late = stripDupDates(late, glossDatesFlat(dates));
-        renderGlossDesc(win.querySelector(".gloss-desc"), key, late);
+        if (!ok && !late) desc.textContent = "Couldn’t load the definition. Reopen this term to try again.";
+        else renderGlossDesc(desc, key, late);
         renderGlossImage(win.querySelector(".gloss-imgslot"), key);
         const sl = win.querySelector(".gloss-srcslot");
         sl.innerHTML = sourcesHTML(glossSources(key), { compact: true });
@@ -6205,10 +6217,13 @@
       const ready = !pic || (pic.complete && pic.naturalWidth);
       if (!ready) {
         win.dataset.imgwait = "1";
+        // The entire body is transparent during this wait, so put the icon beside it.
+        const loading = showLoadingBefore(win.querySelector(".gloss-body"));
         let done = false;
         const release = () => {
           if (done || !win.isConnected) return;
           done = true;
+          loading.remove();
           delete win.dataset.imgwait;
           if (!mobile) { if (pos && isFinite(pos.left) && isFinite(pos.top)) clampGlossWin(win); else positionGlossBeside(win, triggerEl); }
         };
