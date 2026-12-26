@@ -26403,48 +26403,222 @@
   },
   "South_Indian_megaliths": {
     "reviewedOn": "2026-12-26",
-    "digest": "7d706bbb0c4ff494b98e",
+    "digest": "5979d1a09b948e182ea0",
     "cardDigest": "ab9ebde6b819b99a85be",
-    "status": "research",
-    "notes": "The Maski study addresses a particular cemetery. Second source returned 403. Check the proposed local continuity against evidence from the other regions, especially the laterite chambers. Compare in-038. A single point cannot represent the distribution. Withdrew the fallback at 76.65° E, 15.96° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Johansen and Bauer at Maski with Menon’s regional forms and in-038. Sudeep m’s photograph shows Hire Benakal dolmens. Avoided projecting Maski’s sequence across the peninsula.",
+    "issues": [
+      "Check the regional distribution against a survey. The local window at 76.65 E, 15.96 N cannot illustrate the full range."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7d706bbb0c4ff494b98e",
+        "cardDigest": "ab9ebde6b819b99a85be",
+        "status": "research",
+        "notes": "The Maski study addresses a particular cemetery. Second source returned 403. Check the proposed local continuity against evidence from the other regions, especially the laterite chambers. Compare in-038. A single point cannot represent the distribution. Withdrew the fallback at 76.65° E, 15.96° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Southwest_Asia": {
     "reviewedOn": "2026-12-26",
-    "digest": "ef5aca42e108b2be491c",
+    "digest": "7076c3d876d5da8d72bc",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The cereal paper specifies a threshold above ten percent and calibrated ages for chaff. Separate cultivation from domestication, the evidence for lentils from cereals and archaeological usage from the UN grouping of Western Asia."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the UN table with Arranz-Otaegui’s calibrated chaff threshold and Liber’s discussion of lentil origins. West Asia is a related article. The geographical term crosses modern statistical divisions.",
+    "issues": [
+      "Check proposed regional framing against the distribution of early farming sites, including Iran. No single historical layer fits."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ef5aca42e108b2be491c",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The cereal paper specifies a threshold above ten percent and calibrated ages for chaff. Separate cultivation from domestication, the evidence for lentils from cereals and archaeological usage from the UN grouping of Western Asia."
+      }
+    ]
   },
   "Ssangbuk-ri": {
     "reviewedOn": "2026-12-26",
-    "digest": "14f74b14e96db9a375bf",
+    "digest": "4f050a564acbaac33e24",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The documents study distinguishes Analects texts from other wooden records. Check the faceted stick’s findspot within Sabi and the total known when the study appeared. Attribute the proposed connection to Japanese tablets."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "improved",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Oh’s dated inventory with Jeong’s Korean abstract on the opening passage. Suppressed the link from the town to the unrelated state of Buyeo. No cleared view of the faceted text.",
+    "issues": [
+      "Locate the document findspot in the Sabi excavation report. Verify any historical layer independently of modern boundaries."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "14f74b14e96db9a375bf",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The documents study distinguishes Analects texts from other wooden records. Check the faceted stick’s findspot within Sabi and the total known when the study appeared. Attribute the proposed connection to Japanese tablets."
+      }
+    ]
   },
   "Swat_District": {
     "reviewedOn": "2026-12-26",
-    "digest": "2f2c58b883ec61ec8322",
+    "digest": "07d6f9ba970d87aa33da",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Separate modern district, valley, river and ancient Uddiyana. Verify whether the monastic count refers to the pilgrim’s visit or an earlier condition. Check the Suastos identification and Barikot excavation history before choosing a region. Suppressed the Khyber Pass link within the province name."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Ramzan’s mission history with Bibi’s translation of Xuanzang. Distinguished the district and river valley. Confirmed no link to Khyber Pass. No one excavated monument stands for the valley.",
+    "issues": [
+      "Check district extent against a regional survey and the ancient geography before framing. Avoid equating modern borders with Uddiyana."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2f2c58b883ec61ec8322",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Separate modern district, valley, river and ancient Uddiyana. Verify whether the monastic count refers to the pilgrim’s visit or an earlier condition. Check the Suastos identification and Barikot excavation history before choosing a region. Suppressed the Khyber Pass link within the province name."
+      }
+    ]
   },
   "Takashima,_Nagasaki_(Kitamatsuura)": {
     "reviewedOn": "2026-12-26",
-    "digest": "b580531f8a56e5ce84f1",
+    "digest": "86b2fb65c029a58117b4",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The underwater account reports scattered wood in 2010. Distinguish initial discovery, identification and the second wreck. Match the island at Imari Bay to the correct former municipality. A wreck position cannot substitute for the island."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the Matsuura entry in Kotobank with Mochida’s discovery sequence and Delgado on equipment. Checked the former municipality title. No cleared image showing this island.",
+    "issues": [
+      "Check the island and bridge against a hydrographic survey. The wreck sites cannot stand for the island."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b580531f8a56e5ce84f1",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The underwater account reports scattered wood in 2010. Distinguish initial discovery, identification and the second wreck. Match the island at Imari Bay to the correct former municipality. A wreck position cannot substitute for the island."
+      }
+    ]
   },
   "Tell_Aswad": {
     "reviewedOn": "2026-12-26",
-    "digest": "80ab378e149ca17604af",
+    "digest": "ab7b2ec67d6e885da495",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First address returned 403. Check the phases assigned to cattle remains and whether changes in horn shape and body size support local domestication or the presence of domestic stock. Compare plastered skulls at Kfar HaHoresh and Jericho."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the cattle review’s warning about size with Slon’s comparative list and Jericho. Used recovered open full text. No licensed view with secure Tell Aswad provenance.",
+    "issues": [
+      "Confirm the settlement extent and phase boundaries from the Damascus basin excavation survey before mapping."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "80ab378e149ca17604af",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First address returned 403. Check the phases assigned to cattle remains and whether changes in horn shape and body size support local domestication or the presence of domestic stock. Compare plastered skulls at Kfar HaHoresh and Jericho."
+      }
+    ]
   },
   "Temple_of_Apollo_(Delphi)": {
     "reviewedOn": "2026-12-26",
