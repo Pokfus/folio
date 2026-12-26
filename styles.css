@@ -6716,7 +6716,13 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
    this hides. The body is revealed once the picture's size is known (see GLOSS_IMG_WAIT in app.js), and
    the slot holds its maximum height in the meantime so the popup's own box barely moves when it is. */
 .gloss-body{ transition:opacity .14s var(--ease); }
-.gloss-win[data-imgwait] .gloss-body{ opacity:0; }
+.gloss-loading{ min-height:88px; padding:16px; gap:8px; color:var(--ink-soft); font:calc(13px * var(--fs)) var(--sans); }
+.gloss-loading .dl-globe{ width:26px; height:26px; }
+/* Share the body's space while the illustration determines its size. */
+.gloss-win[data-imgwait]{ display:grid; grid-template-columns:minmax(0,1fr); }
+.gloss-win[data-imgwait] > .gloss-loading,
+.gloss-win[data-imgwait] > .gloss-body{ grid-area:2/1; }
+.gloss-win[data-imgwait] .gloss-body{ opacity:0; pointer-events:none; }
 .gloss-win[data-imgwait] .gloss-imgslot{ min-height:150px; }
 .gloss-imgslot .card-img{
   margin:0; border-radius:8px; line-height:0;

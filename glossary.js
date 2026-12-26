@@ -27801,7 +27801,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Lei_Áurea": ["Golden Law"],
 "Chulalongkorn": ["Rama V"],
 "American_entry_into_World_War_I": ["American entry into the First World War"],
-"Vladimir_Lenin": ["Lenin"],
+"Vladimir_Lenin": ["Lenin","Vladimir Ilyich Ulyanov"],
 "Bolsheviks": ["Bolshevik"],
 "Soviet_Union": ["USSR"],
 "Warsaw_Pact": ["Warsaw Treaty Organization"],

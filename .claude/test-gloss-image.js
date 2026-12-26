@@ -136,6 +136,34 @@ async function openGlossEditor(page, base, key) {
   await new Promise((r) => server.listen(0, r));
   const base = "http://127.0.0.1:" + server.address().port + "/";
   const browser = await chromium.launch(LAUNCH);
+  // Hold the first definition back on a phone. An empty popup should still show progress.
+  const phone = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  let release;
+  const pending = new Promise(resolve => { release = resolve; });
+  await phone.route("**/glossary-extra.js", async route => { await pending; await route.continue(); });
+  await phone.goto(base + "#card/ru-505", { waitUntil: "domcontentloaded" });
+  const term = phone.locator(".abstract .ttip").first();
+  await term.waitFor();
+  check("the full name is bold before definitions arrive", (await phone.locator(".abstract b").allTextContents()).includes("Vladimir Ilyich Ulyanov"));
+  check("the data section cites Lenin’s death date", await phone.locator(".dt-v").filter({ hasText: "21 January 1924 (age 53)" }).locator(".fn").count() > 0);
+  await term.click();
+  check("a pending definition has a visible loading icon", await phone.locator(".gloss-win [role=status] .dl-globe").isVisible());
+  release();
+  await phone.waitForFunction(() => document.querySelector(".gloss-desc")?.textContent);
+  check("the definition replaces the loading icon", !await phone.locator(".gloss-loading").count());
+  await closeGloss(phone);
+  // Inspect the wait in the click's own turn, then let the image fail.
+  await phone.route(HTTP_IMG, route => route.abort());
+  const waiting = await term.evaluate((el, src) => {
+    window.GLOSSARY_IMAGES[el.dataset.k] = { src, title: "Test plate" };
+    el.click();
+    return !!document.querySelector(".gloss-win[data-imgwait] > .gloss-loading .dl-globe");
+  }, HTTP_IMG);
+  check("the image wait shows the icon outside the hidden body", waiting);
+  await phone.locator(".gloss-loading").waitFor({ state: "detached" });
+  check("the image wait ends with the definition visible", !await phone.locator(".gloss-win[data-imgwait]").count());
+  await phone.close();
+
   const page = await browser.newPage();
   const errs = [];
   page.on("pageerror", (e) => errs.push("pageerror: " + e));
