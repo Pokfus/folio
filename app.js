@@ -1518,6 +1518,7 @@
     "Shuriken": ["Iga_Province"],
     "Sterol": ["Alcohol_(drug)"],
     "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
+    Thirteen_Altars: ["Greek_altar"], // Sanctuary at Lavinium in Latium.
     "Sue_ware": ["Kagoshima"],
     Songgungni: ["Buyeo"], // Modern Buyeo in South Korea, distinct from the ancient state.
     "Ssangbuk-ri": ["Buyeo"],

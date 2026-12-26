@@ -26622,41 +26622,186 @@
   },
   "Temple_of_Apollo_(Delphi)": {
     "reviewedOn": "2026-12-26",
-    "digest": "8b6a331e01cf207c227d",
+    "digest": "2366f1c946243b94777b",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Herodotus describes the change from tufa to Parian marble. Fourth address returned 503. Separate the legendary succession in Pausanias, the inferred archaic structure and the remains visible today. Check the temple within the sanctuary."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read the specific Perseus sections alongside UNESCO’s sanctuary description. Kept Pausanias’s stories separate from the rebuilding in Herodotus. No illustration tied securely to the phase described.",
+    "issues": [
+      "Check the successive footprints against the French excavation plan before placing a window inside the sanctuary."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8b6a331e01cf207c227d",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Herodotus describes the change from tufa to Parian marble. Fourth address returned 503. Separate the legendary succession in Pausanias, the inferred archaic structure and the remains visible today. Check the temple within the sanctuary."
+      }
+    ]
   },
   "Templo_Mayor": {
     "reviewedOn": "2026-12-26",
-    "digest": "84679a122866b29c38da",
+    "digest": "8cb9fa9a78b0e30d29cb",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First address returned 403. The second account’s additional obsidian sources are distinct from construction phases. Verify each building campaign against the excavation project and the point against the twin shrines east of the main square."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the twin shrines in Britannica with the project sequence and analysed offerings. Cross-checked the green obsidian against Sierra de las Navajas. No cleared view showing the shrines.",
+    "issues": [
+      "Compare the window at 99.133 W, 19.433 N with the surveyed platform east of the main square. A city centre is insufficient."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "84679a122866b29c38da",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First address returned 403. The second account’s additional obsidian sources are distinct from construction phases. Verify each building campaign against the excavation project and the point against the twin shrines east of the main square."
+      }
+    ]
   },
   "Theatre_of_Dionysus": {
     "reviewedOn": "2026-12-26",
-    "digest": "f53dcfc478607ca87f2f",
+    "digest": "594c95a00f00052eb39f",
     "cardDigest": "59ef028af91023ef97b4",
-    "status": "research",
-    "notes": "The study allows for both benches and hillside seating. Check the capacity estimate and the dates of stone and Roman alterations. Compare gr-612’s Athens coordinate with a plan of the theatre on the southern slope of the Acropolis. Withdrew the fallback at 23.731° E, 37.985° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Paga and Pöhlmann on chronology and plan with Pausanias and the rebuilding summary. Avoided transferring a later capacity to early performances. Hałun’s view matches the slope on gr-612.",
+    "issues": [
+      "Use an Acropolis survey to place the theatre. Neither the suppressed Athens point nor the photographer’s coordinates establish the stage position."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f53dcfc478607ca87f2f",
+        "cardDigest": "59ef028af91023ef97b4",
+        "status": "research",
+        "notes": "The study allows for both benches and hillside seating. Check the capacity estimate and the dates of stone and Roman alterations. Compare gr-612’s Athens coordinate with a plan of the theatre on the southern slope of the Acropolis. Withdrew the fallback at 23.731° E, 37.985° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Thessaly": {
     "reviewedOn": "2026-12-26",
-    "digest": "9bb9d86a9b3fe4ef53a9",
+    "digest": "c0d4c8d9f4407e1d88c3",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Second address returned 503. Check the dedication and sanctuary totals against the catalogue and distinguish political institutions from palace identification at Iolkos. The generator reports an unresolved reviewed ID. Compare ancient and modern extents first."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Britannica’s physical region with Rutter on Iolkos. Removed unverifiable dedication counts. A view of one plain would miss the extent of the region.",
+    "issues": [
+      "Resolve the reviewed Atlas ID against the ancient and modern extents. Check whether a modern administrative face would mislead."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9bb9d86a9b3fe4ef53a9",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Second address returned 503. Check the dedication and sanctuary totals against the catalogue and distinguish political institutions from palace identification at Iolkos. The generator reports an unresolved reviewed ID. Compare ancient and modern extents first."
+      }
+    ]
   },
   "Thirteen_Altars": {
     "reviewedOn": "2026-12-26",
-    "digest": "504dd3c7c17fecb4a76a",
+    "digest": "886e1084b078e41fdb20",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The sunrise study distinguishes construction phases from the proposed wine calendar. First address returned 403. Compare the published alignment and dedication with the sanctuary plan and the nearby Heroon of Aeneas."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "improved",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the municipal site inventory with Moser’s sequence and solar model. Kept the nearby Heroon of Aeneas separate. Suppressed the unrelated Greek altar link. No cleared view identifying the phases.",
+    "issues": [
+      "Locate the sanctuary on an independent surveyed plan of Lavinium before framing. Check the orientation against the horizon profile."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "504dd3c7c17fecb4a76a",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The sunrise study distinguishes construction phases from the proposed wine calendar. First address returned 403. Compare the published alignment and dedication with the sanctuary plan and the nearby Heroon of Aeneas."
+      }
+    ]
   },
   "Tomb_100": {
     "reviewedOn": "2026-12-26",
