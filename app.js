@@ -1506,6 +1506,7 @@
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
     Lung: ["Air_sac"],
     Onion_dome: ["Alexander_Pushkin"],
+    Pensive_Bodhisattva: ["Somatosensory_system"],
     Mask_of_Tutankhamun: ["White_movement"],
     Mask_of_Sargon: ["Akkadian_language"],
     Prometheus: ["Iapetus_(moon)"],

@@ -261,6 +261,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2217 · Nicotinamide adenine dinucleotide through Optical microscope.** 13 reviews brought the total to 502. Compared the DNA illustrations to their papers and the Kizhi roof to UNESCO’s account. Corrected and retested the Pushkin place-name link. The microscope terms share a search name. No changes to the earlier assignments.
 
+**1.2218 · Order of the Red Banner of Labour through Persian dress.** 13 reviews brought the total to 515. Object-012 complete. Rejected the similarly named double profile and checked Met 36.3.252 directly. Checked the Korean bronze and KOGL attribution. Retested the gesture link. The Biahmu platforms are supports for sculpture. No new or changed geographic data.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 398 complete, two blocked and 16,326 screened only. Preserve previous evidence and assignments. Resume at object-010 with Iron pillar of Delhi. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
