@@ -22876,5 +22876,134 @@
     "cardDigest": null,
     "status": "research",
     "notes": "Check dates of the worked ivory against those for charcoal in the relevant occupation. Distinguish the three bluff sites and qualify regional priority. Seek a survey specific to Mead without publishing sensitive find locations."
+  },
+  "Megaron": {
+    "reviewedOn": "2026-12-26",
+    "digest": "08f1225014f58ed96638",
+    "cardDigest": "955382440af5fcfff18c",
+    "status": "research",
+    "notes": "Rutter distinguishes the main and secondary throne rooms. Compare the pictured hearth and gr-072 with the plan at Pylos. Check the collision with other uses of megaron and reconsider the absolute denial of Cretan influence."
+  },
+  "Mesara_tholos_tomb": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6727569e428d93e36755",
+    "cardDigest": "f6d76481b66ad161ab32",
+    "status": "research",
+    "notes": "Second link returned 403. Separate Rutter’s discussion of roofs on adjoining buildings from the disputed vault of the tomb. Compare gr-035 and the mainland Tholos tomb before dating the construction and interpreting traces of fire."
+  },
+  "Misliya_Cave": {
+    "reviewedOn": "2026-12-26",
+    "digest": "b8d7254ebf0b88cc8744",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Verify the jaw date and the broader layer interval separately. Review the 2018 claim in light of later identifications outside Africa and check whether the shells belong to the same deposit. Locate the shelter against a Mount Carmel site plan."
+  },
+  "Monks_Mound": {
+    "reviewedOn": "2026-12-26",
+    "digest": "5b1c5d7afe6772227ea1",
+    "cardDigest": "43ffdfe312605d962069",
+    "status": "research",
+    "notes": "Second address returned 429. Compare the reconstruction of four terraces with the proposed short building interval and us-019. Check pl:q280444 against the mound survey and separate Cahokia from the nearby monks’ residence."
+  },
+  "Mountain_fortress": {
+    "reviewedOn": "2026-12-26",
+    "digest": "48a96742fcec244f53a1",
+    "cardDigest": "e224b834c27765b28881",
+    "status": "research",
+    "notes": "The tablet study identifies Sŏngsan Fortress. Check the fiscal reading and its relevance to Goguryeo. Compare ko-094 and the proposed paired capital sites. A photograph of one enclosure illustrates a type."
+  },
+  "Mycenaean_Knossos": {
+    "reviewedOn": "2026-12-26",
+    "digest": "8d461fbe3702ed2b2bbd",
+    "cardDigest": "f858138500d99cc31441",
+    "status": "research",
+    "notes": "Two addresses returned 503. Rutter separates the island destruction horizon from events at Knossos. Check gr-051, the date of the Linear B archive and the attribution of the Warrior Graves separately. Verify that the window covers the palace phase."
+  },
+  "Mycenaean_Thebes": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e5f6017ab216af304ac3",
+    "cardDigest": "7d856ddae7f8bb973ff3",
+    "status": "research",
+    "notes": "Fourth and fifth addresses gave 520 and 503. Compare palace administration texts, gr-069 and the rescue reports. Verify excavation seasons, joins in the tablet count and the seal group. Locate the Kadmeia under the modern town."
+  },
+  "Myrtos_Fournou_Korifi": {
+    "reviewedOn": "2026-12-26",
+    "digest": "0550d51c0c91ee42c395",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter reports Whitelaw’s five or six units. Separate his household model from the excavator’s room count and the later pottery study. Check the two occupation phases and distinguish the hill from nearby Myrtos Pyrgos."
+  },
+  "Northeast_Asia": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e539c6342da4f685846e",
+    "cardDigest": "356f7c1bf055f71a8349",
+    "status": "research",
+    "notes": "Second address returned 503. Compare ko-042 and the varying usage of Northeast Asia. Distinguish evidence of crop and metal dispersal from the contested language-family hypothesis before proposing a regional frame."
+  },
+  "Odai_Yamamoto_I": {
+    "reviewedOn": "2026-12-26",
+    "digest": "360088e62d5c8d7647b4",
+    "cardDigest": "8b6c6c35d59cec4dc97d",
+    "status": "research",
+    "notes": "The facility dates its sherds to about 15,000 years ago. Compare the residue determinations and calibration with jp-007. Check the Northeast Asian priority claim against earlier pottery from China. Absence of post holes alone cannot establish regional mobility."
+  },
+  "Paa-ko": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e3734ac074884ab8dec1",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First address returned 503. The metallurgy title concerns the seventeenth century. Check occupation breaks, Pueblo attribution and excavation seasons against the university’s report. Review location sensitivity before mapping."
+  },
+  "Palace_of_Apries": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6e6dd1ba686e0d2fc027",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Check the mound at Memphis against Petrie’s published section. Separate the attribution and reign from the dates of underlying palaces. Recalculate the wall thickness conversion and distinguish accumulated height from the depth of a single foundation."
+  },
+  "Peak_sanctuary": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f13cd022357e44680541",
+    "cardDigest": "9ef934dc7d4e98c06dbe",
+    "status": "research",
+    "notes": "Rutter discusses animal bone in cult caves as well as hilltop deposits. Check the categorical absence of bones and date of first activity against individual sanctuary reports, especially Juktas. Compare gr-028 and the pictured hill."
+  },
+  "Pit_1_(Terracotta_Army)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e17eb386f53b1488bbfa",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The third source describes eleven parallel trenches. Check excavation dates and whether counts include horses, chariots or estimates of unexcavated rows. Test the short form Pit 1 and locate the pit independently of the emperor’s mound."
+  },
+  "Po_valley": {
+    "reviewedOn": "2026-12-26",
+    "digest": "04a022a550a0d65a1355",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Second address returned 403. Distinguish artificial diversions of the Crostolo from natural movement. Check the dates against the Reggio Emilia reconstruction and distinguish the river floodplain from the whole drainage basin."
+  },
+  "Pyramid_of_Menkaure": {
+    "reviewedOn": "2026-12-26",
+    "digest": "08e6702fc0881eba3ba3",
+    "cardDigest": "315ebdcf08d04a7074df",
+    "status": "research",
+    "notes": "Confirm the casing course count against the pyramid survey. Check the inference from size to royal power and the documentation of the ship’s loss separately. Compare the southern pyramid’s location with the Giza point on eg-112."
+  },
+  "Qin_long_walls": {
+    "reviewedOn": "2026-12-26",
+    "digest": "06f078789385033b2da2",
+    "cardDigest": "8e192aa4d257a8867681",
+    "status": "research",
+    "notes": "The Yin Mountains study distinguishes one Qin and two Han walls. Fourth address returned 500. Check cnh-207 and the Shiji endpoints against separately dated segments. Guyang represents only a portion of one proposed alignment. Withdrew the fallback at 110.06° E, 41.03° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Rock-cut_tomb": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e37855d2d9ec4eb539c6",
+    "cardDigest": "7bb244e09bcac2109d2f",
+    "status": "research",
+    "notes": "Compare eg-769 with published Giza sections. Distinguish cliff-cut and quarry tombs and check the claim about the earliest examples. A remote location alone does not establish a king’s motive for choosing it."
   }
 }
