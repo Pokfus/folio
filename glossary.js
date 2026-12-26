@@ -17159,7 +17159,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Göbekli_Tepe": "c. 9600 – 8000 BCE",
 "Jericho": "from c. 10,500 BCE",
 "Çatalhöyük": "c. 7100 – 5950 BCE",
-"'Ain_Ghazal": "c. 10,200 – 8,600 BP",
+"'Ain_Ghazal": "Early occupation, c. 10,200 – 8,600 cal BP",
 "Pottery": "oldest pots c. 20,000 – 17,000 BP",
 "Rice_domestication": "began c. 10,000 years ago",
 "Millet_domestication": "c. 8300 – 4300 BCE",
