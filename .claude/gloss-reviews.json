@@ -22480,5 +22480,137 @@
     "cardDigest": "7f2094004e7f458e40b4",
     "status": "research",
     "notes": "Vander Beken treats the palace in the Neopalatial context. Separate an initial building date from the main construction phase, and the house sealings from the palace tablets. Check Q60218 against Kato Zakros harbour rather than the inland settlement."
+  },
+  "Bangudae": {
+    "reviewedOn": "2026-12-26",
+    "digest": "9188159e6825ed66b358",
+    "cardDigest": "c1c95811dd41eb7384b3",
+    "status": "research",
+    "notes": "Shin returned a browser challenge. Distinguish the Daegok-ri panel from the wider river landscape, and counts of paddlers from proposed ritual identities. Revisit the range with the World Heritage documentation before dating an individual figure."
+  },
+  "Beloozero": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e38249afa55a3e9cca10",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Zakharov returned 503. Check the right-bank excavation site before inundation against the subsequent Belozersk settlement. The chronicle tradition alone cannot date the earliest deposits."
+  },
+  "Boncuklu_Höyük": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6e97fb94fbc7690fd7cf",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The Cambridge record concerns possible early pottery. Verify firing and the distinction from unfired basins. The second source returned 403. Scope any claim of local origin to the enamel sample and isotope baseline."
+  },
+  "Bonghwang-dong": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e5c602ff2575056f451c",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The comparative study discusses Analects tablets. Separate the settlement and burial deposits from the much later inscribed stick, and check the number of sticks against Gyeyang District and the Korean excavation inventory."
+  },
+  "Brauron": {
+    "reviewedOn": "2026-12-26",
+    "digest": "d04fdd6a2527a99d989f",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Pausanias explicitly identifies the Iphigenia account as legend. Herodotus reports abduction at the festival. Separate literary evidence from sanctuary stratigraphy and locate the sanctuary independently of modern Vravrona. Works 1 and 4 returned 403."
+  },
+  "Broken_Mammoth": {
+    "reviewedOn": "2026-12-26",
+    "digest": "0ca92bf33128c3dd4ffe",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The Alaska account groups Broken Mammoth, Mead and Swan Point. Check the Shaw Creek bluff separately. Compare the measured ages of charcoal and ivory before inferring either live mammoths or a hunt. Keep radiocarbon years distinct from calendar dates."
+  },
+  "Byrsa": {
+    "reviewedOn": "2026-12-26",
+    "digest": "9b09bfe37c46c30b0f94",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The ancient accounts locate the acropolis and describe the assault on Byrsa. Attribute the surrender number to the narrative. Verify the 8th-century layers and priority claim from the slope excavations rather than the summit."
+  },
+  "Cao_Cao_Mausoleum": {
+    "reviewedOn": "2026-12-26",
+    "digest": "bf4e29fc2e6b15de47dd",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The museum material concerns the modern institution. Check the excavators’ attribution of Gaoling against inscriptions, skeletal estimates and the robbed context. The date of the museum opening cannot date the tomb."
+  },
+  "Central_Plain": {
+    "reviewedOn": "2026-12-26",
+    "digest": "dfde33a9a19cd6132e3f",
+    "cardDigest": "a9056a0dd51c6e9f7a0b",
+    "status": "research",
+    "notes": "Li et al. examine the Central Plain over six millennia. Separate the Luoyang–Zhengzhou core from the wider region. Treat Erlitou’s identification with Xia as an interpretation. Source 3 returned 202. A site photograph needs a caption distinguishing the object from the regional extent."
+  },
+  "Columbarium": {
+    "reviewedOn": "2026-12-26",
+    "digest": "1f113dddbef5d4c0d5fa",
+    "cardDigest": "0daf397317e0bbb30b0b",
+    "status": "research",
+    "notes": "The Roman account describes communal chambers. Separate the literal pigeon-house analogy from evidence for who financed the tombs. Source 1 returned 503. Check the chronological restriction against rm-825 and avoid a single building pin."
+  },
+  "Cothon": {
+    "reviewedOn": "2026-12-26",
+    "digest": "946b7ce66b63a994e571",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Appian 8.96 describes connected harbours. The other ancient account uses Cothon for the island. Attribute capacity to the literary description and check Motya’s disputed basin function separately. Source 2 returned 403."
+  },
+  "Cretan_cult_cave": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6602153603c8b884b3f6",
+    "cardDigest": "499ed879c25faed7a7f3",
+    "status": "research",
+    "notes": "The sacrifice discussion concerns an interpretation of bones. Distinguish deposition and feasting from evidence for sacrifice, and the first ritual phase from earlier habitation. Compare gr-029 and Psychro. A type has no single cave entrance."
+  },
+  "Cueva_de_El_Castillo": {
+    "reviewedOn": "2026-12-26",
+    "digest": "00e70915749eaa42753e",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Recheck the overlying calcite as a minimum for each motif. Test the European priority claim against newer dated panels elsewhere. The reported dates do not settle authorship. Confirm the cave within Monte Castillo rather than using the town."
+  },
+  "Daereungwon": {
+    "reviewedOn": "2026-12-26",
+    "digest": "07bfd388df8d7a27cd58",
+    "cardDigest": "3c04f126f066df7f7da9",
+    "status": "research",
+    "notes": "The Korean account records the 2011 regrouping of five precincts. Clarify which area the 23 mounds refer to and distinguish the paired mounds from named occupants. The ko-179 city point is shared with the separate palace and pond. Withdrew the fallback at 129.217° E, 35.85° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Dhaskalio": {
+    "reviewedOn": "2026-12-26",
+    "digest": "5ab3e2b83c022e7f9fe4",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The project material distinguishes Kavos from the former causeway to Dhaskalio. Verify the tonnage estimate and marble provenance. The modern coastline cannot illustrate the Bronze Age crossing without explanation."
+  },
+  "Dolmen": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e508050fa6c6fa7f7e91",
+    "cardDigest": "b61e00e0a602cd53ac56",
+    "status": "research",
+    "notes": "Separate evidence for the earliest French chambers and subsequent reuse from Korean Bronze Age examples. Check the sample and definition behind the density claim against ko-033. A single national point would misrepresent this class."
+  },
+  "Donggung_Palace_and_Wolji_Pond": {
+    "reviewedOn": "2026-12-26",
+    "digest": "a2955e362229cd3c1735",
+    "cardDigest": "70a86a43548b65646268",
+    "status": "research",
+    "notes": "The Korean record dates excavation to March 1975–December 1976 and describes surviving revetments. Keep the two chronicle dates separate from the pond fabric. The ko-234 Gyeongju centre also appears on Daereungwon and cannot locate both monuments. Withdrew the fallback at 129.217° E, 35.85° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Durrington_Walls": {
+    "reviewedOn": "2026-12-26",
+    "digest": "39c6d9087aca92bf8f61",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Historic England labels the winter settlement image a reconstruction. Check the 131-pig sample across four locations before quantifying local origins or seasonality here. Attribution of the houses to the Stonehenge workforce remains inferential."
   }
 }
