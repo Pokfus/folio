@@ -1,0 +1,38 @@
+a,nameA,b,nameB,intersection_km2,parts,at,relation
+7544,Comtat Venaissin,8475,(Kingdom of France),2320.8979479,1,5.1066 44.1569,B covers A
+7544,Comtat Venaissin,8520,(Dutch Republic),28.3148597,2,4.8876 44.2297,overlap
+8329,Swiss Confederation,8515,(Holy Roman Empire),69.9865684,2,9.4813 47.2032,overlap
+8329,Swiss Confederation,8518,(Habsburg Monarchy),3.8040566,1,9.5484 47.3841,overlap
+8345,Nayaks of Thanjavur,8510,(Alliance between Papal States and Spanish Empire),12.4657512,1,79.8610 10.7924,overlap
+8345,Nayaks of Thanjavur,8517,(Spanish Empire),12.4657512,1,79.8610 10.7924,overlap
+8413,Duchy of Lorraine,8475,(Kingdom of France),11.232529,1,5.9317 48.8361,overlap
+8413,Duchy of Lorraine,8510,(Alliance between Papal States and Spanish Empire),67.0585132,4,5.3336 49.4157,overlap
+8413,Duchy of Lorraine,8517,(Spanish Empire),67.0585132,4,5.3336 49.4157,overlap
+8475,(Kingdom of France),8480,Kingdom of France,461565.8897081,5,1.6247 46.9401,equal
+8475,(Kingdom of France),8510,(Alliance between Papal States and Spanish Empire),4.4770497,1,6.2105 49.2434,overlap
+8475,(Kingdom of France),8516,Dutch Republic,140.4699603,1,4.9277 44.2222,overlap
+8475,(Kingdom of France),8517,(Spanish Empire),4.4770497,1,6.2105 49.2434,overlap
+8475,(Kingdom of France),8520,(Dutch Republic),140.4699603,1,4.9277 44.2222,overlap
+8475,(Kingdom of France),8540,Iberian Union,4.4770497,1,6.2105 49.2434,overlap
+8480,Kingdom of France,8510,(Alliance between Papal States and Spanish Empire),4.4770497,1,6.2105 49.2434,overlap
+8480,Kingdom of France,8517,(Spanish Empire),4.4770497,1,6.2105 49.2434,overlap
+8480,Kingdom of France,8520,(Dutch Republic),140.4699603,1,4.9277 44.2222,overlap
+8502,Habsburg Monarchy,8518,(Habsburg Monarchy),351731.3281675,17,18.0040 48.2578,equal
+8507,Republic of Venice,8515,(Holy Roman Empire),79.1960743,1,10.5098 46.1849,overlap
+8507,Republic of Venice,8518,(Habsburg Monarchy),19.3804692,3,14.6725 45.1478,overlap
+8509,Portuguese Ceylon,8538,(Portuguese Empire),54462.4815067,1,81.0873 7.7752,B covers A
+8510,(Alliance between Papal States and Spanish Empire),8517,(Spanish Empire),7179062.6123945,111,-79.4574 -5.4681,A covers B
+8510,(Alliance between Papal States and Spanish Empire),8522,Papal States,41745.1072886,2,12.8643 43.1142,A covers B
+8510,(Alliance between Papal States and Spanish Empire),8526,Safavid Dynasty,9.2704527,2,56.0410 27.0230,overlap
+8510,(Alliance between Papal States and Spanish Empire),8532,Ming Dynasty,36.3559489,1,113.5710 22.3791,overlap
+8510,(Alliance between Papal States and Spanish Empire),8535,Spanish Empire,6381592.9225682,91,-79.4574 -5.4681,A covers B
+8510,(Alliance between Papal States and Spanish Empire),8540,Iberian Union,797469.6898263,20,-4.6321 39.8700,A covers B
+8511,Portuguese Colonies,8538,(Portuguese Empire),1106.4726789,2,72.9685 19.1541,B covers A
+8515,(Holy Roman Empire),8529,Holy Roman Empire Minor States,293665.823572,10,8.6242 51.0791,equal
+8516,Dutch Republic,8520,(Dutch Republic),36446.8524929,3,5.6018 52.3512,equal
+8517,(Spanish Empire),8526,Safavid Dynasty,9.2704527,2,56.0410 27.0230,overlap
+8517,(Spanish Empire),8532,Ming Dynasty,36.3559489,1,113.5710 22.3791,overlap
+8517,(Spanish Empire),8535,Spanish Empire,6381592.9225682,91,-79.4574 -5.4681,A covers B
+8517,(Spanish Empire),8540,Iberian Union,797469.6898263,20,-4.6321 39.8700,A covers B
+8525,Kingdom of England,8536,(Kingdom of England),215576.4449142,4,-2.2737 52.9900,equal
+8533,Ahmadnagar Sultanate,8538,(Portuguese Empire),55.4344265,1,73.0136 19.0577,overlap
