@@ -180,6 +180,12 @@ function serve() {
   // Check real backgrounds after the answer and its lazy text have arrived. In
   // negative cases a positive control prevents a missing background passing.
   for (const [id, key, links] of [
+    ["astro-148", "Titan_(moon)", true],
+    ["astro-148", "Enceladus_(moon)", true],
+    ["astro-182", "Titan_(moon)", true],
+    ["astro-182", "Rhea_(mythology)", false],
+    ["gr-886", "Rhea_(mythology)", true],
+    ["gr-889", "Titans", true],
     ["astro-077", "Totality_(eclipse)", true],
     ["phi-098", "Totality_(eclipse)", false],
     ["astro-149", "Moon", false],
@@ -191,6 +197,17 @@ function serve() {
     const found = await page.locator('.ttip[data-k="' + key + '"]').count();
     check(id + (links ? " links " : " excludes ") + key, !!found === links);
   }
+
+  // Search opens a popup without a card id, so it has to use the host term's
+  // subject. Check both the destination and the repeated name in the prose.
+  await page.goto(base + "#search");
+  await page.locator("#srchInput").fill("Rhea");
+  await page.locator('[data-sterm="Rhea_(moon)"]').press("Enter");
+  const description = page.locator(".gloss-win .gloss-desc");
+  await description.locator('.ttip[data-k="Titan_(moon)"]').waitFor();
+  check("Rhea's moon entry links Titan to the moon", await description.locator('.ttip[data-k="Titan_(moon)"]').count() === 1);
+  check("Rhea's moon entry skips its own name and the goddess", !await description.locator('.ttip[data-k^="Rhea_("]').count());
+  await page.locator(".gloss-win .gloss-close").press("Enter");
 
   check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
   await page.close();

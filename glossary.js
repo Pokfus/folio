@@ -26579,7 +26579,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Three_Kingdoms_of_Korea": ["Three Kingdoms period of Korea","Korean Three Kingdoms"],
 "Tributary_system": ["tribute system","tributary relations"],
 "Wa_(Japan)": ["Wae","Wa people","Wa polity"],
-"Wooden_tablet": ["wooden tablets","mokgan","mokkan"],
+"Wooden_tablet": ["wooden tablets","mokgan"],
 "Second_World_War": ["World War II"],
 "Armistice_of_11_November_1918": ["Armistice of Compiègne"],
 "Paris_Peace_Conference_(1919–1920)": ["Paris Peace Conference"],
@@ -26667,7 +26667,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Azuki_bean": ["azuki beans","adzuki bean","adzuki","azuki"],
 "Dogū": ["dogu","dogū figurine"],
 "Jōmon_subsistence": ["Jomon subsistence"],
-"Lacquer": ["lacquered","lacquerware","urushi"],
+"Lacquer": ["lacquered","urushi"],
 "Late_Jōmon": ["Late Jomon"],
 "Secondary_burial": ["secondary burials"],
 "Stone_circle": ["stone circles"],
@@ -36604,6 +36604,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tribunal_(Roman)": ["Roman tribunal","Roman tribunals"],
 "Triton_(moon)": ["Triton (moon)","Neptune’s moon Triton"],
 "Uranus_(planet)": ["Uranus (planet)","planet Uranus"],
+"Enceladus_(moon)": ["Enceladus"],
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -38258,7 +38259,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cognomen": ["practice","history","italy","iron age","concept"],
 "Pomerium": ["place","history","religion","italy","iron age"],
 "Forum_Romanum": ["place","history","italy","iron age","building"],
-"Lapis_Niger": ["object","history","italy","iron age","building"],
+"Lapis_Niger": ["object","history","italy","iron age"],
 "Annales_maximi": ["text","history","italy","iron age","concept"],
 "Roman_Republic": ["era","history","italy","iron age","institution"],
 "Consul": ["title","history","italy","iron age","institution"],
