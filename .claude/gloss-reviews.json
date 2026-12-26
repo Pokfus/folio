@@ -22359,7 +22359,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "8affcf8bcb61b6304636",
     "cardDigest": "ffb6d61c5d4791ef5cbb",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22369,18 +22369,15 @@
     "image": "improved",
     "imageCheck": "ok",
     "imageChange": "metadata",
-    "atlas": "blocked",
-    "window": "blocked",
+    "atlas": "ok",
+    "window": "ok",
     "windowChange": "kept",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429. Follow-up. Inspected the aerial and final-phase plan in figs. 2 and 3 of https://www.efa.gr/malia-le-palais/. The approach from the west and position of the court can be compared on both. The building plan lacks geographic coordinates and excludes the separate Mu district.",
-    "issues": [
-      "Check Q1887316 at 25.491 E, 35.294 N against the excavation grid, particularly the distinction between the palace and Mu. The site window opens at zoom 4."
-    ],
+    "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429. Follow-up. Inspected the aerial and final-phase plan in figs. 2 and 3 of https://www.efa.gr/malia-le-palais/. The approach from the west and position of the court can be compared on both. The building plan lacks geographic coordinates and excludes the separate Mu district. Hellenic Ministry of Culture map 3 (https://whc.unesco.org/document/222380, p. 4) encloses both Mu and the palace. Q1887316 at 25.4908 E, 35.2939 N projects to approximately E635407 N3906367 on the western shelter. The window at E635425 N3906378 is also within the complex. Both fall inside the closed outline in Pleiades 589922. Compared the separate palace position there with the French School’s account of the Mu roof and Esri 17/51786/74816. The site label and gr-012 cover both districts. Kept the general site pin and zoom 4 window without a territorial layer. Rechecked the palace photograph and its credit on both layouts.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -22405,6 +22402,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429.",
+        "issues": [
+          "Check Q1887316 at 25.491 E, 35.294 N against the excavation grid, particularly the distinction between the palace and Mu. The site window opens at zoom 4."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8affcf8bcb61b6304636",
+        "cardDigest": "ffb6d61c5d4791ef5cbb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429. Follow-up. Inspected the aerial and final-phase plan in figs. 2 and 3 of https://www.efa.gr/malia-le-palais/. The approach from the west and position of the court can be compared on both. The building plan lacks geographic coordinates and excludes the separate Mu district.",
         "issues": [
           "Check Q1887316 at 25.491 E, 35.294 N against the excavation grid, particularly the distinction between the palace and Mu. The site window opens at zoom 4."
         ]
@@ -23066,7 +23090,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "c68c7d1f093c0bc1c359",
     "cardDigest": "750dc7278ec82adcca7f",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -23076,18 +23100,15 @@
     "image": "ok",
     "imageCheck": "ok",
     "imageChange": "kept",
-    "atlas": "blocked",
-    "window": "blocked",
+    "atlas": "ok",
+    "window": "ok",
     "windowChange": "kept",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Scoped the dates to Rutter’s palace periods. Compared Catania’s sequence and the four pits with Knossos and Malia. The palace area and court dimensions are distinct. Kept the CC0 architectural detail on gr-011 and dropped the inaccessible Caloi reference.",
-    "issues": [
-      "Check Q249707 against the mapped palace footprint on the Italian mission survey."
-    ],
+    "notes": "Scoped the dates to Rutter’s palace periods. Compared Catania’s sequence and the four pits with Knossos and Malia. The palace area and court dimensions are distinct. Kept the CC0 architectural detail on gr-011 and dropped the inaccessible Caloi reference. Located Q249707 (24.8143 E, 35.0512 N) near E574112 N3878735 on the Hellenic Ministry of Culture orthophoto (https://whc.unesco.org/document/222380, map 2). The window near E574085 N3878713 falls west of the central court in the excavated area. Both positions lie within the site outline in Pleiades 589987. Compared its separate court record, Esri 17/51894/74570, the Catania account of the successive courts and Rutter’s four pits. Retained the site frame at zoom 4, with no political overlay. Checked the CC0 detail and both reader layouts.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -23095,6 +23116,33 @@
         "cardDigest": "750dc7278ec82adcca7f",
         "status": "research",
         "notes": "Rutter gives a palace area of about 6,500 square metres, distinct from the central court. Separate the two west fronts, the disk find and the attribution of the last destruction. Caloi returned 403. Check Q249707 against the Italian mission survey."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c68c7d1f093c0bc1c359",
+        "cardDigest": "750dc7278ec82adcca7f",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Scoped the dates to Rutter’s palace periods. Compared Catania’s sequence and the four pits with Knossos and Malia. The palace area and court dimensions are distinct. Kept the CC0 architectural detail on gr-011 and dropped the inaccessible Caloi reference.",
+        "issues": [
+          "Check Q249707 against the mapped palace footprint on the Italian mission survey."
+        ]
       }
     ]
   },
@@ -23138,7 +23186,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "946fbb6c8079e3d38abf",
     "cardDigest": null,
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -23148,7 +23196,7 @@
     "image": "ok",
     "imageCheck": "na",
     "imageChange": "omitted",
-    "atlas": "blocked",
+    "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
@@ -23156,10 +23204,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Poursat’s report dates the seasons in this district separately from fieldwork across Malia. Compared the workshop seals with the written archive. Neither the palace view nor its pin identifies the quarter. No direct article.",
-    "issues": [
-      "Locate buildings A and B on a georeferenced plan of Malia. Check the figure permissions before using the plan."
-    ],
+    "notes": "Poursat’s report dates the seasons in this district separately from fieldwork across Malia. Compared the workshop seals with the written archive. Neither the palace view nor its pin identifies the quarter. No direct article. Compared M. Schmid’s north-oriented plan (https://www.efa.gr/malia-le-quartier-mu/, fig. 1, 10 m scale) with Poursat’s account of the 1990 roof and the western shelter on Ministry map 3 (https://whc.unesco.org/document/222380). Building B is north of A. The seal workshop is to the northeast, the potter’s workshop immediately south of it. The roof obscures individual rooms on the orthophoto. The Malia marker lies on the shelter but identifies the whole property. Kept the link to Malia without duplicating that pin or implying a separate historical territory. The plan is credited ©EfA with no grant of reuse on the figure. Left it out. Confirmed no dedicated article and tested links and the two citations on both layouts.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -23167,6 +23212,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The French School’s Malia history places Mu 300 m west of the palace and describes the clay seal left by the fire. Its 1965 start and the glossary’s 1966 clearance need a scope check. Compare Poursat’s glyptic corpus with individual seal finds. Do not copy the palace pin."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "946fbb6c8079e3d38abf",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Poursat’s report dates the seasons in this district separately from fieldwork across Malia. Compared the workshop seals with the written archive. Neither the palace view nor its pin identifies the quarter. No direct article.",
+        "issues": [
+          "Locate buildings A and B on a georeferenced plan of Malia. Check the figure permissions before using the plan."
+        ]
       }
     ]
   },
@@ -23680,7 +23752,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "80d2601a26155dda5e64",
     "cardDigest": "7f2094004e7f458e40b4",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -23690,18 +23762,15 @@
     "image": "ok",
     "imageCheck": "ok",
     "imageChange": "kept",
-    "atlas": "blocked",
-    "window": "blocked",
+    "atlas": "ok",
+    "window": "ok",
     "windowChange": "kept",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Vander Beken’s account of the pottery with Rutter’s period limits and gr-013. Separated town excavations from palace discovery. Verified CC0 bull vessel in the alternate Commons page. The title date covers the period rather than a foundation event.",
-    "issues": [
-      "Locate Q60218 against a survey of the coastal palace. Check the relationship to the town and the inland namesake."
-    ],
+    "notes": "Compared Vander Beken’s account of the pottery with Rutter’s period limits and gr-013. Separated town excavations from palace discovery. Verified CC0 bull vessel in the alternate Commons page. The title date covers the period rather than a foundation event. Hellenic Ministry of Culture map 4 (https://whc.unesco.org/document/222380, p. 5) explicitly labels Kato Zakros beside the beach. The Q60218 pin at 26.2614 E, 35.0981 N projects near E705980 N3885973 among the palace remains. The rounded frame near E705944 N3885961 is west of it, within the same property. Both fall inside the closed Kato Zakro palace outline in Pleiades 650881089. Compared Esri 17/51873/75097 with Vander Beken’s harbour and court. Retained the coastal site frame at zoom 4 without a state layer. Reconfirmed the central sanctuary find and CC0 dedication via Commons ?uselang=en after a 429. Checked the vessel, credit and article on both layouts.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -23709,6 +23778,33 @@
         "cardDigest": "7f2094004e7f458e40b4",
         "status": "research",
         "notes": "Vander Beken treats the palace in the Neopalatial context. Separate an initial building date from the main construction phase, and the house sealings from the palace tablets. Check Q60218 against Kato Zakros harbour rather than the inland settlement."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "80d2601a26155dda5e64",
+        "cardDigest": "7f2094004e7f458e40b4",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Vander Beken’s account of the pottery with Rutter’s period limits and gr-013. Separated town excavations from palace discovery. Verified CC0 bull vessel in the alternate Commons page. The title date covers the period rather than a foundation event.",
+        "issues": [
+          "Locate Q60218 against a survey of the coastal palace. Check the relationship to the town and the inland namesake."
+        ]
       }
     ]
   },
@@ -25918,17 +26014,17 @@
     "image": "ok",
     "imageCheck": "ok",
     "imageChange": "kept",
-    "atlas": "blocked",
-    "window": "blocked",
+    "atlas": "ok",
+    "window": "ok",
     "windowChange": "kept",
-    "date": "ok",
+    "date": "blocked",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "blocked",
     "related": "ok",
-    "notes": "Compared Rutter and Bennet with gr-051. Distinguished the graves from the language of the palace records. Checked Evans’s public domain Zafer Papoura plate.",
+    "notes": "Compared Rutter and Bennet with gr-051. Distinguished the graves from the language of the palace records. Checked Evans’s public domain Zafer Papoura plate. Map 1 at https://whc.unesco.org/document/222380 places the rounded gr-051 frame at about E605593 N3906422 inside the palace precinct. Verified zoom 4 and the unshaded frame in both layouts. The Zafer Papoura plate is attributed to Evans and marked public domain on Commons (?uselang=fr). Rutter lesson 18 gives alternative destruction dates of about 1385/1375 BCE and discusses a possible later tablet horizon. Bennet’s text at notes 29–31 distinguishes the Chariot Tablets around 1400 from most of the other records one or two generations later.",
     "issues": [
-      "Verify the phase dates and window at 25.163 E, 35.298 N against the Knossos plan. Separate the archive horizon from the palace destruction."
+      "Check the bounds of the phase against a deposit-by-deposit study before retaining 1470–1375 on both gr-051 and its term. Do not equate all tablets with a single palace destruction."
     ],
     "history": [
       {
@@ -25937,6 +26033,33 @@
         "cardDigest": "f858138500d99cc31441",
         "status": "research",
         "notes": "Two addresses returned 503. Rutter separates the island destruction horizon from events at Knossos. Check gr-051, the date of the Linear B archive and the attribution of the Warrior Graves separately. Verify that the window covers the palace phase."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "48d27fb574312639603c",
+        "cardDigest": "f858138500d99cc31441",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Rutter and Bennet with gr-051. Distinguished the graves from the language of the palace records. Checked Evans’s public domain Zafer Papoura plate.",
+        "issues": [
+          "Verify the phase dates and window at 25.163 E, 35.298 N against the Knossos plan. Separate the archive horizon from the palace destruction."
+        ]
       }
     ]
   },
