@@ -4497,7 +4497,7 @@
 "Emergency_Hospital_Service":{"s":"ok"},
 "Emergency_Shipbuilding_Program":{"s":"ok"},
 "Emergent_property":{"s":"broader","t":"Emergence","rc":"none"},
-"Emery":{"s":"disambig"},
+"Emery":{"s":"ok","t":"Emery (rock)","m":true},
 "Emil_Leon_Post":{"s":"ok"},
 "Emilio_De_Bono":{"s":"ok"},
 "Emily_Dickinson":{"s":"ok"},

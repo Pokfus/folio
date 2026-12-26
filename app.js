@@ -1532,6 +1532,9 @@
     "Volute": ["Compass"],
     "White-ground_lekythos": ["Somatosensory_system"],
     Rings_of_Saturn: ["Equator"],
+    "Electrical_telegraph": ["Pulse_(legume)"],
+    "Enceladus_(moon)": ["Tide"],
+    "Fawn_with_Birds": ["Meshwesh"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
@@ -5448,6 +5451,8 @@
      collection root is listed (pass the card's id as `cardId`), and in a glossary popup only when the term being
      read is itself tagged with one of `tags`; everywhere else it stays plain text. A hand-written data-k still links. */
   const GLOSS_ONLY_IN = {
+    // Enceladus in the Gigantomachy is a giant.
+    "Enceladus_(moon)": { roots: ["astro"], tags: ["astronomy"] },
     // “The totality of natural numbers” is unrelated to eclipses.
     "Totality_(eclipse)": { roots: ["astro"], tags: ["astronomy", "eclipses"], text: /\beclipses?\b/i },
     Sense: { roots: ["psych", "bio"], tags: ["psychology", "biology", "neuroscience"] },

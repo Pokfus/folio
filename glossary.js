@@ -36604,6 +36604,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tribunal_(Roman)": ["Roman tribunal","Roman tribunals"],
 "Triton_(moon)": ["Triton (moon)","Neptune’s moon Triton"],
 "Uranus_(planet)": ["Uranus (planet)","planet Uranus"],
+"Enceladus_(moon)": ["Enceladus"],
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
