@@ -24975,7 +24975,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Huizi_(currency)": "Government issues from 1160",
 "Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
 "Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
-"Sebek-khu_Stele": "12th Dynasty, reign of Senusret III"
+"Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36604,7 +36604,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tribunal_(Roman)": ["Roman tribunal","Roman tribunals"],
 "Triton_(moon)": ["Triton (moon)","Neptune’s moon Triton"],
 "Uranus_(planet)": ["Uranus (planet)","planet Uranus"],
-"Enceladus_(moon)": ["Enceladus"]
+"Enceladus_(moon)": ["Enceladus"],
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53776,7 +53776,7 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Kisegawa": "Kisegawa",
 "Tatehana": "Tatehana",
 "Mixis": "Mixis",
-"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan"
+"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan",
 });
 
 /* ============================================================================

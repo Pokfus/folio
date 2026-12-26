@@ -354,6 +354,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **Reconciliation.** PR #1247 merged at `4bdf327b3`. Both its head run [51989289874](https://github.com/Pokfus/folio/actions/runs/51989289874) and the [merge run](https://github.com/Pokfus/folio/actions/runs/51991182680) failed. Fast checks passed. The merge run failed six browser shards and the two jobs covering Atlas frames and war colours. The intake check on main reported no drift, 865 complete, two blocked and 15,859 screened only. The previous handover described all 38 in archaeology 002 as screened. The live register already had Pompeion complete. Rechecked its passage, paving, image, site window and pin without changing the prior record. All 867 earlier records, all paired-card fingerprints and every original batch assignment survive.
 
+**Concurrent work.** Tested an isolated combination with the open #1248 at `ab92be087`. It adds Aguada Fénix in archaeology 001, Ankh, Bucephalus and Cassava. Retain its Mayflower evidence and card-level `contextOnly` check alongside the term-level exclusions here. With both sets of glossary changes and regenerated Atlas windows the trial register had 16,730 terms, 876 complete, 142 pending and zero drift. The live figures above exclude that unmerged work. If the branches meet, reconcile the release line and both handovers, rebuild with `node .claude/atlas-build/build-glossary-places.js --install` and recheck the register.
+
 | Batch | Assigned | Complete | Blocked | Research | Five sentences |
 |---|---:|---:|---:|---:|---:|
 | archaeology-002 | 38 | 6 | 13 | 19 | 19 |
