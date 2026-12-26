@@ -22619,7 +22619,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hoshea": "c. 732–722 BCE",
 "Osorkon_Bust": "c. 924–889 BCE",
 "Battle_of_Qarqar": "853 BCE",
-"Banishment_Stela": "c. 1069–1039 BCE",
+"Banishment_Stela": "21st Dynasty",
 "Amara_West": "c. 1294 – 850 BCE",
 "Heqanefer": "c. 1390 – 1327 BCE",
 "El-Kurru": "c. 900 – 650 BCE",
