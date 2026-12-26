@@ -39,7 +39,40 @@ if (fs.existsSync(clio)) {
 } else console.log("        (no Cliopatria source under src/: the runs are checked against the cache only)");
 let overlap = 0; for (const [id, l] of Object.entries(N)) for (let i = 1; i < l.length; i++) if (l[i][0] <= l[i - 1][1]) overlap++;
 check("no two dated names of one entity overlap", overlap === 0);
-check("every dated name is one of the entity's source names or a Wikidata override", Object.entries(N).every(([id, l]) => l.every((o) => o[3] || (byId.get(id).sourceNames || []).includes(o[2]))));
+// A component's geometry donor can have a different name from the selected state. Pin
+// the complete set of dated defaults. A new one, a changed interval, an override
+// replaced by a default or a donor title used as the label must fail this test.
+const components = multi.filter((e) => !ROWS[e.id]);
+const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
+const expectedDefaults = [
+  ["pol:bali_kingdom", 1600, 1601, "Bali Kingdom"], ["pol:bali_kingdom", 1687, 1848, "Bali Kingdom"],
+  ["pol:brandenburg_electorate", 1700, 1717, "Electoral Brandenburg and dependencies"],
+  ["pol:portuguese_overseas", 1700, 1705, "Portuguese possessions in America and Africa"],
+  ["pol:portuguese_overseas", 1800, 1802, "Portuguese possessions in America and Africa"],
+  ["pol:spain_1800", 1700, 1701, "Kingdom of Spain"], ["pol:spain_1800", 1800, 1802, "Kingdom of Spain"],
+  ["pol:sweden_1800", 1600, 1601, "Sweden"], ["pol:sweden_1800", 1763, 1808, "Sweden"]
+];
+const sorted = (rows) => JSON.stringify(rows.map((r) => JSON.stringify(r)).sort());
+check("all and only the authored default intervals in the multi-source component series", sorted(defaults) === sorted(expectedDefaults) &&
+  defaults.every(([id, a, b, name]) => byId.get(id).name === name));
+const overrides = [...require("./atlas-build/polity-names.json").overrides, ...require("./atlas-build/place-names.json").names];
+const evidence = overrides.map((o) => [o.id, o.from, o.to, o.name, o.qid]);
+check("every override has the exact period, name and item in the authored data", sorted(evidence) ===
+  sorted(Object.entries(N).flatMap(([id, runs]) => runs.filter((r) => r[3]).map((r) => [id, ...r]))));
+check("every dated name change is a source name or a Wikidata override", Object.entries(N).every(([id, l]) =>
+  l.every((o) => o[3] || (byId.get(id).sourceNames || []).includes(o[2]) ||
+    expectedDefaults.some(([key, a, b, name]) => key === id && o[0] === a && o[1] === b && o[2] === name && name === byId.get(id).name))));
+check("every whole period of component coverage has a dated name and no gap year has one", components.every((e) => {
+  const steps = H.steps.filter(([i]) => H.entities[i] === e);
+  const periods = [];
+  for (const [, a, b] of steps) {
+    const prev = periods[periods.length - 1];
+    if (prev && a === prev[1] + 1) prev[1] = b;
+    else periods.push([a, b]);
+  }
+  return periods.every(([a, b]) => N[e.id].some(([x, y]) => a <= x && y <= b)) &&
+    N[e.id].every(([x, y]) => periods.some(([a, b]) => a <= x && y <= b));
+}));
 check("the Wikidata overrides stand (Hungary 1920–43, Austria 1934–37)", nameIn("pol:hungary_1918", 1930, "x") === "Kingdom of Hungary" && nameIn("pol:austria_1918", 1935, "x") === "Federal State of Austria");
 check("Rome: Roman Republic at 200 BCE, Roman Empire at 18 CE, Western Roman Empire at 400 CE; the Kingdom is its own series",
   nameIn("pol:rome", -200, "Rome") === "Roman Republic" && nameIn("pol:rome", 18, "Rome") === "Roman Empire" && nameIn("pol:rome", 400, "Rome") === "Western Roman Empire" && byId.get("pol:roman_kingdom").name === "Roman Kingdom" && !N["pol:roman_kingdom"]);
