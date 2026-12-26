@@ -25109,59 +25109,291 @@
   },
   "Kom_K_and_Kom_W": {
     "reviewedOn": "2026-12-26",
-    "digest": "811b9870b1ef8ac34fdf",
+    "digest": "e46d14229bc84ff28b9e",
     "cardDigest": "13a56384f54cde2da1f2",
-    "status": "research",
-    "notes": "The faunal study gives 4850–4250 BCE. Compare chapter 6 and eg-020 for the position of the basket-lined pits relative to Kom K. Check the cattle sample and the limits of negative evidence for houses. Two mounds need separate survey positions."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Linseele’s faunal study with Holdaway and Wendrich on the Upper K pits and eg-020. Kept the pits distinct from the mounds. The linked article covers both sites.",
+    "issues": [
+      "Check both mounds against an independent Fayum survey before framing. Obtain permission for a view locating the pits separately."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "811b9870b1ef8ac34fdf",
+        "cardDigest": "13a56384f54cde2da1f2",
+        "status": "research",
+        "notes": "The faunal study gives 4850–4250 BCE. Compare chapter 6 and eg-020 for the position of the basket-lined pits relative to Kom K. Check the cattle sample and the limits of negative evidence for houses. Two mounds need separate survey positions."
+      }
+    ]
   },
   "Konso": {
     "reviewedOn": "2026-12-26",
-    "digest": "aaa596751484c683959a",
+    "digest": "ec80a58fb1d70b808c8d",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First address returned 503. Compare Beyene’s section and the younger occurrences with the stated sediment span. Separate a tuff age from the inferred age of overlying tools and reconcile the 1.74 and 1.75 million year estimates with Kokiselei."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "improved",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Asfaw’s abstract, the KGA6 section above KYT2 and the Smithsonian explanation with Kokiselei. Removed the erroneous Karati town tile. The regional sequence spans several localities. No matched illustration.",
+    "issues": [
+      "Locate the KGA localities on a regional survey. The modern town and the World Heritage cultural landscape cannot stand for this Palaeolithic area."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "aaa596751484c683959a",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First address returned 503. Compare Beyene’s section and the younger occurrences with the stated sediment span. Separate a tuff age from the inferred age of overlying tools and reconcile the 1.74 and 1.75 million year estimates with Kokiselei."
+      }
+    ]
   },
   "Kushinagar": {
     "reviewedOn": "2026-12-26",
-    "digest": "ec885864b7634f3fb73b",
+    "digest": "59833051d9c757ea4e2e",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The Kusinara account locates the last days in a grove of the Mallas. Check Cunningham’s distance argument and local name separately from the textual tradition. Locate the excavated monuments independently of Kasia."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the account of the last days with Cunningham’s geographical argument and the district’s attribution of the 1876 discovery. Confirmed the article through its alternate view. Removed the unverified modern distance.",
+    "issues": [
+      "Verify the extent of ancient Kusinara separately from the modern town, the stupa and the reclining image. Seek a cleared view of the excavated area."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ec885864b7634f3fb73b",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The Kusinara account locates the last days in a grove of the Mallas. Check Cunningham’s distance argument and local name separately from the textual tradition. Locate the excavated monuments independently of Kasia."
+      }
+    ]
   },
   "Labyrinth_of_Egypt": {
     "reviewedOn": "2026-12-26",
-    "digest": "0f51b7558604defed488",
+    "digest": "4ce077271179e19f1398",
     "cardDigest": "fb86bcf472f2436922bb",
-    "status": "research",
-    "notes": "Compare the German fragment study with the temple position on the Hawara plan and eg-197. Herodotus’ total includes rooms he did not enter. Check what he actually saw and distinguish Strabo’s report from evidence of administrative use."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read Blom-Böer on the remains against Petrie, Strabo and Herodotus. Confirmed the alternate article. The public domain Kircher print on eg-197 is explicitly an imagined plan.",
+    "issues": [
+      "Check the temple south of the pyramid against the Hawara excavation plan before accepting the window at 30.899 E, 29.274 N. The illustration supplies no survey control."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0f51b7558604defed488",
+        "cardDigest": "fb86bcf472f2436922bb",
+        "status": "research",
+        "notes": "Compare the German fragment study with the temple position on the Hawara plan and eg-197. Herodotus’ total includes rooms he did not enter. Check what he actually saw and distinguish Strabo’s report from evidence of administrative use."
+      }
+    ]
   },
   "Layer_Pyramid": {
     "reviewedOn": "2026-12-26",
-    "digest": "203a987a5028b855357f",
+    "digest": "f23ee7fb82e8caeb49ce",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Check pl:q740691 against the two pyramid locations at Zawiyet el-Aryan. Vessels from nearby mastabas give an indirect association with Khaba. Revisit the projected steps and the inference of non-use from empty chambers."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Edwards fig. 15 with Baedeker p. 140 on the second pyramid to the northwest. The vessels are from the mastabas. Verified the article in alternate view. No cleared image of the correct ruin.",
+    "issues": [
+      "Reconcile Q740691 and its window at 31.161 E, 29.933 N with an independent survey of both pyramids."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "203a987a5028b855357f",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Check pl:q740691 against the two pyramid locations at Zawiyet el-Aryan. Vessels from nearby mastabas give an indirect association with Khaba. Revisit the projected steps and the inference of non-use from empty chambers."
+      }
+    ]
   },
   "Leang_Bulu'_Sipong_4": {
     "reviewedOn": "2026-12-26",
-    "digest": "d52be9bc47f283700eff",
+    "digest": "a16e86e9a6046f62e9f4",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First link returned 503. Compare the sampled calcite and lower bounds of 43,900 and 50,200 years in the two studies. Separate the observed grouping from the reading as a hunt. Check access labels and the panel identifier against the Maros survey."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read both PMC papers. The new lower bound for this panel differs from 51,200 years at Leang Karampuang. The hunting interpretation remains explicit. Omitted the initial article’s inaccessible link. No exact article or cleared panel image.",
+    "issues": [
+      "Check the cave and sampling area against an independent Maros survey. Do not copy the point or image of Leang Tedongnge."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d52be9bc47f283700eff",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First link returned 503. Compare the sampled calcite and lower bounds of 43,900 and 50,200 years in the two studies. Separate the observed grouping from the reading as a hunt. Check access labels and the panel identifier against the Maros survey."
+      }
+    ]
   },
   "Leang_Tedongnge": {
     "reviewedOn": "2026-12-26",
-    "digest": "e0b9b604b87ee4235367",
+    "digest": "cd66b8bfa02537d6014b",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Check the warty pig measurements and the position of the dated growth. The 45,500 years is a minimum. Revisit the 2021 priority claim in light of later Sulawesi results and distinguish the site from Leang Bulu’ Sipong 4."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Brumm fig. 2 with the subsequent Sulawesi study. Gave the length of pig 1 and removed the outdated priority claim. No direct article. A view of the other panel would conflate the two.",
+    "issues": [
+      "Establish the protected locality and appropriate precision from an independent survey. Check rights to the dated panel image."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e0b9b604b87ee4235367",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Check the warty pig measurements and the position of the dated growth. The 45,500 years is a minimum. Revisit the 2021 priority claim in light of later Sulawesi results and distinguish the site from Leang Bulu’ Sipong 4."
+      }
+    ]
   },
   "Lelang": {
     "reviewedOn": "2026-12-26",
-    "digest": "120988c4e2c9d081280d",
+    "digest": "5e98a2650c203e97f542",
     "cardDigest": "f1a27ec1e8fcec4d7628",
-    "status": "research",
-    "notes": "The household study identifies Chuyuan year four. Verify the calendar conversion, the basis for the local population percentage and the different dates given for the commandery’s fall (313 or 314). Compare ko-072 and avoid projecting a single boundary over four centuries."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Checked Park’s conversion of the fourth year of Chuyuan and de Benedittis’s reading of the population groups against Lee and ko-072. Dropped the peak estimate. Confirmed the commandery redirect and the public domain Daderot image’s qualified attribution.",
+    "issues": [
+      "Establish a dated administrative extent. A Pyongyang point would represent neither all twenty-five counties nor the changing frontier."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "120988c4e2c9d081280d",
+        "cardDigest": "f1a27ec1e8fcec4d7628",
+        "status": "research",
+        "notes": "The household study identifies Chuyuan year four. Verify the calendar conversion, the basis for the local population percentage and the different dates given for the commandery’s fall (313 or 314). Compare ko-072 and avoid projecting a single boundary over four centuries."
+      }
+    ]
   },
   "Liaodong": {
     "reviewedOn": "2026-12-26",

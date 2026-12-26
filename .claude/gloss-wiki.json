@@ -8100,7 +8100,7 @@
 "Konkan":{"s":"ok"},
 "Kono_Statement":{"s":"ok"},
 "Konparu_Zenchiku":{"s":"ok"},
-"Konso":{"s":"renamed","t":"Karati","rc":"alt"},
+"Konso":{"s":"none","m":true},
 "Konstantin_Chernenko":{"s":"ok"},
 "Konstantin_Pobedonostsev":{"s":"ok"},
 "Konstantin_von_Neurath":{"s":"ok"},
