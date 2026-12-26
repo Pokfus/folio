@@ -94,6 +94,12 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     });
     check("...and clicking one opens that term's glossary window", !!gw && /Paris Peace Conference/i.test(gw), gw);
   }
+  for (const id of ["us-236", "us-447"]) {
+    const rail = await open(page, id);
+    check(id + " shows the Revolutionary War once, with no separate entry for us-447",
+      rail && rail.items.some(i => i.self && i.title === "American Revolutionary War") &&
+      !rail.items.some(i => i.id === "us-447" || i.id === "us-236"));
+  }
   const loc = await open(page, "wh-001");   // a card with both a locator and a timeline
   check("where a card has an Atlas box the timeline comes directly after it (2026-12-15)", !loc || !loc.order.hasLoc || (loc.order.belowLoc && loc.order.locPrev), loc && loc.order.hasLoc ? "has a locator" : "no locator on the test card");
   for (const id of ["ww2-084", "astro-081"]) {   // the first card of a collection, and a collection of two: blank room lets each be centred
