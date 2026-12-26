@@ -22687,38 +22687,179 @@
   },
   "Roman_Britain": {
     "reviewedOn": "2026-12-26",
-    "digest": "09f39fc7d93829b8df0b",
+    "digest": "4c43b05bb786aed4314e",
     "cardDigest": "d831e5610b2e3c59647b",
-    "status": "research",
-    "notes": "The frontier material illustrates one phase. A present-day regional label on Q185103 cannot represent all Roman provinces or the changing frontier from 43 to 410. Check whether a province layer exists, and the disputed destination of the Honorius rescript. Source 2 returned 503."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared rm-757 and the frontier entry. Retained the conventional end date as a label and avoided the disputed destination of the rescript. Checked Ash’s CC BY 3.0 Silchester town wall separately from the imperial frontiers. Article opened in the alternate view.",
+    "issues": [
+      "Verify the date and extent represented by Q185103 and the available historical boundaries. A modern regional view cannot show the shifts between the two walls."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "09f39fc7d93829b8df0b",
+        "cardDigest": "d831e5610b2e3c59647b",
+        "status": "research",
+        "notes": "The frontier material illustrates one phase. A present-day regional label on Q185103 cannot represent all Roman provinces or the changing frontier from 43 to 410. Check whether a province layer exists, and the disputed destination of the Honorius rescript. Source 2 returned 503."
+      }
+    ]
   },
   "Semna_(Nubia)": {
     "reviewedOn": "2026-12-26",
-    "digest": "f1e4c59107cf2253c597",
+    "digest": "3204d7e5bb9bd20ce5f1",
     "cardDigest": "8ca18fda5d87c69a9a95",
-    "status": "research",
-    "notes": "The Semna flood record and the salvage account concern different evidence. Check the original west-bank fort against Kumma and the relocated temple, then distinguish the year eight trading exceptions from the year 16 injunction. Compare eg-194 and the earlier Kumma review."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Checked the stela translations in Graves against eg-194 and the Iken exception at Mirgissa. Neale distinguishes the three flood stations. Monnier’s CC BY 2.5 reconstruction depicts Semna West before inundation.",
+    "issues": [
+      "Check the original western fort against a surveyed pre-dam shoreline. The registry window at 30.967 E, 21.500 N needs particular scrutiny given the conflicting position for Mirgissa."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f1e4c59107cf2253c597",
+        "cardDigest": "8ca18fda5d87c69a9a95",
+        "status": "research",
+        "notes": "The Semna flood record and the salvage account concern different evidence. Check the original west-bank fort against Kumma and the relocated temple, then distinguish the year eight trading exceptions from the year 16 injunction. Compare eg-194 and the earlier Kumma review."
+      }
+    ]
   },
   "Shaft_Grave_V": {
     "reviewedOn": "2026-12-26",
-    "digest": "2f948e84d706c8192c77",
+    "digest": "c495e3b0894884b19723",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The 941 inventory identifies the grave circle as a whole. It does not by itself establish the position of the mask within shaft V. Check the burial inventory and gold totals against the field record. Graziadio returned 503. Avoid a point shared with Circle B."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Houseman fig. 36 identifies the dagger and Dickinson documents the discovery sequence. Used Rutter’s interval for the circle as a whole. Harrsch’s CC BY-SA 4.0 mask is separate from the dagger. Removed the unverified order of burial, weights and mask attribution. No dedicated article.",
+    "issues": [
+      "Identify shaft V within the enclosure on a measured plan. Do not copy the citadel point. Graziadio and Pezzi failed over both HTTP and HTTPS."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2f948e84d706c8192c77",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The 941 inventory identifies the grave circle as a whole. It does not by itself establish the position of the mask within shaft V. Check the burial inventory and gold totals against the field record. Graziadio returned 503. Avoid a point shared with Circle B."
+      }
+    ]
   },
   "Shipshed": {
     "reviewedOn": "2026-12-26",
-    "digest": "abb657fa4a330e2f46db",
+    "digest": "d034dd7a0c18cf664bcb",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Dinsmoor p. 242 distinguishes the ship sheds from the arsenal and names Zea and Mounichia. The Perseus address produced a cookie challenge. Seek an independent harbour excavation for ramp levels and reconstruction of the roof. A general building type needs no single harbour pin."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read Dinsmoor p. 242 in the digitised volume and Pausanias 1.1.2 in ToposText. Distinguished the adjacent drawing of the arsenal from the sheds. Dropped the unsupported repair history. No exact article or matching photograph on file. The term denotes a building type across harbours, with no unique footprint or period layer.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "abb657fa4a330e2f46db",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Dinsmoor p. 242 distinguishes the ship sheds from the arsenal and names Zea and Mounichia. The Perseus address produced a cookie challenge. Seek an independent harbour excavation for ramp levels and reconstruction of the roof. A general building type needs no single harbour pin."
+      }
+    ]
   },
   "Tachikawa_Loam": {
     "reviewedOn": "2026-12-26",
-    "digest": "e70fb06940938cadfb3a",
+    "digest": "ac72a20efb7c79c70136",
     "cardDigest": "25956bdb513604bd3fe4",
-    "status": "research",
-    "notes": "The two J-STAGE destinations resolve to Hudson and Ono. Check the proposed four tests in the Japanese text. Keep the age of the formation separate from the earliest accepted occupation and from the 2000 exposure of planted finds. A regional deposit needs more than a point."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read Ono’s four criteria in Japanese and Hudson’s account alongside jp-029. Dennell’s estimate dates settlement, not the formation of the loam. A single pin or an image of a tool from another deposit would be misleading. No specific article or matching section photograph.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e70fb06940938cadfb3a",
+        "cardDigest": "25956bdb513604bd3fe4",
+        "status": "research",
+        "notes": "The two J-STAGE destinations resolve to Hudson and Ono. Check the proposed four tests in the Japanese text. Keep the age of the formation separate from the earliest accepted occupation and from the 2000 exposure of planted finds. A regional deposit needs more than a point."
+      }
+    ]
   },
   "Tomb_of_Aegisthus": {
     "reviewedOn": "2026-12-26",
@@ -22830,31 +22971,145 @@
   },
   "West_Turkana": {
     "reviewedOn": "2026-12-26",
-    "digest": "689191c3488e91d94152",
+    "digest": "a04e9dc310a368e8cfbb",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785, place early Oldowan finds at Nyayanga around 2.9 Ma. Reconcile the fixed 700,000-year gap here with the revised Lomekwi 3. TBI confirms Turkwel in 2012. Harmand returned 403 and Lepre 503. Check the fossil association and the regional extent."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the context critique with the 2025 synthesis and Lomekwi 3. The Turkana Basin Institute distinguishes the west and east shores. Removed the fixed gap and the inaccessible Lepre reference. The geographical term spans multiple localities. The county article and a single trench image would both misrepresent its extent.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "689191c3488e91d94152",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785, place early Oldowan finds at Nyayanga around 2.9 Ma. Reconcile the fixed 700,000-year gap here with the revised Lomekwi 3. TBI confirms Turkwel in 2012. Harmand returned 403 and Lepre 503. Check the fossil association and the regional extent."
+      }
+    ]
   },
   "Willendorf_in_der_Wachau": {
     "reviewedOn": "2026-12-26",
-    "digest": "cf9912d8f8bc36c62472",
+    "digest": "f958fbabcfa79905e925",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Antl-Weiser describes seven layers exposed by railway work at Willendorf II. Keep these separate from seven localities and from the specific figurine horizon. Check the proposed early occupation against a dated stratigraphic study. Weber returned 503. The town pin cannot identify a trench."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "The Venusium distinguishes seven localities from Antl-Weiser’s seven initially visible strata. Removed the contested early settlement date. The short article identifies the village. A close view of the figurine alone would obscure the setting.",
+    "issues": [
+      "Compare the village point with a survey of Willendorf II. Keep the two distinct when framing the locality and seek a cleared excavation view."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "cf9912d8f8bc36c62472",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Antl-Weiser describes seven layers exposed by railway work at Willendorf II. Keep these separate from seven localities and from the specific figurine horizon. Check the proposed early occupation against a dated stratigraphic study. Weber returned 503. The town pin cannot identify a trench."
+      }
+    ]
   },
   "Yoshinogari": {
     "reviewedOn": "2026-12-26",
-    "digest": "eb961fb77bebdbff344d",
+    "digest": "48093c5efab107338330",
     "cardDigest": "d0acd55dd9bdd8f5fa6c",
-    "status": "research",
-    "notes": "The park gives about 700 years across the Yayoi period, while the current label spans about 600. Compare the specific occupation interval, the burial mound construction and the sequence of ditches with jp-037 and jp-038. Verify the archaeological site rather than the municipality."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the park’s three phase headings with the dates on jp-038. Its 700 years describes the wider period. Onitsuka and Hara propose direct maritime transmission. The CC BY-SA 4.0 photograph shows a reconstruction. The disambiguation page remains suppressed.",
+    "issues": [
+      "Tie the Late Yayoi enclosure to an excavation grid separately from the modern park and the photograph’s camera position."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "eb961fb77bebdbff344d",
+        "cardDigest": "d0acd55dd9bdd8f5fa6c",
+        "status": "research",
+        "notes": "The park gives about 700 years across the Yayoi period, while the current label spans about 600. Compare the specific occupation interval, the burial mound construction and the sequence of ditches with jp-037 and jp-038. Verify the archaeological site rather than the municipality."
+      }
+    ]
   },
   "Zakros": {
     "reviewedOn": "2026-12-26",
-    "digest": "46264e0780cdaa45efaf",
+    "digest": "80d2601a26155dda5e64",
     "cardDigest": "7f2094004e7f458e40b4",
-    "status": "research",
-    "notes": "Vander Beken treats the palace in the Neopalatial context. Separate an initial building date from the main construction phase, and the house sealings from the palace tablets. Check Q60218 against Kato Zakros harbour rather than the inland settlement."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Vander Beken’s account of the pottery with Rutter’s period limits and gr-013. Separated town excavations from palace discovery. Verified CC0 bull vessel in the alternate Commons page. The title date covers the period rather than a foundation event.",
+    "issues": [
+      "Locate Q60218 against a survey of the coastal palace. Check the relationship to the town and the inland namesake."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "46264e0780cdaa45efaf",
+        "cardDigest": "7f2094004e7f458e40b4",
+        "status": "research",
+        "notes": "Vander Beken treats the palace in the Neopalatial context. Separate an initial building date from the main construction phase, and the house sealings from the palace tablets. Check Q60218 against Kato Zakros harbour rather than the inland settlement."
+      }
+    ]
   },
   "Bangudae": {
     "reviewedOn": "2026-12-26",
