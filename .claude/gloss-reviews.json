@@ -25397,62 +25397,292 @@
   },
   "Liaodong": {
     "reviewedOn": "2026-12-26",
-    "digest": "7606fda857d47e6cf3b7",
+    "digest": "b4820bd5ccd06d10e327",
     "cardDigest": "7136d64644cf01ba1b7e",
-    "status": "research",
-    "notes": "The border study covers northern Liaodong. Compare its reconstruction with ko-043 and the distribution of iron and daggers. Separate river geography, administrative territory and the debated outer fortifications before selecting a historical layer."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "blocked",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the Chinbŏn reconstruction with Ko’s review of trading models and ko-043. Dropped the linear descent of daggers. No one object represents the corridor.",
+    "issues": [
+      "Separate the peninsula redirect from the wider region. Check the disputed frontier against survey maps before selecting a historical layer."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7606fda857d47e6cf3b7",
+        "cardDigest": "7136d64644cf01ba1b7e",
+        "status": "research",
+        "notes": "The border study covers northern Liaodong. Compare its reconstruction with ko-043 and the distribution of iron and daggers. Separate river geography, administrative territory and the debated outer fortifications before selecting a historical layer."
+      }
+    ]
   },
   "Lower_Germanic_Limes": {
     "reviewedOn": "2026-12-26",
-    "digest": "c13d1cbd6a5df3f1c9d2",
+    "digest": "e3645fd35c6d0ce90e4c",
     "cardDigest": "68e4545bb6ad7b8703f3",
-    "status": "research",
-    "notes": "The World Heritage account gives endpoints at Remagen and Katwijk. Check the dated phases of the line against the province and rm-753. A single coordinate fails to convey the extent or the separate components of the serial property. Withdrew the fallback at 5.863° E, 51.848° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Graafstal’s chronology and the serial UNESCO property with rm-753. Spekking’s aerial photograph shows a partly reconstructed civilian town behind the frontier. The existing focus falls near Nijmegen.",
+    "issues": [
+      "Check the full Remagen to Katwijk corridor and component maps against a regional window. The existing local framing misses both ends."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c13d1cbd6a5df3f1c9d2",
+        "cardDigest": "68e4545bb6ad7b8703f3",
+        "status": "research",
+        "notes": "The World Heritage account gives endpoints at Remagen and Katwijk. Check the dated phases of the line against the province and rm-753. A single coordinate fails to convey the extent or the separate components of the serial property. Withdrew the fallback at 5.863° E, 51.848° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "MMA_507": {
     "reviewedOn": "2026-12-26",
-    "digest": "4a0d498c5924a5bf96df",
+    "digest": "bab4e21282ed9e03043b",
     "cardDigest": "fabdf22099670834d1bd",
-    "status": "research",
-    "notes": "The Met dates the wrist guard to Dynasty 12. Compare the linen evidence with the original siege interpretation and the much earlier television date before assigning a reign. Verify the tomb near Khety independently of eg-158’s Deir el-Bahari point."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Winlock’s siege reconstruction with the Met’s revised dating and the reported television hypothesis. Matched the public domain guard to accession 27.3.135 on eg-158.",
+    "issues": [
+      "Confirm the specific entrance beside Khety on a surveyed Theban plan. Deir el-Bahari at 32.608 E, 25.738 N is insufficient."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4a0d498c5924a5bf96df",
+        "cardDigest": "fabdf22099670834d1bd",
+        "status": "research",
+        "notes": "The Met dates the wrist guard to Dynasty 12. Compare the linen evidence with the original siege interpretation and the much earlier television date before assigning a reign. Verify the tomb near Khety independently of eg-158’s Deir el-Bahari point."
+      }
+    ]
   },
   "Mead_site": {
     "reviewedOn": "2026-12-26",
-    "digest": "b3d0de46caaba68369d3",
+    "digest": "b894019e87c6683eff32",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Check dates of the worked ivory against those for charcoal in the relevant occupation. Distinguish the three bluff sites and qualify regional priority. Seek a survey specific to Mead without publishing sensitive find locations."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked Holmes against Bourgeon’s regional comparison and the Broken Mammoth entry. Restricted the old ivory dates to the two sites named. No dedicated article or identified Mead photograph.",
+    "issues": [
+      "Verify the bluff and the limits of publishable location detail from the Alaska survey before choosing regional framing."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b3d0de46caaba68369d3",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Check dates of the worked ivory against those for charcoal in the relevant occupation. Distinguish the three bluff sites and qualify regional priority. Seek a survey specific to Mead without publishing sensitive find locations."
+      }
+    ]
   },
   "Megaron": {
     "reviewedOn": "2026-12-26",
-    "digest": "08f1225014f58ed96638",
+    "digest": "0a64e82c6505a94f1a76",
     "cardDigest": "955382440af5fcfff18c",
-    "status": "research",
-    "notes": "Rutter distinguishes the main and secondary throne rooms. Compare the pictured hearth and gr-072 with the plan at Pylos. Check the collision with other uses of megaron and reconsider the absolute denial of Cretan influence."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Rutter’s plan for the principal hall and the Pylos hearth with gr-072 and Mycenae. MM’s public domain photograph shows Mycenae. Distinguished the architecture from the example. Neither a single palace pin nor a historical border fits this building type.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "08f1225014f58ed96638",
+        "cardDigest": "955382440af5fcfff18c",
+        "status": "research",
+        "notes": "Rutter distinguishes the main and secondary throne rooms. Compare the pictured hearth and gr-072 with the plan at Pylos. Check the collision with other uses of megaron and reconsider the absolute denial of Cretan influence."
+      }
+    ]
   },
   "Mesara_tholos_tomb": {
     "reviewedOn": "2026-12-26",
-    "digest": "6727569e428d93e36755",
+    "digest": "52830562a7d8d6160ef1",
     "cardDigest": "f6d76481b66ad161ab32",
-    "status": "research",
-    "notes": "Second link returned 403. Separate Rutter’s discussion of roofs on adjoining buildings from the disputed vault of the tomb. Compare gr-035 and the mainland Tholos tomb before dating the construction and interpreting traces of fire."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "blocked",
+    "imageChange": "omitted",
+    "atlas": "na",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read Rutter’s tomb section separately from the annexes and compared Déderix on collective burial with the mainland tholos and gr-035. Removed the CC0 plate showing figurines. This is a type found at many sites.",
+    "issues": [
+      "Replace the mismatched plate with a licensed, securely identified tomb view. Check the same image on gr-035."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6727569e428d93e36755",
+        "cardDigest": "f6d76481b66ad161ab32",
+        "status": "research",
+        "notes": "Second link returned 403. Separate Rutter’s discussion of roofs on adjoining buildings from the disputed vault of the tomb. Compare gr-035 and the mainland Tholos tomb before dating the construction and interpreting traces of fire."
+      }
+    ]
   },
   "Misliya_Cave": {
     "reviewedOn": "2026-12-26",
-    "digest": "b8d7254ebf0b88cc8744",
+    "digest": "c93242f69c0ccab35b4e",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Verify the jaw date and the broader layer interval separately. Review the 2018 claim in light of later identifications outside Africa and check whether the shells belong to the same deposit. Locate the shelter against a Mount Carmel site plan."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the Science abstract, Ghosh’s interviews and the shell study with Qafzeh. Kept the jaw date distinct from the layers. No secure open view of the excavation.",
+    "issues": [
+      "Verify the shelter on a Mount Carmel excavation plan and determine which broader location can be shown."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b8d7254ebf0b88cc8744",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Verify the jaw date and the broader layer interval separately. Review the 2018 claim in light of later identifications outside Africa and check whether the shells belong to the same deposit. Locate the shelter against a Mount Carmel site plan."
+      }
+    ]
   },
   "Monks_Mound": {
     "reviewedOn": "2026-12-26",
-    "digest": "5b1c5d7afe6772227ea1",
+    "digest": "8ae34450f4e10510c7bb",
     "cardDigest": "43ffdfe312605d962069",
-    "status": "research",
-    "notes": "Second address returned 429. Compare the reconstruction of four terraces with the proposed short building interval and us-019. Check pl:q280444 against the mound survey and separate Cahokia from the nearby monks’ residence."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared UNESCO’s dimensions with the state Mound 38 contour measurements and the seed study reported in Archaeology. The CC BY view matches the terraces. Compared us-019 and Cahokia.",
+    "issues": [
+      "Tie pl:q280444 to an independent surveyed summit or footprint and check the title span against dated building stages."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "5b1c5d7afe6772227ea1",
+        "cardDigest": "43ffdfe312605d962069",
+        "status": "research",
+        "notes": "Second address returned 429. Compare the reconstruction of four terraces with the proposed short building interval and us-019. Check pl:q280444 against the mound survey and separate Cahokia from the nearby monks’ residence."
+      }
+    ]
   },
   "Mountain_fortress": {
     "reviewedOn": "2026-12-26",
