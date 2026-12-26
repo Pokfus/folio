@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2273 · ongoing.** All 16,730 terms screened. **901 fully reviewed (5.386%)**, 117 blocked (0.699%) and 15,712 screened only (93.915%). Of the 15,829 unfinished terms, two investigations belong to archaeology 001 and 115 to archaeology 002–005. No records remain in the research state.
+**26 December 2026 · Folio 1.2274 · ongoing.** All 16,730 terms screened. **901 fully reviewed (5.386%)**, 117 blocked (0.699%) and 15,712 screened only (93.915%). Of the 15,829 unfinished terms, two investigations belong to archaeology 001 and 115 to archaeology 002–005. No records remain in the research state.
 
 ## Resume here
 
@@ -36,7 +36,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2273 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2274 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,999 / 6,729 / 2 |
@@ -410,6 +410,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 **Validation.** Zero register drift. The four link checks covered 83, 101, 92 and 92 addresses. They found no confirmed broken links, 45 cross-host moves and ten inconclusive responses. Shared addresses can recur between batches. Prose, sentence limits, both splits, Wikipedia, card plans and standards, questions, house numbers, sizes, documentation, place generation and migration passed. The standalone place check passed 35 after a concurrent fixture change during registry testing. Registry and study passed 154 and 160. Style findings remain. The site-wide source diagnostic reports 23 below threshold, 303 lacking an open majority at threshold and 101 with missing labels.
 
 Glossary page (38), image (44), sources (77), book links (17), deck glossary (22) and daily quote (7) passed. The stock Atlas window test again passed 41 checks before timing out on the Olduvai close control with WebGL disabled. All four fallback checks passed separately with a 150-second local click timeout. The checked-in test is unchanged.
+
+**Reconciliation at 1.2274.** Integrated #1250 from main at `0833e09e5`. The only conflict was the release version. Kept the expanded What share? pool and both changelog entries. The glossary register, review evidence and batch assignments are unchanged.
 
 #### Continuation prompt
 
