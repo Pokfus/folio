@@ -1499,6 +1499,8 @@
     Hansatsu: ["Fukui_(city)"],
     Hiawatha_Belt: ["Council"],
     "Iapetus_(moon)": ["Equator"],
+    Iconostasis: ["Sanctuary", "Greek_altar"],
+    Inariyama_sword: ["Saitama_(city)"],
     Prometheus: ["Iapetus_(moon)"],
     "gw-320": ["Iapetus_(moon)"],
     "gw-698": ["Iapetus_(moon)"],

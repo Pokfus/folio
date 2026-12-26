@@ -21285,7 +21285,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhou_account_of_the_Shang": "c. 1046 – 771 BCE",
 "Shang_in_later_memory": "1046 BCE",
 "Sundo_(monk)": "fl. 372–375",
-"Imsin_Seogiseok": "552 or 612",
+"Imsin_Seogiseok": "552 or 612 CE",
 "Cholbon": "c. 37 BCE – 3 CE",
 "Dongmyeong_of_Goguryeo": "37–19 BCE, by tradition",
 "Taejo_of_Goguryeo": "r. 53–146, by tradition",
