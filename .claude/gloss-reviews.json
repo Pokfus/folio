@@ -22612,5 +22612,130 @@
     "cardDigest": null,
     "status": "research",
     "notes": "Historic England labels the winter settlement image a reconstruction. Check the 131-pig sample across four locations before quantifying local origins or seasonality here. Attribution of the houses to the Stonehenge workforce remains inferential."
+  },
+  "Earthen_fortress": {
+    "reviewedOn": "2026-12-26",
+    "digest": "2596a3fa7340591c1ef7",
+    "cardDigest": "32437bd498d08c0a193d",
+    "status": "research",
+    "notes": "The Korean study explicitly discusses competing Han and Goguryeo construction hypotheses. Verify the section and interlocking fills at Hagoseongja separately from the total number of Han enclosures. Compare ko-081."
+  },
+  "Easter_Island": {
+    "reviewedOn": "2026-12-26",
+    "digest": "5b591e62f391cb110c00",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The old account describes Polynesian inhabitants. Two later sources returned 503 and 403. Recheck settlement chronology and the destinations of the 1860s captives. The island needs its own outline independent of the national park."
+  },
+  "El-Kurru": {
+    "reviewedOn": "2026-12-26",
+    "digest": "fbfa38434c2e3caa99d3",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The cemetery account gives 12 km downstream from Jebel Barkal. Verify late use after the move to Nuri before asserting that burials ended with the 25th Dynasty. Distinguish labelled royal tombs from secure identifications."
+  },
+  "El_Gigante_rockshelter": {
+    "reviewedOn": "2026-12-26",
+    "digest": "7be564a60c28fc068952",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Kennett’s maize study and the later crop chronology ask different questions. Separate first recovered cobs from the origin of domestication. Check the hiatus and the count of dated samples against the chronological model."
+  },
+  "Elephanta_Island": {
+    "reviewedOn": "2026-12-26",
+    "digest": "8884b14534e0d1477f0c",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The older account gives Gharapuri. Check the stone elephant’s removal history and the evidence for Puri independently. The World Heritage cave group and the whole island require different framing."
+  },
+  "Grand_Gallery": {
+    "reviewedOn": "2026-12-26",
+    "digest": "de44bf6ee7cd4a8848d3",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Verify the corbelled masonry and slab seats from the pyramid survey. The ScanPyramids void is a measurement above the gallery, without an established function. Sources 2 and 3 returned 503. A surface point for the pyramid cannot locate an internal space."
+  },
+  "Great_Bath,_Mohenjo-daro": {
+    "reviewedOn": "2026-12-26",
+    "digest": "fc2dd64822ea3338192d",
+    "cardDigest": "8b69d3ff4fe6130f3f91",
+    "status": "research",
+    "notes": "Mackay’s SD area report distinguishes the tank, masonry and drains. Confirm the measured depth and waterproofing from the section. A suggested ritual use and the date of the city as a whole need separate qualifications. Check the offset from in-010’s city position."
+  },
+  "Great_Wall_of_China": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f8bdffbddf23e023c16e",
+    "cardDigest": "22a96fda9a5c7cc5d174",
+    "status": "research",
+    "notes": "The Chinese discussion reports 21,196.18 km for all periods in 2012, distinct from the Ming total. Compare wh-407, cnh-722 and Qin long walls. No single wall or year represents the entire surveyed system."
+  },
+  "Great_house_(Chacoan)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "43cbb34dbf92e54b593e",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The regional study distinguishes great houses and great kivas. Limited residence is an interpretation. Check the count and chronological scope across the Four Corners. One Chaco Canyon coordinate is inappropriate for the type. Withdrew the fallback at 107.962° W, 36.061° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Gusuku": {
+    "reviewedOn": "2026-12-26",
+    "digest": "56511af3f6c0a1fe7c21",
+    "cardDigest": "474fa862a1223ace0fc3",
+    "status": "research",
+    "notes": "The sources address fortresses and Shuri’s reconstruction. Separate the rise of the local centres from later masonry phases. Check the number of castles within the serial UNESCO property against jp-915. No single site represents the class."
+  },
+  "Gyeyang_District": {
+    "reviewedOn": "2026-12-26",
+    "digest": "7547d37d393232e0e63d",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The Korean entry identifies a Three Kingdoms stone fortress. Check the peak’s elevation and comparison area independently of the changing boundaries of Incheon. Confirm the wooden documents’ contexts against Bonghwang-dong."
+  },
+  "Hall_of_the_Bulls": {
+    "reviewedOn": "2026-12-26",
+    "digest": "fcb7ad200ba16c2a5684",
+    "cardDigest": "c7bab1fb9d17ca6634ad",
+    "status": "research",
+    "notes": "Separate the dated visits, relative order of paintings and modern facsimile. Verify which image art-016 illustrates. The replica stands outside the cave. A cave-mouth pin would be misleading for the chamber."
+  },
+  "Hanging_Gardens_of_Babylon": {
+    "reviewedOn": "2026-12-26",
+    "digest": "c63be6a56b6769cddde8",
+    "cardDigest": "0980d50c37e4fb72ba5f",
+    "status": "research",
+    "notes": "The accounts differ on patronage. Diodorus returned 503. The Nineveh proposal needs a direct scholarly citation. The wh-288 Babylon point assumes an identification the text disputes. Withdrew the fallback at 44.421° E, 32.542° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Harbour_of_Theodosius": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f17000c32111a90a59a3",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The Yenikapı account dates the rescue campaign to 2004–13. Check the number of vessels and date range against the project catalogue. Distinguish the older port hypothesis from the changing shoreline."
+  },
+  "Heroon_of_Aeneas": {
+    "reviewedOn": "2026-12-26",
+    "digest": "2a9cc9e66c4435600a14",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "All three links require alternate retrieval (403, 503, 503). Verify the tomb and later conversion against the Lavinium plan. Separate the attribution to Aeneas from the location of the mound in Dionysius. Compare Thirteen Altars."
+  },
+  "Huanbei": {
+    "reviewedOn": "2026-12-26",
+    "digest": "19073d8470e7b64df277",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The survey names Huanbei for its position north of the river. Compare the enclosure measurement with the built area, the broad Middle Shang phase with the proposed short occupation and the capital identification with Yinxu."
+  },
+  "Inca_road_system": {
+    "reviewedOn": "2026-12-26",
+    "digest": "b232f443b37a867d49e9",
+    "cardDigest": "a1d41f5e2086ec2d0316",
+    "status": "research",
+    "notes": "The third download did not yield a readable copy. Reconcile wh-616 with the road system’s dates and pre-Inca components. Distinguish total network estimates from the lengths inscribed in 2014. Avoid a point at Cusco."
   }
 }
