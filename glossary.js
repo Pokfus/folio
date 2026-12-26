@@ -16731,6 +16731,9 @@ window.GLOSSARY = {
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
+"Punt_reliefs": "c. 1473–1458 BCE",
+"Punch-marked_coins": "c. 600–200 BCE",
+"Ptolemaic_coinage": "332–30 BCE (Ptolemaic period)",
 "Pillars_of_Ashoka": "3rd century BCE",
 "Order_of_the_Red_Banner_of_Labour": "From 1920",
 "Nanhai_One": "Late 12th century",
