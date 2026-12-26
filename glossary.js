@@ -24895,7 +24895,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sundown_town": "c. 1890–1960s",
 "Wang_Yuanlu": "c. 1849 – 1931",
 "Tianyi_Pavilion": "1561 – 1566",
-"Fangmatan": "c. 300 – 141 BCE",
+"Fangmatan": "Qin and early Han tombs, c. 300 – 141 BCE",
 "Hu_Feng": "1902–1985",
 "Six_principles_of_Chinese_painting": "c. 490–519 CE",
 "Blue_and_white_pottery": "9th century onwards",

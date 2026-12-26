@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6461cfb2669e8622","counts":{"terms":1858,"points":1622,"countries":236,"windows":2955,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d455e8730902cdd4","counts":{"terms":1858,"points":1622,"countries":236,"windows":2954,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2695,7 +2695,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6461cfb2669e8622","counts":
 "Grand_Canyon":[-112.496,36.379,"region",0,0,0],
 "Grand_Teton":[-110.802,43.741,"mountain",0,0,0],
 "Grave_Circle_A":[22.756,37.731,"site",0,0,0],
-"Grave_Circle_B":[22.756,37.731,"coord",0,0,0],
 "Gravesend":[0.369,51.442,"town",0,0,0],
 "Great_Basin_peoples":[-119.564,40.063,"coord",0,0,0],
 "Great_Bath,_Mohenjo-daro":[68.139,27.329,"coord",0,0,0],

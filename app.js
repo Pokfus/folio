@@ -1492,6 +1492,7 @@
     Dream_Stele: ["Sphinx"],
     Dunhuang_Star_Chart: ["Great_Britain"],
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
+    Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
