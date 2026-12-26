@@ -23005,5 +23005,130 @@
     "cardDigest": "7bb244e09bcac2109d2f",
     "status": "research",
     "notes": "Compare eg-769 with published Giza sections. Distinguish cliff-cut and quarry tombs and check the claim about the earliest examples. A remote location alone does not establish a king’s motive for choosing it."
+  },
+  "Sannai-Maruyama": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6bab7df7096b817c2072",
+    "cardDigest": "21e3a9cbb94e55788b57",
+    "status": "research",
+    "notes": "The site account lists chestnuts among food remains. Second source returned 503. Check the management inference against the pollen study and jp-010. Separate reconstructed timber structures from excavated postholes and confirm the occupation range."
+  },
+  "Sehel_Island": {
+    "reviewedOn": "2026-12-26",
+    "digest": "4e9752cc6844cccfeb76",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The famine narrative concerns Djoser. Establish the date of the rock inscription independently from the events it describes. Check Anuket’s two temple phases, the inscription count and the island’s position upstream from Elephantine."
+  },
+  "Seokjang-ri": {
+    "reviewedOn": "2026-12-26",
+    "digest": "2052cc3455146f156179",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Check the scope of the priority claim against earlier work north of the border. Verify cultural layers separately from geological units, the season count and whether the two charcoal dates are calibrated. Seek the excavation plan on the Geum."
+  },
+  "Shang_capitals": {
+    "reviewedOn": "2026-12-26",
+    "digest": "78a62df6f97d03759505",
+    "cardDigest": "357b4953cd3f950c3216",
+    "status": "research",
+    "notes": "The first three addresses gave 403, 429 and 429. The fourth discusses the reclassification of material before Pan Geng. Check cnh-088, Huanbei and Yinxu against the inscribed names. Several proposed capitals cannot be located by a single pin."
+  },
+  "Sierra_de_las_Navajas": {
+    "reviewedOn": "2026-12-26",
+    "digest": "65e5f3a255c706f3d211",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Verify which Templo Mayor sample yielded the 89 percent result. Distinguish the geological age of the complex from the duration of mining and the Cerro workings from the broader Pachuca source. Check whether the image and sources identify the green glass."
+  },
+  "Songgungni": {
+    "reviewedOn": "2026-12-26",
+    "digest": "c943f30a9bdcd067142c",
+    "cardDigest": "5dd8be629269fb3b43e3",
+    "status": "research",
+    "notes": "Separate the site at Buyeo from the regional assemblage and confirm the pictured dagger’s provenance against ko-036. Check whether the rice measurements are conventional radiocarbon ages and how they relate to the 800–400 BCE range."
+  },
+  "South_Indian_megaliths": {
+    "reviewedOn": "2026-12-26",
+    "digest": "7d706bbb0c4ff494b98e",
+    "cardDigest": "ab9ebde6b819b99a85be",
+    "status": "research",
+    "notes": "The Maski study addresses a particular cemetery. Second source returned 403. Check the proposed local continuity against evidence from the other regions, especially the laterite chambers. Compare in-038. A single point cannot represent the distribution. Withdrew the fallback at 76.65° E, 15.96° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Southwest_Asia": {
+    "reviewedOn": "2026-12-26",
+    "digest": "ef5aca42e108b2be491c",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The cereal paper specifies a threshold above ten percent and calibrated ages for chaff. Separate cultivation from domestication, the evidence for lentils from cereals and archaeological usage from the UN grouping of Western Asia."
+  },
+  "Ssangbuk-ri": {
+    "reviewedOn": "2026-12-26",
+    "digest": "14f74b14e96db9a375bf",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The documents study distinguishes Analects texts from other wooden records. Check the faceted stick’s findspot within Sabi and the total known when the study appeared. Attribute the proposed connection to Japanese tablets."
+  },
+  "Swat_District": {
+    "reviewedOn": "2026-12-26",
+    "digest": "2f2c58b883ec61ec8322",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Separate modern district, valley, river and ancient Uddiyana. Verify whether the monastic count refers to the pilgrim’s visit or an earlier condition. Check the Suastos identification and Barikot excavation history before choosing a region. Suppressed the Khyber Pass link within the province name."
+  },
+  "Takashima,_Nagasaki_(Kitamatsuura)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "b580531f8a56e5ce84f1",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The underwater account reports scattered wood in 2010. Distinguish initial discovery, identification and the second wreck. Match the island at Imari Bay to the correct former municipality. A wreck position cannot substitute for the island."
+  },
+  "Tell_Aswad": {
+    "reviewedOn": "2026-12-26",
+    "digest": "80ab378e149ca17604af",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First address returned 403. Check the phases assigned to cattle remains and whether changes in horn shape and body size support local domestication or the presence of domestic stock. Compare plastered skulls at Kfar HaHoresh and Jericho."
+  },
+  "Temple_of_Apollo_(Delphi)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "8b6a331e01cf207c227d",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Herodotus describes the change from tufa to Parian marble. Fourth address returned 503. Separate the legendary succession in Pausanias, the inferred archaic structure and the remains visible today. Check the temple within the sanctuary."
+  },
+  "Templo_Mayor": {
+    "reviewedOn": "2026-12-26",
+    "digest": "84679a122866b29c38da",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "First address returned 403. The second account’s additional obsidian sources are distinct from construction phases. Verify each building campaign against the excavation project and the point against the twin shrines east of the main square."
+  },
+  "Theatre_of_Dionysus": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f53dcfc478607ca87f2f",
+    "cardDigest": "59ef028af91023ef97b4",
+    "status": "research",
+    "notes": "The study allows for both benches and hillside seating. Check the capacity estimate and the dates of stone and Roman alterations. Compare gr-612’s Athens coordinate with a plan of the theatre on the southern slope of the Acropolis. Withdrew the fallback at 23.731° E, 37.985° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Thessaly": {
+    "reviewedOn": "2026-12-26",
+    "digest": "9bb9d86a9b3fe4ef53a9",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Second address returned 503. Check the dedication and sanctuary totals against the catalogue and distinguish political institutions from palace identification at Iolkos. The generator reports an unresolved reviewed ID. Compare ancient and modern extents first."
+  },
+  "Thirteen_Altars": {
+    "reviewedOn": "2026-12-26",
+    "digest": "504dd3c7c17fecb4a76a",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The sunrise study distinguishes construction phases from the proposed wine calendar. First address returned 403. Compare the published alignment and dedication with the sanctuary plan and the nearby Heroon of Aeneas."
   }
 }
