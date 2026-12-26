@@ -1519,6 +1519,8 @@
     "Sterol": ["Alcohol_(drug)"],
     "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
     "Sue_ware": ["Kagoshima"],
+    Songgungni: ["Buyeo"], // Modern Buyeo in South Korea, distinct from the ancient state.
+    "Ssangbuk-ri": ["Buyeo"],
     Swat_District: ["Khyber_Pass"], // Khyber Pakhtunkhwa is the province.
     "Sword_of_Stalingrad": ["Tribute"],
     "Trojan_(celestial_body)": ["Troy", "Wolf"],

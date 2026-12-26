@@ -26187,45 +26187,219 @@
   },
   "Sannai-Maruyama": {
     "reviewedOn": "2026-12-26",
-    "digest": "6bab7df7096b817c2072",
+    "digest": "3c7d0017c025e5212f3d",
     "cardDigest": "21e3a9cbb94e55788b57",
-    "status": "research",
-    "notes": "The site account lists chestnuts among food remains. Second source returned 503. Check the management inference against the pollen study and jp-010. Separate reconstructed timber structures from excavated postholes and confirm the occupation range."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the site project with its account of Jomon trade and jp-010. The 663highland photograph shows reconstructions. The nuts alone cannot establish tree management. Confirmed the article redirect.",
+    "issues": [
+      "Check the excavated settlement extent against the Aomori plan before framing, distinguishing modern reconstructions from postholes."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6bab7df7096b817c2072",
+        "cardDigest": "21e3a9cbb94e55788b57",
+        "status": "research",
+        "notes": "The site account lists chestnuts among food remains. Second source returned 503. Check the management inference against the pollen study and jp-010. Separate reconstructed timber structures from excavated postholes and confirm the occupation range."
+      }
+    ]
   },
   "Sehel_Island": {
     "reviewedOn": "2026-12-26",
-    "digest": "4e9752cc6844cccfeb76",
+    "digest": "37f282d4e3cf30494eb6",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The famine narrative concerns Djoser. Establish the date of the rock inscription independently from the events it describes. Check Anuket’s two temple phases, the inscription count and the island’s position upstream from Elephantine."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Budge’s Sahal and Baedeker’s Seheil with Elephantine and Djoser. Kept the historical count attributed. No verified image of the inscribed block.",
+    "issues": [
+      "Confirm the island on an independent cataract survey and check both temple phases against modern excavation reports."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4e9752cc6844cccfeb76",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The famine narrative concerns Djoser. Establish the date of the rock inscription independently from the events it describes. Check Anuket’s two temple phases, the inscription count and the island’s position upstream from Elephantine."
+      }
+    ]
   },
   "Seokjang-ri": {
     "reviewedOn": "2026-12-26",
-    "digest": "2052cc3455146f156179",
+    "digest": "9af71e7cea024c4c8a1d",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Check the scope of the priority claim against earlier work north of the border. Verify cultural layers separately from geological units, the season count and whether the two charcoal dates are calibrated. Seek the excavation plan on the Geum."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image.",
+    "issues": [
+      "Reconcile Bae’s 36°26′35″ N, 127°11′30″ E with an independent Gongju excavation plan before mapping. Check the different layer counts."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2052cc3455146f156179",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Check the scope of the priority claim against earlier work north of the border. Verify cultural layers separately from geological units, the season count and whether the two charcoal dates are calibrated. Seek the excavation plan on the Geum."
+      }
+    ]
   },
   "Shang_capitals": {
     "reviewedOn": "2026-12-26",
-    "digest": "78a62df6f97d03759505",
+    "digest": "a8309f31ecfdbf4d5819",
     "cardDigest": "357b4953cd3f950c3216",
-    "status": "research",
-    "notes": "The first three addresses gave 403, 429 and 429. The fourth discusses the reclassification of material before Pan Geng. Check cnh-088, Huanbei and Yinxu against the inscribed names. Several proposed capitals cannot be located by a single pin."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Niu’s plans and Wang’s hydraulic model with cnh-088. Gary Todd’s CC0 museum panel documents disagreement between the texts. Avoided equating every name with an excavated city.",
+    "issues": [
+      "Check independent plans for successive centres before framing. No one point at Anyang or single historical border represents all of them."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "78a62df6f97d03759505",
+        "cardDigest": "357b4953cd3f950c3216",
+        "status": "research",
+        "notes": "The first three addresses gave 403, 429 and 429. The fourth discusses the reclassification of material before Pan Geng. Check cnh-088, Huanbei and Yinxu against the inscribed names. Several proposed capitals cannot be located by a single pin."
+      }
+    ]
   },
   "Sierra_de_las_Navajas": {
     "reviewedOn": "2026-12-26",
-    "digest": "65e5f3a255c706f3d211",
+    "digest": "c67a27a5b074f8464ec2",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Verify which Templo Mayor sample yielded the 89 percent result. Distinguish the geological age of the complex from the duration of mining and the Cerro workings from the broader Pachuca source. Check whether the image and sources identify the green glass."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked the geological map against the Templo Mayor sample and the source totals in the recovered PNAS text. No licensed view showing the glass in its geological context.",
+    "issues": [
+      "Distinguish the Cerro workings from the volcanic complex on an independent survey before choosing a regional frame."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "65e5f3a255c706f3d211",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Verify which Templo Mayor sample yielded the 89 percent result. Distinguish the geological age of the complex from the duration of mining and the Cerro workings from the broader Pachuca source. Check whether the image and sources identify the green glass."
+      }
+    ]
   },
   "Songgungni": {
     "reviewedOn": "2026-12-26",
-    "digest": "c943f30a9bdcd067142c",
+    "digest": "6166f9a7768531a95c05",
     "cardDigest": "5dd8be629269fb3b43e3",
-    "status": "research",
-    "notes": "Separate the site at Buyeo from the regional assemblage and confirm the pictured dagger’s provenance against ko-036. Check whether the rice measurements are conventional radiocarbon ages and how they relate to the 800–400 BCE range."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "improved",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "blocked",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state.",
+    "issues": [
+      "Check the site chronology and dagger accession against the excavation catalogue. Register the terraces independently of modern Buyeo."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c943f30a9bdcd067142c",
+        "cardDigest": "5dd8be629269fb3b43e3",
+        "status": "research",
+        "notes": "Separate the site at Buyeo from the regional assemblage and confirm the pictured dagger’s provenance against ko-036. Check whether the rice measurements are conventional radiocarbon ages and how they relate to the 800–400 BCE range."
+      }
+    ]
   },
   "South_Indian_megaliths": {
     "reviewedOn": "2026-12-26",
