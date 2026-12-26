@@ -19139,7 +19139,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Venus_of_Brassempouy": "c. 25,000 – 23,000 BP",
 "Venus_of_Laussel": "c. 27,000 – 25,000 BP",
 "Spotted_Horses_of_Pech_Merle": "c. 29,500 – 25,000 BP",
-"Hall_of_the_Bulls": "c. 23,500 – 17,000 BP",
+"Hall_of_the_Bulls": "c. 17,000 BP (disputed)",
 "Polychrome_Ceiling_of_Altamira": "c. 18,500 – 15,200 BP",
 "Bison_Licking_Insect_Bite": "c. 13,000 BCE",
 "Fawn_with_Birds": "c. 18,000 – 16,000 BP",

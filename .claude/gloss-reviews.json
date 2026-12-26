@@ -24749,14 +24749,14 @@
   },
   "Hall_of_the_Bulls": {
     "reviewedOn": "2026-12-26",
-    "digest": "fa42ca5e99f775e5429f",
-    "cardDigest": "c7bab1fb9d17ca6634ad",
-    "status": "blocked",
+    "digest": "3455b7f73ba05ee3821e",
+    "cardDigest": "e07675df2920bf10fdf9",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "na",
     "image": "ok",
     "imageCheck": "ok",
@@ -24764,15 +24764,12 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "blocked",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "blocked",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the art account with Bertamini and Blakemore’s description of Lascaux II. Confirmed Elke Wetzig’s CC BY-SA 4.0 photo and art-016 show the copy. A surface point for the cave or the visitor attraction cannot locate the painted chamber. No direct article.",
-    "issues": [
-      "Reconcile the date heading shared with art-016 against direct chronological evidence. Both ministry pages returned script redirects. A date for a visit to Lascaux cannot date a particular bull."
-    ],
+    "notes": "Compared the art account with Bertamini and Blakemore’s description of Lascaux II. Confirmed Elke Wetzig’s CC BY-SA 4.0 photo and art-016 show the copy. A surface point for the cave or the visitor attraction cannot locate the painted chamber. No direct article. Ducasse and Langlais, https://doi.org/10.4000/paleo.4558, §§2, 29 and table 2, explain why the black manganese pigment cannot yield a radiocarbon age. The four successful reindeer samples came from other areas. Their calibrated span, 21,500–21,000 BP, belongs to cave use as stated under Lascaux. Britannica’s 17,000 years is an estimate. Groeneveld gives 17,000–15,000 BCE. The former 23,500 endpoint lacks support as a painting date. Matched the disputed estimate on art-016 and its plan, retained the replica dates and removed a spurious pottery link. Tested both layouts, nine markers, the four open references, the Wetzig viewer and the card heading.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -24780,6 +24777,33 @@
         "cardDigest": "c7bab1fb9d17ca6634ad",
         "status": "research",
         "notes": "Separate the dated visits, relative order of paintings and modern facsimile. Verify which image art-016 illustrates. The replica stands outside the cave. A cave-mouth pin would be misleading for the chamber."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "fa42ca5e99f775e5429f",
+        "cardDigest": "c7bab1fb9d17ca6634ad",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "blocked",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Compared the art account with Bertamini and Blakemore’s description of Lascaux II. Confirmed Elke Wetzig’s CC BY-SA 4.0 photo and art-016 show the copy. A surface point for the cave or the visitor attraction cannot locate the painted chamber. No direct article.",
+        "issues": [
+          "Reconcile the date heading shared with art-016 against direct chronological evidence. Both ministry pages returned script redirects. A date for a visit to Lascaux cannot date a particular bull."
+        ]
       }
     ]
   },
