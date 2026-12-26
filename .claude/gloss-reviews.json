@@ -23015,7 +23015,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article. Follow-up. Inspected https://whc.unesco.org/document/104787 at map scale. The royal tombs are north of the Huan, west of Huanbei and northwest of the palace complex. The inset for the exhibition halls labels M260 and sacrificial pits. Neither this visitor area nor the much larger protected polygon locates both groups of tombs.",
+    "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article. Follow-up. Inspected https://whc.unesco.org/document/104787 at map scale. The royal tombs are north of the Huan, west of Huanbei and northwest of the palace complex. The inset for the exhibition halls labels M260 and sacrificial pits. Neither this visitor area nor the much larger protected polygon locates both groups of tombs. Read WHC 104787 against Mizoguchi and Uchida (doi:10.15184/aqy.2018.19), fig. 1 and table 1. The western ramp of 1550 cuts the southern ramp of 1001, which supplies a local sequence independent of the proposed royal names. The exhibition rectangle is only part of the royal cemetery north of the river. Its centre cannot reconcile the alternative inventories of graves and pits.",
     "issues": [
       "Property 1114 gives 36°7′ N, 114°18′ E for Yin Xu overall. The camera point is near one tomb. Verify the two cemetery groups against a georeferenced excavation plan before mapping them."
     ],
@@ -23043,6 +23043,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article.",
+        "issues": [
+          "Property 1114 gives 36°7′ N, 114°18′ E for Yin Xu overall. The camera point is near one tomb. Verify the two cemetery groups against a georeferenced excavation plan before mapping them."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "377c3ad65f9bee06963c",
+        "cardDigest": "e71e177083d4c41b950d",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article. Follow-up. Inspected https://whc.unesco.org/document/104787 at map scale. The royal tombs are north of the Huan, west of Huanbei and northwest of the palace complex. The inset for the exhibition halls labels M260 and sacrificial pits. Neither this visitor area nor the much larger protected polygon locates both groups of tombs.",
         "issues": [
           "Property 1114 gives 36°7′ N, 114°18′ E for Yin Xu overall. The camera point is near one tomb. Verify the two cemetery groups against a georeferenced excavation plan before mapping them."
         ]
@@ -28553,7 +28580,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the site project with its account of Jomon trade and jp-010. The 663highland photograph shows reconstructions. The nuts alone cannot establish tree management. Confirmed the article redirect.",
+    "notes": "Compared the site project with its account of Jomon trade and jp-010. The 663highland photograph shows reconstructions. The nuts alone cannot establish tree management. Confirmed the article redirect. Inspected component 006 on the Japanese topographic survey WHC 189008 PDF p. 8 (1:25,000). Its irregular red outline occupies only part of the blue zone at the urban edge. The site project places the settlement on a terrace roughly 20 m above sea level along the Okidate. This corroborates the terrain but cannot distinguish postholes from reconstructed buildings or define the limits of occupation.",
     "issues": [
       "Check the excavated settlement extent against the Aomori plan before framing, distinguishing modern reconstructions from postholes."
     ],
@@ -28564,6 +28591,33 @@
         "cardDigest": "21e3a9cbb94e55788b57",
         "status": "research",
         "notes": "The site account lists chestnuts among food remains. Second source returned 503. Check the management inference against the pollen study and jp-010. Separate reconstructed timber structures from excavated postholes and confirm the occupation range."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3c7d0017c025e5212f3d",
+        "cardDigest": "21e3a9cbb94e55788b57",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the site project with its account of Jomon trade and jp-010. The 663highland photograph shows reconstructions. The nuts alone cannot establish tree management. Confirmed the article redirect.",
+        "issues": [
+          "Check the excavated settlement extent against the Aomori plan before framing, distinguishing modern reconstructions from postholes."
+        ]
       }
     ]
   },
@@ -28589,7 +28643,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Budge’s Sahal and Baedeker’s Seheil with Elephantine and Djoser. Kept the historical count attributed. No verified image of the inscribed block.",
+    "notes": "Compared Budge’s Sahal and Baedeker’s Seheil with Elephantine and Djoser. Kept the historical count attributed. No verified image of the inscribed block. Pleiades 786107 identifies Setis island near 32.872223 E, 24.061618 N. Budge places the inscription specifically in the southeast of Sahal, south of Elephantine. An island centre is unsuitable for transferring a date to that particular rock or to either temple phase. Check a modern excavation plan against this candidate.",
     "issues": [
       "Confirm the island on an independent cataract survey and check both temple phases against modern excavation reports."
     ],
@@ -28600,6 +28654,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The famine narrative concerns Djoser. Establish the date of the rock inscription independently from the events it describes. Check Anuket’s two temple phases, the inscription count and the island’s position upstream from Elephantine."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "37f282d4e3cf30494eb6",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Budge’s Sahal and Baedeker’s Seheil with Elephantine and Djoser. Kept the historical count attributed. No verified image of the inscribed block.",
+        "issues": [
+          "Confirm the island on an independent cataract survey and check both temple phases against modern excavation reports."
+        ]
       }
     ]
   },
@@ -28625,7 +28706,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image.",
+    "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image. Reopened Bae’s Cambridge PDF, doi:10.1017/S0033822200031842, table 1 rows 6–8. All three samples repeat the site coordinate (127.19167 E, 36.44306 N). AERIK-5 is cultural layer 11, 30,690 ± 3,000 BP. AERIK-8 is layer 12, 20,830 ± 1,880 BP. These are sample provenances. The Seokjangni Museum profile counts thirteen archaeological layers and opened in 2006. Neither a sample row nor the facility supplies an independent trench location. Keep both counting conventions attributed.",
     "issues": [
       "Reconcile Bae’s 36°26′35″ N, 127°11′30″ E with an independent Gongju excavation plan before mapping. Check the different layer counts."
     ],
@@ -28636,6 +28717,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Check the scope of the priority claim against earlier work north of the border. Verify cultural layers separately from geological units, the season count and whether the two charcoal dates are calibrated. Seek the excavation plan on the Geum."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9af71e7cea024c4c8a1d",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked Bae’s table 1 and text under Sokchangni against the museum sequence and Sohn obituary. Retained radiocarbon units. No matching site image.",
+        "issues": [
+          "Reconcile Bae’s 36°26′35″ N, 127°11′30″ E with an independent Gongju excavation plan before mapping. Check the different layer counts."
+        ]
       }
     ]
   },
@@ -28661,7 +28769,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Niu’s plans and Wang’s hydraulic model with cnh-088. Gary Todd’s CC0 museum panel documents disagreement between the texts. Avoided equating every name with an excavated city.",
+    "notes": "Compared Niu’s plans and Wang’s hydraulic model with cnh-088. Gary Todd’s CC0 museum panel documents disagreement between the texts. Avoided equating every name with an excavated city. WHC 104787 explicitly separates Huanbei, the royal tombs and the area of palaces and shrines. The Land article doi:10.3390/land11070986 compares palace-to-city ratios at Erlitou, Yanshi and Huanbei when reconstructing a central zone at Yin. An inferred proportion is not an excavated perimeter and a map of Yin cannot cover the full sequence.",
     "issues": [
       "Check independent plans for successive centres before framing. No one point at Anyang or single historical border represents all of them."
     ],
@@ -28672,6 +28780,33 @@
         "cardDigest": "357b4953cd3f950c3216",
         "status": "research",
         "notes": "The first three addresses gave 403, 429 and 429. The fourth discusses the reclassification of material before Pan Geng. Check cnh-088, Huanbei and Yinxu against the inscribed names. Several proposed capitals cannot be located by a single pin."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a8309f31ecfdbf4d5819",
+        "cardDigest": "357b4953cd3f950c3216",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Niu’s plans and Wang’s hydraulic model with cnh-088. Gary Todd’s CC0 museum panel documents disagreement between the texts. Avoided equating every name with an excavated city.",
+        "issues": [
+          "Check independent plans for successive centres before framing. No one point at Anyang or single historical border represents all of them."
+        ]
       }
     ]
   },
@@ -28697,7 +28832,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the geological map against the Templo Mayor sample and the source totals in the recovered PNAS text. No licensed view showing the glass in its geological context.",
+    "notes": "Checked the geological map against the Templo Mayor sample and the source totals in the recovered PNAS text. No licensed view showing the glass in its geological context. Read the 1:25,000 geological plate in Minerals 15, 629, fig. 2 (doi:10.3390/min15060629). The triangle for Cerro de las Navajas, separate modern mining symbols and coloured pre-Hispanic exploitation areas are distinct from annular structures and geological units. The figure covers a research area inside the massif. The Cerro symbol alone would omit the other workings.",
     "issues": [
       "Distinguish the Cerro workings from the volcanic complex on an independent survey before choosing a regional frame."
     ],
@@ -28708,6 +28843,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Verify which Templo Mayor sample yielded the 89 percent result. Distinguish the geological age of the complex from the duration of mining and the Cerro workings from the broader Pachuca source. Check whether the image and sources identify the green glass."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c67a27a5b074f8464ec2",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the geological map against the Templo Mayor sample and the source totals in the recovered PNAS text. No licensed view showing the glass in its geological context.",
+        "issues": [
+          "Distinguish the Cerro workings from the volcanic complex on an independent survey before choosing a regional frame."
+        ]
       }
     ]
   },
@@ -28733,7 +28895,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state.",
+    "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state. The Korean heritage notice locates stone cist 1 north of the post rows and names the lute-shaped dagger, chisel and tubular beads. The reproduced museum group in the second source numbers 33 objects. The group count supplies no individual accession or independent survey tie. Keep the chronology and object-level check open.",
     "issues": [
       "Check the site chronology and dagger accession against the excavation catalogue. Register the terraces independently of modern Buyeo."
     ],
@@ -28744,6 +28906,33 @@
         "cardDigest": "5dd8be629269fb3b43e3",
         "status": "research",
         "notes": "Separate the site at Buyeo from the regional assemblage and confirm the pictured dagger’s provenance against ko-036. Check whether the rice measurements are conventional radiocarbon ages and how they relate to the 800–400 BCE range."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6166f9a7768531a95c05",
+        "cardDigest": "5dd8be629269fb3b43e3",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "blocked",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Korean excavation release, Lee’s account and Kim’s abstract with ko-036. Removed the unsupported date and grave attribution for Ismoon’s stone dagger. The article uses the alternative spelling. Suppressed the unrelated Buyeo state.",
+        "issues": [
+          "Check the site chronology and dagger accession against the excavation catalogue. Register the terraces independently of modern Buyeo."
+        ]
       }
     ]
   },
@@ -28835,7 +29024,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the UN table with Arranz-Otaegui’s calibrated chaff threshold and Liber’s discussion of lentil origins. West Asia is a related article. The geographical term crosses modern statistical divisions.",
+    "notes": "Compared the UN table with Arranz-Otaegui’s calibrated chaff threshold and Liber’s discussion of lentil origins. West Asia is a related article. The geographical term crosses modern statistical divisions. The farming survey PMC5150421 explicitly includes southeast Turkey, Iran and Iraq in the northern Fertile Crescent comparison. UN M49 assigns Iran to Southern Asia. Using its Western Asia membership as an archaeological outline would remove sites relevant to the definition. Do not equate that grouping with the ancient distribution.",
     "issues": [
       "Check proposed regional framing against the distribution of early farming sites, including Iran. No single historical layer fits."
     ],
@@ -28846,6 +29035,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The cereal paper specifies a threshold above ten percent and calibrated ages for chaff. Separate cultivation from domestication, the evidence for lentils from cereals and archaeological usage from the UN grouping of Western Asia."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7076c3d876d5da8d72bc",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the UN table with Arranz-Otaegui’s calibrated chaff threshold and Liber’s discussion of lentil origins. West Asia is a related article. The geographical term crosses modern statistical divisions.",
+        "issues": [
+          "Check proposed regional framing against the distribution of early farming sites, including Iran. No single historical layer fits."
+        ]
       }
     ]
   },
@@ -28871,7 +29087,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Oh’s dated inventory with Jeong’s Korean abstract on the opening passage. Suppressed the link from the town to the unrelated state of Buyeo. No cleared view of the faceted text.",
+    "notes": "Compared Oh’s dated inventory with Jeong’s Korean abstract on the opening passage. Suppressed the link from the town to the unrelated state of Buyeo. No cleared view of the faceted text. The 2019 abstract doi:10.35302/wdis.2019.12.23.197 dates public disclosure of the Analects tablet to July 2018. The 2023 survey doi:10.35302/wdis.2023.06.30.29 discusses regional clusters and a link between tablets around Ssangbuk-ri and metal workshops. A cluster cannot establish the specific document’s trench, production date or a Sabi perimeter.",
     "issues": [
       "Locate the document findspot in the Sabi excavation report. Verify any historical layer independently of modern boundaries."
     ],
@@ -28882,6 +29098,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The documents study distinguishes Analects texts from other wooden records. Check the faceted stick’s findspot within Sabi and the total known when the study appeared. Attribute the proposed connection to Japanese tablets."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4f050a564acbaac33e24",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Oh’s dated inventory with Jeong’s Korean abstract on the opening passage. Suppressed the link from the town to the unrelated state of Buyeo. No cleared view of the faceted text.",
+        "issues": [
+          "Locate the document findspot in the Sabi excavation report. Verify any historical layer independently of modern boundaries."
+        ]
       }
     ]
   },
@@ -28907,7 +29150,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Ramzan’s mission history with Bibi’s translation of Xuanzang. Distinguished the district and river valley. Confirmed no link to Khyber Pass. No one excavated monument stands for the valley.",
+    "notes": "Compared Ramzan’s mission history with Bibi’s translation of Xuanzang. Distinguished the district and river valley. Confirmed no link to Khyber Pass. No one excavated monument stands for the valley. The Punjab archaeological paper’s map 1 explicitly compares ancient Uḍḍiyāna and the Swat Valley. Figures 1 and 2 of the 2024 historical survey illustrate landscape and river. Neither the connected valleys of the ancient region nor the modern drainage establishes the district boundary.",
     "issues": [
       "Check district extent against a regional survey and the ancient geography before framing. Avoid equating modern borders with Uddiyana."
     ],
@@ -28918,6 +29161,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Separate modern district, valley, river and ancient Uddiyana. Verify whether the monastic count refers to the pilgrim’s visit or an earlier condition. Check the Suastos identification and Barikot excavation history before choosing a region. Suppressed the Khyber Pass link within the province name."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "07d6f9ba970d87aa33da",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Ramzan’s mission history with Bibi’s translation of Xuanzang. Distinguished the district and river valley. Confirmed no link to Khyber Pass. No one excavated monument stands for the valley.",
+        "issues": [
+          "Check district extent against a regional survey and the ancient geography before framing. Avoid equating modern borders with Uddiyana."
+        ]
       }
     ]
   },
@@ -28943,7 +29213,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the Matsuura entry in Kotobank with Mochida’s discovery sequence and Delgado on equipment. Checked the former municipality title. No cleared image showing this island.",
+    "notes": "Compared the Matsuura entry in Kotobank with Mochida’s discovery sequence and Delgado on equipment. Checked the former municipality title. No cleared image showing this island. The indexed abstract for doi:10.55105/2687-1440-2025-54-79-88 identifies Takashima-3 in Imari Bay and distinguishes the October 2024 underwater work from the 1281 event. The full route returned 503. It supplies no hydrographic tie for the bridge or island, and does not justify marking a wreck.",
     "issues": [
       "Check the island and bridge against a hydrographic survey. The wreck sites cannot stand for the island."
     ],
@@ -28954,6 +29224,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The underwater account reports scattered wood in 2010. Distinguish initial discovery, identification and the second wreck. Match the island at Imari Bay to the correct former municipality. A wreck position cannot substitute for the island."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "86b2fb65c029a58117b4",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the Matsuura entry in Kotobank with Mochida’s discovery sequence and Delgado on equipment. Checked the former municipality title. No cleared image showing this island.",
+        "issues": [
+          "Check the island and bridge against a hydrographic survey. The wreck sites cannot stand for the island."
+        ]
       }
     ]
   },
@@ -28979,7 +29276,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the cattle review’s warning about size with Slon’s comparative list and Jericho. Used recovered open full text. No licensed view with secure Tell Aswad provenance.",
+    "notes": "Compared the cattle review’s warning about size with Slon’s comparative list and Jericho. Used recovered open full text. No licensed view with secure Tell Aswad provenance. PMC8214434 locates Tell Aswad as no. 29 in a comparative distribution and discusses Middle PPNB animal morphology in the Damascus basin. Exclude Pleiades namesakes 874731 and 894125 outside that basin. The French thesis route doi:10.70675/fe0b4ae2z6361z4bceza2e8zc57afb4cf250 yielded navigation without a usable mortuary plan. No basis to map the phases separately.",
     "issues": [
       "Confirm the settlement extent and phase boundaries from the Damascus basin excavation survey before mapping."
     ],
@@ -28990,6 +29287,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "First address returned 403. Check the phases assigned to cattle remains and whether changes in horn shape and body size support local domestication or the presence of domestic stock. Compare plastered skulls at Kfar HaHoresh and Jericho."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ab7b2ec67d6e885da495",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the cattle review’s warning about size with Slon’s comparative list and Jericho. Used recovered open full text. No licensed view with secure Tell Aswad provenance.",
+        "issues": [
+          "Confirm the settlement extent and phase boundaries from the Damascus basin excavation survey before mapping."
+        ]
       }
     ]
   },
@@ -29015,7 +29339,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the specific Perseus sections alongside UNESCO’s sanctuary description. Kept Pausanias’s stories separate from the rebuilding in Herodotus. No illustration tied securely to the phase described.",
+    "notes": "Read the specific Perseus sections alongside UNESCO’s sanctuary description. Kept Pausanias’s stories separate from the rebuilding in Herodotus. No illustration tied securely to the phase described. Pleiades 464482219 identifies a temple candidate at 22.5012215 E, 38.4823167 N. The Greek Ministry’s WHC 102312 sheet 2/2 (1:5,000, WGS84 and GGRS87 grids) tabulates the 51.048 ha core, encompassing much more than the building. A point in that core cannot identify which floor and foundations belong to which construction phase.",
     "issues": [
       "Check the successive footprints against the French excavation plan before placing a window inside the sanctuary."
     ],
@@ -29026,6 +29350,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Herodotus describes the change from tufa to Parian marble. Fourth address returned 503. Separate the legendary succession in Pausanias, the inferred archaic structure and the remains visible today. Check the temple within the sanctuary."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2366f1c946243b94777b",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the specific Perseus sections alongside UNESCO’s sanctuary description. Kept Pausanias’s stories separate from the rebuilding in Herodotus. No illustration tied securely to the phase described.",
+        "issues": [
+          "Check the successive footprints against the French excavation plan before placing a window inside the sanctuary."
+        ]
       }
     ]
   },
@@ -29114,9 +29465,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Paga and Pöhlmann on chronology and plan with Pausanias and the rebuilding summary. Avoided transferring a later capacity to early performances. Hałun’s view matches the slope on gr-612.",
+    "notes": "Compared Paga and Pöhlmann on chronology and plan with Pausanias and the rebuilding summary. Avoided transferring a later capacity to early performances. Hałun’s view matches the slope on gr-612. The Greek Ministry’s 1:2,000 map WHC 102314 sheet 2/2 shows two distinct theatres south of the summit. Plotted Pleiades 649966335 at 23.727742 E, 37.970430 N (23°43′39.9″ E, 37°58′13.5″ N) against its orange WGS84 grid. It falls on the southeast theatre, east of the larger western Odeon. The gr-612 Athens locator stays suppressed. No dedicated named row in the current Atlas.",
     "issues": [
-      "Use an Acropolis survey to place the theatre. Neither the suppressed Athens point nor the photographer’s coordinates establish the stage position."
+      "Check the stage within the southeast theatre against the excavation plan and resolve the candidate through the place registry without restoring the Athens proxy."
     ],
     "history": [
       {
@@ -29128,6 +29479,33 @@
         "atlas": "research",
         "window": "improved",
         "windowChange": "removed"
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "594c95a00f00052eb39f",
+        "cardDigest": "59ef028af91023ef97b4",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Paga and Pöhlmann on chronology and plan with Pausanias and the rebuilding summary. Avoided transferring a later capacity to early performances. Hałun’s view matches the slope on gr-612.",
+        "issues": [
+          "Use an Acropolis survey to place the theatre. Neither the suppressed Athens point nor the photographer’s coordinates establish the stage position."
+        ]
       }
     ]
   },
@@ -29153,7 +29531,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Britannica’s physical region with Rutter on Iolkos. Removed unverifiable dedication counts. A view of one plain would miss the extent of the region.",
+    "notes": "Compared Britannica’s physical region with Rutter on Iolkos. Removed unverifiable dedication counts. A view of one plain would miss the extent of the region. The live glossary builder explicitly reports pl:q166919 missing from the registry. Pleiades 1001895 labels its Thessalia position rough, at 22.5 E, 37.5 N, far south of the Thessalian plain. Reject that alternative. A modern administrative face still needs comparison with the physical region and the ancient sites.",
     "issues": [
       "Resolve the reviewed Atlas ID against the ancient and modern extents. Check whether a modern administrative face would mislead."
     ],
@@ -29164,6 +29542,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Second address returned 503. Check the dedication and sanctuary totals against the catalogue and distinguish political institutions from palace identification at Iolkos. The generator reports an unresolved reviewed ID. Compare ancient and modern extents first."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c0d4c8d9f4407e1d88c3",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Britannica’s physical region with Rutter on Iolkos. Removed unverifiable dedication counts. A view of one plain would miss the extent of the region.",
+        "issues": [
+          "Resolve the reviewed Atlas ID against the ancient and modern extents. Check whether a modern administrative face would mislead."
+        ]
       }
     ]
   },
@@ -29189,7 +29594,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the municipal site inventory with Moser’s sequence and solar model. Kept the nearby Heroon of Aeneas separate. Suppressed the unrelated Greek altar link. No cleared view identifying the phases.",
+    "notes": "Compared the municipal site inventory with Moser’s sequence and solar model. Kept the nearby Heroon of Aeneas separate. Suppressed the unrelated Greek altar link. No cleared view identifying the phases. The Pomezia sanctuary and the tomb must be compared on the same plan. Pleiades 422960 is the town, and 183817905 is the Temple East of Lavinium. Neither identifies a row of thirteen altars. Do not infer the order of the structures from two generic place points or a photographer’s direction.",
     "issues": [
       "Locate the sanctuary on an independent surveyed plan of Lavinium before framing. Check the orientation against the horizon profile."
     ],
@@ -29200,6 +29605,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The sunrise study distinguishes construction phases from the proposed wine calendar. First address returned 403. Compare the published alignment and dedication with the sanctuary plan and the nearby Heroon of Aeneas."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "886e1084b078e41fdb20",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the municipal site inventory with Moser’s sequence and solar model. Kept the nearby Heroon of Aeneas separate. Suppressed the unrelated Greek altar link. No cleared view identifying the phases.",
+        "issues": [
+          "Locate the sanctuary on an independent surveyed plan of Lavinium before framing. Check the orientation against the horizon profile."
+        ]
       }
     ]
   },
@@ -29288,7 +29720,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Dreyer’s chapter and plans with Wengrow’s separate chapter and Stevenson’s open manuscript. Broadened the title date. Removed the pin for the entire Umm el-Qa’ab cemetery. No cleared detail of the tags.",
+    "notes": "Compared Dreyer’s chapter and plans with Wengrow’s separate chapter and Stevenson’s open manuscript. Broadened the title date. Removed the pin for the entire Umm el-Qa’ab cemetery. No cleared detail of the tags. The open Chicago volume OIMP 33, pp. 128–129, captions fig. 14.2 as looking north, gives a north arrow on the chamber plan in 14.3 and explicitly looks west in 14.5. These orient chambers within U-j. They do not register the chamber plan to a modern grid or justify transferring the position of Cemetery U.",
     "issues": [
       "Register Dreyer’s figures 14.2–3 and the DAI plan in Stevenson figure 4 independently. Q853955 identifies the larger cemetery."
     ],
@@ -29299,6 +29731,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The first two addresses lead to the same text and the third returned 503. Obtain an independent report on the radiocarbon range. Distinguish labels from vessels and the proposed phonetic readings from signs of ownership. Check whether Q853955 identifies the whole cemetery."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f47320b84c121dfd2c0f",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Dreyer’s chapter and plans with Wengrow’s separate chapter and Stevenson’s open manuscript. Broadened the title date. Removed the pin for the entire Umm el-Qa’ab cemetery. No cleared detail of the tags.",
+        "issues": [
+          "Register Dreyer’s figures 14.2–3 and the DAI plan in Stevenson figure 4 independently. Q853955 identifies the larger cemetery."
+        ]
       }
     ]
   },
@@ -29361,7 +29820,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Lee and Kim’s excavation chronology with Soo-ja Kim on the legend and ko-062. Kept modern dates distinct from the disputed claim. Laika ac’s photograph shows the stepped structure.",
+    "notes": "Compared Lee and Kim’s excavation chronology with Soo-ja Kim on the legend and ko-062. Kept modern dates distinct from the disputed claim. Laika ac’s photograph shows the stepped structure. The IJKH 29.2 article locates the reported discovery on Taebak Mountain in Kangdong-gun in the discussion at note 57. WHC 104773 maps specific Koguryo groups. It provides no independent identification of this monument. The report of discovery and the modern stepped structure cannot establish a prehistoric attribution.",
     "issues": [
       "Confirm the monument’s location in Kangdong from an independent survey. No prehistoric layer follows from the attribution."
     ],
@@ -29372,6 +29831,33 @@
         "cardDigest": "f81112d5139f30710c12",
         "status": "research",
         "notes": "The account distinguishes the 1993–94 excavation from the other founders’ tomb renovations. Compare ko-062 and the identification claimed by North Korea. Verify the modern monument without assigning a prehistoric date to its occupant."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ad50caf8b9cfcf9cb1f1",
+        "cardDigest": "f81112d5139f30710c12",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Lee and Kim’s excavation chronology with Soo-ja Kim on the legend and ko-062. Kept modern dates distinct from the disputed claim. Laika ac’s photograph shows the stepped structure.",
+        "issues": [
+          "Confirm the monument’s location in Kangdong from an independent survey. No prehistoric layer follows from the attribution."
+        ]
       }
     ]
   },
@@ -29397,7 +29883,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Academy account, Lee and Kim, UNESCO 1091 component 001 and ko-132. Sgnpkd’s photograph shows the approach. Its camera position differs from the component reference. The city point remains suppressed.",
+    "notes": "Compared the Academy account, Lee and Kim, UNESCO 1091 component 001 and ko-132. Sgnpkd’s photograph shows the approach. Its camera position differs from the component reference. The city point remains suppressed. Rechecked WHC 104773 p. 10. The proposed mausoleum area includes Jinpha-ri 1–15, with 220 ha preservative and 527 ha protective areas. This is the nomination evidence again, not an independent fix. The distinct Honam-ri area on the same sheet is another reason to avoid a single Pyongyang coordinate.",
     "issues": [
       "Identify the mound within the grouped Tongmyong and Jinpha-ri property on a second surveyed plan. Do not equate the group coordinate with the entrance."
     ],
@@ -29411,6 +29897,33 @@
         "atlas": "research",
         "window": "improved",
         "windowChange": "removed"
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2b065e55d43df5270ac9",
+        "cardDigest": "0b378f5c85b0c2cc3125",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Academy account, Lee and Kim, UNESCO 1091 component 001 and ko-132. Sgnpkd’s photograph shows the approach. Its camera position differs from the component reference. The city point remains suppressed.",
+        "issues": [
+          "Identify the mound within the grouped Tongmyong and Jinpha-ri property on a second surveyed plan. Do not equate the group coordinate with the entrance."
+        ]
       }
     ]
   },
@@ -29533,7 +30046,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Wang and colleagues with Liran and Barkai on height and alignment. The published figures are over 8.5 and 8.25 metres. The Tell es-Sultan entry covers the mound. No cleared detail of the staircase.",
+    "notes": "Compared Wang and colleagues with Liran and Barkai on height and alignment. The published figures are over 8.5 and 8.25 metres. The Tell es-Sultan entry covers the mound. No cleared detail of the staircase. Inspected PMC10542335 fig. 1. Its regional map has a 100 km scale and a star for Jericho. The published 31°52′15″ N, 35°26′35″ E is for the mound. The wording “over 8.5 m” is not a measured section with a specified base. Kenyon’s interim abstract doi:10.1017/S0003598X0002891X covers five seasons up to 1956. It cannot resolve the competing 8.25 m figure.",
     "issues": [
       "Verify the position and height against Kenyon’s section before locating the tower separately from the mound."
     ],
@@ -29544,6 +30057,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The solstice study presents a hypothesis about the mountain’s shadow. First address returned 503. Verify staircase orientation and wall height against Kenyon’s section before weighing the alternatives. Locate the tower within Tell es-Sultan."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "62e272e0b7201437425f",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Wang and colleagues with Liran and Barkai on height and alignment. The published figures are over 8.5 and 8.25 metres. The Tell es-Sultan entry covers the mound. No cleared detail of the staircase.",
+        "issues": [
+          "Verify the position and height against Kenyon’s section before locating the tower separately from the mound."
+        ]
       }
     ]
   },
@@ -29569,7 +30109,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Merrill’s calibrated site table with the regional geography. Distinguished isolated channels and networks. Omitted unsupported comparative priority. No licensed survey image showing the basin.",
+    "notes": "Compared Merrill’s calibrated site table with the regional geography. Distinguished isolated channels and networks. Omitted unsupported comparative priority. No licensed survey image showing the basin. Merrill’s table in PMC2795521 gives Clearwater at 720 m and Las Capas at 680 m, with overlapping calibrated intervals. Figure 1 spans a wider southwestern distribution. The overlap prevents ordering the channels from those site dates alone. The basin outline still needs separate topographic control.",
     "issues": [
       "Check the catchment boundary and the archaeological study area against basin mapping before framing. Verify the channel sequence with the excavation reports."
     ],
@@ -29580,6 +30120,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The first study describes interpreted canals of 1750–1500 calibrated BCE. Second address returned 403. Separate the dated maize, ceramics and later field networks at the different sites. Recheck any comparative priority beyond the basin."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "57fe97cb3b81f4c5c4c9",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Merrill’s calibrated site table with the regional geography. Distinguished isolated channels and networks. Omitted unsupported comparative priority. No licensed survey image showing the basin.",
+        "issues": [
+          "Check the catchment boundary and the archaeological study area against basin mapping before framing. Verify the channel sequence with the excavation reports."
+        ]
       }
     ]
   },
@@ -29605,7 +30172,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Petrie’s Turra and Masara with Lehner’s volume calculation and Strabo. Confirmed no link from the Egyptian village to Anatolian Troy. The disambiguation page is unsuitable. No verified quarry photograph.",
+    "notes": "Compared Petrie’s Turra and Masara with Lehner’s volume calculation and Strabo. Confirmed no link from the Egyptian village to Anatolian Troy. The disambiguation page is unsuitable. No verified quarry photograph. Found the specifically relevant survey Mapping the Tura-Masara Limestone Quarries (doi:10.5913/jarce.52.2016.a011). Its publisher route returned “Account Suspended”. WHC 100841 and 100842 cover the pyramid fields on the opposite bank, so cannot locate quarry entrances. Retain the survey citation as a retrieval lead only.",
     "issues": [
       "Separate the Tura and Masara workings on an independent quarry survey before mapping."
     ],
@@ -29616,6 +30183,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Separate Strabo’s Trojan tradition from the physical quarries. Recheck Petrie’s 1883 argument about the bulk stone against modern evidence of quarrying on the Giza plateau. Distinguish Tura and nearby working faces. Suppressed the link from the Egyptian village to Anatolian Troy."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "12d293851af23a0e10f9",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Petrie’s Turra and Masara with Lehner’s volume calculation and Strabo. Confirmed no link from the Egyptian village to Anatolian Troy. The disambiguation page is unsuitable. No verified quarry photograph.",
+        "issues": [
+          "Separate the Tura and Masara workings on an independent quarry survey before mapping."
+        ]
       }
     ]
   },
@@ -29641,7 +30235,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the 2018 and 2021 survey with the Russian report of mixing in the 2023 trench. Removed the unsupported market and continuous occupation claims. No verified plan image.",
+    "notes": "Compared the 2018 and 2021 survey with the Russian report of mixing in the 2023 trench. Removed the unsupported market and continuous occupation claims. No verified plan image. Read Protsenko and Safuanov, doi:10.25205/1818-7919-2024-23-3-98-110, p. 100 fig. 1. The topographic plan has a north arrow, 30 m bar, red monument boundary and separate keys for test pits and excavation years including 2022/23. The 2025 paper doi:10.25205/1818-7919-2025-24-5-113-125 samples the 2023 trench. Neither the red protection line nor that trench supplies geographic control for the entire extramural settlement.",
     "issues": [
       "Check the limits of the fort and surrounding settlement against a georeferenced Ufa excavation plan."
     ],
@@ -29652,6 +30246,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Third address returned 503. Compare the faunal sequence and the excavated settlement around the citadel with the medieval market hypothesis. Test the continuity claim against the chronology of Golden Horde deposits. Check the hillfort within modern Ufa."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "824ec11a3240d7ce8f09",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the 2018 and 2021 survey with the Russian report of mixing in the 2023 trench. Removed the unsupported market and continuous occupation claims. No verified plan image.",
+        "issues": [
+          "Check the limits of the fort and surrounding settlement against a georeferenced Ufa excavation plan."
+        ]
       }
     ]
   },
@@ -29677,7 +30298,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read Potter’s sequence with Moreno-Mayar’s USR1 result. Distinguished the genome of one child from modelled population history. No burial photographs used.",
+    "notes": "Read Potter’s sequence with Moreno-Mayar’s USR1 result. Distinguished the genome of one child from modelled population history. No burial photographs used. The Alaska AHRS access policy (https://dnr.alaska.gov/parks/oha/ahrs/ahrs.htm) limits inventory records to authorised users. The article page doi:10.5744/bi.2023.0025 requires a fee for the PDF. An academic burial discussion does not authorise a precise public location. No restricted site data sought.",
     "issues": [
       "Review public location guidance with the responsible custodians before mapping the burial site. Establish an appropriate regional frame independently."
     ],
@@ -29688,6 +30309,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The genetic account identifies USR1 as the high-coverage sample. Distinguish individual genomes from inferred population divergence. Verify the order of the hearth and interments, local name and restrictions on publishing burial locations."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1efdfae6f82a579a1d2b",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read Potter’s sequence with Moreno-Mayar’s USR1 result. Distinguished the genome of one child from modelled population history. No burial photographs used.",
+        "issues": [
+          "Review public location guidance with the responsible custodians before mapping the burial site. Establish an appropriate regional frame independently."
+        ]
       }
     ]
   },
@@ -29776,7 +30424,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Rutter’s revised plan with the Met’s account of firing. Zde’s photograph shows a different jug in Heraklion. Retained its own date. No link to the disambiguation page.",
+    "notes": "Compared Rutter’s revised plan with the Met’s account of firing. Zde’s photograph shows a different jug in Heraklion. Retained its own date. No link to the disambiguation page. Pleiades 593460161 locates the West House near 25.81099 E, 35.081929 N. Record 590086 covers the wider settlement. A building centre would limit the Bronze Age site to a single architectural unit. Compare both against an isthmus survey with the modern village independently marked.",
     "issues": [
       "Check the Bronze Age site against a survey of the isthmus before framing, distinct from the present village."
     ],
@@ -29787,6 +30435,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Rutter records the original House on the Hilltop reconstruction. Verify the two-building revision and distinguish the illustrated jug’s museum date from that of the fires. Check Vasiliki ware, the settlement and the modern village separately."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "39e03d6adadd2a810100",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Rutter’s revised plan with the Met’s account of firing. Zde’s photograph shows a different jug in Heraklion. Retained its own date. No link to the disambiguation page.",
+        "issues": [
+          "Check the Bronze Age site against a survey of the isthmus before framing, distinct from the present village."
+        ]
       }
     ]
   },
@@ -29812,7 +30487,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked Tristant and Midant-Reynes on grave WD38 against Stevenson’s open manuscript. Omitted the regional excavation dates as a proxy for cemetery seasons. No cleared illustration of this cemetery.",
+    "notes": "Checked Tristant and Midant-Reynes on grave WD38 against Stevenson’s open manuscript. Omitted the regional excavation dates as a proxy for cemetery seasons. No cleared illustration of this cemetery. OIMP 33 fig. 5.8 depicts burial WD38 after Rizkana and Seeher 1990 plate 9. Stevenson’s review compares the mortuary assemblage and discusses the 1930–1953 work around Maadi. The burial illustration establishes one excavated context. It cannot define the boundary of the cemetery in the wadi. The derivative drawing carries no independent clearance here.",
     "issues": [
       "Verify the cemetery’s position within the valley and its limits against the Maadi excavation plans."
     ],
@@ -29823,6 +30498,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "Second address returned 503. Check the cemetery’s own excavation seasons within the longer Maadi campaign. Verify phase correlations and burial goods against the grave catalogue. Distinguish the cemetery from the whole desert valley."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8b857104051f4d979b31",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked Tristant and Midant-Reynes on grave WD38 against Stevenson’s open manuscript. Omitted the regional excavation dates as a proxy for cemetery seasons. No cleared illustration of this cemetery.",
+        "issues": [
+          "Verify the cemetery’s position within the valley and its limits against the Maadi excavation plans."
+        ]
       }
     ]
   },
@@ -29848,7 +30550,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Shiji quotation with de Benedittis and Park’s Chuyuan register, ko-059 and Lelang. Stanley’s city photograph illustrates modern geography only.",
+    "notes": "Compared the Shiji quotation with de Benedittis and Park’s Chuyuan register, ko-059 and Lelang. Stanley’s city photograph illustrates modern geography only. The 2022 study of the Lelang household register (doi:10.18706/jgds.2022.4.47.5) treats the administrative record as evidence of reorganisation after 108 BCE. Its inference about earlier social structure does not identify a defensive circuit. Do not project the later administrative centre backwards as the Wiman capital.",
     "issues": [
       "Verify the capital hypothesis against excavated defences. Keep the Lelang administrative evidence separate when choosing the historical layer."
     ],
@@ -29859,6 +30561,33 @@
         "cardDigest": "05faaa5cc2ce11afc0e8",
         "status": "research",
         "notes": "The register study identifies households in Chuyuan year four, later than the conquest of 108 BCE. Separate the Shiji wording from inferences based on Lelang finds and ko-059. A modern view of Pyongyang cannot establish the capital’s position."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "851986473ba7fe710c12",
+        "cardDigest": "05faaa5cc2ce11afc0e8",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Shiji quotation with de Benedittis and Park’s Chuyuan register, ko-059 and Lelang. Stanley’s city photograph illustrates modern geography only.",
+        "issues": [
+          "Verify the capital hypothesis against excavated defences. Keep the Lelang administrative evidence separate when choosing the historical layer."
+        ]
       }
     ]
   },
@@ -29884,7 +30613,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Hawkins’s geographical argument with Hope Simpson, Mesihović’s treaty date and Schürr’s critique. Tolman’s public domain plan shows a proposed site. Kept gr-106’s Troy proxy suppressed.",
+    "notes": "Compared Hawkins’s geographical argument with Hope Simpson, Mesihović’s treaty date and Schürr’s critique. Tolman’s public domain plan shows a proposed site. Kept gr-106’s Troy proxy suppressed. Pleiades 550595 locates Ilion/Troy. The location hypothesis discussed by Hawkins uses a regional comparison (2002, fig. 11). The Hattusa heritage map WHC 102338 concerns the Hittite capital. Neither site establishes the territorial reach of Wilusa in the treaty. Preserve the suppression on gr-106.",
     "issues": [
       "Check the range of textual attestations and regional boundaries before using a historical layer. The treaty does not fix a pin at Troy."
     ],
@@ -29898,6 +30627,33 @@
         "atlas": "research",
         "window": "improved",
         "windowChange": "removed"
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0c27625d4cf095a204a4",
+        "cardDigest": "efd679bac32200779e23",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Hawkins’s geographical argument with Hope Simpson, Mesihović’s treaty date and Schürr’s critique. Tolman’s public domain plan shows a proposed site. Kept gr-106’s Troy proxy suppressed.",
+        "issues": [
+          "Check the range of textual attestations and regional boundaries before using a historical layer. The treaty does not fix a pin at Troy."
+        ]
       }
     ]
   },
@@ -29923,7 +30679,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Princeton reconstruction, Academia Sinica’s west wall and the Met rubbing on cnh-966. Caption limits the attribution to the complex. Confirmed the wider family article. The county point remains suppressed.",
+    "notes": "Compared the Princeton reconstruction, Academia Sinica’s west wall and the Met rubbing on cnh-966. Caption limits the attribution to the complex. Confirmed the wider family article. The county point remains suppressed. Princeton 41360 describes an assemblage including pictorial stones, steles and gate pillars. Academia Sinica’s collection 5 item 117 is specifically a rubbing of the west wall (Wu Liang Shrine III). This is an attribution and orientation of a reproduced surface, not a scaled placement of the chamber among the other structures.",
     "issues": [
       "Tie the chamber to a surveyed plan of the cemetery before framing. Check the original arrangement and disputed attribution independently of the date of the inscription."
     ],
@@ -29937,6 +30693,33 @@
         "atlas": "research",
         "window": "improved",
         "windowChange": "removed"
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bb77ca498d77c0fbe49f",
+        "cardDigest": "d41a5f0f63ebe823ebf6",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Princeton reconstruction, Academia Sinica’s west wall and the Met rubbing on cnh-966. Caption limits the attribution to the complex. Confirmed the wider family article. The county point remains suppressed.",
+        "issues": [
+          "Tie the chamber to a surveyed plan of the cemetery before framing. Check the original arrangement and disputed attribution independently of the date of the inscription."
+        ]
       }
     ]
   }
