@@ -14253,7 +14253,7 @@
   },
   "Sarcophagus_of_the_Spouses": {
     "reviewedOn": "2026-12-26",
-    "digest": "4636171202f043870acb",
+    "digest": "f1dd452854b5f3467889",
     "cardDigest": "21242024371379a9a9d9",
     "status": "complete",
     "action": "improved",
@@ -14273,7 +14273,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Villa Giulia identifies a cinerary urn and gives the fragment count. Matched the Rome group to Becker, the photograph and art-093 rather than the similar Louvre work.",
+    "notes": "Villa Giulia identifies a cinerary urn and gives the fragment count. Matched the Rome group to Becker, the photograph and art-093 rather than the similar Louvre work. Encoded the parentheses around Rome to keep Becker’s link intact in the reader.",
     "issues": []
   },
   "Sari": {
@@ -14653,7 +14653,7 @@
   },
   "Shabaka_Stone": {
     "reviewedOn": "2026-12-26",
-    "digest": "4f3a30f9cf157c65aad3",
+    "digest": "028996fb1ea3a8857493",
     "cardDigest": "78853417ba96b427a944",
     "status": "complete",
     "action": "improved",
@@ -14673,7 +14673,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked EA 498 and Quack’s alternative to a millstone against Lichtheim’s opening and the chronology on eg-493. Kept the claim about copying distinct from the composition date.",
+    "notes": "Checked EA 498 and Quack’s alternative to a millstone against Lichtheim’s opening and the chronology on eg-493. Kept the claim about copying distinct from the composition date. The reader truncated the PDF address at a parenthesis. Verified the encoded URL against the kings list.",
     "issues": []
   },
   "Shang_bronze_inscriptions": {
@@ -16128,7 +16128,7 @@
   },
   "Tomb_of_the_Diver": {
     "reviewedOn": "2026-12-26",
-    "digest": "b6d8ba2794f4940336bb",
+    "digest": "155866e3bf0c367a7577",
     "cardDigest": "e77c30e91d2fac16155c",
     "status": "complete",
     "action": "improved",
@@ -16148,7 +16148,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the scientific study with Holloway’s abstract and art-097. The broader date accommodates both chronologies. Checked the lid as a painted work in the museum and kept the meaning of the dive tentative.",
+    "notes": "Compared the scientific study with Holloway’s abstract and art-097. The broader date accommodates both chronologies. Checked the lid as a painted work in the museum and kept the meaning of the dive tentative. Somville, p. 41, confirms the June 1968 discovery south of Poseidonia and the proposed date around 480 BCE.",
     "issues": []
   },
   "Toyota_Corolla": {
@@ -16648,7 +16648,7 @@
     "aliases": "improved",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the tilt and discovery against both NASA records and astro-154, despite the audit matcher grouping the card under the god with gr-885. Used the planet redirect, a qualified search form and a Voyager disc. Excluded the god on the planet’s name.",
+    "notes": "Checked the tilt and discovery against both NASA records and astro-154, despite the audit matcher grouping the card under the god with gr-885. Used the planet redirect, a qualified search form and a Voyager disc. Excluded the god on the planet’s name. The bare name on astro-155 opened the god. Checked the contexts in all 27 Astronomy abstracts with this name and redirected automatic card links in that collection to the planet. Retested the tilt, rings and shepherd moons alongside gr-885.",
     "issues": []
   },
   "Usekh_collar": {
@@ -17403,7 +17403,7 @@
   },
   "Warring_States_coinage": {
     "reviewedOn": "2026-12-26",
-    "digest": "fea5bfee4b408c9a02fe",
+    "digest": "859a49736a54597f0ccb",
     "cardDigest": "9fda8336defbd92bd4e5",
     "status": "complete",
     "action": "improved",
@@ -17423,7 +17423,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Pollard’s regional types and Zhao’s mint dates against cnh-176 and the knife coin. The metadata includes the early mint. Removed the inaccessible textbook and left the unmatched article suppressed.",
+    "notes": "Compared Pollard’s regional types and Zhao’s mint dates against cnh-176 and the knife coin. The metadata includes the early mint. Removed the inaccessible textbook and left the unmatched article suppressed. Ma, Dong and Cui’s preprint abstract describes casting remains and alloy changes in Qi knife money at Linzi.",
     "issues": []
   },
   "Water": {
@@ -17803,7 +17803,7 @@
   },
   "Yue_ware": {
     "reviewedOn": "2026-12-26",
-    "digest": "0abe4da5103a8a5f8e2b",
+    "digest": "480f4515436b271bf5fb",
     "cardDigest": "b8d6d1c9f51e28748f24",
     "status": "complete",
     "action": "improved",
@@ -17823,7 +17823,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Krahl’s tea passage with Hirzel on the lake kilns and maritime routes against cnh-408. The illustrated ewer shows a different vessel form. Avoided dating all Yue production to one kiln site.",
+    "notes": "Compared Krahl’s tea passage with Hirzel on the lake kilns and maritime routes against cnh-408. The illustrated ewer shows a different vessel form. Avoided dating all Yue production to one kiln site. Checked the 10th-century ewer caption on both layouts.",
     "issues": []
   },
   "Zinc": {

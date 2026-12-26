@@ -5521,6 +5521,8 @@
      Collection root id → { the key a surface resolves to: the key it opens instead }. Applied to a card's own
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
+    // In Astronomy, the tilt, rings and satellites of Uranus belong to the planet.
+    astro: { "Uranus_(mythology)": "Uranus_(planet)" },
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
