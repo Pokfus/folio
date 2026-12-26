@@ -1541,6 +1541,7 @@
     "Polychrome_Ceiling_of_Altamira": ["American_bison"],
     "Pig_iron": ["Pig"],
     "Serpent_Column": ["Pausanias"],
+    "Steamship": ["Sirius"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
