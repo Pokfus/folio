@@ -16731,6 +16731,7 @@ window.GLOSSARY = {
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
+"Pillars_of_Ashoka": "3rd century BCE",
 "Order_of_the_Red_Banner_of_Labour": "From 1920",
 "Nanhai_One": "Late 12th century",
 "Shabaka_Stone": "c. 716–702 BCE",
@@ -24897,7 +24898,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yuanye": "written 1631, printed 1634",
 "Wu_Liang_Shrine": "c. 150 CE",
 "Bianzhong": "attested in the 5th century BCE",
-"Pipa": "25 – 220 CE (name attested) – present",
+"Pipa": "From the Eastern Han (25–220 CE), for the name",
 "Giant_Wild_Goose_Pagoda": "652 CE",
 "Battle_of_the_Delta": "c. 1177 BCE",
 "Old_Coptic": "1st–4th century CE",
