@@ -1525,6 +1525,8 @@
     "Ushabti": ["Overseer"],
     "Victory_Stele_of_Naram-Sin": ["Akkadian_language"],
     "Victory_Stele_of_Piye": ["Ancient_Egypt"],
+    "Animal_style": ["Cat"],
+    "Benin_Bronzes": ["Benin"],
     Rings_of_Saturn: ["Equator"],
     Plaster: ["Paris"],
     Pensive_Bodhisattva: ["Somatosensory_system"],

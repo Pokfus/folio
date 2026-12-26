@@ -299,6 +299,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2230 · Unsaturated fat through Vogelherd horse.** 13 entries reviewed on both layouts, bringing the total to 671. Object-016 complete. Restored the same-subject Stele of Piye link, checked Uranus separately from the god, and repaired the Vogelherd citations. Valles Marineris has no terrestrial Atlas window.
 
+**1.2231 · Aeolic capital through Benin Bronzes.** 13 entries reviewed on both layouts, bringing the total to 684. Object-017 begins with the mixed-class Aeolic capital. Verified the Kroisos article and the uncertainty about its base. Reviewed clean rows including the coins, armour, painted coffin and Benin Bronzes. Corrected photo credits and the race scene’s alternative text.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 554 complete, two blocked and 16,170 screened only. Preserve previous evidence and assignments. Resume at object-014 with Rock-carved triad buddha in Seosan. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.

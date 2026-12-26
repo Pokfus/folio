@@ -635,7 +635,7 @@
 "Anatolia":{"s":"ok"},
 "Anatomy":{"s":"ok"},
 "Anavros":{"s":"ok"},
-"Anavysos_Kouros":{"s":"missing"},
+"Anavysos_Kouros":{"s":"ok","t":"Kroisos Kouros","m":true},
 "Anaxagoras":{"s":"ok"},
 "Anaximander":{"s":"ok"},
 "Anaximenes":{"s":"disambig"},
