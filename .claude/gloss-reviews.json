@@ -22329,73 +22329,361 @@
   },
   "Mirgissa": {
     "reviewedOn": "2026-12-26",
-    "digest": "b307afd44b0d1d02d349",
+    "digest": "9b1afd693e905a033c54",
     "cardDigest": "fbb660acbbcc0fdee6ba",
-    "status": "research",
-    "notes": "Ferreira’s fortress comparison gives Mirgissa dimensions separately from Buhen and Askut. Graves lists all three among the threatened sites. Check the Iken identification and boat track against the French mission plan before retaining the “town” classification on Q1571695."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Hesse’s expedition account and fig. 2 give the setting of the CC BY-SA 4.0 view on eg-192. Compared Ferreira’s Iken exception with Semna and Graves’s figures with the inscribed pots. Dropped the boat track pending better documentation.",
+    "issues": [
+      "Q1571695 describes a town at 31.1667 E, 21.8167 N. The article position near 30.97 E, 21.48 N differs substantially. Tie the pre-flood fort to a surveyed plan before accepting the frame."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b307afd44b0d1d02d349",
+        "cardDigest": "fbb660acbbcc0fdee6ba",
+        "status": "research",
+        "notes": "Ferreira’s fortress comparison gives Mirgissa dimensions separately from Buhen and Askut. Graves lists all three among the threatened sites. Check the Iken identification and boat track against the French mission plan before retaining the “town” classification on Q1571695."
+      }
+    ]
   },
   "Mount_Juktas": {
     "reviewedOn": "2026-12-26",
-    "digest": "57bc1be3943ac45dfed9",
+    "digest": "beb1fa7d21700177c75d",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter identifies Iuktas at 811 m and explicitly treats service to Knossos as an inference. Keep the Knossos court alignment separate from the sanctuary’s excavated terraces. Verify the peak position of Q3321879 against the excavation plan."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Iuktas in the GIS survey with Petsofas and the separate Knossos court discussion. Kept the suggested alignment distinct from the question of who used the shrine. Restored C messier’s credit on the crest view.",
+    "issues": [
+      "Check the relationship of the summit and the excavated terraces to the frame at 25.144 E, 35.240 N. The camera coordinates south of it do not establish the sanctuary position."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "57bc1be3943ac45dfed9",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter identifies Iuktas at 811 m and explicitly treats service to Knossos as an inference. Keep the Knossos court alignment separate from the sanctuary’s excavated terraces. Verify the peak position of Q3321879 against the excavation plan."
+      }
+    ]
   },
   "Mycenae": {
     "reviewedOn": "2026-12-26",
-    "digest": "95269c132625d4021fbb",
+    "digest": "950a407ab715c516c4e6",
     "cardDigest": "dacecc7fe02df8f2af4e",
-    "status": "research",
-    "notes": "Nomination 941 and Dickinson support the citadel and the Lion Gate phase. The nomination also records much earlier occupation, so 1650 BCE needs a scope label. Reconcile the attribution to Agamemnon with the separate grave entries. Source 7 returned 503."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Defined the interval by the graves and conquest. Compared Dickinson with the two circles and gate. Diodorus dates the capture and Pausanias describes the relief. Omitted the Thermopylae contingent and the unreachable review. Kept the public domain helmet fresco.",
+    "issues": [
+      "Nomination 941 locates the component only to a minute. Check the citadel position of Q132564 against a surveyed plan separately from the gate and tombs."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "95269c132625d4021fbb",
+        "cardDigest": "dacecc7fe02df8f2af4e",
+        "status": "research",
+        "notes": "Nomination 941 and Dickinson support the citadel and the Lion Gate phase. The nomination also records much earlier occupation, so 1650 BCE needs a scope label. Reconcile the attribution to Agamemnon with the separate grave entries. Source 7 returned 503."
+      }
+    ]
   },
   "Nichoria": {
     "reviewedOn": "2026-12-26",
-    "digest": "6b94bb62b2209beefe6e",
+    "digest": "ac6b9bade87a29ea804f",
     "cardDigest": "9e8b4c490f9eec2bdea2",
-    "status": "research",
-    "notes": "McDonald’s report distinguishes apsidal Unit IV-1 from the Mycenaean houses IV-3 and IV-7. The plan can support a curved end without proving the resident’s rank. Compare the ridge on fig. 1 with Q1595514 and check how the population estimates were calculated."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the Ephorate’s resettlement dates with McDonald’s Unit IV-1. Removed speculative population and rank. The CC BY-SA 4.0 image shows the distinct tholos. The article opened in the alternate view.",
+    "issues": [
+      "Register the settlement ridge in the excavation plan against Q1595514 and distinguish it from the photographed tomb."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6b94bb62b2209beefe6e",
+        "cardDigest": "9e8b4c490f9eec2bdea2",
+        "status": "research",
+        "notes": "McDonald’s report distinguishes apsidal Unit IV-1 from the Mycenaean houses IV-3 and IV-7. The plan can support a curved end without proving the resident’s rank. Compare the ridge on fig. 1 with Q1595514 and check how the population estimates were calculated."
+      }
+    ]
   },
   "Noguni_shell_middens": {
     "reviewedOn": "2026-12-26",
-    "digest": "9f1fbe5925f03c4264aa",
+    "digest": "38e3705f3ab8a05abf74",
     "cardDigest": "9c6bbbae298afb1281de",
-    "status": "research",
-    "notes": "Takahashi explicitly says 7200–4400 uncalibrated BP, with separate Noguni and Noguni B samples. Smaller molars do not resolve the origin of the pigs. Separate the much earlier maritime crossing. Dennell returned 503."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Checked Takahashi’s samples against jp-022 and Dennell’s full text on PMC. The calibrated settlement estimate is separate from the uncalibrated deposits. The card picture shows Hanzanbaru C, so omitted it. No exact article in the ledger.",
+    "issues": [
+      "Locate both midden deposits independently on a Kadena survey before selecting a frame."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9f1fbe5925f03c4264aa",
+        "cardDigest": "9c6bbbae298afb1281de",
+        "status": "research",
+        "notes": "Takahashi explicitly says 7200–4400 uncalibrated BP, with separate Noguni and Noguni B samples. Smaller molars do not resolve the origin of the pigs. Separate the much earlier maritime crossing. Dennell returned 503."
+      }
+    ]
   },
   "Pacific_Northwest_Coast": {
     "reviewedOn": "2026-12-26",
-    "digest": "45973f9bb59f8757f377",
+    "digest": "f1a27fd4e54bc1f15f88",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Smith and colleagues compare ownership of concentrated salmon and plant resources. The current characterisation generalises about all foragers. Check variation within the cultural area and the southern limit before choosing any regional outline."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked the comparison’s definitions of rank, subsistence and ownership against Rorabaugh’s local study. The authors’ California sample does not define the region’s boundary. Identified the photographed Tlingit cape from the Textile Museum catalogue on the CC0 file page. A single point would misrepresent a cultural area with varying limits. Retained the suppressed article.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "45973f9bb59f8757f377",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Smith and colleagues compare ownership of concentrated salmon and plant resources. The current characterisation generalises about all foragers. Check variation within the cultural area and the southern limit before choosing any regional outline."
+      }
+    ]
   },
   "Pelargikon": {
     "reviewedOn": "2026-12-26",
-    "digest": "ee6aeb91ccfb47a6a529",
+    "digest": "1dac26ba44b073e010d5",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Thucydides describes the prohibited ground below the citadel. That passage alone cannot fix the extent of the wall or the date of the stork wordplay. Check Bérard’s plan and whether Pelasgikon names the same feature throughout."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Bérard’s discussion of pottery with Thucydides 2.17 and the Propylaea photograph from D’Ooge’s 1909 book. Removed the unsupported date for the pun. No separate article linked.",
+    "issues": [
+      "The accessible part of Bérard does not settle the name’s relationship to the lower enclosure. Establish the terminology and outline on an Acropolis survey before mapping."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ee6aeb91ccfb47a6a529",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Thucydides describes the prohibited ground below the citadel. That passage alone cannot fix the extent of the wall or the date of the stork wordplay. Check Bérard’s plan and whether Pelasgikon names the same feature throughout."
+      }
+    ]
   },
   "Phaistos": {
     "reviewedOn": "2026-12-26",
-    "digest": "85e720c90ef3320fd41c",
+    "digest": "c68c7d1f093c0bc1c359",
     "cardDigest": "750dc7278ec82adcca7f",
-    "status": "research",
-    "notes": "Rutter gives a palace area of about 6,500 square metres, distinct from the central court. Separate the two west fronts, the disk find and the attribution of the last destruction. Caloi returned 403. Check Q249707 against the Italian mission survey."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Scoped the dates to Rutter’s palace periods. Compared Catania’s sequence and the four pits with Knossos and Malia. The palace area and court dimensions are distinct. Kept the CC0 architectural detail on gr-011 and dropped the inaccessible Caloi reference.",
+    "issues": [
+      "Check Q249707 against the mapped palace footprint on the Italian mission survey."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "85e720c90ef3320fd41c",
+        "cardDigest": "750dc7278ec82adcca7f",
+        "status": "research",
+        "notes": "Rutter gives a palace area of about 6,500 square metres, distinct from the central court. Separate the two west fronts, the disk find and the attribution of the last destruction. Caloi returned 403. Check Q249707 against the Italian mission survey."
+      }
+    ]
   },
   "Psychro_Cave": {
     "reviewedOn": "2026-12-26",
-    "digest": "8130fb6f5ec0508e6c5a",
+    "digest": "e5d6baa3f294cf0b33cd",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter places Psychro on the west side of Lasithi and lists it among cult caves. Check the date of the first securely ritual assemblage independently of earlier pottery. Retain uncertainty over the literary Diktaean cave and confirm which entrance Q1643807 marks."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the two Rutter lessons with Juktas and the Idaean Cave. Kept the name as a usage and avoided assigning Arkalochori’s bronze assemblage to Psychro. Verified the lower chamber photograph and the alternate article view.",
+    "issues": [
+      "Confirm the mapped entrance on a cave survey before accepting the frame on Q1643807."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8130fb6f5ec0508e6c5a",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter places Psychro on the west side of Lasithi and lists it among cult caves. Check the date of the first securely ritual assemblage independently of earlier pottery. Retain uncertainty over the literary Diktaean cave and confirm which entrance Q1643807 marks."
+      }
+    ]
   },
   "Quartier_Mu": {
     "reviewedOn": "2026-12-26",
-    "digest": "1e101ce83b2ac1fd0094",
+    "digest": "946fbb6c8079e3d38abf",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The French School’s Malia history places Mu 300 m west of the palace and describes the clay seal left by the fire. Its 1965 start and the glossary’s 1966 clearance need a scope check. Compare Poursat’s glyptic corpus with individual seal finds. Do not copy the palace pin."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Poursat’s report dates the seasons in this district separately from fieldwork across Malia. Compared the workshop seals with the written archive. Neither the palace view nor its pin identifies the quarter. No direct article.",
+    "issues": [
+      "Locate buildings A and B on a georeferenced plan of Malia. Check the figure permissions before using the plan."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1e101ce83b2ac1fd0094",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The French School’s Malia history places Mu 300 m west of the palace and describes the clay seal left by the fire. Its 1965 start and the glossary’s 1966 clearance need a scope check. Compare Poursat’s glyptic corpus with individual seal finds. Do not copy the palace pin."
+      }
+    ]
   },
   "Roman_Britain": {
     "reviewedOn": "2026-12-26",
