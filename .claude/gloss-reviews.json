@@ -24856,55 +24856,256 @@
   },
   "Jinsha_site": {
     "reviewedOn": "2026-12-26",
-    "digest": "9ed37df69b264e01bda3",
+    "digest": "ad0aa3ae7856e9ac17cf",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Check Jinsha Museum’s precinct against the larger settlement spread. Confirm that the proposed sequence after Sanxingdui, the ivory weight and 2007 opening refer to the same site. Third address returned 503. Seek a plan of the excavated area in Chengdu."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked the Chinese museum’s area and attributed the political interpretation. Bao fig. 1 places Meiyuan within the larger site. Verified the full paper on PMC and the alternate article. No paired asset.",
+    "issues": [
+      "Locate the full settlement on a survey rather than centring the museum or the sacrifice area alone. Check rights for an illustration of the excavated objects."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9ed37df69b264e01bda3",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Check Jinsha Museum’s precinct against the larger settlement spread. Confirm that the proposed sequence after Sanxingdui, the ivory weight and 2007 opening refer to the same site. Third address returned 503. Seek a plan of the excavated area in Chengdu."
+      }
+    ]
   },
   "KV5": {
     "reviewedOn": "2026-12-26",
-    "digest": "78d41e1075c858d6b4ee",
+    "digest": "ec6ae4f101cb844becd8",
     "cardDigest": "a02ff977375886de8b2c",
-    "status": "research",
-    "notes": "All three links returned 403. Obtain the Theban Mapping Project’s KV5 survey and dated progress report for the changing room total. Distinguish named and depicted sons from burials. The Valley of the Kings point in eg-354 also appears on KV55. Withdrew the fallback at 32.602° E, 25.74° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Recovered the archived project survey and 2012 report. Compared eg-354 and the CC BY-SA 3.0 schematic. The inventory is a snapshot. The survey identifies at least six burials and separately counts representations. KV5 lies about 44 m from KV55 on the grid.",
+    "issues": [
+      "Tie TMP north 99637.895, east 94095.771 to a documented geographic datum before reconsidering the withdrawn point."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "78d41e1075c858d6b4ee",
+        "cardDigest": "a02ff977375886de8b2c",
+        "status": "research",
+        "notes": "All three links returned 403. Obtain the Theban Mapping Project’s KV5 survey and dated progress report for the changing room total. Distinguish named and depicted sons from burials. The Valley of the Kings point in eg-354 also appears on KV55. Withdrew the fallback at 32.602° E, 25.74° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "KV55": {
     "reviewedOn": "2026-12-26",
-    "digest": "4ac704a235cdbe9b0564",
+    "digest": "9ebb1e36d1896f85ed9d",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Second link returned 403. Check pl:q133423 against the named tomb entrance on the valley survey. Separate the damaged coffin’s original owner, the skeleton’s genetic relationship and the disputed identification with Akhenaten. Check the access label."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Weigall’s find account with the TMP catalogue’s question marks and Hawass’s indexed abstract. Kept the interval as a reign label. Confirmed the article in the alternate view. The objects have different ownership histories, so omitted a portrait.",
+    "issues": [
+      "Check Q133423 at 32.602 E, 25.740 N against TMP north 99597.776, east 94079.536 using the survey datum. The catalogue prints the same rounded latitude and longitude as KV5."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4ac704a235cdbe9b0564",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Second link returned 403. Check pl:q133423 against the named tomb entrance on the valley survey. Separate the damaged coffin’s original owner, the skeleton’s genetic relationship and the disputed identification with Akhenaten. Check the access label."
+      }
+    ]
   },
   "Kastri_(Syros)": {
     "reviewedOn": "2026-12-26",
-    "digest": "a22708e0607b7e5a067b",
+    "digest": "f4559bdb2907965ff718",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Compare the Syros description of Chalandriani with the defences on Kastri’s own plan. Attribute the attack hypothesis, check the industrial finds against the cemetery inventory and seek dates specific to occupation of the hill."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the Cyclades Ephorate’s separate descriptions with Rutter on Trojan influence. Dropped the inferred attack. No dedicated article or verified image from the fortified site.",
+    "issues": [
+      "Tie the hilltop circuit to an excavation plan apart from the cemetery on the plateau. Do not copy Kastri on Kythera."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a22708e0607b7e5a067b",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Compare the Syros description of Chalandriani with the defences on Kastri’s own plan. Attribute the attack hypothesis, check the industrial finds against the cemetery inventory and seek dates specific to occupation of the hill."
+      }
+    ]
   },
   "Kfar_HaHoresh": {
     "reviewedOn": "2026-12-26",
-    "digest": "d0831417ae70d485e49c",
+    "digest": "56b8ad681ecf4af7dedf",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Compare the dental evidence and the PLOS account of burials beneath floors. Identify the alternative to seasonal ritual use and distinguish primary interments from redeposited remains. Check the hill site independently of the modern community."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Distinguished Alt’s dental study from Slon’s scans at Yiftahel. Compared secondary burial and skull removal with the regional explanation. The article identifies the site. No matched illustration.",
+    "issues": [
+      "Alt gives 32°42′20″ N, 35°16′28″ E. Check this against a separate excavation plan before mapping. A Yiftahel skull would be misleading."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d0831417ae70d485e49c",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Compare the dental evidence and the PLOS account of burials beneath floors. Identify the alternative to seasonal ritual use and distinguish primary interments from redeposited remains. Check the hill site independently of the modern community."
+      }
+    ]
   },
   "King's_Chamber": {
     "reviewedOn": "2026-12-26",
-    "digest": "1358dc08b165e042d9e0",
+    "digest": "498ca3ce034946920724",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First link returned 503. Check Petrie’s internal measurements and coffer estimate. Qualify “highest” in light of the five spaces above. Compare the Grand Gallery route and the later shaft. An interior needs a different treatment from a pyramid point."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read Petrie’s account of lifting the coffer and section 62 against Procureur’s internal plan. Removed the height superlative given the construction spaces and detected void. Like the Grand Gallery this interior has no separate geographic footprint. A section target and general exterior photograph would obscure the distinction.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1358dc08b165e042d9e0",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First link returned 503. Check Petrie’s internal measurements and coffer estimate. Qualify “highest” in light of the five spaces above. Compare the Grand Gallery route and the later shaft. An interior needs a different treatment from a pyramid point."
+      }
+    ]
   },
   "Kokiselei": {
     "reviewedOn": "2026-12-26",
-    "digest": "afb65de46bfdfed7e390",
+    "digest": "a23abc4e89dcaf674ca0",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First address returned 503. The Konso comparison gives overlapping ages. Check the dating method for KS4 itself, separate the complex from the assemblage and qualify the dispersal inference against evidence outside Africa."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read Lepre’s indexed abstract against Beyene on the Olduvai boundary and the Smithsonian on manufacture. Compared Konso and West Turkana. Dropped the assertion about dispersal and separated KS4 from the complex. No exact article or matching picture.",
+    "issues": [
+      "Locate KS4 and the wider complex separately on an archaeological survey before mapping."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "afb65de46bfdfed7e390",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First address returned 503. The Konso comparison gives overlapping ages. Check the dating method for KS4 itself, separate the complex from the assemblage and qualify the dispersal inference against evidence outside Africa."
+      }
+    ]
   },
   "Kom_K_and_Kom_W": {
     "reviewedOn": "2026-12-26",
