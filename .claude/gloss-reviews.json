@@ -25435,7 +25435,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "e3645fd35c6d0ce90e4c",
     "cardDigest": "68e4545bb6ad7b8703f3",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -25445,7 +25445,7 @@
     "image": "improved",
     "imageCheck": "ok",
     "imageChange": "added",
-    "atlas": "blocked",
+    "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
@@ -25453,20 +25453,47 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Graafstal’s chronology and the serial UNESCO property with rm-753. Spekking’s aerial photograph shows a partly reconstructed civilian town behind the frontier. The existing focus falls near Nijmegen.",
-    "issues": [
-      "Check the full Remagen to Katwijk corridor and component maps against a regional window. The existing local framing misses both ends."
-    ],
+    "notes": "Compared Graafstal’s chronology and the serial UNESCO property with rm-753. Spekking’s aerial photograph shows a partly reconstructed civilian town behind the frontier. The withdrawn rm-753 focus falls near Nijmegen. Compared the LVR-ABR overview (https://whc.unesco.org/document/188988 p. 1) with the component positions at https://whc.unesco.org/en/list/1631/maps/. Valkenburg-Centrum (001, 4°25′58.8″ E), Nijmegen-Valkhof (024, 5°52′11.99″ E) and Remagen (102, 7°14′2.4″ E) distinguish three widely separated parts of the changing line. A local marker singles out one component. A broader territorial face would still omit the river installations and their sequence. Leave this linear frontier unmapped. Rechecked keyboard search, markers, links and the absence of a map in both reader layouts.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "c13d1cbd6a5df3f1c9d2",
+        "digest": "e3645fd35c6d0ce90e4c",
         "cardDigest": "68e4545bb6ad7b8703f3",
-        "status": "research",
-        "notes": "The World Heritage account gives endpoints at Remagen and Katwijk. Check the dated phases of the line against the province and rm-753. A single coordinate fails to convey the extent or the separate components of the serial property. Withdrew the fallback at 5.863° E, 51.848° N.",
-        "atlas": "research",
-        "window": "improved",
-        "windowChange": "removed"
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Graafstal’s chronology and the serial UNESCO property with rm-753. Spekking’s aerial photograph shows a partly reconstructed civilian town behind the frontier. The existing focus falls near Nijmegen.",
+        "issues": [
+          "Check the full Remagen to Katwijk corridor and component maps against a regional window. The existing local framing misses both ends."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "c13d1cbd6a5df3f1c9d2",
+            "cardDigest": "68e4545bb6ad7b8703f3",
+            "status": "research",
+            "notes": "The World Heritage account gives endpoints at Remagen and Katwijk. Check the dated phases of the line against the province and rm-753. A single coordinate fails to convey the extent or the separate components of the serial property. Withdrew the fallback at 5.863° E, 51.848° N.",
+            "atlas": "research",
+            "window": "improved",
+            "windowChange": "removed"
+          }
+        ]
       }
     ]
   },
@@ -25578,19 +25605,19 @@
   },
   "Mesara_tholos_tomb": {
     "reviewedOn": "2026-12-26",
-    "digest": "52830562a7d8d6160ef1",
+    "digest": "485e97ac833bf4673560",
     "cardDigest": "f6d76481b66ad161ab32",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "na",
-    "image": "ok",
-    "imageCheck": "blocked",
-    "imageChange": "omitted",
-    "atlas": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "replaced",
+    "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
@@ -25598,17 +25625,44 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Read Rutter’s tomb section separately from the annexes and compared Déderix on collective burial with the mainland tholos and gr-035. Removed the CC0 plate showing figurines. This is a type found at many sites.",
-    "issues": [
-      "Replace the mismatched plate with a licensed, securely identified tomb view. Check the same image on gr-035."
-    ],
+    "notes": "Read Rutter’s tomb section separately from the annexes and compared Déderix on collective burial with the mainland tholos and gr-035. Removed the CC0 plate showing figurines. This is a type found at many sites. Compared the actual gr-035 image with the removed plate. The card already uses Schuppi’s 2011 Kamilari view on Commons (CC BY-SA 3.0). Matched the circular chamber and adjoining rooms to https://www.minoancrete.com/kamilari.htm and checked the credited replacement at both widths. Rutter reports over 70 examples at 45 sites. The approximate Early Minoan I date allows for a possible earlier example at Lebena A. No one site or dated face represents the class. Rechecked keyboard search, markers, links and the absence of a map in both reader layouts.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "6727569e428d93e36755",
+        "digest": "52830562a7d8d6160ef1",
         "cardDigest": "f6d76481b66ad161ab32",
-        "status": "research",
-        "notes": "Second link returned 403. Separate Rutter’s discussion of roofs on adjoining buildings from the disputed vault of the tomb. Compare gr-035 and the mainland Tholos tomb before dating the construction and interpreting traces of fire."
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "blocked",
+        "imageChange": "omitted",
+        "atlas": "na",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Rutter’s tomb section separately from the annexes and compared Déderix on collective burial with the mainland tholos and gr-035. Removed the CC0 plate showing figurines. This is a type found at many sites.",
+        "issues": [
+          "Replace the mismatched plate with a licensed, securely identified tomb view. Check the same image on gr-035."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "6727569e428d93e36755",
+            "cardDigest": "f6d76481b66ad161ab32",
+            "status": "research",
+            "notes": "Second link returned 403. Separate Rutter’s discussion of roofs on adjoining buildings from the disputed vault of the tomb. Compare gr-035 and the mainland Tholos tomb before dating the construction and interpreting traces of fire."
+          }
+        ]
       }
     ]
   },
@@ -26116,7 +26170,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "cd3f1e1da4cc1d703692",
     "cardDigest": "8e192aa4d257a8867681",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26126,7 +26180,7 @@
     "image": "improved",
     "imageCheck": "ok",
     "imageChange": "added",
-    "atlas": "blocked",
+    "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
@@ -26134,20 +26188,47 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared both survey papers with cnh-207. Figure 5 shows the earlier Shaanxi towers under CC BY. Retained the textual date as reported by Li and colleagues. No continuous surveyed route inferred.",
-    "issues": [
-      "Compare dated segments with a regional frame. The Guyang window covers only one part of one alignment and cannot represent both periods."
-    ],
+    "notes": "Compared both survey papers with cnh-207. Figure 5 shows the earlier Shaanxi towers under CC BY. Retained the textual date as reported by Li and colleagues. No continuous surveyed route inferred. Compared the Shaanxi survey in figure 1 with Li et al. (2023), p. 3, fig. 1B. The Yin Mountains survey separates a southern Qin line from middle and northern Han lines and marks individual sampled stretches. The earlier towers under Zhaoxiang belong to a different study area. A regional face would conflate alignments and dates. Leave these linear works without a Guyang point or a dated layer. Rechecked keyboard search, markers, links and the absence of a map in both reader layouts.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "06f078789385033b2da2",
+        "digest": "cd3f1e1da4cc1d703692",
         "cardDigest": "8e192aa4d257a8867681",
-        "status": "research",
-        "notes": "The Yin Mountains study distinguishes one Qin and two Han walls. Fourth address returned 500. Check cnh-207 and the Shiji endpoints against separately dated segments. Guyang represents only a portion of one proposed alignment. Withdrew the fallback at 110.06° E, 41.03° N.",
-        "atlas": "research",
-        "window": "improved",
-        "windowChange": "removed"
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared both survey papers with cnh-207. Figure 5 shows the earlier Shaanxi towers under CC BY. Retained the textual date as reported by Li and colleagues. No continuous surveyed route inferred.",
+        "issues": [
+          "Compare dated segments with a regional frame. The Guyang window covers only one part of one alignment and cannot represent both periods."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "06f078789385033b2da2",
+            "cardDigest": "8e192aa4d257a8867681",
+            "status": "research",
+            "notes": "The Yin Mountains study distinguishes one Qin and two Han walls. Fourth address returned 500. Check cnh-207 and the Shiji endpoints against separately dated segments. Guyang represents only a portion of one proposed alignment. Withdrew the fallback at 110.06° E, 41.03° N.",
+            "atlas": "research",
+            "window": "improved",
+            "windowChange": "removed"
+          }
+        ]
       }
     ]
   },
@@ -26405,7 +26486,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "5979d1a09b948e182ea0",
     "cardDigest": "ab9ebde6b819b99a85be",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -26415,7 +26496,7 @@
     "image": "improved",
     "imageCheck": "ok",
     "imageChange": "added",
-    "atlas": "blocked",
+    "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
@@ -26423,20 +26504,47 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Johansen and Bauer at Maski with Menon’s regional forms and in-038. Sudeep m’s photograph shows Hire Benakal dolmens. Avoided projecting Maski’s sequence across the peninsula.",
-    "issues": [
-      "Check the regional distribution against a survey. The local window at 76.65 E, 15.96 N cannot illustrate the full range."
-    ],
+    "notes": "Compared Johansen and Bauer at Maski with Menon’s regional forms and in-038. Sudeep m’s photograph shows Hire Benakal dolmens. Avoided projecting Maski’s sequence across the peninsula. Checked Menon’s distribution and figures 27–31. The alignments at Hanamsagar and the dolmens at Hire Benakal (fig. 30) differ from laterite monuments in Kerala and coastal Karnataka. The Maski cemetery and the discarded local centre at 76.65 E, 15.96 N cannot stand for this dispersed class. Omit a point and a single-period face as for the generic dolmen. Rechecked keyboard search, markers, links and the absence of a map in both reader layouts.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "7d706bbb0c4ff494b98e",
+        "digest": "5979d1a09b948e182ea0",
         "cardDigest": "ab9ebde6b819b99a85be",
-        "status": "research",
-        "notes": "The Maski study addresses a particular cemetery. Second source returned 403. Check the proposed local continuity against evidence from the other regions, especially the laterite chambers. Compare in-038. A single point cannot represent the distribution. Withdrew the fallback at 76.65° E, 15.96° N.",
-        "atlas": "research",
-        "window": "improved",
-        "windowChange": "removed"
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Johansen and Bauer at Maski with Menon’s regional forms and in-038. Sudeep m’s photograph shows Hire Benakal dolmens. Avoided projecting Maski’s sequence across the peninsula.",
+        "issues": [
+          "Check the regional distribution against a survey. The local window at 76.65 E, 15.96 N cannot illustrate the full range."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "7d706bbb0c4ff494b98e",
+            "cardDigest": "ab9ebde6b819b99a85be",
+            "status": "research",
+            "notes": "The Maski study addresses a particular cemetery. Second source returned 403. Check the proposed local continuity against evidence from the other regions, especially the laterite chambers. Compare in-038. A single point cannot represent the distribution. Withdrew the fallback at 76.65° E, 15.96° N.",
+            "atlas": "research",
+            "window": "improved",
+            "windowChange": "removed"
+          }
+        ]
       }
     ]
   },
@@ -27241,7 +27349,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "a1287dcdb17067cdbee7",
     "cardDigest": null,
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -27251,7 +27359,7 @@
     "image": "ok",
     "imageCheck": "na",
     "imageChange": "omitted",
-    "atlas": "blocked",
+    "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
@@ -27259,17 +27367,44 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Replaced three unavailable works with Historic England’s frontier description, English Heritage’s Benwell crossing and Britannica. Omitted fixed dimensions and crossing totals. No cleared view showing the full section.",
-    "issues": [
-      "Check a corridor frame against surveyed stretches of the earthwork. The course of the curtain wall cannot substitute for the Vallum."
-    ],
+    "notes": "Replaced three unavailable works with Historic England’s frontier description, English Heritage’s Benwell crossing and Britannica. Omitted fixed dimensions and crossing totals. No cleared view showing the full section. Compared the wall-mile components 430ter-002 through 004 at https://whc.unesco.org/en/list/430/maps/ and maps 2 (https://whc.unesco.org/document/118583) and 6 (https://whc.unesco.org/document/118587) with the Benwell crossing. Historic England 1010956 describes the flat-bottomed ditch diverging by up to a kilometre from the curtain. A pin at Condercum would identify the fort and a regional face would lose the separate course. Leave the line without a point or dated window. Rechecked keyboard search, markers, links and the absence of a map in both reader layouts.",
+    "issues": [],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "c59fcb665c18a1fbed15",
+        "digest": "a1287dcdb17067cdbee7",
         "cardDigest": null,
-        "status": "research",
-        "notes": "All three links returned 503. Check the ditch measurements and crossing totals against current sections. Date the civil-boundary interpretation explicitly and distinguish the earthwork from the curtain and its later modifications."
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Replaced three unavailable works with Historic England’s frontier description, English Heritage’s Benwell crossing and Britannica. Omitted fixed dimensions and crossing totals. No cleared view showing the full section.",
+        "issues": [
+          "Check a corridor frame against surveyed stretches of the earthwork. The course of the curtain wall cannot substitute for the Vallum."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "c59fcb665c18a1fbed15",
+            "cardDigest": null,
+            "status": "research",
+            "notes": "All three links returned 503. Check the ditch measurements and crossing totals against current sections. Date the civil-boundary interpretation explicitly and distinguish the earthwork from the curtain and its later modifications."
+          }
+        ]
       }
     ]
   },
