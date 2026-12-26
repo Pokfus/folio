@@ -1543,6 +1543,7 @@
     "Serpent_Column": ["Pausanias"],
     "Steamship": ["Sirius"],
     "Trireme": ["Olympias"],
+    "Yurt": ["Kyrgyzstan"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],

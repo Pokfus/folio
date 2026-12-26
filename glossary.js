@@ -26579,7 +26579,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Three_Kingdoms_of_Korea": ["Three Kingdoms period of Korea","Korean Three Kingdoms"],
 "Tributary_system": ["tribute system","tributary relations"],
 "Wa_(Japan)": ["Wae","Wa people","Wa polity"],
-"Wooden_tablet": ["wooden tablets","mokgan","mokkan"],
+"Wooden_tablet": ["wooden tablets","mokgan"],
 "Second_World_War": ["World War II"],
 "Armistice_of_11_November_1918": ["Armistice of Compiègne"],
 "Paris_Peace_Conference_(1919–1920)": ["Paris Peace Conference"],
