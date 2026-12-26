@@ -24032,58 +24032,257 @@
   },
   "Cueva_de_El_Castillo": {
     "reviewedOn": "2026-12-26",
-    "digest": "00e70915749eaa42753e",
+    "digest": "d2298107ffa89f4edd79",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Recheck the overlying calcite as a minimum for each motif. Test the European priority claim against newer dated panels elsewhere. The reported dates do not settle authorship. Confirm the cave within Monte Castillo rather than using the town."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Dayet’s intervals with Pike’s open abstract and the Cantabrian cave account. Avoided a false link to American bison. Removed the European superlative and any claim to identify the artist. The broader article remains suppressed.",
+    "issues": [
+      "Nomination 310 component 009 gives 43°17′33.54″ N, 3°57′56.22″ W for 68.93 ha. Check the cave entrance on an independent plan and clear a photo of this panel."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "00e70915749eaa42753e",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Recheck the overlying calcite as a minimum for each motif. Test the European priority claim against newer dated panels elsewhere. The reported dates do not settle authorship. Confirm the cave within Monte Castillo rather than using the town."
+      }
+    ]
   },
   "Daereungwon": {
     "reviewedOn": "2026-12-26",
-    "digest": "07bfd388df8d7a27cd58",
+    "digest": "70ff40a30797f1926e3a",
     "cardDigest": "3c04f126f066df7f7da9",
-    "status": "research",
-    "notes": "The Korean account records the 2011 regrouping of five precincts. Clarify which area the 23 mounds refer to and distinguish the paired mounds from named occupants. The ko-179 city point is shared with the separate palace and pond. Withdrew the fallback at 129.217° E, 35.85° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the academy’s district and double tomb records with ko-179. Omitted the count pending agreement on precinct limits. Verified dokaspar’s CC BY-SA 3.0 view and alternate article. UNESCO 976-003 covers three groups.",
+    "issues": [
+      "Resolve precinct boundaries against an excavation survey. The Tumuli Park component and the city centre are not individual mound positions."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "07bfd388df8d7a27cd58",
+        "cardDigest": "3c04f126f066df7f7da9",
+        "status": "research",
+        "notes": "The Korean account records the 2011 regrouping of five precincts. Clarify which area the 23 mounds refer to and distinguish the paired mounds from named occupants. The ko-179 city point is shared with the separate palace and pond. Withdrew the fallback at 129.217° E, 35.85° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Dhaskalio": {
     "reviewedOn": "2026-12-26",
-    "digest": "5ab3e2b83c022e7f9fe4",
+    "digest": "027621724e0f9ec62b5a",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The project material distinguishes Kavos from the former causeway to Dhaskalio. Verify the tonnage estimate and marble provenance. The modern coastline cannot illustrate the Bronze Age crossing without explanation."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "The British School gives 2750–2240 BCE. Compared Renfrew’s distinction between Kavos and the built area. Dropped the unverified tonnage. Replaced the garbled caption and alt on Zde’s CC BY-SA 3.0 photo. Kept the broader Keros article suppressed.",
+    "issues": [
+      "Compare the islet to the excavation grid and the reconstructed Bronze Age shoreline before framing."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "5ab3e2b83c022e7f9fe4",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The project material distinguishes Kavos from the former causeway to Dhaskalio. Verify the tonnage estimate and marble provenance. The modern coastline cannot illustrate the Bronze Age crossing without explanation."
+      }
+    ]
   },
   "Dolmen": {
     "reviewedOn": "2026-12-26",
-    "digest": "e508050fa6c6fa7f7e91",
+    "digest": "8c633fc9830eb5cda473",
     "cardDigest": "b61e00e0a602cd53ac56",
-    "status": "research",
-    "notes": "Separate evidence for the earliest French chambers and subsequent reuse from Korean Bronze Age examples. Check the sample and definition behind the density claim against ko-033. A single national point would misrepresent this class."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Schulz Paulsson with Malmström’s specific reuse evidence and UNESCO 977 with ko-033. Checked full articles through Europe PMC XML. Retained the generic article and corrected Myrabella’s CC BY-SA 3.0 Crucuno caption. A single national point or time layer would misrepresent this transregional type.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e508050fa6c6fa7f7e91",
+        "cardDigest": "b61e00e0a602cd53ac56",
+        "status": "research",
+        "notes": "Separate evidence for the earliest French chambers and subsequent reuse from Korean Bronze Age examples. Check the sample and definition behind the density claim against ko-033. A single national point would misrepresent this class."
+      }
+    ]
   },
   "Donggung_Palace_and_Wolji_Pond": {
     "reviewedOn": "2026-12-26",
-    "digest": "a2955e362229cd3c1735",
+    "digest": "d8e723aa207085a77bf2",
     "cardDigest": "70a86a43548b65646268",
-    "status": "research",
-    "notes": "The Korean record dates excavation to March 1975–December 1976 and describes surviving revetments. Keep the two chronicle dates separate from the pond fabric. The ko-234 Gyeongju centre also appears on Daereungwon and cannot locate both monuments. Withdrew the fallback at 129.217° E, 35.85° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read the fourteenth and nineteenth years separately from the exposed features. Compared ko-234 and UNESCO 976-002 with the separate Tumuli Park Belt. Verified the alternate article. No image on the paired card.",
+    "issues": [
+      "Check the pond and palace footprints on a Silla excavation plan and locate a cleared view separating reconstruction from surviving stonework."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a2955e362229cd3c1735",
+        "cardDigest": "70a86a43548b65646268",
+        "status": "research",
+        "notes": "The Korean record dates excavation to March 1975–December 1976 and describes surviving revetments. Keep the two chronicle dates separate from the pond fabric. The ko-234 Gyeongju centre also appears on Daereungwon and cannot locate both monuments. Withdrew the fallback at 129.217° E, 35.85° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Durrington_Walls": {
     "reviewedOn": "2026-12-26",
-    "digest": "39c6d9087aca92bf8f61",
+    "digest": "0f67ab7a745e3f5e68f3",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Historic England labels the winter settlement image a reconstruction. Check the 131-pig sample across four locations before quantifying local origins or seasonality here. Attribution of the houses to the Stonehenge workforce remains inferential."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Mitchell’s midden and pit sample, Madgwick’s four-site results and English Heritage’s winter interpretation. Read both papers through Europe PMC. The alternate article opened. No image of the modern bank cleared.",
+    "issues": [
+      "Historic England 1009133 gives SU 14955 43598 and SU 15266 43611 for a combined designation. Resolve the henge separately from Woodhenge and the earlier settlement."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "39c6d9087aca92bf8f61",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Historic England labels the winter settlement image a reconstruction. Check the 131-pig sample across four locations before quantifying local origins or seasonality here. Attribution of the houses to the Stonehenge workforce remains inferential."
+      }
+    ]
   },
   "Earthen_fortress": {
     "reviewedOn": "2026-12-26",
-    "digest": "2596a3fa7340591c1ef7",
+    "digest": "4f75341a8ee379a59b6e",
     "cardDigest": "32437bd498d08c0a193d",
-    "status": "research",
-    "notes": "The Korean study explicitly discusses competing Han and Goguryeo construction hypotheses. Verify the section and interlocking fills at Hagoseongja separately from the total number of Han enclosures. Compare ko-081."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Excluded the unwanted central bank link. Compared the section and alternatives in Kim with the earthen walls at Unsŏng-ni in de Benedittis and ko-081. Dropped the regional count and the inaccessible review. A category spanning multiple political traditions warrants no site pin. No exact article or matching wall section cleared for reuse.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2596a3fa7340591c1ef7",
+        "cardDigest": "32437bd498d08c0a193d",
+        "status": "research",
+        "notes": "The Korean study explicitly discusses competing Han and Goguryeo construction hypotheses. Verify the section and interlocking fills at Hagoseongja separately from the total number of Han enclosures. Compare ko-081."
+      }
+    ]
   },
   "Easter_Island": {
     "reviewedOn": "2026-12-26",

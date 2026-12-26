@@ -17150,7 +17150,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lycurgus": "First named early 5th century BCE",
 "Great_Rhetra": "Probably 7th century BCE",
 "Skarkos": "c. 2700 – 2500 BCE",
-"Dhaskalio": "c. 2750 – 2250 BCE",
+"Dhaskalio": "c. 2750 – 2240 BCE",
 "Kavos": "c. 2750 – 2250 BCE",
 "Myrtos_Fournou_Korifi": "c. 2600 – 2200 BCE",
 "Bhimbetka_rock_shelters": "First paintings c. 30,000 – 8000 years ago",
