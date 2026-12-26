@@ -1486,6 +1486,7 @@
     CSS_Alabama: ["Alabama"],
     Chinese_gold_yuan: ["Yuan_dynasty"],
     Colossus_of_Nero: ["Romani_people"],
+    Dakhla_Stela: ["Mut"],
     Cancelleria_Reliefs: ["Vatican_City"],
     Charioteer_of_Delphi: ["Via_Sacra"],
     Bombard: ["Turkey"]
