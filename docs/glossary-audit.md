@@ -293,6 +293,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2227 · Sue ware through The Fifty-three Stations of the Tōkaidō.** 13 entries reviewed on both layouts, bringing the total to 632. Object-015 complete. Reconciled the Tell Asmar museum date and the Tanis attribution, removed duplicate references and excluded two misleading links from the worshipper. Both survey investigations remain pending.
 
+**1.2228 · The Great Wave off Kanagawa through Tribunal.** 13 entries reviewed on both layouts, bringing the total to 645. Object-016 begins here. Checked the disputed tin provenance, distinguished the two scribes, added Roman tribunal aliases and used a Met boat after the Chicago image failed. Reviewed the painted lid as museum art.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 554 complete, two blocked and 16,170 screened only. Preserve previous evidence and assignments. Resume at object-014 with Rock-carved triad buddha in Seosan. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.

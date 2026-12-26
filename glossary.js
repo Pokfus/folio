@@ -36601,6 +36601,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Carnelian": ["cornelian"],
 "Iapetus_(moon)": ["Iapetus"],
 "Sinan_(compass)": ["south-pointing ladle","south-pointing spoon"],
+"Tribunal_(Roman)": ["Roman tribunal","Roman tribunals"],
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
