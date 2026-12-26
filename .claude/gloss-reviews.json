@@ -22231,7 +22231,7 @@
     "facts": "improved",
     "citations": "improved",
     "links": "improved",
-    "wiki": "research",
+    "wiki": "ok",
     "image": "research",
     "imageCheck": "research",
     "imageChange": "na",
@@ -22243,9 +22243,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Li describes the rain and discovery and identifies tombs 1 and 5. Yee pp. 37–40 and n. 8 show why the unnamed ruler allows two dates. Separated the Qin ink maps from the proposed Han paper map. Chen’s thesis returned 403. Compared cnh-975 and suppressed the automatic link from Tomb 5 to an Egyptian tomb. The Tianshui locator opens at 106.101 E, 34.408 N, zoom 4 with no historical face.",
+    "notes": "Li describes the rain and discovery and identifies tombs 1 and 5. Yee pp. 37–40 and n. 8 show why the unnamed ruler allows two dates. Separated the Qin ink maps from the proposed Han paper map. Chen’s thesis returned 403. Compared cnh-975 and suppressed the automatic link from Tomb 5 to an Egyptian tomb. The Tianshui locator opens at 106.101 E, 34.408 N, zoom 4 with no historical face. The article returned 429 on the first request. The oldformat view opened the correct subject.",
     "issues": [
-      "Check this position against a survey of the cemetery in Dangchuan. The article returned 429. Establish reproduction rights for a board or site plan. The drawings reproduced by Yee have individual permissions."
+      "Check this position against a survey of the cemetery in Dangchuan. Establish reproduction rights for a board or site plan. The drawings reproduced by Yee have individual permissions."
     ]
   },
   "Grave_Circle_B": {
@@ -22434,24 +22434,111 @@
   },
   "Tomb_of_Aegisthus": {
     "reviewedOn": "2026-12-26",
-    "digest": "1dcd59aa0062521da26e",
+    "digest": "5d8b71926e11d0f0c286",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter puts Aegisthus in group I. Pausanias 2.16.7 describes a tradition of burial outside the walls. Neither the name nor the later facing securely dates an occupant. Check Q16611485 against the adjacent tombs and gate on the site plan."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "The nomination dates construction to about 1500 BCE and distinguishes two facades. Rutter explains why the cut stone carries no load. Pausanias gives a burial tradition, without identifying this building. Compared the Lion Gate, Tholos tomb and Clytemnestra. Checked the article and George E. Koronaios’s CC BY-SA 4.0 interior. Q16611485 (22.7556 E, 37.7308 N) lies east of Clytemnestra, as on p. 17 of nomination 941.",
+    "issues": [
+      "The component coordinate on the World Heritage maps page is only to the minute. Verify the exact chamber against a georeferenced plan, especially since the window rounds to the same position as the gate."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1dcd59aa0062521da26e",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter puts Aegisthus in group I. Pausanias 2.16.7 describes a tradition of burial outside the walls. Neither the name nor the later facing securely dates an occupant. Check Q16611485 against the adjacent tombs and gate on the site plan."
+      }
+    ]
   },
   "Tomb_of_Clytemnestra": {
     "reviewedOn": "2026-12-26",
-    "digest": "c64ad694e9688a413c3e",
+    "digest": "7de060d5f7b4e96c94c4",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter places Clytemnestra in group III with Atreus, while the passage in Pausanias concerns a legendary burial. Verify the phase of the theatre over the approach and the chamber diameter. Mylonas returned 403. Distinguish Q16831618 from Aegisthus."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Nomination 941 p. 17 gives 13.5 m and a Hellenistic theatre. Rutter gives 13.4 m. Used an approximate diameter. Pausanias records a tradition about the dead. The 1220 BCE estimate in the nomination conflicts with the earlier end of Rutter’s sequence, so retained only the century. Mylonas returned 403. Compared Aegisthus, the Treasury of Atreus, the dedicated article and George E. Koronaios’s CC0 approach view.",
+    "issues": [
+      "Q16831618 (22.755 E, 37.7307 N) agrees with the relative order on p. 17. Check the precise footprint against a survey before signing off either neighbouring tomb."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c64ad694e9688a413c3e",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter places Clytemnestra in group III with Atreus, while the passage in Pausanias concerns a legendary burial. Verify the phase of the theatre over the approach and the chamber diameter. Mylonas returned 403. Distinguish Q16831618 from Aegisthus."
+      }
+    ]
   },
   "Tomb_of_the_Lions": {
     "reviewedOn": "2026-12-26",
-    "digest": "22a8f22f24ebbd247c01",
+    "digest": "dacafedd104ccc0e9ff0",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter assigns the Lion Tomb to group II and discusses pivot sockets. Check the claim of uniqueness across all three groups, the origin of the modern name and the robbed context. Distinguish the tomb from the Lion Gate."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Nomination 941 p. 17 specifies the passage, floor and stonework. Rutter identifies the source of the name and describes the pivot cuttings. Limited the door claim to this monument. The nomination gives about 1350 BCE while the existing range was 1450–1400. Compared Lion Gate and the adjacent tombs. George E. Koronaios’s CC BY-SA 4.0 photograph shows the lintel from inside. Kept the omission of a dedicated article.",
+    "issues": [
+      "Reconcile the dated masonry groups with the nomination and locate the entrance independently of the Lion Gate. No verified position yet."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "22a8f22f24ebbd247c01",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter assigns the Lion Tomb to group II and discusses pivot sockets. Check the claim of uniqueness across all three groups, the origin of the modern name and the robbed context. Distinguish the tomb from the Lion Gate."
+      }
+    ]
   },
   "West_Turkana": {
     "reviewedOn": "2026-12-26",
@@ -22560,10 +22647,37 @@
   },
   "Cretan_cult_cave": {
     "reviewedOn": "2026-12-26",
-    "digest": "6602153603c8b884b3f6",
+    "digest": "47a998ca4ac3b8f6daae",
     "cardDigest": "499ed879c25faed7a7f3",
-    "status": "research",
-    "notes": "The sacrifice discussion concerns an interpretation of bones. Distinguish deposition and feasting from evidence for sacrifice, and the first ritual phase from earlier habitation. Compare gr-029 and Psychro. A type has no single cave entrance."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Mavridis distinguishes ritual use from shelter and burial. Rutter describes offerings. Shapland’s introduction and discussion at n. 70 distinguish a shared meal from the missing evidence for slaughter. Compared gr-029, Psychro and the peak sanctuary. Jerzy Strzelecki’s CC BY-SA 3.0 photograph identifies Dikti with Psychro. Kept the omission of an article and Atlas point for the class. The dates of the individual caves vary.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6602153603c8b884b3f6",
+        "cardDigest": "499ed879c25faed7a7f3",
+        "status": "research",
+        "notes": "The sacrifice discussion concerns an interpretation of bones. Distinguish deposition and feasting from evidence for sacrifice, and the first ritual phase from earlier habitation. Compare gr-029 and Psychro. A type has no single cave entrance."
+      }
+    ]
   },
   "Cueva_de_El_Castillo": {
     "reviewedOn": "2026-12-26",
@@ -22963,10 +23077,37 @@
   },
   "Peak_sanctuary": {
     "reviewedOn": "2026-12-26",
-    "digest": "f13cd022357e44680541",
+    "digest": "8d2d558f37b0fc52dbce",
     "cardDigest": "9ef934dc7d4e98c06dbe",
-    "status": "research",
-    "notes": "Rutter discusses animal bone in cult caves as well as hilltop deposits. Check the categorical absence of bones and date of first activity against individual sanctuary reports, especially Juktas. Compare gr-028 and the pictured hill."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Soetens et al. pp. 161–63 distinguish candidate sites, characteristic deposits and the period of widespread use. Rutter 10 gives a conservative count, and 15 describes the settings and figurines. Avoided treating all ash layers as identical. Compared gr-028, Palaikastro, Juktas and the cult caves. Checked the Minoan peak sanctuaries article and Olaf Tausch’s CC BY 3.0 photograph at Petsofas. A type has no single location, year or historical face.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f13cd022357e44680541",
+        "cardDigest": "9ef934dc7d4e98c06dbe",
+        "status": "research",
+        "notes": "Rutter discusses animal bone in cult caves as well as hilltop deposits. Check the categorical absence of bones and date of first activity against individual sanctuary reports, especially Juktas. Compare gr-028 and the pictured hill."
+      }
+    ]
   },
   "Pit_1_(Terracotta_Army)": {
     "reviewedOn": "2026-12-26",
