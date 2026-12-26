@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a05336385562f7ce","counts":{"terms":1858,"points":1622,"countries":236,"windows":2956,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6461cfb2669e8622","counts":{"terms":1858,"points":1622,"countries":236,"windows":2955,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3444,7 +3444,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a05336385562f7ce","counts":
 "Mersa_Gawasis":[34.036,26.557,"coord",0,0,0],
 "Mesa_Verde":[-108.517,37.15,"site",0,0,0],
 "Mesara":[24.846,35.037,"coord",0,0,0],
-"Mesoamerica":[-98.867,19.667,"coord",0,0,0],
 "Mesopotamia":[41.705,35.739,"region",0,0,0],
 "Messana":[15.554,38.194,"city",0,0,0],
 "Messenia":[22.11,37.034,"region",0,0,0],

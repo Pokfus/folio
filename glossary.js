@@ -16992,7 +16992,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Grave_Circle_B": "c. 1650 – 1550 BCE",
 "Mask_of_Agamemnon": "c. 1600 – 1500 BCE",
 "Shaft_grave": "c. 1650 – 1500 BCE",
-"Tholos_tomb": "c. 1700 – 1250 BCE",
+"Tholos_tomb": "Middle to Late Bronze Age",
 "Treasury_of_Atreus": "c. 1350 – 1250 BCE",
 "Cyclopean_masonry": "c. 1350 – 1200 BCE",
 "Tiryns": "c. 1400 – 1200 BCE",
