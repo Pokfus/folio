@@ -22222,7 +22222,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "88ef4078ecd505d8c977",
     "cardDigest": "e150a6079dca66c4dbbf",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22232,18 +22232,15 @@
     "image": "improved",
     "imageCheck": "ok",
     "imageChange": "metadata",
-    "atlas": "blocked",
-    "window": "blocked",
+    "atlas": "ok",
+    "window": "ok",
     "windowChange": "kept",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay. Follow-up. The map colours the entire acropolis as one area. Its western margin and the entrance cannot be treated as interchangeable with the nearby tholoi. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
-    "issues": [
-      "World Heritage component 941-001 is rounded to minutes. Check the gate itself against a finer survey before accepting the inherited citadel point at 22.756 E, 37.731 N."
-    ],
+    "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay. Follow-up. The map colours the entire acropolis as one area. Its western margin and the entrance cannot be treated as interchangeable with the nearby tholoi. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password. Compared https://pleiades.stoa.org/places/448885234 (Google Earth, 22.756167 E, 37.730833 N) with Esri 17/50682/73821. It projects to about pixel 69,94 at the entry by the wall return. The independent location for Grave Circle A (Pleiades 780715578) projects roughly 42 m south. Compared the northwest approach on the mission plan with the gate architecture in nomination 941 and Blackwell’s tool marks. The gate rounds to the exact zoom 4 frame. No separate entity pin or territorial layer. Rechecked the public domain stereo view, article and both layouts.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -22268,6 +22265,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay.",
+        "issues": [
+          "World Heritage component 941-001 is rounded to minutes. Check the gate itself against a finer survey before accepting the inherited citadel point at 22.756 E, 37.731 N."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "88ef4078ecd505d8c977",
+        "cardDigest": "e150a6079dca66c4dbbf",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay. Follow-up. The map colours the entire acropolis as one area. Its western margin and the entrance cannot be treated as interchangeable with the nearby tholoi. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
         "issues": [
           "World Heritage component 941-001 is rounded to minutes. Check the gate itself against a finer survey before accepting the inherited citadel point at 22.756 E, 37.731 N."
         ]
@@ -22912,7 +22936,7 @@
     "reviewedOn": "2026-12-26",
     "digest": "950a407ab715c516c4e6",
     "cardDigest": "dacecc7fe02df8f2af4e",
-    "status": "blocked",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22922,18 +22946,15 @@
     "image": "ok",
     "imageCheck": "ok",
     "imageChange": "kept",
-    "atlas": "blocked",
-    "window": "blocked",
+    "atlas": "ok",
+    "window": "ok",
     "windowChange": "kept",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Defined the interval by the graves and conquest. Compared Dickinson with the two circles and gate. Diodorus dates the capture and Pausanias describes the relief. Omitted the Thermopylae contingent and the unreachable review. Kept the public domain helmet fresco.",
-    "issues": [
-      "Nomination 941 locates the component only to a minute. Check the citadel position of Q132564 against a surveyed plan separately from the gate and tombs."
-    ],
+    "notes": "Defined the interval by the graves and conquest. Compared Dickinson with the two circles and gate. Diodorus dates the capture and Pausanias describes the relief. Omitted the Thermopylae contingent and the unreachable review. Kept the public domain helmet fresco. Q132564 at 22.7561 E, 37.7308 N is within 8 m of the independently located Lion Gate (Pleiades 448885234) at the northwest entrance. Compared Esri 17/50682/73821 with the Dickinson site plan (https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg), the citadel excavation aerial and the Grave Circle A position (Pleiades 780715578). This is an entrance to the fortified centre. The two western tholoi are outside it. Kept the general site pin and zoom 4 frame with no political overlay. Reread Iliad 11 and Pausanias 2.16.5 against gr-058. Rechecked the public domain fresco, article and both layouts.",
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -22941,6 +22962,33 @@
         "cardDigest": "dacecc7fe02df8f2af4e",
         "status": "research",
         "notes": "Nomination 941 and Dickinson support the citadel and the Lion Gate phase. The nomination also records much earlier occupation, so 1650 BCE needs a scope label. Reconcile the attribution to Agamemnon with the separate grave entries. Source 7 returned 503."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "950a407ab715c516c4e6",
+        "cardDigest": "dacecc7fe02df8f2af4e",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Defined the interval by the graves and conquest. Compared Dickinson with the two circles and gate. Diodorus dates the capture and Pausanias describes the relief. Omitted the Thermopylae contingent and the unreachable review. Kept the public domain helmet fresco.",
+        "issues": [
+          "Nomination 941 locates the component only to a minute. Check the citadel position of Q132564 against a surveyed plan separately from the gate and tombs."
+        ]
       }
     ]
   },
@@ -22966,9 +23014,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the Ephorate’s resettlement dates with McDonald’s Unit IV-1. Removed speculative population and rank. The CC BY-SA 4.0 image shows the distinct tholos. The article opened in the alternate view.",
+    "notes": "Compared the Ephorate’s resettlement dates with McDonald’s Unit IV-1. Removed speculative population and rank. The CC BY-SA 4.0 image shows the distinct tholos. The article opened in the alternate view. McDonald, Hesperia 41 (1972), fig. 2 and survey account (https://www.ascsa.edu.gr/uploads/media/hesperia/147682.pdf), maps a roughly 500 m ridge from J25 to N22. Area I is at the northwest end and Area IV occupies the saddle. The 1975 report places the tholos in I and Unit IV-1 in IV North. Q1595514 agrees within 4 m with Pleiades 423679103. Pleiades 384326689 puts the house almost 100 m east of that point. Tree cover in Esri 17/51016/73514–73515 prevents identifying the walls. Verified the distinct tholos image, article, unshaded zoom 4 window and reader controls on both layouts.",
     "issues": [
-      "Register the settlement ridge in the excavation plan against Q1595514 and distinguish it from the photographed tomb."
+      "Register a second surveyed feature besides Unit IV-1 to fix the orientation of the 100 m grid. A match to the general settlement point alone does not distinguish the saddle from the burial slope."
     ],
     "history": [
       {
@@ -22977,6 +23025,33 @@
         "cardDigest": "9e8b4c490f9eec2bdea2",
         "status": "research",
         "notes": "McDonald’s report distinguishes apsidal Unit IV-1 from the Mycenaean houses IV-3 and IV-7. The plan can support a curved end without proving the resident’s rank. Compare the ridge on fig. 1 with Q1595514 and check how the population estimates were calculated."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ac6b9bade87a29ea804f",
+        "cardDigest": "9e8b4c490f9eec2bdea2",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Ephorate’s resettlement dates with McDonald’s Unit IV-1. Removed speculative population and rank. The CC BY-SA 4.0 image shows the distinct tholos. The article opened in the alternate view.",
+        "issues": [
+          "Register the settlement ridge in the excavation plan against Q1595514 and distinguish it from the photographed tomb."
+        ]
       }
     ]
   },
@@ -23336,7 +23411,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Houseman fig. 36 identifies the dagger and Dickinson documents the discovery sequence. Used Rutter’s interval for the circle as a whole. Harrsch’s CC BY-SA 4.0 mask is separate from the dagger. Removed the unverified order of burial, weights and mask attribution. No dedicated article.",
+    "notes": "Houseman fig. 36 identifies the dagger and Dickinson documents the discovery sequence. Used Rutter’s interval for the circle as a whole. Harrsch’s CC BY-SA 4.0 mask is separate from the dagger. Removed the unverified order of burial, weights and mask attribution. No dedicated article. Pleiades 780715578 at 22.756172 E, 37.730456 N coincides with the enclosure in Esri 17/50682/73821, south of the entrance. The abstract of https://doi.org/10.1017/S0068245400000393 concerns skeletons from shaft VI and the wider Circle A series. The enclosure location cannot distinguish grave V. Checked the mask and its viewer credit on both layouts.",
     "issues": [
       "Identify shaft V within the enclosure on a measured plan. Do not copy the citadel point. Graziadio and Pezzi failed over both HTTP and HTTPS."
     ],
@@ -23347,6 +23422,33 @@
         "cardDigest": null,
         "status": "research",
         "notes": "The 941 inventory identifies the grave circle as a whole. It does not by itself establish the position of the mask within shaft V. Check the burial inventory and gold totals against the field record. Graziadio returned 503. Avoid a point shared with Circle B."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c495e3b0894884b19723",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Houseman fig. 36 identifies the dagger and Dickinson documents the discovery sequence. Used Rutter’s interval for the circle as a whole. Harrsch’s CC BY-SA 4.0 mask is separate from the dagger. Removed the unverified order of burial, weights and mask attribution. No dedicated article.",
+        "issues": [
+          "Identify shaft V within the enclosure on a measured plan. Do not copy the citadel point. Graziadio and Pezzi failed over both HTTP and HTTPS."
+        ]
       }
     ]
   },
