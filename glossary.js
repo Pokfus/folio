@@ -24981,7 +24981,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
 "Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
 "Aguada_Fénix": "c. 1050–700 BCE",
-"Bucephalus": "died 326 BCE"
+"Bucephalus": "died 326 BCE",
+"Dhaba_(archaeological_site)": "tools from c. 80,000 years ago"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
