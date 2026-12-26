@@ -25686,59 +25686,289 @@
   },
   "Mountain_fortress": {
     "reviewedOn": "2026-12-26",
-    "digest": "48a96742fcec244f53a1",
+    "digest": "b8c38a26654f05b93960",
     "cardDigest": "e224b834c27765b28881",
-    "status": "research",
-    "notes": "The tablet study identifies Sŏngsan Fortress. Check the fiscal reading and its relevance to Goguryeo. Compare ko-094 and the proposed paired capital sites. A photograph of one enclosure illustrates a type."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Kim’s distinction between valley enclosures and flatland forts with UNESCO and Kang. Separated the Silla evidence from ko-094’s Goguryeo context. Republic of Korea photograph shows Samnyeon, another Silla example. No common point or historical boundary for a building type.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "48a96742fcec244f53a1",
+        "cardDigest": "e224b834c27765b28881",
+        "status": "research",
+        "notes": "The tablet study identifies Sŏngsan Fortress. Check the fiscal reading and its relevance to Goguryeo. Compare ko-094 and the proposed paired capital sites. A photograph of one enclosure illustrates a type."
+      }
+    ]
   },
   "Mycenaean_Knossos": {
     "reviewedOn": "2026-12-26",
-    "digest": "8d461fbe3702ed2b2bbd",
+    "digest": "48d27fb574312639603c",
     "cardDigest": "f858138500d99cc31441",
-    "status": "research",
-    "notes": "Two addresses returned 503. Rutter separates the island destruction horizon from events at Knossos. Check gr-051, the date of the Linear B archive and the attribution of the Warrior Graves separately. Verify that the window covers the palace phase."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Rutter and Bennet with gr-051. Distinguished the graves from the language of the palace records. Checked Evans’s public domain Zafer Papoura plate.",
+    "issues": [
+      "Verify the phase dates and window at 25.163 E, 35.298 N against the Knossos plan. Separate the archive horizon from the palace destruction."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8d461fbe3702ed2b2bbd",
+        "cardDigest": "f858138500d99cc31441",
+        "status": "research",
+        "notes": "Two addresses returned 503. Rutter separates the island destruction horizon from events at Knossos. Check gr-051, the date of the Linear B archive and the attribution of the Warrior Graves separately. Verify that the window covers the palace phase."
+      }
+    ]
   },
   "Mycenaean_Thebes": {
     "reviewedOn": "2026-12-26",
-    "digest": "e5f6017ab216af304ac3",
+    "digest": "891b4ad585d1edd7e1fe",
     "cardDigest": "7d856ddae7f8bb973ff3",
-    "status": "research",
-    "notes": "Fourth and fifth addresses gave 520 and 503. Compare palace administration texts, gr-069 and the rescue reports. Verify excavation seasons, joins in the tablet count and the seal group. Locate the Kadmeia under the modern town."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the museum’s Kadmeio and regional accounts and Alberti’s administrative evidence with gr-069. Omitted disputed totals for tablets and seals. Chabe01’s view shows the overlying town.",
+    "issues": [
+      "Check the relationship of Kadmeio and archive findspots on the rescue survey before accepting the city window and start date."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e5f6017ab216af304ac3",
+        "cardDigest": "7d856ddae7f8bb973ff3",
+        "status": "research",
+        "notes": "Fourth and fifth addresses gave 520 and 503. Compare palace administration texts, gr-069 and the rescue reports. Verify excavation seasons, joins in the tablet count and the seal group. Locate the Kadmeia under the modern town."
+      }
+    ]
   },
   "Myrtos_Fournou_Korifi": {
     "reviewedOn": "2026-12-26",
-    "digest": "0550d51c0c91ee42c395",
+    "digest": "2e64d11831f4d451bcb4",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter reports Whitelaw’s five or six units. Separate his household model from the excavator’s room count and the later pottery study. Check the two occupation phases and distinguish the hill from nearby Myrtos Pyrgos."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Rutter’s sequence and Whitelaw’s household interpretation with Knappett’s discussion of pottery functions. Replaced the German caption and file name with an English description and credited Tausch separately.",
+    "issues": [
+      "Get the excavation plan for Fournou Korifi to distinguish its hill from Myrtos Pyrgos before mapping."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0550d51c0c91ee42c395",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter reports Whitelaw’s five or six units. Separate his household model from the excavator’s room count and the later pottery study. Check the two occupation phases and distinguish the hill from nearby Myrtos Pyrgos."
+      }
+    ]
   },
   "Northeast_Asia": {
     "reviewedOn": "2026-12-26",
-    "digest": "e539c6342da4f685846e",
+    "digest": "4d205805bd598dcd04e3",
     "cardDigest": "356f7c1bf055f71a8349",
-    "status": "research",
-    "notes": "Second address returned 503. Compare ko-042 and the varying usage of Northeast Asia. Distinguish evidence of crop and metal dispersal from the contested language-family hypothesis before proposing a regional frame."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared UN usage and Miyamoto’s account of competing hypotheses with Ko and ko-042. The NormanEinstein map illustrates the coast. It does not delimit an ancient language area.",
+    "issues": [
+      "Frame the wider region including the inland comparisons. Avoid implying fixed boundaries with a modern country layer."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e539c6342da4f685846e",
+        "cardDigest": "356f7c1bf055f71a8349",
+        "status": "research",
+        "notes": "Second address returned 503. Compare ko-042 and the varying usage of Northeast Asia. Distinguish evidence of crop and metal dispersal from the contested language-family hypothesis before proposing a regional frame."
+      }
+    ]
   },
   "Odai_Yamamoto_I": {
     "reviewedOn": "2026-12-26",
-    "digest": "360088e62d5c8d7647b4",
+    "digest": "9ecda4b0b640ee8d7666",
     "cardDigest": "8b6c6c35d59cec4dc97d",
-    "status": "research",
-    "notes": "The facility dates its sherds to about 15,000 years ago. Compare the residue determinations and calibration with jp-007. Check the Northeast Asian priority claim against earlier pottery from China. Absence of post holes alone cannot establish regional mobility."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the site project’s residue dates with Iizuka’s southern ash sequence and jp-007. Removed the regional priority claim. Checked Mccunicano’s plain sherds against the site description.",
+    "issues": [
+      "Locate the excavated area independently of the visitor facility using the Aomori survey before framing."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "360088e62d5c8d7647b4",
+        "cardDigest": "8b6c6c35d59cec4dc97d",
+        "status": "research",
+        "notes": "The facility dates its sherds to about 15,000 years ago. Compare the residue determinations and calibration with jp-007. Check the Northeast Asian priority claim against earlier pottery from China. Absence of post holes alone cannot establish regional mobility."
+      }
+    ]
   },
   "Paa-ko": {
     "reviewedOn": "2026-12-26",
-    "digest": "e3734ac074884ab8dec1",
+    "digest": "8182641335cca186813c",
     "cardDigest": null,
-    "status": "research",
-    "notes": "First address returned 503. The metallurgy title concerns the seventeenth century. Check occupation breaks, Pueblo attribution and excavation seasons against the university’s report. Review location sensitivity before mapping."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Recovered the state account. Compared the LA 162 finding and Tamayame oral history with Thomas’s publisher summary. Omitted the precise return year and smelting claim. No site photograph with confirmed clearance.",
+    "issues": [
+      "Check appropriate public framing with the site custodian before showing a location for this ancestral settlement."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e3734ac074884ab8dec1",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "First address returned 503. The metallurgy title concerns the seventeenth century. Check occupation breaks, Pueblo attribution and excavation seasons against the university’s report. Review location sensitivity before mapping."
+      }
+    ]
   },
   "Palace_of_Apries": {
     "reviewedOn": "2026-12-26",
-    "digest": "6e6dd1ba686e0d2fc027",
+    "digest": "82ae91281d3db55a7382",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Check the mound at Memphis against Petrie’s published section. Separate the attribution and reign from the dates of underlying palaces. Recalculate the wall thickness conversion and distinguish accumulated height from the depth of a single foundation."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked Petrie’s section and taped plan against the Met gateway record. Distinguished the accumulated depth from the wall thickness. Added the public domain relief with the location of the surviving blocks clear.",
+    "issues": [
+      "Tie Petrie’s plate I to a modern Memphis survey before mapping. The relief establishes attribution rather than position."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6e6dd1ba686e0d2fc027",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Check the mound at Memphis against Petrie’s published section. Separate the attribution and reign from the dates of underlying palaces. Recalculate the wall thickness conversion and distinguish accumulated height from the depth of a single foundation."
+      }
+    ]
   },
   "Peak_sanctuary": {
     "reviewedOn": "2026-12-26",
