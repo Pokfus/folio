@@ -1533,6 +1533,8 @@
     "White-ground_lekythos": ["Somatosensory_system"],
     Rings_of_Saturn: ["Equator"],
     Plaster: ["Paris"],
+    Cast_iron: ["Pig"],
+    Chigi_vase: ["Paris"],
     Pensive_Bodhisattva: ["Somatosensory_system"],
     Mask_of_Tutankhamun: ["White_movement"],
     Mask_of_Sargon: ["Akkadian_language"],

@@ -2298,7 +2298,7 @@
 "Bulgaria":{"s":"ok"},
 "Bulgars":{"s":"ok"},
 "Bulguksa":{"s":"ok"},
-"Bull-leaping_fresco":{"s":"missing"},
+"Bull-leaping_fresco":{"s":"ok","t":"Bull-Leaping Fresco","m":true},
 "Bull_Headed_Lyre_of_Ur":{"s":"ok"},
 "Bull_market":{"s":"section","t":"Market trend","f":"Bull market"},
 "Bull_of_Heaven":{"s":"ok"},
