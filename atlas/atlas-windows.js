@@ -332,6 +332,37 @@
     try { if (sibOf && !isWar && !isGloss && localStorage.getItem(scopeKey) === "col") scope = "col"; } catch (e) { /* storage unavailable */ }
     const scopeNow = () => scope;
     const sibFor = () => { if (!sibOf) return { dots: [], termName: new Map(), own: new Set() }; const s = locatorSiblings(sibOf); return scopeNow() === "card" ? { dots: [], termName: s.termName, own: s.own } : s; };
+    // Marks can outlive the passage that mentioned them. Match whole names in
+    // reader-facing text once per window, excluding sources, HTML attributes and map metadata.
+    const meLoc = sibOf ? cardLocator(CARD_BY_ID[sibOf]) : null;
+    const allExtras = (meLoc && meLoc.also) || [];
+    const mentioned = (() => {
+      if (!meLoc || isWar || meLoc.ask) return () => true;
+      const c = CARD_BY_ID[sibOf];
+      const words = (s) => String(s).replace(/<[^>]*>/g, " ").normalize("NFD").replace(/\p{M}/gu, "")
+        .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+      const parts = [];
+      const collect = (v) => {
+        if (typeof v === "string") parts.push(" " + words(v) + " ");
+        else if (v && typeof v === "object") Object.values(v).forEach(collect);
+      };
+      collect([c.question, c.answer, c.answerDate, c.abstract, c.facts, c.example, c.overview,
+        c.why, c.quote && c.quote.text, c.image && c.image.desc, meLoc.note]);
+      const aliases = window.GLOSSARY_ALIASES || {};
+      return (name) => {
+        const forms = aliases[name.replace(/\s+/g, "_")] || [];
+        return [name, ...forms].some((form) => {
+          const key = words(form);
+          return key && parts.some((t) => t.includes(" " + key + " "));
+        });
+      };
+    })();
+    const cardExtras = allExtras.filter((a) => mentioned(a.name));
+    // A geographic shape or map question is itself the subject. Check individual
+    // locator pins, including an unlabelled campaign's first red dot.
+    const pointMissing = meLoc && !isMembers && /^(point|battle|peak|mountain|hill)$/.test(locKind) &&
+      meLoc.name && !mentioned(meLoc.name);
+    const extras = () => scopeNow() === "card" ? cardExtras : allExtras;
     let sib = sibFor();
     /* A MAP CARD WHOSE KEY IS ITS PLACES (2026-11-15, docs/map-cards.md "The key is the card's places"): no `data-map-key`, so the shaded shape is the card's places read through card-faces.js
        (cardMapKeys) once `atlas2cards` and the light card → places index `atlas2places` are in; a sibling map card drawn on this window is resolved the same way */
@@ -487,7 +518,7 @@
       }
       /* A PERSON'S PLACES ARE FRAMED TOGETHER (2026-11-18): a locator whose `also` entries carry a role (birth, death, capital) opens on all of them, not on its first dot alone */
       if (!targets.length && !(ext && ext.length) && dot && sibOf && !isMembers) {
-        const ml = cardLocator(CARD_BY_ID[sibOf]), pts = ((ml && ml.also) || []).filter((a) => a.role).map((a) => a.at);
+        const pts = extras().filter((a) => a.role).map((a) => a.at);
         if (pts.length) {
           const all = [dot.c].concat(pts), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
           const x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
@@ -964,7 +995,7 @@
       /* a war window draws the card's OWN further places (`locator.also`, 2026-12-13, on request, rm-350: the battle sites of the Gallic Wars) but still no studied sibling and no home square */
       if (sibOf) {
         const groups = new Map();
-        const meLoc = cardLocator(CARD_BY_ID[sibOf]), hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
+        const hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
         const myKeys = new Set(key ? key.split("|") : []);
         for (let d of isWar ? [] : sib.dots) {
           if (hideSet.size && (hideSet.has(String(d.n || "").trim().toLowerCase()) || hideSet.has(String(d.within || "").trim().toLowerCase()))) continue;
@@ -996,12 +1027,12 @@
         // the card's own further places (`locator.also`): drawn whether or not anything has been studied, as named dots beside its own
         /* …in the card's own gold when the entry has a role (a person's birth and death places, a ruler's capital as the square; 2026-11-18), as a region's italic name alone when it is a `label`,
            else the red sibling dot it always was */
-        for (const a of (meLoc && meLoc.also) || []) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : "point"]); }   // `peak` (rm-327's Vesuvius, 2026-12-17): the red peak triangle
+        for (const a of extras()) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : "point"]); }   // `peak` (rm-327's Vesuvius, 2026-12-17): the red peak triangle
         if (alsoAt.length) { const an = new Set(alsoAt.map((aa) => String(aa[2] || "").trim().toLowerCase())); sibAt = sibAt.filter((sa) => !an.has(String(sa[2] || "").trim().toLowerCase())); }   // a studied sibling at one of the card's own role'd places (wh-327's Athens) is that mark, not a second one
         for (const aa of alsoAt) addMark(aa[3] === "peak" ? "peak" : aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
         // the collection's home square where one of the card's own `also` places stands (gr-328's Athens, the Greece collection's home): the card's own mark and name, drawn once
-        const alsoIsHome = anchor && ((meLoc && meLoc.also) || []).some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
-        if (anchor && !alsoIsHome && !isWar) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
+        const alsoIsHome = anchor && allExtras.some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
+        if (scopeNow() === "col" && anchor && !alsoIsHome && !isWar) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
         for (const sa of sibAt) addMark(sa[3] === "battle" ? "swords" : sa[3] === "peak" ? "peak" : sa[3] === "capital" ? "square" : "dot", sa[0], sa[1], sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6, sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6);
         if (anchorAt) addMark("home", anchorAt[0], anchorAt[1], 5.6, 5.6);
       }
@@ -1009,6 +1040,7 @@
       if (locRoutes) { for (const r of locRoutes) for (const q of r) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("wall", p[0], p[1], 3, 3); } }
       if (locSpine && isWall) { for (const q of locSpine) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("wall", p[0], p[1], 3, 3); } }
       else if (locSpine) { const mh = Math.max(3, Math.min(9, 3.4 * Math.sqrt(st.zoom / CMAP_ZLOC))), mw = mh * 0.85; for (const q of locSpine) { const p = api.project(q[0], q[1]); if (inView(api, p)) addMark("peak", p[0], p[1] - mh * 0.1, mw + 1, mh * 0.65 + 1); } }
+      const showPoint = scopeNow() === "col" || !pointMissing || !!oo || !!wr || !!ownLines;
       let ownDotAt = null;
       const ownDesert = !isGloss && !!dot && !!window.AtlasStudy && !!window.AtlasStudy.areaOf && window.AtlasStudy.areaOf(locKind === "point" ? "" : locKind, dot.n) === "desert";   // a desert is an area: no dot once named, as a water (2026-11-19)
       const isWater = waterName() || !!(oo && oo.water), noDotWater = ((isWater || ownDesert) && (revealed || !!locArea || !!wr)) || !!oo, isPeak = !isWater && peakMark();
@@ -1016,7 +1048,7 @@
          a glossary window's own point is the gold square only when its registry kind is `capital` (a present-day national capital; app.js glossWindowHTML clears the kind where Natural
          Earth's flag is not one), every other point the gold circle. A card's window keeps its rule: the square without a sibling, the circle with them. */
       const ownSquare = isGloss ? placeKind === "capital" : (!sibCard || (isMembers && memYear != null && !cardLocator(CARD_BY_ID[sibCard])) || ((cardLocator(CARD_BY_ID[sibCard]) || {}).role === "capital") || capitalCard(sibCard));   // the seat is the square only when it IS the dot: a card with a locator draws the locator's place there (rm-371's Nola, a death place, 2026-11-19), square only by `locator.role`   // a ruler's capital at the card's own dot (`locator.role`, 2026-11-18)   // a state's seat on its own year's borders is its capital: the square (2026-11-18)
-      if (dot && !noDotWater && !(locKind === "river" && !!ownLines) && locKind !== "range" && !isWall && locKind !== "region" && locKind !== "sea" && locKind !== "shelf") { const p = api.project(dot.c[0], dot.c[1]); if (p[2] >= 0) { ownDotAt = p; addMark(locKind === "battle" ? "swords" : isPeak ? "peak" : ownSquare ? "square" : "dot", p[0], p[1], locKind === "battle" ? 9 : 7, locKind === "battle" ? 9 : 7); } }
+      if (showPoint && dot && !noDotWater && !(locKind === "river" && !!ownLines) && locKind !== "range" && !isWall && locKind !== "region" && locKind !== "sea" && locKind !== "shelf") { const p = api.project(dot.c[0], dot.c[1]); if (p[2] >= 0) { ownDotAt = p; addMark(locKind === "battle" ? "swords" : isPeak ? "peak" : ownSquare ? "square" : "dot", p[0], p[1], locKind === "battle" ? 9 : 7, locKind === "battle" ? 9 : 7); } }
       // ---- the names, in priority order ----
       if (ownLines && revealed) {   // the card's own river: its name on the line, at the first of several stretches that is clear
         const lines = ownLines.filter((l) => l && l.length > 1).sort((p1, p2) => p2.length - p1.length);   // the river's stretches, the longest first
@@ -1029,7 +1061,7 @@
       }
       const ownLabelAt = locLabelPt && locLabelPt.length ? locLabelPt[0] : isWall && locSpine ? locSpine[Math.floor(locSpine.length / 2)] : locArea && locArea.length ? (() => { const b = ringsBBox(locArea); return [wrapLon((b[0] + b[2]) / 2), (b[1] + b[3]) / 2]; })() : dot ? dot.c : targets.length ? targets[0].c : null;
       // a members window drawn on a past year with no seat names nothing of its own: its present-day keys are only the fallback and the frame (the Three Kingdoms' "China", 2026-10-29)
-      if (revealed && ownLabelAt && nm0 && !(locKind === "river" && !!ownLines) && !(memHist && !dot)) {
+      if (showPoint && revealed && ownLabelAt && nm0 && !(locKind === "river" && !!ownLines) && !(memHist && !dot)) {
         const p = api.project(ownLabelAt[0], ownLabelAt[1]);
         if (p[2] >= 0) {
           const beside = !!dot && !noDotWater && locKind !== "region" && locKind !== "range" && !isWall && locKind !== "sea" && locKind !== "shelf";
@@ -1365,8 +1397,22 @@
     function mountScope() {
       if (!sibOf || isWar || isGloss || host.querySelector(".mc-scope")) return;
       const el = document.createElement("div"); el.className = "mc-scope"; el.setAttribute("role", "group"); el.setAttribute("aria-label", "Places shown on this map");
-      el.innerHTML = '<button type="button" data-scope="card" title="Only this card\'s own place">Card</button><button type="button" data-scope="col" title="This card\'s place and the places you have studied in this collection">Collection</button>';
-      const paint = () => el.querySelectorAll("button").forEach((b) => { const on = b.dataset.scope === scopeNow(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+      el.innerHTML = '<button type="button" data-scope="card" title="Places named on this card">Card</button><button type="button" data-scope="col" title="This card\'s place and the places you have studied in this collection">Collection</button>';
+      const empty = pointMissing && !cardExtras.length && !ownOutlineWorth() && !waterName();
+      const notice = document.createElement("span");
+      if (empty) {
+        notice.className = "mc-no-places";
+        notice.textContent = "No matching places in the card text. Select Collection to see nearby locations.";
+        host.appendChild(notice);
+      }
+      const paint = () => {
+        el.querySelectorAll("button").forEach((b) => {
+          const on = b.dataset.scope === scopeNow();
+          b.classList.toggle("on", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        notice.hidden = scopeNow() !== "card";
+      };
       el.addEventListener("click", (e) => {
         const b = e.target.closest("[data-scope]"); if (!b) return; e.stopPropagation();
         if (b.dataset.scope === scope) return;

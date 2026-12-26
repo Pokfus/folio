@@ -1004,7 +1004,7 @@ the alias are the same string.
     gr-717  The siege of Tyre
     gr-718  The siege of Gaza
     gr-719  Alexander in Egypt
-    gr-720  The founding of Alexandria
+    gr-720  Bucephalus
     gr-721  The oracle of Ammon at Siwa
     gr-722  Battle of Gaugamela
     gr-723  The surrender of Babylon  — retitled from "The fall of Babylon" when the card was

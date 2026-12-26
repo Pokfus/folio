@@ -99,7 +99,8 @@ function joinCards({ terms, cards, reg, fold, pinned, noCardCoordinates = {} }) 
   const ids = {}, coords = {}, left = [];
   const byAnswer = new Map(), byLoc = new Map();
   for (const c of cards || []) {
-    const a = fold(strip(c.answerText || c.answer || "")); if (a) { if (!byAnswer.has(a)) byAnswer.set(a, []); byAnswer.get(a).push(c); }
+    // A nearby landmark (e.g. Thebes for Nebamun's lost tomb) locates only itself.
+    const a = fold(strip(c.answerText || c.answer || "")); if (a && !c.locator?.contextOnly) { if (!byAnswer.has(a)) byAnswer.set(a, []); byAnswer.get(a).push(c); }
     if (c.locator && c.locator.name) { const n = fold(c.locator.name); if (!byLoc.has(n)) byLoc.set(n, []); byLoc.get(n).push(c); }
   }
   for (const slug of Object.keys(terms).sort()) {

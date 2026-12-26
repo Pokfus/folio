@@ -643,7 +643,7 @@ These are the pairs to write deliberately differently:
 | subject | in Greece / Rome | here |
 |---|---|---|
 | Alexander in Egypt | `gr-719`, `gr-721` — the campaign, and an oracle that told a Macedonian he was a god | `eg-562`, `eg-563` — the arrival of a liberator from Persia, and a pharaoh crowned at Memphis |
-| Alexandria | `gr-720`, `gr-801`–`gr-804` — a Greek city, its Library and its Museum | `eg-564`, `eg-571` — a capital that governed Egypt and never quite belonged to it |
+| Alexandria | `gr-801`–`gr-804` — a Greek city, its Library and its Museum | `eg-564`, `eg-571` — a capital that governed Egypt and never quite belonged to it |
 | the Ptolemies | `gr-766`, `gr-767` — a Macedonian successor kingdom | `eg-565`, `eg-568` — a dynasty of pharaohs who built more surviving temple than any other |
 | Cleopatra VII | `gr-876` — the last Hellenistic monarch; `rm-384` — Antony's ally | `eg-603`, `eg-604` — the last pharaoh, and the first Ptolemy said to have learned Egyptian |
 | the annexation | `rm-388` — Rome acquires a province | `eg-607` — Egypt acquires an owner, and keeps its temples |
@@ -1416,7 +1416,7 @@ safe.
 
 ### Gods and religion — `eg-religion`
 
-    eg-661  Ancient Egyptian religion
+    eg-661  Ankh
     eg-662  Ancient Egyptian deities
     eg-663  Ra
     eg-664  Amun

@@ -402,6 +402,7 @@ all history/science/philosophy collections".
   Since 2026-12-13 it is **Card | Collection** (on request: "Card should only show the location or locations of that specific card … the all option
   is removed"): "Card" draws the card's own place(s) and no sibling (`sibFor` returns no dots, the card's own river terms kept); "Collection" is
   `locatorSiblings` as before. The old "All" (`locatorSiblingsAll`, every History, Science and Philosophy collection) is deleted.
+  Card also filters the locator’s pins and extra labels against the visible card text, including the legend, captions, tables and glossary aliases. Collection keeps the surrounding places and the collection’s home square. Map questions and war windows keep their own marks.
   **Card is the first-use default**. The switch saves the last choice in `folio.atlasWinScope` on this device.
   Only `col` opens on Collection. An absent, invalid or unreadable value opens on Card. Its box is ground no name may cover.
   `test-atlas-scope.js` guards it, and a person's role'd `also` places (`docs/map-cards.md`).

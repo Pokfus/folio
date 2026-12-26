@@ -25,7 +25,7 @@
         dot with Rome, Mutina, Pharsalus, Philippi, Actium and Tarsus; a 960px picture; the Roman Senate and both battles linked.
      rm-384 (Cleopatra VII): who shared her throne as a table; her line after her; Plutarch's Antony 27 on her charm; Met Antony in the number
         section; Pelusium, Rome, Tarsus and Actium as red dots round Alexandria; a 960px picture; truth, chronology and Ethiopia link nothing.
-     rm-387 (Battle of Actium): an Overview from Plutarch; the battle line as a table; Plutarch's Antony 66; the campaign's places as red
+     rm-387 (Battle of Actium): an Overview from Plutarch; the battle line as a table; Plutarch's Antony 66; only the places on the card as red
         dots; Ships and Result rows gone from the data section; a 960px picture; horse, treaty and water link nothing.
      rm-427 (Caligula): four years in power as a table; Suetonius's "monster" (Caligula 22); the reign from 18 March 37; Antium a plain red
         dot with Capri, Baiae, Lugdunum, the North Sea shore and Jerusalem; a 960px picture; the Roman Senate, Republic and Britain linked.
@@ -216,6 +216,8 @@ const srv = http.createServer((rq, rs) => {
   const freshPage = async () => {
     if (page) await page.close();
     page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+    // These checks include the authored surrounding places. Card-only filtering is covered in test-atlas-scope.
+    await page.addInitScript(() => localStorage.setItem("folio.atlasWinScope", "col"));
     page.on("pageerror", (e) => errs.push(e.message));
   };
   await freshPage();
@@ -526,7 +528,7 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const acm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
-  check("rm-387's map adds the campaign's places as red dots round Actium", ["Actium", "Patrae", "Corinth", "Brundisium", "Taenarum"].every((x) => acm.includes(x)), JSON.stringify(acm));
+  check("rm-387 names only Actium and Nicopolis", acm.sort().join("|") === "Actium|Nicopolis", JSON.stringify(acm));
 
   await open("rm-427");
   const Cg = await facts();
