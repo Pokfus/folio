@@ -21285,13 +21285,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhou_account_of_the_Shang": "c. 1046 – 771 BCE",
 "Shang_in_later_memory": "1046 BCE",
 "Sundo_(monk)": "fl. 372–375",
-"Imsin_Seogiseok": "552 or 612",
+"Imsin_Seogiseok": "552 or 612 CE",
 "Cholbon": "c. 37 BCE – 3 CE",
 "Dongmyeong_of_Goguryeo": "37–19 BCE, by tradition",
 "Taejo_of_Goguryeo": "r. 53–146, by tradition",
 "Goguryeo–Wei_War": "244–245",
 "Gwanggaeto_the_Great": "374–412",
-"Gwanggaeto_Stele": "414",
+"Gwanggaeto_Stele": "414 CE",
 "Jangsu_of_Goguryeo": "394–491",
 "Goguryeo_tombs": "c. 300–668",
 "Anak_Tomb_No._3": "357 CE",
@@ -21324,7 +21324,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bukhansan_Monument": "555 or 568",
 "Queen_Seondeok_of_Silla": "r. 632–647",
 "Cheomseongdae": "632–647",
-"Crowns_of_Silla": "c. 400–600",
+"Crowns_of_Silla": "c. 400–600 CE",
 "Hwangnyongsa": "553 – 1238 CE",
 "Jindeok_of_Silla": "reigned 647 – 654 CE",
 "Muyeol_of_Silla": "reigned 654 – 661 CE",
@@ -29107,7 +29107,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Wu_Liang_Shrine": ["Wu Family Shrines"],
 "Bianzhong": ["編鐘","pien-chung"],
 "Pipa": ["琵琶","p'i-p'a"],
-"Guqin": ["古琴","qin"],
+"Guqin": ["古琴"],
 "Kunqu": ["Kun Qu","Kun opera","昆曲","崑曲"],
 "Mei_Lanfang": ["Mei Lan-fang","梅蘭芳"],
 "Dingjun_Mountain_(film)": ["Dingjun Mountain"],
@@ -36589,7 +36589,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pavlov_(Břeclav_District)": ["Pavlov in Moravia","Pavlov, Moravia"],
 "Imjin_River": ["Imjingang"],
 "Krisa": ["Crisa","Crissa"],
-"Carnelian": ["cornelian"]
+"Carnelian": ["cornelian"],
+"Iapetus_(moon)": ["Iapetus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
