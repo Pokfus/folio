@@ -1480,6 +1480,8 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "gru-935": ["Lion_Gate"], // A rock in Siberia.
+    "in-804": ["Krishna"], // The river beside the stupa.
     Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
     Ainu_bark_cloth: ["Manchuria"],
     Altar_of_Victory: ["Greek_altar"],
