@@ -1478,6 +1478,16 @@
     "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda", "Council", "Wooden_wall_oracle"], "in-092": ["Oiran"],
     "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-096": ["Puranas"], "in-097": ["Symposium", "Jain_literature", "Historiē"], "in-098": ["Maya_civilisation"],
   };
+  // Per-entry exclusions for ambiguous museum, species, monument and ship names.
+  Object.assign(GLOSS_OFF_CARD, {
+    Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
+    Ainu_bark_cloth: ["Manchuria"],
+    Altar_of_Victory: ["Greek_altar"],
+    CSS_Alabama: ["Alabama"],
+    Cancelleria_Reliefs: ["Vatican_City"],
+    Charioteer_of_Delphi: ["Via_Sacra"],
+    Bombard: ["Turkey"]
+  });
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
     const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
