@@ -24975,6 +24975,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Huizi_(currency)": "Government issues from 1160",
 "Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
 "Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
+"Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

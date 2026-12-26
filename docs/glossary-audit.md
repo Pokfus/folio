@@ -283,6 +283,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2222 · Rock-carved Buddha Triad in Seosan through Sari.** 13 entries reviewed on both layouts, bringing the total to 567. Checked the two accounts of the Gyeongju tile’s manufacture and the evidence for diplomas issued during service. Retested the links for Buyeo, the Egyptian antiquities market and Mandatory Palestine. The Aurora museum date remains disputed.
 
+**1.2223 · Sarissa through Servant statue.** 13 entries reviewed on both layouts, bringing the total to 580. Matched Saturn to the Cassini view and compared Hatshepsut’s fragments with Wong’s study. Retested the servant statue after removing a link to the sense of touch.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 554 complete, two blocked and 16,170 screened only. Preserve previous evidence and assignments. Resume at object-014 with Rock-carved triad buddha in Seosan. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.

@@ -1509,6 +1509,7 @@
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
     "SS_Exodus": ["State_of_Palestine"],
+    "Servant_statue": ["Somatosensory_system"],
     Rings_of_Saturn: ["Equator"],
     Plaster: ["Paris"],
     Pensive_Bodhisattva: ["Somatosensory_system"],
