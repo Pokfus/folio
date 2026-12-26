@@ -50814,12 +50814,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          and there is no "Open card" chip (2026-12-15, on request: removed) */
       const said = [p.note ? '<span class="fx-pnote">' + esc(p.note) + "</span>" : "", rel ? esc(rel) : ""].filter(Boolean).join(" · ");
       if (said) head += '<p class="fx-info">' + said + "</p>";
+      const unnamed = (cls, pos = "") => '<span class="fx-n fx-still' + cls + '"' + pos + '><span class="fx-nm">other parent not named</span></span>';
       // parents
       const ps = parentsOf(x);
       let pr = "";
       if (ps.length) {
         const bio = ps.filter((e) => e.t !== "adopt"), adop = ps.filter((e) => e.t === "adopt");
         bio.forEach((e, i) => { if (i) pr += '<span class="fx-link' + (i === 1 && union(bio[0].a, e.a) && union(bio[0].a, e.a).kind === "married" ? " fx-wed" : "") + '"></span>'; pr += btn(e.a, e.t === "doubt" ? "fx-doubt" : "", e.t === "doubt" ? "in some accounts" : ""); });
+        if (bio.length === 1) pr += '<span class="fx-link"></span>' + unnamed("");
         adop.forEach((e) => { pr += '<span class="fx-gap"></span>' + btn(e.a, "fx-adopt", "adoptive"); });
       } else pr = '<span class="fx-empty">' + (P[x].grandparents ? "parents not named" : "no parents recorded") + "</span>";
       /* A NORMAL FAMILY TREE (2026-12-19, on request): one row holds the siblings on the LEFT, the focus, and its partners on the RIGHT;
@@ -50845,16 +50847,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (!(key in gi)) { gi[key] = groups.length; groups.push({ co, kids: [] }); }
         groups[gi[key]].kids.push(e);
       });
-      // the partners, right of the focus: each named other parent, then a married partner with no child together
-      const partners = groups.filter((gr) => gr.co.length === 1).map((gr) => ({ id: gr.co[0], kids: gr.kids }));
+      // Keep an unnamed co-parent on the same row, without inventing a person to navigate to.
+      const partners = groups.filter((gr) => gr.co.length <= 1).map((gr) => ({ id: gr.co[0], kids: gr.kids }));
       Object.keys(g.unions).forEach((k) => { const [a, b] = k.split("|"); if (a === x && !partners.some((q) => q.id === b)) partners.push({ id: b, kids: [] }); });
-      const own = groups.filter((gr) => gr.co.length !== 1);   // children with no other parent named, or with two
+      const own = groups.filter((gr) => gr.co.length > 1);   // two other parents
       const kidBtn = (e) => {
         const n2 = childrenOf(e.b).length + farOf(e.b).length;
         const sub = e.t === "adopt" ? "adopted" : (P[e.b].note || "");
         return btn(e.b, e.t === "adopt" ? "fx-adopt" : e.t === "doubt" ? "fx-doubt" : "", sub, { more: n2 ? n2 + (n2 > 1 ? " children" : " child") : "" });
       };
-      let ownHTML = own.map((gr) => '<div class="fx-g"><span class="fx-n fx-chip fx-still"><span class="fx-nm">' + esc(gr.co.length ? "with " + gr.co.map(nm).join(" and ") : "other parent not named") + '</span></span><div class="fx-kids">' + gr.kids.map(kidBtn).join("") + "</div></div>").join("");
+      let ownHTML = own.map((gr) => '<div class="fx-g"><span class="fx-n fx-chip fx-still"><span class="fx-nm">' + esc("with " + gr.co.map(nm).join(" and ")) + '</span></span><div class="fx-kids">' + gr.kids.map(kidBtn).join("") + "</div></div>").join("");
       const far = farOf(x);
       if (far.length) ownHTML += '<div class="fx-g fx-far"><span class="fx-n fx-chip fx-still"><span class="fx-nm">grandchildren, parents not named</span></span><div class="fx-kids">' + far.map((e) => btn(e.b, "fx-doubt", P[e.b].note || "")).join("") + "</div></div>";
       if (!ownHTML && !partners.some((q) => q.kids.length)) ownHTML = '<span class="fx-empty">no children recorded</span>';
@@ -50868,8 +50870,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the line it hangs from — under the partner, the focus, or left of it — not kept in its partner's column */
       let kidRow = ownHTML.indexOf("fx-empty") > 0 ? "" : ownHTML;
       partners.forEach((q, j) => {
-        const u = union(x, q.id);
-        grid += btn(q.id, "fx-sp" + (u && u.kind === "married" ? " fx-wed" : ""), u && u.note ? u.note : "", null).replace("<button ", "<button" + at(fc + 1 + j, 2) + " ");
+        const u = q.id && union(x, q.id);
+        grid += !q.id ? unnamed(" fx-sp", at(fc + 1 + j, 2)) : btn(q.id, "fx-sp" + (u && u.kind === "married" ? " fx-wed" : ""), u && u.note ? u.note : "", null).replace("<button ", "<button" + at(fc + 1 + j, 2) + " ");
         if (q.kids.length) kidRow += '<div class="fx-g fx-pg" data-of="' + j + '"><div class="fx-kids">' + q.kids.map(kidBtn).join("") + "</div></div>";
       });
       if (kidRow) grid += '<div class="fx-cell fx-kidrow"' + at(1, 3, fc + partners.length) + ">" + kidRow + "</div>";

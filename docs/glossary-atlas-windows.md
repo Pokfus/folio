@@ -34,7 +34,7 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
 * **Which terms**: the input file's 211 pins; a term whose tags make it a location (`locationClass` in the builder: the place tags,
   and the state/people tags when it joins a face; any event / person / thing tag excludes it) and that is the ANSWER of a card —
   or the name of a card's locator — whose `places` carry a registry row NAMED for it (tier 2); or whose such cards agree on one
-  locator coordinate within 25 km (tier 4). A city and the province of its name resolve to the city unless the slug says
+  locator coordinate within 25 km (tier 4). A `locator.contextOnly` point identifies a nearby place, so it cannot locate the answer term (Thebes for the lost tomb of Nebamun). A city and the province of its name resolve to the city unless the slug says
   `(state)`, `(province)`, `(region)`; anything else that disagrees is left out and listed (four today: Georgia (state), Grand
   Canal, Rhodes, Lomekwi 3).
 * `app.js`: `glossWindowSpec`, `glossWindowHTML`, `mountGlossAtlas`, `stopGlossAtlas` beside `glossPlaceId`; the popup's body gained

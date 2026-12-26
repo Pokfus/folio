@@ -16726,7 +16726,11 @@ window.GLOSSARY = {
 "Ancient_Egyptian_shipbuilding": "",
 "Glassmaking": "",
 "Totality_(eclipse)": "",
-"Tomb_of_Nebamun": ""
+"Tomb_of_Nebamun": "",
+"Aguada_Fénix": "",
+"Cassava": "",
+"Bucephalus": "",
+"Ankh": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24976,6 +24980,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
 "Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
 "Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
+"Aguada_Fénix": "c. 1050–700 BCE",
+"Bucephalus": "died 326 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29551,7 +29557,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seminole": ["Seminoles"],
 "Southern_United_States": ["American South"],
 "Spotted_Elk": ["Big Foot","Chief Big Foot"],
-"Squash_(plant)": ["squashes"],
+"Squash_(plant)": ["squashes","squash"],
 "Teosinte": ["teosintes"],
 "Wampanoag": ["Wampanoags"],
 "Brokerage_firm": ["brokerage house","brokerage houses","brokerage firms"],
@@ -36604,6 +36610,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tribunal_(Roman)": ["Roman tribunal","Roman tribunals"],
 "Triton_(moon)": ["Triton (moon)","Neptune’s moon Triton"],
 "Uranus_(planet)": ["Uranus (planet)","planet Uranus"],
+"Aguada_Fénix": ["Aguada Fenix"],
+"Cassava": ["manioc","yuca","Manihot esculenta"],
+"Bucephalus": ["Bucephalas","Boukephalas"],
+"Ankh": ["ankhs","ankh sign"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53694,7 +53704,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Glassmaking": ["practice","technology","craft"],
 "Totality_(eclipse)": ["concept","science","astronomy","eclipses","moon","sun"],
 "Shang_Yang": ["person","history","politics","law","china","qin"],
-"Tomb_of_Nebamun": ["building","history","egypt","new kingdom","daily life","art"]
+"Tomb_of_Nebamun": ["building","history","egypt","new kingdom","daily life","art"],
+"Aguada_Fénix": ["site","archaeology","history","mesoamerica"],
+"Cassava": ["plant","agriculture","food","south america"],
+"Bucephalus": ["animal","history","greece","warfare"],
+"Ankh": ["symbol","religion","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
@@ -53775,7 +53789,7 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Kisegawa": "Kisegawa",
 "Tatehana": "Tatehana",
 "Mixis": "Mixis",
-"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan",
+"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan"
 });
 
 /* ============================================================================

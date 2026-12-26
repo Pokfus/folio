@@ -76,6 +76,17 @@ const srv = http.createServer((rq, rs) => {
   await page.click(".card-loc .mc-scope [data-scope=card]");
   await up("rm-008"); await page.waitForTimeout(800);
   check("the next window remembers Card", (await state()).scope.join() === "card*,col");
+  check("Card leaves out the collection home square even after zooming out", await page.evaluate(() =>
+    !document.querySelector(".card-loc .map-card")._folioMap.boxes().marks.some((m) => m.kind === "home")));
+  await up("gr-144");
+  const alphabet = await state();
+  check("Card excludes unmentioned pins even when authored on the locator itself", !alphabet.names.includes("Tyre") && !alphabet.names.includes("Byblos") && alphabet.names.includes("Methone"), JSON.stringify(alphabet));
+  await up("rm-387");
+  const actium = await state();
+  check("Actium shows just the battle and Nicopolis", actium.names.sort().join("|") === "Actium|Nicopolis" && actium.marks === 2, JSON.stringify(actium));
+  await up("gr-946");
+  const achilles = await state();
+  check("Achilles has one marker at Troy and a Black Sea label", achilles.names.sort().join("|") === "Black Sea|Troy" && achilles.marks === 1, JSON.stringify(achilles));
   await up("wh-380");
   const d = await state();
   check("a person's window names the birth and the death places", d.names.indexOf("Lumbini") >= 0 && d.names.indexOf("Kushinagar") >= 0, d.names.join(", "));
@@ -106,7 +117,11 @@ const srv = http.createServer((rq, rs) => {
   // FULL SCREEN (2026-12-15): the column's last button fills the screen; an X top right closes it; Escape closes too
   const fs0 = await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"), b = h.querySelector(".mc-zoom .mc-full-btn"), x = h.querySelector(".mc-full-x"); return { btn: !!b && b === h.querySelector(".mc-zoom").lastElementChild, xHidden: !!x && x.hidden }; });
   check("a card window has a full-screen button, the last of its column, and the X hidden", fs0.btn && fs0.xHidden, JSON.stringify(fs0));
-  await page.click(".card-loc .mc-full-btn"); await page.waitForTimeout(1200);
+  await page.click(".card-loc .mc-full-btn");
+  await page.waitForFunction(() => {
+    const h = document.querySelector(".map-card.mc-full");
+    return h && Math.abs(h.getBoundingClientRect().width - innerWidth) < 2;
+  }, null, { timeout: 10000 }).catch(() => {});
   const fs1 = await page.evaluate(() => { const h = document.querySelector(".map-card.mc-full"); if (!h) return null; const r = h.getBoundingClientRect(), cv = h.querySelector(".mc-canvas").getBoundingClientRect(), x = h.querySelector(".mc-full-x"), xr = x.getBoundingClientRect(); return { w: r.width, h: r.height, cvH: cv.height, vw: innerWidth, vh: innerHeight, x: !x.hidden, xRight: innerWidth - xr.right, xTop: xr.top, btnShown: getComputedStyle(h.querySelector(".mc-full-btn")).display !== "none", scroll: getComputedStyle(document.documentElement).overflow, scopeOn: h.querySelector(".mc-scope button.on").dataset.scope }; });
   check("full screen fills the viewport with the map", !!fs1 && Math.abs(fs1.w - fs1.vw) < 2 && Math.abs(fs1.h - fs1.vh) < 2 && fs1.cvH > fs1.vh * 0.9, JSON.stringify(fs1));
   check("…with the X in the top right and the full-screen button gone", !!fs1 && fs1.x && fs1.xRight < 20 && fs1.xTop < 20 && !fs1.btnShown, JSON.stringify(fs1));
