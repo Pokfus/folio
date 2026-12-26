@@ -18729,7 +18729,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Inca_Empire": "c. 1438 – 1533 CE",
 "Machu_Picchu": "c. 1420 – 1532 CE",
 "Quipu": "c. 850 – 1950 CE",
-"Inca_road_system": "c. 1400 – 1533 CE",
+"Inca_road_system": "Inca expansion, c. 1400 – 1533 CE",
 "Renaissance": "c. 1300 – c. 1600",
 "Italian_city-states": "c. 1100",
 "House_of_Medici": "1434 – 1737",

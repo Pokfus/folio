@@ -24571,62 +24571,288 @@
   },
   "Gusuku": {
     "reviewedOn": "2026-12-26",
-    "digest": "56511af3f6c0a1fe7c21",
+    "digest": "38232c0eef7174025e19",
     "cardDigest": "474fa862a1223ace0fc3",
-    "status": "research",
-    "notes": "The sources address fortresses and Shuri’s reconstruction. Separate the rise of the local centres from later masonry phases. Check the number of castles within the serial UNESCO property against jp-915. No single site represents the class."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared jp-915, the park, Smits and the Katsuren history. Restricted the sequence of timber and stone to one castle and distinguished royal Shuri. A single palace photograph or point would privilege one of the several centres represented by UNESCO 972. No paired image. Checked the generic article.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "56511af3f6c0a1fe7c21",
+        "cardDigest": "474fa862a1223ace0fc3",
+        "status": "research",
+        "notes": "The sources address fortresses and Shuri’s reconstruction. Separate the rise of the local centres from later masonry phases. Check the number of castles within the serial UNESCO property against jp-915. No single site represents the class."
+      }
+    ]
   },
   "Gyeyang_District": {
     "reviewedOn": "2026-12-26",
-    "digest": "7547d37d393232e0e63d",
+    "digest": "47a109deef826b64c4f1",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The Korean entry identifies a Three Kingdoms stone fortress. Check the peak’s elevation and comparison area independently of the changing boundaries of Incheon. Confirm the wooden documents’ contexts against Bonghwang-dong."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Disambiguated the Korean kingdoms from the Chinese period. Compared the city’s merger and subdivision dates with the academy’s four field seasons and Oh’s table. Distinguished the district from the inscribed finds at Bonghwang-dong. Confirmed the article.",
+    "issues": [
+      "Find a district boundary for the modern unit. The fortress would be a misleading centre or sole illustration of the municipality."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7547d37d393232e0e63d",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The Korean entry identifies a Three Kingdoms stone fortress. Check the peak’s elevation and comparison area independently of the changing boundaries of Incheon. Confirm the wooden documents’ contexts against Bonghwang-dong."
+      }
+    ]
   },
   "Hall_of_the_Bulls": {
     "reviewedOn": "2026-12-26",
-    "digest": "fcb7ad200ba16c2a5684",
+    "digest": "fa42ca5e99f775e5429f",
     "cardDigest": "c7bab1fb9d17ca6634ad",
-    "status": "research",
-    "notes": "Separate the dated visits, relative order of paintings and modern facsimile. Verify which image art-016 illustrates. The replica stands outside the cave. A cave-mouth pin would be misleading for the chamber."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "blocked",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "blocked",
+    "related": "ok",
+    "notes": "Compared the art account with Bertamini and Blakemore’s description of Lascaux II. Confirmed Elke Wetzig’s CC BY-SA 4.0 photo and art-016 show the copy. A surface point for the cave or the visitor attraction cannot locate the painted chamber. No direct article.",
+    "issues": [
+      "Reconcile the date heading shared with art-016 against direct chronological evidence. Both ministry pages returned script redirects. A date for a visit to Lascaux cannot date a particular bull."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "fcb7ad200ba16c2a5684",
+        "cardDigest": "c7bab1fb9d17ca6634ad",
+        "status": "research",
+        "notes": "Separate the dated visits, relative order of paintings and modern facsimile. Verify which image art-016 illustrates. The replica stands outside the cave. A cave-mouth pin would be misleading for the chamber."
+      }
+    ]
   },
   "Hanging_Gardens_of_Babylon": {
     "reviewedOn": "2026-12-26",
-    "digest": "c63be6a56b6769cddde8",
+    "digest": "5fd4ca10cab095735477",
     "cardDigest": "0980d50c37e4fb72ba5f",
-    "status": "research",
-    "notes": "The accounts differ on patronage. Diodorus returned 503. The Nineveh proposal needs a direct scholarly citation. The wh-288 Babylon point assumes an identification the text disputes. Withdrew the fallback at 44.421° E, 32.542° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Read Dalley’s published extract and Alberge’s account of her proposal alongside Strabo and Josephus. Dropped the failed Diodorus link. Confirmed the alternate article and public domain Kircher print on wh-288. The caption identifies a seventeenth-century reconstruction. No map because the identification remains disputed.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c63be6a56b6769cddde8",
+        "cardDigest": "0980d50c37e4fb72ba5f",
+        "status": "research",
+        "notes": "The accounts differ on patronage. Diodorus returned 503. The Nineveh proposal needs a direct scholarly citation. The wh-288 Babylon point assumes an identification the text disputes. Withdrew the fallback at 44.421° E, 32.542° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Harbour_of_Theodosius": {
     "reviewedOn": "2026-12-26",
-    "digest": "f17000c32111a90a59a3",
+    "digest": "c6950a67197373251553",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The Yenikapı account dates the rescue campaign to 2004–13. Check the number of vessels and date range against the project catalogue. Distinguish the older port hypothesis from the changing shoreline."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared van Millingen’s alternative name with the reconstruction of the earlier harbour in the YK20 study. Dates cover the wreck assemblage. No dedicated article or cleared wreck photograph.",
+    "issues": [
+      "Check the excavated harbour against a reconstructed Byzantine shoreline. A modern station pin cannot represent the bay."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f17000c32111a90a59a3",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The Yenikapı account dates the rescue campaign to 2004–13. Check the number of vessels and date range against the project catalogue. Distinguish the older port hypothesis from the changing shoreline."
+      }
+    ]
   },
   "Heroon_of_Aeneas": {
     "reviewedOn": "2026-12-26",
-    "digest": "2a9cc9e66c4435600a14",
+    "digest": "5873389714cf29f6062f",
     "cardDigest": null,
-    "status": "research",
-    "notes": "All three links require alternate retrieval (403, 503, 503). Verify the tomb and later conversion against the Lavinium plan. Separate the attribution to Aeneas from the location of the mound in Dionysius. Compare Thirteen Altars."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Recovered the municipal account and Dionysius 1.64.5 on ToposText. Dropped the precise distance and unsupported list of rival cities. Distinguished a literary identification from the physical change to the mound. No direct article.",
+    "issues": [
+      "Verify the tomb footprint on a plan of Lavinium relative to the altars. Check permission for a view distinguishing the two phases."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2a9cc9e66c4435600a14",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "All three links require alternate retrieval (403, 503, 503). Verify the tomb and later conversion against the Lavinium plan. Separate the attribution to Aeneas from the location of the mound in Dionysius. Compare Thirteen Altars."
+      }
+    ]
   },
   "Huanbei": {
     "reviewedOn": "2026-12-26",
-    "digest": "19073d8470e7b64df277",
+    "digest": "5f74cd4a23cab8a47ffd",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The survey names Huanbei for its position north of the river. Compare the enclosure measurement with the built area, the broad Middle Shang phase with the proposed short occupation and the capital identification with Yinxu."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared the survey article with He Yuling’s reported estimate and the UNESCO 1114 protective zones map. Distinguished enclosure area from built area and Huanbei from Xibeigang. The article identifies the city.",
+    "issues": [
+      "Confirm the extent on an independent plan of the perimeter walls. The conservation polygon is not the wall line. Locate a cleared survey view."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "19073d8470e7b64df277",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The survey names Huanbei for its position north of the river. Compare the enclosure measurement with the built area, the broad Middle Shang phase with the proposed short occupation and the capital identification with Yinxu."
+      }
+    ]
   },
   "Inca_road_system": {
     "reviewedOn": "2026-12-26",
-    "digest": "b232f443b37a867d49e9",
+    "digest": "5ac2cac06e30841b2db9",
     "cardDigest": "a1d41f5e2086ec2d0316",
-    "status": "research",
-    "notes": "The third download did not yield a readable copy. Reconcile wh-616 with the road system’s dates and pre-Inca components. Distinguish total network estimates from the lengths inscribed in 2014. Avoid a point at Cusco."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "ok",
+    "imageChange": "kept",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared wh-616, the Andes network and UNESCO’s 273 selected components. The heading covers imperial expansion. The CC BY-SA 4.0 picture identifies the Cuntisuyu stretch. A single point or one historical boundary would misrepresent this network. Confirmed the article.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b232f443b37a867d49e9",
+        "cardDigest": "a1d41f5e2086ec2d0316",
+        "status": "research",
+        "notes": "The third download did not yield a readable copy. Reconcile wh-616 with the road system’s dates and pre-Inca components. Distinguish total network estimates from the lengths inscribed in 2014. Avoid a point at Cusco."
+      }
+    ]
   },
   "Jinsha_site": {
     "reviewedOn": "2026-12-26",
