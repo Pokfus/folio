@@ -27275,43 +27275,188 @@
   },
   "Vasiliki": {
     "reviewedOn": "2026-12-26",
-    "digest": "c0f30de7d43dd83031b0",
+    "digest": "39e03d6adadd2a810100",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Rutter records the original House on the Hilltop reconstruction. Verify the two-building revision and distinguish the illustrated jug’s museum date from that of the fires. Check Vasiliki ware, the settlement and the modern village separately."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Rutter’s revised plan with the Met’s account of firing. Zde’s photograph shows a different jug in Heraklion. Retained its own date. No link to the disambiguation page.",
+    "issues": [
+      "Check the Bronze Age site against a survey of the isthmus before framing, distinct from the present village."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c0f30de7d43dd83031b0",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Rutter records the original House on the Hilltop reconstruction. Verify the two-building revision and distinguish the illustrated jug’s museum date from that of the fires. Check Vasiliki ware, the settlement and the modern village separately."
+      }
+    ]
   },
   "Wadi_Digla": {
     "reviewedOn": "2026-12-26",
-    "digest": "bdb5374a66324685b365",
+    "digest": "8b857104051f4d979b31",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Second address returned 503. Check the cemetery’s own excavation seasons within the longer Maadi campaign. Verify phase correlations and burial goods against the grave catalogue. Distinguish the cemetery from the whole desert valley."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked Tristant and Midant-Reynes on grave WD38 against Stevenson’s open manuscript. Omitted the regional excavation dates as a proxy for cemetery seasons. No cleared illustration of this cemetery.",
+    "issues": [
+      "Verify the cemetery’s position within the valley and its limits against the Maadi excavation plans."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bdb5374a66324685b365",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Second address returned 503. Check the cemetery’s own excavation seasons within the longer Maadi campaign. Verify phase correlations and burial goods against the grave catalogue. Distinguish the cemetery from the whole desert valley."
+      }
+    ]
   },
   "Wanggeom-seong": {
     "reviewedOn": "2026-12-26",
-    "digest": "17389897b74f8086b26f",
+    "digest": "851986473ba7fe710c12",
     "cardDigest": "05faaa5cc2ce11afc0e8",
-    "status": "research",
-    "notes": "The register study identifies households in Chuyuan year four, later than the conquest of 108 BCE. Separate the Shiji wording from inferences based on Lelang finds and ko-059. A modern view of Pyongyang cannot establish the capital’s position."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the Shiji quotation with de Benedittis and Park’s Chuyuan register, ko-059 and Lelang. Stanley’s city photograph illustrates modern geography only.",
+    "issues": [
+      "Verify the capital hypothesis against excavated defences. Keep the Lelang administrative evidence separate when choosing the historical layer."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "17389897b74f8086b26f",
+        "cardDigest": "05faaa5cc2ce11afc0e8",
+        "status": "research",
+        "notes": "The register study identifies households in Chuyuan year four, later than the conquest of 108 BCE. Separate the Shiji wording from inferences based on Lelang finds and ko-059. A modern view of Pyongyang cannot establish the capital’s position."
+      }
+    ]
   },
   "Wilusa": {
     "reviewedOn": "2026-12-26",
-    "digest": "e9abad7e309e92d07076",
+    "digest": "0c27625d4cf095a204a4",
     "cardDigest": "efd679bac32200779e23",
-    "status": "research",
-    "notes": "Both studies discuss the Alaksandu treaty. Verify the date of the later correspondence and the arguments beyond similarity to Ilios. Compare gr-106 and the drawing’s alt text. A point at Troy assumes the disputed identification of a whole territory. Withdrew the fallback at 26.239° E, 39.958° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Hawkins’s geographical argument with Hope Simpson, Mesihović’s treaty date and Schürr’s critique. Tolman’s public domain plan shows a proposed site. Kept gr-106’s Troy proxy suppressed.",
+    "issues": [
+      "Check the range of textual attestations and regional boundaries before using a historical layer. The treaty does not fix a pin at Troy."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e9abad7e309e92d07076",
+        "cardDigest": "efd679bac32200779e23",
+        "status": "research",
+        "notes": "Both studies discuss the Alaksandu treaty. Verify the date of the later correspondence and the arguments beyond similarity to Ilios. Compare gr-106 and the drawing’s alt text. A point at Troy assumes the disputed identification of a whole territory. Withdrew the fallback at 26.239° E, 39.958° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Wu_Liang_Shrine": {
     "reviewedOn": "2026-12-26",
-    "digest": "f04bc73eff3c98f207ae",
+    "digest": "bb77ca498d77c0fbe49f",
     "cardDigest": "d41a5f0f63ebe823ebf6",
-    "status": "research",
-    "notes": "The account ties Huang Yi’s claim to 1786. Distinguish inscription, death and carving dates. Review the reconstructed order of the slabs and the attribution to Wu Liang. Check the shrine complex independently of cnh-966’s Jiaxiang point. Withdrew the fallback at 116.342° E, 35.408° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the Princeton reconstruction, Academia Sinica’s west wall and the Met rubbing on cnh-966. Caption limits the attribution to the complex. Confirmed the wider family article. The county point remains suppressed.",
+    "issues": [
+      "Tie the chamber to a surveyed plan of the cemetery before framing. Check the original arrangement and disputed attribution independently of the date of the inscription."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f04bc73eff3c98f207ae",
+        "cardDigest": "d41a5f0f63ebe823ebf6",
+        "status": "research",
+        "notes": "The account ties Huang Yi’s claim to 1786. Distinguish inscription, death and carving dates. Review the reconstructed order of the slabs and the attribution to Wu Liang. Check the shrine complex independently of cnh-966’s Jiaxiang point. Withdrew the fallback at 116.342° E, 35.408° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   }
 }
