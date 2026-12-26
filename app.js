@@ -1484,6 +1484,7 @@
     Ainu_bark_cloth: ["Manchuria"],
     Altar_of_Victory: ["Greek_altar"],
     CSS_Alabama: ["Alabama"],
+    Chinese_gold_yuan: ["Yuan_dynasty"],
     Cancelleria_Reliefs: ["Vatican_City"],
     Charioteer_of_Delphi: ["Via_Sacra"],
     Bombard: ["Turkey"]

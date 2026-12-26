@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2197 · ongoing.** All 16,726 live terms screened. **242 fully reviewed (1.447%)**, including one new term, 2 partially investigated (0.012%), 16,482 screened only (98.541%). Of the 16,484 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
+**26 December 2026 · Folio 1.2198 · ongoing.** All 16,726 live terms screened. **254 fully reviewed (1.519%)**, including one new term, 2 partially investigated (0.012%), 16,470 screened only (98.469%). Of the 16,472 unfinished terms, two belong to archaeology 001. All 38 in that batch have had individual reviews, 36 signed off and two blocked on geography.
 
 ## Resume here
 
-**object-002** has 39 of 39 complete. **object-003** has 39 of 39 complete. **object-004** has 39 of 39 complete. **object-005** has 39 of 39 complete. The 23 marker findings in these four batches have been addressed. Continue at object-006. All 39 of object-001 remain complete, including Sestertius. Jeongok-ri in archaeology 008 and Pompeion in archaeology 002 retain their early reviews. Prioritise known contradictions. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
+**object-006** has 12 of 39 complete. **object-007** has 0 of 39 complete. **object-008** has 0 of 39 complete. **object-009** has 0 of 39 complete. Continue at object-006 with Cippus of Horus. Objects 001–005 are complete. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -36,14 +36,14 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2197 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2198 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,726 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,697 / 7,027 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,704 / 7,020 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,443 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 257 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,022 / 12,704 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 16,431 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 269 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,032 / 12,694 |
 | With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,960 / 13,766 |
 | Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,859 / 0 / 1,101 |
 | Both image and window | 1,212 | 1,213 | 1,230 |
@@ -53,7 +53,7 @@ The baseline is the complete data at `716a53aaa`, inventoried before editing in 
 | Possible missing sentence markers | 556 | 554 | 504 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,168 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,237 / 1,940 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,237 / 1,941 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
@@ -61,7 +61,7 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Discovery.** Of 13,782 cards, 13,477 have a literal case-folded answer match, 305 lack one and 61 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,087 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 212 terms share a claimed surface, 221 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,258 terms. A further check flags 866 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
 * **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 504 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. These heuristics miss ancient dates and may compare an event with a lifespan. 146 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 804, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 3,009 under a conservative first-tag test.
+* **Atlas and images.** 820 place candidates lacked a window, now 804, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 23. Strong visual subjects without pictures went from 3,155 to 2,999 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -204,9 +204,15 @@ Started at merged #1242 (`f9b6438ac`). The live comparison reproduced 16,726 ter
 
 **Integration checks.** The non-browser job on [#1242](https://github.com/Pokfus/folio/actions/runs/51866444352) passed. The frame gate, phone job and all seven browser shards failed there. The recorded frame discrepancy was 802 × 637 against 796 × 647 with an eight-pixel tolerance. Keep the upstream failures separate from this branch’s results. Local glossary page, book rules, image, source, window, discovery, era and deck glossary runs passed. The full Atlas performance run timed out at 650 seconds in fixed views on SwiftShader. The 154 registry checks, card face generation and place checks passed. Split, Wikipedia, question, documentation, plan, standards, date citation, number and size checks passed. Comparing the style report against #1242 caught new number, percentage and era warnings on five entries. Corrected these and repeated both reader layouts. No new style findings remain. The Atlas study suite passed 146 of 147 checks. The search for “hills” returned mountain ranges ahead of the expected result, also reproduced on an isolated copy of #1242. The admin editor timed out waiting for `#admin-edit-fab` at line 163, also seen in the upstream logs. Kept the existing Atlas baselines. See [#1243](https://github.com/Pokfus/folio/pull/1243) for hosted checks.
 
+### Objects 006–009
+
+Started at merged #1243 (`a3d908485`). A fresh comparison reproduced 16,726 terms, 242 complete, two blocked, 16,482 screened only, 438 batches and no drift. All 156 assignments started screened only. The first link checks covered 101, 101, 113 and 107 addresses respectively. GETs revealed both temporary failures and catalogue pages that required opening the underlying texts.
+
+**1.2198 · Chinese crossbow through Cilium.** Twelve individual reviews, ten new images. Kept the two omissions and source-specific findings in the individual records. Each entry passed search, Enter, citation navigation, scrolling, width and map checks in Chromium at 1280 and 390 pixels with light and dark preferences respectively. Tested image decoding, enlargement and Escape where illustrated. Used the smaller chlorophyll rendition after the original failed in Chromium. Removed a dynasty link from silver yuan and a sensory link from Chintz. Verified the credits and matched Miyazaki’s English title and descending pagination on J-STAGE. The Crossref runs on Chinese crossbow, Chitin, Chojo Daejanggyeong, Chromatin and Cilium showed no remaining mismatch among checkable works.
+
 #### Continuation prompt
 
-> Continue the Folio glossary audit from the latest merged register and inspect open changes including #1243. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md, then run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 242 complete, two blocked and 16,482 screened only after #1243. Reconcile any drift and preserve earlier reviews and batch assignments. Begin the next substantial group at `object-006` with Chinese crossbow, Chinese gold yuan and Chintz, then work through 007–009. Each has 39 screened-only entries. None of the 156 currently triggers the sentence-marker screen. Inspect each individually. Use exactly five sentences and 100–120 rendered words, with at least two verified works and sentence-level notes. Inspect the sources, media rights and appearance, aliases, related cards, automatic links, dates, Wikipedia and Atlas individually. Test desktop and phone readers, record evidence, regenerate the register and handover and validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave and keep them blocked until the discrepancies are resolved. Follow the version, changelog and PR rules. Do not merge.
+> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 254 complete, two blocked and 16,470 screened only. Preserve previous evidence and assignments. Resume at object-006 with Cippus of Horus. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
 
 
 ### Pilot validation
