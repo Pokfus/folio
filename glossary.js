@@ -24973,7 +24973,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fabi_(currency)": "Introduced in November 1935",
 "HMS_Royal_Oak_(08)": "Sunk on 14 October 1939",
 "Huizi_(currency)": "Government issues from 1160",
-"Raising_the_Flag_on_Iwo_Jima": "23 February 1945"
+"Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
+"Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -53768,7 +53769,8 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Ikenobō_Senkō_II": "Ikenobō Senkō II",
 "Kisegawa": "Kisegawa",
 "Tatehana": "Tatehana",
-"Mixis": "Mixis"
+"Mixis": "Mixis",
+"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan",
 });
 
 /* ============================================================================
