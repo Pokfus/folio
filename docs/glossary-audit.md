@@ -247,6 +247,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2210 · Iron pillar of Delhi through K-ration.** 13 reviews brought the total to 411. Checked the Delhi inscription against Fleet’s translation and the phosphate account against the corrosion study. The Korean annals corroborate the guards’ relay. Webb follows a halo orbit. Checked all 13 in search on desktop and phone, including 11 images. The two omissions are documented individually.
 
+**1.2211 · Ka statue through Kritios Boy.** 13 reviews brought the total to 424. Both widths passed, including searches for the two cards sharing the Kritios Boy. The portal for the Kraak thesis gave only a shell. Used both V&A records. The scene of Ramesses swinging a sword appears in Sabbahy’s chapter rather than the chapter previously cited.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 398 complete, two blocked and 16,326 screened only. Preserve previous evidence and assignments. Resume at object-010 with Iron pillar of Delhi. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
