@@ -413,6 +413,12 @@ Glossary page (38), image (44), sources (77), book links (17), deck glossary (22
 
 **Reconciliation at 1.2274.** Integrated #1250 from main at `0833e09e5`. The only conflict was the release version. Kept the expanded What share? pool and both changelog entries. The glossary register, review evidence and batch assignments are unchanged.
 
+### Archaeology 002–005 · further investigations from 34909437f
+
+**Map checks.** Compared the live register and all 115 open histories before editing. The first four still need survey control. At Amaravati the round masonry enclosure is roughly 165 m from in-804. At Anak the periodic reports give a property reference and disagree over its area. The metallurgy paper’s abstract gives no tie between the Longtou terraces and either point. At Mirgissa the DARMC location is near islands, consistent with Hesse’s account, but the lake obscures the original terrain. See the individual records for competing positions and sources.
+
+Imagery references in this pass give zoom, row and column in [Esri World Imagery](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer), appended to `/tile/` in that order. Pixel positions use the upper left of a 256-pixel Web Mercator tile. These are visual checks on proposed locations. They supply neither a surveyed identity nor permission to reproduce the imagery.
+
 #### Continuation prompt
 
 > Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 901 complete, 117 blocked, zero in research and 15,712 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 115 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
