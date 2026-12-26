@@ -1507,6 +1507,7 @@
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
     Lung: ["Air_sac"],
+    Minoan_road: ["Royal_Road"], // The route at Knossos predates the Persian highway.
     Onion_dome: ["Alexander_Pushkin"],
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],

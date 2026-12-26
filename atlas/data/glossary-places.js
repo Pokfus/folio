@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"180b154198e7837b","counts":{"terms":1859,"points":1623,"countries":236,"windows":2958,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a05336385562f7ce","counts":{"terms":1858,"points":1622,"countries":236,"windows":2956,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1389,7 +1389,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"180b154198e7837b","counts":
 "Saga_Prefecture":"pl:q160420",
 "Sagami_River":"pl:q612253",
 "Sahara":"reg:1159104337",
-"Saint-Acheul":"pl:q670003",
 "Saint-Pierre,_Saint_Pierre_and_Miquelon":"pl:q185678",
 "Saint_Barthélemy":"adm0:blm",
 "Saint_George's":"city:1159150447",
@@ -3473,7 +3472,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"180b154198e7837b","counts":
 "Minnesota":[-93.364,46.059,"admin1","adm1:usa:us-mn",0,11.67,-97.229,43.5,-89.582,49.369],
 "Minoan_Kythera":[22.998,36.258,"coord",0,0,0],
 "Minoan_palace":[24.91,35.21,"coord",0,0,0],
-"Minoan_road":[24.91,35.21,"coord",0,0,0],
 "Minoan_water_management":[24.91,35.21,"coord",0,0,0],
 "Minsk":[27.565,53.902,"capital",0,0,0],
 "Mireuksa":[126.954,35.944,"coord",0,0,0],
@@ -4074,7 +4072,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"180b154198e7837b","counts":
 "Saguntum":[-0.278,39.68,"coord",0,0,0],
 "Sahara":[24.36,20.231,"region",0,0,0],
 "Sahul":[142.5,-9.833,"coord",0,0,0],
-"Saint-Acheul":[2.164,50.191,"town",0,0,0],
 "Saint-Pierre,_Saint_Pierre_and_Miquelon":[-56.178,46.778,"town",0,0,0],
 "Saint_Barthélemy":[-62.83,17.9,"country","adm0:blm",0,40,-62.87,17.88,-62.79,17.93],
 "Saint_Basil's_Cathedral":[37.614,55.754,"coord",0,0,0],
