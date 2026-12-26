@@ -21773,9 +21773,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer.",
+    "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin.",
     "issues": [
       "The 1882 survey establishes the relative position. Confirm the modern in-804 point against a georeferenced plan of N-AP-54 before signing off."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b853353d9cc8b2f2083f",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer.",
+        "issues": [
+          "The 1882 survey establishes the relative position. Confirm the modern in-804 point against a georeferenced plan of N-AP-54 before signing off."
+        ]
+      }
     ]
   },
   "Anak_Tomb_No._3": {
@@ -21800,9 +21829,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Jang explains the position over a guard and the rival readings. Hwang reproduces the portrait and counts 68 characters. The nomination for property 1091, p. 17, calls the sitter a king. The date belongs to the text. Compared ko-121, ko-122 and Goguryeo tombs. Reused the public-domain mural with neutral caption. Commons dates the image circa 371, so it supplies no chronology. Removed the Anak town fallback (125.4861 E, 38.5117 N).",
+    "notes": "Jang explains the position over a guard and the rival readings. Hwang reproduces the portrait and counts 68 characters. The nomination for property 1091, p. 17, calls the sitter a king. The date belongs to the text. Compared ko-121, ko-122 and Goguryeo tombs. Reused the public-domain mural with neutral caption. Commons dates the image circa 371, so it supplies no chronology. Removed the Anak town fallback (125.4861 E, 38.5117 N). Follow-up. Inspected the graticule and scale on https://whc.unesco.org/document/104773 p. 14. Tomb 3 has its own 5.2 ha preservation area southwest of the other pair, whose 400 m separation is stated separately. The printed coordinates repeat the nomination. This regional map is not independent confirmation of the chamber.",
     "issues": [
       "Nomination p. 14 and https://whc.unesco.org/en/list/1091/maps/ component 012 give 125°30′27″ E, 38°26′25″ N. The tomb article and image metadata are about 1 km north. Obtain a survey tying the chamber to the property."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2a75e218b2aa980c5408",
+        "cardDigest": "b91bfce9b66993bae305",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Jang explains the position over a guard and the rival readings. Hwang reproduces the portrait and counts 68 characters. The nomination for property 1091, p. 17, calls the sitter a king. The date belongs to the text. Compared ko-121, ko-122 and Goguryeo tombs. Reused the public-domain mural with neutral caption. Commons dates the image circa 371, so it supplies no chronology. Removed the Anak town fallback (125.4861 E, 38.5117 N).",
+        "issues": [
+          "Nomination p. 14 and https://whc.unesco.org/en/list/1091/maps/ component 012 give 125°30′27″ E, 38°26′25″ N. The tomb article and image metadata are about 1 km north. Obtain a survey tying the chamber to the property."
+        ]
+      }
     ]
   },
   "Ancient_Tombs_at_Longtou_Mountain": {
@@ -21827,9 +21885,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister.",
+    "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister. Follow-up. E0064602 describes terraces along roughly 200 m of slope east of the princess’s tomb, with two or three graves per terrace. The candidate positions differ by several kilometres, too much to attribute to selecting different terraces in that account. The terrace description does not establish a modern datum.",
     "issues": [
       "The English article gives 129.244 E, 42.734 N and the Chinese article 129.209 E, 42.682 N. Resolve the burial groups against the excavation plan and locate a cleared illustration of the correct tomb."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "29b99b20767d3d5676aa",
+        "cardDigest": "3df309465130fbed8355",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister.",
+        "issues": [
+          "The English article gives 129.244 E, 42.734 N and the Chinese article 129.209 E, 42.682 N. Resolve the burial groups against the excavation plan and locate a cleared illustration of the correct tomb."
+        ]
+      }
     ]
   },
   "Anhakkung": {
@@ -21854,9 +21941,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared ko-114, Goguryeo tombs and the relocation account on p. 41 of nomination 1091. Stoyakin distinguishes several proposed capital sites. Gwon records 51 building sites and the chambers damaged by construction. The move in 427 cannot date the walls. Removed the 125.753 E, 39.021 N Pyongyang fallback. Commons Anhakgung.jpg credits a mapping service without identifying the photographer.",
+    "notes": "Compared ko-114, Goguryeo tombs and the relocation account on p. 41 of nomination 1091. Stoyakin distinguishes several proposed capital sites. Gwon records 51 building sites and the chambers damaged by construction. The move in 427 cannot date the walls. Removed the 125.753 E, 39.021 N Pyongyang fallback. Commons Anhakgung.jpg credits a mapping service without identifying the photographer. Follow-up. E0035088 specifies a roughly 2.5 km perimeter south of Mount Taesong. Its account excludes a general residential precinct and lists multiple late construction hypotheses. Checked the reference to the 2006 report. No surveyed corners recovered. A centre for Taesong District would not identify the enclosure.",
     "issues": [
       "Check the palace footprint against the 2006 joint survey cited by Gwon. Establish image provenance before reuse."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2c0bc8df299fd95f3793",
+        "cardDigest": "7477d67f4f69d978bf7b",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared ko-114, Goguryeo tombs and the relocation account on p. 41 of nomination 1091. Stoyakin distinguishes several proposed capital sites. Gwon records 51 building sites and the chambers damaged by construction. The move in 427 cannot date the walls. Removed the 125.753 E, 39.021 N Pyongyang fallback. Commons Anhakgung.jpg credits a mapping service without identifying the photographer.",
+        "issues": [
+          "Check the palace footprint against the 2006 joint survey cited by Gwon. Establish image provenance before reuse."
+        ]
+      }
     ]
   },
   "Argolid": {
@@ -21906,9 +22022,38 @@
     "aliases": "improved",
     "cards": "na",
     "related": "ok",
-    "notes": "Rutter 21 locates the water source outside the fortification. Rutter 14 compares Akrotiri and Phylakopi. Compared gr-097 and Palaikastro. Removed the ambiguous Hagia Eirene alias and added the Keos form used in the literature. Agia Eirini is a disambiguation.",
+    "notes": "Rutter 21 locates the water source outside the fortification. Rutter 14 compares Akrotiri and Phylakopi. Compared gr-097 and Palaikastro. Removed the ambiguous Hagia Eirene alias and added the Keos form used in the literature. Agia Eirini is a disambiguation. Follow-up. The title and identifiers of Gorogianni and Abell’s study (https://doi.org/10.5117/9789089646286_ch17) resolved to a publication chooser. The Area B study (https://doi.org/10.2307/j.ctv2dzzqkj.16) returned a browser challenge. Neither yielded survey control or reusable plates. The water supply in Rutter 21 is outside the wall, so a spring point cannot stand for this settlement.",
     "issues": [
       "Locate the excavation plan on Kea and a cleared view of that site. The proposed ASCSA page returned Resource Not Found."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "5e146345c94038fda4b9",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Rutter 21 locates the water source outside the fortification. Rutter 14 compares Akrotiri and Phylakopi. Compared gr-097 and Palaikastro. Removed the ambiguous Hagia Eirene alias and added the Keos form used in the literature. Agia Eirini is a disambiguation.",
+        "issues": [
+          "Locate the excavation plan on Kea and a cleared view of that site. The proposed ASCSA page returned Resource Not Found."
+        ]
+      }
     ]
   },
   "Lefkandi": {
@@ -21933,9 +22078,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity.",
+    "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity. Follow-up. Inspected Oxford’s Map of Cemeteries (https://lefkandi.classics.ox.ac.uk/cemeteries.html). It shows Toumba west of Palia Perivolia and Skoubris farther north. Its modern property lines do not furnish geographic coordinates. The text places the cemeteries on the low hill north of the harbour, about 500 m from Xeropolis.",
     "issues": [
       "Check Q634655 (23.673 E, 38.413 N) against a georeferenced plan of Xeropolis, the village and Toumba before sign-off."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a93604ddb1bb28e4a5b1",
+        "cardDigest": "e45b1d4d964ddf46857c",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Oxford excavation histories distinguish the promontory from the cemeteries about 500 m away. Rechecked gr-116 and Toumba building. The Knodell landing returned 403. Replaced the beach view with Agnee’s CC BY 2.0 photograph of Xeropolis from gr-116. The Lefkandi article includes both village and excavations. The site window opens at zoom 4 without a polity.",
+        "issues": [
+          "Check Q634655 (23.673 E, 38.413 N) against a georeferenced plan of Xeropolis, the village and Toumba before sign-off."
+        ]
+      }
     ]
   },
   "Levant": {
@@ -21985,9 +22159,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay.",
+    "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay. Follow-up. The map colours the entire acropolis as one area. Its western margin and the entrance cannot be treated as interchangeable with the nearby tholoi. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
     "issues": [
       "World Heritage component 941-001 is rounded to minutes. Check the gate itself against a finer survey before accepting the inherited citadel point at 22.756 E, 37.731 N."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "88ef4078ecd505d8c977",
+        "cardDigest": "e150a6079dca66c4dbbf",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Mycenae nomination describes four blocks and the triangle above the lintel. Dickinson dates the extension to about 1250 BCE. Blackwell’s open abstract presents the direction of the heads as a reconstruction. Compared gr-059, art-069, gr-061 and Grave Circle B. Fixed the namesake rock link on gru-935. Underwood & Underwood’s 1897 stereo pair is public domain. The zoom 4 window uses Mycenae without a historical overlay.",
+        "issues": [
+          "World Heritage component 941-001 is rounded to minutes. Check the gate itself against a finer survey before accepting the inherited citadel point at 22.756 E, 37.731 N."
+        ]
+      }
     ]
   },
   "Lomekwi_3": {
@@ -22012,9 +22215,38 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Plummer et al. distinguish two techniques and report additional excavation after the 2016 critique. Their dates for Nyayanga preclude a fixed 700,000-year gap. Compared wh-014, Lomekwi, Lomekwian and West Turkana. HAL returned 403. The article target covers both site and area. Keep the two senses separate. The landscape photo at Lomekwi identifies a fossil locality.",
+    "notes": "Plummer et al. distinguish two techniques and report additional excavation after the 2016 critique. Their dates for Nyayanga preclude a fixed 700,000-year gap. Compared wh-014, Lomekwi, Lomekwian and West Turkana. HAL returned 403. The article target covers both site and area. Keep the two senses separate. The landscape photo at Lomekwi identifies a fossil locality. Follow-up. The West Turkana team describes the July 2011 survey and discovery at https://www.turkanabasin.org/2015/05/oldest-stone-artifacts-found-in-kenya/. It does not tie the working point to a surveyed trench. West Turkana now reflects the younger Nyayanga comparison. No blanket reuse licence established for the project photographs.",
     "issues": [
       "Obtain a site plan for LOM3 before approving the 35.85 E, 3.911 N coordinate window. Verify an illustration specific to the tool assemblage and reconcile the related chronology."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e6e0c51dfbfbbbeb7778",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Plummer et al. distinguish two techniques and report additional excavation after the 2016 critique. Their dates for Nyayanga preclude a fixed 700,000-year gap. Compared wh-014, Lomekwi, Lomekwian and West Turkana. HAL returned 403. The article target covers both site and area. Keep the two senses separate. The landscape photo at Lomekwi identifies a fossil locality.",
+        "issues": [
+          "Obtain a site plan for LOM3 before approving the 35.85 E, 3.911 N coordinate window. Verify an illustration specific to the tool assemblage and reconcile the related chronology."
+        ]
+      }
     ]
   },
   "Madjedbebe": {
@@ -22064,9 +22296,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429.",
+    "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429. Follow-up. Inspected the aerial and final-phase plan in figs. 2 and 3 of https://www.efa.gr/malia-le-palais/. The approach from the west and position of the court can be compared on both. The building plan lacks geographic coordinates and excludes the separate Mu district.",
     "issues": [
       "Check Q1887316 at 25.491 E, 35.294 N against the excavation grid, particularly the distinction between the palace and Mu. The site window opens at zoom 4."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8affcf8bcb61b6304636",
+        "cardDigest": "ffb6d61c5d4791ef5cbb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The French School’s history gives the first palace phase as about 1900–1700 BCE. Its palace page also discusses an earlier beginning and gives a conflicting date for the end of Middle Minoan IIB. Qualified the span as palatial, distinct from settlement. Compared gr-012, Quartier Mu and the potter’s wheel. Cayambe’s CC BY-SA 4.0 photograph shows low walls in several rooms. The article on the site loaded on retry after 429.",
+        "issues": [
+          "Check Q1887316 at 25.491 E, 35.294 N against the excavation grid, particularly the distinction between the palace and Mu. The site window opens at zoom 4."
+        ]
+      }
     ]
   },
   "Minoan_road": {
@@ -22141,9 +22402,38 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Amiens Métropole distinguishes flint finds in 1853 from scientific excavation in 1859. Moncel and de la Torre explain the type name and the importance of stratigraphy. Replaced the failed XML route with PMC. Compared Amiens, Gabriel de Mortillet, Acheulean and wh-027. The old church photo, English article and Q670003 (2.1644 E, 50.1914 N) all concern a separate commune. Withdrew all three. Thilo Parg’s CC BY-SA 4.0 photograph shows the garden section. The 960 px image loaded after a 429 on the original.",
+    "notes": "Amiens Métropole distinguishes flint finds in 1853 from scientific excavation in 1859. Moncel and de la Torre explain the type name and the importance of stratigraphy. Replaced the failed XML route with PMC. Compared Amiens, Gabriel de Mortillet, Acheulean and wh-027. The old church photo, English article and Q670003 (2.1644 E, 50.1914 N) all concern a separate commune. Withdrew all three. Thilo Parg’s CC BY-SA 4.0 photograph shows the garden section. The 960 px image loaded after a 429 on the original. Follow-up. Compared the K22 references in Mérimée PA00116057 with the 1 September 2026 Etalab parcel file for INSEE 80021 (https://cadastre.data.gouv.fr/data/etalab-cadastre/latest/geojson/communes/80/80021/cadastre-80021-parcelles.json.gz). The current parcel identifiers do not reproduce the historic references. For example, both KL and KN have a parcel 9. A cadastral concordance is needed before choosing an excavation point.",
     "issues": [
       "The Ministry of Culture locates the protected parcels in Amiens (https://www.pop.culture.gouv.fr/notice/merimee/PA00116057, K22 9p and 4p). Verify which point represents the archaeological district, the historical pits and the surviving exposure before adding a site pin."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "65f6915fd942fbcfe63a",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Amiens Métropole distinguishes flint finds in 1853 from scientific excavation in 1859. Moncel and de la Torre explain the type name and the importance of stratigraphy. Replaced the failed XML route with PMC. Compared Amiens, Gabriel de Mortillet, Acheulean and wh-027. The old church photo, English article and Q670003 (2.1644 E, 50.1914 N) all concern a separate commune. Withdrew all three. Thilo Parg’s CC BY-SA 4.0 photograph shows the garden section. The 960 px image loaded after a 429 on the original.",
+        "issues": [
+          "The Ministry of Culture locates the protected parcels in Amiens (https://www.pop.culture.gouv.fr/notice/merimee/PA00116057, K22 9p and 4p). Verify which point represents the archaeological district, the historical pits and the surviving exposure before adding a site pin."
+        ]
+      }
     ]
   },
   "Dromos": {
@@ -22243,9 +22533,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Li describes the rain and discovery and identifies tombs 1 and 5. Yee pp. 37–40 and n. 8 show why the unnamed ruler allows two dates. Separated the Qin ink maps from the proposed Han paper map. Chen’s thesis returned 403. Compared cnh-975 and suppressed the automatic link from Tomb 5 to an Egyptian tomb. The Tianshui locator opens at 106.101 E, 34.408 N, zoom 4 with no historical face. The article returned 429 on the first request. The oldformat view opened the correct subject.",
+    "notes": "Li describes the rain and discovery and identifies tombs 1 and 5. Yee pp. 37–40 and n. 8 show why the unnamed ruler allows two dates. Separated the Qin ink maps from the proposed Han paper map. Chen’s thesis returned 403. Compared cnh-975 and suppressed the automatic link from Tomb 5 to an Egyptian tomb. The Tianshui locator opens at 106.101 E, 34.408 N, zoom 4 with no historical face. The article returned 429 on the first request. The oldformat view opened the correct subject. Follow-up. Li places Fangmatan 5 km from Xianrenya and 15 km from Maijishan within the wooded Qinling area. These rounded distances cannot identify tomb 1 or 5. Yee’s fig. 3.2 illustrates the reverse of a board, not the cemetery plan. Kept its reproduction separate from evidence of discovery location.",
     "issues": [
       "Check this position against a survey of the cemetery in Dangchuan. Establish reproduction rights for a board or site plan. The drawings reproduced by Yee have individual permissions."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "713cda2606753e1f9302",
+        "cardDigest": "c46a2ed236e0b26f3a37",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "na",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Li describes the rain and discovery and identifies tombs 1 and 5. Yee pp. 37–40 and n. 8 show why the unnamed ruler allows two dates. Separated the Qin ink maps from the proposed Han paper map. Chen’s thesis returned 403. Compared cnh-975 and suppressed the automatic link from Tomb 5 to an Egyptian tomb. The Tianshui locator opens at 106.101 E, 34.408 N, zoom 4 with no historical face. The article returned 429 on the first request. The oldformat view opened the correct subject.",
+        "issues": [
+          "Check this position against a survey of the cemetery in Dangchuan. Establish reproduction rights for a board or site plan. The drawings reproduced by Yee have individual permissions."
+        ]
+      }
     ]
   },
   "Grave_Circle_B": {
@@ -22270,9 +22589,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Rutter 16 describes construction and the alternative dates. Nomination 941 pp. 16–17 gives the count and later alterations to Rho. Spantidaki identifies five patterns on inv. 9651 from Tomb N. Manchester reports a proposed sibling pair. Allen returned 403. Checked gr-061, Grave Gamma, Circle A and the Mycenae article target for Circle B. Schuppi’s CC BY-SA 3.0 photograph identifies the sword from grave Alpha. Its camera coordinates locate the museum.",
+    "notes": "Rutter 16 describes construction and the alternative dates. Nomination 941 pp. 16–17 gives the count and later alterations to Rho. Spantidaki identifies five patterns on inv. 9651 from Tomb N. Manchester reports a proposed sibling pair. Allen returned 403. Checked gr-061, Grave Gamma, Circle A and the Mycenae article target for Circle B. Schuppi’s CC BY-SA 3.0 photograph identifies the sword from grave Alpha. Its camera coordinates locate the museum. Follow-up. The map marks Circle B west of both tholoi 9 and 3. The withdrawn gate point would move the enclosure across both monuments. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
     "issues": [
       "The point on gr-061 at 22.756 E, 37.731 N duplicates the Lion Gate. Withdrew it. Verify the enclosure centre against the field plan before setting a separate position."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8283caba19026ea9ab39",
+        "cardDigest": "8b1b7a780770bce2856d",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Rutter 16 describes construction and the alternative dates. Nomination 941 pp. 16–17 gives the count and later alterations to Rho. Spantidaki identifies five patterns on inv. 9651 from Tomb N. Manchester reports a proposed sibling pair. Allen returned 403. Checked gr-061, Grave Gamma, Circle A and the Mycenae article target for Circle B. Schuppi’s CC BY-SA 3.0 photograph identifies the sword from grave Alpha. Its camera coordinates locate the museum.",
+        "issues": [
+          "The point on gr-061 at 22.756 E, 37.731 N duplicates the Lion Gate. Withdrew it. Verify the enclosure centre against the field plan before setting a separate position."
+        ]
+      }
     ]
   },
   "Tell_es-Sultan": {
@@ -22322,9 +22670,38 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article.",
+    "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article. Follow-up. Inspected https://whc.unesco.org/document/104787 at map scale. The royal tombs are north of the Huan, west of Huanbei and northwest of the palace complex. The inset for the exhibition halls labels M260 and sacrificial pits. Neither this visitor area nor the much larger protected polygon locates both groups of tombs.",
     "issues": [
       "Property 1114 gives 36°7′ N, 114°18′ E for Yin Xu overall. The camera point is near one tomb. Verify the two cemetery groups against a georeferenced excavation plan before mapping them."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "377c3ad65f9bee06963c",
+        "cardDigest": "e71e177083d4c41b950d",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Niu gives 1,483 small graves, most of them sacrificial pits. The nomination counts over 2,000 attendant tombs and pits across a wider inventory. Its large tomb totals differ from Niu’s. Mizoguchi and Uchida use carved spatulas to order the robbed tombs. Compared cnh-080, Yinxu and the project plan. Campbell gave 202. The Commons description of tak.wing’s CC BY-SA 2.0 photograph identifies the northern view of M1400. Kept the omission of a wider Yinxu article.",
+        "issues": [
+          "Property 1114 gives 36°7′ N, 114°18′ E for Yin Xu overall. The camera point is near one tomb. Verify the two cemetery groups against a georeferenced excavation plan before mapping them."
+        ]
+      }
     ]
   },
   "Mirgissa": {
@@ -22883,17 +23260,46 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "The nomination dates construction to about 1500 BCE and distinguishes two facades. Rutter explains why the cut stone carries no load. Pausanias gives a burial tradition, without identifying this building. Compared the Lion Gate, Tholos tomb and Clytemnestra. Checked the article and George E. Koronaios’s CC BY-SA 4.0 interior. Q16611485 (22.7556 E, 37.7308 N) lies east of Clytemnestra, as on p. 17 of nomination 941.",
+    "notes": "The nomination dates construction to about 1500 BCE and distinguishes two facades. Rutter explains why the cut stone carries no load. Pausanias gives a burial tradition, without identifying this building. Compared the Lion Gate, Tholos tomb and Clytemnestra. Checked the article and George E. Koronaios’s CC BY-SA 4.0 interior. Q16611485 (22.7556 E, 37.7308 N) lies east of Clytemnestra, as on p. 17 of nomination 941. Follow-up. The plan marks the tomb as no. 3, between the acropolis and no. 9. This confirms the ordering but argues against representing both the entrance to the acropolis and the tomb with one rounded position. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
     "issues": [
       "The component coordinate on the World Heritage maps page is only to the minute. Verify the exact chamber against a georeferenced plan, especially since the window rounds to the same position as the gate."
     ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "1dcd59aa0062521da26e",
+        "digest": "5d8b71926e11d0f0c286",
         "cardDigest": null,
-        "status": "research",
-        "notes": "Rutter puts Aegisthus in group I. Pausanias 2.16.7 describes a tradition of burial outside the walls. Neither the name nor the later facing securely dates an occupant. Check Q16611485 against the adjacent tombs and gate on the site plan."
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "The nomination dates construction to about 1500 BCE and distinguishes two facades. Rutter explains why the cut stone carries no load. Pausanias gives a burial tradition, without identifying this building. Compared the Lion Gate, Tholos tomb and Clytemnestra. Checked the article and George E. Koronaios’s CC BY-SA 4.0 interior. Q16611485 (22.7556 E, 37.7308 N) lies east of Clytemnestra, as on p. 17 of nomination 941.",
+        "issues": [
+          "The component coordinate on the World Heritage maps page is only to the minute. Verify the exact chamber against a georeferenced plan, especially since the window rounds to the same position as the gate."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "1dcd59aa0062521da26e",
+            "cardDigest": null,
+            "status": "research",
+            "notes": "Rutter puts Aegisthus in group I. Pausanias 2.16.7 describes a tradition of burial outside the walls. Neither the name nor the later facing securely dates an occupant. Check Q16611485 against the adjacent tombs and gate on the site plan."
+          }
+        ]
       }
     ]
   },
@@ -22919,17 +23325,46 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Nomination 941 p. 17 gives 13.5 m and a Hellenistic theatre. Rutter gives 13.4 m. Used an approximate diameter. Pausanias records a tradition about the dead. The 1220 BCE estimate in the nomination conflicts with the earlier end of Rutter’s sequence, so retained only the century. Mylonas returned 403. Compared Aegisthus, the Treasury of Atreus, the dedicated article and George E. Koronaios’s CC0 approach view.",
+    "notes": "Nomination 941 p. 17 gives 13.5 m and a Hellenistic theatre. Rutter gives 13.4 m. Used an approximate diameter. Pausanias records a tradition about the dead. The 1220 BCE estimate in the nomination conflicts with the earlier end of Rutter’s sequence, so retained only the century. Mylonas returned 403. Compared Aegisthus, the Treasury of Atreus, the dedicated article and George E. Koronaios’s CC0 approach view. Follow-up. No. 9 lies immediately west of no. 3, southeast of Circle B. The map symbols represent distinct structures. They cannot resolve a discrepancy of a few metres or settle the masonry date. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
     "issues": [
       "Q16831618 (22.755 E, 37.7307 N) agrees with the relative order on p. 17. Check the precise footprint against a survey before signing off either neighbouring tomb."
     ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "c64ad694e9688a413c3e",
+        "digest": "7de060d5f7b4e96c94c4",
         "cardDigest": null,
-        "status": "research",
-        "notes": "Rutter places Clytemnestra in group III with Atreus, while the passage in Pausanias concerns a legendary burial. Verify the phase of the theatre over the approach and the chamber diameter. Mylonas returned 403. Distinguish Q16831618 from Aegisthus."
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Nomination 941 p. 17 gives 13.5 m and a Hellenistic theatre. Rutter gives 13.4 m. Used an approximate diameter. Pausanias records a tradition about the dead. The 1220 BCE estimate in the nomination conflicts with the earlier end of Rutter’s sequence, so retained only the century. Mylonas returned 403. Compared Aegisthus, the Treasury of Atreus, the dedicated article and George E. Koronaios’s CC0 approach view.",
+        "issues": [
+          "Q16831618 (22.755 E, 37.7307 N) agrees with the relative order on p. 17. Check the precise footprint against a survey before signing off either neighbouring tomb."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "c64ad694e9688a413c3e",
+            "cardDigest": null,
+            "status": "research",
+            "notes": "Rutter places Clytemnestra in group III with Atreus, while the passage in Pausanias concerns a legendary burial. Verify the phase of the theatre over the approach and the chamber diameter. Mylonas returned 403. Distinguish Q16831618 from Aegisthus."
+          }
+        ]
       }
     ]
   },
@@ -22955,17 +23390,46 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Nomination 941 p. 17 specifies the passage, floor and stonework. Rutter identifies the source of the name and describes the pivot cuttings. Limited the door claim to this monument. The nomination gives about 1350 BCE while the existing range was 1450–1400. Compared Lion Gate and the adjacent tombs. George E. Koronaios’s CC BY-SA 4.0 photograph shows the lintel from inside. Kept the omission of a dedicated article.",
+    "notes": "Nomination 941 p. 17 specifies the passage, floor and stonework. Rutter identifies the source of the name and describes the pivot cuttings. Limited the door claim to this monument. The nomination gives about 1350 BCE while the existing range was 1450–1400. Compared Lion Gate and the adjacent tombs. George E. Koronaios’s CC BY-SA 4.0 photograph shows the lintel from inside. Kept the omission of a dedicated article. Follow-up. No. 6 lies north of the other two tholoi and west of Plakes House. This rules out a borrowed gate or Circle B pin. The plan does not date the masonry. The excavation team’s map at https://www.mycenae-excavations.org/images/Map%20of%20Mycenae.jpg has a north arrow and a 300 m scale but no coordinate grid. The GPS and total station survey described at https://www.mycenae-excavations.org/gis.html focuses on the Lower Town. The downloadable field reports require a password.",
     "issues": [
       "Reconcile the dated masonry groups with the nomination and locate the entrance independently of the Lion Gate. No verified position yet."
     ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "22a8f22f24ebbd247c01",
+        "digest": "dacafedd104ccc0e9ff0",
         "cardDigest": null,
-        "status": "research",
-        "notes": "Rutter assigns the Lion Tomb to group II and discusses pivot sockets. Check the claim of uniqueness across all three groups, the origin of the modern name and the robbed context. Distinguish the tomb from the Lion Gate."
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Nomination 941 p. 17 specifies the passage, floor and stonework. Rutter identifies the source of the name and describes the pivot cuttings. Limited the door claim to this monument. The nomination gives about 1350 BCE while the existing range was 1450–1400. Compared Lion Gate and the adjacent tombs. George E. Koronaios’s CC BY-SA 4.0 photograph shows the lintel from inside. Kept the omission of a dedicated article.",
+        "issues": [
+          "Reconcile the dated masonry groups with the nomination and locate the entrance independently of the Lion Gate. No verified position yet."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "22a8f22f24ebbd247c01",
+            "cardDigest": null,
+            "status": "research",
+            "notes": "Rutter assigns the Lion Tomb to group II and discusses pivot sockets. Check the claim of uniqueness across all three groups, the origin of the modern name and the robbed context. Distinguish the tomb from the Lion Gate."
+          }
+        ]
       }
     ]
   },
@@ -23025,17 +23489,46 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "The Venusium distinguishes seven localities from Antl-Weiser’s seven initially visible strata. Removed the contested early settlement date. The short article identifies the village. A close view of the figurine alone would obscure the setting.",
+    "notes": "The Venusium distinguishes seven localities from Antl-Weiser’s seven initially visible strata. Removed the contested early settlement date. The short article identifies the village. A close view of the figurine alone would obscure the setting. Follow-up. Nigst et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC4209988/, give 48°19′23.50″ N and 15°24′15.20″ E for Willendorf II, approximately 85 m from the village article coordinates. The authors associate their early material with archaeological horizon 3, distinct from the figurine. The inherited frame at 15.405 E, 48.323 N covers both. Keep the village as the subject. Site photography still needs a rights check.",
     "issues": [
       "Compare the village point with a survey of Willendorf II. Keep the two distinct when framing the locality and seek a cleared excavation view."
     ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
-        "digest": "cf9912d8f8bc36c62472",
+        "digest": "f958fbabcfa79905e925",
         "cardDigest": null,
-        "status": "research",
-        "notes": "Antl-Weiser describes seven layers exposed by railway work at Willendorf II. Keep these separate from seven localities and from the specific figurine horizon. Check the proposed early occupation against a dated stratigraphic study. Weber returned 503. The town pin cannot identify a trench."
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "The Venusium distinguishes seven localities from Antl-Weiser’s seven initially visible strata. Removed the contested early settlement date. The short article identifies the village. A close view of the figurine alone would obscure the setting.",
+        "issues": [
+          "Compare the village point with a survey of Willendorf II. Keep the two distinct when framing the locality and seek a cleared excavation view."
+        ],
+        "history": [
+          {
+            "reviewedOn": "2026-12-26",
+            "digest": "cf9912d8f8bc36c62472",
+            "cardDigest": null,
+            "status": "research",
+            "notes": "Antl-Weiser describes seven layers exposed by railway work at Willendorf II. Keep these separate from seven localities and from the specific figurine horizon. Check the proposed early occupation against a dated stratigraphic study. Weber returned 503. The town pin cannot identify a trench."
+          }
+        ]
       }
     ]
   },
