@@ -90,8 +90,7 @@
         nothing; Thebes, Chaeronea and the Lamian War hand-linked; Elatea, Thebes, Chaeronea, Olynthus and Pella; the 960px picture.
      gr-701 (Alexander the Great): his reign year by year, modern Iran linking nothing; Plutarch's "not Histories but Lives"; the four
         battlefields, Alexandria and Persepolis on the map; the Azara herm at 960px.
-     gr-720 (founding of Alexandria): Arrian, Plutarch and Diodorus side by side; a data section of dates only; Canopus, Memphis,
-        the Siwa Oasis and Tyre; the 960px picture.
+     gr-720 (Bucephalus): the ancient accounts, key facts and painting.
      (gr-801 to gr-900 were rewritten in the combined audit of 24 December 2026: their data sections, tables and links below are checked
      as they stand after it, docs/full-audits/gr-801-900.md.)
      gr-801 (Alexandria): Strabo's walk through the city as a table, Caesar unlinked; dates only on the data section; Canopus,
@@ -227,6 +226,8 @@ const srv = http.createServer((rq, rs) => {
   const freshPage = async () => {
     if (page) await page.close();
     page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+    // These checks include the authored surrounding places. Card-only filtering is covered in test-atlas-scope.
+    await page.addInitScript(() => localStorage.setItem("folio.atlasWinScope", "col"));
     page.on("pageerror", (e) => errs.push(e.message));
   };
   await freshPage();
@@ -676,15 +677,10 @@ const srv = http.createServer((rq, rs) => {
   check("gr-701's map names the Granicus, Issus, Gaugamela, the Hydaspes, Alexandria and Persepolis", ["Granicus", "Issus", "Gaugamela", "Hydaspes", "Alexandria", "Persepolis"].every((x) => alxMap.includes(x)), JSON.stringify(alxMap));
 
   await open("gr-720");
-  const alxa = await facts();
-  check("gr-720 sets the three ancient accounts side by side", alxa.label === "Three ancient accounts" && alxa.rows.length === 5 && alxa.rows[4][3].startsWith("Before the founding") && alxa.cellFn >= 14, JSON.stringify(alxa.rows.map((r) => r[0])));
-  check("…its cells link Pharos, the oracle of Ammon, Aristander and the chlamys", ["Pharos_(island)", "Oracle_of_Ammon", "Aristander", "Chlamys"].every((k) => alxa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(alxa.cellLinks));
-  check("gr-720's data section has its four rows", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt-k")].map((e) => e.textContent).join("|")) === "Planned|Founded|Capital|City plan");
-  check("gr-720's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Deeper_sunset/.test(alxa.img), alxa.img);
-  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
-  await page.waitForTimeout(2500);
-  const alxaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
-  check("gr-720's map names Canopus, Memphis, the Siwa Oasis and Tyre", ["Canopus", "Memphis", "Siwa Oasis", "Tyre"].every((x) => alxaMap.includes(x)), JSON.stringify(alxaMap));
+  const horse = await facts();
+  check("gr-720 compares three accounts of Bucephalus", horse.label === "Three accounts of Bucephalus" && horse.rows.length === 3 && horse.cellFn >= 3, horse.label);
+  check("gr-720 gives the rider, name, death and memorial", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt-k")].map((e) => e.textContent).join("|")) === "Rider|Name|Death|Memorial");
+  check("gr-720 shows Canuti’s painting", /960px-Domenico_Maria_Canuti_-_Alexander_and_Bucephalus/.test(horse.img), horse.img);
 
   await open("gr-801");
   const alc = await facts();
@@ -934,7 +930,7 @@ const srv = http.createServer((rq, rs) => {
     {"id":"gr-943","label":"Helen from story to story","n":7,"first":"Cypria","last":"Theocritus, wedding song for Helen","dt":"Worshipped|Parents|Husband|Known for","links":["Paris=Paris_(mythology)"],"never":["Starets"],"img":"960px-Helen_Menelaus_Louvre_G424.jpg","map":["Therapne","Troy","Memphis"]},
     {"id":"gr-944","label":"The war from poem to poem","n":6,"first":"Cypria","last":"Returns","dt":"Ancient date|Cause|Length|End","links":["Paris=Paris_(mythology)"],"never":["Sound"],"img":"960px-Ilioupersis_Louvre_G152.jpg","map":["Troy","Chersonese","Mycenae","Hattusa"]},
     {"id":"gr-945","label":"Where he ruled and how he died","n":7,"first":"Iliad 9","last":"Pausanias, at Mycenae","dt":"Worshipped|On stage|Role|Family","img":"960px-Chryses_Agamemnon_Louvre_K1.jpg","map":["Mycenae","Troy","Athens"]},
-    {"id":"gr-946","label":"Achilles in poems, art and worship","n":7,"first":"Iliad 1","last":"Elis","dt":"Parents|Teacher|Great deed|Death","links":["Paris=Paris_(mythology)"],"img":"960px-Akhilleus_Aias_MGEt_16757.jpg","map":["Troy","Snake Island"]},
+    {"id":"gr-946","label":"Achilles in poems, art and worship","n":7,"first":"Iliad 1","last":"Elis","dt":"Parents|Teacher|Great deed|Death","links":["Paris=Paris_(mythology)"],"img":"960px-Akhilleus_Aias_MGEt_16757.jpg","map":["Troy","Black Sea"]},
     {"id":"gr-949","label":"Hector in the Iliad, book by book","n":6,"first":"Book 7","last":"Book 24","dt":"Parents|Wife and son|Great deed|Death","img":"960px-Hector_Astyanax_MN_Jatta.jpg","map":["Troy","Thebes"]},
     {"id":"gr-951","label":"Odysseus from teller to teller","n":7,"first":"Odyssey 9","last":"Ithaca, Hellenistic Age","dt":"Home|Parents|Wife and son|Death","img":"960px-Head_Odysseus_MAR_Sperlonga.jpg","map":["Ithaca","Mount Parnassus","Troy"]},
     {"id":"gr-952","label":"The horse from teller to teller","n":7,"first":"Odyssey 4","last":"Triphiodorus, a late Greek epic poet","dt":"On a brooch|On a jar|Builder|Men inside","img":"960px-Mykonos_vase.jpg","map":["Troy","Mount Ida","Mykonos"]},

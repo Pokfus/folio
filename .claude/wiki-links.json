@@ -2,11 +2,11 @@
  "generated": "2026-12-24T16:33Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10616,
+  "ok": 10617,
   "redirect-broader": 958,
   "redirect-variant": 558,
   "section-redirect": 204,
-  "none": 1191,
+  "none": 1190,
   "disambig-resolved": 110,
   "disambiguation": 119,
   "list-page": 5,
@@ -24105,18 +24105,12 @@
    "from": "Siege of Gaza"
   },
   "gr-720": {
-   "answer": "founding of Alexandria",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Greek Orthodox Patriarchate of Alexandria",
-    "List of cities founded by Alexander the Great",
-    "Alexandria Eschate",
-    "Alexandria",
-    "Library of Alexandria"
-   ]
+   "answer": "Bucephalus",
+   "title": "Bucephalus",
+   "url": "https://en.wikipedia.org/wiki/Bucephalus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-719": {
    "answer": "Memphis",
@@ -84474,9 +84468,9 @@
    "from": "Hieroglyphica"
   },
   "eg-661": {
-   "answer": "ancient Egyptian religion",
-   "title": "Ancient Egyptian religion",
-   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion",
+   "answer": "ankh",
+   "title": "Ankh",
+   "url": "https://en.wikipedia.org/wiki/Ankh",
    "via": "manual",
    "status": "ok",
    "manual": true
