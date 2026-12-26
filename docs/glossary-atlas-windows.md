@@ -17,6 +17,8 @@ Rome at 117, the Byzantine Empire at 561, the Achaemenids at 480 BCE — with ev
 presence stipple alone (no other people's). The bar's Atlas pin stays. No window on the Atlas page itself, none for a community
 deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for a state of the past) the block simply goes.
 
+**Site checks, 26 December 2026.** The inventory below describes earlier builds. The reviewed entry for Dmanisi now uses the archaeological site (Q141633315), also used by wh-023. The old point joined the town Q261243 about 12 km away. Dolní Věstonice has no window or pin pending a survey of the separate excavations. See [the audit handover](glossary-audit.md) for the other withdrawn locations and their evidence.
+
 **The pieces.**
 
 * `atlas/data/glossary-places.js` is **format 2**: `ids` (the pin, as before, now 781 terms) and `windows` — per term

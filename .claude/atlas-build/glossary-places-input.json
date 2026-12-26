@@ -1,5 +1,5 @@
 {
-"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (31 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
+"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (29 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
 "points": {
 "Afar_Region": [
 41.4167,
@@ -24,10 +24,6 @@
 "Chauvet_Cave": [
 4.4142,
 44.3875
-],
-"Dmanisi": [
-44.2036,
-41.3317
 ],
 "Doggerland": [
 3,
@@ -541,13 +537,13 @@
 "Dili": "city:1159150577",
 "Dipylon_Gate": "pl:q3708916",
 "Dispur": "pl:q271911",
+"Dmanisi": "pl:q141633315",
 "Dmitrov": "pl:q102334",
 "Dnieper": "river:1159112001",
 "Dniester": "river:1159114451",
 "Dodecanese": "pl:q131555",
 "Dodoma": "pl:q3866",
 "Doha": "city:1159149469",
-"Dolní_Věstonice": "pl:q1075975",
 "Dormition_Cathedral,_Moscow": "pl:q748910",
 "Douglas,_Isle_of_Man": "pl:q18569",
 "Dublin": "city:1159151309",

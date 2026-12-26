@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f2aa29079f9929c3","counts":{"terms":1857,"points":1621,"countries":236,"windows":2923,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfd3385f5cd960ae","counts":{"terms":1856,"points":1620,"countries":236,"windows":2922,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -414,7 +414,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f2aa29079f9929c3","counts":
 "Dispur":"pl:q271911",
 "Djibouti":"adm0:dji",
 "Djibouti_(city)":"adm0:dji",
-"Dmanisi":"pl:q261243",
+"Dmanisi":"pl:q141633315",
 "Dmitrov":"pl:q102334",
 "Dnieper":"river:1159112001",
 "Dniester":"river:1159114451",
@@ -423,7 +423,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f2aa29079f9929c3","counts":
 "Dodona":"pl:q382317",
 "Doggerland":"pl:q1138308",
 "Doha":"city:1159149469",
-"Dolní_Věstonice":"pl:q1075975",
 "Dominica":"adm0:dma",
 "Dominican_Republic":"adm0:dom",
 "Don_(river)":"river:1159115995",
@@ -2470,7 +2469,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f2aa29079f9929c3","counts":
 "Djeme":[32.601,25.72,"coord",0,0,0],
 "Djibouti":[42.5,11.98,"country","adm0:dji",0,38.49,41.75,10.93,43.41,12.71],
 "Djibouti_(city)":[42.5,11.98,"country","adm0:dji",0,38.49,41.75,10.93,43.41,12.71],
-"Dmanisi":[44.204,41.332,"city",0,0,0],
+"Dmanisi":[44.345,41.337,"site",0,0,0],
 "Dmitrov":[37.533,56.35,"town",0,0,0],
 "Dnieper":[31.04,50.009,"river",0,0,0],
 "Dnieper_Hydroelectric_Station":[35.175,47.859,"coord",0,0,0],
@@ -2480,7 +2479,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f2aa29079f9929c3","counts":
 "Dodona":[20.788,39.546,"site",0,0,0],
 "Doggerland":[3,52,"region",0,0,0],
 "Doha":[51.533,25.287,"capital",0,0,0],
-"Dolní_Věstonice":[16.644,48.887,"town",0,0,0],
 "Dominica":[-61.34,15.46,"country","adm0:dma",0,40,-61.49,15.2,-61.26,15.63],
 "Dominican_Republic":[-70.65,19.1,"country","adm0:dom",0,19.66,-72.01,17.55,-68.33,19.94],
 "Domus_Aurea":[12.481,41.898,"coord",0,0,0],

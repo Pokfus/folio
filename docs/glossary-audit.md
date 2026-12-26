@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2282 · ongoing.** All 16,730 terms screened. **925 fully reviewed (5.529%)**, 136 blocked (0.813%) and 15,669 screened only (93.658%). Of the 15,805 unfinished terms, two investigations belong to archaeology 001, 105 to archaeology 002–005, 25 to archaeology 006 and four to archaeology 007. No records remain in the research state.
+**26 December 2026 · Folio 1.2283 · ongoing.** All 16,730 terms screened. **927 fully reviewed (5.541%)**, 139 blocked (0.831%) and 15,664 screened only (93.628%). Of the 15,803 unfinished terms, two investigations belong to archaeology 001, 105 to archaeology 002–005, 25 to archaeology 006 and seven to archaeology 007. No records remain in the research state.
 
 ## Resume here
 
@@ -8,7 +8,7 @@
 
 **Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
 
-**Archaeology 007 has 37 assignments.** One complete, four blocked and 32 screened only. Resume at Dholavira. Confirm the batch and read the permanent evidence before each review, including entries without flags.
+**Archaeology 007 has 37 assignments.** Three complete, seven blocked and 27 screened only. Resume at Dra’ Abu el-Naga. Confirm the batch and read the permanent evidence before each review, including entries without flags.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -40,18 +40,18 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2282 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2283 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,009 / 6,719 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,626 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,078 / 0 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,621 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,083 / 0 |
 | With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,485 / 12,245 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,923 / 13,807 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,066 |
-| Both image and window | 1,212 | 1,213 | 1,239 |
-| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,482 / 5,103 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,922 / 13,808 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,856 / 0 / 1,066 |
+| Both image and window | 1,212 | 1,213 | 1,238 |
+| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,481 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
 | Possible missing sentence markers | 556 | 554 | 488 |
@@ -64,8 +64,8 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 * **Citations.** 275 terms repeat a first URL, sometimes for different passages. 1,060 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 302 at or above the source threshold with open counts no higher than paid counts, and 101 with missing labels. The stricter end-of-note pattern flags 137. Investigate formatting and qualifying exceptions individually.
 * **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,089 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,253 terms. A further check flags 862 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
-* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 503 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. Adding the death date to ru-505 cleared the year mismatch for Vladimir Lenin, who also gained his full birth name as an alias. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 840, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
+* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 502 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. Adding the death date to ru-505 cleared the year mismatch for Vladimir Lenin, who also gained his full birth name as an alias. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
+* **Atlas and images.** 820 place candidates lacked a window, now 841, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -455,9 +455,11 @@ Imagery references in this pass give zoom, row and column in [Esri World Imagery
 
 **Cueva de las Manos to Dhaba, 1.2282.** Confirmed the live list of 37. The first five now have five sentences, 101–108 rendered words, individual citations and two to five open works. Three had no screening flags. Dhaba is complete. Checked all three trenches against Clarkson et al. and added the tool plate. Corrected the licences of both Cueva photographs. Resolve the panel dates separately from the age of the excavated layer. At Daepyeong the period range may not date this particular settlement. At Delphi the sanctuary fits the protected area but the date of the earliest worship remains open. Denisova needs the Altai Krai boundary. All five passed keyboard, sources, image, scrolling and Atlas checks at 1280 light and 390 dark with saved image responses.
 
+**Dholavira through Dolní Věstonice, 1.2283.** Five more rewrites of 101–110 words. Dmanisi and Dodona are complete. A named archaeological site replaces modern Dmanisi for the card, glossary and Atlas. The first card check showed no label. Matched the caption to the site name, then verified the visible marker and article on both layouts. The rebuilt card index has different numeric offsets. Decoding the IDs found just one changed association, wh-023. Dholavira needs a survey tie. Dogger Bank is a fraction of Doggerland. Check its modern outline separately from the satellite image. The Dolní Věstonice article and date now identify the archaeological site and triple burial. Withdrew the town pin.
+
 ### Continuation checks · 26 December 2026
 
-Compared with `34909437f`. All 16,730 assignments and 1,018 prior reviews survive, including earlier histories. Ten of the 115 prior blocks in 002–005 are now complete. The 43 new records account for another 14 completions and 29 investigations. The total blocked increased by 19. Integrated the ru-725 edit at `286499aee` and #1251 at `0c50b1425`, retaining the glossary loading feedback, timelines and Lenin changes.
+Compared with `34909437f`. All 16,730 assignments and 1,018 prior reviews survive, including earlier histories. Ten of the 115 prior blocks in 002–005 are now complete. The 48 new records account for another 16 completions and 32 investigations. The total blocked increased by 22. All 200 entries reviewed in archaeology 002–007 meet the five-sentence, 100–120 word, marker and source-count requirements. Integrated the ru-725 edit at `286499aee` and #1251 at `0c50b1425`, retaining the glossary loading feedback, timelines and Lenin changes.
 
 The register, sentence and source references, glossary and card splits, Wikipedia output, Atlas window generation, places and credits, date lines, questions, card standards, plans, docs, house numbers and size checks passed. Style still lists legacy findings. The site-wide source audit has 23 short of two sources, 302 without a majority open at the threshold and 101 without all access labels.
 
@@ -465,7 +467,7 @@ The glossary page passed 38 checks, images 50 with #1251, sources 77 on repeat, 
 
 #### Continuation prompt
 
-> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 925 complete, 136 blocked, zero in research and 15,669 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Read the 105 open investigations in archaeology 002–005 and the 25 in 006 before revisiting them. Hall of the Bulls is resolved. Continue archaeology 007 at Dholavira after checking the first four open issues in that batch. Confirm later assignments against the live register. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
+> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 927 complete, 139 blocked, zero in research and 15,664 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Read the 105 open investigations in archaeology 002–005 and the 25 in 006 before revisiting them. Hall of the Bulls is resolved. Continue archaeology 007 at Dra’ Abu el-Naga after checking the seven open investigations in that batch. Confirm later assignments against the live register. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
 ### Pilot validation
 

@@ -16868,7 +16868,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Woolly_mammoth": "extinct c. 4,000 years ago",
 "Smilodon": "extinct c. 12,000 BP",
 "Last_Glacial_Maximum": "c. 26,500 – 19,000 BP",
-"Doggerland": "c. 9000 – 7000 BP",
+"Doggerland": "islands by c. 9000 cal BP",
 "Woolly_rhinoceros": "extinct from c. 10,000 BP",
 "Jens_Jacob_Worsaae": "1821–1885",
 "Holocene_climatic_optimum": "c. 10,000 – 5,000 BP",
@@ -16923,7 +16923,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Divje_Babe_flute": "c. 60,000 – 50,000 BP",
 "Venus_figurines": "c. 38,000 – 14,000 BP",
 "Venus_of_Willendorf": "c. 30,000 years ago",
-"Dolní_Věstonice": "burials c. 31,270 – 29,260 BP",
+"Dolní_Věstonice": "triple burial c. 31,000 cal BP",
 "Mal'ta-Buret'_culture": "Mal'ta burial c. 24,000 BP",
 "Cosquer_Cave": "Visits c. 33,000–19,000 BP",
 "Quaternary_extinction_event": "c. 50,000 – 10,000 years ago",
@@ -24982,7 +24982,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
 "Aguada_Fénix": "c. 1050–700 BCE",
 "Bucephalus": "died 326 BCE",
-"Dhaba_(archaeological_site)": "tools from c. 80,000 years ago"
+"Dhaba_(archaeological_site)": "tools from c. 80,000 years ago",
+"Dodona": "lead inscriptions c. 550 – 167 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
