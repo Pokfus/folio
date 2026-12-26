@@ -11187,7 +11187,7 @@
 "Parthamaspates_of_Parthia":{"s":"ok"},
 "Parthenon":{"s":"ok"},
 "Parthenon_frieze":{"s":"redirect","t":"Parthenon Frieze"},
-"Parthenon_metopes":{"s":"missing"},
+"Parthenon_metopes":{"s":"ok","t":"Metopes of the Parthenon","m":true},
 "Parthian_Empire":{"s":"ok"},
 "Partial_reinforcement_extinction_effect":{"s":"missing"},
 "Partition_of_Babylon":{"s":"ok"},

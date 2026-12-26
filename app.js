@@ -1538,6 +1538,8 @@
     "Io_(moon)": ["Tide"],
     "Metope": ["Somatosensory_system"],
     "Microscope": ["Mark_Antony"],
+    "Polychrome_Ceiling_of_Altamira": ["American_bison"],
+    "Pig_iron": ["Pig"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],
