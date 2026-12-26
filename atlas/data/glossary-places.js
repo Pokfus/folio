@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"97b24a9c6bdc72ee","counts":{"terms":1859,"points":1623,"countries":236,"windows":2960,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"180b154198e7837b","counts":{"terms":1859,"points":1623,"countries":236,"windows":2958,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1958,7 +1958,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"97b24a9c6bdc72ee","counts":
 "Amur":[136.766,49.515,"river",0,0,0],
 "Amur_Oblast":[128.354,52.924,"admin1","adm1:rus:ru-amu",0,7.44,119.67,48.853,134.956,57.041],
 "Amyclae":[22.45,37.036,"site",0,0,0],
-"Anak_Tomb_No._3":[125.486,38.512,"coord",0,0,0],
 "Anatolia":[33.832,39.336,"region",0,0,0],
 "Anavros":[22.965,39.349,"river",0,0,0],
 "Ancient_Agora_of_Athens":[23.731,37.985,"coord",0,0,0],
@@ -1976,7 +1975,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"97b24a9c6bdc72ee","counts":
 "Angkor_Wat":[103.867,13.413,"coord",0,0,0],
 "Angola":[17.98,-12.18,"country","adm0:ago",0,5.02,11.67,-18.03,24.06,-4.39],
 "Anguilla":[-63.03,18.24,"country","adm0:aia",0,40,-63.17,18.17,-62.97,18.28],
-"Anhakkung":[125.753,39.021,"coord",0,0,0],
 "Anhui":[117.253,31.954,"admin1","adm1:chn:cn-ah",0,13.09,114.876,29.408,119.63,34.643],
 "Aniene":[12.501,41.942,"river",0,0,0],
 "Anjō":[137.08,34.959,"coord",0,0,0],

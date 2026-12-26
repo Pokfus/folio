@@ -95,7 +95,7 @@ function tableOf({ points, countries, resolved, reg, fold, isDeckKey }) {
 
 /* pure: the cards' joins (2026-10-23). For every term that is a location: the registry row named for it on a card it answers (or whose locator it names), else those cards' one locator coordinate.
    `terms` is { slug: { tags, aliases } }; `cards` the merged light+heavy cards; returns { ids: slug → registry id (never an entity for a place term), coords: slug → [lon, lat], left: [{ slug, via, why }] } */
-function joinCards({ terms, cards, reg, fold, pinned }) {
+function joinCards({ terms, cards, reg, fold, pinned, noCardCoordinates = {} }) {
   const ids = {}, coords = {}, left = [];
   const byAnswer = new Map(), byLoc = new Map();
   for (const c of cards || []) {
@@ -131,6 +131,12 @@ function joinCards({ terms, cards, reg, fold, pinned }) {
     if (cls !== "place") continue;   // a state or a people with no face gets no window
     const locs = []; for (const c of cs) if (c.locator && Array.isArray(c.locator.at) && c.locator.at.length === 2) locs.push(c.locator.at);
     if (!locs.length) continue;
+    // A card can locate the surrounding town even when the site itself is uncertain.
+    // Reviewed exclusions apply only to this fallback, after named registry matches.
+    if (Object.hasOwn(noCardCoordinates, slug)) {
+      left.push({ slug, via: "cards", why: noCardCoordinates[slug] });
+      continue;
+    }
     if (locs.every((p) => km(p, locs[0]) < NEAR_KM)) coords[slug] = [locs[0][0], locs[0][1]];
     else left.push({ slug, via: "cards", why: "the cards' locators disagree by more than " + NEAR_KM + " km" });
   }
@@ -238,7 +244,8 @@ function build(opts) {
     else if (!locationClass(terms[slug].tags)) T.left.push({ slug, via: "reviewed", why: "its tags no longer make it a location" });
     else V[slug] = id;
   }
-  const J = joinCards({ terms, cards: Array.isArray(cards) ? cards : cards.cards || [], reg, fold: R.fold, pinned: Object.assign({}, V, T.ids) });
+  const J = joinCards({ terms, cards: Array.isArray(cards) ? cards : cards.cards || [], reg, fold: R.fold,
+    pinned: Object.assign({}, V, T.ids), noCardCoordinates: w.noCardCoordinates });
   const ids = Object.assign({}, T.ids);
   for (const k of Object.keys(J.ids)) if (!ENTITY_KINDS.includes(reg.rows.get(J.ids[k]).kind)) ids[k] = J.ids[k];   // a polity is a window, never a pin
   for (const k of Object.keys(V)) if (!ids[k] && !ENTITY_KINDS.includes(reg.rows.get(V[k]).kind)) ids[k] = V[k];

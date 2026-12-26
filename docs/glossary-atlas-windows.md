@@ -37,6 +37,10 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
   locator coordinate within 25 km (tier 4). A city and the province of its name resolve to the city unless the slug says
   `(state)`, `(province)`, `(region)`; anything else that disagrees is left out and listed (four today: Georgia (state), Grand
   Canal, Rhodes, Lomekwi 3).
+* A card can mark a nearby town or a representative example. When that position would misidentify
+  the glossary subject, record the slug and reason under `noCardCoordinates` in the offline input.
+  The builder reports the omission and still honours a matching named registry row. Revisit the
+  reason if the card locator changes. Keep the survey comparison in the glossary review.
 * `app.js`: `glossWindowSpec`, `glossWindowHTML`, `mountGlossAtlas`, `stopGlossAtlas` beside `glossPlaceId`; the popup's body gained
   `.gloss-atlas`; `.mc-canvas` joined `GLOSS_NODRAG` and `GLOSS_TAP_SKIP` so a finger on the map pans the map, not the phone's
   sheet, and two taps on it are not a close. `atlas/atlas-windows.js`: the `map-gloss` host (`data-map-face`, `-facekind`,
