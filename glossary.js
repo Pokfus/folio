@@ -16731,6 +16731,7 @@ window.GLOSSARY = {
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
+"Restoration_Stela": "c. 1336–1327 BCE",
 "Punt_reliefs": "c. 1473–1458 BCE",
 "Punch-marked_coins": "c. 600–200 BCE",
 "Ptolemaic_coinage": "332–30 BCE (Ptolemaic period)",
@@ -21948,7 +21949,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Industrial_Workers_of_the_World": "1905–present",
 "Selective_Service_Act_of_1917": "1917–1919",
 "Sussex_pledge": "1916–1917",
-"RMS_Lusitania": "1907–1915",
+"RMS_Lusitania": "1906–1915",
 "Zimmermann_telegram": "1917",
 "United_States_declaration_of_war_on_Germany_(1917)": "1917",
 "American_Expeditionary_Forces": "1917–1920",

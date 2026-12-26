@@ -267,6 +267,8 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **1.2220 · Pluto through Pyramidion.** 13 reviews brought the total to 541. Checked the Baekje caption against Liang shu 54, and selected a Liang envoy after rejecting a later Tang image. Corrected the species of ivory in the Predynastic figure caption. Checked both layouts. The fixed series of columns, reliefs and portable items have no single geographic subject.
 
+**1.2221 · Quartzite through Ripple-flaked knife.** 13 reviews brought the total to 554. Object-013 complete. The Met’s record for 54.28.2 identifies hippopotamus in the prose and elephant in the medium field, so the final caption and text say ivory. Tested it again and excluded the terrestrial equator from Saturn’s rings. Verified Rome and astronomy card routes for Mars at both widths.
+
 #### Continuation prompt
 
 > Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 398 complete, two blocked and 16,326 screened only. Preserve previous evidence and assignments. Resume at object-010 with Iron pillar of Delhi. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
