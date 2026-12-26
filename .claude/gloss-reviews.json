@@ -23130,5 +23130,143 @@
     "cardDigest": null,
     "status": "research",
     "notes": "The sunrise study distinguishes construction phases from the proposed wine calendar. First address returned 403. Compare the published alignment and dedication with the sanctuary plan and the nearby Heroon of Aeneas."
+  },
+  "Tomb_100": {
+    "reviewedOn": "2026-12-26",
+    "digest": "445431003ee2a376ed69",
+    "cardDigest": "f4a8b33424927cf855fd",
+    "status": "research",
+    "notes": "The first work identifies an early smiting scene. Check whether the other passage describes a different object of Naqada IC. Resolve repeated URLs and verify the reconstruction of dancers and officials. Check the status of the tomb’s findspot against eg-037."
+  },
+  "Tomb_U-j": {
+    "reviewedOn": "2026-12-26",
+    "digest": "53ffb7eb870f1c26f715",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The first two addresses lead to the same text and the third returned 503. Obtain an independent report on the radiocarbon range. Distinguish labels from vessels and the proposed phonetic readings from signs of ownership. Check whether Q853955 identifies the whole cemetery."
+  },
+  "Tomb_of_Alexander_the_Great": {
+    "reviewedOn": "2026-12-26",
+    "digest": "ab80b6eb6cd49e2841f5",
+    "cardDigest": "2a5b9987116979417a74",
+    "status": "research",
+    "notes": "Two translations of Strabo use Soma and Sema. They represent one ancient account. Check the evidence for a stage at Memphis and the later visitors separately. The palaces do not locate the lost tomb at eg-566’s Alexandria coordinate. Withdrew the fallback at 29.893° E, 31.198° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Tomb_of_Dangun": {
+    "reviewedOn": "2026-12-26",
+    "digest": "6d9de6466c461b4bdb9d",
+    "cardDigest": "f81112d5139f30710c12",
+    "status": "research",
+    "notes": "The account distinguishes the 1993–94 excavation from the other founders’ tomb renovations. Compare ko-062 and the identification claimed by North Korea. Verify the modern monument without assigning a prehistoric date to its occupant."
+  },
+  "Tomb_of_King_Tongmyong": {
+    "reviewedOn": "2026-12-26",
+    "digest": "4feae8f8eeddc9528283",
+    "cardDigest": "0b378f5c85b0c2cc3125",
+    "status": "research",
+    "notes": "The Academy and the study of the founders’ tombs both give 1974. Check the 1993 reconstruction and distinguish the attribution to Jumong from the documented location. Property 1091 component 001 gives 38°53′22″ N, 125°55′47″ E, well away from ko-132’s Pyongyang centre. Withdrew the fallback at 125.753° E, 39.021° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Tophet": {
+    "reviewedOn": "2026-12-26",
+    "digest": "d0c498d1ca9a010fdd7b",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The osteological paper disputes systematic sacrifice at Carthage. Two links returned 503. Obtain the contrary analysis before summarising the age evidence. Separate biblical usage from the modern archaeological category."
+  },
+  "Toumba_building": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f013ce5046d7060dfec6",
+    "cardDigest": "2c258a9d5d8a57a9da94",
+    "status": "research",
+    "notes": "One source reconstructs a wooden veranda. The second returned 403. Check the alternative reconstruction, measurements and sequence of burials and demolition. Compare gr-117 and the Toumba cemetery with the separate settlement at Lefkandi."
+  },
+  "Tower_of_Jericho": {
+    "reviewedOn": "2026-12-26",
+    "digest": "55b966e01df86c6038dc",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The solstice study presents a hypothesis about the mountain’s shadow. First address returned 503. Verify staircase orientation and wall height against Kenyon’s section before weighing the alternatives. Locate the tower within Tell es-Sultan."
+  },
+  "Tucson_Basin": {
+    "reviewedOn": "2026-12-26",
+    "digest": "9ca66790f8fdbec5a57f",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The first study describes interpreted canals of 1750–1500 calibrated BCE. Second address returned 403. Separate the dated maize, ceramics and later field networks at the different sites. Recheck any comparative priority beyond the basin."
+  },
+  "Tura": {
+    "reviewedOn": "2026-12-26",
+    "digest": "ac8995f01ceb65b1a78b",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Separate Strabo’s Trojan tradition from the physical quarries. Recheck Petrie’s 1883 argument about the bulk stone against modern evidence of quarrying on the Giza plateau. Distinguish Tura and nearby working faces. Suppressed the link from the Egyptian village to Anatolian Troy."
+  },
+  "Ufa-II_(hillfort)": {
+    "reviewedOn": "2026-12-26",
+    "digest": "193d56563c9ac73349a6",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Third address returned 503. Compare the faunal sequence and the excavated settlement around the citadel with the medieval market hypothesis. Test the continuity claim against the chronology of Golden Horde deposits. Check the hillfort within modern Ufa."
+  },
+  "Upward_Sun_River_site": {
+    "reviewedOn": "2026-12-26",
+    "digest": "13d5b7b275e6e2afcfeb",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "The genetic account identifies USR1 as the high-coverage sample. Distinguish individual genomes from inferred population divergence. Verify the order of the hearth and interments, local name and restrictions on publishing burial locations."
+  },
+  "Vallum": {
+    "reviewedOn": "2026-12-26",
+    "digest": "c59fcb665c18a1fbed15",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "All three links returned 503. Check the ditch measurements and crossing totals against current sections. Date the civil-boundary interpretation explicitly and distinguish the earthwork from the curtain and its later modifications."
+  },
+  "Vasiliki": {
+    "reviewedOn": "2026-12-26",
+    "digest": "c0f30de7d43dd83031b0",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Rutter records the original House on the Hilltop reconstruction. Verify the two-building revision and distinguish the illustrated jug’s museum date from that of the fires. Check Vasiliki ware, the settlement and the modern village separately."
+  },
+  "Wadi_Digla": {
+    "reviewedOn": "2026-12-26",
+    "digest": "bdb5374a66324685b365",
+    "cardDigest": null,
+    "status": "research",
+    "notes": "Second address returned 503. Check the cemetery’s own excavation seasons within the longer Maadi campaign. Verify phase correlations and burial goods against the grave catalogue. Distinguish the cemetery from the whole desert valley."
+  },
+  "Wanggeom-seong": {
+    "reviewedOn": "2026-12-26",
+    "digest": "17389897b74f8086b26f",
+    "cardDigest": "05faaa5cc2ce11afc0e8",
+    "status": "research",
+    "notes": "The register study identifies households in Chuyuan year four, later than the conquest of 108 BCE. Separate the Shiji wording from inferences based on Lelang finds and ko-059. A modern view of Pyongyang cannot establish the capital’s position."
+  },
+  "Wilusa": {
+    "reviewedOn": "2026-12-26",
+    "digest": "e9abad7e309e92d07076",
+    "cardDigest": "efd679bac32200779e23",
+    "status": "research",
+    "notes": "Both studies discuss the Alaksandu treaty. Verify the date of the later correspondence and the arguments beyond similarity to Ilios. Compare gr-106 and the drawing’s alt text. A point at Troy assumes the disputed identification of a whole territory. Withdrew the fallback at 26.239° E, 39.958° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
+  },
+  "Wu_Liang_Shrine": {
+    "reviewedOn": "2026-12-26",
+    "digest": "f04bc73eff3c98f207ae",
+    "cardDigest": "d41a5f0f63ebe823ebf6",
+    "status": "research",
+    "notes": "The account ties Huang Yi’s claim to 1786. Distinguish inscription, death and carving dates. Review the reconstructed order of the slabs and the attribution to Wu Liang. Check the shrine complex independently of cnh-966’s Jiaxiang point. Withdrew the fallback at 116.342° E, 35.408° N.",
+    "atlas": "research",
+    "window": "improved",
+    "windowChange": "removed"
   }
 }
