@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2275 · ongoing.** All 16,730 terms screened. **908 fully reviewed (5.427%)**, 110 blocked (0.658%) and 15,712 screened only (93.915%). Of the 15,822 unfinished terms, two investigations belong to archaeology 001 and 108 to archaeology 002–005. No records remain in the research state.
+**26 December 2026 · Folio 1.2275 · ongoing.** All 16,730 terms screened. **910 fully reviewed (5.439%)**, 108 blocked (0.646%) and 15,712 screened only (93.915%). Of the 15,820 unfinished terms, two investigations belong to archaeology 001 and 106 to archaeology 002–005. No records remain in the research state.
 
 ## Resume here
 
-**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 44 are complete and 108 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
+**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 46 are complete and 106 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -427,9 +427,11 @@ Imagery references in this pass give zoom, row and column in [Esri World Imagery
 
 **Mycenae.** Compared the gate and the citadel separately with the Dickinson plan, the field team’s northwest aerial, satellite imagery and the Pleiades gate and Circle A positions. The site pin falls at its entrance. Both windows round to the same point at zoom 4. Neither supplies a location for a shaft grave. At Nichoria the Minnesota survey separates the tholos from the settlement. A second control for the grid remains outstanding.
 
+**Mycenae and the remaining archaeology 002 leads.** The short and long approaches distinguish Aegisthus and Clytemnestra even where a window rounds to the same centre as the gate. Both tombs passed the reader checks. Keep the Lions masonry chronology open. For Noguni B obtain Okinawa Prefectural Board of Education report 57. The Acropolis property line cannot establish the extent of the Pelargikon. The two British frontier surveys do not furnish a single provincial boundary. See the individual records for the conflicting Cretan positions and the other survey leads.
+
 #### Continuation prompt
 
-> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 908 complete, 110 blocked, zero in research and 15,712 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 108 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
+> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 910 complete, 108 blocked, zero in research and 15,712 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 106 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
 ### Pilot validation
 
