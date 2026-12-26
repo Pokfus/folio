@@ -16731,6 +16731,7 @@ window.GLOSSARY = {
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
+"Nanhai_One": "Late 12th century",
 "Shabaka_Stone": "c. 716–702 BCE",
 "Shabaka": "c. 716–702 BCE",
 "Twenty-third_Dynasty_of_Egypt": "c. 818–715 BCE",

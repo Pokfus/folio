@@ -10285,7 +10285,7 @@
 "Nervii":{"s":"ok"},
 "Nervous_system":{"s":"ok"},
 "Nesiotes":{"s":"broader","t":"Kritios","rc":"none"},
-"Nestor's_Cup":{"s":"disambig"},
+"Nestor's_Cup":{"s":"ok","t":"Nestor's Cup (Pithekoussai)","m":true},
 "Nestor_Makhno":{"s":"ok"},
 "Netherlands":{"s":"ok"},
 "Netjer_nefer":{"s":"missing"},
