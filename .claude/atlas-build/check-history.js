@@ -377,6 +377,36 @@ function run() {
   const isPres = (ei) => { const k = H.entities[ei] && H.entities[ei].kind; return k === "people" || k === "culture" || k === "extent" || k === "front"; };
   const aliveAt = (y) => H.steps.filter((s) => s[1] <= y && s[2] >= y && !isPres(s[0])).map((s) => s[3]);
   const arcVec = (p) => G.vec(p[0], p[1], Q);
+  // Geometry is immutable per arc and detail level. Index sixteen neighbouring sets together (one set per epoch or presence face).
+  // The mask skips pairs that never coexist. When replaying hits we still check each year's
+  // actual uses, including its exact Greenland segments and owners, before counting that year.
+  const groupSize = 16;
+  function candidates(sets) {
+    const active = new Map(), hits = [];
+    for (let i = 0; i < sets.length; i++) {
+      const bit = 1 << i;
+      for (const fi of sets[i]) for (const ring of T.faces[fi].rings) for (const ref of ring) {
+        const arc = Math.abs(ref) - 1;
+        active.set(arc, (active.get(arc) || 0) | bit);
+      }
+    }
+    const same = (u, v) => u[0] === v[0] && u[1] === v[1];
+    for (let L = 0; L < LODS; L++) {
+      const segs = [];
+      for (const [a, mask] of active) {
+        const g = geom(a, L);
+        const v = g.map(arcVec);
+        for (let i = 1; i < g.length; i++) segs.push([a, g[i - 1], g[i], mask, v[i - 1], v[i]]);
+      }
+      const idx = SegIndex.build(segs.length, Math.max(80, Math.round(0.2 / Q)), (k) => [segs[k][1][0], segs[k][1][1], segs[k][2][0], segs[k][2][1]]);
+      idx.pairs((p, q) => {
+        const s = segs[p], t = segs[q];
+        if (!(s[3] & t[3]) || same(s[1], t[1]) || same(s[1], t[2]) || same(s[2], t[1]) || same(s[2], t[2])) return;
+        if (G.segmentsCross(s[4], s[5], t[4], t[5])) hits.push([L, s, t]);
+      });
+    }
+    return hits;
+  }
   {
     let epochs = 0, borderBad = 0, borderOpenBad = 0, coastBad = 0, crossBad = 0, contestedBad = 0, sameSide = 0;
     const samples = [], coastSamples = []; const crossSites = new Map(), crossByLod = [0, 0, 0];
@@ -399,7 +429,9 @@ function run() {
         uses.get(x[0]).every((u) => H.entities[T.faces[u.face].entity].id === k.entity)));
     };
     const seen = new Set();
+    let group;
     for (let yi = 0; yi + 1 < years.length; yi++) {
+      if (yi % groupSize === 0) group = candidates(years.slice(yi, Math.min(yi + groupSize, years.length - 1)).map(aliveAt));
       const y = years[yi]; const faces = aliveAt(y); if (!faces.length) continue;
       const key = faces.join(","); if (seen.has(key)) continue; seen.add(key); epochs++;
       const uses = new Map();   // arc → [{ face, sign }]
@@ -412,15 +444,15 @@ function run() {
       }
       // a partner is alive through its own face or through any contested face naming it (all of its land may be contested in a year)
       for (const fi of faces) { const e = H.entities[T.faces[fi].entity]; if (e.kind === "contested") { const aliveIds = new Set(); for (const f of faces) { const x = H.entities[T.faces[f].entity]; aliveIds.add(x.id); if (x.kind === "contested") for (const p of x.partners) aliveIds.add(p); } if (!e.partners.every((p) => aliveIds.has(p))) contestedBad++; } }
-      // planarity of the alive faces' arcs at every level
-      const arcList = [...uses.keys()];
-      for (let L = 0; L < LODS; L++) {
-        const segs = [];
-        for (const a of arcList) { const g = geom(a, L); for (let i = 1; i < g.length; i++) segs.push([a, g[i - 1], g[i]]); }
-        const idx = SegIndex.build(segs.length, Math.max(80, Math.round(0.2 / Q)), (k) => [segs[k][1][0], segs[k][1][1], segs[k][2][0], segs[k][2][1]]);
-        let crossings = 0;
-        idx.pairs((p, q) => { const s = segs[p], t = segs[q]; const same = (u, v) => u[0] === v[0] && u[1] === v[1]; if (same(s[1], t[1]) || same(s[1], t[2]) || same(s[2], t[1]) || same(s[2], t[2])) return; if (G.segmentsCross(arcVec(s[1]), arcVec(s[2]), arcVec(t[1]), arcVec(t[2]))) { const kc = L === LODS - 1 && knownCrossing(uses, s, t); if (kc) { knownCross.set(kc, (knownCross.get(kc) || 0) + 1); return; } crossings++; const kind = (x) => T.arcKind[x] === KIND.COAST ? "coast" : (T.coreRef && T.coreRef[x] ? "border-ref" : "own"); const site = `${Math.min(s[0], t[0])}×${Math.max(s[0], t[0])} L${L}`; crossSites.set(site, (crossSites.get(site) || 0) + 1); crossByLod[L]++; if (samples.length < 40 || L === LODS - 1) samples.push(`crossing at ${y} LOD ${L}: arcs ${s[0]}(${kind(s[0])})×${t[0]}(${kind(t[0])}) near ${(s[1][0] * Q).toFixed(3)},${(s[1][1] * Q).toFixed(3)}`); } });
-        crossBad += crossings;
+      for (const [L, s, t] of group) {
+        if (!uses.has(s[0]) || !uses.has(t[0])) continue;
+        const kc = L === LODS - 1 && knownCrossing(uses, s, t);
+        if (kc) { knownCross.set(kc, (knownCross.get(kc) || 0) + 1); continue; }
+        crossBad++;
+        const kind = (x) => T.arcKind[x] === KIND.COAST ? "coast" : (T.coreRef && T.coreRef[x] ? "border-ref" : "own");
+        const site = `${Math.min(s[0], t[0])}×${Math.max(s[0], t[0])} L${L}`;
+        crossSites.set(site, (crossSites.get(site) || 0) + 1); crossByLod[L]++;
+        if (samples.length < 40 || L === LODS - 1) samples.push(`crossing at ${y} LOD ${L}: arcs ${s[0]}(${kind(s[0])})×${t[0]}(${kind(t[0])}) near ${(s[1][0] * Q).toFixed(3)},${(s[1][1] * Q).toFixed(3)}`);
       }
       void X180;
     }
@@ -478,7 +510,8 @@ function run() {
       ringCache.set(k, r); return r; };
     const inRing = (px, py, pts) => { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const ax = wx(pts[i][0], px), ay = pts[i][1], bx = wx(pts[j][0], px), by = pts[j][1]; if ((ay > py) !== (by > py) && 0 < ((bx - ax) * (py - ay)) / (by - ay) + ax) c = !c; } return c; };
     const inPlain = (px, py, pts) => { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const ax = pts[i][0], ay = pts[i][1], bx = pts[j][0], by = pts[j][1]; if ((ay > py) !== (by > py) && px < ((bx - ax) * (py - ay)) / (by - ay) + ax) c = !c; } return c; };
-    const inFace = (px, py, fi) => { let c = false; const rs = T.faces[fi].rings; for (let ri = 0; ri < rs.length; ri++) { const r = ringOf(fi, ri); if (py < r.y0 || py > r.y1 || (!r.wrap && !r.upts && (px < r.x0 || px > r.x1))) continue; if (r.upts ? [-1, 0, 1].some((k) => { const sx = px + k * 2 * X180; return sx >= r.ux0 && sx <= r.ux1 && inPlain(sx, py, r.upts); }) : inRing(px, py, r.pts)) c = !c; } return c; };
+    const ringsByFace = [];
+    const inFace = (px, py, fi) => { let c = false; const rs = ringsByFace[fi] || (ringsByFace[fi] = T.faces[fi].rings.map((_, ri) => ringOf(fi, ri))); for (const r of rs) { if (py < r.y0 || py > r.y1 || (!r.wrap && !r.upts && (px < r.x0 || px > r.x1))) continue; if (r.upts ? [-1, 0, 1].some((k) => { const sx = px + k * 2 * X180; return sx >= r.ux0 && sx <= r.ux1 && inPlain(sx, py, r.upts); }) : inRing(px, py, r.pts)) c = !c; } return c; };
     const seen = new Set(), found = new Map(); let epochs = 0, tested = 0, skipped = 0;
     for (let yi = 0; yi + 1 < years.length; yi++) {
       const y = years[yi]; const faces = aliveAt(y); if (!faces.length) continue; const key = faces.join(","); if (seen.has(key)) continue; seen.add(key); epochs++;
@@ -522,7 +555,10 @@ function run() {
        of residue). Measured on the 2026-10-25 file: 0 at the finest level, 180 at the coarser; the budget is the measurement plus a quarter, the finest level stays exact. */
     const TOWN_EXTENTS = new Set(["pol:ext_athens_and_its_empire", "pol:ext_sparta_and_its_allies"]), TOWN_COARSE_BUDGET = Math.ceil(180 * 1.25);
     const cls = H.faceClass || [], sources = H.sources || [];
-    for (const fi of faces) {
+    let group;
+    for (let i = 0; i < faces.length; i++) {
+      if (i % groupSize === 0) group = candidates(faces.slice(i, i + groupSize).map((fi) => [fi]));
+      const fi = faces[i];
       const f = T.faces[fi]; const isFrontFace = H.entities[f.entity].kind === "front"; if (cls[fi] !== (isFrontFace ? 1 : 2)) clsBad++;   // a front is APPROXIMATE (a redrawn map), every other presence SOFT
       if (!sources[f.source]) srcBad++;
       const seen = new Set();
@@ -532,15 +568,13 @@ function run() {
         if (k === KIND.COAST && ref < 0) coastBack++;
         if (seen.has(a)) coastTwice++; seen.add(a);
       }
-      const segs = [];
-      for (let L = 0; L < LODS; L++) {
-        const sg = [];
-        for (const a of seen) { const g = geom(a, L); for (let i = 1; i < g.length; i++) sg.push([a, g[i - 1], g[i]]); }
-        const idx = SegIndex.build(sg.length, Math.max(80, Math.round(0.2 / Q)), (k) => [sg[k][1][0], sg[k][1][1], sg[k][2][0], sg[k][2][1]]);
-        let n = 0; idx.pairs((p, q) => { const s1 = sg[p], t1 = sg[q]; const same = (u, v) => u[0] === v[0] && u[1] === v[1]; if (same(s1[1], t1[1]) || same(s1[1], t1[2]) || same(s1[2], t1[1]) || same(s1[2], t1[2])) return; if (G.segmentsCross(arcVec(s1[1]), arcVec(s1[2]), arcVec(t1[1]), arcVec(t1[2]))) n++; });
-        if (isFrontFace) { if (L === LODS - 1) frontFine += n; else frontCoarse += n; } else if (L === LODS - 1) crossFine += n; else if (TOWN_EXTENTS.has(H.entities[f.entity].id)) townCoarse += n; else crossCoarse += n;
+      for (const [L, s, t] of group) {
+        if (!seen.has(s[0]) || !seen.has(t[0])) continue;
+        if (isFrontFace) { if (L === LODS - 1) frontFine++; else frontCoarse++; }
+        else if (L === LODS - 1) crossFine++;
+        else if (TOWN_EXTENTS.has(H.entities[f.entity].id)) townCoarse++;
+        else crossCoarse++;
       }
-      void segs;
     }
     for (const i of presIdx) { const e = H.entities[i]; if (!e.span || !Array.isArray(e.cards) || !e.src || !sources.some((x) => x.id === e.src) || !e.note) entBad++; }
     clsBad ? bad("presence: every face is class SOFT (a front: APPROXIMATE)", `${clsBad}`) : ok("presence: every face is class SOFT (a front: APPROXIMATE)", `${faces.length} faces of ${presIdx.length} presences`);
