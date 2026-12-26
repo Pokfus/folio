@@ -17712,7 +17712,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cell_theory": "stated by 1840",
 "Micrographia": "1665",
 "Constitution_of_the_Athenians": "c. 328 – 325 BCE",
-"Animal_style": "c. 800 – 200 BCE",
+"Animal_style": "late 9th to 2nd century BCE",
 "Cimmerians": "c. 1000 – 600 BCE",
 "Sarmatians": "c. 300 BCE – 400 CE",
 "Scythians": "c. 700 – 300 BCE",
@@ -18180,7 +18180,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Praying_town": "1651 – 1675",
 "Pueblo_Revolt": "10 August 1680",
 "Reconquest_of_New_Mexico": "1692 – 1696",
-"Wampum": "c. 1600 – 1700",
+"Wampum": "17th century as colonial currency",
 "Battle_of_Oriskany": "6 August 1777",
 "Deerskin_trade": "c. 1670 – 1820",
 "Indian_slave_trade": "c. 1492 – 1867",
@@ -21384,7 +21384,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Black_Obelisk_of_Shalmaneser_III": "c. 828 – 827 BCE",
 "Khorsabad_Lamassu": "c. 713 – 706 BCE",
 "Harp_Player_of_Keros": "c. 2800–2200 BCE",
-"Tell_Asmar_Worshipper": "c. 2900–2550 BCE",
+"Tell_Asmar_Worshipper": "c. 2900–2600 BCE",
 "Standard_of_Ur": "c. 2600–2400 BCE",
 "Ram_in_a_Thicket": "c. 2600–2400 BCE",
 "Bull_Headed_Lyre_of_Ur": "c. 2550–2400 BCE",
@@ -22622,7 +22622,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "High_Priest_of_Amun": "New Kingdom to 25th Dynasty; governed the south c. 1069–945 BCE",
 "Bab_el-Gasus": "c. 1069–945 BCE; opened 1891",
 "Greenfield_Papyrus": "c. 1069–945 BCE, probably near the end",
-"Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun": "c. 874–825 BCE",
+"Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun": "9th century BCE",
 "Hoshea": "c. 732–722 BCE",
 "Osorkon_Bust": "c. 924–889 BCE",
 "Battle_of_Qarqar": "853 BCE",
@@ -24973,7 +24973,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fabi_(currency)": "Introduced in November 1935",
 "HMS_Royal_Oak_(08)": "Sunk on 14 October 1939",
 "Huizi_(currency)": "Government issues from 1160",
-"Raising_the_Flag_on_Iwo_Jima": "23 February 1945"
+"Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
+"Roof-end_Tile_with_Human_Face_Motif": "c. 7th century CE",
+"Sebek-khu_Stele": "12th Dynasty, reign of Senusret III",
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36597,7 +36599,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Imjin_River": ["Imjingang"],
 "Krisa": ["Crisa","Crissa"],
 "Carnelian": ["cornelian"],
-"Iapetus_(moon)": ["Iapetus"]
+"Iapetus_(moon)": ["Iapetus"],
+"Sinan_(compass)": ["south-pointing ladle","south-pointing spoon"],
+"Tribunal_(Roman)": ["Roman tribunal","Roman tribunals"],
+"Triton_(moon)": ["Triton (moon)","Neptune’s moon Triton"],
+"Uranus_(planet)": ["Uranus (planet)","planet Uranus"],
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53768,7 +53774,8 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Ikenobō_Senkō_II": "Ikenobō Senkō II",
 "Kisegawa": "Kisegawa",
 "Tatehana": "Tatehana",
-"Mixis": "Mixis"
+"Mixis": "Mixis",
+"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan",
 });
 
 /* ============================================================================
