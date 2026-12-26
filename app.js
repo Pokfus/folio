@@ -1542,6 +1542,7 @@
     "Pig_iron": ["Pig"],
     "Serpent_Column": ["Pausanias"],
     "Steamship": ["Sirius"],
+    "Trireme": ["Olympias"],
     Plaster: ["Paris"],
     Cast_iron: ["Pig"],
     Chigi_vase: ["Paris"],

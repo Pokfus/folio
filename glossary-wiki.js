@@ -521,7 +521,7 @@ window.GLOSSARY_WIKI = {
 "Triparadisus": "Triparadeisos",
 "Trojan_Women": "The Trojan Women",
 "Tsurugaoka_Hachiman-gū": "Tsurugaoka Hachimangū",
-"Tyrannicides": "Tyrannicide",
+"Tyrannicides": "Harmodius and Aristogeiton (sculpture)",
 "USS_Arizona_(BB-39)": "USS Arizona",
 "Uicheon": "Ŭich'ŏn",
 "Uiju": "Uiju County",
