@@ -1,12 +1,12 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2277 · ongoing.** All 16,730 terms screened. **916 fully reviewed (5.475%)**, 107 blocked (0.640%) and 15,707 screened only (93.885%). Of the 15,814 unfinished terms, two investigations belong to archaeology 001 and 105 to archaeology 002–005. No records remain in the research state.
+**26 December 2026 · Folio 1.2278 · ongoing.** All 16,730 terms screened. **920 fully reviewed (5.499%)**, 113 blocked (0.675%) and 15,697 screened only (93.825%). Of the 15,810 unfinished terms, two investigations belong to archaeology 001 and 105 to archaeology 002–005 and 6 to archaeology 006. No records remain in the research state.
 
 ## Resume here
 
 **All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 47 are complete and 105 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
 
-**Archaeology 006 has 38 assignments.** 5 complete, 0 blocked and 33 screened only. Read the notes for this batch below before proceeding.
+**Archaeology 006 has 38 assignments.** 9 complete, 6 blocked and 23 screened only. Read the notes for this batch below before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -38,17 +38,17 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2277 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2278 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,002 / 6,726 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,004 / 6,724 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,664 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,040 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,472 / 12,258 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,932 / 13,798 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,075 |
-| Both image and window | 1,212 | 1,213 | 1,234 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,654 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,050 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,477 / 12,253 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,930 / 13,800 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,073 |
+| Both image and window | 1,212 | 1,213 | 1,237 |
 | No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
@@ -443,9 +443,11 @@ Imagery references in this pass give zoom, row and column in [Esri World Imagery
 
 **First five, 1.2277.** Confirmed all 38 assignments against the live register. Reviewed ’Ain Ghazal, Abu Gorab, Abu Rawash, Abusir and Abydos. The five rewrites have 100–108 rendered words apiece with every sentence cited. Restored the dedicated Jordanian article, kept the two-headed bust and added four illustrations from checked card records. The Abydos tag difference is intentional. The five location checks use the site as the subject, without claiming individual findspots.
 
+**Archaeology 006, Ach to Anatolia.** Ten rewrites. Removed the general agora’s Athens focus and the Al Mina point in modern housing. Added five pictures and expanded the credit and description for the map of Asia Minor. Corrected links to China’s Three Kingdoms, an ironclad and the Amsa-dong neighbourhood. The Korean register also supplies separate positions for five earlier investigations. At Seokjang-ri the roughly 423 m difference from Bae remains significant. At Bangudae the rock record distinguishes the southern bend from the property reference. Check chronology separately. The concurrent ru-725 abstract from `286499aee` is included.
+
 #### Continuation prompt
 
-> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 916 complete, 107 blocked, zero in research and 15,707 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 105 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
+> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 920 complete, 113 blocked, zero in research and 15,697 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 105 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
 ### Pilot validation
 

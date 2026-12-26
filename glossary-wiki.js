@@ -22,6 +22,7 @@ window.GLOSSARY_WIKI = {
 "Albuquerque": "Albuquerque, New Mexico",
 "Allied_Military_Government_for_Occupied_Territories": "Allied Military Government of Occupied Territories",
 "Americo-Liberians": "Americo-Liberian people",
+"Amsa-dong": "Amsa-dong Prehistoric Site",
 "An_Lushan_Rebellion": "An Lushan rebellion",
 "Anavysos_Kouros": "Kroisos Kouros",
 "Ancestor_cult": "Veneration of the dead",
