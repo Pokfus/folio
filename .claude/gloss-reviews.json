@@ -26006,41 +26006,184 @@
   },
   "Pit_1_(Terracotta_Army)": {
     "reviewedOn": "2026-12-26",
-    "digest": "e17eb386f53b1488bbfa",
+    "digest": "28bbab6787cec4b47892",
     "cardDigest": null,
-    "status": "research",
-    "notes": "The third source describes eleven parallel trenches. Check excavation dates and whether counts include horses, chariots or estimates of unexcavated rows. Test the short form Pit 1 and locate the pit independently of the emperor’s mound."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Martinón-Torres and the Xinhua excavation report with EBSCO’s layout. Kept the estimate apart from the excavated count. Short name qualified by the army. No verified Pit 1 image.",
+    "issues": [
+      "Locate the specific pit and its orientation independently of the mausoleum mound before framing."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e17eb386f53b1488bbfa",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "The third source describes eleven parallel trenches. Check excavation dates and whether counts include horses, chariots or estimates of unexcavated rows. Test the short form Pit 1 and locate the pit independently of the emperor’s mound."
+      }
+    ]
   },
   "Po_valley": {
     "reviewedOn": "2026-12-26",
-    "digest": "04a022a550a0d65a1355",
+    "digest": "366589a4293db5c2a95c",
     "cardDigest": null,
-    "status": "research",
-    "notes": "Second address returned 403. Distinguish artificial diversions of the Crostolo from natural movement. Check the dates against the Reggio Emilia reconstruction and distinguish the river floodplain from the whole drainage basin."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Britannica’s river and drainage account with Brandolini’s imagery study. Dropped unverified dates for diversions at Reggio Emilia. Confirmed the capitalised article redirect. No local scene represents the floodplain.",
+    "issues": [
+      "Check a regional frame against the mapped floodplain and its delta, excluding the mountain catchment."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "04a022a550a0d65a1355",
+        "cardDigest": null,
+        "status": "research",
+        "notes": "Second address returned 403. Distinguish artificial diversions of the Crostolo from natural movement. Check the dates against the Reggio Emilia reconstruction and distinguish the river floodplain from the whole drainage basin."
+      }
+    ]
   },
   "Pyramid_of_Menkaure": {
     "reviewedOn": "2026-12-26",
-    "digest": "08e6702fc0881eba3ba3",
+    "digest": "95aa5ca8cefa2d129493",
     "cardDigest": "315ebdcf08d04a7074df",
-    "status": "research",
-    "notes": "Confirm the casing course count against the pyramid survey. Check the inference from size to royal power and the documentation of the ship’s loss separately. Compare the southern pyramid’s location with the Giza point on eg-112."
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared the ministry account with Petrie on the unfinished surface and Vyse on the loss. Removed the inference about declining power. Idzkiewicz’s view shows Menkaure with subsidiary pyramids as on eg-112.",
+    "issues": [
+      "Register the third pyramid on an independent Giza survey before retaining the existing 31.128 E, 29.973 N window."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "08e6702fc0881eba3ba3",
+        "cardDigest": "315ebdcf08d04a7074df",
+        "status": "research",
+        "notes": "Confirm the casing course count against the pyramid survey. Check the inference from size to royal power and the documentation of the ship’s loss separately. Compare the southern pyramid’s location with the Giza point on eg-112."
+      }
+    ]
   },
   "Qin_long_walls": {
     "reviewedOn": "2026-12-26",
-    "digest": "06f078789385033b2da2",
+    "digest": "cd3f1e1da4cc1d703692",
     "cardDigest": "8e192aa4d257a8867681",
-    "status": "research",
-    "notes": "The Yin Mountains study distinguishes one Qin and two Han walls. Fourth address returned 500. Check cnh-207 and the Shiji endpoints against separately dated segments. Guyang represents only a portion of one proposed alignment. Withdrew the fallback at 110.06° E, 41.03° N.",
-    "atlas": "research",
-    "window": "improved",
-    "windowChange": "removed"
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "na",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "blocked",
+    "window": "na",
+    "windowChange": "na",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared both survey papers with cnh-207. Figure 5 shows the earlier Shaanxi towers under CC BY. Retained the textual date as reported by Li and colleagues. No continuous surveyed route inferred.",
+    "issues": [
+      "Compare dated segments with a regional frame. The Guyang window covers only one part of one alignment and cannot represent both periods."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "06f078789385033b2da2",
+        "cardDigest": "8e192aa4d257a8867681",
+        "status": "research",
+        "notes": "The Yin Mountains study distinguishes one Qin and two Han walls. Fourth address returned 500. Check cnh-207 and the Shiji endpoints against separately dated segments. Guyang represents only a portion of one proposed alignment. Withdrew the fallback at 110.06° E, 41.03° N.",
+        "atlas": "research",
+        "window": "improved",
+        "windowChange": "removed"
+      }
+    ]
   },
   "Rock-cut_tomb": {
     "reviewedOn": "2026-12-26",
-    "digest": "e37855d2d9ec4eb539c6",
+    "digest": "1aa48b95d47a68bc4fba",
     "cardDigest": "7bb244e09bcac2109d2f",
-    "status": "research",
-    "notes": "Compare eg-769 with published Giza sections. Distinguish cliff-cut and quarry tombs and check the claim about the earliest examples. A remote location alone does not establish a king’s motive for choosing it."
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "ok",
+    "related": "ok",
+    "notes": "Compared Jánosi’s Giza chapels with the ministry accounts for Beni Hasan and the royal valley and eg-769. Dropped an unsupported motive and restricted priority to Giza. A single mapped site or layer would misrepresent this type. No cleared view showing the cut and chamber together.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e37855d2d9ec4eb539c6",
+        "cardDigest": "7bb244e09bcac2109d2f",
+        "status": "research",
+        "notes": "Compare eg-769 with published Giza sections. Distinguish cliff-cut and quarry tombs and check the claim about the earliest examples. A remote location alone does not establish a king’s motive for choosing it."
+      }
+    ]
   },
   "Sannai-Maruyama": {
     "reviewedOn": "2026-12-26",
