@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2255 · ongoing.** All 16,730 terms screened. **876 fully reviewed (5.236%)** including the earlier new term Arbon, 142 partially investigated (0.849%) and 15,712 screened only (93.915%). Of the 15,854 unfinished terms, 18 are blocked and 124 have open research records. Two blocks belong to archaeology 001 and the remaining 140 investigations to archaeology 002–005.
+**26 December 2026 · Folio 1.2273 · ongoing.** All 16,730 terms screened. **901 fully reviewed (5.386%)**, 117 blocked (0.699%) and 15,712 screened only (93.915%). Of the 15,829 unfinished terms, two investigations belong to archaeology 001 and 115 to archaeology 002–005. No records remain in the research state.
 
 ## Resume here
 
-**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** In 002, follow up Amaravati Stupa, Anak Tomb No. 3 and Ancient Tombs at Longtou Mountain with survey evidence. The first entry still needing the full prose and evidence pass is Mirgissa. Read the notes and issues for each term before work. Keep the existing record in its history when continuing an investigation.
+**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of the 115 blocked reviews, 114 need further Atlas investigation. Hall of the Bulls needs its date checked against art-016. Start with the conflicting site positions for Amaravati, Anak, Longtou and Mirgissa. Read the latest investigation below and each term’s notes and issues. Keep the existing record in its history when continuing an investigation.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -36,32 +36,32 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2255 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2273 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,962 / 6,766 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,999 / 6,729 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,793 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 911 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,443 / 12,287 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,940 / 13,790 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,858 / 0 / 1,082 |
-| Both image and window | 1,212 | 1,213 | 1,227 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,669 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,035 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,468 / 12,262 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,939 / 13,791 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,857 / 0 / 1,082 |
+| Both image and window | 1,212 | 1,213 | 1,236 |
 | No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
-| Possible missing sentence markers | 556 | 554 | 498 |
+| Possible missing sentence markers | 556 | 554 | 488 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,172 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,240 / 1,949 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,245 / 1,951 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
-* **Citations.** 278 terms repeat a first URL, sometimes for different passages. 1,064 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 306 at or above the source threshold with open counts no higher than paid counts, and 103 with missing labels. The stricter end-of-note pattern flags 142. Investigate formatting and qualifying exceptions individually.
-* **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,086 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
-* **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,254 terms. A further check flags 864 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
-* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 503 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 823, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 21. Strong visual subjects without pictures went from 3,155 to 2,595 under a conservative first-tag test.
+* **Citations.** 276 terms repeat a first URL, sometimes for different passages. 1,060 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 303 at or above the source threshold with open counts no higher than paid counts, and 101 with missing labels. The stricter end-of-note pattern flags 137. Investigate formatting and qualifying exceptions individually.
+* **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,088 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
+* **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,255 terms. A further check flags 864 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
+* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 504 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
+* **Atlas and images.** 820 place candidates lacked a window, now 824, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -382,9 +382,38 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **Validation.** Zero register drift. Prose and sentence checks, both data splits, questions, card plans and standards, Wikipedia, sizes, house numbers, documentation, place generation and migration passed. Style reports legacy findings. Site-wide citation diagnostics still flag 23 terms below two sources, 306 lacking an open majority at the threshold and 103 with missing access labels. The registry suite passed 154 checks on rerun with working subprocesses, and the study suite passed 160. Browser passes covered the glossary page (38), image (44), sources (77), book links (17), deck glossary (22) and daily quote (7). The Atlas suite passed 41 checks before timing out on the Olduvai Gorge close button at line 207 with WebGL disabled. The isolated fallback section passed all four checks with a 150-second local click timeout. No repository timeout changed.
 
+### Archaeology 002–005 · Mirgissa onward · 26 December 2026
+
+**Intake.** At `2938e0ff2` on [PR #1249](https://github.com/Pokfus/folio/pull/1249), the live check reproduced 876 complete, 18 blocked, 124 in research and 15,712 screened only. Main was still at `16383ef01`. The [incoming CI run](https://github.com/Pokfus/folio/actions/runs/52001645284) passed fast checks and failed the two separate Atlas jobs and all seven browser shards. No additional branch changes surfaced on refetch. The preceding section records the earlier state of this same PR.
+
+| Batch | Assigned | Rewritten this pass | Newly complete | Total complete | Blocked |
+|---|---:|---:|---:|---:|---:|
+| archaeology-002 | 38 | 19 | 4 | 10 | 28 |
+| archaeology-003 | 38 | 34 | 10 | 12 | 26 |
+| archaeology-004 | 38 | 36 | 7 | 9 | 29 |
+| archaeology-005 | 38 | 35 | 4 | 6 | 32 |
+| Total | 152 | 124 | 25 | 37 | 115 |
+
+**Review.** Each of the 124 rewrites has five sentences and 100–105 rendered words. Fifty-seven cite two works, 57 cite three, nine cite four and one cites six, giving 327 references counted by entry. Across all 152 the range is 100–108 words, with 406 references, markers on each sentence and an open majority in each entry. Preserved all 1,018 incoming review records directly or in history. Compared every assignment and paired-card fingerprint against the incoming register. The 12 previous approvals stand. Of the 124 rewrites, 99 still have outstanding issues. All 16 previous blocks were investigated again and remain blocked. See the individual evidence and next checks in `.claude/gloss-reviews.json`.
+
+**Survey priorities.**
+
+* At Amaravati the monument identifier N-AP-54 and district do not locate the stupa on the modern grid. The Anak preservation map repeats the nomination coordinates and leaves the discrepancy with the image location unresolved. At Longtou the described terraces extend about 200 m. The two candidate locations are kilometres apart.
+* At Mirgissa the registry town at 31.1667° E, 21.8167° N and the proposed fort near 30.97° E, 21.48° N differ substantially. Verify the pre-inundation survey before accepting the existing frame. At KV5 and KV55 the expedition grid places the entrances about 44 m apart. Establish its datum before transferring either position. Removed the Umm el-Qa’ab cemetery pin and window from Tomb U-j.
+* At Saint-Acheul the historic parcel numbers need a concordance with the modern Amiens cadastre. The Mycenae map has a scale but lacks a coordinate grid. Separate the gate, grave circles and individual tombs. At Xibeigang the visitor plan locates exhibition halls and specific pits within a much larger property. At Lomekwi the discovery account still leaves the trench position open.
+* Keep the date of the Hall of the Bulls separate from dates on objects left by cave visitors. Check the date range on art-016. Bangudae also needs the narrower card chronology reconciled. Check the Songgungni dagger accession and excavation catalogue before signing off the illustration.
+
+**Atlas and discovery.** The 34 remaining windows include 20 pins. None uses a dated face. Retest the blocked locations and historical extents individually. The serial Rhine property and the Vallum surveys show why a single fort would misrepresent either line. The Qin surveys distinguish alignments and periods. South Indian megaliths and Mesara tholoi are dispersed monument types. These five reviews now document why a single point or historical face would mislead. Removed the Konso link to Karati. Suppressed links from modern Buyeo to the ancient polity in Songgungni and Ssangbuk-ri and from the Lavinium sanctuary to Greek altars.
+
+**Reader and media.** Repeated keyboard search and popup checks for the rewrites at 1280 pixels in light mode and 390 in dark mode. Checked links, marker activation, source counts, scrolling, overflow, windows, pins and image enlargement and dismissal with saved image responses. Added 25 illustrations, revised 17 sets of metadata, retained 12 images, replaced one and left 69 entries unillustrated. The verified Kamilari view on gr-035 replaced the figurine plate. Across all four batches 77 entries have pictures and 72 match 74 cards.
+
+**Validation.** Zero register drift. The four link checks covered 83, 101, 92 and 92 addresses. They found no confirmed broken links, 45 cross-host moves and ten inconclusive responses. Shared addresses can recur between batches. Prose, sentence limits, both splits, Wikipedia, card plans and standards, questions, house numbers, sizes, documentation, place generation and migration passed. The standalone place check passed 35 after a concurrent fixture change during registry testing. Registry and study passed 154 and 160. Style findings remain. The site-wide source diagnostic reports 23 below threshold, 303 lacking an open majority at threshold and 101 with missing labels.
+
+Glossary page (38), image (44), sources (77), book links (17), deck glossary (22) and daily quote (7) passed. The stock Atlas window test again passed 41 checks before timing out on the Olduvai close control with WebGL disabled. All four fallback checks passed separately with a 150-second local click timeout. The checked-in test is unchanged.
+
 #### Continuation prompt
 
-> Continue from the latest merged register. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 876 complete, 18 blocked, 124 in research and 15,712 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
+> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 901 complete, 117 blocked, zero in research and 15,712 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Resume archaeology 002–005 with the 115 open investigations above. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
 ### Pilot validation
 
