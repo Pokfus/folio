@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":{"terms":1841,"points":1605,"countries":236,"windows":2899,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7eeaab0c82f59b18","counts":{"terms":1839,"points":1603,"countries":236,"windows":2897,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1035,7 +1035,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":
 "Mortuary_Temple_of_Amenhotep_III":"pl:q1058753",
 "Moscow":"city:1159151585",
 "Moscow_Oblast":"adm1:rus:ru-mow",
-"Mostagedda":"pl:q3866147",
 "Mount_Danxia":"pl:q1165197",
 "Mount_Elbert":"pl:q657225",
 "Mount_Elbrus":"pl:q43105",
@@ -1074,7 +1073,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":
 "Myrtos":"pl:q476546",
 "Mytilene":"pl:q189059",
 "N'Djamena":"city:1159150863",
-"Nabta_Playa":"pl:q1535226",
 "Nagano_(city)":"city:1159149961",
 "Nagaoka-kyō":"pl:q1052803",
 "Nagasaki":"city:1159150893",
@@ -3444,7 +3442,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":
 "Montana":[-110.044,46.997,"admin1","adm1:usa:us-mt",0,8.31,-116.049,44.377,-104.039,48.993],
 "Monte_Albán":[-96.768,17.044,"coord",0,0,0],
 "Monte_Cassino":[13.833,41.49,"coord",0,0,0],
-"Monte_Testaccio":[12.481,41.898,"coord",0,0,0],
+"Monte_Testaccio":[12.475516,41.875954,"coord",0,0,0],
 "Monte_Verde":[-73.204,-41.505,"site",0,0,0],
 "Montenegro":[19.14,42.8,"country","adm0:mne",0,40,18.43,41.85,20.35,43.55],
 "Montevideo":[-56.173,-34.856,"capital",0,0,0],
@@ -3464,7 +3462,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":
 "Moscow_Kremlin_Wall":[37.614,55.754,"coord",0,0,0],
 "Moscow_Oblast":[38.671,55.151,"admin1","adm1:rus:ru-mow",0,24.08,35.171,54.245,40.206,56.953],
 "Moskva_(river)":[37.618,55.751,"coord",0,0,0],
-"Mostagedda":[31.383,27.083,"site",0,0,0],
 "Moundville":[-87.631,33.005,"coord",0,0,0],
 "Mount_Ararat":[44.298,39.702,"coord",0,0,0],
 "Mount_Asama":[138.523,36.407,"coord",0,0,0],
@@ -3544,7 +3541,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":
 "Myrtos":[25.584,35.004,"town",0,0,0],
 "Mytilene":[26.554,39.105,"city",0,0,0],
 "N'Djamena":[15.047,12.115,"capital",0,0,0],
-"Nabta_Playa":[30.726,22.508,"site",0,0,0],
 "Nachi_Falls":[135.891,33.672,"coord",0,0,0],
 "Nagano_(city)":[138.17,36.65,"town",0,0,0],
 "Nagaoka-kyō":[135.703,34.943,"site",0,0,0],

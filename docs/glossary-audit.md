@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2306 · ongoing.** All 16,730 terms screened. **988 complete (5.906%)**, 156 blocked (0.932%) and 15,586 screened only (93.162%). None in research.
+**27 December 2026 · Folio 1.2307 · ongoing.** All 16,730 terms screened. **993 complete (5.935%)**, 158 blocked (0.944%) and 15,579 screened only (93.120%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 009 at Mochlos**, then Mohenjo-daro, Monte Testaccio, Monte Verde, Mostagedda. The live batch has 14 complete, 1 blocked and 22 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 009 at Nazlet Khater**, then Neandertal, Near East, Newgrange, Nyayanga. The live batch has 19 complete, 3 blocked and 15 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -552,3 +552,5 @@ On this branch the initial check exposed stale place-date counts after the Mirgi
 [Draft #1254](https://github.com/Pokfus/folio/pull/1254) starts at merge `a0349ed40`, identical in tree to `06b2497ca`. On arrival the register matched the 1.2304 handover exactly. In 1.2305, profiling Olduvai without WebGL found 21,427 samples in Canvas closePath under fillTriangles. Letting fill close the subpaths reduced a measured close from 9.997 s to 116 ms, with identical RGBA pixels on the settled map. The original window test passed 44/44. Neither tests nor timeouts changed.
 
 **1.2306.** Completed Mesara, Messenia, Midea, Minoan palace and Minoan water management. Corrected gr-070’s article to the citadel. Minoan Kythera remains blocked on gr-049’s association with a town. Removed five misleading windows and added three pictures. Inspected both reader sizes using saved downloads. The register showed only the six expected changes before generation and zero afterwards.
+
+**1.2307.** Completed Mochlos, Mohenjo-daro, Monte Testaccio, Monte Verde and Myrtos. The hill uses the Pleiades polygon’s representative point. Keep the opposing Monte Verde interpretations together. Mostagedda needs a cemetery survey tie and Nabta Playa needs both a basin plan and a check of the card dates. Removed both windows and added the grave 3522 ivory to Mostagedda. Both reader sizes passed, with seven changes before generation and zero afterwards.

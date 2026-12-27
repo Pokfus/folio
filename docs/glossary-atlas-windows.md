@@ -21,6 +21,8 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
 
 **Site checks, 27 December 2026.** The Heraion of Samos and gr-165 now share the sanctuary Q841207. For Hohle Fels, Isedōtai, Lascaux, Ledi-Geraru, Liang Bua, Lumbini, Maadi, Markiani and Meadowcroft Rockshelter, `citedWindows` in the build input records the published position and the URL of the supporting glossary source. Check the original coordinates and terrain before adding one. The builder checks the citation, bounds and conflicting assignments offline. These windows carry no personal pin. Keep the old fallback suppressed when a nearby settlement, island or another excavation would be misleading. For Merimde Beni Salama the shared card location on eg-019 comes from the survey grid in Rowland fig. 1. Check the strip by the road junction before adjusting it.
 
+For Monte Testaccio use the representative point of Pleiades 375710890 (CSV extent version 5) in `citedWindows`. The municipal marker lies just beyond the northern edge of this polygon. Keep the Rome fallback on rm-534 suppressed here.
+
 **The pieces.**
 
 * `atlas/data/glossary-places.js` is **format 2**: `ids` (the pin, as before, now 781 terms) and `windows` — per term

@@ -286,6 +286,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Monte_Testaccio": {
+"at": [12.475516, 41.875954],
+"source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz"
+},
 "Meadowcroft_Rockshelter": {
 "at": [-80.491338, 40.286432],
 "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002480_text"
@@ -324,6 +328,9 @@
 }
 },
 "noCardLocations": {
+"Monte_Testaccio": "The rm-534 pin names Rome. Use the representative point of the hill in Pleiades 375710890.",
+"Mostagedda": "The registry point in cultivated fields lacks a tie to Brunton’s cemetery areas on the desert edge.",
+"Nabta_Playa": "The two cards repeat the article coordinate. Check the original circle against the basin survey.",
 "Mesara": "The gr-035 label point covers only the western part of the plain described by Watrous et al. ch. 3.",
 "Messenia": "Q11723843 is the modern regional unit. Its label near Kalamata cannot frame ancient Messenia.",
 "Minoan_Kythera": "The island and its dispersed settlements cannot be represented by the ancient town of Cythera or a single inland point.",
@@ -844,7 +851,6 @@
 "Morioka": "city:1159147181",
 "Moroni": "city:1159149083",
 "Mortuary_Temple_of_Amenhotep_III": "pl:q1058753",
-"Mostagedda": "pl:q3866147",
 "Mount_Juktas": "pl:q3321879",
 "Mount_Li": "pl:q844360",
 "Murmansk_Oblast": "adm1:rus:ru-mur",
