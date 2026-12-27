@@ -282,6 +282,18 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Sanxingdui": {
+"at": [104.199444, 30.993889],
+"source": "https://whc.unesco.org/en/tentativelists/5816/"
+},
+"Saqqara": {
+"at": [31.218732, 29.871323],
+"source": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara"
+},
+"Sibudu_Cave": {
+"at": [31.086111, -29.523889],
+"source": "https://whc.unesco.org/document/199122"
+},
 "Poverty_Point": {
 "at": [-91.406389, 32.636944],
 "source": "https://whc.unesco.org/en/list/1435"
@@ -340,6 +352,11 @@
 }
 },
 "noCardLocations": {
+"Sanxingdui": "Use the location of the archaeological site given in the Chinese submission.",
+"Saqqara": "Use the ministry’s marker at the necropolis rather than the settlement in the cultivated valley.",
+"Sarkel": "The fortress predates the reservoir. Do not mark the present water as the site without a controlled survey.",
+"Seven_Hills_of_Rome": "One point cannot locate all seven of the named hills.",
+"Sibudu_Cave": "Use the nomination reference for component 003, checked against map 9.",
 "Royal_Cemetery_at_Ur": "Tell el-Muqayyar covers the city. The tombs occupy one burial field.",
 "Royal_necropolis_of_Byblos": "The shafts require registration against the excavation plan and coastal cliff.",
 "Royal_tombs_of_Tanis": "The temple precinct contains several monuments besides the southwestern royal cemetery.",
@@ -1067,7 +1084,6 @@
 "Shizuoka_(city)": "city:1159141267",
 "Shuntian_Prefecture": "pl:q7334692",
 "Si_River": "pl:q1012627",
-"Sibudu_Cave": "pl:q1322486",
 "Sidon": "city:1159129477",
 "Siena": "pl:q2751",
 "Silicon_Valley": "pl:q163820",

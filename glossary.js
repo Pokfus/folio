@@ -16907,7 +16907,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Y-chromosomal_Adam": "c. 300,000 – 200,000 years ago",
 "Aterian": "c. 145,000 – 30,000 BP",
 "Howiesons_Poort": "c. 64,800 – 59,500 BP",
-"Sibudu_Cave": "occupied c. 77,000 – 38,000 BP",
+"Sibudu_Cave": "bone tools c. 80,000 – 60,000 BP",
 "Border_Cave": "Bedding at least 200,000 years old",
 "Klasies_River_Caves": "occupied at least 110,000 years ago",
 "Pinnacle_Point": "early occupation c. 165,000 BP",
@@ -18981,7 +18981,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Trajan's_Forum": "dedicated 112 CE",
 "Trajan's_Market": "c. 100 – 112 CE",
 "Alimenta": "97 or 99 CE - 3rd century CE",
-"Sarmizegetusa_Regia": "c. 1st century BCE - 106 CE",
+"Sarmizegetusa_Regia": "Dacian capital c. 1st century BCE – 106 CE",
 "Latin_War": "340 – 338 BCE",
 "Romulus": "traditionally 753 BCE",
 "Numa_Pompilius": "traditionally 715 – 672 BCE",
@@ -19021,7 +19021,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Olga_of_Kiev": "c. 890 – 969 CE",
 "Pereyaslavets": "967 – 971 CE",
 "Rus'–Byzantine_Treaty": "911 – 971 CE",
-"Sarkel": "c. 830s – 965 CE",
+"Sarkel": "built in the 9th century CE",
 "Sviatoslav_I": "c. 943 – 972 CE",
 "Anna_Porphyrogenita": "died between 1008 and 1011",
 "Boris_and_Gleb": "killed 1015",
@@ -27474,7 +27474,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Olga_of_Kiev": ["Olga","Olga of Kyiv","Saint Olga","Princess Olga"],
 "Pereyaslavets": ["Pereiaslavets"],
 "Rus'–Byzantine_Treaty": ["Rus'-Byzantine treaty","Rus'–Byzantine treaties","Russo-Byzantine treaties"],
-"Sarkel": ["Belaya Vezha"],
+"Sarkel": ["Belaya Vezha","Bela Vezha"],
 "Sviatoslav_I": ["Sviatoslav","Svyatoslav","Sviatoslav Igorevich","Sphendosthlavos"],
 "Anna_Porphyrogenita": ["Anna of Byzantium"],
 "Boris_and_Gleb": ["Saints Boris and Gleb"],
@@ -36626,7 +36626,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Palaikastro": ["Roussolakkos","Rousolakkos"],
 "Phylakopi": ["Phylakopi on Melos"],
 "Pseira": ["Psira"],
-"Pungnaptoseong": ["Pungnap Toseong","P'ungnapt'osŏng"]
+"Pungnaptoseong": ["Pungnap Toseong","P'ungnapt'osŏng"],
+"Sibudu_Cave": ["Sibhudu","Sibhudu Cave"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -41124,7 +41125,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Trajan's_Forum": ["building","place","art","history","rome","classical"],
 "Trajan's_Market": ["building","place","history","rome","archaeology","classical"],
 "Alimenta": ["practice","institution","history","rome","society","classical"],
-"Sarmizegetusa_Regia": ["place","site","archaeology","history","dacia","classical"],
+"Sarmizegetusa_Regia": ["place","archaeology","history","dacia","classical"],
 "Kemet": ["concept","geography","history","egypt","africa"],
 "Flooding_of_the_Nile": ["event","geography","egypt","nature","climate","agriculture"],
 "Upper_and_Lower_Egypt": ["concept","geography","history","egypt","africa"],
