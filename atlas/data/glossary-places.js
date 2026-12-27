@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f460c4f556b0ed68","counts":{"terms":1849,"points":1613,"countries":236,"windows":2910,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":{"terms":1849,"points":1613,"countries":236,"windows":2909,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2892,7 +2892,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f460c4f556b0ed68","counts":
 "Isle_of_Man":[-4.53,54.22,"country","adm0:imn",0,40,-4.79,54.06,-4.31,54.41],
 "Israel":[34.85,30.91,"country","adm0:isr",0,17.48,34.25,29.49,35.89,33.41],
 "Istanbul":[29.008,41.107,"city",0,0,0],
-"Isthmian_wall":[22.988,37.941,"coord",0,0,0],
 "Isthmus_of_Corinth":[22.984,37.933,"region",0,0,0],
 "Italian_city-states":[12,43,"coord",0,0,0],
 "Italy":[11.08,44.73,"country","adm0:ita",0,5.91,6.6,35.49,18.52,47.09],

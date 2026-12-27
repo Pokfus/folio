@@ -23762,7 +23762,7 @@
     ]
   },
   "Psychro_Cave": {
-    "reviewedOn": "2026-12-26",
+    "reviewedOn": "2026-12-27",
     "digest": "e5d6baa3f294cf0b33cd",
     "cardDigest": null,
     "status": "blocked",
@@ -23783,9 +23783,9 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the two Rutter lessons with Juktas and the Idaean Cave. Kept the name as a usage and avoided assigning Arkalochori’s bronze assemblage to Psychro. Verified the lower chamber photograph and the alternate article view. Pleiades 589675 (Aigaion Antron) offers 25.4500 E, 35.1647 N and qualifies the identification as Diktaean. This is roughly 490 m east-northeast of Q1643807, 25.4451 E, 35.1629 N. The notice for Rutkowski and Nowicki reached a challenge page (doi:10.2307/506592). The lower chamber photograph cannot resolve a surface entrance.",
+    "notes": "Follow-up on the two published positions, after reading the earlier reviews. Vouklari et al., Caves as Cultural Heritage, DOI 10.1007/978-3-319-78093-1_59 (author text at https://www.academia.edu/94318916/), used GGRS87 GNSS control, a total station and terrestrial laser scanning. The illustrated entrance approach and buildings provide useful context but the available figures give no recoverable station eastings or northings. Checked Esri World Imagery 18/103689/149600 and 18/103688/149604 with adjacent tiles. The Pleiades position falls among village buildings and tree cover prevents a secure tie of the stairs to the Wikidata point. No reader change.",
     "issues": [
-      "Confirm the mapped entrance on a cave survey before accepting the frame on Q1643807."
+      "Obtain the entrance or control station coordinates in GGRS87 and register the published scan before choosing between Q1643807 and Pleiades 589675."
     ],
     "history": [
       {
@@ -23818,6 +23818,33 @@
         "cards": "na",
         "related": "ok",
         "notes": "Compared the two Rutter lessons with Juktas and the Idaean Cave. Kept the name as a usage and avoided assigning Arkalochori’s bronze assemblage to Psychro. Verified the lower chamber photograph and the alternate article view.",
+        "issues": [
+          "Confirm the mapped entrance on a cave survey before accepting the frame on Q1643807."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e5d6baa3f294cf0b33cd",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the two Rutter lessons with Juktas and the Idaean Cave. Kept the name as a usage and avoided assigning Arkalochori’s bronze assemblage to Psychro. Verified the lower chamber photograph and the alternate article view. Pleiades 589675 (Aigaion Antron) offers 25.4500 E, 35.1647 N and qualifies the identification as Diktaean. This is roughly 490 m east-northeast of Q1643807, 25.4451 E, 35.1629 N. The notice for Rutkowski and Nowicki reached a challenge page (doi:10.2307/506592). The lower chamber photograph cannot resolve a surface entrance.",
         "issues": [
           "Confirm the mapped entrance on a cave survey before accepting the frame on Q1643807."
         ]
@@ -33188,6 +33215,83 @@
     "cards": "na",
     "related": "ok",
     "notes": "The Jomon secretariat gives stage IIIa, the terrace, ring diameters, graves and artefacts. Read Akita’s summary and constituent list in Japanese for the four circles, post-built structures and storage and burial features. Confirmed the article Isedōtai Ruins concerns the same place. Its count differs, so retained the field inventory. Compared jp-018 and excluded its picture of Ōyu. The previous Q11378977 point at 140.348, 40.201 falls south of the circles. Used Japan’s nomination component 011, 40°12′11″ N 140°20′48″ E, confirmed with fig. 1–14 and the four clearings visible on Esri 17/49524/116634. Retired the inconsistent pin. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Checked the undated view, relief and home, with desktop zoom.",
+    "issues": []
+  },
+  "Isthmian_wall": {
+    "reviewedOn": "2026-12-27",
+    "digest": "f56d3cd6157cd0d93bd9",
+    "cardDigest": "889a227003062263b174",
+    "status": "blocked",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "blocked",
+    "window": "blocked",
+    "windowChange": "removed",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "blocked",
+    "related": "ok",
+    "notes": "Broneer 1966 fig. 1 and masonry descriptions support discontinuous runs, rubble filling and four north towers on one stretch. The 1968 addendum pp. 30–31 dates pottery to the IIIB/IIIC transition. Compared Loader vol. 1 §9.1.5 directly. Even the two thick sections may differ in date and purpose. Qualified the date chip and kept gr-101’s disputed interpretation explicit. Kept the Cyclopean aliases and suppression of the unrelated later Hexamilion. Inspected Fremantleboy’s CC BY 2.5 map and corrected its scope and credit. It shows modern roads and gulfs. Withdrew the gr-101 join at 22.988 E 37.941 N. Esri World Imagery 16/25292/36952 shows fields and offers no tie to an excavated stretch. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "issues": [
+      "Register the excavated stretches in Broneer fig. 1 against modern survey control before placing gr-101 or restoring a glossary point."
+    ]
+  },
+  "Itazuke_Site": {
+    "reviewedOn": "2026-12-27",
+    "digest": "95736ba97b4c6573c814",
+    "cardDigest": null,
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "ok",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Kotobank’s 板付遺跡 entries distinguish the lower late Jōmon fields found in 1978. Consolidated the two references to one page. Checked the oval moat dimensions, footprints and irrigation against the Archaeological Sites of Japan Database and the regional spread of pottery against Miyamoto’s discussion and abstract. The 6th and 5th centuries date the spread in his chronology, not the earliest fields. Esri 18/105098/226064 and adjacent tiles place Q11532469 on the reconstructed oval enclosure. Kept the site article and casing alias. No paired card or picture. The park description does not grant reuse of its images. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Checked the undated view, relief and home, with desktop zoom.",
+    "issues": []
+  },
+  "Izborsk": {
+    "reviewedOn": "2026-12-27",
+    "digest": "1a0a16a2cb68ebe269dd",
+    "cardDigest": null,
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "ok",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "The Izborsk Museum dates occupation of the Truvor hillfort by the turn of the 7th and 8th centuries, rebuilding after fire in the first half of the 10th and the move in 1330. Checked the distance and later hill name against Global Heritage Fund p. 1. Zhukovsky attributes the three invitations to the Primary Chronicle. Cross-checked the related brothers and ru-039 without using the tale to authenticate a grave. Kept the village article and town Q1135534 in the settlement south of the stone fortress (Esri 16/19838/37839). Neither fort alone represents the entire village. No direct pair or illustration. The report credits a photograph without a reusable licence. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Checked the undated view, relief and home, with desktop zoom.",
     "issues": []
   }
 }
