@@ -34050,7 +34050,7 @@
   "Liao_River": {
     "reviewedOn": "2026-12-27",
     "digest": "b0994b1f6ac70d08d61e",
-    "cardDigest": "321f3d70645e4fb1aac3",
+    "cardDigest": "add2beec4cae57864c7c",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -34067,11 +34067,40 @@
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "blocked",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. Rechecked Britannica on gradient and seasonal floods, O and Kim on inland routes, Panshan on the 1861 breach, 1894 dredging and 1958 closure at Liujianfang, and IKCEST on the Daliao. Checked both ko-050 and gc-834, VLE on the length convention and the Panjin photograph and licence. Inspected AMS L542 at https://maps.lib.utexas.edu/maps/ams/manchuria/txu-oclc-6614368-nk51-8.jpg and NK 51-11 (same series). The latter labels the winding Yingkou channel Liao. The released Natural Earth Liao ends at 122.156261 E, 40.701606 N on that old approach. Xiliao ends where Liao begins at 123.55 E, 43.48 N in rivers.js. Retained Xiliao and the first six upper Liao vertices. For gc-834 traced the modern reach on the EC JRC/Google Global Surface Water v1.4 occurrence grid https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_120E_50Nv1_4_2021.tif (1984–2021, WGS84, 0.00025 degrees per pixel). Sampled 57 water pixels through Panjin, ending on the estuary at 121.80813 E, 40.89213 N. Used a pixel on the main stem for focus. This is a generalised study line, not survey-grade bank geometry. Removed the fixed zoom, tested question, reveal, relief and home with the bay in view at 1280 light and 390 dark. Repeated the glossary checks including image and citations in both layouts. The blue background hydrography and full Atlas still include the older trace. Keep the glossary join suppressed.",
     "issues": [
-      "Check the Liao and Xiliao traces and relocate the gc-834 river prompt from the Daliao using a modern hydrographic survey. Check the pre-1958 course separately before restoring a glossary view."
+      "The gold gc-834 line is corrected. Reconcile the shared Atlas hydrography and gazetteer river:1159114785 with the modern channel before restoring the independent glossary window. Check both the Panjin and Daliao labels at river zoom."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "b0994b1f6ac70d08d61e",
+        "cardDigest": "321f3d70645e4fb1aac3",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+        "issues": [
+          "Check the Liao and Xiliao traces and relocate the gc-834 river prompt from the Daliao using a modern hydrographic survey. Check the pre-1958 course separately before restoring a glossary view."
+        ]
+      }
     ]
   },
   "Lisht": {

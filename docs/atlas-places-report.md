@@ -1139,7 +1139,7 @@ Locator toponyms: 3234 distinct (name + coordinate) over 4938 locators — 1267 
 | Lexington | battle | -71.2275, 42.4475 | us-231 | not fetched (run --fetch) |
 | Li River | point | 110.64, 24.6301 | gc-821 | not fetched (run --fetch) |
 | Liang dynasty | region | 118.7789, 32.0608 | cnh-326 | the article "Liang dynasty" names an item but the item has no coordinate; nothing of that name within 300 km |
-| Liao River | river | 122.1489, 40.6692 | gc-834 | not fetched (run --fetch) |
+| Liao River | river | 123.37113, 42.13762 | gc-834 | not fetched (run --fetch) |
 | Lidice | point | 14.1903, 50.1436 | ww2-681 | not fetched (run --fetch) |
 | Lilybaeum | point | 12.4342, 37.7981 | rm-197 | not fetched (run --fetch) |
 | Lin'an (Hangzhou) | point | 120.153, 30.267 | cnh-486 | not fetched (run --fetch) |

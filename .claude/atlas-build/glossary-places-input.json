@@ -403,7 +403,7 @@
 "Minoan_water_management": "The gr-037 frame is for Crete. The subject is a technology used across the island.",
 "Maadi": "Q589934 denotes the modern district. Use the settlement point from Pleiades after Bajeot.",
 "Lumbini": "Use the UNESCO sacred area reference rather than the first matching biographical locator.",
-"Liao_River": "The gc-834 coordinate is at Yingkou on the Daliao. The 1958 closure diverted the main flow to the Shuangtaizi.",
+"Liao_River": "The question on gc-834 uses its own modern line. The shared Atlas feature still follows the former outlet to Yingkou.",
 "Lomekwi": "The wh-014 and Q19833854 marker is offshore. Harmand et al. fig. 1 places the site inland.",
 "Lomekwi_3": "No surveyed tie to the trench. Neither the old fallback nor the offshore wh-014 coordinate identifies it.",
 "Lascaux": "Use the published sampling site coordinates from Alonso et al. The wh-077 named place is Montignac.",
