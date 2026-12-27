@@ -32786,7 +32786,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mōko_Shūrai_Ekotoba": ["Moko Shurai Ekotoba","Mōko shūrai ekotoba","Moko shurai ekotoba"],
 "Ikoku_keigo_banyaku": ["ikoku keigo banyaku","ikoku keigo ban’yaku"],
 "Hachiman_Gudōkun": ["Hachiman Gudokun","Hachiman gudōkun","Hachiman gudokun"],
-"Takashima_Kōzaki_Site": ["Takashima Kozaki Site","Takashima Kōzaki site"],
+"Takashima_Kōzaki_Site": ["Takashima Kozaki Site","鷹島神崎遺跡"],
 "Yishan_Yining": ["Issan Ichinei"],
 "Ikki": ["ikki"],
 "Ikkō-ikki": ["Ikko-ikki","Ikkō ikki","Ikko ikki"],
@@ -36628,7 +36628,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pseira": ["Psira"],
 "Pungnaptoseong": ["Pungnap Toseong","P'ungnapt'osŏng"],
 "Sibudu_Cave": ["Sibhudu","Sibhudu Cave"],
-"Sindos": ["Anchialos-Sindos Double Trapeza"]
+"Sindos": ["Anchialos-Sindos Double Trapeza"],
+"Swan_Point_Archaeological_Site": ["Swan Point"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

@@ -97964,10 +97964,12 @@
   },
   "jp-348": {
    "answer": "tanegashima",
-   "title": "Tanegashima",
-   "url": "https://en.wikipedia.org/wiki/Tanegashima",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Tanegashima (gun)",
+   "url": "https://en.wikipedia.org/wiki/Tanegashima_(gun)",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "manual": true,
+   "from": "Tanegashima"
   },
   "jp-349": {
    "answer": "Negoro-shu",

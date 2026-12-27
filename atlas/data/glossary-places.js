@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"89e4fbcf7fd13f68","counts":{"terms":1826,"points":1590,"countries":236,"windows":2883,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f81932e5c210424","counts":{"terms":1825,"points":1589,"countries":236,"windows":2882,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1530,7 +1530,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"89e4fbcf7fd13f68","counts":
 "Sverdlovsk_Oblast":"adm1:rus:ru-sve",
 "Swabia":"pl:q11812551",
 "Swabian_Jura":"pl:q159589",
-"Swan_Point_Archaeological_Site":"pl:q7653482",
 "Swansea,_Massachusetts":"pl:q2302325",
 "Sweden":"adm0:swe",
 "Switzerland":"adm0:che",
@@ -4246,7 +4245,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"89e4fbcf7fd13f68","counts":
 "Swabia":[10,48.4,"region",0,0,0],
 "Swabian_Jura":[9.35,48.3,"range",0,0,0],
 "Swahili_coast":[39.667,-4.05,"coord",0,0,0],
-"Swan_Point_Archaeological_Site":[-146.074,64.273,"site",0,0,0],
 "Swansea,_Massachusetts":[-71.19,41.748,"town",0,0,0],
 "Sweden":[19.02,65.86,"country","adm0:swe",0,5,11.11,55.35,24.16,69.04],
 "Switzerland":[7.46,46.72,"country","adm0:che",0,22.24,5.96,45.82,10.46,47.8],

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2317 · ongoing.** All 16,730 terms screened. **1,021 complete (6.103%)**, 182 blocked (1.088%) and 15,527 screened only (92.809%). None in research.
+**27 December 2026 · Folio 1.2318 · ongoing.** All 16,730 terms screened. **1,023 complete (6.115%)**, 185 blocked (1.106%) and 15,522 screened only (92.779%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 011 at Swan Point Archaeological Site**, then Syros, Takashima Kōzaki Site, Tanana Valley, Tanegashima. The live batch has 0 complete, 0 blocked and 37 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 011 at Tell el-Farkha**, then Tell el-Maskhuta, Tell es-Safi, Tell es-Sakan, Temple of Artemis, Corfu. The live batch has 2 complete, 3 blocked and 32 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -578,3 +578,5 @@ The register showed the seven expected changes and one stale paired review, Pala
 **1.2316 · Sinai Peninsula through Skarkos.** Four complete, Skara Brae blocked on wh-142’s typical house area. The Scottish survey grid agrees with the village marker. The excavators’ coordinate and figure 3 place Sindos on two tells several kilometres from the modern suburb. Suppressed the suburb article. Used Pleiades records for the treasury at Delphi and the hill at Skarkos. Reader testing found an unwanted link to military impressment in the discussion of clay sealings. Changed the wording and reran both sizes. Five expected changes and no subsequent drift.
 
 **1.2317 · all 37 archaeology-010 assignments individually reviewed.** 18 complete and 19 blocked. Completed Staraya Ladoga, Sulawesi, Sungir and Swabian Jura. Replaced the Sulawesi image with the authors’ CC BY 4.0 figure 3 at Leang Karampuang. Used the published Sungir site point, kept the calibrated date and removed an older age from the caption. Removed Skhul’s misleading registry match. Read nomination 1393, map 2.03 and figure 2.10. Retain the block until the individual shelter is tied down. Two retired point joins, all registry rows preserved. Five changes checked and all reader passes recorded before regeneration, zero drift afterwards.
+
+**1.2318 · first five of archaeology-011.** Syros and Tanana Valley complete. Withdrew the unconfirmed Swan Point stream marker. Matsuura’s designation map places an anchor find outside the western boundary at Takashima. Confirm the contexts of the paired objects. Corrected jp-348’s destination to the matchlock. Keep the island blocked on the alias shared with the weapon and the card’s 1584 label. Five separate changes before generation and zero afterwards. All five reader checks passed in both layouts.

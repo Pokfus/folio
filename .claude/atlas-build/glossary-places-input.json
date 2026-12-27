@@ -360,6 +360,7 @@
 }
 },
 "noCardLocations": {
+"Swan_Point_Archaeological_Site": "The Shaw Creek vicinity is documented but no survey confirms the registry point on the stream.",
 "Skhul_Cave": "The registry point is about five kilometres south of the Carmel cave group.",
 "Sungir": "Use the published site coordinate in the burial study.",
 "Sindos": "Use the excavators’ tell coordinate rather than the centre of modern Sindos.",
@@ -1131,7 +1132,6 @@
 "Suzdal": "pl:q15757",
 "Sverdlovsk_Oblast": "adm1:rus:ru-sve",
 "Swabia": "pl:q11812551",
-"Swan_Point_Archaeological_Site": "pl:q7653482",
 "Swansea,_Massachusetts": "pl:q2302325",
 "Syktyvkar": "city:1159146551",
 "Syros": "pl:q211230",
