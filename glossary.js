@@ -16882,7 +16882,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Arthur_Evans": "1851 – 1941",
 "Knossos": "first settlement c. 6900 – 6600 BCE",
 "Minoan_palace": "c. 1900 – 1375 BCE",
-"Throne_Room_at_Knossos": "after c. 1470 BCE",
+"Throne_Room_at_Knossos": "wall paintings, Late Minoan II–IIIA1",
 "Last_Glacial_Period": "c. 115,000 – 11,700 BP",
 "Homo_ergaster": "c. 1.9 – 1.5 Mya",
 "Turkana_Boy": "died c. 1.6 – 1.5 Mya",
@@ -24643,7 +24643,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Guo_Xi": "c. 1000–c. 1090",
 "Mengliang_lu": "1274",
 "Montu": "worshipped from the late Old Kingdom to Roman times",
-"Theban_Necropolis": "Old Kingdom to Christian times",
+"Theban_Necropolis": "royal burials c. 1504 – 1069 BCE",
 "KV2": "c. 1153 – 1147 BCE",
 "Servant_in_the_Place_of_Truth": "c. 1300–1069 BCE",
 "Precinct_of_Mut": "c. 1479 BCE onwards",
@@ -24987,7 +24987,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hampi": "imperial capital 14th century – 1565 CE",
 "Hohlenstein-Stadel": "Lion-man c. 40,000 BP",
 "Kamŭnsa": "682 CE",
-"L'Anse_aux_Meadows": "Norse activity in 1021 CE"
+"L'Anse_aux_Meadows": "Norse activity in 1021 CE",
+"Temple_of_Kalabsha": "reign of Augustus, 30 BCE – 14 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -49798,7 +49799,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kythnos": ["place","geography","greece","island","bronze age","mining"],
 "Markiani": ["place","site","archaeology","greece","bronze age","settlement"],
 "Syros": ["place","geography","greece","island","archaeology"],
-"Temple_of_Kalabsha": ["place","archaeology","egypt","nubia","religion"],
+"Temple_of_Kalabsha": ["building","archaeology","egypt","nubia","religion","temple"],
 "Wadi_Halfa": ["place","city","geography","sudan","nubia"],
 "Betthorus": ["place","fortification","military","history","rome","late antiquity","jordan"],
 "Hyginus_Gromaticus": ["person","author","military","history","rome","classical","surveying"],

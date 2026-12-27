@@ -5466,17 +5466,11 @@
   },
   "gr-342": {
    "answer": "Heraion of Olympia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Olympia, Greece",
-    "Temple of Hera, Olympia",
-    "Heraion",
-    "Ancient drachma",
-    "List of World Heritage Sites in Greece"
-   ]
+   "title": "Temple of Hera, Olympia",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Hera,_Olympia",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
   },
   "gr-343": {
    "answer": "Temple of Artemis at Corfu",

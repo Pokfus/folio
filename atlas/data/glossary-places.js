@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a170bcc0647caca5","counts":{"terms":1823,"points":1587,"countries":236,"windows":2880,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fb13a6581cc768bf","counts":{"terms":1823,"points":1587,"countries":236,"windows":2880,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -4329,7 +4329,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a170bcc0647caca5","counts":
 "Temple_of_Edfu":[32.873,24.978,"coord",0,0,0],
 "Temple_of_Esna":[32.55,25.3,"coord",0,0,0],
 "Temple_of_Heaven":[116.386,39.931,"coord",0,0,0],
-"Temple_of_Hera,_Olympia":[21.63,37.638,"coord",0,0,0],
+"Temple_of_Hera,_Olympia":[21.629794,37.638869,"coord",0,0,0],
 "Temple_of_Hibis":[30.558,25.438,"coord",0,0,0],
 "Temple_of_Isis_(Pompeii)":[14.488,40.749,"coord",0,0,0],
 "Temple_of_Isis_and_Serapis":[12.479,41.897,"site",0,0,0],

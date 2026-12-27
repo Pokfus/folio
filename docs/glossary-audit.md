@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2319 · ongoing.** All 16,730 terms screened. **1,024 complete (6.121%)**, 189 blocked (1.130%) and 15,517 screened only (92.750%). None in research.
+**27 December 2026 · Folio 1.2320 · ongoing.** All 16,730 terms screened. **1,028 complete (6.145%)**, 190 blocked (1.136%) and 15,512 screened only (92.720%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 011 at Temple of Hera, Olympia**, then Temple of Kalabsha, Theban Necropolis, Thera, Throne Room at Knossos. The live batch has 3 complete, 7 blocked and 27 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 011 at Tiryns**, then Tomb of Fu Hao, Tomb of King Muryeong, Tombos, Trajan's Market. The live batch has 7 complete, 8 blocked and 22 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -582,3 +582,7 @@ The register showed the seven expected changes and one stale paired review, Pala
 **1.2318 · first five of archaeology-011.** Syros and Tanana Valley complete. Withdrew the unconfirmed Swan Point stream marker. Matsuura’s designation map places an anchor find outside the western boundary at Takashima. Confirm the contexts of the paired objects. Corrected jp-348’s destination to the matchlock. Keep the island blocked on the alias shared with the weapon and the card’s 1584 label. Five separate changes before generation and zero afterwards. All five reader checks passed in both layouts.
 
 **1.2319 · Tell el-Farkha through Temple of Artemis, Corfu.** Complete Tell el-Farkha. The earliest excavated brewery has 13 sockets and two surviving vats. Heiss et al. support the earlier date in eg-081. Matched Pleiades 189900109 and corrected the old locator. Four blocked. Tell el-Maskhuta now links to Tell el-Maschuta and no longer treats Pithom as certain. Check the Ramesside burial before retaining the New Kingdom hiatus on eg-225. At Tell es-Sakan distinguish the full sequence from the Egyptian occupation and resolve the two published wall thicknesses. Removed the unconfirmed Tell es-Safi and Corfu temple points. Restored the missing gr-343 article. Tested all five at both sizes, including another pass on the pediment wording. Five changes inspected and zero after generation.
+
+**1.2320 · Heraion of Olympia through Throne Room at Knossos.** Completed the Heraion, Temple of Kalabsha, Theban Necropolis and Thera. Checked Pausanias 5.16.1 and 5.17.3–5 in the Perseus text. The rear oak pillar does not settle the material of the outer colonnade. Used Pleiades 584889481 for the temple window and linked gr-342. Keep the current New Kalabsha view separate from ancient Talmis. At Thebes 152 certain and 38 probable cases make up the 190 reused tombs in the catalogue. The dates shown are for royal burials. Keep Knossos blocked on the painting and destruction dates and the individual room position. Read Evans pp. 37–39 and Galanakis et al. including note 23. Five expected changes, desktop and phone passes, zero drift.
+
+The 80 new records since 1.2304 comprise 45 complete and 35 blocked. Checked all 16,730 original assignments and the preservation of all 1,138 prior records including the eight with follow-up history. The 818 object reviews remain complete. All of archaeology-009 and 010 have individual records. There is no archaeology-012 in this register. The remaining 011 queue in register order is Tiryns, Tomb of Fu Hao, Tomb of King Muryeong, Tombos, Trajan’s Market, Treasuries at Delphi, Treasury of Atreus, Troy VIIa, Varna necropolis, Vinland, Wadi Kubbaniya, Weiyang Palace, White Sands National Park, Wonderwerk Cave, Xishuipo, Yinxu, Zagora, Zawyet El Aryan, Zhengzhou Shang City, Zhoukoudian, Ziggurat and Ōyu Stone Circles. Keep the separate screened assignment for Aguada Fénix in 001.

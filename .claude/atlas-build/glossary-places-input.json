@@ -274,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Temple_of_Hera,_Olympia": {
+"at": [21.629794, 37.638869],
+"source": "https://pleiades.stoa.org/places/584889481"
+},
 "Sungir": {
 "at": [40.508333, 56.175],
 "source": "https://doi.org/10.15184/aqy.2017.223"
@@ -360,6 +364,7 @@
 }
 },
 "noCardLocations": {
+"Temple_of_Hera,_Olympia": "Use the documented Heraion footprint rather than the paired Olympia sanctuary centre.",
 "Temple_of_Artemis,_Corfu": "The card locates Corcyra and the registry point falls in trees. Locate the temple footprint.",
 "Tell_es-Safi": "The old town and the excavated mound need separate control against the published contour survey.",
 "Swan_Point_Archaeological_Site": "The Shaw Creek vicinity is documented but no survey confirms the registry point on the stream.",
