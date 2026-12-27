@@ -21773,9 +21773,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The Archaeological Survey of India’s Museums Locator (https://asi.nic.in/pages/Museums, https://asi.nic.in/js/indiamap2.js, record 76910) explicitly marks the archaeological museum at 80.3581 E, 16.5745 N. The in-804 point is about 90 m north of this museum marker. The ring in Esri 17/59414/94792 lies roughly 220 m northwest of the ASI point. This independently identifies the feature the new marker describes, without surveying the drum. Nandign’s CC BY-SA 3.0 view shows the exposed masonry behind a fence, with no identifiable survey control. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map.",
     "issues": [
-      "Match the drum and museum to a controlled plan of N-AP-54. Do not copy the ASI museum marker onto the stupa."
+      "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
     ],
     "history": [
       {
@@ -21885,6 +21885,33 @@
         "issues": [
           "Register the drum on an independently controlled N-AP-54 plan and reconcile the in-804 locator before restoring a window."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "d387d6a413cddbd1fceb",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The Archaeological Survey of India’s Museums Locator (https://asi.nic.in/pages/Museums, https://asi.nic.in/js/indiamap2.js, record 76910) explicitly marks the archaeological museum at 80.3581 E, 16.5745 N. The in-804 point is about 90 m north of this museum marker. The ring in Esri 17/59414/94792 lies roughly 220 m northwest of the ASI point. This independently identifies the feature the new marker describes, without surveying the drum. Nandign’s CC BY-SA 3.0 view shows the exposed masonry behind a fence, with no identifiable survey control. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+        "issues": [
+          "Match the drum and museum to a controlled plan of N-AP-54. Do not copy the ASI museum marker onto the stupa."
+        ]
       }
     ]
   },
@@ -21910,9 +21937,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked the independent July 2002 mission in ICOMOS’s March 2004 evaluation (https://whc.unesco.org/archive/advisory_body_evaluation/1091.pdf). Its descriptions of corridors, chambers and mounds apply to the series. No gridded plan identifies the entrance at either candidate. Hwang fig. 1A matches the red robe and canopy in the public-domain mural. Its interpretation of the sitter cannot settle the dispute or turn 357 into a construction date. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+    "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission.",
     "issues": [
-      "Find a measured chamber plan tied to the approach road or a survey benchmark. Keep the two points 985 m apart separate."
+      "Obtain the 1958 excavation report 안악제3호분발굴보고 with a control or approach tie. Do not equate WHC 012, the northern mound and the NAHF map link."
     ],
     "history": [
       {
@@ -21995,6 +22022,33 @@
         "issues": [
           "Retain the omission until a measured plan ties the inscribed chamber to one of the two locations about 985 m apart. The component area cannot resolve this."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "2a75e218b2aa980c5408",
+        "cardDigest": "b91bfce9b66993bae305",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the independent July 2002 mission in ICOMOS’s March 2004 evaluation (https://whc.unesco.org/archive/advisory_body_evaluation/1091.pdf). Its descriptions of corridors, chambers and mounds apply to the series. No gridded plan identifies the entrance at either candidate. Hwang fig. 1A matches the red robe and canopy in the public-domain mural. Its interpretation of the sitter cannot settle the dispute or turn 357 into a construction date. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+        "issues": [
+          "Find a measured chamber plan tied to the approach road or a survey benchmark. Keep the two points 985 m apart separate."
+        ]
       }
     ]
   },
@@ -22009,8 +22063,8 @@
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "research",
-    "imageCheck": "research",
+    "image": "blocked",
+    "imageCheck": "blocked",
     "imageChange": "omitted",
     "atlas": "blocked",
     "window": "blocked",
@@ -22020,9 +22074,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Traced the Chinese coordinate claim to a bibliographic lead, 全国重点文物保护单位（第一至第五批） vol. I (文物出版社, 2004), p. 580, cited for the division into Longhu, Longhai and Shiguo and the NW high ground of Longhai. The volume itself remains unverified. The Academy’s media terms at https://encykorea.aks.ac.kr/Article/E0051193 require a separate Korea Open Government License mark per eligible asset. Text attribution does not license a rubbing or mural. The Springer full text and PDF gave 503. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+    "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed.",
     "issues": [
-      "Check p. 580 against the excavation plan and locate the Longhai sector on the modern grid. Obtain an individually licensed Jeonghyo image."
+      "Check the inventory page and register the spur using chapter 2 of the 2025 excavation report 龙头山渤海王室墓地 or Li Qiang, 考古 2009 no. 6, pp. 23–39. Seek an eligible alternative to the two restricted mural views and the restricted section and plan."
     ],
     "history": [
       {
@@ -22104,6 +22158,33 @@
         "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister. Follow-up. E0064602 describes terraces along roughly 200 m of slope east of the princess’s tomb, with two or three graves per terrace. The candidate positions differ by several kilometres, too much to attribute to selecting different terraces in that account. The terrace description does not establish a modern datum. Read the publisher abstract via https://api.crossref.org/works/10.1186/s40494-022-00775-6. Li et al. study artefacts from the royal cemetery and regional metal production. The abstract gives no terrace positions or image permissions. Esri World Imagery shows fields and a track at the eastern candidate (16/24147/56296) and a field beside woods at the western one (16/24160/56289). Neither establishes the princess’s grave.",
         "issues": [
           "Obtain the cemetery group plan tying Jeonghyo to a surveyed terrace, then check reproduction rights on a figure showing her tomb. Do not borrow the sister’s tomb."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "29b99b20767d3d5676aa",
+        "cardDigest": "3df309465130fbed8355",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Traced the Chinese coordinate claim to a bibliographic lead, 全国重点文物保护单位（第一至第五批） vol. I (文物出版社, 2004), p. 580, cited for the division into Longhu, Longhai and Shiguo and the NW high ground of Longhai. The volume itself remains unverified. The Academy’s media terms at https://encykorea.aks.ac.kr/Article/E0051193 require a separate Korea Open Government License mark per eligible asset. Text attribution does not license a rubbing or mural. The Springer full text and PDF gave 503. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+        "issues": [
+          "Check p. 580 against the excavation plan and locate the Longhai sector on the modern grid. Obtain an individually licensed Jeonghyo image."
         ]
       }
     ]
@@ -23159,8 +23240,8 @@
   },
   "Mirgissa": {
     "reviewedOn": "2026-12-27",
-    "digest": "ff01c1a0aec7f6035e99",
-    "cardDigest": "fbb660acbbcc0fdee6ba",
+    "digest": "1bdef56eb4bbc119d16f",
+    "cardDigest": "5d9edeb0d7d7c619b6a0",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -23169,19 +23250,19 @@
     "links": "ok",
     "wiki": "ok",
     "image": "improved",
-    "imageCheck": "blocked",
-    "imageChange": "added",
+    "imageCheck": "ok",
+    "imageChange": "replaced",
     "atlas": "blocked",
     "window": "blocked",
     "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "blocked",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Inspected Graves pp. 102–103, reproducing Dunham map XVI and Vercoutter fig. 38. The geophysical grid locates rooms, without geographic control. Graves gives 180 × 100 m inside and 485 × 210 m outside. Ferreira’s 190 × 295 m cannot safely describe either circuit. Removed this figure, specified the 346 mud figures and the deposit 600 m from the fort, and linked the Birmingham HTTPS PDF. Withdrew the glossary pin and window inherited from eg-192 and Q1571695. Esri 14/7174/9610 at (110,50) is open reservoir. A modern shoreline cannot delineate a Middle Kingdom fortress. Hesse fig. 2 confirms the view across the river. Commons states BY-SA 4.0, but the upstream article has no clear photo grant. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+    "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points.",
     "issues": [
-      "Georeference the survey against pre-dam terrain and reconcile eg-192. Confirm Hesse’s licence at source or replace the photograph on both surfaces. Check the original wall dimensions against the card."
+      "Register the fortress and Dobenarti against a geodetic pre-inundation sheet or paired historic imagery before rebuilding either map."
     ],
     "history": [
       {
@@ -23243,6 +23324,33 @@
         "notes": "Hesse’s expedition account and fig. 2 give the setting of the CC BY-SA 4.0 view on eg-192. Compared Ferreira’s Iken exception with Semna and Graves’s figures with the inscribed pots. Dropped the boat track pending better documentation. Pleiades 795819 (https://pleiades.stoa.org/places/795819, DARMC 21360) places the fort at 31.188621 E, 21.716141 N, about 11 km from Q1571695. The article point is instead within 3 km of the Semna gazetteer position (Pleiades 795856). Hesse’s 1966 panorama, fig. 1, shows the rising water and he describes surviving masonry on an islet. Esri World Imagery 16/28716/38445 shows several islets beside the DARMC point. The town and article positions both project to open water (16/28696/38441 and 16/28762/38405).",
         "issues": [
           "Register the French pre-inundation plan against surviving terrain. The gazetteer is a digitized atlas point and cannot on its own replace the town in eg-192 or locate the fort."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "ff01c1a0aec7f6035e99",
+        "cardDigest": "fbb660acbbcc0fdee6ba",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "blocked",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Inspected Graves pp. 102–103, reproducing Dunham map XVI and Vercoutter fig. 38. The geophysical grid locates rooms, without geographic control. Graves gives 180 × 100 m inside and 485 × 210 m outside. Ferreira’s 190 × 295 m cannot safely describe either circuit. Removed this figure, specified the 346 mud figures and the deposit 600 m from the fort, and linked the Birmingham HTTPS PDF. Withdrew the glossary pin and window inherited from eg-192 and Q1571695. Esri 14/7174/9610 at (110,50) is open reservoir. A modern shoreline cannot delineate a Middle Kingdom fortress. Hesse fig. 2 confirms the view across the river. Commons states BY-SA 4.0, but the upstream article has no clear photo grant. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
+        "issues": [
+          "Georeference the survey against pre-dam terrain and reconcile eg-192. Confirm Hesse’s licence at source or replace the photograph on both surfaces. Check the original wall dimensions against the card."
         ]
       }
     ]

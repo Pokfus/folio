@@ -9636,7 +9636,7 @@
 ["Miracle_on_the_Han_River","economics","economics-004","e88199c041a1c1ad085c",101,3,2,"----A",[],[]]
 ["Miranda_(moon)","object","object-011","2d1811526d7733918a3c",101,5,2,"I----",[],["noSurface"]]
 ["Mireuksa","building","building-007","3720a58af884cce3a8d8",100,3,2,"--WD-",["ko-153"],["visual"]]
-["Mirgissa","archaeology","archaeology-002","ff01c1a0aec7f6035e99",106,5,3,"I---A",["eg-192"],["placeGap"]]
+["Mirgissa","archaeology","archaeology-002","1bdef56eb4bbc119d16f",100,5,5,"I---A",["eg-192"],["placeGap"]]
 ["Miri_Piri","religion","religion-006","382128a1bd04ed433262",96,3,3,"----A",["in-467"],["short"]]
 ["Mishnah","religion","religion-006","7dc318ee03176467b6ff",107,3,2,"-----",[],[]]
 ["Misinformation_effect","general","general-006","74b507affc753fb05cae",98,3,3,"-----",["ps-499"],["short"]]
