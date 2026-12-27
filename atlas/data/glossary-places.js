@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c6727b6a5a0221b0","counts":{"terms":1853,"points":1617,"countries":236,"windows":2916,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fd6401ae609b9395","counts":{"terms":1853,"points":1617,"countries":236,"windows":2915,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2618,7 +2618,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c6727b6a5a0221b0","counts":
 "Gansu":[100.735,38.739,"admin1","adm1:chn:cn-gs",0,5.43,92.764,32.594,108.705,42.787],
 "Garden_of_Epicurus":[23.728,37.984,"coord",0,0,0],
 "Gatchina":[30.123,59.568,"city",0,0,0],
-"Gaya_Tumuli":[128.269,35.73,"coord",0,0,0],
 "Gebel_Ramlah":[30.505,22.71,"site",0,0,0],
 "Gebel_el-Silsila":[32.933,24.633,"coord",0,0,0],
 "Gebelein":[32.483,25.483,"site",0,0,0],
