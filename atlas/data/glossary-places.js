@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ce43f6ff487843c2","counts":{"terms":1823,"points":1587,"countries":236,"windows":2882,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":{"terms":1823,"points":1587,"countries":236,"windows":2882,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -4425,10 +4425,10 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ce43f6ff487843c2","counts":
 "Toyonaka":[135.467,34.783,"coord",0,0,0],
 "Trajan's_Forum":[12.486,41.895,"site",0,0,0],
 "Trajan's_Kiosk":[32.889,24.021,"coord",0,0,0],
-"Trajan's_Market":[12.481,41.898,"coord",0,0,0],
+"Trajan's_Market":[12.4860984,41.8962514,"coord",0,0,0],
 "Trans-Siberian_Railway":[131.885,43.115,"coord",0,0,0],
 "Treasuries_at_Delphi":[22.501,38.482,"coord",0,0,0],
-"Treasury_of_Atreus":[22.756,37.731,"coord",0,0,0],
+"Treasury_of_Atreus":[22.753736,37.726883,"coord",0,0,0],
 "Trenton":[-74.743,40.217,"town",0,0,0],
 "Trier":[6.639,49.756,"city",0,0,0],
 "Trinidad_and_Tobago":[-61.35,10.42,"country","adm0:tto",0,40,-61.93,10.04,-60.53,11.35],

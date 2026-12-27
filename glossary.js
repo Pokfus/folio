@@ -25391,7 +25391,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mycenaean_road_network": ["Mycenaean roads","Mycenaean road","Mycenaean highways","Mycenaean bridges","Mycenaean bridge"],
 "Isthmian_wall": ["Cyclopean wall on the Isthmus","Isthmian walls"],
 "Troy": ["Ilion","Ilios","Hisarlık","Hisarlik","Troia","Trojan","Trojans"],
-"Troy_VIIa": ["Troy VII a"],
+"Troy_VIIa": ["Troy VII a","Troia VIIa"],
 "Lower_city_of_Troy": ["Troy's lower city","lower town of Troy","Troy's lower town"],
 "Dardanelles": ["Hellespont","Çanakkale Strait","Canakkale Strait"],
 "Wilusa": ["Wilusiya","Wilusa land"],
@@ -25844,7 +25844,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Archaic_temple": ["Archaic Greek temple"],
 "Peripteros": ["peripteral plan","peripteral","peripteral temple"],
 "Temple_of_Hera,_Olympia": ["Heraion of Olympia","Heraeum of Olympia","temple of Hera at Olympia"],
-"Treasuries_at_Delphi": ["thesauros","treasuries of Delphi","Delphic treasuries"],
+"Treasuries_at_Delphi": ["treasuries of Delphi","Delphic treasuries"],
 "Pediment": ["pediment sculpture","pedimental sculpture","tympanum"],
 "Lost-wax_casting": ["cire perdue","lost wax casting","lost-wax process"],
 "Greek_lyric_poetry": ["lyric poetry","melic poetry","melic"],
@@ -36630,7 +36630,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pungnaptoseong": ["Pungnap Toseong","P'ungnapt'osŏng"],
 "Sibudu_Cave": ["Sibhudu","Sibhudu Cave"],
 "Sindos": ["Anchialos-Sindos Double Trapeza"],
-"Swan_Point_Archaeological_Site": ["Swan Point"]
+"Swan_Point_Archaeological_Site": ["Swan Point"],
+"Trajan's_Market": ["Markets of Trajan","Mercati di Traiano"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

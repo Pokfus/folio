@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2323 · ongoing.** All 16,730 terms screened. **1,029 complete (6.151%)**, 193 blocked (1.154%) and 15,508 screened only (92.696%). None in research.
+**27 December 2026 · Folio 1.2324 · ongoing.** All 16,730 terms screened. **1,033 complete (6.175%)**, 193 blocked (1.154%) and 15,504 screened only (92.672%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 011 at Trajan's Market**, then Treasuries at Delphi, Treasury of Atreus, Troy VIIa, Varna necropolis. The live batch has 8 complete, 11 blocked and 18 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 011 at Varna necropolis**, then Vinland, Wadi Kubbaniya, Weiyang Palace, White Sands National Park. The live batch has 12 complete, 11 blocked and 14 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -600,3 +600,5 @@ Compare [merge baseline 52044681882](https://github.com/Pokfus/folio/actions/run
 CiNii identified the original 1958 Anak report (BN05688500, 49 plates), a volume 1 holding for the 2004 inventory (BA73423053) and the 2025 Longtou report (BD13323802, three foldouts). The catalogue does not expose the plans. No controlled drum plan for Amaravati or separate Sudan sheet for Mirgissa. See the four appended histories.
 
 Tiryns passed. Withdrew the three fallback maps for Fu Hao, Muryeong and Tombos, all blocked. Check M5 against group C, the Songsan-ri burial against the neighbouring mounds, and the island inscription against the excavated town and cemeteries. Added the Gongju exterior and Tombos quarry views. All four entries passed the desktop and phone reader checks.
+
+**1.2324.** Trajan’s Market through Troy VIIa passed. Two cited windows now use Rome’s museum reference and Pleiades 190863456 for the Treasury of Atreus. Retained the common Delphi sanctuary for the plural term. Delphi and Troy sections do not qualify as standalone articles. Replaced the Delphi photograph and the Troy II plan, and changed gr-103 to the same cleared view of the walls. Checked all four entries in both reader layouts.
