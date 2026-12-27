@@ -4,7 +4,7 @@
 //
 //   node .claude/add-glossary.js <entry.json>
 //
-// <entry.json>  { "slug": "Wikipedia_Article_Slug", "description": "<up to 5 sentences>",
+// <entry.json>  { "slug": "Wikipedia_Article_Slug", "description": "<3–5 sentences>",
 //                 "date": "<optional>", "aliases": ["<optional alternative background spellings>"],
 //                 "tags": ["person", "ruler", "han dynasty"],   // REQUIRED for new terms: >=3 lowercase category tags (admin tag filter)
 //                 "translations": { "es": "…", "fr": "…", "de": "…", "it": "…", "nl": "…", "ru": "…", "ar": "…", "zh": "…", "ja": "…" },
@@ -54,7 +54,7 @@ if (e.delete) {
   if (!e.description) { console.error("ERROR: entry needs `description` (or `delete: true`)"); process.exit(1); }
   const isNew = !(e.slug in GLOSS);
   if (isNew && !(Array.isArray(e.tags) && e.tags.length >= 3)) { console.error("ERROR: a new term needs `tags` — at least 3 lowercase category tags (they drive the admin tag filter; reuse existing tags where possible)"); process.exit(1); }
-  /* A gloss popup states up to five sentences of fact. Where they came from is part of the entry, not an
+  /* A gloss popup states three to five sentences of fact. Where they came from is part of the entry, not an
      extra — so a new term names its sources, in the same Chicago note style the cards use, and points at
      them from the prose with an empty <sup class="fn" data-fn="2"></sup>. Markers were optional here
      through batches G1–G4 and are REQUIRED as of 2026-08-01, on the same footing as a card's: a list of

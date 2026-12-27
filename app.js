@@ -46484,16 +46484,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = c && typeof c.difficulty === "number" ? c.difficulty : 0;
     return SRC_TARGET_BY_DIFFICULTY[n] || SRC_TARGET;
   }
-  /* The same bar for a curated GLOSSARY term, and lower for a reason: a description allows up to five sentences
-     where a card's abstract is ten, so two works behind it is a full apparatus rather than a token one.
-     Read out of here by .claude/gloss-source-audit.js and .claude/add-sources.js, exactly as SRC_TARGET
-     is, so this file and the scripts can never disagree about what the bar is. docs/glossary-citation-plan.md
-     is the work of bringing the 333 terms up to it. */
-  const GLOSS_SRC_TARGET = 2;
-  /* And the same bar for an ARTEFACT (Aug 2026, on request: "all artefacts use at least three source
-     citations for their info paragraphs"). Three sits between the glossary's two and a card's five for the
-     reason those two numbers differ from each other — a description of five sentences is longer than a
-     term's three and shorter than a card's ten. Read out of here by .claude/add-artefacts.js and
+  // Shared by the glossary editor, statistics and the offline authoring and review tools.
+  const GLOSS_SRC_TARGET = 3;
+  /* Artefacts have their own minimum. Read out of here by .claude/add-artefacts.js and
      .claude/add-artefact-sources.js by slicing this file, exactly as the other two are, so a bar can never
      be raised in one place and left standing in another. Unlike SRC_TARGET this one is a REFUSAL rather
      than a target the editor reports against: the artefact pool was cited in one pass rather than backfilled
@@ -59091,11 +59084,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ? "Sources: " + s.n + " of " + s.bar + " — researched, no further qualifying source found. " + s.why
       : "Sources: " + s.n + " of " + s.bar + " — needs " + (s.bar - s.n) + " more.";
   }
-  /* The same chip on a curated glossary term, against the lower GLOSS_SRC_TARGET bar. Two states, not the
-     cards' three: there is no `sourcesBlocked` on a term, because five qualifying works for one card is a
-     research finding worth recording on the card and two for a glossary description is not — a term
-     that genuinely cannot reach the bar belongs in the batch log, in prose. Deck terms are skipped: the
-     bar is Folio's editorial standard for its own glossary, and a stranger's deck is not held to it. */
+  // Only curated terms use the coverage chip. Record outstanding research in the audit.
   function glossSourceChip(k) {
     if (uGlossParse(k) || !dataReady("glossExtra")) return "";
     const n = glossSources(k).length;
@@ -60958,14 +60947,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 // a TEXTAREA, not an input: the date line may run to several lines (see glossDatesHTML),
                 // and a single-line box has no way to type the break that says so
                 '<div class="admin-field"><span class="af-label">dates</span><textarea class="af-input af-glossdates" id="adminGlossDates" rows="2" spellcheck="false" placeholder="e.g. c. 145–86 BCE"></textarea></div>' +
-                '<div class="admin-field-note">Optional. Shown under the title; leave blank for no date line. Press Enter for a second line.</div>'
+                '<div class="admin-field-note">Give the most precise date or period the sources support below the title. Name the event or phase if needed. Leave blank when no date fits. Press Enter for a second line.</div>'
               : "") +
             '<div class="admin-field"><span class="af-label">description' + (gEn ? "" : " (" + gLang + ")") + '</span>' +
               '<div class="af-input af-rich af-rich-glossdesc" contenteditable="true" id="adminGlossField" data-field="glossdesc" data-rich="1" spellcheck="true"' + gDir + '></div>' +
               '<button type="button" class="af-src-toggle" data-src-toggle="glossdesc"><span class="afs-chev">&#9656;</span> HTML source</button>' +
               '<textarea class="af-src" data-src-for="glossdesc" spellcheck="false" hidden></textarea></div>' +
             (gEn
-              ? '<div class="admin-field-note">Use up to five sentences and aim for 100–120 words. Cite each sentence with a footnote and use at least two sources overall. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
+              ? '<div class="admin-field-note">Use 3–5 sentences and 100–120 words. Cite each sentence and use at least three distinct works, mostly open access. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
                 '<label class="admin-field"><span class="af-label">aliases</span><input class="af-input" id="adminGlossAliases" type="text" spellcheck="false" placeholder="e.g. culture heroes, divine ancestors" /></label>' +
                 '<div class="admin-field-note">Comma-separated alternative spellings in card backgrounds that open this same popup. Plural forms (e.g. dragons for dragon) are linked automatically.</div>' +
                 '<label class="admin-field"><span class="af-label">tags</span><input class="af-input" id="adminGlossTags" type="text" spellcheck="false" placeholder="e.g. person, ruler, han dynasty" /></label>' +

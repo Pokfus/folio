@@ -1,23 +1,17 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2333 · ongoing.** All 16,730 terms screened. **1,051 complete (6.282%)**, 194 blocked (1.160%) and 15,485 screened only (92.558%). None in research.
+**27 December 2026 · Folio 1.2334 · ongoing.** 16,730 terms, 280 complete, 771 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
-**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix, the 39th assignment in archaeology 001, is complete. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 47 are complete and 105 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
-
-**Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
-
-**Archaeology 007 and 008 each have 37 individual records.** In 007, 23 are complete and 14 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
-
-**Resume animal-001 at African wild ass.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Reassess prior reviews before adding any new ones.** Start with Albert Einstein in the pilot. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
 ```sh
-node .claude/gloss-audit.js --check --batch=archaeology-009 --out=/tmp/folio-audit.json
-node .claude/check-links.js --batch=archaeology-009
-node -e 'const a=require("/tmp/folio-audit.json");console.log(a.rows.filter(r=>r.batch==="archaeology-009"&&r.status!=="complete"))'
+node .claude/gloss-audit.js --check --batch=pilot --out=/tmp/folio-audit.json
+node .claude/check-links.js --batch=pilot
+node -e 'const a=require("/tmp/folio-audit.json");console.log(a.rows.filter(r=>r.batch==="pilot"&&r.status!=="complete"))'
 ```
 
 With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --batch=pilot`. A batch bypasses the monthly link cache. Inspect actual GET responses, redirects, article contents, dates and access conditions. Treat the link checker's “broken” bucket as leads. Record the observed failure separately from the editorial decision.
@@ -34,7 +28,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 ### Review workflow
 
 1. Read CLAUDE.md and the indexed authoring, sources, media, pairing and Atlas rules. Load the complete data through `.claude/gloss-io.js` and `.claude/card-io.js`. Empty eager descriptions are intentional. Read the actual prose, notes, metadata and related entries before editing. Search the code and data for aliases, manual links, suppressed links, variants and competing senses.
-2. Identify the subject, period, defining characteristics, mechanism and significance. Verify each claim against the relevant passages. Check chronology, places, measurements and uncertainty across the site. Keep excellent prose where it works. Write exactly five sentences totalling 100–120 rendered words. Support every sentence with markers and every term with at least two independently verified works, with a majority open. Raise a genuine space problem here before changing the limit. No pilot entry required an exception.
+2. Identify the subject, period, defining characteristics, mechanism and significance. Verify each claim against the relevant passages. Check chronology, places, measurements and uncertainty across the site. Keep excellent prose where it works. Write three to five sentences totalling 100–120 rendered words. Support every sentence with markers and every term with at least three independently verified works, with a majority open. Different links or chapters of the same work do not count as separate works. Read the underlying passages. Check the date or period below the title in the popup against the evidence and the paired cards, even when it is absent. Use the most precise supported dates, down to the day where known. Label the event or phase, preserve uncertainty and calendar conventions and explain deliberate omissions. Use `.claude/fix-gloss-date.js` and check both layouts, sorting and Library link suppression. Raise a genuine space problem here before changing the limit. No pilot entry required an exception.
 3. Inspect media visually, including at popup size. Check existing card assets first. Follow the established authoring helpers. Preserve unedited fields. Keep stable slugs. Rebuild generated Wikipedia and geography data with their own tools. Use the reviewed input or fix the upstream registry for eligible locations. Never edit generated output.
 4. Check the actual reader path on desktop and phone, including search, other entry points, keyboard and scrolling, images, footnotes, maps, controls, navigation, themes and accessibility. Run the tests below, inspect the diff for unrelated loss and complete the review records. Record disagreements, blocked sources and work deferred even if the prose is improved.
 
@@ -71,7 +65,7 @@ Arbon was shortest. Yew is now shortest and Ramayana longest. The following coun
 
 ## Word range change · 25 December 2026
 
-The current standard is **100–120 rendered words inclusive**, exactly five sentences per review. All three snapshots above use the new range. The original baseline had 16,340 entries in the former range, 239 short and 145 long. The shift in outstanding work reflects the new standard. Keep the existing queues and assess each entry individually. Ramayana and Su Qin are the two entries over 120 words.
+The word standard is **100–120 rendered words inclusive**. The former five-sentence requirement is superseded by the workflow above. All three snapshots above use the new range. The original baseline had 16,340 entries in the former range, 239 short and 145 long. The shift in outstanding work reflects the new standard. Keep the existing queues and assess each entry individually. Ramayana and Su Qin are the two entries over 120 words.
 
 The first ten reviewed entries were below 100 words. Each has been revised against the cited passages, including the comparison of moving clocks, the full set of rules in the Discourse, the 29.5-day lunar phase cycle and the sample of 39 cattle teeth at Arbon. The two writing helpers warn on out-of-range prose. The audit requires a term to be in range for sign-off. Source-only and metadata edits can still proceed without rewriting unrelated prose.
 
@@ -638,3 +632,11 @@ Both #1256 (1500 audit documents only) and #1254 merged. Started from main at `2
 
 * Study passed 148 checks and failed the assertion that Gona still had no window. The hills test passed. The assertion predated the regional survey result in 1.2331. Check the exact centre, coordinate window, absence of a historical layer and absence of a registry pin. Preserve the Nyayanga exercise and the Lomekwi 3 exclusion.
 * Fallbacks measured a 165 ms task against the 150 ms limit. Neither the worker, the Atlas renderers nor that test changed since 52156149954. Keep the timing limit and check independently.
+
+**1.2334 · rule change.** The 1,245 existing records comprised 1,051 approvals and 194 survey or other blocks. All met the new three-to-five sentence range (one four and 1,244 five), 100–120 rendered words and sentence markers. Of 688 with only two citations, 606 were approved and 82 already blocked. The other 557 have at least three listings. Confirm independence by reading the works. Counting URLs alone cannot establish that.
+
+Considered all 544 existing headings and the subjects of 701 blank ones. The overlapping leads cover 364 possible date additions, 78 precision or scope checks, 28 card comparisons and six shared URLs. Look for an inscription, construction phase, first issue or publication where a lifespan would mislead. Avoid dating a species to its description, a town to one excavated house, or a class of objects to a pictured example. These are leads for individual research, not verified dates. The expanded report includes the actual heading, paired data sections and open reasons on reviewed records.
+
+Reopened 771 approvals for evidence. The 280 retained approvals rely on prior individual reviews and the new screen. No new sign-offs from screening. All 194 blocked entries keep their original issues, including those that also need sources. To reconstruct a prior review, restore `reassessment.previousStatus` and remove `reassessment`. Save that record in history alongside its earlier history when signing off a revision. Preserve unresolved findings. An open reassessment prevents sign-off.
+
+Inspected the 6,242 new source flags across the entire glossary and the single changed term before regeneration. Santa Fe was the sole two-sentence entry. Kept it screened only in city-019. Checked the five sources including SUB-EST2024, New Mexico rows with SUMLEV 162, and the three nomination forms. No fabric firmly dates to the founding winter. The expanded year 1610 agrees with the abbreviated end year on geo-526. Routed the glossary tile to the New Mexico city. The card, illustration and Atlas window are unchanged.

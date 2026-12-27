@@ -24988,7 +24988,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hohlenstein-Stadel": "Lion-man c. 40,000 BP",
 "Kamŭnsa": "682 CE",
 "L'Anse_aux_Meadows": "Norse activity in 1021 CE",
-"Temple_of_Kalabsha": "reign of Augustus, 30 BCE – 14 CE"
+"Temple_of_Kalabsha": "reign of Augustus, 30 BCE – 14 CE",
+"Santa_Fe": "Founded in the winter of 1609–1610"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
