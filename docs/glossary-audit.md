@@ -1,16 +1,16 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2327 · ongoing.** All 16,730 terms screened. **1,042 complete (6.228%)**, 198 blocked (1.184%) and 15,490 screened only (92.588%). None in research.
+**27 December 2026 · Folio 1.2328 · ongoing.** All 16,730 terms screened. **1,043 complete (6.234%)**, 198 blocked (1.184%) and 15,489 screened only (92.582%). None in research.
 
 ## Resume here
 
-**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 47 are complete and 105 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
+**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix, the 39th assignment in archaeology 001, is complete. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 47 are complete and 105 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
 
 **Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology at Aguada Fénix.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Resume archaeology at Gnyozdovo.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -612,3 +612,5 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 **1.2326.** White Sands National Park, Wonderwerk Cave and Yinxu complete. Added the NPS footprint photograph and the Wonderwerk bone comparison. Xishuipo remains blocked. Its withdrawn location needs the original plan. Checked all four changes and both layouts.
 
 **1.2327.** All 37 in archaeology-011 reviewed, 21 complete and 16 blocked. Completed Zhengzhou Shang City, Zhoukoudian, Ziggurat and Ōyu Stone Circles. Keep Zagora and Zawyet El Aryan blocked. Q499552 replaces the town on wh-025 and wh-026. Preserve both registry entries with `migrate-places.js --keep-existing`. Changed both Zhoukoudian article targets and the licence on wh-177. Six changes inspected and both layouts tested.
+
+**1.2328.** Aguada Fénix in 001 complete. Used the survey reference for the plateau and Inomata et al. fig. 3. Checked the single register change and both layouts. The reconstructed checkpoint has 414 archaeology reviews, 216 complete and 198 blocked. The next investigation is Gnyozdovo in 007.

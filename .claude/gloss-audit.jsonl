@@ -313,7 +313,7 @@
 ["Agrippa_Postumus","person","person-037","b1dbf5d4a61c9d901dec",99,3,4,"I--D-",["rm-412"],["short"]]
 ["Agrippina_the_Elder","person","person-005","599110a4caaa666e883f",100,3,3,"---D-",[],["visual"]]
 ["Agrippina_the_Younger","person","person-037","f0d9ed319c078c97a0a3",107,3,4,"I--DA",["rm-438"],[]]
-["Aguada_Fénix","archaeology","archaeology-001","15f4c6c7493d8d2b46b6",103,5,2,"---DA",[],["placeGap"]]
+["Aguada_Fénix","archaeology","archaeology-001","d9c2e77c3aa089c59627",103,5,3,"I-WDA",[],[]]
 ["Agyrrhius","person","person-005","010e3dd280c772e7ddf6",99,3,3,"---D-",[],["short","visual"]]
 ["Ahhiyawa","history","history-002","5903fc55be380ec380cc",106,3,2,"I--D-",["gr-095"],["noWiki","checkWiki","mixedClass","cardKind"]]
 ["Ahhotep_I","person","person-005","e200135fa1d0e12ef8b4",102,3,3,"----A",[],["checkDate","visual"]]

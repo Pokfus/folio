@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"46a8e4399c81164e","counts":{"terms":1819,"points":1583,"countries":236,"windows":2875,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"169b5e109100344a","counts":{"terms":1819,"points":1583,"countries":236,"windows":2876,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1862,6 +1862,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"46a8e4399c81164e","counts":
 "Ageo":[139.593,35.977,"coord",0,0,0],
 "Agra":[78.013,27.172,"city",0,0,0],
 "Agri_Decumates":[8.3,48.2,"region",0,0,0],
+"Aguada_Fénix":[-91.143061,17.804396,"coord",0,0,0],
 "Ahmadnagar_Sultanate":[74.886,19.315,"polity","pol:ahmadnagar",1600,19.1,72.75,18.158,76.547,20.215],
 "Ahmedabad":[72.578,23.032,"city",0,0,0],
 "Ai-Khanoum":[69.411,37.166,"site",0,0,0],

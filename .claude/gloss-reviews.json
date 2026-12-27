@@ -37248,5 +37248,30 @@
     "related": "ok",
     "notes": "The Akita proposal confirms the double rings and over 100 settings. The Jomon project gives both diameters and the direction between centres. Its 40.271668, 140.803828 rounds to the existing point. Esri 17/49491/116801 shows the two circles by the road. Checked the Oyu variant, Kazuno, Jomon and Akita. Used the unaltered Takuan~jawiki view under CC BY-SA 3.0. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls.",
     "issues": []
+  },
+  "Aguada_Fénix": {
+    "reviewedOn": "2026-12-27",
+    "digest": "d9c2e77c3aa089c59627",
+    "cardDigest": null,
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "ok",
+    "windowChange": "added",
+    "date": "ok",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Checked wh-428, the nine causeways in Inomata 2020 and the revised 1050–700 BCE range and dimensions in 2025. Kept the cosmogram tentative and avoided assuming the builders’ language. The first worksheet of Šprajc et al. table S1 rows 552 and 553 gives site 21347 at 17.8043955529 N, 91.1430605719 W. Used the western longitude and checked against the plateau plan and Esri 15/14736/8087. Fig. 3A–D in the 2025 paper is CC BY 4.0, with clay objects in NR10 and pigments and shells in NR11. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls.",
+    "issues": []
   }
 }
