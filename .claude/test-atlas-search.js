@@ -60,6 +60,11 @@ const results = (page) => page.evaluate(() => [...document.querySelectorAll(".at
   await page.fill(".atlas2-search-in", "ngland"); await sleep(80);
   r = await results(page);
   check('"ngland" finds England by substring', r.some((x) => x.name === "England"), r.slice(0, 3).map((x) => x.name).join(", "));
+  await page.fill(".atlas2-search-in", "hills"); await sleep(100);
+  r = await results(page);
+  check("a crowded kind query offers hills and still finds named ranges",
+    r.length <= 10 && r[0]?.chip === "Hill" && r.some((x) => /Hills/.test(x.name) && x.chip === "Mountain range") &&
+    new Set(r.map((x) => x.name)).size === r.length, r.map((x) => x.name).join(", "));
   await page.fill(".atlas2-search-in", "fra"); await sleep(80);
   r = await results(page);
   check('"fra": France first (a country outranks a town), the first option active', r[0] && r[0].name === "France" && r[0].active, r.slice(0, 3).map((x) => x.name).join(", "));
