@@ -16881,7 +16881,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Minoan_civilisation": "c. 3100 – 1050 BCE",
 "Arthur_Evans": "1851 – 1941",
 "Knossos": "first settlement c. 6900 – 6600 BCE",
-"Minoan_palace": "c. 1900 – 1470 BCE",
+"Minoan_palace": "c. 1900 – 1375 BCE",
 "Throne_Room_at_Knossos": "after c. 1470 BCE",
 "Last_Glacial_Period": "c. 115,000 – 11,700 BP",
 "Homo_ergaster": "c. 1.9 – 1.5 Mya",
@@ -17002,7 +17002,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tiryns": "c. 1400 – 1200 BCE",
 "Palace_of_Nestor": "c. 1300 – 1200 BCE",
 "Mycenaean_Thebes": "c. 1400 – 1200 BCE",
-"Midea": "c. 1300 – 1200 BCE",
+"Midea": "13th century BCE",
 "Gla": "c. 1300 – 1200 BCE",
 "Megaron": "c. 1400 – 1200 BCE",
 "Mycenaean_fresco": "c. 1500 – 1200 BCE",
@@ -25640,7 +25640,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Thera": ["Santorini"],
 "Levant": ["Levantine"],
 "Ayia_Triada": ["Hagia Triada","Ayia Triadha"],
-"Mesara": ["Messara","Mesara plain"],
+"Mesara": ["Messara","Mesara plain","Messara Plain"],
 "Ayia_Irini": ["Ayia Irini on Kea","Ayia Irini on Keos"],
 "Quartier_Mu": ["Mu Quarter"],
 "Ugarit": ["Ras Shamra","Ugaritic"],
@@ -36622,7 +36622,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Bucephalus": ["Bucephalas","Boukephalas"],
 "Ankh": ["ankhs","ankh sign"],
 "Hatnub": ["Hatnoub"],
-"Hohle_Fels": ["Hohler Fels"]
+"Hohle_Fels": ["Hohler Fels"],
+"Minoan_Kythera": ["Minoan Kythira","Minoan Cythera"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -37491,7 +37492,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Larnax": ["object","art","archaeology","greece","bronze age"],
 "Mesara_tholos_tomb": ["building","archaeology","greece","bronze age"],
 "Minoan_road": ["architecture","archaeology","greece","bronze age","transport"],
-"Minoan_water_management": ["building","technology","archaeology","greece","bronze age"],
+"Minoan_water_management": ["technology","archaeology","greece","bronze age"],
 "Mochlos": ["place","geography","archaeology","greece","bronze age"],
 "Pseira": ["place","geography","archaeology","greece","bronze age"],
 "Palaikastro_Kouros": ["object","art","religion","archaeology","greece","bronze age"],

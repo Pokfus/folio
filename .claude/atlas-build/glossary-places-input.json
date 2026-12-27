@@ -324,6 +324,11 @@
 }
 },
 "noCardLocations": {
+"Mesara": "The gr-035 label point covers only the western part of the plain described by Watrous et al. ch. 3.",
+"Messenia": "Q11723843 is the modern regional unit. Its label near Kalamata cannot frame ancient Messenia.",
+"Minoan_Kythera": "The island and its dispersed settlements cannot be represented by the ancient town of Cythera or a single inland point.",
+"Minoan_palace": "The centre of Crete is not a palace. This architectural type occurs at many sites.",
+"Minoan_water_management": "The gr-037 frame is for Crete. The subject is a technology used across the island.",
 "Maadi": "Q589934 denotes the modern district. Use the settlement point from Pleiades after Bajeot.",
 "Lumbini": "Use the UNESCO sacred area reference rather than the first matching biographical locator.",
 "Liao_River": "The gc-834 coordinate is at Yingkou on the Daliao. The 1958 closure diverted the main flow to the Shuangtaizi.",
@@ -818,7 +823,6 @@
 "Mbabane": "city:1159149413",
 "Medina": "city:1159149443",
 "Megara": "pl:q184864",
-"Messenia": "pl:q11723843",
 "Methana": "pl:q1925381",
 "Middle_Egypt": "pl:q1422037",
 "Midway_Atoll": "reg:1730070637",

@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"21b493ef3e870bf5","counts":{"terms":1842,"points":1606,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dfb41e293b34e2c2","counts":{"terms":1841,"points":1605,"countries":236,"windows":2899,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -985,7 +985,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"21b493ef3e870bf5","counts":
 "Mesa_Verde":"pl:q49693597",
 "Mesopotamia":"reg:1159104115",
 "Messana":"pl:q13666",
-"Messenia":"pl:q11723843",
 "Methana":"pl:q1925381",
 "Mevania":"pl:q17051264",
 "Mexico":"adm0:mex",
@@ -3388,10 +3387,8 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"21b493ef3e870bf5","counts":
 "Meroë":[33.726,16.933,"coord",0,0,0],
 "Mersa_Gawasis":[34.036,26.557,"coord",0,0,0],
 "Mesa_Verde":[-108.517,37.15,"site",0,0,0],
-"Mesara":[24.846,35.037,"coord",0,0,0],
 "Mesopotamia":[41.705,35.739,"region",0,0,0],
 "Messana":[15.554,38.194,"city",0,0,0],
-"Messenia":[22.11,37.034,"region",0,0,0],
 "Methana":[23.391,37.581,"town",0,0,0],
 "Mevania":[12.609,42.94,"site",0,0,0],
 "Mexico":[-102.29,23.92,"country","adm0:mex",0,2.36,-118.37,14.55,-86.74,32.71],
@@ -3414,9 +3411,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"21b493ef3e870bf5","counts":
 "Ming_dynasty":[112.754,36.928,"polity","pol:ming",1422,1.63,90.36,16.016,141.525,53.192],
 "Minneapolis":[-93.254,44.982,"city",0,0,0],
 "Minnesota":[-93.364,46.059,"admin1","adm1:usa:us-mn",0,11.67,-97.229,43.5,-89.582,49.369],
-"Minoan_Kythera":[22.998,36.258,"coord",0,0,0],
-"Minoan_palace":[24.91,35.21,"coord",0,0,0],
-"Minoan_water_management":[24.91,35.21,"coord",0,0,0],
 "Minsk":[27.565,53.902,"capital",0,0,0],
 "Mireuksa":[126.954,35.944,"coord",0,0,0],
 "Mission_San_José_(Texas)":[-98.48,29.362,"site",0,0,0],

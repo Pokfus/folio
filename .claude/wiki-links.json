@@ -1303,8 +1303,9 @@
   },
   "gr-070": {
    "answer": "Midea",
-   "title": "Midea, Greece",
-   "url": "https://en.wikipedia.org/wiki/Midea,_Greece",
+   "title": "Midea (Argolid)",
+   "url": "https://en.wikipedia.org/wiki/Midea_(Argolid)",
+   "manual": true,
    "via": "disambiguation",
    "status": "disambig-resolved",
    "from": "Midea"

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2304 · ongoing.** All 16,730 terms screened. **983 complete (5.876%)**, 155 blocked (0.926%) and 15,592 screened only (93.198%). Of the 15,747 unfinished terms, two investigations belong to archaeology 001, 105 to archaeology 002–005, 25 to archaeology 006, 18 to archaeology 007 and five to archaeology 008. None in research.
+**27 December 2026 · Folio 1.2306 · ongoing.** All 16,730 terms screened. **988 complete (5.906%)**, 156 blocked (0.932%) and 15,586 screened only (93.162%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 009 at Mesara**, followed by Messenia, Midea, Minoan Kythera and Minoan palace. Nine complete through Mesa Verde, 28 screened only. See [the latest handover](#handover-for-12304) for the survey work, new issues and CI comparison. Confirm each live assignment and read the complete record, history and issues before starting, including entries without flags.
+**Resume archaeology 009 at Mochlos**, then Mohenjo-daro, Monte Testaccio, Monte Verde, Mostagedda. The live batch has 14 complete, 1 blocked and 22 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -546,3 +546,9 @@ On this branch the initial check exposed stale place-date counts after the Mirgi
 #### Continuation prompt
 
 > Continue from draft #1253, Folio 1.2304. Check merge status, main, CI and concurrent work first. Read AGENTS.md, CLAUDE.md and this handover. Verify 16,730 entries, 983 complete, 155 blocked, zero in research and 15,592 screened only. Read each permanent record, history and issues before pursuing new evidence. Resume archaeology 009 at **Mesara**, then Messenia, Midea, Minoan Kythera and Minoan palace. Follow the live order including unflagged assignments. Use exactly five sentences, 100–120 rendered words, sentence citations, at least two independently verified works and a majority open. Check both reader layouts, rights, dates, geography, historical layers and cards. Preserve all prior evidence and assignments. Inspect changes before regeneration and confirm zero drift afterwards. Keep unresolved reviews blocked and the draft unmerged.
+
+### Continuation after #1253
+
+[Draft #1254](https://github.com/Pokfus/folio/pull/1254) starts at merge `a0349ed40`, identical in tree to `06b2497ca`. On arrival the register matched the 1.2304 handover exactly. In 1.2305, profiling Olduvai without WebGL found 21,427 samples in Canvas closePath under fillTriangles. Letting fill close the subpaths reduced a measured close from 9.997 s to 116 ms, with identical RGBA pixels on the settled map. The original window test passed 44/44. Neither tests nor timeouts changed.
+
+**1.2306.** Completed Mesara, Messenia, Midea, Minoan palace and Minoan water management. Corrected gr-070’s article to the citadel. Minoan Kythera remains blocked on gr-049’s association with a town. Removed five misleading windows and added three pictures. Inspected both reader sizes using saved downloads. The register showed only the six expected changes before generation and zero afterwards.
