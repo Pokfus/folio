@@ -360,6 +360,8 @@
 }
 },
 "noCardLocations": {
+"Temple_of_Artemis,_Corfu": "The card locates Corcyra and the registry point falls in trees. Locate the temple footprint.",
+"Tell_es-Safi": "The old town and the excavated mound need separate control against the published contour survey.",
 "Swan_Point_Archaeological_Site": "The Shaw Creek vicinity is documented but no survey confirms the registry point on the stream.",
 "Skhul_Cave": "The registry point is about five kilometres south of the Carmel cave group.",
 "Sungir": "Use the published site coordinate in the burial study.",
@@ -1153,10 +1155,8 @@
 "Taygetus": "pl:q515809",
 "Tbilisi": "city:1159150961",
 "Tegucigalpa": "city:1159150583",
-"Tell_es-Safi": "pl:q2402271",
 "Tell_es-Sultan": "pl:q2402267",
 "Temple_C_(Selinus)": "pl:q3983175",
-"Temple_of_Artemis,_Corfu": "pl:q2654754",
 "Temple_of_Dendur": "pl:q22350866",
 "Temple_of_Derr": "pl:q7698721",
 "Temple_of_Isis_and_Serapis": "pl:q2288275",

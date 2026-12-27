@@ -5480,17 +5480,11 @@
   },
   "gr-343": {
    "answer": "Temple of Artemis at Corfu",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Temple of Artemis, Corfu",
-    "Corfu (city)",
-    "Archaeological Museum of Corfu",
-    "Corfu",
-    "Temple of Artemis (disambiguation)"
-   ]
+   "title": "Temple of Artemis, Corfu",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Corfu",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
   },
   "gr-344": {
    "answer": "Siphnian Treasury",

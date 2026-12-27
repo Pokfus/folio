@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f81932e5c210424","counts":{"terms":1825,"points":1589,"countries":236,"windows":2882,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a170bcc0647caca5","counts":{"terms":1823,"points":1587,"countries":236,"windows":2880,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1578,11 +1578,9 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f81932e5c210424","counts":
 "Telangana":"adm1:ind:in-ts",
 "Tell_Sabi_Abyad":"pl:q1147286",
 "Tell_el-Farkha":"pl:q135678492",
-"Tell_es-Safi":"pl:q2402271",
 "Tell_es-Sakan":"pl:q7697545",
 "Tell_es-Sultan":"pl:q2402267",
 "Temple_C_(Selinus)":"pl:q3983175",
-"Temple_of_Artemis,_Corfu":"pl:q2654754",
 "Temple_of_Castor_and_Pollux":"pl:q380530",
 "Temple_of_Dendur":"pl:q22350866",
 "Temple_of_Derr":"pl:q7698721",
@@ -4316,7 +4314,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f81932e5c210424","counts":
 "Tell_Sabi_Abyad":[39.093,36.504,"site",0,0,0],
 "Tell_el-Farkha":[31.602,30.875,"site",0,0,0],
 "Tell_el-Maskhuta":[32.099,30.552,"coord",0,0,0],
-"Tell_es-Safi":[34.847,31.699,"town",0,0,0],
 "Tell_es-Sakan":[34.405,31.476,"site",0,0,0],
 "Tell_es-Sultan":[35.445,31.872,"site",0,0,0],
 "Temple_C_(Selinus)":[12.825,37.583,"site",0,0,0],
@@ -4324,7 +4321,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f81932e5c210424","counts":
 "Temple_of_Amada":[32.263,22.731,"coord",0,0,0],
 "Temple_of_Amenhotep_IV":[32.658,25.718,"coord",0,0,0],
 "Temple_of_Apollo_Palatinus":[12.481,41.898,"coord",0,0,0],
-"Temple_of_Artemis,_Corfu":[19.918,39.607,"site",0,0,0],
 "Temple_of_Athena_Nike":[23.731,37.985,"coord",0,0,0],
 "Temple_of_Beit_el-Wali":[32.866,23.962,"coord",0,0,0],
 "Temple_of_Castor_and_Pollux":[12.486,41.892,"site",0,0,0],
