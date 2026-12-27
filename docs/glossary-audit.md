@@ -629,3 +629,12 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 **1.2333.** Animal-001 has four complete and 35 screened only. **Next is African wild ass** (`African_wild_ass`), then American bison. The buffalo sources disagree on horn ridges. Keep the distinction between Cape and forest forms. The elephant assessment is explicitly dated. The ibis card now links to the full Linglin paper and distinguishes evidence for wild feeding from evidence about captivity. Preserve the crested ibis exclusion on gc-917.
 
 Seven archaeological follow-ups add evidence to the review histories without changing status. See Isthmian wall for the revised 1968 route and the 27 m control discrepancy, Jebel Irhoud for the camera tag, Jiahu for the field comparison, Amaravati Stupa for the separate model, Liao River for the source geometry and both Lomekwi records for the field diary and reproduction limits. No independent control recovered for Anak Tomb No. 3, Longtou Mountain, Mirgissa, Psychro Cave or Wadi Digla. Retain the prior dimensions, licences and all unresolved exclusions. No changes to the Hall of the Bulls, Giza chronology, Gebel Ramlah summit, Fa-Hien Lena or Yuchanyan decisions.
+
+### Reassessment after #1254
+
+Both #1256 (1500 audit documents only) and #1254 merged. Started from main at `2283f72fa`. The open #961 overlaps in app.js and changelog.js but concerns Atlas rendering. The incoming register matched 1.2333 with no drift.
+
+[52173060601](https://github.com/Pokfus/folio/actions/runs/52173060601) passed the fast checks. Both separate Atlas jobs and all seven shards failed. Shards 1–6 include the same 20 failing suites as 52128160813 and 52156149954. All 20 failed on 52044681882. Run 52053842958 had 15 of them and shard 5 was cancelled. Two additional failures require separate treatment.
+
+* Study passed 148 checks and failed the assertion that Gona still had no window. The hills test passed. The assertion predated the regional survey result in 1.2331. Check the exact centre, coordinate window, absence of a historical layer and absence of a registry pin. Preserve the Nyayanga exercise and the Lomekwi 3 exclusion.
+* Fallbacks measured a 165 ms task against the 150 ms limit. Neither the worker, the Atlas renderers nor that test changed since 52156149954. Keep the timing limit and check independently.
