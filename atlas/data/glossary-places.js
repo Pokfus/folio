@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b9e0f9ed05f8dbe","counts":{"terms":1845,"points":1609,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7791c7846204b5d6","counts":{"terms":1844,"points":1608,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -923,7 +923,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b9e0f9ed05f8dbe","counts":
 "Lycopolis_(Delta)":"pl:q1878691",
 "Lyon":"city:1159150845",
 "Lüshunkou_District":"pl:q623329",
-"Maadi":"pl:q589934",
 "Macau":"adm0:mac",
 "Machu_Picchu":"pl:q676203",
 "Madagascar":"adm0:mdg",
@@ -3275,7 +3274,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b9e0f9ed05f8dbe","counts":
 "Lucknow":[80.913,26.857,"city",0,0,0],
 "Ludus_Magnus":[12.495,41.89,"site",0,0,0],
 "Lugdunum":[4.819,45.76,"site",0,0,0],
-"Lumbini":[83.276,27.481,"coord",0,0,0],
+"Lumbini":[83.27611,27.46889,"coord",0,0,0],
 "Luoyang":[112.468,34.682,"city",0,0,0],
 "Lusaka":[28.281,-15.415,"capital",0,0,0],
 "Luxembourg":[6.08,49.73,"country","adm0:lux",0,40,5.72,49.44,6.5,50.17],
@@ -3286,7 +3285,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b9e0f9ed05f8dbe","counts":
 "Lydia":[28.04,38.488,"coord",0,0,0],
 "Lyon":[4.828,45.772,"city",0,0,0],
 "Lüshunkou_District":[121.257,38.851,"town",0,0,0],
-"Maadi":[31.25,29.968,"town",0,0,0],
+"Maadi":[31.276221,29.966796,"coord",0,0,0],
 "Macau":[113.56,22.13,"country","adm0:mac",0,40,113.52,22.11,113.59,22.22],
 "Macedonia_(ancient_kingdom)":[53.883,33.624,"polity","pol:macedon",-318,1.51,21.915,23.365,75.521,41.068],
 "Machida,_Tokyo":[139.443,35.554,"coord",0,0,0],

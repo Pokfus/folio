@@ -27985,7 +27985,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Naqada": ["Nubt","Nagada","Negadeh","Naqadah"],
 "Cemetery_U": ["Cemetery U at Abydos"],
 "Buto": ["Butus","Per-Wadjet","Tell el-Fara'in"],
-"Maadi": ["Ma'adi","Maadian culture"],
+"Maadi": ["Ma'adi","Predynastic Maadi"],
 "Tell_es-Sakan": ["Tell al-Sakan","Tel es-Sakan"],
 "Gebel_el-Arak_Knife": ["Gebel el Arak knife","Jebel el-Arak knife"],
 "Ripple-flaked_knife": ["ripple-flake knife","rippled flint knife","ripple flaked knife"],

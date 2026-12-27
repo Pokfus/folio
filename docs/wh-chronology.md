@@ -250,6 +250,7 @@ Filled batch by batch, from the source each row names.
 | Mohenjo-daro excavated | 1922 – 1931 | Marshall 1931 (`wh-233`) |
 | Indus script, first seal found | 1872 – 1873 | Farmer, Sproat and Witzel (`wh-234`) |
 | Dholavira occupied / excavated | c. 3000 – 1500 BCE (one account ends it c. 1700) / 1989 – 2005 | Prasad and Prabhakar (`wh-236`) |
+| Lothal excavated | 1955 – 1962. The survey was in 1954. Rao records the first trench in February 1955. | Rao, [Lothal I](https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/38), title page and pp. 21–22 (`wh-237`) |
 | Lothal founded / main town ends / late settlement | c. 2450 (excavator's estimate) / c. 1900 / c. 1900 – 1700 BCE, by pottery matched to radiocarbon-dated neighbours; Rao's own scheme of c. 2500 – 1000 BCE is superseded | Kanungo et al. 2025 (`wh-237`) |
 | Late Harappan phase | c. 1900 – 1300 BCE | Robbins Schug et al. (`wh-238`) |
 | steppe ancestry: in Central Asia / in South Asia | c. 2100 – 1700 / c. 2000 – 1500 BCE | Narasimhan et al. 2019 (`wh-239`) |
@@ -1218,7 +1219,7 @@ wh-233: 2600; 1900; 1922; 1931
 wh-234: 2600; 1900
 wh-235: 2600; 1900
 wh-236: 3000; 1500; 1989; 2005
-wh-237: 2450; 1700; 1954; 1962
+wh-237: 2450; 1700; 1955; 1962
 wh-238: 1900; 1300
 wh-239: 2100; 1700; 2000; 1500
 wh-240: 1500; 500; 1200

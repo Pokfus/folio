@@ -286,6 +286,14 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Maadi": {
+"at": [31.276221, 29.966796],
+"source": "https://pleiades.stoa.org/places/718296310/json"
+},
+"Lumbini": {
+"at": [83.27611, 27.46889],
+"source": "https://whc.unesco.org/en/list/666/"
+},
 "Liang_Bua": {
 "at": [120.443583, -8.530667],
 "source": "https://www.atlantis-press.com/article/125988200.pdf"
@@ -308,6 +316,8 @@
 }
 },
 "noCardLocations": {
+"Maadi": "Q589934 denotes the modern district. Use the settlement point from Pleiades after Bajeot.",
+"Lumbini": "Use the UNESCO sacred area reference rather than the first matching biographical locator.",
 "Liao_River": "The gc-834 coordinate is at Yingkou on the Daliao. The 1958 closure diverted the main flow to the Shuangtaizi.",
 "Lomekwi": "The wh-014 and Q19833854 marker is offshore. Harmand et al. fig. 1 places the site inland.",
 "Lomekwi_3": "No surveyed tie to the trench. Neither the old fallback nor the offshore wh-014 coordinate identifies it.",
