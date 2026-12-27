@@ -10766,7 +10766,7 @@
 "Olmecs":{"s":"ok"},
 "Olorus_(Thracian_king)":{"s":"missing"},
 "Olpe":{"s":"disambig"},
-"Olympia":{"s":"disambig"},
+"Olympia":{"s":"ok","t":"Olympia, Greece","m":true},
 "Olympia_(Washington)":{"s":"missing"},
 "Olympias":{"s":"ok"},
 "Olympic_Games":{"s":"ok"},

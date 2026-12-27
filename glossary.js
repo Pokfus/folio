@@ -24505,7 +24505,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Warrior_burial": "c. 1100–700 BCE in Greece",
 "Eighth-century_revival": "c. 800–700 BCE",
 "Polis": "c. 800 – 700 BCE (rise, debated)",
-"Olympia": "from the late 11th century BCE",
+"Olympia": "cups from the late 11th century BCE",
 "Delphi": "from the late 9th century BCE",
 "Heraion_of_Samos": "possible ritual activity c. 1700 BCE",
 "Dreros": "8th century – c. 200 BCE",

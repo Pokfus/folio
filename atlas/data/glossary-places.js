@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9e7cf868a0e5f593","counts":{"terms":1838,"points":1602,"countries":236,"windows":2896,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a3f64b25c56d68a","counts":{"terms":1838,"points":1602,"countries":236,"windows":2895,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3693,7 +3693,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9e7cf868a0e5f593","counts":
 "Olbia":[31.902,46.692,"site",0,0,0],
 "Old_Goa":[73.912,15.503,"coord",0,0,0],
 "Old_St._Peter's_Basilica":[12.453,41.902,"coord",0,0,0],
-"Old_Temple_of_Athena":[23.731,37.985,"coord",0,0,0],
 "Olduvai_Gorge":[35.35,-2.983,"site",0,0,0],
 "Olympia":[21.63,37.638,"site",0,0,0],
 "Olympia_(Washington)":[21.63,37.638,"site",0,0,0],
