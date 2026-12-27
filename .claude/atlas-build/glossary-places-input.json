@@ -301,6 +301,9 @@
 "Zambia": "Zambia",
 "Zimbabwe": "Zimbabwe"
 },
+"noCardLocations": {
+"Mirgissa": "eg-192 and Q1571695 locate a town in the reservoir, not a surveyed position for the fortress."
+},
 "noCardCoordinates": {
 "Cholbon": "ko-107 gives Huanren. Pinning the early capital here would settle a disputed identification.",
 "Cemetery_U": "eg-039 gives Umm el-Qaab. Cemetery U is a subdivision north of the later royal burials.",

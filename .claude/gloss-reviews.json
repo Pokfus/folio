@@ -21752,7 +21752,7 @@
     "issues": []
   },
   "Amaravati_Stupa": {
-    "reviewedOn": "2026-12-26",
+    "reviewedOn": "2026-12-27",
     "digest": "d387d6a413cddbd1fceb",
     "cardDigest": "546d49a8bb3bf3b7b2bb",
     "status": "blocked",
@@ -21773,9 +21773,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin. Esri World Imagery 15/14853/23698 shows a ring west of the museum grounds. At 17/59414/94792 its centre is near pixel (233,245), approximately 80.3565 E, 16.5758 N. Checked the masonry ring at 18/118829/189585. The in-804 point projects to (116,35) in 17/59415/94793, about 165 m east-southeast of the ring by the museum. Its rounded window falls even further south. Pleiades 49855 places a settlement far outside this precinct. The in-804 point by the museum would mark a different feature even though its label says Amaravati Stupa. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
+    "notes": "The Archaeological Survey of India’s Museums Locator (https://asi.nic.in/pages/Museums, https://asi.nic.in/js/indiamap2.js, record 76910) explicitly marks the archaeological museum at 80.3581 E, 16.5745 N. The in-804 point is about 90 m north of this museum marker. The ring in Esri 17/59414/94792 lies roughly 220 m northwest of the ASI point. This independently identifies the feature the new marker describes, without surveying the drum. Nandign’s CC BY-SA 3.0 view shows the exposed masonry behind a fence, with no identifiable survey control. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
     "issues": [
-      "Register the drum on an independently controlled N-AP-54 plan and reconcile the in-804 locator before restoring a window."
+      "Match the drum and museum to a controlled plan of N-AP-54. Do not copy the ASI museum marker onto the stupa."
     ],
     "history": [
       {
@@ -21858,11 +21858,38 @@
         "issues": [
           "Identify the ring against a registered survey of the mound and museum before moving in-804 or its derived frame. The article repeats the card point."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d387d6a413cddbd1fceb",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The British Museum places the foundation around 200 BCE and calls the relic conjectural. Burgess, ch. II, pp. 13–15, places the mound south of Amaravati, east of Dharanikota, and quotes Mackenzie on the trench. Compare in-804, Chaitya and Jataka tales. Avoided treating “Marbles” as a geological identification or linking the river to Krishna the deity. Nandign’s CC BY-SA 3.0 photograph identifies ASI monument N-AP-54. The inherited coordinate window at 80.358 E, 16.575 N opens at zoom 4 without a historical layer. Follow-up. The Commons description gives monument number N-AP-54 but the creation locality is only Guntur district. The ASI monuments landing page did not return a local plan. The Mackenzie study (https://doi.org/10.1080/02666030.2002.9628607) returned 403 and Project MUSE 575745 stopped at verification. Neither can establish the modern pin. Esri World Imagery 15/14853/23698 shows a ring west of the museum grounds. At 17/59414/94792 its centre is near pixel (233,245), approximately 80.3565 E, 16.5758 N. Checked the masonry ring at 18/118829/189585. The in-804 point projects to (116,35) in 17/59415/94793, about 165 m east-southeast of the ring by the museum. Its rounded window falls even further south. Pleiades 49855 places a settlement far outside this precinct. The in-804 point by the museum would mark a different feature even though its label says Amaravati Stupa. Removed the inherited glossary window only. Rechecked search, keyboard footnotes, scrolling, media where present and the hidden empty Atlas slot at 1280 light and 390 dark.",
+        "issues": [
+          "Register the drum on an independently controlled N-AP-54 plan and reconcile the in-804 locator before restoring a window."
+        ]
       }
     ]
   },
   "Anak_Tomb_No._3": {
-    "reviewedOn": "2026-12-26",
+    "reviewedOn": "2026-12-27",
     "digest": "2a75e218b2aa980c5408",
     "cardDigest": "b91bfce9b66993bae305",
     "status": "blocked",
@@ -21883,9 +21910,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Jang explains the position over a guard and the rival readings. Hwang reproduces the portrait and counts 68 characters. The nomination for property 1091, p. 17, calls the sitter a king. The date belongs to the text. Compared ko-121, ko-122 and Goguryeo tombs. Reused the public-domain mural with neutral caption. Commons dates the image circa 371, so it supplies no chronology. Removed the Anak town fallback (125.4861 E, 38.5117 N). Follow-up. Inspected the graticule and scale on https://whc.unesco.org/document/104773 p. 14. Tomb 3 has its own 5.2 ha preservation area southwest of the other pair, whose 400 m separation is stated separately. The printed coordinates repeat the nomination. This regional map is not independent confirmation of the chamber. Compared UNESCO’s cycle 3 periodic report (https://whc.unesco.org/document/217616, component table, 5.2 ha with a 91.5 ha buffer) with cycle 2 (https://whc.unesco.org/document/164603). The rounded inventory position is a property reference. In Esri World Imagery the nomination point falls along a row of compounds beside fields (17/50354/111231, pixel 227,48). The article point at 125.50813 E, 38.44913 N falls among trees beside an approach road (17/50350/111232, 30,19). Neither view identifies the chamber entrance.",
+    "notes": "Checked the independent July 2002 mission in ICOMOS’s March 2004 evaluation (https://whc.unesco.org/archive/advisory_body_evaluation/1091.pdf). Its descriptions of corridors, chambers and mounds apply to the series. No gridded plan identifies the entrance at either candidate. Hwang fig. 1A matches the red robe and canopy in the public-domain mural. Its interpretation of the sitter cannot settle the dispute or turn 357 into a construction date. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
     "issues": [
-      "Retain the omission until a measured plan ties the inscribed chamber to one of the two locations about 985 m apart. The component area cannot resolve this."
+      "Find a measured chamber plan tied to the approach road or a survey benchmark. Keep the two points 985 m apart separate."
     ],
     "history": [
       {
@@ -21941,11 +21968,38 @@
         "issues": [
           "Nomination p. 14 and https://whc.unesco.org/en/list/1091/maps/ component 012 give 125°30′27″ E, 38°26′25″ N. The tomb article and image metadata are about 1 km north. Obtain a survey tying the chamber to the property."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2a75e218b2aa980c5408",
+        "cardDigest": "b91bfce9b66993bae305",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Jang explains the position over a guard and the rival readings. Hwang reproduces the portrait and counts 68 characters. The nomination for property 1091, p. 17, calls the sitter a king. The date belongs to the text. Compared ko-121, ko-122 and Goguryeo tombs. Reused the public-domain mural with neutral caption. Commons dates the image circa 371, so it supplies no chronology. Removed the Anak town fallback (125.4861 E, 38.5117 N). Follow-up. Inspected the graticule and scale on https://whc.unesco.org/document/104773 p. 14. Tomb 3 has its own 5.2 ha preservation area southwest of the other pair, whose 400 m separation is stated separately. The printed coordinates repeat the nomination. This regional map is not independent confirmation of the chamber. Compared UNESCO’s cycle 3 periodic report (https://whc.unesco.org/document/217616, component table, 5.2 ha with a 91.5 ha buffer) with cycle 2 (https://whc.unesco.org/document/164603). The rounded inventory position is a property reference. In Esri World Imagery the nomination point falls along a row of compounds beside fields (17/50354/111231, pixel 227,48). The article point at 125.50813 E, 38.44913 N falls among trees beside an approach road (17/50350/111232, 30,19). Neither view identifies the chamber entrance.",
+        "issues": [
+          "Retain the omission until a measured plan ties the inscribed chamber to one of the two locations about 985 m apart. The component area cannot resolve this."
+        ]
       }
     ]
   },
   "Ancient_Tombs_at_Longtou_Mountain": {
-    "reviewedOn": "2026-12-26",
+    "reviewedOn": "2026-12-27",
     "digest": "29b99b20767d3d5676aa",
     "cardDigest": "3df309465130fbed8355",
     "status": "blocked",
@@ -21966,9 +22020,9 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister. Follow-up. E0064602 describes terraces along roughly 200 m of slope east of the princess’s tomb, with two or three graves per terrace. The candidate positions differ by several kilometres, too much to attribute to selecting different terraces in that account. The terrace description does not establish a modern datum. Read the publisher abstract via https://api.crossref.org/works/10.1186/s40494-022-00775-6. Li et al. study artefacts from the royal cemetery and regional metal production. The abstract gives no terrace positions or image permissions. Esri World Imagery shows fields and a track at the eastern candidate (16/24147/56296) and a field beside woods at the western one (16/24160/56289). Neither establishes the princess’s grave.",
+    "notes": "Traced the Chinese coordinate claim to a bibliographic lead, 全国重点文物保护单位（第一至第五批） vol. I (文物出版社, 2004), p. 580, cited for the division into Longhu, Longhai and Shiguo and the NW high ground of Longhai. The volume itself remains unverified. The Academy’s media terms at https://encykorea.aks.ac.kr/Article/E0051193 require a separate Korea Open Government License mark per eligible asset. Text attribution does not license a rubbing or mural. The Springer full text and PDF gave 503. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
     "issues": [
-      "Obtain the cemetery group plan tying Jeonghyo to a surveyed terrace, then check reproduction rights on a figure showing her tomb. Do not borrow the sister’s tomb."
+      "Check p. 580 against the excavation plan and locate the Longhai sector on the modern grid. Obtain an individually licensed Jeonghyo image."
     ],
     "history": [
       {
@@ -22023,6 +22077,33 @@
         "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister. Follow-up. E0064602 describes terraces along roughly 200 m of slope east of the princess’s tomb, with two or three graves per terrace. The candidate positions differ by several kilometres, too much to attribute to selecting different terraces in that account. The terrace description does not establish a modern datum.",
         "issues": [
           "The English article gives 129.244 E, 42.734 N and the Chinese article 129.209 E, 42.682 N. Resolve the burial groups against the excavation plan and locate a cleared illustration of the correct tomb."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "29b99b20767d3d5676aa",
+        "cardDigest": "3df309465130fbed8355",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared ko-276 and the Academy’s E0064602, E0051192 and E0051193. The 1980–81 work concerns one tomb. The 12 painted figures exclude the princess. China Culture calls the fourth daughter Xiaozhen, so used the Korean account for her name and death year. Li et al. DOI returned 503. Rejected the Jeonghye image linked from the cemetery article, which concerns her sister. Follow-up. E0064602 describes terraces along roughly 200 m of slope east of the princess’s tomb, with two or three graves per terrace. The candidate positions differ by several kilometres, too much to attribute to selecting different terraces in that account. The terrace description does not establish a modern datum. Read the publisher abstract via https://api.crossref.org/works/10.1186/s40494-022-00775-6. Li et al. study artefacts from the royal cemetery and regional metal production. The abstract gives no terrace positions or image permissions. Esri World Imagery shows fields and a track at the eastern candidate (16/24147/56296) and a field beside woods at the western one (16/24160/56289). Neither establishes the princess’s grave.",
+        "issues": [
+          "Obtain the cemetery group plan tying Jeonghyo to a surveyed terrace, then check reproduction rights on a figure showing her tomb. Do not borrow the sister’s tomb."
         ]
       }
     ]
@@ -23077,8 +23158,8 @@
     ]
   },
   "Mirgissa": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9b1afd693e905a033c54",
+    "reviewedOn": "2026-12-27",
+    "digest": "ff01c1a0aec7f6035e99",
     "cardDigest": "fbb660acbbcc0fdee6ba",
     "status": "blocked",
     "action": "improved",
@@ -23088,19 +23169,19 @@
     "links": "ok",
     "wiki": "ok",
     "image": "improved",
-    "imageCheck": "ok",
+    "imageCheck": "blocked",
     "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
-    "windowChange": "kept",
+    "windowChange": "removed",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "blocked",
     "related": "ok",
-    "notes": "Hesse’s expedition account and fig. 2 give the setting of the CC BY-SA 4.0 view on eg-192. Compared Ferreira’s Iken exception with Semna and Graves’s figures with the inscribed pots. Dropped the boat track pending better documentation. Pleiades 795819 (https://pleiades.stoa.org/places/795819, DARMC 21360) places the fort at 31.188621 E, 21.716141 N, about 11 km from Q1571695. The article point is instead within 3 km of the Semna gazetteer position (Pleiades 795856). Hesse’s 1966 panorama, fig. 1, shows the rising water and he describes surviving masonry on an islet. Esri World Imagery 16/28716/38445 shows several islets beside the DARMC point. The town and article positions both project to open water (16/28696/38441 and 16/28762/38405).",
+    "notes": "Inspected Graves pp. 102–103, reproducing Dunham map XVI and Vercoutter fig. 38. The geophysical grid locates rooms, without geographic control. Graves gives 180 × 100 m inside and 485 × 210 m outside. Ferreira’s 190 × 295 m cannot safely describe either circuit. Removed this figure, specified the 346 mud figures and the deposit 600 m from the fort, and linked the Birmingham HTTPS PDF. Withdrew the glossary pin and window inherited from eg-192 and Q1571695. Esri 14/7174/9610 at (110,50) is open reservoir. A modern shoreline cannot delineate a Middle Kingdom fortress. Hesse fig. 2 confirms the view across the river. Commons states BY-SA 4.0, but the upstream article has no clear photo grant. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
     "issues": [
-      "Register the French pre-inundation plan against surviving terrain. The gazetteer is a digitized atlas point and cannot on its own replace the town in eg-192 or locate the fort."
+      "Georeference the survey against pre-dam terrain and reconcile eg-192. Confirm Hesse’s licence at source or replace the photograph on both surfaces. Check the original wall dimensions against the card."
     ],
     "history": [
       {
@@ -23135,6 +23216,33 @@
         "notes": "Hesse’s expedition account and fig. 2 give the setting of the CC BY-SA 4.0 view on eg-192. Compared Ferreira’s Iken exception with Semna and Graves’s figures with the inscribed pots. Dropped the boat track pending better documentation.",
         "issues": [
           "Q1571695 describes a town at 31.1667 E, 21.8167 N. The article position near 30.97 E, 21.48 N differs substantially. Tie the pre-flood fort to a surveyed plan before accepting the frame."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9b1afd693e905a033c54",
+        "cardDigest": "fbb660acbbcc0fdee6ba",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Hesse’s expedition account and fig. 2 give the setting of the CC BY-SA 4.0 view on eg-192. Compared Ferreira’s Iken exception with Semna and Graves’s figures with the inscribed pots. Dropped the boat track pending better documentation. Pleiades 795819 (https://pleiades.stoa.org/places/795819, DARMC 21360) places the fort at 31.188621 E, 21.716141 N, about 11 km from Q1571695. The article point is instead within 3 km of the Semna gazetteer position (Pleiades 795856). Hesse’s 1966 panorama, fig. 1, shows the rising water and he describes surviving masonry on an islet. Esri World Imagery 16/28716/38445 shows several islets beside the DARMC point. The town and article positions both project to open water (16/28696/38441 and 16/28762/38405).",
+        "issues": [
+          "Register the French pre-inundation plan against surviving terrain. The gazetteer is a digitized atlas point and cannot on its own replace the town in eg-192 or locate the fort."
         ]
       }
     ]

@@ -95,7 +95,7 @@ function tableOf({ points, countries, resolved, reg, fold, isDeckKey }) {
 
 /* pure: the cards' joins (2026-10-23). For every term that is a location: the registry row named for it on a card it answers (or whose locator it names), else those cards' one locator coordinate.
    `terms` is { slug: { tags, aliases } }; `cards` the merged light+heavy cards; returns { ids: slug → registry id (never an entity for a place term), coords: slug → [lon, lat], left: [{ slug, via, why }] } */
-function joinCards({ terms, cards, reg, fold, pinned, noCardCoordinates = {} }) {
+function joinCards({ terms, cards, reg, fold, pinned, noCardCoordinates = {}, noCardLocations = {} }) {
   const ids = {}, coords = {}, left = [];
   const byAnswer = new Map(), byLoc = new Map();
   for (const c of cards || []) {
@@ -109,6 +109,11 @@ function joinCards({ terms, cards, reg, fold, pinned, noCardCoordinates = {} }) 
     const surfaces = new Set([slugTitle(slug)].concat(terms[slug].aliases || []).map(fold).filter(Boolean));
     const cs = new Set(); for (const s of surfaces) { for (const c of byAnswer.get(s) || []) cs.add(c); for (const c of byLoc.get(s) || []) cs.add(c); }
     if (!cs.size) continue;
+    // A card can also name a registry row for the wrong site. Explicit pins still win.
+    if (Object.hasOwn(noCardLocations, slug)) {
+      left.push({ slug, via: "cards", why: noCardLocations[slug] });
+      continue;
+    }
     const named = new Map();
     for (const c of cs) for (const id of c.places || []) {
       const r = reg.rows.get(id); if (!r) continue;
@@ -246,7 +251,7 @@ function build(opts) {
     else V[slug] = id;
   }
   const J = joinCards({ terms, cards: Array.isArray(cards) ? cards : cards.cards || [], reg, fold: R.fold,
-    pinned: Object.assign({}, V, T.ids), noCardCoordinates: w.noCardCoordinates });
+    pinned: Object.assign({}, V, T.ids), noCardCoordinates: w.noCardCoordinates, noCardLocations: w.noCardLocations });
   const ids = Object.assign({}, T.ids);
   for (const k of Object.keys(J.ids)) if (!ENTITY_KINDS.includes(reg.rows.get(J.ids[k]).kind)) ids[k] = J.ids[k];   // a polity is a window, never a pin
   for (const k of Object.keys(V)) if (!ids[k] && !ENTITY_KINDS.includes(reg.rows.get(V[k]).kind)) ids[k] = V[k];
