@@ -2300,9 +2300,7 @@ wh-001, wh-021, wh-024, wh-035, wh-041, wh-042, wh-043, wh-044, wh-051, wh-054, 
 | Sahara | reg:1159104337 Sahara | gazetteer (by QID through the label or alias, at any distance (Phase 2c, Task 0b)) |
 | Siberia | reg:1159104351 Siberia | gazetteer (by QID through the label or alias, at any distance (Phase 2c, Task 0b)) |
 | Sicily | pl:q1460 Sicily | places (by QID through the title) |
-| Skhul_Cave | pl:q287341 Skhul Cave | places |
 | Sulawesi | reg:1159103785 Sulawesi | gazetteer (by QID through the title) |
-| Sungir | pl:q1779534 Sungir | places |
 | Swabian_Jura | pl:q159589 Swabian Jura | places (by QID through the title) |
 | Taung | pl:q2096879 Taung | places |
 

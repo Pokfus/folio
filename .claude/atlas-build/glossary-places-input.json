@@ -1,5 +1,5 @@
 {
-"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (24 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
+"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (22 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
 "points": {
 "Afar_Region": [
 41.4167,
@@ -77,17 +77,9 @@
 14,
 37.5
 ],
-"Skhul_Cave": [
-34.9661,
-32.6707
-],
 "Sulawesi": [
 121,
 -2
-],
-"Sungir": [
-40.5025,
-56.1761
 ],
 "Swabian_Jura": [
 9.35,
@@ -282,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Sungir": {
+"at": [40.508333, 56.175],
+"source": "https://doi.org/10.15184/aqy.2017.223"
+},
 "Sindos": {
 "at": [22.793056, 40.700278],
 "source": "https://doi.org/10.1371/journal.pone.0232906"
@@ -364,6 +360,8 @@
 }
 },
 "noCardLocations": {
+"Skhul_Cave": "The registry point is about five kilometres south of the Carmel cave group.",
+"Sungir": "Use the published site coordinate in the burial study.",
 "Sindos": "Use the excavators’ tell coordinate rather than the centre of modern Sindos.",
 "Siphnian_Treasury": "Prefer the Pleiades building point to the broader Delphi locator.",
 "Skarkos": "Pleiades identifies the excavated hill above the harbour plain.",

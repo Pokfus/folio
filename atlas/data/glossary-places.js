@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b63bf89e2501e29a","counts":{"terms":1828,"points":1592,"countries":236,"windows":2884,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"89e4fbcf7fd13f68","counts":{"terms":1826,"points":1590,"countries":236,"windows":2883,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1469,7 +1469,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b63bf89e2501e29a","counts":
 "Sistan":"pl:q757169",
 "Siwa_Oasis":"pl:q2008735",
 "Skara_Brae":"pl:q816437",
-"Skhul_Cave":"pl:q287341",
 "Skopje":"city:1159150073",
 "Slovakia":"adm0:svk",
 "Slovenia":"adm0:svn",
@@ -1523,7 +1522,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b63bf89e2501e29a","counts":
 "Sula_(Dnieper)":"pl:q1501150",
 "Sulawesi":"reg:1159103785",
 "Sun_Belt":"pl:q1058501",
-"Sungir":"pl:q1779534",
 "Surat":"city:1159151435",
 "Suriname":"adm0:sur",
 "Susa":"pl:q180773",
@@ -4144,7 +4142,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b63bf89e2501e29a","counts":
 "Sixteen_Prefectures":[116.398,39.907,"coord",0,0,0],
 "Skara_Brae":[-3.342,59.049,"site",0,0,0],
 "Skarkos":[25.283067,36.731565,"coord",0,0,0],
-"Skhul_Cave":[34.959,32.626,"site",0,0,0],
 "Skopje":[21.433,42,"capital",0,0,0],
 "Slovakia":[19.05,48.73,"country","adm0:svk",0,18.2,16.84,47.77,22.54,49.6],
 "Slovenia":[14.92,46.06,"country","adm0:svn",0,31.39,13.37,45.42,16.52,46.86],
@@ -4236,7 +4233,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b63bf89e2501e29a","counts":
 "Sumer":[45.26,32.277,"polity","pol:sumer",-2500,9.64,40.518,30.308,48.948,34.808],
 "Sumida_River":[139.807,35.719,"coord",0,0,0],
 "Sun_Belt":[-100,32,"region",0,0,0],
-"Sungir":[40.509,56.176,"site",0,0,0],
+"Sungir":[40.508333,56.175,"coord",0,0,0],
 "Surat":[72.838,21.202,"city",0,0,0],
 "Suriname":[-55.91,4.14,"country","adm0:sur",0,16.39,-58.07,1.83,-53.99,6.01],
 "Suruga_Bay":[138.55,34.85,"coord",0,0,0],
