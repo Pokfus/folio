@@ -5102,6 +5102,29 @@
     "via": "add-place"
    }
   },
+  "pl:q141633315": {
+   "name": "Dmanisi archaeological site",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q141633315",
+   "at": [
+    44.3449,
+    41.3372
+   ],
+   "within": "",
+   "aliases": [
+    "Dmanisi Paleolithic site"
+   ],
+   "wiki": "Dmanisi Paleolithic site",
+   "manual": true,
+   "reason": "The excavation areas on the promontory in Ferring et al., figure 1 (PMC3127884), lie about 12 km east of the town identified by Q261243. Use the site for wh-023 and its glossary entry.",
+   "evidence": {
+    "classes": [
+     "Q1081138"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1422037": {
    "name": "Middle Egypt",
    "kind": "region",
@@ -26583,7 +26606,6 @@
   "Blombos_Cave": "pl:q884971",
   "Cave_of_Altamira": "pl:q133575",
   "Chauvet_Cave": "pl:q374096",
-  "Dmanisi": "pl:q261243",
   "Doggerland": "pl:q1138308",
   "Fennoscandia": "pl:q604496",
   "Fertile_Crescent": "pl:q170526",
@@ -26599,7 +26621,6 @@
   "Olduvai_Gorge": "pl:q217043",
   "Qafzeh_Cave": "pl:q2121357",
   "Sahara": "reg:1159104337",
-  "Saint-Acheul": "pl:q670003",
   "Siberia": "reg:1159104351",
   "Sicily": "pl:q1460",
   "Skhul_Cave": "pl:q287341",

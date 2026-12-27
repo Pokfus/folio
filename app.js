@@ -1480,6 +1480,8 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "gru-935": ["Lion_Gate"], // A rock in Siberia.
+    "in-804": ["Krishna"], // The river beside the stupa.
     Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
     Ainu_bark_cloth: ["Manchuria"],
     Altar_of_Victory: ["Greek_altar"],
@@ -1490,6 +1492,7 @@
     Dream_Stele: ["Sphinx"],
     Dunhuang_Star_Chart: ["Great_Britain"],
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
+    Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
@@ -1505,6 +1508,7 @@
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
     Lung: ["Air_sac"],
+    Minoan_road: ["Royal_Road"], // The route at Knossos predates the Persian highway.
     Onion_dome: ["Alexander_Pushkin"],
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
@@ -1514,9 +1518,14 @@
     "Shuriken": ["Iga_Province"],
     "Sterol": ["Alcohol_(drug)"],
     "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
+    Thirteen_Altars: ["Greek_altar"], // Sanctuary at Lavinium in Latium.
     "Sue_ware": ["Kagoshima"],
+    Songgungni: ["Buyeo"], // Modern Buyeo in South Korea, distinct from the ancient state.
+    "Ssangbuk-ri": ["Buyeo"],
+    Swat_District: ["Khyber_Pass"], // Khyber Pakhtunkhwa is the province.
     "Sword_of_Stalingrad": ["Tribute"],
     "Trojan_(celestial_body)": ["Troy", "Wolf"],
+    Tura: ["Troy"], // Strabo's village in Egypt.
     "USS_Arizona_(BB-39)": ["Pennsylvania"],
     "USS_Missouri_(BB-63)": ["Iowa"],
     "USS_Monitor": ["Croatan", "Sanctuary"],
@@ -1539,6 +1548,10 @@
     "Metope": ["Somatosensory_system"],
     "Microscope": ["Mark_Antony"],
     "Polychrome_Ceiling_of_Altamira": ["American_bison"],
+    "Cave_of_Altamira": ["American_bison"],
+    "Canaba": ["Pyŏngjin"],
+    "Chauvet_Cave": ["Christianity"],
+    "Zoo_Rock": ["Princely_state"],
     "Pig_iron": ["Pig"],
     "Serpent_Column": ["Pausanias"],
     "Steamship": ["Sirius"],

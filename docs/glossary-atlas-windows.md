@@ -17,6 +17,8 @@ Rome at 117, the Byzantine Empire at 561, the Achaemenids at 480 BCE — with ev
 presence stipple alone (no other people's). The bar's Atlas pin stays. No window on the Atlas page itself, none for a community
 deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for a state of the past) the block simply goes.
 
+**Site checks, 26 December 2026.** The inventory below describes earlier builds. The reviewed entry for Dmanisi now uses the archaeological site (Q141633315), also used by wh-023. The old point joined the town Q261243 about 12 km away. Dolní Věstonice has no window or pin pending a survey of the separate excavations. See [the audit handover](glossary-audit.md) for the other withdrawn locations and their evidence.
+
 **The pieces.**
 
 * `atlas/data/glossary-places.js` is **format 2**: `ids` (the pin, as before, now 781 terms) and `windows` — per term
@@ -37,6 +39,10 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
   locator coordinate within 25 km (tier 4). A `locator.contextOnly` point identifies a nearby place, so it cannot locate the answer term (Thebes for the lost tomb of Nebamun). A city and the province of its name resolve to the city unless the slug says
   `(state)`, `(province)`, `(region)`; anything else that disagrees is left out and listed (four today: Georgia (state), Grand
   Canal, Rhodes, Lomekwi 3).
+* A card can mark a nearby town or a representative example. When that position would misidentify
+  the glossary subject, record the slug and reason under `noCardCoordinates` in the offline input.
+  The builder reports the omission and still honours a matching named registry row. Revisit the
+  reason if the card locator changes. Keep the survey comparison in the glossary review.
 * `app.js`: `glossWindowSpec`, `glossWindowHTML`, `mountGlossAtlas`, `stopGlossAtlas` beside `glossPlaceId`; the popup's body gained
   `.gloss-atlas`; `.mc-canvas` joined `GLOSS_NODRAG` and `GLOSS_TAP_SKIP` so a finger on the map pans the map, not the phone's
   sheet, and two taps on it are not a close. `atlas/atlas-windows.js`: the `map-gloss` host (`data-map-face`, `-facekind`,

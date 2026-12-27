@@ -1,5 +1,5 @@
 {
-"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (31 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
+"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (29 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
 "points": {
 "Afar_Region": [
 41.4167,
@@ -24,10 +24,6 @@
 "Chauvet_Cave": [
 4.4142,
 44.3875
-],
-"Dmanisi": [
-44.2036,
-41.3317
 ],
 "Doggerland": [
 3,
@@ -92,10 +88,6 @@
 "Sahara": [
 13,
 23
-],
-"Saint-Acheul": [
-2.1644,
-50.1914
 ],
 "Siberia": [
 105,
@@ -309,6 +301,41 @@
 "Zambia": "Zambia",
 "Zimbabwe": "Zimbabwe"
 },
+"noCardCoordinates": {
+"Cholbon": "ko-107 gives Huanren. Pinning the early capital here would settle a disputed identification.",
+"Cemetery_U": "eg-039 gives Umm el-Qaab. Cemetery U is a subdivision north of the later royal burials.",
+"Casa_Romuli": "rm-051 gives Rome. The Palatine and Capitoline traditions are distinct.",
+"Canaba": "rm-683 gives Carnuntum. Civilian settlements grew beside many Roman military bases.",
+"Belitung_shipwreck": "cnh-817 locates the island of Belitung. The wreck was found offshore.",
+"Banditaccia_necropolis": "rm-034 identifies Caere, distinct from its Banditaccia burial ground outside the city.",
+"Archaic_temple": "gr-338 locates Isthmia. The term covers temples across the Greek world.",
+"Al_Mina": "gr-149 points into modern housing about 2.4 km northeast of the ancient port in Pleiades 658535 (DARMC 13984).",
+"Agora": "gr-174 places one example in Athens. The term describes civic spaces in many Greek cities.",
+"Amaravati_Stupa": "in-804 points near the museum, about 165 m from the circular stupa remains.",
+"Great_Bath,_Mohenjo-daro": "in-010 locates Mohenjo-daro. Marshall places the tank west of the stupa in the SD area.",
+"Labyrinth_of_Egypt": "eg-197 locates Hawara. The temple stood south of the pyramid and is cut by the canal.",
+"MMA_507": "eg-158 locates Deir el-Bahari. The entrance lies west of TT 311 on the north slope (Stupko-Lubczynska, fig. 1).",
+"Templo_Mayor": "wh-607 points into the present main square. The excavated temple platform lies northeast of it.",
+"Tomb_100": "eg-037 locates Hierakonpolis. The painted tomb has not been securely relocated within the cemetery.",
+"Toumba_building": "gr-117 locates Lefkandi east of the apsidal hall mapped in Pleiades 176836030.",
+"Anak_Tomb_No._3": "ko-122 locates Anak. The tomb is a separate component of World Heritage property 1091 (nomination, p. 14).",
+"Anhakkung": "ko-114 locates Pyongyang. The palace lies at the southern foot of Mount Daeseong.",
+"Mesoamerica": "wh-425 describes a culture area extending through Central America. Its point near Teotihuacan alone loses that extent.",
+"Grave_Circle_B": "gr-061 gives the same Mycenae coordinate as the Lion Gate, but the cemetery lies outside the defences (nomination 941, pp. 16–17).",
+"Daereungwon": "ko-179 names Gyeongju, shared with ko-234. The tumuli park and the excavated palace pond are separate sites.",
+"Donggung_Palace_and_Wolji_Pond": "ko-234 names Gyeongju, shared with ko-179. The city point does not identify the excavated palace pond.",
+"Great_house_(Chacoan)": "A Chacoan building type occurs at many settlements. A single Chaco Canyon point cannot locate the class.",
+"Hanging_Gardens_of_Babylon": "wh-288 assumes Babylon. Alternative proposals include Nineveh and the site remains disputed.",
+"KV5": "eg-354 locates the Valley of the Kings. Its position duplicates the one displayed for the separate tomb KV55.",
+"Lower_Germanic_Limes": "rm-753 represents a chain of installations from Remagen to Katwijk. The point loses the extent of the frontier.",
+"Qin_long_walls": "cnh-207 locates a section near Guyang. The term includes multiple alignments and construction periods.",
+"South_Indian_megaliths": "in-038 illustrates a distributed class of graves and memorials across southern India.",
+"Theatre_of_Dionysus": "gr-612 locates Athens. The building is on the south slope of the Acropolis.",
+"Tomb_of_Alexander_the_Great": "eg-566 locates Alexandria. The tomb has yet to be found.",
+"Tomb_of_King_Tongmyong": "ko-132 locates Pyongyang. The tomb is a separate component of World Heritage property 1091 (001).",
+"Wilusa": "gr-106 locates Troy. Equating it with the land of Wilusa would settle a disputed identification.",
+"Wu_Liang_Shrine": "cnh-966 locates Jiaxiang. An administrative centre does not locate the excavated shrine stones."
+},
 "reviewed": {
 "Daisenryō_Kofun": "pl:q5849431",
 "Fuzhou": "city:1159151329",
@@ -510,13 +537,13 @@
 "Dili": "city:1159150577",
 "Dipylon_Gate": "pl:q3708916",
 "Dispur": "pl:q271911",
+"Dmanisi": "pl:q141633315",
 "Dmitrov": "pl:q102334",
 "Dnieper": "river:1159112001",
 "Dniester": "river:1159114451",
 "Dodecanese": "pl:q131555",
 "Dodoma": "pl:q3866",
 "Doha": "city:1159149469",
-"Dolní_Věstonice": "pl:q1075975",
 "Dormition_Cathedral,_Moscow": "pl:q748910",
 "Douglas,_Isle_of_Man": "pl:q18569",
 "Dublin": "city:1159151309",
@@ -1051,7 +1078,6 @@
 "Thrace": "pl:q41741",
 "Tirana": "city:1159151117",
 "Tokushima_(city)": "city:1159130271",
-"Tomb_U-j": "pl:q853955",
 "Tomb_of_Aegisthus": "pl:q16611485",
 "Tomb_of_Clytemnestra": "pl:q16831618",
 "Tomsk_Oblast": "adm1:rus:ru-tom",

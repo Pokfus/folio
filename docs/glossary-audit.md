@@ -1,10 +1,14 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2248 · ongoing.** All 16,730 live terms screened. **865 fully reviewed (5.170%)**, including one new term, 2 partially investigated (0.012%), 15,863 screened only (94.818%). Archaeology 001 now includes Aguada Fénix alongside the 38 previously reviewed terms, 36 signed off and two blocked on geography.
+**26 December 2026 · Folio 1.2283 · ongoing.** All 16,730 terms screened. **927 fully reviewed (5.541%)**, 139 blocked (0.831%) and 15,664 screened only (93.628%). Of the 15,803 unfinished terms, two investigations belong to archaeology 001, 105 to archaeology 002–005, 25 to archaeology 006 and seven to archaeology 007. No records remain in the research state.
 
 ## Resume here
 
-**All 818 assignments in objects 001–021 are complete.** The last four batches contain 39, 39, 39 and 38 signed reviews. Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. The next suggested batch is **archaeology-002**, with 38 screened entries beginning with Amaravati Stupa, Anak Tomb No. 3 and Ancient Tombs at Longtou Mountain.
+**All 818 assignments in objects 001–021 are complete.** Keep Fa-Hien Lena and Yuchanyan Cave blocked pending independent survey evidence. Aguada Fénix joined archaeology 001 as its 39th assignment and remains screened only. Archaeology 002–005 each have 38 assignments. All have individual notes, including the unflagged entries. **These batches remain open.** All 152 now have five sentences. Of these, 47 are complete and 105 are blocked. The Hall of the Bulls investigation is closed. Start with the map checks below and read each term’s current issues. Keep the existing record in its history when continuing an investigation.
+
+**Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
+
+**Archaeology 007 has 37 assignments.** Three complete, seven blocked and 27 screened only. Resume at Dra’ Abu el-Naga. Confirm the batch and read the permanent evidence before each review, including entries without flags.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -36,32 +40,32 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2248 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2283 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,957 / 6,771 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,009 / 6,719 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,820 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 884 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,437 / 12,293 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,959 / 13,771 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,859 / 0 / 1,100 |
-| Both image and window | 1,212 | 1,213 | 1,229 |
-| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,483 / 5,103 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,621 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,083 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,485 / 12,245 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,922 / 13,808 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,856 / 0 / 1,066 |
+| Both image and window | 1,212 | 1,213 | 1,238 |
+| No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,481 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
-| Possible missing sentence markers | 556 | 554 | 504 |
+| Possible missing sentence markers | 556 | 554 | 488 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,172 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,241 / 1,946 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,248 / 1,948 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
-* **Citations.** 278 terms repeat a first URL, sometimes for different passages. 1,069 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 306 at or above the source threshold with open counts no higher than paid counts, and 103 with missing labels. The stricter end-of-note pattern flags 142. Investigate formatting and qualifying exceptions individually.
-* **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,087 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
-* **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,253 terms. A further check flags 864 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
-* **Classification and time.** 597 potentially dateable entries lack dates, 19 date strings need inspection, 502 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 681. Adding the death date to ru-505 cleared the year mismatch for Vladimir Lenin, who also gained his full birth name as an alias. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 806, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 21. Strong visual subjects without pictures went from 3,155 to 2,597 under a conservative first-tag test.
+* **Citations.** 275 terms repeat a first URL, sometimes for different passages. 1,060 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 302 at or above the source threshold with open counts no higher than paid counts, and 101 with missing labels. The stricter end-of-note pattern flags 137. Investigate formatting and qualifying exceptions individually.
+* **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,089 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
+* **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,253 terms. A further check flags 862 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
+* **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 502 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. Adding the death date to ru-505 cleared the year mismatch for Vladimir Lenin, who also gained his full birth name as an alias. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
+* **Atlas and images.** 820 place candidates lacked a window, now 841, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -354,10 +358,116 @@ Started at merged #1244 (`866de7163`). Verified all 16,726 assignments in 438 ba
 
 **Validation.** The final register check reported zero changes. Prose, sentences, both data splits, Wikipedia, questions, card plans and standards, house numbers, documentation, deployment sizes, place generation and migration passed. Style still reports advisory findings outside these batches. Elsewhere in the glossary, 23 entries fall below two sources, 306 lack an open majority at the threshold and 103 lack access labels. Passed 154 registry checks and the glossary page (35), image (44), source (77), book linking (17), deck glossary (22) and daily quote (7) suites. The Atlas window suite passed 41 checks before timing out on the Olduvai Gorge close button with WebGL disabled. The isolated fallback section repeated the timeout at 30 seconds, then passed all four checks with a 120-second local timeout. The repository test is unchanged. The admin editor passed 28 checks, then timed out waiting for `#admin-edit-fab` on the phone after returning from Quotes to Home at line 163, the same step recorded for objects 014–017.
 
+### Archaeology 002–005 · 26 December 2026 · partial
+
+**Reconciliation.** PR #1247 merged at `4bdf327b3`. Both its head run [51989289874](https://github.com/Pokfus/folio/actions/runs/51989289874) and the [merge run](https://github.com/Pokfus/folio/actions/runs/51991182680) failed. Fast checks passed. The merge run failed six browser shards and the two jobs covering Atlas frames and war colours. The intake check on main reported no drift, 865 complete, two blocked and 15,859 screened only. The previous handover described all 38 in archaeology 002 as screened. The live register already had Pompeion complete. Rechecked its passage, paving, image, site window and pin without changing the prior record. All 867 earlier records, all paired-card fingerprints and every original batch assignment survive.
+
+**Concurrent work.** After validating the archaeology branch against #1247, integrated #1248 from main at `16383ef01`. Its four additions remain screened only. Preserved the Mayflower evidence update, the changes to answer matches, the contextual locator rule and every batch assignment. Rebuilt the Atlas windows and compared the result with a separate trial integration. The live figures include both changes.
+
+| Batch | Assigned | Complete | Blocked | Research | Five sentences |
+|---|---:|---:|---:|---:|---:|
+| archaeology-002 | 38 | 6 | 13 | 19 | 19 |
+| archaeology-003 | 38 | 2 | 2 | 34 | 4 |
+| archaeology-004 | 38 | 2 | 0 | 36 | 2 |
+| archaeology-005 | 38 | 2 | 1 | 35 | 3 |
+| Total | 152 | 12 | 16 | 124 | 28 |
+
+**Scope.** Eleven new sign-offs cover Argolid, Levant, Madjedbebe, Minoan road, Moated settlement, Cretan cult cave, Dromos, Mesoamerica, Peak sanctuary, Tell es-Sultan and Tholos tomb. Rewrote 27 descriptions, including 16 that remain blocked. Each has five sentences, 100–108 rendered words, markers on every sentence and a majority of open sources. Eight use two works, fifteen use three and four use four. The 124 research entries still have three sentences, including 37 below 100 words. Each has an individual lead in `.claude/gloss-reviews.json`. These notes record partial evidence and questions. Check the actual passages, dates, aliases, article targets, rights, linked cards and historical geography before any sign-off. Omitted checks remain open.
+
+**Findings.** Burgess locates the Amaravati mound relative to Dharanikota. The modern point still needs a surveyed tie. For Anak the date belongs to the inscription and the portrait identification remains disputed. The World Heritage position and other proposed coordinates differ. At Longtou the excavation and painted figures relate to one tomb in a group. Keep the two competing locations separate. For Xibeigang, Niu describes most of 1,483 small graves as sacrificial pits. At Mycenae the Greek nomination dates the Tomb of the Lions to about 1350 BCE, outside the previous range. The tomb names preserve traditions, without identifying occupants. Shapland distinguishes a meal from the circumstances of slaughter at Psychro.
+
+**Unflagged entries.** In addition to Pompeion, checked Fangmatan, Grave Circle B, Mesoamerica and Tell es-Sultan. Tomb 5 at Fangmatan no longer opens KV5 in Egypt. Grave Circle B no longer borrows the Lion Gate position. Both cemeteries need plans. The point near Teotihuacan failed to represent the extent of Mesoamerica. At Tell es-Sultan compared the registry position with the municipality’s gridded boundary on figure 1.3 of the [property map](https://whc.unesco.org/document/203002) and the trenches described by the Sapienza expedition.
+
+**Atlas and discovery.** Withdrew 19 windows, including the pin on the unrelated commune of Saint-Acheul. Seventeen exclusions in `noCardCoordinates` suppress only the card coordinate fallback. A named registry match still takes precedence. The other cases are the Minoan road type and the separate Saint-Acheul point. No card coordinates, historic outlines or years changed. All 35 remaining windows in these batches open without a dated face. Retest the appropriateness of that framing in each open case. Besides the new exclusions the generator still reports the unresolved Lomekwi 3 point, Aqua Marcia, Orchomenos, Thessaly and other existing joins. The register identifies 74 literal matches across 72 entries. Removed misleading word links involving the Persian Royal Road, Troy, the Khyber Pass, KV5, the Lion Gate and Krishna.
+
+**Reader and media.** Opened each assigned term with keyboard search at 1280 pixels in light mode and 390 in dark mode. Checked overflow, source counts, first marker activation, scrolling, popup links, loaded images and map presence. Tested enlargement and Escape with saved responses from the linked image addresses. Repeated changed views. The 52 illustrated entries include six additions. Replaced the mismatched Saint-Acheul church view and a Lefkandi image. The review records identify credits, licence checks and omissions for rewritten entries. A successful popup does not establish rights, site identity, the accuracy of a pin, every entry path or continued availability.
+
+**Links.** The four final batch checks covered 95, 112, 98 and 103 addresses respectively. They reported no broken URLs, 56 cross-host redirects and 64 inconclusive responses including timeouts and access restrictions. These are batch totals and may count a shared work more than once. The Longtou archive gave 429 on the checker. The Tholos tomb note identifies the paywalled mechanics paper whose opening extract gives the measurements. Keep access failures separate from verification of the works.
+
+**Validation.** Zero register drift. Prose and sentence checks, both data splits, questions, card plans and standards, Wikipedia, sizes, house numbers, documentation, place generation and migration passed. Style reports legacy findings. Site-wide citation diagnostics still flag 23 terms below two sources, 306 lacking an open majority at the threshold and 103 with missing access labels. The registry suite passed 154 checks on rerun with working subprocesses, and the study suite passed 160. Browser passes covered the glossary page (38), image (44), sources (77), book links (17), deck glossary (22) and daily quote (7). The Atlas suite passed 41 checks before timing out on the Olduvai Gorge close button at line 207 with WebGL disabled. The isolated fallback section passed all four checks with a 150-second local click timeout. No repository timeout changed.
+
+### Archaeology 002–005 · Mirgissa onward · 26 December 2026
+
+**Intake.** At `2938e0ff2` on [PR #1249](https://github.com/Pokfus/folio/pull/1249), the live check reproduced 876 complete, 18 blocked, 124 in research and 15,712 screened only. Main was still at `16383ef01`. The [incoming CI run](https://github.com/Pokfus/folio/actions/runs/52001645284) passed fast checks and failed the two separate Atlas jobs and all seven browser shards. No additional branch changes surfaced on refetch. The preceding section records the earlier state of this same PR.
+
+| Batch | Assigned | Rewritten this pass | Newly complete | Total complete | Blocked |
+|---|---:|---:|---:|---:|---:|
+| archaeology-002 | 38 | 19 | 4 | 10 | 28 |
+| archaeology-003 | 38 | 34 | 10 | 12 | 26 |
+| archaeology-004 | 38 | 36 | 7 | 9 | 29 |
+| archaeology-005 | 38 | 35 | 4 | 6 | 32 |
+| Total | 152 | 124 | 25 | 37 | 115 |
+
+**Review.** Each of the 124 rewrites has five sentences and 100–105 rendered words. Fifty-seven cite two works, 57 cite three, nine cite four and one cites six, giving 327 references counted by entry. Across all 152 the range is 100–108 words, with 406 references, markers on each sentence and an open majority in each entry. Preserved all 1,018 incoming review records directly or in history. Compared every assignment and paired-card fingerprint against the incoming register. The 12 previous approvals stand. Of the 124 rewrites, 99 still have outstanding issues. All 16 previous blocks were investigated again and remain blocked. See the individual evidence and next checks in `.claude/gloss-reviews.json`.
+
+**Survey priorities.**
+
+* At Amaravati the monument identifier N-AP-54 and district do not locate the stupa on the modern grid. The Anak preservation map repeats the nomination coordinates and leaves the discrepancy with the image location unresolved. At Longtou the described terraces extend about 200 m. The two candidate locations are kilometres apart.
+* At Mirgissa the registry town at 31.1667° E, 21.8167° N and the proposed fort near 30.97° E, 21.48° N differ substantially. Verify the pre-inundation survey before accepting the existing frame. At KV5 and KV55 the expedition grid places the entrances about 44 m apart. Establish its datum before transferring either position. Removed the Umm el-Qa’ab cemetery pin and window from Tomb U-j.
+* At Saint-Acheul the historic parcel numbers need a concordance with the modern Amiens cadastre. The Mycenae map has a scale but lacks a coordinate grid. Separate the gate, grave circles and individual tombs. At Xibeigang the visitor plan locates exhibition halls and specific pits within a much larger property. At Lomekwi the discovery account still leaves the trench position open.
+* Keep the date of the Hall of the Bulls separate from dates on objects left by cave visitors. Check the date range on art-016. Bangudae also needs the narrower card chronology reconciled. Check the Songgungni dagger accession and excavation catalogue before signing off the illustration.
+
+**Atlas and discovery.** The 34 remaining windows include 20 pins. None uses a dated face. Retest the blocked locations and historical extents individually. The serial Rhine property and the Vallum surveys show why a single fort would misrepresent either line. The Qin surveys distinguish alignments and periods. South Indian megaliths and Mesara tholoi are dispersed monument types. These five reviews now document why a single point or historical face would mislead. Removed the Konso link to Karati. Suppressed links from modern Buyeo to the ancient polity in Songgungni and Ssangbuk-ri and from the Lavinium sanctuary to Greek altars.
+
+**Reader and media.** Repeated keyboard search and popup checks for the rewrites at 1280 pixels in light mode and 390 in dark mode. Checked links, marker activation, source counts, scrolling, overflow, windows, pins and image enlargement and dismissal with saved image responses. Added 25 illustrations, revised 17 sets of metadata, retained 12 images, replaced one and left 69 entries unillustrated. The verified Kamilari view on gr-035 replaced the figurine plate. Across all four batches 77 entries have pictures and 72 match 74 cards.
+
+**Validation.** Zero register drift. The four link checks covered 83, 101, 92 and 92 addresses. They found no confirmed broken links, 45 cross-host moves and ten inconclusive responses. Shared addresses can recur between batches. Prose, sentence limits, both splits, Wikipedia, card plans and standards, questions, house numbers, sizes, documentation, place generation and migration passed. The standalone place check passed 35 after a concurrent fixture change during registry testing. Registry and study passed 154 and 160. Style findings remain. The site-wide source diagnostic reports 23 below threshold, 303 lacking an open majority at threshold and 101 with missing labels.
+
+Glossary page (38), image (44), sources (77), book links (17), deck glossary (22) and daily quote (7) passed. The stock Atlas window test again passed 41 checks before timing out on the Olduvai close control with WebGL disabled. All four fallback checks passed separately with a 150-second local click timeout. The checked-in test is unchanged.
+
+**Reconciliation at 1.2274.** Integrated #1250 from main at `0833e09e5`. The only conflict was the release version. Kept the expanded What share? pool and both changelog entries. The glossary register, review evidence and batch assignments are unchanged.
+
+### Archaeology 002–005 · further investigations from 34909437f
+
+**Map checks.** Compared the live register and all 115 open histories before editing. The first four still need survey control. At Amaravati the round masonry enclosure is roughly 165 m from in-804. At Anak the periodic reports give a property reference and disagree over its area. The metallurgy paper’s abstract gives no tie between the Longtou terraces and either point. At Mirgissa the DARMC location is near islands, consistent with Hesse’s account, but the lake obscures the original terrain. See the individual records for competing positions and sources.
+
+Imagery references in this pass give zoom, row and column in [Esri World Imagery](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer), appended to `/tile/` in that order. Pixel positions use the upper left of a 256-pixel Web Mercator tile. These are visual checks on proposed locations. They supply neither a surveyed identity nor permission to reproduce the imagery.
+
+**1.2275 · Hall of the Bulls.** Reconciled the glossary, art-016 and the Visual Art plan. An estimate of 17,000 years for the paintings is disputed. The [LAsCO study](https://doi.org/10.4000/paleo.4558) dates reindeer remains from other parts of Lascaux. Removed the unsupported upper endpoint. The card now sorts at −17,000 instead of −23,500. Checked the 108 words and five sentences, the glossary and card date lines, keyboard search, the replica, viewer credit, Escape, scrolling, footnotes and links at 1280 light and 390 dark. Reworded a phrase that linked to Greek black-figure pottery and repeated both checks.
+
+**Crete.** Checked the [Ministry of Culture orthophotos](https://whc.unesco.org/document/222380), maps 1–4 at 1:5,000. For each property, fitted a local affine conversion from the four paired WGS84 and GGRS87 boundary coordinates. Compared the pin and rounded window separately with visible remains and the [Pleiades location data](https://atlantides.org/downloads/pleiades/dumps/pleiades-locations-latest.csv.gz). Tested both positions against each closed outline for Malia, Phaistos and Zakros. All three are inside. Malia marks the wider site at the roof over Mu. Its separate district entry links back to Malia and omits the copyrighted plan. Knossos still needs a chronology decision.
+
+**Reader checks.** On desktop light and phone dark, opened search results by keyboard, checked the related links, marker activation, source counts, images, credit and closing the viewer, article targets, map and pin presence, scrolling and overflow. Served saved image responses. Checked the initial map centres, relief and recentring, plus desktop zoom. The source suite passed 77 on repeat after one run showed an unexpected additional back-link. Glossary page and image passed 38 and 44.
+
+**Mycenae.** Compared the gate and the citadel separately with the Dickinson plan, the field team’s northwest aerial, satellite imagery and the Pleiades gate and Circle A positions. The site pin falls at its entrance. Both windows round to the same point at zoom 4. Neither supplies a location for a shaft grave. At Nichoria the Minnesota survey separates the tholos from the settlement. A second control for the grid remains outstanding.
+
+**Mycenae and the remaining archaeology 002 leads.** The short and long approaches distinguish Aegisthus and Clytemnestra even where a window rounds to the same centre as the gate. Both tombs passed the reader checks. Keep the Lions masonry chronology open. For Noguni B obtain Okinawa Prefectural Board of Education report 57. The Acropolis property line cannot establish the extent of the Pelargikon. The two British frontier surveys do not furnish a single provincial boundary. See the individual records for the conflicting Cretan positions and the other survey leads.
+
+**Archaeology 003.** All outstanding records now include the follow-up. For Daegok-ri use the southern symbol on WHC 222346. For El Castillo consult p. 9 of WHC 101175. The two OS grid references for Durrington lie almost due east–west, while Woodhenge is south. The Boncuklu archive expressly excludes its images from the recent paper’s licence. The connected heritage polygons at Anyang do not trace the excavated city walls.
+
+**Seven Atlas windows withdrawn in 1.2276.** The offline exclusions cover Amaravati, the Great Bath, the Labyrinth at Hawara, MMA 507, Templo Mayor, Tomb 100 and the Toumba building. All seven stay blocked. Check the original locators before reinstatement. The distinct Lefkandi registry pin currently falls within the roofed Toumba footprint. Compare gr-116 and gr-117 together before changing this shared row. Only the seven expected window removals and matching review fingerprints changed in the register.
+
+**Archaeology 004.** Menkaure passed the centre-to-centre triangulation check against Petrie §92. The paired Theban positions are about 43 m apart on the TMP grid, whose geographic datum still needs verification. MMA 507 now has an identified entrance on a relative plan. Keep sensitive sites off the map pending public guidance. At Monks Mound distinguish the grid datum and seed-based duration from the heading’s calendar dates.
+
+**Archaeology 005.** The southeastern theatre on the Acropolis survey agrees with Pleiades 649966335. Check the stage and registry before replacing the withdrawn city point. Thessaly’s reviewed ID remains absent. Ufa-II now has a scaled excavation plan, and the Xibeigang sequence has an independent ramp intersection. Their mapped administrative areas still cannot supply excavation boundaries. All 115 previously blocked terms in 002–005 have now had a follow-up. Ten were resolved. Keep investigating the other 105.
+
+### Archaeology 006 · individual reviews
+
+**First five, 1.2277.** Confirmed all 38 assignments against the live register. Reviewed ’Ain Ghazal, Abu Gorab, Abu Rawash, Abusir and Abydos. The five rewrites have 100–108 rendered words apiece with every sentence cited. Restored the dedicated Jordanian article, kept the two-headed bust and added four illustrations from checked card records. The Abydos tag difference is intentional. The five location checks use the site as the subject, without claiming individual findspots.
+
+**Archaeology 006, Ach to Anatolia.** Ten rewrites. Removed the general agora’s Athens focus and the Al Mina point in modern housing. Added five pictures and expanded the credit and description for the map of Asia Minor. Corrected links to China’s Three Kingdoms, an ironclad and the Amsa-dong neighbourhood. The Korean register also supplies separate positions for five earlier investigations. At Seokjang-ri the roughly 423 m difference from Bae remains significant. At Bangudae the rock record distinguishes the southern bend from the property reference. Check chronology separately. The concurrent ru-725 abstract from `286499aee` is included.
+
+**Archaeology 006, Archaic temple to Borobudur.** Eleven rewrites. Restored Hagia Triada and added pictures for the excavations, the Belitung cargo and Boeotia. Withdrew the Isthmia, Caere and Belitung island proxies. Check the survey offsets on wh-033 and wh-561. The Bhimbetka age of occupation does not date a painting. The Bluefish age is calibrated and the interpretation of the marks remains contested.
+
+**Archaeology 006, Bruniquel Cave through Zoo Rock.** All 38 now have individual records. Closed Canaba as a class of settlement and Chaco Canyon as a region. Withdrew four proxies, corrected four links and replaced the Altamira copy on both surfaces with a licensed museum photograph. The Altamira and Chauvet points need checks against WHC 141063 and 132372. The chronology of a panel at Zoo Rock cannot be inferred from dates for the wider site.
+
+### Archaeology 007 · individual reviews
+
+**Cueva de las Manos to Dhaba, 1.2282.** Confirmed the live list of 37. The first five now have five sentences, 101–108 rendered words, individual citations and two to five open works. Three had no screening flags. Dhaba is complete. Checked all three trenches against Clarkson et al. and added the tool plate. Corrected the licences of both Cueva photographs. Resolve the panel dates separately from the age of the excavated layer. At Daepyeong the period range may not date this particular settlement. At Delphi the sanctuary fits the protected area but the date of the earliest worship remains open. Denisova needs the Altai Krai boundary. All five passed keyboard, sources, image, scrolling and Atlas checks at 1280 light and 390 dark with saved image responses.
+
+**Dholavira through Dolní Věstonice, 1.2283.** Five more rewrites of 101–110 words. Dmanisi and Dodona are complete. A named archaeological site replaces modern Dmanisi for the card, glossary and Atlas. The first card check showed no label. Matched the caption to the site name, then verified the visible marker and article on both layouts. The rebuilt card index has different numeric offsets. Decoding the IDs found just one changed association, wh-023. Dholavira needs a survey tie. Dogger Bank is a fraction of Doggerland. Check its modern outline separately from the satellite image. The Dolní Věstonice article and date now identify the archaeological site and triple burial. Withdrew the town pin.
+
+### Continuation checks · 26 December 2026
+
+Compared with `34909437f`. All 16,730 assignments and 1,018 prior reviews survive, including earlier histories. Ten of the 115 prior blocks in 002–005 are now complete. The 48 new records account for another 16 completions and 32 investigations. The total blocked increased by 22. All 200 entries reviewed in archaeology 002–007 meet the five-sentence, 100–120 word, marker and source-count requirements. Integrated the ru-725 edit at `286499aee` and #1251 at `0c50b1425`, retaining the glossary loading feedback, timelines and Lenin changes.
+
+The register, sentence and source references, glossary and card splits, Wikipedia output, Atlas window generation, places and credits, date lines, questions, card standards, plans, docs, house numbers and size checks passed. Style still lists legacy findings. The site-wide source audit has 23 short of two sources, 302 without a majority open at the threshold and 101 without all access labels.
+
+The glossary page passed 38 checks, images 50 with #1251, sources 77 on repeat, card timeline 55 and glossary Atlas windows 44 on repeat after an Olduvai close timeout. Atlas study still fails the “hills” search, which returns five mountain ranges. The [incoming workflow](https://github.com/Pokfus/folio/actions/runs/52012211523) passed the non-browser job but had browser and Atlas failures including 1942 ground pixels and frame dimensions. Inspect the [latest PR checks](https://github.com/Pokfus/folio/pull/1249/checks) before continuing.
+
 #### Continuation prompt
 
-> Continue from the latest merged register and inspect open changes. Read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run `node .claude/gloss-audit.js --check --out=/tmp/folio-audit.json`. Compare with 16,726 terms, 865 complete, two blocked and 15,859 screened only. Preserve previous evidence and assignments. Objects 001–021 are complete. The suggested next batch is archaeology-002, starting with Amaravati Stupa, Anak Tomb No. 3 and Ancient Tombs at Longtou Mountain. Inspect every entry individually, including unflagged ones. Use five sentences, 100–120 rendered words and at least two verified works with sentence-level notes. Inspect media, rights, dates, aliases, related cards, automatic links, Wikipedia and Atlas. Test both reader layouts. Record evidence, inspect drift, regenerate, validate and commit in small groups. Seek independent field surveys for Fa-Hien Lena and Yuchanyan Cave. Keep them blocked until the discrepancies are resolved. Open a PR and leave it unmerged.
-
+> Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 927 complete, 139 blocked, zero in research and 15,664 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Read the 105 open investigations in archaeology 002–005 and the 25 in 006 before revisiting them. Hall of the Bulls is resolved. Continue archaeology 007 at Dra’ Abu el-Naga after checking the seven open investigations in that batch. Confirm later assignments against the live register. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
 ### Pilot validation
 

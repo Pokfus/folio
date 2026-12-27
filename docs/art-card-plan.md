@@ -861,7 +861,7 @@ site, which the checker reports but does not fail.
     art-013  The Venus of Brassempouy — France, c. 23,000 BCE
     art-014  The Venus of Laussel — France, c. 23,000 BCE
     art-015  The Pech Merle spotted horse panel — France, c. 23,000 BCE
-    art-016  The Hall of the Bulls, Lascaux — France, c. 17,000 BCE
+    art-016  The Hall of the Bulls, Lascaux — France, c. 17,000 BP (disputed)
     art-017  The Altamira polychrome ceiling — Spain, c. 15,000 BCE
     art-018  Bison Licking an Insect Bite — La Madeleine, c. 15,000 BCE
     art-019  The Fawn with Birds spear-thrower — Le Mas-d'Azil, c. 14,000 BCE

@@ -251,6 +251,14 @@ console.log("\n9) the glossary's \"show on the Atlas\" table\n");
   const rows = new Map([["adm0:fra", { id: "adm0:fra", kind: "country" }], ["pl:q1", { id: "pl:q1", kind: "site" }]]);
   const reg = { rows, byName: new Map([["france", [rows.get("adm0:fra")]], ["twin", [{ id: "adm0:a", kind: "country" }, { id: "adm0:b", kind: "country" }]]]) };
   const fold = (x) => String(x).toLowerCase();
+  const terms = { Tomb: { tags: ["site"] }, Palace: { tags: ["building"] }, Town: { tags: ["city"] } };
+  const locator = { name: "Town", at: [1, 2] };
+  const joins = G.joinCards({ terms, reg: { rows: new Map([["pl:q1", { kind: "site", name: "Palace" }]]) }, fold,
+    cards: [{ answer: "Tomb", locator }, { answer: "Palace", locator, places: ["pl:q1"] }],
+    noCardCoordinates: { Tomb: "town only", Palace: "town only" } });
+  check("a reviewed exclusion skips only the town fallback and records why", !joins.coords.Tomb &&
+    joins.left.some(l => l.slug === "Tomb" && l.why === "town only") && joins.coords.Town?.join() === "1,2");
+  check("a named site still wins over an excluded card coordinate", joins.ids.Palace === "pl:q1");
   const T = G.tableOf({ points: { Lascaux: [1, 2], Alaska: [3, 4], Gone: [5, 6] }, countries: { France: "France", Twin: "Twin", Nowhere: "Nowhere" }, resolved: { Lascaux: "pl:q1", Gone: "pl:q999" }, reg, fold });
   check("a point resolves through the spec, a country through its one gazetteer row", T.ids.Lascaux === "pl:q1" && T.ids.France === "adm0:fra");
   check("an unresolved point, a stale id, a two-row name and an unknown country are left out and say why — nothing guessed", !T.ids.Alaska && !T.ids.Gone && !T.ids.Twin && !T.ids.Nowhere && T.left.length === 4 && T.left.every((l) => l.why), T.left.map((l) => l.slug).join(","));

@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-25",
+ "retrieved": "2026-12-26",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -98249,6 +98249,17 @@
    ],
    "label": "Ljubljana Marshes",
    "title": "Ljubljana Marsh"
+  },
+  "Q141633315": {
+   "coord": [
+    44.3449,
+    41.3372
+   ],
+   "classes": [
+    "Q1081138"
+   ],
+   "label": "Dmanisi Paleolithic site",
+   "title": "Dmanisi Paleolithic site"
   }
  },
  "links": {
