@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ea527eb0027b256c","counts":{"terms":1843,"points":1607,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"36f30b0fddf29f2e","counts":{"terms":1842,"points":1606,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -974,7 +974,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ea527eb0027b256c","counts":
 "Mauritius":"adm0:mus",
 "Maykop":"city:1159128473",
 "Mbabane":"city:1159149413",
-"Meadowcroft_Rockshelter":"pl:q1896118",
 "Mecca":"city:1159151279",
 "Medina":"city:1159149443",
 "Megara":"pl:q184864",
@@ -3368,7 +3367,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ea527eb0027b256c","counts":
 "Mayakovskaya_(Moscow_Metro)":[37.614,55.754,"coord",0,0,0],
 "Maykop":[40.12,44.61,"town",0,0,0],
 "Mbabane":[31.133,-26.317,"capital",0,0,0],
-"Meadowcroft_Rockshelter":[-80.492,40.286,"site",0,0,0],
+"Meadowcroft_Rockshelter":[-80.491338,40.286432,"coord",0,0,0],
 "Mecca":[39.818,21.432,"city",0,0,0],
 "Medina":[39.578,24.502,"city",0,0,0],
 "Medinet_Habu":[32.61,25.721,"coord",0,0,0],

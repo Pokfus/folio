@@ -286,6 +286,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Meadowcroft_Rockshelter": {
+"at": [-80.491338, 40.286432],
+"source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002480_text"
+},
 "Markiani": {
 "at": [25.8478, 36.7914],
 "source": "https://topostext.org/place/368258XMar"
@@ -812,7 +816,6 @@
 "Maui": "reg:1159103833",
 "Maykop": "city:1159128473",
 "Mbabane": "city:1159149413",
-"Meadowcroft_Rockshelter": "pl:q1896118",
 "Medina": "city:1159149443",
 "Megara": "pl:q184864",
 "Messenia": "pl:q11723843",
