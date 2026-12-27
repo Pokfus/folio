@@ -16972,7 +16972,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Postpalatial_Crete": "c. 1375 – 1075 BCE",
 "Eteocretan": "inscriptions c. 650 – 200 BCE",
 "Indo-European": "c. 9500 – 6000 years ago",
-"Idaean_Cave": "Bronze Age to the 4th century CE",
+"Idaean_Cave": "ritual shields 8th – 7th century BCE",
 "Paranthropus": "c. 2.7 – 1 Mya",
 "Ledi-Geraru": "fossils c. 2.8 – 2.6 Mya",
 "Nyayanga": "c. 3.04 – 2.58 Mya",
@@ -20339,7 +20339,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gaya_confederacy": "1st century BCE – 562 CE",
 "Goguryeo": "1st century BCE – 668 CE",
 "Hieda_no_Are": "fl. 712",
-"Isedōtai_Stone_Circles": "c. 2,000 – 1,700 BCE",
+"Isedōtai_Stone_Circles": "c. 2000 – 1700 BCE",
 "Lü_Buwei": "d. 235 BCE",
 "Silla": "57 BCE – 935 CE",
 "Silla–Tang_War": "670 – 676 CE",
@@ -24507,7 +24507,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Polis": "c. 800 – 700 BCE (rise, debated)",
 "Olympia": "from the late 11th century BCE",
 "Delphi": "from the late 9th century BCE",
-"Heraion_of_Samos": "from c. 1700 BCE",
+"Heraion_of_Samos": "possible ritual activity c. 1700 BCE",
 "Dreros": "8th century – c. 200 BCE",
 "Chora": "Archaic to Hellenistic Greece",
 "Acropolis": "Bronze Age to Roman period",
@@ -24984,7 +24984,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bucephalus": "died 326 BCE",
 "Dhaba_(archaeological_site)": "tools from c. 80,000 years ago",
 "Dodona": "lead inscriptions c. 550 – 167 BCE",
-"Hampi": "imperial capital 14th century – 1565 CE"
+"Hampi": "imperial capital 14th century – 1565 CE",
+"Hohlenstein-Stadel": "Lion-man c. 40,000 BP"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -25669,7 +25670,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Northern_Hemisphere": ["northern hemisphere"],
 "Taung_Child": ["Taung child"],
 "Last_Glacial_Period": ["last glacial period"],
-"Idaean_Cave": ["Idaean cave"],
+"Idaean_Cave": ["Idaion Antron","Ideon Andron"],
 "African_humid_period": ["Green Sahara","Green Sahara period"],
 "Saharan_rock_art": ["rock art of the Sahara"],
 "African_cattle_pastoralism": ["cattle pastoralism in Africa","African pastoralism"],
@@ -29597,7 +29598,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Goguryeo": ["Koguryŏ","Koguryo"],
 "Hieda_no_Are": ["Hiyeda no Are"],
 "Imperial_edict": ["imperial edicts"],
-"Isedōtai_Stone_Circles": ["Isedotai","Isedōtai","Isedotai Stone Circles","Isedotai Site"],
+"Isedōtai_Stone_Circles": ["Isedotai","Isedōtai","Isedotai Stone Circles","Isedotai Site","Isedōtai Ruins"],
 "Kantō_Plain": ["Kanto Plain","Kanto plain","Kantō plain"],
 "Lü_Buwei": ["Lu Buwei","Lü Pu-wei"],
 "Nakdong_River": ["Nakdong","Naktong River"],
@@ -29635,7 +29636,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Britons_(Celtic_people)": ["ancient Britons","Ancient Britons"],
 "City-state": ["city state"],
 "Frog": ["frog","frogs"],
-"Hohlenstein-Stadel": ["Hohlenstein","Stadel cave","Hohlenstein cliff"],
+"Hohlenstein-Stadel": ["Stadel cave","Stadelhöhle"],
 "Kikkuli": ["Kikkuli text"],
 "Kültepe": ["Kanesh","Kaneš","Kultepe"],
 "Lone_(river)": ["Lone valley","Lonetal"],
@@ -36618,7 +36619,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cassava": ["manioc","yuca","Manihot esculenta"],
 "Bucephalus": ["Bucephalas","Boukephalas"],
 "Ankh": ["ankhs","ankh sign"],
-"Hatnub": ["Hatnoub"]
+"Hatnub": ["Hatnoub"],
+"Hohle_Fels": ["Hohler Fels"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

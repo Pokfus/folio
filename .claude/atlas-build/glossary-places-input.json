@@ -297,6 +297,16 @@
 "Zambia": "Zambia",
 "Zimbabwe": "Zimbabwe"
 },
+"citedWindows": {
+"Hohle_Fels": {
+"at": [9.754017, 48.379238],
+"source": "https://www.geopark-alb.de/en/experience-geopark/journey-into-earths-history/detail/hohle-fels-schelklingen"
+},
+"Isedōtai_Stone_Circles": {
+"at": [140.346667, 40.203056],
+"source": "https://whc.unesco.org/document/181036"
+}
+},
 "noCardLocations": {
 "Hatnub": "The eg-170 point lies far west of Quarry P and does not meet the survey distance southeast of Amarna.",
 "Heit_el-Ghurab": "The eg-113 point falls beside Khafre’s pyramid. AERA places the town 400 m south of the Sphinx.",
@@ -629,7 +639,6 @@
 "Hispania": "pl:q186513",
 "Hispellum": "pl:q4895226",
 "Hohhot": "city:1159149941",
-"Hohle_Fels": "pl:q875927",
 "Honiara": "city:1159150665",
 "Honolulu": "city:1159151221",
 "Hoosic_River": "pl:q1133035",
@@ -649,7 +658,6 @@
 "Ipatiev_Monastery": "pl:q1410335",
 "Irkutsk_Oblast": "adm1:rus:ru-irk",
 "Irrawaddy_River": "river:1159109417",
-"Isedōtai_Stone_Circles": "pl:q11378977",
 "Islamabad": "city:1159150645",
 "Itazuke_Site": "pl:q11532469",
 "Ithome": "pl:q602538",

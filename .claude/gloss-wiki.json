@@ -7186,7 +7186,7 @@
 "Ischium":{"s":"ok"},
 "Ise_Bay":{"s":"ok"},
 "Ise_Grand_Shrine":{"s":"broader","t":"Ise Shrine","rc":"none"},
-"Isedōtai_Stone_Circles":{"s":"missing"},
+"Isedōtai_Stone_Circles":{"s":"ok","t":"Isedōtai Ruins","m":true},
 "Isfahan":{"s":"ok"},
 "Isfet_(Egyptian_mythology)":{"s":"ok"},
 "Ishikari_Plain":{"s":"ok"},

@@ -24831,6 +24831,29 @@
    },
    "cards": 1
   },
+  "pl:q841207": {
+   "name": "Heraion of Samos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q841207",
+   "at": [
+    26.8856,
+    37.6719
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Heraion of Samos",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q1057440",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q841337": {
    "name": "Japanese archipelago",
    "kind": "island-group",
