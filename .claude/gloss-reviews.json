@@ -21800,7 +21800,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings.",
+    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings. Follow-up. Tried the ASI monument index https://asi.nic.in/pages/Monuments and its linked Culture Ministry NCoG service as a separate route to spatial records. The index did not supply an archaeological boundary overlay and the linked service returned 503. No additional control for the western brick circle or the museum reconstruction.",
     "issues": [
       "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
     ],
@@ -21966,6 +21966,33 @@
         "issues": [
           "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "d387d6a413cddbd1fceb",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings.",
+        "issues": [
+          "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
+        ]
       }
     ]
   },
@@ -21991,7 +22018,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission. Follow-up. Checked the National Library of Korea catalogue at https://www.nl.go.kr/NL/contents/search.do using both 안악제3호분발굴보고 and 안악 제3호분 and the Internet Archive title index. No report pages recovered. A negative web catalogue response cannot exclude a print holding. Retain the two candidates and the need for approach control.",
+    "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission. Follow-up. Checked the National Library of Korea catalogue at https://www.nl.go.kr/NL/contents/search.do using both 안악제3호분발굴보고 and 안악 제3호분 and the Internet Archive title index. No report pages recovered. A negative web catalogue response cannot exclude a print holding. Retain the two candidates and the need for approach control. Follow-up. Searching by 안악 in CiNii Books located the original report separately from the later copy BD18008766. https://ci.nii.ac.jp/ncid/BN05688500 identifies Pyongyang, May 1958, 유적 발굴 보고 3, 32, 8 and 6 pages and 49 plates. It lists 21 holdings but no scanned approach plan. Check the original plates for a benchmark tied to the south entrance. This record supplies no new position.",
     "issues": [
       "Obtain the 1958 excavation report 안악제3호분발굴보고 with a control or approach tie. Do not equate WHC 012, the northern mound and the NAHF map link."
     ],
@@ -22130,6 +22157,33 @@
         "issues": [
           "Obtain the 1958 excavation report 안악제3호분발굴보고 with a control or approach tie. Do not equate WHC 012, the northern mound and the NAHF map link."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "2a75e218b2aa980c5408",
+        "cardDigest": "b91bfce9b66993bae305",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission. Follow-up. Checked the National Library of Korea catalogue at https://www.nl.go.kr/NL/contents/search.do using both 안악제3호분발굴보고 and 안악 제3호분 and the Internet Archive title index. No report pages recovered. A negative web catalogue response cannot exclude a print holding. Retain the two candidates and the need for approach control.",
+        "issues": [
+          "Obtain the 1958 excavation report 안악제3호분발굴보고 with a control or approach tie. Do not equate WHC 012, the northern mound and the NAHF map link."
+        ]
       }
     ]
   },
@@ -22155,7 +22209,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed. Follow-up. At https://books.google.com/books?vid=ISBN9787501015252&pg=PA580 the set ISBN leads to Cornell’s digitisation of volume 3, with no view of the requested page. Internet Archive ISBN search returned zero. Rechecked Jilin on the three sectors and the 5 km distribution, NRICH on the date, the Academy of Korean Studies on the 1980 inscription and musicians, and China Culture on the armoured guards. Cited the provincial account and the epitaph directly. Replaced the door detail with the distribution of the remains. Inspected all 13 files under Commons Balhae collections in Jilin Provincial Museum. H2v5o68z’s own photograph 5, taken 7 May 2026, has a CC0 dedication. The 4000 × 3000 original shows 龙头山古墓群 below 贞惠公主墓 on the text panel to the right of the landscape. The landscape itself is labelled 六顶山. Used the gallery view on the term and ko-276 without attributing individual objects or reproducing the NRICH figures. Tested the 1920 px image at 1280 light and 390 dark, including the viewer, credit, alt, keyboard search and opening, first citation and return, source links, related terms, article, scroll, fit and Escape. No map.",
+    "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed. Follow-up. At https://books.google.com/books?vid=ISBN9787501015252&pg=PA580 the set ISBN leads to Cornell’s digitisation of volume 3, with no view of the requested page. Internet Archive ISBN search returned zero. Rechecked Jilin on the three sectors and the 5 km distribution, NRICH on the date, the Academy of Korean Studies on the 1980 inscription and musicians, and China Culture on the armoured guards. Cited the provincial account and the epitaph directly. Replaced the door detail with the distribution of the remains. Inspected all 13 files under Commons Balhae collections in Jilin Provincial Museum. H2v5o68z’s own photograph 5, taken 7 May 2026, has a CC0 dedication. The 4000 × 3000 original shows 龙头山古墓群 below 贞惠公主墓 on the text panel to the right of the landscape. The landscape itself is labelled 六顶山. Used the gallery view on the term and ko-276 without attributing individual objects or reproducing the NRICH figures. Tested the 1920 px image at 1280 light and 390 dark, including the viewer, credit, alt, keyboard search and opening, first citation and return, source links, related terms, article, scroll, fit and Escape. No map. Follow-up. Verified the first series under ISBN 7501015252 at https://ci.nii.ac.jp/ncid/BA73423053 with distinct volume 1 holdings including Ryukoku Fukakusa 10800004083. The later ISBN there is for volumes 4–6. https://ci.nii.ac.jp/ncid/BD13323802 identifies the June 2025 excavation report for 1997, 2004–05 and 2008, ISBN 9787501086757, 330 pages with three foldouts and 116 pages of plates. Neither record exposes the requested pages. Check those foldouts alongside chapter 2 for a common grid. Keep the separately cleared gallery photograph.",
     "issues": [
       "Inspect volume 1 p. 580 and register the Longhai spur using chapter 2 of 龙头山渤海王室墓地 (2025) or Li Qiang, 考古 2009 no. 6 pp. 23–39. The illustration is resolved."
     ],
@@ -22293,6 +22347,33 @@
         "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed.",
         "issues": [
           "Check the inventory page and register the spur using chapter 2 of the 2025 excavation report 龙头山渤海王室墓地 or Li Qiang, 考古 2009 no. 6, pp. 23–39. Seek an eligible alternative to the two restricted mural views and the restricted section and plan."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "e80ee1f6f03e74fc760e",
+        "cardDigest": "a9abdca79af65073d65a",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed. Follow-up. At https://books.google.com/books?vid=ISBN9787501015252&pg=PA580 the set ISBN leads to Cornell’s digitisation of volume 3, with no view of the requested page. Internet Archive ISBN search returned zero. Rechecked Jilin on the three sectors and the 5 km distribution, NRICH on the date, the Academy of Korean Studies on the 1980 inscription and musicians, and China Culture on the armoured guards. Cited the provincial account and the epitaph directly. Replaced the door detail with the distribution of the remains. Inspected all 13 files under Commons Balhae collections in Jilin Provincial Museum. H2v5o68z’s own photograph 5, taken 7 May 2026, has a CC0 dedication. The 4000 × 3000 original shows 龙头山古墓群 below 贞惠公主墓 on the text panel to the right of the landscape. The landscape itself is labelled 六顶山. Used the gallery view on the term and ko-276 without attributing individual objects or reproducing the NRICH figures. Tested the 1920 px image at 1280 light and 390 dark, including the viewer, credit, alt, keyboard search and opening, first citation and return, source links, related terms, article, scroll, fit and Escape. No map.",
+        "issues": [
+          "Inspect volume 1 p. 580 and register the Longhai spur using chapter 2 of 龙头山渤海王室墓地 (2025) or Li Qiang, 考古 2009 no. 6 pp. 23–39. The illustration is resolved."
         ]
       }
     ]
@@ -23422,7 +23503,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points. Follow-up. Inspected the independent pre-dam sheet https://maps.lib.utexas.edu/maps/ams/east_africa/txu-oclc-6594739-nf36-9.jpg (AMS Y502 NF 36-9 Wadi Halfa, 1:250,000, first printing Jan 1955, compiled 1953 from Khartoum Survey Office 35-1 of 1942 with photoplanimetric revision). On the 4604 × 3486 scan the 31°15′ E / 21°45′ N cross is near x3594 y873. Using the 15′ spacing of roughly 650 × 690 pixels puts DARMC 21360 near x3435 y967, at the Gemai ferry reach. The sheet marks Mutaka (Fort) to the northwest and several anonymous ruins and islands towards Abka. It does not label Dobenarti. Monnier’s 500 m bar gives roughly 1.3 km east and slightly south from the fort to the island fort. Several small channels are generalised here and the compilation cautions against positional reliance. Neither the ferry point nor a fort symbol gives both ties. Kept the upper fort dimensions and the public-domain plan.",
+    "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points. Follow-up. Inspected the independent pre-dam sheet https://maps.lib.utexas.edu/maps/ams/east_africa/txu-oclc-6594739-nf36-9.jpg (AMS Y502 NF 36-9 Wadi Halfa, 1:250,000, first printing Jan 1955, compiled 1953 from Khartoum Survey Office 35-1 of 1942 with photoplanimetric revision). On the 4604 × 3486 scan the 31°15′ E / 21°45′ N cross is near x3594 y873. Using the 15′ spacing of roughly 650 × 690 pixels puts DARMC 21360 near x3435 y967, at the Gemai ferry reach. The sheet marks Mutaka (Fort) to the northwest and several anonymous ruins and islands towards Abka. It does not label Dobenarti. Monnier’s 500 m bar gives roughly 1.3 km east and slightly south from the fort to the island fort. Several small channels are generalised here and the compilation cautions against positional reliance. Neither the ferry point nor a fort symbol gives both ties. Kept the upper fort dimensions and the public-domain plan. Follow-up. Compared the UT Perry-Castañeda East Africa sheet index https://maps.lib.utexas.edu/maps/ams/east_africa/ with the requested Sudan survey reference. Its Wadi Halfa link is the previously checked AMS NF 36-9. Internet Archive metadata searches for Dobenarti and for Survey of Sudan with Halfa yielded no records. No separate NF-36-I or pre-dam control recovered. Retain the upper fort measurements and Monnier illustration.",
     "issues": [
       "Find a larger scale pre-dam plan or aerial pair naming Dobenarti and tying both fortresses to control. NF 36-9 alone cannot recover the channel geometry."
     ],
@@ -23540,6 +23621,33 @@
         "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points.",
         "issues": [
           "Register the fortress and Dobenarti against a geodetic pre-inundation sheet or paired historic imagery before rebuilding either map."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "1bdef56eb4bbc119d16f",
+        "cardDigest": "5d9edeb0d7d7c619b6a0",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points. Follow-up. Inspected the independent pre-dam sheet https://maps.lib.utexas.edu/maps/ams/east_africa/txu-oclc-6594739-nf36-9.jpg (AMS Y502 NF 36-9 Wadi Halfa, 1:250,000, first printing Jan 1955, compiled 1953 from Khartoum Survey Office 35-1 of 1942 with photoplanimetric revision). On the 4604 × 3486 scan the 31°15′ E / 21°45′ N cross is near x3594 y873. Using the 15′ spacing of roughly 650 × 690 pixels puts DARMC 21360 near x3435 y967, at the Gemai ferry reach. The sheet marks Mutaka (Fort) to the northwest and several anonymous ruins and islands towards Abka. It does not label Dobenarti. Monnier’s 500 m bar gives roughly 1.3 km east and slightly south from the fort to the island fort. Several small channels are generalised here and the compilation cautions against positional reliance. Neither the ferry point nor a fort symbol gives both ties. Kept the upper fort dimensions and the public-domain plan.",
+        "issues": [
+          "Find a larger scale pre-dam plan or aerial pair naming Dobenarti and tying both fortresses to control. NF 36-9 alone cannot recover the channel geometry."
         ]
       }
     ]
