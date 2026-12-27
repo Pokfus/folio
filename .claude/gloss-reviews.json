@@ -32705,10 +32705,10 @@
   },
   "Giza_pyramid_complex": {
     "reviewedOn": "2026-12-27",
-    "status": "blocked",
-    "notes": "Compared all three names and Giza East and West Fields, Khufu and the Great Pyramid. Egypt’s Giza Plateau overview gives the two temples, dock, causeway and family sequence. Harvard’s Introduction to Giza places the Great Pyramid around 2550 BCE, includes the Sphinx in Khafre’s complex and notes the continued cemetery growth. Esri 16/27043/38435 at (151,147) shows the temple immediately east of Khafre’s pyramid, inside the group. Retained the undated view near eg-105’s centre, without attributing the later graves to one reign. Verified Bonfils’s albumen print, two figures, Sphinx and two pyramids against the Met public-domain record 1976.561.2. Added the photographer to the glossary credit. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. Checked the undated view, relief and recentring, plus desktop zoom.",
     "digest": "519bba48ba021308e418",
-    "cardDigest": "dc11f26ca6f5c921f4df",
+    "cardDigest": "139850fff21fbd2be8ef",
+    "status": "complete",
+    "notes": "Resolved the construction endpoint on eg-105. AERA, How Old Are the Pyramids?, opening paragraph, gives the conventional 85-year interval of 2589–2504 BCE specifically for the Giza pyramids. Its later 2551–2472 range describes a different sample chronology. Kept the conventional pins from docs/egypt-chronology.md and narrowed the label to the main pyramids. The ministry dates Menkaure’s reign to c. 2532–2503 and notes unfinished casing and two temples completed in mud brick. Reisner, Mycerinus pp. 30–31 (https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/mycerinus/ch_2_pp25to33.pdf), identifies the upper temple brick work with the Shepseskaf inscription found in the portico. Compare the more tentative valley temple attribution on p. 39. The new text separates the phases. Rechecked the Harvard royal sequence, Sphinx and necropolis, Monnier’s 143.8 m, Jánosi’s east and west mastabas, Sheisha’s river branch and Strabo 17.1.33. Removed a later precision claim about radiocarbon and replaced an inaccessible Bárta citation. Checked the Great Pyramid entry, aliases, undated group window and the Bonfils print in Met 1976.561.2. Synced the card credit. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom.",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -32724,10 +32724,37 @@
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "blocked",
+    "cards": "improved",
     "related": "ok",
-    "issues": [
-      "Check the scope of the c. 2504 BCE construction endpoint on eg-105. The ministry’s Pyramid Complex of Menkaure account gives his reign as c. 2532–2503 BCE and says he died before completion. Distinguish the pyramid from the subsequent finishing of the temples."
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "status": "blocked",
+        "notes": "Compared all three names and Giza East and West Fields, Khufu and the Great Pyramid. Egypt’s Giza Plateau overview gives the two temples, dock, causeway and family sequence. Harvard’s Introduction to Giza places the Great Pyramid around 2550 BCE, includes the Sphinx in Khafre’s complex and notes the continued cemetery growth. Esri 16/27043/38435 at (151,147) shows the temple immediately east of Khafre’s pyramid, inside the group. Retained the undated view near eg-105’s centre, without attributing the later graves to one reign. Verified Bonfils’s albumen print, two figures, Sphinx and two pyramids against the Met public-domain record 1976.561.2. Added the photographer to the glossary credit. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. Checked the undated view, relief and recentring, plus desktop zoom.",
+        "digest": "519bba48ba021308e418",
+        "cardDigest": "dc11f26ca6f5c921f4df",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "issues": [
+          "Check the scope of the c. 2504 BCE construction endpoint on eg-105. The ministry’s Pyramid Complex of Menkaure account gives his reign as c. 2532–2503 BCE and says he died before completion. Distinguish the pyramid from the subsequent finishing of the temples."
+        ]
+      }
     ]
   },
   "Gnyozdovo": {
