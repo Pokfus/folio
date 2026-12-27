@@ -253,9 +253,13 @@ console.log("\n9) the glossary's \"show on the Atlas\" table\n");
   const fold = (x) => String(x).toLowerCase();
   const terms = { Tomb: { tags: ["site"] }, Palace: { tags: ["building"] }, Town: { tags: ["city"] } };
   const locator = { name: "Town", at: [1, 2] };
-  const joins = G.joinCards({ terms, reg: { rows: new Map([["pl:q1", { kind: "site", name: "Palace" }]]) }, fold,
+  const joinInput = { terms, reg: { rows: new Map([["pl:q1", { kind: "site", name: "Palace" }]]) }, fold,
     cards: [{ answer: "Tomb", locator }, { answer: "Palace", locator, places: ["pl:q1"] }],
-    noCardCoordinates: { Tomb: "town only", Palace: "town only" } });
+    noCardCoordinates: { Tomb: "town only", Palace: "town only" } };
+  const joins = G.joinCards(joinInput);
+  const withheld = G.joinCards({ ...joinInput, noCardLocations: { Palace: "wrong site" } });
+  check("a rejected site supplies neither a named pin nor a fallback window", !withheld.ids.Palace &&
+    !withheld.coords.Palace && withheld.left.some(l => l.slug === "Palace" && l.why === "wrong site"));
   check("a reviewed exclusion skips only the town fallback and records why", !joins.coords.Tomb &&
     joins.left.some(l => l.slug === "Tomb" && l.why === "town only") && joins.coords.Town?.join() === "1,2");
   check("a named site still wins over an excluded card coordinate", joins.ids.Palace === "pl:q1");

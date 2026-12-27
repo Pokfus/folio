@@ -301,7 +301,16 @@
 "Zambia": "Zambia",
 "Zimbabwe": "Zimbabwe"
 },
+"noCardLocations": {
+"El_Lahun": "Q56924 falls among fields off the town plan in Moeller fig. 12.1. Check eg-186 separately.",
+"Eleusis": "Q11918833 and gr-991 fall in the bay, south of the ancient town.",
+"Mirgissa": "eg-192 and Q1571695 locate a town in the reservoir, not a surveyed position for the fortress."
+},
 "noCardCoordinates": {
+"Gaya_Tumuli": "ko-193 locates Goryeong. Jisan-dong is only one of the seven groups in the serial property.",
+"Etruscan_Campania": "rm-040 frames Campania. Its centre cannot represent two areas of Etruscan settlement.",
+"Etruscan_cities": "rm-024 frames several areas. A point cannot represent independent cities across Italy.",
+"Dra'_Abu_el-Naga": "Tie eg-239 to an excavation concession on the hill before using its roadside point.",
 "Cholbon": "ko-107 gives Huanren. Pinning the early capital here would settle a disputed identification.",
 "Cemetery_U": "eg-039 gives Umm el-Qaab. Cemetery U is a subdivision north of the later royal burials.",
 "Casa_Romuli": "rm-051 gives Rome. The Palatine and Capitoline traditions are distinct.",
