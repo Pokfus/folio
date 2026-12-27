@@ -31085,7 +31085,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kamose": ["Wadjkheperre","Kemose"],
 "Carnarvon_Tablet": ["Carnarvon Tablet I"],
 "Kerma_culture": ["Kingdom of Kerma","Kerma kingdom"],
-"Tombos_(Nubia)": ["Tombos"],
+"Tombos_(Nubia)": ["Tombos","Tumbus"],
 "Western_Deffufa": ["Lower Deffufa"],
 "Cusae": ["Qis","el-Qusiya","Kusae"],
 "Ahmose_I": ["Ahmosis I","Amosis I","Nebpehtire","Nebpehtyre"],

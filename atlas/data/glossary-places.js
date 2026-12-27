@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1d6b7149bc2420b3","counts":{"terms":1823,"points":1587,"countries":236,"windows":2885,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ce43f6ff487843c2","counts":{"terms":1823,"points":1587,"countries":236,"windows":2882,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -4403,15 +4403,12 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1d6b7149bc2420b3","counts":
 "Tomb_of_Amenhotep_II":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Clytemnestra":[22.755,37.731,"site",0,0,0],
 "Tomb_of_Eurysaces_the_Baker":[12.515,41.891,"coord",0,0,0],
-"Tomb_of_Fu_Hao":[114.316,36.121,"coord",0,0,0],
 "Tomb_of_Kha_and_Merit":[32.601,25.729,"coord",0,0,0],
-"Tomb_of_King_Muryeong":[127.117,36.45,"coord",0,0,0],
 "Tomb_of_Nefertari":[32.593,25.728,"coord",0,0,0],
 "Tomb_of_Perneb":[31.233,29.85,"site",0,0,0],
 "Tomb_of_Seti_I":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Tutankhamun":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Two_Brothers":[31.2,27.1,"coord",0,0,0],
-"Tombos_(Nubia)":[30.389,19.712,"coord",0,0,0],
 "Tombs_of_the_Nobles_(Luxor)":[32.609,25.732,"coord",0,0,0],
 "Tomsk":[84.975,56.495,"town",0,0,0],
 "Tomsk_Oblast":[82.23,58.447,"admin1","adm1:rus:ru-tom",0,9.12,75.069,55.681,89.391,61.047],

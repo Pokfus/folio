@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2321 · ongoing.** All 16,730 terms screened. **1,028 complete (6.145%)**, 190 blocked (1.136%) and 15,512 screened only (92.720%). None in research.
+**27 December 2026 · Folio 1.2323 · ongoing.** All 16,730 terms screened. **1,029 complete (6.151%)**, 193 blocked (1.154%) and 15,508 screened only (92.696%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 011 at Tiryns**, then Tomb of Fu Hao, Tomb of King Muryeong, Tombos, Trajan's Market. The live batch has 7 complete, 8 blocked and 22 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 011 at Trajan's Market**, then Treasuries at Delphi, Treasury of Atreus, Troy VIIa, Varna necropolis. The live batch has 8 complete, 11 blocked and 18 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -592,3 +592,11 @@ The 80 new records since 1.2304 comprise 45 complete and 35 blocked. Checked all
 **Validation and CI at handover.** No changes to tests, timeouts or the hills fix in 44a91fdab. Atlas study 149/149, glossary Atlas windows 44/44, place tests 154/154, registry 35/35, image 50/50, glossary page 38/38 and sources 77/77 passed locally. The isolated performance rerun passed 34/34. An earlier run under load missed the frame and timing budgets. A separate a0349ed40 run missed a timing budget too. The library room test passed 83/83 with the local Folio test host excluded from the proxy.
 
 Compare [merge baseline 52044681882](https://github.com/Pokfus/folio/actions/runs/52044681882) and [branch 52053842958](https://github.com/Pokfus/folio/actions/runs/52053842958). The latter passed Atlas study. On [52058563203](https://github.com/Pokfus/folio/actions/runs/52058563203) no-browser passed. The 802 × 637 versus 796 × 647 frame, 1942 tint and many suites had failed before. Reset, library room and Atlas fallbacks also failed. On the identical-tree merge run 52114687310 reset and library room passed, while the fallback drag and Santiago picking failed. On [52118732888](https://github.com/Pokfus/folio/actions/runs/52118732888) all 20 failing browser suites were in the 22 failing suites on the merge baseline. Atlas study, cards, windows for glossary terms and shard 7 passed. Run 52124534773 on 4098a59b8 passed no-browser and reproduced the frame and 1942 failures before the final push. Recheck the latest head on the draft. Do not infer a green build from individual passing suites.
+
+### Continuation after 1.2321
+
+**1.2322–1.2323.** Merged the 1600 Atlas audit from c5a7ffa23 and regenerated the shared indexes. All prior statuses, assignments and reviews survived. CI 52128160813 had the same 20 failing browser suites as 52118732888, plus the known frame, gesture and card tint failures. The hills regression and Canvas path fix are intact.
+
+CiNii identified the original 1958 Anak report (BN05688500, 49 plates), a volume 1 holding for the 2004 inventory (BA73423053) and the 2025 Longtou report (BD13323802, three foldouts). The catalogue does not expose the plans. No controlled drum plan for Amaravati or separate Sudan sheet for Mirgissa. See the four appended histories.
+
+Tiryns passed. Withdrew the three fallback maps for Fu Hao, Muryeong and Tombos, all blocked. Check M5 against group C, the Songsan-ri burial against the neighbouring mounds, and the island inscription against the excavated town and cemeteries. Added the Gongju exterior and Tombos quarry views. All four entries passed the desktop and phone reader checks.
