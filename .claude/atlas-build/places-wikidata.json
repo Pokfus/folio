@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -98260,6 +98260,18 @@
    ],
    "label": "Dmanisi Paleolithic site",
    "title": "Dmanisi Paleolithic site"
+  },
+  "Q12582656": {
+   "coord": [
+    129.4769,
+    35.7483
+   ],
+   "classes": [
+    "Q210272",
+    "Q1566035"
+   ],
+   "label": "Gameunsa",
+   "title": "Kamŭnsa"
   },
   "Q234188": {
    "coord": [

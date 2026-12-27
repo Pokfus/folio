@@ -1,5 +1,5 @@
 {
-"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (29 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
+"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (28 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
 "points": {
 "Afar_Region": [
 41.4167,
@@ -37,10 +37,6 @@
 40,
 36
 ],
-"Gona,_Ethiopia": [
-39.2333,
-12.2333
-],
 "Great_Britain": [
 -2,
 54
@@ -57,21 +53,9 @@
 36.1167,
 3.5833
 ],
-"Lascaux": [
-1.17,
-45.0536
-],
 "Le_Moustier": [
 1.06,
 44.9939
-],
-"Lomekwi": [
-35.7508,
-3.8742
-],
-"Lomekwi_3": [
-35.7508,
-3.8742
 ],
 "Near_East": [
 35.6,
@@ -301,10 +285,61 @@
 "Zambia": "Zambia",
 "Zimbabwe": "Zimbabwe"
 },
+"citedWindows": {
+"Meadowcroft_Rockshelter": {
+"at": [-80.491338, 40.286432],
+"source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002480_text"
+},
+"Markiani": {
+"at": [25.8478, 36.7914],
+"source": "https://topostext.org/place/368258XMar"
+},
+"Maadi": {
+"at": [31.276221, 29.966796],
+"source": "https://pleiades.stoa.org/places/718296310/json"
+},
+"Lumbini": {
+"at": [83.27611, 27.46889],
+"source": "https://whc.unesco.org/en/list/666/"
+},
+"Liang_Bua": {
+"at": [120.443583, -8.530667],
+"source": "https://www.atlantis-press.com/article/125988200.pdf"
+},
+"Ledi-Geraru": {
+"at": [40.861, 11.36],
+"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893913/"
+},
+"Lascaux": {
+"at": [1.17, 45.053611],
+"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6282324/"
+},
+"Hohle_Fels": {
+"at": [9.754017, 48.379238],
+"source": "https://www.geopark-alb.de/en/experience-geopark/journey-into-earths-history/detail/hohle-fels-schelklingen"
+},
+"Isedōtai_Stone_Circles": {
+"at": [140.346667, 40.203056],
+"source": "https://whc.unesco.org/document/181036"
+}
+},
 "noCardLocations": {
+"Maadi": "Q589934 denotes the modern district. Use the settlement point from Pleiades after Bajeot.",
+"Lumbini": "Use the UNESCO sacred area reference rather than the first matching biographical locator.",
+"Liao_River": "The gc-834 coordinate is at Yingkou on the Daliao. The 1958 closure diverted the main flow to the Shuangtaizi.",
+"Lomekwi": "The wh-014 and Q19833854 marker is offshore. Harmand et al. fig. 1 places the site inland.",
+"Lomekwi_3": "No surveyed tie to the trench. Neither the old fallback nor the offshore wh-014 coordinate identifies it.",
+"Lascaux": "Use the published sampling site coordinates from Alonso et al. The wh-077 named place is Montignac.",
+"Jebel_Irhoud": "The wh-043 point falls between cultivated plots. Neither the published quarry section nor the excavation plan establishes a tie here.",
+"Jiahu": "The cnh-044 locator is 570 m from the registry point. The excavation report gives whole minutes and cannot resolve the difference.",
+"Isthmian_wall": "A card point in farmland cannot identify any excavated stretch in Broneer fig. 1. The proposed continuous wall is disputed.",
+"Hatnub": "The eg-170 point lies far west of Quarry P and does not meet the survey distance southeast of Amarna.",
+"Heit_el-Ghurab": "The eg-113 point falls beside Khafre’s pyramid. AERA places the town 400 m south of the Sphinx.",
+"Gnyozdovo": "Q13424755 is a town. Survey the two banks of the archaeological complex before restoring the window.",
+"Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Await a surveyed representative locality.",
 "El_Lahun": "Q56924 falls among fields off the town plan in Moeller fig. 12.1. Check eg-186 separately.",
 "Eleusis": "Q11918833 and gr-991 fall in the bay, south of the ancient town.",
-"Mirgissa": "eg-192 and Q1571695 locate a town in the reservoir, not a surveyed position for the fortress."
+"Mirgissa": "The former eg-192 point at Q1571695 identified a town in the reservoir. Await a surveyed tie to the upper fortress."
 },
 "noCardCoordinates": {
 "Gaya_Tumuli": "ko-193 locates Goryeong. Jisan-dong is only one of the seven groups in the serial property.",
@@ -629,7 +664,6 @@
 "Hispania": "pl:q186513",
 "Hispellum": "pl:q4895226",
 "Hohhot": "city:1159149941",
-"Hohle_Fels": "pl:q875927",
 "Honiara": "city:1159150665",
 "Honolulu": "city:1159151221",
 "Hoosic_River": "pl:q1133035",
@@ -649,7 +683,6 @@
 "Ipatiev_Monastery": "pl:q1410335",
 "Irkutsk_Oblast": "adm1:rus:ru-irk",
 "Irrawaddy_River": "river:1159109417",
-"Isedōtai_Stone_Circles": "pl:q11378977",
 "Islamabad": "city:1159150645",
 "Itazuke_Site": "pl:q11532469",
 "Ithome": "pl:q602538",
@@ -738,11 +771,9 @@
 "Lassen_Volcanic_National_Park": "pl:q1163542",
 "Laurentum": "pl:q1718159",
 "Layer_Pyramid": "pl:q740691",
-"Ledi-Geraru": "pl:q20982430",
 "Leipzig": "pl:q2079",
 "Leningrad_Oblast": "adm1:rus:ru-len",
 "Levant": "reg:1730072159",
-"Liang_Bua": "pl:q1822737",
 "Libreville": "city:1159150913",
 "Lilongwe": "city:1159150907",
 "Lincoln_(Nebraska)": "city:1159147389",
@@ -779,14 +810,12 @@
 "Maricopa_County,_Arizona": "pl:q58691",
 "Mariehamn": "pl:q48329",
 "Marigot,_Saint_Martin": "pl:q200605",
-"Markiani": "pl:q23586169",
 "Maseru": "city:1159150831",
 "Matsue": "city:1159141025",
 "Matsuyama": "city:1159147127",
 "Maui": "reg:1159103833",
 "Maykop": "city:1159128473",
 "Mbabane": "city:1159149413",
-"Meadowcroft_Rockshelter": "pl:q1896118",
 "Medina": "city:1159149443",
 "Megara": "pl:q184864",
 "Messenia": "pl:q11723843",

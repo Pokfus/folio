@@ -3352,6 +3352,30 @@
    },
    "cards": 1
   },
+  "pl:q12582656": {
+   "name": "Gameunsa",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q12582656",
+   "at": [
+    129.4769,
+    35.7483
+   ],
+   "within": "",
+   "aliases": [
+    "Kamŭnsa"
+   ],
+   "wiki": "Kamŭnsa",
+   "manual": true,
+   "reason": "Gameunsa Temple Site for ko-228. KHS Historic Site 31 locates the temple at 129.47679 E 35.74820 N and National Treasure 112 locates its pagodas at 129.47701 E 35.74814 N.",
+   "evidence": {
+    "classes": [
+     "Q210272",
+     "Q1566035"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q12612": {
    "name": "Western United States",
    "kind": "region",
@@ -24852,6 +24876,29 @@
    },
    "cards": 1
   },
+  "pl:q841207": {
+   "name": "Heraion of Samos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q841207",
+   "at": [
+    26.8856,
+    37.6719
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Heraion of Samos",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q1057440",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q841337": {
    "name": "Japanese archipelago",
    "kind": "island-group",
@@ -26630,14 +26677,11 @@
   "Doggerland": "pl:q1138308",
   "Fennoscandia": "pl:q604496",
   "Fertile_Crescent": "pl:q170526",
-  "Gona,_Ethiopia": "pl:q12314119",
   "Great_Britain": "reg:1159104133",
   "Hadar,_Ethiopia": "pl:q1567353",
   "Johannesburg": "city:1159151515",
   "Lake_Turkana": "pl:q182719",
-  "Lascaux": "pl:q172125",
   "Le_Moustier": "pl:q602572",
-  "Lomekwi": "pl:q19833854",
   "Near_East": "pl:q48214",
   "Olduvai_Gorge": "pl:q217043",
   "Qafzeh_Cave": "pl:q2121357",

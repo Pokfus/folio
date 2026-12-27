@@ -19,6 +19,8 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
 
 **Site checks, 26 December 2026.** The inventory below describes earlier builds. The reviewed entry for Dmanisi now uses the archaeological site (Q141633315), also used by wh-023. The old point joined the town Q261243 about 12 km away. Dolní Věstonice has no window or pin pending a survey of the separate excavations. See [the audit handover](glossary-audit.md) for the other withdrawn locations and their evidence.
 
+**Site checks, 27 December 2026.** The Heraion of Samos and gr-165 now share the sanctuary Q841207. For Hohle Fels, Isedōtai, Lascaux, Ledi-Geraru, Liang Bua, Lumbini, Maadi, Markiani and Meadowcroft Rockshelter, `citedWindows` in the build input records the published position and the URL of the supporting glossary source. Check the original coordinates and terrain before adding one. The builder checks the citation, bounds and conflicting assignments offline. These windows carry no personal pin. Keep the old fallback suppressed when a nearby settlement, island or another excavation would be misleading. For Merimde Beni Salama the shared card location on eg-019 comes from the survey grid in Rowland fig. 1. Check the strip by the road junction before adjusting it.
+
 **The pieces.**
 
 * `atlas/data/glossary-places.js` is **format 2**: `ids` (the pin, as before, now 781 terms) and `windows` — per term
