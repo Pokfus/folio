@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":{"terms":1836,"points":1600,"countries":236,"windows":2892,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f53c35e92ed7197","counts":{"terms":1833,"points":1597,"countries":236,"windows":2890,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1281,7 +1281,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":
 "Portus":"pl:q2037271",
 "Potidaea":"pl:q81248",
 "Potosí":"city:1159144841",
-"Poverty_Point":"pl:q964745",
 "Poyang_Lake":"lake:151",
 "Praeneste":"pl:q2107419",
 "Prague":"city:1159151359",
@@ -1299,7 +1298,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":
 "Pskov":"city:1159149529",
 "Pskov_Oblast":"adm1:rus:ru-psk",
 "Psychro_Cave":"pl:q1643807",
-"Pueblo_Grande_Ruin_and_Irrigation_Sites":"pl:q4384906",
 "Puerto_Rico":"adm0:pri",
 "Pune":"city:1159151411",
 "Punjab":"adm1:ind:in-pb",
@@ -1307,7 +1305,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":
 "Putrajaya":"pl:q182378",
 "Pyongyang":"city:1159151303",
 "Pyrenees":"reg:1159103941",
-"Qafzeh_Cave":"pl:q2121357",
 "Qatar":"adm0:qat",
 "Qaw_el-Kebir":"pl:q548283",
 "Qift":"pl:q935454",
@@ -3843,7 +3840,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":
 "Potidaea":[23.33,40.195,"site",0,0,0],
 "Potomac_River":[-76.335,38,"coord",0,0,0],
 "Potosí":[-65.75,-19.57,"town",0,0,0],
-"Poverty_Point":[-91.408,32.643,"site",0,0,0],
+"Poverty_Point":[-91.406389,32.636944,"coord",0,0,0],
 "Poyang_Lake":[116.38,29.038,"lake",0,0,0],
 "Praeneste":[12.892,41.84,"site",0,0,0],
 "Prague":[14.464,50.085,"capital",0,0,0],
@@ -3871,7 +3868,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":
 "Pskov_Oblast":[29.123,57.245,"admin1","adm1:rus:ru-psk",0,19.94,27.328,55.578,31.511,59.014],
 "Psychro_Cave":[25.445,35.163,"site",0,0,0],
 "Ptolemaic_Egypt":[53.883,34.58,"polity","pol:ptolemaic",-326,1.62,25.376,23.365,75.521,41.992],
-"Pueblo_Grande_Ruin_and_Irrigation_Sites":[-111.984,33.446,"site",0,0,0],
 "Pueblo_peoples":[-105.546,36.439,"coord",0,0,0],
 "Puerto_Rico":[-66.48,18.23,"country","adm0:pri",0,26.81,-67.94,17.92,-65.25,18.52],
 "Puget_Sound":[-122.4,47.6,"coord",0,0,0],
@@ -3891,7 +3887,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1e49e5156dc3da8","counts":
 "Pyramid_of_Khafre":[31.131,29.976,"coord",0,0,0],
 "Pyramid_of_Menkaure":[31.128,29.973,"coord",0,0,0],
 "Pyrenees":[1.441,42.59,"range",0,0,0],
-"Qafzeh_Cave":[35.318,32.688,"site",0,0,0],
 "Qajar_Iran":[54.72,32.469,"polity","pol:qajar_persia",1800,4.06,43.648,25.126,63.331,41.996],
 "Qatar":[51.14,25.24,"country","adm0:qat",0,40,50.75,24.57,51.61,26.16],
 "Qaw_el-Kebir":[31.517,26.9,"town",0,0,0],

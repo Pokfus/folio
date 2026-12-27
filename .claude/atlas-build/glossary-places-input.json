@@ -1,5 +1,5 @@
 {
-"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (28 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
+"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (24 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
 "points": {
 "Afar_Region": [
 41.4167,
@@ -64,10 +64,6 @@
 "Olduvai_Gorge": [
 35.3511,
 -2.9936
-],
-"Qafzeh_Cave": [
-35.3181,
-32.6886
 ],
 "Sahara": [
 13,
@@ -286,6 +282,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Poverty_Point": {
+"at": [-91.406389, 32.636944],
+"source": "https://whc.unesco.org/en/list/1435"
+},
 "Philae": {
 "at": [32.884198, 24.025521],
 "source": "https://egymonuments.gov.eg/archaeological-sites/philae/"
@@ -340,6 +340,9 @@
 }
 },
 "noCardLocations": {
+"Poverty_Point": "Use the World Heritage property coordinate in the earthworks instead of the northern registry point.",
+"Pueblo_Grande_Ruin_and_Irrigation_Sites": "The historic nomination encloses several components. The rounded point is in airport development.",
+"Qafzeh_Cave": "The article coordinate falls on a track. The excavation studies do not locate the cave mouth to that precision.",
 "Philae": "Use the ministry’s marker on Agilkia for the relocated temples.",
 "Phoenicia": "Tyre is one city of a region of independent cities.",
 "Pinnacle_Point": "The nomination gives the centre of component 002. Q1814354 is classed as a mountain.",
@@ -986,7 +989,6 @@
 "Pristina": "city:1159149757",
 "Pskov_Oblast": "adm1:rus:ru-psk",
 "Psychro_Cave": "pl:q1643807",
-"Pueblo_Grande_Ruin_and_Irrigation_Sites": "pl:q4384906",
 "Punjab,_India": "adm1:ind:in-pb",
 "Putrajaya": "pl:q182378",
 "Qift": "pl:q935454",

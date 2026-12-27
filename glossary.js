@@ -16849,7 +16849,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Joe_Biden": "b. 1942; president 2021–2025",
 "Middle_Stone_Age": "c. 300,000 – 30,000 years ago",
 "Skhul_Cave": "main occupation c. 130,000 – 100,000 BP",
-"Qafzeh_Cave": "occupation c. 100,000 – 90,000 BP",
+"Qafzeh_Cave": "Middle Palaeolithic layers c. 100,000 – 90,000 BP",
 "Skhul_and_Qafzeh_hominins": "c. 130,000 – 90,000 years ago",
 "Late_Stone_Age": "c. 40,000 BP – historical times",
 "Denisovan": "separated from Neanderthals more than 390,000 years ago",
@@ -17199,7 +17199,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Austronesian_expansion": "c. 5,500 BP – 1290 CE",
 "Lapita_culture": "from c. 3,350 BP",
 "Eastern_Agricultural_Complex": "c. 3000 BCE – European colonisation",
-"Poverty_Point": "c. 1700 – 1100 BCE",
+"Poverty_Point": "main construction c. 1700 – 1100 BCE",
 "Andean_domestication": "c. 10,000 BP – 2000 BCE",
 "Chinchorro_mummies": "c. 7,000 – 3,500 BP",
 "Fibre_technology": "attested from c. 52,000 BP",
@@ -28187,7 +28187,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Gebelein": ["Pathyris","Per-Hathor"],
 "Dendera": ["Tentyra","Denderah","Dendereh"],
 "Ancient_Egyptian_funerary_texts": ["Egyptian funerary texts"],
-"Qaw_el-Kebir": ["Antaeopolis","Qau el-Kebir"],
+"Qaw_el-Kebir": ["Antaeopolis","Qau el-Kebir","Qau"],
 "MMA_507": ["tomb of the slain soldiers"],
 "Complaints_of_Khakheperraseneb": ["Lamentations of Khakheperraseneb","Complaint of Khakheperre-sonbu","Words of Khakheperresoneb"],
 "Ipuwer_Papyrus": ["Admonitions of Ipuwer","Admonitions of an Egyptian Sage","Papyrus Leiden I 344"],
@@ -36624,7 +36624,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hohle_Fels": ["Hohler Fels"],
 "Minoan_Kythera": ["Minoan Kythira","Minoan Cythera"],
 "Palaikastro": ["Roussolakkos","Rousolakkos"],
-"Phylakopi": ["Phylakopi on Melos"]
+"Phylakopi": ["Phylakopi on Melos"],
+"Pseira": ["Psira"],
+"Pungnaptoseong": ["Pungnap Toseong","P'ungnapt'osŏng"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -37495,7 +37497,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Minoan_road": ["architecture","archaeology","greece","bronze age","transport"],
 "Minoan_water_management": ["technology","archaeology","greece","bronze age"],
 "Mochlos": ["place","geography","archaeology","greece","bronze age"],
-"Pseira": ["place","geography","archaeology","greece","bronze age"],
+"Pseira": ["place","geography","archaeology","greece","bronze age","island"],
 "Palaikastro_Kouros": ["object","art","religion","archaeology","greece","bronze age"],
 "Petras": ["place","geography","archaeology","greece","bronze age"],
 "Akrotiri": ["place","geography","archaeology","greece","bronze age"],
