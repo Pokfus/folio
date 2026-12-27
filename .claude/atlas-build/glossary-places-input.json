@@ -57,14 +57,6 @@
 1.06,
 44.9939
 ],
-"Lomekwi": [
-35.7508,
-3.8742
-],
-"Lomekwi_3": [
-35.7508,
-3.8742
-],
 "Near_East": [
 35.6,
 32.8
@@ -294,6 +286,14 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Liang_Bua": {
+"at": [120.443583, -8.530667],
+"source": "https://www.atlantis-press.com/article/125988200.pdf"
+},
+"Ledi-Geraru": {
+"at": [40.861, 11.36],
+"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893913/"
+},
 "Lascaux": {
 "at": [1.17, 45.053611],
 "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6282324/"
@@ -308,6 +308,9 @@
 }
 },
 "noCardLocations": {
+"Liao_River": "The gc-834 coordinate is at Yingkou on the Daliao. The 1958 closure diverted the main flow to the Shuangtaizi.",
+"Lomekwi": "The wh-014 and Q19833854 marker is offshore. Harmand et al. fig. 1 places the site inland.",
+"Lomekwi_3": "No surveyed tie to the trench. Neither the old fallback nor the offshore wh-014 coordinate identifies it.",
 "Lascaux": "Use the published sampling site coordinates from Alonso et al. The wh-077 named place is Montignac.",
 "Jebel_Irhoud": "The wh-043 point falls between cultivated plots. Neither the published quarry section nor the excavation plan establishes a tie here.",
 "Jiahu": "The cnh-044 locator is 570 m from the registry point. The excavation report gives whole minutes and cannot resolve the difference.",
@@ -750,11 +753,9 @@
 "Lassen_Volcanic_National_Park": "pl:q1163542",
 "Laurentum": "pl:q1718159",
 "Layer_Pyramid": "pl:q740691",
-"Ledi-Geraru": "pl:q20982430",
 "Leipzig": "pl:q2079",
 "Leningrad_Oblast": "adm1:rus:ru-len",
 "Levant": "reg:1730072159",
-"Liang_Bua": "pl:q1822737",
 "Libreville": "city:1159150913",
 "Lilongwe": "city:1159150907",
 "Lincoln_(Nebraska)": "city:1159147389",
