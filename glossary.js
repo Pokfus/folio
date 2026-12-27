@@ -24986,7 +24986,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dodona": "lead inscriptions c. 550 – 167 BCE",
 "Hampi": "imperial capital 14th century – 1565 CE",
 "Hohlenstein-Stadel": "Lion-man c. 40,000 BP",
-"Kamŭnsa": "682 CE"
+"Kamŭnsa": "682 CE",
+"L'Anse_aux_Meadows": "Norse activity in 1021 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34273,7 +34274,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Heishui_Mohe": ["Heishui Mohe","Black Water Mohe","Heuksu Malgal"],
 "Shangjing_Longquanfu": ["Sanggyeong","Sanggyeong Yongcheonbu","Holhan Fortress","Huhan Fortress"],
 "Mu_of_Balhae": ["Mu of Balhae","King Mu of Balhae","Dae Muye","Tae Muye"],
-"Kraskino": ["Kraskino fortress","Kraskino Fortress Site"],
+"Kraskino": ["Kraskino fortress","Kraskino Fortress Site","Kraskinskoye"],
 "Princess_Chŏnghye_of_Balhae": ["Princess Jeonghye","Princess Chonghye","Jeonghye"],
 "Ancient_Tombs_at_Longtou_Mountain": ["Longtoushan Tombs","Longtoushan tombs","Yongdusan tombs"],
 "Dongdan_Kingdom": ["Dongdan","Dan gur","Eastern Dan"],
