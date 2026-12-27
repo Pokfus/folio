@@ -35,14 +35,21 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2305", released: "2026-12-27T13:23Z" };
+window.FOLIO_VERSION = { v: "1.2333", released: "2026-12-27T21:18Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-27",
     t: "Archaeology in the glossary",
     items: [
-      "Revised 73 archaeology entries in the <b>Glossary</b>, added 26 pictures and withdrew 18 misplaced maps.",
+      "Glossary maps open and close faster on browsers without WebGL.",
+      "The Liao River question now traces the modern channel to the sea through Panjin.",
+      "Revised 177 archaeology entries in the <b>Glossary</b>, added 72 pictures and withdrew 52 misplaced maps.",
+      "Corrected the settlement dates on one Russia card, both Wikipedia links and the location on its card and Glossary maps.",
+      "Moved an Ancient Egypt card and its Glossary map to the excavated town and added an 1840 view of the gateway.",
+      "Restored two Glossary maps and corrected the location and measurements of a quarry on one Ancient Egypt card.",
+      "Revised four animal entries in the <b>Glossary</b>, added two photographs and linked an original excavation register.",
+      "Clarified what the evidence for captive birds shows on one Ancient Egypt card and repaired a source link.",
       "Corrected the Lomekwi card’s tool dates and picture caption and removed its offshore marker.",
       "Corrected the Lothal excavation dates, the Lumbini and Maadi maps and the Machu Picchu photograph credit.",
       "Moved the Gameunsa temple map from central Gyeongju to the ruins on the coast.",

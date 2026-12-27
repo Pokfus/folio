@@ -1,5 +1,5 @@
 {
-"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (28 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
+"_about": "The two tables that used to sit at the foot of glossary.js (GLOSSARY_PLACES, GLOSSARY_MAP_COUNTRY) — an OFFLINE input since Atlas v2 Phase 5, no longer shipped. points: glossary slug -> [lon, lat], the Wikipedia article's primary coordinate (22 terms that name a point). countries: glossary slug -> the name the retired v1 globe used for the country the term names (181 terms). Read by migrate-places.js (the points, to resolve them against the registry) and build-glossary-places.js (both, to write atlas/data/glossary-places.js). To give a NEW term the Atlas pin, add it here and run node .claude/migrate-places.js (docs/atlas-v2-phase5-plan.md §5, docs/atlas-v2-design.md §2.8). reviewed (2026-11-28): glossary slug -> registry id, a term tagged a place whose title or alias is the name of a registry row, each pair read by hand (a wrong namesake, a continent, a biome left out); a polity id gives a window only, never a pin.",
 "points": {
 "Afar_Region": [
 41.4167,
@@ -65,10 +65,6 @@
 35.3511,
 -2.9936
 ],
-"Qafzeh_Cave": [
-35.3181,
-32.6886
-],
 "Sahara": [
 13,
 23
@@ -81,17 +77,9 @@
 14,
 37.5
 ],
-"Skhul_Cave": [
-34.9661,
-32.6707
-],
 "Sulawesi": [
 121,
 -2
-],
-"Sungir": [
-40.5025,
-56.1761
 ],
 "Swabian_Jura": [
 9.35,
@@ -286,6 +274,94 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Gona,_Ethiopia": {
+"at": [40.488, 11.079],
+"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056306/"
+},
+"Hatnub": {
+"at": [31.02315, 27.55481],
+"source": "https://hannahpethen.com/2022/09/28/five-years-on-reflections-on-mobile-gis-survey-at-hatnub-quarry-p-in-2017/"
+},
+"Heit_el-Ghurab": {
+"at": [31.14139, 29.97158],
+"source": "https://aeraweb.org/projects/lost-city/"
+},
+"Gnyozdovo": {
+"at": [31.874305, 54.780525],
+"source": "https://gnezdovo.com/wp-content/uploads/2021/11/Gnezdovo_archaeological_complex_Historic.pdf"
+},
+"Aguada_Fénix": {
+"at": [-91.143061, 17.804396],
+"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821873/"
+},
+"Zhengzhou_Shang_City": {
+"at": [113.683333, 34.75],
+"source": "https://doi.org/10.3390/genes13112077"
+},
+"Weiyang_Palace": {
+"at": [108.857222, 34.304444],
+"source": "https://whc.unesco.org/uploads/nominations/1442.pdf"
+},
+"Treasury_of_Atreus": {
+"at": [22.753736, 37.726883],
+"source": "https://pleiades.stoa.org/places/190863456"
+},
+"Trajan's_Market": {
+"at": [12.4860984, 41.8962514],
+"source": "https://www.turismoroma.it/it/luoghi/mercati-di-traiano-museo-dei-fori-imperiali"
+},
+"Temple_of_Hera,_Olympia": {
+"at": [21.629794, 37.638869],
+"source": "https://pleiades.stoa.org/places/584889481"
+},
+"Sungir": {
+"at": [40.508333, 56.175],
+"source": "https://doi.org/10.15184/aqy.2017.223"
+},
+"Sindos": {
+"at": [22.793056, 40.700278],
+"source": "https://doi.org/10.1371/journal.pone.0232906"
+},
+"Siphnian_Treasury": {
+"at": [22.50157, 38.48162],
+"source": "https://pleiades.stoa.org/places/333036425"
+},
+"Skarkos": {
+"at": [25.283067, 36.731565],
+"source": "https://pleiades.stoa.org/places/309176138"
+},
+"Sanxingdui": {
+"at": [104.199444, 30.993889],
+"source": "https://whc.unesco.org/en/tentativelists/5816/"
+},
+"Saqqara": {
+"at": [31.218732, 29.871323],
+"source": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara"
+},
+"Sibudu_Cave": {
+"at": [31.086111, -29.523889],
+"source": "https://whc.unesco.org/document/199122"
+},
+"Poverty_Point": {
+"at": [-91.406389, 32.636944],
+"source": "https://whc.unesco.org/en/list/1435"
+},
+"Philae": {
+"at": [32.884198, 24.025521],
+"source": "https://egymonuments.gov.eg/archaeological-sites/philae/"
+},
+"Pinnacle_Point": {
+"at": [22.089444, -34.2075],
+"source": "https://whc.unesco.org/document/199122"
+},
+"Pithekoussai": {
+"at": [13.8820005, 40.7580256],
+"source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz"
+},
+"Monte_Testaccio": {
+"at": [12.475516, 41.875954],
+"source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz"
+},
 "Meadowcroft_Rockshelter": {
 "at": [-80.491338, 40.286432],
 "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78002480_text"
@@ -324,19 +400,67 @@
 }
 },
 "noCardLocations": {
+"Ziggurat": "Ur is one example of a building type.",
+"Zhengzhou_Shang_City": "Fang et al. give the city reference to whole minutes. Use it instead of the card fallback.",
+"Zagora": "Tie the gr-119 headland point to the excavated settlement and wall.",
+"Weiyang_Palace": "Use the nominated palace component rather than the capital on cnh-242.",
+"Vinland": "The Newfoundland base on wh-501 cannot stand for a region of disputed extent.",
+"Varna_necropolis": "The wh-144 city centre is not the industrial zone cemetery.",
+"Treasury_of_Atreus": "gr-065 locates Mycenae. Use the Pleiades tomb outline on Panagitsa Hill.",
+"Trajan's_Market": "rm-499 locates Rome. Use the municipal map reference for the museum complex.",
+"Tombos_(Nubia)": "eg-243 and Pleiades 952615577 differ by about 500 m. Distinguish the island, quarry and cemetery.",
+"Tomb_of_King_Muryeong": "ko-147 locates Ungjin. The chamber is in the Songsan-ri group north of the city reference.",
+"Tomb_of_Fu_Hao": "cnh-075 repeats the article point at Xiaotun. Locate M5 separately from the presentation building.",
+"Temple_of_Hera,_Olympia": "Use the documented Heraion footprint rather than the paired Olympia sanctuary centre.",
+"Temple_of_Artemis,_Corfu": "The card locates Corcyra and the registry point falls in trees. Locate the temple footprint.",
+"Tell_es-Safi": "The old town and the excavated mound need separate control against the published contour survey.",
+"Swan_Point_Archaeological_Site": "The Shaw Creek vicinity is documented but no survey confirms the registry point on the stream.",
+"Skhul_Cave": "The registry point is about five kilometres south of the Carmel cave group.",
+"Sungir": "Use the published site coordinate in the burial study.",
+"Sindos": "Use the excavators’ tell coordinate rather than the centre of modern Sindos.",
+"Siphnian_Treasury": "Prefer the Pleiades building point to the broader Delphi locator.",
+"Skarkos": "Pleiades identifies the excavated hill above the harbour plain.",
+"Sanxingdui": "Use the location of the archaeological site given in the Chinese submission.",
+"Saqqara": "Use the ministry’s marker at the necropolis rather than the settlement in the cultivated valley.",
+"Sarkel": "The fortress predates the reservoir. Do not mark the present water as the site without a controlled survey.",
+"Seven_Hills_of_Rome": "One point cannot locate all seven of the named hills.",
+"Sibudu_Cave": "Use the nomination reference for component 003, checked against map 9.",
+"Royal_Cemetery_at_Ur": "Tell el-Muqayyar covers the city. The tombs occupy one burial field.",
+"Royal_necropolis_of_Byblos": "The shafts require registration against the excavation plan and coastal cliff.",
+"Royal_tombs_of_Tanis": "The temple precinct contains several monuments besides the southwestern royal cemetery.",
+"Sahul": "The Torres Strait point shows modern sea where the land bridge once ran.",
+"Poverty_Point": "Use the World Heritage property coordinate in the earthworks instead of the northern registry point.",
+"Pueblo_Grande_Ruin_and_Irrigation_Sites": "The historic nomination encloses several components. The rounded point is in airport development.",
+"Qafzeh_Cave": "The article coordinate falls on a track. The excavation studies do not locate the cave mouth to that precision.",
+"Philae": "Use the ministry’s marker on Agilkia for the relocated temples.",
+"Phoenicia": "Tyre is one city of a region of independent cities.",
+"Pinnacle_Point": "The nomination gives the centre of component 002. Q1814354 is classed as a mountain.",
+"Pithekoussai": "Prefer the published Pleiades settlement point over an inland or island centre.",
+"Pločnik_(archaeological_site)": "Distinguish the archaeological park buildings from the settlement limits on a survey.",
+"Panlongcheng": "Register the citadel plan before using the cnh-090 shoreline position.",
+"Old_Temple_of_Athena": "gr-317 marks Athens. The city point is north of the Acropolis foundations.",
+"Nazlet_Khater": "The village edge cannot stand for the burial and mining sites without a registered terrace plan.",
+"Monte_Testaccio": "The rm-534 pin names Rome. Use the representative point of the hill in Pleiades 375710890.",
+"Mostagedda": "The registry point in cultivated fields lacks a tie to Brunton’s cemetery areas on the desert edge.",
+"Nabta_Playa": "The two cards repeat the article coordinate. Check the original circle against the basin survey.",
+"Mesara": "The gr-035 label point covers only the western part of the plain described by Watrous et al. ch. 3.",
+"Messenia": "Q11723843 is the modern regional unit. Its label near Kalamata cannot frame ancient Messenia.",
+"Minoan_Kythera": "The island and its dispersed settlements cannot be represented by the ancient town of Cythera or a single inland point.",
+"Minoan_palace": "The centre of Crete is not a palace. This architectural type occurs at many sites.",
+"Minoan_water_management": "The gr-037 frame is for Crete. The subject is a technology used across the island.",
 "Maadi": "Q589934 denotes the modern district. Use the settlement point from Pleiades after Bajeot.",
 "Lumbini": "Use the UNESCO sacred area reference rather than the first matching biographical locator.",
-"Liao_River": "The gc-834 coordinate is at Yingkou on the Daliao. The 1958 closure diverted the main flow to the Shuangtaizi.",
+"Liao_River": "The question on gc-834 uses its own modern line. The shared Atlas feature still follows the former outlet to Yingkou.",
 "Lomekwi": "The wh-014 and Q19833854 marker is offshore. Harmand et al. fig. 1 places the site inland.",
 "Lomekwi_3": "No surveyed tie to the trench. Neither the old fallback nor the offshore wh-014 coordinate identifies it.",
 "Lascaux": "Use the published sampling site coordinates from Alonso et al. The wh-077 named place is Montignac.",
 "Jebel_Irhoud": "The wh-043 point falls between cultivated plots. Neither the published quarry section nor the excavation plan establishes a tie here.",
 "Jiahu": "The cnh-044 locator is 570 m from the registry point. The excavation report gives whole minutes and cannot resolve the difference.",
 "Isthmian_wall": "A card point in farmland cannot identify any excavated stretch in Broneer fig. 1. The proposed continuous wall is disputed.",
-"Hatnub": "The eg-170 point lies far west of Quarry P and does not meet the survey distance southeast of Amarna.",
-"Heit_el-Ghurab": "The eg-113 point falls beside Khafre’s pyramid. AERA places the town 400 m south of the Sphinx.",
-"Gnyozdovo": "Q13424755 is a town. Survey the two banks of the archaeological complex before restoring the window.",
-"Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Await a surveyed representative locality.",
+"Hatnub": "Q922009 is a rounded position. Use Pethen’s Quarry P survey independently.",
+"Heit_el-Ghurab": "Use the AERA plan for the gallery complex south of the Wall of the Crow, independently of the Giza overview.",
+"Gnyozdovo": "Q13424755 is the village. Use the expedition grid for the surveyed field on the right bank.",
+"Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Use the area between the Busidima and Dana Aoule localities on Semaw et al. fig. 1.",
 "El_Lahun": "Q56924 falls among fields off the town plan in Moeller fig. 12.1. Check eg-186 separately.",
 "Eleusis": "Q11918833 and gr-991 fall in the bay, south of the ancient town.",
 "Mirgissa": "The former eg-192 point at Q1571695 identified a town in the reservoir. Await a surveyed tie to the upper fortress."
@@ -381,6 +505,7 @@
 "Wu_Liang_Shrine": "cnh-966 locates Jiaxiang. An administrative centre does not locate the excavated shrine stones."
 },
 "reviewed": {
+"Zhoukoudian": "pl:q499552",
 "Daisenryō_Kofun": "pl:q5849431",
 "Fuzhou": "city:1159151329",
 "Grave_Circle_A": "pl:q5597783",
@@ -818,7 +943,6 @@
 "Mbabane": "city:1159149413",
 "Medina": "city:1159149443",
 "Megara": "pl:q184864",
-"Messenia": "pl:q11723843",
 "Methana": "pl:q1925381",
 "Middle_Egypt": "pl:q1422037",
 "Midway_Atoll": "reg:1730070637",
@@ -840,7 +964,6 @@
 "Morioka": "city:1159147181",
 "Moroni": "city:1159149083",
 "Mortuary_Temple_of_Amenhotep_III": "pl:q1058753",
-"Mostagedda": "pl:q3866147",
 "Mount_Juktas": "pl:q3321879",
 "Mount_Li": "pl:q844360",
 "Murmansk_Oblast": "adm1:rus:ru-mur",
@@ -861,7 +984,6 @@
 "Nashville": "city:1159150519",
 "Nassau": "city:1159151207",
 "Naypyidaw": "city:1159151179",
-"Nazlet_Khater": "pl:q6983513",
 "Neandertal_(valley)": "pl:q170081",
 "Neglinnaya_(river)": "pl:q1287599",
 "Nevsky_Prospect": "pl:q382500",
@@ -934,9 +1056,7 @@
 "Phylakopi": "pl:q1447360",
 "Picuris_Pueblo,_New_Mexico": "pl:q2092506",
 "Pine_Ridge_Indian_Reservation": "pl:q1929568",
-"Pinnacle_Point": "pl:q1814354",
 "Pisa": "pl:q13375",
-"Pločnik_(archaeological_site)": "pl:q12757361",
 "Podgorica": "city:1159149511",
 "Polish_Corridor": "pl:q156654",
 "Polotsk": "pl:q200797",
@@ -959,7 +1079,6 @@
 "Pristina": "city:1159149757",
 "Pskov_Oblast": "adm1:rus:ru-psk",
 "Psychro_Cave": "pl:q1643807",
-"Pueblo_Grande_Ruin_and_Irrigation_Sites": "pl:q4384906",
 "Punjab,_India": "adm1:ind:in-pb",
 "Putrajaya": "pl:q182378",
 "Qift": "pl:q935454",
@@ -1034,14 +1153,11 @@
 "Shizuoka_(city)": "city:1159141267",
 "Shuntian_Prefecture": "pl:q7334692",
 "Si_River": "pl:q1012627",
-"Sibudu_Cave": "pl:q1322486",
 "Sidon": "city:1159129477",
 "Siena": "pl:q2751",
 "Silicon_Valley": "pl:q163820",
 "Sinai_Peninsula": "pl:q36755",
-"Sindos": "pl:q3392954",
 "Sistan": "pl:q757169",
-"Skarkos": "pl:q1495996",
 "Skopje": "city:1159150073",
 "Smolensk_Oblast": "adm1:rus:ru-smo",
 "Sobaek_Mountains": "pl:q1378602",
@@ -1071,7 +1187,6 @@
 "Suzdal": "pl:q15757",
 "Sverdlovsk_Oblast": "adm1:rus:ru-sve",
 "Swabia": "pl:q11812551",
-"Swan_Point_Archaeological_Site": "pl:q7653482",
 "Swansea,_Massachusetts": "pl:q2302325",
 "Syktyvkar": "city:1159146551",
 "Syros": "pl:q211230",
@@ -1093,10 +1208,8 @@
 "Taygetus": "pl:q515809",
 "Tbilisi": "city:1159150961",
 "Tegucigalpa": "city:1159150583",
-"Tell_es-Safi": "pl:q2402271",
 "Tell_es-Sultan": "pl:q2402267",
 "Temple_C_(Selinus)": "pl:q3983175",
-"Temple_of_Artemis,_Corfu": "pl:q2654754",
 "Temple_of_Dendur": "pl:q22350866",
 "Temple_of_Derr": "pl:q7698721",
 "Temple_of_Isis_and_Serapis": "pl:q2288275",
@@ -1163,7 +1276,6 @@
 "Voronezh_Oblast": "adm1:rus:ru-vor",
 "Wadi_Allaqi": "pl:q2575777",
 "Wadi_Halfa": "pl:q740865",
-"Wadi_Kubbaniya": "pl:q109535880",
 "Wah-Sut": "pl:q192268",
 "Wakamiya_Ōji": "pl:q7960797",
 "Wakayama_(city)": "city:1159141303",
@@ -1187,7 +1299,6 @@
 "Wounded_Knee_Creek": "pl:q1839733",
 "Xiamen": "city:1159149129",
 "Xining": "city:1159150819",
-"Xishuipo": "pl:q3107990",
 "Yakutsk": "city:1159150745",
 "Yamagata,_Yamagata": "city:1159141325",
 "Yamoussoukro": "city:1159150999",
@@ -1203,7 +1314,6 @@
 "Yuzhno-Sakhalinsk": "city:1159149657",
 "Zagreb": "city:1159150875",
 "Zagros_Mountains": "reg:1159104167",
-"Zawyet_El_Aryan": "pl:q534611",
 "Zermatt": "pl:q27494",
 "Zhao_(state)": "pol:zhao",
 "Zhengzhou": "city:1159151375",

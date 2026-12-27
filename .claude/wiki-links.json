@@ -123,10 +123,11 @@
   },
   "wh-026": {
    "answer": "Zhoukoudian",
-   "title": "Zhoukoudian",
-   "url": "https://en.wikipedia.org/wiki/Zhoukoudian",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Zhoukoudian Peking Man Site",
+   "url": "https://en.wikipedia.org/wiki/Zhoukoudian_Peking_Man_Site",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "wh-027": {
    "answer": "Acheulean",
@@ -1303,8 +1304,9 @@
   },
   "gr-070": {
    "answer": "Midea",
-   "title": "Midea, Greece",
-   "url": "https://en.wikipedia.org/wiki/Midea,_Greece",
+   "title": "Midea (Argolid)",
+   "url": "https://en.wikipedia.org/wiki/Midea_(Argolid)",
+   "manual": true,
    "via": "disambiguation",
    "status": "disambig-resolved",
    "from": "Midea"
@@ -2230,10 +2232,12 @@
   },
   "gr-166": {
    "answer": "Perachora",
-   "title": "Perachora",
-   "url": "https://en.wikipedia.org/wiki/Perachora",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Heraion of Perachora",
+   "url": "https://en.wikipedia.org/wiki/Heraion_of_Perachora",
+   "manual": true,
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Perachora"
   },
   "gr-167": {
    "answer": "early Greek votive dedication",
@@ -5463,31 +5467,19 @@
   },
   "gr-342": {
    "answer": "Heraion of Olympia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Olympia, Greece",
-    "Temple of Hera, Olympia",
-    "Heraion",
-    "Ancient drachma",
-    "List of World Heritage Sites in Greece"
-   ]
+   "title": "Temple of Hera, Olympia",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Hera,_Olympia",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
   },
   "gr-343": {
    "answer": "Temple of Artemis at Corfu",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Temple of Artemis, Corfu",
-    "Corfu (city)",
-    "Archaeological Museum of Corfu",
-    "Corfu",
-    "Temple of Artemis (disambiguation)"
-   ]
+   "title": "Temple of Artemis, Corfu",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Corfu",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
   },
   "gr-344": {
    "answer": "Siphnian Treasury",
@@ -31130,10 +31122,11 @@
   },
   "ru-033": {
    "answer": "Gnyozdovo",
-   "title": "Gnyozdovo",
-   "url": "https://en.wikipedia.org/wiki/Gnyozdovo",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Gnezdovo",
+   "url": "https://en.wikipedia.org/wiki/Gnezdovo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-034": {
    "answer": "Route from the Varangians to the Greeks",
@@ -42748,17 +42741,11 @@
   },
   "eg-113": {
    "answer": "Heit el-Ghurab",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fourth Dynasty of Egypt",
-    "Memphite Necropolis",
-    "Great Pyramid of Giza",
-    "List of Egyptian pyramidia",
-    "Kanefer"
-   ]
+   "title": "Heit el-Ghurab",
+   "url": "https://en.wikipedia.org/wiki/Heit_el-Ghurab",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-114": {
    "answer": "construction of the Egyptian pyramids",
@@ -97961,10 +97948,12 @@
   },
   "jp-348": {
    "answer": "tanegashima",
-   "title": "Tanegashima",
-   "url": "https://en.wikipedia.org/wiki/Tanegashima",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Tanegashima (gun)",
+   "url": "https://en.wikipedia.org/wiki/Tanegashima_(gun)",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "manual": true,
+   "from": "Tanegashima"
   },
   "jp-349": {
    "answer": "Negoro-shu",

@@ -40,6 +40,8 @@
 
     // the finest level loaded that the view may use (atlas.js asks for 0; a later caller could load more)
     const levelFor = (view) => { let L = -1; for (const k of Object.keys(levels)) { const n = Number(k); if (n <= view.level && n > L) L = n; } return L; };
+    // fill() implicitly closes each subpath. Calling closePath for every triangle
+    // in the growing mesh can stall Chromium for seconds per frame.
     function fillTriangles(P, I, rot, cx, cy, r, only) {
       const m0 = rot[0], m1 = rot[1], m2 = rot[2], m3 = rot[3], m4 = rot[4], m5 = rot[5], m6 = rot[6], m7 = rot[7], m8 = rot[8];
       let n = 0;
@@ -53,7 +55,6 @@
         ctx.moveTo(cx + (m0 * P[a] + m1 * P[a + 1] + m2 * P[a + 2]) * r, cy - (m3 * P[a] + m4 * P[a + 1] + m5 * P[a + 2]) * r);
         ctx.lineTo(cx + (m0 * P[b] + m1 * P[b + 1] + m2 * P[b + 2]) * r, cy - (m3 * P[b] + m4 * P[b + 1] + m5 * P[b + 2]) * r);
         ctx.lineTo(cx + (m0 * P[c] + m1 * P[c + 1] + m2 * P[c + 2]) * r, cy - (m3 * P[c] + m4 * P[c + 1] + m5 * P[c + 2]) * r);
-        ctx.closePath();
         n++;
       }
       if (n) { ctx.fill("nonzero"); stats.draws++; }

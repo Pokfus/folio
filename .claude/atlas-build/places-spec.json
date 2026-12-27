@@ -10275,6 +10275,52 @@
     "via": "add-place"
    }
   },
+  "pl:q2047396": {
+   "name": "Palace of Nestor",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2047396",
+   "at": [
+    21.695,
+    37.0272
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Palace of Nestor",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q16560"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
+  "pl:q2070087": {
+   "name": "Heraion of Perachora",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2070087",
+   "at": [
+    22.8525,
+    38.0278
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Heraion of Perachora",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q1057440",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q207118": {
    "name": "Roman Syria",
    "kind": "region",
@@ -15830,6 +15876,28 @@
    },
    "cards": 2
   },
+  "pl:q3443476": {
+   "name": "Roussolakkos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q3443476",
+   "at": [
+    26.2756,
+    35.1953
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Roussolakkos",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q34638": {
    "name": "Arquà Petrarca",
    "kind": "town",
@@ -19136,6 +19204,29 @@
     "km": 0.6
    },
    "cards": 1
+  },
+  "pl:q499552": {
+   "name": "Zhoukoudian Peking Man Site",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q499552",
+   "at": [
+    115.9248,
+    39.689
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Zhoukoudian Peking Man Site",
+   "manual": true,
+   "reason": "wh-025 and wh-026 refer to the fossil site at Dragon Bone Hill, not the town Q13659137.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q10300916",
+     "Q12137573"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q501661": {
    "name": "Schleswig, Schleswig-Holstein",
@@ -26684,13 +26775,10 @@
   "Le_Moustier": "pl:q602572",
   "Near_East": "pl:q48214",
   "Olduvai_Gorge": "pl:q217043",
-  "Qafzeh_Cave": "pl:q2121357",
   "Sahara": "reg:1159104337",
   "Siberia": "reg:1159104351",
   "Sicily": "pl:q1460",
-  "Skhul_Cave": "pl:q287341",
   "Sulawesi": "reg:1159103785",
-  "Sungir": "pl:q1779534",
   "Swabian_Jura": "pl:q159589",
   "Taung": "pl:q2096879"
  }
