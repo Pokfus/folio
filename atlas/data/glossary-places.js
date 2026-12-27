@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":{"terms":1823,"points":1587,"countries":236,"windows":2882,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51099e11c8aefa90","counts":{"terms":1822,"points":1586,"countries":236,"windows":2879,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1730,7 +1730,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":
 "Wadi_Allaqi":"pl:q2575777",
 "Wadi_Halfa":"pl:q740865",
 "Wadi_Hammamat":"pl:q1479250",
-"Wadi_Kubbaniya":"pl:q109535880",
 "Wadi_Maghareh":"pl:q1548813",
 "Wah-Sut":"pl:q192268",
 "Wakamiya_Ōji":"pl:q7960797",
@@ -4512,7 +4511,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":
 "Valparaíso":[-71.62,-33.046,"city",0,0,0],
 "Vanuatu":[166.91,-15.37,"country","adm0:vut",0,9.53,166.52,-20.25,169.9,-13.06],
 "Varanasi":[82.998,25.332,"city",0,0,0],
-"Varna_necropolis":[27.895,43.216,"coord",0,0,0],
 "Vasilyevsky_Island":[30.29,59.938,"coord",0,0,0],
 "Vatican_City":[12.45,41.9,"country","adm0:vat",0,40,12.42,41.87,12.48,41.93],
 "Veii":[12.401,42.024,"site",0,0,0],
@@ -4538,7 +4536,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":
 "Vilnius":[25.317,54.683,"capital",0,0,0],
 "Viminacium":[21.167,44.717,"site",0,0,0],
 "Viminal_Hill":[12.494,41.899,"hill",0,0,0],
-"Vinland":[-55.533,51.596,"coord",0,0,0],
 "Virginia_(state)":[-78.243,37.74,"admin1","adm1:usa:us-va",0,10.32,-83.667,36.54,-75.243,39.451],
 "Virginia_Beach":[-75.98,36.855,"city",0,0,0],
 "Virupaksha_Temple,_Hampi":[76.459,15.335,"coord",0,0,0],
@@ -4561,7 +4558,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":
 "Wadi_Allaqi":[34,22.5,"river",0,0,0],
 "Wadi_Halfa":[31.378,21.793,"city",0,0,0],
 "Wadi_Hammamat":[33.564,25.982,"site",0,0,0],
-"Wadi_Kubbaniya":[32.785,24.093,"site",0,0,0],
 "Wadi_Maghareh":[33.45,29.033,"site",0,0,0],
 "Waegwan_(enclave)":[129.075,35.18,"coord",0,0,0],
 "Wah-Sut":[31.919,26.185,"site",0,0,0],
@@ -4578,7 +4574,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"08bfd82605e77143","counts":
 "Wawat":[32.3,22.8,"coord",0,0,0],
 "Wei_River":[110.289,34.612,"river",0,0,0],
 "Weimar_Republic":[11.757,51.579,"polity","pol:weimar",1932,6.5,5.938,47.335,22.813,55.299],
-"Weiyang_Palace":[108.858,34.308,"coord",0,0,0],
+"Weiyang_Palace":[108.857222,34.304444,"coord",0,0,0],
 "Wellington":[174.783,-41.3,"capital",0,0,0],
 "Werowocomoco":[-76.649,37.412,"coord",0,0,0],
 "West_Africa":[3,12,"region",0,0,0],

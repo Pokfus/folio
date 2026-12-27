@@ -274,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Weiyang_Palace": {
+"at": [108.857222, 34.304444],
+"source": "https://whc.unesco.org/uploads/nominations/1442.pdf"
+},
 "Treasury_of_Atreus": {
 "at": [22.753736, 37.726883],
 "source": "https://pleiades.stoa.org/places/190863456"
@@ -372,6 +376,9 @@
 }
 },
 "noCardLocations": {
+"Weiyang_Palace": "Use the nominated palace component rather than the capital on cnh-242.",
+"Vinland": "The Newfoundland base on wh-501 cannot stand for a region of disputed extent.",
+"Varna_necropolis": "The wh-144 city centre is not the industrial zone cemetery.",
 "Treasury_of_Atreus": "gr-065 locates Mycenae. Use the Pleiades tomb outline on Panagitsa Hill.",
 "Trajan's_Market": "rm-499 locates Rome. Use the municipal map reference for the museum complex.",
 "Tombos_(Nubia)": "eg-243 and Pleiades 952615577 differ by about 500 m. Distinguish the island, quarry and cemetery.",
@@ -1241,7 +1248,6 @@
 "Voronezh_Oblast": "adm1:rus:ru-vor",
 "Wadi_Allaqi": "pl:q2575777",
 "Wadi_Halfa": "pl:q740865",
-"Wadi_Kubbaniya": "pl:q109535880",
 "Wah-Sut": "pl:q192268",
 "Wakamiya_Ōji": "pl:q7960797",
 "Wakayama_(city)": "city:1159141303",

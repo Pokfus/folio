@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2324 · ongoing.** All 16,730 terms screened. **1,033 complete (6.175%)**, 193 blocked (1.154%) and 15,504 screened only (92.672%). None in research.
+**27 December 2026 · Folio 1.2325 · ongoing.** All 16,730 terms screened. **1,035 complete (6.186%)**, 195 blocked (1.166%) and 15,500 screened only (92.648%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 011 at Varna necropolis**, then Vinland, Wadi Kubbaniya, Weiyang Palace, White Sands National Park. The live batch has 12 complete, 11 blocked and 14 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology at White Sands National Park.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -602,3 +602,9 @@ CiNii identified the original 1958 Anak report (BN05688500, 49 plates), a volume
 Tiryns passed. Withdrew the three fallback maps for Fu Hao, Muryeong and Tombos, all blocked. Check M5 against group C, the Songsan-ri burial against the neighbouring mounds, and the island inscription against the excavated town and cemeteries. Added the Gongju exterior and Tombos quarry views. All four entries passed the desktop and phone reader checks.
 
 **1.2324.** Trajan’s Market through Troy VIIa passed. Two cited windows now use Rome’s museum reference and Pleiades 190863456 for the Treasury of Atreus. Retained the common Delphi sanctuary for the plural term. Delphi and Troy sections do not qualify as standalone articles. Replaced the Delphi photograph and the Troy II plan, and changed gr-103 to the same cleared view of the walls. Checked all four entries in both reader layouts.
+
+### Reconstruction on #1254
+
+No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Rebuilt from 4a66bc308. Inspect the individual evidence in the permanent register.
+
+**1.2325.** Vinland and Weiyang Palace complete. Removed the Newfoundland base as a proxy for Vinland and used the C01-CN centre for the palace. Varna necropolis and Wadi Kubbaniya need survey control. Removed both points. Checked four changes before rebuilding and both reader layouts.
