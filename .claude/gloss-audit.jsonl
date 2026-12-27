@@ -5642,7 +5642,7 @@
 ["Giza","city","archaeology-001","2662479e9c9f3804d219",108,5,2,"IPW--",[],[]]
 ["Giza_East_Field","archaeology","archaeology-007","efab1fe9e582e58a00da",102,5,2,"IPW-A",[],[]]
 ["Giza_West_Field","archaeology","archaeology-007","04fe3981ca9b1ba72267",103,5,2,"I-W-A",["eg-138"],[]]
-["Giza_pyramid_complex","archaeology","archaeology-007","7fddb07662f4f8945317",106,3,2,"--W-A",["eg-105"],[]]
+["Giza_pyramid_complex","archaeology","archaeology-007","519bba48ba021308e418",105,5,2,"I-W-A",["eg-105"],[]]
 ["Gla","archaeology","archaeology-001","fe2a061ad9856b6d1dbf",106,5,3,"IPWD-",["gr-071"],[]]
 ["Glacial_erratic","geography","geography-006","1fe5630b516ea301a188",81,3,2,"----A",[],["short","placeGap"]]
 ["Glacial_period","era","era-004","f28b502730c35a88277c",108,3,2,"----A",[],["collision"]]

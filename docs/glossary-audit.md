@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**26 December 2026 · Folio 1.2283 · ongoing.** All 16,730 terms screened. **927 fully reviewed (5.541%)**, 139 blocked (0.831%) and 15,664 screened only (93.628%). Of the 15,803 unfinished terms, two investigations belong to archaeology 001, 105 to archaeology 002–005, 25 to archaeology 006 and seven to archaeology 007. No records remain in the research state.
+**27 December 2026 · Folio 1.2288 · ongoing.** All 16,730 terms screened. **935 fully reviewed (5.589%)**, 147 blocked (0.879%) and 15,648 screened only (93.533%). Of the 15,795 unfinished terms, two investigations belong to archaeology 001, 105 to archaeology 002–005, 25 to archaeology 006 and 15 to archaeology 007. No records remain in the research state.
 
 ## Resume here
 
@@ -8,7 +8,7 @@
 
 **Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
 
-**Archaeology 007 has 37 assignments.** Three complete, seven blocked and 27 screened only. Resume at Dra’ Abu el-Naga. Confirm the batch and read the permanent evidence before each review, including entries without flags.
+**Archaeology 007 has 37 assignments.** Eleven complete, 15 blocked and 11 screened only. Resume at **Gnyozdovo**. See the 27 December notes at the end. Confirm the batch and read the permanent evidence before each review, including entries without flags.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -40,32 +40,32 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2283 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2288 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,730 / 0 |
-| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,009 / 6,719 / 2 |
+| Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 10,014 / 6,714 / 2 |
 | Mean / minimum / maximum words | 100.5 / 39 / 125 | 100.5 / 48 / 125 | 100.6 / 48 / 125 |
-| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,621 |
-| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,083 / 0 |
-| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,485 / 12,245 |
-| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,922 / 13,808 |
-| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,856 / 0 / 1,066 |
-| Both image and window | 1,212 | 1,213 | 1,238 |
+| Two / three sentences | 3 / 16,680 | 2 / 16,675 | 1 / 15,605 |
+| Four / five / six sentences | 26 / 13 / 2 | 26 / 22 / 0 | 25 / 1,099 / 0 |
+| With / without picture | 3,854 / 12,870 | 3,860 / 12,865 | 4,493 / 12,237 |
+| With / without Atlas window | 2,941 / 13,783 | 2,942 / 13,783 | 2,915 / 13,815 |
+| Pins / pins only / windows only | 1,840 / 0 / 1,101 | 1,841 / 0 / 1,101 | 1,853 / 0 / 1,062 |
+| Both image and window | 1,212 | 1,213 | 1,239 |
 | No date / no aliases | 8,495 / 5,115 | 8,496 / 5,112 | 8,481 / 5,103 |
 | Fewer than three tags | 1 | 0 | 0 |
 | Zero sources / one source | 0 / 37 | 0 / 35 | 0 / 23 |
 | Possible missing sentence markers | 556 | 554 | 488 |
 | Malformed markers / out of range / unused works, by term | 0 / 0 / 1 | 0 / 0 / 1 | 0 / 0 / 0 |
 | Distinct terms matching answers | 12,166 | 12,167 | 12,172 |
-| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,248 / 1,948 |
+| No estimated mentions / one mention | 5,240 / 1,930 | 5,240 / 1,931 | 5,248 / 1,947 |
 
 Arbon was shortest. Yew is now shortest and Ramayana longest. The following counts are **review candidates**, often overlapping. Where no change is given, counts were unchanged.
 
-* **Citations.** 275 terms repeat a first URL, sometimes for different passages. 1,060 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 302 at or above the source threshold with open counts no higher than paid counts, and 101 with missing labels. The stricter end-of-note pattern flags 137. Investigate formatting and qualifying exceptions individually.
+* **Citations.** 274 terms repeat a first URL, sometimes for different passages. 1,059 need URL inspection for format, insecure links, home pages or known problematic hosts. 108 have more than half explicitly paywalled. The existing source audit separately flags 302 at or above the source threshold with open counts no higher than paid counts, and 101 with missing labels. The stricter end-of-note pattern flags 137. Investigate formatting and qualifying exceptions individually.
 * **Discovery.** Of 13,782 cards, 13,478 have a literal case-folded answer match, 304 lack one and 59 have competing claims. Investigate gr-076 “Linear B scribes” and gr-214 “Taras” before adding or redirecting terms. A match can still point to the wrong sense, as astro-080 did. The audit uses the app's primary names, aliases, plural and exact-case registration. Estimated mentions use token lookup in card backgrounds and glossary prose before contextual exclusions, may include nested words and miss explicit links, books and spelling transformations. 1,089 terms have neither an estimated mention nor an answer match. Verify in the reader before calling anything unreachable.
 * **Names.** 208 terms share a claimed surface, 215 lack a winning automatic surface, 19 have unusual alias forms and 222 overlap by folded title or Wikipedia target. Georgia and Luxembourg each have legitimate homonyms. No duplicate was established. Wikipedia tiles are suppressed for 2,253 terms. A further check flags 862 ledger entries for destination review, with possible overlap. A deliberate omission is valid.
 * **Classification and time.** 597 potentially dateable entries lack dates, 20 date strings need inspection, 502 paired terms have a possible year mismatch, and 682 had a different first tag from a paired card, now 683. Adding the death date to ru-505 cleared the year mismatch for Vladimir Lenin, who also gained his full birth name as an alias. These heuristics miss ancient dates and may compare an event with a lifespan. 145 have both geographic and excluding tags.
-* **Atlas and images.** 820 place candidates lacked a window, now 841, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
+* **Atlas and images.** 820 place candidates lacked a window, now 848, plus 805 group candidates. A tag alone cannot establish eligibility. No window failed the basic class or coordinate-range screen. Existing generation warnings include unresolved reviewed IDs for Aqua Marcia, Orchomenos and Thessaly. Investigate these alongside ambiguous card joins. Pictures have no missing alt fields or malformed HTTPS references, but Baton Rouge has incomplete metadata. 24 alt texts warranted review, now 20. Strong visual subjects without pictures went from 3,155 to 2,577 under a conservative first-tag test.
 
 ## Word range change · 25 December 2026
 
@@ -465,7 +465,7 @@ The register, sentence and source references, glossary and card splits, Wikipedi
 
 The glossary page passed 38 checks, images 50 with #1251, sources 77 on repeat, card timeline 55 and glossary Atlas windows 44 on repeat after an Olduvai close timeout. Atlas study still fails the “hills” search, which returns five mountain ranges. The [incoming workflow](https://github.com/Pokfus/folio/actions/runs/52012211523) passed the non-browser job but had browser and Atlas failures including 1942 ground pixels and frame dimensions. Inspect the [latest PR checks](https://github.com/Pokfus/folio/pull/1249/checks) before continuing.
 
-#### Continuation prompt
+#### Previous continuation prompt (superseded)
 
 > Continue from PR #1249 or its merge. Check concurrent changes and CI, then read AGENTS.md, CLAUDE.md and docs/glossary-audit.md. Run the register check and compare with 16,730 terms, 927 complete, 139 blocked, zero in research and 15,664 screened only. Objects 001–021 are complete. Keep the two archaeology 001 caves blocked until independent surveys resolve them. Read the 105 open investigations in archaeology 002–005 and the 25 in 006 before revisiting them. Hall of the Bulls is resolved. Continue archaeology 007 at Dra’ Abu el-Naga after checking the seven open investigations in that batch. Confirm later assignments against the live register. Preserve prior evidence and assignments. Review every term individually, including unflagged terms. Require five sentences, 100–120 rendered words, at least two verified works, a majority open and sentence-level citations. Verify media and rights, article destinations, related entries, card links, field locations and historical Atlas framing. Test both reader layouts. Inspect changes before regeneration. Validate and commit in small groups. Leave unresolved terms open and the PR unmerged.
 
@@ -484,3 +484,15 @@ All four investigations remain open. ASI’s museum locator identifies the museu
 **Epidaurus through Fertile Crescent, 1.2286.** Five individual reviews. Epidaurus and Erlitou remain blocked over chronology and location. Both Etruscan entries and Fertile Crescent are complete. Withdrew two single points inherited from multi-site areas. Checked named photographers, corrected the Erlitou credit, described the cup from tomb 856 and identified the 1486 Reger edition. Updated the matching images on cnh-063, rm-040 and wh-115.
 
 **Gaya Tumuli through Giza West Field, 1.2287.** Withdrew the single Gaya point. Check ko-193’s date range and eg-152’s use of the town names at Gebelein. Schild’s GPS observation on p. 117 confirms the hill at Gebel Ramlah within four metres of the registry. The point does not locate a particular burial. Compared both Giza fields with the excavation plans and the satellite view. Gebel Ramlah and both fields are complete. All five entries passed the desktop and phone reader checks.
+
+**Giza pyramid complex, 1.2288.** The Egyptian ministry distinguishes the death of Menkaure from the completion of his complex. Keep eg-105’s endpoint open until construction phases can be separated. Checked the temple east of Khafre’s pyramid, Harvard’s account and the Met record for Bonfils’s photograph. The glossary uses the date of the Great Pyramid alone.
+
+### Handover · 27 December 2026
+
+[PR #1249](https://github.com/Pokfus/folio/pull/1249) merged at `55d1411ec`. The initial check matched all reported figures. [Main CI](https://github.com/Pokfus/folio/actions/runs/52027237996) passed the non-browser job but failed both Atlas jobs and all seven browser shards before this work. Check [draft #1252](https://github.com/Pokfus/folio/pull/1252/checks) independently. A failing shard alone cannot identify a regression. Local Atlas study had 146 passes and the inherited “hills” failure. Name matches occupy the first five results with mountain ranges, ahead of the kind matches. No changes to search or its ranking here. The registry suite passed 161 checks.
+
+Tested the 20 touched terms at 1280 light and 390 dark with downloaded image responses. Checked keyboard access, opening and scrolling, links, citations, enlargement and credits where present, and controls on retained maps. These checks do not measure remote image availability on a visitor’s network. Glossary page, image and citation suites passed 38, 50 and 77 checks respectively.
+
+#### Continuation prompt
+
+> Continue from draft #1252, Folio 1.2288. Check main, concurrent work and CI, then AGENTS.md, CLAUDE.md and this handover. Verify 16,730 terms, 935 complete, 147 blocked, none in research and 15,648 screened only. Read each record, its history and issues before new investigation. Revisit the four survey cases above only with new evidence. Preserve the Hall of the Bulls decision and both cave blocks. Continue archaeology 007 at Gnyozdovo, then Gona, Ethiopia and Great Basin peoples. Confirm the live assignments through Heraion of Argos and into 008. Include every unflagged term. Follow the workflow above with exactly five sentences, 100–120 rendered words, sentence citations, two independently verified works or more and a majority open. Check both reader layouts, rights, geography, historical layers, dates and cards. Preserve assignments and prior evidence. Leave unresolved terms open and the PR unmerged.

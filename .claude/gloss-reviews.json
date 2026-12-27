@@ -32594,5 +32594,32 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok"
+  },
+  "Giza_pyramid_complex": {
+    "reviewedOn": "2026-12-27",
+    "status": "blocked",
+    "notes": "Compared all three names and Giza East and West Fields, Khufu and the Great Pyramid. Egypt’s Giza Plateau overview gives the two temples, dock, causeway and family sequence. Harvard’s Introduction to Giza places the Great Pyramid around 2550 BCE, includes the Sphinx in Khafre’s complex and notes the continued cemetery growth. Esri 16/27043/38435 at (151,147) shows the temple immediately east of Khafre’s pyramid, inside the group. Retained the undated view near eg-105’s centre, without attributing the later graves to one reign. Verified Bonfils’s albumen print, two figures, Sphinx and two pyramids against the Met public-domain record 1976.561.2. Added the photographer to the glossary credit. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. Checked the undated view, relief and recentring, plus desktop zoom.",
+    "digest": "519bba48ba021308e418",
+    "cardDigest": "dc11f26ca6f5c921f4df",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "ok",
+    "windowChange": "kept",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "blocked",
+    "related": "ok",
+    "issues": [
+      "Check the scope of the c. 2504 BCE construction endpoint on eg-105. The ministry’s Pyramid Complex of Menkaure account gives his reign as c. 2532–2503 BCE and says he died before completion. Distinguish the pyramid from the subsequent finishing of the temples."
+    ]
   }
 }
