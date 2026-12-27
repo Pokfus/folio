@@ -16910,7 +16910,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sibudu_Cave": "occupied c. 77,000 – 38,000 BP",
 "Border_Cave": "Bedding at least 200,000 years old",
 "Klasies_River_Caves": "occupied at least 110,000 years ago",
-"Pinnacle_Point": "occupied c. 170,000 – 40,000 BP",
+"Pinnacle_Point": "early occupation c. 165,000 BP",
 "Madjedbebe": "occupation possibly as early as 65,000 years ago",
 "Lake_Mungo_remains": "buried c. 40,000 years ago",
 "Settlement_of_the_Americas": "founding split c. 36,000 – 24,000 BP",
@@ -17062,7 +17062,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Phoenician_alphabet": "c. 1000 BCE",
 "Dipylon_inscription": "c. 740 BCE",
 "Nestor's_Cup": "c. 730 BCE",
-"Pithekoussai": "c. 760–750 BCE onwards",
+"Pithekoussai": "from the mid-8th century BCE",
 "Al_Mina": "c. 800 BCE onwards",
 "Cypriot_syllabary": "c. 800 – 300 BCE",
 "Polycrates": "ruled c. 540 – 522 BCE",
@@ -26069,7 +26069,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Babylonian_captivity": ["Babylonian exile"],
 "Ancient_Israel_and_Judah": ["Israel and Judah"],
 "Hebrew_Bible": ["Tanakh"],
-"Phoenicia": ["Phoenician"],
 "Carthage": ["Carthaginian","founding of Carthage"],
 "Urartu": ["Urartian"],
 "Medes": ["Mede","Median","Media"],
@@ -36624,7 +36623,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hatnub": ["Hatnoub"],
 "Hohle_Fels": ["Hohler Fels"],
 "Minoan_Kythera": ["Minoan Kythira","Minoan Cythera"],
-"Palaikastro": ["Roussolakkos","Rousolakkos"]
+"Palaikastro": ["Roussolakkos","Rousolakkos"],
+"Phylakopi": ["Phylakopi on Melos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -38659,7 +38659,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Israel_and_Judah": ["state","history","archaeology","iron age","israel"],
 "Hebrew_Bible": ["text","history","religion","literature","israel"],
 "Judaism": ["religion","practice","history","israel"],
-"Phoenicia": ["place","state","history","archaeology","iron age"],
+"Phoenicia": ["place","geography","history","archaeology","iron age"],
 "Carthage": ["place","city","history","archaeology","iron age"],
 "Urartu": ["state","place","history","archaeology","iron age"],
 "Medes": ["people","state","history","politics","iron age","iran"],

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2311 · ongoing.** All 16,730 terms screened. **1,003 complete (5.995%)**, 163 blocked (0.974%) and 15,564 screened only (93.030%). None in research.
+**27 December 2026 · Folio 1.2312 · ongoing.** All 16,730 terms screened. **1,005 complete (6.007%)**, 167 blocked (0.998%) and 15,558 screened only (92.995%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 010 at Philae**, then Phoenicia, Phylakopi, Pinnacle Point, Pithekoussai. The live batch has 0 complete, 0 blocked and 37 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 010 at Poverty Point**, then Pseira, Pueblo Grande Ruin and Irrigation Sites, Pungnaptoseong, Qafzeh Cave. The live batch has 2 complete, 4 blocked and 31 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -566,3 +566,5 @@ The 1955 Wadi Halfa sheet NF 36-9 places the DARMC point near the Gemai ferry. S
 **1.2311 · all 37 archaeology-009 assignments individually reviewed.** 29 complete and eight blocked. Completed the Palace of Nestor, Palaikastro, Peloponnese and Petras. Palatine Hill needs the card height datum and hut chronology, Panlongcheng a shoreline tie and Perachora the final phase of the sanctuary and cult epithet. The Perachora village photograph and pin were replaced. The new palace, Roussolakkos and sanctuary rows use the archaeological titles and P625. Verified the three intended locator edits on gr-068, gr-040 and gr-166. The broad Pylos alias also linked to the classical battle and has been narrowed. Keep the modern town in the registry.
 
 The register showed the seven expected changes and one stale paired review, Palaikastro Kouros. Rechecked the British School project, Whittaker, the image and both reader sizes. The object text is unchanged and its previous evidence is in history. Regenerated the dates and registry after the additive migration and checked zero audit drift. The 37 assignments in archaeology-010 start with Philae.
+
+**1.2312 · archaeology-010.** Phylakopi and Pinnacle Point complete. South Africa’s nomination, executive summary p. iii and map 7, locates the complex at Pinnacle Point. Philae now shows the relocated temples on Agilkia and Pithekoussai the settlement on Ischia. Updated both card locators as well. Check the detailed card dates for both. Phoenicia still needs alias and chronology work and Pločnik needs the full excavation context and a survey tie. Both windows were removed. All six checked at both sizes, six expected changes before generation and zero after.

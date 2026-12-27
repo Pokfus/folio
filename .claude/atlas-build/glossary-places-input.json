@@ -286,6 +286,18 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Philae": {
+"at": [32.884198, 24.025521],
+"source": "https://egymonuments.gov.eg/archaeological-sites/philae/"
+},
+"Pinnacle_Point": {
+"at": [22.089444, -34.2075],
+"source": "https://whc.unesco.org/document/199122"
+},
+"Pithekoussai": {
+"at": [13.8820005, 40.7580256],
+"source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz"
+},
 "Monte_Testaccio": {
 "at": [12.475516, 41.875954],
 "source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz"
@@ -328,6 +340,11 @@
 }
 },
 "noCardLocations": {
+"Philae": "Use the ministry’s marker on Agilkia for the relocated temples.",
+"Phoenicia": "Tyre is one city of a region of independent cities.",
+"Pinnacle_Point": "The nomination gives the centre of component 002. Q1814354 is classed as a mountain.",
+"Pithekoussai": "Prefer the published Pleiades settlement point over an inland or island centre.",
+"Pločnik_(archaeological_site)": "Distinguish the archaeological park buildings from the settlement limits on a survey.",
 "Panlongcheng": "Register the citadel plan before using the cnh-090 shoreline position.",
 "Old_Temple_of_Athena": "gr-317 marks Athens. The city point is north of the Acropolis foundations.",
 "Nazlet_Khater": "The village edge cannot stand for the burial and mining sites without a registered terrace plan.",
@@ -946,9 +963,7 @@
 "Phylakopi": "pl:q1447360",
 "Picuris_Pueblo,_New_Mexico": "pl:q2092506",
 "Pine_Ridge_Indian_Reservation": "pl:q1929568",
-"Pinnacle_Point": "pl:q1814354",
 "Pisa": "pl:q13375",
-"Pločnik_(archaeological_site)": "pl:q12757361",
 "Podgorica": "city:1159149511",
 "Polish_Corridor": "pl:q156654",
 "Polotsk": "pl:q200797",

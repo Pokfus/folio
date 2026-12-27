@@ -25,6 +25,8 @@ For Monte Testaccio use the representative point of Pleiades 375710890 (CSV exte
 
 The palace on Englianos, the Minoan town at Roussolakkos and the Heraion at Perachora use Q2047396, Q3443476 and Q2070087 respectively. Check the site names on gr-068, gr-040 and gr-166. Use `migrate-places.js --keep-existing` to preserve old rows and regenerate place dates before the final places build.
 
+For Philae the ministry gives a WGS84 position on Agilkia for the relocated temples. For Pinnacle Point use the published centre of component 002, inside the boundary on the nomination’s map 7. Pithekoussai uses Pleiades 433026, the settlement, distinct from 432648, the island. These are coordinate windows.
+
 **The pieces.**
 
 * `atlas/data/glossary-places.js` is **format 2**: `ids` (the pin, as before, now 781 terms) and `windows` — per term
