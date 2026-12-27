@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69ae3ff86a461f3c","counts":{"terms":1851,"points":1615,"countries":236,"windows":2912,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"b8086c6ec6beb29e","counts":{"terms":1850,"points":1614,"countries":236,"windows":2910,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -593,7 +593,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69ae3ff86a461f3c","counts":
 "Harrisburg":"city:1159147469",
 "Hartford":"city:1159146255",
 "Haryana":"adm1:ind:in-hr",
-"Hatnub":"pl:q922009",
 "Hattusa":"pl:q181007",
 "Havana":"city:1159151347",
 "Hawaii":"adm1:usa:us-hi",
@@ -2753,7 +2752,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69ae3ff86a461f3c","counts":
 "Harrisburg":[-76.885,40.274,"town",0,0,0],
 "Hartford":[-72.682,41.772,"town",0,0,0],
 "Haryana":[76.281,29.132,"admin1","adm1:ind:in-hr",0,20.99,74.459,27.671,77.588,30.934],
-"Hatnub":[31,27.55,"site",0,0,0],
 "Hattusa":[34.615,40.02,"site",0,0,0],
 "Havana":[-82.366,23.134,"capital",0,0,0],
 "Hawaii":[-157.999,21.492,"admin1","adm1:usa:us-hi",0,3.18,-178.304,18.906,-154.814,28.402],
@@ -2764,7 +2762,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69ae3ff86a461f3c","counts":
 "Heian-kyō":[135.748,35.032,"city",0,0,0],
 "Heijō-kyō":[135.795,34.691,"coord",0,0,0],
 "Heilongjiang":[127.97,46.845,"admin1","adm1:chn:cn-hl",0,6.76,121.167,43.433,134.773,53.569],
-"Heit_el-Ghurab":[31.133,29.976,"coord",0,0,0],
 "Heliopolis_(ancient_Egypt)":[31.308,30.129,"coord",0,0,0],
 "Hellenion":[30.617,30.9,"site",0,0,0],
 "Henan":[113.484,33.906,"admin1","adm1:chn:cn-ha",0,13.07,110.329,31.395,116.641,36.365],

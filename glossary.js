@@ -18101,7 +18101,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Constantinople": "330 – 1453 CE",
 "Justinian_I": "r. 527 – 565 CE",
 "Corpus_Juris_Civilis": "528 – 534 CE",
-"Hagia_Sophia": "532 – 537 CE",
+"Hagia_Sophia": "present building begun in 532 CE",
 "Theodora_(wife_of_Justinian_I)": "527 – 548 CE",
 "Plague_of_Justinian": "541 – 750 CE",
 "Greek_fire": "7th – 12th century CE",
@@ -24983,7 +24983,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aguada_Fénix": "c. 1050–700 BCE",
 "Bucephalus": "died 326 BCE",
 "Dhaba_(archaeological_site)": "tools from c. 80,000 years ago",
-"Dodona": "lead inscriptions c. 550 – 167 BCE"
+"Dodona": "lead inscriptions c. 550 – 167 BCE",
+"Hampi": "imperial capital 14th century – 1565 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36616,7 +36617,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Aguada_Fénix": ["Aguada Fenix"],
 "Cassava": ["manioc","yuca","Manihot esculenta"],
 "Bucephalus": ["Bucephalas","Boukephalas"],
-"Ankh": ["ankhs","ankh sign"]
+"Ankh": ["ankhs","ankh sign"],
+"Hatnub": ["Hatnoub"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
