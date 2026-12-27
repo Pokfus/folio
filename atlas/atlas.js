@@ -3267,13 +3267,19 @@
       // the name that IS the query first, then by kind (a country before a town, a sea before a river), then by rank within the kind
       const score = (r) => (r.key === k ? 0 : 100) + (KIND_ORDER[r.kind] == null ? 5 : KIND_ORDER[r.kind]) * 10 + Math.min(9, r.rank);
       const by = (a, b) => score(a) - score(b) || (a.name < b.name ? -1 : 1);
-      results = pre.sort(by).concat(sub.sort(by)).slice(0, 10);
-      // a query that names a KIND adds the places of that kind after the name matches — the ones the cards are about first
+      const names = pre.sort(by).concat(sub.sort(by));
+      results = names.slice(0, 10);
+      // Keep exact names first. For a kind query, share the list with actual examples:
+      // a dozen ranges named "... Hills" used to leave no room for a single hill.
       const w = KIND_WORDS.get(k);
-      if (w && results.length < 10) {
-        const seen = new Set(results.map((r) => r.id)), nCards = (r) => (ST.idx && ST.idx.cardsOfPlace && (ST.idx.cardsOfPlace.get(r.id) || []).length) || 0;
-        const more = rows.filter((r) => !seen.has(r.id) && kindHit(r, w)).sort((a, b) => nCards(b) - nCards(a) || (a.name < b.name ? -1 : 1));
-        results = results.concat(more.slice(0, 10 - results.length));
+      if (w) {
+        const exact = names.filter((r) => r.key === k || r.akeys.includes(k));
+        const seen = new Set(exact.map((r) => r.id));
+        const nCards = (r) => (ST.idx && ST.idx.cardsOfPlace && (ST.idx.cardsOfPlace.get(r.id) || []).length) || 0;
+        const examples = rows.filter((r) => kindHit(r, w) && !seen.has(r.id)).sort((a, b) => nCards(b) - nCards(a) || a.name.localeCompare(b.name));
+        const first = examples.slice(0, 5);
+        for (const r of first) seen.add(r.id);
+        results = exact.concat(first, names.filter((r) => !seen.has(r.id) && !kindHit(r, w)), examples.slice(5)).slice(0, 10);
       }
       active = results.length ? 0 : -1;
       resultsUl.innerHTML = results.map((r, i) => { const w2 = r.within ? G.byId.get(r.within) : null; const span = r.indexed && r.span ? fmtYear(r.span[0]) + " – " + fmtYear(r.span[1]) : ""; return `<li role="option" id="atlas2-opt-${i}" data-i="${i}"${i === active ? ' aria-selected="true" class="active"' : ""}><span class="atlas2-res-name">${escText(r.name)}</span><span class="atlas2-chip">${escText(KIND_LABEL[r.kind] || r.kind)}</span>${w2 ? `<span class="atlas2-res-in">${escText(w2.name)}</span>` : r.indexed && r.within ? `<span class="atlas2-res-in">${escText((PX.rows.find((x) => x.id === r.within) || {}).name || "")}</span>` : ""}${span ? `<span class="atlas2-res-yrs">${escText(span)}</span>` : ""}</li>`; }).join("");

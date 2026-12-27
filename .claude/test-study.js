@@ -263,6 +263,19 @@ console.log("\n9) the glossary's \"show on the Atlas\" table\n");
   check("a reviewed exclusion skips only the town fallback and records why", !joins.coords.Tomb &&
     joins.left.some(l => l.slug === "Tomb" && l.why === "town only") && joins.coords.Town?.join() === "1,2");
   check("a named site still wins over an excluded card coordinate", joins.ids.Palace === "pl:q1");
+  const cited = {}, source = "https://example.org/plan", at = [1.123456, 2.123456];
+  const applyPoint = (target, point, kind, note) =>
+    G.addCitedWindows(target, { Cave: { at: point, source } }, { Cave: [kind] }, { Cave: [note] });
+  const note = source + ". [Open access]";
+  applyPoint(cited, at, "place", note);
+  check("a site's own citation can supply a precise coordinate window without a pin",
+    cited.Cave.join() === "1.123456,2.123456,coord,0,0,0");
+  for (const [reason, args] of [["missing reference", [{}, at, "place", "other"]], ["not a place", [{}, at, "object", note]],
+    ["bad coordinates", [{}, [2, 91], "place", note]], ["existing join", [cited, at, "place", note]]]) {
+    let rejected = false;
+    try { applyPoint(...args); } catch (e) { rejected = /cited|citation/.test(e.message); }
+    check("a cited window refuses a " + reason, rejected);
+  }
   const T = G.tableOf({ points: { Lascaux: [1, 2], Alaska: [3, 4], Gone: [5, 6] }, countries: { France: "France", Twin: "Twin", Nowhere: "Nowhere" }, resolved: { Lascaux: "pl:q1", Gone: "pl:q999" }, reg, fold });
   check("a point resolves through the spec, a country through its one gazetteer row", T.ids.Lascaux === "pl:q1" && T.ids.France === "adm0:fra");
   check("an unresolved point, a stale id, a two-row name and an unknown country are left out and say why — nothing guessed", !T.ids.Alaska && !T.ids.Gone && !T.ids.Twin && !T.ids.Nowhere && T.left.length === 4 && T.left.every((l) => l.why), T.left.map((l) => l.slug).join(","));
