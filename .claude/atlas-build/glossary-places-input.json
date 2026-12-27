@@ -286,6 +286,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Markiani": {
+"at": [25.8478, 36.7914],
+"source": "https://topostext.org/place/368258XMar"
+},
 "Maadi": {
 "at": [31.276221, 29.966796],
 "source": "https://pleiades.stoa.org/places/718296310/json"
@@ -802,7 +806,6 @@
 "Maricopa_County,_Arizona": "pl:q58691",
 "Mariehamn": "pl:q48329",
 "Marigot,_Saint_Martin": "pl:q200605",
-"Markiani": "pl:q23586169",
 "Maseru": "city:1159150831",
 "Matsue": "city:1159141025",
 "Matsuyama": "city:1159147127",

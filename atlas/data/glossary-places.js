@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7791c7846204b5d6","counts":{"terms":1844,"points":1608,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ea527eb0027b256c","counts":{"terms":1843,"points":1607,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -959,7 +959,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7791c7846204b5d6","counts":
 "Maricopa_County,_Arizona":"pl:q58691",
 "Mariehamn":"pl:q48329",
 "Marigot,_Saint_Martin":"pl:q200605",
-"Markiani":"pl:q23586169",
 "Marshall_Islands":"adm0:mhl",
 "Maryland":"adm1:usa:us-md",
 "Masada":"pl:q186312",
@@ -3342,7 +3341,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7791c7846204b5d6","counts":
 "Maricopa_County,_Arizona":[-112.476,33.514,"region",0,0,0],
 "Mariehamn":[19.944,60.099,"town",0,0,0],
 "Marigot,_Saint_Martin":[-63.085,18.067,"town",0,0,0],
-"Markiani":[25.788,36.8,"site",0,0,0],
+"Markiani":[25.8478,36.7914,"coord",0,0,0],
 "Marshall_Islands":[169.64,5.88,"country","adm0:mhl",0,10.38,166.84,4.57,171.76,11.17],
 "Maryland":[-77.045,39.387,"admin1","adm1:usa:us-md",0,19.79,-79.488,37.931,-75.044,39.722],
 "Masada":[35.354,31.316,"site",0,0,0],
