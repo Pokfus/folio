@@ -21800,7 +21800,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings. Follow-up. Tried the ASI monument index https://asi.nic.in/pages/Monuments and its linked Culture Ministry NCoG service as a separate route to spatial records. The index did not supply an archaeological boundary overlay and the linked service returned 503. No additional control for the western brick circle or the museum reconstruction.",
+    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings. Follow-up. Tried the ASI monument index https://asi.nic.in/pages/Monuments and its linked Culture Ministry NCoG service as a separate route to spatial records. The index did not supply an archaeological boundary overlay and the linked service returned 503. No additional control for the western brick circle or the museum reconstruction. Follow-up. Compared the Commons records Amaravathi Sthupa 02.JPG (ruins), Amaravati stupa. Model. Amaravati.JPG (model) and Buddhist Chakras at ASI Museum, Amaravathi.jpg. They distinguish subjects, but the file records do not supply a surveyed museum-to-drum baseline. Do not infer the drum centre from a museum object.",
     "issues": [
       "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
     ],
@@ -21990,6 +21990,33 @@
         "cards": "ok",
         "related": "ok",
         "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings.",
+        "issues": [
+          "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "d387d6a413cddbd1fceb",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings. Follow-up. Tried the ASI monument index https://asi.nic.in/pages/Monuments and its linked Culture Ministry NCoG service as a separate route to spatial records. The index did not supply an archaeological boundary overlay and the linked service returned 503. No additional control for the western brick circle or the museum reconstruction.",
         "issues": [
           "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
         ]
@@ -22779,7 +22806,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button. Follow-up. Verified the specific tool photographs in Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785 fig. 1a–d. The caption credits Sonia Harmand for two cores and two flakes including LOM3-2012-H18-1. The manuscript reserves rights and the separate Esri licence concerns the basemap. No reuse grant for those photographs established.",
+    "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button. Follow-up. Verified the specific tool photographs in Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785 fig. 1a–d. The caption credits Sonia Harmand for two cores and two flakes including LOM3-2012-H18-1. The manuscript reserves rights and the separate Esri licence concerns the basemap. No reuse grant for those photographs established. Follow-up. The field account https://www.turkanabasin.org/2018/08/a-journey-to-lomekwi-part-one/ explicitly places two other trenches a few hundred metres away. Do not treat all trench pictures as the discovery site. The institute reserves rights except where stated. Neither this account nor its 2022 exhibition notice establishes a reusable excavation photograph and a surveyed tie.",
     "issues": [
       "Obtain published survey control for the site and individual reproduction rights for a tool or excavation image. Do not reuse the fossil map as a trench view."
     ],
@@ -22888,6 +22915,33 @@
         "cards": "na",
         "related": "ok",
         "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
+        "issues": [
+          "Obtain published survey control for the site and individual reproduction rights for a tool or excavation image. Do not reuse the fossil map as a trench view."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "4dcf86aa8eb6c6c118ef",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button. Follow-up. Verified the specific tool photographs in Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785 fig. 1a–d. The caption credits Sonia Harmand for two cores and two flakes including LOM3-2012-H18-1. The manuscript reserves rights and the separate Esri licence concerns the basemap. No reuse grant for those photographs established.",
         "issues": [
           "Obtain published survey control for the site and individual reproduction rights for a tool or excavation image. Do not reuse the fossil map as a trench view."
         ]
@@ -33725,9 +33779,38 @@
     "aliases": "ok",
     "cards": "blocked",
     "related": "ok",
-    "notes": "Broneer 1966 fig. 1 and masonry descriptions support discontinuous runs, rubble filling and four north towers on one stretch. The 1968 addendum pp. 30–31 dates pottery to the IIIB/IIIC transition. Compared Loader vol. 1 §9.1.5 directly. Even the two thick sections may differ in date and purpose. Qualified the date chip and kept gr-101’s disputed interpretation explicit. Kept the Cyclopean aliases and suppression of the unrelated later Hexamilion. Inspected Fremantleboy’s CC BY 2.5 map and corrected its scope and credit. It shows modern roads and gulfs. Withdrew the gr-101 join at 22.988 E 37.941 N. Esri World Imagery 16/25292/36952 shows fields and offers no tie to an excavated stretch. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "notes": "Broneer 1966 fig. 1 and masonry descriptions support discontinuous runs, rubble filling and four north towers on one stretch. The 1968 addendum pp. 30–31 dates pottery to the IIIB/IIIC transition. Compared Loader vol. 1 §9.1.5 directly. Even the two thick sections may differ in date and purpose. Qualified the date chip and kept gr-101’s disputed interpretation explicit. Kept the Cyclopean aliases and suppression of the unrelated later Hexamilion. Inspected Fremantleboy’s CC BY 2.5 map and corrected its scope and credit. It shows modern roads and gulfs. Withdrew the gr-101 join at 22.988 E 37.941 N. Esri World Imagery 16/25292/36952 shows fields and offers no tie to an excavated stretch. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. The 1968 addendum pp. 29–32, figs. 2–3 revises the 1966 line at Poseidon. Use the revised Fig. 3, not the conjectured return past the theatre. At 760 px wide north up, read temple (268,339), bridge (510,304), gully mouth (526,405) and Sk (505,394). On Esri z16 from x36952 y25296, a 5 × 5 mosaic resized to 800 px gives roughly (195,421), (680,313), (718,516). Two-point similarity transforms from temple and bridge versus temple and mouth place Sk about 27 m apart, more than the preserved 17 m face. Checked the temple and coastal gully at z18. Need the Skepheris lot plan or the 1958 trench drawings cited on p. 347 n. 7 for a finer tie. Pleiades 570316 is the sanctuary area. Retain the block and the distinction from the Hexamilion.",
     "issues": [
       "Register the excavated stretches in Broneer fig. 1 against modern survey control before placing gr-101 or restoring a glossary point."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "f56d3cd6157cd0d93bd9",
+        "cardDigest": "889a227003062263b174",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Broneer 1966 fig. 1 and masonry descriptions support discontinuous runs, rubble filling and four north towers on one stretch. The 1968 addendum pp. 30–31 dates pottery to the IIIB/IIIC transition. Compared Loader vol. 1 §9.1.5 directly. Even the two thick sections may differ in date and purpose. Qualified the date chip and kept gr-101’s disputed interpretation explicit. Kept the Cyclopean aliases and suppression of the unrelated later Hexamilion. Inspected Fremantleboy’s CC BY 2.5 map and corrected its scope and credit. It shows modern roads and gulfs. Withdrew the gr-101 join at 22.988 E 37.941 N. Esri World Imagery 16/25292/36952 shows fields and offers no tie to an excavated stretch. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+        "issues": [
+          "Register the excavated stretches in Broneer fig. 1 against modern survey control before placing gr-101 or restoring a glossary point."
+        ]
+      }
     ]
   },
   "Itazuke_Site": {
@@ -33802,9 +33885,38 @@
     "aliases": "ok",
     "cards": "blocked",
     "related": "ok",
-    "notes": "Read the Max Planck copies of the full 2017 Nature papers. Hublin reports the 1961 find and morphology. Richter table 1 and Methods give the layer 7 weighted thermoluminescence age, 315 ± 34 ka at one sigma. It is an estimate based on heated flint, not a direct date on each skull. Compared the faunal summary and Neubauer et al. on endocasts. Retained wh-043’s rounded date. Jonathan Chen’s CC BY-SA 4.0 photograph shows a Smithsonian cast. Withdrew the wh-043 join, also the point on English Wikipedia. Esri 18/106579/124611 at 31.855 N 8.8725 W shows cultivated plots. The alternative OSM N12385552141 at 31.89409 N 8.86483 W lies over 4 km away. Richter figs. 1–2 show section and layer relations but do not fix either candidate. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "notes": "Read the Max Planck copies of the full 2017 Nature papers. Hublin reports the 1961 find and morphology. Richter table 1 and Methods give the layer 7 weighted thermoluminescence age, 315 ± 34 ka at one sigma. It is an estimate based on heated flint, not a direct date on each skull. Compared the faunal summary and Neubauer et al. on endocasts. Retained wh-043’s rounded date. Jonathan Chen’s CC BY-SA 4.0 photograph shows a Smithsonian cast. Withdrew the wh-043 join, also the point on English Wikipedia. Esri 18/106579/124611 at 31.855 N 8.8725 W shows cultivated plots. The alternative OSM N12385552141 at 31.89409 N 8.86483 W lies over 4 km away. Richter figs. 1–2 show section and layer relations but do not fix either candidate. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. The camera tag on https://commons.wikimedia.org/wiki/File:Jean-Jacques_Hublin_at_Jebel_Irhoud.jpg matches the 2024 OSM node to five decimals. The 2026 Commons upload postdates https://www.openstreetmap.org/changeset/159761314 which lists Mapbox Satellite. The displayed EXIF has a camera date in 2007 but no independent GPS fix for the exposure. Esri z17 from x62307 y53271 shows the terraced cut and buildings. A camera tag is insufficient to identify the excavated section.",
     "issues": [
       "Obtain survey control for the excavated quarry face before reusing the wh-043 locator."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "7817de7861b2fcb7e9f8",
+        "cardDigest": "4c3010d671f440af1d2f",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Read the Max Planck copies of the full 2017 Nature papers. Hublin reports the 1961 find and morphology. Richter table 1 and Methods give the layer 7 weighted thermoluminescence age, 315 ± 34 ka at one sigma. It is an estimate based on heated flint, not a direct date on each skull. Compared the faunal summary and Neubauer et al. on endocasts. Retained wh-043’s rounded date. Jonathan Chen’s CC BY-SA 4.0 photograph shows a Smithsonian cast. Withdrew the wh-043 join, also the point on English Wikipedia. Esri 18/106579/124611 at 31.855 N 8.8725 W shows cultivated plots. The alternative OSM N12385552141 at 31.89409 N 8.86483 W lies over 4 km away. Richter figs. 1–2 show section and layer relations but do not fix either candidate. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+        "issues": [
+          "Obtain survey control for the excavated quarry face before reusing the wh-043 locator."
+        ]
+      }
     ]
   },
   "Jiahu": {
@@ -33829,9 +33941,38 @@
     "aliases": "ok",
     "cards": "blocked",
     "related": "ok",
-    "notes": "Zhang and Cui give the three phases, house and kiln counts, incised signs, graves and crane ulna. McGovern et al. analysed residues from 16 vessels and allow multiple fruit identifications. Brookhaven BNL-68022 identifies the tested flute M282:20. Distinguished the Kcx36 shell in the Henan Museum from the Windmemories flute on cnh-044. Both are CC BY-SA 4.0 photographs. The report gives 33°36′ N 113°40′ E to whole minutes only. Neither those figures nor its five excavation areas identify the surface point. Esri 16/26264/53459 shows settlement and fields. Withdrew Q1688860 at 113.661 E 33.614 N, about 570 m west of cnh-044 and too far to assume the same 5.5 ha site. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "notes": "Zhang and Cui give the three phases, house and kiln counts, incised signs, graves and crane ulna. McGovern et al. analysed residues from 16 vessels and allow multiple fruit identifications. Brookhaven BNL-68022 identifies the tested flute M282:20. Distinguished the Kcx36 shell in the Henan Museum from the Windmemories flute on cnh-044. Both are CC BY-SA 4.0 photographs. The report gives 33°36′ N 113°40′ E to whole minutes only. Neither those figures nor its five excavation areas identify the surface point. Esri 16/26264/53459 shows settlement and fields. Withdrew Q1688860 at 113.661 E 33.614 N, about 570 m west of cnh-044 and too far to assume the same 5.5 ha site. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. Checked Zhang and Cui p. 199 fig. 10.2 against Esri World Imagery z17, 3 × 3 from x106918 y52527, about 0.995 m/px. At 550 px wide the west candidate falls in the village near x130 y233 and the east in fields near x530 y313. The plan’s 25 m scale, modern buildings and long row of eastern squares provide relative distances. The visible rectangular features by the village edge lack a secure trench identifier. Do not equate field edges with excavation limits.",
     "issues": [
       "Register the excavation plan in fig. 10.2 to surveyed field boundaries and reconcile the cnh-044 locator with Q1688860."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "7f713801f3686343faf9",
+        "cardDigest": "011e076cf7353b696b0a",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Zhang and Cui give the three phases, house and kiln counts, incised signs, graves and crane ulna. McGovern et al. analysed residues from 16 vessels and allow multiple fruit identifications. Brookhaven BNL-68022 identifies the tested flute M282:20. Distinguished the Kcx36 shell in the Henan Museum from the Windmemories flute on cnh-044. Both are CC BY-SA 4.0 photographs. The report gives 33°36′ N 113°40′ E to whole minutes only. Neither those figures nor its five excavation areas identify the surface point. Esri 16/26264/53459 shows settlement and fields. Withdrew Q1688860 at 113.661 E 33.614 N, about 570 m west of cnh-044 and too far to assume the same 5.5 ha site. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+        "issues": [
+          "Register the excavation plan in fig. 10.2 to surveyed field boundaries and reconcile the cnh-044 locator with Q1688860."
+        ]
+      }
     ]
   },
   "Kamŭnsa": {
@@ -34281,7 +34422,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. Rechecked Britannica on gradient and seasonal floods, O and Kim on inland routes, Panshan on the 1861 breach, 1894 dredging and 1958 closure at Liujianfang, and IKCEST on the Daliao. Checked both ko-050 and gc-834, VLE on the length convention and the Panjin photograph and licence. Inspected AMS L542 at https://maps.lib.utexas.edu/maps/ams/manchuria/txu-oclc-6614368-nk51-8.jpg and NK 51-11 (same series). The latter labels the winding Yingkou channel Liao. The released Natural Earth Liao ends at 122.156261 E, 40.701606 N on that old approach. Xiliao ends where Liao begins at 123.55 E, 43.48 N in rivers.js. Retained Xiliao and the first six upper Liao vertices. For gc-834 traced the modern reach on the EC JRC/Google Global Surface Water v1.4 occurrence grid https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_120E_50Nv1_4_2021.tif (1984–2021, WGS84, 0.00025 degrees per pixel). Sampled 57 water pixels through Panjin, ending on the estuary at 121.80813 E, 40.89213 N. Used a pixel on the main stem for focus. This is a generalised study line, not survey-grade bank geometry. Removed the fixed zoom, tested question, reveal, relief and home with the bay in view at 1280 light and 390 dark. Repeated the glossary checks including image and citations in both layouts. The blue background hydrography and full Atlas still include the older trace. Keep the glossary join suppressed.",
+    "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. Rechecked Britannica on gradient and seasonal floods, O and Kim on inland routes, Panshan on the 1861 breach, 1894 dredging and 1958 closure at Liujianfang, and IKCEST on the Daliao. Checked both ko-050 and gc-834, VLE on the length convention and the Panjin photograph and licence. Inspected AMS L542 at https://maps.lib.utexas.edu/maps/ams/manchuria/txu-oclc-6614368-nk51-8.jpg and NK 51-11 (same series). The latter labels the winding Yingkou channel Liao. The released Natural Earth Liao ends at 122.156261 E, 40.701606 N on that old approach. Xiliao ends where Liao begins at 123.55 E, 43.48 N in rivers.js. Retained Xiliao and the first six upper Liao vertices. For gc-834 traced the modern reach on the EC JRC/Google Global Surface Water v1.4 occurrence grid https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_120E_50Nv1_4_2021.tif (1984–2021, WGS84, 0.00025 degrees per pixel). Sampled 57 water pixels through Panjin, ending on the estuary at 121.80813 E, 40.89213 N. Used a pixel on the main stem for focus. This is a generalised study line, not survey-grade bank geometry. Removed the fixed zoom, tested question, reveal, relief and home with the bay in view at 1280 light and 390 dark. Repeated the glossary checks including image and citations in both layouts. The blue background hydrography and full Atlas still include the older trace. Keep the glossary join suppressed. Follow-up. Checked the raw Natural Earth 10m river centreline used by .claude/build-rivers.js (https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson). Liao 246River ends at 122.156261 E 40.701606 N. The simplified rivers.js endpoint is 122.16 E 40.70 N and the gazetteer uses r477. Neither has a separate Daliao name. The problem precedes line simplification. A refresh alone cannot supply the modern split. Keep the independent gc-834 course and do not repoint the shared id to a single estuary pixel.",
     "issues": [
       "The gold gc-834 line is corrected. Reconcile the shared Atlas hydrography and gazetteer river:1159114785 with the modern channel before restoring the independent glossary window. Check both the Panjin and Daliao labels at river zoom."
     ],
@@ -34311,6 +34452,33 @@
         "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
         "issues": [
           "Check the Liao and Xiliao traces and relocate the gc-834 river prompt from the Daliao using a modern hydrographic survey. Check the pre-1958 course separately before restoring a glossary view."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "b0994b1f6ac70d08d61e",
+        "cardDigest": "add2beec4cae57864c7c",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Used Britannica for the headwaters and floods only. Its mouth at Yingkou is obsolete. The Panshan county account identifies the 1958 closure at Liujianfang and the diversion to the former Shuangtaizi at Panjin. IKCEST confirms that the Daliao now carries the Hun and Taizi. Read O and Kim on the Liaobei and Jinan transport corridor and compared ko-050 and gc-834. The former concerns ancient relations, the latter asks for a river with a trace. The coordinate at Yingkou on Esri 14/6162/13751 cannot represent the modern mouth. The CC BY-SA 3.0 photograph by 吴张帆 identifies a Panjin reed marsh. Captioned the channel accordingly. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. Rechecked Britannica on gradient and seasonal floods, O and Kim on inland routes, Panshan on the 1861 breach, 1894 dredging and 1958 closure at Liujianfang, and IKCEST on the Daliao. Checked both ko-050 and gc-834, VLE on the length convention and the Panjin photograph and licence. Inspected AMS L542 at https://maps.lib.utexas.edu/maps/ams/manchuria/txu-oclc-6614368-nk51-8.jpg and NK 51-11 (same series). The latter labels the winding Yingkou channel Liao. The released Natural Earth Liao ends at 122.156261 E, 40.701606 N on that old approach. Xiliao ends where Liao begins at 123.55 E, 43.48 N in rivers.js. Retained Xiliao and the first six upper Liao vertices. For gc-834 traced the modern reach on the EC JRC/Google Global Surface Water v1.4 occurrence grid https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_120E_50Nv1_4_2021.tif (1984–2021, WGS84, 0.00025 degrees per pixel). Sampled 57 water pixels through Panjin, ending on the estuary at 121.80813 E, 40.89213 N. Used a pixel on the main stem for focus. This is a generalised study line, not survey-grade bank geometry. Removed the fixed zoom, tested question, reveal, relief and home with the bay in view at 1280 light and 390 dark. Repeated the glossary checks including image and citations in both layouts. The blue background hydrography and full Atlas still include the older trace. Keep the glossary join suppressed.",
+        "issues": [
+          "The gold gc-834 line is corrected. Reconcile the shared Atlas hydrography and gazetteer river:1159114785 with the modern channel before restoring the independent glossary window. Check both the Panjin and Daliao labels at river zoom."
         ]
       }
     ]
@@ -34362,9 +34530,38 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Distinguished the area from Lomekwi 3 and the Kenyanthropus locality. Lewis and Harmand list the 149 pieces including the 83 cores. Harmand et al. fig. 4a identifies the refit. Compared Domínguez-Rodrigo and Alcalá pp. 49–51 with Plummer et al. on the 2014–24 extension and the preferred age of Nyayanga. Limited the wh-014 interval to the 2015 announcement. Corrected both captions for Chartep’s CC BY-SA 4.0 relief map, which depicts the fossil find. Fig. 1a of the 2015 report shows LOM3 inland. Esri 15/16027/19647 puts the Q19833854 and wh-014 point offshore. Removed the card locator, both windows and the unsubstantiated fallback. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "notes": "Distinguished the area from Lomekwi 3 and the Kenyanthropus locality. Lewis and Harmand list the 149 pieces including the 83 cores. Harmand et al. fig. 4a identifies the refit. Compared Domínguez-Rodrigo and Alcalá pp. 49–51 with Plummer et al. on the 2014–24 extension and the preferred age of Nyayanga. Limited the wh-014 interval to the 2015 announcement. Corrected both captions for Chartep’s CC BY-SA 4.0 relief map, which depicts the fossil find. Fig. 1a of the 2015 report shows LOM3 inland. Esri 15/16027/19647 puts the Q19833854 and wh-014 point offshore. Removed the card locator, both windows and the unsubstantiated fallback. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. The Turkana Basin Institute’s field diary https://www.turkanabasin.org/2018/08/a-journey-to-lomekwi-part-two/ distinguishes the research area, the large Lomekwi 3 trench and a visit to nearby Katiko. No surveyed boundary. The town cannot stand for the project area.",
     "issues": [
       "Find an authoritative extent for the wider locality, distinguish it from the tool site and correct the offshore Atlas registry row before restoring any link. Check wh-014 against that evidence."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "d670f5941e53dda374b6",
+        "cardDigest": "8765e5d7c11a22311dd6",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Distinguished the area from Lomekwi 3 and the Kenyanthropus locality. Lewis and Harmand list the 149 pieces including the 83 cores. Harmand et al. fig. 4a identifies the refit. Compared Domínguez-Rodrigo and Alcalá pp. 49–51 with Plummer et al. on the 2014–24 extension and the preferred age of Nyayanga. Limited the wh-014 interval to the 2015 announcement. Corrected both captions for Chartep’s CC BY-SA 4.0 relief map, which depicts the fossil find. Fig. 1a of the 2015 report shows LOM3 inland. Esri 15/16027/19647 puts the Q19833854 and wh-014 point offshore. Removed the card locator, both windows and the unsubstantiated fallback. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+        "issues": [
+          "Find an authoritative extent for the wider locality, distinguish it from the tool site and correct the offshore Atlas registry row before restoring any link. Check wh-014 against that evidence."
+        ]
+      }
     ]
   },
   "Lone_(river)": {
@@ -37401,6 +37598,81 @@
     "cards": "na",
     "related": "ok",
     "notes": "Read Reisner pp. 96–99 and the translation on p. 97. The dating is an attribution of the chapel from workmanship and reuse, not a lifespan or an identified reign. The description of the dog as a guard, burial order and goods are in the text. Removed unsupported certainty about breed. Compared Digital Giza JE 67573 and the handwritten register, p. 1302 item 35-10-22 (55 cm, 17 October 1935 entry). Used the month of recording, not an asserted discovery day. Inspected the register, detail and two in situ photographs via the object manifest. No individual reuse grant established and a generic dog would misidentify the animal. Linked the register via the verified Harvard IIIF cache after the underlying image endpoint returned 403. Checked Abuwtiyuw and Abutiyu, the Abutiu article, eg-778 on dogs and the Giza and Old Kingdom links. No dedicated answer card or geographic subject. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Confirmed no map.",
+    "issues": []
+  },
+  "African_buffalo": {
+    "reviewedOn": "2026-12-27",
+    "digest": "9fc353beafb397ec2a13",
+    "cardDigest": null,
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "improved",
+    "aliases": "improved",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Compared Ng on range, horn development, forest buffalo and the reduced boss with the African Wildlife Foundation on herd composition, lions, grazing and cud. The two accounts disagree on horn ridges. Described the shared observation instead. Removed the unsupported lion detection distance. Distinguished the Cape form within the species and added Syncerus caffer and the mammal tag. Checked the bull, the broad boss and Laurent’s requested website and CC BY-SA 4.0 credit. No place window or dedicated card. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
+    "issues": []
+  },
+  "African_bush_elephant": {
+    "reviewedOn": "2026-12-27",
+    "digest": "c6223b9388a9b5a4e2d5",
+    "cardDigest": null,
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Verified the height averages in good conditions in Larramendi and checked the imperial conversions. Read the San Diego Zoo account of the two projections, drinking sequence and range. Used IUCN’s 2021 separate species assessments for the savanna and forest distinction and explicit dated threat status. Checked the savanna spelling, plurals, Loxodonta africana and the general Elephant link. Inspected Sharp’s Matetsi female and six-week-old calf and CC BY-SA 4.0. No dedicated answer card or geographic window. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
+    "issues": []
+  },
+  "African_sacred_ibis": {
+    "reviewedOn": "2026-12-27",
+    "digest": "e67340c0e570c4a4e85c",
+    "cardDigest": "e77429fc53b8d8f28af8",
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "na",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "improved",
+    "related": "ok",
+    "notes": "Ramsey distinguishes adults and juveniles and describes daytime feeding. Wasef et al. distinguish votive and temple birds and compare 14 ancient and 26 modern sequences. Read Linglin et al. on wild foraging, Herodotus 2.65 and 2.76, Strabo 17.2.4, the Scalf letter and the competing Tuna estimates. Replaced the failing Nature route on eg-695 with PMC7508811 and qualified the evidence table. Verified the Met public-domain status and date of 04.2.460, the card image, revised table and paper link on both layouts. The glossary shows Sharp’s adult at Lake Ziway, CC BY-SA 4.0. Checked Thoth, Saqqara, aliases and the gc-917 suppression for crested ibises. No map for an animal. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
     "issues": []
   }
 }

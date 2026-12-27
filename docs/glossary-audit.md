@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2332 · ongoing.** All 16,730 terms screened. **1,048 complete (6.264%)**, 194 blocked (1.160%) and 15,488 screened only (92.576%). None in research.
+**27 December 2026 · Folio 1.2333 · ongoing.** All 16,730 terms screened. **1,051 complete (6.282%)**, 194 blocked (1.160%) and 15,485 screened only (92.558%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 23 are complete and 14 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume animal-001 at African buffalo.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Resume animal-001 at African wild ass.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -625,3 +625,7 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 * **Gona.** Quade et al. (2004) fig. 1 establishes the wider survey context. For orientation use [Semaw et al. (2020) fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7056306/#F1). At 550 px wide, BSN12 and DAN5 are at about (98,252) and (304,149). The 3 km bar spans about 115 px, consistent with the authors’ 5.7 km separation. Interpolate the midpoint using the 40°28′–32′ E and 11°03′–07′ N ticks. The result near 40.488 E, 11.079 N lies between drainages west of the Awash (Esri z14). Neither site represents the whole region. Do not assign a personal pin or read this as the survey centroid.
 
 **1.2332.** Started animal-001 with Abutiu (one complete, 38 screened only). Compare the [original field register](https://iiif-cache.digitalhumanities.fas.harvard.edu/iiif/thumb?url=https://ids.lib.harvard.edu/ids/iiif/465384965/full/full/0/default.jpg), item 35-10-22, with JE 67573 and Reisner pp. 96–99. The 17 October date records registration. The chapel attribution cannot date the dog’s death to a particular year. Do not reuse the object photos without a licence or illustrate this individual with a modern breed. The visual flag is an intentional omission. The next screened row is African buffalo.
+
+**1.2333.** Animal-001 has four complete and 35 screened only. **Next is African wild ass** (`African_wild_ass`), then American bison. The buffalo sources disagree on horn ridges. Keep the distinction between Cape and forest forms. The elephant assessment is explicitly dated. The ibis card now links to the full Linglin paper and distinguishes evidence for wild feeding from evidence about captivity. Preserve the crested ibis exclusion on gc-917.
+
+Seven archaeological follow-ups add evidence to the review histories without changing status. See Isthmian wall for the revised 1968 route and the 27 m control discrepancy, Jebel Irhoud for the camera tag, Jiahu for the field comparison, Amaravati Stupa for the separate model, Liao River for the source geometry and both Lomekwi records for the field diary and reproduction limits. No independent control recovered for Anak Tomb No. 3, Longtou Mountain, Mirgissa, Psychro Cave or Wadi Digla. Retain the prior dimensions, licences and all unresolved exclusions. No changes to the Hall of the Bulls, Giza chronology, Gebel Ramlah summit, Fa-Hien Lena or Yuchanyan decisions.
