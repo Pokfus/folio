@@ -10670,6 +10670,29 @@
     "Q4167410"
    ],
    "label": "Bretton Woods"
+  },
+  "Roussolakkos": {
+   "qid": "Q3443476",
+   "coord": [
+    26.2756,
+    35.1953
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Roussolakkos excavation"
+  },
+  "Heraion of Perachora": {
+   "qid": "Q2070087",
+   "coord": [
+    22.8525,
+    38.0278
+   ],
+   "classes": [
+    "Q1057440",
+    "Q839954"
+   ],
+   "label": "Heraion of Perachora"
   }
  },
  "around": {
@@ -98272,6 +98295,29 @@
    ],
    "label": "Gameunsa",
    "title": "Kamŭnsa"
+  },
+  "Q3443476": {
+   "coord": [
+    26.2756,
+    35.1953
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "",
+   "title": "Roussolakkos"
+  },
+  "Q2070087": {
+   "coord": [
+    22.8525,
+    38.0278
+   ],
+   "classes": [
+    "Q1057440",
+    "Q839954"
+   ],
+   "label": "",
+   "title": "Heraion of Perachora"
   }
  },
  "links": {

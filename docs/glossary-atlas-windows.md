@@ -23,6 +23,8 @@ deck's term, and when the engine cannot draw (the bundle refused; no WebGL2 for 
 
 For Monte Testaccio use the representative point of Pleiades 375710890 (CSV extent version 5) in `citedWindows`. The municipal marker lies just beyond the northern edge of this polygon. Keep the Rome fallback on rm-534 suppressed here.
 
+The palace on Englianos, the Minoan town at Roussolakkos and the Heraion at Perachora use Q2047396, Q3443476 and Q2070087 respectively. Check the site names on gr-068, gr-040 and gr-166. Use `migrate-places.js --keep-existing` to preserve old rows and regenerate place dates before the final places build.
+
 **The pieces.**
 
 * `atlas/data/glossary-places.js` is **format 2**: `ids` (the pin, as before, now 781 terms) and `windows` — per term

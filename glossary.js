@@ -17000,7 +17000,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Treasury_of_Atreus": "c. 1350 – 1250 BCE",
 "Cyclopean_masonry": "c. 1350 – 1200 BCE",
 "Tiryns": "c. 1400 – 1200 BCE",
-"Palace_of_Nestor": "c. 1300 – 1200 BCE",
+"Palace_of_Nestor": "13th century to c. 1200–1180 BCE",
 "Mycenaean_Thebes": "c. 1400 – 1200 BCE",
 "Midea": "13th century BCE",
 "Gla": "c. 1300 – 1200 BCE",
@@ -17428,7 +17428,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shang_divination": "c. 1250 – 1046 BCE",
 "Wu_Ding": "c. 1250 – 1192 BCE",
 "Zhengzhou_Shang_City": "c. 1509 – 1315 BCE",
-"Panlongcheng": "c. 1500 – 1300 BCE",
+"Panlongcheng": "citadel c. 1500–1300 BCE",
 "Shang_agriculture": "c. 1600 – 1046 BCE",
 "Shang_countryside": "c. 1600 – 1046 BCE",
 "Shang_calendar": "c. 1250 – 1046 BCE",
@@ -24491,7 +24491,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hayao_Miyazaki": "1941–",
 "Manga": "1814–",
 "Minos_Kalokairinos": "1843 – 1907",
-"Petras": "palace c. 1850 – 1470 BCE",
+"Petras": "palace c. 1850–1470 BCE",
 "Dactylic_hexameter": "earliest written examples c. 750 – 700 BCE",
 "Oral-formulaic_composition": "theory set out from 1928",
 "Rhapsode": "attested from the 6th century BCE",
@@ -24499,7 +24499,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hesiod": "c. 700 BCE",
 "Theogony": "c. 700 – 650 BCE",
 "Works_and_Days": "c. 700 – 650 BCE",
-"Perachora": "c. 800–146 BCE",
+"Perachora": "first temple c. 800 BCE",
 "Votive_dedication": "in Egypt by c. 2890 – 2686 BCE; in Greece especially from c. 800 BCE",
 "Bronze_tripod_cauldron": "especially c. 900–600 BCE",
 "Warrior_burial": "c. 1100–700 BCE in Greece",
@@ -25377,7 +25377,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tholos_tomb": ["tholos","tholos tombs","beehive tomb"],
 "Treasury_of_Atreus": ["Tomb of Agamemnon"],
 "Cyclopean_masonry": ["Cyclopean wall","Cyclopean walls","Cyclopean"],
-"Palace_of_Nestor": ["Palace of Nestor at Pylos","Pylos"],
+"Palace_of_Nestor": ["Palace of Nestor at Pylos","Mycenaean Pylos"],
 "Megaron": ["megara"],
 "Mycenaean_fresco": ["Mycenaean frescoes"],
 "Qa-si-re-u": ["quasileus"],
@@ -36623,7 +36623,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ankh": ["ankhs","ankh sign"],
 "Hatnub": ["Hatnoub"],
 "Hohle_Fels": ["Hohler Fels"],
-"Minoan_Kythera": ["Minoan Kythira","Minoan Cythera"]
+"Minoan_Kythera": ["Minoan Kythira","Minoan Cythera"],
+"Palaikastro": ["Roussolakkos","Rousolakkos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

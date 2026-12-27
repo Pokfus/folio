@@ -2231,10 +2231,12 @@
   },
   "gr-166": {
    "answer": "Perachora",
-   "title": "Perachora",
-   "url": "https://en.wikipedia.org/wiki/Perachora",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Heraion of Perachora",
+   "url": "https://en.wikipedia.org/wiki/Heraion_of_Perachora",
+   "manual": true,
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Perachora"
   },
   "gr-167": {
    "answer": "early Greek votive dedication",
