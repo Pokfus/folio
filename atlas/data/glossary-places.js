@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7eeaab0c82f59b18","counts":{"terms":1839,"points":1603,"countries":236,"windows":2897,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9e7cf868a0e5f593","counts":{"terms":1838,"points":1602,"countries":236,"windows":2896,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1098,7 +1098,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7eeaab0c82f59b18","counts":
 "Nauru":"adm0:nru",
 "Naxos":"pl:q188527",
 "Naypyidaw":"city:1159151179",
-"Nazlet_Khater":"pl:q6983513",
 "Neandertal_(valley)":"pl:q170081",
 "Near_East":"pl:q48214",
 "Nebraska_(state)":"adm1:usa:us-ne",
@@ -3576,7 +3575,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7eeaab0c82f59b18","counts":
 "Nauru":[166.93,-0.52,"country","adm0:nru",0,40,166.91,-0.55,166.94,-0.49],
 "Naxos":[25.467,37.083,"island",0,0,0],
 "Naypyidaw":[96.117,19.769,"capital",0,0,0],
-"Nazlet_Khater":[31.373,26.783,"site",0,0,0],
 "Neandertal_(valley)":[6.951,51.227,"region",0,0,0],
 "Near_East":[35.6,32.8,"region",0,0,0],
 "Nebraska_(state)":[-99.685,41.5,"admin1","adm1:usa:us-ne",0,10.47,-104.054,40,-95.317,43],

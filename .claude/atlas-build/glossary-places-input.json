@@ -328,6 +328,7 @@
 }
 },
 "noCardLocations": {
+"Nazlet_Khater": "The village edge cannot stand for the burial and mining sites without a registered terrace plan.",
 "Monte_Testaccio": "The rm-534 pin names Rome. Use the representative point of the hill in Pleiades 375710890.",
 "Mostagedda": "The registry point in cultivated fields lacks a tie to Brunton’s cemetery areas on the desert edge.",
 "Nabta_Playa": "The two cards repeat the article coordinate. Check the original circle against the basin survey.",
@@ -871,7 +872,6 @@
 "Nashville": "city:1159150519",
 "Nassau": "city:1159151207",
 "Naypyidaw": "city:1159151179",
-"Nazlet_Khater": "pl:q6983513",
 "Neandertal_(valley)": "pl:q170081",
 "Neglinnaya_(river)": "pl:q1287599",
 "Nevsky_Prospect": "pl:q382500",

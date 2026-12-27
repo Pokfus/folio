@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2307 · ongoing.** All 16,730 terms screened. **993 complete (5.935%)**, 158 blocked (0.944%) and 15,579 screened only (93.120%). None in research.
+**27 December 2026 · Folio 1.2308 · ongoing.** All 16,730 terms screened. **997 complete (5.959%)**, 159 blocked (0.950%) and 15,574 screened only (93.090%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 009 at Nazlet Khater**, then Neandertal, Near East, Newgrange, Nyayanga. The live batch has 19 complete, 3 blocked and 15 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 009 at Old Temple of Athena**, then Olduvai Gorge, Olympia, Palace of Nestor, Palaikastro. The live batch has 23 complete, 4 blocked and 10 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -554,3 +554,5 @@ On this branch the initial check exposed stale place-date counts after the Mirgi
 **1.2306.** Completed Mesara, Messenia, Midea, Minoan palace and Minoan water management. Corrected gr-070’s article to the citadel. Minoan Kythera remains blocked on gr-049’s association with a town. Removed five misleading windows and added three pictures. Inspected both reader sizes using saved downloads. The register showed only the six expected changes before generation and zero afterwards.
 
 **1.2307.** Completed Mochlos, Mohenjo-daro, Monte Testaccio, Monte Verde and Myrtos. The hill uses the Pleiades polygon’s representative point. Keep the opposing Monte Verde interpretations together. Mostagedda needs a cemetery survey tie and Nabta Playa needs both a basin plan and a check of the card dates. Removed both windows and added the grave 3522 ivory to Mostagedda. Both reader sizes passed, with seven changes before generation and zero afterwards.
+
+**1.2308.** Completed Neandertal, Near East, Newgrange and Nyayanga. Retained the Nyayanga locality and added Finestone et al. fig. 2. Nazlet Khater stays blocked on the mine chronology and terrace survey. The enamel estimate dates the burial. Removed the unsupported location. Checked all five on desktop and phone, then verified zero drift after five expected changes.

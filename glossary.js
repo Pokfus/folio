@@ -19540,7 +19540,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shi_Jingtang": "892–942",
 "Yang_Yan_(Tang_dynasty)": "727–781",
 "Wadi_Kubbaniya": "c. 21,000–17,000 BP",
-"Nazlet_Khater": "c. 33,370–31,980 BP",
+"Nazlet_Khater": "c. 38,000 BP (burial)",
 "Gebel_Ramlah": "Burials, 5th millennium BCE",
 "El_Omari_culture": "c. 4600–4400 BCE",
 "Faiyum_A_culture": "c. 5400–4400 BCE",
