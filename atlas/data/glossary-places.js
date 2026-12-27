@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fd6401ae609b9395","counts":{"terms":1853,"points":1617,"countries":236,"windows":2915,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69ae3ff86a461f3c","counts":{"terms":1851,"points":1615,"countries":236,"windows":2912,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -531,10 +531,8 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fd6401ae609b9395","counts":
 "Giza":"city:1159146947",
 "Giza_East_Field":"pl:q16303552",
 "Gla":"pl:q636506",
-"Gnyozdovo":"pl:q13424755",
 "Gobi_Desert":"reg:1159104335",
 "Golden_Horn":"pl:q179839",
-"Gona,_Ethiopia":"pl:q12314119",
 "Gorno-Altaysk":"pl:q6025",
 "Gortyn":"pl:q2352674",
 "Gournia":"pl:q1540236",
@@ -2652,14 +2650,12 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fd6401ae609b9395","counts":
 "Giza_pyramid_complex":[31.133,29.976,"coord",0,0,0],
 "Gla":[23.182,38.483,"site",0,0,0],
 "Gloucester":[-2.246,51.865,"coord",0,0,0],
-"Gnyozdovo":[31.864,54.783,"town",0,0,0],
 "Gobi_Desert":[102.259,41.698,"region",0,0,0],
 "Gol_Gumbaz":[75.71,16.83,"coord",0,0,0],
 "Golconda":[78.401,17.383,"coord",0,0,0],
 "Golden_Horde":[59.078,48.812,"polity","pol:golden_horde",1294,1.67,24.887,38.798,85.67,56.595],
 "Golden_Horn":[28.961,41.029,"gulf",0,0,0],
 "Golden_Temple":[74.876,31.62,"coord",0,0,0],
-"Gona,_Ethiopia":[39.233,12.233,"site",0,0,0],
 "Gori,_Georgia":[44.112,41.982,"coord",0,0,0],
 "Gorki_Leninskiye":[37.765,55.505,"coord",0,0,0],
 "Gorno-Altaysk":[85.96,51.96,"town",0,0,0],
@@ -2672,7 +2668,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fd6401ae609b9395","counts":
 "Grand_Teton":[-110.802,43.741,"mountain",0,0,0],
 "Grave_Circle_A":[22.756,37.731,"site",0,0,0],
 "Gravesend":[0.369,51.442,"town",0,0,0],
-"Great_Basin_peoples":[-119.564,40.063,"coord",0,0,0],
 "Great_Britain":[-1.532,52.623,"island",0,0,0],
 "Great_Dividing_Range":[147,-25,"coord",0,0,0],
 "Great_Hypostyle_Hall":[32.658,25.718,"coord",0,0,0],
