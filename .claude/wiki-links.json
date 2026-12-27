@@ -123,10 +123,11 @@
   },
   "wh-026": {
    "answer": "Zhoukoudian",
-   "title": "Zhoukoudian",
-   "url": "https://en.wikipedia.org/wiki/Zhoukoudian",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Zhoukoudian Peking Man Site",
+   "url": "https://en.wikipedia.org/wiki/Zhoukoudian_Peking_Man_Site",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "wh-027": {
    "answer": "Acheulean",

@@ -571,6 +571,7 @@ window.GLOSSARY_WIKI = {
 "Yuchanyan_Cave": "Yuchanyan",
 "Zero": "0",
 "Zhanguo_Ce": "Zhan Guo Ce",
+"Zhoukoudian": "Zhoukoudian Peking Man Site",
 "Ziying": "Ziying of Qin",
 "Zongfa": "Patriarchal clan system",
 "pH": "PH"

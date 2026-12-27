@@ -98329,6 +98329,19 @@
    ],
    "label": "Battle of Sekigahara",
    "title": "Battle of Sekigahara"
+  },
+  "Q499552": {
+   "coord": [
+    115.9248,
+    39.689
+   ],
+   "classes": [
+    "Q839954",
+    "Q10300916",
+    "Q12137573"
+   ],
+   "label": "Zhoukoudian Peking Man Site",
+   "title": "Zhoukoudian Peking Man Site"
   }
  },
  "links": {

@@ -19205,6 +19205,29 @@
    },
    "cards": 1
   },
+  "pl:q499552": {
+   "name": "Zhoukoudian Peking Man Site",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q499552",
+   "at": [
+    115.9248,
+    39.689
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Zhoukoudian Peking Man Site",
+   "manual": true,
+   "reason": "wh-025 and wh-026 refer to the fossil site at Dragon Bone Hill, not the town Q13659137.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q10300916",
+     "Q12137573"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q501661": {
    "name": "Schleswig, Schleswig-Holstein",
    "kind": "city",

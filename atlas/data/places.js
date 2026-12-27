@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-27","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":139,"town":183,"sea":1,"strait":3,"gulf":8,"lake":12,"river":44,"island":34,"island-group":6,"range":22,"region":166,"site":461,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-27","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":139,"town":183,"sea":1,"strait":3,"gulf":8,"lake":12,"river":44,"island":34,"island-group":6,"range":22,"region":166,"site":462,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q64156","Arbon","city",0,64156,0,[9.4333,47.5167],0,1],
@@ -1323,6 +1323,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-27","generator":"folio at
 ["pl:q308805","Yungang Grottoes","site","cave",308805,"city:1159146991",[113.1222,40.1097],0,1],
 ["pl:q140345","Zagora","site","site",140345,0,[24.8656,37.7742]],
 ["pl:q60218","Zakros","site","site",60218,0,[26.2614,35.0981],0,1,[-2000,null]],
+["pl:q499552","Zhoukoudian Peking Man Site","site","site",499552,0,[115.9248,39.689],0,1],
 ["pl:q192522","Çatalhöyük","site","site",192522,0,[32.8283,37.6675],0,1,[-7500,-5700]],
 ["pl:q11437550","Ōyu Stone Circles","site","site",11437550,0,[140.8039,40.2717],0,1],
 ["pl:q423525","ʻIolani Palace","site","building",423525,0,[-157.859,21.3066],0,1],

@@ -274,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Zhengzhou_Shang_City": {
+"at": [113.683333, 34.75],
+"source": "https://doi.org/10.3390/genes13112077"
+},
 "Weiyang_Palace": {
 "at": [108.857222, 34.304444],
 "source": "https://whc.unesco.org/uploads/nominations/1442.pdf"
@@ -376,6 +380,9 @@
 }
 },
 "noCardLocations": {
+"Ziggurat": "Ur is one example of a building type.",
+"Zhengzhou_Shang_City": "Fang et al. give the city reference to whole minutes. Use it instead of the card fallback.",
+"Zagora": "Tie the gr-119 headland point to the excavated settlement and wall.",
 "Weiyang_Palace": "Use the nominated palace component rather than the capital on cnh-242.",
 "Vinland": "The Newfoundland base on wh-501 cannot stand for a region of disputed extent.",
 "Varna_necropolis": "The wh-144 city centre is not the industrial zone cemetery.",
@@ -478,6 +485,7 @@
 "Wu_Liang_Shrine": "cnh-966 locates Jiaxiang. An administrative centre does not locate the excavated shrine stones."
 },
 "reviewed": {
+"Zhoukoudian": "pl:q499552",
 "Daisenryō_Kofun": "pl:q5849431",
 "Fuzhou": "city:1159151329",
 "Grave_Circle_A": "pl:q5597783",
@@ -1286,7 +1294,6 @@
 "Yuzhno-Sakhalinsk": "city:1159149657",
 "Zagreb": "city:1159150875",
 "Zagros_Mountains": "reg:1159104167",
-"Zawyet_El_Aryan": "pl:q534611",
 "Zermatt": "pl:q27494",
 "Zhao_(state)": "pol:zhao",
 "Zhengzhou": "city:1159151375",

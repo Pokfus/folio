@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2326 · ongoing.** All 16,730 terms screened. **1,038 complete (6.204%)**, 196 blocked (1.172%) and 15,496 screened only (92.624%). None in research.
+**27 December 2026 · Folio 1.2327 · ongoing.** All 16,730 terms screened. **1,042 complete (6.228%)**, 198 blocked (1.184%) and 15,490 screened only (92.588%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology at Zagora.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Resume archaeology at Aguada Fénix.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -610,3 +610,5 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 **1.2325.** Vinland and Weiyang Palace complete. Removed the Newfoundland base as a proxy for Vinland and used the C01-CN centre for the palace. Varna necropolis and Wadi Kubbaniya need survey control. Removed both points. Checked four changes before rebuilding and both reader layouts.
 
 **1.2326.** White Sands National Park, Wonderwerk Cave and Yinxu complete. Added the NPS footprint photograph and the Wonderwerk bone comparison. Xishuipo remains blocked. Its withdrawn location needs the original plan. Checked all four changes and both layouts.
+
+**1.2327.** All 37 in archaeology-011 reviewed, 21 complete and 16 blocked. Completed Zhengzhou Shang City, Zhoukoudian, Ziggurat and Ōyu Stone Circles. Keep Zagora and Zawyet El Aryan blocked. Q499552 replaces the town on wh-025 and wh-026. Preserve both registry entries with `migrate-places.js --keep-existing`. Changed both Zhoukoudian article targets and the licence on wh-177. Six changes inspected and both layouts tested.
