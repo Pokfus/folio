@@ -24985,7 +24985,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dhaba_(archaeological_site)": "tools from c. 80,000 years ago",
 "Dodona": "lead inscriptions c. 550 – 167 BCE",
 "Hampi": "imperial capital 14th century – 1565 CE",
-"Hohlenstein-Stadel": "Lion-man c. 40,000 BP"
+"Hohlenstein-Stadel": "Lion-man c. 40,000 BP",
+"Kamŭnsa": "682 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31108,7 +31109,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Annals_of_Thutmose_III": ["Annals of Thutmose III","Annals of Thutmosis III","Annals of Tuthmosis III"],
 "Retjenu": ["Retjenu","Retenu","Upper Retjenu","Lower Retjenu"],
 "Djehuty_(general)": ["Djehuty","Thutiy","Thutii","Tahutia"],
-"Kanisah_Kurgus": ["Kurgus","Kanisa Kurgus","Hagr el-Merwa"],
+"Kanisah_Kurgus": ["Kurgus","Kanisa Kurgus","Kanisa-Kurgus"],
 "Viceroy_of_Kush": ["King's Son of Kush","Viceroy of Nubia"],
 "Amenhotep_II": ["Amenophis II","Aakheperure"],
 "Thutmose_IV": ["Thutmosis IV","Tuthmosis IV","Menkheperure"],

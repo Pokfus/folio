@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":{"terms":1849,"points":1613,"countries":236,"windows":2909,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b610f2f4e3e6b41","counts":{"terms":1849,"points":1613,"countries":236,"windows":2907,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -705,7 +705,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":
 "Jersey":"adm0:jey",
 "Jerusalem":"city:1159151203",
 "Jharkhand":"adm1:ind:in-jh",
-"Jiahu":"pl:q1688860",
 "Jialing_River":"river:1159122263",
 "Jiangsu":"adm1:chn:cn-js",
 "Jiangxi":"adm1:chn:cn-jx",
@@ -739,6 +738,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":
 "Kamakura":"pl:q200267",
 "Kamchatka_Krai":"adm1:rus:ru-kam",
 "Kampala":"city:1159150593",
+"Kamŭnsa":"pl:q12582656",
 "Kanagawa_Prefecture":"pl:q127513",
 "Kanazawa":"city:1159147157",
 "Kansas_(state)":"adm1:usa:us-ks",
@@ -2929,7 +2929,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":
 "Jasenovac_concentration_camp":[16.828,45.294,"town",0,0,0],
 "Java":[110.004,-7.492,"coord",0,0,0],
 "Jebel_Barkal":[31.828,18.537,"coord",0,0,0],
-"Jebel_Irhoud":[-8.872,31.855,"coord",0,0,0],
 "Jeju_Island":[126.55,33.38,"island",0,0,0],
 "Jeongnimsa":[126.913,36.279,"coord",0,0,0],
 "Jeongok-ri":[127.064,38.012,"coord",0,0,0],
@@ -2938,7 +2937,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":
 "Jerusalem":[35.207,31.778,"capital",0,0,0],
 "Jewish_Autonomous_Oblast":[132.933,48.8,"coord",0,0,0],
 "Jharkhand":[84.947,23.544,"admin1","adm1:ind:in-jh",0,16.39,83.337,21.986,87.9,25.324],
-"Jiahu":[113.661,33.614,"site",0,0,0],
 "Jialing_River":[106.021,31.4,"river",0,0,0],
 "Jiangnan":[120.619,31.3,"coord",0,0,0],
 "Jiangsu":[119.942,32.984,"admin1","adm1:chn:cn-js",0,14.7,116.377,30.764,121.93,35.113],
@@ -2991,7 +2989,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6052cf4f50ccc759","counts":
 "Kamchatka_Krai":[160.187,56.533,"admin1","adm1:rus:ru-kam",0,4.87,155.551,50.864,174.512,64.934],
 "Kamo_River":[135.737,34.931,"coord",0,0,0],
 "Kampala":[32.581,0.319,"capital",0,0,0],
-"Kamŭnsa":[129.217,35.85,"coord",0,0,0],
+"Kamŭnsa":[129.477,35.748,"site",0,0,0],
 "Kanagawa_Prefecture":[139.643,35.448,"region",0,0,0],
 "Kanazawa":[136.64,36.56,"town",0,0,0],
 "Kanchipuram":[79.704,12.832,"coord",0,0,0],
