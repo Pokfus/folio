@@ -37377,5 +37377,30 @@
     "related": "ok",
     "notes": "Checked wh-428, the nine causeways in Inomata 2020 and the revised 1050–700 BCE range and dimensions in 2025. Kept the cosmogram tentative and avoided assuming the builders’ language. The first worksheet of Šprajc et al. table S1 rows 552 and 553 gives site 21347 at 17.8043955529 N, 91.1430605719 W. Used the western longitude and checked against the plateau plan and Esri 15/14736/8087. Fig. 3A–D in the 2025 paper is CC BY 4.0, with clay objects in NR10 and pigments and shells in NR11. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls.",
     "issues": []
+  },
+  "Abutiu": {
+    "reviewedOn": "2026-12-27",
+    "digest": "6e104145a9e044ab42ff",
+    "cardDigest": null,
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "ok",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "ok",
+    "imageCheck": "na",
+    "imageChange": "omitted",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "na",
+    "related": "ok",
+    "notes": "Read Reisner pp. 96–99 and the translation on p. 97. The dating is an attribution of the chapel from workmanship and reuse, not a lifespan or an identified reign. The description of the dog as a guard, burial order and goods are in the text. Removed unsupported certainty about breed. Compared Digital Giza JE 67573 and the handwritten register, p. 1302 item 35-10-22 (55 cm, 17 October 1935 entry). Used the month of recording, not an asserted discovery day. Inspected the register, detail and two in situ photographs via the object manifest. No individual reuse grant established and a generic dog would misidentify the animal. Linked the register via the verified Harvard IIIF cache after the underlying image endpoint returned 403. Checked Abuwtiyuw and Abutiyu, the Abutiu article, eg-778 on dogs and the Giza and Old Kingdom links. No dedicated answer card or geographic subject. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Confirmed no map.",
+    "issues": []
   }
 }

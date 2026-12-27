@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2331 · ongoing.** All 16,730 terms screened. **1,047 complete (6.258%)**, 194 blocked (1.160%) and 15,489 screened only (92.582%). None in research.
+**27 December 2026 · Folio 1.2332 · ongoing.** All 16,730 terms screened. **1,048 complete (6.264%)**, 194 blocked (1.160%) and 15,488 screened only (92.576%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 23 are complete and 14 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology at Isthmian wall.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Resume animal-001 at African buffalo.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -623,3 +623,5 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 
 * **Hatnub.** Use the [location map and 100 m survey grid](https://hannahpethen.com/2022/09/28/five-years-on-reflections-on-mobile-gis-survey-at-hatnub-quarry-p-in-2017/). On Esri World Imagery z18 from the upper left of tile x153660 y110183, follow the cut curving southeast from near (464,538) through the spoil into the pit around (606,712), about 0.53 m per pixel. The plan and aerial view agree on the entrance, long axis and perimeter. This gives 31.02315 E, 27.55481 N for the pit, not a station or a boundary for the district. Keep the specific locator name in the abstract of eg-170 so the Card view draws the dot.
 * **Gona.** Quade et al. (2004) fig. 1 establishes the wider survey context. For orientation use [Semaw et al. (2020) fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7056306/#F1). At 550 px wide, BSN12 and DAN5 are at about (98,252) and (304,149). The 3 km bar spans about 115 px, consistent with the authors’ 5.7 km separation. Interpolate the midpoint using the 40°28′–32′ E and 11°03′–07′ N ticks. The result near 40.488 E, 11.079 N lies between drainages west of the Awash (Esri z14). Neither site represents the whole region. Do not assign a personal pin or read this as the survey centroid.
+
+**1.2332.** Started animal-001 with Abutiu (one complete, 38 screened only). Compare the [original field register](https://iiif-cache.digitalhumanities.fas.harvard.edu/iiif/thumb?url=https://ids.lib.harvard.edu/ids/iiif/465384965/full/full/0/default.jpg), item 35-10-22, with JE 67573 and Reisner pp. 96–99. The 17 October date records registration. The chapel attribution cannot date the dog’s death to a particular year. Do not reuse the object photos without a licence or illustrate this individual with a modern breed. The visual flag is an intentional omission. The next screened row is African buffalo.

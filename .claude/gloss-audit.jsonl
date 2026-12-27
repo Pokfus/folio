@@ -155,7 +155,7 @@
 ["Abusir","archaeology","archaeology-006","a788f08dfdd00cace09b",106,5,3,"IPW-A",["eg-123"],[]]
 ["Abusir_Bana","city","city-002","5ace2df18807d3d97b14",109,3,4,"----A",[],["visual","placeGap"]]
 ["Abusir_Papyri","text","text-001","0fd8093dc7777775b311",100,3,3,"----A",["eg-124"],["checkURL"]]
-["Abutiu","animal","animal-001","1faf8d746f2dc1cdf743",89,3,2,"---DA",[],["short","visual"]]
+["Abutiu","animal","animal-001","6e104145a9e044ab42ff",101,5,3,"---DA",[],["visual"]]
 ["Abwehr","institution","institution-005","30c219cd237ab9c2fbb0",91,3,2,"---D-",["ww2-906"],["short","cardDate"]]
 ["Abydos,_Egypt","archaeology","archaeology-006","a0d182d2e60add443dbf",103,5,2,"IPW-A",["eg-213"],["cardKind"]]
 ["Abydos_King_List","text","text-003","b3331937e5efa8e98d74",105,3,2,"---DA",["eg-340"],[]]

@@ -22864,7 +22864,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Senebtisi": "c. 1850–1775 BCE",
 "Overseer_shabti": "c. 1186–656 BCE",
 "Servant_statue": "c. 2500–1850 BCE",
-"Abutiu": "c. 2490–2180 BCE",
+"Abutiu": "Inscription probably 5th or 6th Dynasty",
 "Soul_house": "c. 1950–1750 BCE",
 "Heqanakht_Papyri": "c. 1956–1911 BCE",
 "Oracle_of_Amenhotep_I": "first dated text c. 1194–1188 BCE",
