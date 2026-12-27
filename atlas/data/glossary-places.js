@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51099e11c8aefa90","counts":{"terms":1822,"points":1586,"countries":236,"windows":2879,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"575c74d020d5d342","counts":{"terms":1821,"points":1585,"countries":236,"windows":2878,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1776,7 +1776,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51099e11c8aefa90","counts":
 "Xiaozhai_Tiankeng":"pl:q10939259",
 "Xining":"city:1159150819",
 "Xinjiang":"adm1:chn:cn-xj",
-"Xishuipo":"pl:q3107990",
 "Xuchang":"pl:q404529",
 "Xuzhou":"city:1159149147",
 "Yakutsk":"city:1159150745",
@@ -4627,7 +4626,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51099e11c8aefa90","counts":
 "Xining":[101.768,36.622,"city",0,0,0],
 "Xinjiang":[85.425,41.122,"admin1","adm1:chn:cn-xj",0,4.03,73.602,34.34,96.366,49.166],
 "Xiongnu":[98.471,45.819,"polity","pol:xiongnu",-144,1.72,74.031,35.194,129.893,54.082],
-"Xishuipo":[114.996,35.701,"site",0,0,0],
 "Xuchang":[113.82,34.024,"city",0,0,0],
 "Xuzhou":[117.178,34.282,"city",0,0,0],
 "Yachiyo,_Chiba":[140.1,35.722,"coord",0,0,0],
