@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b610f2f4e3e6b41","counts":{"terms":1849,"points":1613,"countries":236,"windows":2907,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a36f3975f96ff35e","counts":{"terms":1848,"points":1612,"countries":236,"windows":2907,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -852,7 +852,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b610f2f4e3e6b41","counts":
 "Larisa_(Argos)":"pl:q1012861",
 "Las_Médulas":"pl:q696803",
 "Las_Vegas":"city:1159150483",
-"Lascaux":"pl:q172125",
 "Lasithi":"pl:q210450",
 "Lassen_Volcanic_National_Park":"pl:q1163542",
 "Latvia":"adm0:lva",
@@ -3197,7 +3196,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0b610f2f4e3e6b41","counts":
 "Larisa_(Argos)":[22.715,37.638,"site",0,0,0],
 "Las_Médulas":[-6.759,42.459,"site",0,0,0],
 "Las_Vegas":[-115.222,36.212,"city",0,0,0],
-"Lascaux":[1.171,45.054,"site",0,0,0],
+"Lascaux":[1.17,45.053611,"coord",0,0,0],
 "Lasithi":[25.833,35.083,"region",0,0,0],
 "Lassen_Volcanic_National_Park":[-121.427,40.498,"region",0,0,0],
 "Latium":[12.717,41.9,"coord",0,0,0],

@@ -29188,7 +29188,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rijeka": ["Fiume"],
 "Syndicalism": ["syndicalist"],
 "Amyclae": ["Amyklai"],
-"Larisa_(Argos)": ["Larisa of Argos"],
+"Larisa_(Argos)": ["Larisa of Argos","Larissa Castle"],
 "Limnae": ["Limnai"],
 "Persia": ["Persians"],
 "Stymphalus": ["Stymphalos"],
