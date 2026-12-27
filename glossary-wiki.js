@@ -178,6 +178,7 @@ window.GLOSSARY_WIKI = {
 "Gaya_confederacy": "Kaya confederacy",
 "Genoa_Conference_(1922)": "Genoa Economic and Financial Conference (1922)",
 "German-Soviet_Frontier_Treaty": "German–Soviet Boundary and Friendship Treaty",
+"Gnyozdovo": "Gnezdovo",
 "Gojoseon": "Old Chosŏn",
 "Gonghe_regency": "Gonghe Regency",
 "Graham_T._Allison": "Graham Allison",

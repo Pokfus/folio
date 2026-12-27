@@ -274,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Gnyozdovo": {
+"at": [31.874305, 54.780525],
+"source": "https://gnezdovo.com/wp-content/uploads/2021/11/Gnezdovo_archaeological_complex_Historic.pdf"
+},
 "Aguada_Fénix": {
 "at": [-91.143061, 17.804396],
 "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821873/"
@@ -443,7 +447,7 @@
 "Isthmian_wall": "A card point in farmland cannot identify any excavated stretch in Broneer fig. 1. The proposed continuous wall is disputed.",
 "Hatnub": "The eg-170 point lies far west of Quarry P and does not meet the survey distance southeast of Amarna.",
 "Heit_el-Ghurab": "The eg-113 point falls beside Khafre’s pyramid. AERA places the town 400 m south of the Sphinx.",
-"Gnyozdovo": "Q13424755 is a town. Survey the two banks of the archaeological complex before restoring the window.",
+"Gnyozdovo": "Q13424755 is the village. Use the expedition grid for the surveyed field on the right bank.",
 "Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Await a surveyed representative locality.",
 "El_Lahun": "Q56924 falls among fields off the town plan in Moeller fig. 12.1. Check eg-186 separately.",
 "Eleusis": "Q11918833 and gr-991 fall in the bay, south of the ancient town.",

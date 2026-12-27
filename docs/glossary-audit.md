@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2328 · ongoing.** All 16,730 terms screened. **1,043 complete (6.234%)**, 198 blocked (1.184%) and 15,489 screened only (92.582%). None in research.
+**27 December 2026 · Folio 1.2329 · ongoing.** All 16,730 terms screened. **1,044 complete (6.240%)**, 197 blocked (1.178%) and 15,489 screened only (92.582%). None in research.
 
 ## Resume here
 
@@ -8,9 +8,9 @@
 
 **Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
 
-**Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
+**Archaeology 007 and 008 each have 37 individual records.** In 007, 20 are complete and 17 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology at Gnyozdovo.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Resume archaeology at Heit el-Ghurab.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -614,3 +614,5 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 **1.2327.** All 37 in archaeology-011 reviewed, 21 complete and 16 blocked. Completed Zhengzhou Shang City, Zhoukoudian, Ziggurat and Ōyu Stone Circles. Keep Zagora and Zawyet El Aryan blocked. Q499552 replaces the town on wh-025 and wh-026. Preserve both registry entries with `migrate-places.js --keep-existing`. Changed both Zhoukoudian article targets and the licence on wh-177. Six changes inspected and both layouts tested.
 
 **1.2328.** Aguada Fénix in 001 complete. Used the survey reference for the plateau and Inomata et al. fig. 3. Checked the single register change and both layouts. The reconstructed checkpoint has 414 archaeology reviews, 216 complete and 198 blocked. The next investigation is Gnyozdovo in 007.
+
+**1.2329.** Gnyozdovo in 007 is complete. All 414 archaeology terms have individual reviews, 217 complete and 197 blocked. The two maps use the same surveyed field on the Dnieper right bank. In the Gnezdovo survey atlas (2021) fig. 58, interpolate 600 m east of 427000 and 50 m south of 6071000. UTM 36N gives 31.874305 E, 54.780525 N. The decimals allow reproduction of the transform, not sub-metre accuracy. Keep the gazetteer village separate. Both article links target Gnezdovo. Retain the main cemetery dates separately from the earlier radiocarbon estimate in ru-033. First screened-only animal assignment is Abutiu in animal-001.

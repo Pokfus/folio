@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"169b5e109100344a","counts":{"terms":1819,"points":1583,"countries":236,"windows":2876,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e6907df3ad604993","counts":{"terms":1819,"points":1583,"countries":236,"windows":2877,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2622,6 +2622,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"169b5e109100344a","counts":
 "Giza_pyramid_complex":[31.133,29.976,"coord",0,0,0],
 "Gla":[23.182,38.483,"site",0,0,0],
 "Gloucester":[-2.246,51.865,"coord",0,0,0],
+"Gnyozdovo":[31.874305,54.780525,"coord",0,0,0],
 "Gobi_Desert":[102.259,41.698,"region",0,0,0],
 "Gol_Gumbaz":[75.71,16.83,"coord",0,0,0],
 "Golconda":[78.401,17.383,"coord",0,0,0],

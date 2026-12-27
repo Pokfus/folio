@@ -31122,10 +31122,11 @@
   },
   "ru-033": {
    "answer": "Gnyozdovo",
-   "title": "Gnyozdovo",
-   "url": "https://en.wikipedia.org/wiki/Gnyozdovo",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Gnezdovo",
+   "url": "https://en.wikipedia.org/wiki/Gnezdovo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-034": {
    "answer": "Route from the Varangians to the Greeks",
