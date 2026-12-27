@@ -1,0 +1,8 @@
+SELECT DISTINCT ?item ?label ?name ?start ?end ?inception ?event ?precision WHERE {
+ VALUES ?item { wd:Q234188 wd:Q1490 wd:Q215646 wd:Q3630 wd:Q1156 wd:Q1858 wd:Q1854 wd:Q1361 wd:Q200713 wd:Q43421 wd:Q223308 wd:Q225641 wd:Q105076326 wd:Q800122 }
+ ?item rdfs:label ?label . FILTER(lang(?label) = "en")
+ OPTIONAL { ?item p:P571/psv:P571 ?t . ?t wikibase:timeValue ?inception ; wikibase:timePrecision ?precision . }
+ OPTIONAL { ?item wdt:P585 ?event . }
+ OPTIONAL { ?item p:P1448|p:P2561 ?stmt . ?stmt ps:P1448|ps:P2561 ?name . FILTER(lang(?name) IN ("en","pt","vi","ja","id","nl") || LANG(?name)="")
+ OPTIONAL { ?stmt pq:P580 ?start . } OPTIONAL { ?stmt pq:P582 ?end . } }
+}

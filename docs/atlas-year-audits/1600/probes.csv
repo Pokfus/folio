@@ -1,0 +1,1326 @@
+place,lon,lat,source,representation_1600,raw_1599,raw_1600,raw_1601,before_1599,before_1600,before_1601,after_1599,after_1600,after_1601
+Paris,2.35,48.86,1700 control,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Amsterdam,4.895,52.37,1700 control,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+Bern,7.45,46.95,1700 control,8329 row,8329,8329,8329,—,—,—,—,old_swiss_confederacy,old_swiss_confederacy
+Milan,9.19,45.46,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Genoa,8.93,44.41,1700 control,absent,—,—,—,genoa,genoa,genoa,genoa,genoa,genoa
+Turin,7.68,45.07,1700 control,8467 row,8467,8467,8467,—,—,—,—,duchy_of_savoy,duchy_of_savoy
+Venice,12.33,45.44,1700 control,absent,—,—,—,—,—,—,—,—,—
+Rome,12.49,41.89,1700 control,8522 row,8234|8460,8510|8522,8510|8522,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states
+Naples,14.26,40.85,1700 control,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Vienna,16.37,48.21,1700 control,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Berlin,13.4,52.52,1700 control,8431 row,8431,8431,8431,—,—,—,—,brandenburg_electorate,brandenburg_electorate
+Munich,11.58,48.14,1700 control,7761 row,7761,7761,7761,—,—,—,—,bavaria_1800,bavaria_1800
+Dresden,13.74,51.05,1700 control,8432 row,8432,8432,8432,—,—,—,—,saxony_1800,saxony_1800
+Hanover,9.74,52.37,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Warsaw,21.01,52.23,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Kraków,19.94,50.06,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Vilnius,25.28,54.68,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Neva delta,30.32,59.94,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Copenhagen,12.57,55.68,1700 control,absent,—,—,—,—,—,—,—,denmark_norway,denmark_norway
+Christiania,10.75,59.91,1700 control,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Stockholm,18.06,59.33,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Helsinki,24.94,60.17,1700 control,absent,—,—,—,—,—,—,—,sweden_1800,sweden_1800
+London,-0.13,51.51,1700 control,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Dublin,-6.26,53.35,1700 control,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Edinburgh,-3.19,55.95,1700 control,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Madrid,-3.69,40.41,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Lisbon,-9.14,38.71,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Malta (Mdina),14.403,35.885,1700 control,absent,—,—,—,—,—,—,—,—,—
+Constantinople,28.976,41.0122,1700 control,absent,—,—,—,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Belgrade,20.46,44.81,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Bucharest,26.1,44.43,1700 control,8508 split,8097,8508,8508,—,—,—,—,wallachia_1800,wallachia_1800
+Athens,23.73,37.98,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Cairo,31.24,30.04,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Alexandria,29.92,31.19,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Tunis,10.17,36.8,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Algiers,3.06,36.75,1700 control,absent,—,—,—,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Tripoli,13.18,32.88,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Baghdad,44.37,33.32,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Mecca,39.83,21.42,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Diriyah,46.57,24.73,1700 control,absent,—,—,—,—,—,—,—,—,—
+Tbilisi,44.7925,41.7225,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Tehran,51.39,35.69,1700 control,8526 row,8489,8526,8526,safavid,safavid,safavid,safavid,safavid,safavid
+Kabul,69.17,34.53,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Kandahar,65.71,31.62,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Lahore,74.34,31.55,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Delhi,77.23,28.66,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Pune,73.86,18.52,1700 control,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Srirangapatna,76.69,12.42,1700 control,8300 row,8300,8300,8300,—,—,—,—,mysore,mysore
+Hyderabad,78.49,17.39,1700 control,8318 row,8318,8318,8318,—,—,—,—,golconda,golconda
+Calcutta,88.36,22.57,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Madras,80.27,13.08,1700 control,absent,—,—,—,—,—,—,—,—,—
+Bombay,72.83,18.94,1700 control,absent,—,—,—,—,—,—,—,—,—
+Kandy,80.64,7.29,1700 control,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Colombo,79.86,6.93,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_ceylon,portuguese_ceylon
+Bangkok,100.5,13.75,1700 control,8534 row,8495,8534,8534,—,—,—,—,ayutthaya,ayutthaya
+Amarapura,96.05,21.9,1700 control,8500 row,8459,8500,8500,—,—,—,—,taungoo,taungoo
+Huế,107.58,16.47,1700 control,8325 row,8325,8325,8325,—,—,—,—,nguyen_lords,nguyen_lords
+Gia Định,106.7,10.78,1700 control,8438 row,8438,8438,8438,—,—,—,—,post_angkor,post_angkor
+Beijing,116.39,39.91,1700 control,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Lhasa,91.12,29.65,1700 control,8531 withheld,8410,8531,8531,—,—,—,—,—,—
+Kashgar,75.99,39.47,1700 control,8424 row,8424,8424,8424,—,—,—,—,yarkent,yarkent
+Seoul,126.98,37.57,1700 control,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+Edo,139.77,35.68,1700 control,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Batavia,106.82,-6.14,1700 control,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Manila,120.98,14.59,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Washington,-77.04,38.9,1700 control,absent,—,—,—,—,—,—,—,—,—
+New Orleans,-90.07,29.96,1700 control,absent,—,—,—,—,—,—,—,—,—
+St Louis,-90.19,38.63,1700 control,absent,—,—,—,—,—,—,—,—,—
+Mexico City,-99.13,19.43,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Havana,-82.37,23.13,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Port-au-Prince,-72.33,18.54,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Cap-Français,-72.2,19.76,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Rio de Janeiro,-43.18,-22.91,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Buenos Aires,-58.38,-34.61,1700 control,absent,—,—,—,—,—,—,—,—,—
+Lima,-77.04,-12.05,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Bogotá,-74.07,4.61,1700 control,absent,—,—,—,—,—,—,—,—,—
+Québec,-71.21,46.81,1700 control,absent,—,—,—,—,—,—,—,—,—
+Sitka,-135.33,57.05,1700 control,absent,—,—,—,—,—,—,—,—,—
+Honolulu,-157.86,21.31,1700 control,absent,—,—,—,—,—,—,—,—,—
+Sydney,151.21,-33.87,1700 control,absent,—,—,—,—,—,—,—,—,—
+Cape Town,18.42,-33.93,1700 control,absent,—,—,—,—,—,—,—,—,—
+Kumasi,-1.625,6.7,1700 control,absent,—,—,—,—,—,—,—,—,—
+Old Oyo,4.3075,8.97472,1700 control,absent,—,—,—,—,—,—,—,—,—
+Oyo,3.93,7.85,1700 control,absent,—,—,—,—,—,—,—,—,—
+Abomey,1.99,7.18,1700 control,absent,—,—,—,—,—,—,—,—,—
+Gondar,37.47,12.6,1700 control,8366 row,8366,8366,8366,—,—,—,—,ethiopian_empire,ethiopian_empire
+Zanzibar,39.19,-6.16,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Antananarivo,47.52,-18.91,1700 control,absent,—,—,—,—,—,—,—,—,—
+Marengo,8.68,44.89,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Hohenlinden,11.99,48.16,1700 control,7761 row,7761,7761,7761,—,—,—,—,bavaria_1800,bavaria_1800
+Abukir,30.07,31.32,1700 control,absent,—,—,—,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Rosetta,30.42,31.4,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Philadelphia,-75.16,39.95,1700 control,absent,—,—,—,—,—,—,—,—,—
+Richmond,-77.44,37.54,1700 control,absent,—,—,—,—,—,—,—,—,—
+Mount Vernon,-77.09,38.71,1700 control,absent,—,—,—,—,—,—,—,—,—
+Monticello,-78.45,38.01,1700 control,absent,—,—,—,—,—,—,—,—,—
+Mukden,123.42,41.79,1700 control,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Frankfurt,8.68,50.11,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Hamburg,9.99,53.55,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Florence,11.26,43.77,1700 control,8513 row,8338,8513,8513,florence,florence,florence,florence,florence,florence
+Parma,10.33,44.8,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Bologna,11.34,44.49,1700 control,8522 row,8234|8460,8510|8522,8510|8522,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states
+Ljubljana,14.51,46.05,1700 control,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Venice (Mestre),12.24,45.49,1700 control,absent,—,—,—,—,—,—,—,—,—
+Kuwait City,47.98,29.37,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Lucknow,80.95,26.85,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Mysore,76.64,12.3,1700 control,8300 row,8300,8300,8300,—,—,—,—,mysore,mysore
+Arcot,79.33,12.9,1700 control,absent,—,—,—,—,—,—,—,—,—
+Pondicherry,79.81,11.93,1700 control,absent,—,—,—,—,—,—,—,—,—
+Phnom Penh,104.93,11.56,1700 control,8438 row,8438,8438,8438,—,—,—,—,post_angkor,post_angkor
+Hanoi,105.85,21.03,1700 control,8497 row,8497,8497,8497,—,—,—,—,trinh_lords,trinh_lords
+Malacca,102.25,2.2,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Singapore,103.85,1.29,1700 control,8012 row,8012,8012,8012,—,—,—,—,sultanate_of_johor,sultanate_of_johor
+Jakarta (centre),106.82,-6.18,1700 control,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Yogyakarta,110.37,-7.8,1700 control,8157 withheld|8422 row,8157|8422,8157|8422,8157|8422,—,—,—,—,mataram_sultanate,mataram_sultanate
+Macau,113.55,22.19,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+San Juan,-66.11,18.46,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Santo Domingo,-69.9,18.48,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Kingston,-76.79,17.99,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Fort-de-France,-61.07,14.61,1700 control,absent,—,—,—,—,—,—,—,—,—
+Guadeloupe,-61.68,16.17,1700 control,absent,—,—,—,—,—,—,—,—,—
+Port of Spain,-61.51,10.66,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Paramaribo,-55.17,5.85,1700 control,absent,—,—,—,—,—,—,—,—,—
+Cayenne,-52.33,4.94,1700 control,absent,—,—,—,—,—,—,—,—,—
+Bombay (Salsette),72.88,19.1,1700 control,8511 grouped,8397|8499,8511|8538,8511|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800
+Sydney (Parramatta),151.0,-33.81,1700 control,absent,—,—,—,—,—,—,—,—,—
+Saint-Cloud,2.2153,48.8464,1700 control,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Novhorod-Siverskyi,33.2667,51.9972,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+She County (Anhui),118.422,29.8697,1700 control,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Changzhou,119.968,31.782,1700 control,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Moscow,37.614,55.754,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Old Sitka,-135.371,57.125,1700 control,absent,—,—,—,—,—,—,—,—,—
+Padua,11.88,45.41,1700 control,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Verona,10.99,45.44,1700 control,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Madras (Fort St George),80.287,13.08,1700 control,absent,—,—,—,—,—,—,—,—,—
+San Juan (interior),-66.07,18.4,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+St Louis (west),-90.3,38.63,1700 control,absent,—,—,—,—,—,—,—,—,—
+Vieques,-65.5585,18.08675,1700 control,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Saona,-68.772,18.16925,1700 control,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Île à Vache,-73.704,18.105,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Selayar,120.43725,-6.179,1700 control,absent,—,—,—,—,—,—,—,—,—
+Rote,122.843,-10.91,1700 control,absent,—,—,—,—,—,—,—,—,—
+Laut,116.024,-3.7,1700 control,absent,—,—,—,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar
+Bali (Denpasar),115.216,-8.65,1700 control,7888 row,7888,7888,7888,—,—,—,—,bali_kingdom,bali_kingdom
+Makassar,119.42,-5.14,1700 control,7776 row,7776,7776,7776,—,—,—,—,gowa,gowa
+Ambon,128.18,-3.7,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Cardiff,-3.18,51.48,1700 control,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Belfast,-5.93,54.6,1700 control,8358 split,8358,8358,8358,—,—,—,ireland_1800,ireland_1800,ireland_1800
+Berwick-upon-Tweed,-2.002,55.77,1700 control,8525 split,8481|8491,8525|8536,8525|8536,—,—,—,scotland,scotland,scotland
+Carlisle,-2.94,54.89,1700 control,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Kelso,-2.43,55.6,1700 control,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Dunbar,-2.51,55.99,1700 control,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Dumfries,-3.61,55.07,1700 control,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Alnwick,-1.7,55.41,1700 control,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Strasbourg,7.75,48.58,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Barcelona,2.17,41.39,1700 control,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Gibraltar,-5.35,36.14,1700 control,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Brussels,4.35,50.85,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,southern_netherlands,southern_netherlands
+The Hague,4.31,52.08,1700 control,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+Narva,28.19,59.38,audit sample,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Ivangorod,28.22,59.37,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Riga,24.11,56.95,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Reval,24.75,59.44,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Königsberg,20.51,54.71,1700 control,7973 row,7973,7973,7973,—,—,—,—,ducal_prussia,ducal_prussia
+Prague,14.42,50.08,1700 control,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Palermo,13.36,38.12,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Cagliari,9.12,39.22,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Valletta,14.51,35.9,audit sample,absent,—,—,—,—,—,—,—,—,—
+Buda,19.04,47.5,audit sample,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Temesvár,21.23,45.75,audit sample,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Sarajevo,18.41,43.86,audit sample,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Kolozsvár,23.58,46.77,audit sample,8508 split,8461,8508,8508,—,—,—,—,transylvania,transylvania
+Kamianets-Podilskyi,26.58,48.68,audit sample,8521 row,8468,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Kyiv,30.52,50.45,audit sample,8521 row,8468,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Azov,39.42,47.11,audit sample,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Bakhchysarai,33.86,44.75,audit sample,8492 row,8492,8492,8492,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate
+Iași,27.59,47.16,audit sample,8508 split,8464,8508,8508,—,—,—,—,principality_of_moldavia,principality_of_moldavia
+Ragusa,18.11,42.64,audit sample,absent,—,—,—,—,—,—,—,—,—
+Zadar,15.23,44.12,audit sample,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Nafplio,22.8,37.57,1700 control,8504 grouped,8456,8504,8504,—,—,—,—,—,—
+Muscat,58.59,23.61,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Isfahan,51.68,32.65,audit sample,8526 row,8489,8526,8526,safavid,safavid,safavid,safavid,safavid,safavid
+Agra,78.02,27.18,audit sample,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Aurangabad,75.34,19.88,1700 control,8501 grouped,8363,8501,8501,—,mughal,mughal,—,mughal,mughal
+Satara,74.0,17.68,1700 control,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Raigad,73.45,18.23,1700 control,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Bijapur,75.71,16.83,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Madurai,78.12,9.92,audit sample,8298 row,8298,8298,8298,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks
+Thanjavur,79.14,10.79,1700 control,8345 row,8345,8345,8345,—,—,—,—,thanjavur,thanjavur
+Goa,73.91,15.5,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Surat,72.83,21.17,audit sample,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Dhaka,90.41,23.81,audit sample,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Kathmandu,85.32,27.71,audit sample,5211 row,5211,5211,5211,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur
+Gorkha,84.63,28.0,audit sample,8437 row,8437,8437,8437,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom
+Ava,96.0,21.86,audit sample,8500 row,8459,8500,8500,—,—,—,—,taungoo,taungoo
+Ayutthaya,100.56,14.35,audit sample,8534 row,8495,8534,8534,—,—,—,—,ayutthaya,ayutthaya
+Johor,103.62,1.63,audit sample,8012 row,8012,8012,8012,—,—,—,—,sultanate_of_johor,sultanate_of_johor
+Hami,93.51,42.83,audit sample,8519 withheld,8401,8519,8519,—,—,—,—,—,—
+Urga,106.92,47.92,audit sample,8512 withheld,8396,8512,8512,—,—,—,—,—,—
+Tainan,120.2,23.0,audit sample,absent,—,—,—,—,—,—,—,—,—
+Nagasaki,129.88,32.75,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Montreal,-73.56,45.51,audit sample,absent,—,—,—,—,—,—,—,—,—
+Onondaga,-76.15,42.95,audit sample,8326 row,8326,8326,8326,—,—,—,—,haudenosaunee,haudenosaunee
+Boston,-71.06,42.36,audit sample,absent,—,—,—,—,—,—,—,—,—
+New York,-74.0,40.71,audit sample,absent,—,—,—,—,—,—,—,—,—
+Jamestown,-76.78,37.21,audit sample,absent,—,—,—,—,—,—,—,—,—
+Williamsburg,-76.71,37.27,audit sample,absent,—,—,—,—,—,—,—,—,—
+Charleston,-79.93,32.78,1700 control,absent,—,—,—,—,—,—,—,—,—
+St Augustine,-81.31,29.89,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Santa Fe,-105.94,35.69,audit sample,absent,—,—,—,—,—,—,—,—,—
+Biloxi,-88.89,30.4,1700 control,absent,—,—,—,—,—,—,—,—,—
+Detroit,-83.05,42.33,audit sample,absent,—,—,—,—,—,—,—,—,—
+Port Royal,-76.84,17.94,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Bridgetown,-59.61,13.1,1700 control,absent,—,—,—,—,—,—,—,—,—
+Cartagena,-75.48,10.4,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Potosí,-65.75,-19.58,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Salvador,-38.5,-12.98,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+San Ignacio Miní,-55.53,-27.26,audit sample,absent,—,—,—,—,—,—,—,—,—
+Cape Coast,-1.25,5.11,audit sample,absent,—,—,—,—,—,—,—,—,—
+Elmina,-1.35,5.08,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Benin City,5.63,6.34,audit sample,absent,—,—,—,—,—,—,—,—,—
+Timbuktu,-3.0,16.77,audit sample,absent,8483,—,—,—,—,—,—,—,—
+Mombasa,39.67,-4.05,audit sample,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Meknes,-5.55,33.895,1700 control,8524 row,8483,8524,8524,—,—,—,—,saadi,saadi
+Astrakhan,48.04,46.35,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Andorra la Vella,1.52,42.51,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+La Seu d'Urgell,1.46,42.36,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Avignon,4.81,43.95,1700 control,7544 row|8480 row,7544|8475|8480,7544|8475|8480,7544|8475|8480,france,france,france,france,comtat_venaissin,comtat_venaissin
+Carpentras,5.05,44.06,1700 control,7544 row|8480 row,7544|8475|8480,7544|8475|8480,7544|8475|8480,france,france,france,france,comtat_venaissin,comtat_venaissin
+Nancy,6.18,48.69,1700 control,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Bremen,8.8,53.08,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Stade,9.47,53.6,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Wismar,11.46,53.89,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Stralsund,13.09,54.31,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Szczecin,14.55,53.43,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Danzig,18.65,54.35,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Memel,21.14,55.71,1700 control,7973 row,7973,7973,7973,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Magdeburg,11.63,52.13,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Kazan,49.12,55.79,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Zaporizhzhia,35.14,47.84,1700 control,absent,—,—,—,—,—,—,—,—,—
+Poltava,34.55,49.59,1700 control,absent,—,—,—,—,—,—,—,—,—
+Kharkiv,36.23,49.99,1700 control,absent,—,—,—,—,—,—,—,—,—
+Edirne,26.56,41.68,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Corinth,22.93,37.94,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Split,16.44,43.51,1700 control,absent,—,—,—,venice,venice,venice,venice,venice,venice
+Naples inland,14.26,40.9,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Kandy upland,80.71,7.3,1700 control,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Jaffna,80.01,9.66,audit sample,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Galle,80.22,6.04,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_ceylon,portuguese_ceylon
+Trincomalee,81.23,8.57,audit sample,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Malacca inland,102.32,2.3,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Palembang,104.75,-2.98,1700 control,8219 withheld,8219,8219,8219,—,—,—,—,—,—
+Banten,106.15,-6.05,1700 control,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Banda Aceh,95.32,5.55,1700 control,8307 row,8307,8307,8307,—,—,—,—,sultanate_of_aceh,sultanate_of_aceh
+Ternate,127.37,0.79,audit sample,absent,—,—,—,—,—,—,—,—,—
+Makassar inland,119.47,-5.16,1700 control,7776 row,7776,7776,7776,—,—,—,—,gowa,gowa
+Mombasa inland,39.6,-4.02,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Elmina inland,-1.37,5.15,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Cape Town inland,18.59,-33.89,1700 control,absent,—,—,—,—,—,—,—,—,—
+Muscat inland,58.55,23.51,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Muscat component,58.73,23.32,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Curaçao,-68.96,12.15,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Aruba,-69.98,12.52,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Kolkata inland,88.4,22.53,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Fort Maurepas,-88.83,30.41,1700 control,absent,—,—,—,—,—,—,—,—,—
+Fort Detroit,-83.05,42.33,1700 control,absent,—,—,—,—,—,—,—,—,—
+Fort Orange,-73.75,42.65,1700 control,absent,—,—,—,—,—,—,—,—,—
+Albany,-73.76,42.65,1700 control,absent,—,—,—,—,—,—,—,—,—
+Quebec inland,-71.3,46.8,1700 control,absent,—,—,—,—,—,—,—,—,—
+Macau inland,113.55,22.2,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Tainan inland,120.29,23.0,1700 control,absent,—,—,—,—,—,—,—,—,—
+Narva west,28.1,59.4,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Neva south,30.3,59.78,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Neva north,30.31,60.08,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Nyen,30.4,59.94,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Fort William,88.35,22.57,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Raigarh coast,73.05,18.5,1700 control,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+Corfu,19.83,39.65,audit sample,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Gotland,18.52,57.51,audit sample,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Man,-4.55,54.24,1700 control,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Java east,114.3,-8.2,1700 control,7861 row,7861,7861,7861,—,—,—,—,blambangan,blambangan
+Sardinia inland,9.0,39.35,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Gibraltar hinterland,-5.4,36.22,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Saadi remnant,-5.86,29.76,1700 control,8524 row,8483,8524,8524,—,—,—,—,saadi,saadi
+Don control,42.05,49.33,1700 control,8487 row,8487,8487,8487,—,—,—,—,don_cossacks,don_cossacks
+Phan Rang,108.99,11.57,1700 control,8052 row,8052,8052,8052,champa,champa,champa,champa,champa,champa
+Saray,47.25,47.2,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Lalibela,39.0462,12.0356,1700 control,8366 row,8366,8366,8366,—,—,—,—,ethiopian_empire,ethiopian_empire
+Yorktown,-76.51,37.24,1700 control,absent,—,—,—,—,—,—,—,—,—
+Genoa inland,8.94,44.48,1700 control,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Veneto (Treviso),12.25,45.67,1700 control,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Zealand (Roskilde),12.08,55.64,1700 control,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Helsinki inland (Vantaa),25.04,60.29,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Malta interior (Rabat),14.39,35.88,1700 control,absent,—,—,—,—,—,—,—,—,—
+Thrace (Çatalca),28.46,41.14,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Algiers inland (Blida),2.83,36.47,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Bombay inland (Thane),72.97,19.22,1700 control,8511 grouped,8397|8499,8511|8538,8511|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800
+Louisiana interior,-90.3,30.0,1700 control,absent,—,—,—,—,—,—,—,—,—
+Buenos Aires inland (Morón),-58.62,-34.65,1700 control,absent,—,—,—,—,—,—,—,—,—
+Oahu interior,-158.0,21.48,1700 control,absent,—,—,—,—,—,—,—,—,—
+Oyo northern control,4.12,8.9,1700 control,absent,—,—,—,—,—,—,—,—,—
+Pondicherry inland (Villianur),79.76,11.91,1700 control,absent,—,—,—,—,—,—,—,—,—
+Cayenne inland,-52.39,4.86,1700 control,absent,—,—,—,—,—,—,—,—,—
+Barcelona inland (Sabadell),2.11,41.55,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Gibraltar inland (San Roque),-5.39,36.21,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Ragusa inland,18.13,42.68,1700 control,7055 row,7055,7055,7055,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa
+Morea (Argos),22.72,37.63,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Barbados interior,-59.55,13.16,1700 control,absent,—,—,—,—,—,—,—,—,—
+Cartagena inland,-75.43,10.37,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Split inland (Klis),16.52,43.56,1700 control,absent,—,—,—,venice,venice,venice,venice,venice,venice
+Ternate interior,127.34,0.81,1700 control,absent,—,—,—,—,—,—,—,—,—
+Albany inland,-73.9,42.68,1700 control,absent,—,—,—,—,—,—,—,—,—
+A Coruña,-8.41,43.36,1700 control,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Riga left bank,24.05,56.95,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Chiari,9.933,45.533,1700 control,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Carpi near Legnago,11.39486,45.13719,1700 control,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Traventhal,10.32,53.9,1700 control,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Klagenfurt,14.31,46.62,1700 control,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Baden,8.25,48.76,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Dacca inland,90.4,23.8,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Anyer,105.88,-6.07,1700 control,8314 row,8314,8314,8314,—,—,—,—,—,—
+Bremen-Verden (Verden),9.23,52.92,1700 control,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Fort Jesus,39.68,-4.062,audit sample,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Goa inland (Ponda),74.01,15.4,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Leipzig,12.37,51.34,1700 control,8432 row,8432,8432,8432,—,—,—,—,saxony_1800,saxony_1800
+Potsdam,13.06,52.4,1700 control,8431 row,8431,8431,8431,—,—,—,—,brandenburg_electorate,brandenburg_electorate
+Białystok,23.16,53.13,1700 control,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Speyer,8.43,49.32,1700 control,8226 row,8226,8226,8226,—,—,—,—,trier,trier
+Cádiz,-6.29,36.53,1700 control,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Arad,21.32,46.18,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Petrovaradin,19.86,45.25,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Buda east bank,19.08,47.49,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Serbia (Niš),21.9,43.32,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Rhodes,28.12,36.3,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Öland,16.53,56.72,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Åland,19.96,60.18,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Bornholm,14.91,55.12,1700 control,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Islay,-6.22,55.76,audit sample,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Jaffna (Delft),79.7,9.52,1700 control,absent,—,—,—,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Mannar,79.9,8.98,audit sample,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Kandy south (Nuwara Eliya),80.78,6.97,1700 control,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Curaçao interior,-69.0,12.17,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Oran,-0.64,35.7,1700 control,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Chandernagore,88.36,22.86,1700 control,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Pondicherry (French component),79.8,11.9,1700 control,absent,—,—,—,—,—,—,—,—,—
+Montreal (us-052),-73.5554,45.5022,1700 control,absent,—,—,—,—,—,—,—,—,—
+Montreal (card point),-73.585,45.502,1700 control,absent,—,—,—,—,—,—,—,—,—
+Santa Fe (us-059),-105.9385,35.6876,1700 control,absent,—,—,—,—,—,—,—,—,—
+Khuldabad (wh-704),75.1888,20.0095,1700 control,8501 grouped,8363,8501,8501,—,mughal,mughal,—,mughal,mughal
+Khuldabad (card point),75.1888,20.0095,1700 control,8501 grouped,8363,8501,8501,—,mughal,mughal,—,mughal,mughal
+Salem (us-193),-70.8972,42.5194,1700 control,absent,—,—,—,—,—,—,—,—,—
+Azov (ru-282),39.4181,47.1083,1700 control,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Streltsy uprising of 1698 (ru-284),36.8459,55.9216,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Stockholm (ru-287),18.0686,59.3294,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Stockholm (card point),18.095,59.353,1700 control,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Narva (ru-288),28.1961,59.3758,1700 control,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Poltava (ru-292),34.5514,49.5894,1700 control,absent,—,—,—,—,—,—,—,—,—
+Poltava (card point),34.57,49.574,1700 control,absent,—,—,—,—,—,—,—,—,—
+Dungannon,-6.77,54.5,audit sample,absent,—,—,—,—,—,—,—,—,—
+Galway,-9.05,53.27,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Cork,-8.47,51.9,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Kinsale,-8.52,51.705,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Baltimore (Ireland),-9.374,51.484,audit sample,absent,—,—,—,—,—,—,—,—,—
+Charles Fort site,-8.499,51.697,audit sample,8525 split,8481|8491,8525|8536,8525|8536,—,—,—,—,—,—
+Castlehaven,-9.18,51.53,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Cork inland,-8.54,51.94,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Bandon,-8.74,51.75,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Youghal,-7.85,51.95,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Limerick,-8.62,52.66,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Kilkenny,-7.25,52.65,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Armagh,-6.65,54.35,audit sample,absent,—,—,—,—,—,—,—,—,—
+Derry,-7.32,55.0,audit sample,absent,—,—,—,—,—,—,—,—,—
+Donegal,-8.11,54.65,audit sample,absent,—,—,—,—,—,—,—,—,—
+Ballycastle,-6.25,55.2,audit sample,8358 split,8358,8358,8358,—,—,—,ireland_1800,ireland_1800,ireland_1800
+Carrickfergus,-5.81,54.72,audit sample,8358 split,8358,8358,8358,—,—,—,ireland_1800,ireland_1800,ireland_1800
+Isle of Man,-4.55,54.23,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Orkney,-3.1,59.0,audit sample,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Calais,1.86,50.95,audit sample,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Lyon,4.84,45.76,audit sample,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Bourg-en-Bresse,5.225,46.205,audit sample,8467 row,8467,8467,8467,—,—,—,—,duchy_of_savoy,duchy_of_savoy
+Saluzzo,7.49,44.65,audit sample,8467 row,8467,8467,8467,—,—,—,—,duchy_of_savoy,duchy_of_savoy
+Porto,-8.61,41.15,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Badajoz,-6.97,38.88,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Elvas,-7.16,38.88,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Lisbon seat,-9.139,38.708,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Évora,-7.91,38.57,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Coimbra,-8.42,40.21,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Faro,-7.93,37.02,audit sample,absent,—,—,—,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Olivenza,-7.1,38.68,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Seville,-5.99,37.39,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Valladolid,-4.73,41.65,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Antwerp,4.4,51.22,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,southern_netherlands,southern_netherlands
+Nieuwpoort,2.75,51.13,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,southern_netherlands,southern_netherlands
+Ostend,2.92,51.23,audit sample,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+Bruges,3.22,51.21,audit sample,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+Oslo,10.75,59.91,audit sample,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Tartu,26.72,58.38,audit sample,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Narva castle,28.2,59.375,audit sample,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Jõhvi,27.42,59.36,audit sample,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Smolensk,32.05,54.78,audit sample,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Trier,6.64,49.75,audit sample,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Ferrara,11.62,44.84,audit sample,8522 row,8234|8460,8510|8522,8510|8522,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states
+Chios,26.02,38.32,audit sample,8241 row|8504 grouped,8241|8456,8241|8504,8241|8504,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,ottoman,ottoman
+Chios town,26.14,38.37,audit sample,8241 row|8504 grouped,8241|8456,8241|8504,8241|8504,—,—,—,—,—,—
+Lesbos,26.26,39.19,audit sample,8504 grouped,8456,8504,8504,—,—,—,—,—,—
+Corsica,9.15,42.24,audit sample,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Ösel,22.5,58.32,audit sample,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Terceira,-27.2,38.69,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+São Miguel,-25.48,37.78,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Porto Santo,-16.34,33.06,audit sample,absent,—,—,—,—,—,—,—,—,—
+Tenerife,-16.55,28.29,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Madeira,-16.95,32.75,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Santiago (Cabo Verde),-23.6,15.05,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Győr,17.63,47.69,audit sample,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Eger,20.38,47.9,audit sample,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Kanizsa,16.986,46.455,audit sample,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Alba Iulia,23.57,46.07,audit sample,8508 split,8461,8508,8508,—,—,—,—,transylvania,transylvania
+Mirăslău,23.72,46.36,audit sample,8508 split,8461,8508,8508,—,—,—,—,transylvania,transylvania
+Guruslău,22.99,47.28,audit sample,8508 split,8461,8508,8508,—,—,—,—,transylvania,transylvania
+Suceava,26.26,47.65,audit sample,8508 split,8464,8508,8508,—,—,—,—,principality_of_moldavia,principality_of_moldavia
+Târgoviște,25.46,44.93,audit sample,8508 split,8097,8508,8508,—,—,—,—,wallachia_1800,wallachia_1800
+Hormuz,56.45,27.07,audit sample,absent,—,—,—,—,—,—,—,—,—
+Qeshm,55.9,26.8,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Bahrain,50.55,26.1,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Yerevan,44.51,40.18,audit sample,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Tabriz,46.29,38.08,audit sample,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Fatehpur Sikri,77.66,27.09,audit sample,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Burhanpur,76.23,21.31,audit sample,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Asirgarh,76.29,21.47,audit sample,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Ahmadnagar,74.73,19.08,audit sample,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+Ahmadnagar fort,74.758,19.096,audit sample,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+Berar (Ellichpur),77.51,21.26,audit sample,8501 grouped,8363,8501,8501,—,mughal,mughal,—,mughal,mughal
+Golconda,78.4,17.38,audit sample,8318 row,8318,8318,8318,—,—,—,—,golconda,golconda
+Chandragiri,79.32,13.58,audit sample,absent,—,—,—,—,—,—,—,—,—
+Tanjore,79.14,10.79,audit sample,8345 row,8345,8345,8345,—,—,—,—,thanjavur,thanjavur
+Old Goa,73.912,15.503,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Panjim,73.83,15.49,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Margao,73.96,15.28,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Salcete,73.99,15.25,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Bardez,73.83,15.6,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Ponda,74.01,15.4,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Cochin,76.3,9.97,audit sample,absent,—,—,—,—,—,—,—,—,—
+Daman,72.85,20.4,audit sample,8501 grouped,—,8501,8501,—,mughal,mughal,—,mughal,mughal
+Bassein,72.82,19.33,audit sample,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+Diu,70.99,20.71,audit sample,8501 grouped,8458,8501,8501,—,—,—,—,—,—
+Pulicat,80.32,13.42,audit sample,8516 row,8460|8474|8494,8516|8520,8516|8520,spanish_empire,—,—,spanish_empire,—,—
+Kotte,79.9,6.89,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_ceylon,portuguese_ceylon
+Batticaloa,81.68,7.73,audit sample,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Pegu,96.48,17.34,audit sample,8534 row,8495,8534,8534,—,—,—,—,ayutthaya,ayutthaya
+Toungoo,96.44,18.94,audit sample,8534 row,8459,8534,8534,—,—,—,—,ayutthaya,ayutthaya
+Mrauk U,93.19,20.6,audit sample,8443 row,8443,8443,8443,—,—,—,—,mrauk_u,mrauk_u
+Vientiane,102.61,17.97,audit sample,8537 row,8493,8537,8537,—,—,—,—,lan_xang,lan_xang
+Cao Bằng,106.25,22.67,audit sample,8469 row,8469,8469,8469,—,—,—,—,mac,mac
+Đông Kinh,105.85,21.03,audit sample,8497 row,8497,8497,8497,—,—,—,—,trinh_lords,trinh_lords
+Bantam,106.15,-6.04,audit sample,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Jacatra,106.81,-6.14,audit sample,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Tidore,127.4,0.68,audit sample,absent,—,—,—,—,—,—,—,—,—
+Macao,113.55,22.19,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Nanjing,118.8,32.06,audit sample,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Hetu Ala,124.91,41.72,audit sample,absent,—,—,—,—,—,—,—,—,—
+Busan,129.07,35.18,audit sample,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+Noryang,127.9167,34.7833,audit sample,8505 row,8455,8505,8505,—,—,—,—,joseon,joseon
+Kyoto,135.77,35.01,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Osaka,135.5,34.69,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Osaka Castle,135.526,34.688,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Sekigahara,136.4669,35.3655,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Hiroshima,132.46,34.39,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Sendai,140.87,38.27,audit sample,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Shuri,127.72,26.22,audit sample,8503 split,8470,8503,8503,—,tokugawa,tokugawa,—,ryukyu,ryukyu
+Kagoshima,130.56,31.6,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Kumamoto,130.71,32.8,audit sample,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Tsushima,129.34,34.4,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Sado,138.36,38.0,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Awaji,134.84,34.34,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Shikoku,133.6,33.75,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Hokkaido,141.35,43.06,audit sample,absent,—,—,—,—,—,—,—,—,—
+Miyako,125.31,24.79,audit sample,8503 split,8470,8503,8503,—,tokugawa,tokugawa,—,ryukyu,ryukyu
+Tadoussac,-69.72,48.14,audit sample,absent,—,—,—,—,—,—,—,—,—
+Roanoke,-75.66,35.93,audit sample,absent,—,—,—,—,—,—,—,—,—
+San Juan de los Caballeros,-106.07,36.05,audit sample,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Port Royal (Acadia),-65.61,44.71,audit sample,absent,—,—,—,—,—,—,—,—,—
+Asunción,-57.63,-25.28,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+San Ignacio Guazú,-57.03,-26.87,audit sample,8463 withheld,8463,8463,8463,—,—,—,—,—,—
+Yaguarón,-57.28,-25.56,audit sample,8463 withheld,8463,8463,8463,—,—,—,—,—,—
+Santiago,-70.67,-33.45,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Curalaba,-72.86,-38.03,audit sample,absent,8460|8474|8494,—,—,spanish_empire,—,—,spanish_empire,—,—
+Concepción,-73.05,-36.83,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Valdivia,-73.24,-39.81,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Recife,-34.88,-8.05,audit sample,absent,—,—,—,—,—,—,—,—,—
+Marrakech,-7.98,31.63,audit sample,8524 row,8483,8524,8524,—,—,—,—,saadi,saadi
+Fez,-5.0,34.04,audit sample,8524 row,8483,8524,8524,—,—,—,—,saadi,saadi
+Gao,-0.04,16.27,audit sample,absent,8483,—,—,—,—,—,—,—,—
+Jenne,-4.56,13.91,audit sample,absent,8483,—,—,—,—,—,—,—,—
+Ayorou (Niger),0.91,14.73,audit sample,absent,—,—,—,—,—,—,—,—,—
+M’banza-Kongo,14.25,-6.27,audit sample,7604 row,7604,7604,7604,kongo,kongo,kongo,kongo,kongo,kongo
+Luanda,13.24,-8.84,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Mozambique Island,40.735,-15.038,audit sample,absent,—,—,—,—,—,—,—,—,—
+Mozambique mainland,40.5,-15.1,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Kilwa,39.52,-8.96,audit sample,absent,—,—,—,—,—,—,—,—,—
+Njimi,14.97,14.2,audit sample,8382 row,8382,8382,8382,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu
+Ngazargamu,12.97,13.1,audit sample,8382 row,8382,8382,8382,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu
+Harar,42.12,9.31,audit sample,absent,—,—,—,—,—,—,—,—,—
+Hawaiʻi,-155.5,19.6,audit sample,absent,—,—,—,—,—,—,—,—,—
+Dendi (Gaya),3.45,11.88,audit sample,absent,—,—,—,—,—,—,—,—,—
+Dendi (Malanville),3.39,11.87,audit sample,absent,—,—,—,—,—,—,—,—,—
+Mombasa mainland,39.57,-4.0,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Jenne river,-4.55,13.87,audit sample,absent,8483,—,—,—,—,—,—,—,—
+Loanda mainland,13.33,-8.88,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Ndongo (Kabasa region),14.82,-9.45,audit sample,absent,—,—,—,—,—,—,—,—,—
+Pulicat coast,80.32,13.29,audit sample,8516 row,8460|8474|8494,8516|8520,8516|8520,spanish_empire,—,—,spanish_empire,—,—
+Bantam inland,106.13,-6.13,audit sample,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Ambon fort,128.18,-3.69,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Macao peninsula,113.544,22.193,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Jacatra harbor,106.81,-6.12,audit sample,8314 row,8314,8314,8314,—,—,—,—,—,—
+Miyako inland,125.34,24.79,audit sample,8503 split,8470,8503,8503,—,tokugawa,tokugawa,—,ryukyu,ryukyu
+Manila inland,121.08,14.65,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Kyushu inland,130.91,32.84,audit sample,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Kyoto palace,135.762,35.025,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Macao (Guangdong control),113.39,22.47,audit sample,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Tahiti,-149.5,-17.6,audit sample,absent,—,—,—,—,—,—,—,—,—
+Hawaiʻi (Oʻahu inland),-158.0,21.48,audit sample,absent,—,—,—,—,—,—,—,—,—
+Port Royal inland,-65.59,44.73,audit sample,absent,—,—,—,—,—,—,—,—,—
+Copenhagen inland (Zealand),12.02,55.58,audit sample,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Helsinki historical site,24.98,60.22,audit sample,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Melaka fort,102.251,2.191,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Elmina fort,-1.348,5.082,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Nagasaki inland,129.95,32.83,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Valletta harbour,14.515,35.898,audit sample,absent,—,—,—,—,—,—,—,—,—
+Goa (Tiswadi interior),73.89,15.46,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Chios (island interior),26.02,38.32,audit sample,8241 row|8504 grouped,8241|8456,8241|8504,8241|8504,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,ottoman,ottoman
+Amakusa (Shimoshima),130.07,32.38,audit sample,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Hirado,129.55,33.36,audit sample,absent,—,—,—,—,—,—,—,japan_west,japan_west
+Vijayanagara (Hampi),76.46,15.33,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Penukonda,77.59,14.08,audit sample,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Budesheim,8.82,50.2,audit sample,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Osaka inland,135.57,34.67,audit sample,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Taiwan (Tainan hinterland),120.32,23.02,audit sample,absent,—,—,—,—,—,—,—,—,—
+Funchal inland,-16.93,32.7,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Milan inland,9.16,45.52,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Sicily (Enna),14.28,37.56,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Ragusa peninsula,18.108,42.64,audit sample,absent,—,—,—,—,—,—,—,—,—
+Jianzhou (Fushun),123.96,41.86,audit sample,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Qinghai Lake,100.15,36.87,audit sample,8530 row,8395,8530,8530,—,—,—,—,tumed,tumed
+Ordos,109.85,39.6,audit sample,8512 withheld,8396,8512,8512,—,—,—,—,—,—
+Amdo (Kokonor shore),100.7,36.78,audit sample,8530 row,8395,8530,8530,—,—,—,—,tumed,tumed
+Bassein fort,72.81,19.33,audit sample,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+Hami oasis,93.5,42.82,audit sample,8519 withheld,8401,8519,8519,—,—,—,—,—,—
+Atlantic Canary (Tenerife),-16.57,28.27,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Orkney (Kirkwall),-2.96,58.98,audit sample,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Galway inland,-8.98,53.33,audit sample,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Narva (Ivangorod),28.216,59.374,audit sample,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Belfast inland,-5.97,54.59,audit sample,8358 split,8358,8358,8358,—,—,—,ireland_1800,ireland_1800,ireland_1800
+Naples Tyrrhenian interior,14.37,40.94,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Madeira interior,-16.94,32.77,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Azores (Terceira),-27.216,38.72,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Atlantic Canary (Gran Canaria),-15.58,27.96,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Macao (Zhuhai),113.57,22.27,audit sample,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Asturias coast,-5.66,43.53,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Genoa (Ligurian hills),8.96,44.48,audit sample,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Valladolid (court),-4.727,41.655,audit sample,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Aussa (Asaita),41.44,11.57,audit sample,8366 row,8366,8366,8366,—,—,—,—,ethiopian_empire,ethiopian_empire
+Japan overlap 1,130.68280269531533,32.20383249176666,8503∩8523,8503 split|8523 row,8484,8503|8523,8503|8523,—,tokugawa,tokugawa,—,japan_west,japan_west
+Japan overlap 2,131.06716642450758,32.513581570532544,8503∩8523,8503 split|8523 row,8484,8503|8523,8503|8523,—,tokugawa,tokugawa,—,japan_west,japan_west
+Japan overlap 3,130.49376248249678,33.022746990646844,8503∩8523,8503 split|8523 row,8484,8503|8523,8503|8523,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Japan overlap 4,131.07172933317392,32.37478575491413,8503∩8523,8503 split|8523 row,8484,8503|8523,8503|8523,—,tokugawa,tokugawa,—,japan_west,japan_west
+Japan overlap 5,134.6745320320659,34.19464951108967,8503∩8523,8503 split|8523 row,8484,8503|8523,8503|8523,—,—,—,—,—,—
+Japan overlap 6,136.79138204009118,36.78152090186513,8503∩8523,8503 split|8523 row,8484,8503|8523,8503|8523,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 5211/0,85.419811,27.768803,part interior,5211 row,5211,5211,5211,kantipur,kantipur,kantipur,kantipur,kantipur,kantipur
+Row 7055/0,18.342238,42.593702,part interior,7055 row,7055,7055,7055,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa
+Row 7055/1,17.706951,42.723766,part interior,7055 row,7055,7055,7055,—,—,—,—,—,—
+Row 7055/2,18.032961,42.853868,part interior,7055 row,7055,7055,7055,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa
+Row 7544/0,5.106588,44.156942,part interior,7544 row|8480 row,7544|8475|8480,7544|8475|8480,7544|8475|8480,france,france,france,france,comtat_venaissin,comtat_venaissin
+Row 7604/0,14.125571,-6.239529,part interior,7604 row,7604,7604,7604,kongo,kongo,kongo,kongo,kongo,kongo
+Row 7604/1,14.588089,-4.889488,part interior,7604 row,7604,7604,7604,kongo,kongo,kongo,kongo,kongo,kongo
+Row 7604/2,15.023648,-4.439475,part interior,7604 row,7604,7604,7604,kongo,kongo,kongo,kongo,kongo,kongo
+Row 7761/0,12.09158,48.356855,part interior,7761 row,7761,7761,7761,—,—,—,—,bavaria_1800,bavaria_1800
+Row 7776/0,119.430406,-5.24307,part interior,7776 row,7776,7776,7776,—,—,—,—,gowa,gowa
+Row 7814/0,120.087975,-4.98592,part interior,7814 row,7814,7814,7814,—,—,—,—,bone_sultanate,bone_sultanate
+Row 7861/0,113.350204,-7.782431,part interior,7861 row,7861,7861,7861,—,—,—,—,blambangan,blambangan
+Row 7888/0,115.064707,-8.425307,part interior,7888 row,7888,7888,7888,—,—,—,—,bali_kingdom,bali_kingdom
+Row 7906/0,125.163454,7.646595,part interior,7906 row,7906,7906,7906,—,—,—,—,sultanate_of_maguindanao,sultanate_of_maguindanao
+Row 7966/0,114.884615,-3.410873,part interior,7966 row,7966,7966,7966,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar
+Row 7973/0,21.254667,54.511343,part interior,7973 row,7973,7973,7973,—,—,—,—,ducal_prussia,ducal_prussia
+Row 8004/0,119.974518,5.203665,part interior,8004 row,8004,8004,8004,—,—,—,—,sultanate_of_sulu,sultanate_of_sulu
+Row 8004/1,121.101604,5.975116,part interior,8004 row,8004,8004,8004,—,—,—,—,sultanate_of_sulu,sultanate_of_sulu
+Row 8004/2,122.017579,6.585849,part interior,8004 row,8004,8004,8004,—,—,—,—,sultanate_of_sulu,sultanate_of_sulu
+Row 8012/0,104.795024,-0.325068,part interior,8012 row,8012,8012,8012,—,—,—,—,—,—
+Row 8012/1,102.173093,0.124944,part interior,8012 row,8012,8012,8012,—,—,—,—,sultanate_of_johor,sultanate_of_johor
+Row 8012/2,103.289381,0.799963,part interior,8012 row,8012,8012,8012,—,—,—,—,—,—
+Row 8012/3,104.355091,1.02497,part interior,8012 row,8012,8012,8012,—,—,—,—,sultanate_of_johor,sultanate_of_johor
+Row 8012/4,103.917839,1.089257,part interior,8012 row,8012,8012,8012,—,—,—,—,—,—
+Row 8012/5,104.105508,2.792879,part interior,8012 row,8012,8012,8012,—,—,—,—,—,—
+Row 8012/6,102.571928,3.692905,part interior,8012 row,8012,8012,8012,—,—,—,—,sultanate_of_johor,sultanate_of_johor
+Row 8012/7,108.132447,3.9822,part interior,8012 row,8012,8012,8012,—,—,—,—,sultanate_of_johor,sultanate_of_johor
+Row 8052/0,108.966552,12.018147,part interior,8052 row,8052,8052,8052,champa,champa,champa,champa,champa,champa
+Row 8082/0,31.995142,14.589653,part interior,8082 row,8082,8082,8082,—,—,—,—,funj_sultanate,funj_sultanate
+Row 8157/0,110.677055,-7.364562,part interior,8157 withheld|8422 row,8157|8422,8157|8422,8157|8422,—,—,—,—,mataram_sultanate,mataram_sultanate
+Row 8157/1,101.445595,3.371467,part interior,8157 withheld,8157,8157,8157,—,—,—,—,—,—
+Row 8157/2,101.989631,5.589391,part interior,8157 withheld,8157,8157,8157,—,—,—,—,—,—
+Row 8219/0,104.533862,-2.896572,part interior,8219 withheld,8219,8219,8219,—,—,—,—,—,—
+Row 8219/1,107.806398,-2.928715,part interior,8219 withheld,8219,8219,8219,—,—,—,—,—,—
+Row 8219/2,105.932984,-2.285839,part interior,8219 withheld,8219,8219,8219,—,—,—,—,—,—
+Row 8223/0,1.618858,42.496181,part interior,8223 withheld,8223,8223,8223,—,—,—,—,—,—
+Row 8226/0,7.722728,49.482059,part interior,8226 row,8226,8226,8226,—,—,—,—,trier,trier
+Row 8226/1,11.874025,49.482059,part interior,8226 row,8226,8226,8226,—,—,—,—,trier,trier
+Row 8241/0,26.021595,38.319206,part interior,8241 row|8504 grouped,8241|8456,8241|8504,8241|8504,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,ottoman,ottoman
+Row 8241/1,9.056311,42.301228,part interior,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Row 8241/2,7.270513,43.765614,part interior,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Row 8241/3,7.81048,44.02647,part interior,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Row 8241/4,9.929696,44.026459,part interior,8241 row,8241,8241,8241,—,—,—,—,—,—
+Row 8241/5,9.412365,44.385389,part interior,8241 row,8241,8241,8241,genoa,genoa,genoa,genoa,genoa,genoa
+Row 8294/0,-88.529917,17.225457,part interior,8294 row,8294,8294,8294,—,—,—,—,itza,itza
+Row 8294/1,-89.63112,17.225457,part interior,8294 row,8294,8294,8294,—,—,—,—,itza,itza
+Row 8298/0,78.111183,9.637613,part interior,8298 row,8298,8298,8298,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks,madurai_nayaks
+Row 8300/0,76.823636,12.324283,part interior,8300 row,8300,8300,8300,—,—,—,—,mysore,mysore
+Row 8305/0,76.220029,15.682547,part interior,8305 row,8305,8305,8305,—,—,—,—,bijapur,bijapur
+Row 8307/0,97.030466,4.078631,part interior,8307 row,8307,8307,8307,—,—,—,—,sultanate_of_aceh,sultanate_of_aceh
+Row 8314/0,106.352323,-6.818117,part interior,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Row 8314/1,104.414698,-4.760913,part interior,8314 row,8314,8314,8314,—,—,—,—,sultanate_of_banten,sultanate_of_banten
+Row 8318/0,79.95118,17.514752,part interior,8318 row,8318,8318,8318,—,—,—,—,golconda,golconda
+Row 8325/0,108.324362,15.168243,part interior,8325 row,8325,8325,8325,—,—,—,—,nguyen_lords,nguyen_lords
+Row 8326/0,-74.927989,43.765614,part interior,8326 row,8326,8326,8326,—,—,—,—,haudenosaunee,haudenosaunee
+Row 8329/0,8.380298,46.742931,part interior,8329 row,8329,8329,8329,—,—,—,—,old_swiss_confederacy,old_swiss_confederacy
+Row 8345/0,79.312684,10.56202,part interior,8345 row,8345,8345,8345,—,—,—,—,thanjavur,thanjavur
+Row 8355/0,108.340156,-6.882405,part interior,8355 row,8355,8355,8355,—,—,—,—,cirebon,cirebon
+Row 8358/0,-5.810261,54.647181,part interior,8358 split,8358,8358,8358,—,—,—,ireland_1800,ireland_1800,ireland_1800
+Row 8358/1,-4.268174,56.696712,part interior,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Row 8358/2,-7.409456,57.178507,part interior,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Row 8358/3,-7.377394,57.558016,part interior,8358 split,8358,8358,8358,—,—,—,—,—,—
+Row 8358/4,-6.806116,58.077024,part interior,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Row 8358/5,-3.189571,59.050409,part interior,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Row 8358/6,-2.702426,59.259811,part interior,8358 split,8358,8358,8358,—,—,—,—,—,—
+Row 8358/7,-1.377982,60.452084,part interior,8358 split,8358,8358,8358,—,—,—,scotland,scotland,scotland
+Row 8366/0,39.275334,11.18241,part interior,8366 row,8366,8366,8366,—,—,—,—,ethiopian_empire,ethiopian_empire
+Row 8366/1,36.688033,11.439559,part interior,8366 row,8366,8366,8366,—,—,—,—,ethiopian_empire,ethiopian_empire
+Row 8366/2,38.178244,15.746835,part interior,8366 row,8366,8366,8366,—,—,—,—,ethiopian_empire,ethiopian_empire
+Row 8367/0,77.660126,17.836191,part interior,8367 row,8367,8367,8367,—,—,—,—,bidar,bidar
+Row 8382/0,13.821403,12.532447,part interior,8382 row,8382,8382,8382,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu
+Row 8398/0,102.467436,35.676714,part interior,8398 withheld,8398,8398,8398,—,—,—,—,ming,ming
+Row 8398/1,117.249758,43.309517,part interior,8398 withheld,8398,8398,8398,—,—,—,—,—,—
+Row 8413/0,5.950957,48.389875,part interior,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Row 8413/1,6.82465,48.885775,part interior,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Row 8413/2,7.279238,49.018167,part interior,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Row 8413/3,5.17255,49.117512,part interior,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Row 8413/4,6.581936,49.382591,part interior,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Row 8413/5,5.81678,49.482059,part interior,8413 row,8413,8413,8413,—,—,—,—,lorraine,lorraine
+Row 8422/0,110.721657,-7.396706,part interior,8157 withheld|8422 row,8157|8422,8157|8422,8157|8422,—,—,—,—,mataram_sultanate,mataram_sultanate
+Row 8424/0,83.890109,39.158772,part interior,8424 row,8424,8424,8424,—,—,—,—,yarkent,yarkent
+Row 8429/0,114.411964,4.142919,part interior,8429 row,8429,8429,8429,—,—,—,—,sultanate_of_brunei,sultanate_of_brunei
+Row 8429/1,115.468239,4.496501,part interior,8429 row,8429,8429,8429,—,—,—,—,sultanate_of_brunei,sultanate_of_brunei
+Row 8429/2,115.548542,4.625076,part interior,8429 row,8429,8429,8429,—,—,—,—,sultanate_of_brunei,sultanate_of_brunei
+Row 8429/3,117.109867,7.228725,part interior,8429 row,8429,8429,8429,—,—,—,—,sultanate_of_brunei,sultanate_of_brunei
+Row 8429/4,118.55432,9.671653,part interior,8429 row,8429,8429,8429,—,—,—,—,sultanate_of_brunei,sultanate_of_brunei
+Row 8431/0,14.171976,51.982161,part interior,8431 row,8431,8431,8431,—,—,—,—,brandenburg_electorate,brandenburg_electorate
+Row 8431/1,13.569579,53.023714,part interior,8431 row,8431,8431,8431,—,—,—,—,brandenburg_electorate,brandenburg_electorate
+Row 8432/0,13.336493,51.212616,part interior,8432 row,8432,8432,8432,—,—,—,—,saxony_1800,saxony_1800
+Row 8432/1,11.131491,51.546871,part interior,8432 row,8432,8432,8432,—,—,—,—,saxony_1800,saxony_1800
+Row 8437/0,83.140559,28.347393,part interior,8437 row,8437,8437,8437,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom
+Row 8438/0,103.987743,10.346672,part interior,8438 row,8438,8438,8438,—,—,—,—,post_angkor,post_angkor
+Row 8438/1,105.821394,11.535991,part interior,8438 row,8438,8438,8438,—,—,—,—,post_angkor,post_angkor
+Row 8443/0,94.192931,19.796953,part interior,8443 row,8443,8443,8443,—,—,—,—,mrauk_u,mrauk_u
+Row 8446/0,60.15577,42.723822,part interior,8446 row,8446,8446,8446,khanate_of_khiva,khanate_of_khiva,khanate_of_khiva,khanate_of_khiva,khanate_of_khiva,khanate_of_khiva
+Row 8449/0,100.65331,5.814397,part interior,8449 row,8449,8449,8449,—,—,—,—,sultanate_of_kedah,sultanate_of_kedah
+Row 8449/1,99.804826,6.457273,part interior,8449 row,8449,8449,8449,—,—,—,—,—,—
+Row 8450/0,101.505282,6.167979,part interior,8450 row,8450,8450,8450,—,—,—,—,patani,patani
+Row 8451/0,40.218999,46.020941,part interior,8451 withheld,8451,8451,8451,—,—,—,—,—,—
+Row 8451/1,51.165977,47.829039,part interior,8451 withheld|8506 row,8451|8465,8451|8506,8451|8506,—,—,—,—,tsardom_russia,tsardom_russia
+Row 8452/0,100.984113,4.817939,part interior,8452 row,8452,8452,8452,—,—,—,—,perak_sultanate,perak_sultanate
+Row 8463/0,-55.673122,-25.043653,part interior,8463 withheld,8463,8463,8463,—,—,—,—,—,—
+Row 8467/0,7.495614,44.940712,part interior,8467 row,8467,8467,8467,—,—,—,—,duchy_of_savoy,duchy_of_savoy
+Row 8469/0,106.023607,22.721985,part interior,8469 row,8469,8469,8469,—,—,—,—,mac,mac
+Row 8472/0,-8.601006,11.053834,part interior,8472 row,8472,8472,8472,mali,mali,mali,mali,mali,mali
+Row 8475/0,1.624731,46.940105,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8475/1,6.633752,48.389875,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8475/2,5.97174,48.885775,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8475/3,6.429374,48.885775,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8475/4,5.542987,49.250019,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8477/0,8.876947,55.668959,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/1,10.517964,55.874048,part interior,8477 row,8477,8477,8477,—,—,—,—,—,—
+Row 8477/2,14.24101,56.250607,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/3,-6.867521,61.547968,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/4,-6.982164,62.152863,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/5,-18.912348,64.967613,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/6,12.989067,68.007702,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/7,13.819516,68.309418,part interior,8477 row,8477,8477,8477,—,—,—,—,—,—
+Row 8477/8,14.856934,55.157349,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/9,18.466537,57.454409,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/10,22.348351,58.319786,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/11,13.673102,64.602852,part interior,8477 row,8477,8477,8477,—,—,—,—,denmark_norway,denmark_norway
+Row 8477/12,24.038356,71.069996,part interior,8477 row,8477,8477,8477,—,—,—,—,—,—
+Row 8480/0,1.624731,46.940105,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8480/1,6.633752,48.389875,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8480/2,5.97174,48.885775,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8480/3,6.429374,48.885775,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8480/4,5.542987,49.250019,part interior,8480 row,8475|8480,8475|8480,8475|8480,france,france,france,france,france,france
+Row 8482/0,22.531883,58.945831,part interior,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Row 8482/1,24.695511,58.945831,part interior,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Row 8482/2,19.928596,60.311275,part interior,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Row 8482/3,25.620579,63.191488,part interior,8482 row,8482,8482,8482,—,—,—,—,sweden_1800,sweden_1800
+Row 8486/0,75.648989,40.743977,part interior,8486 withheld,8486,8486,8486,—,—,—,—,—,—
+Row 8487/0,40.790935,48.455969,part interior,8487 row,8487,8487,8487,—,—,—,—,don_cossacks,don_cossacks
+Row 8492/0,33.96333,45.365885,part interior,8492 row,8492,8492,8492,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate
+Row 8492/1,35.304,46.907209,part interior,8492 row,8492,8492,8492,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate,crimean_khanate
+Row 8497/0,105.783405,20.696962,part interior,8497 row,8497,8497,8497,—,—,—,—,trinh_lords,trinh_lords
+Row 8500/0,95.767467,21.532682,part interior,8500 row,8459,8500,8500,—,—,—,—,taungoo,taungoo
+Row 8501/0,73.816065,28.411678,part interior,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+Row 8502/0,7.242712,47.762964,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/1,7.897298,47.960835,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/2,9.206206,47.927814,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/3,8.668271,47.960789,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/4,8.31515,48.059757,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/5,8.912296,48.290794,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/6,8.600977,48.32382,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/7,8.310303,48.35684,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/8,8.390097,48.555073,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/9,8.659007,48.621181,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/10,9.49533,47.960789,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/11,10.308084,48.12575,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/12,9.71279,48.389875,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/13,9.284945,48.32382,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/14,18.00398,48.257843,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/15,10.154995,48.422901,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8502/16,13.457476,51.747663,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8503/0,123.817596,24.329193,part interior,8503 split,8470,8503,8503,—,tokugawa,tokugawa,—,ryukyu,ryukyu
+Row 8503/1,125.34256,24.843517,part interior,8503 split,8470,8503,8503,—,—,—,—,—,—
+Row 8503/2,127.890285,26.45083,part interior,8503 split,8470,8503,8503,—,—,—,—,—,—
+Row 8503/3,129.477119,28.347393,part interior,8503 split,8470,8503,8503,—,tokugawa,tokugawa,—,ryukyu,ryukyu
+Row 8503/4,130.526334,30.340029,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/5,130.968758,30.597106,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/6,130.608024,32.300243,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/7,130.211558,32.460934,part interior,8503 split,8484,8503,8503,—,—,—,—,—,—
+Row 8503/8,131.440998,32.71805,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/9,132.593173,33.071613,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/10,133.746417,33.939617,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/11,135.320038,35.547976,part interior,8503 split,8484,8503,8503,—,—,—,—,—,—
+Row 8503/12,139.364391,36.449411,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/13,136.9726,37.351582,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8503/14,141.027012,39.675936,part interior,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+Row 8504/0,29.974966,30.340029,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/1,2.570838,34.45414,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/2,25.451723,37.06151,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/3,24.316465,37.609503,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/4,26.179249,37.64175,part interior,8504 grouped,8456,8504,8504,—,—,—,—,—,—
+Row 8504/5,24.785766,37.932014,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/6,26.021595,38.319206,part interior,8241 row|8504 grouped,8241|8456,8241|8504,8241|8504,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,ottoman,ottoman
+Row 8504/7,23.526112,38.771147,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/8,24.515707,38.900328,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/9,26.262847,39.158764,part interior,8504 grouped,8456,8504,8504,—,—,—,—,—,—
+Row 8504/10,20.110971,39.611267,part interior,8504 grouped,8456,8504,8504,—,—,—,—,—,—
+Row 8504/11,25.237526,39.934685,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/12,25.871865,40.225899,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/13,24.657231,40.711588,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/14,43.658516,10.764541,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/15,39.398593,15.553971,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/16,37.363094,18.961223,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/17,44.288849,19.604093,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/18,44.218597,19.66838,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/19,40.095695,25.518582,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/20,33.352338,35.194008,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/21,27.940101,36.159597,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/22,27.073319,36.868176,part interior,8504 grouped,8456,8504,8504,—,—,—,—,—,—
+Row 8504/23,34.462096,44.809971,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/24,36.321529,45.300442,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8504/25,39.385017,47.236069,part interior,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+Row 8505/0,126.568439,33.393064,part interior,8505 row,8455,8505,8505,—,—,—,—,joseon,joseon
+Row 8505/1,126.75638,38.641987,part interior,8505 row,8455,8505,8505,—,—,—,—,joseon,joseon
+Row 8506/0,53.883139,58.354519,part interior,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Row 8506/1,46.19309,44.091696,part interior,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Row 8506/2,35.791678,65.150475,part interior,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Row 8506/3,49.228955,69.220261,part interior,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+Row 8507/0,17.439291,43.049088,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/1,16.081236,43.830811,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/2,15.027821,44.483328,part interior,8507 row,8368,8507,8507,—,—,—,—,—,—
+Row 8507/3,14.385976,44.744654,part interior,8507 row,8368,8507,8507,—,—,—,—,—,—
+Row 8507/4,14.607941,45.136881,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/5,13.81756,45.13689,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/6,12.001593,45.726015,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/7,24.680811,35.290535,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/8,22.995377,36.256193,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/9,25.13614,37.609507,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/10,20.773271,37.802998,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/11,20.557609,38.22238,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/12,19.838089,39.675936,part interior,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+Row 8507/13,18.675097,42.496195,part interior,8507 row,8368,8507,8507,—,—,—,—,—,—
+Row 8507/14,17.549284,42.788813,part interior,8507 row,8368,8507,8507,—,—,—,—,—,—
+Row 8508/0,25.578922,46.381744,part interior,8508 split,8461,8508,8508,—,—,—,—,transylvania,transylvania
+Row 8509/0,81.087267,7.77517,part interior,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Row 8510/0,-73.844521,-42.503525,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/1,-73.295157,-39.812601,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/2,-39.533453,-15.014785,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/3,-75.305239,-10.803946,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/4,-79.457401,-5.468077,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/5,-76.261269,1.28212,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/6,-81.798484,7.550163,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/7,-78.902664,8.385902,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/8,-61.226608,10.475247,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/9,-63.903017,11.053834,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/10,-70.001535,11.857429,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/11,-69.025581,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/12,-68.246611,12.146722,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/13,-69.910199,12.500304,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/14,-77.057424,18.029054,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/15,-66.371082,18.286204,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/16,-70.503545,18.800505,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/17,-72.909918,18.768361,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/18,-86.851273,20.407674,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/19,-77.77751,21.532682,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/20,-82.750067,21.596969,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/21,-78.361171,22.464836,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/22,-81.6785,30.275759,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/23,-106.324011,36.095203,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8510/24,-25.486747,37.835247,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/25,-28.495309,38.512852,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/26,-28.067795,38.674276,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/27,-27.21586,38.771152,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/28,-2.43169,5.010802,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/29,-1.54301,5.07509,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/30,-16.273459,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/31,-24.333443,14.911092,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/32,-23.59756,15.071811,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/33,-23.136613,15.232531,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/34,-22.744115,16.132563,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/35,-24.224068,16.582579,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/36,-22.905326,16.743299,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/37,-25.10913,16.968307,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/38,-17.949665,27.736658,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/39,-15.561839,27.929524,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/40,-17.18932,28.122389,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/41,-16.5558,28.283106,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/42,-13.934737,28.540248,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/43,-17.843052,28.733102,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/44,-13.6595,28.990234,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/45,-16.935701,32.782331,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/46,-8.731846,32.910896,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/47,-2.911611,35.387072,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/48,-0.689861,35.612343,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/49,-5.594486,35.612343,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/50,1.391838,38.900335,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/51,2.965127,39.708275,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/52,-4.632061,39.869989,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/53,4.015916,39.999388,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/54,4.191488,46.152115,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/55,6.250774,47.203173,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/56,3.474886,50.478952,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,southern_netherlands,southern_netherlands
+Row 8510/57,35.195064,-23.950718,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/58,34.503358,-20.029217,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/59,37.451437,-17.522015,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/60,40.488018,-15.143361,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/61,13.224738,-12.732572,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/62,13.22377,-9.003895,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/63,39.670698,-7.846719,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/64,39.274623,-6.175241,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/65,39.638177,-5.275214,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/66,39.438243,-4.085893,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/67,6.491342,0.221376,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/68,7.285979,1.603558,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/69,8.675659,3.532186,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/70,76.467008,9.703797,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/71,75.8343,11.182409,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/72,75.282021,12.146722,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/73,74.279244,14.975379,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/74,58.678686,23.332716,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/75,50.55746,26.097218,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8510/76,55.907951,26.804439,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/77,15.946956,40.808769,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/78,9.02412,40.12883,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/79,11.534659,42.333683,part interior,8522 row,8234|8460,8510|8522,8510|8522,—,—,—,—,—,—
+Row 8510/80,11.255638,42.528685,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/81,10.314843,42.788822,part interior,8540 split,8338,8510|8517|8540,8510|8517|8540,florence,spanish_empire,spanish_empire,florence,spain_1800,spain_1800
+Row 8510/82,10.796115,42.984005,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/83,9.190649,45.431355,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8510/84,124.116705,-9.29319,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/85,125.439525,-8.714602,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/86,122.659774,-8.393163,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,portuguese_overseas,portuguese_overseas
+Row 8510/87,128.024018,-3.635879,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/88,102.237097,2.63216,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8510/89,79.983543,7.228725,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_ceylon,portuguese_ceylon
+Row 8510/90,124.707106,9.157353,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8510/91,123.609775,9.189497,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/92,126.03427,9.928803,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8510/93,124.192627,9.896659,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/94,122.912406,10.057378,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/95,125.59551,10.15381,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/96,123.773372,10.378816,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/97,79.861043,10.792387,part interior,8345 row|8535 split,8345|8460|8474|8494,8345|8510|8517|8535,8345|8510|8517|8535,—,—,—,—,—,—
+Row 8510/98,123.70926,11.118122,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8510/99,122.560941,11.310985,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/100,124.957706,11.310985,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8510/101,123.548285,12.21101,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/102,121.999407,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/103,122.571213,12.403872,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/104,122.117645,12.628879,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/105,121.123885,12.918173,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/106,121.98758,13.303898,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/107,120.201778,13.786056,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/108,124.282704,13.850344,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/109,121.964883,14.782516,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/110,120.730683,15.682547,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8510/111,113.563668,22.239833,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8511/0,72.968508,19.154084,part interior,8511 grouped,8397|8499,8511|8538,8511|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800
+Row 8511/1,73.097959,20.182672,part interior,8511 grouped,—,8511|8538,8511|8538,—,portuguese_empire,portuguese_empire,—,portuguese_colonies_1800,portuguese_colonies_1800
+Row 8512/0,104.74352,46.841478,part interior,8512 withheld,8396,8512,8512,—,—,—,—,—,—
+Row 8512/1,108.906203,53.833765,part interior,8512 withheld,8396,8512,8512,—,—,—,—,—,—
+Row 8513/0,11.218923,43.374638,part interior,8513 row,8338,8513,8513,florence,florence,florence,florence,florence,florence
+Row 8514/0,71.171848,39.320339,part interior,8514 row,8466,8514,8514,—,—,—,—,bukhara_khanate,bukhara_khanate
+Row 8515/0,8.354482,44.548635,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/1,6.810501,47.038712,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/2,4.88439,50.212742,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/3,10.219574,44.581312,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/4,11.120552,46.152096,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/5,9.501583,47.236069,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/6,13.232201,47.598217,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/7,13.548618,48.753462,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/8,12.677196,50.812151,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8515/9,8.62418,51.07905,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8516/0,80.266394,13.303898,part interior,8516 row,8460|8474|8494,8516|8520,8516|8520,spanish_empire,—,—,spanish_empire,—,—
+Row 8516/1,4.927724,44.222198,part interior,8480 row|8516 row,8473|8475|8479|8480,8475|8480|8516|8520,8475|8480|8516|8520,france,france,france,france,france,france
+Row 8516/2,5.601762,52.351151,part interior,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+Row 8517/0,-73.844521,-42.503525,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/1,-73.295157,-39.812601,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/2,-39.533453,-15.014785,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/3,-75.305239,-10.803946,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/4,-79.457401,-5.468077,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/5,-76.261269,1.28212,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/6,-81.798484,7.550163,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/7,-78.902664,8.385902,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/8,-61.226608,10.475247,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/9,-63.903017,11.053834,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/10,-70.001535,11.857429,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/11,-69.025581,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/12,-68.246611,12.146722,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/13,-69.910199,12.500304,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/14,-77.057424,18.029054,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/15,-66.371082,18.286204,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/16,-70.503545,18.800505,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/17,-72.909918,18.768361,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/18,-86.851273,20.407674,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/19,-77.77751,21.532682,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/20,-82.750067,21.596969,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/21,-78.361171,22.464836,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/22,-81.6785,30.275759,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/23,-106.324011,36.095203,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8517/24,-28.495309,38.512852,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/25,-28.067795,38.674276,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/26,-27.21586,38.771152,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/27,-2.43169,5.010802,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/28,-1.54301,5.07509,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/29,-16.273459,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/30,-24.333443,14.911092,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/31,-23.59756,15.071811,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/32,-23.136613,15.232531,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/33,-22.744115,16.132563,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/34,-24.224068,16.582579,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/35,-22.905326,16.743299,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/36,-25.10913,16.968307,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/37,-17.949665,27.736658,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/38,-15.561839,27.929524,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/39,-17.18932,28.122389,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/40,-16.5558,28.283106,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/41,-13.934737,28.540248,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/42,-17.843052,28.733102,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/43,-13.6595,28.990234,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/44,-16.935701,32.782331,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/45,-8.731846,32.910896,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/46,-2.911611,35.387072,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/47,-0.689861,35.612343,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/48,-5.594486,35.612343,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/49,-25.486747,37.835247,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/50,1.391838,38.900335,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/51,2.965127,39.708275,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/52,-4.632061,39.869989,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/53,4.015916,39.999388,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/54,4.191488,46.152115,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/55,35.195064,-23.950718,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/56,34.503358,-20.029217,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/57,37.451437,-17.522015,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/58,40.488018,-15.143361,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/59,13.224738,-12.732572,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/60,13.22377,-9.003895,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/61,39.670698,-7.846719,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/62,39.274623,-6.175241,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/63,39.638177,-5.275214,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/64,39.438243,-4.085893,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/65,6.491342,0.221376,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/66,7.285979,1.603558,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/67,8.675659,3.532186,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/68,76.467008,9.703797,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/69,75.8343,11.182409,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/70,75.282021,12.146722,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/71,74.279244,14.975379,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/72,58.678686,23.332716,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/73,50.55746,26.097218,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8517/74,55.907951,26.804439,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/75,16.117542,39.837639,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/76,9.02412,40.12883,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/77,11.255638,42.528685,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/78,10.314843,42.788822,part interior,8540 split,8338,8510|8517|8540,8510|8517|8540,florence,spanish_empire,spanish_empire,florence,spain_1800,spain_1800
+Row 8517/79,10.796115,42.984005,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/80,9.190649,45.431355,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/81,6.250774,47.203173,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8517/82,3.474886,50.478952,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,southern_netherlands,southern_netherlands
+Row 8517/83,124.116705,-9.29319,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/84,125.439525,-8.714602,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/85,122.659774,-8.393163,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,portuguese_overseas,portuguese_overseas
+Row 8517/86,128.024018,-3.635879,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/87,102.237097,2.63216,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8517/88,79.983543,7.228725,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_ceylon,portuguese_ceylon
+Row 8517/89,124.707106,9.157353,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8517/90,123.609775,9.189497,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/91,126.03427,9.928803,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8517/92,124.192627,9.896659,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/93,122.912406,10.057378,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/94,125.59551,10.15381,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/95,123.773372,10.378816,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/96,79.861043,10.792387,part interior,8345 row|8535 split,8345|8460|8474|8494,8345|8510|8517|8535,8345|8510|8517|8535,—,—,—,—,—,—
+Row 8517/97,123.70926,11.118122,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8517/98,122.560941,11.310985,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/99,124.957706,11.310985,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8517/100,123.548285,12.21101,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/101,121.999407,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/102,122.571213,12.403872,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/103,122.117645,12.628879,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/104,121.123885,12.918173,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/105,121.98758,13.303898,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/106,120.201778,13.786056,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/107,124.282704,13.850344,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/108,121.964883,14.782516,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/109,120.730683,15.682547,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8517/110,113.563668,22.239833,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8518/0,7.242712,47.762964,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/1,7.897298,47.960835,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/2,9.206206,47.927814,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/3,8.668271,47.960789,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/4,8.31515,48.059757,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/5,8.912296,48.290794,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/6,8.600977,48.32382,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/7,8.310303,48.35684,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/8,8.390097,48.555073,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/9,8.659007,48.621181,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/10,9.49533,47.960789,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/11,10.308084,48.12575,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/12,9.71279,48.389875,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/13,9.284945,48.32382,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/14,18.00398,48.257843,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/15,10.154995,48.422901,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8518/16,13.457476,51.747663,part interior,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+Row 8519/0,95.825717,40.90597,part interior,8519 withheld,8401,8519,8519,—,—,—,—,—,—
+Row 8520/0,80.266394,13.303898,part interior,8516 row,8460|8474|8494,8516|8520,8516|8520,spanish_empire,—,—,spanish_empire,—,—
+Row 8520/1,4.927724,44.222198,part interior,8480 row|8516 row,8473|8475|8479|8480,8475|8480|8516|8520,8475|8480|8516|8520,france,france,france,france,france,france
+Row 8520/2,5.601762,52.351151,part interior,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+Row 8521/0,31.696337,48.224762,part interior,8521 row,8468,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Row 8521/1,20.347135,49.216881,part interior,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Row 8521/2,26.53159,53.293358,part interior,8521 row,8471,8521,8521,—,—,—,—,polish_lithuanian_commonwealth,polish_lithuanian_commonwealth
+Row 8522/0,11.534659,42.333683,part interior,8522 row,8234|8460,8510|8522,8510|8522,—,—,—,—,—,—
+Row 8522/1,12.864274,43.114178,part interior,8522 row,8234|8460,8510|8522,8510|8522,papal_states,papal_states,papal_states,papal_states,papal_states,papal_states
+Row 8523/0,130.877061,32.011014,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/1,128.736297,32.685909,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/2,132.735811,34.550627,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/3,129.754768,33.778852,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/4,129.25193,34.229019,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/5,129.353321,34.486301,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/6,133.137166,33.296623,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/7,133.28319,36.288391,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/8,138.396511,36.449411,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/9,136.860167,37.029284,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/10,140.655291,37.416054,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/11,138.368534,38.02879,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8523/12,140.463719,41.814053,part interior,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+Row 8524/0,-7.443974,29.440194,part interior,8524 row,8483,8524,8524,—,—,—,—,saadi,saadi
+Row 8525/0,-7.90396,52.788076,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Row 8525/1,-2.273742,52.990042,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Row 8525/2,-4.586158,54.240015,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Row 8525/3,-5.85015,54.851059,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Row 8526/0,57.517383,33.200188,part interior,8526 row,8489,8526,8526,safavid,safavid,safavid,safavid,safavid,safavid
+Row 8527/0,99.281563,19.089797,part interior,8527 row,8459,8527,8527,—,—,—,—,lan_na,lan_na
+Row 8528/0,53.133335,45.988155,part interior,8528 row,8490,8528,8528,—,—,—,—,kazakh_khanate,kazakh_khanate
+Row 8528/1,72.287373,46.841478,part interior,8528 row,8490,8528,8528,—,—,—,—,kazakh_khanate,kazakh_khanate
+Row 8529/0,8.354482,44.548635,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/1,6.810501,47.038712,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/2,4.88439,50.212742,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/3,10.219574,44.581312,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/4,11.120552,46.152096,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/5,9.501583,47.236069,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/6,13.232201,47.598217,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/7,13.548618,48.753462,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/8,12.677196,50.812151,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8529/9,8.62418,51.07905,part interior,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+Row 8530/0,97.952207,36.707092,part interior,8530 row,8395,8530,8530,—,—,—,—,tumed,tumed
+Row 8530/1,80.038785,44.940704,part interior,8530 row,8396,8530,8530,—,—,—,—,tumed,tumed
+Row 8531/0,89.961491,32.364519,part interior,8531 withheld,8410,8531,8531,—,—,—,—,—,—
+Row 8532/0,109.632698,18.961223,part interior,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Row 8532/1,122.138392,30.050809,part interior,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Row 8532/2,111.400885,31.432586,part interior,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+Row 8533/0,74.701014,19.154084,part interior,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+Row 8534/0,101.674596,12.918172,part interior,8534 row,8495,8534,8534,—,—,—,—,ayutthaya,ayutthaya
+Row 8535/0,-73.844521,-42.503525,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/1,-73.295157,-39.812601,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/2,-75.305239,-10.803946,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/3,-79.457401,-5.468077,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/4,-76.261269,1.28212,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/5,-81.798484,7.550163,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/6,-78.902664,8.385902,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/7,-63.903017,11.053834,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/8,-70.001535,11.857429,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/9,-69.025581,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/10,-68.246611,12.146722,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/11,-69.910199,12.500304,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/12,-77.057424,18.029054,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/13,-66.371082,18.286204,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/14,-70.503545,18.800505,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/15,-72.909918,18.768361,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/16,-86.851273,20.407674,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/17,-77.77751,21.532682,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/18,-82.750067,21.596969,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/19,-78.361171,22.464836,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/20,-81.6785,30.275759,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/21,-106.324011,36.095203,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8535/22,-39.533453,-15.014785,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/23,-2.43169,5.010802,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/24,-1.54301,5.07509,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/25,-61.226608,10.475247,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/26,-16.273459,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/27,-24.333443,14.911092,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/28,-23.59756,15.071811,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/29,-23.136613,15.232531,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/30,-22.744115,16.132563,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/31,-24.224068,16.582579,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/32,-22.905326,16.743299,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/33,-25.10913,16.968307,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/34,-17.949665,27.736658,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/35,-15.561839,27.929524,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/36,-17.18932,28.122389,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/37,-16.5558,28.283106,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/38,-13.934737,28.540248,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/39,-17.843052,28.733102,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/40,-13.6595,28.990234,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/41,-8.731846,32.910896,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/42,-2.911611,35.387072,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/43,-0.689861,35.612343,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/44,-5.594486,35.612343,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/45,35.195064,-23.950718,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/46,34.503358,-20.029217,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/47,37.451437,-17.522015,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/48,40.488018,-15.143361,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/49,13.224738,-12.732572,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/50,13.22377,-9.003895,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/51,39.670698,-7.846719,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/52,39.274623,-6.175241,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/53,39.638177,-5.275214,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/54,39.438243,-4.085893,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/55,6.491342,0.221376,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/56,7.285979,1.603558,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/57,102.237097,2.63216,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/58,8.675659,3.532186,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/59,79.983543,7.228725,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_ceylon,portuguese_ceylon
+Row 8535/60,76.467008,9.703797,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/61,79.861043,10.792387,part interior,8345 row|8535 split,8345|8460|8474|8494,8345|8510|8517|8535,8345|8510|8517|8535,—,—,—,—,—,—
+Row 8535/62,75.8343,11.182409,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/63,75.282021,12.146722,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/64,120.201778,13.786056,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/65,74.279244,14.975379,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/66,113.563668,22.239833,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/67,55.907951,26.804439,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/68,124.116705,-9.29319,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/69,125.439525,-8.714602,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/70,122.659774,-8.393163,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,portuguese_overseas,portuguese_overseas
+Row 8535/71,128.024018,-3.635879,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+Row 8535/72,124.707106,9.157353,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8535/73,123.609775,9.189497,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/74,126.03427,9.928803,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8535/75,124.192627,9.896659,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/76,122.912406,10.057378,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/77,125.59551,10.15381,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/78,123.773372,10.378816,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/79,123.70926,11.118122,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,—,—,—,—,—,—
+Row 8535/80,122.560941,11.310985,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/81,124.957706,11.310985,part interior,8535 split,—,8510|8517|8535,8510|8517|8535,—,spanish_empire,spanish_empire,—,spanish_overseas,spanish_overseas
+Row 8535/82,123.548285,12.21101,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/83,121.999407,12.275297,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/84,122.571213,12.403872,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/85,122.117645,12.628879,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/86,121.123885,12.918173,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/87,121.98758,13.303898,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/88,124.282704,13.850344,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/89,121.964883,14.782516,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8535/90,120.730683,15.682547,part interior,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+Row 8536/0,-7.90396,52.788076,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Row 8536/1,-2.273742,52.990042,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Row 8536/2,-4.586158,54.240015,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+Row 8536/3,-5.85015,54.851059,part interior,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,ireland_1800,ireland_1800,ireland_1800
+Row 8537/0,103.188959,18.318349,part interior,8537 row,8493,8537,8537,—,—,—,—,lan_xang,lan_xang
+Row 8538/0,81.087267,7.77517,part interior,8509 grouped,8462|8499,8509|8538,8509|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,ceylon_interior,ceylon_interior
+Row 8538/1,72.968508,19.154084,part interior,8511 grouped,8397|8499,8511|8538,8511|8538,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_empire,portuguese_colonies_1800,portuguese_colonies_1800
+Row 8538/2,73.097959,20.182672,part interior,8511 grouped,—,8511|8538,8511|8538,—,portuguese_empire,portuguese_empire,—,portuguese_colonies_1800,portuguese_colonies_1800
+Row 8539/0,-3.72908,15.778979,part interior,8539 withheld,8483,8539,8539,—,songhai,songhai,—,—,—
+Row 8540/0,-16.935701,32.782331,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/1,-25.486747,37.835247,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/2,-28.495309,38.512852,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/3,-28.067795,38.674276,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/4,-27.21586,38.771152,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/5,1.391838,38.900335,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/6,2.965127,39.708275,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/7,-4.632061,39.869989,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/8,4.015916,39.999388,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/9,4.191488,46.152115,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/10,58.678686,23.332716,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/11,50.55746,26.097218,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portugal_1800,portugal_1800
+Row 8540/12,16.117542,39.837639,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/13,9.02412,40.12883,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/14,11.255638,42.528685,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/15,10.314843,42.788822,part interior,8540 split,8338,8510|8517|8540,8510|8517|8540,florence,spanish_empire,spanish_empire,florence,spain_1800,spain_1800
+Row 8540/16,10.796115,42.984005,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/17,9.190649,45.431355,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/18,6.250774,47.203173,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+Row 8540/19,3.474886,50.478952,part interior,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,southern_netherlands,southern_netherlands
+gr-024 Knossos,25.1631,35.2981,card,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+gr-042 Akrotiri,25.4036,36.3514,card,absent,—,—,—,—,—,—,—,—,—
+gr-043 Santorini,25.4592,36.3956,card,absent,—,—,—,—,—,—,—,—,—
+gr-044 Akrotiri,25.4036,36.3514,card,absent,—,—,—,—,—,—,—,—,—
+gr-045 Santorini,25.4592,36.3956,card,absent,—,—,—,—,—,—,—,—,—
+gr-060 Mycenae,22.7561,37.7308,card,8504 grouped,8456,8504,8504,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+gr-118 Nichoria,21.9128,37.0033,card,absent,—,—,—,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+rm-018 Liguria,8.9339,44.4072,card,absent,—,—,—,genoa,genoa,genoa,genoa,genoa,genoa
+wh-245 Shang dynasty,114.3186,36.1225,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-066 Shang dynasty,114.3186,36.1225,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-068 Shang dynasty,113.6903,34.7522,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+wh-264 Thera,25.4325,36.415,card,absent,—,—,—,—,—,—,—,—,—
+wh-268 Ugarit,35.7856,35.6019,card,absent,—,—,—,ottoman,ottoman,ottoman,ottoman,ottoman,ottoman
+wh-275 Mittelberg,11.52,51.2839,card,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+us-036 Onondaga,-76.1558,42.9419,card,8326 row,8326,8326,8326,—,—,—,—,haudenosaunee,haudenosaunee
+us-037 Onondaga,-76.1558,42.9419,card,8326 row,8326,8326,8326,—,—,—,—,haudenosaunee,haudenosaunee
+wh-568 Mali Empire,-0.05,16.2667,card,absent,8483,—,—,—,—,—,—,—,—
+wh-571 Timbuktu,-3.0094,16.7758,card,absent,8483,—,—,—,—,—,—,—,—
+wh-572 Songhai Empire,-0.05,16.2667,card,absent,8483,—,—,—,—,—,—,—,—
+wh-573 Kanem-Bornu,12.3667,13.0833,card,8382 row,8382,8382,8382,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu,kanem_bornu
+wh-617 Ocmulgee,-83.6083,32.8367,card,absent,—,—,—,—,—,—,—,—,—
+wh-625 Mantua,10.7917,45.1564,card,8529 grouped,8478|8488,8515|8529,8515|8529,—,—,—,—,hre_minor_states,hre_minor_states
+wh-651 Padua,11.8733,45.4078,card,8507 row,8368,8507,8507,venice,venice,venice,venice,venice,venice
+wh-652 Linz,14.2864,48.3058,card,8502 row,8457|8476,8502|8518,8502|8518,—,—,—,—,habsburg_1800,habsburg_1800
+wh-671 Potosí,-65.7533,-19.5892,card,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spanish_overseas,spanish_overseas
+wh-676 Amsterdam,4.8936,52.3728,card,8516 row,8473|8479,8516|8520,8516|8520,—,—,—,—,dutch_republic,dutch_republic
+wh-677 London,-0.0931,51.5156,card,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+wh-679 Jamestown,-76.7775,37.2092,card,absent,—,—,—,—,—,—,—,—,—
+wh-681 Quebec,-71.2081,46.8139,card,absent,—,—,—,—,—,—,—,—,—
+wh-696 Isfahan,51.6703,32.6653,card,8526 row,8489,8526,8526,safavid,safavid,safavid,safavid,safavid,safavid
+wh-697 Isfahan,51.6703,32.6653,card,8526 row,8489,8526,8526,safavid,safavid,safavid,safavid,safavid,safavid
+wh-701 Fatehpur Sikri,77.661,27.091,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+wh-702 Shahjahanabad,77.2408,28.6558,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+wh-706 Amritsar,74.86,31.64,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+wh-721 Kyoto,135.7681,35.0116,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+wh-722 Odawara,139.15,35.25,card,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+wh-723 Tokugawa shogunate,139.7528,35.6852,card,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+wh-735 Madrid,-3.7038,40.4168,card,8540 split,8460|8474|8496,8510|8517|8540,8510|8517|8540,spanish_empire,spanish_empire,spanish_empire,spanish_empire,spain_1800,spain_1800
+wh-737 Abomey,1.9913,7.1854,card,absent,—,—,—,—,—,—,—,—,—
+cnh-525 Jingdezhen,117.1986,29.2917,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-527 Beijing,116.3975,39.9067,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-531 Wuxi,120.2953,31.5777,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-533 Xi'an,108.9422,34.2611,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-534 Jingshan,116.3905,39.9236,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-805 Huai’an,119.028,33.582,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+cnh-865 Yuyao,121.15,30.05,card,8532 grouped,8485,8532,8532,ming,ming,ming,ming,ming,ming
+ru-144 Sergiyev Posad,38.1312,56.3104,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+us-106 Santa Fe,-105.9386,35.6875,card,absent,—,—,—,—,—,—,—,—,—
+us-107 Santa Fe,-105.9375,35.6878,card,absent,—,—,—,—,—,—,—,—,—
+us-114 Quebec City,-71.2242,46.8161,card,absent,—,—,—,—,—,—,—,—,—
+us-115 Quebec City,-71.2081,46.8139,card,absent,—,—,—,—,—,—,—,—,—
+us-123 New Amsterdam,-74.0137,40.7042,card,absent,—,—,—,—,—,—,—,—,—
+us-126 Roanoke Colony,-75.661,35.889,card,absent,—,—,—,—,—,—,—,—,—
+us-127 Croatoan,-75.5425,35.2678,card,absent,—,—,—,—,—,—,—,—,—
+us-128 Jamestown,-76.7775,37.2092,card,absent,—,—,—,—,—,—,—,—,—
+us-130 Jamestown,-76.7775,37.2092,card,absent,—,—,—,—,—,—,—,—,—
+us-131 Jamestown,-76.7775,37.2092,card,absent,—,—,—,—,—,—,—,—,—
+us-132 Werowocomoco,-76.649,37.412,card,absent,—,—,—,—,—,—,—,—,—
+us-133 Werowocomoco,-76.649,37.412,card,absent,—,—,—,—,—,—,—,—,—
+us-134 Jamestown,-76.7775,37.2092,card,absent,—,—,—,—,—,—,—,—,—
+us-143 Austerfield,-1,53.44,card,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+us-144 Plymouth,-70.6678,41.9583,card,absent,—,—,—,—,—,—,—,—,—
+us-150 Providence,-71.4222,41.8236,card,absent,—,—,—,—,—,—,—,—,—
+us-151 Portsmouth,-71.25,41.6,card,absent,—,—,—,—,—,—,—,—,—
+ru-243 Kazan,49.1144,55.7908,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+ru-229 Staritsa,34.9356,56.5075,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+ru-230 Uglich,38.3333,57.5333,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+ru-237 Kaluga,36.2667,54.5333,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+ru-240 Klushino,35.0533,55.6708,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+ru-205 Market Harborough,-0.9206,52.4775,card,8525 split,8481|8491,8525|8536,8525|8536,england,england,england,england,england,england
+ru-206 Moscow,37.614,55.754,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+ru-260 Veldemanovo,44.6516,55.6546,card,8506 row,8465,8506,8506,—,—,—,—,tsardom_russia,tsardom_russia
+in-013 Lothal,72.2494,22.5214,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+ru-845 Solovetsky Monastery,35.7106,65.0244,card,absent,—,—,—,—,—,—,—,tsardom_russia,tsardom_russia
+in-179 Allahabad,81.838,25.457,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+in-365 Mysore,76.6531,12.3086,card,8300 row,8300,8300,8300,—,—,—,—,mysore,mysore
+in-371 Ahmadnagar Sultanate,74.7555,19.0948,card,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+in-376 Hyderabad,78.478,17.402,card,8318 row,8318,8318,8318,—,—,—,—,golconda,golconda
+in-377 Ahmednagar,74.73,19.08,card,8533 row,8363,8533,8533,—,—,—,—,ahmadnagar,ahmadnagar
+in-378 Aurangabad,75.32,19.88,card,8501 grouped,8363,8501,8501,—,mughal,mughal,—,mughal,mughal
+in-421 Udaipur,73.68,24.58,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+in-440 Sikandra,77.9503,27.2204,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+in-441 Agra,78.013,27.172,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+in-447 Agra,78.013,27.172,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+in-449 Burhanpur,76.2289,21.3114,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+ko-257 Gyeongju,129.2167,35.85,card,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+in-844 Amritsar,74.8764,31.62,card,8501 grouped,8458,8501,8501,mughal,mughal,mughal,mughal,mughal,mughal
+in-899 Machilipatnam,81.1302,16.1813,card,8318 row,8318,8318,8318,—,—,—,—,golconda,golconda
+in-828 Mappila,75.7839,11.2489,card,8535 split,8460|8474|8494,8510|8517|8535,8510|8517|8535,spanish_empire,spanish_empire,spanish_empire,spanish_empire,portuguese_overseas,portuguese_overseas
+in-853 Parsis,72.8011,20.2011,card,8501 grouped,—,8501,8501,—,mughal,mughal,—,mughal,mughal
+jp-373 Kiyosu Castle,136.844,35.217,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-357 Nagasaki,129.8736,32.7447,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-389 Siege of Odawara,139.1536,35.2508,card,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+jp-364 Twenty-Six Martyrs of Japan,129.8717,32.7547,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-401 Battle of Noryang,127.9167,34.7833,card,8505 row,8455,8505,8505,—,—,—,—,joseon,joseon
+jp-402 Mimizuka,135.7703,34.9915,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-406 Battle of Sekigahara,136.4669,35.3655,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-414 Kyoto Shoshidai,135.7475,35.0142,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-423 Edo,139.7744,35.6839,card,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+jp-438 Waegwan,129.075,35.18,card,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+jp-440 Invasion of Ryūkyū,127.7194,26.2169,card,8503 split,8470,8503,8503,—,tokugawa,tokugawa,—,ryukyu,ryukyu
+gjp-740 Hiratsuka,139.35,35.3167,card,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+gjp-781 Takaoka,137.0257,36.7541,card,8503 split,8484,8503,8503,—,tokugawa,tokugawa,—,japan_transition,japan_transition
+gjp-789 Ōgaki,136.6129,35.3594,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+ko-409 Gyeongbokgung,126.9768,37.5799,card,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+ko-497 Busanjin,129.075,35.18,card,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+ko-499 Tangeumdae,127.95,36.9667,card,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+ko-477 Heumgyeonggak,126.9768,37.5799,card,8505 row,8484,8505,8505,—,—,—,—,joseon,joseon
+jp-532 Satsuma Domain,130.5572,31.5969,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west
+jp-893 Akinaiba chigyō,140.1167,41.4333,card,8523 row,8484,8523,8523,—,—,—,—,japan_west,japan_west

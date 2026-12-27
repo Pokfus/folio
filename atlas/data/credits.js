@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-27T14:02:36.128Z",
+ "generated": "2026-12-27T18:45:43.182Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 695,
  "sources": [
@@ -339,6 +339,96 @@ window.ATLAS_CREDITS = {
        "series": "scotland",
        "date": "2026-12-25",
        "what": "Use the 1608 Scottish boundary through 1706 without its Ulster component. The generalised border misplaces Berwick.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "comtat_venaissin",
+       "date": "2026-12-26",
+       "what": "Prefer papal Comtat over France in 1600–01.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "dutch_republic",
+       "date": "2026-12-26",
+       "what": "Select only the European home component for 1600–01.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "england",
+       "date": "2026-12-26",
+       "what": "Exclude the two Irish components from each English step in 1595–1608.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ireland_1800",
+       "date": "2026-12-26",
+       "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "japan_transition",
+       "date": "2026-12-26",
+       "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ottoman",
+       "date": "2026-12-26",
+       "what": "Give Chios to the Ottoman Empire in 1600–01.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "portugal_1800",
+       "date": "2026-12-26",
+       "what": "Use the Portuguese mainland and matching island and Gulf components of 1564–81.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "portuguese_ceylon",
+       "date": "2026-12-26",
+       "what": "Separate the southwest coast of Ceylon for 1600–08.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "portuguese_overseas",
+       "date": "2026-12-26",
+       "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "ryukyu",
+       "date": "2026-12-26",
+       "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "scotland",
+       "date": "2026-12-26",
+       "what": "Use the Scottish components without the detached Irish part in 1595–1608.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "southern_netherlands",
+       "date": "2026-12-26",
+       "what": "Select the southern Netherlands in 1600–08.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "spain_1800",
+       "date": "2026-12-26",
+       "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "spanish_overseas",
+       "date": "2026-12-26",
+       "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "tokugawa",
+       "date": "2026-12-26",
+       "what": "Separate the four southern island components as Ryukyu in 1603–08.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],

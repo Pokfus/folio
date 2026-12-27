@@ -14,6 +14,18 @@
     "why": "the raw row leaves it 186.1 km outside"
    }
   ],
+  "pol:ahmadnagar|Aurangabad|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1600,
+      1600
+     ]
+    ],
+    "why": "the raw row leaves it 3.9 km outside"
+   }
+  ],
   "pol:aztec|Tenochtitlan|capital": [
    {
     "cause": "source",
@@ -53,6 +65,39 @@
     ],
     "buildAddsKm": 7.1,
     "why": "the raw row leaves it 6.2 km outside"
+   }
+  ],
+  "pol:champa|Nanjing|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1380,
+      1380
+     ],
+     [
+      1390,
+      1390
+     ],
+     [
+      1393,
+      1393
+     ]
+    ],
+    "buildAddsKm": 7.5,
+    "why": "the raw row leaves it 2033.3 km outside"
+   }
+  ],
+  "pol:champa|Tây Đô, the Hồ capital|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1406,
+      1407
+     ]
+    ],
+    "why": "the raw row leaves it 491.2 km outside"
    }
   ],
   "pol:chola|Puhar|capital": [
@@ -172,6 +217,18 @@
     "why": "the raw row leaves it 166.0 km outside"
    }
   ],
+  "pol:japan_transition|Battle of Sekigahara|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1600,
+      1600
+     ]
+    ],
+    "why": "the raw row leaves it 40.3 km outside"
+   }
+  ],
   "pol:joseon|Beijing|card": [
    {
     "cause": "source",
@@ -203,22 +260,6 @@
      ]
     ],
     "why": "the raw row leaves it 312.5 km outside"
-   }
-  ],
-  "pol:madurai_nayaks|Aravidu dynasty|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1616,
-      1616
-     ],
-     [
-      1672,
-      1672
-     ]
-    ],
-    "why": "the raw row leaves it 321.1 km outside"
    }
   ],
   "pol:makuria|Old Dongola|capital": [
@@ -260,18 +301,6 @@
      ]
     ],
     "why": "the raw row leaves it 348.7 km outside"
-   }
-  ],
-  "pol:maratha|Maratha Empire|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1719,
-      1719
-     ]
-    ],
-    "why": "the raw row leaves it 66.3 km outside"
    }
   ],
   "pol:mughal|Agra|capital": [
@@ -396,6 +425,10 @@
     "years": [
      [
       1582,
+      1599
+     ],
+     [
+      1609,
       1639
      ]
     ],
@@ -563,18 +596,6 @@
      ]
     ],
     "why": "the raw row leaves it 4.0 km outside"
-   }
-  ],
-  "pol:songhai|Gao|capital": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1595,
-      1608
-     ]
-    ],
-    "why": "the raw row leaves it 388.7 km outside"
    }
   ],
   "pol:spanish_empire|Madrid|capital": [

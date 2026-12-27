@@ -1,0 +1,289 @@
+year,fid,name,action,direct_previous_or_next,reference_point_in_other_year
+1594,8080,Đại Việt,ends,8469 Đại Việt [1595..1652],8497 Trịnh lords [1595..1644]
+1594,8084,Principality of Moldavia,ends,8464 Principality of Moldavia [1595..1599],—
+1594,8107,Western Moghulistan,ends,8486 Western Moghulistan [1595..1608],—
+1594,8167,Don Cossacks,ends,8487 Don Cossacks [1595..1635],—
+1594,8273,Mali Empire,ends,8472 Mali Empire [1595..1608],—
+1594,8293,Songhai Empire,ends,8498 Songhai Empire [1595..1599],—
+1594,8312,Trịnh lords,ends,8497 Trịnh lords [1595..1644],—
+1594,8320,Joseon,ends,8455 Joseon [1595..1599],—
+1594,8330,Principality of Transylvania,ends,8461 Principality of Transylvania [1595..1599],—
+1594,8337,Maynila,ends,8470 Maynila [1595..1599],—
+1594,8342,Denmark-Norway,ends,8477 Denmark-Norway [1595..1611],—
+1594,8361,Crimean Khanate,ends,8492 Crimean Khanate [1595..1647],—
+1594,8388,(Portuguese Empire),ends,8499 (Portuguese Empire) [1595..1599],8462 Portuguese Ceylon [1595..1599]
+1594,8392,Saadi Sultanate,ends,8483 Saadi Sultanate [1595..1599],—
+1594,8408,Portuguese Ceylon,ends,8462 Portuguese Ceylon [1595..1599],8499 (Portuguese Empire) [1595..1599]
+1594,8409,Holy Roman Empire Minor States,ends,8488 Holy Roman Empire Minor States [1595..1599],8478 (Holy Roman Empire) [1595..1599]
+1594,8411,Safavid Dynasty,ends,8489 Safavid Dynasty [1595..1599],—
+1594,8412,Kazakh Khanate,ends,8490 Kazakh Khanate [1595..1599],—
+1594,8414,Ming Dynasty,ends,8485 Ming Dynasty [1595..1599],—
+1594,8415,House of Bourbon,ends,—,8475 (Kingdom of France) [1595..1601]|8480 Kingdom of France [1595..1601]
+1594,8416,Kingdom of Sweden,ends,8482 Kingdom of Sweden [1595..1611],—
+1594,8417,Warring States Japan,ends,8484 Warring States Japan [1595..1599],—
+1594,8418,Kingdom of England,ends,8481 Kingdom of England [1595..1599],8491 (Kingdom of England) [1595..1599]
+1594,8419,Kingdom of France,ends,8480 Kingdom of France [1595..1601],8475 (Kingdom of France) [1595..1601]
+1594,8420,Jaffna kingdom,ends,—,8462 Portuguese Ceylon [1595..1599]|8499 (Portuguese Empire) [1595..1599]
+1594,8421,Iberian Union,ends,8496 Iberian Union [1595..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]|8474 (Spanish Empire) [1595..1599]
+1594,8423,Ayutthaya Kingdom,ends,8495 Ayutthaya Kingdom [1595..1599],—
+1594,8425,(Kingdom of England),ends,8491 (Kingdom of England) [1595..1599],8481 Kingdom of England [1595..1599]
+1594,8426,Lan Xang,ends,8493 Lan Xang [1595..1599],—
+1594,8427,Spanish Empire,ends,8494 Spanish Empire [1595..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]|8474 (Spanish Empire) [1595..1599]
+1594,8428,Tsardom of Russia,ends,8465 Tsardom of Russia [1595..1599],—
+1594,8430,(Alliance between Papal States and Spanish Empire),ends,8460 (Alliance between Papal States and Spanish Empire) [1595..1599],8474 (Spanish Empire) [1595..1599]|8494 Spanish Empire [1595..1599]
+1594,8433,Mughal Empire,ends,8458 Mughal Empire [1595..1599],—
+1594,8434,First Toungoo Empire,ends,8459 First Toungoo Empire [1595..1599],—
+1594,8435,Sur Empire,ends,—,8458 Mughal Empire [1595..1599]
+1594,8436,Habsburg Monarchy,ends,8457 Habsburg Monarchy [1595..1599],8476 (Habsburg Monarchy) [1595..1599]
+1594,8439,Ottoman Empire,ends,8456 Ottoman Empire [1595..1599],—
+1594,8440,(Spanish Empire),ends,8474 (Spanish Empire) [1595..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]|8494 Spanish Empire [1595..1599]
+1594,8441,(Habsburg Monarchy),ends,8476 (Habsburg Monarchy) [1595..1599],8457 Habsburg Monarchy [1595..1599]
+1594,8442,(Kingdom of France),ends,8475 (Kingdom of France) [1595..1601],8480 Kingdom of France [1595..1601]
+1594,8444,(Holy Roman Empire),ends,8478 (Holy Roman Empire) [1595..1599],8488 Holy Roman Empire Minor States [1595..1599]
+1594,8445,Dutch Republic,ends,8479 Dutch Republic [1595..1599],8473 (Dutch Republic) [1595..1599]
+1594,8447,Polish-Lithuanian Commonwealth,ends,8471 Polish-Lithuanian Commonwealth [1595..1599],—
+1594,8448,(Dutch Republic),ends,8473 (Dutch Republic) [1595..1599],8479 Dutch Republic [1595..1599]
+1594,8453,Khanate of Bukhara,ends,8466 Khanate of Bukhara [1595..1599],8490 Kazakh Khanate [1595..1599]
+1594,8454,House of Savoy,ends,8467 House of Savoy [1595..1601],—
+1595,8455,Joseon,starts,8320 Joseon [1572..1594],—
+1595,8456,Ottoman Empire,starts,8439 Ottoman Empire [1588..1594],—
+1595,8457,Habsburg Monarchy,starts,8436 Habsburg Monarchy [1588..1594],8441 (Habsburg Monarchy) [1588..1594]
+1595,8458,Mughal Empire,starts,8433 Mughal Empire [1588..1594],—
+1595,8459,First Toungoo Empire,starts,8434 First Toungoo Empire [1588..1594],—
+1595,8460,(Alliance between Papal States and Spanish Empire),starts,8430 (Alliance between Papal States and Spanish Empire) [1588..1594],8427 Spanish Empire [1588..1594]|8440 (Spanish Empire) [1588..1594]
+1595,8461,Principality of Transylvania,starts,8330 Principality of Transylvania [1572..1594],—
+1595,8462,Portuguese Ceylon,starts,8408 Portuguese Ceylon [1582..1594],8388 (Portuguese Empire) [1582..1594]
+1595,8463,Jesuit Reducciones,starts,—,—
+1595,8464,Principality of Moldavia,starts,8084 Principality of Moldavia [1540..1594],—
+1595,8465,Tsardom of Russia,starts,8428 Tsardom of Russia [1588..1594],—
+1595,8466,Khanate of Bukhara,starts,8453 Khanate of Bukhara [1588..1594],—
+1595,8467,House of Savoy,starts,8454 House of Savoy [1588..1594],—
+1595,8468,Nalyvaiko Uprising,starts,—,8447 Polish-Lithuanian Commonwealth [1588..1594]
+1595,8469,Đại Việt,starts,8080 Đại Việt [1540..1594],—
+1595,8470,Maynila,starts,8337 Maynila [1572..1594],—
+1595,8471,Polish-Lithuanian Commonwealth,starts,8447 Polish-Lithuanian Commonwealth [1588..1594],—
+1595,8472,Mali Empire,starts,8273 Mali Empire [1564..1594],—
+1595,8473,(Dutch Republic),starts,8448 (Dutch Republic) [1588..1594],8445 Dutch Republic [1588..1594]
+1595,8474,(Spanish Empire),starts,8440 (Spanish Empire) [1588..1594],8427 Spanish Empire [1588..1594]|8430 (Alliance between Papal States and Spanish Empire) [1588..1594]
+1595,8475,(Kingdom of France),starts,8442 (Kingdom of France) [1588..1594],8419 Kingdom of France [1588..1594]
+1595,8476,(Habsburg Monarchy),starts,8441 (Habsburg Monarchy) [1588..1594],8436 Habsburg Monarchy [1588..1594]
+1595,8477,Denmark-Norway,starts,8342 Denmark-Norway [1572..1594],—
+1595,8478,(Holy Roman Empire),starts,8444 (Holy Roman Empire) [1588..1594],8409 Holy Roman Empire Minor States [1588..1594]
+1595,8479,Dutch Republic,starts,8445 Dutch Republic [1588..1594],8448 (Dutch Republic) [1588..1594]
+1595,8480,Kingdom of France,starts,8419 Kingdom of France [1588..1594],8442 (Kingdom of France) [1588..1594]
+1595,8481,Kingdom of England,starts,8418 Kingdom of England [1588..1594],8425 (Kingdom of England) [1588..1594]
+1595,8482,Kingdom of Sweden,starts,8416 Kingdom of Sweden [1588..1594],—
+1595,8483,Saadi Sultanate,starts,8392 Saadi Sultanate [1582..1594],—
+1595,8484,Warring States Japan,starts,8417 Warring States Japan [1588..1594],—
+1595,8485,Ming Dynasty,starts,8414 Ming Dynasty [1588..1594],—
+1595,8486,Western Moghulistan,starts,8107 Western Moghulistan [1547..1594],—
+1595,8487,Don Cossacks,starts,8167 Don Cossacks [1552..1594],—
+1595,8488,Holy Roman Empire Minor States,starts,8409 Holy Roman Empire Minor States [1588..1594],8444 (Holy Roman Empire) [1588..1594]
+1595,8489,Safavid Dynasty,starts,8411 Safavid Dynasty [1588..1594],—
+1595,8490,Kazakh Khanate,starts,8412 Kazakh Khanate [1588..1594],—
+1595,8491,(Kingdom of England),starts,8425 (Kingdom of England) [1588..1594],8418 Kingdom of England [1588..1594]
+1595,8492,Crimean Khanate,starts,8361 Crimean Khanate [1579..1594],—
+1595,8493,Lan Xang,starts,8426 Lan Xang [1588..1594],—
+1595,8494,Spanish Empire,starts,8427 Spanish Empire [1588..1594],8430 (Alliance between Papal States and Spanish Empire) [1588..1594]|8440 (Spanish Empire) [1588..1594]
+1595,8495,Ayutthaya Kingdom,starts,8423 Ayutthaya Kingdom [1588..1594],—
+1595,8496,Iberian Union,starts,8421 Iberian Union [1588..1594],8430 (Alliance between Papal States and Spanish Empire) [1588..1594]|8440 (Spanish Empire) [1588..1594]
+1595,8497,Trịnh lords,starts,8312 Trịnh lords [1572..1594],8080 Đại Việt [1540..1594]
+1595,8498,Songhai Empire,starts,8293 Songhai Empire [1564..1594],—
+1595,8499,(Portuguese Empire),starts,8388 (Portuguese Empire) [1582..1594],8408 Portuguese Ceylon [1582..1594]
+1599,8097,Principality of Wallachia,ends,—,8508 Principality of Moldavia [1600..1601]
+1599,8234,Papal States,ends,8522 Papal States [1600..1652],8510 (Alliance between Papal States and Spanish Empire) [1600..1601]
+1599,8338,Republic of Florence,ends,8513 Republic of Florence [1600..1708],—
+1599,8363,Ahmadnagar Sultanate,ends,8533 Ahmadnagar Sultanate [1600..1618],8501 Mughal Empire [1600..1611]
+1599,8368,Republic of Venice,ends,8507 Republic of Venice [1600..1644],—
+1599,8395,Tümed,ends,8530 Tümed [1600..1608],—
+1599,8396,Golden Horde,ends,8512 Golden Horde [1600..1608],—
+1599,8397,Portuguese Colonies,ends,8511 Portuguese Colonies [1600..1635],8538 (Portuguese Empire) [1600..1618]
+1599,8401,Khoshut Khanate,ends,8519 Khoshut Khanate [1600..1608],—
+1599,8410,Tibet,ends,8531 Tibet [1600..1635],—
+1599,8455,Joseon,ends,8505 Joseon [1600..1621],—
+1599,8456,Ottoman Empire,ends,8504 Ottoman Empire [1600..1601],—
+1599,8457,Habsburg Monarchy,ends,8502 Habsburg Monarchy [1600..1618],8518 (Habsburg Monarchy) [1600..1618]
+1599,8458,Mughal Empire,ends,8501 Mughal Empire [1600..1611],—
+1599,8459,First Toungoo Empire,ends,8500 First Toungoo Empire [1600..1618],—
+1599,8460,(Alliance between Papal States and Spanish Empire),ends,8510 (Alliance between Papal States and Spanish Empire) [1600..1601],8517 (Spanish Empire) [1600..1601]|8535 Spanish Empire [1600..1608]
+1599,8461,Principality of Transylvania,ends,—,8508 Principality of Moldavia [1600..1601]
+1599,8462,Portuguese Ceylon,ends,8509 Portuguese Ceylon [1600..1618],8538 (Portuguese Empire) [1600..1618]
+1599,8464,Principality of Moldavia,ends,8508 Principality of Moldavia [1600..1601],—
+1599,8465,Tsardom of Russia,ends,8506 Tsardom of Russia [1600..1601],—
+1599,8466,Khanate of Bukhara,ends,8514 Khanate of Bukhara [1600..1608],—
+1599,8468,Nalyvaiko Uprising,ends,—,8521 Polish-Lithuanian Commonwealth [1600..1601]
+1599,8470,Maynila,ends,—,8503 Tokugawa Shogunate [1600..1601]
+1599,8471,Polish-Lithuanian Commonwealth,ends,8521 Polish-Lithuanian Commonwealth [1600..1601],—
+1599,8473,(Dutch Republic),ends,8520 (Dutch Republic) [1600..1608],8516 Dutch Republic [1600..1608]
+1599,8474,(Spanish Empire),ends,8517 (Spanish Empire) [1600..1601],8510 (Alliance between Papal States and Spanish Empire) [1600..1601]|8535 Spanish Empire [1600..1608]
+1599,8476,(Habsburg Monarchy),ends,8518 (Habsburg Monarchy) [1600..1618],8502 Habsburg Monarchy [1600..1618]
+1599,8478,(Holy Roman Empire),ends,8515 (Holy Roman Empire) [1600..1601],8529 Holy Roman Empire Minor States [1600..1601]
+1599,8479,Dutch Republic,ends,8516 Dutch Republic [1600..1608],8520 (Dutch Republic) [1600..1608]
+1599,8481,Kingdom of England,ends,8525 Kingdom of England [1600..1601],8536 (Kingdom of England) [1600..1601]
+1599,8483,Saadi Sultanate,ends,8524 Saadi Sultanate [1600..1608],—
+1599,8484,Warring States Japan,ends,8523 Warring States Japan [1600..1601],—
+1599,8485,Ming Dynasty,ends,8532 Ming Dynasty [1600..1618],—
+1599,8488,Holy Roman Empire Minor States,ends,8529 Holy Roman Empire Minor States [1600..1601],8515 (Holy Roman Empire) [1600..1601]
+1599,8489,Safavid Dynasty,ends,8526 Safavid Dynasty [1600..1608],—
+1599,8490,Kazakh Khanate,ends,8528 Kazakh Khanate [1600..1608],—
+1599,8491,(Kingdom of England),ends,8536 (Kingdom of England) [1600..1601],8525 Kingdom of England [1600..1601]
+1599,8493,Lan Xang,ends,8537 Lan Xang [1600..1647],—
+1599,8494,Spanish Empire,ends,8535 Spanish Empire [1600..1608],8510 (Alliance between Papal States and Spanish Empire) [1600..1601]|8517 (Spanish Empire) [1600..1601]
+1599,8495,Ayutthaya Kingdom,ends,8534 Ayutthaya Kingdom [1600..1618],—
+1599,8496,Iberian Union,ends,8540 Iberian Union [1600..1601],8510 (Alliance between Papal States and Spanish Empire) [1600..1601]|8517 (Spanish Empire) [1600..1601]
+1599,8498,Songhai Empire,ends,8539 Songhai Empire [1600..1601],—
+1599,8499,(Portuguese Empire),ends,8538 (Portuguese Empire) [1600..1618],8509 Portuguese Ceylon [1600..1618]
+1600,8500,First Toungoo Empire,starts,8459 First Toungoo Empire [1595..1599],—
+1600,8501,Mughal Empire,starts,8458 Mughal Empire [1595..1599],—
+1600,8502,Habsburg Monarchy,starts,8457 Habsburg Monarchy [1595..1599],8476 (Habsburg Monarchy) [1595..1599]
+1600,8503,Tokugawa Shogunate,starts,—,8484 Warring States Japan [1595..1599]
+1600,8504,Ottoman Empire,starts,8456 Ottoman Empire [1595..1599],—
+1600,8505,Joseon,starts,8455 Joseon [1595..1599],—
+1600,8506,Tsardom of Russia,starts,8465 Tsardom of Russia [1595..1599],—
+1600,8507,Republic of Venice,starts,8368 Republic of Venice [1579..1599],—
+1600,8508,Principality of Moldavia,starts,8464 Principality of Moldavia [1595..1599],8461 Principality of Transylvania [1595..1599]
+1600,8509,Portuguese Ceylon,starts,8462 Portuguese Ceylon [1595..1599],8499 (Portuguese Empire) [1595..1599]
+1600,8510,(Alliance between Papal States and Spanish Empire),starts,8460 (Alliance between Papal States and Spanish Empire) [1595..1599],8474 (Spanish Empire) [1595..1599]|8494 Spanish Empire [1595..1599]
+1600,8511,Portuguese Colonies,starts,8397 Portuguese Colonies [1582..1599],8499 (Portuguese Empire) [1595..1599]
+1600,8512,Golden Horde,starts,8396 Golden Horde [1582..1599],—
+1600,8513,Republic of Florence,starts,8338 Republic of Florence [1572..1599],—
+1600,8514,Khanate of Bukhara,starts,8466 Khanate of Bukhara [1595..1599],—
+1600,8515,(Holy Roman Empire),starts,8478 (Holy Roman Empire) [1595..1599],8488 Holy Roman Empire Minor States [1595..1599]
+1600,8516,Dutch Republic,starts,8479 Dutch Republic [1595..1599],8473 (Dutch Republic) [1595..1599]
+1600,8517,(Spanish Empire),starts,8474 (Spanish Empire) [1595..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]|8494 Spanish Empire [1595..1599]
+1600,8518,(Habsburg Monarchy),starts,8476 (Habsburg Monarchy) [1595..1599],8457 Habsburg Monarchy [1595..1599]
+1600,8519,Khoshut Khanate,starts,8401 Khoshut Khanate [1582..1599],—
+1600,8520,(Dutch Republic),starts,8473 (Dutch Republic) [1595..1599],8479 Dutch Republic [1595..1599]
+1600,8521,Polish-Lithuanian Commonwealth,starts,8471 Polish-Lithuanian Commonwealth [1595..1599],—
+1600,8522,Papal States,starts,8234 Papal States [1556..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]
+1600,8523,Warring States Japan,starts,8484 Warring States Japan [1595..1599],—
+1600,8524,Saadi Sultanate,starts,8483 Saadi Sultanate [1595..1599],—
+1600,8525,Kingdom of England,starts,8481 Kingdom of England [1595..1599],8491 (Kingdom of England) [1595..1599]
+1600,8526,Safavid Dynasty,starts,8489 Safavid Dynasty [1595..1599],—
+1600,8527,Lan Na,starts,—,8459 First Toungoo Empire [1595..1599]
+1600,8528,Kazakh Khanate,starts,8490 Kazakh Khanate [1595..1599],—
+1600,8529,Holy Roman Empire Minor States,starts,8488 Holy Roman Empire Minor States [1595..1599],8478 (Holy Roman Empire) [1595..1599]
+1600,8530,Tümed,starts,8395 Tümed [1582..1599],—
+1600,8531,Tibet,starts,8410 Tibet [1588..1599],—
+1600,8532,Ming Dynasty,starts,8485 Ming Dynasty [1595..1599],—
+1600,8533,Ahmadnagar Sultanate,starts,8363 Ahmadnagar Sultanate [1579..1599],—
+1600,8534,Ayutthaya Kingdom,starts,8495 Ayutthaya Kingdom [1595..1599],—
+1600,8535,Spanish Empire,starts,8494 Spanish Empire [1595..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]|8474 (Spanish Empire) [1595..1599]
+1600,8536,(Kingdom of England),starts,8491 (Kingdom of England) [1595..1599],8481 Kingdom of England [1595..1599]
+1600,8537,Lan Xang,starts,8493 Lan Xang [1595..1599],—
+1600,8538,(Portuguese Empire),starts,8499 (Portuguese Empire) [1595..1599],8462 Portuguese Ceylon [1595..1599]
+1600,8539,Songhai Empire,starts,8498 Songhai Empire [1595..1599],8483 Saadi Sultanate [1595..1599]
+1600,8540,Iberian Union,starts,8496 Iberian Union [1595..1599],8460 (Alliance between Papal States and Spanish Empire) [1595..1599]|8474 (Spanish Empire) [1595..1599]
+1601,8329,Swiss Confederation,ends,8554 Swiss Confederation [1602..1631],—
+1601,8358,Kingdom of Scotland,ends,8548 Kingdom of Scotland [1602..1608],—
+1601,8413,Duchy of Lorraine,ends,8544 Duchy of Lorraine [1602..1608],—
+1601,8467,House of Savoy,ends,8557 House of Savoy [1602..1631],—
+1601,8475,(Kingdom of France),ends,8559 (Kingdom of France) [1602..1608],8541 Kingdom of France [1602..1621]
+1601,8480,Kingdom of France,ends,8541 Kingdom of France [1602..1621],8559 (Kingdom of France) [1602..1608]
+1601,8503,Tokugawa Shogunate,ends,8550 Tokugawa Shogunate [1602..1608],—
+1601,8504,Ottoman Empire,ends,8551 Ottoman Empire [1602..1608],—
+1601,8506,Tsardom of Russia,ends,8552 Tsardom of Russia [1602..1608],—
+1601,8508,Principality of Moldavia,ends,8553 Principality of Moldavia [1602..1658],8555 Principality of Transylvania [1602..1621]
+1601,8510,(Alliance between Papal States and Spanish Empire),ends,8556 (Alliance between Papal States and Spanish Empire) [1602..1608],8535 Spanish Empire [1600..1608]|8558 (Spanish Empire) [1602..1608]
+1601,8515,(Holy Roman Empire),ends,8560 (Holy Roman Empire) [1602..1608],8543 Holy Roman Empire Minor States [1602..1608]
+1601,8517,(Spanish Empire),ends,8558 (Spanish Empire) [1602..1608],8535 Spanish Empire [1600..1608]|8556 (Alliance between Papal States and Spanish Empire) [1602..1608]
+1601,8521,Polish-Lithuanian Commonwealth,ends,8561 Polish-Lithuanian Commonwealth [1602..1608],—
+1601,8523,Warring States Japan,ends,—,8550 Tokugawa Shogunate [1602..1608]
+1601,8525,Kingdom of England,ends,8542 Kingdom of England [1602..1608],8545 (Kingdom of England) [1602..1608]
+1601,8529,Holy Roman Empire Minor States,ends,8543 Holy Roman Empire Minor States [1602..1608],8560 (Holy Roman Empire) [1602..1608]
+1601,8536,(Kingdom of England),ends,8545 (Kingdom of England) [1602..1608],8542 Kingdom of England [1602..1608]
+1601,8539,Songhai Empire,ends,8546 Songhai Empire [1602..1608],—
+1601,8540,Iberian Union,ends,8547 Iberian Union [1602..1608],8556 (Alliance between Papal States and Spanish Empire) [1602..1608]|8558 (Spanish Empire) [1602..1608]
+1602,8541,Kingdom of France,starts,8480 Kingdom of France [1595..1601],8475 (Kingdom of France) [1595..1601]
+1602,8542,Kingdom of England,starts,8525 Kingdom of England [1600..1601],8536 (Kingdom of England) [1600..1601]
+1602,8543,Holy Roman Empire Minor States,starts,8529 Holy Roman Empire Minor States [1600..1601],8515 (Holy Roman Empire) [1600..1601]
+1602,8544,Duchy of Lorraine,starts,8413 Duchy of Lorraine [1588..1601],—
+1602,8545,(Kingdom of England),starts,8536 (Kingdom of England) [1600..1601],8525 Kingdom of England [1600..1601]
+1602,8546,Songhai Empire,starts,8539 Songhai Empire [1600..1601],—
+1602,8547,Iberian Union,starts,8540 Iberian Union [1600..1601],8510 (Alliance between Papal States and Spanish Empire) [1600..1601]|8517 (Spanish Empire) [1600..1601]
+1602,8548,Kingdom of Scotland,starts,8358 Kingdom of Scotland [1579..1601],—
+1602,8549,Principality of Wallachia,starts,—,8508 Principality of Moldavia [1600..1601]
+1602,8550,Tokugawa Shogunate,starts,8503 Tokugawa Shogunate [1600..1601],8523 Warring States Japan [1600..1601]
+1602,8551,Ottoman Empire,starts,8504 Ottoman Empire [1600..1601],—
+1602,8552,Tsardom of Russia,starts,8506 Tsardom of Russia [1600..1601],—
+1602,8553,Principality of Moldavia,starts,8508 Principality of Moldavia [1600..1601],—
+1602,8554,Swiss Confederation,starts,8329 Swiss Confederation [1572..1601],—
+1602,8555,Principality of Transylvania,starts,—,8508 Principality of Moldavia [1600..1601]
+1602,8556,(Alliance between Papal States and Spanish Empire),starts,8510 (Alliance between Papal States and Spanish Empire) [1600..1601],8517 (Spanish Empire) [1600..1601]|8535 Spanish Empire [1600..1608]
+1602,8557,House of Savoy,starts,8467 House of Savoy [1595..1601],—
+1602,8558,(Spanish Empire),starts,8517 (Spanish Empire) [1600..1601],8510 (Alliance between Papal States and Spanish Empire) [1600..1601]|8535 Spanish Empire [1600..1608]
+1602,8559,(Kingdom of France),starts,8475 (Kingdom of France) [1595..1601],8480 Kingdom of France [1595..1601]
+1602,8560,(Holy Roman Empire),starts,8515 (Holy Roman Empire) [1600..1601],8529 Holy Roman Empire Minor States [1600..1601]
+1602,8561,Polish-Lithuanian Commonwealth,starts,8521 Polish-Lithuanian Commonwealth [1600..1601],—
+1608,7888,Balinese Kingdom,ends,8565 Balinese Kingdom [1609..1682],—
+1608,7906,Sultanate of Maguindanao,ends,—,8574 Spanish Empire [1609..1611]|8578 (Alliance between Papal States and Spanish Empire) [1609..1611]|8592 (Spanish Empire) [1609..1611]
+1608,8012,Sultanate of Johor,ends,8595 Sultanate of Johor [1609..1625],—
+1608,8082,Funj Sultanate,ends,8594 Funj Sultanate [1609..1635],—
+1608,8307,Sultanate of Aceh,ends,8576 Sultanate of Aceh [1609..1611],—
+1608,8424,Eastern Moghulistan,ends,8577 Eastern Moghulistan [1609..1635],—
+1608,8450,Patani Kingdom,ends,8585 Patani Kingdom [1609..1686],—
+1608,8452,Sultanate of Perak,ends,8598 Sultanate of Perak [1609..1821],—
+1608,8472,Mali Empire,ends,8586 Mali Empire [1609..1611],—
+1608,8486,Western Moghulistan,ends,8568 Western Moghulistan [1609..1631],—
+1608,8512,Golden Horde,ends,8597 Golden Horde [1609..1631],—
+1608,8514,Khanate of Bukhara,ends,8596 Khanate of Bukhara [1609..1635],—
+1608,8516,Dutch Republic,ends,8589 Dutch Republic [1609..1611],8584 (Dutch Republic) [1609..1611]
+1608,8519,Khoshut Khanate,ends,8593 Khoshut Khanate [1609..1635],—
+1608,8520,(Dutch Republic),ends,8584 (Dutch Republic) [1609..1611],8589 Dutch Republic [1609..1611]
+1608,8524,Saadi Sultanate,ends,8571 Saadi Sultanate [1609..1611],—
+1608,8526,Safavid Dynasty,ends,8564 Safavid Dynasty [1609..1611],—
+1608,8528,Kazakh Khanate,ends,8563 Kazakh Khanate [1609..1635],—
+1608,8530,Tümed,ends,8567 Tümed [1609..1644],—
+1608,8535,Spanish Empire,ends,8574 Spanish Empire [1609..1611],8578 (Alliance between Papal States and Spanish Empire) [1609..1611]|8592 (Spanish Empire) [1609..1611]
+1608,8542,Kingdom of England,ends,8569 Kingdom of England [1609..1639],8575 (Kingdom of England) [1609..1611]
+1608,8543,Holy Roman Empire Minor States,ends,8566 Holy Roman Empire Minor States [1609..1618],8590 (Holy Roman Empire) [1609..1618]
+1608,8544,Duchy of Lorraine,ends,8562 Duchy of Lorraine [1609..1631],—
+1608,8545,(Kingdom of England),ends,8575 (Kingdom of England) [1609..1611],8569 Kingdom of England [1609..1639]
+1608,8546,Songhai Empire,ends,—,—
+1608,8547,Iberian Union,ends,8573 Iberian Union [1609..1618],8578 (Alliance between Papal States and Spanish Empire) [1609..1611]|8592 (Spanish Empire) [1609..1611]
+1608,8548,Kingdom of Scotland,ends,—,8569 Kingdom of England [1609..1639]|8575 (Kingdom of England) [1609..1611]
+1608,8550,Tokugawa Shogunate,ends,8582 Tokugawa Shogunate [1609..1798],—
+1608,8551,Ottoman Empire,ends,8581 Ottoman Empire [1609..1611],—
+1608,8552,Tsardom of Russia,ends,8579 Tsardom of Russia [1609..1611],—
+1608,8556,(Alliance between Papal States and Spanish Empire),ends,8578 (Alliance between Papal States and Spanish Empire) [1609..1611],8574 Spanish Empire [1609..1611]|8592 (Spanish Empire) [1609..1611]
+1608,8558,(Spanish Empire),ends,8592 (Spanish Empire) [1609..1611],8574 Spanish Empire [1609..1611]|8578 (Alliance between Papal States and Spanish Empire) [1609..1611]
+1608,8559,(Kingdom of France),ends,8591 (Kingdom of France) [1609..1611],8541 Kingdom of France [1602..1621]
+1608,8560,(Holy Roman Empire),ends,8590 (Holy Roman Empire) [1609..1618],8566 Holy Roman Empire Minor States [1609..1618]
+1608,8561,Polish-Lithuanian Commonwealth,ends,8587 Polish-Lithuanian Commonwealth [1609..1611],—
+1609,8562,Duchy of Lorraine,starts,8544 Duchy of Lorraine [1602..1608],—
+1609,8563,Kazakh Khanate,starts,8528 Kazakh Khanate [1600..1608],—
+1609,8564,Safavid Dynasty,starts,8526 Safavid Dynasty [1600..1608],—
+1609,8565,Balinese Kingdom,starts,7888 Balinese Kingdom [1519..1608],—
+1609,8566,Holy Roman Empire Minor States,starts,8543 Holy Roman Empire Minor States [1602..1608],8560 (Holy Roman Empire) [1602..1608]
+1609,8567,Tümed,starts,8530 Tümed [1600..1608],—
+1609,8568,Western Moghulistan,starts,8486 Western Moghulistan [1595..1608],—
+1609,8569,Kingdom of England,starts,8542 Kingdom of England [1602..1608],8545 (Kingdom of England) [1602..1608]
+1609,8570,New France,starts,—,—
+1609,8571,Saadi Sultanate,starts,8524 Saadi Sultanate [1600..1608],—
+1609,8572,Oyo Empire,starts,—,—
+1609,8573,Iberian Union,starts,8547 Iberian Union [1602..1608],8556 (Alliance between Papal States and Spanish Empire) [1602..1608]|8558 (Spanish Empire) [1602..1608]
+1609,8574,Spanish Empire,starts,8535 Spanish Empire [1600..1608],8556 (Alliance between Papal States and Spanish Empire) [1602..1608]|8558 (Spanish Empire) [1602..1608]
+1609,8575,(Kingdom of England),starts,8545 (Kingdom of England) [1602..1608],8542 Kingdom of England [1602..1608]
+1609,8576,Sultanate of Aceh,starts,8307 Sultanate of Aceh [1572..1608],—
+1609,8577,Eastern Moghulistan,starts,8424 Eastern Moghulistan [1588..1608],—
+1609,8578,(Alliance between Papal States and Spanish Empire),starts,8556 (Alliance between Papal States and Spanish Empire) [1602..1608],8535 Spanish Empire [1600..1608]|8558 (Spanish Empire) [1602..1608]
+1609,8579,Tsardom of Russia,starts,8552 Tsardom of Russia [1602..1608],—
+1609,8580,Sultanate of Darfur,starts,—,—
+1609,8581,Ottoman Empire,starts,8551 Ottoman Empire [1602..1608],—
+1609,8582,Tokugawa Shogunate,starts,8550 Tokugawa Shogunate [1602..1608],—
+1609,8583,English Colonial Empire,starts,—,—
+1609,8584,(Dutch Republic),starts,8520 (Dutch Republic) [1600..1608],8516 Dutch Republic [1600..1608]
+1609,8585,Patani Kingdom,starts,8450 Patani Kingdom [1588..1608],—
+1609,8586,Mali Empire,starts,8472 Mali Empire [1595..1608],—
+1609,8587,Polish-Lithuanian Commonwealth,starts,8561 Polish-Lithuanian Commonwealth [1602..1608],—
+1609,8588,Dzungar Khanate,starts,—,8512 Golden Horde [1600..1608]
+1609,8589,Dutch Republic,starts,8516 Dutch Republic [1600..1608],8520 (Dutch Republic) [1600..1608]
+1609,8590,(Holy Roman Empire),starts,8560 (Holy Roman Empire) [1602..1608],8543 Holy Roman Empire Minor States [1602..1608]
+1609,8591,(Kingdom of France),starts,8559 (Kingdom of France) [1602..1608],8541 Kingdom of France [1602..1621]
+1609,8592,(Spanish Empire),starts,8558 (Spanish Empire) [1602..1608],8535 Spanish Empire [1600..1608]|8556 (Alliance between Papal States and Spanish Empire) [1602..1608]
+1609,8593,Khoshut Khanate,starts,8519 Khoshut Khanate [1600..1608],—
+1609,8594,Funj Sultanate,starts,8082 Funj Sultanate [1540..1608],—
+1609,8595,Sultanate of Johor,starts,8012 Sultanate of Johor [1529..1608],—
+1609,8596,Khanate of Bukhara,starts,8514 Khanate of Bukhara [1600..1608],8528 Kazakh Khanate [1600..1608]
+1609,8597,Golden Horde,starts,8512 Golden Horde [1600..1608],—
+1609,8598,Sultanate of Perak,starts,8452 Sultanate of Perak [1588..1608],—

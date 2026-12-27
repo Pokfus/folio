@@ -72,6 +72,49 @@ const t0 = Date.now();
 const say = (m) => console.log(`[${((Date.now() - t0) / 1000).toFixed(1)}s] ${m}`);
 const deg = (x, y) => [+(x * Q).toFixed(5), +(y * Q).toFixed(5)];
 
+/* THE STOP RULE: history.bin's own size. 12 MB (decimal) from Phase 2b to the year audit of 1900 CE; raised to 24 MB on 2026-12-19 (the owner, after that
+   audit measured +1.31 MB for the 76 states of 1900: "increase the history.bin stop rule and add them all. Make the rule much higher, we'll add many more maps and
+   states in the future"). 24 MB decimal is 22.9 MiB, under CI's 24 MiB warning and Cloudflare Pages' 25 MiB refusal of any one file (.cloudflare/build.sh), which
+   is the hard ceiling. history.bin has no file:// twin, so the 12 MB rule for the twins together is untouched. */
+const HIST_STOP_BYTES = 24e6;
+
+// Some date-limited selections have a geographic reference but no single polity item. Keep the
+// checked pair under "Also in the source". Only the geographic place owns its registry QID.
+function secondaryReferences(entities) {
+  const fixes = JSON.parse(fs.readFileSync(path.join(HERE, "polity-qids.json"), "utf8")).fixes;
+  for (const { series, to } of fixes.filter((f) => f.secondaryOnly)) {
+    const e = entities.find((v) => v.id === "pol:" + series);
+    if (!e) continue;  // outside a limited build
+    if (e.qid == null && e.wiki == null && e.alsoWiki?.length === 1 && e.alsoWiki[0].qid === to.qid && e.alsoWiki[0].wiki === to.wiki) continue;
+    if (e.qid !== to.qid || e.wiki !== to.wiki || e.alsoWiki) throw new Error("expected a single corrected reference for " + series);
+    e.alsoWiki = [{ qid: e.qid, wiki: e.wiki }];
+    e.qid = null;
+    e.wiki = null;
+  }
+}
+
+// Reclassify already-corrected pairs without repeating conflation. No new QIDs or geometry edits.
+// The writer must first reproduce the entire input, then every binary section of it.
+if (argv.includes("--secondary-only")) {
+  const file = path.join(DATA, "history.bin"), original = fs.readFileSync(file);
+  const model = require("./lib/history-model.js").fromRead(F.read(original));
+  if (!original.equals(F.write(model))) throw new Error("history.bin does not round-trip");
+  secondaryReferences(model.entities);
+  const output = Buffer.from(F.write(model)), head = F.read(output, { headerOnly: true }).header;
+  const section = (bytes, s) => bytes.subarray(Number(s.offset), Number(s.offset) + s.length);
+  for (const [k, s] of Object.entries(model.extra.sections)) {
+    if (!section(original, s).equals(section(output, head.sections[k]))) throw new Error("changed section " + k);
+  }
+  if (output.length > HIST_STOP_BYTES) throw new Error("history.bin over budget");
+  say("all sections identical, " + output.length + " bytes, SHA-256 " + crypto.createHash("sha256").update(output).digest("hex"));
+  if (INSTALL && !DRY) {
+    fs.mkdirSync(OUT, { recursive: true });
+    fs.writeFileSync(path.join(OUT, "history.bin"), output);
+    fs.writeFileSync(file, output);
+  }
+  process.exit(0);
+}
+
 /* ---------- the scope (the owner's decision of 2026-10-10, recorded in §2.3 and §7 "Phase 2b") ---------- */
 const YEAR_MIN = -3400, YEAR_MAX = 2021;   // Cliopatria begins at 3400 BCE; the present-day faces hold 2022 onward (§2.4)
 // the series the audit keeps as PEOPLES (docs/atlas-borders-audit.md §4 C28–C41, "the khaganates and confederations stay peoples"):
@@ -1689,6 +1732,9 @@ if (!PACK) {   // a pack names no period capitals: its cards carry their own mar
   const byTitle = new Map();
   for (const s of keptSeries) { if (s.unlinked) continue;   // an unlinked state takes no card's capitals: it carries no card
     byTitle.set(s.label.toLowerCase(), s.key); for (const n of s.rows.map((r) => r.name)) byTitle.set(n.toLowerCase(), s.key); }
+  // Splitting the Ryukyu islands and the 1600–02 transition reuses the shogunate's source title.
+  // Keep the Edo statement on the actual government even if a component was registered last.
+  if (keptSeries.some((s) => s.key === "tokugawa")) byTitle.set("tokugawa shogunate", "tokugawa");
   // An overseas component may carry the old composite name in the source. Keep its
   // capital with the original series and, in the gap, the named home component.
   for (const s of keptSeries) {
@@ -1745,7 +1791,15 @@ const same = (p, seg) => { const l = []; for (let L = 0; L + 1 < LOD_M.length; L
 const jpos = arcsOut.map((a) => (a.core ? { a: JPOS_OUT.get(a.va.join(",")) || same(a.va, a.core.segA), b: JPOS_OUT.get(a.vb.join(",")) || same(a.vb, a.core.segB) } : null));
 const sources = [clioSrc, coastSrc, adm0Src].map((s) => ({ id: s.id, name: s.name, version: s.version, url: s.url, licence: s.licence, licenceUrl: s.licenceUrl, attribution: s.attribution, retrieved: s.retrieved, sha256: s.sha256 }));
 // Folio's adaptations of Cliopatria's CC BY 4.0 rows (geometry-fixes.json): named here so the credits page, which reads only the files' headers, says so too
-if (GEOM_FIXES.length) sources[0].adaptations = GEOM_FIXES.map((fx) => ({ series: fx.series, date: fx.date, what: fx.what, doc: fx.add || fx.parts ? "docs/atlas-v2-border-audit.md §8" : "docs/atlas-v2-border-audit.md §7" }));
+if (GEOM_FIXES.length) {
+  // A correction may require many separate component checks. Keep every distinct credit in source order.
+  const credits = new Map();
+  for (const fx of GEOM_FIXES) {
+    const credit = { series: fx.series, date: fx.date, what: fx.what, doc: fx.add || fx.parts ? "docs/atlas-v2-border-audit.md §8" : "docs/atlas-v2-border-audit.md §7" };
+    credits.set(JSON.stringify(credit), credit);
+  }
+  sources[0].adaptations = [...credits.values()];
+}
 // the retrieval date of the capitals: the day the generated state-capitals.js was last committed, frozen with the table (Phase 5 deleted the file; docs/atlas-v2-phase5-plan.md §4.6)
 const scRetrieved = FROZEN_CAPS.retrieved; if (!/^\d{4}-\d{2}-\d{2}$/.test(scRetrieved || "")) throw new Error("frozen/state-capitals.json has no retrieval date");
 sources.push({ id: SRC.wd, name: "Wikidata — the period capitals of the pilot polities (each state's P36 statements with their qualifiers, via state-capitals.js)", version: "state-capitals.js as committed", url: "https://www.wikidata.org/", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/", attribution: "Wikidata, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).", retrieved: scRetrieved });
@@ -1777,6 +1831,7 @@ const topology = {
   },
 };
 if (PACK) { PACKS.finish({ pack: PACK, spec, topology, report, log, check: PACK_CHECK, install: INSTALL, dry: DRY, say }); process.exit(0); }   // a pack ends here: none of what follows (the forecast, the coverage, history.bin) is a pack's
+secondaryReferences(topology.entities);
 const bytes = F.write(topology);
 const sha = crypto.createHash("sha256").update(bytes).digest("hex");
 say(`history.bin: ${bytes.length} bytes (${(bytes.length / 1e6).toFixed(3)} MB decimal), sha256 ${sha}`);
@@ -1784,11 +1839,6 @@ say(`history.bin: ${bytes.length} bytes (${(bytes.length / 1e6).toFixed(3)} MB d
 // the forecast: bytes per step × the steps of every Cliopatria series this build takes (rows in the spec's own years, YEAR_MIN..YEAR_MAX, the peoples now in)
 let allSteps = 0, allNames = 0;
 for (const [key, p] of Object.entries(spec.polities)) { if (!p.cliopatria) continue; for (const n of p.cliopatria) { const rows = byName.get(n) || []; allNames += rows.length ? 1 : 0; for (const f of rows) { let from = f.properties.FromYear, to = f.properties.ToYear; if (p.years) { from = Math.max(from, p.years[0]); to = Math.min(to, p.years[1]); } from = Math.max(from, YEAR_MIN); to = Math.min(to, YEAR_MAX); if (from <= to) allSteps++; } } }
-/* THE STOP RULE: history.bin's own size. 12 MB (decimal) from Phase 2b to the year audit of 1900 CE; raised to 24 MB on 2026-12-19 (the owner, after that
-   audit measured +1.31 MB for the 76 states of 1900: "increase the history.bin stop rule and add them all. Make the rule much higher, we'll add many more maps and
-   states in the future"). 24 MB decimal is 22.9 MiB, under CI's 24 MiB warning and Cloudflare Pages' 25 MiB refusal of any one file (.cloudflare/build.sh), which
-   is the hard ceiling. history.bin has no file:// twin, so the 12 MB rule for the twins together is untouched. */
-const HIST_STOP_BYTES = 24e6;
 const perStep = bytes.length / Math.max(1, stepsOut.length), forecast = perStep * allSteps;
 const sourceSteps = allRows.length;
 report.result = { entities: entsOut.length, steps: stepsOut.length, sourceRows: sourceSteps, faces: facesOut.length, contestedFaces: facesOut.filter((f) => f.cls === CLS.CONTESTED).length, nestedFaces: facesOut.filter((f) => f.cls === CLS.NESTED).length, arcs: arcsOut.length, arcsCoastRef: arcsOut.filter((a) => a.core && a.kind === KIND.COAST).length, arcsBorderRef: arcsOut.filter((a) => a.core && a.kind === KIND.BORDER).length, arcsOwn: arcsOut.filter((a) => !a.core).length, ownVertices: arcsOut.filter((a) => !a.core).reduce((s, a) => s + a.own.length, 0), bytes: bytes.length, sha256: sha, snaps: log.summary(), d1: stat.d1, d1Capped: stat.d1Capped, d2Capped: stat.d2Capped, d3Capped: stat.d3Capped, d2: stat.d2, d3: stat.d3, runsDropped: stat.runsDropped, runsBorder: stat.runsBorder, crossings: stat.crossings, slivers: stat.slivers, sliverKm2: Math.round(stat.sliverKm2), geometryFixes: GEOM_FIXES.map((fx) => fx.parts ? { id: fx.id, series: fx.series, parts: fx.parts, rows: fx.used } : fx.add ? { id: fx.id, series: fx.series, name: fx.name, date: fx.date, rows: fx.used, rowsUsed: fx.rowsUsed, km2Added: fx.km2Added, insideM: Math.round(fx.edgeM), prevailsAll: stat.fixPrevails || 0, prevailsKm2All: Math.round(stat.fixPrevailsKm2 || 0) } : { series: fx.series, name: fx.name, date: fx.date, rows: fx.used, km2From: +fx.km2From.toFixed(1), km2: +fx.km2.toFixed(1), insideM: Math.round(fx.edgeM), prevails: stat.fixPrevails || 0, prevailsKm2: Math.round(stat.fixPrevailsKm2 || 0), d2Refused: stat.d2Fixed || 0 }), islands: { nearM: ISLAND_NEAR_M, minKm2: ISLAND_MIN_KM2, maxKm2: ISLAND_MAX_KM2, candidatesOverEpochs: stat.islandCandidates || 0, assignedOverEpochs: stat.islands || 0, km2OverEpochs: Math.round(stat.islandKm2 || 0), sharedOverEpochs: stat.islandsShared || 0, foreignOverEpochs: stat.islandsForeign || 0 }, unmappedGapPiecesOverEpochs: stat.unmappedPieces, unmappedGapKm2OverEpochs: Math.round(stat.unmappedKm2), continentRemainderPiecesOverEpochs: stat.remainderPieces || 0, refCut: stat.refCut || 0, series: keptSeries.map((s) => s.key), droppedSeries: droppedSeries.map((s) => s.key) };
