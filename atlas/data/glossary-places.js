@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"36f30b0fddf29f2e","counts":{"terms":1842,"points":1606,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"21b493ef3e870bf5","counts":{"terms":1842,"points":1606,"countries":236,"windows":2904,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3384,7 +3384,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"36f30b0fddf29f2e","counts":
 "Memphis_(Egypt)":[31.251,29.845,"site",0,0,0],
 "Memphite_Necropolis":[31.216,29.871,"coord",0,0,0],
 "Menelaion":[22.454,37.066,"site",0,0,0],
-"Merimde_Beni_Salama":[30.85,30.316,"coord",0,0,0],
+"Merimde_Beni_Salama":[30.84,30.301,"coord",0,0,0],
 "Meroë":[33.726,16.933,"coord",0,0,0],
 "Mersa_Gawasis":[34.036,26.557,"coord",0,0,0],
 "Mesa_Verde":[-108.517,37.15,"site",0,0,0],
