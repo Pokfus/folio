@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fec556589c94437e","counts":{"terms":1819,"points":1583,"countries":236,"windows":2878,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":{"terms":1819,"points":1583,"countries":236,"windows":2880,"faces":463,"years":132},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2630,6 +2630,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fec556589c94437e","counts":
 "Golden_Horde":[59.078,48.812,"polity","pol:golden_horde",1294,1.67,24.887,38.798,85.67,56.595],
 "Golden_Horn":[28.961,41.029,"gulf",0,0,0],
 "Golden_Temple":[74.876,31.62,"coord",0,0,0],
+"Gona,_Ethiopia":[40.488,11.079,"coord",0,0,0],
 "Gori,_Georgia":[44.112,41.982,"coord",0,0,0],
 "Gorki_Leninskiye":[37.765,55.505,"coord",0,0,0],
 "Gorno-Altaysk":[85.96,51.96,"town",0,0,0],
@@ -2727,6 +2728,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fec556589c94437e","counts":
 "Harrisburg":[-76.885,40.274,"town",0,0,0],
 "Hartford":[-72.682,41.772,"town",0,0,0],
 "Haryana":[76.281,29.132,"admin1","adm1:ind:in-hr",0,20.99,74.459,27.671,77.588,30.934],
+"Hatnub":[31.02315,27.55481,"coord",0,0,0],
 "Hattusa":[34.615,40.02,"site",0,0,0],
 "Havana":[-82.366,23.134,"capital",0,0,0],
 "Hawaii":[-157.999,21.492,"admin1","adm1:usa:us-hi",0,3.18,-178.304,18.906,-154.814,28.402],

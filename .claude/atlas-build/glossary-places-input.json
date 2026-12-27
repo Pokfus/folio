@@ -274,6 +274,14 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Gona,_Ethiopia": {
+"at": [40.488, 11.079],
+"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056306/"
+},
+"Hatnub": {
+"at": [31.02315, 27.55481],
+"source": "https://hannahpethen.com/2022/09/28/five-years-on-reflections-on-mobile-gis-survey-at-hatnub-quarry-p-in-2017/"
+},
 "Heit_el-Ghurab": {
 "at": [31.14139, 29.97158],
 "source": "https://aeraweb.org/projects/lost-city/"
@@ -449,10 +457,10 @@
 "Jebel_Irhoud": "The wh-043 point falls between cultivated plots. Neither the published quarry section nor the excavation plan establishes a tie here.",
 "Jiahu": "The cnh-044 locator is 570 m from the registry point. The excavation report gives whole minutes and cannot resolve the difference.",
 "Isthmian_wall": "A card point in farmland cannot identify any excavated stretch in Broneer fig. 1. The proposed continuous wall is disputed.",
-"Hatnub": "The eg-170 point lies far west of Quarry P and does not meet the survey distance southeast of Amarna.",
+"Hatnub": "Q922009 is a rounded position. Use Pethen’s Quarry P survey independently.",
 "Heit_el-Ghurab": "Use the AERA plan for the gallery complex south of the Wall of the Crow, independently of the Giza overview.",
 "Gnyozdovo": "Q13424755 is the village. Use the expedition grid for the surveyed field on the right bank.",
-"Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Await a surveyed representative locality.",
+"Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Use the area between the Busidima and Dana Aoule localities on Semaw et al. fig. 1.",
 "El_Lahun": "Q56924 falls among fields off the town plan in Moeller fig. 12.1. Check eg-186 separately.",
 "Eleusis": "Q11918833 and gr-991 fall in the bay, south of the ancient town.",
 "Mirgissa": "The former eg-192 point at Q1571695 identified a town in the reservoir. Await a surveyed tie to the upper fortress."

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2330 · ongoing.** All 16,730 terms screened. **1,045 complete (6.246%)**, 196 blocked (1.172%) and 15,489 screened only (92.582%). None in research.
+**27 December 2026 · Folio 1.2331 · ongoing.** All 16,730 terms screened. **1,047 complete (6.258%)**, 194 blocked (1.160%) and 15,489 screened only (92.582%). None in research.
 
 ## Resume here
 
@@ -8,9 +8,9 @@
 
 **Archaeology 006 has 38 assignments.** All have individual records. Thirteen are complete and 25 blocked.
 
-**Archaeology 007 and 008 each have 37 individual records.** In 007, 21 are complete and 16 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
+**Archaeology 007 and 008 each have 37 individual records.** In 007, 23 are complete and 14 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology at Hatnub.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
+**Resume archaeology at Isthmian wall.** See the [reconstruction log](#reconstruction-on-1254) and read the permanent reviews and issues before continuing.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -618,3 +618,8 @@ No local or remote objects for 75f0d25b9, 425e1d99d, 606f337c6 or aec1c9206. Reb
 **1.2329.** Gnyozdovo in 007 is complete. All 414 archaeology terms have individual reviews, 217 complete and 197 blocked. The two maps use the same surveyed field on the Dnieper right bank. In the Gnezdovo survey atlas (2021) fig. 58, interpolate 600 m east of 427000 and 50 m south of 6071000. UTM 36N gives 31.874305 E, 54.780525 N. The decimals allow reproduction of the transform, not sub-metre accuracy. Keep the gazetteer village separate. Both article links target Gnezdovo. Retain the main cemetery dates separately from the earlier radiocarbon estimate in ru-033. First screened-only animal assignment is Abutiu in animal-001.
 
 **1.2330.** Heit el-Ghurab in 007 is complete. Archaeology now has 218 complete and 196 blocked. On [AERA’s site plan](https://aeraweb.org/wp-content/uploads/2025/03/HeG_map1.jpg) scaled to 550 px wide, 100 m spans 199 px. From the Great Gate (25,56) to the eastern wall end (234,34) is about 105 m east and 11 m north. On Esri World Imagery at z17, take the upper left of tile x76871 y54087 as origin. The lintel near (690,456) and wall end near (790,445) give about 103 m and 11 m at 1.035 m/px. Checked the lintel at z19 and the offset from the Sphinx on the [plateau plan](https://aeraweb.org/wp-content/uploads/2025/03/GizaPlateau_map1.jpg). Gallery Set II near (310,177) on the first plan gives about (828,513) on the mosaic, 31.14139 E, 29.97158 N. Allow several metres for reading and relief. Use this for the settlement only. Keep the general Giza locator on eg-105. Both eg-113 and the glossary show the public-domain gate view, identified by [AERA](https://aeraweb.org/wall-of-the-crow/).
+
+**1.2331.** Hatnub and Gona, Ethiopia in 007 are complete. All 414 archaeology terms have reviews, 220 complete and 194 blocked.
+
+* **Hatnub.** Use the [location map and 100 m survey grid](https://hannahpethen.com/2022/09/28/five-years-on-reflections-on-mobile-gis-survey-at-hatnub-quarry-p-in-2017/). On Esri World Imagery z18 from the upper left of tile x153660 y110183, follow the cut curving southeast from near (464,538) through the spoil into the pit around (606,712), about 0.53 m per pixel. The plan and aerial view agree on the entrance, long axis and perimeter. This gives 31.02315 E, 27.55481 N for the pit, not a station or a boundary for the district. Keep the specific locator name in the abstract of eg-170 so the Card view draws the dot.
+* **Gona.** Quade et al. (2004) fig. 1 establishes the wider survey context. For orientation use [Semaw et al. (2020) fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7056306/#F1). At 550 px wide, BSN12 and DAN5 are at about (98,252) and (304,149). The 3 km bar spans about 115 px, consistent with the authors’ 5.7 km separation. Interpolate the midpoint using the 40°28′–32′ E and 11°03′–07′ N ticks. The result near 40.488 E, 11.079 N lies between drainages west of the Awash (Esri z14). Neither site represents the whole region. Do not assign a personal pin or read this as the survey centroid.
