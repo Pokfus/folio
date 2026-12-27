@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2313 · ongoing.** All 16,730 terms screened. **1,008 complete (6.025%)**, 171 blocked (1.022%) and 15,551 screened only (92.953%). None in research.
+**27 December 2026 · Folio 1.2314 · ongoing.** All 16,730 terms screened. **1,010 complete (6.037%)**, 175 blocked (1.046%) and 15,545 screened only (92.917%). None in research.
 
 ## Resume here
 
@@ -10,7 +10,7 @@
 
 **Archaeology 007 and 008 each have 37 individual records.** In 007, 19 are complete and 18 blocked. In 008, 32 are complete and five blocked. Both batches remain open.
 
-**Resume archaeology 010 at Royal Cemetery at Ur**, then Royal necropolis of Byblos, Royal tombs of Tanis, Ryurikovo Gorodishche, Sahul. The live batch has 5 complete, 8 blocked and 24 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
+**Resume archaeology 010 at Sanxingdui**, then Saqqara, Sarkel, Sarmizegetusa Regia, Serabit el-Khadim. The live batch has 7 complete, 12 blocked and 18 screened only. Read the [continuation notes](#continuation-after-1253) and each permanent review, history and issue before proceeding.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -570,3 +570,5 @@ The register showed the seven expected changes and one stale paired review, Pala
 **1.2312 · archaeology-010.** Phylakopi and Pinnacle Point complete. South Africa’s nomination, executive summary p. iii and map 7, locates the complex at Pinnacle Point. Philae now shows the relocated temples on Agilkia and Pithekoussai the settlement on Ischia. Updated both card locators as well. Check the detailed card dates for both. Phoenicia still needs alias and chronology work and Pločnik needs the full excavation context and a survey tie. Both windows were removed. All six checked at both sizes, six expected changes before generation and zero after.
 
 **1.2313 · Poverty Point through Rhodes.** Poverty Point, Pseira and Rhodes complete. The World Heritage coordinate replaces the northern Poverty Point window. Withdrew Pueblo Grande’s point on airport paving inside the historic nomination rectangle and Qafzeh’s track point. Keep both blocked until independently located. Check ko-139’s earthwork phases and eg-157’s chronology and identification of Tjebw. Replaced the German caption at Qafzeh and matched the Turin statue to S. 4265. All seven passed both reader sizes. Seven expected changes before generation, zero afterwards.
+
+**1.2314 · Royal Cemetery at Ur through Samos.** Ryurikovo Gorodishche and Samos complete. Corrected the direction of flow from Lake Ilmen. Used Montet’s original 1928 volume for Byblos, including the cliff collapse and Ahiram’s dedication. The three cemeteries still need controlled layouts and card checks. Do not equate the whole Ur sequence with the dates of the royal graves. Sahul needs a low sea level map, not a dot in Torres Strait. Four windows withdrawn, five illustrations added. Six expected register changes, both reader layouts passed and zero drift.

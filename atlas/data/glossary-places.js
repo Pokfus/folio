@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f53c35e92ed7197","counts":{"terms":1833,"points":1597,"countries":236,"windows":2890,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"17e135b4cd304036","counts":{"terms":1833,"points":1597,"countries":236,"windows":2886,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3963,11 +3963,8 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f53c35e92ed7197","counts":
 "Rostov_(Yaroslavl_Oblast)":[39.417,57.183,"town",0,0,0],
 "Rostov_Oblast":[41.261,47.991,"admin1","adm1:rus:ru-ros",0,16.01,38.189,45.947,44.334,50.226],
 "Royal_Cache":[32.605,25.737,"site",0,0,0],
-"Royal_Cemetery_at_Ur":[46.106,30.962,"coord",0,0,0],
 "Royal_Road":[28.04,38.488,"coord",0,0,0],
 "Royal_Tomb_of_Akhenaten":[30.896,27.645,"coord",0,0,0],
-"Royal_necropolis_of_Byblos":[35.645,34.119,"coord",0,0,0],
-"Royal_tombs_of_Tanis":[31.88,30.977,"coord",0,0,0],
 "Ruijin":[116.033,25.883,"town",0,0,0],
 "Russia":[44.69,58.25,"country","adm0:rus",0,1.81,19.61,43.93,70.13,81.86],
 "Russian_Empire":[90.568,62.336,"polity","pol:russia_1800",1801,0.85,20.988,40.485,225.711,77.668],
@@ -3990,7 +3987,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f53c35e92ed7197","counts":
 "Sagamihara":[139.367,35.567,"coord",0,0,0],
 "Saguntum":[-0.278,39.68,"coord",0,0,0],
 "Sahara":[24.36,20.231,"region",0,0,0],
-"Sahul":[142.5,-9.833,"coord",0,0,0],
 "Saint-Pierre,_Saint_Pierre_and_Miquelon":[-56.178,46.778,"town",0,0,0],
 "Saint_Barthélemy":[-62.83,17.9,"country","adm0:blm",0,40,-62.87,17.88,-62.79,17.93],
 "Saint_Basil's_Cathedral":[37.614,55.754,"coord",0,0,0],
