@@ -274,6 +274,10 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Heit_el-Ghurab": {
+"at": [31.14139, 29.97158],
+"source": "https://aeraweb.org/projects/lost-city/"
+},
 "Gnyozdovo": {
 "at": [31.874305, 54.780525],
 "source": "https://gnezdovo.com/wp-content/uploads/2021/11/Gnezdovo_archaeological_complex_Historic.pdf"
@@ -446,7 +450,7 @@
 "Jiahu": "The cnh-044 locator is 570 m from the registry point. The excavation report gives whole minutes and cannot resolve the difference.",
 "Isthmian_wall": "A card point in farmland cannot identify any excavated stretch in Broneer fig. 1. The proposed continuous wall is disputed.",
 "Hatnub": "The eg-170 point lies far west of Quarry P and does not meet the survey distance southeast of Amarna.",
-"Heit_el-Ghurab": "The eg-113 point falls beside Khafre’s pyramid. AERA places the town 400 m south of the Sphinx.",
+"Heit_el-Ghurab": "Use the AERA plan for the gallery complex south of the Wall of the Crow, independently of the Giza overview.",
 "Gnyozdovo": "Q13424755 is the village. Use the expedition grid for the surveyed field on the right bank.",
 "Gona,_Ethiopia": "The legacy Q12314119 point lies west of the Awash study area. Await a surveyed representative locality.",
 "El_Lahun": "Q56924 falls among fields off the town plan in Moeller fig. 12.1. Check eg-186 separately.",

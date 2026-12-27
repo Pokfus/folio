@@ -42741,17 +42741,11 @@
   },
   "eg-113": {
    "answer": "Heit el-Ghurab",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fourth Dynasty of Egypt",
-    "Memphite Necropolis",
-    "Great Pyramid of Giza",
-    "List of Egyptian pyramidia",
-    "Kanefer"
-   ]
+   "title": "Heit el-Ghurab",
+   "url": "https://en.wikipedia.org/wiki/Heit_el-Ghurab",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-114": {
    "answer": "construction of the Egyptian pyramids",
