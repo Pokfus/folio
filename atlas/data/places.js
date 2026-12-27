@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-26","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":139,"town":183,"sea":1,"strait":3,"gulf":8,"lake":12,"river":44,"island":34,"island-group":6,"range":22,"region":166,"site":455,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-26","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":139,"town":183,"sea":1,"strait":3,"gulf":8,"lake":12,"river":44,"island":34,"island-group":6,"range":22,"region":166,"site":456,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q64156","Arbon","city",0,64156,0,[9.4333,47.5167],0,1],
@@ -909,6 +909,8 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-26","generator":"folio at
 ["pl:q1226902","Diolkos","site","site",1226902,0,[22.9624,37.9491],0,1,[-700,null]],
 ["pl:q3708916","Dipylon Gate","site","site",3708916,0,[23.719,37.9786],
 ["Dipylon"],"Dipylon"],
+["pl:q141633315","Dmanisi archaeological site","site","site",141633315,0,[44.3449,41.3372],
+["Dmanisi Paleolithic site"],"Dmanisi Paleolithic site"],
 ["pl:q382317","Dodona","site","site",382317,0,[20.7878,39.5464],0,1,[-750,391]],
 ["pl:q748910","Dormition Cathedral, Moscow","site","building",748910,0,[37.6171,55.7509],
 ["Dormition Cathedral"],1,[1475,null]],

@@ -98250,6 +98250,17 @@
    "label": "Ljubljana Marshes",
    "title": "Ljubljana Marsh"
   },
+  "Q141633315": {
+   "coord": [
+    44.3449,
+    41.3372
+   ],
+   "classes": [
+    "Q1081138"
+   ],
+   "label": "Dmanisi Paleolithic site",
+   "title": "Dmanisi Paleolithic site"
+  },
   "Q234188": {
    "coord": [
     136.4616,
