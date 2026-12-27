@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51b673b90ed3bb38","counts":{"terms":1855,"points":1619,"countries":236,"windows":2921,"faces":463,"years":127},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"81d3d4a11d9d7beb","counts":{"terms":1853,"points":1617,"countries":236,"windows":2918,"faces":463,"years":127},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -444,9 +444,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51b673b90ed3bb38","counts":
 "Egypt":"adm0:egy",
 "Ehime_Prefecture":"adm1:jpn:jp-38",
 "Eion":"pl:q1268859",
-"El_Lahun":"pl:q56924",
 "El_Salvador":"adm0:slv",
-"Eleusis":"pl:q11918833",
 "Elis":"pl:q1063649",
 "Elista":"city:1159148145",
 "Emporion":"pl:q93335904",
@@ -2486,7 +2484,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51b673b90ed3bb38","counts":
 "Dormition_Cathedral,_Moscow":[37.617,55.751,"site",0,0,0],
 "Douglas,_Isle_of_Man":[-4.477,54.15,"city",0,0,0],
 "Dover":[-87.856,36.493,"coord",0,0,0],
-"Dra'_Abu_el-Naga":[32.621,25.735,"coord",0,0,0],
 "Drakensberg":[28.76,-30.106,"range",0,0,0],
 "Dreros":[25.628,35.257,"site",0,0,0],
 "Dublin":[-6.251,53.335,"capital",0,0,0],
@@ -2512,13 +2509,11 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51b673b90ed3bb38","counts":
 "Ehime_Prefecture":[132.924,33.773,"admin1","adm1:jpn:jp-38",0,40,132.011,32.889,133.669,34.295],
 "Eion":[23.891,40.789,"site",0,0,0],
 "El_Hiba":[30.923,28.774,"coord",0,0,0],
-"El_Lahun":[30.967,29.229,"site",0,0,0],
 "El_Qurn":[32.596,25.736,"coord",0,0,0],
 "El_Salvador":[-88.89,13.69,"country","adm0:slv",0,29.15,-90.11,13.16,-87.69,14.45],
 "Elam":[47.279,31.591,"polity","pol:elam",-1150,9.08,43.42,28.449,52.24,34.036],
 "Elephanta_Caves":[72.931,18.963,"coord",0,0,0],
 "Elephantine":[32.89,24.09,"coord",0,0,0],
-"Eleusis":[23.533,38.033,"site",0,0,0],
 "Elis":[21.5,37.667,"region",0,0,0],
 "Elista":[44.209,46.329,"town",0,0,0],
 "Elkab":[32.798,25.119,"coord",0,0,0],

@@ -48447,7 +48447,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cercasorus": ["city","place","history","egypt","geography"],
 "Conifer": ["plant","science","botany","nature"],
 "Corded_Ware_culture": ["culture","archaeology","prehistory","europe"],
-"Elephantine": ["place","history","archaeology","egypt","nubia"],
+"Elephantine": ["place","island","archaeology","history","egypt","nubia"],
 "Epitome_(literature)": ["concept","literature","history","historiography"],
 "Hetephernebti": ["person","history","egypt","old kingdom"],
 "Inetkaes": ["person","history","egypt","old kingdom"],
