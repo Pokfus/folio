@@ -716,7 +716,7 @@
 ["Ancient_Israel_and_Judah","state","state-002","97192fa57a5fa70690e3",108,3,2,"I--DA",["wh-290"],["groupGap"]]
 ["Ancient_Italy","geography","geography-012","bb5fa362a628774134c2",102,3,4,"I-WDA",["rm-001"],["noWiki","checkWiki"]]
 ["Ancient_Rome","culture","culture-001","77a453bea7a5848f1ae4",100,3,7,"---DA",["wh-336"],["groupGap","cardKind"]]
-["Ancient_Tombs_at_Longtou_Mountain","archaeology","archaeology-002","29b99b20767d3d5676aa",100,5,2,"----A",["ko-276"],["placeGap"]]
+["Ancient_Tombs_at_Longtou_Mountain","archaeology","archaeology-002","e80ee1f6f03e74fc760e",101,5,4,"I---A",["ko-276"],["placeGap"]]
 ["Ancile","object","object-004","2900d5b921f6c375afdb",103,5,2,"I---A",[],[]]
 ["Ancus_Marcius","ruler","ruler-007","cb397380e64cbe8914f6",100,3,4,"I--DA",["rm-065"],[]]
 ["Andean_domestication","practice","practice-002","2f7590614c37d5c5a75d",108,3,6,"I--D-",["wh-160"],["noWiki"]]

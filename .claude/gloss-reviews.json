@@ -21773,7 +21773,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map.",
+    "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map. Follow-up. Tried the National Monuments Authority for a regulated-area plan of the monument. The monuments endpoint returned 503 and the NOC portal timed out. The ASI site museum route resolved to its home page. None provides a surveyed boundary for comparison with the two rings.",
     "issues": [
       "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
     ],
@@ -21912,6 +21912,33 @@
         "issues": [
           "Match the drum and museum to a controlled plan of N-AP-54. Do not copy the ASI museum marker onto the stupa."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "d387d6a413cddbd1fceb",
+        "cardDigest": "546d49a8bb3bf3b7b2bb",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "H. Sarkar and S. P. Nainar, Amaravati, ASI 5th ed. (2007), §4 B, pl. II and p. 23 (https://archive.org/download/AMARAVATI_201807/AMARAVATI.pdf), identify the surviving brick drum, processional path, railing line, cardinal platforms and a separate reconstructed model in the museum courtyard. The guide gives 49.30 m and a railing of about 54 m. In Esri World Imagery z18, tiles 118828–30 / 189584–86 at 0.572 m per pixel, the western ring spans about 100 pixels across the outer works, with paths on its axes. The dimensions favour the western ruins over in-804. The guide distinguishes both features but supplies no horizontal survey tie. Retained the N-AP-54 view and no map.",
+        "issues": [
+          "Obtain a controlled site plan showing the drum and museum together, then move or remove in-804’s unsupported position. The CRDA zoning map request failed."
+        ]
       }
     ]
   },
@@ -21937,7 +21964,7 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission.",
+    "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission. Follow-up. Checked the National Library of Korea catalogue at https://www.nl.go.kr/NL/contents/search.do using both 안악제3호분발굴보고 and 안악 제3호분 and the Internet Archive title index. No report pages recovered. A negative web catalogue response cannot exclude a print holding. Retain the two candidates and the need for approach control.",
     "issues": [
       "Obtain the 1958 excavation report 안악제3호분발굴보고 with a control or approach tie. Do not equate WHC 012, the northern mound and the NAHF map link."
     ],
@@ -22049,13 +22076,40 @@
         "issues": [
           "Find a measured chamber plan tied to the approach road or a survey benchmark. Keep the two points 985 m apart separate."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "2a75e218b2aa980c5408",
+        "cardDigest": "b91bfce9b66993bae305",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "NRICH inventory 59 (https://portal.nrich.go.kr/kor/koguryoView.do?menuIdx=668&idx=59, attached sheet 03) records the 1949 and 1957 surveys, south-facing square mound 33 × 30 × 6 m and room measurements. Its archaeological dictionary no. 4305 puts it on the west of raised ground on the Oguk-ri plain. The Northeast Asian History Foundation map https://contents.nahf.or.kr/ismyViewer/item.do?levelId=ismy.d_0002_0040_0030 links 38.449261 N, 125.508838 E, about 63 m east of the article point. The northern clearing shows a rectangular grass mound and a building at its south edge. The WHC reference lies by fields and walled compounds (Esri z18, tile centres 100700/222464 and 100708/222463). The northern site fits both the topography and axis. The map marker itself falls east of the mound. No surveyed entrance tie. Retained the neutral mural caption and omission.",
+        "issues": [
+          "Obtain the 1958 excavation report 안악제3호분발굴보고 with a control or approach tie. Do not equate WHC 012, the northern mound and the NAHF map link."
+        ]
       }
     ]
   },
   "Ancient_Tombs_at_Longtou_Mountain": {
     "reviewedOn": "2026-12-27",
-    "digest": "29b99b20767d3d5676aa",
-    "cardDigest": "3df309465130fbed8355",
+    "digest": "e80ee1f6f03e74fc760e",
+    "cardDigest": "a9abdca79af65073d65a",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -22063,20 +22117,20 @@
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "blocked",
-    "imageCheck": "blocked",
-    "imageChange": "omitted",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "added",
     "atlas": "blocked",
     "window": "blocked",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed.",
+    "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed. Follow-up. At https://books.google.com/books?vid=ISBN9787501015252&pg=PA580 the set ISBN leads to Cornell’s digitisation of volume 3, with no view of the requested page. Internet Archive ISBN search returned zero. Rechecked Jilin on the three sectors and the 5 km distribution, NRICH on the date, the Academy of Korean Studies on the 1980 inscription and musicians, and China Culture on the armoured guards. Cited the provincial account and the epitaph directly. Replaced the door detail with the distribution of the remains. Inspected all 13 files under Commons Balhae collections in Jilin Provincial Museum. H2v5o68z’s own photograph 5, taken 7 May 2026, has a CC0 dedication. The 4000 × 3000 original shows 龙头山古墓群 below 贞惠公主墓 on the text panel to the right of the landscape. The landscape itself is labelled 六顶山. Used the gallery view on the term and ko-276 without attributing individual objects or reproducing the NRICH figures. Tested the 1920 px image at 1280 light and 390 dark, including the viewer, credit, alt, keyboard search and opening, first citation and return, source links, related terms, article, scroll, fit and Escape. No map.",
     "issues": [
-      "Check the inventory page and register the spur using chapter 2 of the 2025 excavation report 龙头山渤海王室墓地 or Li Qiang, 考古 2009 no. 6, pp. 23–39. Seek an eligible alternative to the two restricted mural views and the restricted section and plan."
+      "Inspect volume 1 p. 580 and register the Longhai spur using chapter 2 of 龙头山渤海王室墓地 (2025) or Li Qiang, 考古 2009 no. 6 pp. 23–39. The illustration is resolved."
     ],
     "history": [
       {
@@ -22185,6 +22239,33 @@
         "notes": "Traced the Chinese coordinate claim to a bibliographic lead, 全国重点文物保护单位（第一至第五批） vol. I (文物出版社, 2004), p. 580, cited for the division into Longhu, Longhai and Shiguo and the NW high ground of Longhai. The volume itself remains unverified. The Academy’s media terms at https://encykorea.aks.ac.kr/Article/E0051193 require a separate Korea Open Government License mark per eligible asset. Text attribution does not license a rubbing or mural. The Springer full text and PDF gave 503. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
         "issues": [
           "Check p. 580 against the excavation plan and locate the Longhai sector on the modern grid. Obtain an individually licensed Jeonghyo image."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "29b99b20767d3d5676aa",
+        "cardDigest": "3df309465130fbed8355",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "blocked",
+        "imageCheck": "blocked",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The 2004 inventory is ISBN 9787501015252. Page 580 could not be inspected. Jilin’s gazetteer (https://dfz.jl.gov.cn/ybjl/201106/t20110607_5217090.html) puts three sectors along 5 km of the east slope. Yanbian Museum (http://www.ybbwg.org.cn/product/101.html) places Jeonghyo on the middle spur with an axis of 170°. The NAHF link at 130.360107 E, 42.819907 N (ismy.d_0003_0030_0020) conflicts with Helong and both prior candidates. The museum converts Daxing 56 to 793. NRICH https://portal.nrich.go.kr/kor/ksmUsrView.do?menuIdx=584&ksm_idx=2892 transcribes 大興五十六年夏六月九日壬辰 and 其年冬十一月廿八日 for burial. Its translation and the Korean History Database gskh_006_0020_0020_0010 agree on 792, consistent with counting 737 as year one. Retain 792 and ko-276. NRICH image records 209006, 209007 and 209008 each specify use_scope 374, KOGL type 4, noncommercial and no derivatives. The museum reserves rights. None installed.",
+        "issues": [
+          "Check the inventory page and register the spur using chapter 2 of the 2025 excavation report 龙头山渤海王室墓地 or Li Qiang, 考古 2009 no. 6, pp. 23–39. Seek an eligible alternative to the two restricted mural views and the restricted section and plan."
         ]
       }
     ]
@@ -22590,7 +22671,7 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
+    "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button. Follow-up. Verified the specific tool photographs in Plummer et al. (2025), https://par.nsf.gov/servlets/purl/10631785 fig. 1a–d. The caption credits Sonia Harmand for two cores and two flakes including LOM3-2012-H18-1. The manuscript reserves rights and the separate Esri licence concerns the basemap. No reuse grant for those photographs established.",
     "issues": [
       "Obtain published survey control for the site and individual reproduction rights for a tool or excavation image. Do not reuse the fossil map as a trench view."
     ],
@@ -22674,6 +22755,33 @@
         "notes": "Plummer et al. distinguish two techniques and report additional excavation after the 2016 critique. Their dates for Nyayanga preclude a fixed 700,000-year gap. Compared wh-014, Lomekwi, Lomekwian and West Turkana. HAL returned 403. The article target covers both site and area. Keep the two senses separate. The landscape photo at Lomekwi identifies a fossil locality. Follow-up. The West Turkana team describes the July 2011 survey and discovery at https://www.turkanabasin.org/2015/05/oldest-stone-artifacts-found-in-kenya/. It does not tie the working point to a surveyed trench. West Turkana now reflects the younger Nyayanga comparison. No blanket reuse licence established for the project photographs. The GSA field abstract doi:10.1130/abs/2016AM-284611 distinguishes 14 sections measured across fossil collection areas in 2016 from earlier sections around LOM3. It puts the member west of Lake Turkana in the Nachukui Formation. It neither singles out the Folio point on a trench plan nor licenses an image of a find. Do not equate the age of the formation with the tools.",
         "issues": [
           "Obtain a site plan for LOM3 before approving the 35.85 E, 3.911 N coordinate window. Verify an illustration specific to the tool assemblage and reconcile the related chronology."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "4dcf86aa8eb6c6c118ef",
+        "cardDigest": null,
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Reopened after obtaining Harmand et al. at https://eps.rutgers.edu/images/3.3-million-year-old_stone_tools_from_Lomekwi_3_West_Turkana_Kenya.pdf. Fig. 1a places LOM3 inland and fig. 1b provides stratigraphy. The old wh-014 point is offshore on Esri 15/16027/19647. Neither section locates the trench at the alternative fallback. Removed both inputs. Fig. 4a illustrates a refit but carries a publisher copyright notice. The Chartep image marks a different fossil locality. Rechecked the two techniques, critique pp. 49–51, the expanded assemblage and Nyayanga in Plummer et al. Reconciled the 700,000 years on wh-014 as a comparison at publication in 2015. Kept the shared article and the separate five-sentence tool account. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
+        "issues": [
+          "Obtain published survey control for the site and individual reproduction rights for a tool or excavation image. Do not reuse the fossil map as a trench view."
         ]
       }
     ]
@@ -23287,9 +23395,9 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points.",
+    "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points. Follow-up. Inspected the independent pre-dam sheet https://maps.lib.utexas.edu/maps/ams/east_africa/txu-oclc-6594739-nf36-9.jpg (AMS Y502 NF 36-9 Wadi Halfa, 1:250,000, first printing Jan 1955, compiled 1953 from Khartoum Survey Office 35-1 of 1942 with photoplanimetric revision). On the 4604 × 3486 scan the 31°15′ E / 21°45′ N cross is near x3594 y873. Using the 15′ spacing of roughly 650 × 690 pixels puts DARMC 21360 near x3435 y967, at the Gemai ferry reach. The sheet marks Mutaka (Fort) to the northwest and several anonymous ruins and islands towards Abka. It does not label Dobenarti. Monnier’s 500 m bar gives roughly 1.3 km east and slightly south from the fort to the island fort. Several small channels are generalised here and the compilation cautions against positional reliance. Neither the ferry point nor a fort symbol gives both ties. Kept the upper fort dimensions and the public-domain plan.",
     "issues": [
-      "Register the fortress and Dobenarti against a geodetic pre-inundation sheet or paired historic imagery before rebuilding either map."
+      "Find a larger scale pre-dam plan or aerial pair naming Dobenarti and tying both fortresses to control. NF 36-9 alone cannot recover the channel geometry."
     ],
     "history": [
       {
@@ -23378,6 +23486,33 @@
         "notes": "Inspected Graves pp. 102–103, reproducing Dunham map XVI and Vercoutter fig. 38. The geophysical grid locates rooms, without geographic control. Graves gives 180 × 100 m inside and 485 × 210 m outside. Ferreira’s 190 × 295 m cannot safely describe either circuit. Removed this figure, specified the 346 mud figures and the deposit 600 m from the fort, and linked the Birmingham HTTPS PDF. Withdrew the glossary pin and window inherited from eg-192 and Q1571695. Esri 14/7174/9610 at (110,50) is open reservoir. A modern shoreline cannot delineate a Middle Kingdom fortress. Hesse fig. 2 confirms the view across the river. Commons states BY-SA 4.0, but the upstream article has no clear photo grant. Verified search, article destination, source count and first keyboard marker, scrolling, links, picture and viewer credit where present, Escape and absence of a map on 1280 light and 390 dark. See history for prior findings.",
         "issues": [
           "Georeference the survey against pre-dam terrain and reconcile eg-192. Confirm Hesse’s licence at source or replace the photograph on both surfaces. Check the original wall dimensions against the card."
+        ]
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "1bdef56eb4bbc119d16f",
+        "cardDigest": "5d9edeb0d7d7c619b6a0",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Gratien’s Lille field report gives 184 × 100 m for the fortress. Graves pp. 102–103 gives 180 × 100 inside and 485 × 210 for an outer wall. On the Vercoutter 1970 p. 160 plan (Commons Mirgissa-fort-p.160.jpg) the long inner wall spans about 3.6 of the 50 m scales. Use about 180 × 100 for the inner fort alone. Ferreira’s 190 × 295 has no corresponding circuit identified here. The open English synopsis of Mirgissa IV separates the upper fort from the lower enclosures and favours Senusret I. It replaces a failing Mourad DOI on eg-192. Compared Ferreira n. 67, Creasman and Doyle figs. 13–15 and pp. 19–20, Ritner pp. 153–63 and Dumouchel’s conclusion on the disputed sacrifice. Replaced the unconfirmed Hesse grant on both surfaces with Franck Monnier’s own public-domain plan, checked the island, double walls and boat track. Removed eg-192’s reservoir locator and town association. The pre-dam channel pattern on the plan cannot be registered uniquely against the surviving islets (Esri z14 7179/9611 and neighbours). The Uronarti regional survey concerns Semna further south. Durham lists Survey of Sudan NF-36-I, Wadi Halfa, but the index supplies no control points.",
+        "issues": [
+          "Register the fortress and Dobenarti against a geodetic pre-inundation sheet or paired historic imagery before rebuilding either map."
         ]
       }
     ]
@@ -33064,9 +33199,38 @@
     "aliases": "improved",
     "cards": "blocked",
     "related": "ok",
-    "notes": "EES locates Hatnub just under 20 km southeast of Amarna. The English section of the IFAO mission report cites the inscribed vessels below Djoser’s pyramid, quarry roads and gradients reaching 22 percent. Gourdon describes two staircases in Archaeology and suggests sledges and ropes. No inference about pyramid ramps is presented as an observation. Checked Hatnoub, Djoser and the quarry terminology against eg-170. Inspected Hannah Pethen’s Quarry P view and its Flickr licence review on Commons, CC BY-SA 2.0. At 31 E the inherited point Q922009 lies almost due south of Amarna. Compare the field survey account at https://hannahpethen.com/2015/09/23/surveying-in-the-mansion-of-gold-the-hatnub-travertine-egyptian-alabaster-quarries-near-minya/ and Esri 12/1721/2400. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+    "notes": "EES locates Hatnub just under 20 km southeast of Amarna. The English section of the IFAO mission report cites the inscribed vessels below Djoser’s pyramid, quarry roads and gradients reaching 22 percent. Gourdon describes two staircases in Archaeology and suggests sledges and ropes. No inference about pyramid ramps is presented as an observation. Checked Hatnoub, Djoser and the quarry terminology against eg-170. Inspected Hannah Pethen’s Quarry P view and its Flickr licence review on Commons, CC BY-SA 2.0. At 31 E the inherited point Q922009 lies almost due south of Amarna. Compare the field survey account at https://hannahpethen.com/2015/09/23/surveying-in-the-mansion-of-gold-the-hatnub-travertine-egyptian-alabaster-quarries-near-minya/ and Esri 12/1721/2400. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button. Follow-up. The Pleiades export (https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz) records 837133566 at 31 E, 27.55 N. The precision category supplies no tie to an individual station in Pethen’s network. Do not count this rounded position as independent control for Quarry P.",
     "issues": [
       "Tie Pethen’s survey network and the entrance of Quarry P to satellite control and correct the eg-170 locator before restoring the glossary window."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "ac77ceca15b32462399a",
+        "cardDigest": "c55042079f2c1f3b7069",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "EES locates Hatnub just under 20 km southeast of Amarna. The English section of the IFAO mission report cites the inscribed vessels below Djoser’s pyramid, quarry roads and gradients reaching 22 percent. Gourdon describes two staircases in Archaeology and suggests sledges and ropes. No inference about pyramid ramps is presented as an observation. Checked Hatnoub, Djoser and the quarry terminology against eg-170. Inspected Hannah Pethen’s Quarry P view and its Flickr licence review on Commons, CC BY-SA 2.0. At 31 E the inherited point Q922009 lies almost due south of Amarna. Compare the field survey account at https://hannahpethen.com/2015/09/23/surveying-in-the-mansion-of-gold-the-hatnub-travertine-egyptian-alabaster-quarries-near-minya/ and Esri 12/1721/2400. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Confirmed no map or Atlas button.",
+        "issues": [
+          "Tie Pethen’s survey network and the entrance of Quarry P to satellite control and correct the eg-170 locator before restoring the glossary window."
+        ]
+      }
     ]
   },
   "Heit_el-Ghurab": {
@@ -33091,9 +33255,38 @@
     "aliases": "ok",
     "cards": "blocked",
     "related": "ok",
-    "notes": "AERA places the Fourth Dynasty town 400 m south of the Sphinx by the Wall of the Crow. Tavares distinguishes the galleries and two town sectors, discusses the sealings of Khafre and Menkaure and records dismantling. Kept both transliterations and the modern project nickname. Omitted a speculative bed count. No reusable AERA field photograph established. The coordinate inherited from eg-113 is exactly eg-105’s Giza overview, near Khafre’s pyramid on Esri 15/13521/19217, well west and north of the town. Withdrew it. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
+    "notes": "AERA places the Fourth Dynasty town 400 m south of the Sphinx by the Wall of the Crow. Tavares distinguishes the galleries and two town sectors, discusses the sealings of Khafre and Menkaure and records dismantling. Kept both transliterations and the modern project nickname. Omitted a speculative bed count. No reusable AERA field photograph established. The coordinate inherited from eg-113 is exactly eg-105’s Giza overview, near Khafre’s pyramid on Esri 15/13521/19217, well west and north of the town. Withdrew it. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button. Follow-up. Checked https://aeraweb.org/wall-of-the-crow/ on the 200 m wall, ramp on its south side east of the gateway and Late Period cemetery in the northwest of the settlement. These are useful orientation checks, but the article gives no surveyed coordinates for the gate or eastern end. Kept the Giza overview separate.",
     "issues": [
       "Register the AERA plan against the Great Gate and surviving Wall of the Crow. Replace the general Giza locator on eg-113 and verify the resulting placement."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "abd7b9af152e80295130",
+        "cardDigest": "365c9ccbb6d08e8ca026",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "AERA places the Fourth Dynasty town 400 m south of the Sphinx by the Wall of the Crow. Tavares distinguishes the galleries and two town sectors, discusses the sealings of Khafre and Menkaure and records dismantling. Kept both transliterations and the modern project nickname. Omitted a speculative bed count. No reusable AERA field photograph established. The coordinate inherited from eg-113 is exactly eg-105’s Giza overview, near Khafre’s pyramid on Esri 15/13521/19217, well west and north of the town. Withdrew it. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
+        "issues": [
+          "Register the AERA plan against the Great Gate and surviving Wall of the Crow. Replace the general Giza locator on eg-113 and verify the resulting placement."
+        ]
+      }
     ]
   },
   "Heraion_of_Argos": {

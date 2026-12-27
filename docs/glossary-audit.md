@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2309 · ongoing.** All 16,730 terms screened. **999 complete (5.971%)**, 160 blocked (0.956%) and 15,571 screened only (93.072%). None in research.
+**27 December 2026 · Folio 1.2310 · ongoing.** All 16,730 terms screened. **999 complete (5.971%)**, 160 blocked (0.956%) and 15,571 screened only (93.072%). None in research.
 
 ## Resume here
 
@@ -558,3 +558,7 @@ On this branch the initial check exposed stale place-date counts after the Mirgi
 **1.2308.** Completed Neandertal, Near East, Newgrange and Nyayanga. Retained the Nyayanga locality and added Finestone et al. fig. 2. Nazlet Khater stays blocked on the mine chronology and terrace survey. The enamel estimate dates the burial. Removed the unsupported location. Checked all five on desktop and phone, then verified zero drift after five expected changes.
 
 **1.2309.** Completed the Old Temple of Athena and Olduvai Gorge. Withdrew the city fallback on the temple and retained the Olduvai study link. Olympia now opens the Greek article, but the answer index also pairs the Washington card. Check the first evidence for worship separately from the earliest drinking cups. Three expected register changes, both layouts tested and zero drift.
+
+**1.2310 · reopened investigations.** Added a separately released CC0 museum view to Longtou and ko-276. Photograph 5 in the Jilin Provincial Museum Balhae collection shows the panel naming the cemetery to the right of a view of Liudingshan. Do not describe that landscape as Longtou. Added the epitaph and provincial gazetteer. The ISBN search delivered volume 3 without p. 580. Survey control remains outstanding. Checked both layouts and confirmed that the sole changed term and stale review cleared on regeneration.
+
+The 1955 Wadi Halfa sheet NF 36-9 places the DARMC point near the Gemai ferry. Several island groups and forts are shown but Dobenarti is unidentified. Preserve Mirgissa’s dimensions and plan. See the histories for the graticule check, the two Korean catalogue queries, the regulated-area plan search, Hatnub, the Wall of the Crow and the rights for LOM3 photographs in Plummer et al. fig. 1. All remain blocked.
