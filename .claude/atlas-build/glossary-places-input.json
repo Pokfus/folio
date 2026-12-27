@@ -282,6 +282,18 @@
 "Zimbabwe": "Zimbabwe"
 },
 "citedWindows": {
+"Sindos": {
+"at": [22.793056, 40.700278],
+"source": "https://doi.org/10.1371/journal.pone.0232906"
+},
+"Siphnian_Treasury": {
+"at": [22.50157, 38.48162],
+"source": "https://pleiades.stoa.org/places/333036425"
+},
+"Skarkos": {
+"at": [25.283067, 36.731565],
+"source": "https://pleiades.stoa.org/places/309176138"
+},
 "Sanxingdui": {
 "at": [104.199444, 30.993889],
 "source": "https://whc.unesco.org/en/tentativelists/5816/"
@@ -352,6 +364,9 @@
 }
 },
 "noCardLocations": {
+"Sindos": "Use the excavators’ tell coordinate rather than the centre of modern Sindos.",
+"Siphnian_Treasury": "Prefer the Pleiades building point to the broader Delphi locator.",
+"Skarkos": "Pleiades identifies the excavated hill above the harbour plain.",
 "Sanxingdui": "Use the location of the archaeological site given in the Chinese submission.",
 "Saqqara": "Use the ministry’s marker at the necropolis rather than the settlement in the cultivated valley.",
 "Sarkel": "The fortress predates the reservoir. Do not mark the present water as the site without a controlled survey.",
@@ -1088,9 +1103,7 @@
 "Siena": "pl:q2751",
 "Silicon_Valley": "pl:q163820",
 "Sinai_Peninsula": "pl:q36755",
-"Sindos": "pl:q3392954",
 "Sistan": "pl:q757169",
-"Skarkos": "pl:q1495996",
 "Skopje": "city:1159150073",
 "Smolensk_Oblast": "adm1:rus:ru-smo",
 "Sobaek_Mountains": "pl:q1378602",

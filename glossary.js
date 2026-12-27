@@ -17149,7 +17149,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Helots": "Great revolt 464 BCE<br>Messenia freed 370 – 369 BCE",
 "Lycurgus": "First named early 5th century BCE",
 "Great_Rhetra": "Probably 7th century BCE",
-"Skarkos": "c. 2700 – 2500 BCE",
+"Skarkos": "main settlement c. 2700 – 2500 BCE",
 "Dhaskalio": "c. 2750 – 2240 BCE",
 "Kavos": "c. 2750 – 2250 BCE",
 "Myrtos_Fournou_Korifi": "c. 2600 – 2200 BCE",
@@ -17174,7 +17174,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Stonehenge": "c. 3000–1500 BCE",
 "Ötzi": "died c. 3350–3120 BCE",
 "Neolithic_Europe": "from c. 6600 BCE",
-"Skara_Brae": "c. 2900 – 2500 BCE",
+"Skara_Brae": "main house phases c. 2900 – 2500 BCE",
 "Newgrange": "c. 3200 BCE",
 "Varna_necropolis": "c. 4590 – 4340 BCE",
 "Chalcolithic": "c. 5000 – 3700 BCE (Balkans)",
@@ -36627,7 +36627,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Phylakopi": ["Phylakopi on Melos"],
 "Pseira": ["Psira"],
 "Pungnaptoseong": ["Pungnap Toseong","P'ungnapt'osŏng"],
-"Sibudu_Cave": ["Sibhudu","Sibhudu Cave"]
+"Sibudu_Cave": ["Sibhudu","Sibhudu Cave"],
+"Sindos": ["Anchialos-Sindos Double Trapeza"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
