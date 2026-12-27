@@ -23037,7 +23037,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Westerbork_transit_camp": "1939–1945",
 "Évian_Accords": "1962",
 "Operation_Whirlwind": "1956",
-"Sputnik_1": "1957–1958",
+"Sputnik_1": "In orbit 4 October 1957 – 4 January 1958",
 "Yuri_Gagarin": "1934–1968",
 "Soviet_space_program": "1950s–1991",
 "Operation_Anadyr": "1962",
@@ -24989,7 +24989,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kamŭnsa": "682 CE",
 "L'Anse_aux_Meadows": "Norse activity in 1021 CE",
 "Temple_of_Kalabsha": "reign of Augustus, 30 BCE – 14 CE",
-"Santa_Fe": "Founded in the winter of 1609–1610"
+"Santa_Fe": "Founded in the winter of 1609–1610",
+"James_Webb_Space_Telescope": "Launched 25 December 2021<br>Entered orbit around L2 on 24 January 2022",
+"Medal_of_Honor": "Navy medal authorised 21 December 1861"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

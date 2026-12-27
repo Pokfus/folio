@@ -12606,10 +12606,10 @@
     }
   },
   "James_Webb_Space_Telescope": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bf264542297e56ef3a22",
+    "reviewedOn": "2026-12-27",
+    "digest": "328dd7160e9093a749e2",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -12622,20 +12622,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Gardner’s launch and orbit sections give a halo orbit, NASA the partners and dimensions. Confirmed JWST in the astronomy references. NASA’s model shows the deployed shield and segmented mirror. No terrestrial location.",
+    "notes": "NASA gives both dates in the mission overview. Gardner et al. describe launch, thermal shielding and the halo orbit. ESA independently gives 25 December, the diameter and the L2 trajectory. NASA’s specifications support the segments and coating. Verified the public-domain NASA model, deployed mirror and shield. No terrestrial window. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf264542297e56ef3a22",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Gardner’s launch and orbit sections give a halo orbit, NASA the partners and dimensions. Confirmed JWST in the astronomy references. NASA’s model shows the deployed shield and segmented mirror. No terrestrial location.",
+        "issues": []
+      }
+    ]
   },
   "Japanese_lacquerware": {
     "reviewedOn": "2026-12-26",
@@ -14401,10 +14421,10 @@
     }
   },
   "Medal_of_Honor": {
-    "reviewedOn": "2026-12-26",
-    "digest": "90f56d9aae1bccb9a03c",
+    "reviewedOn": "2026-12-27",
+    "digest": "26bea7e7d7867ce4eaed",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -14417,20 +14437,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read section 7271 as Army law. Compared the Library of Congress account and Jensen and Paul on the controversy. Removed an unsupported count of awards from the engagement. The official image distinguishes three versions.",
+    "notes": "The act of 21 December 1861, §7 on p. 330, authorised 200 medals for the Navy. Label the authorisation separately from the modern Army law and the first presentation. Compared Fulford on the ribbon and recipients with Jensen and Paul on the controversy. Rechecked the public-domain SOCOM image showing the three branches. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "90f56d9aae1bccb9a03c",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read section 7271 as Army law. Compared the Library of Congress account and Jensen and Paul on the controversy. Removed an unsupported count of awards from the engagement. The official image distinguishes three versions.",
+        "issues": []
+      }
+    ]
   },
   "Meidum_Geese": {
     "reviewedOn": "2026-12-26",
@@ -19046,10 +19086,10 @@
     }
   },
   "Sputnik_1": {
-    "reviewedOn": "2026-12-26",
-    "digest": "ad85c2f4de7ed54786cd",
+    "reviewedOn": "2026-12-27",
+    "digest": "4707e59df9a9332f6caf",
     "cardDigest": "951e2938442728d886c5",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -19058,25 +19098,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Uri and Launius with ru-703. Omitted their differing rounded orbital periods of 90 and 96 minutes. The pictured sphere is a museum model. The scanned book was unavailable.",
+    "notes": "The State Department independently confirms the launch and priority. Read Uri on the R-7, 184 pounds and both end dates and Launius on the radio signal. Distinguished battery loss from re-entry as on ru-703. Commons identifies the museum in Saint Petersburg and requests the attribution Andrew Butko for CC BY-SA 3.0. Removed an unconfirmed claim about the replica’s scale. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ad85c2f4de7ed54786cd",
+        "cardDigest": "951e2938442728d886c5",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Uri and Launius with ru-703. Omitted their differing rounded orbital periods of 90 and 96 minutes. The pictured sphere is a museum model. The scanned book was unavailable.",
+        "issues": []
+      }
+    ]
   },
   "Standard_of_Ur": {
     "reviewedOn": "2026-12-26",
@@ -44212,9 +44271,9 @@
   },
   "African_buffalo": {
     "reviewedOn": "2026-12-27",
-    "digest": "9fc353beafb397ec2a13",
+    "digest": "6d033356c84e563eb37d",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "ok",
@@ -44232,15 +44291,35 @@
     "aliases": "improved",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Ng on range, horn development, forest buffalo and the reduced boss with the African Wildlife Foundation on herd composition, lions, grazing and cud. The two accounts disagree on horn ridges. Described the shared observation instead. Removed the unsupported lion detection distance. Distinguished the Cape form within the species and added Syncerus caffer and the mammal tag. Checked the bull, the broad boss and Laurent’s requested website and CC BY-SA 4.0 credit. No place window or dedicated card. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
+    "notes": "The American Society of Mammalogists includes nanus within Syncerus caffer and explains the alternative split. Ng and AWF support the contrast and the herd and feeding behaviour. A taxonomic publication year would not date the living species. Rechecked Laurent’s Serengeti bull, horn boss, credit request and CC BY-SA 4.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "9fc353beafb397ec2a13",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "improved",
+        "aliases": "improved",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Ng on range, horn development, forest buffalo and the reduced boss with the African Wildlife Foundation on herd composition, lions, grazing and cud. The two accounts disagree on horn ridges. Described the shared observation instead. Removed the unsupported lion detection distance. Distinguished the Cape form within the species and added Syncerus caffer and the mammal tag. Checked the bull, the broad boss and Laurent’s requested website and CC BY-SA 4.0 credit. No place window or dedicated card. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
+        "issues": []
+      }
+    ]
   },
   "African_bush_elephant": {
     "reviewedOn": "2026-12-27",
@@ -44269,9 +44348,9 @@
   },
   "African_sacred_ibis": {
     "reviewedOn": "2026-12-27",
-    "digest": "e67340c0e570c4a4e85c",
+    "digest": "21ecb9ff1b27433e9faf",
     "cardDigest": "e77429fc53b8d8f28af8",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "ok",
@@ -44289,14 +44368,34 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Ramsey distinguishes adults and juveniles and describes daytime feeding. Wasef et al. distinguish votive and temple birds and compare 14 ancient and 26 modern sequences. Read Linglin et al. on wild foraging, Herodotus 2.65 and 2.76, Strabo 17.2.4, the Scalf letter and the competing Tuna estimates. Replaced the failing Nature route on eg-695 with PMC7508811 and qualified the evidence table. Verified the Met public-domain status and date of 04.2.460, the card image, revised table and paper link on both layouts. The glossary shows Sharp’s adult at Lake Ziway, CC BY-SA 4.0. Checked Thoth, Saqqara, aliases and the gc-917 suppression for crested ibises. No map for an animal. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
+    "notes": "Linglin et al., introduction, documents the votive context. Wasef et al., methods and table 2, compare 14 ancient and 26 modern sequences. Neither the dates of the offerings on eg-695 nor the disappearance in Egypt dates the living species. Retained the feeding qualification and gc-917 suppression. Rechecked Ramsey’s adult plumage, Sharp’s Lake Ziway locality and CC BY-SA 4.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "e67340c0e570c4a4e85c",
+        "cardDigest": "e77429fc53b8d8f28af8",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Ramsey distinguishes adults and juveniles and describes daytime feeding. Wasef et al. distinguish votive and temple birds and compare 14 ancient and 26 modern sequences. Read Linglin et al. on wild foraging, Herodotus 2.65 and 2.76, Strabo 17.2.4, the Scalf letter and the competing Tuna estimates. Replaced the failing Nature route on eg-695 with PMC7508811 and qualified the evidence table. Verified the Met public-domain status and date of 04.2.460, the card image, revised table and paper link on both layouts. The glossary shows Sharp’s adult at Lake Ziway, CC BY-SA 4.0. Checked Thoth, Saqqara, aliases and the gc-917 suppression for crested ibises. No map for an animal. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Confirmed no map.",
+        "issues": []
+      }
+    ]
   }
 }

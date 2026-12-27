@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**27 December 2026 · Folio 1.2335 · ongoing.** 16,730 terms, 284 complete, 767 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**27 December 2026 · Folio 1.2336 · ongoing.** 16,730 terms, 289 complete, 762 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with African buffalo and African sacred ibis in the previously reviewed part of animal-001. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with CSS Alabama, USS Arizona, USS Missouri and USS Monitor in the earlier object reviews. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -642,3 +642,5 @@ Reopened 771 approvals for evidence. The 280 retained approvals rely on prior in
 Inspected the 6,242 new source flags across the entire glossary and the single changed term before regeneration. Santa Fe was the sole two-sentence entry. Kept it screened only in city-019. Checked the five sources including SUB-EST2024, New Mexico rows with SUMLEV 162, and the three nomination forms. No fabric firmly dates to the founding winter. The expanded year 1610 agrees with the abbreviated end year on geo-526. Routed the glossary tile to the New Mexico city. The card, illustration and Atlas window are unchanged.
 
 **1.2335 · 284 complete, 767 in research, 194 blocked.** All nine pilot terms passed desktop and phone reader checks. Restored four approvals. Added full dates for Einstein and Descartes, a publication label for the 1637 Discourse and a qualified birth year for Shang Yang that agrees with cnh-168. Corrected the Pines page range and the OAPEN link that served an error with HTTP 200. No change to cards, pictures or geography. The local Atlas study passed 149 checks including Gona.
+
+**1.2336 · 289 complete, 762 in research, 194 blocked.** Restored African buffalo and African sacred ibis using the Mammal Diversity Database and Linglin et al. respectively. All four previous animals passed the reader checks. Preserved the scope of the Abutiu inscription, the ibis feeding qualification on eg-695 and the gc-917 suppression. Living species have no heading date. Dated the Webb launch and arrival in orbit around L2, the 1861 naval authorisation of the Medal of Honor and the orbital lifetime of Sputnik 1. Its battery life was shorter. Used the photographer’s requested attribution and removed an unverified claim about scale. Checked all three on desktop and phone. No change to geography or paired cards.
