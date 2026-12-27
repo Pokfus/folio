@@ -98272,6 +98272,17 @@
    ],
    "label": "Gameunsa",
    "title": "Kamŭnsa"
+  },
+  "Q234188": {
+   "coord": [
+    136.4616,
+    35.3705
+   ],
+   "classes": [
+    "Q178561"
+   ],
+   "label": "Battle of Sekigahara",
+   "title": "Battle of Sekigahara"
   }
  },
  "links": {

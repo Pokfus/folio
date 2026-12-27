@@ -27,11 +27,11 @@
   },
   {
    "id": "city:1159151609",
-   "from": 1603,
+   "from": 1590,
    "to": 1867,
    "name": "Edo",
    "qid": "Q215646",
-   "evidence": "Edo was the shogunate’s seat from 1603. Wikidata Q1490 dates the end of 江戸 to 1868-09-03 and Q215646 gives its English spelling (SPARQL, CC0). English Wikipedia contributors, https://en.wikipedia.org/wiki/Edo (CC BY-SA 4.0, checked 2026-12-24)."
+   "evidence": "Ieyasu took Edo in 1590. The shogunate seat starts in 1603. Wikidata Q1490 dates the end of 江戸 to 1868-09-03 and Q215646 gives its English spelling. Wikidata SPARQL (CC0) and English Wikipedia contributors, https://en.wikipedia.org/wiki/Edo (CC BY-SA 4.0, checked 2026-12-26)."
   },
   {
    "id": "city:1159151599",
@@ -136,6 +136,30 @@
    "name": "Curonian Lagoon",
    "qid": "Q5596",
    "evidence": "Wikidata Q5596, Curonian Lagoon, 21.011 E 55.123 N. English Wikipedia contributors, https://en.wikipedia.org/wiki/Curonian_Lagoon (CC BY-SA 4.0, checked 2026-12-25), location, map and history. The water label at 20.969 E 55.040 N follows the lagoon north behind the spit. Kaliningrad is the city to the southwest and the name of the modern oblast. Use the English feature name for the entire Atlas display range, as the same modern water is drawn throughout. These bounds do not date the formation or naming of the lagoon."
+  },
+  {
+   "id": "city:1159151599",
+   "from": 1527,
+   "to": 1618,
+   "name": "Jayakarta",
+   "qid": "Q3630",
+   "evidence": "The settlement took the name Jayakarta in 1527, before the Dutch capture and the Batavia period from 1619. Wikidata Q3630 also puts the start of Batavia in 1619. Wikidata SPARQL (CC0) and English Wikipedia contributors, https://en.wikipedia.org/wiki/Jakarta (CC BY-SA 4.0, checked 2026-12-26)."
+  },
+  {
+   "id": "city:1159151251",
+   "from": 1592,
+   "to": 1789,
+   "name": "Đông Kinh",
+   "qid": "Q1858",
+   "evidence": "Hanoi was called Đông Kinh from 1428 until 1789. Use the restored Lê phase from 1592. Wikidata Q1858 identifies the city. Wikidata SPARQL (CC0) and English Wikipedia contributors, https://en.wikipedia.org/wiki/Hanoi (CC BY-SA 4.0, checked 2026-12-26)."
+  },
+  {
+   "id": "city:1159151611",
+   "from": 1534,
+   "to": 1660,
+   "name": "Bombaim",
+   "qid": "Q1156",
+   "evidence": "Correia recorded Bombaim after 1512. The Portuguese period begins with the treaty of 1534 and ends at the 1661 transfer. Wikidata Q1156 identifies the city. Wikidata SPARQL (CC0) and English Wikipedia contributors, https://en.wikipedia.org/wiki/Mumbai (CC BY-SA 4.0, checked 2026-12-26)."
   }
  ]
 }

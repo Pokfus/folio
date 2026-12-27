@@ -1,0 +1,106 @@
+fid,source,start,end,km2,parts,source_qid,article,old_name_matches,installed,final,display,entity_qid,dated_item,secondary_qids,disposition,note
+5211,Kathmandu,1202,1743,661.049,1,Q3037,Kathmandu,kantipur,kantipur,kantipur,Kingdom of Kantipur,Q6365496,—,—,drawn-unlinked,source retained
+7055,Republic of Ragusa,1429,1771,1540.384,3,Q208169,Republic of Ragusa,republic_of_ragusa,republic_of_ragusa,republic_of_ragusa,Republic of Ragusa,Q208169,—,—,drawn-unlinked,source retained
+7544,Comtat Venaissin,1482,1672,2320.898,1,Q1122980,Comtat Venaissin,comtat_venaissin,—,comtat_venaissin,Comtat Venaissin,Q1122980,—,—,drawn-unlinked,priority over France
+7604,Kingdom of Kongo,1492,1661,131590.187,3,Q796583,Kingdom of Kongo,kongo,kongo,kongo,Kingdom of Kongo,Q796583,—,—,drawn-linked,source retained
+7761,Duchy of Bavaria,1507,1618,34725.401,1,Q47261,Duchy of Bavaria,bavaria_1800,—,bavaria_1800,Duchy of Bavaria,Q256961,Q47261,—,drawn-linked,1600–01 only
+7776,Sultanate of Gowa,1512,1661,2613.072,1,Q1408641,Sultanate of Gowa,—,—,gowa,Sultanate of Gowa,Q1408641,—,—,drawn-unlinked,1600–01 only
+7814,Sultanate of Bone,1512,1669,2155.204,1,Q43292,Sultan,bone_sultanate,—,bone_sultanate,Bone Sultanate,Q892292,—,—,drawn-unlinked,1600–01 only
+7861,Blambangan Kingdom,1519,1618,27730.875,1,Q287996,Blambangan Kingdom,blambangan,—,blambangan,Blambangan Kingdom,Q287996,—,—,drawn-unlinked,1600–01 only
+7888,Balinese Kingdom,1519,1608,7718.523,1,Q12491027,Bali Kingdom,—,—,bali_kingdom,Bali Kingdom,Q12491027,—,—,drawn-unlinked,1600–01 only
+7906,Sultanate of Maguindanao,1521,1608,106474.75,1,Q248572,Sultanate of Maguindanao,sultanate_of_maguindanao,—,sultanate_of_maguindanao,Sultanate of Maguindanao,Q248572,—,—,drawn-unlinked,1600–01 only
+7966,Sultanate of Banjar,1526,1858,39177.39,1,Q1660566,Sultanate of Banjar,sultanate_of_banjar,sultanate_of_banjar,sultanate_of_banjar,Sultanate of Banjar,Q1660566,—,—,drawn-unlinked,source retained
+7973,Duchy of Prussia,1526,1611,38520.152,1,Q153091,Duchy of Prussia,—,—,ducal_prussia,Duchy of Prussia,Q153091,Q153091,—,drawn-linked,1600–01 only
+8004,Sultanate of Sulu,1529,1672,3844.495,3,Q422065,Sultanate of Sulu,sultanate_of_sulu,—,sultanate_of_sulu,Sultanate of Sulu,Q422065,—,—,drawn-unlinked,1600–01 only
+8012,Sultanate of Johor,1529,1608,208012.494,8,Q1150344,Johor Sultanate,sultanate_of_johor,—,sultanate_of_johor,Sultanate of Johor,Q1150344,—,—,drawn-unlinked,1600–01 only
+8052,Chámpa,1540,1647,7857.636,1,Q216786,Champa,champa,champa,champa,Champa,Q216786,—,—,drawn-linked,source retained
+8082,Funj Sultanate,1540,1608,630518.001,1,Q1475713,Funj Sultanate,funj_sultanate,—,funj_sultanate,Funj Sultanate,Q1475713,—,—,drawn-unlinked,1600–01 only
+8157,Sultanate of Malacca,1552,1639,65590.746,3,Q46652,Malacca Sultanate,malacca|sultanate_of_malacca,—,—,—,—,—,—,skipped,Malacca fell 1511. Java overlaps Mataram
+8219,Sultanate of Palembang,1556,1669,75191.328,3,Q3503555,Palembang Sultanate,sultanate_of_palembang,—,—,—,—,—,—,skipped,Palembang sultanate from 1659
+8223,County of Urgell,1556,1639,308.459,1,Q1514510,County of Urgell,county_of_urgell,—,—,—,—,—,—,skipped,Urgell ended in 1413
+8226,Electorate of Trier,1556,1611,17088.976,2,Q1794352,Electorate of Trier,—,—,trier,Electorate of Trier,Q1794352,—,—,drawn-unlinked,1600–01 only
+8241,Republic of Genoa,1564,1631,16053.785,6,Q174306,Republic of Genoa,genoa,genoa,genoa,Genoa,Q174306,—,—,drawn-linked,exclude Ottoman Chios
+8294,Itza Mayans,1564,1669,32887.666,2,Q606377,Itza people,—,—,itza,Itza kingdom,Q606377,—,—,drawn-linked,1600–01 only
+8298,Nayaks of Madurai,1572,1712,48158.746,1,Q1530838,Madurai Nayak dynasty,madurai_nayaks,madurai_nayaks,madurai_nayaks,Madurai Nayaks,Q1530838,—,—,drawn-linked,source retained
+8300,Kingdom of Mysore,1572,1672,18136.698,1,Q266923,Kingdom of Mysore,mysore,—,mysore,Kingdom of Mysore,Q266923,—,—,drawn-linked,1600–01 only
+8305,Bijapur Sultanate,1572,1618,246941.708,1,Q83821,Adil Shahi dynasty,—,—,bijapur,Bijapur Sultanate,Q83821,—,—,drawn-linked,1600–01 only
+8307,Sultanate of Aceh,1572,1608,60219.507,1,Q1061057,Aceh Sultanate,aceh|sultanate_of_aceh,—,sultanate_of_aceh,Sultanate of Aceh,Q1061057,—,—,drawn-linked,1600–01 only
+8314,Sultanate of Banten,1572,1618,84859.146,2,Q734867,Banten Sultanate,sultanate_of_banten,—,sultanate_of_banten,Sultanate of Banten,Q734867,—,—,drawn-unlinked,1600–01 only
+8318,Golconda Sultanate,1572,1611,114030.6,1,Q1148042,Qutb Shahi dynasty,—,—,golconda,Golconda Sultanate,Q1148042,—,—,drawn-linked,1600–01 only
+8325,Nguyễn lords,1572,1652,89931.759,1,Q2301908,Nguyễn lords,nguyen_lords,—,nguyen_lords,Nguyễn lords,Q2301908,Q2301908,—,drawn-linked,1600–01 only
+8326,Haudenosaunee,1572,1639,72191.079,1,Q68518,Iroquois,haudenosaunee,—,haudenosaunee,Haudenosaunee,Q68518,—,—,drawn-linked,1600–01 only
+8329,Swiss Confederation,1572,1601,43627.554,1,Q39,Switzerland,switzerland_1920|switzerland|old_swiss_confederacy,—,old_swiss_confederacy,Old Swiss Confederacy,Q435583,—,—,drawn-unlinked,1600–01 only
+8345,Nayaks of Thanjavur,1572,1672,14693.885,1,Q1588434,Thanjavur Nayak kingdom,—,—,thanjavur,Thanjavur Nayak kingdom,Q1588434,Q1588434,—,drawn-linked,1600–01 only
+8355,Sultanate of Cirebon,1579,1618,30573.613,1,Q2077648,Sultanate of Cirebon,—,—,cirebon,Sultanate of Cirebon,Q2077648,—,—,drawn-linked,1600–01 only
+8358,Kingdom of Scotland,1579,1601,92409.605,8,Q230791,Kingdom of Scotland,scotland,—,scotland|ireland_1800,Kingdom of Scotland|Kingdom of Ireland,Q230791|Q215530,Q230791|Q215530,—|—,drawn-linked|drawn-linked,Ulster transferred
+8366,Ethiopian Empire,1579,1635,523882.552,3,Q207521,Ethiopian Empire,ethiopia|ethiopian_empire,—,ethiopian_empire,Ethiopian Empire,Q207521,—,—,drawn-unlinked,1600–01 only
+8367,Bidar Sultanate,1579,1611,32008.509,1,Q669317,Bidar Sultanate,—,—,bidar,Bidar Sultanate,Q669317,—,—,drawn-linked,1600–01 only
+8382,Bornu Empire,1579,1635,339391.286,1,Q1139762,Kanem-Bornu Empire,kanem_bornu,kanem_bornu,kanem_bornu,Bornu Empire,Q1139762,—,—,drawn-linked,source retained
+8398,Mongol Khanate,1582,1625,498470.334,2,Q19927420,Mongol khanate,—,—,—,—,—,—,—,skipped,steppe and Amdo fragment. Uncertain political unit
+8413,Duchy of Lorraine,1588,1601,17144.525,6,Q155019,Duchy of Lorraine,lorraine,—,lorraine,Duchy of Lorraine,Q155019,—,—,drawn-unlinked,1600–01 only
+8422,Mataram Sultanate,1588,1618,45327.254,1,Q402145,Mataram Sultanate,mataram_sultanate,—,mataram_sultanate,Mataram Sultanate,Q402145,—,—,drawn-unlinked,1600–01 only
+8424,Eastern Moghulistan,1588,1608,936849.013,1,Q1191125,Moghulistan,—,—,yarkent,Yarkent Khanate,Q1188459,Q1188459,—,drawn-unlinked,Yarkent at Kashgar
+8429,Sultanate of Brunei,1588,1618,120190.277,5,Q887803,Bruneian Sultanate (1368-1888),sultanate_of_brunei,—,sultanate_of_brunei,Sultanate of Brunei,Q887803,—,—,drawn-unlinked,1600–01 only
+8431,Electorate of Brandenburg,1588,1611,44245.87,2,Q148499,Margraviate of Brandenburg,—,—,brandenburg_electorate,Margraviate of Brandenburg,Q148499,Q148499,—,drawn-linked,1600–01 only
+8432,Electorate of Saxony,1588,1618,25847.727,2,Q156199,Electorate of Saxony,saxony_1800,—,saxony_1800,Electorate of Saxony,Q156199,Q156199,—,drawn-linked,1600–01 only
+8437,Gorkha Kingdom,1588,1717,148016.207,1,Q3332217,Gorkha Kingdom,gorkha_kingdom,gorkha_kingdom,gorkha_kingdom,Gorkha Kingdom,Q3332217,—,—,drawn-linked,source retained
+8438,Khmer Empire,1588,1652,274431.862,2,Q201705,Khmer Empire,khmer|post_angkor,—,post_angkor,Post-Angkor Cambodia,Q4919413,Q4919413,—,drawn-unlinked,Cambodia after Angkor
+8443,Kingdom of Mrauk U,1588,1669,76869.163,1,Q10791211,Kingdom of Mrauk U,mrauk_u,—,mrauk_u,Kingdom of Mrauk U,Q10791211,—,—,drawn-unlinked,1600–01 only
+8446,Khanate of Khiva,1588,1717,125038.774,1,Q491106,Khanate of Khiva,khanate_of_khiva,khanate_of_khiva,khanate_of_khiva,Khanate of Khiva,Q491106,—,—,drawn-linked,source retained
+8449,Sultanate of Kedah,1588,1690,13112.16,2,Q1317579,Kedah Sultanate,kedah|sultanate_of_kedah,—,sultanate_of_kedah,Sultanate of Kedah,Q1317579,—,—,drawn-unlinked,1600–01 only
+8450,Patani Kingdom,1588,1608,11301.898,1,Q584435,Patani Kingdom,—,—,patani,Patani Kingdom,Q584435,—,—,drawn-linked,1600–01 only
+8451,Small Horde,1588,1635,108439.857,2,Q631210,Nogai Horde,small_horde,—,—,—,—,—,—,skipped,two steppe pieces including Russian overlap. No verified authority
+8452,Sultanate of Perak,1588,1608,23762.881,1,Q2649311,Sultan of Perak,perak_sultanate,—,perak_sultanate,Perak Sultanate,Q188953,—,—,drawn-unlinked,1600–01 only
+8463,Jesuit Reducciones,1595,1628,215835.611,1,Q465960,Jesuit missions among the Guaraní,jesuit_reductions,—,—,—,—,—,—,skipped,Guaraní Jesuit reductions premature
+8467,House of Savoy,1595,1601,44594.034,1,Q200229,House of Savoy,duchy_of_savoy,—,duchy_of_savoy,Duchy of Savoy,Q426025,—,—,drawn-linked,1600–01 only
+8469,Đại Việt,1595,1652,10159.909,1,Q1317991,Mạc dynasty,dai_viet_1800,—,mac,Mạc dynasty,Q1317991,Q1317991,—,drawn-unlinked,Mạc at Cao Bằng
+8472,Mali Empire,1595,1608,128543.025,1,Q184536,Mali Empire,mali,mali,mali,Mali Empire,Q184536,—,—,drawn-linked,source retained
+8475,(Kingdom of France),1595,1601,461565.89,5,Q207162,Kingdom of France,—,—,—,—,—,—,—,skipped,aggregate of 8480
+8477,Denmark-Norway,1595,1611,620844.728,13,Q62651,Denmark-Norway,denmark_1920|denmark_norway|denmark,—,denmark_norway,Denmark–Norway,Q62651,—,—,drawn-linked,1600–01 only
+8480,Kingdom of France,1595,1601,461565.89,5,Q207162,Kingdom of France,france,france,france,France,Q70972,—,—,drawn-linked,papal Comtat takes priority
+8482,Kingdom of Sweden,1595,1611,716365.601,4,Q34,Sweden,sweden_1920,—,sweden_1800,Sweden,Q34,—,—,drawn-linked,1600–01 only
+8486,Western Moghulistan,1595,1608,140445.341,1,Q1191125,Moghulistan,—,—,—,—,—,—,—,skipped,western Moghulistan in Tian Shan. Authority uncertain
+8487,Don Cossacks,1595,1635,64367.968,1,Q1057292,Don Cossacks,—,—,don_cossacks,Don Cossacks,Q1057292,—,—,drawn-linked,1600–01 only
+8492,Crimean Khanate,1595,1647,59113.899,2,Q160440,Crimean Khanate,crimean_khanate,crimean_khanate,crimean_khanate,Crimean Khanate,Q160440,—,—,drawn-linked,source retained
+8497,Trịnh lords,1595,1644,103058.806,1,Q2267508,Trịnh lords,trinh_lords,—,trinh_lords,Trịnh lords,Q2267508,—,—,drawn-linked,1600–01 only
+8500,First Toungoo Empire,1600,1618,400219.388,1,Q23039102,First Toungoo Empire,taungoo,—,taungoo,Taungoo dynasty,Q519718,Q519718,—,drawn-unlinked,Ava after Pegu fell
+8501,Mughal Empire,1600,1611,2825774.463,1,Q33296,Mughal Empire,mughal,mughal,mughal,Mughal Empire,Q33296,—,—,drawn-linked,source retained
+8502,Habsburg Monarchy,1600,1618,351731.328,17,Q66504140,Habsburg monarchy,habsburg_1800,—,habsburg_1800,Habsburg monarchy,Q153136,—,—,drawn-linked,1600–01 only
+8503,Tokugawa Shogunate,1600,1601,163988.398,15,Q205662,Tokugawa shogunate,tokugawa,tokugawa,japan_transition|ryukyu,Japan (Tokugawa ascendancy)|Ryukyu Kingdom,—|Q28025,—|Q28025,Q841337|—,drawn-linked|drawn-linked,transition and Ryukyu
+8504,Ottoman Empire,1600,1601,4255140.086,26,Q12560,Ottoman Empire,ottoman,ottoman,ottoman,Ottoman Empire,Q12560,—,—,drawn-linked,priority over Genoa at Chios
+8505,Joseon,1600,1621,235034.848,2,Q28405,Joseon,joseon,—,joseon,Joseon,Q28179,—,—,drawn-linked,1600–01 only
+8506,Tsardom of Russia,1600,1601,4824192.94,4,Q186096,Tsardom of Russia,tsardom_russia,—,tsardom_russia,Tsardom of Russia,Q186096,Q186096,—,drawn-linked,1600–01 only
+8507,Republic of Venice,1600,1644,49535.453,15,Q4948,Republic of Venice,venice,venice,venice,Venice,Q4948,—,—,drawn-linked,source retained
+8508,Principality of Moldavia,1600,1601,256731.106,1,Q10957559,Moldavia,principality_of_moldavia,—,wallachia_1800|transylvania|principality_of_moldavia,Principality of Wallachia|Principality of Transylvania|Principality of Moldavia,Q389004|Q655621|Q10957559,—|—|—,—|—|—,drawn-linked|drawn-unlinked|drawn-linked,"1599 donors 8097,8461,8464"
+8509,Portuguese Ceylon,1600,1618,54462.482,1,Q1709007,Portuguese Ceylon,—,via 8538 portuguese_empire,ceylon_interior,Kandy and Jaffna,Q4526612,—,—,drawn-linked,single island interior. Joint geographic label
+8510,(Alliance between Papal States and Spanish Empire),1600,1601,7220807.72,112,Q170174,Papal States,—,—,—,—,—,—,—,skipped,aggregate of 8522+8535+8540
+8511,Portuguese Colonies,1600,1635,1106.473,2,Q200464,Portuguese Empire,portuguese_colonies_1800|portuguese_colonies,via 8538 portuguese_empire,portuguese_colonies_1800,Portuguese possessions in Asia,Q200464,—,—,drawn-linked,two Portuguese pockets
+8512,Golden Horde,1600,1608,3879149.254,2,Q79965,Golden Horde,golden_horde,—,—,—,—,—,—,skipped,Mongolia and Baikal. Golden Horde dissolved
+8513,Republic of Florence,1600,1708,19732.308,1,Q148540,Republic of Florence,florence,florence,florence,Grand Duchy of Tuscany,Q148540,Q154849,—,drawn-linked,source retained
+8514,Khanate of Bukhara,1600,1608,337532.877,1,Q577668,Khanate of Bukhara,bukhara_khanate,—,bukhara_khanate,Khanate of Bukhara,Q577668,—,—,drawn-unlinked,1600–01 only
+8515,(Holy Roman Empire),1600,1601,293665.824,10,Q12548,Holy Roman Empire,—,—,—,—,—,—,—,skipped,aggregate of 8529
+8516,Dutch Republic,1600,1608,36446.852,3,Q170072,Dutch Republic,dutch_republic,—,dutch_republic,Dutch Republic,Q170072,—,—,drawn-linked,home only. Orange and Coromandel held out
+8517,(Spanish Empire),1600,1601,7179062.612,111,Q80702,Spanish Empire,spanish_empire,spanish_empire,—,—,—,—,—,skipped,aggregate of 8535+8540
+8518,(Habsburg Monarchy),1600,1618,351731.328,17,Q66504140,Habsburg monarchy,—,—,—,—,—,—,—,skipped,aggregate of 8502
+8519,Khoshut Khanate,1600,1608,291511.05,1,Q10921634,Khoshut Khanate,—,—,—,—,—,—,—,skipped,Hami and Hexi. Khoshut state premature
+8520,(Dutch Republic),1600,1608,36446.852,3,Q170072,Dutch Republic,—,—,—,—,—,—,—,skipped,aggregate of 8516
+8521,Polish-Lithuanian Commonwealth,1600,1601,844083.911,3,Q172107,Polish-Lithuanian Commonwealth,polish_lithuanian_commonwealth,—,polish_lithuanian_commonwealth,Polish–Lithuanian Commonwealth,Q172107,—,—,drawn-linked,1600–01 only
+8522,Papal States,1600,1652,41745.107,2,Q170174,Papal States,papal_states,papal_states,papal_states,Papal States,Q170174,—,—,drawn-linked,source retained
+8523,Warring States Japan,1600,1601,165213.796,13,Q204023,Azuchi-Momoyama period,—,—,japan_west,Japan (other domains),—,—,Q841337,drawn-unlinked,western selection. Ordinary overlap
+8524,Saadi Sultanate,1600,1608,577740.17,1,Q1136188,Saadi Sultanate,saadi,—,saadi,Saadi dynasty,Q1136188,Q1136188,—,drawn-unlinked,1600–01 only
+8525,Kingdom of England,1600,1601,215576.445,4,Q179876,Kingdom of England,england|great_britain|ireland_1800,england,ireland_1800|england,Kingdom of Ireland|England,Q215530|Q179876,Q215530|—,—|—,drawn-linked|drawn-linked,Irish components transferred
+8526,Safavid Dynasty,1600,1608,2166624.728,1,Q161205,Safavid dynasty,safavid,safavid,safavid,Safavid Empire,Q18234383,—,—,drawn-linked,source retained
+8527,Lan Na,1600,1618,52631.018,1,Q1059707,Lan Na,—,—,lan_na,Lanna,Q1059707,Q1059707,—,drawn-unlinked,1600–01 only
+8528,Kazakh Khanate,1600,1608,2652316.231,2,Q1433867,Kazakh Khanate,kazakh_khanate,—,kazakh_khanate,Kazakh Khanate,Q1433867,—,—,drawn-linked,1600–01 only
+8529,Holy Roman Empire Minor States,1600,1601,293665.824,10,Q12548,Holy Roman Empire,hre_minor_states,—,hre_minor_states,Holy Roman Empire Minor States,Q12548,—,—,drawn-linked,one minor states face
+8530,Tümed,1600,1608,413772.135,2,Q3402317,Tumed,—,—,tumed,Tümed,Q3402317,—,—,drawn-linked,uncertain Tümed outliers
+8531,Tibet,1600,1635,1546544.153,1,Q521263,History of Tibet,tibet_1920|ganden_phodrang,—,—,—,—,—,—,skipped,history topic and unreliable Tibetan extent
+8532,Ming Dynasty,1600,1618,3846615.872,3,Q9903,Ming dynasty,ming,ming,ming,Ming dynasty,Q9903,—,—,drawn-linked,source retained
+8533,Ahmadnagar Sultanate,1600,1618,56225.545,1,Q400998,Ahmadnagar Sultanate,—,—,ahmadnagar,Ahmadnagar Sultanate,Q400998,Q400998,—,drawn-linked,1600–01 only
+8534,Ayutthaya Kingdom,1600,1618,450400.582,1,Q841364,Ayutthaya Kingdom,ayutthaya,—,ayutthaya,Ayutthaya Kingdom,Q841364,—,—,drawn-linked,1600–01 only
+8535,Spanish Empire,1600,1608,6381592.923,91,Q80702,Spanish Empire,spanish_overseas,via 8517 spanish_empire,portuguese_overseas|spanish_overseas|portuguese_ceylon,Portuguese Empire|Spanish colonies|Portuguese Ceylon,Q200464|Q80702|Q1709007,Q200464|—|Q1709007,—|—|—,drawn-linked|drawn-linked|drawn-linked,91 parts split across three selections
+8536,(Kingdom of England),1600,1601,215576.445,4,Q179876,Kingdom of England,—,—,—,—,—,—,—,skipped,aggregate of 8525
+8537,Lan Xang,1600,1647,375425.007,1,Q853477,Lan Xang,lan_xang,—,lan_xang,Lan Xang,Q853477,—,—,drawn-linked,1600–01 only
+8538,(Portuguese Empire),1600,1618,55568.954,3,Q200464,Portuguese Empire,portuguese_empire,portuguese_empire,—,—,—,—,—,skipped,aggregate of 8511+8509
+8539,Songhai Empire,1600,1601,224.366,1,Q202687,Songhai Empire,songhai,songhai,—,—,—,—,—,skipped,remnant west of Niger bend excluded 1595–1608
+8540,Iberian Union,1600,1601,797469.69,20,Q377350,Iberian Union,—,via 8517 spanish_empire,spain_1800|southern_netherlands|portugal_1800,Habsburg Spain|Spanish Netherlands|Kingdom of Portugal,Q29|Q622783|Q45670,Q600093|Q622783|Q45670,—|—|—,drawn-linked|drawn-unlinked|drawn-linked,Portugal mainland 8253. Brussels separate

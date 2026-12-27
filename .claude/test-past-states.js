@@ -37,7 +37,15 @@ const byEntity = new Map(Object.entries(LAYER).map(([k, row]) => [row[0], { key:
 const unlinked = Object.keys(require("./atlas-build/unlinked-series.json").polities);
 check("card windows exclude every unlinked state, including Lorraine in 1700",
   unlinked.includes("lorraine") && unlinked.every((key) => !byEntity.has("pol:" + key)));
-const rowOf = (c) => { const ids = (c.places || []).filter((id) => byEntity.has(id)); return ids.length === 1 ? byEntity.get(ids[0]) : null; };
+check("the 1600 geographic selections in western Japan and Trier stay outside every past-state window",
+  ["japan_west", "trier"].every((key) => unlinked.includes(key) && !byEntity.has("pol:" + key)));
+const MP = require("./map-places.js"), join = MP.loadJoin();
+const rowOf = (c) => {
+  const keys = MP.mapKeys(c, join);
+  if (keys.length !== 1 || !LAYER[keys[0]]) return null;
+  const row = LAYER[keys[0]];
+  return (c.places || []).includes(row[0]) ? byEntity.get(row[0]) : null;
+};
 
 async function open(browser, base, id, o) {
   o = o || {};
@@ -76,7 +84,14 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
 
     check("the collection has cards", CARDS.length >= 1, CARDS.length + " cards");
     const noRow = CARDS.filter((c) => !rowOf(c));
-    check("every card's places name exactly one state of the layer, and it carries no map.key", noRow.length === 0 && CARDS.every((c) => c.map.key == null), noRow.map((c) => c.id).join(", "));
+    check("every card shades exactly one state named by its places", noRow.length === 0, noRow.map((c) => c.id).join(", "));
+    // The Yuan background also names Champa. The two associations must never become two answers.
+    const yuan = CARDS.find((c) => c.id === "hs-402");
+    check("only the Yuan question needs a key, with exactly the Yuan and Champa places",
+      CARDS.filter((c) => c.map.key != null).map((c) => c.id).join() === "hs-402" &&
+      yuan.map.key === "Yuan dynasty" && yuan.places.join() === "pol:champa,pol:yuan" &&
+      rowOf(yuan)?.row[0] === "pol:yuan" && rowOf(yuan).row[7] === 1352);
+    check("the Ottoman window includes Chios at its new largest drawn area", LAYER["Ottoman Empire"][7] === 1600);
     const live = CARDS.filter((c) => rowOf(c));
     const qBad = live.filter((c) => !namesYear(c.question, rowOf(c).row[7]));
     check("every question names the year its window is drawn in", qBad.length === 0, qBad.map((c) => c.id + " wants " + yearText(rowOf(c).row[7])).join("; "));
@@ -123,6 +138,14 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("the state itself is named ONCE: neither its answer nor the Atlas's key for it is among the other states", back.states.indexOf(answer) < 0 && back.states.indexOf(R.key) < 0 && back.names.filter((n) => n === answer).length === 1, back.states.join(", "));
     check("the year did not move on the reveal", back.year === String(year));
     check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
+    for (const [id, entity, y] of [["hs-402", "pol:yuan", 1352], ["hs-502", "pol:ottoman", 1600]]) {
+      const probe = await open(browser, base, id);
+      await settled(probe.page);
+      const spec = await probe.page.evaluate(() => document.querySelector(".map-card")._folioMap.probe().spec);
+      check(id + " shades only its answer in " + y, spec.year === y && spec.highlights.length === 1 &&
+        spec.highlights[0].exact && spec.highlights[0].ids.join() === entity && !probe.errs.length);
+      await probe.ctx.close();
+    }
     await browser.close();
   }
 

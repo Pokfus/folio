@@ -39,7 +39,40 @@ if (fs.existsSync(clio)) {
 } else console.log("        (no Cliopatria source under src/: the runs are checked against the cache only)");
 let overlap = 0; for (const [id, l] of Object.entries(N)) for (let i = 1; i < l.length; i++) if (l[i][0] <= l[i - 1][1]) overlap++;
 check("no two dated names of one entity overlap", overlap === 0);
-check("every dated name is one of the entity's source names or a Wikidata override", Object.entries(N).every(([id, l]) => l.every((o) => o[3] || (byId.get(id).sourceNames || []).includes(o[2]))));
+// A component's geometry donor can have a different name from the selected state. Pin
+// the complete set of dated defaults. A new one, a changed interval, an override
+// replaced by a default or a donor title used as the label must fail this test.
+const components = multi.filter((e) => !ROWS[e.id]);
+const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
+const expectedDefaults = [
+  ["pol:bali_kingdom", 1600, 1601, "Bali Kingdom"], ["pol:bali_kingdom", 1687, 1848, "Bali Kingdom"],
+  ["pol:brandenburg_electorate", 1700, 1717, "Electoral Brandenburg and dependencies"],
+  ["pol:portuguese_overseas", 1700, 1705, "Portuguese possessions in America and Africa"],
+  ["pol:portuguese_overseas", 1800, 1802, "Portuguese possessions in America and Africa"],
+  ["pol:spain_1800", 1700, 1701, "Kingdom of Spain"], ["pol:spain_1800", 1800, 1802, "Kingdom of Spain"],
+  ["pol:sweden_1800", 1600, 1601, "Sweden"], ["pol:sweden_1800", 1763, 1808, "Sweden"]
+];
+const sorted = (rows) => JSON.stringify(rows.map((r) => JSON.stringify(r)).sort());
+check("all and only the authored default intervals in the multi-source component series", sorted(defaults) === sorted(expectedDefaults) &&
+  defaults.every(([id, a, b, name]) => byId.get(id).name === name));
+const overrides = [...require("./atlas-build/polity-names.json").overrides, ...require("./atlas-build/place-names.json").names];
+const evidence = overrides.map((o) => [o.id, o.from, o.to, o.name, o.qid]);
+check("every override has the exact period, name and item in the authored data", sorted(evidence) ===
+  sorted(Object.entries(N).flatMap(([id, runs]) => runs.filter((r) => r[3]).map((r) => [id, ...r]))));
+check("every dated name change is a source name or a Wikidata override", Object.entries(N).every(([id, l]) =>
+  l.every((o) => o[3] || (byId.get(id).sourceNames || []).includes(o[2]) ||
+    expectedDefaults.some(([key, a, b, name]) => key === id && o[0] === a && o[1] === b && o[2] === name && name === byId.get(id).name))));
+check("every whole period of component coverage has a dated name and no gap year has one", components.every((e) => {
+  const steps = H.steps.filter(([i]) => H.entities[i] === e);
+  const periods = [];
+  for (const [, a, b] of steps) {
+    const prev = periods[periods.length - 1];
+    if (prev && a === prev[1] + 1) prev[1] = b;
+    else periods.push([a, b]);
+  }
+  return periods.every(([a, b]) => N[e.id].some(([x, y]) => a <= x && y <= b)) &&
+    N[e.id].every(([x, y]) => periods.some(([a, b]) => a <= x && y <= b));
+}));
 check("the Wikidata overrides stand (Hungary 1920–43, Austria 1934–37)", nameIn("pol:hungary_1918", 1930, "x") === "Kingdom of Hungary" && nameIn("pol:austria_1918", 1935, "x") === "Federal State of Austria");
 check("Rome: Roman Republic at 200 BCE, Roman Empire at 18 CE, Western Roman Empire at 400 CE; the Kingdom is its own series",
   nameIn("pol:rome", -200, "Rome") === "Roman Republic" && nameIn("pol:rome", 18, "Rome") === "Roman Empire" && nameIn("pol:rome", 400, "Rome") === "Western Roman Empire" && byId.get("pol:roman_kingdom").name === "Roman Kingdom" && !N["pol:roman_kingdom"]);
@@ -49,6 +82,44 @@ check("Cliopatria's boundary years for Rome: the Republic's last year 32 BCE, th
 const map1700 = require("./atlas-build/lib/historyq.js").open();
 const holds = (year, lon, lat, id) => map1700.entityAt(lon, lat, year).map((e) => e.id).join() === "pol:" + id;
 const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name);
+// 1600 year audit. The transition, the Crown and the company's charter have different dates.
+const in1600 = [1600, 1601], inUnion = [...in1600, 1602, 1603, 1608];
+const seated = (key, name, y) => H.cities.some((c) => c.entity === "pol:" + key && c.name === name && c.from <= y && y <= c.to);
+const visible = (key, y) => H.steps.some(([i, a, z]) => H.entities[i].id === "pol:" + key && a <= y && y <= z);
+check("the archipelago stays a place, with a secondary reference from both Japanese selections",
+  ["pol:japan_transition", "pol:japan_west"].every((key) => {
+    const e = byId.get(key);
+    return e && !e.qid && !e.wiki && e.alsoWiki?.length === 1 && e.alsoWiki[0].qid === "Q841337" &&
+      e.alsoWiki[0].wiki === "Japanese archipelago";
+  }) && require("./places-registry.js").loadRegistry().rows.get("pl:q841337")?.kind === "island-group");
+check("after Sekigahara, two Japanese selections through 1601 and one in 1602, before the Edo shogunate",
+  in1600.every((y) => holds(y, 139.77, 35.68, "japan_transition") && holds(y, 135.5, 34.69, "japan_west") &&
+    holds(y, 136.4669, 35.3655, "japan_west") && !visible("tokugawa", y) && !seated("tokugawa", "Edo", y)) &&
+  holds(1602, 135.77, 35.01, "japan_transition") && !seated("tokugawa", "Edo", 1602) &&
+  [1603, 1614, 1615].every((y) => holds(y, 135.5, 34.69, "tokugawa") && seated("tokugawa", "Edo", y)) &&
+  inUnion.every((y) => holds(y, 127.72, 26.22, "ryukyu")) && !visible("ryukyu", 1609));
+check("the three crowns and the Cork patch stay separate through 1608",
+  [1595, 1599, ...inUnion].every((y) => holds(y, -0.13, 51.51, "england") && holds(y, -3.19, 55.95, "scotland") &&
+    holds(y, -5.93, 54.6, "ireland_1800") && holds(y, -8.47, 51.9, "ireland_1800") && holds(y, -8.52, 51.705, "ireland_1800")) &&
+  !visible("ireland_1800", 1594) && !visible("ireland_1800", 1609));
+check("Lisbon at its original seat, Elvas west of Badajoz, the southern Netherlands and overseas holdings",
+  inUnion.every((y) => holds(y, -9.139, 38.708, "portugal_1800") && seated("portugal_1800", "Lisbon", y) &&
+    holds(y, -7.16, 38.88, "portugal_1800") && holds(y, -6.97, 38.88, "spain_1800") &&
+    holds(y, 4.35, 50.85, "southern_netherlands") && holds(y, -38.5, -12.98, "portuguese_overseas") &&
+    holds(y, 120.98, 14.59, "spanish_overseas") && holds(y, 79.86, 6.93, "portuguese_ceylon") &&
+    holds(y, 80.64, 7.29, "ceylon_interior") && holds(y, 80.01, 9.66, "ceylon_interior")) &&
+  holds(1651, -9.139, 38.708, "portuguese_empire") && !seated("spain_1800", "Madrid", 1600) && seated("spain_1800", "Madrid", 1606));
+check("the two years with three principalities, Ottoman Chios and dated names in the Empire",
+  in1600.every((y) => holds(y, 26.1, 44.43, "wallachia_1800") && holds(y, 27.59, 47.16, "principality_of_moldavia") &&
+    holds(y, 23.57, 46.07, "transylvania") && holds(y, 26.02, 38.32, "ottoman") && holds(y, 13.4, 52.52, "brandenburg_electorate") &&
+    holds(y, 20.51, 54.71, "ducal_prussia") && titled("ducal_prussia", y) === "Duchy of Prussia" &&
+    titled("bavaria_1800", y) === "Duchy of Bavaria" && titled("florence", y) === "Grand Duchy of Tuscany" &&
+    holds(y, 106.25, 22.67, "mac") && holds(y, 105.85, 21.03, "trinh_lords")) &&
+  !visible("transylvania", 1599) && !visible("transylvania", 1602));
+check("the Songhai remnant, later crown gaps and exclusions",
+  visible("songhai", 1594) && [1595, 1599, 1600, 1602, 1608].every((y) => !visible("songhai", y) && !seated("songhai", "Gao", y)) &&
+  [1700, 1701, 1800, 1801, 1802, 1920].every((y) => !visible("spanish_empire", y)) &&
+  [1700, 1701, 1702, 1703, 1704, 1705, 1800, 1801, 1802].every((y) => !visible("portuguese_empire", y)));
 check("three kingdoms before May 1707, Great Britain and Ireland after it, including the 1709 row change",
   [1691, 1699, 1700, 1701, 1706, 1707, 1708, 1709, 1756].every((y) =>
     holds(y, -0.13, 51.51, y < 1707 ? "england" : "great_britain") &&
@@ -120,6 +191,13 @@ const server = http.createServer((req, res) => { let p = decodeURIComponent(req.
   const l1500 = await lake(1500), l1660 = await lake(1660), l1960 = await lake(1960);
   check("the water reads Zuiderzee on the map at 1500 and 1660 (not the post-1932 IJsselmeer)", l1500.join() === "Zuiderzee" && l1660.join() === "Zuiderzee", JSON.stringify([l1500, l1660]));
   check("and IJsselmeer at 1960", l1960.join() === "IJsselmeer", JSON.stringify(l1960));
+  await at(1600, 136.46, 35.37, 0.6);
+  const eastern = await page.evaluate(() => {
+    const ctl = document.querySelector(".atlas2").__atlas2;
+    return ["pol:japan_transition", "pol:japan_west", "city:1159151609", "city:1159151599", "city:1159151251", "city:1159151611"].map((id) => ctl.rowName(id));
+  });
+  check("the page distinguishes the two Japanese selections and reads the period place names",
+    eastern.join("|") === "Japan (Tokugawa ascendancy)|Japan (other domains)|Edo|Jayakarta|Đông Kinh|Bombaim", eastern.join(", "));
   await at(1700, 20.497, 54.7, 0.3);
   const lagoon = await page.evaluate(() => document.querySelector(".atlas2").__atlas2.labels()
     .filter((p) => p.id === "sea:1159120003").map((p) => p.text));
