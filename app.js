@@ -2607,7 +2607,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -25006,13 +25006,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   /* ---------- THE ERA LABELS (2026-11-18, on request: "add the option to switch between BC/AD and BCE/CE. This should
      automatically apply across the entire website") ----------
-     Content is authored BCE / CE; a reader who chooses BC / AD gets a text-node pass, exactly as the spelling and units
+     Content is authored BCE / CE; a reader using BC / AD gets a text-node pass, exactly as the spelling and units
      switches do it — nothing stored changes. BCE becomes BC wherever it stands; a CE year becomes AD placed BEFORE it, as
      the convention has it ("c. 200 – 900 CE" → "c. AD 200 – 900", "43 CE" → "AD 43"), and "1st century CE" → "1st
      century AD". A bare "CE" with no number or century before it is left alone (it is too often something else). The
      same skips as spelling: citations (`.notranslate`), quotations (`.verbatim`), the Library's books, a foreign card.
      The Atlas's own year box and timeline labels ask `window.FolioEra()` (atlas.js, atlas-windows.js). */
   const ERAS = ["ce", "ad"];
+  // New installs start on BC / AD. Older saves without a date preference keep their BCE / CE display.
   function eraSystem() { return ERAS.includes(S.settings && S.settings.era) ? S.settings.era : "ce"; }
   window.FolioEra = () => eraSystem();
   const ERA_BCE_RX = /\bBCE\b/g;
@@ -63677,7 +63678,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   render();
   applyLang();   // localize the freshly rendered page + static chrome, set dir/lang, install the i18n observer
   applyUnits();  // …and put every measurement into the one system this reader has chosen, popups included
-  applyEra();   // BC / AD for a reader who chose it; nothing at all for BCE / CE
+  applyEra();   // Apply BC / AD labels when enabled.
   applySpelling();   // …and every spelling likewise; a British reader pays neither a pass nor an observer
   // A non-English reader paints in English for the moment it takes the lazy translation tables to
   // arrive, then repaints translated. English readers never fetch them, and never pay a second render.

@@ -724,7 +724,8 @@ nothing was broken by converting it: the keys are Wikipedia slugs and were not t
 ## Date labels: BCE / CE or BC / AD (2026-11-18)
 
 On request ("add the option to switch between BC/AD and BCE/CE. This should automatically apply across the entire
-website"). Settings → Reading → **Dates** (`#eraPick`, `S.settings.era`: `"ce"` as authored, or `"ad"`). Content stays
+website"). Settings → Reading → **Dates** (`#eraPick`, `S.settings.era`) defaults to BC / AD (`"ad"`) for new readers.
+Existing preferences and the BCE / CE fallback for older saves without this setting are preserved. Content stays
 authored BCE / CE; the switch is a text-node pass like spelling's (`eraText`, `eraTree`, `applyEra`, `setEra` in
 `app.js`), run by `render()` after the spelling pass and by a standing observer (child lists AND character data, so a
 `textContent` update is caught) for a BC / AD reader only — a BCE / CE reader pays nothing. Rules: `BCE` → `BC`
