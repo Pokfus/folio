@@ -1,6 +1,6 @@
 # Atlas 1300 CE • one decision memo
 
-**For review, before installation.** Read the [count table and baseline](../1300.md) first. On 31 December Gregorian, 23 December Julian, 154 raw rows produce 25 ordinary linked states, no unlinked states and one shared face. There is no source transition at either side of 1300. The proposed corrections concern one snapshot. They do not purport to date the beginning or end of any reign.
+**Approved on 28 December 2026.** The owner accepted recommendations 1–14 together, including the narrower central European option, the five documented coverage losses and the index packing. The following text preserves the pre-installation evidence. Read the [count table and baseline](../1300.md) first. On 31 December Gregorian, 23 December Julian, 154 raw rows produce 25 ordinary linked states, no unlinked states and one shared face. There is no source transition at either side of 1300. The proposed corrections concern one snapshot. They do not purport to date the beginning or end of any reign.
 
 The bold sentences below are the recommendations. Each includes its stated retentions, gaps and indirect changes, subject to the choices at the end. You can withhold a whole group, an individual row, a transfer or a link by number or ID. Withholding leaves the installed treatment in place. If no approved geometry is available, leave the gap or explicitly retained outline. A refusal of a required exclusion or dependent association also withholds the affected addition. No automatic substitute.
 

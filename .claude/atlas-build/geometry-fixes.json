@@ -24750,6 +24750,520 @@
     ],
     "minInsideM": 10
    }
+  },
+  {
+   "id": "audit-1300-scotland-0",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Kingdom of Scotland 5996.0 scotland 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "7383f67ca815ee21c855343a1653afbec7783502884866a459c2192c54a1f792"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5996.0",
+    "point": [
+     -4.5861577,
+     54.24001503
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-england-4",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Kingdom of England 5990.4 england 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "825044c4bb224222f6241f0a0aff5e78f281943b6ffcf767d285c88a1e4671d9"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5990.4",
+    "point": [
+     -7.03300304,
+     53.36082649
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-lordship_of_ireland-4",
+   "series": "lordship_of_ireland",
+   "name": "Kingdom of England",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Kingdom of England 5990.4 lordship_of_ireland 1300–1300, keep only component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "825044c4bb224222f6241f0a0aff5e78f281943b6ffcf767d285c88a1e4671d9"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5990.4",
+    "point": [
+     -7.03300304,
+     53.36082649
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-0",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.0 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.0",
+    "point": [
+     14.45397041,
+     35.90203476
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-1",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.1 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.1",
+    "point": [
+     14.1476562,
+     37.54501534
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-2",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.2 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.2",
+    "point": [
+     1.39183767,
+     38.90033531
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-3",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.3 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.3",
+    "point": [
+     2.96512722,
+     39.70827484
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-4",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.4 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.4",
+    "point": [
+     4.01591596,
+     39.99938774
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-2",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.2 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.2",
+    "point": [
+     1.39183767,
+     38.90033531
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-3",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.3 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.3",
+    "point": [
+     2.96512722,
+     39.70827484
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-4",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.4 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.4",
+    "point": [
+     4.01591596,
+     39.99938774
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-5",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.5 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.5",
+    "point": [
+     -0.48735589,
+     40.64679909
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-empire_of_trebizond-1",
+   "series": "empire_of_trebizond",
+   "name": "Empire of Trebizond",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Empire of Trebizond 6008.1 empire_of_trebizond 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "ea7ae3621cd93e4d841b3a0d5583af0d5fbf83e2a71067676292d4b0589d6db3"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6008.1",
+    "point": [
+     33.83341828,
+     44.61395264
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_bohemia-2",
+   "series": "kingdom_of_bohemia",
+   "name": "Kingdom of Bohemia",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Kingdom of Bohemia 5981.2 kingdom_of_bohemia 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "b05a2aed19b6d81bb3a19b53893d5edf38fe472596702979fec47da1c0e566c3"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5981.2",
+    "point": [
+     20.34469306,
+     50.11296844
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-majapahit-0",
+   "series": "majapahit",
+   "name": "Majapahit",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Majapahit 6000.0 majapahit 1300–1300, keep only component. Atlas 1300.",
+   "rows": {
+    "1294..1343": "6f684d2c39b03029ad6f78659225b29a5b2ebc972619b3efad738e13200ef1d6"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6000.0",
+    "point": [
+     111.41747279,
+     -7.62171245
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-genoa-0",
+   "series": "genoa",
+   "name": "Republic of Genoa",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Republic of Genoa 5935.0 genoa 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1285..1304": "68a32a3affea8d8df00c33adbbfd04d9c67e7c4db57d50516d4af196b7521f21"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5935.0",
+    "point": [
+     26.02159469,
+     38.31920624
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-transfer-6041",
+   "series": "kingdom_of_majorca",
+   "name": "Kingdom of Majorca",
+   "years": [
+    1300,
+    1300
+   ],
+   "date": "2026-12-28",
+   "what": "Transfer Menorca, the complete part 6041.4, in 1300.",
+   "derive": {
+    "box": [
+     3.731102,
+     39.827635,
+     4.31245,
+     40.106447
+    ],
+    "row": {
+     "name": "Crown of Aragon",
+     "from": 1294,
+     "to": 1304
+    },
+    "rowSha": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Menorca",
+    "point": [
+     4.01591596,
+     39.99938774
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 963,
+    "maxAddKm2": 1022
+   },
+   "add": [
+    [
+     3.7411,
+     40.09645
+    ],
+    [
+     3.82683,
+     39.90233
+    ],
+    [
+     4.30245,
+     39.83764
+    ],
+    [
+     4.21512,
+     40.09645
+    ]
+   ],
+   "addKm2": 992.2,
+   "rows": {
+    "1279..1304": "7cf33b86645685ad93980849154ea8ec25068371aa41bd0b8477ddf32503edb1"
+   },
+   "pins": {}
+  },
+  {
+   "id": "audit-1300-transfer-5935",
+   "series": "byzantium",
+   "name": "Byzantine Empire",
+   "years": [
+    1300,
+    1300
+   ],
+   "date": "2026-12-28",
+   "what": "Transfer Chios, the complete part 5935.0, in 1300.",
+   "derive": {
+    "box": [
+     25.810757,
+     38.147841,
+     26.227344,
+     38.684274
+    ],
+    "row": {
+     "name": "Republic of Genoa",
+     "from": 1285,
+     "to": 1304
+    },
+    "rowSha": "68a32a3affea8d8df00c33adbbfd04d9c67e7c4db57d50516d4af196b7521f21"
+   },
+   "over": [],
+   "check": {
+    "name": "Chios",
+    "point": [
+     26.02159469,
+     38.31920624
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 1308,
+    "maxAddKm2": 1388
+   },
+   "add": [
+    [
+     25.82076,
+     38.48057
+    ],
+    [
+     25.89914,
+     38.48057
+    ],
+    [
+     25.87641,
+     38.15784
+    ],
+    [
+     26.11119,
+     38.15784
+    ],
+    [
+     26.21734,
+     38.54513
+    ],
+    [
+     25.99143,
+     38.67427
+    ],
+    [
+     25.91298,
+     38.67427
+    ]
+   ],
+   "addKm2": 1346.9,
+   "rows": {
+    "1294..1304": "c3f72f702b702bff0099f934df867b2bd5260d68e20256f95347cf90bcf28fbe"
+   },
+   "pins": {}
   }
  ]
 }
