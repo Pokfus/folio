@@ -192,6 +192,46 @@
    "name": "Bombaim",
    "qid": "Q1156",
    "evidence": "Correia recorded Bombaim after 1512. The Portuguese period begins with the treaty of 1534 and ends at the 1661 transfer. Wikidata Q1156 identifies the city. Wikidata SPARQL (CC0) and English Wikipedia contributors, https://en.wikipedia.org/wiki/Mumbai (CC BY-SA 4.0, checked 2026-12-26)."
+  },
+  {
+   "id": "city:1159151595",
+   "from": 1199,
+   "to": 1201,
+   "name": "Zhongdu",
+   "qid": "Q956",
+   "evidence": "History_of_Beijing paragraph 35, Zhongdu for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393573036 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+  },
+  {
+   "id": "city:1159151387",
+   "from": 1199,
+   "to": 1201,
+   "name": "Lin’an",
+   "qid": "Q4970",
+   "evidence": "Hangzhou paragraph 12, Lin’an for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393055524 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+  },
+  {
+   "id": "city:1159151251",
+   "from": 1199,
+   "to": 1201,
+   "name": "Thăng Long",
+   "qid": "Q1858",
+   "evidence": "Hanoi paragraph 2, Thăng Long for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393678179 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+  },
+  {
+   "id": "city:1159146377",
+   "from": 1199,
+   "to": 1201,
+   "name": "Trebizond",
+   "qid": "Q45301",
+   "evidence": "Trabzon paragraph 1, Trebizond for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393670942 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+  },
+  {
+   "id": "pl:q471765",
+   "from": 1256,
+   "to": 1263,
+   "name": "Kaiping",
+   "qid": "Q471765",
+   "evidence": "Shangdu paragraph 3, Kaiping for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1383773379 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
   }
  ]
 }
