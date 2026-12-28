@@ -35,15 +35,15 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2338", released: "2026-12-28T00:11Z" };
+window.FOLIO_VERSION = { v: "1.2339", released: "2026-12-28T00:13Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-28",
     t: "Dates in the glossary",
     items: [
-      "Added five <b>Glossary</b> periods and corrected photograph licences on those entries and two Ancient Rome cards.",
-      "Refined four ship dates in the <b>Glossary</b> and one World War II card, added sources and corrected a caption.",
+      "Revised 14 <b>Glossary</b> entries with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
+      "Refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
     ],
   },
   {

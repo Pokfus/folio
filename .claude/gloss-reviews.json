@@ -1820,10 +1820,10 @@
     "issues": []
   },
   "Chert": {
-    "reviewedOn": "2026-12-25",
-    "digest": "b87c9ddfd0d631b25fb6",
+    "reviewedOn": "2026-12-28",
+    "digest": "255c8c83c97f30f76a35",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -1841,15 +1841,35 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Namen et al. compare indentation fracture resistance, not an absolute ranking of stones. Read the geology description and checked wh-102 and wh-159. Retired the gun-flint aside. Jstuby identifies dark bands in limestone, not a solid outcrop of chert. Rock type, no Atlas or date.",
+    "notes": "Read King on quartz, nodules, inclusions, colouring and fracture and checked Britannica on quartz and carbon. The generalisation in the abstract of Namen et al. obscures different values in §4.1 and fig. 5. Described the Vickers test and removed the unqualified comparison. The rock has no single age. Confirmed Jstuby’s public-domain photograph, dark bands in limestone, pencil and Everett Bypass on US 30. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "b87c9ddfd0d631b25fb6",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Namen et al. compare indentation fracture resistance, not an absolute ranking of stones. Read the geology description and checked wh-102 and wh-159. Retired the gun-flint aside. Jstuby identifies dark bands in limestone, not a solid outcrop of chert. Rock type, no Atlas or date.",
+        "issues": []
+      }
+    ]
   },
   "Diadem": {
     "reviewedOn": "2026-12-25",
@@ -2082,10 +2102,10 @@
     "issues": []
   },
   "Amphora": {
-    "reviewedOn": "2026-12-25",
-    "digest": "2c9eaaa806f25923fa8e",
+    "reviewedOn": "2026-12-28",
+    "digest": "c0f81bd6d3490b05add2",
     "cardDigest": "09a3baa11a5609697cd4",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "ok",
@@ -2098,20 +2118,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "improved",
     "cards": "ok",
     "related": "ok",
-    "notes": "Smith for the handles, Tyers on form, fabric and origin, Franconi et al. on changing supplies in Germania. Compared rm-849 and gr-324. Getty 93.AE.55 is a prize vessel rather than a shipping container. No map for a jar type. Smith works over HTTP only here.",
+    "notes": "Smith pp. 90–91 on the handles and etymology. Read Tyers §§1.1–1.3 on identification, contents, fabric and form and Franconi et al. on the Rhine frontier. The British survey dates a regional sample. Kept the broader period for the vessel. Compared rm-849 and verified the Getty CC0 prize amphora, 93.AE.55, Athena, lid and 363–362 BCE. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "2c9eaaa806f25923fa8e",
+        "cardDigest": "09a3baa11a5609697cd4",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Smith for the handles, Tyers on form, fabric and origin, Franconi et al. on changing supplies in Germania. Compared rm-849 and gr-324. Getty 93.AE.55 is a prize vessel rather than a shipping container. No map for a jar type. Smith works over HTTP only here.",
+        "issues": []
+      }
+    ]
   },
   "Antikythera_mechanism": {
     "reviewedOn": "2026-12-25",
@@ -2139,10 +2179,10 @@
     "issues": []
   },
   "Aquila_(Roman)": {
-    "reviewedOn": "2026-12-25",
-    "digest": "4dbc0d5165d1df68d794",
+    "reviewedOn": "2026-12-28",
+    "digest": "7a2224194c48b21ad2d0",
     "cardDigest": "18868997ca44d9e01131",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -2155,20 +2195,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Yates and Pliny for the reform, Dio for a particular description, Grout for LEG VI. Compared rm-664. Preserved lower-case matching to avoid the constellation. The Santi Apostoli relief shows an eagle in a wreath, not an identifiable military standard. CNG Crawford 544/15 is LEG III, Grout illustrates LEG VI. No single site.",
+    "notes": "Pliny 10.5 credits the second consulship of Marius with the change. Yates dates it to 104 BCE. The heading identifies the reform as a report, without implying the first use of an eagle. Compared rm-664. Read Dio 40.18 on the spike and Grout on LEG VI. The CNG image is Crawford 544/15, LEG III, CC BY-SA 3.0. Kept the lower-case alias distinct from the constellation. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "4dbc0d5165d1df68d794",
+        "cardDigest": "18868997ca44d9e01131",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Yates and Pliny for the reform, Dio for a particular description, Grout for LEG VI. Compared rm-664. Preserved lower-case matching to avoid the constellation. The Santi Apostoli relief shows an eagle in a wreath, not an identifiable military standard. CNG Crawford 544/15 is LEG III, Grout illustrates LEG VI. No single site.",
+        "issues": []
+      }
+    ]
   },
   "As_(Roman_coin)": {
     "reviewedOn": "2026-12-25",
@@ -2248,10 +2308,10 @@
     ]
   },
   "Caligae": {
-    "reviewedOn": "2026-12-25",
-    "digest": "e525c66826ee58cc6bb4",
+    "reviewedOn": "2026-12-28",
+    "digest": "1bfd0f1f0a0b8d79ece3",
     "cardDigest": "af9ab36e81230468ab31",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "ok",
@@ -2264,26 +2324,46 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Checked Boettinger p. 10 on construction, Yates on rank, Josephus 6.1.8 on Julian and Suetonius with Jackson note 18 on the nickname. Compared rm-662 and Caligula. Prioryman identifies the surviving boot from Qasr Ibrim. Footwear, not a location.",
+    "notes": "Yates pp. 233–34 cites Cicero on Pompey and identifies the ranks. Read Boettinger p. 10 and note 27 on open toes, lacing, nails and gradual replacement. Compared Suetonius 9, Tacitus 1.41 note 18 and Josephus 6.1.8 on Julian with rm-662. The period describes documented use. Prioryman identifies the boot at Qasr Ibrim in the first century BCE or CE and offers CC BY-SA 4.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "e525c66826ee58cc6bb4",
+        "cardDigest": "af9ab36e81230468ab31",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Boettinger p. 10 on construction, Yates on rank, Josephus 6.1.8 on Julian and Suetonius with Jackson note 18 on the nickname. Compared rm-662 and Caligula. Prioryman identifies the surviving boot from Qasr Ibrim. Footwear, not a location.",
+        "issues": []
+      }
+    ]
   },
   "Caravel": {
-    "reviewedOn": "2026-12-25",
-    "digest": "f330efe0b9e4c0d5707b",
+    "reviewedOn": "2026-12-28",
+    "digest": "7a38afab42f61f0894d1",
     "cardDigest": "034ced6e02229ca19ff2",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -2301,15 +2381,35 @@
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Domingues distinguishes the word in 1255 from the exploration vessels and later mixed rig. The Mariners’ Museum confirms the sail shape. Compared wh-658 and Rodrigo de Triana. The old date was too restrictive for the term. Lacobrigo’s view shows a modern vessel at Lagos. No route represents a class of ships.",
+    "notes": "Domingues distinguishes the word in 1255, the African voyages and the late fifteenth-century mixed rig. Kept the attestation on wh-658 separate from the development of the exploration vessel. Read the museum on triangular sails and Cartwright on tacking. Verified Lacobrigo’s 2008 view at Lagos and CC BY-SA 3.0. Barlavento independently identifies Boa Esperança as a replica. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "f330efe0b9e4c0d5707b",
+        "cardDigest": "034ced6e02229ca19ff2",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Domingues distinguishes the word in 1255 from the exploration vessels and later mixed rig. The Mariners’ Museum confirms the sail shape. Compared wh-658 and Rodrigo de Triana. The old date was too restrictive for the term. Lacobrigo’s view shows a modern vessel at Lagos. No route represents a class of ships.",
+        "issues": []
+      }
+    ]
   },
   "Cassiopeia_(constellation)": {
     "reviewedOn": "2026-12-25",

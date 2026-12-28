@@ -24996,7 +24996,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aryballos": "Distinctive Corinthian form by the 8th century BCE",
 "Bulla_(amulet)": "Roman Republic and Empire",
 "Hydria": "Kalpis form by the late 6th century BCE",
-"Tunic": "Roman dress in the late Republic and Empire"
+"Tunic": "Roman dress in the late Republic and Empire",
+"Amphora": "Greek and Roman antiquity",
+"Aquila_(Roman)": "Reform attributed to Marius in 104 BCE",
+"Caligae": "Attested in the 1st century BCE and 1st century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
