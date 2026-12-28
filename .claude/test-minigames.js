@@ -433,6 +433,10 @@ function crosswordForPage(cells) {
       docW: document.documentElement.scrollWidth, winW: innerWidth,
     }));
     const titles = home.tiles.map((t) => t.title);
+    check("[home] unplayed games including What share? have white titles", await page.evaluate(() =>
+      [...document.querySelectorAll(".game-tile .gt-title")].every((t) => getComputedStyle(t).color === "rgb(255, 255, 255)")));
+    check("[home] a locked chest follows the daily games goal",
+      await page.isVisible(".games-count #gamesChest:disabled .lock-svg") && await page.isVisible("#gamesChest .chest-svg"));
     NEW_GAMES.forEach((g) => check("[home] a tile for " + g.title, titles.indexOf(g.title) >= 0, titles.join(" | ")));
     check("[home] the sweep names every game on the grid",
       home.tiles.length === r.daily.length && home.tiles.every((t) => r.daily.indexOf(t.id.replace(/^g-/, "")) >= 0),
@@ -460,6 +464,7 @@ function crosswordForPage(cells) {
       });
       await p2.goto(base, { waitUntil: "load" });
       await p2.waitForTimeout(1400);
+      check("[home] the chest stays locked after some games are finished", await p2.isVisible("#gamesChest:disabled .lock-svg"));
       const st = await p2.evaluate(() => {
         const read = (id) => {
           const el = document.getElementById(id); if (!el) return null;
@@ -850,8 +855,18 @@ function crosswordForPage(cells) {
       ready: !!document.querySelector("#chestSlot #cbOpen")
     }));
     check("[dormant] completing the active games unlocks the daily chest", sw.played === r.daily.length && sw.ready, JSON.stringify(sw));
-    await page.click("#cbOpen");
-    check("[dormant] the banner claims the play reward", await page.evaluate(() => !!JSON.parse(localStorage.folio_v1).playChest));
+    check("[home] finishing every game removes the padlock and enables the chest",
+      await page.isVisible(".games-count #gamesChest:enabled .chest-svg") && !await page.$("#gamesChest .lock-svg"));
+    for (const button of ["#gamesChest", "#cbOpen"]) {
+      if (button === "#cbOpen") await page.reload();   // the init script restores the same four finishes
+      await page.click(button);
+      await page.waitForSelector("#chestBtn");
+      check("[home] " + button + " claims one daily chest and disables the icon", await page.evaluate(() => {
+        const state = JSON.parse(localStorage.folio_v1);
+        return state.playChest && state.chestSrc.play === 1 && !!document.querySelector("#gamesChest.claimed:disabled")
+          && !document.querySelector("#gamesChest .lock-svg");
+      }));
+    }
     await ctx.close();
   }
 

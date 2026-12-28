@@ -12418,9 +12418,14 @@ body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:var(--spark-green
 body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:var(--spark-tile-blue);}
 body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:var(--spark-red);}
 body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:var(--spark-yellow); --symbol:#855000;}
-body[data-theme="spark"] .games-sec button.game-tile.g-pie:not(.done) .gt-title{color:#192C4A;}
 #welcome-games{border:0; background:none; padding:8px 0; cursor:pointer;}
 .games-count,.daily-complete{font-size:calc(13px * var(--fs)); color:var(--ink-soft);}
+.games-count{display:inline-flex; align-items:center; gap:6px;}
+.games-count .sweep-chest{flex:none;}
+@media (max-width:380px){
+  .games-sec .games-top{column-gap:8px;}
+  .games-count{font-size:calc(12px * var(--fs)); letter-spacing:-.01em;}
+}
 .daily-links{display:flex; align-items:center; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:12px;}
 .daily-links a,.daily-next{text-decoration:none;}
 .daily-stat{padding:12px 16px; border-radius:12px; background:var(--paper-2); font-size:calc(15px * var(--fs));}

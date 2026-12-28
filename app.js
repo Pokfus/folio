@@ -31401,8 +31401,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<button type="button" class="btn gn-go" data-guestgo>Sign in or create an account</button></div>';
   }
   document.addEventListener("click", (e) => { if (e.target && e.target.closest && e.target.closest("[data-guestgo]")) route("account"); });
+  function gamesProgressHTML() {
+    const finished = gamesPlayedTodayCount(S), locked = finished < DAILY_GAMES.length;
+    const ready = playChestReady();
+    const note = locked ? "Finish all for a chest" : ready ? "Daily chest earned" : "Daily chest claimed";
+    const label = locked ? "Locked until you finish all daily games" : ready ? "Open daily chest" : "Daily chest claimed";
+    return `<span class="games-count">
+      <span>${finished} of ${DAILY_GAMES.length} finished · ${note}</span>
+      <button type="button" class="sweep-chest${locked ? "" : ready ? " ready" : " claimed"}" id="gamesChest"
+        title="${label}" aria-label="${label}"${ready ? "" : " disabled"}>${chestSVG()}${locked ? LOCK_SVG : ""}</button>
+    </span>`;
+  }
   function chestBannerHTML() {
-    // Spark offers the daily games reward here. It enters the balance only on a press.
+    // The banner and the icon beside Daily games share one reward. It enters the balance only on a press.
     const n = bannerChestCount() + (playChestReady() ? 1 : 0);
     if (!n) return "";
     return '<div class="chest-banner" id="chestBanner">' +
@@ -31640,13 +31651,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (sc) { sc.innerHTML = showcaseHTML(S, true); wireReliquary(sc, S, true); }
   }
   function wireChestBanner(host) {
-    const b = host && host.querySelector("#cbOpen");
-    if (b) b.addEventListener("click", () => {
+    host?.querySelectorAll("#cbOpen, #gamesChest.ready").forEach((b) => b.addEventListener("click", () => {
       if (claimPlayChest()) {
         renderInPlace();
         openChestPop({ src: "play" });
-      } else openChestPop();
-    });
+      } else if (b.id === "cbOpen") openChestPop();
+    }));
   }
   /* one delegated listener per rendered container — the tiles are rebuilt whenever a pin changes.
      `prog` and `own` are what the "See all" button opens the collection FOR: a friend's showcase must
@@ -35862,7 +35872,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const chestSlot = `<div id="chestSlot">${chestBannerHTML()}</div>`;
     const gamesSection = `<section class="games-sec">
       <div class="games-top"><h2 class="games-head" tabindex="-1">Daily games</h2>
-        <span class="games-count">${gamesPlayedTodayCount(S)} of ${DAILY_GAMES.length} finished · ${allGamesPlayedToday(S) ? "Daily chest earned" : "Finish all for a chest"}</span>
+        ${gamesProgressHTML()}
       </div>
       ${gameGrid}
       ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
