@@ -302,6 +302,12 @@
       ],
       "rowsAt": [
         [
+          1200,
+          1200,
+          1200,
+          "Angevin Empire"
+        ],
+        [
           1300,
           1300,
           1300,
@@ -741,6 +747,10 @@
       "label": "Seljuk Empire",
       "cliopatria": [
         "Great Seljuk Empire"
+      ],
+      "exceptYears": [
+        1194,
+        1201
       ]
     },
     "mamluk_egypt": {
@@ -2250,6 +2260,12 @@
       "capitalFrom": "portuguese_empire",
       "rowsAt": [
         [
+          1199,
+          1201,
+          1199,
+          "Kingdom of Portugal"
+        ],
+        [
           1300,
           1300,
           1300,
@@ -2868,6 +2884,12 @@
         "Kingdom of Scotland"
       ],
       "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Kingdom of Alba"
+        ],
         [
           1300,
           1300,
@@ -3517,6 +3539,12 @@
       ],
       "rowsAt": [
         [
+          1199,
+          1201,
+          1199,
+          "Crown of Aragon"
+        ],
+        [
           1300,
           1300,
           1300,
@@ -3806,6 +3834,14 @@
       "years": [
         1300,
         1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Hoysala Kingdom"
+        ]
       ]
     },
     "kakatiya_dynasty": {
@@ -3816,6 +3852,14 @@
       "years": [
         1300,
         1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Kakatiya Dynasty"
+        ]
       ]
     },
     "seuna_dynasty": {
@@ -3826,6 +3870,14 @@
       "years": [
         1300,
         1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Yadava Dynasty"
+        ]
       ]
     },
     "eastern_ganga_dynasty": {
@@ -3836,6 +3888,282 @@
       "years": [
         1300,
         1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Eastern Ganga Kingdom"
+        ]
+      ]
+    },
+    "ayyubid_realms": {
+      "label": "Ayyubid realms",
+      "cliopatria": [
+        "Ayyubid Sultanate"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1201,
+          1202,
+          "Ayyubid Sultanate"
+        ]
+      ],
+      "borrowNote": "For 1200–01 the Atlas uses Cliopatria’s 1202 outline to approximate the Ayyubid family governments. It leaves out Mosul and Mardin, but also misses Mayyafariqin."
+    },
+    "kingdom_of_jerusalem": {
+      "label": "Kingdom of Jerusalem",
+      "cliopatria": [
+        "Kingdom of Jerusalem"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Kingdom of Jerusalem"
+        ]
+      ]
+    },
+    "principality_of_antioch": {
+      "label": "Principality of Antioch",
+      "cliopatria": [
+        "Principality of Antioch"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Principality of Antioch"
+        ]
+      ]
+    },
+    "county_of_tripoli": {
+      "label": "County of Tripoli",
+      "cliopatria": [
+        "County of Tripoli"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "County of Tripoli"
+        ]
+      ]
+    },
+    "sultanate_of_rum": {
+      "label": "Sultanate of Rum",
+      "cliopatria": [
+        "Sultanate of Rum"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Sultanate of Rum"
+        ]
+      ]
+    },
+    "kingdom_of_castile": {
+      "label": "Kingdom of Castile",
+      "cliopatria": [
+        "Kingdom of Castile"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1201,
+          1202,
+          "Kingdom of Castile"
+        ]
+      ],
+      "borrowNote": "For 1200–01 the Atlas uses Cliopatria’s 1202 outline to show the transfer of Vitoria and San Sebastián to Castile. The rest of the frontier is approximate."
+    },
+    "almohad_caliphate": {
+      "label": "Almohad Caliphate",
+      "cliopatria": [
+        "Almohad Caliphate"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Almohad Caliphate"
+        ]
+      ]
+    },
+    "holy_roman_empire": {
+      "label": "Holy Roman Empire",
+      "cliopatria": [
+        "Holy Roman Empire"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Holy Roman Empire"
+        ]
+      ]
+    },
+    "khwarazmian_empire": {
+      "label": "Khwarazmian Empire",
+      "cliopatria": [
+        "Khwarezmid Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Khwarezmid Dynasty"
+        ]
+      ]
+    },
+    "western_liao": {
+      "label": "Western Liao",
+      "cliopatria": [
+        "Kara-Khitans"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Kara-Khitans"
+        ]
+      ]
+    },
+    "ghurid_realms": {
+      "label": "Ghurid realms",
+      "cliopatria": [
+        "Ghurid Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Ghurid Dynasty"
+        ]
+      ]
+    },
+    "chaulukya_dynasty": {
+      "label": "Chaulukya Dynasty",
+      "cliopatria": [
+        "Chaulukya Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Chaulukya Dynasty"
+        ]
+      ]
+    },
+    "chandela_kingdom": {
+      "label": "Chandela Kingdom",
+      "cliopatria": [
+        "Chandela Kingdom"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Chandela Kingdom"
+        ]
+      ]
+    },
+    "paramara_dynasty": {
+      "label": "Paramara Dynasty",
+      "cliopatria": [
+        "Paramara Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Paramara Dynasty"
+        ]
+      ]
+    },
+    "sena_dynasty": {
+      "label": "Sena Dynasty",
+      "cliopatria": [
+        "Sena Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Sena Dynasty"
+        ]
+      ]
+    },
+    "western_xia": {
+      "label": "Western Xia",
+      "cliopatria": [
+        "Western Xia"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Western Xia"
+        ]
+      ]
+    },
+    "jurchen_jin": {
+      "label": "Jurchen Jin",
+      "cliopatria": [
+        "Great Jin"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Great Jin"
+        ]
+      ]
+    },
+    "kingdom_of_dali": {
+      "label": "Kingdom of Dali",
+      "cliopatria": [
+        "Kingdom of Dali"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Kingdom of Dali"
+        ]
+      ]
+    },
+    "takrur": {
+      "label": "Takrur",
+      "cliopatria": [
+        "Takrur"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Takrur"
+        ]
       ]
     }
   },
@@ -4629,12 +4957,14 @@
     },
     "wh-483": {
       "area": [
-        "seljuk"
+        "seljuk",
+        "sultanate_of_rum"
       ]
     },
     "wh-485": {
       "area": [
-        "mamluk_egypt"
+        "mamluk_egypt",
+        "ayyubid_realms"
       ]
     },
     "wh-504": {
@@ -4665,7 +4995,9 @@
     },
     "wh-528": {
       "area": [
-        "song"
+        "song",
+        "western_xia",
+        "jurchen_jin"
       ]
     },
     "wh-535": {
@@ -4735,7 +5067,8 @@
     },
     "wh-566": {
       "area": [
-        "ghana_empire"
+        "ghana_empire",
+        "takrur"
       ]
     },
     "wh-568": {
@@ -4772,7 +5105,8 @@
       "area": [
         "mongol",
         "ilkhanate",
-        "chagatai_khanate"
+        "chagatai_khanate",
+        "jurchen_jin"
       ]
     },
     "wh-598": {
@@ -5042,7 +5376,8 @@
         "hre_minor_states",
         "brandenburg_electorate",
         "kingdom_of_bohemia",
-        "electorate_of_saxony"
+        "electorate_of_saxony",
+        "holy_roman_empire"
       ]
     },
     "wh-757": {
@@ -6127,7 +6462,9 @@
       "area": [
         "emirate_of_granada",
         "crown_of_aragon",
-        "crown_of_castile"
+        "crown_of_castile",
+        "kingdom_of_castile",
+        "almohad_caliphate"
       ]
     },
     "ru-115": {
@@ -6419,6 +6756,451 @@
     "in-220": {
       "area": [
         "eastern_ganga_dynasty"
+      ]
+    },
+    "wh-484": {
+      "area": [
+        "ayyubid_realms",
+        "kingdom_of_jerusalem"
+      ]
+    },
+    "wh-507": {
+      "area": [
+        "kingdom_of_jerusalem",
+        "principality_of_antioch",
+        "county_of_tripoli"
+      ]
+    },
+    "wh-597": {
+      "area": [
+        "principality_of_antioch"
+      ]
+    },
+    "wh-468": {
+      "area": [
+        "kingdom_of_castile",
+        "almohad_caliphate"
+      ]
+    },
+    "wh-567": {
+      "area": [
+        "almohad_caliphate"
+      ]
+    },
+    "ru-092": {
+      "area": [
+        "khwarazmian_empire",
+        "western_xia"
+      ]
+    },
+    "wh-593": {
+      "area": [
+        "khwarazmian_empire",
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "wh-595": {
+      "area": [
+        "khwarazmian_empire",
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-411": {
+      "area": [
+        "western_liao"
+      ]
+    },
+    "cnh-412": {
+      "area": [
+        "western_liao"
+      ]
+    },
+    "in-214": {
+      "area": [
+        "ghurid_realms",
+        "chaulukya_dynasty",
+        "paramara_dynasty"
+      ]
+    },
+    "in-228": {
+      "area": [
+        "ghurid_realms"
+      ]
+    },
+    "in-229": {
+      "area": [
+        "ghurid_realms"
+      ]
+    },
+    "gin-009": {
+      "area": [
+        "chaulukya_dynasty"
+      ]
+    },
+    "in-209": {
+      "area": [
+        "chaulukya_dynasty"
+      ]
+    },
+    "in-215": {
+      "area": [
+        "chaulukya_dynasty"
+      ]
+    },
+    "in-210": {
+      "area": [
+        "chandela_kingdom"
+      ]
+    },
+    "in-211": {
+      "area": [
+        "chandela_kingdom",
+        "paramara_dynasty"
+      ]
+    },
+    "in-212": {
+      "area": [
+        "chandela_kingdom"
+      ]
+    },
+    "in-302": {
+      "area": [
+        "chandela_kingdom"
+      ]
+    },
+    "in-213": {
+      "area": [
+        "paramara_dynasty"
+      ]
+    },
+    "in-242": {
+      "area": [
+        "paramara_dynasty"
+      ]
+    },
+    "in-204": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-205": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-206": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-218": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-339": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-811": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "cnh-417": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-424": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-426": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-429": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-431": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-440": {
+      "area": [
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-465": {
+      "area": [
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-466": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-467": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-468": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-469": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-470": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-471": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-472": {
+      "area": [
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-493": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-414": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-415": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-419": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-420": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-421": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-425": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-427": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-434": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-435": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-436": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-442": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-443": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-445": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-446": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-447": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-448": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-450": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-451": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-452": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-453": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-454": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-456": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-461": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-462": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-473": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-474": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-475": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-476": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-477": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-478": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-479": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-480": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-481": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-482": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-484": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-487": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-488": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-492": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-499": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-511": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-881": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "ko-047": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "gc-836": {
+      "area": [
+        "kingdom_of_dali"
       ]
     }
   }
