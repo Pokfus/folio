@@ -1,0 +1,70 @@
+frame,id,year,place,ground,centre,direct,grouped,labelled,key
+city-1159151251-1397,city:1159151251,1397,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1398,city:1159151251,1398,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1399,city:1159151251,1399,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1400,city:1159151251,1400,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1401,city:1159151251,1401,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1402,city:1159151251,1402,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1406,city:1159151251,1406,Hanoi,pol:dai_viet,False,False,False,False,False
+city-1159151251-1407,city:1159151251,1407,Hanoi,pol:ming,False,False,False,False,False
+city-1159151523-1398,city:1159151523,1398,Seoul,,False,False,False,False,False
+city-1159151523-1399,city:1159151523,1399,Seoul,,False,False,False,False,False
+city-1159151523-1400,city:1159151523,1400,Seoul,,False,False,False,False,False
+city-1159151523-1401,city:1159151523,1401,Seoul,,False,False,False,False,False
+city-1159151523-1402,city:1159151523,1402,Seoul,,False,False,False,False,False
+city-1159151523-1405,city:1159151523,1405,Seoul,,False,False,False,False,False
+city-1159151595-1398,city:1159151595,1398,Beijing,pol:ming,False,False,False,False,False
+city-1159151595-1399,city:1159151595,1399,Beijing,pol:ming,False,False,False,False,False
+city-1159151595-1400,city:1159151595,1400,Beijing,pol:ming,False,False,False,False,False
+city-1159151595-1401,city:1159151595,1401,Beijing,pol:ming,False,False,False,False,False
+city-1159151595-1402,city:1159151595,1402,Beijing,pol:ming,False,False,False,False,False
+city-1159151595-1403,city:1159151595,1403,Beijing,pol:ming,False,False,False,False,False
+pl-q1031547-1399,pl:q1031547,1399,Marine Corps Air Station Futenma,,False,True,False,True,True
+pl-q1031547-1400,pl:q1031547,1400,Marine Corps Air Station Futenma,,False,True,False,True,True
+pl-q1031547-1401,pl:q1031547,1401,Marine Corps Air Station Futenma,,False,True,False,True,True
+pl-q1031547-1944,pl:q1031547,1944,Marine Corps Air Station Futenma,pol:japan,False,True,False,True,True
+pl-q1031547-1945,pl:q1031547,1945,Marine Corps Air Station Futenma,,False,True,False,True,True
+pl-q137975214-1399,pl:q137975214,1399,"Euston, London",pol:england,False,False,True,False,False
+pl-q137975214-1400,pl:q137975214,1400,"Euston, London",pol:england,False,False,True,False,False
+pl-q137975214-1401,pl:q137975214,1401,"Euston, London",pol:england,False,False,True,False,False
+pl-q137975214-1836,pl:q137975214,1836,"Euston, London",,False,False,True,False,False
+pl-q137975214-1837,pl:q137975214,1837,"Euston, London",,False,False,True,False,False
+pl-q17487868-1399,pl:q17487868,1399,Dolores Hidalgo,,False,True,False,True,True
+pl-q17487868-1400,pl:q17487868,1400,Dolores Hidalgo,,False,True,False,True,True
+pl-q17487868-1401,pl:q17487868,1401,Dolores Hidalgo,,False,True,False,True,True
+pl-q17487868-1567,pl:q17487868,1567,Dolores Hidalgo,pol:spanish_empire,False,True,False,True,True
+pl-q17487868-1568,pl:q17487868,1568,Dolores Hidalgo,pol:spanish_empire,False,True,False,True,True
+pl-q17487868-1609,pl:q17487868,1609,Dolores Hidalgo,pol:spanish_empire,False,True,False,True,True
+pl-q17487868-1610,pl:q17487868,1610,Dolores Hidalgo,pol:spanish_empire,False,True,False,True,True
+pl-q17487868-1709,pl:q17487868,1709,Dolores Hidalgo,pol:spanish_empire,False,True,False,True,True
+pl-q17487868-1710,pl:q17487868,1710,Dolores Hidalgo,pol:spanish_empire,False,True,False,True,True
+pl-q233733-1398,pl:q233733,1398,Ferney-Voltaire,,False,True,False,True,True
+pl-q233733-1399,pl:q233733,1399,Ferney-Voltaire,,False,True,False,True,True
+pl-q233733-1400,pl:q233733,1400,Ferney-Voltaire,,False,True,False,True,True
+pl-q233733-1401,pl:q233733,1401,Ferney-Voltaire,,False,True,False,True,True
+pl-q233733-1402,pl:q233733,1402,Ferney-Voltaire,pol:savoy,False,True,False,True,True
+pl-q233733-1790,pl:q233733,1790,Ferney-Voltaire,,False,True,False,True,True
+pl-q233733-1791,pl:q233733,1791,Ferney-Voltaire,,False,True,False,True,True
+pl-q2591805-1391,pl:q2591805,1391,Kumemura,,False,False,False,False,False
+pl-q2591805-1392,pl:q2591805,1392,Kumemura,,False,False,False,False,False
+pl-q2591805-1393,pl:q2591805,1393,Kumemura,,False,True,False,True,True
+pl-q2591805-1399,pl:q2591805,1399,Kumemura,,False,True,False,True,True
+pl-q2591805-1400,pl:q2591805,1400,Kumemura,,False,True,False,True,True
+pl-q2591805-1401,pl:q2591805,1401,Kumemura,,False,True,False,True,True
+pl-q58675-1399,pl:q58675,1399,Chengde,pol:ming,False,True,False,True,True
+pl-q58675-1400,pl:q58675,1400,Chengde,pol:ming,False,True,False,True,True
+pl-q58675-1401,pl:q58675,1401,Chengde,pol:ming,False,True,False,True,True
+pl-q58675-1702,pl:q58675,1702,Chengde,pol:qing,False,True,False,True,True
+pl-q58675-1703,pl:q58675,1703,Chengde,pol:qing,False,True,False,True,True
+pl-q6192085-1367,pl:q6192085,1367,Ji (Beijing),pol:yuan,False,True,False,True,True
+pl-q6192085-1368,pl:q6192085,1368,Ji (Beijing),pol:yuan,False,True,False,True,True
+pl-q6192085-1399,pl:q6192085,1399,Ji (Beijing),pol:ming,False,True,False,True,True
+pl-q6192085-1400,pl:q6192085,1400,Ji (Beijing),pol:ming,False,True,False,True,True
+pl-q6192085-1401,pl:q6192085,1401,Ji (Beijing),pol:ming,False,True,False,True,True
+pl-q6192085-1402,pl:q6192085,1402,Ji (Beijing),pol:ming,False,True,False,True,True
+pl-q6192085-1403,pl:q6192085,1403,Ji (Beijing),pol:ming,False,True,False,True,True
+pl-q83973-1399,pl:q83973,1399,Tiananmen,pol:ming,False,True,False,False,True
+pl-q83973-1400,pl:q83973,1400,Tiananmen,pol:ming,False,True,False,False,True
+pl-q83973-1401,pl:q83973,1401,Tiananmen,pol:ming,False,True,False,False,True
+pl-q83973-1419,pl:q83973,1419,Tiananmen,pol:ming,False,False,True,False,False
+pl-q83973-1420,pl:q83973,1420,Tiananmen,pol:ming,False,False,True,False,False
