@@ -128,6 +128,11 @@ check("the packed index rejects dictionary collisions and unsafe template text",
   try { indexBuilder.render(index, []); } catch (e) { return /dictionary token|Unsafe polity/.test(e.message); }
   return false;
 }));
+// The last ordinary Byzantine face ends in 1467. Its source continues in
+// the nested face, so clipping at the ordinary span would silently lose it.
+check("the 1300 Chios correction preserves the later shared Lemnos steps",
+  ["contested:byzantium+genoa", ...Array(7).fill("nested:byzantium+genoa"), "contested:genoa+venice"].every((key, i) =>
+    map1700.entityAt(25.21525, 39.92425, 1467 + i).map((e) => e.id).join() === key));
 check("the Julian leap day moves the December cut-off to the 22nd",
   [[2, 28, "1400-03-08"], [2, 29, "1400-03-09"], [3, 1, "1400-03-10"],
     [12, 22, "1400-12-31"], [12, 23, "1401-01-01"], [12, 31, "1401-01-09"]].every(([m, d, iso]) => fromJulian(1400, m, d) === iso));
