@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2340 · ongoing.** 16,730 terms, 303 complete, 748 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2341 · ongoing.** 16,730 terms, 307 complete, 744 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Civic Crown (`Civic_Crown`) in object-001, followed by Crux and Curule seat. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Diadem (`Diadem`) in object-001, followed by Double star and Fabi. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -659,3 +659,9 @@ Inspected the 6,242 new source flags across the entire glossary and the single c
 * Local Atlas study 149/149, glossary Atlas windows 44/44, glossary page 38/38, glossary images 50/50, sources 77/77 and book glossary 17/17. The unit suite retained both known failures (50 passed). The fallback suite passed 33/34 on this branch and on unchanged main at `2283f72fa`. The worst main-thread task on the best load exceeded 150 ms in both environments (620 and 1,056 ms respectively). This reproduces the failure on main. Concurrent tests make the timings unsuitable for a performance comparison. No thresholds changed.
 
 **1.2340 · Main at `9733cf4aa`.** Combined the 28 December glossary release notes with the daily games and chest updates from #1258 and #1259. The register, reviews and next entry are unchanged from 1.2339.
+
+### Object reassessments after #1257
+
+[PR #1257](https://github.com/Pokfus/folio/pull/1257) merged at `bccada432`, with the same tree as `65b212c29`. Verified 1.2340, the 23 restored reviews, all 874 open reassessments and zero drift. PR #961 concerns Atlas rendering. Run [52193696362](https://github.com/Pokfus/folio/actions/runs/52193696362) passed the no-browser gate and failed the 802 × 637 frame check. The phone job and all seven browser shards were cancelled. The six-run comparison above still holds.
+
+**1.2341 · 307 complete, 744 in research, 194 blocked.** Civic Crown and Curule seat use the Roman Republic and Empire as periods. January 27 BCE dates the grant to Augustus. Denarius distinguishes regular issues from later use and the two silver standards under Nero. Crux has no heading date. The Commons description names two photographers and an image processor. Corrected both credits including astro-062, the only changed card. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 27 approvals restored, 870 reassessments open including 126 blocked.
