@@ -24631,7 +24631,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Deir_el-Medina_strikes": "c. 1156 BCE",
 "Papyrus_Harris_500": "c. 1295–1069 BCE",
 "Late_Ramesside_Letters": "c. 1099–1069 BCE",
-"Ostracon_BM_EA_5634": "c. 1240 BCE",
+"Ostracon_BM_EA_5634": "c. 1240 BCE · Year 40 of Ramesses II",
 "Younger_Memnon": "c. 1279–1213 BCE",
 "Temples_of_Wadi_es-Sebua": "c. 1279–1213 BCE",
 "Nauri_Decree": "c. 1290 BCE",
