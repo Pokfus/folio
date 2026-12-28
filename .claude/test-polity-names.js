@@ -45,6 +45,15 @@ check("no two dated names of one entity overlap", overlap === 0);
 const components = multi.filter((e) => !ROWS[e.id]);
 const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
 const expectedDefaults = [
+  // The new components introduce a second donor for these four states.
+  // Pin all of their pre-existing returns as well as the 1200 intervals.
+  ["pol:england", 936, 1017, "England"], ["pol:england", 1046, 1071, "England"],
+  ["pol:england", 1200, 1200, "England"], ["pol:england", 1210, 1652, "England"], ["pol:england", 1662, 1706, "England"],
+  ["pol:kingdom_of_sicily", 1199, 1201, "Kingdom of Sicily"], ["pol:kingdom_of_sicily", 1300, 1300, "Kingdom of Sicily"],
+  ["pol:kingdom_of_sicily", 1399, 1401, "Kingdom of Sicily"],
+  ["pol:lordship_of_ireland", 1200, 1200, "Lordship of Ireland"], ["pol:lordship_of_ireland", 1300, 1300, "Lordship of Ireland"],
+  ["pol:scotland", 1200, 1200, "Kingdom of Scotland"], ["pol:scotland", 1300, 1300, "Kingdom of Scotland"],
+  ["pol:scotland", 1399, 1401, "Kingdom of Scotland"],
   ["pol:pandya", 592, 921, "Pandya dynasty"], ["pol:pandya", 1300, 1300, "Pandya dynasty"],
   ["pol:lan_na", 1300, 1300, "Lan Na"],
   ["pol:lan_na", 1399, 1401, "Lan Na"],
