@@ -25042,9 +25042,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ames_room": "Designed by 11 May 1940",
 "Ancestor_bust": "New Kingdom examples, c. 1550–1069 BCE",
 "Ancient_Egyptian_beer": "Brewing evidence, 3764–3537 BCE",
-"Ancient_Egyptian_bread": "Attested by the 4th Dynasty",
+"Ancient_Egyptian_bread": "Fourth Dynasty evidence, c. 2613–2494 BCE",
 "Ancient_Egyptian_clothing": "Early garment, 3482–3102 BCE",
-"Ancient_Egyptian_furniture": "1st Dynasty beds, c. 3000 – 2890 BCE",
+"Ancient_Egyptian_furniture": "First Dynasty beds, c. 3000–2890 BCE",
 "Ancient_Egyptian_jewellery": "Badarian beads, c. 4400 – 3900 BCE",
 "Ancient_Egyptian_pottery": "Black-topped ware, c. 4400 – 3300 BCE",
 "Toga": "Civic dress by the 2nd century BCE"

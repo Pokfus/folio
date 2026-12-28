@@ -6022,8 +6022,8 @@
   },
   "Ancient_Egyptian_bread": {
     "reviewedOn": "2026-12-28",
-    "digest": "dec4c46b86eda92f6375",
-    "cardDigest": "a13c74b2154b16c6dfc1",
+    "digest": "1b8443977d6a32a00928",
+    "cardDigest": "10f4454e370369b4a1e7",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -6042,7 +6042,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Checked Samuel on actual loaves, AERA on rations, the settlement and paired pots, Bussmann on the Fourth Dynasty bakeries and RAWI on ingredients. Dated the attested practice by dynasty, without extending Giza across an entire period. The wider Old Kingdom convention through Dynasty 8 differs from the Ministry’s end at Dynasty 6. Identified the longer convention on eg-842, replaced the abstract-only citation and verified the pesu calculation. The Met’s CC0 photograph shows the much later foundation deposit 27.3.509. No single site or matching Wikipedia article for the food. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Checked Samuel on actual loaves, AERA on rations, the settlement and paired pots, Bussmann on the Fourth Dynasty bakeries and RAWI on ingredients. Dated the attested practice by dynasty, without extending Giza across an entire period. The wider Old Kingdom convention through Dynasty 8 differs from the Ministry’s end at Dynasty 6. Identified the longer convention on eg-842, replaced the abstract-only citation and verified the pesu calculation. The Met’s CC0 photograph shows the much later foundation deposit 27.3.509. No single site or matching Wikipedia article for the food. Checked the popup, sources, links and illustration on desktop and phone. Spelled out the dynasty so the term sorter cannot treat its ordinal as a year. Checked the Ministry’s Giza Plateau chronology for the Fourth Dynasty, c. 2613–2494 BCE. Rechecked the dynasty alongside the longer Old Kingdom period on eg-842.",
     "issues": [],
     "history": [
       {
@@ -6068,6 +6068,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Checked eg-842, Samuel’s examination of actual loaves and the Giza project on moulds and worker rations. Kept flavourings distinct from grit and chaff. Selected the CC0 New Kingdom specimen 27.3.509 rather than a generic harvest, with the joint reign from the Met record. Neither a Giza pin nor a general cuisine tile represents this food.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "dec4c46b86eda92f6375",
+        "cardDigest": "a13c74b2154b16c6dfc1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Checked Samuel on actual loaves, AERA on rations, the settlement and paired pots, Bussmann on the Fourth Dynasty bakeries and RAWI on ingredients. Dated the attested practice by dynasty, without extending Giza across an entire period. The wider Old Kingdom convention through Dynasty 8 differs from the Ministry’s end at Dynasty 6. Identified the longer convention on eg-842, replaced the abstract-only citation and verified the pesu calculation. The Met’s CC0 photograph shows the much later foundation deposit 27.3.509. No single site or matching Wikipedia article for the food. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]
@@ -6126,7 +6151,7 @@
   },
   "Ancient_Egyptian_furniture": {
     "reviewedOn": "2026-12-28",
-    "digest": "db069f6693713506c3e9",
+    "digest": "0a5d456fb03fa0a58b1b",
     "cardDigest": "b0278a30d7282c966d9b",
     "status": "complete",
     "action": "improved",
@@ -6146,7 +6171,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Anderson identifies four kinds of Tarkhan bed, Killen the earlier dynasty start and lattice stools. Kept the conventional First Dynasty range on eg-948 and explained the alternative. The model in Dee dates Aha’s accession, not the beds. Der Manuelian records an empty sarcophagus, so describe the furniture from the Giza tomb without assuming a burial. Checked the Sitamun chairs, Reniseneb and Kha measurements and conversions. Met 36.3.152 from outside the entrance to Hatnefer’s tomb retains its linen seat. Checked the CC0 image for both readers. Retained the aliases and no broad Wikipedia target or site pin for the whole tradition. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Anderson identifies four kinds of Tarkhan bed, Killen the earlier dynasty start and lattice stools. Kept the conventional First Dynasty range on eg-948 and explained the alternative. The model in Dee dates Aha’s accession, not the beds. Der Manuelian records an empty sarcophagus, so describe the furniture from the Giza tomb without assuming a burial. Checked the Sitamun chairs, Reniseneb and Kha measurements and conversions. Met 36.3.152 from outside the entrance to Hatnefer’s tomb retains its linen seat. Checked the CC0 image for both readers. Retained the aliases and no broad Wikipedia target or site pin for the whole tradition. Checked the popup, sources, links and illustration on desktop and phone. Spelled out the dynasty so the term sorter cannot treat its ordinal as a year. Rechecked the 3000 BCE sort year against the conventional chronology and the alternative start on eg-948.",
     "issues": [],
     "history": [
       {
@@ -6172,6 +6197,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Checked eg-948 against Anderson on the Tarkhan bed frames and Killen on lattice stools and reconstruction from gold sheathing. Hatnefer’s chair, Met 36.3.152, shows actual construction in the CC0 image. It is not from Hetepheres’ tomb. Kept the wider furnishing tradition separate from one site or a broad furniture article.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "db069f6693713506c3e9",
+        "cardDigest": "b0278a30d7282c966d9b",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Anderson identifies four kinds of Tarkhan bed, Killen the earlier dynasty start and lattice stools. Kept the conventional First Dynasty range on eg-948 and explained the alternative. The model in Dee dates Aha’s accession, not the beds. Der Manuelian records an empty sarcophagus, so describe the furniture from the Giza tomb without assuming a burial. Checked the Sitamun chairs, Reniseneb and Kha measurements and conversions. Met 36.3.152 from outside the entrance to Hatnefer’s tomb retains its linen seat. Checked the CC0 image for both readers. Retained the aliases and no broad Wikipedia target or site pin for the whole tradition. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]
