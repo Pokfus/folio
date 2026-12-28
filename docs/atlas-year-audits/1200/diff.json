@@ -1,0 +1,217 @@
+{
+ "status": "Investigation. Original installed. No approved change. After results pending.",
+ "baseline": "c9ff708301700e4d3d24aba0676f082703d48498",
+ "history": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
+ "protected_sha256": "579ea841581f4f1e1ae1f685d27634daa89ba10db1bf7fa809d56323904e959b",
+ "protected_files": 5692,
+ "years": {
+  "1199": {
+   "raw": {
+    "year": "1199",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "28",
+    "unlinked": "4",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "35",
+    "steps": "35",
+    "declared_members": "22"
+   },
+   "covered_controls": {
+    "original": 537,
+    "zero": 537,
+    "recommended": 814
+   },
+   "changed_old_owners": {
+    "pol:seljuk -> blank": 23
+   },
+   "limited": {
+    "variant": "recommended",
+    "year": "1199",
+    "linked": "42",
+    "unlinked": "22",
+    "nested": "1",
+    "disputed": "2",
+    "faces": "67",
+    "unique": "67",
+    "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   }
+  },
+  "1200": {
+   "raw": {
+    "year": "1200",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "28",
+    "unlinked": "4",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "35",
+    "steps": "35",
+    "declared_members": "22"
+   },
+   "covered_controls": {
+    "original": 537,
+    "zero": 537,
+    "recommended": 1225
+   },
+   "changed_old_owners": {
+    "pol:seljuk -> blank": 22,
+    "pol:seljuk -> pol:ghurid_realms": 1,
+    "pol:venice -> blank": 2,
+    "pol:venice -> pol:grand_principality_of_serbia": 1
+   },
+   "limited": {
+    "variant": "recommended",
+    "year": "1200",
+    "linked": "54",
+    "unlinked": "34",
+    "nested": "1",
+    "disputed": "2",
+    "faces": "91",
+    "unique": "91",
+    "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   }
+  },
+  "1201": {
+   "raw": {
+    "year": "1201",
+    "live": "141",
+    "starts": "0",
+    "ends": "57",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "28",
+    "unlinked": "4",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "35",
+    "steps": "35",
+    "declared_members": "22"
+   },
+   "covered_controls": {
+    "original": 537,
+    "zero": 537,
+    "recommended": 910
+   },
+   "changed_old_owners": {
+    "pol:seljuk -> blank": 23
+   },
+   "limited": {
+    "variant": "recommended",
+    "year": "1201",
+    "linked": "44",
+    "unlinked": "23",
+    "nested": "1",
+    "disputed": "2",
+    "faces": "70",
+    "unique": "70",
+    "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   }
+  }
+ },
+ "original": {
+  "expected": 1714,
+  "verified": 1714,
+  "cameras": 92,
+  "frames": {
+   "map": 818,
+   "full": 818,
+   "personal": 78
+  },
+  "box_pairs": 1054,
+  "text_rect_pairs": 0,
+  "clip": 0,
+  "centres": {
+   "polity": {
+    "own": 1947,
+    "water": 115,
+    "blank land": 146,
+    "other": 8
+   },
+   "seat": {
+    "water": 64,
+    "own": 441,
+    "blank land": 60,
+    "other": 11
+   }
+  },
+  "matched_year_pairs": 1316,
+  "nonzero_pixels": 1316,
+  "annual_changes": {
+   "live": 218,
+   "labels": 76,
+   "positions": 91,
+   "marks": 0,
+   "stack": 25,
+   "selection": 0
+  },
+  "reader_attempts": {
+   "interactions": 324,
+   "planclicks": 171,
+   "adjustedclicks": 12,
+   "finalclicks": 45
+  },
+  "title_attempts": 135,
+  "title_same_box": 135,
+  "registry_attempts": 109,
+  "hub_attempts": 95
+ },
+ "trial": {
+  "band": [
+   1179,
+   1227
+  ],
+  "no_WWII": true,
+  "identity_mismatches": 0,
+  "interval_entities": {
+   "same": 571,
+   "changed": 30,
+   "lost": 4,
+   "added": 126,
+   "renoded": 3
+  },
+  "prices": {
+   "conservative": {
+    "bytes": 487500,
+    "delta": 180564,
+    "projected_history": 12476004,
+    "index_projected": 61150,
+    "extended_projected": 56527
+   },
+   "recommended": {
+    "bytes": 518788,
+    "delta": 211852,
+    "projected_history": 12507292,
+    "index_projected": 61467,
+    "extended_projected": 56787
+   },
+   "zero": {
+    "bytes": 306936,
+    "delta": 0,
+    "projected_history": 12295440,
+    "index_projected": 58735,
+    "extended_projected": 54303
+   }
+  },
+  "transport_equivalent": {
+   "true": 268
+  }
+ },
+ "installed_after": null,
+ "paired_performance": null,
+ "CI": null
+}
