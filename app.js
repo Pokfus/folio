@@ -1480,6 +1480,7 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    Arita_ware: ["Saga_(city)"], "jp-403": ["Saga_(city)"], // The Saga domain ruled the kilns.
     "astro-057": ["Argo"], "astro-066": ["Argo"], // The former constellation Argo Navis.
     "astro-060": ["Plough"], // The seven stars of the Big Dipper.
     "art-009": ["Pyŏngjin", "Ivan_Pavlov"], // Engraved lines and the Moravian settlement.
@@ -2524,6 +2525,11 @@
     let t = glossDatesFlat((window.GLOSSARY_DATES && window.GLOSSARY_DATES[k]) || "").replace(/[‐‑‒–—―−]/g, "-");
     if (!t) return null;
     const ys = [];
+    // For headings that begin with an age, use the conventional BP baseline for sorting only.
+    // Read the range before the general year parser can mistake a thousands group for a CE year.
+    const age = /^\D*(\d[\d,]*)(?:\s*-\s*(\d[\d,]*))?\s+years ago\b/i.exec(t);
+    if (age) return 1950 - Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
+    t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
     t = t.replace(/(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, n, era) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
     t = t.replace(/\b(BCE|BC|CE|AD)\s*(\d{1,4})\b/gi, (m, era, n) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });

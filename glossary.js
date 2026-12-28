@@ -24157,7 +24157,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gyojeong_Dogam": "1209–1270",
 "Battle_of_Noryang": "1598",
 "Mimizuka": "1597",
-"Arita_ware": "17th century",
+"Arita_ware": "Production from the 1610s, traditionally dated to 1616",
 "Council_of_Five_Elders": "1598–1600",
 "Battle_of_Sekigahara": "1600",
 "Ikkoku_ichijō_rei": "1615",
@@ -25055,7 +25055,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_stone_vessels": "Attested by c. 4000 – 3800 BCE and into the Roman period",
 "Ancile": "Festival of Mars beginning on 1 March",
 "Androsphinx": "Attested in Egypt by the Fourth Dynasty (c. 2613 – 2494 BCE)",
-"Anthropoid_coffin": "Egyptian examples from the late Eleventh Dynasty (ending c. 1985 BCE or c. 1976 BCE)"
+"Anthropoid_coffin": "Egyptian examples from the late Eleventh Dynasty (ending c. 1985 BCE or c. 1976 BCE)",
+"Arrowhead": "Possible use in France by c. 54,000 years ago"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

@@ -126,6 +126,18 @@ await p.click('[data-atab="glossary"]');
 await p.locator(".gloss-row[data-gkey]").first().click();
 await p.waitForSelector("#adminGlossTitle",{timeout:60000});
 check("glossary tab opens a term editor", await p.isVisible("#adminGlossTitle"));
+// Isolate the editor's chronological sort from future revisions to the actual heading dates.
+const byDate=await p.evaluate(()=>{
+  const dates=window.GLOSSARY_DATES, saved=Object.keys(dates).slice(0,5), original=saved.map(k=>dates[k]);
+  const examples=["c. 780,000 – 33,500 years ago","c. 54,000 years ago","500 BCE","1610s, traditionally 1616","1612"];
+  const picker=document.querySelector("#adminGlossSort");
+  try {
+    saved.forEach((k,i)=>{dates[k]=examples[i];});
+    picker.value="date";picker.dispatchEvent(new Event("change",{bubbles:true}));
+    return [...document.querySelectorAll(".gloss-row[data-gkey]")].map(e=>saved.indexOf(e.dataset.gkey)).filter(i=>i>=0);
+  } finally { saved.forEach((k,i)=>{dates[k]=original[i];}); }
+});
+check("editor sorts ages, ranges and decades by their earliest date", byDate.join()==="0,1,2,3,4", byDate.join());
 
 /* 4) the DASHBOARD is the tab the editor opens on (Aug 2026, on request), and its content figures are
       derived from the shipped files — exact, instant, no network. The People panel needs the account

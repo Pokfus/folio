@@ -7530,10 +7530,10 @@
     ]
   },
   "Arsenic": {
-    "reviewedOn": "2026-12-26",
-    "digest": "771bbde710a1390c3dcb",
+    "reviewedOn": "2026-12-28",
+    "digest": "8f6717f3bc0379bb8fa6",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7542,7 +7542,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7551,15 +7551,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Used RSC for metallic appearance and ore names and WHO for the distinction between inorganic exposure and seafood. Verified realgar and the article. Added the CC BY-SA 3.0 Tomihahndorf photograph with Materialscientist credited for the derivative. Tested specimen visibility and endnotes in both readers. No unique geographical subject.",
+    "notes": "Compared RSC with WebElements for As, 33 and the brittle metallic form. Confirmed the ore names and native occurrence, USGS on release into groundwater and WHO on long exposure and seafood. No heading date or geographical pin for an element. Did not make the common word As an alias. Checked the dedicated article, realgar and relevant chemistry links. Matched the reflective specimen, original author and derivative creator to the migrated BY-SA 3.0 option. No paired card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "771bbde710a1390c3dcb",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Used RSC for metallic appearance and ore names and WHO for the distinction between inorganic exposure and seafood. Verified realgar and the article. Added the CC BY-SA 3.0 Tomihahndorf photograph with Materialscientist credited for the derivative. Tested specimen visibility and endnotes in both readers. No unique geographical subject.",
+        "issues": []
+      }
+    ]
   },
   "Basalt": {
     "reviewedOn": "2026-12-26",
@@ -9260,10 +9280,10 @@
     ]
   },
   "Arita_ware": {
-    "reviewedOn": "2026-12-26",
-    "digest": "90e8bf04c3a2c400baa3",
-    "cardDigest": "744fb9a22b74d200747a",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "f0482d4f3b8e4b2bb0cd",
+    "cardDigest": "cd5a3dc48ecbf3f6bb2d",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9272,25 +9292,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read the tourism agency history and Kyoto Women’s University account against jp-403. Separated the Arita kilns from the Imari shipping name and checked the seventeenth-century context. Verified the lobed river dish and LACMA public domain release. Tested notes and zoom at both widths. The entry denotes porcelain, not town coordinates.",
+    "notes": "Compared the kiln history and excavations with Willmann and the Japanese encyclopedia entries. Separated the 1610s from the 1616 tradition and 1637 consolidation. On jp-403 corrected the misplaced 1655 death date, preserved alternative quarry accounts and cited the annual 4 May observance. Retained the Imari search route and clarified its wider meaning. Kept the industry card and object classification. Checked the specific article and suppressed the city link where Saga means the domain on both surfaces. The current LACMA record credits Museum Associates for the photograph, so chose the Met’s CC0 photograph of plate 2002.447.40 for both readers. Verified the retained town coordinates against Japan’s Geospatial Information Authority (佐賀県西松浦郡有田町), labelled the card pin Arita and checked pan, zoom, relief and recentring. No historical boundary or glossary window for porcelain. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "90e8bf04c3a2c400baa3",
+        "cardDigest": "744fb9a22b74d200747a",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the tourism agency history and Kyoto Women’s University account against jp-403. Separated the Arita kilns from the Imari shipping name and checked the seventeenth-century context. Verified the lobed river dish and LACMA public domain release. Tested notes and zoom at both widths. The entry denotes porcelain, not town coordinates.",
+        "issues": []
+      }
+    ]
   },
   "Baijiu": {
     "reviewedOn": "2026-12-26",
@@ -10073,10 +10112,10 @@
     }
   },
   "Arrowhead": {
-    "reviewedOn": "2026-12-26",
-    "digest": "770e0bdb19e4a6977ad1",
+    "reviewedOn": "2026-12-28",
+    "digest": "7a8f1e500fd9a522edb6",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10085,24 +10124,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Langley et al. on the wear, mass and morphology of Fa-Hien Lena bone points with Bertin et al. on Spanish cane shafts and wooden tips. Kept the Sri Lankan interpretation distinct from the separate location investigation. Verified Descouens’s CC BY-SA 4.0 Toulouse chert specimen and arrow point aliases. Checked notes and enlargement in both readers. No findspot pin for a class.",
+    "notes": "Metz et al. distinguish the smallest Mandrin E points from the uncertain larger pieces. This is regional evidence, not an invention date. Read Langley et al. on the 48–34 ka calibrated phase and bone fractures, and Bertin et al. on CM-1139/532, CM-1140 and the much later CM-1141. No inference about the surveyed location of Fa-Hien Lena. Kept the three aliases and dedicated article. Verified the chert point from La Glène against the MHNT inventory in the file description and credited the photographer separately. No paired card or single place for the technology. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "770e0bdb19e4a6977ad1",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Langley et al. on the wear, mass and morphology of Fa-Hien Lena bone points with Bertin et al. on Spanish cane shafts and wooden tips. Kept the Sri Lankan interpretation distinct from the separate location investigation. Verified Descouens’s CC BY-SA 4.0 Toulouse chert specimen and arrow point aliases. Checked notes and enlargement in both readers. No findspot pin for a class.",
+        "issues": []
+      }
+    ]
   },
   "Birch_bark_manuscript": {
     "reviewedOn": "2026-12-26",
