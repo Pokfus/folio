@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2364 · ongoing.** 16,730 terms, 356 complete, 695 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2365 · ongoing.** 16,730 terms, 360 complete, 691 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with 4 Vesta (`4_Vesta`) in object-003, followed by ATP synthase and Achilles and Ajax Playing a Game. Abydos boats is already complete. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Adenosine triphosphate (`Adenosine_triphosphate`) in object-003, followed by Aegis, Aes grave and Ainu bark cloth. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -699,3 +699,5 @@ Inspected the 6,242 new source flags across the entire glossary and the single c
 Seven [new state windows](atlas-year-audits/1400/glossary.csv) join the existing terms to their historical selections. The lookup IDs, prose and dates are unchanged. The only change to the card paired with Gusuku is its Hokuzan link for Nakijin. It adds no single castle point. The date reassessment remains open. The previous card fingerprint is in the review history.
 
 **1.2364 · integration.** Merged main through `030c145ae` (#1263). Retained all seven Atlas windows, the Gusuku history and the glossary branch’s ww2-430 link. The 821 reassessments and the queue are unchanged. Run 52216292466 passed fast checks. The phone tint and 802 × 637 frame failures recurred, as did 17 of the 20 known browser failures. Two further failures affected the fallback water colour and opening a book in the Library.
+
+**1.2365 · 360 complete, 691 in research, 194 blocked.** Restored 4 Vesta, ATP synthase, Achilles and Ajax Playing a Game and Active site. Dated the discovery of Vesta to 29 March 1807 and replaced the disputed processed image with the mission mosaic PIA15678. Corrected the bacterial membrane and rotor on bio-164 and qualified the protein example on bio-082. Checked the game interpretations, the incision technique and the Vatican date of c. 540–530 BCE on art-089. Verified 15 works across the four popups and both era settings. Verified the entries on desktop and phone in both themes with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 80 approvals restored, 817 reassessments open including 126 blocked.
