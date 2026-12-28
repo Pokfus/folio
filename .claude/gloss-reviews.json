@@ -5401,7 +5401,7 @@
   "Papyrus": {
     "reviewedOn": "2026-12-28",
     "digest": "8c459e4ecb3740b9096f",
-    "cardDigest": "ff830e2184a8dc5ac892",
+    "cardDigest": "74903f69abe91519e55a",
     "status": "complete",
     "action": "improved",
     "description": "ok",
@@ -5420,7 +5420,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Rechecked wh-208. Retained the c. 2600 BCE approximation in Panegyres alongside Tallet’s more informative year after Khufu’s 13th census. Both belong to Merer’s logs. Confirmed the c. 2900 BCE blank roll heading, chronology pin, source rows, illustrations and links on desktop and phone in both themes.",
+    "notes": "Reconciled the wh-208 admin edit in 7a3cb064a. Kept the emphasis on paper and the existing metric and imperial pair for the sedge, so only 4 metres or 13 ft appears in the reader. The old 42-metre example is absent from the reassessed card. Rechecked both settings, images and citations on desktop and phone. No change to Hemaka, the Merer date or the glossary text.",
     "issues": [],
     "history": [
       {
@@ -5471,6 +5471,31 @@
         "cards": "improved",
         "related": "ok",
         "notes": "Kamrin supports the heading for Hemaka’s blank roll, distinct from first manufacture. Compared Rosado on the sedge and Taha on crossing the pith strips. Tallet pp. 149–61 places Merer’s logs late in Khufu’s reign, probably the year after census 13. Used this on wh-208 in place of a single absolute date for the first text. Checked Pliny 13.23–24 including the grades, Theophrastus 4.8, the Duke archive and Panegyres. Kept papyri, the material article, the plant and the roll distinct. Verified Ziarnek’s Halle flower heads and the modern demonstration by FrogUnderALilyPad, both BY-SA 4.0. No geographic window for a writing material. Checked the popup, sources, links and illustration on desktop and phone.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "8c459e4ecb3740b9096f",
+        "cardDigest": "ff830e2184a8dc5ac892",
+        "status": "complete",
+        "action": "improved",
+        "description": "ok",
+        "facts": "ok",
+        "citations": "ok",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "retained",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Rechecked wh-208. Retained the c. 2600 BCE approximation in Panegyres alongside Tallet’s more informative year after Khufu’s 13th census. Both belong to Merer’s logs. Confirmed the c. 2900 BCE blank roll heading, chronology pin, source rows, illustrations and links on desktop and phone in both themes.",
         "issues": []
       }
     ]
