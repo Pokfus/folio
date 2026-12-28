@@ -2131,7 +2131,7 @@
               <button class="btn mg-confirm" id="hfGo" type="submit">Guess</button>
             </form>
             <div class="mg-feedback" id="hfFb" role="status" aria-live="polite" hidden></div>
-            <div class="mg-acts"><button class="btn mg-next" id="hfNext" type="button" hidden></button></div>
+            <div class="mg-acts"><button class="btn block mg-next" id="hfNext" type="button" hidden></button></div>
           </div>
         </div>
         <div class="data-loading fi2-loading" id="hfLoading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five distances</strong></div>
@@ -2258,7 +2258,8 @@
       const raw = Math.abs(off) * 100, pct = raw < 20 ? Math.round(raw * 10) / 10 : Math.round(raw);   // a tenth near the edge, so 9.5 % never reads as the "10%" it beat
       const error = !ok && pct === 10 ? "just over 10% " + (off > 0 ? "high" : "low")
         : fmt(gKm) === fmt(r.km) ? "spot on" : (pct || "less than 0.1") + "% " + (off > 0 ? "over" : "under");
-      fbEl.innerHTML = "It is <b>" + esc(fmt(r.km)) + "</b>. You guessed <b class='hf-guess " + (ok ? "ok" : "no") + "'>" + esc(fmt(gKm)) + "</b> — " + error + ". " + (ok ? "Within 10% — round won!" : "Outside the margin — round lost.");
+      fbEl.innerHTML = "It is <b>" + esc(fmt(r.km)) + "</b>. You guessed <b class='hf-guess " + (ok ? "ok" : "no") + "'>" + esc(fmt(gKm)) + "</b> — " + error + "." +
+        (ok ? " Within 10% — round won!" : "<br>Outside the margin. Round lost.");
       const scale = Math.max(12500, gKm);
       fbEl.insertAdjacentHTML("beforeend", distanceBar("Actual", r.km, scale) + distanceBar("Guess", gKm, scale));
       fbEl.hidden = false; scoreEl.textContent = practice ? "" : won() + " won";
