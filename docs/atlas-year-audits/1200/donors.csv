@@ -1,0 +1,10 @@
+focal,alternate,name,lost_km2,gained_km2,xor_km2,lost,gained
+5129,5233,Kingdom of Castile,1867.1276312909818,13114.567417606644,14981.695048897625,[],"[""Vitoria-Gasteiz"",""San Sebastián"",""Logroño"",""Zarautz ES 59"",""Donostia / San Sebastián ES 59"",""Bilbao ES 59""]"
+4858,5244,Kingdom of Navarre,12261.999332450509,76.29137253954376,12338.290704990051,"[""Vitoria-Gasteiz"",""San Sebastián"",""Logroño"",""Zarautz ES 59"",""Donostia / San Sebastián ES 59"",""Bilbao ES 59""]",[]
+5185,5241,Ayyubid Sultanate,216753.9131349732,277.7757734278517,217031.68890840106,"[""Mosul (IQ)"",""Mardin (TR)"",""Silvan, Turkey"",""Tikrit"",""Sinjar"",""Diyarbakır"",""Erbil"",""Ahlat"",""Van, Turkey"",""wh-484 Saladin"",""Hasankeyf"",""Van TR 65""]",[]
+5200,5206,Angevin Empire,339.6042465280972,3281.1840888989564,3620.7883354270534,[],"[""Limerick (IE)""]"
+5186,5236,Ghurid Dynasty,639333.2231902517,664959.070650458,1304292.2938407096,"[""Yazd (IR)"",""Kerman (IR)"",""Nishapur"",""Tus, Iran"",""Minab"",""Bandar Abbas IR 11""]","[""Kannauj (IN)"",""Jaunpur (IN)"",""Jaisalmer (IN)"",""Agra (IN)"",""Thatta (PK)"",""Ranthambore Fort"",""Uch"",""Ajmer"",""Varanasi"",""Bihar Sharif"",""Nalanda mahavihara"",""wh-551 Islam in India"",""in-209 Chahamanas of Shakambhari"",""in-210 Prithviraj Chauhan"",""in-385 Marwar"",""in-788 Varanasi"",""in-811 Odantapuri"",""in-832 Moinuddin Chishti"",""components 5184.0"",""components 5187.0"",""components 5202.0"",""Ajmer IN 24""]"
+5106,5303,Republic of Venice,4.835451181128825e-13,9968.408928098213,9968.408928098213,[],"[""Staryi Krym (UA)"",""gr-012 Malia"",""gr-030 Horns of consecration"",""gr-034 Larnax"",""gr-053 Postpalatial Crete"",""components 5181.0"",""components 5181.13"",""components 5195.0""]"
+5138,5220,Almohad Caliphate,709.7275580375785,19172.77974906757,19882.50730710515,[],[]
+5196,5213,Sultanate of Rum,567.1856063258133,61876.342814013085,62443.5284203389,[],"[""Erzurum (TR)"",""Kastamonu (TR)"",""components 5198.0""]"
+5199,5210,Second Bulgarian Empire,18224.71421985793,5400.516442765354,23625.230662623286,"[""Belgrade (RS)""]","[""Krusevac (RS)"",""components 5181.20""]"
