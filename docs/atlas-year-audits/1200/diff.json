@@ -1,5 +1,5 @@
 {
- "status": "Investigation. Original installed. No approved change. After results pending.",
+ "status": "All 18 recommendations approved and installed on work. Release 1.2369.",
  "baseline": "c9ff708301700e4d3d24aba0676f082703d48498",
  "history": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
  "protected_sha256": "579ea841581f4f1e1ae1f685d27634daa89ba10db1bf7fa809d56323904e959b",
@@ -41,6 +41,23 @@
     "faces": "67",
     "unique": "67",
     "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   },
+   "installed": {
+    "year": "1199",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "42",
+    "unlinked": "22",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "67",
+    "steps": "67",
+    "declared_members": "22"
    }
   },
   "1200": {
@@ -82,6 +99,23 @@
     "faces": "91",
     "unique": "91",
     "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   },
+   "installed": {
+    "year": "1200",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "54",
+    "unlinked": "34",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "91",
+    "steps": "91",
+    "declared_members": "22"
    }
   },
   "1201": {
@@ -120,6 +154,23 @@
     "faces": "70",
     "unique": "70",
     "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   },
+   "installed": {
+    "year": "1201",
+    "live": "141",
+    "starts": "0",
+    "ends": "57",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "44",
+    "unlinked": "23",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "70",
+    "steps": "70",
+    "declared_members": "22"
    }
   }
  },
@@ -211,7 +262,304 @@
    "true": 268
   }
  },
- "installed_after": null,
+ "installed_after": {
+  "release": "2026-12-28T22:39Z",
+  "history": "3735449cc088ad237108df799f67f51fa98c5ab6ed53f28b73ed129ac060a10b",
+  "bytes": {
+   "history": 12367268,
+   "combined_twins": 11099202,
+   "index": 56837,
+   "card_places": 109373,
+   "war": 2453696,
+   "wwii": 4783580
+  },
+  "unlinked_series": 287,
+  "links_added": 110,
+  "cards_affected": 93,
+  "intervals": 5483,
+  "all_changes_within": [
+   1194,
+   1201
+  ],
+  "band_matches": 426,
+  "preserved_older_point_years": 36777,
+  "prior_changes": 0,
+  "island_samples": 2925,
+  "island_disagreements": 0,
+  "screens": {
+   "all": {
+    "frames": 1742,
+    "pixel_change": 1408,
+    "pixels": 124220101,
+    "alive": 1394,
+    "visible": 1059,
+    "labels": 778,
+    "positions": 805,
+    "marks": 48,
+    "capitals": 20,
+    "members": 0,
+    "stack": 346,
+    "selection": 0,
+    "keys": 765,
+    "card": 0,
+    "study": 1742
+   },
+   "1199-map": {
+    "frames": 188,
+    "pixel_change": 128,
+    "pixels": 13446517,
+    "alive": 188,
+    "visible": 154,
+    "labels": 103,
+    "positions": 105,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 34,
+    "selection": 0,
+    "keys": 102,
+    "card": 0,
+    "study": 188
+   },
+   "1199-full": {
+    "frames": 188,
+    "pixel_change": 188,
+    "pixels": 12759402,
+    "alive": 188,
+    "visible": 154,
+    "labels": 100,
+    "positions": 103,
+    "marks": 9,
+    "capitals": 4,
+    "members": 0,
+    "stack": 34,
+    "selection": 0,
+    "keys": 97,
+    "card": 0,
+    "study": 188
+   },
+   "1199-personal": {
+    "frames": 26,
+    "pixel_change": 26,
+    "pixels": 743863,
+    "alive": 26,
+    "visible": 9,
+    "labels": 7,
+    "positions": 8,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 2,
+    "selection": 0,
+    "keys": 7,
+    "card": 0,
+    "study": 26
+   },
+   "1200-map": {
+    "frames": 188,
+    "pixel_change": 162,
+    "pixels": 29284464,
+    "alive": 188,
+    "visible": 168,
+    "labels": 139,
+    "positions": 141,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 86,
+    "selection": 0,
+    "keys": 139,
+    "card": 0,
+    "study": 188
+   },
+   "1200-full": {
+    "frames": 188,
+    "pixel_change": 188,
+    "pixels": 27692492,
+    "alive": 188,
+    "visible": 168,
+    "labels": 137,
+    "positions": 141,
+    "marks": 9,
+    "capitals": 4,
+    "members": 0,
+    "stack": 86,
+    "selection": 0,
+    "keys": 137,
+    "card": 0,
+    "study": 188
+   },
+   "1200-personal": {
+    "frames": 26,
+    "pixel_change": 26,
+    "pixels": 759988,
+    "alive": 26,
+    "visible": 9,
+    "labels": 7,
+    "positions": 13,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 2,
+    "selection": 0,
+    "keys": 7,
+    "card": 0,
+    "study": 26
+   },
+   "1201-map": {
+    "frames": 188,
+    "pixel_change": 150,
+    "pixels": 18287278,
+    "alive": 188,
+    "visible": 167,
+    "labels": 121,
+    "positions": 123,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 46,
+    "selection": 0,
+    "keys": 120,
+    "card": 0,
+    "study": 188
+   },
+   "1201-full": {
+    "frames": 188,
+    "pixel_change": 188,
+    "pixels": 17452327,
+    "alive": 188,
+    "visible": 167,
+    "labels": 116,
+    "positions": 120,
+    "marks": 9,
+    "capitals": 4,
+    "members": 0,
+    "stack": 46,
+    "selection": 0,
+    "keys": 113,
+    "card": 0,
+    "study": 188
+   },
+   "1201-personal": {
+    "frames": 26,
+    "pixel_change": 26,
+    "pixels": 743883,
+    "alive": 26,
+    "visible": 9,
+    "labels": 7,
+    "positions": 8,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 2,
+    "selection": 0,
+    "keys": 7,
+    "card": 0,
+    "study": 26
+   }
+  },
+  "reader": [
+   {
+    "cohort": "installed-1199-map",
+    "states": "64",
+    "neutral": "22",
+    "expect_tappable": "64",
+    "reported_tappable": "64",
+    "centre": "62",
+    "own_click": "63",
+    "any_click": "64"
+   },
+   {
+    "cohort": "installed-1199-full",
+    "states": "64",
+    "neutral": "22",
+    "expect_tappable": "64",
+    "reported_tappable": "64",
+    "centre": "59",
+    "own_click": "63",
+    "any_click": "64"
+   },
+   {
+    "cohort": "installed-1199-personal",
+    "states": "64",
+    "neutral": "22",
+    "expect_tappable": "7",
+    "reported_tappable": "7",
+    "centre": "7",
+    "own_click": "7",
+    "any_click": "7"
+   },
+   {
+    "cohort": "installed-1200-map",
+    "states": "88",
+    "neutral": "34",
+    "expect_tappable": "88",
+    "reported_tappable": "88",
+    "centre": "85",
+    "own_click": "87",
+    "any_click": "88"
+   },
+   {
+    "cohort": "installed-1200-full",
+    "states": "88",
+    "neutral": "34",
+    "expect_tappable": "88",
+    "reported_tappable": "88",
+    "centre": "78",
+    "own_click": "87",
+    "any_click": "88"
+   },
+   {
+    "cohort": "installed-1200-personal",
+    "states": "88",
+    "neutral": "34",
+    "expect_tappable": "7",
+    "reported_tappable": "7",
+    "centre": "7",
+    "own_click": "7",
+    "any_click": "7"
+   },
+   {
+    "cohort": "installed-1201-map",
+    "states": "67",
+    "neutral": "23",
+    "expect_tappable": "67",
+    "reported_tappable": "67",
+    "centre": "65",
+    "own_click": "66",
+    "any_click": "67"
+   },
+   {
+    "cohort": "installed-1201-full",
+    "states": "67",
+    "neutral": "23",
+    "expect_tappable": "67",
+    "reported_tappable": "67",
+    "centre": "62",
+    "own_click": "66",
+    "any_click": "67"
+   },
+   {
+    "cohort": "installed-1201-personal",
+    "states": "67",
+    "neutral": "23",
+    "expect_tappable": "7",
+    "reported_tappable": "7",
+    "centre": "7",
+    "own_click": "7",
+    "any_click": "7"
+   }
+  ],
+  "hub": {
+   "attempts": 111,
+   "settled_exact": 20,
+   "expected": 20
+  },
+  "protected_match": true
+ },
  "paired_performance": null,
- "CI": null
+ "CI": {
+  "base_run": 52362344222,
+  "distribution": "The accompanying atlas1200-ci.zip records the push SHA, run attempts, jobs, exceptions and assertion comparison. It is generated after the commit."
+ }
 }
