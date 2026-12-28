@@ -244,6 +244,10 @@ function staticChecks() {
     const said = String(l.note || "").replace(/<[^>]*>/g, "").trim(), drawn = [].concat(l.also || [], l.area || [], l.routes || []);
     ok(String(l.name || "").trim().length > 0 || (said.length > 20 && drawn.length > 0 && (l.also || []).every((a) => String(a.name || "").trim())),
       c.id + ": …and names the place it marks (or, with no one place, its several places and a legend note)", JSON.stringify({ name: l.name, note: said.slice(0, 60), drawn: drawn.length }));
+    if (!l.ask && l.also && l.also.length) {
+      ok(said || l.also.every((a) => /^(birth|death|capital|site)$/.test(a.role)),
+        c.id + ": additional places have roles or an explanatory map note");
+    }
   });
   ok(/o\.locator\s*=\s*c\.locator/.test(ser), "serializeCardData carries `locator` through");
   ok(/\.locator\s*=\s*p\.locator/.test(rev), "revertCard restores `locator`");
@@ -337,6 +341,8 @@ async function browserChecks(page) {
      are gone. The fit of all 51 states is swept through the real windows by test-atlas-windows.js section 6 (the engine's actual zoom and card-faces box, the drawn outline measured). */
   sect("4. the map is a map: it turns, it zooms, and it selects nothing");
   await study("geo-004");   // Rhode Island — the deepest ordinary zoom in the deck
+  const clue = await page.locator(".map-card").first().evaluate((h) => h.previousElementSibling.innerText);
+  ok(/shad.*state/i.test(clue) && !/Rhode Island/i.test(clue), "the caption above the question explains the shading without naming the state", clue);
   const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
   ok(v0.zoom > 20, "Rhode Island opens zoomed in on itself", Math.round(v0.zoom));
   ok(Math.abs(v0.lon + 71.5) < 1 && Math.abs(v0.lat - 41.6) < 1, "…and centred on it", v0.lon + " " + v0.lat);

@@ -2847,7 +2847,7 @@
   "Fabi_(currency)": {
     "reviewedOn": "2026-12-28",
     "digest": "a7760374f882b065c22f",
-    "cardDigest": "ff9695580de59b1b46ff",
+    "cardDigest": "cd8e2953ec481f1c3100",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -2866,7 +2866,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone. Follow-up on ww2-430. The 1943 price report specifically identifies Chungking. Labelled the city Chongqing and explained its role on the map, keeping the existing centre and scale. The standard migration resolved city:1159151327. Rechecked desktop and phone panning, zoom, relief and recentring. Linked rate talks to Romanus and Sunderland and Gauss rather than the price report.",
+    "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone. Follow-up on ww2-430. The 1943 price report specifically identifies Chungking. Labelled the city Chongqing and explained its role on the map, keeping the existing centre and scale. The standard migration resolved city:1159151327. Rechecked desktop and phone panning, zoom, relief and recentring. Linked rate talks to Romanus and Sunderland and Gauss rather than the price report. The ww2-430 caption combines the seat of government in Johnson’s telegram of 18 November 1937 (FRUS, vol. 3, no. 758) with the specific 1943 price report in Atcheson, no. 369. The mark is still Chongqing.",
     "issues": [],
     "history": [
       {
@@ -2917,6 +2917,31 @@
         "cards": "improved",
         "related": "ok",
         "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "a7760374f882b065c22f",
+        "cardDigest": "ff9695580de59b1b46ff",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "retained",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone. Follow-up on ww2-430. The 1943 price report specifically identifies Chungking. Labelled the city Chongqing and explained its role on the map, keeping the existing centre and scale. The standard migration resolved city:1159151327. Rechecked desktop and phone panning, zoom, relief and recentring. Linked rate talks to Romanus and Sunderland and Gauss rather than the price report.",
         "issues": []
       }
     ]
@@ -4566,7 +4591,7 @@
   "Boundary_Stelae_of_Akhenaten": {
     "reviewedOn": "2026-12-26",
     "digest": "d06f3a8ad755426ab185",
-    "cardDigest": "c2aae6e0e57e4d175f3f",
+    "cardDigest": "5fea26b072a528e70ac7",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -4593,7 +4618,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d06f3a8ad755426ab185",
+        "cardDigest": "c2aae6e0e57e4d175f3f",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked eg-303 and the pinned reign range against the local chronology. UCL gives a slightly different convention, about 1351–1334 BCE. Used the Amarna Project’s regnal years, distinguished the renewal from a third decree and allowed for undecorated L. Einsamer Schütze’s BY-SA 3.0 view shows U. These are multiple inscriptions on both sides of the Nile. A single city marker would misrepresent them.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Khafre_Enthroned": {
     "reviewedOn": "2026-12-28",
@@ -5012,7 +5071,7 @@
   "Jade_burial_suit": {
     "reviewedOn": "2026-12-28",
     "digest": "adf09fa1157b060a4d79",
-    "cardDigest": "a954d0773a28b645c0f6",
+    "cardDigest": "33f5b930cc94ca6e78d1",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -5031,7 +5090,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Cao on the rank rules, their weaker application in the Western Han and the Xishan find. Sun on decay. Wang §5.3.1 dates complete body coverings to the Han, distinct from earlier face covers, and §6.3.1 separates gold from other fastenings. The dynasty is a period, not a first or last manufacture. Ebrey confirms 2,498 and 1.88 m. Avoided the conflicting weights of gold. On cnh-954 distinguished entry into the tomb on 22 May or in June 1968 from recovery of both suits. Chen Shou 2.25a–27a dates Cao Pi’s personal instructions to jiazi, tenth month, Huangchu 3. Checked cnh-232 and the Mancheng district locator. Used the district and province together so the Card view identifies it. The tombs are west of that centre. No site pin for the class. Zcm11’s CC BY-SA 3.0 photo and the museum independently identify Xishan tomb 1, not Mancheng. Reused the photo on the card. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Cao on the rank rules, their weaker application in the Western Han and the Xishan find. Sun on decay. Wang §5.3.1 dates complete body coverings to the Han, distinct from earlier face covers, and §6.3.1 separates gold from other fastenings. The dynasty is a period, not a first or last manufacture. Ebrey confirms 2,498 and 1.88 m. Avoided the conflicting weights of gold. On cnh-954 distinguished entry into the tomb on 22 May or in June 1968 from recovery of both suits. Chen Shou 2.25a–27a dates Cao Pi’s personal instructions to jiazi, tenth month, Huangchu 3. Checked cnh-232 and the Mancheng district locator. Used the district and province together so the Card view identifies it. The tombs are west of that centre. No site pin for the class. Zcm11’s CC BY-SA 3.0 photo and the museum independently identify Xishan tomb 1, not Mancheng. Reused the photo on the card. Checked the popup, sources, links and illustration on desktop and phone. The cnh-954 caption identifies the two Mancheng suits. It leaves the Xishan example in the image distinct.",
     "issues": [],
     "history": [
       {
@@ -5057,6 +5116,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Compared cnh-954 and the Henan Museum’s Mancheng discussion with Sun on the burials and failure to preserve flesh. Kept the 2,498 plaques and five components specific to Liu Sheng. The Zcm11 BY-SA image shows a separate suit and does not illustrate Liu Sheng’s tomb. The shroud aliases and Han span apply to the class, with no site pin.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "adf09fa1157b060a4d79",
+        "cardDigest": "a954d0773a28b645c0f6",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Cao on the rank rules, their weaker application in the Western Han and the Xishan find. Sun on decay. Wang §5.3.1 dates complete body coverings to the Han, distinct from earlier face covers, and §6.3.1 separates gold from other fastenings. The dynasty is a period, not a first or last manufacture. Ebrey confirms 2,498 and 1.88 m. Avoided the conflicting weights of gold. On cnh-954 distinguished entry into the tomb on 22 May or in June 1968 from recovery of both suits. Chen Shou 2.25a–27a dates Cao Pi’s personal instructions to jiazi, tenth month, Huangchu 3. Checked cnh-232 and the Mancheng district locator. Used the district and province together so the Card view identifies it. The tombs are west of that centre. No site pin for the class. Zcm11’s CC BY-SA 3.0 photo and the museum independently identify Xishan tomb 1, not Mancheng. Reused the photo on the card. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]
@@ -7316,7 +7400,7 @@
   "Allahabad_Pillar": {
     "reviewedOn": "2026-12-28",
     "digest": "14541a07ae67ef97bcb7",
-    "cardDigest": "f9555402f77c4fd08d3e",
+    "cardDigest": "a8ec48350dc0753deb26",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -7335,7 +7419,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "The monument and the undated Gupta poem on in-179 have different scopes. Retained the object and text classifications, the two aliases and the dedicated monument article. Avoided a false link from a poem of praise to payments of tribute. Hultzsch gives 35 feet for the shaft and 42 feet 7 inches overall. Compared his conversion to c. 238 BCE with the regnal interval in Dhammika and checked Prayagraj and the competing Gupta dates against Fleet and Smith. Distinguished Jahangir in 1605 and Edward Smith in 1838. Credited the crop and checked the BY-SA 4.0 parent photograph by Aj.abhishek1998. Kept the paired city locator. Q4730345 inherits a Wikipedia point with roughly one kilometre precision, insufficient for an independent column pin. No separate article for the poem. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "The monument and the undated Gupta poem on in-179 have different scopes. Retained the object and text classifications, the two aliases and the dedicated monument article. Avoided a false link from a poem of praise to payments of tribute. Hultzsch gives 35 feet for the shaft and 42 feet 7 inches overall. Compared his conversion to c. 238 BCE with the regnal interval in Dhammika and checked Prayagraj and the competing Gupta dates against Fleet and Smith. Distinguished Jahangir in 1605 and Edward Smith in 1838. Credited the crop and checked the BY-SA 4.0 parent photograph by Aj.abhishek1998. Kept the paired city locator. Q4730345 inherits a Wikipedia point with roughly one kilometre precision, insufficient for an independent column pin. No separate article for the poem. Checked the popup, sources, links and illustration on desktop and phone. The caption on in-179 now identifies the fort in Prayagraj and the former name Allahabad. The marker is still for the city.",
     "issues": [],
     "history": [
       {
@@ -7361,6 +7445,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Checked Hultzsch xix–xx on the shaft versus overall length and the four layers of writing against Fleet’s edition of the Gupta praise and in-179. The inscription alias points to part of the monument. Kept the proposed move from Kaushambi uncertain and did not substitute a fort centroid for a verified column position. Added Aj.abhishek1998’s CC BY-SA 4.0 view. Checked ruler links and zoom in both layouts.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "14541a07ae67ef97bcb7",
+        "cardDigest": "f9555402f77c4fd08d3e",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "The monument and the undated Gupta poem on in-179 have different scopes. Retained the object and text classifications, the two aliases and the dedicated monument article. Avoided a false link from a poem of praise to payments of tribute. Hultzsch gives 35 feet for the shaft and 42 feet 7 inches overall. Compared his conversion to c. 238 BCE with the regnal interval in Dhammika and checked Prayagraj and the competing Gupta dates against Fleet and Smith. Distinguished Jahangir in 1605 and Edward Smith in 1838. Credited the crop and checked the BY-SA 4.0 parent photograph by Aj.abhishek1998. Kept the paired city locator. Q4730345 inherits a Wikipedia point with roughly one kilometre precision, insufficient for an independent column pin. No separate article for the poem. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]
@@ -8142,7 +8251,7 @@
   "Anubis_Shrine": {
     "reviewedOn": "2026-12-26",
     "digest": "1b147f0dda7024bd0548",
-    "cardDigest": "071ec0f2016bbb124b72",
+    "cardDigest": "c54604dd88e6ab58456b",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -8162,7 +8271,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Checked Carter volume III, record 261-4 and the Egyptian ministry chronology alongside eg-326. Distinguished the covered jackal and the gilded shrine on the sledge in Burton’s public domain doorway view. Reworded a pottery link on black figure. Tested the king, Valley and viewer in both layouts. The object moved from the tomb.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1b147f0dda7024bd0548",
+        "cardDigest": "071ec0f2016bbb124b72",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Carter volume III, record 261-4 and the Egyptian ministry chronology alongside eg-326. Distinguished the covered jackal and the gilded shrine on the sledge in Burton’s public domain doorway view. Reworded a pottery link on black figure. Tested the king, Valley and viewer in both layouts. The object moved from the tomb.",
+        "issues": []
+      }
+    ]
   },
   "Balance_weight": {
     "reviewedOn": "2026-12-26",
@@ -8427,7 +8563,7 @@
   "Chariots_of_Tutankhamun": {
     "reviewedOn": "2026-12-26",
     "digest": "d07acdd2aebf2c59ae37",
-    "cardDigest": "92353b20553b00ba0d98",
+    "cardDigest": "4bb030549262e6e9e62f",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -8447,7 +8583,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Compared Crouwel on six vehicles, axles and paired occupants with Carter’s Treasury description and the Egyptian ministry chronology against eg-328. Distinguished two dismantled sets from the four in the Antechamber. Checked Stehn’s CC BY-SA 2.0 museum view and wheel and axle links, caption and zoom on both screens. No single modern location for the group.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d07acdd2aebf2c59ae37",
+        "cardDigest": "92353b20553b00ba0d98",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Crouwel on six vehicles, axles and paired occupants with Carter’s Treasury description and the Egyptian ministry chronology against eg-328. Distinguished two dismantled sets from the four in the Antechamber. Checked Stehn’s CC BY-SA 2.0 museum view and wheel and axle links, caption and zoom on both screens. No single modern location for the group.",
+        "issues": []
+      }
+    ]
   },
   "Arita_ware": {
     "reviewedOn": "2026-12-26",
@@ -8672,7 +8835,7 @@
   "Bukhansan_Monument": {
     "reviewedOn": "2026-12-26",
     "digest": "15ecdb943bd0ba7f0eee",
-    "cardDigest": "9d25b64311ce23402131",
+    "cardDigest": "3e817883c7b3bea06dec",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -8700,7 +8863,42 @@
         "third work",
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "15ecdb943bd0ba7f0eee",
+        "cardDigest": "9d25b64311ce23402131",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the two Korean encyclopaedia discussions of the 555 visit and evidence for 568 from Namcheon. Compared ko-172 and retained both dates. Checked the fracture and Hoangkid’s licence, Jinheung and Baekje links and viewer at both widths. Distinguished the transferred stone from the mountain site without substituting a peak or museum pin.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Buncheong": {
     "reviewedOn": "2026-12-26",
@@ -8957,7 +9155,7 @@
   "Cancelleria_Reliefs": {
     "reviewedOn": "2026-12-26",
     "digest": "9b5b2c248da6e4dcb5de",
-    "cardDigest": "0936ca55f1f1659ec20a",
+    "cardDigest": "18a1f327028afb180e99",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -8984,7 +9182,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9b5b2c248da6e4dcb5de",
+        "cardDigest": "0936ca55f1f1659ec20a",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Langer and Pfanner catalogue 2 on seven slabs and Häuber on the debated departure and recut portrait alongside rm-974. Verified Rabax63’s CC BY-SA 4.0 panel A, removed Vatican City on the museum name and tested Domitian and Nerva in both readers. Distinct from the smaller relief and no pin at a proposed original monument.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Capitoline_Brutus": {
     "reviewedOn": "2026-12-26",
@@ -9182,7 +9414,7 @@
   "Bombard": {
     "reviewedOn": "2026-12-26",
     "digest": "62f507e4504523b3b13d",
-    "cardDigest": "139ae4f71dfe8a4e11cf",
+    "cardDigest": "7db8f879124041601aef",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -9210,7 +9442,42 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "62f507e4504523b3b13d",
+        "cardDigest": "139ae4f71dfe8a4e11cf",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "improved",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared French on the Scottish siege and Burgundian gift with Royal Armouries on the two cast sections and wh-686. Verified the separated parts in Gaius Cornelius’s public domain view. Resolved the disambiguation to Bombard (weapon), suppressed modern Turkey on the historic name and checked article, notes and viewer at both widths. No fixed site for movable artillery.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Bow_and_arrow": {
     "reviewedOn": "2026-12-26",
@@ -9401,7 +9668,7 @@
   "Chintz": {
     "reviewedOn": "2026-12-26",
     "digest": "45fc6221c82777f5a14c",
-    "cardDigest": "82f180705cad15fdce2b",
+    "cardDigest": "099187570038cc93b922",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -9429,7 +9696,42 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "45fc6221c82777f5a14c",
+        "cardDigest": "82f180705cad15fdce2b",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the Chintz entry on pp. 201–2 of Hobson-Jobson, including its qualified etymology, and the V&A trade section with IS.12-1950. Both Warwick files returned 503. Replaced the restrictions claim with a documented garment. Compared in-899 and Calico Acts. The public domain Cooper Hewitt panel is a separate example. The article covers the textile, which spans markets and has no single date or site.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Chitin": {
     "reviewedOn": "2026-12-26",
@@ -10626,7 +10928,7 @@
   "David_Vases": {
     "reviewedOn": "2026-12-26",
     "digest": "2dde4c6d17aa71eaa8a3",
-    "cardDigest": "a7a05dfa070e60dc5f5d",
+    "cardDigest": "e94c9d67e987e394fbc0",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -10646,7 +10948,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Museum neck detail, BBC translation of the dedication and Pope’s use of the dated pair agree with cnh-500 and the cnh-957 reference. Public domain photograph shows both dragons. The pair travelled between collections.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2dde4c6d17aa71eaa8a3",
+        "cardDigest": "a7a05dfa070e60dc5f5d",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Museum neck detail, BBC translation of the dedication and Pope’s use of the dated pair agree with cnh-500 and the cnh-957 reference. Public domain photograph shows both dragons. The pair travelled between collections.",
+        "issues": []
+      }
+    ]
   },
   "Dendra_panoply": {
     "reviewedOn": "2026-12-26",
@@ -10780,7 +11109,7 @@
   "Ding_ware": {
     "reviewedOn": "2026-12-26",
     "digest": "c4086e1e7d1e92f56f51",
-    "cardDigest": "22feabb5df6146f97384",
+    "cardDigest": "e90056dd8ce248714fbb",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -10800,7 +11129,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Cui locates the kilns. Hobson explains the inverted firing and quotes the guide. The V&A Jin bowl shows moulded fish. Dropped inaccessible Asia Society citation. Met public domain deer plate fits cnh-955. Ware circulated beyond the kiln sites.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c4086e1e7d1e92f56f51",
+        "cardDigest": "22feabb5df6146f97384",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Cui locates the kilns. Hobson explains the inverted firing and quotes the guide. The V&A Jin bowl shows moulded fish. Dropped inaccessible Asia Society citation. Met public domain deer plate fits cnh-955. Ware circulated beyond the kiln sites.",
+        "issues": []
+      }
+    ]
   },
   "Dingjun_Mountain_(film)": {
     "reviewedOn": "2026-12-26",
@@ -11008,7 +11364,7 @@
   "Dream_Stele": {
     "reviewedOn": "2026-12-26",
     "digest": "f7db9878b16d9449c2dd",
-    "cardDigest": "f1917f8ca666451b4ddd",
+    "cardDigest": "da307850139e65438583",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -11035,7 +11391,41 @@
       "needs": [
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f7db9878b16d9449c2dd",
+        "cardDigest": "f1917f8ca666451b4ddd",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Ministry and ARCE identify the position and regnal date. AERA records pivot sockets and the chapel. Breasted scan incomplete at the Sphinx passage, PBS unavailable. Kept the dream as a royal account. Checked eg-274 and Thutmose IV. Wheeler’s CC BY-SA 2.0 photograph shows the slab between the paws. The inscription is distinct from the mapped Sphinx.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Dunhuang_Star_Chart": {
     "reviewedOn": "2026-12-26",
@@ -11948,7 +12338,7 @@
   "Fayum_mummy_portraits": {
     "reviewedOn": "2026-12-26",
     "digest": "f0373da378d9cb9d5865",
-    "cardDigest": "053bce77d90ba51d61a1",
+    "cardDigest": "5fca9dbb81fbb5b07282",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -11968,7 +12358,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Checked Getty’s technical studies and the limits of the single reconstruction in Nerlich et al. The review on later dating returned 503. Retain the approximate range shared with eg-626. Cleveland’s open portrait of a girl is distinct from the studied boy. Multiple findspots.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f0373da378d9cb9d5865",
+        "cardDigest": "053bce77d90ba51d61a1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Getty’s technical studies and the limits of the single reconstruction in Nerlich et al. The review on later dating returned 503. Retain the approximate range shared with eg-626. Cleveland’s open portrait of a girl is distinct from the studied boy. Multiple findspots.",
+        "issues": []
+      }
+    ]
   },
   "Figure-of-eight_shield": {
     "reviewedOn": "2026-12-26",
@@ -12514,7 +12931,7 @@
   "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": {
     "reviewedOn": "2026-12-26",
     "digest": "c7146bfb35821c7c54ba",
-    "cardDigest": "aac5de6cd50a946d9aca",
+    "cardDigest": "3923a46825c79c7d45a4",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -12542,12 +12959,47 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c7146bfb35821c7c54ba",
+        "cardDigest": "aac5de6cd50a946d9aca",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Mun’s transcription and the explanation of the cyclical year in Kim. The temple is later than the former Lelang commandery. Suppressed that link. The 539 CE identification is probable on ko-202. National Museum of Korea, KOGL Type 1, front view shows the standing figure and halo. Neither findspot nor museum is the subject.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Gilt-bronze_Incense_Burner_of_Baekje": {
     "reviewedOn": "2026-12-26",
     "digest": "2c658d38df037ffc6e47",
-    "cardDigest": "757e94a1e4a32e609f1c",
+    "cardDigest": "aa871dc69b0c759858f2",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -12575,7 +13027,42 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2c658d38df037ffc6e47",
+        "cardDigest": "757e94a1e4a32e609f1c",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The object article gives 62.5 cm and conflicting collection labels, Buyeo in the caption and Gyeongju in the summary. Omit the current display. The separate niche dates to 567, not the censer. Compared ko-152. Museum of Korea KOGL Type 1 image shows the openwork mountain. No temple pin for the vessel. Suppressed the link from the town to the state of Buyeo.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Glacier": {
     "reviewedOn": "2026-12-26",
@@ -12774,7 +13261,7 @@
   "Goguryeo_tombs": {
     "reviewedOn": "2026-12-26",
     "digest": "fbed48a59e28b4b35c68",
-    "cardDigest": "5c79907f5d332f4d578e",
+    "cardDigest": "be1c8bbd0c4ff2d041db",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -12794,7 +13281,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Yi and Kim distinguish tomb forms and the Dancers scenes. Verified the two 2004 inscriptions separately with UNESCO 1091 and 1135. The article covers both, but the ko-121 point near Ji’an cannot represent both clusters. Avoided artwork on ko-122 and ko-132. EditQ’s CC BY-SA 4.0 stone tomb shows the stepped profile.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "fbed48a59e28b4b35c68",
+        "cardDigest": "5c79907f5d332f4d578e",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Yi and Kim distinguish tomb forms and the Dancers scenes. Verified the two 2004 inscriptions separately with UNESCO 1091 and 1135. The article covers both, but the ko-121 point near Ji’an cannot represent both clusters. Avoided artwork on ko-122 and ko-132. EditQ’s CC BY-SA 4.0 stone tomb shows the stepped profile.",
+        "issues": []
+      }
+    ]
   },
   "Golden_Fleece": {
     "reviewedOn": "2026-12-26",
@@ -13066,7 +13580,7 @@
   "Grivna": {
     "reviewedOn": "2026-12-26",
     "digest": "38f1ec657e65a3be5ae4",
-    "cardDigest": "994a07f8d1ca0834385b",
+    "cardDigest": "b7e49e887f12464caa87",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -13093,7 +13607,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "38f1ec657e65a3be5ae4",
+        "cardDigest": "994a07f8d1ca0834385b",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Guan_ware": {
     "reviewedOn": "2026-12-26",
@@ -13228,7 +13776,7 @@
   "Gwanggaeto_Stele": {
     "reviewedOn": "2026-12-26",
     "digest": "f354883da5cca0443614",
-    "cardDigest": "814d650b7635f386d81b",
+    "cardDigest": "c8006dc4e8fc646eb762",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -13256,7 +13804,42 @@
         "third work",
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f354883da5cca0443614",
+        "cardDigest": "814d650b7635f386d81b",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the Korean account on height, lost characters and the disputed passage, and Lee’s three sections against ko-112 and ko-115. Added the era. Yumeto’s CC BY-SA 4.0 photograph shows the protected stone. The inscription is the subject, distinct from the tomb complex at Ji’an.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Gypsum": {
     "reviewedOn": "2026-12-26",
@@ -13870,7 +14453,7 @@
   "Imsin_Seogiseok": {
     "reviewedOn": "2026-12-26",
     "digest": "a597d64ec904bf509d74",
-    "cardDigest": "fac1baa2f37e736053a5",
+    "cardDigest": "6626eda4f5790a2c4cc0",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -13897,7 +14480,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a597d64ec904bf509d74",
+        "cardDigest": "fac1baa2f37e736053a5",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Lee transcribes both vows and dates the discovery. Nam discusses the order of the characters. Retained both candidate years with the era, matching ko-103. Verified National Museum of Korea’s KOGL Type 1 release for Treasure 1411. The stone is movable.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Inariyama_sword": {
     "reviewedOn": "2026-12-26",
@@ -14151,7 +14768,7 @@
   "Iron_pillar_of_Delhi": {
     "reviewedOn": "2026-12-26",
     "digest": "af0b3039bc7952f938aa",
-    "cardDigest": "310b82b24b6f47ee2ed1",
+    "cardDigest": "a5b5b058a82066fe2133",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -14178,7 +14795,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "af0b3039bc7952f938aa",
+        "cardDigest": "310b82b24b6f47ee2ed1",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Fleet no. 32, plate XXI A and translation via the Archive stream after a download error. No lineage or date on the iron pillar. Balasubramaniam gives the identification and the phosphate mechanism. Compared in-185. Wilson’s public domain view shows the railing. The column is distinct from the complex.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Jagyeongnu": {
     "reviewedOn": "2026-12-26",
@@ -14656,7 +15307,7 @@
   "Kashmir_shawl": {
     "reviewedOn": "2026-12-26",
     "digest": "0ffd31b12bdf7beeffe8",
-    "cardDigest": "6aa0a7d34bcb92820875",
+    "cardDigest": "c78a51c363c0fc6e833c",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -14684,7 +15335,42 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0ffd31b12bdf7beeffe8",
+        "cardDigest": "6aa0a7d34bcb92820875",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Priyadarshini’s discussion of imitations with the Ladakh breed study and in-898. Gros illustrates the French fashion without establishing the origin of the fabric. No valley map for a garment.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Khadi": {
     "reviewedOn": "2026-12-26",
@@ -15218,7 +15904,7 @@
   "Lateran_Obelisk": {
     "reviewedOn": "2026-12-26",
     "digest": "b2bda825f4cd543954d5",
-    "cardDigest": "63158b734aaa162cd508",
+    "cardDigest": "bf9f8a4aa19bf36b8767",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -15245,7 +15931,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b2bda825f4cd543954d5",
+        "cardDigest": "63158b734aaa162cd508",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Digital Karnak says 356 and 33.1 m. Munich gives 357 and 32.18 m. Kept the Roman erection year used on eg-395, omitted disputed height and distinguished the original commission. Szilas shows the present site. A moved shaft has no window.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Lead_(metal)": {
     "reviewedOn": "2026-12-26",
@@ -15814,7 +16534,7 @@
   "Mao_Gong_ding": {
     "reviewedOn": "2026-12-26",
     "digest": "339214c3505fe803de2a",
-    "cardDigest": "62fae1ab78c20aaa9230",
+    "cardDigest": "a6cf8bdc354c5ff13edf",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -15841,7 +16561,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "339214c3505fe803de2a",
+        "cardDigest": "62fae1ab78c20aaa9230",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The museum’s vessel and rubbing records give distinct evidence. Used its explicit count rather than reconciling 497 by guesswork. Compared cnh-953 and the related bronzes. The collection photo shows the feet and handles, not the reported findspot.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Mao_Kun_map": {
     "reviewedOn": "2026-12-26",
@@ -15974,7 +16728,7 @@
   "Mask_of_Tutankhamun": {
     "reviewedOn": "2026-12-26",
     "digest": "e25ac3f95e624d290340",
-    "cardDigest": "112ec5531eb20fbb80bb",
+    "cardDigest": "4ec4e6675fc9c3c04696",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -15994,7 +16748,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Carter 256a for the inlays, Cummins for weight and spell, the published abstract for the disputed alteration and El Samman for repair. Compared art-066 and eg-327. The photograph predates the repair. Excluded the White movement on the eyes and retested.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e25ac3f95e624d290340",
+        "cardDigest": "112ec5531eb20fbb80bb",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Carter 256a for the inlays, Cummins for weight and spell, the published abstract for the disputed alteration and El Samman for repair. Compared art-066 and eg-327. The photograph predates the repair. Excluded the White movement on the eyes and retested.",
+        "issues": []
+      }
+    ]
   },
   "Mask_of_Warka": {
     "reviewedOn": "2026-12-26",
@@ -19014,7 +19795,7 @@
   "Rock-carved_triad_buddha_in_Seosan": {
     "reviewedOn": "2026-12-26",
     "digest": "f6902abc28ec23b5d98c",
-    "cardDigest": "bc5e227fd2363610d73a",
+    "cardDigest": "dcfa293527ca2c4595a9",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -19041,7 +19822,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f6902abc28ec23b5d98c",
+        "cardDigest": "bc5e227fd2363610d73a",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Cartwright’s Sosan with Mun’s route, robe and attendants and ko-151. Treated the Lotus identification as an interpretation. Corrected the display title while retaining the card alias. The relief itself is the subject. Suppressed the unrelated northern state of Buyeo in the road description.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Roman_military_diploma": {
     "reviewedOn": "2026-12-26",
@@ -19509,7 +20324,7 @@
   "Saturn_(planet)": {
     "reviewedOn": "2026-12-26",
     "digest": "0cd3016acf3d4c63eebc",
-    "cardDigest": "0478cd9a742f131936d0",
+    "cardDigest": "eab4f4346a15640fa3a3",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -19536,7 +20351,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0cd3016acf3d4c63eebc",
+        "cardDigest": "0478cd9a742f131936d0",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the OpenStax mass and density table and NASA’s rotation and tilt. Selected the Cassini mosaic on astro-148. The first literal match rm-912 and its image concern the god. Avoided a changing moon total.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Sceptre": {
     "reviewedOn": "2026-12-26",
@@ -19826,7 +20675,7 @@
   "Seven-Branched_Sword": {
     "reviewedOn": "2026-12-26",
     "digest": "344a4cb9c2f2906d1cdc",
-    "cardDigest": "d7b3dcfde965a4dbe5cf",
+    "cardDigest": "f836b6a218f8340f0b08",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -19854,7 +20703,42 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "344a4cb9c2f2906d1cdc",
+        "cardDigest": "d7b3dcfde965a4dbe5cf",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Aston p. 251 with No’s reading of the inscription and ko-154. Avoided treating the chronicle as proof of the precise year or direction of tribute. Credited the Seoul replica.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Shabaka_Stone": {
     "reviewedOn": "2026-12-26",
@@ -22773,7 +23657,7 @@
   "Anderson_shelter": {
     "reviewedOn": "2026-12-26",
     "digest": "ad6d47769fc9294184fe",
-    "cardDigest": "d1f623f987c6a7d6a054",
+    "cardDigest": "0ba249e842e667165f75",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -22801,7 +23685,42 @@
         "third work",
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ad6d47769fc9294184fe",
+        "cardDigest": "d1f623f987c6a7d6a054",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "unchanged",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked O’Brien on capacity and damp against the parliamentary announcement and ww2-227. The Poplar photograph shows a surviving shelter. The broader air raid shelter section stays suppressed.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Animal_style": {
     "reviewedOn": "2026-12-26",
@@ -23779,7 +24698,7 @@
   "Yu_ji_tu": {
     "reviewedOn": "2026-12-26",
     "digest": "0915bdc5ed8a4e5f91ab",
-    "cardDigest": "770cc99f9d759ac68bbf",
+    "cardDigest": "ec5dc50f731fd0d2b8e9",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -23807,7 +24726,42 @@
         "third work",
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0915bdc5ed8a4e5f91ab",
+        "cardDigest": "770cc99f9d759ac68bbf",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Yee and Akin and Mumford against cnh-726. Verified the enhanced Library of Congress rubbing and the grid. The historical map is an artefact, and the proposed article spellings did not resolve.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Yue_ware": {
     "reviewedOn": "2026-12-26",
@@ -24129,7 +25083,7 @@
   "Chinchorro_mummies": {
     "reviewedOn": "2026-12-26",
     "digest": "bc6107a05188bbe15567",
-    "cardDigest": "15db03f656321ff3f9bb",
+    "cardDigest": "65138d5da32741267b99",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -24156,7 +25110,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bc6107a05188bbe15567",
+        "cardDigest": "15db03f656321ff3f9bb",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Arriaza’s figures 4–6 and repainting evidence with the wider population dates of Rojas-Costa and the red transition on wh-161. The San Miguel de Azapa photograph identifies an infant of the black style. No inference about the motive for care.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Chinese_Neolithic_pottery": {
     "reviewedOn": "2026-12-26",
@@ -24707,7 +25695,7 @@
   "Electrical_telegraph": {
     "reviewedOn": "2026-12-26",
     "digest": "ffc4529dcf11fae57b56",
-    "cardDigest": "f857d669bcbf5f204f5e",
+    "cardDigest": "c36c53478d869814ff4b",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -24734,7 +25722,41 @@
       "needs": [
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ffc4529dcf11fae57b56",
+        "cardDigest": "f857d669bcbf5f204f5e",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Göttingen’s May trial, Fava-Verde’s paired needles, the Senate transmission and Fessenden’s cable account against wh-798. The Science Museum picture shows the British instrument, not Morse’s receiver.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Emery": {
     "reviewedOn": "2026-12-26",
@@ -25128,7 +26150,7 @@
   "Great_Sphinx_of_Giza": {
     "reviewedOn": "2026-12-26",
     "digest": "740b0a4e6f455f1e6f73",
-    "cardDigest": "a7fc5aa7fbc74a7718e5",
+    "cardDigest": "a762269f42250852f3ea",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -25156,7 +26178,42 @@
         "third work",
         "compare dates"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "740b0a4e6f455f1e6f73",
+        "cardDigest": "a7fc5aa7fbc74a7718e5",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "improved",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared wh-213, eg-110 and art-047. The ministry dates the dynasty more broadly than Khafre’s reign. Lehner traces individual strata to the temple. Replaced the Dream Stela detail with the statue, distinct from the Giza site.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "compare dates"
+          ]
+        }
+      }
+    ]
   },
   "Greek_altar": {
     "reviewedOn": "2026-12-26",
@@ -25275,7 +26332,7 @@
   "Hangul": {
     "reviewedOn": "2026-12-26",
     "digest": "173a18954216deceabbe",
-    "cardDigest": "aeb653dc2692f7208ef0",
+    "cardDigest": "eaf91eb8da81af6151c9",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -25302,7 +26359,41 @@
       "needs": [
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "173a18954216deceabbe",
+        "cardDigest": "aeb653dc2692f7208ef0",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared wh-725 and ko-424 with the institute’s lunar dates and distinguished invention from publication. Tranter explains the syllable block and Chizhova documents elite women’s correspondence. Checked the Joseon reprint.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Horns_of_consecration": {
     "reviewedOn": "2026-12-26",
@@ -26606,7 +27697,7 @@
   "Palaikastro_Kouros": {
     "reviewedOn": "2026-12-27",
     "digest": "ff5ad89ce99654ce557e",
-    "cardDigest": "d63d85fa1d3225326d9e",
+    "cardDigest": "4bfc93d0a8e459fab254",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -26652,6 +27743,39 @@
         "related": "ok",
         "notes": "Whittaker identifies serpentine and the British School calls the head steatite, so retained only dark stone. Compared the destruction date on gr-040 with the broader LM IB attribution. The dispersed pieces support an interpretation, not a witnessed act.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "ff5ad89ce99654ce557e",
+        "cardDigest": "d63d85fa1d3225326d9e",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Whittaker identifies serpentine and the British School calls the head steatite, so retained only dark stone. Compared the destruction date on gr-040 with the broader LM IB attribution. The dispersed pieces support an interpretation, not a witnessed act. Follow-up. gr-040 now locates Roussolakkos Q3443476, the excavation identified by the British School at Athens Chiona account. Rechecked Whittaker, the project’s buildings and chronology, Olaf Tausch’s CC BY 3.0 museum view and the link to the settlement. Retained the object text and its dedicated article. Reader checks passed at 1280 light and 390 dark including keyboard, sources, viewer, alt, credit, scroll and no object map.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "compare dates"
+          ]
+        }
       }
     ],
     "reassessment": {
@@ -27253,7 +28377,7 @@
   "Rosetta_Stone": {
     "reviewedOn": "2026-12-26",
     "digest": "b13be4cfcff66060243f",
-    "cardDigest": "387ba63eee152e69bec4",
+    "cardDigest": "661cfd61cc8dcdf9915f",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -27281,7 +28405,42 @@
         "third work",
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b13be4cfcff66060243f",
+        "cardDigest": "387ba63eee152e69bec4",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "improved",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the decree’s closing instructions with Meier’s account and the dates in wh-207 and eg-590. Distinguished scripts from languages. Replaced a comparative plate with Hillewaert’s photograph of the slab.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work",
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Seated_Woman_of_Çatalhöyük": {
     "reviewedOn": "2026-12-26",
@@ -27879,7 +29038,7 @@
   "Terracotta_Army": {
     "reviewedOn": "2026-12-26",
     "digest": "0a7222f45b53a369f1e1",
-    "cardDigest": "40e47953024184be466d",
+    "cardDigest": "ff9349716b0c02b46659",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -27906,12 +29065,46 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0a7222f45b53a369f1e1",
+        "cardDigest": "40e47953024184be466d",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked wh-406 and cnh-209 against Sun’s total across three pits and Quinn’s production study. Distinguished the first pit from the whole army and the present surface from its painted appearance. Verified infantry ranks.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Theran_tephra": {
     "reviewedOn": "2026-12-26",
     "digest": "c2a01b3f96986e9833e8",
-    "cardDigest": "cca9c33fb91c836c7f50",
+    "cardDigest": "976aa70343137a471ffe",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -27931,7 +29124,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Compared gr-045 with Rutter on depth, Bruins on redeposition, Manning’s interval and Pearson’s olive shrub. Dropped the inaccessible Black Sea claim. Checked the Akrotiri quarry and missing standalone article.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c2a01b3f96986e9833e8",
+        "cardDigest": "cca9c33fb91c836c7f50",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared gr-045 with Rutter on depth, Bruins on redeposition, Manning’s interval and Pearson’s olive shrub. Dropped the inaccessible Black Sea claim. Checked the Akrotiri quarry and missing standalone article.",
+        "issues": []
+      }
+    ]
   },
   "Thinker_of_Hamangia": {
     "reviewedOn": "2026-12-26",
@@ -28186,7 +29406,7 @@
   "Venus_(planet)": {
     "reviewedOn": "2026-12-26",
     "digest": "81150f54a9c3be5a82ad",
-    "cardDigest": "98dfd1c90366c152df1f",
+    "cardDigest": "362d8bdd3850192505ee",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -28206,7 +29426,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Compared rotation and orbital periods in NASA and OpenStax with the fact sheet. Checked astro-115 separately from the goddess on rm-909 and retained the scoped alias and raw match. Identified Mariner 10’s view.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "81150f54a9c3be5a82ad",
+        "cardDigest": "98dfd1c90366c152df1f",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "ok",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared rotation and orbital periods in NASA and OpenStax with the fact sheet. Checked astro-115 separately from the goddess on rm-909 and retained the scoped alias and raw match. Identified Mariner 10’s view.",
+        "issues": []
+      }
+    ]
   },
   "Venus_figurines": {
     "reviewedOn": "2026-12-26",
@@ -28357,7 +29604,7 @@
   "Venus_of_Willendorf": {
     "reviewedOn": "2026-12-26",
     "digest": "e765a34bba3044f1ffe1",
-    "cardDigest": "c11f68eaabd775c67d46",
+    "cardDigest": "98e1ae81a728ea99c8c3",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -28384,7 +29631,41 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e765a34bba3044f1ffe1",
+        "cardDigest": "c11f68eaabd775c67d46",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "ok",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked wh-072 and art-011 against Vienna’s 29,500 years and Weber’s grain distributions. Distinguished the strongest match from proof of the route. Verified four views of one figure.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Vulture_Stone": {
     "reviewedOn": "2026-12-26",
@@ -29783,7 +31064,7 @@
   "Madjedbebe": {
     "reviewedOn": "2026-12-26",
     "digest": "75582a1624afc81bdc0e",
-    "cardDigest": "3c3a8e7ac2387c1c4d44",
+    "cardDigest": "114a2d1bede935048faa",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -29803,7 +31084,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Clarkson et al., p. 306 and Fig. 1, locate the shelter at 12°30′ S, 132°53′ E, consistent with the wh-093 coordinate window at 132.883 E, 12.5 S. Both layouts show the point at zoom 4 with no political layer or registry pin. Compared wh-092, wh-093, the old site name and Florin’s food evidence. Quartz dates sediment. O’Connell et al. question association with the tools. Qualified the headline date too. Hayes et al. fig. 2 shows tools from several phases. The Springer image returned 503. Verified the PMC copy and Crown CC BY 4.0 notice.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "75582a1624afc81bdc0e",
+        "cardDigest": "3c3a8e7ac2387c1c4d44",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Clarkson et al., p. 306 and Fig. 1, locate the shelter at 12°30′ S, 132°53′ E, consistent with the wh-093 coordinate window at 132.883 E, 12.5 S. Both layouts show the point at zoom 4 with no political layer or registry pin. Compared wh-092, wh-093, the old site name and Florin’s food evidence. Quartz dates sediment. O’Connell et al. question association with the tools. Qualified the headline date too. Hayes et al. fig. 2 shows tools from several phases. The Springer image returned 503. Verified the PMC copy and Crown CC BY 4.0 notice.",
+        "issues": []
+      }
+    ]
   },
   "Malia": {
     "reviewedOn": "2026-12-26",
@@ -30124,7 +31432,7 @@
   "Fangmatan": {
     "reviewedOn": "2026-12-26",
     "digest": "713cda2606753e1f9302",
-    "cardDigest": "c46a2ed236e0b26f3a37",
+    "cardDigest": "6fd25e31965fc19ce677",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -30201,6 +31509,40 @@
         "issues": [
           "Check this position against a survey of the cemetery in Dangchuan. Establish reproduction rights for a board or site plan. The drawings reproduced by Yee have individual permissions."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "713cda2606753e1f9302",
+        "cardDigest": "c46a2ed236e0b26f3a37",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "research",
+        "imageCheck": "research",
+        "imageChange": "na",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Li describes the rain and discovery and identifies tombs 1 and 5. Yee pp. 37–40 and n. 8 show why the unnamed ruler allows two dates. Separated the Qin ink maps from the proposed Han paper map. Chen’s thesis returned 403. Compared cnh-975 and suppressed the automatic link from Tomb 5 to an Egyptian tomb. The Tianshui locator opens at 106.101 E, 34.408 N, zoom 4 with no historical face. The article returned 429 on the first request. The oldformat view opened the correct subject. Follow-up. Li places Fangmatan 5 km from Xianrenya and 15 km from Maijishan within the wooded Qinling area. These rounded distances cannot identify tomb 1 or 5. Yee’s fig. 3.2 illustrates the reverse of a board, not the cemetery plan. Kept its reproduction separate from evidence of discovery location. The Chinese Academy account places 放马滩 in 党川乡, 麦积区 and distinguishes the text associated with the occupant of tomb 1. The inherited 106.1005 E, 34.4083 N on cnh-975 merely rounds to the glossary window. It is not a second survey of either grave. Keep the two object dates separate and the permissioned drawings out.",
+        "issues": [
+          "Check this position against a survey of the cemetery in Dangchuan. Establish reproduction rights for a board or site plan. The drawings reproduced by Yee have individual permissions."
+        ],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "blocked",
+          "needs": [
+            "third work"
+          ]
+        }
       }
     ],
     "reassessment": {
@@ -33670,7 +35012,7 @@
   "Great_Wall_of_China": {
     "reviewedOn": "2026-12-26",
     "digest": "283b44db3b08bc9d6c06",
-    "cardDigest": "22a96fda9a5c7cc5d174",
+    "cardDigest": "f131f044931f8e0c0aaf",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -33698,6 +35040,38 @@
         "cardDigest": "22a96fda9a5c7cc5d174",
         "status": "research",
         "notes": "The Chinese discussion reports 21,196.18 km for all periods in 2012, distinct from the Ming total. Compare wh-407, cnh-722 and Qin long walls. No single wall or year represents the entire surveyed system."
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "283b44db3b08bc9d6c06",
+        "cardDigest": "22a96fda9a5c7cc5d174",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the Chinese survey total against the separate Ming figure and distinguished the early platforms from hollow towers. Compared wh-407, cnh-722 and the CC BY-SA 3.0 Han wall view near Dunhuang. The alternate article opened. No single pin or static frontier represents the network across dynasties.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "date or period"
+          ]
+        }
       }
     ],
     "reassessment": {
@@ -33926,7 +35300,7 @@
   "Hanging_Gardens_of_Babylon": {
     "reviewedOn": "2026-12-26",
     "digest": "5fd4ca10cab095735477",
-    "cardDigest": "0980d50c37e4fb72ba5f",
+    "cardDigest": "fd574f6266f343e3db20",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -33957,6 +35331,38 @@
         "atlas": "research",
         "window": "improved",
         "windowChange": "removed"
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "5fd4ca10cab095735477",
+        "cardDigest": "0980d50c37e4fb72ba5f",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Dalley’s published extract and Alberge’s account of her proposal alongside Strabo and Josephus. Dropped the failed Diodorus link. Confirmed the alternate article and public domain Kircher print on wh-288. The caption identifies a seventeenth-century reconstruction. No map because the identification remains disputed.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "date or period"
+          ]
+        }
       }
     ],
     "reassessment": {
@@ -36490,7 +37896,7 @@
   "Qin_long_walls": {
     "reviewedOn": "2026-12-26",
     "digest": "cd3f1e1da4cc1d703692",
-    "cardDigest": "8e192aa4d257a8867681",
+    "cardDigest": "024822532d377afa047c",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -36550,6 +37956,38 @@
             "windowChange": "removed"
           }
         ]
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "cd3f1e1da4cc1d703692",
+        "cardDigest": "8e192aa4d257a8867681",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared both survey papers with cnh-207. Figure 5 shows the earlier Shaanxi towers under CC BY. Retained the textual date as reported by Li and colleagues. No continuous surveyed route inferred. Compared the Shaanxi survey in figure 1 with Li et al. (2023), p. 3, fig. 1B. The Yin Mountains survey separates a southern Qin line from middle and northern Han lines and marks individual sampled stretches. The earlier towers under Zhaoxiang belong to a different study area. A regional face would conflate alignments and dates. Leave these linear works without a Guyang point or a dated layer. Rechecked keyboard search, markers, links and the absence of a map in both reader layouts.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
       }
     ],
     "reassessment": {
@@ -39524,7 +40962,7 @@
       "Check whether the wh-033 coordinate refers to a different part of the range or an individual cave. Compare it with the archaeological property and summit survey."
     ],
     "digest": "2c38cf9fbf324ad3ca7d",
-    "cardDigest": "3f0f63dd004b4a592e67",
+    "cardDigest": "9bd1467af76c25838d43",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -39541,7 +40979,36 @@
     "tags": "ok",
     "aliases": "ok",
     "cards": "blocked",
-    "related": "ok"
+    "related": "ok",
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "status": "blocked",
+        "notes": "Huguet’s abstract dates level TE7 and the partial face. The foundation and Welker place the type material at Gran Dolina. Enamel proteins support close relationship, without establishing direct descent. Compared wh-033, the Sierra name, the dedicated article and Mario Modesto Mata’s public domain ridge photograph. Q48782131 projects to 457338 E, 4689101 N in ETRS89 UTM 30N inside the protected area on WHC 124261. The card coordinate plots about 1.56 km north, beyond the northern control point at 4689667 N. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+        "issues": [
+          "Check whether the wh-033 coordinate refers to a different part of the range or an individual cave. Compare it with the archaeological property and summit survey."
+        ],
+        "digest": "2c38cf9fbf324ad3ca7d",
+        "cardDigest": "3f0f63dd004b4a592e67",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok"
+      }
+    ]
   },
   "Ayia_Triada": {
     "reviewedOn": "2026-12-26",
@@ -39609,7 +41076,7 @@
       "Confirm the offshore location independently of Flecker’s minute precision and reconcile cnh-817. Keep the port of origin open."
     ],
     "digest": "cc12b54d1f7f11465909",
-    "cardDigest": "ede82676539945c8c854",
+    "cardDigest": "2d583ae7c39779b85579",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -39626,7 +41093,36 @@
     "tags": "ok",
     "aliases": "ok",
     "cards": "blocked",
-    "related": "ok"
+    "related": "ok",
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "status": "blocked",
+        "notes": "Flecker records a depth of 17 m and 2°41′ S, 107°35′ E. Kan counts about 60,000 objects, not all ceramics. The 826 reading is uncertain. Haw’s abstract challenges both the shipbuilding inference and species identification. Checked the wreck article and added Jacklee’s Singapore mirror under CC BY-SA 3.0. Removed a cucumber link and withdrew the island fallback on cnh-817, roughly 41 km from Flecker’s position. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. No map in either layout.",
+        "issues": [
+          "Confirm the offshore location independently of Flecker’s minute precision and reconcile cnh-817. Keep the port of origin open."
+        ],
+        "digest": "cc12b54d1f7f11465909",
+        "cardDigest": "ede82676539945c8c854",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "na",
+        "windowChange": "removed",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok"
+      }
+    ]
   },
   "Bhimbetka_rock_shelters": {
     "reviewedOn": "2026-12-26",
@@ -39990,7 +41486,7 @@
     "status": "complete",
     "notes": "Read the NPS on great houses and outlying communities, Plog and Heitman on the decline around 1130–1150 and Kennett et al. on the nine mitochondrial profiles from Room 33. Limited the kinship inference to the sample. Compared us-023, wh-620 and the period heading. The regional focus of Q49786970 projects to 232757 E, 3994678 N in UTM 13N, within the Chaco area on WHC 118252. The wider national park is an unsuitable substitute article. Added the 1982 view of Pueblo Bonito by Gerd Eichmann from wh-620 under CC BY-SA 4.0. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
     "digest": "7f88444a2e34f182d6ee",
-    "cardDigest": "04d56cad12f98e5a99b5",
+    "cardDigest": "6c109ad5937c523c6eba",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -40007,7 +41503,33 @@
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
-    "related": "ok"
+    "related": "ok",
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "status": "complete",
+        "notes": "Read the NPS on great houses and outlying communities, Plog and Heitman on the decline around 1130–1150 and Kennett et al. on the nine mitochondrial profiles from Room 33. Limited the kinship inference to the sample. Compared us-023, wh-620 and the period heading. The regional focus of Q49786970 projects to 232757 E, 3994678 N in UTM 13N, within the Chaco area on WHC 118252. The wider national park is an unsuitable substitute article. Added the 1982 view of Pueblo Bonito by Gerd Eichmann from wh-620 under CC BY-SA 4.0. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+        "digest": "7f88444a2e34f182d6ee",
+        "cardDigest": "04d56cad12f98e5a99b5",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok"
+      }
+    ]
   },
   "Chauvet_Cave": {
     "reviewedOn": "2026-12-26",
@@ -40017,7 +41539,7 @@
       "Q374096 projects to 812793 E, 6366452 N in Lambert-93. On WHC 132372 p. 1 it falls just south of the red cave outline. Compare a survey of the entrance with the full precision point and the town used on wh-076."
     ],
     "digest": "1d98206abe589d06196e",
-    "cardDigest": "b44ca390c053db9e69ce",
+    "cardDigest": "97ae594477326087ac5e",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -40034,7 +41556,36 @@
     "tags": "ok",
     "aliases": "ok",
     "cards": "blocked",
-    "related": "ok"
+    "related": "ok",
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "status": "blocked",
+        "notes": "Grotte Chauvet 2 gives the discovery on 18 December 1994. WHC 1426 replaces a script shell. Compared Sadier on sealing by 21 ka and Quiles on two periods of human activity around 37–28 ka. Occupation is distinct from dating every drawing. Checked the dedicated article and HTO’s public domain view of the Brno replica. Suppressed the religion link on Christian Hillaire’s name. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+        "issues": [
+          "Q374096 projects to 812793 E, 6366452 N in Lambert-93. On WHC 132372 p. 1 it falls just south of the red cave outline. Compare a survey of the entrance with the full precision point and the town used on wh-076."
+        ],
+        "digest": "1d98206abe589d06196e",
+        "cardDigest": "b44ca390c053db9e69ce",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok"
+      }
+    ]
   },
   "Chogha_Golan": {
     "reviewedOn": "2026-12-26",
@@ -40372,7 +41923,7 @@
     "status": "complete",
     "notes": "Unflagged. Ferring et al. date the early tools separately from stratum B. Zollikofer reports the child’s age of 11.4 ± 0.6. Read Nery’s specimen list and two-species proposal against the single-species interpretation. Dropped the 403 press notice. Georgia’s tentative submission 5225 places the excavation between two valleys but the printed N44 E41 is unusable. Compared the promontory and blocks on Ferring figure 1 with Esri 16/24489/40840. The site item Q141633315 (44.3449 E, 41.3372 N) falls on the excavation roof, about 12 km east of the town Q261243. The old wh-023 locator was southwest of the roof. Built a separate site row, updated wh-023 and switched both article links to Dmanisi Paleolithic site. The initial label did not match the card text. Named the site in the caption and verified the gold marker and article destination on the card in both layouts. The Sigurd Gartmann photo shows the medieval ruins and carries a reviewed CC BY-SA 2.0 licence. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
     "digest": "7e8327a4812dde88b513",
-    "cardDigest": "77a6946b55fdf3b3f052",
+    "cardDigest": "f17a521fdc965269b8f2",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -40389,7 +41940,33 @@
     "tags": "ok",
     "aliases": "ok",
     "cards": "improved",
-    "related": "ok"
+    "related": "ok",
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "status": "complete",
+        "notes": "Unflagged. Ferring et al. date the early tools separately from stratum B. Zollikofer reports the child’s age of 11.4 ± 0.6. Read Nery’s specimen list and two-species proposal against the single-species interpretation. Dropped the 403 press notice. Georgia’s tentative submission 5225 places the excavation between two valleys but the printed N44 E41 is unusable. Compared the promontory and blocks on Ferring figure 1 with Esri 16/24489/40840. The site item Q141633315 (44.3449 E, 41.3372 N) falls on the excavation roof, about 12 km east of the town Q261243. The old wh-023 locator was southwest of the roof. Built a separate site row, updated wh-023 and switched both article links to Dmanisi Paleolithic site. The initial label did not match the card text. Named the site in the caption and verified the gold marker and article destination on the card in both layouts. The Sigurd Gartmann photo shows the medieval ruins and carries a reviewed CC BY-SA 2.0 licence. Keyboard search, linked terms, notes and scrolling checked at 1280 light and 390 dark. Enlarged image and credit checked. Tested the regional window, relief and return to centre.",
+        "digest": "7e8327a4812dde88b513",
+        "cardDigest": "77a6946b55fdf3b3f052",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "improved",
+        "window": "improved",
+        "windowChange": "improved",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok"
+      }
+    ]
   },
   "Dodona": {
     "reviewedOn": "2026-12-26",
@@ -40772,7 +42349,7 @@
     "status": "blocked",
     "notes": "UNESCO 1666 describes seven cemeteries. The nomination plan fig. 1-2 separates Gimhae (1), Goryeong (4) and Changnyeong (7). Withdrew the single card point and avoided a unified kingdom layer. Checked Gaya confederacy, Goryeong, Kim pp. 192–93 and Korean Encyclopedia E0031936 on the principal chamber, two subsidiary ones and 32 cists at Jisan-dong 44. Timothyvail’s own Commons photograph (BY-SA 3.0) shows the mounds and path at Changnyeong. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. No pin or map left in the popup.",
     "digest": "ed3f98647bd0500c6994",
-    "cardDigest": "a4b048a2c9bf3f3dc62b",
+    "cardDigest": "15e0c7a1f17f8c325c98",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -40792,6 +42369,35 @@
     "related": "ok",
     "issues": [
       "Reconcile the early wooden coffins and the 100 BCE–562 CE span of ko-193 with the first to sixth centuries CE for the serial property. Verify the dates for each component before assigning a narrower phase."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "status": "blocked",
+        "notes": "UNESCO 1666 describes seven cemeteries. The nomination plan fig. 1-2 separates Gimhae (1), Goryeong (4) and Changnyeong (7). Withdrew the single card point and avoided a unified kingdom layer. Checked Gaya confederacy, Goryeong, Kim pp. 192–93 and Korean Encyclopedia E0031936 on the principal chamber, two subsidiary ones and 32 cists at Jisan-dong 44. Timothyvail’s own Commons photograph (BY-SA 3.0) shows the mounds and path at Changnyeong. Checked search and keyboard opening at 1280 light and 390 dark, linked terms, article tile, source count and first marker, body scrolling and width, decoded image, enlarged credit and Escape. No pin or map left in the popup.",
+        "digest": "ed3f98647bd0500c6994",
+        "cardDigest": "a4b048a2c9bf3f3dc62b",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "blocked",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "issues": [
+          "Reconcile the early wooden coffins and the 100 BCE–562 CE span of ko-193 with the first to sixth centuries CE for the serial property. Verify the dates for each component before assigning a narrower phase."
+        ]
+      }
     ]
   },
   "Gebel_Ramlah": {
@@ -41104,7 +42710,7 @@
   "Great_Basin_peoples": {
     "reviewedOn": "2026-12-27",
     "digest": "17126616633a554288f1",
-    "cardDigest": "c7fe1946691178f1f5a1",
+    "cardDigest": "7fdf2a93288b8565d782",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -41124,7 +42730,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Read both Great Basin National Park accounts for inland drainage, seasonal gathering, hunting and food for winter. Thomas et al. distinguish the Paisley Cave 5 dates from the living traditions and analyse 61 accounts with different journeys. Checked community names in the Nevada state directory and us-034. Removed the bare geographical alias and place classification. The exact article covers the peoples despite the old broader verdict. Pyramid Lake on the card is one example. Removed that point from this group entry. Matthew Dillon’s CC BY 2.0 rock art image lacks a secure attribution to the named peoples and stays off the entry. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "17126616633a554288f1",
+        "cardDigest": "c7fe1946691178f1f5a1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "improved",
+        "window": "improved",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "improved",
+        "aliases": "improved",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read both Great Basin National Park accounts for inland drainage, seasonal gathering, hunting and food for winter. Thomas et al. distinguish the Paisley Cave 5 dates from the living traditions and analyse 61 accounts with different journeys. Checked community names in the Nevada state directory and us-034. Removed the bare geographical alias and place classification. The exact article covers the peoples despite the old broader verdict. Pyramid Lake on the card is one example. Removed that point from this group entry. Matthew Dillon’s CC BY 2.0 rock art image lacks a secure attribution to the named peoples and stays off the entry. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Confirmed no map or Atlas button.",
+        "issues": []
+      }
+    ]
   },
   "Great_Pyramid_of_Giza": {
     "reviewedOn": "2026-12-27",
@@ -42755,7 +44388,7 @@
   "Mausoleum_of_the_First_Qin_Emperor": {
     "reviewedOn": "2026-12-27",
     "digest": "369d9f43b5b8837a5eae",
-    "cardDigest": "7b6fcfda022ab5a7e4f2",
+    "cardDigest": "d19a1d0e63b82a157c40",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -42782,7 +44415,41 @@
       "needs": [
         "date precision or scope"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "369d9f43b5b8837a5eae",
+        "cardDigest": "7b6fcfda022ab5a7e4f2",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "kept",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Shiji 6 in Chinese on mercury representing waterways, Zhao et al. introduction and fig. 2 on construction beyond 210 BCE and atmospheric measurements, and Yang et al. on the pits outside the outer wall. Separated measurement from interpretation. Compared UNESCO and cnh-208, retaining the accession alternatives there and dating burial alone here. On Esri 16/26095/52657 the window falls inside the planted mound matching the lidar survey, separate from the army museum. Verified the renamed article, the existing name variants and Nathan Hughes Hamilton’s 1987 scan under CC BY 2.0 with the Commons Flickr licence review. Tested at 1280 light and 390 dark. Checked search and keyboard opening, linked terms, Wikipedia destination, source count, links and first footnote, scrolling and horizontal fit. Decoded and enlarged the image, checked alt text and credit and dismissed with Escape. Checked the undated view, relief and home, with desktop zoom.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "date precision or scope"
+          ]
+        }
+      }
+    ]
   },
   "Meadowcroft_Rockshelter": {
     "reviewedOn": "2026-12-27",
@@ -43168,7 +44835,7 @@
   "Monte_Verde": {
     "reviewedOn": "2026-12-27",
     "digest": "45adcea2c0819f8ab903",
-    "cardDigest": "0b1c43758da17cd4744f",
+    "cardDigest": "19a237cf34d7cb9df661",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -43188,7 +44855,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Pino and Dillehay describe Area D, peat and 43 measurements. Read Surovell et al. abstract via Europe PMC 41855346 on the proposed 11 ka tephra and Dillehay et al. on the disputed T4 correlation. Yahoo returned 429. Checked wh-099, us-008 and Clovis First. Chile’s tentative submission gives four corners. Q975775 follows the first (41°30′17″ S 73°12′16″ W) and the cards agree. Retain the site-scale view only, not a claim about a core or trench. Esri 16/41087/19441 shows pasture. No polity. Flickr review confirms the 2012 landscape. Checked Geología Valdivia, CC BY 2.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "45adcea2c0819f8ab903",
+        "cardDigest": "0b1c43758da17cd4744f",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "kept",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Pino and Dillehay describe Area D, peat and 43 measurements. Read Surovell et al. abstract via Europe PMC 41855346 on the proposed 11 ka tephra and Dillehay et al. on the disputed T4 correlation. Yahoo returned 429. Checked wh-099, us-008 and Clovis First. Chile’s tentative submission gives four corners. Q975775 follows the first (41°30′17″ S 73°12′16″ W) and the cards agree. Retain the site-scale view only, not a claim about a core or trench. Esri 16/41087/19441 shows pasture. No polity. Flickr review confirms the 2012 landscape. Checked Geología Valdivia, CC BY 2.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
+        "issues": []
+      }
+    ]
   },
   "Mostagedda": {
     "reviewedOn": "2026-12-27",
@@ -43662,7 +45356,7 @@
   "Perachora": {
     "reviewedOn": "2026-12-27",
     "digest": "604d4da93abcc068193c",
-    "cardDigest": "1f6ef43a302c90550b5e",
+    "cardDigest": "f9e20134f20aeb186d8e",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -43684,6 +45378,35 @@
     "notes": "Checked Hellenic Heritage on the harbour plan and the apse. Papadopoulos on Morgan gives the expansion. Salmon’s notes discuss the late sixth-century building and uncertainty over continuity. Papalexandrou questions the interpretation of the pipes, so omitted it. Replaced the aerial village image with Harrington’s own 2006 Heraion view under the Commons migration licence and verified the separate Koronaios CC0 card view. Both article destinations and gr-166 now use the sanctuary. Q2070087 lies by the cove in Esri 17/50545/73856, about 8 km west of Q2973204. Checked J. Matthew Harrington (Nefasdicere), CC BY-SA 3.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
     "issues": [
       "Check gr-166’s specific decline after 146 BCE against the stratified finds, and verify the literal translation of Akraia. Do not equate the buildings by the harbour with the proposed Limenia cult uphill."
+    ],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "604d4da93abcc068193c",
+        "cardDigest": "1f6ef43a302c90550b5e",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "replaced",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "replaced",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Checked Hellenic Heritage on the harbour plan and the apse. Papadopoulos on Morgan gives the expansion. Salmon’s notes discuss the late sixth-century building and uncertainty over continuity. Papalexandrou questions the interpretation of the pipes, so omitted it. Replaced the aerial village image with Harrington’s own 2006 Heraion view under the Commons migration licence and verified the separate Koronaios CC0 card view. Both article destinations and gr-166 now use the sanctuary. Q2070087 lies by the cove in Esri 17/50545/73856, about 8 km west of Q2973204. Checked J. Matthew Harrington (Nefasdicere), CC BY-SA 3.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
+        "issues": [
+          "Check gr-166’s specific decline after 146 BCE against the stratified finds, and verify the literal translation of Akraia. Do not equate the buildings by the harbour with the proposed Limenia cult uphill."
+        ]
+      }
     ]
   },
   "Petras": {
@@ -43714,7 +45437,7 @@
   "Philae": {
     "reviewedOn": "2026-12-27",
     "digest": "d591ea246c2d1aeffb61",
-    "cardDigest": "ba7cf086e2b3ce1c65ec",
+    "cardDigest": "ee88f040a3c134f5124b",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -43743,7 +45466,43 @@
       "needs": [
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "d591ea246c2d1aeffb61",
+        "cardDigest": "ba7cf086e2b3ce1c65ec",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "replaced",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Compared Kushkush on Nubia and the gate with the ministry on Esmet-Akhom, Ptolemy II and Agilkia. The Global Egyptian Museum dates the move to the 1970s. Britannica gives the formal reopening. Distinguished the wider UNESCO campaign from reconstruction. The ministry map specifies WGS84 24.025521,32.884198, within about 30 m of Pleiades 786089. Checked the temple on Esri 17/56520/77508. Replaced the submerged coordinate on eg-595 and named Agilkia on that card. The article covers the temple complex. Franck’s explicit public domain release covers the modern panorama. Checked Benjamin Franck (PtitBen), public domain, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
+        "issues": [
+          "Check eg-595’s 535–537 closure, interpretation of the end of worship and precise 1977–79 rebuilding span against Dijkstra and Carruthers. The repository returned 500 and the journal 403."
+        ],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "blocked",
+          "needs": [
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Phoenicia": {
     "reviewedOn": "2026-12-27",
@@ -43901,7 +45660,7 @@
   "Poverty_Point": {
     "reviewedOn": "2026-12-27",
     "digest": "f76668d6af464900f1a1",
-    "cardDigest": "3459aa32bca492bb03a0",
+    "cardDigest": "27dd1d1a00ec41a2b465",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -43921,7 +45680,34 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Read Greenlee on levelling, the five associated mounds, cooking balls, imported stones and mound rank against the World Heritage description and the state’s three-stage account of Mound A. Grooms et al. distinguish the much earlier work at Jaketown. Kept wh-159 and us-013 on the complex with their approximate BP and BCE scales. The registry centre is north of the earthworks. Used the WHC property reference N32 38 13 W91 24 23 in citedWindows, checked against the wooded mound and clearing, without assigning it to the peak. Article, regional links and Trotter’s aerial view cover the same property. Checked Jennifer R. Trotter, CC BY-SA 4.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "f76668d6af464900f1a1",
+        "cardDigest": "3459aa32bca492bb03a0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "improved",
+        "window": "improved",
+        "windowChange": "replaced",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Greenlee on levelling, the five associated mounds, cooking balls, imported stones and mound rank against the World Heritage description and the state’s three-stage account of Mound A. Grooms et al. distinguish the much earlier work at Jaketown. Kept wh-159 and us-013 on the complex with their approximate BP and BCE scales. The registry centre is north of the earthworks. Used the WHC property reference N32 38 13 W91 24 23 in citedWindows, checked against the wooded mound and clearing, without assigning it to the peak. Article, regional links and Trotter’s aerial view cover the same property. Checked Jennifer R. Trotter, CC BY-SA 4.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
+        "issues": []
+      }
+    ]
   },
   "Pseira": {
     "reviewedOn": "2026-12-27",
@@ -43985,7 +45771,7 @@
   "Pungnaptoseong": {
     "reviewedOn": "2026-12-27",
     "digest": "ad4ce2868e0ec6ca8683",
-    "cardDigest": "1cadf52f12b0da680ca0",
+    "cardDigest": "d332f48a2ea8bcf2c88e",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -44015,7 +45801,44 @@
         "third work",
         "date or period"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "ad4ce2868e0ec6ca8683",
+        "cardDigest": "1cadf52f12b0da680ca0",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "kept",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Sin reports the 1999 and 2011 east wall cuts and a width of 43 m. Kim traces competing capital identifications and the shift after 1997. Distinguished the settlement span from construction and the northern fortress of Samguk sagi 25 from its modern identification. Checked the redirect to the romanised article and ko-139 on the earthen perimeter in imagery. Used Straitgate’s migrated licence. Checked Straitgate at the English-language Wikipedia, CC BY-SA 3.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Checked relief and recentre in the undated view.",
+        "issues": [
+          "Verify ko-139’s c. 250–450 CE wall phases from published section dates. The two AKS articles and Kim on state formation cannot fix both endpoints. Check the identification of the fortress taken in 475 against that sequence."
+        ],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "blocked",
+          "needs": [
+            "third work",
+            "date or period"
+          ]
+        }
+      }
+    ]
   },
   "Qafzeh_Cave": {
     "reviewedOn": "2026-12-27",
@@ -44106,7 +45929,7 @@
   "Royal_Cemetery_at_Ur": {
     "reviewedOn": "2026-12-27",
     "digest": "af94181f3c5c52327a63",
-    "cardDigest": "50ec61b92cd83d2f9f63",
+    "cardDigest": "7ed4981244d669a8a203",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -44135,7 +45958,43 @@
       "needs": [
         "compare dates"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "af94181f3c5c52327a63",
+        "cardDigest": "50ec61b92cd83d2f9f63",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "improved",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Read Hafford on the sixteen and the seals, Hafford and Skovronsky on the full sequence and Greenfield et al. on the early graves. Reconciled the glossary date by naming its scope. The British Museum places the Standard in PG 779, separate from Puabi. Checked the dedicated article, object links and Fonseca Mata’s own detail. Removed the duplicated site classification and the field-wide Tell el-Muqayyar fallback. Checked Juan Carlos Fonseca Mata, CC BY-SA 4.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Confirmed the map stays hidden.",
+        "issues": [
+          "Compare wh-181’s c. 2600–2500 royal range with Hafford’s c. 2450 Puabi, the Great Death Pit count and the revised grave phasing. Register the cemetery plan against the Ur survey before restoring a window."
+        ],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "blocked",
+          "needs": [
+            "compare dates"
+          ]
+        }
+      }
+    ]
   },
   "Royal_necropolis_of_Byblos": {
     "reviewedOn": "2026-12-27",
@@ -44234,7 +46093,7 @@
   "Sahul": {
     "reviewedOn": "2026-12-27",
     "digest": "2d001a18f97888495d26",
-    "cardDigest": "90ba9d631625266af5a8",
+    "cardDigest": "d2891a64ff6956e22449",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -44263,7 +46122,43 @@
       "needs": [
         "third work"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "2d001a18f97888495d26",
+        "cardDigest": "90ba9d631625266af5a8",
+        "status": "blocked",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "blocked",
+        "window": "blocked",
+        "windowChange": "removed",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "blocked",
+        "related": "ok",
+        "notes": "Gandini et al. set the short and long models side by side and support settlement by 60 ka. Bird et al. model routes, drift and directed travel, not a witnessed crossing. Kept wh-092’s possible 65 ka as a hypothesis. Checked the article, New Guinea link, Kanguole’s SVG, Natural Earth coastlines, NOAA ETOPO2 basis and Chumwa’s CC BY-SA 3.0 predecessor. Removed the Torres Strait point because it centres the modern sea. Checked Kanguole, after Maximilian Dörrbecker (Chumwa), CC BY-SA 4.0, via Wikimedia Commons. Tested at 1280 light and 390 dark with search, keyboard opening, first citation and return, source links, related terms, scroll and fit, and Escape. Decoded the saved image, checked alt text and opened the viewer and credit. Confirmed the map stays hidden.",
+        "issues": [
+          "A present-day point cannot represent the continent. Check whether a sourced low-sea-level extent can be shown at the appropriate date and review wh-092’s explicitly named Torres Strait locator with it."
+        ],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "blocked",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Samos": {
     "reviewedOn": "2026-12-27",
@@ -45806,7 +47701,7 @@
   "Zhoukoudian": {
     "reviewedOn": "2026-12-27",
     "digest": "e4aa6db70084ea813611",
-    "cardDigest": "c477b6c56e1a09937111",
+    "cardDigest": "bc158950e54c2b61b5d5",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -45826,7 +47721,34 @@
     "cards": "improved",
     "related": "ok",
     "notes": "Huang et al. distinguish the disputed combustion deposits from layer 4, Smithsonian gives the fossil range, Li’s abstract gives minimum ages and d’Errico’s identifies the pierced teeth. Checked Choukoutien, Dragon Bone Hill and Peking Man. Both old article links described the town. Q499552 P625 at the cave complex is about 200 m from UNESCO’s reference (Esri 16/24884/53871). The decoded card index changes only wh-025 and wh-026. Checked Finblanco’s public-domain Locality 1 and Yan Li’s CC BY-SA 3.0 replica. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls. The new locator name initially produced no card mark. Identifying the Zhoukoudian Peking Man Site in each image caption restored both markers.",
-    "issues": []
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-27",
+        "digest": "e4aa6db70084ea813611",
+        "cardDigest": "c477b6c56e1a09937111",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "ok",
+        "windowChange": "corrected",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Huang et al. distinguish the disputed combustion deposits from layer 4, Smithsonian gives the fossil range, Li’s abstract gives minimum ages and d’Errico’s identifies the pierced teeth. Checked Choukoutien, Dragon Bone Hill and Peking Man. Both old article links described the town. Q499552 P625 at the cave complex is about 200 m from UNESCO’s reference (Esri 16/24884/53871). The decoded card index changes only wh-025 and wh-026. Checked Finblanco’s public-domain Locality 1 and Yan Li’s CC BY-SA 3.0 replica. Tested search, keyboard, citations and return, destinations, related links, scrolling and fit at 1280 light and 390 dark. Checked saved image, alt, viewer credit and Escape. Checked undated framing and map controls. The new locator name initially produced no card mark. Identifying the Zhoukoudian Peking Man Site in each image caption restored both markers.",
+        "issues": []
+      }
+    ]
   },
   "Ziggurat": {
     "reviewedOn": "2026-12-27",

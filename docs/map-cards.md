@@ -981,8 +981,12 @@ lies on top of the road that reaches it. The table's lengths are the same segmen
 - `frame: [w, s, e, n]` — the box the window opens on, just fitting, for a locator whose shapes are wider than half the globe (four regions on
   three continents would otherwise open on the middle of their box, the Atlantic). `cardLocator` reads it and `cardLocatorWindowHTML` writes it
   to the same `data-map-frame` as `members.frame`; `atlas-windows.js` fits any window's frame now, not only a members window's. A card zoom still wins.
-- `note` — one line of legend above the window (`.loc-key`), saying what the shading is and where it comes from; `<i>` and EMPTY footnote markers
-  into the card's own sources are allowed (`sanitizeHTML`, numbered by `wireFootnotes`). The refinement audits count its markers (`S.unreferenced`).
+- `note` supplies the caption above a locator (`.loc-key`), including when a war or members key explains the shading.
+  Explain why each place appears. Group places with the same role together. For a shaded area, say what it shows and where it comes from.
+  Use `<i>` and EMPTY footnote markers into the card's own sources as needed (`sanitizeHTML`, numbered by `wireFootnotes`).
+  The refinement audits count its markers (`S.unreferenced`). Without a note, `locatorFacts` uses roles and facts from the card.
+  Write a note for any extra place without a role or where the connection needs explaining. Card always shows the authored places,
+  even if the background omits their names.
 - **wh-001's shapes are derived, not drawn**: five rings from Cliopatria v0.2.0 (CC BY 4.0, already pinned in `.claude/atlas-build/sources.json`),
   each the row current when its region's first writing appears — Sumerian City-States 3200 BCE, Early Dynastic Egypt 3000 BCE, Shang 1240 BCE,
   Olmec 650 BCE, Zapotec 500 BCE — simplified (Douglas–Peucker at 0.04°) and rounded to 0.01°; the card cites Cliopatria as source 13 and Woods,
