@@ -34559,7 +34559,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // The embossed edge uses a darker shade of each scene's lower fifth,
   // averaged across the phone, tablet and desktop artwork.
   const SPARK_STUDY_EDGES = new Map([
-    ["col-8", "#05576C"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
+    ["col-8", "#6D2D29"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
     ["col-40", "#5B1129"], ["ww2", "#064752"], ["col-41", "#054D7A"],
     ["col-42", "#658A9E"], ["china", "#00423C"], ["japan", "#161245"],
     ["korea", "#044C60"], ["col-43", "#662046"], ["france", "#468227"],
