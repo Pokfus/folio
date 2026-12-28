@@ -326,7 +326,8 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
     check("…and nothing was recorded before it", (await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("folio_v1")).cards || {}).length)) === 0);
 
     head("8) answer before revealing");
-    await seed({ active: ["wh-evolution"], cards: {}, orderPicked: { "review:all": "" }, settings: Object.assign({}, await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).settings), { attemptFirst: true }) });
+    await seed({ active: ["wh-evolution"], cards: {}, deckOpts: { "wh-evolution": { answerMode: "write" } },
+                 orderPicked: { "review:all": "" }, settings: Object.assign({}, await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).settings), { attemptFirst: true }) });
     await startStudy();
     check("Reveal is held back", await page.$eval("#reveal-btn", (e) => e.disabled));
     check("an escape hatch is offered beside it", !!(await page.$("#dunno-btn")));

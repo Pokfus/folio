@@ -199,6 +199,7 @@ const server = http.createServer((req, res) => {
   let visit = 0;
   const study = async (id) => {
     await page.addInitScript((cid) => {
+      localStorage.setItem("folio_v1", JSON.stringify({ deckOpts: { "flags-world": { answerMode: "write" } } }));
       localStorage.setItem("folio_tour_v1", "1");
       localStorage.setItem("folio_marker_tour_v1", "1");
       sessionStorage.setItem("folio_study_v1", JSON.stringify({ scope: { type: "card", id: cid }, queue: [cid], id: cid, qi: 0, rev: false, studied: 0 }));

@@ -2886,6 +2886,20 @@ body.grading .stage{padding-bottom:150px;}
 .opt.wrong{background:var(--zh-wash); border-color:var(--zh); color:var(--zh);}
 .opt.wrong .key{border-color:var(--zh); color:var(--zh);}
 .opt[disabled]{cursor:default;}
+.study-choices{grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:16px;}
+.study-choices .opt{min-width:0; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;}
+.study-choices .opt.picked{border-color:var(--indigo); background:var(--indigo-wash);}
+.study-choices .opt:disabled{transform:none; box-shadow:none; opacity:1;}
+.study-choices .opt:is(.correct,.wrong) .key{font-size:15px;}
+.study-card .blank-graded.choice-answer{display:inline; white-space:normal; overflow-wrap:anywhere;}
+.flag-choices img{min-width:0; width:100%; height:clamp(62px,14vw,100px); object-fit:contain;}
+.flag-choices .opt[title]{cursor:zoom-in;}
+@media(max-width:600px){
+  .study-choices:not(.flag-choices){grid-template-columns:minmax(0,1fr);}
+  .study-choices{gap:8px;}
+  .study-choices .opt{padding:10px 12px;}
+  .flag-choices .opt{flex-direction:column-reverse; gap:6px; padding:8px;}
+}
 .dc-meta{display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 
 /* True or False minigame */
@@ -11715,6 +11729,9 @@ body.first-home .stage{max-width:none; padding:0;}
   border-radius:11px; padding:9px 3px; font:700 14px/1.2 var(--display); min-height:48px; cursor:pointer;
 }
 .welcome-grades button span{font:500 12px/1.2 var(--sans); letter-spacing:0;}
+.welcome-options{grid-template-columns:repeat(2,minmax(0,1fr));}
+.welcome-options button{background:var(--indigo-wash); color:var(--ink); border:1px solid var(--rule); font-size:16px;}
+.welcome-options button:hover{border-color:var(--indigo); color:var(--indigo);}
 .welcome-grades [data-demo="again"]{background:#ffebed; color:#b51c40;}
 .welcome-grades [data-demo="hard"]{background:#fff0d6; color:#984801;}
 .welcome-grades [data-demo="good"]{background:#e2f1ff; color:#104dc0;}

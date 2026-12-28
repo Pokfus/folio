@@ -109,8 +109,11 @@ const CARD = () => {
     }));
     check("first paint shows the card without overlays or dashboard at " + viewport.width, !start.blocked && !start.dashboard && start.fits);
     check("three live subjects and a version in the footer", start.subjects.join() === "col-8,geo-world,astro" && start.version);
+    check("the introductory example offers four rivers", await page.locator(".welcome-options [data-river]").count() === 4);
     for (const grade of ["again", "hard", "good", "easy"]) {
-      await page.click('[data-demo="show"]');
+      const correct = grade === "good" || grade === "easy";
+      await page.locator(correct ? '[data-river="Nile"]' : '[data-river]:not([data-river="Nile"])').first().click();
+      check("the example marks the chosen river", (await page.innerText(".welcome-answer")).startsWith(correct ? "Correct" : "Not quite"));
       check("the answer and four ratings are visible", await page.isVisible(".welcome-answer") &&
         await page.locator(".welcome-grades button:visible").count() === 4);
       await page.click('[data-demo="' + grade + '"]');
@@ -126,7 +129,8 @@ const CARD = () => {
     await page.waitForSelector("#smpShow");
     check("the subject opens the real ten-card preview", await page.evaluate(() => location.hash === "#sample/col-8"));
     check("the navigation stays consistent", before.includes("Subjects") && before.join() === (await tabs()).join());
-    await page.click("#smpShow");
+    check("preview cards also offer four choices", await page.locator(".study-choices .opt").count() === 4);
+    await page.locator(".study-choices .opt").first().click();
     check("preview ratings explain each choice and details start folded", await page.locator(".smp-ratings button span:visible").count() === 4 &&
       await page.isVisible(".smp-more:not([open]) summary"));
     await page.click(".smp-more summary");
