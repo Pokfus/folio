@@ -1,5 +1,5 @@
 {
- "status": "BEFORE and isolated projections only",
+ "status": "Original, isolated alternatives and installed result",
  "baseline": "030c145ae3b80c609e2559c54f59d0d061720fcd",
  "history_sha256": "b10d90106f90b3c14b0d5020185624efcdae758f0a1a43ae57e0342a9f539056",
  "frames": [
@@ -570,5 +570,473 @@
    "lat": "56.77102572"
   }
  ],
- "after": null
+ "after": {
+  "integratedMain": "5803a52914d11eab9613353860b298b30fa4ba01",
+  "release": "969324c4f",
+  "version": "1.2368",
+  "history_sha256": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
+  "historyBytes": 12295440,
+  "historyDelta": 40596,
+  "protected": 5691,
+  "trialDiscrepancies": [],
+  "allCompared": 5453,
+  "outside": {
+   "kind|cards": 1,
+   "cards": 7
+  },
+  "renumberedOnly": 2836,
+  "year1300": [
+   1300,
+   42,
+   14,
+   1,
+   0,
+   0,
+   0,
+   57,
+   57
+  ],
+  "counts": {
+   "vertices": 607806,
+   "arcs": 159213,
+   "faces": 4950,
+   "entities": 740,
+   "steps": 5353
+  },
+  "1299": {
+   "records": 911,
+   "occupied": 290,
+   "gains": 0,
+   "lost": 0,
+   "transfers": 0
+  },
+  "1300": {
+   "records": 911,
+   "occupied": 497,
+   "gains": 212,
+   "lost": 5,
+   "transfers": 11
+  },
+  "1301": {
+   "records": 911,
+   "occupied": 290,
+   "gains": 0,
+   "lost": 0,
+   "transfers": 0
+  },
+  "islands": {
+   "epochs": [
+    [
+     1279,
+     1284
+    ],
+    [
+     1285,
+     1293
+    ],
+    [
+     1294,
+     1299
+    ],
+    [
+     1300,
+     1300
+    ],
+    [
+     1301,
+     1304
+    ],
+    [
+     1305,
+     1313
+    ],
+    [
+     1314,
+     1314
+    ]
+   ],
+   "checked": 1013,
+   "unconfirmed": 0,
+   "partial": 2,
+   "samples": 18642,
+   "confirmed": 18640
+  },
+  "frames": [
+   {
+    "expected": 816,
+    "verified": 816,
+    "archiveSha256": "3b71405c9fa886ae3709af4a7047f541f4b8b6f8f3eab997184bfb0c7de4b3b3",
+    "titles": 1451,
+    "offOwner": 147,
+    "water": 45,
+    "boxOverlaps": 425,
+    "memberOverlaps": 0,
+    "clips": 0,
+    "zoomAdjusted": 0,
+    "matchedYearDeltas": 480
+   },
+   {
+    "expected": 160,
+    "verified": 160,
+    "archiveSha256": "e9c541b5d1a34f721ac4e489dddaeaffd0ad3ccb10fecca92833dc2612892615",
+    "titles": 84,
+    "offOwner": 2,
+    "water": 1,
+    "boxOverlaps": 4,
+    "memberOverlaps": 0,
+    "clips": 0,
+    "zoomAdjusted": 0,
+    "matchedYearDeltas": 40
+   }
+  ],
+  "controls": {
+   "count": 68,
+   "windows": 8,
+   "sha256": "93f715ece6abf2476792e849d823234ae54b0e1533e0a4ecd7293b7dbf496634"
+  },
+  "paired": {
+   "1292 full": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1292 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1293 full": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1293 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1298 full": {
+    "total": 13,
+    "pngChanged": 13,
+    "semantic": 0
+   },
+   "1298 map": {
+    "total": 13,
+    "pngChanged": 5,
+    "semantic": 0
+   },
+   "1299 full": {
+    "total": 130,
+    "pngChanged": 67,
+    "semantic": 0
+   },
+   "1299 map": {
+    "total": 130,
+    "pngChanged": 28,
+    "semantic": 0
+   },
+   "1300 full": {
+    "labels": 84,
+    "steps": 166,
+    "pick": 34,
+    "stack": 38,
+    "total": 166,
+    "pngChanged": 133,
+    "semantic": 166
+   },
+   "1300 map": {
+    "labels": 85,
+    "steps": 166,
+    "pick": 34,
+    "stack": 34,
+    "total": 166,
+    "pngChanged": 126,
+    "semantic": 166
+   },
+   "1300 personal": {
+    "total": 14,
+    "pngChanged": 10,
+    "semantic": 0
+   },
+   "1301 full": {
+    "total": 130,
+    "pngChanged": 70,
+    "semantic": 0
+   },
+   "1301 map": {
+    "total": 130,
+    "pngChanged": 27,
+    "semantic": 0
+   },
+   "1302 full": {
+    "total": 13,
+    "pngChanged": 13,
+    "semantic": 0
+   },
+   "1302 map": {
+    "total": 13,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1303 full": {
+    "total": 13,
+    "pngChanged": 13,
+    "semantic": 0
+   },
+   "1303 map": {
+    "total": 13,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1370 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1370 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1371 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1371 map": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1380 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1380 map": {
+    "total": 2,
+    "pngChanged": 2,
+    "semantic": 0
+   },
+   "1459 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1459 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1485 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1485 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1511 full": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   },
+   "1511 map": {
+    "total": 2,
+    "pngChanged": 1,
+    "semantic": 0
+   }
+  },
+  "selection": {
+   "tap": {
+    "rows": 866,
+    "controls": 531,
+    "stats": {
+     "1299 full": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1299 map": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1299 personal": {
+      "inactiveExplicit": 55,
+      "active": 4,
+      "owner": 4,
+      "first": 4,
+      "any": 4,
+      "explicit": 4
+     },
+     "1300 full": {
+      "active": 57,
+      "owner": 56,
+      "first": 54,
+      "any": 55,
+      "explicit": 57,
+      "inactiveExplicit": 2
+     },
+     "1300 map": {
+      "active": 57,
+      "owner": 56,
+      "first": 55,
+      "any": 55,
+      "explicit": 57,
+      "inactiveExplicit": 2
+     },
+     "1300 personal": {
+      "inactiveExplicit": 55,
+      "active": 4,
+      "owner": 4,
+      "first": 4,
+      "any": 4,
+      "explicit": 4
+     },
+     "1301 full": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1301 map": {
+      "active": 26,
+      "owner": 26,
+      "first": 25,
+      "any": 25,
+      "explicit": 26,
+      "inactiveExplicit": 33
+     },
+     "1301 personal": {
+      "inactiveExplicit": 55,
+      "active": 4,
+      "owner": 4,
+      "first": 4,
+      "any": 4,
+      "explicit": 4
+     }
+    }
+   },
+   "close": {
+    "rows": 310,
+    "controls": 310,
+    "stats": {
+     "1300 full": {
+      "inactiveExplicit": 80
+     },
+     "1300 map": {
+      "inactiveExplicit": 80
+     },
+     "1300 personal": {}
+    }
+   }
+  },
+  "pairChanges": {
+   "1299 map tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1299 full tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1299 personal tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1300 map tap": {
+    "pairs": 59,
+    "ground": 32,
+    "selected": 32,
+    "card": 32,
+    "open": 30,
+    "explicit": 12,
+    "direct_open": 12,
+    "success": 32,
+    "active": 31
+   },
+   "1300 full tap": {
+    "pairs": 59,
+    "ground": 32,
+    "selected": 31,
+    "card": 31,
+    "open": 30,
+    "explicit": 12,
+    "direct_open": 12,
+    "success": 32,
+    "active": 31
+   },
+   "1300 personal tap": {
+    "pairs": 59,
+    "ground": 1,
+    "selected": 1,
+    "card": 1,
+    "open": 1,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1301 map tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1301 full tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1301 personal tap": {
+    "pairs": 59,
+    "explicit": 12,
+    "direct_open": 12
+   },
+   "1300 map close": {
+    "pairs": 155,
+    "ground": 45,
+    "selected": 45,
+    "card": 45,
+    "open": 42
+   },
+   "1300 full close": {
+    "pairs": 155,
+    "ground": 45,
+    "selected": 44,
+    "card": 44,
+    "open": 41
+   }
+  },
+  "java": {
+   "pairs": 6,
+   "firstTry": 12,
+   "target": "6000.0"
+  },
+  "matchedArchiveSha256": "00d655b1922eed3610e16b9d7d16b52fb71089997982848f4b2bf3fb26153a97",
+  "details": [
+   "face-balance.csv",
+   "frame-diff.csv",
+   "control-diff.csv",
+   "installed-intervals.csv",
+   "outside.csv",
+   "pixels.csv",
+   "selection-diff.csv",
+   "java.csv",
+   "lemnos.csv",
+   "access.csv",
+   "sizes.csv"
+  ]
+ }
 }
