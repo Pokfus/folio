@@ -769,6 +769,22 @@ Add the complete Menorca polygon to the three components of Majorca. The other f
 
 Add the complete Chios polygon to Byzantium before the Zaccaria acquisition. The six other Genoese parts lie outside the box. Genoa excludes this part under §8.61. The checked donor measures 1,348.46 km².
 
+### 8.64 England (5200.1, 1200)
+
+Keep only the British component of the Angevin row (148,823.04 km²). London is inside, Dublin and Rouen outside. No extra division of the March is drawn. The checked interior point is (-1.5668936, 52.9563599). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.65 Lordship of Ireland (5200.2, 1200)
+
+Keep the separate Irish polygon (30,998.86 km²) for the lordship. It includes Dublin. It cannot resolve the limits of local government, and neither the later 1300 outline nor the Pale supplies land. The checked interior point is (-7.0330030, 53.3608265). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.66 Angevin lands (5200.0, 1200)
+
+Keep the whole continental polygon (243,319.44 km²), including Rouen and Bordeaux. John’s French fiefs get a descriptive selection. These three mutually exclusive selectors exhaust the source once. The checked interior point is (1.1709674, 46.4801998). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.67 Kingdom of Norway (5167.0, 1199–1201)
+
+Exclude the northern Scottish mainland polygon (9,979.36 km²). Retain the distinct islands, including Orkney and Shetland. The exclusion does not assign that land to Scotland. The checked interior point is (-4.3892662, 58.2503815). The row hash is `772fe7b51ea6f15dc9d91796bfc78bd9a1cfdd8668089ae4cde5b08ad0ffad80`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's
