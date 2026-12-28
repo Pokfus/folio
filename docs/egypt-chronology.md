@@ -316,6 +316,8 @@ that turns on them says that the order is disputed. (2) Many now make Takelot II
 (3) The rulers and seat of the 23rd Dynasty are disputed. (4) Piye's campaign in Egypt is c. 727 BCE on the house's figures (`eg-488`, `eg-489`).
 (5) The Assyrian sack of Thebes is c. 663 BCE; 664 and 661 are also printed.
 
+The Banishment Stela (`eg-470`) opens on day 29 of the third month of summer in Year 25, possibly of Smendes. The year of the oracle is lost. For the proposed attribution to Amenemnisu, UCL gives 1044/43 to 1040/39 BCE. The house dates use c. 1043 – 1039 BCE and the Metropolitan Museum gives c. 1044 – 1040 BCE. The Louvre leaves the reign open and dates the discovery to February 1860. See Ritner no. 28 and Louvre E 7822.
+
 ## The 26th Dynasty to the Ptolemies, king by king
 
 Added in Dec 2026 for `eg-501`–`eg-600`, before any card was written. Two lists that each name Shaw's *Oxford History* (2000) as their source

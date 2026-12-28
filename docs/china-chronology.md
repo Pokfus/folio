@@ -1289,7 +1289,7 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 | Pan Jixun | Birth: 1521 / Third term: From March 1578; works completed March 1580 / Book: 1590, Hefang yilan, on river control / Death: 20 May 1595 (age 73–74) | the card’s sources (`cnh-805`) |
 | Fish-scale registers | Early survey: 1387, or 1379 by a local history / Later survey: 1581, under the Wanli emperor / Last compiled: 1866, under the Qing | the card’s sources (`cnh-807`) |
 | Rent resistance | Early revolt: 1448 – 1449, led by Deng Maoqi in Fujian / Ordinance: 1727, by the Qing central government | the card’s sources (`cnh-808`) |
-| Ban liang | First cast: 336 BCE or c. 340 BCE, by Qin / Empire’s coin: 221 BCE, after Qin unified China / Four-zhu coin: 175 BCE, under Emperor Wen of Han / Replaced: 118 BCE, by the five-zhu coin | the card’s sources (`cnh-809`) |
+| Ban liang | Qin first cast it c. 340 BCE or in the 330s BCE, possibly 336 BCE. Imperial coin from 221 BCE, eight zhu in 186 BCE, four zhu in 175 BCE. Replaced in 118 BCE or, on a different chronology, 119 BCE. | Thierry, Kakinuma, Lacouperie, Sima Qian and the British Museum (`cnh-809`). See also `cnh-176` and `cnh-249` for the conventional years. |
 | Great Ming Treasure Note | First issued: 1375, by an office founded in 1374 / Silver tax: 1436, for southern tax grain | the card’s sources (`cnh-810`) |
 | Sycee | Taxed in silver: 1436, for southern land tax due in grain / Single whip: 1581, silver taxes across the empire / Abolished: 5 April 1933, for the silver dollar | the card’s sources (`cnh-811`) |
 | Hankou | River shifted: 1465 – 1470, linked to the town’s founding / Opened to trade: 9 March 1861, to British ships / Burned: 31 October 1911, on a Qing general’s order / Merged: 1927, with Wuchang and Hanyang | the card’s sources (`cnh-812`) |
@@ -1426,7 +1426,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Strange Tales from a Chinese Studio: preface dated / author’s death / first printed / full count | Spring 1679 / 25 February 1715, before it was printed / 1766, with 431 stories / 491 stories by one count, 499 by another | the card’s sources (`cnh-933`) |
 | Peony Pavilion: author / preface dated | Tang Xianzu, 1550–1616 / Autumn 1598 | the card’s sources (`cnh-934`) |
 | Wenxin Diaolong: completed / oldest print / length | c. 500 CE, by one estimate / 1355 / 50 chapters | the card’s sources (`cnh-935`) |
-| Bamboo and wooden slips: main use began / oldest yet found / paper at court / usual length | c. 450 BCE / c. 433 BCE, in a marquis’s tomb / 105 CE, offered by Cai Lun / 23 – 24 cm (9 – 9.5 in) near Dunhuang | the card’s sources (`cnh-936`) |
+| Bamboo and wooden slips | Main use c. 450 BCE to the early 4th century CE. Funeral lists for Marquis Yi c. 433 BCE. Cai Lun presented paper in 105 CE and slips remained in use as late as the 7th century CE. | Liu et al., Habberstad, *Hou Hanshu* and Staack (`cnh-936`). See also Guodian (`cnh-838`). |
 | Wang Yuanlu: birth / found cave / sold scrolls / death | c. 1849 / 22 June 1900 (age c. 50–51) / 29 May 1907 to Stein, 1908 to Pelliot / 3 June 1931 (age c. 81–82) | the card’s sources (`cnh-937`) |
 | Tianyi Pavilion: built / worst theft / made a museum | 1561 – 1566 / 1914, almost half its best titles / 1994 | the card’s sources (`cnh-938`) |
 | Diary of a Madman: written / printed | April 1918, the date at its close / 15 May 1918 | the card’s sources (`cnh-939`) |
@@ -1733,6 +1733,7 @@ cnh-891: 749; 720; 814; 988
 cnh-895: 408; 423; 446; 452
 cnh-921: 179; 137; 133; 132; 117; 118
 cnh-923: 1250; 1260; 1321; 1324
+cnh-936: 450; 433; 105
 cnh-937: 1849; 1900; 1907; 1908; 1931
 cnh-941: 1902; 1954; 1955; 1978; 1979; 1985
 cnh-942: 1889; 1913; 1929; 1918; 1966
@@ -2011,7 +2012,7 @@ cnh-802: 533; 544
 cnh-803: 7000; 5300; 5000
 cnh-804: 246; 95
 cnh-807: 1379
-cnh-809: 336; 340; 221; 175; 118
+cnh-809: 336; 340; 221; 175; 118; 119
 cnh-810: 1374
 cnh-812: 1465
 cnh-813: 1472
