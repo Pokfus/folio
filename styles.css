@@ -2891,14 +2891,10 @@ body.grading .stage{padding-bottom:150px;}
   min-width:0; min-height:46px; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;
   justify-content:center; text-align:center; font-weight:600;
 }
-/* Match the question blank until the answer is revealed. Keep keyboard focus separate. */
 :is(.study-choices,.welcome-options):not(.answered) > button{
-  position:relative; background:var(--card); color:var(--ink); border:1px solid var(--rule);
+  background:var(--card); color:var(--ink); border:1px solid var(--rule);
 }
-:is(.study-choices,.welcome-options):not(.answered) > button::before{
-  content:""; position:absolute; inset:2px; border:2px solid var(--ochre); border-radius:8px; pointer-events:none;
-}
-:is(.study-choices,.welcome-options):not(.answered) > button:hover{border-color:var(--ochre); box-shadow:var(--shadow-sm);}
+:is(.study-choices,.welcome-options):not(.answered) > button:hover{box-shadow:var(--shadow-sm);}
 :is(.study-choices,.welcome-options):not(.answered) > button:active{box-shadow:none;}
 .study-choices .opt.picked{outline:2px solid var(--ink); outline-offset:2px;}
 .study-choices .opt:disabled{transform:none; box-shadow:none; opacity:1;}
@@ -11758,7 +11754,7 @@ body.first-home .stage{max-width:none; padding:0;}
 }
 .welcome-grades button span{font:500 12px/1.2 var(--sans); letter-spacing:0;}
 .welcome-options{grid-template-columns:repeat(2,minmax(0,1fr));}
-.welcome-options button{font-size:16px; padding-inline:10px;}
+.welcome-options button{font-size:16px;}
 .welcome-grades [data-demo="again"]{background:#ffebed; color:#b51c40;}
 .welcome-grades [data-demo="hard"]{background:#fff0d6; color:#984801;}
 .welcome-grades [data-demo="good"]{background:#e2f1ff; color:#104dc0;}

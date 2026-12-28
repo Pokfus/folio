@@ -362,14 +362,11 @@ const SETTINGS = {
     const initial = await terms();
     check("History offers four distinct answers in place of the input",
       new Set(initial).size === 4 && initial.includes("Prehistory") && !await page.$(".blank-input"), JSON.stringify(initial));
-    const blankLine = await page.locator(".question .blank").first().evaluate((b) => getComputedStyle(b).borderBottom);
-    const outlined = () => options.evaluateAll((buttons, line) => {
-      const borders = buttons.map((b) => getComputedStyle(b, "::before"));
-      return buttons.length === 4 && new Set(buttons.map((b) => getComputedStyle(b).backgroundColor)).size === 1 &&
-        borders.every((s) => s.border === line && s.borderStyle === "solid" && parseFloat(s.top) > 0);
-    }, blankLine);
-    check("each choice has an inset outline matching the question blank and shows just the answer",
-      await outlined() && JSON.stringify(await options.allTextContents()) === JSON.stringify(initial));
+    const plainChoices = () => options.evaluateAll((buttons) => buttons.length === 4 && buttons.every((b) =>
+      getComputedStyle(b).backgroundColor === getComputedStyle(b.closest(".study-card")).backgroundColor &&
+      getComputedStyle(b, "::before").content === "none"));
+    check("plain choice buttons show just the answer",
+      await plainChoices() && JSON.stringify(await options.allTextContents()) === JSON.stringify(initial));
     await page.reload();
     await options.first().waitFor();
     check("a reload preserves the order of the choices", JSON.stringify(await terms()) === JSON.stringify(initial));
@@ -403,8 +400,8 @@ const SETTINGS = {
     // Keep this check about the four flag choices, independent of the image host.
     await page.route(/wikimedia\.org/, (r) => r.fulfill({ path: path.join(ROOT, "icon.svg") }));
     await study("fd-001");
-    check("flag options use the same outline colour without letter labels",
-      await outlined() && (await options.allTextContents()).every((text) => !text.trim()));
+    check("flag options use plain buttons without letter labels",
+      await plainChoices() && (await options.allTextContents()).every((text) => !text.trim()));
     check("a reverse flag card offers four flags without a drawing pad",
       await options.locator("img").count() === 4 && !await page.$(".draw-pad") && !/draw/i.test(await page.locator(".question").textContent()));
     await options.first().click();
