@@ -1,0 +1,309 @@
+fid,name,side,other,start,end,qid
+2212,Alodia,prior,1467,347,601,Q449639
+2212,Alodia,next,7723,1502,1506,Q449639
+4257,Viking settlements,prior,4232,1018,1027,Q12567
+4257,Viking settlements,next,6250,1326,1332,Q12567
+4600,Giudicato of Arborea,prior,4541,1066,1071,Q1241847
+4600,Giudicato of Arborea,next,6233,1326,1343,Q1241847
+4619,Empire of Kanem,prior,,,,
+4619,Empire of Kanem,next,6621,1375,1384,Q1139762
+5119,Shunten Dynasty,prior,,,,
+5119,Shunten Dynasty,next,6096,1305,1313,Q6151113
+5182,Kingdom of Cyprus,prior,,,,
+5182,Kingdom of Cyprus,next,6531,1363,1486,Q213638
+5194,Kamakura Shogunate,prior,5132,1188,1191,Q736839
+5194,Kamakura Shogunate,next,6189,1326,1332,Q736839
+5211,Kathmandu,prior,,,,
+5211,Kathmandu,next,9814,1744,1747,Q3037
+5218,Texcoco,prior,,,,
+5218,Texcoco,next,6186,1326,1421,Q1178043
+5245,Chimu Empire,prior,5157,1188,1201,Q581741
+5245,Chimu Empire,next,6378,1344,1374,Q581741
+5265,Namayan,prior,,,,
+5265,Namayan,next,6606,1375,1496,Q4401026
+5359,Duchy of the Archipelago,prior,,,,
+5359,Duchy of the Archipelago,next,6088,1305,1313,Q777981
+5454,Chámpa,prior,5163,1188,1205,Q216786
+5454,Chámpa,next,6171,1314,1362,Q216786
+5563,Rasulid Dynasty,prior,,,,
+5563,Rasulid Dynasty,next,7283,1453,1458,Q2132267
+5645,Mali Empire,prior,5578,1236,1240,Q184536
+5645,Mali Empire,next,6991,1415,1462,Q184536
+5654,Khmer Empire,prior,5542,1227,1240,Q201705
+5654,Khmer Empire,next,6128,1314,1351,Q201705
+5658,County of Artois,prior,,,,
+5658,County of Artois,next,6112,1305,1325,Q778266
+5664,Lavo Kingdom,prior,4547,1066,1187,Q1332305
+5664,Lavo Kingdom,next,6437,1352,1374,Q1332305
+5722,Duchy of Aquitaine,prior,5590,1236,1249,Q7703611
+5722,Duchy of Aquitaine,next,6117,1305,1332,Q7703611
+5724,Kingdom of Portugal,prior,5659,1241,1249,Q45670
+5724,Kingdom of Portugal,next,6968,1415,1421,Q45670
+5757,County of Holland,prior,,,,
+5757,County of Holland,next,6085,1305,1351,Q762943
+5760,Mahdids,prior,5559,1236,1259,Q1884830
+5760,Mahdids,next,7445,1475,1501,Q1884830
+5770,Pandya Empire,prior,5744,1250,1259,Q844910
+5770,Pandya Empire,next,6140,1314,1325,Q844910
+5777,County of Savoy,prior,,,,
+5777,County of Savoy,next,6729,1385,1394,Q1232887
+5791,Later Mayan City-States,prior,3879,960,1259,Q28567
+5791,Later Mayan City-States,next,7091,1429,1430,Q28567
+5796,Bahrani Dynasty,prior,,,,
+5796,Bahrani Dynasty,next,7180,1440,1467,Q311341
+5797,Kakatiya Dynasty,prior,5158,1188,1259,Q2086556
+5797,Kakatiya Dynasty,next,6160,1314,1325,Q2086556
+5804,Yadava Dynasty,prior,5619,1236,1259,Q5790
+5804,Yadava Dynasty,next,6163,1314,1325,Q5790
+5808,Republic of Pisa,prior,5511,1227,1259,Q1365493
+5808,Republic of Pisa,next,6800,1395,1401,Q1365493
+5822,County of Touraine,prior,5330,1206,1271,Q605051
+5822,County of Touraine,next,6514,1363,1374,Q605051
+5826,Duchy of Styria,prior,5772,1260,1271,Q580447
+5826,Duchy of Styria,next,7018,1422,1449,Q580447
+5827,Margraviate of Brandenburg,prior,5771,1260,1271,Q148499
+5827,Margraviate of Brandenburg,next,6097,1305,1313,Q148499
+5829,Thessaly,prior,,,,
+5829,Thessaly,next,6200,1326,1332,Q166919
+5830,Teutonic Order,prior,5759,1260,1271,Q48189
+5830,Teutonic Order,next,6083,1305,1313,Q48189
+5834,Samudera Pasai Sultanate,prior,,,,
+5834,Samudera Pasai Sultanate,next,6520,1363,1458,Q3284315
+5836,County of Flanders,prior,5762,1260,1271,Q157070
+5836,County of Flanders,next,6087,1305,1325,Q157070
+5841,Dauphiné,prior,5782,1260,1271,Q151999
+5841,Dauphiné,next,6124,1314,1332,Q151999
+5849,County of Auvergne,prior,5792,1260,1271,Q1152
+5849,County of Auvergne,next,6328,1333,1351,Q1152
+5850,Old Kingdom of Norway,prior,5167,1188,1271,Q202266
+5850,Old Kingdom of Norway,next,6167,1314,1325,Q202266
+5860,Principality of Orange,prior,5807,1260,1271,Q2281221
+5860,Principality of Orange,next,7349,1459,1563,Q2281221
+5863,Comtat Venaissin,prior,,,,
+5863,Comtat Venaissin,next,6425,1352,1384,Q1122980
+5865,House of Ascania,prior,5815,1260,1271,Q168352
+5865,House of Ascania,next,6247,1326,1332,Q168352
+5866,Capetian House of Anjou,prior,5814,1260,1271,Q939200
+5866,Capetian House of Anjou,next,6245,1326,1332,Q939200
+5872,County of Périgord,prior,5286,1206,1271,Q1947408
+5872,County of Périgord,next,6296,1333,1362,Q1947408
+5876,Republic of Florence,prior,5831,1272,1278,Q148540
+5876,Republic of Florence,next,6810,1402,1486,Q148540
+5883,Duchy of Głogów,prior,5821,1272,1278,Q684501
+5883,Duchy of Głogów,next,6091,1305,1313,Q684501
+5884,Duchy of Masovia,prior,5765,1260,1278,Q2361927
+5884,Duchy of Masovia,next,6094,1305,1325,Q2361927
+5887,Kingdom of Majorca,prior,,,,
+5887,Kingdom of Majorca,next,6095,1305,1332,Q836676
+5894,County of Ampuria,prior,5593,1236,1278,Q1541699
+5894,County of Ampuria,next,6351,1344,1394,Q1541699
+5895,Duchy of Athens,prior,5437,1216,1278,Q334714
+5895,Duchy of Athens,next,6059,1305,1313,Q334714
+5896,County of Urgell,prior,5259,1202,1235,Q1514510
+5896,County of Urgell,next,6399,1344,1515,Q1514510
+5899,Duchy of Jawor,prior,,,,
+5899,Duchy of Jawor,next,6063,1305,1313,Q561204
+5901,Duchy of Legnica,prior,,,,
+5901,Duchy of Legnica,next,6067,1305,1313,Q570740
+5914,County of Armagnac,prior,5858,1272,1278,Q676745
+5914,County of Armagnac,next,6305,1333,1362,Q676745
+5917,Hoysala Kingdom,prior,5763,1260,1284,Q466581
+5917,Hoysala Kingdom,next,6194,1326,1332,Q466581
+5919,Kampili Kingdom,prior,,,,
+5919,Kampili Kingdom,next,6190,1326,1332,Q1446192
+5920,Pskov Republic,prior,,,,
+5920,Pskov Republic,next,7010,1422,1439,Q317078
+5924,Almohad Caliphate,prior,5755,1260,1284,Q199688
+5924,Almohad Caliphate,next,6274,1333,1343,Q199688
+5925,Kingdom of Denmark,prior,5750,1250,1284,Q756617
+5925,Kingdom of Denmark,next,6275,1333,1343,Q756617
+5926,(Kingdom of Denmark),prior,5739,1250,1284,Q756617
+5926,(Kingdom of Denmark),next,6294,1333,1343,Q756617
+5928,Banate of Bosnia,prior,5742,1250,1284,Q3627069
+5928,Banate of Bosnia,next,6202,1326,1332,Q3627069
+5935,Republic of Genoa,prior,5847,1272,1284,Q174306
+5935,Republic of Genoa,next,6108,1305,1313,Q174306
+5938,Republic of Venice,prior,5892,1279,1284,Q4948
+5938,Republic of Venice,next,6118,1305,1313,Q4948
+5940,Ethiopian Empire,prior,5839,1272,1284,Q207521
+5940,Ethiopian Empire,next,6265,1333,1414,Q207521
+5941,Ifat Sultanate,prior,,,,
+5941,Ifat Sultanate,next,6263,1333,1406,Q157727
+5943,County of Nevers,prior,5725,1250,1271,Q2070440
+5943,County of Nevers,next,6906,1407,1414,Q2070440
+5944,Zayyanid dynasty,prior,5596,1236,1284,Q307697
+5944,Zayyanid dynasty,next,6485,1363,1506,Q307697
+5947,Early Balinese Kingdoms,prior,4399,1046,1235,Q12491027
+5947,Early Balinese Kingdoms,next,6319,1333,1343,Q12491027
+5954,Papal States,prior,5903,1279,1284,Q170174
+5954,Papal States,next,6162,1314,1462,Q170174
+5959,Kingdom of Arles,prior,5816,1260,1284,Q3271735
+5959,Kingdom of Arles,next,6315,1333,1374,Q3271735
+5961,Kingdom of Naples,prior,,,,
+5961,Kingdom of Naples,next,7343,1459,1496,Q173065
+5968,Patriarchate of Aquileia,prior,5861,1272,1293,Q836894
+5968,Patriarchate of Aquileia,next,6156,1314,1343,Q836894
+5969,Cuzco,prior,,,,
+5969,Cuzco,next,6873,1402,1430,Q5582862
+5970,Holy Roman Empire Minor States,prior,5960,1285,1293,Q12548
+5970,Holy Roman Empire Minor States,next,6077,1305,1313,Q12548
+5971,Puebloans - Aztec Regional System,prior,5007,1152,1293,Q478805
+5971,Puebloans - Aztec Regional System,next,,,,
+5972,(Allegiance of Golden Horde to Yuan Dynasty),prior,,,,
+5972,(Allegiance of Golden Horde to Yuan Dynasty),next,6076,1305,1313,Q79965
+5973,Novgorod Republic,prior,5962,1285,1293,Q151536
+5973,Novgorod Republic,next,6155,1314,1325,Q151536
+5974,Duchy of Brittany,prior,5699,1250,1293,Q71747
+5974,Duchy of Brittany,next,6307,1333,1343,Q71747
+5975,Despotate of Epirus,prior,5908,1279,1293,Q187684
+5975,Despotate of Epirus,next,6244,1326,1343,Q187684
+5976,(Duchies of Poland),prior,5963,1285,1293,Q2984183
+5976,(Duchies of Poland),next,,,,
+5977,Malaya,prior,,,,
+5977,Malaya,next,6073,1305,1343,Q1479726
+5978,Nizhny Novgorod,prior,,,,
+5978,Nizhny Novgorod,next,6684,1385,1394,Q891
+5979,Duchy of Bavaria,prior,5912,1279,1293,Q47261
+5979,Duchy of Bavaria,next,6074,1305,1325,Q47261
+5980,Duchy of Silesia,prior,5915,1279,1293,Q568638
+5980,Duchy of Silesia,next,,,,
+5981,Kingdom of Bohemia,prior,5965,1285,1293,Q42585
+5981,Kingdom of Bohemia,next,6075,1305,1313,Q42585
+5982,Duchy of Bytom,prior,5966,1285,1293,Q682001
+5982,Duchy of Bytom,next,,,,
+5983,Byzantine Empire,prior,5967,1285,1293,Q112039853
+5983,Byzantine Empire,next,6072,1305,1313,Q112039853
+5984,Kingdom of Sweden,prior,5953,1285,1293,Q34
+5984,Kingdom of Sweden,next,6165,1314,1325,Q34
+5985,Principality of Smolensk,prior,5240,1202,1240,Q1483495
+5985,Principality of Smolensk,next,6166,1314,1325,Q1483495
+5986,Eastern Ganga Kingdom,prior,5805,1260,1293,Q250515
+5986,Eastern Ganga Kingdom,next,6164,1314,1325,Q250515
+5987,Grand Duchy of Lithuania,prior,5869,1272,1293,Q49683
+5987,Grand Duchy of Lithuania,next,6161,1314,1325,Q49683
+5988,Emirate of Granada,prior,5678,1241,1293,Q238445
+5988,Emirate of Granada,next,6299,1333,1343,Q238445
+5989,Yuan Dynasty,prior,,,,
+5989,Yuan Dynasty,next,6416,1352,1362,Q7313
+5990,Kingdom of England,prior,5956,1285,1293,Q179876
+5990,Kingdom of England,next,6068,1305,1313,Q179876
+5991,Kingdom of France,prior,5958,1285,1293,Q207162
+5991,Kingdom of France,next,6069,1305,1313,Q207162
+5992,Khalji Dynasty,prior,,,,
+5992,Khalji Dynasty,next,6066,1305,1313,Q919071
+5993,Principality of Achaea,prior,5795,1260,1278,Q332005
+5993,Principality of Achaea,next,6175,1314,1325,Q332005
+5994,Grand Principality of Moscow,prior,,,,
+5994,Grand Principality of Moscow,next,6064,1305,1313,Q170770
+5995,Crown of Castile,prior,5951,1285,1293,Q217196
+5995,Crown of Castile,next,6065,1305,1332,Q217196
+5996,Kingdom of Scotland,prior,,,,
+5996,Kingdom of Scotland,next,6168,1314,1474,Q230791
+5997,Kingdom of Hungary,prior,5902,1279,1293,Q171150
+5997,Kingdom of Hungary,next,6062,1305,1313,Q171150
+5998,Principality of Pinsk,prior,,,,
+5998,Principality of Pinsk,next,6169,1314,1325,Q671362
+5999,Sukhothai Kingdom,prior,5671,1241,1293,Q863279
+5999,Sukhothai Kingdom,next,6412,1344,1351,Q863279
+6000,Majapahit,prior,,,,
+6000,Majapahit,next,6410,1344,1351,Q49326
+6001,Principality of Vladimir-Suzdal,prior,,,,
+6001,Principality of Vladimir-Suzdal,next,6058,1305,1313,Q83546
+6002,Ceylon,prior,5790,1260,1293,Q918153
+6002,Ceylon,next,6181,1314,1351,Q918153
+6003,Makuria,prior,4803,1111,1278,Q829356
+6003,Makuria,next,6896,1407,1414,Q829356
+6004,Duchy of Opole,prior,5945,1285,1293,Q661980
+6004,Duchy of Opole,next,,,,
+6005,Shan States,prior,,,,
+6005,Shan States,next,6225,1326,1362,Q4765854
+6006,Ilkhanate,prior,,,,
+6006,Ilkhanate,next,6057,1305,1313,Q178084
+6007,Duchy of Racibórz,prior,5949,1285,1293,Q700117
+6007,Duchy of Racibórz,next,,,,
+6008,Empire of Trebizond,prior,5716,1250,1293,Q178913
+6008,Empire of Trebizond,next,6053,1305,1332,Q178913
+6009,(Kingdom of England),prior,5950,1285,1293,Q179876
+6009,(Kingdom of England),next,6054,1305,1313,Q179876
+6010,House of Habsburg,prior,5897,1279,1293,Q65968
+6010,House of Habsburg,next,6055,1305,1313,Q65968
+6011,(Delhi Sultanate),prior,5783,1260,1293,Q229411
+6011,(Delhi Sultanate),next,6114,1305,1313,Q229411
+6012,Hafsid Dynasty,prior,5589,1236,1293,Q752662
+6012,Hafsid Dynasty,next,6354,1344,1351,Q752662
+6013,County of Brabant,prior,5837,1272,1293,Q751868
+6013,County of Brabant,next,6115,1305,1401,Q751868
+6014,House of Wittelsbach,prior,5893,1279,1293,Q131621
+6014,House of Wittelsbach,next,6116,1305,1325,Q131621
+6015,Hanthawaddy Kingdom,prior,,,,
+6015,Hanthawaddy Kingdom,next,6626,1375,1428,Q1572529
+6016,Swiss Confederation,prior,,,,
+6016,Swiss Confederation,next,6215,1326,1332,Q39
+6017,Kingdom of Serbia,prior,5942,1285,1293,Q241748
+6017,Kingdom of Serbia,next,6111,1305,1313,Q241748
+6018,Armenian Kingdom of Cilicia,prior,5845,1272,1293,Q335088
+6018,Armenian Kingdom of Cilicia,next,6109,1305,1325,Q335088
+6019,Phayao Kingdom,prior,,,,
+6019,Phayao Kingdom,next,6259,1333,1343,Q4202088
+6020,(Allegiance of Ilkhanate to Yuan Dynasty),prior,,,,
+6020,(Allegiance of Ilkhanate to Yuan Dynasty),next,6107,1305,1313,Q178084
+6021,County of Blôis,prior,5734,1250,1293,Q19336869
+6021,County of Blôis,next,6257,1333,1362,Q19336869
+6022,Myinsaing Kingdom,prior,,,,
+6022,Myinsaing Kingdom,next,6104,1305,1313,Q3446205
+6023,Second Bulgarian Empire,prior,5936,1285,1293,Q420759
+6023,Second Bulgarian Empire,next,6105,1305,1313,Q420759
+6024,Sunda Kingdom,prior,4287,1028,1293,Q1469742
+6024,Sunda Kingdom,next,7460,1475,1481,Q1469742
+6025,Chandela Kingdom,prior,5583,1236,1293,Q2039087
+6025,Chandela Kingdom,next,6106,1305,1313,Q2039087
+6026,Lan Na Kingdom,prior,,,,
+6026,Lan Na Kingdom,next,6338,1344,1362,Q1059707
+6027,Ngô Dynasty,prior,5891,1279,1293,Q703919
+6027,Ngô Dynasty,next,6131,1314,1362,Q703919
+6028,Duchies of Poland,prior,5890,1279,1293,Q2984183
+6028,Duchies of Poland,next,,,,
+6029,Principality of Beloozero,prior,,,,
+6029,Principality of Beloozero,next,6254,1333,1343,Q1967380
+6030,Duchy of Greater Poland,prior,5882,1279,1293,Q1515009
+6030,Duchy of Greater Poland,next,,,,
+6031,(Kingdom of France),prior,5927,1285,1293,Q207162
+6031,(Kingdom of France),next,6100,1305,1313,Q207162
+6032,Kingdom of Syrmia,prior,5929,1285,1293,Q1309492
+6032,Kingdom of Syrmia,next,6142,1314,1325,Q1309492
+6033,Principality of Minsk,prior,5930,1285,1293,Q2662372
+6033,Principality of Minsk,next,6098,1305,1313,Q2662372
+6034,(Holy Roman Empire),prior,5932,1285,1293,Q12548
+6034,(Holy Roman Empire),next,6099,1305,1313,Q12548
+6035,Duchy of Sandomierz,prior,5933,1285,1293,Q16933165
+6035,Duchy of Sandomierz,next,,,,
+6036,County of Foix,prior,5885,1279,1293,Q1481436
+6036,County of Foix,next,6287,1333,1406,Q1481436
+6037,Kashmir,prior,5550,1227,1235,Q43100
+6037,Kashmir,next,6198,1326,1332,Q43100
+6038,Sultanate of Kedah,prior,4897,1139,1293,Q1317579
+6038,Sultanate of Kedah,next,6649,1375,1458,Q1317579
+6039,Chagatai Khanate,prior,,,,
+6039,Chagatai Khanate,next,6197,1326,1343,Q487829
+6040,House of Luxembourg,prior,5823,1272,1293,Q122293
+6040,House of Luxembourg,next,6515,1363,1394,Q122293
+6041,Crown of Aragon,prior,5918,1285,1293,Q204920
+6041,Crown of Aragon,next,6089,1305,1325,Q204920
+6042,Golden Horde,prior,,,,
+6042,Golden Horde,next,6090,1305,1313,Q79965
+6043,Galicia-Volhynia,prior,,,,
+6043,Galicia-Volhynia,next,6086,1305,1313,Q239502
+6044,County of Anjou,prior,4778,1111,1125,Q2991084
+6044,County of Anjou,next,6187,1326,1332,Q2991084
+6045,Principality of Turov,prior,,,,
+6045,Principality of Turov,next,6145,1314,1325,Q671362
+6046,(Allegiance of Chagatai Khanate to Yuan Dynasty),prior,,,,
+6046,(Allegiance of Chagatai Khanate to Yuan Dynasty),next,6185,1326,1343,Q487829
+6047,Mamluk Sultanate,prior,5879,1279,1293,Q282428
+6047,Mamluk Sultanate,next,6363,1344,1351,Q282428
+6048,House of Anjou-Sicily,prior,5922,1285,1293,Q939200
+6048,House of Anjou-Sicily,next,6657,1375,1384,Q939200
+6049,(Kingdom of Bohemia),prior,5923,1285,1293,Q42585
+6049,(Kingdom of Bohemia),next,6079,1305,1313,Q42585
+6050,Tver,prior,,,,
+6050,Tver,next,6081,1305,1332,Q2288
