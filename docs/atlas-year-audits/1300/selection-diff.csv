@@ -1,0 +1,842 @@
+type,target,year,mode,lon,lat,before_active,before_attempts,before_ground,before_selected,before_card,before_open,before_explicit,before_direct_open,before_success,after_active,after_attempts,after_ground,after_selected,after_card,after_open,after_explicit,after_direct_open,after_success
+tap,contested:genoa+pisa,1299,full,9.112859375000003,42.240328125,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1299,map,9.112859375000003,42.240328125,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1299,personal,9.112859375000003,42.240328125,False,2,,,,False,contested:genoa+pisa,True,False,False,2,,,,False,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1300,full,9.112859375000003,42.240328125,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1300,map,9.112859375000003,42.240328125,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1300,personal,9.112859375000003,42.240328125,False,2,,,,False,contested:genoa+pisa,True,False,False,2,,,,False,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1301,full,9.112859375000003,42.240328125,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1301,map,9.112859375000003,42.240328125,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False,True,5,contested:genoa+pisa,pol:genoa,pol:genoa,True,contested:genoa+pisa,True,False
+tap,contested:genoa+pisa,1301,personal,9.112859375000003,42.240328125,False,2,,,,False,contested:genoa+pisa,True,False,False,2,,,,False,contested:genoa+pisa,True,False
+tap,pol:alodia,1299,full,32.952184326171874,16.786790771484373,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True
+tap,pol:alodia,1299,map,32.952184326171874,16.786790771484373,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True
+tap,pol:alodia,1299,personal,32.952184326171874,16.786790771484373,False,2,,,,False,pol:alodia,True,False,False,2,,,,False,pol:alodia,True,False
+tap,pol:alodia,1300,full,32.952184326171874,16.786790771484373,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True
+tap,pol:alodia,1300,map,32.952184326171874,16.786790771484373,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True
+tap,pol:alodia,1300,personal,32.952184326171874,16.786790771484373,False,2,,,,False,pol:alodia,True,False,False,2,,,,False,pol:alodia,True,False
+tap,pol:alodia,1301,full,32.952184326171874,16.786790771484373,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True
+tap,pol:alodia,1301,map,32.952184326171874,16.786790771484373,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True,True,1,pol:alodia,pol:alodia,pol:alodia,True,pol:alodia,True,True
+tap,pol:alodia,1301,personal,32.952184326171874,16.786790771484373,False,2,,,,False,pol:alodia,True,False,False,2,,,,False,pol:alodia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1299,full,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1299,map,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1299,personal,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1300,full,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,True,1,pol:armenian_kingdom_of_cilicia,pol:armenian_kingdom_of_cilicia,pol:armenian_kingdom_of_cilicia,True,pol:armenian_kingdom_of_cilicia,True,True
+tap,pol:armenian_kingdom_of_cilicia,1300,map,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,True,1,pol:armenian_kingdom_of_cilicia,pol:armenian_kingdom_of_cilicia,pol:armenian_kingdom_of_cilicia,True,pol:armenian_kingdom_of_cilicia,True,True
+tap,pol:armenian_kingdom_of_cilicia,1300,personal,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1301,full,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1301,map,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:armenian_kingdom_of_cilicia,1301,personal,35.42117065429687,37.25950122070313,False,2,,,,False,,False,False,False,2,,,,False,pol:armenian_kingdom_of_cilicia,True,False
+tap,pol:byzantium,1299,full,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1299,map,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1299,personal,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1300,full,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1300,map,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1300,personal,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1301,full,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1301,map,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:byzantium,1301,personal,23.38593029785156,41.51154846191405,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True,True,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pol:byzantium,True,True
+tap,pol:chagatai_khanate,1299,full,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:chagatai_khanate,1299,map,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:chagatai_khanate,1299,personal,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:chagatai_khanate,1300,full,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,True,1,pol:chagatai_khanate,pol:chagatai_khanate,pol:chagatai_khanate,True,pol:chagatai_khanate,True,True
+tap,pol:chagatai_khanate,1300,map,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,True,1,pol:chagatai_khanate,pol:chagatai_khanate,pol:chagatai_khanate,True,pol:chagatai_khanate,True,True
+tap,pol:chagatai_khanate,1300,personal,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:chagatai_khanate,1301,full,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:chagatai_khanate,1301,map,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:chagatai_khanate,1301,personal,77.52373126220702,41.054513610839834,False,2,,,,False,,False,False,False,2,,,,False,pol:chagatai_khanate,True,False
+tap,pol:champa,1299,full,108.295890625,14.155109374999999,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True
+tap,pol:champa,1299,map,108.295890625,14.155109374999999,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True
+tap,pol:champa,1299,personal,108.295890625,14.155109374999999,False,2,,,,False,pol:champa,True,False,False,2,,,,False,pol:champa,True,False
+tap,pol:champa,1300,full,108.295890625,14.155109374999999,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True
+tap,pol:champa,1300,map,108.295890625,14.155109374999999,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True
+tap,pol:champa,1300,personal,108.295890625,14.155109374999999,False,2,,,,False,pol:champa,True,False,False,2,,,,False,pol:champa,True,False
+tap,pol:champa,1301,full,108.295890625,14.155109374999999,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True
+tap,pol:champa,1301,map,108.295890625,14.155109374999999,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True,True,1,pol:champa,pol:champa,pol:champa,True,pol:champa,True,True
+tap,pol:champa,1301,personal,108.295890625,14.155109374999999,False,2,,,,False,pol:champa,True,False,False,2,,,,False,pol:champa,True,False
+tap,pol:chimu,1299,full,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:chimu,1299,map,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:chimu,1299,personal,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:chimu,1300,full,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,True,1,pol:chimu,pol:chimu,pol:chimu,True,pol:chimu,True,True
+tap,pol:chimu,1300,map,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,True,1,pol:chimu,pol:chimu,pol:chimu,True,pol:chimu,True,True
+tap,pol:chimu,1300,personal,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:chimu,1301,full,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:chimu,1301,map,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:chimu,1301,personal,-79.47537304687499,-7.170349609375,False,2,,,,False,pol:chimu,True,False,False,2,,,,False,pol:chimu,True,False
+tap,pol:crown_of_aragon,1299,full,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_aragon,1299,map,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_aragon,1299,personal,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_aragon,1300,full,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,True,1,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,True,pol:crown_of_aragon,True,True
+tap,pol:crown_of_aragon,1300,map,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,True,1,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,True,pol:crown_of_aragon,True,True
+tap,pol:crown_of_aragon,1300,personal,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_aragon,1301,full,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_aragon,1301,map,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_aragon,1301,personal,-0.29311132812499974,41.493537109375005,False,2,,,,False,pol:crown_of_aragon,True,False,False,2,,,,False,pol:crown_of_aragon,True,False
+tap,pol:crown_of_castile,1299,full,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:crown_of_castile,1299,map,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:crown_of_castile,1299,personal,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:crown_of_castile,1300,full,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,True,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,pol:crown_of_castile,True,True
+tap,pol:crown_of_castile,1300,map,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,True,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,pol:crown_of_castile,True,True
+tap,pol:crown_of_castile,1300,personal,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:crown_of_castile,1301,full,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:crown_of_castile,1301,map,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:crown_of_castile,1301,personal,-4.260471801757811,39.99827258300781,False,2,,,,False,pol:crown_of_castile,True,False,False,2,,,,False,pol:crown_of_castile,True,False
+tap,pol:dai_viet,1299,full,105.42698315429688,21.678362060546874,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True
+tap,pol:dai_viet,1299,map,105.42698315429688,21.678362060546874,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True
+tap,pol:dai_viet,1299,personal,105.42698315429688,21.678362060546874,False,2,,,,False,pol:dai_viet,True,False,False,2,,,,False,pol:dai_viet,True,False
+tap,pol:dai_viet,1300,full,105.42698315429688,21.678362060546874,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True
+tap,pol:dai_viet,1300,map,105.42698315429688,21.678362060546874,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True
+tap,pol:dai_viet,1300,personal,105.42698315429688,21.678362060546874,False,2,,,,False,pol:dai_viet,True,False,False,2,,,,False,pol:dai_viet,True,False
+tap,pol:dai_viet,1301,full,105.42698315429688,21.678362060546874,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True
+tap,pol:dai_viet,1301,map,105.42698315429688,21.678362060546874,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True,True,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,pol:dai_viet,True,True
+tap,pol:dai_viet,1301,personal,105.42698315429688,21.678362060546874,False,2,,,,False,pol:dai_viet,True,False,False,2,,,,False,pol:dai_viet,True,False
+tap,pol:delhi_sultanate,1299,full,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1299,map,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1299,personal,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1300,full,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1300,map,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1300,personal,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1301,full,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1301,map,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:delhi_sultanate,1301,personal,73.36420904541016,29.972960388183594,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True,True,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,pol:delhi_sultanate,True,True
+tap,pol:eastern_ganga_dynasty,1299,full,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:eastern_ganga_dynasty,1299,map,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:eastern_ganga_dynasty,1299,personal,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:eastern_ganga_dynasty,1300,full,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,True,1,pol:eastern_ganga_dynasty,pol:eastern_ganga_dynasty,pol:eastern_ganga_dynasty,True,pol:eastern_ganga_dynasty,True,True
+tap,pol:eastern_ganga_dynasty,1300,map,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,True,1,pol:eastern_ganga_dynasty,pol:eastern_ganga_dynasty,pol:eastern_ganga_dynasty,True,pol:eastern_ganga_dynasty,True,True
+tap,pol:eastern_ganga_dynasty,1300,personal,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:eastern_ganga_dynasty,1301,full,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:eastern_ganga_dynasty,1301,map,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:eastern_ganga_dynasty,1301,personal,84.41379638671874,21.152184082031244,False,2,,,,False,,False,False,False,2,,,,False,pol:eastern_ganga_dynasty,True,False
+tap,pol:emirate_of_granada,1299,full,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:emirate_of_granada,1299,map,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:emirate_of_granada,1299,personal,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:emirate_of_granada,1300,full,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,True,1,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,True,pol:emirate_of_granada,True,True
+tap,pol:emirate_of_granada,1300,map,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,True,1,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,True,pol:emirate_of_granada,True,True
+tap,pol:emirate_of_granada,1300,personal,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:emirate_of_granada,1301,full,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:emirate_of_granada,1301,map,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:emirate_of_granada,1301,personal,-2.5421494140624996,37.3514384765625,False,2,,,,False,pol:emirate_of_granada,True,False,False,2,,,,False,pol:emirate_of_granada,True,False
+tap,pol:empire_of_trebizond,1299,full,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:empire_of_trebizond,1299,map,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:empire_of_trebizond,1299,personal,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:empire_of_trebizond,1300,full,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,True,1,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,True,pol:empire_of_trebizond,True,True
+tap,pol:empire_of_trebizond,1300,map,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,True,1,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,True,pol:empire_of_trebizond,True,True
+tap,pol:empire_of_trebizond,1300,personal,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:empire_of_trebizond,1301,full,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:empire_of_trebizond,1301,map,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:empire_of_trebizond,1301,personal,39.420908447265624,40.88104663085938,False,2,,,,False,pol:empire_of_trebizond,True,False,False,2,,,,False,pol:empire_of_trebizond,True,False
+tap,pol:england,1299,full,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1299,map,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1299,personal,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1300,full,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1300,map,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1300,personal,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1301,full,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1301,map,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:england,1301,personal,-1.41407666015625,52.609853027343746,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True,True,1,pol:england,pol:england,pol:england,True,pol:england,True,True
+tap,pol:florence,1299,full,11.307869140625002,43.904548828125,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True
+tap,pol:florence,1299,map,11.307869140625002,43.904548828125,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True
+tap,pol:florence,1299,personal,11.307869140625002,43.904548828125,False,2,,,,False,pol:florence,True,False,False,2,,,,False,pol:florence,True,False
+tap,pol:florence,1300,full,11.307869140625002,43.904548828125,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True
+tap,pol:florence,1300,map,11.307869140625002,43.904548828125,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True
+tap,pol:florence,1300,personal,11.307869140625002,43.904548828125,False,2,,,,False,pol:florence,True,False,False,2,,,,False,pol:florence,True,False
+tap,pol:florence,1301,full,11.307869140625002,43.904548828125,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True
+tap,pol:florence,1301,map,11.307869140625002,43.904548828125,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True,True,1,pol:florence,pol:florence,pol:florence,True,pol:florence,True,True
+tap,pol:florence,1301,personal,11.307869140625002,43.904548828125,False,2,,,,False,pol:florence,True,False,False,2,,,,False,pol:florence,True,False
+tap,pol:france,1299,full,1.8445633544921871,49.07479260253906,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True
+tap,pol:france,1299,map,1.8445633544921871,49.07479260253906,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True
+tap,pol:france,1299,personal,1.8445633544921871,49.07479260253906,False,2,,,,False,pol:france,True,False,False,2,,,,False,pol:france,True,False
+tap,pol:france,1300,full,1.8445633544921871,49.07479260253906,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True
+tap,pol:france,1300,map,1.8445633544921871,49.07479260253906,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True
+tap,pol:france,1300,personal,1.8445633544921871,49.07479260253906,False,2,,,,False,pol:france,True,False,False,2,,,,False,pol:france,True,False
+tap,pol:france,1301,full,1.8445633544921871,49.07479260253906,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True
+tap,pol:france,1301,map,1.8445633544921871,49.07479260253906,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True,True,1,pol:france,pol:france,pol:france,True,pol:france,True,True
+tap,pol:france,1301,personal,1.8445633544921871,49.07479260253906,False,2,,,,False,pol:france,True,False,False,2,,,,False,pol:france,True,False
+tap,pol:galicia_volhynia,1299,full,24.298219482421874,50.842680908203135,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True
+tap,pol:galicia_volhynia,1299,map,24.298219482421874,50.842680908203135,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True
+tap,pol:galicia_volhynia,1299,personal,24.298219482421874,50.842680908203135,False,2,,,,False,pol:galicia_volhynia,True,False,False,2,,,,False,pol:galicia_volhynia,True,False
+tap,pol:galicia_volhynia,1300,full,24.298219482421874,50.842680908203135,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True
+tap,pol:galicia_volhynia,1300,map,24.298219482421874,50.842680908203135,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True
+tap,pol:galicia_volhynia,1300,personal,24.298219482421874,50.842680908203135,False,2,,,,False,pol:galicia_volhynia,True,False,False,2,,,,False,pol:galicia_volhynia,True,False
+tap,pol:galicia_volhynia,1301,full,24.298219482421874,50.842680908203135,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True
+tap,pol:galicia_volhynia,1301,map,24.298219482421874,50.842680908203135,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True,True,1,pol:galicia_volhynia,pol:galicia_volhynia,pol:galicia_volhynia,True,pol:galicia_volhynia,True,True
+tap,pol:galicia_volhynia,1301,personal,24.298219482421874,50.842680908203135,False,2,,,,False,pol:galicia_volhynia,True,False,False,2,,,,False,pol:galicia_volhynia,True,False
+tap,pol:genoa,1299,full,8.842632812500002,40.5644609375,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True
+tap,pol:genoa,1299,map,8.842632812500002,40.5644609375,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True
+tap,pol:genoa,1299,personal,8.842632812500002,40.5644609375,False,2,,,,False,pol:genoa,True,False,False,2,,,,False,pol:genoa,True,False
+tap,pol:genoa,1300,full,8.842632812500002,40.5644609375,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True
+tap,pol:genoa,1300,map,8.842632812500002,40.5644609375,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True
+tap,pol:genoa,1300,personal,8.842632812500002,40.5644609375,False,2,,,,False,pol:genoa,True,False,False,2,,,,False,pol:genoa,True,False
+tap,pol:genoa,1301,full,8.842632812500002,40.5644609375,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True
+tap,pol:genoa,1301,map,8.842632812500002,40.5644609375,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True,True,1,pol:genoa,pol:genoa,pol:genoa,True,pol:genoa,True,True
+tap,pol:genoa,1301,personal,8.842632812500002,40.5644609375,False,2,,,,False,pol:genoa,True,False,False,2,,,,False,pol:genoa,True,False
+tap,pol:golden_horde,1299,full,65.70340084838868,50.259820404052725,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True
+tap,pol:golden_horde,1299,map,65.70340084838868,50.259820404052725,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True
+tap,pol:golden_horde,1299,personal,65.70340084838868,50.259820404052725,False,2,,,,False,pol:golden_horde,True,False,False,2,,,,False,pol:golden_horde,True,False
+tap,pol:golden_horde,1300,full,65.70340084838868,50.259820404052725,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True
+tap,pol:golden_horde,1300,map,65.70340084838868,50.259820404052725,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True
+tap,pol:golden_horde,1300,personal,65.70340084838868,50.259820404052725,False,2,,,,False,pol:golden_horde,True,False,False,2,,,,False,pol:golden_horde,True,False
+tap,pol:golden_horde,1301,full,65.70340084838868,50.259820404052725,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True
+tap,pol:golden_horde,1301,map,65.70340084838868,50.259820404052725,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True,True,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,pol:golden_horde,True,True
+tap,pol:golden_horde,1301,personal,65.70340084838868,50.259820404052725,False,2,,,,False,pol:golden_horde,True,False,False,2,,,,False,pol:golden_horde,True,False
+tap,pol:grand_duchy_of_lithuania,1299,full,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:grand_duchy_of_lithuania,1299,map,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:grand_duchy_of_lithuania,1299,personal,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:grand_duchy_of_lithuania,1300,full,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,True,1,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,True,pol:grand_duchy_of_lithuania,True,True
+tap,pol:grand_duchy_of_lithuania,1300,map,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,True,1,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,True,pol:grand_duchy_of_lithuania,True,True
+tap,pol:grand_duchy_of_lithuania,1300,personal,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:grand_duchy_of_lithuania,1301,full,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:grand_duchy_of_lithuania,1301,map,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:grand_duchy_of_lithuania,1301,personal,24.222395996093756,54.35630029296876,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False,False,2,,,,False,pol:grand_duchy_of_lithuania,True,False
+tap,pol:hafsid_ifriqiya,1299,full,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hafsid_ifriqiya,1299,map,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hafsid_ifriqiya,1299,personal,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hafsid_ifriqiya,1300,full,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,True,1,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,True,pol:hafsid_ifriqiya,True,True
+tap,pol:hafsid_ifriqiya,1300,map,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,True,1,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,True,pol:hafsid_ifriqiya,True,True
+tap,pol:hafsid_ifriqiya,1300,personal,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hafsid_ifriqiya,1301,full,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hafsid_ifriqiya,1301,map,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hafsid_ifriqiya,1301,personal,9.144169189453125,35.594345947265616,False,2,,,,False,pol:hafsid_ifriqiya,True,False,False,2,,,,False,pol:hafsid_ifriqiya,True,False
+tap,pol:hanthawaddy_kingdom,1299,full,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hanthawaddy_kingdom,1299,map,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hanthawaddy_kingdom,1299,personal,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hanthawaddy_kingdom,1300,full,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,True,1,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,pol:hanthawaddy_kingdom,True,True
+tap,pol:hanthawaddy_kingdom,1300,map,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,True,1,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,pol:hanthawaddy_kingdom,True,True
+tap,pol:hanthawaddy_kingdom,1300,personal,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hanthawaddy_kingdom,1301,full,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hanthawaddy_kingdom,1301,map,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hanthawaddy_kingdom,1301,personal,95.6129489746094,16.966876220703128,False,2,,,,False,pol:hanthawaddy_kingdom,True,False,False,2,,,,False,pol:hanthawaddy_kingdom,True,False
+tap,pol:hoysala_empire,1299,full,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:hoysala_empire,1299,map,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:hoysala_empire,1299,personal,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:hoysala_empire,1300,full,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,True,1,pol:hoysala_empire,pol:hoysala_empire,pol:hoysala_empire,True,pol:hoysala_empire,True,True
+tap,pol:hoysala_empire,1300,map,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,True,1,pol:hoysala_empire,pol:hoysala_empire,pol:hoysala_empire,True,pol:hoysala_empire,True,True
+tap,pol:hoysala_empire,1300,personal,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:hoysala_empire,1301,full,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:hoysala_empire,1301,map,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:hoysala_empire,1301,personal,75.94907666015627,13.876369628906254,False,2,,,,False,,False,False,False,2,,,,False,pol:hoysala_empire,True,False
+tap,pol:ifat_sultanate,1299,full,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ifat_sultanate,1299,map,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ifat_sultanate,1299,personal,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ifat_sultanate,1300,full,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,True,1,pol:ifat_sultanate,pol:ifat_sultanate,pol:ifat_sultanate,True,pol:ifat_sultanate,True,True
+tap,pol:ifat_sultanate,1300,map,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,True,1,pol:ifat_sultanate,pol:ifat_sultanate,pol:ifat_sultanate,True,pol:ifat_sultanate,True,True
+tap,pol:ifat_sultanate,1300,personal,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ifat_sultanate,1301,full,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ifat_sultanate,1301,map,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ifat_sultanate,1301,personal,42.03487890625001,10.13216796875,False,2,,,,False,,False,False,False,2,,,,False,pol:ifat_sultanate,True,False
+tap,pol:ilkhanate,1299,full,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:ilkhanate,1299,map,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:ilkhanate,1299,personal,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:ilkhanate,1300,full,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,True,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,pol:ilkhanate,True,True
+tap,pol:ilkhanate,1300,map,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,True,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,pol:ilkhanate,True,True
+tap,pol:ilkhanate,1300,personal,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:ilkhanate,1301,full,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:ilkhanate,1301,map,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:ilkhanate,1301,personal,59.79715100097658,33.217019653320314,False,2,,,,False,,False,False,False,2,,,,False,pol:ilkhanate,True,False
+tap,pol:kakatiya_dynasty,1299,full,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kakatiya_dynasty,1299,map,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kakatiya_dynasty,1299,personal,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kakatiya_dynasty,1300,full,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,True,1,pol:kakatiya_dynasty,pol:kakatiya_dynasty,pol:kakatiya_dynasty,True,pol:kakatiya_dynasty,True,True
+tap,pol:kakatiya_dynasty,1300,map,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,True,1,pol:kakatiya_dynasty,pol:kakatiya_dynasty,pol:kakatiya_dynasty,True,pol:kakatiya_dynasty,True,True
+tap,pol:kakatiya_dynasty,1300,personal,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kakatiya_dynasty,1301,full,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kakatiya_dynasty,1301,map,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kakatiya_dynasty,1301,personal,79.14989575195314,17.509707275390625,False,2,,,,False,,False,False,False,2,,,,False,pol:kakatiya_dynasty,True,False
+tap,pol:kamakura,1299,full,139.5155064697266,36.76286560058595,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True
+tap,pol:kamakura,1299,map,139.5155064697266,36.76286560058595,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True
+tap,pol:kamakura,1299,personal,139.5155064697266,36.76286560058595,False,2,,,,False,pol:kamakura,True,False,False,2,,,,False,pol:kamakura,True,False
+tap,pol:kamakura,1300,full,139.5155064697266,36.76286560058595,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True
+tap,pol:kamakura,1300,map,139.5155064697266,36.76286560058595,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True
+tap,pol:kamakura,1300,personal,139.5155064697266,36.76286560058595,False,2,,,,False,pol:kamakura,True,False,False,2,,,,False,pol:kamakura,True,False
+tap,pol:kamakura,1301,full,139.5155064697266,36.76286560058595,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True
+tap,pol:kamakura,1301,map,139.5155064697266,36.76286560058595,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True,True,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pol:kamakura,True,True
+tap,pol:kamakura,1301,personal,139.5155064697266,36.76286560058595,False,2,,,,False,pol:kamakura,True,False,False,2,,,,False,pol:kamakura,True,False
+tap,pol:kanem_bornu,1299,full,16.004772460937502,11.8837392578125,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True
+tap,pol:kanem_bornu,1299,map,16.004772460937502,11.8837392578125,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True
+tap,pol:kanem_bornu,1299,personal,16.004772460937502,11.8837392578125,False,2,,,,False,pol:kanem_bornu,True,False,False,2,,,,False,pol:kanem_bornu,True,False
+tap,pol:kanem_bornu,1300,full,16.004772460937502,11.8837392578125,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True
+tap,pol:kanem_bornu,1300,map,16.004772460937502,11.8837392578125,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True
+tap,pol:kanem_bornu,1300,personal,16.004772460937502,11.8837392578125,False,2,,,,False,pol:kanem_bornu,True,False,False,2,,,,False,pol:kanem_bornu,True,False
+tap,pol:kanem_bornu,1301,full,16.004772460937502,11.8837392578125,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True
+tap,pol:kanem_bornu,1301,map,16.004772460937502,11.8837392578125,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True,True,1,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,True,pol:kanem_bornu,True,True
+tap,pol:kanem_bornu,1301,personal,16.004772460937502,11.8837392578125,False,2,,,,False,pol:kanem_bornu,True,False,False,2,,,,False,pol:kanem_bornu,True,False
+tap,pol:khmer,1299,full,104.78849255371095,14.647608520507813,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True
+tap,pol:khmer,1299,map,104.78849255371095,14.647608520507813,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True
+tap,pol:khmer,1299,personal,104.78849255371095,14.647608520507813,False,2,,,,False,pol:khmer,True,False,False,2,,,,False,pol:khmer,True,False
+tap,pol:khmer,1300,full,104.78849255371095,14.647608520507813,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True
+tap,pol:khmer,1300,map,104.78849255371095,14.647608520507813,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True
+tap,pol:khmer,1300,personal,104.78849255371095,14.647608520507813,False,2,,,,False,pol:khmer,True,False,False,2,,,,False,pol:khmer,True,False
+tap,pol:khmer,1301,full,104.78849255371095,14.647608520507813,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True
+tap,pol:khmer,1301,map,104.78849255371095,14.647608520507813,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True,True,1,pol:khmer,pol:khmer,pol:khmer,True,pol:khmer,True,True
+tap,pol:khmer,1301,personal,104.78849255371095,14.647608520507813,False,2,,,,False,pol:khmer,True,False,False,2,,,,False,pol:khmer,True,False
+tap,pol:kingdom_of_bohemia,1299,full,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_bohemia,1299,map,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_bohemia,1299,personal,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_bohemia,1300,full,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,True,1,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,True,pol:kingdom_of_bohemia,True,True
+tap,pol:kingdom_of_bohemia,1300,map,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,True,1,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,True,pol:kingdom_of_bohemia,True,True
+tap,pol:kingdom_of_bohemia,1300,personal,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_bohemia,1301,full,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_bohemia,1301,map,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_bohemia,1301,personal,14.25418505859375,49.794434082031245,False,2,,,,False,pol:kingdom_of_bohemia,True,False,False,2,,,,False,pol:kingdom_of_bohemia,True,False
+tap,pol:kingdom_of_cyprus,1299,full,33.1842666015625,35.029219726562495,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_cyprus,1299,map,33.1842666015625,35.029219726562495,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_cyprus,1299,personal,33.1842666015625,35.029219726562495,False,2,,,,False,pol:kingdom_of_cyprus,True,False,False,2,,,,False,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_cyprus,1300,full,33.1842666015625,35.029219726562495,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False,True,3,pol:kingdom_of_cyprus,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,True
+tap,pol:kingdom_of_cyprus,1300,map,33.1842666015625,35.029219726562495,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False,True,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,pol:kingdom_of_cyprus,True,True
+tap,pol:kingdom_of_cyprus,1300,personal,33.1842666015625,35.029219726562495,False,2,,,,False,pol:kingdom_of_cyprus,True,False,False,2,,,,False,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_cyprus,1301,full,33.1842666015625,35.029219726562495,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_cyprus,1301,map,33.1842666015625,35.029219726562495,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False,False,2,,reg:1159103411,reg:1159103411,True,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_cyprus,1301,personal,33.1842666015625,35.029219726562495,False,2,,,,False,pol:kingdom_of_cyprus,True,False,False,2,,,,False,pol:kingdom_of_cyprus,True,False
+tap,pol:kingdom_of_hungary,1299,full,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1299,map,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1299,personal,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1300,full,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1300,map,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1300,personal,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1301,full,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1301,map,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_hungary,1301,personal,20.576490966796875,47.143642333984374,False,2,,,,False,pol:kingdom_of_hungary,True,False,False,2,,,,False,pol:kingdom_of_hungary,True,False
+tap,pol:kingdom_of_majorca,1299,full,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_majorca,1299,map,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_majorca,1299,personal,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_majorca,1300,full,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,True,1,pol:kingdom_of_majorca,pol:kingdom_of_majorca,pol:kingdom_of_majorca,True,pol:kingdom_of_majorca,True,True
+tap,pol:kingdom_of_majorca,1300,map,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,True,1,pol:kingdom_of_majorca,pol:kingdom_of_majorca,pol:kingdom_of_majorca,True,pol:kingdom_of_majorca,True,True
+tap,pol:kingdom_of_majorca,1300,personal,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_majorca,1301,full,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_majorca,1301,map,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_majorca,1301,personal,2.7423271484375,42.63312792968749,False,2,,,,False,,False,False,False,2,,,,False,pol:kingdom_of_majorca,True,False
+tap,pol:kingdom_of_naples,1299,full,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_naples,1299,map,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_naples,1299,personal,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_naples,1300,full,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,True,1,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,True,pol:kingdom_of_naples,True,True
+tap,pol:kingdom_of_naples,1300,map,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,True,1,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,True,pol:kingdom_of_naples,True,True
+tap,pol:kingdom_of_naples,1300,personal,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_naples,1301,full,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_naples,1301,map,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_naples,1301,personal,15.60527392578125,40.81356494140626,False,2,,,,False,pol:kingdom_of_naples,True,False,False,2,,,,False,pol:kingdom_of_naples,True,False
+tap,pol:kingdom_of_sicily,1299,full,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_sicily,1299,map,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_sicily,1299,personal,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_sicily,1300,full,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,True,1,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,True,pol:kingdom_of_sicily,True,True
+tap,pol:kingdom_of_sicily,1300,map,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,True,1,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,True,pol:kingdom_of_sicily,True,True
+tap,pol:kingdom_of_sicily,1300,personal,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_sicily,1301,full,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_sicily,1301,map,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_sicily,1301,personal,14.545898437499998,37.505914062500004,False,2,,,,False,pol:kingdom_of_sicily,True,False,False,2,,,,False,pol:kingdom_of_sicily,True,False
+tap,pol:kingdom_of_tlemcen,1299,full,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:kingdom_of_tlemcen,1299,map,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:kingdom_of_tlemcen,1299,personal,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:kingdom_of_tlemcen,1300,full,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,True,1,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,pol:kingdom_of_tlemcen,True,True
+tap,pol:kingdom_of_tlemcen,1300,map,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,True,1,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,pol:kingdom_of_tlemcen,True,True
+tap,pol:kingdom_of_tlemcen,1300,personal,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:kingdom_of_tlemcen,1301,full,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:kingdom_of_tlemcen,1301,map,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:kingdom_of_tlemcen,1301,personal,3.1689328613281242,35.568236572265626,False,2,,,,False,pol:kingdom_of_tlemcen,True,False,False,2,,,,False,pol:kingdom_of_tlemcen,True,False
+tap,pol:lan_na,1299,full,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lan_na,1299,map,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lan_na,1299,personal,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lan_na,1300,full,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,True,1,pol:lan_na,pol:lan_na,pol:lan_na,True,pol:lan_na,True,True
+tap,pol:lan_na,1300,map,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,True,1,pol:lan_na,pol:lan_na,pol:lan_na,True,pol:lan_na,True,True
+tap,pol:lan_na,1300,personal,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lan_na,1301,full,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lan_na,1301,map,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lan_na,1301,personal,99.21166943359373,19.093294433593748,False,2,,,,False,pol:lan_na,True,False,False,2,,,,False,pol:lan_na,True,False
+tap,pol:lordship_of_ireland,1299,full,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,pol:england,pol:england,pol:england,True,pol:lordship_of_ireland,True,False
+tap,pol:lordship_of_ireland,1299,map,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,pol:england,pol:england,pol:england,True,pol:lordship_of_ireland,True,False
+tap,pol:lordship_of_ireland,1299,personal,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,pol:england,pol:england,pol:england,True,pol:lordship_of_ireland,True,False
+tap,pol:lordship_of_ireland,1300,full,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,True,1,pol:lordship_of_ireland,pol:lordship_of_ireland,pol:lordship_of_ireland,True,pol:lordship_of_ireland,True,True
+tap,pol:lordship_of_ireland,1300,map,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,True,1,pol:lordship_of_ireland,pol:lordship_of_ireland,pol:lordship_of_ireland,True,pol:lordship_of_ireland,True,True
+tap,pol:lordship_of_ireland,1300,personal,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,,,,False,pol:lordship_of_ireland,True,False
+tap,pol:lordship_of_ireland,1301,full,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,pol:england,pol:england,pol:england,True,pol:lordship_of_ireland,True,False
+tap,pol:lordship_of_ireland,1301,map,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,pol:england,pol:england,pol:england,True,pol:lordship_of_ireland,True,False
+tap,pol:lordship_of_ireland,1301,personal,-6.916188964843751,53.09114404296875,False,2,pol:england,pol:england,pol:england,True,,False,False,False,2,pol:england,pol:england,pol:england,True,pol:lordship_of_ireland,True,False
+tap,pol:majapahit,1299,full,103.68412866210936,-3.186292236328125,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True
+tap,pol:majapahit,1299,map,103.68412866210936,-3.186292236328125,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True
+tap,pol:majapahit,1299,personal,103.68412866210936,-3.186292236328125,False,2,,,,False,pol:majapahit,True,False,False,2,,,,False,pol:majapahit,True,False
+tap,pol:majapahit,1300,full,103.68412866210936,-3.186292236328125,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True,True,5,,,,False,pol:majapahit,True,False
+tap,pol:majapahit,1300,map,103.68412866210936,-3.186292236328125,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True,True,5,,,,False,pol:majapahit,True,False
+tap,pol:majapahit,1300,personal,103.68412866210936,-3.186292236328125,False,2,,,,False,pol:majapahit,True,False,False,2,,,,False,pol:majapahit,True,False
+tap,pol:majapahit,1301,full,103.68412866210936,-3.186292236328125,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True
+tap,pol:majapahit,1301,map,103.68412866210936,-3.186292236328125,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True,True,1,pol:majapahit,pol:majapahit,pol:majapahit,True,pol:majapahit,True,True
+tap,pol:majapahit,1301,personal,103.68412866210936,-3.186292236328125,False,2,,,,False,pol:majapahit,True,False,False,2,,,,False,pol:majapahit,True,False
+tap,pol:makuria,1299,full,32.51733935546874,19.916281738281253,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True
+tap,pol:makuria,1299,map,32.51733935546874,19.916281738281253,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True
+tap,pol:makuria,1299,personal,32.51733935546874,19.916281738281253,False,2,,,,False,pol:makuria,True,False,False,2,,,,False,pol:makuria,True,False
+tap,pol:makuria,1300,full,32.51733935546874,19.916281738281253,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True
+tap,pol:makuria,1300,map,32.51733935546874,19.916281738281253,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True
+tap,pol:makuria,1300,personal,32.51733935546874,19.916281738281253,False,2,,,,False,pol:makuria,True,False,False,2,,,,False,pol:makuria,True,False
+tap,pol:makuria,1301,full,32.51733935546874,19.916281738281253,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True
+tap,pol:makuria,1301,map,32.51733935546874,19.916281738281253,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True,True,1,pol:makuria,pol:makuria,pol:makuria,True,pol:makuria,True,True
+tap,pol:makuria,1301,personal,32.51733935546874,19.916281738281253,False,2,,,,False,pol:makuria,True,False,False,2,,,,False,pol:makuria,True,False
+tap,pol:mali,1299,full,-8.83106823730469,14.27552893066406,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True
+tap,pol:mali,1299,map,-8.83106823730469,14.27552893066406,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True
+tap,pol:mali,1299,personal,-8.83106823730469,14.27552893066406,False,2,,,,False,pol:mali,True,False,False,2,,,,False,pol:mali,True,False
+tap,pol:mali,1300,full,-8.83106823730469,14.27552893066406,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True
+tap,pol:mali,1300,map,-8.83106823730469,14.27552893066406,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True
+tap,pol:mali,1300,personal,-8.83106823730469,14.27552893066406,False,2,,,,False,pol:mali,True,False,False,2,,,,False,pol:mali,True,False
+tap,pol:mali,1301,full,-8.83106823730469,14.27552893066406,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True
+tap,pol:mali,1301,map,-8.83106823730469,14.27552893066406,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True,True,1,pol:mali,pol:mali,pol:mali,True,pol:mali,True,True
+tap,pol:mali,1301,personal,-8.83106823730469,14.27552893066406,False,2,,,,False,pol:mali,True,False,False,2,,,,False,pol:mali,True,False
+tap,pol:mamluk_egypt,1299,full,36.60954077148439,30.946209716796876,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True
+tap,pol:mamluk_egypt,1299,map,36.60954077148439,30.946209716796876,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True
+tap,pol:mamluk_egypt,1299,personal,36.60954077148439,30.946209716796876,False,2,,,,False,pol:mamluk_egypt,True,False,False,2,,,,False,pol:mamluk_egypt,True,False
+tap,pol:mamluk_egypt,1300,full,36.60954077148439,30.946209716796876,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True
+tap,pol:mamluk_egypt,1300,map,36.60954077148439,30.946209716796876,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True
+tap,pol:mamluk_egypt,1300,personal,36.60954077148439,30.946209716796876,False,2,,,,False,pol:mamluk_egypt,True,False,False,2,,,,False,pol:mamluk_egypt,True,False
+tap,pol:mamluk_egypt,1301,full,36.60954077148439,30.946209716796876,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True
+tap,pol:mamluk_egypt,1301,map,36.60954077148439,30.946209716796876,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True,True,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pol:mamluk_egypt,True,True
+tap,pol:mamluk_egypt,1301,personal,36.60954077148439,30.946209716796876,False,2,,,,False,pol:mamluk_egypt,True,False,False,2,,,,False,pol:mamluk_egypt,True,False
+tap,pol:myinsaing_kingdom,1299,full,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:myinsaing_kingdom,1299,map,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:myinsaing_kingdom,1299,personal,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:myinsaing_kingdom,1300,full,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,True,1,pol:myinsaing_kingdom,pol:myinsaing_kingdom,pol:myinsaing_kingdom,True,pol:myinsaing_kingdom,True,True
+tap,pol:myinsaing_kingdom,1300,map,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,True,1,pol:myinsaing_kingdom,pol:myinsaing_kingdom,pol:myinsaing_kingdom,True,pol:myinsaing_kingdom,True,True
+tap,pol:myinsaing_kingdom,1300,personal,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:myinsaing_kingdom,1301,full,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:myinsaing_kingdom,1301,map,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:myinsaing_kingdom,1301,personal,96.01921533203127,22.037489746093758,False,2,,,,False,,False,False,False,2,,,,False,pol:myinsaing_kingdom,True,False
+tap,pol:novgorod,1299,full,32.958536682128916,60.78134564208987,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True
+tap,pol:novgorod,1299,map,32.958536682128916,60.78134564208987,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True
+tap,pol:novgorod,1299,personal,32.958536682128916,60.78134564208987,False,2,,,,False,pol:novgorod,True,False,False,2,,,,False,pol:novgorod,True,False
+tap,pol:novgorod,1300,full,32.958536682128916,60.78134564208987,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True
+tap,pol:novgorod,1300,map,32.958536682128916,60.78134564208987,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True
+tap,pol:novgorod,1300,personal,32.958536682128916,60.78134564208987,False,2,,,,False,pol:novgorod,True,False,False,2,,,,False,pol:novgorod,True,False
+tap,pol:novgorod,1301,full,32.958536682128916,60.78134564208987,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True
+tap,pol:novgorod,1301,map,32.958536682128916,60.78134564208987,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True,True,1,pol:novgorod,pol:novgorod,pol:novgorod,True,pol:novgorod,True,True
+tap,pol:novgorod,1301,personal,32.958536682128916,60.78134564208987,False,2,,,,False,pol:novgorod,True,False,False,2,,,,False,pol:novgorod,True,False
+tap,pol:pandya,1299,full,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:pandya,1299,map,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:pandya,1299,personal,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:pandya,1300,full,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,True,1,pol:pandya,pol:pandya,pol:pandya,True,pol:pandya,True,True
+tap,pol:pandya,1300,map,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,True,1,pol:pandya,pol:pandya,pol:pandya,True,pol:pandya,True,True
+tap,pol:pandya,1300,personal,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:pandya,1301,full,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:pandya,1301,map,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:pandya,1301,personal,77.72666650390626,11.24743603515625,False,2,,,,False,pol:pandya,True,False,False,2,,,,False,pol:pandya,True,False
+tap,pol:papal_states,1299,full,12.769110351562498,43.24195996093749,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True
+tap,pol:papal_states,1299,map,12.769110351562498,43.24195996093749,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True
+tap,pol:papal_states,1299,personal,12.769110351562498,43.24195996093749,False,2,,,,False,pol:papal_states,True,False,False,2,,,,False,pol:papal_states,True,False
+tap,pol:papal_states,1300,full,12.769110351562498,43.24195996093749,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True
+tap,pol:papal_states,1300,map,12.769110351562498,43.24195996093749,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True
+tap,pol:papal_states,1300,personal,12.769110351562498,43.24195996093749,False,2,,,,False,pol:papal_states,True,False,False,2,,,,False,pol:papal_states,True,False
+tap,pol:papal_states,1301,full,12.769110351562498,43.24195996093749,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True
+tap,pol:papal_states,1301,map,12.769110351562498,43.24195996093749,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True,True,1,pol:papal_states,pol:papal_states,pol:papal_states,True,pol:papal_states,True,True
+tap,pol:papal_states,1301,personal,12.769110351562498,43.24195996093749,False,2,,,,False,pol:papal_states,True,False,False,2,,,,False,pol:papal_states,True,False
+tap,pol:pisa,1299,full,9.307896484375004,39.554478515625014,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True
+tap,pol:pisa,1299,map,9.307896484375004,39.554478515625014,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True
+tap,pol:pisa,1299,personal,9.307896484375004,39.554478515625014,False,2,,,,False,pol:pisa,True,False,False,2,,,,False,pol:pisa,True,False
+tap,pol:pisa,1300,full,9.307896484375004,39.554478515625014,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True
+tap,pol:pisa,1300,map,9.307896484375004,39.554478515625014,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True
+tap,pol:pisa,1300,personal,9.307896484375004,39.554478515625014,False,2,,,,False,pol:pisa,True,False,False,2,,,,False,pol:pisa,True,False
+tap,pol:pisa,1301,full,9.307896484375004,39.554478515625014,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True
+tap,pol:pisa,1301,map,9.307896484375004,39.554478515625014,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True,True,1,pol:pisa,pol:pisa,pol:pisa,True,pol:pisa,True,True
+tap,pol:pisa,1301,personal,9.307896484375004,39.554478515625014,False,2,,,,False,pol:pisa,True,False,False,2,,,,False,pol:pisa,True,False
+tap,pol:portugal_1800,1299,full,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:portugal_1800,1299,map,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:portugal_1800,1299,personal,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:portugal_1800,1300,full,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,True,1,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,True,pol:portugal_1800,True,True
+tap,pol:portugal_1800,1300,map,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,True,1,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,True,pol:portugal_1800,True,True
+tap,pol:portugal_1800,1300,personal,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:portugal_1800,1301,full,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:portugal_1800,1301,map,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:portugal_1800,1301,personal,-7.802309082031251,40.65997998046875,False,2,,,,False,pol:portugal_1800,True,False,False,2,,,,False,pol:portugal_1800,True,False
+tap,pol:principality_of_tver,1299,full,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:principality_of_tver,1299,map,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:principality_of_tver,1299,personal,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:principality_of_tver,1300,full,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,True,1,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,True,pol:principality_of_tver,True,True
+tap,pol:principality_of_tver,1300,map,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,True,1,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,True,pol:principality_of_tver,True,True
+tap,pol:principality_of_tver,1300,personal,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:principality_of_tver,1301,full,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:principality_of_tver,1301,map,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:principality_of_tver,1301,personal,36.47954931640624,57.137803222656245,False,2,,,,False,pol:principality_of_tver,True,False,False,2,,,,False,pol:principality_of_tver,True,False
+tap,pol:pskov_republic,1299,full,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1299,map,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1299,personal,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1300,full,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1300,map,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1300,personal,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1301,full,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1301,map,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:pskov_republic,1301,personal,28.53261669921875,57.65423876953127,False,2,,,,False,pol:pskov_republic,True,False,False,2,,,,False,pol:pskov_republic,True,False
+tap,pol:savoy,1299,full,6.827218749999999,45.47521875000001,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True
+tap,pol:savoy,1299,map,6.827218749999999,45.47521875000001,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True
+tap,pol:savoy,1299,personal,6.827218749999999,45.47521875000001,False,2,,,,False,pol:savoy,True,False,False,2,,,,False,pol:savoy,True,False
+tap,pol:savoy,1300,full,6.827218749999999,45.47521875000001,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True
+tap,pol:savoy,1300,map,6.827218749999999,45.47521875000001,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True
+tap,pol:savoy,1300,personal,6.827218749999999,45.47521875000001,False,2,,,,False,pol:savoy,True,False,False,2,,,,False,pol:savoy,True,False
+tap,pol:savoy,1301,full,6.827218749999999,45.47521875000001,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True
+tap,pol:savoy,1301,map,6.827218749999999,45.47521875000001,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True,True,1,pol:savoy,pol:savoy,pol:savoy,True,pol:savoy,True,True
+tap,pol:savoy,1301,personal,6.827218749999999,45.47521875000001,False,2,,,,False,pol:savoy,True,False,False,2,,,,False,pol:savoy,True,False
+tap,pol:scotland,1299,full,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:scotland,1299,map,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:scotland,1299,personal,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:scotland,1300,full,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,True,1,pol:scotland,pol:scotland,pol:scotland,True,pol:scotland,True,True
+tap,pol:scotland,1300,map,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,True,1,pol:scotland,pol:scotland,pol:scotland,True,pol:scotland,True,True
+tap,pol:scotland,1300,personal,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:scotland,1301,full,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:scotland,1301,map,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:scotland,1301,personal,-4.227563964843751,56.74407958984375,False,2,,,,False,pol:scotland,True,False,False,2,,,,False,pol:scotland,True,False
+tap,pol:seuna_dynasty,1299,full,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:seuna_dynasty,1299,map,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:seuna_dynasty,1299,personal,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:seuna_dynasty,1300,full,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,True,1,pol:seuna_dynasty,pol:seuna_dynasty,pol:seuna_dynasty,True,pol:seuna_dynasty,True,True
+tap,pol:seuna_dynasty,1300,map,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,True,1,pol:seuna_dynasty,pol:seuna_dynasty,pol:seuna_dynasty,True,pol:seuna_dynasty,True,True
+tap,pol:seuna_dynasty,1300,personal,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:seuna_dynasty,1301,full,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:seuna_dynasty,1301,map,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:seuna_dynasty,1301,personal,75.22663391113282,19.462766235351562,False,2,,,,False,,False,False,False,2,,,,False,pol:seuna_dynasty,True,False
+tap,pol:sukhothai_kingdom,1299,full,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sukhothai_kingdom,1299,map,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sukhothai_kingdom,1299,personal,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sukhothai_kingdom,1300,full,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,True,1,pol:sukhothai_kingdom,pol:sukhothai_kingdom,pol:sukhothai_kingdom,True,pol:sukhothai_kingdom,True,True
+tap,pol:sukhothai_kingdom,1300,map,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,True,1,pol:sukhothai_kingdom,pol:sukhothai_kingdom,pol:sukhothai_kingdom,True,pol:sukhothai_kingdom,True,True
+tap,pol:sukhothai_kingdom,1300,personal,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sukhothai_kingdom,1301,full,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sukhothai_kingdom,1301,map,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sukhothai_kingdom,1301,personal,100.34798034667969,16.955832641601564,False,2,,,,False,,False,False,False,2,,,,False,pol:sukhothai_kingdom,True,False
+tap,pol:sunda_kingdom,1299,full,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:sunda_kingdom,1299,map,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:sunda_kingdom,1299,personal,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:sunda_kingdom,1300,full,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,True,1,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,True,pol:sunda_kingdom,True,True
+tap,pol:sunda_kingdom,1300,map,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,True,1,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,True,pol:sunda_kingdom,True,True
+tap,pol:sunda_kingdom,1300,personal,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:sunda_kingdom,1301,full,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:sunda_kingdom,1301,map,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:sunda_kingdom,1301,personal,107.19584521484374,-6.77814111328125,False,2,,,,False,pol:sunda_kingdom,True,False,False,2,,,,False,pol:sunda_kingdom,True,False
+tap,pol:venice,1299,full,24.946360351562504,35.151399414062496,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True
+tap,pol:venice,1299,map,24.946360351562504,35.151399414062496,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True
+tap,pol:venice,1299,personal,24.946360351562504,35.151399414062496,False,2,,,,False,pol:venice,True,False,False,2,,,,False,pol:venice,True,False
+tap,pol:venice,1300,full,24.946360351562504,35.151399414062496,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True
+tap,pol:venice,1300,map,24.946360351562504,35.151399414062496,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True
+tap,pol:venice,1300,personal,24.946360351562504,35.151399414062496,False,2,,,,False,pol:venice,True,False,False,2,,,,False,pol:venice,True,False
+tap,pol:venice,1301,full,24.946360351562504,35.151399414062496,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True
+tap,pol:venice,1301,map,24.946360351562504,35.151399414062496,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True,True,1,pol:venice,pol:venice,pol:venice,True,pol:venice,True,True
+tap,pol:venice,1301,personal,24.946360351562504,35.151399414062496,False,2,,,,False,pol:venice,True,False,False,2,,,,False,pol:venice,True,False
+tap,pol:vladimir_suzdal,1299,full,39.58327697753907,57.892013793945324,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True
+tap,pol:vladimir_suzdal,1299,map,39.58327697753907,57.892013793945324,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True
+tap,pol:vladimir_suzdal,1299,personal,39.58327697753907,57.892013793945324,False,2,,,,False,pol:vladimir_suzdal,True,False,False,2,,,,False,pol:vladimir_suzdal,True,False
+tap,pol:vladimir_suzdal,1300,full,39.58327697753907,57.892013793945324,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True
+tap,pol:vladimir_suzdal,1300,map,39.58327697753907,57.892013793945324,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True
+tap,pol:vladimir_suzdal,1300,personal,39.58327697753907,57.892013793945324,False,2,,,,False,pol:vladimir_suzdal,True,False,False,2,,,,False,pol:vladimir_suzdal,True,False
+tap,pol:vladimir_suzdal,1301,full,39.58327697753907,57.892013793945324,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True
+tap,pol:vladimir_suzdal,1301,map,39.58327697753907,57.892013793945324,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True,True,1,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,True,pol:vladimir_suzdal,True,True
+tap,pol:vladimir_suzdal,1301,personal,39.58327697753907,57.892013793945324,False,2,,,,False,pol:vladimir_suzdal,True,False,False,2,,,,False,pol:vladimir_suzdal,True,False
+tap,pol:yuan,1299,full,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1299,map,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1299,personal,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1300,full,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1300,map,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1300,personal,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1301,full,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1301,map,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+tap,pol:yuan,1301,personal,104.72406254577636,45.207633102417,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True,True,1,pol:yuan,pol:yuan,pol:yuan,True,pol:yuan,True,True
+close,cap:pol:byzantium:Constantinople,1300,full,28.976,41.0122,False,1,pol:byzantium,pl:q16869,pl:q16869,True,cap:pol:byzantium:Constantinople,True,False,False,1,pol:byzantium,pl:q16869,pl:q16869,True,cap:pol:byzantium:Constantinople,True,False
+close,cap:pol:byzantium:Constantinople,1300,map,28.976,41.0122,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,cap:pol:byzantium:Constantinople,True,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,cap:pol:byzantium:Constantinople,True,False
+close,cap:pol:delhi_sultanate:Delhi,1300,full,77.2167,28.6667,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,cap:pol:delhi_sultanate:Delhi,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,cap:pol:delhi_sultanate:Delhi,True,False
+close,cap:pol:delhi_sultanate:Delhi,1300,map,77.2167,28.6667,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,cap:pol:delhi_sultanate:Delhi,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,cap:pol:delhi_sultanate:Delhi,True,False
+close,cap:pol:georgia:Tbilisi,1300,full,44.7925,41.7225,False,1,,,,False,cap:pol:georgia:Tbilisi,True,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,cap:pol:georgia:Tbilisi,True,False
+close,cap:pol:georgia:Tbilisi,1300,map,44.7925,41.7225,False,1,,,,False,cap:pol:georgia:Tbilisi,True,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,cap:pol:georgia:Tbilisi,True,False
+close,cap:pol:kamakura:Kamakura,1300,full,139.5519,35.3188,False,1,pol:kamakura,pl:q200267,pl:q200267,True,cap:pol:kamakura:Kamakura,True,False,False,1,pol:kamakura,pl:q200267,pl:q200267,True,cap:pol:kamakura:Kamakura,True,False
+close,cap:pol:kamakura:Kamakura,1300,map,139.5519,35.3188,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,cap:pol:kamakura:Kamakura,True,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,cap:pol:kamakura:Kamakura,True,False
+close,cap:pol:khmer:Yasodharapura,1300,full,103.8667,13.4125,False,1,pol:khmer,pol:khmer,pol:khmer,True,cap:pol:khmer:Yasodharapura,True,False,False,1,pol:khmer,pol:khmer,pol:khmer,True,cap:pol:khmer:Yasodharapura,True,False
+close,cap:pol:khmer:Yasodharapura,1300,map,103.8667,13.4125,False,1,pol:khmer,pol:khmer,pol:khmer,True,cap:pol:khmer:Yasodharapura,True,False,False,1,pol:khmer,pol:khmer,pol:khmer,True,cap:pol:khmer:Yasodharapura,True,False
+close,cap:pol:majapahit:Trowulan,1300,full,112.3667,-7.55,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,cap:pol:majapahit:Trowulan,True,False,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,cap:pol:majapahit:Trowulan,True,False
+close,cap:pol:majapahit:Trowulan,1300,map,112.3667,-7.55,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,cap:pol:majapahit:Trowulan,True,False,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,cap:pol:majapahit:Trowulan,True,False
+close,cap:pol:makuria:Old Dongola,1300,full,30.7439,18.2231,False,1,,river:1159121589,river:1159121589,True,cap:pol:makuria:Old Dongola,True,False,False,1,,river:1159121589,river:1159121589,True,cap:pol:makuria:Old Dongola,True,False
+close,cap:pol:makuria:Old Dongola,1300,map,30.7439,18.2231,False,1,,river:1159121589,river:1159121589,True,cap:pol:makuria:Old Dongola,True,False,False,1,,river:1159121589,river:1159121589,True,cap:pol:makuria:Old Dongola,True,False
+close,cap:pol:malacca:Malacca,1300,full,102.2511,2.1889,False,1,,,,False,cap:pol:malacca:Malacca,True,False,False,1,,,,False,cap:pol:malacca:Malacca,True,False
+close,cap:pol:malacca:Malacca,1300,map,102.2511,2.1889,False,1,,,,False,cap:pol:malacca:Malacca,True,False,False,1,,,,False,cap:pol:malacca:Malacca,True,False
+close,cap:pol:mali:Kangaba,1300,full,-8.4167,11.9333,False,1,pol:mali,pol:mali,pol:mali,True,cap:pol:mali:Kangaba,True,False,False,1,pol:mali,pol:mali,pol:mali,True,cap:pol:mali:Kangaba,True,False
+close,cap:pol:mali:Kangaba,1300,map,-8.4167,11.9333,False,1,pol:mali,pol:mali,pol:mali,True,cap:pol:mali:Kangaba,True,False,False,1,pol:mali,pol:mali,pol:mali,True,cap:pol:mali:Kangaba,True,False
+close,cap:pol:mamluk_egypt:Cairo,1300,full,31.2358,30.0444,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,cap:pol:mamluk_egypt:Cairo,True,False,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,cap:pol:mamluk_egypt:Cairo,True,False
+close,cap:pol:mamluk_egypt:Cairo,1300,map,31.2358,30.0444,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,cap:pol:mamluk_egypt:Cairo,True,False,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,cap:pol:mamluk_egypt:Cairo,True,False
+close,cap:pol:novgorod:Veliky Novgorod,1300,full,31.2758,58.521,False,1,pol:novgorod,pol:novgorod,pol:novgorod,True,cap:pol:novgorod:Veliky Novgorod,True,False,False,1,pol:novgorod,pol:novgorod,pol:novgorod,True,cap:pol:novgorod:Veliky Novgorod,True,False
+close,cap:pol:novgorod:Veliky Novgorod,1300,map,31.2758,58.521,False,1,pol:novgorod,pol:novgorod,pol:novgorod,True,cap:pol:novgorod:Veliky Novgorod,True,False,False,1,pol:novgorod,pol:novgorod,pol:novgorod,True,cap:pol:novgorod:Veliky Novgorod,True,False
+close,cap:pol:yuan:Khanbaliq,1300,full,116.4,39.9333,False,1,pol:yuan,pol:yuan,pol:yuan,True,cap:pol:yuan:Khanbaliq,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,cap:pol:yuan:Khanbaliq,True,False
+close,cap:pol:yuan:Khanbaliq,1300,map,116.4,39.9333,False,1,pol:yuan,pol:yuan,pol:yuan,True,cap:pol:yuan:Khanbaliq,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,cap:pol:yuan:Khanbaliq,True,False
+close,city:1159129631,1300,full,126.564,37.964,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159129631,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159129631,True,False
+close,city:1159129631,1300,map,126.564,37.964,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159129631,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159129631,True,False
+close,city:1159134449,1300,full,100.568,14.359,False,1,,,,False,city:1159134449,True,False,False,1,,,,False,city:1159134449,True,False
+close,city:1159134449,1300,map,100.568,14.359,False,1,,,,False,city:1159134449,True,False,False,1,,,,False,city:1159134449,True,False
+close,city:1159136105,1300,full,-85.95,11.934,False,1,,,,False,city:1159136105,True,False,False,1,,,,False,city:1159136105,True,False
+close,city:1159136105,1300,map,-85.95,11.934,False,1,,,,False,city:1159136105,True,False,False,1,,,,False,city:1159136105,True,False
+close,city:1159144553,1300,full,3.23,51.22,False,1,,,,False,city:1159144553,True,False,False,1,,,,False,city:1159144553,True,False
+close,city:1159144553,1300,map,3.23,51.22,False,1,,,,False,city:1159144553,True,False,False,1,,,,False,city:1159144553,True,False
+close,city:1159146365,1300,full,-3.219,55.948,False,1,,,,False,city:1159146365,True,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,city:1159146365,True,False
+close,city:1159146365,1300,map,-3.219,55.948,False,1,,,,False,city:1159146365,True,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,city:1159146365,True,False
+close,city:1159147871,1300,full,36.718,34.732,False,1,pol:mamluk_egypt,pl:q2548027,pl:q2548027,True,city:1159147871,True,False,False,1,pol:mamluk_egypt,pl:q2548027,pl:q2548027,True,city:1159147871,True,False
+close,city:1159147871,1300,map,36.718,34.732,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,city:1159147871,True,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,city:1159147871,True,False
+close,city:1159148319,1300,full,102.246,2.206,False,1,,,,False,city:1159148319,True,False,False,1,,,,False,city:1159148319,True,False
+close,city:1159148319,1300,map,102.246,2.206,False,1,,,,False,city:1159148319,True,False,False,1,,,,False,city:1159148319,True,False
+close,city:1159149373,1300,full,29.068,40.202,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159149373,True,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159149373,True,False
+close,city:1159149373,1300,map,29.068,40.202,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159149373,True,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159149373,True,False
+close,city:1159149407,1300,full,98.98,18.8,False,1,,,,False,city:1159149407,True,False,False,1,pol:lan_na,pol:lan_na,pol:lan_na,True,city:1159149407,True,False
+close,city:1159149407,1300,map,98.98,18.8,False,1,,,,False,city:1159149407,True,False,False,1,pol:lan_na,pol:lan_na,pol:lan_na,True,city:1159149407,True,False
+close,city:1159149709,1300,full,19.958,50.062,False,1,,,,False,city:1159149709,True,False,False,1,,,,False,city:1159149709,True,False
+close,city:1159149709,1300,map,19.958,50.062,False,1,,,,False,city:1159149709,True,False,False,1,,,,False,city:1159149709,True,False
+close,city:1159149751,1300,full,11.25,43.78,False,1,pol:florence,pol:florence,pol:florence,True,city:1159149751,True,False,False,1,pol:florence,pol:florence,pol:florence,True,city:1159149751,True,False
+close,city:1159149751,1300,map,11.25,43.78,False,1,pol:florence,pol:florence,pol:florence,True,city:1159149751,True,False,False,1,pol:florence,pol:florence,pol:florence,True,city:1159149751,True,False
+close,city:1159149967,1300,full,135.748,35.032,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159149967,True,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159149967,True,False
+close,city:1159149967,1300,map,135.748,35.032,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159149967,True,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159149967,True,False
+close,city:1159150035,1300,full,-0.597,44.852,False,1,pol:england,pol:england,pol:england,True,city:1159150035,True,False,False,1,pol:england,pol:england,pol:england,True,city:1159150035,True,False
+close,city:1159150035,1300,map,-0.597,44.852,False,1,pol:england,pol:england,pol:england,True,city:1159150035,True,False,False,1,pol:england,pol:england,pol:england,True,city:1159150035,True,False
+close,city:1159150043,1300,full,-0.05,16.267,False,1,pol:mali,pol:mali,pol:mali,True,city:1159150043,True,False,False,1,pol:mali,pol:mali,pol:mali,True,city:1159150043,True,False
+close,city:1159150043,1300,map,-0.05,16.267,False,1,pol:mali,pol:mali,pol:mali,True,city:1159150043,True,False,False,1,pol:mali,pol:mali,pol:mali,True,city:1159150043,True,False
+close,city:1159150135,1300,full,46.299,38.088,False,1,,,,False,city:1159150135,True,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,city:1159150135,True,False
+close,city:1159150135,1300,map,46.299,38.088,False,1,,,,False,city:1159150135,True,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,city:1159150135,True,False
+close,city:1159150277,1300,full,12.335,45.439,False,1,,,,False,city:1159150277,True,False,False,1,,,,False,city:1159150277,True,False
+close,city:1159150277,1300,map,12.335,45.439,False,1,,,,False,city:1159150277,True,False,False,1,,,,False,city:1159150277,True,False
+close,city:1159150569,1300,full,66.945,39.67,False,1,,,,False,city:1159150569,True,False,False,1,pol:chagatai_khanate,pol:chagatai_khanate,pol:chagatai_khanate,True,city:1159150569,True,False
+close,city:1159150569,1300,map,66.945,39.67,False,1,,,,False,city:1159150569,True,False,False,1,pol:chagatai_khanate,pol:chagatai_khanate,pol:chagatai_khanate,True,city:1159150569,True,False
+close,city:1159150611,1300,full,-71.972,-13.525,False,1,,,,False,city:1159150611,True,False,False,1,,,,False,city:1159150611,True,False
+close,city:1159150611,1300,map,-71.972,-13.525,False,1,,,,False,city:1159150611,True,False,False,1,,,,False,city:1159150611,True,False
+close,city:1159150805,1300,full,13.348,38.127,False,1,,,,False,city:1159150805,True,False,False,1,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,True,city:1159150805,True,False
+close,city:1159150805,1300,map,13.348,38.127,False,1,,,,False,city:1159150805,True,False,False,1,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,True,city:1159150805,True,False
+close,city:1159150987,1300,full,78.118,9.922,False,1,,,,False,city:1159150987,True,False,False,1,pol:pandya,pol:pandya,pol:pandya,True,city:1159150987,True,False
+close,city:1159150987,1300,map,78.118,9.922,False,1,,,,False,city:1159150987,True,False,False,1,pol:pandya,pol:pandya,pol:pandya,True,city:1159150987,True,False
+close,city:1159151065,1300,full,-71.246,46.84,False,1,,,,False,city:1159151065,True,False,False,1,,,,False,city:1159151065,True,False
+close,city:1159151065,1300,map,-71.246,46.84,False,1,,,,False,city:1159151065,True,False,False,1,,,,False,city:1159151065,True,False
+close,city:1159151243,1300,full,-75.172,40.002,False,1,,,,False,city:1159151243,True,False,False,1,,,,False,city:1159151243,True,False
+close,city:1159151243,1300,map,-75.172,40.002,False,1,,,,False,city:1159151243,True,False,False,1,,,,False,city:1159151243,True,False
+close,city:1159151251,1300,full,105.848,21.035,False,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,city:1159151251,True,False,False,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,city:1159151251,True,False
+close,city:1159151251,1300,map,105.848,21.035,False,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,city:1159151251,True,False,False,1,pol:dai_viet,pol:dai_viet,pol:dai_viet,True,city:1159151251,True,False
+close,city:1159151257,1300,full,19.081,47.502,False,1,,,,False,city:1159151257,True,False,False,1,,,,False,city:1159151257,True,False
+close,city:1159151257,1300,map,19.081,47.502,False,1,,,,False,city:1159151257,True,False,False,1,,,,False,city:1159151257,True,False
+close,city:1159151269,1300,full,36.298,33.502,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,city:1159151269,True,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,city:1159151269,True,False
+close,city:1159151269,1300,map,36.298,33.502,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,city:1159151269,True,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,city:1159151269,True,False
+close,city:1159151273,1300,full,-9.147,38.725,False,1,,,,False,city:1159151273,True,False,False,1,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,True,city:1159151273,True,False
+close,city:1159151273,1300,map,-9.147,38.725,False,1,,,,False,city:1159151273,True,False,False,1,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,True,city:1159151273,True,False
+close,city:1159151291,1300,full,30.314,59.941,False,1,pol:novgorod,river:1159113025,river:1159113025,True,city:1159151291,True,False,False,1,pol:novgorod,river:1159113025,river:1159113025,True,city:1159151291,True,False
+close,city:1159151291,1300,map,30.314,59.941,False,1,pol:novgorod,river:1159113025,river:1159113025,True,city:1159151291,True,False,False,1,pol:novgorod,river:1159113025,river:1159113025,True,city:1159151291,True,False
+close,city:1159151309,1300,full,-6.251,53.335,False,1,pol:england,pol:england,pol:england,True,city:1159151309,True,False,False,1,pol:lordship_of_ireland,pol:lordship_of_ireland,pol:lordship_of_ireland,True,city:1159151309,True,False
+close,city:1159151309,1300,map,-6.251,53.335,False,1,pol:england,pol:england,pol:england,True,city:1159151309,True,False,False,1,pol:lordship_of_ireland,pol:lordship_of_ireland,pol:lordship_of_ireland,True,city:1159151309,True,False
+close,city:1159151313,1300,full,14.243,40.842,False,1,,,,False,city:1159151313,True,False,False,1,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,True,city:1159151313,True,False
+close,city:1159151313,1300,map,14.243,40.842,False,1,,,,False,city:1159151313,True,False,False,1,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,True,city:1159151313,True,False
+close,city:1159151315,1300,full,9.203,45.472,False,1,,pl:q729978,pl:q729978,True,city:1159151315,True,False,False,1,,pl:q729978,pl:q729978,True,city:1159151315,True,False
+close,city:1159151315,1300,map,9.203,45.472,False,1,,,,False,city:1159151315,True,False,False,1,,,,False,city:1159151315,True,False
+close,city:1159151359,1300,full,14.464,50.085,False,1,,,,False,city:1159151359,True,False,False,1,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,True,city:1159151359,True,False
+close,city:1159151359,1300,map,14.464,50.085,False,1,,,,False,city:1159151359,True,False,False,1,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,True,city:1159151359,True,False
+close,city:1159151405,1300,full,77.228,28.672,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151405,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151405,True,False
+close,city:1159151405,1300,map,77.228,28.672,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151405,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151405,True,False
+close,city:1159151431,1300,full,80.278,13.092,False,1,,,,False,city:1159151431,True,False,False,1,pol:pandya,pol:pandya,pol:pandya,True,city:1159151431,True,False
+close,city:1159151431,1300,map,80.278,13.092,False,1,,,,False,city:1159151431,True,False,False,1,pol:pandya,pol:pandya,pol:pandya,True,city:1159151431,True,False
+close,city:1159151453,1300,full,-38.482,-12.968,False,1,,,,False,city:1159151453,True,False,False,1,,,,False,city:1159151453,True,False
+close,city:1159151453,1300,map,-38.482,-12.968,False,1,,,,False,city:1159151453,True,False,False,1,,,,False,city:1159151453,True,False
+close,city:1159151519,1300,full,4.915,52.352,False,1,,,,False,city:1159151519,True,False,False,1,,,,False,city:1159151519,True,False
+close,city:1159151519,1300,map,4.915,52.352,False,1,,,,False,city:1159151519,True,False,False,1,,,,False,city:1159151519,True,False
+close,city:1159151523,1300,full,126.998,37.568,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151523,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151523,True,False
+close,city:1159151523,1300,map,126.998,37.568,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151523,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151523,True,False
+close,city:1159151525,1300,full,120.98,14.606,False,1,,,,False,city:1159151525,True,False,False,1,,,,False,city:1159151525,True,False
+close,city:1159151525,1300,map,120.98,14.606,False,1,,,,False,city:1159151525,True,False,False,1,,,,False,city:1159151525,True,False
+close,city:1159151541,1300,full,77.2,28.6,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151541,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151541,True,False
+close,city:1159151541,1300,map,77.2,28.6,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151541,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151541,True,False
+close,city:1159151547,1300,full,44.392,33.341,False,1,,,,False,city:1159151547,True,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,city:1159151547,True,False
+close,city:1159151547,1300,map,44.392,33.341,False,1,,,,False,city:1159151547,True,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,city:1159151547,True,False
+close,city:1159151559,1300,full,-58.399,-34.601,False,1,,,,False,city:1159151559,True,False,False,1,,,,False,city:1159151559,True,False
+close,city:1159151559,1300,map,-58.399,-34.601,False,1,,,,False,city:1159151559,True,False,False,1,,,,False,city:1159151559,True,False
+close,city:1159151575,1300,full,-73.982,40.752,False,1,,,,False,city:1159151575,True,False,False,1,,,,False,city:1159151575,True,False
+close,city:1159151575,1300,map,-73.982,40.752,False,1,,,,False,city:1159151575,True,False,False,1,,,,False,city:1159151575,True,False
+close,city:1159151577,1300,full,-0.119,51.502,False,1,pol:england,pl:q189960,pl:q189960,True,city:1159151577,True,False,False,1,pol:england,pl:q189960,pl:q189960,True,city:1159151577,True,False
+close,city:1159151577,1300,map,-0.119,51.502,False,1,pol:england,pol:england,pol:england,True,city:1159151577,True,False,False,1,pol:england,pol:england,pol:england,True,city:1159151577,True,False
+close,city:1159151579,1300,full,29.008,41.107,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159151579,True,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159151579,True,False
+close,city:1159151579,1300,map,29.008,41.107,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159151579,True,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,city:1159151579,True,False
+close,city:1159151583,1300,full,18.433,-33.918,False,1,,,,False,city:1159151583,True,False,False,1,,,,False,city:1159151583,True,False
+close,city:1159151583,1300,map,18.433,-33.918,False,1,,,,False,city:1159151583,True,False,False,1,,,,False,city:1159151583,True,False
+close,city:1159151585,1300,full,37.614,55.754,False,1,,,,False,city:1159151585,True,False,False,1,,,,False,city:1159151585,True,False
+close,city:1159151585,1300,map,37.614,55.754,False,1,,,,False,city:1159151585,True,False,False,1,,,,False,city:1159151585,True,False
+close,city:1159151587,1300,full,-99.133,19.444,False,1,,,,False,city:1159151587,True,False,False,1,,,,False,city:1159151587,True,False
+close,city:1159151587,1300,map,-99.133,19.444,False,1,,,,False,city:1159151587,True,False,False,1,,,,False,city:1159151587,True,False
+close,city:1159151593,1300,full,12.481,41.898,False,1,pol:papal_states,pl:q1232473,pl:q1232473,True,city:1159151593,True,False,False,1,pol:papal_states,pl:q1232473,pl:q1232473,True,city:1159151593,True,False
+close,city:1159151593,1300,map,12.481,41.898,False,1,pol:papal_states,river:1159120541,river:1159120541,True,city:1159151593,True,False,False,1,pol:papal_states,river:1159120541,river:1159120541,True,city:1159151593,True,False
+close,city:1159151595,1300,full,116.386,39.931,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151595,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151595,True,False
+close,city:1159151595,1300,map,116.386,39.931,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151595,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,city:1159151595,True,False
+close,city:1159151599,1300,full,106.827,-6.172,False,1,,,,False,city:1159151599,True,False,False,1,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,True,city:1159151599,True,False
+close,city:1159151599,1300,map,106.827,-6.172,False,1,,,,False,city:1159151599,True,False,False,1,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,True,city:1159151599,True,False
+close,city:1159151603,1300,full,31.248,30.052,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,city:1159151603,True,False,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,city:1159151603,True,False
+close,city:1159151603,1300,map,31.248,30.052,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,city:1159151603,True,False,False,1,pol:mamluk_egypt,river:1159121589,river:1159121589,True,city:1159151603,True,False
+close,city:1159151609,1300,full,139.749,35.687,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159151609,True,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159151609,True,False
+close,city:1159151609,1300,map,139.749,35.687,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159151609,True,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,city:1159151609,True,False
+close,city:1159151611,1300,full,72.855,19.019,False,1,,,,False,city:1159151611,True,False,False,1,pol:seuna_dynasty,pol:seuna_dynasty,pol:seuna_dynasty,True,city:1159151611,True,False
+close,city:1159151611,1300,map,72.855,19.019,False,1,,,,False,city:1159151611,True,False,False,1,pol:seuna_dynasty,pol:seuna_dynasty,pol:seuna_dynasty,True,city:1159151611,True,False
+close,city:1159151613,1300,full,2.331,48.869,False,1,pol:france,pl:q270273,pl:q270273,True,city:1159151613,True,False,False,1,pol:france,pl:q270273,pl:q270273,True,city:1159151613,True,False
+close,city:1159151613,1300,map,2.331,48.869,False,1,pol:france,pol:france,pol:france,True,city:1159151613,True,False,False,1,pol:france,pol:france,pol:france,True,city:1159151613,True,False
+close,city:1159151617,1300,full,88.323,22.497,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151617,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151617,True,False
+close,city:1159151617,1300,map,88.323,22.497,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151617,True,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,city:1159151617,True,False
+close,city:1159151619,1300,full,-43.227,-22.923,False,1,,,,False,city:1159151619,True,False,False,1,,,,False,city:1159151619,True,False
+close,city:1159151619,1300,map,-43.227,-22.923,False,1,,,,False,city:1159151619,True,False,False,1,,,,False,city:1159151619,True,False
+close,city:1159151623,1300,full,151.183,-33.918,False,1,,,,False,city:1159151623,True,False,False,1,,,,False,city:1159151623,True,False
+close,city:1159151623,1300,map,151.183,-33.918,False,1,,,,False,city:1159151623,True,False,False,1,,,,False,city:1159151623,True,False
+close,pl:q13695,1300,full,-99.1314,19.435,False,1,,,,False,pl:q13695,True,False,False,1,,,,False,pl:q13695,True,False
+close,pl:q13695,1300,map,-99.1314,19.435,False,1,,,,False,pl:q13695,True,False,False,1,,,,False,pl:q13695,True,False
+close,pl:q14657,1300,full,28.7497,60.7106,False,1,,pl:q14657,pl:q14657,True,pl:q14657,True,True,False,1,,pl:q14657,pl:q14657,True,pl:q14657,True,True
+close,pl:q14657,1300,map,28.7497,60.7106,False,1,,,,False,pl:q14657,True,False,False,1,,,,False,pl:q14657,True,False
+close,pl:q16869,1300,full,28.976,41.0122,False,1,pol:byzantium,pl:q16869,pl:q16869,True,pl:q16869,True,True,False,1,pol:byzantium,pl:q16869,pl:q16869,True,pl:q16869,True,True
+close,pl:q16869,1300,map,28.976,41.0122,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pl:q16869,True,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,pl:q16869,True,False
+close,pl:q176761,1300,full,33.1,57.15,False,1,,,,False,pl:q176761,True,False,False,1,,,,False,pl:q176761,True,False
+close,pl:q176761,1300,map,33.1,57.15,False,1,,,,False,pl:q176761,True,False,False,1,,,,False,pl:q176761,True,False
+close,pl:q200267,1300,full,139.5472,35.3192,False,1,pol:kamakura,pl:q200267,pl:q200267,True,pl:q200267,True,True,False,1,pol:kamakura,pl:q200267,pl:q200267,True,pl:q200267,True,True
+close,pl:q200267,1300,map,139.5472,35.3192,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pl:q200267,True,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,pl:q200267,True,False
+close,pl:q223308,1300,full,-74.0124,40.7037,False,1,,,,False,pl:q223308,True,False,False,1,,,,False,pl:q223308,True,False
+close,pl:q223308,1300,map,-74.0124,40.7037,False,1,,,,False,pl:q223308,True,False,False,1,,,,False,pl:q223308,True,False
+close,pl:q2548027,1300,full,36.7145,34.7232,False,1,pol:mamluk_egypt,pl:q2548027,pl:q2548027,True,pl:q2548027,True,True,False,1,pol:mamluk_egypt,pl:q2548027,pl:q2548027,True,pl:q2548027,True,True
+close,pl:q2548027,1300,map,36.7145,34.7232,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pl:q2548027,True,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,pl:q2548027,True,False
+close,pl:q28729,1300,full,75.7803,11.2478,False,1,,pl:q28729,pl:q28729,True,pl:q28729,True,True,False,1,pol:pandya,pl:q28729,pl:q28729,True,pl:q28729,True,True
+close,pl:q28729,1300,map,75.7803,11.2478,False,1,,,,False,pl:q28729,True,False,False,1,pol:pandya,pol:pandya,pol:pandya,True,pl:q28729,True,False
+close,pl:q30970,1300,full,-5.7179,-15.9251,False,1,,,,False,pl:q30970,True,False,False,1,,,,False,pl:q30970,True,False
+close,pl:q30970,1300,map,-5.7179,-15.9251,False,1,,,,False,pl:q30970,True,False,False,1,,,,False,pl:q30970,True,False
+close,pl:q323813,1300,full,-76.7775,37.2092,False,1,,,,False,pl:q323813,True,False,False,1,,,,False,pl:q323813,True,False
+close,pl:q323813,1300,map,-76.7775,37.2092,False,1,,,,False,pl:q323813,True,False,False,1,,,,False,pl:q323813,True,False
+close,pl:q471765,1300,full,116.1852,42.358,False,1,pol:yuan,pl:q471765,pl:q471765,True,pl:q471765,True,True,False,1,pol:yuan,pl:q471765,pl:q471765,True,pl:q471765,True,True
+close,pl:q471765,1300,map,116.1852,42.358,False,1,pol:yuan,pol:yuan,pol:yuan,True,pl:q471765,True,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,pl:q471765,True,False
+close,pl:q907052,1300,full,127.7195,26.217,False,1,,pl:q907052,pl:q907052,True,pl:q907052,True,True,False,1,,pl:q907052,pl:q907052,True,pl:q907052,True,True
+close,pl:q907052,1300,map,127.7195,26.217,False,1,,,,False,pl:q907052,True,False,False,1,,,,False,pl:q907052,True,False
+close,point:Acre (IL),1300,full,35.07647,32.92814,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Acre (IL),1300,map,35.07647,32.92814,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Alanya (TR),1300,full,31.99982,36.54375,False,1,,,,False,,False,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,,False,False
+close,point:Alanya (TR),1300,map,31.99982,36.54375,False,1,,,,False,,False,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,,False,False
+close,point:Alicante (ES),1300,full,-0.48149,38.34517,False,1,,,,False,,False,False,False,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,,False,False
+close,point:Alicante (ES),1300,map,-0.48149,38.34517,False,1,,,,False,,False,False,False,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,,False,False
+close,point:Angkor Thom,1300,full,103.85861,13.44111,False,1,pol:khmer,pol:khmer,pol:khmer,True,,False,False,False,1,pol:khmer,pol:khmer,pol:khmer,True,,False,False
+close,point:Angkor Thom,1300,map,103.85861,13.44111,False,1,pol:khmer,pol:khmer,pol:khmer,True,,False,False,False,1,pol:khmer,pol:khmer,pol:khmer,True,,False,False
+close,point:Arwad (SY),1300,full,35.85854,34.85604,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Arwad (SY),1300,map,35.85854,34.85604,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Athens (GR),1300,full,23.72784,37.98376,False,1,,pl:q1235930,pl:q1235930,True,,False,False,False,1,,pl:q1235930,pl:q1235930,True,,False,False
+close,point:Athens (GR),1300,map,23.72784,37.98376,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Avignon (FR),1300,full,4.80892,43.94834,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Avignon (FR),1300,map,4.80892,43.94834,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Bagan,1300,full,94.86,21.1725,False,1,,,,False,,False,False,False,1,pol:myinsaing_kingdom,pol:myinsaing_kingdom,pol:myinsaing_kingdom,True,,False,False
+close,point:Bagan,1300,map,94.86,21.1725,False,1,,,,False,,False,False,False,1,pol:myinsaing_kingdom,pol:myinsaing_kingdom,pol:myinsaing_kingdom,True,,False,False
+close,point:Bayonne (FR),1300,full,-1.473,43.49316,False,1,pol:england,pol:england,pol:england,True,,False,False,False,1,pol:england,pol:england,pol:england,True,,False,False
+close,point:Bayonne (FR),1300,map,-1.473,43.49316,False,1,pol:england,pol:england,pol:england,True,,False,False,False,1,pol:england,pol:england,pol:england,True,,False,False
+close,point:Berwick-upon-Tweed (GB),1300,full,-2.00537,55.76868,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Berwick-upon-Tweed (GB),1300,map,-2.00537,55.76868,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Berwick-upon-Tweed,1300,full,-2.0025,55.76917,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Berwick-upon-Tweed,1300,map,-2.0025,55.76917,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Bordeaux (FR),1300,full,-0.58046,44.84124,False,1,pol:england,pol:england,pol:england,True,,False,False,False,1,pol:england,pol:england,pol:england,True,,False,False
+close,point:Bordeaux (FR),1300,map,-0.58046,44.84124,False,1,pol:england,pol:england,pol:england,True,,False,False,False,1,pol:england,pol:england,pol:england,True,,False,False
+close,point:Bruges (BE),1300,full,3.22424,51.20892,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Bruges (BE),1300,map,3.22424,51.20892,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Bursa (TR),1300,full,29.06013,40.19559,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False
+close,point:Bursa (TR),1300,map,29.06013,40.19559,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False
+close,point:Caerlaverock Castle,1300,full,-3.5239534,54.9756408,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Caerlaverock Castle,1300,map,-3.5239534,54.9756408,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Ceuta (ES),1300,full,-5.32042,35.88919,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Ceuta (ES),1300,map,-5.32042,35.88919,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Chittor Fort,1300,full,74.647,24.8863,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Chittor Fort,1300,map,74.647,24.8863,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Cork (IE),1300,full,-8.47061,51.89797,False,1,pol:england,pol:england,pol:england,True,,False,False,False,1,pol:lordship_of_ireland,pol:lordship_of_ireland,pol:lordship_of_ireland,True,,False,False
+close,point:Cork (IE),1300,map,-8.47061,51.89797,False,1,pol:england,pol:england,pol:england,True,,False,False,False,1,pol:lordship_of_ireland,pol:lordship_of_ireland,pol:lordship_of_ireland,True,,False,False
+close,point:Damascus (SY),1300,full,36.29128,33.5102,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Damascus (SY),1300,map,36.29128,33.5102,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Devagiri Fort,1300,full,75.213164,19.942724,False,1,,,,False,,False,False,False,1,pol:seuna_dynasty,pol:seuna_dynasty,pol:seuna_dynasty,True,,False,False
+close,point:Devagiri Fort,1300,map,75.213164,19.942724,False,1,,,,False,,False,False,False,1,pol:seuna_dynasty,pol:seuna_dynasty,pol:seuna_dynasty,True,,False,False
+close,point:Famagusta (CY),1300,full,33.94135,35.12489,False,1,,,,False,,False,False,False,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,,False,False
+close,point:Famagusta (CY),1300,map,33.94135,35.12489,False,1,,,,False,,False,False,False,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,,False,False
+close,point:Gao (ML),1300,full,-0.04472,16.27167,False,1,pol:mali,pol:mali,pol:mali,True,,False,False,False,1,pol:mali,pol:mali,pol:mali,True,,False,False
+close,point:Gao (ML),1300,map,-0.04472,16.27167,False,1,pol:mali,pol:mali,pol:mali,True,,False,False,False,1,pol:mali,pol:mali,pol:mali,True,,False,False
+close,point:Gao,1300,full,-0.05,16.267,False,1,pol:mali,pol:mali,pol:mali,True,,False,False,False,1,pol:mali,pol:mali,pol:mali,True,,False,False
+close,point:Gao,1300,map,-0.05,16.267,False,1,pol:mali,pol:mali,pol:mali,True,,False,False,False,1,pol:mali,pol:mali,pol:mali,True,,False,False
+close,point:Gaza (PS),1300,full,34.46672,31.50161,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Gaza (PS),1300,map,34.46672,31.50161,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Gibraltar (GI),1300,full,-5.35257,36.14474,False,1,,,,False,,False,False,False,1,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,True,,False,False
+close,point:Gibraltar (GI),1300,map,-5.35257,36.14474,False,1,,,,False,,False,False,False,1,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,True,,False,False
+close,point:Glasgow (GB),1300,full,-4.25763,55.86515,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Glasgow (GB),1300,map,-4.25763,55.86515,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Gniezno (PL),1300,full,17.58259,52.53481,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Gniezno (PL),1300,map,17.58259,52.53481,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Heian-kyō,1300,full,135.7400694,35.0179611,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False
+close,point:Heian-kyō,1300,map,135.7400694,35.0179611,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False
+close,point:Homs (SY),1300,full,36.72559,34.72405,False,1,pol:mamluk_egypt,pl:q2548027,pl:q2548027,True,,False,False,False,1,pol:mamluk_egypt,pl:q2548027,pl:q2548027,True,,False,False
+close,point:Homs (SY),1300,map,36.72559,34.72405,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Isle of Man,1300,full,-4.525,54.235,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Isle of Man,1300,map,-4.525,54.235,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Jambi (ID),1300,full,103.61667,-1.6,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False,False,1,,,,False,,False,False
+close,point:Jambi (ID),1300,map,103.61667,-1.6,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False,False,1,,,,False,,False,False
+close,point:Jerusalem,1300,full,35.22556,31.77889,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Jerusalem,1300,map,35.22556,31.77889,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Kaesong (KP),1300,full,126.55444,37.97083,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False
+close,point:Kaesong (KP),1300,map,126.55444,37.97083,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False
+close,point:Kaesong,1300,full,126.5528,37.9717,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False
+close,point:Kaesong,1300,map,126.5528,37.9717,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False
+close,point:Kediri (ID),1300,full,112.01667,-7.81667,False,1,pol:majapahit,pl:q11443,pl:q11443,True,,False,False,False,1,pol:majapahit,pl:q11443,pl:q11443,True,,False,False
+close,point:Kediri (ID),1300,map,112.01667,-7.81667,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False
+close,point:Konya (TR),1300,full,32.48464,37.87135,False,1,,,,False,,False,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,,False,False
+close,point:Konya (TR),1300,map,32.48464,37.87135,False,1,,,,False,,False,False,False,1,pol:ilkhanate,pol:ilkhanate,pol:ilkhanate,True,,False,False
+close,point:Kotor (ME),1300,full,18.76825,42.42067,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Kotor (ME),1300,map,18.76825,42.42067,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Krakow (PL),1300,full,19.93658,50.06143,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Krakow (PL),1300,map,19.93658,50.06143,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Kyoto (JP),1300,full,135.75385,35.02107,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False
+close,point:Kyoto (JP),1300,map,135.75385,35.02107,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False,False,1,pol:kamakura,pol:kamakura,pol:kamakura,True,,False,False
+close,point:Lille (FR),1300,full,3.05512,50.63391,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Lille (FR),1300,map,3.05512,50.63391,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Lisbon (PT),1300,full,-9.1498,38.72509,False,1,,,,False,,False,False,False,1,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,True,,False,False
+close,point:Lisbon (PT),1300,map,-9.1498,38.72509,False,1,,,,False,,False,False,False,1,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,True,,False,False
+close,point:Malacca test,1300,full,102.2511,2.1889,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Malacca test,1300,map,102.2511,2.1889,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Manisa (TR),1300,full,27.42647,38.61202,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False
+close,point:Manisa (TR),1300,map,27.42647,38.61202,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False
+close,point:Mdina (MT),1300,full,14.40312,35.88636,False,1,,,,False,,False,False,False,1,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,True,,False,False
+close,point:Mdina (MT),1300,map,14.40312,35.88636,False,1,,,,False,,False,False,False,1,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,True,,False,False
+close,point:Methoni (GR),1300,full,21.70486,36.81973,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Methoni (GR),1300,map,21.70486,36.81973,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Moscow (RU),1300,full,37.61781,55.75204,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Moscow (RU),1300,map,37.61781,55.75204,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Mottama,1300,full,97.60222,16.53,False,1,,,,False,,False,False,False,1,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,,False,False
+close,point:Mottama,1300,map,97.60222,16.53,False,1,,,,False,,False,False,False,1,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,,False,False
+close,point:Murcia (ES),1300,full,-1.13004,37.98704,False,1,,,,False,,False,False,False,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,,False,False
+close,point:Murcia (ES),1300,map,-1.13004,37.98704,False,1,,,,False,,False,False,False,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,,False,False
+close,point:Myinsaing,1300,full,96.2,21.6,False,1,,,,False,,False,False,False,1,pol:myinsaing_kingdom,pol:myinsaing_kingdom,pol:myinsaing_kingdom,True,,False,False
+close,point:Myinsaing,1300,map,96.2,21.6,False,1,,,,False,,False,False,False,1,pol:myinsaing_kingdom,pol:myinsaing_kingdom,pol:myinsaing_kingdom,True,,False,False
+close,point:Naples (IT),1300,full,14.26811,40.85216,False,1,,,,False,,False,False,False,1,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,True,,False,False
+close,point:Naples (IT),1300,map,14.26811,40.85216,False,1,,,,False,,False,False,False,1,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,True,,False,False
+close,point:Nicosia (CY),1300,full,33.35397,35.17284,False,1,,,,False,,False,False,False,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,,False,False
+close,point:Nicosia (CY),1300,map,33.35397,35.17284,False,1,,,,False,,False,False,False,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,,False,False
+close,point:Nyenschantz,1300,full,30.4069444544,59.9441666767,False,1,pol:novgorod,river:1159113025,river:1159113025,True,,False,False,False,1,pol:novgorod,river:1159113025,river:1159113025,True,,False,False
+close,point:Nyenschantz,1300,map,30.4069444544,59.9441666767,False,1,pol:novgorod,river:1159113025,river:1159113025,True,,False,False,False,1,pol:novgorod,river:1159113025,river:1159113025,True,,False,False
+close,point:Paphos (CY),1300,full,32.42451,34.77679,False,1,,,,False,,False,False,False,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,,False,False
+close,point:Paphos (CY),1300,map,32.42451,34.77679,False,1,,,,False,,False,False,False,1,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,True,,False,False
+close,point:Perpignan (FR),1300,full,2.89541,42.69764,False,1,,,,False,,False,False,False,1,pol:kingdom_of_majorca,pol:kingdom_of_majorca,pol:kingdom_of_majorca,True,,False,False
+close,point:Perpignan (FR),1300,map,2.89541,42.69764,False,1,,,,False,,False,False,False,1,pol:kingdom_of_majorca,pol:kingdom_of_majorca,pol:kingdom_of_majorca,True,,False,False
+close,point:Pskov (RU),1300,full,28.33181,57.81922,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Pskov (RU),1300,map,28.33181,57.81922,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Ranthambore Fort,1300,full,76.455,26.02028,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,,False,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,,False,False
+close,point:Ranthambore Fort,1300,map,76.455,26.02028,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,,False,False,False,1,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,True,,False,False
+close,point:Roxburgh Castle,1300,full,-2.45667,55.59639,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Roxburgh Castle,1300,map,-2.45667,55.59639,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Sarai (city) alternative,1300,full,45.3434944,48.6827442,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False
+close,point:Sarai (city) alternative,1300,map,45.3434944,48.6827442,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False
+close,point:Sarai (city),1300,full,47.4345446,47.1814,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False
+close,point:Sarai (city),1300,map,47.4345446,47.1814,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False,False,1,pol:golden_horde,pol:golden_horde,pol:golden_horde,True,,False,False
+close,point:Shangdu,1300,full,116.18516,42.35802,False,1,pol:yuan,pl:q471765,pl:q471765,True,,False,False,False,1,pol:yuan,pl:q471765,pl:q471765,True,,False,False
+close,point:Shangdu,1300,map,116.18516,42.35802,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False,False,1,pol:yuan,pol:yuan,pol:yuan,True,,False,False
+close,point:Soba (city),1300,full,32.68083,15.52389,False,1,pol:alodia,pol:alodia,pol:alodia,True,,False,False,False,1,pol:alodia,pol:alodia,pol:alodia,True,,False,False
+close,point:Soba (city),1300,map,32.68083,15.52389,False,1,pol:alodia,pol:alodia,pol:alodia,True,,False,False,False,1,pol:alodia,pol:alodia,pol:alodia,True,,False,False
+close,point:Sogut (TR),1300,full,30.18486,40.0143,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False
+close,point:Sogut (TR),1300,map,30.18486,40.0143,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False,False,1,pol:byzantium,pol:byzantium,pol:byzantium,True,,False,False
+close,point:Stirling (GB),1300,full,-3.93682,56.11903,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Stirling (GB),1300,map,-3.93682,56.11903,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Stirling Castle,1300,full,-3.94778,56.12389,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Stirling Castle,1300,map,-3.94778,56.12389,False,1,,,,False,,False,False,False,1,pol:scotland,pol:scotland,pol:scotland,True,,False,False
+close,point:Tartus (SY),1300,full,35.88659,34.88902,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Tartus (SY),1300,map,35.88659,34.88902,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Tartus,1300,full,35.883,34.883,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Tartus,1300,map,35.883,34.883,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False,False,1,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,True,,False,False
+close,point:Ternate (ID),1300,full,127.38424,0.79065,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Ternate (ID),1300,map,127.38424,0.79065,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Ternate,1300,full,127.38194,0.78,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Ternate,1300,map,127.38194,0.78,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Tlemcen (DZ),1300,full,-1.315,34.87833,False,1,,,,False,,False,False,False,1,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,,False,False
+close,point:Tlemcen (DZ),1300,map,-1.315,34.87833,False,1,,,,False,,False,False,False,1,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,,False,False
+close,point:Trowulan,1300,full,112.3909833,-7.5418889,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False
+close,point:Trowulan,1300,map,112.3909833,-7.5418889,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False,False,1,pol:majapahit,pol:majapahit,pol:majapahit,True,,False,False
+close,point:Tunis (TN),1300,full,10.16579,36.81897,False,1,,,,False,,False,False,False,1,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,True,,False,False
+close,point:Tunis (TN),1300,map,10.16579,36.81897,False,1,,,,False,,False,False,False,1,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,True,,False,False
+close,point:Tver (RU),1300,full,35.90057,56.85836,False,1,pol:novgorod,pol:novgorod,pol:novgorod,True,,False,False,False,1,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,True,,False,False
+close,point:Tver (RU),1300,map,35.90057,56.85836,False,1,pol:novgorod,pol:novgorod,pol:novgorod,True,,False,False,False,1,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,True,,False,False
+close,point:Urasoe (JP),1300,full,127.73012,26.25902,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Urasoe (JP),1300,map,127.73012,26.25902,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Valladolid (ES),1300,full,-4.72353,41.65541,False,1,,,,False,,False,False,False,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,,False,False
+close,point:Valladolid (ES),1300,map,-4.72353,41.65541,False,1,,,,False,,False,False,False,1,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,True,,False,False
+close,point:Wairau Bar,1300,full,174.05028,-41.49833,False,1,,,,False,,False,False,False,1,,,,False,,False,False
+close,point:Wairau Bar,1300,map,174.05028,-41.49833,False,1,,,,False,,False,False,False,1,,,,False,,False,False

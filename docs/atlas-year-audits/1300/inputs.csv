@@ -1,0 +1,9 @@
+file,url,attribution,licence,accessed,locator,bytes,sha256
+clio.zip,https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/v0.2.0/cliopatria.geojson.zip,"Seshat, Chalstrey, Bennett et al.",CC BY 4.0,2026-12-28,"v0.2.0, zero based feature.part",44231317,d01ae3a20d358cc5d54f69d9d725d390767d9c8759ac89ad6f90c58d106f3370
+LICENSE.md,https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/v0.2.0/LICENSE.md,Seshat,CC BY 4.0,2026-12-28,licence,404,62ca7e92dee4ebe402372d5e64f87845de445a6c0e5d76fddb68b3e33739d1a6
+cities500.zip,https://download.geonames.org/export/dump/cities500.zip,GeoNames,CC BY 4.0,2026-12-28,"geonameid column 1, latitude 5, longitude 6",13979589,9c3148d706e2d65b255df552b3a7e8124ffa5bd98b779a4f6c0f9ad96178a7fa
+georeadme,https://download.geonames.org/export/dump/readme.txt,GeoNames,CC BY 4.0,2026-12-28,licence and schema,8843,b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5
+wd-licence,https://www.wikidata.org/wiki/Wikidata:Licensing,Wikidata contributors,CC0 for structured items,2026-12-28,structured data,66241,6759b453b43c695e59f187b78ac62ad54f7dfa794f491072e2adcd204966a88a
+by4,https://creativecommons.org/licenses/by/4.0/,Creative Commons,CC BY 4.0,2026-12-28,deed,32750,51184d12e66fee459bd7bab458a469200b1a6ebac1f4aba85c1e1a7e8bfb3da0
+by-sa,https://creativecommons.org/licenses/by-sa/4.0/,Creative Commons,CC BY-SA 4.0,2026-12-28,deed,36330,483f98673b48725e56ce647b44453116ff740838a1520a351abc6af358f2d2ff
+cc0,https://creativecommons.org/publicdomain/zero/1.0/,Creative Commons,CC0,2026-12-28,deed,31048,4b4d86b412bb3ce57a35cc025ed999a2c6ee03f6ad9abdb46326cabd1e9a3295

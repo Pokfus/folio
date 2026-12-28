@@ -76,7 +76,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**577 seats** (129 capital statements, 448 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 44 polities** once steps are merged into year intervals.
+**593 seats** (129 capital statements, 464 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 44 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
@@ -694,6 +694,80 @@ Exclude each of 6744.2–7 by a checked point. This leaves 6744.0 (474.63 km²) 
 ### 8.45 Kingdom of Cyprus (1399–1401)
 
 Remove the Antalya part 6531.2 (793.18 km²) after its surrender in 1373. Keep the island and Corycus components of the 1363–1486 row. The raw inclusion of the coastal enclave does not guarantee that the mapped town falls inside the final coast. Do not extend the enclave to force that result.
+
+For §§8.46–8.63 see the [1300 decisions](atlas-year-audits/1300/decisions.md) and [component measurements](atlas-year-audits/1300/components.csv). Each edit covers only 1300. The source positions and component numbers start at zero. Areas are WGS84 before fitting the coast. Checked interior points and source hashes are in `geometry-fixes.json`. Selections revert to the pre-existing series rules on both sides.
+
+### 8.46 Scotland (5996.0, 1300)
+
+Keep 5996.1 and the other island components. Exclude Man during English intervention. The Scottish selection does not settle the allegiance of individual castles. The checked component measures 766.41 km².
+
+### 8.47 England (5990.4, 1300)
+
+Keep the British and Gascon portions, including the disputed continental holdings. Remove the Irish component from England so it can have its own selection. The checked component measures 37,337.20 km².
+
+### 8.48 Lordship of Ireland (5990.4, 1300)
+
+Select only this component for the lordship. It approximates the extent of the lordship, including liberties, without claiming effective English government across Ireland. Dublin tests the selection. The checked component measures 37,337.20 km².
+
+### 8.49 Crown of Aragon (6041.0, 1300)
+
+Exclude Malta here. Include it with Frederick's Sicily. The checked component measures 474.63 km².
+
+### 8.50 Crown of Aragon (6041.1, 1300)
+
+Exclude Sicily here. The crown's dynastic connection did not make Frederick's government a mainland province. The checked component measures 22,421.28 km².
+
+### 8.51 Crown of Aragon (6041.2, 1300)
+
+Exclude the Ibiza component here. Use Majorca's own outline, avoiding duplicate coverage. The checked component measures 1,122.82 km².
+
+### 8.52 Crown of Aragon (6041.3, 1300)
+
+Exclude the Mallorca component here. Use the separate kingdom's row 5887. The checked component measures 4,810.15 km².
+
+### 8.53 Crown of Aragon (6041.4, 1300)
+
+Exclude Menorca here. The transfer in §8.62 gives the island to the restored kingdom. Keep 6041.5 for Aragon. The checked component measures 992.97 km².
+
+### 8.54 Kingdom of Sicily (6041.2, 1300)
+
+Remove Ibiza from the Sicilian selection. The island belongs to the Majorca group. The checked component measures 1,122.82 km².
+
+### 8.55 Kingdom of Sicily (6041.3, 1300)
+
+Remove Mallorca from the Sicilian selection. Row 5887 supplies it independently. The checked component measures 4,810.15 km².
+
+### 8.56 Kingdom of Sicily (6041.4, 1300)
+
+Remove Menorca from the Sicilian selection, with a separate donor check in §8.62. The checked component measures 992.97 km².
+
+### 8.57 Kingdom of Sicily (6041.5, 1300)
+
+Remove Iberia from this selection. The two remaining parts are Sicily and Malta. Palermo and Mdina test them. The Angevin mainland uses row 5961. The checked component measures 92,504.86 km².
+
+### 8.58 Empire of Trebizond (6008.1, 1300)
+
+Exclude the Crimean part. A title to the Perateia gives insufficient support for this extent. Keep the Black Sea coast around Trebizond. The checked component measures 1,331.13 km².
+
+### 8.59 Kingdom of Bohemia (5981.2, 1300)
+
+Exclude the detached Polish component. Wenceslaus's coronation does not establish Bohemian administration throughout it. Retain the two other parts and leave Kraków unassigned. The checked component measures 26,610.86 km².
+
+### 8.60 Majapahit (6000.0, 1300)
+
+Select only eastern Java. Do not extend an early government to Sumatra and adjacent islands on the strength of the later literary list. Six other components are excluded. The checked component measures 78,236.53 km².
+
+### 8.61 Genoa (5935.0, 1300)
+
+Remove Chios before the Zaccaria occupation. The remaining six parts keep their inherited treatment, including the contested land with Pisa. The checked component measures 1,348.46 km².
+
+### 8.62 Kingdom of Majorca (6041.4, 1300)
+
+Add the complete Menorca polygon to the three components of Majorca. The other five donor components are outside the extraction box. Keep the donor exclusions in §§8.53 and 8.56. The checked donor measures 992.97 km².
+
+### 8.63 Byzantium (5935.0, 1300)
+
+Add the complete Chios polygon to Byzantium before the Zaccaria acquisition. The six other Genoese parts lie outside the box. Genoa excludes this part under §8.61. The checked donor measures 1,348.46 km².
 
 ## 9. Islands with no owner (2026-12-06)
 

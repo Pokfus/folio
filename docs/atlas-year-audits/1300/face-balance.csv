@@ -1,0 +1,110 @@
+year,entity,action,differences,old_face,new_face,title_before,title_after,km2_before,km2_after,overlay_lost,overlay_gained,seats_before,seats_after
+1299,contested:genoa+pisa,identical,,2251,2251,Genoa and Pisa,Genoa and Pisa,7943,7943,0,0,,
+1299,pol:alodia,identical,,892,892,Alodia,Alodia,124013,124013,0,0,,
+1299,pol:byzantium,bounds,end,2257,2257,Byzantine Empire,Byzantine Empire,258701,258701,0,0,Constantinople,Constantinople
+1299,pol:champa,identical,,2089,2089,Champa,Champa,116465,116465,0,0,,
+1299,pol:dai_viet,bounds,end,2258,2258,Dai Viet,Dai Viet,135717,135717,0,0,,
+1299,pol:delhi_sultanate,bounds,end,2259,2259,Delhi Sultanate,Delhi Sultanate,839773,839773,0,0,Delhi,Delhi
+1299,pol:england,bounds,end,2260,2260,England,England,211976,211976,0,0,,
+1299,pol:florence,identical,,2241,2241,Florence,Florence,10092,10092,0,0,,
+1299,pol:france,bounds,end,2261,2261,France,France,240215,240215,0,0,,
+1299,pol:galicia_volhynia,bounds,end,2262,2262,Galicia-Volhynia,Galicia-Volhynia,131924,131924,0,0,,
+1299,pol:genoa,bounds,end,2250,2250,Genoa,Genoa,14200,14200,0,0,,
+1299,pol:golden_horde,bounds,end,2263,2263,Golden Horde,Golden Horde,4934148,4934148,0,0,,
+1299,pol:kamakura,identical,,2101,2101,Kamakura shogunate,Kamakura shogunate,289156,289156,0,0,Kamakura,Kamakura
+1299,pol:kanem_bornu,identical,,2009,2009,Empire of Kanem,Empire of Kanem,20264,20264,0,0,,
+1299,pol:khmer,bounds,end,2199,2199,Khmer Empire,Khmer Empire,512273,512273,0,0,Yasodharapura,Yasodharapura
+1299,pol:majapahit,bounds,end,2264,2264,Majapahit,Majapahit,395622,395622,0,0,Trowulan,Trowulan
+1299,pol:makuria,identical,,1482,1482,Makuria,Makuria,213262,213262,0,0,Old Dongola,Old Dongola
+1299,pol:mali,identical,,2188,2188,Mali Empire,Mali Empire,976415,976415,0,0,Kangaba,Kangaba
+1299,pol:mamluk_egypt,bounds,end,2265,2265,Mamluk Sultanate,Mamluk Sultanate,1470757,1470757,0,0,Cairo,Cairo
+1299,pol:novgorod,bounds,end,2266,2266,Novgorod Republic,Novgorod Republic,489282,489282,0,0,Veliky Novgorod,Veliky Novgorod
+1299,pol:papal_states,bounds,end,2254,2254,Papal States,Papal States,41553,41553,0,0,,
+1299,pol:pisa,identical,,2255,2255,Pisa,Pisa,15650,15650,0,0,,
+1299,pol:savoy,identical,,2226,2226,Savoy,Savoy,14956,14956,0,0,,
+1299,pol:venice,identical,,2256,2256,Venice,Venice,24061,24061,0,0,,
+1299,pol:vladimir_suzdal,bounds,end,2267,2267,Principality of Vladimir-Suzdal,Principality of Vladimir-Suzdal,214040,214040,0,0,,
+1299,pol:yuan,bounds,end,2268,2268,Yuan dynasty,Yuan dynasty,14197740,14197740,0,0,Khanbaliq,Khanbaliq
+1300,contested:genoa+pisa,identical,,2251,2251,Genoa and Pisa,Genoa and Pisa,7943,7943,0,0,,
+1300,pol:alodia,identical,,892,892,Alodia,Alodia,124013,124013,0,0,,
+1300,pol:armenian_kingdom_of_cilicia,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2269,,Armenian Kingdom of Cilicia,,45516,0,45534.167773954636,,
+1300,pol:byzantium,reshaped,finest_sha256|km2|start|end|face,2257,2270,Byzantine Empire,Byzantine Empire,258701,259525,56.98976694071621,881.5086043408484,Constantinople,Constantinople
+1300,pol:chagatai_khanate,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2271,,Chagatai Khanate,,2460894,0,2464001.611052078,,
+1300,pol:champa,identical,,2089,2089,Champa,Champa,116465,116465,0,0,,
+1300,pol:chimu,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2272,,Chimú,,4440,0,4421.093956398597,,
+1300,pol:crown_of_aragon,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2273,,Crown of Aragon,,95783,0,95911.98876355575,,
+1300,pol:crown_of_castile,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2274,,Crown of Castile,,353278,0,353679.8313448519,,
+1300,pol:dai_viet,bounds,start|end|face,2258,2275,Dai Viet,Dai Viet,135717,135717,0,0,,
+1300,pol:delhi_sultanate,reshaped,finest_sha256|km2|start|end|face,2259,2276,Delhi Sultanate,Delhi Sultanate,839773,839697,75.14349412570571,0.1380918179408908,Delhi,Delhi
+1300,pol:eastern_ganga_dynasty,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2277,,Eastern Ganga dynasty,,206352,0,205767.22276279866,,
+1300,pol:emirate_of_granada,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2278,,Emirate of Granada,,32606,0,32618.147500657687,,
+1300,pol:empire_of_trebizond,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2279,,Empire of Trebizond,,14139,0,14157.323839711673,,
+1300,pol:england,reshaped,finest_sha256|km2|start|end|face,2260,2280,England,England,211976,176104,36017.59796082493,0,,
+1300,pol:florence,identical,,2241,2241,Florence,Florence,10092,10092,0,0,,
+1300,pol:france,reshaped,finest_sha256|km2|start|end|face,2261,2281,France,France,240215,240227,0,12.00205027930832,,
+1300,pol:galicia_volhynia,bounds,start|end|face,2262,2282,Galicia-Volhynia,Galicia-Volhynia,131924,131924,0,0,,
+1300,pol:genoa,reshaped,finest_sha256|km2|start|end|face,2250,2283,Genoa,Genoa,14200,13319,881.5086043408484,0,,
+1300,pol:golden_horde,reshaped,finest_sha256|km2|start|end|face,2263,2284,Golden Horde,Golden Horde,4934148,4934149,0,0.22931429079818727,,
+1300,pol:grand_duchy_of_lithuania,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2285,,Grand Duchy of Lithuania,,91244,0,91653.12051401465,,
+1300,pol:hafsid_ifriqiya,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2286,,Hafsid Ifriqiya,,228087,0,228051.46596946954,,
+1300,pol:hanthawaddy_kingdom,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2287,,Hanthawaddy Kingdom,,76947,0,76689.06689442926,,
+1300,pol:hoysala_empire,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2288,,Hoysala Empire,,54736,0,54532.08934886884,,
+1300,pol:ifat_sultanate,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2289,,Ifat Sultanate,,118957,0,118474.80306328146,,
+1300,pol:ilkhanate,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2290,,Ilkhanate,,3943589,0,3942580.4147835034,,
+1300,pol:kakatiya_dynasty,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2291,,Kakatiya dynasty,,298343,0,297342.25098780915,,
+1300,pol:kamakura,identical,,2101,2101,Kamakura shogunate,Kamakura shogunate,289156,289156,0,0,Kamakura,Kamakura
+1300,pol:kanem_bornu,identical,,2009,2009,Empire of Kanem,Empire of Kanem,20264,20264,0,0,,
+1300,pol:khmer,bounds,start|end|face,2199,2292,Khmer Empire,Khmer Empire,512273,512273,0,0,Yasodharapura,Yasodharapura
+1300,pol:kingdom_of_bohemia,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2293,,Kingdom of Bohemia,,80671,0,80940.89460001743,,
+1300,pol:kingdom_of_cyprus,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2294,,Kingdom of Cyprus,,9252,0,9251.516379969025,,
+1300,pol:kingdom_of_majorca,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2295,,Kingdom of Majorca,,11563,0,11578.439721709896,,
+1300,pol:kingdom_of_naples,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2296,,Kingdom of Naples,,74608,0,74700.25827662533,,
+1300,pol:kingdom_of_sicily,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2297,,Kingdom of Sicily,,25712,0,25725.36286467144,,
+1300,pol:kingdom_of_tlemcen,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2298,,Kingdom of Tlemcen,,127163,0,127164.5340998425,,
+1300,pol:lan_na,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2299,,Lan Na,,74357,0,74137.42374780384,,
+1300,pol:lordship_of_ireland,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2300,,Lordship of Ireland,,35871,0,36017.59796082493,,
+1300,pol:majapahit,reshaped,finest_sha256|km2|start|end|face,2264,2301,Majapahit,Majapahit,395622,75207,318992.163371475,0.031146450818793848,Trowulan,Trowulan
+1300,pol:makuria,identical,,1482,1482,Makuria,Makuria,213262,213262,0,0,Old Dongola,Old Dongola
+1300,pol:mali,identical,,2188,2188,Mali Empire,Mali Empire,976415,976415,0,0,Kangaba,Kangaba
+1300,pol:mamluk_egypt,reshaped,finest_sha256|km2|start|end|face,2265,2302,Mamluk Sultanate,Mamluk Sultanate,1470757,1470691,66.56172470999908,0.00046187164901802317,Cairo,Cairo
+1300,pol:myinsaing_kingdom,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2303,,Myinsaing Kingdom,,194103,0,193570.92571305667,,
+1300,pol:novgorod,reshaped,finest_sha256|km2|start|end|face,2266,2304,Novgorod Republic,Novgorod Republic,489282,489221,61.364621009857174,0,Veliky Novgorod,Veliky Novgorod
+1300,pol:pandya,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2305,,Pandya dynasty,,217823,0,216961.9284009064,,
+1300,pol:papal_states,bounds,start|end|face,2254,2306,Papal States,Papal States,41553,41553,0,0,,
+1300,pol:pisa,identical,,2255,2255,Pisa,Pisa,15650,15650,0,0,,
+1300,pol:portugal_1800,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2307,,Kingdom of Portugal,,88209,0,88295.87159347003,,
+1300,pol:principality_of_tver,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2308,,Principality of Tver,,7072,0,7107.380038850819,,
+1300,pol:savoy,identical,,2226,2226,Savoy,Savoy,14956,14956,0,0,,
+1300,pol:scotland,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2309,,Kingdom of Scotland,,75895,0,76267.07911197782,,
+1300,pol:seuna_dynasty,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2310,,Seuna dynasty,,485869,0,484442.244819779,,
+1300,pol:sukhothai_kingdom,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2311,,Sukhothai Kingdom,,391455,0,390121.2587110043,,
+1300,pol:sunda_kingdom,added,type|title|seats|qid|finest_sha256|km2|start|end|face,,2312,,Sunda Kingdom,,57068,0,56824.3476126103,,
+1300,pol:venice,identical,,2256,2256,Venice,Venice,24061,24061,0,0,,
+1300,pol:vladimir_suzdal,reshaped,finest_sha256|start|end|face,2267,2313,Principality of Vladimir-Suzdal,Principality of Vladimir-Suzdal,214040,214040,0.10586506621170044,0.0014587773451805114,,
+1300,pol:yuan,bounds,start|end|face,2268,2314,Yuan dynasty,Yuan dynasty,14197740,14197740,0,0,Khanbaliq,Khanbaliq
+1301,contested:genoa+pisa,identical,,2251,2251,Genoa and Pisa,Genoa and Pisa,7943,7943,0,0,,
+1301,pol:alodia,identical,,892,892,Alodia,Alodia,124013,124013,0,0,,
+1301,pol:byzantium,bounds,start,2257,2257,Byzantine Empire,Byzantine Empire,258701,258701,0,0,Constantinople,Constantinople
+1301,pol:champa,identical,,2089,2089,Champa,Champa,116465,116465,0,0,,
+1301,pol:dai_viet,bounds,start,2258,2258,Dai Viet,Dai Viet,135717,135717,0,0,,
+1301,pol:delhi_sultanate,bounds,start,2259,2259,Delhi Sultanate,Delhi Sultanate,839773,839773,0,0,Delhi,Delhi
+1301,pol:england,bounds,start,2260,2260,England,England,211976,211976,0,0,,
+1301,pol:florence,identical,,2241,2241,Florence,Florence,10092,10092,0,0,,
+1301,pol:france,bounds,start,2261,2261,France,France,240215,240215,0,0,,
+1301,pol:galicia_volhynia,bounds,start,2262,2262,Galicia-Volhynia,Galicia-Volhynia,131924,131924,0,0,,
+1301,pol:genoa,bounds,start,2250,2250,Genoa,Genoa,14200,14200,0,0,,
+1301,pol:golden_horde,bounds,start,2263,2263,Golden Horde,Golden Horde,4934148,4934148,0,0,,
+1301,pol:kamakura,identical,,2101,2101,Kamakura shogunate,Kamakura shogunate,289156,289156,0,0,Kamakura,Kamakura
+1301,pol:kanem_bornu,identical,,2009,2009,Empire of Kanem,Empire of Kanem,20264,20264,0,0,,
+1301,pol:khmer,bounds,start,2199,2199,Khmer Empire,Khmer Empire,512273,512273,0,0,Yasodharapura,Yasodharapura
+1301,pol:majapahit,bounds,start,2264,2264,Majapahit,Majapahit,395622,395622,0,0,Trowulan,Trowulan
+1301,pol:makuria,identical,,1482,1482,Makuria,Makuria,213262,213262,0,0,Old Dongola,Old Dongola
+1301,pol:mali,identical,,2188,2188,Mali Empire,Mali Empire,976415,976415,0,0,Kangaba,Kangaba
+1301,pol:mamluk_egypt,bounds,start,2265,2265,Mamluk Sultanate,Mamluk Sultanate,1470757,1470757,0,0,Cairo,Cairo
+1301,pol:novgorod,bounds,start,2266,2266,Novgorod Republic,Novgorod Republic,489282,489282,0,0,Veliky Novgorod,Veliky Novgorod
+1301,pol:papal_states,bounds,start,2254,2254,Papal States,Papal States,41553,41553,0,0,,
+1301,pol:pisa,identical,,2255,2255,Pisa,Pisa,15650,15650,0,0,,
+1301,pol:savoy,identical,,2226,2226,Savoy,Savoy,14956,14956,0,0,,
+1301,pol:venice,identical,,2256,2256,Venice,Venice,24061,24061,0,0,,
+1301,pol:vladimir_suzdal,bounds,start,2267,2267,Principality of Vladimir-Suzdal,Principality of Vladimir-Suzdal,214040,214040,0,0,,
+1301,pol:yuan,bounds,start,2268,2268,Yuan dynasty,Yuan dynasty,14197740,14197740,0,0,Khanbaliq,Khanbaliq

@@ -1,0 +1,912 @@
+point,section,before_status,trial_status,before,recommended,land
+Cairo (EG),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Alexandria (EG),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Gaza (PS),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Hebron (PS),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Nablus (PS),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Damascus (SY),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Homs (SY),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Hama (SY),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Aleppo (SY),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Raqqa (SY),1,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Tartus (SY),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Arwad (SY),1,coastal or source gap,coastal or source gap,,,True
+Birecik (TR),1,no eligible face at raw point,selected land,,pol:armenian_kingdom_of_cilicia,True
+Mardin (TR),1,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Mosul (IQ),1,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Baghdad (IQ),1,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Basra (IQ),1,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Mecca (SA),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Medina (SA),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Jeddah (SA),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Aden (YE),1,no eligible face at raw point,no eligible face at raw point,,,True
+Ta'izz (YE),1,no eligible face at raw point,no eligible face at raw point,,,True
+Sana'a (YE),1,no eligible face at raw point,no eligible face at raw point,,,True
+Zabid (YE),1,no eligible face at raw point,no eligible face at raw point,,,True
+Muscat (OM),1,no eligible face at raw point,no eligible face at raw point,,,True
+Hormuz (IR),1,coastal or source gap,selected land,,pol:ilkhanate,True
+Tripoli (LB),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Tyre (LB),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Sidon (LB),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Beirut (LB),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Acre (IL),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Haifa (IL),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Jaffa (IL),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Caesarea (IL),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Atlit (IL),1,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Famagusta (CY),1,no eligible face at raw point,selected land,,pol:kingdom_of_cyprus,True
+Nicosia (CY),1,no eligible face at raw point,selected land,,pol:kingdom_of_cyprus,True
+Limassol (CY),1,no eligible face at raw point,selected land,,pol:kingdom_of_cyprus,True
+Paphos (CY),1,no eligible face at raw point,selected land,,pol:kingdom_of_cyprus,True
+Sogut (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Bilecik (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Yenisehir (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Iznik (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Izmit (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Bursa (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Eskisehir (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Konya (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kayseri (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Sivas (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Erzurum (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Erzincan (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Ankara (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Amasya (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Sinop (TR),2,coastal or source gap,selected land,,pol:ilkhanate,True
+Kastamonu (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Tokat (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Karaman (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kutahya (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Manisa (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Birgi (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Izmir (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Selcuk (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Didim (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Antalya (TR),2,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Alanya (TR),2,coastal or source gap,selected land,,pol:ilkhanate,True
+Tarsus (TR),2,no eligible face at raw point,selected land,,pol:armenian_kingdom_of_cilicia,True
+Adana (TR),2,no eligible face at raw point,selected land,,pol:armenian_kingdom_of_cilicia,True
+Kozan (TR),2,no eligible face at raw point,selected land,,pol:armenian_kingdom_of_cilicia,True
+Yumurtalik (TR),2,coastal or source gap,selected land,,pol:armenian_kingdom_of_cilicia,True
+Kizkalesi (TR),2,coastal or source gap,selected land,,pol:armenian_kingdom_of_cilicia,True
+Istanbul (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Edirne (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Gelibolu (TR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Trabzon (TR),2,coastal or source gap,selected land,,pol:empire_of_trebizond,True
+Thessaloniki (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Serres (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Mystras (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Patras (GR),2,no eligible face at raw point,no eligible face at raw point,,,True
+Kyllini (GR),2,coastal or source gap,coastal or source gap,,,True
+Athens (GR),2,no eligible face at raw point,no eligible face at raw point,,,True
+Thebes (GR),2,no eligible face at raw point,no eligible face at raw point,,,True
+Arta (GR),2,no eligible face at raw point,no eligible face at raw point,,,True
+Ioannina (GR),2,no eligible face at raw point,no eligible face at raw point,,,True
+Corfu (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Zakynthos (GR),2,selected land,selected land,pol:venice,pol:venice,True
+Argostoli (GR),2,"row present, point misses","row present, point misses",,,True
+Methoni (GR),2,coastal or source gap,coastal or source gap,,,True
+Koroni (GR),2,coastal or source gap,coastal or source gap,,,True
+Chalkida (GR),2,selected land,selected land,pol:venice,pol:venice,True
+Naxos (GR),2,no eligible face at raw point,no eligible face at raw point,,,True
+Heraklion (GR),2,selected land,selected land,pol:venice,pol:venice,True
+Rhodes (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Kos (GR),2,selected land,selected land,pol:venice,pol:venice,True
+Chios (GR),2,selected land,selected land,pol:genoa,pol:byzantium,True
+Mytilene (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Myrina (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Samothraki (GR),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Ohrid (MK),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Skopje (MK),2,no eligible face at raw point,no eligible face at raw point,,,True
+Prizren (XK),2,no eligible face at raw point,no eligible face at raw point,,,True
+Krusevac (RS),2,no eligible face at raw point,no eligible face at raw point,,,True
+Belgrade (RS),2,no eligible face at raw point,no eligible face at raw point,,,True
+Vidin (BG),2,coastal or source gap,coastal or source gap,,,True
+Veliko Tarnovo (BG),2,no eligible face at raw point,no eligible face at raw point,,,True
+Sofia (BG),2,no eligible face at raw point,no eligible face at raw point,,,True
+Varna (BG),2,coastal or source gap,coastal or source gap,,,True
+Nesebar (BG),2,coastal or source gap,coastal or source gap,,,True
+Visoko (BA),2,no eligible face at raw point,no eligible face at raw point,,,True
+Kotor (ME),2,no eligible face at raw point,no eligible face at raw point,,,True
+Podgorica (ME),2,no eligible face at raw point,no eligible face at raw point,,,True
+Shkoder (AL),2,no eligible face at raw point,no eligible face at raw point,,,True
+Durres (AL),2,selected land,selected land,pol:byzantium,pol:byzantium,True
+Dubrovnik (HR),2,selected land,selected land,pol:venice,pol:venice,True
+Split (HR),2,selected land,selected land,pol:venice,pol:venice,True
+Zadar (HR),2,selected land,selected land,pol:venice,pol:venice,True
+Korcula (HR),2,coastal or source gap,coastal or source gap,,,True
+Feodosiya (UA),2,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Sudak (UA),2,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Balaklava (UA),2,no eligible face at raw point,no eligible face at raw point,,,True
+Kerch (UA),2,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Azov (RU),2,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Taman (RU),2,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+London (GB),3,selected land,selected land,pol:england,pol:england,True
+York (GB),3,selected land,selected land,pol:england,pol:england,True
+Chester (GB),3,selected land,selected land,pol:england,pol:england,True
+Conwy (GB),3,selected land,selected land,pol:england,pol:england,True
+Caernarfon (GB),3,selected land,selected land,pol:england,pol:england,True
+Harlech (GB),3,selected land,selected land,pol:england,pol:england,True
+Cardiff (GB),3,selected land,selected land,pol:england,pol:england,True
+Berwick-upon-Tweed (GB),3,"row present, point misses",selected land,,pol:scotland,True
+Kelso (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Carlisle (GB),3,selected land,selected land,pol:england,pol:england,True
+Dumfries (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Edinburgh (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Stirling (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Glasgow (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Perth (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Scone (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Aberdeen (GB),3,coastal or source gap,selected land,,pol:scotland,True
+Inverness (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Stornoway (GB),3,no eligible face at raw point,selected land,,pol:scotland,True
+Kirkwall (GB),3,no eligible face at raw point,no eligible face at raw point,,,True
+Lerwick (GB),3,coastal or source gap,coastal or source gap,,,True
+Douglas (IM),3,coastal or source gap,coastal or source gap,,,True
+Dublin (IE),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Drogheda (IE),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Galway (IE),3,coastal or source gap,coastal or source gap,,,True
+Athlone (IE),3,coastal or source gap,coastal or source gap,,,True
+Kilkenny (IE),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Cork (IE),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Waterford (IE),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Limerick (IE),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Carrickfergus (GB),3,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Dungannon (GB),3,coastal or source gap,coastal or source gap,,,True
+Paris (FR),3,selected land,selected land,pol:france,pol:france,True
+Rouen (FR),3,selected land,selected land,pol:france,pol:france,True
+Calais (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Boulogne-sur-Mer (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Rennes (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Nantes (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Angers (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Poitiers (FR),3,selected land,selected land,pol:france,pol:france,True
+Bordeaux (FR),3,selected land,selected land,pol:england,pol:england,True
+Bayonne (FR),3,selected land,selected land,pol:england,pol:england,True
+La Reole (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Saintes (FR),3,selected land,selected land,pol:france,pol:france,True
+Toulouse (FR),3,selected land,selected land,pol:france,pol:france,True
+Foix (FR),3,selected land,selected land,pol:france,pol:france,True
+Pau (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Montpellier (FR),3,selected land,selected land,pol:france,pol:france,True
+Lyon (FR),3,selected land,selected land,pol:france,pol:france,True
+Avignon (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Carpentras (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Orange (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Dijon (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Besancon (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Nevers (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Clermont-Ferrand (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Perpignan (FR),3,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Bruges (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Ghent (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Ypres (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Kortrijk (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Brussels (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Antwerp (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Liege (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Namur (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Mons (BE),3,no eligible face at raw point,no eligible face at raw point,,,True
+Lille (FR),3,no eligible face at raw point,no eligible face at raw point,,,True
+Amsterdam (NL),3,no eligible face at raw point,no eligible face at raw point,,,True
+Dordrecht (NL),3,no eligible face at raw point,no eligible face at raw point,,,True
+Utrecht (NL),3,no eligible face at raw point,no eligible face at raw point,,,True
+Middelburg (NL),3,coastal or source gap,coastal or source gap,,,True
+Luxembourg (LU),3,no eligible face at raw point,no eligible face at raw point,,,True
+Burgos (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Valladolid (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Toledo (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Madrid (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Seville (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Cordoba (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Jaen (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Granada (ES),3,no eligible face at raw point,selected land,,pol:emirate_of_granada,True
+Malaga (ES),3,coastal or source gap,selected land,,pol:emirate_of_granada,True
+Almeria (ES),3,coastal or source gap,selected land,,pol:emirate_of_granada,True
+Tarifa (ES),3,coastal or source gap,selected land,,pol:emirate_of_granada,True
+Algeciras (ES),3,coastal or source gap,selected land,,pol:emirate_of_granada,True
+Cadiz (ES),3,coastal or source gap,selected land,,pol:crown_of_castile,True
+Murcia (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Alicante (ES),3,coastal or source gap,selected land,,pol:crown_of_castile,True
+Valencia (ES),3,no eligible face at raw point,selected land,,pol:crown_of_aragon,True
+Zaragoza (ES),3,no eligible face at raw point,selected land,,pol:crown_of_aragon,True
+Barcelona (ES),3,no eligible face at raw point,selected land,,pol:crown_of_aragon,True
+Palma (ES),3,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Pamplona (ES),3,selected land,selected land,pol:france,pol:france,True
+La Seu d'Urgell (ES),3,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Badajoz (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Olivenza (ES),3,no eligible face at raw point,selected land,,pol:crown_of_castile,True
+Arrecife (ES),3,coastal or source gap,coastal or source gap,,,True
+Puerto del Rosario (ES),3,coastal or source gap,coastal or source gap,,,True
+Las Palmas de Gran Canaria (ES),3,coastal or source gap,coastal or source gap,,,True
+Santa Cruz de Tenerife (ES),3,coastal or source gap,coastal or source gap,,,True
+Ceuta (ES),3,coastal or source gap,coastal or source gap,,,True
+Melilla (ES),3,no eligible face at raw point,no eligible face at raw point,,,True
+Gibraltar (GI),3,coastal or source gap,selected land,,pol:emirate_of_granada,True
+Lisbon (PT),3,no eligible face at raw point,selected land,,pol:portugal_1800,True
+Coimbra (PT),3,no eligible face at raw point,selected land,,pol:portugal_1800,True
+Porto (PT),3,no eligible face at raw point,selected land,,pol:portugal_1800,True
+Evora (PT),3,no eligible face at raw point,selected land,,pol:portugal_1800,True
+Elvas (PT),3,no eligible face at raw point,selected land,,pol:portugal_1800,True
+Faro (PT),3,coastal or source gap,selected land,,pol:portugal_1800,True
+Funchal (PT),3,coastal or source gap,coastal or source gap,,,True
+Ponta Delgada (PT),3,coastal or source gap,coastal or source gap,,,True
+Tangier (MA),3,no eligible face at raw point,no eligible face at raw point,,,True
+Praia (CV),3,coastal or source gap,coastal or source gap,,,True
+Sao Tome (ST),3,coastal or source gap,coastal or source gap,,,True
+Rome (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Anagni (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Perugia (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Assisi (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Spoleto (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Urbino (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Ravenna (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Bologna (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Ferrara (IT),4,selected land,selected land,pol:papal_states,pol:papal_states,True
+Florence (IT),4,selected land,selected land,pol:florence,pol:florence,True
+Pisa (IT),4,selected land,selected land,pol:pisa,pol:pisa,True
+Siena (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Lucca (IT),4,selected land,selected land,pol:pisa,pol:pisa,True
+Arezzo (IT),4,selected land,selected land,pol:florence,pol:florence,True
+Milan (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Pavia (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Como (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Novara (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Cremona (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Brescia (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Bergamo (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Verona (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Vicenza (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Padua (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Venice (IT),4,coastal or source gap,coastal or source gap,,,True
+Mantua (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Genoa (IT),4,selected land,selected land,pol:genoa,pol:genoa,True
+Savona (IT),4,selected land,selected land,pol:genoa,pol:genoa,True
+La Spezia (IT),4,coastal or source gap,coastal or source gap,,,True
+Turin (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Naples (IT),4,coastal or source gap,selected land,,pol:kingdom_of_naples,True
+Bari (IT),4,coastal or source gap,selected land,,pol:kingdom_of_naples,True
+Taranto (IT),4,coastal or source gap,selected land,,pol:kingdom_of_naples,True
+Reggio Calabria (IT),4,coastal or source gap,selected land,,pol:kingdom_of_naples,True
+Messina (IT),4,no eligible face at raw point,selected land,,pol:kingdom_of_sicily,True
+Catania (IT),4,coastal or source gap,selected land,,pol:kingdom_of_sicily,True
+Palermo (IT),4,no eligible face at raw point,selected land,,pol:kingdom_of_sicily,True
+Trapani (IT),4,coastal or source gap,selected land,,pol:kingdom_of_sicily,True
+Cagliari (IT),4,selected land,selected land,pol:pisa,pol:pisa,True
+Oristano (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Sassari (IT),4,selected land,selected land,pol:genoa,pol:genoa,True
+Alghero (IT),4,selected land,selected land,pol:genoa,pol:genoa,True
+Gorizia (IT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Nice (FR),4,coastal or source gap,coastal or source gap,,,True
+Chambery (FR),4,selected land,selected land,pol:savoy,pol:savoy,True
+Bonifacio (FR),4,selected land,selected land,pol:genoa,pol:genoa,True
+Ajaccio (FR),4,selected land,selected land,contested:genoa+pisa,contested:genoa+pisa,True
+Mdina (MT),4,no eligible face at raw point,selected land,,pol:kingdom_of_sicily,True
+Victoria (MT),4,coastal or source gap,coastal or source gap,,,True
+Frankfurt am Main (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Aachen (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Mainz (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Trier (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Cologne (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Heidelberg (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Munich (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Landshut (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Regensburg (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Dresden (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Wittenberg (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Berlin (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Nuremberg (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Hamburg (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Lubeck (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Bremen (DE),4,no eligible face at raw point,no eligible face at raw point,,,True
+Strasbourg (FR),4,no eligible face at raw point,no eligible face at raw point,,,True
+Bern (CH),4,no eligible face at raw point,no eligible face at raw point,,,True
+Zurich (CH),4,no eligible face at raw point,no eligible face at raw point,,,True
+Basel (CH),4,no eligible face at raw point,no eligible face at raw point,,,True
+Schwyz (CH),4,no eligible face at raw point,no eligible face at raw point,,,True
+Altdorf (CH),4,no eligible face at raw point,no eligible face at raw point,,,True
+Vienna (AT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Graz (AT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Innsbruck (AT),4,no eligible face at raw point,no eligible face at raw point,,,True
+Ljubljana (SI),4,no eligible face at raw point,no eligible face at raw point,,,True
+Prague (CZ),5,no eligible face at raw point,selected land,,pol:kingdom_of_bohemia,True
+Brno (CZ),5,no eligible face at raw point,selected land,,pol:kingdom_of_bohemia,True
+Wroclaw (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Krakow (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Gniezno (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Poznan (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Warsaw (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Plock (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Gdansk (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Malbork (PL),5,no eligible face at raw point,no eligible face at raw point,,,True
+Budapest (HU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Esztergom (HU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Bratislava (SK),5,no eligible face at raw point,no eligible face at raw point,,,True
+Zagreb (HR),5,no eligible face at raw point,no eligible face at raw point,,,True
+Cluj-Napoca (RO),5,no eligible face at raw point,no eligible face at raw point,,,True
+Curtea de Arges (RO),5,coastal or source gap,coastal or source gap,,,True
+Drobeta-Turnu Severin (RO),5,no eligible face at raw point,no eligible face at raw point,,,True
+Suceava (RO),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Kiliya (UA),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Bilhorod-Dnistrovskyi (UA),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Copenhagen (DK),5,coastal or source gap,coastal or source gap,,,True
+Roskilde (DK),5,no eligible face at raw point,no eligible face at raw point,,,True
+Stockholm (SE),5,no eligible face at raw point,no eligible face at raw point,,,True
+Kalmar (SE),5,no eligible face at raw point,no eligible face at raw point,,,True
+Visby (SE),5,no eligible face at raw point,no eligible face at raw point,,,True
+Oslo (NO),5,no eligible face at raw point,no eligible face at raw point,,,True
+Bergen (NO),5,no eligible face at raw point,no eligible face at raw point,,,True
+Reykjavik (IS),5,no eligible face at raw point,no eligible face at raw point,,,True
+Turku (FI),5,no eligible face at raw point,no eligible face at raw point,,,True
+Helsinki (FI),5,coastal or source gap,coastal or source gap,,,True
+Kuressaare (EE),5,no eligible face at raw point,no eligible face at raw point,,,True
+Tallinn (EE),5,no eligible face at raw point,no eligible face at raw point,,,True
+Tartu (EE),5,coastal or source gap,coastal or source gap,,,True
+Narva (EE),5,selected land,selected land,pol:novgorod,pol:novgorod,True
+Heide (DE),5,no eligible face at raw point,no eligible face at raw point,,,True
+Vilnius (LT),5,no eligible face at raw point,selected land,,pol:grand_duchy_of_lithuania,True
+Kaunas (LT),5,no eligible face at raw point,selected land,,pol:grand_duchy_of_lithuania,True
+Trakai (LT),5,no eligible face at raw point,selected land,,pol:grand_duchy_of_lithuania,True
+Riga (LV),5,coastal or source gap,coastal or source gap,,,True
+Kaliningrad (RU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Pskov (RU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Veliky Novgorod (RU),5,selected land,selected land,pol:novgorod,pol:novgorod,True
+Moscow (RU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Vladimir (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Tver (RU),5,selected land,selected land,pol:novgorod,pol:principality_of_tver,True
+Ryazan (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Kolomna (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Mozhaisk (RU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Nizhny Novgorod (RU),5,coastal or source gap,coastal or source gap,,,True
+Bryansk (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Smolensk (RU),5,no eligible face at raw point,no eligible face at raw point,,,True
+Bolgar (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Kazan (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Astrakhan (RU),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Tobolsk (RU),5,coastal or source gap,coastal or source gap,,,True
+Saint Petersburg (RU),5,selected land,selected land,pol:novgorod,pol:novgorod,True
+Minsk (BY),5,no eligible face at raw point,no eligible face at raw point,,,True
+Pinsk (BY),5,no eligible face at raw point,no eligible face at raw point,,,True
+Turov (BY),5,no eligible face at raw point,no eligible face at raw point,,,True
+Kyiv (UA),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Halych (UA),5,selected land,selected land,pol:galicia_volhynia,pol:galicia_volhynia,True
+Volodymyr (UA),5,selected land,selected land,pol:galicia_volhynia,pol:galicia_volhynia,True
+Staryi Krym (UA),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Simferopol (UA),5,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Tbilisi (GE),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kutaisi (GE),6,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Telavi (GE),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Akhaltsikhe (GE),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Sukhumi (GE),6,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Zugdidi (GE),6,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Derbent (RU),6,coastal or source gap,coastal or source gap,,,True
+Baku (AZ),6,coastal or source gap,selected land,,pol:ilkhanate,True
+Shamakhi (AZ),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Yerevan (AM),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Tabriz (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Maragheh (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Soltaniyeh (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Hamadan (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Isfahan (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Shiraz (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Yazd (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kerman (IR),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Herat (AF),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Balkh (AF),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kabul (AF),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Ghazni (AF),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Kandahar (AF),6,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Samarkand (UZ),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Bukhara (UZ),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Urgench (UZ),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Khiva (UZ),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Tashkent (UZ),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Andijan (UZ),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Kashgar (CN),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Hotan (CN),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Turpan (CN),6,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Hami (CN),6,selected land,selected land,pol:yuan,pol:yuan,True
+Kharkhorin (MN),6,selected land,selected land,pol:yuan,pol:yuan,True
+Multan (PK),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Lahore (PK),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Dipalpur (PK),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Thatta (PK),6,coastal or source gap,coastal or source gap,,,True
+Delhi (IN),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Agra (IN),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Srinagar (IN),6,no eligible face at raw point,no eligible face at raw point,,,True
+Kannauj (IN),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Jaunpur (IN),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Patan (IN),6,coastal or source gap,coastal or source gap,,,True
+Ahmedabad (IN),6,coastal or source gap,coastal or source gap,,,True
+Surat (IN),6,coastal or source gap,coastal or source gap,,,True
+Khambhat (IN),6,coastal or source gap,coastal or source gap,,,True
+Diu (IN),6,coastal or source gap,coastal or source gap,,,True
+Jaisalmer (IN),6,coastal or source gap,coastal or source gap,,,True
+Dhar (IN),6,coastal or source gap,coastal or source gap,,,True
+Mandu (IN),6,coastal or source gap,coastal or source gap,,,True
+Puri (IN),6,no eligible face at raw point,selected land,,pol:eastern_ganga_dynasty,True
+Cuttack (IN),6,no eligible face at raw point,selected land,,pol:eastern_ganga_dynasty,True
+Daulatabad (IN),6,no eligible face at raw point,selected land,,pol:seuna_dynasty,True
+Warangal (IN),6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Gulbarga (IN),6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Bidar (IN),6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Akola (IN),6,no eligible face at raw point,selected land,,pol:seuna_dynasty,True
+Hyderabad (IN),6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Panaji (IN),6,coastal or source gap,selected land,,pol:seuna_dynasty,True
+Hampi (IN),6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Raichur (IN),6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Madurai (IN),6,no eligible face at raw point,selected land,,pol:pandya,True
+Thanjavur (IN),6,no eligible face at raw point,selected land,,pol:pandya,True
+Kanchipuram (IN),6,no eligible face at raw point,selected land,,pol:pandya,True
+Mumbai (IN),6,no eligible face at raw point,selected land,,pol:seuna_dynasty,True
+Chennai (IN),6,no eligible face at raw point,selected land,,pol:pandya,True
+Kolkata (IN),6,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Kozhikode (IN),6,coastal or source gap,selected land,,pol:pandya,True
+Kochi (IN),6,no eligible face at raw point,selected land,,pol:pandya,True
+Kannur (IN),6,coastal or source gap,selected land,,pol:pandya,True
+Kollam (IN),6,coastal or source gap,selected land,,pol:pandya,True
+Kathmandu (NP),6,no eligible face at raw point,no eligible face at raw point,,,True
+Patan (NP),6,no eligible face at raw point,no eligible face at raw point,,,True
+Sonargaon (BD),6,coastal or source gap,coastal or source gap,,,True
+Dhaka (BD),6,coastal or source gap,coastal or source gap,,,True
+Chittagong (BD),6,coastal or source gap,coastal or source gap,,,True
+Kurunegala (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Polonnaruwa (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Jaffna (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Sri Jayewardenepura Kotte (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Gampola (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Kandy (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Colombo (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Trincomalee (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Galle (LK),6,no eligible face at raw point,no eligible face at raw point,,,True
+Male (MV),6,coastal or source gap,coastal or source gap,,,True
+Beijing (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Nanjing (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Hangzhou (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Quanzhou (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Guangzhou (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Xi'an (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Chengdu (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Dali (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Kunming (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Lhasa (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Sakya (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Shenyang (CN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Magong (TW),7,coastal or source gap,coastal or source gap,,,True
+Tainan (TW),7,coastal or source gap,coastal or source gap,,,True
+Ulaanbaatar (MN),7,selected land,selected land,pol:yuan,pol:yuan,True
+Kaesong (KP),7,selected land,selected land,pol:yuan,pol:yuan,True
+Pyongyang (KP),7,selected land,selected land,pol:yuan,pol:yuan,True
+Seoul (KR),7,selected land,selected land,pol:yuan,pol:yuan,True
+Busan (KR),7,selected land,selected land,pol:yuan,pol:yuan,True
+Jeju (KR),7,selected land,selected land,pol:yuan,pol:yuan,True
+Kyoto (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Kamakura (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Nara (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Sakai (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Fukuoka (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Dazaifu (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Hakodate (JP),7,coastal or source gap,coastal or source gap,,,True
+Nakijin (JP),7,no eligible face at raw point,no eligible face at raw point,,,True
+Urasoe (JP),7,no eligible face at raw point,no eligible face at raw point,,,True
+Naha (JP),7,no eligible face at raw point,no eligible face at raw point,,,True
+Tokyo (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Osaka (JP),7,selected land,selected land,pol:kamakura,pol:kamakura,True
+Hanoi (VN),7,selected land,selected land,pol:dai_viet,pol:dai_viet,True
+Nam Dinh (VN),7,selected land,selected land,pol:dai_viet,pol:dai_viet,True
+Hue (VN),7,selected land,selected land,pol:champa,pol:champa,True
+Phan Rang-Thap Cham (VN),7,selected land,selected land,pol:champa,pol:champa,True
+Siem Reap (KH),7,selected land,selected land,pol:khmer,pol:khmer,True
+Phnom Penh (KH),7,selected land,selected land,pol:khmer,pol:khmer,True
+Sukhothai (TH),7,no eligible face at raw point,selected land,,pol:sukhothai_kingdom,True
+Chiang Mai (TH),7,no eligible face at raw point,selected land,,pol:lan_na,True
+Ayutthaya (TH),7,no eligible face at raw point,no eligible face at raw point,,,True
+Lop Buri (TH),7,no eligible face at raw point,no eligible face at raw point,,,True
+Lamphun (TH),7,no eligible face at raw point,selected land,,pol:lan_na,True
+Chiang Rai (TH),7,no eligible face at raw point,selected land,,pol:lan_na,True
+Phayao (TH),7,no eligible face at raw point,selected land,,pol:lan_na,True
+Luang Prabang (LA),7,no eligible face at raw point,selected land,,pol:sukhothai_kingdom,True
+Vientiane (LA),7,selected land,selected land,pol:khmer,pol:khmer,True
+Kyaukse (MM),7,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Sagaing (MM),7,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Pyay (MM),7,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Bago (MM),7,no eligible face at raw point,selected land,,pol:hanthawaddy_kingdom,True
+Taungoo (MM),7,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Mrauk U (MM),7,coastal or source gap,coastal or source gap,,,True
+Singapore (SG),7,coastal or source gap,coastal or source gap,,,True
+Palembang (ID),7,selected land,"row present, point misses",pol:majapahit,,True
+Jambi (ID),7,selected land,"row present, point misses",pol:majapahit,,True
+Muarabungo (ID),7,selected land,"row present, point misses",pol:majapahit,,True
+Kediri (ID),7,selected land,selected land,pol:majapahit,pol:majapahit,True
+Bogor (ID),7,no eligible face at raw point,selected land,,pol:sunda_kingdom,True
+Jakarta (ID),7,no eligible face at raw point,selected land,,pol:sunda_kingdom,True
+Denpasar (ID),7,no eligible face at raw point,no eligible face at raw point,,,True
+Makassar (ID),7,coastal or source gap,coastal or source gap,,,True
+Ternate (ID),7,coastal or source gap,coastal or source gap,,,True
+Alor Setar (MY),7,no eligible face at raw point,no eligible face at raw point,,,True
+Muar (MY),7,no eligible face at raw point,no eligible face at raw point,,,True
+Johor Bahru (MY),7,no eligible face at raw point,no eligible face at raw point,,,True
+Malacca (MY),7,no eligible face at raw point,no eligible face at raw point,,,True
+Pattani (TH),7,no eligible face at raw point,no eligible face at raw point,,,True
+Bandar Seri Begawan (BN),7,coastal or source gap,coastal or source gap,,,True
+Jolo (PH),7,coastal or source gap,coastal or source gap,,,True
+Cebu City (PH),7,coastal or source gap,coastal or source gap,,,True
+Manila (PH),7,coastal or source gap,coastal or source gap,,,True
+Fez (MA),8,no eligible face at raw point,no eligible face at raw point,,,True
+Marrakech (MA),8,no eligible face at raw point,no eligible face at raw point,,,True
+Tlemcen (DZ),8,no eligible face at raw point,selected land,,pol:kingdom_of_tlemcen,True
+Bejaia (DZ),8,coastal or source gap,selected land,,pol:hafsid_ifriqiya,True
+Constantine (DZ),8,no eligible face at raw point,selected land,,pol:hafsid_ifriqiya,True
+Tunis (TN),8,no eligible face at raw point,selected land,,pol:hafsid_ifriqiya,True
+Tripoli (LY),8,no eligible face at raw point,selected land,,pol:hafsid_ifriqiya,True
+Podor (SN),8,selected land,selected land,pol:mali,pol:mali,True
+Gao (ML),8,selected land,selected land,pol:mali,pol:mali,True
+Timbuktu (ML),8,selected land,selected land,pol:mali,pol:mali,True
+Djenne (ML),8,selected land,selected land,pol:mali,pol:mali,True
+Kangaba (ML),8,selected land,selected land,pol:mali,pol:mali,True
+Kano (NG),8,coastal or source gap,coastal or source gap,,,True
+Maiduguri (NG),8,coastal or source gap,coastal or source gap,,,True
+Benin City (NG),8,coastal or source gap,coastal or source gap,,,True
+Mao (TD),8,coastal or source gap,coastal or source gap,,,True
+Elmina (GH),8,coastal or source gap,coastal or source gap,,,True
+Mbanza Kongo (AO),8,coastal or source gap,coastal or source gap,,,True
+Luanda (AO),8,coastal or source gap,coastal or source gap,,,True
+Mozambique (MZ),8,coastal or source gap,coastal or source gap,,,True
+Zanzibar (TZ),8,coastal or source gap,coastal or source gap,,,True
+Mombasa (KE),8,coastal or source gap,coastal or source gap,,,True
+Malindi (KE),8,coastal or source gap,coastal or source gap,,,True
+Cape Town (ZA),8,coastal or source gap,coastal or source gap,,,True
+Lalibela (ET),8,no eligible face at raw point,no eligible face at raw point,,,True
+Aksum (ET),8,no eligible face at raw point,no eligible face at raw point,,,True
+Gondar (ET),8,no eligible face at raw point,no eligible face at raw point,,,True
+Harar (ET),8,no eligible face at raw point,selected land,,pol:ifat_sultanate,True
+Zeila (SO),8,no eligible face at raw point,selected land,,pol:ifat_sultanate,True
+Dongola (SD),8,coastal or source gap,coastal or source gap,,,True
+Sennar (SD),8,coastal or source gap,coastal or source gap,,,True
+Azcapotzalco (MX),8,coastal or source gap,coastal or source gap,,,True
+Texcoco (MX),8,coastal or source gap,coastal or source gap,,,True
+Tlaxcala (MX),8,coastal or source gap,coastal or source gap,,,True
+Cholula (MX),8,coastal or source gap,coastal or source gap,,,True
+Tzintzuntzan (MX),8,coastal or source gap,coastal or source gap,,,True
+Oaxaca (MX),8,coastal or source gap,coastal or source gap,,,True
+Tapachula (MX),8,coastal or source gap,coastal or source gap,,,True
+Mexico City (MX),8,coastal or source gap,coastal or source gap,,,True
+Flores (GT),8,coastal or source gap,coastal or source gap,,,True
+Santa Cruz del Quiche (GT),8,coastal or source gap,coastal or source gap,,,True
+Cusco (PE),8,coastal or source gap,coastal or source gap,,,True
+Cajamarca (PE),8,coastal or source gap,coastal or source gap,,,True
+Lima (PE),8,coastal or source gap,coastal or source gap,,,True
+Andahuaylas (PE),8,coastal or source gap,coastal or source gap,,,True
+Quito (EC),8,coastal or source gap,coastal or source gap,,,True
+Potosi (BO),8,coastal or source gap,coastal or source gap,,,True
+Copacabana (BO),8,coastal or source gap,coastal or source gap,,,True
+Santiago (CL),8,coastal or source gap,coastal or source gap,,,True
+Talca (CL),8,coastal or source gap,coastal or source gap,,,True
+Temuco (CL),8,coastal or source gap,coastal or source gap,,,True
+Santo Domingo (DO),8,coastal or source gap,coastal or source gap,,,True
+La Vega (DO),8,coastal or source gap,coastal or source gap,,,True
+Havana (CU),8,coastal or source gap,coastal or source gap,,,True
+Kingston (JM),8,coastal or source gap,coastal or source gap,,,True
+San Juan (PR),8,coastal or source gap,coastal or source gap,,,True
+Nassau (BS),8,coastal or source gap,coastal or source gap,,,True
+Castries (LC),8,coastal or source gap,coastal or source gap,,,True
+Porto Seguro (BR),8,coastal or source gap,coastal or source gap,,,True
+Salvador (BR),8,coastal or source gap,coastal or source gap,,,True
+Recife (BR),8,coastal or source gap,coastal or source gap,,,True
+Rio de Janeiro (BR),8,coastal or source gap,coastal or source gap,,,True
+Sao Vicente (BR),8,coastal or source gap,coastal or source gap,,,True
+Manaus (BR),8,coastal or source gap,coastal or source gap,,,True
+Soure (BR),8,coastal or source gap,coastal or source gap,,,True
+Buenos Aires (AR),8,coastal or source gap,coastal or source gap,,,True
+Montevideo (UY),8,coastal or source gap,coastal or source gap,,,True
+Boston (US),8,coastal or source gap,coastal or source gap,,,True
+New York City (US),8,coastal or source gap,coastal or source gap,,,True
+St. Augustine (US),8,coastal or source gap,coastal or source gap,,,True
+Honolulu (US),8,coastal or source gap,coastal or source gap,,,True
+Syracuse (US),8,coastal or source gap,coastal or source gap,,,True
+Philadelphia (US),8,coastal or source gap,coastal or source gap,,,True
+Quebec (CA),8,coastal or source gap,coastal or source gap,,,True
+Montreal (CA),8,coastal or source gap,coastal or source gap,,,True
+St. John's (CA),8,coastal or source gap,coastal or source gap,,,True
+Sydney (CA),8,coastal or source gap,coastal or source gap,,,True
+Nuuk (GL),8,no eligible face at raw point,no eligible face at raw point,,,True
+Qaqortoq (GL),8,coastal or source gap,coastal or source gap,,,True
+Nuku'alofa (TO),8,coastal or source gap,coastal or source gap,,,True
+Apia (WS),8,coastal or source gap,coastal or source gap,,,True
+Hanga Roa (CL),8,coastal or source gap,coastal or source gap,,,True
+Sydney (AU),8,coastal or source gap,coastal or source gap,,,True
+Bijapur,6,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Malacca test,7,no eligible face at raw point,no eligible face at raw point,,,True
+Jerusalem,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Qalhat,site,no eligible face at raw point,no eligible face at raw point,,,True
+Galata,site,coastal or source gap,coastal or source gap,,,True
+Monemvasia,site,coastal or source gap,coastal or source gap,,,True
+Pereslavl-Zalessky,site,selected land,selected land,pol:vladimir_suzdal,pol:vladimir_suzdal,True
+Champaner,site,coastal or source gap,coastal or source gap,,,True
+Anegundi,site,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Srirangam,site,no eligible face at raw point,selected land,,pol:pandya,True
+Yapahuwa,site,no eligible face at raw point,no eligible face at raw point,,,True
+Dambadeniya,site,no eligible face at raw point,no eligible face at raw point,,,True
+"Izuhara, Nagasaki",site,selected land,selected land,pol:kamakura,pol:kamakura,True
+Bagan,site,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+"Tagaung, Mandalay",site,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Mottama,site,no eligible face at raw point,selected land,,pol:hanthawaddy_kingdom,True
+Trowulan,site,selected land,selected land,pol:majapahit,pol:majapahit,True
+Banten (town),site,no eligible face at raw point,selected land,,pol:sunda_kingdom,True
+Tidore,site,coastal or source gap,coastal or source gap,,,True
+"Tondo, Manila",site,coastal or source gap,coastal or source gap,,,True
+Kilwa Kisiwani,site,coastal or source gap,coastal or source gap,,,True
+Pachacamac,site,coastal or source gap,coastal or source gap,,,True
+Karacahisar Castle,site,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Ephesus,site,selected land,selected land,pol:byzantium,pol:byzantium,True
+Miletus,site,selected land,selected land,pol:byzantium,pol:byzantium,True
+Corycus,site,coastal or source gap,selected land,,pol:armenian_kingdom_of_cilicia,True
+Glarentza,site,coastal or source gap,coastal or source gap,,,True
+Caerlaverock Castle,site,no eligible face at raw point,selected land,,pol:scotland,True
+Roxburgh Castle,site,no eligible face at raw point,selected land,,pol:scotland,True
+Stirling Castle,site,no eligible face at raw point,selected land,,pol:scotland,True
+Curzola,site,selected land,selected land,pol:venice,pol:venice,True
+Gozo,site,coastal or source gap,coastal or source gap,,,True
+Vyšehrad,site,no eligible face at raw point,selected land,,pol:kingdom_of_bohemia,True
+Prague Castle,site,no eligible face at raw point,selected land,,pol:kingdom_of_bohemia,True
+Nyenschantz,site,selected land,selected land,pol:novgorod,pol:novgorod,True
+Sarai (city),site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Sarai (city) alternative,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Selitrennoye,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Kunya-Urgench,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+"Almaliq, Xinjiang",site,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Altai Mountains,site,selected land,selected land,pol:yuan,pol:yuan,True
+Siri Fort,site,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Gauḍa (city),site,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+"Pandua, Malda",site,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Somnath temple,site,coastal or source gap,coastal or source gap,,,True
+Ranthambore Fort,site,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Chittor Fort,site,coastal or source gap,coastal or source gap,,,True
+Halebidu,site,no eligible face at raw point,selected land,,pol:hoysala_empire,True
+Golconda,site,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Warangal Fort,site,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+Devagiri Fort,site,no eligible face at raw point,selected land,,pol:seuna_dynasty,True
+Anuradhapura,site,no eligible face at raw point,no eligible face at raw point,,,True
+Shangdu,site,selected land,selected land,pol:yuan,pol:yuan,True
+Sakya Monastery,site,selected land,selected land,pol:yuan,pol:yuan,True
+Iki Island,site,selected land,selected land,pol:kamakura,pol:kamakura,True
+Edo Castle,site,selected land,selected land,pol:kamakura,pol:kamakura,True
+Osaka Castle,site,selected land,selected land,pol:kamakura,pol:kamakura,True
+Nakijin Castle,site,no eligible face at raw point,no eligible face at raw point,,,True
+Urasoe Castle,site,no eligible face at raw point,no eligible face at raw point,,,True
+Shuri Castle,site,no eligible face at raw point,no eligible face at raw point,,,True
+Itoman,site,no eligible face at raw point,no eligible face at raw point,,,True
+Citadel of the Hồ Dynasty,site,selected land,selected land,pol:dai_viet,pol:dai_viet,True
+Vijaya (Champa),site,selected land,selected land,pol:champa,pol:champa,True
+Angkor Wat,site,selected land,selected land,pol:khmer,pol:khmer,True
+Myinsaing,site,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Inwa,site,no eligible face at raw point,selected land,,pol:myinsaing_kingdom,True
+Launggyet,site,coastal or source gap,coastal or source gap,,,True
+Lhokseumawe,site,no eligible face at raw point,no eligible face at raw point,,,True
+A Famosa,site,no eligible face at raw point,no eligible face at raw point,,,True
+Malacca City,site,no eligible face at raw point,no eligible face at raw point,,,True
+Bukit Cina,site,no eligible face at raw point,no eligible face at raw point,,,True
+Sunda Kelapa,site,no eligible face at raw point,selected land,,pol:sunda_kingdom,True
+Ternate,site,coastal or source gap,coastal or source gap,,,True
+Tondo (historical polity),site,coastal or source gap,coastal or source gap,,,True
+Gao,site,selected land,selected land,pol:mali,pol:mali,True
+Koumbi Saleh,site,selected land,selected land,pol:mali,pol:mali,True
+Old Oyo,site,coastal or source gap,coastal or source gap,,,True
+Benin City,site,coastal or source gap,coastal or source gap,,,True
+M'banza-Kongo,site,coastal or source gap,coastal or source gap,,,True
+Mapungubwe Hill,site,coastal or source gap,coastal or source gap,,,True
+Great Zimbabwe,site,coastal or source gap,coastal or source gap,,,True
+Sofala,site,coastal or source gap,coastal or source gap,,,True
+Island of Mozambique,site,coastal or source gap,coastal or source gap,,,True
+Old Dongola,site,coastal or source gap,coastal or source gap,,,True
+Qasr Ibrim,site,selected land,selected land,pol:makuria,pol:makuria,True
+Soba (city),site,selected land,selected land,pol:alodia,pol:alodia,True
+Chapultepec,site,coastal or source gap,coastal or source gap,,,True
+Tenayuca,site,coastal or source gap,coastal or source gap,,,True
+Coatlinchan,site,coastal or source gap,coastal or source gap,,,True
+Mayapan,site,no eligible face at raw point,no eligible face at raw point,,,True
+Chichen Itza,site,no eligible face at raw point,no eligible face at raw point,,,True
+Nojpetén,site,coastal or source gap,coastal or source gap,,,True
+Qʼumarkaj,site,coastal or source gap,coastal or source gap,,,True
+Templo Mayor,site,coastal or source gap,coastal or source gap,,,True
+Tlatelolco (archaeological site),site,coastal or source gap,coastal or source gap,,,True
+Lake Texcoco,site,coastal or source gap,coastal or source gap,,,True
+Chan Chan,site,no eligible face at raw point,selected land,,pol:chimu,True
+La Isabela,site,coastal or source gap,coastal or source gap,,,True
+Monte Pascoal,site,coastal or source gap,coastal or source gap,,,True
+Onondaga Nation,site,coastal or source gap,coastal or source gap,,,True
+Stadacona,site,coastal or source gap,coastal or source gap,,,True
+Cahokia,site,coastal or source gap,coastal or source gap,,,True
+Moundville Archaeological Site,site,coastal or source gap,coastal or source gap,,,True
+Mesa Verde National Park,site,no eligible face at raw point,no eligible face at raw point,,,True
+Chaco Culture National Historical Park,site,coastal or source gap,coastal or source gap,,,True
+"Jamestown, Virginia",site,coastal or source gap,coastal or source gap,,,True
+L'Anse aux Meadows,site,coastal or source gap,coastal or source gap,,,True
+Hvalsey Church,site,coastal or source gap,coastal or source gap,,,True
+"Garðar, Greenland",site,coastal or source gap,coastal or source gap,,,True
+Sandnæs,site,no eligible face at raw point,no eligible face at raw point,,,True
+Wairau Bar,site,coastal or source gap,coastal or source gap,,,True
+Sydney Cove,site,coastal or source gap,coastal or source gap,,,True
+Heian-kyō,site,selected land,selected land,pol:kamakura,pol:kamakura,True
+Kaesong,site,selected land,selected land,pol:yuan,pol:yuan,True
+Söğüt,site,selected land,selected land,pol:byzantium,pol:byzantium,True
+Thăng Long,site,selected land,selected land,pol:dai_viet,pol:dai_viet,True
+Old City of Jerusalem,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Citadel of Damascus,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+"Acre, Israel",site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Château Pèlerin,site,coastal or source gap,coastal or source gap,,,True
+Marqab,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Tartus,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Penghu,site,coastal or source gap,coastal or source gap,,,True
+Isle of Man,site,no eligible face at raw point,no eligible face at raw point,,,True
+Berwick-upon-Tweed,site,"row present, point misses",selected land,,pol:scotland,True
+City of London,site,selected land,selected land,pol:england,pol:england,True
+Malacca seat,seat,no eligible face at raw point,no eligible face at raw point,,,True
+Constantinople seat,seat,selected land,selected land,pol:byzantium,pol:byzantium,True
+Delhi seat,seat,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Tbilisi seat,seat,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kamakura seat,seat,selected land,selected land,pol:kamakura,pol:kamakura,True
+Yasodharapura seat,seat,selected land,selected land,pol:khmer,pol:khmer,True
+Trowulan seat,seat,selected land,selected land,pol:majapahit,pol:majapahit,True
+Old Dongola seat,seat,coastal or source gap,coastal or source gap,,,True
+Kangaba seat,seat,selected land,selected land,pol:mali,pol:mali,True
+Cairo seat,seat,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Veliky Novgorod seat,seat,selected land,selected land,pol:novgorod,pol:novgorod,True
+Khanbaliq seat,seat,selected land,selected land,pol:yuan,pol:yuan,True
+Malacca locator,card,no eligible face at raw point,no eligible face at raw point,,,True
+Tlacopan,site,coastal or source gap,coastal or source gap,,,True
+Culhuacan district proxy,site,no eligible face at raw point,no eligible face at raw point,,,True
+Buda,site,no eligible face at raw point,no eligible face at raw point,,,True
+Namayan district proxy,site,coastal or source gap,coastal or source gap,,,True
+Banten Lama,site,no eligible face at raw point,selected land,,pol:sunda_kingdom,True
+Malacca inland control,site,no eligible face at raw point,no eligible face at raw point,,,True
+Malacca hinterland,site,no eligible face at raw point,no eligible face at raw point,,,True
+al-Mansura,site,no eligible face at raw point,selected land,,pol:kingdom_of_tlemcen,True
+Angkor Thom,site,selected land,selected land,pol:khmer,pol:khmer,True
+Dharmasraya area only,site,selected land,"row present, point misses",pol:majapahit,,True
+Hochelaga area only,site,coastal or source gap,coastal or source gap,,,True
+Sakarya mouth,site,selected land,selected land,pol:byzantium,pol:byzantium,True
+Samtskhe region,site,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Kakheti region,site,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Mingrelia region,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Abkhazia region,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Herjolfsnes,site,water at z4,water at z4,,,False
+Chilia opposite bank,site,no eligible face at raw point,no eligible face at raw point,,,True
+Amsterdam mark,in-app,no eligible face at raw point,no eligible face at raw point,,,True
+Vyborg mark,in-app,no eligible face at raw point,no eligible face at raw point,,,True
+Ostashkov mark,in-app,no eligible face at raw point,no eligible face at raw point,,,True
+wh-436 locator,card,selected land,selected land,pol:byzantium,pol:byzantium,True
+wh-485 locator,card,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+us-026 locator,card,no eligible face at raw point,no eligible face at raw point,,,True
+wh-504 locator,card,selected land,selected land,pol:england,pol:england,True
+wh-535 locator,card,selected land,selected land,pol:yuan,pol:yuan,True
+wh-537 locator,card,"row present, point misses","row present, point misses",,,False
+wh-538 locator,card,selected land,selected land,pol:kamakura,pol:kamakura,True
+wh-545 locator,card,selected land,selected land,pol:kamakura,pol:kamakura,True
+wh-548 locator,card,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+wh-555 locator,card,selected land,selected land,pol:majapahit,pol:majapahit,True
+wh-556 locator,card,selected land,selected land,pol:khmer,pol:khmer,True
+wh-559 locator,card,selected land,selected land,pol:dai_viet,pol:dai_viet,True
+wh-565 locator,card,no eligible face at raw point,no eligible face at raw point,,,True
+wh-568 locator,card,selected land,selected land,pol:mali,pol:mali,True
+wh-570 locator,card,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+wh-585 locator,card,coastal or source gap,coastal or source gap,,,True
+wh-594 locator,card,selected land,selected land,pol:yuan,pol:yuan,True
+wh-622 locator,card,no eligible face at raw point,no eligible face at raw point,,,True
+ru-076 locator,card,selected land,selected land,pol:novgorod,pol:novgorod,True
+cnh-494 locator,card,selected land,selected land,pol:majapahit,pol:majapahit,True
+ru-111 locator,card,selected land,selected land,pol:novgorod,pol:novgorod,True
+ru-128 locator,card,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+ru-134 locator,card,no eligible face at raw point,selected land,,pol:principality_of_tver,True
+ru-165 locator,card,no eligible face at raw point,selected land,,pol:principality_of_tver,True
+in-266 locator,card,no eligible face at raw point,selected land,,pol:pandya,True
+in-293 locator,card,no eligible face at raw point,selected land,,pol:pandya,True
+in-243 locator,card,no eligible face at raw point,selected land,,pol:seuna_dynasty,True
+in-244 locator,card,no eligible face at raw point,selected land,,pol:kakatiya_dynasty,True
+in-247 locator,card,no eligible face at raw point,selected land,,pol:hoysala_empire,True
+in-315 locator,card,coastal or source gap,coastal or source gap,,,True
+Terek–Kuma lowland,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Terek control,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+lower Danube,site,coastal or source gap,coastal or source gap,,,True
+Volga,site,selected land,selected land,pol:golden_horde,pol:golden_horde,True
+Karakorum precinct control,site,selected land,selected land,pol:yuan,pol:yuan,True
+Ssangseong area proxy,site,selected land,selected land,pol:yuan,pol:yuan,True
+Hakata,site,selected land,selected land,pol:kamakura,pol:kamakura,True
+southern Okinawa,site,no eligible face at raw point,no eligible face at raw point,,,True
+Katsuren,site,no eligible face at raw point,no eligible face at raw point,,,True
+Homs centre,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Shaqhab plain,site,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Ndongo area control,site,coastal or source gap,coastal or source gap,,,True
+Ndongo inland control,site,coastal or source gap,coastal or source gap,,,True
+Jenne-Jeno,site,selected land,selected land,pol:mali,pol:mali,True
+Soconusco region,site,coastal or source gap,coastal or source gap,,,True
+Maule mouth,site,water at z4,water at z4,,,False
+Titicaca water,site,coastal or source gap,coastal or source gap,,,True
+Río de la Plata water,site,water at z4,water at z4,,,False
+Teotihuacan,site,coastal or source gap,coastal or source gap,,,True
+future Tenochtitlan,site,coastal or source gap,coastal or source gap,,,True
+future Tlatelolco,site,coastal or source gap,coastal or source gap,,,True
+southern Hokkaido,site,coastal or source gap,coastal or source gap,,,True
+Hvar,site,selected land,selected land,pol:venice,pol:venice,True
+Curzola naval locator,site,water at z4,water at z4,,,False
+Constantinople registry pl:q16869,registry,selected land,selected land,pol:byzantium,pol:byzantium,True
+"Jamestown, Saint Helena registry pl:q30970",registry,coastal or source gap,coastal or source gap,,,True
+Kamakura registry pl:q200267,registry,selected land,selected land,pol:kamakura,pol:kamakura,True
+Kozhikode registry pl:q28729,registry,coastal or source gap,selected land,,pol:pandya,True
+Tenochtitlan registry pl:q13695,registry,coastal or source gap,coastal or source gap,,,True
+Jamestown registry pl:q323813,registry,coastal or source gap,coastal or source gap,,,True
+Ostashkov registry pl:q176761,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Vyborg registry pl:q14657,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Emesa registry pl:q2548027,registry,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+New Amsterdam registry pl:q223308,registry,coastal or source gap,coastal or source gap,,,True
+Shangdu registry pl:q471765,registry,selected land,selected land,pol:yuan,pol:yuan,True
+Shuri Castle registry pl:q907052,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Beijing registry city:1159151595,registry,selected land,selected land,pol:yuan,pol:yuan,True
+Cairo registry city:1159151603,registry,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Cape Town registry city:1159151583,registry,coastal or source gap,coastal or source gap,,,True
+Jakarta registry city:1159151599,registry,no eligible face at raw point,selected land,,pol:sunda_kingdom,True
+London registry city:1159151577,registry,selected land,selected land,pol:england,pol:england,True
+Mexico City registry city:1159151587,registry,coastal or source gap,coastal or source gap,,,True
+Moscow registry city:1159151585,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Paris registry city:1159151613,registry,selected land,selected land,pol:france,pol:france,True
+Rome registry city:1159151593,registry,selected land,selected land,pol:papal_states,pol:papal_states,True
+Tokyo registry city:1159151609,registry,selected land,selected land,pol:kamakura,pol:kamakura,True
+Amsterdam registry city:1159151519,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Baghdad registry city:1159151547,registry,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Buenos Aires registry city:1159151559,registry,coastal or source gap,coastal or source gap,,,True
+Manila registry city:1159151525,registry,coastal or source gap,coastal or source gap,,,True
+New Delhi registry city:1159151541,registry,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Seoul registry city:1159151523,registry,selected land,selected land,pol:yuan,pol:yuan,True
+Budapest registry city:1159151257,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Damascus registry city:1159151269,registry,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Dublin registry city:1159151309,registry,selected land,selected land,pol:england,pol:lordship_of_ireland,True
+Hanoi registry city:1159151251,registry,selected land,selected land,pol:dai_viet,pol:dai_viet,True
+Lisbon registry city:1159151273,registry,no eligible face at raw point,selected land,,pol:portugal_1800,True
+Prague registry city:1159151359,registry,no eligible face at raw point,selected land,,pol:kingdom_of_bohemia,True
+Istanbul registry city:1159151579,registry,selected land,selected land,pol:byzantium,pol:byzantium,True
+Kolkata registry city:1159151617,registry,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Mumbai registry city:1159151611,registry,no eligible face at raw point,selected land,,pol:seuna_dynasty,True
+New York City registry city:1159151575,registry,coastal or source gap,coastal or source gap,,,True
+Rio de Janeiro registry city:1159151619,registry,coastal or source gap,coastal or source gap,,,True
+Sydney registry city:1159151623,registry,coastal or source gap,coastal or source gap,,,True
+Chennai registry city:1159151431,registry,no eligible face at raw point,selected land,,pol:pandya,True
+Delhi registry city:1159151405,registry,selected land,selected land,pol:delhi_sultanate,pol:delhi_sultanate,True
+Milan registry city:1159151315,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Naples registry city:1159151313,registry,coastal or source gap,selected land,,pol:kingdom_of_naples,True
+Philadelphia registry city:1159151243,registry,coastal or source gap,coastal or source gap,,,True
+Saint Petersburg registry city:1159151291,registry,selected land,selected land,pol:novgorod,pol:novgorod,True
+Salvador registry city:1159151453,registry,coastal or source gap,coastal or source gap,,,True
+Madurai registry city:1159150987,registry,no eligible face at raw point,selected land,,pol:pandya,True
+Bursa registry city:1159149373,registry,selected land,selected land,pol:byzantium,pol:byzantium,True
+Florence registry city:1159149751,registry,selected land,selected land,pol:florence,pol:florence,True
+Kyoto registry city:1159149967,registry,selected land,selected land,pol:kamakura,pol:kamakura,True
+Tabriz registry city:1159150135,registry,no eligible face at raw point,selected land,,pol:ilkhanate,True
+Homs registry city:1159147871,registry,selected land,selected land,pol:mamluk_egypt,pol:mamluk_egypt,True
+Cuzco registry city:1159150611,registry,coastal or source gap,coastal or source gap,,,True
+Palermo registry city:1159150805,registry,no eligible face at raw point,selected land,,pol:kingdom_of_sicily,True
+Quebec City registry city:1159151065,registry,coastal or source gap,coastal or source gap,,,True
+Samarkand registry city:1159150569,registry,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Bordeaux registry city:1159150035,registry,selected land,selected land,pol:england,pol:england,True
+Chiang Mai registry city:1159149407,registry,no eligible face at raw point,selected land,,pol:lan_na,True
+Gao registry city:1159150043,registry,selected land,selected land,pol:mali,pol:mali,True
+Kraków registry city:1159149709,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Venice registry city:1159150277,registry,coastal or source gap,coastal or source gap,,,True
+Edinburgh registry city:1159146365,registry,no eligible face at raw point,selected land,,pol:scotland,True
+Melaka City registry city:1159148319,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Bruges registry city:1159144553,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Granada registry city:1159136105,registry,coastal or source gap,coastal or source gap,,,True
+Phra Nakhon Si Ayutthaya registry city:1159134449,registry,no eligible face at raw point,no eligible face at raw point,,,True
+Kaesong registry city:1159129631,registry,selected land,selected land,pol:yuan,pol:yuan,True
+Menorca island,site,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Chios inland,site,selected land,selected land,pol:genoa,pol:byzantium,True
+Hotan inland,site,no eligible face at raw point,selected land,,pol:chagatai_khanate,True
+Karakorum ruins,site,selected land,selected land,pol:yuan,pol:yuan,True
+Tarifa coast,site,coastal or source gap,selected land,,pol:emirate_of_granada,True
+Cahokia site,site,coastal or source gap,coastal or source gap,,,True
+Mao island control,site,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Ibiza island control,site,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Perpignan mainland control,site,no eligible face at raw point,selected land,,pol:kingdom_of_majorca,True
+Symi island control,site,selected land,coastal or source gap,pol:byzantium,,True
+Trapani island control,site,coastal or source gap,selected land,,pol:kingdom_of_sicily,True
+Cagliari island control,site,selected land,selected land,pol:pisa,pol:pisa,True
+Victoria island control,site,coastal or source gap,coastal or source gap,,,True
