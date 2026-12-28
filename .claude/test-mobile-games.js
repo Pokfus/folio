@@ -49,6 +49,7 @@ const WE = require("./test-window-env.js");
 
     await page.goto(base);
     // Home allows navigation after its timeout even though the content is still in flight.
+    await page.click("#welcome-games");
     await page.waitForSelector("#g-findit");
     assert.deepEqual(requests.filter((s) => /glossary-(extra|sources)|topology\.bin|artefacts-extra/.test(s)), []);
     await page.locator("#g-findit").click();
@@ -107,10 +108,23 @@ const WE = require("./test-window-env.js");
     await page.reload();
     await page.getByText("Played today", { exact: true }).first().waitFor();
     assert.equal(await page.evaluate(() => JSON.parse(localStorage.folio_v1).gameLog.findit.plays), 1);
-    console.log("ok   a finished game restores the share grid and is counted once");
+    await page.click(".daily-review");
+    await page.waitForSelector("#mgFeedback [data-place]");
+    assert.equal(await page.locator("#mgFeedback [data-place]:not([data-practice])").count(), 5);
+    await page.click('[data-place="0"]');
+    assert.match(await page.textContent("#mgFeedback"), /second try/);
+    await page.click("#mgNext");
+    await page.click("[data-practice]");
+    await ready();
+    assert.match(await page.textContent("#mgRound"), /Unscored/);
+    await guess(false);
+    assert.deepEqual(await progress(), result);
+    assert.equal(await page.evaluate(() => JSON.parse(localStorage.folio_v1).gameLog.findit.plays), 1);
+    console.log("ok   a finished game restores all five places and practice preserves the score");
 
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.evaluate(() => { location.hash = "home"; });
+    await page.click("#welcome-dashboard");
     await page.waitForSelector("#b-term[data-k]");
     assert.deepEqual(errors, []);
     console.log("ok   the desktop term still loads");
