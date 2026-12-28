@@ -136,6 +136,34 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     check("all twenty drew and settled", r.mid.settled === 20, r.mid.settled + " of 20");
     check("when the last window goes the hub is disposed after the idle time", r.gone.stats.live === 0 && r.gone.stats.disposed === 1 && !r.gone.hub, JSON.stringify(r.gone.stats));
     check("the next window recreates it and draws (created 2, still one context live)", r.again.stats.created === 2 && r.again.stats.live === 1 && r.again.lit > 1000, JSON.stringify([r.again.stats.created, r.again.stats.live, r.again.lit]));
+    // Find it and How far? share a renderer with study cards. Sample the same land and ocean
+    // pixels on a game board and on the windows drawn immediately before and after it.
+    const tones = await page.evaluate(async () => {
+      const hub = AtlasEmbed.hub(), c = document.createElement("canvas");
+      c.width = 180; c.height = 140;
+      const ctx = c.getContext("2d", { willReadFrequently: true });
+      const pixel = (game, lon) => {
+        hub.draw({ w: c.width, h: c.height, lon, lat: 26, zoom: 2, layers: {}, game }, ctx, { dpr: 1 });
+        return Array.from(ctx.getImageData(90, 70, 1, 1).data.slice(0, 3));
+      };
+      document.body.dataset.theme = "spark";
+      await Promise.resolve();
+      const day = pixel(false, 14), board = pixel(true, 14);
+      document.body.classList.add("night");
+      await Promise.resolve();
+      const card = pixel(false, 14), sea = pixel(false, -30), land = pixel(true, 14), ocean = pixel(true, -30);
+      return { day, board, card, sea, land, ocean, nextCard: pixel(false, 14) };
+    });
+    const luminance = (rgb) => rgb.reduce((sum, v, i) => {
+      v /= 255;
+      return sum + [0.2126, 0.7152, 0.0722][i] * (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+    }, 0);
+    check("night game land is grey and at least 3:1 lighter than the ocean",
+      Math.max(...tones.land) - Math.min(...tones.land) < 20 &&
+      (luminance(tones.land) + 0.05) / (luminance(tones.ocean) + 0.05) >= 3, JSON.stringify(tones));
+    check("the ocean, daytime boards and following card retain their usual colours",
+      tones.ocean.join() === tones.sea.join() && tones.day.join() === tones.board.join() &&
+      tones.nextCard.join() === tones.card.join() && tones.land.join() !== tones.card.join());
     await ctx.close();
   }
 

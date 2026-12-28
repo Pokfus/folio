@@ -275,10 +275,10 @@
      the uplands, greyed toward the ink on the high plateaux and lightened toward the paper (a light
      theme) or a plain white mixed in (a dark one, whose paper is darker than its land) at the peaks — so
      the same ramp reads in all fifteen themes without a hex of its own. */
-  function buildRamp() {
+  function buildRamp(gameLand) {
     const { ink, paper, ochre, dark } = themeTokens();
     const land = mix(paper, ink, 0.10);
-    const stops = [   // [metres, colour]; the high plateaux (Tibet at 4,500 m) stay a greyed brown — only the peaks whiten
+    const stops = gameLand ? [[0, gameLand], [6000, [0.95, 0.96, 0.97]]] : [   // [metres, colour]; the high plateaux (Tibet at 4,500 m) stay a greyed brown — only the peaks whiten
       [0, land],
       [300, mix(land, ochre, 0.22)],
       [900, mix(land, ochre, 0.45)],
@@ -510,9 +510,15 @@
     if (STATIC2D) modeSentences.push("This browser has no WebGL2, so the Atlas shows a still globe at low detail: drag to turn it and it redraws when you let go; scroll or pinch to zoom. Relief, the coast at street zoom and the finer names need WebGL2.");
     if (FILE) modeSentences.push("Folio was opened from a file rather than a web server, so the coast at street zoom and the relief — which a browser will not fetch from a file — are left out; the globe, the rivers, the lakes and the names are all here.");
     if (modeSentences.length) { modeEl.hidden = false; modeEl.textContent = modeSentences.join(" "); }
-    let palette = readPalette();
-    R.setPalette(palette);
-    R.setRamp(buildRamp());
+    let palette, nightGame = false;
+    function refreshPalette() {
+      palette = readPalette();
+      // The boards use the same grey for bare land and countries, including Find it's past years.
+      if (nightGame) palette.land = [0.67, 0.69, 0.71];
+      R.setPalette(palette);
+      R.setRamp(buildRamp(nightGame ? palette.land : null));
+    }
+    refreshPalette();
 
     /* ---------- view and layers ---------- */
     /* PHASE 4 — THE EMBEDDED MODE (docs/atlas-v2-design.md §7 "Phase 4 — as built"; atlas/atlas-embed.js drives it). `opts.embed` mounts the very same controller as a HEADLESS HUB for the card windows
@@ -1759,7 +1765,7 @@
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
     /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
        greys; it is now the MEAN luminance of the theme's five slots, the same for every state, blended a quarter toward the land as before (`c` is ignored) */
-    const greyOf = () => countryGrey(histDark, palette.land);
+    const greyOf = () => nightGame ? palette.land : countryGrey(histDark, palette.land);
     /* MONOCHROME (2026-12-05, the owner: "change all the colored country maps to the monochrome grey country maps (except when a state is highlighted)"): every state
        and country is the one grey, on the page and in every window and game; only the SELECTED state on the page shows its slot colour (the slots are still assigned, so a
        selection never paints two neighbours alike and its Poster keeps its deep colour). A window's own highlight is its tint (TINT_SEL, the war and members tints), not a slot. */
@@ -3442,7 +3448,7 @@
     const mo = new MutationObserver(() => { if (!el.isConnected) dispose(); });
     mo.observe(viewHost, { childList: true });
     // a theme change (data-theme, or the night class) re-reads the tokens: the palette and the relief ramp follow
-    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } else { histDark = themeTokens().dark; refreshModernBase(); } if (G.ready) measureMetrics(); invalidate(); });
+    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); refreshPalette(); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } else { histDark = themeTokens().dark; refreshModernBase(); } if (G.ready) measureMetrics(); invalidate(); });
     themeObs.observe(document.body, { attributes: true, attributeFilter: ["class", "data-theme", "data-fs"] });   // data-fs: Settings → Text size (the names follow it, labelScaleNow)
     /* ============================================================================================================
        PHASE 3b — THE STUDY LAYER (docs/atlas-v2-design.md §2.8, §7 "Phase 3b — as built")
@@ -3824,6 +3830,13 @@
       && (!view.biome.on || !biomeStarted || biomeFailed || (!!biomeIndex && R.biomeB0Loaded() && view.biome.tiles.every((k) => R.biomeTileLoaded(k)) && biomeTiles.pending.size === 0));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
     const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyProgress: () => (time.histTotal ? Math.min(1, (time.histGot || 0) / time.histTotal) : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present, dim) => { grey = !!grey; present = !!present; dim = !!dim; if (time.spot.grey === grey && time.spot.present === present && !!time.spot.dim === dim) return; time.spot = { grey, present, dim }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
+        setNightGame(on) {
+          if (nightGame === on) return;
+          nightGame = on;
+          refreshPalette();
+          refreshModernBase();
+          restyleHist();
+        },
         lonLatAt: (x, y) => { const p = unproject(x, y); return p ? [p.lon, p.lat] : null; },
         /* the entity ids under a point in the year the controller is at — Find-it's ID-pass scoring: the states (a contested face's two claimants too) in a past year, the country or admin-1 unit in a present one */
         idsAt: (x, y) => {
