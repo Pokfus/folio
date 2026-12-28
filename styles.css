@@ -4775,6 +4775,7 @@ body.hc:not(.night){
 
 /* ---- the profile showcase: four slots, filled or empty ---- */
 .showcase{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:10px;}
+.showcase .ar-tname, .showcase .ar-trar{text-align:center;}
 /* The account showcase stays above every tab, with all four slots on one row. */
 #showcase .showcase{grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px;}
 #showcase .ar-tile{min-width:0; overflow-wrap:anywhere;}

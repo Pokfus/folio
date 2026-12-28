@@ -246,6 +246,8 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
         slots.every((s) => s.offsetWidth && s.offsetTop === slots[0].offsetTop && s.scrollWidth <= s.clientWidth + 1);
     });
     check("four showcase slots fit in one row above the six figures at " + width + "px", row);
+    const labels = await page.locator("#showcase .ar-tname, #showcase .ar-trar").evaluateAll((els) => els.map((el) => getComputedStyle(el).textAlign));
+    check("the pinned artefact's title and rarity are centred at " + width + "px", labels.length === 2 && labels.every((align) => align === "center"));
   }
   await page.locator("#showcase [data-artefact]").click();
   const pin = page.locator("#arPin");
