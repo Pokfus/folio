@@ -1457,7 +1457,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Giant Wild Goose Pagoda: founded / rebuilt / brick casing / size | 652 CE, planned in the third lunar month / 701 – 704 CE / 1573 – 1620 / Seven storeys, c. 64.5 m (212 ft) | the card’s sources (`cnh-964`) |
 | Yuanye: written / printed | 1631, the year of the author’s preface / 1634, or 1635 by some accounts | the card’s sources (`cnh-965`) |
 | Wu Liang Shrine: carved / honours / dug out | c. 150 CE, the traditional date / Wu Liang, who died on 4 July 151 CE / autumn 1786, by Huang Yi | the card’s sources (`cnh-966`) |
-| Bianzhong: first made / great set buried / great set dug up | c. 1046 – 771 BCE, the Western Zhou / in or soon after 433 BCE / from 11 May 1978, 65 bells | the card’s sources (`cnh-967`) |
+| Bianzhong: early sets / Marquis Yi | c. 1046 – 771 BCE, the Western Zhou / Buried no earlier than 433 BCE | the card’s sources (`cnh-967`) |
 | Pipa: name explained / famous poem / music printed | 25 – 220 CE, in an Eastern Han dictionary / autumn 816 CE, by Bai Juyi / 1818, the first pipa anthology | the card’s sources (`cnh-968`) |
 | Guqin: early form / proclaimed / on unesco’s list / strings | c. 433 BCE, short, with ten strings / 7 November 2003, by UNESCO / 4 November 2008 / Seven, over 13 small studs | the card’s sources (`cnh-969`) |
 | Kunqu: new style / proclaimed / on unesco’s list | 1500s, shaped by Wei Liangfu / 18 May 2001, by UNESCO / 4 November 2008 | the card’s sources (`cnh-970`) |
@@ -1506,6 +1506,7 @@ cnh-052: 7000; 1750; 1530
 cnh-837: 604; 165; 166
 cnh-834: 372; 380; 289; 300
 cnh-963: 310; 616; 1103; 1734
+cnh-967: 1046; 771; 433
 cnh-002: 221
 cnh-003: 200; 300
 cnh-004: 139

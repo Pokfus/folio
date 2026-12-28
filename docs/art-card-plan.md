@@ -961,7 +961,7 @@ site, which the checker reports but does not fail.
 
     art-097  The Tomb of the Diver — Paestum, c. 480 BCE
     art-098  The Kritios Boy — Athens, c. 480 BCE
-    art-099  The Berlin Foundry Cup — Athens, c. 480 BCE
+    art-099  The Berlin Foundry Cup — Athens, c. 490 – 480 BCE
     art-100  The Tyrannicides of Kritios and Nesiotes — Athens, 477 BCE
     art-101  The Charioteer of Delphi — c. 470 BCE
     art-102  The Riace Bronzes — c. 460 BCE

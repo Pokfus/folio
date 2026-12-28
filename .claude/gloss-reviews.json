@@ -7242,10 +7242,10 @@
     ]
   },
   "Bile": {
-    "reviewedOn": "2026-12-26",
-    "digest": "da55e266c879bd927b82",
+    "reviewedOn": "2026-12-28",
+    "digest": "1b0976130c760e8f93e6",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7254,7 +7254,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7263,21 +7263,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Betts supplies the gallbladder route and fat dispersion, Clark the connection to cholesterol. Traced the inward and outward faces in the Boumphrey and Rehua CC BY-SA 3.0 diagram and checked its legibility in the viewer on both screens. Verified the cholesterol link and article and kept enzymes separate from bile salts. No location.",
+    "notes": "Compared Betts on secretion, concentration, the common duct and emulsification with Clark on cholesterol and MedlinePlus on composition. Bile salt remains a way to find the article, with the component distinguished from the fluid. Checked the cholesterol link and article destination, the water-facing green groups and Boumphrey and Rehua’s CC BY-SA 3.0 credit. No subject date, paired card or Atlas site for the fluid. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "da55e266c879bd927b82",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Betts supplies the gallbladder route and fat dispersion, Clark the connection to cholesterol. Traced the inward and outward faces in the Boumphrey and Rehua CC BY-SA 3.0 diagram and checked its legibility in the viewer on both screens. Verified the cholesterol link and article and kept enzymes separate from bile salts. No location.",
+        "issues": []
+      }
+    ]
   },
   "Biotin": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f6d1fecc72e847c9d0b3",
+    "reviewedOn": "2026-12-28",
+    "digest": "378e5502fe9e33ea3b41",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7286,7 +7306,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7295,15 +7315,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the Linus Pauling Institute account of carboxylases and deficiency against Luong and Vashist on streptavidin tests. Added Innerstream’s public domain structure after identifying the sulphur ring. Reworded egg whites to remove a political link. Checked the protein destination and references in both layouts. No Atlas location.",
+    "notes": "Checked the five carboxylases and albumen in the Linus Pauling Institute account, heat and absorption in Harvard and both mechanisms of assay interference in Luong and Vashist. Preserved vitamin B7 and albumen to avoid linking the political Whites. Checked the article, protein link, fused rings, S and side chain in Innerstream’s public domain formula. No date, paired card or Atlas location for the molecule. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f6d1fecc72e847c9d0b3",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the Linus Pauling Institute account of carboxylases and deficiency against Luong and Vashist on streptavidin tests. Added Innerstream’s public domain structure after identifying the sulphur ring. Reworded egg whites to remove a political link. Checked the protein destination and references in both layouts. No Atlas location.",
+        "issues": []
+      }
+    ]
   },
   "Carotenoid": {
     "reviewedOn": "2026-12-26",
@@ -9805,10 +9845,10 @@
     "issues": []
   },
   "Bianzhong": {
-    "reviewedOn": "2026-12-26",
-    "digest": "a1614d7e7fe53cdc8755",
-    "cardDigest": "6c9bc6474aff8533e994",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "125492b94ee2f5307c07",
+    "cardDigest": "0debb425cbe069c3e0a4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9817,24 +9857,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "improved",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Hubei, Cleveland and Okamoto against cnh-967. Separated the example set from the general form, checking two striking points, three tiers and range. Used an attested period without claiming an invention year. Verified the CC0 Cleveland photograph shows one bo. Checked Hubei, zoom and three notes at both widths. No pin for a class of instruments.",
+    "notes": "Tse’s Yejiashan Tomb 111 predates the example in the old heading. Used the attested period without claiming invention. Checked all six cnh-967 rows and the Zhouli commentary. Hubei distinguishes burial no earlier than 433 BCE, excavation on 11 May 1978 and exposure at 5.05 am on 23 May. Okamoto supports the tiers and compass. Checked both short Chinese names and pien-chung. Cleveland 1962.44 is an independent bo, not one of Yi’s bells. Inspected the museum’s CC0 image and link. No single site for the instrument. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a1614d7e7fe53cdc8755",
+        "cardDigest": "6c9bc6474aff8533e994",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Hubei, Cleveland and Okamoto against cnh-967. Separated the example set from the general form, checking two striking points, three tiers and range. Used an attested period without claiming an invention year. Verified the CC0 Cleveland photograph shows one bo. Checked Hubei, zoom and three notes at both widths. No pin for a class of instruments.",
+        "issues": []
+      }
+    ]
   },
   "Blue_and_white_pottery": {
     "reviewedOn": "2026-12-26",
@@ -10229,10 +10289,10 @@
     ]
   },
   "Berlin_Foundry_Cup": {
-    "reviewedOn": "2026-12-26",
-    "digest": "56a3c9a593c8918a5599",
-    "cardDigest": "9f1ad9634058fc50c881",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "5934beb8734dfdc5809e",
+    "cardDigest": "5308e80e34e9e7cf95fa",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10241,24 +10301,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Berlin catalogue in German with Perseus F 2294 and art-099 on the interior arms and exterior metalworkers. Verified the visible side and circular foot in Marcus Cyron’s CC BY-SA 3.0 photograph. Tested the painter, Achilles and Thetis links and the viewer on phone and desktop. No fixed site for the cup.",
+    "notes": "Perseus F 2294 and Zimmer support c. 490–480 BCE inside Berlin’s broader 500–475. Matched art-099 and its plan, separated the pit and proposed solder furnace, checked dimensions, Hoppin’s attribution history and the Iliad passage. Kept Foundry Cup and the dedicated article. Verified the public domain cup and Cyron’s CC BY-SA 3.0 exterior on both readers. A sharper alternative carries an extra museum commercial-use notice. Portable, no Atlas pin. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "56a3c9a593c8918a5599",
+        "cardDigest": "9f1ad9634058fc50c881",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Berlin catalogue in German with Perseus F 2294 and art-099 on the interior arms and exterior metalworkers. Verified the visible side and circular foot in Marcus Cyron’s CC BY-SA 3.0 photograph. Tested the painter, Achilles and Thetis links and the viewer on phone and desktop. No fixed site for the cup.",
+        "issues": []
+      }
+    ]
   },
   "Bronze_tripod_cauldron": {
     "reviewedOn": "2026-12-26",
