@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2378", released: "2026-12-28T14:21Z" };
+window.FOLIO_VERSION = { v: "1.2379", released: "2026-12-28T14:32Z" };
 
 window.CHANGELOG = [
   {
@@ -62,7 +62,7 @@ window.CHANGELOG = [
       "You can always reveal a card without typing or choosing an answer.",
       "Open the memory curve on <b>About Folio</b> full screen, then tap the × at the top right to close it.",
       "The Ames room shows its patent dates and stays out of Timeline because its invention year is uncertain.",
-      "Revised 96 <b>Glossary</b> entries with 61 clearer dates and periods, new sources, illustrations and photo credits.",
+      "Revised 100 <b>Glossary</b> entries with 64 clearer dates and periods, new sources, illustrations and photo credits.",
       "The <b>Astronomy</b> card on aluminium-26 shows how meteorites preserve evidence of its decay.",
       "The <b>India</b> card on the Allahabad pillar inscription now distinguishes the two later raisings of the column.",
       "The <b>World History</b> card on papyrus highlights the English word <i>paper</i> and shows the plant’s height in your chosen units.",
@@ -73,7 +73,7 @@ window.CHANGELOG = [
       "The Iwo Jima card now identifies all six flag raisers as Marines and shows the exchange of flags from a second angle.",
       "Refined dates, sources and maps on Visual Art, China, Ancient Rome, Ancient Egypt, World History, US History and World War II cards.",
       "Updated Astronomy cards with a guide to finding the North Star and more precise observation dates.",
-      "Updated pictures and photo credits in Ancient Egypt, Ancient Rome, Astronomy, China and World War II.",
+      "Updated pictures and photo credits in Ancient Egypt, Ancient Rome, Astronomy, China, Japan, Visual Art and World War II.",
       "Added eight <b>Glossary</b> entries for six revised World History cards, including a map of Samarkand.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
       "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up.",

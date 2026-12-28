@@ -1482,6 +1482,9 @@
   Object.assign(GLOSS_OFF_CARD, {
     "astro-060": ["Plough"], // The seven stars of the Big Dipper.
     "art-009": ["Pyŏngjin", "Ivan_Pavlov"], // Engraved lines and the Moravian settlement.
+    Vexillum: ["Augusta"], "rm-665": ["Augusta", "Ancient_Egypt"], // The legion and the textile's find country.
+    "ww2-872": ["Great_Britain"], // The UK government and its budget.
+    Yayoi_metalwork: ["Scenes_of_daily_life"], // Japanese bells, not Egyptian tomb decoration.
     // Amber is a Rajput capital here. The resin still links in accounts of trade and jewellery.
     "gin-507": ["Amber"], "in-381": ["Amber"], "in-414": ["Amber"], "in-418": ["Amber"], "in-419": ["Amber"],
     "in-420": ["Amber"], "in-437": ["Amber"], "in-497": ["Amber"], "in-907": ["Amber"], "in-993": ["Amber"],

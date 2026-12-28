@@ -25047,7 +25047,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_furniture": "First Dynasty beds, c. 3000–2890 BCE",
 "Ancient_Egyptian_jewellery": "Badarian beads, c. 4400 – 3900 BCE",
 "Ancient_Egyptian_pottery": "Black-topped ware, c. 4400 – 3300 BCE",
-"Toga": "Civic dress by the 2nd century BCE"
+"Toga": "Civic dress by the 2nd century BCE",
+"Vexillum": "Late Republic (2nd–1st centuries BCE) to at least the 4th century CE",
+"Wax_tablet": "Recorded in the 5th century BCE and still used in the 11th century CE",
+"Yayoi_metalwork": "Yayoi period (c. 800 BCE or 300 BCE to the 3rd century CE)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
