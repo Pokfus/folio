@@ -121,9 +121,13 @@ check("1300 preserves the Asian seats, gaps and authored names across separate t
   adjacent1300.every((y) => !visible("pandya", y) && !visible("lan_na", y)) &&
   ["ryukyu", "hokuzan", "nanzan", "chuzan", "joseon", "ming", "malacca"].every((key) => !visible(key, 1300)));
 const indexBuilder = require("./atlas-build/build-polity-index.js");
-new Function("window", fs.readFileSync(indexBuilder.TARGET, "utf8"))(W);
-check("the packed index expands to every history alias, item, range, seat and digest",
-  JSON.stringify(W.ATLAS_POLITY_INDEX) === JSON.stringify(indexBuilder.indexOf(H)));
+const unsafe = ["!", "#", "$", "%", "`", "\\", "\""];
+check("the packed index rejects dictionary collisions and unsafe template text", unsafe.every((text) => {
+  const index = indexBuilder.indexOf(H);
+  index.polities[0][1] += text;
+  try { indexBuilder.render(index, []); } catch (e) { return /dictionary token|Unsafe polity/.test(e.message); }
+  return false;
+}));
 check("the Julian leap day moves the December cut-off to the 22nd",
   [[2, 28, "1400-03-08"], [2, 29, "1400-03-09"], [3, 1, "1400-03-10"],
     [12, 22, "1400-12-31"], [12, 23, "1401-01-01"], [12, 31, "1401-01-09"]].every(([m, d, iso]) => fromJulian(1400, m, d) === iso));

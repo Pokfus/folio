@@ -93,10 +93,14 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("the collection has cards", CARDS.length >= 1, CARDS.length + " cards");
     const noRow = CARDS.filter((c) => !rowOf(c));
     check("every card shades exactly one state named by its places", noRow.length === 0, noRow.map((c) => c.id).join(", "));
-    // The Yuan background also names Champa. The two associations must never become two answers.
-    const yuan = CARDS.find((c) => c.id === "hs-402");
-    check("only the Yuan question needs a key, with exactly the Yuan and Champa places",
-      CARDS.filter((c) => c.map.key != null).map((c) => c.id).join() === "hs-402" &&
+    // Background associations must not become extra answers.
+    const mongol = CARDS.find((c) => c.id === "hs-401"), yuan = CARDS.find((c) => c.id === "hs-402");
+    check("only the Mongol and Yuan questions need a key to disambiguate their places",
+      CARDS.filter((c) => c.map.key != null).map((c) => c.id).sort().join() === "hs-401,hs-402");
+    check("the Ilkhanate association keeps the Mongol Empire highlight in 1279",
+      mongol.map.key === "Mongol Empire" && mongol.places.join() === "pol:ilkhanate,pol:mongol" &&
+      rowOf(mongol)?.row[0] === "pol:mongol" && rowOf(mongol).row[7] === 1279);
+    check("the Champa association keeps the Yuan highlight in 1352",
       yuan.map.key === "Yuan dynasty" && yuan.places.join() === "pol:champa,pol:yuan" &&
       rowOf(yuan)?.row[0] === "pol:yuan" && rowOf(yuan).row[7] === 1352);
     check("the Ottoman window includes Chios at its new largest drawn area", LAYER["Ottoman Empire"][7] === 1600);
@@ -146,7 +150,7 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("the state itself is named ONCE: neither its answer nor the Atlas's key for it is among the other states", back.states.indexOf(answer) < 0 && back.states.indexOf(R.key) < 0 && back.names.filter((n) => n === answer).length === 1, back.states.join(", "));
     check("the year did not move on the reveal", back.year === String(year));
     check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
-    for (const [id, entity, y] of [["hs-402", "pol:yuan", 1352], ["hs-502", "pol:ottoman", 1600]]) {
+    for (const [id, entity, y] of [["hs-401", "pol:mongol", 1279], ["hs-402", "pol:yuan", 1352], ["hs-502", "pol:ottoman", 1600]]) {
       const probe = await open(browser, base, id);
       await settled(probe.page);
       const spec = await probe.page.evaluate(() => document.querySelector(".map-card")._folioMap.probe().spec);
