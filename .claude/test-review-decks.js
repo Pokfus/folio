@@ -336,7 +336,7 @@ const SETTINGS = {
     page.on("pageerror", (e) => errs.push(e.message));
     await page.addInitScript((settings) => {
       if (!localStorage.getItem("folio_v1")) localStorage.setItem("folio_v1", JSON.stringify({
-        cards: {}, active: ["col-8", "wh-origins", "wh-evolution", "psych", "geo-world", "phil"],
+        cards: {}, active: ["col-8", "wh-origins", "wh-evolution", "psych", "geo-world", "phil", "art"],
         settings: { ...settings, attemptFirst: true, animations: false }
       }));
       localStorage.setItem("folio_tour_v1", "1");
@@ -412,10 +412,19 @@ const SETTINGS = {
     await page.keyboard.press("Escape");
     await home();
     await study("phi-001");
-    check("Philosophy keeps its input", !!await page.$(".blank-input") && !await options.count());
+    const philosophy = await terms();
+    check("Philosophy offers four distinct answers by default",
+      new Set(philosophy).size === 4 && philosophy.includes("Philosophy") && !await page.$(".blank-input"));
     await home();
     await hold("phil");
-    check("a collection outside the three sections has no answer switch", !await mode.count());
+    check("Philosophy defaults to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    await mode.dispatchEvent("click");
+    await page.reload();
+    await study("phi-001");
+    check("Philosophy honours a saved Write setting", !!await page.$(".blank-input") && !await options.count());
+    await home();
+    await hold("art");
+    check("Visual Art has no answer switch", !await mode.count());
     await page.keyboard.press("Escape");
     await hold("col-8");
     check("collections default to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");

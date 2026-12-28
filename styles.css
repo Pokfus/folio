@@ -4064,9 +4064,9 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
 .daily-quote blockquote::before{content:"\201C"; display:block; font-family:var(--display); font-style:normal; font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75; margin-bottom:8px;}
 .daily-quote figcaption{margin-top:9px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);}
 .daily-quote figcaption::before{content:""; display:inline-block; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
-  transform-origin:100% 50%; animation:dq-dash 60s linear forwards;}
-/* the dash is the countdown to the next quote: it runs out from its left edge to its right over 60 s
-   (DQ_PERIOD in app.js). Two identical keyframe sets, swapped by .dq-dash-b, restart it without
+  transform-origin:100% 50%; animation:dq-dash var(--dq-period) linear forwards;}
+/* The dash counts down to the next quote using DQ_PERIOD from app.js.
+   Two identical keyframe sets, swapped by .dq-dash-b, restart it without
    re-rendering — used when the advance is held back (hidden tab, a selection). */
 @keyframes dq-dash{from{transform:scaleX(1);} to{transform:scaleX(0);}}
 @keyframes dq-dash-b{from{transform:scaleX(1);} to{transform:scaleX(0);}}
