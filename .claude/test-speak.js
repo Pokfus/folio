@@ -419,10 +419,14 @@ const holdRow = (page, match) => page.evaluate((m) => {
   // 4. the Question / Answer / Background headphones: every curated collection (not language or community decks)
   await page.evaluate(() => {
     window.__spoken = [];
+    window.__queue = [];
+    // Simulate a device where native pause and resume do nothing. Only the first queued chunk starts.
+    speechSynthesis.pause = speechSynthesis.resume = () => {};
+    speechSynthesis.cancel = () => { window.__queue = []; };
     speechSynthesis.speak = (u) => {
       window.__spoken.push(u.text);
       window.__utterance = u;
-      setTimeout(() => u.onstart && u.onstart({}), 20);
+      if (window.__queue.push(u) === 1) setTimeout(() => u.onstart?.({}), 20);
     };
   });
   const sectionBtns = async (id) => {
@@ -453,64 +457,124 @@ const holdRow = (page, match) => page.evaluate((m) => {
   const iA = at(paras[0]), iQ = at(il.quote.text), iB = at(paras[1]);
   check("the Background reads the quotation and the second paragraph too", iA >= 0 && iQ > iA && iB > iQ, [iA, iQ, iB].join());
 
-  // 4b. while a section is playing a pause button appears beside its play button, and toggles pause / resume
-  await page.evaluate(() => {
-    window.__ps = [];
-    speechSynthesis.pause = () => window.__ps.push("pause");
-    speechSynthesis.resume = () => window.__ps.push("resume");
-    speechSynthesis.cancel = () => {};
-  });
+  // 4b. Only the player offers pause and resume. The headphones still stop a playing section.
   await sectionBtns("wh-001");
-  const pauseVis = () => page.evaluate(() => { const p = document.querySelector('.tts-play[data-tts="answer"] + .tts-pause'); return !!p && getComputedStyle(p).display !== "none"; });
-  check("no pause button while nothing is playing", !(await pauseVis()));
-  await page.click('.tts-play[data-tts="answer"]');
-  await page.waitForTimeout(300);
-  check("a pause button appears beside the play button while it plays", await pauseVis());
-  await page.click('.tts-play[data-tts="answer"] + .tts-pause');
-  const paused = await page.evaluate(() => ({ calls: window.__ps.slice(), label: document.querySelector('.tts-play[data-tts="answer"] + .tts-pause').getAttribute("aria-label") }));
-  check("pressing it pauses the speech and offers to resume", paused.calls.join() === "pause" && /Resume/.test(paused.label), JSON.stringify(paused));
-  await page.click('.tts-play[data-tts="answer"] + .tts-pause');
-  const resumed = await page.evaluate(() => ({ calls: window.__ps.slice(), label: document.querySelector('.tts-play[data-tts="answer"] + .tts-pause').getAttribute("aria-label") }));
-  check("pressing it again resumes", resumed.calls.join() === "pause,resume" && /Pause/.test(resumed.label), JSON.stringify(resumed));
-  await page.click('.tts-play[data-tts="answer"]');
-  await page.waitForTimeout(200);
-  check("the play button stops the reading and the pause button goes away", !(await pauseVis()));
-
-  // 4c. The bottom player and inline buttons control the same queue, even after switching sections.
   const dock = page.locator(".tts-dock");
   const toggle = dock.locator(".ls-play");
-  check("the player goes away on stop", await dock.count() === 0);
+  const slider = dock.getByRole("slider", { name: "Reading position" });
+  const queued = () => page.evaluate(() => window.__queue.map(u => u.text).join(" "));
+  const playerGone = () => page.evaluate(() =>
+    !document.querySelector(".tts-dock, .tts-playing, .tts-paused, body.tts-listening"));
+  await page.click('.tts-play[data-tts="answer"]');
+  await page.waitForSelector('[data-tts="answer"].tts-playing');
+  check("no inline pause controls while reading", await page.locator(".tts-pause").count() === 0);
+  const answer = await queued();
+  check("Answer reads the title and all data labels and values without citation numbers", answer ===
+    "Prehistory. Began: c. 2.6 Mya, perhaps c. 3.3 Mya. Ended: from c. 3200 " +
+    (await page.locator(".av-row").first().textContent()).match(/BC[E]?/)[0] +
+    ", Mesopotamia first. English word: ‘prehistoric’, 1851, by Daniel Wilson. Ages: Stone, Bronze, Iron.", answer);
+  await toggle.click();
+  check("the player pauses speech and offers to resume", !await queued() &&
+    await toggle.getAttribute("aria-label") === "Resume");
+  await toggle.click();
+  await page.waitForSelector('[data-tts="answer"].tts-playing');
+  check("the player actually requeues the answer on resume", !!answer && await queued() === answer &&
+    await toggle.getAttribute("aria-label") === "Pause");
+  await page.click('.tts-play[data-tts="answer"]');
+  check("the headphones stop the reading and close the player", await playerGone());
+
+  // 4c. The player belongs to the current section until its last utterance finishes.
   await page.locator('[data-tts="question"]').press("Enter");
   await page.waitForSelector(".tts-dock .ls-play:enabled");
   check("the player names the current section", await dock.locator(".ls-where-t").textContent() === "Question");
-  await page.evaluate(() => {
+  const word = await page.evaluate(() => {
     const u = window.__old = window.__utterance;
-    u.onboundary({ charIndex: Math.floor(u.text.length / 2) });
+    const charIndex = u.text.lastIndexOf(" ", Math.floor(u.text.length / 2)) + 1;
+    u.onboundary({ charIndex, name: "word" });
+    return { pct: charIndex * 100 / u.text.length, rest: u.text.slice(charIndex) };
   });
-  check("a speech boundary advances the player", Math.abs(Number(await dock.locator('[role="progressbar"]').getAttribute("aria-valuenow")) - 50) < 2);
+  check("a speech boundary advances the player", word.pct > 0 && Math.abs(Number(await slider.inputValue()) - word.pct) < 2);
   await toggle.click();
   check("pause in the player also pauses the headphones", await page.locator('[data-tts="question"].tts-paused').count() === 1);
-  await page.click('[data-tts="question"] + .tts-pause');
-  check("inline resume updates the player", await toggle.getAttribute("aria-label") === "Pause");
+  const frozen = await slider.inputValue();
+  await page.evaluate(() => { window.__old.onend(); window.__old.onerror({ error: "canceled" }); });
+  await page.waitForTimeout(300);
+  check("pause freezes progress even when cancelled speech reports an end", await slider.inputValue() === frozen && !await queued());
+  await page.click('[data-tts="question"]');
+  await page.waitForSelector('[data-tts="question"].tts-playing');
+  check("the headphones resume at the paused word", await queued() === word.rest && await toggle.getAttribute("aria-label") === "Pause");
+  await toggle.click();
+  await slider.press("Home");
+  await slider.press("ArrowRight");
+  await toggle.click();
+  await page.waitForSelector('[data-tts="question"].tts-playing');
+  check("an arrow key moves a short question by one word", await page.evaluate(() =>
+    window.__utterance.text === window.__old.text.slice(window.__old.text.indexOf(" ") + 1)));
   await page.click('[data-tts="answer"]');
   await page.waitForSelector('[data-tts="answer"].tts-playing');
   await page.evaluate(() => { window.__old.onstart(); window.__old.onend(); });
   check("late speech events cannot replace the new section", await dock.count() === 1 &&
     await dock.locator(".ls-where-t").textContent() === "Answer" && await page.locator("[data-tts].tts-playing").count() === 1);
   await page.evaluate(() => { window.__utterance.onend(); window.__spoken = []; });
-  check("a short answer finishes ready to replay", await toggle.getAttribute("aria-label") === "Replay" && !(await pauseVis()));
-  await toggle.click();
+  check("a short answer closes the player automatically", await playerGone());
+  await page.click('[data-tts="answer"]');
   await page.waitForSelector('[data-tts="answer"].tts-playing');
   await dock.locator('[data-act="restart"]').click();
   await page.waitForSelector('[data-tts="answer"].tts-playing');
-  check("replay and restart both speak the answer", await page.evaluate(() =>
+  check("the headphones can play the answer again and restart still works", await page.evaluate(() =>
     window.__spoken.length === 2 && window.__spoken[0] === window.__spoken[1]));
   await dock.locator(".ls-close").click();
-  check("closing the player clears the inline state", await dock.count() === 0 && !(await pauseVis()));
+  check("closing the player clears the headphones", await playerGone());
+  await page.click('[data-tts="background"]');
+  await page.waitForSelector('[data-tts="background"].tts-playing');
+  await page.waitForTimeout(320);
+  check("progress moves even without word events and shows estimated time", Number(await slider.inputValue()) > 0 &&
+    /of about \d+:\d\d/.test(await slider.getAttribute("aria-valuetext")));
+  const full = await queued();
+  const drag = async (from, to) => {
+    const box = await slider.boundingBox(), y = box.y + box.height / 2;
+    await page.mouse.move(box.x + box.width * from, y);
+    await page.mouse.down();
+    await page.mouse.move(box.x + box.width * to, y, { steps: 6 });
+    const preview = Number(await slider.inputValue()) / 100;
+    check("dragging previews the new time without queuing speech", !await queued() && Math.abs(preview - to) < .05 &&
+      await dock.locator(".tts-elapsed").textContent() !== "0:00");
+    await page.mouse.up();
+    return full.slice(full.lastIndexOf(" ", Math.floor(preview * full.length)) + 1);
+  };
+  const forward = await drag(.1, .7);
+  await page.waitForSelector('[data-tts="background"].tts-playing');
+  check("dragging ahead resumes from a whole word in a later chunk", await queued() === forward && forward.length < full.length / 2);
+  await toggle.click();
+  const back = await drag(.7, .2);
+  await page.waitForTimeout(200);
+  check("seeking backwards while paused leaves speech paused", !await queued() && await toggle.getAttribute("aria-label") === "Resume");
+  await toggle.click();
+  await page.waitForSelector('[data-tts="background"].tts-playing');
+  check("resume reads the rest from the chosen earlier word", await queued() === back && back.length > forward.length);
+  const second = await page.evaluate(() => {
+    window.__queue[1].onstart();
+    return window.__queue.slice(1).map(u => u.text).join(" ");
+  });
+  check("chunk starts after a seek use the full reading for progress",
+    Math.abs(Number(await slider.inputValue()) - 100 * (1 - second.length / full.length)) < 1);
+  await dock.locator('[data-act="restart"]').click();
+  await page.waitForSelector('[data-tts="background"].tts-playing');
+  check("restart after seeking reads the entire section", await queued() === full);
+  const chunks = await page.evaluate(() => {
+    const queue = window.__queue;
+    queue.slice(0, -1).forEach(u => u.onend?.());
+    return queue.length;
+  });
+  check("the player stays open across background chunks", chunks > 1 && await dock.count() === 1);
+  await toggle.focus();
+  await page.evaluate(() => window.__utterance.onend());
+  check("the last chunk closes the player and returns its focus to the headphones", await playerGone() &&
+    await page.locator('[data-tts="background"]:focus').count() === 1);
   await page.click('[data-tts="answer"]');
   await page.waitForSelector('[data-tts="answer"].tts-playing');
   await page.evaluate(() => window.__utterance.onerror({ error: "synthesis-failed" }));
-  check("a speech error clears the player and headphones", await dock.count() === 0 && !(await pauseVis()));
+  check("a speech error clears the player and headphones", await playerGone());
   await page.evaluate(() => { document.getElementById("toast").textContent = ""; });
   await page.evaluate(() => { window.__working = speechSynthesis.speak; speechSynthesis.speak = () => {}; });
   await page.click('[data-tts="answer"]');
@@ -553,20 +617,19 @@ const holdRow = (page, match) => page.evaluate((m) => {
       const got = await page.evaluate(() => window.__spoken.length);
       check("with the pen down, a tap on the " + k + " play button reads it", got > 0, String(got));
     }
-    // with the pen down the pause button is a control too (the Background tap above left it playing)
+    // The Background tap above left the player open above the grades.
     const pbox = await page.evaluate(() => {
-      const el = document.querySelector('.tts-play[data-tts="background"] + .tts-pause');
+      const el = document.querySelector(".tts-dock .ls-play");
       if (!el || getComputedStyle(el).display === "none") return null;
       const b = el.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 };
     });
     check("with the pen down the pause button is showing", !!pbox);
     if (pbox) {
-      await page.evaluate(() => { window.__ps = []; });
       await page.mouse.move(pbox.x, pbox.y);
       await page.mouse.down();
       await page.mouse.up();
       await page.waitForTimeout(300);
-      check("\u2026and a tap on it pauses", (await page.evaluate(() => window.__ps)).join() === "pause");
+      check("\u2026and a tap on it pauses", !await queued() && await toggle.getAttribute("aria-label") === "Resume");
     }
     check("\u2026and the Background tap did not fold the section",
       await page.evaluate(() => !document.querySelector(".bg-collapse.collapsed")));

@@ -2352,7 +2352,9 @@
     if (w.kind === "capital" && GLOSS_NOT_CAPITAL.has(key)) w = Object.assign({}, w, { kind: "city" });
     const said = (w.face ? name + " shaded on an interactive globe" + (w.year ? ", at its greatest extent in " + yearLabel(w.year) : "") : name + " marked on an interactive globe") + ". Drag to turn it; pinch or scroll to zoom; the arrow keys turn it and + and − zoom.";
     const kind = w.face ? "region" : GLOSS_POINT_KINDS.indexOf(w.kind) >= 0 ? "point" : "region";   // "region": no dot, the name centred on the point — a face carries its own shading
-    return '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
+    const caption = w.face ? (w.year ? "The highlighted area shows the extent of " + name + " in " + yearLabel(w.year) + "." : "The shading outlines " + name + ".")
+      : w.kind === "capital" ? "The square marks " + name + ", a national capital." : "The map shows the location of " + name + ".";
+    return mapCaptionHTML(caption) + '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
       (w.face ? ' data-map-face="' + esc(w.face) + '" data-map-facekind="' + esc(w.kind) + '"' : "") + (w.year ? ' data-map-year="' + w.year + '"' : "") + (w.zoom ? ' data-map-zoom="' + w.zoom + '"' : "") + (w.box ? ' data-map-box="' + w.box.join(",") + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' + GLOSS_ZOOM_HTML + "</div>" +
       // the year whose borders are drawn, under every window that shades a state (2026-11-13, on request)
@@ -5278,6 +5280,7 @@
     const m = String(name || "").match(/^(.*?)(\S+)$/);
     if (!m) return [];
     const pre = m[1], w = m[2], out = [];
+    if (/^papyrus$/i.test(w)) out.push(pre + w.slice(0, -2) + "i");
     if (/[^aeiou]y$/i.test(w)) out.push(pre + w.slice(0, -1) + "ies");                 // city -> cities
     else if (/(s|x|z|ch|sh|o)$/i.test(w)) { out.push(pre + w + "es"); out.push(pre + w + "s"); } // hero -> heroes (also lenient +s)
     else out.push(pre + w + "s");                                                       // dragon -> dragons
@@ -25024,9 +25027,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return t.replace(ERA_BCE_RX, "BC").replace(ERA_CE_RX, (m, c, a, rest) => (c || "") + "AD " + a + rest).replace(ERA_CENT_RX, "$1 AD");
   }
   window.FolioEraText = (t) => (eraSystem() === "ad" ? eraText(t) : t);
-  function eraTree(root) {
+  function eraTree(root, foreign) {
     if (!root || eraSystem() !== "ad") return;
-    const foreign = !!(document.querySelector(SPELL_FOREIGN_SEL));
+    if (foreign === undefined) foreign = !!document.querySelector(SPELL_FOREIGN_SEL);
     if (root.nodeType === 3) {
       if (spellSkip(root.parentNode, foreign)) return;
       const v = eraText(root.nodeValue); if (v !== root.nodeValue) root.nodeValue = v;
@@ -25048,9 +25051,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (eraSystem() !== "ad") return;   // the authored labels: no pass, no observer
     eraTree(document.body);
     _eraObserver = new MutationObserver((muts) => {
+      // The editor can insert thousands of rows together. Scan the document once per batch.
+      const foreign = !!document.querySelector(SPELL_FOREIGN_SEL);
       muts.forEach((m) => {
-        if (m.type === "characterData") { eraTree(m.target); return; }
-        m.addedNodes && m.addedNodes.forEach((nd) => eraTree(nd));
+        if (m.type === "characterData") { eraTree(m.target, foreign); return; }
+        m.addedNodes && m.addedNodes.forEach((nd) => eraTree(nd, foreign));
       });
     });
     _eraObserver.observe(document.body, { childList: true, subtree: true, characterData: true });
@@ -28820,8 +28825,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        cannot see, and the Background one sits INSIDE the `.bg-head` button, which CTL_SEL would find first and
        so a tap meant for the speaker folded the section instead. They are asked about first, and activate as a
        click at pointerup like any other control. They draw no ink; the 6px halo `.tts-play::before` gives them
-       is the target, a 9px triangle being too small for a pen. */
-    const controlUnder = (e) => hitUnder(e, ".tts-play, .tts-pause") || hitUnder(e, CTL_SEL);
+       is the target for a pen. */
+    const controlUnder = (e) => hitUnder(e, ".tts-play") || hitUnder(e, CTL_SEL);
     /* …and a term INSIDE a control is that control's (a gloss link cannot be, but the test costs nothing
        and keeps the two kinds from both claiming one press). */
     const tipUnder = (e) => (hitUnder(e, CTL_SEL) ? null : hitUnder(e, TIP_SEL));
@@ -29342,39 +29347,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return "audio/cards/" + ttsNarrator() + "/" + cardId + "-" + sec + ".mp3";
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
-  let _ttsPaused = false;   // the section reader is paused (see ttsPauseToggle); ttsStop clears it
   let _ttsDock = null;      // only a manual card section gets a player
-  function ttsStop() {
+  // Invalidate callbacks before cancelling. Pausing and seeking keep the same player and focus.
+  function ttsCancelSpeech() {
     _ttsSeq++;
-    if (_ttsDock) { _ttsDock.remove(); _ttsDock = null; }
     if (_ttsAudio) { try { _ttsAudio.onended = _ttsAudio.onerror = null; _ttsAudio.pause(); } catch (e) {} _ttsAudio = null; }
     if (ttsSupported()) try {
       speechSynthesis.cancel();
-      /* Chrome keeps a cancelled-while-paused queue paused, so the NEXT utterance would sit silent: resume it. */
-      if (_ttsPaused) speechSynthesis.resume();
+      if (speechSynthesis.paused) speechSynthesis.resume();
     } catch (e) {}
-    _ttsPaused = false;
-    document.querySelectorAll(".tts-playing").forEach((b) => b.classList.remove("tts-playing"));
-    ttsPausedMarks();
   }
-  // mirror _ttsPaused onto the controls: the playing button stops pulsing, the pause button says Resume
-  function ttsPausedMarks() {
-    if (_ttsDock) _ttsDock.sync();
-    document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.toggle("tts-paused", _ttsPaused && b.classList.contains("tts-playing")));
-    document.querySelectorAll(".tts-pause").forEach((b) => {
-      b.classList.toggle("on", _ttsPaused);
-      b.setAttribute("aria-label", _ttsPaused ? "Resume reading" : "Pause reading");
-      b.setAttribute("title", _ttsPaused ? "Resume" : "Pause");
-    });
-  }
-  function ttsPauseToggle() {
-    if (!ttsSupported() || !document.querySelector(".tts-playing")) return;
-    try {
-      if (_ttsPaused) { speechSynthesis.resume(); if (_ttsAudio) _ttsAudio.play(); }
-      else { speechSynthesis.pause(); if (_ttsAudio) _ttsAudio.pause(); }
-      _ttsPaused = !_ttsPaused;
-    } catch (e) {}
-    ttsPausedMarks();
+  function ttsStop() {
+    ttsCancelSpeech();
+    if (_ttsDock) { _ttsDock.remove(); _ttsDock = null; }
+    document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.remove("tts-playing", "tts-paused"));
   }
   // split long English text into sentence-ish chunks (~220 chars) — Chrome's synthesis cuts out on very long utterances
   function ttsChunks(text) {
@@ -29391,11 +29377,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // speak parts in order: [{ text, zh, btn, baked }] — btn (if given) gets .tts-playing while its part reads;
   // baked = URL of a pre-rendered MP3 (plays instead of the engine; ANY failure falls back to speaking the text).
   // Replaces whatever is currently reading. delayMs = silence before the first word (the gloss popup's half-second pause).
-  function ttsSay(parts, delayMs, finished) {
+  function ttsSay(parts, delayMs) {
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && (((p.text || "").trim()) || p.baked));
     if (!list.length) return;
     if (!ttsSupported() && !list.some((p) => p.baked)) return;   // no engine and nothing baked → nothing can play
     ttsStop();
+    ttsQueue(list, delayMs);
+  }
+  function ttsQueue(list, delayMs, finished) {
     const gen = _ttsSeq;
     let i = 0;
     const next = () => {
@@ -29455,10 +29444,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       u.onstart = () => {
         if (gen !== _ttsSeq) return;
         if (p.btn) p.btn.classList.add("tts-playing");
-        if (_ttsDock) _ttsDock.progress(start / text.length);
+        if (_ttsDock) _ttsDock.progress(start, start + chunk.length);
       };
       if (_ttsDock) u.onboundary = (e) => {
-        if (gen === _ttsSeq) _ttsDock.progress((start + e.charIndex) / text.length);
+        if (gen !== _ttsSeq || e.name === "sentence" || !(e.charIndex > 0 && e.charIndex < chunk.length)) return;
+        const space = chunk.indexOf(" ", e.charIndex + 1);
+        _ttsDock.progress(start + e.charIndex, start + (space < 0 ? chunk.length : space));
       };
       if (i === chunks.length - 1) u.onend = () => {
         if (gen !== _ttsSeq) return;
@@ -29486,21 +29477,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      of an Answer is dropped — the request is for an English voice. */
   function ttsSectionClick(parts, btn) {
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
-    if (btn && btn.classList.contains("tts-paused")) { ttsPauseToggle(); return; }   // paused: the play button resumes
-    if (btn && (btn.classList.contains("tts-playing") || (_ttsDock && _ttsDock.btn === btn && !_ttsDock.ended))) { ttsStop(); return; }
+    if (_ttsDock && _ttsDock.btn === btn && btn.classList.contains("tts-paused")) { _ttsDock.toggle(); return; }
+    if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
     if (!list.length) return;
     list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
+    ttsStop();
+    // ttsPartsFor supplies one English part per section. The Settings sample has no player.
+    if (btn?.dataset.tts) _ttsDock = ttsOpenDock(btn, list[0].text);
     ttsReadSection(list, btn);
   }
   function ttsReadSection(list, btn) {
-    // Replay the same text without clicking the card or toggling its surrounding fold.
-    const refocus = !!document.activeElement?.closest(".tts-dock");
-    ttsSay(list, 0, () => {
+    ttsQueue(list, 0, () => {
       clearTimeout(silenceCheck);   // a short answer may have already finished
-      if (_ttsDock) _ttsDock.finish();
+      if (!_ttsDock) return;   // Settings sample
+      const returnFocus = document.activeElement?.closest(".tts-dock");
+      ttsStop();
+      if (returnFocus) btn.focus({ preventScroll: true });
     });
-    if (btn && btn.dataset.tts) _ttsDock = ttsOpenDock(btn, () => ttsReadSection(list, btn), refocus);
     const gen = _ttsSeq;
     const silenceCheck = setTimeout(() => {
       if (gen !== _ttsSeq) return;
@@ -29511,13 +29505,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function ttsStrip(html) { const d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
   function ttsQuestionText(c) { return ttsStrip(String((c && c.question) || "").replace(/<span class="blank"[^>]*>[\s\S]*?<\/span>/g, " blank ")); }   // the cloze ____ is read as "blank"
+  function ttsAnswerText(c, container) {
+    const answer = ttsStrip(c.answerText || c.answer);
+    // Read the displayed units and era labels. Footnote numbers belong to the sources.
+    const data = container?.querySelector(".av-row")?.cloneNode(true);
+    if (!data) return answer;
+    data.querySelectorAll("sup.fn").forEach(el => el.remove());
+    data.querySelectorAll("br").forEach(el => el.replaceWith(" "));
+    const rows = [];
+    for (const cell of data.querySelectorAll(".dt-k, .dt-v")) {
+      const text = cell.textContent.replace(/\s+/g, " ").trim();
+      if (!text) continue;
+      if (cell.classList.contains("dt-k")) rows.push(text);
+      else if (!rows.length) rows.push(text);
+      else rows[rows.length - 1] += (cell.classList.contains("dt-sub") ? ", " : ": ") + text;
+    }
+    if (!rows.length) return answer;
+    return [answer, ...rows].map(s => /[.!?]$/.test(s) ? s : s + ".").join(" ");
+  }
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
-      const t = ttsStrip((c && (c.answerText || c.answer)) || "");
+      const t = ttsAnswerText(c, container);
       const parts = [{ text: t, baked: bakedUrl(id, "a", t) }];
       /* the answer's native name stays on the device voice (no commercially-safe Piper voice for any of them). Only a
          Chinese one is `zh`; a Japanese, Korean, Russian or (2026-11-26) ancient Greek one carries its own language,
@@ -29541,8 +29553,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_HEADPHONES_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>';
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
-  // The Library's dock in miniature. It drives the same utterance and pause state as the inline controls.
-  function ttsOpenDock(btn, replay, refocus) {
+  // The Library's dock in miniature, for the current card section only.
+  function ttsOpenDock(btn, text) {
     const el = document.createElement("div");
     const kind = btn.dataset.tts;
     el.className = "ls-dock tts-dock";
@@ -29550,7 +29562,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     el.setAttribute("aria-label", "Read aloud");
     el.innerHTML = `
       <div class="ls-desk">
-        <div class="ls-seg-b" role="progressbar" aria-label="Reading progress" aria-valuenow="0"><i></i></div>
+        <div class="tts-timeline">
+          <span class="tts-elapsed" aria-hidden="true"></span>
+          <input type="range" class="tts-seek" aria-label="Reading position" min="0" max="100" step="any" value="0">
+          <span class="tts-duration" aria-hidden="true" title="Estimated duration"></span>
+        </div>
         <div class="ls-row">
           <div class="ls-where"><div class="ls-where-t"></div><div class="ls-where-s" role="status"></div></div>
           <div class="ls-ctl">
@@ -29564,11 +29580,70 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </button>
         </div>
       </div>`;
-    const toggle = el.querySelector(".ls-play"), bar = el.querySelector(".ls-seg-b");
+    const toggle = el.querySelector(".ls-play"), bar = el.querySelector(".tts-seek");
     el.querySelector(".ls-where-t").textContent = kind[0].toUpperCase() + kind.slice(1);
-    const restart = el.querySelector('[data-act="restart"]');
-    restart.addEventListener("click", replay);
-    toggle.addEventListener("click", () => dock.ended ? replay() : ttsPauseToggle());
+    // Web Speech has no duration or seek API. Estimate time at the Library's rate, correcting the
+    // cursor at each reported word (or chunk for voices that don't report individual words).
+    const cps = 15 * ttsRateEn();
+    const clock = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    const duration = clock(Math.ceil(text.length / cps));
+    const elapsed = el.querySelector(".tts-elapsed");
+    el.querySelector(".tts-duration").textContent = "≈" + duration;
+    let position = 0, base = 0, timer = 0;
+    let paused = false, seeking = false;
+    function display(offset) {
+      position = offset;
+      const pct = 100 * position / text.length;
+      if (!seeking) bar.value = pct;
+      bar.style.setProperty("--tts-progress", pct + "%");
+      elapsed.textContent = clock(Math.floor(position / cps));
+      bar.setAttribute("aria-valuetext", Math.round(pct) + "%, " + elapsed.textContent + " of about " + duration);
+    }
+    function interrupt() {
+      clearInterval(timer);
+      ttsCancelSpeech();
+    }
+    // Some mobile engines cancel on pause or silently ignore resume. Requeue from a whole word.
+    const wordStart = offset => text.lastIndexOf(" ", Math.floor(offset)) + 1;
+    function play() {
+      base = wordStart(position);
+      paused = false;
+      btn.classList.remove("tts-playing");
+      display(base);
+      dock.sync();
+      ttsReadSection([{ text: text.slice(base), btn }], btn);
+    }
+    function finishSeek() {
+      if (!seeking) return;
+      seeking = false;
+      if (!paused) play();
+    }
+    bar.addEventListener("input", () => {
+      if (!seeking) { seeking = true; interrupt(); }
+      display(bar.valueAsNumber * text.length / 100);
+    });
+    bar.addEventListener("change", finishSeek);
+    bar.addEventListener("pointerup", finishSeek);
+    bar.addEventListener("pointercancel", finishSeek);
+    bar.addEventListener("blur", finishSeek);
+    // The default 1% arrow step often lands back on the same word in a short question.
+    bar.addEventListener("keydown", e => {
+      const forward = e.key === "ArrowRight" || e.key === "ArrowUp";
+      if (!forward && e.key !== "ArrowLeft" && e.key !== "ArrowDown") return;
+      e.preventDefault();
+      const start = wordStart(position);
+      const target = forward ? text.indexOf(" ", start) + 1 : wordStart(start - 2);
+      if (target === start || (forward && !target)) return;
+      interrupt();
+      display(target);
+      if (!paused) play();
+    });
+    el.querySelector('[data-act="restart"]').addEventListener("click", () => {
+      interrupt();
+      position = 0;
+      play();
+    });
+    toggle.addEventListener("click", () => dock.toggle());
     el.querySelector(".ls-close").addEventListener("click", () => {
       ttsStop();
       btn.focus({ preventScroll: true });
@@ -29582,26 +29657,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
     if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
     const dock = {
-      btn, ended: false,
-      progress(fraction) {
+      btn,
+      progress(start, end) {
         if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
-        const pct = Math.min(100, Math.round(fraction * 100));
-        bar.setAttribute("aria-valuenow", pct);
-        bar.firstElementChild.style.width = pct + "%";
+        clearInterval(timer);
+        const anchor = base + start, limit = base + end - 1, since = performance.now();
+        display(anchor);
+        timer = setInterval(() => {
+          display(Math.min(limit, anchor + (performance.now() - since) * cps / 1000));
+          if (position === limit) clearInterval(timer);
+        }, 120);
       },
-      finish() {
-        dock.ended = true;
-        dock.progress(1);
+      toggle() {
+        if (paused) { play(); return; }
+        interrupt();
+        paused = true;
         dock.sync();
       },
       sync() {
-        const label = dock.ended ? "Replay" : _ttsPaused ? "Resume" : "Pause";
+        btn.classList.toggle("tts-paused", paused);
+        const label = paused ? "Resume" : "Pause";
         toggle.title = label;
         toggle.setAttribute("aria-label", label);
-        toggle.innerHTML = dock.ended || _ttsPaused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
-        el.querySelector(".ls-where-s").textContent = dock.ended ? "Finished" : _ttsPaused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
+        toggle.innerHTML = paused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
+        el.querySelector(".ls-where-s").textContent = paused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
       },
       remove() {
+        clearInterval(timer);
+        seeking = false;
         if (resize) resize.disconnect();
         el.remove();
         document.body.classList.remove("tts-listening");
@@ -29609,8 +29692,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     document.body.appendChild(el);
     document.body.classList.add("tts-listening");
-    if (refocus) restart.focus({ preventScroll: true });
     fit();
+    display(0);
     dock.sync();
     return dock;
   }
@@ -29629,13 +29712,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function ttsPlayHTML(kind, span, c) {
     if (!ttsEnabled() && !ttsSectionOk(c)) return "";
     const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
-    // the pause control sits right after the play one and is shown only while that one is playing (see styles.css)
-    const pause = span
-      ? '<span class="tts-pause" role="button" tabindex="0" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</span>"
-      : '<button class="tts-pause" type="button" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</button>";
-    return (span
+    return span
       ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
-      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</button>") + pause;
+      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</button>";
   }
   // wire every [data-tts] play control inside container to read its section of card c
   function wireTTS(container, c) {
@@ -29646,13 +29725,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const act = (e) => { e.stopPropagation(); ttsSectionClick(ttsPartsFor(b.dataset.tts, c, container), b); };
       b.addEventListener("click", act);
       if (b.tagName !== "BUTTON") b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); act(e); } });
-      const pb = b.nextElementSibling;
-      if (pb && pb.classList.contains("tts-pause") && !pb._ttsWired) {
-        pb._ttsWired = true;
-        const pact = (e) => { e.stopPropagation(); ttsPauseToggle(); };
-        pb.addEventListener("click", pact);
-        if (pb.tagName !== "BUTTON") pb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pact(e); } });
-      }
     });
   }
   function ttsMuteIconSVG(muted) {
@@ -46455,7 +46527,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function boldBackgroundNames(paragraphs, key, title, scope) {
     if (!paragraphs.length || !title) return;
     const first = paragraphs[0].querySelector("b, strong");
-    if (first) first.classList.add("ans-term");
+    if (first && !first.classList.contains("ans-term")) {
+      first.classList.add("ans-term");
+      if (paragraphs[0].hasAttribute("data-rich")) first.dataset.autoClass = "1";
+    }
     const names = new Set([title, title.replace(/\s*\([^)]*\)\s*$/, "").trim()]);
     if (key) {
       names.add(glossTitle(key));
@@ -46498,7 +46573,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const hits = [];
       let node;
       while ((node = walk.nextNode())) {
-        if (node.parentElement.closest("a, .ttip, b, strong, sup, .verbatim")) continue;
+        if (node.parentElement.closest("a, .ttip, b, strong, sup, .verbatim, .ans-term")) continue;
         for (const m of node.data.matchAll(rx)) {
           const term = m[0];
           if (seen.has(term.toLowerCase()) || (exact.has(term.toLowerCase()) && !names.has(term))) continue;
@@ -46513,9 +46588,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         range.setEnd(hit.node, hit.end);
         const b = document.createElement("b");
         b.className = "ans-term";
+        if (p.hasAttribute("data-rich")) b.dataset.auto = "1";
         range.surroundContents(b);
       }
     }
+  }
+
+  // The reader and the live editor must mark the same names before looking up glossary links.
+  function formatBackground(absAll, card, scope, off) {
+    const absTaken = off ? off.slice() : [];
+    const G = glossSourcesFor(scope).G;
+    absAll.forEach((abs) => {
+      abs.querySelectorAll(".ttip").forEach((el) => {
+        const k = el.getAttribute("data-k");
+        // The eager glossary carries empty values until its definitions load.
+        if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(...el.childNodes);
+      });
+      abs.normalize();
+    });
+    const answer = card && (card.answerText || card.answer);
+    const key = answer && glossIndexFor(scope).byAnySurface[answer.trim().toLowerCase()];
+    boldBackgroundNames(absAll, key, answer, scope);
+    absAll.forEach((abs) => {
+      autoLinkGlossary(abs, answer, absTaken, scope, card && card.id);
+      abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
+    });
   }
 
   // Prepare the rendered Background: mark the answer and its other names, then
@@ -46533,24 +46630,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        still linked at its FIRST occurrence across both: what the first paragraph linked is passed on to
        the second as already taken. The quotation itself is left alone (it is verbatim). */
     const absAll = Array.from(container.querySelectorAll(".abstract"));
-    const absTaken = off ? off.slice() : [];
-    const G = glossSourcesFor(scope).G;
-    absAll.forEach((abs) => {
-      abs.querySelectorAll(".ttip").forEach((el) => {
-        const k = el.getAttribute("data-k");
-        // `k in G`, never `G[k]`: the eager glossary.js carries every key with an EMPTY text until the lazy
-        // glossary-extra.js lands, so a truthiness test unwrapped every hand-added link (docs/eager-path.md)
-        if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(document.createTextNode(el.textContent));
-      });
-      abs.normalize();
-    });
-    const answer = card && (card.answerText || card.answer);
-    const key = answer && glossIndexFor(scope).byAnySurface[answer.trim().toLowerCase()];
-    boldBackgroundNames(absAll, key, answer, scope);
-    absAll.forEach((abs) => {
-      autoLinkGlossary(abs, answer, absTaken, scope, card && card.id);
-      abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
-    });
+    formatBackground(absAll, card, scope, off);
     /* THE "THINK IT THROUGH" ANSWERS LINK THEIR TERMS TOO (Sep 2026, on request: "add gloss links in the
        Think It Through sections"). Those answers are the card's own cited prose written out in a
        sentence or two, so they name exactly the terms the background names — and a reader met one of
@@ -47816,7 +47896,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : spec.dot
       ? "An interactive globe with one " + what + " shaded and a dot marking a " + dotWhat + " in it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + dotWhat + " is it?"
       : "An interactive globe with one " + what + " shaded. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?";
-    return '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
+    const clue = spec.def.past ? "The shading shows the state at its greatest extent."
+      : spec.dot ? "The marker shows the " + dotWhat + " to identify. The shading shows its " + what + "."
+      : "The shading outlines the " + what + " to identify.";
+    return mapCaptionHTML(clue) + '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
       (spec.dot ? ' data-map-dot="' + esc(spec.dot) + '"' : "") +
       (spec.zoom ? ' data-map-zoom="' + spec.zoom + '"' : "") +
       // the card, so its window can draw the collection's studied places (locatorSiblings) — NOT `data-map-card`, which makes a window a locator
@@ -49676,13 +49759,76 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const l = cardLocator(c);
     return l && l.ask && !cardWar(c) && !cardMembers(c) ? l : null;
   }
+  // Captions live outside the canvas so they survive a slow or unavailable map. On a
+  // question the caption describes the clue without naming the answer.
+  function mapCaptionHTML(text) {
+    return '<div class="mc-caption">' + esc(text) + '</div>';
+  }
+
+  // An authored note can explain a whole set of sites together. Otherwise use the
+  // places' roles and the card's own facts. Never assume a person's first pin is
+  // their birthplace, or that a find spot is where an object was made.
+  function locatorCaptionHTML(c, l, m) {
+    if (!l) {
+      if (m && m.atName) return mapCaptionHTML(m.atName + (m.label ? " marks a seat of government." : " marks the organisation’s headquarters."));
+      return "";   // The existing group or war key explains the shading.
+    }
+    const swatch = l.area ? cardWarSwatch(TINT_SEL) : "";
+    const body = l.note ? sanitizeHTML(l.note) : locatorFacts(c, l);
+    return '<div class="mc-caption loc-key">' + swatch + body + '</div>';
+  }
+
+  function locatorFacts(c, l) {
+    const subject = stripHtml(c.answerText || c.answer);
+    const kind = (c.tags || [])[0];
+    const roles = { birth: "birthplace", death: "place of death", capital: "capital", site: "site" };
+    const rows = dateLineRows(c);
+    const words = (s) => " " + searchNorm(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+    const marked = (name, why) => "<b>" + esc(name) + "</b> (" + esc(why) + ")";
+    const describe = (p) => {
+      if (p.role) return marked(p.name, roles[p.role]);
+      if (p !== l && p.label) return marked(p.name, "surrounding region");
+      if (p.peak) return marked(p.name, "nearby summit");
+      if (p.kind === "battle" || (p === l && kind === "battle")) return marked(p.name, "battle site");
+      if (p.kind === "region" && p.area) return marked(p.name, "approximate extent");
+      if (p.kind === "wall") return marked(p.name, "course of the wall");
+      if (p.kind === "river") return marked(p.name, "river course");
+      if (p.kind === "range") return marked(p.name, "mountain range");
+      if (p.kind === "route") return marked(p.name, "route");
+
+      // Keep qualifications such as “near”, alternative birthplaces and disputed
+      // dates intact. Never use a partial word (Ur in Uruk) as evidence.
+      const name = words(p.name);
+      const matches = (text) => words(text).includes(name);
+      const row = name !== words(subject) && rows.find((r) => matches(r.value));
+      if (row) {
+        const role = roles[row.label.toLowerCase()];
+        if (role && role !== "site" && !/\b(near|or|possibly|probably|unknown|uncertain|disputed|perhaps)\b|\?/i.test(row.value)) return marked(p.name, role);
+        return "<b>" + esc(row.label) + "</b> — " + esc(row.value);
+      }
+      // A brief sentence can explain a connection that has no structured role.
+      const prose = String(c.abstract || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/\s+/g, " ");
+      const line = prose.split(/(?<=[.!?])\s+(?=\p{Lu})/u).find((s) =>
+        s.length <= 180 && /[.!?]$/.test(s) && matches(s));
+      if (line) return esc(line);
+      if (p.within) return marked(p.name, "in " + p.within);
+      if (name === words(subject)) return "The map shows the location of <b>" + esc(p.name) + "</b>.";
+      if (kind === "fossil" || kind === "hominin") return marked(p.name, "find site");
+      if (kind === "city" || kind === "building" || kind === "monument") return marked(p.name, "site of " + subject);
+      if (kind === "war") return marked(p.name, "theatre of fighting");
+      return marked(p.name, "setting for " + subject);
+    };
+    return [l, ...l.also].filter((p) => p.name).map(describe).join(" · ");
+  }
+
   const LOC_ASK_WHAT = { river: "river", range: "mountain range" };
   function cardLocatorHTML(c, front) {
     if (!front && cardLocatorFront(c)) return "";   // its window is the question (cardFrontHTML)
     if (front) {
       const lf = cardLocatorFront(c); if (!lf) return "";
       const what = LOC_ASK_WHAT[lf.kind] || "place";
-      return cardLocatorWindowHTML(c, lf, null, null, "map-front",
+      return mapCaptionHTML("The highlighted " + what + " is the one to identify.") +
+        cardLocatorWindowHTML(c, lf, null, null, "map-front",
         "An interactive globe with one " + what + " marked on it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?", false);
     }
     /* `members.overWar` (2026-11-26, on request, gr-521: "Remove the atlas map, I dislike the way it looks. Then rebuild it in our
@@ -49712,7 +49858,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
       cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) + (!w && !m && l && l.modern ? '<div class="war-key members-key"><span class="wk-side wk-note wk-borders"><span class="wk-role">Present-day borders</span></span></div>' : "") +
-      (!w && !m && l && l.note ? '<div class="war-key members-key loc-key"><span class="wk-side wk-sel">' + (l.area ? cardWarSwatch(TINT_SEL) : "") + '<span class="wk-role">' + sanitizeHTML(l.note) + "</span></span></div>" : "") +   // a shaded locator's line opens on the gold swatch the other legends use (2026-12-12, on request)
+      locatorCaptionHTML(c, l, m) +
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
   }
@@ -52138,7 +52284,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        IT IS REMOVED RATHER THAN HIDDEN, and that is the point of doing it here rather than in the
        stylesheet: `display:none` would still have built the canvas and started the globe. It runs BEFORE
        `mountCardMaps`, which is what would start it. */
-    if (opts.noLocator) inner.querySelectorAll(".card-loc").forEach((el) => { el.querySelectorAll(".war-key").forEach((k) => el.parentNode.insertBefore(k, el)); el.remove(); });   // the legend (above the window since 2026-11-18) is kept
+    if (opts.noLocator) inner.querySelectorAll(".card-loc").forEach((el) => { el.querySelectorAll(".war-key, .loc-key").forEach((k) => el.parentNode.insertBefore(k, el)); el.remove(); });   // the legend (above the window since 2026-11-18) is kept
     // a locator's globe, already naming its place: the answer is on screen, so there is nothing to hold back
     mountCardMaps(inner); cardMapReveal(inner); mountCardTimelines(inner);
   }
@@ -59188,7 +59334,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 the voice it plays, where it was a row of its own. */""}
           <div class="set-row">
             ${ttsSupported()
-              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "The player at the bottom lets you pause, replay or stop.")
+              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "Pause, resume or drag the slider to skip ahead or go back. Times are estimates. The player closes when the section ends.")
               : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
@@ -59737,9 +59883,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function fieldVal(el) {
     if (!el || !el.dataset || !el.dataset.rich) return el ? el.value : "";
     if (!el.textContent.trim() && !el.querySelector("img,hr")) return "";   // a field cleared to just a stray <br>/whitespace stores as truly empty
-    if (el.querySelector('.ttip[data-auto]')) {   // strip the display-only auto gloss links so the saved source stays clean (hand-added links keep their span)
+    if (el.querySelector("[data-auto], [data-auto-class]")) {
       const clone = el.cloneNode(true);
-      clone.querySelectorAll('.ttip[data-auto]').forEach((sp) => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); p.removeChild(sp); });
+      // Discard generated links and bold, retaining authored markup. Turning Bold off leaves
+      // a plain span.ans-term, which keeps the name plain the next time it is rendered.
+      clone.querySelectorAll(".ttip[data-auto], b.ans-term[data-auto]").forEach(sp => sp.replaceWith(...sp.childNodes));
+      clone.querySelectorAll("[data-auto-class]").forEach(sp => {
+        sp.removeAttribute("data-auto-class");
+        sp.classList.remove("ans-term");
+        if (!sp.className) sp.removeAttribute("class");
+      });
+      clone.querySelectorAll("span.ans-term[data-auto]").forEach(sp => sp.removeAttribute("data-auto"));
       clone.normalize();
       return plainSpaces(clone.innerHTML);
     }
@@ -59903,7 +60057,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function richSelfKey(el) { return el && el.dataset.field === "glossdesc" ? adminState.glossKey : null; }   // a glossary description must not link to its own term
   function richAutoLink(el) {   // show the auto gloss links inside a gloss-aware field (skipping the field's own term + removed ones)
     const f = el.dataset.field;
-    if (f === "abstract") autoLinkGlossary(el, (CARD_BY_ID[adminState.card] || {}).answer, glossOffList(adminState.card), undefined, adminState.card);
+    if (f === "abstract") formatBackground([el], CARD_BY_ID[adminState.card], GLOSS_SCOPE_SITE, glossOffList(adminState.card));
     else if (f === "glossdesc") autoLinkGlossary(el, "", [adminState.glossKey].concat(glossOffList(adminState.glossKey)));
   }
   // render a glossary description into el: its HTML (styling + hand-added links) + auto-linked other terms (never itself / removed ones). Caller wires tooltips.
@@ -60947,7 +61101,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const el = host.querySelector('[data-field="' + f + '"]');
       if (!el) return;
       el.innerHTML = o.getField(f);
-      if (o.isEn && f === "abstract") autoLinkGlossary(el, c.answer, o.glossOff || [], o.glossScope, c.id);
+      if (o.isEn && f === "abstract") formatBackground([el], c, o.glossScope, o.glossOff);
       syncEmpty(el);
     });
     // double-click enters editing; blur leaves it (each keystroke saves either way)
@@ -61410,7 +61564,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const el = host.querySelector('[data-field="' + f + '"]');
           if (el && fieldVal(el) !== val) {
             el.innerHTML = val;
-            if (o.isEn && f === "abstract") autoLinkGlossary(el, c.answer, o.glossOff || [], o.glossScope, c.id);
+            if (o.isEn && f === "abstract") formatBackground([el], c, o.glossScope, o.glossOff);
             el.dispatchEvent(new Event("input", { bubbles: true }));
             syncEmpty(el);
           }

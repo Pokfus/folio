@@ -100,7 +100,8 @@ const srv = http.createServer((rq, rs) => {
   check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
-  check("wh-003's Ended row (the Bronze Age, c. 3300 BCE) cites source 13 only (dateCites)", /3300 BCE, region by region\s*13$/.test(t.bronze.trim()), t.bronze);
+  const endDate = await page.evaluate(() => window.FolioEraText("3300 BCE, region by region"));
+  check("wh-003's Ended row cites source 13 only (dateCites)", t.bronze.trim().replace(/\s*13$/, "13").endsWith(endDate + "13"), t.bronze);
   /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the data section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
@@ -265,7 +266,7 @@ const srv = http.createServer((rq, rs) => {
     also: ((((window.CARD_DATA || []).find((c) => c.id === "wh-124") || {}).locator || {}).also || []).length,
   }));
   check("wh-124 quotes Joshua 6:20: the wall fell down flat", /the wall fell down flat/.test(jr.quote), jr.quote.slice(0, 60));
-  check("wh-124's map shows Jericho alone: no other place, no legend line", jr.map && !jr.note && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
+  check("wh-124's map explains Jericho and shows no other place", jr.map && /Jericho/.test(jr.note) && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
   check("wh-124 links Tower_of_Jericho and Plastered_human_skulls, not Water", ["Tower_of_Jericho", "Plastered_human_skulls"].every((k) => jr.all.includes(k)) && !jr.all.includes("Water"), JSON.stringify(jr.all));
   /* 17. wh-128 (2026-12-12): the first pots region by region, Jeremiah at the potter's house, the sites as gold dots, the new terms, not Ivan Pavlov or Korea's Sabi */
   await open("wh-128");
@@ -457,6 +458,18 @@ const srv = http.createServer((rq, rs) => {
     (await tree.textContent()).includes("Sahidic") && !await page.locator("#cpgBack .card-langpromo").count());
 
   const names = () => page.locator("#cpgBack .abstract .ans-term").allTextContents();
+  for (const [id, keys] of [
+    ["wh-466", ["Barada", "Ancient_Egypt", "Arameans", "Hazael", "Ancient_Greece", "Ancient_Rome",
+      "Paul_the_Apostle", "Muslims", "Muawiya_I", "Umayyad_Caliphate", "Caliphate", "Abbasid_Caliphate",
+      "Al-Walid_I", "Umayyad_Mosque", "John_the_Baptist", "Jupiter_(god)", "Samarkand"]],
+    ["wh-206", ["Ancient_Greek", "Ancient_Greece"]],
+    ["wh-208", ["Pith"]],
+  ]) {
+    await open(id);
+    const linked = await page.locator("#cpgBack .abstract .ttip").evaluateAll(els => els.map(el => el.dataset.k));
+    const missing = keys.filter(k => !linked.includes(k));
+    check(id + " links the requested glossary senses", !missing.length, missing.join(", "));
+  }
   await open("rm-309");
   check("a full Roman name is bold and another consul stays linked", (await names()).join() === "Sulla,Lucius Cornelius Sulla" &&
     !!await page.locator('#cpgBack .abstract [data-k="Gaius_Marius"]').count(), JSON.stringify(await names()));
