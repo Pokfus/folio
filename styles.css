@@ -2891,18 +2891,14 @@ body.grading .stage{padding-bottom:150px;}
   min-width:0; min-height:46px; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;
   justify-content:center; text-align:center; font-weight:600;
 }
-/* Keep the inset border separate from the keyboard focus ring and the revealed result. */
-:is(.study-choices,.welcome-options) > button:nth-child(1){--choice:#7CC6FE;}
-:is(.study-choices,.welcome-options) > button:nth-child(2){--choice:#B084CC;}
-:is(.study-choices,.welcome-options) > button:nth-child(3){--choice:#FFBC57;}
-:is(.study-choices,.welcome-options) > button:nth-child(4){--choice:#5FFFDC;}
+/* Match the question blank until the answer is revealed. Keep keyboard focus separate. */
 :is(.study-choices,.welcome-options):not(.answered) > button{
   position:relative; background:var(--card); color:var(--ink); border:1px solid var(--rule);
 }
 :is(.study-choices,.welcome-options):not(.answered) > button::before{
-  content:""; position:absolute; inset:2px; border:4px solid var(--choice); border-radius:8px; pointer-events:none;
+  content:""; position:absolute; inset:2px; border:4px solid var(--ochre); border-radius:8px; pointer-events:none;
 }
-:is(.study-choices,.welcome-options):not(.answered) > button:hover{border-color:var(--choice); box-shadow:var(--shadow-sm);}
+:is(.study-choices,.welcome-options):not(.answered) > button:hover{border-color:var(--ochre); box-shadow:var(--shadow-sm);}
 :is(.study-choices,.welcome-options):not(.answered) > button:active{box-shadow:none;}
 .study-choices .opt.picked{outline:2px solid var(--ink); outline-offset:2px;}
 .study-choices .opt:disabled{transform:none; box-shadow:none; opacity:1;}

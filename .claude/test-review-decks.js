@@ -362,13 +362,13 @@ const SETTINGS = {
     const initial = await terms();
     check("History offers four distinct answers in place of the input",
       new Set(initial).size === 4 && initial.includes("Prehistory") && !await page.$(".blank-input"), JSON.stringify(initial));
-    const outlined = () => options.evaluateAll((buttons) => {
+    const blankColour = await page.locator(".question .blank").first().evaluate((b) => getComputedStyle(b).borderBottomColor);
+    const outlined = () => options.evaluateAll((buttons, colour) => {
       const borders = buttons.map((b) => getComputedStyle(b, "::before"));
-      return new Set(buttons.map((b) => getComputedStyle(b).backgroundColor)).size === 1 &&
-        new Set(borders.map((s) => s.borderColor)).size === 4 &&
-        borders.every((s) => s.borderStyle === "solid" && parseFloat(s.borderWidth) >= 3 && parseFloat(s.top) > 0);
-    });
-    check("each choice has its own inset outline and shows just the answer",
+      return buttons.length === 4 && new Set(buttons.map((b) => getComputedStyle(b).backgroundColor)).size === 1 &&
+        borders.every((s) => s.borderColor === colour && s.borderStyle === "solid" && parseFloat(s.borderWidth) >= 3 && parseFloat(s.top) > 0);
+    }, blankColour);
+    check("each choice has an inset outline matching the question blank and shows just the answer",
       await outlined() && JSON.stringify(await options.allTextContents()) === JSON.stringify(initial));
     await page.reload();
     await options.first().waitFor();
@@ -403,7 +403,7 @@ const SETTINGS = {
     // Keep this check about the four flag choices, independent of the image host.
     await page.route(/wikimedia\.org/, (r) => r.fulfill({ path: path.join(ROOT, "icon.svg") }));
     await study("fd-001");
-    check("flag options also use four inset outlines without letter labels",
+    check("flag options use the same outline colour without letter labels",
       await outlined() && (await options.allTextContents()).every((text) => !text.trim()));
     check("a reverse flag card offers four flags without a drawing pad",
       await options.locator("img").count() === 4 && !await page.$(".draw-pad") && !/draw/i.test(await page.locator(".question").textContent()));
