@@ -5877,37 +5877,56 @@
     "issues": []
   },
   "Ancestor_bust": {
-    "reviewedOn": "2026-12-26",
-    "digest": "06b126ecf01b64d3c2e5",
-    "cardDigest": "5c313552fc56d7662231",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "d61f1a9bf30cf3e87b46",
+    "cardDigest": "9174f386326c427df8f9",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
-    "wiki": "na",
+    "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared eg-788 and Souto Castro §III.1.3 with Met 66.99.45 on house niches, tombs and uncertain identity. Retained the anthropoid aliases as neutral alternatives. The CC0 painted limestone example is unusually elaborate and its provenance only possible. No village pin or article for a particular bust.",
+    "notes": "Souto Castro §III.1.3, Price on Brooklyn and the Met distinguish the uncertain household settings and identities from definite tomb finds. Labelled the period of examples using the Ministry and UCL, separate from the date and possible provenance of 66.99.45. Confirmed Met public-domain flags and CC0 image access. Checked the amulet 26.7.1024, decimal conversions, offerings, aliases and the comparison table on eg-788. No dedicated article or single locality for the type. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "06b126ecf01b64d3c2e5",
+        "cardDigest": "5c313552fc56d7662231",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared eg-788 and Souto Castro §III.1.3 with Met 66.99.45 on house niches, tombs and uncertain identity. Retained the anthropoid aliases as neutral alternatives. The CC0 painted limestone example is unusually elaborate and its provenance only possible. No village pin or article for a particular bust.",
+        "issues": []
+      }
+    ]
   },
   "Ancient_Egyptian_beer": {
     "reviewedOn": "2026-12-26",
@@ -6564,10 +6583,10 @@
     ]
   },
   "Amino_acid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "4db4be8282d3082d7454",
-    "cardDigest": "60f29ecbfeef84f8d465",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "54dee1c4c087d2677fa5",
+    "cardDigest": "348e64c18415e5ea2fc2",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6576,24 +6595,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared NHGRI and Clark with bio-062, including glycine and the peptide linkage. Scoped the twenty to common protein amino acids after inspecting the additional groups in Matteo Ferla’s CC BY-SA 4.0 chart. Checked the protein link, article and readable enlarged diagram in light desktop and dark phone views. No location.",
+    "notes": "ChEBI defines the class more broadly than the 20 common protein building blocks. Read Clark, McMurry and NHGRI on the shared structure, glycine, chains and peptide linkage. Avoided treating water loss as a description of translation. Checked the public-domain uncharged diagram by YassineMrabet against the labelled atoms and replaced the confusing overlapping categories on both surfaces. Corrected bio-062 on handedness and the fossil material analysed at Schöningen using Hutson’s methods and results. Neither a date nor a place belongs to this class of molecules. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4db4be8282d3082d7454",
+        "cardDigest": "60f29ecbfeef84f8d465",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared NHGRI and Clark with bio-062, including glycine and the peptide linkage. Scoped the twenty to common protein amino acids after inspecting the additional groups in Matteo Ferla’s CC BY-SA 4.0 chart. Checked the protein link, article and readable enlarged diagram in light desktop and dark phone views. No location.",
+        "issues": []
+      }
+    ]
   },
   "Cell_nucleus": {
     "reviewedOn": "2026-12-26",
@@ -7638,37 +7677,56 @@
     ]
   },
   "Ames_room": {
-    "reviewedOn": "2026-12-26",
-    "digest": "4db63d7be24ab906f995",
-    "cardDigest": "fdab54a86125e35f7573",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "a94059aa874fea7d6bcd",
+    "cardDigest": "c4482e86a886b9145462",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Rogers figure 2 and its account of angular height with the Britannica anamorphosis description and ps-417. Checked the perspective in mosso’s CC BY 2.0 photograph without assuming the visitors have equal heights. Tested enlargement, scroll and notes at both widths. The Paris installation is an example of a repeatable demonstration.",
+    "notes": "Patent 2,340,856, sheet 1, figures 3–4 and the monocular viewing passage establish a design by the filing date, ahead of the often quoted 1946 construction date. No exact invention claim. Checked Rogers figures 2–3, APA and the walking effect. On ps-417 separated filing and grant, replaced inaccessible experimental claims with Rogers’s account of binocular viewing and removed a guess about the visitors’ actual heights in mosso’s Paris photograph (CC BY 2.0). Added the APA alternative. The demonstration has no fixed location. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4db63d7be24ab906f995",
+        "cardDigest": "fdab54a86125e35f7573",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Rogers figure 2 and its account of angular height with the Britannica anamorphosis description and ps-417. Checked the perspective in mosso’s CC BY 2.0 photograph without assuming the visitors have equal heights. Tested enlargement, scroll and notes at both widths. The Paris installation is an example of a repeatable demonstration.",
+        "issues": []
+      }
+    ]
   },
   "Aluminium-26": {
     "reviewedOn": "2026-12-28",

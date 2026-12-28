@@ -1,10 +1,10 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2371 · ongoing.** 16,738 terms, 370 complete, 681 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2372 · ongoing.** 16,738 terms, 373 complete, 678 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Ames room (`Ames_room`) in object-003, followed by Amino acid and Ancestor bust. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Ancient Egyptian beer (`Ancient_Egyptian_beer`) in object-003, followed by Ancient Egyptian bread and Ancient Egyptian clothing. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -715,3 +715,5 @@ Seven [new state windows](atlas-year-audits/1400/glossary.csv) join the existing
 ### 1.2371 · Main through #1264
 
 The eight new terms for wh-206 and wh-466 enter the screening queue. Barada describes the river and its irrigation channels across several periods, so the heading has no date. Samarkand uses the city in the Atlas registry. The 60 card updates shared with #1265 were already covered by the previous comparison. Only Papyrus and Terracotta Army needed another paired check. Preserved both branches’ records. Tested the pith link and both heights on wh-208 and the Lintong label, centre, keyboard pan, zoom, recentring and relief on wh-406 at desktop and phone widths. Papyrus remains approved. Terracotta Army still needs individual reassessment. All 807 outstanding reviews keep their place.
+
+**1.2372 · 373 complete, 678 in research, 194 blocked.** Ames room, Amino acid and Ancestor bust. Figures 3 and 4 in US 2,340,856 show the room by 11 May 1940. Kept that distinct from the grant on 8 February 1944. The amino acid class has no date. Corrected the glycine exception, the Schöningen samples and the structural diagram. Dated the New Kingdom bust examples separately from the Met figure. Revised all three paired cards and checked both era settings. The 16.2-inch measurement cleared one of eight unrecognised brackets. The units suite still reports two failures. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 93 approvals restored, 804 reassessments open including 126 blocked.

@@ -25038,7 +25038,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Umayyad_Mosque": "Completed 715 CE",
 "John_the_Baptist": "Died between 28 and 36 CE",
 "Samarkand": "Settled by the 7th century BCE",
-"Ancient_Greek": "Recorded by the 14th century BCE"
+"Ancient_Greek": "Recorded by the 14th century BCE",
+"Ames_room": "Designed by 11 May 1940",
+"Ancestor_bust": "New Kingdom examples, c. 1550–1069 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36690,7 +36692,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Umayyad_Mosque": ["Great Mosque of Damascus","Umayyad Mosque of Damascus"],
 "John_the_Baptist": ["Saint John the Baptist","St John the Baptist"],
 "Samarkand": ["Samarqand","Maracanda"],
-"Ancient_Greek": ["Ancient Greek language"]
+"Ancient_Greek": ["Ancient Greek language"],
+"Ames_room": ["Ames distorted room"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
