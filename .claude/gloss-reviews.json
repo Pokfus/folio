@@ -5485,7 +5485,7 @@
   "Papyrus": {
     "reviewedOn": "2026-12-28",
     "digest": "8c459e4ecb3740b9096f",
-    "cardDigest": "74903f69abe91519e55a",
+    "cardDigest": "3c938a6f66b3ee32f48b",
     "status": "complete",
     "action": "improved",
     "description": "ok",
@@ -5504,7 +5504,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Reconciled the wh-208 admin edit in 7a3cb064a. Kept the emphasis on paper and the existing metric and imperial pair for the sedge, so only 4 metres or 13 ft appears in the reader. The old 42-metre example is absent from the reassessed card. Rechecked both settings, images and citations on desktop and phone. No change to Hemaka, the Merer date or the glossary text.",
+    "notes": "Reconciled the wh-208 admin edit in 7a3cb064a. Kept the emphasis on paper and the existing metric and imperial pair for the sedge, so only 4 metres or 13 ft appears in the reader. The old 42-metre example is absent from the reassessed card. Rechecked both settings, images and citations on desktop and phone. No change to Hemaka, the Merer date or the glossary text. Kept the reviewed dates and switchable height when incorporating the link from pith to Pith on wh-208.",
     "issues": [],
     "history": [
       {
@@ -5581,8 +5581,67 @@
         "related": "ok",
         "notes": "Rechecked wh-208. Retained the c. 2600 BCE approximation in Panegyres alongside Tallet’s more informative year after Khufu’s 13th census. Both belong to Merer’s logs. Confirmed the c. 2900 BCE blank roll heading, chronology pin, source rows, illustrations and links on desktop and phone in both themes.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "8c459e4ecb3740b9096f",
+        "cardDigest": "74903f69abe91519e55a",
+        "status": "complete",
+        "action": "improved",
+        "description": "ok",
+        "facts": "ok",
+        "citations": "ok",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "retained",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Reconciled the wh-208 admin edit in 7a3cb064a. Kept the emphasis on paper and the existing metric and imperial pair for the sedge, so only 4 metres or 13 ft appears in the reader. The old 42-metre example is absent from the reassessed card. Rechecked both settings, images and citations on desktop and phone. No change to Hemaka, the Merer date or the glossary text.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9e9ce6423465ba983a5a",
+        "cardDigest": "05bc4a5436cceba035b3",
+        "cardCheck": "28 December 2026. The pith link and formatting changes on wh-208 preserve the distinction between the blank roll around 2900 BCE and written papyri around 2600 BCE.",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Kamrin’s account of manufacture and Hemaka’s blank roll with Rosado et al. on the rind and pith. Qualified the date to avoid confusing it with the first writing on rolls in wh-208. Retained the papyri plural and identified the Ziarnek BY-SA botanical image as the source plant rather than a finished sheet. Neither distribution nor the earliest find defines a site.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
       }
-    ]
+    ],
+    "cardCheck": "28 December 2026. The pith link and formatting changes on wh-208 preserve the distinction between the blank roll around 2900 BCE and written papyri around 2600 BCE."
   },
   "Spring_Fresco": {
     "reviewedOn": "2026-12-28",
@@ -29038,7 +29097,7 @@
   "Terracotta_Army": {
     "reviewedOn": "2026-12-26",
     "digest": "0a7222f45b53a369f1e1",
-    "cardDigest": "ff9349716b0c02b46659",
+    "cardDigest": "4cd997c92489222c50a3",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -29098,8 +29157,74 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0a7222f45b53a369f1e1",
+        "cardDigest": "ff9349716b0c02b46659",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked wh-406 and cnh-209 against Sun’s total across three pits and Quinn’s production study. Distinguished the first pit from the whole army and the present surface from its painted appearance. Verified infantry ranks.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0a7222f45b53a369f1e1",
+        "cardDigest": "4cd997c92489222c50a3",
+        "cardCheck": "28 December 2026. The location in Lintong, east of Xi’an, and the map caption identifying the burial district on wh-406 agree with the glossary and cnh-209. The cards still distinguish the first discovery from the estimated total in three pits.",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "kept",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked wh-406 and cnh-209 against Sun’s total across three pits and Quinn’s production study. Distinguished the first pit from the whole army and the present surface from its painted appearance. Verified infantry ranks.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
       }
-    ]
+    ],
+    "cardCheck": "28 December 2026. The location in Lintong, east of Xi’an, and the map caption identifying the burial district on wh-406 agree with the glossary and cnh-209. The cards still distinguish the first discovery from the estimated total in three pits."
   },
   "Theran_tephra": {
     "reviewedOn": "2026-12-26",

@@ -16730,7 +16730,15 @@ window.GLOSSARY = {
 "Aguada_Fénix": "",
 "Cassava": "",
 "Bucephalus": "",
-"Ankh": ""
+"Ankh": "",
+"Barada": "",
+"Hazael": "",
+"Muawiya_I": "",
+"Al-Walid_I": "",
+"Umayyad_Mosque": "",
+"John_the_Baptist": "",
+"Samarkand": "",
+"Ancient_Greek": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25023,7 +25031,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "4_Vesta": "Discovered 29 March 1807",
 "Aes_grave": "First cast c. 280–264 BCE",
 "Allahabad_Pillar": "Earliest inscriptions 3rd century BCE",
-"Altar_of_Victory": "Removed 357 CE, 382 CE"
+"Altar_of_Victory": "Removed 357 CE, 382 CE",
+"Hazael": "King of Damascus, 9th century BCE",
+"Muawiya_I": "Caliph 661–680 CE",
+"Al-Walid_I": "Caliph 705–715 CE",
+"Umayyad_Mosque": "Completed 715 CE",
+"John_the_Baptist": "Died between 28 and 36 CE",
+"Samarkand": "Settled by the 7th century BCE",
+"Ancient_Greek": "Recorded by the 14th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36668,7 +36683,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Swan_Point_Archaeological_Site": ["Swan Point"],
 "Trajan's_Market": ["Markets of Trajan","Mercati di Traiano"],
 "Spring_Fresco": ["Springtime Fresco","Fresco of the Lilies"],
-"Aluminium-26": ["Aluminum-26"]
+"Aluminium-26": ["Aluminum-26"],
+"Barada": ["Baradā","Barada River"],
+"Muawiya_I": ["Muʿāwiya I","Muʿāwiya","Muawiya","Muʿāwiyah I"],
+"Al-Walid_I": ["al-Walīd I","Al-Walīd I"],
+"Umayyad_Mosque": ["Great Mosque of Damascus","Umayyad Mosque of Damascus"],
+"John_the_Baptist": ["Saint John the Baptist","St John the Baptist"],
+"Samarkand": ["Samarqand","Maracanda"],
+"Ancient_Greek": ["Ancient Greek language"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53763,7 +53785,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Aguada_Fénix": ["site","archaeology","history","mesoamerica"],
 "Cassava": ["plant","agriculture","food","south america"],
 "Bucephalus": ["animal","history","greece","warfare"],
-"Ankh": ["symbol","religion","history","egypt"]
+"Ankh": ["symbol","religion","history","egypt"],
+"Barada": ["river","syria","geography"],
+"Hazael": ["person","king","syria","ancient near east"],
+"Muawiya_I": ["person","caliph","umayyad dynasty","islam"],
+"Al-Walid_I": ["person","caliph","umayyad dynasty","islam"],
+"Umayyad_Mosque": ["mosque","architecture","damascus","islam"],
+"John_the_Baptist": ["person","prophet","christianity","judaism"],
+"Samarkand": ["city","uzbekistan","central asia","silk road"],
+"Ancient_Greek": ["language","ancient greece","writing"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
@@ -53844,7 +53874,9 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "Kisegawa": "Kisegawa",
 "Tatehana": "Tatehana",
 "Mixis": "Mixis",
-"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan"
+"Rock-carved_triad_buddha_in_Seosan": "Rock-carved Buddha Triad in Seosan",
+"Al-Walid_I": "al-Walīd I",
+"Muawiya_I": "Muʿāwiya I"
 });
 
 /* ============================================================================

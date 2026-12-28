@@ -6638,15 +6638,18 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     engines pick the voice from `lang` and ignore `voice` when they disagree, so a fixed `en-US` made every
     voice in Settings sound like the default one. Choosing a voice or a speed plays the sample at once
     (`ttsSample`; the speed only where `ttsCanSpeak()`). Guarded by `test-speak.js` §6.
-    **PAUSE**: `ttsPlayHTML` emits a `.tts-pause` right after each `.tts-play`, shown by CSS only while that
-    play button has `.tts-playing`; `ttsPauseToggle` calls `speechSynthesis.pause()`/`resume()` (`_ttsPaused`,
-    mirrored by `ttsPausedMarks`), a press on the play button while paused resumes, and `ttsStop` resumes the
-    queue after `cancel()` (Chrome keeps a cancelled-while-paused queue paused). It is in `controlUnder` too.
-    Some mobile engines ignore `pause()`; nothing detects that. Guarded by `test-speak.js` §4b.
+    **Answer audio** uses `ttsAnswerText` to read the answer and the displayed data rows in order.
+    It keeps sublines and the reader's era labels and omits the citation numbers.
+    **Pause and resume** live in the bottom player. `ttsPlayHTML` draws only the headphones.
+    Some device voices ignore native pause or resume. `ttsCancelSpeech` invalidates old callbacks before
+    cancelling speech, leaving the player and its position intact. Resume from either the player or the
+    headphones queues the text again from the current word. Guarded by `test-speak.js` §4b.
     **Section player** (Dec 2026). `ttsOpenDock` uses the Library's player styles for a compact bar above
-    the tabs or grades. It follows the same speech queue as the headphones and inline pause button.
-    Word events advance progress where available, with chunk starts as a fallback. A finished section
-    stays available for replay. `ttsStop` removes the bar on close, replacement or navigation. The Settings
+    the tabs or grades. Web Speech supplies no duration. The slider estimates time at 15 characters per
+    second adjusted for speed, correcting its position on word and chunk starts. Dragging previews the
+    new time. Releasing resumes at a word boundary unless the reader paused before dragging.
+    `ttsReadSection` calls `ttsStop` after the final utterance and returns focus to the headphones if the
+    player held it. Closing, switching sections and navigating away also remove the bar. The Settings
     sample and individual word pronunciations keep their own controls. Guarded by `test-speak.js` §4c.
   · **A COMMUNITY CARD TYPE'S `.uc-tts` IS NOT PART OF THAT AND IS LIVE** — it deliberately bypasses
     `ttsEnabled()`, being a control a reader presses rather than something Folio does to them. So

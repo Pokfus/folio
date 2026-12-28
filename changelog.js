@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2370", released: "2026-12-28T12:03Z" };
+window.FOLIO_VERSION = { v: "1.2371", released: "2026-12-28T12:37Z" };
 
 window.CHANGELOG = [
   {
@@ -46,7 +46,9 @@ window.CHANGELOG = [
       "In the <b>Library</b>, Clear desk removes recent books from the list while keeping your place in each one.",
       "The <b>Atlas</b> zoom controls now show just the plus and minus buttons.",
       "The <b>Atlas</b> timeline spans the full width above the year, play button and jump controls, all visible together.",
-      "Tap the <b>headphones</b> beside a card section to listen, then pause or replay it from the player at the bottom of the screen.",
+      "The <b>card player</b> lets you pause, resume and drag the slider to skip ahead or go back, then closes when the section ends.",
+      "Tap the headphones beside <b>Answer</b> to hear the answer followed by its data section.",
+      "The <b>card editor</b> now shows the same names in bold as the card and remembers when you remove that emphasis.",
       "New readers start with <b>BC / AD</b> date labels and can change them in Settings under Reading.",
       "The <b>World History</b> daily study banner now shows a golden hourglass in a library at sunset.",
       "Swipe left or right on the <b>Daily study</b> banner or tap its chevrons to browse the illustrations for your subjects.",
@@ -71,6 +73,7 @@ window.CHANGELOG = [
       "Refined dates, sources and maps on Visual Art, China, Ancient Rome, Ancient Egypt, World History, US History and World War II cards.",
       "Updated Astronomy cards with a guide to finding the North Star and more precise observation dates.",
       "Updated pictures and photo credits in Ancient Egypt, Ancient Rome, Astronomy, China and World War II.",
+      "Added eight <b>Glossary</b> entries for six revised World History cards, including a map of Samarkand.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
       "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up.",
       "The Atlas adds 59 selectable states, 53 card links, 6 period names and 4 place dates.",

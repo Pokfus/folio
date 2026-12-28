@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2369 · ongoing.** 16,730 terms, 370 complete, 681 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2371 · ongoing.** 16,738 terms, 370 complete, 681 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
@@ -711,3 +711,7 @@ Seven [new state windows](atlas-year-audits/1400/glossary.csv) join the existing
 **1.2369 · 370 complete, 681 in research, 194 blocked.** Restored Altar of Victory, Aluminium-26 and Amber. Verified 13 works. Distinguished the altar removals in 357 and 382 CE from the statue, the 384 CE appeal and the disputed 393 CE restoration. Berlin 18202352 resolves the coin photograph credit. Replaced the COMPTEL map whose sole NASA authorship was unclear with a CC BY 3.0 photograph of Allende. Distinguished primordial aluminium-26 from continued stellar production and added the American spelling. Kept the Cova del Frare date on a bone in the burial context. Tested all 40 references to Amber, keeping 24 material links and excluding 15 references to the Rajput capital and one to a wine colour. Verified the entries on desktop and phone in both themes with keyboard, footnotes, scrolling, links and downloaded images. Tested the Rome locator on rm-607 at both widths with pan, zoom, relief and recentring. No changes to Atlas data. Inspected the affected rows before generation and verified zero drift afterwards. 90 approvals restored, 807 reassessments open including 126 blocked.
 
 **1.2370 · integration.** Merged the Atlas captions from #1265 through `4802f81c2`. Only locator notes changed on 835 cards. Kept the reviewed Mancheng and Allahabad locations and combined the wartime role of Chongqing with the specific 1943 price report on ww2-430. Compared the paired cards and tested all 61 affected review captions at 1280 and 390 pixels. Archived their prior records before refreshing the card fingerprints. No new approvals or changes to status, issues, assignments or geography. The 807 open reassessments still start with Ames room. Run 52288854696 passed the fast checks including the regenerated Atlas faces. The phone, frame and seven shards were cancelled.
+
+### 1.2371 · Main through #1264
+
+The eight new terms for wh-206 and wh-466 enter the screening queue. Barada describes the river and its irrigation channels across several periods, so the heading has no date. Samarkand uses the city in the Atlas registry. The 60 card updates shared with #1265 were already covered by the previous comparison. Only Papyrus and Terracotta Army needed another paired check. Preserved both branches’ records. Tested the pith link and both heights on wh-208 and the Lintong label, centre, keyboard pan, zoom, recentring and relief on wh-406 at desktop and phone widths. Papyrus remains approved. Terracotta Army still needs individual reassessment. All 807 outstanding reviews keep their place.

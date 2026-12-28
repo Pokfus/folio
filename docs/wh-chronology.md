@@ -609,7 +609,7 @@ Filled batch by batch, from the source each row names.
 | Chaco Canyon: great houses built / regional centre / largely empty | c. 850 – 1150 / by c. 1050 / c. 1150 CE | Pinotti et al.; National Park Service; Lentz et al. (`wh-620`) |
 | Renaissance (by a common dating; both limits disputed) | c. 1300 – c. 1600 CE | Duke; Cox (`wh-621`) |
 | Italian city-states: communes form / Peace of Lodi / French invasion | from c. 1100 / 9 April 1454 / 1494 CE | Wickham; Zenobi; Shaw (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
-| Florence: florin / guild priors / Ciompi / republic ended | 1252 / from 1282 / summer 1378 / 1530 (siege), April 1532 (duchy) CE | Einaudi; Machiavelli; Fochesato and Bettarini; Byatt (`wh-623`) |
+| Florence: commune / first known consuls / florin / guild priors / Ciompi / republic ended | after Matilda’s death in 1115 / 1138 / 1252 / from June 1282 / summer 1378 / 1530 (siege), April 1532 (duchy) CE | Epstein, Treccani, Einaudi, Litchfield and Molho, Fochesato and Bettarini, Byatt (`wh-623`) |
 | House of Medici: bank / dominance and rule / Pazzi plot / dukes / Siena / grand duchy | 1397 – 1494 / 29 September 1434 – 1737 (broken 1494 – 1512, 1527 – 1530) / 26 April 1478 / from April 1532 / 17 April 1555 / from 1569 CE | Cassandro; Litchfield and Molho; Byatt; Giannini and Baratta; van Veen (`wh-624`) |
 | Renaissance humanism (usual dating) / Chrysoloras in Florence / school at Mantua | c. 1300 – c. 1600 / 1397 – 1400 / 1423 CE | Duke; Gazzini; Vittorino da Feltre entry (`wh-625`) |
 | Petrarch: lived / left the law / crowned / Ventoux letter | 20 July 1304 – 18 or 19 July 1374 / 1326 / 8 April 1341 / dated 26 April, read as 1336, written up in the 1350s CE | Università di Bologna; Robinson; Marcozzi; Mann; Silvano (`wh-626`) |
@@ -1598,7 +1598,7 @@ wh-619: 300; 850; 1150; 1180; 1280; 1300
 wh-620: 850; 1050; 1150; 650; 800
 wh-621: 1300; 1455; 1600
 wh-622: 1100; 1200; 1454; 1494
-wh-623: 1252; 1282; 1378; 1532
+wh-623: 1115; 1138; 1252; 1282; 1532
 wh-624: 1397; 1434; 1478; 1737
 wh-625: 1300; 1397; 1400; 1423; 1600
 wh-626: 1304; 1326; 1341; 1374
