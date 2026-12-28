@@ -555,7 +555,29 @@
    "settled_exact": 20,
    "expected": 20
   },
-  "protected_match": true
+  "protected_match": true,
+  "paired_clicks": 1475,
+  "original_targets_lost": {
+   "seljuk": 6,
+   "karakorum": 1,
+   "shangdu": 1
+  },
+  "title_pairs": 490,
+  "current_title_checks": {
+   "polity": 312,
+   "polity_hit": 312,
+   "seat": 43,
+   "seat_to_parent": 7,
+   "seat_to_rus": 11,
+   "seat_blank": 25
+  },
+  "verified_views": [
+   "atlas1200-views.zip",
+   3511,
+   3484,
+   337510712,
+   "293c82fb8caed9a988568187062f34550d2fb1630a039b8d562cdd6779c8ca36"
+  ]
  },
  "paired_performance": null,
  "CI": {
