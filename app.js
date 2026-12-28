@@ -31556,12 +31556,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id, afterClose)); return; }
     closeArtefactWin();
     const own = ownsArtefact(id);
+    const pinLabel = (on) => on ? "Remove from profile" : "Display on profile";
     const ov = document.createElement("div");
     ov.className = "artefact-pop";
     ov.innerHTML = artefactPlateHTML(a, {
       close: true,
       attrs: ' role="dialog" aria-modal="true" aria-label="' + esc(a.name) + '"',
-      pin: own ? (inShowcase(id) ? "Remove from profile" : "Show on profile") : "",
+      pin: own ? pinLabel(inShowcase(id)) : "",
     });
     document.body.appendChild(ov);
     wireArtefactPlate(ov, a);
@@ -31578,7 +31579,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (pin) pin.addEventListener("click", () => {
       if (!toggleShowcase(id)) { toast("Your profile holds " + SHOWCASE_MAX + " artefacts — remove one first."); return; }
       const on = inShowcase(id);
-      pin.textContent = on ? "Remove from profile" : "Show on profile";
+      pin.textContent = pinLabel(on);
       toast(on ? "Pinned to your profile" : "Removed from your profile");
       refreshReliquary();
     });
@@ -57614,14 +57615,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         </div>
       </div>
       ${acctTilesHTML(S, true)}
+      <div id="showcase"></div>
       <div class="acct-tabs" role="tablist" aria-label="Account sections">${ACCT_TABS.map(tabBtn).join("")}</div>
       ${panel("overview", `
         <div class="section-label">Your cards</div>
         ${acctLinksHTML()}
-        ${/* THE RELIQUARY (Aug 2026, on request). The showcase is part of the profile — the four artefacts
-              a reader has chosen to be seen holding — and its "See Reliquary" button is the one way to the
-              whole collection from here (the inventory section this page once carried as well is gone). */""}
-        <div id="showcase"></div>
         <div class="section-label">Collection progress</div>
         <div class="coll-levels" id="collLevels"></div>`)}
       ${panel("stats", acctStatsHTML())}
