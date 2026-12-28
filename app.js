@@ -28820,8 +28820,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        cannot see, and the Background one sits INSIDE the `.bg-head` button, which CTL_SEL would find first and
        so a tap meant for the speaker folded the section instead. They are asked about first, and activate as a
        click at pointerup like any other control. They draw no ink; the 6px halo `.tts-play::before` gives them
-       is the target, a 9px triangle being too small for a pen. */
-    const controlUnder = (e) => hitUnder(e, ".tts-play, .tts-pause") || hitUnder(e, CTL_SEL);
+       is the target for a pen. */
+    const controlUnder = (e) => hitUnder(e, ".tts-play") || hitUnder(e, CTL_SEL);
     /* …and a term INSIDE a control is that control's (a gloss link cannot be, but the test costs nothing
        and keeps the two kinds from both claiming one press). */
     const tipUnder = (e) => (hitUnder(e, CTL_SEL) ? null : hitUnder(e, TIP_SEL));
@@ -29357,15 +29357,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     document.querySelectorAll(".tts-playing").forEach((b) => b.classList.remove("tts-playing"));
     ttsPausedMarks();
   }
-  // mirror _ttsPaused onto the controls: the playing button stops pulsing, the pause button says Resume
+  // Pausing stops the headphones pulsing and changes the player's button to Resume.
   function ttsPausedMarks() {
     if (_ttsDock) _ttsDock.sync();
     document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.toggle("tts-paused", _ttsPaused && b.classList.contains("tts-playing")));
-    document.querySelectorAll(".tts-pause").forEach((b) => {
-      b.classList.toggle("on", _ttsPaused);
-      b.setAttribute("aria-label", _ttsPaused ? "Resume reading" : "Pause reading");
-      b.setAttribute("title", _ttsPaused ? "Resume" : "Pause");
-    });
   }
   function ttsPauseToggle() {
     if (!ttsSupported() || !document.querySelector(".tts-playing")) return;
@@ -29487,7 +29482,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function ttsSectionClick(parts, btn) {
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
     if (btn && btn.classList.contains("tts-paused")) { ttsPauseToggle(); return; }   // paused: the play button resumes
-    if (btn && (btn.classList.contains("tts-playing") || (_ttsDock && _ttsDock.btn === btn && !_ttsDock.ended))) { ttsStop(); return; }
+    if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
     if (!list.length) return;
     list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
@@ -29498,7 +29493,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const refocus = !!document.activeElement?.closest(".tts-dock");
     ttsSay(list, 0, () => {
       clearTimeout(silenceCheck);   // a short answer may have already finished
-      if (_ttsDock) _ttsDock.finish();
+      if (!_ttsDock) return;   // Settings sample
+      const returnFocus = document.activeElement?.closest(".tts-dock");
+      ttsStop();
+      if (returnFocus) btn.focus({ preventScroll: true });
     });
     if (btn && btn.dataset.tts) _ttsDock = ttsOpenDock(btn, () => ttsReadSection(list, btn), refocus);
     const gen = _ttsSeq;
@@ -29541,7 +29539,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_HEADPHONES_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>';
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
-  // The Library's dock in miniature. It drives the same utterance and pause state as the inline controls.
+  // The Library's dock in miniature, for the current card section only.
   function ttsOpenDock(btn, replay, refocus) {
     const el = document.createElement("div");
     const kind = btn.dataset.tts;
@@ -29568,7 +29566,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     el.querySelector(".ls-where-t").textContent = kind[0].toUpperCase() + kind.slice(1);
     const restart = el.querySelector('[data-act="restart"]');
     restart.addEventListener("click", replay);
-    toggle.addEventListener("click", () => dock.ended ? replay() : ttsPauseToggle());
+    toggle.addEventListener("click", ttsPauseToggle);
     el.querySelector(".ls-close").addEventListener("click", () => {
       ttsStop();
       btn.focus({ preventScroll: true });
@@ -29582,24 +29580,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
     if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
     const dock = {
-      btn, ended: false,
+      btn,
       progress(fraction) {
         if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
         const pct = Math.min(100, Math.round(fraction * 100));
         bar.setAttribute("aria-valuenow", pct);
         bar.firstElementChild.style.width = pct + "%";
       },
-      finish() {
-        dock.ended = true;
-        dock.progress(1);
-        dock.sync();
-      },
       sync() {
-        const label = dock.ended ? "Replay" : _ttsPaused ? "Resume" : "Pause";
+        const label = _ttsPaused ? "Resume" : "Pause";
         toggle.title = label;
         toggle.setAttribute("aria-label", label);
-        toggle.innerHTML = dock.ended || _ttsPaused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
-        el.querySelector(".ls-where-s").textContent = dock.ended ? "Finished" : _ttsPaused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
+        toggle.innerHTML = _ttsPaused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
+        el.querySelector(".ls-where-s").textContent = _ttsPaused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
       },
       remove() {
         if (resize) resize.disconnect();
@@ -29629,13 +29622,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function ttsPlayHTML(kind, span, c) {
     if (!ttsEnabled() && !ttsSectionOk(c)) return "";
     const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
-    // the pause control sits right after the play one and is shown only while that one is playing (see styles.css)
-    const pause = span
-      ? '<span class="tts-pause" role="button" tabindex="0" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</span>"
-      : '<button class="tts-pause" type="button" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</button>";
-    return (span
+    return span
       ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
-      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</button>") + pause;
+      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</button>";
   }
   // wire every [data-tts] play control inside container to read its section of card c
   function wireTTS(container, c) {
@@ -29646,13 +29635,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const act = (e) => { e.stopPropagation(); ttsSectionClick(ttsPartsFor(b.dataset.tts, c, container), b); };
       b.addEventListener("click", act);
       if (b.tagName !== "BUTTON") b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); act(e); } });
-      const pb = b.nextElementSibling;
-      if (pb && pb.classList.contains("tts-pause") && !pb._ttsWired) {
-        pb._ttsWired = true;
-        const pact = (e) => { e.stopPropagation(); ttsPauseToggle(); };
-        pb.addEventListener("click", pact);
-        if (pb.tagName !== "BUTTON") pb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pact(e); } });
-      }
     });
   }
   function ttsMuteIconSVG(muted) {
@@ -59188,7 +59170,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 the voice it plays, where it was a row of its own. */""}
           <div class="set-row">
             ${ttsSupported()
-              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "The player at the bottom lets you pause, replay or stop.")
+              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "The player lets you pause, restart or stop and closes when the section ends.")
               : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
