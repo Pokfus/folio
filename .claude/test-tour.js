@@ -110,6 +110,8 @@ const CARD = () => {
     check("first paint shows the card without overlays or dashboard at " + viewport.width, !start.blocked && !start.dashboard && start.fits);
     check("three live subjects and a version in the footer", start.subjects.join() === "col-8,geo-world,astro" && start.version);
     check("the introductory example offers four rivers", await page.locator(".welcome-options [data-river]").count() === 4);
+    check("the four rivers use distinct colours", await page.locator(".welcome-options [data-river]").evaluateAll(
+      (buttons) => new Set(buttons.map((b) => getComputedStyle(b).backgroundColor)).size === 4));
     for (const grade of ["again", "hard", "good", "easy"]) {
       const correct = grade === "good" || grade === "easy";
       await page.locator(correct ? '[data-river="Nile"]' : '[data-river]:not([data-river="Nile"])').first().click();

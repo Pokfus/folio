@@ -134,8 +134,8 @@ device's settings alone. Theme, text size, sound and the other device preference
 Out of an audit of the page: signed in it was ten screens on a laptop and fifteen on a phone.
 
 - **Four tabs** (`ACCT_TABS`, `_acctTab`, `acctSelfView`): Overview (the three ways into your cards and the
-  collections you have STARTED), Statistics, Badges, Friends. The four artefact slots sit in one row between
-  the six account figures and the tabs, so the showcase stays visible on every tab. Every panel is in the document
+  collections you have STARTED), Statistics, Badges, Friends. The four artefact slots sit in one row above
+  the six account figures, so the showcase stays visible on every tab. Every panel is in the document
   and one is shown, so nothing that looks an element up by id has to know the tab; the exception is the
   Statistics panel's CONTENT, drawn by `wireAcctStats` the first time that tab is opened (a suite that
   reads a statistic presses the tab first). `_acctTab` survives a re-render. The Friends tab carries a
