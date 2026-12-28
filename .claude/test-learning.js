@@ -330,8 +330,8 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
                  orderPicked: { "review:all": "" }, settings: Object.assign({}, await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).settings), { attemptFirst: true }) });
     await startStudy();
     check("Reveal is held back", await page.$eval("#reveal-btn", (e) => e.disabled));
-    check("an escape hatch is offered beside it", !!(await page.$("#dunno-btn")));
-    check("and the hint says why", /Type your answer/.test(await page.$eval("#revealHint", (e) => e.textContent)));
+    check("Reveal is the only action", await page.locator("#actions button").count() === 1);
+    check("the hint asks for a typed answer", await page.locator("#revealHint").textContent() === "Type your answer to reveal the card.");
     await page.keyboard.press("Space"); await page.waitForTimeout(250);
     check("Space does not get past it either", !(await page.$eval("#reveal", (e) => e.classList.contains("show"))));
     await page.keyboard.press("Enter"); await page.waitForTimeout(250);

@@ -357,16 +357,16 @@ const server = http.createServer((req, res) => {
   const gate = await page.evaluate(() => ({
     held: !!document.querySelector("#reveal-btn").disabled,
     hint: !!document.querySelector("#revealHint"),
-    dunno: !!document.querySelector("#dunno-btn"),
+    buttons: document.querySelectorAll("#actions button").length,
   }));
-  ok("the reveal is held back until something is typed", gate.held && gate.hint && gate.dunno, gate);
+  ok("the only reveal button waits for a typed answer", gate.held && gate.hint && gate.buttons === 1, gate);
   await page.fill("#artf-artist", "x");
   await page.waitForTimeout(200);
   ok("…and any one of the three fields releases it",
      !(await page.evaluate(() => !!document.querySelector("#reveal-btn").disabled)));
-  await page.evaluate(() => { const d = document.querySelector("#dunno-btn"); if (d) d.click(); });
-  await page.waitForTimeout(300);
-  ok("…while \"I don't know\" reveals without one", await page.evaluate(() => !!document.querySelector(".answer")));
+  await page.click("#reveal-btn");
+  await page.waitForSelector("#reveal.show");
+  ok("the ordinary reveal shows the artwork answer", await page.evaluate(() => !!document.querySelector(".answer")));
 
   /* ---------- 4. the picture round ------------------------------------------------------- */
   sect("4. the picture round deals them");

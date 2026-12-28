@@ -371,7 +371,9 @@ const SETTINGS = {
     await options.first().waitFor();
     check("a reload preserves the order of the choices", JSON.stringify(await terms()) === JSON.stringify(initial));
     await page.keyboard.press("Space");
-    check("Answer before revealing waits for a choice", !await page.$("#reveal.show") && !!await page.$("#dunno-btn"));
+    check("Answer before revealing waits for a choice and has no separate skip button",
+      !await page.$("#reveal.show") && await page.locator("#actions button").count() === 1 &&
+      await page.locator("#reveal-btn").isDisabled() && await page.locator("#revealHint").textContent() === "Choose an answer to reveal the card.");
     await options.filter({ hasNotText: "Prehistory" }).first().click();
     await page.waitForSelector("#reveal.show");
     check("the result uses a tick and cross and announces the answer without a letter",
@@ -394,8 +396,8 @@ const SETTINGS = {
     await home();
     await study("gw-001");
     check("Geography keeps the map and offers choices", !!await page.$(".map-card") && await options.count() === 4);
-    await page.click("#dunno-btn");
-    await page.waitForSelector(".grade.again.grade-suggest");
+    await options.first().click();
+    await page.waitForSelector("#reveal.show");
     await home();
     // Keep this check about the four flag choices, independent of the image host.
     await page.route(/wikimedia\.org/, (r) => r.fulfill({ path: path.join(ROOT, "icon.svg") }));
@@ -440,6 +442,19 @@ const SETTINGS = {
     await page.reload();
     await study("wh-001");
     check("a deck can override its collection", await options.count() === 4 && !await page.$(".blank-input"));
+    await home();
+    await page.evaluate(() => {
+      const state = JSON.parse(localStorage.folio_v1);
+      delete state.settings.attemptFirst;
+      localStorage.folio_v1 = JSON.stringify(state);
+    });
+    await page.reload();
+    await study("wh-001");
+    await page.click("#reveal-btn");
+    await page.waitForSelector("#reveal.show");
+    check("revealing without a choice shows the answer without suggesting or submitting a grade",
+      await options.locator(".key").count() === 1 && !await page.$(".grade-suggest, .opt.wrong") &&
+      await page.evaluate(() => !JSON.parse(localStorage.folio_v1).cards["wh-001"]));
     await page.close();
   }
 

@@ -269,30 +269,23 @@ the rest of the collection late — so it must not be the default; offer it, exp
 
 ### 4. Attempt before reveal
 
-> **SHIPPED (Sep 2026), as described.** `deckAttempt`, a policy in `DECK_OPT_INHERIT` with a global default in Settings → Study, off by default (one site-wide switch since Oct 2026, on request — the per-deck override is gone). One guard in `showAnswer` keyed on `fromReader`, so the button, Enter and Space are all covered and the reload-restore path is never refused. `syncAttempt` had to be declared above the phrasing cycler, which replaces every `.blank-input` on the card.
+> **Shipped in September 2026.** A single switch in Settings → Study applies to all decks.
 
 **Finding.** Retrieval *effort* is the mechanism. Pressing Space and reading the answer is a rereading
 trial wearing a flashcard's clothes.
 
-**What the reader sees.** A per-deck switch, off by default: **"Answer before revealing"**. With it on,
-the Reveal button is dimmed and captioned *"type your answer, or tap I don't know"*, and a second
-button, **I don't know**, sits beside it. Typing anything into the blank enables Reveal; pressing
-*I don't know* reveals and pre-selects **Again**. The blank is never focused automatically — on a phone
-the reader taps it when they want the keyboard, exactly as today.
+**What the reader sees.** With **Answer before revealing** off, the default, readers can reveal
+without guessing. Turning it on requires a choice or a typed answer on cards that accept one.
+Choosing an option reveals the answer immediately. Typing in a blank or an artwork field enables
+the reveal button. A wrong choice highlights **Again**, and the reader chooses the grade.
 
 **How it's built.**
-- `deckOpt` key `attempt`, in `DECK_OPT_INHERIT` (a policy).
-- One guard at the head of `showAnswer(fromReader)`: if the policy is on, `fromReader` is true, no
-  `.blank-input` holds a non-empty value and the "don't know" flag is unset, return without revealing.
-  The Space shortcut goes through the same function, so it is covered by the one guard.
-- The **I don't know** button sets a module-level flag and calls `showAnswer`, then the grade bar
-  pre-highlights Again — it does not *submit* Again, since a reader who then recognises the answer
-  should still be able to say Hard.
-- `qIdx` and the phrasing chevrons are untouched.
+- `deckAttempt` reads `S.settings.attemptFirst`.
+- `showAnswer(fromReader)` checks the same condition for the reveal button, Enter and Space.
+  Restoring an already revealed card bypasses the check.
+- `syncAttempt` updates the button when the question's input fields change.
 
-**Cost / risk.** Small. Re-run `test-layout.js` (the grade bar's cell grid gains a button and the
-≤430px row is already tight) and `test-cards.js`. Risk: an unskippable prompt turns study into a chore
-— the escape hatch is not optional, and the default must stay off until #18 explains why it exists.
+**Tests.** Run `test-learning.js`, `test-review-decks.js` and `test-artwork-cards.js`.
 
 ### 5. Retype the answer after a lapse
 
@@ -918,8 +911,8 @@ that it found ANY.
 · **`deckAttempt` — ANSWER BEFORE REVEALING.** The Settings page's switch, one for every deck (it was a policy
 in `DECK_OPT_INHERIT` with that switch as its default until Oct 2026, on request), **off by default**. **ONE guard, in `showAnswer`, keyed on `fromReader`** — the button, Enter
 and Space all go through it, and the restore path that re-opens an already-revealed card after a reload
-must never be refused. **The escape hatch is not optional**: "I don't know" reveals and rings Again
-without submitting it. It never focuses the blank — `setupCloze` deliberately leaves a touch reader's
+must never be refused. The button waits for a choice or typed answer on cards that support one.
+`setupCloze` deliberately leaves a touch reader's
 keyboard down. `syncAttempt` is declared ABOVE the phrasing cycler and assigned below it, because the
 cycler replaces the question element and every `.blank-input` in it.
 · **`elabPromptHTML` — ONE ELABORATION PROMPT PER SESSION, AND IT IS NOW THREE QUESTIONS WITH THEIR

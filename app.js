@@ -8919,19 +8919,7 @@
     if (!root || !["History", "Geography", "Science", "Philosophy"].includes(sectionOf(root.id))) return null;
     return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
   }
-  /* ANSWER BEFORE REVEALING (Sep 2026) — a POLICY, so it cascades from a collection to its subdecks and
-     directions, with a global default in Settings behind it.
-     THE FINDING IT ACTS ON is that retrieval EFFORT is the whole mechanism of the testing effect: a
-     reader who presses Space and reads the answer has performed a rereading trial in a flashcard's
-     clothes, and gets very little of what makes flashcards work. Folio has had a typed blank since it
-     shipped and has never required anything to be put in it.
-     IT IS OFF BY DEFAULT AND IT HAS AN ESCAPE HATCH, both deliberately. An unskippable prompt is how
-     studying becomes a chore, and a reader who genuinely cannot remember must be able to say so — see
-     the "I don't know" button, which reveals and pre-selects Again. What the switch removes is the
-     ACCIDENTAL reveal, not the deliberate one.
-     ONE ANSWER FOR EVERY DECK since Oct 2026 (on request): the per-entry switch and its cascade are gone,
-     and the Settings page's switch is the whole of it. The entry id is still taken so that every caller
-     reads the same way; a `deckOpts[id].attempt` an older save carries is ignored. */
+  // Answer before revealing is opt-in and applies to all decks. Ignore per-deck values in older saves.
   function deckAttempt(id) {
     void id;
     return !!(S.settings && S.settings.attemptFirst);
@@ -45747,11 +45735,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         renderCard();
       }
 
-      /* ANSWER BEFORE REVEALING (see deckAttempt). With the policy on, Reveal is held back until the
-         reader has put something in the blank or said they don't know — the point being to stop the
-         ACCIDENTAL reveal, which is a rereading trial, without ever making the deliberate one hard.
-         The field is NOT focused by this: `setupCloze` deliberately leaves a touch reader's keyboard
-         down until they tap the blank, and a policy about effort has no business overriding that. */
+      // Only require an attempt on cards that actually offer choices or a field to type in.
       /* ATTEMPT_SEL is both kinds of typed answer: a cloze card's blanks, and an artwork card's own
          fields (see the ARTWORK CARDS block). One selector rather than two branches, so a policy about
          effort cannot come to mean two different things on two formats. */
@@ -45772,9 +45756,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (rv) cardRoot.insertBefore(box, rv); else cardRoot.appendChild(box);
         recallEl = box.querySelector(".fr-ta");
       }
-      let saidDunno = false;
       if (choices) wireStudyChoices(cardRoot, choices, (optionId, button) => {
-        if (revealed || picked || saidDunno) return;
+        if (revealed || picked) return;
         picked = optionId;
         button.classList.add("picked");
         showAnswer(true);
@@ -45782,14 +45765,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const actions = root.querySelector("#actions");
       actions.innerHTML = '<div class="reveal-cta">' +
         '<button class="btn" id="reveal-btn"' + (attemptOn ? " disabled" : "") + ">" + (recallOn ? "Reveal and compare" : "Reveal answer") + "</button>" +
-        (attemptOn ? '<button class="btn ghost" id="dunno-btn" type="button">I don’t know</button>' +
-                     '<span class="reveal-hint" id="revealHint">' + (choices ? "Choose" : "Type") + ' your answer, or say you don’t know</span>' : "") +
+        (attemptOn ? '<span class="reveal-hint" id="revealHint">' + (choices ? "Choose an answer" : "Type your answer") + ' to reveal the card.</span>' : "") +
         "</div>";
       const revealBtn = root.querySelector("#reveal-btn");
       revealBtn.addEventListener("click", () => showAnswer(true));
-      if (attemptOn) root.querySelector("#dunno-btn").addEventListener("click", () => {
-        if (!picked) { saidDunno = true; showAnswer(true); }
-      });
       if (attemptOn && !choices) {
         const hint = root.querySelector("#revealHint");
         // any typed character is enough: this asks for an ATTEMPT, not for the right answer
@@ -45833,7 +45812,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            three copies of a rule is two too many. `fromReader` is exactly the right test: the restore
            line at the foot of `renderCard` re-opens an already-revealed card after a reload, a language
            switch or an undo, and that call must never be refused. */
-        if (attemptOn && fromReader && !saidDunno && !picked &&
+        if (attemptOn && fromReader && !picked &&
             ![...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim())) {
           const f = cardRoot.querySelector(ATTEMPT_SEL);
           if (f) { try { f.focus({ preventScroll: true }); } catch (e2) { f.focus(); } }
@@ -45851,10 +45830,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         /* WHAT THEY TYPED, READ TWICE (see the block above gradeCloze). Once to decide whether this card
            was MISSED — which earns it the background's own defining sentence rather than the bare term —
            and once to see whether the guess was some other card's answer, which is a confusion rather
-           than a slip. Saying "I don't know" counts as a miss: it is the reader telling us so. */
-        const attempted = saidDunno || !!picked || typedVals.some((v) => String(v || "").trim());
+           than a slip. */
+        const attempted = !!picked || typedVals.some((v) => String(v || "").trim());
         const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
-        if (fromReader) sfx(attempted && !missed && !saidDunno ? "reveal-right" : "reveal");
+        if (fromReader) sfx(attempted && !missed ? "reveal-right" : "reveal");
         if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
         if (typedVals.length) noteConfusion(id, typedVals);
         cardMapReveal(cardRoot);   // the map may now name what it was shading — the shape and its name together
@@ -45984,10 +45963,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </div>`,
           (g) => doGrade(g)
         );
-        /* …and a reader who SAID they didn't know is shown which button that is. It is a suggestion and
-           not a submission: they may well recognise the answer the moment they see it, and grading for
-           them would be answering a question they were about to answer themselves. */
-        if (saidDunno || (picked && missed)) {
+        // Suggest Again only for a wrong choice. The reader still decides the grade.
+        if (picked && missed) {
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
@@ -58910,7 +58887,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   opted into rather than done to somebody — the same line the site-wide read-aloud switch
                   draws. The copy states the finding rather than the mechanism, since the mechanism ("the
                   Reveal button is disabled") is visible on the card and the reason is not. */""}
-            ${info("Answer before revealing", "Reveal waits until you choose or type an answer or press “I don’t know”.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
+            ${info("Answer before revealing", "Require a choice or a typed answer before revealing the card.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
             <div class="ctl"><div class="switch ${S.settings.attemptFirst ? "on" : ""}" id="sw-attempt" role="switch" aria-label="Answer before revealing" tabindex="0" aria-checked="${!!S.settings.attemptFirst}"></div></div>
           </div>
           <div class="set-row">

@@ -4991,12 +4991,11 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     COLLECTIONS PAGE HAS TO PRESS THROUGH THIS** — `#opSkip`, guarded so it is a no-op if the page stops
     asking — **and a check that counts what it found should assert that it found ANY**, one suite having
     reported "checked 0 links" as a pass.
-  · **`deckAttempt` — ANSWER BEFORE REVEALING.** A policy (in `DECK_OPT_INHERIT`) with a global default in
-    Settings, **off by default**. **ONE guard, in `showAnswer`, keyed on `fromReader`** — the button, Enter
-    and Space all go through it, and the restore path that re-opens an already-revealed card after a reload
-    must never be refused. **The escape hatch is not optional**: "I don't know" reveals and rings Again
-    without submitting it. It never focuses the blank. `syncAttempt` is declared ABOVE the phrasing cycler
-    and assigned below it, the cycler replacing the question element and every `.blank-input` in it.
+  · **`deckAttempt` — Answer before revealing** is a single switch in Settings, off by default.
+    When enabled, `showAnswer` requires a choice or typed answer on cards that accept one.
+    The button, Enter and Space share this check. Restoring an already revealed card bypasses it.
+    `syncAttempt` updates the reveal button when the question's input fields change.
+    A wrong choice highlights Again and leaves the grade to the reader.
   · **`elabPromptHTML` — THE THINK-IT-THROUGH SECTION, ON EVERY CARD: THREE QUESTIONS WITH THEIR ANSWERS
     BEHIND CHEVRONS** — elaborative interrogation (`card.why`) and nothing else. **The one-per-session
     budget is GONE (Sep 2026, on request: "always visible on the card, not just when first seen")** — a
