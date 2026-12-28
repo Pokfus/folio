@@ -7662,10 +7662,10 @@
     ]
   },
   "Basalt": {
-    "reviewedOn": "2026-12-26",
-    "digest": "e28831e04d7b4813c609",
+    "reviewedOn": "2026-12-28",
+    "digest": "a6008a6f1b5fa535cd56",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7674,7 +7674,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7683,15 +7683,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read King on ocean ridges and pillow lava alongside Britannica on mineral composition and larger crystals. Replaced inaccessible geology endpoints. Checked the plural alias, lava and crystal links. Inspected the fine grain in James St. John’s CC BY 2.0 sample and tested the enlarged face at both widths. Widespread rock without a single site.",
+    "notes": "Read King on the mineral mix and sea floor, Britannica on larger crystals and Earle §§3.4, 4.1 and 4.3 on cooling, ridges and pillows. Basalt forms repeatedly around the world, so no heading date or Atlas site applies. Checked the plural, geology tags and links. James St. John’s Flickr photograph passed the Commons licence review for CC BY 2.0. No specific locality claimed. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e28831e04d7b4813c609",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read King on ocean ridges and pillow lava alongside Britannica on mineral composition and larger crystals. Replaced inaccessible geology endpoints. Checked the plural alias, lava and crystal links. Inspected the fine grain in James St. John’s CC BY 2.0 sample and tested the enlarged face at both widths. Widespread rock without a single site.",
+        "issues": []
+      }
+    ]
   },
   "Cassiterite": {
     "reviewedOn": "2026-12-26",
@@ -9216,10 +9236,10 @@
     ]
   },
   "Battlefield_Palette": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2d3e29d1c274e4428a36",
-    "cardDigest": "ab01007a086ee1ad5b95",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "047b34f25acdab52d864",
+    "cardDigest": "7622a2067be9e9aa4dda",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9228,30 +9248,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked art-037 and British Museum 1888,0512.64 against Teeter catalogue 80. The two dates are approximate. Distinguished the Oxford cast, grinding hollow and possible royal reading of the lion in Joyofmuseums’ CC BY-SA 4.0 view. Checked museums and figure detail at both widths. No historical battlefield can be fixed from the scene.",
+    "notes": "Compared the museum catalogue with its Arts & Culture record and Teeter no. 80. The carving estimates are alternatives. Read Capart and Petrie on the fragments. Kept the competing animal identifications and the possibility that the lion scavenges. The findspot of the London fragment is disputed and the battle unidentified, so no Atlas placement. Kept the glossary object category and the Visual Art sculpture tag for the relief. Checked the palette alias, ancient Egypt, cosmetics and museum links. The upper piece is a cast. The ancient carving is public domain and Joyofmuseums licensed the photograph CC BY-SA 4.0. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2d3e29d1c274e4428a36",
+        "cardDigest": "ab01007a086ee1ad5b95",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked art-037 and British Museum 1888,0512.64 against Teeter catalogue 80. The two dates are approximate. Distinguished the Oxford cast, grinding hollow and possible royal reading of the lion in Joyofmuseums’ CC BY-SA 4.0 view. Checked museums and figure detail at both widths. No historical battlefield can be fixed from the scene.",
+        "issues": []
+      }
+    ]
   },
   "Benben": {
-    "reviewedOn": "2026-12-26",
-    "digest": "dd7b51fe337ae44c610e",
-    "cardDigest": "5e6dc435ad6ecbd0ff73",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "670462d0feee02b15688",
+    "cardDigest": "bed3eeecf13394ffdf97",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9260,25 +9300,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Global Egyptian Museum accounts of the cult stone and Heliopolis with eg-713 and Nuzzolo and Krejčí on the solar setting. Preserved both readings of Atum. Identified the Met CC0 object as Iufaa’s pyramidion and tested the ancient city destination, viewer and references on both screens. No inferred sanctuary coordinates.",
+    "notes": "Compared the two readings of Atum in spell 600 with Ahrens and Kopetzky, Frood, Nuzzolo and Krejčí. The heading identifies a textual witness in Pepi II’s pyramid under the house chronology. It does not claim a first occurrence or date the cult stone to that reign. Hays also lists Merenre. Compared the Met chronology, Breasted, Hayes and the Piye inscription. Checked the aliases, Heliopolis destination and links to the mound and capstone. No secure sanctuary position. The Met marks its image of Iufaa’s much later pyramidion public domain under its CC0 policy. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "dd7b51fe337ae44c610e",
+        "cardDigest": "5e6dc435ad6ecbd0ff73",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Global Egyptian Museum accounts of the cult stone and Heliopolis with eg-713 and Nuzzolo and Krejčí on the solar setting. Preserved both readings of Atum. Identified the Met CC0 object as Iufaa’s pyramidion and tested the ancient city destination, viewer and references on both screens. No inferred sanctuary coordinates.",
+        "issues": []
+      }
+    ]
   },
   "Black-topped_pottery": {
     "reviewedOn": "2026-12-26",

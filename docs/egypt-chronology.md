@@ -376,6 +376,12 @@ Roman section runs from 30 BCE to 395 CE); the joint rules are from Livius's pag
 the Roman army left, and the Arabs took possession, in September 642 (`gr-802`, `wh-335`, `wh-463`). A card says which it means. The burning of the
 Library by the Arabs is a tale of the 13th century, not believed today.
 
+### Benben and the Pyramid Texts
+
+The range c. 2375 – 2181 BCE on `eg-713` spans the reign of Unas through the end of the 6th Dynasty. The years c. 2345 – 2184 BCE on `eg-127` describe uninterrupted use from the end of Unas’s reign through Pepi II. Spell 600 is attested for Merenre and Pepi II. The glossary identifies the latter witness using Hays’s chronology, c. 2278 – 2184 BCE. The Metropolitan Museum gives c. 2246 – 2152 BCE for the same reign. Neither dates the origin of the cult. Iufaa’s pyramidion belongs to the much later 26th Dynasty.
+
+See Hays, *The Organization of the Pyramid Texts*, chronology and PT 600, and the Metropolitan Museum’s *List of Rulers of Ancient Egypt and Nubia* and object 21.2.66, linked on `eg-713`.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
@@ -911,7 +917,7 @@ eg-702: 1279; 1213
 eg-704: 1800
 eg-709: 1427; 1400
 eg-711: 2375; 2181
-eg-713: 2375; 2181
+eg-713: 2375; 2181; 2278; 2184; 2246; 2152
 eg-714: 2375; 2181
 eg-716: 716; 702
 eg-719: 2375; 2345

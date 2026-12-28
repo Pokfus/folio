@@ -21384,7 +21384,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Newgrange_entrance_stone": "c. 3200 BCE",
 "Warka_Vase": "c. 3500 – 3000 BCE",
 "Mask_of_Warka": "c. 3500 – 3000 BCE",
-"Battlefield_Palette": "c. 3150 – 3100 BCE",
+"Battlefield_Palette": "c. 3150 BCE or c. 3100 BCE",
 "Kneeling_Bull_with_Vessel": "c. 3100 – 2900 BCE",
 "Umataka_flame_pot": "c. 3500 – 2500 BCE",
 "San_Lorenzo_Colossal_Head_1": "c. 1200 – 900 BCE",
@@ -25057,7 +25057,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Androsphinx": "Attested in Egypt by the Fourth Dynasty (c. 2613 – 2494 BCE)",
 "Anthropoid_coffin": "Egyptian examples from the late Eleventh Dynasty (ending c. 1985 BCE or c. 1976 BCE)",
 "Arrowhead": "Possible use in France by c. 54,000 years ago",
-"Auxiliary_cruiser": "In use by 1898"
+"Auxiliary_cruiser": "In use by 1898",
+"Benben": "Attested under Pepi II, c. 2278 – 2184 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

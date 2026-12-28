@@ -885,7 +885,7 @@ site, which the checker reports but does not fail.
     art-034  The Newgrange entrance stone — Ireland, c. 3200 BCE
     art-035  The Uruk Vase — Mesopotamia, c. 3200 BCE
     art-036  The Mask of Warka — Uruk, c. 3100 BCE
-    art-037  The Battlefield Palette — Egypt, c. 3100 BCE
+    art-037  The Battlefield Palette — Egypt, c. 3150 BCE or c. 3100 BCE
 
 ### The Bronze Age, 3000–1500 BCE — `art-bronze`
 
