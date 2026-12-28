@@ -6335,10 +6335,10 @@
     }
   },
   "CSS_Alabama": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2d01172fdff8be62fdd5",
+    "reviewedOn": "2026-12-28",
+    "digest": "291675b52f7c83ed0f16",
     "cardDigest": "261eb9e044aa8717431f",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6351,21 +6351,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared Marvel and the State Department with us-595 for the departure, commissioning, engagement and scope of the award. Matched Semmes and Kell with the public domain naval photograph and suppressed the state link on the ship. Checked the caption, references and links at both widths. The entry covers the ship through its career, not its wreck site.",
+    "notes": "Marvel specifies departure on 29 July and the engagement on 19 June. The State Department calls departure a launch. Retained departure as on us-595 and checked the 1872 award for multiple raiders. The Battlefield Trust confirms the Azores, Semmes and the battle. Omitted disputed totals. Verified Semmes by the gun and Kell at the wheel in the public-domain Cape Town photograph of August 1863. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2d01172fdff8be62fdd5",
+        "cardDigest": "261eb9e044aa8717431f",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Marvel and the State Department with us-595 for the departure, commissioning, engagement and scope of the award. Matched Semmes and Kell with the public domain naval photograph and suppressed the state link on the ship. Checked the caption, references and links at both widths. The entry covers the ship through its career, not its wreck site.",
+        "issues": []
+      }
+    ]
   },
   "CI_chondrite": {
     "reviewedOn": "2026-12-26",
@@ -20501,10 +20520,10 @@
     }
   },
   "USS_Arizona_(BB-39)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "4dc44bd732b65d50ccc7",
+    "reviewedOn": "2026-12-28",
+    "digest": "61221dd9668e23b6a1ff",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -20513,31 +20532,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Resolved an internal contradiction in the wreck nomination using the memorial roll and current NPS account. The 1,177 are fatalities, not the complement. Checked the ship redirect and used a prewar view. Suppressed the US state on the ship class.",
+    "notes": "NPS wreck nomination PDF pp. 5, 7, 12–13. The cage masts in the public-domain NARA photograph 5900075 preceded modernisation. Removed 1930, which comes from the filename. The nomination describes the bomb location as reported and conflicts internally on the 1,177. Used the inscription, the current memorial and Tikkanen’s full account of the sinking to distinguish deaths from complement. Retained the ship redirect and class suppression. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4dc44bd732b65d50ccc7",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Resolved an internal contradiction in the wreck nomination using the memorial roll and current NPS account. The 1,177 are fatalities, not the complement. Checked the ship redirect and used a prewar view. Suppressed the US state on the ship class.",
+        "issues": []
+      }
+    ]
   },
   "USS_Missouri_(BB-63)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "52bff2ef61749e882347",
-    "cardDigest": "acccb6759f5d001730d6",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "a1c4cf1bd0cf67bb993f",
+    "cardDigest": "6c9467cf57def9b1a1ae",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -20550,27 +20588,46 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the memorial’s ship chronology and its separate surrender record against ww2-950. Checked the underway photograph and distinguished the ceremony’s length from the signing itself. Suppressed the state on the ship class.",
+    "notes": "The memorial timeline distinguishes launch from commissioning and the 1955 retirement from final decommissioning on 31 March 1992. Compared the 23-minute ceremony with the signatures in the National Archives. Supplied the full launch, final decommissioning and public opening dates on ww2-950. Checked the Navy photograph and hull number 63. A ship’s career does not call for a map of the anchorage. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "52bff2ef61749e882347",
+        "cardDigest": "acccb6759f5d001730d6",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the memorial’s ship chronology and its separate surrender record against ww2-950. Checked the underway photograph and distinguished the ceremony’s length from the signing itself. Suppressed the state on the ship class.",
+        "issues": []
+      }
+    ]
   },
   "USS_Monitor": {
-    "reviewedOn": "2026-12-26",
-    "digest": "187a5602600a2ee4b077",
+    "reviewedOn": "2026-12-28",
+    "digest": "035d0586a698674d2e3d",
     "cardDigest": "2751966598bb329076b1",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -20583,20 +20640,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the two Battlefield Trust accounts with NOAA’s wreck record and us-593. Matched the low turret in the illustration to the ship and checked the loss separately from the battle. Removed the Croatan link on the cape and the sacred precinct on a marine sanctuary.",
+    "notes": "NOAA gives the Brooklyn launch, Cape Hatteras loss with 16 dead and 1975 sanctuary. The two Battlefield Trust accounts support Ericsson, the turret and the 9 March draw. All three dates agree with us-593. Confirmed the halftone NH 45967 from the Navy collection, received in 1926 and listed as public domain. The Navy site returned 503. Retained the Commons record and the unknown artist. No wreck map for the ship’s career. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "187a5602600a2ee4b077",
+        "cardDigest": "2751966598bb329076b1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the two Battlefield Trust accounts with NOAA’s wreck record and us-593. Matched the low turret in the illustration to the ship and checked the loss separately from the battle. Removed the Croatan link on the cape and the sacred precinct on a marine sanctuary.",
+        "issues": []
+      }
+    ]
   },
   "Umataka_flame_pot": {
     "reviewedOn": "2026-12-26",
