@@ -25011,7 +25011,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kantharos": "Mycenaean gold cups and later Attic black-figure and red-figure pottery",
 "Khafre_Enthroned": "Khafre’s reign, c. 2558 – 2532 BCE or c. 2520 – 2494 BCE",
 "Krater": "Painted kraters by Late Helladic I, beginning c. 1675 BCE or 1650 BCE",
-"Kylix": "Popular from Mycenaean times through Classical Greece"
+"Kylix": "Popular from Mycenaean times through Classical Greece",
+"Lekythos": "Black-figure flasks by c. 590 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

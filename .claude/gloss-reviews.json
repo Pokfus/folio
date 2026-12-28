@@ -3569,10 +3569,10 @@
     ]
   },
   "Lekythos": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0b230e2017ee38142fde",
+    "reviewedOn": "2026-12-28",
+    "digest": "c82d40d493fdaab37c9d",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3585,21 +3585,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Walters pp. 195–96 distinguishes funerary uses and the cylindrical form. Cleveland 1966.114 shows Atalanta on white slip. Distinguished the more specific White-ground lekythos and retained both plurals. The Walters photograph depicts warriors, a separate example. Corrected the 3D work’s photographic attribution to BY-SA 3.0. No geographic anchor for an oil flask.",
+    "notes": "Compared the black-figure shape in Britannica with Walters I pp. 195–96 and fig. 56. Cleveland 1966.114 already has white slip c. 500–490 BCE, so did not infer a 480 start for white grounds. Kept both plurals and differentiated the fifth-century main period of White-ground lekythos and gr-655. Matched the trumpet player and edge of the shield in Walters 48.226 to the present museum catalogue. Its attribution is tentative. The museum’s Commons release for this photograph is BY-SA 3.0. No paired card or location for the class. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0b230e2017ee38142fde",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Walters pp. 195–96 distinguishes funerary uses and the cylindrical form. Cleveland 1966.114 shows Atalanta on white slip. Distinguished the more specific White-ground lekythos and retained both plurals. The Walters photograph depicts warriors, a separate example. Corrected the 3D work’s photographic attribution to BY-SA 3.0. No geographic anchor for an oil flask.",
+        "issues": []
+      }
+    ]
   },
   "Oinochoe": {
     "reviewedOn": "2026-12-26",
@@ -3766,10 +3785,10 @@
     }
   },
   "Lava": {
-    "reviewedOn": "2026-12-26",
-    "digest": "43b391809d02e1bb8954",
+    "reviewedOn": "2026-12-28",
+    "digest": "5b69e500ce9dade49c4e",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3787,21 +3806,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Replaced the unresponsive NPS page with the British Geological Survey on viscosity, flow speed and dome collapse. INGV records the 472-day flank eruption, distinct from the 2022 summit photograph by WikiCMEtnensis (BY-SA 4.0). Added the Italian label. Compared Etna and silica. A material, not the volcano or a dated flow.",
+    "notes": "Compared USGS terminology and channel controls with BGS on silica, viscosity and domes. INGV gives 472 days, the interval between the Smithsonian’s dates for episode 18, distinct from the longer eruptive sequence. WikiCMEtnensis’s BY-SA 4.0 photograph shows incandescent spray and a stream on the Southeast Crater. Its camera date of 21 May 2022 agrees with the description and weekly report. 24 April 2023 is the upload date. The material has no single period or location. Checked Etna and the geology classification. No paired card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "43b391809d02e1bb8954",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Replaced the unresponsive NPS page with the British Geological Survey on viscosity, flow speed and dome collapse. INGV records the 472-day flank eruption, distinct from the 2022 summit photograph by WikiCMEtnensis (BY-SA 4.0). Added the Italian label. Compared Etna and silica. A material, not the volcano or a dated flow.",
+        "issues": []
+      }
+    ]
   },
   "Limestone": {
-    "reviewedOn": "2026-12-26",
-    "digest": "aead185fc8ba0934ad4d",
+    "reviewedOn": "2026-12-28",
+    "digest": "6cbb66e800b0e10b56f1",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3819,21 +3858,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "King distinguishes accumulation of shells from precipitation. De Vals and Moretti report local stone by volume across the sites surveyed, not a universal kilometre rule. Compared Marble and Poros stone. The bedding and foreshore at Red Wharf Bay are visible in Silica Cat’s CC BY 4.0 view. No locator for the rock.",
+    "notes": "Checked calcite and aragonite against Britannica and biological and chemical origins against King. De Vals and Moretti §4.2 single out the Temple of Apollo at Corinth as an exception to the pattern of importing stone. Kept the distinction from Poros stone and Marble. Silica Cat’s CC BY 4.0 record identifies the orange sandstone between beds at Red Wharf Bay. The outcrop does not date or locate the rock type. No paired card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "aead185fc8ba0934ad4d",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "King distinguishes accumulation of shells from precipitation. De Vals and Moretti report local stone by volume across the sites surveyed, not a universal kilometre rule. Compared Marble and Poros stone. The bedding and foreshore at Red Wharf Bay are visible in Silica Cat’s CC BY 4.0 view. No locator for the rock.",
+        "issues": []
+      }
+    ]
   },
   "Marble": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b95994833f6dfeff5387",
+    "reviewedOn": "2026-12-28",
+    "digest": "6ae3d0c907e1748a2afe",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3842,7 +3901,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -3851,15 +3910,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked calcite recrystallisation and fossil loss against King, then Prochaska’s two portrait heads from Torano. Compared Limestone and Isotope. The general term has no single quarry. Selected Cleveland 1993.165, marble, CC0, with the head and tapering legs visible against grey. No implication that its stone comes from Carrara.",
+    "notes": "King and Britannica distinguish calcite marble from the dolomitic variety. Prochaska fig. 4 and table 2 use carbon and oxygen isotopes and eight elements. The head samples were explicitly too small for fluid analysis. Torano ranked first at 63.6% and 70.7% relative probability. Checked Limestone and Isotope. The illustration is a separate Anatolian work. Cleveland 1993.165 and its API confirm the marble, date, image and CC0 release. Its tapering lower body and upturned head are visible. No heading date, paired card or location for the rock. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b95994833f6dfeff5387",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked calcite recrystallisation and fossil loss against King, then Prochaska’s two portrait heads from Torano. Compared Limestone and Isotope. The general term has no single quarry. Selected Cleveland 1993.165, marble, CC0, with the head and tapering legs visible against grey. No implication that its stone comes from Carrara.",
+        "issues": []
+      }
+    ]
   },
   "Poros_stone": {
     "reviewedOn": "2026-12-26",
