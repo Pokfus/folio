@@ -88,18 +88,6 @@
     "why": "the raw row leaves it 2033.3 km outside"
    }
   ],
-  "pol:champa|Tây Đô, the Hồ capital|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      1406,
-      1407
-     ]
-    ],
-    "why": "the raw row leaves it 491.2 km outside"
-   }
-  ],
   "pol:chola|Puhar|capital": [
    {
     "cause": "source",
@@ -301,6 +289,18 @@
      ]
     ],
     "why": "the raw row leaves it 348.7 km outside"
+   }
+  ],
+  "pol:moghulistan|Saray-Jük|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1399,
+      1399
+     ]
+    ],
+    "why": "the raw row leaves it 1476.1 km outside"
    }
   ],
   "pol:mughal|Agra|capital": [

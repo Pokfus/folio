@@ -61,7 +61,14 @@ function render(ix, sources) {
     if (row[0] === r[1].toLowerCase().replace(/ /g, "_")) row[0] = 0;
     if (r[5].length === 1 && r[5][0][0] === r[3] && r[5][0][1] === r[4]) row[5] = 0;
     if (/^Q[1-9]\d*$/.test(r[6]) && "Q" + Number(r[6].slice(1)) === r[6]) row[6] = Number(r[6].slice(1));
-    return row;
+    // Keep an optional source alias (or alias array) only where it exists.
+    const extra = [];
+    if (row[0]) extra.push(row[0]);
+    if (row[2].length) extra.push(row[2].length === 1 ? row[2][0] : row[2]);
+    const bits = (row[0] ? 1 : 0) | (row[2].length ? 2 : 0) | (row[5] ? 4 : 0) | (row.length > 7 ? 8 : 0);
+    if (row[5]) extra.push(row[5]);
+    if (row.length > 7) extra.push(row[7]);
+    return [row[1], row[3], row[4], row[6], bits, ...extra];
   });
   const capitals = ix.capitals.map(([id, ...fields]) => [index.get(id), ...fields]);
   return "/* sources: " + JSON.stringify(sources) + " */\n" +
@@ -69,7 +76,7 @@ function render(ix, sources) {
     "   §7 \"Phase 3c — as built\"). Do not edit. The polities' names, the year ranges each is on the map (steps joined; a gap is a real gap) and\n" +
     "   their period capitals: what the search box needs without fetching the full history file. */\n" +
     "window.ATLAS_POLITY_INDEX = " + JSON.stringify({ ...ix, polities, capitals }) + ";\n" +
-    "for (const row of window.ATLAS_POLITY_INDEX.polities) { row[0] = \"pol:\" + (row[0] || row[1].toLowerCase().replace(/ /g, \"_\")); if (typeof row[6] === \"number\") row[6] = \"Q\" + row[6]; if (row[5] === 0) row[5] = [[row[3], row[4]]]; }\n" +
+    "for (const r of window.ATLAS_POLITY_INDEX.polities) { const [n,a,b,q,f,...s]=r, id=f&1?s.shift():n.toLowerCase().replace(/ /g,'_'), t=f&2?s.shift():[]; r.splice(0,r.length,'pol:'+id,n,Array.isArray(t)?t:[t],a,b,f&4?s.shift():[[a,b]],typeof q==='number'?'Q'+q:q,...s); }\n" +
     "for (const row of window.ATLAS_POLITY_INDEX.capitals) row[0] = window.ATLAS_POLITY_INDEX.polities[row[0]][0];\n";
 }
 function build(opts) {

@@ -273,6 +273,16 @@
       "years": [
         936,
         1706
+      ],
+      "exceptYears": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401
+        ]
       ]
     },
     "france": {
@@ -2144,6 +2154,12 @@
       ],
       "rowsAt": [
         [
+          1399,
+          1401,
+          1399,
+          "Joseon"
+        ],
+        [
           1600,
           1601
         ]
@@ -2160,6 +2176,12 @@
       ],
       "capitalFrom": "portuguese_empire",
       "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Kingdom of Portugal"
+        ],
         [
           1600,
           1601,
@@ -2303,6 +2325,12 @@
         1802
       ],
       "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Holy Roman Empire Minor States"
+        ],
         [
           1600,
           1601
@@ -2548,6 +2576,12 @@
       ],
       "rowsAt": [
         [
+          1399,
+          1401,
+          1399,
+          "Principality of Moldavia"
+        ],
+        [
           1600,
           1601,
           1599
@@ -2756,6 +2790,12 @@
       ],
       "rowsAt": [
         [
+          1399,
+          1401,
+          1399,
+          "Kingdom of Scotland"
+        ],
+        [
           1595,
           1601
         ],
@@ -2824,6 +2864,12 @@
         1717
       ],
       "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Margraviate of Brandenburg"
+        ],
         [
           1600,
           1601,
@@ -2931,6 +2977,12 @@
       ],
       "rowsAt": [
         [
+          1399,
+          1401,
+          1399,
+          "Lan Xang"
+        ],
+        [
           1600,
           1601
         ]
@@ -2998,6 +3050,12 @@
         1708
       ],
       "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Ayutthaya Kingdom"
+        ],
         [
           1600,
           1601
@@ -3343,6 +3401,222 @@
           1600,
           1608
         ]
+      ]
+    },
+    "emirate_of_granada": {
+      "label": "Emirate of Granada",
+      "cliopatria": [
+        "Emirate of Granada"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "crown_of_aragon": {
+      "label": "Crown of Aragon",
+      "cliopatria": [
+        "Crown of Aragon"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "crown_of_castile": {
+      "label": "Crown of Castile",
+      "cliopatria": [
+        "Crown of Castile"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "kingdom_of_bohemia": {
+      "label": "Kingdom of Bohemia",
+      "cliopatria": [
+        "Kingdom of Bohemia"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "kingdom_of_poland": {
+      "label": "Kingdom of Poland",
+      "cliopatria": [
+        "Kingdom of Poland"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "grand_principality_of_moscow": {
+      "label": "Grand Principality of Moscow",
+      "cliopatria": [
+        "Grand Principality of Moscow"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "grand_duchy_of_lithuania": {
+      "label": "Grand Duchy of Lithuania",
+      "cliopatria": [
+        "Grand Duchy of Lithuania"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "empire_of_trebizond": {
+      "label": "Empire of Trebizond",
+      "cliopatria": [
+        "Empire of Trebizond"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "bahmani_sultanate": {
+      "label": "Bahmani Sultanate",
+      "cliopatria": [
+        "Bahmani Sultanate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "bengal_sultanate": {
+      "label": "Bengal Sultanate",
+      "cliopatria": [
+        "Sultanate of Bengal"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "jaunpur_sultanate": {
+      "label": "Jaunpur Sultanate",
+      "cliopatria": [
+        "Jaunpur Sultanate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "northern_yuan": {
+      "label": "Northern Yuan",
+      "cliopatria": [
+        "Northern Yuan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "ashikaga_shogunate": {
+      "label": "Ashikaga shogunate",
+      "cliopatria": [
+        "Ashikaga Shogunate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "chuzan": {
+      "label": "Chūzan",
+      "cliopatria": [
+        "Chüzan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "hokuzan": {
+      "label": "Hokuzan",
+      "cliopatria": [
+        "Hokuzan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "nanzan": {
+      "label": "Nanzan",
+      "cliopatria": [
+        "Nanzan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "alodia": {
+      "label": "Alodia",
+      "cliopatria": [
+        "Alodia"
+      ]
+    },
+    "electorate_of_saxony": {
+      "label": "Electorate of Saxony",
+      "cliopatria": [
+        "Electorate of Saxony"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "pskov_republic": {
+      "label": "Pskov Republic",
+      "cliopatria": [
+        "Pskov Republic"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "teutonic_state": {
+      "label": "State of the Teutonic Order",
+      "cliopatria": [
+        "Teutonic Order"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "principality_of_tver": {
+      "label": "Principality of Tver",
+      "cliopatria": [
+        "Tver"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "moghulistan": {
+      "label": "Moghulistan",
+      "cliopatria": [
+        "Chagatai Khanate"
+      ],
+      "years": [
+        1399,
+        1401
       ]
     }
   },
@@ -4544,7 +4818,9 @@
       "area": [
         "saxony_1800",
         "hre_minor_states",
-        "brandenburg_electorate"
+        "brandenburg_electorate",
+        "kingdom_of_bohemia",
+        "electorate_of_saxony"
       ]
     },
     "wh-757": {
@@ -5394,7 +5670,9 @@
     },
     "cnh-798": {
       "area": [
-        "champa"
+        "champa",
+        "dai_viet",
+        "ming"
       ]
     },
     "hs-402": {
@@ -5430,7 +5708,8 @@
         "bidar",
         "bijapur",
         "golconda",
-        "ahmadnagar"
+        "ahmadnagar",
+        "bahmani_sultanate"
       ]
     },
     "in-369": {
@@ -5619,6 +5898,214 @@
     "fl-145": {
       "area": [
         "principality_of_moldavia"
+      ]
+    },
+    "wh-520": {
+      "area": [
+        "emirate_of_granada",
+        "crown_of_aragon",
+        "crown_of_castile"
+      ]
+    },
+    "ru-115": {
+      "area": [
+        "kingdom_of_poland",
+        "grand_duchy_of_lithuania",
+        "teutonic_state"
+      ]
+    },
+    "ru-126": {
+      "area": [
+        "grand_principality_of_moscow"
+      ]
+    },
+    "ru-146": {
+      "area": [
+        "grand_principality_of_moscow",
+        "grand_duchy_of_lithuania"
+      ]
+    },
+    "ru-113": {
+      "area": [
+        "grand_duchy_of_lithuania"
+      ]
+    },
+    "ru-114": {
+      "area": [
+        "grand_duchy_of_lithuania"
+      ]
+    },
+    "wh-688": {
+      "area": [
+        "empire_of_trebizond"
+      ]
+    },
+    "in-319": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-351": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-358": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-367": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-374": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "wh-552": {
+      "area": [
+        "bengal_sultanate"
+      ]
+    },
+    "in-338": {
+      "area": [
+        "jaunpur_sultanate"
+      ]
+    },
+    "cnh-502": {
+      "area": [
+        "northern_yuan"
+      ]
+    },
+    "ko-404": {
+      "area": [
+        "northern_yuan"
+      ]
+    },
+    "ko-010": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-011": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-012": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-410": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-411": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "wh-538": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-260": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-267": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-268": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-914": {
+      "area": [
+        "chuzan"
+      ]
+    },
+    "jp-916": {
+      "area": [
+        "chuzan"
+      ]
+    },
+    "jp-917": {
+      "area": [
+        "chuzan",
+        "hokuzan",
+        "nanzan"
+      ]
+    },
+    "jp-920": {
+      "area": [
+        "chuzan"
+      ]
+    },
+    "jp-915": {
+      "area": [
+        "hokuzan"
+      ]
+    },
+    "eg-476": {
+      "area": [
+        "alodia"
+      ]
+    },
+    "cnh-509": {
+      "area": [
+        "ming"
+      ]
+    },
+    "in-333": {
+      "area": [
+        "delhi_sultanate"
+      ]
+    },
+    "in-334": {
+      "area": [
+        "delhi_sultanate"
+      ]
+    },
+    "ru-185": {
+      "area": [
+        "pskov_republic"
+      ]
+    },
+    "ru-110": {
+      "area": [
+        "pskov_republic",
+        "teutonic_state"
+      ]
+    },
+    "ru-135": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "ru-138": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "ru-122": {
+      "area": [
+        "moghulistan"
+      ]
+    },
+    "ru-124": {
+      "area": [
+        "moghulistan"
       ]
     }
   }

@@ -76,7 +76,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**532 seats** (129 capital statements, 403 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 43 polities** once steps are merged into year intervals.
+**577 seats** (129 capital statements, 448 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 44 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
@@ -93,7 +93,6 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom, silla_kingdom |
 | byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; **the build adds 7.1 km** |
 | champa | Nanjing (card, cnh-506) | 1380 CE, 1390 CE, 1393 CE | 2040.8 | 2033.3 | source | the raw row leaves it 2033.3 km outside; the point lies in ming; **the build adds 7.5 km** |
-| champa | Tây Đô, the Hồ capital (card, cnh-798) | 1406 CE–1407 CE | 491.2 | 491.2 | source | the raw row leaves it 491.2 km outside; the point lies in dai_viet, ming |
 | chola | Puhar (capital, wh-547) | 850 CE–897 CE, 1241 CE–1259 CE | 15.2–291.7 | 2.8 | source | the raw row leaves it 79.7 km outside; **the build adds 12.4 km** |
 | fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside |
 | georgia | Kutaisi (capital, wh-454) | 1085 CE–1098 CE | 27.2 | 27.1 | source | the raw row leaves it 27.1 km outside; the point lies in seljuk |
@@ -108,6 +107,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
+| moghulistan | Saray-Jük (card, ru-124) | 1399 CE | 1476.1 | 1476.1 | source | the raw row leaves it 1476.1 km outside; the point lies in golden_horde |
 | mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside |
 | mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside |
 | nepal_1800 | Beijing (card, wh-718) | 1796 CE, 1799 CE | 2757.6 | 2757.6 | source | the raw row leaves it 2757.6 km outside; the point lies in qing |

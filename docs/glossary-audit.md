@@ -659,3 +659,7 @@ Inspected the 6,242 new source flags across the entire glossary and the single c
 * Local Atlas study 149/149, glossary Atlas windows 44/44, glossary page 38/38, glossary images 50/50, sources 77/77 and book glossary 17/17. The unit suite retained both known failures (50 passed). The fallback suite passed 33/34 on this branch and on unchanged main at `2283f72fa`. The worst main-thread task on the best load exceeded 150 ms in both environments (620 and 1,056 ms respectively). This reproduces the failure on main. Concurrent tests make the timings unsuitable for a performance comparison. No thresholds changed.
 
 **1.2340 · Main at `9733cf4aa`.** Combined the 28 December glossary release notes with the daily games and chest updates from #1258 and #1259. The register, reviews and next entry are unchanged from 1.2339.
+
+### Atlas 1400 · 28 December 2026
+
+Seven [new state windows](atlas-year-audits/1400/glossary.csv) join the existing terms to their historical selections. The lookup IDs, prose and dates are unchanged. The only change to the card paired with Gusuku is its Hokuzan link for Nakijin. It adds no single castle point. The date reassessment remains open. The previous card fingerprint is in the review history.

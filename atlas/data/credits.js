@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-27T20:38:51.000Z",
+ "generated": "2026-12-28T01:08:18.956Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 695,
  "sources": [
@@ -429,6 +429,84 @@ window.ATLAS_CREDITS = {
        "series": "tokugawa",
        "date": "2026-12-26",
        "what": "Separate the four southern island components as Ryukyu in 1603–08.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.1. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.0. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "england",
+       "date": "2026-12-28",
+       "what": "Exclude the returned Breton territory and separate the Irish Pale. Cliopatria 6795.2. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "england",
+       "date": "2026-12-28",
+       "what": "Exclude the returned Breton territory and separate the Irish Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "english_pale",
+       "date": "2026-12-28",
+       "what": "Only the eastern Irish part represents the English Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_cyprus",
+       "date": "2026-12-28",
+       "what": "Exclude Antalya after 1373. Retain the island and the Corycus component. Cliopatria 6531.2. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.2. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.3. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.4. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.5. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.6. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.7. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "scotland",
+       "date": "2026-12-28",
+       "what": "Remove Man, held separately under the English crown. Cliopatria 6168.0. See docs/atlas-year-audits/1400.md.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],
