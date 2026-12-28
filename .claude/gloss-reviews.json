@@ -4268,10 +4268,10 @@
     "issues": []
   },
   "Stucco": {
-    "reviewedOn": "2026-12-26",
-    "digest": "d24daa2183fdbc505638",
+    "reviewedOn": "2026-12-28",
+    "digest": "6cd70e008f0937f473be",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4289,30 +4289,50 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Lepinski describes both interior and exterior use. Checked the sand and progressively finer marble coats in Vitruvius VII.3.5–6. Compared Plaster and Lime. ArchaiOptix’s BY-SA 4.0 close view shows relief and paint at the Villa of Livia. Kept material and practice tags. Neither makes this a particular building.",
+    "notes": "Compared Plaster with Lepinski on moulded Roman relief, Vitruvius VII.3.5–6 on the three sand and three marble coats and Grimmer on weather protection and scoring. The Villa of Livia ceiling is one illustration of a continuing technique. Its date and site cannot stand for the material. Checked the blue panel, winged figure and candelabrum against the ArchaiOptix CC BY-SA 4.0 file. Kept the building and practice tags, exact article and unambiguous title without another alias. No paired card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d24daa2183fdbc505638",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Lepinski describes both interior and exterior use. Checked the sand and progressively finer marble coats in Vitruvius VII.3.5–6. Compared Plaster and Lime. ArchaiOptix’s BY-SA 4.0 close view shows relief and paint at the Villa of Livia. Kept material and practice tags. Neither makes this a particular building.",
+        "issues": []
+      }
+    ]
   },
   "Travertine": {
-    "reviewedOn": "2026-12-26",
-    "digest": "46b89d3e3ab8a1d830d4",
+    "reviewedOn": "2026-12-28",
+    "digest": "348238af36ae8e97314f",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "metadata",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -4321,15 +4341,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the microbial qualification in Słowakiewicz and the conditional velocity reconstruction in Keenan-Jones. Compared Limestone. Removed the false link to the Aniene river produced by the aqueduct name. Albarubescens’s BY-SA 4.0 Acque Albule quarry photograph shows stepped cuts, not the aqueduct deposits. No pin for a stone.",
+    "notes": "Read the National Park Service explanation of the terraces, Słowakiewicz on biofilms and Keenan-Jones on ripple spacing at near-constant viscosity. Kept the qualitative relationship separate from calculations requiring the wetted perimeter. Compared Limestone and retained the dedicated article, material and geology tags and the wording that avoids an Aniene link. Checked that the Yellowstone example no longer links Mammoth Hot Springs to the animal. Verified the Acque Albule quarry faces and pool against Albarubescens’s CC BY-SA 4.0 photograph. A recurring geological process has no single period or location. No paired card or further alias. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "46b89d3e3ab8a1d830d4",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the microbial qualification in Słowakiewicz and the conditional velocity reconstruction in Keenan-Jones. Compared Limestone. Removed the false link to the Aniene river produced by the aqueduct name. Albarubescens’s BY-SA 4.0 Acque Albule quarry photograph shows stepped cuts, not the aqueduct deposits. No pin for a stone.",
+        "issues": []
+      }
+    ]
   },
   "Tuff": {
     "reviewedOn": "2026-12-26",
@@ -7921,10 +7961,10 @@
     ]
   },
   "Toga": {
-    "reviewedOn": "2026-12-26",
-    "digest": "befc2f8cfe96170fa8df",
-    "cardDigest": "e0d4231b3e1295670e73",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "c2cab35140b50937c91a",
+    "cardDigest": "5234efb8f897e28a85ed",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7937,21 +7977,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Smith on arranging the folds, whitening and purple borders alongside Dighton on wool and status. Compared rm-818 and Tunic, avoiding a single reconstructed pattern. Named Marie-Lan Nguyen on the public domain Louvre photograph after checking which arm is uncovered. Retained the plural. No fixed site for a garment.",
+    "notes": "Polybius VI.53 records the dress of men representing ancestors. Compared Paton with Shuckburgh, whose note challenges the detail about censors. Kept only the examples of consuls, praetors and generals. Checked Cartwright on unfastened wool. Grossman and Berg support the period of civic and later ceremonial use. Kept the debated Etruscan derivation separate from an origin date. Compared Tunic, Smith, McManus and Quintilian on the changing folds. Replaced the inaccessible Dighton reconstruction on rm-818 with documented draping and checked the Suetonius extract. Kept the plural, dress tags and dedicated article. Verified Nguyen’s public domain Louvre photograph and MumblerJamie’s BY-SA 2.0 Petworth photograph, including the modern restorations and attributed identity. Neither location represents the garment. Checked the popup, sources, links and illustration on desktop and phone. The 200–101 BCE limits on the card identify the century for sorting without naming a year of invention.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "befc2f8cfe96170fa8df",
+        "cardDigest": "e0d4231b3e1295670e73",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Smith on arranging the folds, whitening and purple borders alongside Dighton on wool and status. Compared rm-818 and Tunic, avoiding a single reconstructed pattern. Named Marie-Lan Nguyen on the public domain Louvre photograph after checking which arm is uncovered. Retained the plural. No fixed site for a garment.",
+        "issues": []
+      }
+    ]
   },
   "Tunic": {
     "reviewedOn": "2026-12-28",

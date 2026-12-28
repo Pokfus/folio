@@ -25046,7 +25046,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_clothing": "Early garment, 3482–3102 BCE",
 "Ancient_Egyptian_furniture": "1st Dynasty beds, c. 3000 – 2890 BCE",
 "Ancient_Egyptian_jewellery": "Badarian beads, c. 4400 – 3900 BCE",
-"Ancient_Egyptian_pottery": "Black-topped ware, c. 4400 – 3300 BCE"
+"Ancient_Egyptian_pottery": "Black-topped ware, c. 4400 – 3300 BCE",
+"Toga": "Civic dress by the 2nd century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
