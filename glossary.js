@@ -19241,7 +19241,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pertinax": "193 CE",
 "Pescennius_Niger": "died 194 CE",
 "Dio_Chrysostom": "c. 40 – c. 120 CE",
-"Forma_Urbis_Romae": "203 – 211 CE",
+"Forma_Urbis_Romae": "Carved from 203 to before 4 February 211 CE",
 "Year_of_the_Five_Emperors": "193 CE",
 "Septimius_Severus": "193 – 211 CE",
 "Battle_of_Lugdunum": "197 CE",
@@ -24974,7 +24974,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dipylon_Gate": "c. 478 BCE – 267 CE",
 "Pompeion": "c. 400–86 BCE",
 "Tomb_of_Nebamun": "c. 1350 BCE",
-"Fabi_(currency)": "Introduced in November 1935",
+"Fabi_(currency)": "Legal tender from 4 November 1935 · replaced on 19 August 1948",
 "HMS_Royal_Oak_(08)": "Sunk on 14 October 1939",
 "Huizi_(currency)": "Government issues from 1160",
 "Raising_the_Flag_on_Iwo_Jima": "23 February 1945",
@@ -25002,7 +25002,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Caligae": "Attested in the 1st century BCE and 1st century CE",
 "Civic_Crown": "Roman Republic and Empire",
 "Curule_seat": "Roman Republic and Empire",
-"Denarius": "Regular issues c. 211 BCE – c. 240 CE"
+"Denarius": "Regular issues c. 211 BCE – c. 240 CE",
+"Galea_(helmet)": "Roman Republic and Empire"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
