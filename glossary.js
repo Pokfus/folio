@@ -21400,7 +21400,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Victory_Stele_of_Naram-Sin": "c. 2254 – 2218 BCE",
 "Gudea_statue_B": "c. 2130 – 2090 BCE",
 "Priest-King_(sculpture)": "c. 2000 BCE",
-"Spring_Fresco": "c. 1600 – 1500 BCE",
+"Spring_Fresco": "Late Cycladic I · painted c. 1600 – 1500 BCE",
 "Lioness_Devouring_a_Boy": "c. 900–700 BCE",
 "Discovery_of_Neptune": "1846",
 "Second_Intermediate_Period_of_Egypt": "c. 1650–1550 BCE",
@@ -25018,7 +25018,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pyxis": "Early Minoan I examples in Crete by c. 2700 BCE or 2650 BCE",
 "Rhyton": "Late Minoan IB examples, c. 1600 – 1500 BCE or 1500 – 1450 BCE",
 "Roman_military_standards": "Republic and Empire · documented by the 2nd century BCE",
-"Scutum_(shield)": "Adoption disputed, c. 400 BCE to early 3rd century BCE"
+"Scutum_(shield)": "Adoption disputed, c. 400 BCE to early 3rd century BCE",
+"Skyphos": "Corinthian examples, 7th–6th centuries BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36661,7 +36662,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sibudu_Cave": ["Sibhudu","Sibhudu Cave"],
 "Sindos": ["Anchialos-Sindos Double Trapeza"],
 "Swan_Point_Archaeological_Site": ["Swan Point"],
-"Trajan's_Market": ["Markets of Trajan","Mercati di Traiano"]
+"Trajan's_Market": ["Markets of Trajan","Mercati di Traiano"],
+"Spring_Fresco": ["Springtime Fresco","Fresco of the Lilies"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

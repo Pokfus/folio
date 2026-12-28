@@ -3829,10 +3829,10 @@
     ]
   },
   "Skyphos": {
-    "reviewedOn": "2026-12-26",
-    "digest": "a83cbe5bd132c6719f6e",
+    "reviewedOn": "2026-12-28",
+    "digest": "30b9f47f9354fca1ccf5",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3845,21 +3845,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Walters pp. 184–85 ties the tapering shape to Herakles. Checked the repeated siren group against Cleveland 1992.368. The Walters miniature shows zigzags instead, so separated the caption and corrected the 3D photograph licence to BY-SA 3.0. Verified links to Heracles and Siren, retained skyphoi and omitted a locator for the cup type.",
+    "notes": "Cartwright confirms the deep bowl and position of the handles. Walters pp. 184–85 distinguishes the form associated with Herakles. Compared the miniature (48.2738, 3.8 cm) with Cleveland 1992.368 (13.1 cm, c. 540 BCE). Used the current museum range for the illustrated Corinthian example over the narrower Commons dating, without treating it as the first skyphos. The ancient cup is public domain. The Commons grant for the photograph of a three-dimensional object is BY-SA 3.0. Checked skyphoi, the Heracles link, Kantharos and the dedicated article. No paired card or map for the vessel type. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a83cbe5bd132c6719f6e",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Walters pp. 184–85 ties the tapering shape to Herakles. Checked the repeated siren group against Cleveland 1992.368. The Walters miniature shows zigzags instead, so separated the caption and corrected the 3D photograph licence to BY-SA 3.0. Verified links to Heracles and Siren, retained skyphoi and omitted a locator for the cup type.",
+        "issues": []
+      }
+    ]
   },
   "Lava": {
     "reviewedOn": "2026-12-28",
@@ -4147,19 +4166,19 @@
     "issues": []
   },
   "Slag": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6be09728ee62f82aac38",
+    "reviewedOn": "2026-12-28",
+    "digest": "693c7082b18f891783dd",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "metadata",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -4168,15 +4187,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Kanth fig. 3 shows copper prills and gas cavities at Kunal. Biernacka reports the limits of trace analysis at Hoeke. Corrected the article title and compared Iron metallurgy. PAS 489595 is a single object of uncertain date in three views. Included Downes and the required PAS and Trustees attribution, BY-SA 4.0. No map for a residue.",
+    "notes": "Read Kanth fig. 3, Biernacka’s methods and conclusions and the USGS blast furnace account. PMC HTML served a browser check, so verified both articles in the PMC open archive and linked the full PDFs. Kunal shows no evidence of slag recycling. Hoeke lacks primary ore samples for comparison. Checked Smelting, Iron metallurgy, the metalworking article and the inbound uses. No single date or map. The PAS page returned 403. Commons reproduces the description, coordinates, photographer and verified BY-SA 4.0 grant for 489595. Confirmed the same fragment from three angles and retained uncertainty and the required attribution. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6be09728ee62f82aac38",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Kanth fig. 3 shows copper prills and gas cavities at Kunal. Biernacka reports the limits of trace analysis at Hoeke. Corrected the article title and compared Iron metallurgy. PAS 489595 is a single object of uncertain date in three views. Included Downes and the required PAS and Trustees attribution, BY-SA 4.0. No map for a residue.",
+        "issues": []
+      }
+    ]
   },
   "Stele": {
     "reviewedOn": "2026-12-26",
@@ -5418,68 +5457,108 @@
     ]
   },
   "Spring_Fresco": {
-    "reviewedOn": "2026-12-26",
-    "digest": "21298efa1ece9028be1f",
-    "cardDigest": "f72e7961306f93905b42",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "db7a8eae31a55f18dcb7",
+    "cardDigest": "8b3f674f43329f6c65ba",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
-    "wiki": "na",
+    "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Confirmed the museum inventory, date, D2 ground floor, undecorated door wall and seven swallows with Pliatsika. Rutter independently lists the room and alternate name. Compared art-058 and chose Jebulon’s CC0 view of the three joined walls. The article title returned 404. Removed the false river delta link. The museum installation is distinct from the Akrotiri settlement and no window was added.",
+    "notes": "Followed Pliatsika’s catalogue date for AKP 1977.29, retaining the century on art-058. Distinguished the phase around 1600 BCE, the later estimate in The Art Wolf and the differing eruption models in Manning and Pearson. Checked the 250 × 260 cm central wall, narrower sides, door, birds and added Rutter’s alternate names. Avoided assigning sex or a subspecies to stylised swallows. Removed the unavailable Odysseus link. The official inventory takes precedence over the inconsistent Commons number. Jebulon released this museum view under CC0. Checked Akrotiri, Thera and Fresco. No dedicated article or separate settlement map for a painting. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "21298efa1ece9028be1f",
+        "cardDigest": "f72e7961306f93905b42",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Confirmed the museum inventory, date, D2 ground floor, undecorated door wall and seven swallows with Pliatsika. Rutter independently lists the room and alternate name. Compared art-058 and chose Jebulon’s CC0 view of the three joined walls. The article title returned 404. Removed the false river delta link. The museum installation is distinct from the Akrotiri settlement and no window was added.",
+        "issues": []
+      }
+    ]
   },
   "Siphnian_Treasury_frieze": {
-    "reviewedOn": "2026-12-26",
-    "digest": "481dc25ceb40bb5da0e0",
-    "cardDigest": "0fe85f0e9d1fd873434d",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "646563ada9dd5992a828",
+    "cardDigest": "4efac731a0b55f6d4320",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
-    "wiki": "na",
+    "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Delphi’s account confirms the north Gigantomachy and eastern Trojan scene and treats the west subject as tentative. Checked the funding against Herodotus 3.57, art-091 and the separate treasury entry. Zde’s BY-SA relief shows the northern battle with the lion. Verified that the Judgement opens the myth and not the French capital. The treasury article contains sections for individual sides but has a broader subject. No duplicate tile or building window on this sculptural element.",
+    "notes": "Compared Delphi, Cambridge cast 71 and Yıldırımtürk and Kortanoğlu pp. 210–13 with gr-344 and the building entry. Kept the conventional c. 530–525 BCE, consistent with the cast catalogue’s c. 525 BCE. Boardman disputes the much later proposal. Read Herodotus and Pausanias separately. Gardner’s Euphorbus conflicts with the later study on the missing name and possible Sarpedon. Explained this on art-091. Odysseus did not respond, so replaced its two references and removed the uncorroborated total surviving length and Endoios claim. Cambridge gives three dimensions, not a sum of surviving slabs. Confirmed the relief in Zde’s CC BY-SA 4.0 museum photograph. Kept the sculptural object distinct from the treasury, its broader article and its map. Checked the myth link and Siphnian frieze alias. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "481dc25ceb40bb5da0e0",
+        "cardDigest": "0fe85f0e9d1fd873434d",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Delphi’s account confirms the north Gigantomachy and eastern Trojan scene and treats the west subject as tentative. Checked the funding against Herodotus 3.57, art-091 and the separate treasury entry. Zde’s BY-SA relief shows the northern battle with the lion. Verified that the Judgement opens the myth and not the French capital. The treasury article contains sections for individual sides but has a broader subject. No duplicate tile or building window on this sculptural element.",
+        "issues": []
+      }
+    ]
   },
   "Raising_the_Flag_on_Iwo_Jima": {
     "reviewedOn": "2026-12-28",
