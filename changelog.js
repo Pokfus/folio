@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2365", released: "2026-12-28T11:22Z" };
+window.FOLIO_VERSION = { v: "1.2366", released: "2026-12-28T11:33Z" };
 
 window.CHANGELOG = [
   {
@@ -59,7 +59,9 @@ window.CHANGELOG = [
       "Multiple-choice answers now use plain buttons without letter labels, and you can still press A to D to answer.",
       "You can always reveal a card without typing or choosing an answer.",
       "Open the memory curve on <b>About Folio</b> full screen, then tap the × at the top right to close it.",
-      "Revised 71 <b>Glossary</b> entries with 46 clearer dates and periods, new sources, illustrations and photo credits.",
+      "Revised 75 <b>Glossary</b> entries with 47 clearer dates and periods, new sources, illustrations and photo credits.",
+      "The <b>Ancient Rome</b> card on heavy bronze now maps the mint to Rome and explains the two dots on a sextans.",
+      "The <b>Japan</b> card on Ainu bark cloth now shows the weave and dates the recognition of Nibutani attus.",
       "Revised the <b>Biology</b> cards on ATP synthase and the active site and added a NASA mosaic of Vesta.",
       "Find the <i>Spring Fresco</i> under two more names, <i>Springtime Fresco</i> and <i>Fresco of the Lilies</i>.",
       "The Iwo Jima card now identifies all six flag raisers as Marines and shows the exchange of flags from a second angle.",

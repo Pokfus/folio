@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T16:33Z",
+ "generated": "2026-12-28T11:27Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10617,
-  "redirect-broader": 958,
-  "redirect-variant": 558,
-  "section-redirect": 204,
-  "none": 1190,
-  "disambig-resolved": 110,
-  "disambiguation": 119,
+  "ok": 10639,
+  "redirect-broader": 939,
+  "redirect-variant": 549,
+  "section-redirect": 199,
+  "none": 1207,
+  "disambig-resolved": 109,
+  "disambiguation": 113,
   "list-page": 5,
   "undefined": 2,
-  "search-match": 11,
-  "no-article": 7,
+  "search-match": 10,
+  "no-article": 9,
   "exact": 1
  },
  "cards": {
@@ -17247,19 +17247,11 @@
   },
   "bio-072": {
    "answer": "ATP",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "ATP",
-   "suggestions": [
-    "ATP Tour",
-    "ATP Recordings",
-    "ATP (treaty)",
-    "ATP architects engineers",
-    "ATP Oil and Gas",
-    "British Aerospace ATP"
-   ]
+   "title": "Adenosine triphosphate",
+   "url": "https://en.wikipedia.org/wiki/Adenosine_triphosphate",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "bio-073": {
    "answer": "biuret test",
@@ -104887,10 +104879,10 @@
   },
   "jp-891": {
    "answer": "Attus",
-   "title": null,
-   "url": null,
+   "title": "Ainu bark cloth",
+   "url": "https://en.wikipedia.org/wiki/Ainu_bark_cloth",
    "via": "manual",
-   "status": "none",
+   "status": "ok",
    "manual": true
   },
   "jp-892": {

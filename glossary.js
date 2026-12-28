@@ -25020,7 +25020,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Roman_military_standards": "Republic and Empire · documented by the 2nd century BCE",
 "Scutum_(shield)": "Adoption disputed, c. 400 BCE to early 3rd century BCE",
 "Skyphos": "Corinthian examples, 7th–6th centuries BCE",
-"4_Vesta": "Discovered 29 March 1807"
+"4_Vesta": "Discovered 29 March 1807",
+"Aes_grave": "First cast c. 280–264 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
