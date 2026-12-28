@@ -15,7 +15,7 @@
  * is a script and not a `wc -w`.
  */
 "use strict";
-const { sentences, MAX } = require("./gloss-prose.js");
+const { sentences, MIN, MAX } = require("./gloss-prose.js");
 
 const LO = 100, HI = 120;
 function lengthIssue(n) {
@@ -83,10 +83,11 @@ const over = rows.filter((r) => lengthIssue(r.n) === "long");
 const at = rows.length - under.length - over.length;
 
 const excess = rows.filter(r => r.sentences > MAX);
+const brief = rows.filter(r => r.sentences < MIN);
 if (args.includes("--sentences")) {
-  for (const r of excess) console.log(r.sentences, r.k);
-  console.log(excess.length + " over " + MAX + " sentences");
-  process.exit(excess.length ? 1 : 0);
+  for (const r of brief.concat(excess)) console.log(r.sentences, r.k);
+  console.log(brief.length + " below " + MIN + ", " + excess.length + " over " + MAX + " sentences");
+  process.exit(brief.length || excess.length ? 1 : 0);
 }
 if (only === "over" || only === "under" || only === "list") {
   const list = only === "over" ? over.slice().reverse() : only === "under" ? under : rows;
@@ -101,6 +102,7 @@ if (tagArg) console.log("scope: first tag = " + tagArg);
 console.log("");
 console.log("  terms      " + rows.length);
 console.log("  at the bar " + at + "   (" + (rows.length ? Math.round((at / rows.length) * 100) : 0) + "%)");
+console.log("  below " + MIN + " sentences " + brief.length);
 console.log("  over " + MAX + " sentences " + excess.length);
 console.log("  under      " + under.length);
 console.log("  over       " + over.length);

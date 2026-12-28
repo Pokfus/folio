@@ -36,7 +36,7 @@ const APP_SRC = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
 // PER CARD since Sep 2026: tiered by difficulty (1 → 9 … 5 → 5), SRC_TARGET the floor — see src-target.js
 const { SRC_TARGET, srcTargetFor } = require("./src-target.js");
 // the same, for a glossary term — a lower bar, for the reason given beside the constant in app.js
-const GLOSS_TARGET = (() => { const m = /const GLOSS_SRC_TARGET = (\d+);/.exec(APP_SRC); return m ? +m[1] : 2; })();
+const { MIN_SOURCES: GLOSS_TARGET } = require("./gloss-prose");
 // Every citation carries a link, so a reader can check the claim and follow it further — which also means
 // only publicly reachable scholarship is citable, and that a cited page number can always be verified.
 const SRC_URL = /https?:\/\/[^\s<>"']+/;
