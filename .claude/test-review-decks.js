@@ -329,6 +329,101 @@ const SETTINGS = {
     await page.close();
   }
 
+  /* Answer mode follows the individual card, including in sessions started outside a deck.
+     Seed only once so reloads also check that the Home controls persist. */
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    page.on("pageerror", (e) => errs.push(e.message));
+    await page.addInitScript((settings) => {
+      if (!localStorage.getItem("folio_v1")) localStorage.setItem("folio_v1", JSON.stringify({
+        cards: {}, active: ["col-8", "wh-origins", "wh-evolution", "psych", "geo-world", "phil"],
+        settings: { ...settings, attemptFirst: true, animations: false }
+      }));
+      localStorage.setItem("folio_tour_v1", "1");
+    }, SETTINGS);
+    await page.goto(base + "#home");
+    const hold = async (id) => {
+      await page.locator('[data-review="' + id + '"]').first().dispatchEvent("contextmenu");
+      await page.waitForSelector(".deck-menu");
+    };
+    const study = async (id) => {
+      await page.evaluate((id) => {
+        const scope = { type: "ids", ids: [id] };
+        sessionStorage.setItem("folio_study_v1", JSON.stringify({ scope, queue: [id], id, qi: 0, rev: false, studied: 0 }));
+        location.hash = "#study";
+      }, id);
+      await page.waitForSelector(".study-card");
+    };
+    const home = async () => { await page.click("#exit"); await page.waitForSelector(".active-deck"); };
+    const mode = page.locator('.deck-menu [data-act="answer"]');
+    const options = page.locator(".study-choices .opt");
+    await study("wh-001");
+    const terms = () => options.locator("span:last-child").allTextContents();
+    const initial = await terms();
+    check("History offers four distinct answers in place of the input",
+      new Set(initial).size === 4 && initial.includes("Prehistory") && !await page.$(".blank-input"), JSON.stringify(initial));
+    await page.reload();
+    await options.first().waitFor();
+    check("a reload preserves the order of the choices", JSON.stringify(await terms()) === JSON.stringify(initial));
+    await page.keyboard.press("Space");
+    check("Answer before revealing waits for a choice", !await page.$("#reveal.show") && !!await page.$("#dunno-btn"));
+    await options.filter({ hasNotText: "Prehistory" }).first().click();
+    await page.waitForSelector("#reveal.show");
+    check("a miss marks both options, fills the blank and leaves grading to the reader",
+      await page.locator(".opt.wrong:disabled").count() === 1 && await page.locator(".opt.correct:disabled").count() === 1 &&
+      await page.locator(".question .blank-graded").textContent() === "Prehistory" && !!await page.$(".grade.again.grade-suggest") &&
+      await page.evaluate(() => !JSON.parse(localStorage.folio_v1).cards["wh-001"]));
+    await page.reload();
+    await page.waitForSelector("#reveal.show");
+    check("a reload keeps the marked answer", await page.locator(".opt.wrong").count() === 1);
+    await home();
+    await study("ps-001");
+    const correct = (await terms()).indexOf("Psychology");
+    check("Science offers four answers", correct >= 0 && await options.count() === 4);
+    await page.keyboard.press("abcd"[correct]);
+    await page.waitForSelector("#reveal.show");
+    check("the matching letter answers without grading", !!await page.$(".opt.correct") && !await page.$(".opt.wrong"));
+    await home();
+    await study("gw-001");
+    check("Geography keeps the map and offers choices", !!await page.$(".map-card") && await options.count() === 4);
+    await page.click("#dunno-btn");
+    await page.waitForSelector(".grade.again.grade-suggest");
+    await home();
+    // Keep this check about the four flag choices, independent of the image host.
+    await page.route(/wikimedia\.org/, (r) => r.fulfill({ path: path.join(ROOT, "icon.svg") }));
+    await study("fd-001");
+    check("a reverse flag card offers four flags without a drawing pad",
+      await options.locator("img").count() === 4 && !await page.$(".draw-pad") && !/draw/i.test(await page.locator(".question").textContent()));
+    await options.first().click();
+    await page.waitForSelector("#reveal.show");
+    await page.click(".study-choices .correct");
+    await page.waitForSelector(".img-viewer .iv-credit");
+    check("the revealed flag opens with its credit", /India/.test(await page.locator(".iv-credit").textContent()));
+    await page.keyboard.press("Escape");
+    await home();
+    await study("phi-001");
+    check("Philosophy keeps its input", !!await page.$(".blank-input") && !await options.count());
+    await home();
+    await hold("phil");
+    check("a collection outside the three sections has no answer switch", !await mode.count());
+    await page.keyboard.press("Escape");
+    await hold("col-8");
+    check("collections default to Multiple choice", await mode.locator(".dm-cyval").textContent() === "Multiple choice");
+    await mode.dispatchEvent("click");
+    check("switching to Write leaves the menu open", await mode.locator(".dm-cyval").textContent() === "Write");
+    await page.reload();
+    await study("wh-001");
+    check("Write persists and reaches the collection's nested cards", !!await page.$(".blank-input") && !await options.count());
+    await home();
+    await hold("wh-evolution");
+    check("a deck shows where its mode comes from", /World History/.test(await mode.locator(".dm-inherit").textContent()));
+    await mode.dispatchEvent("click");
+    await page.reload();
+    await study("wh-001");
+    check("a deck can override its collection", await options.count() === 4 && !await page.$(".blank-input"));
+    await page.close();
+  }
+
   /* ================= 4. the row's options sheet ================= */
   {
     const page = await newPage(seeded);
@@ -357,7 +452,7 @@ const SETTINGS = {
        ANSWER BEFORE REVEALING, RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),   // Export for Anki joined it in Nov 2026 (ankiExportEntry; 2026-12-22)
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are

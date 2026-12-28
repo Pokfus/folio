@@ -240,6 +240,7 @@ const server = http.createServer((req, res) => {
   await ctx.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
   const id = draws[0].id;
   await ctx.addInitScript((cid) => {
+    localStorage.setItem("folio_v1", JSON.stringify({ deckOpts: { "flags-draw": { answerMode: "write" } } }));
     localStorage.setItem("folio_tour_v1", "1");
     localStorage.setItem("folio_marker_tour_v1", "1");
     sessionStorage.setItem("folio_study_v1", JSON.stringify({ scope: { type: "card", id: cid }, queue: [cid], id: cid, qi: 0, rev: false, studied: 0 }));

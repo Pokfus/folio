@@ -165,6 +165,7 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     labels: [...document.querySelectorAll('[data-apanel="stats"] .section-label')].map((l) => l.textContent.trim()).join("|"),
   }));
   check("Statistics shows its panel and draws it", t1.shown === "stats" && t1.sel === "true" && t1.heat, JSON.stringify(t1));
+  check("the empty showcase stays visible on Statistics", await page.locator("#showcase [data-arslot]:visible").count() === 4);
   check("…with Progress by deck and Suspended cards folded shut, each under one name", /^Progress by deck \(\d+\):false\|Suspended cards \(\d+\):false$/.test(t1.folds) && !/progress by deck|suspended/i.test(t1.labels), JSON.stringify(t1));
   // …and the glossary meter is a link on your OWN record
   check("the glossary meter links to the discovered list", await page.evaluate(() => !!document.querySelector('[data-exgo="glossary"]')));
@@ -210,6 +211,7 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     const s = JSON.parse(localStorage.getItem("folio_v1"));
     const ids = (window.ARTEFACTS || []).slice(0, 2).map((a) => a.id);
     s.artefacts = {}; ids.forEach((id, i) => { s.artefacts[id] = Date.now() - i * 1000; });
+    s.showcase = ids.slice(0, 1);
     localStorage.setItem("folio_v1", JSON.stringify(s));
     return ids;
   });
@@ -220,6 +222,22 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
      is read off the title; asserting it in the text would be pinning the label the button no longer has. */
   const all = (await page.evaluate(() => { const b = document.querySelector("#showcase [data-arall]"); return b && { text: b.textContent.trim(), title: b.getAttribute("title") || "" }; })) || {};
   check("…and a collection of two carries one", /\b2 artefacts\b/.test(all.title || ""), JSON.stringify(all) + " (" + owned.join(", ") + ")");
+  for (const width of [320, 390, 1440]) {
+    await page.setViewportSize({ width, height: 950 });
+    const row = await page.evaluate(() => {
+      const slots = [...document.querySelectorAll(".ph-stats + #showcase .ar-tile")];
+      return !!document.querySelector("#showcase + .acct-tabs") && slots.length === 4 &&
+        slots.every((s) => s.offsetWidth && s.offsetTop === slots[0].offsetTop && s.scrollWidth <= s.clientWidth + 1);
+    });
+    check("four showcase slots fit between the figures and the tabs at " + width + "px", row);
+  }
+  await page.locator("#showcase [data-artefact]").click();
+  const pin = page.locator("#arPin");
+  await pin.click();
+  check("removing an artefact restores Display on profile", await pin.textContent() === "Display on profile" && await page.locator("#showcase [data-arslot]").count() === 4);
+  await pin.click();
+  check("displaying it again fills a slot", await pin.textContent() === "Remove from profile" && await page.locator("#showcase [data-artefact]").count() === 1);
+  await page.locator(".artefact-pop .ar-close").click();
   await page.evaluate(() => document.querySelector("#showcase [data-arall]").click());
   await page.waitForTimeout(400);
   /* IT ROUTES NOW RATHER THAN RAISING AN OVERLAY (Aug 2026, on request: "the Reliquary should be its own
@@ -236,6 +254,9 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
   }));
   check("…which goes to the Reliquary's own page", coll.hash === "#reliquary" && coll.tiles === 2, JSON.stringify(coll));
   check("…headed as such, with no overlay left over it", /reliquary/i.test(coll.head) && !coll.overlay, JSON.stringify(coll));
+  await page.locator('#rqGrid [data-artefact="' + owned[1] + '"]').click();
+  check("an undisplayed artefact offers Display on profile", await pin.textContent() === "Display on profile");
+  await page.locator(".artefact-pop .ar-close").click();
   await page.evaluate(() => { location.hash = "account"; });
   await page.waitForTimeout(600);
   check("…and going back leaves nothing behind", await page.evaluate(() => !document.querySelector(".ar-collwin") && !!document.querySelector("#showcase")));

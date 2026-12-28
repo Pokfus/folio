@@ -8842,7 +8842,7 @@
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
-  const DECK_OPT_INHERIT = ["order", "random", "autoSpeak", "burySiblings", "pairNew"];   // "variety" left with question variety, 2026-12-11
+  const DECK_OPT_INHERIT = ["order", "random", "answerMode", "autoSpeak", "burySiblings", "pairNew"];
   function entryChain(id) {
     const out = [], seen = new Set();
     const push = (e) => { if (e && typeof e === "string" && !seen.has(e)) { seen.add(e); out.push(e); } };
@@ -8912,6 +8912,13 @@
      `S.settings.reviewRandom` survives as the REVIEW's own stored value — it is what an older build reads,
      and `setDeckOrderMode` keeps it in step. */
   function deckRandom(id) { return deckOrderMode(id) === "random"; }
+  // Only entries in these subject trees offer a choice of answer formats. In particular,
+  // sectionOf defaults to History, so never ask it about a language, a group or the review.
+  function deckAnswerMode(id) {
+    const root = rootCollectionOf(NODE_BY_ID[id]);
+    if (!root || !["History", "Geography", "Science"].includes(sectionOf(root.id))) return null;
+    return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
+  }
   /* ANSWER BEFORE REVEALING (Sep 2026) — a POLICY, so it cascades from a collection to its subdecks and
      directions, with a global default in Settings behind it.
      THE FINDING IT ACTS ON is that retrieval EFFORT is the whole mechanism of the testing effect: a
@@ -25490,6 +25497,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const order = deckOrderMode(id);
     // shown only where something in this entry can actually speak — see entryHasSpeech
     const canSpeak = entryHasSpeech(id), autoSpeak = deckAutoSpeak(id);
+    const mode = deckAnswerMode(id);
+    const modeLabel = { choice: "Multiple choice", write: "Write" };
+    const modeNote = { choice: "Switch to Write", write: "Switch to multiple choice" };
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
        sit at the right of the row in the review list, where it competed with the deck's name for a 390px
        line; the bar stays there and says the same thing at a glance, and the count is here, where a reader
@@ -25519,6 +25529,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (total ? '<span class="dm-studied">' + studied + "/" + total + " studied</span>" : "") + "</div>" +
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
+      (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
       /* ANSWER BEFORE REVEALING and RECALL IN FULL stood here as per-entry switches from Sep 2026 until Oct
@@ -25652,6 +25663,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         };
         cyEl.addEventListener("click", step);
       }
+      const answerRow = ov.querySelector('.dm-cycle[data-act="answer"]');
+      if (answerRow) answerRow.addEventListener("click", () => {
+        const next = deckAnswerMode(id) === "write" ? "choice" : "write";
+        setDeckLimits(id, { answerMode: next });
+        answerRow.querySelector(".dm-cyval").textContent = modeLabel[next];
+        answerRow.querySelector("small").textContent = modeNote[next];
+        markOwn(answerRow);
+      });
       ov.querySelectorAll(".dm-switch").forEach((rowEl) => {
         const sw = rowEl.querySelector(".switch"), note = rowEl.querySelector("small");
         const flip = () => {
@@ -27113,8 +27132,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "Your first card",
       /* The button says "Reveal answer" and the undiscovered-term mark is BLUE: a walkthrough naming a
          control by a label the page has not got is worse than one that names no control at all. */
-      body: "A card asks for one missing name, date or term. Think of the answer, or type it into the blank, " +
-        "then press <b>Reveal answer</b>. The space bar does the same.<p>Behind the answer sits a page of " +
+      body: "Choose an answer to see how you did. In <b>Write</b> mode, fill in the blank and press " +
+        "<b>Reveal answer</b>.<p>Behind the answer sits a page of " +
         "background and the sources it rests on. Terms in <b class=\"tour-newterm\">blue</b> are glossary " +
         "entries you have not opened yet; a tap defines them, and ones you have read turn <b class=\"tour-seenterm\">purple</b>.</p>",
       target: [".cardwrap", ".study-card"],
@@ -31382,8 +31401,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<button type="button" class="btn gn-go" data-guestgo>Sign in or create an account</button></div>';
   }
   document.addEventListener("click", (e) => { if (e.target && e.target.closest && e.target.closest("[data-guestgo]")) route("account"); });
+  function gamesProgressHTML() {
+    const finished = gamesPlayedTodayCount(S), locked = finished < DAILY_GAMES.length;
+    const ready = playChestReady();
+    const note = locked ? "Finish all for a chest" : ready ? "Daily chest earned" : "Daily chest claimed";
+    const label = locked ? "Locked until you finish all daily games" : ready ? "Open daily chest" : "Daily chest claimed";
+    return `<span class="games-count">
+      <span>${finished} of ${DAILY_GAMES.length} finished · ${note}</span>
+      <button type="button" class="sweep-chest${locked ? "" : ready ? " ready" : " claimed"}" id="gamesChest"
+        title="${label}" aria-label="${label}"${ready ? "" : " disabled"}>${chestSVG()}${locked ? LOCK_SVG : ""}</button>
+    </span>`;
+  }
   function chestBannerHTML() {
-    // Spark offers the daily games reward here. It enters the balance only on a press.
+    // The banner and the icon beside Daily games share one reward. It enters the balance only on a press.
     const n = bannerChestCount() + (playChestReady() ? 1 : 0);
     if (!n) return "";
     return '<div class="chest-banner" id="chestBanner">' +
@@ -31526,12 +31556,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id, afterClose)); return; }
     closeArtefactWin();
     const own = ownsArtefact(id);
+    const pinLabel = (on) => on ? "Remove from profile" : "Display on profile";
     const ov = document.createElement("div");
     ov.className = "artefact-pop";
     ov.innerHTML = artefactPlateHTML(a, {
       close: true,
       attrs: ' role="dialog" aria-modal="true" aria-label="' + esc(a.name) + '"',
-      pin: own ? (inShowcase(id) ? "Remove from profile" : "Show on profile") : "",
+      pin: own ? pinLabel(inShowcase(id)) : "",
     });
     document.body.appendChild(ov);
     wireArtefactPlate(ov, a);
@@ -31548,7 +31579,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (pin) pin.addEventListener("click", () => {
       if (!toggleShowcase(id)) { toast("Your profile holds " + SHOWCASE_MAX + " artefacts — remove one first."); return; }
       const on = inShowcase(id);
-      pin.textContent = on ? "Remove from profile" : "Show on profile";
+      pin.textContent = pinLabel(on);
       toast(on ? "Pinned to your profile" : "Removed from your profile");
       refreshReliquary();
     });
@@ -31621,13 +31652,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (sc) { sc.innerHTML = showcaseHTML(S, true); wireReliquary(sc, S, true); }
   }
   function wireChestBanner(host) {
-    const b = host && host.querySelector("#cbOpen");
-    if (b) b.addEventListener("click", () => {
+    host?.querySelectorAll("#cbOpen, #gamesChest.ready").forEach((b) => b.addEventListener("click", () => {
       if (claimPlayChest()) {
         renderInPlace();
         openChestPop({ src: "play" });
-      } else openChestPop();
-    });
+      } else if (b.id === "cbOpen") openChestPop();
+    }));
   }
   /* one delegated listener per rendered container — the tiles are rebuilt whenever a pin changes.
      `prog` and `own` are what the "See all" button opens the collection FOR: a friend's showcase must
@@ -34529,7 +34559,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // The embossed edge uses a darker shade of each scene's lower fifth,
   // averaged across the phone, tablet and desktop artwork.
   const SPARK_STUDY_EDGES = new Map([
-    ["col-8", "#05576C"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
+    ["col-8", "#6D2D29"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
     ["col-40", "#5B1129"], ["ww2", "#064752"], ["col-41", "#054D7A"],
     ["col-42", "#658A9E"], ["china", "#00423C"], ["japan", "#161245"],
     ["korea", "#044C60"], ["col-43", "#662046"], ["france", "#468227"],
@@ -34670,9 +34700,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const guest = guestNow();
     const icon = (path) => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
       stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+    // The introductory example asks about the Nile. Give it three other rivers from World Geography.
+    const rivers = shuffle(["Nile", "Danube", "Ganges", "Euphrates"]);
     const question = `<strong class="welcome-label">Try your first flashcard</strong><h2>Which river gave ancient Egypt the rich soil it needed for farming?</h2>
-      <p>Answer in your head, then reveal the answer.</p>
-      <button class="welcome-action" type="button" data-demo="show">${icon("M2 7H14Q16 7 16 9V19Q16 21 14 21H4Q2 21 2 19ZM10 3H17Q21 3 21 7V12M18 10L21 13 24 10")} Show answer</button>`;
+      <div class="welcome-grades welcome-options">${rivers.map((river) =>
+        `<button type="button" data-demo="show" data-river="${river}">${river}</button>`).join("")}</div>`;
     root.innerHTML = `
       <div class="welcome-phone welcome-wrap">${homeBrandHTML()}
         ${guest ? '<span>No account needed</span>' : ""}
@@ -34767,7 +34799,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (action === "reset") {
         demo.innerHTML = question;
       } else if (action === "show") {
-        demo.innerHTML = `<h2 class="welcome-answer">The Nile</h2><p>Its floods left rich silt on the fields.</p>
+        const correct = button.dataset.river === "Nile";
+        demo.innerHTML = `<h2 class="welcome-answer">${correct ? "Correct!" : "Not quite."} It’s the Nile.</h2><p>Its floods left rich silt on the fields.</p>
           ${practiceRatings()}
           <small>In daily study, your rating sets the next review. This is just practice.</small>`;
       } else {
@@ -35840,7 +35873,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const chestSlot = `<div id="chestSlot">${chestBannerHTML()}</div>`;
     const gamesSection = `<section class="games-sec">
       <div class="games-top"><h2 class="games-head" tabindex="-1">Daily games</h2>
-        <span class="games-count">${gamesPlayedTodayCount(S)} of ${DAILY_GAMES.length} finished · ${allGamesPlayedToday(S) ? "Daily chest earned" : "Finish all for a chest"}</span>
+        ${gamesProgressHTML()}
       </div>
       ${gameGrid}
       ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
@@ -36743,13 +36776,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ensureCardExtra(ids).then(() => { if (root.isConnected && current.name === "sample") draw(); });
         return;
       }
-      const c = cardLocalized(cardById(id));
+      const { c, choices, front } = studyPrompt(cardLocalized(cardById(id)), node, hashStr(ids.join("/") + "/" + i));
       root.innerHTML = `
         <div class="page-head"><span class="eyebrow">${esc(title)} · Preview</span><h1 tabindex="-1">Card ${i + 1} of ${ids.length}</h1>
-          <p>Answer in your head, then reveal the answer. Preview ratings won’t change your progress.</p></div>
+          <p>${choices ? "Choose an answer." : "Answer in your head, then reveal the answer."} Preview ratings won’t change your progress.</p></div>
         <div class="study-card cardpg-card">
           <span class="label">Question${ttsPlayHTML("question", true, c)}</span>
-          <div class="question">${cardFrontHTML(c) || ""}</div>
+          ${front}
           <div id="smpBack"></div>
         </div>
         <div class="smp-acts">
@@ -36768,9 +36801,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          it away, so `cardMapReveal` waits for `show()` exactly as the study page's does. */
       mountCardMaps(root);
       wireTTS(root, c);   // the Question button; the Answer and Background ones are wired by mountCardBack in show()
-      const show = () => {
+      const show = (picked) => {
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
+        if (choices) revealStudyChoices(root, c, choices, picked);
         inner.innerHTML = buildBack(c);
         // Keep the answer itself in view. The complete, wired back remains
         // available on request, without changing the learner’s fold preferences.
@@ -36805,7 +36839,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const overlap = ratings.getBoundingClientRect().bottom + 8 - panel.getBoundingClientRect().top;
         if (overlap > 0) window.scrollBy({ top: overlap, behavior: "instant" });
       };
-      root.querySelector("#smpShow").addEventListener("click", show);
+      root.querySelector("#smpShow").addEventListener("click", () => show());
+      if (choices) wireStudyChoices(root, choices, show);
+      attachKeys((e) => {
+        if (choices && root.querySelector("#smpShow") && !overlayOpen()) studyChoiceKey(root, e);
+      });
       const move = (step) => {
         i += step;
         if (i < ids.length) draw();
@@ -44971,6 +45009,99 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (b) b.addEventListener("click", () => route("settings"));
   };
 
+  // Deal from the card's collection, including map and flag questions and all difficulties.
+  // Prefer close matches from its own deck, but let small decks borrow from their neighbours.
+  function studyChoices(card, scopeNode, seed) {
+    if (isCommunityCard(card.id)) return null;
+    const leaves = cardLeaves(card.id);
+    const leaf = (scopeNode && leaves.length > 1 && leaves.find((n) => entryChain(n.id).includes(scopeNode.id))) || leaves[0];
+    if (!leaf || deckAnswerMode(leaf.id) !== "choice") return null;
+    const rng = mulberry32(seed);
+    const local = new Set(leaf.cardIds);
+    const flags = !!cardDrawSpec(card);
+    const ranked = seededShuffle(subtreeCardIds(rootCollectionOf(leaf)), rng)
+      .map((id) => CARD_BY_ID[id])
+      .filter((c) => c && c.id !== card.id && c.answer && !!c.drawCard === flags)
+      .map((c) => ({ c, score: cardKinship(card, c) + (local.has(c.id) ? 2 : 0) }))
+      .sort((a, b) => b.score - a.score);
+    const options = [card];
+    const key = (c) => flags ? cardDrawSpec(c)?.src : normAnswer(spellText(c.answer, spellSystem() === "en-US"));
+    const seen = new Set([key(card), cardAnswerNorm(card)]);
+    for (const { c } of ranked) {
+      const option = cardLocalized(c);
+      const label = key(option), term = cardAnswerNorm(option);
+      if (!label || seen.has(label) || seen.has(term)) continue;
+      options.push(option);
+      seen.add(label);
+      seen.add(term);
+      if (options.length === 4) break;
+    }
+    return options.length > 1 ? seededShuffle(options, rng) : null;
+  }
+
+  const STUDY_CHOICE_KEYS = "ABCD";
+  function studyPrompt(card, scopeNode, seed) {
+    const choices = studyChoices(card, scopeNode, seed);
+    const flags = choices && !!cardDrawSpec(card);
+    const c = flags ? Object.assign({}, card, { question: "Which flag belongs to " + esc(card.answer) + "?" }) : card;
+    const front = '<div class="question">' + (flags ? c.question : cardFrontHTML(c)) + '</div>' +
+      (choices ? studyChoicesHTML(choices, flags) : "");
+    return { c, choices, front };
+  }
+
+  function studyChoicesHTML(options, flags) {
+    return '<div class="opts study-choices' + (flags ? " flag-choices" : "") + '" role="group" aria-label="Choose an answer">' +
+      options.map((c, i) => {
+        const flag = flags && cardDrawSpec(c);
+        const label = stripHtml(c.answer);
+        const content = flag ? '<img src="' + esc(flag.src) + '" alt="' + esc(flag.alt) + '" draggable="false">'
+          : '<span>' + esc(/^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
+        return '<button type="button" class="opt"><span class="key">' + STUDY_CHOICE_KEYS[i] + '</span>' + content + '</button>';
+      }).join("") + '</div><span class="vh choice-feedback" role="status"></span>';
+  }
+
+  function studyChoiceKey(root, e) {
+    if (e.ctrlKey || e.metaKey || e.altKey || !/^[a-d]$/i.test(e.key) ||
+        document.activeElement?.matches("input, textarea, select, [contenteditable=true]")) return;
+    e.preventDefault();
+    root.querySelectorAll(".study-choices .opt")[STUDY_CHOICE_KEYS.indexOf(e.key.toUpperCase())]?.click();
+  }
+
+  function wireStudyChoices(root, options, choose) {
+    // Authored descriptions still distinguish the four flags if their images are unavailable.
+    root.querySelectorAll(".flag-choices img").forEach((img) => {
+      img.addEventListener("error", () => img.replaceWith(img.alt), { once: true });
+    });
+    root.querySelectorAll(".study-choices .opt").forEach((button, i) => {
+      button.onclick = () => choose(options[i].id, button);
+    });
+  }
+
+  function revealStudyChoices(root, card, options, picked) {
+    const answer = spellText(stripHtml(card.answer), spellSystem() === "en-US");
+    root.querySelectorAll(".question .blank").forEach((blank) => {
+      blank.className = "blank-graded choice-answer";
+      blank.textContent = answer;
+    });
+    const correct = options.findIndex((c) => c.id === card.id);
+    root.querySelectorAll(".study-choices .opt").forEach((button, i) => {
+      // Only after reveal can a flag open in the viewer, where its credit can give away the country.
+      const flag = cardDrawSpec(options[i]);
+      if (flag && button.querySelector("img")) {
+        button.title = "Enlarge the flag of " + options[i].answer;
+        button.onclick = () => openImageViewer(flag);
+      } else button.disabled = true;
+      button.classList.remove("picked");
+      if (i === correct || options[i].id === picked) {
+        button.classList.add(i === correct ? "correct" : "wrong");
+        button.querySelector(".key").textContent = i === correct ? "✓" : "✕";
+      }
+    });
+    root.querySelector(".choice-feedback").textContent =
+      (picked ? (picked === card.id ? "Correct. " : "Incorrect. ") : "") +
+      "The answer is " + STUDY_CHOICE_KEYS[correct] + ", " + answer + ".";
+  }
+
   PAGES.study = function (root, params) {
     /* THE THINK-IT-THROUGH SECTION IS ON EVERY CARD (Sep 2026, on request: the three questions and answers
        should be "always visible on the card, not just when first seen"). There was a budget here of ONE
@@ -45101,10 +45232,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       }
     }
     if (!resume && params && params.box > 0 && BOX_CHOICES.includes(params.box)) { boxMs = params.box * 60000; boxFrom = Date.now(); }
+    // Keep the order and the reader's pick through reloads without saving answers in progress.
+    const choiceSeed = resume?.choiceSeed ?? Math.floor(Math.random() * 0x100000000);
+    let picked = resume?.picked;
     function persistStudy() {
       // a cram keeps its place on the params only: no reload record
       if (cram) { cram.queue = queue.slice(); return; }
       const rec ={ scope: params.scope, queue: queue.slice(), id: queue[0] || null, qi: qIdx, rev: revealed, studied: studiedThisSession, box: boxMs, boxFrom: boxFrom };
+      rec.choiceSeed = choiceSeed;
+      if (picked) rec.picked = picked;
       writeStudySession(rec);
       S.handoff = null;   // the "Carry on" banner is gone (2026-12-22): drop the queue an older version synced
     }
@@ -45423,7 +45559,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!Number.isInteger(qIdx) || qIdx < 0 || qIdx >= pool.length) {
         qIdx = pool.length <= 1 ? 0 : (codPick ? codPick(pool.length) : Math.floor(Math.random() * pool.length));
       }
-      const c = pool.length > 1 ? Object.assign({}, base, { question: pool[qIdx] || base.question }) : base;
+      const card = pool.length > 1 ? Object.assign({}, base, { question: pool[qIdx] || base.question }) : base;
+      const { c, choices, front } = studyPrompt(card, sd, hashStr(choiceSeed + "/" + id + "/" + studiedThisSession));
+      if (!choices || studyRevealId !== id || !choices.some((o) => o.id === picked)) picked = null;
       const rc = remainingCounts();
       /* WHERE THE SUCCESSIVE-RELEARNING ROW GOES (Sep 2026, on request: "on mobile, put the three days
          dots and label instead on the same line as the three colored dots and numbers above the card").
@@ -45473,7 +45611,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               ${critInBar ? "" : critHTML}
               ${cardStarsHTML(c)}
               </div>
-              <div class="question">${cardFrontHTML(c)}</div>
+              ${front}
               ${/* THE WRITING BAND (Sep 2026, on request). Empty, ruled and drawn only while the pen is
                     down (`body.wb-down`, set by applyWBState) — so a reader who never picks the marker up
                     sees exactly the card they saw before. It sits BETWEEN the question and the reveal
@@ -45498,7 +45636,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       shownAt = Date.now();   // the question is on screen — the per-review log times from here (see the declaration)
       cardActiveMs = 0; cardTickAt = shownAt;
       openLinks(cardRoot);
-      setupCloze(cardRoot.querySelector(".question"));
+      if (!choices) setupCloze(cardRoot.querySelector(".question"));
       mountCardMaps(cardRoot);   // a map card's question is a canvas — see the MAP CARDS block
       fitFlagShots(cardRoot);   // a cached flag can finish loading before the delegated listener sees it
       /* Stepping through the card's phrasings. It swaps the question IN PLACE rather than re-rendering the
@@ -45513,7 +45651,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // writing only the words would wipe the very clue being asked about. (No map card carries a pool
         // today, so this is insurance rather than a fix — and it is one line either way.)
         qEl.innerHTML = cardFrontHTML(c);
-        setupCloze(qEl);
+        if (!choices) setupCloze(qEl);
         mountCardMaps(qEl);
         fitFlagShots(qEl);
         if (revealed) gradeCloze(qEl, c.answer);   // the blank stays filled in — reveal is not undone by this
@@ -45604,7 +45742,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          fields (see the ARTWORK CARDS block). One selector rather than two branches, so a policy about
          effort cannot come to mean two different things on two formats. */
       const ATTEMPT_SEL = ".question .blank-input, .question .art-input";
-      const attemptOn = deckAttempt(cardEntryId(id)) && !!cardRoot.querySelector(ATTEMPT_SEL);
+      const attemptOn = deckAttempt(cardEntryId(id)) && !!(choices || cardRoot.querySelector(ATTEMPT_SEL));
       /* RECALL IN FULL (see deckRecall). The box sits between the question and the Reveal button, which is
          where the reader's attention already is; it is a plain textarea for cardNoteHTML's reason (nothing
          to sanitize, and the units and spelling passes cannot reach a field's value). It is NOT required
@@ -45621,15 +45759,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         recallEl = box.querySelector(".fr-ta");
       }
       let saidDunno = false;
+      if (choices) wireStudyChoices(cardRoot, choices, (optionId, button) => {
+        if (revealed || picked || saidDunno) return;
+        picked = optionId;
+        button.classList.add("picked");
+        showAnswer(true);
+      });
       const actions = root.querySelector("#actions");
       actions.innerHTML = '<div class="reveal-cta">' +
         '<button class="btn" id="reveal-btn"' + (attemptOn ? " disabled" : "") + ">" + (recallOn ? "Reveal and compare" : "Reveal answer") + "</button>" +
         (attemptOn ? '<button class="btn ghost" id="dunno-btn" type="button">I don’t know</button>' +
-                     '<span class="reveal-hint" id="revealHint">Type your answer, or say you don’t know</span>' : "") +
+                     '<span class="reveal-hint" id="revealHint">' + (choices ? "Choose" : "Type") + ' your answer, or say you don’t know</span>' : "") +
         "</div>";
       const revealBtn = root.querySelector("#reveal-btn");
       revealBtn.addEventListener("click", () => showAnswer(true));
-      if (attemptOn) {
+      if (attemptOn) root.querySelector("#dunno-btn").addEventListener("click", () => {
+        if (!picked) { saidDunno = true; showAnswer(true); }
+      });
+      if (attemptOn && !choices) {
         const hint = root.querySelector("#revealHint");
         // any typed character is enough: this asks for an ATTEMPT, not for the right answer
         const sync = () => {
@@ -45641,7 +45788,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // DELEGATED, so a blank replaced by the phrasing cycler is still watched — `input` bubbles, and a
         // per-field listener would be lost the moment `setupCloze` ran again on a new element
         cardRoot.addEventListener("input", sync);
-        root.querySelector("#dunno-btn").addEventListener("click", () => { saidDunno = true; showAnswer(true); });
       }
 
       /* `fromReader` is true only when a person asked for the answer — the button, Enter, Space. It is what
@@ -45665,7 +45811,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (rb) { rb.classList.add("waiting"); rb.setAttribute("aria-busy", "true"); }
           ensureCardExtra(id).then(() => {
             if (rb) { rb.classList.remove("waiting"); rb.removeAttribute("aria-busy"); }
-            if (!revealed) showAnswer(fromReader);
+            if (!revealed && cardRoot.isConnected) showAnswer(fromReader);
           });
           return;
         }
@@ -45673,7 +45819,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            three copies of a rule is two too many. `fromReader` is exactly the right test: the restore
            line at the foot of `renderCard` re-opens an already-revealed card after a reload, a language
            switch or an undo, and that call must never be refused. */
-        if (attemptOn && fromReader && !saidDunno &&
+        if (attemptOn && fromReader && !saidDunno && !picked &&
             ![...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim())) {
           const f = cardRoot.querySelector(ATTEMPT_SEL);
           if (f) { try { f.focus({ preventScroll: true }); } catch (e2) { f.focus(); } }
@@ -45686,14 +45832,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            is marked against its own kind of answer (see gradeArtFields). It hands back the TITLE alone,
            which is what the two readers below are about. */
         const qElNow = cardRoot.querySelector(".question");
-        const typedVals = cardArtSpec(c) ? gradeArtFields(qElNow, c) : gradeCloze(qElNow, c.answer);
+        const typedVals = choices ? [] : cardArtSpec(c) ? gradeArtFields(qElNow, c) : gradeCloze(qElNow, c.answer);
+        if (choices) revealStudyChoices(cardRoot, c, choices, picked);
         /* WHAT THEY TYPED, READ TWICE (see the block above gradeCloze). Once to decide whether this card
            was MISSED — which earns it the background's own defining sentence rather than the bare term —
            and once to see whether the guess was some other card's answer, which is a confusion rather
            than a slip. Saying "I don't know" counts as a miss: it is the reader telling us so. */
-        const attempted = saidDunno || typedVals.some((v) => String(v || "").trim());
-        const missed = attempted && !typedVals.some((v) => answerNear(v, c));
+        const attempted = saidDunno || !!picked || typedVals.some((v) => String(v || "").trim());
+        const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
         if (fromReader) sfx(attempted && !missed && !saidDunno ? "reveal-right" : "reveal");
+        if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
         if (typedVals.length) noteConfusion(id, typedVals);
         cardMapReveal(cardRoot);   // the map may now name what it was shading — the shape and its name together
         cardArtReveal(cardRoot, c);   // …and an artwork may now be titled, credited and enlarged
@@ -45825,7 +45973,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         /* …and a reader who SAID they didn't know is shown which button that is. It is a suggestion and
            not a submission: they may well recognise the answer the moment they see it, and grading for
            them would be answering a question they were about to answer themselves. */
-        if (saidDunno) {
+        if (saidDunno || (picked && missed)) {
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
@@ -45953,6 +46101,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const focusOwnsKey = !!(ae && ae !== document.body && !ae.classList.contains("blank-input") &&
           ae.matches && ae.matches('button, a[href], select, textarea, summary, [role="button"], [role="switch"], [contenteditable=""], [contenteditable="true"]'));
         if ((e.key === "Enter" || e.key === " ") && focusOwnsKey) return;
+        if (!revealed && choices) studyChoiceKey(cardRoot, e);
         /* `I` opens Card info — Anki's own key. It must come BEFORE the grade keys but after the typing
            guard: the cloze box takes focus as every card opens, so an unguarded letter key would open a
            panel instead of typing the letter, which is exactly the trap Ctrl+Z avoids one line up. */
@@ -46423,17 +46572,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (answerNear(v, me)) return;                 // they were right: nothing to record
       const other = idx.get(k);
       if (!other || other === id) return;            // not another card's answer: an ordinary miss
-      if (cardCollectionRoot(id) !== cardCollectionRoot(other)) return;   // two subjects, not one confusion
-      if (!S.confused) S.confused = {};
-      const key = id < other ? id + "|" + other : other + "|" + id;
-      S.confused[key] = (S.confused[key] || 0) + 1;
-      // bounded: keep the pairs that have actually happened most, drop the long tail of one-offs
-      const keys = Object.keys(S.confused);
-      if (keys.length > CONFUSE_CAP) {
-        keys.sort((a, b) => S.confused[a] - S.confused[b]);
-        keys.slice(0, keys.length - CONFUSE_CAP).forEach((k2) => { delete S.confused[k2]; });
-      }
+      recordConfusion(id, other);
     });
+  }
+  // A selected option already identifies the other card, even when two terms differ by one letter.
+  function recordConfusion(id, other) {
+    if (cardCollectionRoot(id) !== cardCollectionRoot(other)) return;
+    if (!S.confused) S.confused = {};
+    const key = id < other ? id + "|" + other : other + "|" + id;
+    S.confused[key] = (S.confused[key] || 0) + 1;
+    // bounded: keep the pairs that have actually happened most, drop the long tail of one-offs
+    const keys = Object.keys(S.confused);
+    if (keys.length > CONFUSE_CAP) {
+      keys.sort((a, b) => S.confused[a] - S.confused[b]);
+      keys.slice(0, keys.length - CONFUSE_CAP).forEach((k2) => { delete S.confused[k2]; });
+    }
   }
   // the pairs worth drilling, most-confused first — used by the home page's row and the deck stats
   const CONFUSE_MIN = 2;
@@ -57462,14 +57615,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         </div>
       </div>
       ${acctTilesHTML(S, true)}
+      <div id="showcase"></div>
       <div class="acct-tabs" role="tablist" aria-label="Account sections">${ACCT_TABS.map(tabBtn).join("")}</div>
       ${panel("overview", `
         <div class="section-label">Your cards</div>
         ${acctLinksHTML()}
-        ${/* THE RELIQUARY (Aug 2026, on request). The showcase is part of the profile — the four artefacts
-              a reader has chosen to be seen holding — and its "See Reliquary" button is the one way to the
-              whole collection from here (the inventory section this page once carried as well is gone). */""}
-        <div id="showcase"></div>
         <div class="section-label">Collection progress</div>
         <div class="coll-levels" id="collLevels"></div>`)}
       ${panel("stats", acctStatsHTML())}
@@ -58318,7 +58468,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
             ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
-            ${step(3, "Try to remember", "Every card is a sentence with a blank. Say the answer to yourself first — really try — then press <b>Reveal answer</b>. The trying is what builds the memory.")}
+            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography or Science collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}
             ${step(5, "Come back tomorrow", "Cards you know well wait for weeks. Cards you miss return within minutes. A few minutes a day is all it takes.")}
           </ol>
@@ -58746,7 +58896,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   opted into rather than done to somebody — the same line the site-wide read-aloud switch
                   draws. The copy states the finding rather than the mechanism, since the mechanism ("the
                   Reveal button is disabled") is visible on the card and the reason is not. */""}
-            ${info("Answer before revealing", "Reveal waits until you type an answer or press “I don’t know”.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
+            ${info("Answer before revealing", "Reveal waits until you choose or type an answer or press “I don’t know”.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
             <div class="ctl"><div class="switch ${S.settings.attemptFirst ? "on" : ""}" id="sw-attempt" role="switch" aria-label="Answer before revealing" tabindex="0" aria-checked="${!!S.settings.attemptFirst}"></div></div>
           </div>
           <div class="set-row">
@@ -63362,7 +63512,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     home: [{ rows: [["← →", "On the reading box: switch between your book and a suggestion"],
                     ["↑ ↓", "On a deck’s grip: move the deck up or down your list"],
                     ["Shift + F10", "On a deck row: its options (the Menu key too)"]] }],
-    study: [{ rows: [["Space", "Reveal the answer"], ["Enter", "Reveal the answer, then grade it Good"],
+    study: [{ rows: [["A – D", "Choose an answer on a multiple-choice card"],
+                     ["Space", "Reveal the answer"], ["Enter", "Reveal the answer, then grade it Good"],
                      ["1 – 4", "Again, Hard, Good, Easy"], ["I", "This card’s history and actions"],
                      ["Ctrl + Z", "Take the last grade back"], ["Ctrl + 1 – 7", "Flag this card (again to remove)"],
                      ["Ctrl + 0", "Remove the flag"]] },

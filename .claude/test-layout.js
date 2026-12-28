@@ -73,10 +73,16 @@ async function addFirstCollection(page, base) {
 }
 // grade `n` cards Easy — Easy graduates a new card outright, so each grade is a DISTINCT card
 // (Good makes it a learning step that comes back later in the same queue)
-async function studyEasy(page, base, n) {
+async function studyEasy(page, base, n, write = false) {
   await addFirstCollection(page, base);
   await page.goto(base + "#home", { waitUntil: "load" });
   await page.waitForTimeout(1300);
+  if (write) {
+    await page.locator(".active-deck[data-review]").first().dispatchEvent("contextmenu");
+    await page.waitForTimeout(750);   // let the sheet arm and the guard for the opening gesture expire
+    await page.click('.deck-menu [data-act="answer"]');
+    await page.keyboard.press("Escape");
+  }
   // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
   await page.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
   await page.waitForTimeout(900);
@@ -303,7 +309,7 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
-    await studyEasy(page, base, 0);
+    await studyEasy(page, base, 0, true);
 
     /* THE CLOZE FIELD IS AS WIDE AS WHAT IS TYPED IN IT (Aug 2026, on a bug report: "the blank underscores
        always extend far beyond the typed text"). It was sized in `ch`, the advance of the digit "0", which
@@ -1830,7 +1836,7 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE, hasTouch: true });
     await watch(page);
-    await studyEasy(page, base, 0);
+    await studyEasy(page, base, 0, true);
     const place = await page.evaluate(() => {
       const w = document.querySelector(".wb-tools").getBoundingClientRect();
       const t = document.querySelector(".tabbar").getBoundingClientRect();
