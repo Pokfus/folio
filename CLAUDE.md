@@ -194,9 +194,11 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 
 ## Generating cards & glossary entries
 
-**Glossary descriptions only** use up to five sentences and normally 100–120 words. Define the subject first.
+**Glossary descriptions only** use three to five sentences and 100–120 rendered words. Define the subject first.
 Use four or five sentences when that makes a dense explanation easier to follow. Cite each sentence, using
-at least two suitable works overall. Run `node .claude/gloss-audit.js --check` after changes and follow
+at least three distinct verified works overall, a majority open. Check the date under the popup
+title against the sources and paired cards. Give the most precise defensible date or period and
+identify what it dates. Record why a date is inappropriate if the heading should stay blank. Run `node .claude/gloss-audit.js --check` after changes and follow
 `docs/glossary-audit.md` to reconcile the register. A screen alone never counts as individual review.
 
 **📖 `docs/card-authoring.md` — READ BEFORE WRITING A CARD OR A GLOSSARY TERM.** It is the complete,

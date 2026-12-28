@@ -366,11 +366,11 @@ Every card's answer term gets one, keyed by its English Wikipedia article slug.
 | field | what it is |
 |---|---|
 | `slug` | the Wikipedia article slug, spaces → underscores, diacritics kept (`Eleusinian_Mysteries`) |
-| `description` | **up to 5 sentences, 100–120 words**, each ending with a footnote marker |
-| `date` | optional — a lifespan or span like `"c. 145–86 BCE"` or `"1644–1912"` |
+| `description` | **3–5 sentences, 100–120 rendered words**, each ending with a footnote marker |
+| `date` | check the popup heading and paired cards. Give the most precise supported date or period, naming the phase or event where needed. Omit for undatable subjects. |
 | `tags` | at least 3, same vocabulary as card tags |
 | `aliases` | optional — other spellings or the card's exact answer if it differs from the title |
-| `sources` | at least 2 citations, same rules as card sources; every one pointed at by a marker |
+| `sources` | at least 3 independently verified works, a majority open, same rules as card sources; every one pointed at by a marker |
 
 Define the subject immediately. Explain what distinguishes it, how it works or what happened, and
 why that matters. Use only as many sentences as help. Prefer four or five clear sentences to three
@@ -416,11 +416,12 @@ with no single country attached. Same style rules as cards.
   "glossary": [
     {
       "slug": "Eleusinian_Mysteries",
-      "description": "The Eleusinian Mysteries were the initiation rites of Demeter and Persephone at Eleusis in Attica, the most famous of the Greek mystery cults.<sup class=\"fn\" data-fn=\"2\"></sup> Admission was open to any Greek who wished, women and slaves included, and what the initiate was promised was a better lot after death, a promise already stated in the <i>Homeric Hymn to Demeter</i>.<sup class=\"fn\" data-fn=\"1\"></sup> Nothing certain is known of what was shown on the final night, since the rites were kept secret for about a thousand years and ancient writers report the festival without describing it.<sup class=\"fn\" data-fn=\"2\"></sup>",
+      "description": "The Eleusinian Mysteries were the initiation rites of Demeter and Persephone at Eleusis in Attica, the most famous of the Greek mystery cults.<sup class=\"fn\" data-fn=\"2\"></sup> Admission was open to any Greek who wished, women and slaves included, and what the initiate was promised was a better lot after death, a promise already stated in the <i>Homeric Hymn to Demeter</i>.<sup class=\"fn\" data-fn=\"1\"></sup> The initiates were bound to secrecy, and the surviving accounts leave much about the final night uncertain.<sup class=\"fn\" data-fn=\"2\"></sup> Scholars disagree over whether initiates returning for a higher degree of initiation took part in a separate ritual or experienced the same ceremony a second time.<sup class=\"fn\" data-fn=\"3\"></sup>",
       "tags": ["event", "religion", "history", "greece", "athens"],
       "sources": [
         "<i>Homeric Hymn</i> 2, <i>To Demeter</i> 473–482, trans. Hugh G. Evelyn-White, Loeb Classical Library (London: William Heinemann, 1914), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=HH%202.470. [Open access]",
-        "Dobrinka Chiekova, review of <i>Greek Mysteries: The Archaeology and Ritual of Ancient Greek Secret Cults</i>, ed. Michael B. Cosmopoulos, Bryn Mawr Classical Review 2004.06.35, https://bmcr.brynmawr.edu/2004/2004.06.35/. [Open access]"
+        "Dobrinka Chiekova, review of <i>Greek Mysteries: The Archaeology and Ritual of Ancient Greek Secret Cults</i>, ed. Michael B. Cosmopoulos, Bryn Mawr Classical Review 2004.06.35, https://bmcr.brynmawr.edu/2004/2004.06.35/. [Open access]",
+        "Hugh Bowden, review of <i>Initiation into the Mysteries of the Ancient World</i>, by Jan N. Bremmer, discussion of chapter 1, Bryn Mawr Classical Review 2014.12.24, https://bmcr.brynmawr.edu/2014/2014.12.24/. [Open access]"
       ]
     }
   ]
@@ -444,7 +445,7 @@ with no single country attached. Same style rules as cards.
       also in the background — or `""`.
 - [ ] 3–8 tags, kind first; difficulty 1–5; `undatable` set where required.
 - [ ] No `why` set (only the owner's curated sets ship).
-- [ ] One glossary entry per answer term: up to 5 sentences, 100–120 words, ≥2 sources, markers.
+- [ ] One glossary entry per answer term: 3–5 sentences, 100–120 rendered words, ≥3 works, a majority open, markers on every sentence and a checked date or reason for omission.
 - [ ] British spelling, BCE/CE, metric first, numerals for centuries, no parentheses except
       measurements.
 - [ ] Anything uncertain listed in `notes`.

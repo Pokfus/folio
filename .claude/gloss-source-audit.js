@@ -1,29 +1,20 @@
 #!/usr/bin/env node
 // Where the GLOSSARY citation pass stands: every term measured against the GLOSS_SRC_TARGET bar in app.js
-// (2 sources). The sibling of source-audit.js, which does the same for cards.
+// The sibling of source-audit.js, which does the same for cards.
 //
 //   node .claude/gloss-source-audit.js            # the summary + every term below the bar
 //   node .claude/gloss-source-audit.js --all      # …and the terms that have met it
 //   node .claude/gloss-source-audit.js --csv      # one row per term, for pasting into a plan
 //   node .claude/gloss-source-audit.js --tag=era  # only terms carrying that tag
 //
-// Two states, not the cards' three: a term has met the bar or it has not. There is no `sourcesBlocked`
-// equivalent on a term — the cards needed one because five qualifying works for one card is a research
-// finding worth recording, and two for a glossary description is not. A term that genuinely cannot
-// reach two belongs in the batch log in docs/glossary-citation-plan.md, in prose.
-//
-// It also reports the majority-open rule, which the plan holds this pass to exactly as the card pass is
-// held: at most one paywalled work in a two-source list, and never a list that is more closed than open.
+// Check for a strict majority of open works separately from the count.
 // No dependencies, no browser.
 const fs = require("fs"), path = require("path");
 const root = path.join(__dirname, "..");
 
 function loadWindow(file) { const win = {}; new Function("window", fs.readFileSync(file, "utf8"))(win); return win; }
 
-const appSrc = fs.readFileSync(path.join(root, "app.js"), "utf8");
-const m = /const GLOSS_SRC_TARGET = (\d+);/.exec(appSrc);
-if (!m) { console.error("ERROR: could not find `const GLOSS_SRC_TARGET` in app.js — has the constant been renamed?"); process.exit(1); }
-const TARGET = +m[1];
+const { MIN_SOURCES: TARGET } = require("./gloss-prose");
 
 // glossary.js is TWO files now -- the citations and illustrations live in the lazy
 // glossary-extra.js -- so load through the shared helper. Reading glossary.js alone
@@ -68,9 +59,9 @@ if (process.argv.includes("--csv")) {
 
 const met = rows.filter((r) => r.met), short = rows.filter((r) => !r.met);
 const uncited = short.filter((r) => r.n === 0);
-// a list is majority-open when strictly more of it is open than closed; an unlabelled citation counts as
+// a list is majority-open when more than half its entries are explicitly open; an unlabelled citation counts as
 // neither, so a list of unlabelled works is flagged rather than silently passed
-const notOpen = met.filter((r) => r.open <= r.pay);
+const notOpen = met.filter((r) => r.open <= r.n / 2);
 const unlabelled = rows.filter((r) => r.n && r.open + r.pay < r.n);
 const unmarked = rows.filter((r) => r.n && !r.marks);
 const drifted = rows.filter((r) => r.n && r.drift.length);

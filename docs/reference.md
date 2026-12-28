@@ -417,15 +417,10 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `check-claims.js` measures figures, and this was prose. **So the answer is a command rather than a
   sentence: `node .claude/check-reach.js`.**
 - `docs/glossary-citation-plan.md` — the batch plan for **citing the glossary**, the sibling of
-  the card plan above. The bar is **at least 2 citations per term** (a description allows up to five sentences, where
-  a card's abstract is ten), and the acceptable sources are academic, museum, government or reputable
-  NGO/IGO — **plus, since 2026-08-03 and on request, an encyclopedia that cites its own sources**, tested
-  per article rather than per publisher (see N9's finding in that file: most do not).
-  **THE GLOSSARY CITATION PASS IS COMPLETE: EVERY term is cited and at the bar**, with in-text markers
-  (batches G1–G11, P1–P7, C0–C12, D1–D3, N1–N10). **Run `node .claude/gloss-source-audit.js` for the
-  count rather than quoting one here** — it was 401 when the pass closed and the glossary is now more
-  than four times that, and the claim still holds because a NEW term ships cited rather than joining a
-  backlog. That is the rule doing the work, not the pass.
+  the card plan above. The current bar is **three or more distinct verified works per term**, a majority open.
+  A description has three to five sentences, each cited. Use academic, museum, government or reputable
+  NGO/IGO sources, or an encyclopedia article with its own references. The original pass used a lower
+  minimum. See `docs/glossary-audit.md` for current reviews and period checks.
   **📖 `docs/glossary-citation-plan.md` — READ BEFORE OPENING A CITATION BATCH ON THE GLOSSARY, AND
   BEFORE ASSUMING A HOST IS SHUT.** The batch account of G1–G11, P1–P7, C0–C12, D1–D3 and N1–N10 — the
   Phase 3 two-fetch recipe, what each batch corrected and why, and every measured host reachability
@@ -452,9 +447,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   as for a card, and `gloss-source-audit.js` reports both standing. The marker-parity warning
   `add-lang.js` used to give is moot — there are no translations left to differ.) It also records which
   scholarly and official hosts were **reachable from this sandbox on 2026-08-01**, measured rather than
-  assumed. **Batch G0 (tooling) has shipped**: `GLOSS_SRC_TARGET = 2` sits beside `SRC_TARGET` in app.js and
+  assumed. **Batch G0 (tooling) has shipped**: `GLOSS_SRC_TARGET = 3` sits beside `SRC_TARGET` in app.js and
   is sliced out of it by text by `.claude/gloss-source-audit.js` (the mirror of `source-audit.js`, plus a
-  `--tag=` filter and two checks a two-source list makes easy to fail — not-majority-open, and a citation
+  `--tag=` filter and two checks a short list makes easy to fail — not-majority-open, and a citation
   with no access label) and by `add-sources.js`, which now warns a short term and reports glossary coverage
   against the bar. The **admin glossary list carries a coverage chip** like the card list, in two states
   rather than three (no `sourcesBlocked` on a term) and never on a deck term. Not part of the site.
@@ -2979,7 +2974,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   length pass closed at 477 terms under the previous range. See `docs/glossary-audit.md` for current coverage.
   **`node .claude/gloss-length.js` is the measure and the place to read the figures** — the count, the
   mean and the range — rather than quoting any of them here, with `--over` / `--under` / `--tag=<kind>`
-  / `--list`. Keep each entry impartial, self-contained and supported throughout, with up to five
+  / `--list`. Keep each entry impartial, self-contained and supported throughout, with three to five
   sentences. Re-run the measure after editing prose through `add-sources.js` or `add-glossary.js`.
   Two rules from the original pass still apply. In counting the prose,
   **an imperial conversion does not count** (`gloss-length.js` strips it, exactly as `add-card.js` does — the
@@ -5648,7 +5643,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     **foreign script must CARRY a title rather than appear in it** ("Divided Power and Εὐνομία" is
     English). The chip takes `--geo`: green already means open access and amber paywalled on the same
     line, so a third chip in either would read as a third verdict about access.
-  · **BARS AND STORAGE**: `SRC_TARGET` 5 per card, `GLOSS_SRC_TARGET` 2 per term, `ARTEFACT_SRC_TARGET` 3.
+  · **BARS AND STORAGE**: `SRC_TARGET` 5 per card, `GLOSS_SRC_TARGET` 3 per term, `ARTEFACT_SRC_TARGET` 3.
     Deltas are `sources` / `ADMIN_EDITS.glossarySources`; community decks get `uCardSetSources` /
     `uGlossSet`, sanitized on ingest. `sup` + `class="fn"` + `data-fn` are in the sanitizer allowlists.
   · **Guarded by `test-sources.js`** (81 assertions, including a deliberately UNWIRED surface).
@@ -8159,11 +8154,11 @@ small place within the city, but the city zoomed out, as a skyline or aerial vie
 request).** Not afterwards and not in a later batch: a card's answer is exactly the word its siblings will
 use in their own backgrounds, and a term with no entry auto-links to nothing. Write it **cited, at the
 `GLOSS_SRC_TARGET` bar**, while the card's research is still open — that is how the glossary pass stayed at
-401/401 through sixty-eight new terms — and to the GLOSSARY's rules rather than the card's: up to five sentences,
+401/401 through sixty-eight new terms — and to the GLOSSARY's rules rather than the card's: three to five sentences,
 impartial, deck-agnostic, self-contained, never written as a companion to the card that prompted it. Where
 the answer is a phrase the glossary would never head, give the entry the head noun and add the card's exact
 answer as an **alias**. **THE BACKFILL IS COMPLETE: every shipped card has such an entry** (42 of 119 did when the rule was written),
-and the glossary stands at **477 terms, every one at the bar**. `docs/card-glossary-pairing.md` holds the
+and the glossary then had **477 terms under the former source target**. `docs/card-glossary-pairing.md` holds the
 record of the ten batches and what each turned up — the rule itself is what remains in force. Worth knowing
 before writing the next one: give the NARROWER thing its own key and let the broader one take the short
 alias (`Clovis_point` as a key, `Clovis` as an alias of `Clovis_culture`), since `buildGlossIndex` sorts
@@ -8725,7 +8720,7 @@ node .claude/add-glossary.js <entry.json>
 ```
 
 The key is the Wikipedia article slug (spaces → underscores, keep diacritics, e.g. `Nüwa`). The
-description is **up to five sentences**, and must stay **impartial and deck-agnostic** — a gloss
+description is **three to five sentences**, and must stay **impartial and deck-agnostic** — a gloss
 popup is shared across every deck, so define the term on its own terms the way a neutral encyclopedia
 would, never within the context of a particular deck, card, or example. A term that is not *inherently*
 Chinese (a general concept like *culture hero*, *creation myth*, or *dynasty*, or a comparative one
@@ -8863,7 +8858,7 @@ and its sources, and were fact-checked rather than referenced. A batched pass is
 **every shipped card carries sources and meets the 5-source bar** (`docs/citation-plan.md`; `add-sources.js`
 reports both on every run, `node .claude/source-audit.js` reports them per card, and the Edit page's card list
 shows each card's coverage as an amber or red chip) — and **a second pass has started on the glossary**, batched
-through `docs/glossary-citation-plan.md` at a bar of **2 citations per term** (`GLOSS_SRC_TARGET`), with
+through `docs/glossary-citation-plan.md` at the former bar of **2 citations per term** (`GLOSS_SRC_TARGET`), with
 `node .claude/gloss-source-audit.js` and the glossary list's own coverage chip reporting it; **all 401 terms are cited — THE GLOSSARY PASS IS COMPLETE** (batches G1–G11, which complete Phase 1;
 P1–P7, which complete Phase 2 — all 45 US presidents; C0–C12, which take Phase 3 through every region;
 D1–D3, which clear the European and Asian deferral lists and the last four terms; and **N1–N10,

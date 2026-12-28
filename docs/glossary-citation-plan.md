@@ -24,7 +24,7 @@ glossary, and the batches.
 
 ## How many
 
-**At least two useful sources per term.** Cite every sentence of the description, up to five
+**At least three independently verified works per term.** Cite every sentence, three to five
 sentences in all. Use several markers where claims rely on different works. Recheck support whenever
 a sentence is split. Older batch logs describe the former three-sentence rule.
 
@@ -35,7 +35,7 @@ reputable NGO or intergovernmental organisation** — and, as on the cards, it m
 
 1. **Publicly reachable.** Anyone can open it without a subscription. A paywalled landmark paper may be
    cited when it is the defining publication for the claim, but **the majority of a term's list must be
-   open**, exactly as on the cards. With a two-source list that means at most one paywalled work.
+   open**, exactly as on the cards. With a three-source list that means at most one paywalled work.
 2. **Stably linked.** A DOI, a repository record, an agency permalink. Not a search result.
 3. **Locatable.** A page range, a numbered section, a named heading. "Somewhere on this site" is not a
    footnote.
@@ -90,7 +90,7 @@ gloss popup defines a term on its own terms, never within the context of one car
 1. **Search the register first** (`.claude/sources-register.md`, 309 verified works). For Phase 1 this is
    most of the job — the prehistory terms restate claims the prehistory cards already make, and the works
    are already opened, formatted and labelled.
-2. **Find** two qualifying sources, or one plus a corroborating record.
+2. **Find** at least three distinct qualifying works. Multiple passages of one work count once.
 3. **Open each one.** Confirm it supports the specific sentences. Record the locator in the register.
 4. **Reconcile each sentence against the sources.** Correct, soften or cut unsupported claims.
 5. Apply with `node .claude/add-sources.js <batch>.json` and check for unused references.

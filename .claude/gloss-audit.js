@@ -155,7 +155,7 @@ if (fs.existsSync(file)) for (const line of fs.readFileSync(file,"utf8").trim().
   group(batches,old[2],old[0]);
 }
 function priority(r) {
-  if (r.flags.some(f => ["fewSources","badRef","unused","overFive","malformed"].includes(f))) return 0;
+  if (r.flags.some(f => ["fewSources","badRef","unused","underThree","overFive","malformed"].includes(f))) return 0;
   if (r.flags.some(f => ["uncited","checkURL","windowClass","coordinates","imageURL"].includes(f))) return 1;
   if (r.flags.some(f => ["placeGap","visual","short","long"].includes(f))) return 2;
   return 3;
@@ -192,15 +192,21 @@ for (const r of rows) {
   if (rev) {
     if (stale) changes.push(["stale review",k]);
     else if (rev.status === "complete") {
-      if (!rev.reviewedOn || !rev.notes || !rev.action || rev.issues?.length ||
+      if (w.GLOSSARY_SOURCES[k].filter(s => s.includes("[Open access]")).length <= r.sources / 2 ||
+          rev.reassessment || !rev.reviewedOn || !rev.notes || !rev.action || rev.issues?.length ||
           fields.some(f => !["ok","improved","na"].includes(rev[f])) ||
           ["description","facts","citations","links","image","atlas","tags","aliases"].some(f => rev[f] === "na") ||
           (r.bits.includes("I") && rev.imageCheck === "na") || (r.bits.includes("W") && rev.window === "na") ||
           (r.bits.includes("D") && rev.date === "na") || (r.cards.length && rev.cards === "na") ||
-          r.flags.some(f => ["empty","overFive","uncited","badRef","unused","fewSources","short","long","malformed","fewTags"].includes(f)))
+          r.flags.some(f => ["empty","underThree","overFive","uncited","badRef","unused","fewSources","short","long","malformed","fewTags"].includes(f)))
         throw Error("Incomplete review marked complete: " + k);
       complete++;
     } else pending++;
+  }
+  if (rev?.reassessment) r.reassessment = rev.reassessment;
+  if (rev) {
+    r.date = w.GLOSSARY_DATES[k] || null;
+    r.cardDates = (answers[k] || []).map(c => [c.id, c.answerDate || null]);
   }
   r.status = stale ? "stale" : rev?.status || "screened";
   for (const f of r.flags) totals[f] = (totals[f]||0)+1;

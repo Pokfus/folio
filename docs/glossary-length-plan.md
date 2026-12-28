@@ -21,7 +21,7 @@ the HTML.
 
 The current word range and sentence limit supersede the historical batch notes. See [the live audit](glossary-audit.md) for current counts and assignments.
 
-- **Up to five sentences.** Keep three where they read naturally. Split overloaded sentences and cite
+- **Three to five sentences.** Keep three where they read naturally. Split overloaded sentences and cite
   each resulting claim. Never pad a description. Raise a genuine word-budget problem for discussion.
 - **Still impartial, deck-agnostic and self-contained.** Every rule in CLAUDE.md's "Add a glossary term"
   section stands. A term padded to length with a comparison to a sibling term has been made worse, not

@@ -13000,7 +13000,7 @@
 "Sanskrit_drama":{"s":"renamed","t":"Indian classical drama","rc":"alt"},
 "Sanskrit_literature":{"s":"ok"},
 "Sanskritisation":{"s":"ok"},
-"Santa_Fe":{"s":"disambig"},
+"Santa_Fe":{"s":"ok","t":"Santa Fe, New Mexico","m":true},
 "Santa_Fe_Trail":{"s":"ok"},
 "Santa_Fe_de_Nuevo_México":{"s":"ok"},
 "Santa_Monica,_California":{"s":"ok"},

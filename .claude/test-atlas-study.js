@@ -544,7 +544,10 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     // Phase 5: glossary.js no longer carries v1's GLOSSARY_MAP_COUNTRY / GLOSSARY_PLACES (the old pin's sources); the generated table's own counts and keys are what is pinned now
     const GC = GP.ATLAS_GLOSSARY_PLACES.counts, ids = Object.keys(table), adm = ids.filter((k) => /^adm0:/.test(table[k]));
     check("Ledi-Geraru locates the research area without a town pin", !table["Ledi-Geraru"] && GP.ATLAS_GLOSSARY_PLACES.windows["Ledi-Geraru"]?.[2] === "coord");
-    check("Gona remains unplaced pending survey control", !table["Gona,_Ethiopia"] && !GP.ATLAS_GLOSSARY_PLACES.windows["Gona,_Ethiopia"]);
+    // Semaw et al., fig. 1. The midpoint between the two drainages is for orientation only.
+    const gona = GP.ATLAS_GLOSSARY_PLACES.windows["Gona,_Ethiopia"];
+    check("Gona frames the Awash survey area without a registry pin or historical layer",
+      !table["Gona,_Ethiopia"] && JSON.stringify(gona) === '[40.488,11.079,"coord",0,0,0]', JSON.stringify(gona));
     check("at least the input file's 181 country terms and 30 point terms have a place (Phase 2c, Task 0b; since 2026-10-23 the cards' own places named for a term join them, and the count is the generated table's own and matches its ids); the one left out, Lomekwi 3, has no Wikidata item and is not guessed", GC.terms >= 211 && GC.countries >= 181 && GC.points >= 30 && ids.length === GC.terms && adm.length === GC.countries && ids.every((k) => k in W.GLOSSARY) && !("Lomekwi_3" in table) && ("Lomekwi_3" in W.GLOSSARY), JSON.stringify(GC) + ", " + adm.length + " adm0 ids, Lomekwi_3 " + ("Lomekwi_3" in table ? "in" : "out") + " of the table");
   }
 
