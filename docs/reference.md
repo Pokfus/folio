@@ -4991,11 +4991,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     COLLECTIONS PAGE HAS TO PRESS THROUGH THIS** — `#opSkip`, guarded so it is a no-op if the page stops
     asking — **and a check that counts what it found should assert that it found ANY**, one suite having
     reported "checked 0 links" as a pass.
-  · **`deckAttempt` — Answer before revealing** is a single switch in Settings, off by default.
-    When enabled, `showAnswer` requires a choice or typed answer on cards that accept one.
-    The button, Enter and Space share this check. Restoring an already revealed card bypasses it.
-    `syncAttempt` updates the reveal button when the question's input fields change.
-    A wrong choice highlights Again and leaves the grade to the reader.
+  · **Revealing cards** always works without a guess. A wrong choice highlights Again
+    and leaves the grade to the reader. Older settings cannot block `showAnswer`.
   · **`elabPromptHTML` — THE THINK-IT-THROUGH SECTION, ON EVERY CARD: THREE QUESTIONS WITH THEIR ANSWERS
     BEHIND CHEVRONS** — elaborative interrogation (`card.why`) and nothing else. **The one-per-session
     budget is GONE (Sep 2026, on request: "always visible on the card, not just when first seen")** — a
@@ -5072,7 +5069,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     difficulty is just a worse website.
   · **Guarded by `.claude/test-learning.js`** (sections 1–5 need no browser). **Re-run after touching
     `CRIT_DAYS` / `critMark` / `critDays` / `critPipsHTML` / `critLearnedCount` / `byDue` / `warmUpFirst` /
-    `WARMUP_N` / `robinOrder` / `studyOrder` / `DECK_ORDERS` / `deckAttempt` / `PAGES.order` /
+    `WARMUP_N` / `robinOrder` / `studyOrder` / `DECK_ORDERS` / `PAGES.order` /
     `orderAskEntry` / `setOrderPicked` /
     `nearMiss` / `editDistanceLE1` / `sortByDifficulty` / `elabPromptHTML` /
     `wireElabPrompt` / `cardWhy` / `cardFirstSentence` / `openCardPeek` / `cardLeadsTo` /
@@ -5117,8 +5114,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     **It is checked at the GRADE, never on the tick**: a session that closed itself while the reader was
     reading an answer would be a feature that takes work away. Session-scoped and not in `S`, and it rides
     in the `STUDY_KEY` record so a reload keeps it.
-  · **RECALL IN FULL** (`deckRecall` / `setDeckRecall` / `.freerecall` / `.fr-said`), a POLICY beside
-    `deckAttempt` in `DECK_OPT_INHERIT`, off by default. **WHAT IS WRITTEN IS SHOWN BESIDE THE ANSWER AND
+  · **RECALL IN FULL** (`deckRecall` / `.freerecall` / `.fr-said`) is an optional site-wide setting.
+    It defaults to off. **WHAT IS WRITTEN IS SHOWN BESIDE THE ANSWER AND
     THEN THROWN AWAY** — a matcher over free prose would mark a right answer wrong, which is the one
     failure that would stop a reader writing — and **the box is removed at the reveal**, since leaving an
     editable copy invites improving a recall after seeing the answer.
@@ -5722,6 +5719,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **delegated** document click/keydown listener opens it from any `.card-img` — and, since Sep 2026, from
   a geography card's `.av-flag` — via the figure's `data-img-*` attributes; the pair is `IMG_OPEN_SEL`,
   and there is no per-render wiring.
+  · The About page opens the memory curve as an inline SVG in the fullscreen viewer.
+    The dialog keeps the graph's theme colours, zoom and pan. The tutorial uses the same
+    figure without an enlarge button. `test-video.js` checks both ways to close the viewer.
   · **THE VIEWER'S TITLE OPENS ON A CAPITAL**, done at DRAW time through `gameCapFirst` as every other
     label on the site is, so it covers a community deck's picture and anything added later with no pass
     over the data; a numeral or a Han character passes through untouched.
@@ -6050,8 +6050,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Guarded by `.claude/test-artwork-cards.js`. **Re-run after touching `cardArtSpec` / `cardArtAnswers` /
   `cardArtHTML` / `artMatch` / `artYearBand` / `gradeArtFields` / `cardArtReveal` / `ART_FIELDS` /
   `ART_ARTIST_LABELS` / `ART_PLACE_LABELS` / `ART_YEAR_NEAR` / `ART_YEAR_NEAR_FRAC` /
-  `cardFrontHTML`'s artwork branch / `showAnswer`'s grading, reveal and duplicate-slot drop / the
-  `ATTEMPT_SEL` pair / `setupCloze`'s focus / `IMG_OPEN_SEL` / the delegated media `error` listener /
+  `cardFrontHTML`'s artwork branch / `showAnswer`'s grading, reveal and duplicate-slot drop /
+  `setupCloze`'s focus / `IMG_OPEN_SEL` / the delegated media `error` listener /
   `picturePool` / `gameCardIdSet` / `serializeCardData` / `revertCard` / the `.art-shot` and `.art-ask`
   styles, or after adding an artwork card.**
 - **WAR CARDS — who fought, and who won** (`card.war`; `cardWar` / `cardWarYears` / `warSide` /

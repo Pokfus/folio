@@ -96,6 +96,12 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   }
   const english = await quote.textContent();
   const original = SHIPPED.find((q) => q.t === english).o;
+  check("the small grey translate symbol keeps its larger tap target", await translate.evaluate((button) => {
+    const icon = button.querySelector("svg");
+    const [r, g, b] = getComputedStyle(icon).color.match(/\d+/g).map(Number);
+    return icon.clientWidth <= 12 && icon.clientHeight <= 12 && Math.min(r, g, b) >= 150 &&
+      Math.max(r, g, b) - Math.min(r, g, b) <= 16 && button.clientWidth >= 28 && button.clientHeight >= 28;
+  }));
   await fig.locator("blockquote").click();
   await page.clock.runFor(750);
   check("a single tap on the quote leaves it alone", await quote.isVisible() && await quote.textContent() === english);

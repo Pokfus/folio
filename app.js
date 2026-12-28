@@ -2607,7 +2607,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, attemptFirst: false, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -3528,7 +3528,7 @@
      `studySettings`, picked from `S.settings` by `SYNCED_SETTINGS` and written back by `applyProgress`; `S.settings` stays the one
      place every reader reads, so nothing migrates. A blob without the field (an older row, a fresh account) leaves this device's
      settings as they are, and only keys the blob carries are written. */
-  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "attemptFirst", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
+  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
   function studySettingsBlob() { const o = {}, st = (S && S.settings) || {}; SYNCED_SETTINGS.forEach((k) => { if (st[k] !== undefined) o[k] = st[k]; }); return o; }
   function applyStudySettings(o) {
     if (!o || typeof o !== "object" || Array.isArray(o) || !S.settings) return;
@@ -8838,7 +8838,7 @@
      reads as a control that did nothing: `deckOptFrom` reports the entry a value was found on, the sheet
      marks a row it INHERITS with the name of the deck above it, and throwing the switch there writes an
      override on this row and says so. */
-  /* `attempt`, `recall`, `sched`, `retention` and `fsrsParams` were in this list until Oct 2026: they are
+  /* `recall`, `sched`, `retention` and `fsrsParams` were in this list until Oct 2026: they are
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
@@ -8919,13 +8919,7 @@
     if (!root || !["History", "Geography", "Science", "Philosophy"].includes(sectionOf(root.id))) return null;
     return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
   }
-  // Answer before revealing is opt-in and applies to all decks. Ignore per-deck values in older saves.
-  function deckAttempt(id) {
-    void id;
-    return !!(S.settings && S.settings.attemptFirst);
-  }
-  /* RECALL IN FULL (Sep 2026) — the second half of the same finding, and a POLICY beside `attempt` for
-     the same reason. A cloze blank sits inside a sentence that has already narrowed the answer to one
+  /* RECALL IN FULL (Sep 2026). A cloze blank sits inside a sentence that has already narrowed the answer to one
      word; free recall — write down everything you can remember, then look — is the harder retrieval and
      the one an exam actually asks for. What the reader writes is theirs to mark: it is shown BESIDE the
      answer at the reveal and then thrown away, because a matcher over a paragraph of free prose would
@@ -8933,7 +8927,7 @@
      NOTHING IS STORED. It is not a note (see cardNoteHTML, which is), it is the attempt itself, and an
      attempt is worth exactly as long as it takes to compare it with the answer. */
   function deckRecall(id) {
-    void id;   // one answer for every deck since Oct 2026 — see deckAttempt
+    void id;   // one setting for every deck
     return !!(S.settings && S.settings.recallFirst);
   }
   /* ---------- A THIRD ORDER: BY DIFFICULTY (Aug 2026, on request) ----------
@@ -25520,9 +25514,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
-      /* ANSWER BEFORE REVEALING and RECALL IN FULL stood here as per-entry switches from Sep 2026 until Oct
-         2026 (on request: "those on the settings page should apply to all cards on the website ... need not
-         be deck-specific settings") — they are the Settings page's two switches alone now, see deckAttempt. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
         "The answer is spoken as soon as it is revealed",
         "Press the speaker on a card to hear it", autoSpeak, false, fromMark(["autoSpeak"])) : "") +
@@ -25573,8 +25564,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            a pooled review's sheet: the review is every deck at once, so "ready by" would be a date for a
            body of work that has no end. */
         (isReview ? "" : item("deadline", "Ready by a date", "Work backwards from an exam or a deadline")) +
-        /* WHICH SCHEDULER was a row here from Aug 2026 until Oct 2026 (on request, with Answer before revealing
-           and Recall in full): it is one choice for every deck now, on the Settings page — see openSchedSheet. */
+        // Scheduling applies to every deck and lives in Settings (see openSchedSheet).
         item("skip", skipped ? "Study today after all" : "Skip today",
           skipped ? "This " + thing + " is sitting today out"
                   : (isReview ? "Leave today's review out altogether"
@@ -26940,8 +26930,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* THE FORGETTING CURVE, as drawn on the About page — a function at module scope so the walkthrough's
      second step can show the very same figure (Sep 2026, on request) rather than a second drawing of it
      that would drift. Theme colours only, so it reads in every theme and at night. */
-  function forgettingCurveFigureHTML() {
+  function forgettingCurveFigureHTML(enlargeable = false) {
     return `<figure class="msn-curve">
+      ${enlargeable ? '<button class="msn-curve-open" type="button" aria-label="Enlarge memory curve" aria-haspopup="dialog">' : ""}
       <svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <line x1="42" y1="24" x2="42" y2="192" stroke="var(--rule)" stroke-width="1.5"/>
         <line x1="42" y1="192" x2="624" y2="192" stroke="var(--rule)" stroke-width="1.5"/>
@@ -26970,6 +26961,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           <text x="370" y="169.5" fill="var(--ink-soft)">without</text>
         </g>
       </svg>
+      ${enlargeable ? "</button>" : ""}
       <figcaption>Each review lands just before you would forget, and each one makes the memory last longer.</figcaption>
     </figure>`;
   }
@@ -45021,9 +45013,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      "HOW FOLIO STUDIES YOU" — SAYING WHY IT IS HARD ON PURPOSE (Sep 2026)
      ==========================================================================================
      Half of what this site does to help a reader learn makes studying FEEL worse: spacing a card until
-     they have nearly forgotten it, mixing decks so nothing can be answered from its neighbours, holding
-     back the Reveal button, and putting the background behind an attempt. Every one of those is a
-     DESIRABLE DIFFICULTY — it lowers today's score and raises next month's — and the measured finding
+     they have nearly forgotten it and mixing decks so nothing can be answered from its neighbours.
+     Each is a DESIRABLE DIFFICULTY — it lowers today's score and raises next month's — and the measured finding
      about them is that learners will not choose them, and will switch them off, unless somebody explains
      why. Refutation plus a metacognitive prompt measurably raises adoption; silence lowers it.
 
@@ -45038,12 +45029,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       h: "Rereading feels the most effective. It is close to the least.",
       p: "Reading a paragraph again makes it easier to read, and the ease is mistaken for knowing it — this is well enough established to have a name, the fluency illusion. Highlighting and rereading are rated LOW utility in the standard review of study techniques, below almost everything else on the list, and the reason they survive is that they feel wonderful while you do them.",
-      w: "So Folio puts the answer behind an attempt, and a card's background behind its question, rather than opening on the prose.",
+      w: "Folio shows you the question first. Reveal the answer when you’re ready to check what you remembered.",
     },
     {
       h: "Being tested is not the exam. It is the studying.",
       p: "Retrieving something from memory changes the memory; reading it again mostly does not. Across hundreds of experiments the effect is medium-to-large, it holds in real classrooms as well as laboratories, and it grows the longer you wait before the real test — which is exactly the case a study tool is built for. Trying and failing still helps, provided you are then told the answer.",
-      w: "So the blank on every card is typed into rather than looked at, and “Answer before revealing” exists.",
+      w: "Try to recall the answer before you reveal it. You can choose an option, type in the blank or answer in your head.",
     },
     {
       h: "The day a card feels hardest is the day the review is worth most.",
@@ -45693,12 +45684,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         </div>`;
 
       const cardRoot = root.querySelector(".study-card");
-      /* Re-checks whether the reader has attempted the blank, under the "Answer before revealing" policy.
-         It is declared HERE, above the phrasing cycler, and assigned further down where the policy is
-         read: the cycler replaces the question element and with it every `.blank-input`, so a card whose
-         phrasing is stepped needs the state re-derived rather than a listener that no longer has an
-         element under it. `null` while the policy is off, which is most cards. */
-      let syncAttempt = null;
       shownAt = Date.now();   // the question is on screen — the per-review log times from here (see the declaration)
       cardActiveMs = 0; cardTickAt = shownAt;
       openLinks(cardRoot);
@@ -45721,7 +45706,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         mountCardMaps(qEl);
         fitFlagShots(qEl);
         if (revealed) gradeCloze(qEl, c.answer);   // the blank stays filled in — reveal is not undone by this
-        if (syncAttempt) syncAttempt();               // a fresh blank is an unattempted one (see deckAttempt)
         const n = cardRoot.querySelector("#qcN"); if (n) n.textContent = (qIdx + 1) + " / " + pool.length;
         persistStudy();
       };
@@ -45799,16 +45783,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         renderCard();
       }
 
-      // Only require an attempt on cards that actually offer choices or a field to type in.
-      /* ATTEMPT_SEL is both kinds of typed answer: a cloze card's blanks, and an artwork card's own
-         fields (see the ARTWORK CARDS block). One selector rather than two branches, so a policy about
-         effort cannot come to mean two different things on two formats. */
-      const ATTEMPT_SEL = ".question .blank-input, .question .art-input";
-      const attemptOn = deckAttempt(cardEntryId(id)) && !!(choices || cardRoot.querySelector(ATTEMPT_SEL));
-      /* RECALL IN FULL (see deckRecall). The box sits between the question and the Reveal button, which is
-         where the reader's attention already is; it is a plain textarea for cardNoteHTML's reason (nothing
-         to sanitize, and the units and spelling passes cannot reach a field's value). It is NOT required
-         before revealing — that is `attempt`'s job, and stacking two gates would make a habit into a lock. */
+      // Recall in full adds an optional text box for comparison with the answer.
       const recallOn = deckRecall(cardEntryId(id));
       let recallEl = null;
       if (recallOn) {
@@ -45827,25 +45802,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         showAnswer(true);
       });
       const actions = root.querySelector("#actions");
-      actions.innerHTML = '<div class="reveal-cta">' +
-        '<button class="btn" id="reveal-btn"' + (attemptOn ? " disabled" : "") + ">" + (recallOn ? "Reveal and compare" : "Reveal answer") + "</button>" +
-        (attemptOn ? '<span class="reveal-hint" id="revealHint">' + (choices ? "Choose an answer" : "Type your answer") + ' to reveal the card.</span>' : "") +
-        "</div>";
-      const revealBtn = root.querySelector("#reveal-btn");
-      revealBtn.addEventListener("click", () => showAnswer(true));
-      if (attemptOn && !choices) {
-        const hint = root.querySelector("#revealHint");
-        // any typed character is enough: this asks for an ATTEMPT, not for the right answer
-        const sync = () => {
-          const any = [...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim());
-          revealBtn.disabled = !any;
-          if (hint) hint.hidden = any;
-        };
-        syncAttempt = sync;
-        // DELEGATED, so a blank replaced by the phrasing cycler is still watched — `input` bubbles, and a
-        // per-field listener would be lost the moment `setupCloze` ran again on a new element
-        cardRoot.addEventListener("input", sync);
-      }
+      actions.innerHTML = '<div class="reveal-cta"><button class="btn" id="reveal-btn">' +
+        (recallOn ? "Reveal and compare" : "Reveal answer") + "</button></div>";
+      actions.querySelector("#reveal-btn").addEventListener("click", () => showAnswer(true));
 
       /* `fromReader` is true only when a person asked for the answer — the button, Enter, Space. It is what
          the automatic read-aloud below keys on, because showAnswer also runs from the restore line at the
@@ -45870,16 +45829,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             if (rb) { rb.classList.remove("waiting"); rb.removeAttribute("aria-busy"); }
             if (!revealed && cardRoot.isConnected) showAnswer(fromReader);
           });
-          return;
-        }
-        /* THE ONE GUARD, and it is here rather than on the button because Space and Enter reveal too and
-           three copies of a rule is two too many. `fromReader` is exactly the right test: the restore
-           line at the foot of `renderCard` re-opens an already-revealed card after a reload, a language
-           switch or an undo, and that call must never be refused. */
-        if (attemptOn && fromReader && !picked &&
-            ![...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim())) {
-          const f = cardRoot.querySelector(ATTEMPT_SEL);
-          if (f) { try { f.focus({ preventScroll: true }); } catch (e2) { f.focus(); } }
           return;
         }
         revealed = true;
@@ -48564,8 +48513,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      THE PROMPT NAMES THE COUNTRY AND CARRIES NO CLOZE BLANK, which is the one place this format departs
      from every other card on the site. There is nothing to type: the answer is a drawing, and the reader
      grades it themselves on the four buttons the grade bar already has — which is what self-assessment on
-     this site has always been, so the format needs no marking of its own. `ATTEMPT_SEL` finds no field,
-     so the "Answer before revealing" policy correctly stands down rather than locking the card shut.
+     this site has always been, so the format needs no marking of its own.
 
      THE `src` IS INJECTED AT THE REVEAL AND IS NOT IN THE MARKUP BEFORE IT. Two reasons, and the second
      is the bigger one: a picture present and hidden is a picture the browser may still fetch, so 229
@@ -51834,6 +51782,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   let _imgViewer = null;
   function closeImageViewer() {
     if (!_imgViewer) return;
+    if (_imgViewer.tagName === "DIALOG") _imgViewer.close();
     _imgViewer.remove(); _imgViewer = null;
     document.removeEventListener("keydown", _ivKey, true);
   }
@@ -51863,7 +51812,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function openMediaViewer(img, vsrc) {
     closeImageViewer();
-    const ov = document.createElement("div");
+    // Keep an inline diagram vector-sharp and in the current theme at every zoom level.
+    const diagram = img.diagram instanceof SVGSVGElement ? img.diagram.cloneNode(true) : null;
+    const ov = document.createElement(diagram ? "dialog" : "div");
     ov.className = "img-viewer" + (vsrc ? " vid-viewer" : "");
     const credit = (img.credit || "").trim();
     const creditHTML = mediaCreditHTML(credit);
@@ -51892,9 +51843,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ov.innerHTML =
       (vsrc
         ? '<div class="iv-stage iv-vidstage">' + videoPlayerHTML(vsrc, img.title, "iv-vid", true) + metaHTML + "</div>"
-        : '<div class="iv-stage"><img class="iv-img' + (img.viewClass ? " " + esc(img.viewClass) : "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || "") + '" draggable="false">' + metaHTML + "</div>") +
+        : '<div class="iv-stage">' + (diagram ? "" : '<img class="iv-img' + (img.viewClass ? " " + esc(img.viewClass) : "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || "") + '" draggable="false">') + metaHTML + "</div>") +
       '<button class="iv-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>';
     document.body.appendChild(ov);
+    if (diagram) {
+      diagram.classList.add("iv-img", "iv-curve");
+      diagram.removeAttribute("aria-hidden");
+      diagram.setAttribute("role", "img");
+      diagram.setAttribute("aria-label", img.alt);
+      ov.querySelector(".iv-stage").prepend(diagram);
+      ov.setAttribute("aria-label", img.label);
+      ov.addEventListener("cancel", closeImageViewer);
+      ov.showModal();
+    }
     _imgViewer = ov;
     document.addEventListener("keydown", _ivKey, true);
     // a video owns every pointer gesture inside its own frame (scrub, volume, fullscreen), so the
@@ -51945,7 +51906,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            centre of the image — which is how "a click on the image closes it" came to be reported: the tap
            toggle could not fire and the close-on-backdrop branch took every press. A pointerdown's own
            target is resolved BEFORE the capture it sets, so it is the honest one. */
-        drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false, onImg: e.target === im };
+        drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false, onImg: im.contains(e.target) };
       }
     });
     stage.addEventListener("pointermove", (e) => {
@@ -58490,7 +58451,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "</div>").join("");
     // the forgetting curve, drawn in theme colours: memory fading without help (dashed), and the same
     // memory lifted by reviews timed just before the fall — each hop longer than the last
-    const curveSVG = forgettingCurveFigureHTML();
+    const curveSVG = forgettingCurveFigureHTML(true);
     const step = (n, b, s) => `<li><span class="hi-num">${n}</span><div class="ms-body"><b>${b}</b><span>${s}</span></div></li>`;
     // …and the same wrapper the changelog body needed, for the same reason: the answer's own padding was
     // keeping a shut question ~18px tall and letting a clipped line of the answer show through it.
@@ -58632,6 +58593,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </ul>
         </div>
       </div>`;
+    const curve = root.querySelector(".msn-curve-open");
+    curve.addEventListener("click", () => openImageViewer({
+      diagram: curve.querySelector("svg"), label: "Memory curve",
+      alt: curve.closest("figure").querySelector("figcaption").textContent
+    }));
     root.querySelectorAll(".clog-head").forEach((b) => b.addEventListener("click", () => {
       const day = b.closest(".clog-day");
       const open = day.classList.toggle("open");
@@ -58946,16 +58912,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><button class="btn ghost" id="schedOpen" type="button" aria-describedby="schedOpenWhat">${schedModeOf(null) === "fsrs" ? "FSRS \u00b7 " + Math.round(deckSchedCfg(null).retention * 100) + "%" : "SM-2"}</button><span id="schedOpenWhat" hidden>The scheduler in force. Opens the scheduling options.</span></div>
           </div>
           <div class="set-row">
-            ${/* ANSWER BEFORE REVEALING (Sep 2026) — the one switch for every deck (a per-deck override stood
-                  beside it until Oct 2026, on request). It is off by default because it makes studying harder on purpose, which is a thing to be
-                  opted into rather than done to somebody — the same line the site-wide read-aloud switch
-                  draws. The copy states the finding rather than the mechanism, since the mechanism ("the
-                  Reveal button is disabled") is visible on the card and the reason is not. */""}
-            ${info("Answer before revealing", "Require a choice or a typed answer before revealing the card.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
-            <div class="ctl"><div class="switch ${S.settings.attemptFirst ? "on" : ""}" id="sw-attempt" role="switch" aria-label="Answer before revealing" tabindex="0" aria-checked="${!!S.settings.attemptFirst}"></div></div>
-          </div>
-          <div class="set-row">
-            ${/* RECALL IN FULL — see deckRecall. Off by default, on the same reasoning: it makes studying
+            ${/* RECALL IN FULL — see deckRecall. Off by default because it makes studying
                   harder on purpose. The copy says what the reader will be asked to DO, since the point is
                   a habit rather than a setting. */""}
             ${info("Recall in full", "Asks you to write all you remember before the answer shows.", "Not just the missing word: everything you can remember about the term. What you wrote is put beside the answer so you can mark it yourself, and then thrown away. Nobody sees it and nothing is stored.")}
@@ -59288,7 +59245,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        Settings page is not one of the three that mount it, so nothing would repaint it away by itself, and a
        panel still floating over the page a switch has just disabled reads as a switch that did nothing. */
     { const sb = root.querySelector("#schedOpen"); if (sb) sb.addEventListener("click", openSchedSheet); }
-    wireSwitch("#sw-attempt", () => !!S.settings.attemptFirst, (v) => { S.settings.attemptFirst = v; });
     wireSwitch("#sw-recall", () => !!S.settings.recallFirst, (v) => { S.settings.recallFirst = v; });
     wireSwitch("#sw-lightdata", () => lightMode(), (v) => {
       S.settings.saveData = v;

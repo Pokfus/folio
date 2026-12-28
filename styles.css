@@ -2614,6 +2614,18 @@ body.night .gloss-book{background:linear-gradient(105deg, color-mix(in srgb, var
   display:flex; flex-direction:column;
 }
 .img-viewer.show{opacity:1;}
+dialog.img-viewer{
+  width:100vw; height:100vh; height:100dvh; max-width:100%; max-height:100%;
+  margin:0; border:0; padding:0; overflow:hidden; background:var(--card);
+}
+dialog.img-viewer .iv-stage{padding:60px 0;}
+dialog.img-viewer .iv-close{
+  top:max(12px, env(safe-area-inset-top)); right:max(12px, env(safe-area-inset-right));
+  background:var(--paper-2); border:1px solid var(--rule); color:var(--ink);
+}
+dialog.img-viewer .iv-close:hover{background:var(--indigo-wash);}
+dialog.img-viewer .iv-curve{width:100%; max-width:100%; height:auto; background:var(--card); padding:1vmin;}
+@media (max-width:640px){.iv-curve text{font-size:14px;}}
 /* A COLUMN, because the caption is inside it (Sep 2026, on request: the title, description and source
    "should stick to the bottom of the image rather than the bottom of the page"). The picture and its
    words are one centred group, so the caption is directly under the image whatever shape the image is —
@@ -4081,9 +4093,10 @@ body.no-anim .daily-quote figcaption::before{animation:none;}
 .dq-translate{
   display:inline-grid; flex:none; place-items:center; vertical-align:middle; width:28px; height:28px;
   margin:-5px 0 -5px 3px; padding:0; border:0; border-radius:7px; cursor:pointer;
-  background:transparent; color:var(--indigo);
+  background:transparent; color:#A9ADB5;
 }
-.dq-translate svg{width:17px; height:17px;}
+.dq-translate svg{width:11px; height:11px;}
+body.hc .dq-translate{color:var(--ink-soft);}
 .dq-translate:is(:hover,:focus-visible){background:var(--indigo-wash);}
 .dq-translate:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:1px;}
 .daily-quote:focus{outline:none;}
@@ -6350,6 +6363,8 @@ button.game-tile .gt-glyph{opacity:.14;}
   background:color-mix(in srgb, var(--msn-accent, var(--indigo)) 12%, transparent); color:var(--msn-accent, var(--indigo));}
 .msn-chip svg{width:18px; height:18px; display:block;}
 .msn-curve{margin:22px 0 4px; padding:18px 16px 14px; background:color-mix(in srgb, var(--indigo) 5%, transparent); border-radius:12px;}
+.msn-curve-open{display:block; width:100%; padding:0; border:0; border-radius:6px; background:transparent; cursor:zoom-in;}
+.msn-curve-open:focus-visible{outline:2px solid var(--indigo); outline-offset:4px;}
 .msn-curve svg{display:block; width:100%; height:auto;}
 .msn-curve figcaption{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint); text-align:center; margin-top:10px;}
 /* editorial drop cap on the intro's first paragraph (suppressed while that paragraph is being edited) */
@@ -8883,11 +8898,6 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 
 .pt-you{color:var(--ink-faint); font-style:italic;}
 
-/* Answer before revealing (see deckAttempt in app.js). */
-.reveal-cta{display:flex; gap:10px; align-items:center; flex-wrap:wrap; justify-content:center;}
-.reveal-cta .btn:disabled{opacity:.45; cursor:not-allowed;}
-.reveal-hint{font-size:calc(12.5px * var(--fs)); color:var(--ink-faint); flex-basis:100%; text-align:center;}
-.reveal-hint[hidden]{display:none;}
 /* Highlight Again after a wrong choice. */
 .grade.grade-suggest{box-shadow:inset 0 0 0 2px currentColor;}
 

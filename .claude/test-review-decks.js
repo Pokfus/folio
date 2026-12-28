@@ -419,10 +419,9 @@ const SETTINGS = {
     await page.reload();
     await options.first().waitFor();
     check("a reload preserves the order of the choices", JSON.stringify(await terms()) === JSON.stringify(initial));
-    await page.keyboard.press("Space");
-    check("Answer before revealing waits for a choice and has no separate skip button",
-      !await page.$("#reveal.show") && await page.locator("#actions button").count() === 1 &&
-      await page.locator("#reveal-btn").isDisabled() && await page.locator("#revealHint").textContent() === "Choose an answer to reveal the card.");
+    check("even a save with the old answer requirement can reveal without a choice",
+      await page.locator("#actions button").count() === 1 && await page.locator("#reveal-btn").isEnabled() &&
+      !await page.$("#revealHint"));
     await options.filter({ hasNotText: "Prehistory" }).first().click();
     await page.waitForSelector("#reveal.show");
     check("the result uses a tick and cross and announces the answer without a letter",
@@ -491,14 +490,6 @@ const SETTINGS = {
     await page.reload();
     await study("wh-001");
     check("a deck can override its collection", await options.count() === 4 && !await page.$(".blank-input"));
-    await home();
-    await page.evaluate(() => {
-      const state = JSON.parse(localStorage.folio_v1);
-      delete state.settings.attemptFirst;
-      localStorage.folio_v1 = JSON.stringify(state);
-    });
-    await page.reload();
-    await study("wh-001");
     await page.click("#reveal-btn");
     await page.waitForSelector("#reveal.show");
     check("revealing without a choice shows the answer without suggesting or submitting a grade",
@@ -532,7 +523,7 @@ const SETTINGS = {
        both curated and imported") — it used to be containers only. It sits before Remove, which stays
        last, being the one row that takes the deck off the list. */
     /* COLOUR AND ICON LEFT BOTH SHEETS in Oct 2026 (on request: "remove the following options. Icon. Color."), and
-       ANSWER BEFORE REVEALING, RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
+       RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
       menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
@@ -1278,8 +1269,8 @@ const SETTINGS = {
       const b = document.querySelector("#schedOpen");
       return { present: !!b, label: b ? b.textContent.trim() : "", attempt: !!document.querySelector("#sw-attempt"), recall: !!document.querySelector("#sw-recall") };
     });
-    check("Settings carries a Scheduling row reading SM-2, beside Answer before revealing and Recall in full",
-      setRow.present && setRow.label === "SM-2" && setRow.attempt && setRow.recall, JSON.stringify(setRow));
+    check("Settings keeps Scheduling and Recall in full without the answer requirement",
+      setRow.present && setRow.label === "SM-2" && !setRow.attempt && setRow.recall, JSON.stringify(setRow));
     await page.evaluate(() => document.querySelector("#schedOpen")?.click());
     await page.waitForTimeout(500);
     const both = await page.evaluate(() => [...document.querySelectorAll("[data-sched]")].map((x) => x.querySelector("b").textContent + (x.classList.contains("on") ? "*" : "")));

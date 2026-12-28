@@ -344,26 +344,11 @@ const server = http.createServer((req, res) => {
   pictureBlocked = false;
   await study(card.id);
 
-  /* ---------- 3b. the answer-before-revealing policy sees these fields ---------------------- */
-  sect("3b. \"Answer before revealing\" recognises the three fields");
-  /* ATTEMPT_SEL had to learn about `.art-input`, and a gate that silently stops engaging on one format
-     looks exactly like a reader who has not turned the policy on. Re-studied with `attemptFirst` set. */
-  await page.addInitScript(() => {
-    const S = JSON.parse(localStorage.getItem("folio_v1") || "{}");
-    S.settings = Object.assign({}, S.settings, { attemptFirst: true });
-    localStorage.setItem("folio_v1", JSON.stringify(S));
-  });
-  await study(card.id);
-  const gate = await page.evaluate(() => ({
-    held: !!document.querySelector("#reveal-btn").disabled,
-    hint: !!document.querySelector("#revealHint"),
-    buttons: document.querySelectorAll("#actions button").length,
-  }));
-  ok("the only reveal button waits for a typed answer", gate.held && gate.hint && gate.buttons === 1, gate);
-  await page.fill("#artf-artist", "x");
-  await page.waitForTimeout(200);
-  ok("…and any one of the three fields releases it",
-     !(await page.evaluate(() => !!document.querySelector("#reveal-btn").disabled)));
+  sect("3b. reveal an artwork with empty fields");
+  ok("all three fields can stay blank", await page.locator(".question .art-input").evaluateAll((fields) =>
+    fields.length === 3 && fields.every((f) => !f.value)));
+  ok("the single reveal button is enabled", await page.locator("#actions button").count() === 1 &&
+    await page.locator("#reveal-btn").isEnabled());
   await page.click("#reveal-btn");
   await page.waitForSelector("#reveal.show");
   ok("the ordinary reveal shows the artwork answer", await page.evaluate(() => !!document.querySelector(".answer")));

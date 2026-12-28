@@ -512,7 +512,7 @@ if (isFlag) {
      and looks entirely normal doing it.
    · ITS PROMPT CARRIES NO CLOZE BLANK, which is the one place this format departs from every other card
      here. There is nothing to type: the answer is a drawing. A blank would put an ungradeable input on
-     the card and, under the "Answer before revealing" policy, a gate the reader could never pass.
+     the card.
    · AND ITS PROMPT MUST NAME THE COUNTRY. The whole question is "draw THIS flag", so a prompt that does
      not say whose is a card asking for nothing — and it is exactly the shape a copy-and-paste from the
      card above would produce. */
@@ -532,7 +532,7 @@ if (isDraw) {
   }
   card.questions = [];
   if (/class="blank"/.test(String(card.question || ""))) {
-    console.error("ERROR: a draw card's prompt carries NO cloze blank — the answer is a drawing, so there is nothing to type. A blank here also arms the \"Answer before revealing\" policy against a field the reader can never fill.");
+    console.error("ERROR: a draw card's prompt carries NO cloze blank — the answer is a drawing, so there is nothing to type.");
     process.exit(1);
   }
   const ansT = String(card.answerText || "").trim();

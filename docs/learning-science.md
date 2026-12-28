@@ -267,23 +267,12 @@ the rest of the collection late — so it must not be the default; offer it, exp
 
 ## B. Making the retrieval act harder in the right way
 
-### 4. Attempt before reveal
+### 4. Optional retrieval practice
 
-> **Shipped in September 2026.** A single switch in Settings → Study applies to all decks.
-
-**Finding.** Retrieval *effort* is the mechanism. Pressing Space and reading the answer is a rereading
-trial wearing a flashcard's clothes.
-
-**What the reader sees.** With **Answer before revealing** off, the default, readers can reveal
-without guessing. Turning it on requires a choice or a typed answer on cards that accept one.
-Choosing an option reveals the answer immediately. Typing in a blank or an artwork field enables
-the reveal button. A wrong choice highlights **Again**, and the reader chooses the grade.
-
-**How it's built.**
-- `deckAttempt` reads `S.settings.attemptFirst`.
-- `showAnswer(fromReader)` checks the same condition for the reveal button, Enter and Space.
-  Restoring an already revealed card bypasses the check.
-- `syncAttempt` updates the button when the question's input fields change.
+Readers can try to remember the answer in their heads, type it or choose an option.
+They can reveal any card without entering an answer, even with a save that used to
+require one. Choosing an option reveals the answer immediately. A wrong choice
+highlights **Again**, and the reader chooses the grade.
 
 **Tests.** Run `test-learning.js`, `test-review-decks.js` and `test-artwork-cards.js`.
 
@@ -668,7 +657,7 @@ control it justifies linked beside it:
 > the feeling of fluency is the thing that misleads. *→ Background after the attempt*
 >
 > **Being tested is not the exam. It is the studying.** Retrieving a fact changes the memory; reading
-> it again mostly does not. *→ Answer before revealing*
+> it again mostly does not. *→ Retrieval practice*
 >
 > **The day a card feels hardest is the day the review is worth most.** That is why Folio waits until
 > you have nearly forgotten. *→ Scheduling*
@@ -908,13 +897,8 @@ is the quietest way a guard can stop guarding. Both now press `#opSkip` if it is
 would, guarded so it is a no-op if the page stops asking. **A SUITE THAT REACHES A CARD THROUGH THE
 COLLECTIONS PAGE HAS TO PRESS THROUGH THIS**, and a check that counts what it found should assert
 that it found ANY.
-· **`deckAttempt` — ANSWER BEFORE REVEALING.** The Settings page's switch, one for every deck (it was a policy
-in `DECK_OPT_INHERIT` with that switch as its default until Oct 2026, on request), **off by default**. **ONE guard, in `showAnswer`, keyed on `fromReader`** — the button, Enter
-and Space all go through it, and the restore path that re-opens an already-revealed card after a reload
-must never be refused. The button waits for a choice or typed answer on cards that support one.
-`setupCloze` deliberately leaves a touch reader's
-keyboard down. `syncAttempt` is declared ABOVE the phrasing cycler and assigned below it, because the
-cycler replaces the question element and every `.blank-input` in it.
+· **`showAnswer`** accepts an empty answer. Enter reveals from a blank, and Space
+reveals when the reader is outside a text field. A touch reader can tap the blank to type.
 · **`elabPromptHTML` — ONE ELABORATION PROMPT PER SESSION, AND IT IS NOW THREE QUESTIONS WITH THEIR
 ANSWERS BEHIND CHEVRONS** (Sep 2026, on request: the Think it through section "should read three
 common/important why-questions about the answer term, with behind each question a 'show answer' button

@@ -14,8 +14,7 @@
  *     deck's 1s sat beyond the slice. Nothing throws either way; the reader just meets the wrong card.
  *   · THE ORDER PICKER intercepts the FIRST study of a deck. Asked twice it is a wall; asked never it is a
  *     feature nobody meets. Both look like "working" from one side.
- *   · ANSWER BEFORE REVEALING has three doors (the button, Enter, Space) and one guard. A guard that
- *     misses one door is a policy that silently does nothing on a keyboard.
+ *   · Revealing a card always works without a guess, including on an older save.
  *   · THE ELABORATION BUDGET is one prompt per session. Two prompts a card is prompt fatigue; zero is a
  *     feature that shipped inert.
  *   · THE CONFUSION REGISTER reads the typed guess `gradeCloze` used to discard. If the capture breaks,
@@ -177,7 +176,7 @@ head("5) the wiring that cannot be seen from the page");
   check("every order has a note", ["ordered", "random", "difficulty"].every((k) => new RegExp("^\\s+" + k + ":", "m").test(src.slice(src.indexOf("const DECK_ORDER_NOTE"), src.indexOf("function deckOrdersFor")))));
   check("Ordered deals Folio's own collections front to back, not round-robin",
     /function studyOrder[\s\S]{0,1400}deckOrderMode\(entryId\) === "ordered" && !ids\.some\(isCommunityCard\)\) return pair \? pairOrder\(ids\) : ids;\s*\n\s*return robinOrder/.test(src));
-  check("`attempt` is one switch for every deck, not a per-deck policy (Oct 2026)", !/DECK_OPT_INHERIT = \[[^\]]*"attempt"/.test(src));
+  check("the retired answer requirement is absent from defaults and sync", !src.includes("attemptFirst"));
   check("the two registers are in PROGRESS_FIELDS (pretest dropped, Oct 2026)",
     /PROGRESS_FIELDS = \[[^\]]*"confused"[^\]]*"orderPicked"/.test(src) && !/PROGRESS_FIELDS = \[[^\]]*"pretest"/.test(src));
   check("the two registers have defaults", /confused: \{\}/.test(src) && !/pretest: \{\}/.test(src) && /orderPicked: \{\}/.test(src));
@@ -189,7 +188,7 @@ head("5) the wiring that cannot be seen from the page");
   check("gradeCloze hands the typed guess back", /function gradeCloze\(qEl, answer\) \{\s*\n\s*if \(!qEl\) return \[\];/.test(src));
   check("the order page goes straight to studying, whatever was picked", /setOrderPicked\(entry, mode\);\s*\n\s*route\("study", \{ scope \}\);/.test(src));
   check("styles exist for every new block",
-    [".crit-pip", ".op-card", ".elab", ".leadsto", ".confuse-row", ".fg-track", ".how-claim", ".reveal-hint"]
+    [".crit-pip", ".op-card", ".elab", ".leadsto", ".confuse-row", ".fg-track", ".how-claim"]
       .every((c) => css.indexOf(c) >= 0));
   // the ad-blocker trap: never name a class `ad-…` (see CLAUDE.md)
   const newClasses = ["crit-row", "op-card", "elab", "leadsto", "lt-go", "confuse-row", "fg-col", "how-claim"];
@@ -325,27 +324,18 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
     check("the first card dealt carries the deck's LOWEST difficulty rating", first.shown != null && first.shown === first.easiest, JSON.stringify(first));
     check("…and nothing was recorded before it", (await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("folio_v1")).cards || {}).length)) === 0);
 
-    head("8) answer before revealing");
+    head("8) reveal without a guess on an older save");
     await seed({ active: ["wh-evolution"], cards: {}, deckOpts: { "wh-evolution": { answerMode: "write" } },
                  orderPicked: { "review:all": "" }, settings: Object.assign({}, await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).settings), { attemptFirst: true }) });
     await startStudy();
-    check("Reveal is held back", await page.$eval("#reveal-btn", (e) => e.disabled));
+    check("a blank answer leaves Reveal enabled", await page.locator("#reveal-btn").isEnabled());
     check("Reveal is the only action", await page.locator("#actions button").count() === 1);
-    check("the hint asks for a typed answer", await page.locator("#revealHint").textContent() === "Type your answer to reveal the card.");
-    await page.keyboard.press("Space"); await page.waitForTimeout(250);
-    check("Space does not get past it either", !(await page.$eval("#reveal", (e) => e.classList.contains("show"))));
-    await page.keyboard.press("Enter"); await page.waitForTimeout(250);
-    check("nor does Enter", !(await page.$eval("#reveal", (e) => e.classList.contains("show"))));
-    await page.click(".question .blank-input");
-    await page.type(".question .blank-input", "Stone Age");
-    await page.waitForTimeout(200);
-    check("typing anything opens it — an ATTEMPT, not the right answer", !(await page.$eval("#reveal-btn", (e) => e.disabled)));
-    await page.click("#reveal-btn"); await page.waitForTimeout(500);
-    check("a missed card draws no \"Not quite\" box (removed 2026-11-22)", !(await page.$(".miss-lead")));
+    await page.locator(".question .blank-input").first().press("Enter");
+    await page.waitForSelector("#reveal.show");
+    check("Enter on an empty field reveals without grading", await page.locator(".grade").count() > 0 && !await page.$(".grade-suggest"));
 
     head("9) the confusion register, and an elaboration prompt on every card");
-    await seed({ active: ["wh-evolution"], cards: {}, confused: {}, orderPicked: { "review:all": "" },
-                 settings: Object.assign({}, await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).settings), { attemptFirst: false }) });
+    await seed({ active: ["wh-evolution"], cards: {}, confused: {}, orderPicked: { "review:all": "" } });
     await startStudy();
     const elab = [];
     for (let i = 0; i < 6; i++) {
@@ -354,6 +344,7 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
       if (f) { await f.click(); await f.type("Stone Age"); }
       await page.click("#reveal-btn").catch(() => {});
       await page.waitForTimeout(280);
+      if (!i) check("a missed card draws no extra hint box", !await page.$(".miss-lead"));
       elab.push((await page.$$(".elab")).length);
       await page.click('.grade[data-g="good"]').catch(() => {});
       await page.waitForTimeout(320);
