@@ -2019,6 +2019,10 @@ body.no-tts .ans-cn .ac-say{display:none;}
   position:relative; margin:2px 0 16px; border-radius:10px; overflow:hidden;
   border:1px solid var(--rule); background:var(--paper-2); box-shadow:var(--shadow-sm);
 }
+.mc-caption{margin:0 0 9px; font:400 calc(13px * var(--fs))/1.5 var(--sans); letter-spacing:normal; color:var(--ink-soft); overflow-wrap:anywhere;}
+.mc-caption b{font-weight:600; color:var(--ink);}
+.mc-caption .wk-sw{display:inline-block; margin-right:6px; vertical-align:baseline;}
+.mc-context:not([hidden]){display:block; flex-basis:100%; color:var(--ink-soft); font:400 calc(12px * var(--fs))/1.5 var(--sans); margin-top:3px;}
 .study-card .map-card{box-shadow:none;}
 .mc-canvas{
   display:block; width:100%; height:clamp(210px, 42vh, 340px);
@@ -2031,8 +2035,7 @@ body.no-tts .ans-cn .ac-say{display:none;}
   position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;
   max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;
 }
-/* the scope switch, top-left (2026-11-18): this collection's studied places, or every studied place in History, Science and Philosophy (atlas-windows.js mountScope) */
-.mc-no-places{position:absolute; left:9px; top:48px; max-width:calc(100% - 78px); padding:6px 9px; border-radius:6px; background:var(--card); color:var(--ink); font-size:.8rem; pointer-events:none;}
+/* Top left: the card's places alone or with studied places from this collection (atlas-windows.js mountScope). */
 .mc-scope{position:absolute; left:9px; top:9px; display:flex; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:color-mix(in srgb, var(--card) 88%, transparent);}
 .mc-scope button{border:0; background:transparent; color:var(--ink-soft); font:600 calc(11px * var(--fs, 1))/1 var(--sans); padding:7px 9px; min-height:29px; cursor:pointer;}
 .mc-scope button + button{border-left:1px solid var(--rule);}
@@ -2400,7 +2403,7 @@ body.wb-down .study-card.draw-card .scratch{display:none;}
 /* above the window, under the section's heading (2026-11-18): a little air below it, none above */
 .card-loc > .war-key{margin:4px 0 10px;}
 .war-key .wk-side{display:inline-flex; align-items:baseline; gap:6px; font:400 calc(12px * var(--fs))/1.5 var(--sans); color:var(--ink-soft);}
-.war-key .wk-sw{
+.war-key .wk-sw, .mc-caption .wk-sw{
   flex:none; width:calc(11px * var(--fs)); height:calc(11px * var(--fs)); border-radius:3px;
   border:1.5px solid; align-self:center;
 }

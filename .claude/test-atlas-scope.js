@@ -37,17 +37,23 @@ const srv = http.createServer((rq, rs) => {
     await page.waitForTimeout(800);
   };
   const state = () => page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"), sc = h.querySelector(".mc-scope"); return { scope: sc ? [...sc.querySelectorAll("button")].map((x) => x.dataset.scope + (x.classList.contains("on") ? "*" : "")) : null, marks: h._folioMap.boxes().marks.length, names: h._folioMap.boxes().names.map((n) => n.text) }; });
-  // no zoom buttons since 2026-12-15: the wheel zooms out as the old − button did (×1/1.45 a notch)
+  const caption = () => page.$eval(".card-loc .map-card", (map) => {
+    const key = map.previousElementSibling;
+    if (!key || !key.matches(".mc-caption") || key.getBoundingClientRect().bottom > map.getBoundingClientRect().top) return "";
+    return key.innerText;
+  });
   const wheelOut = async () => { const b = await page.$(".card-loc .mc-canvas").then((e) => e.boundingBox()); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.mouse.wheel(0, 248); };
   await up("rm-008");
   for (let i = 0; i < 3; i++) { await wheelOut(); await page.waitForTimeout(400); }   // out to the whole of Italy and Greece
   await page.waitForTimeout(1500);
   const a0 = await state();
+  check("a region with no authored note has a caption above the window", /Villanovan culture.*extent/.test(await caption()));
   check("a card window carries the scope switch, Card and Collection, Card on for a new reader", !!a0.scope && a0.scope.join() === "card*,col", JSON.stringify(a0.scope));
   await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
   const a = await state();
+  check("Collection explains its extra places and home marker", /Rome.*studied/.test((await caption()).replace(/\s+/g, " ")));
   check("Collection can be chosen", a.scope.join() === "card,col*" && a.marks >= a0.marks, a0.marks + " → " + a.marks);
   await up("gr-008"); await page.waitForTimeout(800);
   check("the next card opens on Collection after reload", (await state()).scope.join() === "card,col*");
@@ -59,6 +65,7 @@ const srv = http.createServer((rq, rs) => {
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
   const gCard = await state();
+  check("Card keeps its own note without the Collection explanation", /Amnisos/.test(await caption()) && !/studied/.test(await caption()));
   check("Card shows fewer places than Collection on a Greek card (the other studied Greek places gone)", gCard.marks < g0.marks && gCard.names.length < g0.names.length, g0.marks + " marks, " + g0.names.length + " names → " + gCard.marks + ", " + gCard.names.length);
   await up("rm-008");
   for (let i = 0; i < 3; i++) { await wheelOut(); await page.waitForTimeout(400); }
@@ -79,8 +86,25 @@ const srv = http.createServer((rq, rs) => {
   check("Card leaves out the collection home square even after zooming out", await page.evaluate(() =>
     !document.querySelector(".card-loc .map-card")._folioMap.boxes().marks.some((m) => m.kind === "home")));
   await up("gr-144");
+  const note = await caption();
+  check("the alphabet caption explains the ports, the legend and the finds", /Tyre and Byblos.*Phoenician.*Thebes.*Cadmus.*Methone.*Marsiliana/.test(note), note);
+  // Repaint without the note in the card data. Neither pin's name occurs elsewhere
+  // on the card. The drawn places must be independent of any caption or background.
+  await page.evaluate(() => {
+    const old = document.querySelector(".card-loc .map-card"), X = AtlasWindows.lastCtx;
+    const c = X.CARD_BY_ID["gr-144"], map = old.cloneNode(false);
+    map.appendChild(old.querySelector("canvas").cloneNode());
+    old._folioMap.stop(); old.replaceWith(map);
+    const card = { ...c, locator: { ...c.locator, note: "" } };
+    AtlasWindows.startCardWindow(map, { ...X, CARD_BY_ID: { ...X.CARD_BY_ID, [c.id]: card } });
+  });
+  await page.waitForFunction(() => document.querySelector(".card-loc .map-card")._folioMap.settled());
   const alphabet = await state();
-  check("Card excludes unmentioned pins even when authored on the locator itself", !alphabet.names.includes("Tyre") && !alphabet.names.includes("Byblos") && alphabet.names.includes("Methone"), JSON.stringify(alphabet));
+  check("Card draws the primary and additional places even if the text omits them", alphabet.marks === 10 && alphabet.names.includes("Tyre") && alphabet.names.includes("Methone"), JSON.stringify(alphabet));
+  await up("ps-038");
+  check("a life combines a birthplace from the data section and a role from the locator", /Shrewsbury.*birthplace.*Downe.*death/i.test(await caption()), await caption());
+  await up("rm-209");
+  check("the war key and the caption for its campaign sites both survive", !!(await page.$(".card-loc .war-key .wk-win")) && /Saguntum.*Capua.*Zama/.test(await caption()), await caption());
   await up("rm-387");
   const actium = await state();
   check("Actium shows just the battle and Nicopolis", actium.names.sort().join("|") === "Actium|Nicopolis" && actium.marks === 2, JSON.stringify(actium));
