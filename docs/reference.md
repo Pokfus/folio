@@ -6638,6 +6638,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     engines pick the voice from `lang` and ignore `voice` when they disagree, so a fixed `en-US` made every
     voice in Settings sound like the default one. Choosing a voice or a speed plays the sample at once
     (`ttsSample`; the speed only where `ttsCanSpeak()`). Guarded by `test-speak.js` §6.
+    **Answer audio** uses `ttsAnswerText` to read the answer and the displayed data rows in order.
+    It keeps sublines and the reader's era labels and omits the citation numbers.
     **Pause and resume** live in the bottom player. `ttsPlayHTML` draws only the headphones.
     Some device voices ignore native pause or resume. `ttsCancelSpeech` invalidates old callbacks before
     cancelling speech, leaving the player and its position intact. Resume from either the player or the

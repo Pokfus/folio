@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2340 · ongoing.** 16,730 terms, 303 complete, 748 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2366 · ongoing.** 16,738 terms, 303 complete, 748 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+The eight new terms for wh-206 and wh-466 enter the screening queue. Barada has no heading date because the entry describes the river and its irrigation channels across several periods. Samarkand uses the city in the Atlas registry. The paired card checks for Papyrus and Terracotta Army were refreshed without closing either investigation.
 
 ## Resume here
 

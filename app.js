@@ -5278,6 +5278,7 @@
     const m = String(name || "").match(/^(.*?)(\S+)$/);
     if (!m) return [];
     const pre = m[1], w = m[2], out = [];
+    if (/^papyrus$/i.test(w)) out.push(pre + w.slice(0, -2) + "i");
     if (/[^aeiou]y$/i.test(w)) out.push(pre + w.slice(0, -1) + "ies");                 // city -> cities
     else if (/(s|x|z|ch|sh|o)$/i.test(w)) { out.push(pre + w + "es"); out.push(pre + w + "s"); } // hero -> heroes (also lenient +s)
     else out.push(pre + w + "s");                                                       // dragon -> dragons
@@ -25024,9 +25025,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return t.replace(ERA_BCE_RX, "BC").replace(ERA_CE_RX, (m, c, a, rest) => (c || "") + "AD " + a + rest).replace(ERA_CENT_RX, "$1 AD");
   }
   window.FolioEraText = (t) => (eraSystem() === "ad" ? eraText(t) : t);
-  function eraTree(root) {
+  function eraTree(root, foreign) {
     if (!root || eraSystem() !== "ad") return;
-    const foreign = !!(document.querySelector(SPELL_FOREIGN_SEL));
+    if (foreign === undefined) foreign = !!document.querySelector(SPELL_FOREIGN_SEL);
     if (root.nodeType === 3) {
       if (spellSkip(root.parentNode, foreign)) return;
       const v = eraText(root.nodeValue); if (v !== root.nodeValue) root.nodeValue = v;
@@ -25048,9 +25049,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (eraSystem() !== "ad") return;   // the authored labels: no pass, no observer
     eraTree(document.body);
     _eraObserver = new MutationObserver((muts) => {
+      // The editor can insert thousands of rows together. Scan the document once per batch.
+      const foreign = !!document.querySelector(SPELL_FOREIGN_SEL);
       muts.forEach((m) => {
-        if (m.type === "characterData") { eraTree(m.target); return; }
-        m.addedNodes && m.addedNodes.forEach((nd) => eraTree(nd));
+        if (m.type === "characterData") { eraTree(m.target, foreign); return; }
+        m.addedNodes && m.addedNodes.forEach((nd) => eraTree(nd, foreign));
       });
     });
     _eraObserver.observe(document.body, { childList: true, subtree: true, characterData: true });
@@ -29500,13 +29503,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function ttsStrip(html) { const d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
   function ttsQuestionText(c) { return ttsStrip(String((c && c.question) || "").replace(/<span class="blank"[^>]*>[\s\S]*?<\/span>/g, " blank ")); }   // the cloze ____ is read as "blank"
+  function ttsAnswerText(c, container) {
+    const answer = ttsStrip(c.answerText || c.answer);
+    // Read the displayed units and era labels. Footnote numbers belong to the sources.
+    const data = container?.querySelector(".av-row")?.cloneNode(true);
+    if (!data) return answer;
+    data.querySelectorAll("sup.fn").forEach(el => el.remove());
+    data.querySelectorAll("br").forEach(el => el.replaceWith(" "));
+    const rows = [];
+    for (const cell of data.querySelectorAll(".dt-k, .dt-v")) {
+      const text = cell.textContent.replace(/\s+/g, " ").trim();
+      if (!text) continue;
+      if (cell.classList.contains("dt-k")) rows.push(text);
+      else if (!rows.length) rows.push(text);
+      else rows[rows.length - 1] += (cell.classList.contains("dt-sub") ? ", " : ": ") + text;
+    }
+    if (!rows.length) return answer;
+    return [answer, ...rows].map(s => /[.!?]$/.test(s) ? s : s + ".").join(" ");
+  }
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
-      const t = ttsStrip((c && (c.answerText || c.answer)) || "");
+      const t = ttsAnswerText(c, container);
       const parts = [{ text: t, baked: bakedUrl(id, "a", t) }];
       /* the answer's native name stays on the device voice (no commercially-safe Piper voice for any of them). Only a
          Chinese one is `zh`; a Japanese, Korean, Russian or (2026-11-26) ancient Greek one carries its own language,
@@ -46504,7 +46525,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function boldBackgroundNames(paragraphs, key, title, scope) {
     if (!paragraphs.length || !title) return;
     const first = paragraphs[0].querySelector("b, strong");
-    if (first) first.classList.add("ans-term");
+    if (first && !first.classList.contains("ans-term")) {
+      first.classList.add("ans-term");
+      if (paragraphs[0].hasAttribute("data-rich")) first.dataset.autoClass = "1";
+    }
     const names = new Set([title, title.replace(/\s*\([^)]*\)\s*$/, "").trim()]);
     if (key) {
       names.add(glossTitle(key));
@@ -46547,7 +46571,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const hits = [];
       let node;
       while ((node = walk.nextNode())) {
-        if (node.parentElement.closest("a, .ttip, b, strong, sup, .verbatim")) continue;
+        if (node.parentElement.closest("a, .ttip, b, strong, sup, .verbatim, .ans-term")) continue;
         for (const m of node.data.matchAll(rx)) {
           const term = m[0];
           if (seen.has(term.toLowerCase()) || (exact.has(term.toLowerCase()) && !names.has(term))) continue;
@@ -46562,9 +46586,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         range.setEnd(hit.node, hit.end);
         const b = document.createElement("b");
         b.className = "ans-term";
+        if (p.hasAttribute("data-rich")) b.dataset.auto = "1";
         range.surroundContents(b);
       }
     }
+  }
+
+  // The reader and the live editor must mark the same names before looking up glossary links.
+  function formatBackground(absAll, card, scope, off) {
+    const absTaken = off ? off.slice() : [];
+    const G = glossSourcesFor(scope).G;
+    absAll.forEach((abs) => {
+      abs.querySelectorAll(".ttip").forEach((el) => {
+        const k = el.getAttribute("data-k");
+        // The eager glossary carries empty values until its definitions load.
+        if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(...el.childNodes);
+      });
+      abs.normalize();
+    });
+    const answer = card && (card.answerText || card.answer);
+    const key = answer && glossIndexFor(scope).byAnySurface[answer.trim().toLowerCase()];
+    boldBackgroundNames(absAll, key, answer, scope);
+    absAll.forEach((abs) => {
+      autoLinkGlossary(abs, answer, absTaken, scope, card && card.id);
+      abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
+    });
   }
 
   // Prepare the rendered Background: mark the answer and its other names, then
@@ -46582,24 +46628,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        still linked at its FIRST occurrence across both: what the first paragraph linked is passed on to
        the second as already taken. The quotation itself is left alone (it is verbatim). */
     const absAll = Array.from(container.querySelectorAll(".abstract"));
-    const absTaken = off ? off.slice() : [];
-    const G = glossSourcesFor(scope).G;
-    absAll.forEach((abs) => {
-      abs.querySelectorAll(".ttip").forEach((el) => {
-        const k = el.getAttribute("data-k");
-        // `k in G`, never `G[k]`: the eager glossary.js carries every key with an EMPTY text until the lazy
-        // glossary-extra.js lands, so a truthiness test unwrapped every hand-added link (docs/eager-path.md)
-        if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(document.createTextNode(el.textContent));
-      });
-      abs.normalize();
-    });
-    const answer = card && (card.answerText || card.answer);
-    const key = answer && glossIndexFor(scope).byAnySurface[answer.trim().toLowerCase()];
-    boldBackgroundNames(absAll, key, answer, scope);
-    absAll.forEach((abs) => {
-      autoLinkGlossary(abs, answer, absTaken, scope, card && card.id);
-      abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
-    });
+    formatBackground(absAll, card, scope, off);
     /* THE "THINK IT THROUGH" ANSWERS LINK THEIR TERMS TOO (Sep 2026, on request: "add gloss links in the
        Think It Through sections"). Those answers are the card's own cited prose written out in a
        sentence or two, so they name exactly the terms the background names — and a reader met one of
@@ -59786,9 +59815,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function fieldVal(el) {
     if (!el || !el.dataset || !el.dataset.rich) return el ? el.value : "";
     if (!el.textContent.trim() && !el.querySelector("img,hr")) return "";   // a field cleared to just a stray <br>/whitespace stores as truly empty
-    if (el.querySelector('.ttip[data-auto]')) {   // strip the display-only auto gloss links so the saved source stays clean (hand-added links keep their span)
+    if (el.querySelector("[data-auto], [data-auto-class]")) {
       const clone = el.cloneNode(true);
-      clone.querySelectorAll('.ttip[data-auto]').forEach((sp) => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); p.removeChild(sp); });
+      // Discard generated links and bold, retaining authored markup. Turning Bold off leaves
+      // a plain span.ans-term, which keeps the name plain the next time it is rendered.
+      clone.querySelectorAll(".ttip[data-auto], b.ans-term[data-auto]").forEach(sp => sp.replaceWith(...sp.childNodes));
+      clone.querySelectorAll("[data-auto-class]").forEach(sp => {
+        sp.removeAttribute("data-auto-class");
+        sp.classList.remove("ans-term");
+        if (!sp.className) sp.removeAttribute("class");
+      });
+      clone.querySelectorAll("span.ans-term[data-auto]").forEach(sp => sp.removeAttribute("data-auto"));
       clone.normalize();
       return plainSpaces(clone.innerHTML);
     }
@@ -59952,7 +59989,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function richSelfKey(el) { return el && el.dataset.field === "glossdesc" ? adminState.glossKey : null; }   // a glossary description must not link to its own term
   function richAutoLink(el) {   // show the auto gloss links inside a gloss-aware field (skipping the field's own term + removed ones)
     const f = el.dataset.field;
-    if (f === "abstract") autoLinkGlossary(el, (CARD_BY_ID[adminState.card] || {}).answer, glossOffList(adminState.card), undefined, adminState.card);
+    if (f === "abstract") formatBackground([el], CARD_BY_ID[adminState.card], GLOSS_SCOPE_SITE, glossOffList(adminState.card));
     else if (f === "glossdesc") autoLinkGlossary(el, "", [adminState.glossKey].concat(glossOffList(adminState.glossKey)));
   }
   // render a glossary description into el: its HTML (styling + hand-added links) + auto-linked other terms (never itself / removed ones). Caller wires tooltips.
@@ -60996,7 +61033,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const el = host.querySelector('[data-field="' + f + '"]');
       if (!el) return;
       el.innerHTML = o.getField(f);
-      if (o.isEn && f === "abstract") autoLinkGlossary(el, c.answer, o.glossOff || [], o.glossScope, c.id);
+      if (o.isEn && f === "abstract") formatBackground([el], c, o.glossScope, o.glossOff);
       syncEmpty(el);
     });
     // double-click enters editing; blur leaves it (each keystroke saves either way)
@@ -61459,7 +61496,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const el = host.querySelector('[data-field="' + f + '"]');
           if (el && fieldVal(el) !== val) {
             el.innerHTML = val;
-            if (o.isEn && f === "abstract") autoLinkGlossary(el, c.answer, o.glossOff || [], o.glossScope, c.id);
+            if (o.isEn && f === "abstract") formatBackground([el], c, o.glossScope, o.glossOff);
             el.dispatchEvent(new Event("input", { bubbles: true }));
             syncEmpty(el);
           }

@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2365", released: "2026-12-28T11:44Z" };
+window.FOLIO_VERSION = { v: "1.2366", released: "2026-12-28T12:05Z" };
 
 window.CHANGELOG = [
   {
@@ -47,6 +47,8 @@ window.CHANGELOG = [
       "The <b>Atlas</b> zoom controls now show just the plus and minus buttons.",
       "The <b>Atlas</b> timeline spans the full width above the year, play button and jump controls, all visible together.",
       "The <b>card player</b> lets you pause, resume and drag the slider to skip ahead or go back, then closes when the section ends.",
+      "Tap the headphones beside <b>Answer</b> to hear the answer followed by its data section.",
+      "The <b>card editor</b> now shows the same names in bold as the card and remembers when you remove that emphasis.",
       "New readers start with <b>BC / AD</b> date labels and can change them in Settings under Reading.",
       "The <b>World History</b> daily study banner now shows a golden hourglass in a library at sunset.",
       "Swipe left or right on the <b>Daily study</b> banner or tap its chevrons to browse the illustrations for your subjects.",
@@ -59,8 +61,8 @@ window.CHANGELOG = [
       "Multiple-choice answers now use plain buttons without letter labels, and you can still press A to D to answer.",
       "You can always reveal a card without typing or choosing an answer.",
       "Open the memory curve on <b>About Folio</b> full screen, then tap the × at the top right to close it.",
-      "Revised 14 <b>Glossary</b> entries with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
-      "Revised two <b>World History</b> cards, refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
+      "Added eight <b>Glossary</b> entries and revised 14 with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
+      "Revised five <b>World History</b> cards, refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
       "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up.",
       "The Atlas adds 59 selectable states, 53 card links, 6 period names and 4 place dates."

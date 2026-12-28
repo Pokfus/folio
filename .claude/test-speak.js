@@ -469,6 +469,10 @@ const holdRow = (page, match) => page.evaluate((m) => {
   await page.waitForSelector('[data-tts="answer"].tts-playing');
   check("no inline pause controls while reading", await page.locator(".tts-pause").count() === 0);
   const answer = await queued();
+  check("Answer reads the title and all data labels and values without citation numbers", answer ===
+    "Prehistory. Began: c. 2.6 Mya, perhaps c. 3.3 Mya. Ended: from c. 3200 " +
+    (await page.locator(".av-row").first().textContent()).match(/BC[E]?/)[0] +
+    ", Mesopotamia first. English word: ‘prehistoric’, 1851, by Daniel Wilson. Ages: Stone, Bronze, Iron.", answer);
   await toggle.click();
   check("the player pauses speech and offers to resume", !await queued() &&
     await toggle.getAttribute("aria-label") === "Resume");

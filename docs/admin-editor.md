@@ -170,6 +170,9 @@ the whole Save-to-project and auto-save account, verbatim.
 card-styled surface (`.admin-live-card`) whose question / answer / answerDate / abstract are `.ces-field`
 contenteditables, **double-click to edit in place** (blur locks again; every keystroke saves). Above it: the
 formatting ribbon + a meta row (id, chronology, plain `answerText`) + a collapsible "Appears in N decks" picker.
+The Background uses the reader's `formatBackground` on opening and after changes in the HTML source.
+`fieldVal` strips generated bold and glossary links from the saved copy. Turning bold off on an alternate
+name leaves a plain `span.ans-term` so the next render respects the edit.
 Below: a collapsible **whole-card HTML source** (`#cesSrcTa`, sections delimited by `<!-- QUESTION -->`-style
 markers, two-way synced; `.af-src[hidden]{display:none}` is required — the author `display:block` would defeat the
 hidden attribute and leave it permanently expanded). The picture or clip renders in place in **ONE media slot**

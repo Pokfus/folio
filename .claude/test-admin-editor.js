@@ -70,6 +70,33 @@ check("HTML source box opens and fills", await p.evaluate(()=>{
   const ta=document.querySelector("#cesSrcTa"); return !!ta && !ta.hidden && /<!-- QUESTION -->/.test(ta.value) && /<!-- ABSTRACT -->/.test(ta.value);
 }));
 
+// The same alternate names are bold on the card and in its editable background.
+const bg = p.locator('.ces-field[data-field="abstract"]');
+await p.fill("#adminSearch","eg-093");
+await p.click('[data-open="eg-093"]');
+await bg.filter({hasText:"Netjerikhet"}).waitFor();
+const names = () => bg.locator("b, strong").allTextContents();
+check("alternate names show up in the editor", (await names()).join() === "Djoser,Netjerikhet,Tosorthros");
+await p.click("#cesSrcToggle");
+const source = p.locator("#cesSrcTa");
+check("generated formatting stays out of the source", !/ans-term|data-auto|<b>Netjerikhet/.test(await source.inputValue()));
+await source.fill((await source.inputValue()).replace("<b>Djoser</b> was", "<b>Djoser</b> was also"));
+check("source changes reapply the same formatting", (await bg.textContent()).includes("was also") && (await names()).includes("Netjerikhet"));
+await bg.evaluate(el => {
+  el.dispatchEvent(new MouseEvent("dblclick", {bubbles:true}));
+  const text = [...el.querySelectorAll("b")].find(b => b.textContent === "Netjerikhet").firstChild;
+  getSelection().setBaseAndExtent(text, 0, text, text.length);
+  document.execCommand("bold");
+});
+check("turning off a generated bold name records a plain name", (await source.inputValue()).includes('<span class="ans-term">Netjerikhet</span>'));
+await p.goto("http://127.0.0.1:5603/#card/eg-093");
+await p.waitForSelector("#cpgBack .abstract");
+check("the card respects the edit and keeps the remaining name bold",
+  (await p.locator("#cpgBack .abstract b").allTextContents()).join() === "Djoser,Tosorthros");
+await p.goto("http://127.0.0.1:5603/#card/wh-208");
+await p.waitForSelector("#cpgBack .abstract");
+check("papyri is a plural, not an alternate name", (await p.locator("#cpgBack .abstract b").allTextContents()).join() === "Papyrus");
+
 // 2) glossary popup from a study card: click a .ttip and confirm the window opens with nested links
 await p.goto("http://127.0.0.1:5603/#decks",{waitUntil:"load"});await p.waitForTimeout(700);
 await p.evaluate(()=>{const c=document.querySelector("#collection-list-all .collection .collection-row");if(c)c.click();});
@@ -160,6 +187,9 @@ await p.locator("[data-qopen]").first().click();
 check("the quote form fits the mobile pane", await p.isVisible("#qForm") && await p.locator("#adminListItems").evaluate(el=>el.scrollWidth<=el.clientWidth));
 await p.click("#qCancel");
 await p.click('.tabbar [data-route="home"]');
+// A fresh profile can land on the welcome screen before the daily dashboard.
+await p.waitForSelector("#welcome-dashboard, #admin-edit-fab");
+if (await p.isVisible("#welcome-dashboard")) await p.click("#welcome-dashboard");
 await p.click("#admin-edit-fab");
 check("the phone's Admin button opens the dashboard after visiting Quotes", await p.isVisible(".dsh-wrap"));
 await p.setViewportSize(desktop);
