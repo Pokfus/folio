@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-28T01:08:18.956Z",
+ "generated": "2026-12-28T14:30:41.005Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 695,
  "sources": [
@@ -432,6 +432,12 @@ window.ATLAS_CREDITS = {
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "byzantium",
+       "date": "2026-12-28",
+       "what": "Transfer Chios, the complete part 5935.0, in 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "crown_of_aragon",
        "date": "2026-12-28",
        "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.1. See docs/atlas-year-audits/1400.md.",
@@ -441,6 +447,42 @@ window.ATLAS_CREDITS = {
        "series": "crown_of_aragon",
        "date": "2026-12-28",
        "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.0. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.0 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.1 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.2 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.3 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "crown_of_aragon",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.4 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "empire_of_trebizond",
+       "date": "2026-12-28",
+       "what": "Empire of Trebizond 6008.1 empire_of_trebizond 1300–1300, exclude component. Atlas 1300.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
@@ -456,15 +498,39 @@ window.ATLAS_CREDITS = {
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "england",
+       "date": "2026-12-28",
+       "what": "Kingdom of England 5990.4 england 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "english_pale",
        "date": "2026-12-28",
        "what": "Only the eastern Irish part represents the English Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "genoa",
+       "date": "2026-12-28",
+       "what": "Republic of Genoa 5935.0 genoa 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_bohemia",
+       "date": "2026-12-28",
+       "what": "Kingdom of Bohemia 5981.2 kingdom_of_bohemia 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "kingdom_of_cyprus",
        "date": "2026-12-28",
        "what": "Exclude Antalya after 1373. Retain the island and the Corycus component. Cliopatria 6531.2. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_majorca",
+       "date": "2026-12-28",
+       "what": "Transfer Menorca, the complete part 6041.4, in 1300.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
@@ -504,9 +570,51 @@ window.ATLAS_CREDITS = {
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.2 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.3 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.4 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_sicily",
+       "date": "2026-12-28",
+       "what": "Crown of Aragon 6041.5 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "lordship_of_ireland",
+       "date": "2026-12-28",
+       "what": "Kingdom of England 5990.4 lordship_of_ireland 1300–1300, keep only component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "majapahit",
+       "date": "2026-12-28",
+       "what": "Majapahit 6000.0 majapahit 1300–1300, keep only component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "scotland",
        "date": "2026-12-28",
        "what": "Remove Man, held separately under the English crown. Cliopatria 6168.0. See docs/atlas-year-audits/1400.md.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "scotland",
+       "date": "2026-12-28",
+       "what": "Kingdom of Scotland 5996.0 scotland 1300–1300, exclude component. Atlas 1300.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],

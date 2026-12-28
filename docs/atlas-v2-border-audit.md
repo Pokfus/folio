@@ -76,7 +76,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**577 seats** (129 capital statements, 448 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 44 polities** once steps are merged into year intervals.
+**593 seats** (129 capital statements, 464 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 44 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|

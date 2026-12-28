@@ -10389,6 +10389,169 @@
    ],
    "state": true,
    "people": true
+  },
+  "Q5790": {
+   "label": "Seuna Dynasty",
+   "desc": "Indian dynasty (c. 1187–1317)",
+   "enwiki": "Seuna dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1173-01-01"
+   ],
+   "end": [
+    "1317-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q157727": {
+   "label": "Ifat Sultanate",
+   "desc": "1275–1415 Muslim state in the Horn of Africa",
+   "enwiki": "Sultanate of Ifat",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1285-01-01"
+   ],
+   "end": [
+    "1415-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q178084": {
+   "label": "Ilkhanate",
+   "desc": "breakaway khanate of the Mongol Empire ruler of Iran (1256–1335)",
+   "enwiki": "Ilkhanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1256-01-01"
+   ],
+   "end": [
+    "1335-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q250515": {
+   "label": "Eastern Ganga dynasty",
+   "desc": "Indian dynasty that ruled Kalinga (1078–1434)",
+   "enwiki": "Eastern Ganga dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1078-01-01"
+   ],
+   "end": [
+    "1434-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q335088": {
+   "label": "Armenian Kingdom of Cilicia",
+   "desc": "Armenian Middle Ages state (1080–1375)",
+   "enwiki": "Armenian Kingdom of Cilicia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1080-01-01"
+   ],
+   "end": [
+    "1375-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q466581": {
+   "label": "Hoysala Empire",
+   "desc": "prominent empire that ruled most of the what is now Karnataka, India between the 10th and the 14th centuries",
+   "enwiki": "Hoysala Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1026-01-01"
+   ],
+   "end": [
+    "1343-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q836676": {
+   "label": "Kingdom of Majorca",
+   "desc": "constitutional monarchy which existed between 1229–1715",
+   "enwiki": "Kingdom of Majorca",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1229-01-01"
+   ],
+   "end": [
+    "1715-07-11"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q863279": {
+   "label": "Sukhothai Kingdom",
+   "desc": "early kingdom in the area around the city Sukhothai, in north central Thailand",
+   "enwiki": "Sukhothai Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1238-01-01"
+   ],
+   "end": [
+    "1438-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2086556": {
+   "label": "Kakatiya dynasty",
+   "desc": "12th–14th century Indian dynasty",
+   "enwiki": "Kakatiya dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1163-01-01"
+   ],
+   "end": [
+    "1323-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3446205": {
+   "label": "Myinsaing Kingdom",
+   "desc": "kingdom that ruled central Burma (Myanmar) from 1297 to 1313",
+   "enwiki": "Myinsaing Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1297-01-01"
+   ],
+   "end": [
+    "1313-01-01"
+   ],
+   "state": true,
+   "people": true
   }
  }
 }
