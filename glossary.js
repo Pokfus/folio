@@ -25040,7 +25040,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Samarkand": "Settled by the 7th century BCE",
 "Ancient_Greek": "Recorded by the 14th century BCE",
 "Ames_room": "Designed by 11 May 1940",
-"Ancestor_bust": "New Kingdom examples, c. 1550–1069 BCE"
+"Ancestor_bust": "New Kingdom examples, c. 1550–1069 BCE",
+"Ancient_Egyptian_beer": "Brewing evidence, 3764–3537 BCE",
+"Ancient_Egyptian_bread": "Attested by the 4th Dynasty",
+"Ancient_Egyptian_clothing": "Early garment, 3482–3102 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
