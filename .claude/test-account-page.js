@@ -225,11 +225,12 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
   for (const width of [320, 390, 1440]) {
     await page.setViewportSize({ width, height: 950 });
     const row = await page.evaluate(() => {
-      const slots = [...document.querySelectorAll(".ph-stats + #showcase .ar-tile")];
-      return !!document.querySelector("#showcase + .acct-tabs") && slots.length === 4 &&
+      const slots = [...document.querySelectorAll("#showcase .ar-tile")];
+      const stats = document.querySelector("#showcase + .ph-stats");
+      return stats && document.querySelector("#showcase").getBoundingClientRect().bottom <= stats.getBoundingClientRect().top && slots.length === 4 &&
         slots.every((s) => s.offsetWidth && s.offsetTop === slots[0].offsetTop && s.scrollWidth <= s.clientWidth + 1);
     });
-    check("four showcase slots fit between the figures and the tabs at " + width + "px", row);
+    check("four showcase slots fit in one row above the six figures at " + width + "px", row);
   }
   await page.locator("#showcase [data-artefact]").click();
   const pin = page.locator("#arPin");

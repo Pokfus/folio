@@ -2026,11 +2026,11 @@ body.no-tts .ans-cn .ac-say{display:none;}
 }
 .mc-canvas:active{cursor:grabbing;}
 .mc-canvas:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:-2px;}
-.mc-zoom{position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;}
-/* the + / − buttons (2026-12-16, on request): on a tablet, laptop or desktop only — a phone pinches (removed everywhere on 2026-12-15) */
-@media (max-width:640px){ .mc-zoom .mc-zstep{display:none;} }
-/* …and with them the column can be taller than a short window (a glossary popup's is 150–200 px): it wraps into a second column to its LEFT rather than running off the bottom */
-.mc-zoom{max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;}
+/* In short windows such as glossary maps, the controls wrap into a second column on the left. */
+.mc-zoom{
+  position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;
+  max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;
+}
 /* the scope switch, top-left (2026-11-18): this collection's studied places, or every studied place in History, Science and Philosophy (atlas-windows.js mountScope) */
 .mc-no-places{position:absolute; left:9px; top:48px; max-width:calc(100% - 78px); padding:6px 9px; border-radius:6px; background:var(--card); color:var(--ink); font-size:.8rem; pointer-events:none;}
 .mc-scope{position:absolute; left:9px; top:9px; display:flex; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:color-mix(in srgb, var(--card) 88%, transparent);}
@@ -2887,8 +2887,22 @@ body.grading .stage{padding-bottom:150px;}
 .opt.wrong .key{border-color:var(--zh); color:var(--zh);}
 .opt[disabled]{cursor:default;}
 .study-choices{grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:16px;}
-.study-choices .opt{min-width:0; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;}
-.study-choices .opt.picked{border-color:var(--indigo); background:var(--indigo-wash);}
+.study-choices .opt{
+  min-width:0; min-height:46px; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;
+  justify-content:center; text-align:center; font-weight:600;
+}
+/* Colour by position until the answer is revealed, when only the result carries colour. */
+:is(.study-choices,.welcome-options) > button:nth-child(1){--choice:#48C7FF;}
+:is(.study-choices,.welcome-options) > button:nth-child(2){--choice:#FFCA38;}
+:is(.study-choices,.welcome-options) > button:nth-child(3){--choice:#B29AFF;}
+:is(.study-choices,.welcome-options) > button:nth-child(4){--choice:#FF86BC;}
+:is(.study-choices,.welcome-options):not(.answered) > button{
+  background:var(--choice); color:#131C39; border:1px solid #131C3926;
+  box-shadow:inset 0 -3px 0 #131C391F;
+}
+:is(.study-choices,.welcome-options):not(.answered) > button:hover{border-color:currentColor;}
+:is(.study-choices,.welcome-options):not(.answered) > button:active{box-shadow:none;}
+.study-choices .opt.picked{outline:2px solid var(--ink); outline-offset:2px;}
 .study-choices .opt:disabled{transform:none; box-shadow:none; opacity:1;}
 .study-choices .opt:is(.correct,.wrong) .key{font-size:15px;}
 .study-card .blank-graded.choice-answer{display:inline; white-space:normal; overflow-wrap:anywhere;}
@@ -11205,7 +11219,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    that keep a long list to what a reader came for. See acctSelfView in app.js. */
 .ph-stats{grid-template-columns:repeat(6, minmax(0, 1fr)); gap:10px;}
 .ph-stats.ph-five{grid-template-columns:repeat(5, minmax(0, 1fr));}
-.section-label + .ph-stats{margin-top:0;}
+.section-label + .ph-stats, #showcase + .ph-stats{margin-top:0;}
 .ph-stat{padding:13px 14px; min-width:0;}
 .ph-stat.st-due{--ph:#DB8B3A;}
 .ph-stat.st-mature{--ph:#2BA6A0;}
@@ -11746,8 +11760,7 @@ body.first-home .stage{max-width:none; padding:0;}
 }
 .welcome-grades button span{font:500 12px/1.2 var(--sans); letter-spacing:0;}
 .welcome-options{grid-template-columns:repeat(2,minmax(0,1fr));}
-.welcome-options button{background:var(--indigo-wash); color:var(--ink); border:1px solid var(--rule); font-size:16px;}
-.welcome-options button:hover{border-color:var(--indigo); color:var(--indigo);}
+.welcome-options button{font-size:16px;}
 .welcome-grades [data-demo="again"]{background:#ffebed; color:#b51c40;}
 .welcome-grades [data-demo="hard"]{background:#fff0d6; color:#984801;}
 .welcome-grades [data-demo="good"]{background:#e2f1ff; color:#104dc0;}
