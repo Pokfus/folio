@@ -671,6 +671,30 @@ From 8535 retain 22–24, 26–33, 41, 44–58, 60–63 and 65–71. Separate ge
 
 Keep the other 52 parts of 8535, excluding every part in §§8.37–38. These include the American mainland group, the Caribbean, Canaries and Philippines. The union of the three complementary sets recovers all 91 original parts exactly. The parent series resumes in 1609.
 
+### 8.40 Scotland (1399–1401)
+
+Exclude Man (6168.0, 766.41 km²) from the five parts of the Kingdom of Scotland, 1314–1474. Its lordship under the English crown does not justify drawing Scotland there. Leave the local gap. Retain the other four parts. The rule and those in §§8.41–45 pin the source hashes and select whole parts by an interior point with a 10 m minimum clearance. All use the same three display years and zero-based part numbers. See [1400, A3–A5](atlas-year-audits/1400.md), [part bounds and WGS84 areas](atlas-year-audits/1400/components.csv) and [ownership on both sides of the window](atlas-year-audits/1400/probes.csv).
+
+### 8.41 England (1399–1401)
+
+Exclude 6795.2 (Brest area, 7,123.34 km²) after its return in 1397 and 6795.5 (eastern Ireland, 3,839.05 km²) for separate selection. Keep the four remaining parts of the 1395–1401 source row including Calais and the English possessions in Gascony. Removing a returned enclave leaves a gap where the Breton outline does not cover it.
+
+### 8.42 English Pale (1399–1401)
+
+Select only 6795.5. Dublin is in this component. The item refers to the Lordship of Ireland, the geometry only to its eastern core. Preserve the surrounding gaps and the unmodified English source step outside the window. No all-Ireland outline is available here.
+
+### 8.43 Crown of Aragon (1399–1401)
+
+Exclude 6744.0 (Malta) and 6744.1 (Sicily) from the eight parts of the 1395–1401 row. Keep 6744.2–7 including Iberian, Balearic and Sardinian land. The Sardinian parts represent the inherited extent alongside Arborea.
+
+### 8.44 Kingdom of Sicily (1399–1401)
+
+Exclude each of 6744.2–7 by a checked point. This leaves 6744.0 (474.63 km²) and 6744.1 (22,421.28 km²) under Maria and Martin. Palermo and Mdina test the two surviving parts. Together the complementary selectors account for all eight source parts exactly once. Naples remains a separate selection.
+
+### 8.45 Kingdom of Cyprus (1399–1401)
+
+Remove the Antalya part 6531.2 (793.18 km²) after its surrender in 1373. Keep the island and Corycus components of the 1363–1486 row. The raw inclusion of the coastal enclave does not guarantee that the mapped town falls inside the final coast. Do not extend the enclave to force that result.
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's
