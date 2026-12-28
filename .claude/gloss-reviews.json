@@ -1666,10 +1666,10 @@
     }
   },
   "Alabastron": {
-    "reviewedOn": "2026-12-25",
-    "digest": "02a64fd0bebcde916eb7",
+    "reviewedOn": "2026-12-28",
+    "digest": "35ee65faaa5a2ca00072",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -1682,20 +1682,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "improved",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Walters pp. 196–97 and fig. 58 support the stand and suspension, not a measured flow rate. Rutter distinguishes early painted ware from IIIA2 tomb deposits. Cleveland 1994.9 gives the glass technique. Compared gr-323, Late Helladic I and Late Minoan II. Removed the unsupported etymology and inaccessible Perseus note. Walters 48.271 side A shows the seated juggler. A vessel type spans periods and has no single location.",
+    "notes": "Rutter places alabastra in Late Helladic I and lists them among common tomb shapes in IIIA2. Label the Mycenaean appearance separately from the floruit of the later Attic form. Verified Walters pp. 196–97 and fig. 58 against the page scan and Cleveland 1994.9 on core-forming. Side A of 48.271 shows the seated juggler around 480 BCE. The object is public domain. The Walters photograph is CC BY-SA 3.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "02a64fd0bebcde916eb7",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "improved",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Walters pp. 196–97 and fig. 58 support the stand and suspension, not a measured flow rate. Rutter distinguishes early painted ware from IIIA2 tomb deposits. Cleveland 1994.9 gives the glass technique. Compared gr-323, Late Helladic I and Late Minoan II. Removed the unsupported etymology and inaccessible Perseus note. Walters 48.271 side A shows the seated juggler. A vessel type spans periods and has no single location.",
+        "issues": []
+      }
+    ]
   },
   "Alloy": {
     "reviewedOn": "2026-12-25",
@@ -1723,10 +1743,10 @@
     "issues": []
   },
   "Aryballos": {
-    "reviewedOn": "2026-12-25",
-    "digest": "d1a0c1c0956af67c3660",
+    "reviewedOn": "2026-12-28",
+    "digest": "82be56029154a9d29c3a",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -1739,20 +1759,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Walters pp. 197–98 restricts the sixth-century end to a particular form. Cleveland 1932.199 extends into the early fifth century and 1991.50 explains suspension. Checked gr-323 against 1915.532. Replaced inaccessible Perseus. Walters 48.2095 is Corinthian with an incised lion, not the Cleveland frieze. No fixed span or map for a flask type.",
+    "notes": "Verified the Corinthian development against Britannica and Walters pp. 197–98. The end of one form cannot date the whole type. Cleveland 1932.199 extends into the early fifth century BCE. Rechecked 1991.50 on the wrist cord and 1915.532 on the incised bands. The lion on 48.2095 differs from the frieze on gr-323. The object is public domain. The Walters photograph is CC BY-SA 3.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "d1a0c1c0956af67c3660",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Walters pp. 197–98 restricts the sixth-century end to a particular form. Cleveland 1932.199 extends into the early fifth century and 1991.50 explains suspension. Checked gr-323 against 1915.532. Replaced inaccessible Perseus. Walters 48.2095 is Corinthian with an incised lion, not the Cleveland frieze. No fixed span or map for a flask type.",
+        "issues": []
+      }
+    ]
   },
   "Carnelian": {
     "reviewedOn": "2026-12-25",
@@ -1933,10 +1973,10 @@
     "issues": []
   },
   "Hydria": {
-    "reviewedOn": "2026-12-25",
-    "digest": "9a7ff622c8b5516c7e18",
+    "reviewedOn": "2026-12-28",
+    "digest": "572257235f7bb9688428",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "ok",
@@ -1949,21 +1989,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "The Met corrects the empty versus full rule and dates the appearance of the kalpis. Walters pp. 165–66 for the jar and voting. Removed the Perseus link. Checked both plural aliases. Walters 48.109 shows three handles. Vessel type with no single date or site.",
+    "notes": "The Met documents ceramic forms from the seventh through third centuries BCE. The heading dates the kalpis variant already illustrated around 510 BCE. Read Walters pp. 165–66 on water and the fountain scene. His voting urn on p. 165 is a situla. Kept the Met for bronze ballot boxes and prizes. Checked Cartwright and the black-glazed jar 48.109, fourth century BCE. The object is public domain. The Walters photograph is CC BY-SA 3.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "9a7ff622c8b5516c7e18",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "The Met corrects the empty versus full rule and dates the appearance of the kalpis. Walters pp. 165–66 for the jar and voting. Removed the Perseus link. Checked both plural aliases. Walters 48.109 shows three handles. Vessel type with no single date or site.",
+        "issues": []
+      }
+    ]
   },
   "Iron": {
     "reviewedOn": "2026-12-25",
@@ -2137,10 +2196,10 @@
     "issues": []
   },
   "Bulla_(amulet)": {
-    "reviewedOn": "2026-12-25",
-    "digest": "2f6f2fae372061ddec52",
-    "cardDigest": "0f6e0836568d5fffd238",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "a0cfac4251797b00a987",
+    "cardDigest": "096c5727dc9fe16b5f18",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -2149,24 +2208,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Yates for dress and dedication, Fowler on protection. Migotti’s Croatian abstract identifies the metal, pendants and probable sex in grave 134. Replaced blocked JAHA and Perseus links. Compared rm-796. Walters 57.371 is an Etruscan example, labelled explicitly. No map for a pendant.",
+    "notes": "Rechecked Yates and Fowler against Macrobius 1.6.11–14 on gold and the leather thong. The Štrbinci downloads served challenge pages. The abstract alone cannot support the sex attribution. Replaced that example in the glossary with the documented contents of Walters 57.371. The museum puts Icarus on the reverse. Corrected the single figure in the alt text. Kept the fifth-century BCE Etruscan example separate from Roman use. Corrected the same credit on rm-796. The object is public domain. The Walters photograph is CC BY-SA 3.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "2f6f2fae372061ddec52",
+        "cardDigest": "0f6e0836568d5fffd238",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Yates for dress and dedication, Fowler on protection. Migotti’s Croatian abstract identifies the metal, pendants and probable sex in grave 134. Replaced blocked JAHA and Perseus links. Compared rm-796. Walters 57.371 is an Etruscan example, labelled explicitly. No map for a pendant.",
+        "issues": []
+      }
+    ]
   },
   "Caligae": {
     "reviewedOn": "2026-12-25",
@@ -6019,10 +6098,10 @@
     }
   },
   "Tunic": {
-    "reviewedOn": "2026-12-26",
-    "digest": "280be6dc87fdb59154ab",
-    "cardDigest": "53efea3f435880d02de0",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "4933e21204d322ec44c7",
+    "cardDigest": "5725537e778fc32128fb",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6031,24 +6110,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read the actual Dighton PDF used for Toga on Quintilian’s belting advice and differences in stripe width alongside Gellius 6.12. Checked rm-817. Distinguished the later Egyptian Walters garment from the Roman discussion and verified its public domain status, bands and hem. Preserved tunica. No unique geographical subject.",
+    "notes": "Gellius 6.12 reports changing sleeve fashions. Dighton discusses the late Republic and Empire and cautions against assigning a single date to stripe distinctions. Read Quintilian 11.3.138 directly for the hem. Compared rm-817 and Yates on belts, senators and equites. The photograph shows a sixth-century Egyptian example, a separate period. Corrected the same credit on the card. The object is public domain. The Walters photograph is CC BY-SA 3.0. Checked the heading, citations and reader on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "280be6dc87fdb59154ab",
+        "cardDigest": "53efea3f435880d02de0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the actual Dighton PDF used for Toga on Quintilian’s belting advice and differences in stripe width alongside Gellius 6.12. Checked rm-817. Distinguished the later Egyptian Walters garment from the Roman discussion and verified its public domain status, bands and hem. Preserved tunica. No unique geographical subject.",
+        "issues": []
+      }
+    ]
   },
   "Torsion_siege_engine": {
     "reviewedOn": "2026-12-26",

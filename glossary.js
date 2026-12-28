@@ -24991,7 +24991,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Temple_of_Kalabsha": "reign of Augustus, 30 BCE – 14 CE",
 "Santa_Fe": "Founded in the winter of 1609–1610",
 "James_Webb_Space_Telescope": "Launched 25 December 2021<br>Entered orbit around L2 on 24 January 2022",
-"Medal_of_Honor": "Navy medal authorised 21 December 1861"
+"Medal_of_Honor": "Navy medal authorised 21 December 1861",
+"Alabastron": "Mycenaean examples in Late Helladic I<br>Attic form common from the late 6th to early 4th century BCE",
+"Aryballos": "Distinctive Corinthian form by the 8th century BCE",
+"Bulla_(amulet)": "Roman Republic and Empire",
+"Hydria": "Kalpis form by the late 6th century BCE",
+"Tunic": "Roman dress in the late Republic and Empire"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
