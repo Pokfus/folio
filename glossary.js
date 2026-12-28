@@ -21362,7 +21362,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Achilles_and_Ajax_Playing_a_Game": "c. 540–530 BCE",
 "Ergotimos": "active c. 570 BCE",
 "Siphnian_Treasury_frieze": "c. 530 – 525 BCE",
-"Andokides_Painter's_bilingual_amphora": "c. 530 – 510 BCE",
+"Andokides_Painter's_bilingual_amphora": "c. 530 – 510 BCE, more narrowly c. 520 – 515 BCE",
 "Sarcophagus_of_the_Spouses": "c. 530 – 520 BCE",
 "Euphronios_Krater": "c. 515 BCE",
 "Apadana_tribute-bearers_relief": "c. 510 – 465 BCE",
@@ -25053,7 +25053,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yayoi_metalwork": "Yayoi period (c. 800 BCE or 300 BCE to the 3rd century CE)",
 "Ancient_Egyptian_statue": "Royal statues attested by the First Dynasty (c. 3100 – 2890 BCE)",
 "Ancient_Egyptian_stone_vessels": "Attested by c. 4000 – 3800 BCE and into the Roman period",
-"Ancile": "Festival of Mars beginning on 1 March"
+"Ancile": "Festival of Mars beginning on 1 March",
+"Androsphinx": "Attested in Egypt by the Fourth Dynasty (c. 2613 – 2494 BCE)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31019,7 +31020,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sophilos_Dinos": ["Sophilos dinos"],
 "Achilles_and_Ajax_Playing_a_Game": ["Achilles and Ajax playing dice","Achilles and Ajax playing a board game","Ajax and Achilles playing a game"],
 "Siphnian_Treasury_frieze": ["Siphnian frieze"],
-"Andokides_Painter's_bilingual_amphora": ["Munich bilingual amphora"],
+"Andokides_Painter's_bilingual_amphora": ["Munich bilingual amphora","Munich 2301"],
 "Sarcophagus_of_the_Spouses": ["Sarcofago degli Sposi"],
 "Euphronios_Krater": ["Sarpedon krater","Euphronios krater"],
 "Apadana_tribute-bearers_relief": ["Apadana reliefs","Apadana staircase reliefs"],
@@ -33436,7 +33437,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Utsubo_Monogatari": ["Tale of Utsubo","Utsuho Monogatari","Tale of the Hollow Tree"],
 "Akashi_family": ["Lady of Akashi","Akashi Lady","Akashi Novice","Akashi Empress","Princess from Akashi"],
 "Suma-ku": ["Suma","Suma Ward"],
-"Andromeda_Galaxy": ["Andromeda galaxy","M31"],
+"Andromeda_Galaxy": ["Andromeda galaxy","M31","Messier 31"],
 "James_Webb_Space_Telescope": ["JWST"],
 "Cosmic_microwave_background": ["cosmic microwave background radiation","CMB"],
 "Semi-major_and_semi-minor_axes": ["semi-major axis","semi-minor axis"],

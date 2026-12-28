@@ -6679,10 +6679,10 @@
     }
   },
   "Andromeda_Galaxy": {
-    "reviewedOn": "2026-12-26",
-    "digest": "a9123b40e1c4919a6604",
+    "reviewedOn": "2026-12-28",
+    "digest": "c971965dca5d87bac127",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6691,24 +6691,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
-    "aliases": "ok",
+    "aliases": "improved",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked NASA’s 2.5 million light-years and OpenStax on Hubble’s early 900,000 estimate using Cepheids. Preserved M31 and separated galaxy from constellation. Selected Luc Viatour’s BY-SA 2.5 photograph in place of a generic astronomy icon. Checked the inclined bright disc and dust lanes. Celestial coordinates do not belong on the globe.",
+    "notes": "No single date for the galaxy. Separated the 5–6 October 1923 exposure from the recognition of V1 and the later estimate using 12 Cepheids. Compared OpenStax and the Hubble history with the current Messier catalogue and Chandra for 2.5 million light-years. Verified M31, Messier 31, the specific galaxy article, Light-year and the two Astronomy mentions. Checked the 31.4-day light curve and avoided a spurious link to edible pulses. Retained the inclined disc and dust lanes in Luc Viatour’s photograph under his offered BY-SA 2.5 licence with the requested credit. No paired card or terrestrial map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a9123b40e1c4919a6604",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked NASA’s 2.5 million light-years and OpenStax on Hubble’s early 900,000 estimate using Cepheids. Preserved M31 and separated galaxy from constellation. Selected Luc Viatour’s BY-SA 2.5 photograph in place of a generic astronomy icon. Checked the inclined bright disc and dust lanes. Celestial coordinates do not belong on the globe.",
+        "issues": []
+      }
+    ]
   },
   "Active_site": {
     "reviewedOn": "2026-12-28",
@@ -8785,10 +8805,10 @@
     }
   },
   "Androsphinx": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9a521eec7fe21357e2e6",
+    "reviewedOn": "2026-12-28",
+    "digest": "9c46df67953fe72af869",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -8797,25 +8817,44 @@
     "wiki": "na",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Maspero on Theban avenues and Giza with Herodotus 2.175 on Amasis at Sais. Distinguished ram heads. Sphinx is broader, so retained the article omission. Inspected Barcex’s CC BY-SA 3.0 profile and checked notes and zoom at both widths. Giza exemplifies a type rather than locating it.",
+    "notes": "Verified the definition and plural with Collins and Maspero, the Theban avenues on pp. 88–89 and 230, and the attribution to Herodotus 2.175 at Sais. Used Fourth Dynasty attestation from the ministry and AERA without assigning an inventor, narrowing Giza to one king or using Amasis as an origin. Checked the Great Sphinx entry and preserved its chronology. Retained the aliases and omission of the broader Sphinx article. Verified Barcex’s profile and the BY-SA 3.0 option separately from the monument. No paired card or unique place for the type. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9a521eec7fe21357e2e6",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Maspero on Theban avenues and Giza with Herodotus 2.175 on Amasis at Sais. Distinguished ram heads. Sphinx is broader, so retained the article omission. Inspected Barcex’s CC BY-SA 3.0 profile and checked notes and zoom at both widths. Giza exemplifies a type rather than locating it.",
+        "issues": []
+      }
+    ]
   },
   "Anubis_Shrine": {
     "reviewedOn": "2026-12-26",
@@ -9554,10 +9593,10 @@
     ]
   },
   "Andokides_Painter's_bilingual_amphora": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7dfa4eb7821fe241cfb7",
-    "cardDigest": "4133586f1057a8845160",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "22781413bbb841a3b0db",
+    "cardDigest": "395dcf3a259c9c59aef4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9566,24 +9605,44 @@
     "wiki": "na",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Perseus Munich 2301 description and Hoppin’s entry with art-092. Verified the reclining hero and the red-figure side in ArchaiOptix’s CC BY-SA 4.0 photograph. Checked the kantharos link against object-002, both techniques, caption and endnotes in the two layouts. No separate article established. Portable jar from Vulci.",
+    "notes": "Read Perseus on both panels, 0.535 m height and Vulci, Cohen pp. 18–20 including figs. 1–2 for the narrower estimate, Kerameikos and Padgett including note 1 on the disputed hands. Preserved both ranges on art-092, qualified the attribution and replaced the inaccessible Hoppin link. The potter’s dedication is separate. Compared the two photographs and chose the public domain Yorck reproduction of Munich 2301 side A because the former file carried a museum-use warning. Added the inventory number to the Munich alias and checked the kantharos link. The painter and the vessel class are broader than this object, so no article link. No location window for a portable jar. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7dfa4eb7821fe241cfb7",
+        "cardDigest": "4133586f1057a8845160",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Perseus Munich 2301 description and Hoppin’s entry with art-092. Verified the reclining hero and the red-figure side in ArchaiOptix’s CC BY-SA 4.0 photograph. Checked the kantharos link against object-002, both techniques, caption and endnotes in the two layouts. No separate article established. Portable jar from Vulci.",
+        "issues": []
+      }
+    ]
   },
   "Apadana_tribute-bearers_relief": {
     "reviewedOn": "2026-12-26",
