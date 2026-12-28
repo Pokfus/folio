@@ -4,6 +4,8 @@
 
 The eight new terms for wh-206 and wh-466 enter the screening queue. Barada has no heading date because the entry describes the river and its irrigation channels across several periods. Samarkand uses the city in the Atlas registry. The paired card checks for Papyrus and Terracotta Army were refreshed without closing either investigation.
 
+The status counts above include earlier decisions. The Atlas caption changes in #1265 left 60 other paired card reviews to recheck. Their glossary texts and prior review records are unchanged.
+
 ## Resume here
 
 **Reassess prior reviews before adding any new ones.** Start with Civic Crown (`Civic_Crown`) in object-001, followed by Crux and Curule seat. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
