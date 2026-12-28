@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"06990f1710a3a088","counts":{"terms":1819,"points":1583,"countries":236,"windows":2887,"faces":463,"years":139},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"65003b0e7015913f","counts":{"terms":1820,"points":1584,"countries":236,"windows":2888,"faces":463,"years":139},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1390,6 +1390,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"06990f1710a3a088","counts":
 "Salween_River":"river:1159112449",
 "Samara":"adm1:rus:ru-sam",
 "Samara_Oblast":"adm1:rus:ru-sam",
+"Samarkand":"city:1159150569",
 "Sambre":"pl:q208267",
 "Samnium":"pl:q463459",
 "Samoa":"adm0:wsm",
@@ -4024,6 +4025,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"06990f1710a3a088","counts":
 "Samara":[50.438,53.178,"admin1","adm1:rus:ru-sam",0,23.49,47.945,51.759,52.539,54.676],
 "Samara_Oblast":[50.438,53.178,"admin1","adm1:rus:ru-sam",0,23.49,47.945,51.759,52.539,54.676],
 "Samaria_(ancient_city)":[35.195,32.276,"coord",0,0,0],
+"Samarkand":[66.945,39.67,"town",0,0,0],
 "Sambre":[3.841,50.03,"river",0,0,0],
 "Samnium":[14.623,41.432,"region",0,0,0],
 "Samoa":[-172.44,-13.64,"country","adm0:wsm",0,40,-172.78,-14.05,-171.44,-13.46],

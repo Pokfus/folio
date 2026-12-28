@@ -100,7 +100,8 @@ const srv = http.createServer((rq, rs) => {
   check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
-  check("wh-003's Ended row (the Bronze Age, c. 3300 BCE) cites source 13 only (dateCites)", /3300 BCE, region by region\s*13$/.test(t.bronze.trim()), t.bronze);
+  const endDate = await page.evaluate(() => window.FolioEraText("3300 BCE, region by region"));
+  check("wh-003's Ended row cites source 13 only (dateCites)", t.bronze.trim().replace(/\s*13$/, "13").endsWith(endDate + "13"), t.bronze);
   /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the data section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
@@ -457,6 +458,18 @@ const srv = http.createServer((rq, rs) => {
     (await tree.textContent()).includes("Sahidic") && !await page.locator("#cpgBack .card-langpromo").count());
 
   const names = () => page.locator("#cpgBack .abstract .ans-term").allTextContents();
+  for (const [id, keys] of [
+    ["wh-466", ["Barada", "Ancient_Egypt", "Arameans", "Hazael", "Ancient_Greece", "Ancient_Rome",
+      "Paul_the_Apostle", "Muslims", "Muawiya_I", "Umayyad_Caliphate", "Caliphate", "Abbasid_Caliphate",
+      "Al-Walid_I", "Umayyad_Mosque", "John_the_Baptist", "Jupiter_(god)", "Samarkand"]],
+    ["wh-206", ["Ancient_Greek", "Ancient_Greece"]],
+    ["wh-208", ["Pith"]],
+  ]) {
+    await open(id);
+    const linked = await page.locator("#cpgBack .abstract .ttip").evaluateAll(els => els.map(el => el.dataset.k));
+    const missing = keys.filter(k => !linked.includes(k));
+    check(id + " links the requested glossary senses", !missing.length, missing.join(", "));
+  }
   await open("rm-309");
   check("a full Roman name is bold and another consul stays linked", (await names()).join() === "Sulla,Lucius Cornelius Sulla" &&
     !!await page.locator('#cpgBack .abstract [data-k="Gaius_Marius"]').count(), JSON.stringify(await names()));
