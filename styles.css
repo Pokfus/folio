@@ -2887,8 +2887,22 @@ body.grading .stage{padding-bottom:150px;}
 .opt.wrong .key{border-color:var(--zh); color:var(--zh);}
 .opt[disabled]{cursor:default;}
 .study-choices{grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:16px;}
-.study-choices .opt{min-width:0; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;}
-.study-choices .opt.picked{border-color:var(--indigo); background:var(--indigo-wash);}
+.study-choices .opt{
+  min-width:0; min-height:46px; gap:10px; padding:12px 14px; line-height:1.35; overflow-wrap:anywhere;
+  justify-content:center; text-align:center; font-weight:600;
+}
+/* Colour by position until the answer is revealed, when only the result carries colour. */
+:is(.study-choices,.welcome-options) > button:nth-child(1){--choice:#48C7FF;}
+:is(.study-choices,.welcome-options) > button:nth-child(2){--choice:#FFCA38;}
+:is(.study-choices,.welcome-options) > button:nth-child(3){--choice:#B29AFF;}
+:is(.study-choices,.welcome-options) > button:nth-child(4){--choice:#FF86BC;}
+:is(.study-choices,.welcome-options):not(.answered) > button{
+  background:var(--choice); color:#131C39; border:1px solid #131C3926;
+  box-shadow:inset 0 -3px 0 #131C391F;
+}
+:is(.study-choices,.welcome-options):not(.answered) > button:hover{border-color:currentColor;}
+:is(.study-choices,.welcome-options):not(.answered) > button:active{box-shadow:none;}
+.study-choices .opt.picked{outline:2px solid var(--ink); outline-offset:2px;}
 .study-choices .opt:disabled{transform:none; box-shadow:none; opacity:1;}
 .study-choices .opt:is(.correct,.wrong) .key{font-size:15px;}
 .study-card .blank-graded.choice-answer{display:inline; white-space:normal; overflow-wrap:anywhere;}
@@ -11746,8 +11760,7 @@ body.first-home .stage{max-width:none; padding:0;}
 }
 .welcome-grades button span{font:500 12px/1.2 var(--sans); letter-spacing:0;}
 .welcome-options{grid-template-columns:repeat(2,minmax(0,1fr));}
-.welcome-options button{background:var(--indigo-wash); color:var(--ink); border:1px solid var(--rule); font-size:16px;}
-.welcome-options button:hover{border-color:var(--indigo); color:var(--indigo);}
+.welcome-options button{font-size:16px;}
 .welcome-grades [data-demo="again"]{background:#ffebed; color:#b51c40;}
 .welcome-grades [data-demo="hard"]{background:#fff0d6; color:#984801;}
 .welcome-grades [data-demo="good"]{background:#e2f1ff; color:#104dc0;}

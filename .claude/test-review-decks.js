@@ -362,6 +362,9 @@ const SETTINGS = {
     const initial = await terms();
     check("History offers four distinct answers in place of the input",
       new Set(initial).size === 4 && initial.includes("Prehistory") && !await page.$(".blank-input"), JSON.stringify(initial));
+    const colours = () => options.evaluateAll((buttons) => buttons.map((b) => getComputedStyle(b).backgroundColor));
+    check("each choice has its own colour and shows just the answer",
+      new Set(await colours()).size === 4 && JSON.stringify(await options.allTextContents()) === JSON.stringify(initial));
     await page.reload();
     await options.first().waitFor();
     check("a reload preserves the order of the choices", JSON.stringify(await terms()) === JSON.stringify(initial));
@@ -369,6 +372,9 @@ const SETTINGS = {
     check("Answer before revealing waits for a choice", !await page.$("#reveal.show") && !!await page.$("#dunno-btn"));
     await options.filter({ hasNotText: "Prehistory" }).first().click();
     await page.waitForSelector("#reveal.show");
+    check("the result uses a tick and cross and announces the answer without a letter",
+      await options.locator(".key").count() === 2 && await page.locator(".opt.correct .key").textContent() === "✓" &&
+      await page.locator(".opt.wrong .key").textContent() === "✕" && await page.locator(".choice-feedback").textContent() === "Incorrect. The answer is Prehistory.");
     check("a miss marks both options, fills the blank and leaves grading to the reader",
       await page.locator(".opt.wrong:disabled").count() === 1 && await page.locator(".opt.correct:disabled").count() === 1 &&
       await page.locator(".question .blank-graded").textContent() === "Prehistory" && !!await page.$(".grade.again.grade-suggest") &&
@@ -392,6 +398,8 @@ const SETTINGS = {
     // Keep this check about the four flag choices, independent of the image host.
     await page.route(/wikimedia\.org/, (r) => r.fulfill({ path: path.join(ROOT, "icon.svg") }));
     await study("fd-001");
+    check("flag options also use four colours without letter labels",
+      new Set(await colours()).size === 4 && (await options.allTextContents()).every((text) => !text.trim()));
     check("a reverse flag card offers four flags without a drawing pad",
       await options.locator("img").count() === 4 && !await page.$(".draw-pad") && !/draw/i.test(await page.locator(".question").textContent()));
     await options.first().click();

@@ -45056,7 +45056,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const label = stripHtml(c.answer);
         const content = flag ? '<img src="' + esc(flag.src) + '" alt="' + esc(flag.alt) + '" draggable="false">'
           : '<span>' + esc(/^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
-        return '<button type="button" class="opt"><span class="key">' + STUDY_CHOICE_KEYS[i] + '</span>' + content + '</button>';
+        return '<button type="button" class="opt" aria-keyshortcuts="' + STUDY_CHOICE_KEYS[i] + '">' + content + '</button>';
       }).join("") + '</div><span class="vh choice-feedback" role="status"></span>';
   }
 
@@ -45084,7 +45084,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       blank.textContent = answer;
     });
     const correct = options.findIndex((c) => c.id === card.id);
-    root.querySelectorAll(".study-choices .opt").forEach((button, i) => {
+    const group = root.querySelector(".study-choices");
+    group.classList.add("answered");
+    group.querySelectorAll(".opt").forEach((button, i) => {
+      button.removeAttribute("aria-keyshortcuts");
       // Only after reveal can a flag open in the viewer, where its credit can give away the country.
       const flag = cardDrawSpec(options[i]);
       if (flag && button.querySelector("img")) {
@@ -45094,12 +45097,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       button.classList.remove("picked");
       if (i === correct || options[i].id === picked) {
         button.classList.add(i === correct ? "correct" : "wrong");
-        button.querySelector(".key").textContent = i === correct ? "✓" : "✕";
+        button.insertAdjacentHTML("afterbegin", '<span class="key" aria-hidden="true">' + (i === correct ? "✓" : "✕") + '</span>');
       }
     });
     root.querySelector(".choice-feedback").textContent =
       (picked ? (picked === card.id ? "Correct. " : "Incorrect. ") : "") +
-      "The answer is " + STUDY_CHOICE_KEYS[correct] + ", " + answer + ".";
+      "The answer is " + answer + ".";
   }
 
   PAGES.study = function (root, params) {
