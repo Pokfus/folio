@@ -29342,34 +29342,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return "audio/cards/" + ttsNarrator() + "/" + cardId + "-" + sec + ".mp3";
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
-  let _ttsPaused = false;   // the section reader is paused (see ttsPauseToggle); ttsStop clears it
   let _ttsDock = null;      // only a manual card section gets a player
-  function ttsStop() {
+  // Invalidate callbacks before cancelling. Pausing and seeking keep the same player and focus.
+  function ttsCancelSpeech() {
     _ttsSeq++;
-    if (_ttsDock) { _ttsDock.remove(); _ttsDock = null; }
     if (_ttsAudio) { try { _ttsAudio.onended = _ttsAudio.onerror = null; _ttsAudio.pause(); } catch (e) {} _ttsAudio = null; }
     if (ttsSupported()) try {
       speechSynthesis.cancel();
-      /* Chrome keeps a cancelled-while-paused queue paused, so the NEXT utterance would sit silent: resume it. */
-      if (_ttsPaused) speechSynthesis.resume();
+      if (speechSynthesis.paused) speechSynthesis.resume();
     } catch (e) {}
-    _ttsPaused = false;
-    document.querySelectorAll(".tts-playing").forEach((b) => b.classList.remove("tts-playing"));
-    ttsPausedMarks();
   }
-  // Pausing stops the headphones pulsing and changes the player's button to Resume.
-  function ttsPausedMarks() {
-    if (_ttsDock) _ttsDock.sync();
-    document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.toggle("tts-paused", _ttsPaused && b.classList.contains("tts-playing")));
-  }
-  function ttsPauseToggle() {
-    if (!ttsSupported() || !document.querySelector(".tts-playing")) return;
-    try {
-      if (_ttsPaused) { speechSynthesis.resume(); if (_ttsAudio) _ttsAudio.play(); }
-      else { speechSynthesis.pause(); if (_ttsAudio) _ttsAudio.pause(); }
-      _ttsPaused = !_ttsPaused;
-    } catch (e) {}
-    ttsPausedMarks();
+  function ttsStop() {
+    ttsCancelSpeech();
+    if (_ttsDock) { _ttsDock.remove(); _ttsDock = null; }
+    document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.remove("tts-playing", "tts-paused"));
   }
   // split long English text into sentence-ish chunks (~220 chars) — Chrome's synthesis cuts out on very long utterances
   function ttsChunks(text) {
@@ -29386,11 +29372,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // speak parts in order: [{ text, zh, btn, baked }] — btn (if given) gets .tts-playing while its part reads;
   // baked = URL of a pre-rendered MP3 (plays instead of the engine; ANY failure falls back to speaking the text).
   // Replaces whatever is currently reading. delayMs = silence before the first word (the gloss popup's half-second pause).
-  function ttsSay(parts, delayMs, finished) {
+  function ttsSay(parts, delayMs) {
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && (((p.text || "").trim()) || p.baked));
     if (!list.length) return;
     if (!ttsSupported() && !list.some((p) => p.baked)) return;   // no engine and nothing baked → nothing can play
     ttsStop();
+    ttsQueue(list, delayMs);
+  }
+  function ttsQueue(list, delayMs, finished) {
     const gen = _ttsSeq;
     let i = 0;
     const next = () => {
@@ -29450,10 +29439,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       u.onstart = () => {
         if (gen !== _ttsSeq) return;
         if (p.btn) p.btn.classList.add("tts-playing");
-        if (_ttsDock) _ttsDock.progress(start / text.length);
+        if (_ttsDock) _ttsDock.progress(start, start + chunk.length);
       };
       if (_ttsDock) u.onboundary = (e) => {
-        if (gen === _ttsSeq) _ttsDock.progress((start + e.charIndex) / text.length);
+        if (gen !== _ttsSeq || e.name === "sentence" || !(e.charIndex > 0 && e.charIndex < chunk.length)) return;
+        const space = chunk.indexOf(" ", e.charIndex + 1);
+        _ttsDock.progress(start + e.charIndex, start + (space < 0 ? chunk.length : space));
       };
       if (i === chunks.length - 1) u.onend = () => {
         if (gen !== _ttsSeq) return;
@@ -29481,24 +29472,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      of an Answer is dropped — the request is for an English voice. */
   function ttsSectionClick(parts, btn) {
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
-    if (btn && btn.classList.contains("tts-paused")) { ttsPauseToggle(); return; }   // paused: the play button resumes
+    if (_ttsDock && _ttsDock.btn === btn && btn.classList.contains("tts-paused")) { _ttsDock.toggle(); return; }
     if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
     if (!list.length) return;
     list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
+    ttsStop();
+    // ttsPartsFor supplies one English part per section. The Settings sample has no player.
+    if (btn?.dataset.tts) _ttsDock = ttsOpenDock(btn, list[0].text);
     ttsReadSection(list, btn);
   }
   function ttsReadSection(list, btn) {
-    // Replay the same text without clicking the card or toggling its surrounding fold.
-    const refocus = !!document.activeElement?.closest(".tts-dock");
-    ttsSay(list, 0, () => {
+    ttsQueue(list, 0, () => {
       clearTimeout(silenceCheck);   // a short answer may have already finished
       if (!_ttsDock) return;   // Settings sample
       const returnFocus = document.activeElement?.closest(".tts-dock");
       ttsStop();
       if (returnFocus) btn.focus({ preventScroll: true });
     });
-    if (btn && btn.dataset.tts) _ttsDock = ttsOpenDock(btn, () => ttsReadSection(list, btn), refocus);
     const gen = _ttsSeq;
     const silenceCheck = setTimeout(() => {
       if (gen !== _ttsSeq) return;
@@ -29540,7 +29531,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
   // The Library's dock in miniature, for the current card section only.
-  function ttsOpenDock(btn, replay, refocus) {
+  function ttsOpenDock(btn, text) {
     const el = document.createElement("div");
     const kind = btn.dataset.tts;
     el.className = "ls-dock tts-dock";
@@ -29548,7 +29539,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     el.setAttribute("aria-label", "Read aloud");
     el.innerHTML = `
       <div class="ls-desk">
-        <div class="ls-seg-b" role="progressbar" aria-label="Reading progress" aria-valuenow="0"><i></i></div>
+        <div class="tts-timeline">
+          <span class="tts-elapsed" aria-hidden="true"></span>
+          <input type="range" class="tts-seek" aria-label="Reading position" min="0" max="100" step="any" value="0">
+          <span class="tts-duration" aria-hidden="true" title="Estimated duration"></span>
+        </div>
         <div class="ls-row">
           <div class="ls-where"><div class="ls-where-t"></div><div class="ls-where-s" role="status"></div></div>
           <div class="ls-ctl">
@@ -29562,11 +29557,70 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </button>
         </div>
       </div>`;
-    const toggle = el.querySelector(".ls-play"), bar = el.querySelector(".ls-seg-b");
+    const toggle = el.querySelector(".ls-play"), bar = el.querySelector(".tts-seek");
     el.querySelector(".ls-where-t").textContent = kind[0].toUpperCase() + kind.slice(1);
-    const restart = el.querySelector('[data-act="restart"]');
-    restart.addEventListener("click", replay);
-    toggle.addEventListener("click", ttsPauseToggle);
+    // Web Speech has no duration or seek API. Estimate time at the Library's rate, correcting the
+    // cursor at each reported word (or chunk for voices that don't report individual words).
+    const cps = 15 * ttsRateEn();
+    const clock = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    const duration = clock(Math.ceil(text.length / cps));
+    const elapsed = el.querySelector(".tts-elapsed");
+    el.querySelector(".tts-duration").textContent = "≈" + duration;
+    let position = 0, base = 0, timer = 0;
+    let paused = false, seeking = false;
+    function display(offset) {
+      position = offset;
+      const pct = 100 * position / text.length;
+      if (!seeking) bar.value = pct;
+      bar.style.setProperty("--tts-progress", pct + "%");
+      elapsed.textContent = clock(Math.floor(position / cps));
+      bar.setAttribute("aria-valuetext", Math.round(pct) + "%, " + elapsed.textContent + " of about " + duration);
+    }
+    function interrupt() {
+      clearInterval(timer);
+      ttsCancelSpeech();
+    }
+    // Some mobile engines cancel on pause or silently ignore resume. Requeue from a whole word.
+    const wordStart = offset => text.lastIndexOf(" ", Math.floor(offset)) + 1;
+    function play() {
+      base = wordStart(position);
+      paused = false;
+      btn.classList.remove("tts-playing");
+      display(base);
+      dock.sync();
+      ttsReadSection([{ text: text.slice(base), btn }], btn);
+    }
+    function finishSeek() {
+      if (!seeking) return;
+      seeking = false;
+      if (!paused) play();
+    }
+    bar.addEventListener("input", () => {
+      if (!seeking) { seeking = true; interrupt(); }
+      display(bar.valueAsNumber * text.length / 100);
+    });
+    bar.addEventListener("change", finishSeek);
+    bar.addEventListener("pointerup", finishSeek);
+    bar.addEventListener("pointercancel", finishSeek);
+    bar.addEventListener("blur", finishSeek);
+    // The default 1% arrow step often lands back on the same word in a short question.
+    bar.addEventListener("keydown", e => {
+      const forward = e.key === "ArrowRight" || e.key === "ArrowUp";
+      if (!forward && e.key !== "ArrowLeft" && e.key !== "ArrowDown") return;
+      e.preventDefault();
+      const start = wordStart(position);
+      const target = forward ? text.indexOf(" ", start) + 1 : wordStart(start - 2);
+      if (target === start || (forward && !target)) return;
+      interrupt();
+      display(target);
+      if (!paused) play();
+    });
+    el.querySelector('[data-act="restart"]').addEventListener("click", () => {
+      interrupt();
+      position = 0;
+      play();
+    });
+    toggle.addEventListener("click", () => dock.toggle());
     el.querySelector(".ls-close").addEventListener("click", () => {
       ttsStop();
       btn.focus({ preventScroll: true });
@@ -29581,20 +29635,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
     const dock = {
       btn,
-      progress(fraction) {
+      progress(start, end) {
         if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
-        const pct = Math.min(100, Math.round(fraction * 100));
-        bar.setAttribute("aria-valuenow", pct);
-        bar.firstElementChild.style.width = pct + "%";
+        clearInterval(timer);
+        const anchor = base + start, limit = base + end - 1, since = performance.now();
+        display(anchor);
+        timer = setInterval(() => {
+          display(Math.min(limit, anchor + (performance.now() - since) * cps / 1000));
+          if (position === limit) clearInterval(timer);
+        }, 120);
+      },
+      toggle() {
+        if (paused) { play(); return; }
+        interrupt();
+        paused = true;
+        dock.sync();
       },
       sync() {
-        const label = _ttsPaused ? "Resume" : "Pause";
+        btn.classList.toggle("tts-paused", paused);
+        const label = paused ? "Resume" : "Pause";
         toggle.title = label;
         toggle.setAttribute("aria-label", label);
-        toggle.innerHTML = _ttsPaused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
-        el.querySelector(".ls-where-s").textContent = _ttsPaused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
+        toggle.innerHTML = paused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
+        el.querySelector(".ls-where-s").textContent = paused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
       },
       remove() {
+        clearInterval(timer);
+        seeking = false;
         if (resize) resize.disconnect();
         el.remove();
         document.body.classList.remove("tts-listening");
@@ -29602,8 +29669,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     document.body.appendChild(el);
     document.body.classList.add("tts-listening");
-    if (refocus) restart.focus({ preventScroll: true });
     fit();
+    display(0);
     dock.sync();
     return dock;
   }
@@ -59170,7 +59237,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 the voice it plays, where it was a row of its own. */""}
           <div class="set-row">
             ${ttsSupported()
-              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "The player lets you pause, restart or stop and closes when the section ends.")
+              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "Pause, resume or drag the slider to skip ahead or go back. Times are estimates. The player closes when the section ends.")
               : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>

@@ -6639,12 +6639,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     voice in Settings sound like the default one. Choosing a voice or a speed plays the sample at once
     (`ttsSample`; the speed only where `ttsCanSpeak()`). Guarded by `test-speak.js` §6.
     **Pause and resume** live in the bottom player. `ttsPlayHTML` draws only the headphones.
-    `ttsPauseToggle` calls `speechSynthesis.pause()` or `resume()` and `ttsPausedMarks` updates the player
-    and the headphones. Pressing the headphones while paused resumes playback. When stopping a paused
-    reading, `ttsStop` resumes the queue after `cancel()` because Chrome keeps it paused otherwise.
-    Some mobile engines ignore `pause()`. Guarded by `test-speak.js` §4b.
+    Some device voices ignore native pause or resume. `ttsCancelSpeech` invalidates old callbacks before
+    cancelling speech, leaving the player and its position intact. Resume from either the player or the
+    headphones queues the text again from the current word. Guarded by `test-speak.js` §4b.
     **Section player** (Dec 2026). `ttsOpenDock` uses the Library's player styles for a compact bar above
-    the tabs or grades. Word events advance progress where available, with chunk starts as a fallback.
+    the tabs or grades. Web Speech supplies no duration. The slider estimates time at 15 characters per
+    second adjusted for speed, correcting its position on word and chunk starts. Dragging previews the
+    new time. Releasing resumes at a word boundary unless the reader paused before dragging.
     `ttsReadSection` calls `ttsStop` after the final utterance and returns focus to the headphones if the
     player held it. Closing, switching sections and navigating away also remove the bar. The Settings
     sample and individual word pronunciations keep their own controls. Guarded by `test-speak.js` §4c.
