@@ -24639,7 +24639,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
 "Turin_Papyrus_Map": "c. 1150 BCE",
 "Athenian_democracy": "508/507 – 322 BCE",
-"Along_the_River_During_the_Qingming_Festival": "12th century",
+"Along_the_River_During_the_Qingming_Festival": "12th century, by 1186",
 "Guo_Xi": "c. 1000–c. 1090",
 "Mengliang_lu": "1274",
 "Montu": "worshipped from the late Old Kingdom to Roman times",
@@ -25021,7 +25021,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Scutum_(shield)": "Adoption disputed, c. 400 BCE to early 3rd century BCE",
 "Skyphos": "Corinthian examples, 7th–6th centuries BCE",
 "4_Vesta": "Discovered 29 March 1807",
-"Aes_grave": "First cast c. 280–264 BCE"
+"Aes_grave": "First cast c. 280–264 BCE",
+"Allahabad_Pillar": "Earliest inscriptions 3rd century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

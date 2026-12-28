@@ -764,7 +764,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Kaibao Canon ordered / completed | 971 (or 972) CE / 983 CE | Wu Jiang 2021; Theobald (`cnh-440`) |
 | Su Shi: born / arrested / at Huangzhou / the Red Cliff pieces / died | January 1037 (the twelfth month of the Chinese year 1036) / 1079 / 1080 – 1084 (not 1086) / 1082 / 1101 | Yang 2015, 11, 68; Strassberg 1994, 183–88 (`cnh-441`) |
 | Li Qingzhao: born / married / moved south / died | 1084 / 1101 / 1127 / c. 1155; the Afterword is 1132 or 1134 in the copies, so the card dates it not; the second marriage of 1132 is agreed by the Song sources and was denied only under the Qing | Egan 2019 (`cnh-442`) |
-| the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan; the city usually taken to be Kaifeng / 1186 / 1736 | Hansen 1996; the Palace Museum (`cnh-443`) |
+| the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan, by the date of the first note (the city is usually taken to be Kaifeng) / day after the Qingming Festival in 1186 / 1736 | Hansen 1996, pp. 1–5, the Palace Museum and Columbia (`cnh-443`) |
 | Guo Xi: born / Early Spring / died | c. 1000 – 1023 / 1072 / c. 1090 | Ma 2020, 73 (`cnh-444`) |
 | Emperor Huizong: born / reigned / captive / died | 1082 / 1100 – 1126 (he gave up the throne in January 1126, the last month of the Chinese year 1125) / 1127 / 1135 | Levine 2009; the Song shi 22 (`cnh-445`) |
 | the Jingkang incident: first siege / Kaifeng fell / the emperors led north | early 1126 / 9 January 1127 / spring 1127 | Hsu 2000, 124; Wang 2000, 29–32 (`cnh-446`) |
