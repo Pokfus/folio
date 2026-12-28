@@ -212,7 +212,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `eg-868` **basin irrigation** → [Surface irrigation](https://en.wikipedia.org/wiki/Surface_irrigation) (from `Basin irrigation`)
 - `eg-887` **cedar of Lebanon** → [Cedrus libani](https://en.wikipedia.org/wiki/Cedrus_libani) (from `Cedar of Lebanon`)
 - `eg-926` **papyrus roll** → [Scroll](https://en.wikipedia.org/wiki/Scroll) (from `Papyrus roll`)
-- `eg-930` **Ramesseum Papyri** → [Dramatic Ramesseum Papyrus](https://en.wikipedia.org/wiki/Dramatic_Ramesseum_Papyrus) (from `Ramesseum Papyri`)
+- ~~`eg-930` **Ramesseum Papyri** → [Dramatic Ramesseum Papyrus](https://en.wikipedia.org/wiki/Dramatic_Ramesseum_Papyrus) (from `Ramesseum Papyri`)~~ Removed on 28 December 2026. The article covers roll B alone.
 - `eg-931` **Ancient Egyptian art** → [Art of ancient Egypt](https://en.wikipedia.org/wiki/Art_of_ancient_Egypt) (from `Ancient Egyptian art`)
 - `eg-933` **canon of proportions** → [Artistic canons of body proportions](https://en.wikipedia.org/wiki/Artistic_canons_of_body_proportions) (from `Canon of proportions`)
 - `eg-941` **Colossi of Biahmu** → [Pedestals of Biahmu](https://en.wikipedia.org/wiki/Pedestals_of_Biahmu) (from `Colossi of Biahmu`)

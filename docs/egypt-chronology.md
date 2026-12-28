@@ -285,6 +285,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
 | funerary texts first and last attested | c. 2350 BCE, c. 200 – 300 CE | the Oriental Institute's timeline, after Shaw (`eg-155`) |
 | the Coffin Texts, main age (the Middle Kingdom); when they began is debated | c. 2055 – 1650 BCE | the span after Shaw; Dorman; Smith (`eg-156`) |
+| Ramesseum papyri, copying / burial / excavation | about a century, possibly as long as c. 1860 – 1650 BCE / c. 1700 BCE / 1895–1896 | Parkinson §3.6.2.3 dates the burial approximately. Miniaci discusses the longer span as a possibility and documents the excavation season (`eg-930`). |
 | Khakheperraseneb's earliest copies (the Second Intermediate Period) / the London board (the Eighteenth Dynasty) | c. 1650 – 1550 BCE / c. 1550 – 1295 BCE | Hagen 2019; the British Museum; spans after Shaw (`eg-159`) |
 | the Admonitions copied (the Leiden museum's Nineteenth Dynasty) | c. 1307 – 1196 BCE | the Rijksmuseum van Oudheden (`eg-160`) |
 | the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
@@ -1095,7 +1096,7 @@ eg-924: 2686; 2613
 eg-925: 1985; 1773
 eg-926: 3000
 eg-927: 200 CE
-eg-930: 1700
+eg-930: 1700; 1895; 1896
 eg-931: 3000; 2686
 eg-934: 2445; 2421
 eg-936: 2613; 2589

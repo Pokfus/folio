@@ -24921,7 +24921,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Papyrus_roll": "from about 3000 BCE",
 "Setne_Khamwas_and_Si-Osire": "1st century CE (copy)",
 "Oracle_of_the_Potter": "2nd–3rd centuries CE (copies)",
-"Ramesseum_papyri": "c. 1700 BCE",
+"Ramesseum_papyri": "Late Middle Kingdom · buried c. 1700 BCE",
 "Mastaba_of_Ti": "c. 2445 – 2421 BCE",
 "Meidum_Geese": "c. 2613 – 2589 BCE",
 "Egyptian_blue": "from c. 3100 BCE",
@@ -25015,7 +25015,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lekythos": "Black-figure flasks by c. 590 BCE",
 "Oinochoe": "Common in eastern Greek pottery by the 7th century BCE",
 "Olpe": "Corinthian examples by c. 650 – 640 BCE",
-"Pyxis": "Early Minoan I examples in Crete by c. 2700 BCE or 2650 BCE"
+"Pyxis": "Early Minoan I examples in Crete by c. 2700 BCE or 2650 BCE",
+"Rhyton": "Late Minoan IB examples, c. 1600 – 1500 BCE or 1500 – 1450 BCE",
+"Roman_military_standards": "Republic and Empire · documented by the 2nd century BCE",
+"Scutum_(shield)": "Adoption disputed, c. 400 BCE to early 3rd century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

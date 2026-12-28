@@ -86695,11 +86695,11 @@
   },
   "eg-930": {
    "answer": "Ramesseum Papyri",
-   "title": "Dramatic Ramesseum Papyrus",
-   "url": "https://en.wikipedia.org/wiki/Dramatic_Ramesseum_Papyrus",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Ramesseum Papyri"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-931": {
    "answer": "ancient Egyptian art",
