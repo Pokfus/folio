@@ -45,6 +45,8 @@ check("no two dated names of one entity overlap", overlap === 0);
 const components = multi.filter((e) => !ROWS[e.id]);
 const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
 const expectedDefaults = [
+  ["pol:pandya", 592, 921, "Pandya dynasty"], ["pol:pandya", 1300, 1300, "Pandya dynasty"],
+  ["pol:lan_na", 1300, 1300, "Lan Na"],
   ["pol:lan_na", 1399, 1401, "Lan Na"],
   ["pol:bali_kingdom", 1600, 1601, "Bali Kingdom"], ["pol:bali_kingdom", 1687, 1848, "Bali Kingdom"],
   ["pol:brandenburg_electorate", 1700, 1717, "Electoral Brandenburg and dependencies"],
@@ -87,16 +89,44 @@ const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name)
 const in1600 = [1600, 1601], inUnion = [...in1600, 1602, 1603, 1608];
 const seated = (key, name, y) => H.cities.some((c) => c.entity === "pol:" + key && c.name === name && c.from <= y && y <= c.to);
 const visible = (key, y) => H.steps.some(([i, a, z]) => H.entities[i].id === "pol:" + key && a <= y && y <= z);
-// Atlas 1400. Check the Julian cut-off independently of the annual display and July name rule.
+// Atlas 1300 and 1400. Check the Julian cut-off independently of the annual display and July name rule.
 // The Julian day number for 1 January 1970 Gregorian is 2440588.
-const julian1400 = (m, d) => {
-  const shift = Math.floor((14 - m) / 12), y = 6200 - shift;
+const fromJulian = (year, m, d) => {
+  const shift = Math.floor((14 - m) / 12), y = year + 4800 - shift;
   const jdn = d + Math.floor((153 * (m + 12 * shift - 3) + 2) / 5) + 365 * y + Math.floor(y / 4) - 32083;
   return new Date((jdn - 2440588) * 86400000).toISOString().slice(0, 10);
 };
+check("the Homs dates use seven days before the Julian leap day of 1300",
+  fromJulian(1299, 12, 22) === "1299-12-29" && fromJulian(1299, 12, 23) === "1299-12-30" &&
+  [[2, 28, "1300-03-07"], [2, 29, "1300-03-08"], [3, 1, "1300-03-09"], [12, 22, "1300-12-30"],
+    [12, 23, "1300-12-31"], [12, 24, "1301-01-01"], [12, 31, "1301-01-08"]].every(([m, d, iso]) => fromJulian(1300, m, d) === iso));
+const adjacent1300 = [1299, 1301];
+const blank1300 = (lon, lat) => !map1700.entityAt(lon, lat, 1300).length;
+check("1300 separates Scotland and the Irish lordship without extending either beyond the snapshot",
+  holds(1300, -3.19648, 55.95206, "scotland") && !holds(1300, -4.48333, 54.15, "scotland") &&
+  holds(1300, -6.24889, 53.33306, "lordship_of_ireland") && byId.get("pol:lordship_of_ireland").qid === "Q844250" &&
+  adjacent1300.every((y) => holds(y, -6.24889, 53.33306, "england") && !visible("scotland", y) && !visible("lordship_of_ireland", y)));
+check("1300 separates Naples, island Sicily with Malta, Majorca with Menorca and the Byzantine Chios step",
+  holds(1300, 14.26811, 40.85216, "kingdom_of_naples") && holds(1300, 13.3636, 38.1166, "kingdom_of_sicily") &&
+  holds(1300, 14.40312, 35.88636, "kingdom_of_sicily") && holds(1300, 4.083, 39.967, "kingdom_of_majorca") &&
+  holds(1300, 26.13718, 38.36875, "byzantium") && adjacent1300.every((y) => holds(y, 26.13718, 38.36875, "genoa")));
+check("1300 has separate successor governments, preserves the Mamluk seat and leaves Arwad and Kraków open",
+  holds(1300, 46.2919, 38.08, "ilkhanate") && holds(1300, 66.96445, 39.65456, "chagatai_khanate") &&
+  holds(1300, 36.29128, 33.5102, "mamluk_egypt") && seated("mamluk_egypt", "Cairo", 1300) &&
+  !visible("ottoman", 1300) && holds(1300, 29.06013, 40.19559, "byzantium") &&
+  blank1300(35.85854, 34.85604) && blank1300(19.93658, 50.06143));
+check("1300 preserves the Asian seats, gaps and authored names across separate time spans",
+  seated("kamakura", "Kamakura", 1300) && seated("yuan", "Khanbaliq", 1300) && seated("majapahit", "Trowulan", 1300) &&
+  holds(1300, 96.2, 21.6, "myinsaing_kingdom") && titled("lan_na", 1300) === "Lan Na" && titled("pandya", 1300) === "Pandya dynasty" &&
+  adjacent1300.every((y) => !visible("pandya", y) && !visible("lan_na", y)) &&
+  ["ryukyu", "hokuzan", "nanzan", "chuzan", "joseon", "ming", "malacca"].every((key) => !visible(key, 1300)));
+const indexBuilder = require("./atlas-build/build-polity-index.js");
+new Function("window", fs.readFileSync(indexBuilder.TARGET, "utf8"))(W);
+check("the packed index expands to every history alias, item, range, seat and digest",
+  JSON.stringify(W.ATLAS_POLITY_INDEX) === JSON.stringify(indexBuilder.indexOf(H)));
 check("the Julian leap day moves the December cut-off to the 22nd",
   [[2, 28, "1400-03-08"], [2, 29, "1400-03-09"], [3, 1, "1400-03-10"],
-    [12, 22, "1400-12-31"], [12, 23, "1401-01-01"], [12, 31, "1401-01-09"]].every(([m, d, iso]) => julian1400(m, d) === iso));
+    [12, 22, "1400-12-31"], [12, 23, "1401-01-01"], [12, 31, "1401-01-09"]].every(([m, d, iso]) => fromJulian(1400, m, d) === iso));
 const audit1400 = [1399, 1400, 1401];
 check("the Pale, Sicily and Malta have their own selections inside the audited window",
   audit1400.every((y) => holds(y, -6.24889, 53.33306, "english_pale") && holds(y, 1.85635, 50.95194, "england") &&

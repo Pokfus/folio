@@ -154,11 +154,11 @@ function build() {
     for (const e of H.entities) {
       if (!isState(e)) continue;
       const x = entityExtent(HT, e.id); if (!x || !x.box) { problems.push(`${PL.layer}: ${e.id} has no step in history.bin`); continue; }
-      // Both Saxony selections have the same title and item. Preserve the existing
-      // question key for saxony_1800. Qualify only the earlier key by its own
-      // maximum-area year, leaving the Atlas name and all other collision checks intact.
+      // Preserve the established Saxony and Naples keys for the later states.
+      // Only their earlier namesakes take the maximum-area year in questions.
       const title = nameAt(e, x.year);
-      const key = e.id === "pol:electorate_of_saxony" ? title + " (" + x.year + ")" : title;
+      const earlier = e.id === "pol:electorate_of_saxony" || e.id === "pol:kingdom_of_naples";
+      const key = earlier ? title + " (" + x.year + ")" : title;
       if (out[key]) { problems.push(`${PL.layer}: "${key}" names ${out[key][0]} and ${e.id}`); continue; }
       if (key.indexOf("|") >= 0) { problems.push(`${PL.layer}: "${key}" contains a pipe`); continue; }
       /* the view's centre: the middle of the frame, where the frame is less than half the globe wide (the glossary window's centre is the area-weighted mean of the faces' anchors, which for a
