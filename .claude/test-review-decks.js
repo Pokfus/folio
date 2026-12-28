@@ -362,12 +362,12 @@ const SETTINGS = {
     const initial = await terms();
     check("History offers four distinct answers in place of the input",
       new Set(initial).size === 4 && initial.includes("Prehistory") && !await page.$(".blank-input"), JSON.stringify(initial));
-    const blankColour = await page.locator(".question .blank").first().evaluate((b) => getComputedStyle(b).borderBottomColor);
-    const outlined = () => options.evaluateAll((buttons, colour) => {
+    const blankLine = await page.locator(".question .blank").first().evaluate((b) => getComputedStyle(b).borderBottom);
+    const outlined = () => options.evaluateAll((buttons, line) => {
       const borders = buttons.map((b) => getComputedStyle(b, "::before"));
       return buttons.length === 4 && new Set(buttons.map((b) => getComputedStyle(b).backgroundColor)).size === 1 &&
-        borders.every((s) => s.borderColor === colour && s.borderStyle === "solid" && parseFloat(s.borderWidth) >= 3 && parseFloat(s.top) > 0);
-    }, blankColour);
+        borders.every((s) => s.border === line && s.borderStyle === "solid" && parseFloat(s.top) > 0);
+    }, blankLine);
     check("each choice has an inset outline matching the question blank and shows just the answer",
       await outlined() && JSON.stringify(await options.allTextContents()) === JSON.stringify(initial));
     await page.reload();
