@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2366", released: "2026-12-28T12:11Z" };
+window.FOLIO_VERSION = { v: "1.2367", released: "2026-12-28T12:25Z" };
 
 window.CHANGELOG = [
   {
@@ -62,7 +62,7 @@ window.CHANGELOG = [
       "You can always reveal a card without typing or choosing an answer.",
       "Open the memory curve on <b>About Folio</b> full screen, then tap the × at the top right to close it.",
       "Added eight <b>Glossary</b> entries and revised 14 with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
-      "Revised five <b>World History</b> cards, refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
+      "Revised six <b>World History</b> cards, refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
       "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up.",
       "The Atlas adds 59 selectable states, 53 card links, 6 period names and 4 place dates.",
