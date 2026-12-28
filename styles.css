@@ -10847,26 +10847,28 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* The rail sits along the foot of the Atlas (the design: "along the bottom runs a year rail"); the status line, the caption, the
    mode note and the perf overlay step up above it (--atlas2-rail-h), the card column stops it on the right, and on a phone the
    card sheet sits above it. Its rectangle is one of the chrome rectangles the label layout keeps clear. */
-.atlas2{--atlas2-rail-h:52px;}
+/* The track and controls each take one row. The other overlays reserve both rows, the bottom padding and the border. */
+.atlas2{--atlas2-rail-size:36px; --atlas2-rail-h:calc(2 * var(--atlas2-rail-size) + 10px);}
 .atlas2-rail{position:absolute; left:12px; right:12px; bottom:12px; z-index:4; display:flex; flex-direction:column; gap:4px; pointer-events:none;}
-.atlas2-rail-row{display:flex; align-items:center; gap:6px; padding:6px 8px; border-radius:12px; border:1px solid var(--rule); background:var(--card); box-shadow:var(--shadow-sm); pointer-events:auto;}
+.atlas2-rail-row{display:grid; grid-template-columns:minmax(0, 7.5em) auto auto auto 1fr; grid-auto-rows:var(--atlas2-rail-size); align-items:center; column-gap:6px; padding:0 10px 8px; border-radius:12px; border:1px solid var(--rule); background:var(--card); box-shadow:var(--shadow-sm); pointer-events:auto;}
 .atlas2-rail-note{align-self:flex-start; margin:0; padding:5px 10px; border-radius:9px; background:var(--card); border:1px solid var(--rule); color:var(--ink-soft); font:calc(12.5px * var(--fs, 1))/1.4 var(--sans); pointer-events:auto;}
 .atlas2-rail-note[hidden]{display:none;}
-.atlas2-rail-btn{appearance:none; flex:none; width:36px; height:36px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:600 calc(16px * var(--fs, 1))/1 var(--sans); cursor:pointer; display:inline-flex; align-items:center; justify-content:center;}
+.atlas2-rail-btn{appearance:none; width:var(--atlas2-rail-size); height:100%; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:600 calc(16px * var(--fs, 1))/1 var(--sans); cursor:pointer; display:inline-flex; align-items:center; justify-content:center;}
 .atlas2-rail-btn:hover{background:var(--paper-2);}
-.atlas2-rail-play{font-size:calc(13px * var(--fs, 1));}
+.atlas2-rail-btn svg{width:1em; height:1em;}
+.atlas2-rail-play[aria-pressed="false"] path:last-child, .atlas2-rail-play[aria-pressed="true"] path:first-child{display:none;}
 .atlas2-rail-play[aria-pressed="true"]{background:var(--indigo-wash); border-color:var(--indigo);}
-.atlas2-rail-track{position:relative; flex:1 1 auto; height:30px; min-width:80px; cursor:pointer; touch-action:none;}
+.atlas2-rail-track{position:relative; grid-column:1 / -1; height:100%; margin-inline:2px; cursor:pointer; touch-action:none;}
 .atlas2-rail-track::before{content:""; position:absolute; left:0; right:0; top:50%; border-top:1px solid var(--ink-soft); opacity:.45; pointer-events:none;}   /* the track is a plain line with the pin — no ticks of any kind (Oct 2026, decision c) */
 .atlas2-rail-pin{position:absolute; top:50%; left:0; width:14px; height:22px; margin:-11px 0 0 -7px; border-radius:7px; border:2px solid var(--indigo); background:var(--card); box-sizing:border-box; cursor:grab; outline:none;}
 .atlas2-rail-pin:focus-visible{box-shadow:0 0 0 3px var(--indigo-wash), 0 0 0 4px var(--indigo);}
 .atlas2-rail-pin.atlas2-rail-live{background:var(--indigo); cursor:grabbing;}
 .atlas2-rail-mag{position:absolute; bottom:calc(100% + 8px); left:0; transform:translateX(-50%); padding:4px 10px; border-radius:9px; border:1px solid var(--indigo); background:var(--card); color:var(--ink); font:700 calc(18px * var(--fs, 1))/1.2 var(--display); white-space:nowrap; pointer-events:none; box-shadow:var(--shadow-md);}
 .atlas2-rail-mag[hidden]{display:none;}
-.atlas2-rail-year{flex:none; width:7.5em; box-sizing:border-box; padding:5px 8px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(13.5px * var(--fs, 1))/1.3 var(--mono); text-align:center;}
+.atlas2-rail-year{min-width:0; width:100%; height:100%; box-sizing:border-box; padding:0 4px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(13.5px * var(--fs, 1))/1.3 var(--mono); text-align:center;}
 .atlas2-rail-year:focus-visible{box-shadow:0 0 0 2px var(--indigo); outline:none;}
 .atlas2-rail-year.atlas2-rail-bad{border-color:var(--zh); color:var(--zh);}
-.atlas2-rail-speed{flex:none; appearance:auto; padding:4px 4px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(12.5px * var(--fs, 1))/1.3 var(--sans);}
+.atlas2-rail-speed{height:100%; appearance:auto; padding:0 6px; border-radius:8px; border:1px solid var(--rule); background:var(--paper); color:var(--ink); font:calc(12.5px * var(--fs, 1))/1.3 var(--sans);}
 .atlas2-status, .atlas2-mode{bottom:calc(12px + var(--atlas2-rail-h) + 8px);}
 .atlas2-caption{bottom:calc(12px + var(--atlas2-rail-h) + 8px);}
 /* the playback's bar (2026-11): above the rail, centred; the hover caption and the rail's note step aside while it plays */
@@ -10885,17 +10887,8 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-touring .atlas2-caption, .atlas2-touring .atlas2-rail-note{display:none;}
 .atlas2-perf{bottom:calc(12px + var(--atlas2-rail-h) + 8px); max-height:calc(100% - 24px - var(--atlas2-rail-h) - 8px);}
 .atlas2-has-card .atlas2-rail{right:calc(min(380px, calc(100% - 24px)) + 24px);}
-/* two lines under 600 px (atlas.js sets .atlas2-narrow from the container's width, phone flag or not — Phase 2b, the 2a review): ‹ track ›
-   above, then year · play · speed. The track's basis is the whole first line, so the wrap is forced rather than left to the content
-   (at 390 px the controls fitted one line at their minimum widths and the speed select was clipped to "25/"); nothing shrinks below
-   its content on the second line, and the year box takes what is left. */
-.atlas2-narrow .atlas2-rail-row{gap:4px; padding:5px 6px; flex-wrap:wrap;}
-.atlas2-narrow .atlas2-rail-track{flex:1 0 calc(100% - 72px - 8px);}
-.atlas2-narrow .atlas2-rail-year{flex:1 1 6.2em; width:auto; min-width:5.5em;}
-.atlas2-narrow .atlas2-rail-speed, .atlas2-narrow .atlas2-rail-play{flex:none;}
-.atlas2-narrow:not(.atlas2-phone){--atlas2-rail-h:90px;}   /* 5 + 36 + 4 + 36 + 5 + the border, with the desktop's 36 px targets */
-.atlas2-phone .atlas2-rail-btn{width:44px; height:44px;}   /* the phone target size (test-atlas-phone) */
-.atlas2-narrow.atlas2-has-card .atlas2-rail{right:12px;}   /* a narrow screen the phone flag missed: the card covers the width, the rail keeps its own */
+.atlas2-narrow.atlas2-has-card .atlas2-rail{right:12px;}
+.atlas2-narrow:not(.atlas2-phone) .atlas2-card{bottom:calc(24px + var(--atlas2-rail-h));}
 .atlas2-phone.atlas2-has-card .atlas2-card{z-index:5;}
 /* the historical place card */
 /* Phase 2c: where a people or a culture is a presence and not a border, and the audit's note on how sure its extent is */
@@ -10953,8 +10946,6 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    and no body. There the up sheet takes the height below the search box and the zoom stack steps out from under it */
 @media (orientation: landscape) and (max-height: 500px){
   /* (2026-10-18: the sheet's full height is the frame less 68 px on its side too, set by atlas.js) */
-  /* Phase 2a: the rail is one line again on a phone on its side (844 px holds it; two lines put the ? button under the rail),
-     and it stops 68 px short of the right edge, where the control stack (search, zoom, home, legend, ?) reaches the bottom */
   /* the legend chip sits in a flex column 32 px tall here (top 168, bottom 24 + the rail, in a 280 px atlas) and shrank to it:
      a button never shrinks; the About sheet is bounded by the atlas height less the search box and the rail (42vh ran 8 px
      under the search box); the zoom stack steps out while any card is open (the shut strip alone covers it — pinch zooms) */
@@ -10970,10 +10961,10 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    bottom padding less the bar's 4).
    (b) DECLUTTERED, on a phone (the `.atlas2-phone` flag, atlas.js PHONE): top left ONE search button that opens into the input; top right ONE menu button
    whose sheet holds the Map / Personal / Full switch and its count line, the layers and the legend, and the help (the same study panel, legend and About
-   elements, moved in by atlas.js); the zoom stack as one vertical pill on the right edge; the year rail as ONE row — scrubber, year (an input: tap to
-   type), play, "more" — with the step arrows and the speed on a second line behind "more". While the map is dragged or pinched the controls fade to 35 %
+   elements, moved in by atlas.js); the zoom stack as one vertical pill on the right edge.
+   While the map is dragged or pinched the controls fade to 35 %
    and return 1.5 s after the last finger lifts. Every target is 44 px (the brief asked for 40 at least); every size that is text follows Text size. */
-.atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-rail-more{display:none;}
+.atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu{display:none;}
 /* FULL-BLEED ON EVERY SCREEN (2026-12-10, on request: "it should be fullscreen, except for the menu"): above 640 px the Atlas was an 800 px rounded card
    inside the stage's padding, the page background showing round it; now it is the whole page below the top bar, as on a phone below the tab bar */
 @media (min-width:641px){
@@ -10986,16 +10977,15 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
   html:has(.atlas2), body:has(.atlas2){overscroll-behavior:none;}
   .atlas2{border-radius:0; min-height:0; margin-top:env(safe-area-inset-top); height:calc(100vh - var(--tabbar-h) - env(safe-area-inset-top) - env(safe-area-inset-bottom)); height:calc(100dvh - var(--tabbar-h) - env(safe-area-inset-top) - env(safe-area-inset-bottom));}
 }
-.atlas2.atlas2-phone{--atlas2-sl:max(12px, env(safe-area-inset-left)); --atlas2-sr:max(12px, env(safe-area-inset-right)); --atlas2-tl:var(--atlas2-sl); --atlas2-rail-h:54px;}   /* 4 + 44 + 4 + the border */
+.atlas2.atlas2-phone{--atlas2-sl:max(12px, env(safe-area-inset-left)); --atlas2-sr:max(12px, env(safe-area-inset-right)); --atlas2-tl:var(--atlas2-sl); --atlas2-rail-size:44px;}
 .atlas2.atlas2-phone.atlas2-has-back{--atlas2-tl:calc(max(12px, env(safe-area-inset-left)) + 80px);}   /* the Back button (a window's way home) takes the top-left corner and the search button steps right of it */
-.atlas2.atlas2-phone.atlas2-rail-more-open{--atlas2-rail-h:106px;}   /* two rows of 44 */
 .atlas2-phone .atlas2-layers, .atlas2-phone .atlas2-help{display:none;}   /* their buttons are the menu's rows now; the legend and About elements live in the menu */
 .atlas2-phone .atlas2-back{left:var(--atlas2-sl); min-height:44px;}
 /* the search: a button, then the input beside it */
 .atlas2.atlas2-phone .atlas2-search{left:var(--atlas2-tl); top:12px; width:auto; display:flex; align-items:center; gap:8px;}
 .atlas2.atlas2-phone .atlas2-search-open{width:calc(100% - var(--atlas2-tl) - var(--atlas2-sr) - 52px);}   /* up to the menu button */
 .atlas2-phone .atlas2-search-btn, .atlas2-phone .atlas2-menu-btn{display:inline-flex; align-items:center; justify-content:center; flex:none; box-sizing:border-box; width:44px; height:44px; padding:0; border-radius:999px; border:1px solid var(--rule); background:var(--card); color:var(--ink); box-shadow:var(--shadow-sm); cursor:pointer;}
-.atlas2-phone .atlas2-search-btn:focus-visible, .atlas2-phone .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible, .atlas2-rail-more:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
+.atlas2-phone .atlas2-search-btn:focus-visible, .atlas2-phone .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
 .atlas2-phone .atlas2-search:not(.atlas2-search-open) .atlas2-search-in{display:none;}
 .atlas2-phone .atlas2-search-in{flex:1 1 0; width:auto; min-width:0;}
 .atlas2-phone .atlas2-search-note{right:auto; width:max-content; max-width:min(340px, calc(100vw - 24px));}   /* under the button when the input is shut */
@@ -11005,19 +10995,17 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-phone .atlas2-zoom .atlas2-btn{width:44px; height:44px; border:0; border-radius:0; background:none;}
 .atlas2-phone .atlas2-zoom .atlas2-btn + .atlas2-btn{border-top:1px solid var(--rule);}
 .atlas2-phone .atlas2-zoom .atlas2-btn:focus-visible{outline-offset:-4px;}
-/* the year rail: one row */
-.atlas2.atlas2-phone .atlas2-rail{left:var(--atlas2-sl); right:var(--atlas2-sr); bottom:12px;}
-.atlas2.atlas2-phone .atlas2-rail-row{flex-wrap:wrap; align-items:center; gap:4px 6px; padding:4px 6px;}
-.atlas2.atlas2-phone .atlas2-rail-track{order:1; flex:1 1 0; min-width:56px; height:44px;}
-.atlas2.atlas2-phone .atlas2-rail-year{order:2; flex:none; width:6.4em; min-width:0; min-height:44px; padding:0 4px;}
-.atlas2.atlas2-phone .atlas2-rail-play{order:3;}
-.atlas2.atlas2-phone .atlas2-rail-more{order:4; display:inline-flex;}
-.atlas2.atlas2-phone .atlas2-rail-prev{order:6;} .atlas2.atlas2-phone .atlas2-rail-speed{order:7; flex:1 1 0; min-width:0; min-height:44px;} .atlas2.atlas2-phone .atlas2-rail-next{order:8;}
-.atlas2.atlas2-phone .atlas2-rail-prev, .atlas2.atlas2-phone .atlas2-rail-next, .atlas2.atlas2-phone .atlas2-rail-speed{display:none;}
-.atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-prev, .atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-next{display:inline-flex;}
-.atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-speed{display:block;}
-.atlas2.atlas2-phone.atlas2-rail-more-open .atlas2-rail-row::before{content:""; order:5; flex:0 0 100%; height:0;}   /* the line break between the two rows */
-.atlas2-rail-more[aria-expanded="true"]{background:var(--indigo-wash); border-color:var(--indigo);}
+.atlas2.atlas2-phone .atlas2-rail{left:var(--atlas2-sl); right:var(--atlas2-sr);}
+.atlas2-phone .atlas2-rail-row{grid-template-columns:minmax(0, 11em) auto auto auto 1fr; padding-inline:8px;}
+@media (max-width:359px){
+  .atlas2-rail-row, .atlas2-phone .atlas2-rail-row{column-gap:2px; padding-inline:4px;}
+  .atlas2-rail-track{margin-inline:6px;}
+  .atlas2-rail-speed, .atlas2-rail-year{padding-inline:1px;}
+}
+/* The zoom stack reaches the lower corner on short landscape phones. */
+@media (orientation:landscape) and (max-height:389px){
+  .atlas2.atlas2-phone .atlas2-rail{right:calc(var(--atlas2-sr) + 56px);}
+}
 .atlas2.atlas2-phone .atlas2-status, .atlas2.atlas2-phone .atlas2-caption, .atlas2.atlas2-phone .atlas2-mode{left:var(--atlas2-sl); right:auto; bottom:calc(12px + var(--atlas2-rail-h) + 8px); max-width:calc(100% - var(--atlas2-sl) - var(--atlas2-sr));}
 /* the menu's sheet */
 .atlas2-phone .atlas2-menu{position:absolute; left:0; right:0; bottom:0; z-index:6; display:flex; flex-direction:column; box-sizing:border-box; max-height:calc(100% - 208px); border-radius:16px 16px 0 0; border:1px solid var(--rule); border-bottom:0; background:var(--card); color:var(--ink); font:calc(14px * var(--fs, 1))/1.3 var(--sans); box-shadow:0 -8px 24px rgba(0,0,0,.18);}
@@ -11042,8 +11030,8 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
   .atlas2-phone.atlas2-menu-open .atlas2-zoom{display:none;}
 }
 @media (forced-colors:active){
-  .atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-menu-row, .atlas2-rail-more, .atlas2-zoom{border:1px solid CanvasText; box-shadow:none; background:Canvas; color:CanvasText;}
-  .atlas2-search-btn:focus-visible, .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible, .atlas2-rail-more:focus-visible{outline:2px solid Highlight;}
+  .atlas2-search-btn, .atlas2-menu-btn, .atlas2-menu, .atlas2-menu-row, .atlas2-zoom{border:1px solid CanvasText; box-shadow:none; background:Canvas; color:CanvasText;}
+  .atlas2-search-btn:focus-visible, .atlas2-menu-btn:focus-visible, .atlas2-menu-row:focus-visible, .atlas2-menu-close:focus-visible{outline:2px solid Highlight;}
 }
 
 /* axe (Phase 1d): the licence chip's link read 3.5:1 in indigo at 10 px — ink, and a size up */

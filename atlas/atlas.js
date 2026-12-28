@@ -154,7 +154,7 @@
   const SPEEDS = [1, 5, 25, 100];                 // years per second (Q-T4 b: every year is played)
   const PHONE = (() => { try { return matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) < 768; } catch (e) { return false; } })();
   const TOUCH = (() => { try { return matchMedia("(pointer: coarse)").matches; } catch (e) { return false; } })();
-  const NARROW_PX = 600;   // under this width the rail takes two lines (‹ track › above; year, play, speed below), on any device
+  const NARROW_PX = 760;   // below this width the controls need the space under the place card too
   const RELIEF_MAX_LEVEL = PHONE ? 1 : 2;    // Q-M1 a: a phone never fetches L2
   const SETTLE_MS = 150;                     // a layout is asked for this long after the last input
   const HIT_MIN = TOUCH ? 44 : 0;            // a label's or marker's hit target is at least this wide on touch (§2.6)
@@ -469,14 +469,15 @@
         <div class="atlas2-keys vh" aria-label="Places named on the map"><ul></ul></div>
         <div class="atlas2-rail" role="group" aria-label="Year">
           <p class="atlas2-rail-note" hidden>No state taught by Folio’s cards is mapped for this year yet.</p>
-          <div class="atlas2-rail-row" id="atlas2-rail-row">
-            <button type="button" class="atlas2-rail-btn atlas2-rail-prev" aria-label="Back by the years per second" title="Back by the years per second (Previous change year: [)">‹</button>
+          <div class="atlas2-rail-row">
             <div class="atlas2-rail-track"><div class="atlas2-rail-pin" role="slider" tabindex="0" aria-label="Year" aria-valuemin="${RAIL_FROM}" aria-valuemax="${TODAY}" aria-valuenow="${TODAY}" aria-valuetext="${TODAY}" aria-orientation="horizontal"></div><div class="atlas2-rail-mag" hidden aria-hidden="true"></div></div>
-            <button type="button" class="atlas2-rail-btn atlas2-rail-next" aria-label="Forward by the years per second" title="Forward by the years per second (Next change year: ])">›</button>
             <input class="atlas2-rail-year" type="text" inputmode="text" aria-label="Year — for example 500 BCE, 1066 or -44" autocomplete="off" spellcheck="false">
-            <button type="button" class="atlas2-rail-btn atlas2-rail-play" aria-label="Play" aria-pressed="false" title="Play every year">▶</button>
-            <button type="button" class="atlas2-rail-btn atlas2-rail-more" aria-expanded="false" aria-controls="atlas2-rail-row" aria-label="More time controls: step arrows and speed" title="More: step arrows and speed"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/></svg></button>
-            <select class="atlas2-rail-speed" aria-label="Playback speed, years per second">${SPEEDS.map((v) => '<option value="' + v + '"' + (v === 25 ? ' selected' : '') + '>' + v + '/s</option>').join("")}</select>
+            <button type="button" class="atlas2-rail-btn atlas2-rail-play" aria-label="Play" aria-pressed="false" title="Play every year">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+            </button>
+            <button type="button" class="atlas2-rail-btn atlas2-rail-prev" aria-label="Jump back by the selected number of years" title="Jump back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <select class="atlas2-rail-speed" aria-label="Years per jump and per second of playback" title="Years per jump and per second of playback">${SPEEDS.map((v) => '<option value="' + v + '"' + (v === 25 ? ' selected' : '') + '>' + v + '/s</option>').join("")}</select>
+            <button type="button" class="atlas2-rail-btn atlas2-rail-next" aria-label="Jump forward by the selected number of years" title="Jump forward"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
           </div>
         </div>
         <pre class="atlas2-perf" hidden aria-hidden="true"></pre>
@@ -639,7 +640,7 @@
       const r = el.getBoundingClientRect();
       cssW = Math.max(1, Math.round(r.width)); cssH = Math.max(1, Math.round(r.height));
       el.style.setProperty("--atlas2-h", cssH + "px");   // the sheets' height bound (styles.css, Phase 1d)
-      el.classList.toggle("atlas2-narrow", cssW < NARROW_PX);   // the rail in two lines under NARROW_PX, whatever the pointer (the 2a review: a phone the flag missed clipped the speed control)
+      el.classList.toggle("atlas2-narrow", cssW < NARROW_PX);
       dprNow = Math.min(2, window.devicePixelRatio || 1);
       R.resize(cssW, cssH, (window.devicePixelRatio || 1) * resScale);
       sizeLabelCanvas();
@@ -1062,11 +1063,10 @@
     /* ---------- THE PHONE'S CHROME, DECLUTTERED (Oct 2026; the owner's phone, 2026-10-16: "the overlays take too much of the screen") ----------
        On a phone (PHONE) the controls are: top left ONE search button that opens into the input; top right ONE menu button that opens a sheet holding the
        Map / Personal / Full switch and its count line, the layers and legend, and the help (the study panel, the legend's sheet and the About sheet are MOVED
-       into it — the same elements, so every handler, id and test hook stays); the zoom stack is one vertical pill on the right edge; the year rail is one row
-       (scrubber, year, play, "more") with the step arrows and the speed behind the "more" toggle; and while the map is dragged or pinched everything fades to
-       35 % and comes back 1.5 s after the last finger lifts. Nothing here exists on a desktop: its buttons are `display:none` there and the Atlas's own
+       into it — the same elements, so every handler, id and test hook stays); the zoom stack is one vertical pill on the right edge; while the map is dragged or pinched everything fades
+       to 35 % and comes back 1.5 s after the last finger lifts. Nothing here exists on a desktop: its buttons are `display:none` there and the Atlas's own
        frame is the same one (styles.css "the phone, decluttered"). */
-    const menuBtn = el.querySelector(".atlas2-menu-btn"), menuEl = el.querySelector(".atlas2-menu"), searchBox = el.querySelector(".atlas2-search"), searchBtn = el.querySelector(".atlas2-search-btn"), railMore = el.querySelector(".atlas2-rail-more");
+    const menuBtn = el.querySelector(".atlas2-menu-btn"), menuEl = el.querySelector(".atlas2-menu"), searchBox = el.querySelector(".atlas2-search"), searchBtn = el.querySelector(".atlas2-search-btn");
     const menuRows = { layers: menuEl.querySelector('[data-sec="layers"] .atlas2-menu-row'), help: menuEl.querySelector('[data-sec="help"] .atlas2-menu-row') };
     let menuOpen = false, searchOpen = false, fadeTimer = 0;
     if (PHONE) {
@@ -1093,8 +1093,6 @@
     function collapseSearch() { if (!PHONE || !searchOpen) return; searchOpen = false; searchBox.classList.remove("atlas2-search-open"); searchBtn.setAttribute("aria-expanded", "false"); closeResults(); searchIn.value = ""; searchIn.blur(); requestLayout("chrome", true); }
     searchBtn.addEventListener("click", () => { if (searchOpen) collapseSearch(); else { openSearchBox(); searchIn.focus({ preventScroll: true }); } });
     if (PHONE) railYear.addEventListener("focus", () => { try { railYear.select(); } catch (e) { /* a year typed over the old one */ } });   // tap to type: the year is selected, so typing replaces it
-    // the rail's "more": the step arrows and the speed on a second line
-    railMore.addEventListener("click", () => { const on = !el.classList.contains("atlas2-rail-more-open"); el.classList.toggle("atlas2-rail-more-open", on); railMore.setAttribute("aria-expanded", String(on)); requestLayout("chrome", true); });
     // the fade: to 35 % while a finger is down on the map (a drag or a pinch), back 1.5 s after the last one lifts
     function overlaysFade(down) { if (fadeTimer) { clearTimeout(fadeTimer); fadeTimer = 0; } if (down) el.classList.add("atlas2-gesturing"); else fadeTimer = setTimeout(() => { fadeTimer = 0; if (!ptrs.size) el.classList.remove("atlas2-gesturing"); }, 1500); }
     sheet.addEventListener("change", (e) => { const k = e.target.getAttribute("data-layer"); if (!k) return; setLayers({ [k]: e.target.type === "checkbox" ? e.target.checked : e.target.type === "radio" ? e.target.value : Number(e.target.value) }); });
@@ -2154,7 +2152,10 @@
     railTrack.addEventListener("pointerup", endRailDrag); railTrack.addEventListener("pointercancel", endRailDrag);
     function showMag(y, fine) {
       railMag.textContent = fmtYear(y) + (fine ? " · fine" : "");
-      railMag.style.left = (railX(y) * 100) + "%";
+      // Keep the whole date in the box at either end without measuring text on every pointer move.
+      const width = railDrag.rect.width, x = railX(y) * width;
+      railMag.style.left = x + "px";
+      railMag.style.transform = "translateX(clamp(" + (-x) + "px, -50%, calc(" + (width - x) + "px - 100%)))";
     }
     railPin.addEventListener("keydown", (e) => {
       let used = true;
@@ -2183,8 +2184,8 @@
     railYear.addEventListener("blur", () => { if (!commitYearInput()) railYear.value = fmtYear(time.year); });
     /* playback: every year, at the chosen speed; the counter ticks every year, the map changes only at steps */
     function togglePlay() { if (time.playing) stopPlay(); else startPlay(); }
-    function startPlay() { tourStop(); if (time.year >= TODAY) applyYear(RAIL_FROM, { why: "play" }); time.playing = true; time.playY = time.year; time.playT = 0; railPlay.setAttribute("aria-pressed", "true"); railPlay.textContent = "❚❚"; railPlay.setAttribute("aria-label", "Pause"); invalidate(); }
-    function stopPlay() { if (!time.playing) return; time.playing = false; railPlay.setAttribute("aria-pressed", "false"); railPlay.textContent = "▶"; railPlay.setAttribute("aria-label", "Play"); applyYear(time.year, { force: true }); }
+    function startPlay() { tourStop(); if (time.year >= TODAY) applyYear(RAIL_FROM, { why: "play" }); time.playing = true; time.playY = time.year; time.playT = 0; railPlay.setAttribute("aria-pressed", "true"); railPlay.title = "Pause"; railPlay.setAttribute("aria-label", "Pause"); invalidate(); }
+    function stopPlay() { if (!time.playing) return; time.playing = false; railPlay.setAttribute("aria-pressed", "false"); railPlay.title = "Play every year"; railPlay.setAttribute("aria-label", "Play"); applyYear(time.year, { force: true }); }
     function playStep(t) {
       if (!time.playT) { time.playT = t; return; }
       const dt = Math.min(250, t - time.playT); time.playT = t;
@@ -3061,8 +3062,10 @@
     /* THE PEEK FITS ITS CONTENT (2026-10-19, decision b; it was 28 % of the frame whatever the popup held): the handle, the head (name, selector, pager), the body's padding, the sheet's
        border and the first one to three card rows — one card, one row; many, three — and never taller than the half. The half and the full are as before. */
     function sheetHeights() {
-      const full = Math.max(120, cssH - SHEET_TOP_PX), half = Math.min(full, Math.round(cssH * 0.5));
+      const full = Math.max(120, cssH - SHEET_TOP_PX);
       const tab = Math.round(railEl.offsetHeight + (parseFloat(getComputedStyle(railEl).bottom) || 12) + sheetGrip.offsetHeight + 4);   // the rail is shown at the tab (its class is set before this is read)
+      // On short landscape screens even half the frame can leave the grip under the slider.
+      const half = Math.min(full, Math.max(tab, Math.round(cssH * 0.5)));
       if (cardEl.hidden) return { tab, peek: Math.min(half, 160), half, full };
       const cs = getComputedStyle(cardBody), lis = cardBody.querySelectorAll(".atlas2-study-list > li");
       let rows = 0; for (let k = 0; k < Math.min(3, lis.length); k++) rows += lis[k].offsetHeight;

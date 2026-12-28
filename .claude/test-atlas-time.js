@@ -172,7 +172,7 @@ const near = (a, b, tol) => a && b && Math.abs(a[0] - b[0]) <= tol && Math.abs(a
     check("the scale inverts exactly", inv.every((d) => d === 0), inv.join(","));
     await C(page, () => document.querySelector(".atlas2").__atlas2.setYear(-300));
     const pin = await C(page, () => { const p = document.querySelector(".atlas2-rail-pin"); return { role: p.getAttribute("role"), now: p.getAttribute("aria-valuenow"), text: p.getAttribute("aria-valuetext"), min: p.getAttribute("aria-valuemin"), max: p.getAttribute("aria-valuemax") }; });
-    check("the pin is a slider with aria-valuenow and aria-valuetext naming the year", pin.role === "slider" && pin.now === "-300" && pin.text === "300 BCE" && pin.min === "-10000", JSON.stringify(pin));
+    check("the pin is a slider with aria-valuenow and aria-valuetext naming the year", pin.role === "slider" && pin.now === "-300" && pin.text === "300 BC" && pin.min === "-10000", JSON.stringify(pin));
     // a mouse drag along the track
     const tb = await (await page.$(".atlas2-rail-track")).boundingBox();
     const x0 = tb.x + tb.width * 0.5, y0 = tb.y + tb.height / 2;

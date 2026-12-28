@@ -17,8 +17,8 @@
        chips, the sheets and the notes);
      · THE PHONE, DECLUTTERED (Oct 2026, the owner's phone): at 640 px and under the Atlas is full-bleed (no padding, no gap above the tab bar, no scroll while
        the map is dragged); the controls are one search button, one menu button (its sheet holds the Map / Personal / Full switch, the count line, the layers
-       and the legend, the help), one zoom pill, and a one-row time control with "more"; they cover at most half the area the old layout did (OVERLAY_BEFORE_390,
-       measured on the previous layout); they fade to ~35 % while the map is dragged and come back 1.5 s after; at the largest Text size nothing leaves the frame;
+       and the legend, the help), one zoom pill and two rows for the year rail. The area budget allows one extra 44 px row.
+       The controls fade to ~35 % while the map is dragged and come back 1.5 s after. At the largest Text size nothing leaves the frame.
      · THE 28 PX RULE (§ "label drift" at the end): across six drags and two pinches on a 390×844 phone, in EVERY frame, no drawn label is farther from its anchor
        than its own half-height plus 28 px, and every label is drawn exactly where its layout put it moved by its anchor's own motion (the sprite-cache bug of
        PR #476 painted a name at the corner of the layout that first drew it: that is the "stale" count, which must be 0).
@@ -264,7 +264,7 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
 
   /* ---------- THE PHONE, DECLUTTERED (Oct 2026): full-bleed, the compact controls, the area they cover, the fade, the largest text ---------- */
   if (!ONLY_DRIFT) {
-  console.log("\n\x1b[1mthe phone, decluttered — full-bleed frame, one search button, one menu button, one zoom pill, a one-row time control\x1b[0m\n");
+  console.log("\n\x1b[1mthe phone, decluttered — full-bleed frame, one search button, one menu button, one zoom pill, a two-row time control\x1b[0m\n");
   const OVERLAY = [".atlas2-search", ".atlas2-search-btn", ".atlas2-study", ".atlas2-zoom", ".atlas2-menu-btn", ".atlas2-menu", ".atlas2-layers-btn", ".atlas2-about-btn", ".atlas2-rail", ".atlas2-status", ".atlas2-caption", ".atlas2-mode", ".atlas2-back"];
   const unionArea = (page) => page.evaluate((SEL) => {
     const rects = []; for (const s of SEL) for (const e of document.querySelectorAll(s)) { if (e.hidden || e.closest("[hidden]")) continue; const cs = getComputedStyle(e); if (cs.display === "none" || cs.visibility === "hidden") continue; const q = e.getBoundingClientRect(); if (q.width < 2 || q.height < 2) continue; rects.push(q); }
@@ -295,7 +295,9 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
     check("…and the page does not scroll (the document is no taller or wider than the screen)", F.scrollH <= F.vh && F.scrollW <= F.vw, `${F.scrollW}×${F.scrollH} in ${F.vw}×${F.vh}`);
     // the area the controls cover (the previous layout: 73,704 px² at 390×844)
     const area = await unionArea(page);
-    if (V.name === "390x844") check(`the controls cover at most half of what the old layout did: ${area} px² against ${OVERLAY_BEFORE_390} (limit ${OVERLAY_BEFORE_390 / 2})`, area <= OVERLAY_BEFORE_390 / 2, `${(100 * area / (F.w * (F.b - F.y))).toFixed(1)} % of the frame (the old layout: ${(100 * OVERLAY_BEFORE_390 / (358 * 694)).toFixed(1)} % of a 358×694 frame)`);
+    // Keep the existing area budget for the rest of the map and add just the new full-width touch row.
+    const limit = OVERLAY_BEFORE_390 / 2 + 44 * (390 - 24);
+    if (V.name === "390x844") check("the controls fit the compact layout plus one 44 px row", area <= limit, `${area} px², limit ${limit}`);
     else console.log(`        ${V.name}: the controls cover ${area} px² (${(100 * area / (F.w * (F.b - F.y))).toFixed(1)} % of the frame)`);
     // the controls by default
     const S = await box(page, ".atlas2-search-btn"), M = await box(page, ".atlas2-menu-btn"), P = await box(page, ".atlas2-zoom");
@@ -303,23 +305,33 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
     const zb = await page.evaluate(() => [...document.querySelectorAll(".atlas2-zoom button")].map((b) => { const r = b.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height), b.getAttribute("aria-label")]; }));
     check("the zoom stack is one vertical pill on the right edge: +, −, home — each at least 44 × 44", zb.length === 3 && zb.every((b) => b[0] >= 44 && b[1] >= 44) && P.r > F.vw - 20 && P.w <= 50, JSON.stringify(zb) + ` pill ${Math.round(P.w)}×${Math.round(P.h)} at ${Math.round(P.x)},${Math.round(P.y)}`);
     check("the Map / Personal / Full switch, its count line, the Legend and the ? button are not on the map by default (they are in the menu)", !(await vis(page, ".atlas2-study")) && !(await vis(page, ".atlas2-layers-btn")) && !(await vis(page, ".atlas2-about-btn")) && !(await vis(page, ".atlas2-search-in")));
-    const R1 = await page.evaluate(() => { const rail = document.querySelector(".atlas2-rail-row").getBoundingClientRect(), v = (s) => { const e = document.querySelector(s); return !!e && getComputedStyle(e).display !== "none"; }; const t = document.querySelector(".atlas2-rail-track").getBoundingClientRect(), y = document.querySelector(".atlas2-rail-year").getBoundingClientRect(), pl = document.querySelector(".atlas2-rail-play").getBoundingClientRect(), mo = document.querySelector(".atlas2-rail-more").getBoundingClientRect(); return { h: rail.height, track: v(".atlas2-rail-track"), year: v(".atlas2-rail-year"), play: v(".atlas2-rail-play"), more: v(".atlas2-rail-more"), prev: v(".atlas2-rail-prev"), next: v(".atlas2-rail-next"), speed: v(".atlas2-rail-speed"), oneLine: Math.abs(t.top + t.height / 2 - (y.top + y.height / 2)) < 2 && Math.abs(pl.top + pl.height / 2 - (mo.top + mo.height / 2)) < 2, sizes: { year: [Math.round(y.width), Math.round(y.height)], play: [Math.round(pl.width), Math.round(pl.height)], more: [Math.round(mo.width), Math.round(mo.height)], track: [Math.round(t.width), Math.round(t.height)] } }; });
-    check("the time control is ONE row — scrubber, year, play, more — and the step arrows and the speed are not shown", R1.track && R1.year && R1.play && R1.more && !R1.prev && !R1.next && !R1.speed && R1.oneLine && R1.h <= 56, JSON.stringify(R1.sizes) + ` row ${Math.round(R1.h)} px`);
-    check("year, play and more are at least 44 px, the scrubber at least 44 px tall", R1.sizes.year[1] >= 44 && R1.sizes.play[0] >= 44 && R1.sizes.play[1] >= 44 && R1.sizes.more[0] >= 44 && R1.sizes.more[1] >= 44 && R1.sizes.track[1] >= 44 && R1.sizes.track[0] >= 56);
+    const rail = await page.evaluate(() => {
+      const row = document.querySelector(".atlas2-rail-row");
+      const [track, ...buttons] = ["track", "year", "play", "prev", "speed", "next"].map((k) =>
+        row.querySelector(".atlas2-rail-" + k).getBoundingClientRect());
+      const box = row.getBoundingClientRect();
+      return {
+        fullWidth: track.width >= box.width - 28 && track.bottom <= buttons[0].top,
+        ordered: buttons.every((r, i) => r.top === buttons[0].top && r.left >= (i ? buttons[i - 1].right : box.left) && r.right <= box.right),
+        touch: [track, ...buttons].every((r) => r.height >= 44 && r.width >= 44),
+        inside: box.bottom <= document.querySelector(".tabbar").getBoundingClientRect().top && row.scrollWidth <= row.clientWidth,
+        more: !!row.querySelector(".atlas2-rail-more"),
+      };
+    });
+    check("the full-width slider sits above year, play, back, amount and forward, with no more button", rail.fullWidth && rail.ordered && !rail.more, JSON.stringify(rail));
+    check("all six controls fit above the tabs and have 44 px targets", rail.inside && rail.touch);
     await page.screenshot({ path: path.join(OUT, `${V.name}-declutter-default.png`) });
-    // "more": the arrows and the speed
-    await page.click(".atlas2-rail-more"); await sleep(200);
-    const R2 = await page.evaluate(() => { const v = (s) => { const e = document.querySelector(s); return !!e && getComputedStyle(e).display !== "none"; }; const rr = document.querySelector(".atlas2-rail-row").getBoundingClientRect(); return { prev: v(".atlas2-rail-prev"), next: v(".atlas2-rail-next"), speed: v(".atlas2-rail-speed"), expanded: document.querySelector(".atlas2-rail-more").getAttribute("aria-expanded"), b: rr.bottom, h: rr.height, tabTop: document.querySelector(".tabbar").getBoundingClientRect().top }; });
-    check("the more toggle shows the step arrows and the speed (aria-expanded), inside the frame", R2.prev && R2.next && R2.speed && R2.expanded === "true" && R2.b <= R2.tabTop, `row ${Math.round(R2.h)} px`);
-    await page.screenshot({ path: path.join(OUT, `${V.name}-declutter-more.png`) });
-    await page.click(".atlas2-rail-more"); await sleep(150);
-    check("…and shuts them again", !(await vis(page, ".atlas2-rail-speed")) && (await page.getAttribute(".atlas2-rail-more", "aria-expanded")) === "false");
     // the year: tap to type
     await page.tap(".atlas2-rail-year"); await sleep(150);
     const yf = await page.evaluate(() => ({ focused: document.activeElement === document.querySelector(".atlas2-rail-year"), sel: document.querySelector(".atlas2-rail-year").selectionEnd - document.querySelector(".atlas2-rail-year").selectionStart }));
     check("a tap on the year focuses it with its text selected, so typing replaces it", yf.focused && yf.sel > 3, JSON.stringify(yf));
     await page.keyboard.type("1500"); await page.keyboard.press("Enter"); await sleep(800);
     check("…and Enter sets the year", (await page.evaluate(() => document.querySelector(".atlas2").__atlas2.year())) === 1500);
+    await page.selectOption(".atlas2-rail-speed", "100");
+    await page.tap(".atlas2-rail-prev");
+    check("the back arrow jumps by the selected amount", await page.evaluate(() => document.querySelector(".atlas2").__atlas2.year()) === 1400);
+    await page.tap(".atlas2-rail-next");
+    check("the forward arrow jumps back to the original year", await page.evaluate(() => document.querySelector(".atlas2").__atlas2.year()) === 1500);
     await page.evaluate(() => document.querySelector(".atlas2").__atlas2.setYear(new Date().getUTCFullYear())); await sleep(500);
     // the search button opens into the input
     await page.tap(".atlas2-search-btn"); await sleep(250);
@@ -387,7 +399,7 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
     const fsv = await pg.evaluate(() => document.body.dataset.fs + " " + getComputedStyle(document.body).getPropertyValue("--fs"));
     const inFrame = (page) => page.evaluate(() => { const a = document.querySelector(".atlas2").getBoundingClientRect(), out = []; for (const e of document.querySelectorAll(".atlas2-search-btn,.atlas2-menu-btn,.atlas2-zoom,.atlas2-rail,.atlas2-menu:not([hidden]),.atlas2-card:not([hidden])")) { const r = e.getBoundingClientRect(); if (r.width < 2) continue; if (r.left < a.left - 0.5 || r.right > a.right + 0.5 || r.top < a.top - 0.5 || r.bottom > a.bottom + 0.5) out.push(e.className + " " + [r.left, r.top, r.right, r.bottom].map(Math.round)); } return out; });
     const out1 = await inFrame(pg);
-    const tg = await pg.evaluate(() => [...document.querySelectorAll(".atlas2-search-btn,.atlas2-menu-btn,.atlas2-zoom button,.atlas2-rail-play,.atlas2-rail-more,.atlas2-rail-year")].map((e) => { const r = e.getBoundingClientRect(); return [e.className, Math.round(r.width), Math.round(r.height)]; }).filter((t) => t[1] < 44 || t[2] < 44));
+    const tg = await pg.evaluate(() => [...document.querySelectorAll(".atlas2-search-btn,.atlas2-menu-btn,.atlas2-zoom button,.atlas2-rail-btn,.atlas2-rail-speed,.atlas2-rail-year,.atlas2-rail-track")].map((e) => { const r = e.getBoundingClientRect(); return [e.className, Math.round(r.width), Math.round(r.height)]; }).filter((t) => t[1] < 44 || t[2] < 44));
     check(`largest Text size (${fsv}): every control is inside the frame and at least 44 px`, out1.length === 0 && tg.length === 0, out1.concat(tg.map((t) => t.join(" "))).join("; ") || "ok");
     await pg.tap(".atlas2-menu-btn"); await sleep(300); await pg.tap('[data-sec="layers"] .atlas2-menu-row'); await sleep(300);
     const m2 = await pg.evaluate(() => { const m = document.querySelector(".atlas2-menu").getBoundingClientRect(), a = document.querySelector(".atlas2").getBoundingClientRect(), body = document.querySelector(".atlas2-menu-body"); return { top: m.top - a.top, b: m.bottom - a.bottom, scrolls: body.scrollHeight > body.clientHeight, sumFits: document.querySelector(".atlas2-study-sum").scrollWidth <= document.querySelector(".atlas2-study-sum").clientWidth + 1 }; });
