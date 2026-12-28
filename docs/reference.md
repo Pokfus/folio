@@ -4641,8 +4641,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     for meeting something they had earned, and the exploration meter counted it twice over.
   · **THE DAILY QUOTE'S AUTHOR AND WORK ARE GLOSSARY TERMS** (`wireDailyQuote`). Auto-linked on the
     figcaption's own `.dq-live` spans after the flip has settled, English only (`uiLang() === "en"`,
-    the surfaces being English), and the flip handler returns early on a press that landed inside a
-    `.ttip` — without that, reaching for the definition turns the quotation into Greek.
+    the surfaces being English). The translate button sits beside the author so a tap on a
+    `.ttip` opens the definition and leaves the language unchanged.
     **EVERY QUOTE, NOT ONLY A FLIPPING ONE** (Dec 2026, on request): the linking block sat after
     `wireDailyQuote`'s no-flip return, so the 23 quotes with no `o` linked nothing; it now runs first. A quote's
     `g` may write `"src:<surface>"` to hand-link the surface's first appearance in the SOURCE line (Zhuangzi |
@@ -6780,9 +6780,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **About Folio** line. That is the whole page. The operational half:
   · **THE DAILY QUOTE** comes from `SHIPPED_QUOTES` + `ADMIN_EDITS.quotes` through `quotesMerged`, **keyed by
     a quote's shipped English text, never its index** — an index moves the moment one is inserted above it.
-    Clicking one **flips it to the original language** where the entry has an `o` block, crossfading and
-    holding the figure at the taller of the two languages; the words are selectable and the flip is
-    classified in JS (a live selection or a press that MOVED is not a flip). The day's quote follows
+    A **translate button beside the author** switches languages when the entry has an `o` block.
+    The figure keeps its height during the crossfade. Readers can select the words, double-tap to
+    advance or wait for the next quote after 20 seconds. The day's quote follows
     **`QUOTE_ORDER`**, not the array: no author two days running and none more than twice in seven, solved on
     a circle so the rule holds for ever, rebuilt at load — so **adding quotes needs no thought, but the pool
     must stay solvable** (`test-daily-quote.js`).

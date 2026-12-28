@@ -32292,7 +32292,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // and its book/chapter/letter), shown small under the speaker; a quote whose wording is traditional
   // rather than traceable to a passage says so plainly rather than borrowing a citation it hasn't earned.
   // o = the passage as its writer set it down (text, speaker and source in that language, plus its BCP-47
-  // tag), revealed by clicking the quote. A quote carries one ONLY where the wording is documented:
+  // tag), revealed by the translate button beside the author. A quote carries one ONLY where the wording is documented:
   // Bacon wrote his essay in English, and where the exact original could not be verified there is no `o`
   // rather than a plausible-looking reconstruction — the same rule the cards and glossary run on.
   /* TWO OF THESE CARRY NO `o` BLOCK AND NEVER WILL (Aug 2026, on request that a quote with no
@@ -32708,8 +32708,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function quoteIsEdited(key) { return !!(ADMIN_EDITS.quotes && Object.prototype.hasOwnProperty.call(ADMIN_EDITS.quotes, key)); }
   function quoteIsShipped(key) { return SHIPPED_QUOTES.some((q) => q.t === key); }
-  // Clicking the quote turns it into the original — words, speaker and source — and clicking again
-  // returns it to the reader's own language. Both halves are in the DOM and one is `hidden`, so the
+  // The translate button switches the words, speaker and source together.
+  // Both halves are in the DOM and one is `hidden`, so the
   // toggle is a class flip with nothing to re-render. The original carries `notranslate`: it is the one
   // thing on the page the i18n engine must leave alone, or a Spanish reader would click through to
   // Spanish. A quote with no verified original still advances on a double tap.
@@ -32736,6 +32736,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     return plain.length ? cap.replace("<figcaption>", '<figcaption data-gloss-plain="' + esc(JSON.stringify(plain)) + '">') : cap;
   }
+  function quoteTranslateButton() {
+    const label = esc(t("Show the original"));
+    return '<button type="button" class="dq-translate" title="' + label + '" aria-label="' + label + '">' +
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M2 5h13M8.5 2v3M12.5 5C11.5 10 8 14 3 17M5 8c1 3 3.5 5.5 6 7M12 22l5-12 5 12M14 18h6"/></svg></button>';
+  }
   function dailyQuoteHTML() {
     const q = QUOTES[QUOTE_ORDER[(dayIndex() + _dqStep) % QUOTE_ORDER.length]];
     const o = q.o;
@@ -32749,11 +32755,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // is also what it is, the modern reference for the passage rather than a second language of it.
     const srcPair = (en) => (o && o.s ? pair(en, o.s) : esc(en));
     const cap = dqCaptionGloss(q.g, "<figcaption>" + pair(q.a, o && o.a) +   // the caption's dash is the gold ::before rule, not a text em-dash
+      (o ? quoteTranslateButton() : "") +
       (q.s ? '<span class="dq-src">' + srcPair(q.s) + "</span>" : "") + "</figcaption>");
     return '<figure class="daily-quote' + (o ? " dq-flip" : "") + '"' +
-      ' tabindex="0" role="button" aria-keyshortcuts="ArrowRight" title="' +
-      (o ? "Show the original · " : "") + 'Double-tap or press → for the next quote" aria-label="' +
-      (o ? "Show the original" : "Next quote") + '">' +
+      ' tabindex="0" aria-keyshortcuts="ArrowRight" title="Double-tap or press → for the next quote" aria-label="Daily quote">' +
       '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" +   // a quotation is someone's words, in a spelling and units we did not choose: EVERY entry is `.verbatim` (the pool is published translations only), and both passes skip it (2026-10-19)
       cap + "</figure>";
   }
@@ -32764,6 +32769,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const fig = root.querySelector(".daily-quote");
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
+    const translate = fig.querySelector(".dq-translate");
     fig.style.setProperty("--dq-period", DQ_PERIOD + "ms");
     /* The gold dash before the author's name counts down to the next quote. It
        shrinks from its left edge to its right (CSS, `dq-dash`) and when it is gone the next quote of the
@@ -32785,6 +32791,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         fig.insertAdjacentHTML("afterend", dailyQuoteHTML());
         const next = fig.nextElementSibling;
         if (document.activeElement === fig) next.focus({ preventScroll: true });
+        else if (translate && document.activeElement === translate) (next.querySelector(".dq-translate") || next).focus({ preventScroll: true });
         fig.remove();
         wireDailyQuote(root);   // (the reading box no longer turns with it — by hand only since Nov 2026, homeReadingHTML)
         if (!prefersReducedMotion() && next) {
@@ -32835,18 +32842,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         setupTooltips(cap);
       } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
     }
-    const canFlip = fig.classList.contains("dq-flip");
     const swap = () => {
       const original = fig.classList.toggle("dq-showing-original");
       fig.querySelectorAll(".dq-live").forEach((el) => { el.hidden = original; });
       fig.querySelectorAll(".dq-orig").forEach((el) => { el.hidden = !original; });
       const label = t(original ? "Show the translation" : "Show the original");
-      fig.title = label + " · Double-tap or press → for the next quote";
-      fig.setAttribute("aria-label", label);
+      translate.title = label;
+      translate.setAttribute("aria-label", label);
       fig.scrollTop = 0;
     };
-    const flip = () => {
-      if (!canFlip || swapping || !fig.isConnected) return;
+    translate?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      clearTimeout(tapTimer);
+      tapTimer = null;
+      if (swapping || !fig.isConnected) return;
       if (prefersReducedMotion()) { swap(); return; }
       swapping = true;
       fig.classList.add("dq-out");
@@ -32857,14 +32866,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         requestAnimationFrame(() => requestAnimationFrame(() => fig.classList.remove("dq-in")));
         swapping = false;
       }, DQ_FADE);
-    };
-    /* THE QUOTE SELECTS AS TEXT, so the click that flips it has to be told from the click that ENDS a
-       selection (Aug 2026, on request — it used to be `user-select:none`, which settled this by making the
-       words uncopyable). Two guards, and both are needed:
-       · a live selection inside the figure means the reader has just swept words —
-         a click always follows either, and flipping there takes the very words away;
-       · a press that MOVED is a drag, and a drag that selected nothing (empty space beside a short line)
-         leaves no selection to test. Same classification the book's own tap-to-turn makes. */
+    });
+    // A drag or text selection must not count towards a double tap to advance the quote.
     const DQ_SLOP = 4;   // px of movement before a press stops being a click
     let down = null, moved = false;
     fig.addEventListener("pointerdown", (e) => { down = { x: e.clientX, y: e.clientY }; moved = false; });
@@ -32878,7 +32881,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     // Keep a double-click from selecting a word before its second click reaches the figure.
     fig.addEventListener("mousedown", (e) => {
-      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip")) e.preventDefault();
+      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip, button")) e.preventDefault();
     });
     fig.addEventListener("click", (e) => {
       const dragged = moved;
@@ -32889,20 +32892,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         tapTimer = null;
         advance();
       } else {
-        // Wait for a possible second tap even on quotes without a translation.
-        tapTimer = setTimeout(() => {
-          tapTimer = null;
-          if (!selectingInFig()) flip();
-        }, DQ_DOUBLE_TAP);
+        tapTimer = setTimeout(() => { tapTimer = null; }, DQ_DOUBLE_TAP);
       }
     });
     fig.addEventListener("keydown", (e) => {
-      if (swapping || e.target !== fig || !["Enter", " ", "ArrowRight"].includes(e.key)) return;
+      if (swapping || e.key !== "ArrowRight" || (e.target !== fig && e.target !== translate)) return;
       e.preventDefault();
       clearTimeout(tapTimer);
       tapTimer = null;
-      if (e.key === "ArrowRight" || !canFlip) advance();
-      else flip();
+      advance();
     });
   }
   /* `dailyPick` (the date-seeded "same pick all day" chooser) and `startMiniGlobe` (the 170px turning
@@ -62879,7 +62877,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           field("qT", "the quote", q.t) +
           field("qA", "who said it", q.a) +
           field("qS", "where it comes from", q.s, "— the work and its book, chapter or letter") +
-          '<div class="q-form-sub">The original, as its writer set it down. Clicking the quote on the home page turns it over to this. ' +
+          '<div class="q-form-sub">The original, as its writer set it down. The translate button beside the author on Home shows this version. ' +
             'Leave the language blank where the exact original cannot be verified — a plausible-looking reconstruction is worse than no original at all.</div>' +
           field("qOL", "original language", o.lang || "", "— a BCP-47 tag: la, grc, lzh, sa, fro…") +
           field("qOT", "the original words", o.t || "") +

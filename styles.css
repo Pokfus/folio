@@ -4063,7 +4063,7 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
 .daily-quote blockquote{margin:0; text-wrap:balance; font-family:var(--serif); font-size:calc(18px * var(--fs)); font-style:italic; line-height:1.5; color:var(--ink);}
 .daily-quote blockquote::before{content:"\201C"; display:block; font-family:var(--display); font-style:normal; font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75; margin-bottom:8px;}
 .daily-quote figcaption{margin-top:9px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);}
-.daily-quote figcaption::before{content:""; display:inline-block; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
+.daily-quote figcaption::before{content:""; display:inline-block; flex:none; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
   transform-origin:100% 50%; animation:dq-dash var(--dq-period) linear forwards;}
 /* The dash counts down to the next quote using DQ_PERIOD from app.js.
    Two identical keyframe sets, swapped by .dq-dash-b, restart it without
@@ -4077,17 +4077,15 @@ body.no-anim .daily-quote figcaption::before{animation:none;}
 .daily-quote.dq-in blockquote, .daily-quote.dq-in figcaption{opacity:0; transform:translateY(6px); transition:none;}
 /* where the words come from, small under the speaker — italic serif, since most of these are work titles */
 .daily-quote .dq-src{display:block; margin-top:5px; font-family:var(--serif); font-style:italic; font-size:calc(11.5px * var(--fs)); letter-spacing:0; text-transform:none; color:var(--ink-faint);}
-/* click the quote to read it in its original language. The original is set in its own script's natural
-   face: no mono and no uppercasing in the caption (which mangles the accents on a Greek name), and no
-   synthetic oblique on Chinese — the body serif chain ends in generic `serif`, so CJK falls through to
-   the reader's own system font, as everywhere else on the site. */
-/* THE WORDS ARE SELECTABLE (Aug 2026, on request). This carried `user-select:none` from the day the flip
-   shipped, on the grounds that the figure is a button and clicking it twice to toggle back would sweep the
-   ::selection wash across the whole quote — which is true, and the wrong trade: a quotation is the one thing
-   on the home page a reader might want to copy, and the site's own read-aloud menu is built on selecting
-   prose. The flip is guarded in JS instead (wireDailyQuote): a click that ends a selection, or that ends a
-   drag, does not turn the page over. */
-.daily-quote{cursor:pointer; -webkit-tap-highlight-color:transparent;}
+/* Keep the quote selectable and the translation control separate from the author's glossary link. */
+.dq-translate{
+  display:inline-grid; flex:none; place-items:center; vertical-align:middle; width:28px; height:28px;
+  margin:-5px 0 -5px 3px; padding:0; border:0; border-radius:7px; cursor:pointer;
+  background:transparent; color:var(--indigo);
+}
+.dq-translate svg{width:17px; height:17px;}
+.dq-translate:is(:hover,:focus-visible){background:var(--indigo-wash);}
+.dq-translate:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:1px;}
 .daily-quote:focus{outline:none;}
 .daily-quote:focus-visible{outline:2px solid var(--zh); outline-offset:8px; border-radius:4px;}
 /* The two languages dissolve into each other rather than cutting: the words on screen fade out and
@@ -12466,6 +12464,8 @@ body[data-theme="spark"] .daily-quote{
   width:100%; max-width:none;
 }
 body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alone, on request */
+/* Wrap long names between the countdown and the button, keeping both beside the name. */
+body[data-theme="spark"] .daily-quote.dq-flip figcaption{display:flex; justify-content:center; align-items:center; margin-inline:-12px;}
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
    illustration in proportion. The foreground is cropped on phones. */
