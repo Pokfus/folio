@@ -25014,7 +25014,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kylix": "Popular from Mycenaean times through Classical Greece",
 "Lekythos": "Black-figure flasks by c. 590 BCE",
 "Oinochoe": "Common in eastern Greek pottery by the 7th century BCE",
-"Olpe": "Corinthian examples by c. 650 – 640 BCE"
+"Olpe": "Corinthian examples by c. 650 – 640 BCE",
+"Pyxis": "Early Minoan I examples in Crete by c. 2700 BCE or 2650 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

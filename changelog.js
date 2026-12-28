@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2352", released: "2026-12-28T02:48Z" };
+window.FOLIO_VERSION = { v: "1.2353", released: "2026-12-28T02:53Z" };
 
 window.CHANGELOG = [
   {
@@ -49,7 +49,7 @@ window.CHANGELOG = [
       "The <b>What share?</b> title is white again, and the chest above the tiles unlocks when you finish all four daily games.",
       "History, Geography and Science cards now default to multiple choice, with <b>Write</b> available by holding a collection or deck on Home.",
       "Each multiple-choice answer has its own bright colour, and you can still press A to D to choose one.",
-      "Revised 54 <b>Glossary</b> entries with 38 clearer dates and periods, new sources, illustrations and photo credits.",
+      "Revised 58 <b>Glossary</b> entries with 39 clearer dates and periods, new sources, illustrations and photo credits.",
       "Refined dates, sources and maps on Visual Art, China, Ancient Rome, Ancient Egypt, World History, US History and World War II cards.",
       "Updated Astronomy cards with a guide to finding the North Star and more precise observation dates.",
       "Updated pictures and photo credits in Ancient Egypt, Ancient Rome, Astronomy, China and World War II.",

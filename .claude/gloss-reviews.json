@@ -3725,37 +3725,56 @@
     ]
   },
   "Pyxis": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9a884fa3711b0de2fa9b",
+    "reviewedOn": "2026-12-28",
+    "digest": "ca5f35125c4a340adbae",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
-    "wiki": "improved",
+    "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
     "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Rutter and Walters p. 198 cover use and wedding scenes. Compared Pandora and the plural pyxides. Redirected the disambiguation page to Pyxis (vessel), avoiding the constellation and turtle. ArchaiOptix’s BY-SA 4.0 photograph shows a single profile and spirals, not a bridal group. No map for a box.",
+    "notes": "Rutter places low incised boxes in Early Minoan I (c. 3100/3000 to 2700/2650 BCE). Used the alternative endpoints as a limit on attestation, leaving the origin open. Compared Early Minoan IIA, Pandora and gr-910. Checked Walters p. 198 on contents and decoration, Cleveland 1923.643 and the threaded marble example 1916.759. Verified the portrait, waves and unknown findspot of Athens 18584. The ancient pottery and ArchaiOptix’s BY-SA 4.0 photograph have separate rights. Retained pyxides and Pyxis (vessel), avoiding the constellation and turtle. No paired card or pin. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9a884fa3711b0de2fa9b",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Rutter and Walters p. 198 cover use and wedding scenes. Compared Pandora and the plural pyxides. Redirected the disambiguation page to Pyxis (vessel), avoiding the constellation and turtle. ArchaiOptix’s BY-SA 4.0 photograph shows a single profile and spirals, not a bridal group. No map for a box.",
+        "issues": []
+      }
+    ]
   },
   "Rhyton": {
     "reviewedOn": "2026-12-26",
@@ -3979,10 +3998,10 @@
     ]
   },
   "Poros_stone": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0636cad8771fd0652fef",
+    "reviewedOn": "2026-12-28",
+    "digest": "8f577e2ac2e53666bd8d",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4000,21 +4019,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "The Corinth survey explicitly declines to classify by pôros. It describes the fine conglomerate exception. Restored the actual Greek heading and access language of the temple article. Kept the lower-case alias used at Delphi distinct from case-sensitive Poros island. Koronaios’s CC0 Corinth view illustrates a surveyed site without asserting a quarry. No map for a building material.",
+    "notes": "Compared de Vals and Moretti §4.1 on the breadth of pôros and the fine conglomerate exception with the Restoration Service on temple materials. The Corinth excavations and the survey’s fig. 3 distinguish the foundation cuttings from the standing columns. Matched all seven columns and the date of the CC0 photograph by Koronaios. Kept the building stone and lower-case poros separate from the case-sensitive island. Neither the temple date nor its position belongs to the material. No paired card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0636cad8771fd0652fef",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "The Corinth survey explicitly declines to classify by pôros. It describes the fine conglomerate exception. Restored the actual Greek heading and access language of the temple article. Kept the lower-case alias used at Delphi distinct from case-sensitive Poros island. Koronaios’s CC0 Corinth view illustrates a surveyed site without asserting a quarry. No map for a building material.",
+        "issues": []
+      }
+    ]
   },
   "Pozzolana": {
-    "reviewedOn": "2026-12-26",
-    "digest": "d166a3fc5d0c257a091e",
+    "reviewedOn": "2026-12-28",
+    "digest": "9184529bf2b3ff31fa5c",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4023,7 +4062,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "metadata",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -4032,15 +4071,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Dilaria and colleagues distinguish the Aquileia theatre on low land from the submerged Venetian well-cistern. Used the readable PMC view and PLOS text, retained the uncertainty in volcanic attribution. Compared Lime and Aquileia. Villa’s BY-SA 4.0 Caracalla view illustrates masonry only. No site or date for a mortar ingredient.",
+    "notes": "Read Vitruvius on the powder of Baiae and Vesuvius and the construction of piers. Compared both Dilaria studies on the reactive ingredients, the theatre floor bedding and the Venetian well-cistern. Kept the provenance qualified. Checked the pozzolan and pulvis puteolana aliases against Puteoli and the links to Lime and Aquileia. Replaced the generic Caracalla wall with Jebulon’s CC0 photograph of the material at Vesuvius. No paired card, single date or site for a volcanic material. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d166a3fc5d0c257a091e",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Dilaria and colleagues distinguish the Aquileia theatre on low land from the submerged Venetian well-cistern. Used the readable PMC view and PLOS text, retained the uncertainty in volcanic attribution. Compared Lime and Aquileia. Villa’s BY-SA 4.0 Caracalla view illustrates masonry only. No site or date for a mortar ingredient.",
+        "issues": []
+      }
+    ]
   },
   "Scabbard": {
     "reviewedOn": "2026-12-26",
@@ -4821,19 +4880,19 @@
     "issues": []
   },
   "Quartz": {
-    "reviewedOn": "2026-12-26",
-    "digest": "93e5a54a05abd86b6fff",
+    "reviewedOn": "2026-12-28",
+    "digest": "404a93409efef5ff3369",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -4842,15 +4901,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the formula, Mohs hardness, weathering and abrasive use with King and the shell-like fracture and Greek ice account in Britannica. Dropped the contested crustal abundance superlative. Distinguished the mineral from its clear variety and checked the BY-SA 4.0 Descouens cluster from Minas Gerais at both sizes. A widespread mineral is not a geological locality.",
+    "notes": "Checked silicon dioxide, Mohs 7 and conchoidal fracture against the Handbook data and King’s examples. Kept the Greek ice interpretation attributed to the historical account. Avoided an abundance ranking and an alias that would equate all quartz with rock crystal. Compared Flint, Chert and Granite. Confirmed the clear points, Minas Gerais locality, authorship and BY-SA 4.0 licence on Descouens’s photograph. No paired card, historical heading or single geographic location for the mineral. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "93e5a54a05abd86b6fff",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the formula, Mohs hardness, weathering and abrasive use with King and the shell-like fracture and Greek ice account in Britannica. Dropped the contested crustal abundance superlative. Distinguished the mineral from its clear variety and checked the BY-SA 4.0 Descouens cluster from Minas Gerais at both sizes. A widespread mineral is not a geological locality.",
+        "issues": []
+      }
+    ]
   },
   "Jade_burial_suit": {
     "reviewedOn": "2026-12-28",
