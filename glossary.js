@@ -25056,7 +25056,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancile": "Festival of Mars beginning on 1 March",
 "Androsphinx": "Attested in Egypt by the Fourth Dynasty (c. 2613 – 2494 BCE)",
 "Anthropoid_coffin": "Egyptian examples from the late Eleventh Dynasty (ending c. 1985 BCE or c. 1976 BCE)",
-"Arrowhead": "Possible use in France by c. 54,000 years ago"
+"Arrowhead": "Possible use in France by c. 54,000 years ago",
+"Auxiliary_cruiser": "In use by 1898"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

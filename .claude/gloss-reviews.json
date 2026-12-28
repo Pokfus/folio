@@ -8748,10 +8748,10 @@
     }
   },
   "Auxiliary_cruiser": {
-    "reviewedOn": "2026-12-26",
-    "digest": "77ede18c8ab4b4b5f661",
-    "cardDigest": "86bd2dd0a86f7a464139",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "f4220ef0541b112aa809",
+    "cardDigest": "09ed1815391cdb185af0",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -8760,25 +8760,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Roskill’s account of Goldenfels and the Australian War Memorial action history against ww2-559. Verified the Armed merchantman section and Hilfskreuzer alias. Checked the silhouette and Bundesarchiv number and German CC BY-SA 3.0 credit. Reworded a link on waters and checked notes and viewer in both layouts. A class of vessels has no single position.",
+    "notes": "Checked the class across the Spanish-American War and both world wars. The 1898 conversions establish use by that year without claiming a first. Rephrased home waters on ww2-559 to avoid a link to the chemical compound. No single map location. Confirmed the Hilfskreuzer sense and the section in Armed merchantman, which has no standalone tile. Roskill distinguishes leaving Kiel from leaving home waters. Dated the May conference from its heading. Attributed the different Kormoran totals in Roskill and the Western Australian Museum. The Bundesarchiv catalogue identifies the submarine viewpoint and lists no photographer. Checked the later Commons version and German share-alike terms. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "77ede18c8ab4b4b5f661",
+        "cardDigest": "86bd2dd0a86f7a464139",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Roskill’s account of Goldenfels and the Australian War Memorial action history against ww2-559. Verified the Armed merchantman section and Hilfskreuzer alias. Checked the silhouette and Bundesarchiv number and German CC BY-SA 3.0 credit. Reworded a link on waters and checked notes and viewer in both layouts. A class of vessels has no single position.",
+        "issues": []
+      }
+    ]
   },
   "CSS_Alabama": {
     "reviewedOn": "2026-12-28",
@@ -9068,10 +9087,10 @@
     ]
   },
   "Balance_weight": {
-    "reviewedOn": "2026-12-26",
-    "digest": "03f7f6bb30f4fb6d61bc",
-    "cardDigest": "9086d2e014c388f0a200",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "276a6c10fe6c2e5c927c",
+    "cardDigest": "44c4a04611c697d27734",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9080,24 +9099,44 @@
     "wiki": "na",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Used Hayes on the scribes, precious metals and stamped deben with Cleveland 1987.77 and eg-875. Verified the reclining lion and CC0 reuse terms. Checked the unit and museum links and enlargement on mobile and desktop. The proposed English article leads to scales rather than the weight. Neither defines a single site.",
+    "notes": "A tool in general use has no single period or location. Checked Hayes on the five-deben jasper, the Middle Kingdom gold standard and ten kite, and Warburton on the uncertain Narmer object. On eg-875 distinguished his historical estimate from the accession model for Aha in Dee et al., consistent with Narmer and Deben. Checked Prell et al. on the Hyksos change in shape and Allen on Spell 125. Kept the redirect to Weighing scale out of the reader. Verified the crossed paws, museum dating, bronze and gift line against Cleveland 1987.77. The caption attributes the reign dates to the museum because the related pharaoh entry differs by a year. The ancient object is public domain and the museum API marks its image CC0. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "03f7f6bb30f4fb6d61bc",
+        "cardDigest": "9086d2e014c388f0a200",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Used Hayes on the scribes, precious metals and stamped deben with Cleveland 1987.77 and eg-875. Verified the reclining lion and CC0 reuse terms. Checked the unit and museum links and enlargement on mobile and desktop. The proposed English article leads to scales rather than the weight. Neither defines a single site.",
+        "issues": []
+      }
+    ]
   },
   "Banishment_Stela": {
     "reviewedOn": "2026-12-26",
@@ -9432,10 +9471,10 @@
     ]
   },
   "Baijiu": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bf32f081538276fe4c49",
-    "cardDigest": "87c5fa1f86d7b906fbc7",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "cfdf9fdad3a24b7b5c9a",
+    "cardDigest": "4a6c44fb90c2b50dd89d",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9444,25 +9483,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Tu on the starter, grains and microorganisms with Qiao table 1 on aroma categories and cnh-764. Replaced an inaccessible PMC landing with the Europe PMC record after reading Europe PMC full text. Checked Xiaomage de’s CC BY-SA 4.0 Luzhou equipment photograph, grain links, notes and zoom on both screens. No production-site pin for the spirit.",
+    "notes": "Verified the aroma names and grain usage against Tu, Qiao, Newman and Hong. Used the accessible PMC full article for Qiao. Schottenhammer distinguishes a probable sorghum spirit from alaji in 1330 and dates the Lidu distillery to the Yuan. Neither dates the drink as a class. Kept the competing origin accounts on cnh-764, replacing an abstract-only Haihunhou claim with documented historical evidence. Verified the broad historical shaojiu name, Baijiu article and grain links. Added the verified Luzhou Laojiao photograph to the paired card with its CC BY-SA 4.0 attribution. A distillery cannot locate the whole spirit. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf32f081538276fe4c49",
+        "cardDigest": "87c5fa1f86d7b906fbc7",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Tu on the starter, grains and microorganisms with Qiao table 1 on aroma categories and cnh-764. Replaced an inaccessible PMC landing with the Europe PMC record after reading Europe PMC full text. Checked Xiaomage de’s CC BY-SA 4.0 Luzhou equipment photograph, grain links, notes and zoom on both screens. No production-site pin for the spirit.",
+        "issues": []
+      }
+    ]
   },
   "Bamboo_and_wooden_slips": {
     "reviewedOn": "2026-12-26",
