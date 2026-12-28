@@ -370,7 +370,6 @@
         <div class="atlas2-zoom" role="group" aria-label="Zoom">
           <button type="button" class="atlas2-btn" data-zoom="in" title="Zoom in" aria-label="Zoom in">+</button>
           <button type="button" class="atlas2-btn" data-zoom="out" title="Zoom out" aria-label="Zoom out">−</button>
-          <button type="button" class="atlas2-btn" data-zoom="home" title="Whole earth" aria-label="Whole earth">⌂</button>
         </div>
         <button type="button" class="atlas2-btn atlas2-menu-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="atlas2-menu" aria-label="Map menu" title="Map menu"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
         <div class="atlas2-menu" id="atlas2-menu" role="dialog" aria-label="Map menu" hidden>
@@ -1221,8 +1220,7 @@
       if (!inCard) canvas.focus({ preventScroll: true });
     });
     el.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => {
-      const z = b.getAttribute("data-zoom");
-      if (z === "in") zoomAt(1.5); else if (z === "out") zoomAt(1 / 1.5); else { view.lon = 10; view.lat = 20; view.zoom = 1; clampView(); }
+      zoomAt(b.dataset.zoom === "in" ? 1.5 : 1 / 1.5);
       invalidate(); touched();
     }));
 

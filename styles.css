@@ -10611,7 +10611,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .atlas2-phone .atlas2-perf{font-size:calc(10.5px * var(--fs, 1)); line-height:1.3; padding:5px 6px;}
 /* the Atlas v2 layers control (Phase 1b, docs/atlas-v2-design.md §7): a button under the zoom stack and a small sheet
    of toggles — relief with its strength, rivers, lakes, graticule — remembered per reader. The full legend is 1c. */
-.atlas2-layers{position:absolute; right:12px; top:138px; display:flex; flex-direction:column; align-items:flex-end; gap:6px;}
+.atlas2-layers{position:absolute; right:12px; top:98px; display:flex; flex-direction:column; align-items:flex-end; gap:6px;}
 .atlas2-sheet{display:flex; flex-direction:column; gap:8px; padding:10px 12px; border-radius:10px; border:1px solid var(--rule); background:var(--card); color:var(--ink); font:calc(14px * var(--fs, 1))/1.3 var(--sans); min-width:150px;}
 .atlas2-sheet[hidden]{display:none;}
 .atlas2-sheet label{display:flex; align-items:center; gap:8px; cursor:pointer;}
@@ -10819,7 +10819,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .cred-foot a, .credits .msn-card a{color:var(--indigo);}
 
 /* ---------- Atlas v2, Phase 1d: the About sheet, the announcer (Oct 2026) ---------- */
-.atlas2-help{position:absolute; right:12px; top:180px; display:flex; flex-direction:column; align-items:flex-end; gap:6px; z-index:4;}
+.atlas2-help{position:absolute; right:12px; top:140px; display:flex; flex-direction:column; align-items:flex-end; gap:6px; z-index:4;}
 /* Phase 2a: the legend and About columns end above the rail, so an open sheet scrolls inside its column instead of running under the rail (the About switch sat under the rail's › button at 1280×800) */
 .atlas2-layers, .atlas2-help{bottom:calc(24px + var(--atlas2-rail-h, 52px)); pointer-events:none;}
 .atlas2-layers > *, .atlas2-help > *{pointer-events:auto;}
@@ -10937,8 +10937,8 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* a sheet's height is bounded by the ATLAS, not by its chip's container (which is only as tall as the chip: the first cut read
    max-height:calc(100% - 24px) against a 34 px container and showed the About sheet as a one-line strip): --atlas2-h is the
    Atlas's own height, set by atlas.js on every layout */
-.atlas2-layers .atlas2-sheet{max-height:calc(var(--atlas2-h, 100vh) - 150px);}
-.atlas2-help .atlas2-about{max-height:calc(var(--atlas2-h, 100vh) - 192px - var(--atlas2-rail-h, 52px) - 12px);}   /* Phase 2a: the rail's height too, so the sheet never runs under it */
+.atlas2-layers .atlas2-sheet{max-height:calc(var(--atlas2-h, 100vh) - 110px);}
+.atlas2-help .atlas2-about{max-height:calc(var(--atlas2-h, 100vh) - 152px - var(--atlas2-rail-h, 52px) - 12px);}   /* Phase 2a: the rail's height too, so the sheet never runs under it */
 .atlas2-layers, .atlas2-help{max-height:none;}
 .atlas2-phone.atlas2-sheet-open .atlas2-zoom, .atlas2-phone.atlas2-sheet-open .atlas2-layers-btn, .atlas2-phone.atlas2-sheet-open .atlas2-about-btn, .atlas2-phone.atlas2-sheet-open .atlas2-caption, .atlas2-phone.atlas2-sheet-open .atlas2-stack{display:none;}   /* (Oct 2026: not .atlas2-study — on a phone it lives in the menu, which holds the legend and About) */
 /* (2026-10-18: the raised sheet hides the zoom pill instead of stopping short of it — pinch zooms; see the bottom-sheet block) */
@@ -11003,7 +11003,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
   .atlas2-rail-speed, .atlas2-rail-year{padding-inline:1px;}
 }
 /* The zoom stack reaches the lower corner on short landscape phones. */
-@media (orientation:landscape) and (max-height:389px){
+@media (orientation:landscape) and (max-height:345px){
   .atlas2.atlas2-phone .atlas2-rail{right:calc(var(--atlas2-sr) + 56px);}
 }
 .atlas2.atlas2-phone .atlas2-status, .atlas2.atlas2-phone .atlas2-caption, .atlas2.atlas2-phone .atlas2-mode{left:var(--atlas2-sl); right:auto; bottom:calc(12px + var(--atlas2-rail-h) + 8px); max-width:calc(100% - var(--atlas2-sl) - var(--atlas2-sr));}
