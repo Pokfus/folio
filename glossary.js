@@ -19602,7 +19602,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zizhi_Tongjian": "1084",
 "Cai_Jing": "1047–1126",
 "Dongjing_Meng_Hua_Lu": "1148",
-"Jiaozi_(currency)": "1005–1107",
+"Jiaozi_(currency)": "Private notes by 1005 · state office opened 12 January 1024",
 "Bi_Sheng": "11th century",
 "Kaibao_Canon": "971–983 CE",
 "Su_Shi": "1037–1101",
@@ -20168,7 +20168,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mustard_Seed_Garden_Manual_of_Painting": "1679–1701",
 "Xiling_Seal_Society": "1904–present",
 "Mao_Gong_ding": "c. 827 – 782 BCE",
-"Jade_burial_suit": "206 BCE – 220 CE",
+"Jade_burial_suit": "Han dynasty, 206 BCE – 220 CE",
 "Ding_ware": "c. 800 – 1300 CE",
 "Longquan_celadon": "c. 1000 – 1450 CE",
 "Dingjun_Mountain_(film)": "1905",
@@ -25005,7 +25005,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Denarius": "Regular issues c. 211 BCE – c. 240 CE",
 "Galea_(helmet)": "Roman Republic and Empire",
 "Imbrex_and_tegula": "Italian precursors c. 650 – 625 BCE · Roman Republic and Empire",
-"Sestertius": "First struck c. 211 BCE · regular western issues ended in 262 CE"
+"Sestertius": "First struck c. 211 BCE · regular western issues ended in 262 CE",
+"Japanese_invasion_money": "Preparation by January 1941 · Philippines, 1942 – 1945",
+"Jiaochao": "Jin issues from 1154 · Zhongtong notes from 23 November 1260"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
