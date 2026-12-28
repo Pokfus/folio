@@ -25007,7 +25007,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Imbrex_and_tegula": "Italian precursors c. 650 – 625 BCE · Roman Republic and Empire",
 "Sestertius": "First struck c. 211 BCE · regular western issues ended in 262 CE",
 "Japanese_invasion_money": "Preparation by January 1941 · Philippines, 1942 – 1945",
-"Jiaochao": "Jin issues from 1154 · Zhongtong notes from 23 November 1260"
+"Jiaochao": "Jin issues from 1154 · Zhongtong notes from 23 November 1260",
+"Kantharos": "Mycenaean gold cups and later Attic black-figure and red-figure pottery",
+"Khafre_Enthroned": "Khafre’s reign, c. 2558 – 2532 BCE or c. 2520 – 2494 BCE",
+"Krater": "Painted kraters by Late Helladic I, beginning c. 1675 BCE or 1650 BCE",
+"Kylix": "Popular from Mycenaean times through Classical Greece"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

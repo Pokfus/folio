@@ -3388,37 +3388,56 @@
     ]
   },
   "Kantharos": {
-    "reviewedOn": "2026-12-26",
-    "digest": "d397477a74af125c6aa9",
+    "reviewedOn": "2026-12-28",
+    "digest": "913bf7f98f02f0247f76",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "metadata",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Walters I, 187–88 and fig. 50 identify the cup by its high returning handles and the black-figure Dionysos scenes. Dropped the beetle derivation and inaccessible lexicon. Rutter lesson 16 supports the plural in the Shaft Graves, without implying direct descent. Checked Dionysus, Mycenae and the kantharoi alias. Zde’s Thebes photograph shows the bent legs of the satyrs between the handles, CC BY-SA 4.0. A vessel type has no single period or place.",
+    "notes": "Rutter lesson 16 places the gold kantharoi in the Shaft Graves but gives alternative ranges for the circles. Used separate periods for that usage and the Attic cup in Britannica, without asserting continuous development. Walters I, 187–88 and fig. 50 identify the handles and the link with Dionysos. Kept kantharoi, the Bronze Age tag and the Mycenae link. Confirmed the dancing satyrs and raised loops on Zde’s Thebes photograph, CC BY-SA 4.0. No paired card or location for the form. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d397477a74af125c6aa9",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Walters I, 187–88 and fig. 50 identify the cup by its high returning handles and the black-figure Dionysos scenes. Dropped the beetle derivation and inaccessible lexicon. Rutter lesson 16 supports the plural in the Shaft Graves, without implying direct descent. Checked Dionysus, Mycenae and the kantharoi alias. Zde’s Thebes photograph shows the bent legs of the satyrs between the handles, CC BY-SA 4.0. A vessel type has no single period or place.",
+        "issues": []
+      }
+    ]
   },
   "Kofun": {
     "reviewedOn": "2026-12-26",
@@ -3446,10 +3465,10 @@
     "issues": []
   },
   "Krater": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b400a319e4cd321ed551",
+    "reviewedOn": "2026-12-28",
+    "digest": "7bc8558e29d97b5783fc",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3462,27 +3481,46 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Rutter’s shape glossary supports the mixing bowl. Walters I, 167–70, figs. 35–37, supplies the name, handle profiles and François Vase example. Dropped the unsupported Homer detail and capacity generalisation. Checked the links to Volute and François Vase. The Walters view shows the painted band on the neck and both scrolls. Its Commons release specifically puts three-dimensional object photographs under CC BY-SA 3.0, correcting the public-domain credit. No location for a class of bowls.",
+    "notes": "Compared Rutter’s glossary, Britannica and Walters I pp. 167–70 with Rutter lesson 24 on bichrome bowls in Late Helladic I. The heading identifies attestation in that phase, consistent with the chronology entry. Kept Volute and François Vase separate from the pictured Attic example. Matched the band and scroll handles in Walters 48.29, c. 525–500 BCE, with the museum record and the CC BY-SA 3.0 release for the photograph. No paired card or single site. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b400a319e4cd321ed551",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Rutter’s shape glossary supports the mixing bowl. Walters I, 167–70, figs. 35–37, supplies the name, handle profiles and François Vase example. Dropped the unsupported Homer detail and capacity generalisation. Checked the links to Volute and François Vase. The Walters view shows the painted band on the neck and both scrolls. Its Commons release specifically puts three-dimensional object photographs under CC BY-SA 3.0, correcting the public-domain credit. No location for a class of bowls.",
+        "issues": []
+      }
+    ]
   },
   "Kylix": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6bf40cbb8730e1cfb9f5",
+    "reviewedOn": "2026-12-28",
+    "digest": "335689af92bf4f411132",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3495,20 +3533,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Late Helladic IIIA with Rutter lesson 24. Walters pp. 188–89 describes the banquet game. Cleveland 1977.166 disproves a universal tall stem and illustrates two shells. The Walters eye cup is a stemmed example, with the underside and both handles visible. Corrected its photographic licence to BY-SA 3.0. Kept kylikes, no site or single date for the shape.",
+    "notes": "Included the unflagged entry. Rutter lesson 24 distinguishes the evolving goblet from the dominant open shape in Late Helladic IIIA2. Britannica dates the popularity of the pottery form. Cleveland 1977.166 is a later stemless silver cup of the 200s BCE. Checked kottabos against Walters I pp. 188–89 and retained kylikes. Walters 48.44 now questions the workshop attribution, so removed the certainty from the caption. The eye cup photograph retains its CC BY-SA 3.0 release. No paired card or single site. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6bf40cbb8730e1cfb9f5",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Late Helladic IIIA with Rutter lesson 24. Walters pp. 188–89 describes the banquet game. Cleveland 1977.166 disproves a universal tall stem and illustrates two shells. The Walters eye cup is a stemmed example, with the underside and both handles visible. Corrected its photographic licence to BY-SA 3.0. Kept kylikes, no site or single date for the shape.",
+        "issues": []
+      }
+    ]
   },
   "Lekythos": {
     "reviewedOn": "2026-12-26",
@@ -4284,10 +4342,10 @@
     }
   },
   "Khafre_Enthroned": {
-    "reviewedOn": "2026-12-26",
-    "digest": "8445f80ca057b23d6c5a",
-    "cardDigest": "9b394dffdd709f6a8eca",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "06daec677708839ed4a0",
+    "cardDigest": "de6307d7aeb9f71482f2",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4300,21 +4358,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Matched art-045 and Cairo CG 14 in the Met catalogue, fig. 28. The Ministry calls the stone granodiorite and the catalogue uses gneiss. Kept the shared observation and checked the account of the throne and falcon against the temple niches, without assigning a quarry or treating the king’s reign as the carving date. The CC0 three-quarter view shows the pose better than the bird. Neither the museum nor the temple locates the subject as a place.",
+    "notes": "Compared the Egyptian ministry with Allen p. xx. Separated their alternative regnal dates on art-045 and here. Neither fixes a carving year. Preserved the Giza complex chronology and Great Sphinx uncertainty. Met fig. 28 identifies CG 14, distinct from CG 15 in cat. 56. Checked Mariette no. 578 for the hands, throne and height. Separated the 1859 and 1860 find accounts on the card and attributed competing stone names. The front photograph by Djehouty (BY-SA 4.0) hides the wings and the side view by A. Parrot (CC0) shows the relief. Kept the artwork classification and absent map. Neither the museum nor the temple defines a geographic subject. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8445f80ca057b23d6c5a",
+        "cardDigest": "9b394dffdd709f6a8eca",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Matched art-045 and Cairo CG 14 in the Met catalogue, fig. 28. The Ministry calls the stone granodiorite and the catalogue uses gneiss. Kept the shared observation and checked the account of the throne and falcon against the temple niches, without assigning a quarry or treating the king’s reign as the carving date. The CC0 three-quarter view shows the pose better than the bird. Neither the museum nor the temple locates the subject as a place.",
+        "issues": []
+      }
+    ]
   },
   "Marine_Style": {
     "reviewedOn": "2026-12-26",
