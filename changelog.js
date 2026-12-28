@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2350", released: "2026-12-28T02:29Z" };
+window.FOLIO_VERSION = { v: "1.2351", released: "2026-12-28T02:37Z" };
 
 window.CHANGELOG = [
   {
@@ -49,8 +49,8 @@ window.CHANGELOG = [
       "The <b>What share?</b> title is white again, and the chest above the tiles unlocks when you finish all four daily games.",
       "History, Geography and Science cards now default to multiple choice, with <b>Write</b> available by holding a collection or deck on Home.",
       "Each multiple-choice answer has its own bright colour, and you can still press A to D to choose one.",
-      "Revised 45 <b>Glossary</b> entries with 33 clearer dates and periods, new sources, illustrations and photo credits.",
-      "Refined dates, citations and maps on Visual Art, China, Ancient Rome and World War II cards.",
+      "Revised 49 <b>Glossary</b> entries with 37 clearer dates and periods, new sources, illustrations and photo credits.",
+      "Refined dates, citations and maps on Visual Art, China, Ancient Rome, US History and World War II cards.",
       "Updated pictures and photo credits in Ancient Egypt, Ancient Rome, Astronomy, China and World War II.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
       "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up."

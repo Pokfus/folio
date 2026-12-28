@@ -20696,7 +20696,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "House_of_Burgesses": "1643–1776",
 "Bacon's_Rebellion": "1676–1677",
 "Plymouth_Colony": "1620–1691",
-"Mayflower": "1620–1621",
+"Mayflower": "Trading by 1609 · appraised 26 May 1624",
 "Mayflower_Compact": "1620",
 "William_Bradford_(governor)": "1590–1657",
 "Pilgrims_(Plymouth_Colony)": "1620",
@@ -20804,7 +20804,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Convoy_PQ_17": "27 June – 24 July 1942",
 "Newfoundland_Escort_Force": "1941–1943",
 "Plan_Dog_memo": "November 1940",
-"National_Loaf": "1942",
+"National_Loaf": "Milling rules from 23 March 1942 · sales rules from 6 April 1942",
 "Laconia_incident": "12–17 September 1942",
 "Afrika_Korps": "1941–1943",
 "Erwin_Rommel": "1891–1944",
@@ -25012,7 +25012,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Khafre_Enthroned": "Khafre’s reign, c. 2558 – 2532 BCE or c. 2520 – 2494 BCE",
 "Krater": "Painted kraters by Late Helladic I, beginning c. 1675 BCE or 1650 BCE",
 "Kylix": "Popular from Mycenaean times through Classical Greece",
-"Lekythos": "Black-figure flasks by c. 590 BCE"
+"Lekythos": "Black-figure flasks by c. 590 BCE",
+"Oinochoe": "Common in eastern Greek pottery by the 7th century BCE",
+"Olpe": "Corinthian examples by c. 650 – 640 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

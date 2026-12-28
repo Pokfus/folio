@@ -3621,10 +3621,10 @@
     ]
   },
   "Oinochoe": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2741001d842fabdffc4d",
+    "reviewedOn": "2026-12-28",
+    "digest": "d3eaa19be311e2740d81",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -3637,54 +3637,92 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "improved",
+    "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Walters pp. 177–78 allows both lip forms and describes pouring a libation. Cleveland 1929.978 makes the rider’s identity tentative. Removed her name from the prose after the reader linked it to a moon. Retained both plurals and added the spelling from the Oenochoe destination. The Walters Wild Goat jug shows animals rather than the Cleveland scene. Corrected the BY-SA 3.0 photograph credit. A jug has no fixed site.",
+    "notes": "Walters I pp. 177–78 distinguishes round from trefoil mouths, describes libations and notes seventh-century examples. The Walters Art Museum locates Wild Goat production in southern Asia Minor, distinct from finds on Rhodes. Verified the goat frieze of 48.2108 and the 3D photograph’s BY-SA 3.0 release. Cleveland 1929.978 makes the princess tentative. Avoided a link to the moon. Checked oinochoai, oinochoae, oenochoe, the Oenochoe destination and Olpe. No paired card or fixed site. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2741001d842fabdffc4d",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Walters pp. 177–78 allows both lip forms and describes pouring a libation. Cleveland 1929.978 makes the rider’s identity tentative. Removed her name from the prose after the reader linked it to a moon. Retained both plurals and added the spelling from the Oenochoe destination. The Walters Wild Goat jug shows animals rather than the Cleveland scene. Corrected the BY-SA 3.0 photograph credit. A jug has no fixed site.",
+        "issues": []
+      }
+    ]
   },
   "Olpe": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b2528b7e0abb06bae225",
+    "reviewedOn": "2026-12-28",
+    "digest": "4eacb69c2330a29bd2f8",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
-    "wiki": "na",
-    "image": "improved",
+    "wiki": "ok",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "metadata",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "improved",
+    "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Walters pp. 178–79 and Cleveland 1924.355 distinguish neck profile from decoration and clay from applied slip. Compared Chigi vase and Demosthenes. Removed olpae, which claimed the battle location despite gr-559’s local suppression. Kept olpai. The qualified Wikipedia route leads to a general typology, so no tile. Zde’s Kerameikos view, BY-SA 4.0, shows friezes and scales. No map for a jug.",
+    "notes": "Hurwit’s discussion of the shape and alternative chronologies, including nn. 11–12, agrees with art-083 on the customary range for the Chigi vase. Treated this as evidence of use, not invention. Checked Walters pp. 178–79 and Cleveland 1924.355 for the lip, pale clay and red slip. Zde’s BY-SA 4.0 photograph shows a different jug in the Kerameikos Museum. Kept olpai and the gr-559 battle safeguard. Olpe is disambiguation, Olpe (container) redirects to Oenochoe and Olpe (vessel) to a broader typology. Left the tile absent. No paired card or single place. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b2528b7e0abb06bae225",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Walters pp. 178–79 and Cleveland 1924.355 distinguish neck profile from decoration and clay from applied slip. Compared Chigi vase and Demosthenes. Removed olpae, which claimed the battle location despite gr-559’s local suppression. Kept olpai. The qualified Wikipedia route leads to a general typology, so no tile. Zde’s Kerameikos view, BY-SA 4.0, shows friezes and scales. No map for a jug.",
+        "issues": []
+      }
+    ]
   },
   "Pyxis": {
     "reviewedOn": "2026-12-26",
@@ -4498,10 +4536,10 @@
     "issues": []
   },
   "Mayflower": {
-    "reviewedOn": "2026-12-26",
-    "digest": "258eb29e599ae9b6ea3c",
-    "cardDigest": "6b7ee55f1e2d4b2f163f",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "ebf8b50f461f31f4ec40",
+    "cardDigest": "586845312703c3d2d313",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4514,22 +4552,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared us-141 with Plimoth Patuxet on the two false starts, 102 passengers and the screw, and with Johnson on the Bordeaux trade and 1621 return. Distinguished the two Plymouths and the Cape Cod arrival from settlement. Replaced imported catalogue debris with a description of the three-masted ship in the 1893 public-domain illustration. A voyage does not locate the ship permanently. Checked the approximate route on us-141 against Johnson’s voyage maps and the Plymouth Harbor entry in the voyage table. Verified the three labels in desktop and phone views.",
+    "notes": "The voyage dates were too narrow. Johnson documents the 1609 Norway voyage. Whybra traces a possible earlier identity to 1606 and gives the 26 May 1624 valuation. Distinguished the 4 May decree in Marsden from that valuation and from a probable dismantling. Kept the English calendar. On us-141 separated the 9 November sighting, anchorage on 11 November and Plymouth Harbor on 16 December, matching Bradford, Johnson and the Deetz table. Verified the three labels, curve, pan, zoom buttons, relief and recentring at both widths. Kept the approximate route on the card only. Retained Mayflower ship and compared the Compact and colony. Checked Ridpath’s 1893 print and the faithful reproduction of Halsall’s 1882 painting, both public domain. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope",
-        "compare dates"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "258eb29e599ae9b6ea3c",
+        "cardDigest": "6b7ee55f1e2d4b2f163f",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared us-141 with Plimoth Patuxet on the two false starts, 102 passengers and the screw, and with Johnson on the Bordeaux trade and 1621 return. Distinguished the two Plymouths and the Cape Cod arrival from settlement. Replaced imported catalogue debris with a description of the three-masted ship in the 1893 public-domain illustration. A voyage does not locate the ship permanently. Checked the approximate route on us-141 against Johnson’s voyage maps and the Plymouth Harbor entry in the voyage table. Verified the three labels in desktop and phone views.",
+        "issues": []
+      }
+    ]
   },
   "Polaris": {
     "reviewedOn": "2026-12-26",
@@ -4854,10 +4910,10 @@
     "issues": []
   },
   "National_Loaf": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bd8806ac6e775ef7dd17",
-    "cardDigest": "e8c3f9e232a968626ea1",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "1a6a30ee0a4d2072709e",
+    "cardDigest": "ce23bd5fc83c94d40f03",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4866,25 +4922,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked ww2-565 against the March debate and Hancock and Gowing on shipping. Distinguished the 85 per cent milling yield from the transitional allowance of up to a quarter white flour from existing stocks. IWM D 6567 shows the bakery queue in London. No individual loaf can be identified with confidence, so the public-domain image gives shopping context only. A national bread policy has no site. Checked that the 85% extraction target and 25% mixing allowance remain distinct after the units edit.",
+    "notes": "Hammond pp. 167–69 places voluntary promotion before compulsion. His account distinguishes the War Cabinet decision on 4 March from the higher extraction rate on 23 March. Woolton’s Lords statement distinguishes that rate from the 25% stock allowance, the white bread sales restriction on 6 April and the separate food order for 20 April. Compared Hancock and Gowing on shipping. Aligned ww2-565, including the licence exceptions. IWM D 6567 is a faithful scan of an official Ministry of Information photograph with expired Crown copyright. Identified the queue, not the loaves. No map for a UK policy. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bd8806ac6e775ef7dd17",
+        "cardDigest": "e8c3f9e232a968626ea1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked ww2-565 against the March debate and Hancock and Gowing on shipping. Distinguished the 85 per cent milling yield from the transitional allowance of up to a quarter white flour from existing stocks. IWM D 6567 shows the bakery queue in London. No individual loaf can be identified with confidence, so the public-domain image gives shopping context only. A national bread policy has no site. Checked that the 85% extraction target and 25% mixing allowance remain distinct after the units edit.",
+        "issues": []
+      }
+    ]
   },
   "Ophiuchus": {
     "reviewedOn": "2026-12-26",
