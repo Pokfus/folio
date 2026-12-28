@@ -1480,6 +1480,7 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
     Arita_ware: ["Saga_(city)"], "jp-403": ["Saga_(city)"], // The Saga domain ruled the kilns.
     "astro-057": ["Argo"], "astro-066": ["Argo"], // The former constellation Argo Navis.
     "astro-060": ["Plough"], // The seven stars of the Big Dipper.

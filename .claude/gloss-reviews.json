@@ -6545,10 +6545,10 @@
     ]
   },
   "Asteroid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6a3b0063b524617bdaa0",
-    "cardDigest": "bff989d67a1a81f43b07",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "485848d3fff9561f0579",
+    "cardDigest": "9ffe099007eadbd246a8",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6557,24 +6557,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
-    "related": "improved",
-    "notes": "Compared astro-191, NASA on the 4.6 billion year formation age and OpenStax on reflectivity and basaltic surfaces. Avoided an automatic link to the goddess Vesta. Identified the point at the right of Galileo’s Ida photograph as Dactyl and credited the public-domain crop as well as NASA and JPL. The class has no single location.",
+    "cards": "improved",
+    "related": "ok",
+    "notes": "Read Fraknoi, NASA, the CNEOS orbital criteria including the Amors, and DeMeo and Carry on spectral types and mixing. No formation date for the class or astro-191. Fragments can be much younger than the early Solar System. Kept minor planet out of aliases because its scope is wider. Checked links to the belt and dwarf planet and excluded links to the astronomer, mountain and goddess on astro-191. Verified Giuseppe Piazzi at Palermo on 1 January 1801 against the JPL record and Britannica. Removed a discovery-order rule and a changing catalogue total. Checked the NASA enhanced-colour original PIA00069, the Commons crop, rights, flyby and later satellite discovery. No terrestrial map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6a3b0063b524617bdaa0",
+        "cardDigest": "bff989d67a1a81f43b07",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "improved",
+        "notes": "Compared astro-191, NASA on the 4.6 billion year formation age and OpenStax on reflectivity and basaltic surfaces. Avoided an automatic link to the goddess Vesta. Identified the point at the right of Galileo’s Ida photograph as Dactyl and credited the public-domain crop as well as NASA and JPL. The class has no single location.",
+        "issues": []
+      }
+    ]
   },
   "Asteroid_belt": {
     "reviewedOn": "2026-12-26",
@@ -7118,10 +7138,10 @@
     }
   },
   "Artery": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0d5f2b99b19f58d9ee0c",
+    "reviewedOn": "2026-12-28",
+    "digest": "c8406d277b00de0f16cf",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7130,7 +7150,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7139,21 +7159,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Betts on vessel walls with Clark on pulmonary circulation. Used direction of flow to define arteries, preserving the oxygen exception. Added Kelvinsong’s CC BY-SA 3.0 cutaway and checked the branch and inner layers. Replaced beats after the reader linked it to Beat Generation. Checked notes and enlargement on both screens. No site.",
+    "notes": "Read the vessel wall comparison and the sections on recoil and arterioles in Betts, the routes from the two ventricles in Clark and the Cleveland Clinic account of elastic arteries. Defined the vessel by flow direction, with the human pulmonary exception. No subject date for an anatomical structure. Checked related heart and blood terms and avoided the literary sense of beats. Verified the three coats and side branches in Kelvinsong’s own labelled diagram and its CC BY-SA 3.0 grant. Dedicated article. No paired card or map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0d5f2b99b19f58d9ee0c",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Betts on vessel walls with Clark on pulmonary circulation. Used direction of flow to define arteries, preserving the oxygen exception. Added Kelvinsong’s CC BY-SA 3.0 cutaway and checked the branch and inner layers. Replaced beats after the reader linked it to Beat Generation. Checked notes and enlargement on both screens. No site.",
+        "issues": []
+      }
+    ]
   },
   "Aspartic_acid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "42dd9e4f64940956f4a5",
+    "reviewedOn": "2026-12-28",
+    "digest": "7d94f5a1b9ed47f8a5ae",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7162,7 +7202,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7171,15 +7211,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read McMurry’s acidic pair and table of abbreviations with Clark on amino acid structure. Distinguished the physiological charge from the acid form depicted in NEUROtiker’s public domain drawing. Followed carboxylic acid, ion and amino acid links in the reader, checking endnotes and viewer at phone and desktop sizes. No place.",
+    "notes": "Read the charge discussion and table in McMurry, Clark on protein structure, ChEBI 17053 and its conjugate base 29991, and the IUPAC/IUB code table. Kept aspartate as a search alias with the free ion explained. Neither the single letter nor Asp is safe for automatic linking. No single date for the molecule. Verified the L configuration and uncharged groups in NEUROtiker’s public domain formula. Checked the chemistry links and dedicated article. No paired card or map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "42dd9e4f64940956f4a5",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read McMurry’s acidic pair and table of abbreviations with Clark on amino acid structure. Distinguished the physiological charge from the acid form depicted in NEUROtiker’s public domain drawing. Followed carboxylic acid, ion and amino acid links in the reader, checking endnotes and viewer at phone and desktop sizes. No place.",
+        "issues": []
+      }
+    ]
   },
   "Bile": {
     "reviewedOn": "2026-12-26",
