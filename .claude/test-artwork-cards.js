@@ -344,29 +344,14 @@ const server = http.createServer((req, res) => {
   pictureBlocked = false;
   await study(card.id);
 
-  /* ---------- 3b. the answer-before-revealing policy sees these fields ---------------------- */
-  sect("3b. \"Answer before revealing\" recognises the three fields");
-  /* ATTEMPT_SEL had to learn about `.art-input`, and a gate that silently stops engaging on one format
-     looks exactly like a reader who has not turned the policy on. Re-studied with `attemptFirst` set. */
-  await page.addInitScript(() => {
-    const S = JSON.parse(localStorage.getItem("folio_v1") || "{}");
-    S.settings = Object.assign({}, S.settings, { attemptFirst: true });
-    localStorage.setItem("folio_v1", JSON.stringify(S));
-  });
-  await study(card.id);
-  const gate = await page.evaluate(() => ({
-    held: !!document.querySelector("#reveal-btn").disabled,
-    hint: !!document.querySelector("#revealHint"),
-    dunno: !!document.querySelector("#dunno-btn"),
-  }));
-  ok("the reveal is held back until something is typed", gate.held && gate.hint && gate.dunno, gate);
-  await page.fill("#artf-artist", "x");
-  await page.waitForTimeout(200);
-  ok("…and any one of the three fields releases it",
-     !(await page.evaluate(() => !!document.querySelector("#reveal-btn").disabled)));
-  await page.evaluate(() => { const d = document.querySelector("#dunno-btn"); if (d) d.click(); });
-  await page.waitForTimeout(300);
-  ok("…while \"I don't know\" reveals without one", await page.evaluate(() => !!document.querySelector(".answer")));
+  sect("3b. reveal an artwork with empty fields");
+  ok("all three fields can stay blank", await page.locator(".question .art-input").evaluateAll((fields) =>
+    fields.length === 3 && fields.every((f) => !f.value)));
+  ok("the single reveal button is enabled", await page.locator("#actions button").count() === 1 &&
+    await page.locator("#reveal-btn").isEnabled());
+  await page.click("#reveal-btn");
+  await page.waitForSelector("#reveal.show");
+  ok("the ordinary reveal shows the artwork answer", await page.evaluate(() => !!document.querySelector(".answer")));
 
   /* ---------- 4. the picture round ------------------------------------------------------- */
   sect("4. the picture round deals them");

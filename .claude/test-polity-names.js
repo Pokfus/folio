@@ -45,6 +45,7 @@ check("no two dated names of one entity overlap", overlap === 0);
 const components = multi.filter((e) => !ROWS[e.id]);
 const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
 const expectedDefaults = [
+  ["pol:lan_na", 1399, 1401, "Lan Na"],
   ["pol:bali_kingdom", 1600, 1601, "Bali Kingdom"], ["pol:bali_kingdom", 1687, 1848, "Bali Kingdom"],
   ["pol:brandenburg_electorate", 1700, 1717, "Electoral Brandenburg and dependencies"],
   ["pol:portuguese_overseas", 1700, 1705, "Portuguese possessions in America and Africa"],
@@ -86,6 +87,33 @@ const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name)
 const in1600 = [1600, 1601], inUnion = [...in1600, 1602, 1603, 1608];
 const seated = (key, name, y) => H.cities.some((c) => c.entity === "pol:" + key && c.name === name && c.from <= y && y <= c.to);
 const visible = (key, y) => H.steps.some(([i, a, z]) => H.entities[i].id === "pol:" + key && a <= y && y <= z);
+// Atlas 1400. Check the Julian cut-off independently of the annual display and July name rule.
+// The Julian day number for 1 January 1970 Gregorian is 2440588.
+const julian1400 = (m, d) => {
+  const shift = Math.floor((14 - m) / 12), y = 6200 - shift;
+  const jdn = d + Math.floor((153 * (m + 12 * shift - 3) + 2) / 5) + 365 * y + Math.floor(y / 4) - 32083;
+  return new Date((jdn - 2440588) * 86400000).toISOString().slice(0, 10);
+};
+check("the Julian leap day moves the December cut-off to the 22nd",
+  [[2, 28, "1400-03-08"], [2, 29, "1400-03-09"], [3, 1, "1400-03-10"],
+    [12, 22, "1400-12-31"], [12, 23, "1401-01-01"], [12, 31, "1401-01-09"]].every(([m, d, iso]) => julian1400(m, d) === iso));
+const audit1400 = [1399, 1400, 1401];
+check("the Pale, Sicily and Malta have their own selections inside the audited window",
+  audit1400.every((y) => holds(y, -6.24889, 53.33306, "english_pale") && holds(y, 1.85635, 50.95194, "england") &&
+    holds(y, 13.3636, 38.1166, "kingdom_of_sicily") && holds(y, 14.40312, 35.88636, "kingdom_of_sicily") &&
+    !holds(y, -4.48333, 54.15, "scotland")) &&
+  [1398, 1402].every((y) => holds(y, -6.24889, 53.33306, "england") && !visible("english_pale", y)));
+check("the three Okinawan selections precede unification and the expedition leaves Damascus Mamluk",
+  audit1400.every((y) => ["hokuzan", "chuzan", "nanzan"].every((key) => visible(key, y)) &&
+    !visible("ryukyu", y) && holds(y, 36.29128, 33.5102, "mamluk_egypt") && holds(y, 126.55444, 37.97083, "joseon") &&
+    seated("ming", "Nanjing", y) && seated("ottoman", "Edirne", y) && !seated("joseon", "Seoul", y)));
+check("Hồ dynasty follows the July rule through 1406",
+  [1399, 1400, 1401, 1406, 1407].every((y) => (titled("dai_viet", y) === "Hồ dynasty") === (1400 <= y && y <= 1406)));
+check("the 1400 place and Brandenburg names stop at both audit edges",
+  [["pol:brandenburg_electorate", "Margraviate of Brandenburg"], ["city:1159151595", "Beiping"],
+    ["city:1159151523", "Hanseong"], ["city:1159151251", "Đông Đô"], ["pl:q233733", "Fernex"]].every(([id, n]) =>
+    [1398, ...audit1400, 1402].every((y) => (nameIn(id, y, "") === n) === audit1400.includes(y))));
+
 check("the archipelago stays a place, with a secondary reference from both Japanese selections",
   ["pol:japan_transition", "pol:japan_west"].every((key) => {
     const e = byId.get(key);

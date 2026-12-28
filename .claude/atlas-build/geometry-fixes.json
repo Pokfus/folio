@@ -24438,6 +24438,318 @@
     ],
     "minInsideM": 100
    }
+  },
+  {
+   "id": "audit-1400-scotland-man",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Remove Man, held separately under the English crown. Cliopatria 6168.0. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1314..1474": "7383f67ca815ee21c855343a1653afbec7783502884866a459c2192c54a1f792"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6168.0",
+    "point": [
+     -4.586157704821221,
+     54.24001502990723
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-england-2",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Exclude the returned Breton territory and separate the Irish Pale. Cliopatria 6795.2. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "e823d1641cbb58aaad539d983ab2ab2fa8115ed68894a8b127bce26432635003"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6795.2",
+    "point": [
+     -4.237010065261726,
+     48.224761962890625
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-england-5",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Exclude the returned Breton territory and separate the Irish Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "e823d1641cbb58aaad539d983ab2ab2fa8115ed68894a8b127bce26432635003"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6795.5",
+    "point": [
+     -6.531616062906213,
+     53.630924224853516
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-english_pale-5",
+   "series": "english_pale",
+   "name": "Kingdom of England",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Only the eastern Irish part represents the English Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "e823d1641cbb58aaad539d983ab2ab2fa8115ed68894a8b127bce26432635003"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6795.5",
+    "point": [
+     -6.531616062906213,
+     53.630924224853516
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-crown_of_aragon-1",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.1. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.1",
+    "point": [
+     14.147656198126821,
+     37.54501533508301
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-crown_of_aragon-0",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.0. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.0",
+    "point": [
+     14.453970412830797,
+     35.902034759521484
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-2",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.2. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.2",
+    "point": [
+     1.3918376713643597,
+     38.90033531188965
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-3",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.3. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.3",
+    "point": [
+     9.217973470687866,
+     39.28802490234375
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-4",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.4. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.4",
+    "point": [
+     2.965127223638264,
+     39.708274841308594
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-5",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.5. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.5",
+    "point": [
+     4.015915959932028,
+     39.99938774108887
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-6",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.6. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.6",
+    "point": [
+     8.437763492791454,
+     40.452497482299805
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-7",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.7. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.7",
+    "point": [
+     -0.46906851392976984,
+     40.84117317199707
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-cyprus",
+   "series": "kingdom_of_cyprus",
+   "name": "Kingdom of Cyprus",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Exclude Antalya after 1373. Retain the island and the Corycus component. Cliopatria 6531.2. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1363..1486": "2aab9d0774f052c9bb29735d23ab6e8670699fac1bb976b4713cc62cf9400bb1"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6531.2",
+    "point": [
+     30.474643902236075,
+     36.835960388183594
+    ],
+    "minInsideM": 10
+   }
   }
  ]
 }

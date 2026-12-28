@@ -374,10 +374,11 @@ Ten bullets, in the order they appeared in CLAUDE.md:
   revealing auto-reads answer title → hanzi (ZH) → background. English text is **chunked into ~220-char sentences** (`ttsChunks`)
   or Chrome's engine cuts out mid-paragraph. Two gates: the Settings-page **Text-to-speech** toggle (`S.settings.tts` — off hides
   every control) and the card's top-right **mute** button (`S.settings.ttsMuted`, **persisted** so leaving a card muted keeps all
-  future cards/decks muted until unmuted; muting `ttsStop()`s dead — unmuting never resumes). Tiny `[data-tts]` play triangles sit
-  behind the Question/Answer/Background section titles (Background's is a `role=button` SPAN inside the `.bg-head` button — a
-  nested `<button>` would be invalid HTML) and behind the gloss-popup title; `wireTTS(container, c)` binds them (study, admin
-  previews). **Opening a gloss popup interrupts the current read, waits 500ms, then reads title + dates + description**
+  future cards/decks muted until unmuted; muting `ttsStop()`s dead — unmuting never resumes). The `[data-tts]` headphones
+  beside Question, Answer and Background are now independently available on curated cards. `wireTTS(container, c)`
+  connects them to the bottom player (`ttsOpenDock`). Background's control stays a `role=button` span inside
+  the `.bg-head` button to avoid nested buttons. **In the dormant system, opening a gloss popup interrupts
+  the current read, waits 500ms, then reads title + dates + description**
   (`ttsSay(parts, 500)`; a generation counter `_ttsSeq` kills superseded delayed reads — `ttsSay` also defers ≥60ms because Chrome
   swallows a `speak()` issued synchronously after `cancel()`). Right-clicking a text selection inside the background paragraph
   shows a custom **Copy / Read aloud** menu (`wireReadAloudMenu` → `.ctx-menu`; native menu when TTS is off or nothing is
@@ -724,7 +725,8 @@ nothing was broken by converting it: the keys are Wikipedia slugs and were not t
 ## Date labels: BCE / CE or BC / AD (2026-11-18)
 
 On request ("add the option to switch between BC/AD and BCE/CE. This should automatically apply across the entire
-website"). Settings → Reading → **Dates** (`#eraPick`, `S.settings.era`: `"ce"` as authored, or `"ad"`). Content stays
+website"). Settings → Reading → **Dates** (`#eraPick`, `S.settings.era`) defaults to BC / AD (`"ad"`) for new readers.
+Existing preferences and the BCE / CE fallback for older saves without this setting are preserved. Content stays
 authored BCE / CE; the switch is a text-node pass like spelling's (`eraText`, `eraTree`, `applyEra`, `setEra` in
 `app.js`), run by `render()` after the spelling pass and by a standing observer (child lists AND character data, so a
 `textContent` update is caught) for a BC / AD reader only — a BCE / CE reader pays nothing. Rules: `BCE` → `BC`

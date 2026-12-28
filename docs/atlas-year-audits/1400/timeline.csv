@@ -1,0 +1,15 @@
+id,name,tag,timeline,places
+us-020,abandonment of Cahokia,event,"{'from': '1100', 'to': '1400'}",
+wh-599,Timur,person,"{'from': '1370', 'to': '1405-02'}",city:1159150569
+wh-656,Age of Discovery,era,"{'from': '1415', 'to': '1600'}",city:1159151273
+cnh-504,Hongwu Emperor,person,"{'from': '1368-01-23', 'to': '1398-06-24'}",city:1159151385
+cnh-506,Hu Weiyong case,event,"{'from': '1380', 'to': '1393'}",city:1159151385|pol:champa
+cnh-509,Jingnan campaign,war,"{'from': '1399', 'to': '1402'}",
+cnh-510,Yongle Emperor,ruler,"{'from': '1402-07-17', 'to': '1424-08-12'}",city:1159151595
+cnh-515,Ming treasure voyages,event,"{'from': '1405', 'to': '1433'}",city:1159151385
+cnh-798,Ming–Hồ War,war,"{'from': '1406-11-19', 'to': '1407-06-17'}",pol:champa
+ru-122,Tokhtamysh,person,"{'from': '1380', 'to': '1395'}",city:1159149581
+ru-123,Battle of the Terek River,battle,{'at': '1395-04-22'},
+ru-138,Dmitry Donskoy,ruler,"{'from': '1359', 'to': '1389'}",
+ru-146,Vasily I,ruler,"{'from': '1389', 'to': '1425'}",
+jp-261,Go-Kameyama,ruler,"{'from': '1383', 'to': '1392'}",

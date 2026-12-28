@@ -1,0 +1,525 @@
+id,name,kind,years,period,at,labels,marks,members,example
+pl:q5776,Bethlehem,city,"[-30, None]",,"[35.2061, 31.7044]",0,6,0,Iran-1399-desktop-full-light
+pl:q49111,"Cambridge, Massachusetts",city,,,"[-71.1061, 42.375]",0,0,0,
+pl:q200133,Chalcis,city,,,"[23.595, 38.4625]",0,21,0,Europe-1399-desktop-full-light
+pl:q16869,Constantinople,city,"[330, 1922]",,"[28.976, 41.0122]",12,15,0,Aegean-1399-desktop-full-light
+pl:q6231,Cremona,city,"[-400, None]",,"[10.0247, 45.1333]",8,32,0,Milan-1399-desktop-full-light
+pl:q131416,Derbent,city,,,"[48.2889, 42.0578]",0,0,0,
+pl:q18569,"Douglas, Isle of Man",city,,,"[-4.4775, 54.15]",0,0,0,
+pl:q13362,Ferrara,city,,,"[11.6175, 44.8392]",0,0,0,
+pl:q215277,Jaffna,city,"[1621, None]",,"[80.0167, 9.6647]",0,0,0,
+pl:q200267,Kamakura,city,,,"[139.5472, 35.3192]",6,6,0,Japan-1399-desktop-full-light
+pl:q1025625,Khuldabad,city,,,"[75.1888, 20.0095]",6,6,0,Deccan-1399-desktop-full-light
+pl:q28729,Kozhikode,city,,,"[75.7803, 11.2478]",12,12,0,Deccan-1399-desktop-full-light
+pl:q75203,Liaoyang,city,,,"[123.1772, 41.2643]",6,6,0,Ming-1399-desktop-full-light
+pl:q13373,Lucca,city,"[-330, None]",,"[10.5167, 43.85]",20,29,0,Atlantic-1399-desktop-full-light
+pl:q2843,Lübeck,city,,,"[10.6864, 53.8697]",27,27,0,Europe-1399-desktop-full-light
+pl:q13666,Messina,city,"[-900, None]",,"[15.5542, 38.1936]",0,15,0,Europe-1399-desktop-full-light
+pl:q189059,Mytilene,city,,,"[26.5536, 39.1047]",9,15,0,Aegean-1399-desktop-full-light
+pl:q782278,Nafpaktos,city,,,"[21.8275, 38.3917]",0,18,0,Europe-1399-desktop-full-light
+pl:q617,Padua,city,"[-1183, None]",,"[11.8733, 45.4078]",17,26,0,Channel-1399-desktop-full-light
+pl:q58976,Piraeus,city,"[-750, None]",,"[23.6469, 37.943]",0,0,21,Europe-1399-desktop-full-light
+pl:q13375,Pisa,city,,,"[10.4, 43.7167]",0,0,0,
+pl:q7263152,Pylos,city,,,"[21.6964, 36.9139]",0,18,0,Europe-1399-desktop-full-light
+pl:q2751,Siena,city,,,"[11.3314, 43.3183]",0,0,0,
+pl:q41963,Sri Jayawardenepura Kotte,city,,,"[79.9164, 6.9]",0,0,0,
+pl:q13498,Taranto,city,"[-706, None]",,"[17.2431, 40.4711]",6,12,0,Naples-1399-desktop-full-light
+pl:q134287,"Tarsus, Mersin",city,,,"[34.9, 36.9167]",0,0,0,
+pl:q13695,Tenochtitlan,city,"[1325, 1521]",,"[-99.1314, 19.435]",9,9,0,Mexico-1399-desktop-full-light
+pl:q9427,Timbuktu,city,"[1100, None]",,"[-2.9994, 16.7733]",6,6,0,Sahel-1399-desktop-full-light
+pl:q3138,Trier,city,"[-16, None]",,"[6.6394, 49.7557]",18,33,0,Britain-1399-desktop-full-light
+pl:q2028,Verona,city,"[-550, None]",,"[10.9928, 45.4386]",11,26,0,Channel-1399-desktop-full-light
+pl:q1004257,Vyshhorod,city,,,"[30.4853, 50.5833]",12,12,0,Europe-1399-desktop-full-light
+pl:q6837,Wittenberg,city,,,"[12.6484, 51.8671]",33,33,0,Europe-1399-desktop-full-light
+pl:q796347,Xaltocan,city,,,"[-98.2, 19.417]",0,0,0,
+pl:q42462,York,city,,,"[-1.0833, 53.95]",0,0,0,
+pl:q576319,Acharnae,town,"[-550, None]",,"[23.7333, 38.0833]",0,21,0,Europe-1399-desktop-full-light
+pl:q2336187,Acropolis (neighbourhood),town,,,"[23.7276, 37.9688]",0,0,21,Europe-1399-desktop-full-light
+pl:q19283711,"Akadimia, Athens",town,"[-387, None]",,"[23.7342, 37.9801]",0,0,21,Europe-1399-desktop-full-light
+pl:q53216,Aquileia,town,,,"[13.3667, 45.7667]",19,25,0,Channel-1399-desktop-full-light
+pl:q632418,Archanes,town,,,"[25.1636, 35.2367]",0,0,0,
+pl:q6221,Brescia,town,,,"[10.2203, 45.5389]",0,0,0,
+pl:q1235930,Colonus (Attica),town,"[-550, None]",,"[23.7153, 37.9958]",0,0,21,Europe-1399-desktop-full-light
+pl:q15682,Cádiz,town,,,"[-6.2975, 36.535]",0,0,0,
+pl:q151198,Dachau concentration camp,town,,,"[11.4683, 48.2699]",0,0,0,
+pl:q968662,Elmina,town,,,"[-1.3509, 5.0847]",6,6,0,Sahel-1399-desktop-full-light
+pl:q137975214,"Euston, London",town,"[1837, None]",,"[-0.133, 51.527]",0,0,0,
+pl:q6192085,Ji (Beijing),town,,,"[116.3824, 39.8943]",6,6,0,Ming-1399-desktop-full-light
+pl:q614890,Kannauj,town,,,"[79.922, 27.0313]",6,6,0,Delhi-1399-desktop-full-light
+pl:q1341882,"Kawa, Sudan",town,"[-1370, None]",,"[30.5261, 19.1019]",6,9,0,Horn-1399-desktop-full-light
+pl:q2591805,Kumemura,town,"[1393, None]",,"[127.6758, 26.2174]",6,6,0,Okinawa-1399-desktop-full-light
+pl:q589934,Maadi,town,,,"[31.25, 29.9675]",0,6,0,Iran-1399-desktop-full-light
+pl:q6247,Mantua,town,,,"[10.7911, 45.1564]",8,26,0,Milan-1399-desktop-full-light
+pl:q11629958,Nishijin,town,,,"[135.7519, 35.0297]",0,0,0,
+pl:q842239,Preobrazhenskoye District,town,,,"[37.7254, 55.7972]",0,0,0,
+pl:q1760467,Prima Porta,town,"[-330, None]",,"[12.4833, 42]",0,23,0,Europe-1399-desktop-full-light
+pl:q188731,Rhodes (city),town,,,"[28.2167, 36.4333]",12,18,0,Aegean-1399-desktop-full-light
+pl:q189153,Saint-Cloud,town,,,"[2.2153, 48.8464]",18,30,0,Channel-1399-desktop-full-light
+pl:q160506,Saint-Denis,town,,,"[2.3539, 48.9356]",0,30,0,Europe-1399-desktop-full-light
+pl:q15709786,Sellasia,town,,,"[22.4167, 37.1675]",0,18,0,Europe-1399-desktop-full-light
+pl:q3242297,Shahjahanabad,town,"[1648, None]",,"[77.23, 28.66]",0,0,0,
+pl:q201970,Shrewsbury,town,"[1189, None]",,"[-2.7544, 52.7081]",18,27,0,Britain-1399-desktop-full-light
+pl:q3392954,Sindos,town,,,"[22.8056, 40.6706]",0,0,0,
+pl:q123219,Spitalfields,town,,,"[-0.075, 51.5166]",18,33,0,Britain-1399-desktop-full-light
+pl:q371818,Thirteen Factories,town,,,"[113.248, 23.1138]",3,3,0,SEAsia-1399-desktop-full-light
+pl:q189960,Westminster,town,,,"[-0.1333, 51.4995]",0,0,33,Europe-1399-desktop-full-light
+pl:q179839,Golden Horn,gulf,,,"[28.9611, 41.0292]",0,0,0,
+pl:q2344806,Hakata Bay,gulf,,,"[130.3734, 33.632]",9,0,0,Ming-1399-desktop-full-light
+pl:q213965,Scapa Flow,gulf,,,"[-3.05, 58.9]",0,0,0,
+pl:q1756937,Sydney Cove,gulf,,,"[151.2117, -33.8586]",3,0,0,Pacific-1399-desktop-full-light
+pl:q502371,West Lake,lake,,,"[120.1408, 30.2375]",6,0,0,Japan-1399-desktop-full-light
+pl:q7361660,Xuanwu Lake,lake,,,"[118.798, 32.0731]",3,0,0,Japan-1399-desktop-full-light
+pl:q369581,Allia,river,,,"[12.52, 42.0175]",0,0,0,
+pl:q546600,Aniene,river,,,"[12.5007, 41.9424]",0,0,0,
+pl:q1287599,Neglinnaya (river),river,,,"[37.6264, 55.7497]",0,0,0,
+pl:q1126808,Yauza (river),river,,,"[37.6403, 55.7472]",0,0,0,
+pl:q29151,Jeju Island,island,,,"[126.55, 33.38]",12,0,0,Ming-1399-desktop-full-light
+pl:q1741475,Kilwa Kisiwani,island,,,"[39.5172, -8.9817]",6,0,0,Swahili-1399-desktop-full-light
+pl:q2696558,Pharos,island,,,"[29.885, 31.2142]",6,0,0,Iran-1399-desktop-full-light
+pl:q203175,Samothrace,island,,,"[25.5875, 40.45]",12,0,0,Aegean-1399-desktop-full-light
+pl:q3077260,Shika Island,island,,,"[130.3, 33.675]",0,0,0,
+pl:q1303524,Sphacteria,island,,,"[21.6657, 36.9301]",6,0,0,Naples-1399-desktop-full-light
+pl:q545404,Tiber Island,island,,,"[12.4772, 41.8908]",0,0,0,
+pl:q1147780,Cithaeron,range,,,"[23.2492, 38.1844]",0,0,0,
+pl:q515809,Taygetus,range,,,"[22.35, 36.9535]",0,0,0,
+pl:q1760729,Alashiya,region,,,"[33.4333, 35.1]",0,0,0,
+pl:q122443,Attica,region,,,"[23.8, 38]",0,0,0,
+pl:q132646,Bactria,region,,,"[66.8989, 36.7581]",9,0,0,Iran-1399-desktop-full-light
+pl:q242839,Campus Martius,region,,,"[12.4772, 41.8978]",0,0,0,
+pl:q16303552,Giza East Field,region,,,"[31.1374, 29.9782]",0,0,0,
+pl:q127513,Kanagawa Prefecture,region,,,"[139.6425, 35.4478]",0,0,0,
+pl:q619970,Ljubljana Marshes,region,,,"[14.4575, 46.0006]",0,0,0,
+pl:q10942269,Nara Basin,region,,,"[135.7831, 34.5763]",0,0,0,
+pl:q2277,Roman Empire,region,,,"[12.5, 41.9]",0,0,0,
+pl:q7334692,Shuntian Prefecture,region,,,"[116.3914, 39.905]",0,0,0,
+pl:q1273,Tuscany,region,,,"[11.2, 43.45]",0,0,0,
+pl:q1280,Umbria,region,,,"[12.5667, 42.9833]",16,0,0,Europe-1399-desktop-full-light
+pl:q7960797,Wakamiya Ōji,region,,,"[139.5504, 35.3163]",0,0,0,
+pl:q517081,Westerplatte,region,,,"[18.6714, 54.4075]",12,0,0,Empire-1399-desktop-full-light
+pl:q404513,Aegospotami,site,"[-550, None]",,"[26.6308, 40.3641]",3,15,0,Constantinople-1399-desktop-full-light
+pl:q335070,Alba Longa,site,"[-1300, -673]",,"[12.6503, 41.7469]",0,0,0,
+pl:q661559,Ambracia,site,"[-750, None]",,"[20.9903, 39.1549]",6,15,0,Naples-1399-desktop-full-light
+pl:q473766,Amnisos,site,,,"[25.2061, 35.3308]",0,0,0,
+pl:q13074886,Amyclae,site,,,"[22.4502, 37.0363]",0,0,0,
+pl:q529246,Anemospilia,site,,,"[25.1444, 35.2556]",0,0,0,
+pl:q165366,Anne Frank House,site,,,"[4.884, 52.3751]",0,0,0,
+pl:q806929,Banpo,site,"[-4800, None]",,"[109.0475, 34.2744]",0,3,0,Ming-1399-desktop-full-light
+pl:q836108,Baths of Diocletian,site,,,"[12.4983, 41.9028]",0,0,12,Europe-1399-desktop-full-light
+pl:q155726,Battle of Narva (1700),site,"[1700, 1700]",,"[28.18, 59.375]",0,0,0,
+pl:q2657223,Berestove,site,,,"[30.5508, 50.4403]",0,0,0,
+pl:q637954,Betar (ancient city),site,"[-330, None]",,"[35.1356, 31.73]",0,6,0,Iran-1399-desktop-full-light
+pl:q333661,Cahokia,site,"[1050, None]",,"[-90.0644, 38.6539]",0,0,0,
+pl:q333906,Capitoline Museums,site,,,"[12.4828, 41.8931]",0,0,12,Europe-1399-desktop-full-light
+pl:q965581,Cardia (Thrace),site,"[-550, None]",,"[26.7408, 40.5472]",3,15,0,Constantinople-1399-desktop-full-light
+pl:q337381,Chalcedon,site,"[-680, None]",,"[29.0333, 40.9833]",6,15,0,Constantinople-1399-desktop-full-light
+pl:q6501000,Chang'an,site,,,"[108.8583, 34.3083]",0,3,0,Ming-1399-desktop-full-light
+pl:q638445,Chersonesus,site,"[-600, None]",,"[33.4933, 44.6116]",21,21,0,Europe-1399-desktop-full-light
+pl:q3515347,Chrysopolis (Bithynia),site,"[-550, None]",,"[29.0178, 41.0264]",0,15,0,Europe-1399-desktop-full-light
+pl:q586568,Church of the Holy Apostles,site,,,"[28.9497, 41.0197]",0,0,0,
+pl:q207808,Circus Maximus,site,,,"[12.4857, 41.8859]",0,0,12,Europe-1399-desktop-full-light
+pl:q1142110,Crustumerium,site,,,"[12.5482, 42.0128]",0,0,0,
+pl:q5849431,Daisenryō Kofun,site,,,"[135.4873, 34.5639]",0,0,0,
+pl:q3708916,Dipylon Gate,site,,,"[23.719, 37.9786]",0,0,0,
+pl:q748910,"Dormition Cathedral, Moscow",site,"[1475, None]",,"[37.6171, 55.7509]",0,0,0,
+pl:q958954,Eboracum,site,"[-30, None]",,"[-1.0806, 53.9617]",24,24,0,Europe-1399-desktop-full-light
+pl:q2548027,Emesa,site,"[-20, None]",,"[36.7145, 34.7232]",18,27,0,Anatolia-1399-desktop-full-light
+pl:q1234405,Fidenae,site,,,"[12.5123, 41.9785]",0,0,0,
+pl:q80290,Forbidden City,site,"[1406, None]",,"[116.3908, 39.9158]",0,0,0,
+pl:q1438579,Fort Independence (Massachusetts),site,,,"[-71.0117, 42.3381]",0,0,0,
+pl:q1231380,Forum of Constantine,site,,,"[28.971, 41.009]",0,0,0,
+pl:q1381516,Gandhi Smriti,site,"[1928, None]",,"[77.2144, 28.6019]",0,0,0,
+pl:q708488,German Quarter,site,,,"[37.6821, 55.7669]",0,0,0,
+pl:q1047061,Giant Wild Goose Pagoda,site,"[652, None]",,"[108.9593, 34.2198]",0,3,0,Ming-1399-desktop-full-light
+pl:q11924352,Glisas,site,"[-750, None]",,"[23.3969, 38.3918]",0,21,0,Europe-1399-desktop-full-light
+pl:q475338,Great Palace of Constantinople,site,,,"[28.9778, 41.0064]",0,0,0,
+pl:q209217,Great Zimbabwe,site,,,"[30.933, -20.27]",0,0,0,
+pl:q482485,Gyeongbokgung,site,"[1395, None]",,"[126.9768, 37.5799]",12,12,0,Ming-1399-desktop-full-light
+pl:q5843680,Halicarnassus,site,"[-1100, None]",,"[27.4242, 37.0378]",9,15,0,Aegean-1399-desktop-full-light
+pl:q1246866,Heptastadion,site,,,"[29.885, 31.1994]",0,0,0,
+pl:q178813,Herculaneum,site,"[-550, 79]",,"[14.3475, 40.8061]",0,0,0,
+pl:q4895226,Hispellum,site,,,"[12.67, 42.9917]",0,0,0,
+pl:q261932,Hōryū-ji,site,,,"[135.7342, 34.6144]",0,0,0,
+pl:q11532469,Itazuke Site,site,,,"[130.4528, 33.5655]",0,0,0,
+pl:q630974,Kerameikos,site,,,"[23.7186, 37.9783]",0,0,21,Europe-1399-desktop-full-light
+pl:q173527,Knossos,site,"[-7000, None]",,"[25.1632, 35.298]",0,18,0,Europe-1399-desktop-full-light
+pl:q930376,Kremlin Senate,site,,,"[37.6186, 55.7532]",0,0,0,
+pl:q672056,Kōtoku-in,site,,,"[139.5357, 35.3169]",0,0,0,
+pl:q740691,Layer Pyramid,site,,,"[31.1611, 29.9328]",0,0,0,
+pl:q634655,Lefkandi,site,"[-2100, None]",,"[23.6728, 38.4132]",0,21,0,Europe-1399-desktop-full-light
+pl:q927198,Londinium,site,"[50, None]",,"[-0.0885, 51.5142]",0,0,33,Europe-1399-desktop-full-light
+pl:q474665,Longfellow House–Washington's Headquarters National Historic Site,site,,,"[-71.1264, 42.3767]",0,0,0,
+pl:q19675,Louvre,site,,,"[2.3358, 48.8611]",0,0,0,
+pl:q1232473,Ludus Magnus,site,"[81, None]",,"[12.495, 41.89]",0,0,12,Europe-1399-desktop-full-light
+pl:q665,Lugdunum,site,"[-43, None]",,"[4.8194, 45.7597]",22,34,0,Iberia-1399-desktop-full-light
+pl:q270273,Lutetia,site,"[-330, None]",,"[2.3475, 48.8547]",0,30,0,Europe-1399-desktop-full-light
+pl:q1160195,Mantinea,site,"[-750, None]",,"[22.3919, 37.6166]",0,18,0,Europe-1399-desktop-full-light
+pl:q1031547,Marine Corps Air Station Futenma,site,"[1945, None]",,"[127.7481, 26.2708]",0,0,0,
+pl:q729978,Mediolanum,site,,,"[9.1853, 45.4629]",23,32,0,Iberia-1399-desktop-full-light
+pl:q23069794,Menelaion,site,,,"[22.4535, 37.0658]",0,18,0,Europe-1399-desktop-full-light
+pl:q17051264,Mevania,site,"[-330, None]",,"[12.6094, 42.9403]",7,25,0,Milan-1399-desktop-full-light
+pl:q571790,Mogontiacum,site,,,"[8.2711, 50]",24,33,0,Britain-1399-desktop-full-light
+pl:q280444,Monks Mound,site,,,"[-90.062, 38.6607]",0,0,0,
+pl:q1052803,Nagaoka-kyō,site,,,"[135.7032, 34.9432]",0,0,0,
+pl:q382500,Nevsky Prospect,site,,,"[30.315, 59.9367]",0,0,0,
+pl:q223308,New Amsterdam,site,"[1624, None]",,"[-74.0124, 40.7037]",0,0,0,
+pl:q339503,Newgrange,site,"[-3200, None]",,"[-6.4756, 53.6947]",21,24,0,Europe-1399-desktop-full-light
+pl:q7101665,Orestias,site,"[-1750, None]",,"[26.5667, 41.6667]",0,15,0,Europe-1399-desktop-full-light
+pl:q2307647,Palace of Facets,site,,,"[37.6167, 55.7503]",0,0,0,
+pl:q2031943,Palazzo della Cancelleria,site,,,"[12.4715, 41.8967]",0,0,12,Europe-1399-desktop-full-light
+pl:q99309,"Pantheon, Rome",site,,,"[12.4769, 41.8986]",0,0,12,Europe-1399-desktop-full-light
+pl:q1130478,Perusia,site,"[-750, None]",,"[12.3906, 43.1117]",0,29,0,Europe-1399-desktop-full-light
+pl:q4359567,Peryn,site,,,"[31.2736, 58.4728]",3,12,0,Europe-1399-desktop-full-light
+pl:q742538,Plataea,site,"[-750, None]",,"[23.2739, 38.2214]",0,21,0,Europe-1399-desktop-full-light
+pl:q2372311,Pompeion,site,,,"[23.7188, 37.9782]",0,0,0,
+pl:q45957,Red Fort,site,"[1648, None]",,"[77.2403, 28.6558]",0,0,0,
+pl:q3429952,Rhegion,site,"[-723, None]",,"[15.6439, 38.1093]",9,15,0,Naples-1399-desktop-full-light
+pl:q180212,Roman Forum,site,,,"[12.4852, 41.8922]",0,0,12,Europe-1399-desktop-full-light
+pl:q788556,Ryurikovo Gorodishche,site,,,"[31.2979, 58.4942]",0,0,0,
+pl:q521646,Serapeum of Alexandria,site,,,"[29.8969, 31.1819]",3,6,0,Iran-1399-desktop-full-light
+pl:q907052,Shuri Castle,site,,,"[127.7195, 26.217]",6,6,0,Okinawa-1399-desktop-full-light
+pl:q1334331,Sijilmasa,site,"[757, 1393]",,"[-4.28, 31.28]",0,0,0,
+pl:q107557833,Sinope,site,"[-1750, None]",,"[35.143, 42.025]",21,21,0,Europe-1399-desktop-full-light
+pl:q5690,Sparta,site,"[-910, None]",,"[22.4236, 37.0819]",0,18,0,Europe-1399-desktop-full-light
+pl:q2416732,Spasskaya Tower,site,,,"[37.6214, 55.7525]",0,0,0,
+pl:q3495342,"St Mary's Hospital, London",site,,,"[-0.1731, 51.5172]",0,0,0,
+pl:q3388829,State Street (Boston),site,,,"[-71.0569, 42.3589]",0,0,0,
+pl:q645234,Tegea,site,"[-750, None]",,"[22.4285, 37.4644]",0,18,0,Europe-1399-desktop-full-light
+pl:q7697545,Tell es-Sakan,site,"[-4000, None]",,"[34.4047, 31.4758]",0,6,0,Iran-1399-desktop-full-light
+pl:q2654754,"Temple of Artemis, Corfu",site,,,"[19.9183, 39.6072]",0,0,0,
+pl:q380530,Temple of Castor and Pollux,site,"[-484, None]",,"[12.4856, 41.8917]",0,0,12,Europe-1399-desktop-full-light
+pl:q2288275,Temple of Isis and Serapis,site,,,"[12.4791, 41.8972]",0,0,0,
+pl:q11225429,Thebes,site,"[-2100, None]",,"[23.3174, 38.3192]",0,21,0,Europe-1399-desktop-full-light
+pl:q83973,Tiananmen,site,"[1420, None]",,"[116.3912, 39.9074]",0,0,0,
+pl:q192784,Trajan's Column,site,"[113, None]",,"[12.4842, 41.8958]",0,0,12,Europe-1399-desktop-full-light
+pl:q211295,Trajan's Forum,site,"[112, None]",,"[12.4859, 41.8954]",0,0,12,Europe-1399-desktop-full-light
+pl:q2019115,Tyras,site,,,"[30.3505, 46.2009]",0,0,0,
+pl:q677935,Veii,site,,,"[12.4014, 42.0239]",0,0,12,Europe-1399-desktop-full-light
+pl:q1033157,Jabal al-Nour,mountain,,,"[39.8614, 21.4581]",0,0,0,
+pl:q697119,Kahlenberg,mountain,,,"[16.3333, 48.2761]",10,25,0,Channel-1399-desktop-full-light
+pl:q3321879,Mount Juktas,mountain,,,"[25.1441, 35.2399]",0,0,0,
+pl:q202487,Areopagus,hill,,,"[23.7236, 37.9722]",0,0,21,Europe-1399-desktop-full-light
+pl:q194103,Aventine Hill,hill,,,"[12.4833, 41.8833]",0,0,12,Europe-1399-desktop-full-light
+pl:q216104,Caelian Hill,hill,,,"[12.495, 41.8836]",0,0,0,
+pl:q34925,Capitoline Hill,hill,,,"[12.4831, 41.8933]",0,0,12,Europe-1399-desktop-full-light
+pl:q211233,Esquiline Hill,hill,,,"[12.4967, 41.8956]",0,0,0,
+pl:q303001,Janiculum,hill,,,"[12.4611, 41.8917]",0,0,0,
+pl:q1611219,Munichia,hill,,,"[23.6559, 37.9407]",0,0,21,Europe-1399-desktop-full-light
+pl:q200642,Palatine Hill,hill,,,"[12.4869, 41.8883]",0,0,12,Europe-1399-desktop-full-light
+pl:q550215,Pincian Hill,hill,,,"[12.4797, 41.9118]",0,0,12,Europe-1399-desktop-full-light
+pl:q207896,Quirinal Hill,hill,,,"[12.4883, 41.9011]",0,0,0,
+pl:q1053000,Vatican Hill,hill,,,"[12.4503, 41.9036]",0,19,0,Europe-1399-desktop-full-light
+pl:q216085,Viminal Hill,hill,,,"[12.4942, 41.8992]",0,0,0,
+city:1159151595,Beijing,capital,,"[[1399, 1401, 'Beiping', 'Q956']]","[116.386, 39.931]",0,0,0,
+city:1159151603,Cairo,capital,"[969, None]",,"[31.248, 30.052]",0,0,0,
+city:1159151583,Cape Town,capital,,,"[18.433, -33.918]",0,0,0,
+city:1159151599,Jakarta,capital,"[1527, None]","[[1527, 1618, 'Jayakarta', 'Q3630'], [1619, 1941, 'Batavia', 'Q1199713']]","[106.827, -6.172]",0,0,0,
+city:1159151577,London,capital,"[47, None]",,"[-0.119, 51.502]",0,0,0,
+city:1159151587,Mexico City,capital,"[1325, None]",,"[-99.133, 19.444]",0,0,0,
+city:1159151585,Moscow,capital,"[1147, None]",,"[37.614, 55.754]",0,0,0,
+city:1159151613,Paris,capital,"[-400, None]",,"[2.331, 48.869]",0,0,0,
+city:1159151593,Rome,capital,"[-753, None]",,"[12.481, 41.898]",0,0,0,
+city:1159151615,Santiago,capital,,,"[-70.669, -33.448]",0,0,0,
+city:1159151627,Singapore,capital,,,"[103.854, 1.295]",0,0,0,
+city:1159151609,Tokyo,capital,,"[[1590, 1867, 'Edo', 'Q215646']]","[139.749, 35.687]",0,0,0,
+city:1159151519,Amsterdam,capital,"[1300, None]",,"[4.915, 52.352]",0,0,0,
+city:1159151545,Athens,capital,,,"[23.731, 37.985]",0,0,0,
+city:1159151547,Baghdad,capital,"[762, None]",,"[44.392, 33.341]",0,0,0,
+city:1159151529,Berlin,capital,"[1244, None]",,"[13.4, 52.524]",0,0,0,
+city:1159151559,Buenos Aires,capital,"[1580, None]",,"[-58.399, -34.601]",0,0,0,
+city:1159151561,Kabul,capital,"[1200, None]",,"[69.181, 34.519]",0,0,0,
+city:1159151495,Kyiv,capital,"[482, None]",,"[30.515, 50.435]",0,0,0,
+city:1159151511,Lima,capital,"[1535, None]",,"[-77.052, -12.046]",0,0,0,
+city:1159151503,Madrid,capital,"[871, None]",,"[-3.685, 40.402]",0,0,0,
+city:1159151525,Manila,capital,"[1571, None]",,"[120.98, 14.606]",0,0,0,
+city:1159151541,New Delhi,capital,"[1911, None]",,"[77.2, 28.6]",0,0,0,
+city:1159151523,Seoul,capital,"[1395, None]","[[1399, 1401, 'Hanseong', 'Q8684']]","[126.998, 37.568]",0,0,0,
+city:1159151507,Stockholm,capital,"[1187, None]",,"[18.095, 59.353]",0,0,0,
+city:1159151501,Tashkent,capital,,,"[69.293, 41.314]",0,0,0,
+city:1159151563,Vienna,capital,"[-200, None]",,"[16.365, 48.202]",0,0,0,
+city:1159151255,Ankara,capital,,,"[32.862, 39.929]",0,0,0,
+city:1159151465,Brussels,capital,"[966, None]",,"[4.331, 50.835]",0,0,0,
+city:1159151257,Budapest,capital,"[-30, None]",,"[19.081, 47.502]",0,0,0,
+city:1159151437,Copenhagen,capital,,,"[12.562, 55.681]",0,0,0,
+city:1159151269,Damascus,capital,"[-1600, None]",,"[36.298, 33.502]",0,0,0,
+city:1159151467,Dhaka,capital,,,"[90.407, 23.725]",0,0,0,
+city:1159151309,Dublin,capital,,,"[-6.251, 53.335]",0,0,0,
+city:1159151251,Hanoi,capital,,"[[1399, 1401, 'Đông Đô', 'Q1858'], [1592, 1789, 'Đông Kinh', 'Q1858']]","[105.848, 21.035]",0,0,0,
+city:1159151347,Havana,capital,"[1515, None]",,"[-82.366, 23.134]",0,0,0,
+city:1159151419,Helsinki,capital,,,"[24.932, 60.178]",0,0,0,
+city:1159151275,Khartoum,capital,,,"[32.532, 15.59]",0,0,0,
+city:1159151273,Lisbon,capital,"[-205, None]",,"[-9.147, 38.725]",0,0,0,
+city:1159151469,Luanda,capital,,,"[13.232, -8.836]",0,0,0,
+city:1159151281,Oslo,capital,,"[[1624, 1876, 'Christiania', 'Q585'], [1877, 1924, 'Kristiania', 'Q585']]","[10.748, 59.919]",0,0,0,
+city:1159151359,Prague,capital,"[701, None]",,"[14.464, 50.085]",0,0,0,
+city:1159151303,Pyongyang,capital,"[-1122, None]",,"[125.753, 39.021]",0,0,0,
+city:1159151259,Sanaa,capital,,,"[44.205, 15.357]",0,0,0,
+city:1159151401,Santo Domingo,capital,"[1496, None]",,"[-69.902, 18.472]",0,0,0,
+city:1159151415,Tripoli,capital,,,"[13.18, 32.893]",0,0,0,
+city:1159151299,Warsaw,capital,"[1313, None]",,"[20.998, 52.252]",0,0,0,
+city:1159151197,Apia,capital,,,"[-171.739, -13.842]",0,0,0,
+city:1159151123,Baku,capital,,,"[49.86, 40.397]",0,0,0,
+city:1159150945,Bamako,capital,,,"[-8.002, 12.652]",0,0,0,
+city:1159151083,Bandar Seri Begawan,capital,,,"[114.933, 4.883]",0,0,0,
+city:1159151079,Belgrade,capital,"[-300, None]",,"[20.466, 44.821]",0,0,0,
+city:1159150719,Colombo,capital,,,"[79.858, 6.932]",0,0,0,
+city:1159151203,Jerusalem,capital,"[-3300, None]",,"[35.207, 31.778]",0,0,0,
+city:1159150655,Kathmandu,capital,,,"[85.315, 27.719]",0,0,0,
+city:1159150855,Kingston,capital,"[1692, None]",,"[-76.767, 17.977]",0,0,0,
+city:1159151133,La Paz,capital,,,"[-68.152, -16.496]",0,0,0,
+city:1159151201,Malé,capital,,,"[73.5, 4.167]",0,0,0,
+city:1159151149,Minsk,capital,"[1067, None]",,"[27.565, 53.902]",0,0,0,
+city:1159151207,Nassau,capital,,,"[-77.35, 25.083]",0,0,0,
+city:1159151209,Nicosia,capital,,,"[33.367, 35.167]",0,0,0,
+city:1159151187,Nuku'alofa,capital,,,"[-175.221, -21.139]",0,0,0,
+city:1159151127,Phnom Penh,capital,,,"[104.915, 11.552]",0,0,0,
+city:1159151205,Praia,capital,,,"[-23.517, 14.917]",0,0,0,
+city:1159150847,Quito,capital,,,"[-78.502, -0.213]",0,0,0,
+city:1159150587,Reykjavík,capital,,,"[-21.95, 64.15]",0,0,0,
+city:1159150811,Riga,capital,"[1201, None]",,"[24.1, 56.95]",0,0,0,
+city:1159151177,Sarajevo,capital,"[1462, None]",,"[18.383, 43.85]",0,0,0,
+city:1159151147,Sofia,capital,,,"[23.315, 42.685]",0,0,0,
+city:1159151195,São Tomé,capital,,,"[6.733, 0.333]",0,0,0,
+city:1159150877,Tallinn,capital,,"[[1248, 1917, 'Reval', 'Q1770']]","[24.728, 59.434]",0,0,0,
+city:1159150961,Tbilisi,capital,,,"[44.789, 41.727]",0,0,0,
+city:1159150537,Tunis,capital,,,"[10.18, 36.803]",0,0,0,
+city:1159150781,Ulaanbaatar,capital,,,"[106.915, 47.919]",0,0,0,
+city:1159151199,Valletta,capital,,,"[14.515, 35.9]",0,0,0,
+city:1159150809,Vilnius,capital,"[1201, None]",,"[25.317, 54.683]",0,0,0,
+city:1159151119,Yerevan,capital,,,"[44.512, 40.183]",0,0,0,
+city:1159150875,Zagreb,capital,,,"[16, 45.8]",0,0,0,
+city:1159149737,Bern,capital,,,"[7.467, 46.917]",0,0,0,
+city:1159149463,Bratislava,capital,,,"[17.117, 48.15]",0,0,0,
+city:1159150339,Bridgetown,capital,"[1628, None]",,"[-59.617, 13.102]",0,0,0,
+city:1159149461,Ljubljana,capital,,,"[14.515, 46.055]",0,0,0,
+city:1159149511,Podgorica,capital,,,"[19.266, 42.466]",0,0,0,
+city:1159149757,Pristina,capital,,,"[21.166, 42.667]",0,0,0,
+city:1159150073,Skopje,capital,,,"[21.433, 42]",0,0,0,
+city:1159149089,Andorra la Vella,capital,,,"[1.516, 42.5]",0,0,0,
+city:1159146437,Luxembourg,capital,,,"[6.13, 49.612]",0,0,0,
+city:1159149077,Monaco,capital,,,"[7.407, 43.74]",0,0,0,
+city:1159127243,Vatican City,capital,,,"[12.453, 41.903]",0,0,0,
+city:1159151579,Istanbul,city,"[1453, None]","[[1453, 1929, 'Constantinople', 'Q406']]","[29.008, 41.107]",0,0,0,
+city:1159151617,Kolkata,city,,"[[1690, 2000, 'Calcutta', 'Q1348']]","[88.323, 22.497]",0,0,0,
+city:1159151611,Mumbai,city,"[1507, None]","[[1534, 1660, 'Bombaim', 'Q1156'], [1661, 1994, 'Bombay', 'Q1156']]","[72.855, 19.019]",0,0,0,
+city:1159151575,New York City,city,"[1624, None]",,"[-73.982, 40.752]",0,0,0,
+city:1159151619,Rio de Janeiro,city,"[1565, None]",,"[-43.227, -22.923]",0,0,0,
+city:1159151623,Sydney,city,,,"[151.183, -33.918]",0,0,0,
+city:1159151537,Osaka,city,"[401, None]",,"[135.458, 34.752]",0,0,0,
+city:1159151433,Ahmedabad,city,"[1411, None]",,"[72.578, 23.032]",0,0,0,
+city:1159151267,Aleppo,city,,,"[37.168, 36.232]",0,0,0,
+city:1159151349,Alexandria,city,"[-331, None]",,"[29.948, 31.202]",0,0,0,
+city:1159151261,Barcelona,city,,,"[2.181, 41.385]",0,0,0,
+city:1159151239,Boston,city,"[1630, None]",,"[-71.072, 42.332]",0,0,0,
+city:1159151473,Chattogram,city,,,"[91.798, 22.332]",0,0,0,
+city:1159151431,Chennai,city,,"[[1639, 1995, 'Madras', 'Q1352']]","[80.278, 13.092]",0,0,0,
+city:1159151405,Delhi,city,"[-510, None]",,"[77.228, 28.672]",0,0,0,
+city:1159151351,Frankfurt,city,"[1, None]",,"[8.675, 50.1]",0,0,0,
+city:1159151331,Guangzhou,city,,,"[113.323, 23.147]",0,0,0,
+city:1159151353,Hamburg,city,"[810, None]",,"[9.998, 53.552]",0,0,0,
+city:1159151387,Hangzhou,city,,,"[120.168, 30.252]",0,0,0,
+city:1159151407,Hyderabad,city,"[1591, None]",,"[78.478, 17.402]",0,0,0,
+city:1159151277,Jeddah,city,,,"[39.217, 21.519]",0,0,0,
+city:1159151379,Jinan,city,,,"[116.993, 36.677]",0,0,0,
+city:1159151297,Kano,city,,,"[8.518, 12.002]",0,0,0,
+city:1159151371,Kunming,city,,,"[102.678, 25.072]",0,0,0,
+city:1159151285,Lahore,city,"[901, None]",,"[74.348, 31.562]",0,0,0,
+city:1159151279,Mecca,city,"[-1200, None]",,"[39.818, 21.432]",0,0,0,
+city:1159151315,Milan,city,"[-600, None]",,"[9.203, 45.472]",0,0,0,
+city:1159151457,Montreal,city,,,"[-73.585, 45.502]",0,0,0,
+city:1159151357,Munich,city,"[1158, None]",,"[11.573, 48.132]",0,0,0,
+city:1159151385,Nanjing,city,"[-495, None]",,"[118.778, 32.052]",0,0,0,
+city:1159151313,Naples,city,"[-750, None]",,"[14.243, 40.842]",0,0,0,
+city:1159151243,Philadelphia,city,"[1682, None]",,"[-75.172, 40.002]",0,0,0,
+city:1159151295,Puebla City,city,,,"[-98.202, 19.052]",0,0,0,
+city:1159151461,Recife,city,,,"[-34.918, -8.074]",0,0,0,
+city:1159151291,Saint Petersburg,city,"[1703, None]",,"[30.314, 59.941]",0,0,0,
+city:1159151453,Salvador,city,,,"[-38.482, -12.968]",0,0,0,
+city:1159151435,Surat,city,,,"[72.838, 21.202]",0,0,0,
+city:1159151363,Xi'an,city,,,"[108.893, 34.277]",0,0,0,
+city:1159151271,Zurich,city,,,"[8.548, 47.382]",0,0,0,
+city:1159150595,Aden,city,,,"[45.009, 12.78]",0,0,0,
+city:1159150669,Fez,city,,,"[-5.002, 34.057]",0,0,0,
+city:1159150591,Glasgow,city,,,"[-4.253, 55.876]",0,0,0,
+city:1159150971,Isfahan,city,"[-1200, None]",,"[51.698, 32.702]",0,0,0,
+city:1159150705,Kazan,city,"[1005, None]",,"[49.124, 55.752]",0,0,0,
+city:1159150845,Lyon,city,,,"[4.828, 45.772]",0,0,0,
+city:1159150987,Madurai,city,"[-30, None]",,"[78.118, 9.922]",0,0,0,
+city:1159150843,Makassar,city,,,"[119.43, -5.138]",0,0,0,
+city:1159151005,Manaus,city,,,"[-60.002, -3.098]",0,0,0,
+city:1159150647,Multan,city,,,"[71.453, 30.202]",0,0,0,
+city:1159150695,Nizhny Novgorod,city,"[1221, None]",,"[43.998, 56.335]",0,0,0,
+city:1159150839,Palembang,city,,,"[104.748, -2.978]",0,0,0,
+city:1159151181,San Juan,city,,,"[-66.13, 18.44]",0,0,0,
+city:1159150601,Seville,city,,,"[-5.98, 37.405]",0,0,0,
+city:1159150973,Shiraz,city,,,"[52.568, 29.632]",0,0,0,
+city:1159149175,Agra,city,,,"[78.013, 27.172]",0,0,0,
+city:1159149161,Aurangabad,city,"[1610, None]",,"[75.318, 19.898]",0,0,0,
+city:1159149127,Benin City,city,,,"[5.618, 6.342]",0,0,0,
+city:1159149373,Bursa,city,"[-202, None]",,"[29.068, 40.202]",0,0,0,
+city:1159149599,Busan,city,,,"[129.008, 35.097]",0,0,0,
+city:1159149751,Florence,city,,,"[11.25, 43.78]",0,0,0,
+city:1159149927,Fukuoka,city,,,"[130.408, 33.597]",0,0,0,
+city:1159150009,Kochi,city,,,"[76.222, 10.017]",0,0,0,
+city:1159149967,Kyoto,city,"[794, None]",,"[135.748, 35.032]",0,0,0,
+city:1159150423,Mandalay,city,,,"[96.083, 21.972]",0,0,0,
+city:1159149443,Medina,city,"[-1000, None]",,"[39.578, 24.502]",0,0,0,
+city:1159150087,Mosul,city,,,"[43.143, 36.347]",0,0,0,
+city:1159149453,Omdurman,city,,,"[32.48, 15.617]",0,0,0,
+city:1159150001,Srinagar,city,,,"[74.813, 34.102]",0,0,0,
+city:1159150135,Tabriz,city,,,"[46.299, 38.088]",0,0,0,
+city:1159149371,İzmir,city,,,"[27.15, 38.438]",0,0,0,
+city:1159148451,Cologne,city,"[-30, None]",,"[6.948, 50.932]",0,0,0,
+city:1159146991,Datong,city,,,"[113.298, 40.082]",0,0,0,
+city:1159146947,Giza,city,"[-2670, None]",,"[31.19, 30.01]",0,0,0,
+city:1159147871,Homs,city,,,"[36.718, 34.732]",0,0,0,
+city:1159146429,Porto,city,,,"[-8.622, 41.152]",0,0,0,
+city:1159148975,Santos,city,,,"[-46.335, -23.952]",0,0,0,
+city:1159149109,Tainan,city,,,"[120.2, 23]",0,0,0,
+city:1159146875,Turin,city,,,"[7.668, 45.072]",0,0,0,
+city:1159147167,Yokohama,city,"[1442, None]",,"[139.602, 35.431]",0,0,0,
+city:1159140855,Baoding,city,,,"[115.478, 38.872]",0,0,0,
+city:1159139809,Bekasi,city,,,"[106.972, -6.217]",0,0,0,
+city:1159142843,Howrah,city,,,"[88.33, 22.58]",0,0,0,
+city:1159137967,Quezon City,city,,,"[121.03, 14.65]",0,0,0,
+city:1159129381,Ciudad Nezahualcóyotl,city,,,"[-99.03, 19.41]",0,0,0,
+city:1159131309,Niterói,city,,,"[-43.1, -22.9]",0,0,0,
+city:1159150643,Bergen,town,,,"[5.325, 60.391]",0,0,0,
+city:1159150611,Cuzco,town,"[1201, None]",,"[-71.972, -13.525]",0,0,0,
+city:1159150963,Gondar,town,,,"[37.46, 12.61]",0,0,0,
+city:1159151125,Kandahar,town,"[-540, None]",,"[65.695, 31.61]",0,0,0,
+city:1159150879,Lhasa,town,"[633, None]",,"[91.1, 29.645]",0,0,0,
+city:1159150675,Marrakesh,town,,,"[-8.002, 31.632]",0,0,0,
+city:1159150829,Mombasa,town,,,"[39.688, -4.038]",0,0,0,
+city:1159150805,Palermo,town,,,"[13.348, 38.127]",0,0,0,
+city:1159151065,Quebec City,town,"[1608, None]",,"[-71.246, 46.84]",0,0,0,
+city:1159150569,Samarkand,town,"[-900, None]",,"[66.945, 39.67]",0,0,0,
+city:1159150561,Sevastopol,town,"[1783, None]",,"[33.465, 44.6]",0,0,0,
+city:1159151071,St. John's,town,"[1497, None]",,"[-52.681, 47.585]",0,0,0,
+city:1159150955,Thessaloniki,town,"[-315, None]",,"[22.883, 40.698]",0,0,0,
+city:1159150615,Trujillo,town,,,"[-79.02, -8.12]",0,0,0,
+city:1159150791,Valencia,town,,,"[-0.402, 39.487]",0,0,0,
+city:1159150789,Zanzibar City,town,,,"[39.2, -6.16]",0,0,0,
+city:1159149347,Andijan,town,,,"[72.34, 40.79]",0,0,0,
+city:1159149417,Arequipa,town,,,"[-71.532, -16.418]",0,0,0,
+city:1159149569,Astrakhan,town,,,"[48.055, 46.349]",0,0,0,
+city:1159150129,Bandar Abbas,town,,,"[56.272, 27.204]",0,0,0,
+city:1159149369,Belfast,town,,,"[-5.96, 54.6]",0,0,0,
+city:1159150035,Bordeaux,town,,,"[-0.597, 44.852]",0,0,0,
+city:1159149531,Bryansk,town,,,"[34.43, 53.26]",0,0,0,
+city:1159149337,Bukhara,town,,,"[64.43, 39.78]",0,0,0,
+city:1159149407,Chiang Mai,town,,,"[98.98, 18.8]",0,0,0,
+city:1159149871,Dresden,town,"[1206, None]",,"[13.75, 51.05]",0,0,0,
+city:1159150043,Gao,town,,,"[-0.05, 16.267]",0,0,0,
+city:1159150445,Gaza City,town,"[-1600, None]",,"[34.445, 31.53]",0,0,0,
+city:1159149707,Gdańsk,town,"[997, None]",,"[18.64, 54.36]",0,0,0,
+city:1159150319,Herat,town,,,"[62.17, 34.33]",0,0,0,
+city:1159149403,Iași,town,,,"[27.575, 47.168]",0,0,0,
+city:1159149527,Kaliningrad,town,"[1255, None]","[[1255, 1945, 'Königsberg', 'Q1829']]","[20.497, 54.7]",0,0,0,
+city:1159149589,Kandy,town,,,"[80.67, 7.28]",0,0,0,
+city:1159149379,Konya,town,,,"[32.473, 37.877]",0,0,0,
+city:1159149709,Kraków,town,,,"[19.958, 50.062]",0,0,0,
+city:1159150439,Las Palmas de Gran Canaria,town,,,"[-15.43, 28.1]",0,0,0,
+city:1159149691,Maiduguri,town,,,"[13.158, 11.852]",0,0,0,
+city:1159150327,Malanje,town,,,"[16.34, -9.54]",0,0,0,
+city:1159149931,Naha,town,,,"[127.673, 26.207]",0,0,0,
+city:1159149687,Oaxaca de Juárez,town,,,"[-96.67, 17.083]",0,0,0,
+city:1159149325,Odessa,town,"[1401, None]",,"[30.708, 46.492]",0,0,0,
+city:1159149529,Pskov,town,"[903, None]",,"[28.33, 57.83]",0,0,0,
+city:1159149553,Ryazan,town,"[1095, None]",,"[39.72, 54.62]",0,0,0,
+city:1159150325,Siem Reap,town,,,"[103.85, 13.367]",0,0,0,
+city:1159149533,Smolensk,town,"[863, None]",,"[32.047, 54.783]",0,0,0,
+city:1159149539,Tver,town,"[1135, None]",,"[35.89, 56.86]",0,0,0,
+city:1159149581,Tyumen,town,"[1375, None]",,"[65.53, 57.14]",0,0,0,
+city:1159150277,Venice,town,"[421, None]",,"[12.335, 45.439]",0,0,0,
+city:1159150123,Yazd,town,,,"[54.37, 31.92]",0,0,0,
+city:1159147717,Antalya,town,,,"[30.698, 36.892]",0,0,0,
+city:1159147705,Antwerp,town,,,"[4.413, 51.222]",0,0,0,
+city:1159146413,Ayacucho,town,"[1540, None]",,"[-74.22, -13.175]",0,0,0,
+city:1159147853,Bago,town,,,"[96.515, 17.32]",0,0,0,
+city:1159146951,Bremen,town,,,"[8.8, 53.08]",0,0,0,
+city:1159147919,Cajamarca,town,,,"[-78.53, -7.15]",0,0,0,
+city:1159146415,Callao,town,,,"[-77.135, -12.07]",0,0,0,
+city:1159146373,Cardiff,town,,,"[-3.225, 51.5]",0,0,0,
+city:1159147889,Cluj-Napoca,town,,,"[23.598, 46.788]",0,0,0,
+city:1159146869,Cork,town,,,"[-8.496, 51.899]",0,0,0,
+city:1159146905,Denpasar,town,,,"[115.22, -8.65]",0,0,0,
+city:1159146365,Edinburgh,town,,,"[-3.219, 55.948]",0,0,0,
+city:1159147945,Funchal,town,,,"[-16.88, 32.65]",0,0,0,
+city:1159148297,Genoa,town,,,"[8.93, 44.41]",0,0,0,
+city:1159146301,Gibraltar,town,,,"[-5.378, 36.132]",0,0,0,
+city:1159148633,Harar Jugol,town,,,"[42.15, 9.32]",0,0,0,
+city:1159148617,Heraklion,town,,,"[25.13, 35.325]",0,0,0,
+city:1159147549,Huế,town,,,"[107.58, 16.47]",0,0,0,
+city:1159146479,Johor Bahru,town,,,"[103.728, 1.482]",0,0,0,
+city:1159148319,Melaka City,town,,,"[102.246, 2.206]",0,0,0,
+city:1159147943,Melilla,town,,,"[-2.95, 35.3]",0,0,0,
+city:1159147957,Palma de Mallorca,town,,,"[2.654, 39.574]",0,0,0,
+city:1159146393,Pamplona,town,,,"[-1.65, 42.82]",0,0,0,
+city:1159147263,Patras,town,,,"[21.73, 38.23]",0,0,0,
+city:1159147547,Qui Nhơn,town,,,"[109.18, 13.78]",0,0,0,
+city:1159147219,Rennes,town,,,"[-1.67, 48.1]",0,0,0,
+city:1159149097,Santa Cruz de Tenerife,town,,,"[-16.25, 28.47]",0,0,0,
+city:1159147229,Strasbourg,town,"[-12, None]",,"[7.75, 48.58]",0,0,0,
+city:1159148573,Talca,town,,,"[-71.67, -35.455]",0,0,0,
+city:1159148063,Tangier,town,"[-500, None]",,"[-5.833, 35.747]",0,0,0,
+city:1159148453,Tartu,town,"[1030, None]",,"[26.71, 58.384]",0,0,0,
+city:1159147239,Temuco,town,,,"[-72.58, -38.73]",0,0,0,
+city:1159146377,Trabzon,town,,,"[39.72, 40.98]",0,0,0,
+city:1159147279,Turku,town,,,"[22.255, 60.454]",0,0,0,
+city:1159147535,Urgench,town,,,"[60.64, 41.56]",0,0,0,
+city:1159147867,Valladolid,town,,,"[-4.75, 41.65]",0,0,0,
+city:1159146503,Veliky Novgorod,town,"[859, None]",,"[31.33, 58.5]",0,0,0,
+city:1159148251,Zaragoza,town,,,"[-0.89, 41.65]",0,0,0,
+city:1159136519,Alor Setar,town,,,"[100.373, 6.113]",0,0,0,
+city:1159139505,Bari,town,,,"[16.873, 41.114]",0,0,0,
+city:1159135709,Basel,town,"[374, None]",,"[7.59, 47.58]",0,0,0,
+city:1159139461,Bologna,town,,,"[11.34, 44.5]",0,0,0,
+city:1159140661,Brno,town,,,"[16.61, 49.2]",0,0,0,
+city:1159144553,Bruges,town,,,"[3.23, 51.22]",0,0,0,
+city:1159139469,Cagliari,town,,,"[9.104, 39.222]",0,0,0,
+city:1159141645,Cape Coast,town,,,"[-1.25, 5.11]",0,0,0,
+city:1159142001,Dijon,town,,,"[5.03, 47.33]",0,0,0,
+city:1159135229,Diyarbakır,town,,,"[40.23, 37.92]",0,0,0,
+city:1159144543,Durrës,town,"[-627, None]",,"[19.448, 41.318]",0,0,0,
+city:1159135139,Edirne,town,,,"[26.57, 41.67]",0,0,0,
+city:1159135219,Erzincan,town,,,"[39.493, 39.753]",0,0,0,
+city:1159144617,Ghazni,town,,,"[68.418, 33.563]",0,0,0,
+city:1159145083,Graz,town,,,"[15.41, 47.078]",0,0,0,
+city:1159133901,Hama,town,,,"[36.73, 35.15]",0,0,0,
+city:1159145105,Innsbruck,town,,,"[11.41, 47.28]",0,0,0,
+city:1159135293,Jeju,town,,,"[126.522, 33.51]",0,0,0,
+city:1159135337,Karaman,town,,,"[33.215, 37.182]",0,0,0,
+city:1159136375,Kaunas,town,"[1361, None]",,"[23.88, 54.95]",0,0,0,
+city:1159139147,Luang Prabang,town,,,"[102.142, 19.885]",0,0,0,
+city:1159135175,Malatya,town,,,"[38.3, 38.37]",0,0,0,
+city:1159135165,Manisa,town,,,"[27.44, 38.63]",0,0,0,
+city:1159142061,Nancy,town,,,"[6.2, 48.684]",0,0,0,
+city:1159141951,Nantes,town,,,"[-1.59, 47.21]",0,0,0,
+city:1159142017,Orléans,town,,,"[1.9, 47.9]",0,0,0,
+city:1159139559,Perugia,town,,,"[12.39, 43.11]",0,0,0,
+city:1159134611,Phan Rang–Tháp Chàm,town,,,"[108.983, 11.567]",0,0,0,
+city:1159134449,Phra Nakhon Si Ayutthaya,town,,,"[100.568, 14.359]",0,0,0,
+city:1159134245,Poltava,town,"[1174, None]",,"[34.57, 49.574]",0,0,0,
+city:1159144841,Potosí,town,"[1545, None]",,"[-65.75, -19.57]",0,0,0,
+city:1159135909,Puno,town,,,"[-70.033, -15.833]",0,0,0,
+city:1159142025,Rouen,town,,,"[1.08, 49.43]",0,0,0,
+city:1159144547,Shkodër,town,,,"[19.519, 42.068]",0,0,0,
+city:1159134155,Simferopol,town,,,"[34.099, 44.949]",0,0,0,
+city:1159135205,Sivas,town,,,"[37.035, 39.745]",0,0,0,
+city:1159144921,Tlemcen,town,,,"[-1.32, 34.89]",0,0,0,
+city:1159140563,Wiesbaden,town,,,"[8.25, 50.08]",0,0,0,
+city:1159139051,Wrocław,town,"[901, None]",,"[17.03, 51.11]",0,0,0,
+city:1159127383,Aydın,town,,,"[27.85, 37.85]",0,0,0,
+city:1159130531,Besançon,town,,,"[6.03, 47.23]",0,0,0,
+city:1159130517,Clermont-Ferrand,town,,,"[3.08, 45.78]",0,0,0,
+city:1159132155,Ghent,town,,,"[3.7, 51.03]",0,0,0,
+city:1159129631,Kaesong,town,,,"[126.564, 37.964]",0,0,0,
+city:1159127413,Kütahya,town,,,"[29.93, 39.42]",0,0,0,
+city:1159130407,La Vega,town,,,"[-70.517, 19.217]",0,0,0,
+city:1159132333,Liège,town,,,"[5.58, 50.63]",0,0,0,
+city:1159127833,Suceava,town,,,"[26.259, 47.638]",0,0,0,
+city:1159129331,Tlaxcala,town,,,"[-98.23, 19.32]",0,0,0,
+city:1159130353,Ōtsu,town,,,"[135.867, 35.006]",0,0,0,
+city:1159122449,Mainz,town,"[-12, None]",,"[8.273, 49.982]",0,0,0,
+city:1159115473,Pattani,town,,,"[101.25, 6.864]",0,0,0,
+city:1159116601,Trincomalee,town,,,"[81.233, 8.569]",0,0,0,

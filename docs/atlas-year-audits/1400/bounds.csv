@@ -1,0 +1,29 @@
+frame,year,id,name,years,ground,center_stack,mark,label,keyboard
+city-1159149325-1399,1399,city:1159149325,Odessa,"[1401, None]",,False,False,False,False
+city-1159149325-1400,1400,city:1159149325,Odessa,"[1401, None]",,False,False,False,False
+city-1159149325-1401,1401,city:1159149325,Odessa,"[1401, None]",,False,False,False,False
+city-1159151523-1394,1394,city:1159151523,Seoul,"[1395, None]",pol:goryeo,False,False,False,False
+city-1159151523-1395,1395,city:1159151523,Seoul,"[1395, None]",,False,False,False,False
+city-1159151523-1399,1399,city:1159151523,Seoul,"[1395, None]",,False,False,False,False
+city-1159151523-1400,1400,city:1159151523,Seoul,"[1395, None]",,False,False,False,False
+city-1159151523-1401,1401,city:1159151523,Seoul,"[1395, None]",,False,False,False,False
+pl-q1334331-1393,1393,pl:q1334331,Sijilmasa,"[757, 1393]",,False,True,True,True
+pl-q1334331-1394,1394,pl:q1334331,Sijilmasa,"[757, 1393]",,False,False,False,False
+pl-q1334331-1399,1399,pl:q1334331,Sijilmasa,"[757, 1393]",,False,False,False,False
+pl-q1334331-1400,1400,pl:q1334331,Sijilmasa,"[757, 1393]",,False,False,False,False
+pl-q1334331-1401,1401,pl:q1334331,Sijilmasa,"[757, 1393]",,False,False,False,False
+pl-q2591805-1392,1392,pl:q2591805,Kumemura,"[1393, None]",,False,False,False,False
+pl-q2591805-1393,1393,pl:q2591805,Kumemura,"[1393, None]",,False,True,True,True
+pl-q2591805-1399,1399,pl:q2591805,Kumemura,"[1393, None]",,False,True,True,True
+pl-q2591805-1400,1400,pl:q2591805,Kumemura,"[1393, None]",,False,True,True,True
+pl-q2591805-1401,1401,pl:q2591805,Kumemura,"[1393, None]",,False,True,True,True
+pl-q482485-1394,1394,pl:q482485,Gyeongbokgung,"[1395, None]",pol:goryeo,False,False,False,False
+pl-q482485-1395,1395,pl:q482485,Gyeongbokgung,"[1395, None]",,False,True,True,True
+pl-q482485-1399,1399,pl:q482485,Gyeongbokgung,"[1395, None]",,False,True,True,True
+pl-q482485-1400,1400,pl:q482485,Gyeongbokgung,"[1395, None]",,False,True,True,True
+pl-q482485-1401,1401,pl:q482485,Gyeongbokgung,"[1395, None]",,False,True,True,True
+pl-q80290-1399,1399,pl:q80290,Forbidden City,"[1406, None]",pol:ming,False,False,False,False
+pl-q80290-1400,1400,pl:q80290,Forbidden City,"[1406, None]",pol:ming,False,False,False,False
+pl-q80290-1401,1401,pl:q80290,Forbidden City,"[1406, None]",pol:ming,False,False,False,False
+pl-q80290-1405,1405,pl:q80290,Forbidden City,"[1406, None]",pol:ming,False,False,False,False
+pl-q80290-1406,1406,pl:q80290,Forbidden City,"[1406, None]",pol:ming,False,True,False,False

@@ -2,6 +2,38 @@
  "_about": "Dated display names of REGISTRY places (a gazetteer or places.js row, by id), the way polity-names.json dates a polity's: the Atlas shows `name` in the years from–to and the row's own name in every other (build-polity-names.js merges this file into atlas/data/polity-names.js; the label layout, the place card and the search read it). Nothing is typed from memory: `evidence` names the Wikidata items and the dates they carry, and build-polity-names.js refuses an entry whose id is not a registry row or whose years overlap another's.",
  "names": [
   {
+   "id": "city:1159151595",
+   "from": 1399,
+   "to": 1401,
+   "name": "Beiping",
+   "qid": "Q956",
+   "evidence": "History of Beijing, Ming dynasty. Beiping until renaming in 1403. Wikipedia revision History_of_Beijing 1393573036 ¶50–51."
+  },
+  {
+   "id": "city:1159151523",
+   "from": 1399,
+   "to": 1401,
+   "name": "Hanseong",
+   "qid": "Q8684",
+   "evidence": "Korean Wikipedia, Hanyang. Hanseong-bu from 1395. Wikipedia revision 한양 42907372 ¶10 and Seoul 1392973549 ¶19."
+  },
+  {
+   "id": "city:1159151251",
+   "from": 1399,
+   "to": 1401,
+   "name": "Đông Đô",
+   "qid": "Q1858",
+   "evidence": "History of Hanoi. After the 1397 transfer to Tây Đô. Wikipedia revision History_of_Hanoi 1392864738 ¶13."
+  },
+  {
+   "id": "pl:q233733",
+   "from": 1399,
+   "to": 1401,
+   "name": "Fernex",
+   "qid": "Q233733",
+   "evidence": "Ferney-Voltaire. Fourteenth-century Burgundian record before the later renaming. Wikipedia revision Ferney-Voltaire 1385481533 ¶2."
+  },
+  {
    "id": "lake:117",
    "from": -10000,
    "to": 1931,

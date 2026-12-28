@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":{"terms":1819,"points":1583,"countries":236,"windows":2880,"faces":463,"years":132},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"06990f1710a3a088","counts":{"terms":1819,"points":1583,"countries":236,"windows":2887,"faces":463,"years":139},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2047,6 +2047,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":
 "Baffin_Island":[-70,68,"coord",0,0,0],
 "Bagh_Caves":[74.806,22.323,"coord",0,0,0],
 "Baghdad":[44.392,33.341,"capital",0,0,0],
+"Bahmani_Kingdom":[77.744,18.604,"polity","pol:bahmani_sultanate",1399,8,72.653,16.101,81.704,21.822],
 "Bahr_Yussef":[30.811,27.559,"river",0,0,0],
 "Bahrain":[50.55,26.06,"country","adm0:bhr",0,40,50.39,25.58,50.8,26.28],
 "Baiae":[14.07,40.817,"city",0,0,0],
@@ -2640,6 +2641,8 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":
 "Gothic_architecture":[2.36,48.936,"coord",0,0,0],
 "Gournia":[25.793,35.109,"site",0,0,0],
 "Grand_Canyon":[-112.496,36.379,"region",0,0,0],
+"Grand_Duchy_of_Lithuania":[30.668,52.669,"polity","pol:grand_duchy_of_lithuania",1399,5.88,21.051,46.116,38.15,57.766],
+"Grand_Principality_of_Moscow":[41.459,58.215,"polity","pol:grand_principality_of_moscow",1399,8.9,33.357,54.749,47.813,60.911],
 "Grand_Teton":[-110.802,43.741,"mountain",0,0,0],
 "Grave_Circle_A":[22.756,37.731,"site",0,0,0],
 "Gravesend":[0.369,51.442,"town",0,0,0],
@@ -2906,6 +2909,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":
 "Japanese_Alps":[137.8,35.95,"coord",0,0,0],
 "Japanese_archipelago":[138,36,"island-group",0,0,0],
 "Jasenovac_concentration_camp":[16.828,45.294,"town",0,0,0],
+"Jaunpur_Sultanate":[82.437,26.573,"polity","pol:jaunpur_sultanate",1399,10.59,79.264,24.743,86.517,28.926],
 "Java":[110.004,-7.492,"coord",0,0,0],
 "Jebel_Barkal":[31.828,18.537,"coord",0,0,0],
 "Jeju_Island":[126.55,33.38,"island",0,0,0],
@@ -3515,6 +3519,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":
 "Munich":[11.573,48.132,"city",0,0,0],
 "Murmansk":[34.321,67.961,"admin1","adm1:rus:ru-mur",0,4.85,28.41,66.055,41.39,80.175],
 "Murmansk_Oblast":[34.321,67.961,"admin1","adm1:rus:ru-mur",0,4.85,28.41,66.055,41.39,80.175],
+"Muromachi_period":[138.569,36.984,"polity","pol:ashikaga_shogunate",1399,6.07,128.598,30.229,142.043,41.517],
 "Murray_River":[148.194,-36.796,"coord",0,0,0],
 "Muryangsujeon":[128.688,36.999,"coord",0,0,0],
 "Musashino,_Tokyo":[139.566,35.718,"coord",0,0,0],
@@ -3643,6 +3648,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":
 "Northern_Dvina":[42.579,63.036,"river",0,0,0],
 "Northern_Mariana_Islands":[145.73,15.19,"country","adm0:mnp",0,11.53,145.12,14.11,145.87,20.05],
 "Northern_Wei":[109.749,36.448,"polity","pol:northern_wei",476,2.9,93.09,32.3,122.687,41.782],
+"Northern_Yuan":[102.765,49.37,"polity","pol:northern_yuan",1399,2.48,84.589,40.874,126.133,55.979],
 "Northern_Zhou":[109.749,35.963,"polity","pol:northern_zhou",577,2.83,93.09,28.315,122.687,41.912],
 "Norway":[9.68,61.36,"country","adm0:nor",0,3.01,-9.12,57.99,33.64,80.77],
 "Nouakchott":[-15.975,18.086,"capital",0,0,0],
@@ -3861,6 +3867,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"6b2f00b5d991d007","counts":
 "Pseira":[25.861,35.19,"island",0,0,0],
 "Pskov":[28.33,57.83,"town",0,0,0],
 "Pskov_Oblast":[29.123,57.245,"admin1","adm1:rus:ru-psk",0,19.94,27.328,55.578,31.511,59.014],
+"Pskov_Republic":[28.374,57.943,"polity","pol:pskov_republic",1399,26.1,27.298,56.795,29.757,59.42],
 "Psychro_Cave":[25.445,35.163,"site",0,0,0],
 "Ptolemaic_Egypt":[53.883,34.58,"polity","pol:ptolemaic",-326,1.62,25.376,23.365,75.521,41.992],
 "Pueblo_peoples":[-105.546,36.439,"coord",0,0,0],

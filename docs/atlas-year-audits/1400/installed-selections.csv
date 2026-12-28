@@ -1,0 +1,206 @@
+frame,desired,name,tappable,ground,tap,selected,popup,visible_buttons,studied_flags
+full-alodia,pol:alodia,Alodia,True,pol:alodia,pol:alodia,pol:alodia,pol:alodia,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-ashikaga_shogunate,pol:ashikaga_shogunate,Ashikaga shogunate,True,pol:ashikaga_shogunate,pol:ashikaga_shogunate,pol:ashikaga_shogunate,pol:ashikaga_shogunate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-ava_kingdom,pol:ava_kingdom,Ava Kingdom,True,pol:ava_kingdom,pol:ava_kingdom,pol:ava_kingdom,pol:ava_kingdom,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-ayutthaya,pol:ayutthaya,Ayutthaya Kingdom,True,pol:ayutthaya,pol:ayutthaya,pol:ayutthaya,pol:ayutthaya,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-bahmani_sultanate,pol:bahmani_sultanate,Bahmani Sultanate,True,pol:bahmani_sultanate,pol:bahmani_sultanate,pol:bahmani_sultanate,pol:bahmani_sultanate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-bengal_sultanate,pol:bengal_sultanate,Bengal Sultanate,True,pol:bengal_sultanate,pol:bengal_sultanate,pol:bengal_sultanate,pol:bengal_sultanate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-brandenburg_electorate,pol:brandenburg_electorate,Margraviate of Brandenburg,True,pol:brandenburg_electorate,pol:brandenburg_electorate,pol:brandenburg_electorate,pol:brandenburg_electorate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-byzantium,pol:byzantium,Byzantine Empire,True,pol:byzantium,,pol:byzantium,pol:byzantium,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-champa,pol:champa,Champa,True,pol:champa,pol:champa,pol:champa,pol:champa,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-chimu,pol:chimu,Chimú,True,pol:chimu,pol:chimu,pol:chimu,pol:chimu,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-chuzan,pol:chuzan,Chūzan,True,pol:chuzan,,pol:chuzan,pol:chuzan,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-comtat_venaissin,pol:comtat_venaissin,Comtat Venaissin,True,pol:comtat_venaissin,pol:comtat_venaissin,pol:comtat_venaissin,pol:comtat_venaissin,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-county_of_urgell,pol:county_of_urgell,County of Urgell,True,pol:county_of_urgell,pol:county_of_urgell,pol:county_of_urgell,pol:county_of_urgell,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-crown_of_aragon,pol:crown_of_aragon,Crown of Aragon,True,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-crown_of_castile,pol:crown_of_castile,Crown of Castile,True,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-dai_viet,pol:dai_viet,Hồ dynasty,True,pol:dai_viet,pol:dai_viet,pol:dai_viet,pol:dai_viet,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-duchy_of_brittany,pol:duchy_of_brittany,Duchy of Brittany,True,pol:duchy_of_brittany,pol:duchy_of_brittany,pol:duchy_of_brittany,pol:duchy_of_brittany,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-electorate_of_saxony,pol:electorate_of_saxony,Electorate of Saxony,True,pol:electorate_of_saxony,pl:q6837,pol:electorate_of_saxony,pol:electorate_of_saxony,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-emirate_of_granada,pol:emirate_of_granada,Emirate of Granada,True,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-empire_of_trebizond,pol:empire_of_trebizond,Empire of Trebizond,True,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-england,pol:england,England,True,pol:england,pl:q2297905,pol:england,pol:england,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-english_pale,pol:english_pale,English Pale,True,pol:english_pale,pl:q339503,pol:english_pale,pol:english_pale,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-ethiopian_empire,pol:ethiopian_empire,Ethiopian Empire,True,pol:ethiopian_empire,pol:ethiopian_empire,pol:ethiopian_empire,pol:ethiopian_empire,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-florence,pol:florence,Florence,True,pol:florence,pol:florence,pol:florence,pol:florence,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-france,pol:france,France,True,pol:france,pol:france,pol:france,pol:france,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-genoa,pol:genoa,Genoa,True,pol:genoa,pol:genoa,pol:genoa,pol:genoa,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-georgia,pol:georgia,Kingdom of Georgia,True,pol:georgia,pol:georgia,pol:georgia,pol:georgia,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-golden_horde,pol:golden_horde,Golden Horde,True,pol:golden_horde,pol:golden_horde,pol:golden_horde,pol:golden_horde,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,True,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-grand_principality_of_moscow,pol:grand_principality_of_moscow,Grand Principality of Moscow,True,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-hafsid_ifriqiya,pol:hafsid_ifriqiya,Hafsid Ifriqiya,True,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-hanthawaddy_kingdom,pol:hanthawaddy_kingdom,Hanthawaddy Kingdom,True,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-hokuzan,pol:hokuzan,Hokuzan,True,pol:hokuzan,pol:hokuzan,pol:hokuzan,pol:hokuzan,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-hre_minor_states,pol:hre_minor_states,Holy Roman Empire Minor States,True,pol:hre_minor_states,pol:hre_minor_states,pol:hre_minor_states,pol:hre_minor_states,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-jaffna_kingdom,pol:jaffna_kingdom,Jaffna kingdom,True,pol:jaffna_kingdom,pol:jaffna_kingdom,pol:jaffna_kingdom,pol:jaffna_kingdom,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-jaunpur_sultanate,pol:jaunpur_sultanate,Jaunpur Sultanate,True,pol:jaunpur_sultanate,pol:jaunpur_sultanate,pol:jaunpur_sultanate,pol:jaunpur_sultanate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-joseon,pol:joseon,Joseon,True,pol:joseon,pol:joseon,pol:joseon,pol:joseon,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-judicate_of_arborea,pol:judicate_of_arborea,Judicate of Arborea,True,pol:judicate_of_arborea,pol:judicate_of_arborea,pol:judicate_of_arborea,pol:judicate_of_arborea,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kanem_bornu,pol:kanem_bornu,Bornu Empire,True,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kashmir_sultanate,pol:kashmir_sultanate,Kashmir Sultanate,True,pol:kashmir_sultanate,pol:kashmir_sultanate,pol:kashmir_sultanate,pol:kashmir_sultanate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-khmer,pol:khmer,Khmer Empire,True,pol:khmer,river:1159119517,pol:khmer,pol:khmer,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_bohemia,pol:kingdom_of_bohemia,Kingdom of Bohemia,True,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_cyprus,pol:kingdom_of_cyprus,Kingdom of Cyprus,True,pol:kingdom_of_cyprus,reg:1159103411,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_hungary,pol:kingdom_of_hungary,Kingdom of Hungary,True,pol:kingdom_of_hungary,pol:kingdom_of_hungary,pol:kingdom_of_hungary,pol:kingdom_of_hungary,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_naples,pol:kingdom_of_naples,Kingdom of Naples,True,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_navarre,pol:kingdom_of_navarre,Kingdom of Navarre,True,pol:kingdom_of_navarre,pol:kingdom_of_navarre,pol:kingdom_of_navarre,pol:kingdom_of_navarre,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_poland,pol:kingdom_of_poland,Kingdom of Poland,True,pol:kingdom_of_poland,pol:kingdom_of_poland,pol:kingdom_of_poland,pol:kingdom_of_poland,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_sicily,pol:kingdom_of_sicily,Kingdom of Sicily,True,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-kingdom_of_tlemcen,pol:kingdom_of_tlemcen,Kingdom of Tlemcen,True,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-lan_na,pol:lan_na,Lan Na,True,pol:lan_na,pol:lan_na,pol:lan_na,pol:lan_na,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-lan_xang,pol:lan_xang,Lan Xang,True,pol:lan_xang,pol:lan_xang,pol:lan_xang,pol:lan_xang,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-majapahit,pol:majapahit,Majapahit,True,pol:majapahit,pol:majapahit,pol:majapahit,pol:majapahit,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-makuria,pol:makuria,Makuria,True,pol:makuria,pol:makuria,pol:makuria,pol:makuria,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-mali,pol:mali,Mali Empire,True,pol:mali,pol:mali,pol:mali,pol:mali,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-margraviate_of_moravia,pol:margraviate_of_moravia,Margraviate of Moravia,True,pol:margraviate_of_moravia,pol:margraviate_of_moravia,pol:margraviate_of_moravia,pol:margraviate_of_moravia,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-marinid_sultanate,pol:marinid_sultanate,Marinid Sultanate,True,pol:marinid_sultanate,pol:marinid_sultanate,pol:marinid_sultanate,pol:marinid_sultanate,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-ming,pol:ming,Ming dynasty,True,pol:ming,river:1159124959,pol:ming,pol:ming,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-moghulistan,pol:moghulistan,Moghulistan,True,pol:moghulistan,pol:moghulistan,pol:moghulistan,pol:moghulistan,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-nanzan,pol:nanzan,Nanzan,True,pol:nanzan,,pol:nanzan,pol:nanzan,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-northern_yuan,pol:northern_yuan,Northern Yuan,True,pol:northern_yuan,pol:northern_yuan,pol:northern_yuan,pol:northern_yuan,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-novgorod,pol:novgorod,Novgorod Republic,True,pol:novgorod,pol:novgorod,pol:novgorod,pol:novgorod,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-old_swiss_confederacy,pol:old_swiss_confederacy,Old Swiss Confederacy,True,pol:old_swiss_confederacy,pol:old_swiss_confederacy,pol:old_swiss_confederacy,pol:old_swiss_confederacy,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-ottoman,pol:ottoman,Ottoman Empire,True,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-papal_states,pol:papal_states,Papal States,True,pol:papal_states,pol:papal_states,pol:papal_states,pol:papal_states,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-patriarchate_of_aquileia,pol:patriarchate_of_aquileia,Patriarchate of Aquileia,True,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-pisa,pol:pisa,Pisa,True,pol:pisa,pol:pisa,pol:pisa,pol:pisa,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-portugal_1800,pol:portugal_1800,Kingdom of Portugal,True,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-principality_of_moldavia,pol:principality_of_moldavia,Principality of Moldavia,True,pol:principality_of_moldavia,pol:principality_of_moldavia,pol:principality_of_moldavia,pol:principality_of_moldavia,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-principality_of_theodoro,pol:principality_of_theodoro,Principality of Theodoro,True,pol:principality_of_theodoro,pl:q638445,pol:principality_of_theodoro,pol:principality_of_theodoro,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-principality_of_tver,pol:principality_of_tver,Principality of Tver,True,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-pskov_republic,pol:pskov_republic,Pskov Republic,True,pol:pskov_republic,pol:pskov_republic,pol:pskov_republic,pol:pskov_republic,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-rasulid_yemen,pol:rasulid_yemen,Rasulid Yemen,True,pol:rasulid_yemen,pol:rasulid_yemen,pol:rasulid_yemen,pol:rasulid_yemen,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-republic_of_ragusa,pol:republic_of_ragusa,Republic of Ragusa,True,pol:republic_of_ragusa,pol:republic_of_ragusa,pol:republic_of_ragusa,pol:republic_of_ragusa,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-samma_sindh,pol:samma_sindh,Samma Sindh,True,pol:samma_sindh,pol:samma_sindh,pol:samma_sindh,pol:samma_sindh,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-savoy,pol:savoy,Savoy,True,pol:savoy,pol:savoy,pol:savoy,pol:savoy,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-scotland,pol:scotland,Kingdom of Scotland,True,pol:scotland,pol:scotland,pol:scotland,pol:scotland,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-sultanate_of_brunei,pol:sultanate_of_brunei,Sultanate of Brunei,True,pol:sultanate_of_brunei,pol:sultanate_of_brunei,pol:sultanate_of_brunei,pol:sultanate_of_brunei,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-sunda_kingdom,pol:sunda_kingdom,Sunda Kingdom,True,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-teutonic_state,pol:teutonic_state,State of the Teutonic Order,True,pol:teutonic_state,pol:teutonic_state,pol:teutonic_state,pol:teutonic_state,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-tocco_possessions,pol:tocco_possessions,Tocco possessions,True,pol:tocco_possessions,pol:tocco_possessions,pol:tocco_possessions,pol:tocco_possessions,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-venice,pol:venice,Venice,True,pol:venice,,pol:venice,pol:venice,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-vijayanagara,pol:vijayanagara,Vijayanagara Empire,True,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+full-vladimir_suzdal,pol:vladimir_suzdal,Principality of Vladimir-Suzdal,True,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,0,pol:ming|pol:england|pol:ireland_1800|pol:scotland|pol:delhi_sultanate|pol:byzantium|pol:mamluk_egypt|pol:malacca
+map-alodia,pol:alodia,Alodia,True,pol:alodia,pol:alodia,pol:alodia,pol:alodia,0,
+map-ashikaga_shogunate,pol:ashikaga_shogunate,Ashikaga shogunate,True,pol:ashikaga_shogunate,pol:ashikaga_shogunate,pol:ashikaga_shogunate,pol:ashikaga_shogunate,0,
+map-ava_kingdom,pol:ava_kingdom,Ava Kingdom,True,pol:ava_kingdom,pol:ava_kingdom,pol:ava_kingdom,pol:ava_kingdom,0,
+map-ayutthaya,pol:ayutthaya,Ayutthaya Kingdom,True,pol:ayutthaya,pol:ayutthaya,pol:ayutthaya,pol:ayutthaya,0,
+map-bahmani_sultanate,pol:bahmani_sultanate,Bahmani Sultanate,True,pol:bahmani_sultanate,pol:bahmani_sultanate,pol:bahmani_sultanate,pol:bahmani_sultanate,0,
+map-bengal_sultanate,pol:bengal_sultanate,Bengal Sultanate,True,pol:bengal_sultanate,pol:bengal_sultanate,pol:bengal_sultanate,pol:bengal_sultanate,0,
+map-brandenburg_electorate,pol:brandenburg_electorate,Margraviate of Brandenburg,True,pol:brandenburg_electorate,pol:brandenburg_electorate,pol:brandenburg_electorate,pol:brandenburg_electorate,0,
+map-byzantium,pol:byzantium,Byzantine Empire,True,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,0,
+map-champa,pol:champa,Champa,True,pol:champa,pol:champa,pol:champa,pol:champa,0,
+map-chimu,pol:chimu,Chimú,True,pol:chimu,pol:chimu,pol:chimu,pol:chimu,0,
+map-chuzan,pol:chuzan,Chūzan,True,pol:chuzan,pol:chuzan,pol:chuzan,pol:chuzan,0,
+map-comtat_venaissin,pol:comtat_venaissin,Comtat Venaissin,True,pol:comtat_venaissin,pol:comtat_venaissin,pol:comtat_venaissin,pol:comtat_venaissin,0,
+map-county_of_urgell,pol:county_of_urgell,County of Urgell,True,pol:county_of_urgell,pol:county_of_urgell,pol:county_of_urgell,pol:county_of_urgell,0,
+map-crown_of_aragon,pol:crown_of_aragon,Crown of Aragon,True,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,0,
+map-crown_of_castile,pol:crown_of_castile,Crown of Castile,True,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,0,
+map-dai_viet,pol:dai_viet,Hồ dynasty,True,pol:dai_viet,pol:dai_viet,pol:dai_viet,pol:dai_viet,0,
+map-delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,0,
+map-duchy_of_brittany,pol:duchy_of_brittany,Duchy of Brittany,True,pol:duchy_of_brittany,pol:duchy_of_brittany,pol:duchy_of_brittany,pol:duchy_of_brittany,0,
+map-electorate_of_saxony,pol:electorate_of_saxony,Electorate of Saxony,True,pol:electorate_of_saxony,pol:electorate_of_saxony,pol:electorate_of_saxony,pol:electorate_of_saxony,0,
+map-emirate_of_granada,pol:emirate_of_granada,Emirate of Granada,True,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,0,
+map-empire_of_trebizond,pol:empire_of_trebizond,Empire of Trebizond,True,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,0,
+map-england,pol:england,England,True,pol:england,pol:england,pol:england,pol:england,0,
+map-english_pale,pol:english_pale,English Pale,True,pol:english_pale,pol:english_pale,pol:english_pale,pol:english_pale,0,
+map-ethiopian_empire,pol:ethiopian_empire,Ethiopian Empire,True,pol:ethiopian_empire,pol:ethiopian_empire,pol:ethiopian_empire,pol:ethiopian_empire,0,
+map-florence,pol:florence,Florence,True,pol:florence,pol:florence,pol:florence,pol:florence,0,
+map-france,pol:france,France,True,pol:france,pol:france,pol:france,pol:france,0,
+map-genoa,pol:genoa,Genoa,True,pol:genoa,pol:genoa,pol:genoa,pol:genoa,0,
+map-georgia,pol:georgia,Kingdom of Georgia,True,pol:georgia,pol:georgia,pol:georgia,pol:georgia,0,
+map-golden_horde,pol:golden_horde,Golden Horde,True,pol:golden_horde,pol:golden_horde,pol:golden_horde,pol:golden_horde,0,
+map-grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,True,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,0,
+map-grand_principality_of_moscow,pol:grand_principality_of_moscow,Grand Principality of Moscow,True,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,0,
+map-hafsid_ifriqiya,pol:hafsid_ifriqiya,Hafsid Ifriqiya,True,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,0,
+map-hanthawaddy_kingdom,pol:hanthawaddy_kingdom,Hanthawaddy Kingdom,True,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,0,
+map-hokuzan,pol:hokuzan,Hokuzan,True,pol:hokuzan,pol:hokuzan,pol:hokuzan,pol:hokuzan,0,
+map-hre_minor_states,pol:hre_minor_states,Holy Roman Empire Minor States,True,pol:hre_minor_states,pol:hre_minor_states,pol:hre_minor_states,pol:hre_minor_states,0,
+map-jaffna_kingdom,pol:jaffna_kingdom,Jaffna kingdom,True,pol:jaffna_kingdom,pol:jaffna_kingdom,pol:jaffna_kingdom,pol:jaffna_kingdom,0,
+map-jaunpur_sultanate,pol:jaunpur_sultanate,Jaunpur Sultanate,True,pol:jaunpur_sultanate,pol:jaunpur_sultanate,pol:jaunpur_sultanate,pol:jaunpur_sultanate,0,
+map-joseon,pol:joseon,Joseon,True,pol:joseon,pol:joseon,pol:joseon,pol:joseon,0,
+map-judicate_of_arborea,pol:judicate_of_arborea,Judicate of Arborea,True,pol:judicate_of_arborea,pol:judicate_of_arborea,pol:judicate_of_arborea,pol:judicate_of_arborea,0,
+map-kanem_bornu,pol:kanem_bornu,Bornu Empire,True,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,0,
+map-kashmir_sultanate,pol:kashmir_sultanate,Kashmir Sultanate,True,pol:kashmir_sultanate,pol:kashmir_sultanate,pol:kashmir_sultanate,pol:kashmir_sultanate,0,
+map-khmer,pol:khmer,Khmer Empire,True,pol:khmer,river:1159119517,pol:khmer,pol:khmer,0,
+map-kingdom_of_bohemia,pol:kingdom_of_bohemia,Kingdom of Bohemia,True,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,0,
+map-kingdom_of_cyprus,pol:kingdom_of_cyprus,Kingdom of Cyprus,True,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,0,
+map-kingdom_of_hungary,pol:kingdom_of_hungary,Kingdom of Hungary,True,pol:kingdom_of_hungary,pol:kingdom_of_hungary,pol:kingdom_of_hungary,pol:kingdom_of_hungary,0,
+map-kingdom_of_naples,pol:kingdom_of_naples,Kingdom of Naples,True,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,0,
+map-kingdom_of_navarre,pol:kingdom_of_navarre,Kingdom of Navarre,True,pol:kingdom_of_navarre,pol:kingdom_of_navarre,pol:kingdom_of_navarre,pol:kingdom_of_navarre,0,
+map-kingdom_of_poland,pol:kingdom_of_poland,Kingdom of Poland,True,pol:kingdom_of_poland,pol:kingdom_of_poland,pol:kingdom_of_poland,pol:kingdom_of_poland,0,
+map-kingdom_of_sicily,pol:kingdom_of_sicily,Kingdom of Sicily,True,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,0,
+map-kingdom_of_tlemcen,pol:kingdom_of_tlemcen,Kingdom of Tlemcen,True,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,0,
+map-lan_na,pol:lan_na,Lan Na,True,pol:lan_na,pol:lan_na,pol:lan_na,pol:lan_na,0,
+map-lan_xang,pol:lan_xang,Lan Xang,True,pol:lan_xang,pol:lan_xang,pol:lan_xang,pol:lan_xang,0,
+map-majapahit,pol:majapahit,Majapahit,True,pol:majapahit,pol:majapahit,pol:majapahit,pol:majapahit,0,
+map-makuria,pol:makuria,Makuria,True,pol:makuria,pol:makuria,pol:makuria,pol:makuria,0,
+map-mali,pol:mali,Mali Empire,True,pol:mali,pol:mali,pol:mali,pol:mali,0,
+map-mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,0,
+map-margraviate_of_moravia,pol:margraviate_of_moravia,Margraviate of Moravia,True,pol:margraviate_of_moravia,pol:margraviate_of_moravia,pol:margraviate_of_moravia,pol:margraviate_of_moravia,0,
+map-marinid_sultanate,pol:marinid_sultanate,Marinid Sultanate,True,pol:marinid_sultanate,pol:marinid_sultanate,pol:marinid_sultanate,pol:marinid_sultanate,0,
+map-ming,pol:ming,Ming dynasty,True,pol:ming,river:1159124959,pol:ming,pol:ming,0,
+map-moghulistan,pol:moghulistan,Moghulistan,True,pol:moghulistan,pol:moghulistan,pol:moghulistan,pol:moghulistan,0,
+map-nanzan,pol:nanzan,Nanzan,True,pol:nanzan,pol:nanzan,pol:nanzan,pol:nanzan,0,
+map-northern_yuan,pol:northern_yuan,Northern Yuan,True,pol:northern_yuan,pol:northern_yuan,pol:northern_yuan,pol:northern_yuan,0,
+map-novgorod,pol:novgorod,Novgorod Republic,True,pol:novgorod,pol:novgorod,pol:novgorod,pol:novgorod,0,
+map-old_swiss_confederacy,pol:old_swiss_confederacy,Old Swiss Confederacy,True,pol:old_swiss_confederacy,pol:old_swiss_confederacy,pol:old_swiss_confederacy,pol:old_swiss_confederacy,0,
+map-ottoman,pol:ottoman,Ottoman Empire,True,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman,0,
+map-papal_states,pol:papal_states,Papal States,True,pol:papal_states,pol:papal_states,pol:papal_states,pol:papal_states,0,
+map-patriarchate_of_aquileia,pol:patriarchate_of_aquileia,Patriarchate of Aquileia,True,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,0,
+map-pisa,pol:pisa,Pisa,True,pol:pisa,pol:pisa,pol:pisa,pol:pisa,0,
+map-portugal_1800,pol:portugal_1800,Kingdom of Portugal,True,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,0,
+map-principality_of_moldavia,pol:principality_of_moldavia,Principality of Moldavia,True,pol:principality_of_moldavia,pol:principality_of_moldavia,pol:principality_of_moldavia,pol:principality_of_moldavia,0,
+map-principality_of_theodoro,pol:principality_of_theodoro,Principality of Theodoro,True,pol:principality_of_theodoro,pol:principality_of_theodoro,pol:principality_of_theodoro,pol:principality_of_theodoro,0,
+map-principality_of_tver,pol:principality_of_tver,Principality of Tver,True,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,0,
+map-pskov_republic,pol:pskov_republic,Pskov Republic,True,pol:pskov_republic,pol:pskov_republic,pol:pskov_republic,pol:pskov_republic,0,
+map-rasulid_yemen,pol:rasulid_yemen,Rasulid Yemen,True,pol:rasulid_yemen,pol:rasulid_yemen,pol:rasulid_yemen,pol:rasulid_yemen,0,
+map-republic_of_ragusa,pol:republic_of_ragusa,Republic of Ragusa,True,pol:republic_of_ragusa,pol:republic_of_ragusa,pol:republic_of_ragusa,pol:republic_of_ragusa,0,
+map-samma_sindh,pol:samma_sindh,Samma Sindh,True,pol:samma_sindh,pol:samma_sindh,pol:samma_sindh,pol:samma_sindh,0,
+map-savoy,pol:savoy,Savoy,True,pol:savoy,pol:savoy,pol:savoy,pol:savoy,0,
+map-scotland,pol:scotland,Kingdom of Scotland,True,pol:scotland,pol:scotland,pol:scotland,pol:scotland,0,
+map-sultanate_of_brunei,pol:sultanate_of_brunei,Sultanate of Brunei,True,pol:sultanate_of_brunei,pol:sultanate_of_brunei,pol:sultanate_of_brunei,pol:sultanate_of_brunei,0,
+map-sunda_kingdom,pol:sunda_kingdom,Sunda Kingdom,True,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,0,
+map-teutonic_state,pol:teutonic_state,State of the Teutonic Order,True,pol:teutonic_state,pol:teutonic_state,pol:teutonic_state,pol:teutonic_state,0,
+map-tocco_possessions,pol:tocco_possessions,Tocco possessions,True,pol:tocco_possessions,pol:tocco_possessions,pol:tocco_possessions,pol:tocco_possessions,0,
+map-venice,pol:venice,Venice,True,pol:venice,pol:venice,pol:venice,pol:venice,0,
+map-vijayanagara,pol:vijayanagara,Vijayanagara Empire,True,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,0,
+map-vladimir_suzdal,pol:vladimir_suzdal,Principality of Vladimir-Suzdal,True,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,0,
+personal-alodia,pol:alodia,Alodia,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-ava_kingdom,pol:ava_kingdom,Ava Kingdom,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-byzantium,pol:byzantium,Byzantine Empire,True,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-chimu,pol:chimu,Chimú,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-comtat_venaissin,pol:comtat_venaissin,Comtat Venaissin,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-county_of_urgell,pol:county_of_urgell,County of Urgell,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-duchy_of_brittany,pol:duchy_of_brittany,Duchy of Brittany,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-england,pol:england,England,True,pol:england,pol:england,pol:england,pol:england,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-english_pale,pol:english_pale,English Pale,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-ethiopian_empire,pol:ethiopian_empire,Ethiopian Empire,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-hafsid_ifriqiya,pol:hafsid_ifriqiya,Hafsid Ifriqiya,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-hanthawaddy_kingdom,pol:hanthawaddy_kingdom,Hanthawaddy Kingdom,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-jaffna_kingdom,pol:jaffna_kingdom,Jaffna kingdom,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-judicate_of_arborea,pol:judicate_of_arborea,Judicate of Arborea,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kashmir_sultanate,pol:kashmir_sultanate,Kashmir Sultanate,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kingdom_of_cyprus,pol:kingdom_of_cyprus,Kingdom of Cyprus,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kingdom_of_hungary,pol:kingdom_of_hungary,Kingdom of Hungary,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kingdom_of_naples,pol:kingdom_of_naples,Kingdom of Naples,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kingdom_of_navarre,pol:kingdom_of_navarre,Kingdom of Navarre,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kingdom_of_sicily,pol:kingdom_of_sicily,Kingdom of Sicily,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-kingdom_of_tlemcen,pol:kingdom_of_tlemcen,Kingdom of Tlemcen,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-lan_na,pol:lan_na,Lan Na,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-margraviate_of_moravia,pol:margraviate_of_moravia,Margraviate of Moravia,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-marinid_sultanate,pol:marinid_sultanate,Marinid Sultanate,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-ming,pol:ming,Ming dynasty,True,pol:ming,pol:ming,pol:ming,pol:ming,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-old_swiss_confederacy,pol:old_swiss_confederacy,Old Swiss Confederacy,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-patriarchate_of_aquileia,pol:patriarchate_of_aquileia,Patriarchate of Aquileia,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-principality_of_theodoro,pol:principality_of_theodoro,Principality of Theodoro,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-rasulid_yemen,pol:rasulid_yemen,Rasulid Yemen,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-republic_of_ragusa,pol:republic_of_ragusa,Republic of Ragusa,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-samma_sindh,pol:samma_sindh,Samma Sindh,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-sultanate_of_brunei,pol:sultanate_of_brunei,Sultanate of Brunei,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-sunda_kingdom,pol:sunda_kingdom,Sunda Kingdom,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming
+personal-tocco_possessions,pol:tocco_possessions,Tocco possessions,False,,,,,0,pol:england|pol:ireland_1800|pol:scotland|pol:byzantium|pol:mamluk_egypt|pol:delhi_sultanate|pol:malacca|pol:ming

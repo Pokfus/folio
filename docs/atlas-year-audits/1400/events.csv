@@ -1,0 +1,28 @@
+subject,passage,reported,style,Gregorian_if_Julian,card,first_tag,timeline,markers,assessment,expected_saltire,registered_saltire
+Epiphany Rising,"Epiphany_Rising 1,3",1400-01-06,"English Annunciation, feast target. Modern year supplied, locally still 1399",1400-01-14,–,,,,plot and suppression,0,0
+Proclamation at Glyndyfrdwy,Glyndŵr_rebellion 10–12,1400-09-16,English legal year,1400-09-25,–,,,,proclamation and subsequent raids,0,0
+Deposition and election,"Rupert,_King_of_the_Romans 3",1400-08-20,"Rhine, ballot following day = 30 Aug Gregorian",1400-08-29,–,,,,election,0,0
+Sivas,"Sivas 10, Battle_of_Aleppo_(1400) 2",1400,month unresolved here,,–,,,,"wh-240 Vedic namesake, fl-131 fd-131 later heraldry",0,0
+Aleppo,"Battle_of_Aleppo_(1400) 2,4",1400-10-30,"5 Rabi I AH803 approach, source synchronism 24 Oct disputed. Attack dated separately",1400-11-08,wh-599,person,"{'from': '1370', 'to': '1405-02'}",city:1159150569,person with regional locator,0,0
+Damascus,"Slane 93–95, arab 45–48",1400-12-24,printed day of Faraj entry. AH803 V 6 arithmetic = 1401-01-01. No town handover by cutoff,1401-01-02,wh-482,person,,city:1159150537,people and place,0,0
+Damascus,"Slane 93–95, arab 45–48",1400-12-24,printed day of Faraj entry. AH803 V 6 arithmetic = 1401-01-01. No town handover by cutoff,1401-01-02,wh-599,person,"{'from': '1370', 'to': '1405-02'}",city:1159150569,people and place,0,0
+Damascus,"Slane 93–95, arab 45–48",1400-12-24,printed day of Faraj entry. AH803 V 6 arithmetic = 1401-01-01. No town handover by cutoff,1401-01-02,wh-466,city,,city:1159151269,people and place,0,0
+Vorskla,Battle_of_the_Vorskla_River 1,1399-08-12,Rus’ year style uncertain,1399-08-20,ru-122,person,"{'from': '1380', 'to': '1395'}",city:1159149581,"people, ru-292 is Poltava",0,0
+Vorskla,Battle_of_the_Vorskla_River 1,1399-08-12,Rus’ year style uncertain,1399-08-20,ru-124,person,,,"people, ru-292 is Poltava",0,0
+Jingnan,"ming 12–18, Jingnan_campaign 19",1401-01-09,"Jianwen 2 XII yi-mao, Gregorian 18 Jan. Baigou in month IV",1401-01-18,cnh-509,war,"{'from': '1399', 'to': '1402'}",,"war, Dongchang bureau cnh-730 unrelated",0,0
+Ōei Rebellion,"japan 15,31, ouchi death table",1400-01-17,"Ōei 6 XII 21, paired Jan 17 calendar unspecified, could already be normalized",1400-01-25,–,,,,jp-270 ko-439 are 1419,0,0
+Second Strife and succession,"korea 1,20, jeong 15",1400-11-28,"Jeongjong 2 lunar XI 13 handover, paired Nov 28 may be normalized. Earlier fighting distinct",1400-12-07,ko-410,event,,,event and person,0,0
+Second Strife and succession,"korea 1,20, jeong 15",1400-11-28,"Jeongjong 2 lunar XI 13 handover, paired Nov 28 may be normalized. Earlier fighting distinct",1400-12-07,ko-411,person,,,event and person,0,0
+Trần to Hồ,"dai 144–45,150–52",1400 month III,"lunisolar, no exact day asserted. XII may run into 1401",,cnh-798,war,"{'from': '1406-11-19', 'to': '1407-06-17'}",pol:champa,later war,0,0
+Malacca foundation,"History_of_Malacca 9–10, ma 12–14",circa 1400,traditions and later recognition,,wh-565,state,,city:1159148319|pol:malacca,state,0,0
+Kosovo,Battle_of_Kosovo 4,1389-06-15,"local feast, avoid modern commemoration",1389-06-23,wh-687,state,,pol:ottoman,state,0,0
+Terek,Battle_of_the_Terek_River 2,1395-04-14,card already normalized,1395-04-22,ru-123,battle,{'at': '1395-04-22'},,dated battle with no joined site,0,0
+Nicopolis,Battle_of_Nicopolis 7,1396-09-25,reported day,1396-10-03,–,,,,Actium rm-387 gr-874 rejected,0,0
+Delhi sack,"Sack_of_Delhi_(1398) 1, Timur 36",1398-12-17,"battle anchor, plunder followed",1398-12-25,in-333,war,,,battle with city but no timeline,0,0
+Delhi sack,"Sack_of_Delhi_(1398) 1, Timur 36",1398-12-17,"battle anchor, plunder followed",1398-12-25,in-334,battle,,city:1159151405,battle with city but no timeline,0,0
+Delhi sack,"Sack_of_Delhi_(1398) 1, Timur 36",1398-12-17,"battle anchor, plunder followed",1398-12-25,wh-599,person,"{'from': '1370', 'to': '1405-02'}",city:1159150569,battle with city but no timeline,0,0
+Ankara,Battle_of_Ankara 1,1402-07-28,"reported date, variant days",1402-08-06,wh-599,person,"{'from': '1370', 'to': '1405-02'}",city:1159150569,person and state,0,0
+Ankara,Battle_of_Ankara 1,1402-07-28,"reported date, variant days",1402-08-06,wh-687,state,,pol:ottoman,person and state,0,0
+Shrewsbury,Battle_of_Shrewsbury 1,1403-07-21,English legal year,1403-07-30,–,,,,Darwin ps-038 wh-822,0,0
+Grunwald,Battle_of_Grunwald 3,1410-07-15,reported date,1410-07-24,ru-115,event,{'at': '1385-08-14'},,ru-533 1914,0,0
+Agincourt,Battle_of_Agincourt 1,1415-10-25,Crispin feast,1415-11-03,wh-518,event,"{'from': '1337', 'to': '1453'}",pol:england|pol:france,war in event tag,0,0

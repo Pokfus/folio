@@ -1300,6 +1300,9 @@ The timeline shelf is the page it was. Between the page head and the Newly added
 - **Also on your desk** (`.ld-also`): the other texts in progress, most recent first (four, then "and N
   more in progress, on the shelf below"), each a button that opens its text; under them the finished ones
   by title. With nothing else in progress and something finished the box is headed "Finished".
+  **Clear desk** hides all the other in-progress books on this device, including those beyond the first four.
+  It records their last-read timestamps in `S.settings.bookDeskHidden`. The current book, finished titles,
+  counts and `S.reading` stay intact. Reopening a book or syncing a new reading position puts it back.
 - **Four figures** (`.ld-figs`): texts on the shelf, with the original beside the English, traditions, of
   your books in progress. Four in a row from 760px, two by two on a phone.
 - The hero and the list stand side by side from 760px and one under the other below it. A reader who has

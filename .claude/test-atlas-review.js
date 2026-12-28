@@ -169,16 +169,23 @@ async function strokePixelsFarFromWater(page) {
       const el = document.querySelector(".atlas2"), row = el.querySelector(".atlas2-rail-row");
       const R = (e) => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top, r: r.right, b: r.bottom }; };
       const host = R(el), rowR = R(row);
-      const isPhone = el.classList.contains("atlas2-phone"), sels = isPhone ? [".atlas2-rail-track", ".atlas2-rail-year", ".atlas2-rail-play", ".atlas2-rail-more"] : [".atlas2-rail-prev", ".atlas2-rail-track", ".atlas2-rail-next", ".atlas2-rail-year", ".atlas2-rail-play", ".atlas2-rail-speed"];   // Oct 2026: on a phone the rail is one row and the arrows and speed are behind "more"
-      const ctrls = sels.map((s) => Object.assign({ sel: s }, R(el.querySelector(s))));
-      return { phone: el.classList.contains("atlas2-phone"), narrow: el.classList.contains("atlas2-narrow"), host, row: rowR, overflow: row.scrollWidth - row.clientWidth, lines: new Set(ctrls.map((c) => Math.round((c.y + c.b) / 20))).size, ctrls, year: el.querySelector(".atlas2-rail-year").value, railH: getComputedStyle(el).getPropertyValue("--atlas2-rail-h").trim() };
+      const sels = [".atlas2-rail-track", ".atlas2-rail-year", ".atlas2-rail-play", ".atlas2-rail-prev", ".atlas2-rail-speed", ".atlas2-rail-next"];
+      const ctrls = sels.map((sel) => {
+        const node = el.querySelector(sel), box = R(node);
+        const hit = document.elementFromPoint((box.x + box.r) / 2, (box.y + box.b) / 2);
+        return { sel, ...box, reachable: node.contains(hit) };
+      });
+      return { host, row: rowR, overflow: row.scrollWidth - row.clientWidth, ctrls, year: el.querySelector(".atlas2-rail-year").value };
     });
     const inside = (c, box) => c.x >= box.x - 1 && c.y >= box.y - 1 && c.r <= box.r + 1 && c.b <= box.b + 1;
     const tag = `${W} px, ${mobile ? "phone flag" : "no phone flag"}`;
     const m0 = await measure();
-    const bad0 = m0.ctrls.filter((c) => !inside(c, m0.row) || !inside(c, m0.host));
-    check(`${tag}: the rail takes ${m0.phone ? "one row (scrubber, year, play, more; the arrows and the speed behind \"more\")" : "two lines"} and no control leaves its row`, m0.narrow && m0.lines === (m0.phone ? 1 : 2) && bad0.length === 0 && m0.overflow <= 0, `phone ${m0.phone}, narrow ${m0.narrow}, lines ${m0.lines}, overflow ${m0.overflow}` + (bad0.length ? "; outside: " + bad0.map((c) => c.sel).join(" ") : ""));
-    check(`${tag}: the year box reads "1 CE"`, m0.year === "1 CE", JSON.stringify(m0.year));
+    const bad0 = m0.ctrls.filter((c) => !c.reachable || !inside(c, m0.row) || !inside(c, m0.host));
+    const [track, ...buttons] = m0.ctrls;
+    check(`${tag}: the slider spans the top row with the five controls in order below`,
+      bad0.length === 0 && m0.overflow <= 0 && track.r - track.x >= m0.row.r - m0.row.x - 28 &&
+      buttons.every((c, i) => c.y >= track.b && c.y === buttons[0].y && (!i || c.x >= buttons[i - 1].r)), JSON.stringify(m0.ctrls));
+    check(`${tag}: the year box uses the default BC / AD setting`, m0.year === "AD 1", JSON.stringify(m0.year));
     // NO TICKS (2026-10-18, decision c; until then task 0c of Phase 3a thinned the change-year ticks to the width): the track holds the pin
     // and the magnifier only — no canvas, no tick element, and no vertical ink along the track but the pin's own
     const tk = await C(page, () => {
@@ -203,7 +210,7 @@ async function strokePixelsFarFromWater(page) {
     await C(page, (y) => document.querySelector(".atlas2").__atlas2.setYear(y), 1);
     await C(page, () => document.querySelector(".atlas2").__atlas2.select("pol:rome")); await sleep(300);
     const m1 = await measure();
-    const bad1 = m1.ctrls.filter((c) => !inside(c, m1.row) || !inside(c, m1.host));
+    const bad1 = m1.ctrls.filter((c) => !c.reachable || !inside(c, m1.row) || !inside(c, m1.host));
     check(`${tag}: with Rome's card open the rail keeps its width and every control`, bad1.length === 0 && m1.overflow <= 0 && (m1.row.r - m1.row.x) >= (m0.row.r - m0.row.x) - 2, `row ${Math.round(m1.row.r - m1.row.x)} px (was ${Math.round(m0.row.r - m0.row.x)})` + (bad1.length ? "; outside: " + bad1.map((c) => c.sel).join(" ") : ""));
     errorsAll.push(...errors); await page.close(); await context.close();
   }
@@ -212,6 +219,7 @@ async function strokePixelsFarFromWater(page) {
   {
     const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     await context.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map: this suite reads the base map's names and faces with no cards seeded, and the Atlas opens on Personal by default since Oct 2026, where nothing undiscovered is drawn (decision a, 2026-10-18)
+    await context.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ cards: {}, settings: { era: "ce" } })));
     const { page, errors } = await open(context, "#map/12.5/41.9/5?y=1", false);
     const r = await C(page, () => { const c = document.querySelector(".atlas2").__atlas2; return { f: [1, -300, 2026, 0, 1066].map((y) => c.fmtYear(y)), p: ["1 CE", "300 BCE", "2026 CE", "1066 CE", "AD 1066", "1066"].map((t) => c.parseYear(t)), box: document.querySelector(".atlas2-rail-year").value, pin: document.querySelector(".atlas2-rail-pin").getAttribute("aria-valuetext") }; });
     check("fmtYear: 1 → \"1 CE\", −300 → \"300 BCE\", 2026 → \"2026 CE\", 0 → \"1 BCE\", 1066 → \"1066 CE\"", r.f.join("|") === "1 CE|300 BCE|2026 CE|1 BCE|1066 CE", r.f.join("|"));

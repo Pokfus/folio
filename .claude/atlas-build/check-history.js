@@ -497,7 +497,14 @@ function run() {
     const peipus = "pol:tsardom_russia|pol:polish_lithuanian_commonwealth|27.5,58.5";
     const lineKey = (ends) => ends.map((pt) => pt.join(",")).sort().join("/");
     const peipusLine = lineKey([[27.5395, 58.5245], [27.54, 58.52825]].map((pt) => pt.map((v) => Math.round(v / Q))));
+    // Atlas 1400 C3. At the end of the line shared by 6743 and 6798, the
+    // conflated Horde boundary doubles back 24,794 m (arc 50401 at install).
+    // Only this complete A-B-A sequence, once in the 1399–1401 set, is known.
+    const horde = "pol:golden_horde|self|35.9,48.9";
+    const hordeSpur = [[36.079, 48.91875], [35.807, 48.7865], [36.079, 48.91875]]
+      .map((pt) => pt.map((v) => Math.round(v / Q)));
     const KNOWN_ONE_SIDED = {
+      [horde]: "Golden Horde, 1399–1401. Both offsets land inside the face beside the Lithuanian junction.",
       [peipus]: "Lake Peipus, 1600–01. The Russian and Commonwealth edges separate just north of the shared arc.",
       "pol:macedon|self|73.5,35.7": "Cliopatria carries the Macedonian Empire's polygon twice in -323..-319 (the rows \"(Macedonian Empire)\" and \"Macedonian Empire\" both hold the point): the conflation leaves a seam inside the face",
       "pol:rome|pol:ptolemaic|20.8,42.4": "the Ptolemaic Kingdom's row of -31 reaches the Balkan coast at 20.8 E 42.4 N, within 135 m of the Roman border without sharing its line (a near-coincident pair of source borders)",
@@ -545,6 +552,8 @@ function run() {
         const ent = H.entities[T.faces[own].entity].id;
         let rk = `${ent}|${other}|${(Math.round(mx * Q * 10) / 10).toFixed(1)},${(Math.round(my * Q * 10) / 10).toFixed(1)}`;
         if (rk === peipus && (y !== 1600 || years[yi + 1] !== 1602 || lineKey(g) !== peipusLine)) rk += "|unexpected";
+        if (rk === horde && (y !== 1399 || years[yi + 1] !== 1402 || found.has(rk) ||
+          g.length !== hordeSpur.length || !g.every((pt, i) => pt[0] === hordeSpur[i][0] && pt[1] === hordeSpur[i][1]))) rk += "|unexpected";
         let e = found.get(rk); if (!e) found.set(rk, e = { why, arc: a, years: [] }); e.years.push(y);
       }
     }

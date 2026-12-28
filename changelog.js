@@ -35,24 +35,35 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2347", released: "2026-12-28T01:57Z" };
+window.FOLIO_VERSION = { v: "1.2363", released: "2026-12-28T10:55Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-28",
     t: "Glossary dates, daily games and a brighter chest reveal",
     items: [
+      "Artefact titles and rarity labels are centred in each <b>Profile showcase</b> tile.",
+      "In the <b>Library</b>, Clear desk removes recent books from the list while keeping your place in each one.",
+      "The <b>Atlas</b> zoom controls now show just the plus and minus buttons.",
+      "The <b>Atlas</b> timeline spans the full width above the year, play button and jump controls, all visible together.",
+      "Tap the <b>headphones</b> beside a card section to listen, then pause or replay it from the player at the bottom of the screen.",
+      "New readers start with <b>BC / AD</b> date labels and can change them in Settings under Reading.",
       "The <b>World History</b> daily study banner now shows a golden hourglass in a library at sunset.",
-      "Choose <b>Display on profile</b> to showcase up to four artefacts in a single row above your six account statistics.",
+      "Swipe left or right on the <b>Daily study</b> banner or tap its chevrons to browse the illustrations for your subjects.",
+      "The <b>Profile showcase</b> above your six account statistics now fills in all four pinned pictures even if you open Account before the artwork loads.",
+      "The daily quote changes every 20 seconds, and a small light grey icon beside the author switches translations when available.",
       "The + and − buttons are back on phones so you can zoom in and out of <b>Atlas</b> windows with a tap.",
       "In night mode, <b>Find it</b> and <b>How far?</b> use lighter grey land so coastlines stand out against the ocean.",
       "The <b>What share?</b> title is white again, and the chest above the tiles unlocks when you finish all four daily games.",
-      "History, Geography and Science cards now default to multiple choice, with <b>Write</b> available by holding a collection or deck on Home.",
-      "Each multiple-choice answer has its own bright colour, and you can still press A to D to choose one.",
+      "History, Geography, Science and Philosophy cards now default to multiple choice, with <b>Write</b> available by holding a collection or deck on Home.",
+      "Multiple-choice answers now use plain buttons without letter labels, and you can still press A to D to answer.",
+      "You can always reveal a card without typing or choosing an answer.",
+      "Open the memory curve on <b>About Folio</b> full screen, then tap the × at the top right to close it.",
       "Revised 14 <b>Glossary</b> entries with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
       "Refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
-      "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up."
+      "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up.",
+      "The Atlas adds 59 selectable states, 53 card links, 6 period names and 4 place dates."
     ]
   },
   {
@@ -1501,7 +1512,7 @@ window.CHANGELOG = [
       "<b>Download buttons on phones</b>: a language\u2019s Download all now sits on its own line under the name and counts, and each deck\u2019s Download moves right into the spare space.",
       "<b>Community collections</b> in your active decks are now drawn at the same height and in the same header wash as the official collections, and a deck still to be fetched no longer says \u201cnot on this device\u201d.",
       "<b>Streak ribbon</b>: today turns green as soon as one card is studied, the sentence wraps instead of running under the chest on a tablet, and the daily study banner has no long-press menu.",
-      "<b>Deck options</b>: the Colour and Icon rows are gone from a deck\u2019s long-press menu, and Scheduling, Answer before revealing and Recall in full are now one setting each for every deck, on the Settings page.",
+      "<b>Deck options</b>: the Colour and Icon rows are gone from a deck\u2019s long-press menu, and Scheduling and Recall in full now apply to every deck through Settings.",
     ],
   },
   {

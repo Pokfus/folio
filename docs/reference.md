@@ -4641,8 +4641,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     for meeting something they had earned, and the exploration meter counted it twice over.
   · **THE DAILY QUOTE'S AUTHOR AND WORK ARE GLOSSARY TERMS** (`wireDailyQuote`). Auto-linked on the
     figcaption's own `.dq-live` spans after the flip has settled, English only (`uiLang() === "en"`,
-    the surfaces being English), and the flip handler returns early on a press that landed inside a
-    `.ttip` — without that, reaching for the definition turns the quotation into Greek.
+    the surfaces being English). The translate button sits beside the author so a tap on a
+    `.ttip` opens the definition and leaves the language unchanged.
     **EVERY QUOTE, NOT ONLY A FLIPPING ONE** (Dec 2026, on request): the linking block sat after
     `wireDailyQuote`'s no-flip return, so the 23 quotes with no `o` linked nothing; it now runs first. A quote's
     `g` may write `"src:<surface>"` to hand-link the surface's first appearance in the SOURCE line (Zhuangzi |
@@ -4991,12 +4991,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     COLLECTIONS PAGE HAS TO PRESS THROUGH THIS** — `#opSkip`, guarded so it is a no-op if the page stops
     asking — **and a check that counts what it found should assert that it found ANY**, one suite having
     reported "checked 0 links" as a pass.
-  · **`deckAttempt` — ANSWER BEFORE REVEALING.** A policy (in `DECK_OPT_INHERIT`) with a global default in
-    Settings, **off by default**. **ONE guard, in `showAnswer`, keyed on `fromReader`** — the button, Enter
-    and Space all go through it, and the restore path that re-opens an already-revealed card after a reload
-    must never be refused. **The escape hatch is not optional**: "I don't know" reveals and rings Again
-    without submitting it. It never focuses the blank. `syncAttempt` is declared ABOVE the phrasing cycler
-    and assigned below it, the cycler replacing the question element and every `.blank-input` in it.
+  · **Revealing cards** always works without a guess. A wrong choice highlights Again
+    and leaves the grade to the reader. Older settings cannot block `showAnswer`.
   · **`elabPromptHTML` — THE THINK-IT-THROUGH SECTION, ON EVERY CARD: THREE QUESTIONS WITH THEIR ANSWERS
     BEHIND CHEVRONS** — elaborative interrogation (`card.why`) and nothing else. **The one-per-session
     budget is GONE (Sep 2026, on request: "always visible on the card, not just when first seen")** — a
@@ -5073,7 +5069,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     difficulty is just a worse website.
   · **Guarded by `.claude/test-learning.js`** (sections 1–5 need no browser). **Re-run after touching
     `CRIT_DAYS` / `critMark` / `critDays` / `critPipsHTML` / `critLearnedCount` / `byDue` / `warmUpFirst` /
-    `WARMUP_N` / `robinOrder` / `studyOrder` / `DECK_ORDERS` / `deckAttempt` / `PAGES.order` /
+    `WARMUP_N` / `robinOrder` / `studyOrder` / `DECK_ORDERS` / `PAGES.order` /
     `orderAskEntry` / `setOrderPicked` /
     `nearMiss` / `editDistanceLE1` / `sortByDifficulty` / `elabPromptHTML` /
     `wireElabPrompt` / `cardWhy` / `cardFirstSentence` / `openCardPeek` / `cardLeadsTo` /
@@ -5118,8 +5114,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     **It is checked at the GRADE, never on the tick**: a session that closed itself while the reader was
     reading an answer would be a feature that takes work away. Session-scoped and not in `S`, and it rides
     in the `STUDY_KEY` record so a reload keeps it.
-  · **RECALL IN FULL** (`deckRecall` / `setDeckRecall` / `.freerecall` / `.fr-said`), a POLICY beside
-    `deckAttempt` in `DECK_OPT_INHERIT`, off by default. **WHAT IS WRITTEN IS SHOWN BESIDE THE ANSWER AND
+  · **RECALL IN FULL** (`deckRecall` / `.freerecall` / `.fr-said`) is an optional site-wide setting.
+    It defaults to off. **WHAT IS WRITTEN IS SHOWN BESIDE THE ANSWER AND
     THEN THROWN AWAY** — a matcher over free prose would mark a right answer wrong, which is the one
     failure that would stop a reader writing — and **the box is removed at the reveal**, since leaving an
     editable copy invites improving a recall after seeing the answer.
@@ -5723,6 +5719,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **delegated** document click/keydown listener opens it from any `.card-img` — and, since Sep 2026, from
   a geography card's `.av-flag` — via the figure's `data-img-*` attributes; the pair is `IMG_OPEN_SEL`,
   and there is no per-render wiring.
+  · The About page opens the memory curve as an inline SVG in the fullscreen viewer.
+    The dialog keeps the graph's theme colours, zoom and pan. The tutorial uses the same
+    figure without an enlarge button. `test-video.js` checks both ways to close the viewer.
   · **THE VIEWER'S TITLE OPENS ON A CAPITAL**, done at DRAW time through `gameCapFirst` as every other
     label on the site is, so it covers a community deck's picture and anything added later with no pass
     over the data; a numeral or a Han character passes through untouched.
@@ -6051,8 +6050,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Guarded by `.claude/test-artwork-cards.js`. **Re-run after touching `cardArtSpec` / `cardArtAnswers` /
   `cardArtHTML` / `artMatch` / `artYearBand` / `gradeArtFields` / `cardArtReveal` / `ART_FIELDS` /
   `ART_ARTIST_LABELS` / `ART_PLACE_LABELS` / `ART_YEAR_NEAR` / `ART_YEAR_NEAR_FRAC` /
-  `cardFrontHTML`'s artwork branch / `showAnswer`'s grading, reveal and duplicate-slot drop / the
-  `ATTEMPT_SEL` pair / `setupCloze`'s focus / `IMG_OPEN_SEL` / the delegated media `error` listener /
+  `cardFrontHTML`'s artwork branch / `showAnswer`'s grading, reveal and duplicate-slot drop /
+  `setupCloze`'s focus / `IMG_OPEN_SEL` / the delegated media `error` listener /
   `picturePool` / `gameCardIdSet` / `serializeCardData` / `revertCard` / the `.art-shot` and `.art-ask`
   styles, or after adding an artwork card.**
 - **WAR CARDS — who fought, and who won** (`card.war`; `cardWar` / `cardWarYears` / `warSide` /
@@ -6621,7 +6620,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   the selection menu; the Settings "Audio" card was removed. The machinery and the baked `audio/` files
   stay dormant for a later revival — Web Speech plus four Piper-baked narrators, all **CC BY 4.0**, and
   **`hfc_male`/`ryan`/`lessac` are CC BY-NC and must not be used.** See `docs/reader-settings.md`.
-  · **THE SECTION PLAY BUTTONS ARE ALSO LIVE (Oct 2026, on request)** — the small triangle beside Question,
+  · **THE SECTION PLAY BUTTONS ARE ALSO LIVE (Oct 2026, on request)** — the headphones beside Question,
     Answer and Background, on every card that has a collection ROOT (`ttsSectionOk(c)`, via `cardCollectionRoot`;
     History, Geography, Science, Philosophy, The Arts and Special — first History, Science and Special only, widened
     later the same month; language and community decks have no root and get none). They bypass `ttsEnabled()` like `.uc-tts` (a reader presses them),
@@ -6644,6 +6643,11 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     mirrored by `ttsPausedMarks`), a press on the play button while paused resumes, and `ttsStop` resumes the
     queue after `cancel()` (Chrome keeps a cancelled-while-paused queue paused). It is in `controlUnder` too.
     Some mobile engines ignore `pause()`; nothing detects that. Guarded by `test-speak.js` §4b.
+    **Section player** (Dec 2026). `ttsOpenDock` uses the Library's player styles for a compact bar above
+    the tabs or grades. It follows the same speech queue as the headphones and inline pause button.
+    Word events advance progress where available, with chunk starts as a fallback. A finished section
+    stays available for replay. `ttsStop` removes the bar on close, replacement or navigation. The Settings
+    sample and individual word pronunciations keep their own controls. Guarded by `test-speak.js` §4c.
   · **A COMMUNITY CARD TYPE'S `.uc-tts` IS NOT PART OF THAT AND IS LIVE** — it deliberately bypasses
     `ttsEnabled()`, being a control a reader presses rather than something Folio does to them. So
     "read-aloud does nothing" reported on a LANGUAGE DECK is never the site-wide switch, and answering it
@@ -6780,9 +6784,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **About Folio** line. That is the whole page. The operational half:
   · **THE DAILY QUOTE** comes from `SHIPPED_QUOTES` + `ADMIN_EDITS.quotes` through `quotesMerged`, **keyed by
     a quote's shipped English text, never its index** — an index moves the moment one is inserted above it.
-    Clicking one **flips it to the original language** where the entry has an `o` block, crossfading and
-    holding the figure at the taller of the two languages; the words are selectable and the flip is
-    classified in JS (a live selection or a press that MOVED is not a flip). The day's quote follows
+    A **translate button beside the author** switches languages when the entry has an `o` block.
+    The figure keeps its height during the crossfade. Readers can select the words, double-tap to
+    advance or wait for the next quote after 20 seconds. The day's quote follows
     **`QUOTE_ORDER`**, not the array: no author two days running and none more than twice in seven, solved on
     a circle so the rule holds for ever, rebuilt at load — so **adding quotes needs no thought, but the pool
     must stay solvable** (`test-daily-quote.js`).

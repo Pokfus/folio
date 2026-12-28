@@ -32365,7 +32365,7 @@
   "Gusuku": {
     "reviewedOn": "2026-12-26",
     "digest": "38232c0eef7174025e19",
-    "cardDigest": "474fa862a1223ace0fc3",
+    "cardDigest": "4d9c8b515d4638d96cd6",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -32387,6 +32387,13 @@
     "notes": "Compared jp-915, the park, Smits and the Katsuren history. Restricted the sequence of timber and stone to one castle and distinguished royal Shuri. A single palace photograph or point would privilege one of the several centres represented by UNESCO 972. No paired image. Checked the generic article.",
     "issues": [],
     "history": [
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "38232c0eef7174025e19",
+        "cardDigest": "474fa862a1223ace0fc3",
+        "status": "research",
+        "notes": "Atlas 1400. Only the places field on jp-915 changed. Its text identifies Nakijin as the seat of Hokuzan. The new state link adds no castle point or glossary window. The date reassessment remains open."
+      },
       {
         "reviewedOn": "2026-12-26",
         "digest": "56511af3f6c0a1fe7c21",
