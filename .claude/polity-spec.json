@@ -251,6 +251,22 @@
       "cliopatria": [
         "Eastern Roman Empire",
         "Byzantine Empire"
+      ],
+      "exceptYears": [
+        1300,
+        1300
+      ],
+      "years": [
+        395,
+        1474
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Byzantine Empire"
+        ]
       ]
     },
     "sasanian": {
@@ -275,10 +291,22 @@
         1706
       ],
       "exceptYears": [
-        1399,
-        1401
+        [
+          1300,
+          1300
+        ],
+        [
+          1399,
+          1401
+        ]
       ],
       "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of England"
+        ],
         [
           1399,
           1401
@@ -465,6 +493,22 @@
       "label": "Genoa",
       "cliopatria": [
         "Republic of Genoa"
+      ],
+      "exceptYears": [
+        1300,
+        1300
+      ],
+      "years": [
+        1010,
+        1795
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Republic of Genoa"
+        ]
       ]
     },
     "pisa": {
@@ -864,6 +908,22 @@
       "label": "Majapahit",
       "cliopatria": [
         "Majapahit"
+      ],
+      "years": [
+        1294,
+        1518
+      ],
+      "exceptYears": [
+        1300,
+        1300
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Majapahit"
+        ]
       ]
     },
     "khmer": {
@@ -2104,7 +2164,20 @@
     "pandya": {
       "label": "Pandya dynasty",
       "cliopatria": [
-        "Pandya Dynasty"
+        "Pandya Dynasty",
+        "Pandya Empire"
+      ],
+      "years": [
+        592,
+        921
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Pandya Empire"
+        ]
       ]
     },
     "british_india": {
@@ -2176,6 +2249,12 @@
       ],
       "capitalFrom": "portuguese_empire",
       "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Portugal"
+        ],
         [
           1399,
           1401,
@@ -2789,6 +2868,12 @@
         "Kingdom of Scotland"
       ],
       "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Scotland"
+        ],
         [
           1399,
           1401,
@@ -3411,6 +3496,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Emirate of Granada"
+        ]
       ]
     },
     "crown_of_aragon": {
@@ -3421,6 +3514,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Crown of Aragon"
+        ]
       ]
     },
     "crown_of_castile": {
@@ -3431,6 +3532,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Crown of Castile"
+        ]
       ]
     },
     "kingdom_of_bohemia": {
@@ -3441,6 +3550,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Bohemia"
+        ]
       ]
     },
     "kingdom_of_poland": {
@@ -3471,6 +3588,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Grand Duchy of Lithuania"
+        ]
       ]
     },
     "empire_of_trebizond": {
@@ -3481,6 +3606,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Empire of Trebizond"
+        ]
       ]
     },
     "bahmani_sultanate": {
@@ -3607,6 +3740,14 @@
       "years": [
         1399,
         1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Tver"
+        ]
       ]
     },
     "moghulistan": {
@@ -3617,6 +3758,84 @@
       "years": [
         1399,
         1401
+      ]
+    },
+    "ilkhanate": {
+      "label": "Ilkhanate",
+      "cliopatria": [
+        "Ilkhanate"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "chagatai_khanate": {
+      "label": "Chagatai Khanate",
+      "cliopatria": [
+        "Chagatai Khanate"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "kingdom_of_naples": {
+      "label": "Kingdom of Naples",
+      "cliopatria": [
+        "Kingdom of Naples"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Naples"
+        ]
+      ]
+    },
+    "hoysala_empire": {
+      "label": "Hoysala Empire",
+      "cliopatria": [
+        "Hoysala Kingdom"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "kakatiya_dynasty": {
+      "label": "Kakatiya dynasty",
+      "cliopatria": [
+        "Kakatiya Dynasty"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "seuna_dynasty": {
+      "label": "Seuna dynasty",
+      "cliopatria": [
+        "Yadava Dynasty"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "eastern_ganga_dynasty": {
+      "label": "Eastern Ganga dynasty",
+      "cliopatria": [
+        "Eastern Ganga Kingdom"
+      ],
+      "years": [
+        1300,
+        1300
       ]
     }
   },
@@ -4551,7 +4770,9 @@
     },
     "wh-594": {
       "area": [
-        "mongol"
+        "mongol",
+        "ilkhanate",
+        "chagatai_khanate"
       ]
     },
     "wh-598": {
@@ -4577,7 +4798,8 @@
         "florence",
         "milan",
         "papal_states",
-        "savoy"
+        "savoy",
+        "kingdom_of_naples"
       ]
     },
     "wh-674": {
@@ -5289,7 +5511,8 @@
     },
     "in-266": {
       "area": [
-        "madurai_nayaks"
+        "madurai_nayaks",
+        "pandya"
       ]
     },
     "in-345": {
@@ -6106,6 +6329,96 @@
     "ru-124": {
       "area": [
         "moghulistan"
+      ]
+    },
+    "ru-116": {
+      "area": [
+        "ilkhanate"
+      ]
+    },
+    "hs-401": {
+      "area": [
+        "ilkhanate"
+      ]
+    },
+    "ru-134": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "ru-165": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "in-293": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-294": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-300": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-317": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-247": {
+      "area": [
+        "hoysala_empire"
+      ]
+    },
+    "in-248": {
+      "area": [
+        "hoysala_empire"
+      ]
+    },
+    "in-249": {
+      "area": [
+        "hoysala_empire"
+      ]
+    },
+    "in-244": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-245": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-246": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-253": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-243": {
+      "area": [
+        "seuna_dynasty"
+      ]
+    },
+    "in-219": {
+      "area": [
+        "eastern_ganga_dynasty"
+      ]
+    },
+    "in-220": {
+      "area": [
+        "eastern_ganga_dynasty"
       ]
     }
   }

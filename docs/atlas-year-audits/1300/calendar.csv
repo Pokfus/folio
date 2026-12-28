@@ -1,0 +1,55 @@
+event,original,calendar,new_year,normalized,gregorian,reported_weekday,calculated_weekday,uncertainty,source
+unit test,1300-02-28,Julian,Jan 1,1300,1300-03-07,,Sunday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1300-02-29,Julian,Jan 1,1300,1300-03-08,,Monday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1300-03-01,Julian,Jan 1,1300,1300-03-09,,Tuesday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1300-12-22,Julian,Jan 1,1300,1300-12-30,,Thursday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1300-12-23,Julian,Jan 1,1300,1300-12-31,,Friday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1300-12-24,Julian,Jan 1,1300,1301-01-01,,Saturday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1300-12-31,Julian,Jan 1,1300,1301-01-08,,Saturday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1299-12-22,Julian,Jan 1,1299,1299-12-29,,Tuesday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1299-12-23,Julian,Jan 1,1299,1299-12-30,,Wednesday,exact integer JDN,Julian_calendar / Gregorian_calendar
+unit test,1299-12-24,Julian,Jan 1,1299,1299-12-31,,Thursday,exact integer JDN,Julian_calendar / Gregorian_calendar
+England at cutoff,1300-12-23,Julian,Mar 25,1300,1300-12-31,,Friday,"calculated style only, test each witness",Old_Style_and_New_Style_dates ¶8
+Florence at cutoff,1300-12-23,Julian,Mar 25 after Jan,1300,1300-12-31,,Friday,"calculated style only, test each witness",it:Stile_dell'Incarnazione ¶4
+Pisa at cutoff,1301-12-23,Julian,Mar 25 before Jan,1300,1300-12-31,,Friday,"calculated style only, test each witness",it:Stile_dell'Incarnazione ¶4
+France at cutoff,1300-12-23,Julian,Easter,1300,1300-12-31,,Friday,"calculated style only, test each witness",en.wikisource:1911_Encyclopædia_Britannica/Chronology ¶53
+Venice at cutoff,1300-12-23,Julian,Mar 1,1300,1300-12-31,,Friday,"calculated style only, test each witness",More_veneto ¶1–2
+Nativity at cutoff,1300-12-23,Julian,Dec 25,1300,1300-12-31,,Friday,"calculated style only, test each witness",en.wikisource:1911_Encyclopædia_Britannica/Chronology ¶54
+Byzantine at cutoff,6809-12-23,Julian,Sep 1,1300,1300-12-31,,Friday,"calculated style only, test each witness","Byzantine_calendar ¶2,8"
+Homs,699-03-27,AH civil arithmetic model,Muharram,1299,1299-12-29,Wednesday,Tuesday,"observed month may differ, month-start model for reports",Ibn Kathir AH 699 ¶6
+sermon in Damascus,699-04-14,AH civil arithmetic model,Muharram,1300,1300-01-15,Friday,Friday,"observed month may differ, month-start model for reports",Ibn Kathir AH 699 ¶18
+reports at al-Bira,700-04-01,AH civil arithmetic model,Muharram,1300,1300-12-22,,Wednesday,"observed month may differ, month-start model for reports",Ibn Kathir AH 700 ¶3
+Ibn Taymiyya at al-Marj,700-05-01,AH civil arithmetic model,Muharram,1301,1301-01-20,Saturday,Thursday,"observed month may differ, month-start model for reports",Ibn Kathir AH 700 ¶6
+withdrawal report (month only),700-06-01,AH civil arithmetic model,Muharram,1301,1301-02-19,,Saturday,"observed month may differ, month-start model for reports",Ibn Kathir AH 700 ¶14
+Shaqhab,702-09-02,AH civil arithmetic model,Muharram,1303,1303-04-28,,Saturday,"observed month may differ, month-start model for reports",Battle_of_Marj_al-Saffar_(1303) ¶8
+Yuan,Dade 4 XI.12 癸丑,lunisolar,month I,1300,1300-12-31,,Friday,"calculated from XI.1 壬寅, leap VIII",zh.wikisource:元史/卷020 ¶23–26
+Japan,Shōan 2 XI.12,lunisolar,month I,1300,1300-12-31,,Friday,"XI starts Julian Dec 12, leap VII here",ja:正安 table 4–5
+Korea,Chungnyeol 26 庚子,regional lunisolar,regional,1300,,,,"year correspondence only, verify regnal reset, era, month convention and tithi",zh.wikisource:高麗史/卷三十一 ¶66
+Đại Việt,Hưng Long 8 庚子,regional lunisolar,regional,1300,,,,"year correspondence only, verify regnal reset, era, month convention and tithi",zh.wikisource:大越史記全書/本紀卷之六 ¶42
+South Asia,Vikrama 1357 / Śaka 1222,regional lunisolar,regional,1300,,,,"year correspondence only, verify regnal reset, era, month convention and tithi",Vikram_Samvat / Shaka_era
+Acre,1291-05-18,Julian hypothesis,already year-normalized,1291,1291-05-25,,Friday,"city falls before Templar redoubt, timeline endpoint only",Siege_of_Acre_(1291) ¶37
+Stirling Bridge,1297-09-11,Julian hypothesis,already year-normalized,1297,1297-09-18,,Wednesday,no dated card,Battle_of_Stirling_Bridge ¶3
+Falkirk,1298-07-22,Julian hypothesis,already year-normalized,1298,1298-07-29,,Tuesday,no dated card,Battle_of_Falkirk ¶3
+Curzola,1298-09-08,Julian hypothesis,already year-normalized,1298,1298-09-15,,Monday,date variant,Battle_of_Curzola table 4
+Curzola,1298-09-09,Julian hypothesis,already year-normalized,1298,1298-09-16,,Tuesday,date variant,Battle_of_Curzola ¶1
+Kili,1299,reported CE,already year-normalized,1299,,,,"campaign context only, reject wh-150","Battle_of_Kili ¶1,5"
+Wadi al-Khaznadar,1299-12-22,Julian hypothesis,already year-normalized,1299,1299-12-29,,Tuesday,"Tuesday, conflicts with Wednesday in AH record",Battle_of_Wadi_al-Khaznadar ¶9
+Wadi al-Khaznadar,1299-12-23,Julian hypothesis,already year-normalized,1299,1299-12-30,,Wednesday,Wednesday agrees with AH record,Battle_of_Wadi_al-Khaznadar table 4
+Jubilee,1300-02-22,Julian hypothesis,already year-normalized,1300,1300-03-01,,Monday,"bull, pilgrimage, no battle",it:Antiquorum_habet_fida_relatio ¶1
+Caerlaverock,1300-07,reported CE,already year-normalized,1300,,,,"siege, no dated card",Siege_of_Caerlaverock ¶10
+Flanders,1300,reported CE,already year-normalized,1300,,,,"occupation, no single battle",Franco-Flemish_War ¶13–16
+Polish coronation,1300,reported CE,already year-normalized,1300,,,,coronation,Wenceslaus_II_of_Bohemia ¶6
+Chaka,1300,reported CE,already year-normalized,1300,,,,succession,Chaka_of_Bulgaria
+Nogai,1299/1300,reported CE,already year-normalized,1299,,,,"death year contested, context only",Nogai_Khan
+Tortosa,1300-11,reported CE,already year-normalized,1300,,,,"landing, reject wh-293",Fall_of_Ruad ¶19
+Ruad,1302/03,reported CE,already year-normalized,1302,,,,"final loss uncertain, 1302 in cited passage",Fall_of_Ruad ¶28–29
+Myinsaing,1300,reported CE,already year-normalized,1300,,,,campaign distinct from siege,Second_Mongol_invasion_of_Burma ¶5
+Myinsaing,1301-01-25,Julian hypothesis,already year-normalized,1301,1301-02-02,,Wednesday,"arrival, check date convention",Second_Mongol_invasion_of_Burma ¶5
+Gujarat,1299,reported CE,already year-normalized,1299,,,,Patan regional campaign locator,Alauddin_Khalji's_conquest_of_Gujarat
+Ranthambore,1301-07,reported CE,already year-normalized,1301,,,,1300 campaign distinct from capture,Siege_of_Ranthambore_(1301) ¶3
+Golden Spurs,1302-07-11,Julian hypothesis,already year-normalized,1302,1302-07-19,,Wednesday,no dated card,Battle_of_the_Golden_Spurs ¶1
+Bapheus,1302-07-27,Julian hypothesis,already year-normalized,1302,1302-08-04,,Friday,"lead gives 1299, ¶15 Osman allows 1301 or 1302",Battle_of_Bapheus ¶5 / Osman_I ¶43
+Shaqhab,1303-04-20,Julian hypothesis,already year-normalized,1303,1303-04-28,,Saturday,compare AH,"Battle_of_Marj_al-Saffar_(1303) ¶5,8"
+Chittor,1303-08-26,Julian hypothesis,already year-normalized,1303,1303-09-03,,Monday,"battle tag without dated site, distinguish later siege",Siege_of_Chittorgarh_(1303) ¶6
+Bannockburn,1314-06-23,Julian hypothesis,already year-normalized,1314,1314-07-01,,Sunday,first of two days,Battle_of_Bannockburn ¶1
+Morgarten,1315-11-15,Julian hypothesis,already year-normalized,1315,1315-11-23,,Saturday,no dated card,Battle_of_Morgarten ¶1

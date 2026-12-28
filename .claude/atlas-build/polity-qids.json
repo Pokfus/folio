@@ -130,7 +130,8 @@
   {"series": "teutonic_state", "from": {"qid": "Q48189", "wiki": "Teutonic Order"}, "to": {"qid": "Q156020", "wiki": "State of the Teutonic Order"}, "basis": "label", "note": "2026-12-28, Atlas 1400. The territorial state rather than the military order itself."},
   {"series": "principality_of_tver", "from": {"qid": "Q2288", "wiki": "Tver"}, "to": {"qid": "Q163268", "wiki": "Principality of Tver"}, "basis": "label", "note": "2026-12-28, Atlas 1400. The principality at Tver in 1399–1401. Q2288 identifies its capital city."},
   {"series": "moghulistan", "from": {"qid": "Q487829", "wiki": "Chagatai Khanate"}, "to": {"qid": "Q1191125", "wiki": "Moghulistan"}, "basis": "label", "note": "2026-12-28, Atlas 1400. The eastern Chagatai successor around Kashgar."},
-  {"series": "kingdom_of_tlemcen", "from": {"qid": "Q307697", "wiki": "Zayyanid dynasty"}, "to": {"qid": "Q17030701", "wiki": "Kingdom of Tlemcen"}, "basis": "label", "note": "2026-12-28, Atlas 1400. The kingdom centred on Tlemcen. The source item identifies its Zayyanid rulers."}
+  {"series": "kingdom_of_tlemcen", "from": {"qid": "Q307697", "wiki": "Zayyanid dynasty"}, "to": {"qid": "Q17030701", "wiki": "Kingdom of Tlemcen"}, "basis": "label", "note": "2026-12-28, Atlas 1400. The kingdom centred on Tlemcen. The source item identifies its Zayyanid rulers."},
+  {"series": "lordship_of_ireland", "from": {"qid": "Q179876", "wiki": "Kingdom of England"}, "to": {"qid": "Q844250", "wiki": "Lordship of Ireland"}, "basis": "label", "note": "Atlas 1300. The separately selected territory represents the lordship under the English king in Ireland, not the English kingdom proper."}
  ],
  "allow": [
   {"id": "pol:golconda", "qid": "Q1148042", "rules": ["class"], "reason": "Atlas 1600. This is the Qutb Shahi ruling dynasty of the Golconda Sultanate in 1518–1687. Its seat was at Hyderabad by 1600."},

@@ -1,0 +1,59 @@
+build,reading
+original,"Frame intervals, ms (rAF to rAF), pooled over 3 repeats of each gesture; v2 = #map (rivers and lakes on); +relief = v2 with relief; v1 (deleted in Phase 5) is the constants V1_REF: drag 200, wheel 333.2, pinch 350, scrub 150 ms pooled p90, heap undefined MB"
+original,drag      v2 stage0 1290    69.8    16.7   216.6   283.3   433.4   616.7    366   200.0 / 283.4 / 350.0 (283.4)
+original,drag      v2        1282    49.2    16.7   133.3   183.2   333.3   716.7    319   166.6 / 183.3 / 183.4 (183.3)
+original,drag      v2+relief 1220    60.4    16.7   166.7   216.7   383.3   583.3    352   200.1 / 216.6 / 216.7 (216.6)
+original,wheel     v2         253    31.2    16.7    50.1   100.1   283.4   416.7     27   66.6 / 66.7 / 150.0 (66.7)
+original,wheel     v2+relief  222    41.7    16.7    83.3   116.7   250.1   783.2     37   66.7 / 116.6 / 233.4 (116.6)
+original,pinch     v2         472    45.4    16.7   100.0   166.7   316.7   433.3    115   133.3 / 166.7 / 200.0 (166.7)
+original,pinch     v2+relief  455    68.9    16.7   166.7   316.7   516.7   733.3    139   283.3 / 316.7 / 366.7 (316.7)
+original,scrub     v2         562    22.6    16.7    33.4    50.0   116.7   200.0     24   50.0 / 50.0 / 66.6 (50.0)
+original,"drag      v2         during the gesture: n 1262 p90   133.3 max   716.7;  release frames: 366.7 / 200.0 / 366.6 ms, worst 366.7 ms"
+original,"drag      v2+relief  during the gesture: n 1215 p90   166.7 max   583.3;  release frames: 16.6 / 383.3 / 0.0 ms, worst 383.3 ms"
+original,"pinch     v2         during the gesture: n 420 p90   100.0 max   433.3;  release frames: 216.6 / 283.4 / 333.3 / 416.6 / 416.7 / 166.7 ms, worst 416.7 ms at LOD 1: 140704 tri + 40494 seg, 5529 river, 15521 lake seg, 14921 lake tri, 242 draws"
+original,"pinch     v2+relief  during the gesture: n 415 p90   166.7 max   733.3;  release frames: 283.3 / 316.7 / 16.7 / 283.3 / 50.0 / 366.7 ms, worst 366.7 ms at LOD 0: 92006 tri + 21732 seg, 2739 river, 2753 lake seg, 2504 lake tri, 157 draws"
+original,"relief first-use cost per patch (5 patches, ungated): fetch+decode p50 3388 ms max 4692; compose p50 1004 ms max 1309; upload p50 8.8 ms max 59.7; 0 8.9 MB 672+1004+59.7 ms, 1:3-0 4.5 MB 3282+1015+8.8 ms, 1:0-0 4.2 MB 3388+1309+3.7 ms, 1:1-0 4.2 MB 4283+852+1.8 ms, 1:2-0 4.0 MB 4692+448+20.3 ms"
+original,"v2 renderer draw time (CPU side, ms): p50 0.60, max 7.90; last frame: level 0, 92006 triangles + 21732 segments in 157 draw calls; gesture stage 2 (0 none, 1 half resolution, 2 half resolution and one coarser level during a gesture — learnt in the rehearsals)"
+original,"JS heap: v2 61 MB (budget 98 MB, read off CI); v2 pick at centre: ""Niger""; v2 relief loaded: true (5 textures, 25.8 MB)"
+original,drag      v2 Full   1274    43.5    16.7   116.6   149.9   250.0   600.0    315
+original,wheel     v2 Full    241    31.5    16.7    66.6    83.3   300.0   366.6     31
+original,pinch     v2 Full    481    37.8    16.7    66.7   100.1   350.0  1133.3     63
+original,"marks at the start: 756 drawn of 763 laid out (mode full); the marks' own pass: mean 1.40 ms, p95 4.70 ms, max 30.50 ms over 600 frames (the labels' whole pass p95 6.40 ms)"
+original,gesture stage 2 (learnt 2)  escalations 72  recoveries 3  stalls ignored 965  heap 61 MB
+original,frame ms (last 79): mean 266.4  p95 1049.9  max 1933.3
+original,"labels: 28 placed of 123 (normal, phone)  layout 62.3 ms (p95 176.2)  sprites 9.5 ms (p95 25.4)  draw 0.60 ms (p95 1.70)"
+original,year 216 BC  alive 27  history 16 faces 6980 tri 1242 seg  meshes 897  year change p95 9.40 ms
+original,heap 61 MB  dpr 1  798×634  phone
+original,"The gate (owner's redefinition 2026-10-08, extended for Phase 1b, sampled over 3 repeats since Phase 1c, the Phase 1d rules of 2026-10-09): relief off — v2 pooled p90 ≤ 40 % of v1's last numbers (V1_REF) for drag, wheel, pinch, scrub; the drag's frames over 100 ms at most 0.50 % of the sample and none over 200; the same for the pinch's frames DURING the gesture, and its first frame after release ≤ 300 ms; primitive budgets per view; relief on, patches warmed — v2 pooled p90 ≤ 2 × its own relief-off pooled p90; heap ≤ 98 MB (absolute, read off CI)"
+original,FAIL  the frame is the 796 × 647 px every budget here was read on (within 8 px)  802 × 637
+original,"ok    v2 JS heap after its gestures and a forced collection ≤ 98 MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)  v2 61 MB of 98 (62 %)"
+original,"FAIL  the whole rail scrubbed, 10,000 BCE to today: a year change still costs at most 5 ms at p95  8.00 ms over 426 changes; frames p90 33.4 ms, worst 216.7 over 831; heap 61 MB"
+installed,"Frame intervals, ms (rAF to rAF), pooled over 3 repeats of each gesture; v2 = #map (rivers and lakes on); +relief = v2 with relief; v1 (deleted in Phase 5) is the constants V1_REF: drag 200, wheel 333.2, pinch 350, scrub 150 ms pooled p90, heap undefined MB"
+installed,drag      v2 stage0 1295    68.7    16.7   216.6   283.3   433.4   600.0    364   250.0 / 250.1 / 366.6 (250.1)
+installed,drag      v2        1278    48.0    16.7   133.3   183.3   316.6   533.3    300   133.3 / 166.7 / 233.3 (166.7)
+installed,drag      v2+relief 1248    44.0    16.7   116.7   166.6   233.4   700.0    294   116.6 / 166.7 / 166.7 (166.7)
+installed,wheel     v2         248    34.0    16.7    66.7   100.1   400.0   416.7     29   83.4 / 100.1 / 216.7 (100.1)
+installed,wheel     v2+relief  234    33.9    16.7    66.7   100.0   249.9   466.7     32   83.3 / 100.0 / 166.6 (100.0)
+installed,pinch     v2         457    49.4    16.7   133.3   166.7   316.6   533.3    113   116.6 / 133.4 / 233.3 (133.4)
+installed,pinch     v2+relief  478    47.2    16.7   116.6   166.7   366.6   566.7    108   150.0 / 166.7 / 200.0 (166.7)
+installed,scrub     v2         604    24.6    16.7    49.9    66.7   116.7   233.4     41   50.0 / 66.7 / 66.7 (66.7)
+installed,"drag      v2         during the gesture: n 1231 p90   133.3 max   533.3;  release frames: 216.7 / 150.0 / 200.0 ms, worst 216.7 ms"
+installed,"drag      v2+relief  during the gesture: n 1220 p90   116.7 max   700.0;  release frames: 283.3 / 250.0 / 400.0 ms, worst 400.0 ms"
+installed,"pinch     v2         during the gesture: n 411 p90   133.3 max   533.3;  release frames: 199.9 / 266.8 / 250.0 / 133.4 / 16.7 / 33.4 ms, worst 266.8 ms at LOD 0: 92208 tri + 22709 seg, 2555 river, 2663 lake seg, 2423 lake tri, 158 draws"
+installed,"pinch     v2+relief  during the gesture: n 419 p90   116.7 max   566.7;  release frames: 16.7 / 199.9 / 166.7 / 183.3 / 133.4 / 366.6 ms, worst 366.6 ms at LOD 0: 92006 tri + 21732 seg, 2739 river, 2753 lake seg, 2504 lake tri, 157 draws"
+installed,"relief first-use cost per patch (5 patches, ungated): fetch+decode p50 2240 ms max 2451; compose p50 894 ms max 1238; upload p50 3 ms max 116; 0 8.9 MB 612+729+116 ms, 1:3-0 4.5 MB 2196+477+9.9 ms, 1:0-0 4.2 MB 2240+894+3 ms, 1:2-0 4.0 MB 2418+948+2.3 ms, 1:1-0 4.2 MB 2451+1238+2 ms"
+installed,"v2 renderer draw time (CPU side, ms): p50 0.60, max 8.50; last frame: level 0, 92006 triangles + 21732 segments in 157 draw calls; gesture stage 2 (0 none, 1 half resolution, 2 half resolution and one coarser level during a gesture — learnt in the rehearsals)"
+installed,"JS heap: v2 61 MB (budget 98 MB, read off CI); v2 pick at centre: ""Niger""; v2 relief loaded: true (5 textures, 25.8 MB)"
+installed,drag      v2 Full   1285    36.9    16.7    83.4   116.7   200.0   333.4    265
+installed,wheel     v2 Full    240    37.4    16.7    83.2   133.3   350.0   549.9     34
+installed,pinch     v2 Full    472    47.3    16.7   116.7   166.8   350.0   483.3    118
+installed,"marks at the start: 756 drawn of 763 laid out (mode full); the marks' own pass: mean 1.32 ms, p95 4.10 ms, max 34.10 ms over 600 frames (the labels' whole pass p95 5.80 ms)"
+installed,gesture stage 2 (learnt 2)  escalations 72  recoveries 0  stalls ignored 977  heap 61 MB
+installed,frame ms (last 71): mean 269.0  p95 949.9  max 1233.3
+installed,"labels: 28 placed of 123 (normal, phone)  layout 39.1 ms (p95 162.6)  sprites 2.9 ms (p95 21.9)  draw 2.80 ms (p95 2.30)"
+installed,year 216 BC  alive 27  history 16 faces 6980 tri 1242 seg  meshes 897  year change p95 9.00 ms
+installed,heap 61 MB  dpr 1  798×634  phone
+installed,"The gate (owner's redefinition 2026-10-08, extended for Phase 1b, sampled over 3 repeats since Phase 1c, the Phase 1d rules of 2026-10-09): relief off — v2 pooled p90 ≤ 40 % of v1's last numbers (V1_REF) for drag, wheel, pinch, scrub; the drag's frames over 100 ms at most 0.50 % of the sample and none over 200; the same for the pinch's frames DURING the gesture, and its first frame after release ≤ 300 ms; primitive budgets per view; relief on, patches warmed — v2 pooled p90 ≤ 2 × its own relief-off pooled p90; heap ≤ 98 MB (absolute, read off CI)"
+installed,FAIL  the frame is the 796 × 647 px every budget here was read on (within 8 px)  802 × 637
+installed,"ok    v2 JS heap after its gestures and a forced collection ≤ 98 MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)  v2 61 MB of 98 (62 %)"
+installed,"FAIL  the whole rail scrubbed, 10,000 BCE to today: a year change still costs at most 5 ms at p95  10.30 ms over 426 changes; frames p90 50.0 ms, worst 300.0 over 821; heap 61 MB"

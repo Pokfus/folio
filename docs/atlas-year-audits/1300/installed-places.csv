@@ -1,0 +1,98 @@
+control,table,id,kind,name,qid,point,aliases,bounds,how,attested,edge,in_date,name1300,overrides,cards,mark_frames,member_frames,label_frames,centre_stack_frames
+"Constantinople,Istanbul,Byzantium",places,pl:q16869,city,Constantinople,16869,"[28.976,41.0122]","[""Byzantium""]","[330,1922]",,False,False,True,Constantinople,[],gr-219|wh-437|wh-440|wh-686|wh-688|ru-043|ru-044|ru-047|ru-089|rm-586|rm-610|rm-622|rm-637|ru-154,7,0,5,0
+Jamestown,places,pl:q30970,city,"Jamestown, Saint Helena",30970,"[-5.7179,-15.9251]","[""Jamestown""]","[null,null]",,False,False,True,"Jamestown, Saint Helena",[],,0,0,0,0
+Kamakura,places,pl:q200267,city,Kamakura,200267,"[139.5472,35.3192]",0,"[null,null]",,False,False,True,Kamakura,[],jp-201|jp-231|jp-268|jp-228|gjp-771,3,0,1,0
+"Calicut,Kozhikode",places,pl:q28729,city,Kozhikode,28729,"[75.7803,11.2478]","[""Calicut""]","[null,null]",,False,False,True,Kozhikode,[],wh-660|in-393,5,0,5,0
+"Tenochtitlan,Mexico City",places,pl:q13695,city,Tenochtitlan,13695,"[-99.1314,19.435]",0,"[1325,1521]",,False,False,False,Tenochtitlan,[],wh-606|wh-608|wh-666,0,0,0,0
+Jamestown,places,pl:q323813,town,Jamestown,323813,"[-76.7775,37.2092]",0,"[1607,null]",,False,False,False,Jamestown,[],wh-679|us-128|us-130|us-131|us-134|us-135|us-138|us-139,0,0,0,0
+Ostashkov,places,pl:q176761,town,Ostashkov,176761,"[33.1,57.15]",0,"[1301,null]",,False,True,False,Ostashkov,[],ww2-156,0,0,0,0
+Vyborg,places,pl:q14657,town,Vyborg,14657,"[28.7497,60.7106]","[""Viipuri""]","[1293,null]",,False,True,True,Vyborg,[],ww2-160,6,0,6,0
+Homs,places,pl:q2548027,site,Emesa,2548027,"[36.7145,34.7232]","[""Homs""]","[-20,null]",,False,False,True,Emesa,[],rm-542|rm-547|rm-549,6,0,6,0
+"New Amsterdam,New York,New York City",places,pl:q223308,site,New Amsterdam,223308,"[-74.0124,40.7037]",0,"[1624,null]",o,False,False,False,New Amsterdam,[],us-121|us-122|us-123|us-124,0,0,0,0
+"Shangdu,Xanadu",places,pl:q471765,site,Shangdu,471765,"[116.1852,42.358]",0,"[null,null]",,False,False,True,Shangdu,[],cnh-485,4,0,4,0
+"Shuri,Shuri Castle",places,pl:q907052,site,Shuri Castle,907052,"[127.7195,26.217]",0,"[null,null]",,False,False,True,Shuri Castle,[],jp-918,4,0,4,0
+"New Amsterdam,New York,New York City",gazetteer,adm1:usa:us-ny,admin1,New York,1384,"[-75.074,43.232]","[""NY|N.Y.""]","[null,null]",,False,False,True,New York,[],geo-011|geo-511|geo-711,0,0,0,0
+"St Petersburg,Saint Petersburg,Leningrad",gazetteer,adm1:rus:ru-len,admin1,Leningrad,2191,"[33.652,60.084]","[""Saint Petersburg|Sankt-Peterburgskaya G.|Leningradskaya Oblast"",""Leningradskaya Oblast'""]","[null,null]",,False,False,True,Leningrad,[],gru-024|gru-524,0,0,0,0
+"Moscow,Moskva",gazetteer,adm1:rus:ru-mow,admin1,Moscow Oblast,1697,"[38.627,55.271]","[""Moskovskaya"",""Moskovskaya Oblast"",""Moskovskaya Oblast'"",""Moscow""]","[null,null]",,False,False,True,Moscow Oblast,[],gru-002,0,0,0,0
+"Dadu,Khanbaliq,Beijing,Beiping",gazetteer,adm1:chn:cn-bj,admin1,Beijing,956,"[116.471,40.353]","[""Beijing Shi""]","[null,null]",,False,False,True,Beijing,[],gc-026,0,0,0,0
+"Moscow,Moskva",gazetteer,adm1:rus:ru-mos,admin1,Moscow,649,"[37.601,55.752]","[""Moskva"",""Mosca|Moscou|Moscow|Mosc£|Moskau|Moskova|Moskovskaya""]","[null,null]",,False,False,True,Moscow,[],gru-001,0,0,0,0
+"St Petersburg,Saint Petersburg,Leningrad",gazetteer,adm1:rus:ru-spe,admin1,Saint Petersburg,656,"[30.326,59.759]","[""City of St. Petersburg"",""Sankt-Peterburg gorsovet"",""Sankt-Peterburg""]","[null,null]",,False,False,True,Saint Petersburg,[],gru-004,0,0,0,0
+"Dadu,Khanbaliq,Beijing,Beiping",gazetteer,city:1159151595,capital,Beijing,956,"[116.386,39.931]",0,"[null,null]",,False,False,True,Beijing,"[[1399,1401,""Beiping"",""Q956""]]",wh-713|wh-715|wh-717|wh-718|wh-843|wh-953|wh-986|cnh-400|cnh-473|cnh-480|cnh-487|cnh-491|cnh-493|cnh-496|cnh-510|cnh-511|cnh-512|cnh-516|cnh-527|cnh-534|cnh-540|cnh-545|cnh-549|cnh-550|cnh-551|cnh-552|cnh-555|cnh-572|cnh-576|cnh-578|cnh-579|cnh-581|cnh-585|cnh-588|cnh-589|cnh-605|cnh-608|cnh-615|cnh-621|cnh-625|cnh-656|cnh-669|cnh-674|cnh-675|cnh-677|cnh-678|cnh-684|cnh-729|cnh-748|cnh-766|cnh-796|cnh-797|cnh-875|cnh-880|cnh-941|cnh-971|cnh-972|cnh-983|cnh-1000,0,0,0,0
+Cairo,gazetteer,city:1159151603,capital,Cairo,85,"[31.248,30.052]","[""Al-Qahirah""]","[969,null]",,False,False,True,Cairo,[],wh-479|wh-570|ww2-427|eg-659,0,0,0,0
+Cape Town,gazetteer,city:1159151583,capital,Cape Town,5465,"[18.433,-33.918]",0,"[null,null]",,False,False,True,Cape Town,[],,0,0,0,0
+"Batavia,Jakarta",gazetteer,city:1159151599,capital,Jakarta,3630,"[106.827,-6.172]",0,"[1527,null]",,False,False,False,Jakarta,"[[1527,1618,""Jayakarta"",""Q3630""],[1619,1941,""Batavia"",""Q1199713""]]",ww2-540,0,0,0,0
+London,gazetteer,city:1159151577,capital,London,84,"[-0.119,51.502]",0,"[47,null]",,False,False,True,London,[],ww2-120|ww2-114|ww2-121|ww2-123|ww2-135|ww2-148|ww2-157|wh-641|wh-655|wh-677|wh-741|wh-742|wh-794|wh-823|wh-889|wh-890|wh-923|cnh-942|ww2-167|ww2-201|ww2-202|ww2-220|ww2-223|ww2-230|ww2-231|ww2-232|us-161|us-207|us-527|us-702|in-518,0,4,3,0
+"Tenochtitlan,Mexico City",gazetteer,city:1159151587,capital,Mexico City,1489,"[-99.133,19.444]","[""Ciudad de M""]","[1325,null]",,False,False,False,Mexico City,[],wh-861|us-404,0,0,0,0
+"Moscow,Moskva",gazetteer,city:1159151585,capital,Moscow,649,"[37.614,55.754]","[""Moskva""]","[1147,null]",c,False,False,True,Moscow,[],ww2-126|ww2-127|ww2-129|ww2-147|wh-900|wh-904|ww2-269|ww2-281|ww2-284|ww2-285|ww2-280|ww2-360|ww2-319|ww2-322|ww2-325|ww2-329|ww2-393|ww2-399|ww2-389|ru-127|ru-130|ru-132|ru-133|ru-139|ru-142|ru-149|ru-156|ru-161|ru-174|ru-175|ru-181|ru-184|ru-194|ru-196|ru-214|ru-215|ru-219|ru-246|ru-272|ru-275|ru-277|ru-206|ru-253|ru-255|ru-256|ru-342|ru-348|ru-311|ru-320|ru-374|ru-358|ru-365|ru-401|ru-402|ru-423|ru-441|ru-479|us-883|ru-581|ru-616|ru-620|ru-666|ru-696|ru-716|ru-725|ru-727|ru-734|ru-869|ru-987|ru-988,0,0,0,0
+Paris,gazetteer,city:1159151613,capital,Paris,90,"[2.331,48.869]",0,"[-400,null]",,False,False,True,Paris,[],wh-489|wh-511|ww2-109|wh-645|wh-746|wh-751|wh-757|wh-758|wh-760|wh-761|wh-764|wh-773|ww2-182|ww2-190|ww2-646|ru-332,0,0,0,0
+"Rome,Roma",gazetteer,city:1159151593,capital,Rome,220,"[12.481,41.898]",0,"[-753,null]",,False,False,True,Rome,[],rm-045|rm-048|rm-047|rm-051|rm-052|rm-053|rm-054|rm-058|rm-060|rm-061|rm-067|rm-068|rm-069|rm-070|rm-072|rm-075|rm-078|rm-079|rm-080|rm-081|rm-082|rm-083|rm-084|rm-085|rm-086|rm-087|rm-088|rm-089|rm-090|rm-091|rm-092|rm-093|rm-094|rm-095|rm-096|rm-097|wh-336|wh-338|wh-340|wh-341|wh-353|wh-356|wh-357|wh-362|wh-369|rm-101|rm-102|rm-103|rm-104|rm-105|rm-106|rm-107|rm-108|rm-109|rm-110|rm-111|rm-112|rm-113|rm-115|rm-118|rm-119|rm-121|rm-122|rm-124|rm-125|rm-127|rm-128|rm-129|rm-130|rm-131|rm-132|rm-133|rm-134|rm-135|rm-136|rm-137|rm-139|rm-141|rm-142|rm-145|rm-150|rm-170|rm-171|rm-172|rm-173|rm-175|rm-176|rm-178|rm-180|rm-220|rm-224|rm-242|rm-266|rm-271|rm-276|rm-281|rm-285|ww2-038|rm-304|rm-309|rm-313|rm-314|rm-315|rm-317|rm-318|rm-319|rm-320|rm-321|rm-325|rm-326|rm-329|rm-330|rm-332|rm-336|rm-337|rm-339|rm-340|rm-341|rm-343|rm-344|rm-345|rm-346|rm-348|rm-360|ww2-115|ww2-138|rm-383|wh-643|wh-802|rm-401|rm-402|rm-403|rm-404|rm-411|rm-419|rm-423|rm-424|rm-426|rm-428|rm-429|rm-431|rm-433|rm-436|rm-446|rm-447|rm-448|rm-453|rm-454|rm-466|rm-474|rm-475|rm-481|rm-482|rm-487|rm-488|rm-489|rm-490|rm-491|rm-492|rm-493|rm-498|rm-497|rm-499|rm-508|rm-513|rm-515|rm-516|rm-521|rm-523|rm-524|rm-525|rm-534|rm-535|rm-539|rm-546|rm-564|rm-578|rm-592|rm-594|rm-607|rm-619|rm-620|rm-623|rm-624|rm-632|rm-633|rm-640|rm-697|rm-700|rm-728|rm-745|rm-816|rm-833|rm-835|rm-867|rm-869|rm-876|rm-877|rm-884|rm-889|rm-894|rm-901|rm-910|rm-934|rm-950|rm-969|rm-971|rm-974|rm-975|rm-984|rm-986|rm-987|rm-991|ww2-586|ww2-595|ww2-695|eg-395|eg-969,0,5,2,0
+"Tokyo,Edo",gazetteer,city:1159151609,capital,Tokyo,1490,"[139.749,35.687]",0,"[null,null]",,False,False,True,Tokyo,"[[1590,1867,""Edo"",""Q215646""]]",ww2-268|ww2-462|ww2-436|ww2-459|ww2-484|ww2-495|ww2-498|ww2-959|jp-805|jp-863|jp-864|jp-817|jp-826,0,0,0,0
+Amsterdam,gazetteer,city:1159151519,capital,Amsterdam,727,"[4.915,52.352]",0,"[1300,null]",,False,True,True,Amsterdam,[],wh-676,0,0,0,0
+Baghdad,gazetteer,city:1159151547,capital,Baghdad,1530,"[44.392,33.341]",0,"[762,null]",,False,False,True,Baghdad,[],wh-470|wh-473|wh-597|ru-068,0,0,0,0
+Buenos Aires,gazetteer,city:1159151559,capital,Buenos Aires,1486,"[-58.399,-34.601]",0,"[1580,null]",,False,False,False,Buenos Aires,[],wh-858,0,0,0,0
+Manila,gazetteer,city:1159151525,capital,Manila,1461,"[120.98,14.606]",0,"[1571,null]",,False,False,False,Manila,[],wh-678|ww2-489|ww2-801,0,0,0,0
+"Delhi,New Delhi",gazetteer,city:1159151541,capital,New Delhi,987,"[77.2,28.6]",0,"[1911,null]",,False,False,False,New Delhi,[],in-604|in-636|in-694,0,0,0,0
+"Hanyang,Seoul",gazetteer,city:1159151523,capital,Seoul,8684,"[126.998,37.568]",0,"[1395,null]",,False,False,False,Seoul,"[[1399,1401,""Hanseong"",""Q8684""]]",ko-010|wh-725|ko-136|ko-332|jp-868,0,0,0,0
+"Buda,Budapest",gazetteer,city:1159151257,capital,Budapest,1781,"[19.081,47.502]",0,"[-30,null]",p,True,False,True,Budapest,[],wh-958|ww2-359|ru-701,0,0,0,0
+Damascus,gazetteer,city:1159151269,capital,Damascus,3766,"[36.298,33.502]","[""Dimashq""]","[-1600,null]",w,True,False,True,Damascus,[],wh-466,0,0,0,0
+Dublin,gazetteer,city:1159151309,capital,Dublin,1761,"[-6.251,53.335]",0,"[null,null]",,False,False,True,Dublin,[],,0,0,0,0
+"Thăng Long,Hanoi",gazetteer,city:1159151251,capital,Hanoi,1858,"[105.848,21.035]","[""H""]","[null,null]",,False,False,True,Hanoi,"[[1399,1401,""Đông Đô"",""Q1858""],[1592,1789,""Đông Kinh"",""Q1858""]]",,0,0,0,0
+"Lisbon,Lisboa",gazetteer,city:1159151273,capital,Lisbon,597,"[-9.147,38.725]","[""Lisboa""]","[-205,null]",w,True,False,True,Lisbon,[],wh-656,0,0,0,0
+"Prague,Praha",gazetteer,city:1159151359,capital,Prague,1085,"[14.464,50.085]","[""Praha""]","[701,null]",,False,False,True,Prague,[],ww2-122|wh-646|wh-965|ru-683|ru-711,0,0,0,0
+"Constantinople,Istanbul,Byzantium",gazetteer,city:1159151579,city,Istanbul,406,"[29.008,41.107]",0,"[1453,null]",,False,False,False,Istanbul,"[[1453,1929,""Constantinople"",""Q406""]]",wh-690|wh-808,0,0,0,0
+"Calcutta,Kolkata",gazetteer,city:1159151617,city,Kolkata,1348,"[88.323,22.497]","[""Calcutta""]","[null,null]",,False,False,True,Kolkata,"[[1690,2000,""Calcutta"",""Q1348""]]",wh-837|ww2-523|in-564|in-534|in-675,0,0,0,0
+"Bombay,Mumbai",gazetteer,city:1159151611,city,Mumbai,1156,"[72.855,19.019]","[""Bombay""]","[1507,null]",,False,False,False,Mumbai,"[[1534,1660,""Bombaim"",""Q1156""],[1661,1994,""Bombay"",""Q1156""]]",wh-839|in-578|in-587,0,0,0,0
+"New Amsterdam,New York,New York City",gazetteer,city:1159151575,city,New York City,60,"[-73.982,40.752]","[""New York"",""New York-Newark""]","[1624,null]",,False,False,False,New York City,[],wh-907|wh-995|us-189|ps-053|ps-059|us-210|ww2-911|ps-210|us-446|us-546|us-617|us-699|us-790|us-793|us-746|eg-624|jp-834,0,0,0,0
+Rio de Janeiro,gazetteer,city:1159151619,city,Rio de Janeiro,8678,"[-43.227,-22.923]",0,"[1565,null]",,False,False,False,Rio de Janeiro,[],wh-862,0,0,0,0
+Sydney,gazetteer,city:1159151623,city,Sydney,3130,"[151.183,-33.918]",0,"[null,null]",,False,False,True,Sydney,[],,0,0,0,0
+"Madras,Chennai",gazetteer,city:1159151431,city,Chennai,1352,"[80.278,13.092]","[""Madras""]","[null,null]",,False,False,True,Chennai,"[[1639,1995,""Madras"",""Q1352""]]",,0,0,0,0
+"Delhi,New Delhi",gazetteer,city:1159151405,city,Delhi,1353,"[77.228,28.672]",0,"[-510,null]",,False,False,True,Delhi,[],wh-552|ww2-529|in-304|in-305|in-306|in-307|in-309|in-332|in-334|in-451|in-452|in-456|in-459|in-460|in-468|in-480|in-544|in-545|in-567|in-732|in-838,0,0,0,0
+"Milan,Milano",gazetteer,city:1159151315,city,Milan,490,"[9.203,45.472]","[""Milano""]","[-600,null]",,False,False,True,Milan,[],rm-580,0,0,0,0
+"Naples,Napoli",gazetteer,city:1159151313,city,Naples,2634,"[14.243,40.842]","[""Napoli""]","[-750,null]",p,True,False,True,Naples,[],rm-153,0,0,0,0
+Philadelphia,gazetteer,city:1159151243,city,Philadelphia,1345,"[-75.172,40.002]",0,"[1682,null]",,False,False,False,Philadelphia,[],wh-753|wh-754|wh-756|us-160|us-226|us-233|us-242|us-283|us-427|us-502|us-507|us-564,0,0,0,0
+"St Petersburg,Saint Petersburg,Leningrad",gazetteer,city:1159151291,city,Saint Petersburg,656,"[30.314,59.941]","[""St. Petersburg"",""Sankt Peterburg|Saint Petersburg""]","[1703,null]",,False,False,False,Saint Petersburg,[],wh-811|ru-276|ru-289|ru-296|ru-310|ru-315|ru-319|ru-325|ru-378|ru-380|ru-381|ru-333|ru-398|ru-405|ru-416|ru-417|ru-476|ru-477|ru-486|ru-512|ru-516|ru-519|ru-522|ru-782|ru-970|ru-995,0,0,0,0
+Salvador,gazetteer,city:1159151453,city,Salvador,36947,"[-38.482,-12.968]",0,"[null,null]",,False,False,True,Salvador,[],,0,0,0,0
+Madurai,gazetteer,city:1159150987,city,Madurai,228405,"[78.118,9.922]",0,"[-30,null]",p,True,False,True,Madurai,[],in-170|in-265|in-266|in-271|in-293|in-300,0,0,0,0
+Bursa,gazetteer,city:1159149373,city,Bursa,40738,"[29.068,40.202]",0,"[-202,null]",o,False,False,True,Bursa,[],rm-533,0,0,0,0
+"Florence,Firenze",gazetteer,city:1159149751,city,Florence,2044,"[11.25,43.78]",0,"[null,null]",,False,False,True,Florence,[],wh-623|wh-624|wh-629|wh-634|gr-880|rm-729|ru-151,0,0,0,0
+"Kyoto,Heian-kyo",gazetteer,city:1159149967,city,Kyoto,34600,"[135.748,35.032]",0,"[794,null]",,False,False,True,Kyoto,[],wh-538|wh-539|wh-542|wh-543|wh-721|wh-844|jp-112|jp-117|jp-120|jp-130|jp-145|jp-149|jp-156|jp-168|jp-191|jp-192|jp-193|jp-200|jp-206|jp-251|jp-262|jp-266|jp-278|jp-297,0,0,0,0
+Tabriz,gazetteer,city:1159150135,city,Tabriz,80053,"[46.299,38.088]",0,"[null,null]",,False,False,True,Tabriz,[],,0,0,0,0
+Homs,gazetteer,city:1159147871,city,Homs,131301,"[36.718,34.732]","[""Hims""]","[null,null]",,False,False,True,Homs,[],,0,0,0,0
+"Cusco,Cuzco",gazetteer,city:1159150611,town,Cuzco,5582862,"[-71.972,-13.525]","[""Cusco""]","[1201,null]",,False,False,True,Cuzco,[],wh-613,0,0,0,0
+Palermo,gazetteer,city:1159150805,town,Palermo,2656,"[13.348,38.127]",0,"[null,null]",,False,False,True,Palermo,[],,0,0,0,0
+"Québec,Quebec City",gazetteer,city:1159151065,town,Quebec City,2145,"[-71.246,46.84]","[""Québec""]","[1608,null]",,False,False,False,Quebec City,[],wh-681|us-114|us-115|us-201|us-203,0,0,0,0
+"Samarkand,Samarqand",gazetteer,city:1159150569,town,Samarkand,5753,"[66.945,39.67]","[""Samarqand""]","[-900,null]",,False,False,True,Samarkand,[],wh-599,0,0,0,0
+Bordeaux,gazetteer,city:1159150035,town,Bordeaux,1479,"[-0.597,44.852]",0,"[null,null]",,False,False,True,Bordeaux,[],,0,0,0,0
+Chiang Mai,gazetteer,city:1159149407,town,Chiang Mai,52028,"[98.98,18.8]",0,"[null,null]",,False,False,True,Chiang Mai,[],,0,0,0,0
+Gao,gazetteer,city:1159150043,town,Gao,188904,"[-0.05,16.267]",0,"[null,null]",,False,False,True,Gao,[],,0,0,0,0
+Kraków,gazetteer,city:1159149709,town,Kraków,31487,"[19.958,50.062]",0,"[null,null]",,False,False,True,Kraków,[],ww2-151|ww2-152,0,0,0,0
+"Venice,Venezia|Venice",gazetteer,city:1159150277,town,Venice,641,"[12.335,45.439]",0,"[421,null]",,False,False,True,Venice,[],rm-019|wh-536,0,0,0,0
+Edinburgh,gazetteer,city:1159146365,town,Edinburgh,23436,"[-3.219,55.948]",0,"[null,null]",,False,False,True,Edinburgh,[],,0,0,0,0
+"Malacca,Melaka",gazetteer,city:1159148319,town,Melaka City,61089,"[102.246,2.206]","[""Malacca"",""Melaka""]","[null,null]",,False,False,True,Melaka City,[],wh-565,0,0,0,0
+"Bruges,Brugge",gazetteer,city:1159144553,town,Bruges,12994,"[3.23,51.22]","[""Brugge""]","[null,null]",,False,False,True,Bruges,[],,0,0,0,0
+Granada,gazetteer,city:1159136105,town,Granada,205648,"[-85.95,11.934]","[""Granada‎""]","[null,null]",,False,False,True,Granada,[],,0,0,0,0
+Ayutthaya,gazetteer,city:1159134449,town,Phra Nakhon Si Ayutthaya,203370,"[100.568,14.359]","[""Ayutthaya""]","[null,null]",,False,False,True,Phra Nakhon Si Ayutthaya,[],,0,0,0,0
+Kaesong,gazetteer,city:1159129631,town,Kaesong,109079,"[126.564,37.964]",0,"[null,null]",,False,False,True,Kaesong,[],ko-291|ko-306|ko-307|ko-339|ko-390|ko-347|ko-366,0,0,0,0
+Buenos Aires,gazetteer,lake:87,lake,Buenos Aires,0,"[-71.409,-46.511]",null,"[null,null]",,False,False,True,Buenos Aires,[],,0,0,0,0
+"Dadu,Khanbaliq,Beijing,Beiping",gazetteer,river:1159116839,river,Dadu,1075393,"[101.88,30.908]",0,"[null,null]",,False,False,True,Dadu,[],,0,0,0,0
+Madurai,gazetteer,reg:1159102767,island,Madura Island,208134,"[113.313,-7.049]","[""Madura I.""]","[null,null]",,False,False,True,Madura Island,[],,0,0,0,0
+"Pagan,Bagan",gazetteer,pt:1159104751,island,Pagan,1126761,"[145.785,18.12]",0,"[null,null]",,False,False,True,Pagan,[],,0,0,0,0
+Berwick,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Avignon,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Gniezno,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Söğüt,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Acre,Akko",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Famagusta,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Ruad,Arwad",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Devagiri,Daulatabad",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Martaban,Mottama",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Angkor,Yasodharapura,Angkor Wat",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Urasoe,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Mrauk U,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Ava,Inwa",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+"Chittorgarh,Chittor",no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Ranthambore,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Myinsaing,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Falkirk,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Stirling,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0
+Bapheus,no exact registry name or alias,,,,,,,,,,,,,,,0,0,0,0

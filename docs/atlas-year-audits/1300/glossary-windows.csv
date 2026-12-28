@@ -1,0 +1,8 @@
+key,result,before,after
+Eastern_Ganga_dynasty,add,null,"[84.42,20.57,""polity"",""pol:eastern_ganga_dynasty"",1300,11.91,80.973,17.566,87.101,22.907]"
+Golden_Horde,update,"[59.078,48.812,""polity"",""pol:golden_horde"",1294,1.67,24.887,38.798,85.67,56.595]","[59.078,48.812,""polity"",""pol:golden_horde"",1300,1.67,24.887,38.798,85.67,56.595]"
+Hoysala_Empire,add,null,"[76.192,13.855,""polity"",""pol:hoysala_empire"",1300,19.9,74.641,12.741,78.185,14.722]"
+Kakatiya_dynasty,add,null,"[78.743,17.024,""polity"",""pol:kakatiya_dynasty"",1300,9.09,75.302,13.583,83.166,19.701]"
+Pandya_dynasty,update,"[77.837,9.694,""polity"",""pol:pandya"",592,19.1,76.244,8.078,79.881,10.952]","[77.953,11.264,""polity"",""pol:pandya"",1300,12.12,74.871,8.092,80.329,13.742]"
+Principality_of_Tver,add,null,"[36.976,57.352,""polity"",""pol:principality_of_tver"",1399,40,35.856,56.731,37.847,57.835]"
+Seuna_(Yadava)_dynasty,add,null,"[77.238,20.302,""polity"",""pol:seuna_dynasty"",1300,6.9,72.663,13.716,83.132,23.296]"

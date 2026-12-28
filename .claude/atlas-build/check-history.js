@@ -503,7 +503,14 @@ function run() {
     const horde = "pol:golden_horde|self|35.9,48.9";
     const hordeSpur = [[36.079, 48.91875], [35.807, 48.7865], [36.079, 48.91875]]
       .map((pt) => pt.map((v) => Math.round(v / Q)));
+    // Atlas 1300 A6. One open Bohemian arc retraces 1,511 and 2,390 m
+    // of the preceding arc before returning to the exterior. Both offsets
+    // of the longest segment are inside 5981.1. Pin the entire path in
+    // history quanta and require both reversed segments on the same ring.
+    const bohemia = "pol:kingdom_of_bohemia|self|14.3,51.0";
+    const bohemiaLine = [[57215, 203879], [57135, 203899], [57000, 203910], [56974, 203921]];
     const KNOWN_ONE_SIDED = {
+      [bohemia]: "Bohemia, 1300. The open line doubles back inside the northern boundary (1300 audit A6).",
       [horde]: "Golden Horde, 1399–1401. Both offsets land inside the face beside the Lithuanian junction.",
       [peipus]: "Lake Peipus, 1600–01. The Russian and Commonwealth edges separate just north of the shared arc.",
       "pol:macedon|self|73.5,35.7": "Cliopatria carries the Macedonian Empire's polygon twice in -323..-319 (the rows \"(Macedonian Empire)\" and \"Macedonian Empire\" both hold the point): the conflation leaves a seam inside the face",
@@ -554,6 +561,19 @@ function run() {
         if (rk === peipus && (y !== 1600 || years[yi + 1] !== 1602 || lineKey(g) !== peipusLine)) rk += "|unexpected";
         if (rk === horde && (y !== 1399 || years[yi + 1] !== 1402 || found.has(rk) ||
           g.length !== hordeSpur.length || !g.every((pt, i) => pt[0] === hordeSpur[i][0] && pt[1] === hordeSpur[i][1]))) rk += "|unexpected";
+        if (rk === bohemia) {
+          const same = (p, q) => p[0] === q[0] && p[1] === q[1];
+          const returns = T.faces[own].rings.some((ring) => {
+            const j = ring.findIndex((ref) => Math.abs(ref) - 1 === a);
+            if (j < 0) return false;
+            const prev = ring[(j + (ring[j] > 0 ? -1 : 1) + ring.length) % ring.length];
+            const line = geom(Math.abs(prev) - 1, LODS - 1);
+            const end = (prev > 0) === (ring[j] > 0) ? line.slice(-3).reverse() : line.slice(0, 3);
+            return end.length === 3 && end.every((pt, i) => same(pt, bohemiaLine[i]));
+          });
+          if (Q !== 0.00025 || y !== 1300 || years[yi + 1] !== 1301 || found.has(rk) || !returns ||
+            g.length !== bohemiaLine.length || !g.every((pt, i) => same(pt, bohemiaLine[i]))) rk += "|unexpected";
+        }
         let e = found.get(rk); if (!e) found.set(rk, e = { why, arc: a, years: [] }); e.years.push(y);
       }
     }
