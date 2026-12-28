@@ -124,12 +124,12 @@
   }
  },
  "original": {
-  "expected": 1714,
-  "verified": 1714,
-  "cameras": 92,
+  "expected": 1742,
+  "verified": 1742,
+  "cameras": 93,
   "frames": {
-   "map": 818,
-   "full": 818,
+   "map": 832,
+   "full": 832,
    "personal": 78
   },
   "box_pairs": 1054,
@@ -149,14 +149,14 @@
     "other": 11
    }
   },
-  "matched_year_pairs": 1316,
-  "nonzero_pixels": 1316,
+  "matched_year_pairs": 1340,
+  "nonzero_pixels": 1340,
   "annual_changes": {
-   "live": 218,
+   "live": 224,
    "labels": 76,
    "positions": 91,
    "marks": 0,
-   "stack": 25,
+   "stack": 27,
    "selection": 0
   },
   "reader_attempts": {
