@@ -1,0 +1,45 @@
+card,name,first_tag,timeline,series,new,installed_places,candidate_title,candidate_max
+ru-076,Novgorod Republic,state,null,novgorod,False,pol:novgorod,Novgorod Republic,1468
+ru-079,Vladimir-Suzdal,state,null,vladimir_suzdal,False,pol:vladimir_suzdal,Principality of Rostov-Suzdal,1236
+wh-436,Byzantine Empire,state,null,byzantium,False,pol:byzantium,Eastern Roman Empire,561
+wh-485,Mamluk Sultanate,state,null,mamluk_egypt,False,pol:mamluk_egypt,Mamluk Sultanate,1516
+wh-548,Delhi Sultanate,state,null,delhi_sultanate,False,pol:delhi_sultanate,Delhi Sultanate,1333
+wh-555,Majapahit,state,null,majapahit,False,pol:majapahit,Majapahit,1363
+wh-594,Mongol Empire,state,null,ilkhanate,True,pol:mongol,Ilkhanate,1300
+wh-594,Mongol Empire,state,null,chagatai_khanate,True,pol:mongol,Chagatai Khanate,1300
+wh-598,Golden Horde,state,null,golden_horde,False,pol:golden_horde,Golden Horde,1300
+wh-622,Italian city-states,state,null,venice,False,pol:florence|pol:genoa|pol:milan|pol:papal_states|pol:pisa|pol:savoy|pol:venice,Venice,1687
+wh-622,Italian city-states,state,null,kingdom_of_naples,True,pol:florence|pol:genoa|pol:milan|pol:papal_states|pol:pisa|pol:savoy|pol:venice,Kingdom of Naples,1300
+wh-675,Portuguese Empire,state,null,portugal_1800,False,pol:portugal_1800|pol:portuguese_ceylon|pol:portuguese_colonies_1800|pol:portuguese_empire|pol:portuguese_overseas,Kingdom of Portugal,1600
+in-265,Pandya dynasty,dynasty,null,pandya,False,city:1159150987|pol:pandya,Pandya dynasty,1300
+wh-726,Atlantic slave trade,event,"{""from"":""1501"",""to"":""1866""}",portugal_1800,False,pl:q968662|pol:denmark_norway|pol:french_republic|pol:great_britain|pol:oyo_empire|pol:portugal_1800|pol:saint_domingue|pol:spain_1800,Kingdom of Portugal,1600
+wh-497,Holy Roman Empire,state,null,kingdom_of_bohemia,False,pol:brandenburg_electorate|pol:electorate_of_saxony|pol:hre_minor_states|pol:kingdom_of_bohemia|pol:saxony_1800,Kingdom of Bohemia,1300
+fl-021,United Kingdom,place,null,scotland,False,pol:england|pol:ireland_1800|pol:scotland,Kingdom of Scotland,1595
+fl-021,United Kingdom,place,null,england,False,pol:england|pol:ireland_1800|pol:scotland,England,1429
+fd-021,United Kingdom,place,null,scotland,False,pol:england|pol:ireland_1800|pol:scotland,Kingdom of Scotland,1595
+fd-021,United Kingdom,place,null,england,False,pol:england|pol:ireland_1800|pol:scotland,England,1429
+gw-021,United Kingdom,place,null,scotland,False,adm0:gbr|pol:great_britain|pol:scotland,Kingdom of Scotland,1595
+in-266,Madurai,city,null,pandya,True,city:1159150987|pol:madurai_nayaks,Pandya dynasty,1300
+wh-520,Reconquista,event,"{""from"":""0711"",""to"":""1492-01-02""}",emirate_of_granada,False,pol:crown_of_aragon|pol:crown_of_castile|pol:emirate_of_granada,Emirate of Granada,1300
+wh-520,Reconquista,event,"{""from"":""0711"",""to"":""1492-01-02""}",crown_of_aragon,False,pol:crown_of_aragon|pol:crown_of_castile|pol:emirate_of_granada,Crown of Aragon,1399
+wh-520,Reconquista,event,"{""from"":""0711"",""to"":""1492-01-02""}",crown_of_castile,False,pol:crown_of_aragon|pol:crown_of_castile|pol:emirate_of_granada,Crown of Castile,1399
+ru-115,Union of Krewo,event,"{""at"":""1385-08-14""}",grand_duchy_of_lithuania,False,pol:grand_duchy_of_lithuania|pol:kingdom_of_poland|pol:teutonic_state,Grand Duchy of Lithuania,1399
+ru-146,Vasily I,ruler,"{""from"":""1389"",""to"":""1425""}",grand_duchy_of_lithuania,False,pol:grand_duchy_of_lithuania|pol:grand_principality_of_moscow,Grand Duchy of Lithuania,1399
+ru-113,Grand Duchy of Lithuania,state,null,grand_duchy_of_lithuania,False,pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,1399
+ru-114,Algirdas,ruler,"{""from"":""1345"",""to"":""1377""}",grand_duchy_of_lithuania,False,city:1159150809|pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,1399
+wh-688,Mehmed II,person,"{""from"":""1451-02"",""to"":""1481-05-03""}",empire_of_trebizond,False,pl:q16869|pol:empire_of_trebizond,Empire of Trebizond,1399
+in-333,Timur's invasion of India,war,null,delhi_sultanate,False,pol:delhi_sultanate,Delhi Sultanate,1333
+in-334,Timur's sack of Delhi,battle,null,delhi_sultanate,False,city:1159151405|pol:delhi_sultanate,Delhi Sultanate,1333
+ru-135,Tver uprising,event,"{""at"":""1327-08-15""}",principality_of_tver,False,city:1159149539|pol:principality_of_tver,Principality of Tver,1399
+ru-138,Dmitry Donskoy,ruler,"{""from"":""1359"",""to"":""1389""}",principality_of_tver,False,pol:principality_of_tver,Principality of Tver,1399
+ru-116,Berke,ruler,"{""from"":""1257"",""to"":""1266""}",ilkhanate,True,,Ilkhanate,1300
+hs-401,Mongol Empire,empire,null,ilkhanate,True,pol:mongol,Ilkhanate,1300
+ru-134,Mikhail of Tver,ruler,null,principality_of_tver,True,city:1159149539,Principality of Tver,1399
+ru-165,Principality of Tver,state,null,principality_of_tver,True,city:1159149539,Principality of Tver,1399
+in-293,Jatavarman Sundara Pandyan I,ruler,null,pandya,True,city:1159150987,Pandya dynasty,1300
+in-247,Hoysala Empire,empire,null,hoysala_empire,True,,Hoysala Empire,1300
+in-244,Kakatiya dynasty,dynasty,null,kakatiya_dynasty,True,,Kakatiya dynasty,1300
+in-245,Rudrama Devi,ruler,null,kakatiya_dynasty,True,,Kakatiya dynasty,1300
+in-246,Warangal,city,null,kakatiya_dynasty,True,,Kakatiya dynasty,1300
+in-243,Seuna dynasty,dynasty,null,seuna_dynasty,True,,Seuna dynasty,1300
+in-219,Eastern Ganga dynasty,dynasty,null,eastern_ganga_dynasty,True,,Eastern Ganga dynasty,1300
