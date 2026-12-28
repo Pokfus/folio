@@ -303,7 +303,7 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   `reviewEstimateMs(ids)` sums, per card, the reader's own median seconds in that card's collection
   (`paceTable()`, read off the last `PACE_ROWS` rows of `S.revlog`; `PACE_DEFAULT_S` where there is no
   history) — never a flat per-card constant, which was the first review's objection. **Since Oct 2026
-  (on request) the banner is a `<div>` with no Start button and no click** — it states the day, and the
+  (on request) the banner is a `<div>` with no Start button** — it states the day, and the
   rows under it start the sessions (the pooled `{type:"review"}` session has no route any more). Its
   three piles, the estimate and Spark's illustration read **`listPiles()`**: the sum of the rows the reader can SEE
   (`entryPiles`, which now also hands back the card ids behind its counts), not the pooled draw of
@@ -317,11 +317,15 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   sheet is gone too (Oct 2026, on request: "the daily study banner should have no long press menu")**: it opened
   the pooled review's own options (`openReviewMenu`), which nothing can start a session with any more, so the
   div lost its tab stop and keeps only its `group` role and label.
-- **Spark's Daily study illustration** follows the first row contributing cards to the three piles
+- **Spark's Daily study illustration** opens on the first row contributing cards to the three piles
   (`firstEntry`). A subdeck uses its root collection's picture. A folded personal group uses the first
-  card's collection. The library scene covers an empty day or a collection without artwork. Only the
-  first-visit tutorial keeps the greeting frog. To illustrate another collection, add its id to
-  `SPARK_STUDY_ART` and save `<id>.webp` in four directories under `spark/study/`. Put the transparent
+  card's collection. The library scene covers an empty day or a collection without artwork. With
+  multiple scenes, swipe left for the next subject or right for the previous one. The chevrons and
+  arrow keys follow the same order. `sparkStudyScenes` reads `adRows` in list order and includes
+  finished subjects, counting each illustration once. `data-own-swipe` keeps these gestures on Home.
+  The scenery, subject and lower edge change together while the study totals stay in place.
+  Only the first-visit tutorial keeps the greeting frog. To illustrate another collection, add its id
+  and edge colour to `SPARK_STUDY_EDGES` and save `<id>.webp` in four directories under `spark/study/`. Put the transparent
   subject, sparkles and contact shadow in `subject/`. Match the rounded shapes and simple shading of
   Spark's chest. Give each collection its own palette and frame the scenery for `phone/` (1860 × 900,
   through 640px), `tablet/` (2150 × 750, through 980px) and `desktop/` (2640 × 660). On phones the

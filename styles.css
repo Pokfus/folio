@@ -11950,8 +11950,24 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){
   background:var(--sky);
   text-shadow:0 1px 2px #080E20ED,0 1px 5px #080E20A6;
 }
-.rv-banner .study-scene, .rv-banner .study-subject{position:absolute; pointer-events:none; user-select:none;}
-.rv-banner .study-scene{inset:0;}
+.rv-banner .study-art, .rv-banner .study-scene, .rv-banner .study-subject{position:absolute; pointer-events:none; user-select:none;}
+.rv-banner .study-art, .rv-banner .study-scene{inset:0;}
+/* Keep the marks in the narrow margins, with a larger tap target on each side. */
+.rv-banner[data-own-swipe]{touch-action:pan-y pinch-zoom; user-select:none;}
+.rv-banner .study-chevron{
+  position:absolute; top:50%; transform:translateY(-50%); z-index:2;
+  width:44px; height:48px; display:flex; align-items:center; padding:0 clamp(7px,1.3vw,16px);
+  border:0; border-radius:10px; background:transparent; color:#FFF; cursor:pointer;
+}
+.rv-banner .study-prev{left:0;}
+.rv-banner .study-next{right:0; justify-content:flex-end;}
+.rv-banner .study-chevron::before{
+  content:""; flex:none; width:8px; height:8px; border:solid currentColor; border-width:0 2.5px 2.5px 0;
+  transform:rotate(135deg); filter:drop-shadow(0 1px 2px #080E20);
+}
+.rv-banner .study-next::before{transform:rotate(-45deg);}
+.rv-banner .study-chevron:focus-visible{outline:2px solid #FFF; outline-offset:-3px;}
+.rv-banner .study-chevron:is(:hover,:focus-visible){color:#FFEB66;}
 .rv-banner .study-scene img{display:block; width:100%; height:100%; object-fit:cover;}
 .rv-banner .study-scene::after{
   content:""; position:absolute; inset:0;
@@ -12306,6 +12322,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .page .rv-banner.hero .meta{min-height:clamp(80px,25vw,117px); align-items:flex-start;}
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){padding:0;}
   .rv-banner .study-subject{--top:8px; --counts:60px; top:var(--top); height:calc(100% - var(--top) - var(--counts));}
+  .rv-banner .study-chevron{top:calc(50% + 10px);}
   .rv-banner.done .study-subject{--top:42px;} /* leave the corner clear for the check or seal */
   body[data-theme="spark"] .page .rv-banner:not(.hero) .body{padding-top:18px;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) :is(.hero-eyebrow,.review-title,.desc){margin-inline:17px 37%;}

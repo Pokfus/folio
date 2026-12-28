@@ -34553,8 +34553,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <span class="dk-chev-gap" aria-hidden="true"></span>
     </div>`;
   }
-  // Only shipped collection ids can name a file. A custom deck, an unillustrated
-  // collection or an empty day gets the book without looking further down the list.
+  // Only shipped collection ids can name a file. Other decks share the library scene.
   // The embossed edge uses a darker shade of each scene's lower fifth,
   // averaged across the phone, tablet and desktop artwork.
   const SPARK_STUDY_EDGES = new Map([
@@ -34576,12 +34575,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const path = (layer) => "spark/study/" + layer + "/" + file;
     return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
   }
-  function sparkStudyId(pile) {
-    // A subdeck belongs to its collection. A folded personal group can contain several.
+  function sparkStudyScenes(pile) {
+    const sceneOf = (c) => c && SPARK_STUDY_EDGES.has(c.id) ? c.id : "book";
+    // Open on the first row with work. A folded personal group can contain several subjects.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
-    return collection && SPARK_STUDY_EDGES.has(collection.id) ? collection.id : "book";
+    const id = sceneOf(collection);
+    // Browse in Home order, including finished subjects. Subdecks share their root's scene.
+    const ids = new Set();
+    for (const { review } of adRows) {
+      if (review && !isGroupId(review)) ids.add(sceneOf(rootCollectionOf(NODE_BY_ID[review])));
+    }
+    ids.add(id);   // keep the library as the starting scene on a quiet day
+    return { id, ids: [...ids] };
   }
   function sparkStudyArt(id) {
     // Let the browser switch scenery on rotation. The subject fits independently
@@ -34593,6 +34600,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <img src="${art.desktop}" alt="">
       </picture>
       <img class="study-subject" src="${art.subject}" alt="">`;
+  }
+  function studySceneName(id) {
+    return id === "book" ? "Library" : nodeTitle(NODE_BY_ID[id]);
+  }
+  function wireStudyScenes(banner, step) {
+    // The banner survives a fold, even though its controls are redrawn.
+    let start = null, swiped = false;
+    banner.addEventListener("pointerdown", (e) => {
+      swiped = false;
+      start = banner.hasAttribute("data-own-swipe") && e.isPrimary && e.button === 0 ? e : null;
+    });
+    banner.addEventListener("pointercancel", () => { start = null; });
+    banner.addEventListener("pointerup", (e) => {
+      const down = start;
+      start = null;
+      if (!down || down.pointerId !== e.pointerId) return;
+      const dx = e.clientX - down.clientX, dy = e.clientY - down.clientY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * SWIPE_RATIO) return;
+      swiped = true;
+      step(dx < 0 ? 1 : -1);
+    });
+    banner.addEventListener("click", (e) => {
+      const button = e.target.closest(".study-chevron");
+      if (button && !(swiped && e.detail)) step(button.classList.contains("study-next") ? 1 : -1);
+    });
+    banner.addEventListener("keydown", (e) => {
+      if (!e.target.closest(".study-chevron") || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+      e.preventDefault();
+      step(e.key === "ArrowRight" ? 1 : -1);
+    });
   }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
@@ -35672,7 +35709,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const reviewDone = rvState(pile).done;
     const reviewWon = rvState(pile).won;
     // first-run hero: one sentence of purpose and a single way in — the normal banner takes over after the first card
-    const studyId = fresh ? null : sparkStudyId(pile);
+    let scenes = fresh ? null : sparkStudyScenes(pile);
     const bannerHTML = fresh
       ? `<button class="banner rv-banner hero" id="b-review" style="--tile:${esc(reviewHue())}">
           <div class="body">
@@ -35698,7 +35735,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(studyId)}">${rvBannerInner(pile, studyId)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(scenes.id)}">${rvBannerInner(pile)}</div>`;
+    async function stepStudyScene(dir) {
+      const { ids } = scenes;
+      const id = ids[(ids.indexOf(scenes.id) + dir + ids.length) % ids.length];
+      scenes.id = id;
+      const banner = root.querySelector("#b-review");
+      const currentArt = banner.querySelector(".study-art");
+      // Keep the current picture until both layers are ready, even on a slow connection.
+      const next = document.createElement("div");
+      next.className = "study-art";
+      next.innerHTML = sparkStudyArt(id);
+      try { await Promise.all([...next.querySelectorAll("img")].map((img) => img.decode())); }
+      catch { return; }
+      if (scenes.id !== id || !currentArt.isConnected) return;
+      banner.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
+      banner.querySelector(".study-scene-name").textContent = studySceneName(id);
+      currentArt.before(next);
+      if (prefersReducedMotion() || !currentArt.animate) currentArt.remove();
+      else currentArt.animate({ opacity: [1, 0] }, 180).onfinish = () => currentArt.remove();
+    }
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35708,16 +35764,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      const id = sparkStudyId(p);
-      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
-      rb.innerHTML = rvBannerInner(p, id);
+      scenes = sparkStudyScenes(p);
+      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(scenes.id));
+      rb.innerHTML = rvBannerInner(p);
+      rb.toggleAttribute("data-own-swipe", scenes.ids.length > 1);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
       if (rg) { rg.classList.toggle("rv-done", st.done); rg.classList.toggle("rv-won", st.won); }
     }
-    function rvBannerInner(pile, id) {
+    function rvBannerInner(pile) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${sparkStudyArt(id)}${doneMarkHTML(st.done, st.won)}
+      return `<div class="study-art">${sparkStudyArt(scenes.id)}</div>${doneMarkHTML(st.done, st.won)}
+          ${scenes.ids.length > 1 ? `<button class="study-chevron study-prev" type="button" aria-label="Previous subject illustration"></button>
+            <span class="vh study-scene-name" role="status">${esc(studySceneName(scenes.id))}</span>
+            <button class="study-chevron study-next" type="button" aria-label="Next subject illustration"></button>` : ""}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is
@@ -35942,8 +36002,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         route(key);
       });
     });
-    /* THE ORDINARY BANNER TAKES NO CLICK (Oct 2026, on request) — see its markup. Only the first-run hero
-       is wired, and it goes to the collections. */
+    // The ordinary banner only changes illustrations. The first-run hero starts the tutorial.
+    if (!fresh) {
+      const banner = root.querySelector("#b-review");
+      banner.toggleAttribute("data-own-swipe", scenes.ids.length > 1);
+      wireStudyScenes(banner, stepStudyScene);
+    }
     if (fresh) root.querySelector("#b-review").addEventListener("click", () => {
       /* The chest chip and the "+ New group" span both used to be targets INSIDE this button and were
          deferred to here. Both have left it (Aug 2026, on request) — the chest to `#chestSlot` above the

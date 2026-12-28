@@ -161,6 +161,21 @@ const SETTINGS = {
     check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
     const edge = () => page.locator("#b-review").evaluate((el) => getComputedStyle(el).boxShadow);
     const worldEdge = await edge();
+    const banner = page.locator("#b-review");
+    const nextScene = banner.getByRole("button", { name: "Next subject illustration" });
+    const prevScene = banner.getByRole("button", { name: "Previous subject illustration" });
+    const shown = (id) => banner.locator('.study-subject[src$="/' + id + '.webp"]').waitFor({ timeout: 5000 });
+    const counts = await banner.locator(".body").innerText();
+    await nextScene.click();
+    await shown("astro");
+    check("the right chevron changes both layers and the edge, leaving the totals alone",
+      await art() === "astro" && await edge() !== worldEdge && await banner.locator(".body").innerText() === counts);
+    await nextScene.press("ArrowRight");
+    await shown("egypt");
+    check("the scene wraps to the first subject, including finished subjects", await art() === "egypt");
+    await prevScene.click();
+    await shown("astro");
+    check("the left chevron wraps back to the last subject", await art() === "astro");
     await fold.click();
     check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
     check("Egypt has its own banner edge", await edge() !== worldEdge);
@@ -171,12 +186,46 @@ const SETTINGS = {
     await fold.click();
     check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
     check("folding restores the world banner edge", await edge() === worldEdge);
+    // Send actual touch input so page navigation and browser gesture handling are both in play.
+    const cdp = await page.context().newCDPSession(page);
+    const swipe = async (dx, dy = 0) => {
+      await banner.scrollIntoViewIfNeeded();
+      const box = await banner.boundingBox();
+      for (let i = 0; i <= 5; i++) {
+        const x = box.x + box.width / 2 + dx * (i / 5 - .5), y = box.y + box.height / 2 + dy * (i / 5 - .5);
+        await cdp.send("Input.dispatchTouchEvent", { type: i ? "touchMove" : "touchStart", touchPoints: [{ x, y }] });
+      }
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    };
+    await swipe(140);
+    await shown("egypt");
+    check("swiping right shows the previous subject after a fold", await art() === "egypt");
+    await swipe(-140);
+    await shown("geo-world");
+    check("swiping left skips duplicate subdeck pictures and stays on Home",
+      await art() === "geo-world" && await page.evaluate(() => location.hash === "#home"));
+    await swipe(-12, -90);
+    await page.waitForTimeout(250);
+    check("vertical scrolling leaves the illustration alone", await art() === "geo-world");
+    await cdp.detach();
     for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
       await page.locator('.active-deck[data-review="' + id + '"]').dispatchEvent("contextmenu");
       await page.locator('.dm-item[data-act="skip"]').dispatchEvent("click");
       await page.locator('.active-deck[data-review="' + id + '"] .dkc-new.dkc-zero').waitFor({ state: "attached" });
       check("after skipping " + id + " Spark shows " + next, await art() === next);
     }
+    await page.waitForTimeout(750);  // wireHoldMenu swallows the click after a context menu for 700 ms
+    await nextScene.click();
+    await shown("egypt");
+    check("on an empty day the reader can still browse the listed subjects", await art() === "egypt");
+    await page.close();
+  }
+  {
+    const page = await newPage({ settings: SETTINGS, active: ["egypt", "eg-early"] });
+    await page.goto(base + "#home");
+    await page.waitForSelector("#b-review .study-subject");
+    check("a single subject with subdecks has no scene controls or swipe override",
+      !await page.$("#b-review .study-chevron, #b-review[data-own-swipe]"));
     await page.close();
   }
 
