@@ -4630,10 +4630,10 @@
     ]
   },
   "Anthropoid_coffin": {
-    "reviewedOn": "2026-12-26",
-    "digest": "e4d52d0c7772f54dabe7",
-    "cardDigest": "5da4fa401b857f76e4ad",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "34483e8850ca8c89febb",
+    "cardDigest": "bf9f5d463ccc291f838f",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -4642,25 +4642,44 @@
     "wiki": "na",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Dodson distinguishes the first inner coffins from independent 17th Dynasty examples. MacLeod treats the link between feathers and protective goddesses as tentative. Compared eg-761 and Osiris, retained the feathered subtype as a search route. Used the Met’s public-domain view of Harmose, face and collar legible. No map for a form. No dedicated article at the literal title.",
+    "notes": "Read Dodson pp. 4–5 on the late 11th Dynasty and later independent use. Egypt’s ministry and UCL differ on the dynastic boundary. Kept both estimates apart from the Met’s Dynasty 12 burial at Meir and Harmose’s later coffin. Retained the feathered subtype as a search alias and the conditional interpretation in MacLeod. Replaced inaccessible references on eg-761 and checked its table. The Met lists wood without specifying pine. Matched the striped wig and inscribed bands to 36.3.172a, b, including the public domain flag. No dedicated article or single location. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e4d52d0c7772f54dabe7",
+        "cardDigest": "5da4fa401b857f76e4ad",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Dodson distinguishes the first inner coffins from independent 17th Dynasty examples. MacLeod treats the link between feathers and protective goddesses as tentative. Compared eg-761 and Osiris, retained the feathered subtype as a search route. Used the Met’s public-domain view of Harmose, face and collar legible. No map for a form. No dedicated article at the literal title.",
+        "issues": []
+      }
+    ]
   },
   "Boston_Green_Head": {
     "reviewedOn": "2026-12-26",
@@ -7459,10 +7478,10 @@
     ]
   },
   "Antimony": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bf2978c99fd010caa930",
+    "reviewedOn": "2026-12-28",
+    "digest": "8ffd8222eba35296c995",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7471,7 +7490,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7480,15 +7499,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the RSC entry on the semimetal and lead batteries with Dardeniz on stibnite and the Resuloğlu ore and objects. Corrected the article subtitle and checked the Early Bronze Age link. Inspected the Images of Elements CC BY 3.0 crystal, caption and notes on desktop and phone. An example in Anatolia does not locate the element.",
+    "notes": "Compared RSC and WebElements on Sb and 51. Checked stibnite and the actual Resuloğlu analytical results, including the uncertainty over intentional alloying. ATSDR section 5.2.3 documents battery grids and declining use. No date or location for an element known in compounds in antiquity. Checked the element article, lead and bronze references, wh-257 and eg-946. Avoided an ambiguous two-letter alias. Confirmed the irregular crystal and BY 3.0 source, with no named photographer. No paired card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf2978c99fd010caa930",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the RSC entry on the semimetal and lead batteries with Dardeniz on stibnite and the Resuloğlu ore and objects. Corrected the article subtitle and checked the Early Bronze Age link. Inspected the Images of Elements CC BY 3.0 crystal, caption and notes on desktop and phone. An example in Anatolia does not locate the element.",
+        "issues": []
+      }
+    ]
   },
   "Arsenic": {
     "reviewedOn": "2026-12-26",
@@ -9645,10 +9684,10 @@
     ]
   },
   "Apadana_tribute-bearers_relief": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c99f0efb4fc9c122dd31",
-    "cardDigest": "58dba153fbda3cd0dca7",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "3322cee58f2df81ff8cf",
+    "cardDigest": "249c57435d8961e5ecf0",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9657,30 +9696,50 @@
     "wiki": "na",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Schmidt on the paired stairs and Khatchadourian on the three registers, twenty-three delegations and gifts. Checked art-096 and the era of the works. Examined A.Davey’s CC BY 2.0 east stairway panel and tested the Persepolis link, zoom and references in both layouts. Two stairways, no single verified panel pin or dedicated article. Retested the numeral for the 23 groups on the staircase.",
+    "notes": "Checked Schmidt pp. 82–85 and Shahbazi on the two façades, 18 groups in rows and five on the incline. Corrected the Persian-only escort claim. Lendering’s turn of the century and Schmidt’s attribution to Xerxes are proposed datings, not a continuous construction period. Retained the broad study range on art-096 and distinguished the two estimates. Checked 81.705 m overall against 27.24 m for the south wing, both reliefs, the procession photograph, rosettes and the Flickr BY 2.0 grant. Retained both aliases and the glossary object category paired with the Visual Art sculpture classification. A palace article or pin would identify the building rather than this artwork. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c99f0efb4fc9c122dd31",
+        "cardDigest": "58dba153fbda3cd0dca7",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "na",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Schmidt on the paired stairs and Khatchadourian on the three registers, twenty-three delegations and gifts. Checked art-096 and the era of the works. Examined A.Davey’s CC BY 2.0 east stairway panel and tested the Persepolis link, zoom and references in both layouts. Two stairways, no single verified panel pin or dedicated article. Retested the numeral for the 23 groups on the staircase.",
+        "issues": []
+      }
+    ]
   },
   "Argo": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c6f1cbd430c02007d004",
+    "reviewedOn": "2026-12-28",
+    "digest": "710dbbbae6bd1e6cde9d",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9689,7 +9748,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -9698,16 +9757,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Apollodorus 1.9.16 on the builder, oars and Dodona with Odyssey 12 on the return past the rocks. Matched Jastrow’s CC BY 2.5 photograph to British Museum D 603. Tested the Golden Fleece, Athena and Hera links, relief and notes at both widths. No historical route inferred from a myth.",
+    "notes": "Kept the ship undated. The date of the Roman relief and dates of poems do not date a mythological voyage. Read Apollodorus and Apollonius on Argus and Athena, avoiding the conflicting patronymics. Compared the departure at Pagasae and Odyssey 12 on the Planctae, distinct from the Clashing Rocks. Verified the specific ship article and related heroes. Suppressed links to the ship on astro-057 and astro-066, which refer to the former constellation, and retained them on the three cards discussing the voyage or its depiction. Matched British Museum 1805,0703.301 to Marie-Lan Nguyen’s BY 2.5 photograph, including the standing helmsman. No paired card or historical route. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c6f1cbd430c02007d004",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Apollodorus 1.9.16 on the builder, oars and Dodona with Odyssey 12 on the return past the rocks. Matched Jastrow’s CC BY 2.5 photograph to British Museum D 603. Tested the Golden Fleece, Athena and Hera links, relief and notes at both widths. No historical route inferred from a myth.",
+        "issues": []
+      }
+    ]
   },
   "Augustus_of_Prima_Porta": {
     "reviewedOn": "2026-12-26",

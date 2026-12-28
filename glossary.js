@@ -21365,7 +21365,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Andokides_Painter's_bilingual_amphora": "c. 530 – 510 BCE, more narrowly c. 520 – 515 BCE",
 "Sarcophagus_of_the_Spouses": "c. 530 – 520 BCE",
 "Euphronios_Krater": "c. 515 BCE",
-"Apadana_tribute-bearers_relief": "c. 510 – 465 BCE",
+"Apadana_tribute-bearers_relief": "Around 500 BCE or under Xerxes I (486 – 465 BCE)",
 "Tomb_of_the_Diver": "c. 500 – 470 BCE",
 "Kritios": "active c. 480 – 470 BCE",
 "Berlin_Foundry_Cup": "c. 490 – 480 BCE",
@@ -25054,7 +25054,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_statue": "Royal statues attested by the First Dynasty (c. 3100 – 2890 BCE)",
 "Ancient_Egyptian_stone_vessels": "Attested by c. 4000 – 3800 BCE and into the Roman period",
 "Ancile": "Festival of Mars beginning on 1 March",
-"Androsphinx": "Attested in Egypt by the Fourth Dynasty (c. 2613 – 2494 BCE)"
+"Androsphinx": "Attested in Egypt by the Fourth Dynasty (c. 2613 – 2494 BCE)",
+"Anthropoid_coffin": "Egyptian examples from the late Eleventh Dynasty (ending c. 1985 BCE or c. 1976 BCE)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

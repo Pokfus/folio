@@ -1480,6 +1480,7 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "astro-057": ["Argo"], "astro-066": ["Argo"], // The former constellation Argo Navis.
     "astro-060": ["Plough"], // The seven stars of the Big Dipper.
     "art-009": ["Pyŏngjin", "Ivan_Pavlov"], // Engraved lines and the Moravian settlement.
     Vexillum: ["Augusta"], "rm-665": ["Augusta", "Ancient_Egypt"], // The legion and the textile's find country.
