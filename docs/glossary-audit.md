@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2373 · ongoing.** 16,738 terms, 376 complete, 675 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2374 · ongoing.** 16,738 terms, 376 complete, 675 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
@@ -719,3 +719,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2372 · 373 complete, 678 in research, 194 blocked.** Ames room, Amino acid and Ancestor bust. Figures 3 and 4 in US 2,340,856 show the room by 11 May 1940. Kept that distinct from the grant on 8 February 1944. The amino acid class has no date. Corrected the glycine exception, the Schöningen samples and the structural diagram. Dated the New Kingdom bust examples separately from the Met figure. Revised all three paired cards and checked both era settings. The 16.2-inch measurement cleared one of eight unrecognised brackets. The units suite still reports two failures. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 93 approvals restored, 804 reassessments open including 126 blocked.
 
 **1.2373 · 376 complete, 675 in research, 194 blocked.** Ancient Egyptian beer, bread and clothing. Dated the Hierakonpolis brewing residue and the flax from Tarkhan. The Giza bakeries attest bread by Dynasty 4. The paired card uses the Old Kingdom chronology through Dynasty 8. Qualified full capacity at Abydos. Replaced the shared abstract-only record on eg-842 and eg-843, added the two Met photographs to their cards and separated all three image dates from the period evidence. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 96 approvals restored, 801 reassessments open including 126 blocked.
+
+**1.2374 · Timeline correction.** Run [52299484590](https://github.com/Pokfus/folio/actions/runs/52299484590) caught a new failure on ps-417. Writing a false flag broke the difficulty check. Restored the original exclusion with `.claude/mark-undatable.js`. The filing and grant are reliable dates, but either would be misleading as the sole answer to a question about invention. The unchanged difficulty test passed 85/85. One paired card changed. Preserved the review before updating its card fingerprint. No change in approvals or queue order.

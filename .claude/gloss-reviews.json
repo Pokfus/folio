@@ -7737,7 +7737,7 @@
   "Ames_room": {
     "reviewedOn": "2026-12-28",
     "digest": "a94059aa874fea7d6bcd",
-    "cardDigest": "c4482e86a886b9145462",
+    "cardDigest": "a4697d44b442df451297",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -7756,7 +7756,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Patent 2,340,856, sheet 1, figures 3–4 and the monocular viewing passage establish a design by the filing date, ahead of the often quoted 1946 construction date. No exact invention claim. Checked Rogers figures 2–3, APA and the walking effect. On ps-417 separated filing and grant, replaced inaccessible experimental claims with Rogers’s account of binocular viewing and removed a guess about the visitors’ actual heights in mosso’s Paris photograph (CC BY 2.0). Added the APA alternative. The demonstration has no fixed location. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Patent 2,340,856, sheet 1, figures 3–4 and the monocular viewing passage establish a design by the filing date, ahead of the often quoted 1946 construction date. No exact invention claim. Checked Rogers figures 2–3, APA and the walking effect. On ps-417 separated filing and grant, replaced inaccessible experimental claims with Rogers’s account of binocular viewing and removed a guess about the visitors’ actual heights in mosso’s Paris photograph (CC BY 2.0). Added the APA alternative. The demonstration has no fixed location. Checked the popup, sources, links and illustration on desktop and phone. Retained the original Timeline exclusion because the patent filing does not establish an invention year. Rechecked ps-417 and the difficulty suite.",
     "issues": [],
     "history": [
       {
@@ -7782,6 +7782,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Compared Rogers figure 2 and its account of angular height with the Britannica anamorphosis description and ps-417. Checked the perspective in mosso’s CC BY 2.0 photograph without assuming the visitors have equal heights. Tested enlargement, scroll and notes at both widths. The Paris installation is an example of a repeatable demonstration.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "a94059aa874fea7d6bcd",
+        "cardDigest": "c4482e86a886b9145462",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "retained",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Patent 2,340,856, sheet 1, figures 3–4 and the monocular viewing passage establish a design by the filing date, ahead of the often quoted 1946 construction date. No exact invention claim. Checked Rogers figures 2–3, APA and the walking effect. On ps-417 separated filing and grant, replaced inaccessible experimental claims with Rogers’s account of binocular viewing and removed a guess about the visitors’ actual heights in mosso’s Paris photograph (CC BY 2.0). Added the APA alternative. The demonstration has no fixed location. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]
