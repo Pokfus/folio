@@ -775,7 +775,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | Qin Hui: born / back in the south / chief councillor again / died | c. 1090 / 1130 / 1138 – 1155 / 1155; his title taken in 1206, restored in 1208 | the Song shi 473; Hsu 2000 (`cnh-451`) |
 | the Treaty of Shaoxing agreed / completed / broken / renewed | 1141 / 1142 / 1161 / 1165 (some works print 1164); a first peace of the winter of 1138–39 failed | Hsu 2000, 269–72; Schneider 2011, 383 (`cnh-452`) |
 | the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
-| the huizi issued by the state / small notes / permanent / 329 million strings | 1160 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | von Glahn 2025; the Song shi 181 (`cnh-454`) |
+| the huizi issued by the state / small notes / permanent / 329 million strings | Ordered in 1160, issued in 1160 or 1161 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | Theobald dates government issues to 1160, von Glahn 2025 p. 11 to 1161. The Song shi 181 dates the order to Shaoxing 30 and mentions the office the next year (`cnh-454`) |
 | Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
 | Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1118 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
 | Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
@@ -2201,7 +2201,7 @@ cnh-450: 1103; 1140; 1142; 1162
 cnh-451: 1090; 1130; 1138; 1155
 cnh-452: 1141; 1142; 1161
 cnh-453: 1161
-cnh-454: 1160; 1163; 1168
+cnh-454: 1160; 1161; 1163; 1168
 cnh-455: 711; 1087; 2021
 cnh-456: 1111; 1118; 1127
 cnh-458: 1274

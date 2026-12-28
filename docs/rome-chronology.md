@@ -768,7 +768,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | procurators: set up / their judgements given force | under Augustus, 27 BCE – 14 CE (Dio 53.15 gives no year; 27 BCE is only the Loeb margin date) / 53 CE | `rm-531` |
 | Dio Chrysostom: born / exiled / last attested | c. 40 CE (Cohoon's estimate) / c. 82 – 96 CE / c. 111 CE | `rm-533` |
 | Monte Testaccio: dumping from / dated labels / cut off by the walls | the time of Augustus / 140 – 265 CE (140 – 255 CE as first published) / the 270s CE | `rm-534` |
-| the Forma Urbis Romae: carved / first fragments found | 203 – 211 CE / 1562 | `rm-535` |
+| the Forma Urbis Romae: carved / first fragments found | 203 CE to before 4 February 211 CE / 1562 | Najbjerg on the Septizodium and the joint reign (`rm-535`) |
 | the Year of the Five Emperors / the civil wars ended | 193 CE / 197 CE | `rm-536` |
 | Pertinax: born / reigned / killed | 1 August 126 CE / 193 CE / 28 March 193 CE | `rm-537` |
 | Didius Julianus: born / consul / reigned | 133 CE (Dio; the Historia Augusta implies 137 CE) / 175 CE / 28 March – 1 June 193 CE | `rm-538` |
