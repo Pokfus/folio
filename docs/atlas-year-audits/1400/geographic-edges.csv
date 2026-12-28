@@ -1,0 +1,941 @@
+fid,part,side,distance,nearest,names
+2212,0,prev,1,1467:347..601,Alodia
+2212,0,next,1,7723:1502..1506,Alodia
+5211,0,prev,1230,1085:-30..-28,Kanva Dynasty
+5211,0,next,1,9814:1744..1747,Kathmandu
+5563,0,prev,1,5512:1227..1235,Ayyubid Sultanate
+5563,0,next,1,7283:1453..1458,Rasulid Dynasty
+5645,0,prev,1,5578:1236..1240,Mali Empire
+5645,0,next,1,6991:1415..1462,Mali Empire
+5645,1,prev,1,5578:1236..1240,Mali Empire
+5645,1,next,1,6991:1415..1462,Mali Empire
+5645,2,prev,1,5578:1236..1240,Mali Empire
+5645,2,next,1,6991:1415..1462,Mali Empire
+5724,0,prev,1,5659:1241..1249,Kingdom of Portugal
+5724,0,next,1,6968:1415..1421,Kingdom of Portugal
+5760,0,prev,1,5559:1236..1259,Mahdids
+5760,0,next,152,8714:1626..1652,Yarubid dynasty
+5791,0,prev,1,3879:960..1259,Later Mayan City-States
+5791,0,next,1,7091:1429..1430,Later Mayan City-States
+5796,0,prev,1,5728:1250..1259,Hamdanid Emirates
+5796,0,next,1,7180:1440..1467,Bahrani Dynasty
+5796,1,prev,1,5728:1250..1259,Hamdanid Emirates
+5796,1,next,1,7180:1440..1467,Bahrani Dynasty
+5826,0,prev,1,5772:1260..1271,Duchy of Styria
+5826,0,next,1,7018:1422..1449,Duchy of Styria
+5860,0,prev,1,5807:1260..1271,Principality of Orange
+5860,0,next,1,7349:1459..1563,Principality of Orange
+5876,0,prev,1,5831:1272..1278,Republic of Florence
+5876,0,next,1,6810:1402..1486,Republic of Florence
+5920,0,prev,1,5916:1279..1284,Mongol Empire
+5920,0,next,1,7010:1422..1439,Pskov Republic
+5961,0,prev,7,5843:1272..1278,Kingdom of Sicily
+5961,0,next,1,7241:1450..1452,Crown of Aragon
+5969,0,prev,,,
+5969,0,next,1,6873:1402..1430,Cuzco
+6003,0,prev,1,5879:1279..1293,Mamluk Sultanate
+6003,0,next,1,6896:1407..1414,Makuria
+6024,0,prev,1,4287:1028..1293,Sunda Kingdom
+6024,0,next,1,7455:1475..1481,Galuh Kingdom
+6082,0,prev,,,
+6082,0,next,1,7070:1429..1439,Michoacán
+6092,0,prev,1,6006:1294..1304,Ilkhanate
+6092,0,next,1,6920:1407..1414,Beylik of Menteshe
+6115,0,prev,1,5970:1294..1304|6013:1294..1304,Holy Roman Empire Minor States|County of Brabant
+6115,0,next,1,6840:1402..1414|6872:1402..1406,County of Brabant|Holy Roman Empire Minor States
+6115,1,prev,1,6013:1294..1304,County of Brabant
+6115,1,next,1,6840:1402..1414,County of Brabant
+6137,0,prev,1,6096:1305..1313,Shunten Dynasty
+6137,0,next,1,6819:1402..1421,Chüzan
+6147,0,prev,1,6096:1305..1313,Shunten Dynasty
+6147,0,next,1,6985:1415..1421,Hokuzan
+6162,0,prev,1,5954:1285..1313,Papal States
+6162,0,next,1,7365:1463..1486,Papal States
+6162,1,prev,1,5954:1285..1313,Papal States
+6162,1,next,1,7365:1463..1486,Papal States
+6168,0,prev,1,6068:1305..1313,Kingdom of England
+6168,0,next,8,7555:1482..1486,Kingdom of England
+6168,1,prev,1,6068:1305..1313,Kingdom of England
+6168,1,next,1,7483:1475..1551,Kingdom of Scotland
+6168,2,prev,1,6068:1305..1313,Kingdom of England
+6168,2,next,1,7483:1475..1551,Kingdom of Scotland
+6168,3,prev,1,6068:1305..1313,Kingdom of England
+6168,3,next,1,7483:1475..1551,Kingdom of Scotland
+6168,4,prev,1,6068:1305..1313,Kingdom of England
+6168,4,next,1,7483:1475..1551,Kingdom of Scotland
+6186,0,prev,1,5218:1202..1325,Texcoco
+6186,0,next,1,7009:1422..1428,Texcoco
+6188,0,prev,622,2611:692..704,Teotihuacan
+6188,0,next,1,7008:1422..1428,Tenochtitlan
+6208,0,prev,1,6134:1314..1325,Beylik of Saruhan
+6208,0,next,1,6911:1407..1414,Beylik of Saruhan
+6224,0,prev,1,6052:1305..1325,Beylik of Aydin
+6224,0,next,1,6951:1415..1421,Beylik of Aydin
+6263,0,prev,1,5941:1285..1332,Ifat Sultanate
+6263,0,next,1,6905:1407..1414,Ifat Sultanate
+6265,0,prev,1,5940:1285..1332,Ethiopian Empire
+6265,0,next,1,6975:1415..1501,Ethiopian Empire
+6265,1,prev,1,5940:1285..1332,Ethiopian Empire
+6265,1,next,1,6975:1415..1501,Ethiopian Empire
+6265,2,prev,1,5940:1285..1332,Ethiopian Empire
+6265,2,next,1,6975:1415..1501,Ethiopian Empire
+6287,0,prev,1,6036:1294..1332,County of Foix
+6287,0,next,1,6919:1407..1449,County of Foix
+6287,1,prev,1,6036:1294..1332,County of Foix
+6287,1,next,1,6919:1407..1449,County of Foix
+6396,0,prev,1,6283:1333..1343,Kenmu Restoration
+6396,0,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,1,prev,1,6283:1333..1343,Kenmu Restoration
+6396,1,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,2,prev,1,6283:1333..1343,Kenmu Restoration
+6396,2,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,3,prev,1,6283:1333..1343,Kenmu Restoration
+6396,3,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,4,prev,1,6283:1333..1343,Kenmu Restoration
+6396,4,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,5,prev,1,6283:1333..1343,Kenmu Restoration
+6396,5,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,6,prev,1,6283:1333..1343,Kenmu Restoration
+6396,6,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,7,prev,1,6283:1333..1343,Kenmu Restoration
+6396,7,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,8,prev,1,6283:1333..1343,Kenmu Restoration
+6396,8,next,1,7329:1459..1467,Ashikaga Shogunate
+6396,9,prev,1,6283:1333..1343,Kenmu Restoration
+6396,9,next,1,7329:1459..1467,Ashikaga Shogunate
+6399,0,prev,1,5896:1279..1343,County of Urgell
+6399,0,next,1,7826:1516..1518,County of Urgell
+6427,0,prev,1,6385:1344..1351,Sind-Samma Dynasty
+6427,0,next,1,7930:1521..1525,Sind-Samma Dynasty
+6434,0,prev,1,6181:1314..1351,Ceylon
+6434,0,next,1,7692:1502..1506,Ceylon
+6442,0,prev,1,6173:1314..1351,Jaffna kingdom
+6442,0,next,1,8420:1588..1594,Jaffna kingdom
+6468,0,prev,1,6366:1344..1351,Teutonic Order
+6468,0,next,1,6812:1402..1414,Teutonic Order
+6468,1,prev,1,6366:1344..1351,Teutonic Order
+6468,1,next,1,6812:1402..1414,Teutonic Order
+6468,2,prev,1,6366:1344..1351,Teutonic Order
+6468,2,next,1,6812:1402..1414,Teutonic Order
+6468,3,prev,1,6366:1344..1351,Teutonic Order
+6468,3,next,1,6812:1402..1414,Teutonic Order
+6468,4,prev,1,6366:1344..1351,Teutonic Order
+6468,4,next,1,6812:1402..1414,Teutonic Order
+6468,5,prev,1,6366:1344..1351,Teutonic Order
+6468,5,next,1,6812:1402..1414,Teutonic Order
+6468,6,prev,1,6366:1344..1351,Teutonic Order
+6468,6,next,1,6812:1402..1414,Teutonic Order
+6485,0,prev,1,6465:1352..1362,Marinid Sultanate
+6485,0,next,1,7737:1507..1511,Zayyanid dynasty
+6485,1,prev,1,6465:1352..1362,Marinid Sultanate
+6485,1,next,1,7737:1507..1511,Zayyanid dynasty
+6488,0,prev,1,6465:1352..1362,Marinid Sultanate
+6488,0,next,1,7257:1453..1511,Hafsid Dynasty
+6489,0,prev,,,
+6489,0,next,1,7634:1492..1496,Sultanate of Brunei
+6507,0,prev,1,6338:1344..1362,Lan Na Kingdom
+6507,0,next,1,7266:1453..1458,Lan Na Kingdom
+6517,0,prev,1,6465:1352..1362,Marinid Sultanate
+6517,0,next,1,6978:1415..1462,Marinid Sultanate
+6517,1,prev,1,6465:1352..1362,Marinid Sultanate
+6517,1,next,1,6978:1415..1462,Marinid Sultanate
+6520,0,prev,1,6446:1352..1362,Majapahit
+6520,0,next,1,7310:1459..1515,Samudera Pasai Sultanate
+6525,0,prev,1,6384:1344..1362,House of Ascania
+6525,0,next,1,7034:1422..1428,House of Ascania
+6526,0,prev,1,6421:1352..1362|6428:1352..1362,Holy Roman Empire Minor States|Electorate of Trier
+6526,0,next,1,7032:1422..1430|7036:1422..1428,Electorate of Trier|Holy Roman Empire Minor States
+6526,1,prev,1,6428:1352..1362,Electorate of Trier
+6526,1,next,1,7032:1422..1430,Electorate of Trier
+6527,0,prev,1,6382:1344..1362,Duchy of Brittany
+6527,0,next,1,6874:1402..1421,Duchy of Brittany
+6531,0,prev,1,5182:1192..1362,Kingdom of Cyprus
+6531,0,next,1,7563:1487..1491,Kingdom of Cyprus
+6531,1,prev,1,6335:1344..1362,Armenian Kingdom of Cilicia
+6531,1,next,26,7797:1512..1515,Ramadanid Emirate
+6531,2,prev,1,6456:1352..1362,Beylik of Teke
+6531,2,next,1,7580:1487..1491,Ottoman Empire
+6546,0,prev,1,6171:1314..1362,Chámpa
+6546,0,next,1,7094:1429..1474,Chámpa
+6551,0,prev,,,
+6551,0,next,1,6861:1402..1474,Majapahit
+6551,1,prev,1,6446:1352..1362,Majapahit
+6551,1,next,1,6861:1402..1474,Majapahit
+6551,2,prev,,,
+6551,2,next,1,6861:1402..1474,Majapahit
+6551,3,prev,1,6446:1352..1362,Majapahit
+6551,3,next,1,6861:1402..1474,Majapahit
+6551,4,prev,1,6446:1352..1362,Majapahit
+6551,4,next,1,6861:1402..1474,Majapahit
+6551,5,prev,1,6446:1352..1362,Majapahit
+6551,5,next,1,6861:1402..1474,Majapahit
+6551,6,prev,1,6446:1352..1362,Majapahit
+6551,6,next,1,6861:1402..1474,Majapahit
+6551,7,prev,1,6446:1352..1362,Majapahit
+6551,7,next,1,6861:1402..1474,Majapahit
+6551,8,prev,1,6446:1352..1362,Majapahit
+6551,8,next,1,6861:1402..1474,Majapahit
+6551,9,prev,1,6446:1352..1362,Majapahit
+6551,9,next,1,6861:1402..1474,Majapahit
+6551,10,prev,1,6446:1352..1362,Majapahit
+6551,10,next,1,6861:1402..1474,Majapahit
+6551,11,prev,1,6446:1352..1362,Majapahit
+6551,11,next,1,6861:1402..1474,Majapahit
+6551,12,prev,1,6446:1352..1362,Majapahit
+6551,12,next,1,6861:1402..1474,Majapahit
+6551,13,prev,1,6446:1352..1362,Majapahit
+6551,13,next,1,6861:1402..1474,Majapahit
+6551,14,prev,1,6446:1352..1362,Majapahit
+6551,14,next,1,6861:1402..1474,Majapahit
+6551,15,prev,1,6446:1352..1362,Majapahit
+6551,15,next,1,6861:1402..1474,Majapahit
+6551,16,prev,,,
+6551,16,next,1,6861:1402..1474,Majapahit
+6551,17,prev,,,
+6551,17,next,1,6861:1402..1474,Majapahit
+6551,18,prev,,,
+6551,18,next,1,6861:1402..1474,Majapahit
+6551,19,prev,,,
+6551,19,next,1,6861:1402..1474,Majapahit
+6551,20,prev,,,
+6551,20,next,1,6861:1402..1474,Majapahit
+6551,21,prev,,,
+6551,21,next,1,6861:1402..1474,Majapahit
+6551,22,prev,,,
+6551,22,next,1,6861:1402..1474,Majapahit
+6551,23,prev,,,
+6551,23,next,1,6861:1402..1474,Majapahit
+6551,24,prev,,,
+6551,24,next,1,6861:1402..1474,Majapahit
+6551,25,prev,,,
+6551,25,next,1,6861:1402..1474,Majapahit
+6551,26,prev,,,
+6551,26,next,1,6861:1402..1474,Majapahit
+6551,27,prev,,,
+6551,27,next,1,6861:1402..1474,Majapahit
+6551,28,prev,,,
+6551,28,next,1,6861:1402..1474,Majapahit
+6551,29,prev,,,
+6551,29,next,1,6861:1402..1474,Majapahit
+6551,30,prev,,,
+6551,30,next,1,6861:1402..1474,Majapahit
+6567,0,prev,1,6533:1363..1374,Germiyanids
+6567,0,next,1,6880:1407..1414,Germiyanids
+6567,1,prev,1,6533:1363..1374,Germiyanids
+6567,1,next,1,6880:1407..1414,Germiyanids
+6567,2,prev,1,6533:1363..1374,Germiyanids
+6567,2,next,1,6880:1407..1414,Germiyanids
+6567,3,prev,1,6533:1363..1374,Germiyanids
+6567,3,next,1,6890:1407..1414,Timurid Empire
+6570,0,prev,,,
+6570,0,next,1,7661:1497..1563,Tondo
+6574,0,prev,1,6383:1344..1374,Novgorod Republic
+6574,0,next,1,7082:1429..1439,Novgorod Republic
+6577,0,prev,1,6505:1363..1374,Sagaing Kingdom
+6577,0,next,1,7077:1429..1481,Ava Kingdom
+6582,0,prev,1,6528:1363..1374,Holy Roman Empire Minor States
+6582,0,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6582,1,prev,1,6376:1344..1374,Kingdom of Sweden
+6582,1,next,1,6870:1402..1406,Kalmar Union
+6582,2,prev,1,6376:1344..1374,Kingdom of Sweden
+6582,2,next,1,6870:1402..1406,Kalmar Union
+6583,0,prev,1,6538:1363..1374,Principality of Smolensk
+6583,0,next,1,6862:1402..1406,Principality of Smolensk
+6584,0,prev,1,6545:1363..1374,Emirate of Granada
+6584,0,next,1,6864:1402..1414,Emirate of Granada
+6584,1,prev,1,6545:1363..1374,Emirate of Granada
+6584,1,next,1,6864:1402..1414,Emirate of Granada
+6585,0,prev,1,6543:1363..1374,Yuan Dynasty
+6585,0,next,1,6865:1402..1414,Northern Yuan
+6587,0,prev,1,6542:1363..1374,Kingdom of Navarre
+6587,0,next,1,7025:1422..1428,Kingdom of Navarre
+6589,0,prev,1,6378:1344..1374,Chimu Empire
+6589,0,next,1,7494:1475..1481,Chimu Empire
+6589,1,prev,,,
+6589,1,next,1,7468:1475..1481,Inca Empire
+6592,0,prev,1,6409:1344..1374,Giudicato of Arborea
+6592,0,next,1,6956:1415..1421,Giudicato of Arborea
+6600,0,prev,1,6555:1363..1374,Sukhothai Kingdom
+6600,0,next,1,7051:1422..1449,Sukhothai Kingdom
+6606,0,prev,1,5265:1202..1374,Namayan
+6606,0,next,1,7678:1497..1563,Namayan
+6610,0,prev,1,6560:1363..1374,Blue Horde
+6610,0,next,1,6846:1402..1439,Blue Horde
+6610,1,prev,1,6560:1363..1374,Blue Horde
+6610,1,next,1,6805:1402..1430,Golden Horde
+6610,2,prev,1,6560:1363..1374,Blue Horde
+6610,2,next,1,6805:1402..1430,Golden Horde
+6619,0,prev,1,6439:1352..1374,Vijayanagara Empire
+6619,0,next,1,7207:1450..1474,Vijayanagara Empire
+6624,0,prev,1,6482:1363..1374,Beylik of Teke
+6624,0,next,1,7001:1422..1428,Beylik of Teke
+6626,0,prev,1,6015:1294..1374,Hanthawaddy Kingdom
+6626,0,next,1,7054:1429..1449,Hanthawaddy Kingdom
+6628,0,prev,1,6540:1363..1374,Kingdom of England
+6628,0,next,1,6839:1402..1430,Duchy of Aquitaine
+6637,0,prev,1,6451:1352..1374,Kashmiri Sultanate
+6637,0,next,1,6826:1402..1406,Kashmiri Sultanate
+6639,0,prev,1,6501:1363..1374,Khmer Empire
+6639,0,next,1,7462:1475..1539,Khmer Empire
+6639,1,prev,1,6501:1363..1374,Khmer Empire
+6639,1,next,1,7462:1475..1539,Khmer Empire
+6641,0,prev,1,6497:1363..1374,House of Tocco
+6641,0,next,1,6913:1407..1414,House of Tocco
+6641,1,prev,1,6497:1363..1374,House of Tocco
+6641,1,next,1,6913:1407..1414,House of Tocco
+6641,2,prev,974,1602:397..401,Eastern Roman Empire
+6641,2,next,1,6913:1407..1414,House of Tocco
+6649,0,prev,1,6038:1294..1374,Sultanate of Kedah
+6649,0,next,1,7319:1459..1511,Sultanate of Kedah
+6649,1,prev,1,6038:1294..1374,Sultanate of Kedah
+6649,1,next,1,7319:1459..1511,Sultanate of Kedah
+6654,0,prev,1,6284:1333..1374,Principality of Theodoro
+6654,0,next,1,7430:1468..1474,Principality of Theodoro
+6654,1,prev,1,6560:1363..1374,Blue Horde
+6654,1,next,1,7430:1468..1474,Principality of Theodoro
+6655,0,prev,1,6466:1352..1374,Bahmani Sultanate
+6655,0,next,1,7236:1450..1474,Bahmani Sultanate
+6665,0,prev,1,6601:1375..1384,County of Auvergne
+6665,0,next,1,6858:1402..1406,County of Auvergne
+6665,1,prev,1,6601:1375..1384,County of Auvergne
+6665,1,next,1,6867:1402..1406,Kingdom of France
+6666,0,prev,1,6599:1375..1384,Beylik of Dulkadir
+6666,0,next,1,6857:1402..1406,Beylik of Dulkadir
+6672,0,prev,1,6591:1375..1384,Kingdom of England
+6672,0,next,1,6897:1407..1449,County of Béarn
+6675,0,prev,1,6617:1375..1384,Lan Xang
+6675,0,next,1,6899:1407..1428,Lan Xang
+6678,0,prev,1,6613:1375..1384,Shan States
+6678,0,next,1,7098:1429..1481,Shan States
+6681,0,prev,1,6580:1375..1384,House of Bourbon
+6681,0,next,1,6876:1402..1406,House of Bourbon
+6685,0,prev,1,6578:1375..1384,Ming Dynasty
+6685,0,next,1,6875:1402..1406,Ming Dynasty
+6685,1,prev,1,6578:1375..1384,Ming Dynasty
+6685,1,next,1,6875:1402..1406,Ming Dynasty
+6685,2,prev,1,6578:1375..1384,Ming Dynasty
+6685,2,next,1,6875:1402..1406,Ming Dynasty
+6685,3,prev,1,6578:1375..1384,Ming Dynasty
+6685,3,next,1,6875:1402..1406,Ming Dynasty
+6686,0,prev,1,6576:1375..1384,Kingdom of Bohemia
+6686,0,next,1,6943:1415..1421,Kingdom of Bohemia
+6686,1,prev,1,6576:1375..1384,Kingdom of Bohemia
+6686,1,next,1,6943:1415..1421,Kingdom of Bohemia
+6687,0,prev,1,6575:1375..1384,County of Armagnac
+6687,0,next,1,6883:1407..1421,County of Armagnac
+6687,1,prev,1,6575:1375..1384,County of Armagnac
+6687,1,next,1,6883:1407..1421,County of Armagnac
+6688,0,prev,1,6576:1375..1384,Kingdom of Bohemia
+6688,0,next,1,6882:1407..1414,Margraviate of Moravia
+6691,0,prev,1,6530:1363..1384,Patriarchate of Aquileia
+6691,0,next,1,6877:1407..1421,Patriarchate of Aquileia
+6692,0,prev,1,6568:1375..1384,Tibet
+6692,0,next,1,6869:1402..1414,Tibet
+6692,1,prev,1,6568:1375..1384,Tibet
+6692,1,next,1,6875:1402..1406,Ming Dynasty
+6693,0,prev,1,6425:1352..1384,Comtat Venaissin
+6693,0,next,1,7544:1482..1672|7556:1482..1486,Comtat Venaissin|Kingdom of France
+6696,0,prev,1,6591:1375..1384,Kingdom of England
+6696,0,next,1,6867:1402..1406,Kingdom of France
+6698,0,prev,34,6173:1314..1351,Jaffna kingdom
+6698,0,next,139,8420:1588..1594,Jaffna kingdom
+6698,1,prev,11,6439:1352..1374,Vijayanagara Empire
+6698,1,next,1,7207:1450..1474,Vijayanagara Empire
+6699,0,prev,1,6651:1375..1384,Beylik of Isfendiyar
+6699,0,next,1,6821:1402..1406,Beylik of Isfendiyar
+6700,0,prev,1,6650:1375..1384,County of Touraine
+6700,0,next,1,7022:1422..1452,County of Touraine
+6706,0,prev,,,
+6706,0,next,1,7506:1482..1486,Bornu Empire
+6707,0,prev,1,6576:1375..1384,Kingdom of Bohemia
+6707,0,next,1,6943:1415..1421,Kingdom of Bohemia
+6707,1,prev,1,6576:1375..1384,Kingdom of Bohemia
+6707,1,next,1,6943:1415..1421,Kingdom of Bohemia
+6711,0,prev,1,6658:1375..1384,Mamluk Sultanate
+6711,0,next,1,6809:1402..1406,Mamluk Sultanate
+6717,0,prev,1,6593:1375..1384,Serbian Despots
+6717,0,next,1,6841:1402..1414,Republic of Ragusa
+6720,0,prev,1,6481:1363..1384,Beylik of Karaman
+6720,0,next,1,6835:1402..1406,Beylik of Karaman
+6723,0,prev,1,6622:1375..1384,Principality of Moldavia
+6723,0,next,1,6834:1402..1430,Principality of Moldavia
+6723,1,prev,1,6622:1375..1384,Principality of Moldavia
+6723,1,next,1,6834:1402..1430,Principality of Moldavia
+6725,0,prev,1,6658:1375..1384,Mamluk Sultanate
+6725,0,next,1,6831:1402..1449,Ramadanid Emirate
+6732,0,prev,1,6636:1375..1384,Ngô Dynasty
+6732,0,next,1,6825:1402..1406,Ngô Dynasty
+6736,0,prev,1,6631:1375..1384,Electorate of Saxony
+6736,0,next,1,7084:1429..1430,House of Ascania
+6737,0,prev,1,6361:1344..1394,Tver
+6737,0,next,1,7376:1463..1481,Tver
+6738,0,prev,63,6250:1326..1332,Viking settlements
+6738,0,next,1,6870:1402..1406,Kalmar Union
+6738,1,prev,63,6250:1326..1332,Viking settlements
+6738,1,next,1,6870:1402..1406,Kalmar Union
+6738,2,prev,63,6250:1326..1332,Viking settlements
+6738,2,next,1,6870:1402..1406,Kalmar Union
+6738,3,prev,63,6250:1326..1332,Viking settlements
+6738,3,next,1,6870:1402..1406,Kalmar Union
+6738,4,prev,1,6710:1385..1394,Kingdom of Denmark
+6738,4,next,1,6870:1402..1406,Kalmar Union
+6738,5,prev,1,6710:1385..1394,Kingdom of Denmark
+6738,5,next,1,6870:1402..1406,Kalmar Union
+6738,6,prev,1,6710:1385..1394,Kingdom of Denmark
+6738,6,next,1,6870:1402..1406,Kalmar Union
+6738,7,prev,1,6710:1385..1394,Kingdom of Denmark
+6738,7,next,1,6870:1402..1406,Kalmar Union
+6738,8,prev,1,6710:1385..1394,Kingdom of Denmark
+6738,8,next,1,6870:1402..1406,Kalmar Union
+6738,9,prev,1,6710:1385..1394,Kingdom of Denmark
+6738,9,next,1,6812:1402..1414,Teutonic Order
+6738,10,prev,63,6250:1326..1332,Viking settlements
+6738,10,next,1,6870:1402..1406,Kalmar Union
+6738,11,prev,63,6250:1326..1332,Viking settlements
+6738,11,next,1,6870:1402..1406,Kalmar Union
+6738,12,prev,63,6250:1326..1332,Viking settlements
+6738,12,next,1,6870:1402..1406,Kalmar Union
+6739,0,prev,1,6080:1305..1394,Kingdom of Singapura
+6739,0,next,58,7338:1459..1511,Sultanate of Malacca
+6740,0,prev,1,6695:1385..1394,Kingdom of England
+6740,0,next,1,7015:1422..1452,Earldom of Desmond
+6741,0,prev,1,6669:1385..1394,Timurid Empire
+6741,0,next,1,6853:1402..1406,Timurid Empire
+6741,1,prev,1,6679:1385..1394,Kingdom of Georgia
+6741,1,next,1,6848:1402..1414,Kingdom of Georgia
+6741,2,prev,1,6679:1385..1394,Kingdom of Georgia
+6741,2,next,1,6848:1402..1414,Kingdom of Georgia
+6741,3,prev,1,6679:1385..1394|6713:1385..1394,Kingdom of Georgia|Golden Horde
+6741,3,next,1,6848:1402..1414,Kingdom of Georgia
+6742,0,prev,1,6469:1352..1394,Sultanate of Bengal
+6742,0,next,1,7517:1482..1496,Sultanate of Bengal
+6743,0,prev,1,6713:1385..1394,Golden Horde
+6743,0,next,49,7230:1450..1452,Nogai Horde
+6743,1,prev,1,6713:1385..1394,Golden Horde
+6743,1,next,39,7184:1440..1449,Khanate of Sibir
+6743,2,prev,1,6713:1385..1394,Golden Horde
+6743,2,next,1,6805:1402..1430,Golden Horde
+6744,0,prev,1,6714:1385..1394,Crown of Aragon
+6744,0,next,1,6807:1402..1406,Crown of Aragon
+6744,1,prev,1,6714:1385..1394,Crown of Aragon
+6744,1,next,1,6807:1402..1406,Crown of Aragon
+6744,2,prev,1,6714:1385..1394,Crown of Aragon
+6744,2,next,1,6807:1402..1406,Crown of Aragon
+6744,3,prev,1,5808:1260..1394|6714:1385..1394,Republic of Pisa|Crown of Aragon
+6744,3,next,1,6807:1402..1406,Crown of Aragon
+6744,4,prev,1,6714:1385..1394,Crown of Aragon
+6744,4,next,1,6807:1402..1406,Crown of Aragon
+6744,5,prev,1,6714:1385..1394,Crown of Aragon
+6744,5,next,1,6807:1402..1406,Crown of Aragon
+6744,6,prev,1,6714:1385..1394,Crown of Aragon
+6744,6,next,1,6807:1402..1406,Crown of Aragon
+6744,7,prev,1,6714:1385..1394,Crown of Aragon
+6744,7,next,1,6807:1402..1406,Crown of Aragon
+6745,0,prev,1,6515:1363..1394|6690:1385..1394,House of Luxembourg|Holy Roman Empire Minor States
+6745,0,next,1,6878:1407..1414|6923:1407..1414,Holy Roman Empire Minor States|House of Luxembourg
+6746,0,prev,1,6648:1375..1394,Chagatai Khanate
+6746,0,next,1,6820:1402..1406,Chagatai Khanate
+6747,0,prev,1,6701:1385..1394,Kingdom of Bosnia
+6747,0,next,1,6841:1402..1414,Republic of Ragusa
+6747,1,prev,1,6701:1385..1394,Kingdom of Bosnia
+6747,1,next,1,6841:1402..1414,Republic of Ragusa
+6747,2,prev,1,6701:1385..1394,Kingdom of Bosnia
+6747,2,next,1,6818:1402..1414,Kingdom of Bosnia
+6748,0,prev,124,5807:1260..1271,Principality of Orange
+6748,0,next,58,7349:1459..1563,Principality of Orange
+6748,1,prev,33,6428:1352..1362,Electorate of Trier
+6748,1,next,21,7032:1422..1430,Electorate of Trier
+6748,2,prev,44,6366:1344..1351,Teutonic Order
+6748,2,next,1,6812:1402..1414,Teutonic Order
+6748,3,prev,44,6366:1344..1351,Teutonic Order
+6748,3,next,1,6812:1402..1414,Teutonic Order
+6748,4,prev,44,6366:1344..1351,Teutonic Order
+6748,4,next,1,6812:1402..1414,Teutonic Order
+6748,5,prev,44,6366:1344..1351,Teutonic Order
+6748,5,next,1,6812:1402..1414,Teutonic Order
+6748,6,prev,44,6366:1344..1351,Teutonic Order
+6748,6,next,1,6812:1402..1414,Teutonic Order
+6748,7,prev,44,6366:1344..1351,Teutonic Order
+6748,7,next,1,6812:1402..1414,Teutonic Order
+6749,0,prev,1,6702:1385..1394,Margraviate of Brandenburg
+6749,0,next,1,6817:1402..1406,Margraviate of Brandenburg
+6750,0,prev,1,6694:1385..1394,Kingdom of France
+6750,0,next,1,6867:1402..1406,Kingdom of France
+6750,1,prev,1,6694:1385..1394,Kingdom of France
+6750,1,next,1,6867:1402..1406,Kingdom of France
+6751,0,prev,63,6250:1326..1332,Viking settlements
+6751,0,next,1,6870:1402..1406,Kalmar Union
+6751,1,prev,63,6250:1326..1332,Viking settlements
+6751,1,next,1,6870:1402..1406,Kalmar Union
+6751,2,prev,63,6250:1326..1332,Viking settlements
+6751,2,next,1,6870:1402..1406,Kalmar Union
+6751,3,prev,63,6250:1326..1332,Viking settlements
+6751,3,next,1,6870:1402..1406,Kalmar Union
+6751,4,prev,1,6710:1385..1394,Kingdom of Denmark
+6751,4,next,1,6870:1402..1406,Kalmar Union
+6751,5,prev,1,6710:1385..1394,Kingdom of Denmark
+6751,5,next,1,6870:1402..1406,Kalmar Union
+6751,6,prev,1,6710:1385..1394,Kingdom of Denmark
+6751,6,next,1,6870:1402..1406,Kalmar Union
+6751,7,prev,1,6710:1385..1394,Kingdom of Denmark
+6751,7,next,1,6870:1402..1406,Kalmar Union
+6751,8,prev,1,6710:1385..1394,Kingdom of Denmark
+6751,8,next,1,6870:1402..1406,Kalmar Union
+6751,9,prev,1,6710:1385..1394,Kingdom of Denmark
+6751,9,next,1,6812:1402..1414,Teutonic Order
+6751,10,prev,63,6250:1326..1332,Viking settlements
+6751,10,next,1,6870:1402..1406,Kalmar Union
+6751,11,prev,63,6250:1326..1332,Viking settlements
+6751,11,next,1,6870:1402..1406,Kalmar Union
+6751,12,prev,63,6250:1326..1332,Viking settlements
+6751,12,next,1,6870:1402..1406,Kalmar Union
+6752,0,prev,1,6727:1385..1394,Ottoman Empire
+6752,0,next,1,6853:1402..1406,Timurid Empire
+6752,1,prev,1,6727:1385..1394,Ottoman Empire
+6752,1,next,1,6830:1402..1406,Ottoman Empire
+6752,2,prev,1,6727:1385..1394,Ottoman Empire
+6752,2,next,1,6830:1402..1406,Ottoman Empire
+6752,3,prev,1,6727:1385..1394,Ottoman Empire
+6752,3,next,1,6830:1402..1406,Ottoman Empire
+6753,0,prev,1,6669:1385..1394,Timurid Empire
+6753,0,next,1,6853:1402..1406,Timurid Empire
+6753,1,prev,1,6713:1385..1394,Golden Horde
+6753,1,next,49,7230:1450..1452,Nogai Horde
+6753,2,prev,1,6713:1385..1394,Golden Horde
+6753,2,next,1,6805:1402..1430,Golden Horde
+6754,0,prev,1,6729:1385..1394,County of Savoy
+6754,0,next,1,6827:1402..1439,County of Savoy
+6755,0,prev,1,6709:1385..1394,Goryeo
+6755,0,next,1,6964:1415..1439,Joseon
+6755,1,prev,1,6709:1385..1394,Goryeo
+6755,1,next,1,6964:1415..1439,Joseon
+6756,0,prev,1,6502:1363..1394,Principality of Wallachia
+6756,0,next,1,6828:1402..1421,Principality of Wallachia
+6757,0,prev,1,6730:1385..1394,House of Valois-Anjou
+6757,0,next,1,6829:1402..1428,House of Valois-Anjou
+6757,1,prev,1,6730:1385..1394,House of Valois-Anjou
+6757,1,next,1,6829:1402..1428,House of Valois-Anjou
+6758,0,prev,1,6734:1385..1394,Republic of Genoa
+6758,0,next,1,6822:1402..1414,Republic of Genoa
+6758,1,prev,1,6734:1385..1394,Republic of Genoa
+6758,1,next,1,6822:1402..1414,Republic of Genoa
+6758,2,prev,1,6734:1385..1394,Republic of Genoa
+6758,2,next,1,6822:1402..1414,Republic of Genoa
+6758,3,prev,1,5808:1260..1394|6734:1385..1394,Republic of Pisa|Republic of Genoa
+6758,3,next,1,6822:1402..1414,Republic of Genoa
+6758,4,prev,1,6734:1385..1394,Republic of Genoa
+6758,4,next,1,6867:1402..1406,Kingdom of France
+6758,5,prev,1,6734:1385..1394,Republic of Genoa
+6758,5,next,1,6867:1402..1406,Kingdom of France
+6758,6,prev,1,6734:1385..1394,Republic of Genoa
+6758,6,next,1,6867:1402..1406,Kingdom of France
+6758,7,prev,1,6734:1385..1394,Republic of Genoa
+6758,7,next,1,6822:1402..1414,Republic of Genoa
+6758,8,prev,1,6734:1385..1394,Republic of Genoa
+6758,8,next,1,6822:1402..1414,Republic of Genoa
+6758,9,prev,1,6734:1385..1394,Republic of Genoa
+6758,9,next,1,6822:1402..1414,Republic of Genoa
+6758,10,prev,1,6734:1385..1394,Republic of Genoa
+6758,10,next,1,6822:1402..1414,Republic of Genoa
+6758,11,prev,1,6734:1385..1394,Republic of Genoa
+6758,11,next,1,6822:1402..1414,Republic of Genoa
+6758,12,prev,1,6734:1385..1394,Republic of Genoa
+6758,12,next,1,6822:1402..1414,Republic of Genoa
+6759,0,prev,44,6341:1344..1351,Tughlaq Dynasty
+6759,0,next,1,7466:1475..1481,Jaunpur Sultanate
+6760,0,prev,1,6733:1385..1394,Duchy of Burgundy
+6760,0,next,1,6823:1402..1406,Duchy of Burgundy
+6760,1,prev,1,6733:1385..1394,Duchy of Burgundy
+6760,1,next,1,6840:1402..1414,County of Brabant
+6760,2,prev,1,6733:1385..1394,Duchy of Burgundy
+6760,2,next,1,6823:1402..1406,Duchy of Burgundy
+6761,0,prev,1,6491:1363..1394,County of Blôis
+6761,0,next,1,6867:1402..1406,Kingdom of France
+6762,0,prev,63,6250:1326..1332,Viking settlements
+6762,0,next,1,6870:1402..1406,Kalmar Union
+6762,1,prev,63,6250:1326..1332,Viking settlements
+6762,1,next,1,6870:1402..1406,Kalmar Union
+6762,2,prev,63,6250:1326..1332,Viking settlements
+6762,2,next,1,6870:1402..1406,Kalmar Union
+6762,3,prev,63,6250:1326..1332,Viking settlements
+6762,3,next,1,6870:1402..1406,Kalmar Union
+6762,4,prev,1,6710:1385..1394,Kingdom of Denmark
+6762,4,next,1,6870:1402..1406,Kalmar Union
+6762,5,prev,1,6710:1385..1394,Kingdom of Denmark
+6762,5,next,1,6870:1402..1406,Kalmar Union
+6762,6,prev,21,6376:1344..1374,Kingdom of Sweden
+6762,6,next,1,6870:1402..1406,Kalmar Union
+6762,7,prev,1,6710:1385..1394,Kingdom of Denmark
+6762,7,next,1,6870:1402..1406,Kalmar Union
+6762,8,prev,1,6710:1385..1394,Kingdom of Denmark
+6762,8,next,1,6870:1402..1406,Kalmar Union
+6762,9,prev,1,6710:1385..1394,Kingdom of Denmark
+6762,9,next,1,6812:1402..1414,Teutonic Order
+6762,10,prev,21,6376:1344..1374,Kingdom of Sweden
+6762,10,next,1,6870:1402..1406,Kalmar Union
+6762,11,prev,63,6250:1326..1332,Viking settlements
+6762,11,next,1,6870:1402..1406,Kalmar Union
+6762,12,prev,63,6250:1326..1332,Viking settlements
+6762,12,next,1,6870:1402..1406,Kalmar Union
+6762,13,prev,63,6250:1326..1332,Viking settlements
+6762,13,next,1,6870:1402..1406,Kalmar Union
+6763,0,prev,1,6136:1314..1394,Nanzan
+6763,0,next,1,6819:1402..1421,Chüzan
+6764,0,prev,124,5807:1260..1271,Principality of Orange
+6764,0,next,58,7349:1459..1563,Principality of Orange
+6764,1,prev,33,6428:1352..1362,Electorate of Trier
+6764,1,next,21,7032:1422..1430,Electorate of Trier
+6764,2,prev,44,6366:1344..1351,Teutonic Order
+6764,2,next,1,6812:1402..1414,Teutonic Order
+6764,3,prev,44,6366:1344..1351,Teutonic Order
+6764,3,next,1,6812:1402..1414,Teutonic Order
+6764,4,prev,44,6366:1344..1351,Teutonic Order
+6764,4,next,1,6812:1402..1414,Teutonic Order
+6764,5,prev,44,6366:1344..1351,Teutonic Order
+6764,5,next,1,6812:1402..1414,Teutonic Order
+6764,6,prev,44,6366:1344..1351,Teutonic Order
+6764,6,next,1,6812:1402..1414,Teutonic Order
+6764,7,prev,44,6366:1344..1351,Teutonic Order
+6764,7,next,1,6812:1402..1414,Teutonic Order
+6765,0,prev,1,6715:1385..1394,Kingdom of Poland
+6765,0,next,1,6844:1402..1414,Kingdom of Poland
+6766,0,prev,1,6697:1385..1394,Grand Duchy of Lithuania
+6766,0,next,1,6866:1402..1406,Grand Duchy of Lithuania
+6767,0,prev,124,5807:1260..1271,Principality of Orange
+6767,0,next,58,7349:1459..1563,Principality of Orange
+6767,1,prev,33,6428:1352..1362,Electorate of Trier
+6767,1,next,21,7032:1422..1430,Electorate of Trier
+6767,2,prev,44,6366:1344..1351,Teutonic Order
+6767,2,next,1,6812:1402..1414,Teutonic Order
+6767,3,prev,44,6366:1344..1351,Teutonic Order
+6767,3,next,1,6812:1402..1414,Teutonic Order
+6767,4,prev,44,6366:1344..1351,Teutonic Order
+6767,4,next,1,6812:1402..1414,Teutonic Order
+6767,5,prev,44,6366:1344..1351,Teutonic Order
+6767,5,next,1,6812:1402..1414,Teutonic Order
+6767,6,prev,44,6366:1344..1351,Teutonic Order
+6767,6,next,1,6812:1402..1414,Teutonic Order
+6767,7,prev,44,6366:1344..1351,Teutonic Order
+6767,7,next,1,6812:1402..1414,Teutonic Order
+6768,0,prev,1,6490:1363..1394|6690:1385..1394,Swiss Confederation|Holy Roman Empire Minor States
+6768,0,next,1,6837:1402..1414,Swiss Confederation
+6769,0,prev,63,6250:1326..1332,Viking settlements
+6769,0,next,1,6870:1402..1406,Kalmar Union
+6769,1,prev,63,6250:1326..1332,Viking settlements
+6769,1,next,1,6870:1402..1406,Kalmar Union
+6769,2,prev,63,6250:1326..1332,Viking settlements
+6769,2,next,1,6870:1402..1406,Kalmar Union
+6769,3,prev,63,6250:1326..1332,Viking settlements
+6769,3,next,1,6870:1402..1406,Kalmar Union
+6769,4,prev,1,6710:1385..1394,Kingdom of Denmark
+6769,4,next,1,6870:1402..1406,Kalmar Union
+6769,5,prev,1,6710:1385..1394,Kingdom of Denmark
+6769,5,next,1,6870:1402..1406,Kalmar Union
+6769,6,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,6,next,1,6870:1402..1406,Kalmar Union
+6769,7,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,7,next,1,6870:1402..1406,Kalmar Union
+6769,8,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,8,next,1,6870:1402..1406,Kalmar Union
+6769,9,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,9,next,1,6870:1402..1406,Kalmar Union
+6769,10,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,10,next,1,6870:1402..1406,Kalmar Union
+6769,11,prev,1,6710:1385..1394,Kingdom of Denmark
+6769,11,next,1,6870:1402..1406,Kalmar Union
+6769,12,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,12,next,1,6870:1402..1406,Kalmar Union
+6769,13,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,13,next,1,6870:1402..1406,Kalmar Union
+6769,14,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,14,next,1,6870:1402..1406,Kalmar Union
+6769,15,prev,1,6710:1385..1394,Kingdom of Denmark
+6769,15,next,1,6870:1402..1406,Kalmar Union
+6769,16,prev,1,6710:1385..1394,Kingdom of Denmark
+6769,16,next,1,6812:1402..1414,Teutonic Order
+6769,17,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,17,next,1,6870:1402..1406,Kalmar Union
+6769,18,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,18,next,1,6870:1402..1406,Kalmar Union
+6769,19,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,19,next,1,6870:1402..1406,Kalmar Union
+6769,20,prev,63,6250:1326..1332,Viking settlements
+6769,20,next,1,6870:1402..1406,Kalmar Union
+6769,21,prev,63,6250:1326..1332,Viking settlements
+6769,21,next,1,6870:1402..1406,Kalmar Union
+6769,22,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,22,next,1,6870:1402..1406,Kalmar Union
+6769,23,prev,1,6550:1363..1394,Old Kingdom of Norway
+6769,23,next,1,6870:1402..1406,Kalmar Union
+6770,0,prev,1,6722:1385..1394,Tughlaq Dynasty
+6770,0,next,1,6853:1402..1406,Timurid Empire
+6771,0,prev,1,6722:1385..1394,Tughlaq Dynasty
+6771,0,next,1,6853:1402..1406,Timurid Empire
+6772,0,prev,1,6721:1385..1394,Republic of Venice
+6772,0,next,1,6836:1402..1406,Republic of Venice
+6772,1,prev,1,6721:1385..1394,Republic of Venice
+6772,1,next,1,6836:1402..1406,Republic of Venice
+6772,2,prev,1,6668:1385..1394,Principality of Achaea
+6772,2,next,1,6836:1402..1406,Republic of Venice
+6772,3,prev,1,6724:1385..1394,Albanian Principalities
+6772,3,next,1,6836:1402..1406,Republic of Venice
+6772,4,prev,1,6670:1385..1394,Serbian Despots
+6772,4,next,1,6836:1402..1406,Republic of Venice
+6772,5,prev,1,6670:1385..1394,Serbian Despots
+6772,5,next,1,6836:1402..1406|6854:1402..1414,Republic of Venice|Serbian Despots
+6772,6,prev,1,6701:1385..1394,Kingdom of Bosnia
+6772,6,next,1,6836:1402..1406,Republic of Venice
+6772,7,prev,1,6721:1385..1394,Republic of Venice
+6772,7,next,1,6836:1402..1406,Republic of Venice
+6772,8,prev,1,6721:1385..1394,Republic of Venice
+6772,8,next,1,6836:1402..1406,Republic of Venice
+6772,9,prev,1,6721:1385..1394,Republic of Venice
+6772,9,next,1,6836:1402..1406,Republic of Venice
+6772,10,prev,1,6721:1385..1394,Republic of Venice
+6772,10,next,1,6836:1402..1406,Republic of Venice
+6772,11,prev,1,6721:1385..1394,Republic of Venice
+6772,11,next,1,6836:1402..1406,Republic of Venice
+6772,12,prev,1,6721:1385..1394,Republic of Venice
+6772,12,next,1,6836:1402..1406,Republic of Venice
+6772,13,prev,1,6721:1385..1394,Republic of Venice
+6772,13,next,1,6836:1402..1406,Republic of Venice
+6772,14,prev,1,6714:1385..1394,Crown of Aragon
+6772,14,next,1,6836:1402..1406,Republic of Venice
+6772,15,prev,1,6721:1385..1394,Republic of Venice
+6772,15,next,1,6836:1402..1406,Republic of Venice
+6772,16,prev,1,6721:1385..1394,Republic of Venice
+6772,16,next,1,6836:1402..1406,Republic of Venice
+6772,17,prev,1,6721:1385..1394,Republic of Venice
+6772,17,next,1,6836:1402..1406,Republic of Venice
+6773,0,prev,1,6346:1344..1394,Isle of Man
+6773,0,next,1,6868:1402..1414,Kingdom of England
+6774,0,prev,1,6724:1385..1394,Albanian Principalities
+6774,0,next,1,6832:1402..1414,Albanian Principalities
+6775,0,prev,1,6673:1385..1394,House of Habsburg
+6775,0,next,1,6850:1402..1414,House of Habsburg
+6775,1,prev,1,6673:1385..1394|6690:1385..1394,House of Habsburg|Holy Roman Empire Minor States
+6775,1,next,1,6850:1402..1414,House of Habsburg
+6775,2,prev,1,6673:1385..1394,House of Habsburg
+6775,2,next,1,6850:1402..1414,House of Habsburg
+6775,3,prev,1,6673:1385..1394,House of Habsburg
+6775,3,next,1,6850:1402..1414,House of Habsburg
+6775,4,prev,1,6673:1385..1394,House of Habsburg
+6775,4,next,1,6850:1402..1414,House of Habsburg
+6775,5,prev,1,6673:1385..1394,House of Habsburg
+6775,5,next,1,6850:1402..1414,House of Habsburg
+6775,6,prev,1,6673:1385..1394,House of Habsburg
+6775,6,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6775,7,prev,1,6673:1385..1394,House of Habsburg
+6775,7,next,1,6850:1402..1414,House of Habsburg
+6775,8,prev,1,6673:1385..1394,House of Habsburg
+6775,8,next,1,6850:1402..1414,House of Habsburg
+6775,9,prev,1,6673:1385..1394,House of Habsburg
+6775,9,next,1,6850:1402..1414,House of Habsburg
+6775,10,prev,1,6673:1385..1394,House of Habsburg
+6775,10,next,1,6850:1402..1414,House of Habsburg
+6775,11,prev,1,6673:1385..1394,House of Habsburg
+6775,11,next,1,6850:1402..1414,House of Habsburg
+6775,12,prev,1,6673:1385..1394,House of Habsburg
+6775,12,next,1,6850:1402..1414,House of Habsburg
+6776,0,prev,1,6695:1385..1394,Kingdom of England
+6776,0,next,1,6868:1402..1414,Kingdom of England
+6776,1,prev,1,6695:1385..1394,Kingdom of England
+6776,1,next,1,6868:1402..1414,Kingdom of England
+6776,2,prev,1,6695:1385..1394,Kingdom of England
+6776,2,next,1,6874:1402..1421,Duchy of Brittany
+6776,3,prev,1,6695:1385..1394,Kingdom of England
+6776,3,next,1,6868:1402..1414,Kingdom of England
+6776,4,prev,1,6695:1385..1394,Kingdom of England
+6776,4,next,21,7015:1422..1452,Earldom of Desmond
+6776,5,prev,1,6695:1385..1394,Kingdom of England
+6776,5,next,1,6868:1402..1414,Kingdom of England
+6777,0,prev,1,6671:1385..1394,Empire of Trebizond
+6777,0,next,1,6852:1402..1406,Empire of Trebizond
+6778,0,prev,1,6679:1385..1394,Kingdom of Georgia
+6778,0,next,1,6848:1402..1414,Kingdom of Georgia
+6778,1,prev,1,6679:1385..1394,Kingdom of Georgia
+6778,1,next,1,6848:1402..1414,Kingdom of Georgia
+6778,2,prev,1,6679:1385..1394,Kingdom of Georgia
+6778,2,next,1,6848:1402..1414,Kingdom of Georgia
+6778,3,prev,1,6679:1385..1394|6713:1385..1394,Kingdom of Georgia|Golden Horde
+6778,3,next,1,6848:1402..1414,Kingdom of Georgia
+6779,0,prev,1,6715:1385..1394,Kingdom of Poland
+6779,0,next,1,6844:1402..1414,Kingdom of Poland
+6780,0,prev,1,6611:1375..1394,Ayutthaya Kingdom
+6780,0,next,1,7212:1450..1452,Ayutthaya Kingdom
+6781,0,prev,1,6607:1375..1394,Principality of Vladimir-Suzdal
+6781,0,next,1,6947:1415..1421,Principality of Vladimir-Suzdal
+6781,1,prev,1,6607:1375..1394,Principality of Vladimir-Suzdal
+6781,1,next,1,6947:1415..1421,Principality of Vladimir-Suzdal
+6782,0,prev,1,6609:1375..1394,Despotate of Arta
+6782,0,next,1,6847:1402..1414,Despotate of Arta
+6783,0,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,0,next,1,6870:1402..1406,Kalmar Union
+6783,1,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,1,next,1,6870:1402..1406,Kalmar Union
+6783,2,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,2,next,1,6870:1402..1406,Kalmar Union
+6783,3,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,3,next,1,6870:1402..1406,Kalmar Union
+6783,4,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,4,next,1,6870:1402..1406,Kalmar Union
+6783,5,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,5,next,1,6870:1402..1406,Kalmar Union
+6783,6,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,6,next,1,6870:1402..1406,Kalmar Union
+6783,7,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,7,next,1,6870:1402..1406,Kalmar Union
+6783,8,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,8,next,1,6870:1402..1406,Kalmar Union
+6783,9,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,9,next,1,6870:1402..1406,Kalmar Union
+6783,10,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,10,next,1,6870:1402..1406,Kalmar Union
+6783,11,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,11,next,1,6870:1402..1406,Kalmar Union
+6783,12,prev,1,6550:1363..1394,Old Kingdom of Norway
+6783,12,next,1,6870:1402..1406,Kalmar Union
+6784,0,prev,1,6663:1385..1394,Kingdom of Hungary
+6784,0,next,1,6860:1402..1414,Kingdom of Hungary
+6784,1,prev,1,6663:1385..1394,Kingdom of Hungary
+6784,1,next,1,6860:1402..1414,Kingdom of Hungary
+6784,2,prev,1,6663:1385..1394,Kingdom of Hungary
+6784,2,next,1,6860:1402..1414,Kingdom of Hungary
+6784,3,prev,1,6663:1385..1394,Kingdom of Hungary
+6784,3,next,1,6860:1402..1414,Kingdom of Hungary
+6784,4,prev,1,6663:1385..1394,Kingdom of Hungary
+6784,4,next,1,6860:1402..1414,Kingdom of Hungary
+6784,5,prev,1,6663:1385..1394,Kingdom of Hungary
+6784,5,next,1,6860:1402..1414,Kingdom of Hungary
+6785,0,prev,124,5807:1260..1271,Principality of Orange
+6785,0,next,58,7349:1459..1563,Principality of Orange
+6785,1,prev,33,6428:1352..1362,Electorate of Trier
+6785,1,next,21,7032:1422..1430,Electorate of Trier
+6785,2,prev,44,6366:1344..1351,Teutonic Order
+6785,2,next,1,6812:1402..1414,Teutonic Order
+6785,3,prev,44,6366:1344..1351,Teutonic Order
+6785,3,next,1,6812:1402..1414,Teutonic Order
+6785,4,prev,44,6366:1344..1351,Teutonic Order
+6785,4,next,1,6812:1402..1414,Teutonic Order
+6785,5,prev,44,6366:1344..1351,Teutonic Order
+6785,5,next,1,6812:1402..1414,Teutonic Order
+6785,6,prev,44,6366:1344..1351,Teutonic Order
+6785,6,next,1,6812:1402..1414,Teutonic Order
+6785,7,prev,44,6366:1344..1351,Teutonic Order
+6785,7,next,1,6812:1402..1414,Teutonic Order
+6786,0,prev,1,6595:1375..1394,Jalayirid Sultanate
+6786,0,next,1,6853:1402..1406,Timurid Empire
+6787,0,prev,1,6596:1375..1394,Crown of Castile
+6787,0,next,1,6855:1402..1406,Crown of Castile
+6788,0,prev,102,5964:1285..1293,Mongol Empire
+6788,0,next,1,6856:1402..1406,Grand Principality of Moscow
+6788,1,prev,102,5964:1285..1293,Mongol Empire
+6788,1,next,1,6856:1402..1406,Grand Principality of Moscow
+6788,2,prev,102,5964:1285..1293,Mongol Empire
+6788,2,next,1,6856:1402..1406,Grand Principality of Moscow
+6788,3,prev,102,5964:1285..1293,Mongol Empire
+6788,3,next,1,6856:1402..1406,Grand Principality of Moscow
+6788,4,prev,1,6598:1375..1394,Grand Principality of Moscow
+6788,4,next,1,6856:1402..1406,Grand Principality of Moscow
+6788,5,prev,102,5964:1285..1293,Mongol Empire
+6788,5,next,1,6856:1402..1406,Grand Principality of Moscow
+6789,0,prev,1,6667:1385..1394,Qara Qoyunlu
+6789,0,next,1,6853:1402..1406,Timurid Empire
+6790,0,prev,1,6668:1385..1394,Principality of Achaea
+6790,0,next,1,7132:1431..1439,Byzantine Empire
+6791,0,prev,1,6670:1385..1394,Serbian Despots
+6791,0,next,1,6854:1402..1414,Serbian Despots
+6792,0,prev,1,6669:1385..1394,Timurid Empire
+6792,0,next,1,6853:1402..1406,Timurid Empire
+6793,0,prev,1,6588:1375..1394,Despotate of Vidin
+6793,0,next,1,6830:1402..1406,Ottoman Empire
+6794,0,prev,1,6694:1385..1394,Kingdom of France
+6794,0,next,1,6867:1402..1406,Kingdom of France
+6794,1,prev,1,6694:1385..1394,Kingdom of France
+6794,1,next,1,6867:1402..1406,Kingdom of France
+6794,2,prev,1,6694:1385..1394,Kingdom of France
+6794,2,next,1,6827:1402..1439,County of Savoy
+6794,3,prev,1,6694:1385..1394,Kingdom of France
+6794,3,next,1,6823:1402..1406,Duchy of Burgundy
+6794,4,prev,1,6694:1385..1394,Kingdom of France
+6794,4,next,1,6867:1402..1406,Kingdom of France
+6795,0,prev,1,6695:1385..1394,Kingdom of England
+6795,0,next,1,6868:1402..1414,Kingdom of England
+6795,1,prev,1,6695:1385..1394,Kingdom of England
+6795,1,next,1,6868:1402..1414,Kingdom of England
+6795,2,prev,1,6695:1385..1394,Kingdom of England
+6795,2,next,1,6874:1402..1421,Duchy of Brittany
+6795,3,prev,1,6695:1385..1394,Kingdom of England
+6795,3,next,1,6868:1402..1414,Kingdom of England
+6795,4,prev,1,6695:1385..1394,Kingdom of England
+6795,4,next,1,6868:1402..1414,Kingdom of England
+6795,5,prev,1,6695:1385..1394,Kingdom of England
+6795,5,next,1,6868:1402..1414,Kingdom of England
+6796,0,prev,1,6724:1385..1394,Albanian Principalities
+6796,0,next,1,6928:1415..1421,Principality of Valona and Kanina
+6797,0,prev,11,6578:1375..1384,Ming Dynasty
+6797,0,next,1,6875:1402..1406,Ming Dynasty
+6797,1,prev,11,6578:1375..1384,Ming Dynasty
+6797,1,next,1,6875:1402..1406,Ming Dynasty
+6797,2,prev,11,6578:1375..1384,Ming Dynasty
+6797,2,next,1,6875:1402..1406,Ming Dynasty
+6797,3,prev,1,6709:1385..1394,Goryeo
+6797,3,next,14,6964:1415..1439,Joseon
+6797,4,prev,11,6578:1375..1384,Ming Dynasty
+6797,4,next,1,6875:1402..1406,Ming Dynasty
+6798,0,prev,1,6697:1385..1394,Grand Duchy of Lithuania
+6798,0,next,1,6866:1402..1406,Grand Duchy of Lithuania
+6799,0,prev,1,6682:1385..1394,Byzantine Empire
+6799,0,next,1,6830:1402..1406,Ottoman Empire
+6799,1,prev,1,6682:1385..1394,Byzantine Empire
+6799,1,next,1,6830:1402..1406,Ottoman Empire
+6799,2,prev,1,6682:1385..1394,Byzantine Empire
+6799,2,next,1,6830:1402..1406,Ottoman Empire
+6799,3,prev,,,
+6799,3,next,1,6830:1402..1406,Ottoman Empire
+6799,4,prev,1,6682:1385..1394,Byzantine Empire
+6799,4,next,1,6830:1402..1406,Ottoman Empire
+6799,5,prev,1,6682:1385..1394,Byzantine Empire
+6799,5,next,1,6830:1402..1406,Ottoman Empire
+6799,6,prev,1,6682:1385..1394,Byzantine Empire
+6799,6,next,1,6830:1402..1406,Ottoman Empire
+6800,0,prev,1,5808:1260..1394,Republic of Pisa
+6800,0,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6800,1,prev,1,5808:1260..1394,Republic of Pisa
+6800,1,next,1,6810:1402..1486,Republic of Florence
+6801,0,prev,1,6683:1385..1394,Duchy of Bavaria
+6801,0,next,1,7043:1422..1428,Duchy of Bavaria
+6801,1,prev,1,6683:1385..1394,Duchy of Bavaria
+6801,1,next,1,7043:1422..1428,Duchy of Bavaria
+6801,2,prev,1,6683:1385..1394,Duchy of Bavaria
+6801,2,next,1,7043:1422..1428,Duchy of Bavaria
+6802,0,prev,1,6689:1385..1394,Despotate of Epirus
+6802,0,next,1,6934:1415..1421,Despotate of Epirus
+6802,1,prev,1,6689:1385..1394,Despotate of Epirus
+6802,1,next,1,6934:1415..1421,Despotate of Epirus
+6803,0,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,0,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,1,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,1,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,2,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,2,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,3,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,3,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,4,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,4,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,5,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,5,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,6,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,6,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,7,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,7,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,8,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,8,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,9,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,9,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6803,10,prev,1,6690:1385..1394,Holy Roman Empire Minor States
+6803,10,next,1,6872:1402..1406,Holy Roman Empire Minor States
+6804,0,prev,1,6571:1375..1394,Serbian Empire
+6804,0,next,1,6871:1402..1414,Serbian Empire
+6804,1,prev,1,6571:1375..1394,Serbian Empire
+6804,1,next,1,6830:1402..1406,Ottoman Empire

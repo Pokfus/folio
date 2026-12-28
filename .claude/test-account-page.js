@@ -213,10 +213,25 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     s.artefacts = {}; ids.forEach((id, i) => { s.artefacts[id] = Date.now() - i * 1000; });
     s.showcase = ids.slice(0, 1);
     localStorage.setItem("folio_v1", JSON.stringify(s));
+    history.replaceState(null, "", "#home");
     return ids;
   });
-  await page.reload({ waitUntil: "load" });
-  await page.waitForTimeout(2200);
+  // On phones the app skips idle preloading. Let the account render before the picture data arrives.
+  await page.setViewportSize({ width: 390, height: 844 });
+  let release;
+  const held = new Promise((resolve) => { release = resolve; });
+  await page.route((url) => url.pathname === "/artefacts-extra.js", async (route) => { await held; await route.continue(); });
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForTimeout(2200);   // finish sign-in on Home so it cannot redraw the account
+  await page.evaluate(() => { location.hash = "account"; });
+  await page.waitForSelector("#showcase [data-artefact] .ar-noimg");
+  check("the showcase omits the pinning note", !await page.locator("#showcase .ar-note").count());
+  release();
+  const picture = page.locator("#showcase [data-artefact] img.ar-img");
+  check("a pinned picture loads without reopening the account", await picture.evaluate(async (img, id) => {
+    await img.decode();
+    return img.naturalWidth > 0 && img.getAttribute("src") === "artefacts/" + id + ".webp";
+  }, owned[0], { timeout: 5000 }).catch(() => false));
   /* The button reads "See Reliquary" since Aug 2026 and the COUNT moved into its title — the label names
      the place it opens, which a reader can act on, where a bare figure named only a quantity. So the count
      is read off the title; asserting it in the text would be pinning the label the button no longer has. */
@@ -231,6 +246,8 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
         slots.every((s) => s.offsetWidth && s.offsetTop === slots[0].offsetTop && s.scrollWidth <= s.clientWidth + 1);
     });
     check("four showcase slots fit in one row above the six figures at " + width + "px", row);
+    const labels = await page.locator("#showcase .ar-tname, #showcase .ar-trar").evaluateAll((els) => els.map((el) => getComputedStyle(el).textAlign));
+    check("the pinned artefact's title and rarity are centred at " + width + "px", labels.length === 2 && labels.every((align) => align === "center"));
   }
   await page.locator("#showcase [data-artefact]").click();
   const pin = page.locator("#arPin");

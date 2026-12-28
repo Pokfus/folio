@@ -142,6 +142,18 @@ const PRESENT = new Date().getUTCFullYear();
       check(`${pk.name}: ${PRESENT}, it is marked`, shown(s));
     }
 
+    // Atlas 1400. A stack must not bring a future site back into a medieval view.
+    for (const [id, start] of [["pl:q1031547", 1945], ["pl:q83973", 1420], ["pl:q137975214", 1837], ["pl:q17487868", 1568]]) {
+      const row = prow.get(id);
+      check(id + " has its documented start", row?.years?.[0] === start);
+      for (const year of [1400, start - 1, start]) {
+        const scene = await view(page, year, row.at, 0.3);
+        const shown = scene.marks.some((m) => m.id === id || (m.members || []).includes(id)) ||
+          scene.labels.some((l) => l.id === id) || scene.keys.some((k) => k.id === id);
+        check(id + " in " + year + " follows the start even in a stack", scene.year === year && shown === (year >= start));
+      }
+    }
+
     const lalibela = prow.get("pl:q207590");
     const town = await view(page, 1699, lalibela.at, 0.3);
     check("Lalibela is visible before the spurious 1700 start", town.year === 1699 &&

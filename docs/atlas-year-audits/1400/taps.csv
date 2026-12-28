@@ -1,0 +1,206 @@
+frame,target,unlinked,same_camera,old_owner,old_tap,old_selection,old_title,old_tappable,owner,tap,selection,title,tappable
+full-alodia,pol:alodia,False,True,pol:alodia,pol:alodia,pol:alodia,Alodia,True,pol:alodia,pol:alodia,pol:alodia,Alodia,True
+full-ashikaga_shogunate,pol:ashikaga_shogunate,False,True,,,,,False,pol:ashikaga_shogunate,pol:ashikaga_shogunate,pol:ashikaga_shogunate,Ashikaga shogunate,True
+full-ava_kingdom,pol:ava_kingdom,True,True,,,,,False,pol:ava_kingdom,pol:ava_kingdom,pol:ava_kingdom,Ava Kingdom,True
+full-ayutthaya,pol:ayutthaya,False,True,,,,,True,pol:ayutthaya,pol:ayutthaya,pol:ayutthaya,Ayutthaya Kingdom,True
+full-bahmani_sultanate,pol:bahmani_sultanate,False,True,,,,,False,pol:bahmani_sultanate,pol:bahmani_sultanate,pol:bahmani_sultanate,Bahmani Sultanate,True
+full-bengal_sultanate,pol:bengal_sultanate,False,True,,,,,False,pol:bengal_sultanate,pol:bengal_sultanate,pol:bengal_sultanate,Bengal Sultanate,True
+full-brandenburg_electorate,pol:brandenburg_electorate,False,True,,,,,True,pol:brandenburg_electorate,pol:brandenburg_electorate,pol:brandenburg_electorate,Margraviate of Brandenburg,True
+full-byzantium,pol:byzantium,False,True,pol:byzantium,,,,True,pol:byzantium,,pol:byzantium,Byzantine Empire,True
+full-champa,pol:champa,False,True,pol:champa,pol:champa,pol:champa,Champa,True,pol:champa,pol:champa,pol:champa,Champa,True
+full-chimu,pol:chimu,True,True,,,,,False,pol:chimu,pol:chimu,pol:chimu,Chimú,True
+full-chuzan,pol:chuzan,False,True,,,,,False,pol:chuzan,,pol:chuzan,Chūzan,True
+full-comtat_venaissin,pol:comtat_venaissin,True,True,,,,,True,pol:comtat_venaissin,pol:comtat_venaissin,pol:comtat_venaissin,Comtat Venaissin,True
+full-county_of_urgell,pol:county_of_urgell,True,True,,,,,True,pol:county_of_urgell,pol:county_of_urgell,pol:county_of_urgell,County of Urgell,True
+full-crown_of_aragon,pol:crown_of_aragon,False,True,,,,,False,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,Crown of Aragon,True
+full-crown_of_castile,pol:crown_of_castile,False,True,,,,,False,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,Crown of Castile,True
+full-dai_viet,pol:dai_viet,False,True,pol:dai_viet,pol:dai_viet,pol:dai_viet,Dai Viet,True,pol:dai_viet,pol:dai_viet,pol:dai_viet,Hồ dynasty,True
+full-delhi_sultanate,pol:delhi_sultanate,False,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True
+full-duchy_of_brittany,pol:duchy_of_brittany,True,True,,,,,False,pol:duchy_of_brittany,pol:duchy_of_brittany,pol:duchy_of_brittany,Duchy of Brittany,True
+full-electorate_of_saxony,pol:electorate_of_saxony,False,True,,pl:q6837,pl:q6837,Wittenberg,False,pol:electorate_of_saxony,pl:q6837,pol:electorate_of_saxony,Electorate of Saxony,True
+full-emirate_of_granada,pol:emirate_of_granada,False,True,,,,,False,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,Emirate of Granada,True
+full-empire_of_trebizond,pol:empire_of_trebizond,False,True,,,,,False,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,Empire of Trebizond,True
+full-england,pol:england,False,True,pol:england,pl:q2297905,pl:q2297905,"Soho, West Midlands",True,pol:england,pl:q2297905,pol:england,England,True
+full-english_pale,pol:english_pale,True,True,pol:england,pl:q339503,pl:q339503,Newgrange,False,pol:english_pale,pl:q339503,pol:english_pale,English Pale,True
+full-ethiopian_empire,pol:ethiopian_empire,True,True,,,,,True,pol:ethiopian_empire,pol:ethiopian_empire,pol:ethiopian_empire,Ethiopian Empire,True
+full-florence,pol:florence,False,True,pol:florence,pol:florence,pol:florence,Florence,True,pol:florence,pol:florence,pol:florence,Florence,True
+full-france,pol:france,False,True,pol:france,pol:france,pol:france,France,True,pol:france,pol:france,pol:france,France,True
+full-genoa,pol:genoa,False,True,pol:genoa,pol:genoa,pol:genoa,Genoa,True,pol:genoa,pol:genoa,pol:genoa,Genoa,True
+full-georgia,pol:georgia,False,True,pol:georgia,pol:georgia,pol:georgia,Kingdom of Georgia,True,pol:georgia,pol:georgia,pol:georgia,Kingdom of Georgia,True
+full-golden_horde,pol:golden_horde,False,True,pol:golden_horde,pol:golden_horde,pol:golden_horde,Golden Horde,True,pol:golden_horde,pol:golden_horde,pol:golden_horde,Golden Horde,True
+full-grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,False,True,,,,,False,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,True
+full-grand_principality_of_moscow,pol:grand_principality_of_moscow,False,True,,,,,False,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,Grand Principality of Moscow,True
+full-hafsid_ifriqiya,pol:hafsid_ifriqiya,True,True,,,,,False,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,Hafsid Ifriqiya,True
+full-hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,True,,,,,False,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,Hanthawaddy Kingdom,True
+full-hokuzan,pol:hokuzan,False,True,,,,,False,pol:hokuzan,pol:hokuzan,pol:hokuzan,Hokuzan,True
+full-hre_minor_states,pol:hre_minor_states,False,True,,,,,True,pol:hre_minor_states,pol:hre_minor_states,pol:hre_minor_states,Holy Roman Empire Minor States,True
+full-jaffna_kingdom,pol:jaffna_kingdom,True,True,,,,,False,pol:jaffna_kingdom,pol:jaffna_kingdom,pol:jaffna_kingdom,Jaffna kingdom,True
+full-jaunpur_sultanate,pol:jaunpur_sultanate,False,True,,,,,False,pol:jaunpur_sultanate,pol:jaunpur_sultanate,pol:jaunpur_sultanate,Jaunpur Sultanate,True
+full-joseon,pol:joseon,False,True,,,,,True,pol:joseon,pol:joseon,pol:joseon,Joseon,True
+full-judicate_of_arborea,pol:judicate_of_arborea,True,True,,,,,False,pol:judicate_of_arborea,pol:judicate_of_arborea,pol:judicate_of_arborea,Judicate of Arborea,True
+full-kanem_bornu,pol:kanem_bornu,False,True,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,Bornu Empire,True,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,Bornu Empire,True
+full-kashmir_sultanate,pol:kashmir_sultanate,True,True,,,,,False,pol:kashmir_sultanate,pol:kashmir_sultanate,pol:kashmir_sultanate,Kashmir Sultanate,True
+full-khmer,pol:khmer,False,True,pol:khmer,river:1159119517,river:1159119517,Mekong,True,pol:khmer,river:1159119517,pol:khmer,Khmer Empire,True
+full-kingdom_of_bohemia,pol:kingdom_of_bohemia,False,True,,,,,False,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,Kingdom of Bohemia,True
+full-kingdom_of_cyprus,pol:kingdom_of_cyprus,True,True,,reg:1159103411,reg:1159103411,Cyprus,False,pol:kingdom_of_cyprus,reg:1159103411,pol:kingdom_of_cyprus,Kingdom of Cyprus,True
+full-kingdom_of_hungary,pol:kingdom_of_hungary,True,True,,,,,False,pol:kingdom_of_hungary,pol:kingdom_of_hungary,pol:kingdom_of_hungary,Kingdom of Hungary,True
+full-kingdom_of_naples,pol:kingdom_of_naples,True,True,,,,,False,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,Kingdom of Naples,True
+full-kingdom_of_navarre,pol:kingdom_of_navarre,True,True,,,,,False,pol:kingdom_of_navarre,pol:kingdom_of_navarre,pol:kingdom_of_navarre,Kingdom of Navarre,True
+full-kingdom_of_poland,pol:kingdom_of_poland,False,True,,,,,False,pol:kingdom_of_poland,pol:kingdom_of_poland,pol:kingdom_of_poland,Kingdom of Poland,True
+full-kingdom_of_sicily,pol:kingdom_of_sicily,True,True,,,,,False,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,Kingdom of Sicily,True
+full-kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,True,,,,,False,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,Kingdom of Tlemcen,True
+full-lan_na,pol:lan_na,True,True,,,,,True,pol:lan_na,pol:lan_na,pol:lan_na,Lan Na,True
+full-lan_xang,pol:lan_xang,False,True,,,,,True,pol:lan_xang,pol:lan_xang,pol:lan_xang,Lan Xang,True
+full-majapahit,pol:majapahit,False,True,pol:majapahit,pol:majapahit,pol:majapahit,Majapahit,True,pol:majapahit,pol:majapahit,pol:majapahit,Majapahit,True
+full-makuria,pol:makuria,False,True,pol:makuria,pol:makuria,pol:makuria,Makuria,True,pol:makuria,pol:makuria,pol:makuria,Makuria,True
+full-mali,pol:mali,False,True,pol:mali,pol:mali,pol:mali,Mali Empire,True,pol:mali,pol:mali,pol:mali,Mali Empire,True
+full-mamluk_egypt,pol:mamluk_egypt,False,True,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True
+full-margraviate_of_moravia,pol:margraviate_of_moravia,True,True,,,,,False,pol:margraviate_of_moravia,pol:margraviate_of_moravia,pol:margraviate_of_moravia,Margraviate of Moravia,True
+full-marinid_sultanate,pol:marinid_sultanate,True,True,,,,,False,pol:marinid_sultanate,pol:marinid_sultanate,pol:marinid_sultanate,Marinid Sultanate,True
+full-ming,pol:ming,False,True,pol:ming,river:1159124959,river:1159124959,Yellow,True,pol:ming,river:1159124959,pol:ming,Ming dynasty,True
+full-moghulistan,pol:moghulistan,False,True,,,,,False,pol:moghulistan,pol:moghulistan,pol:moghulistan,Moghulistan,True
+full-nanzan,pol:nanzan,False,True,,,,,False,pol:nanzan,,pol:nanzan,Nanzan,True
+full-northern_yuan,pol:northern_yuan,False,True,,,,,False,pol:northern_yuan,pol:northern_yuan,pol:northern_yuan,Northern Yuan,True
+full-novgorod,pol:novgorod,False,True,pol:novgorod,pol:novgorod,pol:novgorod,Novgorod Republic,True,pol:novgorod,pol:novgorod,pol:novgorod,Novgorod Republic,True
+full-old_swiss_confederacy,pol:old_swiss_confederacy,True,True,,,,,True,pol:old_swiss_confederacy,pol:old_swiss_confederacy,pol:old_swiss_confederacy,Old Swiss Confederacy,True
+full-ottoman,pol:ottoman,False,True,pol:ottoman,pol:ottoman,pol:ottoman,Ottoman Empire,True,pol:ottoman,pol:ottoman,pol:ottoman,Ottoman Empire,True
+full-papal_states,pol:papal_states,False,True,pol:papal_states,pol:papal_states,pol:papal_states,Papal States,True,pol:papal_states,pol:papal_states,pol:papal_states,Papal States,True
+full-patriarchate_of_aquileia,pol:patriarchate_of_aquileia,True,True,,,,,False,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,Patriarchate of Aquileia,True
+full-pisa,pol:pisa,False,True,pol:pisa,pol:pisa,pol:pisa,Pisa,True,pol:pisa,pol:pisa,pol:pisa,Pisa,True
+full-portugal_1800,pol:portugal_1800,False,True,,,,,True,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,Kingdom of Portugal,True
+full-principality_of_moldavia,pol:principality_of_moldavia,False,True,,,,,True,pol:principality_of_moldavia,pol:principality_of_moldavia,pol:principality_of_moldavia,Principality of Moldavia,True
+full-principality_of_theodoro,pol:principality_of_theodoro,True,True,,pl:q638445,pl:q638445,Chersonesus,False,pol:principality_of_theodoro,pl:q638445,pol:principality_of_theodoro,Principality of Theodoro,True
+full-principality_of_tver,pol:principality_of_tver,False,True,,,,,False,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,Principality of Tver,True
+full-pskov_republic,pol:pskov_republic,False,True,,,,,False,pol:pskov_republic,pol:pskov_republic,pol:pskov_republic,Pskov Republic,True
+full-rasulid_yemen,pol:rasulid_yemen,True,True,,,,,False,pol:rasulid_yemen,pol:rasulid_yemen,pol:rasulid_yemen,Rasulid Yemen,True
+full-republic_of_ragusa,pol:republic_of_ragusa,True,True,,,,,True,pol:republic_of_ragusa,pol:republic_of_ragusa,pol:republic_of_ragusa,Republic of Ragusa,True
+full-samma_sindh,pol:samma_sindh,True,True,,,,,False,pol:samma_sindh,pol:samma_sindh,pol:samma_sindh,Samma Sindh,True
+full-savoy,pol:savoy,False,True,pol:savoy,pol:savoy,pol:savoy,Savoy,True,pol:savoy,pol:savoy,pol:savoy,Savoy,True
+full-scotland,pol:scotland,False,True,,,,,True,pol:scotland,pol:scotland,pol:scotland,Kingdom of Scotland,True
+full-sultanate_of_brunei,pol:sultanate_of_brunei,True,True,,,,,True,pol:sultanate_of_brunei,pol:sultanate_of_brunei,pol:sultanate_of_brunei,Sultanate of Brunei,True
+full-sunda_kingdom,pol:sunda_kingdom,True,True,,,,,False,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,Sunda Kingdom,True
+full-teutonic_state,pol:teutonic_state,False,True,,,,,False,pol:teutonic_state,pol:teutonic_state,pol:teutonic_state,State of the Teutonic Order,True
+full-tocco_possessions,pol:tocco_possessions,True,True,,,,,False,pol:tocco_possessions,pol:tocco_possessions,pol:tocco_possessions,Tocco possessions,True
+full-venice,pol:venice,False,True,pol:venice,,,,True,pol:venice,,pol:venice,Venice,True
+full-vijayanagara,pol:vijayanagara,False,True,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,Vijayanagara Empire,True,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,Vijayanagara Empire,True
+full-vladimir_suzdal,pol:vladimir_suzdal,False,True,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,Principality of Vladimir-Suzdal,True,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,Principality of Vladimir-Suzdal,True
+map-alodia,pol:alodia,False,True,pol:alodia,pol:alodia,pol:alodia,Alodia,True,pol:alodia,pol:alodia,pol:alodia,Alodia,True
+map-ashikaga_shogunate,pol:ashikaga_shogunate,False,True,,,,,False,pol:ashikaga_shogunate,pol:ashikaga_shogunate,pol:ashikaga_shogunate,Ashikaga shogunate,True
+map-ava_kingdom,pol:ava_kingdom,True,True,,,,,False,pol:ava_kingdom,pol:ava_kingdom,pol:ava_kingdom,Ava Kingdom,True
+map-ayutthaya,pol:ayutthaya,False,True,,,,,True,pol:ayutthaya,pol:ayutthaya,pol:ayutthaya,Ayutthaya Kingdom,True
+map-bahmani_sultanate,pol:bahmani_sultanate,False,True,,,,,False,pol:bahmani_sultanate,pol:bahmani_sultanate,pol:bahmani_sultanate,Bahmani Sultanate,True
+map-bengal_sultanate,pol:bengal_sultanate,False,True,,,,,False,pol:bengal_sultanate,pol:bengal_sultanate,pol:bengal_sultanate,Bengal Sultanate,True
+map-brandenburg_electorate,pol:brandenburg_electorate,False,True,,,,,True,pol:brandenburg_electorate,pol:brandenburg_electorate,pol:brandenburg_electorate,Margraviate of Brandenburg,True
+map-byzantium,pol:byzantium,False,True,pol:byzantium,pol:byzantium,pol:byzantium,Byzantine Empire,True,pol:byzantium,pol:byzantium,pol:byzantium,Byzantine Empire,True
+map-champa,pol:champa,False,True,pol:champa,pol:champa,pol:champa,Champa,True,pol:champa,pol:champa,pol:champa,Champa,True
+map-chimu,pol:chimu,True,True,,,,,False,pol:chimu,pol:chimu,pol:chimu,Chimú,True
+map-chuzan,pol:chuzan,False,True,,,,,False,pol:chuzan,pol:chuzan,pol:chuzan,Chūzan,True
+map-comtat_venaissin,pol:comtat_venaissin,True,True,,,,,True,pol:comtat_venaissin,pol:comtat_venaissin,pol:comtat_venaissin,Comtat Venaissin,True
+map-county_of_urgell,pol:county_of_urgell,True,True,,,,,True,pol:county_of_urgell,pol:county_of_urgell,pol:county_of_urgell,County of Urgell,True
+map-crown_of_aragon,pol:crown_of_aragon,False,True,,,,,False,pol:crown_of_aragon,pol:crown_of_aragon,pol:crown_of_aragon,Crown of Aragon,True
+map-crown_of_castile,pol:crown_of_castile,False,True,,,,,False,pol:crown_of_castile,pol:crown_of_castile,pol:crown_of_castile,Crown of Castile,True
+map-dai_viet,pol:dai_viet,False,True,pol:dai_viet,pol:dai_viet,pol:dai_viet,Dai Viet,True,pol:dai_viet,pol:dai_viet,pol:dai_viet,Hồ dynasty,True
+map-delhi_sultanate,pol:delhi_sultanate,False,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True
+map-duchy_of_brittany,pol:duchy_of_brittany,True,True,,,,,False,pol:duchy_of_brittany,pol:duchy_of_brittany,pol:duchy_of_brittany,Duchy of Brittany,True
+map-electorate_of_saxony,pol:electorate_of_saxony,False,True,,,,,False,pol:electorate_of_saxony,pol:electorate_of_saxony,pol:electorate_of_saxony,Electorate of Saxony,True
+map-emirate_of_granada,pol:emirate_of_granada,False,True,,,,,False,pol:emirate_of_granada,pol:emirate_of_granada,pol:emirate_of_granada,Emirate of Granada,True
+map-empire_of_trebizond,pol:empire_of_trebizond,False,True,,,,,False,pol:empire_of_trebizond,pol:empire_of_trebizond,pol:empire_of_trebizond,Empire of Trebizond,True
+map-england,pol:england,False,True,pol:england,pol:england,pol:england,England,True,pol:england,pol:england,pol:england,England,True
+map-english_pale,pol:english_pale,True,True,pol:england,pol:england,pol:england,England,False,pol:english_pale,pol:english_pale,pol:english_pale,English Pale,True
+map-ethiopian_empire,pol:ethiopian_empire,True,True,,,,,True,pol:ethiopian_empire,pol:ethiopian_empire,pol:ethiopian_empire,Ethiopian Empire,True
+map-florence,pol:florence,False,True,pol:florence,pol:florence,pol:florence,Florence,True,pol:florence,pol:florence,pol:florence,Florence,True
+map-france,pol:france,False,True,pol:france,pol:france,pol:france,France,True,pol:france,pol:france,pol:france,France,True
+map-genoa,pol:genoa,False,True,pol:genoa,pol:genoa,pol:genoa,Genoa,True,pol:genoa,pol:genoa,pol:genoa,Genoa,True
+map-georgia,pol:georgia,False,True,pol:georgia,pol:georgia,pol:georgia,Kingdom of Georgia,True,pol:georgia,pol:georgia,pol:georgia,Kingdom of Georgia,True
+map-golden_horde,pol:golden_horde,False,True,pol:golden_horde,pol:golden_horde,pol:golden_horde,Golden Horde,True,pol:golden_horde,pol:golden_horde,pol:golden_horde,Golden Horde,True
+map-grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,False,True,,,,,False,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,True
+map-grand_principality_of_moscow,pol:grand_principality_of_moscow,False,True,,,,,False,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,pol:grand_principality_of_moscow,Grand Principality of Moscow,True
+map-hafsid_ifriqiya,pol:hafsid_ifriqiya,True,True,,,,,False,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,pol:hafsid_ifriqiya,Hafsid Ifriqiya,True
+map-hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,True,,,,,False,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,pol:hanthawaddy_kingdom,Hanthawaddy Kingdom,True
+map-hokuzan,pol:hokuzan,False,True,,,,,False,pol:hokuzan,pol:hokuzan,pol:hokuzan,Hokuzan,True
+map-hre_minor_states,pol:hre_minor_states,False,True,,,,,True,pol:hre_minor_states,pol:hre_minor_states,pol:hre_minor_states,Holy Roman Empire Minor States,True
+map-jaffna_kingdom,pol:jaffna_kingdom,True,True,,,,,False,pol:jaffna_kingdom,pol:jaffna_kingdom,pol:jaffna_kingdom,Jaffna kingdom,True
+map-jaunpur_sultanate,pol:jaunpur_sultanate,False,True,,,,,False,pol:jaunpur_sultanate,pol:jaunpur_sultanate,pol:jaunpur_sultanate,Jaunpur Sultanate,True
+map-joseon,pol:joseon,False,True,,,,,True,pol:joseon,pol:joseon,pol:joseon,Joseon,True
+map-judicate_of_arborea,pol:judicate_of_arborea,True,True,,,,,False,pol:judicate_of_arborea,pol:judicate_of_arborea,pol:judicate_of_arborea,Judicate of Arborea,True
+map-kanem_bornu,pol:kanem_bornu,False,True,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,Bornu Empire,True,pol:kanem_bornu,pol:kanem_bornu,pol:kanem_bornu,Bornu Empire,True
+map-kashmir_sultanate,pol:kashmir_sultanate,True,True,,,,,False,pol:kashmir_sultanate,pol:kashmir_sultanate,pol:kashmir_sultanate,Kashmir Sultanate,True
+map-khmer,pol:khmer,False,True,pol:khmer,river:1159119517,river:1159119517,Mekong,True,pol:khmer,river:1159119517,pol:khmer,Khmer Empire,True
+map-kingdom_of_bohemia,pol:kingdom_of_bohemia,False,True,,,,,False,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,pol:kingdom_of_bohemia,Kingdom of Bohemia,True
+map-kingdom_of_cyprus,pol:kingdom_of_cyprus,True,True,,reg:1159103411,reg:1159103411,Cyprus,False,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,pol:kingdom_of_cyprus,Kingdom of Cyprus,True
+map-kingdom_of_hungary,pol:kingdom_of_hungary,True,True,,,,,False,pol:kingdom_of_hungary,pol:kingdom_of_hungary,pol:kingdom_of_hungary,Kingdom of Hungary,True
+map-kingdom_of_naples,pol:kingdom_of_naples,True,True,,,,,False,pol:kingdom_of_naples,pol:kingdom_of_naples,pol:kingdom_of_naples,Kingdom of Naples,True
+map-kingdom_of_navarre,pol:kingdom_of_navarre,True,True,,,,,False,pol:kingdom_of_navarre,pol:kingdom_of_navarre,pol:kingdom_of_navarre,Kingdom of Navarre,True
+map-kingdom_of_poland,pol:kingdom_of_poland,False,True,,,,,False,pol:kingdom_of_poland,pol:kingdom_of_poland,pol:kingdom_of_poland,Kingdom of Poland,True
+map-kingdom_of_sicily,pol:kingdom_of_sicily,True,True,,,,,False,pol:kingdom_of_sicily,pol:kingdom_of_sicily,pol:kingdom_of_sicily,Kingdom of Sicily,True
+map-kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,True,,,,,False,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,pol:kingdom_of_tlemcen,Kingdom of Tlemcen,True
+map-lan_na,pol:lan_na,True,True,,,,,True,pol:lan_na,pol:lan_na,pol:lan_na,Lan Na,True
+map-lan_xang,pol:lan_xang,False,True,,,,,True,pol:lan_xang,pol:lan_xang,pol:lan_xang,Lan Xang,True
+map-majapahit,pol:majapahit,False,True,pol:majapahit,pol:majapahit,pol:majapahit,Majapahit,True,pol:majapahit,pol:majapahit,pol:majapahit,Majapahit,True
+map-makuria,pol:makuria,False,True,pol:makuria,pol:makuria,pol:makuria,Makuria,True,pol:makuria,pol:makuria,pol:makuria,Makuria,True
+map-mali,pol:mali,False,True,pol:mali,pol:mali,pol:mali,Mali Empire,True,pol:mali,pol:mali,pol:mali,Mali Empire,True
+map-mamluk_egypt,pol:mamluk_egypt,False,True,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,pol:mamluk_egypt,pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True
+map-margraviate_of_moravia,pol:margraviate_of_moravia,True,True,,,,,False,pol:margraviate_of_moravia,pol:margraviate_of_moravia,pol:margraviate_of_moravia,Margraviate of Moravia,True
+map-marinid_sultanate,pol:marinid_sultanate,True,True,,,,,False,pol:marinid_sultanate,pol:marinid_sultanate,pol:marinid_sultanate,Marinid Sultanate,True
+map-ming,pol:ming,False,True,pol:ming,river:1159124959,river:1159124959,Yellow,True,pol:ming,river:1159124959,pol:ming,Ming dynasty,True
+map-moghulistan,pol:moghulistan,False,True,,,,,False,pol:moghulistan,pol:moghulistan,pol:moghulistan,Moghulistan,True
+map-nanzan,pol:nanzan,False,True,,,,,False,pol:nanzan,pol:nanzan,pol:nanzan,Nanzan,True
+map-northern_yuan,pol:northern_yuan,False,True,,,,,False,pol:northern_yuan,pol:northern_yuan,pol:northern_yuan,Northern Yuan,True
+map-novgorod,pol:novgorod,False,True,pol:novgorod,pol:novgorod,pol:novgorod,Novgorod Republic,True,pol:novgorod,pol:novgorod,pol:novgorod,Novgorod Republic,True
+map-old_swiss_confederacy,pol:old_swiss_confederacy,True,True,,,,,True,pol:old_swiss_confederacy,pol:old_swiss_confederacy,pol:old_swiss_confederacy,Old Swiss Confederacy,True
+map-ottoman,pol:ottoman,False,True,pol:ottoman,pol:ottoman,pol:ottoman,Ottoman Empire,True,pol:ottoman,pol:ottoman,pol:ottoman,Ottoman Empire,True
+map-papal_states,pol:papal_states,False,True,pol:papal_states,pol:papal_states,pol:papal_states,Papal States,True,pol:papal_states,pol:papal_states,pol:papal_states,Papal States,True
+map-patriarchate_of_aquileia,pol:patriarchate_of_aquileia,True,True,,,,,False,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,pol:patriarchate_of_aquileia,Patriarchate of Aquileia,True
+map-pisa,pol:pisa,False,True,pol:pisa,pol:pisa,pol:pisa,Pisa,True,pol:pisa,pol:pisa,pol:pisa,Pisa,True
+map-portugal_1800,pol:portugal_1800,False,True,,,,,True,pol:portugal_1800,pol:portugal_1800,pol:portugal_1800,Kingdom of Portugal,True
+map-principality_of_moldavia,pol:principality_of_moldavia,False,True,,,,,True,pol:principality_of_moldavia,pol:principality_of_moldavia,pol:principality_of_moldavia,Principality of Moldavia,True
+map-principality_of_theodoro,pol:principality_of_theodoro,True,True,,,,,False,pol:principality_of_theodoro,pol:principality_of_theodoro,pol:principality_of_theodoro,Principality of Theodoro,True
+map-principality_of_tver,pol:principality_of_tver,False,True,,,,,False,pol:principality_of_tver,pol:principality_of_tver,pol:principality_of_tver,Principality of Tver,True
+map-pskov_republic,pol:pskov_republic,False,True,,,,,False,pol:pskov_republic,pol:pskov_republic,pol:pskov_republic,Pskov Republic,True
+map-rasulid_yemen,pol:rasulid_yemen,True,True,,,,,False,pol:rasulid_yemen,pol:rasulid_yemen,pol:rasulid_yemen,Rasulid Yemen,True
+map-republic_of_ragusa,pol:republic_of_ragusa,True,True,,,,,True,pol:republic_of_ragusa,pol:republic_of_ragusa,pol:republic_of_ragusa,Republic of Ragusa,True
+map-samma_sindh,pol:samma_sindh,True,True,,,,,False,pol:samma_sindh,pol:samma_sindh,pol:samma_sindh,Samma Sindh,True
+map-savoy,pol:savoy,False,True,pol:savoy,pol:savoy,pol:savoy,Savoy,True,pol:savoy,pol:savoy,pol:savoy,Savoy,True
+map-scotland,pol:scotland,False,True,,,,,True,pol:scotland,pol:scotland,pol:scotland,Kingdom of Scotland,True
+map-sultanate_of_brunei,pol:sultanate_of_brunei,True,True,,,,,True,pol:sultanate_of_brunei,pol:sultanate_of_brunei,pol:sultanate_of_brunei,Sultanate of Brunei,True
+map-sunda_kingdom,pol:sunda_kingdom,True,True,,,,,False,pol:sunda_kingdom,pol:sunda_kingdom,pol:sunda_kingdom,Sunda Kingdom,True
+map-teutonic_state,pol:teutonic_state,False,True,,,,,False,pol:teutonic_state,pol:teutonic_state,pol:teutonic_state,State of the Teutonic Order,True
+map-tocco_possessions,pol:tocco_possessions,True,True,,,,,False,pol:tocco_possessions,pol:tocco_possessions,pol:tocco_possessions,Tocco possessions,True
+map-venice,pol:venice,False,True,pol:venice,pol:venice,pol:venice,Venice,True,pol:venice,pol:venice,pol:venice,Venice,True
+map-vijayanagara,pol:vijayanagara,False,True,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,Vijayanagara Empire,True,pol:vijayanagara,pol:vijayanagara,pol:vijayanagara,Vijayanagara Empire,True
+map-vladimir_suzdal,pol:vladimir_suzdal,False,True,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,Principality of Vladimir-Suzdal,True,pol:vladimir_suzdal,pol:vladimir_suzdal,pol:vladimir_suzdal,Principality of Vladimir-Suzdal,True
+personal-alodia,pol:alodia,False,True,,,,,False,,,,,False
+personal-ava_kingdom,pol:ava_kingdom,True,True,,,,,False,,,,,False
+personal-byzantium,pol:byzantium,False,True,pol:byzantium,pol:byzantium,pol:byzantium,Byzantine Empire,True,pol:byzantium,pol:byzantium,pol:byzantium,Byzantine Empire,True
+personal-chimu,pol:chimu,True,True,,,,,False,,,,,False
+personal-comtat_venaissin,pol:comtat_venaissin,True,True,,,,,False,,,,,False
+personal-county_of_urgell,pol:county_of_urgell,True,True,,,,,False,,,,,False
+personal-delhi_sultanate,pol:delhi_sultanate,False,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,pol:delhi_sultanate,pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True
+personal-duchy_of_brittany,pol:duchy_of_brittany,True,True,,,,,False,,,,,False
+personal-england,pol:england,False,True,pol:england,pol:england,pol:england,England,True,pol:england,pol:england,pol:england,England,True
+personal-english_pale,pol:english_pale,True,True,pol:england,pol:england,pol:england,England,False,,,,,False
+personal-ethiopian_empire,pol:ethiopian_empire,True,True,,,,,False,,,,,False
+personal-hafsid_ifriqiya,pol:hafsid_ifriqiya,True,True,,,,,False,,,,,False
+personal-hanthawaddy_kingdom,pol:hanthawaddy_kingdom,True,True,,,,,False,,,,,False
+personal-jaffna_kingdom,pol:jaffna_kingdom,True,True,,,,,False,,,,,False
+personal-judicate_of_arborea,pol:judicate_of_arborea,True,True,,,,,False,,,,,False
+personal-kashmir_sultanate,pol:kashmir_sultanate,True,True,,,,,False,,,,,False
+personal-kingdom_of_cyprus,pol:kingdom_of_cyprus,True,True,,,,,False,,,,,False
+personal-kingdom_of_hungary,pol:kingdom_of_hungary,True,True,,,,,False,,,,,False
+personal-kingdom_of_naples,pol:kingdom_of_naples,True,True,,,,,False,,,,,False
+personal-kingdom_of_navarre,pol:kingdom_of_navarre,True,True,,,,,False,,,,,False
+personal-kingdom_of_sicily,pol:kingdom_of_sicily,True,True,,,,,False,,,,,False
+personal-kingdom_of_tlemcen,pol:kingdom_of_tlemcen,True,True,,,,,False,,,,,False
+personal-lan_na,pol:lan_na,True,True,,,,,False,,,,,False
+personal-margraviate_of_moravia,pol:margraviate_of_moravia,True,True,,,,,False,,,,,False
+personal-marinid_sultanate,pol:marinid_sultanate,True,True,,,,,False,,,,,False
+personal-ming,pol:ming,False,True,pol:ming,pol:ming,pol:ming,Ming dynasty,True,pol:ming,pol:ming,pol:ming,Ming dynasty,True
+personal-old_swiss_confederacy,pol:old_swiss_confederacy,True,True,,,,,False,,,,,False
+personal-patriarchate_of_aquileia,pol:patriarchate_of_aquileia,True,True,,,,,False,,,,,False
+personal-principality_of_theodoro,pol:principality_of_theodoro,True,True,,,,,False,,,,,False
+personal-rasulid_yemen,pol:rasulid_yemen,True,True,,,,,False,,,,,False
+personal-republic_of_ragusa,pol:republic_of_ragusa,True,True,,,,,False,,,,,False
+personal-samma_sindh,pol:samma_sindh,True,True,,,,,False,,,,,False
+personal-sultanate_of_brunei,pol:sultanate_of_brunei,True,True,,,,,False,,,,,False
+personal-sunda_kingdom,pol:sunda_kingdom,True,True,,,,,False,,,,,False
+personal-tocco_possessions,pol:tocco_possessions,True,True,,,,,False,,,,,False

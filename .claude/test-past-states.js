@@ -69,6 +69,10 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
   {
     const keys = Object.keys(LAYER);
     check("card-faces.js carries the past-states layer", keys.length > 100, keys.length + " keys");
+    check("both Saxony keys resolve to the intended selection and keep the later key stable",
+      LAYER["Electorate of Saxony"]?.[0] === "pol:saxony_1800" &&
+      LAYER["Electorate of Saxony (1399)"]?.[0] === "pol:electorate_of_saxony" &&
+      LAYER["Electorate of Saxony (1399)"][7] === 1399);
     const rome = LAYER["Roman Empire"];
     check("the Roman Empire is pol:rome at 117 CE, with a view and a zoom", !!rome && rome[0] === "pol:rome" && rome[7] === 117 && rome.length === 11 && rome[10] > 0, JSON.stringify(rome));
     check("every row has an entity, a year, a view and a zoom inside the window's range", keys.every((k) => { const r = LAYER[k]; return /^pol:/.test(r[0]) && Number.isInteger(r[7]) && isFinite(r[8]) && isFinite(r[9]) && r[10] >= 0.85 && r[10] <= 400; }));

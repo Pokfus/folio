@@ -2607,7 +2607,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, attemptFirst: false, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -3528,7 +3528,7 @@
      `studySettings`, picked from `S.settings` by `SYNCED_SETTINGS` and written back by `applyProgress`; `S.settings` stays the one
      place every reader reads, so nothing migrates. A blob without the field (an older row, a fresh account) leaves this device's
      settings as they are, and only keys the blob carries are written. */
-  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "attemptFirst", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
+  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
   function studySettingsBlob() { const o = {}, st = (S && S.settings) || {}; SYNCED_SETTINGS.forEach((k) => { if (st[k] !== undefined) o[k] = st[k]; }); return o; }
   function applyStudySettings(o) {
     if (!o || typeof o !== "object" || Array.isArray(o) || !S.settings) return;
@@ -6314,7 +6314,7 @@
       const pb = document.createElement("button");
       pb.className = "tts-play gloss-play"; pb.type = "button";
       pb.setAttribute("aria-label", "Read this entry aloud"); pb.setAttribute("title", "Read aloud");
-      pb.innerHTML = TTS_PLAY_SVG;
+      pb.innerHTML = TTS_HEADPHONES_SVG;
       bar.insertBefore(pb, bar.querySelector(".gloss-edit") || bar.querySelector(".gloss-close"));
       pb.addEventListener("click", (e) => { e.stopPropagation(); ttsPlayClick(glossParts(), pb); });
       // opening a gloss link interrupts the current read: half a second of silence, then the popup is read instead
@@ -8838,7 +8838,7 @@
      reads as a control that did nothing: `deckOptFrom` reports the entry a value was found on, the sheet
      marks a row it INHERITS with the name of the deck above it, and throwing the switch there writes an
      override on this row and says so. */
-  /* `attempt`, `recall`, `sched`, `retention` and `fsrsParams` were in this list until Oct 2026: they are
+  /* `recall`, `sched`, `retention` and `fsrsParams` were in this list until Oct 2026: they are
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
@@ -8916,28 +8916,10 @@
   // sectionOf defaults to History, so never ask it about a language, a group or the review.
   function deckAnswerMode(id) {
     const root = rootCollectionOf(NODE_BY_ID[id]);
-    if (!root || !["History", "Geography", "Science"].includes(sectionOf(root.id))) return null;
+    if (!root || !["History", "Geography", "Science", "Philosophy"].includes(sectionOf(root.id))) return null;
     return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
   }
-  /* ANSWER BEFORE REVEALING (Sep 2026) — a POLICY, so it cascades from a collection to its subdecks and
-     directions, with a global default in Settings behind it.
-     THE FINDING IT ACTS ON is that retrieval EFFORT is the whole mechanism of the testing effect: a
-     reader who presses Space and reads the answer has performed a rereading trial in a flashcard's
-     clothes, and gets very little of what makes flashcards work. Folio has had a typed blank since it
-     shipped and has never required anything to be put in it.
-     IT IS OFF BY DEFAULT AND IT HAS AN ESCAPE HATCH, both deliberately. An unskippable prompt is how
-     studying becomes a chore, and a reader who genuinely cannot remember must be able to say so — see
-     the "I don't know" button, which reveals and pre-selects Again. What the switch removes is the
-     ACCIDENTAL reveal, not the deliberate one.
-     ONE ANSWER FOR EVERY DECK since Oct 2026 (on request): the per-entry switch and its cascade are gone,
-     and the Settings page's switch is the whole of it. The entry id is still taken so that every caller
-     reads the same way; a `deckOpts[id].attempt` an older save carries is ignored. */
-  function deckAttempt(id) {
-    void id;
-    return !!(S.settings && S.settings.attemptFirst);
-  }
-  /* RECALL IN FULL (Sep 2026) — the second half of the same finding, and a POLICY beside `attempt` for
-     the same reason. A cloze blank sits inside a sentence that has already narrowed the answer to one
+  /* RECALL IN FULL (Sep 2026). A cloze blank sits inside a sentence that has already narrowed the answer to one
      word; free recall — write down everything you can remember, then look — is the harder retrieval and
      the one an exam actually asks for. What the reader writes is theirs to mark: it is shown BESIDE the
      answer at the reveal and then thrown away, because a matcher over a paragraph of free prose would
@@ -8945,7 +8927,7 @@
      NOTHING IS STORED. It is not a note (see cardNoteHTML, which is), it is the attempt itself, and an
      attempt is worth exactly as long as it takes to compare it with the answer. */
   function deckRecall(id) {
-    void id;   // one answer for every deck since Oct 2026 — see deckAttempt
+    void id;   // one setting for every deck
     return !!(S.settings && S.settings.recallFirst);
   }
   /* ---------- A THIRD ORDER: BY DIFFICULTY (Aug 2026, on request) ----------
@@ -25024,13 +25006,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   /* ---------- THE ERA LABELS (2026-11-18, on request: "add the option to switch between BC/AD and BCE/CE. This should
      automatically apply across the entire website") ----------
-     Content is authored BCE / CE; a reader who chooses BC / AD gets a text-node pass, exactly as the spelling and units
+     Content is authored BCE / CE; a reader using BC / AD gets a text-node pass, exactly as the spelling and units
      switches do it — nothing stored changes. BCE becomes BC wherever it stands; a CE year becomes AD placed BEFORE it, as
      the convention has it ("c. 200 – 900 CE" → "c. AD 200 – 900", "43 CE" → "AD 43"), and "1st century CE" → "1st
      century AD". A bare "CE" with no number or century before it is left alone (it is too often something else). The
      same skips as spelling: citations (`.notranslate`), quotations (`.verbatim`), the Library's books, a foreign card.
      The Atlas's own year box and timeline labels ask `window.FolioEra()` (atlas.js, atlas-windows.js). */
   const ERAS = ["ce", "ad"];
+  // New installs start on BC / AD. Older saves without a date preference keep their BCE / CE display.
   function eraSystem() { return ERAS.includes(S.settings && S.settings.era) ? S.settings.era : "ce"; }
   window.FolioEra = () => eraSystem();
   const ERA_BCE_RX = /\bBCE\b/g;
@@ -25532,9 +25515,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
-      /* ANSWER BEFORE REVEALING and RECALL IN FULL stood here as per-entry switches from Sep 2026 until Oct
-         2026 (on request: "those on the settings page should apply to all cards on the website ... need not
-         be deck-specific settings") — they are the Settings page's two switches alone now, see deckAttempt. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
         "The answer is spoken as soon as it is revealed",
         "Press the speaker on a card to hear it", autoSpeak, false, fromMark(["autoSpeak"])) : "") +
@@ -25585,8 +25565,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            a pooled review's sheet: the review is every deck at once, so "ready by" would be a date for a
            body of work that has no end. */
         (isReview ? "" : item("deadline", "Ready by a date", "Work backwards from an exam or a deadline")) +
-        /* WHICH SCHEDULER was a row here from Aug 2026 until Oct 2026 (on request, with Answer before revealing
-           and Recall in full): it is one choice for every deck now, on the Settings page — see openSchedSheet. */
+        // Scheduling applies to every deck and lives in Settings (see openSchedSheet).
         item("skip", skipped ? "Study today after all" : "Skip today",
           skipped ? "This " + thing + " is sitting today out"
                   : (isReview ? "Leave today's review out altogether"
@@ -26952,8 +26931,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* THE FORGETTING CURVE, as drawn on the About page — a function at module scope so the walkthrough's
      second step can show the very same figure (Sep 2026, on request) rather than a second drawing of it
      that would drift. Theme colours only, so it reads in every theme and at night. */
-  function forgettingCurveFigureHTML() {
+  function forgettingCurveFigureHTML(enlargeable = false) {
     return `<figure class="msn-curve">
+      ${enlargeable ? '<button class="msn-curve-open" type="button" aria-label="Enlarge memory curve" aria-haspopup="dialog">' : ""}
       <svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <line x1="42" y1="24" x2="42" y2="192" stroke="var(--rule)" stroke-width="1.5"/>
         <line x1="42" y1="192" x2="624" y2="192" stroke="var(--rule)" stroke-width="1.5"/>
@@ -26982,6 +26962,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           <text x="370" y="169.5" fill="var(--ink-soft)">without</text>
         </g>
       </svg>
+      ${enlargeable ? "</button>" : ""}
       <figcaption>Each review lands just before you would forget, and each one makes the memory last longer.</figcaption>
     </figure>`;
   }
@@ -29362,8 +29343,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
   let _ttsPaused = false;   // the section reader is paused (see ttsPauseToggle); ttsStop clears it
+  let _ttsDock = null;      // only a manual card section gets a player
   function ttsStop() {
     _ttsSeq++;
+    if (_ttsDock) { _ttsDock.remove(); _ttsDock = null; }
     if (_ttsAudio) { try { _ttsAudio.onended = _ttsAudio.onerror = null; _ttsAudio.pause(); } catch (e) {} _ttsAudio = null; }
     if (ttsSupported()) try {
       speechSynthesis.cancel();
@@ -29376,6 +29359,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   // mirror _ttsPaused onto the controls: the playing button stops pulsing, the pause button says Resume
   function ttsPausedMarks() {
+    if (_ttsDock) _ttsDock.sync();
     document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.toggle("tts-paused", _ttsPaused && b.classList.contains("tts-playing")));
     document.querySelectorAll(".tts-pause").forEach((b) => {
       b.classList.toggle("on", _ttsPaused);
@@ -29407,14 +29391,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // speak parts in order: [{ text, zh, btn, baked }] — btn (if given) gets .tts-playing while its part reads;
   // baked = URL of a pre-rendered MP3 (plays instead of the engine; ANY failure falls back to speaking the text).
   // Replaces whatever is currently reading. delayMs = silence before the first word (the gloss popup's half-second pause).
-  function ttsSay(parts, delayMs) {
+  function ttsSay(parts, delayMs, finished) {
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && (((p.text || "").trim()) || p.baked));
     if (!list.length) return;
     if (!ttsSupported() && !list.some((p) => p.baked)) return;   // no engine and nothing baked → nothing can play
     ttsStop();
     const gen = _ttsSeq;
     let i = 0;
-    const next = () => { if (gen !== _ttsSeq) return; const p = list[i++]; if (p) runTTSPart(p, gen, next); };
+    const next = () => {
+      if (gen !== _ttsSeq) return;
+      const p = list[i++];
+      if (p) runTTSPart(p, gen, next);
+      else if (finished) finished();
+    };
     setTimeout(next, Math.max(60, delayMs || 0));   // ≥60ms: Chrome can swallow a speak() issued synchronously after cancel()
   }
   function runTTSPart(p, gen, done) {
@@ -29439,7 +29428,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const text = ((p && p.text) || "").trim();
     if (!text) { done(); return; }
     const chunks = (p.zh || p.native) ? [text] : ttsChunks(text);
+    let offset = 0;
     chunks.forEach((chunk, i) => {
+      if (gen !== _ttsSeq) return;
+      const start = offset;
+      offset += chunk.length + 1;
       const u = new SpeechSynthesisUtterance(chunk);
       if (p.zh) { u.lang = "zh-CN"; u.rate = TTS_RATE_ZH; const v = ttsVoiceZh(); if (v) u.voice = v; }
       else if (p.native) {
@@ -29458,12 +29451,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (v.lang) u.lang = String(v.lang).replace(/_/g, "-");
         }
       }
-      if (p.btn && i === 0) u.onstart = () => p.btn.classList.add("tts-playing");
-      if (i === chunks.length - 1) {
-        const fin = () => { if (p.btn) p.btn.classList.remove("tts-playing"); if (gen === _ttsSeq) done(); };
-        u.onend = fin; u.onerror = fin;
-      }
-      try { speechSynthesis.speak(u); } catch (e) {}
+      // Some engines report only utterance starts. Use those chunk boundaries when word events are absent.
+      u.onstart = () => {
+        if (gen !== _ttsSeq) return;
+        if (p.btn) p.btn.classList.add("tts-playing");
+        if (_ttsDock) _ttsDock.progress(start / text.length);
+      };
+      if (_ttsDock) u.onboundary = (e) => {
+        if (gen === _ttsSeq) _ttsDock.progress((start + e.charIndex) / text.length);
+      };
+      if (i === chunks.length - 1) u.onend = () => {
+        if (gen !== _ttsSeq) return;
+        if (p.btn) p.btn.classList.remove("tts-playing");
+        done();
+      };
+      u.onerror = () => {
+        if (gen !== _ttsSeq) return;
+        if (_ttsDock) { ttsStop(); toast(ttsSilentNote(), TTS_NOTE_MS); }
+        else if (u.onend) u.onend();
+      };
+      try { speechSynthesis.speak(u); } catch (e) { u.onerror(); }
     });
   }
   // an explicit play-button press: respects the master toggle + mute (with a hint instead of silence)
@@ -29480,16 +29487,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function ttsSectionClick(parts, btn) {
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
     if (btn && btn.classList.contains("tts-paused")) { ttsPauseToggle(); return; }   // paused: the play button resumes
-    if (btn && btn.classList.contains("tts-playing")) { ttsStop(); return; }
-    const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native);
+    if (btn && (btn.classList.contains("tts-playing") || (_ttsDock && _ttsDock.btn === btn && !_ttsDock.ended))) { ttsStop(); return; }
+    const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
+    if (!list.length) return;
     list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
-    ttsSay(list, 0);
+    ttsReadSection(list, btn);
+  }
+  function ttsReadSection(list, btn) {
+    // Replay the same text without clicking the card or toggling its surrounding fold.
+    const refocus = !!document.activeElement?.closest(".tts-dock");
+    ttsSay(list, 0, () => {
+      clearTimeout(silenceCheck);   // a short answer may have already finished
+      if (_ttsDock) _ttsDock.finish();
+    });
+    if (btn && btn.dataset.tts) _ttsDock = ttsOpenDock(btn, () => ttsReadSection(list, btn), refocus);
     const gen = _ttsSeq;
-    setTimeout(() => {
+    const silenceCheck = setTimeout(() => {
       if (gen !== _ttsSeq) return;
       let live = !!(btn && btn.classList.contains("tts-playing"));
       try { live = live || !!(speechSynthesis.speaking || speechSynthesis.pending); } catch (e) {}
-      if (!live) toast(ttsSilentNote(), TTS_NOTE_MS);
+      if (!live) { ttsStop(); toast(ttsSilentNote(), TTS_NOTE_MS); }
     }, 60 + TTS_SILENT_MS);
   }
   function ttsStrip(html) { const d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
@@ -29521,9 +29538,82 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     else t = ttsStrip(c && c.abstract);
     return [{ text: t, baked: bakedUrl(id, "bg", t) }];
   }
+  const TTS_HEADPHONES_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>';
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
-  // tiny play control behind a section title; span=true renders a role=button span (for inside the .bg-head <button>)
+  // The Library's dock in miniature. It drives the same utterance and pause state as the inline controls.
+  function ttsOpenDock(btn, replay, refocus) {
+    const el = document.createElement("div");
+    const kind = btn.dataset.tts;
+    el.className = "ls-dock tts-dock";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Read aloud");
+    el.innerHTML = `
+      <div class="ls-desk">
+        <div class="ls-seg-b" role="progressbar" aria-label="Reading progress" aria-valuenow="0"><i></i></div>
+        <div class="ls-row">
+          <div class="ls-where"><div class="ls-where-t"></div><div class="ls-where-s" role="status"></div></div>
+          <div class="ls-ctl">
+            <button type="button" class="ls-b" data-act="restart" aria-label="Read from the beginning" title="Read from the beginning">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 3v5h5"/></svg>
+            </button>
+            <button type="button" class="ls-play" data-act="toggle" disabled></button>
+          </div>
+          <button type="button" class="ls-b ls-close" data-act="close" aria-label="Close the player" title="Close the player">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>`;
+    const toggle = el.querySelector(".ls-play"), bar = el.querySelector(".ls-seg-b");
+    el.querySelector(".ls-where-t").textContent = kind[0].toUpperCase() + kind.slice(1);
+    const restart = el.querySelector('[data-act="restart"]');
+    restart.addEventListener("click", replay);
+    toggle.addEventListener("click", () => dock.ended ? replay() : ttsPauseToggle());
+    el.querySelector(".ls-close").addEventListener("click", () => {
+      ttsStop();
+      btn.focus({ preventScroll: true });
+    });
+    // Grading can start while the question is playing. Measure the actual bar, including Undo and safe area.
+    const grades = current && current.name === "study" ? ensureGradeBar() : null;
+    const fit = () => {
+      if (!btn.isConnected && _ttsDock === dock) { ttsStop(); return; }
+      if (grades) el.style.setProperty("--tts-grade-h", grades.offsetHeight + "px");
+    };
+    const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
+    if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
+    const dock = {
+      btn, ended: false,
+      progress(fraction) {
+        if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
+        const pct = Math.min(100, Math.round(fraction * 100));
+        bar.setAttribute("aria-valuenow", pct);
+        bar.firstElementChild.style.width = pct + "%";
+      },
+      finish() {
+        dock.ended = true;
+        dock.progress(1);
+        dock.sync();
+      },
+      sync() {
+        const label = dock.ended ? "Replay" : _ttsPaused ? "Resume" : "Pause";
+        toggle.title = label;
+        toggle.setAttribute("aria-label", label);
+        toggle.innerHTML = dock.ended || _ttsPaused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
+        el.querySelector(".ls-where-s").textContent = dock.ended ? "Finished" : _ttsPaused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
+      },
+      remove() {
+        if (resize) resize.disconnect();
+        el.remove();
+        document.body.classList.remove("tts-listening");
+      },
+    };
+    document.body.appendChild(el);
+    document.body.classList.add("tts-listening");
+    if (refocus) restart.focus({ preventScroll: true });
+    fit();
+    dock.sync();
+    return dock;
+  }
   /* THE SECTION PLAY BUTTONS ARE LIVE ON EVERY CURATED COLLECTION (Oct 2026, on request; first History, Science and Special only),
      and they are NOT the set-aside read-aloud system: `ttsEnabled()` is still false, so auto-read, the card
      mute button, the gloss popup's speaker and the selection menu stay off. Like `.uc-tts` this is a control
@@ -29535,16 +29625,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!c || !c.id || !ttsSupported() || S.settings.ttsButtons === false) return false;   // Settings → Audio → Read-aloud buttons
     return !!cardCollectionRoot(c.id);   // every curated collection (History, Geography, Science, Philosophy, The Arts, Special); language and community decks have no root
   }
+  // headphones beside a section title; span=true renders a role=button span (for inside the .bg-head <button>)
   function ttsPlayHTML(kind, span, c) {
     if (!ttsEnabled() && !ttsSectionOk(c)) return "";
-    const aria = 'aria-label="Read this section aloud" title="Read aloud"';
+    const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
     // the pause control sits right after the play one and is shown only while that one is playing (see styles.css)
     const pause = span
       ? '<span class="tts-pause" role="button" tabindex="0" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</span>"
       : '<button class="tts-pause" type="button" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</button>";
     return (span
-      ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_PLAY_SVG + "</span>"
-      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_PLAY_SVG + "</button>") + pause;
+      ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
+      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</button>") + pause;
   }
   // wire every [data-tts] play control inside container to read its section of card c
   function wireTTS(container, c) {
@@ -31354,8 +31445,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (own ? "Everything you have collected" : "Everything this scholar has collected") +
         " — " + n + " artefact" + (n === 1 ? "" : "s") + '">See Reliquary</button>'
       : "") + "</div>";
-    return head + '<div class="showcase">' + cells + '</div>' +
-      (own ? '<p class="ar-note">Pin an artefact from your Reliquary — up to ' + SHOWCASE_MAX + ', shown to anyone who visits your profile.</p>' : "");
+    return head + '<div class="showcase">' + cells + '</div>';
   }
   /* THE WAITING-CHESTS BANNER, at the very top of the account page (Aug 2026, on request, with the chest
      overlay's own "Save for later"). The two halves are one feature: a chest may now be put by, so there
@@ -31666,6 +31756,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function wireReliquary(host, prog, own) {
     if (!host) return;
     const p = prog || S, mine = own === undefined ? true : !!own;
+    // Phones skip idle preloading. Fill only the still-visible tiles on either profile
+    // when the artwork arrives, keeping the buttons, focus and open tab intact.
+    const placeholders = host.querySelectorAll(".showcase [data-artefact] .ar-noimg");
+    if (placeholders.length && !dataReady("artefactExtra")) {
+      ensureData("artefactExtra").then((loaded) => {
+        if (!loaded) return;
+        for (const slot of placeholders) {
+          if (!slot.isConnected) continue;
+          const item = ARTEFACT_BY_ID[slot.closest("[data-artefact]").dataset.artefact];
+          if (item) slot.outerHTML = artefactArtHTML(item);
+        }
+      });
+    }
     host.querySelectorAll("[data-artefact]").forEach((b) => b.addEventListener("click", () => openArtefactWin(b.dataset.artefact)));
     const open = host.querySelector("#arOpen");
     if (open) open.addEventListener("click", () => openChestPop());
@@ -32280,7 +32383,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // and its book/chapter/letter), shown small under the speaker; a quote whose wording is traditional
   // rather than traceable to a passage says so plainly rather than borrowing a citation it hasn't earned.
   // o = the passage as its writer set it down (text, speaker and source in that language, plus its BCP-47
-  // tag), revealed by clicking the quote. A quote carries one ONLY where the wording is documented:
+  // tag), revealed by the translate button beside the author. A quote carries one ONLY where the wording is documented:
   // Bacon wrote his essay in English, and where the exact original could not be verified there is no `o`
   // rather than a plausible-looking reconstruction — the same rule the cards and glossary run on.
   /* TWO OF THESE CARRY NO `o` BLOCK AND NEVER WILL (Aug 2026, on request that a quote with no
@@ -32696,8 +32799,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function quoteIsEdited(key) { return !!(ADMIN_EDITS.quotes && Object.prototype.hasOwnProperty.call(ADMIN_EDITS.quotes, key)); }
   function quoteIsShipped(key) { return SHIPPED_QUOTES.some((q) => q.t === key); }
-  // Clicking the quote turns it into the original — words, speaker and source — and clicking again
-  // returns it to the reader's own language. Both halves are in the DOM and one is `hidden`, so the
+  // The translate button switches the words, speaker and source together.
+  // Both halves are in the DOM and one is `hidden`, so the
   // toggle is a class flip with nothing to re-render. The original carries `notranslate`: it is the one
   // thing on the page the i18n engine must leave alone, or a Spanish reader would click through to
   // Spanish. A quote with no verified original still advances on a double tap.
@@ -32724,6 +32827,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     return plain.length ? cap.replace("<figcaption>", '<figcaption data-gloss-plain="' + esc(JSON.stringify(plain)) + '">') : cap;
   }
+  function quoteTranslateButton() {
+    const label = esc(t("Show the original"));
+    return '<button type="button" class="dq-translate" title="' + label + '" aria-label="' + label + '">' +
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M2 5h13M8.5 2v3M12.5 5C11.5 10 8 14 3 17M5 8c1 3 3.5 5.5 6 7M12 22l5-12 5 12M14 18h6"/></svg></button>';
+  }
   function dailyQuoteHTML() {
     const q = QUOTES[QUOTE_ORDER[(dayIndex() + _dqStep) % QUOTE_ORDER.length]];
     const o = q.o;
@@ -32737,22 +32846,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // is also what it is, the modern reference for the passage rather than a second language of it.
     const srcPair = (en) => (o && o.s ? pair(en, o.s) : esc(en));
     const cap = dqCaptionGloss(q.g, "<figcaption>" + pair(q.a, o && o.a) +   // the caption's dash is the gold ::before rule, not a text em-dash
+      (o ? quoteTranslateButton() : "") +
       (q.s ? '<span class="dq-src">' + srcPair(q.s) + "</span>" : "") + "</figcaption>");
     return '<figure class="daily-quote' + (o ? " dq-flip" : "") + '"' +
-      ' tabindex="0" role="button" aria-keyshortcuts="ArrowRight" title="' +
-      (o ? "Show the original · " : "") + 'Double-tap or press → for the next quote" aria-label="' +
-      (o ? "Show the original" : "Next quote") + '">' +
+      ' tabindex="0" aria-keyshortcuts="ArrowRight" title="Double-tap or press → for the next quote" aria-label="Daily quote">' +
       '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" +   // a quotation is someone's words, in a spelling and units we did not choose: EVERY entry is `.verbatim` (the pool is published translations only), and both passes skip it (2026-10-19)
       cap + "</figure>";
   }
   const DQ_FADE = 170, DQ_DOUBLE_TAP = 300;
-  const DQ_PERIOD = 60000;              // ms a quote stays; keep in step with --dq-period (the dash's run) in styles.css
+  const DQ_PERIOD = 20000;              // milliseconds for both the timer and the countdown dash
   let _dqTimer = null;    // the one auto-advance timer
   function wireDailyQuote(root) {
     const fig = root.querySelector(".daily-quote");
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
-    /* THE QUOTE MOVES ON EVERY MINUTE, and the gold dash before the author's name is the countdown: it
+    const translate = fig.querySelector(".dq-translate");
+    fig.style.setProperty("--dq-period", DQ_PERIOD + "ms");
+    /* The gold dash before the author's name counts down to the next quote. It
        shrinks from its left edge to its right (CSS, `dq-dash`) and when it is gone the next quote of the
        running order takes the place. The timer, not the animation, decides — a reader with animations off
        gets the same pace and a dash that stays whole. The advance is held back (and the dash restarted) while
@@ -32772,6 +32882,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         fig.insertAdjacentHTML("afterend", dailyQuoteHTML());
         const next = fig.nextElementSibling;
         if (document.activeElement === fig) next.focus({ preventScroll: true });
+        else if (translate && document.activeElement === translate) (next.querySelector(".dq-translate") || next).focus({ preventScroll: true });
         fig.remove();
         wireDailyQuote(root);   // (the reading box no longer turns with it — by hand only since Nov 2026, homeReadingHTML)
         if (!prefersReducedMotion() && next) {
@@ -32822,18 +32933,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         setupTooltips(cap);
       } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
     }
-    const canFlip = fig.classList.contains("dq-flip");
     const swap = () => {
       const original = fig.classList.toggle("dq-showing-original");
       fig.querySelectorAll(".dq-live").forEach((el) => { el.hidden = original; });
       fig.querySelectorAll(".dq-orig").forEach((el) => { el.hidden = !original; });
       const label = t(original ? "Show the translation" : "Show the original");
-      fig.title = label + " · Double-tap or press → for the next quote";
-      fig.setAttribute("aria-label", label);
+      translate.title = label;
+      translate.setAttribute("aria-label", label);
       fig.scrollTop = 0;
     };
-    const flip = () => {
-      if (!canFlip || swapping || !fig.isConnected) return;
+    translate?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      clearTimeout(tapTimer);
+      tapTimer = null;
+      if (swapping || !fig.isConnected) return;
       if (prefersReducedMotion()) { swap(); return; }
       swapping = true;
       fig.classList.add("dq-out");
@@ -32844,14 +32957,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         requestAnimationFrame(() => requestAnimationFrame(() => fig.classList.remove("dq-in")));
         swapping = false;
       }, DQ_FADE);
-    };
-    /* THE QUOTE SELECTS AS TEXT, so the click that flips it has to be told from the click that ENDS a
-       selection (Aug 2026, on request — it used to be `user-select:none`, which settled this by making the
-       words uncopyable). Two guards, and both are needed:
-       · a live selection inside the figure means the reader has just swept words —
-         a click always follows either, and flipping there takes the very words away;
-       · a press that MOVED is a drag, and a drag that selected nothing (empty space beside a short line)
-         leaves no selection to test. Same classification the book's own tap-to-turn makes. */
+    });
+    // A drag or text selection must not count towards a double tap to advance the quote.
     const DQ_SLOP = 4;   // px of movement before a press stops being a click
     let down = null, moved = false;
     fig.addEventListener("pointerdown", (e) => { down = { x: e.clientX, y: e.clientY }; moved = false; });
@@ -32865,7 +32972,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     // Keep a double-click from selecting a word before its second click reaches the figure.
     fig.addEventListener("mousedown", (e) => {
-      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip")) e.preventDefault();
+      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip, button")) e.preventDefault();
     });
     fig.addEventListener("click", (e) => {
       const dragged = moved;
@@ -32876,20 +32983,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         tapTimer = null;
         advance();
       } else {
-        // Wait for a possible second tap even on quotes without a translation.
-        tapTimer = setTimeout(() => {
-          tapTimer = null;
-          if (!selectingInFig()) flip();
-        }, DQ_DOUBLE_TAP);
+        tapTimer = setTimeout(() => { tapTimer = null; }, DQ_DOUBLE_TAP);
       }
     });
     fig.addEventListener("keydown", (e) => {
-      if (swapping || e.target !== fig || !["Enter", " ", "ArrowRight"].includes(e.key)) return;
+      if (swapping || e.key !== "ArrowRight" || (e.target !== fig && e.target !== translate)) return;
       e.preventDefault();
       clearTimeout(tapTimer);
       tapTimer = null;
-      if (e.key === "ArrowRight" || !canFlip) advance();
-      else flip();
+      advance();
     });
   }
   /* `dailyPick` (the date-seeded "same pick all day" chooser) and `startMiniGlobe` (the 170px turning
@@ -34554,8 +34656,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <span class="dk-chev-gap" aria-hidden="true"></span>
     </div>`;
   }
-  // Only shipped collection ids can name a file. A custom deck, an unillustrated
-  // collection or an empty day gets the book without looking further down the list.
+  // Only shipped collection ids can name a file. Other decks share the library scene.
   // The embossed edge uses a darker shade of each scene's lower fifth,
   // averaged across the phone, tablet and desktop artwork.
   const SPARK_STUDY_EDGES = new Map([
@@ -34577,12 +34678,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const path = (layer) => "spark/study/" + layer + "/" + file;
     return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
   }
-  function sparkStudyId(pile) {
-    // A subdeck belongs to its collection. A folded personal group can contain several.
+  function sparkStudyScenes(pile) {
+    const sceneOf = (c) => c && SPARK_STUDY_EDGES.has(c.id) ? c.id : "book";
+    // Open on the first row with work. A folded personal group can contain several subjects.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
-    return collection && SPARK_STUDY_EDGES.has(collection.id) ? collection.id : "book";
+    const id = sceneOf(collection);
+    // Browse in Home order, including finished subjects. Subdecks share their root's scene.
+    const ids = new Set();
+    for (const { review } of adRows) {
+      if (review && !isGroupId(review)) ids.add(sceneOf(rootCollectionOf(NODE_BY_ID[review])));
+    }
+    ids.add(id);   // keep the library as the starting scene on a quiet day
+    return { id, ids: [...ids] };
   }
   function sparkStudyArt(id) {
     // Let the browser switch scenery on rotation. The subject fits independently
@@ -34594,6 +34703,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <img src="${art.desktop}" alt="">
       </picture>
       <img class="study-subject" src="${art.subject}" alt="">`;
+  }
+  function studySceneName(id) {
+    return id === "book" ? "Library" : nodeTitle(NODE_BY_ID[id]);
+  }
+  function wireStudyScenes(banner, step) {
+    // The banner survives a fold, even though its controls are redrawn.
+    let start = null, swiped = false;
+    banner.addEventListener("pointerdown", (e) => {
+      swiped = false;
+      start = banner.hasAttribute("data-own-swipe") && e.isPrimary && e.button === 0 ? e : null;
+    });
+    banner.addEventListener("pointercancel", () => { start = null; });
+    banner.addEventListener("pointerup", (e) => {
+      const down = start;
+      start = null;
+      if (!down || down.pointerId !== e.pointerId) return;
+      const dx = e.clientX - down.clientX, dy = e.clientY - down.clientY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * SWIPE_RATIO) return;
+      swiped = true;
+      step(dx < 0 ? 1 : -1);
+    });
+    banner.addEventListener("click", (e) => {
+      const button = e.target.closest(".study-chevron");
+      if (button && !(swiped && e.detail)) step(button.classList.contains("study-next") ? 1 : -1);
+    });
+    banner.addEventListener("keydown", (e) => {
+      if (!e.target.closest(".study-chevron") || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+      e.preventDefault();
+      step(e.key === "ArrowRight" ? 1 : -1);
+    });
   }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
@@ -35673,7 +35812,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const reviewDone = rvState(pile).done;
     const reviewWon = rvState(pile).won;
     // first-run hero: one sentence of purpose and a single way in — the normal banner takes over after the first card
-    const studyId = fresh ? null : sparkStudyId(pile);
+    let scenes = fresh ? null : sparkStudyScenes(pile);
     const bannerHTML = fresh
       ? `<button class="banner rv-banner hero" id="b-review" style="--tile:${esc(reviewHue())}">
           <div class="body">
@@ -35699,7 +35838,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(studyId)}">${rvBannerInner(pile, studyId)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(scenes.id)}">${rvBannerInner(pile)}</div>`;
+    async function stepStudyScene(dir) {
+      const { ids } = scenes;
+      const id = ids[(ids.indexOf(scenes.id) + dir + ids.length) % ids.length];
+      scenes.id = id;
+      const banner = root.querySelector("#b-review");
+      const currentArt = banner.querySelector(".study-art");
+      // Keep the current picture until both layers are ready, even on a slow connection.
+      const next = document.createElement("div");
+      next.className = "study-art";
+      next.innerHTML = sparkStudyArt(id);
+      try { await Promise.all([...next.querySelectorAll("img")].map((img) => img.decode())); }
+      catch { return; }
+      if (scenes.id !== id || !currentArt.isConnected) return;
+      banner.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
+      banner.querySelector(".study-scene-name").textContent = studySceneName(id);
+      currentArt.before(next);
+      if (prefersReducedMotion() || !currentArt.animate) currentArt.remove();
+      else currentArt.animate({ opacity: [1, 0] }, 180).onfinish = () => currentArt.remove();
+    }
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35709,16 +35867,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      const id = sparkStudyId(p);
-      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
-      rb.innerHTML = rvBannerInner(p, id);
+      scenes = sparkStudyScenes(p);
+      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(scenes.id));
+      rb.innerHTML = rvBannerInner(p);
+      rb.toggleAttribute("data-own-swipe", scenes.ids.length > 1);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
       if (rg) { rg.classList.toggle("rv-done", st.done); rg.classList.toggle("rv-won", st.won); }
     }
-    function rvBannerInner(pile, id) {
+    function rvBannerInner(pile) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${sparkStudyArt(id)}${doneMarkHTML(st.done, st.won)}
+      return `<div class="study-art">${sparkStudyArt(scenes.id)}</div>${doneMarkHTML(st.done, st.won)}
+          ${scenes.ids.length > 1 ? `<button class="study-chevron study-prev" type="button" aria-label="Previous subject illustration"></button>
+            <span class="vh study-scene-name" role="status">${esc(studySceneName(scenes.id))}</span>
+            <button class="study-chevron study-next" type="button" aria-label="Next subject illustration"></button>` : ""}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is
@@ -35943,8 +36105,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         route(key);
       });
     });
-    /* THE ORDINARY BANNER TAKES NO CLICK (Oct 2026, on request) — see its markup. Only the first-run hero
-       is wired, and it goes to the collections. */
+    // The ordinary banner only changes illustrations. The first-run hero starts the tutorial.
+    if (!fresh) {
+      const banner = root.querySelector("#b-review");
+      banner.toggleAttribute("data-own-swipe", scenes.ids.length > 1);
+      wireStudyScenes(banner, stepStudyScene);
+    }
     if (fresh) root.querySelector("#b-review").addEventListener("click", () => {
       /* The chest chip and the "+ New group" span both used to be targets INSIDE this button and were
          deferred to here. Both have left it (Aug 2026, on request) — the chest to `#chestSlot` above the
@@ -40851,8 +41017,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          It stands ABOVE the tools (Dec 2026, on request: the search and the sort sit directly over the list
          they act on) and no longer steps aside while a search is typed — the answer is under the box already,
          and hiding the desk above it would pull the box out from under the caret. */
+      const inProgress = () => BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
       const deskHTML = () => {
-        const on = BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
+        const on = inProgress();
         const done = BOOKS.filter((b) => bookState(b) === "done").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
         const b = on[0];
         let hero = "";
@@ -40878,15 +41045,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <span class="ld-a">${starBtn(b)}${shareBtn(b)}<button type="button" class="ld-go" data-go="${esc(b.id)}">Continue reading${BOOK_GO}</button></span></div>
           </article>`;
         }
-        const others = on.slice(1), SHOW = 4, DONE = 6;
+        // Hide only the saved visits the reader cleared. A newer place synced from another device brings a book back.
+        const hidden = S.settings.bookDeskHidden || {};
+        const others = on.slice(1).filter((x) => hidden[x.id] !== readAt(x)), SHOW = 4, DONE = 6;
         const alsoRow = (x) => `<button type="button" class="ld-row bk-tint" data-go="${esc(x.id)}" style="--tile:${bookColor(x)}">
             <span class="ld-row-a"><span class="ld-au">${esc(bookWho(x))}</span><span class="ld-row-t">${esc(x.title)}</span></span>
             <span class="ld-row-b">${bookBarHTML(x)}<small>${esc(bookWhere(x))}</small></span></button>`;
         const doneLine = done.length
           ? `<div class="ld-done"><span>${BOOK_CHECK}Finished</span>${done.slice(0, DONE).map((x) => `<button type="button" data-go="${esc(x.id)}">${esc(x.title)}</button>`).join("")}${done.length > DONE ? `<em>and ${done.length - DONE} more</em>` : ""}</div>`
           : "";
+        const alsoHead = others.length
+          ? `<div class="ld-also-head"><h2>Also on your desk</h2><button type="button" class="ld-clear" title="Clear this list and keep your reading progress">Clear desk</button></div>`
+          : "<h2>Finished</h2>";
         const also = others.length || done.length
-          ? `<section class="ld-also"><h2>${others.length ? "Also on your desk" : "Finished"}</h2>${others.slice(0, SHOW).map(alsoRow).join("")}` +
+          ? `<section class="ld-also">${alsoHead}${others.slice(0, SHOW).map(alsoRow).join("")}` +
             (others.length > SHOW ? `<p class="ld-more">and ${others.length - SHOW} more in progress, on the shelf below</p>` : "") + doneLine + `</section>`
           : "";
         const figs = `<section class="ld-figs" aria-label="The shelf in figures">
@@ -40921,6 +41093,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         wireShelf();
       };
       desk.addEventListener("click", (e) => {
+        if (e.target.closest(".ld-clear")) {
+          // Include the books beyond the four visible rows. Leave the current book and the shelf alone.
+          S.settings.bookDeskHidden = Object.fromEntries(inProgress().slice(1).map((b) => [b.id, readAt(b)]));
+          save();
+          desk.innerHTML = deskHTML();
+          const resume = desk.querySelector(".ld-go");
+          if (resume) resume.focus({ preventScroll: true });
+          toast("Desk cleared. Reading progress unchanged.");
+          return;
+        }
         const go = e.target.closest("[data-go]"), star = e.target.closest("[data-star]"), share = e.target.closest("[data-share]");
         if (star) { starToggle(star.dataset.star); repaint(); const s2 = desk.querySelector(".lb-star"); if (s2) s2.focus(); return; }
         if (share) { const b = bookOf(share.dataset.share); if (b) shareBook(b); return; }
@@ -41167,6 +41349,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     // the text is here and the reader page is coming up: one opening, at most once an hour (see bookOpenCount)
     try { bookOpenCount(b.id); } catch (e) {}
+    // Opening a cleared book puts it back on the desk even if the reader stays on the same line.
+    if (S.settings.bookDeskHidden && S.settings.bookDeskHidden[b.id] != null) {
+      delete S.settings.bookDeskHidden[b.id];
+      save();
+    }
     const pos = readingPos(b.id);
     /* AN ADDRESSED SECTION BEATS THE REMEMBERED PLACE, and it beats it the way a deliberate move to
        another chapter already does: at the TOP of that chapter, never at a saved depth (see the reading
@@ -41246,7 +41433,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* LISTEN (Dec 2026): the read-aloud player (listen/listen.js, lazy). Drawn wherever the Speech API exists; a
               device with the API and no voice is told why on the press (ttsSilentNote) rather than shown nothing. */""}
         ${ttsSupported() ? `<button class="bk-nav bk-listen-btn" type="button" id="bkListen" aria-pressed="false" aria-label="Listen: read the book aloud" title="Listen (read aloud)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span class="bk-listen-lbl">Listen</span></button>` : ""}
+          ${TTS_HEADPHONES_SVG}<span class="bk-listen-lbl">Listen</span></button>` : ""}
         <button class="bk-nav bk-help-btn" type="button" id="bkHelp" aria-label="How to read a book here" title="How to read a book here">?</button>
       </div>
       <div class="bk-toc" id="bkTocPanel" hidden></div>
@@ -44958,9 +45145,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      "HOW FOLIO STUDIES YOU" — SAYING WHY IT IS HARD ON PURPOSE (Sep 2026)
      ==========================================================================================
      Half of what this site does to help a reader learn makes studying FEEL worse: spacing a card until
-     they have nearly forgotten it, mixing decks so nothing can be answered from its neighbours, holding
-     back the Reveal button, and putting the background behind an attempt. Every one of those is a
-     DESIRABLE DIFFICULTY — it lowers today's score and raises next month's — and the measured finding
+     they have nearly forgotten it and mixing decks so nothing can be answered from its neighbours.
+     Each is a DESIRABLE DIFFICULTY — it lowers today's score and raises next month's — and the measured finding
      about them is that learners will not choose them, and will switch them off, unless somebody explains
      why. Refutation plus a metacognitive prompt measurably raises adoption; silence lowers it.
 
@@ -44975,12 +45161,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       h: "Rereading feels the most effective. It is close to the least.",
       p: "Reading a paragraph again makes it easier to read, and the ease is mistaken for knowing it — this is well enough established to have a name, the fluency illusion. Highlighting and rereading are rated LOW utility in the standard review of study techniques, below almost everything else on the list, and the reason they survive is that they feel wonderful while you do them.",
-      w: "So Folio puts the answer behind an attempt, and a card's background behind its question, rather than opening on the prose.",
+      w: "Folio shows you the question first. Reveal the answer when you’re ready to check what you remembered.",
     },
     {
       h: "Being tested is not the exam. It is the studying.",
       p: "Retrieving something from memory changes the memory; reading it again mostly does not. Across hundreds of experiments the effect is medium-to-large, it holds in real classrooms as well as laboratories, and it grows the longer you wait before the real test — which is exactly the case a study tool is built for. Trying and failing still helps, provided you are then told the answer.",
-      w: "So the blank on every card is typed into rather than looked at, and “Answer before revealing” exists.",
+      w: "Try to recall the answer before you reveal it. You can choose an option, type in the blank or answer in your head.",
     },
     {
       h: "The day a card feels hardest is the day the review is worth most.",
@@ -45630,12 +45816,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         </div>`;
 
       const cardRoot = root.querySelector(".study-card");
-      /* Re-checks whether the reader has attempted the blank, under the "Answer before revealing" policy.
-         It is declared HERE, above the phrasing cycler, and assigned further down where the policy is
-         read: the cycler replaces the question element and with it every `.blank-input`, so a card whose
-         phrasing is stepped needs the state re-derived rather than a listener that no longer has an
-         element under it. `null` while the policy is off, which is most cards. */
-      let syncAttempt = null;
       shownAt = Date.now();   // the question is on screen — the per-review log times from here (see the declaration)
       cardActiveMs = 0; cardTickAt = shownAt;
       openLinks(cardRoot);
@@ -45658,7 +45838,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         mountCardMaps(qEl);
         fitFlagShots(qEl);
         if (revealed) gradeCloze(qEl, c.answer);   // the blank stays filled in — reveal is not undone by this
-        if (syncAttempt) syncAttempt();               // a fresh blank is an unattempted one (see deckAttempt)
         const n = cardRoot.querySelector("#qcN"); if (n) n.textContent = (qIdx + 1) + " / " + pool.length;
         persistStudy();
       };
@@ -45736,20 +45915,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         renderCard();
       }
 
-      /* ANSWER BEFORE REVEALING (see deckAttempt). With the policy on, Reveal is held back until the
-         reader has put something in the blank or said they don't know — the point being to stop the
-         ACCIDENTAL reveal, which is a rereading trial, without ever making the deliberate one hard.
-         The field is NOT focused by this: `setupCloze` deliberately leaves a touch reader's keyboard
-         down until they tap the blank, and a policy about effort has no business overriding that. */
-      /* ATTEMPT_SEL is both kinds of typed answer: a cloze card's blanks, and an artwork card's own
-         fields (see the ARTWORK CARDS block). One selector rather than two branches, so a policy about
-         effort cannot come to mean two different things on two formats. */
-      const ATTEMPT_SEL = ".question .blank-input, .question .art-input";
-      const attemptOn = deckAttempt(cardEntryId(id)) && !!(choices || cardRoot.querySelector(ATTEMPT_SEL));
-      /* RECALL IN FULL (see deckRecall). The box sits between the question and the Reveal button, which is
-         where the reader's attention already is; it is a plain textarea for cardNoteHTML's reason (nothing
-         to sanitize, and the units and spelling passes cannot reach a field's value). It is NOT required
-         before revealing — that is `attempt`'s job, and stacking two gates would make a habit into a lock. */
+      // Recall in full adds an optional text box for comparison with the answer.
       const recallOn = deckRecall(cardEntryId(id));
       let recallEl = null;
       if (recallOn) {
@@ -45761,37 +45927,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (rv) cardRoot.insertBefore(box, rv); else cardRoot.appendChild(box);
         recallEl = box.querySelector(".fr-ta");
       }
-      let saidDunno = false;
       if (choices) wireStudyChoices(cardRoot, choices, (optionId, button) => {
-        if (revealed || picked || saidDunno) return;
+        if (revealed || picked) return;
         picked = optionId;
         button.classList.add("picked");
         showAnswer(true);
       });
       const actions = root.querySelector("#actions");
-      actions.innerHTML = '<div class="reveal-cta">' +
-        '<button class="btn" id="reveal-btn"' + (attemptOn ? " disabled" : "") + ">" + (recallOn ? "Reveal and compare" : "Reveal answer") + "</button>" +
-        (attemptOn ? '<button class="btn ghost" id="dunno-btn" type="button">I don’t know</button>' +
-                     '<span class="reveal-hint" id="revealHint">' + (choices ? "Choose" : "Type") + ' your answer, or say you don’t know</span>' : "") +
-        "</div>";
-      const revealBtn = root.querySelector("#reveal-btn");
-      revealBtn.addEventListener("click", () => showAnswer(true));
-      if (attemptOn) root.querySelector("#dunno-btn").addEventListener("click", () => {
-        if (!picked) { saidDunno = true; showAnswer(true); }
-      });
-      if (attemptOn && !choices) {
-        const hint = root.querySelector("#revealHint");
-        // any typed character is enough: this asks for an ATTEMPT, not for the right answer
-        const sync = () => {
-          const any = [...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim());
-          revealBtn.disabled = !any;
-          if (hint) hint.hidden = any;
-        };
-        syncAttempt = sync;
-        // DELEGATED, so a blank replaced by the phrasing cycler is still watched — `input` bubbles, and a
-        // per-field listener would be lost the moment `setupCloze` ran again on a new element
-        cardRoot.addEventListener("input", sync);
-      }
+      actions.innerHTML = '<div class="reveal-cta"><button class="btn" id="reveal-btn">' +
+        (recallOn ? "Reveal and compare" : "Reveal answer") + "</button></div>";
+      actions.querySelector("#reveal-btn").addEventListener("click", () => showAnswer(true));
 
       /* `fromReader` is true only when a person asked for the answer — the button, Enter, Space. It is what
          the automatic read-aloud below keys on, because showAnswer also runs from the restore line at the
@@ -45818,16 +45963,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           });
           return;
         }
-        /* THE ONE GUARD, and it is here rather than on the button because Space and Enter reveal too and
-           three copies of a rule is two too many. `fromReader` is exactly the right test: the restore
-           line at the foot of `renderCard` re-opens an already-revealed card after a reload, a language
-           switch or an undo, and that call must never be refused. */
-        if (attemptOn && fromReader && !saidDunno && !picked &&
-            ![...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim())) {
-          const f = cardRoot.querySelector(ATTEMPT_SEL);
-          if (f) { try { f.focus({ preventScroll: true }); } catch (e2) { f.focus(); } }
-          return;
-        }
         revealed = true;
         studyRevealId = id;   // so a language switch re-render re-opens this card rather than resetting it
         persistStudy();       // …and so does a reload
@@ -45840,10 +45975,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         /* WHAT THEY TYPED, READ TWICE (see the block above gradeCloze). Once to decide whether this card
            was MISSED — which earns it the background's own defining sentence rather than the bare term —
            and once to see whether the guess was some other card's answer, which is a confusion rather
-           than a slip. Saying "I don't know" counts as a miss: it is the reader telling us so. */
-        const attempted = saidDunno || !!picked || typedVals.some((v) => String(v || "").trim());
+           than a slip. */
+        const attempted = !!picked || typedVals.some((v) => String(v || "").trim());
         const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
-        if (fromReader) sfx(attempted && !missed && !saidDunno ? "reveal-right" : "reveal");
+        if (fromReader) sfx(attempted && !missed ? "reveal-right" : "reveal");
         if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
         if (typedVals.length) noteConfusion(id, typedVals);
         cardMapReveal(cardRoot);   // the map may now name what it was shading — the shape and its name together
@@ -45973,10 +46108,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </div>`,
           (g) => doGrade(g)
         );
-        /* …and a reader who SAID they didn't know is shown which button that is. It is a suggestion and
-           not a submission: they may well recognise the answer the moment they see it, and grading for
-           them would be answering a question they were about to answer themselves. */
-        if (saidDunno || (picked && missed)) {
+        // Suggest Again only for a wrong choice. The reader still decides the grade.
+        if (picked && missed) {
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
@@ -48512,8 +48645,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      THE PROMPT NAMES THE COUNTRY AND CARRIES NO CLOZE BLANK, which is the one place this format departs
      from every other card on the site. There is nothing to type: the answer is a drawing, and the reader
      grades it themselves on the four buttons the grade bar already has — which is what self-assessment on
-     this site has always been, so the format needs no marking of its own. `ATTEMPT_SEL` finds no field,
-     so the "Answer before revealing" policy correctly stands down rather than locking the card shut.
+     this site has always been, so the format needs no marking of its own.
 
      THE `src` IS INJECTED AT THE REVEAL AND IS NOT IN THE MARKUP BEFORE IT. Two reasons, and the second
      is the bigger one: a picture present and hidden is a picture the browser may still fetch, so 229
@@ -51782,6 +51914,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   let _imgViewer = null;
   function closeImageViewer() {
     if (!_imgViewer) return;
+    if (_imgViewer.tagName === "DIALOG") _imgViewer.close();
     _imgViewer.remove(); _imgViewer = null;
     document.removeEventListener("keydown", _ivKey, true);
   }
@@ -51811,7 +51944,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function openMediaViewer(img, vsrc) {
     closeImageViewer();
-    const ov = document.createElement("div");
+    // Keep an inline diagram vector-sharp and in the current theme at every zoom level.
+    const diagram = img.diagram instanceof SVGSVGElement ? img.diagram.cloneNode(true) : null;
+    const ov = document.createElement(diagram ? "dialog" : "div");
     ov.className = "img-viewer" + (vsrc ? " vid-viewer" : "");
     const credit = (img.credit || "").trim();
     const creditHTML = mediaCreditHTML(credit);
@@ -51840,9 +51975,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ov.innerHTML =
       (vsrc
         ? '<div class="iv-stage iv-vidstage">' + videoPlayerHTML(vsrc, img.title, "iv-vid", true) + metaHTML + "</div>"
-        : '<div class="iv-stage"><img class="iv-img' + (img.viewClass ? " " + esc(img.viewClass) : "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || "") + '" draggable="false">' + metaHTML + "</div>") +
+        : '<div class="iv-stage">' + (diagram ? "" : '<img class="iv-img' + (img.viewClass ? " " + esc(img.viewClass) : "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || "") + '" draggable="false">') + metaHTML + "</div>") +
       '<button class="iv-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>';
     document.body.appendChild(ov);
+    if (diagram) {
+      diagram.classList.add("iv-img", "iv-curve");
+      diagram.removeAttribute("aria-hidden");
+      diagram.setAttribute("role", "img");
+      diagram.setAttribute("aria-label", img.alt);
+      ov.querySelector(".iv-stage").prepend(diagram);
+      ov.setAttribute("aria-label", img.label);
+      ov.addEventListener("cancel", closeImageViewer);
+      ov.showModal();
+    }
     _imgViewer = ov;
     document.addEventListener("keydown", _ivKey, true);
     // a video owns every pointer gesture inside its own frame (scrub, volume, fullscreen), so the
@@ -51893,7 +52038,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            centre of the image — which is how "a click on the image closes it" came to be reported: the tap
            toggle could not fire and the close-on-backdrop branch took every press. A pointerdown's own
            target is resolved BEFORE the capture it sets, so it is the honest one. */
-        drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false, onImg: e.target === im };
+        drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false, onImg: im.contains(e.target) };
       }
     });
     stage.addEventListener("pointermove", (e) => {
@@ -58438,7 +58583,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "</div>").join("");
     // the forgetting curve, drawn in theme colours: memory fading without help (dashed), and the same
     // memory lifted by reviews timed just before the fall — each hop longer than the last
-    const curveSVG = forgettingCurveFigureHTML();
+    const curveSVG = forgettingCurveFigureHTML(true);
     const step = (n, b, s) => `<li><span class="hi-num">${n}</span><div class="ms-body"><b>${b}</b><span>${s}</span></div></li>`;
     // …and the same wrapper the changelog body needed, for the same reason: the answer's own padding was
     // keeping a shut question ~18px tall and letting a clipped line of the answer show through it.
@@ -58471,7 +58616,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
             ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
-            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography or Science collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
+            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography, Science or Philosophy collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}
             ${step(5, "Come back tomorrow", "Cards you know well wait for weeks. Cards you miss return within minutes. A few minutes a day is all it takes.")}
           </ol>
@@ -58580,6 +58725,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </ul>
         </div>
       </div>`;
+    const curve = root.querySelector(".msn-curve-open");
+    curve.addEventListener("click", () => openImageViewer({
+      diagram: curve.querySelector("svg"), label: "Memory curve",
+      alt: curve.closest("figure").querySelector("figcaption").textContent
+    }));
     root.querySelectorAll(".clog-head").forEach((b) => b.addEventListener("click", () => {
       const day = b.closest(".clog-day");
       const open = day.classList.toggle("open");
@@ -58894,16 +59044,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><button class="btn ghost" id="schedOpen" type="button" aria-describedby="schedOpenWhat">${schedModeOf(null) === "fsrs" ? "FSRS \u00b7 " + Math.round(deckSchedCfg(null).retention * 100) + "%" : "SM-2"}</button><span id="schedOpenWhat" hidden>The scheduler in force. Opens the scheduling options.</span></div>
           </div>
           <div class="set-row">
-            ${/* ANSWER BEFORE REVEALING (Sep 2026) — the one switch for every deck (a per-deck override stood
-                  beside it until Oct 2026, on request). It is off by default because it makes studying harder on purpose, which is a thing to be
-                  opted into rather than done to somebody — the same line the site-wide read-aloud switch
-                  draws. The copy states the finding rather than the mechanism, since the mechanism ("the
-                  Reveal button is disabled") is visible on the card and the reason is not. */""}
-            ${info("Answer before revealing", "Reveal waits until you choose or type an answer or press “I don’t know”.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
-            <div class="ctl"><div class="switch ${S.settings.attemptFirst ? "on" : ""}" id="sw-attempt" role="switch" aria-label="Answer before revealing" tabindex="0" aria-checked="${!!S.settings.attemptFirst}"></div></div>
-          </div>
-          <div class="set-row">
-            ${/* RECALL IN FULL — see deckRecall. Off by default, on the same reasoning: it makes studying
+            ${/* RECALL IN FULL — see deckRecall. Off by default because it makes studying
                   harder on purpose. The copy says what the reader will be asked to DO, since the point is
                   a habit rather than a setting. */""}
             ${info("Recall in full", "Asks you to write all you remember before the answer shows.", "Not just the missing word: everything you can remember about the term. What you wrote is put beside the answer so you can mark it yourself, and then thrown away. Nobody sees it and nothing is stored.")}
@@ -59047,8 +59188,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 the voice it plays, where it was a row of its own. */""}
           <div class="set-row">
             ${ttsSupported()
-              ? info("Read-aloud buttons", "A play button beside Question, Answer and Background reads it aloud.", "On history, science and special cards, in an English voice.")
-              : info("Read-aloud buttons", "This browser has no speech engine, so the play buttons are not shown.")}
+              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "The player at the bottom lets you pause, replay or stop.")
+              : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
           <div class="set-row set-row-stack tts-dep"${ttsRowsOn() ? "" : " hidden"}>
@@ -59236,7 +59377,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        Settings page is not one of the three that mount it, so nothing would repaint it away by itself, and a
        panel still floating over the page a switch has just disabled reads as a switch that did nothing. */
     { const sb = root.querySelector("#schedOpen"); if (sb) sb.addEventListener("click", openSchedSheet); }
-    wireSwitch("#sw-attempt", () => !!S.settings.attemptFirst, (v) => { S.settings.attemptFirst = v; });
     wireSwitch("#sw-recall", () => !!S.settings.recallFirst, (v) => { S.settings.recallFirst = v; });
     wireSwitch("#sw-lightdata", () => lightMode(), (v) => {
       S.settings.saveData = v;
@@ -62866,7 +63006,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           field("qT", "the quote", q.t) +
           field("qA", "who said it", q.a) +
           field("qS", "where it comes from", q.s, "— the work and its book, chapter or letter") +
-          '<div class="q-form-sub">The original, as its writer set it down. Clicking the quote on the home page turns it over to this. ' +
+          '<div class="q-form-sub">The original, as its writer set it down. The translate button beside the author on Home shows this version. ' +
             'Leave the language blank where the exact original cannot be verified — a plausible-looking reconstruction is worse than no original at all.</div>' +
           field("qOL", "original language", o.lang || "", "— a BCP-47 tag: la, grc, lzh, sa, fro…") +
           field("qOT", "the original words", o.t || "") +
@@ -63669,7 +63809,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   render();
   applyLang();   // localize the freshly rendered page + static chrome, set dir/lang, install the i18n observer
   applyUnits();  // …and put every measurement into the one system this reader has chosen, popups included
-  applyEra();   // BC / AD for a reader who chose it; nothing at all for BCE / CE
+  applyEra();   // Apply BC / AD labels when enabled.
   applySpelling();   // …and every spelling likewise; a British reader pays neither a pass nor an observer
   // A non-English reader paints in English for the moment it takes the lazy translation tables to
   // arrive, then repaints translated. English readers never fetch them, and never pay a second render.

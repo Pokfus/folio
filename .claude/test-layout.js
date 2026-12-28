@@ -2138,14 +2138,17 @@ function scrimCheck() {
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
+    await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"] })));
     await page.goto(base, { waitUntil: "load" });
-    await page.waitForTimeout(1700);
+    await page.waitForSelector(".daily-quote");
     const q = await page.evaluate(async () => {
       const fig = document.querySelector(".daily-quote.dq-flip");
       if (!fig) return null;   // not every day's quote has a documented original
-      const below = document.querySelector(".review-group");   // the first thing under the quote on a phone
+      const below = fig.nextElementSibling;
+      // Measure after the banner's entrance animation has settled.
+      await Promise.all(below.getAnimations().map((animation) => animation.finished));
       const before = { h: Math.round(fig.getBoundingClientRect().height), y: Math.round(below.getBoundingClientRect().top) };
-      fig.click();
+      fig.querySelector(".dq-translate").click();
       await new Promise((r) => setTimeout(r, 900));
       const after = { h: Math.round(fig.getBoundingClientRect().height), y: Math.round(below.getBoundingClientRect().top) };
       return { before, after, flipped: fig.classList.contains("dq-showing-original") };

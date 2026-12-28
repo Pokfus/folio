@@ -124,7 +124,7 @@ On request ("active collection settings like daily limits or deck-specific limit
 A deck's own limits were already synced (`deckOpts` is a PROGRESS_FIELD); the DEFAULTS every deck follows lived only in
 `S.settings`, a device record. `progressBlob()` now adds ONE derived field, `studySettings`, picked from `S.settings` by
 `SYNCED_SETTINGS` (newPerDay, maxReviewsPerDay, limitsCustom, reviewRandom, reviewOrder, questionVariety, loadBalance,
-easyDays, attemptFirst, recallFirst, dayEnd, sched, retention, fsrsParams), and `applyProgress` writes the keys it carries
+easyDays, recallFirst, dayEnd, sched, retention, fsrsParams), and `applyProgress` writes the keys it carries
 back (`applyStudySettings`). `PROGRESS_FIELDS` itself is unchanged (`test-progress-registers.js` pins it); the boot
 reconcile's per-field merge includes `studySettings`. A row without the field (older, or a fresh account) leaves this
 device's settings alone. Theme, text size, sound and the other device preferences stay local.

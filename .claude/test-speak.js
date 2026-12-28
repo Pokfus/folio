@@ -416,10 +416,14 @@ const holdRow = (page, match) => page.evaluate((m) => {
     live.spoke.length === 1 && live.spoke[0].text === "hablar", JSON.stringify(live.spoke));
   check("\u2026and the reader is told nothing at all", live.toasts.length === 0, JSON.stringify(live.toasts));
 
-  // 4. the Question / Answer / Background play buttons: every curated collection (not language or community decks)
+  // 4. the Question / Answer / Background headphones: every curated collection (not language or community decks)
   await page.evaluate(() => {
     window.__spoken = [];
-    speechSynthesis.speak = (u) => { window.__spoken.push(u.text); setTimeout(() => u.onstart && u.onstart({}), 20); };
+    speechSynthesis.speak = (u) => {
+      window.__spoken.push(u.text);
+      window.__utterance = u;
+      setTimeout(() => u.onstart && u.onstart({}), 20);
+    };
   });
   const sectionBtns = async (id) => {
     await page.evaluate((c) => { location.hash = "#card/" + c; }, id);
@@ -432,6 +436,8 @@ const holdRow = (page, match) => page.evaluate((m) => {
     check("section play buttons on " + id, got.join() === "question,answer,background", got.join());
   }
   await sectionBtns("wh-001");
+  check("each section uses the headphones icon", await page.evaluate(() =>
+    [...document.querySelectorAll("[data-tts]")].every((b) => b.querySelector('svg[fill="none"] path') && !b.querySelector("polygon"))));
   const bgSpoken = await page.evaluate(() => { window.__spoken = []; document.querySelector('.tts-play[data-tts="background"]').click(); return new Promise((r) => setTimeout(() => r(window.__spoken.slice()), 400)); });
   check("the Background button reads the background aloud in English", bgSpoken.length > 0 && /Prehistory/.test(bgSpoken[0]), (bgSpoken[0] || "").slice(0, 60));
 
@@ -469,6 +475,49 @@ const holdRow = (page, match) => page.evaluate((m) => {
   await page.click('.tts-play[data-tts="answer"]');
   await page.waitForTimeout(200);
   check("the play button stops the reading and the pause button goes away", !(await pauseVis()));
+
+  // 4c. The bottom player and inline buttons control the same queue, even after switching sections.
+  const dock = page.locator(".tts-dock");
+  const toggle = dock.locator(".ls-play");
+  check("the player goes away on stop", await dock.count() === 0);
+  await page.locator('[data-tts="question"]').press("Enter");
+  await page.waitForSelector(".tts-dock .ls-play:enabled");
+  check("the player names the current section", await dock.locator(".ls-where-t").textContent() === "Question");
+  await page.evaluate(() => {
+    const u = window.__old = window.__utterance;
+    u.onboundary({ charIndex: Math.floor(u.text.length / 2) });
+  });
+  check("a speech boundary advances the player", Math.abs(Number(await dock.locator('[role="progressbar"]').getAttribute("aria-valuenow")) - 50) < 2);
+  await toggle.click();
+  check("pause in the player also pauses the headphones", await page.locator('[data-tts="question"].tts-paused').count() === 1);
+  await page.click('[data-tts="question"] + .tts-pause');
+  check("inline resume updates the player", await toggle.getAttribute("aria-label") === "Pause");
+  await page.click('[data-tts="answer"]');
+  await page.waitForSelector('[data-tts="answer"].tts-playing');
+  await page.evaluate(() => { window.__old.onstart(); window.__old.onend(); });
+  check("late speech events cannot replace the new section", await dock.count() === 1 &&
+    await dock.locator(".ls-where-t").textContent() === "Answer" && await page.locator("[data-tts].tts-playing").count() === 1);
+  await page.evaluate(() => { window.__utterance.onend(); window.__spoken = []; });
+  check("a short answer finishes ready to replay", await toggle.getAttribute("aria-label") === "Replay" && !(await pauseVis()));
+  await toggle.click();
+  await page.waitForSelector('[data-tts="answer"].tts-playing');
+  await dock.locator('[data-act="restart"]').click();
+  await page.waitForSelector('[data-tts="answer"].tts-playing');
+  check("replay and restart both speak the answer", await page.evaluate(() =>
+    window.__spoken.length === 2 && window.__spoken[0] === window.__spoken[1]));
+  await dock.locator(".ls-close").click();
+  check("closing the player clears the inline state", await dock.count() === 0 && !(await pauseVis()));
+  await page.click('[data-tts="answer"]');
+  await page.waitForSelector('[data-tts="answer"].tts-playing');
+  await page.evaluate(() => window.__utterance.onerror({ error: "synthesis-failed" }));
+  check("a speech error clears the player and headphones", await dock.count() === 0 && !(await pauseVis()));
+  await page.evaluate(() => { document.getElementById("toast").textContent = ""; });
+  await page.evaluate(() => { window.__working = speechSynthesis.speak; speechSynthesis.speak = () => {}; });
+  await page.click('[data-tts="answer"]');
+  await page.waitForTimeout(1200);
+  check("a silent engine leaves a message and no stuck player", await dock.count() === 0 &&
+    /voice|read that aloud/i.test(await page.locator("#toast").textContent()));
+  await page.evaluate(() => { speechSynthesis.speak = window.__working; });
 
   // 5. with the whiteboard marker down the section play buttons still answer a real pointer, the Background one
   //    (inside the .bg-head button) without folding the section
@@ -521,6 +570,8 @@ const holdRow = (page, match) => page.evaluate((m) => {
     }
     check("\u2026and the Background tap did not fold the section",
       await page.evaluate(() => !document.querySelector(".bg-collapse.collapsed")));
+    const player = await dock.locator(".ls-desk").boundingBox(), grades = await page.locator("#gradebar").boundingBox();
+    check("the player sits above the grades", player && grades && player.y + player.height <= grades.y);
   }
 
   // 6. Settings → Audio: the buttons switch, the voice list, the speed and a sample
@@ -535,6 +586,7 @@ const holdRow = (page, match) => page.evaluate((m) => {
   });
   await page.waitForTimeout(1200);
   const voiceOpts = await page.evaluate(() => [...document.querySelectorAll("#ttsVoiceSel option")].map((o) => o.textContent));
+  check("leaving the card closes the player", await dock.count() === 0);
   check("Settings lists Automatic plus the English voices only", voiceOpts.length === 3 && /Automatic/.test(voiceOpts[0]) && !voiceOpts.some((o) => /Fr/.test(o)), voiceOpts.join(" | "));
   // choosing a voice previews it at once, and the utterance carries the VOICE'S language, not a fixed en-US
   await page.evaluate(() => {
@@ -556,6 +608,7 @@ const holdRow = (page, match) => page.evaluate((m) => {
   await page.click('[data-ttsrate="fast"]');
   await page.waitForTimeout(400);
   const fastSample = await page.evaluate(() => window.__spoken.splice(0));
+  check("Settings samples do not open the card player", await dock.count() === 0);
   check("the speed applies to the sample", fastSample.length === 1 && fastSample[0].rate > 0.85 && fastSample[0].voice === "Test US", JSON.stringify(fastSample));
   await page.click("#ttsTry");
   await page.waitForTimeout(300);

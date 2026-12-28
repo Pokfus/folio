@@ -1,0 +1,15 @@
+region,calendar,local_new_year,original_or_test,Gregorian,qualification,passage
+England,Julian,25 Mar,Epiphany 6 Jan 1399 local,1400-01-14,"Feast target, reported 1400 already uses January year","Old_Style_and_New_Style_dates 2,7 / Epiphany_Rising 1,3"
+Florence,Julian,25 Mar,13 Feb 1399 modern year,1399-02-21,Pisa sale. Under Florentine style that January year would be 1398. Do not shift a normalized year twice,Florentine_calendar 3 / Republic_of_Pisa 16
+Venice,Julian,1 Mar,22 Dec 1400,1400-12-31,Only Jan–Feb require a year adjustment from more veneto,Venetian_calendar 1–2
+Byzantium,Julian,1 Sep,22 Dec AM 6909,1400-12-31,AM year crosses September. No parallel office change follows,"Byzantine_calendar 2,5"
+Aleppo,Hijri civil check,1 Muharram,5 Rabi I AH 803,1400-11-02,"Approach synchronism. Arithmetic is a check on the later account, not proof of local crescent observation",Battle_of_Aleppo_(1400) 2 / Islamic_calendar 39 / Tabular_Islamic_calendar 1–3
+Damascus,Hijri civil check,1 Muharram,Thursday 6 Jumada I AH 803,1401-01-01,Matches Thursday. One day earlier would fall exactly at cutoff. Arrival precedes the later town negotiations,Slane 93 / Islamic_calendar 39 / Tabular_Islamic_calendar 1–3
+Damascus,Julian reading,January year in later edition,24 Dec 1400,1401-01-02,Printed date would be Friday. Already Gregorian would instead be Wednesday 24 Dec. Neither is the stated Thursday,Slane 93
+Ming,regnal lunisolar,lunar I,Jianwen 2 XII 乙卯,1401-01-18,Index 51 with 甲子 at zero. Julian reading of 9 January agrees. A normalized 9 January is also after cutoff,ming 12–18 / Jingnan_campaign 19 / Chinese_calendar 1–2
+Japan,era lunisolar,lunar I,Ōei 6 XII 21,1400-01-17 or 1400-01-25,17 January paired in later death table. Both readings fall in 1400 despite the conventional 1399 name,"ouchi death table / japan 15,31 / Japanese_calendar 3"
+Joseon,regnal lunisolar,lunar I,Jeongjong 2 XI 13,1400-11-28 or 1400-12-07,28 November synchronization. Both readings precede the cutoff. The accession does not date the strife,"jeong 15 and reign table / korea 1,20 / Korean_calendar 1"
+Vietnam,regnal lunisolar,lunar I,"transfer III, abdication XII",,The transfer precedes July. No exact Gregorian day given here for either event,"dai 144–45,150–52"
+South Asia,Vikrama and regional lunisolar,varies by region,year-only statements,,"Amānta and pūrṇimānta month endings differ. Do not infer a Śaka or Vikrama date without the era, locality and month",Hindu_calendar 76 / Vikram_Samvat 9
+Bengal,local solar and Hijri,distinct starts,year-only statements,,Do not project a later Mughal revenue-calendar reform onto the sultanate,"Bengali_calendar 5,11"
+Ava and Pegu,Burmese lunisolar,local era,competing war years,,Irregular intercalation. Annual war chronologies provide no day of occupation,"Burmese_calendar 1,11"

@@ -1,0 +1,520 @@
+point,control,proxy,lon,lat,z4land,source_parts,parents,source_relationships,eligible_at_point,original,installed,title,observation
+1,Sarai alternative,Tsarevskoye,45.3434944,48.6827442,True,6610.1|6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+2,Raigama,Raigama,80.0094,6.7212,True,6434.0,,,,,,,row deferred
+3,Tlacopan,Tacuba,-99.18723,19.45671,True,,,,,,,,no leaf at point
+4,Baigou River,Baigou He,115.98659,39.10884,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+5,Sivas,Sivas,37.01611,39.74833,True,6752.0,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+6,Malatya,Malatya,38.31667,38.35018,True,6666.0,,,,,,,row deferred
+7,Gallipoli,Gelibolu,26.67174,40.40836,True,6752.1,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+8,Bursa,Bursa,29.06013,40.19559,True,6752.1,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+9,Edirne,Edirne,26.55597,41.67719,True,6752.3,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+10,Ankara,Ankara,32.85427,39.91987,True,6567.2,,,,,,,row deferred
+11,Konya,Konya,32.48464,37.87135,True,6720.0,,,,,,,row deferred
+12,Erzincan,Erzincan,39.49015,39.73919,True,6752.0,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+13,Amasya,Amasya,35.83306,40.65333,True,6752.0,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+14,Smyrna,İzmir,27.13838,38.41273,True,6208.0,,,,,,,row deferred
+15,Trebizond,Trabzon,39.72694,41.005,True,,,,,,empire_of_trebizond,Empire of Trebizond,no retained source at point
+16,Constantinople,Istanbul,28.94966,41.01384,True,,,,,byzantium,byzantium,Byzantine Empire,no retained source at point
+17,Diyarbakır,Diyarbakır,40.21721,37.91363,True,6789.0,,,,,,,row deferred
+18,Antalya,Antalya,30.69556,36.90812,True,6531.2,,,,,,,component omitted
+19,Manisa,Manisa,27.42647,38.61202,True,6208.0,,,,,,,row deferred
+20,Aydın,Aydın,27.83963,37.84501,True,6224.0,,,,,,,row deferred
+21,Kütahya,Kütahya,29.98333,39.42417,True,6567.1,,,,,,,row deferred
+22,Karaman,Karaman,33.215,37.18111,True,6720.0,,,,,,,row deferred
+23,Sinop,Sinop,35.16253,42.02683,True,,,,,,,,no leaf at point
+24,Bodrum,Bodrum,27.42917,37.03833,True,,,,,,,,no leaf at point
+25,Tarsus,Tarsus,34.89277,36.91766,True,6725.0,,,,,,,row deferred
+26,Kastamonu,Kastamonu,33.77528,41.37805,True,6699.0,,,,,,,row deferred
+27,Aleppo,Aleppo,37.16117,36.20124,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+28,Hama,Ḩamāh,36.75783,35.13179,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+29,Homs,Homs,36.72559,34.72405,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+30,Damascus,Damascus,36.29128,33.5102,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+31,Baghdad,Baghdad,44.40088,33.34058,True,6786.0,,,,,,,row deferred
+32,Mosul,Mosul,43.11889,36.335,True,6789.0,,,,,,,row deferred
+33,Cairo,Cairo,31.24967,30.06263,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+34,Alexandria,Alexandria,29.91582,31.20176,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+35,Jerusalem,Jerusalem,35.21633,31.76904,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+36,Gaza,Gaza,34.46672,31.50161,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+37,Mecca,Makkah,39.82563,21.42664,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+38,Medina,Madinah,39.61417,24.46861,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+39,Jeddah,Jeddah,39.18624,21.49012,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+40,Aden,Aden,45.03852,12.77957,True,5563.0,,,rasulid_yemen,,rasulid_yemen,Rasulid Yemen,direct
+41,Sana’a,Sanaa,44.20646,15.35452,True,5563.0,,,rasulid_yemen,,rasulid_yemen,Rasulid Yemen,direct
+42,Muscat,Muscat,58.40778,23.58413,True,5760.0,,,,,,,row deferred
+43,Thessalonica,Thessaloníki,22.93493,40.64072,True,6799.4,,,byzantium,byzantium,byzantium,Byzantine Empire,direct
+44,Athens,Athens,23.72784,37.98376,True,6772.14,,,venice,venice,venice,Venice,direct
+45,Thebes,Thívai,23.31889,38.325,True,6772.14,,,venice,venice,venice,Venice,direct
+46,Patras,Pátra,21.73508,38.2462,True,6790.0,,,,,,,row deferred
+47,Corfu,Corfu,19.92016,39.62441,True,,,,,venice,venice,Venice,no retained source at point
+48,Crete,Irákleion,25.14341,35.32787,True,,,,,venice,venice,Venice,no retained source at point
+49,Rhodes,Rhodes,28.22199,36.43556,True,,,,,,,,no leaf at point
+50,Chios,Chios,26.13718,38.36875,True,6758.0,,,genoa,genoa,genoa,Genoa,direct
+51,Lesbos,Mytilene,26.55529,39.10772,True,6758.1,,,genoa,genoa,genoa,Genoa,direct
+52,Zante,Zakynthos,20.89555,37.78022,True,6641.0,,,tocco_possessions,,tocco_possessions,Tocco possessions,direct
+53,Cephalonia,Argostólion,20.48903,38.18109,True,6641.1,,,tocco_possessions,,tocco_possessions,Tocco possessions,direct
+54,Modon,Methóni,21.70486,36.81973,True,,,,,,,,no leaf at point
+55,Coron,Koróni,21.95794,36.79526,True,,,,,,,,no leaf at point
+56,Negroponte,Chalkída,23.60284,38.46354,True,6772.14,,,venice,venice,venice,Venice,direct
+57,Lemnos,Mýrina,25.06359,39.87483,True,6799.1,,,byzantium,byzantium,byzantium,Byzantine Empire,direct
+58,Arta,Árta,20.98561,39.16014,True,6782.0,,,,,,,row deferred
+59,Vidin,Vidin,22.88236,43.99159,True,6793.0,,,,,,,row deferred
+60,Tarnovo,Veliko Tŭrnovo,25.62904,43.08124,True,6752.3,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+61,Sofia,Sofia,23.32415,42.69751,True,6752.3,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+62,Skopje,Skopje,21.43141,41.99646,True,6752.3,,,ottoman,ottoman,ottoman,Ottoman Empire,direct
+63,Pristina,Pristina,21.16688,42.67272,True,6791.0,,,,,,,row deferred
+64,Kruševac,Kruševac,21.33389,43.58,True,6804.0,,,,,,,row deferred
+65,Belgrade,Belgrade,20.46513,44.80401,True,6804.0,,,,,,,row deferred
+66,Sarajevo,Sarajevo,18.35644,43.84864,True,6747.2,,,,,,,row deferred
+67,Jajce,Jajce,17.27059,44.34203,True,6747.2,,,,,,,row deferred
+68,Shkodër,Shkodër,19.51258,42.06828,True,6791.0,,,,,,,row deferred
+69,Durrës,Durrës,19.45469,41.32355,True,,,,,,,,no leaf at point
+70,Ragusa,Dubrovnik,18.10909,42.64125,True,,,,,,,,no leaf at point
+71,Zadar,Zadar,15.22514,44.11578,True,6784.4,,,kingdom_of_hungary,,kingdom_of_hungary,Kingdom of Hungary,direct
+72,Zagreb,Zagreb,15.97798,45.81444,True,6784.4,,,kingdom_of_hungary,,kingdom_of_hungary,Kingdom of Hungary,direct
+73,Kotor,Kotor,18.76825,42.42067,True,6772.5,,,venice,venice,venice,Venice,direct
+74,Zeta,Podgorica,19.26309,42.44124,True,6791.0,,,,,,,row deferred
+75,Cyprus,Nicosia,33.35397,35.17284,True,6531.0,,,kingdom_of_cyprus,,kingdom_of_cyprus,Kingdom of Cyprus,direct
+76,Caffa,Feodosiya,35.38153,45.03199,True,,,,,genoa,genoa,Genoa,no retained source at point
+77,Soldaia,Sudak,34.97471,44.84924,True,,,,,genoa,genoa,Genoa,no retained source at point
+78,Cembalo,Balaklava,33.59942,44.51118,True,6758.9,,,genoa,,genoa,Genoa,direct
+79,Kerch,Kerch,36.47542,45.35675,True,,,,,genoa,genoa,Genoa,no retained source at point
+80,Kyiv,Kyiv,30.5238,50.45466,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+81,Solkhat,Staryi Krym,35.09174,45.02887,True,6758.9,,,genoa,genoa,genoa,Genoa,direct
+82,Crimea,Simferopol,34.11079,44.95719,True,6610.0,,,,,,,row deferred
+83,Cetatea Albă,Bilhorod-Dnistrovskyi,30.34827,46.19484,True,6723.1,,,principality_of_moldavia,,principality_of_moldavia,Principality of Moldavia,direct
+84,Chilia,Kiliya,29.26396,45.44445,True,6723.1,,,principality_of_moldavia,,principality_of_moldavia,Principality of Moldavia,direct
+85,Vorskla,Poltava,34.55367,49.58925,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+86,Tana,Azov,39.41486,47.1069,True,6758.12,,,genoa,genoa,genoa,Genoa,direct
+87,Taman,Taman,36.71609,45.2117,True,,,,,genoa,genoa,Genoa,no retained source at point
+88,Königsberg,Kaliningrad,20.51102,54.70639,True,6468.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,teutonic_state,,teutonic_state,State of the Teutonic Order,direct
+89,Pskov,Pskov,28.33181,57.81922,True,5920.0,,,pskov_republic,,pskov_republic,Pskov Republic,direct
+90,Novgorod,Velikiy Novgorod,31.27104,58.52131,True,6574.0,,,novgorod,novgorod,novgorod,Novgorod Republic,direct
+91,Neva delta,Saint Petersburg,30.31413,59.93863,True,6574.0,,,novgorod,novgorod,novgorod,Novgorod Republic,direct
+92,Moscow,Moscow,37.61781,55.75204,True,6788.3,,,grand_principality_of_moscow,,grand_principality_of_moscow,Grand Principality of Moscow,direct
+93,Tver,Tver,35.90057,56.85836,True,6737.0,,,principality_of_tver,,principality_of_tver,Principality of Tver,direct
+94,Ryazan,Ryazan’,39.70415,54.62696,True,6610.1|6743.1,6753,Alliance between Golden Horde and Timurid Empire,golden_horde,golden_horde,golden_horde,Golden Horde,direct
+95,Nizhny Novgorod,Nizhniy Novgorod,44.00205,56.32867,True,,,,,,,,no leaf at point
+96,Bryansk,Bryansk,34.32143,53.27096,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+97,Smolensk,Smolensk,32.05088,54.77826,True,6583.0,,,,,,,row deferred
+98,Bolghar,Bolgar,49.03083,54.97417,True,6610.1|6743.1,6753,Alliance between Golden Horde and Timurid Empire,golden_horde,golden_horde,golden_horde,Golden Horde,direct
+99,Kazan,Kazan,49.12214,55.78874,True,6610.1|6743.1,6753,Alliance between Golden Horde and Timurid Empire,golden_horde,golden_horde,golden_horde,Golden Horde,direct
+100,Astrakhan,Astrakhan,48.04076,46.34968,True,6610.1|6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+101,Derbent,Derbent,48.28759,42.06622,True,,,,,,,,no leaf at point
+102,western Siberia,Tyumen,65.52722,57.15222,True,,,,,,,,no leaf at point
+103,Nogai steppe,Terekli-Mekteb,45.8719,44.16606,True,6610.1|6743.1,6753,Alliance between Golden Horde and Timurid Empire,golden_horde,golden_horde,golden_horde,Golden Horde,direct
+104,London,London,-0.12574,51.50853,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+105,York,York,-1.08271,53.95763,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+106,Pontefract,Pontefract,-1.31269,53.69107,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+107,Chester,Chester,-2.89189,53.1905,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+108,Flint,Flint,-3.13231,53.24488,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+109,Ruthin,Ruthin,-3.31782,53.11368,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+110,Conwy,Conwy,-3.83039,53.28077,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+111,Harlech,Harlech,-4.10831,52.85941,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+112,Machynlleth,Machynlleth,-3.85308,52.58965,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+113,Cardiff,Cardiff,-3.18,51.48,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+114,Berwick,Berwick-Upon-Tweed,-2.00537,55.76868,True,6795.4,6776,Kingdom of England,england,,scotland,Kingdom of Scotland,different selection
+115,Edinburgh,Edinburgh,-3.19648,55.95206,True,6168.1,,,scotland,,scotland,Kingdom of Scotland,direct
+116,Glasgow,Glasgow,-4.25763,55.86515,True,6168.1,,,scotland,,scotland,Kingdom of Scotland,direct
+117,Orkney,Kirkwall,-2.95873,58.98479,True,6783.0,6769,Personal union of Kingdom of Denmark with Old Kingdom of Norway,,,,,row deferred
+118,Shetland,Lerwick,-1.14427,60.15339,True,,,,,,,,no leaf at point
+119,Belfast,Belfast,-5.92541,54.59682,True,,,,,,,,no leaf at point
+120,Dungannon,Dungannon,-6.76723,54.50344,True,,,,,,,,no leaf at point
+121,Shrewsbury,Shrewsbury,-2.75208,52.71009,True,6795.4,6776,Kingdom of England,england,england,england,England,direct
+122,Douglas,Douglas,-4.48333,54.15,True,,,,,,,,no leaf at point
+123,Dublin,Dublin,-6.24889,53.33306,True,6795.5,6776,Kingdom of England,english_pale,england,english_pale,English Pale,direct
+124,Drogheda,Drogheda,-6.34778,53.71889,True,6795.5,6776,Kingdom of England,english_pale,england,english_pale,English Pale,direct
+125,Galway,Galway,-9.05095,53.27245,True,,,,,,,,no leaf at point
+126,Cork,Cork,-8.47061,51.89797,True,6740.0,6776,Kingdom of England,,,,,row deferred
+127,Waterford,Waterford,-7.11194,52.25833,True,6740.0,6776,Kingdom of England,,,,,row deferred
+128,Limerick,Limerick,-8.62306,52.66472,True,6740.0,6776,Kingdom of England,,,,,row deferred
+129,Paris,Paris,2.3488,48.85341,True,6794.4,6750,Kingdom of France,france,france,france,France,direct
+130,Rouen,Rouen,1.09932,49.44313,True,6794.4,6750,Kingdom of France,france,france,france,France,direct
+131,Rennes,Rennes,-1.67431,48.11109,True,6527.0,6750,Kingdom of France,duchy_of_brittany,,duchy_of_brittany,Duchy of Brittany,direct
+132,Nantes,Nantes,-1.55336,47.21725,True,6527.0,6750,Kingdom of France,duchy_of_brittany,,duchy_of_brittany,Duchy of Brittany,direct
+133,Blois,Blois,1.32912,47.59432,True,6761.0,6750,Kingdom of France,,,,,row deferred
+134,Orléans,Orléans,1.90407,47.90248,True,6794.4,6750,Kingdom of France,france,france,france,France,direct
+135,Lyon,Lyon,4.84789,45.74906,True,6681.0,6750,Kingdom of France,,,,,row deferred
+136,Dijon,Dijon,5.01391,47.31344,True,6760.0,6750,Kingdom of France,,,,,row deferred
+137,Clermont-Ferrand,Clermont-Ferrand,3.08682,45.77969,True,6665.0,6750,Kingdom of France,,,,,row deferred
+138,Moulins,Moulins,3.33243,46.56459,True,6681.0,6750,Kingdom of France,,,,,row deferred
+139,Nevers,Nevers,3.159,46.98956,True,6760.0,6750,Kingdom of France,,,,,row deferred
+140,Boulogne,Boulogne-sur-Mer,1.61373,50.72485,True,6665.1,6750,Kingdom of France,,,,,row deferred
+141,Calais,Calais,1.85635,50.95194,True,6795.3,6776,Kingdom of England,england,england,england,England,direct
+142,Bordeaux,Bordeaux,-0.58046,44.84124,True,6795.1,6776,Kingdom of England,england,england,england,England,direct
+143,Bayonne,Bayonne,-1.473,43.49316,True,6795.1,6776,Kingdom of England,england,england,england,England,direct
+144,Pau,Pau,-0.35583,43.31117,True,6287.1,6750,Kingdom of France,,,,,row deferred
+145,Foix,Foix,1.60705,42.96535,True,6794.0,6750,Kingdom of France,france,france,france,France,direct
+146,Avignon,Avignon,4.80892,43.94834,True,6693.0,,,comtat_venaissin,,comtat_venaissin,Comtat Venaissin,direct
+147,Carpentras,Carpentras,5.04813,44.05507,True,6693.0,,,comtat_venaissin,,comtat_venaissin,Comtat Venaissin,direct
+148,Orange,Orange,4.81025,44.13806,True,5860.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+149,Besançon,Besançon,6.01815,47.24878,True,6760.0,6750,Kingdom of France,,,,,row deferred
+150,Nancy,Nancy,6.18496,48.68439,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+151,Corsica,Ajaccio,8.73812,41.91886,True,6758.3,,,genoa,genoa,genoa,Genoa,direct
+152,Nice,Nice,7.26608,43.70313,True,,,,,savoy,savoy,Savoy,no retained source at point
+153,Chambéry,Chambéry,5.92079,45.56628,True,6754.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,savoy,savoy,savoy,Savoy,direct
+154,Perpignan,Perpignan,2.89541,42.69764,True,6744.7,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+155,Strasbourg,Strasbourg,7.74553,48.58392,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+156,Bastia,Bastia,9.45123,42.70219,True,6758.3,,,genoa,genoa,genoa,Genoa,direct
+157,Tours,Tours,0.70398,47.39484,True,6794.4,6750,Kingdom of France,france,france,france,France,direct
+158,Périgueux,Périgueux,0.71439,45.18691,True,6696.0,6750,Kingdom of France,,,,,row deferred
+159,Bruges,Brugge,3.22424,51.20892,True,6760.2,6750,Kingdom of France,,,,,row deferred
+160,Ghent,Gent,3.71667,51.05,True,6760.2,6750,Kingdom of France,,,,,row deferred
+161,Brussels,Brussels,4.34878,50.85045,True,6115.1,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+162,Antwerp,Antwerp,4.40026,51.22047,True,6115.1,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+163,Liège,Liège,5.56749,50.63373,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+164,Amsterdam,Amsterdam,4.88969,52.37403,True,6801.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+165,Luxembourg,Luxembourg,6.13268,49.60982,True,6745.0|6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+166,Milan,Milan,9.18951,45.46427,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+167,Pavia,Pavia,9.15917,45.19205,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+168,Como,Como,9.0832,45.80819,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+169,Novara,Novara,8.62118,45.44694,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+170,Cremona,Cremona,10.02129,45.13325,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+171,Brescia,Brescia,10.21472,45.53558,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+172,Bergamo,Bergamo,9.66721,45.69601,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+173,Verona,Verona,10.9938,45.43854,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+174,Vicenza,Vicenza,11.5475,45.54672,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+175,Padua,Padua,11.88586,45.40797,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+176,Venice,Venice,12.33265,45.43713,True,,,,,,venice,Venice,no retained source at point
+177,Mantua,Mantua,10.79784,45.16031,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+178,Ferrara,Ferrara,11.62057,44.83804,True,6162.1,,,papal_states,papal_states,papal_states,Papal States,direct
+179,Bologna,Bologna,11.33875,44.49381,True,6162.1,,,papal_states,papal_states,papal_states,Papal States,direct
+180,Florence,Florence,11.24626,43.77925,True,5876.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,florence,florence,florence,Florence,direct
+181,Pisa,Pisa,10.4036,43.70853,True,6800.1,,,pisa,pisa,pisa,Pisa,direct
+182,Siena,Siena,11.33064,43.31822,True,6803.4,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+183,Lucca,Lucca,10.50447,43.84369,True,6800.1,,,pisa,pisa,pisa,Pisa,direct
+184,Perugia,Perugia,12.38878,43.1122,True,6162.1,,,papal_states,papal_states,papal_states,Papal States,direct
+185,Assisi,Assisi,12.62109,43.06671,True,6162.1,,,papal_states,papal_states,papal_states,Papal States,direct
+186,Urbino,Urbino,12.63633,43.72621,True,6162.1,,,papal_states,papal_states,papal_states,Papal States,direct
+187,Rome,Rome,12.51133,41.89193,True,6162.1,,,papal_states,papal_states,papal_states,Papal States,direct
+188,Genoa,Genoa,8.94439,44.40478,True,,,,,genoa,genoa,Genoa,no retained source at point
+189,Savona,Savona,8.47715,44.30905,True,,,,,genoa,genoa,Genoa,no retained source at point
+190,La Spezia,La Spezia,9.82375,44.103,True,,,,,,hre_minor_states,Holy Roman Empire Minor States,no retained source at point
+191,Turin,Turin,7.68682,45.07049,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+192,Naples,Naples,14.26811,40.85216,True,,,,,,kingdom_of_naples,Kingdom of Naples,no retained source at point
+193,Bari,Bari,16.86982,41.12066,True,,,,,,kingdom_of_naples,Kingdom of Naples,no retained source at point
+194,Taranto,Taranto,17.24707,40.46438,True,,,,,,kingdom_of_naples,Kingdom of Naples,no retained source at point
+195,Messina,Messina,15.55256,38.19394,True,6744.1,,,kingdom_of_sicily,,kingdom_of_sicily,Kingdom of Sicily,direct
+196,Palermo,Palermo,13.3636,38.1166,True,6744.1,,,kingdom_of_sicily,,kingdom_of_sicily,Kingdom of Sicily,direct
+197,Cagliari,Cagliari,9.11917,39.23054,True,6744.3,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+198,Oristano,Oristano,8.59257,39.9036,True,6592.0,,,judicate_of_arborea,,judicate_of_arborea,Judicate of Arborea,direct
+199,Gorizia,Gorizia,13.62167,45.94088,True,6775.7,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+200,Aquileia,Aquileia,13.36779,45.7683,True,6691.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,patriarchate_of_aquileia,,patriarchate_of_aquileia,Patriarchate of Aquileia,direct
+201,Mdina,Imdina,14.40312,35.88636,True,6744.0,,,kingdom_of_sicily,,kingdom_of_sicily,Kingdom of Sicily,direct
+202,Burgos,Burgos,-3.70184,42.34106,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+203,Valladolid,Valladolid,-4.72353,41.65541,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+204,Toledo,Toledo,-4.02263,39.8581,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+205,Madrid,Madrid,-3.70256,40.4165,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+206,Seville,Sevilla,-5.97317,37.38283,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+207,Córdoba,Córdoba,-4.77275,37.89155,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+208,Granada,Granada,-3.60667,37.18817,True,6584.0,,,emirate_of_granada,,emirate_of_granada,Emirate of Granada,direct
+209,Málaga,Málaga,-4.42034,36.72016,True,,,,,,emirate_of_granada,Emirate of Granada,no retained source at point
+210,Almería,Almería,-2.45974,36.83814,True,,,,,,emirate_of_granada,Emirate of Granada,no retained source at point
+211,Cádiz,Cadiz,-6.2891,36.52672,True,,,,,,crown_of_castile,Crown of Castile,no retained source at point
+212,Zaragoza,Zaragoza,-0.87734,41.65606,True,6744.7,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+213,Barcelona,Barcelona,2.15899,41.38879,True,6744.7,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+214,Valencia,Valencia,-0.37966,39.47391,True,6744.7,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+215,Palma,Palma,2.65024,39.56939,True,6744.4,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+216,Pamplona,Pamplona,-1.64323,42.81687,True,6587.0,,,kingdom_of_navarre,,kingdom_of_navarre,Kingdom of Navarre,direct
+217,La Seu d’Urgell,La Seu d'Urgell,1.46144,42.35877,True,6744.7,,,crown_of_aragon,,crown_of_aragon,Crown of Aragon,direct
+218,Badajoz,Badajoz,-6.97061,38.87789,True,6787.0,,,crown_of_castile,,crown_of_castile,Crown of Castile,direct
+219,Ceuta,Ceuta,-5.32042,35.88919,True,,,,,,marinid_sultanate,Marinid Sultanate,no retained source at point
+220,Melilla,Melilla,-2.93833,35.29369,True,6517.0,,,marinid_sultanate,,marinid_sultanate,Marinid Sultanate,direct
+221,Lanzarote,Arrecife,-13.54769,28.96302,True,,,,,,,,no leaf at point
+222,Fuerteventura,Puerto del Rosario,-13.86272,28.50038,True,,,,,,,,no leaf at point
+223,Gran Canaria,Las Palmas de Gran Canaria,-15.41573,28.10178,True,,,,,,,,no leaf at point
+224,Tenerife,Santa Cruz de Tenerife,-16.25462,28.46824,True,,,,,,,,no leaf at point
+225,Gibraltar,Gibraltar,-5.35257,36.14474,True,,,,,,emirate_of_granada,Emirate of Granada,no retained source at point
+226,Lisbon,Lisbon,-9.1498,38.72509,True,5724.0,,,portugal_1800,,portugal_1800,Kingdom of Portugal,direct
+227,Porto,Porto,-8.61097,41.1485,True,5724.0,,,portugal_1800,,portugal_1800,Kingdom of Portugal,direct
+228,Évora,Évora,-7.90405,38.56587,True,5724.0,,,portugal_1800,,portugal_1800,Kingdom of Portugal,direct
+229,Elvas,Elvas,-7.16282,38.8815,True,5724.0,,,portugal_1800,,portugal_1800,Kingdom of Portugal,direct
+230,Madeira,Funchal,-16.92547,32.66568,True,,,,,,,,no leaf at point
+231,Azores,Ponta Delgada,-25.66874,37.73952,True,,,,,,,,no leaf at point
+232,Tangier,Tangier,-5.79975,35.76727,True,6517.0,,,marinid_sultanate,,marinid_sultanate,Marinid Sultanate,direct
+233,Fez,Fes,-5.00028,34.03313,True,6517.0,,,marinid_sultanate,,marinid_sultanate,Marinid Sultanate,direct
+234,Marrakech,Marrakesh,-7.99994,31.63416,True,6517.0,,,marinid_sultanate,,marinid_sultanate,Marinid Sultanate,direct
+235,Cape Verde,Praia,-23.51254,14.93152,True,,,,,,,,no leaf at point
+236,São Tomé,São Tomé,6.7299,0.33756,True,,,,,,,,no leaf at point
+237,Frankfurt,Frankfurt am Main,8.68417,50.11552,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+238,Aachen,Aachen,6.08342,50.77664,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+239,Mainz,Mainz,8.28008,49.98185,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+240,Trier,Trier,6.63935,49.75565,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+241,Cologne,Köln,6.95,50.93333,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+242,Heidelberg,Heidelberg,8.69079,49.40768,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+243,Munich,Munich,11.57549,48.13743,True,6801.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+244,Landshut,Landshut,12.16179,48.52961,True,6801.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+245,Regensburg,Regensburg,12.10161,49.01513,True,6526.1,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+246,Dresden,Dresden,13.73832,51.05089,True,6525.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+247,Wittenberg,Wittenberg,12.64973,51.8661,True,6736.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,electorate_of_saxony,,electorate_of_saxony,Electorate of Saxony,direct
+248,Berlin,Berlin,13.41053,52.52437,True,6749.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,brandenburg_electorate,,brandenburg_electorate,Margraviate of Brandenburg,direct
+249,Nuremberg,Nuremberg,11.07752,49.45421,True,6526.1,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+250,Hamburg,Hamburg,9.99302,53.55073,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+251,Lübeck,Lübeck,10.68729,53.86893,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+252,Bremen,Bremen,8.80717,53.07582,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+253,Dithmarschen,Heide,9.09742,54.19562,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+254,Schwerin,Schwerin,11.41316,53.62937,True,6582.0|6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+255,Rostock,Rostock,12.14049,54.0887,True,6582.0|6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+256,Bern,Bern,7.44744,46.94809,True,6768.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,old_swiss_confederacy,,old_swiss_confederacy,Old Swiss Confederacy,direct
+257,Zürich,Zürich,8.55,47.36667,True,6768.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,old_swiss_confederacy,,old_swiss_confederacy,Old Swiss Confederacy,direct
+258,Basel,Basel,7.57327,47.55839,True,6803.2,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,hre_minor_states,,hre_minor_states,Holy Roman Empire Minor States,direct
+259,Vienna,Vienna,16.37208,48.20849,True,6775.7,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+260,Graz,Graz,15.44197,47.06733,True,6775.7,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+261,Innsbruck,Innsbruck,11.39454,47.26266,True,6775.7,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+262,Ljubljana,Ljubljana,14.50513,46.05108,True,6775.7,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,,,,,row deferred
+263,Prague,Prague,14.42076,50.08804,True,6686.0,6707|6748|6764|6767|6785,Kingdom of Bohemia|Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,kingdom_of_bohemia,,kingdom_of_bohemia,Kingdom of Bohemia,direct
+264,Brno,Brno,16.60796,49.19522,True,6688.0,6707|6748|6764|6767|6785,Kingdom of Bohemia|Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,margraviate_of_moravia,,margraviate_of_moravia,Margraviate of Moravia,direct
+265,Wrocław,Wrocław,17.03006,51.10286,True,6686.0,6707|6748|6764|6767|6785,Kingdom of Bohemia|Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,kingdom_of_bohemia,,kingdom_of_bohemia,Kingdom of Bohemia,direct
+266,Kraków,Kraków,19.93658,50.06143,True,6765.0,6766|6779,Polish-Lithuania Kingdom|Kingdom of Poland,kingdom_of_poland,,kingdom_of_poland,Kingdom of Poland,direct
+267,Warsaw,Warsaw,21.01178,52.22977,True,6765.0,6766|6779,Polish-Lithuania Kingdom|Kingdom of Poland,kingdom_of_poland,,kingdom_of_poland,Kingdom of Poland,direct
+268,Gdańsk,Gdańsk,18.64912,54.35227,True,6468.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,teutonic_state,,teutonic_state,State of the Teutonic Order,direct
+269,Marienburg,Malbork,19.0266,54.03591,True,6468.0,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,teutonic_state,,teutonic_state,State of the Teutonic Order,direct
+270,Buda,Budapest,19.04045,47.49835,True,6784.4,,,kingdom_of_hungary,,kingdom_of_hungary,Kingdom of Hungary,direct
+271,Pressburg,Bratislava,17.10674,48.14816,True,6784.4,,,kingdom_of_hungary,,kingdom_of_hungary,Kingdom of Hungary,direct
+272,Kolozsvár,Cluj-Napoca,23.6,46.76667,True,6784.4,,,kingdom_of_hungary,,kingdom_of_hungary,Kingdom of Hungary,direct
+273,Târgoviște,Târgovişte,25.4567,44.92543,True,6756.0,,,,,,,row deferred
+274,Argeș,Curtea de Argeş,24.67409,45.13422,True,6756.0,,,,,,,row deferred
+275,Suceava,Suceava,26.25,47.63333,True,6723.1,,,principality_of_moldavia,,principality_of_moldavia,Principality of Moldavia,direct
+276,Iași,Iaşi,27.6,47.16667,True,6723.1,,,principality_of_moldavia,,principality_of_moldavia,Principality of Moldavia,direct
+277,Copenhagen,Copenhagen,12.56553,55.67594,True,,,,,,,,no leaf at point
+278,Roskilde,Roskilde,12.08035,55.64152,True,6738.8,6751|6762|6769,Kingdom of Denmark|Personal union of Kingdom of Denmark with Kingdom of Sweden|Personal union of Kingdom of Denmark with Old Kingdom of Norway,,,,,row deferred
+279,Stockholm,Stockholm,18.06871,59.32938,True,6582.2,6762,Personal union of Kingdom of Denmark with Kingdom of Sweden,,,,,row deferred
+280,Kalmar,Kalmar,16.36163,56.66157,True,6582.2,6762,Personal union of Kingdom of Denmark with Kingdom of Sweden,,,,,row deferred
+281,Visby,Visby,18.29602,57.64089,True,6738.9,6751|6762|6769,Kingdom of Denmark|Personal union of Kingdom of Denmark with Kingdom of Sweden|Personal union of Kingdom of Denmark with Old Kingdom of Norway,,,,,row deferred
+282,Oslo,Oslo,10.74609,59.91273,True,6783.5,6769,Personal union of Kingdom of Denmark with Old Kingdom of Norway,,,,,row deferred
+283,Bergen,Bergen,5.32415,60.39299,True,6783.5,6769,Personal union of Kingdom of Denmark with Old Kingdom of Norway,,,,,row deferred
+284,Reykjavík,Reykjavík,-21.89541,64.13548,True,6783.6,6769,Personal union of Kingdom of Denmark with Old Kingdom of Norway,,,,,row deferred
+285,Turku,Turku,22.26869,60.45148,True,6582.2,6762,Personal union of Kingdom of Denmark with Kingdom of Sweden,,,,,row deferred
+286,Helsinki,Helsinki,24.93545,60.16952,True,,,,,,,,no leaf at point
+287,Ösel,Kuressaare,22.49217,58.25382,True,6468.3,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,teutonic_state,,teutonic_state,State of the Teutonic Order,direct
+288,Reval,Tallinn,24.75353,59.43696,True,6468.4,6748|6764|6767|6785,Holy Roman Empire|Allegiance of Teutonic Order to Holy Roman Empire|Vassalage of Kingdom of Bohemia to Holy Roman Empire|Allegiance of Swiss Confederation to Holy Roman Empire,teutonic_state,,teutonic_state,State of the Teutonic Order,direct
+289,Tartu,Tartu,26.72509,58.38062,True,,,,,,,,no leaf at point
+290,Narva,Narva,28.19028,59.37722,True,6574.0,,,novgorod,novgorod,novgorod,Novgorod Republic,direct
+291,Vilnius,Vilnius,25.2798,54.68916,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+292,Kaunas,Kaunas,23.90909,54.90156,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+293,Trakai,Trakai,24.93433,54.63783,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+294,Samogitia,Telsiai,22.24722,55.98139,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+295,Riga,Riga,24.10589,56.946,True,,,,,,,,no leaf at point
+296,Minsk,Minsk,27.56653,53.90019,True,6798.0,6766,Polish-Lithuania Kingdom,grand_duchy_of_lithuania,,grand_duchy_of_lithuania,Grand Duchy of Lithuania,direct
+297,Tbilisi,Tbilisi,44.83412,41.69143,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+298,Kutaisi,Kutaisi,42.69459,42.26791,True,6778.0,6741,Vassalage of Kingdom of Georgia to Timurid Empire,georgia,georgia,georgia,Kingdom of Georgia,direct
+299,Kakheti,Telavi,45.47002,41.91957,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+300,Samtskhe,Akhaltsikhe,42.98604,41.63952,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+301,Abkhazia,Sokhumi,40.9893,43.00697,True,,,,,georgia,georgia,Kingdom of Georgia,no retained source at point
+302,Mingrelia,Zugdidi,41.86796,42.5084,True,6778.0,6741,Vassalage of Kingdom of Georgia to Timurid Empire,georgia,georgia,georgia,Kingdom of Georgia,direct
+303,Guria,Ozurgeti,42.00525,41.92336,True,6778.0,6741,Vassalage of Kingdom of Georgia to Timurid Empire,georgia,georgia,georgia,Kingdom of Georgia,direct
+304,Baku,Baku,49.89201,40.37767,True,,,,,,,,no leaf at point
+305,Shamakhi,Shamakhi,48.64137,40.63141,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+306,Yerevan,Yerevan,44.5126,40.17765,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+307,Tabriz,Tabriz,46.2919,38.08,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+308,Isfahan,Isfahan,51.67462,32.65246,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+309,Shiraz,Shiraz,52.53113,29.61031,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+310,Yazd,Yazd,54.3675,31.89722,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+311,Bandar Abbas,Bandar Abbas,56.2808,27.1865,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+312,Herat,Herāt,62.19967,34.34817,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+313,Balkh,Balkh,66.8972,36.75635,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+314,Kabul,Kabul,69.17233,34.52813,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+315,Ghazni,Ghazni,68.42096,33.55391,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+316,Kandahar,Kandahār,65.71013,31.61332,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+317,Samarkand,Samarkand,66.96445,39.65456,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+318,Shahrisabz,Shahrisabz,66.83417,39.05778,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+319,Bukhara,Bukhara,64.43069,39.77026,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+320,Urgench,Urganch,60.63143,41.55177,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+321,Khiva,Xiva,60.36408,41.38555,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+322,Tashkent,Tashkent,69.21627,41.26465,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+323,Andijan,Andijon,72.35067,40.78338,True,6792.0,6741|6753,Vassalage of Kingdom of Georgia to Timurid Empire|Alliance between Golden Horde and Timurid Empire,,,,,row deferred
+324,Khwarazm,Köneürgenç,59.15307,42.32613,True,6743.1,6753,Alliance between Golden Horde and Timurid Empire,golden_horde,golden_horde,golden_horde,Golden Horde,direct
+325,Multan,Multan,71.47824,30.19679,True,6771.0,6770,Delhi Sultanate,delhi_sultanate,delhi_sultanate,delhi_sultanate,Delhi Sultanate,direct
+326,Lahore,Lahore,74.35071,31.558,True,6771.0,6770,Delhi Sultanate,delhi_sultanate,delhi_sultanate,delhi_sultanate,Delhi Sultanate,direct
+327,Dipalpur,Dipalpur,73.65306,30.66984,True,6771.0,6770,Delhi Sultanate,delhi_sultanate,delhi_sultanate,delhi_sultanate,Delhi Sultanate,direct
+328,Thatta,Thatta,67.92353,24.74745,True,6427.0,,,samma_sindh,,samma_sindh,Samma Sindh,direct
+329,Delhi,Delhi,77.23149,28.65195,True,6771.0,6770,Delhi Sultanate,delhi_sultanate,delhi_sultanate,delhi_sultanate,Delhi Sultanate,direct
+330,Agra,Agra,78.01667,27.18333,True,6771.0,6770,Delhi Sultanate,delhi_sultanate,delhi_sultanate,delhi_sultanate,Delhi Sultanate,direct
+331,Srinagar,Srinagar,74.80555,34.08565,True,6637.0,,,kashmir_sultanate,,kashmir_sultanate,Kashmir Sultanate,direct
+332,Jaunpur,Jaunpur,82.68689,25.75356,True,6759.0,,,jaunpur_sultanate,,jaunpur_sultanate,Jaunpur Sultanate,direct
+333,Kannauj,Kannauj,79.9188,27.05524,True,6759.0,,,jaunpur_sultanate,,jaunpur_sultanate,Jaunpur Sultanate,direct
+334,Patan,Pātan,72.12963,23.8507,True,,,,,,,,no leaf at point
+335,Ahmedabad,Ahmedabad,72.58727,23.02579,True,,,,,,,,no leaf at point
+336,Surat,Surat,72.83023,21.19594,True,,,,,,,,no leaf at point
+337,Diu,Diu,70.98224,20.71405,True,,,,,,,,no leaf at point
+338,Dhar,Dhār,75.29774,22.59373,True,,,,,,,,no leaf at point
+339,Mandu,Māndu,75.4013,22.34125,True,,,,,,,,no leaf at point
+340,Chittor,Chittorgarh,74.62403,24.88963,True,,,,,,,,no leaf at point
+341,Puri,Puri,85.82494,19.79825,True,,,,,,,,no leaf at point
+342,Cuttack,Cuttack,85.87927,20.46497,True,,,,,,,,no leaf at point
+343,Gulbarga,Kalaburagi,76.83757,17.33583,True,6655.0,,,bahmani_sultanate,,bahmani_sultanate,Bahmani Sultanate,direct
+344,Bidar,Bidar,77.51524,17.90802,True,6655.0,,,bahmani_sultanate,,bahmani_sultanate,Bahmani Sultanate,direct
+345,Daulatabad,Daulatābād,75.22148,19.93611,True,6655.0,,,bahmani_sultanate,,bahmani_sultanate,Bahmani Sultanate,direct
+346,Berar,Amravati,77.75,20.93333,True,6655.0,,,bahmani_sultanate,,bahmani_sultanate,Bahmani Sultanate,direct
+347,Bijapur,Vijayapura,75.71537,16.82442,True,6655.0,,,bahmani_sultanate,,bahmani_sultanate,Bahmani Sultanate,direct
+348,Goa,Panjim,73.82624,15.49574,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+349,Hampi,Hampi,76.4603,15.3352,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+350,Raichur,Rāichūr,77.35567,16.20546,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+351,Madurai,Madurai,78.11953,9.919,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+352,Tanjore,Thanjavur,79.13909,10.78523,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+353,Bombay,Mumbai,72.88261,19.07283,True,,,,,,bahmani_sultanate,Bahmani Sultanate,no retained source at point
+354,Madras,Chennai,80.27847,13.08784,True,,,,,,,,no leaf at point
+355,Calcutta,Kolkata,88.36304,22.56263,True,6742.0,,,bengal_sultanate,,bengal_sultanate,Bengal Sultanate,direct
+356,Calicut,Kozhikode,75.7804,11.24802,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+357,Cochin,Kochi,76.26022,9.93988,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+358,Cannanore,Kannur,75.35763,11.86752,True,,,,,vijayanagara,vijayanagara,Vijayanagara Empire,no retained source at point
+359,Quilon,Kollam,76.58469,8.88113,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+360,Mangalore,Mangaluru,74.85603,12.91723,True,6619.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,vijayanagara,vijayanagara,vijayanagara,Vijayanagara Empire,direct
+361,Kathmandu,Kathmandu,85.3206,27.70169,True,5211.0,,,,,,,row deferred
+362,Sonargaon,Sonārgaon,90.61667,23.65,True,6742.0,,,bengal_sultanate,,bengal_sultanate,Bengal Sultanate,direct
+363,Dhaka,Dhaka,90.40744,23.7104,True,6742.0,,,bengal_sultanate,,bengal_sultanate,Bengal Sultanate,direct
+364,Chittagong,Chattogram,91.83168,22.3384,True,,,,,,,,no leaf at point
+365,Jaffna,Jaffna,80.00742,9.66845,True,6442.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,jaffna_kingdom,,jaffna_kingdom,Jaffna kingdom,direct
+366,Gampola,Gampola,80.5696,7.1643,True,6434.0,,,,,,,row deferred
+367,Kotte,Sri Jayewardenepura Kotte,79.90708,6.88297,True,6434.0,,,,,,,row deferred
+368,Kandy,Kandy,80.6336,7.2906,True,6434.0,,,,,,,row deferred
+369,Colombo,Colombo,79.84868,6.93548,True,6434.0,,,,,,,row deferred
+370,Trincomalee,Trincomalee,81.2289,8.5778,True,6442.0,6698,Vassalage of Jaffna kingdom to Vijayanagara Empire,jaffna_kingdom,,jaffna_kingdom,Jaffna kingdom,direct
+371,Galle,Galle,80.2103,6.0461,True,6434.0,,,,,,,row deferred
+372,Maldives,Male,73.50916,4.17521,True,,,,,,,,no leaf at point
+373,Beijing,Beijing,116.39723,39.9075,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+374,Nanjing,Nanjing,118.77778,32.06167,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+375,Jinan,Jinan,116.99722,36.66833,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+376,Dezhou,Dezhou,116.36706,37.44661,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+377,Baoding,Baoding,115.46246,38.87288,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+378,Dongchang,Liaocheng,116.00247,36.45064,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+379,Xi’an,Xi’an,108.92861,34.25833,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+380,Liaodong,Liaoyang,123.17306,41.27194,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+381,Yunnan,Kunming,102.71833,25.03889,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+382,Hami,Hami,93.50601,42.83393,True,6585.0,,,northern_yuan,,northern_yuan,Northern Yuan,direct
+383,Kashgar,Kashgar,75.98675,39.46718,True,6746.0,,,moghulistan,,moghulistan,Moghulistan,direct
+384,Lhasa,Lhasa,91.1,29.65,True,6692.0,,,,,,,row deferred
+385,Datong,Datong,113.29139,40.09361,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+386,Hangzhou,Hangzhou,120.16142,30.29365,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+387,Guangzhou,Guangzhou,113.25,23.11667,True,6685.2,6797,Allegiance of Joseon to Ming Dynasty,ming,ming,ming,Ming dynasty,direct
+388,Urga,Ulan Bator,106.88324,47.90771,True,6585.0,,,northern_yuan,,northern_yuan,Northern Yuan,direct
+389,Taiwan,Tainan,120.20507,22.99259,True,,,,,,,,no leaf at point
+390,Kaesong,Kaesŏng,126.55444,37.97083,True,6755.1,6797,Allegiance of Joseon to Ming Dynasty,joseon,,joseon,Joseon,direct
+391,Pyongyang,Pyongyang,125.75432,39.03385,True,6755.1,6797,Allegiance of Joseon to Ming Dynasty,joseon,,joseon,Joseon,direct
+392,Hanyang,Seoul,126.9784,37.566,True,6755.1,6797,Allegiance of Joseon to Ming Dynasty,joseon,,joseon,Joseon,direct
+393,Busan,Busan,129.03004,35.10168,True,6755.1,6797,Allegiance of Joseon to Ming Dynasty,joseon,,joseon,Joseon,direct
+394,Jeju,Jeju City,126.52194,33.50972,True,6755.0,6797,Allegiance of Joseon to Ming Dynasty,joseon,,joseon,Joseon,direct
+395,Kyoto,Kyoto,135.75385,35.02107,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+396,Osaka,Osaka,135.50107,34.69379,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+397,Sakai,Sakai,135.46653,34.58216,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+398,Nara,Nara-shi,135.80485,34.68505,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+399,Kamakura,Kamakura,139.54698,35.31085,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+400,Edo,Tokyo,139.69171,35.6895,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+401,Yamaguchi,Yamaguchi,131.46667,34.18333,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+402,Hakata,Fukuoka,130.41667,33.6,True,6396.8,,,ashikaga_shogunate,,ashikaga_shogunate,Ashikaga shogunate,direct
+403,southern Hokkaido,Hakodate,140.73667,41.77583,True,,,,,,,,no leaf at point
+404,Urasoe,Urasoe,127.73012,26.25902,True,6137.0,,,chuzan,,chuzan,Chūzan,direct
+405,Naha,Naha,127.67851,26.213,True,6137.0,,,chuzan,,chuzan,Chūzan,direct
+406,Thăng Long,Hanoi,105.84117,21.0245,True,6732.0,,,dai_viet,dai_viet,dai_viet,Hồ dynasty,direct
+407,Huế,Huế,107.59546,16.4619,True,6732.0,,,dai_viet,dai_viet,dai_viet,Hồ dynasty,direct
+408,Phan Rang,Phan Rang-Tháp Chàm,108.98858,11.56432,True,6546.0,,,champa,champa,champa,Champa,direct
+409,Vijaya,Qui Nhon,109.22367,13.77648,True,6546.0,,,champa,champa,champa,Champa,direct
+410,Angkor,Siem Reap,103.86056,13.36179,True,6639.1,,,khmer,khmer,khmer,Khmer Empire,direct
+411,Phnom Penh,Phnom Penh,104.91601,11.56245,True,6639.1,,,khmer,khmer,khmer,Khmer Empire,direct
+412,Ayutthaya,Phra Nakhon Si Ayutthaya,100.57739,14.35167,True,6780.0,,,ayutthaya,,ayutthaya,Ayutthaya Kingdom,direct
+413,Sukhothai,Sukhothai,99.823,17.00778,True,6600.0,,,,,,,row deferred
+414,Chiang Mai,Chiang Mai,98.98468,18.79038,True,6507.0,,,lan_na,,lan_na,Lan Na,direct
+415,Patani,Pattani,101.25009,6.86814,True,6551.15,,,majapahit,majapahit,majapahit,Majapahit,direct
+416,Luang Prabang,Luang Prabang,102.1525,19.8933,True,6675.0,,,lan_xang,,lan_xang,Lan Xang,direct
+417,Sagaing,Sagaing,95.97965,21.8787,True,6577.0,,,ava_kingdom,,ava_kingdom,Ava Kingdom,direct
+418,Prome,Pyay,95.21562,18.81996,True,6577.0,,,ava_kingdom,,ava_kingdom,Ava Kingdom,direct
+419,Pegu,Bago,96.48135,17.33521,True,6626.0,,,hanthawaddy_kingdom,,hanthawaddy_kingdom,Hanthawaddy Kingdom,direct
+420,Toungoo,Taungoo,96.43408,18.94291,True,6577.0,,,ava_kingdom,,ava_kingdom,Ava Kingdom,direct
+421,Mrauk U,Mrauk U,93.19062,20.59,True,,,,,,,,no leaf at point
+422,Inland Malacca,Kampung Ayer Keroh,102.2801,2.2654,True,6551.15,,,majapahit,majapahit,majapahit,Majapahit,direct
+423,Muar,Muar,102.5689,2.0442,True,6551.15,,,majapahit,majapahit,majapahit,Majapahit,direct
+424,Johor,Johor Bahru,103.7578,1.4655,True,6551.15,,,majapahit,majapahit,majapahit,Majapahit,direct
+425,Kedah,Alor Setar,100.36014,6.12104,True,6649.0,,,,,,,row deferred
+426,Malacca city,Malacca,102.2405,2.196,True,6551.15,,,majapahit,majapahit,majapahit,Majapahit,direct
+427,Singapore,Singapore,103.85007,1.28967,True,6739.0,,,,majapahit,majapahit,Majapahit,no retained source at point
+428,Palembang,Palembang,104.7458,-2.91673,True,6551.10,,,majapahit,majapahit,majapahit,Majapahit,direct
+429,Sunda,Bogor,106.78917,-6.59444,True,6024.0,,,sunda_kingdom,,sunda_kingdom,Sunda Kingdom,direct
+430,Sunda Kelapa,Jakarta,106.84513,-6.21462,True,6024.0,,,sunda_kingdom,,sunda_kingdom,Sunda Kingdom,direct
+431,Banten,Serang,106.15417,-6.11528,True,6024.0,,,sunda_kingdom,,sunda_kingdom,Sunda Kingdom,direct
+432,Bali,Denpasar,115.21667,-8.65,True,6551.3,,,majapahit,majapahit,majapahit,Majapahit,direct
+433,Makassar,Makassar,119.43194,-5.14861,True,,,,,,,,no leaf at point
+434,Ternate,Ternate,127.38424,0.79065,True,,,,,,,,no leaf at point
+435,Demak,Demak,110.6396,-6.8909,True,6551.3,,,majapahit,majapahit,majapahit,Majapahit,direct
+436,Brunei,Bandar Seri Begawan,114.94006,4.89035,True,6489.0,,,sultanate_of_brunei,,sultanate_of_brunei,Sultanate of Brunei,direct
+437,Sulu,Jolo,121.00222,6.05222,True,,,,,,,,no leaf at point
+438,Cebu,Cebu City,123.89071,10.31672,True,,,,,,,,no leaf at point
+439,Namayan,Mandaluyong City,121.0409,14.5832,True,,,,,,,,no leaf at point
+440,Manila,Manila,120.9822,14.6042,True,6570.0,,,,,,,row deferred
+441,Tlemcen,Tlemcen,-1.315,34.87833,True,6485.1,,,kingdom_of_tlemcen,,kingdom_of_tlemcen,Kingdom of Tlemcen,direct
+442,Tunis,Tunis,10.16579,36.81897,True,6488.0,,,hafsid_ifriqiya,,hafsid_ifriqiya,Hafsid Ifriqiya,direct
+443,Tripoli,Tripoli,13.18733,32.88743,True,6488.0,,,hafsid_ifriqiya,,hafsid_ifriqiya,Hafsid Ifriqiya,direct
+444,Gao,Gao,-0.04472,16.27167,True,5645.2,,,mali,mali,mali,Mali Empire,direct
+445,Timbuktu,Timbuktu,-3.00742,16.77348,True,5645.2,,,mali,mali,mali,Mali Empire,direct
+446,Jenne,Djenné,-4.55332,13.90608,True,5645.2,,,mali,mali,mali,Mali Empire,direct
+447,Mali,Bamako,-7.97522,12.60915,True,5645.2,,,mali,mali,mali,Mali Empire,direct
+448,Kano,Kano,8.51672,12.00012,True,,,,,,,,no leaf at point
+449,Benin City,Benin City,5.62575,6.33815,True,,,,,,,,no leaf at point
+450,Bornu,Maiduguri,13.15712,11.84692,True,,,,,,,,no leaf at point
+451,Elmina,Elmina,-1.35093,5.0847,True,,,,,,,,no leaf at point
+452,M’banza-Kongo,Mbanza Kongo,14.23833,-6.26667,True,,,,,,,,no leaf at point
+453,Luanda,Luanda,13.23432,-8.83682,True,,,,,,,,no leaf at point
+454,Ndongo,Malanje,16.34096,-9.54015,True,,,,,,,,no leaf at point
+455,Mozambique Island,Mozambique,40.73447,-15.03466,True,,,,,,,,no leaf at point
+456,Zanzibar,Zanzibar,39.19793,-6.16394,True,,,,,,,,no leaf at point
+457,Kilwa,Kilwa Masoko,39.5131,-8.9251,True,,,,,,,,no leaf at point
+458,Mombasa,Mombasa,39.66359,-4.05466,True,,,,,,,,no leaf at point
+459,Malindi,Malindi,40.11692,-3.21799,True,,,,,,,,no leaf at point
+460,Cape Town,Cape Town,18.42322,-33.92584,True,,,,,,,,no leaf at point
+461,Harar,Harar,42.11815,9.31387,True,6263.0,,,,,,,row deferred
+462,Gondar,Gonder,37.46667,12.6,True,6265.0,,,ethiopian_empire,,ethiopian_empire,Ethiopian Empire,direct
+463,Zeila,Saylac,43.4731,11.3539,True,6263.0,,,,,,,row deferred
+464,Dongola,Dongola,30.47689,19.18163,True,,,,,,,,no leaf at point
+465,Sennar,Sennar,33.56718,13.56907,True,,,,,,,,no leaf at point
+466,Soba,Khartoum,32.53241,15.55177,True,2212.0,,,alodia,alodia,alodia,Alodia,direct
+467,Tenochtitlan,Mexico City,-99.12766,19.42847,True,,,,,,,,no leaf at point
+468,Azcapotzalco,Azcapotzalco,-99.18594,19.48698,True,,,,,,,,no leaf at point
+469,Texcoco,Texcoco de Mora,-98.8815,19.51362,True,,,,,,,,no leaf at point
+470,Tlaxcala,Tlaxcala,-98.23846,19.31777,True,,,,,,,,no leaf at point
+471,Cholula,Cholula,-98.30352,19.06406,True,,,,,,,,no leaf at point
+472,Tzintzuntzan,Tzintzuntzan,-101.57764,19.62828,True,,,,,,,,no leaf at point
+473,Oaxaca,Oaxaca,-96.72544,17.06025,True,,,,,,,,no leaf at point
+474,Soconusco,Tapachula de Córdova y Ordóñez,-92.26452,14.91074,True,,,,,,,,no leaf at point
+475,K’iche’,Santa Cruz del Quiché,-91.14876,15.02995,True,,,,,,,,no leaf at point
+476,Nojpetén,Flores,-89.89941,16.92258,True,,,,,,,,no leaf at point
+477,Cusco,Cusco,-71.96701,-13.53188,True,,,,,,,,no leaf at point
+478,Cajamarca,Cajamarca,-78.50027,-7.16378,True,,,,,,,,no leaf at point
+479,Lima,Lima,-77.02824,-12.04318,True,,,,,,,,no leaf at point
+480,Titicaca,Puno,-70.02198,-15.84003,True,,,,,,,,no leaf at point
+481,Chanka,Andahuaylas,-73.38722,-13.65556,True,,,,,,,,no leaf at point
+482,Arequipa,Arequipa,-71.53747,-16.39899,True,,,,,,,,no leaf at point
+483,Ayacucho,Ayacucho,-74.22345,-13.1638,True,,,,,,,,no leaf at point
+484,Quito,Quito,-78.52495,-0.22985,True,,,,,,,,no leaf at point
+485,Potosí,Potosí,-65.75306,-19.58361,True,,,,,,,,no leaf at point
+486,La Paz,La Paz,-68.15,-16.5,True,,,,,,,,no leaf at point
+487,Santiago,Santiago,-70.64827,-33.45694,True,,,,,,,,no leaf at point
+488,Maule,Talca,-71.64974,-35.4232,True,,,,,,,,no leaf at point
+489,Mapuche,Temuco,-72.59738,-38.73628,True,,,,,,,,no leaf at point
+490,Santo Domingo,Santo Domingo,-69.89232,18.47186,True,,,,,,,,no leaf at point
+491,La Isabela,Villa Isabela,-71.06056,19.81564,True,,,,,,,,no leaf at point
+492,La Vega,La Vega,-70.53101,19.22031,True,,,,,,,,no leaf at point
+493,Cuba,Havana,-82.38304,23.13302,True,,,,,,,,no leaf at point
+494,Jamaica,Kingston,-76.79358,17.99702,True,,,,,,,,no leaf at point
+495,Puerto Rico,San Juan,-66.10572,18.46633,True,,,,,,,,no leaf at point
+496,Bahamas,Nassau,-77.34306,25.05823,True,,,,,,,,no leaf at point
+497,Lesser Antilles,Bridgetown,-59.62021,13.10732,True,,,,,,,,no leaf at point
+498,Porto Seguro,Porto Seguro,-39.06472,-16.44972,True,,,,,,,,no leaf at point
+499,Salvador,Salvador,-38.49096,-12.97563,True,,,,,,,,no leaf at point
+500,Recife,Recife,-34.88111,-8.05389,True,,,,,,,,no leaf at point
+501,Rio de Janeiro,Rio de Janeiro,-43.18223,-22.90642,True,,,,,,,,no leaf at point
+502,São Vicente,São Vicente,-46.39194,-23.96306,True,,,,,,,,no leaf at point
+503,Amazonia,Manaus,-60.025,-3.10194,True,,,,,,,,no leaf at point
+504,Río de la Plata,Buenos Aires,-58.37723,-34.61315,True,,,,,,,,no leaf at point
+505,Boston,Boston,-71.05977,42.35843,True,,,,,,,,no leaf at point
+506,New York,New York City,-74.00597,40.71427,True,,,,,,,,no leaf at point
+507,St Augustine,Saint Augustine,-81.31452,29.89469,True,,,,,,,,no leaf at point
+508,Philadelphia,Philadelphia,-75.16362,39.95238,True,,,,,,,,no leaf at point
+509,Hawaiʻi,Hilo,-155.09073,19.72991,True,,,,,,,,no leaf at point
+510,Stadacona,Québec,-71.21454,46.81228,True,,,,,,,,no leaf at point
+511,Hochelaga,Montréal,-73.58781,45.50884,True,,,,,,,,no leaf at point
+512,Newfoundland,St. John's,-52.70931,47.56494,True,,,,,,,,no leaf at point
+513,Cape Breton,Sydney,-60.1831,46.1351,True,,,,,,,,no leaf at point
+514,Tonga,Nuku‘alofa,-175.20114,-21.13683,True,,,,,,,,no leaf at point
+515,Samoa,Apia,-171.76666,-13.83333,True,,,,,,,,no leaf at point
+516,Māori,Rotorua,176.24516,-38.13874,True,,,,,,,,no leaf at point
+517,Sydney,Sydney,151.20732,-33.86785,True,,,,,,,,no leaf at point
+518,Battle of Aleppo (1400),Battle_of_Aleppo_(1400),37.16,36.2,True,6711.0,,,mamluk_egypt,mamluk_egypt,mamluk_egypt,Mamluk Sultanate,direct
+519,Sivas,Sivas,37.015,39.75056,True,6752.0,,,ottoman,ottoman,ottoman,Ottoman Empire,direct

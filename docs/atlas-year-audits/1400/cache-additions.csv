@@ -1,0 +1,47 @@
+item,revision,label,enwiki,direct_classes,inception,end,state_test
+Q1154406,2588415608,Ashikaga shogunate,Ashikaga shogunate,feudal monarchy|historical country|shogunate,1336-06-15,1573-09-04,True
+Q123027565,2588684942,Kashmir Sultanate,Kashmir Sultanate,country|historical country,1320-01-01,1589-01-01,True
+Q1241847,2576100268,Judicate of Arborea,Judicate of Arborea,Sardinian medieval kingdoms|historical country,0800-01-01,1420-01-01,True
+Q1311219,2576101989,Jaffna kingdom,Jaffna kingdom,historical country,1215-01-01,1624-01-01,True
+Q1469742,2576100298,Sunda Kingdom,Sunda Kingdom,historical country,0669-01-01,1579-01-01,True
+Q149846,2329572210,County palatine of Cephalonia and Zakynthos,County Palatine of Cephalonia and Zakynthos,County palatine|historical country,1185-01-01,1479-01-01,True
+Q156020,2582614422,State of the Teutonic Order,State of the Teutonic Order,Crusader states|fiefdom|historical country,1230-01-01,1525-01-01,True
+Q1572529,2576102065,Hanthawaddy Kingdom,Hanthawaddy kingdom,historical country|kingdom,1287-01-01,1552-01-01,True
+Q163268,2332635811|2576103700,Principality of Tver,Principality of Tver,historical country|principality,1247-01-01,1485-01-01,True
+Q1649871,2582124326,Kingdom of Poland,Kingdom of Poland (1385–1569),historical country,1386-03-12,1569-07-11,True
+Q167134,2436234717,Jaunpur Sultanate,Jaunpur Sultanate,sultanate,1394-01-01|1399-01-01,1479-01-01,True
+Q17030701,2576100407,Kingdom of Tlemcen,Kingdom of Tlemcen,historical country|kingdom,1235-01-01,1556-01-01,True
+Q170770,2588776857,Grand Principality of Moscow,Grand Principality of Moscow,historical country,1263-01-01,1547-01-01,True
+Q171150,2588777112,Kingdom of Hungary,Kingdom of Hungary,historical country,1000-01-01,1946-02-01,True
+Q178913,2588784474,Empire of Trebizond,Empire of Trebizond,historical country,1204-01-01,1461-01-01,True
+Q188586,2588795206,Kingdom of Sicily,Kingdom of Sicily,historical country,1130-01-01,1816-01-01,True
+Q200262,2588807115,Kingdom of Navarre,Kingdom of Navarre,historical country|realm|rump state,1162-01-01,1841-01-01,True
+Q204920,2587828054,Crown of Aragon,Crown of Aragon,composite monarchy|historical country,1137-01-01,1715-01-01,True
+Q2132267,2576099626,Rasulid dynasty,Rasulid dynasty,historical country|realm|sultanate,1229-01-01,1454-01-01,True
+Q213638,2576098349,Kingdom of Cyprus,Kingdom of Cyprus,Crusader states|historical country,1192-01-01,1489-01-01,True
+Q217196,2576105355,Crown of Castile,Crown of Castile,historical country,1230-01-01,1715-01-01,True
+Q2288,2582774343,Tver,Tver,City of oblast significance|big city|city or town,1135-01-01,,True
+Q238445,2588369861,Emirate of Granada,Emirate of Granada,Emirate|historical country|sultanate,1238-01-01,1492-01-11,True
+Q2500952,2576099652,Ava Kingdom,Kingdom of Ava,historical country,1364-01-01,1555-01-01,True
+Q2670751,2569184332,Margraviate of Moravia,Margraviate of Moravia,crown land of Austria|historical country|march|marquisate|state in the Holy Roman Empire,1182-01-01,1918-01-01,True
+Q27260,2576099954,Samma dynasty,Samma dynasty,dynasty|historical country,1335-01-01,1520-01-01,True
+Q307697,2537468155,Zayyanid Dynasty,Zayyanid dynasty,dynasty|former or current state,1236-01-01,1556-01-01,True
+Q317078,2576103185,Pskov Republic,Pskov Republic,historical country,1348-01-01,1510-01-01,True
+Q374521,2532532371,Bahmani Sultanate,Bahmani Kingdom,dynasty|historical country|sultanate,1347-01-01,1527-01-01,True
+Q4083686,2577597798,Sultanate of Bengal,Bengal Sultanate,historical country|sultanate,1352-01-01,1576-01-01,True
+Q42585,2588714653,Kingdom of Bohemia,Kingdom of Bohemia,historical country,1198-01-01,1918-01-01,True
+Q48189,2588722282,Teutonic Order,Teutonic Order,hospitaller order|religious military order,1190-01-01,,False
+Q487829,2576105632,Chagatai Khanate,Chagatai Khanate,historical country|horde|khanate,1225-01-01,1687-01-01,True
+Q49683,2588724204,Grand Duchy of Lithuania,Grand Duchy of Lithuania,historical country,1236-01-01,1795-01-01,True
+Q55521,2567434969,Chūzan,Chūzan,historical country|kingdom,1314-01-01,1429-01-01,True
+Q55522,2567435021,Nanzan,Nanzan,historical country|kingdom,1314-01-01,1429-01-01,True
+Q55523,2485690638,Hokuzan,Hokuzan,historical country|kingdom,1314-01-01,1416-01-01,True
+Q577867,2546624862,Kingdom of Poland,,historical country,1025-04-24,1385-08-14,True
+Q581741,2588915882,Chimor,Chimor,historical country,0850-01-01|0900-01-01,1470-01-01,True
+Q582861,2588916112,Marinid dynasty,Marinid dynasty,dynasty|historical country,1215-01-01,1465-01-01,True
+Q71747,2588293246,Duchy of Brittany,Duchy of Brittany,duchy|historical country,0939-01-01,1547-01-01,True
+Q752662,2576101717,Hafsid dynasty,Hafsid dynasty,dynasty|historical country|sultanate,1229-01-01,1574-01-01,True
+Q836894,2576100956,Patriarchate of Aquileia,Patriarchate of Aquileia,patriarchate,0300-01-01,1751-01-01,False
+Q844250,2575590028,Lordship of Ireland,Lordship of Ireland,client state|historical country,1171-01-01,1542-01-01,True
+Q874954,2583787094,Principality of Theodoro,Principality of Theodoro,historical country,1360-01-01,1475-12-01,True
+Q8959,2588685077,Northern Yuan dynasty,Northern Yuan,Chinese dynasty|historical Chinese state,1368-01-31,1691-01-01,True

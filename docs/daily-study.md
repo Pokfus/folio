@@ -796,9 +796,8 @@ taken apart, being derived from `S.active` rather than stored.
 than "This row takes this colour" — which on a language is simply true, the hue being passed down the
 list's own build. **The Colour and Icon rows are gone from every sheet since Oct 2026** (on request: "in the
 Active Collections long press menus, remove the following options. Icon. Color."); a colour or icon set before
-is still stored and drawn, only the controls went. **Answer before revealing, Recall in full and Scheduling
-left the sheet the same day** (on request): each is one setting for every deck, on the Settings page —
-`deckAttempt` / `deckRecall` read `S.settings` alone and the five keys are out of `DECK_OPT_INHERIT`.
+is still stored and drawn, only the controls went. **Recall in full and Scheduling** apply
+to every deck through Settings. Readers can reveal a card without entering an answer.
 
 ## The four allowance rows on a language, and the third level of the draw (Aug 2026, on request)
 
