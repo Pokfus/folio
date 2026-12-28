@@ -9380,10 +9380,10 @@
     ]
   },
   "Black-topped_pottery": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2b1ae2643da24253af96",
-    "cardDigest": "ecc3195ca051971b7d6c",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "a7c95a88686557010511",
+    "cardDigest": "3fa5d7f0b0e86ed95a6b",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9392,30 +9392,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Teeter p. 169 in the full catalogue and the Hierakonpolis experimental account against eg-033. Kept alternative firing sequences and distinguished the dark rim from painted decoration. Checked the Museo Egizio CC0 vessel, clay and Nile links, references and enlargement on both screens. A ware spans many sites.",
+    "notes": "Teeter p. 169 gives the main period, not an absolute end. Checked Stevenson’s grave assemblages, the two firing sequences at Hierakonpolis and the separate Kerma comparison in Fuscaldo. Aligned eg-033, with rarity by c. 3200–3100 BCE. Retained all three ware names and checked the article. Verified S 496 and the Museo Egizio CC0 photograph and used a smaller rendition of the same view. No site or window for a widespread ware. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2b1ae2643da24253af96",
+        "cardDigest": "ecc3195ca051971b7d6c",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Teeter p. 169 in the full catalogue and the Hierakonpolis experimental account against eg-033. Kept alternative firing sequences and distinguished the dark rim from painted decoration. Checked the Museo Egizio CC0 vessel, clay and Nile links, references and enlargement on both screens. A ware spans many sites.",
+        "issues": []
+      }
+    ]
   },
   "Block_statue": {
-    "reviewedOn": "2026-12-26",
-    "digest": "ac6da8231a393bed19f8",
-    "cardDigest": "cf2f5cce3390e99e3d33",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "8b99d2f3c3339dddf671",
+    "cardDigest": "8a17fbb107899247d109",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9424,25 +9444,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Digital Karnak on Senenmut and Neferure with the Met record for Nedjem and eg-218. Distinguished the two inscriptions and pictured the latter from the public domain catalogue. Checked the Senenmut link, view of the feet, caption and notes on mobile and desktop. No single temple for a sculpture type.",
+    "notes": "Schulz places the likely origin at Saqqara early in Dynasty 12, continuing into Roman times. Used the conventional approximate start in the Alexandria king list and eg-218. Encoded the parentheses in the king list URL after the reader truncated it. Compared the Minhotep measurements with Hayes p. 214 and avoided a disputed stone name. Separated the eight Senenmut and Neferure statues from the pictured Nedjem. Checked the Met’s open image, front inscription, article and aliases. No unique temple for a sculpture type. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ac6da8231a393bed19f8",
+        "cardDigest": "cf2f5cce3390e99e3d33",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Digital Karnak on Senenmut and Neferure with the Met record for Nedjem and eg-218. Distinguished the two inscriptions and pictured the latter from the public domain catalogue. Checked the Senenmut link, view of the feet, caption and notes on mobile and desktop. No single temple for a sculpture type.",
+        "issues": []
+      }
+    ]
   },
   "Canopic_jar": {
     "reviewedOn": "2026-12-26",
@@ -9897,10 +9936,10 @@
     ]
   },
   "Blue_and_white_pottery": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bf1854b1946163d9ed3d",
-    "cardDigest": "5106eb5a6296bf6ed8bb",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "3e20adcadddf8758f3c1",
+    "cardDigest": "6d4bf8b2cd266e4348ae",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9909,24 +9948,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Krahl on the Tang examples and later Jingdezhen production and compared the V&A dragon flask with cnh-957. Allowed for earlier production before the fourteenth-century export tradition. The Met public domain jar in the popup is distinguished from the flask in the text. Checked Persia and porcelain links and viewer in both layouts. Widespread ware.",
+    "notes": "Separated the Tang wreck evidence from later Jingdezhen porcelain. Checked Krahl, Hallett and both V&A records. Neither British Museum transcription of the David Vases gives a numbered day. Preserved Tai’s 26 April reading in cnh-957 with the fourth lunar month of 1351 on the date line and qualified the cobalt origin. Checked the ban dates, Jingdezhen locator, object classification, qinghua and article. Verified the Met’s public domain Xuande jar and CC0 image separately from the V&A flask. No point for a worldwide ware. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf1854b1946163d9ed3d",
+        "cardDigest": "5106eb5a6296bf6ed8bb",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Krahl on the Tang examples and later Jingdezhen production and compared the V&A dragon flask with cnh-957. Allowed for earlier production before the fourteenth-century export tradition. The Met public domain jar in the popup is distinguished from the flask in the text. Checked Persia and porcelain links and viewer in both layouts. Widespread ware.",
+        "issues": []
+      }
+    ]
   },
   "Bukhansan_Monument": {
     "reviewedOn": "2026-12-26",
@@ -10613,10 +10672,10 @@
     ]
   },
   "Birch_bark_manuscript": {
-    "reviewedOn": "2026-12-26",
-    "digest": "be5b29f08bac3b84c2dc",
-    "cardDigest": "b7abf2508de754898360",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "3876ad0b7946bbc48196",
+    "cardDigest": "2090a60ffe335cf17994",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10625,24 +10684,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked ru-065 against the Russian catalogue transcription, language and stratigraphy for Novgorod 292 and Vovin on wills and their changing formulas. Corrected the catalogue credit for the public domain image and verified its strip and lettering. Tested the Novgorod and Cyrillic links, notes and viewer at both widths. Regional example, no pin for a writing medium. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292.",
+    "notes": "Zaliznyak dates the Rus’ corpus to the 11th–15th centuries. Loar shows why that span needs a regional label. Checked no. 292 and its possible earlier date, Vovin on wills and Sokolov on the 26 July 1951 discovery. Verified English letter translations and linked the narrator of the Gandhara text without linking his predecessors to him. Replaced the ambiguous photo credit with Wellcome’s CC BY 4.0 Kashmir manuscript and DaeX’s released photograph of part of no. 155 on ru-065, matching the lettering and broken edge to the catalogue drawing. Checked six aliases, article and Novgorod locator. No single Atlas site for the medium. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "be5b29f08bac3b84c2dc",
+        "cardDigest": "b7abf2508de754898360",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked ru-065 against the Russian catalogue transcription, language and stratigraphy for Novgorod 292 and Vovin on wills and their changing formulas. Corrected the catalogue credit for the public domain image and verified its strip and lettering. Tested the Novgorod and Cyrillic links, notes and viewer at both widths. Regional example, no pin for a writing medium. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292. The date span is that of the Novgorod corpus on ru-065. It includes the catalogue’s 1240–60 estimate for no. 292.",
+        "issues": []
+      }
+    ]
   },
   "Bombard": {
     "reviewedOn": "2026-12-26",

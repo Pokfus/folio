@@ -19040,7 +19040,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Saint_Sophia_Cathedral,_Kyiv": "founded 1017 or 1037",
 "Vladimir_the_Great": "c. 958 – 1015",
 "Yaroslav_the_Wise": "c. 978 – 1054",
-"Birch_bark_manuscript": "11th – 15th century",
+"Birch_bark_manuscript": "Letters in Rus’ c. 1000 – 1500 CE",
 "Church_Slavonic": "from the 9th century CE",
 "Detinets": "9th – 15th century CE",
 "Druzhina": "9th – 12th century CE",
@@ -19555,7 +19555,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Merimde_Beni_Salama": "c. 5000–4100 BCE",
 "Kom_K_and_Kom_W": "c. 4850–4250 BCE",
 "Naqada_III": "c. 3200 – 3000 BCE",
-"Black-topped_pottery": "c. 4400 – 3300 BCE",
+"Black-topped_pottery": "Common in Egypt c. 4400 – 3300 BCE",
 "Gebelein_predynastic_mummies": "c. 3932 – 3030 BCE",
 "Cemetery_U": "c. 3700 – 3050 BCE",
 "Maadi": "c. 3900–3400 BCE",
@@ -24910,7 +24910,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fangmatan": "Qin and early Han tombs, c. 300 – 141 BCE",
 "Hu_Feng": "1902–1985",
 "Six_principles_of_Chinese_painting": "c. 490–519 CE",
-"Blue_and_white_pottery": "9th century onwards",
+"Blue_and_white_pottery": "Tang examples by c. 825 – 850 CE, Jingdezhen after 1300",
 "Yuanye": "written 1631, printed 1634",
 "Wu_Liang_Shrine": "c. 150 CE",
 "Bianzhong": "Attested in the Western Zhou, c. 1046 – 771 BCE",
@@ -25058,7 +25058,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Anthropoid_coffin": "Egyptian examples from the late Eleventh Dynasty (ending c. 1985 BCE or c. 1976 BCE)",
 "Arrowhead": "Possible use in France by c. 54,000 years ago",
 "Auxiliary_cruiser": "In use by 1898",
-"Benben": "Attested under Pepi II, c. 2278 – 2184 BCE"
+"Benben": "Attested under Pepi II, c. 2278 – 2184 BCE",
+"Block_statue": "From c. 1985 BCE into Roman times"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

@@ -1447,7 +1447,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Jade burial suit, period / personal prohibition / tomb entered | Han dynasty, 206 BCE – 220 CE / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May or June 1968, accounts differ | the card’s sources (`cnh-954`) |
 | Ding ware: made / most admired | c. 800 – 1300 CE, late Tang to Yuan / 1111 – 1125 CE, by a guide of 1387 | the card’s sources (`cnh-955`) |
 | Longquan celadon: dated pieces / shipwreck / unesco listing | c. 1000 – 1450, Northern Song to early Ming / 1323, over 12,000 pieces aboard, by one count / 28 September – 2 October 2009 session | the card’s sources (`cnh-956`) |
-| Blue and white pottery: early trial / dated vases / private kiln ban | c. 825 – 850 CE, stoneware from Henan / 26 April 1351, by one reading / 1 January 1439, repeated 22 January 1448 | the card’s sources (`cnh-957`) |
+| Blue and white pottery: early trial / Jingdezhen / dated vases / private kiln ban | c. 825 – 850 CE, stoneware from Henan / after 1300, porcelain / fourth lunar month of 1351 (Tai gives 26 April, but neither British Museum transcription specifies the day) / 1 January 1439, repeated 22 January 1448 | the card’s sources (`cnh-957`) |
 | François Xavier d'Entrecolles: birth / in china / two letters / death | 25 February 1663, or 1664 / from 24 June 1699 / 1 September 1712 (age 47–49); 25 January 1722 / 2 July 1741 (age 76–78) | the card’s sources (`cnh-958`) |
 | Carved lacquer: forerunner / gifts to japan | c. 700 – 900 CE, scraped designs on leather armour / 1403, 1406 and 1407, from the Yongle emperor | the card’s sources (`cnh-959`) |
 | Chinese embroidery: early finds / tang giant / heritage list | before 221 BCE, silks in a Chu tomb / c. 700 – 800 CE, Buddhist hanging 2.41 metres high / 20 May 2006, with the four famous styles | the card’s sources (`cnh-960`) |
@@ -1505,6 +1505,7 @@ cnh-031: 900; 1000
 cnh-052: 7000; 1750; 1530
 cnh-837: 604; 165; 166
 cnh-834: 372; 380; 289; 300
+cnh-957: 825; 850; 1300; 1351; 1439; 1448
 cnh-963: 310; 616; 1103; 1734
 cnh-967: 1046; 771; 433
 cnh-002: 221
