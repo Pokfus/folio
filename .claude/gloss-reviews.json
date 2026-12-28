@@ -7338,10 +7338,10 @@
     }
   },
   "Atmosphere_of_Earth": {
-    "reviewedOn": "2026-12-26",
-    "digest": "1a92a6994685a16c1e4b",
-    "cardDigest": "f18bf662b372029e2567",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "c272ebd33599e5fcb3bb",
+    "cardDigest": "98d4f80f43811d7cf309",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7350,24 +7350,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked the rounded dry volume fractions against Williams and the layer order, weather and ozone against NASA Science and astro-123. Verified the crescent and horizon in the NASA Earth Observatory photograph without claiming boundaries are visible. Checked exosphere and Earth links, notes and zoom at both widths. Global envelope without a pin. Confirmed that 78% and 21% refer to volume in dry air and checked their rendering.",
+    "notes": "Confirmed the dry volume fractions, variable water vapour and the five layers with NOAA, UCAR, NASA and Fraknoi. Replaced an unavailable fact sheet. Corrected the standard sea-level pressure in astro-123 against NOAA and read the full Catling and Zahnle and Holland discussions of the rise in oxygen. Kept the changing atmosphere undated, since the Great Oxidation Event is one phase of its history. Retained the possessive alias and dedicated destination. Checked the NASA Expedition 13 image, date, crew credit and public domain notice for ISS013-E-54329. No layer boundaries drawn on the photograph. No single map location for a global envelope. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1a92a6994685a16c1e4b",
+        "cardDigest": "f18bf662b372029e2567",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the rounded dry volume fractions against Williams and the layer order, weather and ozone against NASA Science and astro-123. Verified the crescent and horizon in the NASA Earth Observatory photograph without claiming boundaries are visible. Checked exosphere and Earth links, notes and zoom at both widths. Global envelope without a pin. Confirmed that 78% and 21% refer to volume in dry air and checked their rendering.",
+        "issues": []
+      }
+    ]
   },
   "Carbon": {
     "reviewedOn": "2026-12-26",
@@ -8643,10 +8663,10 @@
     ]
   },
   "Automatic_Computing_Engine": {
-    "reviewedOn": "2026-12-26",
-    "digest": "daa41ab3467a9d162617",
+    "reviewedOn": "2026-12-28",
+    "digest": "b8943a2b395b1e5cf4f6",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -8655,24 +8675,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read MacTutor for the March proposal and NPL on Turing’s tenure, the simplified pilot, applications and banknote. Preserved ACE search forms and distinguished the Pilot in the text. Checked Taveneaux’s CC BY-SA 3.0 Science Museum photograph of the open frame and the Turing and laboratory links. Tested keyboard viewer and references on both layouts. No pin for a design.",
+    "notes": "Compared MacTutor on submission and Wilkinson with NPL, Hodges on acceptance and the Science Museum on the Pilot. Distinguished the 1945 design and March 1946 proposal from the smaller machine. Confirmed the first program against Gillow and the May 1950 account in MacTutor. Verified the £50 issue day with the Bank of England. Kept the two search routes, qualified Pilot ACE explicitly and checked the Turing and NPL links. Matched Taveneaux’s Science Museum photograph of the pilot to the collection record and CC BY-SA 3.0 licence. No paired card or Atlas location for the design. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "daa41ab3467a9d162617",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read MacTutor for the March proposal and NPL on Turing’s tenure, the simplified pilot, applications and banknote. Preserved ACE search forms and distinguished the Pilot in the text. Checked Taveneaux’s CC BY-SA 3.0 Science Museum photograph of the open frame and the Turing and laboratory links. Tested keyboard viewer and references on both layouts. No pin for a design.",
+        "issues": []
+      }
+    ]
   },
   "Bombe": {
     "reviewedOn": "2026-12-26",
@@ -9887,10 +9927,10 @@
     ]
   },
   "Augustus_of_Prima_Porta": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0e9d1fd02fda2b2c2049",
-    "cardDigest": "452f6cd662991257bb2b",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "b7328b526764c566e910",
+    "cardDigest": "dbc38246141c58ec6325",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9899,25 +9939,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read the Vatican iconography and Cambridge cast record alongside rm-405. Kept 1863 explicitly a discovery date and flagged the restored hand in the caption. Verified Bellviure’s CC BY-SA 4.0 image shows the cuirass. Checked Livia, Crassus and Carrhae links, notes and zoom on both screens. Portable sculpture from a villa.",
+    "notes": "Read Henzen in the April 1863 issue, p. 73, with the proceedings for 24 April. The 20th of the current month is the discovery, not the carving. Kept the Vatican early first century, Cambridge 15 CE, Strong’s later Claudian proposal and the hypothetical bronze after 20 BCE distinct. Checked the return and loss dates, the two readings of the recipient, restoration and pigment traces. Verified the photograph by Bellviure, its independent CC BY-SA 4.0 grant and public domain marble. Checked the dedicated article, linked the emperor and disambiguated Venus and Diana. Tested Prima Porta on the geographical map in both themes with keyboard pan, zoom, relief and reset. The rm-405 Prima Porta pin is within about 150 m of the villa markers of the Ministry of Culture (https://cultura.gov.it/luogo/villa-di-livia) and Pleiades (https://pleiades.stoa.org/places/423015/json). It denotes the locality, not a measured findspot. Portable statue without a glossary map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0e9d1fd02fda2b2c2049",
+        "cardDigest": "452f6cd662991257bb2b",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the Vatican iconography and Cambridge cast record alongside rm-405. Kept 1863 explicitly a discovery date and flagged the restored hand in the caption. Verified Bellviure’s CC BY-SA 4.0 image shows the cuirass. Checked Livia, Crassus and Carrhae links, notes and zoom on both screens. Portable sculpture from a villa.",
+        "issues": []
+      }
+    ]
   },
   "Berlin_Foundry_Cup": {
     "reviewedOn": "2026-12-26",
