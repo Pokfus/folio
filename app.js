@@ -31516,14 +31516,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // one artefact, opened from a tile: the plate, over a backdrop, with the pin control on your own copy
   let _artefactClose = null;
   function closeArtefactWin() { if (_artefactClose) _artefactClose(); }
-  function openArtefactWin(id) {
+  function openArtefactWin(id, afterClose) {
     const a = ARTEFACT_BY_ID[id];
     if (!a) return;
     /* The plate IS the lazy half — description, citations and picture — so on the rare open that beats
        the idle warm, wait and re-enter rather than drawing an empty plate. Re-entering rather than
        filling slots in place (which is what openGlossWin does) because unlike a definition there is
        nothing else on a plate to look at meanwhile: without its prose it is a title over white space. */
-    if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id)); return; }
+    if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id, afterClose)); return; }
     closeArtefactWin();
     const own = ownsArtefact(id);
     const ov = document.createElement("div");
@@ -31535,7 +31535,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     document.body.appendChild(ov);
     wireArtefactPlate(ov, a);
-    const close = () => { ov.remove(); document.removeEventListener("keydown", onKey, true); _artefactClose = null; };
+    const close = () => {
+      ov.remove(); document.removeEventListener("keydown", onKey, true); _artefactClose = null;
+      if (afterClose) afterClose();
+    };
     _artefactClose = close;
     function onKey(e) { if (e.key === "Escape" && !escTakenAbovePlate()) { e.preventDefault(); e.stopPropagation(); close(); } }
     document.addEventListener("keydown", onKey, true);
@@ -31950,9 +31953,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const k = artefactSet(a), t = ARTEFACT_SET_BY_ID[k];
     const row = setProgress(S).find((r) => r.set.id === k);
     if (!t || !row) return "";
-    return row.owned >= row.total
-      ? '<div class="chest-set done">Set complete: ' + esc(t.label) + ", all " + row.total + "</div>"
-      : '<div class="chest-set">' + esc(t.label) + ": " + row.owned + " of " + row.total + " found</div>";
+    const done = row.owned >= row.total;
+    // The find has already been saved. Start the meter one object back, then fill just the new share.
+    return `<div class="chest-set${done ? " done" : ""}">
+      <b>${esc(t.label)}</b><span>${done ? "Set complete · " + row.total + "/" + row.total : row.owned + " of " + row.total + " found"}</span>
+      <div class="chest-meter" aria-hidden="true"><i style="width:${100 * row.owned / row.total}%;--from:${(row.owned - 1) / row.owned}"></i></div>
+    </div>`;
+  }
+  // The light radiates behind the artwork. Only the rays turn, keeping the find and its label still.
+  const REWARD_RAYS = '<i class="reward-rays" aria-hidden="true"></i>';
+  function chestHeroHTML(title, art, label) {
+    return `<div class="chest-hero">
+      ${REWARD_RAYS}
+      ${art ? `<div class="chest-kicker">${esc(title)}</div>
+        <div class="chest-art">${art}</div><span class="ar-chip">${esc(label)}</span>`
+        : `<h3 class="chest-kicker chest-name">${esc(title)}</h3>`}
+    </div>`;
   }
   const MARK_SVG =
     '<svg class="mark-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -31984,11 +32000,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (preItem.kind === "artefact") details.then((ok) => { if (ok && _chestClose === close) preSettle(); });
     const many = bannerChestCount();
     ov.innerHTML =
-      '<div class="chest-stage" role="dialog" aria-live="polite">' +
+      '<div class="chest-stage" role="dialog" aria-modal="true" aria-label="Treasure chest" aria-live="polite">' +
         (opts.level ? '<div class="chest-lvl">Level ' + esc(String(opts.level)) + ' reached</div>' : "") +
         '<div class="chest-body">' +
           '<button type="button" class="chest-btn" id="chestBtn" aria-label="Open the chest">' + chestSVG() + '</button>' +
-          '<div class="chest-rays" aria-hidden="true"></div>' +
+          '<div class="chest-rays" aria-hidden="true">' + REWARD_RAYS + '</div>' +
         '</div>' +
         '<div class="chest-loader" aria-hidden="true"><i></i></div>' +   // the loading bar (2026-12-10): shown, moving, whenever the chest waits on a file
         '<div class="chest-hint" id="chestHint">' + (nothingLeft
@@ -31999,24 +32015,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (why ? '<div class="chest-why" id="chestWhy">' + esc(why) + '</div>' : "") +
         (nothingLeft ? '<div class="chest-why">This chest holds a curator’s mark instead, and new artefacts will come first as they are added.</div>' : "") +
         (many > 1 ? '<div class="chest-more" id="chestMore">' + many + ' chests waiting</div>' : "") +
-        '<div class="chest-reveal" id="chestReveal" hidden></div>' +
+        '<div class="chest-reveal" id="chestReveal" tabindex="0" hidden></div>' +
         '<div class="chest-acts" id="chestActs" hidden></div>' +
       '</div>';
     document.body.appendChild(ov);
     // closing repaints the Reliquary under it: an artefact was claimed and a chest spent, and the section
     // the reader is about to be looking at would otherwise still be describing the moment before
-    const close = () => {
+    const leave = () => {
       ov.remove(); document.removeEventListener("keydown", onKey, true); _chestClose = null; refreshReliquary();
       if (current && current.name === "home") renderInPlace();   // the level chest at the end of the bar reads S.chests
       tourNotify("chest");                                    // the walkthrough's badge step waits for this
-      if (_achPending.length && !tourRunning()) openAchPop(_achPending.splice(0));   // a badge that queued behind it
     };
+    // A badge earned by this find waits through "Read about it" and "Open another" too.
+    function showQueuedBadges() {
+      if (_achPending.length && !tourRunning()) openAchPop(_achPending.splice(0));
+    }
+    function close() { leave(); showQueuedBadges(); }
+    function readFind(id) { leave(); openArtefactWin(id, showQueuedBadges); }
     _chestClose = close;
-    function onKey(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } }
+    function onKey(e) {
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); }
+      if (e.key === "Tab") {
+        const stops = Array.from(ov.querySelectorAll('button, [tabindex="0"]')).filter((el) => el.offsetWidth);
+        const first = stops[0], last = stops[stops.length - 1];
+        if (document.activeElement === (e.shiftKey ? first : last)) {
+          e.preventDefault();
+          (e.shiftKey ? last : first).focus();
+        }
+      }
+    }
     document.addEventListener("keydown", onKey, true);
     requestAnimationFrame(() => ov.classList.add("show"));
 
     const btn = ov.querySelector("#chestBtn");
+    const rev = ov.querySelector("#chestReveal");
+    btn.focus({ preventScroll: true });
     /* SAVE FOR LATER (Aug 2026, on request). A chest arrives unasked — on the grade that happens to finish
        an XP bar, in the middle of a study session — and the only ways out of the overlay were Escape and
        the ×, neither of which says what happens to the chest. `S.chests` has always kept it, so this makes
@@ -32049,10 +32082,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         return;
       }
       const r = item.kind === "mark" ? "rare" : rarityId(item.artefact);
-      startOpening(r);
+      const dur = startOpening(r);
       /* The animation is on a clock and the picture is on the network: reveal when BOTH are done. A chest
          whose picture is still on its way keeps working (`.waiting`) rather than showing an empty frame. */
-      const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       const clock = new Promise((res) => setTimeout(res, dur));
       const settled = item === preItem ? preSettle() : settleChestItem(item);
       clock.then(() => { if (_chestClose === close) { ov.classList.add("waiting", "loading"); ov.querySelector("#chestHint").textContent = "Opening…"; } });
@@ -32065,40 +32097,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const r = isMark ? "rare" : rarityId(a);   // a replacement may differ in rarity only when its own rarity ran out
         ov.dataset.rar = r;
         if (isMark) claimMark(src); else claimArtefact(a, src);
-        sfx("loot-" + r);
-        ov.classList.add("opened");
-        const rev = ov.querySelector("#chestReveal");
-        rev.hidden = false;
-        rev.dataset.rar = r;
         if (isMark) {
           const n = S.curatorMarks | 0;
-          rev.innerHTML =
-            '<span class="ar-chip" data-rar="' + r + '">Curator’s mark</span>' +
-            '<div class="chest-art chest-mark">' + MARK_SVG + '</div>' +
-            '<h3 class="chest-name">Curator’s mark' + (n > 1 ? " · " + n : "") + '</h3>' +
-            '<p class="chest-lede">Your collection is complete. Every chest you open from now on adds a mark to your Reliquary, until Folio adds new artefacts.</p>';
+          rev.innerHTML = chestHeroHTML("Collection complete!", MARK_SVG, "Curator’s mark") +
+            '<h3 class="chest-name">' + n + (n === 1 ? " mark earned" : " marks earned") + '</h3>' +
+            '<p class="chest-lede">You’ve found every artefact. Each chest adds a mark to your Reliquary until there are new artefacts to find.</p>';
           addAct("See your Reliquary", () => { close(); route("reliquary"); });
         } else {
           const lede = artefactLede(a);
-          rev.innerHTML =
-            '<span class="ar-chip" data-rar="' + r + '">' + esc(rarityLabel(r)) + '</span>' +
-            '<div class="chest-art">' + artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big") + '</div>' +
+          const art = artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big");
+          rev.innerHTML = chestHeroHTML("Artefact unlocked!", art, rarityLabel(r)) +
             '<h3 class="chest-name">' + esc(a.name) + '</h3>' +
-            (a.date ? '<div class="chest-meta">' + esc(a.date) + '</div>' : "") +
-            (a.origin ? '<div class="chest-meta">' + esc(a.origin) + '</div>' : "") +
+            '<div class="chest-meta">' + [a.date, a.origin].filter(Boolean).map(esc).join(" · ") + '</div>' +
             (lede ? '<p class="chest-lede">' + esc(lede) + '</p>' : "") +
             chestSetLine(a);
-          addAct("Read about it", () => { close(); openArtefactWin(a.id); });
+          addAct("Read about it", () => readFind(a.id));
         }
-        if (bannerChestCount() > 0) addAct("Open another", () => { close(); openChestPop(); }, true);
-        addAct("Close", close, true);
-        unitizeTree(rev);
+        reveal(r);
       });
     }
-    // the shared start of a single opening and of "Open all": the lid goes, the confetti and the hinge sound fire
+    // the shared start of a single opening and of "Open all": the lid goes and the hinge sounds
     function startOpening(r) {
       const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       ov.dataset.rar = r;
+      ov.style.setProperty("--opening", dur + "ms");
       ov.classList.add("opening");
       ov.querySelector("#chestHint").textContent = "";
       const more = ov.querySelector("#chestMore"); if (more) more.hidden = true;
@@ -32106,7 +32128,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (all) all.remove();
       ov.querySelector("#chestActs").hidden = true;
       sfx("chest");
-      if (!prefersReducedMotion()) chestConfetti(ov, r);
       return dur;
     }
     /* Every chest in the banner, claimed one after another BEFORE anything is shown — each roll has to see
@@ -32141,11 +32162,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         Promise.all(finds.map((f) => f.kind === "artefact" ? preloadArtefactImage(f.artefact).then((ok) => { if (!ok) f.noPic = true; }) : null)),
       ]);
       if (_chestClose !== close) return;
-      sfx("loot-" + r);
-      ov.classList.add("opened", "batch");
-      const rev = ov.querySelector("#chestReveal");
-      rev.hidden = false;
-      rev.dataset.rar = r;
+      ov.classList.add("batch");
       const done = new Set();
       const setLines = [];
       finds.forEach((f) => {
@@ -32157,7 +32174,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (row && row.owned >= row.total) setLines.push('<div class="chest-set done">Set complete: ' + esc(row.set.label) + ", all " + row.total + "</div>");
       });
       rev.innerHTML =
-        '<h3 class="chest-name">' + finds.length + " chests opened</h3>" +
+        chestHeroHTML(finds.length + " chests opened!") +
         '<div class="chest-batch">' + finds.map((f) => {
           const sw = chestSrcLine(f.src).replace(/\..*$/, "");
           if (f.kind === "mark") {
@@ -32170,11 +32187,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<span class="cb-name">' + esc(a.name) + '</span><span class="ar-trar">' + esc(rarityLabel(ar)) + '</span>' +
             (sw ? '<span class="cb-src">' + esc(sw) + '</span>' : "") + "</button>";
         }).join("") + "</div>" + setLines.join("");
-      rev.querySelectorAll("[data-find]").forEach((b) => b.addEventListener("click", () => { close(); openArtefactWin(b.dataset.find); }));
+      rev.querySelectorAll("[data-find]").forEach((b) => b.addEventListener("click", () => readFind(b.dataset.find)));
       addAct("See your Reliquary", () => { close(); route("reliquary"); });
-      if (bannerChestCount() > 0) addAct("Open another", () => { close(); openChestPop(); }, true);
-      addAct("Close", close, true);
+      reveal(r);
+    }
+    function reveal(r) {
+      sfx("loot-" + r);
+      if (!prefersReducedMotion()) chestConfetti(ov, r);
+      ov.classList.add("opened");
+      rev.dataset.rar = r;
+      rev.hidden = false;
+      if (bannerChestCount() > 0) addAct("Open another", () => { leave(); openChestPop(); }, true);
+      const dismiss = addAct("×", close, true);
+      dismiss.classList.add("chest-close");
+      dismiss.setAttribute("aria-label", "Close");
       unitizeTree(rev);
+      rev.focus({ preventScroll: true });
     }
     btn.addEventListener("click", () => openLid());
     function addAct(label, fn, ghost) {
@@ -34561,18 +34589,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function sparkProgressHTML() {
     const streak = homeStreak(), xp = folioXP(), { level, into, need } = levelFromXP(xp);
     const earned = levelChestCount(), left = need - into;
+    const reward = REWARD_RAYS + chestSVG();
     const hint = earned ? (earned === 1 ? "Chest ready" : earned + " chests ready")
       : left + (left === 1 ? " new card" : " new cards") + " to level " + (level + 1);
     return `<div class="spark-stats" id="sparkStats">
       <details name="spark-progress">
         <summary class="spark-chip spark-streak" aria-label="${streak.n} day streak${streak.owed ? ", chest ready" : ""}">
-          ${streak.owed ? chestSVG() : streak.n}<span>day streak</span>
+          ${streak.owed ? reward : streak.n}<span>day streak</span>
         </summary>
         <div class="spark-bubble">${streakRibbonHTML(streak)}</div>
       </details>
       <details name="spark-progress">
         <summary class="spark-chip spark-level" aria-label="Level ${level}${earned ? ", chest ready" : ""}">
-          ${earned ? chestSVG() : "Level " + level}
+          ${earned ? reward : "Level " + level}
         </summary>
         <div class="spark-bubble">
           ${xpBarMarkup(xp, { chest: true })}
