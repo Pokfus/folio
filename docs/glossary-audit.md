@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2339 · ongoing.** 16,730 terms, 303 complete, 748 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**28 December 2026 · Folio 1.2340 · ongoing.** 16,730 terms, 303 complete, 748 in research, 194 blocked, 15,485 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
@@ -657,3 +657,5 @@ Inspected the 6,242 new source flags across the entire glossary and the single c
 * Compared each of the 1,245 popups against the register again at 1280 and 390 CSS pixels. All 554 date headings, the remaining omissions, source counts and marker numbers matched. The sweep excluded external media. The individual reader runs used downloaded images, both themes, keyboard and source navigation, scrolling, image credits and the applicable map controls.
 * Zero drift after each group. Compared all 16,730 assignments, all previous decision histories and all 4,559 image URLs with merged main. Only seven image records changed, all metadata. Three card digests changed as described above. Santa Fe is the only changed Wikipedia destination. No generated geography changed.
 * Local Atlas study 149/149, glossary Atlas windows 44/44, glossary page 38/38, glossary images 50/50, sources 77/77 and book glossary 17/17. The unit suite retained both known failures (50 passed). The fallback suite passed 33/34 on this branch and on unchanged main at `2283f72fa`. The worst main-thread task on the best load exceeded 150 ms in both environments (620 and 1,056 ms respectively). This reproduces the failure on main. Concurrent tests make the timings unsuitable for a performance comparison. No thresholds changed.
+
+**1.2340 · Main at `9733cf4aa`.** Combined the 28 December glossary release notes with the daily games and chest updates from #1258 and #1259. The register, reviews and next entry are unchanged from 1.2339.

@@ -31516,14 +31516,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // one artefact, opened from a tile: the plate, over a backdrop, with the pin control on your own copy
   let _artefactClose = null;
   function closeArtefactWin() { if (_artefactClose) _artefactClose(); }
-  function openArtefactWin(id) {
+  function openArtefactWin(id, afterClose) {
     const a = ARTEFACT_BY_ID[id];
     if (!a) return;
     /* The plate IS the lazy half — description, citations and picture — so on the rare open that beats
        the idle warm, wait and re-enter rather than drawing an empty plate. Re-entering rather than
        filling slots in place (which is what openGlossWin does) because unlike a definition there is
        nothing else on a plate to look at meanwhile: without its prose it is a title over white space. */
-    if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id)); return; }
+    if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id, afterClose)); return; }
     closeArtefactWin();
     const own = ownsArtefact(id);
     const ov = document.createElement("div");
@@ -31535,7 +31535,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     document.body.appendChild(ov);
     wireArtefactPlate(ov, a);
-    const close = () => { ov.remove(); document.removeEventListener("keydown", onKey, true); _artefactClose = null; };
+    const close = () => {
+      ov.remove(); document.removeEventListener("keydown", onKey, true); _artefactClose = null;
+      if (afterClose) afterClose();
+    };
     _artefactClose = close;
     function onKey(e) { if (e.key === "Escape" && !escTakenAbovePlate()) { e.preventDefault(); e.stopPropagation(); close(); } }
     document.addEventListener("keydown", onKey, true);
@@ -31950,9 +31953,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const k = artefactSet(a), t = ARTEFACT_SET_BY_ID[k];
     const row = setProgress(S).find((r) => r.set.id === k);
     if (!t || !row) return "";
-    return row.owned >= row.total
-      ? '<div class="chest-set done">Set complete: ' + esc(t.label) + ", all " + row.total + "</div>"
-      : '<div class="chest-set">' + esc(t.label) + ": " + row.owned + " of " + row.total + " found</div>";
+    const done = row.owned >= row.total;
+    // The find has already been saved. Start the meter one object back, then fill just the new share.
+    return `<div class="chest-set${done ? " done" : ""}">
+      <b>${esc(t.label)}</b><span>${done ? "Set complete · " + row.total + "/" + row.total : row.owned + " of " + row.total + " found"}</span>
+      <div class="chest-meter" aria-hidden="true"><i style="width:${100 * row.owned / row.total}%;--from:${(row.owned - 1) / row.owned}"></i></div>
+    </div>`;
+  }
+  // The light radiates behind the artwork. Only the rays turn, keeping the find and its label still.
+  const REWARD_RAYS = '<i class="reward-rays" aria-hidden="true"></i>';
+  function chestHeroHTML(title, art, label) {
+    return `<div class="chest-hero">
+      ${REWARD_RAYS}
+      ${art ? `<div class="chest-kicker">${esc(title)}</div>
+        <div class="chest-art">${art}</div><span class="ar-chip">${esc(label)}</span>`
+        : `<h3 class="chest-kicker chest-name">${esc(title)}</h3>`}
+    </div>`;
   }
   const MARK_SVG =
     '<svg class="mark-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -31984,11 +32000,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (preItem.kind === "artefact") details.then((ok) => { if (ok && _chestClose === close) preSettle(); });
     const many = bannerChestCount();
     ov.innerHTML =
-      '<div class="chest-stage" role="dialog" aria-live="polite">' +
+      '<div class="chest-stage" role="dialog" aria-modal="true" aria-label="Treasure chest" aria-live="polite">' +
         (opts.level ? '<div class="chest-lvl">Level ' + esc(String(opts.level)) + ' reached</div>' : "") +
         '<div class="chest-body">' +
           '<button type="button" class="chest-btn" id="chestBtn" aria-label="Open the chest">' + chestSVG() + '</button>' +
-          '<div class="chest-rays" aria-hidden="true"></div>' +
+          '<div class="chest-rays" aria-hidden="true">' + REWARD_RAYS + '</div>' +
         '</div>' +
         '<div class="chest-loader" aria-hidden="true"><i></i></div>' +   // the loading bar (2026-12-10): shown, moving, whenever the chest waits on a file
         '<div class="chest-hint" id="chestHint">' + (nothingLeft
@@ -31999,24 +32015,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (why ? '<div class="chest-why" id="chestWhy">' + esc(why) + '</div>' : "") +
         (nothingLeft ? '<div class="chest-why">This chest holds a curator’s mark instead, and new artefacts will come first as they are added.</div>' : "") +
         (many > 1 ? '<div class="chest-more" id="chestMore">' + many + ' chests waiting</div>' : "") +
-        '<div class="chest-reveal" id="chestReveal" hidden></div>' +
+        '<div class="chest-reveal" id="chestReveal" tabindex="0" hidden></div>' +
         '<div class="chest-acts" id="chestActs" hidden></div>' +
       '</div>';
     document.body.appendChild(ov);
     // closing repaints the Reliquary under it: an artefact was claimed and a chest spent, and the section
     // the reader is about to be looking at would otherwise still be describing the moment before
-    const close = () => {
+    const leave = () => {
       ov.remove(); document.removeEventListener("keydown", onKey, true); _chestClose = null; refreshReliquary();
       if (current && current.name === "home") renderInPlace();   // the level chest at the end of the bar reads S.chests
       tourNotify("chest");                                    // the walkthrough's badge step waits for this
-      if (_achPending.length && !tourRunning()) openAchPop(_achPending.splice(0));   // a badge that queued behind it
     };
+    // A badge earned by this find waits through "Read about it" and "Open another" too.
+    function showQueuedBadges() {
+      if (_achPending.length && !tourRunning()) openAchPop(_achPending.splice(0));
+    }
+    function close() { leave(); showQueuedBadges(); }
+    function readFind(id) { leave(); openArtefactWin(id, showQueuedBadges); }
     _chestClose = close;
-    function onKey(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } }
+    function onKey(e) {
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); }
+      if (e.key === "Tab") {
+        const stops = Array.from(ov.querySelectorAll('button, [tabindex="0"]')).filter((el) => el.offsetWidth);
+        const first = stops[0], last = stops[stops.length - 1];
+        if (document.activeElement === (e.shiftKey ? first : last)) {
+          e.preventDefault();
+          (e.shiftKey ? last : first).focus();
+        }
+      }
+    }
     document.addEventListener("keydown", onKey, true);
     requestAnimationFrame(() => ov.classList.add("show"));
 
     const btn = ov.querySelector("#chestBtn");
+    const rev = ov.querySelector("#chestReveal");
+    btn.focus({ preventScroll: true });
     /* SAVE FOR LATER (Aug 2026, on request). A chest arrives unasked — on the grade that happens to finish
        an XP bar, in the middle of a study session — and the only ways out of the overlay were Escape and
        the ×, neither of which says what happens to the chest. `S.chests` has always kept it, so this makes
@@ -32049,10 +32082,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         return;
       }
       const r = item.kind === "mark" ? "rare" : rarityId(item.artefact);
-      startOpening(r);
+      const dur = startOpening(r);
       /* The animation is on a clock and the picture is on the network: reveal when BOTH are done. A chest
          whose picture is still on its way keeps working (`.waiting`) rather than showing an empty frame. */
-      const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       const clock = new Promise((res) => setTimeout(res, dur));
       const settled = item === preItem ? preSettle() : settleChestItem(item);
       clock.then(() => { if (_chestClose === close) { ov.classList.add("waiting", "loading"); ov.querySelector("#chestHint").textContent = "Opening…"; } });
@@ -32065,40 +32097,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const r = isMark ? "rare" : rarityId(a);   // a replacement may differ in rarity only when its own rarity ran out
         ov.dataset.rar = r;
         if (isMark) claimMark(src); else claimArtefact(a, src);
-        sfx("loot-" + r);
-        ov.classList.add("opened");
-        const rev = ov.querySelector("#chestReveal");
-        rev.hidden = false;
-        rev.dataset.rar = r;
         if (isMark) {
           const n = S.curatorMarks | 0;
-          rev.innerHTML =
-            '<span class="ar-chip" data-rar="' + r + '">Curator’s mark</span>' +
-            '<div class="chest-art chest-mark">' + MARK_SVG + '</div>' +
-            '<h3 class="chest-name">Curator’s mark' + (n > 1 ? " · " + n : "") + '</h3>' +
-            '<p class="chest-lede">Your collection is complete. Every chest you open from now on adds a mark to your Reliquary, until Folio adds new artefacts.</p>';
+          rev.innerHTML = chestHeroHTML("Collection complete!", MARK_SVG, "Curator’s mark") +
+            '<h3 class="chest-name">' + n + (n === 1 ? " mark earned" : " marks earned") + '</h3>' +
+            '<p class="chest-lede">You’ve found every artefact. Each chest adds a mark to your Reliquary until there are new artefacts to find.</p>';
           addAct("See your Reliquary", () => { close(); route("reliquary"); });
         } else {
           const lede = artefactLede(a);
-          rev.innerHTML =
-            '<span class="ar-chip" data-rar="' + r + '">' + esc(rarityLabel(r)) + '</span>' +
-            '<div class="chest-art">' + artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big") + '</div>' +
+          const art = artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big");
+          rev.innerHTML = chestHeroHTML("Artefact unlocked!", art, rarityLabel(r)) +
             '<h3 class="chest-name">' + esc(a.name) + '</h3>' +
-            (a.date ? '<div class="chest-meta">' + esc(a.date) + '</div>' : "") +
-            (a.origin ? '<div class="chest-meta">' + esc(a.origin) + '</div>' : "") +
+            '<div class="chest-meta">' + [a.date, a.origin].filter(Boolean).map(esc).join(" · ") + '</div>' +
             (lede ? '<p class="chest-lede">' + esc(lede) + '</p>' : "") +
             chestSetLine(a);
-          addAct("Read about it", () => { close(); openArtefactWin(a.id); });
+          addAct("Read about it", () => readFind(a.id));
         }
-        if (bannerChestCount() > 0) addAct("Open another", () => { close(); openChestPop(); }, true);
-        addAct("Close", close, true);
-        unitizeTree(rev);
+        reveal(r);
       });
     }
-    // the shared start of a single opening and of "Open all": the lid goes, the confetti and the hinge sound fire
+    // the shared start of a single opening and of "Open all": the lid goes and the hinge sounds
     function startOpening(r) {
       const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       ov.dataset.rar = r;
+      ov.style.setProperty("--opening", dur + "ms");
       ov.classList.add("opening");
       ov.querySelector("#chestHint").textContent = "";
       const more = ov.querySelector("#chestMore"); if (more) more.hidden = true;
@@ -32106,7 +32128,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (all) all.remove();
       ov.querySelector("#chestActs").hidden = true;
       sfx("chest");
-      if (!prefersReducedMotion()) chestConfetti(ov, r);
       return dur;
     }
     /* Every chest in the banner, claimed one after another BEFORE anything is shown — each roll has to see
@@ -32141,11 +32162,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         Promise.all(finds.map((f) => f.kind === "artefact" ? preloadArtefactImage(f.artefact).then((ok) => { if (!ok) f.noPic = true; }) : null)),
       ]);
       if (_chestClose !== close) return;
-      sfx("loot-" + r);
-      ov.classList.add("opened", "batch");
-      const rev = ov.querySelector("#chestReveal");
-      rev.hidden = false;
-      rev.dataset.rar = r;
+      ov.classList.add("batch");
       const done = new Set();
       const setLines = [];
       finds.forEach((f) => {
@@ -32157,7 +32174,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (row && row.owned >= row.total) setLines.push('<div class="chest-set done">Set complete: ' + esc(row.set.label) + ", all " + row.total + "</div>");
       });
       rev.innerHTML =
-        '<h3 class="chest-name">' + finds.length + " chests opened</h3>" +
+        chestHeroHTML(finds.length + " chests opened!") +
         '<div class="chest-batch">' + finds.map((f) => {
           const sw = chestSrcLine(f.src).replace(/\..*$/, "");
           if (f.kind === "mark") {
@@ -32170,11 +32187,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<span class="cb-name">' + esc(a.name) + '</span><span class="ar-trar">' + esc(rarityLabel(ar)) + '</span>' +
             (sw ? '<span class="cb-src">' + esc(sw) + '</span>' : "") + "</button>";
         }).join("") + "</div>" + setLines.join("");
-      rev.querySelectorAll("[data-find]").forEach((b) => b.addEventListener("click", () => { close(); openArtefactWin(b.dataset.find); }));
+      rev.querySelectorAll("[data-find]").forEach((b) => b.addEventListener("click", () => readFind(b.dataset.find)));
       addAct("See your Reliquary", () => { close(); route("reliquary"); });
-      if (bannerChestCount() > 0) addAct("Open another", () => { close(); openChestPop(); }, true);
-      addAct("Close", close, true);
+      reveal(r);
+    }
+    function reveal(r) {
+      sfx("loot-" + r);
+      if (!prefersReducedMotion()) chestConfetti(ov, r);
+      ov.classList.add("opened");
+      rev.dataset.rar = r;
+      rev.hidden = false;
+      if (bannerChestCount() > 0) addAct("Open another", () => { leave(); openChestPop(); }, true);
+      const dismiss = addAct("×", close, true);
+      dismiss.classList.add("chest-close");
+      dismiss.setAttribute("aria-label", "Close");
       unitizeTree(rev);
+      rev.focus({ preventScroll: true });
     }
     btn.addEventListener("click", () => openLid());
     function addAct(label, fn, ghost) {
@@ -34561,18 +34589,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function sparkProgressHTML() {
     const streak = homeStreak(), xp = folioXP(), { level, into, need } = levelFromXP(xp);
     const earned = levelChestCount(), left = need - into;
+    const reward = REWARD_RAYS + chestSVG();
     const hint = earned ? (earned === 1 ? "Chest ready" : earned + " chests ready")
       : left + (left === 1 ? " new card" : " new cards") + " to level " + (level + 1);
     return `<div class="spark-stats" id="sparkStats">
       <details name="spark-progress">
         <summary class="spark-chip spark-streak" aria-label="${streak.n} day streak${streak.owed ? ", chest ready" : ""}">
-          ${streak.owed ? chestSVG() : streak.n}<span>day streak</span>
+          ${streak.owed ? reward : streak.n}<span>day streak</span>
         </summary>
         <div class="spark-bubble">${streakRibbonHTML(streak)}</div>
       </details>
       <details name="spark-progress">
         <summary class="spark-chip spark-level" aria-label="Level ${level}${earned ? ", chest ready" : ""}">
-          ${earned ? chestSVG() : "Level " + level}
+          ${earned ? reward : "Level " + level}
         </summary>
         <div class="spark-bubble">
           ${xpBarMarkup(xp, { chest: true })}
@@ -34675,7 +34704,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${guest ? '<p class="welcome-save">Your progress is saved in this browser without an account. <a href="#account">Sign in to sync across devices.</a></p>' : ""}
         <div class="welcome-grid">${subjects}</div>
       </section>
-      <section class="welcome-more"><div class="welcome-wrap"><h2>More ways to learn</h2>
+      <section class="welcome-more"><div class="welcome-wrap"><div class="games-top">
+        <h2>More ways to learn</h2><button class="welcome-link" type="button" id="welcome-games">All daily games <span aria-hidden="true">→</span></button>
+      </div>
         <div class="welcome-grid">
           <a href="#findit">${ICON.findit}<span><b>Play Find it</b>Locate places in a daily map game.</span></a>
           <a href="#map">${icon("M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2C6 7 6 17 12 22C18 17 18 7 12 2")}<span><b>Explore the Atlas</b>See how borders changed over time.</span></a>
@@ -34707,6 +34738,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     root.querySelectorAll("[data-sample]").forEach((btn) => {
       btn.addEventListener("click", () => route("sample", { id: btn.dataset.sample }));
+    });
+    root.querySelector("#welcome-games").addEventListener("click", () => {
+      current.params.dashboard = true;
+      renderInPlace();
+      const heading = document.querySelector(".games-sec .games-head");
+      heading?.focus({ preventScroll: true });
+      heading?.scrollIntoView({ block: "center" });
     });
     root.querySelector("#welcome-dashboard").addEventListener("click", () => {
       // Keep games and reading accessible even without a flashcard subject.
@@ -35801,7 +35839,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Keep keyboard navigation in the same order as the Spark home page.
     const chestSlot = `<div id="chestSlot">${chestBannerHTML()}</div>`;
     const gamesSection = `<section class="games-sec">
-      <div class="games-top"><h2 class="games-head">Daily games</h2></div>
+      <div class="games-top"><h2 class="games-head" tabindex="-1">Daily games</h2>
+        <span class="games-count">${gamesPlayedTodayCount(S)} of ${DAILY_GAMES.length} finished · ${allGamesPlayedToday(S) ? "Daily chest earned" : "Finish all for a chest"}</span>
+      </div>
       ${gameGrid}
       ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
       ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
@@ -47636,7 +47676,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { get S() { return S; }, study: atlas2StudyHost(), sanitizeHTML, PAGES, CARDS, CARD_BY_ID, CARD_MAP_LAYERS, CMAP_ANCHOR, CMAP_DEG, CMAP_HIRES, CMAP_LAYER_HIRES, CMAP_SEG, CMAP_SUBDIV, CMAP_ZLOC, CMAP_ZMAX, CMAP_ZMIN, DATA_BUNDLES, TINT_SEL, TINT_LATE, TINT_THIRD, TINT_AREA1, TINT_AREA2, GAME_MAX_DIFFICULTY,
       cardCollectionRoot, cardLocator, cardMapSpec, cardMapKeys, cardSpanYears, cardWar, cardWarYears, ensureData, gameCapFirst, locatorSiblings, paintSwords, ringsBBox, sectionOf, wrapLon,
       availableCardIdSet, cardDifficulty, cardDifficultyRank, checkAchievements, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, save, seededShuffle, sfx, unitSystem, gameProgress, setGameProgress,
-      lightMode, todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
+      lightMode, todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine, dailyRun, gamePlayedToday, dailyNextHTML, dailyAchievements };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
   }
   PAGES.findit2 = function (root) {
     root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five places</strong></div>';
@@ -51947,7 +51987,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     howfar: ["How far?", ICON.howfar], pie: ["What share?", ICON.pie], whatlang: ["What language?", ICON.whatlang],
     whoisthis: ["Who is this?", ICON.whoisthis],
   };
-  const GAME_SET_WORD = { chrono: "puzzle", thread: "puzzle", findit: "five places", crossword: "grid", whatyear: "five years", howfar: "five distances", pie: "five questions", whatlang: "five passages", whoisthis: "five portraits" };
+  const GAME_SET_WORD = { chrono: "puzzle", thread: "puzzle", findit: "set of places", crossword: "grid", whatyear: "five years", howfar: "set of routes", pie: "set of questions", whatlang: "five passages", whoisthis: "five portraits" };
   /* AN ANSWER TERM IS SHOWN CAPITALISED (Aug 2026, on request, for Multiple Choice). A card's answer is
      stored without an article and in the case the prose uses it in — `polis`, `cist grave` — because that
      is what the glossary is keyed by, what the cloze box is typed against and what read-aloud says. In a
@@ -51987,7 +52027,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!g || g.date !== todayStr() || !Array.isArray(g.prog)) return null;
     return key === "findit" ? g.prog.slice() : g.prog.map((x) => !!x);
   }
-  function setGameProgress(key, results) {
+  // A bounded snapshot beside today's outcomes. The final score clears prog but keeps
+  // the snapshot for review. Archived puzzles never read or write a reader's run.
+  function dailyRun(key) {
+    const g = !GAME_DAY && S.games && S.games[key];
+    return g && g.date === todayStr() ? g.run : null;
+  }
+  function setGameProgress(key, results, run) {
     if (GAME_DAY) return;   // the archive writes nothing
     if (!S.games) S.games = {};
     const t = todayStr();
@@ -51995,8 +52041,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!g || g.date !== t) g = { date: t, played: false, won: false };
     if (results && results.length) g.prog = key === "findit" ? results.slice() : results.map((x) => !!x);
     else delete g.prog;
+    if (run) g.run = run;
     S.games[key] = g;
     save();
+  }
+  // Award immediately, let the reader choose when to open a badge over the result.
+  function dailyAchievements(root) {
+    if (GAME_DAY) return;
+    const earned = checkAchievements(true);
+    if (!earned.length) return;
+    const target = root.querySelector(".mg-feedback, .th-msg, .daily-stat") || root;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn ghost daily-award";
+    button.textContent = "Badge earned · " + earned.map((a) => a.name).join(", ");
+    button.addEventListener("click", () => { button.remove(); openAchPop(earned); });
+    target.after(button);
+  }
+  function dailyNextHTML() {
+    if (GAME_DAY) return "";
+    const next = DAILY_GAMES.find((k) => !gamePlayedToday(k));
+    if (next) return `<a class="btn daily-next" href="#${next}">Play ${esc(GAME_NAMES[next][0])} →</a>`;
+    return playChestReady() ? '<button type="button" class="btn daily-next daily-chest">All games finished · Open daily chest</button>'
+      : '<span class="daily-complete">All daily games finished · Chest claimed</span>';
+  }
+  document.addEventListener("click", (e) => {
+    const button = e.target.closest?.(".daily-chest");
+    if (!button || GAME_DAY || !claimPlayChest()) return;
+    button.outerHTML = dailyNextHTML();
+    openChestPop({ src: "play" });
+  });
+  // Keep the normal lock as the landing page. Review requires a completed run.
+  function dailyLocked(root, key, params) {
+    if (params?.review === true && gamePlayedToday(key) && dailyRun(key)) return false;
+    if (!gameLockedToday(root, key)) return false;
+    const actions = document.createElement("div");
+    actions.className = "daily-links";
+    actions.innerHTML = (dailyRun(key) ? '<button type="button" class="btn ghost daily-review">Review today’s game</button>' : "") + dailyNextHTML();
+    actions.querySelector(".daily-review")?.addEventListener("click", () => PAGES[key](root, { review: true }));
+    root.appendChild(actions);
+    return true;
   }
   function gameLockedToday(root, key, opts) {
     if (GAME_DAY) return false;   // an archived day is never locked: it is not today's set
@@ -53633,7 +53717,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        candidate order is reshuffled and the seating run again, up to THREAD_TRIES times, and the first
        complete grid wins. Every attempt draws from the SAME day-seeded stream, so the day still decides the
        puzzle entirely — a reload cannot deal a different one. Measured after: 0 blank days in 730. */
-    const rng = mulberry32(hashStr("thread-" + gameDayStr()));
+    // Avoid recent whole rows, while allowing familiar terms to change groups.
+    // Replay a short window, including replacement rows. A week of warm-up
+    // keeps the result independent of a reader's history or the order of visits.
+    const recent = new Map(), today = Date.parse(gameDayStr());
+    for (let i = 14; i >= 0; i--) {
+      const day = new Date(today - i * 86400000).toISOString().slice(0, 10);
+      for (const [key, ago] of recent) if (ago - i > 7) recent.delete(key);
+      const rows = seatThread(byTag, cand, day, recent) || seatThread(byTag, cand, day);
+      if (!i) return rows;
+      for (const row of rows || []) recent.set(threadRowKey(row.tag, row.terms), i);
+    }
+  }
+  function threadRowKey(tag, terms) { return JSON.stringify([tag, ...terms.map((t) => t.key).sort()]); }
+  function seatThread(byTag, cand, day, recent) {
+    const rng = mulberry32(hashStr("thread-" + day));
     for (let attempt = 0; attempt < THREAD_TRIES; attempt++) {
       const groups = [], fams = new Set(), stems = new Set();
       for (const tag of seededShuffle(cand, rng)) {
@@ -53656,7 +53754,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (it.stems.some((s) => picked.some((p) => p.stems.includes(s)))) continue;   // …and within the row
           picked.push(it);
         }
-        if (picked.length < THREAD_ROWS) continue;
+        if (picked.length < THREAD_ROWS || recent?.has(threadRowKey(tag, picked))) continue;
         if (fam) fams.add(fam);
         picked.forEach((p) => p.stems.forEach((s) => stems.add(s)));
         groups.push({ tag: tag, label: threadLabel(tag), terms: picked });
@@ -53680,27 +53778,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function threadLabel(tag) {
     return THREAD_LABELS[tag] || tag.replace(/\b[a-z]/g, (c) => c.toUpperCase());
   }
-  PAGES.thread = function (root) {
+  PAGES.thread = function (root, params) {
     detachKeys();
-    if (gameLockedToday(root, "thread")) return;
+    if (dailyLocked(root, "thread", params)) return;
     const puzzle = dailyThreadPuzzle();
     if (!puzzle) { root.innerHTML = emptyPlacard("Coming soon", "紐", "Not enough glossary terms to make today's puzzle yet.", () => route("home"), "Back home"); return; }
-    const N = THREAD_ROWS * THREAD_ROWS;
+    const review = !GAME_DAY && gamePlayedToday("thread");
+    let practice = false;
     const rng = mulberry32(hashStr("thread-grid-" + gameDayStr()));
-    // The grid order is seeded too, so a reload cannot reshuffle a puzzle the reader is half way through
-    // reasoning about — the same guarantee the other five daily games make about their rounds.
+    // The initial order is shared. A reader's own shuffle survives a reload.
     let tiles = seededShuffle(puzzle.flatMap((g, gi) => g.terms.map((it) => ({ ...it, gi: gi }))), rng);
-    const solved = [];          // group indexes, in the order they were found
+    const day = gameDayStr(), boardId = hashStr(JSON.stringify(tiles.map((t) => [t.key, t.gi])));
+    const held = dailyRun("thread");
+    if (review && held?.boardId !== boardId) {
+      gameLockedToday(root, "thread");
+      root.insertAdjacentHTML("beforeend", '<p class="daily-stat">The puzzle has changed since you played.</p>');
+      return;
+    }
+    const state = held && held.boardId === boardId ? held : {};
+    const solved = (state.solved || []).slice();
+    if (Array.isArray(state.order) && new Set(state.order).size === tiles.length && state.order.length === tiles.length && tiles.every((t) => state.order.includes(t.key))) {
+      const byKey = new Map(tiles.map((t) => [t.key, t]));
+      tiles = state.order.map((k) => byKey.get(k));
+    }
     /* …AND WHICH OF THEM THE READER ACTUALLY FOUND (Sep 2026, on request: when the answers are revealed
        "it should be made clearer which answers were guessed correctly and which were not"). `finish`
        pushes every unsolved group into `solved` to show the answer, so at the end all four rendered as
        identical coloured bands and a reader who had found one of four was shown a grid that looks exactly
        like a reader who found all four. This is the record that tells them apart, and it is a SET rather
        than a length because `solved` is also the display order. */
-    const mine = new Set();
-    let sel = [], mistakes = 0, over = false;
+    const mine = new Set(solved), failed = new Set(state.failed || []);
+    let sel = (state.sel || []).slice(), mistakes = failed.size, over = false;
+    let hint = state.hint || "";
+    function checkpoint() {
+      if (practice || review || day !== gameDayStr() || gamePlayedToday("thread")) return;
+      setGameProgress("thread", null, { boardId, order: tiles.map((t) => t.key), solved: [...mine],
+        sel: sel.slice(), failed: [...failed], hint });
+    }
 
-    renderAll();
+    if (review) finish(solved.length === THREAD_ROWS);
+    else renderAll();
 
     function groupOf(gi) { return puzzle[gi]; }
     function remaining() { return tiles.filter((x) => !solved.includes(x.gi)); }
@@ -53708,10 +53825,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="dc-shell">
           <div class="page-head" style="margin-bottom:14px">
-            <span class="eyebrow">Common Thread</span>
+            <span class="eyebrow">${practice ? "Practice · Unscored" : "Common Thread"}</span>
             <h1 style="font-size:28px">Find the four groups</h1>
           </div>
           <div class="th-lives" id="thLives"></div>
+          <p class="th-instruction" id="thHint" role="status"></p>
           <div class="th-board" id="thBoard"></div>
           <div class="th-actions" id="thActions"></div>
         </div>`;
@@ -53719,6 +53837,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     function paint() {
       const board = root.querySelector("#thBoard");
+      const last = !over && solved.length === THREAD_ROWS - 1;
+      board.classList.toggle("th-final", last);
       board.innerHTML =
         solved.map((gi) => {
           const g = groupOf(gi);
@@ -53734,17 +53854,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             : "";
           return `<div class="th-solved th-g${gi}${over ? (got ? " th-got" : " th-missed") : ""}">` +
             `<span class="th-solved-name">${esc(g.label)}${verdict}</span>` +
-            `<span class="th-solved-terms">${g.terms.map((it) => `<button type="button" class="th-term" data-k="${esc(it.key)}">${esc(it.title)}</button>`).join("")}</span></div>`;
+            `<span class="th-solved-terms">${g.terms.map((it) => `<button type="button" class="th-term" data-k="${esc(it.key)}">${esc(it.title)}</button>`).join("")}</span>` +
+            (over ? `<details class="th-note" data-group="${gi}"><summary>Explore the connection</summary><p></p></details>` : "") + "</div>";
         }).join("") +
         remaining().map((it, i) =>
-          `<button type="button" class="th-tile${sel.includes(it.key) ? " on" : ""}" data-k="${esc(it.key)}" ${over ? "disabled" : ""}>` +
+          `<button type="button" class="th-tile${sel.includes(it.key) ? " on" : ""}" aria-pressed="${sel.includes(it.key)}" data-k="${esc(it.key)}" ${over || last ? "disabled" : ""}>` +
           `<span>${esc(it.title)}</span></button>`
         ).join("");
 
       root.querySelector("#thLives").innerHTML = over
         ? ""
         : `<span class="th-lives-label">Mistakes remaining</span>` +
-          `<span class="th-dots">${Array.from({ length: THREAD_LIVES }, (_, i) => `<span class="th-dot${i < mistakes ? " gone" : ""}"></span>`).join("")}</span>`;
+          `<span class="th-dots" role="img" aria-label="${THREAD_LIVES - mistakes}">${Array.from({ length: THREAD_LIVES }, (_, i) => `<span class="th-dot${i < mistakes ? " gone" : ""}"></span>`).join("")}</span>`;
 
       const acts = root.querySelector("#thActions");
       acts.innerHTML = over
@@ -53759,49 +53880,110 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // been shown a word they may not know, and the definition is the point of playing on the glossary.
       board.querySelectorAll(".th-tile").forEach((b) => b.addEventListener("click", () => toggle(b.dataset.k)));
       board.querySelectorAll(".th-term").forEach((b) => b.addEventListener("click", () => openGlossWin(b.dataset.k, b)));
-      if (over) { root.querySelector("#th-home").addEventListener("click", () => route("home")); return; }
-      root.querySelector("#th-shuffle").addEventListener("click", () => { tiles = pick(tiles); paint(); });
-      root.querySelector("#th-clear").addEventListener("click", () => { sel = []; paint(); });
+      if (over) {
+        root.querySelector("#th-home").addEventListener("click", () => route("home"));
+        board.querySelectorAll(".th-note").forEach((note) => note.addEventListener("toggle", async () => {
+          if (!note.open) return;
+          const line = note.querySelector("p");
+          line.textContent = "Loading the glossary…";
+          await ensureData("glossExtra");
+          // Prefer the term with several plausible associations, and a sentence
+          // mentioning the group itself. Use the existing glossary wording only.
+          const g = groupOf(Number(note.dataset.group));
+          let fallback = "";
+          for (const t of g.terms.slice().sort((a, b) => b.tags.length - a.tags.length)) {
+            const d = document.createElement("div");
+            d.innerHTML = sanitizeHTML(glossText(t.key));
+            d.querySelectorAll("sup").forEach((x) => x.remove());
+            const text = d.textContent.replace(/\s+/g, " ").trim();
+            if (!text) continue;
+            const sentences = typeof Intl.Segmenter === "function" ?
+              [...new Intl.Segmenter("en", { granularity: "sentence" }).segment(text)].map((s) => s.segment) : [text];
+            fallback ||= sentences[0];
+            const match = sentences.find((s) => s.toLowerCase().includes(g.label.toLowerCase()));
+            if (match) { line.textContent = match; return; }
+          }
+          line.textContent = fallback || "Tap a term to see its glossary entry.";
+        }));
+        return;
+      }
+      if (last) {
+        root.querySelector("#thHint").textContent = "What connects the last four tiles?";
+        acts.innerHTML = '<button type="button" class="btn" id="th-last">Reveal last group</button>';
+        acts.querySelector("#th-last").addEventListener("click", () => {
+          const gi = remaining()[0].gi;
+          solved.push(gi); mine.add(gi);
+          finish(true);
+        }, { once: true });
+        return;
+      }
+      root.querySelector("#th-shuffle").addEventListener("click", () => { tiles = pick(tiles); checkpoint(); paint(); root.querySelector("#th-shuffle").focus(); });
+      root.querySelector("#th-clear").addEventListener("click", () => { sel = []; hint = ""; updateSelection(); board.querySelector(".th-tile")?.focus(); });
       root.querySelector("#th-submit").addEventListener("click", submit);
+      updateSelection(false);
+    }
+    function signature() { return JSON.stringify(sel.slice().sort()); }
+    // Keep the focused button in the document. Rebuilding the grid on every keypress
+    // previously sent a keyboard player back to the first tile.
+    function updateSelection(write = true) {
+      root.querySelectorAll(".th-tile").forEach((b) => {
+        const on = sel.includes(b.dataset.k);
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", String(on));
+        b.classList.remove("shake");
+      });
+      root.querySelectorAll(".th-dot").forEach((dot, i) => dot.classList.toggle("gone", i < mistakes));
+      root.querySelector(".th-dots").setAttribute("aria-label", String(THREAD_LIVES - mistakes));
+      const duplicate = failed.has(signature());
+      root.querySelector("#th-clear").disabled = !sel.length;
+      root.querySelector("#th-submit").disabled = sel.length !== THREAD_ROWS || duplicate;
+      root.querySelector("#thHint").textContent = hint || (duplicate ? "Already tried. Swap a tile." : "Choose four related tiles.");
+      if (write) checkpoint();
     }
     function toggle(k) {
       const i = sel.indexOf(k);
       if (i >= 0) sel.splice(i, 1);
       else if (sel.length < THREAD_ROWS) sel.push(k);
-      else return;   // four is the whole guess — silently ignoring a fifth beats clearing what they picked
-      paint();
+      else return;
+      hint = "";
+      updateSelection();
     }
     function submit() {
+      if (over || failed.has(signature())) return;
       const chosen = sel.map((k) => tiles.find((x) => x.key === k)).filter(Boolean);
       if (chosen.length !== THREAD_ROWS) return;
       const gi = chosen[0].gi;
       if (chosen.every((x) => x.gi === gi)) {
         solved.push(gi); mine.add(gi); sel = []; sfx("good");
+        hint = "";
         if (solved.length === THREAD_ROWS) return finish(true);
+        checkpoint();
         paint();
+        root.querySelector("#th-last, .th-tile:enabled")?.focus({ preventScroll: true });
         return;
       }
-      mistakes++; sfx("bad");
+      failed.add(signature());
+      mistakes = failed.size; sfx("bad");
       // "One away" — the near miss is the whole texture of a grouping puzzle, and without it a wrong guess
       // teaches nothing. Counted over the four, so it can only ever report a genuine 3-of-4.
       const counts = {};
       chosen.forEach((x) => { counts[x.gi] = (counts[x.gi] || 0) + 1; });
       const near = Object.values(counts).some((n) => n === THREAD_ROWS - 1);
-      paint();
-      const board = root.querySelector("#thBoard");
-      board.querySelectorAll(".th-tile.on").forEach((b) => b.classList.add("shake"));
-      toast(near ? "One away" : "Not a group");
-      setTimeout(() => {
-        board.querySelectorAll(".th-tile.shake").forEach((b) => b.classList.remove("shake"));
-        if (mistakes >= THREAD_LIVES) finish(false); else { sel = []; paint(); }
-      }, 620);
+      if (mistakes >= THREAD_LIVES) return finish(false);
+      hint = near ? "One away. Swap one tile." : "Not a group. Try a different combination.";
+      updateSelection();
+      root.querySelectorAll(".th-tile.on").forEach((b) => b.classList.add("shake"));
+      root.querySelector(".th-tile.on")?.focus({ preventScroll: true });
     }
     function finish(win) {
       over = true;
       // A perfect run is one with no mistakes at all — the same bar the other five games set for the gold
       // tile. `score` is groups found, which is what the tile's tagline reads back.
-      const found = solved.length;
-      markGamePlayed("thread", win && mistakes === 0, found, THREAD_ROWS); save(); checkAchievements();
+      const found = mine.size;
+      if (!review && !practice && day === gameDayStr()) {
+        checkpoint();
+        markGamePlayed("thread", win && mistakes === 0, found, THREAD_ROWS); save();
+      }
       const shareHTML = gameShareHTML("thread", found, THREAD_ROWS, "1".repeat(found) + "-".repeat(Math.max(0, THREAD_ROWS - found)),
         mistakes === 0 ? "No mistakes" : mistakes + (mistakes === 1 ? " mistake" : " mistakes"));
       if (!win) puzzle.forEach((_, gi) => { if (!solved.includes(gi)) solved.push(gi); });   // show the answer
@@ -53819,7 +54001,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the marks on the bands are what say which is which, so the line points at them rather than repeating them
       p.textContent = msg + (win ? "" : " The ones you missed are greyed out.") + " Tap a term to read it.";
       shell.insertBefore(p, root.querySelector("#thBoard"));
-      p.insertAdjacentHTML("afterend", shareHTML);
+      if (!practice) p.insertAdjacentHTML("afterend", shareHTML);
+      if (!practice && !review && day === gameDayStr()) dailyAchievements(shell);
+      const acts = root.querySelector("#thActions");
+      acts.classList.add("daily-links");
+      if (GAME_DAY) return;
+      acts.insertAdjacentHTML("afterbegin", dailyNextHTML() + (practice ? '<button class="btn ghost" id="th-done">Back to results</button>' :
+        '<button class="btn ghost" id="th-retry">Practise board</button>'));
+      acts.querySelector("#th-done")?.addEventListener("click", () => PAGES.thread(root, { review: true }));
+      acts.querySelector("#th-retry")?.addEventListener("click", () => {
+        practice = true;
+        over = false; hint = ""; sel = []; mistakes = 0;
+        solved.length = 0; mine.clear(); failed.clear();
+        tiles = pick(tiles);
+        renderAll();
+        root.querySelector(".th-tile").focus();
+      });
     }
   };
 
@@ -55205,14 +55402,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <p class="cred-foot">Generated ${when(C.generated)} from ${C.filesRead || 0} data files. The rest of Folio’s credits — the texts, the fonts, the schedulers — are on the <a href="#mission">About page</a>.</p>
       </div>`;
   };
-  PAGES.findit = function (root) {
-    if (gameLockedToday(root, "findit")) return;
+  PAGES.findit = function (root, params) {
+    if (dailyLocked(root, "findit", params)) return;
     PAGES.findit2(root);
   };
   /* HOW FAR? (2026-10-30, on request): five pairs of places joined by a straight line on the globe; a guess within 10 % of the distance wins the round. The game is
      `howFar` in atlas/atlas-windows.js (it plays on the card windows' engine, as Find it does); docs/minigames.md "How far?" has the rules. */
-  PAGES.howfar = function (root) {
-    if (gameLockedToday(root, "howfar")) return;
+  PAGES.howfar = function (root, params) {
+    if (dailyLocked(root, "howfar", params)) return;
     root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five distances</strong></div>';
     ensureData("atlas2embed").then((ok) => {
       if (!root.isConnected) return;
@@ -55243,14 +55440,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const a = (p / 100) * Math.PI * 2, x = C + R * Math.sin(a), y = C - R * Math.cos(a);
     return "M" + C + " " + C + "L" + C + " " + (C - R) + "A" + R + " " + R + " 0 " + (p > 50 ? 1 : 0) + " 1 " + x.toFixed(2) + " " + y.toFixed(2) + "Z";
   }
-  PAGES.pie = function (root) {
+  // Shuffle once per cycle in separate blocks. A question can move at most
+  // width - 1 places earlier between cycles, leaving 40 draws (eight days)
+  // between appearances, even when today's five straddle the join.
+  function dailyPieIndices(size) {
+    const day = Date.parse(gameDayStr() + "T00:00:00Z") / 86400000;
+    const ring = seededShuffle(Array.from({ length: size }, (_, i) => i), mulberry32(hashStr("pie-ring")));
+    const width = Math.max(1, Math.min(Math.ceil(size / 2), size - 8 * PIE_ROUNDS + 1));
+    const picks = [];
+    for (let k = day * PIE_ROUNDS; picks.length < PIE_ROUNDS;) {
+      const cycle = Math.floor(k / size), offset = k - cycle * size;
+      const start = Math.floor(offset / width) * width;
+      const block = seededShuffle(ring.slice(start, start + width), mulberry32(hashStr("pie-" + cycle + "-" + start)));
+      const part = block.slice(offset - start, offset - start + PIE_ROUNDS - picks.length);
+      picks.push(...part);
+      k += part.length;
+    }
+    return dayPick("pie", picks, PIE_ROUNDS);
+  }
+  PAGES.pie = function (root, params) {
     detachKeys();
-    if (gameLockedToday(root, "pie")) return;
+    if (dailyLocked(root, "pie", params)) return;
     if (!dataReady("pie")) {
       root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five questions</strong></div>';
       ensureData("pie").then((ok) => {
         if (!root.isConnected || !gameRouteIs("pie")) return;
-        if (ok) { PAGES.pie(root); return; }
+        if (ok) { PAGES.pie(root, params); return; }
         root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>What share? could not be set up</strong><span class="dl-note">Its questions did not load. Check your connection and try again.</span><button class="btn" type="button" id="pieReload">Reload</button></div>';
         const b = root.querySelector("#pieReload"); if (b) b.addEventListener("click", () => location.reload());
       });
@@ -55258,12 +55473,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     const POOL = piePool();
     if (POOL.length < PIE_ROUNDS) { root.innerHTML = emptyPlacard("Coming soon", ICON.pie, "Not enough questions to play yet.", () => route("home"), "Back home"); return; }
-    const picks = dayPick("pie", POOL.map((_, i) => i), PIE_ROUNDS).map((i) => POOL[i]);
-    const results = gameProgress("pie") || [];   // a round answered stays answered: a run left half way resumes at the next round
-    const guesses = [];                          // this visit's guesses, for the summary (a resumed round's guess is not kept)
+    const day = gameDayStr(), saved = dailyRun("pie");
+    const reviewing = !GAME_DAY && gamePlayedToday("pie");
+    const results = reviewing ? saved.results.slice() : gameProgress("pie") || [];
+    // Preserve the five prompts across edits and the previous version's mid-game saves.
+    const questionId = (it) => hashStr(JSON.stringify([it.q, it.a]));
+    const poolById = new Map(POOL.map((it) => [questionId(it), it]));
+    const indices = results.length && !saved ? dayPick("pie", POOL.map((_, i) => i), PIE_ROUNDS) : dailyPieIndices(POOL.length);
+    const picks = indices.map((i, k) => saved?.questions ? poolById.get(saved.questions[k]) : POOL[i]);
+    // Never pair an old guess with a different prompt if a question was withdrawn.
+    const spares = POOL.filter((it) => !picks.includes(it));
+    for (let k = results.length; k < picks.length; k++) if (!picks[k]) picks[k] = spares.shift();
+    const questions = picks.map((it) => it ? questionId(it) : null);
+    const prompt = (it) => it.q.replace(/\b([wW])hat percentage of\b/, "$1hat share of");
+    const guesses = saved ? saved.guesses.slice() : [];
+    let practice = false;
     let r = Math.min(results.length, PIE_ROUNDS), val = 50, answered = false;
     const C = 100, R = 90;
-    root._pieApi = { answers: () => picks.map((x) => x.a) };   // for .claude/test-pie.js: the day's answers, which the page never shows before a guess
+    root._pieApi = { answers: () => picks.map((x) => x?.a) };   // for .claude/test-pie.js: the day's answers, which the page never shows before a guess
     if (r >= PIE_ROUNDS) return finish();
     renderRound();
 
@@ -55275,13 +55502,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="dc-shell pie-game">
           <div class="page-head" style="margin-bottom:14px">
-            <span class="eyebrow">What share?</span>
+            <span class="eyebrow">${practice ? "Practice · Unscored" : "What share?"}</span>
             <h1 style="font-size:28px">Round ${r + 1} <span style="color:var(--ink-faint)">/ ${PIE_ROUNDS}</span></h1>
           </div>
-          ${pips()}
+          ${practice ? "" : pips()}
           <div class="dc-q">
             <div class="dc-meta"><span>${esc(it.cat || "")}</span><span>Within ${PIE_MARGIN} points to win</span></div>
-            <p class="qtext" style="font-size:21px">${esc(it.q)}</p>
+            <p class="qtext" style="font-size:21px">${esc(prompt(it))}</p>
             <div class="pie-wrap">
               <svg class="pie-chart" id="pieChart" viewBox="0 0 200 200" role="slider" tabindex="0" aria-label="Your answer, in per cent" aria-valuemin="0" aria-valuemax="100">
                 <circle class="pie-base" cx="${C}" cy="${C}" r="${R}"/>
@@ -55313,7 +55540,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const a = (val / 100) * Math.PI * 2, x = C + R * Math.sin(a), y = C - R * Math.cos(a);
       const edge = root.querySelector("#pieEdge"); edge.setAttribute("x2", x.toFixed(2)); edge.setAttribute("y2", y.toFixed(2));
       const knob = root.querySelector("#pieKnob"); knob.setAttribute("cx", x.toFixed(2)); knob.setAttribute("cy", y.toFixed(2));
-      root.querySelector("#pieRead").textContent = val + "%";
+      root.querySelector("#pieRead").textContent = answered ? picks[r].a + "%" : val + "%";
       svg.setAttribute("aria-valuenow", String(val));
       svg.setAttribute("aria-valuetext", val + " per cent");
       svg.classList.toggle("locked", answered);
@@ -55368,43 +55595,64 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (answered) return;
       answered = true;
       const it = picks[r], off = Math.abs(val - it.a), ok = off <= PIE_MARGIN;
-      results[r] = ok; guesses[r] = val;
+      if (!practice) {
+        results[r] = ok; guesses[r] = val;
+        if (day === gameDayStr()) setGameProgress("pie", results, { questions, results: results.slice(), guesses: guesses.slice() });
+      }
       sfx(ok ? "good" : "bad");
-      setGameProgress("pie", results.slice(0, r + 1));
       paint();
       root.querySelector("#pieAnswer").setAttribute("d", pieSlicePath(it.a, C, R));
       root.querySelector("#pieChart").classList.add(ok ? "ok" : "no");
-      root.querySelector("#pieHint").innerHTML = `<span class="pie-key pie-key-you"></span>Your slice <span class="pie-key pie-key-ans"></span>The answer`;
+      const wrap = root.querySelector(".pie-wrap");
+      wrap.classList.add("answered");
+      root.querySelector("#pieRead").removeAttribute("aria-hidden");
+      root.querySelector("#pieHint").innerHTML = `<span class="pie-key pie-key-ans"></span>Answer <span class="pie-key pie-key-you"></span>Your guess <span class="pie-guess ${ok ? "ok" : "no"}">${val}%</span>`;
+      if (wrap.getBoundingClientRect().bottom > window.innerHeight - 80) wrap.scrollIntoView({ block: "center" });
       root.querySelector("#pieActions").innerHTML = "";
       const rev = root.querySelector("#pieReveal"); rev.hidden = false;
       rev.innerHTML = `
-        <div class="tf-verdict ${ok ? "ok" : "no"}">${ok ? "Within the margin" : "Not quite"} — it's <b>${it.a}%</b>. You said <span class="pie-guess ${ok ? "ok" : "no"}">${val}%</span>${off ? ", " + off + " point" + (off === 1 ? "" : "s") + " " + (val > it.a ? "over" : "under") : ", exactly"}.</div>
+        <div class="tf-verdict ${ok ? "ok" : "no"}" role="status">${!off ? "Exact hit!" : ok ? "Within the margin" : "Not quite"}${off ? " · " + off + " point" + (off === 1 ? "" : "s") + " " + (val > it.a ? "over" : "under") : ""}<span class="vh">. Answer ${it.a}%. Your guess ${val}%.</span></div>
         <p class="tf-why">${tfWhyHTML(it)}</p>
         ${sourcesHTML(it.src, { shut: true })}
-        <button class="btn" id="pieNextRound" type="button">${r + 1 < PIE_ROUNDS ? "Next question" : "See results"}</button>`;
+        <button class="btn" id="pieNextRound" type="button">${practice ? "Back to results" : r + 1 < PIE_ROUNDS ? "Next question" : "See results"}</button>`;
       tfWireWhy(rev);
-      rev.querySelector("#pieNextRound").addEventListener("click", () => { r++; if (r < PIE_ROUNDS) renderRound(); else finish(); });
+      rev.querySelector("#pieNextRound").addEventListener("click", () => {
+        if (practice || ++r >= PIE_ROUNDS) finish();
+        else renderRound();
+        root.querySelector(".pie-game").scrollIntoView({ block: "start" });
+      });
     }
     function finish() {
       const score = results.filter(Boolean).length;
-      markGamePlayed("pie", score === PIE_ROUNDS, score, PIE_ROUNDS);
-      setGameProgress("pie", null);
-      save(); checkAchievements();
+      if (!practice && !reviewing && day === gameDayStr()) {
+        markGamePlayed("pie", score === PIE_ROUNDS, score, PIE_ROUNDS);
+        setGameProgress("pie", null);
+      }
+      const errors = picks.flatMap((it, i) => it && Number.isFinite(guesses[i]) ? [Math.abs(it.a - guesses[i])] : []);
+      const average = errors.length ? (errors.reduce((a, b) => a + b, 0) / errors.length).toFixed(1) : "";
       const msg = score === 5 ? "Five out of five — a sharp eye for proportion." : score >= 4 ? "Excellent — nearly every slice right." : score >= 3 ? "Solid — most of your slices were close." : score >= 2 ? "Some of those shares are surprising." : "The world’s proportions are full of surprises.";
       root.innerHTML = `
         <div class="dc-shell pie-game">
           <div class="page-head"><span class="eyebrow">What share?</span><h1>You scored ${score} <span style="color:var(--ink-faint)">/ ${PIE_ROUNDS}</span></h1></div>
           <p style="color:var(--ink-soft); margin:-4px 0 18px; font-family:var(--serif)">${msg}</p>
-          <div class="tf-summary">${picks.map((it, k) => `
+          ${average ? `<p class="daily-stat">Average error <b>${average} percentage points</b> · ${errors.filter((e) => !e).length} exact</p>` : ""}
+          <div class="tf-summary">${picks.map((it, k) => !it ? '<p class="tf-sum-q">This question is no longer available.</p>' : `
             <div class="tf-sum-row">
               <span class="tf-sum-mark ${results[k] ? "ok" : "no"}">${results[k] ? "✓" : "✗"}</span>
-              <div><p class="tf-sum-q">${esc(it.q)}</p><p class="tf-sum-a"><b>${it.a}%</b>${typeof guesses[k] === "number" ? ` (you said <span class="pie-guess ${results[k] ? "ok" : "no"}">${guesses[k]}%</span>)` : ""}. ${tfWhyHTML(it)}</p>${sourcesHTML(it.src, { compact: true })}</div>
+              <div><p class="tf-sum-q">${esc(prompt(it))}</p><p class="tf-sum-a"><b>${it.a}%</b>${typeof guesses[k] === "number" ? ` (you said <span class="pie-guess ${results[k] ? "ok" : "no"}">${guesses[k]}%</span>)` : ""}. ${tfWhyHTML(it)}</p>${sourcesHTML(it.src, { compact: true })}${results[k] ? "" : `<button class="btn ghost" type="button" data-pie-retry="${k}">Practise this question</button>`}</div>
             </div>`).join("")}</div>
           ${gameShareHTML("pie", score, PIE_ROUNDS, results.slice(0, PIE_ROUNDS).map((x) => (x ? "1" : "0")).join(""))}
           <p class="tf-tomorrow">${gameNextLine("Five fresh questions arrive tomorrow.")}</p>
-          <div class="tf-actions"><button class="btn ghost" id="pie-home" type="button">Home</button></div>
+          <div class="tf-actions daily-links">${dailyNextHTML()}<button class="btn ghost" id="pie-home" type="button">Home</button></div>
         </div>`;
       tfWireWhy(root.querySelector(".tf-summary"));
+      root.querySelectorAll("[data-pie-retry]").forEach((btn) => btn.addEventListener("click", () => {
+        practice = true;
+        r = Number(btn.dataset.pieRetry);
+        renderRound();
+        root.querySelector(".pie-game").scrollIntoView({ block: "start" });
+      }));
+      if (!practice && !reviewing && day === gameDayStr()) dailyAchievements(root.querySelector(".pie-game"));
       root.querySelector("#pie-home").addEventListener("click", () => route("home"));
     }
   };

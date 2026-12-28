@@ -65,7 +65,7 @@ function serve() {
     for (let i = 0; i < v % 10; i++) await page.keyboard.press("ArrowRight");
   }
   const reveal = (page) => page.evaluate(() => {
-    const rv = document.querySelector("#pieReveal"), g = rv && rv.querySelector(".pie-guess"), cs = getComputedStyle(document.body);
+    const rv = document.querySelector("#pieReveal"), g = document.querySelector("#pieHint .pie-guess"), cs = getComputedStyle(document.body);
     return rv && !rv.hidden ? { verdict: rv.querySelector(".tf-verdict").textContent, cls: g && g.className, col: g && getComputedStyle(g).color, good: cs.getPropertyValue("--good").trim(), zh: cs.getPropertyValue("--zh").trim(),
       why: (rv.querySelector(".tf-why") || {}).textContent || "", srcs: rv.querySelectorAll(".src-item").length, next: (rv.querySelector("#pieNextRound") || {}).textContent } : null;
   });
@@ -79,6 +79,27 @@ function serve() {
     check("[pool] at least five questions", POOL.length >= 5, POOL.length + " questions");
 
     // ---- 1. the deal ----
+    // Exercise the shipped draw, including joins that fall in the middle of a day.
+    const src = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
+    const part = (from, to) => src.slice(src.indexOf(from), src.indexOf(to, src.indexOf(from)));
+    const draw = new Function("day", "size",
+      'const gameDayStr = () => day;\n' +
+      part("function dayPick(", "  /*") + part("function hashStr(", "function dailyChronoSet(") +
+      part("const PIE_ROUNDS =", "function piePool(") + part("function dailyPieIndices(", "PAGES.pie =") +
+      'return dailyPieIndices(size);');
+    for (const n of [40, 119, 120]) {
+      const week = [];
+      let ok = true;
+      for (let k = 0; k < 365; k++) {
+        const day = new Date(Date.UTC(2026, 0, k + 1)).toISOString().slice(0, 10);
+        const picks = draw(day, n);
+        if (picks.length !== 5 || new Set(picks).size !== 5 || picks.some((i) => i < 0 || i >= n || week.includes(i))
+            || picks.join() !== draw(day, n).join()) ok = false;
+        week.push(...picks);
+        if (week.length > 35) week.splice(0, 5);
+      }
+      check("[deal] same draws with no repeats in the previous seven days over a year, pool of " + n, ok);
+    }
     const [ctx, page] = await open();
     await page.goto(base + "#pie", { waitUntil: "load" });
     await ready(page);
@@ -109,7 +130,7 @@ function serve() {
     check("[keys] Home, Page Up and arrows set the slice", r0.val === edge(ans[0], 10) + "%" && r0.aria === String(edge(ans[0], 10)), r0.val);
     await page.click("#pieLock");
     let rv = await reveal(page);
-    check("[judge] 10 points off is inside the margin", !!rv && /^Within the margin/.test(rv.verdict) && rv.verdict.indexOf(ans[0] + "%") >= 0, rv && rv.verdict);
+    check("[judge] 10 points off is inside the margin", !!rv && /^Within the margin/.test(rv.verdict) && (await read(page)).val === ans[0] + "%", rv && rv.verdict);
     check("[reveal] the guess is green on a win (--good)", !!rv && rv.cls === "pie-guess ok" && rv.col === hex(rv.good), rv && rv.col);
     check("[reveal] an explanation and at least two sources", !!rv && rv.why.length > 40 && rv.srcs >= 2, rv && rv.srcs + " sources");
     check("[reveal] the slice is locked", await page.evaluate(() => document.querySelector("#pieChart").classList.contains("locked") && !document.querySelector("#pieLock")));
@@ -145,17 +166,47 @@ function serve() {
     await page.reload({ waitUntil: "load" }); await page.waitForTimeout(900);
     const locked = await page.evaluate(() => document.body.innerText);
     check("[end] one play a day: the placard", /Played today/.test(locked) && /What share\?/.test(locked));
+    await page.click(".daily-review");
+    await page.waitForSelector("[data-pie-retry]");
+    check("[review] includes guesses before the reload", /4.2 percentage points/.test(await page.textContent(".daily-stat")) && await page.locator(".tf-summary .pie-guess").count() === 5);
+    await page.click("[data-pie-retry]");
+    await setKeys(page, ans[1]);
+    await page.click("#pieLock");
+    check("[practice] exact hit", /Exact hit/.test((await reveal(page)).verdict));
+    await page.click("#pieNextRound");
+    const after = await page.evaluate(() => JSON.parse(localStorage.folio_v1));
+    check("[practice] unchanged daily record", after.gameLog.pie.plays === 1 && JSON.stringify(after.games.pie) === JSON.stringify(g.pie));
     await ctx.close();
 
     // ---- 5. the home tile, and the phone ----
     const [c3, p3] = await open({ width: 390, height: 844 });
     await p3.goto(base, { waitUntil: "load" }); await p3.waitForTimeout(1400);
+    await p3.click("#welcome-games");
+    await p3.waitForSelector("#g-pie");
     const tile = await p3.evaluate(() => { const t = document.getElementById("g-pie"); return t ? (t.querySelector(".gt-title") || {}).textContent : null; });
     check("[home] a What share? tile", tile === "What share?", String(tile));
     await p3.goto(base + "#pie", { waitUntil: "load" }); await p3.reload({ waitUntil: "load" });
     await ready(p3);
     const lay = await p3.evaluate(() => { const c = document.querySelector("#pieChart").getBoundingClientRect(); return { docW: document.documentElement.scrollWidth, winW: innerWidth, w: Math.round(c.width) }; });
     check("[phone] the pie fits, no horizontal scroll", lay.docW <= lay.winW && lay.w >= 200, JSON.stringify(lay));
+    await p3.setViewportSize({ width: 375, height: 667 });
+    const short = await p3.evaluate(async () => {
+      await document.fonts.ready;
+      const prompt = document.querySelector(".qtext"), before = prompt.textContent;
+      prompt.textContent = window.PIE_QUESTIONS.map((it) => it.q).sort((a, b) => b.length - a.length)[0];
+      const y = document.querySelector("#pieLock").getBoundingClientRect().bottom;
+      prompt.textContent = before;
+      return y;
+    });
+    check("[phone] lock in fits above navigation on a short screen with the longest prompt", short <= 667 - 58, short);
+    await p3.setViewportSize({ width: 390, height: 844 });
+    const pct = (await answers(p3))[0];
+    await setKeys(p3, edge(pct, 11));
+    await p3.click("#pieLock");
+    const mobile = await p3.evaluate(() => ({
+      read: document.querySelector("#pieRead").textContent, y: document.querySelector("#pieHint").getBoundingClientRect().bottom
+    }));
+    check("[phone] the answer replaces the guess above navigation", mobile.read === pct + "%" && mobile.y < 844 - 58, JSON.stringify(mobile));
     await shot(p3, "pie-phone-round");
     await c3.close();
 
