@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2351", released: "2026-12-28T02:34Z" };
+window.FOLIO_VERSION = { v: "1.2352", released: "2026-12-28T02:40Z" };
 
 window.CHANGELOG = [
   {
@@ -43,11 +43,12 @@ window.CHANGELOG = [
     t: "Glossary dates, daily games and a brighter chest reveal",
     items: [
       "The <b>World History</b> daily study banner now shows a golden hourglass in a library at sunset.",
-      "Choose <b>Display on profile</b> to showcase up to four artefacts in a single row above your six account statistics.",
+      "The <b>Profile showcase</b> above your six account statistics now fills in all four pinned pictures even if you open Account before the artwork loads.",
+      "The daily quote on Home now changes every 20 seconds.",
       "The + and − buttons are back on phones so you can zoom in and out of <b>Atlas</b> windows with a tap.",
       "In night mode, <b>Find it</b> and <b>How far?</b> use lighter grey land so coastlines stand out against the ocean.",
       "The <b>What share?</b> title is white again, and the chest above the tiles unlocks when you finish all four daily games.",
-      "History, Geography and Science cards now default to multiple choice, with <b>Write</b> available by holding a collection or deck on Home.",
+      "History, Geography, Science and Philosophy cards now default to multiple choice, with <b>Write</b> available by holding a collection or deck on Home.",
       "Multiple-choice answers now use plain buttons without letter labels, and you can still press A to D to answer.",
       "Revised 14 <b>Glossary</b> entries with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
       "Refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",

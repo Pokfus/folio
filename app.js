@@ -8916,7 +8916,7 @@
   // sectionOf defaults to History, so never ask it about a language, a group or the review.
   function deckAnswerMode(id) {
     const root = rootCollectionOf(NODE_BY_ID[id]);
-    if (!root || !["History", "Geography", "Science"].includes(sectionOf(root.id))) return null;
+    if (!root || !["History", "Geography", "Science", "Philosophy"].includes(sectionOf(root.id))) return null;
     return deckOpt(id, "answerMode")?.value === "write" ? "write" : "choice";
   }
   /* ANSWER BEFORE REVEALING (Sep 2026) — a POLICY, so it cascades from a collection to its subdecks and
@@ -31354,8 +31354,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (own ? "Everything you have collected" : "Everything this scholar has collected") +
         " — " + n + " artefact" + (n === 1 ? "" : "s") + '">See Reliquary</button>'
       : "") + "</div>";
-    return head + '<div class="showcase">' + cells + '</div>' +
-      (own ? '<p class="ar-note">Pin an artefact from your Reliquary — up to ' + SHOWCASE_MAX + ', shown to anyone who visits your profile.</p>' : "");
+    return head + '<div class="showcase">' + cells + '</div>';
   }
   /* THE WAITING-CHESTS BANNER, at the very top of the account page (Aug 2026, on request, with the chest
      overlay's own "Save for later"). The two halves are one feature: a chest may now be put by, so there
@@ -31666,6 +31665,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function wireReliquary(host, prog, own) {
     if (!host) return;
     const p = prog || S, mine = own === undefined ? true : !!own;
+    // Phones skip idle preloading. Fill only the still-visible tiles on either profile
+    // when the artwork arrives, keeping the buttons, focus and open tab intact.
+    const placeholders = host.querySelectorAll(".showcase [data-artefact] .ar-noimg");
+    if (placeholders.length && !dataReady("artefactExtra")) {
+      ensureData("artefactExtra").then((loaded) => {
+        if (!loaded) return;
+        for (const slot of placeholders) {
+          if (!slot.isConnected) continue;
+          const item = ARTEFACT_BY_ID[slot.closest("[data-artefact]").dataset.artefact];
+          if (item) slot.outerHTML = artefactArtHTML(item);
+        }
+      });
+    }
     host.querySelectorAll("[data-artefact]").forEach((b) => b.addEventListener("click", () => openArtefactWin(b.dataset.artefact)));
     const open = host.querySelector("#arOpen");
     if (open) open.addEventListener("click", () => openChestPop());
@@ -32746,13 +32758,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       cap + "</figure>";
   }
   const DQ_FADE = 170, DQ_DOUBLE_TAP = 300;
-  const DQ_PERIOD = 60000;              // ms a quote stays; keep in step with --dq-period (the dash's run) in styles.css
+  const DQ_PERIOD = 20000;              // milliseconds for both the timer and the countdown dash
   let _dqTimer = null;    // the one auto-advance timer
   function wireDailyQuote(root) {
     const fig = root.querySelector(".daily-quote");
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
-    /* THE QUOTE MOVES ON EVERY MINUTE, and the gold dash before the author's name is the countdown: it
+    fig.style.setProperty("--dq-period", DQ_PERIOD + "ms");
+    /* The gold dash before the author's name counts down to the next quote. It
        shrinks from its left edge to its right (CSS, `dq-dash`) and when it is gone the next quote of the
        running order takes the place. The timer, not the animation, decides — a reader with animations off
        gets the same pace and a dash that stays whole. The advance is held back (and the dash restarted) while
@@ -58471,7 +58484,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
             ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
-            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography or Science collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
+            ${step(3, "Try to remember", "Think of the answer before you look at the choices. To write it yourself, press and hold a History, Geography, Science or Philosophy collection or deck on Home and switch <b>Answer mode</b> to <b>Write</b>.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}
             ${step(5, "Come back tomorrow", "Cards you know well wait for weeks. Cards you miss return within minutes. A few minutes a day is all it takes.")}
           </ol>
