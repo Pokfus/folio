@@ -216,8 +216,6 @@ const srv = http.createServer((rq, rs) => {
   const freshPage = async () => {
     if (page) await page.close();
     page = await b.newPage({ viewport: { width: 900, height: 1000 } });
-    // These checks include the authored surrounding places. Card-only filtering is covered in test-atlas-scope.
-    await page.addInitScript(() => localStorage.setItem("folio.atlasWinScope", "col"));
     page.on("pageerror", (e) => errs.push(e.message));
   };
   await freshPage();

@@ -2352,7 +2352,9 @@
     if (w.kind === "capital" && GLOSS_NOT_CAPITAL.has(key)) w = Object.assign({}, w, { kind: "city" });
     const said = (w.face ? name + " shaded on an interactive globe" + (w.year ? ", at its greatest extent in " + yearLabel(w.year) : "") : name + " marked on an interactive globe") + ". Drag to turn it; pinch or scroll to zoom; the arrow keys turn it and + and − zoom.";
     const kind = w.face ? "region" : GLOSS_POINT_KINDS.indexOf(w.kind) >= 0 ? "point" : "region";   // "region": no dot, the name centred on the point — a face carries its own shading
-    return '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
+    const caption = w.face ? (w.year ? "The highlighted area shows the extent of " + name + " in " + yearLabel(w.year) + "." : "The shading outlines " + name + ".")
+      : w.kind === "capital" ? "The square marks " + name + ", a national capital." : "The map shows the location of " + name + ".";
+    return mapCaptionHTML(caption) + '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
       (w.face ? ' data-map-face="' + esc(w.face) + '" data-map-facekind="' + esc(w.kind) + '"' : "") + (w.year ? ' data-map-year="' + w.year + '"' : "") + (w.zoom ? ' data-map-zoom="' + w.zoom + '"' : "") + (w.box ? ' data-map-box="' + w.box.join(",") + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' + GLOSS_ZOOM_HTML + "</div>" +
       // the year whose borders are drawn, under every window that shades a state (2026-11-13, on request)
@@ -47894,7 +47896,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : spec.dot
       ? "An interactive globe with one " + what + " shaded and a dot marking a " + dotWhat + " in it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + dotWhat + " is it?"
       : "An interactive globe with one " + what + " shaded. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?";
-    return '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
+    const clue = spec.def.past ? "The shading shows the state at its greatest extent."
+      : spec.dot ? "The marker shows the " + dotWhat + " to identify. The shading shows its " + what + "."
+      : "The shading outlines the " + what + " to identify.";
+    return mapCaptionHTML(clue) + '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
       (spec.dot ? ' data-map-dot="' + esc(spec.dot) + '"' : "") +
       (spec.zoom ? ' data-map-zoom="' + spec.zoom + '"' : "") +
       // the card, so its window can draw the collection's studied places (locatorSiblings) — NOT `data-map-card`, which makes a window a locator
@@ -49754,13 +49759,76 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const l = cardLocator(c);
     return l && l.ask && !cardWar(c) && !cardMembers(c) ? l : null;
   }
+  // Captions live outside the canvas so they survive a slow or unavailable map. On a
+  // question the caption describes the clue without naming the answer.
+  function mapCaptionHTML(text) {
+    return '<div class="mc-caption">' + esc(text) + '</div>';
+  }
+
+  // An authored note can explain a whole set of sites together. Otherwise use the
+  // places' roles and the card's own facts. Never assume a person's first pin is
+  // their birthplace, or that a find spot is where an object was made.
+  function locatorCaptionHTML(c, l, m) {
+    if (!l) {
+      if (m && m.atName) return mapCaptionHTML(m.atName + (m.label ? " marks a seat of government." : " marks the organisation’s headquarters."));
+      return "";   // The existing group or war key explains the shading.
+    }
+    const swatch = l.area ? cardWarSwatch(TINT_SEL) : "";
+    const body = l.note ? sanitizeHTML(l.note) : locatorFacts(c, l);
+    return '<div class="mc-caption loc-key">' + swatch + body + '</div>';
+  }
+
+  function locatorFacts(c, l) {
+    const subject = stripHtml(c.answerText || c.answer);
+    const kind = (c.tags || [])[0];
+    const roles = { birth: "birthplace", death: "place of death", capital: "capital", site: "site" };
+    const rows = dateLineRows(c);
+    const words = (s) => " " + searchNorm(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+    const marked = (name, why) => "<b>" + esc(name) + "</b> (" + esc(why) + ")";
+    const describe = (p) => {
+      if (p.role) return marked(p.name, roles[p.role]);
+      if (p !== l && p.label) return marked(p.name, "surrounding region");
+      if (p.peak) return marked(p.name, "nearby summit");
+      if (p.kind === "battle" || (p === l && kind === "battle")) return marked(p.name, "battle site");
+      if (p.kind === "region" && p.area) return marked(p.name, "approximate extent");
+      if (p.kind === "wall") return marked(p.name, "course of the wall");
+      if (p.kind === "river") return marked(p.name, "river course");
+      if (p.kind === "range") return marked(p.name, "mountain range");
+      if (p.kind === "route") return marked(p.name, "route");
+
+      // Keep qualifications such as “near”, alternative birthplaces and disputed
+      // dates intact. Never use a partial word (Ur in Uruk) as evidence.
+      const name = words(p.name);
+      const matches = (text) => words(text).includes(name);
+      const row = name !== words(subject) && rows.find((r) => matches(r.value));
+      if (row) {
+        const role = roles[row.label.toLowerCase()];
+        if (role && role !== "site" && !/\b(near|or|possibly|probably|unknown|uncertain|disputed|perhaps)\b|\?/i.test(row.value)) return marked(p.name, role);
+        return "<b>" + esc(row.label) + "</b> — " + esc(row.value);
+      }
+      // A brief sentence can explain a connection that has no structured role.
+      const prose = String(c.abstract || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/\s+/g, " ");
+      const line = prose.split(/(?<=[.!?])\s+(?=\p{Lu})/u).find((s) =>
+        s.length <= 180 && /[.!?]$/.test(s) && matches(s));
+      if (line) return esc(line);
+      if (p.within) return marked(p.name, "in " + p.within);
+      if (name === words(subject)) return "The map shows the location of <b>" + esc(p.name) + "</b>.";
+      if (kind === "fossil" || kind === "hominin") return marked(p.name, "find site");
+      if (kind === "city" || kind === "building" || kind === "monument") return marked(p.name, "site of " + subject);
+      if (kind === "war") return marked(p.name, "theatre of fighting");
+      return marked(p.name, "setting for " + subject);
+    };
+    return [l, ...l.also].filter((p) => p.name).map(describe).join(" · ");
+  }
+
   const LOC_ASK_WHAT = { river: "river", range: "mountain range" };
   function cardLocatorHTML(c, front) {
     if (!front && cardLocatorFront(c)) return "";   // its window is the question (cardFrontHTML)
     if (front) {
       const lf = cardLocatorFront(c); if (!lf) return "";
       const what = LOC_ASK_WHAT[lf.kind] || "place";
-      return cardLocatorWindowHTML(c, lf, null, null, "map-front",
+      return mapCaptionHTML("The highlighted " + what + " is the one to identify.") +
+        cardLocatorWindowHTML(c, lf, null, null, "map-front",
         "An interactive globe with one " + what + " marked on it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?", false);
     }
     /* `members.overWar` (2026-11-26, on request, gr-521: "Remove the atlas map, I dislike the way it looks. Then rebuild it in our
@@ -49790,7 +49858,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
       cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) + (!w && !m && l && l.modern ? '<div class="war-key members-key"><span class="wk-side wk-note wk-borders"><span class="wk-role">Present-day borders</span></span></div>' : "") +
-      (!w && !m && l && l.note ? '<div class="war-key members-key loc-key"><span class="wk-side wk-sel">' + (l.area ? cardWarSwatch(TINT_SEL) : "") + '<span class="wk-role">' + sanitizeHTML(l.note) + "</span></span></div>" : "") +   // a shaded locator's line opens on the gold swatch the other legends use (2026-12-12, on request)
+      locatorCaptionHTML(c, l, m) +
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
   }
@@ -52216,7 +52284,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        IT IS REMOVED RATHER THAN HIDDEN, and that is the point of doing it here rather than in the
        stylesheet: `display:none` would still have built the canvas and started the globe. It runs BEFORE
        `mountCardMaps`, which is what would start it. */
-    if (opts.noLocator) inner.querySelectorAll(".card-loc").forEach((el) => { el.querySelectorAll(".war-key").forEach((k) => el.parentNode.insertBefore(k, el)); el.remove(); });   // the legend (above the window since 2026-11-18) is kept
+    if (opts.noLocator) inner.querySelectorAll(".card-loc").forEach((el) => { el.querySelectorAll(".war-key, .loc-key").forEach((k) => el.parentNode.insertBefore(k, el)); el.remove(); });   // the legend (above the window since 2026-11-18) is kept
     // a locator's globe, already naming its place: the answer is on screen, so there is nothing to hold back
     mountCardMaps(inner); cardMapReveal(inner); mountCardTimelines(inner);
   }

@@ -402,10 +402,14 @@ all history/science/philosophy collections".
   Since 2026-12-13 it is **Card | Collection** (on request: "Card should only show the location or locations of that specific card … the all option
   is removed"): "Card" draws the card's own place(s) and no sibling (`sibFor` returns no dots, the card's own river terms kept); "Collection" is
   `locatorSiblings` as before. The old "All" (`locatorSiblingsAll`, every History, Science and Philosophy collection) is deleted.
-  Card also filters the locator’s pins and extra labels against the visible card text, including the legend, captions, tables and glossary aliases. Collection keeps the surrounding places and the collection’s home square. Map questions and war windows keep their own marks.
+  Both settings draw all the card’s own places, including `locator.also` marks and labels, whether or not the background names them.
+  Collection adds studied places and the collection’s home square. Its extra caption explains these additions while Collection is selected.
   **Card is the first-use default**. The switch saves the last choice in `folio.atlasWinScope` on this device.
   Only `col` opens on Collection. An absent, invalid or unreadable value opens on Card. Its box is ground no name may cover.
   `test-atlas-scope.js` guards it, and a person's role'd `also` places (`docs/map-cards.md`).
+- **Captions above the map** (`.mc-caption` in `app.js`). A locator uses its authored `note` or the places’ roles and the card’s facts.
+  The war and members keys explain the shading. A locator on the same card keeps its own caption below the key.
+  A question describes the marks without naming the answer. Glossary windows identify the marked place or extent.
 - **Full screen (2026-12-15, on request: "Every Atlas window should have a button to go full screen … an X in the top right to close")**
   (`mountFull` in `atlas-windows.js`, `.mc-full*` in `styles.css`): every mounted card or glossary window gets a last button in its column
   (`.mc-full-btn`, `data-mc="full"`). It asks the Fullscreen API for the host; where there is none (an iPhone) or it is refused, the host is
