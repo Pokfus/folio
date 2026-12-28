@@ -41017,8 +41017,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          It stands ABOVE the tools (Dec 2026, on request: the search and the sort sit directly over the list
          they act on) and no longer steps aside while a search is typed — the answer is under the box already,
          and hiding the desk above it would pull the box out from under the caret. */
+      const inProgress = () => BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
       const deskHTML = () => {
-        const on = BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
+        const on = inProgress();
         const done = BOOKS.filter((b) => bookState(b) === "done").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
         const b = on[0];
         let hero = "";
@@ -41044,15 +41045,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <span class="ld-a">${starBtn(b)}${shareBtn(b)}<button type="button" class="ld-go" data-go="${esc(b.id)}">Continue reading${BOOK_GO}</button></span></div>
           </article>`;
         }
-        const others = on.slice(1), SHOW = 4, DONE = 6;
+        // Hide only the saved visits the reader cleared. A newer place synced from another device brings a book back.
+        const hidden = S.settings.bookDeskHidden || {};
+        const others = on.slice(1).filter((x) => hidden[x.id] !== readAt(x)), SHOW = 4, DONE = 6;
         const alsoRow = (x) => `<button type="button" class="ld-row bk-tint" data-go="${esc(x.id)}" style="--tile:${bookColor(x)}">
             <span class="ld-row-a"><span class="ld-au">${esc(bookWho(x))}</span><span class="ld-row-t">${esc(x.title)}</span></span>
             <span class="ld-row-b">${bookBarHTML(x)}<small>${esc(bookWhere(x))}</small></span></button>`;
         const doneLine = done.length
           ? `<div class="ld-done"><span>${BOOK_CHECK}Finished</span>${done.slice(0, DONE).map((x) => `<button type="button" data-go="${esc(x.id)}">${esc(x.title)}</button>`).join("")}${done.length > DONE ? `<em>and ${done.length - DONE} more</em>` : ""}</div>`
           : "";
+        const alsoHead = others.length
+          ? `<div class="ld-also-head"><h2>Also on your desk</h2><button type="button" class="ld-clear" title="Clear this list and keep your reading progress">Clear desk</button></div>`
+          : "<h2>Finished</h2>";
         const also = others.length || done.length
-          ? `<section class="ld-also"><h2>${others.length ? "Also on your desk" : "Finished"}</h2>${others.slice(0, SHOW).map(alsoRow).join("")}` +
+          ? `<section class="ld-also">${alsoHead}${others.slice(0, SHOW).map(alsoRow).join("")}` +
             (others.length > SHOW ? `<p class="ld-more">and ${others.length - SHOW} more in progress, on the shelf below</p>` : "") + doneLine + `</section>`
           : "";
         const figs = `<section class="ld-figs" aria-label="The shelf in figures">
@@ -41087,6 +41093,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         wireShelf();
       };
       desk.addEventListener("click", (e) => {
+        if (e.target.closest(".ld-clear")) {
+          // Include the books beyond the four visible rows. Leave the current book and the shelf alone.
+          S.settings.bookDeskHidden = Object.fromEntries(inProgress().slice(1).map((b) => [b.id, readAt(b)]));
+          save();
+          desk.innerHTML = deskHTML();
+          const resume = desk.querySelector(".ld-go");
+          if (resume) resume.focus({ preventScroll: true });
+          toast("Desk cleared. Reading progress unchanged.");
+          return;
+        }
         const go = e.target.closest("[data-go]"), star = e.target.closest("[data-star]"), share = e.target.closest("[data-share]");
         if (star) { starToggle(star.dataset.star); repaint(); const s2 = desk.querySelector(".lb-star"); if (s2) s2.focus(); return; }
         if (share) { const b = bookOf(share.dataset.share); if (b) shareBook(b); return; }
@@ -41333,6 +41349,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     // the text is here and the reader page is coming up: one opening, at most once an hour (see bookOpenCount)
     try { bookOpenCount(b.id); } catch (e) {}
+    // Opening a cleared book puts it back on the desk even if the reader stays on the same line.
+    if (S.settings.bookDeskHidden && S.settings.bookDeskHidden[b.id] != null) {
+      delete S.settings.bookDeskHidden[b.id];
+      save();
+    }
     const pos = readingPos(b.id);
     /* AN ADDRESSED SECTION BEATS THE REMEMBERED PLACE, and it beats it the way a deliberate move to
        another chapter already does: at the TOP of that chapter, never at a saved depth (see the reading
