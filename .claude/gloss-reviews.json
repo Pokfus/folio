@@ -776,28 +776,28 @@
     }
   },
   "Sestertius": {
-    "reviewedOn": "2026-12-25",
-    "digest": "f28fdfcb46d4d6e6f4af",
+    "reviewedOn": "2026-12-28",
+    "digest": "e23917569b213f1c042d",
     "cardDigest": "c05b4156ce7baaed2094",
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "ok",
     "related": "ok",
-    "notes": "Rowan pp. 1–6, especially tables 1 and 2, distinguishes the unit of account from the coins in circulation. The four-to-one example also follows Augustus’s 300 sestertii and 75 denarii. Named the Roman Republic in full to link the period. Compared rm-747, rm-270, Denarius, As_(Roman_coin), Postumus and Colosseum. Di Fazio et al. date the reform to 23 BCE and Berlin gives 18 BCE. Keep the reign. Read the article at PMC6722059 after Nature returned 503. Estiot dates the end of regular western bronze to 262 under Postumus, separately from the Italian withdrawal in 269–70 and Aurelian’s reissue. The Smith HTTP text opened, HTTPS returned 503. Retired it in favour of the modern accounts. Berlin object 18204487 confirms the authority of Domitian, seated Titus and the reverse view of the crowd. Reused the rm-747 reverse. A denomination has no single date or location.",
+    "notes": "Termeer et al. nn. 44–47 allow a gradual introduction. Rowan pp. 1–4 and tables 1–2 on the unit after c. 141/140 BCE. Retained both dates on rm-747 for Augustus’s brass reform, 23 BCE in Di Fazio et al. and 18 BCE in Berlin. Estiot separates the western halt from Italian circulation until 269–70 and Aurelian’s reissue. Checked Denarius, As, Postumus, rm-270 and Colosseum. Berlin 18204487 identifies Domitian’s memorial issue and the spectators. Saczewski’s photograph is marked PDM 1.0 on the museum record. No single mint for the denomination. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
     "history": [
       {
@@ -807,15 +807,33 @@
         "issues": [
           "Verify the remaining coin chronology and sources, including the last regular issue. The HTTPS version of the Smith link returned 503, inconclusive. Review all metadata and links before using the photograph or changing the notes."
         ]
+      },
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "f28fdfcb46d4d6e6f4af",
+        "cardDigest": "c05b4156ce7baaed2094",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Rowan pp. 1–6, especially tables 1 and 2, distinguishes the unit of account from the coins in circulation. The four-to-one example also follows Augustus’s 300 sestertii and 75 denarii. Named the Roman Republic in full to link the period. Compared rm-747, rm-270, Denarius, As_(Roman_coin), Postumus and Colosseum. Di Fazio et al. date the reform to 23 BCE and Berlin gives 18 BCE. Keep the reign. Read the article at PMC6722059 after Nature returned 503. Estiot dates the end of regular western bronze to 262 under Postumus, separately from the Italian withdrawal in 269–70 and Aurelian’s reissue. The Smith HTTP text opened, HTTPS returned 503. Retired it in favour of the modern accounts. Berlin object 18204487 confirms the authority of Domitian, seated Titus and the reverse view of the crowd. Reused the rm-747 reverse. A denomination has no single date or location.",
+        "issues": []
       }
-    ],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    ]
   },
   "Amnisos": {
     "reviewedOn": "2026-12-25",
@@ -2105,36 +2123,56 @@
     ]
   },
   "Iron": {
-    "reviewedOn": "2026-12-25",
-    "digest": "c0bd18af3768c7fc5d03",
+    "reviewedOn": "2026-12-28",
+    "digest": "f9158fffec075e4f081c",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "metadata",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
-    "aliases": "improved",
-    "cards": "ok",
+    "aliases": "ok",
+    "cards": "na",
     "related": "ok",
-    "notes": "Checked the bloomery sequence in Güder et al. and properties in RSC. Avoided implying that all iron requires smelting. Wrought iron is a product, not an alias for the element. Compared Alloy and wh-257. Anonimski labels the sample iron powder. No unique date or location.",
+    "notes": "RSC on Fe, rust and carbon steel. Corrected the locator in Güder et al. to §4.1, which describes reduction, grain formation and carburisation. Walker on slag, reheating and hammering. Checked Alloy, Iron Age, wh-257 and the Library’s Iron Fan and Iron Tower exclusions. No specific period or place for the element, no alias for a processed form. Anonimski’s CC0 photograph identifies fine iron powder, distinct from ore. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "c0bd18af3768c7fc5d03",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the bloomery sequence in Güder et al. and properties in RSC. Avoided implying that all iron requires smelting. Wrought iron is a product, not an alias for the element. Compared Alloy and wh-257. Anonimski labels the sample iron powder. No unique date or location.",
+        "issues": []
+      }
+    ]
   },
   "Ivory": {
     "reviewedOn": "2026-12-25",
@@ -2809,7 +2847,7 @@
   "Fabi_(currency)": {
     "reviewedOn": "2026-12-28",
     "digest": "a7760374f882b065c22f",
-    "cardDigest": "7398a8df97a192340ecf",
+    "cardDigest": "ff9695580de59b1b46ff",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -2828,7 +2866,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone. Follow-up on ww2-430. The 1943 price report specifically identifies Chungking. Labelled the city Chongqing and explained its role on the map, keeping the existing centre and scale. The standard migration resolved city:1159151327. Rechecked desktop and phone panning, zoom, relief and recentring. Linked rate talks to Romanus and Sunderland and Gauss rather than the price report.",
     "issues": [],
     "history": [
       {
@@ -2854,6 +2892,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Cunningham reproduces the order of 3 November effective on the fourth. Atcheson restricts the price comparison to Chungking. Checked the exchange example in Romanus and Sunderland and the fall in Chen against ww2-430 and Chinese gold yuan. Chinese National Currency covers precisely this issue and the spelling fapi. Central Bank 1936 note, public domain. No single site. Restored the dedicated Wikipedia article.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "a7760374f882b065c22f",
+        "cardDigest": "7398a8df97a192340ecf",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "retained",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Cunningham §§1–2 and the silver order distinguish the 3 November decree, effective date and gradual withdrawal of other authorised notes. Corrected ww2-430 accordingly. Chen p. 37 on the 1940 fund, Romanus and Sunderland on Cairo, Atcheson on Chongqing alone on the card and Stuart on the 1948 conversion, consistent with cnh-622 and Chinese gold yuan. Checked the personal name suppression in the Library. Central Bank institutional notes of 1936 and 1945, Waterlow imprint on the former, 50-year publication terms expired before the respective restoration dates. No single geographic site. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]
@@ -3273,37 +3336,56 @@
     ]
   },
   "Imbrex_and_tegula": {
-    "reviewedOn": "2026-12-25",
-    "digest": "eb6597e7f198e56b2074",
-    "cardDigest": "b17cf00a11340015ca81",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "ff2d91652aa72e109277",
+    "cardDigest": "ff37520909a10f79e138",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Yates’s diagrams show the two directions of overlap. Hamari distinguishes flat Roman pan tiles and semicircular covers from other systems. Compared rm-865 and the four singular and plural forms. Giel’s public domain Fishbourne photograph shows the joint. Roofing system, no one date or place.",
+    "notes": "Yates pp. 1098–99 on the two overlaps, Hamari figs. 1–3 and §3.1.1 on terminology and early Italian roofing, Wikander §§2–4 on roofs in Rome in the 580s BCE and pan tile weights. Distinguished early precedents from the later standard western form. Compared rm-865 and both Latin plurals. The July 2007 Fishbourne photograph shows the raised flanges and covers. Giel personally released it into the public domain. Removed the signature timestamp from the card credit and cited Wikander on its weight row. No single site for this roofing system. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-25",
+        "digest": "eb6597e7f198e56b2074",
+        "cardDigest": "b17cf00a11340015ca81",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Yates’s diagrams show the two directions of overlap. Hamari distinguishes flat Roman pan tiles and semicircular covers from other systems. Compared rm-865 and the four singular and plural forms. Giel’s public domain Fishbourne photograph shows the joint. Roofing system, no one date or place.",
+        "issues": []
+      }
+    ]
   },
   "Kantharos": {
     "reviewedOn": "2026-12-26",

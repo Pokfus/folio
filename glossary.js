@@ -25003,7 +25003,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Civic_Crown": "Roman Republic and Empire",
 "Curule_seat": "Roman Republic and Empire",
 "Denarius": "Regular issues c. 211 BCE – c. 240 CE",
-"Galea_(helmet)": "Roman Republic and Empire"
+"Galea_(helmet)": "Roman Republic and Empire",
+"Imbrex_and_tegula": "Italian precursors c. 650 – 625 BCE · Roman Republic and Empire",
+"Sestertius": "First struck c. 211 BCE · regular western issues ended in 262 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
