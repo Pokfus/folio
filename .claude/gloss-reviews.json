@@ -6921,19 +6921,19 @@
     ]
   },
   "Amber": {
-    "reviewedOn": "2026-12-26",
-    "digest": "be419b673270e2511b1e",
+    "reviewedOn": "2026-12-28",
+    "digest": "676ed8d3e73fc4e4a204",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -6942,15 +6942,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the GIA account of fossil resin and inclusions and checked the four analyses of one bead in Murillo-Barroso et al. The date describes the burial context. Verified the resin link and chose Lanzi’s CC BY-SA 3.0 group for colour variation after checking two Commons options. Tested zoom and notes in both layouts. The Iberian find is an example, not an origin pin. Retested the 4th millennium BCE date after correcting the era suffix.",
+    "notes": "Read Causey on polymerisation and the lack of a fixed age threshold. Checked GIA on inclusions. Murillo-Barroso et al. give different end dates for the whole burial phase (3370 and 3363 BCE). Table 1 gives 3523–3370 at 90.9% and 3623–3606 at 4.5% for CF-Y34-C4-373. These are bone dates, not the age of the bead. Checked the four spectra, weathering and the proposal of a Baltic source. The material has no single date or location. Verified the article and all inbound contexts, separating the Rajput capital and a wine colour from resin and trade. No generic alias for Baltic succinite. Inspected Lanzi’s photograph and checked the Commons CC BY-SA 3.0 migration without inferring an origin. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "be419b673270e2511b1e",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the GIA account of fossil resin and inclusions and checked the four analyses of one bead in Murillo-Barroso et al. The date describes the burial context. Verified the resin link and chose Lanzi’s CC BY-SA 3.0 group for colour variation after checking two Commons options. Tested zoom and notes in both layouts. The Iberian find is an example, not an origin pin. Retested the 4th millennium BCE date after correcting the era suffix.",
+        "issues": []
+      }
+    ]
   },
   "Antimony": {
     "reviewedOn": "2026-12-26",
@@ -7398,10 +7418,10 @@
     ]
   },
   "Altar_of_Victory": {
-    "reviewedOn": "2026-12-26",
-    "digest": "2592757fe2c20d52c93a",
-    "cardDigest": "947b12c0271ae0dc6e4b",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "dde0566a025b6b881f8b",
+    "cardDigest": "6714bcf13c3e495a1cbc",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7410,25 +7430,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Symmachus on oaths and Ambrose 18.31 on Christian participation alongside rm-607. Separated their arguments and linked their texts independently. Verified the Berlin coin and Sonnenwald CC BY 1.0 credit. Distinguished the goddess on the reverse from the lost altar. Suppressed Greek altar and retested links, endnotes and image on phone and desktop. No conjectural spot inside the Curia.",
+    "notes": "Compared Symmachus 3.6 with Ambrose 18.31, Natal Villazala pp. 409–10 and Seager. Dated the removals separately from the 384 petition. Dio 51.22 dates the statue in the Curia, insufficient to identify the day the altar arrived. Checked Paulinus 26 and Kaniecka pp. 143–44 against Ambrose 57 on the disputed return. Berlin 18202352 and the embedded photo credit specify Public Domain Mark 1.0 for Sonnenwald’s photograph despite the Commons CC BY label. Inspected the globe, wreath, standard and legend. The coin depicts Victory alone. Checked both article destinations, the Greek altar exclusion and the Rome locator on rm-607. No alias, independent site pin or defined historical footprint for the lost altar. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "2592757fe2c20d52c93a",
+        "cardDigest": "947b12c0271ae0dc6e4b",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Symmachus on oaths and Ambrose 18.31 on Christian participation alongside rm-607. Separated their arguments and linked their texts independently. Verified the Berlin coin and Sonnenwald CC BY 1.0 credit. Distinguished the goddess on the reverse from the lost altar. Suppressed Greek altar and retested links, endnotes and image on phone and desktop. No conjectural spot inside the Curia.",
+        "issues": []
+      }
+    ]
   },
   "Ames_room": {
     "reviewedOn": "2026-12-26",
@@ -7464,10 +7503,10 @@
     }
   },
   "Aluminium-26": {
-    "reviewedOn": "2026-12-26",
-    "digest": "faa730ad5856d71728de",
-    "cardDigest": "b70f361f7067e496aec3",
-    "status": "research",
+    "reviewedOn": "2026-12-28",
+    "digest": "52924d03ef4fe49b28de",
+    "cardDigest": "dd72d8abdbc091c9016d",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7476,24 +7515,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read the Desch and Pfalzner preprints on half-life, early asteroid melting and gamma emission. Checked astro-107 and the 1809 keV map against the COMPTEL credit and NASA public domain notice. Linked the available PDF texts. Verified half-life and Solar System links, notes and map enlargement at both widths. Galactic coordinates do not belong on the terrestrial Atlas.",
+    "notes": "Compared Desch et al. table 1 and the internal isochron discussion with Pfalzner et al. on heating, OpenStax on half-life, Diehl et al. on the 1808.65 keV line and NASA on COMPTEL. Distinguished the initial radioactive inventory from present production. The isotope has no single period. Added the American spelling in Gounelle and Meynet. Checked both articles and the related calcium–aluminium-rich inclusion. NASA credits the map to the COMPTEL Collaboration, insufficient to establish sole NASA authorship. Replaced it on both surfaces with Chinellato’s CC BY 3.0 image of Allende. Checked the pale inclusions and cube without identifying the specimen as a particular analysed sample. No Earth window for an isotope. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "faa730ad5856d71728de",
+        "cardDigest": "b70f361f7067e496aec3",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the Desch and Pfalzner preprints on half-life, early asteroid melting and gamma emission. Checked astro-107 and the 1809 keV map against the COMPTEL credit and NASA public domain notice. Linked the available PDF texts. Verified half-life and Solar System links, notes and map enlargement at both widths. Galactic coordinates do not belong on the terrestrial Atlas.",
+        "issues": []
+      }
+    ]
   },
   "Toga": {
     "reviewedOn": "2026-12-26",

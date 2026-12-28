@@ -25022,7 +25022,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Skyphos": "Corinthian examples, 7th–6th centuries BCE",
 "4_Vesta": "Discovered 29 March 1807",
 "Aes_grave": "First cast c. 280–264 BCE",
-"Allahabad_Pillar": "Earliest inscriptions 3rd century BCE"
+"Allahabad_Pillar": "Earliest inscriptions 3rd century BCE",
+"Altar_of_Victory": "Removed 357 CE, 382 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36666,7 +36667,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sindos": ["Anchialos-Sindos Double Trapeza"],
 "Swan_Point_Archaeological_Site": ["Swan Point"],
 "Trajan's_Market": ["Markets of Trajan","Mercati di Traiano"],
-"Spring_Fresco": ["Springtime Fresco","Fresco of the Lilies"]
+"Spring_Fresco": ["Springtime Fresco","Fresco of the Lilies"],
+"Aluminium-26": ["Aluminum-26"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

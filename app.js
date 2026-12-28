@@ -1037,7 +1037,7 @@
     "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
     "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
     "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
-    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-862": ["Vatican_City", "Amber"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
     "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
@@ -1480,6 +1480,10 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    // Amber is a Rajput capital here. The resin still links in accounts of trade and jewellery.
+    "gin-507": ["Amber"], "in-381": ["Amber"], "in-414": ["Amber"], "in-418": ["Amber"], "in-419": ["Amber"],
+    "in-420": ["Amber"], "in-437": ["Amber"], "in-497": ["Amber"], "in-907": ["Amber"], "in-993": ["Amber"],
+    Jaipur: ["Amber"], Rajputana: ["Amber"], Battle_of_Haldighati: ["Amber"], Jai_Singh_II: ["Amber"], Jantar_Mantar: ["Amber"],
     "ww2-325": ["Aegis"], // The union’s sponsorship.
     Union_of_Polish_Patriots: ["Aegis"],
     Aegis: ["Greece", "Libya"], // Ancient regions in Homer and Herodotus.
@@ -1488,7 +1492,8 @@
     "in-804": ["Krishna"], // The river beside the stupa.
     Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
     Ainu_bark_cloth: ["Manchuria"],
-    Altar_of_Victory: ["Greek_altar"],
+    Altar_of_Victory: ["Greek_altar", "Rome", "Senate"], // The Curia Julia and Roman Senate already link.
+    "rm-607": ["Greek_altar"],
     CSS_Alabama: ["Alabama"],
     Chinese_gold_yuan: ["Yuan_dynasty"],
     Colossus_of_Nero: ["Romani_people"],
