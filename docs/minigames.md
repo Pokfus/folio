@@ -180,7 +180,11 @@ The five bullets below are as they stood in CLAUDE.md, verbatim.
     pool or a batch of glossary terms.
   · **Both the groups AND the grid order are date-seeded** (`hashStr`/`mulberry32`/`seededShuffle`, as the
     other games seed their rounds), so a reload cannot reshuffle a puzzle the reader is half way through.
-    Shuffle is the reader's own control and is deliberately unseeded.
+    Shuffle is the reader's own control and is deliberately unseeded. The board saves its order, selection,
+    solved groups and failed combinations. Changing the order of the four selected tiles costs no extra life.
+    The fourth group has a reveal button. Finished groups link to the glossary and can show a sentence from it.
+    `seatThread` checks whole groups against the previous week of generated boards, with a week of warm-up.
+    If no board fits, the original seeded draw takes precedence over avoiding repeats.
   · **A solved term opens its glossary popup.** The reader has just been shown a word they may not know, and
     the definition is the point of playing on the glossary — which also means playing genuinely counts terms
     towards the account page's "Glossary terms opened" meter, since `openGlossWin` marks them seen.
@@ -825,8 +829,14 @@ form.
   outcomes are written to `S.games[key].prog` as each round is answered — before the reader can press
   Next, since the reader who never presses it is the case — and re-entering resumes there. It holds the
   OUTCOMES rather than an index, so the round to resume at and the score cannot disagree; the row's own
-  `date` scopes it; and it is cleared when the run ends, where the lock takes over. **Only the picture
-  round uses it so far** — the helpers are general, and a second game adopts them in three lines.
+  `date` scopes it. Finishing the game clears `prog` and locks the score for the day.
+· **Review and practice in the four active games.** The same dated row retains a small `run` snapshot.
+  Common Thread uses it for the board. What share? and How far? retain guesses and outcomes.
+  Find it retains the places dealt, including any substituted historical target, and the share marks.
+  Its unfinished first miss stays in `prog` with the pin position and selected map features.
+  `dailyLocked` offers review when a snapshot exists. Review and practice preserve the original score,
+  discoveries, achievements and play count. Archived puzzles never use these snapshots.
+  The daily chest unlocks on completion of all four and requires a press to claim.
 · **A PICTURE IS ENLARGEABLE ONLY AFTER THE REVEAL** (same request), and it calls `openImageViewer`
   directly rather than earning the `.card-img` class the delegated listener watches for: that class
   carries a fixed 16:9 frame and a `height:100%` on the picture inside it, so adopting it at the reveal
@@ -1017,7 +1027,7 @@ The request: "the user is shown an atlas window where a line is straightly drawn
 - **The draw**: seeded on `"howfar-" + todayStr()` (the same five for everyone). One round per distance band, dealt in a seeded random order since 2026-11-03 (on request; it was shortest first) — 300–1,500, 1,500–3,500, 3,500–6,000, 6,000–9,000, 9,000–12,500 km — ten different places. Swept over 730 days: every day deals five.
 - **"A straight line" is the great circle** (the shortest path over the surface, drawn as a slerp of the two points); the distance is the haversine on a 6,371 km sphere, within about 0.5 % of the ellipsoid — far inside the margin.
 - **The judging**: one guess a round; won when |guess − distance| ≤ 10 % of the distance. An empty guess is refused, not scored. A reader on imperial units (`unitSystem()`) guesses in miles; the margin is a ratio, so nothing else changes. A perfect run is 5 / 5.
-- **A round answered stays answered**: `setGameProgress("howfar", …)` after every guess, cleared at the end; the lock is `gameLockedToday`.
+- **Distance feedback.** The inclusive bounds use the full distance in kilometres. A loss that rounds to 10% says “just over 10%”. The comparison bars use a shared scale and the next question shows the previous route. The recap identifies the smallest relative error.
 - **The board**: the card sits at the FOOT of the board (`.howfar .hf-game`) and `fitOf` zooms and centres the line in the free area above it. The distance label appears on the line only after the guess.
 - **The reveal colours the guess** (2026-10-30, on request): the reader's number is `.hf-guess.ok` (`--good`, green) inside the margin and `.hf-guess.no` (`--zh`, the games' red) outside it — the pair True or False and Multiple Choice already use, so it follows every theme.
 
@@ -1033,7 +1043,7 @@ The request: "a new minigame where users have to guess percentages. They are sho
 - **The margin is ten PERCENTAGE POINTS**, not ten per cent of the answer: the answer is already a percentage, and a relative margin would give a 3 % answer a window of 0.3 of a point. |guess − answer| ≤ 10 wins; 10 off wins, 11 off loses.
 - **The pie is a slider**: a press or drag anywhere on it sets the slice from twelve o'clock clockwise to the pointer, in whole per cent, and a drag over twelve o'clock stops at 0 or 100 rather than wrapping (a fresh press is taken where it lands). `role="slider"` with arrows ±1, Page Up/Down ±10, Home, End and Enter to lock in; the ‹ › buttons step one point. It starts at 50 %.
 - **The reveal**: the reader's slice turns green inside the margin and red outside it (`--good` / `--zh`), the answer is drawn over it as a dashed outline, the verdict names both figures and how far off, then the explanation and its sources (shut by default, as on the Picture round).
-- **The draw**: `dayPick("pie", …, 5)` — the same five for everyone. A round answered stays answered (`setGameProgress("pie", …)`), cleared at the end; the lock is `gameLockedToday`. A perfect run is 5 / 5.
+- **The draw.** `dailyPieIndices` shuffles blocks within a shared cycle and uses `dayPick` to order the day's five. With at least 40 questions, seven full days separate repeats, including across cycle boundaries. A perfect run is 5 / 5 within the margin. The recap reports exact hits and mean absolute error in percentage points.
 
 Re-run after touching `PAGES.pie`, `pieSlicePath` or `pie.js`: `node .claude/check-pie.js` and `node .claude/test-pie.js` (and `test-minigames.js` for the wiring).
 

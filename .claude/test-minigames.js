@@ -1115,6 +1115,13 @@ function crosswordForPage(cells) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     watch(page);
+    // Inspect the dealt rows only in this test, so the near miss stays valid on any day.
+    await page.route(/\/app\.js(?:\?|$)/, async (route) => {
+      const response = await route.fetch();
+      const body = (await response.text()).replace("const puzzle = dailyThreadPuzzle();",
+        "const puzzle = dailyThreadPuzzle(); window.dealtRows = puzzle?.map(g => g.terms.map(t => t.key));");
+      await route.fulfill({ response, body });
+    });
     await page.goto(base + "#thread", { waitUntil: "load" });
     await page.waitForTimeout(1100);
     const th = await page.evaluate(() => ({
@@ -1160,6 +1167,53 @@ function crosswordForPage(cells) {
       return { lives: document.querySelectorAll(".th-dot").length, mentions: /mistakes remaining/i.test(t) };
     });
     check("[ct] …and four mistakes to spare", groups.lives === 4 && groups.mentions, JSON.stringify(groups));
+
+    const rows = await page.evaluate(() => window.dealtRows);
+    const select = (keys) => page.evaluate((ks) => {
+      const tiles = [...document.querySelectorAll(".th-tile")];
+      for (const k of ks) tiles.find((b) => b.dataset.k === k).click();
+    }, keys);
+    const first = page.locator(".th-tile").first();
+    await first.focus();
+    await page.keyboard.press("Space");
+    check("[ct] keyboard focus and pressed state stay on the selected tile",
+      await first.evaluate((b) => document.activeElement === b && b.getAttribute("aria-pressed") === "true"));
+    await page.keyboard.press("Space");
+    const wrong = rows[0].slice(0, 3).concat(rows[1][0]);
+    await select(wrong);
+    await page.dblclick("#th-submit");
+    check("[ct] a double click costs one life and keeps the near miss",
+      await page.locator(".th-dot.gone").count() === 1 && await page.locator(".th-tile.on").count() === 4 &&
+      /One away/.test(await page.textContent("#thHint")));
+    await page.reload();
+    await page.waitForSelector(".th-tile");
+    check("[ct] a miss survives a reload", await page.locator(".th-dot.gone").count() === 1 &&
+      await page.locator(".th-tile.on").count() === 4);
+    await page.click("#th-clear");
+    await select([...wrong].reverse());
+    check("[ct] the same four in a different order cannot be resubmitted", await page.isDisabled("#th-submit"));
+    await select([wrong[3], rows[0][3]]);
+    await page.click("#th-submit");
+    await page.click("#th-shuffle");
+    const order = () => page.locator(".th-tile").evaluateAll((bs) => bs.map((b) => b.dataset.k).join("|"));
+    const shuffled = await order();
+    await page.reload();
+    await page.waitForSelector(".th-tile");
+    check("[ct] shuffled order and solved group persist", await order() === shuffled && await page.locator(".th-solved").count() === 1);
+    for (const keys of rows.slice(1, 3)) {
+      await select(keys);
+      await page.click("#th-submit");
+    }
+    await page.click("#th-last");
+    const record = () => page.evaluate(() => JSON.parse(localStorage.folio_v1).games.thread);
+    const result = await record();
+    check("[ct] reveal finishes the board without a perfect score", result.s === 4 && !result.won && await page.locator(".th-note").count() === 4);
+    await page.reload();
+    await page.click(".daily-review");
+    await page.click("#th-retry");
+    await select(wrong);
+    await page.click("#th-submit");
+    check("[ct] practice leaves the scored board alone", JSON.stringify(await record()) === JSON.stringify(result));
 
     /* A TERM MAY ONLY STAND FOR A GROUP IT WOULD BE FILED UNDER (Sep 2026, on request: "genealogy should
        not be in the 'asia' category, and 'water' should not be in biology"). Two rules do that — a KIND
