@@ -118,8 +118,8 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       await L.page.goto(url("#study"), { waitUntil: "load" });
       await L.page.waitForSelector(".card-loc .map-card", { timeout: 60000 });
       await windowReady(L.page, ".card-loc .map-card");
-      check("a locator window has no go button (CHANGED 2026-12-16: its zoom buttons are back above 640 px, hidden on a phone)", (await L.page.$('.card-loc .map-card [data-mc="go"]')) === null);
-      check("…and its zoom buttons show above 640 px and are hidden on a phone", (await L.page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, '.card-loc .map-card [data-mc="in"], .card-loc .map-card [data-mc="out"]')));
+      check("a locator window has no go button", (await L.page.$('.card-loc .map-card [data-mc="go"]')) === null);
+      check("both locator zoom buttons are visible", await L.page.locator('.card-loc [data-mc="in"]').isVisible() && await L.page.locator('.card-loc [data-mc="out"]').isVisible());
       await L.ctx.close();
     }
   }

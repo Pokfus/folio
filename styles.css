@@ -2026,11 +2026,11 @@ body.no-tts .ans-cn .ac-say{display:none;}
 }
 .mc-canvas:active{cursor:grabbing;}
 .mc-canvas:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:-2px;}
-.mc-zoom{position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;}
-/* the + / − buttons (2026-12-16, on request): on a tablet, laptop or desktop only — a phone pinches (removed everywhere on 2026-12-15) */
-@media (max-width:640px){ .mc-zoom .mc-zstep{display:none;} }
-/* …and with them the column can be taller than a short window (a glossary popup's is 150–200 px): it wraps into a second column to its LEFT rather than running off the bottom */
-.mc-zoom{max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;}
+/* In short windows such as glossary maps, the controls wrap into a second column on the left. */
+.mc-zoom{
+  position:absolute; right:9px; top:9px; display:flex; flex-direction:column; gap:5px;
+  max-height:calc(100% - 18px); flex-wrap:wrap-reverse; align-content:flex-start;
+}
 /* the scope switch, top-left (2026-11-18): this collection's studied places, or every studied place in History, Science and Philosophy (atlas-windows.js mountScope) */
 .mc-no-places{position:absolute; left:9px; top:48px; max-width:calc(100% - 78px); padding:6px 9px; border-radius:6px; background:var(--card); color:var(--ink); font-size:.8rem; pointer-events:none;}
 .mc-scope{position:absolute; left:9px; top:9px; display:flex; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:color-mix(in srgb, var(--card) 88%, transparent);}
@@ -11205,7 +11205,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
    that keep a long list to what a reader came for. See acctSelfView in app.js. */
 .ph-stats{grid-template-columns:repeat(6, minmax(0, 1fr)); gap:10px;}
 .ph-stats.ph-five{grid-template-columns:repeat(5, minmax(0, 1fr));}
-.section-label + .ph-stats{margin-top:0;}
+.section-label + .ph-stats, #showcase + .ph-stats{margin-top:0;}
 .ph-stat{padding:13px 14px; min-width:0;}
 .ph-stat.st-due{--ph:#DB8B3A;}
 .ph-stat.st-mature{--ph:#2BA6A0;}

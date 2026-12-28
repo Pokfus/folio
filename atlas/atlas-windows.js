@@ -1507,7 +1507,7 @@
         if (tlSteps.length) mountTimeline(hub);
         host.querySelectorAll(".mc-btn").forEach((b) => b.addEventListener("click", (e) => {
           e.stopPropagation(); const w = b.getAttribute("data-mc");
-          if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);   // the + / − buttons: gone 2026-12-15, back 2026-12-16 above 640 px (styles.css `.mc-zstep`); a phone pinches or uses the keyboard
+          if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);
           else if (w === "relief" && W.AtlasEmbed && W.AtlasEmbed.setWindowRelief) W.AtlasEmbed.setWindowRelief(!reliefNow().relief);
           else if (w === "biome" && W.AtlasEmbed && W.AtlasEmbed.setWindowBiome) W.AtlasEmbed.setWindowBiome(!biomeNow());
         }));

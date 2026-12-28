@@ -2359,7 +2359,7 @@
       (w.face && w.year ? '<p class="map-borders">Borders of ' + esc(yearLabel(w.year)) + (w.kind === "people" || w.kind === "culture" ? "" : ", at its greatest extent") + "</p>" : "");
   }
   /* THE WINDOW'S BUTTONS (2026-10-24, on request: "they do not have any buttons like we have in the atlas windows of the cards to zoom in or turn on and off the relief"): the card windows' own column —
-     zoom in and out (`.mc-zstep`: gone 2026-12-15, back 2026-12-16 above 640 px only — a phone pinches), recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
+     zoom in and out, recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
   const GLOSS_ZOOM_HTML = '<div class="mc-zoom">' +
     '<button type="button" class="mc-btn mc-zstep" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
     '<button type="button" class="mc-btn mc-zstep" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
@@ -57499,9 +57499,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* ---------- THE SIGNED-IN PAGE, IN FOUR TABS (Nov 2026, out of the page audit) ----------
      It was one column ten screens long on a laptop and fifteen on a phone, in an order that put what a
      reader studies WITH — their cards, their review statistics — five thousand pixels down, under the
-     friends list, fifty badges and every collection on the site. It is now a hero, one row of figures and
+     friends list, fifty badges and every collection on the site. It is now a hero, the showcase, one row of figures and
      four tabs:
-       Overview    the three ways into your cards, the showcase, the collections you have started
+       Overview    the three ways into your cards, the collections you have started
        Statistics  review statistics, deck statistics, beyond the cards, suspended cards
        Badges      what you have earned and the few you are nearest to
        Friends     the friends list (the tab carries a count while a request is waiting)
@@ -57614,8 +57614,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           <button class="auth-btn sm danger" id="delSave" type="button">Delete my account</button>
         </div>
       </div>
-      ${acctTilesHTML(S, true)}
       <div id="showcase"></div>
+      ${acctTilesHTML(S, true)}
       <div class="acct-tabs" role="tablist" aria-label="Account sections">${ACCT_TABS.map(tabBtn).join("")}</div>
       ${panel("overview", `
         <div class="section-label">Your cards</div>
