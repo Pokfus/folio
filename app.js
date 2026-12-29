@@ -2936,7 +2936,9 @@
     Garum: ["Spain", "Black_pepper"], "rm-819": ["Spain", "Black_pepper", "Amber", "Europe"], // Iberian fish, white pepper, sauce colour and a species name.
     Gebelein_predynastic_mummies: ["Sheep"], "eg-035": ["Sheep"], // Possible Barbary sheep, Ammotragus lervia.
     Genji_Monogatari_Emaki: ["Japan"], "jp-166": ["Japan"], // Heian painting.
-    "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
+    "astro-176": ["Carbon"], // Carbon monoxide.
+    "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang", "China"],
+    "ko-202": ["Lelang", "China", "Gautama_Buddha"], // The monastery, Northern Wei and the 29th Buddha of the series.
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
     "Goguryeo_Monument,_Chungju": ["Goryeo"],
     Gommateshwara_statue: ["Ganges", "Rice"],

@@ -2,11 +2,11 @@
  "generated": "2026-12-29T21:08Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11372,
+  "ok": 11373,
   "redirect-broader": 1076,
   "redirect-variant": 593,
   "section-redirect": 270,
-  "none": 1599,
+  "none": 1598,
   "disambig-resolved": 114,
   "disambiguation": 121,
   "list-page": 11,
@@ -91812,16 +91812,10 @@
   },
   "ko-202": {
    "answer": "Yeonga Buddha",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Gilt-bronze Buddha with Inscription: \"Seventh Year of Yeonga\"",
-    "Korean Buddhist sculpture",
-    "National Treasure (South Korea)",
-    "Anwon of Goguryeo"
-   ]
+   "title": "Gilt-bronze Buddha with Inscription: \"Seventh Year of Yeonga\"",
+   "url": "https://en.wikipedia.org/wiki/Gilt-bronze_Buddha_with_Inscription:_%22Seventh_Year_of_Yeonga%22",
+   "via": "glossary",
+   "status": "ok"
   },
   "ko-203": {
    "answer": "Pensive Bodhisattva",

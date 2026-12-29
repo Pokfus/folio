@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2454 · ongoing.** 18,032 terms, 537 complete, 514 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2455 · ongoing.** 18,032 terms, 540 complete, 511 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Geomungo (`Geomungo`), then Geysers of Enceladus and the gilt-bronze Buddha with the Seventh Year of Yeonga inscription. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Gilt-bronze Incense Burner of Baekje (`Gilt-bronze_Incense_Burner_of_Baekje`), then Glacier and Gladius. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1170,3 +1170,15 @@ The 18,032 terms include 534 complete, 517 in research, 194 blocked and 16,787 s
 The 18,032 terms include 537 complete, 514 in research, 194 blocked and 16,787 screened only. Objects have 420 complete and 398 in research. Object-008 has 25 complete, 14 in research and one screened only. Restored 257 approvals, leaving 640 including 126 blocked. Next is Geomungo (`Geomungo`), then Geysers of Enceladus and the gilt-bronze Buddha with the Seventh Year of Yeonga inscription.
 
 **29 December 2026 · 1.2454 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated main dd5c1c549 after #1298 changed the History and Science date prompts to single sentences. Preserved the upstream test and both sets of changelog entries. The queue stays at Geomungo with 537 complete and 640 reassessments left.
+
+**29 December 2026 · 1.2455 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three object-008 approvals of 103, 101 and 104 rendered words, all with five sentences and a combined 13 open references. Verified the three cards and popups at desktop and phone widths in light and dark themes. Checked the citations, keyboard controls, scrolling, links, images and the Uiryeong locator.
+
+* **Geomungo.** The fixed frets in Anak tomb 3 identify an early instrument around 357 CE. The tomb date leaves the invention open. Kept the crane story in the chronicle, distinguished the six strings from the gayageum’s 12 and checked the museum photograph of the plectrum and bridges.
+* **Geysers of Enceladus.** January 2005 traces precede the backlit jets on 27 November 2005. Separated the 12 March 2008 fly-through and the illustrated two-frame mosaic PIA11688 from the dated image PIA07758. Some jets may be curtains seen edge on. Nine of 345 salt-rich particles carried phosphate signatures. The redirect to Enceladus stays suppressed.
+* **Yeonga Buddha.** The year name recurs every 60 years. Northern Wei parallels favour 539 CE. The 29th offering came to light in July 1963 and became a national treasure on 30 March 1964. Distinguished figure and total heights and the reverse inscription from the front photograph. Connected ko-202 to its dedicated article and removed misleading links to the old commandery, modern China and Gautama Buddha.
+
+Across 1.2452–1.2455 all nine revised entries have five sentences and 37 open references in total. Expanded the short values on the Gangnido, gayageum, Genji scrolls and geomungo cards. The Yeonga card keeps the discovery date in its text and gives the vow its own row. All 36 rows on the nine cards have explicit citations and an independent match in the prose. The older inference check still misses 2,088 rows across Folio against a ceiling of 1,553, down from 2,092 at 1.2451 and 2,102 on main. The reader leaves 1,726 rows uncited when it also uses explicit citations.
+
+Both desktop and phone passed the sweep of 1,245 reviewed popups with 648 dates and 8,621 citation markers apiece. The single-sentence date questions passed on 26,159 rows, including study and mobile History checks. The inspection of the Uiryeong locator covered centring, zoom, reset and relief. No geography changed.
+
+The 18,032 terms include 540 complete, 511 in research, 194 blocked and 16,787 screened only. Objects have 423 complete and 395 in research. Object-008 has 28 complete, 11 in research and one screened only. Restored 260 approvals, leaving 637 including 126 blocked. Next is Gilt-bronze Incense Burner of Baekje (`Gilt-bronze_Incense_Burner_of_Baekje`), then Glacier and Gladius.

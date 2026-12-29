@@ -26885,7 +26885,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Funerary_cone": "Plain Theban examples c. 2125 – 1985 BCE",
 "Funerary_stela": "Royal pairs at Abydos c. 3000 – 2890 BCE",
 "Garum": "In Horace’s Satires by 30 or 29 BCE",
-"Gayageum": "Recorded performance in lunar month 3, 551 CE"
+"Gayageum": "Recorded performance in lunar month 3, 551 CE",
+"Geomungo": "Early form in an Anak mural c. 357 CE",
+"Geysers_of_Enceladus": "Jets imaged on 27 November 2005",
+"Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": "Probably 539 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36114,7 +36117,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pensive_Bodhisattva": ["Pensive Bodhisattvas","pensive bodhisattva","pensive bodhisattvas"],
 "Sodo_(Samhan)": ["Sodo","sodo"],
 "Taehak_(Goguryeo)": ["Taehak"],
-"Geomungo": ["geomungo","komungo","hyeongeum"],
+"Geomungo": ["geomungo","komungo","hyeongeum","kŏmungo"],
 "Gogok": ["gogok","comma-shaped jewel","gobeun-ok"],
 "Granulation_(jewellery)": ["granulation","nugeum segong"],
 "Roof-end_Tile_with_Human_Face_Motif": ["Smile of Silla","eolgul munui sumaksae"],
