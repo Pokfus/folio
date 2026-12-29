@@ -197,11 +197,23 @@
     }
     return rows;
   }
-  /* World History date practice. These are study cards only. The catalogue, games and
+  /* History and Science date practice. These are study cards only. The catalogue, games and
      editor still have one record per subject. Each date has its own ordinary schedule,
      keyed by the row label so reordering or correcting a date can't swap two histories. */
+  function datePracticeRoot(node) {
+    const root = rootCollectionOf(node);
+    if (!root) return null;
+    const section = sectionOf(root.id);
+    return section === "History" || section === "Science" ? root : null;
+  }
+  function datePracticeCollection(id) {
+    return CARD_BY_ID[id]?.answerDate ? datePracticeRoot(CARD_TO_NODE[id]) : null;
+  }
   function worldDateSource(id) {
-    return typeof id === "string" && id.startsWith("wh-") && id.includes("-date-") ? id.split("-date-")[0] : id;
+    const marker = typeof id === "string" ? id.lastIndexOf("-date-") : -1;
+    if (marker < 0 || CARD_BY_ID[id] || isCommunityCard(id)) return id;
+    const parent = id.slice(0, marker);
+    return CARD_BY_ID[parent] ? parent : id;
   }
   const WORLD_DATE_RX = (() => {
     // Match the source text, including its precision. A year below 1000 needs an
@@ -209,37 +221,52 @@
     const month = "(?:January|February|March|April|May|June|July|August|September|October|November|December)";
     const dayMonth = "(?:\\d{1,2} )?" + month;
     const number = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?";
-    const unit = "(?:BCE|CE|BP|Mya|(?:million |billion )?years ago)";
-    const year = "(?:" + number + "s? " + unit + "|(?:1\\d{3}|20\\d{2})s?)";
-    const prefix = "(?:(?:early|late|later|mid|spring|summer|autumn|winter)[ -]|c\\. )?";
-    const join = "(?:\\s*[–—/]\\s*| (?:to|and|or) |, (?=\\d+(?:\\.\\d+)?(?:,| and| or)))";
+    const unit = "(?:BCE|CE|BP|Mya|Gya|(?:million |billion )?years ago)";
+    // Abbreviated years end a range ("1917–19"). A number in a comparison
+    // such as "1881 – 31.2% in 2011" belongs to the next statistic instead.
+    const shortEnd = "(?:\\s*–\\s*\\d{2}(?=$|[,;:)]))?";
+    const year = "(?:" + number + "s? " + unit + "|(?:1\\d{3}|20\\d{2})s?" + shortEnd + ")";
+    const season = "(?:[Ss]pring|[Ss]ummer|[Aa]utumn|[Ww]inter)";
+    const prefix = "(?:(?:[Ee]arly|[Ll]ate|later|[Mm]id|" + season + ")[ -]|c\\. )?";
+    const join = "(?:\\s*[–—/]\\s*| (?:to the|to|and|or) |, (?=(?:c\\. )?\\d+(?:\\.\\d+)?(?:,| and| or)))";
     const ordinal = "\\d{1,2}(?:st|nd|rd|th)";
-    const century = "(?:" + ordinal + join + ")?" + ordinal + " (?:century|centuries|millennium)(?: BCE| CE)?";
+    const century = "(?:" + ordinal + join + prefix + ")?" + ordinal + "[ -](?:century|centuries|millennium)(?: BCE| CE)?";
     // In a range, the month, year and era can each be supplied only at the end.
     const head = "(?:" + dayMonth + ",? (?:c\\. )?)?";
-    const start = "(?:" + head + number + "(?: " + unit + "|s)?|" + dayMonth + ")";
-    const span = "(?:" + start + join + prefix + "){0,3}" + head + year + "(?: – present)?";
-    return new RegExp("\\b" + prefix + "(?:" + century + "|" + span + ")\\b", "g");
+    const alternatives = "(?: \\(or \\d+(?:, or \\d+)?\\))?";
+    const start = "(?:" + head + number + alternatives + "(?: " + unit + "|s)?|" + dayMonth + "|" + season + ")";
+    const span = "(?:" + start + join + "(?:after )?" + prefix + "){0,4}" + head + year + "(?: – present)?";
+    // A range can cross an era boundary or name a year at one end and a century at the other.
+    const range = "(?:\\s*–\\s*| to (?:about )?(?:the )?)" + prefix;
+    const period = century + range + "(?:" + century + "|" + year + ")|" + year + range + century;
+    // A numbered decree or order is an identifier, not the date it was issued.
+    return new RegExp("(?<!\\b(?:Decree|Order|Resolution|No\\.) )\\b" + prefix + "(?:" + period + "|" + century + "|" + span + ")\\b", "g");
   })();
 
   const worldDateCache = new WeakMap();
   function worldDateRows(source) {
-    if (!source || !/^wh-\d+$/.test(source.id) || rootCollectionOf(CARD_TO_NODE[source.id])?.id !== "col-8") return [];
+    if (!source || !datePracticeCollection(source.id)) return [];
     const cached = worldDateCache.get(source);
     if (cached && cached.html === source.answerDate) return cached.rows;
     const rows = [], extra = [];
-    let label = "";
+    const labels = new Map();
+    let label = "", occurrence = 0;
     for (const [, key, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
-      if (key) label = key;
+      if (key) {
+        label = key;
+        occurrence = (labels.get(key) || 0) + 1;
+        labels.set(key, occurrence);
+      }
       if (!label) continue;
-      // Some rows date a statistic in the label itself ("Share in …").
+      // Prefer the event's full date to a year in its label. A label such as
+      // "Decree 1400" is an identifier, while "Share in 2010" dates a statistic.
       const text = sub || value;
-      const inKey = !sub && label.search(WORLD_DATE_RX) >= 0;
+      const inKey = !sub && text.search(WORLD_DATE_RX) < 0 && label.search(WORLD_DATE_RX) >= 0;
       // Keep equivalent calendar dates and abbreviated alternatives on the back.
       const field = (inKey ? label : text)
         .replace(/(?: \(|, (?:or )?)\d+ [^,()]*? (?:Old|New) Style\)?/, "")
-        .replace(/[,;] (?:perhaps (?:from )?|surely by |mainly in the )[\d,.]+(?:th)?$/, "")
-        .replace(/ \(or \d+\)/, "");
+        .replace(/[,;] (?:perhaps (?:from )?|surely by |mainly in the )\d{1,3}(?:,\d{3}|\.\d+|th)?$/, "")
+        .replace(/ \(or \d+\)(?! – )/, "");
       const matches = [...field.matchAll(WORLD_DATE_RX)];
       matches.forEach((m, i) => {
         const answer = m[0];
@@ -248,18 +275,32 @@
         if (i) {
           const gap = before.slice(matches[i - 1].index + matches[i - 1][0].length);
           const separator = gap.includes("; ") ? "; " : ", ";
-          before = gap.includes(separator) ? gap.slice(gap.indexOf(separator) + 2) : gap.trimStart();
+          before = gap.includes(separator) ? gap.slice(gap.indexOf(separator) + 2)
+            : gap.trimStart().replace(/^(?:[:–] |and |to (?=c\. ))/, "");
         }
         if (i + 1 < matches.length) {
           const gap = after.slice(0, matches[i + 1].index - m.index - answer.length);
-          after = gap.split(gap.includes("; ") ? "; " : ", ")[0].trimEnd();
+          after = /^(?::| \(| –| (?:to|and|or)\b)/.test(gap) ? ""
+            : gap.split(gap.includes("; ") ? "; " : ", ")[0].trimEnd();
         }
-        const id = source.id + "-date-" + hashStr(label).toString(36) + (sub ? "-sub" : "") + (i ? "-" + i : "");
+        const id = source.id + "-date-" + hashStr(label).toString(36) + (occurrence > 1 ? "-row" + occurrence : "") +
+          (sub ? "-sub" : "") + (i ? "-" + i : "");
         (i || sub ? extra : rows).push({ id, label, answer, before, after, inKey, text });
       });
     }
     // Give each labelled fact a turn before asking a second date from the same row.
     const result = rows.concat(extra).slice(0, 4);
+    // Two censuses, terms of office or surveys can share an identical clue.
+    // Distinguish the requested entry without giving away another date.
+    for (const row of result) {
+      const same = result.filter(r => r.label === row.label && r.before === row.before && r.after === row.after);
+      if (same.length > 1) {
+        const periods = same.filter(r => /centur|millennium/.test(r.answer));
+        row.hint = same.length === 2 && periods.length === 1
+          ? (periods.includes(row) ? "in centuries" : "in years")
+          : "date " + (same.indexOf(row) + 1) + " of " + same.length;
+      }
+    }
     worldDateCache.set(source, { html: source.answerDate, rows: result });
     return result;
   }
@@ -272,22 +313,32 @@
   }
 
   function worldDateQuestion(source, row) {
-    // A year in the title would give away part of the answer.
-    const name = source.answer.replace(/ (?:of )?(?:\d{1,2} [A-Z][a-z]+ )?\d{4}$/, "");
+    const { label, before, after, answer } = row;
+    // Keep a year out of the question even when it is part of the title,
+    // a range in the deck name or just one component of the requested date.
+    const years = answer.match(/\b(?:1\d{3}|20\d{2}|\d+ (?:BCE|CE))\b/g) || [];
+    const givesAway = text => text.includes(answer) || years.some(year => text.includes(year));
+    const undated = text => givesAway(text) ? text.replace(WORLD_DATE_RX, "")
+      .replace(/\(\s*\)/g, "").trim().replace(/(?:,| of)$/, "").trim() : text;
+    // Initials and shortened labels on a data line are not sentence stops.
+    const expand = text => text.replace(/&KN\{([^}]+)\}/g, "$1")
+      .replace(/\bv\./g, "versus").replace(/\bCo\./g, "Company").replace(/\bSt\./g, "Saint")
+      .replace(/\b([A-Z]|No|Sec|dept|pres|trad|trans|d)\.(?= |$)/g, "$1");
+    const name = expand(undated(source.answer)).replace(/^(.+\?)$/, "“$1”");
     const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
     const term = dateTerm(name);
     const blank = '<span class="blank">_____</span>';
-    const { label, before, after, answer } = row;
     if (source.id === "wh-124") {
       if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers visited an oasis in the Jordan Valley just north of the Dead Sea.";
       if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + " on the western edge of the village, with an internal staircase and a wall half its height beside it.";
       if (label === "First city walls") return "The first city walls at " + term + " date to " + blank + ", long after villagers built a stone tower with a staircase inside it on the western edge of the settlement.";
     }
-    const plain = s => esc(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
-      .replace(/\bS\. /g, "South ").replace(/\bGen\. /g, "General ").replace(/\bc\. /g, "about ")
-      .replace(/\br\. /g, "reigned ").replace(/\bV\. Gordon/g, "V Gordon"));
+    const plain = s => esc(expand(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+      .replace(/\bU\.S\./g, "US").replace(/\bS\. (?=America|Levant)/g, "South ")
+      .replace(/\bGen\. /g, "General ").replace(/\bc\. /g, "about ")
+      .replace(/\br\. /g, "reigned ")));
     const gap = plain(before) + blank + plain(after);
-    const key = row.inKey ? gap : plain(label);
+    const key = row.inKey ? gap : plain(undated(label)) + (row.hint ? " (" + row.hint + ")" : "");
     const value = row.inKey ? plain(row.text) : gap;
     const cue = '<span class="date-cue"><strong>' + key + '</strong> ' + value + '</span>';
     // Reuse the subject's historical clue, inserting the date where the
@@ -304,7 +355,7 @@
     }
     const notes = [];
     const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
-    if (!before && !row.inKey && /^ [a-z]/.test(rest)) {
+    if (!before && !row.inKey && !row.hint && /^ [a-z]/.test(rest)) {
       const when = (day ? "on " : /ago$/.test(answer) ? "" : "in ") + blank;
       if (label === "Birth" && !after) notes.push(", born " + when + ",");
       if (label === "Death") notes.push(", who died " + when + ",");
@@ -316,7 +367,7 @@
         notes.push(", " + label.toLowerCase() + " " + when + plain(after.replace(/^,/, "")) + ",");
       }
     }
-    if (label === "Date" && !before && !after) {
+    if (label === "Date" && !before && !after && !row.hint) {
       if (day && !answer.includes("–") && !rest.startsWith(" on ")) notes.push(" on " + blank);
       else if (/Battle|Siege/.test(name) && /^ [a-z]/.test(rest) && !answer.includes("–")) notes.push(", fought in " + blank + ",");
     }
@@ -324,22 +375,32 @@
     for (const note of notes) {
       for (const head of heads) {
         const q = head + note + rest;
-        if (rest && worldDateFits(q) && !q.includes(answer)) return q;
+        // The house checker reads an initial “It” before an accented letter as a pronoun.
+        if (rest && worldDateFits(q) && !givesAway(q) && !/^<span class="date-term">It\b/.test(head)) return q;
       }
     }
-    // When the original sentence will not fit, identify the historical setting
-    // using the deck title. Leave dates out of both the title and the clue.
-    const topic = CARD_TO_NODE[source.id].title.replace(/,? \d{4}.*$/, "");
+    // When the original sentence will not fit, use the actual collection and
+    // deck. A deck can itself be named for the date being tested.
+    const collection = esc(datePracticeCollection(source.id).title);
+    const topic = CARD_TO_NODE[source.id].title;
     const subject = (/\bthe $/i.test(lead) ? "the " : "") + term;
     const prompt = "which date completes the entry “" + cue + "” on the timeline for " + subject + "?";
-    const chapter = "In the World History section on “" + esc(topic) + "”, " + prompt;
-    return worldDateFits(chapter) ? chapter : "In World History, " + prompt;
+    const chapter = "In the " + collection + " deck on “" + esc(topic) + "”, " + prompt;
+    if (!givesAway(chapter) && worldDateFits(chapter)) return chapter;
+    const general = "In the " + collection + " collection, " + prompt;
+    if (worldDateFits(general)) return general;
+    return "In the " + collection + " collection, which date belongs in the blank in this entry on the timeline for " + subject + " — “" + cue + "”?";
   }
 
+  // The setting belongs to the source deck, including in a pooled review or
+  // a resumed session. Hiding dates never deletes their schedules.
+  function deckDataQuestions(id) {
+    return deckOpt(id, "dataQuestions")?.value === true;
+  }
   // Read mastery live, including after Undo, an Again or a change of account.
   // Previously learned dates remain in the review alongside the first unfinished one.
   function unlockedWorldDates(id) {
-    if (!atCriterion(id)) return [];
+    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDataQuestions(CARD_TO_NODE[id].id)) return [];
     const rows = worldDateRows(CARD_BY_ID[id]);
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
@@ -352,6 +413,12 @@
       question: worldDateQuestion(source, row), answer: row.answer, answerText: row.answer };
   }
 
+  // Forecasts walk saved schedules directly, including paused date cards.
+  function scheduledCardAvailable(avail, id) {
+    const source = worldDateSource(id);
+    return avail.has(source) && (source === id || unlockedWorldDates(source).some(row => row.id === id));
+  }
+
   // Filter the rendered copy, after each row has received its original footnotes.
   // A date can be in a label, a value or its continuation. Match whole dates so
   // answering "146 BCE" doesn't shorten a different entry such as "229 – 146 BCE".
@@ -361,8 +428,16 @@
     for (const cell of box.querySelectorAll(".dt-k, .dt-v")) {
       const text = cell.firstChild;
       if (!text || text.nodeType !== 3 || !text.data.includes(answer)) continue;
-      const match = [...text.data.matchAll(WORLD_DATE_RX)].find((m) => m[0] === answer);
+      const original = text.data;
+      const match = [...original.matchAll(WORLD_DATE_RX)].find((m) => m[0] === answer);
       if (!match) continue;
+      // Keep compared statistics attached to their years. Removing "in 2011"
+      // from "2 cities in 1941 – 53 in 2011" would turn the count into a date range.
+      if (/\bin \d{4} (?:–|to) .+ (?:in|by) \d{4}$/.test(original)) {
+        text.data = original.replace(/\b(in|by) (\d{4})\b/g, (phrase, prep, year) =>
+          year !== answer ? phrase : prep === "by" ? "by then" : "that year");
+        continue;
+      }
       // Remove the date's connecting words and punctuation, keeping details
       // such as "over 8 metres tall" or "at Runnymede".
       const left = text.data.slice(0, match.index).trimEnd()
@@ -370,12 +445,23 @@
         .trimEnd().replace(/[,;:]$/, "");
       const right = text.data.slice(match.index + answer.length).replace(/^[\s,;:]+/, "");
       text.data = left && right ? left + ", " + right : left || right;
-      if (text.data || cell.classList.contains("dt-k")) continue;
+      if (cell.classList.contains("dt-k")) {
+        // A date can be the entire label ("By 63 BCE"). Keep the statistic
+        // alongside the answer with the same time relationship.
+        text.data = text.data.replace(/ of$/, "") || (/^By /i.test(original) ? "By then" :
+          /^After /i.test(original) ? "Afterwards" : /^From /i.test(original) ? "From then" : "At the time");
+        continue;
+      }
+      if (text.data) continue;
       if (cell.classList.contains("dt-sub")) { cell.remove(); continue; }
       const sub = cell.nextElementSibling;
       if (sub?.classList.contains("dt-sub")) {
         text.data = sub.textContent;
         sub.remove();
+      } else if (sub?.matches(".dt-k:empty")) {
+        // Older cards use an unlabelled row for a continuation.
+        sub.remove();
+        cell.remove();
       } else {
         cell.previousElementSibling.remove();
         cell.remove();
@@ -385,13 +471,16 @@
   }
 
   function withWorldDates(ids) {
-    if (!ids.some((id) => id.startsWith("wh-") && atCriterion(id))) return ids;
-    const out = [];
-    ids.forEach((id) => {
-      out.push(id);
-      if (id.startsWith("wh-")) unlockedWorldDates(id).forEach((r) => out.push(r.id));
+    let out;
+    ids.forEach((id, i) => {
+      if (out) out.push(id);
+      if (!S.cards[id]) return;
+      const rows = unlockedWorldDates(id);
+      if (!rows.length) return;
+      if (!out) out = ids.slice(0, i + 1);
+      rows.forEach((r) => out.push(r.id));
     });
-    return out;
+    return out || ids;
   }
 
   function cardYearBasis(c) {
@@ -3884,12 +3973,15 @@
      history for a card with no record; the archive itself is what the FSRS optimiser fits on, and
      deleting somebody's measurements because they re-started a deck is a different act from forgetting
      where they had got to. */
-  function resetEntryProgress(id) {
-    const ids = entryCardIds(id);
-    if (!ids.length) return 0;
+  function entryProgressIds(ids) {
     const set = new Set(ids);
-    // Reset progress on dates even if a lapse has locked them again.
+    // Both the reset and its confirmation include paused and locked dates.
     Object.keys(S.cards).forEach((cid) => { if (set.has(worldDateSource(cid))) set.add(cid); });
+    return set;
+  }
+  function resetEntryProgress(id) {
+    const set = entryProgressIds(entryCardIds(id));
+    if (!set.size) return 0;
     let n = 0;
     set.forEach((cid) => {
       if (S.cards && S.cards[cid]) { delete S.cards[cid]; n++; }
@@ -7426,7 +7518,7 @@
       Object.keys(S.cards).forEach((id) => {
         const c = S.cards[id];
         if (!c || !c.due || c.status === "new") return;
-        if (isSuspended(id) || !avail.has(worldDateSource(id))) return;   // set aside or in a coming-soon collection: not work
+        if (isSuspended(id) || !scheduledCardAvailable(avail, id)) return;
         const d = Math.round((c.due - t) / DAY);
         if (d >= 0 && d <= LOAD_DAYS) due[d] = (due[d] || 0) + 1;
       });
@@ -8151,7 +8243,7 @@
     const buckets = new Array(days).fill(0);
     let backlog = 0;
     Object.keys(cards).forEach((id) => {
-      if (susp[id] || !avail.has(worldDateSource(id))) return;                 // suspended, or inside a coming-soon collection
+      if (susp[id] || !scheduledCardAvailable(avail, id)) return;
       const due = cards[id].due;
       if (!due) return;
       if (due <= end.getTime()) { buckets[0] += 1; if (due < Date.now()) backlog += 1; return; }
@@ -9165,7 +9257,7 @@
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
-  const DECK_OPT_INHERIT = ["order", "random", "answerMode", "autoSpeak", "burySiblings", "pairNew"];
+  const DECK_OPT_INHERIT = ["order", "random", "answerMode", "dataQuestions", "autoSpeak", "burySiblings", "pairNew"];
   function entryChain(id) {
     const out = [], seen = new Set();
     const push = (e) => { if (e && typeof e === "string" && !seen.has(e)) { seen.add(e); out.push(e); } };
@@ -25509,9 +25601,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      this window only has to cover a DELIBERATE tap made too early. A full second is long enough that a reader
      reaching straight for a row would meet a sheet that ignores them, which is the same complaint again. */
   const DECK_SHEET_ARM_MS = 500;
-  function closeDeckMenu() { if (_deckMenuClose) _deckMenuClose(); }
+  function closeDeckMenu() { if (_deckMenuClose) _deckMenuClose(false); }
   // one shell for the sheet and its two dialogs, so Escape, the backdrop and the focus trap are written once
-  function deckSheet(labelText, innerHTML, wire) {
+  function deckSheet(labelText, innerHTML, wire, onDismiss) {
     closeDeckMenu();
     const ov = document.createElement("div");
     ov.className = "deck-menu";
@@ -25539,12 +25631,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        otherwise entirely animated. The overlay is un-hit-testable the instant `closing` lands, so the
        gesture is finished immediately whatever the paint is still doing, and `_deckMenuClose` is cleared
        at the same moment: a second close (Escape over a backdrop click) must not restart the timer. */
-    const close = () => {
+    const close = (dismissed = true) => {
       if (_deckMenuClose !== close) return;
       _deckMenuClose = null;
       document.removeEventListener("keydown", onKey, true);
       if (!motionOff()) { ov.classList.add("closing"); setTimeout(() => ov.remove(), DECK_SHEET_OUT_MS); }
       else ov.remove();
+      // Navigation and a page repaint already rebuild the underlying view.
+      if (dismissed && onDismiss) onDismiss();
     };
     function onKey(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } }
     document.addEventListener("keydown", onKey, true);
@@ -25805,13 +25899,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const mode = deckAnswerMode(id);
     const modeLabel = { choice: "Multiple choice", write: "Write" };
     const modeNote = { choice: "Switch to Write", write: "Switch to multiple choice" };
+    const canStudyDates = !!datePracticeRoot(NODE_BY_ID[id]);
+    const datesOn = "Practise dates after three days of correct recall";
+    const datesOff = "Only the original cards appear";
+    let datesChanged = false;
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
        sit at the right of the row in the review list, where it competed with the deck's name for a 390px
        line; the bar stays there and says the same thing at a glance, and the count is here, where a reader
        who wants the number has come to look. Derived from the card records like every other figure in this
        sheet, so it answers for a deck, for a community deck, for the Card-of-the-day list and for the
        pooled review alike. */
-    const ids = entryCardIds(id), total = ids.length, studied = ids.filter(isSeen).length;
+    const ids = entryCardIds(id), total = ids.length, visibleStudied = ids.filter(isSeen).length;
+    const saved = canStudyDates || isGroup || isReview || id === COTD_ENTRY
+      ? [...entryProgressIds(ids)].filter(isSeen) : null;
+    const studied = saved ? saved.length : visibleStudied;
+    const includesDates = saved?.some(cid => worldDateSource(cid) !== cid);
     // the catalogue deck files behind this row, if any — see entryLangDecks
     const redlDecks = entryLangDecks(id);
     // the nearest row above this one, and whatever this one has been given of its own — see clearDeckOverrides
@@ -25831,10 +25933,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<div class="dm-head"><div class="dm-headmain"><span class="dm-title">' + esc(info.title) + "</span>" +
         (isReview ? '<span class="dm-where">Applies to every added deck</span>'
                   : (info.parent ? '<span class="dm-where">' + esc(info.parent) + "</span>" : "")) + "</div>" +
-        (total ? '<span class="dm-studied">' + studied + "/" + total + " studied</span>" : "") + "</div>" +
+        (total ? '<span class="dm-studied">' + visibleStudied + "/" + total + " studied</span>" : "") + "</div>" +
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
       (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
+      (canStudyDates ? swRow("dataQuestions", "Data questions", datesOn, datesOff,
+        deckDataQuestions(id), false, fromMark(["dataQuestions"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
@@ -25907,7 +26011,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          destructive row on a deck the reader has never opened is a row that can only disappoint. It sits
          with the other destructive rows and carries their red. */
       (studied ? item("resetprog", "Reset progress",
-        "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing, "dm-danger") : "") +
+        "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing +
+        (includesDates ? ", including data questions" : ""), "dm-danger") : "") +
       (isGroup ? item("ungroup", "Ungroup", "Take the group apart — the decks inside stay in your review", "dm-danger")
        : isReview ? "" : item("remove", "Remove",
            isLang ? "Take every deck of this language out of the daily study"
@@ -25917,8 +26022,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          behind it; a switch is a setting, and taking the sheet away is what makes a reader wonder
          whether the throw landed. And it must not repaint either, which is the part worth writing down:
          render() closes this very sheet (closeDeckMenu is in its list), so a switch that repainted would
-         dismiss itself on every flip. Nothing on the page behind depends on either setting — both
-         change what a SESSION deals out, not what the home page shows — so there is nothing to repaint.
+         dismiss itself on every flip. Data questions change the home counts, so the sheet updates its
+         own total immediately and refreshes the home page in place upon dismissal.
          The row's own note is rewritten instead, and it says what the switch is now doing rather than
          what it could be changed to, so the sheet reads as a sentence in both positions. */
       /* The bury row's value is DERIVED while pairing is on, so throwing pairing has to re-state it here —
@@ -25985,7 +26090,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           sw.classList.toggle("on", on);
           sw.setAttribute("aria-checked", on ? "true" : "false");
           markOwn(rowEl);
-          if (rowEl.dataset.act === "pair") {
+          if (rowEl.dataset.act === "dataQuestions") {
+            setDeckLimits(id, { dataQuestions: on });
+            bumpLoadMap();
+            datesChanged = true;
+            note.textContent = on ? datesOn : datesOff;
+            const count = ov.querySelector(".dm-studied");
+            if (count) {
+              const cards = entryCardIds(id);
+              count.textContent = cards.filter(isSeen).length + "/" + cards.length + " studied";
+            }
+          } else if (rowEl.dataset.act === "pair") {
             setDeckPairNew(id, on);
             note.textContent = on ? "The day's new words arrive both ways, spaced apart"
                                   : "Each direction is introduced in its own pass, forward first";
@@ -26009,6 +26124,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (act === "browse") { close(); route("browse"); return; }
         if (act === "follow") {
           clearDeckOverrides(id);
+          if (own.includes("dataQuestions")) {
+            datesChanged = true;
+            DL_MEMO = {};
+            bumpLoadMap();
+          }
           close();
           toast("Following " + entryInfo(followFrom).title);
           return;
@@ -26099,6 +26219,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         render();
         toast(isLang ? "Removed from the daily study" : "Removed from review");
       }));
+    }, () => {
+      if (datesChanged && current.name === "home") renderInPlace();
     });
   }
   // the banner's sheet is the deck sheet, one level up — see openDeckMenu
@@ -39722,10 +39844,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // A third recall can open a date during a session. Offer it at the end,
   // after intervening cards, without exceeding the day's new-card allowance.
   function updateWorldDateQueue(queue, scope, id, wasLearned) {
-    if (!id.startsWith("wh-")) return queue;
     const named = scope.type === "card" && id === scope.id;
     if (wasLearned === atCriterion(id) && !named) return queue;
     const source = worldDateSource(id);
+    const collection = datePracticeCollection(source);
+    if (!collection) return queue;
     const dates = unlockedWorldDates(source);
     if (!atCriterion(id)) {
       // A missed prerequisite pauses its successors without losing their progress.
@@ -39747,10 +39870,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const remaining = deckNewRemaining(entry);
     if (!remaining) return queue;
     if (queue.filter((q) => !isSeen(q)).length >= remaining) {
-      // Only defer a still-unseen World History subject, never a review,
+      // Only defer a still-unseen subject in this collection, never a review,
       // a date already earned, or another deck's share of a pooled session.
       if (scope.type === "review") return queue;
-      const slot = queue.findLastIndex((q) => /^wh-\d+$/.test(q) && !isSeen(q));
+      const slot = queue.findLastIndex((q) => !isSeen(q) && rootCollectionOf(CARD_TO_NODE[q]) === collection);
       if (slot < 0) return queue;
       queue.splice(slot, 1);
     }
@@ -45729,7 +45852,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const pattern = shape(card.answer);
     const local = [], pool = [], fallback = [];
     const seen = new Set([worldDateKey(card.answer)]);
-    for (const id of subtreeCardIds(COLLECTION_BY_ID["col-8"])) {
+    for (const id of subtreeCardIds(datePracticeCollection(card.dateSource.id))) {
       if (id === card.dateSource.id) continue;
       const source = CARD_BY_ID[id];
       for (const r of worldDateRows(source)) {
