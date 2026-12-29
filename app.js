@@ -32525,7 +32525,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // and its book/chapter/letter), shown small under the speaker; a quote whose wording is traditional
   // rather than traceable to a passage says so plainly rather than borrowing a citation it hasn't earned.
   // o = the passage as its writer set it down (text, speaker and source in that language, plus its BCP-47
-  // tag), revealed by the translate button beside the author. A quote carries one ONLY where the wording is documented:
+  // tag), kept for when daily quote originals are enabled. A quote carries one ONLY where the wording is documented:
   // Bacon wrote his essay in English, and where the exact original could not be verified there is no `o`
   // rather than a plausible-looking reconstruction — the same rule the cards and glossary run on.
   /* TWO OF THESE CARRY NO `o` BLOCK AND NEVER WILL (Aug 2026, on request that a quote with no
@@ -32941,11 +32941,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function quoteIsEdited(key) { return !!(ADMIN_EDITS.quotes && Object.prototype.hasOwnProperty.call(ADMIN_EDITS.quotes, key)); }
   function quoteIsShipped(key) { return SHIPPED_QUOTES.some((q) => q.t === key); }
-  // The translate button switches the words, speaker and source together.
-  // Both halves are in the DOM and one is `hidden`, so the
-  // toggle is a class flip with nothing to re-render. The original carries `notranslate`: it is the one
-  // thing on the page the i18n engine must leave alone, or a Spanish reader would click through to
-  // Spanish. A quote with no verified original still advances on a double tap.
+  // Keep the originals editable, but leave both the alternate text and its switch out of Home.
+  const DQ_ORIGINALS = false;
   /* The quote moves on by itself every DQ_PERIOD (Oct 2026, on request): `_dqStep` is how many quotes past
      the day's own pick the reader has been carried this visit. It lives outside the page's render, so a
      re-render (a setting, a sync) keeps the quote on screen rather than snapping back to the day's first. */
@@ -32977,7 +32974,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function dailyQuoteHTML() {
     const q = QUOTES[QUOTE_ORDER[(dayIndex() + _dqStep) % QUOTE_ORDER.length]];
-    const o = q.o;
+    const o = DQ_ORIGINALS && q.o;
     const pair = (en, orig) =>
       '<span class="dq-live">' + esc(en) + "</span>" +
       (o ? '<span class="dq-orig notranslate" lang="' + esc(o.lang) + '" hidden>' + esc(orig) + "</span>" : "");
@@ -63650,7 +63647,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           field("qT", "the quote", q.t) +
           field("qA", "who said it", q.a) +
           field("qS", "where it comes from", q.s, "— the work and its book, chapter or letter") +
-          '<div class="q-form-sub">The original, as its writer set it down. The translate button beside the author on Home shows this version. ' +
+          '<div class="q-form-sub">The original, as its writer set it down. ' +
             'Leave the language blank where the exact original cannot be verified — a plausible-looking reconstruction is worse than no original at all.</div>' +
           field("qOL", "original language", o.lang || "", "— a BCP-47 tag: la, grc, lzh, sa, fro…") +
           field("qOT", "the original words", o.t || "") +
