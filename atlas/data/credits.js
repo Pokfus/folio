@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-29T10:58:00.155Z",
+ "generated": "2026-12-29T20:20:17.890Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 697,
  "sources": [
@@ -683,6 +683,30 @@ window.ATLAS_CREDITS = {
        "series": "scotland",
        "date": "2026-12-28",
        "what": "Kingdom of Scotland 5996.0 scotland 1300–1300, exclude component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "england",
+       "date": "2026-12-29",
+       "what": "Keep only Cliopatria 4744.1 for Henry I after the death of William II.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "leon_castile",
+       "date": "2026-12-29",
+       "what": "Keep only Cliopatria 4727.1 for Alfonso VI outside the lordship of Valencia.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "normandy",
+       "date": "2026-12-29",
+       "what": "Keep only Cliopatria 4744.0 for Robert Curthose after his return from crusade.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "valencia",
+       "date": "2026-12-29",
+       "what": "Keep only Cliopatria 4727.0 for the lordship of Rodrigo Díaz and Jimena before the evacuation.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],

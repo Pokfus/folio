@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**693 seats** (129 capital statements, 564 card-place years) over the card-linked polities; **127 (polity, seat, step) rows fail**, which is **53 entries over 45 polities** once steps are merged into year intervals.
+**725 seats** (129 capital statements, 596 card-place years) over the card-linked polities; **130 (polity, seat, step) rows fail**, which is **54 entries over 46 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 52 | 123 |
+| source | 53 | 126 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -104,6 +104,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | japan_transition | Battle of Sekigahara (card, jp-406) | 1600 CE | 40.3 | 40.3 | source | the raw row leaves it 40.3 km outside; the point lies in japan_west |
 | joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
 | kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
+| liao_dynasty | Kaesong (card, ko-339) | 1097 CE, 1101 CE | 158.5 | 158.3 | source | the raw row leaves it 158.3 km outside; the point lies in goryeo |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
