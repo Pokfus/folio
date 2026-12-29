@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10998 | the title is the article |
-| `redirect-variant` | 573 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11066 | the title is the article |
+| `redirect-variant` | 578 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 997 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1009 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 235 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 116 | only a disambiguation page; no link could be chosen |
-| `none` | 1423 | nothing matched; no link |
+| `section-redirect` | 238 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
+| `none` | 1434 | nothing matched; no link |
 
-**12701 of 14482 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12786 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (997)
+## Redirected to a differently named article — check each (1009)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -98,6 +98,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-253` **double helix** → [Nucleic acid double helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix) (from `Double helix`)
 - `bio-254` **base pairing** → [Base pair](https://en.wikipedia.org/wiki/Base_pair) (from `Base pairing`)
 - `bio-272` **repetitive DNA** → [Repeated sequence (DNA)](https://en.wikipedia.org/wiki/Repeated_sequence_(DNA)) (from `Repetitive DNA`)
+- `bio-325` **CRISPR genome editing** → [CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing) (from `CRISPR genome editing`)
+- `bio-329` **personalised medicine** → [Personalized medicine](https://en.wikipedia.org/wiki/Personalized_medicine) (from `Personalised medicine`)
+- `bio-335` **evolutionary adaptation** → [Adaptation](https://en.wikipedia.org/wiki/Adaptation) (from `Evolutionary adaptation`)
+- `bio-336` **evolutionary fitness** → [Fitness (biology)](https://en.wikipedia.org/wiki/Fitness_(biology)) (from `Evolutionary fitness`)
+- `bio-338` **stabilising selection** → [Stabilizing selection](https://en.wikipedia.org/wiki/Stabilizing_selection) (from `Stabilising selection`)
+- `bio-341` **artificial selection** → [Selective breeding](https://en.wikipedia.org/wiki/Selective_breeding) (from `Artificial selection`)
+- `bio-342` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
+- `bio-345` **homologous structures** → [Homology (biology)](https://en.wikipedia.org/wiki/Homology_(biology)) (from `Homologous structures`)
+- `bio-346` **analogous structures** → [Convergent evolution](https://en.wikipedia.org/wiki/Convergent_evolution) (from `Analogous structures`)
+- `bio-347` **vestigial structures** → [Vestigiality](https://en.wikipedia.org/wiki/Vestigiality) (from `Vestigial structures`)
+- `bio-351` **antibiotic resistance** → [Antimicrobial resistance](https://en.wikipedia.org/wiki/Antimicrobial_resistance) (from `Antibiotic resistance`)
+- `bio-389` **bottleneck effect** → [Population bottleneck](https://en.wikipedia.org/wiki/Population_bottleneck) (from `Bottleneck effect`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1175,7 +1187,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (116)
+## Disambiguation pages that could not be settled (117)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1184,6 +1196,7 @@ Pick the right article by hand, or leave the card without a link.
 - `astro-213` **fireball** — `Fireball` is a disambiguation page; its links: `Fireball (meteor)`, `The Fireball`, `The Fireballs`, `Atomic Fireball`, `Augusta FireBall`, `Fireball (dinghy)`
 - `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
+- `bio-333` **biological variation** — `Biological variation` is a disambiguation page
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
 - `cnh-153` **Jin** — `Jin` is a disambiguation page; its links: `Jin dynasty (266–420)`, `Jin dynasty (1115–1234)`, `Jin (Later Tang precursor)`, `Later Jin (Five Dynasties)`, `Jin (Chinese state)`, `Jîn`
 - `cnh-166` **Li Kui** — `Li Kui` is a disambiguation page; its links: `Li Kui (legalist)`, `Li Kui (chancellor)`, `Li Kui (Water Margin)`
@@ -1306,7 +1319,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (235)
+## Section redirects — no dedicated page (238)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1361,6 +1374,9 @@ Wikipedia treats these as part of another article. No link.
 - `bio-264` **replication fork** — `Replication fork` only redirects into `DNA replication#Replication fork`
 - `bio-265` **leading and lagging strands** — `Leading and lagging strand` only redirects into `DNA replication#Replication fork`
 - `bio-284` **codon** — `Codon` only redirects into `Genetic code#Codons`
+- `bio-309` **histone modification** — `Histone modification` only redirects into `Histone#Histone modification`
+- `bio-321` **plasmid vector** — `Plasmid vector` only redirects into `Plasmid#Vectors`
+- `bio-361` **fixity of species** — `Fixity of species` only redirects into `History of evolutionary thought#Pre-evolutionary thought`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1546,7 +1562,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1423)
+## No article found (1434)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1660,6 +1676,17 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-296` **silent, missense and nonsense mutations** — search suggests `Missense mutation`, `Silent mutation`, `Point mutation`, `Mutation`, `De novo mutation`
 - `bio-298` **sickle cell anaemia**
 - `bio-300` **genotype–phenotype relationship** — search suggests `Genotype`, `Phenotype`, `Glossary of genetics and evolutionary biology`, `Dominance (genetics)`, `Index of evolutionary biology articles`
+- `bio-302` **prokaryotic gene regulation** — search suggests `Prokaryote`, `Regulation of gene expression`, `Gene`, `Reporter gene`, `Operon`
+- `bio-304` **eukaryotic gene regulation** — search suggests `Gene`, `Regulation of gene expression`, `Reporter gene`, `Cell (biology)`, `Epigenetics`
+- `bio-306` **enhancers and silencers** — search suggests `Silencer (genetics)`, `Cis-regulatory element`, `Enhancer (genetics)`, `Transcription (biology)`, `Exonic splicing enhancer`
+- `bio-330` **genetic ethics** — search suggests `Evolutionary ethics`, `Synthetic biology`, `Genetic variation`, `Evolutionary biology`, `Polymorphism (biology)`
+- `bio-349` **molecular evidence for evolution** — search suggests `History of molecular evolution`, `Molecular evolution`, `Evolution`, `Molecular clock`, `Biology`
+- `bio-359` **teleological thinking in evolution** — search suggests `Teleology in biology`, `Teleological argument`, `Teleology`, `Life`, `Evolution`
+- `bio-360` **constraints on natural selection** — search suggests `Natural selection`, `Adaptationism`, `Sexual selection in flowering plants`, `Spandrel (biology)`, `Adaptation`
+- `bio-370` **reception of Darwinism** — search suggests `Neural Darwinism`, `History of evolutionary thought`, `Taxonomy (biology)`, `On the Origin of Species`, `The eclipse of Darwinism`
+- `bio-385` **Hardy–Weinberg equation** — search suggests `Hardy–Weinberg principle`, `Genotype frequency`, `List of equations`, `Index of evolutionary biology articles`, `F-statistics`
+- `bio-386` **departures from Hardy–Weinberg equilibrium** — search suggests `Genetic equilibrium`, `Panmixia`, `Linkage disequilibrium`
+- `bio-391` **mutational variation** — search suggests `Genetic variation`, `Mutation`, `Polymorphism (biology)`, `Mutationism`, `Neutral mutation`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`
