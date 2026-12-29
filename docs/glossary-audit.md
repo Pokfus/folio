@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2432 · ongoing.** 17,934 terms, 462 complete, 589 in research, 194 blocked, 16,689 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2433 · ongoing.** 17,934 terms, 462 complete, 589 in research, 194 blocked, 16,689 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Korea cards `ko-901`–`ko-1000` add 100 terms to the screening queue. Each answer has one unambiguous match. The name *gut ritual* keeps the ceremony separate from the anatomical sense of *gut*. The 34 dated headings identify periods, works or historical milestones. The other 66 cover practices, objects and concepts without a single defining date.
 
