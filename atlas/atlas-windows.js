@@ -2298,7 +2298,7 @@
       const high = wide.filter((e) => e.off > 0).length, low = wide.length - high;
       const trend = [high && high + " high", low && low + " low", errors.length > wide.length && (errors.length - wide.length) + " spot on"].filter(Boolean).join(" · ");
       const best = errors.sort((a, b) => Math.abs(a.off) - Math.abs(b.off))[0];
-      const recap = rounds.map((r, i) => `<li><span><b>${results[i] ? "✓" : "✗"} ${esc(r.a.n)} – ${esc(r.b.n)}</b>
+      const recap = rounds.map((r, i) => `<li><span><b>${results[i] ? '<span class="hf-mark ok">✓</span>' : '<span class="hf-mark no">✗</span>'} ${esc(r.a.n)} – ${esc(r.b.n)}</b>
         <small>${fmt(r.km)}${Number.isFinite(guesses[i]) ? " · You guessed " + fmt(guesses[i]) : ""}${best?.i === i ? " · Closest" : ""}</small></span>
         ${results[i] ? "" : `<button class="btn ghost" type="button" data-hf-retry="${i}" aria-label="Practise ${esc(r.a.n)} to ${esc(r.b.n)}">Practise</button>`}</li>`).join("");
       formEl.hidden = true; fbEl.innerHTML = trend +
