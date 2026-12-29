@@ -205,6 +205,9 @@ const isInitial = (w) => w.length === 1;
    says): all three must match, so it can never quietly excuse a different fault on
    the same paper.  Add one only after reading the article's own byline. */
 const CROSSREF_WRONG = [
+  // The byline at https://pmc.ncbi.nlm.nih.gov/articles/PMC2722355/ puts the CBOL Plant
+  // Working Group first. Crossref starts with the first individual contributor (bio-458).
+  ["10.1073/pnas.0905845106", "CBOL Plant Working Group", "Peter M. Hollingsworth"],
   // The article byline and author metadata at https://pmc.ncbi.nlm.nih.gov/articles/PMC4033271/
   // spell Johannes Müller with ü. Crossref misdecodes its two UTF-8 bytes (bio-375, 376 and 399).
   ["10.3389/fgene.2014.00138", "Johannes Müller", "Johannes M\u00c3\u00bcller"],
