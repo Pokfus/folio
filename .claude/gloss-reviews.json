@@ -6660,10 +6660,10 @@
     "issues": []
   },
   "Callisto_(moon)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "d9ded96a815128c121cc",
-    "cardDigest": "41e5b7da8ad58faea986",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "2ebff207ace09a8d641d",
+    "cardDigest": "8fe7dee3adab1bbc2705",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6672,24 +6672,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
-    "related": "improved",
-    "notes": "Compared astro-172 and NASA on the two different size rankings. OpenStax distinguishes the gravity evidence for incomplete separation from the possible salty ocean. Removed the link from the spacecraft to Galileo the person. The nine-frame Voyager 2 mosaic is a later BY-SA work by zelario12. Retained the moon alias and checked the article. No terrestrial map.",
+    "cards": "improved",
+    "related": "ok",
+    "notes": "Compared NASA’s individual date with Galileo’s observations of three points on 7 January and four on 13 January 1610. Matched astro-172 and checked radius, period, partial differentiation and ocean uncertainty. No surface age or encounter as heading, no Earth window. Checked short name, moon classification, Jupiter links and destination, distinguishing astronomer from spacecraft. Verified zelario12’s CC BY-SA 2.0 Voyager 2 mosaic, nine clear views plus four colour frames, against the globe. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d9ded96a815128c121cc",
+        "cardDigest": "41e5b7da8ad58faea986",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "improved",
+        "notes": "Compared astro-172 and NASA on the two different size rankings. OpenStax distinguishes the gravity evidence for incomplete separation from the possible salty ocean. Removed the link from the spacecraft to Galileo the person. The nine-frame Voyager 2 mosaic is a later BY-SA work by zelario12. Retained the moon alias and checked the article. No terrestrial map.",
+        "issues": []
+      }
+    ]
   },
   "Ceres_(dwarf_planet)": {
     "reviewedOn": "2026-12-26",
@@ -9021,10 +9041,10 @@
     ]
   },
   "Calcium–aluminium-rich_inclusion": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0633b1b01361fec0a4df",
-    "cardDigest": "f831f30f8231ef6c9628",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "e238b89d324dd5eaf7c5",
+    "cardDigest": "53d867a2678b13713ee6",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9033,25 +9053,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Pfalzner on uranium and lead ages and Desch on magnesium excess with astro-101 and Aluminium-26. Confirmed both abbreviated forms. Identified the pale flecks, avoiding confusion with the central grey area of Dmadeo’s CC BY-SA 3.0 image. Checked the isotope link and enlarged slice and notes in both readers. No terrestrial subject.",
+    "notes": "Checked CAI, CAIs, plural, classification, related elements and chondrites, destination and astro-101. Matched the approximate radiometric ages on both surfaces. Kept the modelled zero point distinct from individual dates and the disputed onset of chondrule formation. The fall on 8 February 1969 belongs to Allende alone. No terrestrial area for the class. Inspected Dmadeo’s AMNH specimen and CC BY-SA 3.0 attribution. Corrected the alt text to locate the pale specks on the cut face. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0633b1b01361fec0a4df",
+        "cardDigest": "f831f30f8231ef6c9628",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Pfalzner on uranium and lead ages and Desch on magnesium excess with astro-101 and Aluminium-26. Confirmed both abbreviated forms. Identified the pale flecks, avoiding confusion with the central grey area of Dmadeo’s CC BY-SA 3.0 image. Checked the isotope link and enlarged slice and notes in both readers. No terrestrial subject.",
+        "issues": []
+      }
+    ]
   },
   "Cheonsang_Yeolcha_Bunyajido": {
     "reviewedOn": "2026-12-26",
@@ -11027,10 +11066,10 @@
     ]
   },
   "Calico": {
-    "reviewedOn": "2026-12-26",
-    "digest": "1879c5021efd8631c2fb",
-    "cardDigest": "773c75f52f29ce6e627b",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "01c2a7535b3cb4e38904",
+    "cardDigest": "bc58918cbba0d31419ca",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -11039,25 +11078,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared in-896 with the Calico entry in Hobson-Jobson and the Gazetteer discussion of town-specific print traditions. Checked Lucknow and Malabar Coast destinations. Verified Clem Rutter’s CC BY-SA 3.0 fabric and centimetre ruler at full size and tested notes and zoom on both screens. The name derives from a port but the material is widely made.",
+    "notes": "Checked the plain cloth and printed variants, name from Calicut, cotton and India links, tags and destination. The English quotations, regional printing traditions and two laws do not date the fabric. No single origin date or bounded territory. Corrected in-896 against the statute and Lords journal, separating use restrictions, re-export, assent and commencement. Inspected Clem Rutter’s modern bag fabric, scale and CC BY-SA 3.0 rights on both surfaces. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1879c5021efd8631c2fb",
+        "cardDigest": "773c75f52f29ce6e627b",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared in-896 with the Calico entry in Hobson-Jobson and the Gazetteer discussion of town-specific print traditions. Checked Lucknow and Malabar Coast destinations. Verified Clem Rutter’s CC BY-SA 3.0 fabric and centimetre ruler at full size and tested notes and zoom on both screens. The name derives from a port but the material is widely made.",
+        "issues": []
+      }
+    ]
   },
   "Cenotaph": {
     "reviewedOn": "2026-12-26",

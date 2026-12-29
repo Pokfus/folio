@@ -2530,8 +2530,14 @@
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
-    const age = /^\D*(\d[\d,]*)(?:\s*-\s*(\d[\d,]*))?\s+years ago\b/i.exec(t);
-    if (age) return 1950 - Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([GMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    if (age) {
+      // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
+      // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
+      const scale = { gya: 1e9, mya: 1e6, kya: 1e3, billion: 1e9, million: 1e6, thousand: 1e3, years: 1 };
+      const oldest = Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
+      return 1950 - Math.round(oldest * scale[age[3].toLowerCase().split(" ")[0]]);
+    }
     t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
     t = t.replace(/(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, n, era) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
@@ -39857,7 +39863,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Mya|kya|BP)\b|years ago/.test(s)) return -1000000;
+    if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;

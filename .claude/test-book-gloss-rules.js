@@ -34,8 +34,19 @@ check("the <gloss-date-rule> block is in app.js", g0 > 0 && g1 > g0);
 const { glossTermStart, bookLastYear } = (0, eval)("(function(){" + app.slice(g0, g1) + "; return { glossTermStart, bookLastYear }; })()");
 const T = [["c. 145 – 86 BCE", -145], ["1881–1936", 1881], ["7 December 1941", 1941], ["Founded 1636", 1636], ["16 July 1945", 1945], ["5th – 3rd century BCE", -500],
   ["9th century CE", 801], ["c. 3,100 – 30 BCE", -3100], ["29 BCE – 9 CE", -29], ["c. 2.6 Mya – 11,500 BP", -1000000], ["Iron Age – Roman period", null], ["from 1940", 1940]];
+T.push(["c. 4.568 – 4.567 Gya", -1000000]);
 const badT = T.filter(([d, y]) => glossTermStart(d) !== y);
 check("a glossary date's first year is read in every form the glossary writes", !badT.length, JSON.stringify(badT.map(([d]) => [d, glossTermStart(d)])));
+// The glossary sort needs the actual year even when the book rule only needs a prehistory flag.
+const sortCases = [
+  ["c. 4.568 – 4.567 Gya", 1950 - 4568000000], ["c. 298.9 – 251.9 million years ago", 1950 - 298900000],
+  ["oldest tools c. 2.03 Mya", 1950 - 2030000], ["c. 2.6 Mya – 11,500 BP", 1950 - 2600000],
+  ["12.5 kya", 1950 - 12500], ["11,000 – 12,000 years ago", 1950 - 12000], ["First observed 7 January 1610", 1610]
+];
+const sortFns = ["glossDatesFlat", "glossStartYear"].map(name => app.match(new RegExp("  function " + name + "\\([^]*?\\n  }"))[0]);
+const sortedYear = new Function("window", sortFns.join("\n") + "\nreturn glossStartYear;")({ GLOSSARY_DATES: sortCases.map(([d]) => d) });
+const badSort = sortCases.filter(([, year], i) => sortedYear(i) !== year);
+check("the glossary sorts ages before historical dates and respects shared units", !badSort.length, JSON.stringify(badSort));
 const B = [["c. 58–50 BCE", -58, -50], ["c. 500 BCE – 200 CE", -500, 200], ["c. 1469–70, printed 1485", 1469, 1470], ["c. 1550–50 BCE", -1550, -50], ["5th–3rd century BCE", -500, -201],
   ["1265–1274, unfinished", 1265, 1274], ["c. 1000 BCE – c. 300 CE", -1000, 300], ["early 2nd century CE", 115, 200], ["1605 & 1615", 1605, 1615], ["14th century, first printed 1522", 1301, 1400]];
 const badB = B.filter(([w, y, e]) => bookLastYear({ written: w, year: y }) !== e);

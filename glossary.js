@@ -25061,7 +25061,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Benben": "Attested under Pepi II, c. 2278 – 2184 BCE",
 "Block_statue": "From c. 1985 BCE into Roman times",
 "Bombard": "Large siege guns in Europe by 1412",
-"Bow_and_arrow": "Possible use c. 80,000 years ago"
+"Bow_and_arrow": "Possible use c. 80,000 years ago",
+"Calcium–aluminium-rich_inclusion": "c. 4.568 – 4.567 Gya",
+"Callisto_(moon)": "First observed 7 January 1610"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
