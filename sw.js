@@ -148,7 +148,7 @@ self.addEventListener("notificationclick", (e) => {
   }));
 });
 
-const CACHEABLE = /\.(js|css|json|svg|png|jpg|jpeg|webp|woff2?|bin)$/i;   // bin: the Atlas v2 topology (atlas/data/*.bin), Oct 2026
+const CACHEABLE = /\.(js|css|json|svg|png|jpg|jpeg|webp|pack|woff2?|bin)$/i;   // bin: the Atlas v2 topology (atlas/data/*.bin), Oct 2026
 
 self.addEventListener("fetch", (e) => {
   const req = e.request;
