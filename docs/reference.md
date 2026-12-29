@@ -6789,7 +6789,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     a quote's shipped English text, never its index** — an index moves the moment one is inserted above it.
     A **translate button beside the author** switches languages when the entry has an `o` block.
     The figure keeps its height during the crossfade. Readers can select the words, double-tap to
-    advance or wait for the next quote after 20 seconds. The day's quote follows
+    advance or wait for the next quote after 30 seconds. The day's quote follows
     **`QUOTE_ORDER`**, not the array: no author two days running and none more than twice in seven, solved on
     a circle so the rule holds for ever, rebuilt at load — so **adding quotes needs no thought, but the pool
     must stay solvable** (`test-daily-quote.js`).
