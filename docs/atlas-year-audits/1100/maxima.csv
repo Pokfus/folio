@@ -1,0 +1,327 @@
+id,key,recorded_year,measured_year,km2,proposal_key,proposed_year,new_km2,questions,year_change,key_change
+pol:abbasid,Abbasid Caliphate,778,778,8130045.0,Abbasid Caliphate,778,8130045.0,[],False,False
+pol:achaean_league,Achaean League,-210,-210,11819.0,Achaean League,-210,11819.0,[],False,False
+pol:achaemenid,Achaemenid Empire,-480,-480,5627261.0,Achaemenid Empire,-480,5627261.0,"[""hs-101""]",False,False
+pol:aetolian_league,Aetolian League,-208,-208,13323.0,Aetolian League,-208,13323.0,[],False,False
+pol:ahmadnagar,Ahmadnagar Sultanate,1600,1600,56446.0,Ahmadnagar Sultanate,1600,56446.0,[],False,False
+pol:akkad,Akkadian Empire,-2250,-2250,527370.0,Akkadian Empire,-2250,527370.0,"[""hs-005""]",False,False
+pol:aksum,Kingdom of Aksum,534,534,384849.0,Kingdom of Aksum,534,384849.0,[],False,False
+pol:almohad_caliphate,Almohad Caliphate,1200,1200,932164.0,Almohad Caliphate,1200,932164.0,[],False,False
+pol:alodia,Alodia,1415,1415,124202.0,Alodia,1415,124202.0,[],False,False
+pol:aragon_and_pamplona,,,,,,1100,21591.0,[],True,False
+pol:ashanti,Ashanti Empire,1762,1762,186383.0,Ashanti Empire,1762,186383.0,[],False,False
+pol:ashikaga_shogunate,Ashikaga shogunate,1399,1399,289156.0,Ashikaga shogunate,1399,289156.0,[],False,False
+pol:asuka,Asuka Japan,540,540,213176.0,Asuka Japan,540,213176.0,[],False,False
+pol:athenian_coalition,Athenian Coalition,-323,-323,22678.0,Athenian Coalition,-323,22678.0,[],False,False
+pol:athenian_league,Second Athenian League,-366,-366,34973.0,Second Athenian League,-366,34973.0,[],False,False
+pol:austria_1918,Republic of Austria,1919,1919,86639.0,Republic of Austria,1919,86639.0,[],False,False
+pol:austria_hungary,Austria-Hungary,1918,1918,932833.0,Austria-Hungary,1918,932833.0,[],False,False
+pol:awadh,Awadh,1800,1800,116133.0,Awadh,1800,116133.0,[],False,False
+pol:ayutthaya,Ayutthaya Kingdom,1600,1600,443841.0,Ayutthaya Kingdom,1600,443841.0,[],False,False
+pol:ayyubid_realms,Ayyubid realms,1201,1201,1815531.0,Ayyubid realms,1201,1815531.0,[],False,False
+pol:aztec,Aztec Empire,1502,1502,208561.0,Aztec Empire,1502,208561.0,[],False,False
+pol:bactria,Graeco-Bactria,-170,-170,1364367.0,Graeco-Bactria,-170,1364367.0,[],False,False
+pol:baekje,Baekje,347,347,48611.0,Baekje,347,48611.0,[],False,False
+pol:bahmani_sultanate,Bahmani Sultanate,1399,1399,441002.0,Bahmani Sultanate,1399,441002.0,[],False,False
+pol:bavaria_1800,Electorate of Bavaria,1636,1636,46364.0,Electorate of Bavaria,1636,46364.0,[],False,False
+pol:bengal_sultanate,Bengal Sultanate,1399,1399,304016.0,Bengal Sultanate,1399,304016.0,[],False,False
+pol:bernicia,Kingdom of Bernicia,555,555,9995.0,Kingdom of Bernicia,555,9995.0,[],False,False
+pol:beylik_of_tunis,Beylik of Tunis,1796,1796,90746.0,Beylik of Tunis,1796,90746.0,[],False,False
+pol:bidar,Bidar Sultanate,1600,1600,32106.0,Bidar Sultanate,1600,32106.0,[],False,False
+pol:bijapur,Bijapur Sultanate,1600,1600,246597.0,Bijapur Sultanate,1600,246597.0,[],False,False
+pol:bosporus,Bosporan Kingdom,371,371,44617.0,Bosporan Kingdom,371,44617.0,[],False,False
+pol:brandenburg_electorate,Electoral Brandenburg and dependencies,1706,1706,83337.0,Electoral Brandenburg and dependencies,1706,83337.0,[],False,False
+pol:british_empire_1800,British Empire,1800,1800,961090.0,British Empire,1800,961090.0,[],False,False
+pol:british_india,British India,1905,1905,4834383.0,British India,1905,4834383.0,[],False,False
+pol:british_raj,British Raj,1938,1938,4895809.0,British Raj,1938,4895809.0,[],False,False
+pol:bulgaria_first,First Bulgarian Empire,850,850,431499.0,First Bulgarian Empire,850,431499.0,[],False,False
+pol:byzantium,Eastern Roman Empire,561,561,2641728.0,Eastern Roman Empire,561,2641728.0,[],False,False
+pol:cao_wei,Cao Wei,263,263,2963438.0,Cao Wei,263,2963438.0,[],False,False
+pol:carnatic_sultanate,Carnatic Sultanate,1800,1800,136457.0,Carnatic Sultanate,1800,136457.0,[],False,False
+pol:carthage,Carthage,-218,-218,463509.0,Carthage,-218,463509.0,[],False,False
+pol:ccp,Chinese Communist base areas,1949,1949,2771558.0,Chinese Communist base areas,1949,2771558.0,[],False,False
+pol:ceylon_interior,Kandy and Jaffna,1600,1600,51242.0,Kandy and Jaffna,1600,51242.0,[],False,False
+pol:chagatai_khanate,Chagatai Khanate,1300,1300,2460894.0,Chagatai Khanate,1300,2460894.0,[],False,False
+pol:chalukya,Chalukya dynasty,633,633,921944.0,Chalukya dynasty,633,921944.0,[],False,False
+pol:champa,Champa,911,911,122654.0,Champa,911,122654.0,[],False,False
+pol:chandela_kingdom,Chandela Kingdom,1199,1199,75067.0,Chandela Kingdom,1199,75067.0,[],False,False
+pol:chaulukya_dynasty,Chaulukya Dynasty,1199,1199,219966.0,Chaulukya Dynasty,1199,219966.0,[],False,False
+pol:chen,Chen dynasty,561,561,1002838.0,Chen dynasty,561,1002838.0,[],False,False
+pol:chernigov,Principality of Chernigov,1072,1072,264579.0,Principality of Chernigov,1072,264579.0,[],False,False
+pol:chola,Chola dynasty,1028,1028,500733.0,Chola dynasty,1028,500733.0,[],False,False
+pol:chu,Chu,-284,-284,587368.0,Chu,-284,587368.0,[],False,False
+pol:chuzan,Chūzan,1399,1399,330.0,Chūzan,1399,330.0,[],False,False
+pol:cirebon,Sultanate of Cirebon,1600,1600,29809.0,Sultanate of Cirebon,1600,29809.0,[],False,False
+pol:congo_free_state,Congo Free State,1900,1900,2316553.0,Congo Free State,1900,2316553.0,[],False,False
+pol:county_of_edessa,,,,,County of Edessa,1099,17163.0,[],True,True
+pol:county_of_tripoli,County of Tripoli,1200,1200,3660.0,County of Tripoli,1200,3660.0,[],False,False
+pol:crimean_khanate,Crimean Khanate,1450,1450,229950.0,Crimean Khanate,1450,229950.0,[],False,False
+pol:crown_of_aragon,Crown of Aragon,1399,1399,109005.0,Crown of Aragon,1399,109005.0,[],False,False
+pol:crown_of_castile,Crown of Castile,1399,1399,356810.0,Crown of Castile,1399,356810.0,[],False,False
+pol:czechoslovakia,Czechoslovakia,1922,1922,144182.0,Czechoslovakia,1922,144182.0,[],False,False
+pol:dai_viet,Dai Viet,1314,1314,146040.0,Dai Viet,1314,146040.0,[],False,False
+pol:dai_viet_1800,Đại Việt,1800,1800,3683.0,Đại Việt,1800,3683.0,[],False,False
+pol:danishmendids,,,,,,1099,70847.0,[],True,False
+pol:deira,Kingdom of Deira,633,633,18241.0,Kingdom of Deira,633,18241.0,[],False,False
+pol:delhi_sultanate,Delhi Sultanate,1333,1333,2435414.0,Delhi Sultanate,1333,2435414.0,[],False,False
+pol:denmark_norway,Denmark–Norway,1600,1600,562868.0,Denmark–Norway,1600,562868.0,[],False,False
+pol:don_cossacks,Don Cossacks,1600,1600,63858.0,Don Cossacks,1600,63858.0,[],False,False
+pol:ducal_prussia,Duchy of Prussia,1700,1700,36386.0,Duchy of Prussia,1700,36386.0,[],False,False
+pol:duchy_of_savoy,Duchy of Savoy,1600,1600,44467.0,Duchy of Savoy,1600,44467.0,[],False,False
+pol:durrani_empire,Durrani Empire,1800,1800,1564078.0,Durrani Empire,1800,1564078.0,[],False,False
+pol:dutch_republic,Dutch Republic,1700,1700,214469.5,Dutch Republic,1700,214469.5,[],False,False
+pol:dzungar,Dzungar Khanate,1702,1702,2048276.0,Dzungar Khanate,1702,2048276.0,[],False,False
+pol:east_anglia,Kingdom of East Anglia,666,666,11657.0,Kingdom of East Anglia,666,11657.0,[],False,False
+pol:eastern_ganga_dynasty,Eastern Ganga dynasty,1300,1300,206352.0,Eastern Ganga dynasty,1300,206352.0,[],False,False
+pol:eastern_gokturks,Eastern Göktürks,617,617,2769608.0,Eastern Göktürks,617,2769608.0,[],False,False
+pol:eastern_wei,Eastern Wei,534,534,617388.0,Eastern Wei,534,617388.0,[],False,False
+pol:eastern_wu,Eastern Wu,263,263,1384793.0,Eastern Wu,263,1384793.0,[],False,False
+pol:elam,Elam,-1150,-1150,213041.0,Elam,-1150,213041.0,"[""hs-007""]",False,False
+pol:electorate_of_saxony,Electorate of Saxony (1399),1399,1399,5505.0,Electorate of Saxony (1399),1399,5505.0,[],False,False
+pol:emirate_of_bukhara,Emirate of Bukhara,1800,1800,368178.0,Emirate of Bukhara,1800,368178.0,[],False,False
+pol:emirate_of_granada,Emirate of Granada,1300,1300,32606.0,Emirate of Granada,1300,32606.0,[],False,False
+pol:empire_of_trebizond,Empire of Trebizond,1399,1399,27001.0,Empire of Trebizond,1399,27001.0,[],False,False
+pol:england,England,1429,1429,326309.0,England,1429,326309.0,[],False,False
+pol:english_colonies,English overseas possessions,1700,1700,190792.5,English overseas possessions,1700,190792.5,[],False,False
+pol:essex,Kingdom of Essex,628,628,4300.0,Kingdom of Essex,628,4300.0,[],False,False
+pol:estonia_1918,Estonia,1920,1920,43506.0,Estonia,1920,43506.0,[],False,False
+pol:ethiopia,Ethiopian Empire,1908,1908,1132922.0,Ethiopian Empire,1908,1132922.0,[],False,False
+pol:etruscans,Etruria,-530,-530,64959.0,Etruria,-530,64959.0,[],False,False
+pol:fatimid,Fatimid Caliphate,980,980,1951315.0,Fatimid Caliphate,980,1951315.0,[],False,False
+pol:finland,Finland,1942,1942,441670.0,Finland,1942,441670.0,[],False,False
+pol:florence,Florence,1556,1556,20375.0,Florence,1556,20375.0,[],False,False
+pol:former_qin,Former Qin,378,378,1790650.0,Former Qin,378,1790650.0,[],False,False
+pol:former_yan,Former Yan,353,353,763445.0,Former Yan,353,763445.0,[],False,False
+pol:france,France,1691,1691,570628.0,France,1691,570628.0,[],False,False
+pol:french_louisiana,French Louisiana,1800,1800,49626.5,French Louisiana,1800,49626.5,[],False,False
+pol:french_republic,French First Republic,1800,1800,654228.5,French First Republic,1800,654228.5,[],False,False
+pol:galicia_volhynia,Principality of Galicia-Volhynia,1236,1236,187995.0,Principality of Galicia-Volhynia,1236,187995.0,[],False,False
+pol:gallic_empire,Gallic Empire,261,261,690918.0,Gallic Empire,261,690918.0,[],False,False
+pol:genoa,Genoa,1399,1399,23742.0,Genoa,1399,23742.0,[],False,False
+pol:georgia,Kingdom of Georgia,1126,1126,199222.0,Kingdom of Georgia,1126,199222.0,[],False,False
+pol:ghana_empire,Ghana Empire,793,793,204918.0,Ghana Empire,793,204918.0,[],False,False
+pol:ghurid_realms,Ghurid realms,1200,1200,2114026.0,Ghurid realms,1200,2114026.0,[],False,False
+pol:golconda,Golconda Sultanate,1600,1600,112861.0,Golconda Sultanate,1600,112861.0,[],False,False
+pol:golden_horde,Golden Horde,1300,1300,4934149.0,Golden Horde,1300,4934149.0,[],False,False
+pol:gorkha_kingdom,Gorkha Kingdom,1700,1700,148645.0,Gorkha Kingdom,1700,148645.0,[],False,False
+pol:goryeo,Goryeo,1375,1375,199302.0,Goryeo,1375,199302.0,[],False,False
+pol:grand_duchy_of_lithuania,Grand Duchy of Lithuania,1399,1399,805026.0,Grand Duchy of Lithuania,1399,805026.0,[],False,False
+pol:grand_principality_of_moscow,Grand Principality of Moscow,1399,1399,247987.0,Grand Principality of Moscow,1399,247987.0,[],False,False
+pol:great_britain,Kingdom of Great Britain,1800,1800,230423.0,Kingdom of Great Britain,1800,230423.0,[],False,False
+pol:gupta,Gupta Empire,410,410,2471055.0,Gupta Empire,410,2471055.0,[],False,False
+pol:habsburg_1800,Habsburg monarchy,1800,1800,739981.0,Habsburg monarchy,1800,739981.0,[],False,False
+pol:han,Han dynasty,91,91,4558335.0,Han dynasty,91,4558335.0,"[""hs-202""]",False,False
+pol:han_state,Han (state),-203,-203,1304473.0,Han (state),-203,1304473.0,[],False,False
+pol:han_zhao,Han-Zhao,311,311,647964.0,Han-Zhao,311,647964.0,[],False,False
+pol:haudenosaunee,Haudenosaunee,1687,1687,532343.0,Haudenosaunee,1687,532343.0,[],False,False
+pol:helvetic_republic,Helvetic Republic,1800,1800,39045.0,Helvetic Republic,1800,39045.0,[],False,False
+pol:hokuzan,Hokuzan,1399,1399,727.0,Hokuzan,1399,727.0,[],False,False
+pol:holy_roman_empire,Holy Roman Empire,1199,1199,877703.0,Holy Roman Empire,1099,882900.0,[],True,False
+pol:hoysala_empire,Hoysala Empire,1199,1199,111394.0,Hoysala Empire,1199,111394.0,[],False,False
+pol:hre_minor_states,Holy Roman Empire Minor States,1399,1399,453409.0,Holy Roman Empire Minor States,1399,453409.0,[],False,False
+pol:hungary_1918,Kingdom of Hungary,1941,1941,173714.0,Kingdom of Hungary,1941,173714.0,[],False,False
+pol:hwicce,Hwicce,592,592,4799.0,Hwicce,592,4799.0,[],False,False
+pol:icelandic_commonwealth,,,1199,102035.0,,1094,102035.0,[],True,False
+pol:ilkhanate,Ilkhanate,1300,1300,3943589.0,Ilkhanate,1300,3943589.0,[],False,False
+pol:illyria,Illyrian kingdom,-239,-239,51909.0,Illyrian kingdom,-239,51909.0,[],False,False
+pol:inca,Inca Empire,1497,1497,2026950.0,Inca Empire,1497,2026950.0,[],False,False
+pol:indo_greeks,Indo-Greek kingdom,-126,-126,785714.0,Indo-Greek kingdom,-126,785714.0,[],False,False
+pol:ireland_1800,Kingdom of Ireland,1691,1691,83579.0,Kingdom of Ireland,1691,83579.0,[],False,False
+pol:israel,Kingdom of Israel,-1000,-1000,20155.0,Kingdom of Israel,-1000,20155.0,"[""hs-014""]",False,False
+pol:italian_africa,Italian Africa,1940,1940,3517201.0,Italian Africa,1940,3517201.0,[],False,False
+pol:italy,Italy,1943,1943,467424.0,Italy,1943,467424.0,[],False,False
+pol:itza,Itza kingdom,1600,1600,31790.0,Itza kingdom,1600,31790.0,[],False,False
+pol:japan,Empire of Japan,1943,1943,6698991.0,Empire of Japan,1943,6698991.0,[],False,False
+pol:japan_transition,Japan (Tokugawa ascendancy),1602,1602,292161.0,Japan (Tokugawa ascendancy),1602,292161.0,[],False,False
+pol:jaunpur_sultanate,Jaunpur Sultanate,1399,1399,159744.0,Jaunpur Sultanate,1399,159744.0,[],False,False
+pol:jin_state,Jin,-450,-450,152708.0,Jin,-450,152708.0,[],False,False
+pol:joseon,Joseon,1600,1600,226259.0,Joseon,1600,226259.0,[],False,False
+pol:judah,Kingdom of Judah,-800,-800,4409.0,Kingdom of Judah,-800,4409.0,"[""hs-015""]",False,False
+pol:judicate_of_arborea,,,1399,23192.0,,1399,23192.0,[],False,False
+pol:judicate_of_cagliari,,,,,,1094,9265.0,[],True,False
+pol:judicate_of_gallura,,,1199,3752.0,,1094,3752.0,[],True,False
+pol:judicate_of_logudoro,,,1199,7387.0,,1094,7387.0,[],True,False
+pol:jurchen_jin,Jurchen Jin,1199,1199,2104224.0,Jurchen Jin,1199,2104224.0,[],False,False
+pol:kakatiya_dynasty,Kakatiya dynasty,1300,1300,298343.0,Kakatiya dynasty,1300,298343.0,[],False,False
+pol:kalmyk_khanate,Kalmyk Khanate,1636,1636,162666.0,Kalmyk Khanate,1636,162666.0,[],False,False
+pol:kamakura,Kamakura shogunate,1192,1192,289156.0,Kamakura shogunate,1192,289156.0,[],False,False
+pol:kandy,Kingdom of Kandy,1687,1687,43403.0,Kingdom of Kandy,1687,43403.0,[],False,False
+pol:kanem_bornu,Bornu Empire,1579,1579,340702.0,Bornu Empire,1579,340702.0,[],False,False
+pol:kazakh_khanate,Kazakh Khanate,1600,1600,2647830.0,Kazakh Khanate,1600,2647830.0,[],False,False
+pol:kent,Kingdom of Kent,666,666,4197.0,Kingdom of Kent,666,4197.0,[],False,False
+pol:khanate_of_khiva,Khanate of Khiva,1800,1800,739001.0,Khanate of Khiva,1800,739001.0,[],False,False
+pol:khmer,Khmer Empire,1206,1206,940968.0,Khmer Empire,1206,940968.0,[],False,False
+pol:khwarazmian_empire,Khwarazmian Empire,1200,1200,493735.0,Khwarazmian Empire,1200,493735.0,[],False,False
+pol:kingdom_of_bohemia,Kingdom of Bohemia,1399,1399,105973.0,Kingdom of Bohemia,1399,105973.0,[],False,False
+pol:kingdom_of_castile,Kingdom of Castile,1201,1201,116733.0,Kingdom of Castile,1201,116733.0,[],False,False
+pol:kingdom_of_dali,Kingdom of Dali,1199,1199,360569.0,Kingdom of Dali,1096,360569.0,[],True,False
+pol:kingdom_of_imereti,Kingdom of Imereti,1700,1700,11469.0,Kingdom of Imereti,1700,11469.0,[],False,False
+pol:kingdom_of_jerusalem,Kingdom of Jerusalem,1200,1200,9584.0,Kingdom of Jerusalem,1200,9584.0,[],False,False
+pol:kingdom_of_naples,Kingdom of Naples (1300),1300,1300,74608.0,Kingdom of Naples (1300),1300,74608.0,[],False,False
+pol:kingdom_of_poland,Kingdom of Poland,1399,1399,232878.0,Kingdom of Poland,1399,232878.0,[],False,False
+pol:kingdom_of_polonnaruwa,,,1200,66370.0,,1094,66370.0,[],True,False
+pol:kongo,Kingdom of Kongo,1440,1440,127509.0,Kingdom of Kongo,1440,127509.0,[],False,False
+pol:kush,Kingdom of Kush,-700,-700,564471.0,Kingdom of Kush,-700,564471.0,"[""hs-004""]",False,False
+pol:kushan,Kushan Empire,127,127,2258512.0,Kushan Empire,127,2258512.0,[],False,False
+pol:lan_xang,Lan Xang,1399,1399,377696.0,Lan Xang,1399,377696.0,[],False,False
+pol:late_pallava,Pallava dynasty,347,347,304269.0,Pallava dynasty,347,304269.0,[],False,False
+pol:latvia_1918,Latvia,1936,1936,64224.0,Latvia,1936,64224.0,[],False,False
+pol:leon_castile,,,,,,1099,242166.0,[],True,False
+pol:liang,Liang dynasty,510,510,2346640.0,Liang dynasty,510,2346640.0,[],False,False
+pol:liao_dynasty,,,,,Liao dynasty,1094,1914498.0,[],True,True
+pol:lithuania_1918,Lithuania,1924,1924,62182.0,Lithuania,1924,62182.0,[],False,False
+pol:liu_song,Liu Song,439,439,2717027.0,Liu Song,439,2717027.0,[],False,False
+pol:lu,Lu,-750,-750,42408.0,Lu,-750,42408.0,"[""hs-013""]",False,False
+pol:lydia,Lydia,-600,-600,258656.0,Lydia,-600,258656.0,"[""hs-006""]",False,False
+pol:macedon,Macedonian Empire,-318,-318,4796626.0,Macedonian Empire,-318,4796626.0,"[""hs-103""]",False,False
+pol:madurai_nayaks,Madurai Nayaks,1709,1709,48236.0,Madurai Nayaks,1709,48236.0,[],False,False
+pol:majapahit,Majapahit,1363,1363,920434.0,Majapahit,1363,920434.0,[],False,False
+pol:makuria,Makuria,682,682,213323.0,Makuria,682,213323.0,[],False,False
+pol:malacca,Malacca Sultanate,1475,1475,7743.0,Malacca Sultanate,1475,7743.0,[],False,False
+pol:mali,Mali Empire,1415,1415,1116988.0,Mali Empire,1415,1116988.0,[],False,False
+pol:mamluk_egypt,Mamluk Sultanate,1516,1516,1851917.0,Mamluk Sultanate,1516,1851917.0,[],False,False
+pol:maratha,Maratha Empire,1772,1772,1274761.0,Maratha Empire,1772,1274761.0,[],False,False
+pol:maukhari,Maukhari dynasty,555,555,535302.0,Maukhari dynasty,555,535302.0,[],False,False
+pol:maurya,Maurya Empire,-256,-256,3920164.0,Maurya Empire,-256,3920164.0,"[""hs-104""]",False,False
+pol:mercia,Kingdom of Mercia,800,800,93505.0,Kingdom of Mercia,800,93505.0,[],False,False
+pol:milan,Milan,1422,1422,44099.0,Milan,1422,44099.0,[],False,False
+pol:ming,Ming dynasty,1422,1422,6241512.0,Ming dynasty,1422,6241512.0,[],False,False
+pol:mitanni,Mitanni,-1500,-1500,190067.0,Mitanni,-1500,190067.0,"[""hs-008""]",False,False
+pol:moghulistan,Moghulistan,1399,1399,1761084.0,Moghulistan,1399,1761084.0,[],False,False
+pol:monaco_1700,Principality of Monaco,1702,1702,332.0,Principality of Monaco,1702,332.0,[],False,False
+pol:mongol,Mongol Empire,1279,1279,27934515.0,Mongol Empire,1279,27934515.0,"[""hs-401""]",False,False
+pol:mongolia_pr,Mongolian People's Republic,1932,1932,1565270.0,Mongolian People's Republic,1932,1565270.0,[],False,False
+pol:morocco_1800,Morocco,1769,1769,386122.0,Morocco,1769,386122.0,[],False,False
+pol:mughal,Mughal Empire,1700,1700,3739520.5,Mughal Empire,1700,3739520.5,[],False,False
+pol:mycenaean,Mycenaean Greece,-1220,-1220,72191.0,Mycenaean Greece,-1220,72191.0,"[""hs-012""]",False,False
+pol:mysore,Kingdom of Mysore,1691,1691,91678.0,Kingdom of Mysore,1691,91678.0,[],False,False
+pol:nanyue,Nanyue,-170,-170,608858.0,Nanyue,-170,608858.0,[],False,False
+pol:nanzan,Nanzan,1399,1399,167.0,Nanzan,1399,167.0,[],False,False
+pol:naples_1800,Kingdom of Naples,1800,1800,100056.0,Kingdom of Naples,1800,100056.0,[],False,False
+pol:neo_assyria,Neo-Assyrian Empire,-675,-675,1394973.0,Neo-Assyrian Empire,-675,1394973.0,"[""hs-001""]",False,False
+pol:neo_babylonia,Neo-Babylonian Empire,-600,-600,706770.0,Neo-Babylonian Empire,-600,706770.0,"[""hs-002""]",False,False
+pol:nepal_1800,Nepal,1794,1794,180227.0,Nepal,1794,180227.0,[],False,False
+pol:new_france,New France,1700,1700,127091.0,New France,1700,127091.0,[],False,False
+pol:nguyen_lords,Nguyễn lords,1700,1700,90962.0,Nguyễn lords,1700,90962.0,[],False,False
+pol:normandy,Normandy,1066,1066,35927.0,Normandy,1066,35927.0,[],False,False
+pol:northern_wei,Northern Wei,476,476,1160232.0,Northern Wei,476,1160232.0,[],False,False
+pol:northern_yuan,Northern Yuan,1399,1399,3429703.0,Northern Yuan,1399,3429703.0,[],False,False
+pol:northern_zhou,Northern Zhou,577,577,1764444.0,Northern Zhou,577,1764444.0,[],False,False
+pol:novgorod,Novgorod Republic,1468,1468,1560077.0,Novgorod Republic,1468,1560077.0,[],False,False
+pol:numidia,Numidia,-110,-110,310139.0,Numidia,-110,310139.0,[],False,False
+pol:omani_empire,Omani Empire,1800,1800,99057.0,Omani Empire,1800,99057.0,[],False,False
+pol:ottoman,Ottoman Empire,1600,1600,4268790.0,Ottoman Empire,1600,4268790.0,"[""hs-502""]",False,False
+pol:oyo_empire,Oyo Empire,1769,1769,87223.0,Oyo Empire,1769,87223.0,[],False,False
+pol:pagan,Pagan Kingdom,1188,1188,440079.0,Pagan Kingdom,1188,440079.0,[],False,False
+pol:pala_dynasty,,,,,Pala dynasty,1094,93186.0,[],True,True
+pol:palmyra,Palmyrene Empire,263,263,1042302.0,Palmyrene Empire,263,1042302.0,[],False,False
+pol:pandya,Pandya dynasty,1300,1300,217823.0,Pandya dynasty,1300,217823.0,[],False,False
+pol:papal_states,Papal States,1709,1709,44156.0,Papal States,1709,44156.0,[],False,False
+pol:paramara_dynasty,Paramara Dynasty,1199,1199,167181.0,Paramara Dynasty,1199,167181.0,[],False,False
+pol:patani,Patani Kingdom,1600,1600,11017.0,Patani Kingdom,1600,11017.0,[],False,False
+pol:peloponnesian_league,Peloponnesian League,-404,-404,24468.0,Peloponnesian League,-404,24468.0,[],False,False
+pol:pergamon,Attalid dynasty,-170,-170,178742.0,Attalid dynasty,-170,178742.0,[],False,False
+pol:pisa,Pisa,1210,1210,23617.0,Pisa,1210,23617.0,[],False,False
+pol:poland_1918,Second Polish Republic,1939,1939,372505.0,Second Polish Republic,1939,372505.0,[],False,False
+pol:polish_lithuanian_commonwealth,Polish–Lithuanian Commonwealth,1600,1600,835579.0,Polish–Lithuanian Commonwealth,1600,835579.0,[],False,False
+pol:polotsk,Principality of Polotsk,1056,1056,103319.0,Principality of Polotsk,1056,103319.0,[],False,False
+pol:pontus,Pontus,-87,-87,597335.0,Pontus,-87,597335.0,[],False,False
+pol:portugal_1800,Kingdom of Portugal,1600,1600,94329.0,Kingdom of Portugal,1600,94329.0,[],False,False
+pol:portuguese_ceylon,Portuguese Ceylon,1600,1600,15106.0,Portuguese Ceylon,1600,15106.0,[],False,False
+pol:portuguese_colonies_1800,Portuguese possessions in Asia,1702,1702,22646.0,Portuguese possessions in Asia,1702,22646.0,[],False,False
+pol:portuguese_empire,Portuguese Empire,1820,1820,8235310.0,Portuguese Empire,1820,8235310.0,[],False,False
+pol:portuguese_overseas,Portuguese possessions in America and Africa,1800,1800,7870758.0,Portuguese possessions in America and Africa,1800,7870758.0,[],False,False
+pol:principality_of_antioch,Principality of Antioch,1200,1200,6063.0,Principality of Antioch,1200,6063.0,[],False,False
+pol:principality_of_moldavia,Principality of Moldavia,1399,1399,102350.0,Principality of Moldavia,1399,102350.0,[],False,False
+pol:principality_of_tver,Principality of Tver,1399,1399,7131.0,Principality of Tver,1399,7131.0,[],False,False
+pol:prussia_1800,Kingdom of Prussia,1797,1797,304681.0,Kingdom of Prussia,1797,304681.0,[],False,False
+pol:pskov_republic,Pskov Republic,1399,1399,22743.0,Pskov Republic,1399,22743.0,[],False,False
+pol:ptolemaic,Ptolemaic Egypt,-326,-326,4836531.0,Ptolemaic Egypt,-326,4836531.0,[],False,False
+pol:qajar_persia,Qajar Iran,1800,1800,1744462.0,Qajar Iran,1800,1744462.0,[],False,False
+pol:qi,Qi,-284,-284,124450.0,Qi,-284,124450.0,[],False,False
+pol:qin,Qin Dynasty,-210,-210,2122089.0,Qin Dynasty,-210,2122089.0,[],False,False
+pol:qing,Qing Dynasty,1796,1796,12473390.0,Qing Dynasty,1796,12473390.0,[],False,False
+pol:rashidun,Rashidun Caliphate,647,647,7062594.0,Rashidun Caliphate,647,7062594.0,[],False,False
+pol:regency_of_algiers,Regency of Algiers,1794,1794,213147.0,Regency of Algiers,1794,213147.0,[],False,False
+pol:roc,Republic of China,1912,1912,8419862.0,Republic of China,1912,8419862.0,[],False,False
+pol:roman_kingdom,Roman Kingdom,-750,-750,1027.0,Roman Kingdom,-750,1027.0,"[""hs-016""]",False,False
+pol:rome,Roman Empire,117,117,5697143.0,Roman Empire,117,5697143.0,"[""hs-201""]",False,False
+pol:rus,Kievan Rus',1034,1034,1193677.0,Kievan Rus',1034,1193677.0,[],False,False
+pol:russia_1800,Russian Empire,1801,1801,16617983.0,Russian Empire,1801,16617983.0,[],False,False
+pol:ryukyu,Ryukyu Kingdom,1600,1600,2756.0,Ryukyu Kingdom,1600,2756.0,[],False,False
+pol:safavid,Safavid Empire,1512,1512,2842387.0,Safavid Empire,1512,2842387.0,[],False,False
+pol:saint_domingue,Saint-Domingue,1800,1800,27985.0,Saint-Domingue,1800,27985.0,[],False,False
+pol:sasanian,Sasanian Empire,623,623,4976790.0,Sasanian Empire,623,4976790.0,[],False,False
+pol:savoy,Savoy,1415,1415,36234.0,Savoy,1415,36234.0,[],False,False
+pol:saxony_1800,Electorate of Saxony,1791,1791,33667.0,Electorate of Saxony,1791,33667.0,[],False,False
+pol:scotland,Kingdom of Scotland,1595,1595,78164.0,Kingdom of Scotland,1595,78164.0,[],False,False
+pol:seleucid,Seleucid Empire,-301,-301,2971515.0,Seleucid Empire,-301,2971515.0,[],False,False
+pol:seljuk,Seljuk Empire,1085,1085,4149876.0,Seljuk Empire,1085,4149876.0,[],False,False
+pol:sena_dynasty,Sena Dynasty,1200,1200,248664.0,Sena Dynasty,1200,248664.0,[],False,False
+pol:septinsular_republic,Septinsular Republic,1800,1800,2352.0,Septinsular Republic,1800,2352.0,[],False,False
+pol:seuna_dynasty,Seuna dynasty,1300,1300,485869.0,Seuna dynasty,1300,485869.0,[],False,False
+pol:shang,Shang,-1600,-1600,154187.0,Shang,-1600,154187.0,[],False,False
+pol:shu_han,Shu Han,224,224,881628.0,Shu Han,224,881628.0,[],False,False
+pol:sikh_confederacy,Sikh Confederacy,1800,1800,5634.0,Sikh Confederacy,1800,5634.0,[],False,False
+pol:sikh_empire,Sikh Empire,1800,1800,60275.0,Sikh Empire,1800,60275.0,[],False,False
+pol:silla_kingdom,Silla,567,567,80479.0,Silla,567,80479.0,[],False,False
+pol:song,Southern Song,1056,1056,2781261.0,Northern Song dynasty,1056,2781261.0,[],False,True
+pol:song_state,Song,-350,-350,34778.0,Song,-350,34778.0,[],False,False
+pol:songhai,Songhai Empire,1564,1564,668134.0,Songhai Empire,1564,668134.0,[],False,False
+pol:south_africa,Union of South Africa,1937,1937,2059246.0,Union of South Africa,1937,2059246.0,[],False,False
+pol:southern_qi,Southern Qi,480,480,2346445.0,Southern Qi,480,2346445.0,[],False,False
+pol:spain_1800,Kingdom of Spain,1700,1700,665601.0,Kingdom of Spain,1700,665601.0,[],False,False
+pol:spanish_empire,Spanish Empire,1806,1806,11563973.5,Spanish Empire,1806,11563973.5,"[""hs-602""]",False,False
+pol:spanish_overseas,Spanish colonies,1800,1800,11004957.0,Spanish colonies,1800,11004957.0,[],False,False
+pol:srivijaya,Srivijaya,718,718,518927.0,Srivijaya,718,518927.0,[],False,False
+pol:sui,Sui dynasty,612,612,3404821.0,Sui dynasty,612,3404821.0,[],False,False
+pol:sultanate_of_aceh,Sultanate of Aceh,1600,1600,53105.0,Sultanate of Aceh,1600,53105.0,[],False,False
+pol:sultanate_of_rum,Sultanate of Rum,1200,1200,257852.0,Sultanate of Rum,1200,257852.0,[],False,False
+pol:sumer,Sumer,-2500,-2500,106624.0,Sumer,-2500,106624.0,"[""hs-011""]",False,False
+pol:sussex,Kingdom of Sussex,763,763,5498.0,Kingdom of Sussex,763,5498.0,[],False,False
+pol:sweden_1800,Sweden,1763,1763,774868.0,Sweden,1763,774868.0,[],False,False
+pol:swedish_empire,Swedish Empire,1696,1696,895316.0,Swedish Empire,1696,895316.0,[],False,False
+pol:taifa_of_albarrac_n,,,,,,1099,8523.0,[],True,False
+pol:taifa_of_zaragoza,,,,,,1099,28559.0,[],True,False
+pol:takrur,Takrur,1199,1199,74302.0,Takrur,1094,74472.0,[],True,False
+pol:tamna,Tamna,263,263,1839.0,Tamna,263,1839.0,[],False,False
+pol:tang,Tang dynasty,661,661,8696749.0,Tang dynasty,661,8696749.0,"[""hs-302""]",False,False
+pol:teutonic_state,State of the Teutonic Order,1399,1399,134655.0,State of the Teutonic Order,1399,134655.0,[],False,False
+pol:thanjavur,Thanjavur Nayak kingdom,1600,1600,13492.0,Thanjavur Nayak kingdom,1600,13492.0,[],False,False
+pol:thanjavur_maratha,Thanjavur Maratha Kingdom,1700,1700,13330.0,Thanjavur Maratha Kingdom,1700,13330.0,[],False,False
+pol:tokugawa,Tokugawa shogunate,1865,1865,409725.0,Tokugawa shogunate,1865,409725.0,[],False,False
+pol:trinh_lords,Trịnh lords,1677,1677,109463.0,Trịnh lords,1677,109463.0,[],False,False
+pol:tripoli_1800,Tripoli,1796,1796,78370.0,Tripoli,1796,78370.0,[],False,False
+pol:tsardom_russia,Tsardom of Russia,1696,1696,13528311.0,Tsardom of Russia,1696,13528311.0,[],False,False
+pol:tumed,Tümed,1600,1600,413628.0,Tümed,1600,413628.0,[],False,False
+pol:uk_1801,United Kingdom of Great Britain and Ireland,1801,1801,314044.0,United Kingdom of Great Britain and Ireland,1801,314044.0,[],False,False
+pol:umayyad,Umayyad Caliphate,732,732,9857637.0,Umayyad Caliphate,732,9857637.0,"[""hs-301""]",False,False
+pol:urartu,Urartu,-615,-615,161418.0,Urartu,-615,161418.0,"[""hs-009""]",False,False
+pol:usa,United States,1800,1800,1165877.0,United States,1800,1165877.0,[],False,False
+pol:ussr,Soviet Union,1945,1945,23425055.0,Soviet Union,1945,23425055.0,"[""hs-601""]",False,False
+pol:valencia,,,,,,1099,12915.0,[],True,False
+pol:venice,Venice,1687,1687,67804.0,Venice,1687,67804.0,[],False,False
+pol:vijayanagara,Vijayanagara Empire,1450,1450,556097.0,Vijayanagara Empire,1450,556097.0,[],False,False
+pol:visigoths,Visigothic Kingdom,490,490,696049.0,Visigothic Kingdom,490,696049.0,[],False,False
+pol:vladimir_suzdal,Principality of Rostov-Suzdal,1236,1236,249170.0,Principality of Rostov-Suzdal,1236,249170.0,[],False,False
+pol:volga_bulgaria,Volga Bulgaria,682,682,44050.0,Volga Bulgaria,682,44050.0,[],False,False
+pol:wallachia_1800,Principality of Wallachia,1792,1792,74106.0,Principality of Wallachia,1792,74106.0,[],False,False
+pol:wei,Wei,-291,-291,97045.0,Wei,-291,97045.0,[],False,False
+pol:weimar,Weimar Republic,1932,1932,471098.0,Weimar Republic,1932,471098.0,[],False,False
+pol:wessex,Kingdom of Wessex,830,830,93505.0,Kingdom of Wessex,830,93505.0,[],False,False
+pol:western_chalukyas,,,,,Western Chalukyas,1099,602889.0,[],True,True
+pol:western_gokturks,Western Göktürks,629,629,4207089.0,Western Göktürks,629,4207089.0,[],False,False
+pol:western_jin,Western Jin,283,283,4348620.0,Western Jin,283,4348620.0,[],False,False
+pol:western_liao,Western Liao,1199,1199,2508350.0,Western Liao,1199,2508350.0,[],False,False
+pol:western_xia,Western Xia,1199,1199,474192.0,Western Xia,1199,474192.0,[],False,False
+pol:wiman_joseon,Wiman Joseon,-197,-197,78929.0,Wiman Joseon,-197,78929.0,[],False,False
+pol:xin,Xin dynasty,6,6,4440507.0,Xin dynasty,6,4440507.0,[],False,False
+pol:xiongnu,Xiongnu,-144,-144,5607270.0,Xiongnu,-144,5607270.0,"[""hs-102""]",False,False
+pol:yan,Yan,-291,-291,104594.0,Yan,-291,104594.0,[],False,False
+pol:yuan,Yuan dynasty,1352,1352,14199307.0,Yuan dynasty,1352,14199307.0,"[""hs-402""]",False,False
+pol:yue,Yue,-450,-450,188260.0,Yue,-450,188260.0,[],False,False
+pol:yugoslavia,Kingdom of Yugoslavia,1945,1945,253307.0,Kingdom of Yugoslavia,1945,253307.0,[],False,False
+pol:zagwe,Zagwe dynasty,947,947,14511.0,Zagwe dynasty,947,14511.0,[],False,False
+pol:zaporozhian_cossacks,Zaporozhian Cossacks,1683,1683,119695.0,Zaporozhian Cossacks,1683,119695.0,[],False,False
+pol:zhao,Zhao,-350,-350,66771.0,Zhao,-350,66771.0,[],False,False
+pol:zhou,Zhou Dynasty,-1000,-1000,693080.0,Zhou Dynasty,-1000,693080.0,[],False,False

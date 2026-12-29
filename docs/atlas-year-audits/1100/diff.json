@@ -1,0 +1,375 @@
+{
+  "taps": {
+    "reader": 241,
+    "explicit": 81,
+    "successByKindMode": {
+      "linked map": 28,
+      "linked full": 28,
+      "unlinked map": 6,
+      "unlinked full": 6
+    },
+    "targets": {
+      "centre hit": 56,
+      "centre miss": 25,
+      "clear hit": 8,
+      "clear miss": 6,
+      "title hit": 67,
+      "trial-on-before miss": 50,
+      "nested-title hit": 7,
+      "nested-title miss": 1,
+      "seeded miss": 7,
+      "seeded hit": 1,
+      "prior miss": 2,
+      "prior hit": 7,
+      "seam miss": 4
+    }
+  },
+  "intervals": {
+    "requests": 39,
+    "ids_faces_wrong": 0,
+    "bounds_wrong": 1
+  },
+  "hub": {
+    "samples": 18,
+    "unsettled": 8,
+    "wrong": 0
+  },
+  "before": {
+    "images": 1113,
+    "ready": 1113,
+    "boxPairs": 699,
+    "rectPairs": 0,
+    "clipFrames": 0,
+    "byMode": {
+      "map": 453,
+      "full": 642,
+      "personal": 18
+    },
+    "titles": {
+      "same": 1578,
+      "partner": 102,
+      "sea": 132,
+      "other": 15,
+      "land blank": 127
+    },
+    "pairs": 804,
+    "changed": {
+      "pixel_count": 804,
+      "live": 48,
+      "faces": 48,
+      "labels": 26,
+      "positions": 44,
+      "marks": 18,
+      "capitals": 0,
+      "stacks": 10,
+      "owner": 10,
+      "selection": 0
+    }
+  },
+  "edges": {
+    "images": 388,
+    "ready": 388,
+    "boxPairs": 304,
+    "rectPairs": 0,
+    "clipFrames": 0,
+    "byMode": {
+      "full": 368,
+      "map": 20
+    },
+    "titles": {
+      "same": 598,
+      "land blank": 70,
+      "sea": 63,
+      "partner": 66,
+      "other": 7
+    },
+    "pairs": 303,
+    "changed": {
+      "pixel_count": 303,
+      "live": 251,
+      "faces": 252,
+      "labels": 68,
+      "positions": 121,
+      "marks": 16,
+      "capitals": 0,
+      "stacks": 19,
+      "owner": 18,
+      "selection": 0
+    }
+  },
+  "installation": null,
+  "prices": {
+    "nofront-zero": {
+      "1099": {
+        "faces": {
+          "unchanged": 37
+        },
+        "points": {}
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 37
+        },
+        "points": {}
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 37
+        },
+        "points": {}
+      },
+      "islands": {
+        "assignments": 981,
+        "points": 2089,
+        "wrong": 0,
+        "water": 68
+      }
+    },
+    "nofront-all": {
+      "1099": {
+        "faces": {
+          "added": 85,
+          "geometry": 15,
+          "unchanged": 22
+        },
+        "points": {
+          "new": 762,
+          "lost": 1,
+          "transfer": 28
+        }
+      },
+      "1100": {
+        "faces": {
+          "added": 87,
+          "geometry": 16,
+          "unchanged": 21
+        },
+        "points": {
+          "new": 818,
+          "lost": 1,
+          "transfer": 28
+        }
+      },
+      "1101": {
+        "faces": {
+          "added": 85,
+          "geometry": 16,
+          "unchanged": 21
+        },
+        "points": {
+          "new": 746,
+          "lost": 1,
+          "transfer": 28
+        }
+      },
+      "islands": {
+        "assignments": 2908,
+        "points": 4019,
+        "wrong": 0,
+        "water": 168
+      }
+    },
+    "minimal": {
+      "1099": {
+        "faces": {
+          "unchanged": 34,
+          "geometry": 3,
+          "added": 11
+        },
+        "points": {
+          "new": 115
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 33,
+          "geometry": 4,
+          "added": 13
+        },
+        "points": {
+          "new": 171
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 33,
+          "geometry": 4,
+          "added": 13
+        },
+        "points": {
+          "new": 171
+        }
+      },
+      "islands": {
+        "assignments": 1622,
+        "points": 2873,
+        "wrong": 0,
+        "water": 92
+      }
+    },
+    "focus": {
+      "1099": {
+        "faces": {
+          "unchanged": 30,
+          "geometry": 7,
+          "added": 23
+        },
+        "points": {
+          "new": 320,
+          "lost": 1,
+          "transfer": 1
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 29,
+          "added": 26,
+          "geometry": 8
+        },
+        "points": {
+          "new": 384,
+          "lost": 1,
+          "transfer": 1
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 29,
+          "added": 26,
+          "geometry": 8
+        },
+        "points": {
+          "new": 384,
+          "lost": 1,
+          "transfer": 1
+        }
+      },
+      "islands": {
+        "assignments": 2059,
+        "points": 3465,
+        "wrong": 0,
+        "water": 108
+      }
+    },
+    "focus2": {
+      "1099": {
+        "faces": {
+          "unchanged": 32,
+          "geometry": 5,
+          "added": 22
+        },
+        "points": {
+          "new": 307
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "islands": {
+        "assignments": 2067,
+        "points": 3477,
+        "wrong": 0,
+        "water": 108
+      }
+    },
+    "protect": {
+      "1099": {
+        "faces": {
+          "unchanged": 35,
+          "geometry": 2,
+          "added": 17
+        },
+        "points": {
+          "new": 249
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 34,
+          "added": 20,
+          "geometry": 3
+        },
+        "points": {
+          "new": 313
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 34,
+          "added": 20,
+          "geometry": 3
+        },
+        "points": {
+          "new": 313
+        }
+      },
+      "islands": {
+        "assignments": 1795,
+        "points": 3072,
+        "wrong": 0,
+        "water": 96
+      }
+    },
+    "proposal": {
+      "1099": {
+        "faces": {
+          "unchanged": 32,
+          "geometry": 5,
+          "added": 22
+        },
+        "points": {
+          "new": 307
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "islands": {
+        "assignments": 2069,
+        "points": 3481,
+        "wrong": 0,
+        "water": 108
+      }
+    }
+  },
+  "preservation": {
+    "same": 62890,
+    "grid_only": 35,
+    "control": 12,
+    "native_only": 3
+  }
+}
