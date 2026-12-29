@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2426 · ongoing.** 17,558 terms, 480 complete, 571 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2427 · ongoing.** 17,558 terms, 480 complete, 571 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
 
@@ -928,3 +928,5 @@ Inspected the changed rows before regeneration. The palette date flag compares d
 [52539635724](https://github.com/Pokfus/folio/actions/runs/52539635724) passed the portrait check. The only failure in its non-browser job was the date ceiling. The 1.2422 local list has 1,843 rows against the 1,553 ceiling. Comparing it with unchanged main removes exactly the old eg-049 count and introduces no uncited rows. The portrait index remains current at 513.
 
 **29 December 2026 · 1.2426.** The three reassessments at `17bc21508` were ready when [World History #1287](https://github.com/Pokfus/folio/pull/1287) reached main at `eda8b7433` with version 1.2425. Kept both changelog entries. The version line was the only conflict. The World History change touched no card records, glossary entries, reviews or Atlas data. Continue at Crista.
+
+**29 December 2026 · 1.2427.** Integrated [daily quote #1288](https://github.com/Pokfus/folio/pull/1288) through `10a3a6c8e`. Both parents had version 1.2426. Kept the two release notes and checked that the 17,558 entries, 1,245 reviews and 14,682 cards were unchanged. Six reassessments remain in object-006, starting with Crista.

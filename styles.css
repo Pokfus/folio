@@ -4078,7 +4078,10 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
    column is narrow enough already */
 @media (min-width:641px){ .daily-quote{max-width:70%; margin-left:auto; margin-right:auto;} }
 .daily-quote blockquote{margin:0; text-wrap:balance; font-family:var(--serif); font-size:calc(18px * var(--fs)); font-style:italic; line-height:1.5; color:var(--ink);}
-.daily-quote blockquote::before{content:"\201C"; display:block; font-family:var(--display); font-style:normal; font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75; margin-bottom:8px;}
+.dq-next{align-self:center; width:44px; padding:16px 0 8px; margin:-16px 0 0; border:0; background:none; cursor:pointer;
+  font-family:var(--display); font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75;}
+.dq-next:is(:hover,:focus-visible){opacity:1;}
+.dq-next:focus-visible{outline:2px solid var(--zh); outline-offset:-2px;}
 .daily-quote figcaption{margin-top:9px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);}
 .daily-quote figcaption::before{content:""; display:inline-block; flex:none; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
   transform-origin:100% 50%; animation:dq-dash var(--dq-period) linear forwards;}

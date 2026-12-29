@@ -15,9 +15,9 @@ The two bullets below are as they stood in CLAUDE.md, verbatim.
   When an entry has an `o` block, the **translate button beside the author** switches languages.
   `wireDailyQuote` toggles `hidden` on the `.dq-live` and `.dq-orig` spans.
   The original carries `notranslate`. Only supply it where the wording is documented.
-  A **double tap** within 300 ms advances the quote and restarts the 30-second timer. ArrowRight
-  also advances the quote. Enter and Space activate the focused translate button. A single tap on
-  the words leaves the quote alone. Caption links, text selection and drags retain their own actions.
+  Tap the **quotation marks** above the words to advance the quote and restart the 30-second timer.
+  ArrowRight also advances the quote. Enter and Space activate the focused button.
+  Tapping the words leaves the quote alone. Caption links and text selection retain their own actions.
   The browser balances the lines of a wrapped quotation in either language.
   The figure has a fixed height for the current screen and font size. Its contents fade between quotes
   and languages or switch instantly with reduced motion. Oversized text can scroll within the figure.
