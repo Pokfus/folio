@@ -11099,6 +11099,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .map-recap small{color:var(--ink-soft); display:block; font-size:calc(12px * var(--fs));}
 .findit2 .map-recap .btn,.findit2 .game-cue .btn{font-size:calc(13px * var(--fs)); min-height:38px; padding:6px 10px;}
 .findit2 .daily-next,.findit2 .daily-complete{display:flex; margin-top:8px;}
+.howfar .daily-chest{width:100%; justify-content:center;}
 .daily-award{display:block; margin:8px auto 16px;}
 .findit2 .daily-award{margin:0;}
 @media(max-width:640px){
