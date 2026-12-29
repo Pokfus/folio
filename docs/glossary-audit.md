@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2418 · ongoing.** 17,558 terms, 465 complete, 586 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2429 · ongoing.** 17,654 terms, 462 complete, 589 in research, 194 blocked, 16,409 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-401`–`astro-500` each have one unambiguous glossary match. They add 96 terms to the screening queue and update *Black hole*, *Gold*, *Carbon* and *Oxygen*. The three elements return to the reassessment queue after gaining stellar origins and new paired cards. The date on `eg-885` refers to early Egyptian gold objects. The element itself remains undated.
+
+Twelve headings date an observation, discovery, publication or launch. Kepler launched on 7 March 2009 in UTC, still 6 March in Florida. The TESS citation points to MIT’s mission website, which describes how the survey detects transits. M1 is the Messier designation for the Crab Nebula.
+
+The image review added 14 card illustrations and 11 glossary illustrations. Gold, carbon and oxygen reuse their glossary photographs. After two searches, 86 cards remain open for illustration. Commons rate limits restricted some searches.
 
 Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
 
