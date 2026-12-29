@@ -35,6 +35,7 @@ const MANIFEST = path.join(HERE, "sources.json");
 
 // The accepted licence identifiers and whether a derived file must stand alone (§2.10a).
 const LICENCES = {
+  "COP-DEM-GLO-90-F": { shareAlike: false },   // fine relief only, Article 6 terms in the attribution
   "PD": { shareAlike: false }, "CC0": { shareAlike: false }, "CC-BY-3.0": { shareAlike: false }, "CC-BY-4.0": { shareAlike: false },
   "ODbL-1.0": { shareAlike: true }, "CC-BY-SA-4.0": { shareAlike: true }, "GPL-3.0": { shareAlike: true },
 };
@@ -42,6 +43,7 @@ const REQUIRED = ["id", "name", "version", "url", "sha256", "licence", "licenceU
 
 // One entry's shape and licence. Throws with the reason; the licence refusal is the one that matters.
 function validateEntry(s) {
+  if (s.licence === "COP-DEM-GLO-90-F" && s.id !== "copernicus-dem-glo90") throw new Error("GLO-90 licence limited to the fine relief source");
   for (const k of REQUIRED) if (!s[k]) throw new Error(`sources.json: entry ${s.id || "?"} lacks "${k}"`);
   if (!/^[a-z0-9-]+$/.test(s.id)) throw new Error(`sources.json: id "${s.id}" is not a slug`);
   if (!/^[0-9a-f]{64}$/.test(s.sha256)) throw new Error(`sources.json: ${s.id} sha256 is not 64 hex digits`);
@@ -108,6 +110,14 @@ function ensureSource(id, opts) {
   const sources = loadManifest();
   const s = sources.find((x) => x.id === id);
   if (!s) throw new Error(`no source "${id}" in sources.json`);
+  if (s.rangeManifest) {
+    const archive = path.join(HERE, s.rangeManifest);
+    if (sha256File(archive) !== s.sha256) throw new Error(id + ": range manifest changed");
+    const kind = s.rangeManifest.split("-")[0];
+    const r = spawnSync("python3", [path.join(HERE, "build-landscapes.py"), SRC, kind, opts && opts.verifyOnly ? "verify" : "fetch"], { stdio: "inherit" });
+    if (r.status !== 0) throw new Error(id + ": range verification failed");
+    return { entry: s, archive, dir: path.join(SRC, kind), sha256: s.sha256 };
+  }
   if (s.fileset) return ensureFileset(s, opts);
   const file = archivePath(s), dir = path.dirname(file);
   let have = fs.existsSync(file);
