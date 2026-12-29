@@ -71,7 +71,7 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
       const author = c.querySelector(":scope > .dq-live"), src = c.querySelector(".dq-src");
       const keys = (el) => el ? [...el.querySelectorAll(".ttip[data-k]")].map((e) => e.dataset.k) : [];
       return { q: document.querySelector(".daily-quote blockquote .dq-live").textContent, a: author ? author.textContent : "",
-        translate: !!c.querySelector(":scope > button.dq-translate"),
+        alternate: !!document.querySelector(".daily-quote:is(.dq-flip), .daily-quote .dq-translate, .daily-quote .dq-orig"),
         s: src ? (src.querySelector(".dq-live") || src).textContent : "", ak: keys(author), sk: keys(src),
         bad: [...c.querySelectorAll(".ttip[data-k]")].map((e) => e.dataset.k).filter((k) => !(k in (window.GLOSSARY || {}))) };
     });
@@ -81,7 +81,10 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
     await page.clock.runFor(30000);
   }
   check("the running order showed every shipped quote", seen.size === SHIPPED.length, seen.size + " of " + SHIPPED.length);
-  check("only quotes with a documented original offer translation", SHIPPED.every((q) => seen.get(q.t)?.translate === !!q.o));
+  check("every quote shows only its English text, author and source, without a translation control", SHIPPED.every((q) => {
+    const r = seen.get(q.t);
+    return r && !r.alternate && r.a === q.a && r.s === (q.s || "");
+  }));
   check("every quote occupies the same height", heights.size === 1);
   const order = [...seen.keys()];
   const i = order.indexOf(await quote.textContent());
@@ -89,32 +92,14 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   await page.clock.runFor(750);
   check("a double tap advances exactly one quote", await quote.textContent() === order[(i + 1) % order.length]);
   const fig = page.locator(".daily-quote");
-  const translate = fig.locator("button.dq-translate");
-  for (let step = 0; step < order.length && !await translate.count(); step++) {
-    await fig.press("ArrowRight");
-    await page.clock.runFor(500);
-  }
   const english = await quote.textContent();
-  const original = SHIPPED.find((q) => q.t === english).o;
-  check("the small grey translate symbol keeps its larger tap target", await translate.evaluate((button) => {
-    const icon = button.querySelector("svg");
-    const [r, g, b] = getComputedStyle(icon).color.match(/\d+/g).map(Number);
-    return icon.clientWidth <= 12 && icon.clientHeight <= 12 && Math.min(r, g, b) >= 150 &&
-      Math.max(r, g, b) - Math.min(r, g, b) <= 16 && button.clientWidth >= 28 && button.clientHeight >= 28;
-  }));
   await fig.locator("blockquote").click();
   await page.clock.runFor(750);
   check("a single tap on the quote leaves it alone", await quote.isVisible() && await quote.textContent() === english);
-  await translate.click();
+  await fig.press("ArrowRight");
   await page.clock.runFor(500);
-  check("the translate button shows the original quote and author", !await quote.isVisible() &&
-    await fig.locator("blockquote .dq-orig:visible").textContent() === original.t &&
-    await fig.locator("figcaption > .dq-orig:visible").textContent() === original.a &&
-    await translate.getAttribute("aria-label") === "Show the translation");
-  await translate.press("Enter");
-  await page.clock.runFor(500);
-  check("the keyboard switches back to the same translation", await quote.isVisible() && await quote.textContent() === english &&
-    await translate.getAttribute("aria-label") === "Show the original");
+  check("the right arrow advances one quote and keeps focus", await quote.textContent() === order[(i + 2) % order.length] &&
+    await fig.evaluate((el) => el === document.activeElement));
   const noA = [], noS = [], wrong = [], unknown = [];
   for (const r of seen.values()) {
     if (!r.ak.length && !NO_AUTHOR_TERM[r.a]) noA.push(r.a);
