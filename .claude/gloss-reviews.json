@@ -12502,36 +12502,56 @@
     "issues": []
   },
   "Colossal_statue": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c68888f86ccf4563fcf3",
-    "cardDigest": "288f374677dc5cfc9c81",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "47842f9ee5b852aecfa9",
+    "cardDigest": "cb2cd4d09c6ee27498c9",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
-    "wiki": "ok",
+    "wiki": "improved",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Brand on worshippers at Luxor and Pliny 34.41 on the fallen thumb replace the inaccessible Met catalogue PDF and an unconverted height. Kept eg-941’s Egyptian focus distinct from the general class. Frith’s 1857 print, Cleveland 1992.236, public domain. No single site or dedicated tile.",
+    "notes": "Recovered the Met catalogue through its current download. Read Dorothea Arnold pp. 300–304 including note 3, Dieter Arnold pp. 15–16 and Oppenheim p. 25. Checked Brand on petitions, Pliny 34.41, Knox p. 77 and the ministry, sand experiment and chronology on eg-941. The 2.25 m threshold is a catalogue convention. The Middle Kingdom dates the spread in Egypt, not the general class. Checked the five examples, Djehutihotep spelling, colossi alias, Memnon and Rhodes. Removed the card redirect to Statue. Verified Frith’s 1857 print and the museum’s CC0 release, no pin for the class. Checked both readers and themes with sources, images, links and units.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c68888f86ccf4563fcf3",
+        "cardDigest": "288f374677dc5cfc9c81",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Brand on worshippers at Luxor and Pliny 34.41 on the fallen thumb replace the inaccessible Met catalogue PDF and an unconverted height. Kept eg-941’s Egyptian focus distinct from the general class. Frith’s 1857 print, Cleveland 1992.236, public domain. No single site or dedicated tile.",
+        "issues": []
+      }
+    ]
   },
   "Colossi_of_Memnon": {
     "reviewedOn": "2026-12-26",
@@ -12559,37 +12579,56 @@
     "issues": []
   },
   "Colossus_of_Nero": {
-    "reviewedOn": "2026-12-26",
-    "digest": "590beb5edfc5ec8c541e",
+    "reviewedOn": "2026-12-29",
+    "digest": "b8bb0dffdf1fb6aa1f06",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
     "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Colosseum and rm-475 with Platner and Suetonius 31 via working HTTP copies. Dropped the contested year of the move and the late name derivation. The Wellcome CC BY 4.0 photograph records the base, not the lost bronze. The moving statue has no single Atlas point. Verified the statue article and removed the Romani people link from the goddess Roma.",
+    "notes": "Read Platner, Pliny 34.45–46, Suetonius 31, the archaeological park, Britannica, Dio 65 (66).15.1, the consular chronology and Hadrian 19.12–13. The palace context supports an approximate commission in 64–68 CE. Kept the report of 75 separate, including the disputed likeness. Avoided a precise relocation year and competing heights in ancient feet. The four LacusCurtius works opened in full over HTTP after HTTPS failed. Checked rm-475, the dedicated article, aliases and Sacred Way. The 1929 Wellcome Library photograph shows the later pedestal, CC BY 4.0. No fixed site for the moved bronze. Tested heading, links, citations and enlargement on both widths and themes.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "590beb5edfc5ec8c541e",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Colosseum and rm-475 with Platner and Suetonius 31 via working HTTP copies. Dropped the contested year of the move and the late name derivation. The Wellcome CC BY 4.0 photograph records the base, not the lost bronze. The moving statue has no single Atlas point. Verified the statue article and removed the Romani people link from the goddess Roma.",
+        "issues": []
+      }
+    ]
   },
   "Commemorative_scarabs_of_Amenhotep_III": {
     "reviewedOn": "2026-12-26",
@@ -12617,10 +12656,10 @@
     "issues": []
   },
   "Confederate_States_dollar": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c1acc2097087564eac19",
-    "cardDigest": "85a469e796ab91a65693",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "ea9e19fc48a96757d3db",
+    "cardDigest": "fbdf2ad46c220ac0243a",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -12629,25 +12668,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared us-615 and Greenback with Boyle on payment terms and imagery and Weidenmier on Lerner’s eastern index. Avoided transferring a sentence about US legal tender to Confederate backing. Public domain Keatinge & Ball note, Godot13 scan. Correct currency tile, no state window.",
+    "notes": "Read the 9 March and 19 August 1861 statutes. The first notes bore interest and were repayable after a year. Distinguished authorisation from circulation, later treaty terms and the 1864 bill. Checked Boyle, Weidenmier, Ransom, Nielsen and the signers. Verified all five amounts in Eh127 and both implementation dates on us-615. Avoided a US Congress link. Checked Greenback and the dedicated article. Read 27 November 1862 and two cents per day on the T-41. Public domain note, Godot13 image under CC BY-SA 4.0 with National Numismatic Collection attribution. No map for currency. Tested both themes and widths, examples, credit, sources and links.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c1acc2097087564eac19",
+        "cardDigest": "85a469e796ab91a65693",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared us-615 and Greenback with Boyle on payment terms and imagery and Weidenmier on Lerner’s eastern index. Avoided transferring a sentence about US legal tender to Confederate backing. Public domain Keatinge & Ball note, Godot13 scan. Correct currency tile, no state window.",
+        "issues": []
+      }
+    ]
   },
   "Copper": {
     "reviewedOn": "2026-12-26",

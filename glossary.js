@@ -22532,7 +22532,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Thirteenth_Amendment_to_the_United_States_Constitution": "1865",
 "Southern_bread_riots": "1863–1864",
 "Greenback_(1860s_money)": "1862–1879",
-"Confederate_States_dollar": "1861–1865",
+"Confederate_States_dollar": "First notes authorised 9 March 1861 · in use into 1865",
 "Confederate_conscription": "1862–1865",
 "New_York_City_draft_riots": "1863",
 "United_States_Sanitary_Commission": "1861–1865",
@@ -26135,7 +26135,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Population_genetics": "1920s and 1930s",
 "Kin_selection": "1964 term",
 "Cippus_of_Horus": "Early forms c. 1550–1295 BCE · still used in Roman Egypt",
-"Codex": "In literary use by c. 85 CE"
+"Codex": "In literary use by c. 85 CE",
+"Colossus_of_Nero": "Commissioned c. 64–68 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

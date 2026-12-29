@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T13:14Z",
+ "generated": "2026-12-29T13:33Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11066,
+  "ok": 11065,
   "redirect-broader": 1008,
   "redirect-variant": 578,
   "section-redirect": 238,
-  "none": 1435,
+  "none": 1436,
   "disambig-resolved": 112,
   "disambiguation": 117,
   "list-page": 5,
@@ -87161,11 +87161,12 @@
   },
   "eg-941": {
    "answer": "colossal statue",
-   "title": "Colossal statue",
-   "url": "https://en.wikipedia.org/wiki/Colossal_statue",
+   "title": null,
+   "url": null,
    "via": "manual",
-   "status": "ok",
-   "manual": true
+   "status": "none",
+   "manual": true,
+   "note": "Colossal statue redirects to Statue. The destination covers sculpture at any scale."
   },
   "eg-942": {
    "answer": "sphinx",

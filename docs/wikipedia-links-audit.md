@@ -26,7 +26,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11066 | the title is the article |
+| `ok` | 11065 | the title is the article |
 | `redirect-variant` | 578 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
@@ -34,9 +34,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 238 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
-| `none` | 1435 | nothing matched; no link |
+| `none` | 1436 | nothing matched; no link |
 
-**12785 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12784 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1561,7 +1561,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1435)
+## No article found (1436)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1959,6 +1959,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-930` **Ramesseum Papyri**
 - `eg-938` **Rahotep and Nofret** — search suggests `Nofret`, `Prince Rahotep`, `Art of ancient Egypt`, `Prince Djedi`, `Old Kingdom of Egypt`
 - `eg-939` **ancient Egyptian statue**
+- `eg-941` **colossal statue**
 - `eg-943` **figured ostracon**
 - `eg-945` **ancient Egyptian metalwork**
 - `eg-946` **core-formed glass** — search suggests `Egyptian faience`, `History of glass`, `Glass bead making`, `Roman glass`, `Hellenistic glass`

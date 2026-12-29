@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2419 · ongoing.** 17,476 terms, 471 complete, 580 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2420 · ongoing.** 17,476 terms, 474 complete, 577 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Biology cards `bio-301`–`bio-400` add 88 terms to the screening queue and update 12 shared entries. Each answer has one match. Removing the alias “fossil record” from *Fossil* gives both `pal-017` and `bio-342` the dedicated *Fossil record* entry. The eye and evolutionary senses of adaptation remain separate. The 60 outstanding reviews are outside this batch.
 
@@ -42,7 +42,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Colossal statue (`Colossal_statue`) in object-006, followed by Colossus of Nero and Confederate States dollar. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Copper statues of Pepi I (`Copper_statues_of_Pepi_I`) in object-006, followed by Core-formed glass and Corvus (`Corvus_(boarding_device)`). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -888,3 +888,13 @@ The book reader previously ignored ten headings with a month and a year below 10
 Inspected the three rows before generation. Independent comparison against `0fdc7bbc3` confirmed zero drift, unchanged assignments and intact reviews and histories. 471 complete, 580 in research, 194 blocked, 16,231 screened only. 191 approvals restored and 706 reassessments open, including 126 blocked. The object batches have 354 complete and 464 in research, including 24 complete and 15 in research in object-006. Colossal statue is next.
 
 Glossary page 53/53, glossary images 51/51, book glossary 18/18, Atlas windows 45/45 in isolation and card plans 580/580. Card rules passed on all three updated cards. The Rome audit flags the absence of an owner-curated question set on rm-390, unchanged under the current authoring rules. [Run 52527765515](https://github.com/Pokfus/folio/actions/runs/52527765515) failed the same date-citation ceiling as the local run, 1,792 against 1,553. None of the three edited cards is on the uncited list.
+
+**29 December 2026 · 1.2420 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** The second group is published at `468e49517`. The next three entries have five sentences, 101–108 rendered words and 17 open references. All nine reassessments since #1260 cite 43 open references.
+
+* **Colossal statue.** Recovered the Met catalogue through the current download. Read Dorothea Arnold pp. 300–304 with note 3, Dieter Arnold pp. 15–16 and Oppenheim p. 25. The 2.25 m threshold is a catalogue convention. The Middle Kingdom dates the spread in Egypt and belongs on eg-941. Checked five examples and both unit settings. Removed the card link to the much broader Statue article. Verified Frith’s 1857 print and the museum’s CC0 release.
+* **Colossus of Nero.** The palace context supports a commission around 64–68 CE. Kept Dio’s account of 75 CE, the disputed likeness and Hadrian’s later move separate. Checked the photograph of the pedestal and Wellcome’s CC BY 4.0 licence. The four LacusCurtius works opened in full over HTTP after HTTPS failed. The moved bronze has no single fixed site.
+* **Confederate States dollar.** The act of 9 March 1861 authorised the first notes. The date of issue is a different question. Compared the interest and repayment terms with the act of 19 August and the later bills. Corrected us-615 and checked all five table values against Eh127. The illustrated T-41 of 27 November 1862 pays two cents a day. Distinguished the public domain note from Godot13’s CC BY-SA 4.0 image and credited the National Numismatic Collection.
+
+Inspected the three rows before regeneration and independently compared the register with merged main. Zero drift, all prior histories and assignments preserved. 474 complete, 577 in research, 194 blocked, 16,231 screened only. 194 approvals restored. 703 individual reassessments remain, including 126 blocked. The object batches have 357 complete and 461 in research. Object-006 has 27 complete and 12 in research. Resume with Copper statues of Pepi I before Core-formed glass and Corvus. Keep the existing archaeological holds and finish reassessment before starting African wild ass.
+
+Checked the nine popups and five revised cards at both widths in light and dark themes. Verified keyboard access, scrolling, links, citations, credits and enlarged images. No generated geography changed. Card examples 15/15, card plans 580/580, date lines 14/14, glossary page 53/53, images 51/51 and book glossary 18/18. The 513-card portrait index is current. The earlier phone, frame and browser jobs in 52527765515 were cancelled. [Run 52529848083](https://github.com/Pokfus/folio/actions/runs/52529848083) again failed the date-citation ceiling at 1,792 against 1,553. None of the five revised cards appears in the uncited list.
