@@ -100,11 +100,19 @@ const probe = `
     console.log("Passed opt-in, inheritance, overrides, follow, reload, review and forecast.");
     const audit = await page.evaluate(historyOnly => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
-      const ids = new Set(), faults = [], empty = [], questions = [], counts = {};
+      const ids = new Set(), faults = [], detailFaults = [], empty = [], questions = [], counts = {};
       const panel = document.createElement("div");
-      const dateValues = html => {
+      // Compare all surviving cells, including undated text and both forms of continuation.
+      const dataRows = html => {
         panel.innerHTML = html;
-        return [...panel.querySelectorAll(".dt-k, .dt-v")].flatMap(cell => cell.textContent.match(datesTest.WORLD_DATE_RX) || []);
+        const lines = [];
+        for (const cell of panel.querySelectorAll(".dt-k, .dt-v")) {
+          if (cell.classList.contains("dt-k") && cell.textContent) lines.push({ html: "", dates: [] });
+          const line = lines.at(-1);
+          line.html += cell.outerHTML;
+          line.dates.push(...(cell.textContent.match(datesTest.WORLD_DATE_RX) || []));
+        }
+        return lines;
       };
       for (const card of CARDS) {
         const rows = worldDateRows(card);
@@ -116,7 +124,7 @@ const probe = `
         if (card.id.startsWith("wh-") && !rows.length) empty.push(card.id);
         if (rows.length > 4) faults.push(card.id);
         const prompts = new Set();
-        const allDates = rows.length ? dateValues(card.answerDate) : [];
+        const lines = rows.length ? dataRows(card.answerDate) : [];
         for (const row of rows) {
           const q = worldDateQuestion(card, row);
           if (!card.answerDate.includes(row.answer) || !row.answer.match(/\d/) || ids.has(row.id) ||
@@ -134,10 +142,13 @@ const probe = `
             if (/[()[\]]/.test(panel.textContent)) faults.push([row.id, panel.textContent]);
           }
           const details = datesTest.worldDateDetails(card.answerDate, row.answer);
-          const remaining = dateValues(details);
-          if (!allDates.includes(row.answer) || JSON.stringify(remaining) !== JSON.stringify(allDates.filter(d => d !== row.answer)) ||
-              panel.querySelector(".dt-k:empty, .dt-v:empty, .dt-k + .dt-k, .dt-k:last-child, .dt-sub:first-child")) {
-            faults.push([row.id, row.answer, allDates, remaining]);
+          const kept = lines.filter(line => !line.dates.includes(row.answer));
+          panel.innerHTML = details;
+          const remaining = [...panel.querySelectorAll(".dt-k, .dt-v")].map(cell => cell.outerHTML).join("");
+          if (kept.length === lines.length || (!kept.length && details) ||
+              remaining !== kept.map(line => line.html).join("") ||
+              panel.querySelector(".dt-k:first-child:empty, .dt-v:empty, .dt-k + .dt-k, .dt-k:last-child, .dt-sub:first-child")) {
+            detailFaults.push([row.id, row.answer, details]);
           }
           questions.push([row.id, q]);
           prompts.add(q);
@@ -146,8 +157,10 @@ const probe = `
       }
       if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
           worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
-      return { empty, faults, count: ids.size, counts, questions };
+      return { empty, faults, detailFaults, count: ids.size, counts, questions };
     }, historyOnly);
+    assert.deepEqual(audit.detailFaults, []);
+    console.log("Verified complete answer row removal for", audit.count, "data questions.");
     const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
       .map(([, q]) => q.replace(/<[^>]+>/g, ""));
     const sparta = questionsFor("gr-231");
@@ -343,8 +356,8 @@ const probe = `
     await checkDateTerm();
     assert.equal(await color(".answer .val"), answerColor);
     const towerRows = await dataRows();
-    assert.deepEqual(towerRows[1], ["Stone tower", "over 8 metres tall", originalRows[1][2]]);
-    assert.equal(towerRows[0][1], "c. 10,500 BC");
+    assert.deepEqual(towerRows, originalRows.filter(([label]) => label !== "Stone tower")
+      .map(([label, text, cites]) => [label, text.replace("BCE", "BC"), cites]));
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     if (process.env.DATE_PHONE) await page.screenshot({ path: process.env.DATE_PHONE });
     await page.reload();
@@ -365,7 +378,10 @@ const probe = `
     });
     // Exercise the mobile reveal in both modes. Keep the two alternative
     // starting years in the Chinese date without printing parentheses.
-    for (const [id, mode, expected] of [["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"]]) {
+    for (const [id, mode, expected] of [
+      ["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"],
+      ["rm-091", "write", "509 BCE"]
+    ]) {
       await page.evaluate(({ id, mode }) => {
         const { S, route, NODE_BY_ID, cardLeaves, CARD_BY_ID, worldDateRows } = datesTest;
         const learned = { status: "review", reps: 3, interval: 3, crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
@@ -381,7 +397,7 @@ const probe = `
       }, { id, mode });
       await question.locator(".date-term").waitFor();
       if (mode === "write") {
-        await question.locator(".blank-input").fill("950 BC");
+        await question.locator(".blank-input").fill(id === "gr-231" ? "950 BC" : expected);
         await reveal();
       } else {
         await options.filter({ hasText: expected }).click();
@@ -390,7 +406,11 @@ const probe = `
       assert.equal(await question.locator(".blank-graded").textContent(), expected);
       assert.doesNotMatch(await question.textContent(), /[()[\]]/);
       assert.equal((await info())[0], expected);
-      if (mode === "write") {
+      if (id === "rm-091") {
+        assert.deepEqual((await dataRows()).map(r => r[0]), ["Conventional end", "Government", "Head officials"]);
+        assert.doesNotMatch((await info())[1], /509 BCE|by tradition/);
+        if (process.env.DATE_ROME) await page.screenshot({ path: process.env.DATE_ROME });
+      } else if (id === "gr-231") {
         assert.match(await question.textContent(), /Sparta, settled in c\. 950 BCE, held/);
         if (process.env.DATE_SPARTA) await page.screenshot({ path: process.env.DATE_SPARTA });
       } else assert.doesNotMatch((await info())[1], /475/);

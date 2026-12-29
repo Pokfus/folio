@@ -688,52 +688,21 @@
     return avail.has(source) && (source === id || unlockedWorldDates(source).some(row => row.id === id));
   }
 
-  // Filter the rendered copy, after each row has received its original footnotes.
-  // A date can be in a label, a value or its continuation. Match whole dates so
-  // answering "146 BCE" doesn't shorten a different entry such as "229 – 146 BCE".
+  // Filter the cited copy so the surviving rows keep their original footnotes.
+  // A non-empty label starts a row. Both dt-sub and older empty-label pairs
+  // belong to it, even when the answer is in the continuation itself.
   function worldDateDetails(html, answer) {
     const box = document.createElement("div");
     box.innerHTML = html;
-    for (const cell of box.querySelectorAll(".dt-k, .dt-v")) {
-      const text = cell.firstChild;
-      if (!text || text.nodeType !== 3 || !text.data.includes(answer)) continue;
-      const original = text.data;
-      const match = [...original.matchAll(WORLD_DATE_RX)].find((m) => m[0] === answer);
-      if (!match) continue;
-      // Keep compared statistics attached to their years. Removing "in 2011"
-      // from "2 cities in 1941 – 53 in 2011" would turn the count into a date range.
-      if (/\bin \d{4} (?:–|to) .+ (?:in|by) \d{4}$/.test(original)) {
-        text.data = original.replace(/\b(in|by) (\d{4})\b/g, (phrase, prep, year) =>
-          year !== answer ? phrase : prep === "by" ? "by then" : "that year");
-        continue;
+    const label = ".dt-k:not(:empty)";
+    for (const key of box.querySelectorAll(label)) {
+      const row = [key];
+      for (let cell = key.nextElementSibling; cell && !cell.matches(label); cell = cell.nextElementSibling) {
+        row.push(cell);
       }
-      // Remove the date's connecting words and punctuation, keeping details
-      // such as "over 8 metres tall" or "at Runnymede".
-      const left = text.data.slice(0, match.index).trimEnd()
-        .replace(/\b(?:(?:from|by|in|over) the|(?:perhaps |probably )?(?:from|by|in|since|after|before|until|to|over)(?: about| at least)?|at least|more than|about|perhaps|probably|around|or|r\.)$/i, "")
-        .trimEnd().replace(/[,;:]$/, "");
-      const right = text.data.slice(match.index + answer.length).replace(/^[\s,;:]+/, "");
-      text.data = left && right ? left + ", " + right : left || right;
-      if (cell.classList.contains("dt-k")) {
-        // A date can be the entire label ("By 63 BCE"). Keep the statistic
-        // alongside the answer with the same time relationship.
-        text.data = text.data.replace(/ of$/, "") || (/^By /i.test(original) ? "By then" :
-          /^After /i.test(original) ? "Afterwards" : /^From /i.test(original) ? "From then" : "At the time");
-        continue;
-      }
-      if (text.data) continue;
-      if (cell.classList.contains("dt-sub")) { cell.remove(); continue; }
-      const sub = cell.nextElementSibling;
-      if (sub?.classList.contains("dt-sub")) {
-        text.data = sub.textContent;
-        sub.remove();
-      } else if (sub?.matches(".dt-k:empty")) {
-        // Older cards use an unlabelled row for a continuation.
-        sub.remove();
-        cell.remove();
-      } else {
-        cell.previousElementSibling.remove();
-        cell.remove();
+      // Match whole dates so "146 BCE" leaves a separate "229 – 146 BCE" row intact.
+      if (row.some(cell => cell.textContent.match(WORLD_DATE_RX)?.includes(answer))) {
+        row.forEach(cell => cell.remove());
       }
     }
     return box.querySelector(".dt-v") ? box.innerHTML : "";
