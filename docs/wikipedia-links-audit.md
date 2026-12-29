@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10665 | the title is the article |
-| `redirect-variant` | 558 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10730 | the title is the article |
+| `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 946 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 952 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 199 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 114 | only a disambiguation page; no link could be chosen |
-| `none` | 1262 | nothing matched; no link |
+| `none` | 1281 | nothing matched; no link |
 
-**12300 of 13882 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12373 of 13982 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (946)
+## Redirected to a differently named article — check each (952)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -87,6 +87,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-186` **cyclic electron flow** → [Photochemistry](https://en.wikipedia.org/wiki/Photochemistry) (from `Cyclic electron flow`)
 - `bio-191` **C4 photosynthesis** → [C4 carbon fixation](https://en.wikipedia.org/wiki/C4_carbon_fixation) (from `C4 photosynthesis`)
 - `bio-194` **infrared gas analyser** → [Infrared gas analyzer](https://en.wikipedia.org/wiki/Infrared_gas_analyzer) (from `Infrared gas analyser`)
+- `bio-219` **sex-linked inheritance** → [Sex linkage](https://en.wikipedia.org/wiki/Sex_linkage) (from `Sex-linked inheritance`)
+- `bio-246` **chromosomal disorders** → [Chromosome abnormality](https://en.wikipedia.org/wiki/Chromosome_abnormality) (from `Chromosomal disorders`)
+- `bio-248` **binary fission** → [Fission (biology)](https://en.wikipedia.org/wiki/Fission_(biology)) (from `Binary fission`)
+- `bio-253` **double helix** → [Nucleic acid double helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix) (from `Double helix`)
+- `bio-254` **base pairing** → [Base pair](https://en.wikipedia.org/wiki/Base_pair) (from `Base pairing`)
+- `bio-272` **repetitive DNA** → [Repeated sequence (DNA)](https://en.wikipedia.org/wiki/Repeated_sequence_(DNA)) (from `Repetitive DNA`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1251,7 +1257,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (199)
+## Section redirects — no dedicated page (207)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1274,6 +1280,14 @@ Wikipedia treats these as part of another article. No link.
 - `bio-118` **smooth endoplasmic reticulum** — `Smooth endoplasmic reticulum` only redirects into `Endoplasmic reticulum#Smooth endoplasmic reticulum`
 - `bio-149` **co-transport** — `Co-transport` only redirects into `Active transport#Secondary active transport`
 - `bio-177` **mesophyll** — `Mesophyll` only redirects into `Leaf#Mesophyll`
+- `bio-204` **law of segregation** — `Law of segregation` only redirects into `Mendelian inheritance#Law of segregation`
+- `bio-205` **law of independent assortment** — `Law of independent assortment` only redirects into `Mendelian inheritance#Law of independent assortment`
+- `bio-214` **codominance** — `Codominance` only redirects into `Dominance (genetics)#Co-dominance (non-Mendelian)`
+- `bio-215` **incomplete dominance** — `Incomplete dominance` only redirects into `Dominance (genetics)#Incomplete dominance (non-Mendelian)`
+- `bio-216` **multiple alleles** — `Multiple alleles` only redirects into `Allele#Multiple alleles`
+- `bio-264` **replication fork** — `Replication fork` only redirects into `DNA replication#Replication fork`
+- `bio-265` **leading and lagging strands** — `Leading and lagging strand` only redirects into `DNA replication#Replication fork`
+- `bio-284` **codon** — `Codon` only redirects into `Genetic code#Codons`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1455,7 +1469,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1262)
+## No article found (1281)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1514,6 +1528,25 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
 - `bio-086` **optimum pH** — search suggests `PH`, `Soil pH`, `Pareto efficiency`, `Hanks' salts`, `PH indicator`
 - `bio-169` **respiratory substrate** — search suggests `Respiratory burst`, `Cellular respiration`, `Respiratory complex I`, `Outline of biology`, `Oxidative phosphorylation`
+- `bio-203` **Mendel’s pea experiments** — search suggests `Experiments on Plant Hybridization`, `Gregor Mendel`, `Pea`, `Mendelian inheritance`, `Dihybrid cross`
+- `bio-220` **autosomal linkage**
+- `bio-223` **chi-squared goodness-of-fit test** — search suggests `G-test`, `Logistic regression`, `List of statistics articles`, `P-value`, `Statistical hypothesis test`
+- `bio-225` **rediscovery of Mendel** — search suggests `Gregor Mendel`, `Liberty Hyde Bailey`, `Zoology`, `George Romanes`, `History of genetics`
+- `bio-232` **stages of mitosis** — search suggests `Mitosis`, `Interphase`, `Aster (cell biology)`, `Biological life cycle`, `Cell (biology)`
+- `bio-237` **oncogenes and tumour suppressor genes** — search suggests `Tumor suppressor gene`, `Oncogene`, `Carcinogenesis`, `Neoplasm`, `Cancer`
+- `bio-239` **stages of meiosis** — search suggests `Biological life cycle`, `Meiosis`, `Cell (biology)`, `Resumption of meiosis`, `Glossary of developmental biology`
+- `bio-241` **independent assortment of chromosomes** — search suggests `Mendelian inheritance`, `Y chromosome`, `Biological sex`, `Genetic linkage`, `Meiosis`
+- `bio-242` **genetic variation from meiosis** — search suggests `Genetic variation`, `Meiosis`, `Human genetic variation`, `Genetic recombination`, `Homeostasis`
+- `bio-243` **mitosis and meiosis** — search suggests `Meiosis`, `Mitosis`, `Biological life cycle`, `Cell division`, `Cell (biology)`
+- `bio-252` **DNA structure**
+- `bio-255` **discovery of DNA structure**
+- `bio-270` **introns and exons** — search suggests `Exon`, `Intron`, `RNA splicing`, `Split gene theory`, `Exon-intron database`
+- `bio-275` **DNA and RNA**
+- `bio-286` **deciphering the genetic code** — search suggests `Genetic code`, `Central dogma of molecular biology`, `Nirenberg and Matthaei experiment`, `Carl Woese`, `Amino acid`
+- `bio-290` **stages of translation** — search suggests `Translation (biology)`, `Taxonomy (biology)`, `Cis-regulatory element`, `Cell (biology)`, `Outline of cell biology`
+- `bio-296` **silent, missense and nonsense mutations** — search suggests `Missense mutation`, `Silent mutation`, `Point mutation`, `Mutation`, `De novo mutation`
+- `bio-298` **sickle cell anaemia**
+- `bio-300` **genotype–phenotype relationship** — search suggests `Genotype`, `Phenotype`, `Glossary of genetics and evolutionary biology`, `Dominance (genetics)`, `Index of evolutionary biology articles`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`
