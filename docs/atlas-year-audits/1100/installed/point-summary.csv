@@ -1,0 +1,6 @@
+set,total,preserved,new,lost,transferred,unexpected,grid_errors
+probes,6309,5260,1049,0,0,0,0
+outer-probes,55198,50924,4143,90,41,0,0
+prior-grid,62940,62940,0,0,0,0,0
+islands,3481,3300,181,0,0,0,0
+residual-points,20,0,11,6,3,0,0

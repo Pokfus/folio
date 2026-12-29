@@ -1,0 +1,12 @@
+run,exit,seconds,passed,failed,diagnostics,log_sha256,command
+olddiagnostics,0,109,,,0,dd3a4dc7906ed68bf434ed20b7f57ca4fcec855f347e1a55b4d8caf13dac5ffd,node postscript/diagnostics.js
+baseline-past-states,1,58,42,1,1,82f816d9a0691c248ff60f4e46791eff7fbfe02a419408ffa366e46f44368e93,node --max-old-space-size=6000 .claude/test-past-states.js
+baseline-atlas-dark-labels,1,27,16,1,1,29aaf41c2f91f65f8d6552feb0166ce397c01c752f2c799d880cb6c1b0cfc0a8,node --max-old-space-size=6000 .claude/test-atlas-dark-labels.js
+baseline-atlas-mark-outline,1,57,32,5,5,8d72054591dcf8024855406f1a1955428211663e296050fb017b309f1ab052ca,node --max-old-space-size=6000 .claude/test-atlas-mark-outline.js
+baseline-atlas-study,1,68,,,1,7efd2fbc993f9597ce87c9c4de8d22dacdde72b5f530a008a1b2513c9263d3d5,node --max-old-space-size=6000 .claude/test-atlas-study.js
+baseline-atlas-embed,0,177,55,0,0,e6422091d81b960d87c1fc2d6e078a939b3a267b965ab2c3075381220fc48412,node --max-old-space-size=6000 .claude/test-atlas-embed.js
+baseline-atlas-stages,0,83,21,0,0,743c7e8cbc642495635087146341245c89b0b8387a44f1bd17083c651e307f20,node --max-old-space-size=6000 .claude/test-atlas-stages.js
+baseline-atlas-rivers,1,46,25,3,3,adae4084a03493d4c5793a2fe2ca6ab809f5553609319015b396d169af838199,node --max-old-space-size=6000 .claude/test-atlas-rivers.js
+baseline-atlas-relief,1,66,,,1,e0fc7eb9620fcfb552e9d352838d3ec16217ea0d22c303345520162236701006,node --max-old-space-size=6000 .claude/test-atlas-relief.js
+baseline-atlas-no-wars,1,22,12,1,1,80c155edcf4b036ec61affa9bc9f3d9275f3fe74ef322936918def27b322833b,node --max-old-space-size=6000 .claude/test-atlas-no-wars.js
+baseline-war-timeline,1,75,35,5,5,f41fc355095ea33157d34e1166c2372f2eaffebd0648ddca8dcdc0a7afb4ce5b,node --max-old-space-size=6000 .claude/test-war-timeline.js

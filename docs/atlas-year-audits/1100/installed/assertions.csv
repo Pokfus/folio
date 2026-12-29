@@ -1,0 +1,19 @@
+run,diagnostic
+baseline-past-states,FAIL  the question on the card names the year
+baseline-atlas-dark-labels,"FAIL  folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px  — {""halo"":""#f6f9ff"",""ink"":""#000000"",""soft"":""#4a4b4d"",""softStyles"":[""region-l"",""region"",""range""],""water"":""#1c537a"",""selected"":""#5d4927"",""selectedName"":{""ink"":""#000000"",""halo"":""#ffc04a""},""accent"":""#94600a"",""dark"":false,""haloWidth"":2.6,""mark"":""#a6261d"",""markFill"":""#7b7c7f"",""markOwnFill"":""#a6261d"",""markGrey"":""#7b7c7f"",""greyInk"":""#7b7c7f"",""grey"":true,""greyAlpha"":1,""markLine"":""#f6f9ff"",""markLineWidth"":2.6}"
+baseline-atlas-mark-outline,"FAIL  the light theme, relief: the fill reads at least 3:1 against the ground behind it on every mark  — pl:q80344 (own): fill 2.95, outline 2.32"
+baseline-atlas-mark-outline,"FAIL  the light theme, the darker land: marks are read (>= 6 lone, >= 1 stack)  — 5 lone, 1 stacks"
+baseline-atlas-mark-outline,"FAIL  the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)"
+baseline-atlas-mark-outline,"FAIL  folio's night, the darker land: marks are read (>= 6 lone, >= 1 stack)  — 5 lone, 1 stacks"
+baseline-atlas-mark-outline,"FAIL  folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (6 of 6)"
+baseline-atlas-study,FAIL  a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px  none
+baseline-atlas-rivers,FAIL  night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey  — x0.940
+baseline-atlas-rivers,FAIL  night: the river names' own colour is unchanged (#7eb6e4)  — #7db7e6 / #7db7e6
+baseline-atlas-rivers,"FAIL  light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink  — #1b6e9a"
+baseline-atlas-relief,"FAIL  the Alps' centre pixel changes with relief on and returns to the fill when off  on 95,90,83 off 94,91,78 face 91"
+baseline-atlas-no-wars,"FAIL  1942: Moscow, Kyiv and Berlin are their own ground — no Allied green, no occupied tint, no Axis red (rgb 190,193,196 / 196,201,208 / 196,201,208)  — [0,0,null]"
+baseline-war-timeline,"FAIL  the label under the pin is that step's year, the rail's ends are the war's own years (218 BCE, 201 BCE)  — [""210 BC"",""210 BC"",""218 BC"",""201 BC""]"
+baseline-war-timeline,"FAIL  Home moves the pin to the first step: 218 BCE, the window's year follows (data-map-year), the previous button disables  — [0,""218 BC"",""-218""]"
+baseline-war-timeline,"FAIL  ArrowRight steps on (216 BCE, step 2 of 8)  — 216 BC"
+baseline-war-timeline,FAIL  the next button steps on
+baseline-war-timeline,FAIL  a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE)  — 210 BC
