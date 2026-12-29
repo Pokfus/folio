@@ -34709,6 +34709,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <div class="track"><div class="fill"></div><div class="fill-l"></div></div>
     </div>`;
   };
+  // Home rebuilds the list on every visit. Keep the last bar values in memory
+  // so unchanged rows stay still and only a real gain gets the Silk sweep.
+  let adProgress = new Map();
+  function prepareHomeProgress(list) {
+    const previous = adProgress;
+    adProgress = new Map();
+    if (!list || prefersReducedMotion()) return;
+    for (const row of list.querySelectorAll(".active-deck[data-review]")) {
+      const bar = row.querySelector(".dk-prog");
+      if (!bar) continue;
+      const { total, pct, pctl } = bar.dataset;
+      const studied = +bar.dataset.studied, learned = +bar.dataset.learned;
+      const id = row.dataset.review, last = previous.get(id);
+      adProgress.set(id, { reader: ACCT.current, total, studied, learned, pct, pctl });
+      if (!last || last.reader !== ACCT.current || last.total !== total || row.classList.contains("dk-shut")) continue;
+      // animateProgs supplies the final widths on the next frame.
+      const light = bar.querySelector(".fill"), deep = bar.querySelector(".fill-l");
+      light.style.width = (studied > last.studied ? last.pct : pct) + "%";
+      deep.style.width = (learned > last.learned ? last.pctl : pctl) + "%";
+      if (studied <= last.studied && learned <= last.learned) continue;
+      // An expanded collection shows the same gain in the deck beneath it.
+      if (row.classList.contains("dk-open") || bar.classList.contains("prog-done")) continue;
+
+      // Sweep the deeper fill, or the light one before any card is learned.
+      const fill = learned ? deep : light;
+      fill.classList.add("dk-silk");
+      const clear = () => fill.classList.remove("dk-silk");
+      fill.addEventListener("animationend", clear, { once: true });
+      fill.addEventListener("animationcancel", clear, { once: true });
+    }
+  }
   /* Each added deck's row wears its COLLECTION's identity hue rather than the review's own (Aug 2026, on
      request), so the list under the banner reads as the same decks the reader picked out of the Library.
      The hue is the one COLL_THEME gives the root collection, set as `--coll-bg` on the row; a community
@@ -36176,6 +36207,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${isAdmin() ? '<div class="home-admin-row"><button class="home-refresh" id="b-refresh" type="button" title="Refresh to the latest version" aria-label="Refresh to the latest version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><polyline points="20 4 20 11 13 11"/></svg></button></div>' : ""}
       </div>`;
 
+    const adList = root.querySelector(".active-decks");
+    prepareHomeProgress(adList);
+
     /* ONE WALK OVER THE TILES, rather than nine `querySelector` lines that a tenth game would have to be
        added to twice (Aug 2026, when the tiles gained a hold gesture). The key is on the element, so the
        tap and the hold both read it from there and a game added to `gameGrid` is wired by that alone.
@@ -36436,7 +36470,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        It repaints IN PLACE rather than through render(): the list is a tree the reader has just posed by
        hand, and rebuilding the page would re-run every row's entrance animation and take the scroll
        position with it. Revealed rows re-run their own pageIn, which is what the Library's expander does. */
-    const adList = root.querySelector(".active-decks");
     if (adList) {
       adSyncFold(adList);
       // …and the rows can be dragged into the reader's own order (see setupDeckDrag). The list is repainted
