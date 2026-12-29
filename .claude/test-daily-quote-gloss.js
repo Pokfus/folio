@@ -90,7 +90,10 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   const i = order.indexOf(await quote.textContent());
   await page.locator(".daily-quote blockquote").dblclick();
   await page.clock.runFor(750);
-  check("a double tap advances exactly one quote", await quote.textContent() === order[(i + 1) % order.length]);
+  check("double-clicking the text leaves the quote alone", await quote.textContent() === order[i]);
+  await page.getByRole("button", { name: "Next quote", exact: true }).click();
+  await page.clock.runFor(750);
+  check("one click on the quotation marks advances exactly one quote", await quote.textContent() === order[(i + 1) % order.length]);
   const fig = page.locator(".daily-quote");
   const english = await quote.textContent();
   await fig.locator("blockquote").click();
