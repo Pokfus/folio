@@ -450,12 +450,42 @@ const srv = http.createServer((rq, rs) => {
   const latin = await tree.textContent();
   check("Latin has a focused branch, local forms, relatives and descendants", await tree.locator(".lang-focus").textContent() === "Latin" &&
     ["Indo-European", "Italic", "Faliscan", "Oscan", "Umbrian", "Praeneste", "Romanian"].every((x) => latin.includes(x)), latin);
+  const treeLinks = tree.locator(".ttip[data-k]");
+  const treeLink = (name) => treeLinks.filter({ hasText: new RegExp("^" + name + "$") });
+  check("each family in the root, the subject and the names in mixed headings are separate links",
+    (await tree.locator(".lang-root .ttip").allTextContents()).join() === "Indo-European,Italic" &&
+    await tree.locator('.ttip[data-k="Latin"] .lang-focus').count() === 1 &&
+    (await treeLinks.allTextContents()).join() === "Indo-European,Italic,Latino-Faliscan,Latin,Old Latin,Classical Latin,Late Latin,Roman Latin,Latin of Praeneste,Romance,Vulgar Latin,Italian,French,Spanish,Portuguese,Romanian,Faliscan,Sabellic,Oscan,Umbrian");
+  await treeLink("French").click();
+  await page.waitForSelector(".gloss-win .gloss-lang-context");
+  check("French opens the Romance language, even though France has the alias French",
+    await page.locator(".gloss-win .gloss-title").textContent() === "French" &&
+    (await page.locator(".gloss-win .gloss-lang-context").textContent()).includes("Romance language"));
+  check("opening French leaves Italian unvisited",
+    await treeLink("French").getAttribute("data-seen") === "1" && !await treeLink("Italian").getAttribute("data-seen"));
+  await treeLink("Italian").press("Enter");
+  check("two languages covered by one article open independently",
+    (await page.locator(".gloss-win .gloss-title").allTextContents()).join() === "French,Italian");
+  await page.keyboard.press("Escape");
+  await page.keyboard.press("Escape");
   await page.setViewportSize({ width: 360, height: 800 });
   check("the language tree fits a phone", await tree.evaluate((el) => el.scrollWidth <= el.clientWidth && el.getBoundingClientRect().right <= innerWidth));
+  await treeLink("Italic").click();
+  await page.waitForSelector(".gloss-sheet.show .gloss-lang-context");
+  await page.reload();
+  await page.waitForSelector("#cpgBack .card-langtree");
+  await page.waitForSelector(".gloss-sheet.show .gloss-desc .ttip[role=button]");
+  check("reloading a tree link keeps the selected family and restores the related entry’s links",
+    await page.locator(".gloss-sheet.show .gloss-title").textContent() === "Italic");
+  await page.keyboard.press("Escape");
   await page.setViewportSize({ width: 900, height: 1000 });
   await open("eg-644");
   check("Coptic has a language tree without a language deck promotion", await page.locator("#cpgBack .lang-focus").textContent() === "Coptic" &&
     (await tree.textContent()).includes("Sahidic") && !await page.locator("#cpgBack .card-langpromo").count());
+  check("Egyptian and Coptic use the language entries and each Coptic dialect has its own link",
+    await treeLink("Egyptian").getAttribute("data-k") === "Egyptian_language" &&
+    await tree.locator('.ttip[data-k="Coptic_language"] .lang-focus').count() === 1 &&
+    (await treeLinks.allTextContents()).join().includes("Sahidic,Bohairic,Akhmimic,Fayyumic"));
 
   const names = () => page.locator("#cpgBack .abstract .ans-term").allTextContents();
   for (const [id, keys] of [

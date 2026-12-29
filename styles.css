@@ -6869,6 +6869,8 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
 .gloss-map:focus-visible{ outline:2px solid var(--ochre); outline-offset:1px; }
 .gloss-body{ padding:4px 16px 16px; max-height:48vh; overflow-y:auto; }
 .gloss-desc{ margin:0; font-family:var(--sans); font-size:calc(13.5px * var(--fs)); line-height:1.58; color:var(--ink-soft); }
+.gloss-lang-context{font-size:calc(14px * var(--fs)); line-height:1.55; color:var(--ink);}
+.gloss-lang-article{margin:12px 0 6px; padding-top:10px; border-top:1px solid var(--rule); font-size:calc(12px * var(--fs)); font-weight:700; color:var(--ink-soft);}
 /* a term's illustration: the same frame + fullscreen viewer as a card image, but FLOATED to the top-right of
    the popup body (it is first in the DOM, which is what a float needs) rather than sized by a fixed 16:9 box.
    The opening sentences run down its left, and the description resumes the popup's full width below it.
