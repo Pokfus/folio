@@ -1,6 +1,11 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2406 · ongoing.** 17,023 terms, 452 complete, 599 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2407 · ongoing.** 17,102 terms, 452 complete, 599 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+
+Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
+
+The Imo Incident of 1882 and the Imo tragedy of 1762 have separate entries. *Righteous Army movement* covers resistance from 1895 to 1910, while *righteous armies* also covers the earlier volunteers. Neither overlap requires a merger. The 60 outstanding reviews below are outside this batch.
 
 Astronomy cards `astro-201`–`300` added 95 terms to the screening queue. Meteoroid, Kuiper belt, Pluto, Oort cloud and Sun have additional sources and updated card checks. Their reassessments remain open. The answers “cometary coma” and “centaur object” distinguish the new entries from the Egyptian village and the mythological creature.
 
@@ -803,3 +808,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **Checks against main `215b6f6f6`.** The Atlas study test found no isolated pair 5–16 pixels apart on either tree and then stopped at line 290. Units scored 50/52 on both. Main still reports rm-659, Zakros and eight unrecognised brackets, while this branch reports Zakros and seven. The whiteboard pinch check produced 127 pixels once in three fresh branch runs and zero times in three on main. The identical failure is recorded on unchanged main at `5803a5291` and `43d392fa1` in the earlier investigation. This is a recurring intermittent failure. Its mechanism remains unresolved. No assertions were relaxed. Glossary Atlas windows passed 45/45, places 154/154, glossary images 50/50, page 38/38, sources 77/77 and book glossary 18/18. The 170 single-century sort keys, including Catasta, agree with the existing book chronology.
 
 **1.2406 · 452 complete, 599 in research, 194 blocked.** Integrated the Home changes from #1278 at `a501c3ee6`. The branch and `215b6f6f6` both passed 33 of 34 Atlas fallback checks. The worst measured task took 184 ms here and 155 ms on main, above the 150 ms limit. The drag redraw passed on both. All 1,245 reviewed popups matched at each width with 609 dated headings and 8,382 markers. Resume with Centriole.
+
+**1.2407 · 452 complete, 599 in research, 194 blocked.** Integrated Korea cards 601–700 from #1279 at `7c282acc7`. All 79 new terms enter screening. Compared every card and glossary field against both parents and the merge base. No reassessments changed, no register drift. The 390 px Home editor assertions and the missing year in the minigame check also failed on unchanged `a501c3ee6`. The latter passed 154 of 155 checks on both trees. The layout runner stopped at the missing editor button in both.
