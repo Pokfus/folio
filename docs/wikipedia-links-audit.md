@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11373 | the title is the article |
-| `redirect-variant` | 593 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 114 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 14 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1077 | redirected to a differently named article — listed below, a glance each |
+| `ok` | 11430 | the title is the article |
+| `redirect-variant` | 598 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
+| `search-match` | 15 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1083 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 270 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 272 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
-| `none` | 1597 | nothing matched; no link |
+| `none` | 1625 | nothing matched; no link |
 
-**13181 of 15182 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13251 of 15282 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1077)
+## Redirected to a differently named article — check each (1083)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -764,6 +764,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-778` **cognitive training** → [Brain training](https://en.wikipedia.org/wiki/Brain_training) (from `Cognitive training`)
 - `ps-791` **causal attribution** → [Attribution (psychology)](https://en.wikipedia.org/wiki/Attribution_(psychology)) (from `Causal attribution`)
 - `ps-792` **correspondence bias** → [Fundamental attribution error](https://en.wikipedia.org/wiki/Fundamental_attribution_error) (from `Correspondence bias`)
+- `ps-806` **Implicit Association Test** → [Implicit-association test](https://en.wikipedia.org/wiki/Implicit-association_test) (from `Implicit Association Test`)
+- `ps-843` **group cohesion** → [Group cohesiveness](https://en.wikipedia.org/wiki/Group_cohesiveness) (from `Group cohesion`)
+- `ps-869` **social dilemma** → [Collective action problem](https://en.wikipedia.org/wiki/Collective_action_problem) (from `Social dilemma`)
+- `ps-872` **mere exposure effect** → [Mere-exposure effect](https://en.wikipedia.org/wiki/Mere-exposure_effect) (from `Mere exposure effect`)
+- `ps-888` **media violence** → [Effects of violence in mass media](https://en.wikipedia.org/wiki/Effects_of_violence_in_mass_media) (from `Media violence`)
+- `ps-895` **psychiatric classification** → [Classification of mental disorders](https://en.wikipedia.org/wiki/Classification_of_mental_disorders) (from `Psychiatric classification`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1122,7 +1128,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (114)
+## Settled from a disambiguation page (115)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1201,6 +1207,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ps-497` **schemas** → [Schema (psychology)](https://en.wikipedia.org/wiki/Schema_(psychology)) (via the disambiguation page `Schema`)
 - `ps-600` **resilience** → [Psychological resilience](https://en.wikipedia.org/wiki/Psychological_resilience) (via the disambiguation page `Resilience`)
 - `ps-726` **Big Five** → [Big Five personality traits](https://en.wikipedia.org/wiki/Big_Five_personality_traits) (via the disambiguation page `Big Five`)
+- `ps-811` **attitude** → [Attitude (psychology)](https://en.wikipedia.org/wiki/Attitude_(psychology)) (via the disambiguation page `Attitude`)
 - `rm-119` **legion** → [Roman legion](https://en.wikipedia.org/wiki/Roman_legion) (via the disambiguation page `Legion`)
 - `rm-144` **praefectura** → [Praefectura (Roman settlement)](https://en.wikipedia.org/wiki/Praefectura_(Roman_settlement)) (via the disambiguation page `Praefectura`)
 - `rm-434` **Pallas** → [Pallas (freedman)](https://en.wikipedia.org/wiki/Pallas_(freedman)) (via the disambiguation page `Pallas`)
@@ -1241,7 +1248,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (14)
+## Matched by search — check each (15)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1254,6 +1261,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ko-829` **South Korea’s five-year plans** → [Five-Year Plans of South Korea](https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea)
 - `ko-960` **modern Korean poetry** → [Korean poetry](https://en.wikipedia.org/wiki/Korean_poetry)
 - `ps-712` **expectancy–value theories** → [Expectancy-value theory](https://en.wikipedia.org/wiki/Expectancy-value_theory)
+- `ps-813` **attitude–behaviour consistency** → [Attitude-behavior consistency](https://en.wikipedia.org/wiki/Attitude-behavior_consistency)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
@@ -1402,7 +1410,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (270)
+## Section redirects — no dedicated page (272)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1605,6 +1613,8 @@ Wikipedia treats these as part of another article. No link.
 - `ps-688` **mood-congruent memory** — `Mood-congruent memory` only redirects into `Emotion and memory#The mood congruence effect`
 - `ps-785` **self-presentation** — `Self-presentation` only redirects into `Impression management#Self-presentation`
 - `ps-796` **social schemas** — `Social schemas` only redirects into `Social cognition#Social schemas`
+- `ps-810` **self-construal** — `Self-construal` only redirects into `Construal#"The self"`
+- `ps-857` **Robbers Cave experiment** — `Robbers Cave experiment` only redirects into `Realistic conflict theory#Robbers Cave study`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1677,7 +1687,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1597)
+## No article found (1625)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3014,6 +3024,34 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-788` **self-verification and self-enhancement** — search suggests `Self-enhancement`, `Self-assessment`, `Self-verification theory`, `Self-knowledge (psychology)`, `Confidence`
 - `ps-795` **cultural differences in attribution** — search suggests `Attribution (psychology)`, `Fundamental attribution error`, `Cultural psychology`, `Ultimate attribution error`, `Cross-cultural psychology`
 - `ps-797` **heuristics in social judgement** — search suggests `Heuristic`, `Heuristic (psychology)`, `Judgement`, `Scarcity (social psychology)`, `List of cognitive biases`
+- `ps-801` **expectancy confirmation** — search suggests `Confirmation bias`, `Behavioral confirmation`, `Disconfirmed expectancy`, `Expectancy violations theory`, `Observer-expectancy effect`
+- `ps-805` **implicit social cognition** — search suggests `Social cognition`, `Implicit cognition`, `Implicit stereotype`, `Enclothed cognition`, `Implicit-association test`
+- `ps-807` **social priming**
+- `ps-808` **mind perception** — search suggests `Gestalt psychology`, `Perception`, `Ecological psychology`, `Psyche (psychology)`, `Embodied cognition`
+- `ps-812` **attitude measurement** — search suggests `Attitude (psychology)`, `Mere-measurement effect`, `Attitude`, `Implicit attitude`, `Attitude change`
+- `ps-820` **induced compliance experiment** — search suggests `Cognitive dissonance`, `Social psychology`, `Compliance (psychology)`, `Foot-in-the-door technique`, `Reciprocity (social psychology)`
+- `ps-822` **resistance to persuasion** — search suggests `Reactance (psychology)`, `Transportation theory (psychology)`, `Yale attitude change approach`, `Attitude (psychology)`, `Propaganda`
+- `ps-826` **normative and informational influence** — search suggests `Normative social influence`, `Social proof`, `Normativity`, `Conformity`, `Asch conformity experiments`
+- `ps-830` **engaged followership** — search suggests `Followership`, `Milgram experiment`, `Alexander Haslam`, `Evil`, `Obedience`
+- `ps-831` **compliance techniques** — search suggests `Compliance (psychology)`, `Door-in-the-face technique`, `Foot-in-the-door technique`, `Compliance gaining`, `Psychology`
+- `ps-832` **foot-in-the-door and door-in-the-face techniques** — search suggests `Foot-in-the-door technique`, `Door-in-the-face technique`, `Influence: Science and Practice`, `Compliance (psychology)`, `Reciprocity (social psychology)`
+- `ps-842` **group norms and roles** — search suggests `Social norm`, `Role`, `Group dynamics`, `Gender role`, `Social group`
+- `ps-848` **power and status** — search suggests `Psychology`, `Industrial and organizational psychology`, `Social status`, `Complex (psychology)`, `Construct (psychology)`
+- `ps-854` **stereotype measurement** — search suggests `Stereotype`, `Psychology`, `Construct (psychology)`, `Subfields of psychology`, `Somatotype and constitutional psychology`
+- `ps-859` **optimal contact conditions** — search suggests `Contact hypothesis`, `Sport psychology`, `Continuum concept`, `Intergroup relations`, `Mere-exposure effect`
+- `ps-861` **racial categorisation** — search suggests `Race (human categorization)`, `Scientific racism`, `Accent perception`, `Historical race concepts`, `Positive stereotype`
+- `ps-863` **Blue Eyes/Brown Eyes exercise** — search suggests `Jane Elliott`, `The Bluest Eye`, `The Eye of the Storm (1970 film)`, `Evolutionary psychology`, `The Third Wave (experiment)`
+- `ps-866` **intergroup emotions** — search suggests `Intergroup relations`, `Group dynamics`, `Contact hypothesis`, `Intergroup anxiety`, `Attribution (psychology)`
+- `ps-867` **prejudice reduction** — search suggests `Approaches to prejudice reduction`, `Prejudice`, `Benevolent prejudice`, `Patricia Devine`, `Contact hypothesis`
+- `ps-868` **cooperation and competition** — search suggests `Cooperation`, `Psychology`, `Competition`, `Realistic conflict theory`, `Costly signaling theory in evolutionary psychology`
+- `ps-874` **similarity–attraction effect** — search suggests `Interpersonal attraction`, `Affinity bias`, `Decoy effect`, `Similarity (psychology)`, `Sexual attraction`
+- `ps-878` **relationship satisfaction** — search suggests `Intimate relationship`, `Interpersonal relationship`, `Job satisfaction`, `Codependency`, `Relationship science`
+- `ps-885` **volunteering and charitable giving** — search suggests `Charity (practice)`, `Volunteering`, `International volunteering`, `Prosocial behavior`, `Crowdrise`
+- `ps-889` **situational triggers of aggression** — search suggests `Social psychology`, `Aggression`, `Genetics of aggression`, `Machiavellianism (psychology)`, `Fight-or-flight response`
+- `ps-890` **aggression prevention** — search suggests `Workplace aggression`, `Genetics of aggression`, `Criminal psychology`, `Relational aggression`, `Aggression`
+- `ps-893` **medical model of mental illness** — search suggests `Medical model`, `Medical psychology`, `Biopsychosocial model`, `Models of abnormality`, `Mental health`
+- `ps-897` **ICD-11 Chapter 06** — search suggests `ICD-11`, `Classification of personality disorders`, `International Classification of Diseases`, `Avoidant personality disorder`, `Dependent personality disorder`
+- `ps-899` **diagnostic validity** — search suggests `Diagnostic and Statistical Manual of Mental Disorders`, `Dissociation (psychology)`, `Construct (psychology)`, `Vanderbilt ADHD Diagnostic Rating Scale`, `Autism Diagnostic Interview`
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`
