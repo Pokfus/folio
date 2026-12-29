@@ -579,7 +579,37 @@
    "293c82fb8caed9a988568187062f34550d2fb1630a039b8d562cdd6779c8ca36"
   ]
  },
- "paired_performance": null,
+ "paired_performance": {
+  "order": [
+   "installed",
+   "original_history_only"
+  ],
+  "runs_per_history": 1,
+  "baseline_failures": 5,
+  "installed_failures": 5,
+  "common_pass": 150,
+  "common_fail": 4,
+  "added": [
+   "relief off pinch: 0/400 to 3/397 over 100 ms"
+  ],
+  "cleared": [
+   "Full gestures: 0.57% to 0.19% over 100 ms"
+  ],
+  "per_view_counts_equal": 24,
+  "viewport_px": [
+   802,
+   637
+  ],
+  "heap_MB": [
+   58,
+   58
+  ],
+  "logs_sha256": {
+   "installed": "48e4ad2c3da5b52d61d369c9ad8d650628f775202cfa30811523fcdfda1c7c1c",
+   "original": "67c3ecc8e64a851b31929c998f96862642f41fcf6cc65f82106764c7980a821e"
+  },
+  "restored": true
+ },
  "CI": {
   "base_run": 52362344222,
   "distribution": "The accompanying atlas1200-ci.zip records the push SHA, run attempts, jobs, exceptions and assertion comparison. It is generated after the commit."
