@@ -29766,6 +29766,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
+    if (kind === "background" && c?.dateSource) c = c.dateSource;
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
@@ -46528,7 +46529,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         cardDrawReveal(cardRoot, c);  // …and a draw card's flag EXISTS for the first time (see cardDrawReveal)
         const inner = root.querySelector("#revealInner");
         const back = c.dateSource || c;
-        inner.innerHTML = buildBack(back);
+        inner.innerHTML = buildBack(c);
         /* WHAT THEY WROTE, PUT BESIDE THE ANSWER (see deckRecall). It goes at the TOP of the reveal, above
            the answer box, so the comparison is one glance rather than a scroll; the box it was typed into
            is taken away, since leaving an editable copy of it on screen invites a reader to improve their
@@ -46620,7 +46621,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         inner.querySelectorAll(".tr-play").forEach((btn) =>
           btn.addEventListener("click", () => speak(btn.dataset.say, btn))
         );
-        wireTTS(inner, back);                                      // the Answer / Background section play buttons
+        wireTTS(inner, c);                                         // the Answer / Background section play buttons
         wireReadAloudMenu(inner.querySelector(".abstract"));    // select text in the background -> right-click -> Copy / Read aloud
         root.querySelector("#reveal").classList.add("show");
         // auto read-aloud on reveal: the answer title (male EN) -> the Chinese (female ZH) -> the background (male EN)
@@ -50618,6 +50619,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ANS_KIND_ICONS[k] + "</svg>";
   }
   function buildBack(c) {
+    // Date questions own the answer heading. The source still owns the data, notes and background.
+    const dateAnswer = c.dateSource ? c.answer : "";
     c = cardFillExtra(c.dateSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
     // a community card can carry citations and the fold is not the template's to reinvent
@@ -50647,19 +50650,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
-      const flagHTML = answerFlagHTML(c);
+      const flagHTML = dateAnswer ? "" : answerFlagHTML(c);
       /* …EXCEPT WHERE THE LOWER-CASE FIRST LETTER IS THE TERM ITSELF (Sep 2026, with the pH card).
          The ::first-letter rule above renders `pH` as `PH`, which is not a capitalised term but a
          different string — the p is what the name means. The test is the SHAPE rather than a new card
          field: a lower-case letter followed immediately by a capital is `pH`, `mRNA`, `tRNA`, `iPSC`,
          and no ordinary word, so it says all this class has to say. */
-      const noCap = /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
+      const noCap = dateAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
       /* The Chinese name's translate icon follows the term (see answerNameHTML), so a card that has one
          gets the `.av-term` row too, flag or not. A card with neither keeps its byte-identical markup. */
-      const cnHTML = answerNameHTML(c);
+      const cnHTML = dateAnswer ? "" : answerNameHTML(c);
+      const termHTML = dateAnswer ? esc(dateAnswer) : workAnswerHTML(c);
       html += '<div class="answer-av">' +
-        (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
-                            : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
+        (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + termHTML + "</span>" + cnHTML + flagHTML + "</div>"
+                            : '<span class="val' + noCap + '">' + termHTML + "</span>");
       if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
       else html += "</div>";
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
@@ -52985,6 +52989,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      `opts.expand` opens the Background fold, which is what a PREVIEW wants and a reader does not. */
   function mountCardBack(inner, c, opts) {
     if (!inner) return;
+    const answerCard = c;
     c = c.dateSource || c;
     opts = opts || {};
     openLinks(inner);
@@ -53027,7 +53032,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     inner.querySelectorAll(".tr-play").forEach((btn) => btn.addEventListener("click", () => speak(btn.dataset.say, btn)));
     wireAnswerSay(inner);
-    wireTTS(inner, c);
+    wireTTS(inner, answerCard);
     /* …AND `opts.noLocator` TAKES THE LOCATOR SECTION OFF ALTOGETHER (Sep 2026, on request: card popups
        on the personal atlas "should not display their Location (atlas window) section"). That panel IS a
        globe with the place already marked on it, so a second globe inside the popup answers a question

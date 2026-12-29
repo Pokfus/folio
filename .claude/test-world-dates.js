@@ -8,7 +8,7 @@ const host = "http://127.0.0.1:39841";
 const probe = `
   window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday,
-    grade, route, atCriterion, resetEntryProgress, worldDateKey, updateWorldDateQueue, NODE_BY_ID };
+    grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID };
 `;
 
 (async () => {
@@ -110,7 +110,8 @@ const probe = `
     await page.fill(".blank-input", "10500 BC");
     await reveal();
     assert.equal(await page.locator(".blank-graded.ch-ok").textContent(), dates[0].answer);
-    assert.deepEqual(await info(), original);
+    assert.deepEqual(await info(), [dates[0].answer, ...original.slice(1)]);
+    assert.equal(await page.locator(".date-term").textContent(), "Jericho");
     assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector(".date-term")).color ===
       getComputedStyle(document.querySelector(".answer .val")).color), true);
     if (process.env.DATE_SHOT) await page.screenshot({ path: process.env.DATE_SHOT });
@@ -139,6 +140,7 @@ const probe = `
       S.cards[first] = prior(2, true);
       S.deckOpts[scope.id].answerMode = "choice";
       S.settings.era = "ad";
+      datesTest.applyEra();
       route("study", { scope });
       return { sameDay, done, fresh, review, counts, games, ids, learned: atCriterion("wh-124") };
     });
@@ -156,17 +158,19 @@ const probe = `
     assert.equal(new Set(choices).size, 4);
     assert.ok(choices.every(s => /\d/.test(s)) && choices.includes("c. 10,500 BC"), choices.join(", "));
     await reveal();
+    assert.equal((await info())[0], "c. 10,500 BC");
     await grade();
     await page.waitForFunction(() => document.querySelector(".date-term") && document.querySelector(".question").textContent.includes("stone tower"));
     await page.setViewportSize({ width: 375, height: 820 });
     await reveal();
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
+    assert.equal((await info())[0], dates[1].answer);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     if (process.env.DATE_PHONE) await page.screenshot({ path: process.env.DATE_PHONE });
     await page.reload();
     await page.waitForSelector(".blank-graded");
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
-    assert.deepEqual((await info()).slice(0, 1), ["Jericho"]);
+    assert.equal((await info())[0], dates[1].answer);
     await page.evaluate(() => {
       const { S, CARD_BY_ID, worldDateRows, grade, cardById, resetEntryProgress } = datesTest;
       const rows = worldDateRows(CARD_BY_ID["wh-124"]);
