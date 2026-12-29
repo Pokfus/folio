@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2418 · ongoing.** 17,476 terms, 468 complete, 583 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2419 · ongoing.** 17,476 terms, 471 complete, 580 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Biology cards `bio-301`–`bio-400` add 88 terms to the screening queue and update 12 shared entries. Each answer has one match. Removing the alias “fossil record” from *Fossil* gives both `pal-017` and `bio-342` the dedicated *Fossil record* entry. The eye and evolutionary senses of adaptation remain separate. The 60 outstanding reviews are outside this batch.
 
@@ -42,7 +42,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Clipeus virtutis (`Clipeus_virtutis`) in object-006, followed by Codex and Coenzyme. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Colossal statue (`Colossal_statue`) in object-006, followed by Colossus of Nero and Confederate States dollar. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -876,3 +876,15 @@ Tested both widths and both themes, including keyboard search, heading dates, sc
 * Reproduced both newly observed failures on unchanged `8bc7e8759` and the merged tree before editing. The Alps centre pixel was 95/90/83 with relief and 94/91/78 without (4/5). WebGL2 Manitoulin returned 68/87/72/255 (52/53). Canvas passed that probe at 112/114/118/255. No rendering or test changes.
 
 Keep Fa-Hien Lena and Yuchanyan Cave blocked for independent survey evidence. Leave Charioteer of Delphi in research for direct access to both full studies, Adornato (2008) and Mille and colleagues (2023). Finish the reassessments before African wild ass and American bison.
+
+**29 December 2026 · 1.2419 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** The first group is published at `6015a7ec5`. The next three entries have five sentences and 107–109 rendered words each. All 26 references across the two groups are open.
+
+* **Clipeus virtutis.** Read Barron’s full commentary via Judaism and Rome after the Heurist route failed. Compared the calendar from Praeneste with Jones and *Res Gestae* 34. January 27 BCE dates the award. The crown vote and name have separate days. The dedication remains disputed. The Arles copy belongs to 26 BCE. Corrected the description of Lawrence 65 on rm-390 and removed its link to shields in general.
+* **Codex.** Roberts places Martial’s evidence in 84–86 CE. The heading records literary use by about 85 CE. Compared the actual Latin in 1.2 with the account of the small parchment book. The photograph shows two painted pages of the Codex Gigas. Credit Kungl. biblioteket for the photograph.
+* **Coenzyme.** Checked the two electrons and one proton against Clark, fig. 7.3, the niacin pathways and the diagram. A biochemical role has no heading date. The wider cofactor article remains separate.
+
+The book reader previously ignored ten headings with a month and a year below 100, including the revised shield date. Compared the two parsers across the live dates and added tests for full dates, month and year, an undated day and a later dedication. The phone viewer now wraps the long Commons credit on the NAD diagram. Verified all six popups and three cards at 1280 and 390 pixels in light and dark themes, including keyboard navigation, scroll, enlarged images, source markers, credits and links. No Atlas changes.
+
+Inspected the three rows before generation. Independent comparison against `0fdc7bbc3` confirmed zero drift, unchanged assignments and intact reviews and histories. 471 complete, 580 in research, 194 blocked, 16,231 screened only. 191 approvals restored and 706 reassessments open, including 126 blocked. The object batches have 354 complete and 464 in research, including 24 complete and 15 in research in object-006. Colossal statue is next.
+
+Glossary page 53/53, glossary images 51/51, book glossary 18/18, Atlas windows 45/45 in isolation and card plans 580/580. Card rules passed on all three updated cards. The Rome audit flags the absence of an owner-curated question set on rm-390, unchanged under the current authoring rules. [Run 52527765515](https://github.com/Pokfus/folio/actions/runs/52527765515) failed the same date-citation ceiling as the local run, 1,792 against 1,553. None of the three edited cards is on the uncited list.

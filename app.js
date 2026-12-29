@@ -39981,11 +39981,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
     if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
-    if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
-      const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
-      return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
-    }
-    const m = /(\d{1,5})(?:st|nd|rd|th)?/.exec(s);
+    // In "15 March 44 BCE" only the era distinguishes the short year from the day.
+    // Keep the first year even when a later event in the heading supplies the month.
+    const hasMonth = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s);
+    const m = hasMonth ? /\b(\d{3,4}|\d{1,2}(?=\s+(?:BCE|CE)\b))\b/.exec(s) : /(\d{1,5})(?:st|nd|rd|th)?/.exec(s);
     if (!m) return null;
     const n = +m[1], rest = s.slice(m.index + m[0].length), clause = rest.split(/[;,(]/)[0];
     const here = /^\s*(?:centur(?:y|ies)\s*)?(BCE|CE)\b/.exec(rest);

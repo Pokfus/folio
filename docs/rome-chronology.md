@@ -628,7 +628,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Actium | 2 September 31 BCE (Dio) | `rm-387` |
 | Egypt: Alexandria taken / the Philae stele | 1 August 30 BCE / April 29 BCE | `rm-388` |
 | the first settlement / named Augustus | 13 January 27 BCE / 16 January 27 BCE | `rm-389` |
-| the clipeus virtutis: voted / the Arles copy / found | 27 BCE / 26 BCE / 1951 | `rm-390` |
+| clipeus virtutis award / Arles copy / discovery / silver denarius | January 27 BCE / 26 BCE / 1951 / c. 19–18 BCE | `rm-390` · Jones, *Cambridge Ancient History* 10, 129–30 and Barron, [AE 1952, 165](https://www.judaism-and-rome.org/shield-augustus-ae-1952-165). The [Praeneste calendar](https://www.attalus.org/docs/cil/add_8.html) dates the crown vote to 13 January and the name to 16 January. The shield’s dedication is disputed. [Lawrence 65](https://www2.lawrence.edu/dept/art/BUERGER/CATALOGUE/065.HTML) dates the coin. |
 | Augustus as princeps senatus | 28 BCE – 14 CE | `rm-391` |
 | the second settlement / the consulship resigned | 23 BCE / 1 July 23 BCE (the moderns' day; Dio gives none) | `rm-392` |
 | the tribunician power: sacrosanct / rights voted / counted from | 36 BCE / 30 BCE / 23 BCE | `rm-393` |

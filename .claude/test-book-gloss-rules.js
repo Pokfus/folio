@@ -35,10 +35,18 @@ const { glossTermStart, bookLastYear } = (0, eval)("(function(){" + app.slice(g0
 const T = [["c. 145 – 86 BCE", -145], ["1881–1936", 1881], ["7 December 1941", 1941], ["Founded 1636", 1636], ["16 July 1945", 1945], ["5th – 3rd century BCE", -500],
   ["9th century CE", 801], ["c. 3,100 – 30 BCE", -3100], ["29 BCE – 9 CE", -29], ["c. 2.6 Mya – 11,500 BP", -1000000], ["Iron Age – Roman period", null], ["from 1940", 1940]];
 T.push(["c. 4.568 – 4.567 Gya", -1000000]);
+const earlyDates = [
+  ["Awarded January 27 BCE · dedication date disputed", -27], ["15 March 44 BCE", -44],
+  ["April 69 CE", 69], ["voted 13 BCE; dedicated 30 January 9 BCE", -13],
+  ["Early forms c. 1550–1295 BCE · still used in Roman Egypt", -1550], ["In literary use by c. 85 CE", 85],
+  ["15 March", null]
+];
+T.push(...earlyDates);
 const badT = T.filter(([d, y]) => glossTermStart(d) !== y);
 check("a glossary date's first year is read in every form the glossary writes", !badT.length, JSON.stringify(badT.map(([d]) => [d, glossTermStart(d)])));
 // The glossary sort needs the actual year even when the book rule only needs a prehistory flag.
 const sortCases = [
+  ...earlyDates,
   ["In Roman poetry by the late 1st century BCE", -100], ["Settled by the 7th century BCE", -700],
   ["First attested 3rd century CE", 201], ["1st century CE", 1], ["Iron Age – Roman period", null],
   ["9th–13th centuries CE", 801], ["9th–5th centuries BCE", -900],

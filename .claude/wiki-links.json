@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T11:05Z",
+ "generated": "2026-12-29T13:14Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 11066,
-  "redirect-broader": 1009,
+  "redirect-broader": 1008,
   "redirect-variant": 578,
   "section-redirect": 238,
-  "none": 1434,
+  "none": 1435,
   "disambig-resolved": 112,
   "disambiguation": 117,
   "list-page": 5,
@@ -26502,11 +26502,12 @@
   },
   "rm-390": {
    "answer": "clipeus virtutis",
-   "title": "Clipeus",
-   "url": "https://en.wikipedia.org/wiki/Clipeus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Clipeus virtutis"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true,
+   "note": "Clipeus covers shields in general. The award to Augustus is one example."
   },
   "rm-391": {
    "answer": "princeps",

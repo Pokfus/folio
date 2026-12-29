@@ -30,17 +30,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `redirect-variant` | 578 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1009 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1008 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 238 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
-| `none` | 1434 | nothing matched; no link |
+| `none` | 1435 | nothing matched; no link |
 
-**12786 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12785 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1009)
+## Redirected to a differently named article — check each (1008)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -733,7 +733,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `rm-321` **fall of the Roman Republic** → [Crisis of the Roman Republic](https://en.wikipedia.org/wiki/Crisis_of_the_Roman_Republic) (from `Fall of the Roman Republic`)
 - `rm-332` **lex Gabinia** → [Lex Gabinia de piratis persequendis](https://en.wikipedia.org/wiki/Lex_Gabinia_de_piratis_persequendis) (from `Lex Gabinia`)
 - `rm-384` **Cleopatra VII** → [Cleopatra](https://en.wikipedia.org/wiki/Cleopatra) (from `Cleopatra VII`)
-- `rm-390` **clipeus virtutis** → [Clipeus](https://en.wikipedia.org/wiki/Clipeus) (from `Clipeus virtutis`)
 - `rm-406` **ludi saeculares** → [Secular Games](https://en.wikipedia.org/wiki/Secular_Games) (from `Ludi saeculares`)
 - `rm-407` **ius trium liberorum** → [Jus trium liberorum](https://en.wikipedia.org/wiki/Jus_trium_liberorum) (from `Ius trium liberorum`)
 - `rm-415` **Divus Augustus** → [Roman imperial cult](https://en.wikipedia.org/wiki/Roman_imperial_cult) (from `Divus Augustus`)
@@ -1562,7 +1561,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1434)
+## No article found (1435)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2801,6 +2800,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-386` **will of Mark Antony** — search suggests `Mark Antony`, `List of Rome (TV series) characters`, `Mark Anthony`, `War of Actium`, `Antony and Cleopatra`
 - `rm-388` **annexation of Egypt** — search suggests `Cleopatra`, `Caesarion`, `Egypt`, `Ptolemy XII Auletes`, `Bosnian Crisis`
 - `rm-389` **first settlement** — search suggests `Rome`, `Founding of Rome`, `Ancient Rome`, `Seven hills of Rome`, `Ostia (Rome)`
+- `rm-390` **clipeus virtutis**
 - `rm-392` **second settlement** — search suggests `Rome`, `Ancient Rome`, `Ostia (Rome)`, `Romulus`, `Founding of Rome`
 - `rm-394` **imperium proconsulare maius** — search suggests `Augustus`, `Reign of Augustus`, `Principate`, `History of the Roman Empire`, `Imperial Roman army`
 - `rm-398` **discharge gratuity** — search suggests `Seattle`, `Order of Saint James of Altopascio`, `List of United States presidential vetoes`, `Dissolution of the monasteries`, `Ottoman Egypt`

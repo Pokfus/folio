@@ -19424,7 +19424,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Actium": "31 BCE",
 "Annexation_of_Egypt": "30 BCE",
 "First_settlement_of_27_BCE": "27 BCE",
-"Clipeus_virtutis": "27 BCE",
+"Clipeus_virtutis": "Awarded January 27 BCE · dedication date disputed",
 "Aerarium_militare": "founded 6 CE",
 "Discharge_gratuity": "terms fixed 13 BCE; rates set 5 CE",
 "Imperial_province": "from 27 BCE",
@@ -26134,7 +26134,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hardy–Weinberg_equation": "1908",
 "Population_genetics": "1920s and 1930s",
 "Kin_selection": "1964 term",
-"Cippus_of_Horus": "Early forms c. 1550–1295 BCE · still used in Roman Egypt"
+"Cippus_of_Horus": "Early forms c. 1550–1295 BCE · still used in Roman Egypt",
+"Codex": "In literary use by c. 85 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
