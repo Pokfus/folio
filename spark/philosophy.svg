@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#155b80"/><stop offset="1" stop-color="#6de5c3"/>
+    </linearGradient>
+    <g id="column">
+      <path fill="#123653" d="M-21 0H21V8H17L12 16H10L12 79H16V84H21V90H-21V84H-16V79H-12L-10 16H-12L-17 8H-21Z"/>
+      <path fill="#256182" d="M-21 5H21V8H-21ZM-12 13H12V16H-12ZM-12 79H12V82H-12ZM-21 84H21V87H-21Z"/>
+      <path fill="#174968" d="M-5 19H-1V79H-7ZM5 19H9L11 79H5Z"/>
+    </g>
+    <path id="cypress" d="M0 0C-22 0-5-70 0-70S22 0 0 0" fill="#115467"/>
+    <g id="stars" fill="#e1fff6">
+      <path d="M75 13Q75 18 79 18Q75 18 75 23Q75 18 71 18Q75 18 75 13M194 29l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+      <circle cx="65" cy="33" r="1"/><circle cx="111" cy="12" r="1.5"/><circle cx="165" cy="20" r="1"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1200V75H0Z"/>
+  <use href="#stars"/><use href="#stars" x="235"/><use href="#stars" x="490"/>
+  <use href="#stars" x="740"/><use href="#stars" x="995"/>
+  <circle cx="640" cy="39" r="35" fill="#eaffc2" opacity=".14"/>
+  <circle cx="640" cy="39" r="27" fill="#eaffc2" opacity=".25"/>
+  <circle cx="640" cy="39" r="22" fill="#fff3b0"/>
+  <path fill="#2a999d" d="M0 45Q90 2 225 56T437 53T608 57Q645 71 710 49T845 46T1050 37T1200 56V78H0Z"/>
+  <path fill="#117789" d="M0 60Q140 19 245 59T405 61Q477 30 561 57L617 72H686Q782 21 866 55T1030 46T1200 60V80H0Z"/>
+  <path fill="#21a7a5" d="M0 70H1200V91H0Z"/>
+  <path stroke="#b3f3c9" stroke-width="2" stroke-linecap="round" d="M614 73h55m-42 4h27m-33 4h20m-10 4h17m-124-8h32m184-1h43m-74 6h12m161-6h65m-93 7h30"/>
+  <use href="#cypress" x="524" y="81"/><use href="#cypress" transform="translate(540 84) scale(.7)"/>
+  <use href="#cypress" x="938" y="81"/><use href="#cypress" transform="translate(921 83) scale(.65)"/>
+  <path fill="#104e63" d="M0 60Q163 40 315 74Q395 39 583 90H0ZM750 90Q844 54 935 65T1100 53T1200 66V90Z"/>
+  <use href="#column" x="14"/><use href="#column" x="248"/><use href="#column" x="482"/>
+  <use href="#column" x="716"/><use href="#column" x="950"/><use href="#column" x="1184"/>
+  <path fill="#0c294d" d="M0 89H1200V100H0Z"/>
+  <path stroke="#266688" stroke-width="3" d="M0 95H1200"/>
+</svg>
