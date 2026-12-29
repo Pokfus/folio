@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2434 · ongoing.** 17,735 terms, 492 complete, 559 in research, 194 blocked, 16,490 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2435 · ongoing.** 17,834 terms, 492 complete, 559 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
+
+Fourteen headings date lives, studies, publications or the introduction of a term or model. Barrett’s account of constructed emotion appeared online on 19 October 2016 and in the January 2017 issue. The other 86 headings cover developmental patterns, emotions and concepts without a single defining date.
+
+The image review added 29 illustrations to the cards and their glossary entries. The remaining 71 cards are open for illustration after two searches. Some results were unrelated, Commons limited some requests and the Vygotsky portrait carried a fair use restriction. Forty-two cards have no dedicated article link.
 
 Biology cards `bio-401`–`bio-500` add 81 terms to the screening queue and update 19 shared entries. All 100 answers have one glossary match. *Phylogeny* now has its own entry for evolutionary history, separate from the *Phylogenetic tree* that represents it. *Type specimen* keeps the primary tag used by Palaeontology, with the object tag for Biology. Card `bio-476` covers multidrug resistance and its consequences for treatment because `bio-351` already covers antibiotic resistance.
 
@@ -1004,3 +1010,5 @@ All three paired cards and popups were checked at 1280 and 390 pixels, in both t
 Before integrating #1292 and #1293, object-007 has 18 complete, 21 in research and one screened only. All objects have 378 complete and 440 in research. Total 17,558 terms, 495 complete, 556 in research, 194 blocked, 16,313 screened only. Restored 215 individual approvals, leaving 682 including 126 blocked. The 192 approvals since #1257 cite 802 open references, including 137 on the 30 since #1260. Next in object-007 is Donation stela. Main has since reopened Gold, Carbon and Oxygen. Preserve those new review requirements during integration.
 
 **29 December 2026 · 1.2434 · integration through `fe368cd10`.** #1292 and #1293 added 177 screened terms and updated 23 others. Compared every row and review with the common base and both parents. All 30 reviewed terms in this draft are distinct from main’s 200. Kept the revised Core-formed glass alongside Core-collapse supernova, both sets of dates and images, and the two manual Wikipedia exclusions. The regenerated report has 12,986 links for 14,882 cards. The index has 465 batches and no drift. There are now 492 complete, 559 in research, 194 blocked and 16,490 screened only. Of the 685 outstanding reassessments, 126 are blocked. Gold, Carbon and Oxygen need a fresh check against astro-428, astro-430 and astro-431. None of their prior approvals or histories should be discarded.
+
+**29 December 2026 · 1.2435 · integration through `d00558096`.** #1294 added 99 screened terms and updated Dementia. All earlier reviews and register assignments are unchanged. There are 17,834 terms in 467 batches, 16,589 screened only. The refreshed Wikipedia report covers 14,982 cards with 13,044 links. Unchanged main at this commit has 1,942 inferred uncited rows against the 1,553 ceiling.

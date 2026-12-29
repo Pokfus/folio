@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T17:38Z",
+ "generated": "2026-12-29T17:40Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11223,
-  "redirect-broader": 1046,
-  "redirect-variant": 582,
-  "section-redirect": 256,
-  "none": 1513,
+  "ok": 11269,
+  "redirect-broader": 1054,
+  "redirect-variant": 586,
+  "section-redirect": 266,
+  "none": 1543,
   "disambig-resolved": 113,
-  "disambiguation": 117,
+  "disambiguation": 119,
   "list-page": 8,
   "undefined": 2,
   "search-match": 12,
@@ -116903,6 +116903,965 @@
    "url": "https://en.wikipedia.org/wiki/Fungus",
    "via": "glossary",
    "status": "ok"
+  },
+  "ps-601": {
+   "answer": "Jean Piaget",
+   "title": "Jean Piaget",
+   "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-602": {
+   "answer": "Piaget’s theory of cognitive development",
+   "title": "Piaget's theory of cognitive development",
+   "url": "https://en.wikipedia.org/wiki/Piaget's_theory_of_cognitive_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-603": {
+   "answer": "assimilation and accommodation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Assimilation and accommodation",
+   "target": "Piaget's theory of cognitive development#Assimilation and accommodation"
+  },
+  "ps-604": {
+   "answer": "sensorimotor stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sensorimotor stage",
+   "target": "Piaget's theory of cognitive development#Sensorimotor stage"
+  },
+  "ps-605": {
+   "answer": "object permanence",
+   "title": "Object permanence",
+   "url": "https://en.wikipedia.org/wiki/Object_permanence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-606": {
+   "answer": "preoperational stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Preoperational stage",
+   "target": "Piaget's theory of cognitive development#Preoperational stage"
+  },
+  "ps-607": {
+   "answer": "egocentrism",
+   "title": "Egocentrism",
+   "url": "https://en.wikipedia.org/wiki/Egocentrism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-608": {
+   "answer": "conservation",
+   "title": "Conservation (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Conservation_(psychology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-609": {
+   "answer": "concrete operational stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Concrete operational stage",
+   "target": "Piaget's theory of cognitive development#Concrete operational stage"
+  },
+  "ps-610": {
+   "answer": "formal operational stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Formal operational stage",
+   "target": "Piaget's theory of cognitive development#Formal operational stage"
+  },
+  "ps-611": {
+   "answer": "criticisms of Piaget",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jean Piaget",
+    "Piaget's theory of cognitive development",
+    "Psychology",
+    "Cognitive psychology",
+    "Developmental psychology"
+   ]
+  },
+  "ps-612": {
+   "answer": "Lev Vygotsky",
+   "title": "Lev Vygotsky",
+   "url": "https://en.wikipedia.org/wiki/Lev_Vygotsky",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-613": {
+   "answer": "zone of proximal development",
+   "title": "Zone of proximal development",
+   "url": "https://en.wikipedia.org/wiki/Zone_of_proximal_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-614": {
+   "answer": "scaffolding",
+   "title": "Instructional scaffolding",
+   "url": "https://en.wikipedia.org/wiki/Instructional_scaffolding",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-615": {
+   "answer": "private speech",
+   "title": "Private speech",
+   "url": "https://en.wikipedia.org/wiki/Private_speech",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-616": {
+   "answer": "information processing theory",
+   "title": "Information processing theory",
+   "url": "https://en.wikipedia.org/wiki/Information_processing_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-617": {
+   "answer": "theory of mind",
+   "title": "Theory of mind",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_mind",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-618": {
+   "answer": "false-belief task",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "False-belief task",
+   "target": "Theory of mind#False-belief task"
+  },
+  "ps-619": {
+   "answer": "core knowledge theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tree of knowledge system",
+    "Epistemology",
+    "Piaget's theory of cognitive development",
+    "Construct (psychology)",
+    "Constructivism (philosophy of education)"
+   ]
+  },
+  "ps-620": {
+   "answer": "infant numerical cognition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Numerical cognition",
+    "Comparative psychology",
+    "Primate cognition",
+    "Child development",
+    "Developmental psychology"
+   ]
+  },
+  "ps-621": {
+   "answer": "executive function in childhood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Executive functions",
+    "Executive dysfunction",
+    "Philip David Zelazo",
+    "Childhood memory",
+    "Russell Barkley"
+   ]
+  },
+  "ps-622": {
+   "answer": "memory development",
+   "title": "Memory development",
+   "url": "https://en.wikipedia.org/wiki/Memory_development",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ps-623": {
+   "answer": "metacognition",
+   "title": "Metacognition",
+   "url": "https://en.wikipedia.org/wiki/Metacognition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-624": {
+   "answer": "effects of schooling on cognition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cognitive load",
+    "Educational psychology",
+    "Cognitive effects of bilingualism",
+    "Screen time",
+    "School psychology"
+   ]
+  },
+  "ps-625": {
+   "answer": "cross-cultural cognitive development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cross-cultural psychology",
+    "Cultural psychology",
+    "Piaget's theory of cognitive development",
+    "Construct (psychology)",
+    "Cognitive anthropology"
+   ]
+  },
+  "ps-626": {
+   "answer": "social development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Social development",
+   "suggestions": [
+    "Social development theory",
+    "Social emotional development",
+    "Social Development (journal)"
+   ]
+  },
+  "ps-627": {
+   "answer": "Erikson’s stages of psychosocial development",
+   "title": "Erikson's stages of psychosocial development",
+   "url": "https://en.wikipedia.org/wiki/Erikson's_stages_of_psychosocial_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-628": {
+   "answer": "identity formation",
+   "title": "Identity formation",
+   "url": "https://en.wikipedia.org/wiki/Identity_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-629": {
+   "answer": "self-concept",
+   "title": "Self-concept",
+   "url": "https://en.wikipedia.org/wiki/Self-concept",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-630": {
+   "answer": "emotional development",
+   "title": "Social emotional development",
+   "url": "https://en.wikipedia.org/wiki/Social_emotional_development",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Emotional development"
+  },
+  "ps-631": {
+   "answer": "emotion regulation in childhood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotional self-regulation",
+    "Michelle Craske",
+    "Affect regulation",
+    "Supportive Parenting for Anxious Childhood Emotions",
+    "Emotional dysregulation"
+   ]
+  },
+  "ps-632": {
+   "answer": "social referencing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social psychology (sociology)",
+    "Foundation for Personality and Social Psychology",
+    "Social Psychology Network",
+    "British Journal of Social Psychology",
+    "Society for Personality and Social Psychology"
+   ]
+  },
+  "ps-633": {
+   "answer": "peer relationships",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peer group",
+    "Sibling relationship",
+    "Machiavellianism (psychology)",
+    "Interpersonal relationship",
+    "Peer-to-peer"
+   ]
+  },
+  "ps-634": {
+   "answer": "childhood friendship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Friendship",
+    "Cross-sex friendship",
+    "Psychology",
+    "Friendship jealousy",
+    "Early childhood"
+   ]
+  },
+  "ps-635": {
+   "answer": "peer rejection and bullying",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bullying",
+    "Social rejection",
+    "Relational aggression",
+    "School bullying",
+    "Peer contagion"
+   ]
+  },
+  "ps-636": {
+   "answer": "prosocial behaviour in children",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prosocial behavior",
+    "Mindfulness",
+    "Psychology",
+    "Social behavior",
+    "Psychopathy"
+   ]
+  },
+  "ps-637": {
+   "answer": "development of aggression",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Developmental psychology",
+    "Aggression",
+    "Genetics of aggression",
+    "Relational aggression",
+    "Buss–Perry Aggression Questionnaire"
+   ]
+  },
+  "ps-638": {
+   "answer": "moral development",
+   "title": "Moral development",
+   "url": "https://en.wikipedia.org/wiki/Moral_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-639": {
+   "answer": "Kohlberg’s stages of moral development",
+   "title": "Lawrence Kohlberg's stages of moral development",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_Kohlberg's_stages_of_moral_development",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Kohlberg's stages of moral development"
+  },
+  "ps-640": {
+   "answer": "criticisms of Kohlberg",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lawrence Kohlberg's stages of moral development",
+    "Lawrence Kohlberg",
+    "Psychology",
+    "Developmental psychology",
+    "Moral hierarchy"
+   ]
+  },
+  "ps-641": {
+   "answer": "ethics of care",
+   "title": "Ethics of care",
+   "url": "https://en.wikipedia.org/wiki/Ethics_of_care",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-642": {
+   "answer": "moral emotions",
+   "title": "Moral emotions",
+   "url": "https://en.wikipedia.org/wiki/Moral_emotions",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-643": {
+   "answer": "socialisation",
+   "title": "Socialization",
+   "url": "https://en.wikipedia.org/wiki/Socialization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Socialisation"
+  },
+  "ps-644": {
+   "answer": "shared environment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Shared environment",
+   "target": "Twin study#Methods"
+  },
+  "ps-645": {
+   "answer": "sibling relationships",
+   "title": "Sibling relationship",
+   "url": "https://en.wikipedia.org/wiki/Sibling_relationship",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sibling relationships"
+  },
+  "ps-646": {
+   "answer": "children’s screen use",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Screen time",
+    "Color psychology",
+    "Media psychology",
+    "Sonia Livingstone",
+    "Psychological effects of internet use"
+   ]
+  },
+  "ps-647": {
+   "answer": "cultural influences on parenting",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Parenting styles",
+    "Tiger parenting",
+    "Parenting styles' influence on attribution bias",
+    "Parenting",
+    "Developmental psychology"
+   ]
+  },
+  "ps-648": {
+   "answer": "child poverty",
+   "title": "Child poverty",
+   "url": "https://en.wikipedia.org/wiki/Child_poverty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-649": {
+   "answer": "child maltreatment",
+   "title": "Child abuse",
+   "url": "https://en.wikipedia.org/wiki/Child_abuse",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Child maltreatment"
+  },
+  "ps-650": {
+   "answer": "developmental psychopathology",
+   "title": "Developmental psychopathology",
+   "url": "https://en.wikipedia.org/wiki/Developmental_psychopathology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-651": {
+   "answer": "adolescence",
+   "title": "Adolescence",
+   "url": "https://en.wikipedia.org/wiki/Adolescence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-652": {
+   "answer": "puberty",
+   "title": "Puberty",
+   "url": "https://en.wikipedia.org/wiki/Puberty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-653": {
+   "answer": "adolescent brain",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Brain matures at 25 myth",
+    "Adolescence",
+    "Adolescent sexuality",
+    "Adolescent sleep",
+    "Adriana Galván"
+   ]
+  },
+  "ps-654": {
+   "answer": "adolescent risk-taking",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Brain matures at 25 myth",
+    "Adolescence",
+    "Risk-seeking",
+    "Adolescent sexuality",
+    "Adriana Galván"
+   ]
+  },
+  "ps-655": {
+   "answer": "peer influence in adolescence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peer group",
+    "Adolescence",
+    "Peer pressure",
+    "Brain matures at 25 myth",
+    "Peer contagion"
+   ]
+  },
+  "ps-656": {
+   "answer": "emerging adulthood",
+   "title": "Emerging adulthood and early adulthood",
+   "url": "https://en.wikipedia.org/wiki/Emerging_adulthood_and_early_adulthood",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Emerging adulthood"
+  },
+  "ps-657": {
+   "answer": "adult cognitive development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Adult development",
+    "Cognitive development",
+    "Piaget's theory of cognitive development",
+    "Cognitive load",
+    "Positive adult development"
+   ]
+  },
+  "ps-658": {
+   "answer": "lifespan trajectories of cognitive abilities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Brain matures at 25 myth",
+    "Early childhood",
+    "Executive functions",
+    "Evolutionary psychology",
+    "Cognitive flexibility"
+   ]
+  },
+  "ps-659": {
+   "answer": "attachment stability",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attachment theory",
+    "Attachment in adults",
+    "Attachment therapy",
+    "Developmental psychology",
+    "Place attachment"
+   ]
+  },
+  "ps-660": {
+   "answer": "career development",
+   "title": "Career development",
+   "url": "https://en.wikipedia.org/wiki/Career_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-661": {
+   "answer": "parenthood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Parenthood",
+   "suggestions": [
+    "Parenthood (Shameless)",
+    "Parenthood (film)",
+    "Parenthood (1990 TV series)",
+    "Parenthood (2010 TV series)",
+    "Parenthood (2025 TV series)"
+   ]
+  },
+  "ps-662": {
+   "answer": "midlife",
+   "title": "Middle age",
+   "url": "https://en.wikipedia.org/wiki/Middle_age",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Midlife"
+  },
+  "ps-663": {
+   "answer": "ageing",
+   "title": "Ageing",
+   "url": "https://en.wikipedia.org/wiki/Ageing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-664": {
+   "answer": "cognitive ageing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ageing",
+    "Aging and society",
+    "Aging brain",
+    "Humour",
+    "Memory"
+   ]
+  },
+  "ps-665": {
+   "answer": "successful ageing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Successful ageing",
+   "target": "Ageing#Successful ageing"
+  },
+  "ps-666": {
+   "answer": "socioemotional selectivity theory",
+   "title": "Socioemotional selectivity theory",
+   "url": "https://en.wikipedia.org/wiki/Socioemotional_selectivity_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-667": {
+   "answer": "dementia",
+   "title": "Dementia",
+   "url": "https://en.wikipedia.org/wiki/Dementia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-668": {
+   "answer": "wisdom",
+   "title": "Wisdom",
+   "url": "https://en.wikipedia.org/wiki/Wisdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-669": {
+   "answer": "bereavement",
+   "title": "Grief",
+   "url": "https://en.wikipedia.org/wiki/Grief",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Bereavement"
+  },
+  "ps-670": {
+   "answer": "lifespan perspective",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Developmental psychology",
+    "Educational psychology",
+    "Psychology",
+    "Individual psychology",
+    "Evolutionary psychology"
+   ]
+  },
+  "ps-671": {
+   "answer": "emotion",
+   "title": "Emotion",
+   "url": "https://en.wikipedia.org/wiki/Emotion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-672": {
+   "answer": "components of emotion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotion",
+    "Emotion classification",
+    "Music and emotion",
+    "Affect (psychology)",
+    "Interest (emotion)"
+   ]
+  },
+  "ps-673": {
+   "answer": "basic emotions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Basic emotions",
+   "target": "Emotion classification#Emotions as discrete categories"
+  },
+  "ps-674": {
+   "answer": "Paul Ekman",
+   "title": "Paul Ekman",
+   "url": "https://en.wikipedia.org/wiki/Paul_Ekman",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-675": {
+   "answer": "universality of facial expressions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Facial expression",
+    "The Expression of the Emotions in Man and Animals",
+    "Emotional expression",
+    "Affective computing",
+    "Paul Ekman"
+   ]
+  },
+  "ps-676": {
+   "answer": "facial feedback hypothesis",
+   "title": "Facial feedback hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Facial_feedback_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-677": {
+   "answer": "display rules",
+   "title": "Display rules",
+   "url": "https://en.wikipedia.org/wiki/Display_rules",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-678": {
+   "answer": "physiological theories of emotion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotion",
+    "Two-factor theory of emotion",
+    "James–Lange theory",
+    "Physiological psychology",
+    "Emotion classification"
+   ]
+  },
+  "ps-679": {
+   "answer": "Cannon–Bard theory",
+   "title": "Cannon–Bard theory",
+   "url": "https://en.wikipedia.org/wiki/Cannon%E2%80%93Bard_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-680": {
+   "answer": "Schachter–Singer theory",
+   "title": "Two-factor theory of emotion",
+   "url": "https://en.wikipedia.org/wiki/Two-factor_theory_of_emotion",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Schachter–Singer theory"
+  },
+  "ps-681": {
+   "answer": "appraisal theories of emotion",
+   "title": "Appraisal theory",
+   "url": "https://en.wikipedia.org/wiki/Appraisal_theory",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-682": {
+   "answer": "theory of constructed emotion",
+   "title": "Theory of constructed emotion",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_constructed_emotion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-683": {
+   "answer": "amygdala in fear learning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fear",
+    "Amygdala",
+    "Amygdala hijack",
+    "Generalization (learning)",
+    "Emotion"
+   ]
+  },
+  "ps-684": {
+   "answer": "fear conditioning",
+   "title": "Fear conditioning",
+   "url": "https://en.wikipedia.org/wiki/Fear_conditioning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-685": {
+   "answer": "autonomic specificity of emotion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Frisson",
+    "Emotion",
+    "Physiological psychology",
+    "Functional accounts of emotion",
+    "Music and emotion"
+   ]
+  },
+  "ps-686": {
+   "answer": "emotional memory",
+   "title": "Emotion and memory",
+   "url": "https://en.wikipedia.org/wiki/Emotion_and_memory",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Emotional memory"
+  },
+  "ps-687": {
+   "answer": "flashbulb memory",
+   "title": "Flashbulb memory",
+   "url": "https://en.wikipedia.org/wiki/Flashbulb_memory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-688": {
+   "answer": "mood-congruent memory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Mood-congruent memory",
+   "target": "Emotion and memory#The mood congruence effect"
+  },
+  "ps-689": {
+   "answer": "emotion regulation",
+   "title": "Emotional self-regulation",
+   "url": "https://en.wikipedia.org/wiki/Emotional_self-regulation",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Emotion regulation"
+  },
+  "ps-690": {
+   "answer": "cognitive reappraisal",
+   "title": "Cognitive appraisal",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_appraisal",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Cognitive reappraisal"
+  },
+  "ps-691": {
+   "answer": "expressive suppression",
+   "title": "Expressive suppression",
+   "url": "https://en.wikipedia.org/wiki/Expressive_suppression",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-692": {
+   "answer": "affective forecasting",
+   "title": "Affective forecasting",
+   "url": "https://en.wikipedia.org/wiki/Affective_forecasting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-693": {
+   "answer": "subjective wellbeing",
+   "title": "Subjective well-being",
+   "url": "https://en.wikipedia.org/wiki/Subjective_well-being",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-694": {
+   "answer": "hedonic treadmill",
+   "title": "Hedonic treadmill",
+   "url": "https://en.wikipedia.org/wiki/Hedonic_treadmill",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-695": {
+   "answer": "emotional intelligence",
+   "title": "Emotional intelligence",
+   "url": "https://en.wikipedia.org/wiki/Emotional_intelligence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-696": {
+   "answer": "cultural influences on emotion",
+   "title": "Emotions and culture",
+   "url": "https://en.wikipedia.org/wiki/Emotions_and_culture",
+   "via": "search",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-697": {
+   "answer": "disgust",
+   "title": "Disgust",
+   "url": "https://en.wikipedia.org/wiki/Disgust",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-698": {
+   "answer": "anger",
+   "title": "Anger",
+   "url": "https://en.wikipedia.org/wiki/Anger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-699": {
+   "answer": "sadness",
+   "title": "Sadness",
+   "url": "https://en.wikipedia.org/wiki/Sadness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-700": {
+   "answer": "emotion measurement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotion",
+    "Interest (emotion)",
+    "Emotion classification",
+    "Rumination (psychology)",
+    "Valence (psychology)"
+   ]
   }
  }
 }
