@@ -1480,6 +1480,8 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    "astro-232": ["Centaur"], // The small bodies orbiting among the giant planets.
+    "ww2-923": ["Comet"], // The Comet Line was an escape network.
     "gru-935": ["Lion_Gate"], // A rock in Siberia.
     "in-804": ["Krishna"], // The river beside the stupa.
     Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
@@ -5523,6 +5525,10 @@
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
        Mercury, Venus, Mars and Neptune are the gods, and Pluto in a Greek or Egyptian card is the god of the dead */
     Moon: { roots: ["astro"], tags: ["astronomy"] },
+    // Stars on flags, fireballs from bombs and the cruiser Aurora have other meanings.
+    Star: { roots: ["astro"], tags: ["astronomy"] },
+    "Fireball_(meteor)": { roots: ["astro"], tags: ["astronomy"], text: /\bmeteor(?:ite|oid)?s?\b/i },
+    Aurora: { roots: ["astro"], tags: ["astronomy"], text: /\b(?:northern|southern) lights\b/i },
     /* the weight of silver, never a gift: "men of talent" in a China card is ability (2026-12-10, on request, cnh-274: "'talent' is incorrect gloss in this context"); the six cards of these collections that mean ability are in GLOSS_OFF_CARD */
     /* the Homeric hero (2026-12-10): elsewhere a Diomedes is a Roman grammarian or the islands of the Bering Strait */
     Diomedes: { roots: ["col-13"], tags: ["greece", "mythology"] },
