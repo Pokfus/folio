@@ -291,7 +291,8 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     await pixels(page); await page.evaluate(() => { window.__pxHist = window.__px; });
     const rows = await scan(page, 36);
     const slots4 = await slotRaw(page, [...new Set(rows.filter((r) => r.state).map((r) => r.state))]);
-    await A(page, (c) => c.spotlight(false));   // the reference is the land with NOTHING over it: today's countries carry Spotlight's slots too since its second pass
+    // Sample bare terrain. A modern border close in colour to the night vegetation can escape lineNear.
+    await A(page, (c) => { c.spotlight(false); c.setLayers({ borders: false }); });
     await viewAt(page, 108, 32, 10, 2026);
     await pixels(page); await page.evaluate(() => { window.__pxNow = window.__px; });
     await A(page, (c) => c.spotlight(true));
