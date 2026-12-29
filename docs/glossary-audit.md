@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2451 · ongoing.** 18,032 terms, 531 complete, 520 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2452 · ongoing.** 18,032 terms, 534 complete, 517 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Gangnido (`Gangnido`), then Ganui and Garum. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Gayageum (`Gayageum`), then Gebelein predynastic mummies and Genji Monogatari Emaki. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1152,3 +1152,11 @@ Verified the encoded Korean dictionary address against the full entry and the en
 Across the nine approvals since 1.2447, checked all 93 rendered source destinations in both themes and widths, comprising 44 glossary references and 49 on the seven paired cards. The full popup sweep found no date or marker mismatches across 1,245 reviewed entries, 643 heading dates and 8,600 markers at each width. The updated History and Science test passed with 26,150 questions. The inherited date inference check still reports 2,092 uncited rows against a ceiling of 1,553.
 
 The 18,032 terms include 531 complete, 520 in research, 194 blocked and 16,787 screened only. Objects have 414 complete and 404 in research. Object-008 has 19 complete, 20 in research and one screened only. Restored 251 approvals, leaving 646 including 126 blocked. Next is Gangnido (`Gangnido`), then Ganui and Garum.
+
+**29 December 2026 · 1.2452 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three object-008 approvals of 102, 103 and 103 words, five sentences each, with 13 open glossary references. Checked the popups and three cards at both widths in both themes, including keyboard controls, scrolling, sources, links and both images.
+
+* **Gangnido.** Gwon Geun’s note and Ledyard p. 247 n. 35 establish completion by the eighth lunar month of 1402. The month runs from 19 August to 16 September in Ledyard’s conversion. No day is specified. The picture matches fig. 10.3 and Pelletier’s description of Japan in the Ryūkoku copy. Corrected the Honkōji attribution, added the same reproduction to ko-480 and left out disputed copy dates and measurements.
+* **Ganui.** Kim Don dates the order to lunar month 7 of 1432. Distinguished the small instrument of 1433 and clock of 1437 from the end of the wider programme in spring 1438 on ko-430. The stone platform is a different object.
+* **Garum.** The earlier Greek word has an uncertain meaning. Horace describes the eel dressing in *Satires* 2.8, published in 30 or 29 BCE. The bone from Adro Vello dates to 84–394 CE at 95.4% probability. Updated rm-819 and the Rome chronology, distinguished the names of the sauces, and retained the price in Bostock and Riley’s translation. Verified the Scaurus inscription and mosaic photograph.
+
+The 18,032 terms include 534 complete, 517 in research, 194 blocked and 16,787 screened only. Objects have 417 complete and 401 in research. Object-008 has 22 complete, 17 in research and one screened only. Restored 254 approvals, leaving 643 including 126 blocked. Next is Gayageum (`Gayageum`), then Gebelein predynastic mummies and Genji Monogatari Emaki.

@@ -1077,7 +1077,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Baths of Agrippa: begun / the Aqua Virgo arrives / left to the people | 25 BCE / 19 BCE / 12 BCE | `rm-883` |
 | the pontifex maximus: last known holder, Gratian (still so styled in 379 CE; the refusal is Zosimus 4.36 alone, undated) | died 383 CE | `rm-896` |
 | the prefect of Egypt becomes praefectus Augustalis (old title in CTh 12.1.80, new in 8.5.37) | between 380 and 382 CE | `rm-811` |
-| garum: first named, in Greek comedy / fish sauce declines in the West | 5th century BCE / after the 5th century CE | `rm-819` |
+| Greek *garos* in drama, meaning uncertain / Roman *garum* in a dressing for eel | 5th century BCE / Book II published in 30 or 29 BCE | Horace, *Satires* 2.8.42–50, Grant on publication and Grainger 2024 on the earlier Greek fragments (`rm-819`) |
+| Adro Vello vat 1 bone, calibrated 95.4% interval | 84 – 394 CE | Themudo et al. 2025, results (`rm-819`) |
 | the Regionary Catalogues: 46,602 insulae and 1,790 domus are the closing totals; the Notitia’s regions add up to 44,300 insulae | — | `rm-827`, `rm-829`, `rm-830` |
 | Ostia: mostly deserted / Gregoriopolis founded nearby | by about the mid-6th century CE / 9th century CE | `rm-847` |
 | Portus: Rome’s main seaport / abandoned | 4th – 6th century CE / around the 10th or 11th century CE | `rm-848` |

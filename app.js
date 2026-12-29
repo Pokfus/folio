@@ -2423,6 +2423,9 @@
     "cnh-945": ["European_rabbit"], // Brush materials give no species.
     Funerary_stela: ["Egypt"], // First Dynasty at Abydos.
     Gabinja: ["Korea"], "ko-437": ["Korea", "Wiryeseong"], // Joseon, including Hanseong in Sejo’s comparison row.
+    Gangnido: ["Korea", "Japan"], "ko-480": ["Korea", "Japan", "China", "Italy", "Thought"], // Historical map and the verb.
+    "ko-430": ["Korea", "China", "Wiryeseong"], // Joseon, including Sejo’s birthplace, and Yuan China.
+    Garum: ["Spain", "Black_pepper"], "rm-819": ["Spain", "Black_pepper", "Amber", "Europe"], // Iberian fish, white pepper, sauce colour and a species name.
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
     "Goguryeo_Monument,_Chungju": ["Goryeo"],

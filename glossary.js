@@ -25539,7 +25539,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ch'oe_Malli": "d. 1445",
 "Yongbiŏch'ŏn'ga": "1445 – 1447",
 "Hunminjeongeum_Haerye": "1446",
-"Ganui": "1432",
+"Ganui": "Ordered in the seventh lunar month of 1432",
 "Akhak_kwebŏm": "compiled 1493",
 "Tohwasŏ": "from 1405",
 "An_Kyŏn": "active 1440s–1460s",
@@ -25554,7 +25554,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Heumgyeonggak": "1438",
 "Cheonsang_Yeolcha_Bunyajido": "Inscription, 1395 (12th lunar month)",
 "Dongguk_jido": "12th day of the 11th lunar month, 1463",
-"Gangnido": "1402",
+"Gangnido": "Completed by the eighth lunar month of 1402",
 "Hyangyak_jipseongbang": "1431–1433",
 "Donguibogam": "1596–1613",
 "Heo_Jun": "1539–1615",
@@ -26883,7 +26883,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Figured_ostracon": "Many Theban examples c. 1550 – 1069 BCE",
 "Four_Treasures_of_the_Study": "Name attested in the 11th century CE",
 "Funerary_cone": "Plain Theban examples c. 2125 – 1985 BCE",
-"Funerary_stela": "Royal pairs at Abydos c. 3000 – 2890 BCE"
+"Funerary_stela": "Royal pairs at Abydos c. 3000 – 2890 BCE",
+"Garum": "In Horace’s Satires by 30 or 29 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -38362,7 +38363,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
 "Puticuli": ["puticuli"],
 "Toga": ["togas"],
-"Garum": ["garum sociorum","liquamen"],
+"Garum": ["garum sociorum"],
 "Sub_corona": ["under a crown","sub corona vendere"],
 "Campus_Martius": ["Field of Mars"],
 "Domus": ["Roman town house"],
