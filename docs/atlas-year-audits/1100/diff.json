@@ -456,6 +456,10 @@
       "integration": {
         "total": 56,
         "pixelOnly": 14
+      },
+      "integration1297": {
+        "total": 56,
+        "pixelOnly": 27
       }
     }
   },
