@@ -7140,10 +7140,10 @@
     ]
   },
   "Cell_wall": {
-    "reviewedOn": "2026-12-26",
-    "digest": "8bdd16d97613e5d425c8",
-    "cardDigest": "c7975cd9db747f7eb58d",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "231d748da9a6863fb753",
+    "cardDigest": "c0202e7d91dc6eb62e2e",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7152,30 +7152,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked bio-130 against Clark on plant walls and Parker on bacterial peptidoglycan. Distinguished fungal chitin and linked cellulose. Verified the layered boundary between adjacent cells in RIT RAJARSHI’s CC BY-SA 4.0 drawing and checked article, enlarged labels and endnotes in both themes and widths. No geographic pin.",
+    "notes": "Checked the complex carbohydrates in the wall and the links. Verified the plant wall layers, pressure, expansion and cellulose bundles against Houston and Cosgrove, the celery example in Clark and microbial differences in Parker. Rechecked the plasmodesmata and the CC BY-SA 4.0 diagram by RIT RAJARSHI in bio-130. Kept the case and plural aliases, biology and plant tags, Cell wall article and cellulose links. No date or location for the structure. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8bdd16d97613e5d425c8",
+        "cardDigest": "c7975cd9db747f7eb58d",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked bio-130 against Clark on plant walls and Parker on bacterial peptidoglycan. Distinguished fungal chitin and linked cellulose. Verified the layered boundary between adjacent cells in RIT RAJARSHI’s CC BY-SA 4.0 drawing and checked article, enlarged labels and endnotes in both themes and widths. No geographic pin.",
+        "issues": []
+      }
+    ]
   },
   "Cellulose": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c5b370df7ed26fafffc7",
-    "cardDigest": "2bc7145f73c29477e79c",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "588e3f01264901db7c21",
+    "cardDigest": "354b3867d358547452aa",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7184,24 +7204,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Clark and Betts on glucose chains and digestion alongside bio-053. Distinguished bonds within a chain from hydrogen bonds between chains and the action of gut microbes. Checked brackets in Chembro-lignin’s public domain structural unit, wall link, references and enlargement on mobile and desktop. No single origin site.",
+    "notes": "Checked the link between glucose units separately from hydrogen bonds between chains. Read Cresswell and Hu on competing bundle models and Togaev table 1 for bio-053. The two percentages measure sequence reads in pooled samples from 15 workers per species. Kept Cellulose and the chemistry tag, verified wall and glucose links and found no useful alias. No date or Atlas location for this polymer. Confirmed the brackets, hydroxyl groups and public-domain status of the structural drawing by Chembro-lignin. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c5b370df7ed26fafffc7",
+        "cardDigest": "2bc7145f73c29477e79c",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Clark and Betts on glucose chains and digestion alongside bio-053. Distinguished bonds within a chain from hydrogen bonds between chains and the action of gut microbes. Checked brackets in Chembro-lignin’s public domain structural unit, wall link, references and enlargement on mobile and desktop. No single origin site.",
+        "issues": []
+      }
+    ]
   },
   "Centriole": {
     "reviewedOn": "2026-12-26",
@@ -11354,10 +11394,10 @@
     ]
   },
   "Cenotaph": {
-    "reviewedOn": "2026-12-26",
-    "digest": "bf686045597a86a77276",
+    "reviewedOn": "2026-12-29",
+    "digest": "0cc25129437b767b3b98",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -11366,7 +11406,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -11375,15 +11415,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the 1911 encyclopaedia on the Greek roots and Imperial War Museums on Lutyens, Peace Day, materials and unveiling. Used the London example with Andrew Shiva’s specified Wikipedia and CC BY-SA 4.0 attribution. Checked flag and wreath detail, links and endnotes on desktop and phone. No Whitehall pin on the general memorial term.",
+    "notes": "Verified the Greek derivation and the wider practice. English Heritage dates the first unveiling to 18 July 1919 and the parade to the following day. Historic England confirms the painted canvas, plaster and wood. Distinguished those events and the Cabinet decision on 30 July from the 11 November 1920 stone replacement. No London heading date or map on a general type of memorial. Confirmed Cenotaph, the plural, architecture and memorial tags and no paired card. Checked the flags and wreath on the 2014 photo and retained the required Andrew Shiva / Wikipedia / CC BY-SA 4.0 credit. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "bf686045597a86a77276",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the 1911 encyclopaedia on the Greek roots and Imperial War Museums on Lutyens, Peace Day, materials and unveiling. Used the London example with Andrew Shiva’s specified Wikipedia and CC BY-SA 4.0 attribution. Checked flag and wreath detail, links and endnotes on desktop and phone. No Whitehall pin on the general memorial term.",
+        "issues": []
+      }
+    ]
   },
   "Chinese_crossbow": {
     "reviewedOn": "2026-12-26",
