@@ -22163,7 +22163,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bukhansan_Monument": "555 CE or, more likely, late 568 CE",
 "Queen_Seondeok_of_Silla": "r. 632–647",
 "Cheomseongdae": "632–647",
-"Crowns_of_Silla": "c. 400–600 CE",
+"Crowns_of_Silla": "Burials c. 450–550 CE",
 "Hwangnyongsa": "553 – 1238 CE",
 "Jindeok_of_Silla": "reigned 647 – 654 CE",
 "Muyeol_of_Silla": "reigned 654 – 661 CE",
@@ -26278,7 +26278,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Core-formed_glass": "In use by the 15th century BCE",
 "Cosmetic_palette": "Badarian mudstone palettes, c. 4400–3900 BCE",
 "Crook_and_flail": "Paired in royal jubilees by the 5th Dynasty, c. 2494–2345 or 2465–2323 BCE",
-"Cross_of_Honour_of_the_German_Mother": "Instituted 16 December 1938"
+"Cross_of_Honour_of_the_German_Mother": "Instituted 16 December 1938",
+"Dahshur_boats": "Reign of Senusret III, c. 1878–1840 or 1870–1831 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
