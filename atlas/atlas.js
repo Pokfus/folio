@@ -100,16 +100,9 @@
   const RELIEF_DETAIL_FULL_KM_PER_PX = 1.5;  // …and their shade has replaced L1's at this zoom (a linear fade between: no pop)
   const RELIEF_DETAIL_MAX = 40;              // a view needing more 2.5° tiles than this takes none (each is 0.5 MB on the GPU)
   const RELIEF_DETAIL_CACHE = 56;            // resident detail tiles (about 27 MB of GPU memory at most)
-  /* THE BIOMES (2026-12-05; build-biomes.js, docs/atlas.md §2 "Biomes"): the land's colour by biome in place of the height ramp, on by default,
-     with or without the relief (without it the tint is flat). The whole-world sheet is fetched once the layer is on; the 10° tiles at 0.01° below
-     BIOME_KM_PER_PX for the tiles in view while they are few enough. The colours are the trial's palette A "sage" (trial-biomes/README.md), one
-     set by day and one at night, index = class (1–14 RESOLVE's biomes, 15 permanent ice, 16 rock and ice); hex like every theme colour. */
-  const BIOME_KM_PER_PX = 4;                 // the 10° tiles are wanted below this (B0's 9.8 km texel is under 2.5 px here)
-  const BIOME_TILE_MAX = 28, BIOME_CACHE = 28;   // 1 MB of texture each, in atlas-gl.js's 32-layer array
-  const BIOME_PALETTE = {
-    light: ["#ffffff", "#a9c99a", "#c9d29c", "#b3c79c", "#c4d3a8", "#aec4a0", "#b7c6aa", "#dcd6a0", "#dfdcb0", "#cbd89a", "#d2cfb4", "#d6d8cc", "#d3d4a6", "#ece0bf", "#a8c4b0", "#f8fbfd", "#e4e4e2"],
-    dark: ["#000000", "#334a30", "#48492f", "#3a4734", "#3d4a33", "#344535", "#39443a", "#55502f", "#545137", "#46512e", "#4a4839", "#47483f", "#4a4a30", "#5a4f38", "#2f4337", "#9aa4ab", "#6a6a68"],
-  };
+  const FINE_START = 0.6, FINE_FULL = 0.35, FINE_CACHE = 16;  // 1200² R8 with mipmaps, 31 MB
+  const BIOME_CACHE = 12;  // one shared array in atlas-gl.js, 12 × 960² RGBA8
+  const TINT_GRIDS = { regional: { deg: 10, offset: 0 }, local: { deg: 5, offset: 18 }, cover: { deg: 3, offset: 54 }, survey: { deg: 15, offset: 114 } };
   const LAYERS_KEY = "folio_atlas2_layers_v2";   // v2 (Phase 1c): the legend's fields replace the layers control's
   const PERF_KEY = "folio_atlas2_perf";           // Phase 2a: the About sheet's "Show frame statistics" switch
   /* TIME (Phase 2a; docs/atlas-v2-design.md §2.4, §7 "Phase 2a — as built"). The rail runs from 10,000 BCE to today, piecewise
@@ -304,7 +297,7 @@
   }
   // the legend (Phase 1c): borders, provinces, the three name groups, cities, rivers, lakes, relief with its
   // strength, graticule, label density — remembered per reader, behind try/catch like every localStorage read
-  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true, undiscovered: false };   // undiscovered (2026-12-13): on, the Personal view shows the places not yet discovered in grey at half opacity; off (the default since the owner's second look) it hides them
+  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true, cover: false, undiscovered: false };   // undiscovered (2026-12-13): on, the Personal view shows the places not yet discovered in grey at half opacity; off (the default since the owner's second look) it hides them
   function loadLayers() {
     try { const v = JSON.parse(localStorage.getItem(LAYERS_KEY) || "null"); if (v && typeof v === "object") { const o = Object.assign({}, DEFAULT_LAYERS, v); if (!/^(sparse|normal|dense)$/.test(o.density)) o.density = "normal"; if (!/^(off|linked|all)$/.test(o.peoples)) o.peoples = "linked"; delete o.wars; delete o.fronts; return o; } } catch (e) {}   /* 2026-10-19: wars left the Atlas page: a saved Wars or front-line choice is dropped */
     return Object.assign({}, DEFAULT_LAYERS);
@@ -336,7 +329,8 @@
     const waterTileUrl = opts.waterTileUrl || "atlas/data/water/";
     const reliefUrl = opts.reliefUrl || "atlas/data/relief/";
     const reliefDetailUrl = opts.reliefDetailUrl || "atlas/data/relief-detail/";
-    const biomeUrl = opts.biomeUrl || "atlas/data/biomes/";
+    const biomeUrl = opts.biomeUrl || "atlas/data/vegetation/";
+    const fineUrl = opts.reliefFineUrl || "atlas/data/relief-fine/";
     const gazetteerUrl = opts.gazetteerUrl || "atlas/data/gazetteer.js";
     const H = opts.host || {};
     const studyPanel = H.study && root.AtlasStudy ? `
@@ -395,8 +389,9 @@
             <label><input type="checkbox" data-layer="cities"> Cities</label>
             <label><input type="checkbox" data-layer="rivers"> Rivers</label>
             <label><input type="checkbox" data-layer="lakes"> Lakes</label>
-            <label><input type="checkbox" data-layer="biomes"> Biomes</label>
-            <label><input type="checkbox" data-layer="relief"> Relief</label>
+            <label title="Potential vegetation from ecoregions, climate and elevation"><input type="checkbox" data-layer="biomes"> Biomes</label>
+            <label title="ESA WorldCover satellite observations, present day only"><input type="checkbox" data-layer="cover"> 2021 land cover <small class="atlas2-cover-note"></small></label>
+            <label><input type="checkbox" data-layer="relief"> Relief <small class="atlas2-fine-note"></small></label>
             <label class="atlas2-strength"><span>Strength</span><input type="range" data-layer="strength" min="0.2" max="1" step="0.05" aria-label="Relief strength"></label>
             <label><input type="checkbox" data-layer="graticule"> Graticule</label>
             <fieldset class="atlas2-group atlas2-density"><legend>Label density</legend>
@@ -429,7 +424,8 @@
           <div class="atlas2-sheet atlas2-about" id="atlas2-about" role="dialog" aria-labelledby="atlas2-about-title" hidden>
             <div class="atlas2-sheet-head"><strong id="atlas2-about-title">About this map</strong><button type="button" class="atlas2-sheet-close atlas2-about-close" aria-label="Close">×</button></div>
             <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Standard</b> map and <b>Personal</b>, your atlas: the places on the cards you have studied, and, with the Legend's <b>Undiscovered places</b> on, every other place any card is about in faint grey until you discover it; a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
-            <p class="atlas2-about-p">The present-day earth from open data: coastlines from OpenStreetMap, borders and places from Natural Earth, lakes from HydroLAKES, relief from ETOPO 2022, names checked against Wikidata. <a class="atlas2-about-credits" href="#credits">Sources and credits</a> lists every source with its licence.</p>
+            <p class="atlas2-about-p">The present-day earth from open data: coastlines from OpenStreetMap, borders and places from Natural Earth, lakes from HydroLAKES, relief from ETOPO 2022 and Copernicus DEM, names checked against Wikidata. <a class="atlas2-about-credits" href="#credits">Sources and credits</a> lists every source with its licence.</p>
+            <p class="atlas2-about-p"><b>Biomes</b> shows potential vegetation based on ecoregions, climate and elevation. The colours stay the same as you move through history. Choose <b>2021 land cover</b> in the present to see ESA satellite observations. Grey land outside the survey, including Antarctica, has no observations.</p>
             <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> and some others of their time that no card covers yet — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state not drawn yet, or one the source does not draw. A year shows the borders as they stood on <b>31 December</b> of that year.</p>
             <p class="atlas2-about-p atlas2-about-caution">Every border and coastline here is a reconstruction from those sources, drawn at the resolution each allows and as it stood on the day it was retrieved; a border is a guide to where a boundary runs, not a judgement on where it lies.</p>
             <dl class="atlas2-keys-help" aria-label="Keyboard">
@@ -495,10 +491,12 @@
        redrawn on release, labels and picking working) with a sentence saying what is missing. FILE marks a page opened
        from a file (no fetch of a binary, no Worker, no tiles, no relief): the data comes from the `.js` twins and the
        worker's code runs on the main thread behind the same messages. */
+    const compact = !!opts.embed && compactWindows();
+    const biomeLimit = compact ? 4 : BIOME_CACHE, fineLimit = compact ? 4 : FINE_CACHE;
     const FILE = location.protocol === "file:";
     let STATIC2D = false;
     const R = (() => {
-      const gl = root.AtlasGL ? root.AtlasGL.create(canvas, { antialias: opts.antialias, onRestore: () => restoreAfterLoss() }) : null;
+      const gl = root.AtlasGL ? root.AtlasGL.create(canvas, { biomeLimit, antialias: opts.antialias, onRestore: () => restoreAfterLoss() }) : null;
       if (gl) return gl;
       const c2 = root.AtlasCanvas ? root.AtlasCanvas.create(canvas, {}) : null;
       if (c2) STATIC2D = true;
@@ -528,11 +526,10 @@
     const EMBED = !!opts.embed;
     // Keep fewer off-screen tiles and old borders in the shared phone renderer.
     // The full Atlas and all currently visible tiles retain their original detail.
-    const compact = EMBED && compactWindows();
     const meshBudget = compact ? MESH_BYTES / 3 : MESH_BYTES;
     let embedHook = null;   // atlas-embed.js: told when a tile, a water level or the history has arrived (the hub has no frame loop of its own)
     const layers = EMBED ? Object.assign({}, DEFAULT_LAYERS, { countries: false, places: false, physical: false, cities: false, relief: false, graticule: false, rivers: false, lakes: false, peoples: "off", biomes: false }, opts.layers || {}) : loadLayers();
-    const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0 }, biome: { on: false, tiles: [] }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
+    const view = { history: null, lon: H.home && isFinite(H.home.lon) ? H.home.lon : 10, lat: H.home && isFinite(H.home.lat) ? H.home.lat : 20, zoom: 1, graticule: layers.graticule, level: 0, admin1: false, borders: layers.borders, kmpp: 24, tiles: [], parents: [], waterTiles: [], rivers: layers.rivers, lakes: layers.lakes, smoothRivers: false, landChanges: [], relief: { on: layers.relief, strength: layers.strength, fade: 1, tiles: [], detail: [], detailMix: 0, fine: [], fineMix: 0 }, biome: { on: false, tiles: [], dark: themeTokens().dark }, radius: 100, cx: 0, cy: 0, rot: new Float32Array(9) };
     let cssW = 0, cssH = 0, base = 100, dprNow = 1;
     /* ADAPTIVE DEGRADATION DURING A GESTURE (Phase 1d). The owner's gate holds every frame of a gesture to 100 ms, and on
        a slow GPU a full-screen frame does not fit it: on software GL the globe costs 100–130 ms at full resolution (fill
@@ -792,40 +789,158 @@
       },
       wanted: () => new Set(view.relief.detail), cacheSize: compact ? 12 : RELIEF_DETAIL_CACHE, drop: (k) => R.dropReliefDetail(k),
     });
-    /* the biomes (2026-12-05): biomes.json, then B0.png; the 10° tiles one grey PNG each, uploaded as they are (atlas-gl.js setBiomeTile) */
-    let biomeIndex = null, biomeStarted = false, biomeFailed = false, biomeB0 = false;
-    const biomeTiles = TileLoader({
-      fetch: (key, ac) => fetch(biomeUrl + "tiles/" + key.slice(2) + ".png", ac ? { signal: ac.signal } : undefined).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.blob(); })
-        .then((blob) => createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" }).then((bitmap) => ({ bitmap, bytes: blob.size }))),
-      toWorker: (key, p) => {   // no worker: the bitmap goes to the GPU as it is
-        const [x, y] = key.slice(2).split("-").map(Number);
-        bracket(() => R.setBiomeTile(key, { bitmap: p.bitmap, x, y }), "biomeTile");
-        try { p.bitmap.close(); } catch (e) {}
-        biomeTiles.arrived(key, {});
-      },
-      wanted: () => new Set(view.biome.tiles), cacheSize: BIOME_CACHE, drop: (k) => R.dropBiomeTile(k),
-    });
-    function biomePalette() {
-      const hex = BIOME_PALETTE[themeTokens().dark ? "dark" : "light"], out = new Uint8Array(hex.length * 3);
-      hex.forEach((h, i) => { out[3 * i] = parseInt(h.slice(1, 3), 16); out[3 * i + 1] = parseInt(h.slice(3, 5), 16); out[3 * i + 2] = parseInt(h.slice(5, 7), 16); });
-      return out;
+    // A single upload per animation frame across the two large image layers. Wait
+    // for a free slot before uploading, including during a rapid pan or a restore.
+    const uploads = [];
+    function uploadNext() {
+      const job = uploads.shift();
+      if (job) job();
+      if (uploads.length) requestAnimationFrame(uploadNext);
     }
-    function loadBiomeB0() {
-      biomeB0 = true;
-      fetch(biomeUrl + biomeIndex.b0.file).then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.blob(); })
-        .then((blob) => createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" }))
-        .then((bm) => { if (disposed) return; bracket(() => R.setBiomeB0({ bitmap: bm, w: bm.width, h: bm.height }), "biomeB0"); try { bm.close(); } catch (e) {} invalidate(); })
-        .catch(() => { biomeFailed = true; invalidate(); });
+    async function readImage(url, signal) {
+      const res = await fetch(url, { signal });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const blob = await res.blob();
+      return createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" });
+    }
+    function imageTiles(limit, size, load, put, drop) {
+      const cache = new Map(), pending = new Map(), failed = new Set();
+      let wanted = [];
+      function want(keys) {
+        for (const k of failed) if (!keys.includes(k)) failed.delete(k);
+        wanted = keys;
+        for (const [k, ac] of pending) if (!keys.includes(k)) ac.abort();
+        for (const k of keys) {
+          if (cache.has(k)) { cache.delete(k); cache.set(k, true); continue; }
+          if (pending.size >= 2 || pending.has(k) || failed.has(k)) continue;
+          const ac = new AbortController();
+          pending.set(k, ac);
+          load(k, ac.signal).then((bitmap) => {
+            if (disposed || ac.signal.aborted) { bitmap.close(); return; }
+            return new Promise((resolve, reject) => {
+              if (!uploads.length) requestAnimationFrame(uploadNext);
+              uploads.push(() => {
+                try {
+                  if (!disposed && !ac.signal.aborted && wanted.includes(k)) {
+                    if (bitmap.width !== size || bitmap.height !== size) throw new Error("Unexpected atlas tile dimensions");
+                    if (cache.size >= limit) {
+                      const victim = Array.from(cache.keys()).find((v) => !wanted.includes(v));
+                      drop(victim); cache.delete(victim);
+                    }
+                    put(k, bitmap); cache.set(k, true);
+                  }
+                  resolve();
+                } catch (e) { reject(e); }
+                finally { bitmap.close(); }
+              });
+            });
+          }).catch(() => { if (!ac.signal.aborted) failed.add(k); }).finally(() => {
+            if (pending.get(k) === ac) { pending.delete(k); invalidate(); }
+          });
+        }
+      }
+      function reset() {
+        for (const ac of pending.values()) ac.abort();
+        pending.clear(); cache.clear(); failed.clear(); wanted = [];
+      }
+      return { want, reset, ready: (k) => cache.has(k), settled: () => wanted.every((k) => cache.has(k) || failed.has(k)) };
+    }
+    let fineIndex = null;
+    const fineTiles = imageTiles(fineLimit, 1200, (key, signal) => readImage(fineUrl + key.slice(2) + ".jpg", signal),
+      (key, bitmap) => bracket(() => R.setReliefFine(key, bitmap), "reliefFine"), (key) => R.dropReliefFine(key));
+
+    const canTint = !STATIC2D && !FILE && !!R.setBiomeB0 && typeof createImageBitmap === "function";
+    let biomeIndex = null, biomeStarted = false, indexFailed = false, sheetFailed = false, sheetRequest = null;
+    // Nearby cells share a small immutable pack. Keep four compressed packs and
+    // decode only the visible cells. Cancelling one cell must not abort its neighbours.
+    const tintPacks = new Map();
+    async function readTint(key, signal) {
+      const [grid, xy] = key.split("/"), [pack, start, end] = biomeIndex[grid].get(xy);
+      if (!tintPacks.has(pack)) {
+        if (tintPacks.size >= 4) tintPacks.delete(tintPacks.keys().next().value);
+        tintPacks.set(pack, fetch(biomeUrl + pack + ".pack").then((res) => {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.blob();
+        }).catch((e) => { tintPacks.delete(pack); throw e; }));
+      }
+      const blob = await tintPacks.get(pack);
+      if (signal.aborted) throw new DOMException("View changed", "AbortError");
+      return createImageBitmap(blob.slice(start, end, "image/webp"), { colorSpaceConversion: "none", premultiplyAlpha: "none" });
+    }
+    const biomeTiles = imageTiles(biomeLimit, 960, readTint, (key, bitmap) => {
+      const [grid, xy] = key.split("/"), [x, y] = xy.split("-").map(Number);
+      bracket(() => R.setBiomeTile(key, { bitmap, x, y: y + TINT_GRIDS[grid].offset }), "biomeTile");
+    }, (key) => R.dropBiomeTile(key));
+    function loadBiomeB0(observed) {
+      // Share a single GPU sheet. A late observation must never appear in a past year.
+      if (sheetRequest) sheetRequest.abort();
+      const request = sheetRequest = new AbortController();
+      view.biome.observed = observed;
+      sheetFailed = false;
+      readImage(biomeUrl + (observed ? "observed.webp" : "world.webp"), request.signal).then((bitmap) => {
+        try {
+          if (!disposed && !request.signal.aborted) {
+            bracket(() => R.setBiomeB0({ bitmap, observed, w: bitmap.width, h: bitmap.height }), "biomeB0");
+          }
+        } finally { bitmap.close(); }
+        invalidate();
+      }).catch(() => { if (!request.signal.aborted) { sheetFailed = true; invalidate(); } });
     }
     function startBiome() {
       biomeStarted = true;
-      if (STATIC2D || FILE || !R.setBiomeB0 || typeof createImageBitmap !== "function") { biomeFailed = true; return; }   // the still view and a file:// page draw no biomes (the relief's two rules)
-      R.setBiomePalette(biomePalette());
-      fetch(biomeUrl + "biomes.json").then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); }).then((idx) => {
+      // Changing era replaces the overview. A missing tile index must still
+      // allow either overview to finish loading and the map to settle.
+      fetch(biomeUrl + "vegetation.json").then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); }).then((idx) => {
         if (disposed) return;
-        biomeIndex = { b0: idx.b0, cols: idx.tiles.cols, rows: idx.tiles.rows, present: new Set(idx.tiles.list.map((t) => t.key)) };
-        loadBiomeB0(); invalidate();
-      }).catch(() => { biomeFailed = true; invalidate(); });
+        biomeIndex = Object.fromEntries(Object.keys(TINT_GRIDS).map((name) => [name, new Map(Object.entries(idx[name]))]));
+        invalidate();
+      }).catch(() => { indexFailed = true; invalidate(); });
+    }
+    function planTint(k, box, bias) {
+      const b = view.biome, modern = !!(layers.cover && time.present);
+      b.on = !!(layers.biomes || modern) && !bias && canTint;
+      if (b.on && !biomeStarted && topologyIn) startBiome();
+      if (b.on && biomeStarted && b.observed !== modern) loadBiomeB0(modern);
+      b.tiles = []; b.grid = b.offset = 0;
+      let note = time.present ? "" : "(present only)";
+      if (modern && (view.lat < -60 || view.lat >= 84)) note = "(no data here)";
+      if (modern && indexFailed && k < 4 && !note) note = "(overview only)";
+      if (modern && (!canTint || sheetFailed)) note = "(unavailable)";
+      if (b.on && biomeIndex && k < 4) {
+        const bounds = box || viewBox();
+        for (const name of modern ? ["cover", "survey"] : ["local", "regional"]) {
+          const close = name === "cover" || name === "local";
+          if (close && k >= 1) continue;
+          const { deg, offset } = TINT_GRIDS[name];
+          const keys = cellsFor(360 / deg, 180 / deg, biomeIndex[name], bounds);
+          if (!keys.length) continue;
+          if (keys.length > biomeLimit) {
+            if (close) continue;
+            // Keep the most visible cells at wide aspect ratios and high latitudes.
+            // Distance is measured on the local tangent plane, across the date line.
+            const scale = Math.cos(bounds.c.lat * Math.PI / 180);
+            const distance = (key) => {
+              const [x, y] = key.split("-").map(Number);
+              const lon = (x + .5) * deg - 180, lat = (y + .5) * deg - 90;
+              const dx = ((lon - bounds.c.lon + 540) % 360 - 180) * scale;
+              return dx * dx + (lat - bounds.c.lat) ** 2;
+            };
+            keys.sort((a, b) => distance(a) - distance(b));
+            keys.length = biomeLimit;
+          }
+          b.tiles = keys.map((key) => name + "/" + key);
+          b.grid = deg; b.offset = offset; break;
+        }
+      }
+      biomeTiles.want(b.tiles);
+      if (!EMBED && !bias) {
+        const text = !time.present || layers.cover ? note : "";
+        const coverage = !layers.relief || k >= FINE_START || !fineIndex ? "" :
+          view.relief.fine.length && view.relief.fine.every(fineTiles.ready) ?
+            (view.relief.fine.length === view.relief.detail.length ? "(7.5″)" : "(7.5″ in parts)") : "(15″ or coarser)";
+        if (fineNote.textContent !== coverage) fineNote.textContent = coverage;
+        if (coverNote.textContent !== text) coverNote.textContent = text;
+      }
     }
     function reliefTileOf(key) { const lv = reliefIndex.levels.find((l) => l.level === Number(key.split(":")[0])); const [x, y] = key.split(":")[1].split("-").map(Number); const cols = lv.cols, rows = lv.rows; return { lon0: -180 + 360 * x / cols, lon1: -180 + 360 * (x + 1) / cols, lat0: 90 - 180 * (y + 1) / rows, lat1: 90 - 180 * y / rows }; }
     // relief tiles are indexed north-down (row 0 at 90° N) in relief.json; the grid helper counts rows from the south
@@ -981,14 +1096,15 @@
           view.relief.detailMix = Math.max(0, Math.min(1, (RELIEF_DETAIL_KM_PER_PX - k) / (RELIEF_DETAIL_KM_PER_PX - RELIEF_DETAIL_FULL_KM_PER_PX)));
         }
       }
-      // the biomes (2026-12-05): off during a stage-2 gesture with the relief (one full-disc pass fewer on a slow GPU); the tiles below BIOME_KM_PER_PX
-      view.biome.on = !!layers.biomes && !bias && !STATIC2D && !FILE;
-      if (layers.biomes && !biomeStarted && topologyIn) startBiome();
-      view.biome.tiles = [];
-      if (view.biome.on && biomeIndex && k < BIOME_KM_PER_PX) {
-        const keys = cellsFor(biomeIndex.cols, biomeIndex.rows, biomeIndex.present, box || viewBox());
-        if (keys.length <= BIOME_TILE_MAX) { view.biome.tiles = keys.map((x) => "b:" + x); biomeTiles.want(view.biome.tiles); }
+      // Finer hillshade only after the underlying detail has arrived. A missing
+      // fine tile leaves the 15″ pass intact, including while offline.
+      view.relief.fine = []; view.relief.fineMix = 0;
+      if (!bias && fineIndex && k < FINE_START && view.relief.detail.length <= fineLimit) {
+        view.relief.fine = view.relief.detail.filter((key) => fineIndex.has(key.slice(2)) && R.reliefDetailLoaded(key));
+        view.relief.fineMix = Math.min(1, (FINE_START - k) / (FINE_START - FINE_FULL));
       }
+      fineTiles.want(view.relief.fine);
+      planTint(k, box, bias);
       stats.level = view.level;
       refreshOnScreen();   // with the rotation and the level of THIS view (the change years, [ ] and the "no states" note follow the view)
     }
@@ -1026,7 +1142,10 @@
     var timeReady = false;   // 2c: set when the time block exists (the legend is reflected before it)
     /* ---------- the legend (Phase 1c; the layers control until then) ---------- */
     const inputs = {}; sheet.querySelectorAll("[data-layer]").forEach((i) => { const k = i.getAttribute("data-layer"); if (k === "density" || k === "peoples") (inputs[k] = inputs[k] || []).push(i); else inputs[k] = i; });
+    const coverNote = sheet.querySelector(".atlas2-cover-note"), fineNote = sheet.querySelector(".atlas2-fine-note");
     function reflectLayers() {
+      inputs.cover.disabled = STATIC2D || FILE || (timeReady && !time.present);
+      inputs.cover.checked = !!layers.cover && !inputs.cover.disabled;
       for (const k of ["borders", "provinces", "countries", "places", "physical", "cities", "rivers", "lakes", "relief", "graticule", "biomes"]) inputs[k].checked = !!layers[k];
       inputs.biomes.disabled = STATIC2D || FILE;   // the still view and a file:// page draw no biomes
       inputs.strength.value = String(layers.strength); inputs.strength.disabled = !layers.relief || STATIC2D || FILE;
@@ -1319,8 +1438,8 @@
     /* a restored GL context (Phase 1c): the renderer dropped everything; the worker sends the resident levels
        again from the files it kept, the loaders fetch their tiles again, relief is asked for again */
     function restoreAfterLoss() {
-      landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset(); biomeTiles.reset();
-      if (biomeIndex && R.setBiomePalette) { R.setBiomePalette(biomePalette()); loadBiomeB0(); }   // the lost context took the class textures
+      landTiles.reset(); waterTiles.reset(); reliefTiles.reset(); detailTiles.reset(); fineTiles.reset(); biomeTiles.reset();
+      if (biomeStarted && R.setBiomeB0) loadBiomeB0(!!(layers.cover && time.present));
       time.resident.clear(); time.lru.length = 0; time.wanted.clear();
       postToWorker({ type: "rebuild" });
       if (layers.relief && reliefIndex) reliefTiles.want(["0"]);
@@ -1468,6 +1587,9 @@
         invalidate();
       }).catch((e) => { reliefFailed = true; layersNote.hidden = false; layersNote.textContent = "The relief didn’t arrive (" + (e && e.message ? e.message : e) + ")."; });
       // the detail level's index (2026-10-25); without it the relief stops at L1, as it did before, and says nothing
+      if (R.setReliefFine) fetch(fineUrl + "fine.json").then((res) => res.json()).then((idx) => {
+        if (!disposed) { fineIndex = new Set(idx.tiles); invalidate(); }
+      }).catch(() => { fineIndex = new Set(); invalidate(); });
       fetch(reliefDetailUrl + "detail.json").then((res) => { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); }).then((idx) => {
         if (disposed) return;
         detailIndex = { cols: idx.grid.cols, rows: idx.grid.rows, deg: idx.grid.degrees, present: new Set(idx.tiles) };
@@ -2014,7 +2136,7 @@
       const wasPresent = time.present;
       time.dir = y >= time.lastYear ? 1 : -1; time.lastYear = time.year; time.year = y;
       time.present = y >= PRESENT_YEAR;
-      if (wasPresent !== time.present) refreshModernBase();
+      if (wasPresent !== time.present) { reflectLayers(); refreshModernBase(); }
       applyNames(y);
       if (!time.present && !histStarted) ensureHistory();
       railPin.setAttribute("aria-valuenow", String(y)); railPin.setAttribute("aria-valuetext", fmtYear(y));
@@ -2194,7 +2316,7 @@
     railPlay.addEventListener("click", togglePlay);
     railSpeed.addEventListener("change", () => { time.speed = Number(railSpeed.value) || 25; });
     // the initial year: the deep link's, else the last used, else today
-    { let y = null; if (!EMBED) try { const v = localStorage.getItem(YEAR_KEY); if (v != null && v !== "" && isFinite(Number(v))) y = clampYear(Number(v)); } catch (e) {} time.year = y == null ? TODAY : y; time.lastYear = time.year; time.present = time.year >= PRESENT_YEAR; railPin.style.left = (railX(time.year) * 100) + "%"; railYear.value = fmtYear(time.year); railPin.setAttribute("aria-valuenow", String(time.year)); railPin.setAttribute("aria-valuetext", fmtYear(time.year)); }
+    { let y = null; if (!EMBED) try { const v = localStorage.getItem(YEAR_KEY); if (v != null && v !== "" && isFinite(Number(v))) y = clampYear(Number(v)); } catch (e) {} time.year = y == null ? TODAY : y; time.lastYear = time.year; time.present = time.year >= PRESENT_YEAR; reflectLayers(); railPin.style.left = (railX(time.year) * 100) + "%"; railYear.value = fmtYear(time.year); railPin.setAttribute("aria-valuenow", String(time.year)); railPin.setAttribute("aria-valuetext", fmtYear(time.year)); }
 
     /* ================= Phase 1c: names, picking, the place card, search, deep links, the keyboard =================
        (docs/atlas-v2-design.md §2.6, §2.8, §2.9 and §7 "Phase 1c — as built"; the worker's half is in atlas-worker.js) */
@@ -3449,7 +3571,7 @@
     const mo = new MutationObserver(() => { if (!el.isConnected) dispose(); });
     mo.observe(viewHost, { childList: true });
     // a theme change (data-theme, or the night class) re-reads the tokens: the palette and the relief ramp follow
-    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); refreshPalette(); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } else { histDark = themeTokens().dark; refreshModernBase(); } if (G.ready) measureMetrics(); invalidate(); });
+    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); refreshPalette(); view.biome.dark = themeTokens().dark; labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } else { histDark = themeTokens().dark; refreshModernBase(); } if (G.ready) measureMetrics(); invalidate(); });
     themeObs.observe(document.body, { attributes: true, attributeFilter: ["class", "data-theme", "data-fs"] });   // data-fs: Settings → Text size (the names follow it, labelScaleNow)
     /* ============================================================================================================
        PHASE 3b — THE STUDY LAYER (docs/atlas-v2-design.md §2.8, §7 "Phase 3b — as built")
@@ -3789,7 +3911,8 @@
       if (tapTimer) clearTimeout(tapTimer);
       clearTimeout(TOUR.timer);
       if (longObs) { try { longObs.disconnect(); } catch (e) {} }
-      landTiles.abortAll(); waterTiles.abortAll(); reliefTiles.abortAll(); detailTiles.abortAll(); biomeTiles.abortAll();
+      landTiles.abortAll(); waterTiles.abortAll(); reliefTiles.abortAll(); detailTiles.abortAll(); fineTiles.reset(); biomeTiles.reset();
+      if (sheetRequest) sheetRequest.abort();
       if (worker) { try { worker.terminate(); } catch (e) {} worker = null; }
       R.dispose();
     }
@@ -3827,8 +3950,10 @@
     const tilesSettled = () => view.tiles.every((k) => R.tileLoaded(k)) && (view.level !== 4 || view.parents.every((k) => R.tileLoaded(k))) && landTiles.pending.size === 0
       && (!view.lakes || !waterStarted || waterFailed || (view.waterTiles.every((k) => R.waterTileLoaded(k)) && waterTiles.pending.size === 0))
       && (!view.relief.on || !reliefStarted || reliefFailed || (!!reliefIndex && R.reliefLoaded("0") && view.relief.tiles.every((k) => R.reliefLoaded(k)) && reliefTiles.pending.size === 0
-        && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0))
-      && (!view.biome.on || !biomeStarted || biomeFailed || (!!biomeIndex && R.biomeB0Loaded() && view.biome.tiles.every((k) => R.biomeTileLoaded(k)) && biomeTiles.pending.size === 0));
+        && view.relief.detail.every((k) => R.reliefDetailLoaded(k)) && detailTiles.pending.size === 0
+        && (!R.setReliefFine || (fineIndex && fineTiles.settled()))))
+      && (!(view.biome.on || (layers.cover && time.present)) || !biomeStarted || sheetFailed ||
+        ((!!biomeIndex || indexFailed) && R.biomeB0Loaded(!!(layers.cover && time.present)) && biomeTiles.settled()));
     const waterSettled = () => (!waterStarted || waterFailed || (!!waterHeader && R.waterLevelLoaded(2))) && landChangesSettled();
     const controller = { embed: EMBED ? { plan: () => plan(), layout: () => layout(), setRes: (sc) => setRes(sc), el, setHook: (f) => { embedHook = f; }, startAdmin1: () => ensureAdmin1(), startPack: (name) => { ensurePack(name); }, packState: (name) => { const P = packs.get(name); return !P ? null : P.failed ? "failed" : P.ready ? "ready" : "loading"; }, packRings: (name, ids, y, level, cb) => packRings(name, ids, y, level, cb), admin1FacesOf: (id) => admin1FacesOf(id), setAdmin1Tints: (map) => setAdmin1Tints(map), setAdmin1Mask: (set) => setAdmin1Mask(set), admin1Settled: (level) => admin1Settled(level), admin1Failed: () => adm1.failed, admin1Ready: () => !!(adm1.ready && adm1.faceEntity), webgl: !STATIC2D, base: () => base, size: () => [cssW, cssH], rotation: () => { rotation(); return view.rot; }, startHistory: (kind) => ensureHistory(kind), historyKind: () => (histStarted ? histKind : null), historyProgress: () => (time.histTotal ? Math.min(1, (time.histGot || 0) / time.histTotal) : null), historyFailed: () => !!time.failed /* the history file did not arrive (a refused fetch; the file copy of the site has no twin of the whole history): a window that cannot be drawn without it says so (atlas-windows.js `pastLayer`, 2026-11-19) */, warFrame: (id, short, share) => warFrame(id, short, share), warSides: (id, year) => warSidesOf(id, year), statesAt: (y) => statesAt(y), entityRings: (ids, y, level, cb) => entityRings(ids, y, level, cb), faceAnchors: (faces, cb, near) => faceAnchors(faces, cb, near), warColours: () => ({ victor: warRGB.victor.slice(), loser: warRGB.loser.slice() }), refreshPresence: () => refreshPresence(), setTints: (map) => { time.gameTints = map && map.size ? map : null; if (time.view && !time.fade && time.presEnts && time.presEnts.length) time.view.pfaces = presenceDraw(null, 1); if (time.hist) { uploadStyle(); invalidate(); } }, kindOfId: (id) => { const i = time.hist ? entityIndexOfId(id) : -1; const e = i >= 0 && time.ents[i]; return e ? e.kind : null; }, setSpot: (grey, present, dim) => { grey = !!grey; present = !!present; dim = !!dim; if (time.spot.grey === grey && time.spot.present === present && !!time.spot.dim === dim) return; time.spot = { grey, present, dim }; refreshModernBase(); if (time.hist) restyleHist(); invalidate(); }, setFlat: (on) => { on = !!on; if (!!layers.flat !== on || flatBorderOn !== on) { layers.flat = on; flatBorderOn = on; histBorderStyle(); if (time.hist) { restyleHist(); invalidate(); } } }, setMask: (map) => { if (map) { if (!time.gameMask) time.gameStash = time.gameTints; time.gameTints = map; time.gameMask = true; } else if (time.gameMask) { time.gameTints = time.gameStash; time.gameStash = null; time.gameMask = false; } histBorderStyle(); restyleHist(); },
         setNightGame(on) {
@@ -3855,7 +3980,7 @@
       perfOn: () => perfOn,
       mode: () => ({ file: FILE, static2d: STATIC2D, shim: !!shim, worker: !!worker, resScale, stage, lodBias: lodBias(), shimWhy: stats.shim || null, workerError: stats.workerError || null, twinVerified: stats.twinVerified || 0 }),
       input: () => ({ pointers: [...ptrs.entries()].map(([id, p]) => [id, Math.round(p.x), Math.round(p.y)]), dragging, moved, pinch: Math.round(pinch), coasting, flying: !!flying }),   // for the suites
-      statsNow: () => Object.assign(R.stats(), { landChanges: { started: lcStarted, failed: lcFailed, rows: lcTable ? lcTable.rows.length : 0, ready: lcReady.size, alive: view.landChanges.slice(), year: time.year, meshes: Object.fromEntries(lcStats) }, frameTrace: stats.frameTrace ? stats.frameTrace.slice() : null, taskMs: stats.taskMs ? Object.fromEntries(Object.entries(stats.taskMs).map(([k, v]) => [k, Math.round(v)])) : null, frameMsP95: pct95(stats.frames), frameMsMean: stats.frames.length ? Math.round(stats.frames.reduce((p, q) => p + q, 0) / stats.frames.length) : 0, kmPerPx: kmPerPx(), wanted: view.tiles.length, resScale, stage, lodBias: lodBias(), mode: STATIC2D ? "canvas2d" : "webgl2", pending: landTiles.pending.size, resident: landTiles.stats.resident, fetched: landTiles.stats.fetched, tileBytes: landTiles.stats.bytes, evicted: landTiles.stats.evicted, waterWanted: view.waterTiles.length, waterPending: waterTiles.pending.size, reliefWanted: view.relief.tiles.length, reliefPending: reliefTiles.pending.size, reliefBytes: reliefTiles.stats.bytes, detailWanted: view.relief.detail.length, detailPending: detailTiles.pending.size, detailBytes: detailTiles.stats.bytes, detailMix: view.relief.detailMix, detailIndex: !!detailIndex, reliefFade: view.relief.fade, riversOn: view.rivers, lakesOn: view.lakes, reliefOn: view.relief.on, phone: PHONE,
+      statsNow: () => Object.assign(R.stats(), { landChanges: { started: lcStarted, failed: lcFailed, rows: lcTable ? lcTable.rows.length : 0, ready: lcReady.size, alive: view.landChanges.slice(), year: time.year, meshes: Object.fromEntries(lcStats) }, frameTrace: stats.frameTrace ? stats.frameTrace.slice() : null, taskMs: stats.taskMs ? Object.fromEntries(Object.entries(stats.taskMs).map(([k, v]) => [k, Math.round(v)])) : null, frameMsP95: pct95(stats.frames), frameMsMean: stats.frames.length ? Math.round(stats.frames.reduce((p, q) => p + q, 0) / stats.frames.length) : 0, kmPerPx: kmPerPx(), wanted: view.tiles.length, resScale, stage, lodBias: lodBias(), mode: STATIC2D ? "canvas2d" : "webgl2", pending: landTiles.pending.size, resident: landTiles.stats.resident, fetched: landTiles.stats.fetched, tileBytes: landTiles.stats.bytes, evicted: landTiles.stats.evicted, waterWanted: view.waterTiles.length, waterPending: waterTiles.pending.size, reliefWanted: view.relief.tiles.length, reliefPending: reliefTiles.pending.size, reliefBytes: reliefTiles.stats.bytes, detailWanted: view.relief.detail.length, detailPending: detailTiles.pending.size, detailBytes: detailTiles.stats.bytes, detailMix: view.relief.detailMix, detailIndex: !!detailIndex, fineWanted: view.relief.fine.length, fineMix: view.relief.fineMix, reliefFade: view.relief.fade, riversOn: view.rivers, lakesOn: view.lakes, reliefOn: view.relief.on, phone: PHONE,
         year: time.year, historyFaces: time.alive.length, labelsPlaced: L.placed.length, labelCandidates: L.candidates, labelCap: L.cap, labelLayoutMs: L.lastLayoutMs, labelLayoutP95: pct95(stats.labelLayout), labelSpriteMs: L.lastSpriteMs || 0, labelSpriteP95: pct95(stats.labelSprite), labelDrawMs: L.lastDrawMs, labelDrawP95: pct95(stats.labelDraw), markDrawMs: L.lastMarkMs, markDrawP95: pct95(stats.markDraw), marksDrawn: L.ln,  marksLaid: L.marks.length, labelBudgets: { drawMs: LABEL_DRAW_BUDGET_MS, layoutMs: LABEL_LAYOUT_BUDGET_MS }, heapMB: heapMB(), density: layers.density, zoomLevel: zoomLevel() }),
       // Phase 1c, for the suites and the console
       study: { enabled: () => !!(SU && AS), ready: () => ST.ready, mode: () => ST.mode, setMode: setStudyMode, view: () => ST.view, setView: setStudyView, open: () => ST.open, setOpen: setStudyOpen, summary: () => (ST.ready ? Object.assign(AS.summary(ST.st, ST.mode, ST.flags), { studiedCards: ST.st.cards.length, studiedPlaces: ST.st.all.size, noPlace: ST.st.noPlace, total: ST.st.total }) : null),

@@ -88,6 +88,24 @@ function unpack(s, file) {
   if (r.status !== 0) throw new Error(`unzip failed for ${s.id}`);
 }
 
+// The two jobs have separate output directories. An unpacked, verified archive
+// can also supply both layers together, without redownloading the source rasters.
+function coverageDir(work, kind) {
+  return fs.existsSync(path.join(work, kind + "-ranges.txt")) ? work : path.join(work, kind, "out");
+}
+function verifyCoverage(s, dir) {
+  const name = s.rangeManifest, kind = name.split("-")[0];
+  const sums = path.join(dir, kind + "-SHA256SUMS");
+  if (sha256File(path.join(HERE, name)) !== s.sha256 || sha256File(path.join(dir, name)) !== s.sha256)
+    throw new Error(name + ": source manifest mismatch");
+  if (sha256File(sums) !== s.tileChecksums) throw new Error(kind + ": unexpected list of tile hashes");
+  for (const row of fs.readFileSync(sums, "utf8").trimEnd().split("\n")) {
+    const [sum, file] = row.split("  ");
+    const buf = fs.readFileSync(path.join(dir, file));
+    if (crypto.createHash("sha256").update(buf).digest("hex") !== sum) throw new Error(file + ": tile mismatch");
+  }
+}
+
 /* Make sure src/<id>/ holds the pinned bytes; returns { entry, archive, dir }. `verifyOnly` never
    downloads. A wrong hash is fatal and the offending file is removed. */
 /* A FILESET entry (Phase 2d): a source that is a folder of small files at a commit-addressed URL (the ww2-atlas control maps) is pinned file by file:
@@ -111,12 +129,13 @@ function ensureSource(id, opts) {
   const s = sources.find((x) => x.id === id);
   if (!s) throw new Error(`no source "${id}" in sources.json`);
   if (s.rangeManifest) {
-    const archive = path.join(HERE, s.rangeManifest);
-    if (sha256File(archive) !== s.sha256) throw new Error(id + ": range manifest changed");
-    const kind = s.rangeManifest.split("-")[0];
-    const r = spawnSync("python3", [path.join(HERE, "build-landscapes.py"), SRC, kind, opts && opts.verifyOnly ? "verify" : "fetch"], { stdio: "inherit" });
-    if (r.status !== 0) throw new Error(id + ": range verification failed");
-    return { entry: s, archive, dir: path.join(SRC, kind), sha256: s.sha256 };
+    const kind = s.rangeManifest.split("-")[0], dir = coverageDir(SRC, kind);
+    if (!fs.existsSync(path.join(dir, s.rangeManifest)) && !(opts && opts.verifyOnly)) {
+      const r = spawnSync("python3", [path.join(HERE, "build-atlas-coverage.py"), kind, path.join(SRC, kind)], { stdio: "inherit" });
+      if (r.status !== 0) throw new Error(id + ": coverage build failed");
+    }
+    verifyCoverage(s, dir);
+    return { entry: s, archive: path.join(dir, s.rangeManifest), dir, sha256: s.sha256 };
   }
   if (s.fileset) return ensureFileset(s, opts);
   const file = archivePath(s), dir = path.dirname(file);
@@ -152,7 +171,7 @@ function headerSources(ids) {
   });
 }
 
-module.exports = { ensureSource, headerSources, loadManifest, validateEntry, LICENCES, sha256File };
+module.exports = { ensureSource, coverageDir, verifyCoverage, headerSources, loadManifest, validateEntry, LICENCES, sha256File };
 
 if (require.main === module) {
   const argv = process.argv.slice(2);
