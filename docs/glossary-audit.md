@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2436 · ongoing.** 17,834 terms, 495 complete, 556 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2437 · ongoing.** 17,834 terms, 498 complete, 553 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
 
@@ -66,7 +66,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Donation stela (`Donation_stela`), followed by Dongguk jido and Dream Stele. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Dunhuang Star Chart (`Dunhuang_Star_Chart`), followed by Dōtaku and Ear stela. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1021,3 +1021,11 @@ Before integrating #1292 and #1293, object-007 has 18 complete, 21 in research a
 All four cards and three popups passed desktop and phone interaction checks in light and dark. Gold’s classification flag distinguishes the Egyptian material from the general element. Preserved the prior review histories for these elements, including the three approvals reopened on main. The inferred date audit reports 1,938 rows against 1,942 on unchanged main. The five element rows it lists have explicit citations in the reader.
 
 The register has 17,834 terms, 495 complete, 556 in research, 194 blocked and 16,589 screened only. All objects have 378 complete and 440 in research. Restored 215 individual approvals, leaving 682 including 126 blocked. Next is Donation stela, then Dongguk jido and Dream Stele in object-007.
+
+**29 December 2026 · 1.2437 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Reassessed three more entries in object-007. The popups have five sentences, 112, 106 and 104 rendered words and 13 open references in all. Checked the popups and eg-525, ko-479 and eg-274 in both themes at 390 and 1280 pixels, including keyboard citation returns, scrolling, the image viewers and Giza map controls.
+
+* **Donation stela.** Used the span of examples within Dynasties 22–26, c. 945–525 BCE, without claiming limits for the class. Distinguished that period from the reign of Apries in the photograph. The Met’s 04.2.11 names Padeset as the donor and Pedubast as administrator. On 10.176.42 retained year 6 of Osorkon I without conflating the Met’s chronology with the Bibliotheca Alexandrina’s dates. Ritner no. 172 gives the boundaries and the threat against anyone who violates the endowment. Removed modern country links for the Libyan rulers.
+* **Dongguk jido.** The annals of Sejo place the presentation on day 12 of lunar month 11 in 1463. The Academy of Korean Studies agrees on Sejo’s ninth year. Cambridge’s catalogue gives the same calendar year but calls it year seven. Ledyard fig. 10.23 allows the Naikaku map to be a copy or a map in the same tradition. Inspected both images of Cambridge FK.211.19, a Japanese copy from the Meiji period. Its licence restricts commercial reuse. The original does not survive. No dedicated English article for the map or the class of donation stelae.
+* **Dream Stele.** Breasted §§810–815 are readable in the full scan. The inscription gives year 1 of Thutmose IV, the third month of the inundation season, day 19. ARCE and AERA place it in 1401 BCE. The Egyptian ministry and the Bibliotheca Alexandrina put the accession around 1400 BCE. The prince’s dream, the granite’s earlier use as a lintel and the age of the Sphinx are separate questions. Preserved Giza’s existing chronology, placement and windows.
+
+The register has 17,834 terms, 498 complete, 553 in research, 194 blocked and 16,589 screened only. All objects have 381 complete and 437 in research. Object-007 has 21 complete, 18 in research and one screened only. Restored 218 individual approvals, leaving 679 including 126 blocked. The 195 approvals since #1257 cite 820 open references. The 33 since #1260 cite 150. The inferred date audit remains four rows below main at 1,938. Next is Dunhuang Star Chart, then Dōtaku and Ear stela. Keep the two survey holds and the Charioteer papers open. Animal-001 still waits.

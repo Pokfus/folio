@@ -25355,7 +25355,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gwansanggam": "1466–1894",
 "Heumgyeonggak": "1438",
 "Cheonsang_Yeolcha_Bunyajido": "Inscription, 1395 (12th lunar month)",
-"Dongguk_jido": "1463",
+"Dongguk_jido": "12th day of the 11th lunar month, 1463",
 "Gangnido": "1402",
 "Hyangyak_jipseongbang": "1431–1433",
 "Donguibogam": "1596–1613",
@@ -26596,7 +26596,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Two-factor_theory_of_emotion": "Published 1962",
 "Theory_of_constructed_emotion": "Barrett’s account online 19 October 2016, January 2017 issue",
 "Flashbulb_memory": "Term introduced 1977",
-"Emotional_intelligence": "Influential account published 1990"
+"Emotional_intelligence": "Influential account published 1990",
+"Donation_stela": "Examples from c. 945 – 525 BCE",
+"Dream_Stele": "Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

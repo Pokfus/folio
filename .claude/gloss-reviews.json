@@ -14029,47 +14029,67 @@
     "issues": []
   },
   "Donation_stela": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c1f451269a68acea0886",
-    "cardDigest": "484c6820cf8775c17b2e",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "8c11084116dfbb53eef4",
+    "cardDigest": "08613d62a2e42cc6f613",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Ritner discusses land grants and curses. Met 04.2.11 distinguishes Apries, Padeset and Pedubast. Replaced inaccessible Lebée with the object record from eg-525. Public domain Met photograph shows both registers. No article or single location for the class.",
+    "notes": "The Met records for 10.176.42 and 04.2.11 and the Bibliotheca Alexandrina list support examples within Dynasties 22–26, c. 945–525 BCE. These are not limits on the entire class. Used Osorkon I’s regnal year 6 rather than combining the museum’s absolute estimate with another chronology. Compared Ritner nos. 14 and 172 and Mushett Cole p. 249. Replaced inaccessible references on eg-525. Checked the public domain Met photograph, four lines and both figures. Apries offers, Padeset gives and Pedubast administers. Suppressed modern Libya and the duplicate modern Egypt link. No dedicated article or single site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c1f451269a68acea0886",
+        "cardDigest": "484c6820cf8775c17b2e",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Ritner discusses land grants and curses. Met 04.2.11 distinguishes Apries, Padeset and Pedubast. Replaced inaccessible Lebée with the object record from eg-525. Public domain Met photograph shows both registers. No article or single location for the class.",
+        "issues": []
+      }
+    ]
   },
   "Dongguk_jido": {
-    "reviewedOn": "2026-12-26",
-    "digest": "79f690aca668cb08c82b",
-    "cardDigest": "ef2524721370917a5bdb",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "b7bdc22b88cd38822b63",
+    "cardDigest": "b1ae3c5f1e50ba46270c",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "ok",
     "imageCheck": "na",
@@ -14077,20 +14097,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Ledyard and the Korean encyclopedia identify the joint presentation and the compressed north. Cambridge traces copies in Japan and the 1740s replacement. Matched ko-479 and Tongguk chido. Avoid presenting a later copy as the original. No specific article or map window for a map.",
+    "notes": "Read Sejo sillok year 9, month 11, day 12, entry 1 (丙寅). Kept the lunar date of presentation in 1463. Cambridge’s year 7 conflicts with both the annals and the Academy of Korean Studies. Checked Ledyard fig. 10.23 and pp. 282–83 on the Naikaku map and surveys and Oh pp. 11–12 on private circulation. Inspected both Cambridge FK.211.19 images. The later painted copy carries a noncommercial restriction and cannot show the lost original directly. The title is shared by a later Korean map. No exact English article or single Atlas feature. Matched ko-479, Tongguk chido, Sejo and the Gangnido context.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "79f690aca668cb08c82b",
+        "cardDigest": "ef2524721370917a5bdb",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Ledyard and the Korean encyclopedia identify the joint presentation and the compressed north. Cambridge traces copies in Japan and the 1740s replacement. Matched ko-479 and Tongguk chido. Avoid presenting a later copy as the original. No specific article or map window for a map.",
+        "issues": []
+      }
+    ]
   },
   "Doryphoros": {
     "reviewedOn": "2026-12-26",
@@ -14143,10 +14183,10 @@
     "issues": []
   },
   "Dream_Stele": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f7db9878b16d9449c2dd",
-    "cardDigest": "da307850139e65438583",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "3ec905178821c7787f67",
+    "cardDigest": "ef410c13698258ff9d42",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -14155,24 +14195,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Ministry and ARCE identify the position and regnal date. AERA records pivot sockets and the chapel. Breasted scan incomplete at the Sphinx passage, PBS unavailable. Kept the dream as a royal account. Checked eg-274 and Thutmose IV. Wheeler’s CC BY-SA 2.0 photograph shows the slab between the paws. The inscription is distinct from the mapped Sphinx.",
+    "notes": "Recovered the full Breasted text §§810–815, especially pp. 320–24 on the scene, damaged text, dream and year 1, inundation month 3, day 19. ARCE and AERA use 1401 BCE. The ministry and Bibliotheca Alexandrina give c. 1400 for the accession. Replaced unavailable PBS and Theban Mapping material on eg-274. Checked the lintel hypothesis and pivot sockets, the chapel and the red granite measurements. Verified Wheeler’s CC BY-SA 2.0 photograph, Dream Stele article, Sphinx variants and existing Giza locator. No additional site or change to the Sphinx or pyramid windows.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -14205,6 +14238,31 @@
             "date or period"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f7db9878b16d9449c2dd",
+        "cardDigest": "da307850139e65438583",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Ministry and ARCE identify the position and regnal date. AERA records pivot sockets and the chapel. Breasted scan incomplete at the Sphinx passage, PBS unavailable. Kept the dream as a royal account. Checked eg-274 and Thutmose IV. Wheeler’s CC BY-SA 2.0 photograph shows the slab between the paws. The inscription is distinct from the mapped Sphinx.",
+        "issues": []
       }
     ]
   },
