@@ -1,0 +1,110 @@
+name: Save verified Atlas coverage
+on:
+  push:
+    branches: [codex/atlas-coverage-build]
+    paths: [.github/workflows/save-atlas-coverage.yml]
+permissions: {}
+jobs:
+  archive:
+    if: github.repository == 'Pokfus/folio' && github.ref == 'refs/heads/codex/atlas-coverage-build' && !github.event.deleted
+    permissions:
+      actions: read
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the exact base without the temporary workflow
+        uses: actions/checkout@v4
+        with:
+          ref: 5bf073a7e910c9cb9667b6183c2f5d2cc73744b8
+          persist-credentials: true
+      - name: Fetch two fixed, independently checked build artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api repos/Pokfus/folio/actions/artifacts/18107581881/zip > dem.zip
+          gh api repos/Pokfus/folio/actions/artifacts/18106941897/zip > esa.zip
+          echo "4eb55a0e251f2eeea349b3dea9748dd784ca010ef34161cb749a9895fe5aa362  dem.zip" | sha256sum --check
+          echo "b2209f158d3490a0801e377dd2237e35784dcf59a04b7570e43f5ec42e6de43f  esa.zip" | sha256sum --check
+      - name: Check the contents against the source inventories and every tile digest
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir .claude/atlas-build/coverage
+          cd .claude/atlas-build/coverage
+          unzip -q "$RUNNER_TEMP/dem.zip"
+          unzip -qn "$RUNNER_TEMP/esa.zip"
+          echo "0e9dab4b4adccbe4e19e72571bbc604489ea36aad1777a82fa3e812d289a374d  dem-SHA256SUMS" | sha256sum --check
+          echo "a58679d6d5dfff9180c1e2b9529247be8045d81a0908bc3712fed1d6806b965a  esa-SHA256SUMS" | sha256sum --check
+          sha256sum --check --quiet dem-SHA256SUMS
+          sha256sum --check --quiet esa-SHA256SUMS
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          def keys(name):
+              items = json.loads(Path(name + '-keys.json').read_text())
+              assert len(set(items)) == len(items)
+              return set(items)
+          def layer(name, ext, folder):
+              data = keys(name)
+              assert data == {p.stem for p in Path(folder).glob('*.' + ext)}
+              print(name, len(data))
+              return data
+          def inventory(name, expected):
+              lines = Path(name + '-ranges.txt').read_text().splitlines()
+              seen = set()
+              for line in lines:
+                  k, size, end, raw, local = line.split()
+                  assert k not in seen and re.fullmatch('[NS][0-9]{2}[EW][0-9]{3}', k)
+                  assert 0 < int(end) <= int(size)
+                  assert re.fullmatch('[0-9a-f]{128}', raw + local)
+                  seen.add(k)
+              assert len(seen) == expected
+              print(name, len(seen))
+              return seen
+          def cell(key):
+              x = int(key[4:]) * (1 if key[3] == 'E' else -1)
+              y = int(key[1:3]) * (1 if key[0] == 'N' else -1)
+              return ((180+x)//3, (90+y)//3)
+          inventory('dem', 26475)
+          observed = {cell(k) for k in inventory('esa', 2651)}
+          cover = layer('cover', 'webp', 'vegetation/cover')
+          survey = layer('survey', 'webp', 'vegetation/survey')
+          assert cover == {f'{x}-{y}' for x,y in observed} and len(cover) == 2651
+          assert survey == {f'{x//5}-{y//5}' for x,y in observed}
+          assert Path('vegetation/observed.webp').is_file()
+          fine = layer('fine', 'jpg', 'relief-fine')
+          parents = set(json.loads(Path('../../../atlas/data/relief-detail/detail.json').read_text())['tiles'])
+          assert len(parents) == 5017 and fine <= parents and len(fine) == 4873
+          assert {'74-54', '106-47', '27-50'} <= fine
+          for p in Path('.').rglob('*'):
+              assert not p.is_symlink()
+          print(len(parents - fine), 'flat cells retain their previous parent')
+          PY
+      - name: Create the tile branch only if it does not exist
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > .claude/atlas-build/coverage/README.md <<'END'
+          # Atlas coverage cache
+
+          These are intermediate tiles for the offline Atlas build. This branch is a data source. Keep its contents out of the web root.
+
+          [Build 52430695388](https://github.com/Pokfus/folio/actions/runs/52430695388) used [this generator](https://github.com/Pokfus/folio/blob/b555d1cfc8edfbf80afe8d397cf2c826c2140d85/.claude/atlas-build/build-atlas-coverage.py). See dem-NOTICE.txt and esa-NOTICE.txt for licences, attribution and redistribution terms.
+
+          - All 26,475 Copernicus GLO-90 inputs were processed. The 5,017 parent cells yielded 4873 non-flat 1200 px greyscale JPEGs. A level patch retains its 15 arc-second parent.
+          - ESA WorldCover v200 (2021) supplied 2,651 3-degree cells, 184 15-degree cells and a 2880 × 1440 colour overview. Grey identifies land outside the survey, including Antarctica.
+          - The three key lists and their image directories are inputs to the Atlas installer. Each range manifest lists a southwest corner, object size, prefix length, prefix SHA-256 and build-input SHA-256.
+          - Verify both manifests and all outputs from this directory with `sha256sum --check --quiet dem-SHA256SUMS esa-SHA256SUMS`.
+
+          Use the generated source pins with the associated imagery. Retain all notices when distributing derivatives.
+          END
+          git add -f -- .claude/atlas-build/coverage
+          test "$(git ls-files .claude/atlas-build/coverage | wc -l)" = "$(find .claude/atlas-build/coverage -type f | wc -l)"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m 'Save global terrain and WorldCover tiles from Atlas build 52430695388'
+          git show --stat --oneline HEAD | tail -1
+          ref=refs/heads/codex/atlas-coverage-data
+          git push --force-with-lease="$ref:" origin "HEAD:$ref"
