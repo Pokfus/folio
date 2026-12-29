@@ -108,6 +108,12 @@ function serve() {
     await page.click("#hfNext"); await page.waitForTimeout(300);
     st = await state(page);
     check("[end] 3 / 5 within 10%", /3 \/ 5/.test(st.q) && st.next === "Back to Home", st.q);
+    const marks = await page.locator(".map-recap .hf-mark").evaluateAll((els) => els.map((el) => {
+      const [r, g, b] = getComputedStyle(el).color.match(/\d+/g).map(Number);
+      return { symbol: el.textContent, green: g > Math.max(r, b), red: r > Math.max(g, b) };
+    }));
+    check("[end] green ticks and red crosses", marks.map((m) => m.symbol).join("") === "✓✗✓✗✓" &&
+      marks.every((m) => m.symbol === "✓" ? m.green : m.red), JSON.stringify(marks));
     const g = await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1") || "{}").games || {});
     check("[end] S.games.howfar records the run and drops the progress", g.howfar && g.howfar.played === true && g.howfar.s === 3 && g.howfar.n === 5 && !g.howfar.prog && g.howfar.won === false, JSON.stringify(g.howfar));
     await page.reload({ waitUntil: "load" }); await page.waitForTimeout(1200);

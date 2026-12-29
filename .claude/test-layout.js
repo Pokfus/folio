@@ -1373,6 +1373,12 @@ function scrimCheck() {
       await page.reload({ waitUntil: "load" });
       await page.waitForTimeout(1300);
       // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
+      await page.evaluate(() => {
+        window.silkPasses = [];
+        document.addEventListener("animationstart", (e) => {
+          if (e.animationName === "dk-silk-pass") window.silkPasses.push(e.target.closest(".dk-prog").dataset.studied);
+        });
+      });
       await page.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
       await page.waitForTimeout(1500);
       await page.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
@@ -1384,6 +1390,11 @@ function scrimCheck() {
         await page.waitForTimeout(700);
       }
       await page.goto(base + "#home", { waitUntil: "load" });
+      // Check the return from study before the reload drops the previous bar values.
+      await page.locator(".banners .active-deck[data-review]:not(.dk-shut)").first().waitFor();
+      await page.waitForFunction(() => window.silkPasses.length, null, { timeout: 2000 }).catch(() => {});
+      const passes = await page.evaluate(() => window.silkPasses);
+      check("the newly studied card gets one Silk sweep on Home", passes.length === 1 && passes[0] === "1", JSON.stringify(passes));
       await page.reload({ waitUntil: "load" });
       await page.waitForTimeout(1600);
       /* …with the folds opened first. An added collection is drawn as a group header and its decks start
