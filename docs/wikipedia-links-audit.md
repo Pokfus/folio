@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11316 | the title is the article |
-| `redirect-variant` | 590 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 13 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1067 | redirected to a differently named article — listed below, a glance each |
+| `ok` | 11373 | the title is the article |
+| `redirect-variant` | 593 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 114 | chosen from a disambiguation page by hint words — listed below |
+| `search-match` | 14 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1077 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 268 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
-| `none` | 1572 | nothing matched; no link |
+| `section-redirect` | 270 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
+| `none` | 1597 | nothing matched; no link |
 
-**13109 of 15082 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13181 of 15182 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1067)
+## Redirected to a differently named article — check each (1077)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -754,6 +754,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-686` **emotional memory** → [Emotion and memory](https://en.wikipedia.org/wiki/Emotion_and_memory) (from `Emotional memory`)
 - `ps-689` **emotion regulation** → [Emotional self-regulation](https://en.wikipedia.org/wiki/Emotional_self-regulation) (from `Emotion regulation`)
 - `ps-690` **cognitive reappraisal** → [Cognitive appraisal](https://en.wikipedia.org/wiki/Cognitive_appraisal) (from `Cognitive reappraisal`)
+- `ps-710` **achievement motivation** → [Need for achievement](https://en.wikipedia.org/wiki/Need_for_achievement) (from `Achievement motivation`)
+- `ps-714` **delay of gratification** → [Delayed gratification](https://en.wikipedia.org/wiki/Delayed_gratification) (from `Delay of gratification`)
+- `ps-715` **marshmallow test** → [Stanford marshmallow experiment](https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment) (from `Marshmallow test`)
+- `ps-718` **sexual motivation** → [Sexual desire](https://en.wikipedia.org/wiki/Sexual_desire) (from `Sexual motivation`)
+- `ps-729` **extraversion** → [Extraversion and introversion](https://en.wikipedia.org/wiki/Extraversion_and_introversion) (from `Extraversion`)
+- `ps-741` **psychosexual stages** → [Psychosexual development](https://en.wikipedia.org/wiki/Psychosexual_development) (from `Psychosexual stages`)
+- `ps-774` **heritability of intelligence** → [Heritability of IQ](https://en.wikipedia.org/wiki/Heritability_of_IQ) (from `Heritability of intelligence`)
+- `ps-778` **cognitive training** → [Brain training](https://en.wikipedia.org/wiki/Brain_training) (from `Cognitive training`)
+- `ps-791` **causal attribution** → [Attribution (psychology)](https://en.wikipedia.org/wiki/Attribution_(psychology)) (from `Causal attribution`)
+- `ps-792` **correspondence bias** → [Fundamental attribution error](https://en.wikipedia.org/wiki/Fundamental_attribution_error) (from `Correspondence bias`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1112,7 +1122,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (113)
+## Settled from a disambiguation page (114)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1190,6 +1200,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ps-431` **acquisition** → [Learning](https://en.wikipedia.org/wiki/Learning) (via the disambiguation page `Acquisition`)
 - `ps-497` **schemas** → [Schema (psychology)](https://en.wikipedia.org/wiki/Schema_(psychology)) (via the disambiguation page `Schema`)
 - `ps-600` **resilience** → [Psychological resilience](https://en.wikipedia.org/wiki/Psychological_resilience) (via the disambiguation page `Resilience`)
+- `ps-726` **Big Five** → [Big Five personality traits](https://en.wikipedia.org/wiki/Big_Five_personality_traits) (via the disambiguation page `Big Five`)
 - `rm-119` **legion** → [Roman legion](https://en.wikipedia.org/wiki/Roman_legion) (via the disambiguation page `Legion`)
 - `rm-144` **praefectura** → [Praefectura (Roman settlement)](https://en.wikipedia.org/wiki/Praefectura_(Roman_settlement)) (via the disambiguation page `Praefectura`)
 - `rm-434` **Pallas** → [Pallas (freedman)](https://en.wikipedia.org/wiki/Pallas_(freedman)) (via the disambiguation page `Pallas`)
@@ -1230,7 +1241,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (13)
+## Matched by search — check each (14)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1242,13 +1253,14 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ko-716` **modern Korean literature** → [Korean literature](https://en.wikipedia.org/wiki/Korean_literature)
 - `ko-829` **South Korea’s five-year plans** → [Five-Year Plans of South Korea](https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea)
 - `ko-960` **modern Korean poetry** → [Korean poetry](https://en.wikipedia.org/wiki/Korean_poetry)
+- `ps-712` **expectancy–value theories** → [Expectancy-value theory](https://en.wikipedia.org/wiki/Expectancy-value_theory)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (120)
+## Disambiguation pages that could not be settled (121)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1348,6 +1360,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ps-406` **flavour** — `Flavor` is a disambiguation page; its links: `The Flavor`, `Flavor Flav`, `Flavour N'abania`, `Flavour Network`, `Flavour (particle physics)`, `Flavor (band)`
 - `ps-626` **social development** — `Social development` is a disambiguation page; its links: `Social development theory`, `Social emotional development`, `Social Development (journal)`
 - `ps-661` **parenthood** — `Parenthood` is a disambiguation page; its links: `Parenthood (Shameless)`, `Parenthood (film)`, `Parenthood (1990 TV series)`, `Parenthood (2010 TV series)`, `Parenthood (2025 TV series)`
+- `ps-744` **congruence** — `Congruence` is a disambiguation page; its links: `Congruence (geometry)`, `Congruence (manifolds)`, `Congruence bias`, `Congruence of squares`, `Congruence relation`, `Congruence subgroup`
 - `rm-663` **signum** — `Signum` is a disambiguation page; its links: `Integra Signum`, `Opel Signum`, `Signum Biosciences`, `Signum (typeface)`, `Signum (Nanoha)`, `Signum Quartet`
 - `rm-794` **matrona** — `Matrona` is a disambiguation page; its links: `Matrona of Barcelona`, `Matrona the Barefoot`, `Matrona of Chios`, `Matrona of Perge`, `Matrona Nikonova`, `Dea Matrona`
 - `rm-820` **convivium** — `Convivium` is a disambiguation page
@@ -1389,7 +1402,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (268)
+## Section redirects — no dedicated page (270)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1590,6 +1603,8 @@ Wikipedia treats these as part of another article. No link.
 - `ps-665` **successful ageing** — `Successful ageing` only redirects into `Ageing#Successful ageing`
 - `ps-673` **basic emotions** — `Basic emotions` only redirects into `Emotion classification#Emotions as discrete categories`
 - `ps-688` **mood-congruent memory** — `Mood-congruent memory` only redirects into `Emotion and memory#The mood congruence effect`
+- `ps-785` **self-presentation** — `Self-presentation` only redirects into `Impression management#Self-presentation`
+- `ps-796` **social schemas** — `Social schemas` only redirects into `Social cognition#Social schemas`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1662,7 +1677,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1572)
+## No article found (1597)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2974,6 +2989,31 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-683` **amygdala in fear learning** — search suggests `Fear`, `Amygdala`, `Amygdala hijack`, `Generalization (learning)`, `Emotion`
 - `ps-685` **autonomic specificity of emotion** — search suggests `Frisson`, `Emotion`, `Physiological psychology`, `Functional accounts of emotion`, `Music and emotion`
 - `ps-700` **emotion measurement** — search suggests `Emotion`, `Interest (emotion)`, `Emotion classification`, `Rumination (psychology)`, `Valence (psychology)`
+- `ps-702` **instinct theories of motivation** — search suggests `Motivation`, `Instinct`, `Flow (psychology)`, `Libido`, `Psychology`
+- `ps-703` **drive reduction theory**
+- `ps-706` **incentive motivation** — search suggests `Incentive`, `Motivation crowding theory`, `Motivation`, `Overjustification effect`, `Intrinsic motivation (artificial intelligence)`
+- `ps-707` **intrinsic and extrinsic motivation** — search suggests `Motivation`, `Flow (psychology)`, `Self-determination theory`, `Psychology of learning`, `Motivation crowding theory`
+- `ps-725` **PEN model** — search suggests `Negative priming`, `Big Five personality traits`, `Keystroke-level model`, `Large language model`, `Extraversion and introversion`
+- `ps-733` **personality inventory** — search suggests `Revised NEO Personality Inventory`, `Personality Assessment Inventory`, `Big Five personality traits`, `Psychopathic Personality Inventory`, `Narcissistic Personality Inventory`
+- `ps-740` **psychodynamic theories of personality** — search suggests `Psychodynamic psychotherapy`, `Personality`, `Psychodynamics`, `Personality psychology`, `Narcissistic personality disorder`
+- `ps-743` **humanistic theories of personality** — search suggests `Humanistic psychology`, `Big Five personality traits`, `Personality psychology`, `Sensory processing sensitivity`, `Journal of Humanistic Psychology`
+- `ps-748` **personality stability and change** — search suggests `Personality psychology`, `Personality`, `Big Five personality traits`, `Personality change`, `Histrionic personality disorder`
+- `ps-749` **heritability of personality** — search suggests `Personality psychology`, `Big Five personality traits`, `Heritability`, `Narcissistic personality disorder`, `Heritability of IQ`
+- `ps-750` **predictive validity of personality traits** — search suggests `Alternative DSM-5 model for personality disorders`, `Big Five personality traits`, `Narcissistic personality disorder`, `Grit (personality trait)`, `Personality psychology`
+- `ps-754` **cross-cultural personality structure** — search suggests `Cross-cultural psychology`, `Big Five personality traits`, `Cultural psychology`, `Personality`, `Personality psychology`
+- `ps-755` **idiographic and nomothetic approaches** — search suggests `Nomothetic and idiographic`, `Nomothetic`, `Personality psychology`, `Humanities`, `Wilhelm Dilthey`
+- `ps-760` **Wechsler scales**
+- `ps-761` **IQ distribution** — search suggests `Intelligence quotient`, `Nations and IQ`, `IQ classification`, `Race and intelligence`, `IQ and the Wealth of Nations`
+- `ps-763` **primary mental abilities** — search suggests `Mental health`, `Mentalism`, `Cognition`, `Mental disorder`, `Sport psychology`
+- `ps-769` **divergent thinking tests** — search suggests `Divergent thinking`, `Convergent thinking`, `Torrance Tests of Creative Thinking`, `Creativity`, `Wonderlic test`
+- `ps-771` **group differences in test scores** — search suggests `Sex differences in psychology`, `Rorschach test`, `Wonderlic test`, `Psychological testing`, `Intelligence quotient`
+- `ps-773` **test bias** — search suggests `Confirmation bias`, `Implicit-association test`, `Cognitive bias`, `Cultural bias`, `List of cognitive biases`
+- `ps-775` **schooling and intelligence** — search suggests `Religiosity and intelligence`, `Race and intelligence`, `Intelligence quotient`, `Intelligence and education`, `Human intelligence`
+- `ps-780` **intelligence testing**
+- `ps-782` **social self**
+- `ps-788` **self-verification and self-enhancement** — search suggests `Self-enhancement`, `Self-assessment`, `Self-verification theory`, `Self-knowledge (psychology)`, `Confidence`
+- `ps-795` **cultural differences in attribution** — search suggests `Attribution (psychology)`, `Fundamental attribution error`, `Cultural psychology`, `Ultimate attribution error`, `Cross-cultural psychology`
+- `ps-797` **heuristics in social judgement** — search suggests `Heuristic`, `Heuristic (psychology)`, `Judgement`, `Scarcity (social psychology)`, `List of cognitive biases`
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`
