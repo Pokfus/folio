@@ -25466,7 +25466,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Harvard_spectral_classification": "Cannon’s catalogue 1901",
 "Space_astrometry": "Launches 8 August 1989 and 19 December 2013",
 "Oort_cloud": "Oort’s proposal 1950",
-"Pluto": "Discovered 18 February 1930"
+"Pluto": "Discovered 18 February 1930",
+"Caryatid": "Delphi pair, c. 530 – 525 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

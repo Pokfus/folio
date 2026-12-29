@@ -7404,10 +7404,10 @@
     ]
   },
   "Carotenoid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b586baaea4f9fb12d161",
-    "cardDigest": "291bdde41bb49815ab8a",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "e99333d2c9e44fca2093",
+    "cardDigest": "e58ac594eeaa5e8710c6",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7416,24 +7416,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared bio-179 with Takaichi on oxygen content and Clark on light collection, protection and fruit colour. Verified the example as beta-carotene in NEUROtiker’s public domain drawing, including both terminal rings. Checked the tomato and photosynthesis links, footnotes and viewer on mobile and desktop. No single site.",
+    "notes": "Verified light capture, heat dissipation, chemical classes and fruit examples with Takaichi and Clark and the pea aphid exception with Miao. On bio-179 distinguished 40-carbon phytoene from 37-carbon peridinin, removed the general colour and function claim and checked autumn pigments in the two full papers. Kept the plural alias, plant science tags, Carotenoid article and photosynthesis links. Suppressed the crop link in pea aphid and the isolated acid link in the hormone name. Undated, no geographic window. Inspected both rings of the public-domain beta-carotene formula by NEUROtiker and added the same illustration to the card. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b586baaea4f9fb12d161",
+        "cardDigest": "291bdde41bb49815ab8a",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared bio-179 with Takaichi on oxygen content and Clark on light collection, protection and fruit colour. Verified the example as beta-carotene in NEUROtiker’s public domain drawing, including both terminal rings. Checked the tomato and photosynthesis links, footnotes and viewer on mobile and desktop. No single site.",
+        "issues": []
+      }
+    ]
   },
   "Atmosphere_of_Earth": {
     "reviewedOn": "2026-12-28",
@@ -7852,10 +7872,10 @@
     ]
   },
   "Cassiterite": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f492c4dee2c71b3d24cd",
+    "reviewedOn": "2026-12-29",
+    "digest": "50bc1c6c68ed7bdde004",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7864,7 +7884,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7873,15 +7893,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Verified the oxide formula and sediment concentration with King and compared the possible crucible route in Oudbashi et al. against Charcoal. Distinguished the dark crystal from muscovite in CarlesMillan’s CC BY-SA 3.0 specimen. Checked tin, copper and bronze links, notes and enlarged view at both widths. Specimen locality is incidental.",
+    "notes": "Compared formula, colour, Mohs hardness and stream deposits with King and the Handbook. Checked the charcoal-covered crucible as one of several possible routes in Oudbashi and colleagues. Kept geology, technology and archaeology indexing, the Cassiterite article and tin, copper and bronze links. No alias, answer card, mineral date or geographic window needed. Identified the dark crystal and light muscovite and checked Xuebaoding on CarlesMillan’s CC BY-SA 3.0 source photograph. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f492c4dee2c71b3d24cd",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Verified the oxide formula and sediment concentration with King and compared the possible crucible route in Oudbashi et al. against Charcoal. Distinguished the dark crystal from muscovite in CarlesMillan’s CC BY-SA 3.0 specimen. Checked tin, copper and bronze links, notes and enlarged view at both widths. Specimen locality is incidental.",
+        "issues": []
+      }
+    ]
   },
   "Charcoal": {
     "reviewedOn": "2026-12-26",
@@ -10793,10 +10833,10 @@
     ]
   },
   "Caryatid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "1637363e04b9a24f8333",
-    "cardDigest": "bed754b6d0c2687ad517",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "bd05f96a3478b167dadd",
+    "cardDigest": "b69cb6594d6264f1c348",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10805,24 +10845,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Vitruvius on Caryae as a story and Cambridge on earlier Delphi figures and the six porch supports against gr-503. Identified the modern copies in Coolcaesar’s CC BY 4.0 view. Checked Erechtheion, Athens and Delphi links, notes and enlarged porch at both widths. An architectural type across sites.",
+    "notes": "Dated the Siphnian examples explicitly, without assigning an origin to the form. Checked the Treasury and Erechtheion links, the 409/408 BCE account and the transfer that began in 1979. Kept Vitruvius as a story. Linked gr-503 directly to Pausanias 3.10.7 and the British Museum sculpture. The plural already links from the treasury and temple cards. Checked the architecture and Greece tags, Caryatid article and Coolcaesar’s CC BY 4.0 photograph of the modern copies. The type spans sites and needs no single map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1637363e04b9a24f8333",
+        "cardDigest": "bed754b6d0c2687ad517",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Vitruvius on Caryae as a story and Cambridge on earlier Delphi figures and the six porch supports against gr-503. Identified the modern copies in Coolcaesar’s CC BY 4.0 view. Checked Erechtheion, Athens and Delphi links, notes and enlarged porch at both widths. An architectural type across sites.",
+        "issues": []
+      }
+    ]
   },
   "Catasta": {
     "reviewedOn": "2026-12-26",

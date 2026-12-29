@@ -1480,6 +1480,7 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
     "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
     "wh-686": ["Turkey"], // The Ottoman gun now at Fort Nelson.
