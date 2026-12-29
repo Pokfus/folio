@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11154 | the title is the article |
-| `redirect-variant` | 583 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 11316 | the title is the article |
+| `redirect-variant` | 590 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 13 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1038 | redirected to a differently named article — listed below, a glance each |
-| `list-page` | 9 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 242 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 118 | only a disambiguation page; no link could be chosen |
-| `none` | 1501 | nothing matched; no link |
+| `redirect-broader` | 1067 | redirected to a differently named article — listed below, a glance each |
+| `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
+| `section-redirect` | 268 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
+| `none` | 1572 | nothing matched; no link |
 
-**12910 of 14782 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13109 of 15082 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1038)
+## Redirected to a differently named article — check each (1067)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -74,6 +74,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-244` **solar fusion** → [Stellar nucleosynthesis](https://en.wikipedia.org/wiki/Stellar_nucleosynthesis) (from `Solar fusion`)
 - `astro-281` **spectral classification** → [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification) (from `Spectral classification`)
 - `astro-288` **stellar metallicity** → [Metallicity](https://en.wikipedia.org/wiki/Metallicity) (from `Stellar metallicity`)
+- `astro-406` **21-centimetre line** → [Hydrogen line](https://en.wikipedia.org/wiki/Hydrogen_line) (from `21-centimetre line`)
+- `astro-424` **silicon burning** → [Silicon-burning process](https://en.wikipedia.org/wiki/Silicon-burning_process) (from `Silicon burning`)
+- `astro-432` **cosmic abundance** → [Abundance of the chemical elements](https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements) (from `Cosmic abundance`)
+- `astro-467` **Supernova 1987A** → [SN 1987A](https://en.wikipedia.org/wiki/SN_1987A) (from `Supernova 1987A`)
+- `astro-479` **Hulse–Taylor binary** → [Hulse–Taylor pulsar](https://en.wikipedia.org/wiki/Hulse%E2%80%93Taylor_pulsar) (from `Hulse–Taylor binary`)
+- `astro-484` **stellar-mass black hole** → [Stellar black hole](https://en.wikipedia.org/wiki/Stellar_black_hole) (from `Stellar-mass black hole`)
+- `astro-489` **stellar remnant** → [Compact object](https://en.wikipedia.org/wiki/Compact_object) (from `Stellar remnant`)
+- `astro-494` **radial velocity method** → [Doppler spectroscopy](https://en.wikipedia.org/wiki/Doppler_spectroscopy) (from `Radial velocity method`)
+- `astro-497` **TESS** → [Transiting Exoplanet Survey Satellite](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) (from `TESS`)
+- `astro-498` **transit timing variation** → [Transit-timing variation](https://en.wikipedia.org/wiki/Transit-timing_variation) (from `Transit timing variation`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -110,6 +120,17 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-347` **vestigial structures** → [Vestigiality](https://en.wikipedia.org/wiki/Vestigiality) (from `Vestigial structures`)
 - `bio-351` **antibiotic resistance** → [Antimicrobial resistance](https://en.wikipedia.org/wiki/Antimicrobial_resistance) (from `Antibiotic resistance`)
 - `bio-389` **bottleneck effect** → [Population bottleneck](https://en.wikipedia.org/wiki/Population_bottleneck) (from `Bottleneck effect`)
+- `bio-402` **gene-centred view of evolution** → [Gene-centered view of evolution](https://en.wikipedia.org/wiki/Gene-centered_view_of_evolution) (from `Gene-centred view of evolution`)
+- `bio-403` **biological altruism** → [Altruism (biology)](https://en.wikipedia.org/wiki/Altruism_(biology)) (from `Biological altruism`)
+- `bio-404` **evolution of sex** → [Evolution of sexual reproduction](https://en.wikipedia.org/wiki/Evolution_of_sexual_reproduction) (from `Evolution of sex`)
+- `bio-417` **geological timescale** → [Geologic time scale](https://en.wikipedia.org/wiki/Geologic_time_scale) (from `Geological timescale`)
+- `bio-418` **mass extinction** → [Extinction event](https://en.wikipedia.org/wiki/Extinction_event) (from `Mass extinction`)
+- `bio-423` **RNA world hypothesis** → [RNA world](https://en.wikipedia.org/wiki/RNA_world) (from `RNA world hypothesis`)
+- `bio-431` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
+- `bio-448` **biological kingdom** → [Kingdom (taxonomy)](https://en.wikipedia.org/wiki/Kingdom_(taxonomy)) (from `Biological kingdom`)
+- `bio-449` **taxonomic domain** → [Domain (taxonomy)](https://en.wikipedia.org/wiki/Domain_(taxonomy)) (from `Taxonomic domain`)
+- `bio-476` **multidrug resistance** → [Multiple drug resistance](https://en.wikipedia.org/wiki/Multiple_drug_resistance) (from `Multidrug resistance`)
+- `bio-485` **HIV and AIDS** → [HIV/AIDS](https://en.wikipedia.org/wiki/HIV%2FAIDS) (from `HIV and AIDS`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -725,6 +746,14 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-566` **Sapir–Whorf hypothesis** → [Linguistic relativity](https://en.wikipedia.org/wiki/Linguistic_relativity) (from `Sapir–Whorf hypothesis`)
 - `ps-567` **bilingualism** → [Multilingualism](https://en.wikipedia.org/wiki/Multilingualism) (from `Bilingualism`)
 - `ps-591` **day care** → [Child care](https://en.wikipedia.org/wiki/Child_care) (from `Day care`)
+- `ps-649` **child maltreatment** → [Child abuse](https://en.wikipedia.org/wiki/Child_abuse) (from `Child maltreatment`)
+- `ps-656` **emerging adulthood** → [Emerging adulthood and early adulthood](https://en.wikipedia.org/wiki/Emerging_adulthood_and_early_adulthood) (from `Emerging adulthood`)
+- `ps-662` **midlife** → [Middle age](https://en.wikipedia.org/wiki/Middle_age) (from `Midlife`)
+- `ps-669` **bereavement** → [Grief](https://en.wikipedia.org/wiki/Grief) (from `Bereavement`)
+- `ps-680` **Schachter–Singer theory** → [Two-factor theory of emotion](https://en.wikipedia.org/wiki/Two-factor_theory_of_emotion) (from `Schachter–Singer theory`)
+- `ps-686` **emotional memory** → [Emotion and memory](https://en.wikipedia.org/wiki/Emotion_and_memory) (from `Emotional memory`)
+- `ps-689` **emotion regulation** → [Emotional self-regulation](https://en.wikipedia.org/wiki/Emotional_self-regulation) (from `Emotion regulation`)
+- `ps-690` **cognitive reappraisal** → [Cognitive appraisal](https://en.wikipedia.org/wiki/Cognitive_appraisal) (from `Cognitive reappraisal`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1083,7 +1112,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (112)
+## Settled from a disambiguation page (113)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1091,6 +1120,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `bio-035` **buffer** → [Buffer solution](https://en.wikipedia.org/wiki/Buffer_solution) (via the disambiguation page `Buffer`)
 - `bio-112` **nucleus** → [Cell nucleus](https://en.wikipedia.org/wiki/Cell_nucleus) (via the disambiguation page `Nucleus`)
 - `bio-135` **compartmentalisation** → [Cellular compartment](https://en.wikipedia.org/wiki/Cellular_compartment) (via the disambiguation page `Compartmentalization`)
+- `bio-415` **hybridisation** → [Hybrid (biology)](https://en.wikipedia.org/wiki/Hybrid_(biology)) (via the disambiguation page `Hybridisation`)
 - `cnh-113` **King Wen** → [King Wen of Zhou](https://en.wikipedia.org/wiki/King_Wen_of_Zhou) (via the disambiguation page `King Wen`)
 - `cnh-114` **King Wu** → [King Wu of Zhou](https://en.wikipedia.org/wiki/King_Wu_of_Zhou) (via the disambiguation page `Wu Wang`)
 - `cnh-132` **King Mu** → [King Mu of Zhou](https://en.wikipedia.org/wiki/King_Mu_of_Zhou) (via the disambiguation page `King Mu`)
@@ -1218,7 +1248,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (118)
+## Disambiguation pages that could not be settled (120)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1316,6 +1346,8 @@ Pick the right article by hand, or leave the card without a link.
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
 - `ps-382` **apparent motion** — `Apparent motion` is a disambiguation page
 - `ps-406` **flavour** — `Flavor` is a disambiguation page; its links: `The Flavor`, `Flavor Flav`, `Flavour N'abania`, `Flavour Network`, `Flavour (particle physics)`, `Flavor (band)`
+- `ps-626` **social development** — `Social development` is a disambiguation page; its links: `Social development theory`, `Social emotional development`, `Social Development (journal)`
+- `ps-661` **parenthood** — `Parenthood` is a disambiguation page; its links: `Parenthood (Shameless)`, `Parenthood (film)`, `Parenthood (1990 TV series)`, `Parenthood (2010 TV series)`, `Parenthood (2025 TV series)`
 - `rm-663` **signum** — `Signum` is a disambiguation page; its links: `Integra Signum`, `Opel Signum`, `Signum Biosciences`, `Signum (typeface)`, `Signum (Nanoha)`, `Signum Quartet`
 - `rm-794` **matrona** — `Matrona` is a disambiguation page; its links: `Matrona of Barcelona`, `Matrona the Barefoot`, `Matrona of Chios`, `Matrona of Perge`, `Matrona Nikonova`, `Dea Matrona`
 - `rm-820` **convivium** — `Convivium` is a disambiguation page
@@ -1341,10 +1373,12 @@ Pick the right article by hand, or leave the card without a link.
 - `ww2-333` **Grand Alliance** — `Grand Alliance` is a disambiguation page; its links: `Grand Alliance (World War II)`, `Grand Alliance (1815)`, `Grand Alliance (Bangladesh)`, `Grand Alliance (1971)`, `Grand Alliance (HDTV)`, `Grand Alliance (1701)`
 - `ww2-666` **requisition** — `Requisition` is a disambiguation page; its links: `Purchase requisition`
 
-## Index pages — no dedicated article (9)
+## Index pages — no dedicated article (11)
 
 The only match is a list, timeline or index page. Not a dedicated article, so no link; if a better article exists, put its title and URL in the entry and add `"manual": true`.
 
+- `astro-401` **interstellar molecule** — only an index page matched: `List of interstellar and circumstellar molecules`
+- `bio-473` **human microbiota** — only an index page matched: `List of human microbiota`
 - `cnh-041` **Neolithic China** — only an index page matched: `List of Neolithic cultures of China`
 - `ko-874` **North Korean defectors in South Korea** — only an index page matched: `List of North Korean defectors in South Korea`
 - `ko-903` **Korean given names** — only an index page matched: `List of Korean given names`
@@ -1355,7 +1389,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (242)
+## Section redirects — no dedicated page (268)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1394,6 +1428,15 @@ Wikipedia treats these as part of another article. No link.
 - `astro-384` **stellar nursery** — `Stellar nursery` only redirects into `Star formation#Stellar nurseries`
 - `astro-388` **triggered star formation** — `Triggered star formation` only redirects into `Star formation#Cloud collapse`
 - `astro-394` **planet formation** — `Planet formation` only redirects into `Nebular hypothesis#Formation of planets`
+- `astro-420` **hydrogen burning** — `Hydrogen burning` only redirects into `Stellar nucleosynthesis#Hydrogen fusion`
+- `astro-444` **subgiant branch** — `Subgiant branch` only redirects into `Subgiant#Subgiant branch`
+- `astro-445` **thermal pulse** — `Thermal pulse` only redirects into `Asymptotic giant branch#AGB stage`
+- `astro-454` **white dwarf luminosity function** — `White dwarf luminosity function` only redirects into `Luminosity function (astronomy)#White dwarf luminosity function`
+- `astro-455` **future of the Sun** — `Future of the Sun` only redirects into `Sun#Life phases`
+- `astro-462` **core-collapse supernova** — `Core-collapse supernova` only redirects into `Supernova#Core collapse`
+- `astro-478` **pulsar timing** — `Pulsar timing` only redirects into `Methods of detecting exoplanets#Pulsar timing`
+- `astro-495` **transit method** — `Transit method` only redirects into `Methods of detecting exoplanets#Transit photometry`
+- `astro-499` **direct imaging** — `Direct imaging` only redirects into `Methods of detecting exoplanets#Direct imaging`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1413,6 +1456,13 @@ Wikipedia treats these as part of another article. No link.
 - `bio-309` **histone modification** — `Histone modification` only redirects into `Histone#Histone modification`
 - `bio-321` **plasmid vector** — `Plasmid vector` only redirects into `Plasmid#Vectors`
 - `bio-361` **fixity of species** — `Fixity of species` only redirects into `History of evolutionary thought#Pre-evolutionary thought`
+- `bio-406` **species concept** — `Species concept` only redirects into `Species#The species problem`
+- `bio-407` **biological species concept** — `Biological species concept` only redirects into `Species#Mayr.27s biological species concept`
+- `bio-420` **colonisation of land** — `Colonization of land` only redirects into `History of life#Colonization of land`
+- `bio-450` **five-kingdom system** — `Five-kingdom system` only redirects into `Kingdom (taxonomy)#Five kingdoms`
+- `bio-451` **type specimen** — `Type specimen` only redirects into `Type (biology)#Type specimen`
+- `bio-455` **cryptic species** — `Cryptic species` only redirects into `Species complex#Cryptic species`
+- `bio-460` **taxonomic revision** — `Taxonomic revision` only redirects into `Taxonomy (biology)#Monograph and taxonomic revision`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1530,6 +1580,16 @@ Wikipedia treats these as part of another article. No link.
 - `ps-495` **reconsolidation** — `Reconsolidation` only redirects into `Memory consolidation#Reconsolidation`
 - `ps-521` **sleep stages** — `Sleep stages` only redirects into `Sleep#Stages`
 - `ps-549` **sunk cost fallacy** — `Sunk cost fallacy` only redirects into `Sunk cost#Fallacy effect`
+- `ps-603` **assimilation and accommodation** — `Assimilation and accommodation` only redirects into `Piaget's theory of cognitive development#Assimilation and accommodation`
+- `ps-604` **sensorimotor stage** — `Sensorimotor stage` only redirects into `Piaget's theory of cognitive development#Sensorimotor stage`
+- `ps-606` **preoperational stage** — `Preoperational stage` only redirects into `Piaget's theory of cognitive development#Preoperational stage`
+- `ps-609` **concrete operational stage** — `Concrete operational stage` only redirects into `Piaget's theory of cognitive development#Concrete operational stage`
+- `ps-610` **formal operational stage** — `Formal operational stage` only redirects into `Piaget's theory of cognitive development#Formal operational stage`
+- `ps-618` **false-belief task** — `False-belief task` only redirects into `Theory of mind#False-belief task`
+- `ps-644` **shared environment** — `Shared environment` only redirects into `Twin study#Methods`
+- `ps-665` **successful ageing** — `Successful ageing` only redirects into `Ageing#Successful ageing`
+- `ps-673` **basic emotions** — `Basic emotions` only redirects into `Emotion classification#Emotions as discrete categories`
+- `ps-688` **mood-congruent memory** — `Mood-congruent memory` only redirects into `Emotion and memory#The mood congruence effect`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1602,7 +1662,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1501)
+## No article found (1572)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1692,6 +1752,29 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-397` **interstellar gas**
 - `astro-398` **interstellar dust**
 - `astro-399` **interstellar dust grain** — search suggests `Cosmic dust`, `Extinction (astronomy)`, `Dust astronomy`, `Presolar grains`, `Interstellar medium`
+- `astro-407` **phases of the interstellar medium** — search suggests `Interstellar medium`, `Phases of ice`, `Solar System`, `Interstellar cloud`, `Outer space`
+- `astro-408` **interstellar magnetic field**
+- `astro-411` **galactic fountain** — search suggests `Galaxy`, `Galactic corona`, `Milky Way`, `High-velocity cloud`, `Abell 2597`
+- `astro-413` **extinction curve** — search suggests `Extinction (astronomy)`, `Photometry (astronomy)`, `Glossary of astronomy`, `Asterism (astronomy)`, `Supernova`
+- `astro-414` **interstellar polarisation** — search suggests `Cosmic dust`, `3I/ATLAS`, `Astrophysical maser`, `Cosmic microwave background`, `Polarization (waves)`
+- `astro-415` **interstellar matter cycle** — search suggests `Cosmic dust`, `Sun`, `List of unsolved problems in astronomy`, `Glossary of astronomy`, `Astronomy`
+- `astro-422` **helium burning**
+- `astro-423` **advanced burning stages** — search suggests `Carbon-burning process`, `Silicon-burning process`, `Stellar nucleosynthesis`, `Glossary of astronomy`, `Stellar evolution`
+- `astro-429` **mass-8 gap** — search suggests `Stellar black hole`, `List of lower mass gap objects`, `WISPIT 2`, `AS 209`, `Glossary of astronomy`
+- `astro-433` **age–metallicity relation** — search suggests `Metallicity`, `List of unsolved problems in astronomy`, `Astronomy`, `Epsilon Eridani`, `List of largest stars`
+- `astro-435` **nova nucleosynthesis** — search suggests `Stellar nucleosynthesis`, `Nucleosynthesis`, `Quark-nova`, `Supernova`, `Outline of astronomy`
+- `astro-436` **galactic chemical evolution** — search suggests `Extinction (astronomy)`, `Glossary of astronomy`, `Galactic habitable zone`, `List of unsolved problems in astronomy`, `Outline of astronomy`
+- `astro-437` **chemical tagging** — search suggests `Yuan-Sen Ting`, `Joss Bland-Hawthorn`, `HAT-P-4`, `HD 20367`, `(α/Fe) versus (Fe/H) diagram`
+- `astro-438` **stellar neutrino** — search suggests `Neutrino astronomy`, `Stellar classification`, `Astronomy`, `Stellar nucleosynthesis`, `Astrophysics`
+- `astro-439` **radiative diffusion** — search suggests `Radiative zone`, `Astronomy`, `Radiative levitation`, `Opacity`, `Diffusion damping`
+- `astro-441` **hydrogen shell burning** — search suggests `Red giant`, `Asymptotic giant branch`, `Stellar nucleosynthesis`, `Helium flash`, `Deuterium fusion`
+- `astro-460` **initial–final mass relation** — search suggests `List of unsolved problems in astronomy`, `Astronomy`, `Glossary of astronomy`, `Star`, `Chandrasekhar limit`
+- `astro-464` **supernova classification** — search suggests `Supernova`, `Type Ia supernova`, `History of supernova observation`, `Guest star (astronomy)`, `Stellar classification`
+- `astro-465` **Type Ia supernova progenitor** — search suggests `Type Ia supernova`, `Kepler's Supernova`, `Supernova`, `Type II supernova`, `Type Ib and Ic supernovae`
+- `astro-466` **supernova light curve**
+- `astro-468` **historical supernova** — search suggests `Kepler's Supernova`, `Supernova`, `SN 1572`, `Historical astronomy`, `History of supernova observation`
+- `astro-473` **neutron star matter** — search suggests `Strange star`, `Quark star`, `Neutron star`, `Black hole`, `Compact object`
+- `astro-490` **strong-field test of gravity** — search suggests `Gravity`, `Tests of general relativity`, `Quantum gravity`, `Equivalence principle`, `Newton's law of universal gravitation`
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
@@ -1727,6 +1810,24 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-385` **Hardy–Weinberg equation** — search suggests `Hardy–Weinberg principle`, `Genotype frequency`, `List of equations`, `Index of evolutionary biology articles`, `F-statistics`
 - `bio-386` **departures from Hardy–Weinberg equilibrium** — search suggests `Genetic equilibrium`, `Panmixia`, `Linkage disequilibrium`
 - `bio-391` **mutational variation** — search suggests `Genetic variation`, `Mutation`, `Polymorphism (biology)`, `Mutationism`, `Neutral mutation`
+- `bio-409` **prezygotic and postzygotic barriers** — search suggests `Reproductive isolation`, `Reinforcement (speciation)`, `Glossary of genetics and evolutionary biology`, `Eukaryote hybrid genome`, `Allopatric speciation`
+- `bio-421` **major transitions in evolution**
+- `bio-426` **phylogeny**
+- `bio-434` **maximum parsimony and maximum likelihood** — search suggests `Maximum parsimony`, `Computational phylogenetics`, `Occam's razor`, `Bayesian inference in phylogeny`, `List of statistics articles`
+- `bio-439` **phylogenetic classification**
+- `bio-440` **divergence dating** — search suggests `Molecular clock`, `Historical linguistics`, `Taxonomy (biology)`, `Tip dating`, `Early modern human`
+- `bio-446` **family, order and class** — search suggests `Class (taxonomy)`, `Taxonomic rank`, `Order (taxonomy)`, `Taxonomy (biology)`, `Biology`
+- `bio-452` **dichotomous key**
+- `bio-454` **global species richness** — search suggests `Species distribution`, `Species–area relationship`, `Body size and species richness`, `Animal`, `Latitudinal gradients in species diversity`
+- `bio-457` **natural history collection**
+- `bio-466` **bacterial reproduction** — search suggests `Sexual reproduction`, `Evolution of sexual reproduction`, `Bacteria`, `Cell (biology)`, `Bacterial conjugation`
+- `bio-468` **bacterial metabolism**
+- `bio-469` **nitrogen-fixing bacteria**
+- `bio-472` **discovery of the archaea** — search suggests `Archaea`, `Cell (biology)`, `Asgard archaea`, `Kingdom (taxonomy)`, `Neomura`
+- `bio-477` **bacterial culture**
+- `bio-487` **viral vaccine** — search suggests `Viral vector`, `Vaccine`, `Viral evolution`, `Tetanus vaccine`, `Measles vaccine`
+- `bio-488` **debate over whether viruses are alive** — search suggests `Virus`, `Life`, `Marine viruses`, `Virus crystallisation`, `Drexler–Smalley debate on molecular nanotechnology`
+- `bio-492` **kingdom Protista**
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`
@@ -2843,6 +2944,36 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-590` **paternal caregiving** — search suggests `Paternal brain`, `Attachment theory`, `Grandparent`, `Fathers as attachment figures`, `Atlas personality`
 - `ps-593` **early language development** — search suggests `Developmental psychology`, `Early childhood`, `Early Human Development`, `Cognitive development`, `Motor skill`
 - `ps-598` **gender development**
+- `ps-611` **criticisms of Piaget** — search suggests `Jean Piaget`, `Piaget's theory of cognitive development`, `Psychology`, `Cognitive psychology`, `Developmental psychology`
+- `ps-619` **core knowledge theory** — search suggests `Tree of knowledge system`, `Epistemology`, `Piaget's theory of cognitive development`, `Construct (psychology)`, `Constructivism (philosophy of education)`
+- `ps-620` **infant numerical cognition** — search suggests `Numerical cognition`, `Comparative psychology`, `Primate cognition`, `Child development`, `Developmental psychology`
+- `ps-621` **executive function in childhood** — search suggests `Executive functions`, `Executive dysfunction`, `Philip David Zelazo`, `Childhood memory`, `Russell Barkley`
+- `ps-624` **effects of schooling on cognition** — search suggests `Cognitive load`, `Educational psychology`, `Cognitive effects of bilingualism`, `Screen time`, `School psychology`
+- `ps-625` **cross-cultural cognitive development** — search suggests `Cross-cultural psychology`, `Cultural psychology`, `Piaget's theory of cognitive development`, `Construct (psychology)`, `Cognitive anthropology`
+- `ps-631` **emotion regulation in childhood** — search suggests `Emotional self-regulation`, `Michelle Craske`, `Affect regulation`, `Supportive Parenting for Anxious Childhood Emotions`, `Emotional dysregulation`
+- `ps-632` **social referencing** — search suggests `Social psychology (sociology)`, `Foundation for Personality and Social Psychology`, `Social Psychology Network`, `British Journal of Social Psychology`, `Society for Personality and Social Psychology`
+- `ps-633` **peer relationships** — search suggests `Peer group`, `Sibling relationship`, `Machiavellianism (psychology)`, `Interpersonal relationship`, `Peer-to-peer`
+- `ps-634` **childhood friendship** — search suggests `Friendship`, `Cross-sex friendship`, `Psychology`, `Friendship jealousy`, `Early childhood`
+- `ps-635` **peer rejection and bullying** — search suggests `Bullying`, `Social rejection`, `Relational aggression`, `School bullying`, `Peer contagion`
+- `ps-636` **prosocial behaviour in children** — search suggests `Prosocial behavior`, `Mindfulness`, `Psychology`, `Social behavior`, `Psychopathy`
+- `ps-637` **development of aggression** — search suggests `Developmental psychology`, `Aggression`, `Genetics of aggression`, `Relational aggression`, `Buss–Perry Aggression Questionnaire`
+- `ps-640` **criticisms of Kohlberg** — search suggests `Lawrence Kohlberg's stages of moral development`, `Lawrence Kohlberg`, `Psychology`, `Developmental psychology`, `Moral hierarchy`
+- `ps-646` **children’s screen use** — search suggests `Screen time`, `Color psychology`, `Media psychology`, `Sonia Livingstone`, `Psychological effects of internet use`
+- `ps-647` **cultural influences on parenting** — search suggests `Parenting styles`, `Tiger parenting`, `Parenting styles' influence on attribution bias`, `Parenting`, `Developmental psychology`
+- `ps-653` **adolescent brain** — search suggests `Brain matures at 25 myth`, `Adolescence`, `Adolescent sexuality`, `Adolescent sleep`, `Adriana Galván`
+- `ps-654` **adolescent risk-taking** — search suggests `Brain matures at 25 myth`, `Adolescence`, `Risk-seeking`, `Adolescent sexuality`, `Adriana Galván`
+- `ps-655` **peer influence in adolescence** — search suggests `Peer group`, `Adolescence`, `Peer pressure`, `Brain matures at 25 myth`, `Peer contagion`
+- `ps-657` **adult cognitive development** — search suggests `Adult development`, `Cognitive development`, `Piaget's theory of cognitive development`, `Cognitive load`, `Positive adult development`
+- `ps-658` **lifespan trajectories of cognitive abilities** — search suggests `Brain matures at 25 myth`, `Early childhood`, `Executive functions`, `Evolutionary psychology`, `Cognitive flexibility`
+- `ps-659` **attachment stability** — search suggests `Attachment theory`, `Attachment in adults`, `Attachment therapy`, `Developmental psychology`, `Place attachment`
+- `ps-664` **cognitive ageing** — search suggests `Ageing`, `Aging and society`, `Aging brain`, `Humour`, `Memory`
+- `ps-670` **lifespan perspective** — search suggests `Developmental psychology`, `Educational psychology`, `Psychology`, `Individual psychology`, `Evolutionary psychology`
+- `ps-672` **components of emotion** — search suggests `Emotion`, `Emotion classification`, `Music and emotion`, `Affect (psychology)`, `Interest (emotion)`
+- `ps-675` **universality of facial expressions** — search suggests `Facial expression`, `The Expression of the Emotions in Man and Animals`, `Emotional expression`, `Affective computing`, `Paul Ekman`
+- `ps-678` **physiological theories of emotion** — search suggests `Emotion`, `Two-factor theory of emotion`, `James–Lange theory`, `Physiological psychology`, `Emotion classification`
+- `ps-683` **amygdala in fear learning** — search suggests `Fear`, `Amygdala`, `Amygdala hijack`, `Generalization (learning)`, `Emotion`
+- `ps-685` **autonomic specificity of emotion** — search suggests `Frisson`, `Emotion`, `Physiological psychology`, `Functional accounts of emotion`, `Music and emotion`
+- `ps-700` **emotion measurement** — search suggests `Emotion`, `Interest (emotion)`, `Emotion classification`, `Rumination (psychology)`, `Valence (psychology)`
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`

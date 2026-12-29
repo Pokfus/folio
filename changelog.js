@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2428", released: "2026-12-29T16:06Z" };
+window.FOLIO_VERSION = { v: "1.2432", released: "2026-12-29T19:35Z" };
 
 window.CHANGELOG = [
   {
@@ -52,11 +52,11 @@ window.CHANGELOG = [
       "In <b>How far?</b>, the distance, your guess and the round result each appear on a separate line.",
       "Tap a language, dialect or family in a card’s <b>language tree</b> to open its glossary explanation.",
       "Progress bars in <b>Your collections</b> keep their colours and catch the light once when you make progress.",
-      "The <b>Biology</b> collection gains 200 cards and 181 new glossary terms across <b>Genetics and Molecular Biology</b> and <b>Evolution</b>.",
+      "The <b>Biology</b> collection gains 300 cards and 262 new glossary terms across <b>Genetics and Molecular Biology</b>, <b>Evolution</b> and <b>The Diversity of Life</b>.",
       "The <b>How far?</b> results now show green ticks, red crosses and a daily chest button as wide as Back to Home.",
-      "Added 200 cards and 195 glossary entries to <b>Astronomy</b>.",
+      "Added 300 cards and 291 new glossary entries to <b>Astronomy</b> and updated four shared entries.",
       "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
-      "The <b>Psychology</b> collection gains 100 cards, 96 new glossary entries and four updated entries.",
+      "The <b>Psychology</b> collection gains 200 cards, 195 new glossary entries and five updated entries.",
       "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
       "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",,
       "The <b>4 Vesta</b> card now shows a mosaic from Dawn and links to the asteroid’s article. The Roman card still covers the goddess.",
@@ -64,7 +64,7 @@ window.CHANGELOG = [
       "Sorting the <b>Glossary</b> by date now puts entries dated to a century or a range of centuries in chronological order.",
       "The <b>Glossary</b> now sorts ages in millions and billions of years correctly. The Calico card explains when Britain restricted the use of printed cottons.",
       "The early archery card now maps finds from Uzbekistan, and the Bukhansan card explains why scholars favour late 568.",
-      "In <b>World History</b>, three days of correct recall unlock the next of up to four 20–34 word date questions, with the original term in bold gold and the answer in red."
+      "In <b>History</b> and <b>Science</b>, long-press an active collection or deck on Home to turn on <b>Data questions</b> and practise dates after learning each card."
     ]
   },
   {
