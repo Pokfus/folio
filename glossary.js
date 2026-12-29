@@ -26282,7 +26282,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dahshur_boats": "Reign of Senusret III, c. 1878–1840 or 1870–1831 BCE",
 "Dakhla_Stela": "10th century BCE, probably year 5 of Shoshenq I",
 "Deshret": "Depicted by the late 4th millennium BCE",
-"Dhaka_muslin": "17th–18th centuries (major export)"
+"Dhaka_muslin": "17th–18th centuries (major export)",
+"Didarganj_Yakshi": "3rd century BCE to 2nd century CE (disputed)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

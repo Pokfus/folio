@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2432 · ongoing.** 17,558 terms, 492 complete, 559 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2433 · ongoing.** 17,558 terms, 495 complete, 556 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
 
@@ -48,7 +48,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Didarganj Yakshi (`Didarganj_Yakshi`) in object-007, followed by Dingjun Mountain (`Dingjun_Mountain_(film)`) and Discobolus. Skip the approved Ding ware. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Donation stela (`Donation_stela`) in object-007, followed by Dongguk jido and Dream Stele. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -980,3 +980,13 @@ Object-007 now has 15 complete, 24 in research and one screened only. All object
 [Main run 52556147328](https://github.com/Pokfus/folio/actions/runs/52556147328) also reproduced both reading-room failures in CI. The push run 52561827325 was cancelled. [52561850256](https://github.com/Pokfus/folio/actions/runs/52561850256) passed the Atlas frame gate and failed only the date ceiling in the fast job. The phone and seven shards were still running at the next checkpoint.
 
 Independent verification of all review histories, assignments, digests and changed paired cards found zero drift. No generated map or Wikipedia change. Exercised the reader on desktop and phone in light and dark themes. All 1,245 reviewed popups were checked at each width with 625 heading dates and 8,474 markers. A desktop sweep started before the Dhaka period was reformatted for century sorting. Its one mismatch cleared on rerunning the affected 125 entries. Checked the five paired cards across the two groups, including the citation links and both site locators. The final Dendra prose states both c. 1400 BCE and the late 15th century so automatic date matching agrees with the manually supplied citations. The final 1,840 uncited rows are a strict subset of main’s 1,844. The 1,553 ceiling remains. All 25,970 date questions passed. Units 50/52 still reports Zakros and six brackets. Card plans 580/580, date lines 14/14 and card examples 15/15 passed.
+
+**29 December 2026 · 1.2433 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Reassessed three more entries in object-007, including two without automatic flags. Each has five sentences. The descriptions have 111, 101 and 106 rendered words and 17 open references in all.
+
+* **Didarganj Yakshi.** The carving has been dated as early as the 3rd century BCE and as late as the 2nd century CE. The polish, the Shunga alternative and the comparison of earrings at Sisupalgarh carry different weight. Spooner gives 18 October 1917 for the discovery and the Patna guide gives 19 October. Both appear on in-146. Jayaswal challenges the name in a separate article in the same journal. Checked the missing left arm and the fly-whisk in Setu’s CC BY-SA 4.0 photograph.
+* **Dingjun Mountain.** Retained the 1905 production year. Dong reports a screening on 28 December 1905 without claiming it was the first. The photograph shows Tan Xinpei in role and cannot be identified as a frame from the lost film. Replaced an inaccessible source on cnh-972. Checked the Beijing locator, the novel, the historical battle and the Xiahou Yuan links.
+* **Discobolus.** The estimates of c. 460 and c. 450 BCE date the lost bronze. The Lancellotti marble was found on 14 March 1781. Read Lucian’s description on p. 240, Quintilian’s example and the studies of the surviving copies. On gr-648 removed the ranking and the undatable flag, and prevented modern references to Rome from opening Ancient Rome. Garrisi’s CC0 photograph shows the marble and its supporting stump.
+
+All three paired cards and popups were checked at 1280 and 390 pixels, in both themes. The 1,840 uncited rows are the same as in 1.2432. Of 26 failing browser suites on [52565790333](https://github.com/Pokfus/folio/actions/runs/52565790333), 25 also failed on 52509183182 and main 52556147328. The Atlas stage stall assertion also failed on main 52506889244. The India frame gate had 12 of 1,685 frames over budget, with a worst frame of 166.6 ms. Date and phone failures persisted.
+
+Before integrating #1292 and #1293, object-007 has 18 complete, 21 in research and one screened only. All objects have 378 complete and 440 in research. Total 17,558 terms, 495 complete, 556 in research, 194 blocked, 16,313 screened only. Restored 215 individual approvals, leaving 682 including 126 blocked. The 192 approvals since #1257 cite 802 open references, including 137 on the 30 since #1260. Next in object-007 is Donation stela. Main has since reopened Gold, Carbon and Oxygen. Preserve those new review requirements during integration.

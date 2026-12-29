@@ -1841,6 +1841,7 @@
     Dakhla_Stela: ["Mut", "Lyon"], // Mut is the town and Lyons the officer.
     "art-051": ["Rama"], // Daya Ram Sahni
     "in-021": ["Rama", "Indus_River"], // Sahni and the cities of the Indus civilisation
+    "gr-648": ["Ancient_Rome"], // Rome is the modern findspot and museum location of the Lancellotti copy.
     Dream_Stele: ["Sphinx"],
     Dunhuang_Star_Chart: ["Great_Britain"],
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
