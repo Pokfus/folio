@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11064 | the title is the article |
+| `ok` | 11066 | the title is the article |
 | `redirect-variant` | 578 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1010 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1009 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 238 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 118 | only a disambiguation page; no link could be chosen |
+| `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
 | `none` | 1434 | nothing matched; no link |
 
-**12785 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12786 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1010)
+## Redirected to a differently named article — check each (1009)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -226,7 +226,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `eg-728` **Apep** → [Apophis](https://en.wikipedia.org/wiki/Apophis) (from `Apep`)
 - `eg-739` **On Isis and Osiris** → [Moralia](https://en.wikipedia.org/wiki/Moralia) (from `On Isis and Osiris`)
 - `eg-926` **papyrus roll** → [Scroll](https://en.wikipedia.org/wiki/Scroll) (from `Papyrus roll`)
-- `eg-930` **Ramesseum Papyri** → [Dramatic Ramesseum Papyrus](https://en.wikipedia.org/wiki/Dramatic_Ramesseum_Papyrus) (from `Ramesseum Papyri`)
 - `eg-933` **canon of proportions** → [Artistic canons of body proportions](https://en.wikipedia.org/wiki/Artistic_canons_of_body_proportions) (from `Canon of proportions`)
 - `eg-947` **William the Hippo** → [William (hippopotamus figurine)](https://en.wikipedia.org/wiki/William_(hippopotamus_figurine)) (from `William the Hippo`)
 - `fd-050` **Côte d'Ivoire** → [Ivory Coast](https://en.wikipedia.org/wiki/Ivory_Coast) (from `Côte d'Ivoire`)
@@ -1188,7 +1187,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (118)
+## Disambiguation pages that could not be settled (117)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1197,7 +1196,6 @@ Pick the right article by hand, or leave the card without a link.
 - `astro-213` **fireball** — `Fireball` is a disambiguation page; its links: `Fireball (meteor)`, `The Fireball`, `The Fireballs`, `Atomic Fireball`, `Augusta FireBall`, `Fireball (dinghy)`
 - `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
-- `bio-072` **ATP** — `ATP` is a disambiguation page; its links: `ATP Tour`, `ATP Recordings`, `ATP (treaty)`, `ATP architects engineers`, `ATP Oil and Gas`, `British Aerospace ATP`
 - `bio-333` **biological variation** — `Biological variation` is a disambiguation page
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
 - `cnh-153` **Jin** — `Jin` is a disambiguation page; its links: `Jin dynasty (266–420)`, `Jin dynasty (1115–1234)`, `Jin (Later Tang precursor)`, `Later Jin (Five Dynasties)`, `Jin (Chinese state)`, `Jîn`
@@ -1959,6 +1957,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-923` **onomasticon**
 - `eg-924` **temple library**
 - `eg-927` **Demotic literature**
+- `eg-930` **Ramesseum Papyri**
 - `eg-938` **Rahotep and Nofret** — search suggests `Nofret`, `Prince Rahotep`, `Art of ancient Egypt`, `Prince Djedi`, `Old Kingdom of Egypt`
 - `eg-939` **ancient Egyptian statue**
 - `eg-943` **figured ostracon**
@@ -2379,7 +2378,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-876` **Hirohito's war responsibility**
 - `jp-880` **Abe Statement**
 - `jp-887` **kotan**
-- `jp-891` **Attus**
 - `jp-893` **Akinaiba chigyō**
 - `jp-894` **Basho ukeoi**
 - `jp-902` **Ainu assimilation policy**

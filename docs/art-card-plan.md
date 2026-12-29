@@ -885,7 +885,7 @@ site, which the checker reports but does not fail.
     art-034  The Newgrange entrance stone — Ireland, c. 3200 BCE
     art-035  The Uruk Vase — Mesopotamia, c. 3200 BCE
     art-036  The Mask of Warka — Uruk, c. 3100 BCE
-    art-037  The Battlefield Palette — Egypt, c. 3100 BCE
+    art-037  The Battlefield Palette — Egypt, c. 3150 BCE or c. 3100 BCE
 
 ### The Bronze Age, 3000–1500 BCE — `art-bronze`
 
@@ -961,7 +961,7 @@ site, which the checker reports but does not fail.
 
     art-097  The Tomb of the Diver — Paestum, c. 480 BCE
     art-098  The Kritios Boy — Athens, c. 480 BCE
-    art-099  The Berlin Foundry Cup — Athens, c. 480 BCE
+    art-099  The Berlin Foundry Cup — Athens, c. 490 – 480 BCE
     art-100  The Tyrannicides of Kritios and Nesiotes — Athens, 477 BCE
     art-101  The Charioteer of Delphi — c. 470 BCE
     art-102  The Riace Bronzes — c. 460 BCE

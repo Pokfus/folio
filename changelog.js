@@ -35,15 +35,16 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2387", released: "2026-12-29T11:02Z" };
+window.FOLIO_VERSION = { v: "1.2417", released: "2026-12-29T11:13Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-29",
-    t: "Language tree links, closer answer choices and longer daily quotes",
+    t: "Glossary dates, language trees and Atlas markers",
     items: [
       "The <b>Atlas</b> adds finer relief at full zoom, smoother biome colours and optional 2021 satellite land cover, with smaller map caches on phones.",
       "Korea gains 300 cards from the Imjin War to the Korean War and North Korea, with 266 new glossary terms and 29 updated entries.",
+      "Gregor Mendel and Syngman Rhee join the portraits in <b>Who is this?</b>.",
       "The <b>daily quote</b> on the home page now appears in English only and changes every 30 seconds.",
       "In <b>Atlas windows</b>, location dots and squares are now red on every card and in the glossary.",
       "<b>Multiple-choice cards</b> now favour alternatives that fit the sentence and match the topic of the question.",
@@ -56,8 +57,13 @@ window.CHANGELOG = [
       "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
       "The <b>Psychology</b> collection gains 100 cards, 96 new glossary entries and four updated entries.",
       "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
-      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",
-    ],
+      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",,
+      "The <b>4 Vesta</b> card now shows a mosaic from Dawn and links to the asteroid’s article. The Roman card still covers the goddess.",
+      "Revised 38 <b>Glossary</b> entries with 22 clearer dates and periods, new sources, illustrations and photo credits.",
+      "Sorting the <b>Glossary</b> by date now puts entries dated to a century or a range of centuries in chronological order.",
+      "The <b>Glossary</b> now sorts ages in millions and billions of years correctly. The Calico card explains when Britain restricted the use of printed cottons.",
+      "The early archery card now maps finds from Uzbekistan, and the Bukhansan card explains why scholars favour late 568."
+    ]
   },
   {
     d: "2026-12-28",
@@ -82,14 +88,27 @@ window.CHANGELOG = [
       "Multiple-choice answers now use plain buttons without letter labels, and you can still press A to D to answer.",
       "You can always reveal a card without typing or choosing an answer.",
       "Open the memory curve on <b>About Folio</b> full screen, then tap the × at the top right to close it.",
-      "Added eight <b>Glossary</b> entries and revised 14 with 12 clearer dates and periods, new sources, a corrected caption and five photograph credits.",
-      "Revised six <b>World History</b> cards, refined the dates on one World War II card and corrected photograph licences on two Ancient Rome cards.",
+      "The Ames room shows its patent dates and stays out of Timeline because its invention year is uncertain.",
+      "The <b>Glossary editor</b> now sorts dates that begin with a decade or an age in years alongside calendar years.",
+      "Revised 139 <b>Glossary</b> entries with 89 clearer dates and periods, new sources, illustrations and photo credits.",
+      "The <b>Egypt</b> card on the Banishment Stela now shows both estimates for the reign of Amenemnisu.",
+      "The <b>Astronomy</b> card on aluminium-26 shows how meteorites preserve evidence of its decay.",
+      "The <b>India</b> card on the Allahabad pillar inscription now distinguishes the two later raisings of the column.",
+      "The <b>World History</b> card on papyrus highlights the English word <i>paper</i> and shows the plant’s height in your chosen units.",
+      "The <b>Ancient Rome</b> card on heavy bronze now maps the mint to Rome and explains the two dots on a sextans.",
+      "The <b>Japan</b> card on Ainu bark cloth now shows the weave and dates the recognition of Nibutani attus.",
+      "Revised the <b>Biology</b> cards on ATP synthase and the active site and added a NASA mosaic of Vesta.",
+      "Find the <i>Spring Fresco</i> under two more names, <i>Springtime Fresco</i> and <i>Fresco of the Lilies</i>.",
+      "The Iwo Jima card now identifies all six flag raisers as Marines and shows the exchange of flags from a second angle.",
+      "Refined dates, sources and maps on Visual Art, China, Ancient Rome, Ancient Egypt, World History, US History and World War II cards.",
+      "Updated Astronomy cards with a guide to finding the North Star and more precise observation dates.",
+      "Updated pictures and photo credits in Ancient Egypt, Ancient Rome, Astronomy, China, Japan, Visual Art and World War II.",
+      "Added eight <b>Glossary</b> entries for six revised World History cards, including a map of Samarkand.",
       "All four daily games now save your progress, give clearer feedback and let you review answers or practise without changing your score.",
       "Streak and level chips glow when a chest is ready, and each find shines in its rarity colour as your set fills up.",
       "The Atlas adds 59 selectable states, 53 card links, 6 period names and 4 place dates.",
       "In <b>Card</b> view, Atlas maps show all the places chosen for the card, with a short explanation above each map.",
-      "The Atlas adds 31 selectable states and 22 card links.",
-      "In <b>How far?</b>, the loss message starts on a new line and the Next round button spans the width of the popup."
+      "The Atlas adds 31 selectable states and 22 card links."
     ]
   },
   {

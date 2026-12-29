@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T11:02Z",
+ "generated": "2026-12-29T11:05Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11064,
-  "redirect-broader": 1010,
+  "ok": 11066,
+  "redirect-broader": 1009,
   "redirect-variant": 578,
   "section-redirect": 238,
   "none": 1434,
   "disambig-resolved": 112,
-  "disambiguation": 118,
+  "disambiguation": 117,
   "list-page": 5,
   "undefined": 2,
   "search-match": 11,
@@ -17247,19 +17247,11 @@
   },
   "bio-072": {
    "answer": "ATP",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "ATP",
-   "suggestions": [
-    "ATP Tour",
-    "ATP Recordings",
-    "ATP (treaty)",
-    "ATP architects engineers",
-    "ATP Oil and Gas",
-    "British Aerospace ATP"
-   ]
+   "title": "Adenosine triphosphate",
+   "url": "https://en.wikipedia.org/wiki/Adenosine_triphosphate",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "bio-073": {
    "answer": "biuret test",
@@ -64967,9 +64959,9 @@
    "status": "ok"
   },
   "astro-196": {
-   "answer": "Vesta",
-   "title": "Vesta (mythology)",
-   "url": "https://en.wikipedia.org/wiki/Vesta_(mythology)",
+   "answer": "4 Vesta",
+   "title": "4 Vesta",
+   "url": "https://en.wikipedia.org/wiki/4_Vesta",
    "via": "glossary",
    "status": "ok"
   },
@@ -86695,11 +86687,11 @@
   },
   "eg-930": {
    "answer": "Ramesseum Papyri",
-   "title": "Dramatic Ramesseum Papyrus",
-   "url": "https://en.wikipedia.org/wiki/Dramatic_Ramesseum_Papyrus",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Ramesseum Papyri"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-931": {
    "answer": "ancient Egyptian art",
@@ -104887,10 +104879,10 @@
   },
   "jp-891": {
    "answer": "Attus",
-   "title": null,
-   "url": null,
+   "title": "Ainu bark cloth",
+   "url": "https://en.wikipedia.org/wiki/Ainu_bark_cloth",
    "via": "manual",
-   "status": "none",
+   "status": "ok",
    "manual": true
   },
   "jp-892": {

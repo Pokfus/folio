@@ -1037,7 +1037,7 @@
     "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
     "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
     "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
-    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-862": ["Vatican_City", "Amber"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
     "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
@@ -1045,7 +1045,7 @@
     "rm-915": ["Augusta", "Greek_altar"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
-    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
+    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people", "Vatican_City"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people", "Greek_altar", "Corinth"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
     // rm-701 to 800 (docs/full-audits/rm-701-800.md)
     "rm-703": ["Taste"], "rm-706": ["Quintus_Fabius_Maximus"], "rm-716": ["Somatosensory_system"], "rm-717": ["Valerian_(emperor)"], "rm-718": ["Montu", "Battle_of_Heraclea"],
@@ -1480,6 +1480,27 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
+    "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
+    "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
+    "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.
+    "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
+    "wh-686": ["Turkey"], // The Ottoman gun now at Fort Nelson.
+    Arita_ware: ["Saga_(city)"], "jp-403": ["Saga_(city)"], // The Saga domain ruled the kilns.
+    "astro-057": ["Argo"], "astro-066": ["Argo"], // The former constellation Argo Navis.
+    "astro-060": ["Plough"], // The seven stars of the Big Dipper.
+    "art-009": ["Pyŏngjin", "Ivan_Pavlov"], // Engraved lines and the Moravian settlement.
+    Vexillum: ["Augusta"], "rm-665": ["Augusta", "Ancient_Egypt"], // The legion and the textile's find country.
+    "ww2-872": ["Great_Britain"], // The UK government and its budget.
+    Yayoi_metalwork: ["Scenes_of_daily_life"], // Japanese bells, not Egyptian tomb decoration.
+    // Amber is a Rajput capital here. The resin still links in accounts of trade and jewellery.
+    "gin-507": ["Amber"], "in-381": ["Amber"], "in-414": ["Amber"], "in-418": ["Amber"], "in-419": ["Amber"],
+    "in-420": ["Amber"], "in-437": ["Amber"], "in-497": ["Amber"], "in-907": ["Amber"], "in-993": ["Amber"],
+    Jaipur: ["Amber"], Rajputana: ["Amber"], Battle_of_Haldighati: ["Amber"], Jai_Singh_II: ["Amber"], Jantar_Mantar: ["Amber"],
+    "ww2-325": ["Aegis"], // The union’s sponsorship.
+    Union_of_Polish_Patriots: ["Aegis"],
+    Aegis: ["Greece", "Libya"], // Ancient regions in Homer and Herodotus.
+    "jp-891": ["Manchuria"], // Manchurian elm.
     "astro-232": ["Centaur"], // The small bodies orbiting among the giant planets.
     // Stellar names, spacecraft and physical processes that share names with unrelated entries.
     "astro-309": ["Marcus_Atilius_Regulus", "Equator"],
@@ -1523,7 +1544,8 @@
     "in-804": ["Krishna"], // The river beside the stupa.
     Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
     Ainu_bark_cloth: ["Manchuria"],
-    Altar_of_Victory: ["Greek_altar"],
+    Altar_of_Victory: ["Greek_altar", "Rome", "Senate"], // The Curia Julia and Roman Senate already link.
+    "rm-607": ["Greek_altar"],
     CSS_Alabama: ["Alabama"],
     Chinese_gold_yuan: ["Yuan_dynasty"],
     Colossus_of_Nero: ["Romani_people"],
@@ -2548,7 +2570,22 @@
   function glossStartYear(k) {
     let t = glossDatesFlat((window.GLOSSARY_DATES && window.GLOSSARY_DATES[k]) || "").replace(/[‐‑‒–—―−]/g, "-");
     if (!t) return null;
+    // A range such as "9th–13th centuries CE" shares the era at the end.
+    // Use the first century as in glossTermStart, without changing the displayed period.
+    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)$/i.exec(t);
+    if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
     const ys = [];
+    // For headings that begin with an age, use the conventional BP baseline for sorting only.
+    // Read the range before the general year parser can mistake a thousands group for a CE year.
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([GMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    if (age) {
+      // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
+      // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
+      const scale = { gya: 1e9, mya: 1e6, kya: 1e3, billion: 1e9, million: 1e6, thousand: 1e3, years: 1 };
+      const oldest = Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
+      return 1950 - Math.round(oldest * scale[age[3].toLowerCase().split(" ")[0]]);
+    }
+    t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
     t = t.replace(/(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, n, era) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
     t = t.replace(/\b(BCE|BC|CE|AD)\s*(\d{1,4})\b/gi, (m, era, n) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
@@ -5557,6 +5594,8 @@
     Vacuum: { roots: ["astro"], tags: ["astronomy", "physics"] },
     Orbital_eccentricity: { roots: ["astro"], tags: ["astronomy"] },
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Ceres_(dwarf_planet)": { roots: ["astro"], tags: ["astronomy"], popup: true },
+    "Charon_(moon)": { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     /* 2026-12-04, on request (pal-731: "the word 'moon' should never be gloss linked except in the Astronomy collection" — its "half-moon-shaped
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
@@ -5580,7 +5619,7 @@
     "Venus_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Mars_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Neptune_(planet)": { roots: ["astro"], tags: ["astronomy"] },
-    Pluto: { roots: ["astro"], tags: ["astronomy"] },
+    Pluto: { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Theme_(Byzantine_district)": { roots: [], text: /Byzantine (?:Empire|empire|emperors?|state|army|provinces?)|Byzantium|Eastern Roman Empire/, tags: ["byzantium", "byzantine", "byzantine empire"] },
     /* 2026-11-29: the Egyptian god's bare alias "Shu" took the Shu Wang Fu, a Ming prince's residence in Chengdu (gc-505),
        and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */
@@ -5602,7 +5641,7 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     // These names refer to Solar System bodies in Astronomy.
-    astro: { "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
+    astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
@@ -5698,11 +5737,13 @@
     Object.keys(GLOSS_REDIRECT_ANCIENT).forEach((k) => { const r = GLOSS_REDIRECT_ANCIENT[k]; if (y >= r[1]) anc[k] = r[0]; });
     return Object.keys(anc).length ? Object.assign(anc, own || {}) : own;
   }
-  function glossScopedOff(cardId, text) {
+  function glossScopedOff(cardId, text, hostKey) {
     const root = cardId ? cardCollectionRoot(cardId) : null, rid = root && root.id;
     return Object.keys(GLOSS_ONLY_IN).filter((k) => {
       const r = GLOSS_ONLY_IN[k];
       if (rid && r.roots.includes(rid)) return false;
+      // Only terms that opt in may also link from a popup with matching subject tags.
+      if (hostKey && r.popup && glossScopedOk(k, hostKey)) return false;
       return !(r.text && text && r.text.test(text));
     });
   }
@@ -5717,7 +5758,7 @@
     const answerKey = answer ? ((idx.byAnySurface || idx.byName)[answer] || idx.byName[answer]) : null;
     if (answerKey) linked.add(answerKey);
     if (offKeys && offKeys.length) offKeys.forEach((k) => linked.add(k));   // terms the editor removed in this card's background — keep them un-linked
-    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "").forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
+    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "", hostKey).forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
     // respect hand-added links already in the source: don't auto-link a term the editor linked manually
     rootEl.querySelectorAll(".ttip[data-k]").forEach((sp) => linked.add(sp.getAttribute("data-k")));
     // gather eligible text nodes in document order (skip links + the answer term)
@@ -5737,7 +5778,7 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
-    // A glossary popup has no card collection. Limit the moon readings to
+    // A glossary popup has no card collection. Limit Solar System readings to
     // the exact names in astronomy entries, leaving mythological plurals alone.
     const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
@@ -5760,7 +5801,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
-        if (astronomy && (surface === "Titan" || surface === "Rhea")) key = GLOSS_REDIRECT_IN.astro[key] || key;
+        if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
            Go-Shirakawa at its SECOND mention). The pattern is case-insensitive, so "emperor Go-Shirakawa" matched the
@@ -39939,7 +39980,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Mya|kya|BP)\b|years ago/.test(s)) return -1000000;
+    if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;

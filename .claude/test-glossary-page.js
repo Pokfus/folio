@@ -187,6 +187,15 @@ function serve() {
     ["astro-148", "Enceladus_(moon)", true],
     ["astro-182", "Titan_(moon)", true],
     ["astro-182", "Rhea_(mythology)", false],
+    ["astro-192", "Ceres_(dwarf_planet)", true],
+    ["astro-222", "Charon_(moon)", true],
+    ["gr-920", "Charon_(moon)", false],
+    ["astro-185", "Lernaean_Hydra", false],
+    ["astro-185", "Cerberus", false],
+    ["rm-103", "Ceres_(dwarf_planet)", false],
+    ["astro-195", "4_Vesta", true],
+    ["astro-195", "Vesta_(mythology)", false],
+    ["astro-196", "Marcus_Antonius_Pallas", false],
     ["gr-886", "Rhea_(mythology)", true],
     ["gr-889", "Titans", true],
     ["astro-077", "Totality_(eclipse)", true],
@@ -201,17 +210,37 @@ function serve() {
     check(id + (links ? " links " : " excludes ") + key, !!found === links);
   }
 
+  for (const [id, title] of [["astro-196", "4_Vesta"], ["rm-910", "Vesta_(mythology)"]]) {
+    await page.goto(base + "#card/" + id);
+    const tile = page.locator("a.learn-more").first();
+    await tile.waitFor({ state: "attached" });
+    check(id + " opens the correct Vesta article", (await tile.getAttribute("href")) === "https://en.wikipedia.org/wiki/" + title);
+  }
+
   // Search opens a popup without a card id, so it has to use the host term's
   // subject. Check both the destination and the repeated name in the prose.
   await page.goto(base + "#search");
   await page.locator("#srchInput").fill("Rhea");
   await page.locator('[data-sterm="Rhea_(moon)"]').press("Enter");
-  const description = page.locator(".gloss-win .gloss-desc");
+  const rhea = page.locator('.gloss-win[data-k="Rhea_(moon)"]');
+  const description = rhea.locator(".gloss-desc");
   await description.locator('.ttip[data-k="Titan_(moon)"]').waitFor();
   check("Rhea's moon entry links Titan to the moon", await description.locator('.ttip[data-k="Titan_(moon)"]').count() === 1);
   check("Rhea's moon entry skips its own name and the goddess", !await description.locator('.ttip[data-k^="Rhea_("]').count());
-  await page.locator(".gloss-win .gloss-close").press("Enter");
+  await rhea.locator(".gloss-close").press("Enter");
+  await rhea.waitFor({ state: "detached" });
 
+  for (const [term, links] of [["Asteroid_belt", true], ["Ops", false]]) {
+    await page.locator("#srchInput").fill(term.replace(/_/g, " "));
+    await page.locator('[data-sterm="' + term + '"]').press("Enter");
+    const popup = page.locator('.gloss-win[data-k="' + term + '"]');
+    const paragraph = popup.locator(".gloss-desc");
+    await paragraph.waitFor();
+    check(term + " mentions Ceres", (await paragraph.textContent()).includes("Ceres"));
+    check(term + " distinguishes Ceres from the goddess", !!await paragraph.locator('.ttip[data-k="Ceres_(dwarf_planet)"]').count() === links);
+    await popup.locator(".gloss-close").press("Enter");
+    await popup.waitFor({ state: "detached" });
+  }
   check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
   await page.close();
   await browser.close();
