@@ -1023,10 +1023,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Greece. **The plan's claim that NOT ONE matched was wrong by one, and the exception is the useful
   half**: `Seoul` was already a cited term, so `ko-010` reuses it — **the pairing rule is satisfied by a
   term that already exists, and `add-glossary.js` overwrites in silence, so CHECK before running it.**
-  The next card to write is the lowest `ko-NNN` not yet in `data.js`; the index table under "THE SIXTEEN
-  PLANNED COLLECTIONS" is the lookup. **`ko-001` to `ko-100` have shipped** (Sep 2026) — the whole of
-  `ko-early`, and the opening of `ko-tk` — so the collection is live and its 38 empty decks are
-  coming-soon automatically, `isComingSoon` being true for a node holding no card.
+  **All 1,000 planned Korea cards are written** (Dec 2026). The 43 leaf decks end with religion,
+  art, literature and performance, and daily life.
   **📖 `docs/korea-card-plan.md` — READ BEFORE WRITING A `ko-` CARD.** Besides the plan itself it carries
   the batch account of `ko-001`–`ko-100`: which sources carried each batch, the open hosts found and the
   ones that are shut, the four distinct routes to a wrong sort year, and the content decisions — the

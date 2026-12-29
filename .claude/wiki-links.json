@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T19:53Z",
+ "generated": "2026-12-29T21:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11327,
-  "redirect-broader": 1065,
-  "redirect-variant": 589,
-  "section-redirect": 268,
-  "none": 1566,
+  "ok": 11373,
+  "redirect-broader": 1077,
+  "redirect-variant": 593,
+  "section-redirect": 270,
+  "none": 1597,
   "disambig-resolved": 114,
-  "disambiguation": 120,
-  "list-page": 8,
+  "disambiguation": 121,
+  "list-page": 11,
   "undefined": 2,
-  "search-match": 13,
+  "search-match": 14,
   "no-article": 9,
   "exact": 1
  },
@@ -117860,6 +117860,945 @@
     "Rumination (psychology)",
     "Valence (psychology)"
    ]
+  },
+  "ko-901": {
+   "answer": "Korean names",
+   "title": "Korean name",
+   "url": "https://en.wikipedia.org/wiki/Korean_name",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Korean names"
+  },
+  "ko-902": {
+   "answer": "bon-gwan",
+   "title": "Korean clans",
+   "url": "https://en.wikipedia.org/wiki/Korean_clans",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Bon-gwan"
+  },
+  "ko-903": {
+   "answer": "Korean given names",
+   "title": null,
+   "url": null,
+   "via": "variant",
+   "status": "list-page",
+   "from": "Korean given name",
+   "target": "List of Korean given names"
+  },
+  "ko-904": {
+   "answer": "Hangul typography",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "East Asian typography",
+    "Hangul",
+    "History of printing in East Asia",
+    "Whitespace character",
+    "Koreans"
+   ]
+  },
+  "ko-905": {
+   "answer": "South Korean language policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Demographics of South Korea",
+    "Visa policy of South Korea",
+    "North Korea–South Korea relations",
+    "Economy of South Korea",
+    "Education in South Korea"
+   ]
+  },
+  "ko-906": {
+   "answer": "religion in Korea",
+   "title": "Religion in Korea",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-907": {
+   "answer": "Korean shamanism",
+   "title": "Korean shamanism",
+   "url": "https://en.wikipedia.org/wiki/Korean_shamanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-908": {
+   "answer": "mudang",
+   "title": "Mu (shaman)",
+   "url": "https://en.wikipedia.org/wiki/Mu_(shaman)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mudang"
+  },
+  "ko-909": {
+   "answer": "gut ritual",
+   "title": "Gut (ritual)",
+   "url": "https://en.wikipedia.org/wiki/Gut_(ritual)",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-910": {
+   "answer": "Buddhism in Korea",
+   "title": "Korean Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Korean_Buddhism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Buddhism in Korea"
+  },
+  "ko-911": {
+   "answer": "Jogye Order",
+   "title": "Jogye Order",
+   "url": "https://en.wikipedia.org/wiki/Jogye_Order",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-912": {
+   "answer": "Korean temple life",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buddhist temples in Korea",
+    "Religion in South Korea",
+    "Korean Americans",
+    "Culture of Korea",
+    "National Museum of Korea"
+   ]
+  },
+  "ko-913": {
+   "answer": "Korean Confucianism",
+   "title": "Korean Confucianism",
+   "url": "https://en.wikipedia.org/wiki/Korean_Confucianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-914": {
+   "answer": "charye",
+   "title": "Jesa",
+   "url": "https://en.wikipedia.org/wiki/Jesa",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Charye"
+  },
+  "ko-915": {
+   "answer": "Christianity in Korea",
+   "title": "Christianity in Korea",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-916": {
+   "answer": "Protestantism in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ko-917": {
+   "answer": "Catholic Church in Korea",
+   "title": "Catholic Church in Korea",
+   "url": "https://en.wikipedia.org/wiki/Catholic_Church_in_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-918": {
+   "answer": "Korean new religions",
+   "title": "Korean new religions",
+   "url": "https://en.wikipedia.org/wiki/Korean_new_religions",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-919": {
+   "answer": "Cheondogyo",
+   "title": "Cheondoism",
+   "url": "https://en.wikipedia.org/wiki/Cheondoism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cheondogyo"
+  },
+  "ko-920": {
+   "answer": "Won Buddhism",
+   "title": "Won Buddhism",
+   "url": "https://en.wikipedia.org/wiki/Won_Buddhism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-921": {
+   "answer": "religion in North Korea",
+   "title": "Religion in North Korea",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_North_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-922": {
+   "answer": "Christian activism in South Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Religion in South Korea",
+    "Internet activism in South Korea",
+    "Internet censorship in South Korea",
+    "Politics of South Korea",
+    "Progressivism in South Korea"
+   ]
+  },
+  "ko-923": {
+   "answer": "Korean funerals",
+   "title": "Korean traditional funeral",
+   "url": "https://en.wikipedia.org/wiki/Korean_traditional_funeral",
+   "via": "variant",
+   "status": "redirect-variant",
+   "from": "Korean funeral"
+  },
+  "ko-924": {
+   "answer": "pungsu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ko-925": {
+   "answer": "Korean folk beliefs",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Superstition in Korea",
+    "Korean folklore",
+    "North Korea",
+    "Taoism in Korea",
+    "Traditional games of Korea"
+   ]
+  },
+  "ko-926": {
+   "answer": "Korean art",
+   "title": "Korean art",
+   "url": "https://en.wikipedia.org/wiki/Korean_art",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-927": {
+   "answer": "Korean ceramics",
+   "title": "Korean pottery and porcelain",
+   "url": "https://en.wikipedia.org/wiki/Korean_pottery_and_porcelain",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Korean ceramics"
+  },
+  "ko-928": {
+   "answer": "celadon glaze",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Celadon",
+    "Longquan celadon",
+    "Goryeo ware",
+    "Korean pottery and porcelain",
+    "Goryeo"
+   ]
+  },
+  "ko-929": {
+   "answer": "buncheong slip decoration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buncheong",
+    "Korean pottery and porcelain",
+    "Korean art",
+    "Pottery",
+    "Cizhou ware"
+   ]
+  },
+  "ko-930": {
+   "answer": "Joseon white porcelain",
+   "title": "Joseon white porcelain",
+   "url": "https://en.wikipedia.org/wiki/Joseon_white_porcelain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-931": {
+   "answer": "moon jar",
+   "title": "Moon jar",
+   "url": "https://en.wikipedia.org/wiki/Moon_jar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-932": {
+   "answer": "Korean painting",
+   "title": "Korean painting",
+   "url": "https://en.wikipedia.org/wiki/Korean_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-933": {
+   "answer": "Korean landscape painting",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean painting",
+    "Massacre in Korea",
+    "Ink wash painting",
+    "South Korea",
+    "Korean art"
+   ]
+  },
+  "ko-934": {
+   "answer": "true-view landscape painting",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean painting",
+    "Ink wash painting",
+    "Chŏng Sŏn",
+    "Chinese painting",
+    "Chinese influence on Korean culture"
+   ]
+  },
+  "ko-935": {
+   "answer": "minhwa",
+   "title": "Minhwa",
+   "url": "https://en.wikipedia.org/wiki/Minhwa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-936": {
+   "answer": "Korean calligraphy",
+   "title": "Korean calligraphy",
+   "url": "https://en.wikipedia.org/wiki/Korean_calligraphy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-937": {
+   "answer": "Korean Buddhist art",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Korean Buddhist art",
+   "target": "Buddhist art#Korea"
+  },
+  "ko-938": {
+   "answer": "Korean sculpture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Korean sculpture",
+   "target": "Korean art#Ceramics and sculpture"
+  },
+  "ko-939": {
+   "answer": "Korean metalwork",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean sword",
+    "History of Korea",
+    "Three Kingdoms of Korea",
+    "Seoul",
+    "Chiwoo Craft Museum"
+   ]
+  },
+  "ko-940": {
+   "answer": "bojagi",
+   "title": "Bojagi",
+   "url": "https://en.wikipedia.org/wiki/Bojagi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-941": {
+   "answer": "hanbok",
+   "title": "Hanbok",
+   "url": "https://en.wikipedia.org/wiki/Hanbok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-942": {
+   "answer": "Korean furniture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Culture of Korea",
+    "2024 South Korean martial law crisis",
+    "Korea under Japanese rule",
+    "Korea Furniture Museum",
+    "Korean art"
+   ]
+  },
+  "ko-943": {
+   "answer": "Korean architecture",
+   "title": "Korean architecture",
+   "url": "https://en.wikipedia.org/wiki/Korean_architecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-944": {
+   "answer": "hanok",
+   "title": "Hanok",
+   "url": "https://en.wikipedia.org/wiki/Hanok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-945": {
+   "answer": "ondol",
+   "title": "Ondol",
+   "url": "https://en.wikipedia.org/wiki/Ondol",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-946": {
+   "answer": "Joseon royal palaces",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gyeongbokgung",
+    "Joseon",
+    "Gojong of Korea",
+    "Taejo of Joseon",
+    "Changdeokgung"
+   ]
+  },
+  "ko-947": {
+   "answer": "Korean fortresses",
+   "title": "Korean fortress",
+   "url": "https://en.wikipedia.org/wiki/Korean_fortress",
+   "via": "variant",
+   "status": "ok"
+  },
+  "ko-948": {
+   "answer": "Korean gardens",
+   "title": "Korean garden",
+   "url": "https://en.wikipedia.org/wiki/Korean_garden",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Korean gardens"
+  },
+  "ko-949": {
+   "answer": "World Heritage Sites in South Korea",
+   "title": null,
+   "url": null,
+   "via": "answer",
+   "status": "list-page",
+   "from": "World Heritage Sites in South Korea",
+   "target": "List of World Heritage Sites in South Korea"
+  },
+  "ko-950": {
+   "answer": "Korean video art",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean Wave",
+    "Koreans",
+    "Korean Americans",
+    "Culture of Korea",
+    "Seventeen (South Korean band)"
+   ]
+  },
+  "ko-951": {
+   "answer": "Korean literature",
+   "title": "Korean literature",
+   "url": "https://en.wikipedia.org/wiki/Korean_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-952": {
+   "answer": "hyangga",
+   "title": "Hyangga",
+   "url": "https://en.wikipedia.org/wiki/Hyangga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-953": {
+   "answer": "Goryeo songs",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo",
+    "Mongol invasions of Korea",
+    "Mokjong of Goryeo",
+    "Goryeo ware",
+    "Gwangjong of Goryeo"
+   ]
+  },
+  "ko-954": {
+   "answer": "sijo",
+   "title": "Sijo",
+   "url": "https://en.wikipedia.org/wiki/Sijo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-955": {
+   "answer": "gasa",
+   "title": "Gasa (poetry)",
+   "url": "https://en.wikipedia.org/wiki/Gasa_(poetry)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-956": {
+   "answer": "classical Korean prose",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Old Korean",
+    "Korean literature",
+    "Classical Chinese",
+    "Imjin War",
+    "Joseon"
+   ]
+  },
+  "ko-957": {
+   "answer": "Guunmong",
+   "title": "The Cloud Dream of the Nine",
+   "url": "https://en.wikipedia.org/wiki/The_Cloud_Dream_of_the_Nine",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-958": {
+   "answer": "Korean vernacular novels",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean literature",
+    "Korean language",
+    "Culture of North Korea",
+    "Korean mythology",
+    "Joseon"
+   ]
+  },
+  "ko-959": {
+   "answer": "South Korean literature",
+   "title": "South Korean literature",
+   "url": "https://en.wikipedia.org/wiki/South_Korean_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-960": {
+   "answer": "modern Korean poetry",
+   "title": "Korean poetry",
+   "url": "https://en.wikipedia.org/wiki/Korean_poetry",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ko-961": {
+   "answer": "Korean division literature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean literature",
+    "North Korean literature",
+    "South Korean literature",
+    "Korean War",
+    "Korea"
+   ]
+  },
+  "ko-962": {
+   "answer": "North Korean literature",
+   "title": "North Korean literature",
+   "url": "https://en.wikipedia.org/wiki/North_Korean_literature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-963": {
+   "answer": "gugak",
+   "title": "Traditional music of Korea",
+   "url": "https://en.wikipedia.org/wiki/Traditional_music_of_Korea",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gugak"
+  },
+  "ko-964": {
+   "answer": "Korean court music",
+   "title": "Korean court music",
+   "url": "https://en.wikipedia.org/wiki/Korean_court_music",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-965": {
+   "answer": "minyo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Minyo",
+   "suggestions": [
+    "Min'yō"
+   ]
+  },
+  "ko-966": {
+   "answer": "samulnori",
+   "title": "Samul nori",
+   "url": "https://en.wikipedia.org/wiki/Samul_nori",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Samulnori"
+  },
+  "ko-967": {
+   "answer": "traditional Korean instruments",
+   "title": "Traditional Korean musical instruments",
+   "url": "https://en.wikipedia.org/wiki/Traditional_Korean_musical_instruments",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Traditional Korean instruments"
+  },
+  "ko-968": {
+   "answer": "pansori performance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pansori",
+    "Theater in Korea",
+    "South Korea",
+    "Korean folklore",
+    "Traditional music of Korea"
+   ]
+  },
+  "ko-969": {
+   "answer": "Korean dance",
+   "title": "Korean dance",
+   "url": "https://en.wikipedia.org/wiki/Korean_dance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-970": {
+   "answer": "Korean mask theatre",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean mask",
+    "Mask",
+    "Joo Won",
+    "Yeom Hye-ran",
+    "Lisa (South Korean singer)"
+   ]
+  },
+  "ko-971": {
+   "answer": "Korean cinema",
+   "title": "Cinema of Korea",
+   "url": "https://en.wikipedia.org/wiki/Cinema_of_Korea",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Korean cinema"
+  },
+  "ko-972": {
+   "answer": "Parasite",
+   "title": "Parasite (2019 film)",
+   "url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-973": {
+   "answer": "Korean television drama",
+   "title": "Korean drama",
+   "url": "https://en.wikipedia.org/wiki/Korean_drama",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Korean television drama"
+  },
+  "ko-974": {
+   "answer": "K-pop",
+   "title": "K-pop",
+   "url": "https://en.wikipedia.org/wiki/K-pop",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-975": {
+   "answer": "Korean Wave",
+   "title": "Korean Wave",
+   "url": "https://en.wikipedia.org/wiki/Korean_Wave",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-976": {
+   "answer": "Korean cuisine",
+   "title": "Korean cuisine",
+   "url": "https://en.wikipedia.org/wiki/Korean_cuisine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-977": {
+   "answer": "rice in Korean cuisine",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean cuisine",
+    "North Korean cuisine",
+    "Korean Chinese cuisine",
+    "List of Korean dishes",
+    "Korean royal court cuisine"
+   ]
+  },
+  "ko-978": {
+   "answer": "kimchi",
+   "title": "Kimchi",
+   "url": "https://en.wikipedia.org/wiki/Kimchi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-979": {
+   "answer": "kimjang",
+   "title": "Gimjang",
+   "url": "https://en.wikipedia.org/wiki/Gimjang",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kimjang"
+  },
+  "ko-980": {
+   "answer": "fermentation in Korean cuisine",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean cuisine",
+    "List of Korean drinks",
+    "Kimchi",
+    "Banchan",
+    "Gochujang"
+   ]
+  },
+  "ko-981": {
+   "answer": "jang",
+   "title": "Jang (food)",
+   "url": "https://en.wikipedia.org/wiki/Jang_(food)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-982": {
+   "answer": "Korean soups and stews",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean cuisine",
+    "List of stews",
+    "List of Korean dishes",
+    "Budae-jjigae",
+    "List of Japanese soups and stews"
+   ]
+  },
+  "ko-983": {
+   "answer": "Korean barbecue",
+   "title": "Korean barbecue",
+   "url": "https://en.wikipedia.org/wiki/Korean_barbecue",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-984": {
+   "answer": "Korean street food",
+   "title": "Street food in South Korea",
+   "url": "https://en.wikipedia.org/wiki/Street_food_in_South_Korea",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-985": {
+   "answer": "Korean temple food",
+   "title": "Korean temple cuisine",
+   "url": "https://en.wikipedia.org/wiki/Korean_temple_cuisine",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-986": {
+   "answer": "Korean royal court cuisine",
+   "title": "Korean royal court cuisine",
+   "url": "https://en.wikipedia.org/wiki/Korean_royal_court_cuisine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-987": {
+   "answer": "traditional Korean drinks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Drinking culture of Korea",
+    "List of Korean drinks",
+    "Culture of Korea",
+    "Korean alcoholic beverages",
+    "Korean cuisine"
+   ]
+  },
+  "ko-988": {
+   "answer": "Korean tea culture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean tea",
+    "Culture of Korea",
+    "Korean tea ceremony",
+    "Culture of South Korea",
+    "Culture of North Korea"
+   ]
+  },
+  "ko-989": {
+   "answer": "Korean family",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Korean surnames",
+    "Kim family (North Korea)",
+    "Koreans",
+    "Demographics of South Korea",
+    "Sunjong of Korea"
+   ]
+  },
+  "ko-990": {
+   "answer": "Korean lineages",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea",
+    "Koreans",
+    "South Korea",
+    "North Korea",
+    "Kim family (North Korea)"
+   ]
+  },
+  "ko-991": {
+   "answer": "marriage in Korea",
+   "title": "Marriage in Korea",
+   "url": "https://en.wikipedia.org/wiki/Marriage_in_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-992": {
+   "answer": "College Scholastic Ability Test",
+   "title": "College Scholastic Ability Test",
+   "url": "https://en.wikipedia.org/wiki/College_Scholastic_Ability_Test",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-993": {
+   "answer": "hagwon",
+   "title": "Hagwon",
+   "url": "https://en.wikipedia.org/wiki/Hagwon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-994": {
+   "answer": "South Korean workplace culture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Karina (South Korean singer)",
+    "Drinking culture of Korea",
+    "Korean Confucianism",
+    "North Koreans in South Korea",
+    "Feminism in South Korea"
+   ]
+  },
+  "ko-995": {
+   "answer": "Seoul Capital Area",
+   "title": "Seoul metropolitan area",
+   "url": "https://en.wikipedia.org/wiki/Seoul_metropolitan_area",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Seoul Capital Area"
+  },
+  "ko-996": {
+   "answer": "South Korean apartment complexes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Demographics of South Korea",
+    "Economy of South Korea",
+    "Trigger (South Korean TV series)",
+    "Housing in South Korea",
+    "Apartment 404"
+   ]
+  },
+  "ko-997": {
+   "answer": "sport in South Korea",
+   "title": "Sport in South Korea",
+   "url": "https://en.wikipedia.org/wiki/Sport_in_South_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-998": {
+   "answer": "Korean festivals",
+   "title": null,
+   "url": null,
+   "via": "variant",
+   "status": "list-page",
+   "from": "Korean festival",
+   "target": "List of Korean traditional festivals"
+  },
+  "ko-999": {
+   "answer": "Seollal and Chuseok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Public holidays in South Korea",
+    "Culture of South Korea",
+    "South Korean won",
+    "List of Korean traditional festivals",
+    "Culture of Korea"
+   ]
+  },
+  "ko-1000": {
+   "answer": "Korean diaspora",
+   "title": "Korean diaspora",
+   "url": "https://en.wikipedia.org/wiki/Korean_diaspora",
+   "via": "glossary",
+   "status": "ok"
   },
   "ps-701": {
    "answer": "motivation",
