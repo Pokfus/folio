@@ -521,7 +521,8 @@ const SETTINGS = {
 
   /* ================= 4. the row's options sheet ================= */
   {
-    const page = await newPage(seeded);
+    // Keep this menu in History. The Data questions row depends on the section.
+    const page = await newPage({ ...seeded, active: ["wh-evolution", "wh-neolithic"] });
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.reload({ waitUntil: "load" });
     await page.waitForTimeout(1400);
@@ -547,7 +548,7 @@ const SETTINGS = {
        RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Answer mode", "Data questions", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are
@@ -1912,9 +1913,9 @@ const SETTINGS = {
     await fixture.goto(base);
     const group = await fixture.evaluate(() => {
       const ids = (n) => n.children?.length ? n.children.flatMap(ids) : n.cardIds || [];
-      // The third deck must have a learned-only gain. A World History card can
-      // also introduce a date on that grade (covered by test-world-dates.js).
-      const c = window.COLLECTION_TREE.collections.find((n) => n.id !== "col-8" && n.children?.filter((d) => ids(d).length).length >= 4);
+      // The third deck must have a learned-only gain. Geography doesn't unlock
+      // a follow-up date on that grade (covered by test-world-dates.js).
+      const c = window.COLLECTION_TREE.collections.find((n) => n.id === "geo-world");
       const decks = c.children.filter((d) => ids(d).length).slice(0, 3);
       return { id: c.id, titles: decks.map((d) => d.title), cards: decks.map((d) => ids(d)[0]), all: [...new Set(ids(c))] };
     });
