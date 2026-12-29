@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29T10:47Z",
+ "generated": "2026-12-29T10:51Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10938,
-  "redirect-broader": 986,
-  "redirect-variant": 571,
-  "section-redirect": 233,
-  "none": 1398,
-  "disambig-resolved": 111,
+  "ok": 10996,
+  "redirect-broader": 998,
+  "redirect-variant": 573,
+  "section-redirect": 235,
+  "none": 1423,
+  "disambig-resolved": 112,
   "disambiguation": 117,
   "list-page": 5,
   "undefined": 2,
@@ -112573,6 +112573,876 @@
    "answer": "1st Commonwealth Division",
    "title": "1st Commonwealth Division",
    "url": "https://en.wikipedia.org/wiki/1st_Commonwealth_Division",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-501": {
+   "answer": "attention",
+   "title": "Attention",
+   "url": "https://en.wikipedia.org/wiki/Attention",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-502": {
+   "answer": "selective attention",
+   "title": "Attentional control",
+   "url": "https://en.wikipedia.org/wiki/Attentional_control",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Selective attention"
+  },
+  "ps-503": {
+   "answer": "cocktail party effect",
+   "title": "Cocktail party effect",
+   "url": "https://en.wikipedia.org/wiki/Cocktail_party_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-504": {
+   "answer": "dichotic listening",
+   "title": "Dichotic listening",
+   "url": "https://en.wikipedia.org/wiki/Dichotic_listening",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-505": {
+   "answer": "filter theory of attention",
+   "title": "Broadbent's filter model of attention",
+   "url": "https://en.wikipedia.org/wiki/Broadbent's_filter_model_of_attention",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-506": {
+   "answer": "attenuation theory",
+   "title": "Attenuation theory",
+   "url": "https://en.wikipedia.org/wiki/Attenuation_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-507": {
+   "answer": "late selection theories",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Theoretical foundations of evolutionary psychology",
+    "Psychology",
+    "History of evolutionary psychology",
+    "Theories of humor",
+    "Costly signaling theory in evolutionary psychology"
+   ]
+  },
+  "ps-508": {
+   "answer": "divided attention",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attention",
+    "Attention deficit hyperactivity disorder",
+    "Attention span",
+    "Cognitive psychology",
+    "Crowd psychology"
+   ]
+  },
+  "ps-509": {
+   "answer": "automatic and controlled processing",
+   "title": "Automatic and controlled processes",
+   "url": "https://en.wikipedia.org/wiki/Automatic_and_controlled_processes",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-510": {
+   "answer": "Stroop effect",
+   "title": "Stroop effect",
+   "url": "https://en.wikipedia.org/wiki/Stroop_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-512": {
+   "answer": "inattentional blindness",
+   "title": "Inattentional blindness",
+   "url": "https://en.wikipedia.org/wiki/Inattentional_blindness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-513": {
+   "answer": "invisible gorilla experiment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Inattentional blindness",
+    "The Invisible Gorilla",
+    "Christopher Chabris",
+    "Mirror test",
+    "William James Hall (Harvard University)"
+   ]
+  },
+  "ps-514": {
+   "answer": "sustained attention",
+   "title": "Vigilance (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Vigilance_(psychology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-515": {
+   "answer": "multitasking",
+   "title": "Human multitasking",
+   "url": "https://en.wikipedia.org/wiki/Human_multitasking",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-511": {
+   "answer": "attentional capture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attention",
+    "Attentional control",
+    "Affect (psychology)",
+    "Flow (psychology)",
+    "Attentional shift"
+   ]
+  },
+  "ps-516": {
+   "answer": "consciousness",
+   "title": "Consciousness",
+   "url": "https://en.wikipedia.org/wiki/Consciousness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-517": {
+   "answer": "theories of consciousness",
+   "title": "Models of consciousness",
+   "url": "https://en.wikipedia.org/wiki/Models_of_consciousness",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-518": {
+   "answer": "hard problem of consciousness",
+   "title": "Hard problem of consciousness",
+   "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-519": {
+   "answer": "neural correlates of consciousness",
+   "title": "Neural correlates of consciousness",
+   "url": "https://en.wikipedia.org/wiki/Neural_correlates_of_consciousness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-520": {
+   "answer": "sleep",
+   "title": "Sleep",
+   "url": "https://en.wikipedia.org/wiki/Sleep",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-521": {
+   "answer": "sleep stages",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sleep stages",
+   "target": "Sleep#Stages"
+  },
+  "ps-522": {
+   "answer": "REM sleep",
+   "title": "Rapid eye movement sleep",
+   "url": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "REM sleep"
+  },
+  "ps-523": {
+   "answer": "theories of dreaming",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dream interpretation",
+    "Lucid dream",
+    "Dream",
+    "Psychology",
+    "Dreams in analytical psychology"
+   ]
+  },
+  "ps-524": {
+   "answer": "sleep deprivation",
+   "title": "Sleep deprivation",
+   "url": "https://en.wikipedia.org/wiki/Sleep_deprivation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-525": {
+   "answer": "hypnosis",
+   "title": "Hypnosis",
+   "url": "https://en.wikipedia.org/wiki/Hypnosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-526": {
+   "answer": "thinking",
+   "title": "Thought",
+   "url": "https://en.wikipedia.org/wiki/Thought",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Thinking"
+  },
+  "ps-527": {
+   "answer": "concepts and categories",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Concept",
+    "Prototype theory",
+    "Construct (psychology)",
+    "Taxonomy",
+    "Concept learning"
+   ]
+  },
+  "ps-528": {
+   "answer": "prototype theory",
+   "title": "Prototype theory",
+   "url": "https://en.wikipedia.org/wiki/Prototype_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-529": {
+   "answer": "mental imagery",
+   "title": "Mental image",
+   "url": "https://en.wikipedia.org/wiki/Mental_image",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-530": {
+   "answer": "problem solving",
+   "title": "Problem solving",
+   "url": "https://en.wikipedia.org/wiki/Problem_solving",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-531": {
+   "answer": "algorithms and heuristics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Heuristic",
+    "Heuristic (psychology)",
+    "Algorithm",
+    "Travelling salesman problem",
+    "Moral psychology"
+   ]
+  },
+  "ps-532": {
+   "answer": "functional fixedness",
+   "title": "Functional fixedness",
+   "url": "https://en.wikipedia.org/wiki/Functional_fixedness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-533": {
+   "answer": "mental set",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "ps-534": {
+   "answer": "incubation effect",
+   "title": "Incubation (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Incubation_(psychology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Incubation effect"
+  },
+  "ps-535": {
+   "answer": "expertise",
+   "title": "Expert",
+   "url": "https://en.wikipedia.org/wiki/Expert",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Expertise"
+  },
+  "ps-536": {
+   "answer": "deductive reasoning",
+   "title": "Deductive reasoning",
+   "url": "https://en.wikipedia.org/wiki/Deductive_reasoning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-537": {
+   "answer": "Wason selection task",
+   "title": "Wason selection task",
+   "url": "https://en.wikipedia.org/wiki/Wason_selection_task",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-538": {
+   "answer": "inductive reasoning",
+   "title": "Inductive reasoning",
+   "url": "https://en.wikipedia.org/wiki/Inductive_reasoning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-539": {
+   "answer": "belief bias",
+   "title": "Belief bias",
+   "url": "https://en.wikipedia.org/wiki/Belief_bias",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-540": {
+   "answer": "judgement under uncertainty",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Judgement",
+    "Decision theory",
+    "Anchoring effect",
+    "Risk",
+    "Asch conformity experiments"
+   ]
+  },
+  "ps-541": {
+   "answer": "availability heuristic",
+   "title": "Availability heuristic",
+   "url": "https://en.wikipedia.org/wiki/Availability_heuristic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-542": {
+   "answer": "representativeness heuristic",
+   "title": "Representativeness heuristic",
+   "url": "https://en.wikipedia.org/wiki/Representativeness_heuristic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-543": {
+   "answer": "conjunction fallacy",
+   "title": "Conjunction fallacy",
+   "url": "https://en.wikipedia.org/wiki/Conjunction_fallacy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-544": {
+   "answer": "base rate neglect",
+   "title": "Base rate fallacy",
+   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Base rate neglect"
+  },
+  "ps-545": {
+   "answer": "anchoring and adjustment",
+   "title": "Anchoring effect",
+   "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Anchoring and adjustment"
+  },
+  "ps-546": {
+   "answer": "framing effect",
+   "title": "Framing effect (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Framing_effect_(psychology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-547": {
+   "answer": "prospect theory",
+   "title": "Prospect theory",
+   "url": "https://en.wikipedia.org/wiki/Prospect_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-548": {
+   "answer": "loss aversion",
+   "title": "Loss aversion",
+   "url": "https://en.wikipedia.org/wiki/Loss_aversion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-549": {
+   "answer": "sunk cost fallacy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sunk cost fallacy",
+   "target": "Sunk cost#Fallacy effect"
+  },
+  "ps-550": {
+   "answer": "confirmation bias",
+   "title": "Confirmation bias",
+   "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-551": {
+   "answer": "overconfidence",
+   "title": "Overconfidence effect",
+   "url": "https://en.wikipedia.org/wiki/Overconfidence_effect",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Overconfidence"
+  },
+  "ps-552": {
+   "answer": "dual-process theories",
+   "title": "Dual process theory",
+   "url": "https://en.wikipedia.org/wiki/Dual_process_theory",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dual-process theories"
+  },
+  "ps-553": {
+   "answer": "bounded rationality",
+   "title": "Bounded rationality",
+   "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-554": {
+   "answer": "fast and frugal heuristics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fast-and-frugal trees",
+    "Heuristic",
+    "Heuristic (psychology)",
+    "Social heuristics",
+    "Gerd Gigerenzer"
+   ]
+  },
+  "ps-555": {
+   "answer": "nudges",
+   "title": "Nudge theory",
+   "url": "https://en.wikipedia.org/wiki/Nudge_theory",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-556": {
+   "answer": "language",
+   "title": "Language",
+   "url": "https://en.wikipedia.org/wiki/Language",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-557": {
+   "answer": "design features of language",
+   "title": "Hockett's design features",
+   "url": "https://en.wikipedia.org/wiki/Hockett's_design_features",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Design features of language"
+  },
+  "ps-558": {
+   "answer": "phonemes and morphemes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Language",
+    "English phonology",
+    "Japanese phonology",
+    "Alphabet",
+    "Orthography"
+   ]
+  },
+  "ps-559": {
+   "answer": "syntax",
+   "title": "Syntax",
+   "url": "https://en.wikipedia.org/wiki/Syntax",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-560": {
+   "answer": "semantics and pragmatics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Semantics",
+    "Syntax–semantics interface",
+    "Formal semantics (natural language)",
+    "Geoffrey Leech",
+    "Scalar implicature"
+   ]
+  },
+  "ps-561": {
+   "answer": "language acquisition",
+   "title": "Language acquisition",
+   "url": "https://en.wikipedia.org/wiki/Language_acquisition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-562": {
+   "answer": "critical period hypothesis",
+   "title": "Critical period hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Critical_period_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-563": {
+   "answer": "poverty of the stimulus",
+   "title": "Poverty of the stimulus",
+   "url": "https://en.wikipedia.org/wiki/Poverty_of_the_stimulus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-564": {
+   "answer": "universal grammar",
+   "title": "Universal grammar",
+   "url": "https://en.wikipedia.org/wiki/Universal_grammar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-565": {
+   "answer": "language and thought",
+   "title": "Language and thought",
+   "url": "https://en.wikipedia.org/wiki/Language_and_thought",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-566": {
+   "answer": "Sapir–Whorf hypothesis",
+   "title": "Linguistic relativity",
+   "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sapir–Whorf hypothesis"
+  },
+  "ps-567": {
+   "answer": "bilingualism",
+   "title": "Multilingualism",
+   "url": "https://en.wikipedia.org/wiki/Multilingualism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bilingualism"
+  },
+  "ps-568": {
+   "answer": "dyslexia",
+   "title": "Dyslexia",
+   "url": "https://en.wikipedia.org/wiki/Dyslexia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-569": {
+   "answer": "ape language studies",
+   "title": "Great ape language",
+   "url": "https://en.wikipedia.org/wiki/Great_ape_language",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-570": {
+   "answer": "neurolinguistics",
+   "title": "Neurolinguistics",
+   "url": "https://en.wikipedia.org/wiki/Neurolinguistics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-571": {
+   "answer": "developmental psychology",
+   "title": "Developmental psychology",
+   "url": "https://en.wikipedia.org/wiki/Developmental_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-572": {
+   "answer": "prenatal development",
+   "title": "Prenatal development",
+   "url": "https://en.wikipedia.org/wiki/Prenatal_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-573": {
+   "answer": "teratogens",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "ps-574": {
+   "answer": "newborn abilities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Developmental psychology",
+    "Prenatal and perinatal psychology",
+    "Intelligence quotient",
+    "Psychology of music",
+    "Numerical cognition"
+   ]
+  },
+  "ps-575": {
+   "answer": "neonatal reflexes",
+   "title": "Primitive reflexes",
+   "url": "https://en.wikipedia.org/wiki/Primitive_reflexes",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-576": {
+   "answer": "infant perception",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Color psychology",
+    "Developmental psychology",
+    "Object permanence",
+    "Infant cognitive development",
+    "Infant visual development"
+   ]
+  },
+  "ps-577": {
+   "answer": "preferential looking",
+   "title": "Preferential looking",
+   "url": "https://en.wikipedia.org/wiki/Preferential_looking",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-578": {
+   "answer": "infant habituation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Habituation",
+    "Developmental psychology",
+    "Psychology",
+    "Memory",
+    "Prenatal memory"
+   ]
+  },
+  "ps-579": {
+   "answer": "motor development",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "ps-580": {
+   "answer": "maturation",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "ps-581": {
+   "answer": "sensitive periods",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "ps-582": {
+   "answer": "temperament",
+   "title": "Temperament",
+   "url": "https://en.wikipedia.org/wiki/Temperament",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-583": {
+   "answer": "attachment",
+   "title": "Attachment in children",
+   "url": "https://en.wikipedia.org/wiki/Attachment_in_children",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-584": {
+   "answer": "attachment theory",
+   "title": "Attachment theory",
+   "url": "https://en.wikipedia.org/wiki/Attachment_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-585": {
+   "answer": "Strange Situation",
+   "title": "Strange situation",
+   "url": "https://en.wikipedia.org/wiki/Strange_situation",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Strange Situation"
+  },
+  "ps-586": {
+   "answer": "attachment classifications",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attachment theory",
+    "Dynamic-maturational model of attachment and adaptation",
+    "Attachment in children",
+    "Attachment therapy",
+    "Mary Main"
+   ]
+  },
+  "ps-587": {
+   "answer": "Harlow’s monkey experiments",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Harry Harlow",
+    "Pit of despair",
+    "Opening Skinner's Box",
+    "Psychology",
+    "Stephen Suomi"
+   ]
+  },
+  "ps-588": {
+   "answer": "maternal deprivation",
+   "title": "Maternal deprivation",
+   "url": "https://en.wikipedia.org/wiki/Maternal_deprivation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-589": {
+   "answer": "Romanian orphanage studies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "English and Romanian Adoptees study",
+    "International adoption of Romanian children",
+    "Institutional syndrome",
+    "Nicolae Ceaușescu",
+    "Free play"
+   ]
+  },
+  "ps-590": {
+   "answer": "paternal caregiving",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paternal brain",
+    "Attachment theory",
+    "Grandparent",
+    "Fathers as attachment figures",
+    "Atlas personality"
+   ]
+  },
+  "ps-591": {
+   "answer": "day care",
+   "title": "Child care",
+   "url": "https://en.wikipedia.org/wiki/Child_care",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Day care"
+  },
+  "ps-592": {
+   "answer": "parenting styles",
+   "title": "Parenting styles",
+   "url": "https://en.wikipedia.org/wiki/Parenting_styles",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-593": {
+   "answer": "early language development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Developmental psychology",
+    "Early childhood",
+    "Early Human Development",
+    "Cognitive development",
+    "Motor skill"
+   ]
+  },
+  "ps-594": {
+   "answer": "babbling",
+   "title": "Babbling",
+   "url": "https://en.wikipedia.org/wiki/Babbling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-595": {
+   "answer": "vocabulary growth",
+   "title": "Vocabulary development",
+   "url": "https://en.wikipedia.org/wiki/Vocabulary_development",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-597": {
+   "answer": "mirror test",
+   "title": "Mirror test",
+   "url": "https://en.wikipedia.org/wiki/Mirror_test",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-598": {
+   "answer": "gender development",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "ps-600": {
+   "answer": "resilience",
+   "title": "Psychological resilience",
+   "url": "https://en.wikipedia.org/wiki/Psychological_resilience",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Resilience"
+  },
+  "ps-596": {
+   "answer": "children’s play",
+   "title": "Play (activity)",
+   "url": "https://en.wikipedia.org/wiki/Play_(activity)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-599": {
+   "answer": "early childhood education",
+   "title": "Early childhood education",
+   "url": "https://en.wikipedia.org/wiki/Early_childhood_education",
    "via": "glossary",
    "status": "ok"
   }

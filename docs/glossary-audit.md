@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2384 · ongoing.** 17,292 terms, 303 complete, 748 in research, 194 blocked, 16,047 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2385 · ongoing.** 17,388 terms, 303 complete, 748 in research, 194 blocked, 16,143 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-501`–`ps-600` each have one unambiguous glossary match. The 96 new entries enter the screening queue. Hypnosis, deductive reasoning, inductive reasoning and the sunk cost fallacy keep their shared entries with revised definitions and sources. The separate entry for a sunk cost still serves `ec-028`.
+
+Ten headings date a study, a publication or the introduction of a model or term. The other entries describe concepts, recurring processes or developmental patterns without a single defining date. The image review found suitable illustrations for 31 cards and their entries. The remaining 69 cards still need pictures after a second search. The 60 outstanding reassessments below concern other cards.
 
 Korea cards `ko-701`–`ko-800` add 90 terms to the screening queue and update ten existing entries. Each answer has one match. *Manchurian guerrilla faction* and *partisan faction* share one entry. The heading for the 38th parallel dates its use as an occupation boundary. The heading for on-the-spot guidance dates the visit to Chongsan-ri.
 
