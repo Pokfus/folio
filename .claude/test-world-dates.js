@@ -125,20 +125,13 @@ const probe = `
     const originalRows = await dataRows();
     const color = selector => page.locator(selector).evaluate(el => getComputedStyle(el).color);
     const answerColor = await color(".answer .val");
+    const underlineColor = await question.locator(".blank-graded").evaluate(el => getComputedStyle(el).borderBottomColor);
+    assert.notEqual(underlineColor, answerColor);
     await grade();
     await page.waitForSelector(".date-term");
     assert.match(await question.textContent(), /Natufian camp at Jericho/);
-    const violet = await question.evaluate(el => {
-      const probe = document.createElement("span");
-      probe.style.color = "var(--iris, var(--seenterm))";
-      el.appendChild(probe);
-      const color = getComputedStyle(probe).color;
-      probe.remove();
-      return color;
-    });
-    assert.notEqual(violet, answerColor);
     const checkDateTerm = async () => {
-      assert.equal(await color(".date-term"), violet);
+      assert.equal(await color(".date-term"), underlineColor);
       const weight = await question.evaluate(el => Number(getComputedStyle(el).fontWeight));
       const termWeight = await question.locator(".date-term").evaluate(el => Number(getComputedStyle(el).fontWeight));
       assert.ok(termWeight >= 700 && termWeight > weight, "The original term should be bolder than its question");
