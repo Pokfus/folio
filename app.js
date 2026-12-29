@@ -1624,6 +1624,7 @@
      few thousand lines further down would still be in its temporal dead zone when it did — which throws,
      at boot, on a line that looks like tidying. The same reason `_locSibCache` sits here. */
   let _answerIdx = null;
+  let _choiceTraits = new WeakMap();
   /* HOW MANY BYTES A DECK'S CARDS WEIGH (Aug 2026, on request: "make it so that both Language decks and
      now also History decks mention the file size to download"). A language deck's figure is the size of
      the file that will be fetched, read off disk by `.claude/build-lang-decks.js`; a curated deck has no
@@ -1652,7 +1653,7 @@
      because mounting or deleting a community deck is exactly what takes one off the pending list. It is
      also busted by `deckSyncWrite`, the sync record being the other half of the answer. */
   let _sharedPend = null;
-  function uCacheBust() { _uStudyCache = new Map(); _availCache = null; _cardBytes = new Map(); _nodeBytes = new Map(); _locSibCache = null; _wordFreq = new Map(); _answerIdx = null; _sharedPend = null; }
+  function uCacheBust() { _uStudyCache = new Map(); _availCache = null; _cardBytes = new Map(); _nodeBytes = new Map(); _locSibCache = null; _wordFreq = new Map(); _answerIdx = null; _choiceTraits = new WeakMap(); _sharedPend = null; }
   let _byteEnc = null;
   function cardBytes(id) {
     let n = _cardBytes.get(id);
@@ -2335,14 +2336,14 @@
      never gets one (a deck key is namespaced; the check is explicit rather than accidental). Terms do not contribute to the Personal Atlas (Q-P3 c): the button only opens the place. */
   function glossPlaceId(key) { const t = window.ATLAS_GLOSSARY_PLACES; return key && !isDeckGlossKey(key) && t && t.ids && t.ids[key] || null; }
   /* THE POPUP'S OWN ATLAS WINDOW (2026-10-23, on request; docs/glossary-atlas-windows.md). A term that IS a location — a place, or a state, an empire or a people — shows a small map in its popup, drawn by the
-     card windows' engine (startCardGlobe → atlas-windows.js, host class `map-gloss`): the card windows' zoom, recentre and relief buttons (2026-10-24; no globe button), a drag and a pinch or the wheel move and zoom it, and the term's place is the ONLY thing marked — a gold square and the
+     card windows' engine (startCardGlobe → atlas-windows.js, host class `map-gloss`): the card windows' zoom, recentre and relief buttons (2026-10-24; no globe button), a drag and a pinch or the wheel move and zoom it, and the term's place is the ONLY thing marked — a location symbol and the
      name for a point, the name alone for a region or a sea, the Atlas's selection gold over the face of a country, a province or a state, a state or a people AT THE YEAR OF ITS GREATEST EXTENT. Which terms, and where,
      is `windows` of the same lazy table (`atlas/data/glossary-places.js`, build-glossary-places.js: [lon, lat, kind, face, year, zoom]); the rule there is the owner's — only a term specifically about that location
      (the town of Versailles, never the Treaty of Versailles). It NEVER touches the Personal Atlas: nothing here calls markSeen("placesSeen") — a term is no card (Q-P3 c). No window on the Atlas page itself (a map in a
      popup over the map; the precedent is the Atlas's card popup, which strips the locator block), none for a community deck's term; and when the engine cannot draw it (the bundle refused, no WebGL2 for a state of the
      past, a face the engine cannot find) the block GOES rather than the card window's sentence — a popup without a map is the popup of before. WHERE IT SITS (the owner, 2026-10-23): below the
      description and the Library banner, above the Sources fold — the definition is read first, the map is where it happened, the works come last. */
-  const GLOSS_POINT_KINDS = ["capital", "city", "town", "site", "mountain", "cape", "hill", "island", "coord"];   // drawn as a gold mark: the square a present-day capital's, the circle any other's (2026-11-16), a mountain or a hill the peak triangle (2026-11-14); every other kind as the name alone (a region, a sea, a lake, a range, a river — water in blue italic, atlas-windows.js)
+  const GLOSS_POINT_KINDS = ["capital", "city", "town", "site", "mountain", "cape", "hill", "island", "coord"];   // a red square for a present-day capital, a red circle for other points (2026-11-16), a mountain or a hill the peak triangle (2026-11-14); every other kind as the name alone (a region, a sea, a lake, a range, a river — water in blue italic, atlas-windows.js)
   function glossWindowSpec(key) { const t = window.ATLAS_GLOSSARY_PLACES; const w = key && !isDeckGlossKey(key) && t && t.windows && t.windows[key]; return Array.isArray(w) && w.length >= 6 && isFinite(w[0]) && isFinite(w[1]) ? { lon: w[0], lat: w[1], kind: String(w[2] || ""), face: w[3] ? String(w[3]) : "", year: w[4] ? Number(w[4]) : 0, zoom: w[5] ? Number(w[5]) : 0, box: w.length >= 10 && w.slice(6, 10).every(isFinite) ? w.slice(6, 10) : null } : null; }   // box: a face's frame, which the window fits (2026-12-10)
   /* A PRESENT-DAY NATIONAL CAPITAL IS THE ONLY SQUARE (2026-11-16, on request; atlas-windows.js `ownSquare`). The registry's `capital` is Natural Earth's ADM0CAP flag, which also marks
      Johannesburg, not one of South Africa's three capitals (Pretoria, Cape Town and Bloemfontein). Its kind is read as a city's here. */
@@ -45267,8 +45268,97 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (b) b.addEventListener("click", () => route("settings"));
   };
 
-  // Deal from the card's collection, including map and flag questions and all difficulties.
-  // Prefer close matches from its own deck, but let small decks borrow from their neighbours.
+  // A candidate's own cloze gives us evidence about how the term is used. Cache only
+  // front-side fields so a reveal or a late data bundle never changes a deal.
+  function studyChoiceTraits(c) {
+    if (_choiceTraits.has(c)) return _choiceTraits.get(c);
+    const question = stripHtml(c.question), answer = stripHtml(c.answer);
+    const [before, after = ""] = question.split(/_{2,}/);
+    const article = before.match(/\b(the|an?)\s*$/i)?.[1].toLowerCase() || "";
+    const kind = c.tags?.[0] || answerType(c);
+    const person = /^(person|ruler|deity)$/.test(kind);
+    const pair = person && /\band\b/i.test(answer) && !answer.includes(",");
+    // Prefer explicit agreement over spelling (e.g. Socrates, or the Edicts of Ashoka).
+    const head = answer.split(/\s+(?:of|in|on|at|for|from|under|to)\s+/i)[0].split(/\s+/).pop().toLowerCase();
+    const verb = /\b(?:of|in|from|at|with|by|for|on|to)\s+(?:the\s+)?$/i.test(before) ? "" : after.trimStart();
+    const plural = /^(are|were|have|do)\b/i.test(verb) || (person && /\band\b/i.test(answer)) ? true
+      : /^(is|was|has|does)\b/i.test(verb) || /^an?$/.test(article) || person || kind === "text" ? false
+      : kind === "people" || /^(people|men|women|children|teeth|feet|bacteria)$/.test(head) ||
+        (/s$/.test(head) && !/(ss|us|is|ics|ness|ous|news|species|series|bias)$/.test(head));
+    // Use the author's article where available. English "a/an" follows sound.
+    const an = /^an?$/.test(article) ? article === "an"
+      : /^[A-Z](?:[A-Z]|\.)/.test(answer) ? /^[AEFHILMNORSX]/.test(answer)
+      : /^(honest|honou?r|hour|heir|[aeiou])/i.test(answer) && !/^(eu|uni(vers|on|t|form|que)|use|one\b)/i.test(answer);
+    const female = person && /\b(she|her(?=\s+\w)|herself|queen|empress|goddess|princess|priestess|woman)\b/i.test(question);
+    const male = person && /\b(he|him|his|himself|king|emperor|god|prince|man)\b/i.test(question);
+    const gender = female === male ? "" : female ? "f" : "m";
+    const feature = c.map?.dot ? "city" : c.locator?.ask
+      ? question.match(/^The (.+?) (?:traced|marked|shown) on the map/i)?.[1] || c.locator.kind
+      : c.category === "Geography" && c.tags?.includes("mountain") ? "mountain range" : "";
+    const map = feature ? "feature" : c.map?.layer || "";
+    const type = feature || (pair ? "pair" : kind);
+    const family = (feature ? CHOICE_LANDFORMS : CHOICE_FAMILIES).find((group) => group.includes(type)) || type;
+    const prompt = " " + normAnswer(question) + " ", label = normAnswer(answer);
+    const era = person || /^(era|event|battle|war|dynasty|empire)$/.test(kind) ? witEra(c) : "";
+    const traits = { kind, family, article, plural, an, gender, feature, map, head, prompt, era, pair,
+      countable: /^an?$/.test(article) || /\ban? \w+\s*$/i.test(before),
+      proper: /^\p{Lu}/u.test(answer), length: answer.split(/\s+/).length,
+      term: cardAnswerNorm(c), label, first: label.split(" ", 1)[0], keywords: new Set(prompt.match(/[a-z]{6,}/g)) };
+    _choiceTraits.set(c, traits);
+    return traits;
+  }
+
+  const CHOICE_FAMILIES = [
+    ["person", "ruler"], ["state", "empire", "dynasty", "territory"],
+    ["battle", "war", "event"], ["place", "city", "region", "river"],
+    ["text", "book", "document", "manuscript", "law", "treaty"],
+    ["institution", "party", "group", "society", "government"],
+    ["concept", "theory", "school of thought", "movement", "policy"],
+    ["building", "monument", "architecture"], ["object", "technology", "artefact", "material"],
+    ["practice", "technique", "craft"], ["animal", "plant", "hominin", "fossil"],
+  ];
+
+  // A rare feature can borrow a related landform, e.g. a reservoir can draw
+  // lake names. Cities stay in their own pool, separate from shaded regions.
+  const CHOICE_LANDFORMS = [
+    ["valley", "canyon or gorge", "basin", "depression", "crater"],
+    ["mountain range", "mountains", "hills", "upland", "plateau", "plain"],
+    ["landscape", "karst landscape", "karst feature", "rock formation", "cave"],
+    ["island", "spit"], ["desert", "dunes"], ["river", "waterway"],
+    ["lake", "reservoir", "wetland", "body of water"],
+  ];
+
+  // Rule out direct giveaways first. Then rank topic, usage and the words in
+  // the two questions, so a broad tag like "concept" cannot decide the deal alone.
+  function studyChoiceScore(a, b, score) {
+    if (a.map !== b.map || a.prompt.includes(" " + b.label + " ") || a.prompt.includes(" " + b.term + " ")) return -1;
+    if (a.map) {
+      // The leading tag "place" covers everything from capitals to rivers.
+      if (a.feature && a.family !== b.family) return -1;
+      if (a.feature === b.feature) score += 40;
+      if (a.prompt === b.prompt) score += 8;
+      return score;
+    }
+    if (a.plural !== b.plural || (a.gender && b.gender && a.gender !== b.gender)) return -1;
+    if (/^an?$/.test(a.article) && (a.article === "an") !== b.an) return -1;
+    if (a.pair !== b.pair) return -1;
+    if (a.family === b.family) score += 24;
+    if (a.era && a.era === b.era) score += 6;
+    if (a.article === b.article) score += 14;
+    if (a.gender && a.gender === b.gender) score += 18;
+    if (a.proper === b.proper) score += 3;
+    if (a.countable !== b.countable) score -= 6;
+    if (a.head === b.head) score += 14;
+    if (a.first === b.first && a.first.length > 2) score += 5;
+    let shared = 0;
+    for (const word of a.keywords) if (b.keywords.has(word)) shared++;
+    score += Math.min(8, shared * 2);
+    if (Math.abs(a.length - b.length) <= 1) score += 2;
+    return score;
+  }
+
+  // Only widen the search for sparse groups, e.g. a collection with two canyons.
+  // Keep the subject, and prefer matching terms from the reader's own collection.
   function studyChoices(card, scopeNode, seed) {
     if (isCommunityCard(card.id)) return null;
     const leaves = cardLeaves(card.id);
@@ -45277,15 +45367,50 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rng = mulberry32(seed);
     const local = new Set(leaf.cardIds);
     const flags = !!cardDrawSpec(card);
-    const ranked = seededShuffle(subtreeCardIds(rootCollectionOf(leaf)), rng)
-      .map((id) => CARD_BY_ID[id])
-      .filter((c) => c && c.id !== card.id && c.answer && !!c.drawCard === flags)
-      .map((c) => ({ c, score: cardKinship(card, c) + (local.has(c.id) ? 2 : 0) }))
-      .sort((a, b) => b.score - a.score);
+    const root = rootCollectionOf(leaf), target = studyChoiceTraits(card);
+    const ranked = [], close = new Set();
+    const pool = subtreeCardIds(root);
+    function rank(c, home) {
+      const match = studyChoiceTraits(c);
+      const same = target.feature ? target.feature === match.feature : target.family === match.family;
+      if (!home && target.family !== match.family) return;
+      const topic = cardKinship(card, c) * 2 + (local.has(c.id) ? 6 : 0);
+      const score = flags || card.flagCard ? topic : studyChoiceScore(target, match, topic);
+      if (score < 0 || match.term === target.term || match.label === target.label) return;
+      if (same) close.add(match.term);
+      ranked.push({ c, score: score + (home ? 8 : 0) });
+    }
+    function consider(collection) {
+      for (const id of collection === root ? pool : subtreeCardIds(collection)) {
+        const c = CARD_BY_ID[id];
+        if (!c || id === card.id || !c.answer || !!c.drawCard !== flags || !!c.flagCard !== !!card.flagCard) continue;
+        if (collection !== root && (target.pair ? !/\band\b/i.test(c.answer) : c.tags?.[0] !== target.kind)) continue;
+        rank(c, collection === root);
+      }
+    }
+    consider(root);
+    // Sparse plural prompts can use a count noun from the same collection if
+    // its plural actually occurs in the collection's questions. Keep its card ID.
+    if (close.size < 3 && target.plural && !target.map) {
+      const prompts = pool.map((id) => CARD_BY_ID[id]).filter(Boolean).map((c) => studyChoiceTraits(c).prompt).join(" ");
+      for (const id of pool) {
+        const c = CARD_BY_ID[id];
+        if (!c || id === card.id || !/^[a-z][a-z -]*$/.test(c.answer)) continue;
+        const t = studyChoiceTraits(c);
+        if (t.family !== target.family || !/^an?$/.test(t.article)) continue;
+        const answer = c.answer.replace(/([^aeiou])y$/, "$1ie") + "s";
+        if (prompts.includes(" " + answer + " ")) rank({ ...c, answer, question: "" }, true);
+      }
+    }
+    if (close.size < 3 && !flags && !card.flagCard) {
+      for (const collection of TREE.collections) {
+        if (collection !== root && sectionOf(collection.id) === sectionOf(root.id)) consider(collection);
+      }
+    }
     const options = [card];
     const key = (c) => flags ? cardDrawSpec(c)?.src : normAnswer(spellText(c.answer, spellSystem() === "en-US"));
     const seen = new Set([key(card), cardAnswerNorm(card)]);
-    for (const { c } of ranked) {
+    for (const { c } of seededShuffle(ranked, rng).sort((a, b) => b.score - a.score)) {
       const option = cardLocalized(c);
       const label = key(option), term = cardAnswerNorm(option);
       if (!label || seen.has(label) || seen.has(term)) continue;
@@ -49297,7 +49422,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      claim about it — that this is where the thing is, when the thing is a line or an area.
 
      So a locator declares its KIND, and the kind decides the mark:
-       point   (default) the gold dot, unchanged — a site, a building, a city, a cave
+       point   (default) a red dot — a site, a building, a city, a cave
        battle  crossed swords, because a battle happened at a place rather than being one
        river   the river itself, traced out of `rivers.js` and drawn in the answer's gold
        range   small black triangles walked along `spine`, which is how a map has always drawn mountains
@@ -49407,11 +49532,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        drawn as a named dot beside the card's own — for a card that is about two sites at once. The coordinates are fetched like `at`, never typed. */
     const also = Array.isArray(l.also) ? l.also.map((a) => {
       const p = a && Array.isArray(a.at) ? [Number(a.at[0]), Number(a.at[1])] : null;
-      /* `role` (2026-11-18, on request: "all cards about specific individuals should have at least two locations highlighted: their birth location and death location … the state they
-         ruled … including its capital with a square icon"): "birth" | "death" | "capital" draws the place in the card's own gold — a capital as the square; an entry with no role keeps the
-         red sibling dot it always had. `label: true` (eg-004's Two Lands) is a region's NAME alone, italic, with no mark. */
-      /* …and "site" (2026-12-12, on request, wh-001: "ensure the Lomekwi dot is golden highlighted rather than just red"): a place of the card's own
-         subject that is neither a person's nor a ruler's — a find site — drawn as the gold dot a birth place is. */
+      /* A role gives the place a larger red mark and a caption. A capital uses a square.
+         `label: true` (eg-004's Two Lands) draws just the region's italic name. */
       const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
       /* `peak: true` (2026-12-17, on request, rm-327: "red dots (or a triangle for Vesuvius)"): a mountain among the card's places, drawn as the
          siblings' red peak triangle instead of the red dot (atlas-windows.js reads it where it sorts the `also` places). */
@@ -49505,7 +49627,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* ---------- THE MEMBERS OF AN ORGANISATION OF STATES (`card.members`; Oct 2026, on request) ----------
      `members: { name, note, keys: [...], at: [lon, lat], atName }` — the League of Nations' window shades
      every country that was ever in the League. Its window is the locator's (`cardLocatorHTML`), with the
-     member countries as `data-map-key` targets in the selection gold and a gold dot at the seat (`at`).
+     member countries as `data-map-key` targets in the selection gold and a red marker at the seat (`at`).
      THE KEYS ARE PRESENT-DAY COUNTRIES of the window's `world` layer, because the window draws today's map:
      a former member is shaded as the countries that now hold its land (Czechoslovakia as Czechia and
      Slovakia), and the key under the map says so in words (`note`). A key the layer does not carry makes
