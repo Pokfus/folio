@@ -18324,7 +18324,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mycenaean_chariot": "c. 1650 – 1100 BCE",
 "Dendra_panoply": "Late 15th century BCE (c. 1400 BCE)",
 "Boar's_tusk_helmet": "c. 1850 – 1200 BCE",
-"Figure-of-eight_shield": "c. 1600 – 1200 BCE",
+"Figure-of-eight_shield": "Mainland images from the 16th century BCE",
 "Stirrup_jar": "c. 1650 – 1100 BCE",
 "Vapheio_cups": "c. 1500 – 1400 BCE",
 "Mycenaean_trade": "c. 1600 – 1200 BCE",
@@ -26879,7 +26879,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Falernian_wine": "Attested by 102 BCE",
 "False_door": "Common c. 2686 – 2055 BCE",
 "Farnese_Hercules": "Early 3rd century CE",
-"Fasces": "Roman use into the 6th century CE"
+"Fasces": "Roman use into the 6th century CE",
+"Figured_ostracon": "Many Theban examples c. 1550 – 1069 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27275,7 +27276,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Qa-si-re-u": ["quasileus"],
 "Mycenaean_religion": ["Mycenaean gods in Linear B"],
 "Boar's_tusk_helmet": ["boars'-tusk helmet","boar's-tusk helmet"],
-"Figure-of-eight_shield": ["figure-of-8 shield"],
+"Figure-of-eight_shield": ["figure-of-8 shield","figure-of-eight shields","figure-of-8 shields"],
 "Stirrup_jar": ["transport stirrup jar"],
 "Mycenaean_expansion": ["Mycenaean expansion in the Aegean"],
 "Drainage_of_Lake_Copais": ["drainage of the Kopais","Kopais drainage","Copais drainage"],

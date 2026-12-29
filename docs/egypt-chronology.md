@@ -94,6 +94,7 @@ from a page that prints it**, and is marked so with the batch and the source.
 | Middle Kingdom | c. 2055 – 1650 BCE | confirmed B20 (the Art Institute of Chicago, after Shaw; `eg-147`, `eg-175`, `eg-200`) |
 | Second Intermediate Period | c. 1650 – 1550 BCE | confirmed B16 (the Art Institute of Chicago, after Shaw; `eg-159`) |
 | New Kingdom | c. 1550 – 1069 BCE | confirmed Dec 2026 (the Bibliotheca Alexandrina's kings list, which names Shaw 2000 as its source: its 18th, 19th and 20th Dynasties, 1550 – 1069) |
+| Figured ostraca in Theban collections | New Kingdom c. 1550 – 1069 BCE, Ramesside c. 1295 – 1069 BCE. Turin dates Cat. 7052 to 1292 – 1077 BCE and the Met dates 26.7.1453 to c. 1200 – 1080 BCE. | Haring 2020 on the uncertainty of the dates, Bibliotheca Alexandrina for the periods, Museo Egizio and the Met for their own chronologies (`eg-943`) |
 | Third Intermediate Period | c. 1069 – 664 BCE | confirmed Dec 2026 (the same list) |
 | Late Period | 664 – 332 BCE | confirmed Dec 2026 (the same list) |
 | Ptolemaic Period | 332 – 30 BCE | confirmed Dec 2026 (a second kings list that names Shaw as its source; see "The 26th Dynasty to the Ptolemies") |
@@ -1112,7 +1113,7 @@ eg-937: 3100
 eg-938: 2613; 2589
 eg-940: 2558; 2487
 eg-941: 2055; 1650
-eg-943: 1550; 1069
+eg-943: 1550; 1069; 1295; 1292; 1077; 1200; 1080
 eg-944: 1900; 1800
 eg-945: 3200
 eg-946: 1479; 1425

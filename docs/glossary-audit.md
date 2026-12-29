@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2447 · ongoing.** 18,032 terms, 522 complete, 529 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2448 · ongoing.** 18,032 terms, 525 complete, 526 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Fatty acid (`Fatty_acid`), then Figure-of-eight shield and Figured ostracon. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Firecracker (`Firecracker`), then Four Treasures of the Study and Frieze. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1120,3 +1120,11 @@ The 18,032 terms include 519 complete, 532 in research, 194 blocked and 16,787 s
 All 12 new approvals since 1.2443 cite 62 open references. The full sweep at each width verified 1,245 reviewed popups, 639 heading dates and 8,572 citation markers with no mismatches. The 11 paired cards include nine with date lines, all 36 rows explicitly cited. The two Reading room navigation failures also occur on both unchanged main snapshots. Difficulty failed the same check on 2cb07d390 and 1933be042 with 33 Psychology cards explicitly setting the undatable flag to false. No test or threshold changes.
 
 The 18,032 terms include 522 complete, 529 in research, 194 blocked and 16,787 screened only. Objects have 405 complete and 413 in research. Object-007 has 39 complete, 0 in research and one screened only. Object-008 has 10 complete, 29 in research and one screened only. Restored 242 approvals, leaving 655 including 126 blocked. Next is Fatty acid (`Fatty_acid`), then Figure-of-eight shield and Figured ostracon.
+
+**29 December 2026 · 1.2448 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three object-008 approvals with five sentences each, 108, 104 and 108 words and 17 open references. Preserved the existing approval for Fayum mummy portraits. All three are portable objects or a class of molecules.
+
+* **Fatty acid.** Verified the bend in oleic acid at its cis double bond, contrasted the two isomers in the illustration and added the diagram to bio-057. Removed a historical claim about the Burr experiment and an extrapolation from a diatom study. No heading date.
+* **Figure-of-eight shield.** The new heading dates mainland images from the 16th century BCE. A fragment of an ivory box (MM 1688) is dated to c. 1250–1150 BCE. Dropped the rigid cutoff at 1200 BCE. The Knossos catalogue continued to return 503, so gr-090 now gives the dimensions of the Pylos agate and the dates of documented finds from Mycenae. The photograph shows a painted shield. Checked the passage in Homer, which gives the reach of a shield without specifying its shape.
+* **Figured ostracon.** Many Theban examples can only be dated to the New Kingdom, c. 1550–1069 BCE. Haring explains why finer divisions by style are unreliable. On eg-943 retained each museum’s dating for the dancer and royal hunt. The photograph of Brooklyn 37.51E shows a different stone of unknown findspot. Replaced the inaccessible Chicago picture and checked all four rows of the new comparison.
+
+The 18,032 terms include 525 complete, 526 in research, 194 blocked and 16,787 screened only. Objects have 408 complete and 410 in research. Object-008 has 13 complete, 26 in research and one screened only. Restored 245 approvals, leaving 652 including 126 blocked. Next is Firecracker (`Firecracker`), then Four Treasures of the Study and Frieze.

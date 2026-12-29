@@ -102,6 +102,7 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Mochlos | settled c. 3100 – 1200 BCE; town burnt c. 1470 BCE | INSTAP Study Center; the LM III cemetery at Limenaria runs c. 1400 – 1250 BCE (Galanakis's review), which `gr-034` uses |
 | Pseira | early town destroyed c. 1750 BCE; rebuilt town destroyed c. 1470 BCE | INSTAP Study Center: destroyed in MM IIB, rebuilt in LM IA, burnt at the end of LM IB |
 | Shaft graves at Mycenae | c. 1650 – 1500 BCE | Rutter, Lesson 16: Grave Circle B ca. 1650 – 1550, Grave Circle A ca. 1600 – 1500 (Dickinson shortens both to 1600 – 1500) |
+| Figure-of-eight shields in mainland art | Grave Circle A c. 1600 – 1500 BCE, House of Shields burnt in the mid-13th century BCE, ivory box fragment c. 1250 – 1150 BCE | Lewartowski 2019, 74, Rutter, Lesson 16 and Papadimitriou 2015, 206, 212 and MM 1688 (`gr-090`) |
 | Mycenaean civilisation | c. 1650 – 1100 BCE | the Dickinson College Mycenae Excavations page dates LH I from ca. 1650; the Athens museum gives 1600 – 1100 and puts the end in the 11th century BCE (`gr-056`) |
 | Grave Circle B | c. 1650 – 1550 BCE | Rutter, Lesson 16; the ministry's c. 1700 BCE for the first rulers is no longer followed (`gr-058`, `gr-061`) |
 | Grave Circle A | burials c. 1600 – 1500 BCE; refurbished c. 1250 BCE | Rutter, Lesson 16; Odysseus: taken inside the new wall of LH IIIB1 with the Lion Gate and "refurbished and used for ancestral cults" (`gr-060`) |
@@ -1690,7 +1691,7 @@ gr-086: 1400; 1200
 gr-087: 1650; 1500; 1400; 1200
 gr-088: 1400; 1960
 gr-089: 1850; 1700; 1200
-gr-090: 1600; 1500; 1450; 1400
+gr-090: 1600; 1500; 1250; 1150
 gr-091: 1300; 1200
 gr-092: 1500; 1400; 1889
 gr-093: 1600; 1200
