@@ -6788,7 +6788,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   · **THE DAILY QUOTE** comes from `SHIPPED_QUOTES` + `ADMIN_EDITS.quotes` through `quotesMerged`, **keyed by
     a quote's shipped English text, never its index** — an index moves the moment one is inserted above it.
     A **translate button beside the author** switches languages when the entry has an `o` block.
-    The figure keeps its height during the crossfade. Readers can select the words, double-tap to
+    The figure keeps its height during the crossfade. Readers can select the words, tap the quotation marks to
     advance or wait for the next quote after 30 seconds. The day's quote follows
     **`QUOTE_ORDER`**, not the array: no author two days running and none more than twice in seven, solved on
     a circle so the rule holds for ever, rebuilt at load — so **adding quotes needs no thought, but the pool
