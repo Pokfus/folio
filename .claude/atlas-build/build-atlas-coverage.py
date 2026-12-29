@@ -1,8 +1,22 @@
 """Build the two Atlas source layers in a scratch directory.
 
 Usage: python build-atlas-coverage.py {dem,esa} WORK
-The two outputs under WORK/out can be combined with the potential vegetation
-build. Inspect the aggregate hashes before promoting any range manifests.
+Run each source in a fresh scratch directory with the Python versions from
+.github/workflows/atlas-coverage.yml. Combine both out/ trees with the
+potential vegetation build. Check the aggregate hashes and retain the notices
+before promoting any range manifests.
+
+To restore the verified 2026-12-29 tiles from the repository root on Linux:
+
+    work=$(mktemp -d)
+    git fetch --depth=1 origin refs/heads/codex/atlas-coverage-data
+    git archive a5efc75a49d24660ca72bf673d22e76337f088d3:.claude/atlas-build/coverage | tar -x -C "$work"
+    (cd "$work" && sha256sum --check --quiet dem-SHA256SUMS esa-SHA256SUMS)
+
+Each manifest row gives the southwest key, total source size, prefix size,
+prefix SHA-256 and build-input SHA-256. Each JPEG or WebP has a separate
+digest. Rows within a raster run from north to south. Tile keys count north
+from the south pole.
 No network dependencies are introduced into the map.
 """
 import argparse

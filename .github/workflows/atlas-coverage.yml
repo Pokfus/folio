@@ -1,10 +1,6 @@
 name: Build Atlas coverage
 on:
-  push:
-    branches: [codex/atlas-coverage-build]
-    paths:
-      - .claude/atlas-build/build-atlas-coverage.py
-      - .github/workflows/atlas-coverage.yml
+  workflow_dispatch:
 permissions:
   contents: read
 
