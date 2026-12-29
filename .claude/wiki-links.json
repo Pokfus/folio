@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T03:25Z",
+ "generated": "2026-12-29T03:54Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 10846,
@@ -64959,9 +64959,9 @@
    "status": "ok"
   },
   "astro-196": {
-   "answer": "Vesta",
-   "title": "Vesta (mythology)",
-   "url": "https://en.wikipedia.org/wiki/Vesta_(mythology)",
+   "answer": "4 Vesta",
+   "title": "4 Vesta",
+   "url": "https://en.wikipedia.org/wiki/4_Vesta",
    "via": "glossary",
    "status": "ok"
   },

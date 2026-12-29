@@ -195,6 +195,7 @@ function serve() {
     ["rm-103", "Ceres_(dwarf_planet)", false],
     ["astro-195", "4_Vesta", true],
     ["astro-195", "Vesta_(mythology)", false],
+    ["astro-196", "Marcus_Antonius_Pallas", false],
     ["gr-886", "Rhea_(mythology)", true],
     ["gr-889", "Titans", true],
     ["astro-077", "Totality_(eclipse)", true],
@@ -207,6 +208,13 @@ function serve() {
     await page.waitForSelector(".ttip[data-k]");
     const found = await page.locator('.ttip[data-k="' + key + '"]').count();
     check(id + (links ? " links " : " excludes ") + key, !!found === links);
+  }
+
+  for (const [id, title] of [["astro-196", "4_Vesta"], ["rm-910", "Vesta_(mythology)"]]) {
+    await page.goto(base + "#card/" + id);
+    const tile = page.locator("a.learn-more").first();
+    await tile.waitFor({ state: "attached" });
+    check(id + " opens the correct Vesta article", (await tile.getAttribute("href")) === "https://en.wikipedia.org/wiki/" + title);
   }
 
   // Search opens a popup without a card id, so it has to use the host term's

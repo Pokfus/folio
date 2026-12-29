@@ -1483,6 +1483,7 @@
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
+    "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.
     "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
     "wh-686": ["Turkey"], // The Ottoman gun now at Fort Nelson.
     Arita_ware: ["Saga_(city)"], "jp-403": ["Saga_(city)"], // The Saga domain ruled the kilns.
