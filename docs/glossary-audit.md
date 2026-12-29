@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2453 · ongoing.** 18,032 terms, 537 complete, 514 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2454 · ongoing.** 18,032 terms, 537 complete, 514 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -1168,3 +1168,5 @@ The 18,032 terms include 534 complete, 517 in research, 194 blocked and 16,787 s
 * **Genji Monogatari Emaki.** The order in 1119 CE was for paper for Genji pictures. Its connection to the surviving scrolls is uncertain. Kept the estimated 1120–1140 CE date, distinguished the 19 surviving paintings from fragments and checked the third Yadorigi picture against the Tokugawa attribution.
 
 The 18,032 terms include 537 complete, 514 in research, 194 blocked and 16,787 screened only. Objects have 420 complete and 398 in research. Object-008 has 25 complete, 14 in research and one screened only. Restored 257 approvals, leaving 640 including 126 blocked. Next is Geomungo (`Geomungo`), then Geysers of Enceladus and the gilt-bronze Buddha with the Seventh Year of Yeonga inscription.
+
+**29 December 2026 · 1.2454 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated main dd5c1c549 after #1298 changed the History and Science date prompts to single sentences. Preserved the upstream test and both sets of changelog entries. The queue stays at Geomungo with 537 complete and 640 reassessments left.
