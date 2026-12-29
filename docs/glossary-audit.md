@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2455 · ongoing.** 18,032 terms, 540 complete, 511 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2456 · ongoing.** 18,132 terms, 540 complete, 511 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
+
+The 26 dated headings identify studies, publications, theories and historical events. The other 74 describe concepts, methods and patterns of behaviour without a single defining date. Thirty terms lack a dedicated reference article.
+
+Nine cards share an illustration with their glossary entries. The other 91 remain open after repeated searches. Commons limited some requests, and other candidates lacked a clear subject match, sufficient resolution or a suitable licence. The outstanding numbers are 801–803, 805–808, 810–835, 837–840, 842–854, 856–874, 876–878, 880–882, 884–885 and 887–900.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -1182,3 +1188,7 @@ Across 1.2452–1.2455 all nine revised entries have five sentences and 37 open 
 Both desktop and phone passed the sweep of 1,245 reviewed popups with 648 dates and 8,621 citation markers apiece. The single-sentence date questions passed on 26,159 rows, including study and mobile History checks. The inspection of the Uiryeong locator covered centring, zoom, reset and relief. No geography changed.
 
 The 18,032 terms include 540 complete, 511 in research, 194 blocked and 16,787 screened only. Objects have 423 complete and 395 in research. Object-008 has 28 complete, 11 in research and one screened only. Restored 260 approvals, leaving 637 including 126 blocked. Next is Gilt-bronze Incense Burner of Baekje (`Gilt-bronze_Incense_Burner_of_Baekje`), then Glacier and Gladius.
+
+**29 December 2026 · 1.2456 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated main at `7c2d69e36` after #1300. Preserved all 15,182 existing cards, 18,032 existing definitions and 1,245 reviews. The 100 new Psychology cards each pair with one new screened entry. They add 26 heading dates, 55 alias lists and nine images. The overlap flag for *Altruism (biology)* distinguishes the new Psychology term. The Wikipedia report keeps the decisions for `rm-390`, `eg-941` and `ko-202`, with 13,250 linked cards out of 15,282.
+
+The 18,132 terms comprise 540 complete, 511 in research, 194 blocked and 16,887 screened only. The 179 popups affected across the two branches passed desktop and phone checks with 83 dates and 1,162 citation markers at each width. All 260 restored approvals stand. Of 637 remaining reassessments, 126 are blocked. Resume object-008 at **Gilt-bronze Incense Burner of Baekje** (`Gilt-bronze_Incense_Burner_of_Baekje`), then Glacier and Gladius.

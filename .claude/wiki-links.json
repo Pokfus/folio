@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T21:08Z",
+ "generated": "2026-12-29T23:46Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11373,
-  "redirect-broader": 1076,
-  "redirect-variant": 593,
-  "section-redirect": 270,
-  "none": 1598,
-  "disambig-resolved": 114,
+  "ok": 11430,
+  "redirect-broader": 1082,
+  "redirect-variant": 598,
+  "section-redirect": 272,
+  "none": 1626,
+  "disambig-resolved": 115,
   "disambiguation": 121,
   "list-page": 11,
   "undefined": 2,
-  "search-match": 14,
+  "search-match": 15,
   "no-article": 9,
   "exact": 1
  },
@@ -119679,6 +119679,917 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "ps-803": {
+   "answer": "Pygmalion effect",
+   "title": "Pygmalion effect",
+   "url": "https://en.wikipedia.org/wiki/Pygmalion_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-804": {
+   "answer": "stereotype",
+   "title": "Stereotype",
+   "url": "https://en.wikipedia.org/wiki/Stereotype",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-805": {
+   "answer": "implicit social cognition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social cognition",
+    "Implicit cognition",
+    "Implicit stereotype",
+    "Enclothed cognition",
+    "Implicit-association test"
+   ]
+  },
+  "ps-806": {
+   "answer": "Implicit Association Test",
+   "title": "Implicit-association test",
+   "url": "https://en.wikipedia.org/wiki/Implicit-association_test",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Implicit Association Test"
+  },
+  "ps-807": {
+   "answer": "social priming",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-808": {
+   "answer": "mind perception",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gestalt psychology",
+    "Perception",
+    "Ecological psychology",
+    "Psyche (psychology)",
+    "Embodied cognition"
+   ]
+  },
+  "ps-809": {
+   "answer": "empathy",
+   "title": "Empathy",
+   "url": "https://en.wikipedia.org/wiki/Empathy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-810": {
+   "answer": "self-construal",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Self-construal",
+   "target": "Construal#\"The self\""
+  },
+  "ps-801": {
+   "answer": "expectancy confirmation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Confirmation bias",
+    "Behavioral confirmation",
+    "Disconfirmed expectancy",
+    "Expectancy violations theory",
+    "Observer-expectancy effect"
+   ]
+  },
+  "ps-802": {
+   "answer": "self-fulfilling prophecy",
+   "title": "Self-fulfilling prophecy",
+   "url": "https://en.wikipedia.org/wiki/Self-fulfilling_prophecy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-811": {
+   "answer": "attitude",
+   "title": "Attitude (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Attitude_(psychology)",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Attitude"
+  },
+  "ps-812": {
+   "answer": "attitude measurement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attitude (psychology)",
+    "Mere-measurement effect",
+    "Attitude",
+    "Implicit attitude",
+    "Attitude change"
+   ]
+  },
+  "ps-813": {
+   "answer": "attitude–behaviour consistency",
+   "title": "Attitude-behavior consistency",
+   "url": "https://en.wikipedia.org/wiki/Attitude-behavior_consistency",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ps-814": {
+   "answer": "theory of planned behaviour",
+   "title": "Theory of planned behavior",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_planned_behavior",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Theory of planned behaviour"
+  },
+  "ps-815": {
+   "answer": "persuasion",
+   "title": "Persuasion",
+   "url": "https://en.wikipedia.org/wiki/Persuasion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-816": {
+   "answer": "elaboration likelihood model",
+   "title": "Elaboration likelihood model",
+   "url": "https://en.wikipedia.org/wiki/Elaboration_likelihood_model",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-817": {
+   "answer": "source credibility",
+   "title": "Source credibility",
+   "url": "https://en.wikipedia.org/wiki/Source_credibility",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-818": {
+   "answer": "fear appeal",
+   "title": "Fear appeal",
+   "url": "https://en.wikipedia.org/wiki/Fear_appeal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-819": {
+   "answer": "cognitive dissonance",
+   "title": "Cognitive dissonance",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-820": {
+   "answer": "induced compliance experiment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cognitive dissonance",
+    "Social psychology",
+    "Compliance (psychology)",
+    "Foot-in-the-door technique",
+    "Reciprocity (social psychology)"
+   ]
+  },
+  "ps-821": {
+   "answer": "self-perception theory",
+   "title": "Self-perception theory",
+   "url": "https://en.wikipedia.org/wiki/Self-perception_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-822": {
+   "answer": "resistance to persuasion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Reactance (psychology)",
+    "Transportation theory (psychology)",
+    "Yale attitude change approach",
+    "Attitude (psychology)",
+    "Propaganda"
+   ]
+  },
+  "ps-823": {
+   "answer": "inoculation theory",
+   "title": "Inoculation theory",
+   "url": "https://en.wikipedia.org/wiki/Inoculation_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-824": {
+   "answer": "conformity",
+   "title": "Conformity",
+   "url": "https://en.wikipedia.org/wiki/Conformity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-825": {
+   "answer": "Asch conformity experiments",
+   "title": "Asch conformity experiments",
+   "url": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-826": {
+   "answer": "normative and informational influence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Normative social influence",
+    "Social proof",
+    "Normativity",
+    "Conformity",
+    "Asch conformity experiments"
+   ]
+  },
+  "ps-827": {
+   "answer": "autokinetic effect",
+   "title": "Autokinetic effect",
+   "url": "https://en.wikipedia.org/wiki/Autokinetic_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-828": {
+   "answer": "minority influence",
+   "title": "Minority influence",
+   "url": "https://en.wikipedia.org/wiki/Minority_influence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-829": {
+   "answer": "obedience to authority",
+   "title": "Obedience",
+   "url": "https://en.wikipedia.org/wiki/Obedience",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-830": {
+   "answer": "engaged followership",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Followership",
+    "Milgram experiment",
+    "Alexander Haslam",
+    "Evil",
+    "Obedience"
+   ]
+  },
+  "ps-831": {
+   "answer": "compliance techniques",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Compliance (psychology)",
+    "Door-in-the-face technique",
+    "Foot-in-the-door technique",
+    "Compliance gaining",
+    "Psychology"
+   ]
+  },
+  "ps-832": {
+   "answer": "foot-in-the-door and door-in-the-face techniques",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Foot-in-the-door technique",
+    "Door-in-the-face technique",
+    "Influence: Science and Practice",
+    "Compliance (psychology)",
+    "Reciprocity (social psychology)"
+   ]
+  },
+  "ps-833": {
+   "answer": "norm of reciprocity",
+   "title": "Norm of reciprocity",
+   "url": "https://en.wikipedia.org/wiki/Norm_of_reciprocity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-834": {
+   "answer": "pluralistic ignorance",
+   "title": "Pluralistic ignorance",
+   "url": "https://en.wikipedia.org/wiki/Pluralistic_ignorance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-835": {
+   "answer": "bystander intervention",
+   "title": "Bystander intervention",
+   "url": "https://en.wikipedia.org/wiki/Bystander_intervention",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-836": {
+   "answer": "murder of Kitty Genovese",
+   "title": "Murder of Kitty Genovese",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-837": {
+   "answer": "diffusion of responsibility",
+   "title": "Diffusion of responsibility",
+   "url": "https://en.wikipedia.org/wiki/Diffusion_of_responsibility",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-838": {
+   "answer": "deindividuation",
+   "title": "Deindividuation",
+   "url": "https://en.wikipedia.org/wiki/Deindividuation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-839": {
+   "answer": "social facilitation",
+   "title": "Social facilitation",
+   "url": "https://en.wikipedia.org/wiki/Social_facilitation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-840": {
+   "answer": "social loafing",
+   "title": "Social loafing",
+   "url": "https://en.wikipedia.org/wiki/Social_loafing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-841": {
+   "answer": "social group",
+   "title": "Social group",
+   "url": "https://en.wikipedia.org/wiki/Social_group",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-842": {
+   "answer": "group norms and roles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social norm",
+    "Role",
+    "Group dynamics",
+    "Gender role",
+    "Social group"
+   ]
+  },
+  "ps-843": {
+   "answer": "group cohesion",
+   "title": "Group cohesiveness",
+   "url": "https://en.wikipedia.org/wiki/Group_cohesiveness",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Group cohesion"
+  },
+  "ps-844": {
+   "answer": "group decision-making",
+   "title": "Group decision-making",
+   "url": "https://en.wikipedia.org/wiki/Group_decision-making",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-845": {
+   "answer": "group polarisation",
+   "title": "Group polarization",
+   "url": "https://en.wikipedia.org/wiki/Group_polarization",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Group polarisation"
+  },
+  "ps-846": {
+   "answer": "groupthink",
+   "title": "Groupthink",
+   "url": "https://en.wikipedia.org/wiki/Groupthink",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-847": {
+   "answer": "leadership",
+   "title": "Leadership",
+   "url": "https://en.wikipedia.org/wiki/Leadership",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-848": {
+   "answer": "power and status",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Psychology",
+    "Industrial and organizational psychology",
+    "Social status",
+    "Complex (psychology)",
+    "Construct (psychology)"
+   ]
+  },
+  "ps-849": {
+   "answer": "social identity theory",
+   "title": "Social identity theory",
+   "url": "https://en.wikipedia.org/wiki/Social_identity_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-850": {
+   "answer": "minimal group paradigm",
+   "title": "Minimal group paradigm",
+   "url": "https://en.wikipedia.org/wiki/Minimal_group_paradigm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-851": {
+   "answer": "self-categorisation theory",
+   "title": "Self-categorization theory",
+   "url": "https://en.wikipedia.org/wiki/Self-categorization_theory",
+   "via": "variant",
+   "status": "ok"
+  },
+  "ps-852": {
+   "answer": "ingroup favouritism",
+   "title": "In-group favoritism",
+   "url": "https://en.wikipedia.org/wiki/In-group_favoritism",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Ingroup favouritism"
+  },
+  "ps-853": {
+   "answer": "prejudice",
+   "title": "Prejudice",
+   "url": "https://en.wikipedia.org/wiki/Prejudice",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-854": {
+   "answer": "stereotype measurement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stereotype",
+    "Psychology",
+    "Construct (psychology)",
+    "Subfields of psychology",
+    "Somatotype and constitutional psychology"
+   ]
+  },
+  "ps-855": {
+   "answer": "discrimination",
+   "title": "Discrimination",
+   "url": "https://en.wikipedia.org/wiki/Discrimination",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-856": {
+   "answer": "realistic conflict theory",
+   "title": "Realistic conflict theory",
+   "url": "https://en.wikipedia.org/wiki/Realistic_conflict_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-857": {
+   "answer": "Robbers Cave experiment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Robbers Cave experiment",
+   "target": "Realistic conflict theory#Robbers Cave study"
+  },
+  "ps-858": {
+   "answer": "contact hypothesis",
+   "title": "Contact hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Contact_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-859": {
+   "answer": "optimal contact conditions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Contact hypothesis",
+    "Sport psychology",
+    "Continuum concept",
+    "Intergroup relations",
+    "Mere-exposure effect"
+   ]
+  },
+  "ps-860": {
+   "answer": "aversive racism",
+   "title": "Aversive racism",
+   "url": "https://en.wikipedia.org/wiki/Aversive_racism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-861": {
+   "answer": "racial categorisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Race (human categorization)",
+    "Scientific racism",
+    "Accent perception",
+    "Historical race concepts",
+    "Positive stereotype"
+   ]
+  },
+  "ps-862": {
+   "answer": "sexism",
+   "title": "Sexism",
+   "url": "https://en.wikipedia.org/wiki/Sexism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-864": {
+   "answer": "dehumanisation",
+   "title": "Dehumanization",
+   "url": "https://en.wikipedia.org/wiki/Dehumanization",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Dehumanisation"
+  },
+  "ps-865": {
+   "answer": "collective action",
+   "title": "Collective action",
+   "url": "https://en.wikipedia.org/wiki/Collective_action",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-863": {
+   "answer": "Blue Eyes/Brown Eyes exercise",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jane Elliott",
+    "The Bluest Eye",
+    "The Eye of the Storm (1970 film)",
+    "Evolutionary psychology",
+    "The Third Wave (experiment)"
+   ]
+  },
+  "ps-866": {
+   "answer": "intergroup emotions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Intergroup relations",
+    "Group dynamics",
+    "Contact hypothesis",
+    "Intergroup anxiety",
+    "Attribution (psychology)"
+   ]
+  },
+  "ps-867": {
+   "answer": "prejudice reduction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Approaches to prejudice reduction",
+    "Prejudice",
+    "Benevolent prejudice",
+    "Patricia Devine",
+    "Contact hypothesis"
+   ]
+  },
+  "ps-868": {
+   "answer": "cooperation and competition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cooperation",
+    "Psychology",
+    "Competition",
+    "Realistic conflict theory",
+    "Costly signaling theory in evolutionary psychology"
+   ]
+  },
+  "ps-869": {
+   "answer": "social dilemma",
+   "title": "Collective action problem",
+   "url": "https://en.wikipedia.org/wiki/Collective_action_problem",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Social dilemma"
+  },
+  "ps-870": {
+   "answer": "interpersonal trust",
+   "title": "Trust (sentiment)",
+   "url": "https://en.wikipedia.org/wiki/Trust_(sentiment)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-871": {
+   "answer": "interpersonal attraction",
+   "title": "Interpersonal attraction",
+   "url": "https://en.wikipedia.org/wiki/Interpersonal_attraction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-872": {
+   "answer": "mere exposure effect",
+   "title": "Mere-exposure effect",
+   "url": "https://en.wikipedia.org/wiki/Mere-exposure_effect",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mere exposure effect"
+  },
+  "ps-873": {
+   "answer": "physical attractiveness",
+   "title": "Physical attractiveness",
+   "url": "https://en.wikipedia.org/wiki/Physical_attractiveness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-874": {
+   "answer": "similarity–attraction effect",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Interpersonal attraction",
+    "Affinity bias",
+    "Decoy effect",
+    "Similarity (psychology)",
+    "Sexual attraction"
+   ]
+  },
+  "ps-875": {
+   "answer": "love",
+   "title": "Love",
+   "url": "https://en.wikipedia.org/wiki/Love",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-876": {
+   "answer": "triangular theory of love",
+   "title": "Triangular theory of love",
+   "url": "https://en.wikipedia.org/wiki/Triangular_theory_of_love",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-877": {
+   "answer": "adult attachment styles",
+   "title": "Attachment in adults",
+   "url": "https://en.wikipedia.org/wiki/Attachment_in_adults",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-878": {
+   "answer": "relationship satisfaction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Intimate relationship",
+    "Interpersonal relationship",
+    "Job satisfaction",
+    "Codependency",
+    "Relationship science"
+   ]
+  },
+  "ps-879": {
+   "answer": "relationship dissolution",
+   "title": "Breakup",
+   "url": "https://en.wikipedia.org/wiki/Breakup",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-880": {
+   "answer": "loneliness",
+   "title": "Loneliness",
+   "url": "https://en.wikipedia.org/wiki/Loneliness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-881": {
+   "answer": "social support",
+   "title": "Social support",
+   "url": "https://en.wikipedia.org/wiki/Social_support",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-882": {
+   "answer": "prosocial behaviour",
+   "title": "Prosocial behavior",
+   "url": "https://en.wikipedia.org/wiki/Prosocial_behavior",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Prosocial behaviour"
+  },
+  "ps-883": {
+   "answer": "altruism",
+   "title": "Altruism",
+   "url": "https://en.wikipedia.org/wiki/Altruism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-884": {
+   "answer": "empathy–altruism hypothesis",
+   "title": "Empathy-altruism",
+   "url": "https://en.wikipedia.org/wiki/Empathy-altruism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-885": {
+   "answer": "volunteering and charitable giving",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Charity (practice)",
+    "Volunteering",
+    "International volunteering",
+    "Prosocial behavior",
+    "Crowdrise"
+   ]
+  },
+  "ps-886": {
+   "answer": "aggression",
+   "title": "Aggression",
+   "url": "https://en.wikipedia.org/wiki/Aggression",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-887": {
+   "answer": "frustration–aggression hypothesis",
+   "title": "Frustration–aggression hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Frustration%E2%80%93aggression_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-888": {
+   "answer": "media violence",
+   "title": "Effects of violence in mass media",
+   "url": "https://en.wikipedia.org/wiki/Effects_of_violence_in_mass_media",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Media violence"
+  },
+  "ps-889": {
+   "answer": "situational triggers of aggression",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social psychology",
+    "Aggression",
+    "Genetics of aggression",
+    "Machiavellianism (psychology)",
+    "Fight-or-flight response"
+   ]
+  },
+  "ps-890": {
+   "answer": "aggression prevention",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Workplace aggression",
+    "Genetics of aggression",
+    "Criminal psychology",
+    "Relational aggression",
+    "Aggression"
+   ]
+  },
+  "ps-891": {
+   "answer": "abnormal psychology",
+   "title": "Abnormal psychology",
+   "url": "https://en.wikipedia.org/wiki/Abnormal_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-892": {
+   "answer": "mental disorder",
+   "title": "Mental disorder",
+   "url": "https://en.wikipedia.org/wiki/Mental_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-893": {
+   "answer": "medical model of mental illness",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Medical model",
+    "Medical psychology",
+    "Biopsychosocial model",
+    "Models of abnormality",
+    "Mental health"
+   ]
+  },
+  "ps-894": {
+   "answer": "diathesis–stress model",
+   "title": "Diathesis–stress model",
+   "url": "https://en.wikipedia.org/wiki/Diathesis%E2%80%93stress_model",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-895": {
+   "answer": "psychiatric classification",
+   "title": "Classification of mental disorders",
+   "url": "https://en.wikipedia.org/wiki/Classification_of_mental_disorders",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Psychiatric classification"
+  },
+  "ps-898": {
+   "answer": "comorbidity",
+   "title": "Comorbidity",
+   "url": "https://en.wikipedia.org/wiki/Comorbidity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-899": {
+   "answer": "diagnostic validity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Diagnostic and Statistical Manual of Mental Disorders",
+    "Dissociation (psychology)",
+    "Construct (psychology)",
+    "Vanderbilt ADHD Diagnostic Rating Scale",
+    "Autism Diagnostic Interview"
+   ]
+  },
+  "ps-900": {
+   "answer": "Rosenhan experiment",
+   "title": "Rosenhan experiment",
+   "url": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-896": {
+   "answer": "Diagnostic and Statistical Manual of Mental Disorders",
+   "title": "Diagnostic and Statistical Manual of Mental Disorders",
+   "url": "https://en.wikipedia.org/wiki/Diagnostic_and_Statistical_Manual_of_Mental_Disorders",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-897": {
+   "answer": "ICD-11 Chapter 06",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "ICD-11",
+    "Classification of personality disorders",
+    "International Classification of Diseases",
+    "Avoidant personality disorder",
+    "Dependent personality disorder"
+   ]
   }
  }
 }
