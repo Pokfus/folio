@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2427 · ongoing.** 17,558 terms, 480 complete, 571 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2428 · ongoing.** 17,558 terms, 483 complete, 568 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
 
@@ -48,7 +48,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Crista (`Crista`) in object-006, followed by Crook and flail and Cross of Honour of the German Mother. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Crowns of Silla (`Crowns_of_Silla`) in object-006, followed by Cytoskeleton and Dahshur boats. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -930,3 +930,11 @@ Inspected the changed rows before regeneration. The palette date flag compares d
 **29 December 2026 · 1.2426.** The three reassessments at `17bc21508` were ready when [World History #1287](https://github.com/Pokfus/folio/pull/1287) reached main at `eda8b7433` with version 1.2425. Kept both changelog entries. The version line was the only conflict. The World History change touched no card records, glossary entries, reviews or Atlas data. Continue at Crista.
 
 **29 December 2026 · 1.2427.** Integrated [daily quote #1288](https://github.com/Pokfus/folio/pull/1288) through `10a3a6c8e`. Both parents had version 1.2426. Kept the two release notes and checked that the 17,558 entries, 1,245 reviews and 14,682 cards were unchanged. Six reassessments remain in object-006, starting with Crista.
+
+**29 December 2026 · 1.2428.** Three more object-006 reviews use 14 open works across the three entries. Kept the previous decisions in each history.
+
+* **Crista.** Distinguished the space inside a crista from the mitochondrial matrix. Kühlbrandt’s micrographs show that the junctions vary in shape. The roughly 25 nm openings on bio-165 are specific to the tissues studied. Checked Cogliati et al. on respiratory complexes and Wolf et al. on the separate behaviour of neighbouring folds. The structure is undated.
+* **Crook and flail.** Neale pp. 248–250 places the regular pairing in royal jubilees by Dynasty 5. Retained c. 2494–2345 or 2465–2323 BCE. The much earlier ivory object in Tomb U-j on eg-795 is evidence for a possible crook alone. Checked the alternatives for the flail’s origin, identified Nitocris I on the sarcophagus lid and corrected the link to the priestess. Bill Abbott’s licence covers the photograph.
+* **Cross of Honour of the German Mother.** Read the decree, statutes and implementing provisions in the [Reichsgesetzblatt, p. 1923](https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_38T1_224_1923.jpg), [p. 1924](https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_38T1_224_1924.jpg) and [p. 1926](https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_38T1_224_1926.jpg). Distinguished signature on 16 December 1938 from publication on 24 December. Corrected the first awards on ww2-832 to 21 May 1939. USHMM 2017.254.1 confirms the institution date, the three grades and about three million recipients in 1939. Kramer gives 4.7 million by September 1941.
+
+Inspected the three stale rows before regeneration and checked the earlier assignments, histories and paired cards independently afterwards. Reviewed the pictures, credits, destinations and references in both themes at desktop and phone widths. None calls for a map. The date citation check still reports 1,843 rows against 1,553, one fewer than unchanged main and no additions. The register has 483 complete, 568 in research, 194 blocked and 16,313 screened only. 203 approvals restored and 694 reassessments remain, including 126 blocked. Objects have 366 complete and 452 in research. Object-006 has 36 complete and three in research. Continue with Crowns of Silla, Cytoskeleton and Dahshur boats.

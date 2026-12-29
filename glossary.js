@@ -26276,7 +26276,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Colossus_of_Nero": "Commissioned c. 64–68 CE",
 "Copper_statues_of_Pepi_I": "Reign of Pepi I, c. 2321–2287 or 2289–2255 BCE",
 "Core-formed_glass": "In use by the 15th century BCE",
-"Cosmetic_palette": "Badarian mudstone palettes, c. 4400–3900 BCE"
+"Cosmetic_palette": "Badarian mudstone palettes, c. 4400–3900 BCE",
+"Crook_and_flail": "Paired in royal jubilees by the 5th Dynasty, c. 2494–2345 or 2465–2323 BCE",
+"Cross_of_Honour_of_the_German_Mother": "Instituted 16 December 1938"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
