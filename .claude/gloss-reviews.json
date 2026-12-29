@@ -11884,10 +11884,10 @@
     ]
   },
   "Chlorophyll": {
-    "reviewedOn": "2026-12-26",
-    "digest": "e93d335864a495cf5f57",
-    "cardDigest": "5a9e590db405d11bfcfe",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "d3fafb40bd9d278ce9a4",
+    "cardDigest": "da104f50850259fa5165",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -11896,24 +11896,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared bio-180 and Chloroplast with Biology 8.2, figs. 8.14 and the photosystems discussion, and Microbiology 8.6. Cyanobacteria have no chloroplasts. Scitable and Wiley unavailable, so dropped the far-red extension. Verified Benjah-bmm27’s public domain chlorophyll a model and pigment tile. No terrestrial subject.",
+    "notes": "Checked Clark 8.1 and 8.2 including figures 8.14 and 8.16, Parker 8.6, Oregon State on the magnesium ring, Trojak on penetration and Qi section 2.7 on extracted pigments. Scoped the 707 and 665 nm peaks on bio-180 to the measurement, kept chloroplasts specific to plants here and retained both pigment forms, science tags, links and article. Matched the green central sphere and tail on both Benjah-bmm27 models to the PD-self file. No date or map for a pigment. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e93d335864a495cf5f57",
+        "cardDigest": "5a9e590db405d11bfcfe",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared bio-180 and Chloroplast with Biology 8.2, figs. 8.14 and the photosystems discussion, and Microbiology 8.6. Cyanobacteria have no chloroplasts. Scitable and Wiley unavailable, so dropped the far-red extension. Verified Benjah-bmm27’s public domain chlorophyll a model and pigment tile. No terrestrial subject.",
+        "issues": []
+      }
+    ]
   },
   "Chloroplast": {
     "reviewedOn": "2026-12-26",
@@ -11941,10 +11961,10 @@
     "issues": []
   },
   "Chojo_Daejanggyeong": {
-    "reviewedOn": "2026-12-26",
-    "digest": "29780842440859cfaa94",
-    "cardDigest": "b0fbefe06398e466d5bc",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "cfef0a68fe68e2ba37c4",
+    "cardDigest": "3b3334ba3877caef4981",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -11957,53 +11977,92 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared ko-344 with Yi Gyu-bo, volume 25, and Bak’s competing carving chronologies. Dated the vow rather than the first impression. Matched the Japanese and English titles on J-STAGE and retained its descending pagination. Miyazaki’s abstract argues for shared Kaibao ancestry from textual variants. No separate tile. Rejected photographs of the later Haeinsa blocks as evidence of this lost set. Neither the edition nor its former storehouse warrants a pin here.",
+    "notes": "Yi’s petition in volume 25 records a vow and the destruction at Buinsa. Bak distinguishes the main collection around 1029 from additions and reports 1011 and 1019 starts and 1051 and 1087 endings. Cumings gives the later end. Read Miyazaki pp. 492–488, including the comparison of variants and conclusion, and Oh’s samples and results for ko-344. Scoped both the textual comparison and the adhesive evidence. Kept first-edition aliases, Goryeo tags and no tile. The Haeinsa blocks belong to the replacement. No verified reusable photograph of a first-edition impression in the reviewed material. No map for an edition. Checked the popup, sources, links and image omission on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "29780842440859cfaa94",
+        "cardDigest": "b0fbefe06398e466d5bc",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared ko-344 with Yi Gyu-bo, volume 25, and Bak’s competing carving chronologies. Dated the vow rather than the first impression. Matched the Japanese and English titles on J-STAGE and retained its descending pagination. Miyazaki’s abstract argues for shared Kaibao ancestry from textual variants. No separate tile. Rejected photographs of the later Haeinsa blocks as evidence of this lost set. Neither the edition nor its former storehouse warrants a pin here.",
+        "issues": []
+      }
+    ]
   },
   "Chola_bronzes": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7bf33029848f2ad1a17c",
-    "cardDigest": "80a00d27012ae33a1c2a",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "571378bcef22b6ef08f9",
+    "cardDigest": "7bc48468abc93463b9e8",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared in-280 with Cleveland 1961.94 and 1980.26. Used two catalogued groups in place of unsupported generalisations from a catalogue-only scan. The public domain Hanuman has a bowed head and lotus base. Chola art and architecture is the wider destination. Processional figures do not locate the temple.",
+    "notes": "Matched the period on in-280 to the Cleveland catalogues, separating it from the date of the Tanjore gift before the 29th year of Rajaraja I. Checked Hultzsch inscription 39 and Sastri pp. 729–30 on solid and hollow images. Removed the outdated Pallava denial after reading Britannica. Verified the Met dancer and Cleveland 1961.94 and 1980.26, including the lotus, posture, John L. Severance Fund and the museum’s independent open image permission. Added the verified Hanuman to in-280. Retained art and religion tags, singular aliases, the broader card article and no dedicated popup tile. No single site represents these portable works. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "compare dates"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7bf33029848f2ad1a17c",
+        "cardDigest": "80a00d27012ae33a1c2a",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared in-280 with Cleveland 1961.94 and 1980.26. Used two catalogued groups in place of unsupported generalisations from a catalogue-only scan. The public domain Hanuman has a bowed head and lotus base. Chola art and architecture is the wider destination. Processional figures do not locate the temple.",
+        "issues": []
+      }
+    ]
   },
   "Cholesterol": {
     "reviewedOn": "2026-12-26",

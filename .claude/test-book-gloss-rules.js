@@ -41,6 +41,8 @@ check("a glossary date's first year is read in every form the glossary writes", 
 const sortCases = [
   ["In Roman poetry by the late 1st century BCE", -100], ["Settled by the 7th century BCE", -700],
   ["First attested 3rd century CE", 201], ["1st century CE", 1], ["Iron Age – Roman period", null],
+  ["9th–13th centuries CE", 801], ["9th–5th centuries BCE", -900],
+  ["ritual shields 8th – 7th century BCE", -800], ["Gaya confederacy, 1st–6th centuries CE", 1],
   ["c. 4.568 – 4.567 Gya", 1950 - 4568000000], ["c. 298.9 – 251.9 million years ago", 1950 - 298900000],
   ["oldest tools c. 2.03 Mya", 1950 - 2030000], ["c. 2.6 Mya – 11,500 BP", 1950 - 2600000],
   ["12.5 kya", 1950 - 12500], ["11,000 – 12,000 years ago", 1950 - 12000], ["First observed 7 January 1610", 1610]
