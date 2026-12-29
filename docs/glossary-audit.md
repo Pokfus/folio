@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2396 · ongoing.** 16,738 terms, 437 complete, 614 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2397 · ongoing.** 16,738 terms, 437 complete, 614 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
@@ -765,3 +765,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2395 · 434 complete, 617 in research, 194 blocked.** Reassessed Bull Headed Lyre of Ur, Buncheong and CI chondrite. Confirmed the Early Dynastic IIIA catalogue chronology separately from estimates for Royal Cemetery levels. Checked the rebuilt sound box and beard against the conservation report and kept the year range first for artwork grading. Distinguished the Buncheong production range from the order on day 20 of the fourth lunar month of 1417 and added the verified CC0 Cleveland fish bottle on both surfaces. Corrected the London accession number. Dated the Orgueil example to 14 May 1864 without dating the class, compared solar estimates, and suppressed spurious links to Osiris on astro-105 and modern Turkey on wh-686. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 154 approvals restored, 743 reassessments open including 126 blocked.
 
 **1.2396 · 437 complete, 614 in research, 194 blocked.** Reassessed calcium–aluminium-rich inclusions, Calico and Callisto with their three cards. Kept the range of radiometric ages separate from the fall of Allende on 8 February 1969. Compared the two textile laws and separated assent on 23 March 1721 from restrictions after 25 December 1722. Calico has no single start date. Distinguished the first sighting of Callisto on 7 January 1610 from the four moons seen together on 13 January. Corrected the mosaic caption and checked the two date readers against all 68 headings with abbreviated or scaled ages. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 157 approvals restored, 740 reassessments open including 126 blocked.
+
+**1.2397.** Integrated main at `03485c874` after #1269 restored the 30-second daily quote. Combined the 29 December changelog. No glossary, card, image or Atlas data changed.

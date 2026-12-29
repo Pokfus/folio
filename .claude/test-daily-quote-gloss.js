@@ -4,7 +4,7 @@
    daily quotes have gloss links"). `wireDailyQuote` used to return for a quote with no `o` block BEFORE the
    caption was linked, so 23 of 52 quotes (Bacon, Newton, Tolkien…) linked nothing.
 
-   Walks the whole running order (a fake clock advances the quote 20 seconds at a time) and asserts, per quote:
+   Walks the whole running order (a fake clock advances the quote 30 seconds at a time) and asserts, per quote:
      A  the author line carries a glossary link (unless listed in NO_AUTHOR_TERM, with the reason)
      B  the source line carries a link (unless listed in NO_SOURCE_TERM, with the reason)
      C  no caption links a known wrong term (a word of a title matching a different term)
@@ -61,8 +61,8 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   await page.clock.runFor(3000);
   await page.waitForSelector(".daily-quote figcaption");
   const quote = page.locator(".daily-quote blockquote .dq-live");
-  check("the quote countdown lasts 20 seconds", await page.locator(".daily-quote figcaption").evaluate(
-    (caption) => getComputedStyle(caption, "::before").animationDuration === "20s"));
+  check("the quote countdown lasts 30 seconds", await page.locator(".daily-quote figcaption").evaluate(
+    (caption) => getComputedStyle(caption, "::before").animationDuration === "30s"));
   const heights = new Set();
   const seen = new Map();
   for (let i = 0; i < SHIPPED.length + 10 && seen.size < SHIPPED.length; i++) {
@@ -78,7 +78,7 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
     heights.add(await page.locator(".daily-quote").evaluate((el) => el.offsetHeight));
     if (r) seen.set(r.q, r);
     // Sample once per quote. An extra second per step eventually skips a quote as the pool grows.
-    await page.clock.runFor(20000);
+    await page.clock.runFor(30000);
   }
   check("the running order showed every shipped quote", seen.size === SHIPPED.length, seen.size + " of " + SHIPPED.length);
   check("only quotes with a documented original offer translation", SHIPPED.every((q) => seen.get(q.t)?.translate === !!q.o));
