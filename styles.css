@@ -1762,7 +1762,7 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    and "2 / 3" then breaks across two lines — which makes the whole header two lines tall. */
 .study-card .qc-n{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; min-width:30px; text-align:center; white-space:nowrap;}
 .study-card .question{font-size:calc(18px * var(--fs)); line-height:1.62; margin:0 0 20px; color:var(--ink);}
-.study-card .date-term{color:var(--iris, var(--seenterm)); font-weight:600;}
+.study-card .date-term{color:var(--iris, var(--seenterm)); font-weight:900;}
 .study-card .date-cue strong{font-weight:600; padding-right:.4em; border-right:1px solid var(--rule); margin-right:.25em;}
 /* THE WRITING BAND — empty space under the question to work an answer out on, drawn only while the
    marker's pen is down (Sep 2026, on request). Three things decide its shape.

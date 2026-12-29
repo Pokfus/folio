@@ -137,7 +137,13 @@ const probe = `
       return color;
     });
     assert.notEqual(violet, answerColor);
-    assert.equal(await color(".date-term"), violet);
+    const checkDateTerm = async () => {
+      assert.equal(await color(".date-term"), violet);
+      const weight = await question.evaluate(el => Number(getComputedStyle(el).fontWeight));
+      const termWeight = await question.locator(".date-term").evaluate(el => Number(getComputedStyle(el).fontWeight));
+      assert.ok(termWeight >= 700 && termWeight > weight, "The original term should be bolder than its question");
+    };
+    await checkDateTerm();
     await page.click("#undoGrade");
     await page.waitForSelector(".date-term", { state: "detached" });
     assert.equal(await page.evaluate(() => datesTest.entryPiles("wh-neolithic").nw), 0);
@@ -151,7 +157,7 @@ const probe = `
     assert.deepEqual(firstReveal.slice(2), original.slice(2));
     assert.deepEqual(await dataRows(), originalRows.slice(1));
     assert.equal(await page.locator(".date-term").textContent(), "Jericho");
-    assert.equal(await color(".date-term"), violet);
+    await checkDateTerm();
     assert.equal(await color(".answer .val"), answerColor);
     if (process.env.DATE_SHOT) await page.screenshot({ path: process.env.DATE_SHOT });
     await grade();
@@ -205,7 +211,7 @@ const probe = `
     await reveal();
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
     assert.equal((await info())[0], dates[1].answer);
-    assert.equal(await color(".date-term"), violet);
+    await checkDateTerm();
     assert.equal(await color(".answer .val"), answerColor);
     const towerRows = await dataRows();
     assert.deepEqual(towerRows[1], ["Stone tower", "over 8 metres tall", originalRows[1][2]]);
