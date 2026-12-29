@@ -21832,7 +21832,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Baddeley's_model_of_working_memory": "1974",
 "Episodic_memory": "1972",
 "Semantic_memory": "1972",
-"Boundary_Stelae_of_Akhenaten": "c. 1352–1336 BCE",
+"Boundary_Stelae_of_Akhenaten": "Reign c. 1352 – 1336 BCE, years 5, 6 and 8",
 "North_Riverside_Palace": "c. 1347–1332 BCE",
 "Great_Temple_of_the_Aten": "c. 1347–1332 BCE",
 "Amarna_art": "c. 1352–1336 BCE",
@@ -22663,7 +22663,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Government_Code_and_Cypher_School": "1919–1946",
 "Dilly_Knox": "1884–1943",
 "Gordon_Welchman": "1906–1985",
-"Bombe": "1940–1945",
+"Bombe": "Designed in 1939, in service March 1940 – 1945",
 "Automatic_Computing_Engine": "Design begun in 1945, proposal accepted in March 1946",
 "National_Physical_Laboratory_(United_Kingdom)": "1900",
 "Mencius": "4th century BCE",
@@ -25059,7 +25059,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Arrowhead": "Possible use in France by c. 54,000 years ago",
 "Auxiliary_cruiser": "In use by 1898",
 "Benben": "Attested under Pepi II, c. 2278 – 2184 BCE",
-"Block_statue": "From c. 1985 BCE into Roman times"
+"Block_statue": "From c. 1985 BCE into Roman times",
+"Bombard": "Large siege guns in Europe by 1412"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
