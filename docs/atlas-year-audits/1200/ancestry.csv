@@ -1,0 +1,8 @@
+pr,title,head,merge,merged_utc,contains_head,on_main,files,installed,history_blob
+1230,Audit the Atlas in 1800 CE and correct the 1801 Union,61d8ad84ce716b521857c8699299172f047d3240,008d9bb9c99d8608b0fcbfc179351a5aa92b3e62,2026-12-25T07:21:10Z,True,True,53,True,82349bb10d778cd3fdca614f68a4d252911e0c22
+1231,Audit the 1700 Atlas baseline and correct Narva and Baltic place names,8d8488a3d1213611cc72f7481a7bf33430e9c143,716a53aaaca0c115dfa42bacef58d041ab38ce4b,2026-12-25T14:07:44Z,True,True,23,False,82349bb10d778cd3fdca614f68a4d252911e0c22
+1233,Complete the 1700 Atlas audit and restore missing states and dependencies,d1501bf6f00fab3bd151f6565c6d753e520bc3cf,fcb641efb966f6fecfc91a35116b48eeb6ef2901,2026-12-25T21:08:51Z,True,True,59,True,c902c34eba06d23ebb248928b7d72f0d1287055c
+1255,Audit the Atlas for 1600 CE and expand coverage to 94 states and groups,5717f52578afbfd80ffecea34fbe904c61da3758,c5a7ffa237890575f5bbeda087f370b2f6646797,2026-12-27T18:42:59Z,True,True,93,True,14eb6cd420905bed909a950270d74afe96f273ef
+1256,Audit the 1500 Atlas baseline and document proposed coverage changes,8cdf254c19a8776d1923e8e2deb34642d365bc25,ccc086b84c01ba1208c3fe56a3675ed9e4eb40f2,2026-12-27T23:28:25Z,True,True,3,False,14eb6cd420905bed909a950270d74afe96f273ef
+1263,"Add Daily study scene controls and update profile artwork, quotes and cards",37e077dbf7c17889fbbee149ab66b9360b7f0899,030c145ae3b80c609e2559c54f59d0d061720fcd,2026-12-28T10:57:24Z,True,True,139,True,1d59f62f5be6703c64d3f6c872b9323d6e629f31
+1266,Audit the Atlas for 1300 CE and add 31 selectable states,077e61a53bf4148ffd24c7c9b6a5f4ccfe8db439,c9ff708301700e4d3d24aba0676f082703d48498,2026-12-28T18:51:49Z,True,True,146,True,bfa2784e94d513c6fa760c22987937111fbe74ab

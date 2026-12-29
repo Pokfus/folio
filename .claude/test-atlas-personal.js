@@ -227,8 +227,9 @@ const YEARS = [-483, 2025];
     if (clear) { await tap(clear[0], clear[1]); const s2 = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })); check("…and the same tap there does nothing: no selection, no popup", s2.id === null && !s2.card, JSON.stringify(s2)); }
     await shot(page, "unlinked-personal");
 
-    // Unlinked selections in Ireland, Japan and Lorraine.
-    for (const [y, duchy, lon, lat] of [[1300, "pol:lordship_of_ireland", -7.033, 53.36], [1600, "pol:japan_west", 135.5, 34.69], [1700, "pol:lorraine", 6.2, 48.69]]) {
+    // Unlinked selections on the Continent, in Ireland and Japan.
+    for (const [y, duchy, lon, lat] of [[1200, "pol:angevin_lands", 1.171, 46.48], [1200, "pol:lordship_of_ireland", -7.033, 53.36],
+      [1300, "pol:lordship_of_ireland", -7.033, 53.36], [1600, "pol:japan_west", 135.5, 34.69], [1700, "pol:lorraine", 6.2, 48.69]]) {
       let point;
       for (const m of ["map", "full"]) {
         await mode(page, m); await year(page, y); await view(page, lon, lat, 0.6); await histOK(); await settle(page);

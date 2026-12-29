@@ -1,0 +1,18 @@
+id,title,first,timeline,locator,places
+wh-451,Sack of Constantinople,event,"{""at"":""1204-04-12""}",,
+wh-484,Saladin,person,"{""from"":""1174"",""to"":""1193""}","[43.6939,34.6017]",
+us-026,Ancestral Puebloan migrations,event,"{""from"":""1200"",""to"":""1300""}","[-108.4887,37.1838]","[""pl:q49693597""]"
+wh-542,Heian period,era,"{""from"":""0794"",""to"":""1185""}","[135.7681,35.0116]","[""city:1159149967""]"
+wh-593,Genghis Khan,person,"{""from"":""1206"",""to"":""1227-08""}","[109.0103,48.762]","[""pl:q1010335""]"
+wh-595,Mongol conquests,event,"{""from"":""1206"",""to"":""1279""}","[102.8478,47.2103]","[""pol:mongol""]"
+ru-082,Vsevolod the Big Nest,person,"{""from"":""1176"",""to"":""1212""}","[40.4058,56.1286]","[""city:1159148121""]"
+ru-092,Genghis Khan,person,"{""from"":""1206"",""to"":""1227-08""}",,"[""pol:mongol""]"
+ru-093,Battle of the Kalka River,battle,"{""at"":""1223-05-31""}","[37.4956,47.2508]",
+cnh-472,Mongol conquest of Western Xia,war,"{""from"":""1205"",""to"":""1227""}","[106.225,38.485]","[""city:1159150889""]"
+cnh-480,Emperor Shizong of Jin,person,"{""from"":""1161-10-27"",""to"":""1189-01-20""}","[116.3975,39.9067]","[""city:1159151595""]"
+cnh-481,Battle of Yehuling,battle,"{""at"":""1211""}",,
+jp-111,Heian period,era,"{""from"":""0794"",""to"":""1185""}",,
+jp-195,Genpei War,war,"{""from"":""1180"",""to"":""1185-04-25""}",,
+jp-196,Battle of Ichi-no-Tani,battle,"{""at"":""1184-03-20""}","[135.1306,34.6503]",
+jp-197,Battle of Yashima,battle,"{""at"":""1185-03-22""}",,
+jp-198,Battle of Dan-no-ura,battle,"{""at"":""1185-04-25""}","[130.9467,33.9469]",

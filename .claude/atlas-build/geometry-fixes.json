@@ -25264,6 +25264,102 @@
     "1294..1304": "c3f72f702b702bff0099f934df867b2bd5260d68e20256f95347cf90bcf28fbe"
    },
    "pins": {}
+  },
+  {
+   "id": "audit-1200-england",
+   "series": "england",
+   "name": "Angevin Empire",
+   "years": [
+    1200,
+    1200
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5200.1. Keep the English mainland component of the Angevin possessions.",
+   "rows": {
+    "1192..1201": "6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5200.1",
+    "point": [
+     -1.5668935953281196,
+     52.95635986328125
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1200-lordship_of_ireland",
+   "series": "lordship_of_ireland",
+   "name": "Angevin Empire",
+   "years": [
+    1200,
+    1200
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5200.2. Keep the Irish component of the Angevin possessions for the lordship.",
+   "rows": {
+    "1192..1201": "6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5200.2",
+    "point": [
+     -7.033003044193631,
+     53.36082649230957
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1200-angevin_lands",
+   "series": "angevin_lands",
+   "name": "Angevin Empire",
+   "years": [
+    1200,
+    1200
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5200.0. Keep the continental fiefs as a group under John.",
+   "rows": {
+    "1192..1201": "6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5200.0",
+    "point": [
+     1.1709674288106395,
+     46.48019981384277
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1200-kingdom_of_norway",
+   "series": "kingdom_of_norway",
+   "name": "Old Kingdom of Norway",
+   "years": [
+    1199,
+    1201
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5167.0. Exclude the northern Scottish mainland from Norway while retaining its island components.",
+   "rows": {
+    "1188..1271": "772fe7b51ea6f15dc9d91796bfc78bd9a1cfdd8668089ae4cde5b08ad0ffad80"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5167.0",
+    "point": [
+     -4.389266178600811,
+     58.25038146972656
+    ],
+    "minInsideM": 10
+   }
   }
  ]
 }

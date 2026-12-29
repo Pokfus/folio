@@ -1,0 +1,5 @@
+key,id,year,installed
+Kingdom of Naples (1300),pol:kingdom_of_naples,1300,"[""pol:kingdom_of_naples"",15.334,40.747,12.856,37.93,18.481,42.948,1300]"
+Electorate of Saxony (1399),pol:electorate_of_saxony,1399,"[""pol:electorate_of_saxony"",12.801,51.832,12.146,51.38,13.643,52.183,1399]"
+Electorate of Saxony,pol:saxony_1800,1791,"[""pol:saxony_1800"",13.011,51.374,10.104,50.246,15.272,52.251,1791]"
+Kingdom of Naples,pol:naples_1800,1800,"[""pol:naples_1800"",15.333,40.747,12.459,36.7,18.485,42.948,1800]"
