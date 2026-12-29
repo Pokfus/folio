@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2414", released: "2026-12-29T10:56Z" };
+window.FOLIO_VERSION = { v: "1.2415", released: "2026-12-29T11:02Z" };
 
 window.CHANGELOG = [
   {
@@ -43,7 +43,7 @@ window.CHANGELOG = [
     t: "Glossary dates, language trees and Atlas markers",
     items: [
       "The <b>Atlas</b> adds finer relief at full zoom, smoother biome colours and optional 2021 satellite land cover, with smaller map caches on phones.",
-      "Korea gains 200 cards from the Imjin War through colonial rule and the independence movement, with 176 new glossary terms and 19 updated entries.",
+      "Korea gains 300 cards from the Imjin War to the Korean War and North Korea, with 266 new glossary terms and 29 updated entries.",
       "Gregor Mendel and Syngman Rhee join the portraits in <b>Who is this?</b>.",
       "The <b>daily quote</b> on the home page now appears in English only and changes every 30 seconds.",
       "In <b>Atlas windows</b>, location dots and squares are now red on every card and in the glossary.",
@@ -55,6 +55,9 @@ window.CHANGELOG = [
       "The <b>How far?</b> results now show green ticks, red crosses and a daily chest button as wide as Back to Home.",
       "Added 200 cards and 195 glossary entries to <b>Astronomy</b>.",
       "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
+      "The <b>Psychology</b> collection gains 100 cards, 96 new glossary entries and four updated entries.",
+      "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
+      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",,
       "The <b>4 Vesta</b> card now shows a mosaic from Dawn and links to the asteroid’s article. The Roman card still covers the goddess.",
       "Revised 35 <b>Glossary</b> entries with 20 clearer dates and periods, new sources, illustrations and photo credits.",
       "Sorting the <b>Glossary</b> by date now puts entries dated to a single century in chronological order.",

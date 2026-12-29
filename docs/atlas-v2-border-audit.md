@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**593 seats** (129 capital statements, 464 card-place years) over the card-linked polities; **124 (polity, seat, step) rows fail**, which is **52 entries over 44 polities** once steps are merged into year intervals.
+**693 seats** (129 capital statements, 564 card-place years) over the card-linked polities; **127 (polity, seat, step) rows fail**, which is **53 entries over 45 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 51 | 120 |
+| source | 52 | 123 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -129,6 +129,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | safavid | Safavid Empire (card, wh-695) | 1736 CE | 758.4 | 758.4 | source | the raw row leaves it 758.4 km outside |
 | sasanian | Sasanian Empire (card, rm-553) | 224 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
 | seleucid | Antioch (capital, gr-769) | 240 BCE–220 BCE | 25.2 | 25.2 | source | the raw row leaves it 25.2 km outside; the point lies in ptolemaic |
+| sena_dynasty | Odantapuri (card, in-811) | 1200 CE | 148.4 | 148.4 | source | the raw row leaves it 148.4 km outside |
 | song_state | Song (card, cnh-157) | 639 BCE, 547 BCE, 287 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
 | spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
@@ -768,6 +769,22 @@ Add the complete Menorca polygon to the three components of Majorca. The other f
 ### 8.63 Byzantium (5935.0, 1300)
 
 Add the complete Chios polygon to Byzantium before the Zaccaria acquisition. The six other Genoese parts lie outside the box. Genoa excludes this part under §8.61. The checked donor measures 1,348.46 km².
+
+### 8.64 England (5200.1, 1200)
+
+Keep only the British component of the Angevin row (148,823.04 km²). London is inside, Dublin and Rouen outside. No extra division of the March is drawn. The checked interior point is (-1.5668936, 52.9563599). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.65 Lordship of Ireland (5200.2, 1200)
+
+Keep the separate Irish polygon (30,998.86 km²) for the lordship. It includes Dublin. It cannot resolve the limits of local government, and neither the later 1300 outline nor the Pale supplies land. The checked interior point is (-7.0330030, 53.3608265). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.66 Angevin lands (5200.0, 1200)
+
+Keep the whole continental polygon (243,319.44 km²), including Rouen and Bordeaux. John’s French fiefs get a descriptive selection. These three mutually exclusive selectors exhaust the source once. The checked interior point is (1.1709674, 46.4801998). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.67 Kingdom of Norway (5167.0, 1199–1201)
+
+Exclude the northern Scottish mainland polygon (9,979.36 km²). Retain the distinct islands, including Orkney and Shetland. The exclusion does not assign that land to Scotland. The checked interior point is (-4.3892662, 58.2503815). The row hash is `772fe7b51ea6f15dc9d91796bfc78bd9a1cfdd8668089ae4cde5b08ad0ffad80`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
 
 ## 9. Islands with no owner (2026-12-06)
 

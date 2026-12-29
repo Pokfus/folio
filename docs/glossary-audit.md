@@ -1,6 +1,15 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2414 · ongoing.** 17,202 terms, 462 complete, 589 in research, 194 blocked, 15,957 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2415 · ongoing.** 17,388 terms, 462 complete, 589 in research, 194 blocked, 16,143 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+
+Psychology cards `ps-501`–`ps-600` each have one unambiguous glossary match. The 96 new entries enter the screening queue. Hypnosis, deductive reasoning, inductive reasoning and the sunk cost fallacy keep their shared entries with revised definitions and sources. The separate entry for a sunk cost still serves `ec-028`.
+
+Ten headings date a study, a publication or the introduction of a model or term. The other entries describe concepts, recurring processes or developmental patterns without a single defining date. The image review found suitable illustrations for 31 cards and their entries. The remaining 69 cards still need pictures after a second search. The 60 outstanding reassessments below concern other cards.
+
+Korea cards `ko-701`–`ko-800` add 90 terms to the screening queue and update ten existing entries. Each answer has one match. *Manchurian guerrilla faction* and *partisan faction* share one entry. The heading for the 38th parallel dates its use as an occupation boundary. The heading for on-the-spot guidance dates the visit to Chongsan-ri.
+
+The image review found suitable illustrations for 16 of these Korea cards. The other 84 remain open for illustration after a second search. The 715 outstanding reassessments concern earlier cards.
 
 Astronomy cards `astro-301`–`astro-400` add 100 terms to the screening queue. Each answer has one match. The headings stay undated because they cover measurements, processes, classes of stars and long-lived astronomical objects. *Nova* describes a kind of eruption. *Interstellar extinction* and *extinction* in psychology have separate entries. The 719 outstanding reassessments are unchanged.
 
@@ -23,6 +32,8 @@ Each of the 100 Biology cards from bio-201 to bio-300 has one unambiguous answer
 The image search found verified illustrations for bio-202–203, 208–209, 216, 224, 227, 250–254, 271, 273, 276–278, 283, 289 and 296. The remaining 80 cards in bio-201–300 still need suitable pictures after a second search. The 60 outstanding reviews below are outside this batch.
 
 The eight new terms for wh-206 and wh-466 entered the screening queue. Barada has no heading date because the entry describes the river and its irrigation channels across several periods. Samarkand uses the city in the Atlas registry. The paired card checks for Papyrus and Terracotta Army were refreshed without closing either investigation.
+
+**Atlas 1200, 28 December.** Reviewed the [six window changes and five paired cards](atlas-year-audits/1200/installed/glossary.csv). Chaulukya, Jurchen Jin, Paramara, Sena and Western Xia gain windows. Hoysala now shows 1199. The cards on jiaozi, the Qingming scroll, huizi, Guan ware and Jiaochao each add a reference to the Jurchen Jin. Only their card digests changed in the reviews. The reassessment branch preserves the later individual reviews. Guan ware remains in research.
 
 ## Resume here
 
@@ -831,3 +842,5 @@ Validated 17,102 terms and 14,182 cards after integration through `22d709a91`. T
 **1.2414 · 462 complete, 589 in research, 194 blocked.** Restored Chinese gold yuan, Chintz, Chitin and Chlamys. The mainland currency ran from 19 August 1948 to the silver yuan measure of 2 July 1949. Rice still had a ceiling on 1 November. Recorded the Mughal reference around 1590 without claiming an invention date. The cloak gets a period rather than the date of the vase. Corrected the beetle evidence and removed links to vertebrate bones on both surfaces. Rechecked cnh-622, in-899 and bio-054. Verified the entries in desktop and phone readers in both themes with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 182 approvals restored, 715 reassessments open including 126 blocked.
 
 Both reader sweeps opened 1,245 entries with 613 headings and 8,395 markers each, with no mismatches. Images 50/50, glossary page 53/53, sources 77/77 and places 154/154. Only the three intended cards changed. Of 651 references across the 159 additional approvals, all are open. Run 52504358188 failed the date check after #1281. The same 59 new uncited rows on Astronomy cards occur on both branches. Replayed the unchanged check on the three revision snapshots. Main rose from 1,557 to 1,616, this draft from 1,550 to 1,609, against a ceiling of 1,553. The object changes do not add an uncited date. Units 50/52 with Zakros and seven unrecognised brackets.
+
+**1.2415 · 17,388 terms and 14,482 cards.** Integrated Korea #1282, Psychology #1283 and Atlas #1267 through `8da03d96b`. Inspected 186 additions, 14 existing matches, six Atlas windows and five Jurchen Jin associations. Confirmed the reference on each of the five revised cards and retained the draft’s text, pictures, sources and review histories. Only their card digests changed in the reviews. Guan ware still awaits individual reassessment. Regenerated the indexes and verified the report against the migration output. All previous assignments and statuses match, with no register drift. The 123 additional date rows without citations belong to the incoming Korea and Psychology cards on both branches. The unmodified date check finds 1,732 here and 1,739 on main.

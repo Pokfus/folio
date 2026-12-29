@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-29T02:39:30.949Z",
+ "generated": "2026-12-29T10:58:00.155Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 697,
  "sources": [
@@ -476,6 +476,12 @@ window.ATLAS_CREDITS = {
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "angevin_lands",
+       "date": "2026-12-28",
+       "what": "Atlas 1200, Cliopatria 5200.0. Keep the continental fiefs as a group under John.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "byzantium",
        "date": "2026-12-28",
        "what": "Transfer Chios, the complete part 5935.0, in 1300.",
@@ -548,6 +554,12 @@ window.ATLAS_CREDITS = {
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
+       "series": "england",
+       "date": "2026-12-28",
+       "what": "Atlas 1200, Cliopatria 5200.1. Keep the English mainland component of the Angevin possessions.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
        "series": "english_pale",
        "date": "2026-12-28",
        "what": "Only the eastern Irish part represents the English Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
@@ -575,6 +587,12 @@ window.ATLAS_CREDITS = {
        "series": "kingdom_of_majorca",
        "date": "2026-12-28",
        "what": "Transfer Menorca, the complete part 6041.4, in 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "kingdom_of_norway",
+       "date": "2026-12-28",
+       "what": "Atlas 1200, Cliopatria 5167.0. Exclude the northern Scottish mainland from Norway while retaining its island components.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {
@@ -641,6 +659,12 @@ window.ATLAS_CREDITS = {
        "series": "lordship_of_ireland",
        "date": "2026-12-28",
        "what": "Kingdom of England 5990.4 lordship_of_ireland 1300–1300, keep only component. Atlas 1300.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "lordship_of_ireland",
+       "date": "2026-12-28",
+       "what": "Atlas 1200, Cliopatria 5200.2. Keep the Irish component of the Angevin possessions for the lordship.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       },
       {

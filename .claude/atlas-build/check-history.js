@@ -509,7 +509,14 @@ function run() {
     // history quanta and require both reversed segments on the same ring.
     const bohemia = "pol:kingdom_of_bohemia|self|14.3,51.0";
     const bohemiaLine = [[57215, 203879], [57135, 203899], [57000, 203910], [56974, 203921]];
+    // Atlas 1200 A5. A single 14,569 m segment immediately returns along
+    // itself. Both 0.0012° probes are inside Cliopatria 5167.5. This path
+    // also occurs in the older Scandinavian group. Require the exact three
+    // Norwegian epochs and complete path (1200/installed/seam.csv).
+    const norway = "pol:kingdom_of_norway|self|16.9,68.1";
+    const norwayLine = [[66886, 272321], [68224, 272481], [66886, 272321]];
     const KNOWN_ONE_SIDED = {
+      [norway]: "Norway, 1199–1201. Both offsets lie on the mainland beside a retraced arc (1200 audit A5).",
       [bohemia]: "Bohemia, 1300. The open line doubles back inside the northern boundary (1300 audit A6).",
       [horde]: "Golden Horde, 1399–1401. Both offsets land inside the face beside the Lithuanian junction.",
       [peipus]: "Lake Peipus, 1600–01. The Russian and Commonwealth edges separate just north of the shared arc.",
@@ -561,6 +568,8 @@ function run() {
         if (rk === peipus && (y !== 1600 || years[yi + 1] !== 1602 || lineKey(g) !== peipusLine)) rk += "|unexpected";
         if (rk === horde && (y !== 1399 || years[yi + 1] !== 1402 || found.has(rk) ||
           g.length !== hordeSpur.length || !g.every((pt, i) => pt[0] === hordeSpur[i][0] && pt[1] === hordeSpur[i][1]))) rk += "|unexpected";
+        if (rk === norway && (Q !== 0.00025 || y < 1199 || y > 1201 || years[yi + 1] !== y + 1 ||
+          g.length !== norwayLine.length || !g.every((pt, i) => pt[0] === norwayLine[i][0] && pt[1] === norwayLine[i][1]))) rk += "|unexpected";
         if (rk === bohemia) {
           const same = (p, q) => p[0] === q[0] && p[1] === q[1];
           const returns = T.faces[own].rings.some((ring) => {
@@ -577,6 +586,8 @@ function run() {
         let e = found.get(rk); if (!e) found.set(rk, e = { why, arc: a, years: [] }); e.years.push(y);
       }
     }
+    const norwegian = found.get(norway);
+    if (norwegian && norwegian.years.join(",") !== "1199,1200,1201") bad("Norway's return arc is confined to the three annual sets", norwegian.years.join(","));
     const fresh = [...found].filter(([k]) => !KNOWN_ONE_SIDED[k]), stale = Object.keys(KNOWN_ONE_SIDED).filter((k) => !found.has(k));
     fresh.length ? bad("no border edge lacks a face on both sides unless it is a coast or an outer limit (the other side of every one-sided arc is unmapped)", fresh.slice(0, 6).map(([k, e]) => `${k} (arc ${e.arc}, ${e.why}, ${e.years[0]}..${e.years[e.years.length - 1]})`).join("; ")) : ok("no border edge lacks a face on both sides unless it is a coast or an outer limit: the other side of every one-sided arc is unmapped", `${tested} one-sided arcs over ${epochs} alive sets; ${found.size} known source overlap(s) listed`);
     stale.length ? bad("every KNOWN_ONE_SIDED entry still fires (remove the ones the build no longer shows)", stale.join("; ")) : ok("every KNOWN_ONE_SIDED entry still fires");

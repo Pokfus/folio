@@ -45,6 +45,15 @@ check("no two dated names of one entity overlap", overlap === 0);
 const components = multi.filter((e) => !ROWS[e.id]);
 const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
 const expectedDefaults = [
+  // The new components introduce a second donor for these four states.
+  // Pin all of their pre-existing returns as well as the 1200 intervals.
+  ["pol:england", 936, 1017, "England"], ["pol:england", 1046, 1071, "England"],
+  ["pol:england", 1200, 1200, "England"], ["pol:england", 1210, 1652, "England"], ["pol:england", 1662, 1706, "England"],
+  ["pol:kingdom_of_sicily", 1199, 1201, "Kingdom of Sicily"], ["pol:kingdom_of_sicily", 1300, 1300, "Kingdom of Sicily"],
+  ["pol:kingdom_of_sicily", 1399, 1401, "Kingdom of Sicily"],
+  ["pol:lordship_of_ireland", 1200, 1200, "Lordship of Ireland"], ["pol:lordship_of_ireland", 1300, 1300, "Lordship of Ireland"],
+  ["pol:scotland", 1200, 1200, "Kingdom of Scotland"], ["pol:scotland", 1300, 1300, "Kingdom of Scotland"],
+  ["pol:scotland", 1399, 1401, "Kingdom of Scotland"],
   ["pol:pandya", 592, 921, "Pandya dynasty"], ["pol:pandya", 1300, 1300, "Pandya dynasty"],
   ["pol:lan_na", 1300, 1300, "Lan Na"],
   ["pol:lan_na", 1399, 1401, "Lan Na"],
@@ -89,13 +98,41 @@ const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name)
 const in1600 = [1600, 1601], inUnion = [...in1600, 1602, 1603, 1608];
 const seated = (key, name, y) => H.cities.some((c) => c.entity === "pol:" + key && c.name === name && c.from <= y && y <= c.to);
 const visible = (key, y) => H.steps.some(([i, a, z]) => H.entities[i].id === "pol:" + key && a <= y && y <= z);
-// Atlas 1300 and 1400. Check the Julian cut-off independently of the annual display and July name rule.
+// Atlas 1200, 1300 and 1400. Check the Julian cut-off independently of the annual display and July name rule.
 // The Julian day number for 1 January 1970 Gregorian is 2440588.
 const fromJulian = (year, m, d) => {
   const shift = Math.floor((14 - m) / 12), y = year + 4800 - shift;
   const jdn = d + Math.floor((153 * (m + 12 * shift - 3) + 2) / 5) + 365 * y + Math.floor(y / 4) - 32083;
   return new Date((jdn - 2440588) * 86400000).toISOString().slice(0, 10);
 };
+check("1200 is a leap year in both calendars and Julian Christmas is outside the snapshot",
+  [[1199, 12, 24, "1199-12-31"], [1199, 12, 25, "1200-01-01"], [1200, 2, 28, "1200-03-06"],
+    [1200, 2, 29, "1200-03-07"], [1200, 3, 1, "1200-03-08"], [1200, 12, 23, "1200-12-30"],
+    [1200, 12, 24, "1200-12-31"], [1200, 12, 25, "1201-01-01"], [1200, 12, 31, "1201-01-07"]]
+    .every(([y, m, d, iso]) => fromJulian(y, m, d) === iso));
+const audit1200 = [1199, 1200, 1201];
+check("1200 distinguishes John’s kingdom, his Irish lordship and his French fiefs",
+  holds(1200, -0.12574, 51.50853, "england") && holds(1200, -6.24889, 53.33306, "lordship_of_ireland") &&
+  holds(1200, 1.09932, 49.44313, "angevin_lands") && holds(1200, -3.19648, 55.95206, "scotland") &&
+  [1199, 1201].every((y) => !visible("angevin_lands", y) && !visible("lordship_of_ireland", y)));
+check("1200 keeps the kingdom at Acre distinct from Jerusalem itself and uses one Sicily",
+  holds(1200, 35.07647, 32.92814, "kingdom_of_jerusalem") && holds(1200, 35.22556, 31.77889, "ayyubid_realms") &&
+  holds(1200, 13.3636, 38.1166, "kingdom_of_sicily") && holds(1200, 14.26811, 40.85216, "kingdom_of_sicily") &&
+  !seated("kingdom_of_jerusalem", "Jerusalem", 1200) && !visible("kingdom_of_naples", 1200));
+check("the borrowed steps start in 1200 and leave Mosul outside the Ayyubid approximation",
+  !visible("ayyubid_realms", 1199) && !visible("ayyubid_realms", 1202) &&
+  [1200, 1201].every((y) => holds(y, 36.29128, 33.5102, "ayyubid_realms") &&
+    holds(y, -1.98556, 43.32139, "kingdom_of_castile") && !holds(y, 43.11889, 36.335, "ayyubid_realms")) &&
+  visible("seljuk", 1193) && [1194, 1198, ...audit1200].every((y) => !visible("seljuk", y)));
+check("1200 eastern states, visible neutral series and retained gaps",
+  holds(1200, 77.23149, 28.65195, "ghurid_realms") && holds(1200, 81.00274, 7.93965, "kingdom_of_polonnaruwa") &&
+  holds(1200, 112.01667, -7.81667, "kediri_kingdom") && byId.get("pol:kingdom_of_cyprus").unlinked &&
+  audit1200.every((y) => holds(y, 116.39723, 39.9075, "jurchen_jin") && visible("takrur", y) && seated("kamakura", "Kamakura", y)) &&
+  [1198, 1202].every((y) => !visible("takrur", y)) && ["yuan", "malacca", "majapahit", "mongol_empire"].every((key) => !visible(key, 1200)));
+check("the five dated city labels respect their own boundaries",
+  [["city:1159151595", "Zhongdu"], ["city:1159151387", "Lin’an"], ["city:1159151251", "Thăng Long"], ["city:1159146377", "Trebizond"]]
+    .every(([id, n]) => [1198, ...audit1200, 1202].every((y) => (nameIn(id, y, "") === n) === audit1200.includes(y))) &&
+  [1255, 1256, 1263, 1264].every((y) => (nameIn("pl:q471765", y, "") === "Kaiping") === (1256 <= y && y <= 1263)));
 check("the Homs dates use seven days before the Julian leap day of 1300",
   fromJulian(1299, 12, 22) === "1299-12-29" && fromJulian(1299, 12, 23) === "1299-12-30" &&
   [[2, 28, "1300-03-07"], [2, 29, "1300-03-08"], [3, 1, "1300-03-09"], [12, 22, "1300-12-30"],
