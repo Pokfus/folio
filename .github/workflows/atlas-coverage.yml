@@ -1,0 +1,47 @@
+name: Build Atlas coverage
+on:
+  push:
+    branches: [codex/atlas-coverage-build]
+    paths:
+      - .claude/atlas-build/build-atlas-coverage.py
+      - .github/workflows/atlas-coverage.yml
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-coverage-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [dem, esa]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.claude/atlas-build/build-atlas-coverage.py
+            /atlas/data/relief-detail/detail.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install offline map tools
+        run: python -m pip install --only-binary=:all: --no-cache-dir numpy==2.3.5 Pillow==13.0.0 scipy==1.17.0 rasterio==1.5.2 requests
+      - name: Build and verify the source inventory and tiles
+        run: python -u .claude/atlas-build/build-atlas-coverage.py ${{ matrix.source }} "$RUNNER_TEMP/atlas"
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          GDAL_NUM_THREADS: "1"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-${{ matrix.source }}-${{ github.sha }}
+          path: ${{ runner.temp }}/atlas/out/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
