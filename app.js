@@ -32952,7 +32952,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       cap + "</figure>";
   }
   const DQ_FADE = 170, DQ_DOUBLE_TAP = 300;
-  const DQ_PERIOD = 20000;              // milliseconds for both the timer and the countdown dash
+  const DQ_PERIOD = 30000;              // milliseconds for both the timer and the countdown dash
   let _dqTimer = null;    // the one auto-advance timer
   function wireDailyQuote(root) {
     const fig = root.querySelector(".daily-quote");
