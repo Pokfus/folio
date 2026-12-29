@@ -205,6 +205,9 @@ const isInitial = (w) => w.length === 1;
    says): all three must match, so it can never quietly excuse a different fault on
    the same paper.  Add one only after reading the article's own byline. */
 const CROSSREF_WRONG = [
+  // The article byline and author metadata at https://pmc.ncbi.nlm.nih.gov/articles/PMC4033271/
+  // spell Johannes Müller with ü. Crossref misdecodes its two UTF-8 bytes (bio-375, 376 and 399).
+  ["10.3389/fgene.2014.00138", "Johannes Müller", "Johannes M\u00c3\u00bcller"],
   // This IAU Transactions commission report is in French, and its byline "M. F. Schlesinger" is
   // "Monsieur F. Schlesinger" (the co-authors are "MM." Bosler and the rest): Crossref deposited the
   // honorific as an initial. Read Nov 2026 for astro-065.

@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T03:09Z",
+ "generated": "2026-12-29T04:27Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10844,
-  "redirect-broader": 980,
-  "redirect-variant": 564,
-  "section-redirect": 220,
-  "none": 1321,
+  "ok": 10912,
+  "redirect-broader": 992,
+  "redirect-variant": 569,
+  "section-redirect": 223,
+  "none": 1332,
   "disambig-resolved": 111,
-  "disambiguation": 115,
+  "disambiguation": 116,
   "list-page": 5,
   "undefined": 2,
   "search-match": 10,
@@ -110604,6 +110604,806 @@
    "answer": "Gwangju Student Independence Movement",
    "title": "Gwangju Student Independence Movement",
    "url": "https://en.wikipedia.org/wiki/Gwangju_Student_Independence_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-301": {
+   "answer": "gene expression",
+   "title": "Gene expression",
+   "url": "https://en.wikipedia.org/wiki/Gene_expression",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-302": {
+   "answer": "prokaryotic gene regulation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prokaryote",
+    "Regulation of gene expression",
+    "Gene",
+    "Reporter gene",
+    "Operon"
+   ]
+  },
+  "bio-304": {
+   "answer": "eukaryotic gene regulation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gene",
+    "Regulation of gene expression",
+    "Reporter gene",
+    "Cell (biology)",
+    "Epigenetics"
+   ]
+  },
+  "bio-305": {
+   "answer": "transcription factors",
+   "title": "Transcription factor",
+   "url": "https://en.wikipedia.org/wiki/Transcription_factor",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Transcription factors"
+  },
+  "bio-303": {
+   "answer": "lac operon",
+   "title": "Lac operon",
+   "url": "https://en.wikipedia.org/wiki/Lac_operon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-306": {
+   "answer": "enhancers and silencers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Silencer (genetics)",
+    "Cis-regulatory element",
+    "Enhancer (genetics)",
+    "Transcription (biology)",
+    "Exonic splicing enhancer"
+   ]
+  },
+  "bio-307": {
+   "answer": "epigenetics",
+   "title": "Epigenetics",
+   "url": "https://en.wikipedia.org/wiki/Epigenetics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-308": {
+   "answer": "DNA methylation",
+   "title": "DNA methylation",
+   "url": "https://en.wikipedia.org/wiki/DNA_methylation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-309": {
+   "answer": "histone modification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Histone modification",
+   "target": "Histone#Histone modification"
+  },
+  "bio-310": {
+   "answer": "RNA interference",
+   "title": "RNA interference",
+   "url": "https://en.wikipedia.org/wiki/RNA_interference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-311": {
+   "answer": "homeotic genes",
+   "title": "Homeotic gene",
+   "url": "https://en.wikipedia.org/wiki/Homeotic_gene",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Homeotic genes"
+  },
+  "bio-312": {
+   "answer": "Hox genes",
+   "title": "Hox gene",
+   "url": "https://en.wikipedia.org/wiki/Hox_gene",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Hox genes"
+  },
+  "bio-313": {
+   "answer": "genomics",
+   "title": "Genomics",
+   "url": "https://en.wikipedia.org/wiki/Genomics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-314": {
+   "answer": "Human Genome Project",
+   "title": "Human Genome Project",
+   "url": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-315": {
+   "answer": "DNA sequencing",
+   "title": "DNA sequencing",
+   "url": "https://en.wikipedia.org/wiki/DNA_sequencing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-316": {
+   "answer": "polymerase chain reaction",
+   "title": "Polymerase chain reaction",
+   "url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-317": {
+   "answer": "gel electrophoresis",
+   "title": "Gel electrophoresis",
+   "url": "https://en.wikipedia.org/wiki/Gel_electrophoresis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-318": {
+   "answer": "DNA profiling",
+   "title": "DNA profiling",
+   "url": "https://en.wikipedia.org/wiki/DNA_profiling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-319": {
+   "answer": "restriction enzymes",
+   "title": "Restriction enzyme",
+   "url": "https://en.wikipedia.org/wiki/Restriction_enzyme",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Restriction enzymes"
+  },
+  "bio-320": {
+   "answer": "recombinant DNA",
+   "title": "Recombinant DNA",
+   "url": "https://en.wikipedia.org/wiki/Recombinant_DNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-321": {
+   "answer": "plasmid vector",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Plasmid vector",
+   "target": "Plasmid#Vectors"
+  },
+  "bio-322": {
+   "answer": "genetic engineering",
+   "title": "Genetic engineering",
+   "url": "https://en.wikipedia.org/wiki/Genetic_engineering",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-323": {
+   "answer": "genetically modified organism",
+   "title": "Genetically modified organism",
+   "url": "https://en.wikipedia.org/wiki/Genetically_modified_organism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-324": {
+   "answer": "gene therapy",
+   "title": "Gene therapy",
+   "url": "https://en.wikipedia.org/wiki/Gene_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-325": {
+   "answer": "CRISPR genome editing",
+   "title": "CRISPR gene editing",
+   "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "CRISPR genome editing"
+  },
+  "bio-326": {
+   "answer": "cloning",
+   "title": "Cloning",
+   "url": "https://en.wikipedia.org/wiki/Cloning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-327": {
+   "answer": "bioinformatics",
+   "title": "Bioinformatics",
+   "url": "https://en.wikipedia.org/wiki/Bioinformatics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-328": {
+   "answer": "proteomics",
+   "title": "Proteomics",
+   "url": "https://en.wikipedia.org/wiki/Proteomics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-329": {
+   "answer": "personalised medicine",
+   "title": "Personalized medicine",
+   "url": "https://en.wikipedia.org/wiki/Personalized_medicine",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Personalised medicine"
+  },
+  "bio-330": {
+   "answer": "genetic ethics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Evolutionary ethics",
+    "Synthetic biology",
+    "Genetic variation",
+    "Evolutionary biology",
+    "Polymorphism (biology)"
+   ]
+  },
+  "bio-331": {
+   "answer": "evolution",
+   "title": "Evolution",
+   "url": "https://en.wikipedia.org/wiki/Evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-332": {
+   "answer": "natural selection",
+   "title": "Natural selection",
+   "url": "https://en.wikipedia.org/wiki/Natural_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-333": {
+   "answer": "biological variation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Biological variation",
+   "suggestions": []
+  },
+  "bio-334": {
+   "answer": "struggle for existence",
+   "title": "Struggle for existence",
+   "url": "https://en.wikipedia.org/wiki/Struggle_for_existence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-335": {
+   "answer": "evolutionary adaptation",
+   "title": "Adaptation",
+   "url": "https://en.wikipedia.org/wiki/Adaptation",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Evolutionary adaptation"
+  },
+  "bio-336": {
+   "answer": "evolutionary fitness",
+   "title": "Fitness (biology)",
+   "url": "https://en.wikipedia.org/wiki/Fitness_(biology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Evolutionary fitness"
+  },
+  "bio-337": {
+   "answer": "directional selection",
+   "title": "Directional selection",
+   "url": "https://en.wikipedia.org/wiki/Directional_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-338": {
+   "answer": "stabilising selection",
+   "title": "Stabilizing selection",
+   "url": "https://en.wikipedia.org/wiki/Stabilizing_selection",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Stabilising selection"
+  },
+  "bio-339": {
+   "answer": "disruptive selection",
+   "title": "Disruptive selection",
+   "url": "https://en.wikipedia.org/wiki/Disruptive_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-340": {
+   "answer": "sexual selection",
+   "title": "Sexual selection",
+   "url": "https://en.wikipedia.org/wiki/Sexual_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-341": {
+   "answer": "artificial selection",
+   "title": "Selective breeding",
+   "url": "https://en.wikipedia.org/wiki/Selective_breeding",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Artificial selection"
+  },
+  "bio-342": {
+   "answer": "fossil record",
+   "title": "Fossil",
+   "url": "https://en.wikipedia.org/wiki/Fossil",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Fossil record"
+  },
+  "bio-343": {
+   "answer": "transitional fossil",
+   "title": "Transitional fossil",
+   "url": "https://en.wikipedia.org/wiki/Transitional_fossil",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-344": {
+   "answer": "comparative anatomy",
+   "title": "Comparative anatomy",
+   "url": "https://en.wikipedia.org/wiki/Comparative_anatomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-345": {
+   "answer": "homologous structures",
+   "title": "Homology (biology)",
+   "url": "https://en.wikipedia.org/wiki/Homology_(biology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Homologous structures"
+  },
+  "bio-346": {
+   "answer": "analogous structures",
+   "title": "Convergent evolution",
+   "url": "https://en.wikipedia.org/wiki/Convergent_evolution",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Analogous structures"
+  },
+  "bio-347": {
+   "answer": "vestigial structures",
+   "title": "Vestigiality",
+   "url": "https://en.wikipedia.org/wiki/Vestigiality",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Vestigial structures"
+  },
+  "bio-348": {
+   "answer": "comparative embryology",
+   "title": "Comparative embryology",
+   "url": "https://en.wikipedia.org/wiki/Comparative_embryology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-349": {
+   "answer": "molecular evidence for evolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of molecular evolution",
+    "Molecular evolution",
+    "Evolution",
+    "Molecular clock",
+    "Biology"
+   ]
+  },
+  "bio-350": {
+   "answer": "biogeography",
+   "title": "Biogeography",
+   "url": "https://en.wikipedia.org/wiki/Biogeography",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-351": {
+   "answer": "antibiotic resistance",
+   "title": "Antimicrobial resistance",
+   "url": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Antibiotic resistance"
+  },
+  "bio-352": {
+   "answer": "industrial melanism",
+   "title": "Industrial melanism",
+   "url": "https://en.wikipedia.org/wiki/Industrial_melanism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-353": {
+   "answer": "Darwin’s finches",
+   "title": "Darwin's finches",
+   "url": "https://en.wikipedia.org/wiki/Darwin's_finches",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-354": {
+   "answer": "convergent evolution",
+   "title": "Convergent evolution",
+   "url": "https://en.wikipedia.org/wiki/Convergent_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-355": {
+   "answer": "coevolution",
+   "title": "Coevolution",
+   "url": "https://en.wikipedia.org/wiki/Coevolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-356": {
+   "answer": "mimicry",
+   "title": "Mimicry",
+   "url": "https://en.wikipedia.org/wiki/Mimicry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-357": {
+   "answer": "camouflage",
+   "title": "Camouflage",
+   "url": "https://en.wikipedia.org/wiki/Camouflage",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-358": {
+   "answer": "evolutionary arms race",
+   "title": "Evolutionary arms race",
+   "url": "https://en.wikipedia.org/wiki/Evolutionary_arms_race",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-359": {
+   "answer": "teleological thinking in evolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Teleology in biology",
+    "Teleological argument",
+    "Teleology",
+    "Life",
+    "Evolution"
+   ]
+  },
+  "bio-360": {
+   "answer": "constraints on natural selection",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Natural selection",
+    "Adaptationism",
+    "Sexual selection in flowering plants",
+    "Spandrel (biology)",
+    "Adaptation"
+   ]
+  },
+  "bio-361": {
+   "answer": "fixity of species",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Fixity of species",
+   "target": "History of evolutionary thought#Pre-evolutionary thought"
+  },
+  "bio-362": {
+   "answer": "Carl Linnaeus",
+   "title": "Carl Linnaeus",
+   "url": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-363": {
+   "answer": "Georges Cuvier",
+   "title": "Georges Cuvier",
+   "url": "https://en.wikipedia.org/wiki/Georges_Cuvier",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-364": {
+   "answer": "Jean-Baptiste Lamarck",
+   "title": "Jean-Baptiste Lamarck",
+   "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Lamarck",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-365": {
+   "answer": "Charles Lyell",
+   "title": "Charles Lyell",
+   "url": "https://en.wikipedia.org/wiki/Charles_Lyell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-366": {
+   "answer": "Charles Darwin",
+   "title": "Charles Darwin",
+   "url": "https://en.wikipedia.org/wiki/Charles_Darwin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-367": {
+   "answer": "second voyage of HMS Beagle",
+   "title": "Second voyage of HMS Beagle",
+   "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-368": {
+   "answer": "Alfred Russel Wallace",
+   "title": "Alfred Russel Wallace",
+   "url": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-369": {
+   "answer": "On the Origin of Species",
+   "title": "On the Origin of Species",
+   "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-370": {
+   "answer": "reception of Darwinism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Neural Darwinism",
+    "History of evolutionary thought",
+    "Taxonomy (biology)",
+    "On the Origin of Species",
+    "The eclipse of Darwinism"
+   ]
+  },
+  "bio-371": {
+   "answer": "blending inheritance",
+   "title": "Blending inheritance",
+   "url": "https://en.wikipedia.org/wiki/Blending_inheritance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-372": {
+   "answer": "eclipse of Darwinism",
+   "title": "The eclipse of Darwinism",
+   "url": "https://en.wikipedia.org/wiki/The_eclipse_of_Darwinism",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Eclipse of Darwinism"
+  },
+  "bio-373": {
+   "answer": "modern synthesis",
+   "title": "Modern synthesis",
+   "url": "https://en.wikipedia.org/wiki/Modern_synthesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-374": {
+   "answer": "Theodosius Dobzhansky",
+   "title": "Theodosius Dobzhansky",
+   "url": "https://en.wikipedia.org/wiki/Theodosius_Dobzhansky",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-375": {
+   "answer": "molecular evolution",
+   "title": "Molecular evolution",
+   "url": "https://en.wikipedia.org/wiki/Molecular_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-376": {
+   "answer": "neutral theory of molecular evolution",
+   "title": "Neutral theory of molecular evolution",
+   "url": "https://en.wikipedia.org/wiki/Neutral_theory_of_molecular_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-377": {
+   "answer": "punctuated equilibrium",
+   "title": "Punctuated equilibrium",
+   "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-378": {
+   "answer": "evolutionary developmental biology",
+   "title": "Evolutionary developmental biology",
+   "url": "https://en.wikipedia.org/wiki/Evolutionary_developmental_biology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-379": {
+   "answer": "extended evolutionary synthesis",
+   "title": "Extended evolutionary synthesis",
+   "url": "https://en.wikipedia.org/wiki/Extended_evolutionary_synthesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-380": {
+   "answer": "creationism",
+   "title": "Creationism",
+   "url": "https://en.wikipedia.org/wiki/Creationism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-382": {
+   "answer": "gene pool",
+   "title": "Gene pool",
+   "url": "https://en.wikipedia.org/wiki/Gene_pool",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-383": {
+   "answer": "allele frequency",
+   "title": "Allele frequency",
+   "url": "https://en.wikipedia.org/wiki/Allele_frequency",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-384": {
+   "answer": "Hardy–Weinberg principle",
+   "title": "Hardy–Weinberg principle",
+   "url": "https://en.wikipedia.org/wiki/Hardy%E2%80%93Weinberg_principle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-385": {
+   "answer": "Hardy–Weinberg equation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hardy–Weinberg principle",
+    "Genotype frequency",
+    "List of equations",
+    "Index of evolutionary biology articles",
+    "F-statistics"
+   ]
+  },
+  "bio-381": {
+   "answer": "population genetics",
+   "title": "Population genetics",
+   "url": "https://en.wikipedia.org/wiki/Population_genetics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-386": {
+   "answer": "departures from Hardy–Weinberg equilibrium",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genetic equilibrium",
+    "Panmixia",
+    "Linkage disequilibrium"
+   ]
+  },
+  "bio-387": {
+   "answer": "genetic drift",
+   "title": "Genetic drift",
+   "url": "https://en.wikipedia.org/wiki/Genetic_drift",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-388": {
+   "answer": "founder effect",
+   "title": "Founder effect",
+   "url": "https://en.wikipedia.org/wiki/Founder_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-389": {
+   "answer": "bottleneck effect",
+   "title": "Population bottleneck",
+   "url": "https://en.wikipedia.org/wiki/Population_bottleneck",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Bottleneck effect"
+  },
+  "bio-390": {
+   "answer": "gene flow",
+   "title": "Gene flow",
+   "url": "https://en.wikipedia.org/wiki/Gene_flow",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-391": {
+   "answer": "mutational variation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genetic variation",
+    "Mutation",
+    "Polymorphism (biology)",
+    "Mutationism",
+    "Neutral mutation"
+   ]
+  },
+  "bio-392": {
+   "answer": "selection coefficient",
+   "title": "Selection coefficient",
+   "url": "https://en.wikipedia.org/wiki/Selection_coefficient",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-393": {
+   "answer": "heterozygote advantage",
+   "title": "Heterozygote advantage",
+   "url": "https://en.wikipedia.org/wiki/Heterozygote_advantage",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-394": {
+   "answer": "balancing selection",
+   "title": "Balancing selection",
+   "url": "https://en.wikipedia.org/wiki/Balancing_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-395": {
+   "answer": "frequency-dependent selection",
+   "title": "Frequency-dependent selection",
+   "url": "https://en.wikipedia.org/wiki/Frequency-dependent_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-396": {
+   "answer": "sickle cell trait",
+   "title": "Sickle cell trait",
+   "url": "https://en.wikipedia.org/wiki/Sickle_cell_trait",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-397": {
+   "answer": "inbreeding",
+   "title": "Inbreeding",
+   "url": "https://en.wikipedia.org/wiki/Inbreeding",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-398": {
+   "answer": "effective population size",
+   "title": "Effective population size",
+   "url": "https://en.wikipedia.org/wiki/Effective_population_size",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-399": {
+   "answer": "molecular clock",
+   "title": "Molecular clock",
+   "url": "https://en.wikipedia.org/wiki/Molecular_clock",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-400": {
+   "answer": "kin selection",
+   "title": "Kin selection",
+   "url": "https://en.wikipedia.org/wiki/Kin_selection",
    "via": "glossary",
    "status": "ok"
   }
