@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2418 · ongoing.** 17,558 terms, 465 complete, 586 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2428 · ongoing.** 17,658 terms, 465 complete, 586 in research, 194 blocked, 16,413 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Korea cards `ko-901`–`ko-1000` add 100 terms to the screening queue. Each answer has one unambiguous match. The name *gut ritual* keeps the ceremony separate from the anatomical sense of *gut*. The 34 dated headings identify periods, works or historical milestones. The other 66 cover practices, objects and concepts without a single defining date.
+
+All 100 cards now share an illustration with their matching glossary entries. The 81 additions include pages from early books, museum exhibits and photographs of ceremonies and daily life. There are 37 cards without a dedicated reference article. The Seoul Capital Area (`ko-995`) still needs a verified regional outline.
 
 Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
 

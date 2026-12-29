@@ -1,8 +1,7 @@
 # Korea — a 1000-card running order
 
-The plan for `korea`, a new collection: every card's number, topic and deck, fixed in advance so the
-collection can be grown one card at a time over many sessions without anyone having to remember what
-was intended.
+All 1,000 planned cards in `korea` are written. This running order records each card’s number, topic
+and deck, with the answer after a dash where the wording differs.
 
 It is the sixteenth of these and the eleventh history collection. Read `docs/greece-card-plan.md` first
 if this is the first plan you have met; the mechanics are identical and are not repeated here.
@@ -1012,13 +1011,22 @@ government’s claim. Accounts differ on responsibility for the killings.
 
 `ko-801`–`ko-900` finish the North Korea deck, cover South Korea and inter-Korean relations,
 and begin the language and Hangul deck. The 100 answers add 82 glossary terms and update
-18 shared entries. The next card is `ko-901`.
+18 shared entries.
 
 `ko-804` covers the famine and `ko-805` explains why estimates of excess deaths vary.
 `ko-838` covers the Gwangju Uprising and `ko-839` the killing of civilians during its suppression.
 `ko-882` examines the disputed Altaic hypothesis alongside the Koreanic family in `ko-015`.
 `ko-887` explains the names of the alphabet in both states. Its invention is in `ko-424`
 and the book explaining the letters is in `ko-425`.
+
+`ko-901`–`ko-1000` finish the language and Hangul deck and fill the last four decks on religion,
+art, literature and performance, and daily life. Each answer adds a glossary entry.
+
+`ko-909` uses *gut ritual* to distinguish the ceremony from the anatomical term. The holiday
+offerings in `ko-914` are a particular form of the ancestral rites in `ko-464`. The two ceramics
+cards `ko-928` and `ko-929` explain how glazes and slips work, building on celadon, inlay and
+buncheong in `ko-350`, `ko-351` and `ko-494`. The final card traces the migration and settlement
+of the Korean diaspora. Its independence activism appears in `ko-708`.
 
 ## Living beside the other collections
 
@@ -2098,61 +2106,61 @@ where its findings go.
     ko-899  Romanisation of Korean
     ko-900  Revised Romanization and McCune-Reischauer — Revised Romanization and McCune–Reischauer
     ko-901  Korean names
-    ko-902  Korean surnames and clans
-    ko-903  Korean personal names
-    ko-904  Korean typography and calligraphy
-    ko-905  Korean language policy today
+    ko-902  Korean surnames and clans — bon-gwan
+    ko-903  Korean personal names — Korean given names
+    ko-904  Korean typography and calligraphy — Hangul typography
+    ko-905  Korean language policy today — South Korean language policy
 
 ### Religion and belief — `ko-religion`
 
     ko-906  Religion in Korea
     ko-907  Korean shamanism
     ko-908  The mudang
-    ko-909  Gut rituals
-    ko-910  Buddhism in Korea today
+    ko-909  Gut rituals — gut ritual
+    ko-910  Buddhism in Korea today — Buddhism in Korea
     ko-911  The Jogye Order
     ko-912  Korean temple life
-    ko-913  Confucianism as a living tradition
-    ko-914  Ancestral rites today
+    ko-913  Confucianism as a living tradition — Korean Confucianism
+    ko-914  Ancestral rites today — charye
     ko-915  Christianity in Korea
-    ko-916  The growth of Korean Protestantism
-    ko-917  Korean Catholicism
+    ko-916  The growth of Korean Protestantism — Protestantism in Korea
+    ko-917  Korean Catholicism — Catholic Church in Korea
     ko-918  Korean new religions
     ko-919  Cheondogyo
     ko-920  Won Buddhism
     ko-921  Religion in North Korea
-    ko-922  Religion and politics in South Korea
+    ko-922  Religion and politics in South Korea — Christian activism in South Korea
     ko-923  Korean funerals
-    ko-924  Geomancy and pungsu
-    ko-925  Belief and everyday life in Korea
+    ko-924  Geomancy and pungsu — pungsu
+    ko-925  Belief and everyday life in Korea — Korean folk beliefs
 
 ### Art, architecture and craft — `ko-art`
 
     ko-926  Korean art
     ko-927  Korean ceramics
-    ko-928  Celadon and its technique
-    ko-929  Buncheong ware
+    ko-928  Celadon and its technique — celadon glaze
+    ko-929  Buncheong ware — buncheong slip decoration
     ko-930  Joseon white porcelain
     ko-931  The moon jar
     ko-932  Korean painting
     ko-933  Korean landscape painting
-    ko-934  Jeong Seon and true-view landscape
-    ko-935  Korean folk painting
+    ko-934  Jeong Seon and true-view landscape — true-view landscape painting
+    ko-935  Korean folk painting — minhwa
     ko-936  Korean calligraphy
     ko-937  Korean Buddhist art
     ko-938  Korean sculpture
     ko-939  Korean metalwork
-    ko-940  Korean textiles and embroidery
+    ko-940  Korean textiles and embroidery — bojagi
     ko-941  Hanbok
     ko-942  Korean furniture
     ko-943  Korean architecture
     ko-944  The hanok
-    ko-945  Ondol heating
-    ko-946  Korean palaces
+    ko-945  Ondol heating — ondol
+    ko-946  Korean palaces — Joseon royal palaces
     ko-947  Korean fortresses
     ko-948  Korean gardens
-    ko-949  Korea's UNESCO World Heritage sites
-    ko-950  Korean art in the twentieth century
+    ko-949  Korea's UNESCO World Heritage sites — World Heritage Sites in South Korea
+    ko-950  Korean art in the twentieth century — Korean video art
 
 ### Literature, music and performance — `ko-literature`
 
@@ -2162,50 +2170,50 @@ where its findings go.
     ko-954  Sijo
     ko-955  Gasa
     ko-956  Classical Korean prose
-    ko-957  The Nine Cloud Dream
+    ko-957  The Nine Cloud Dream — Guunmong
     ko-958  Korean vernacular novels
-    ko-959  Modern Korean literature after 1945
-    ko-960  Korean poetry in the twentieth century
-    ko-961  Korean literature since division
+    ko-959  Modern Korean literature after 1945 — South Korean literature
+    ko-960  Korean poetry in the twentieth century — modern Korean poetry
+    ko-961  Korean literature since division — Korean division literature
     ko-962  North Korean literature
-    ko-963  Korean traditional music
+    ko-963  Korean traditional music — gugak
     ko-964  Korean court music
-    ko-965  Folk music and minyo
+    ko-965  Folk music and minyo — minyo
     ko-966  Samulnori
-    ko-967  Korean traditional instruments
-    ko-968  Pansori as performance
+    ko-967  Korean traditional instruments — traditional Korean instruments
+    ko-968  Pansori as performance — pansori performance
     ko-969  Korean dance
-    ko-970  Korean theatre
+    ko-970  Korean theatre — Korean mask theatre
     ko-971  Korean cinema
-    ko-972  Korean cinema's international rise
+    ko-972  Korean cinema's international rise — Parasite
     ko-973  Korean television drama
     ko-974  K-pop
     ko-975  The Korean Wave
 
 ### Food, family and daily life — `ko-daily`
 
-    ko-976  Korean food
-    ko-977  Rice in Korean life
+    ko-976  Korean food — Korean cuisine
+    ko-977  Rice in Korean life — rice in Korean cuisine
     ko-978  Kimchi
     ko-979  Kimjang
-    ko-980  Korean fermentation
-    ko-981  Jang and Korean sauces
+    ko-980  Korean fermentation — fermentation in Korean cuisine
+    ko-981  Jang and Korean sauces — jang
     ko-982  Korean soups and stews
     ko-983  Korean barbecue
     ko-984  Korean street food
     ko-985  Korean temple food
-    ko-986  Royal court cuisine
-    ko-987  Korean drinks
+    ko-986  Royal court cuisine — Korean royal court cuisine
+    ko-987  Korean drinks — traditional Korean drinks
     ko-988  Korean tea culture
     ko-989  The Korean family
-    ko-990  Kinship and lineage today
+    ko-990  Kinship and lineage today — Korean lineages
     ko-991  Marriage in Korea
-    ko-992  Education and the exam in South Korea
-    ko-993  Hagwon and private education
-    ko-994  Work and company life in Korea
-    ko-995  Korean cities today
-    ko-996  Housing in Korea
-    ko-997  Korean sport
+    ko-992  Education and the exam in South Korea — College Scholastic Ability Test
+    ko-993  Hagwon and private education — hagwon
+    ko-994  Work and company life in Korea — South Korean workplace culture
+    ko-995  Korean cities today — Seoul Capital Area
+    ko-996  Housing in Korea — South Korean apartment complexes
+    ko-997  Korean sport — sport in South Korea
     ko-998  Korean festivals
     ko-999  Seollal and Chuseok
     ko-1000  The Korean diaspora
