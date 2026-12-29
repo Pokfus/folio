@@ -20247,7 +20247,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Outline_Land_Law": "1947",
 "Double_Tenth_Agreement": "1945",
 "Marshall_Mission": "1945–1947",
-"Chinese_gold_yuan": "1948–1949",
+"Chinese_gold_yuan": "19 August 1948 – 2 July 1949",
 "Liaoshen_campaign": "1948",
 "Huaihai_campaign": "1948–1949",
 "Pingjin_campaign": "1948–1949",
@@ -25730,7 +25730,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gwangju_Student_Independence_Movement": "3 November 1929 – 1930",
 "State_General_Mobilization_Law": "1 April 1938",
 "Ceres_(dwarf_planet)": "Discovered 1 January 1801",
-"Charon_(moon)": "Discovered 22 June 1978"
+"Charon_(moon)": "Discovered 22 June 1978",
+"Chintz": "Recorded c. 1590",
+"Chlamys": "Ancient Greece and imperial Rome"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

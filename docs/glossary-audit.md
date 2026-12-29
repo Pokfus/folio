@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2413 · ongoing.** 17,202 terms, 458 complete, 593 in research, 194 blocked, 15,957 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2414 · ongoing.** 17,202 terms, 462 complete, 589 in research, 194 blocked, 15,957 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-301`–`astro-400` add 100 terms to the screening queue. Each answer has one match. The headings stay undated because they cover measurements, processes, classes of stars and long-lived astronomical objects. *Nova* describes a kind of eruption. *Interstellar extinction* and *extinction* in psychology have separate entries. The 719 outstanding reassessments are unchanged.
 
@@ -26,7 +26,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Chinese gold yuan (`Chinese_gold_yuan`) in object-006, followed by Chintz and Chitin. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Chlorophyll (`Chlorophyll`) in object-006, followed by Chojo Daejanggyeong and Chola bronzes. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -827,3 +827,7 @@ Validated 17,102 terms and 14,182 cards after integration through `22d709a91`. T
 **1.2412 · 458 complete, 593 in research, 194 blocked.** Integrated the Atlas terrain work from #1277 at `0071bf420`. No glossary data or assignments changed. Run 52445011713 caught a race between closing the asteroid belt popup and opening Ops. The test now scopes each close button to its own window and waits for removal before searching for another term. Both article and context assertions remain in place.
 
 **1.2413 · 17,202 terms and 14,282 cards.** Integrated Astronomy #1281 at `2d2002bb4`. Reviewed 100 new screening rows and the overlap with Extinction (psychology) before regenerating. Compared all 17,102 prior rows for status, assignment, pairings and both digests. All matched. All 1,245 reviews and histories are unchanged. Independent audit found zero drift. Both split checks, both Wikipedia checks and all 580 card plan checks passed. Continue with Chinese gold yuan.
+
+**1.2414 · 462 complete, 589 in research, 194 blocked.** Restored Chinese gold yuan, Chintz, Chitin and Chlamys. The mainland currency ran from 19 August 1948 to the silver yuan measure of 2 July 1949. Rice still had a ceiling on 1 November. Recorded the Mughal reference around 1590 without claiming an invention date. The cloak gets a period rather than the date of the vase. Corrected the beetle evidence and removed links to vertebrate bones on both surfaces. Rechecked cnh-622, in-899 and bio-054. Verified the entries in desktop and phone readers in both themes with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 182 approvals restored, 715 reassessments open including 126 blocked.
+
+Both reader sweeps opened 1,245 entries with 613 headings and 8,395 markers each, with no mismatches. Images 50/50, glossary page 53/53, sources 77/77 and places 154/154. Only the three intended cards changed. Of 651 references across the 159 additional approvals, all are open. Run 52504358188 failed the date check after #1281. The same 59 new uncited rows on Astronomy cards occur on both branches. Replayed the unchanged check on the three revision snapshots. Main rose from 1,557 to 1,616, this draft from 1,550 to 1,609, against a ceiling of 1,553. The object changes do not add an uncited date. Units 50/52 with Zakros and seven unrecognised brackets.
