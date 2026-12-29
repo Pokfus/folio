@@ -448,12 +448,8 @@ function crosswordForPage(cells) {
     // one colour per tile: two games washing the same hue read as one game the reader has already played
     const cols = home.tiles.map((t) => t.colour.toLowerCase());
     check("[home] …and no two tiles share a colour", new Set(cols).size === cols.length, cols.join(","));
-    /* ---- A PLAYED TILE WEARS ITS STATE (Sep 2026, on request: design 8 of eight) ----
-       Every part of this fails SILENTLY. A tile whose accent has stopped switching is a perfectly good
-       tile in the game's own colour; a watermark that has stopped being drawn leaves a tile that looks
-       merely unplayed; and the mark that CARRIES THE STATE IN WORDS is now clipped to 1px, so losing it
-       altogether would take the fact off the page for a screen reader while changing nothing anyone can
-       see. All three are asserted on the computed style of the real tiles. */
+    // A played tile earns a green check. A perfect run earns a gold star.
+    // Check both the visible artwork and the accessible name on the real tiles.
     {
       const [c2, p2] = await fresh();
       watch(p2, "[home]");
@@ -468,13 +464,14 @@ function crosswordForPage(cells) {
       const st = await p2.evaluate(() => {
         const read = (id) => {
           const el = document.getElementById(id); if (!el) return null;
-          const cs = getComputedStyle(el), af = getComputedStyle(el.querySelector(".gt-face"), "::after");
+          const cs = getComputedStyle(el);
           const mark = el.querySelector(".gt-check, .gt-seal");
           return {
             accent: cs.getPropertyValue("--gt-accent").trim(),
             tile: cs.getPropertyValue("--tile").trim(),
             bar: cs.borderLeftColor,
-            tick: parseFloat(af.width) || 0,
+            symbol: mark && mark.querySelector("use")?.getAttribute("href"),
+            visible: mark && getComputedStyle(mark).clipPath === "none" && mark.querySelector("svg")?.getBoundingClientRect().width >= 18,
             named: mark ? (mark.getAttribute("aria-label") || "") : "",
             markW: mark ? mark.getBoundingClientRect().width : -1,
             glyph: getComputedStyle(el.querySelector(".gt-glyph")).display,
@@ -489,13 +486,11 @@ function crosswordForPage(cells) {
       // the left bar is painted FROM that property — the half of the request that is not the wash
       check("[home] …and the left bar is painted from it", st.played.bar !== st.idle.bar && st.perfect.bar !== st.played.bar,
         [st.idle.bar, st.played.bar, st.perfect.bar].join(" / "));
-      /* THE MARK IS A REAL TICK AT THE RIGHT OF THE LIST-TILE (Oct 2026 redesign): the watermark went with
-         the letterbox tile, and an untouched tile carries an empty ring there instead. */
-      check("[home] the tick is drawn on both", st.played.markW >= 18 && st.perfect.markW >= 18, st.played.markW + " / " + st.perfect.markW);
+      check("[home] the check and star are visible on the completed games",
+        st.played.visible && st.played.symbol === "#spark-check" && st.perfect.visible && st.perfect.symbol === "#spark-star",
+        JSON.stringify(st));
       check("[home] …and not on an untouched tile", st.idle.markW === -1, String(st.idle.markW));
       check("[home] the icon disc stays on a played tile", st.played.glyph !== "none" && st.idle.glyph !== "none", st.played.glyph + " / " + st.idle.glyph);
-      /* CLIPPED, NOT REMOVED: the tick is decoration and says nothing to a screen reader, so the state
-         has to keep the one element that names it. */
       check("[home] the state is still stated in words", /played/i.test(st.played.named) && /perfect/i.test(st.perfect.named),
         st.played.named + " / " + st.perfect.named);
       // A taller completed tile stretches its unplayed neighbour too, so compare across modes.
