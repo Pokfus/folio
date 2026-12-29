@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2411 · ongoing.** 17,102 terms, 458 complete, 593 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2412 · ongoing.** 17,102 terms, 458 complete, 593 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
@@ -820,3 +820,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2411 · 458 complete, 593 in research, 194 blocked.** Resolved the Vesta mapping flagged at 1.2408. The numbered answer on `astro-196` now matches `4_Vesta` and its article. Only `rm-910` remains paired with the goddess. Rechecked the discovery day, the Dawn mission mosaic and the spacecraft’s arrival on 16 July 2011 and departure on 5 September 2012. The earlier approval and both previous reviews are preserved. No new approval counted. The register has 719 open reassessments including 126 blocked. Continue with Chinese gold yuan in object-006.
 
 Validated 17,102 terms and 14,182 cards after integration through `22d709a91`. The two-width reader sweep after the object-005 group opened all 1,245 reviewed entries per width, including 611 dates and 8,391 markers, with no mismatches. Rechecked Vesta on both screens in both themes and verified both Learn more destinations. Glossary page 53/53, images 50/50, Atlas windows 45/45, places 154/154, sources 77/77 and book glossary 18/18. The two remaining units failures are Zakros and seven unrecognised brackets. All 303 approvals at `90e038f4e` survive, including the 23 initial restorations. The 155 additional approvals have 635 open references. No new animal assignments.
+
+**1.2412 · 458 complete, 593 in research, 194 blocked.** Integrated the Atlas terrain work from #1277 at `0071bf420`. No glossary data or assignments changed. Run 52445011713 caught a race between closing the asteroid belt popup and opening Ops. The test now scopes each close button to its own window and waits for removal before searching for another term. Both article and context assertions remain in place.
