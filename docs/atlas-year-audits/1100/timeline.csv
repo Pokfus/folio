@@ -1,0 +1,31 @@
+card,answer,first_tag,timeline,locator,places,battle
+gr-053,Postpalatial Crete,era,"{""from"":""-1375"",""to"":""-1075""}","{""name"":""Crete"",""at"":[24.91,35.21],""kind"":""region"",""area"":[[23.5,35.28],[23.55,35.55],[23.9,35.6],[24.3,35.62],[24.8,35.6],[25.3,35.55],[25.8,35.4],[26.2,35.3],[26.4,35.15],[26.3,34.95],[25.8,34.85],[25.3,34.85],[24.8,34.85],[24.3,34.85],[23.9,34.9],[23.5,35.05]]}","[""reg:1159102805""]",False
+gr-112,Submycenaean period,era,"{""from"":""-1070"",""to"":""-1000""}",,[],False
+wh-220,New Kingdom,era,"{""from"":""-1550"",""to"":""-1069""}",,[],False
+wh-230,Third Intermediate Period,era,"{""from"":""-1069"",""to"":""-0664""}",,[],False
+wh-450,Battle of Manzikert,battle,"{""at"":""1071-08-26""}","{""name"":""Manzikert"",""at"":[42.59,39.1],""zoom"":9,""kind"":""battle""}",[],False
+cnh-102,Di Xin,person,"{""from"":""-1075"",""to"":""-1046""}","{""name"":""Anyang"",""at"":[114.3461,36.0956],""also"":[{""name"":""Yin"",""at"":[114.3186,36.1225],""role"":""capital""}],""note"":""The remains of Yin, the last Shang capital, lie at Anyang.""}","[""pl:q324293""]",False
+cnh-113,King Wen,person,"{""from"":""-1099"",""to"":""-1050""}",,[],False
+us-020,abandonment of Cahokia,event,"{""from"":""1100"",""to"":""1400""}","{""name"":""Collinsville, Illinois"",""at"":[-90.0644,38.6539],""zoom"":6}",[],False
+wh-504,Norman Conquest,event,"{""from"":""1066"",""to"":""1071""}","{""name"":""Hastings"",""at"":[0.4858,50.915],""zoom"":7,""kind"":""battle""}","[""pl:q29245"",""pol:england"",""pol:normandy""]",False
+wh-506,Crusades,event,"{""from"":""1095"",""to"":""1291""}",,[],False
+wh-507,First Crusade,event,"{""from"":""1095-11-27"",""to"":""1099-07-15""}","{""name"":""Jerusalem"",""at"":[35.2342,31.7767],""zoom"":6,""kind"":""battle""}","[""city:1159151203"",""pol:county_of_tripoli"",""pol:kingdom_of_jerusalem"",""pol:principality_of_antioch""]",False
+ru-071,Council of Liubech,event,"{""at"":""1097""}","{""name"":""Liubech"",""at"":[30.6617,51.7052]}","[""pl:q76561""]",False
+ru-072,Vladimir Monomakh,person,"{""from"":""1113"",""to"":""1125""}","{""name"":""Kyiv"",""at"":[30.5233,50.45],""also"":[{""name"":""Pereiaslav"",""at"":[31.445,50.065],""role"":""birth""}],""role"":""capital""}","[""city:1159151495""]",False
+ru-075,Mstislav I of Kiev,person,"{""from"":""1125"",""to"":""1132""}","{""name"":""Kyiv"",""at"":[30.5233,50.45],""also"":[{""name"":""Turov"",""at"":[27.7297,52.0717],""role"":""birth""}],""role"":""capital""}","[""city:1159151495""]",False
+cnh-419,Alliance Conducted at Sea,event,"{""from"":""1118"",""to"":""1120""}",,"[""pol:jurchen_jin""]",False
+cnh-420,Emperor Tianzuo of Liao,person,"{""from"":""1101-02-12"",""to"":""1125-03-26""}",,"[""pol:jurchen_jin""]",False
+cnh-424,Emperor Renzong of Song,person,"{""from"":""1022-03-24"",""to"":""1063-04-30""}","{""name"":""Kaifeng"",""at"":[114.345,34.795],""role"":""capital""}","[""pl:q208471"",""pol:western_xia""]",False
+cnh-430,Wang Anshi,person,"{""from"":""1069"",""to"":""1076""}","{""name"":""Kaifeng"",""at"":[114.345,34.795],""zoom"":7,""role"":""capital"",""also"":[{""name"":""Jiangning"",""at"":[118.7789,32.0608]}],""note"":""Wang Anshi worked on his reforms at the court in Kaifeng and retired to Jiangning.""}","[""city:1159151385"",""pl:q208471""]",False
+cnh-431,New Policies,event,"{""from"":""1069"",""to"":""1086""}",,"[""pol:western_xia""]",False
+cnh-445,Emperor Huizong of Song,ruler,"{""from"":""1100-02-23"",""to"":""1126-01-18""}","{""name"":""Kaifeng"",""at"":[114.345,34.795],""zoom"":7,""role"":""capital""}","[""pl:q208471"",""pol:jurchen_jin""]",False
+cnh-446,Jingkang incident,event,"{""from"":""1126"",""to"":""1127""}","{""name"":""Kaifeng"",""at"":[114.345,34.795],""zoom"":7}","[""pl:q208471"",""pol:jurchen_jin""]",False
+cnh-448,Emperor Gaozong of Song,ruler,"{""from"":""1127"",""to"":""1162""}","{""name"":""Hangzhou"",""at"":[120.153,30.267],""zoom"":7,""role"":""capital""}","[""city:1159151387"",""pol:jurchen_jin""]",False
+cnh-475,Wanyan Aguda,person,"{""from"":""1115-01-28"",""to"":""1123-09-19""}",,"[""pol:jurchen_jin""]",False
+cnh-476,Battle of Hubudagang,battle,"{""at"":""1115""}",,"[""pol:jurchen_jin""]",False
+eg-251,New Kingdom,era,"{""from"":""-1550"",""to"":""-1069""}",,[],False
+jp-120,Shirakawa,ruler,"{""from"":""1073-01-18"",""to"":""1087-01-03""}","{""name"":""Kyoto"",""at"":[135.7681,35.0116],""note"":""Kyoto — the seat of the court""}","[""city:1159149967""]",False
+jp-186,Former Nine Years’ War,war,"{""from"":""1051"",""to"":""1062""}",,[],False
+jp-187,Later Three-Year War,war,"{""from"":""1083"",""to"":""1087""}",,[],False
+eg-441,Third Intermediate Period,era,"{""from"":""-1069"",""to"":""-664""}",,[],False
+eg-444,Smendes,ruler,"{""from"":""-1069"",""to"":""-1043""}",,[],False
