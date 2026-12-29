@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"368aeae8cab55f16","counts":{"terms":1820,"points":1584,"countries":236,"windows":2899,"faces":463,"years":149},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d2c5155e14fe7249","counts":{"terms":1820,"points":1584,"countries":236,"windows":2901,"faces":463,"years":149},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2694,6 +2694,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"368aeae8cab55f16","counts":
 "Guyana":[-58.94,5.12,"country","adm0:guy",0,9.3,-61.4,1.19,-56.48,8.56],
 "Gyeongbokgung":[126.977,37.58,"site",0,0,0],
 "Gyeongju":[129.217,35.85,"coord",0,0,0],
+"Gyeongseong":[126.99,37.56,"coord",0,0,0],
 "Göbekli_Tepe":[38.923,37.223,"site",0,0,0],
 "Hachinohe":[141.488,40.512,"coord",0,0,0],
 "Hachiōji":[139.316,35.666,"coord",0,0,0],
@@ -3078,6 +3079,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"368aeae8cab55f16","counts":
 "Koobi_Fora":[36.187,3.948,"site",0,0,0],
 "Korea":[128.042,36.235,"region",0,0,0],
 "Korea_Strait":[129.797,34.599,"coord",0,0,0],
+"Korean_Demilitarized_Zone":[127.2,38.32,"coord",0,0,0],
 "Korean_Peninsula":[128.042,36.235,"region",0,0,0],
 "Kos":[27.291,36.896,"coord",0,0,0],
 "Koshigaya":[139.791,35.891,"coord",0,0,0],

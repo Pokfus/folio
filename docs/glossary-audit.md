@@ -1,6 +1,18 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2380 · ongoing.** 17,102 terms, 303 complete, 748 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2385 · ongoing.** 17,388 terms, 303 complete, 748 in research, 194 blocked, 16,143 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-501`–`ps-600` each have one unambiguous glossary match. The 96 new entries enter the screening queue. Hypnosis, deductive reasoning, inductive reasoning and the sunk cost fallacy keep their shared entries with revised definitions and sources. The separate entry for a sunk cost still serves `ec-028`.
+
+Ten headings date a study, a publication or the introduction of a model or term. The other entries describe concepts, recurring processes or developmental patterns without a single defining date. The image review found suitable illustrations for 31 cards and their entries. The remaining 69 cards still need pictures after a second search. The 60 outstanding reassessments below concern other cards.
+
+Korea cards `ko-701`–`ko-800` add 90 terms to the screening queue and update ten existing entries. Each answer has one match. *Manchurian guerrilla faction* and *partisan faction* share one entry. The heading for the 38th parallel dates its use as an occupation boundary. The heading for on-the-spot guidance dates the visit to Chongsan-ri.
+
+The image review found suitable illustrations for 16 of these Korea cards. The other 84 remain open for illustration after a second search. The 60 outstanding reviews below concern earlier cards.
+
+Astronomy cards `astro-301`–`astro-400` add 100 terms to the screening queue. Each answer has one match. The headings stay undated because they cover measurements, processes, classes of stars and long-lived astronomical objects. *Nova* describes a kind of eruption. *Interstellar extinction* and *extinction* in psychology have separate entries. The 60 outstanding reassessments are unchanged.
+
+The image review found illustrations for 19 cards and 17 glossary entries. The other 81 cards remain open for illustration after a second search. Commons rate limits restricted some searches.
 
 Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
 

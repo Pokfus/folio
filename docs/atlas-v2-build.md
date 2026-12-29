@@ -33,6 +33,7 @@ Playwright suites all load, so there is exactly one definition of every byte.
 | 7 | `node --max-old-space-size=14000 build-relief.js [--install] [--levels 0,1,2]` | ETOPO 2022 60 arc-second GeoTIFF | `out/relief/` (L0 and L1 as three greyscale PNGs per tile, `relief.json`); `--install` copies them into `atlas/data/relief/` | ~45 s (L2 adds 20 s and 119 MB; not shipped) |
 | 7b | `NODE_PATH=<dir with sharp> node --max-old-space-size=4000 build-relief-detail.js [--install] [--only N45E000]` | ETOPO 2022 15 arc-second GeoTIFFs (`etopo-2022-15s`, 288 tiles, 5.2 GB in `src/`) | `out/relief-detail/` (the hillshade of every 2.5° tile that holds land as a 600² grey JPEG, `detail.json`); `--install` copies it into `atlas/data/relief-detail/` and rebuilds the credits; `check-relief-detail.js` gates it | ~25 min (sharp is installed outside the repo, as Playwright is) |
 | 7c | `node --max-old-space-size=6000 build-biomes.js [--install]` (2026-12-05) | RESOLVE Ecoregions 2017 (`resolve-ecoregions-2017`, CC BY 4.0) and Natural Earth's glaciated areas (`ne-10m-glaciated-areas`, PD) | `out/biomes/`: `B0.png` (4096 × 2048, every texel classed), 464 class tiles of 10° at 0.01°, `biomes.json` (sources, classes, list); 26 s, 3.1 MB. Checked by `check-biomes.js` (CI fast job). |
+| 7d | See step 7d below | RESOLVE, Natural Earth, CHELSA, ETOPO, Copernicus GLO-90 and ESA WorldCover | `vegetation/`, `relief-fine/`, credits |
 | 8 | `node pack.js [--install]` (`--twin` alone: only the file:// twin of the committed core) | `out/full.bin` | `out/dist/` (the core, the tiles, `tiles-report.json`); `--install` copies them into `atlas/data/`, writes `atlas/data/topology.bin.js` (the base64 twin, lib/twin.js) and regenerates `credits.js` | ~1 min |
 | 8b | `node pack-water.js [--install] [--dry]` (`--twin` alone: only the water twin) | `out/water-full.bin` | `out/dist-water/` (`water.bin`, `water/<x>-<y>.bin`, `water-report.json`); `--install` copies them into `atlas/data/` — the land files are untouched —, writes `atlas/data/water.bin.js` while both twins fit 12 MB (decimal), and regenerates `credits.js` | ~10 s |
 | 8c | `node build-credits.js [--install] [--dry] [--check]` | the `sources` header of EVERY file under `atlas/data/` | `out/credits.js`; `--install` copies it to `atlas/data/credits.js` (every other `--install` above runs this for you) | ~3 s |
@@ -101,6 +102,36 @@ memory and prints the size report without writing. After `--install`, run step 9
 `.claude/test-atlas-perf.js` and `.claude/atlas-shots.js` (both need Playwright on `NODE_PATH`; in a
 cloud session also `FOLIO_CHROMIUM=/opt/pw-browsers/<chromium>/chrome-linux/chrome`) — the gate's
 figures and the screenshot series are what §7's as-built note quotes.
+
+### Step 7d. Environmental tint, fine relief and 2021 cover
+
+Run from `.claude/atlas-build/`. The tools use GDAL’s `gdal_rasterize`, curl, Node and Python 3.12 with NumPy 2.3.5, rasterio 1.5.2, pyshp 3.2.0, SciPy 1.17.0, Pillow 13.0.0 and requests. The site needs none of these. Keep the existing class tiles and L1 elevations installed. Use fresh scratch space when changing inputs.
+
+The verified [coverage archive](https://github.com/Pokfus/folio/tree/a5efc75a49d24660ca72bf673d22e76337f088d3/.claude/atlas-build/coverage) saves downloading 29,126 source ranges. These commands restore its tiles and manifests under the ignored `src/` directory. Skip this block for a full rebuild from the two public buckets.
+
+```sh
+mkdir -p src
+git fetch origin refs/heads/codex/atlas-coverage-data
+git archive a5efc75a49d24660ca72bf673d22e76337f088d3:.claude/atlas-build/coverage | tar -xf - -C src
+```
+
+```sh
+node fetch-sources.js resolve-ecoregions-2017 chelsa-bio01 chelsa-bio12 copernicus-dem-glo90 esa-worldcover-2021
+ln -s resolve-ecoregions-2017/Ecoregions2017.zip src/eco.zip
+ln -s chelsa-bio01/CHELSA_bio01_1981-2010_V.2.1.tif src/bio01.tif
+ln -s chelsa-bio12/CHELSA_bio12_1981-2010_V.2.1.tif src/bio12.tif
+python3 build-vegetation.py src src/vegetation
+node install-landscapes.js src --install
+node check-vegetation.js
+node check-relief-detail.js --fine
+node check-credits.js
+```
+
+`build-atlas-coverage.py` also runs as two independent read-only jobs in the manual **Build Atlas coverage** workflow. Each job lists the source catalog and hashes every TIFF prefix and build input. The two range manifests store the southwest key, source byte size, prefix length and both hashes. `sources.json` pins each manifest and its corresponding list of output checksums. The installer verifies those pins and every tile before replacing any installed data. For an intentional update, review the new manifests and checksum lists before changing the pins.
+
+The first Copernicus DEM overview is interpolated to 480 samples per degree and stored as signed little-endian half metres. The builder reads one adjoining sample across tile edges and computes the slope using the local length of a degree. Across the 5,017 parent cells, 144 uniform cells keep the previous shade. WorldCover supplies the 16× overview of each of its 2,651 input rasters.
+
+CHELSA 1981–2010 is a modern normal. The colours illustrate potential vegetation and alpine zones across all years. The independent, generalised Natural Earth ice mask comes from class 15. ESA colours summarise its categorical overview, with smoothing after conversion to RGB. We do not interpolate class numbers. The 3° observation tiles supply the 15° cells and the world overview. Outside the survey (60°S to 84°N) land is grey. The existing land and water geometry clips all new imagery. Tile sizes and coverage can be read from the two generated indexes. The service worker caches whole immutable packs on demand.
 
 ## Every checker and every CI job
 
