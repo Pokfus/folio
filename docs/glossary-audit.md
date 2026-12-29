@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2383 · ongoing.** 17,202 terms, 303 complete, 748 in research, 194 blocked, 15,957 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2384 · ongoing.** 17,292 terms, 303 complete, 748 in research, 194 blocked, 16,047 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Korea cards `ko-701`–`ko-800` add 90 terms to the screening queue and update ten existing entries. Each answer has one match. *Manchurian guerrilla faction* and *partisan faction* share one entry. The heading for the 38th parallel dates its use as an occupation boundary. The heading for on-the-spot guidance dates the visit to Chongsan-ri.
+
+The image review found suitable illustrations for 16 of these Korea cards. The other 84 remain open for illustration after a second search. The 60 outstanding reviews below concern earlier cards.
 
 Astronomy cards `astro-301`–`astro-400` add 100 terms to the screening queue. Each answer has one match. The headings stay undated because they cover measurements, processes, classes of stars and long-lived astronomical objects. *Nova* describes a kind of eruption. *Interstellar extinction* and *extinction* in psychology have separate entries. The 60 outstanding reassessments are unchanged.
 
