@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collection progress · Folio</title>
+  <link rel="stylesheet" href="../../../fonts.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="stylesheet" href="progress.css">
+  <script defer src="preview.js"></script>
+  <style>
+    body[data-theme="spark"] { font-family: var(--sans); transition: none; }
+    .wrap { width: min(1280px, 93%); margin: auto; }
+    .mast { border-bottom: 1px solid var(--rule); background: var(--card); }
+    .mast .wrap, .intro, .tools, .key, .topline, .controls { display: flex; align-items: center; gap: 12px; }
+    .mast .wrap { height: 72px; gap: 20px; }
+    .mast .brand { cursor: default; }
+    .location { padding-left: 19px; border-left: 1px solid var(--rule); color: var(--ink-soft); font-size: 15px; font-weight: 700; }
+    .tools { margin-left: auto; }
+    button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--card);
+      color: var(--ink-soft); border: 1px solid var(--rule); border-radius: 12px; min-height: 41px; padding: 0 14px;
+      font: 800 14px/1.2 var(--sans); cursor: pointer; }
+    button:hover { color: var(--indigo); background: var(--indigo-wash); }
+    button:focus-visible { outline: 3px solid var(--indigo); outline-offset: 3px; }
+    button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round; }
+    .replay { background: var(--spark-blue); color: white; border-color: transparent; box-shadow: 0 3px 0 var(--spark-depth); }
+    .replay:hover { color: white; background: var(--spark-depth); }
+    .replay:active { box-shadow: none; transform: translateY(2px); }
+    .icon-btn { width: 42px; padding: 0; }
+    .night .moon, body:not(.night) .sun, .no-anim .replay, .no-anim .play-note { display: none; }
+    .night dialog { color-scheme: dark; }
+    .intro { justify-content: space-between; margin-block: 36px 30px; flex-wrap: wrap; }
+    h1, h2, p { margin: 0; }
+    h1 { font: 700 clamp(28px, 3.2vw, 40px)/1.2 var(--display); letter-spacing: -.045em; }
+    h2 { font: 700 20px/1.3 var(--display); letter-spacing: -.035em; }
+    .key { gap: 18px; font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+    .key span { display: flex; align-items: center; gap: 7px; }
+    .key i { width: 17px; height: 13px; border-radius: 4px; background: var(--card); border: 1px solid var(--rule); }
+    .key span:first-child i { background: var(--learned); border: 0; }
+    .key span:nth-child(2) i { background: var(--studied); border: 0; }
+    #grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 28px; }
+    .sample { position: relative; }
+    .sample .topline { justify-content: space-between; }
+    .sample p, dialog p { color: var(--ink-quiet); font-size: 15px; line-height: 1.4; margin: 3px 0 16px; }
+    .expand { min-height: 30px; width: 36px; border: 0; padding: 0; background: transparent; color: var(--ink-quiet); }
+    .expand::after { content: ''; position: absolute; inset: 0; z-index: 4; }
+    .expand svg { width: 17px; height: 17px; }
+    .sample:hover .expand { color: var(--indigo); background: var(--indigo-wash); }
+    .sample:has(:focus-visible) { outline: 3px solid var(--indigo); outline-offset: 7px; border-radius: 12px; }
+    .expand:focus-visible { outline: none; }
+    .sheet, .sheet > *, .intro .key { animation: none; }
+    .intro .key, .sheet .active-deck { transition: none; }
+    .sheet .active-deck { padding-left: calc(2px + var(--dk-grip-w)); }
+    /* Each overview column is phone-sized even in a wide window. */
+    @media (min-width: 641px) {
+      #grid .review-group .active-deck { gap: 6px; padding-right: 6px; }
+      #grid .review-group .active-deck .dk-counts { grid-template-columns: repeat(3, 25px); gap: 2px; }
+      #grid .review-group .active-deck .dkc { height: 26px; font-size: 12px; }
+    }
+    .hint { margin: 34px auto; text-align: center; color: var(--ink-quiet); font-size: 14px; }
+    .still-note { display: none; }
+    .no-anim .still-note { display: inline; }
+    dialog { color: var(--ink); background: var(--paper); width: min(900px, 96vw); border-radius: 24px;
+      padding: clamp(14px, 3vw, 32px); box-shadow: var(--shadow-lg); border: 1px solid var(--rule); }
+    dialog::backdrop { background: #0c193c80; }
+    html:has(dialog[open]) { overflow: hidden; }
+    dialog .topline { justify-content: space-between; }
+    dialog h2 { font-size: 26px; }
+    dialog .controls { justify-content: space-between; margin-top: 24px; }
+    dialog .tools { margin: 0; }
+    @media (max-width: 1200px) { #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 780px) {
+      .wrap { width: min(92%, 540px); }
+      .mast { position: sticky; top: 0; z-index: 5; }
+      .mast .wrap { height: 64px; }
+      .location { display: none; }
+      #grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+      .intro { margin-block: 26px; }
+      .sample p { margin-bottom: 12px; font-size: 14px; }
+    }
+    @media (max-width: 480px) {
+      .controls { gap: 6px; }
+      .controls button { padding: 0 9px; }
+      .tools { gap: 8px; }
+      .key { font-size: 13px; gap: 12px; }
+      .key span { gap: 5px; }
+      dialog .controls button:not(.replay) span { display: none; }
+      dialog .controls button:not(.replay) { width: 42px; }
+    }
+  </style>
+</head>
+<body data-theme="spark">
+  <header class="mast">
+    <div class="wrap">
+      <div class="brand"><span class="mark">Folio</span></div>
+      <span class="location">Your collections</span>
+      <div class="tools">
+        <button class="icon-btn theme" aria-label="Night mode" aria-pressed="false" title="Night mode">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path class="moon" d="M20.5 14a9 9 0 0 1-10.5-11A9.2 9.2 0 1 0 20.5 14Z"/>
+            <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+          </svg>
+        </button>
+        <button class="replay">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 .8 6"/></svg>
+          <span>Replay all</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Collection progress</h1>
+      <div class="review-group">
+        <div class="active-deck key" style="--coll-bg:#2E6E8E">
+          <span><i></i>Learned</span><span><i></i>Studied</span><span><i></i>Unseen</span>
+        </div>
+      </div>
+    </div>
+    <div id="grid"></div>
+    <p class="hint"><span class="play-note">Replay a gain in Ancient Greece. </span><span class="still-note">Reduced motion is on. </span>Open a design to see the full list.</p>
+  </main>
+  <dialog aria-labelledby="name">
+    <div class="topline">
+      <h2 id="name" aria-live="polite"></h2>
+      <button class="icon-btn" id="close" aria-label="Close" autofocus>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <p id="description"></p>
+    <div id="detail"></div>
+    <div class="controls">
+      <button id="prev" aria-label="Previous design">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg><span>Previous</span>
+      </button>
+      <div class="tools"></div>
+      <button id="next" aria-label="Next design">
+        <span>Next</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>
