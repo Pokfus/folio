@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2380", released: "2026-12-29T02:49Z" };
+window.FOLIO_VERSION = { v: "1.2381", released: "2026-12-29T03:25Z" };
 
 window.CHANGELOG = [
   {
@@ -43,7 +43,7 @@ window.CHANGELOG = [
     t: "Language tree links, closer answer choices and longer daily quotes",
     items: [
       "The <b>Atlas</b> adds finer relief at full zoom, smoother biome colours and optional 2021 satellite land cover, with smaller map caches on phones.",
-      "Korea gains 100 cards across the Imjin War and later Joseon decks, with 97 new glossary terms and three updated entries.",
+      "Korea gains 200 cards from the Imjin War through colonial rule and the independence movement, with 176 new glossary terms and 19 updated entries.",
       "The <b>daily quote</b> on the home page changes every 30 seconds again.",
       "In <b>Atlas windows</b>, location dots and squares are now red on every card and in the glossary.",
       "<b>Multiple-choice cards</b> now favour alternatives that fit the sentence and match the topic of the question.",
@@ -53,6 +53,7 @@ window.CHANGELOG = [
       "The <b>Biology</b> collection gains 100 cards and 93 new glossary terms in <b>Genetics and Molecular Biology</b>.",
       "The <b>How far?</b> results now show green ticks, red crosses and a daily chest button as wide as Back to Home.",
       "Added 100 cards and 95 glossary entries to <b>Astronomy</b>.",
+      "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
     ],
   },
   {

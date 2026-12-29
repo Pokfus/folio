@@ -1337,7 +1337,7 @@ function scrimCheck() {
      never goes green looks exactly like a reader with work left. A row that goes green and then paints
      itself in its collection's hue anyway is a specificity accident — the group and language headers
      declare a `--dk-accent` of their own at the SAME two classes, which is the fault this caught while it
-     was being written. A tick with no mask is an invisible `::after`. And a mark that stops being in the
+     was being written. A mark that stops being in the
      accessibility tree leaves a row that has changed colour and says nothing to a reader who cannot see
      colour, which no rendering test would ever notice.
 
@@ -1413,20 +1413,18 @@ function scrimCheck() {
       return page.evaluate(() => {
         const rows = [...document.querySelectorAll(".active-deck:not(.dk-shut)")];
         const read = (r) => {
-          const a = getComputedStyle(r, "::after"), m = r.querySelector(".gt-check, .gt-seal");
+          const m = r.querySelector(".tile-award");
+          const icon = m && m.querySelector("svg");
           return {
             title: (r.querySelector(".dk-title") || {}).textContent || "",
             done: r.classList.contains("dk-done"), won: r.classList.contains("dk-won"),
             piles: [...r.querySelectorAll(".dkc")].map((x) => +x.textContent.trim()),
             border: getComputedStyle(r).borderLeftColor,
-            tickColour: a.backgroundColor,
-            tickMasked: (a.maskImage || a.webkitMaskImage || "none") !== "none",
-            // the ::after must actually be INSIDE the row: `overflow:hidden` clips it, so a box placed
-            // past the right edge is a tick nobody will ever see
-            tickRight: parseFloat(a.right) || 0,
+            symbol: icon && icon.querySelector("use")?.getAttribute("href"),
+            visible: icon && getComputedStyle(m).clipPath === "none" && icon.getBoundingClientRect().width >= 18,
+            markRight: m && r.getBoundingClientRect().right - m.getBoundingClientRect().right,
             markLabel: m ? m.getAttribute("aria-label") : null,
             markRole: m ? m.getAttribute("role") : null,
-            markWidth: m ? Math.round(m.getBoundingClientRect().width) : null,
             markInTree: m ? !m.hasAttribute("aria-hidden") : false,
             // the progress bar's own bottom edge against the ROW's — see the assertion below
             barGap: (() => {
@@ -1448,20 +1446,11 @@ function scrimCheck() {
     /* A CLEAN DAY IS GREEN SINCE SEP 2026 (on request): gold now means every card in the deck has its three
        dots — see adDay — so a perfect day on a deck with cards still unlearned is finished, not complete. */
     check("...a clean day is GREEN, not gold — gold is a whole deck learned", g.won === false, JSON.stringify({ won: g.won, border: g.border }));
-    /* The gold has to reach the row's own WASH, not just the class. The group and language headers declare
-       a `--dk-accent` of their own at the same specificity further down the stylesheet, so this is the
-       assertion that catches a finished row painting itself in its collection's hue. */
-    check("...with the row's left bar in that green rather than the collection's hue",
-      /^rgb\(78, 155, 126\)$|^rgb\(79, 157, 103\)$/.test(g.border), g.border);
-    check("...and a tick masked into the background at the right of the row",
-      g.tickMasked === true && g.tickRight > 0 && g.tickRight < 200, JSON.stringify({ masked: g.tickMasked, right: g.tickRight }));
-    check("...in the same colour as the rest of the state", g.tickColour === g.border, g.tickColour + " / " + g.border);
-    /* THE MARK IS THE ONLY THING THAT SAYS IT IN WORDS, and it is clipped to 1px rather than removed —
-       the tile's own trade. A row that has changed colour and carries no name for the change has told
-       half its readers nothing. */
+    check("...with a green edge", g.border === "rgb(18, 177, 123)", g.border);
+    check("...and a visible check at the right of the row",
+      g.visible && g.symbol === "#spark-check" && g.markRight > 0 && g.markRight < 200, JSON.stringify(g));
     check("...and the state is NAMED for a reader who cannot see colour",
-      g.markRole === "img" && /finished for today/i.test(g.markLabel || ""), JSON.stringify({ role: g.markRole, label: g.markLabel }));
-    check("...with that name clipped rather than drawn", g.markWidth === 1 && g.markInTree === true, JSON.stringify({ w: g.markWidth, inTree: g.markInTree }));
+      g.markInTree && g.markRole === "img" && /finished for today/i.test(g.markLabel || ""), JSON.stringify({ role: g.markRole, label: g.markLabel }));
     /* THE BAR STAYS ON THE ROW'S OWN BOTTOM EDGE (Sep 2026, on a bug report: finishing a deck for the day
        moved its progress bar up to a line under the title). `.dk-prog .track` is `position:absolute;
        bottom:0`, so it anchors to the nearest POSITIONED ancestor — and it lives inside `.dk-body`, which
@@ -1496,7 +1485,7 @@ function scrimCheck() {
     const n = green.rows.find((r) => r.done) || {};
     check("a day with a miss in it finishes GREEN and not gold",
       n.done === true && n.won === false, JSON.stringify({ done: n.done, won: n.won, border: n.border }));
-    check("...in the site's own green", /^rgb\(78, 155, 126\)$|^rgb\(79, 157, 103\)$/.test(n.border || ""), n.border);
+    check("...with the same green check", n.border === g.border && n.symbol === "#spark-check", JSON.stringify(n));
     check("...and says so rather than claiming the deck is learned",
       /finished/i.test(n.markLabel || "") && !/learned/i.test(n.markLabel || ""), n.markLabel);
 
@@ -1526,11 +1515,12 @@ function scrimCheck() {
         if (!r) return null;
         const m = r.querySelector(".gt-check, .gt-seal"), p = r.querySelector(".dk-prog");
         return { won: r.classList.contains("dk-won"), border: getComputedStyle(r).borderLeftColor,
+                 star: !!m && getComputedStyle(m).clipPath === "none" && m.querySelector("use")?.getAttribute("href") === "#spark-star",
                  label: m ? m.getAttribute("aria-label") : null, done: !!p && p.classList.contains("prog-done"),
                  pctl: p ? p.getAttribute("data-pctl") : null };
       }, leaf.id);
       check("a deck whose every card is learned is GOLD", !!L && L.won === true, JSON.stringify(L));
-      check("...in the gold", !!L && /^rgb\(184, 137, 42\)$|^rgb\(216, 179, 85\)$/.test(L.border), L && L.border);
+      check("...with a gold edge and a star", !!L && L.star && L.border === "rgb(246, 170, 21)", JSON.stringify(L));
       check("...named as such", !!L && /every card learned/i.test(L.label || ""), L && L.label);
       check("...with its bar's learned layer full and gold", !!L && L.done && Number(L.pctl) === 100, JSON.stringify(L));
     }
