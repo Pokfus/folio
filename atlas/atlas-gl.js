@@ -141,7 +141,8 @@
           c = texture(uBioArr, vec3(uv, floor(layer + 0.5) - 1.0)).rgb;
         }
       }
-      if (uBioDark > 0.5) c = c * 0.34 + vec3(0.024, 0.035, 0.033) + smoothstep(0.88, 0.99, c.b) * 0.20;
+      // Lift the darkest forests as well as the midtones, with a smaller extra lift for ice.
+      if (uBioDark > 0.5) c = c * 0.38 + vec3(0.060, 0.074, 0.070) + smoothstep(0.88, 0.99, c.b) * 0.18;
       return vec4(c, 1.0);
     }
     // Elevation is already in the vegetation model. Let the strength slider affect only its shading.
