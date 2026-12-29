@@ -952,7 +952,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-473  Bacteria and human health
     bio-474  The microbiome
     bio-475  Antibiotics
-    bio-476  Antibiotic resistance
+    bio-476  Multidrug resistance and its consequences for treatment
     bio-477  Culturing bacteria
     bio-478  Aseptic technique
     bio-479  Viruses
