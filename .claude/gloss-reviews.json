@@ -10025,10 +10025,10 @@
     ]
   },
   "Bukhansan_Monument": {
-    "reviewedOn": "2026-12-26",
-    "digest": "15ecdb943bd0ba7f0eee",
-    "cardDigest": "3e817883c7b3bea06dec",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "f07ac39cc73186bbd8c7",
+    "cardDigest": "e0170bfcf2a164e72e19",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10037,25 +10037,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read the two Korean encyclopaedia discussions of the 555 visit and evidence for 568 from Namcheon. Compared ko-172 and retained both dates. Checked the fracture and Hoangkid’s licence, Jinheung and Baekje links and viewer at both widths. Distinguished the transferred stone from the mountain site without substituting a peak or museum pin.",
+    "notes": "Compared the Samguk sagi months with both Korean accounts, including the intermediate chronology and Namcheon title, and the historical account of the Han basin. Distinguished the 555 tour, likely late 568 inscription and 1972 transfer on ko-172. Checked both aliases, tags, Jinheung, Baekje, destination and links. Labelled the regional locator Mount Bukhan, not a survey of Bibong or museum pin. No separate window for the moved stone. Verified Hoangkid’s CC BY-SA 3.0 museum photograph separately from the carving and removed its categorical 555 caption. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -10089,6 +10081,31 @@
             "date precision or scope"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "15ecdb943bd0ba7f0eee",
+        "cardDigest": "3e817883c7b3bea06dec",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read the two Korean encyclopaedia discussions of the 555 visit and evidence for 568 from Namcheon. Compared ko-172 and retained both dates. Checked the fracture and Hoangkid’s licence, Jinheung and Baekje links and viewer at both widths. Distinguished the transferred stone from the mountain site without substituting a peak or museum pin.",
+        "issues": []
       }
     ]
   },
@@ -10846,10 +10863,10 @@
     ]
   },
   "Bow_and_arrow": {
-    "reviewedOn": "2026-12-26",
-    "digest": "378d4b5764d5c28c95ca",
-    "cardDigest": "cd24e9839e4b545265c0",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "c5964f318f8659a92620",
+    "cardDigest": "a7d8894704a98b2d92f4",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10858,30 +10875,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Kooi and Bergman on flexible limbs, draw and energy transfer with Shea and Sisk on hunting and the related arrowhead and wh-082. Identified Joanbanjo’s CC BY-SA 3.0 view as a Valltorta reproduction. Tested the article, enlarged figures, keyboard controls and endnotes in light and dark readers. No single origin location.",
+    "notes": "Compared hunting and energy transfer with competing interpretations of small tips and direct Stellmoor evidence. The layer dates the recorded finds, lost 22 May 1944. Checked archery, Arrowhead, site links, destination, tags and wh-082. Replaced inaccessible readings with Lombard and Marsh. Matched the eight table rows to the regional map using the published Obi-Rakhmat coordinates in place of the Japan example. No single origin or glossary window. Fa-Hien Lena remains a regional reference, not a survey of Shelter B. Verified Joanbanjo’s CC BY-SA 3.0 photograph of the museum reproduction. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "378d4b5764d5c28c95ca",
+        "cardDigest": "cd24e9839e4b545265c0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Kooi and Bergman on flexible limbs, draw and energy transfer with Shea and Sisk on hunting and the related arrowhead and wh-082. Identified Joanbanjo’s CC BY-SA 3.0 view as a Valltorta reproduction. Tested the article, enlarged figures, keyboard controls and endnotes in light and dark readers. No single origin location.",
+        "issues": []
+      }
+    ]
   },
   "Bridle": {
-    "reviewedOn": "2026-12-26",
-    "digest": "4185ce6bc51eadd9ac9b",
+    "reviewedOn": "2026-12-29",
+    "digest": "f26ee1c8b01375b31f00",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10890,7 +10927,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -10899,15 +10936,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the British fit study on the snaffle parts, reported fit problems and comfort against Britannica on the rider’s signals. Avoided treating all bridles as identical. Inspected Thowra_uk’s CC BY 2.0 cheekpiece and bit in profile and checked horse and study links, notes and viewer on both screens. No map subject.",
+    "notes": "Distinguished a common snaffle arrangement from the wider category. Checked bit placement and rein signals, professional reports and measured pressure at the tighter settings in eight horses. The chronology of early bits does not date the whole class of bridles. Checked Horse, related vocabulary, classification and destination. No distinct alias, paired card or fixed site. Inspected Thowra_uk’s CC BY 2.0 photograph and the ring, straps and blaze without inferring sex, age, breed or locality. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "4185ce6bc51eadd9ac9b",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the British fit study on the snaffle parts, reported fit problems and comfort against Britannica on the rider’s signals. Avoided treating all bridles as identical. Inspected Thowra_uk’s CC BY 2.0 cheekpiece and bit in profile and checked horse and study links, notes and viewer on both screens. No map subject.",
+        "issues": []
+      }
+    ]
   },
   "Calico": {
     "reviewedOn": "2026-12-26",

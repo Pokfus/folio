@@ -21340,7 +21340,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gwisil_Boksin": "d. 663 CE",
 "Beopheung_of_Silla": "514–540",
 "Jinheung_of_Silla": "534–576",
-"Bukhansan_Monument": "555 or 568",
+"Bukhansan_Monument": "555 CE or, more likely, late 568 CE",
 "Queen_Seondeok_of_Silla": "r. 632–647",
 "Cheomseongdae": "632–647",
 "Crowns_of_Silla": "c. 400–600 CE",
@@ -25060,7 +25060,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Auxiliary_cruiser": "In use by 1898",
 "Benben": "Attested under Pepi II, c. 2278 – 2184 BCE",
 "Block_statue": "From c. 1985 BCE into Roman times",
-"Bombard": "Large siege guns in Europe by 1412"
+"Bombard": "Large siege guns in Europe by 1412",
+"Bow_and_arrow": "Possible use c. 80,000 years ago"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
