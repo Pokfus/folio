@@ -1,5 +1,5 @@
 {
- "status": "All 18 recommendations approved and installed on work. Integrated release 1.2375.",
+ "status": "All 18 recommendations approved and installed on work. Integrated release 1.2379.",
  "baseline": "c9ff708301700e4d3d24aba0676f082703d48498",
  "history": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
  "protected_sha256": "579ea841581f4f1e1ae1f685d27634daa89ba10db1bf7fa809d56323904e959b",
@@ -613,9 +613,20 @@
  "CI": {
   "base_run": 52362344222,
   "distribution": "The accompanying atlas1200-ci.zip records the push SHA, run attempts, jobs, exceptions and assertion comparison. It is generated after the commit.",
-  "integrated_main_run": 52420903507
+  "first_integration_run": 52420903507,
+  "first_head": {
+   "sha": "07528d6b6685b75a9ecdb018d682b8a57a56d928",
+   "cancelled_push": 52425475768,
+   "pr_run": 52425481146,
+   "common": 193,
+   "new": 1,
+   "cleared": 3,
+   "targeted_retry": 162197344443,
+   "new_after_retry": 0
+  },
+  "integrated_main_run": 52431529806
  },
- "integrated": {
+ "first_integration": {
   "main": "d8e7260803a8a3b1e79a630072de90186efc549c",
   "work": "f32be90cb0cbe62245a5dd839ed568b5e23450d6",
   "version": "1.2375",
@@ -627,5 +638,16 @@
   "different_label_or_mark_frames": 0,
   "diagnostic_range_difference_frames": 20,
   "hubs_exact": 20
+ },
+ "integrated": {
+  "main": "215b6f6f66571727afa3cc7fe405308a93498a48",
+  "version": "1.2379",
+  "released": "2026-12-29T02:18Z",
+  "cards": 14082,
+  "glossary_terms": 17023,
+  "stale_reviews": 60,
+  "existing_pr": 1267,
+  "history_unchanged": true,
+  "atlas_data_unchanged": true
  }
 }
