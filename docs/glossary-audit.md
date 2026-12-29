@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2432 · ongoing.** 17,934 terms, 462 complete, 589 in research, 194 blocked, 16,689 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2434 · ongoing.** 18,032 terms, 462 complete, 589 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
+
+The 38 dated headings cover Gordon Allport’s life, studies, publications and the development of theories and tests. The other 62 describe concepts and patterns of behaviour without a single defining date. *Correspondence bias* and *Fundamental attribution error* have separate definitions and share a reference article. A dedicated article was unavailable for 28 terms.
+
+The image review added 11 card illustrations and ten glossary illustrations. The homeostasis card illustrates temperature regulation and the shared glossary entry retains its photograph. After two searches, 89 cards remain open for illustration. Commons limited some requests, several results were unrelated and the Allport portrait and Rorschach plates fell below the size threshold. The remaining card numbers are 703, 705–714, 716, 718, 720–751, 753–756, 758–759, 761–769, 771–777 and 779–800.
 
 Korea cards `ko-901`–`ko-1000` add 100 terms to the screening queue. Each answer has one unambiguous match. The name *gut ritual* keeps the ceremony separate from the anatomical sense of *gut*. The 34 dated headings identify periods, works or historical milestones. The other 66 cover practices, objects and concepts without a single defining date.
 

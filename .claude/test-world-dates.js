@@ -4,10 +4,12 @@
 const fs = require("node:fs"), path = require("node:path"), assert = require("node:assert/strict");
 const { chromium } = require("playwright");
 const { checkQuestion, words } = require("./check-questions.js");
+// --history limits the catalogue audit to History. The normal CI run includes Science.
+const historyOnly = process.argv.includes("--history");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
-  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, worldDateDetails, WORLD_DATE_RX, cardById,
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, worldDateDetails, historyDateText, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday,
     grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID,
     worldDateSource, worldDateChoices, CARD_TO_NODE, rootCollectionOf, sectionOf, cardLeaves, dueForecast };
@@ -96,7 +98,7 @@ const probe = `
       S.deckOpts["wh-neolithic"] = { order: "ordered", answerMode: "write", newPerDay: 1 };
     });
     console.log("Passed opt-in, inheritance, overrides, follow, reload, review and forecast.");
-    const audit = await page.evaluate(() => {
+    const audit = await page.evaluate(historyOnly => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
       const ids = new Set(), faults = [], empty = [], questions = [], counts = {};
       const panel = document.createElement("div");
@@ -109,6 +111,7 @@ const probe = `
         const collection = datesTest.rootCollectionOf(datesTest.CARD_TO_NODE[card.id]);
         const section = datesTest.sectionOf(collection.id);
         if (!["History", "Science"].includes(section) && rows.length) faults.push(card.id);
+        if (historyOnly && section === "Science") continue;
         if (rows.length) counts[collection.title] = (counts[collection.title] || 0) + rows.length;
         if (card.id.startsWith("wh-") && !rows.length) empty.push(card.id);
         if (rows.length > 4) faults.push(card.id);
@@ -121,6 +124,15 @@ const probe = `
               (collection.id !== "col-8" && q.includes("World History deck")) ||
               q.split('class="blank"').length !== 2 || !q.includes('class="date-term"') ||
               q.includes(row.answer) || prompts.has(q)) faults.push([row.id, q, row.answer]);
+          if (section === "History") {
+            panel.innerHTML = q;
+            const blank = panel.querySelector(".blank");
+            const answer = datesTest.historyDateText(row.answer);
+            if (panel.querySelector(".date-cue") || !blank || panel.textContent.includes(answer) ||
+                /[()[\]]|which date (?:completes|belongs)/i.test(panel.textContent)) faults.push([row.id, q]);
+            if (blank) blank.textContent = answer;
+            if (/[()[\]]/.test(panel.textContent)) faults.push([row.id, panel.textContent]);
+          }
           const details = datesTest.worldDateDetails(card.answerDate, row.answer);
           const remaining = dateValues(details);
           if (!allDates.includes(row.answer) || JSON.stringify(remaining) !== JSON.stringify(allDates.filter(d => d !== row.answer)) ||
@@ -135,7 +147,17 @@ const probe = `
       if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
           worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
       return { empty, faults, count: ids.size, counts, questions };
-    });
+    }, historyOnly);
+    const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
+      .map(([, q]) => q.replace(/<[^>]+>/g, ""));
+    const sparta = questionsFor("gr-231");
+    assert.match(sparta[0], /^Sparta, settled in _____, held two-fifths of the Peloponnese/);
+    assert.match(sparta[1], /empire during the years _____/);
+    assert.match(sparta[2], /lost its freedom to the Achaean League in _____/);
+    assert.match(questionsFor("wh-353")[3], /who died on _____/);
+    assert.match(questionsFor("jp-001")[0], /at least _____,/);
+    assert.match(questionsFor("us-001")[1], /census of _____/);
+    assert.match(questionsFor("wh-879")[3], /retook Fort Douaumont on _____/);
     assert.deepEqual(audit.faults, []);
     assert.deepEqual(audit.empty.sort(), ["wh-079","wh-192","wh-216","wh-229","wh-378","wh-379","wh-461","wh-471","wh-503","wh-608","wh-728"]);
     const issues = [];
@@ -144,7 +166,7 @@ const probe = `
       return words(q);
     });
     assert.deepEqual(issues, []);
-    console.log("Verified", audit.count, "History and Science date questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.", audit.counts);
+    console.log("Verified", audit.count, historyOnly ? "History date questions," : "History and Science date questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.", audit.counts);
 
     // Exercise live scheduling and collection-local choices outside World History too.
     await page.evaluate(() => {
@@ -170,12 +192,14 @@ const probe = `
           S.cards[parent].crit.push("2025-01-03");
           const date = cardById(row.id);
           const queue = updateWorldDateQueue([], { type: "card", id: parent }, parent, false);
-          if (visible().length !== i + 1 || date?.answer !== row.answer || queue[0] !== row.id ||
+          if (date?.answer !== datesTest.historyDateText(row.answer) ||
+              datesTest.worldDateKey(date.answer) !== datesTest.worldDateKey(row.answer) ||
+              visible().length !== i + 1 || queue[0] !== row.id ||
               cardLeaves(row.id)[0].id !== leaf) throw Error(row.id + " not offered after mastery");
           if (!i) {
             const choices = worldDateChoices(date, () => 0.4);
             const root = rootCollectionOf(CARD_TO_NODE[id]);
-            if (new Set(choices.map(c => c.answer)).size !== 4 ||
+            if (new Set(choices.map(c => c.answer)).size !== 4 || choices.some(c => /[()[\]]/.test(c.answer)) ||
                 choices.some(c => rootCollectionOf(CARD_TO_NODE[worldDateSource(c.id)]) !== root)) {
               throw Error(id + " has missing choices or a choice from another collection");
             }
@@ -339,7 +363,41 @@ const probe = `
       resetEntryProgress("wh-neolithic");
       if (S.cards["wh-124"] || S.cards[a] || S.cards[b]) throw Error("Reset left pending schedules");
     });
+    // Exercise the mobile reveal in both modes. Keep the two alternative
+    // starting years in the Chinese date without printing parentheses.
+    for (const [id, mode, expected] of [["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"]]) {
+      await page.evaluate(({ id, mode }) => {
+        const { S, route, NODE_BY_ID, cardLeaves, CARD_BY_ID, worldDateRows } = datesTest;
+        const learned = { status: "review", reps: 3, interval: 3, crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+        const leaf = cardLeaves(id)[0].id;
+        S.settings.era = "ce";
+        datesTest.applyEra();
+        S.active = [leaf];
+        S.deckOpts[leaf] = { order: "ordered", answerMode: mode, dataQuestions: true, newPerDay: 0 };
+        S.suspended = Object.fromEntries(NODE_BY_ID[leaf].cardIds.filter(x => x !== id).map(x => [x, true]));
+        S.cards = { [id]: { ...learned, due: Date.now() + 86400000 },
+          [worldDateRows(CARD_BY_ID[id])[0].id]: { ...learned, due: Date.now() - 86400000 } };
+        route("study", { scope: { type: "deck", id: leaf } });
+      }, { id, mode });
+      await question.locator(".date-term").waitFor();
+      if (mode === "write") {
+        await question.locator(".blank-input").fill("950 BC");
+        await reveal();
+      } else {
+        await options.filter({ hasText: expected }).click();
+        await page.waitForSelector(".grade.easy");
+      }
+      assert.equal(await question.locator(".blank-graded").textContent(), expected);
+      assert.doesNotMatch(await question.textContent(), /[()[\]]/);
+      assert.equal((await info())[0], expected);
+      if (mode === "write") {
+        assert.match(await question.textContent(), /Sparta, settled in c\. 950 BCE, held/);
+        if (process.env.DATE_SPARTA) await page.screenshot({ path: process.env.DATE_SPARTA });
+      } else assert.doesNotMatch((await info())[1], /475/);
+      await grade();
+      await page.waitForSelector(".session-summary");
+    }
     assert.deepEqual(errors, []);
-    console.log("Passed Jericho study, reveal, independent scheduling, undo, daily limits, choices, reload, lapse and reset.");
+    console.log("Passed study, reveal, independent scheduling, undo, daily limits, choices, reload, lapse, reset and mobile History questions.");
   } finally { await browser.close(); }
 })().catch(err => { console.error(err); process.exitCode = 1; });
