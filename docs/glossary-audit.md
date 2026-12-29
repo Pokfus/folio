@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2375 · ongoing.** 16,831 terms, 303 complete, 748 in research, 194 blocked, 15,586 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2377 · ongoing.** 16,928 terms, 303 complete, 748 in research, 194 blocked, 15,683 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+The 97 new Korea entries for ko-501 through ko-600 enter the screening queue. Three shared entries now cover the new cards as well. Yi Sun-sin and the Battle of Noryang also serve the Japan collection, and Joseon missions to China serves the China collection under the alias *yeonhaengsa*.
 
 Each of the 100 Biology cards from bio-201 to bio-300 has one unambiguous answer match. The 93 new terms enter the screening queue. Genetics, cancer, DNA, the double helix, the genome, the gene and RNA keep their existing keys and have revised descriptions and sources. The undated entries describe concepts, molecules, conditions or recurring processes. Heading dates identify Mendel’s lifetime and nine historical studies or discoveries. The sources give either 20 or 22 July 1822 for Mendel’s birth.
 

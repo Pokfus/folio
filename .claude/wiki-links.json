@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29T01:48Z",
+ "generated": "2026-12-29T02:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10702,
-  "redirect-broader": 946,
-  "redirect-variant": 551,
+  "ok": 10730,
+  "redirect-broader": 952,
+  "redirect-variant": 560,
   "section-redirect": 207,
-  "none": 1226,
-  "disambig-resolved": 109,
+  "none": 1281,
+  "disambig-resolved": 111,
   "disambiguation": 114,
   "list-page": 5,
   "undefined": 2,
@@ -107832,6 +107832,1038 @@
     "Dominance (genetics)",
     "Index of evolutionary biology articles"
    ]
+  },
+  "ko-502": {
+   "answer": "turtle ship",
+   "title": "Turtle ship",
+   "url": "https://en.wikipedia.org/wiki/Turtle_ship",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-503": {
+   "answer": "Yi Sun-sin’s first naval campaign",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Sun-sin",
+    "Immortal Admiral Yi Sun-sin",
+    "Imjin War",
+    "Joseon naval campaigns of 1592",
+    "Nanjung ilgi"
+   ]
+  },
+  "ko-504": {
+   "answer": "Battle of Hansan Island",
+   "title": "Battle of Hansan Island",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hansan_Island",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-505": {
+   "answer": "righteous armies",
+   "title": "Righteous armies",
+   "url": "https://en.wikipedia.org/wiki/Righteous_armies",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-506": {
+   "answer": "Joseon monk soldiers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Imjin War",
+    "History of Korea",
+    "Hyujeong",
+    "Im Gyeong-eop"
+   ]
+  },
+  "ko-507": {
+   "answer": "Ming intervention in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Imjin War",
+    "China in the Korean War",
+    "History of Sino-Korean relations",
+    "Three Great Campaigns of the Wanli Emperor"
+   ]
+  },
+  "ko-508": {
+   "answer": "Battle of Pyongyang",
+   "title": "Siege of Pyongyang (1593)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Pyongyang_(1593)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-509": {
+   "answer": "Siege of Jinju",
+   "title": "Siege of Jinju (1592)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jinju_(1592)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-510": {
+   "answer": "Imjin War peace negotiations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "Belgian Volunteer Corps for Korea",
+    "Imjin War",
+    "Korean Armistice Agreement",
+    "Pak Ŭijang"
+   ]
+  },
+  "ko-501": {
+   "answer": "Yi Sun-sin",
+   "title": "Yi Sun-sin",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-511": {
+   "answer": "Jeongyu War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Imjin War",
+    "Wŏn Kyun",
+    "Royal Tombs of the Joseon Dynasty",
+    "Yi Chŏngam",
+    "Fire Rooster"
+   ]
+  },
+  "ko-512": {
+   "answer": "Yi Sun-sin’s reinstatement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Sun-sin",
+    "Immortal Admiral Yi Sun-sin",
+    "Battle of Myeongnyang",
+    "Imjin War",
+    "Deng Zilong"
+   ]
+  },
+  "ko-513": {
+   "answer": "Battle of Myeongnyang",
+   "title": "Battle of Myeongnyang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-514": {
+   "answer": "Battle of Noryang",
+   "title": "Battle of Noryang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Noryang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-515": {
+   "answer": "Japanese withdrawal from Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Japan–South Korea trade dispute",
+    "Japan–Korea Treaty of 1905",
+    "Imjin War",
+    "Division of Korea"
+   ]
+  },
+  "ko-516": {
+   "answer": "human cost of the Imjin War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "War crimes in the Korean War",
+    "History of Korea",
+    "Aftermath of the Korean War",
+    "Mimizuka"
+   ]
+  },
+  "ko-517": {
+   "answer": "Korean captives in Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan–Korea disputes",
+    "Imjin War",
+    "North Korean abductions of Japanese citizens",
+    "Slavery in Korea",
+    "Korean influence on Japanese culture"
+   ]
+  },
+  "ko-518": {
+   "answer": "Korean potters in Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Anti-Japanese sentiment in Korea",
+    "Imjin War",
+    "Korean pottery and porcelain",
+    "Korean influence on Japanese culture",
+    "Culture of Korea"
+   ]
+  },
+  "ko-519": {
+   "answer": "East Asian aftermath of the Imjin War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Aftermath of the Korean War",
+    "Battle of the Imjin River",
+    "Korean War",
+    "Imjin War",
+    "Battle of Haengju"
+   ]
+  },
+  "ko-520": {
+   "answer": "Nanjung ilgi",
+   "title": "Nanjung ilgi",
+   "url": "https://en.wikipedia.org/wiki/Nanjung_ilgi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-521": {
+   "answer": "postwar Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean independence movement",
+    "History of Korea",
+    "Later Jin invasion of Joseon",
+    "Korean War"
+   ]
+  },
+  "ko-522": {
+   "answer": "Changdeokgung",
+   "title": "Changdeokgung",
+   "url": "https://en.wikipedia.org/wiki/Changdeokgung",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-523": {
+   "answer": "Gwanghaegun",
+   "title": "Gwanghaegun of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Gwanghaegun_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gwanghaegun"
+  },
+  "ko-524": {
+   "answer": "Gwanghaegun’s foreign policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gwanghaegun of Joseon",
+    "Joseon",
+    "Gojong of Korea",
+    "19th-century peasant rebellions in Korea",
+    "Injo of Joseon"
+   ]
+  },
+  "ko-525": {
+   "answer": "Injo Restoration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Injo of Joseon",
+    "Joseon",
+    "Gwanghaegun of Joseon",
+    "Gojong of Korea",
+    "House of Yi"
+   ]
+  },
+  "ko-526": {
+   "answer": "Injo",
+   "title": "Injo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Injo_of_Joseon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-527": {
+   "answer": "First Manchu invasion of Korea",
+   "title": "Later Jin invasion of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Later_Jin_invasion_of_Joseon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "First Manchu invasion of Korea"
+  },
+  "ko-528": {
+   "answer": "Second Manchu invasion of Korea",
+   "title": "Qing invasion of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Qing_invasion_of_Joseon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Second Manchu invasion of Korea"
+  },
+  "ko-529": {
+   "answer": "Siege of Namhansanseong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea",
+    "Qing invasion of Joseon",
+    "Korean fortress",
+    "Seoul",
+    "List of fortresses in Korea"
+   ]
+  },
+  "ko-530": {
+   "answer": "surrender at Samjeondo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Samjeondo Monument",
+    "Qing invasion of Joseon",
+    "Injo of Joseon",
+    "History of Sino-Korean relations",
+    "Joseon Army"
+   ]
+  },
+  "ko-531": {
+   "answer": "Joseon hostage princes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Qing invasion of Joseon",
+    "Joseon",
+    "Later Jin invasion of Joseon",
+    "History of Korea",
+    "Imjin War"
+   ]
+  },
+  "ko-532": {
+   "answer": "yeonhaengsa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon"
+   ]
+  },
+  "ko-534": {
+   "answer": "Daebodan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Changdeokgung"
+   ]
+  },
+  "ko-535": {
+   "answer": "Little China",
+   "title": "Little China (ideology)",
+   "url": "https://en.wikipedia.org/wiki/Little_China_(ideology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-536": {
+   "answer": "Gyeongsin famine",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kyŏngsin Famine",
+    "Those Who Cross the Line",
+    "Yi In-jwa's Rebellion",
+    "Sexagenary cycle"
+   ]
+  },
+  "ko-537": {
+   "answer": "yangjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Route 13 (South Korea)",
+    "Kwon Chang-hoon",
+    "National Route 37 (South Korea)",
+    "National Route 33 (South Korea)"
+   ]
+  },
+  "ko-538": {
+   "answer": "Daedongbeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Yuk",
+    "Silhak"
+   ]
+  },
+  "ko-539": {
+   "answer": "Five Military Commands",
+   "title": "Five Army Camps",
+   "url": "https://en.wikipedia.org/wiki/Five_Army_Camps",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-540": {
+   "answer": "jongbeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-533": {
+   "answer": "northern expedition plan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Qing invasion of Joseon",
+    "Hyojong of Joseon",
+    "South Korea",
+    "523",
+    "Korea"
+   ]
+  },
+  "ko-541": {
+   "answer": "bungdang politics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Political factions of Joseon",
+    "Military Training Agency"
+   ]
+  },
+  "ko-543": {
+   "answer": "Easterners and Westerners",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Easterners (Korean political faction)",
+    "Joseon",
+    "Westerners (Korean political faction)",
+    "Sarim",
+    "Korean Confucianism"
+   ]
+  },
+  "ko-544": {
+   "answer": "Southerners and Northerners",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Political factions of Joseon",
+    "North Korean occupation of South Korea",
+    "Northerners (Korean political faction)",
+    "Westerners (Korean political faction)",
+    "Easterners (Korean political faction)"
+   ]
+  },
+  "ko-545": {
+   "answer": "Noron and Soron",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Soron (Korean political faction)",
+    "Joseon",
+    "Gyeongjong of Joseon",
+    "Sarim",
+    "Sukjong of Joseon"
+   ]
+  },
+  "ko-546": {
+   "answer": "Yesong controversies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hyeonjong of Joseon",
+    "UN offensive into North Korea",
+    "Westerners (Korean political faction)",
+    "Queen Jangnyeol",
+    "Easterners (Korean political faction)"
+   ]
+  },
+  "ko-547": {
+   "answer": "Gisa reversal",
+   "title": "Gisa Hwanguk",
+   "url": "https://en.wikipedia.org/wiki/Gisa_Hwanguk",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-548": {
+   "answer": "literati purges",
+   "title": "Korean literati purges",
+   "url": "https://en.wikipedia.org/wiki/Korean_literati_purges",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Literati purges"
+  },
+  "ko-549": {
+   "answer": "Jo Gwang-jo",
+   "title": "Cho Kwangjo",
+   "url": "https://en.wikipedia.org/wiki/Cho_Kwangjo",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jo Gwang-jo"
+  },
+  "ko-550": {
+   "answer": "Sukjong",
+   "title": "Sukjong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Sukjong_of_Joseon",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Sukjong"
+  },
+  "ko-542": {
+   "answer": "dispute over the personnel secretaryship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of China",
+    "Politics of China",
+    "Foreign relations of China",
+    "Han Chinese",
+    "Xi Jinping"
+   ]
+  },
+  "ko-551": {
+   "answer": "hwanguk",
+   "title": "Hwan-guk",
+   "url": "https://en.wikipedia.org/wiki/Hwan-guk",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Hwanguk"
+  },
+  "ko-552": {
+   "answer": "Jang Huibin",
+   "title": "Huibin Jang",
+   "url": "https://en.wikipedia.org/wiki/Huibin_Jang",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jang Huibin"
+  },
+  "ko-553": {
+   "answer": "Yeongjo",
+   "title": "Yeongjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Yeongjo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yeongjo"
+  },
+  "ko-554": {
+   "answer": "Tangpyeong policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tangpyeong-chae",
+    "Jeongjo of Joseon",
+    "Yeongjo of Joseon",
+    "100 Great People Who Made Korea Shine",
+    "Yi In-jwa's Rebellion"
+   ]
+  },
+  "ko-555": {
+   "answer": "Crown Prince Sado",
+   "title": "Crown Prince Sado",
+   "url": "https://en.wikipedia.org/wiki/Crown_Prince_Sado",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-556": {
+   "answer": "Imo tragedy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Asia South Korea",
+    "United Nations and South Korea",
+    "MV Sewol",
+    "Timeline of the 2026 Iran war",
+    "List of Latin phrases (full)"
+   ]
+  },
+  "ko-557": {
+   "answer": "Jeongjo",
+   "title": "Jeongjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Jeongjo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jeongjo"
+  },
+  "ko-558": {
+   "answer": "Jangyongyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jeongjo of Joseon",
+    "Joseon Army",
+    "Royal Defense Command",
+    "Five Army Camps"
+   ]
+  },
+  "ko-559": {
+   "answer": "Hwaseong Fortress",
+   "title": "Hwaseong Fortress",
+   "url": "https://en.wikipedia.org/wiki/Hwaseong_Fortress",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-560": {
+   "answer": "Kyujanggak",
+   "title": "Kyujanggak",
+   "url": "https://en.wikipedia.org/wiki/Kyujanggak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-563": {
+   "answer": "Andong Kim clan",
+   "title": "Andong Kim clan",
+   "url": "https://en.wikipedia.org/wiki/Andong_Kim_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-565": {
+   "answer": "Border Defence Council",
+   "title": "Bibyeonsa",
+   "url": "https://en.wikipedia.org/wiki/Bibyeonsa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-561": {
+   "answer": "Sunjo",
+   "title": "Sunjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Sunjo_of_Joseon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-562": {
+   "answer": "sedo politics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "History of Korea",
+    "Jeongjo of Joseon",
+    "19th-century peasant rebellions in Korea",
+    "Kim Jo-sun (politician)"
+   ]
+  },
+  "ko-564": {
+   "answer": "Heonjong",
+   "title": "Heonjong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Heonjong_of_Joseon",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Heonjong"
+  },
+  "ko-566": {
+   "answer": "Silhak",
+   "title": "Silhak",
+   "url": "https://en.wikipedia.org/wiki/Silhak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-567": {
+   "answer": "Yi Su-gwang",
+   "title": "Yi Sugwang",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sugwang",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yi Su-gwang"
+  },
+  "ko-568": {
+   "answer": "Yu Hyeongwon",
+   "title": "Yu Hyeong-won",
+   "url": "https://en.wikipedia.org/wiki/Yu_Hyeong-won",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yu Hyeongwon"
+  },
+  "ko-569": {
+   "answer": "Yi Ik",
+   "title": "Yi Ik",
+   "url": "https://en.wikipedia.org/wiki/Yi_Ik",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-570": {
+   "answer": "yeojeon system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-571": {
+   "answer": "Northern Learning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea",
+    "South Korea",
+    "Goyang",
+    "Korean War",
+    "Catholic Church in North Korea"
+   ]
+  },
+  "ko-572": {
+   "answer": "Bak Jiwon",
+   "title": "Pak Chiwŏn (philosopher)",
+   "url": "https://en.wikipedia.org/wiki/Pak_Chiw%C5%8Fn_(philosopher)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-573": {
+   "answer": "Bak Jega",
+   "title": "Pak Chega",
+   "url": "https://en.wikipedia.org/wiki/Pak_Chega",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bak Jega"
+  },
+  "ko-574": {
+   "answer": "Hong Daeyong",
+   "title": "Hong Taeyong",
+   "url": "https://en.wikipedia.org/wiki/Hong_Taeyong",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hong Dae-yong"
+  },
+  "ko-575": {
+   "answer": "Jeong Yagyong",
+   "title": "Chŏng Yagyong",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Fng_Yagyong",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-576": {
+   "answer": "Dasan Chodang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Baengnyeonsa",
+    "Chŏng Yagyong",
+    "List of neighborhoods in South Korea",
+    "Seungpyeong Budaebuin"
+   ]
+  },
+  "ko-577": {
+   "answer": "Mongmin simseo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sungkyunkwan University"
+   ]
+  },
+  "ko-578": {
+   "answer": "Gyeongse yupyo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sungkyunkwan University",
+    "Jeon Bong-jun"
+   ]
+  },
+  "ko-580": {
+   "answer": "Daedongyeojido",
+   "title": "Daedongyeojido",
+   "url": "https://en.wikipedia.org/wiki/Daedongyeojido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-579": {
+   "answer": "An Jeong-bok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yoo Jeong-bok",
+    "Oh Jeong-bok",
+    "Seo Jeong-yeon",
+    "Roh Jeong-eui",
+    "Bedevilled (2010 film)"
+   ]
+  },
+  "ko-581": {
+   "answer": "Seohak",
+   "title": "Seohak",
+   "url": "https://en.wikipedia.org/wiki/Seohak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-582": {
+   "answer": "Yi Seung-hun",
+   "title": "Yi Sŭnghun",
+   "url": "https://en.wikipedia.org/wiki/Yi_S%C5%ADnghun",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yi Seung-hun"
+  },
+  "ko-583": {
+   "answer": "Myeongnyebang community",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-584": {
+   "answer": "Sinyu Persecution",
+   "title": "Catholic Persecution of 1801",
+   "url": "https://en.wikipedia.org/wiki/Catholic_Persecution_of_1801",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sinyu Persecution"
+  },
+  "ko-585": {
+   "answer": "Yeoyudang jeonseo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-586": {
+   "answer": "Sinhae tonggong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-587": {
+   "answer": "red ginseng",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ginseng",
+    "Ginseng tea",
+    "Panax ginseng",
+    "Korea Ginseng Corporation",
+    "American ginseng"
+   ]
+  },
+  "ko-588": {
+   "answer": "sweet potato",
+   "title": "Sweet potato",
+   "url": "https://en.wikipedia.org/wiki/Sweet_potato",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-589": {
+   "answer": "jangsi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gukbap"
+   ]
+  },
+  "ko-590": {
+   "answer": "Kaesong merchants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kaesong Wang clan",
+    "North Korea",
+    "Goryeo",
+    "Korea",
+    "Islam in Korea"
+   ]
+  },
+  "ko-591": {
+   "answer": "gongin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kanggye"
+   ]
+  },
+  "ko-592": {
+   "answer": "silver mining in Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Albert Wilder Taylor",
+    "Haifukiho",
+    "Global silver trade from the 16th to 19th centuries",
+    "Bank of Chōsen",
+    "History of Asia"
+   ]
+  },
+  "ko-593": {
+   "answer": "brass casting in Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean mun",
+    "Yeopjeon",
+    "Mother coin",
+    "Korean shamanism",
+    "Dangbaekjeon"
+   ]
+  },
+  "ko-594": {
+   "answer": "Sangpyeong Tongbo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon Tongbo",
+    "Korean numismatic charm",
+    "Korean mun",
+    "Korean currency",
+    "Huachuanqian"
+   ]
+  },
+  "ko-595": {
+   "answer": "nobi jongmobeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-596": {
+   "answer": "emancipation of the gongnobi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-597": {
+   "answer": "surname adoption in Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean clans",
+    "History of Korea",
+    "Korea under Japanese rule",
+    "Empress Myeongseong",
+    "Korean name"
+   ]
+  },
+  "ko-598": {
+   "answer": "gongmyeongcheop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yangban",
+    "Shin Shin-ae"
+   ]
+  },
+  "ko-599": {
+   "answer": "population growth in later Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Korea under Japanese rule",
+    "Slavery in Korea",
+    "Christianity in Korea",
+    "Demographics of South Korea"
+   ]
+  },
+  "ko-600": {
+   "answer": "hyangyak",
+   "title": "Hyangyak",
+   "url": "https://en.wikipedia.org/wiki/Hyangyak",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

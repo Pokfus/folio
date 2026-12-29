@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10702 | the title is the article |
-| `redirect-variant` | 551 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 109 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 10730 | the title is the article |
+| `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 946 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 952 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 114 | only a disambiguation page; no link could be chosen |
-| `none` | 1226 | nothing matched; no link |
+| `none` | 1281 | nothing matched; no link |
 
-**12328 of 13882 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12373 of 13982 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (946)
+## Redirected to a differently named article — check each (952)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -562,6 +562,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-491` **Akhak gwebeom** → [Akhak kwebŏm](https://en.wikipedia.org/wiki/Akhak_kweb%C5%8Fm) (from `Akhak gwebeom`)
 - `ko-492` **Dohwaseo** → [Tohwasŏ](https://en.wikipedia.org/wiki/Tohwas%C5%8F) (from `Dohwaseo`)
 - `ko-493` **An Gyeon** → [An Kyŏn](https://en.wikipedia.org/wiki/An_Ky%C5%8Fn) (from `An Gyeon`)
+- `ko-527` **First Manchu invasion of Korea** → [Later Jin invasion of Joseon](https://en.wikipedia.org/wiki/Later_Jin_invasion_of_Joseon) (from `First Manchu invasion of Korea`)
+- `ko-528` **Second Manchu invasion of Korea** → [Qing invasion of Joseon](https://en.wikipedia.org/wiki/Qing_invasion_of_Joseon) (from `Second Manchu invasion of Korea`)
+- `ko-549` **Jo Gwang-jo** → [Cho Kwangjo](https://en.wikipedia.org/wiki/Cho_Kwangjo) (from `Jo Gwang-jo`)
+- `ko-573` **Bak Jega** → [Pak Chega](https://en.wikipedia.org/wiki/Pak_Chega) (from `Bak Jega`)
+- `ko-574` **Hong Daeyong** → [Hong Taeyong](https://en.wikipedia.org/wiki/Hong_Taeyong) (from `Hong Dae-yong`)
+- `ko-584` **Sinyu Persecution** → [Catholic Persecution of 1801](https://en.wikipedia.org/wiki/Catholic_Persecution_of_1801) (from `Sinyu Persecution`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -991,7 +997,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (109)
+## Settled from a disambiguation page (111)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1060,6 +1066,8 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ko-261` **Seon** → [Korean Seon](https://en.wikipedia.org/wiki/Korean_Seon) (via the disambiguation page `Seon`)
 - `ko-277` **Dongdan** → [Dongdan Kingdom](https://en.wikipedia.org/wiki/Dongdan_Kingdom) (via the disambiguation page `Dongdan`)
 - `ko-302` **Seongjong** → [Seongjong of Goryeo](https://en.wikipedia.org/wiki/Seongjong_of_Goryeo) (via the disambiguation page `Seongjong`)
+- `ko-550` **Sukjong** → [Sukjong of Joseon](https://en.wikipedia.org/wiki/Sukjong_of_Joseon) (via the disambiguation page `Sukjong`)
+- `ko-564` **Heonjong** → [Heonjong of Joseon](https://en.wikipedia.org/wiki/Heonjong_of_Joseon) (via the disambiguation page `Heonjong`)
 - `pal-682` **scales** → [Scale (social sciences)](https://en.wikipedia.org/wiki/Scale_(social_sciences)) (via the disambiguation page `Scale`)
 - `ps-027` **nativism** → [Psychological nativism](https://en.wikipedia.org/wiki/Psychological_nativism) (via the disambiguation page `Nativism`)
 - `ps-336` **sensation** → [Sense](https://en.wikipedia.org/wiki/Sense) (via the disambiguation page `Sensation`)
@@ -1461,7 +1469,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1226)
+## No article found (1281)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2391,6 +2399,61 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-489` **Gyoseogwan**
 - `ko-490` **Sanhak gyemong** — search suggests `List of Treasures of South Korea (1995–1999)`
 - `ko-495` **Bunwon** — search suggests `Gwangju, Gyeonggi`, `Joseon`, `Korean Martyrs`, `Joseon white porcelain`, `Goddess of Fire`
+- `ko-503` **Yi Sun-sin’s first naval campaign** — search suggests `Yi Sun-sin`, `Immortal Admiral Yi Sun-sin`, `Imjin War`, `Joseon naval campaigns of 1592`, `Nanjung ilgi`
+- `ko-506` **Joseon monk soldiers** — search suggests `Joseon`, `Imjin War`, `History of Korea`, `Hyujeong`, `Im Gyeong-eop`
+- `ko-507` **Ming intervention in Korea** — search suggests `Joseon`, `Imjin War`, `China in the Korean War`, `History of Sino-Korean relations`, `Three Great Campaigns of the Wanli Emperor`
+- `ko-510` **Imjin War peace negotiations** — search suggests `Korean War`, `Belgian Volunteer Corps for Korea`, `Imjin War`, `Korean Armistice Agreement`, `Pak Ŭijang`
+- `ko-511` **Jeongyu War** — search suggests `Imjin War`, `Wŏn Kyun`, `Royal Tombs of the Joseon Dynasty`, `Yi Chŏngam`, `Fire Rooster`
+- `ko-512` **Yi Sun-sin’s reinstatement** — search suggests `Yi Sun-sin`, `Immortal Admiral Yi Sun-sin`, `Battle of Myeongnyang`, `Imjin War`, `Deng Zilong`
+- `ko-515` **Japanese withdrawal from Korea** — search suggests `Korea under Japanese rule`, `Japan–South Korea trade dispute`, `Japan–Korea Treaty of 1905`, `Imjin War`, `Division of Korea`
+- `ko-516` **human cost of the Imjin War** — search suggests `Korean War`, `War crimes in the Korean War`, `History of Korea`, `Aftermath of the Korean War`, `Mimizuka`
+- `ko-517` **Korean captives in Japan** — search suggests `Japan–Korea disputes`, `Imjin War`, `North Korean abductions of Japanese citizens`, `Slavery in Korea`, `Korean influence on Japanese culture`
+- `ko-518` **Korean potters in Japan** — search suggests `Anti-Japanese sentiment in Korea`, `Imjin War`, `Korean pottery and porcelain`, `Korean influence on Japanese culture`, `Culture of Korea`
+- `ko-519` **East Asian aftermath of the Imjin War** — search suggests `Aftermath of the Korean War`, `Battle of the Imjin River`, `Korean War`, `Imjin War`, `Battle of Haengju`
+- `ko-521` **postwar Joseon** — search suggests `Korea under Japanese rule`, `Korean independence movement`, `History of Korea`, `Later Jin invasion of Joseon`, `Korean War`
+- `ko-524` **Gwanghaegun’s foreign policy** — search suggests `Gwanghaegun of Joseon`, `Joseon`, `Gojong of Korea`, `19th-century peasant rebellions in Korea`, `Injo of Joseon`
+- `ko-525` **Injo Restoration** — search suggests `Injo of Joseon`, `Joseon`, `Gwanghaegun of Joseon`, `Gojong of Korea`, `House of Yi`
+- `ko-529` **Siege of Namhansanseong** — search suggests `Korea`, `Qing invasion of Joseon`, `Korean fortress`, `Seoul`, `List of fortresses in Korea`
+- `ko-530` **surrender at Samjeondo** — search suggests `Samjeondo Monument`, `Qing invasion of Joseon`, `Injo of Joseon`, `History of Sino-Korean relations`, `Joseon Army`
+- `ko-531` **Joseon hostage princes** — search suggests `Qing invasion of Joseon`, `Joseon`, `Later Jin invasion of Joseon`, `History of Korea`, `Imjin War`
+- `ko-532` **yeonhaengsa** — search suggests `Joseon`
+- `ko-533` **northern expedition plan** — search suggests `Qing invasion of Joseon`, `Hyojong of Joseon`, `South Korea`, `523`, `Korea`
+- `ko-534` **Daebodan** — search suggests `Changdeokgung`
+- `ko-536` **Gyeongsin famine** — search suggests `Kyŏngsin Famine`, `Those Who Cross the Line`, `Yi In-jwa's Rebellion`, `Sexagenary cycle`
+- `ko-537` **yangjeon** — search suggests `National Route 13 (South Korea)`, `Kwon Chang-hoon`, `National Route 37 (South Korea)`, `National Route 33 (South Korea)`
+- `ko-538` **Daedongbeop** — search suggests `Kim Yuk`, `Silhak`
+- `ko-540` **jongbeop**
+- `ko-541` **bungdang politics** — search suggests `Political factions of Joseon`, `Military Training Agency`
+- `ko-542` **dispute over the personnel secretaryship** — search suggests `Economy of China`, `Politics of China`, `Foreign relations of China`, `Han Chinese`, `Xi Jinping`
+- `ko-543` **Easterners and Westerners** — search suggests `Easterners (Korean political faction)`, `Joseon`, `Westerners (Korean political faction)`, `Sarim`, `Korean Confucianism`
+- `ko-544` **Southerners and Northerners** — search suggests `Political factions of Joseon`, `North Korean occupation of South Korea`, `Northerners (Korean political faction)`, `Westerners (Korean political faction)`, `Easterners (Korean political faction)`
+- `ko-545` **Noron and Soron** — search suggests `Soron (Korean political faction)`, `Joseon`, `Gyeongjong of Joseon`, `Sarim`, `Sukjong of Joseon`
+- `ko-546` **Yesong controversies** — search suggests `Hyeonjong of Joseon`, `UN offensive into North Korea`, `Westerners (Korean political faction)`, `Queen Jangnyeol`, `Easterners (Korean political faction)`
+- `ko-554` **Tangpyeong policy** — search suggests `Tangpyeong-chae`, `Jeongjo of Joseon`, `Yeongjo of Joseon`, `100 Great People Who Made Korea Shine`, `Yi In-jwa's Rebellion`
+- `ko-556` **Imo tragedy** — search suggests `Asia South Korea`, `United Nations and South Korea`, `MV Sewol`, `Timeline of the 2026 Iran war`, `List of Latin phrases (full)`
+- `ko-558` **Jangyongyeong** — search suggests `Jeongjo of Joseon`, `Joseon Army`, `Royal Defense Command`, `Five Army Camps`
+- `ko-562` **sedo politics** — search suggests `Joseon`, `History of Korea`, `Jeongjo of Joseon`, `19th-century peasant rebellions in Korea`, `Kim Jo-sun (politician)`
+- `ko-570` **yeojeon system**
+- `ko-571` **Northern Learning** — search suggests `Korea`, `South Korea`, `Goyang`, `Korean War`, `Catholic Church in North Korea`
+- `ko-576` **Dasan Chodang** — search suggests `Baengnyeonsa`, `Chŏng Yagyong`, `List of neighborhoods in South Korea`, `Seungpyeong Budaebuin`
+- `ko-577` **Mongmin simseo** — search suggests `Sungkyunkwan University`
+- `ko-578` **Gyeongse yupyo** — search suggests `Sungkyunkwan University`, `Jeon Bong-jun`
+- `ko-579` **An Jeong-bok** — search suggests `Yoo Jeong-bok`, `Oh Jeong-bok`, `Seo Jeong-yeon`, `Roh Jeong-eui`, `Bedevilled (2010 film)`
+- `ko-583` **Myeongnyebang community**
+- `ko-585` **Yeoyudang jeonseo**
+- `ko-586` **Sinhae tonggong**
+- `ko-587` **red ginseng** — search suggests `Ginseng`, `Ginseng tea`, `Panax ginseng`, `Korea Ginseng Corporation`, `American ginseng`
+- `ko-589` **jangsi** — search suggests `Gukbap`
+- `ko-590` **Kaesong merchants** — search suggests `Kaesong Wang clan`, `North Korea`, `Goryeo`, `Korea`, `Islam in Korea`
+- `ko-591` **gongin** — search suggests `Kanggye`
+- `ko-592` **silver mining in Joseon** — search suggests `Albert Wilder Taylor`, `Haifukiho`, `Global silver trade from the 16th to 19th centuries`, `Bank of Chōsen`, `History of Asia`
+- `ko-593` **brass casting in Joseon** — search suggests `Korean mun`, `Yeopjeon`, `Mother coin`, `Korean shamanism`, `Dangbaekjeon`
+- `ko-594` **Sangpyeong Tongbo** — search suggests `Joseon Tongbo`, `Korean numismatic charm`, `Korean mun`, `Korean currency`, `Huachuanqian`
+- `ko-595` **nobi jongmobeop**
+- `ko-596` **emancipation of the gongnobi**
+- `ko-597` **surname adoption in Joseon** — search suggests `Korean clans`, `History of Korea`, `Korea under Japanese rule`, `Empress Myeongseong`, `Korean name`
+- `ko-598` **gongmyeongcheop** — search suggests `Yangban`, `Shin Shin-ae`
+- `ko-599` **population growth in later Joseon** — search suggests `Joseon`, `Korea under Japanese rule`, `Slavery in Korea`, `Christianity in Korea`, `Demographics of South Korea`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
