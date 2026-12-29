@@ -5555,6 +5555,7 @@
     Vacuum: { roots: ["astro"], tags: ["astronomy", "physics"] },
     Orbital_eccentricity: { roots: ["astro"], tags: ["astronomy"] },
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Ceres_(dwarf_planet)": { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     /* 2026-12-04, on request (pal-731: "the word 'moon' should never be gloss linked except in the Astronomy collection" — its "half-moon-shaped
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
@@ -5597,7 +5598,7 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     // These names refer to Solar System bodies in Astronomy.
-    astro: { "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
+    astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
@@ -5693,11 +5694,13 @@
     Object.keys(GLOSS_REDIRECT_ANCIENT).forEach((k) => { const r = GLOSS_REDIRECT_ANCIENT[k]; if (y >= r[1]) anc[k] = r[0]; });
     return Object.keys(anc).length ? Object.assign(anc, own || {}) : own;
   }
-  function glossScopedOff(cardId, text) {
+  function glossScopedOff(cardId, text, hostKey) {
     const root = cardId ? cardCollectionRoot(cardId) : null, rid = root && root.id;
     return Object.keys(GLOSS_ONLY_IN).filter((k) => {
       const r = GLOSS_ONLY_IN[k];
       if (rid && r.roots.includes(rid)) return false;
+      // Only terms that opt in may also link from a popup with matching subject tags.
+      if (hostKey && r.popup && glossScopedOk(k, hostKey)) return false;
       return !(r.text && text && r.text.test(text));
     });
   }
@@ -5712,7 +5715,7 @@
     const answerKey = answer ? ((idx.byAnySurface || idx.byName)[answer] || idx.byName[answer]) : null;
     if (answerKey) linked.add(answerKey);
     if (offKeys && offKeys.length) offKeys.forEach((k) => linked.add(k));   // terms the editor removed in this card's background — keep them un-linked
-    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "").forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
+    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "", hostKey).forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
     // respect hand-added links already in the source: don't auto-link a term the editor linked manually
     rootEl.querySelectorAll(".ttip[data-k]").forEach((sp) => linked.add(sp.getAttribute("data-k")));
     // gather eligible text nodes in document order (skip links + the answer term)
@@ -5732,7 +5735,7 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
-    // A glossary popup has no card collection. Limit the moon readings to
+    // A glossary popup has no card collection. Limit Solar System readings to
     // the exact names in astronomy entries, leaving mythological plurals alone.
     const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
@@ -5755,7 +5758,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
-        if (astronomy && (surface === "Titan" || surface === "Rhea")) key = GLOSS_REDIRECT_IN.astro[key] || key;
+        if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
            Go-Shirakawa at its SECOND mention). The pattern is case-insensitive, so "emperor Go-Shirakawa" matched the

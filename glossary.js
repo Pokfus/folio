@@ -25628,7 +25628,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Pochonbo": "4 June 1937",
 "June_Tenth_Movement": "10 June 1926",
 "Gwangju_Student_Independence_Movement": "3 November 1929 – 1930",
-"State_General_Mobilization_Law": "1 April 1938"
+"State_General_Mobilization_Law": "1 April 1938",
+"Ceres_(dwarf_planet)": "Discovered 1 January 1801"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37605,7 +37606,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Communist_Party_of_Korea": ["Korean Communist Party"],
 "Battle_of_Pochonbo": ["Pochonbo raid","Battle of Bocheonbo"],
 "June_Tenth_Movement": ["June 10 Movement","June 10th Movement"],
-"Gwangju_Student_Independence_Movement": ["Gwangju Student Movement","Gwangju Students Independence Movement","Kwangju Student Movement"]
+"Gwangju_Student_Independence_Movement": ["Gwangju Student Movement","Gwangju Students Independence Movement","Kwangju Student Movement"],
+"Ceres_(dwarf_planet)": ["Ceres","1 Ceres"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -55168,7 +55170,8 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
 "One_gene–one_enzyme_hypothesis": "One gene, one enzyme hypothesis",
 "Silent_missense_and_nonsense_mutations": "Silent, missense and nonsense mutations",
 "Coma_(comet)": "Cometary coma",
-"Centaur_(small_Solar_System_body)": "Centaur object"
+"Centaur_(small_Solar_System_body)": "Centaur object",
+"Ceres_(dwarf_planet)": "Ceres (dwarf planet)"
 });
 
 /* ============================================================================

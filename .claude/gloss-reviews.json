@@ -6712,10 +6712,10 @@
     ]
   },
   "Ceres_(dwarf_planet)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "74e1aabe43a7fbf7ff68",
-    "cardDigest": null,
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "c5c320e92146d68817cc",
+    "cardDigest": "37d79e214fa302bd4849",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -6724,24 +6724,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "na",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Verified the 1801 discovery and 2015 visit with NASA and checked the 92 km Occator diameter and salt interpretation in the OpenStax figure. The Cowart image is of the Haulani hemisphere, so the caption avoids presenting it as an Occator detail. Kept the dwarf-planet qualifier separate from the deity. The body is not an Earth site.",
+    "notes": "Distinguished discovery in Palermo from formation, the IAU vote and orbital capture. Checked Piazzi’s first name against NASA and Britannica, the day of the vote against Britt and the salt identification against JPL. Restored astro-195, clarified both headings, restricted Ceres to astronomy contexts and checked 1 Ceres, the namesake goddess, article and related bodies. No terrestrial Atlas window. Compared both crops to Cowart’s filter composite of 4 May 2015. Haulani is visible, not the Occator feature described. Credited the processing under CC BY 2.0 separately from NASA imagery. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "74e1aabe43a7fbf7ff68",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Verified the 1801 discovery and 2015 visit with NASA and checked the 92 km Occator diameter and salt interpretation in the OpenStax figure. The Cowart image is of the Haulani hemisphere, so the caption avoids presenting it as an Occator detail. Kept the dwarf-planet qualifier separate from the deity. The body is not an Earth site.",
+        "issues": []
+      }
+    ]
   },
   "Charon_(moon)": {
     "reviewedOn": "2026-12-26",
@@ -7244,10 +7264,10 @@
     ]
   },
   "Centriole": {
-    "reviewedOn": "2026-12-26",
-    "digest": "cd3c1748c893bedc3421",
-    "cardDigest": "c2057f463489e489e4e7",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "d9edcff953ac18b27a9d",
+    "cardDigest": "467c8124bbfd626a9975",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7256,24 +7276,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Clark’s nine triplets and division experiment with NHGRI and bio-128. Distinguished each cylinder from the centrosome. Checked the perpendicular pair in BruceBlaus’s CC BY 3.0 diagram, microtubule link and article, then opened notes and the viewer on both screens. Subcellular structure without a map location.",
+    "notes": "Checked Clark and NHGRI against Loncarek and Bettencourt-Dias on typical triplets, 500 nm length and diversity, and Kobayashi and Dynlacht on the older centriole and sensory cilium. Revised bio-128 to distinguish the pair from its surrounding material and allow formation without a template. A structure has no single historical date or map location. Verified singular and plural, biology tags, article, related cell terms and the labelled cylinders in the BruceBlaus illustration under CC BY 3.0. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "cd3c1748c893bedc3421",
+        "cardDigest": "c2057f463489e489e4e7",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Clark’s nine triplets and division experiment with NHGRI and bio-128. Distinguished each cylinder from the centrosome. Checked the perpendicular pair in BruceBlaus’s CC BY 3.0 diagram, microtubule link and article, then opened notes and the viewer on both screens. Subcellular structure without a map location.",
+        "issues": []
+      }
+    ]
   },
   "Artery": {
     "reviewedOn": "2026-12-28",
@@ -8004,19 +8044,19 @@
     ]
   },
   "Charcoal": {
-    "reviewedOn": "2026-12-26",
-    "digest": "0fd143a6edc729aae20a",
+    "reviewedOn": "2026-12-29",
+    "digest": "6cfa2858082edc798c0c",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "retained",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -8025,15 +8065,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read FAO on air regulation, drying, decomposition and cooling and the archaeometallurgical review on reducing conditions. Cross-checked Cassiterite and the bronze link. Inspected surface grain and cracks in Dati Bendo’s European Commission photograph under CC BY 4.0, including caption and viewer in both layouts. Neither a specific kiln nor a place.",
+    "notes": "Compared the FAO kiln account with Britannica and read the four alloying routes in Oudbashi, Emami and Davami. The covered crucible illustrates one possible route. No single date or site describes the material across uses. Verified technology and archaeology tags, article, surface, copper, bronze and cassiterite links, absence of an answer card and the European Commission credit for Dati Bendo’s CC BY 4.0 photograph. Kept the visible cracked ends and grain, without attributing a species or kiln. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "0fd143a6edc729aae20a",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read FAO on air regulation, drying, decomposition and cooling and the archaeometallurgical review on reducing conditions. Cross-checked Cassiterite and the bronze link. Inspected surface grain and cracks in Dati Bendo’s European Commission photograph under CC BY 4.0, including caption and viewer in both layouts. Neither a specific kiln nor a place.",
+        "issues": []
+      }
+    ]
   },
   "Castor_oil": {
     "reviewedOn": "2026-12-26",

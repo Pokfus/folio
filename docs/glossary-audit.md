@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2407 · ongoing.** 17,102 terms, 452 complete, 599 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2408 · ongoing.** 17,102 terms, 455 complete, 596 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
@@ -23,7 +23,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Centriole (`Centriole`) in object-005, followed by Ceres (`Ceres_(dwarf_planet)`) and Charcoal. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Charioteer of Delphi (`Charioteer_of_Delphi`) in object-005, followed by Charon, Cheonsang Yeolcha Bunyajido and Cheugugi. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -810,3 +810,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2406 · 452 complete, 599 in research, 194 blocked.** Integrated the Home changes from #1278 at `a501c3ee6`. The branch and `215b6f6f6` both passed 33 of 34 Atlas fallback checks. The worst measured task took 184 ms here and 155 ms on main, above the 150 ms limit. The drag redraw passed on both. All 1,245 reviewed popups matched at each width with 609 dated headings and 8,382 markers. Resume with Centriole.
 
 **1.2407 · 452 complete, 599 in research, 194 blocked.** Integrated Korea cards 601–700 from #1279 at `7c282acc7`. All 79 new terms enter screening. Compared every card and glossary field against both parents and the merge base. No reassessments changed, no register drift. The 390 px Home editor assertions and the missing year in the minigame check also failed on unchanged `a501c3ee6`. The latter passed 154 of 155 checks on both trees. The layout runner stopped at the missing editor button in both.
+
+**1.2408 · 455 complete, 596 in research, 194 blocked.** Reassessed Centriole, Ceres and Charcoal. Updated bio-128 and recovered astro-195. Distinguished discovery on 1 January 1801, classification on 24 August 2006 and orbit on 6 March 2015. Credited Justin Cowart’s CC BY 2.0 processing in both readers. Tested the astronomical and mythological meanings of Ceres and Vesta. The goddess lost only the title overlap flag. Follow up the existing Vesta answer mapping for astro-196, which the register currently groups with rm-910. All 46 glossary page checks passed. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 175 approvals restored, 722 reassessments open including 126 blocked.

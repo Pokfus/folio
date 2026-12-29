@@ -187,6 +187,10 @@ function serve() {
     ["astro-148", "Enceladus_(moon)", true],
     ["astro-182", "Titan_(moon)", true],
     ["astro-182", "Rhea_(mythology)", false],
+    ["astro-192", "Ceres_(dwarf_planet)", true],
+    ["rm-103", "Ceres_(dwarf_planet)", false],
+    ["astro-195", "4_Vesta", true],
+    ["astro-195", "Vesta_(mythology)", false],
     ["gr-886", "Rhea_(mythology)", true],
     ["gr-889", "Titans", true],
     ["astro-077", "Totality_(eclipse)", true],
@@ -212,6 +216,15 @@ function serve() {
   check("Rhea's moon entry skips its own name and the goddess", !await description.locator('.ttip[data-k^="Rhea_("]').count());
   await page.locator(".gloss-win .gloss-close").press("Enter");
 
+  for (const [term, links] of [["Asteroid_belt", true], ["Ops", false]]) {
+    await page.locator("#srchInput").fill(term.replace(/_/g, " "));
+    await page.locator('[data-sterm="' + term + '"]').press("Enter");
+    const paragraph = page.locator('.gloss-win[data-k="' + term + '"] .gloss-desc');
+    await paragraph.waitFor();
+    check(term + " mentions Ceres", (await paragraph.textContent()).includes("Ceres"));
+    check(term + " distinguishes Ceres from the goddess", !!await paragraph.locator('.ttip[data-k="Ceres_(dwarf_planet)"]').count() === links);
+    await page.locator(".gloss-win .gloss-close").press("Enter");
+  }
   check("no console or page errors", errs.length === 0, errs.slice(0, 3).join(" | "));
   await page.close();
   await browser.close();
