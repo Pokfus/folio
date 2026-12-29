@@ -17848,7 +17848,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mycenaean_religion": "c. 1400 – 1200 BCE",
 "Potnia": "c. 1400 – 1200 BCE",
 "Mycenaean_chariot": "c. 1650 – 1100 BCE",
-"Dendra_panoply": "c. 1400 BCE",
+"Dendra_panoply": "Late 15th century BCE (c. 1400 BCE)",
 "Boar's_tusk_helmet": "c. 1850 – 1200 BCE",
 "Figure-of-eight_shield": "c. 1600 – 1200 BCE",
 "Stirrup_jar": "c. 1650 – 1100 BCE",
@@ -26280,7 +26280,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Crook_and_flail": "Paired in royal jubilees by the 5th Dynasty, c. 2494–2345 or 2465–2323 BCE",
 "Cross_of_Honour_of_the_German_Mother": "Instituted 16 December 1938",
 "Dahshur_boats": "Reign of Senusret III, c. 1878–1840 or 1870–1831 BCE",
-"Dakhla_Stela": "10th century BCE, probably year 5 of Shoshenq I"
+"Dakhla_Stela": "10th century BCE, probably year 5 of Shoshenq I",
+"Deshret": "Depicted by the late 4th millennium BCE",
+"Dhaka_muslin": "17th–18th centuries (major export)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34346,7 +34348,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Window_of_Appearance": ["Window of Appearances","window of appearance","balcony of appearances"],
 "Nebty_name": ["Nebty name","nebty name","Two Ladies name","Two Ladies title","nebti name"],
 "Crook_and_flail": ["crook and flail","flail and crook","heqa sceptre","nekhakha","crook and scourge"],
-"Deshret": ["Deshret","Red Crown","red crown","crown of Lower Egypt"],
+"Deshret": ["Deshret","Red Crown","red crown","crown of Lower Egypt","Desheret"],
 "Uraeus": ["uraeus","uraei","serpent-diadem","uraeus serpent"],
 "Presentation_of_Maat": ["presentation of Maat","offering of Maat","Maat offering"],
 "Smiting_scene": ["smiting scene","smiting scenes","smiting the enemies","smiting of the enemy"],
@@ -52878,7 +52880,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Drain_of_Wealth_Theory": ["theory","economics","history","colonialism"],
 "Dadabhai_Naoroji": ["person","politics","history","india"],
 "Deindustrialization": ["concept","economics","industry","history"],
-"Dhaka_muslin": ["object","textiles","history","bengal"],
+"Dhaka_muslin": ["object","textiles","history","bengal","bangladesh"],
 "Epidemic_Diseases_Act,_1897": ["text","law","medicine","history","india"],
 "Indian_Forest_Act,_1927": ["text","law","environment","history","india"],
 "Great_Trigonometrical_Survey": ["event","science","geography","history","india"],
