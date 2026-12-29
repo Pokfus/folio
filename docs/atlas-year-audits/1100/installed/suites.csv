@@ -10,3 +10,151 @@ baseline-atlas-rivers,1,46,25,3,3,adae4084a03493d4c5793a2fe2ca6ab809f55536093190
 baseline-atlas-relief,1,66,,,1,e0fc7eb9620fcfb552e9d352838d3ec16217ea0d22c303345520162236701006,node --max-old-space-size=6000 .claude/test-atlas-relief.js
 baseline-atlas-no-wars,1,22,12,1,1,80c155edcf4b036ec61affa9bc9f3d9275f3fe74ef322936918def27b322833b,node --max-old-space-size=6000 .claude/test-atlas-no-wars.js
 baseline-war-timeline,1,75,35,5,5,f41fc355095ea33157d34e1166c2372f2eaffebd0648ddca8dcdc0a7afb4ce5b,node --max-old-space-size=6000 .claude/test-war-timeline.js
+baseline-atlas-undiscovered,1,209,43,1,1,16a1227480c91682497ea5c6993a96c7c4ad7575ab10c572ef0294c69e4d5168,node --max-old-space-size=6000 .claude/test-atlas-undiscovered.js
+baseline-atlas-windows,1,744,142,1,1,9cb4a73cf2f84ba5930d67950de3f1d6b0aab0acdff0a9c6f620920c4dcaf515,node --max-old-space-size=6000 .claude/test-atlas-windows.js
+audit-seats,0,13,,,0,11e115e8891ff7cb1d2bc3c1075a597f0514045abaff7f0100329a4dc50e8fe6,node --max-old-space-size=6000 .claude/atlas-build/audit-seats.js --write-known --write-doc
+build-wars,0,3,,,0,d7945d35033e69b9a234f35cb7bb7c4e92e1cd79adfcce285f16e719efefde8c,node --max-old-space-size=6000 .claude/atlas-build/build-wars.js --install
+build-war-slice,0,8,,,0,14a70e9734eaaf0f404d0e4bbaa6f2e007f9841fe52641bbcb6b70f698f863b9,node --max-old-space-size=6000 .claude/atlas-build/build-war-slice.js --install
+decode,0,35,,,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,node --max-old-space-size=6000 /workspace/a1100/scripts/decode.js /workspace/a1100/post/history.bin /workspace/a1100/post
+build-ww2-slice,0,18,,,0,7a4562b4475b200496cec8f654d8edacb6d0951e9558ad8c7e96651d0f78fda5,node --max-old-space-size=6000 .claude/atlas-build/build-ww2-slice.js --install
+build-polity-index,0,0,,,0,f1ef7918db407a9277abe2458ac52ae747febda1e53ccdccdb02a5ff3766013e,node --max-old-space-size=6000 .claude/atlas-build/build-polity-index.js --install
+migrate-places,0,15,,,0,d21105dd3f6997ce2d5a9ffee2dec7c712e94bd53489a9d2b75e831837621747,node --max-old-space-size=6000 .claude/migrate-places.js --keep-existing
+build-card-places,0,2,,,0,95436335d3ce1e7165fd3f4f0ad3cdcc5a182d77afb327c27f0168ced730e720,node --max-old-space-size=6000 .claude/atlas-build/build-card-places.js --install
+build-glossary-places,0,6,,,0,3357c1224072300d9ed54f86b1d6cc7758d9cb95d59ee67eca3ac1d4653f90d5,node --max-old-space-size=6000 .claude/atlas-build/build-glossary-places.js --install
+gloss-audit,1,17,,,0,1ff1fe82af7af333adf0ed2fc79be0201e7daed410d6d76692d85d7e887af8e0,node .claude/gloss-audit.js --check
+gloss-inspect,0,21,,,0,5483311aacb3de2592909e3787f94590d6ba2604ed64d0cbaaa9212f19968122,node .claude/gloss-audit.js --out=/workspace/a1100/post/gloss.json
+gloss-write,0,20,,,0,f8d3cb1907be50fc13fa4596f0d379b1f8fe356bb2a8f0ac04d29791a5947da5,node .claude/gloss-audit.js --write
+gloss-recheck,0,19,,,0,320d39ecabf8ec531354e468f804744655ec20faea2067e960c559ff7d0bca75,node .claude/gloss-audit.js --check
+build-card-faces,0,13,,,0,a806eeac43c6618c50a746990be7e91bb0b863cc862f8cced428f2a61045ebbe,node --max-old-space-size=6000 .claude/atlas-build/build-card-faces.js --install
+qid-missing,0,3,,,0,0d4a99a24d2d347ab014e35f67dc0e4f42e34e4edd1fe9b17d2161077abf222f,node --max-old-space-size=6000 -r /workspace/a1100/postscript/transport.js .claude/atlas-build/audit-polity-names.js --fetch-qids --missing-only
+check-check-history,0,146,61,0,0,4d923e8342027f87147f4d46c75abefe6ca29326563d86daf000fa90f91e9eae,node --max-old-space-size=6000 .claude/atlas-build/check-history.js --verbose
+qid-table,0,2,,,0,67f4f41e7ff9b84c32f923f32f4acded83738cac2158ef123cfca011116cf92d,node .claude/atlas-build/audit-polity-names.js --qid-table
+name-rows,0,2,,,0,183972ac92b8b156c3500a24ce8185face14131757ad11fe3acf7743fdc87758,node --max-old-space-size=6000 .claude/atlas-build/build-polity-names.js --rows
+build-polity-names,0,1,,,0,998d7e19b06c9f0c2e9b69dce52519e44887208599dba8eb59cdb0f1fd8b1428,node --max-old-space-size=6000 .claude/atlas-build/build-polity-names.js --install
+check-faces-after-names,1,10,,,0,0a0c6f259838fe030cac8633331eafb1be7ed80f0c6a5a7eae4250e228e76bb7,node .claude/atlas-build/build-card-faces.js --check
+refresh-faces,0,11,,,0,728c47c26a9fe91a1a0505bca4b45a9643f28be4edadfdf26d190b1cdc682cbc,node .claude/atlas-build/build-card-faces.js --install
+build-place-dates,0,3,,,0,c626d7ec5064b9483647c1ba19b86b38f44960bdec655e60f819602011ba252d,node --max-old-space-size=6000 .claude/atlas-build/build-place-dates.js --install
+build-places,0,0,,,0,951961fbd1c9dc7b64d779288a88b98ee6452a7c3260a6ee186974b0f33be6be,node --max-old-space-size=6000 .claude/atlas-build/build-places.js --install
+build-credits,0,0,,,0,3da463ff7ec744274c4cc95759a75483dc22a00b44582c0d9eb3092ee7b989e2,node --max-old-space-size=6000 .claude/atlas-build/build-credits.js --install
+check-check-places,0,16,35,0,0,453847f16a4f6566a9046d72c45a30f86c2550d8b7387998f8db78e78ba00084,node --max-old-space-size=6000 .claude/atlas-build/check-places.js
+check-check-border-packs,0,124,176,0,0,bd2ca8699ec835b98305ac827d485245f6029581495f76540c55a1be1be130a9,node --max-old-space-size=6000 .claude/atlas-build/check-border-packs.js --rebuild
+check-audit-polity-names,0,2,,,0,2942733d5fb76bc14dcb8877e6591166d77d232caa5fc6bd36b67d0a619a8e6c,node --max-old-space-size=6000 .claude/atlas-build/audit-polity-names.js --check
+check-qid-table,0,1,,,0,9efd777544450c968f2bba796f90f9bf418c39d5127a85e4ff2f1e0ceec34140,node .claude/atlas-build/audit-polity-names.js --qid-table --check
+check-build-polity-names,0,3,,,0,244df83d657f27cfe0c43cbb475001476c629e5e3f95753452b20e181541e517,node --max-old-space-size=6000 .claude/atlas-build/build-polity-names.js --check
+check-name-rows,0,5,,,0,52cbc53c907a21044235f2a045823819d445121e74baeaf104daac1df8c3b9a1,node .claude/atlas-build/build-polity-names.js --rows --check
+check-derive-awmc-fixes,1,4,,,1,11edce34c87ae6cd413cd744db7d8564c2dfeb182f3ad56ed68fbd5fae34fff3,node --max-old-space-size=6000 .claude/atlas-build/derive-awmc-fixes.js --check
+check-check-core-cache,0,0,,,0,4e7a57f7a0019c163589fd5563c304e273392bcae160e89293975cd5a20fef98,node --max-old-space-size=6000 .claude/atlas-build/check-core-cache.js
+check-check-credits,0,1,5,0,0,489077268f450df23827172058c865a9409284ed2bb7114f091eed21468d563f,node --max-old-space-size=6000 .claude/atlas-build/check-credits.js
+check-build-credits,0,0,,,0,bd65e63ed9ce89285b8ddfca75c0a460664ae79453decdd84589f83fb3c04019,node --max-old-space-size=6000 .claude/atlas-build/build-credits.js --check
+check-build-wars,0,4,,,0,f7b8c60405267fbe2da05509f257c00ee4c92899864473add5db461be7b8da35,node --max-old-space-size=6000 .claude/atlas-build/build-wars.js --check
+check-build-war-slice,0,13,,,0,d9dcbe317f2f6651bbd61afb434a686b1721f23baf8f35d0246651abbd5daea6,node --max-old-space-size=6000 .claude/atlas-build/build-war-slice.js --check
+baseline-atlas-popups,1,812,323,1,1,061448991ce2a7a7510a2b040717b9af2181e696893d0767620addbcfecfa014,node --max-old-space-size=6000 .claude/test-atlas-popups.js
+ancient-inputs,0,2,,,0,1ba08b99f5275aedd238b651cdee7522f5ed2dca4c67a4094207b429e02428ed,node .claude/atlas-build/fetch-sources.js awmc-roman-extent-117 awmc-roman-extent-200 ne-10m-rivers
+ancient-recheck,0,6,,,0,8a3142981709c08d125af9430339aacb60288e7ea815a126df12cc4b596367e7,node --max-old-space-size=6000 .claude/atlas-build/derive-awmc-fixes.js --check
+check-build-ww2-slice,0,25,,,0,f78ae504e0e6430acf9592907e6b545ed028381d6ed1b8b25a6d4ded8feaa53a,node --max-old-space-size=6000 .claude/atlas-build/build-ww2-slice.js --check
+check-build-polity-index,0,1,,,0,69c6ddd79a2a983067aa78cd2f801fc753a95b04fa25944563261db052f1011d,node --max-old-space-size=6000 .claude/atlas-build/build-polity-index.js --check
+check-build-card-places,0,5,,,0,d61c25897210085ae4079e21f47dd0369530eea11c2a0df5b91300576974e2da,node --max-old-space-size=6000 .claude/atlas-build/build-card-places.js --check
+check-build-glossary-places,0,8,,,0,c67056483139e57d2215e8a47bda58c495967b7d2c2fec68c1d8fca1d2859901,node --max-old-space-size=6000 .claude/atlas-build/build-glossary-places.js --check
+check-build-card-faces,0,18,,,0,7e18aaccb016529d22972c4b573bea432218bd7a349eed55315434a9d0230219,node --max-old-space-size=6000 .claude/atlas-build/build-card-faces.js --check
+check-build-place-dates,0,5,,,0,c63d2fa80149616ea574d973d5bb2f488329a4244b08231811c90828c11f94a6,node --max-old-space-size=6000 .claude/atlas-build/build-place-dates.js --check
+check-build-places,0,0,,,0,d9685ff90cc2f82b17e83d6fa62df596e6578078f49c21336dfc84d4b13d1648,node --max-old-space-size=6000 .claude/atlas-build/build-places.js --check
+check-migrate-places,0,10,,,0,7316e71a1074963fd2d70fc415bb7fb7a2467d423196da5b2037682d24be9b5f,node --max-old-space-size=6000 .claude/migrate-places.js --check
+packing,0,3,,,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,node postscript/packing.js
+check-gloss-audit,0,32,,,0,320d39ecabf8ec531354e468f804744655ec20faea2067e960c559ff7d0bca75,node --max-old-space-size=6000 .claude/gloss-audit.js --check
+check-check-sizes,0,7,,,0,e3a34d4a969cd1b5b73992237604b26eef10a86458ac0fe7ffbe4131c7cf011c,node --max-old-space-size=6000 .claude/check-sizes.js
+check-check-style,0,17,,,0,ac032afb9e96f2f38950faad54e2b58aad2c54b81967c5e8c5905273ecd94ef3,node --max-old-space-size=6000 .claude/check-style.js
+check-check-docs,0,0,8,0,0,e3ca6e2f7ed91c054af4cb7ca060e4865e8a587538afe8a87fae6991bd89d1cc,node --max-old-space-size=6000 .claude/check-docs.js
+check-test-card-plans,0,9,580,0,0,04fddf7dc00a78d5a5d2b6d69d0073cf069c52cef43874535299069cf37d56ba,node --max-old-space-size=6000 .claude/test-card-plans.js
+check-test-war-sides,0,16,15,0,0,8a4ec344022fe85568fbc26955e05d0a87d1c334ec00efa83c44d43d2022ec5f,node --max-old-space-size=6000 .claude/test-war-sides.js
+check-test-study,0,23,166,0,0,fc3f2a6f21a82652012635422145bfc82c426778ab5d9e65d6d0c0db82ed22ec,node --max-old-space-size=6000 .claude/test-study.js
+check-test-places,0,72,154,0,0,dd0664f535506c2f2e67ac6995bca4140ecdd2cd0f14a37fe522f628937cad91,node --max-old-space-size=6000 .claude/test-places.js
+check-check-questions,0,5,,,0,c8dcd0c5dac54f2d0747c8255ef692e0a22bf8ac4e58e677b8eb3837b2bb6b0c,node --max-old-space-size=6000 .claude/check-questions.js
+images-390,0,529,,,0,ae8174f0269c1bd51cf8ab570345b2fc4671f35371bbcb0eb76b1770c8169c0c,node postscript/cameras.js
+check-test-card-lines,0,135,,,0,8cae10b54037ac9918c04efbcbfdfa37eec09be98526b74d5b002e440136b97e,node --max-old-space-size=6000 .claude/test-card-lines.js
+titles-before,0,68,,,0,a08d33e62c75279e8fcf96df5f9b77b62808a56ee66113de44bb573994b0d95e,node postscript/titles.js
+check-test-card-standards,0,8,,,0,0eb5dd36178375faebe9ab4b28709f9c63151deed9039ba37aab35ff4c5d3cb7,node --max-old-space-size=6000 .claude/test-card-standards.js
+check-ci-shards,0,0,,,0,72eb653bc5005bb7e3bd289be0bc00b39b8fce72712b6959ec90d001a21d2081,node --max-old-space-size=6000 .claude/ci-shards.js --check
+syntax,0,1,,,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,node --check app.js
+check-check-library,0,11,,,0,30741e6fb3dacc0b78baa503aae38d131d2c16d60cc68f7e2fd15f1182f2827b,node --max-old-space-size=6000 .claude/check-library.js
+check-test-gloss-prose,0,1,,,0,070f5ec0b6a90c2e3b0cc00092865edee25106231fa2ee6840cb13377746f768,node --max-old-space-size=6000 .claude/test-gloss-prose.js
+check-gloss-length,0,6,,,0,a780a217cac6627584a85d46aca1df642887a070222b674378550ebe00c99645,node --max-old-space-size=6000 .claude/gloss-length.js --sentences
+check-split-glossary,0,3,,,0,fb11b3b7893c912f82ce48723729c906bc8bcfad53b3c47ac3550584048b5bf0,node --max-old-space-size=6000 .claude/split-glossary.js --check
+newdiagnostics,0,318,,,0,01e7e2f32773818378f16c2d1fc5a681ab35344fab0a5ae407aa5b215f6696e2,node postscript/diagnostics.js
+check-apply-wiki-links,0,8,,,0,33863c288347ce6f2a110ee6d0c2a4a7d89527bbc8887bcd8c077e2e8d952b38,node --max-old-space-size=6000 .claude/apply-wiki-links.js --check
+check-test-date-cites,1,20,9,1,1,45bedaa0e0e7e9db37747502ce84b86f51f220ab4762005674f4761eb5f00b6c,node --max-old-space-size=6000 .claude/test-date-cites.js
+check-build-whoisthis,0,5,,,0,ef292e5ab93a2fef0d6a50d019e5582490117811abec22e110ab466201615ce7,node --max-old-space-size=6000 .claude/build-whoisthis.js --check
+titles-after,0,89,,,0,a08d33e62c75279e8fcf96df5f9b77b62808a56ee66113de44bb573994b0d95e,node postscript/titles.js
+check-check-topology,0,35,72,0,0,cf3f728c37f2aa44e6388591bc4fbbf7255e200c697547259587739f7af0ed0a,node --max-old-space-size=6000 .claude/atlas-build/check-topology.js --tiles --max-bytes 3145728
+check-water,0,92,36,0,0,e14bb3c8103bd334caaba9fbcbf3a0fb434daa82435b57b58a5c42c81bf06eee,node --max-old-space-size=8000 .claude/atlas-build/check-water.js
+check-check-relief,0,0,9,0,0,05d734f1065ea22dbeabfd570cb300b0f5093a70872d00c9413435f28cc3d4d6,node --max-old-space-size=6000 .claude/atlas-build/check-relief.js
+check-check-relief-detail,0,1,9,0,0,8f632083187ca641796f6902c17dd5e2306b26638623419e7f982c71bd5eb829,node --max-old-space-size=6000 .claude/atlas-build/check-relief-detail.js
+check-check-biomes,0,1,11,0,0,fddff52374b7888f93f28e6ff7bda963b0c62bfbb95d63cbd1da586d31831589,node --max-old-space-size=6000 .claude/atlas-build/check-biomes.js
+check-check-vegetation,0,1,,,0,b6a7009c6ee55fe3b00556bdc695b837dccb665002e976028c5f32a4cbd8f33c,node --max-old-space-size=6000 .claude/atlas-build/check-vegetation.js
+check-check-admin1,0,5,,,0,1510a099dc3babc25163908bf3e521a5baca92d81bd1a3bfc53ae477321f7b23,node --max-old-space-size=6000 .claude/atlas-build/check-admin1.js
+check-fine,0,1,11,0,0,8ef15964c371f2504bf237514d0a0a58de2310df5ca2702bd961538a593a934a,node .claude/atlas-build/check-relief-detail.js --fine
+check-gazetteer,0,18,39,0,0,90268953a388bea249433408f3ccca716035bb8748f9255f391405efc55dd4d2,node --max-old-space-size=8000 .claude/atlas-build/check-gazetteer.js
+check-build-country-names,0,0,,,0,e450a9e963960ca0e13da81d660bff13c27f9ca293e0d47dec204a08c794afcd,node --max-old-space-size=6000 .claude/atlas-build/build-country-names.js --check
+check-build-area-sets,0,1,,,0,f76081cf7ff999e85ce061a8061ee85e804050ef5c064d3eb720b6aa234487e4,node --max-old-space-size=6000 .claude/atlas-build/build-area-sets.js --check
+seats,0,206,,,0,bc348a1d93db462ab86b4e78f28146459097b9afbe34b2feb9200b40cfe96345,node postscript/seatcheck.js
+transient,0,42,,,0,92f3595d1d39596a7d0021fb7b9dd887287c0de3f859583a16d3f9974c9e9176,node postscript/transient.js
+browser-atlas-years,0,433,98,0,0,17c2c8b2e4cf61c9c9f7dff5a9133c4948258b1161aded2132d05b956de5ead4,node --max-old-space-size=6000 .claude/test-atlas-years.js
+images-edges,0,1522,,,0,e7bef8642c6d42addaec8182c3f840e91f8c36cc8858bd0af44939ce781ee6a7,node postscript/cameras.js
+extra,0,649,,,0,bb26994ababe1172b6a65ab83565988ab9b5d1b0657c2b02eed2698bca1c0f74,node postscript/extraReader.js
+hub,0,41,,,0,6bc2e2681167308ef241020081efff2e1d380fe07765c14c831eebc910fd6388,node postscript/reader.js hub
+images-1280,0,1706,,,0,ea664277d89123d136e519c6a1254be9bf23e890916ffc8531f443f2801b9eee,node postscript/cameras.js
+browser-atlas-personal,0,653,82,0,0,928cb41d60bf59fca31c74f9e0b9c573a92d56d6aa0780a32ceb220f4a35e1ef,node --max-old-space-size=6000 .claude/test-atlas-personal.js
+intervals,0,362,,,0,7671c3e5f7c4308c77aa8a74ebfa896d32d9be2e5c0e6a80174583420411a080,node postscript/reader.js intervals
+browser-atlas-time,1,162,60,1,1,c5494282dd62b19dc532e982be528597a896b80df2cb0cbc19771ca0d7ebf7fb,node --max-old-space-size=6000 .claude/test-atlas-time.js
+browser-polity-names,1,87,60,2,2,92136c536fe460fd682889c83abf6a4632105bec709991db7c871e2e3397cd4e,node --max-old-space-size=6000 .claude/test-polity-names.js
+browser-past-states,1,114,42,1,1,82f816d9a0691c248ff60f4e46791eff7fbfe02a419408ffa366e46f44368e93,node --max-old-space-size=6000 .claude/test-past-states.js
+name-pin-check,0,9,52,0,0,96371931433dc62f911a467767fe5623eb1976a1c6f9419fd531a697251b88d5,node .claude/test-polity-names.js
+realign,0,32,,,0,e928f426f618c34603f259da3eaaa18a8fa85f6d142ca908cafe44c2d7c9b233,node postscript/santiagoview.js
+corrected-polity-names,0,91,66,0,0,4d38a6bf70638157c656662fe4b2bacf7a65b92bf97ff7f5c82c307d78b1331f,node --max-old-space-size=6000 .claude/test-polity-names.js
+reader-clicks,0,1563,,,0,2c10fed4219051970a32209e31adb86bff54bd2e0d9fefe1fd756a2b5150a8c2,node postscript/reader.js clicks
+browser-atlas-labels,0,967,244,0,0,b34d941942cdc77a65007bf500eba9605837fac901d94048e7b062965438ed4c,node --max-old-space-size=6000 .claude/test-atlas-labels.js
+replay-before,0,1646,,,0,ba52a1f9d1fcc11644b66d3d20bb99f3b5231420530ff63b82cbff4f314ab15b,node postscript/replay.js
+integrated-build-polity-index,0,1,,,0,69c6ddd79a2a983067aa78cd2f801fc753a95b04fa25944563261db052f1011d,node --max-old-space-size=6000 .claude/atlas-build/build-polity-index.js --check
+browser-atlas-search,1,132,18,1,1,0cd6df5d269735a09a73a4f5f08ad33da5f41a6e7c4a5ae2e5c40ac798cabb86,node --max-old-space-size=6000 .claude/test-atlas-search.js
+integrated-build-wars,0,6,,,0,f7b8c60405267fbe2da05509f257c00ee4c92899864473add5db461be7b8da35,node --max-old-space-size=6000 .claude/atlas-build/build-wars.js --check
+integrated-build-credits,0,1,,,0,bd65e63ed9ce89285b8ddfca75c0a460664ae79453decdd84589f83fb3c04019,node --max-old-space-size=6000 .claude/atlas-build/build-credits.js --check
+integrated-build-polity-names,0,2,,,0,244df83d657f27cfe0c43cbb475001476c629e5e3f95753452b20e181541e517,node --max-old-space-size=6000 .claude/atlas-build/build-polity-names.js --check
+integrated-build-war-slice,0,14,,,0,d9dcbe317f2f6651bbd61afb434a686b1721f23baf8f35d0246651abbd5daea6,node --max-old-space-size=6000 .claude/atlas-build/build-war-slice.js --check
+integrated-build-ww2-slice,0,18,,,0,665e092da98822f0b68bb6f5d8fe7351c139c800eb8ff3dde7928fc4382463f0,node --max-old-space-size=6000 .claude/atlas-build/build-ww2-slice.js --check
+integrated-names,0,1,,,0,2942733d5fb76bc14dcb8877e6591166d77d232caa5fc6bd36b67d0a619a8e6c,node --max-old-space-size=6000 .claude/atlas-build/audit-polity-names.js --check
+integrated-qids,0,2,,,0,9efd777544450c968f2bba796f90f9bf418c39d5127a85e4ff2f1e0ceec34140,node --max-old-space-size=6000 .claude/atlas-build/audit-polity-names.js --qid-table --check
+integrated-names-rows,0,3,,,0,52cbc53c907a21044235f2a045823819d445121e74baeaf104daac1df8c3b9a1,node --max-old-space-size=6000 .claude/atlas-build/build-polity-names.js --rows --check
+integrated-migrate,0,15,,,0,449c2c2c5863cd663aa647f3be13843325753d07bfb5a46cfe11e912775a6662,node --max-old-space-size=6000 .claude/migrate-places.js --check
+integrated-build-card-places,0,3,,,0,d61c25897210085ae4079e21f47dd0369530eea11c2a0df5b91300576974e2da,node --max-old-space-size=6000 .claude/atlas-build/build-card-places.js --check
+integrated-build-glossary-places,0,7,,,0,c67056483139e57d2215e8a47bda58c495967b7d2c2fec68c1d8fca1d2859901,node --max-old-space-size=6000 .claude/atlas-build/build-glossary-places.js --check
+integrated-build-card-faces,0,17,,,0,7e18aaccb016529d22972c4b573bea432218bd7a349eed55315434a9d0230219,node --max-old-space-size=6000 .claude/atlas-build/build-card-faces.js --check
+integrated-build-place-dates,0,6,,,0,c63d2fa80149616ea574d973d5bb2f488329a4244b08231811c90828c11f94a6,node --max-old-space-size=6000 .claude/atlas-build/build-place-dates.js --check
+integrated-build-places,0,1,,,0,d9685ff90cc2f82b17e83d6fa62df596e6578078f49c21336dfc84d4b13d1648,node --max-old-space-size=6000 .claude/atlas-build/build-places.js --check
+integrated-check-places,0,18,35,0,0,453847f16a4f6566a9046d72c45a30f86c2550d8b7387998f8db78e78ba00084,node --max-old-space-size=6000 .claude/atlas-build/check-places.js
+integrated-check-credits,0,0,5,0,0,489077268f450df23827172058c865a9409284ed2bb7114f091eed21468d563f,node --max-old-space-size=6000 .claude/atlas-build/check-credits.js
+integrated-gloss,0,33,,,0,1e822b43dba08e7284a60b06ef4df4dfb7d0ab2f8262e19717c10d70d4bb2c5e,node --max-old-space-size=6000 .claude/gloss-audit.js --check
+integrated-check-docs,0,0,8,0,0,e3ca6e2f7ed91c054af4cb7ca060e4865e8a587538afe8a87fae6991bd89d1cc,node --max-old-space-size=6000 .claude/check-docs.js
+integrated-check-sizes,0,6,,,0,f6aa6f4c876d62d01a28d3e09da411786f9c9da7b3ee4d759fa4b304eb9572a1,node --max-old-space-size=6000 .claude/check-sizes.js
+integrated-check-questions,0,5,,,0,62fe603a9fee73412739568a3a1d6951f0a74ddd2c1629058c8db7c2d218b264,node --max-old-space-size=6000 .claude/check-questions.js
+integrated-check-style,0,11,,,0,ac032afb9e96f2f38950faad54e2b58aad2c54b81967c5e8c5905273ecd94ef3,node --max-old-space-size=6000 .claude/check-style.js
+integrated-test-card-plans,0,4,580,0,0,893a354aba8bfe994a37bbcd176488e177b223c5a45ef4586dd7bd434d4556f4,node --max-old-space-size=6000 .claude/test-card-plans.js
+integrated-test-card-standards,0,4,,,0,d76bfeb278f76cc7eeb5fd15a12e9ae9013b3ed73aab0d2561fc606bbb575470,node --max-old-space-size=6000 .claude/test-card-standards.js
+integrated-test-study,0,17,166,0,0,fc3f2a6f21a82652012635422145bfc82c426778ab5d9e65d6d0c0db82ed22ec,node --max-old-space-size=6000 .claude/test-study.js
+integrated-test-places,0,68,154,0,0,dac49e0589f5f8c2b601398f88badae15691dc3945ce21599e4ff8e41b958102,node --max-old-space-size=6000 .claude/test-places.js
+integrated-test-war-sides,0,11,15,0,0,8a4ec344022fe85568fbc26955e05d0a87d1c334ec00efa83c44d43d2022ec5f,node --max-old-space-size=6000 .claude/test-war-sides.js
+integrated-test-date-cites,1,13,9,1,1,f91bfccac0ab41565c673e7b36a26db30e2b1f111fa958c215e6e8ba42ec83b8,node --max-old-space-size=6000 .claude/test-date-cites.js
+integrated-test-world-dates,1,39,,,1,f62db93d02675e303c1a21d2dcb41374b8006c8d410c8bf526c2b03cdb7d67ac,node --max-old-space-size=6000 .claude/test-world-dates.js
+integrated-wiki,0,5,,,0,5774eb3a081e607636e4cdce7e476374730e0de03840a123652ebc95b93d3b91,node --max-old-space-size=6000 .claude/apply-wiki-links.js --check
+integrated-who,0,8,,,0,ef292e5ab93a2fef0d6a50d019e5582490117811abec22e110ab466201615ce7,node --max-old-space-size=6000 .claude/build-whoisthis.js --check
+browser-atlas-popups,1,1567,323,1,1,b9560258edb8d98f2ba3a5211d80a6315e3715b7a3d22ea75b6585381feb8971,node --max-old-space-size=6000 .claude/test-atlas-popups.js
+variant,0,317,,,0,a36b2a37098f61a825ec629ac6165f8fdb613897ea0766162f4d4c27743b44e2,node postscript/variant.js
+browser-atlas-study,1,196,,,1,0d3f9b644b72e02465691a200db93d0b2ead2a5e11a906ab638d8b9b027f8cdd,node --max-old-space-size=6000 .claude/test-atlas-study.js
+browser-atlas-render,0,705,43,0,0,cc8a1b7b293ecb1f22b4a260402c7c0dd46573513949a2ee61cffa830a6a83d3,node --max-old-space-size=6000 .claude/test-atlas-render.js
+main-test-date-cites,1,11,9,1,1,f91bfccac0ab41565c673e7b36a26db30e2b1f111fa958c215e6e8ba42ec83b8,node --max-old-space-size=6000 .claude/test-date-cites.js
+main-test-world-dates,1,41,,,1,d0df95ac30d64267cd4363061dd2fe37f7272a3e21a319f64e4656a2a74d94c4,node --max-old-space-size=6000 .claude/test-world-dates.js
+browser-atlas-embed,0,330,55,0,0,5e07b7a16d7c5fd50f5b8a1d7d1657b39a2c9076d8e20d89c66f4cda8948076d,node --max-old-space-size=6000 .claude/test-atlas-embed.js
+browser-atlas-card,0,115,23,0,0,6754520e14dbff2ffcf26465ca5d147fce04bce4f615f9e7f6b108b7945f3b70,node --max-old-space-size=6000 .claude/test-atlas-card.js
+browser-map-cards,0,67,21315,0,0,8690ba33259985930487909dfd0008f086000bc5b9452badaed4e447be0b6b48,node --max-old-space-size=6000 .claude/test-map-cards.js
+replay-after,0,1769,,,0,ee308e55acdf15934c332316e2de0b36c9c29cae73b6b4bca4e36cd15fba2e11,node postscript/replay.js
+browser-atlas-neutral,0,889,58,0,0,ac7470dd80617ce2a8d109430078c97d84903668833e23669db8d5a3fd27aef1,node --max-old-space-size=6000 .claude/test-atlas-neutral.js
+browser-atlas-capital-stack,0,87,37,0,0,7bbd6694286b9ab68410e0df03188ce6a1720b27494372f78a228ee0461fc854,node --max-old-space-size=6000 .claude/test-atlas-capital-stack.js
+history-install,0,2411,,,0,53601ff5db368ec46e404137326ab08b410b45259113ed6464344dccda23e1ee,node --max-old-space-size=12000 .claude/atlas-build/build-history.js --no-cache --install

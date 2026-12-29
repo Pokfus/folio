@@ -17,3 +17,19 @@ baseline-war-timeline,"FAIL  Home moves the pin to the first step: 218 BCE, the 
 baseline-war-timeline,"FAIL  ArrowRight steps on (216 BCE, step 2 of 8)  — 216 BC"
 baseline-war-timeline,FAIL  the next button steps on
 baseline-war-timeline,FAIL  a press in the middle of the rail snaps the pin to the step nearest that time (the war ran 218–201 BCE: the middle is 210 or 208 BCE)  — 210 BC
+baseline-atlas-undiscovered,"FAIL  the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (36 plain, 8392 empty, 10973 water, 27 border pixels (12 away from any plain land))  [[339,168],[342,171],[345,174],[351,177]]"
+baseline-atlas-windows,"FAIL  Card: ...but the collection's home city is always on the map, as a square  {""n"":0,""w"":-2000000000,""h"":-2000000000,""dpr"":1}"
+check-derive-awmc-fixes,Error: awmc-roman-extent-117: not cached (run fetch-sources.js awmc-roman-extent-117)
+baseline-atlas-popups,FAIL  a point with two states under it  — none found
+check-test-date-cites,FAIL  rows left uncited stay at or under the ceiling  2050 / 1553
+browser-atlas-time,"FAIL  at 100 years a second the counter advanced 456 years in 20.30 s of page time (22 a second), monotonically  -300 -275 -262 -244 -219 -194 -169 -144 -119 -94 -69 -44 -19 6 31 56 81 106 131 156"
+browser-polity-names,FAIL  all and only the authored default intervals in the multi-source component series
+browser-polity-names,FAIL  every dated name change is a source name or a Wikidata override
+browser-past-states,FAIL  the question on the card names the year
+browser-atlas-search,FAIL  the move is eased (still flying 120 ms in)  lon 5.3 → 2.0
+integrated-test-date-cites,FAIL  rows left uncited stay at or under the ceiling  2102 / 1553
+integrated-test-world-dates,AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+browser-atlas-popups,FAIL  a point with two states under it  — none found
+browser-atlas-study,FAIL  a pair of marks 5–16 px apart with nothing else within 30 px exists in the Full Atlas at 6 km/px  none
+main-test-date-cites,FAIL  rows left uncited stay at or under the ceiling  2102 / 1553
+main-test-world-dates,AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
