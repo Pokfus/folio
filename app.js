@@ -1643,6 +1643,7 @@
      few thousand lines further down would still be in its temporal dead zone when it did — which throws,
      at boot, on a line that looks like tidying. The same reason `_locSibCache` sits here. */
   let _answerIdx = null;
+  let _choiceTraits = new WeakMap();
   /* HOW MANY BYTES A DECK'S CARDS WEIGH (Aug 2026, on request: "make it so that both Language decks and
      now also History decks mention the file size to download"). A language deck's figure is the size of
      the file that will be fetched, read off disk by `.claude/build-lang-decks.js`; a curated deck has no
@@ -1671,7 +1672,7 @@
      because mounting or deleting a community deck is exactly what takes one off the pending list. It is
      also busted by `deckSyncWrite`, the sync record being the other half of the answer. */
   let _sharedPend = null;
-  function uCacheBust() { _uStudyCache = new Map(); _availCache = null; _cardBytes = new Map(); _nodeBytes = new Map(); _locSibCache = null; _wordFreq = new Map(); _answerIdx = null; _sharedPend = null; }
+  function uCacheBust() { _uStudyCache = new Map(); _availCache = null; _cardBytes = new Map(); _nodeBytes = new Map(); _locSibCache = null; _wordFreq = new Map(); _answerIdx = null; _choiceTraits = new WeakMap(); _sharedPend = null; }
   let _byteEnc = null;
   function cardBytes(id) {
     let n = _cardBytes.get(id);
@@ -2354,14 +2355,14 @@
      never gets one (a deck key is namespaced; the check is explicit rather than accidental). Terms do not contribute to the Personal Atlas (Q-P3 c): the button only opens the place. */
   function glossPlaceId(key) { const t = window.ATLAS_GLOSSARY_PLACES; return key && !isDeckGlossKey(key) && t && t.ids && t.ids[key] || null; }
   /* THE POPUP'S OWN ATLAS WINDOW (2026-10-23, on request; docs/glossary-atlas-windows.md). A term that IS a location — a place, or a state, an empire or a people — shows a small map in its popup, drawn by the
-     card windows' engine (startCardGlobe → atlas-windows.js, host class `map-gloss`): the card windows' zoom, recentre and relief buttons (2026-10-24; no globe button), a drag and a pinch or the wheel move and zoom it, and the term's place is the ONLY thing marked — a gold square and the
+     card windows' engine (startCardGlobe → atlas-windows.js, host class `map-gloss`): the card windows' zoom, recentre and relief buttons (2026-10-24; no globe button), a drag and a pinch or the wheel move and zoom it, and the term's place is the ONLY thing marked — a location symbol and the
      name for a point, the name alone for a region or a sea, the Atlas's selection gold over the face of a country, a province or a state, a state or a people AT THE YEAR OF ITS GREATEST EXTENT. Which terms, and where,
      is `windows` of the same lazy table (`atlas/data/glossary-places.js`, build-glossary-places.js: [lon, lat, kind, face, year, zoom]); the rule there is the owner's — only a term specifically about that location
      (the town of Versailles, never the Treaty of Versailles). It NEVER touches the Personal Atlas: nothing here calls markSeen("placesSeen") — a term is no card (Q-P3 c). No window on the Atlas page itself (a map in a
      popup over the map; the precedent is the Atlas's card popup, which strips the locator block), none for a community deck's term; and when the engine cannot draw it (the bundle refused, no WebGL2 for a state of the
      past, a face the engine cannot find) the block GOES rather than the card window's sentence — a popup without a map is the popup of before. WHERE IT SITS (the owner, 2026-10-23): below the
      description and the Library banner, above the Sources fold — the definition is read first, the map is where it happened, the works come last. */
-  const GLOSS_POINT_KINDS = ["capital", "city", "town", "site", "mountain", "cape", "hill", "island", "coord"];   // drawn as a gold mark: the square a present-day capital's, the circle any other's (2026-11-16), a mountain or a hill the peak triangle (2026-11-14); every other kind as the name alone (a region, a sea, a lake, a range, a river — water in blue italic, atlas-windows.js)
+  const GLOSS_POINT_KINDS = ["capital", "city", "town", "site", "mountain", "cape", "hill", "island", "coord"];   // a red square for a present-day capital, a red circle for other points (2026-11-16), a mountain or a hill the peak triangle (2026-11-14); every other kind as the name alone (a region, a sea, a lake, a range, a river — water in blue italic, atlas-windows.js)
   function glossWindowSpec(key) { const t = window.ATLAS_GLOSSARY_PLACES; const w = key && !isDeckGlossKey(key) && t && t.windows && t.windows[key]; return Array.isArray(w) && w.length >= 6 && isFinite(w[0]) && isFinite(w[1]) ? { lon: w[0], lat: w[1], kind: String(w[2] || ""), face: w[3] ? String(w[3]) : "", year: w[4] ? Number(w[4]) : 0, zoom: w[5] ? Number(w[5]) : 0, box: w.length >= 10 && w.slice(6, 10).every(isFinite) ? w.slice(6, 10) : null } : null; }   // box: a face's frame, which the window fits (2026-12-10)
   /* A PRESENT-DAY NATIONAL CAPITAL IS THE ONLY SQUARE (2026-11-16, on request; atlas-windows.js `ownSquare`). The registry's `capital` is Natural Earth's ADM0CAP flag, which also marks
      Johannesburg, not one of South Africa's three capitals (Pretoria, Cape Town and Bloemfontein). Its kind is read as a city's here. */
@@ -5300,6 +5301,7 @@
   }
   function glossKeyTitle(k) { return (k || "").replace(/_\([^)]*\)$/, "").replace(/_/g, " ").trim(); }   // humanized slug
   function glossTitle(k) {
+    if (typeof k === "string" && k.startsWith("lang:")) return k.slice(5);
     const u = uGlossParse(k);
     if (u) return u.entry.title || glossKeyTitle(u.slug);
     const T = window.GLOSSARY_TITLES || {};
@@ -5862,7 +5864,14 @@
   function restoreGlossWins(saved) {
     if (!saved || !Array.isArray(saved.w) || !saved.w.length) return;
     if (saved.r && current && saved.r !== current.name) return;   // only restore popups for the page they were opened on (a study popup won't float over Home)
-    const eligible = saved.w.filter((o) => o && o.k && window.GLOSSARY && (o.k in window.GLOSSARY));   // skip terms no longer in the glossary
+    // On a direct card URL the first render is a loading screen. Wait for the
+    // card itself, whose render would immediately dismiss the restored window.
+    if (current?.name === "card" && !cardExtraLoaded(current.params.id)) {
+      const owner = current;
+      withCardExtra(owner.params.id, () => { if (current === owner) restoreGlossWins(saved); });
+      return;
+    }
+    const eligible = saved.w.filter((o) => o && o.k && window.GLOSSARY && ((languageGlossView(o.k)?.key || o.k) in window.GLOSSARY));   // skip terms no longer in the glossary
     const list = isMobileGloss() ? eligible.slice(0, 1) : eligible;   // mobile shows one sheet at a time; opening a 2nd would destroy the 1st
     const seen = new Set();
     list.forEach((o) => {
@@ -6130,6 +6139,9 @@
   }
   function wireGlossDoubleTap(win) { glossDoubleTap(win, () => removeGlossWin(win, true)); }
   function openGlossWin(key, triggerEl, pos) {
+    const view = triggerEl?.dataset?.langTerm ? "lang:" + triggerEl.dataset.langTerm : key;
+    const language = languageGlossView(view);
+    if (language) key = language.key;
     if (!glossGlobalsWired) {
       glossGlobalsWired = true;
       document.addEventListener("keydown", (e) => {
@@ -6144,9 +6156,11 @@
     // to be captured here, at the top: by the time the popup below is built the term is already recorded, so
     // anything asking "is this new?" at render time would always be told no.
     const firstSeen = !isDeckGlossKey(key) && markSeen("glossSeen", key);
-    if (firstSeen) { refreshTtipNew(key); sfx("discover"); checkAchievements(); }
+    if (language) visitedLanguageNames.add(language.name);
+    if (firstSeen || language) refreshTtipNew(key);
+    if (firstSeen) { sfx("discover"); checkAchievements(); }
     const mobile = isMobileGloss();
-    const existing = glossWins.find((w) => w.dataset.k === key);
+    const existing = glossWins.find((w) => w.dataset.k === view);
     if (existing) { if (!mobile) { focusGlossWin(existing); flashGloss(existing); } return; }
 
     if (mobile) {
@@ -6159,7 +6173,7 @@
 
     const win = document.createElement("div");
     win.className = "gloss-win" + (mobile ? " gloss-sheet" : "");
-    win.dataset.k = key;
+    win.dataset.k = view;
     win.innerHTML =
       '<div class="gloss-bar">' +
         (mobile && glossBack.length ? '<button class="gloss-back" type="button" aria-label="Back to ' + esc(glossTitle(glossBack[glossBack.length - 1])) + '" title="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 5 8 12 15 19"/></svg></button>' : "") +
@@ -6176,7 +6190,14 @@
         /* No key at the foot (2026-11-13, on request): the admin's key line of Nov 2026 is gone — a
            gloss popup shows no id, unlike a card. */
       '</div>';
-    { const gt = win.querySelector(".gloss-title"); if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>"; else gt.textContent = glossTitle(key); }   // a literary work's title in italic (GLOSS_WORK_KEYS)
+    const gt = win.querySelector(".gloss-title");
+    if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>";
+    else gt.textContent = glossTitle(view);
+    if (language) {
+      win.querySelector(".gloss-body").insertAdjacentHTML("afterbegin",
+        '<div class="gloss-lang-context">' + esc(language.detail) + '</div>' +
+        '<div class="label gloss-lang-article">Related entry · ' + esc(glossTitle(key)) + '</div>');
+    }
     const dEl = win.querySelector(".gloss-dates");
     const dates = glossDates(key);
     if (dates) dEl.innerHTML = glossDatesHTML(dates); else dEl.remove();
@@ -6221,7 +6242,10 @@
         let late = glossText(key);
         if (dates) late = stripDupDates(late, glossDatesFlat(dates));
         if (!ok && !late) desc.textContent = "Couldn’t load the definition. Reopen this term to try again.";
-        else renderGlossDesc(desc, key, late);
+        else {
+          renderGlossDesc(desc, key, late);
+          setupTooltips(desc);   // these nested links replaced the ones wired when the window opened
+        }
         renderGlossImage(win.querySelector(".gloss-imgslot"), key);
         const sl = win.querySelector(".gloss-srcslot");
         sl.innerHTML = sourcesHTML(glossSources(key), { compact: true });
@@ -6341,7 +6365,8 @@
         // sentence is heard as part of the sentence
         let body = "";
         if (desc) { const cl = desc.cloneNode(true); cl.querySelectorAll("sup.fn").forEach((m) => m.remove()); body = (cl.textContent || "").replace(/\s+/g, " ").trim(); }
-        return [{ text: glossTitle(key) + ". " + (dates ? glossDatesFlat(dates) + ". " : "") + body }];
+        const intro = language ? language.name + ". " + language.detail + " Related entry. " : "";
+        return [{ text: intro + glossTitle(key) + ". " + (dates ? glossDatesFlat(dates) + ". " : "") + body }];
       };
       const bar = win.querySelector(".gloss-bar");
       const pb = document.createElement("button");
@@ -6369,7 +6394,8 @@
   function markTtipNew(el) {
     const k = el.dataset.k;
     // data-new: a curated term not yet opened; data-seen: one the reader has opened (a visited-link purple). A deck term is neither.
-    const curated = k && !isDeckGlossKey(k), seen = !!(curated && S.glossSeen && S.glossSeen[k]);
+    const curated = k && !isDeckGlossKey(k);
+    const seen = el.dataset.langTerm ? visitedLanguageNames.has(el.dataset.langTerm) : curated && S.glossSeen && S.glossSeen[k];
     if (curated && !seen) el.setAttribute("data-new", "1"); else el.removeAttribute("data-new");
     if (seen) el.setAttribute("data-seen", "1"); else el.removeAttribute("data-seen");
   }
@@ -34713,6 +34739,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <div class="track"><div class="fill"></div><div class="fill-l"></div></div>
     </div>`;
   };
+  // Home rebuilds the list on every visit. Keep the last bar values in memory
+  // so unchanged rows stay still and only a real gain gets the Silk sweep.
+  let adProgress = new Map();
+  function prepareHomeProgress(list) {
+    const previous = adProgress;
+    adProgress = new Map();
+    if (!list || prefersReducedMotion()) return;
+    for (const row of list.querySelectorAll(".active-deck[data-review]")) {
+      const bar = row.querySelector(".dk-prog");
+      if (!bar) continue;
+      const { total, pct, pctl } = bar.dataset;
+      const studied = +bar.dataset.studied, learned = +bar.dataset.learned;
+      const id = row.dataset.review, last = previous.get(id);
+      adProgress.set(id, { reader: ACCT.current, total, studied, learned, pct, pctl });
+      if (!last || last.reader !== ACCT.current || last.total !== total || row.classList.contains("dk-shut")) continue;
+      // animateProgs supplies the final widths on the next frame.
+      const light = bar.querySelector(".fill"), deep = bar.querySelector(".fill-l");
+      light.style.width = (studied > last.studied ? last.pct : pct) + "%";
+      deep.style.width = (learned > last.learned ? last.pctl : pctl) + "%";
+      if (studied <= last.studied && learned <= last.learned) continue;
+      // An expanded collection shows the same gain in the deck beneath it.
+      if (row.classList.contains("dk-open") || bar.classList.contains("prog-done")) continue;
+
+      // Sweep the deeper fill, or the light one before any card is learned.
+      const fill = learned ? deep : light;
+      fill.classList.add("dk-silk");
+      const clear = () => fill.classList.remove("dk-silk");
+      fill.addEventListener("animationend", clear, { once: true });
+      fill.addEventListener("animationcancel", clear, { once: true });
+    }
+  }
   /* Each added deck's row wears its COLLECTION's identity hue rather than the review's own (Aug 2026, on
      request), so the list under the banner reads as the same decks the reader picked out of the Library.
      The hue is the one COLL_THEME gives the root collection, set as `--coll-bg` on the row; a community
@@ -36180,6 +36237,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${isAdmin() ? '<div class="home-admin-row"><button class="home-refresh" id="b-refresh" type="button" title="Refresh to the latest version" aria-label="Refresh to the latest version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><polyline points="20 4 20 11 13 11"/></svg></button></div>' : ""}
       </div>`;
 
+    const adList = root.querySelector(".active-decks");
+    prepareHomeProgress(adList);
+
     /* ONE WALK OVER THE TILES, rather than nine `querySelector` lines that a tenth game would have to be
        added to twice (Aug 2026, when the tiles gained a hold gesture). The key is on the element, so the
        tap and the hold both read it from there and a game added to `gameGrid` is wired by that alone.
@@ -36440,7 +36500,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        It repaints IN PLACE rather than through render(): the list is a tree the reader has just posed by
        hand, and rebuilding the page would re-run every row's entrance animation and take the scroll
        position with it. Revealed rows re-run their own pageIn, which is what the Library's expander does. */
-    const adList = root.querySelector(".active-decks");
     if (adList) {
       adSyncFold(adList);
       // …and the rows can be dragged into the reader's own order (see setupDeckDrag). The list is repainted
@@ -45297,8 +45356,97 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (b) b.addEventListener("click", () => route("settings"));
   };
 
-  // Deal from the card's collection, including map and flag questions and all difficulties.
-  // Prefer close matches from its own deck, but let small decks borrow from their neighbours.
+  // A candidate's own cloze gives us evidence about how the term is used. Cache only
+  // front-side fields so a reveal or a late data bundle never changes a deal.
+  function studyChoiceTraits(c) {
+    if (_choiceTraits.has(c)) return _choiceTraits.get(c);
+    const question = stripHtml(c.question), answer = stripHtml(c.answer);
+    const [before, after = ""] = question.split(/_{2,}/);
+    const article = before.match(/\b(the|an?)\s*$/i)?.[1].toLowerCase() || "";
+    const kind = c.tags?.[0] || answerType(c);
+    const person = /^(person|ruler|deity)$/.test(kind);
+    const pair = person && /\band\b/i.test(answer) && !answer.includes(",");
+    // Prefer explicit agreement over spelling (e.g. Socrates, or the Edicts of Ashoka).
+    const head = answer.split(/\s+(?:of|in|on|at|for|from|under|to)\s+/i)[0].split(/\s+/).pop().toLowerCase();
+    const verb = /\b(?:of|in|from|at|with|by|for|on|to)\s+(?:the\s+)?$/i.test(before) ? "" : after.trimStart();
+    const plural = /^(are|were|have|do)\b/i.test(verb) || (person && /\band\b/i.test(answer)) ? true
+      : /^(is|was|has|does)\b/i.test(verb) || /^an?$/.test(article) || person || kind === "text" ? false
+      : kind === "people" || /^(people|men|women|children|teeth|feet|bacteria)$/.test(head) ||
+        (/s$/.test(head) && !/(ss|us|is|ics|ness|ous|news|species|series|bias)$/.test(head));
+    // Use the author's article where available. English "a/an" follows sound.
+    const an = /^an?$/.test(article) ? article === "an"
+      : /^[A-Z](?:[A-Z]|\.)/.test(answer) ? /^[AEFHILMNORSX]/.test(answer)
+      : /^(honest|honou?r|hour|heir|[aeiou])/i.test(answer) && !/^(eu|uni(vers|on|t|form|que)|use|one\b)/i.test(answer);
+    const female = person && /\b(she|her(?=\s+\w)|herself|queen|empress|goddess|princess|priestess|woman)\b/i.test(question);
+    const male = person && /\b(he|him|his|himself|king|emperor|god|prince|man)\b/i.test(question);
+    const gender = female === male ? "" : female ? "f" : "m";
+    const feature = c.map?.dot ? "city" : c.locator?.ask
+      ? question.match(/^The (.+?) (?:traced|marked|shown) on the map/i)?.[1] || c.locator.kind
+      : c.category === "Geography" && c.tags?.includes("mountain") ? "mountain range" : "";
+    const map = feature ? "feature" : c.map?.layer || "";
+    const type = feature || (pair ? "pair" : kind);
+    const family = (feature ? CHOICE_LANDFORMS : CHOICE_FAMILIES).find((group) => group.includes(type)) || type;
+    const prompt = " " + normAnswer(question) + " ", label = normAnswer(answer);
+    const era = person || /^(era|event|battle|war|dynasty|empire)$/.test(kind) ? witEra(c) : "";
+    const traits = { kind, family, article, plural, an, gender, feature, map, head, prompt, era, pair,
+      countable: /^an?$/.test(article) || /\ban? \w+\s*$/i.test(before),
+      proper: /^\p{Lu}/u.test(answer), length: answer.split(/\s+/).length,
+      term: cardAnswerNorm(c), label, first: label.split(" ", 1)[0], keywords: new Set(prompt.match(/[a-z]{6,}/g)) };
+    _choiceTraits.set(c, traits);
+    return traits;
+  }
+
+  const CHOICE_FAMILIES = [
+    ["person", "ruler"], ["state", "empire", "dynasty", "territory"],
+    ["battle", "war", "event"], ["place", "city", "region", "river"],
+    ["text", "book", "document", "manuscript", "law", "treaty"],
+    ["institution", "party", "group", "society", "government"],
+    ["concept", "theory", "school of thought", "movement", "policy"],
+    ["building", "monument", "architecture"], ["object", "technology", "artefact", "material"],
+    ["practice", "technique", "craft"], ["animal", "plant", "hominin", "fossil"],
+  ];
+
+  // A rare feature can borrow a related landform, e.g. a reservoir can draw
+  // lake names. Cities stay in their own pool, separate from shaded regions.
+  const CHOICE_LANDFORMS = [
+    ["valley", "canyon or gorge", "basin", "depression", "crater"],
+    ["mountain range", "mountains", "hills", "upland", "plateau", "plain"],
+    ["landscape", "karst landscape", "karst feature", "rock formation", "cave"],
+    ["island", "spit"], ["desert", "dunes"], ["river", "waterway"],
+    ["lake", "reservoir", "wetland", "body of water"],
+  ];
+
+  // Rule out direct giveaways first. Then rank topic, usage and the words in
+  // the two questions, so a broad tag like "concept" cannot decide the deal alone.
+  function studyChoiceScore(a, b, score) {
+    if (a.map !== b.map || a.prompt.includes(" " + b.label + " ") || a.prompt.includes(" " + b.term + " ")) return -1;
+    if (a.map) {
+      // The leading tag "place" covers everything from capitals to rivers.
+      if (a.feature && a.family !== b.family) return -1;
+      if (a.feature === b.feature) score += 40;
+      if (a.prompt === b.prompt) score += 8;
+      return score;
+    }
+    if (a.plural !== b.plural || (a.gender && b.gender && a.gender !== b.gender)) return -1;
+    if (/^an?$/.test(a.article) && (a.article === "an") !== b.an) return -1;
+    if (a.pair !== b.pair) return -1;
+    if (a.family === b.family) score += 24;
+    if (a.era && a.era === b.era) score += 6;
+    if (a.article === b.article) score += 14;
+    if (a.gender && a.gender === b.gender) score += 18;
+    if (a.proper === b.proper) score += 3;
+    if (a.countable !== b.countable) score -= 6;
+    if (a.head === b.head) score += 14;
+    if (a.first === b.first && a.first.length > 2) score += 5;
+    let shared = 0;
+    for (const word of a.keywords) if (b.keywords.has(word)) shared++;
+    score += Math.min(8, shared * 2);
+    if (Math.abs(a.length - b.length) <= 1) score += 2;
+    return score;
+  }
+
+  // Only widen the search for sparse groups, e.g. a collection with two canyons.
+  // Keep the subject, and prefer matching terms from the reader's own collection.
   function studyChoices(card, scopeNode, seed) {
     if (isCommunityCard(card.id)) return null;
     const leaves = cardLeaves(card.id);
@@ -45307,15 +45455,50 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rng = mulberry32(seed);
     const local = new Set(leaf.cardIds);
     const flags = !!cardDrawSpec(card);
-    const ranked = seededShuffle(subtreeCardIds(rootCollectionOf(leaf)), rng)
-      .map((id) => CARD_BY_ID[id])
-      .filter((c) => c && c.id !== card.id && c.answer && !!c.drawCard === flags)
-      .map((c) => ({ c, score: cardKinship(card, c) + (local.has(c.id) ? 2 : 0) }))
-      .sort((a, b) => b.score - a.score);
+    const root = rootCollectionOf(leaf), target = studyChoiceTraits(card);
+    const ranked = [], close = new Set();
+    const pool = subtreeCardIds(root);
+    function rank(c, home) {
+      const match = studyChoiceTraits(c);
+      const same = target.feature ? target.feature === match.feature : target.family === match.family;
+      if (!home && target.family !== match.family) return;
+      const topic = cardKinship(card, c) * 2 + (local.has(c.id) ? 6 : 0);
+      const score = flags || card.flagCard ? topic : studyChoiceScore(target, match, topic);
+      if (score < 0 || match.term === target.term || match.label === target.label) return;
+      if (same) close.add(match.term);
+      ranked.push({ c, score: score + (home ? 8 : 0) });
+    }
+    function consider(collection) {
+      for (const id of collection === root ? pool : subtreeCardIds(collection)) {
+        const c = CARD_BY_ID[id];
+        if (!c || id === card.id || !c.answer || !!c.drawCard !== flags || !!c.flagCard !== !!card.flagCard) continue;
+        if (collection !== root && (target.pair ? !/\band\b/i.test(c.answer) : c.tags?.[0] !== target.kind)) continue;
+        rank(c, collection === root);
+      }
+    }
+    consider(root);
+    // Sparse plural prompts can use a count noun from the same collection if
+    // its plural actually occurs in the collection's questions. Keep its card ID.
+    if (close.size < 3 && target.plural && !target.map) {
+      const prompts = pool.map((id) => CARD_BY_ID[id]).filter(Boolean).map((c) => studyChoiceTraits(c).prompt).join(" ");
+      for (const id of pool) {
+        const c = CARD_BY_ID[id];
+        if (!c || id === card.id || !/^[a-z][a-z -]*$/.test(c.answer)) continue;
+        const t = studyChoiceTraits(c);
+        if (t.family !== target.family || !/^an?$/.test(t.article)) continue;
+        const answer = c.answer.replace(/([^aeiou])y$/, "$1ie") + "s";
+        if (prompts.includes(" " + answer + " ")) rank({ ...c, answer, question: "" }, true);
+      }
+    }
+    if (close.size < 3 && !flags && !card.flagCard) {
+      for (const collection of TREE.collections) {
+        if (collection !== root && sectionOf(collection.id) === sectionOf(root.id)) consider(collection);
+      }
+    }
     const options = [card];
     const key = (c) => flags ? cardDrawSpec(c)?.src : normAnswer(spellText(c.answer, spellSystem() === "en-US"));
     const seen = new Set([key(card), cardAnswerNorm(card)]);
-    for (const { c } of ranked) {
+    for (const { c } of seededShuffle(ranked, rng).sort((a, b) => b.score - a.score)) {
       const option = cardLocalized(c);
       const label = key(option), term = cardAnswerNorm(option);
       if (!label || seen.has(label) || seen.has(term)) continue;
@@ -49327,7 +49510,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      claim about it — that this is where the thing is, when the thing is a line or an area.
 
      So a locator declares its KIND, and the kind decides the mark:
-       point   (default) the gold dot, unchanged — a site, a building, a city, a cave
+       point   (default) a red dot — a site, a building, a city, a cave
        battle  crossed swords, because a battle happened at a place rather than being one
        river   the river itself, traced out of `rivers.js` and drawn in the answer's gold
        range   small black triangles walked along `spine`, which is how a map has always drawn mountains
@@ -49437,11 +49620,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        drawn as a named dot beside the card's own — for a card that is about two sites at once. The coordinates are fetched like `at`, never typed. */
     const also = Array.isArray(l.also) ? l.also.map((a) => {
       const p = a && Array.isArray(a.at) ? [Number(a.at[0]), Number(a.at[1])] : null;
-      /* `role` (2026-11-18, on request: "all cards about specific individuals should have at least two locations highlighted: their birth location and death location … the state they
-         ruled … including its capital with a square icon"): "birth" | "death" | "capital" draws the place in the card's own gold — a capital as the square; an entry with no role keeps the
-         red sibling dot it always had. `label: true` (eg-004's Two Lands) is a region's NAME alone, italic, with no mark. */
-      /* …and "site" (2026-12-12, on request, wh-001: "ensure the Lomekwi dot is golden highlighted rather than just red"): a place of the card's own
-         subject that is neither a person's nor a ruler's — a find site — drawn as the gold dot a birth place is. */
+      /* A role gives the place a larger red mark and a caption. A capital uses a square.
+         `label: true` (eg-004's Two Lands) draws just the region's italic name. */
       const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
       /* `peak: true` (2026-12-17, on request, rm-327: "red dots (or a triangle for Vesuvius)"): a mountain among the card's places, drawn as the
          siblings' red peak triangle instead of the red dot (atlas-windows.js reads it where it sorts the `also` places). */
@@ -49535,7 +49715,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* ---------- THE MEMBERS OF AN ORGANISATION OF STATES (`card.members`; Oct 2026, on request) ----------
      `members: { name, note, keys: [...], at: [lon, lat], atName }` — the League of Nations' window shades
      every country that was ever in the League. Its window is the locator's (`cardLocatorHTML`), with the
-     member countries as `data-map-key` targets in the selection gold and a gold dot at the seat (`at`).
+     member countries as `data-map-key` targets in the selection gold and a red marker at the seat (`at`).
      THE KEYS ARE PRESENT-DAY COUNTRIES of the window's `world` layer, because the window draws today's map:
      a former member is shaded as the countries that now hold its land (Czechoslovakia as Czechia and
      Slovakia), and the key under the map says so in words (`note`). A key the layer does not carry makes
@@ -51043,21 +51223,287 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "External relatives": "No relationship to another language family has been established."
     }}
   ];
+  // Name each sense explicitly. The site-wide index resolves e.g. French to France,
+  // Tokyo to the city, and Sakhalin Ainu to the people. For a name covered within a
+  // wider article, keep its own heading and show its place in the tree above that article.
+  const LANGUAGE_GLOSSES = new Map();
+  // Reading the note for French should not turn every Romance language purple.
+  // Keep the notes visited in this session separate from the article discovery count.
+  const visitedLanguageNames = new Set();
+  function languageGlosses(key, names, details = {}) {
+    for (const name of names) LANGUAGE_GLOSSES.set(name, { key });
+    for (const [name, detail] of Object.entries(details)) LANGUAGE_GLOSSES.set(name, { key, detail });
+  }
+  languageGlosses("Indo-European_languages", ["Indo-European", "Indo-European languages"], {
+    Italic: "Branch of Indo-European that includes Latino-Faliscan and Sabellic, both attested in ancient Italy.",
+    "Indo-Iranian": "Branch of Indo-European that includes the Indo-Aryan and Iranian languages, among them Sanskrit and Persian.",
+    "Balto-Slavic": "Branch of Indo-European that groups the Baltic languages, such as Lithuanian, with the Slavic languages, such as Russian.",
+    Germanic: "Branch of Indo-European that includes English and German in the west and the Scandinavian languages in the north.",
+    German: "West Germanic language whose standard written form developed from High German varieties.",
+    Celtic: "Branch of Indo-European that includes Irish in the Goidelic group and Welsh in the Brittonic group.",
+    Irish: "Goidelic Celtic language of Ireland, closely related to Scottish Gaelic and Manx.",
+    Welsh: "Brittonic Celtic language of Wales, closely related to Cornish and Breton.",
+    Armenian: "Indo-European language with Eastern and Western varieties, forming a branch of its own.",
+    Albanian: "Indo-European language with two major dialect groups, Gheg in the north and Tosk in the south.",
+  });
+  languageGlosses("Indo-European", [], {
+    "Proto-Indo-European": "Reconstructed ancestor of the Indo-European languages, known through comparisons of their words and grammar.",
+    Anatolian: "Extinct branch of Indo-European that includes Hittite and Luwian, recorded in ancient Anatolia.",
+    Tocharian: "Extinct Indo-European branch known chiefly from texts in Tocharian A and B in the Tarim Basin.",
+  });
+  languageGlosses("Latin", ["Latin"], {
+    "Latino-Faliscan": "Italic group comprising Latin and its close relative Faliscan.",
+    Faliscan: "Ancient Italic language closely related to Latin, known from inscriptions around Falerii, north of Rome.",
+    "Classical Latin": "Literary form of Latin used by Roman writers such as Cicero and Virgil.",
+    "Late Latin": "Written Latin of late antiquity, the period between Classical Latin and Medieval Latin.",
+    "Roman Latin": "Local variety of Latin spoken at Rome, the basis of the classical literary standard.",
+    Romance: "Group of languages descended from the spoken Latin of the Roman Empire, including Italian, French and Romanian.",
+    "Vulgar Latin": "Name for the everyday spoken varieties of Latin from which the Romance languages developed.",
+    Italian: "Romance language whose written standard developed from the Tuscan speech of Florence.",
+    French: "Romance language that developed from the varieties of northern France known as the langues d’oïl.",
+    Spanish: "Romance language also called Castilian, after the region of Castile in the Iberian Peninsula.",
+    Portuguese: "Romance language that developed alongside Galician in the north-west of the Iberian Peninsula.",
+    Romanian: "Eastern Romance language spoken chiefly in Romania and Moldova.",
+  });
+  languageGlosses("Old_Latin", ["Old Latin"], {
+    "Latin of Praeneste": "Local variety of early Latin recorded at Praeneste, modern Palestrina, east of Rome.",
+  });
+  languageGlosses("Sabellic", ["Sabellic"]);
+  languageGlosses("Oscan", ["Oscan"]);
+  languageGlosses("Umbrian_language", ["Umbrian"]);
+  languageGlosses("Etruscan_language", ["Etruscan"], {
+    Tyrsenian: "Proposed language family grouping Etruscan with Raetic in the Alps and Lemnian in the Aegean.",
+    "Northern Etruscan": "Regional variety of Etruscan known from inscriptions in northern Etruria.",
+    "Southern Etruscan": "Regional variety of Etruscan known from inscriptions in southern Etruria.",
+    Raetic: "Ancient language of the central Alps, known from inscriptions and closely related to Etruscan.",
+    Lemnian: "Ancient language recorded on the Aegean island of Lemnos, notably on the stone stele from Kaminia.",
+  });
+  languageGlosses("Eteocretan", ["Eteocretan"]);
+  languageGlosses("Ancient_Greek", [], {
+    Hellenic: "Branch of Indo-European that includes the Greek language from its Mycenaean records to its modern varieties.",
+    Greek: "Language of the Hellenic branch of Indo-European, first recorded in the Linear B tablets of the Mycenaean period.",
+  });
+  languageGlosses("Mycenaean_Greek", ["Mycenaean Greek"]);
+  languageGlosses("Ancient_Greek_dialects", ["Greek dialects"], {
+    "Attic-Ionic": "Group of ancient Greek dialects that includes Attic, the speech of Athens, and Ionic.",
+    Attic: "Ancient Greek dialect of Athens and the surrounding region of Attica, the main basis of Koine Greek.",
+    Ionic: "Ancient Greek dialect of Ionia, Euboea and many Aegean islands, used in the histories of Herodotus.",
+    Aeolic: "Traditional grouping of the ancient Greek dialects of Lesbos, Boeotia and Thessaly.",
+    Lesbian: "Aeolic Greek dialect of the island of Lesbos, known from the poetry of Sappho and Alcaeus.",
+    Boeotian: "Ancient Greek dialect of Boeotia in central Greece, traditionally grouped with Aeolic.",
+    Thessalian: "Ancient Greek dialect of Thessaly, traditionally grouped with Aeolic.",
+    "West Greek": "Grouping of ancient Greek dialects that includes Doric and Northwest Greek.",
+    Doric: "West Greek dialect group spoken in Sparta, on Crete and in many Greek settlements overseas.",
+    "Northwest Greek": "West Greek dialect group that includes the speech of ancient Aetolia and Locris.",
+  });
+  languageGlosses("Arcadocypriot", ["Arcadocypriot"], {
+    Arcadian: "Ancient Greek dialect of Arcadia in the central Peloponnese, closely related to Cypriot.",
+    Cypriot: "Ancient Greek dialect of Cyprus, written in the Cypriot syllabary and closely related to Arcadian.",
+  });
+  languageGlosses("Baltic_languages", [], { Lithuanian: "East Baltic language of Lithuania, closely related to Latvian." });
+  languageGlosses("English_language", ["English"]);
+  languageGlosses("Proto-Slavic", ["Proto-Slavic"]);
+  languageGlosses("Old_East_Slavic", ["Old East Slavic"], {
+    Belarusian: "East Slavic language of Belarus, related to Russian and Ukrainian.",
+  });
+  languageGlosses("Russian_language", ["Russian"]);
+  languageGlosses("Ukrainian_language", ["Ukrainian"]);
+  languageGlosses("Slavic_languages", [], {
+    "East Slavic": "Branch of Slavic that includes Belarusian, Russian and Ukrainian.",
+    "South Slavic": "Branch of Slavic that includes Bulgarian in the east and Serbian and Slovene in the west.",
+    "West Slavic": "Branch of Slavic that includes Polish, Czech, Slovak and the Sorbian languages.",
+    Bulgarian: "South Slavic language of Bulgaria, closely related to Macedonian.",
+    Serbian: "South Slavic language written in both the Cyrillic and Latin alphabets.",
+    Slovene: "South Slavic language of Slovenia, also called Slovenian.",
+    Polish: "West Slavic language of Poland, part of the Lechitic group.",
+    Czech: "West Slavic language of Bohemia and Moravia, closely related to Slovak.",
+    Slovak: "West Slavic language of Slovakia, closely related to Czech.",
+  });
+  languageGlosses("Church_Slavonic", ["Church Slavonic"], {
+    "Old Church Slavonic": "Earliest recorded Slavic literary language, used for translations of Christian texts in the ninth century.",
+    "Russian recension": "Regional form of Church Slavonic shaped by the copying and use of liturgical books in Russia.",
+    "Serbian recension": "Regional form of Church Slavonic shaped by the copying and use of liturgical books in Serbian lands.",
+  });
+  languageGlosses("Afroasiatic_languages", ["Afroasiatic", "Afroasiatic languages"], {
+    Cushitic: "Branch of Afroasiatic spoken mainly in the Horn of Africa, including Somali and Oromo.",
+  });
+  languageGlosses("Egyptian_language", ["Egyptian"]);
+  languageGlosses("Old_Egyptian", ["Old Egyptian"]);
+  languageGlosses("Middle_Egyptian", ["Middle Egyptian"]);
+  languageGlosses("Late_Egyptian", ["Late Egyptian"]);
+  languageGlosses("Demotic", ["Demotic"]);
+  languageGlosses("Coptic_language", ["Coptic"], {
+    "Coptic dialects": "Regional forms of the last stage of Egyptian, including Sahidic in Upper Egypt and Bohairic in the Nile Delta.",
+    Sahidic: "Coptic dialect of Upper Egypt that became a major literary language of early Egyptian Christianity.",
+    Bohairic: "Coptic dialect of the Nile Delta used in the liturgy of the Coptic Orthodox Church.",
+    Akhmimic: "Coptic dialect named after the town of Akhmim in Upper Egypt.",
+    Fayyumic: "Coptic dialect associated with the Fayyum oasis west of the Nile.",
+  });
+  languageGlosses("Berber_languages", ["Berber"]);
+  languageGlosses("Chadic_languages", ["Chadic"]);
+  languageGlosses("Semitic_languages", ["Semitic"], {
+    "Northwest Semitic": "Group of Semitic languages of the ancient Levant that includes Aramaic and the Canaanite languages.",
+    Canaanite: "Northwest Semitic group that includes Hebrew and Phoenician.",
+    Phoenician: "Canaanite language of the ancient Levantine coast, carried west by settlers who spoke its Punic variety.",
+  });
+  languageGlosses("Aramaic", ["Aramaic"], {
+    "Jewish Palestinian Aramaic": "Western Aramaic variety used in Jewish communities of Roman and Byzantine Palestine.",
+    "Western Neo-Aramaic": "Modern representative of Western Aramaic, traditionally spoken in villages north-east of Damascus.",
+    Mandaic: "Eastern Aramaic variety used in the religious literature of the Mandaeans of southern Iraq and Iran.",
+    "Jewish Babylonian Aramaic": "Eastern Aramaic variety used by the Jewish communities of Babylonia, notably in the Babylonian Talmud.",
+  });
+  languageGlosses("Syriac_language", ["Syriac"]);
+  languageGlosses("Hebrew_language", ["Hebrew"]);
+  languageGlosses("Indo-Aryan_languages", ["Indo-Aryan", "Indo-Aryan languages"], {
+    "Modern Indo-Aryan": "Most recent stage of Indo-Aryan, represented by languages such as Hindi, Urdu, Bengali, Marathi and Punjabi.",
+    Punjabi: "Indo-Aryan language of the Punjab, written mainly in Gurmukhi in India and Shahmukhi in Pakistan.",
+  });
+  languageGlosses("Old_Indo-Aryan", ["Old Indo-Aryan"]);
+  languageGlosses("Sanskrit", ["Sanskrit"], {
+    "Classical Sanskrit": "Literary form of Old Indo-Aryan whose grammar was codified by Panini.",
+  });
+  languageGlosses("Vedic_Sanskrit", ["Vedic Sanskrit"]);
+  languageGlosses("Prakrit", ["Prakrit"], {
+    "Middle Indo-Aryan": "Stage of Indo-Aryan between Old Indo-Aryan and the modern languages, including the Prakrits and Pali.",
+    Maharashtri: "Literary Prakrit associated with Maharashtra and widely used in lyric poetry.",
+    Shauraseni: "Prakrit associated with the region of Mathura, often used for dialogue in Sanskrit drama.",
+    Magadhi: "Eastern Prakrit associated with ancient Magadha in the region of modern Bihar.",
+  });
+  languageGlosses("Pali", ["Pali"]);
+  languageGlosses("Apabhraṃśa", ["Apabhramsha"]);
+  languageGlosses("Hindi", ["Hindi"], {
+    "Western Hindi": "Group of Indo-Aryan varieties that includes Hindustani, Braj Bhasha and Kannauji.",
+    Hindustani: "Indo-Aryan language of northern India whose two main standard forms are Hindi and Urdu.",
+    Kannauji: "Western Hindi variety named after the city of Kannauj in Uttar Pradesh.",
+  });
+  languageGlosses("Urdu", ["Urdu"]);
+  languageGlosses("Bengali_language", ["Bengali"]);
+  languageGlosses("Marathi_language", ["Marathi"]);
+  languageGlosses("Deccani_language", ["Dakhini"]);
+  languageGlosses("Braj_Bhasha", ["Braj Bhasha"]);
+  languageGlosses("Avestan", ["Avestan"]);
+  languageGlosses("Old_Persian", ["Old Persian"]);
+  languageGlosses("Persian_language", ["Persian"], {
+    Iranian: "Branch of Indo-Iranian that includes Persian, Kurdish, Pashto and the ancient language Avestan.",
+    "Middle Persian": "Stage of Persian between Old and New Persian, used in the Sasanian Empire.",
+    "New Persian": "Stage of Persian that emerged in the early Islamic period and includes the modern varieties of Iran, Afghanistan and Tajikistan.",
+    "Iranian Persian": "Modern Persian of Iran, also called Farsi, written in a modified Arabic script.",
+    Dari: "Name for the standard variety of Persian used in Afghanistan.",
+    Tajik: "Variety of Persian spoken chiefly in Tajikistan, where the modern standard uses Cyrillic.",
+    Kurdish: "Group of western Iranian varieties that includes Kurmanji and Sorani.",
+    Pashto: "Eastern Iranian language of the Pashtuns, spoken chiefly in Afghanistan and Pakistan.",
+  });
+  languageGlosses("Dravidian_languages", ["Dravidian languages"], {
+    "South Dravidian": "Southern branch of the Dravidian family that includes Tamil, Malayalam and Kannada.",
+    "South-Central Dravidian": "Branch of the Dravidian family that includes Telugu and the Gondi varieties.",
+    "Central Dravidian": "Branch of the Dravidian family that includes Kolami and Parji.",
+    "North Dravidian": "Branch of the Dravidian family that includes Brahui and Kurukh.",
+    Malayalam: "South Dravidian language of Kerala on the south-west coast of India, closely related to Tamil.",
+    Kannada: "South Dravidian language spoken chiefly in Karnataka in southern India.",
+    Gondi: "Group of closely related South-Central Dravidian varieties spoken by Gond communities in central India.",
+    Kolami: "Central Dravidian language spoken in parts of Maharashtra and Telangana.",
+    Brahui: "North Dravidian language spoken mainly in Balochistan in western Pakistan.",
+    Kurukh: "North Dravidian language of the Oraon people, spoken in eastern and central India.",
+  });
+  languageGlosses("Tamil_language", ["Tamil"], {
+    "Indian Tamil": "Varieties of Tamil spoken in India, especially in the southern state of Tamil Nadu.",
+    "Sri Lankan Tamil": "Regional varieties of Tamil traditionally spoken in northern and eastern Sri Lanka.",
+  });
+  languageGlosses("Telugu_language", ["Telugu"]);
+  languageGlosses("Munda_languages", ["Munda languages"], {
+    Austroasiatic: "Language family of South and Southeast Asia that includes the Munda languages, Khmer and Vietnamese.",
+    "North Munda": "Northern grouping of the Munda languages that includes Santali, Mundari, Ho and Korku.",
+    "South Munda": "Traditional southern grouping of the Munda languages that includes Sora and Gutob.",
+    Santali: "North Munda language of the Santal people, often written in the Ol Chiki script.",
+    Mundari: "North Munda language of the Munda people, spoken chiefly on the Chota Nagpur Plateau.",
+    Ho: "North Munda language of eastern India, closely related to Mundari and Santali.",
+    Korku: "North Munda language of the Satpura hills in central India.",
+    Sora: "Munda language spoken in parts of Odisha and Andhra Pradesh, also called Savara.",
+    Gutob: "Munda language of eastern India, also called Bodo Gadaba.",
+    Khmer: "Austroasiatic language of Cambodia, also called Cambodian.",
+    Vietnamese: "Austroasiatic language of the Vietic branch and the national language of Vietnam.",
+  });
+  languageGlosses("Chinese_language", ["Sinitic"], {
+    "Sino-Tibetan": "Language family that includes the Sinitic languages as well as Tibetan and Burmese.",
+    "Old Chinese": "Early stage of Chinese recorded in inscriptions and the earliest works of Chinese literature.",
+    Mandarin: "Group of Sinitic varieties that includes the Beijing speech on which the pronunciation of Standard Chinese is based.",
+    Wu: "Group of Sinitic varieties spoken around the lower Yangtze, including Shanghainese.",
+    Yue: "Group of Sinitic varieties spoken in southern China, including Cantonese.",
+    Min: "Group of Sinitic varieties originating in Fujian, including Hokkien.",
+    Hakka: "Group of Sinitic varieties spoken by Hakka communities in southern China, Taiwan and overseas.",
+  });
+  languageGlosses("Classical_Chinese", ["Classical Chinese"]);
+  languageGlosses("Koreanic_languages", ["Koreanic"], {
+    Korean: "Koreanic language of the Korean Peninsula, now written chiefly in the Hangul alphabet.",
+    "Old Korean": "Early stage of Korean known in part from poems and inscriptions of the kingdom of Silla.",
+    "Middle Korean": "Historical stage of Korean documented in detail after the introduction of Hangul in the 15th century.",
+    Seoul: "Central Korean dialect of the capital, the basis of the South Korean standard.",
+    Gyeongsang: "Group of Korean dialects of the south-east of the peninsula, including the speech of Busan.",
+    Hamgyong: "Group of Korean dialects of the north-east of the peninsula.",
+    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
+  });
+  languageGlosses("Japanese_language", ["Japanese"], {
+    Japonic: "Language family comprising Japanese and the Ryukyuan languages of the island chain between Kyushu and Taiwan.",
+  });
+  languageGlosses("Classical_Japanese", ["Classical Japanese"]);
+  languageGlosses("Japanese_dialects", ["Japanese dialects"], {
+    Tokyo: "Eastern Japanese dialect of Tokyo, the main basis of modern standard Japanese.",
+    Kansai: "Western Japanese dialect group that includes the speech of Osaka and Kyoto.",
+    Kagoshima: "Japanese dialect of southern Kyushu, part of the Satsuma dialect group.",
+  });
+  languageGlosses("Ryukyuan_languages", ["Ryukyuan languages"], {
+    "Northern Ryukyuan": "Branch of Ryukyuan that includes the languages of the Amami and Okinawa island groups.",
+    "Southern Ryukyuan": "Branch of Ryukyuan that includes Miyako, Yaeyama and Yonaguni in the Sakishima Islands.",
+    Amami: "Northern Ryukyuan varieties spoken in the Amami Islands between Kyushu and Okinawa.",
+    Kunigami: "Northern Ryukyuan language of northern Okinawa and nearby islands.",
+    Miyako: "Southern Ryukyuan language of the Miyako Islands, east of the Yaeyama Islands.",
+    Yaeyama: "Southern Ryukyuan language spoken on Ishigaki, Iriomote and neighbouring islands.",
+    Yonaguni: "Southern Ryukyuan language of Yonaguni, the westernmost inhabited island of Japan.",
+  });
+  languageGlosses("Okinawan_language", ["Okinawan"]);
+  languageGlosses("Ainu_language", ["Ainu"], {
+    "Hokkaido Ainu": "Varieties of Ainu traditionally spoken on Hokkaido, Japan’s northernmost main island.",
+    "Sakhalin Ainu": "Variety of Ainu traditionally spoken on the island of Sakhalin, north of Hokkaido.",
+    "Kuril Ainu": "Variety of Ainu once spoken in the Kuril Islands between Hokkaido and Kamchatka.",
+  });
+
+  // The window, reload and mobile Back history distinguish names even when they
+  // share an article. Only the real glossary key is used for discovery and editing.
+  function languageGlossView(view) {
+    if (typeof view !== "string" || !view.startsWith("lang:")) return null;
+    const name = view.slice(5), entry = LANGUAGE_GLOSSES.get(name);
+    return entry?.detail ? { name, ...entry } : null;
+  }
+
   function cardLanguageTreeHTML(c) {
     const subject = (c.answerText || "").trim();
     const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
     if (!tree || isCommunityCard(c.id)) return "";
     const focus = (tree.focus || subject.replace(/ language$/, "")).toLowerCase();
-    const name = (s) => s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
+    function name(s) {
+      const term = LANGUAGE_GLOSSES.get(s);
+      const text = s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
+      if (!term || !(term.key in window.GLOSSARY)) return text;
+      const context = term.detail ? ' data-lang-term="' + esc(s) + '"' : "";
+      return '<span class="ttip" data-k="' + esc(term.key) + '"' + context + '>' + text + "</span>";
+    }
+    function heading(label) {
+      if (label === "Romance descendants of Vulgar Latin") return name("Romance") + " descendants of " + name("Vulgar Latin");
+      if (label === "Earliest written Greek") return "Earliest written " + name("Greek");
+      if (label === "Other Indo-Aryan languages") return "Other " + name("Indo-Aryan languages");
+      if (label === "Other Iranian languages") return "Other " + name("Iranian") + " languages";
+      if (label === "Other Austroasiatic languages") return "Other " + name("Austroasiatic") + " languages";
+      return name(label);
+    }
     function branch(children) {
       if (!children) return "";
       if (typeof children === "string") return '<span class="lang-examples">' + esc(children) + "</span>";
       if (Array.isArray(children)) return '<span class="lang-examples">' + children.map(name).join(" · ") + "</span>";
       return "<ul>" + Object.entries(children).map(([label, group]) =>
-        "<li>" + name(label) + branch(group) + "</li>").join("") + "</ul>";
+        "<li>" + heading(label) + branch(group) + "</li>").join("") + "</ul>";
     }
     return '<section class="card-langtree" aria-label="Language tree"><span class="label">Language tree</span>' +
-      '<div class="lang-root">' + name(tree.root) + "</div>" + branch(tree.branches) + "</section>";
+      '<div class="lang-root">' + tree.root.split(" › ").map(name).join(" › ") + "</div>" + branch(tree.branches) + "</section>";
   }
 
   /* THE EXAMPLE SECTION (2026-11-20, on request). An optional HEAVY field (CARD_EXTRA_FIELDS) for a card whose

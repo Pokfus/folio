@@ -10,8 +10,8 @@
      2  ONE CONTEXT FOR THE PAGE: twenty windows on one page are one WebGL2 context (getContext is wrapped and counted), they all settle, and when the last goes away the hub is disposed
         after the idle time and the next window recreates it (created 2, disposed 1) — the "destroyed and recreated as cards change" of the design.
      3  A MAP CARD (Texas, a state; Rhode Island with its capital; the world layer with a country): the engine drew it, the shaded place is the selection gold as a TINT (the pixel at the centre is
-        the land blended with TINT_SEL at its alpha — solved back out and required to be land, as test-map-cards.js does), the dot is the gold square, the zoom buttons and a drag change the view.
-     4  A LOCATOR WINDOW (a point, a river with its own river in gold, a region clipped to land): the gold mark is there, the siblings' red is absent on a fresh profile, and a tap on the window
+        the land blended with TINT_SEL at its alpha — solved back out and required to be land, as test-map-cards.js does), the dot is the red square, the zoom buttons and a drag change the view.
+     4  A LOCATOR WINDOW (a point, a river with its own river in gold, a region clipped to land): the card's own location is marked, and a tap on the window
         does NOT open the Atlas (only the globe button does).
      5  A WAR WINDOW, IN ITS YEARS AND NONE OUTSIDE: the Second Punic War's window is drawn at its timeline's LAST step (202 BCE; CHANGED 2026-10-19: it was the middle of its years, 209 BCE) with green and red on screen, the same hub asked for a year after the war
         draws neither, and the go button opens #map at that year (CHANGED 2026-10-19: with no war in the address, and the Atlas, opened there, draws none — test-atlas-no-wars.js).
@@ -201,10 +201,10 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     await page.click(".map-card [data-mc='home']"); await sleep(300);
     const v3 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
     check("home returns to the opening view", Math.abs(v3.lon - v0.lon) < 1e-6 && Math.abs(v3.zoom - v0.zoom) < 1e-6);
-    // a card with a capital: the gold square is on the canvas and the key's layer is the states'
+    // a card with a capital: the red square is on the canvas and the key's layer is the states'
     await openCard(page, "geo-504"); await settled(page);
-    const sq = await page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), x = c.getContext("2d"), d = x.getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] === 255 && d[i + 1] === 178 && d[i + 2] === 46 && d[i + 3] === 255) n++; return n; });
-    check("Providence's dot is the gold square (pure TINT_SEL pixels, a small round quantity)", sq > 40 && sq < 400, String(sq));
+    const sq = await page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), x = c.getContext("2d"), d = x.getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] === 200 && d[i + 1] === 69 && d[i + 2] === 60 && d[i + 3] === 255) n++; return n; });
+    check("Providence's dot is the red square (solid red pixels)", sq > 40 && sq < 400, String(sq));
     await openCard(page, "gw-503"); await settled(page);
     const wv = await page.evaluate(() => ({ eng: document.querySelector(".map-card").getAttribute("data-map-engine"), failed: document.querySelector(".map-card").classList.contains("mc-failed") }));
     check("a world-layer card (a country with its capital) is drawn by the engine", wv.eng === "v2" && !wv.failed, JSON.stringify(wv));

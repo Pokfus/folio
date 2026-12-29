@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2398 · ongoing.** 16,738 terms, 440 complete, 611 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2399 · ongoing.** 16,738 terms, 440 complete, 611 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 ## Resume here
 
@@ -769,3 +769,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2397.** Integrated main at `03485c874` after #1269 restored the 30-second daily quote. Combined the 29 December changelog. No glossary, card, image or Atlas data changed.
 
 **1.2398 · 440 complete, 611 in research, 194 blocked.** Reassessed the Cancelleria Reliefs, Canopic jar and Capitoline Brutus. Kept the narrower 93–95 CE proposal with frieze A and distinguished the November 1937 find and disputed carving of B. Matched each frieze with a separate photograph and suppressed Vatican City on the museum name in rm-974. Checked the unused Perneb jars and the later Saqqara workshop, restored the full chronology PDF link and replaced the inaccessible Chicago photograph on eg-757 with the Met CC0 group. The cardDate reminder compares period limits with a row for a particular object. The Old Kingdom range is in the card text. Recorded the later proposal of 125–75 BCE for the bronze head alongside the earlier museum range and verified the Bologna terms and Paris procession on rm-972. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 160 approvals restored, 737 reassessments open including 126 blocked.
+
+**1.2399.** Integrated main at `d8e726080` (#1270 and #1271), including language-tree links, red Atlas markers and their regression checks. Combined the release notes for 29 December. The register is identical, with zero drift. No changes to review histories, paired data or geographic assignments. On each reader, verified all 1,245 reviewed popups, 605 date lines, source counts and 8,342 citation markers with no mismatches. Atlas glossary windows passed 45/45, including both red-marker checks. Resume at Carbon in object-005.

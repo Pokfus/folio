@@ -6869,6 +6869,8 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
 .gloss-map:focus-visible{ outline:2px solid var(--ochre); outline-offset:1px; }
 .gloss-body{ padding:4px 16px 16px; max-height:48vh; overflow-y:auto; }
 .gloss-desc{ margin:0; font-family:var(--sans); font-size:calc(13.5px * var(--fs)); line-height:1.58; color:var(--ink-soft); }
+.gloss-lang-context{font-size:calc(14px * var(--fs)); line-height:1.55; color:var(--ink);}
+.gloss-lang-article{margin:12px 0 6px; padding-top:10px; border-top:1px solid var(--rule); font-size:calc(12px * var(--fs)); font-weight:700; color:var(--ink-soft);}
 /* a term's illustration: the same frame + fullscreen viewer as a card image, but FLOATED to the top-right of
    the popup body (it is first in the DOM, which is what a float needs) rather than sized by a fixed 16:9 box.
    The opening sentences run down its left, and the description resumes the popup's full width below it.
@@ -12258,6 +12260,27 @@ body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{b
 body[data-theme="spark"] .review-group .active-deck .dk-body:has(.dk-prog.prog-done) .dk-title{color:var(--ink);}
 body[data-theme="spark"] .review-group .dk-prog:not([data-studied="0"]) .fill,
 body[data-theme="spark"] .review-group .dk-prog:not([data-learned="0"]) .fill-l{min-width:3px;}
+/* Silk on Home only. Both tints keep their collection colour under the
+   diagonal fold. A mastered row keeps its own gold finish. */
+.banners .active-decks .dk-prog:not(.prog-done) :is(.fill,.fill-l)::before,
+.banners .active-decks .dk-silk::after{
+  position:absolute; inset:0; pointer-events:none;
+}
+.banners .active-decks .dk-prog:not(.prog-done) :is(.fill,.fill-l)::before{
+  content:"";
+  background:linear-gradient(118deg, transparent 17%, #ffffff35 52%, transparent 53%, transparent 58%, #ffffff21 59%, transparent 82%);
+}
+body.night .banners .active-decks .dk-prog :is(.fill,.fill-l)::before,
+body.night .banners .active-decks .dk-silk::after{opacity:.55;}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.no-anim) .banners .active-decks .dk-silk{overflow:hidden;}
+  body:not(.no-anim) .banners .active-decks .dk-silk::after{
+    content:"";
+    background:linear-gradient(115deg, transparent 26%, #ffffff60 49%, transparent 72%);
+    animation:dk-silk-pass 1s .1s ease-in-out both;
+  }
+}
+@keyframes dk-silk-pass{from{transform:translateX(-100%);} to{transform:translateX(100%);}}
 body[data-theme="spark"] .review-group .dk-title{white-space:normal; overflow-wrap:anywhere; line-height:1.3;}
 body[data-theme="spark"] .review-group .dk-counts .dkc{font-weight:800;}
 body[data-theme="spark"] .rv-legend{font-size:calc(12px * var(--fs)); letter-spacing:0;}
