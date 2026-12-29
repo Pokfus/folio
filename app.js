@@ -2160,7 +2160,8 @@
     Enigma_machine: ["Germany"], "ww2-897": ["Germany", "Great_Britain", "Wheel"], // Wartime services and rotors.
     Epitaph: ["China"], "ko-093": ["China"], // Tang China.
     Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
-    Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
+    Eunbyeong: ["Sukjong_of_Joseon"], "ko-330": ["Sukjong_of_Joseon"], // Goryeo’s namesake king.
+    Euphronios_Krater: ["National_Archaeological_Museum,_Athens", "Sleep"], "art-094": ["Sleep"], // Hypnos.
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],

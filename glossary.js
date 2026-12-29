@@ -26872,7 +26872,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Overjustification_effect": "Overjustification study published in 1973",
 "Self-determination_theory": "Deci and Ryan’s book published in 1985",
 "Rorschach_test": "Introduced in 1921",
-"Self-schema": "Markus’s study published in 1977"
+"Self-schema": "Markus’s study published in 1977",
+"Eunbyeong": "Stamped from 1101 · smaller vases 1331 – 1408"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37517,7 +37518,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kim_Pusik": ["Kim Busik","Kim Bu-sik"],
 "Cheonja_sumobeop": ["Cheonja sumobeop"],
 "Namgwi_yeoga": ["namgwi yeoga"],
-"Eunbyeong": ["eunbyeong"],
+"Eunbyeong": ["eunbyeong","hwalgu"],
 "Mun_Ik-jeom": ["Mun Ikchŏm","Mun Ikjeom"],
 "Namgyeong": ["Southern Capital","Namgyŏng"],
 "Gaoli_tujing": ["Goryeo dogyeong","Xuanhe fengshi Gaoli tujing","Illustrated Account of Goryeo"],
@@ -52550,7 +52551,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hydrophobe": ["concept","chemistry","biology"],
 "Sterol": ["object","biology","chemistry","lipids"],
 "Phytosterol": ["object","biology","chemistry","botany","nutrition"],
-"Ergosterol": ["object","biology","chemistry","fungi","medicine"],
+"Ergosterol": ["object","biology","chemistry","fungi","nutrition"],
 "Sphingomyelin": ["object","biology","chemistry","lipids","cells"],
 "Oxygen": ["object","chemistry","biology","element","astronomy"],
 "Hopanoids": ["object","biology","chemistry","microbiology","lipids"],

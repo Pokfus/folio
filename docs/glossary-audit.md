@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2444 · ongoing.** 18,032 terms, 513 complete, 538 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2445 · ongoing.** 18,032 terms, 516 complete, 535 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Ergosterol (`Ergosterol`), then Eunbyeong and Euphronios Krater. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Eye of Horus (`Eye_of_Horus`), then Fabergé egg and Falernian wine. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1092,3 +1092,11 @@ The 18,032 terms in 472 batches include 510 complete, 541 in research, 194 block
 Run 52605030301 had 27 failing browser suites. Of these, 26 also failed on main in 52576760632. The additional Reading room suite opened Meditations instead of the Republic by double click and by the pane button. Both assertions reproduced locally on unmodified d00558096 and 2cb07d390, as well as 1988b9add and 4d488ce15, each 91/93. No gate changed.
 
 The 18,032 terms include 513 complete, 538 in research, 194 blocked and 16,787 screened only. Objects have 396 complete and 422 in research. Object-007 has 36 complete, 3 in research and one screened only. Restored 233 approvals, leaving 664 including 126 blocked. Next is Ergosterol (`Ergosterol`), then Eunbyeong and Euphronios Krater.
+
+**29 December 2026 · 1.2445 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** All 39 previously reviewed entries in object-007 have regained approval. Checked three five-sentence entries of 102 words each with 12 open references, the two paired cards, the illustrations and the desktop and phone readers in both themes.
+
+* **Ergosterol.** Checked ChEBI 16933 against the CC0 model. Distinguished the effect of ultraviolet light from the conversion of previtamin D2 to vitamin D2. The molecule has no heading date.
+* **Eunbyeong.** The original monetary record and Kim put the stamp order in the sixth lunar month of 1101 and the replacement by smaller vases in the fourth lunar month of 1331. The Bank of Korea records a ban on the smaller vases in 1408. The decline in their economic role came earlier. Replaced an unsupported profit calculation on ko-330 with the regional rice valuations. The bank shows a small vase of uncertain date, with no established reuse licence for the photograph. Retained the deliberate omission and removed the link to Sukjong of Joseon.
+* **Euphronios Krater.** Kept c. 515 BCE for the bowl and the uncertain attribution to a tomb near Cerveteri. Distinguished the purchase agreed in August 1972, the return to Italy on 18 January 2008 and the move to Cerveteri in 2014. The 2015 announcement confirms the venue. Kept Sleep and Death, corrected the link to physiological sleep and distinguished the ancient work from the CC BY-SA photograph.
+
+The 18,032 terms include 516 complete, 535 in research, 194 blocked and 16,787 screened only. Objects have 399 complete and 419 in research. Object-007 has 39 complete, 0 in research and one screened only. Restored 236 approvals, leaving 661 including 126 blocked. Next is Eye of Horus (`Eye_of_Horus`), then Fabergé egg and Falernian wine.
