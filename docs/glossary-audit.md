@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2380 · ongoing.** 17,102 terms, 303 complete, 748 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2382 · ongoing.** 17,202 terms, 303 complete, 748 in research, 194 blocked, 15,957 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-301`–`astro-400` add 100 terms to the screening queue. Each answer has one match. The headings stay undated because they cover measurements, processes, classes of stars and long-lived astronomical objects. *Nova* describes a kind of eruption. *Interstellar extinction* and *extinction* in psychology have separate entries. The 60 outstanding reassessments are unchanged.
+
+The image review found illustrations for 19 cards and 17 glossary entries. The other 81 cards remain open for illustration after a second search. Commons rate limits restricted some searches.
 
 Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
 

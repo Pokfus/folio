@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10844 | the title is the article |
-| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10904 | the title is the article |
+| `redirect-variant` | 567 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 980 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 220 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 115 | only a disambiguation page; no link could be chosen |
-| `none` | 1321 | nothing matched; no link |
+| `section-redirect` | 232 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 116 | only a disambiguation page; no link could be chosen |
+| `none` | 1345 | nothing matched; no link |
 
-**12519 of 14182 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12582 of 14282 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1156,13 +1156,14 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (115)
+## Disambiguation pages that could not be settled (116)
 
 Pick the right article by hand, or leave the card without a link.
 
 - `astro-080` **totality** — `Totality` is a disambiguation page; its links: `Plan Totality`, `Totality and Infinity`, `Totality principle`, `Totality (album)`, `Totality Corporation`
 - `astro-095` **volatiles** — `Volatility` is a disambiguation page; its links: `Volatile (astrogeology)`, `Volatile acid`, `Volatile anaesthetic`, `Volatile memory`, `Volatile variable`, `Volatile organic compound`
 - `astro-213` **fireball** — `Fireball` is a disambiguation page; its links: `Fireball (meteor)`, `The Fireball`, `The Fireballs`, `Atomic Fireball`, `Augusta FireBall`, `Fireball (dinghy)`
+- `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-072` **ATP** — `ATP` is a disambiguation page; its links: `ATP Tour`, `ATP Recordings`, `ATP (treaty)`, `ATP architects engineers`, `ATP Oil and Gas`, `British Aerospace ATP`
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
@@ -1286,7 +1287,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (220)
+## Section redirects — no dedicated page (232)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1313,6 +1314,18 @@ Wikipedia treats these as part of another article. No link.
 - `astro-283` **luminosity class** — `Luminosity class` only redirects into `Stellar classification#Luminosity class`
 - `astro-284` **Harvard spectral classification** — `Harvard spectral classification` only redirects into `Stellar classification#Harvard spectral classification`
 - `astro-300` **standard candle** — `Standard candle` only redirects into `Cosmic distance ladder#Standard candles`
+- `astro-304` **bolometric magnitude** — `Bolometric magnitude` only redirects into `Absolute magnitude#Bolometric magnitude`
+- `astro-335` **Population III stars** — `Population III stars` only redirects into `Stellar population#Population III stars`
+- `astro-343` **spectroscopic binary** — `Spectroscopic binary` only redirects into `Binary star#Spectroscopic binaries`
+- `astro-344` **eclipsing binary** — `Eclipsing binary` only redirects into `Binary star#Eclipsing binaries`
+- `astro-360` **moving group** — `Moving group` only redirects into `Stellar kinematics#moving group anchor`
+- `astro-366` **eruptive variable** — `Eruptive variable` only redirects into `Variable star#Eruptive variable stars`
+- `astro-372` **giant molecular cloud** — `Giant molecular cloud` only redirects into `Molecular cloud#Giant molecular clouds`
+- `astro-374` **Jeans mass** — `Jeans mass` only redirects into `Jeans instability#Jeans mass`
+- `astro-383` **hydrogen-burning limit** — `Hydrogen-burning limit` only redirects into `Glossary of astronomy#hydrogen burning limit`
+- `astro-384` **stellar nursery** — `Stellar nursery` only redirects into `Star formation#Stellar nurseries`
+- `astro-388` **triggered star formation** — `Triggered star formation` only redirects into `Star formation#Cloud collapse`
+- `astro-394` **planet formation** — `Planet formation` only redirects into `Nebular hypothesis#Formation of planets`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1511,7 +1524,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1321)
+## No article found (1345)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1577,6 +1590,30 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-294` **stellar convection** — search suggests `Convection zone`, `Stellar structure`, `Stellar core`, `Stellar nucleosynthesis`, `Stellar classification`
 - `astro-297` **parallax distance** — search suggests `Parallax in astronomy`, `Parsec`, `Astronomical unit`, `Stellar parallax`, `Parallax`
 - `astro-298` **space astrometry** — search suggests `Astrometry`, `Astronomy`, `Nancy Grace Roman`, `Astro Space Center (Russia)`, `Geodetic astronomy`
+- `astro-305` **interstellar reddening**
+- `astro-307` **dynamical mass** — search suggests `Dynamical friction`, `Earth mass`, `Barycenter`, `Mass segregation (astronomy)`, `Jupiter-mass binary object`
+- `astro-308` **eclipse timing** — search suggests `Lunar eclipse`, `Methods of detecting exoplanets`, `Solar eclipse of August 2, 2027`, `Eclipse cycle`, `Eclipse of Thales`
+- `astro-314` **stellar abundance analysis** — search suggests `Stellar population`, `Star`, `Stellar classification`, `Astronomy`, `Stellar evolution`
+- `astro-323` **stellar mass sequence** — search suggests `Stellar wind`, `Main sequence`, `Pre-main-sequence star`, `Stellar nucleosynthesis`, `Stellar classification`
+- `astro-324` **main-sequence lifetime** — search suggests `Main sequence`, `Red dwarf`, `Main sequence turnoff`, `A-type main-sequence star`, `G-type main-sequence star`
+- `astro-329` **white dwarf cooling sequence** — search suggests `White dwarf`, `Dwarf star`, `Black dwarf`, `G-type main-sequence star`, `Stellar classification`
+- `astro-331` **stellar evolutionary track** — search suggests `Stellar classification`, `Glossary of astronomy`, `Stellar evolution`, `Main sequence`, `Stellar kinematics`
+- `astro-339` **lines of constant radius** — search suggests `Glossary of astronomy`, `Solar radius`, `Circle`, `Parallax in astronomy`, `Sphere`
+- `astro-346` **mass transfer**
+- `astro-351` **multiplicity fraction** — search suggests `Drake equation`, `Sun`, `Star`, `Hyades (star cluster)`, `Fermi paradox`
+- `astro-358` **globular cluster age** — search suggests `Globular cluster`, `Star cluster`, `Messier 13`, `Messier 4`, `List of largest star clusters`
+- `astro-370` **visual variable star observing** — search suggests `Observational astronomy`, `Binary star`, `Amateur astronomy`, `Variable star`, `Sun`
+- `astro-375` **shock compression** — search suggests `Heliosphere`, `Colliding-wind binary`, `Type II supernova`, `Sarah T. Stewart-Mukhopadhyay`, `Stephan's Quintet`
+- `astro-377` **protostellar disc** — search suggests `Sun`, `Circumstellar disc`, `Star`, `Solar System`, `Frost line (astrophysics)`
+- `astro-382` **zero-age main sequence**
+- `astro-389` **star formation efficiency** — search suggests `Star`, `Galaxy formation and evolution`, `Starburst galaxy`, `Whirlpool Galaxy`, `History of astronomy`
+- `astro-390` **Galactic star formation rate** — search suggests `Star formation`, `Extinction (astronomy)`, `Galaxy formation and evolution`, `Galactic Center`, `Galaxy`
+- `astro-391` **stellar feedback** — search suggests `Star`, `Star formation`, `Luminosity`, `Initial mass function`, `Quenching (astronomy)`
+- `astro-392` **massive star formation** — search suggests `Star formation`, `Star`, `Quasi-star`, `List of most massive stars`, `Green star (astronomy)`
+- `astro-393` **turbulent fragmentation** — search suggests `HH 24-26`, `Star formation`, `Accretion (astrophysics)`, `Meter-size barrier`, `Streaming instability`
+- `astro-397` **interstellar gas**
+- `astro-398` **interstellar dust**
+- `astro-399` **interstellar dust grain** — search suggests `Cosmic dust`, `Extinction (astronomy)`, `Dust astronomy`, `Presolar grains`, `Interstellar medium`
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
