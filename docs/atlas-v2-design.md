@@ -807,6 +807,10 @@ the L1 tile that holds it, else L0, and the shade mixed from L1's to the detail'
 A typical zoomed view fetches 0.4–1.7 MB once. Cost on the session's software GL (`test-atlas-relief-detail.js` §5, 20 renders
 at the Alps, 0.5 km/px): ×0.93 on a desktop viewport, ×1.07 on a phone — within noise; the sea has no detail level.
 
+**Fine relief and environmental tint (2026-12-29).** The 7.5″ Copernicus hillshade shares the 15″ mesh, UVs and draw call. It starts after the corresponding 15″ upload and blends in below 0.6 km/px, reaching full strength at 0.35 km/px. The generator skips a tile if its entire hillshade is flat. The 16 fine R8 textures with mipmaps cost at most 31 MB. Missing coverage, an over-budget view or a failed request keeps the existing shade. Each frame admits at most one new fine or colour tile per renderer.
+
+A 2880 × 1440 global environmental tint backs a shared 12 × 960² RGBA8 array (about 61 MB combined). Four index grids address two scales each of potential vegetation and observed land cover. On phones the tint array holds six tiles (22 MB) and the fine relief cache holds eight (15 MB). Compact windows cap both at four tiles each. The `--report` mode of `test-atlas-relief-detail.js` compares full redraws at the 150 m/px cap with the base cache disabled, holding 2021 cover constant and switching only the fine shading. The shader interpolates RGB and applies the night adjustment before lighting. The 2021 grid requires the present day. The two world sheets share one GPU slot. A change of era cancels any obsolete upload and checks the sheet type before drawing, so a cached observation cannot appear in a historical view. See `docs/atlas.md` and step 7d of the build guide.
+
 ### 2.8 Integration with the study material
 
 **The gazetteer** (`atlas/data/gazetteer.js`, built) is the single registry of places: for each
@@ -904,6 +908,8 @@ and GPL only when the derived data file carries that licence and credit and is a
 nothing NC, "academic", "educational", unstated or conflicting, not even to check a line against.
 `fetch-sources.js` refuses a `sources.json` entry whose `licence` field is not one of the accepted
 identifiers, so a disallowed source cannot enter the pipeline by accident.
+
+The fine relief plan adds one specific licence, COP-DEM-GLO-90-F for Copernicus GLO-90. Its Article 6 credit, disclaimer and binding redistribution terms travel with the separate hillshade index and the public credits. The licence identifier is restricted to that source.
 
 **historical-basemaps is unavailable** until its GPL/CC BY-SA question is resolved. The design does
 not need it: there are no "era maps" to build. Every year is a query over the step topology, whose
