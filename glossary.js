@@ -18394,7 +18394,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hiero_II_of_Syracuse": "c. 269 – 215 BCE",
 "Siege_of_Agrigentum": "262 BCE",
 "First_Roman_fleet": "261 – 260 BCE",
-"Corvus_(boarding_device)": "260 – 256 BCE",
+"Corvus_(boarding_device)": "Reported in use 260–256 BCE",
 "Battle_of_Mylae": "260 BCE",
 "Battle_of_Cape_Ecnomus": "256 BCE",
 "African_expedition_of_256_BCE": "256 – 255 BCE",
@@ -26273,7 +26273,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Revised_Romanization_and_McCune–Reischauer": "McCune–Reischauer published in 1939, Revised Romanization introduced in July 2000",
 "Cippus_of_Horus": "Early forms c. 1550–1295 BCE · still used in Roman Egypt",
 "Codex": "In literary use by c. 85 CE",
-"Colossus_of_Nero": "Commissioned c. 64–68 CE"
+"Colossus_of_Nero": "Commissioned c. 64–68 CE",
+"Copper_statues_of_Pepi_I": "Reign of Pepi I, c. 2321–2287 or 2289–2255 BCE",
+"Core-formed_glass": "In use by the 15th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34476,7 +34478,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Meidum_Geese": ["Meidum geese","Geese of Meidum","Medum Geese"],
 "Egyptian_blue": ["blue frit","calcium copper silicate","caeruleum"],
 "Seated_statues_of_Rahotep_and_Nofret": ["Rahotep and Nofret","statues of Rahotep and Nofret","Rahotep and Nofert"],
-"Copper_statues_of_Pepi_I": ["copper statue of Pepi I","copper statues of Pepy I","statue of Pepi I and Merenre"],
+"Copper_statues_of_Pepi_I": ["copper statue of Pepi I","copper statues of Pepy I","copper statue of Pepy I"],
 "Kaaper": ["Ka-aper","Sheikh el-Beled","Sheikh el-Balad","Kaapiru"],
 "Cavetto": ["cavetto cornice","cavetto cornices","cavetto moulding","cavetto molding"],
 "Pylon_(architecture)": ["pylon","pylons","temple pylon","temple pylons","Egyptian pylon"],
@@ -34525,7 +34527,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ostracon_of_Senenmut": ["Senenmut ostracon","gridded sketch of Senenmut"],
 "Tomb_of_Two_Brothers": ["Tomb of Two Brothers","Tomb of the Two Brothers","Two Brothers of Manchester","Khnum-nakht and Nakht-ankh"],
 "Treasure_of_El_Lahun": ["Lahun treasure","Treasure of Lahun","El Lahun treasure"],
-"Core-formed_glass": ["core-formed glass","core-formed vessel","core forming"],
+"Core-formed_glass": ["core-formed glass","core-formed vessel","core forming","core-forming"],
 "William_(hippopotamus_figurine)": ["William the Hippo","William the Hippopotamus","William (hippopotamus figurine)"],
 "Throne_of_Princess_Sitamun": ["Chair of Sitamun","Chair of Princess Sitamun","Throne of Sitamun"],
 "Iuty": ["Auta","Iuty (sculptor)"],

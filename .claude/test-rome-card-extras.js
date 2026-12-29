@@ -357,6 +357,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-181");
   const Ca = await facts();
+  check("rm-181 links the boarding bridge in the Mylae account", Ca.cellLinks.includes("corvus=Corvus_(boarding_device)"), JSON.stringify(Ca.cellLinks));
   check("rm-181 has the three wars with Rome", Ca.label === "Three wars with Rome" && Ca.rows.map((r) => r[0]).join() === "First,Second,Third", JSON.stringify(Ca.rows.map((r) => r[0])));
   check("…its cells open the battle of Mylae and link no emperor Claudius", Ca.cellLinks.includes("battle of Mylae=Battle_of_Mylae") && !Ca.cellLinks.some((x) => /=Claudius$/.test(x)), JSON.stringify(Ca.cellLinks));
   check("rm-181 quotes Virgil on Carthage, the ancient city (Aeneid 1; Livy 21.1 on the war until the December 2026 audit)", /an ancient city stood— Carthage/.test(Ca.quote), Ca.quote.slice(0, 80));
@@ -1032,6 +1033,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const gseMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-126's map marks Veii, Rome and Ardea, not a close-up of the Capitol", ["Veii", "Rome", "Ardea"].every((x) => gseMap.includes(x)), JSON.stringify(gseMap));
+  await open("rm-129");
+  check("rm-129 keeps the name Marcus Valerius Corvus clear of the boarding bridge", await page.evaluate(() => {
+    const ab = document.querySelector("#cpgBack .abstract");
+    return ab.textContent.includes("Marcus Valerius Corvus") && !ab.querySelector('[data-k="Corvus_(boarding_device)"]');
+  }));
   await open("rm-138");
   const Apa = await facts();
   check("rm-138 has the road stage by stage, 312 BCE to Procopius", Apa.label === "The road, stage by stage" && Apa.rows.length === 7 && Apa.rows[0][0] === "312 BCE" && Apa.rows[2][0] === "293 BCE" && Apa.rows[3][0] === "264 or c. 240 BCE" && Apa.rows[5][0] === "109 CE" && Apa.rows[6][0] === "6th century CE" && Apa.cellFn >= 8, JSON.stringify(Apa.rows.map((r) => r[0])));

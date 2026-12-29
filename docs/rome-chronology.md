@@ -274,7 +274,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Hiero II: reigned / peace with Rome | c. 269 – 215 BCE (Polybius's 54 years counted back from 215; the kingship 270 – 264 by other scholars) / 263 BCE | `rm-189` |
 | the siege of Agrigentum | begun about June 262 BCE; about 7 months, so the fall near the turn of 262 / 261 BCE | `rm-190`, `rm-186` |
 | the first Roman fleet: decided / the squadron lost at Lipara | 261 BCE / 260 BCE (the usual chronology, Livius.org) | `rm-191` |
-| the corvus: first used / last named | 260 BCE (Mylae) / 256 BCE (Ecnomus), both in Polybius's narrative | `rm-192` |
+| the corvus: first reported / last named | 260 BCE (Mylae) / 256 BCE (Ecnomus), both in Polybius's narrative | `rm-192` |
 | the Battle of Mylae / Cape Ecnomus | 260 BCE / 256 BCE | `rm-193`, `rm-194` |
 | the African expedition: landed / the army defeated / the fleet wrecked | 256 BCE / 255 BCE / 255 BCE | `rm-195` |
 | Regulus: consul / consul again / captured | 267 BCE / 256 BCE / 255 BCE | `rm-196` |
