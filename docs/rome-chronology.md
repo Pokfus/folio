@@ -175,7 +175,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Republic | 509 BCE (tradition) – 27 BCE (a convention: the senate names Octavian Augustus) | `rm-091` |
 | consuls take office on 1 January | from 153 BCE | `rm-092`. **"Named consuls from 305 BCE"** was AUC 305 (= 449 BCE) in Zonaras 7.19 misread as a BCE year; gone |
 | Fasti Capitolini: last entry / found | 13 CE / 1546 – 1547 (Rose 2005: 1546; Ramsay: 1547) | `rm-093` |
-| fasces: the Vetulonia tomb / a state emblem | c. 700 – 600 BCE / 1926 | `rm-095` |
+| fasces: the Vetulonia parallel / French seal / Italian election symbol / decree / in force | mid-7th century BCE / 1792 / 25 October 1919 (Brennan) / 12 December 1926 / 15 December 1926 (Royal Decree-Law 2061, art. 1, Gazzetta Ufficiale 288) | `rm-095` |
 | Horatius at the bridge; the war with Porsena | 508 BCE; 508 – 507 BCE (tradition; the Loeb Livy's margin and Livius) | `rm-097`, `rm-098` |
 | Lake Regillus / the Castor temple dedicated | 499 BCE (Livy) or 496 BCE (Dionysius), tradition / 484 BCE | `rm-099` |
 | Foedus Cassianum | 493 BCE (tradition), to the Latin War, 340 – 338 BCE (allowed to lapse for many years; peace renewed 358 BCE, Livy 7.12.7) | `rm-100`, `rm-011` |
@@ -545,7 +545,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the castellum aquae: the Senate’s decree on drawing water / the tank at Nîmes | 11 BCE / first half of the 1st century CE | `rm-839` |
 | the hora: the first sundial at Rome (Pliny’s two accounts) / a correct one / Nasica’s water clock | 293 or 263 BCE / 164 BCE / 159 BCE | `rm-840` |
 | villa rustica: large farms most numerous in central Italy / Villa Regina at Boscoreale buried | 1st century BCE / 79 CE | `rm-861` |
-| Falernian: the vintage of Opimius / the earliest known label / exports last | 121 BCE / 102 BCE / until at least c. 300 CE | `rm-862` |
+| Falernian: the vintage of Opimius / attested on a jar | 121 BCE / 102 BCE (White, p. 1 and n. 3, and Gimadeev on the consular date). An earlier estimate of exports to c. 300 CE needs verification in the full Arthur paper. | `rm-862` |
 | trapetum: early examples at Olynthus (older rotary olive mills are reported) | 4th century BCE | `rm-863` |
 | tegula: tiled roofs in Greece / in Italy / in Rome | 7th century BCE / c. 650 – 625 BCE / 580s BCE | `rm-865` |
 | the first venatio on record: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
@@ -935,7 +935,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Lives of the Caesars dedicated to Septicius Clarus as prefect (119 – 122 CE) | c. 120 CE | `rm-967` |
 | the Golden Ass written (estimates run from the 150s to the 180s) | c. 150 – 190 CE | `rm-968` |
 | the Cancelleria Reliefs carved under Domitian / also dated (one specialist) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
-| the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
+| the Farnese Hercules: proposed Greek model / Roman marble / baths dedicated / body recovered / original legs restored and statue taken to Naples | late 4th century BCE (Uffizi) / early 3rd century CE (Cambridge) / 216 CE (European History Online) / 1546 (Getty and Met, with the head found six years earlier according to Getty) / 1787 (Getty) | `rm-975` |
 | the House of the Vettii: buried / earthquake repairs / excavated / fully reopened | 79 CE / after 62 or 63 CE / 1894 – 1896 (or 1895) / 10 January 2023 | `rm-976` |
 | the Maison Carrée: built / one dating (Livius) / inscription read / Jefferson’s Capitol design / museum / World Heritage | c. 10 BCE – 5 CE / 20 BCE / 1758 / 1785 / 1824 / 2023 | `rm-979` |
 | Roman concrete: in use at Rome (one study) / the Pompeii building site | c. 175 – 150 BCE / 79 CE | `rm-980` |
@@ -1215,7 +1215,7 @@ rm-090: 400; 130; 115
 rm-091: 509; 27
 rm-092: 509; 153
 rm-093: 509; 13; 1547
-rm-095: 1926
+rm-095: 1792; 12 December 1926; 15 December 1926
 rm-096: 509
 rm-097: 508
 rm-098: 508; 507
@@ -1878,6 +1878,7 @@ rm-852: 280; 264; 211; 141
 rm-853: 310; 52; 62; 204
 rm-858: 310; 315
 rm-860: 160
+rm-862: 102 BCE
 rm-866: 67
 rm-868: 264; 434; 435
 rm-869: 81; 96; 1937
@@ -1954,7 +1955,7 @@ rm-970: 1380; 1416; 1417; 1459
 rm-971: 40; 20; 1838
 rm-972: 400; 200; 1564
 rm-974: 81; 96; 1937; 1939
-rm-975: 200; 300; 1546
+rm-975: Early 3rd century CE; 216 CE; 1546; 1787
 rm-976: 79; 2023
 rm-977: 200; 80; 15; 50; 79
 rm-978: 300; 350; 1950; 1954

@@ -26876,7 +26876,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Eunbyeong": "Stamped from 1101 · smaller vases 1331 – 1408",
 "Eye_of_Horus": "Amulets from at least c. 2150 – 1950 BCE",
 "Fabergé_egg": "Imperial gifts 1885 – 1916 · two undelivered in 1917",
-"Falernian_wine": "Attested by 102 BCE"
+"Falernian_wine": "Attested by 102 BCE",
+"False_door": "Common c. 2686 – 2055 BCE",
+"Farnese_Hercules": "Early 3rd century CE",
+"Fasces": "Roman use into the 6th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -39501,7 +39504,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Intellectual_giftedness": ["giftedness","intellectual giftedness"],
 "Cognitive_training": ["brain training"],
 "Learning_styles": ["learning styles hypothesis","learning styles","meshing hypothesis"],
-"Intelligence_testing": ["intelligence tests","intelligence test"]
+"Intelligence_testing": ["intelligence tests","intelligence test"],
+"Farnese_Hercules": ["Farnese Herakles"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

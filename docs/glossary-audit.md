@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2446 · ongoing.** 18,032 terms, 519 complete, 532 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2447 · ongoing.** 18,032 terms, 522 complete, 529 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at False door (`False_door`), then Farnese Hercules and Fasces. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Fatty acid (`Fatty_acid`), then Figure-of-eight shield and Figured ostracon. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1110,3 +1110,13 @@ The 18,032 terms include 516 complete, 535 in research, 194 blocked and 16,787 s
 The places suite passed 154/154 with both source hashes restored on an isolated rerun. Glossary images passed 51/51, glossary page 53/53, date line 14/14, sources 77/77, card examples 15/15 and book glossary 18/18. Date citations 9/10 with 2,092 uncited rows against a ceiling of 1,553 on the test’s inference path, down from 2,102 on 2cb07d390. With explicit citations the reader leaves 1,730, down from 1,741. World dates reproduced the same Astronomy and Psychology failures as main. Units 50/52 (Zakros and six measurement brackets) and Who is this 25/26 (Home tile) remain open.
 
 The 18,032 terms include 519 complete, 532 in research, 194 blocked and 16,787 screened only. Objects have 402 complete and 416 in research. Object-007 has 39 complete, 0 in research and one screened only. Restored 239 approvals, leaving 658 including 126 blocked. Next is False door (`False_door`), then Farnese Hercules and Fasces.
+
+**29 December 2026 · 1.2447 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three more object-008 approvals. Each has five sentences, with 110, 103 and 106 rendered words respectively, and the three entries cite 18 open references. Verified both readers and the three paired cards at 390 and 1280 pixels in light and dark themes. Checks covered keyboard access, citation jumps and returns, links in context, scrolling, image credits, enlargements, era labels and map controls.
+
+* **False door.** UCL identifies the periods of common use. The Egyptian Ministry’s two period records give an approximate combined range of 2686–2055 BCE on that chronology. Kept the three museum dates distinct on eg-137, including the range for Neferiu which extends beyond 2055 BCE. The history of a form allows for later examples. Removed the unsupported dynasty from the photograph at the Grand Egyptian Museum and credited Alena Belova for Exhibo under CC BY-SA 4.0.
+* **Farnese Hercules.** The marble dates to the early 3rd century CE. The baths were dedicated in 216 CE. Getty distinguishes the head found in 1540 from the body recovered in 1546. The original legs were reattached in 1787, the year of the move to Naples. Kept the Greek attribution tentative. Distinguished the Met’s date of about 1592 for the Goltzius engraving from the date 1617 on the print. Verified the baths locator on rm-975 and removed links to Venice and the wrong museum.
+* **Fasces.** Distinguished the mid-7th century BCE Vetulonia find from Roman practice, which continued into the 6th century CE. On rm-095 separated the French seal of 1792, the election device of 25 October 1919 and the Italian decree dated 12 December 1926. Article 1 took effect on publication on 15 December 1926. Checked the Rome locator and Sailko’s CC BY 3.0 photograph of the Osimo relief. Updated the Roman chronology and its checks for these two Roman cards and rm-862.
+
+All 12 new approvals since 1.2443 cite 62 open references. The full sweep at each width verified 1,245 reviewed popups, 639 heading dates and 8,572 citation markers with no mismatches. The 11 paired cards include nine with date lines, all 36 rows explicitly cited. The two Reading room navigation failures also occur on both unchanged main snapshots. Difficulty failed the same check on 2cb07d390 and 1933be042 with 33 Psychology cards explicitly setting the undatable flag to false. No test or threshold changes.
+
+The 18,032 terms include 522 complete, 529 in research, 194 blocked and 16,787 screened only. Objects have 405 complete and 413 in research. Object-007 has 39 complete, 0 in research and one screened only. Object-008 has 10 complete, 29 in research and one screened only. Restored 242 approvals, leaving 655 including 126 blocked. Next is Fatty acid (`Fatty_acid`), then Figure-of-eight shield and Figured ostracon.
