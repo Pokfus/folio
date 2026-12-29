@@ -983,6 +983,15 @@ Gyeongbokgung, Taejo of Joseon, Sadae, Jurchen people, Cheugugi, Ōei Invasion (
 Toyotomi Hideyoshi, Imjin War, Siege of Busanjin and Veritable Records of Sejong. `Six_Garrisons` is the Northern
 Wei towns, so Joseon's took `Six_Garrisons_of_Joseon`. Only Gyeongbokgung's Atlas place was added.
 
+## What the fifty-first to sixtieth tens found (Dec 2026)
+
+`ko-501`–`ko-600` finish the Imjin War, cover the Manchu invasions, court factions and Silhak,
+and open the society and economy deck. The next card is `ko-601`. Of the 100 answer terms, 97 are
+new to the glossary. Yi Sun-sin and the Battle of Noryang share entries with `jp-400` and `jp-401`.
+The embassies to the Qing in `ko-532` use `Joseon_missions_to_China`, which already has the alias
+*yeonhaengsa* for `cnh-797`. Use *Prince Sado* in the prose since *sado* also means the Japanese
+tea ceremony. An Jeong-bok joins An Hyang and An Gyeon in `ARTICLE_IS_NAME`.
+
 ## Living beside the other collections
 
 **Six card titles are shared with collections already planned, and every one of them is deliberate.**
@@ -1609,118 +1618,118 @@ where its findings go.
     ko-500  The fall of Seoul and Pyongyang — Seonjo
     ko-501  Yi Sun-sin
     ko-502  The turtle ship
-    ko-503  The naval campaign of 1592
+    ko-503  The naval campaign of 1592 — Yi Sun-sin’s first naval campaign
     ko-504  The Battle of Hansan Island
     ko-505  The righteous armies
-    ko-506  Monk-soldiers in the Imjin War
-    ko-507  The Ming intervention
+    ko-506  Monk-soldiers in the Imjin War — Joseon monk soldiers
+    ko-507  The Ming intervention — Ming intervention in Korea
     ko-508  The Battle of Pyongyang
     ko-509  The siege of Jinju
     ko-510  The Imjin War peace negotiations
-    ko-511  The second invasion of 1597
-    ko-512  Yi Sun-sin's dismissal and return
+    ko-511  The second invasion of 1597 — Jeongyu War
+    ko-512  Yi Sun-sin's dismissal and return — Yi Sun-sin’s reinstatement
     ko-513  The Battle of Myeongnyang
     ko-514  The Battle of Noryang
-    ko-515  The end of the Imjin War
-    ko-516  The Imjin War's cost to Korea
-    ko-517  Korean captives taken to Japan
+    ko-515  The end of the Imjin War — Japanese withdrawal from Korea
+    ko-516  The Imjin War's cost to Korea — human cost of the Imjin War
+    ko-517  Korean captives taken to Japan — Korean captives in Japan
     ko-518  Korean potters in Japan
-    ko-519  The Imjin War's effect on Japan and Ming China
-    ko-520  The Imjin War in Korean memory
+    ko-519  The Imjin War's effect on Japan and Ming China — East Asian aftermath of the Imjin War
+    ko-520  The Imjin War in Korean memory — Nanjung ilgi
 
 ## Later Joseon
 
 ### Recovery and the Manchu invasions — `ko-manchu`
 
-    ko-521  Joseon after the Imjin War
-    ko-522  Rebuilding the country
+    ko-521  Joseon after the Imjin War — postwar Joseon
+    ko-522  Rebuilding the country — Changdeokgung
     ko-523  Gwanghaegun
     ko-524  Gwanghaegun's foreign policy
-    ko-525  The deposition of Gwanghaegun
+    ko-525  The deposition of Gwanghaegun — Injo Restoration
     ko-526  King Injo
-    ko-527  The first Manchu invasion
-    ko-528  The second Manchu invasion
+    ko-527  The first Manchu invasion — First Manchu invasion of Korea
+    ko-528  The second Manchu invasion — Second Manchu invasion of Korea
     ko-529  The siege of Namhansanseong
-    ko-530  Joseon's surrender to the Qing
-    ko-531  The hostage princes
-    ko-532  Joseon and the Qing after 1637
+    ko-530  Joseon's surrender to the Qing — surrender at Samjeondo
+    ko-531  The hostage princes — Joseon hostage princes
+    ko-532  Joseon and the Qing after 1637 — yeonhaengsa
     ko-533  The northern expedition plan
-    ko-534  Loyalty to the fallen Ming
-    ko-535  Joseon's sense of itself after the invasions
-    ko-536  Population and economy after the wars
-    ko-537  The land survey and tax reform
+    ko-534  Loyalty to the fallen Ming — Daebodan
+    ko-535  Joseon's sense of itself after the invasions — Little China
+    ko-536  Population and economy after the wars — Gyeongsin famine
+    ko-537  The land survey and tax reform — yangjeon
     ko-538  The Daedongbeop
-    ko-539  Military reorganisation in later Joseon
-    ko-540  Seventeenth-century Joseon society
+    ko-539  Military reorganisation in later Joseon — Five Military Commands
+    ko-540  Seventeenth-century Joseon society — jongbeop
 
 ### Factional politics and the late Joseon court — `ko-factions`
 
-    ko-541  Factionalism in Joseon
-    ko-542  The origins of the Joseon factions
+    ko-541  Factionalism in Joseon — bungdang politics
+    ko-542  The origins of the Joseon factions — dispute over the personnel secretaryship
     ko-543  The Easterners and Westerners
     ko-544  The Southerners and Northerners
     ko-545  The Noron and Soron
-    ko-546  The rites controversies
-    ko-547  Factional purges
-    ko-548  The literati purges of the sixteenth century
+    ko-546  The rites controversies — Yesong controversies
+    ko-547  Factional purges — Gisa reversal
+    ko-548  The literati purges of the sixteenth century — literati purges
     ko-549  Jo Gwang-jo
     ko-550  King Sukjong
-    ko-551  Sukjong's court and its reversals
+    ko-551  Sukjong's court and its reversals — hwanguk
     ko-552  Jang Huibin
     ko-553  King Yeongjo
-    ko-554  The policy of impartiality
-    ko-555  Prince Sado
-    ko-556  The death of Prince Sado
+    ko-554  The policy of impartiality — Tangpyeong policy
+    ko-555  Prince Sado — Crown Prince Sado
+    ko-556  The death of Prince Sado — Imo tragedy
     ko-557  King Jeongjo
-    ko-558  Jeongjo's reforms
+    ko-558  Jeongjo's reforms — Jangyongyeong
     ko-559  Hwaseong Fortress
     ko-560  The Kyujanggak
-    ko-561  Jeongjo's death and its aftermath
-    ko-562  In-law politics
+    ko-561  Jeongjo's death and its aftermath — Sunjo
+    ko-562  In-law politics — sedo politics
     ko-563  The Andong Kim clan
-    ko-564  The weakening of the monarchy
-    ko-565  Court politics and the Joseon state's capacity
+    ko-564  The weakening of the monarchy — Heonjong
+    ko-565  Court politics and the Joseon state's capacity — Border Defence Council
 
 ### Silhak and new learning — `ko-silhak`
 
     ko-566  Silhak
-    ko-567  The origins of practical learning
+    ko-567  The origins of practical learning — Yi Su-gwang
     ko-568  Yu Hyeongwon
     ko-569  Yi Ik
-    ko-570  Land reform proposals in later Joseon
-    ko-571  The Northern Learning school
+    ko-570  Land reform proposals in later Joseon — yeojeon system
+    ko-571  The Northern Learning school — Northern Learning
     ko-572  Bak Jiwon
     ko-573  Bak Jega
     ko-574  Hong Daeyong
     ko-575  Jeong Yagyong
-    ko-576  Jeong Yagyong's exile and writings
+    ko-576  Jeong Yagyong's exile and writings — Dasan Chodang
     ko-577  Mongmin simseo
-    ko-578  Silhak and statecraft
-    ko-579  Silhak geography and history
-    ko-580  Kim Jeongho and the Daedongyeojido
-    ko-581  Western learning in Joseon
-    ko-582  Catholicism enters Korea
-    ko-583  The Korean Catholic community
-    ko-584  The persecution of Catholics in Joseon
-    ko-585  Silhak's limits and legacy
+    ko-578  Silhak and statecraft — Gyeongse yupyo
+    ko-579  Silhak geography and history — An Jeong-bok
+    ko-580  Kim Jeongho and the Daedongyeojido — Daedongyeojido
+    ko-581  Western learning in Joseon — Seohak
+    ko-582  Catholicism enters Korea — Yi Seung-hun
+    ko-583  The Korean Catholic community — Myeongnyebang community
+    ko-584  The persecution of Catholics in Joseon — Sinyu Persecution
+    ko-585  Silhak's limits and legacy — Yeoyudang jeonseo
 
 ### Society and economy in later Joseon — `ko-lateeconomy`
 
-    ko-586  The later Joseon economy
-    ko-587  Commercial agriculture in Joseon
-    ko-588  New crops in Joseon
-    ko-589  Rural markets
-    ko-590  Joseon merchants
+    ko-586  The later Joseon economy — Sinhae tonggong
+    ko-587  Commercial agriculture in Joseon — red ginseng
+    ko-588  New crops in Joseon — sweet potato
+    ko-589  Rural markets — jangsi
+    ko-590  Joseon merchants — Kaesong merchants
     ko-591  The gongin
-    ko-592  Mining in later Joseon
-    ko-593  Handicraft production in Joseon
-    ko-594  Money in later Joseon
-    ko-595  The decline of slavery in Joseon
-    ko-596  The abolition of public slavery
-    ko-597  Social mobility in later Joseon
-    ko-598  The purchase of yangban status
+    ko-592  Mining in later Joseon — silver mining in Joseon
+    ko-593  Handicraft production in Joseon — brass casting in Joseon
+    ko-594  Money in later Joseon — Sangpyeong Tongbo
+    ko-595  The decline of slavery in Joseon — nobi jongmobeop
+    ko-596  The abolition of public slavery — emancipation of the gongnobi
+    ko-597  Social mobility in later Joseon — surname adoption in Joseon
+    ko-598  The purchase of yangban status — gongmyeongcheop
     ko-599  Population growth in later Joseon
-    ko-600  Village society in Joseon
+    ko-600  Village society in Joseon — hyangyak
     ko-601  Popular culture in later Joseon
     ko-602  Pansori
     ko-603  Talchum and mask dance

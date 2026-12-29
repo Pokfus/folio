@@ -35,19 +35,22 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2375", released: "2026-12-29T02:00Z" };
+window.FOLIO_VERSION = { v: "1.2378", released: "2026-12-29T02:12Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-29",
     t: "Language tree links, closer answer choices and longer daily quotes",
     items: [
+      "Korea gains 100 cards across the Imjin War and later Joseon decks, with 97 new glossary terms and three updated entries.",
       "The <b>daily quote</b> on the home page changes every 30 seconds again.",
       "In <b>Atlas windows</b>, location dots and squares are now red on every card and in the glossary.",
       "<b>Multiple-choice cards</b> now favour alternatives that fit the sentence and match the topic of the question.",
       "In <b>How far?</b>, the distance, your guess and the round result each appear on a separate line.",
       "Tap a language, dialect or family in a card’s <b>language tree</b> to open its glossary explanation.",
       "Progress bars in <b>Your collections</b> keep their colours and catch the light once when you make progress.",
+      "The <b>Biology</b> collection gains 100 cards and 93 new glossary terms in <b>Genetics and Molecular Biology</b>.",
+      "The <b>How far?</b> results now show green ticks, red crosses and a daily chest button as wide as Back to Home.",
       "Added 100 cards and 95 glossary entries to <b>Astronomy</b>.",
     ],
   },
