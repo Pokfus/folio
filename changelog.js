@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2442", released: "2026-12-29T20:14Z" };
+window.FOLIO_VERSION = { v: "1.2443", released: "2026-12-29T21:08Z" };
 
 window.CHANGELOG = [
   {
@@ -43,7 +43,8 @@ window.CHANGELOG = [
     t: "Glossary dates, language trees and Atlas markers",
     items: [
       "The <b>Atlas</b> adds finer relief at full zoom, smoother biome colours and optional 2021 satellite land cover, with smaller map caches on phones.",
-      "Korea gains 400 cards on history, language and writing, with 348 new glossary terms and 47 updated entries.",
+      "Korea gains 500 cards on history, language and culture, with 448 new glossary terms and 47 updated entries.",
+      "Korea gains 81 illustrations shared by the cards and their matching glossary entries.",
       "Gregor Mendel and Syngman Rhee join the portraits in <b>Who is this?</b>.",
       "The <b>daily quote</b> on the home page appears in English only and changes every 30 seconds or when you tap the quotation marks above it.",
       "In <b>Atlas windows</b>, location dots and squares are now red on every card and in the glossary.",
@@ -55,7 +56,7 @@ window.CHANGELOG = [
       "The <b>How far?</b> results now show green ticks, red crosses and a daily chest button as wide as Back to Home.",
       "Added 300 cards and 291 new glossary entries to <b>Astronomy</b> and updated four shared entries.",
       "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
-      "The <b>Psychology</b> collection gains 200 cards, 195 new glossary entries and five updated entries.",
+      "The <b>Psychology</b> collection gains 300 cards, 293 new glossary entries and seven updated entries.",
       "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
       "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",
       "The <b>4 Vesta</b> card now shows a mosaic from Dawn and links to the asteroid’s article. The Roman card still covers the goddess.",
@@ -67,7 +68,8 @@ window.CHANGELOG = [
       "The <b>Glossary</b> now sorts ages in millions and billions of years correctly. The Calico card explains when Britain restricted the use of printed cottons.",
       "The early archery card now maps finds from Uzbekistan, and the Bukhansan card explains why scholars favour late 568.",
       "In <b>History</b> and <b>Science</b>, long-press an active collection or deck on Home to turn on <b>Data questions</b> and practise dates after learning each card.",
-      "The <b>Didarganj Yakshi</b> now sorts by its disputed carving period, and Library links recognise lunar dates and Egyptian regnal years."
+      "The <b>Didarganj Yakshi</b> now sorts by its disputed carving period, and Library links recognise lunar dates and Egyptian regnal years.",
+      "In <b>History</b>, data questions now weave the missing date into the sentence without brackets or parentheses."
     ]
   },
   {

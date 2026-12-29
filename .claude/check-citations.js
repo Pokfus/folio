@@ -205,6 +205,9 @@ const isInitial = (w) => w.length === 1;
    says): all three must match, so it can never quietly excuse a different fault on
    the same paper.  Add one only after reading the article's own byline. */
 const CROSSREF_WRONG = [
+  // The byline puts surnames first. The author contributions under "Drafting
+  // the Article" give the corresponding author as Marieke Dewitte (PMC7261674).
+  ["10.1016/j.esxm.2020.02.008", "Marieke Dewitte", "Dewitte Marieke"],
   // The byline at https://pmc.ncbi.nlm.nih.gov/articles/PMC2722355/ puts the CBOL Plant
   // Working Group first. Crossref starts with the first individual contributor (bio-458).
   ["10.1073/pnas.0905845106", "CBOL Plant Working Group", "Peter M. Hollingsworth"],
@@ -414,6 +417,9 @@ const CROSSREF_WRONG = [
 /* The same, for a YEAR Crossref states in a published-print record and gets wrong.
    A row is (DOI, the year the citation gives, the year Crossref gives). */
 const CROSSREF_YEAR_WRONG = [
+  // Sprague et al. print "2017, 3(2), 86-100" on the journal's first page.
+  // https://journals.lub.lu.se/jpor/article/download/20390/18328/48602
+  ["10.17505/jpor.2017.08", 2017, 2018],
   // Studia Białorutenistyczne numbers volume 10 as its 2016 volume — the journal's own article
   // page gives 2016 and the DOI itself is minted `sb.2016.10.55` — while Crossref carries a
   // published-print date of 11 January 2017, the day the volume was deposited. The Vestnik VolSU

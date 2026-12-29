@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11269 | the title is the article |
-| `redirect-variant` | 586 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 12 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1054 | redirected to a differently named article — listed below, a glance each |
-| `list-page` | 8 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 266 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 1543 | nothing matched; no link |
+| `ok` | 11372 | the title is the article |
+| `redirect-variant` | 593 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 114 | chosen from a disambiguation page by hint words — listed below |
+| `search-match` | 14 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1076 | redirected to a differently named article — listed below, a glance each |
+| `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
+| `section-redirect` | 270 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
+| `none` | 1599 | nothing matched; no link |
 
-**13044 of 14982 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13179 of 15182 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1054)
+## Redirected to a differently named article — check each (1076)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -651,6 +651,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-859` **Korean axe murder incident** → [Panmunjom axe murder incident](https://en.wikipedia.org/wiki/Panmunjom_axe_murder_incident) (from `Korean axe murder incident`)
 - `ko-864` **Kaesong Industrial Complex** → [Kaesong Industrial Region](https://en.wikipedia.org/wiki/Kaesong_Industrial_Region) (from `Kaesong Industrial Complex`)
 - `ko-882` **Altaic hypothesis** → [Altaic languages](https://en.wikipedia.org/wiki/Altaic_languages) (from `Altaic hypothesis`)
+- `ko-902` **bon-gwan** → [Korean clans](https://en.wikipedia.org/wiki/Korean_clans) (from `Bon-gwan`)
+- `ko-908` **mudang** → [Mu (shaman)](https://en.wikipedia.org/wiki/Mu_(shaman)) (from `Mudang`)
+- `ko-910` **Buddhism in Korea** → [Korean Buddhism](https://en.wikipedia.org/wiki/Korean_Buddhism) (from `Buddhism in Korea`)
+- `ko-914` **charye** → [Jesa](https://en.wikipedia.org/wiki/Jesa) (from `Charye`)
+- `ko-919` **Cheondogyo** → [Cheondoism](https://en.wikipedia.org/wiki/Cheondoism) (from `Cheondogyo`)
+- `ko-927` **Korean ceramics** → [Korean pottery and porcelain](https://en.wikipedia.org/wiki/Korean_pottery_and_porcelain) (from `Korean ceramics`)
+- `ko-963` **gugak** → [Traditional music of Korea](https://en.wikipedia.org/wiki/Traditional_music_of_Korea) (from `Gugak`)
+- `ko-966` **samulnori** → [Samul nori](https://en.wikipedia.org/wiki/Samul_nori) (from `Samulnori`)
+- `ko-971` **Korean cinema** → [Cinema of Korea](https://en.wikipedia.org/wiki/Cinema_of_Korea) (from `Korean cinema`)
+- `ko-973` **Korean television drama** → [Korean drama](https://en.wikipedia.org/wiki/Korean_drama) (from `Korean television drama`)
+- `ko-979` **kimjang** → [Gimjang](https://en.wikipedia.org/wiki/Gimjang) (from `Kimjang`)
+- `ko-995` **Seoul Capital Area** → [Seoul metropolitan area](https://en.wikipedia.org/wiki/Seoul_metropolitan_area) (from `Seoul Capital Area`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -742,6 +754,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-686` **emotional memory** → [Emotion and memory](https://en.wikipedia.org/wiki/Emotion_and_memory) (from `Emotional memory`)
 - `ps-689` **emotion regulation** → [Emotional self-regulation](https://en.wikipedia.org/wiki/Emotional_self-regulation) (from `Emotion regulation`)
 - `ps-690` **cognitive reappraisal** → [Cognitive appraisal](https://en.wikipedia.org/wiki/Cognitive_appraisal) (from `Cognitive reappraisal`)
+- `ps-710` **achievement motivation** → [Need for achievement](https://en.wikipedia.org/wiki/Need_for_achievement) (from `Achievement motivation`)
+- `ps-714` **delay of gratification** → [Delayed gratification](https://en.wikipedia.org/wiki/Delayed_gratification) (from `Delay of gratification`)
+- `ps-715` **marshmallow test** → [Stanford marshmallow experiment](https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment) (from `Marshmallow test`)
+- `ps-718` **sexual motivation** → [Sexual desire](https://en.wikipedia.org/wiki/Sexual_desire) (from `Sexual motivation`)
+- `ps-729` **extraversion** → [Extraversion and introversion](https://en.wikipedia.org/wiki/Extraversion_and_introversion) (from `Extraversion`)
+- `ps-741` **psychosexual stages** → [Psychosexual development](https://en.wikipedia.org/wiki/Psychosexual_development) (from `Psychosexual stages`)
+- `ps-774` **heritability of intelligence** → [Heritability of IQ](https://en.wikipedia.org/wiki/Heritability_of_IQ) (from `Heritability of intelligence`)
+- `ps-778` **cognitive training** → [Brain training](https://en.wikipedia.org/wiki/Brain_training) (from `Cognitive training`)
+- `ps-791` **causal attribution** → [Attribution (psychology)](https://en.wikipedia.org/wiki/Attribution_(psychology)) (from `Causal attribution`)
+- `ps-792` **correspondence bias** → [Fundamental attribution error](https://en.wikipedia.org/wiki/Fundamental_attribution_error) (from `Correspondence bias`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1099,7 +1121,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (113)
+## Settled from a disambiguation page (114)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1177,6 +1199,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ps-431` **acquisition** → [Learning](https://en.wikipedia.org/wiki/Learning) (via the disambiguation page `Acquisition`)
 - `ps-497` **schemas** → [Schema (psychology)](https://en.wikipedia.org/wiki/Schema_(psychology)) (via the disambiguation page `Schema`)
 - `ps-600` **resilience** → [Psychological resilience](https://en.wikipedia.org/wiki/Psychological_resilience) (via the disambiguation page `Resilience`)
+- `ps-726` **Big Five** → [Big Five personality traits](https://en.wikipedia.org/wiki/Big_Five_personality_traits) (via the disambiguation page `Big Five`)
 - `rm-119` **legion** → [Roman legion](https://en.wikipedia.org/wiki/Roman_legion) (via the disambiguation page `Legion`)
 - `rm-144` **praefectura** → [Praefectura (Roman settlement)](https://en.wikipedia.org/wiki/Praefectura_(Roman_settlement)) (via the disambiguation page `Praefectura`)
 - `rm-434` **Pallas** → [Pallas (freedman)](https://en.wikipedia.org/wiki/Pallas_(freedman)) (via the disambiguation page `Pallas`)
@@ -1217,7 +1240,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (12)
+## Matched by search — check each (14)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1228,13 +1251,15 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ko-352` **Goryeo Buddhist painting** → [Goryeo Buddhist paintings](https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings)
 - `ko-716` **modern Korean literature** → [Korean literature](https://en.wikipedia.org/wiki/Korean_literature)
 - `ko-829` **South Korea’s five-year plans** → [Five-Year Plans of South Korea](https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea)
+- `ko-960` **modern Korean poetry** → [Korean poetry](https://en.wikipedia.org/wiki/Korean_poetry)
+- `ps-712` **expectancy–value theories** → [Expectancy-value theory](https://en.wikipedia.org/wiki/Expectancy-value_theory)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (119)
+## Disambiguation pages that could not be settled (121)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1326,6 +1351,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-068` **Mahan** — `Mahan` is a disambiguation page; its links: `Mahan District`, `Mahan, Iran`, `Mahan Rural District`, `Mahan, Hamadan`, `Mahan Air`, `Mahan, Missouri`
 - `ko-407` **Hanyang** — `Hanyang` is a disambiguation page; its links: `Hanyang District`, `Hanyang, Jiangxi`, `Hanyang, Shanxi`, `Hanyang 88`, `Hanyang Arsenal`, `Hanyang Commandery`
 - `ko-733` **38th parallel** — `38th parallel` is a disambiguation page; its links: `38th parallel north`, `38th parallel south`, `38th parallel structures`, `38th Parallel (band)`
+- `ko-965` **minyo** — `Minyo` is a disambiguation page; its links: `Min'yō`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1333,6 +1359,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ps-406` **flavour** — `Flavor` is a disambiguation page; its links: `The Flavor`, `Flavor Flav`, `Flavour N'abania`, `Flavour Network`, `Flavour (particle physics)`, `Flavor (band)`
 - `ps-626` **social development** — `Social development` is a disambiguation page; its links: `Social development theory`, `Social emotional development`, `Social Development (journal)`
 - `ps-661` **parenthood** — `Parenthood` is a disambiguation page; its links: `Parenthood (Shameless)`, `Parenthood (film)`, `Parenthood (1990 TV series)`, `Parenthood (2010 TV series)`, `Parenthood (2025 TV series)`
+- `ps-744` **congruence** — `Congruence` is a disambiguation page; its links: `Congruence (geometry)`, `Congruence (manifolds)`, `Congruence bias`, `Congruence of squares`, `Congruence relation`, `Congruence subgroup`
 - `rm-663` **signum** — `Signum` is a disambiguation page; its links: `Integra Signum`, `Opel Signum`, `Signum Biosciences`, `Signum (typeface)`, `Signum (Nanoha)`, `Signum Quartet`
 - `rm-794` **matrona** — `Matrona` is a disambiguation page; its links: `Matrona of Barcelona`, `Matrona the Barefoot`, `Matrona of Chios`, `Matrona of Perge`, `Matrona Nikonova`, `Dea Matrona`
 - `rm-820` **convivium** — `Convivium` is a disambiguation page
@@ -1358,7 +1385,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ww2-333` **Grand Alliance** — `Grand Alliance` is a disambiguation page; its links: `Grand Alliance (World War II)`, `Grand Alliance (1815)`, `Grand Alliance (Bangladesh)`, `Grand Alliance (1971)`, `Grand Alliance (HDTV)`, `Grand Alliance (1701)`
 - `ww2-666` **requisition** — `Requisition` is a disambiguation page; its links: `Purchase requisition`
 
-## Index pages — no dedicated article (8)
+## Index pages — no dedicated article (11)
 
 The only match is a list, timeline or index page. Not a dedicated article, so no link; if a better article exists, put its title and URL in the entry and add `"manual": true`.
 
@@ -1366,12 +1393,15 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `bio-473` **human microbiota** — only an index page matched: `List of human microbiota`
 - `cnh-041` **Neolithic China** — only an index page matched: `List of Neolithic cultures of China`
 - `ko-874` **North Korean defectors in South Korea** — only an index page matched: `List of North Korean defectors in South Korea`
+- `ko-903` **Korean given names** — only an index page matched: `List of Korean given names`
+- `ko-949` **World Heritage Sites in South Korea** — only an index page matched: `List of World Heritage Sites in South Korea`
+- `ko-998` **Korean festivals** — only an index page matched: `List of Korean traditional festivals`
 - `rm-001` **Ancient Italy** — only an index page matched: `List of ancient peoples of Italy`
 - `rm-811` **prefect of Egypt** — only an index page matched: `List of governors of Roman Egypt`
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (266)
+## Section redirects — no dedicated page (270)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1525,6 +1555,8 @@ Wikipedia treats these as part of another article. No link.
 - `ko-712` **Gyeongseong** — `Gyeongseong` only redirects into `Names of Seoul#Gyeongseong`
 - `ko-834` **Yushin Constitution** — `Yushin Constitution` only redirects into `Fourth Republic of Korea#Yushin Constitution`
 - `ko-842` **Sixth Republic of South Korea** — `Sixth Republic of South Korea` only redirects into `History of South Korea#Sixth Republic (1987–present)`
+- `ko-937` **Korean Buddhist art** — `Korean Buddhist art` only redirects into `Buddhist art#Korea`
+- `ko-938` **Korean sculpture** — `Korean sculpture` only redirects into `Korean art#Ceramics and sculpture`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1570,6 +1602,8 @@ Wikipedia treats these as part of another article. No link.
 - `ps-665` **successful ageing** — `Successful ageing` only redirects into `Ageing#Successful ageing`
 - `ps-673` **basic emotions** — `Basic emotions` only redirects into `Emotion classification#Emotions as discrete categories`
 - `ps-688` **mood-congruent memory** — `Mood-congruent memory` only redirects into `Emotion and memory#The mood congruence effect`
+- `ps-785` **self-presentation** — `Self-presentation` only redirects into `Impression management#Self-presentation`
+- `ps-796` **social schemas** — `Social schemas` only redirects into `Social cognition#Social schemas`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1642,7 +1676,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1543)
+## No article found (1599)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2833,6 +2867,37 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-892` **official adoption of Hangul** — search suggests `History of Hangul`, `Hangul`, `Hangul orthography`, `Romanization of Korean`, `Korean language`
 - `ko-898` **loanwords in Korean** — search suggests `North–South differences in the Korean language`, `North Korean standard language`, `Koreanic languages`, `Sino-Korean vocabulary`, `South Korea`
 - `ko-900` **Revised Romanization and McCune–Reischauer** — search suggests `McCune–Reischauer`, `Romanization of Korean`, `Romanization of Korean (North Korea)`, `Revised Romanization of Korean`, `List of monarchs of Korea`
+- `ko-904` **Hangul typography** — search suggests `East Asian typography`, `Hangul`, `History of printing in East Asia`, `Whitespace character`, `Koreans`
+- `ko-905` **South Korean language policy** — search suggests `Demographics of South Korea`, `Visa policy of South Korea`, `North Korea–South Korea relations`, `Economy of South Korea`, `Education in South Korea`
+- `ko-912` **Korean temple life** — search suggests `Buddhist temples in Korea`, `Religion in South Korea`, `Korean Americans`, `Culture of Korea`, `National Museum of Korea`
+- `ko-916` **Protestantism in Korea**
+- `ko-922` **Christian activism in South Korea** — search suggests `Religion in South Korea`, `Internet activism in South Korea`, `Internet censorship in South Korea`, `Politics of South Korea`, `Progressivism in South Korea`
+- `ko-924` **pungsu**
+- `ko-925` **Korean folk beliefs** — search suggests `Superstition in Korea`, `Korean folklore`, `North Korea`, `Taoism in Korea`, `Traditional games of Korea`
+- `ko-928` **celadon glaze** — search suggests `Celadon`, `Longquan celadon`, `Goryeo ware`, `Korean pottery and porcelain`, `Goryeo`
+- `ko-929` **buncheong slip decoration** — search suggests `Buncheong`, `Korean pottery and porcelain`, `Korean art`, `Pottery`, `Cizhou ware`
+- `ko-933` **Korean landscape painting** — search suggests `Korean painting`, `Massacre in Korea`, `Ink wash painting`, `South Korea`, `Korean art`
+- `ko-934` **true-view landscape painting** — search suggests `Korean painting`, `Ink wash painting`, `Chŏng Sŏn`, `Chinese painting`, `Chinese influence on Korean culture`
+- `ko-939` **Korean metalwork** — search suggests `Korean sword`, `History of Korea`, `Three Kingdoms of Korea`, `Seoul`, `Chiwoo Craft Museum`
+- `ko-942` **Korean furniture** — search suggests `Culture of Korea`, `2024 South Korean martial law crisis`, `Korea under Japanese rule`, `Korea Furniture Museum`, `Korean art`
+- `ko-946` **Joseon royal palaces** — search suggests `Gyeongbokgung`, `Joseon`, `Gojong of Korea`, `Taejo of Joseon`, `Changdeokgung`
+- `ko-950` **Korean video art** — search suggests `Korean Wave`, `Koreans`, `Korean Americans`, `Culture of Korea`, `Seventeen (South Korean band)`
+- `ko-953` **Goryeo songs** — search suggests `Goryeo`, `Mongol invasions of Korea`, `Mokjong of Goryeo`, `Goryeo ware`, `Gwangjong of Goryeo`
+- `ko-956` **classical Korean prose** — search suggests `Old Korean`, `Korean literature`, `Classical Chinese`, `Imjin War`, `Joseon`
+- `ko-958` **Korean vernacular novels** — search suggests `Korean literature`, `Korean language`, `Culture of North Korea`, `Korean mythology`, `Joseon`
+- `ko-961` **Korean division literature** — search suggests `Korean literature`, `North Korean literature`, `South Korean literature`, `Korean War`, `Korea`
+- `ko-968` **pansori performance** — search suggests `Pansori`, `Theater in Korea`, `South Korea`, `Korean folklore`, `Traditional music of Korea`
+- `ko-970` **Korean mask theatre** — search suggests `Korean mask`, `Mask`, `Joo Won`, `Yeom Hye-ran`, `Lisa (South Korean singer)`
+- `ko-977` **rice in Korean cuisine** — search suggests `Korean cuisine`, `North Korean cuisine`, `Korean Chinese cuisine`, `List of Korean dishes`, `Korean royal court cuisine`
+- `ko-980` **fermentation in Korean cuisine** — search suggests `Korean cuisine`, `List of Korean drinks`, `Kimchi`, `Banchan`, `Gochujang`
+- `ko-982` **Korean soups and stews** — search suggests `Korean cuisine`, `List of stews`, `List of Korean dishes`, `Budae-jjigae`, `List of Japanese soups and stews`
+- `ko-987` **traditional Korean drinks** — search suggests `Drinking culture of Korea`, `List of Korean drinks`, `Culture of Korea`, `Korean alcoholic beverages`, `Korean cuisine`
+- `ko-988` **Korean tea culture** — search suggests `Korean tea`, `Culture of Korea`, `Korean tea ceremony`, `Culture of South Korea`, `Culture of North Korea`
+- `ko-989` **Korean family** — search suggests `List of Korean surnames`, `Kim family (North Korea)`, `Koreans`, `Demographics of South Korea`, `Sunjong of Korea`
+- `ko-990` **Korean lineages** — search suggests `Korea`, `Koreans`, `South Korea`, `North Korea`, `Kim family (North Korea)`
+- `ko-994` **South Korean workplace culture** — search suggests `Karina (South Korean singer)`, `Drinking culture of Korea`, `Korean Confucianism`, `North Koreans in South Korea`, `Feminism in South Korea`
+- `ko-996` **South Korean apartment complexes** — search suggests `Demographics of South Korea`, `Economy of South Korea`, `Trigger (South Korean TV series)`, `Housing in South Korea`, `Apartment 404`
+- `ko-999` **Seollal and Chuseok** — search suggests `Public holidays in South Korea`, `Culture of South Korea`, `South Korean won`, `List of Korean traditional festivals`, `Culture of Korea`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
@@ -2924,6 +2989,31 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-683` **amygdala in fear learning** — search suggests `Fear`, `Amygdala`, `Amygdala hijack`, `Generalization (learning)`, `Emotion`
 - `ps-685` **autonomic specificity of emotion** — search suggests `Frisson`, `Emotion`, `Physiological psychology`, `Functional accounts of emotion`, `Music and emotion`
 - `ps-700` **emotion measurement** — search suggests `Emotion`, `Interest (emotion)`, `Emotion classification`, `Rumination (psychology)`, `Valence (psychology)`
+- `ps-702` **instinct theories of motivation** — search suggests `Motivation`, `Instinct`, `Flow (psychology)`, `Libido`, `Psychology`
+- `ps-703` **drive reduction theory**
+- `ps-706` **incentive motivation** — search suggests `Incentive`, `Motivation crowding theory`, `Motivation`, `Overjustification effect`, `Intrinsic motivation (artificial intelligence)`
+- `ps-707` **intrinsic and extrinsic motivation** — search suggests `Motivation`, `Flow (psychology)`, `Self-determination theory`, `Psychology of learning`, `Motivation crowding theory`
+- `ps-725` **PEN model** — search suggests `Negative priming`, `Big Five personality traits`, `Keystroke-level model`, `Large language model`, `Extraversion and introversion`
+- `ps-733` **personality inventory** — search suggests `Revised NEO Personality Inventory`, `Personality Assessment Inventory`, `Big Five personality traits`, `Psychopathic Personality Inventory`, `Narcissistic Personality Inventory`
+- `ps-740` **psychodynamic theories of personality** — search suggests `Psychodynamic psychotherapy`, `Personality`, `Psychodynamics`, `Personality psychology`, `Narcissistic personality disorder`
+- `ps-743` **humanistic theories of personality** — search suggests `Humanistic psychology`, `Big Five personality traits`, `Personality psychology`, `Sensory processing sensitivity`, `Journal of Humanistic Psychology`
+- `ps-748` **personality stability and change** — search suggests `Personality psychology`, `Personality`, `Big Five personality traits`, `Personality change`, `Histrionic personality disorder`
+- `ps-749` **heritability of personality** — search suggests `Personality psychology`, `Big Five personality traits`, `Heritability`, `Narcissistic personality disorder`, `Heritability of IQ`
+- `ps-750` **predictive validity of personality traits** — search suggests `Alternative DSM-5 model for personality disorders`, `Big Five personality traits`, `Narcissistic personality disorder`, `Grit (personality trait)`, `Personality psychology`
+- `ps-754` **cross-cultural personality structure** — search suggests `Cross-cultural psychology`, `Big Five personality traits`, `Cultural psychology`, `Personality`, `Personality psychology`
+- `ps-755` **idiographic and nomothetic approaches** — search suggests `Nomothetic and idiographic`, `Nomothetic`, `Personality psychology`, `Humanities`, `Wilhelm Dilthey`
+- `ps-760` **Wechsler scales**
+- `ps-761` **IQ distribution** — search suggests `Intelligence quotient`, `Nations and IQ`, `IQ classification`, `Race and intelligence`, `IQ and the Wealth of Nations`
+- `ps-763` **primary mental abilities** — search suggests `Mental health`, `Mentalism`, `Cognition`, `Mental disorder`, `Sport psychology`
+- `ps-769` **divergent thinking tests** — search suggests `Divergent thinking`, `Convergent thinking`, `Torrance Tests of Creative Thinking`, `Creativity`, `Wonderlic test`
+- `ps-771` **group differences in test scores** — search suggests `Sex differences in psychology`, `Rorschach test`, `Wonderlic test`, `Psychological testing`, `Intelligence quotient`
+- `ps-773` **test bias** — search suggests `Confirmation bias`, `Implicit-association test`, `Cognitive bias`, `Cultural bias`, `List of cognitive biases`
+- `ps-775` **schooling and intelligence** — search suggests `Religiosity and intelligence`, `Race and intelligence`, `Intelligence quotient`, `Intelligence and education`, `Human intelligence`
+- `ps-780` **intelligence testing**
+- `ps-782` **social self**
+- `ps-788` **self-verification and self-enhancement** — search suggests `Self-enhancement`, `Self-assessment`, `Self-verification theory`, `Self-knowledge (psychology)`, `Confidence`
+- `ps-795` **cultural differences in attribution** — search suggests `Attribution (psychology)`, `Fundamental attribution error`, `Cultural psychology`, `Ultimate attribution error`, `Cross-cultural psychology`
+- `ps-797` **heuristics in social judgement** — search suggests `Heuristic`, `Heuristic (psychology)`, `Judgement`, `Scarcity (social psychology)`, `List of cognitive biases`
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`
