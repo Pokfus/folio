@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10902 | the title is the article |
-| `redirect-variant` | 566 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10996 | the title is the article |
+| `redirect-variant` | 573 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 992 | redirected to a differently named article — listed below, a glance each |
+| `search-match` | 11 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 998 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 222 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 115 | only a disambiguation page; no link could be chosen |
-| `none` | 1346 | nothing matched; no link |
+| `section-redirect` | 235 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
+| `none` | 1423 | nothing matched; no link |
 
-**12592 of 14282 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12700 of 14482 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (992)
+## Redirected to a differently named article — check each (998)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -596,6 +596,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-683` **chinilpa** → [Korean collaborators with the Empire of Japan](https://en.wikipedia.org/wiki/Korean_collaborators_with_the_Empire_of_Japan) (from `Chinilpa`)
 - `ko-689` **Jeamni massacre** → [Jeam-ri massacre](https://en.wikipedia.org/wiki/Jeam-ri_massacre) (from `Jeamni massacre`)
 - `ko-694` **Battle of Cheongsanri** → [Battle of Qingshanli](https://en.wikipedia.org/wiki/Battle_of_Qingshanli) (from `Battle of Cheongsanri`)
+- `ko-745` **Kim Il-sung** → [Kim Il Sung](https://en.wikipedia.org/wiki/Kim_Il_Sung) (from `Kim Il-sung`)
+- `ko-759` **Pusan Perimeter** → [Battle of the Pusan Perimeter](https://en.wikipedia.org/wiki/Battle_of_the_Pusan_Perimeter) (from `Pusan Perimeter`)
+- `ko-760` **Incheon landing** → [Battle of Inchon](https://en.wikipedia.org/wiki/Battle_of_Inchon) (from `Incheon landing`)
+- `ko-763` **Chinese intervention in the Korean War** → [China in the Korean War](https://en.wikipedia.org/wiki/China_in_the_Korean_War) (from `Chinese intervention in the Korean War`)
+- `ko-765` **Battle of the Chosin Reservoir** → [Battle of Chosin Reservoir](https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir) (from `Battle of the Chosin Reservoir`)
+- `ko-783` **NSC-68** → [NSC 68](https://en.wikipedia.org/wiki/NSC_68) (from `NSC-68`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1154,7 +1160,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (10)
+## Matched by search — check each (11)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1163,19 +1169,21 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `jp-037` **moated settlement** → [Moated settlements](https://en.wikipedia.org/wiki/Moated_settlements)
 - `ko-071` **Han commanderies** → [Four Commanderies of Han](https://en.wikipedia.org/wiki/Four_Commanderies_of_Han)
 - `ko-352` **Goryeo Buddhist painting** → [Goryeo Buddhist paintings](https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings)
+- `ko-716` **modern Korean literature** → [Korean literature](https://en.wikipedia.org/wiki/Korean_literature)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (115)
+## Disambiguation pages that could not be settled (117)
 
 Pick the right article by hand, or leave the card without a link.
 
 - `astro-080` **totality** — `Totality` is a disambiguation page; its links: `Plan Totality`, `Totality and Infinity`, `Totality principle`, `Totality (album)`, `Totality Corporation`
 - `astro-095` **volatiles** — `Volatility` is a disambiguation page; its links: `Volatile (astrogeology)`, `Volatile acid`, `Volatile anaesthetic`, `Volatile memory`, `Volatile variable`, `Volatile organic compound`
 - `astro-213` **fireball** — `Fireball` is a disambiguation page; its links: `Fireball (meteor)`, `The Fireball`, `The Fireballs`, `Atomic Fireball`, `Augusta FireBall`, `Fireball (dinghy)`
+- `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-072` **ATP** — `ATP` is a disambiguation page; its links: `ATP Tour`, `ATP Recordings`, `ATP (treaty)`, `ATP architects engineers`, `ATP Oil and Gas`, `British Aerospace ATP`
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
@@ -1259,6 +1267,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-060` **minjok** — `Minjok` is a disambiguation page; its links: `Minjok historiography`, `Minjok jeonggi`, `Baedal Minjok`, `Korean Minjok Leadership Academy`
 - `ko-068` **Mahan** — `Mahan` is a disambiguation page; its links: `Mahan District`, `Mahan, Iran`, `Mahan Rural District`, `Mahan, Hamadan`, `Mahan Air`, `Mahan, Missouri`
 - `ko-407` **Hanyang** — `Hanyang` is a disambiguation page; its links: `Hanyang District`, `Hanyang, Jiangxi`, `Hanyang, Shanxi`, `Hanyang 88`, `Hanyang Arsenal`, `Hanyang Commandery`
+- `ko-733` **38th parallel** — `38th parallel` is a disambiguation page; its links: `38th parallel north`, `38th parallel south`, `38th parallel structures`, `38th Parallel (band)`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1299,7 +1308,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (222)
+## Section redirects — no dedicated page (235)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1326,6 +1335,18 @@ Wikipedia treats these as part of another article. No link.
 - `astro-283` **luminosity class** — `Luminosity class` only redirects into `Stellar classification#Luminosity class`
 - `astro-284` **Harvard spectral classification** — `Harvard spectral classification` only redirects into `Stellar classification#Harvard spectral classification`
 - `astro-300` **standard candle** — `Standard candle` only redirects into `Cosmic distance ladder#Standard candles`
+- `astro-304` **bolometric magnitude** — `Bolometric magnitude` only redirects into `Absolute magnitude#Bolometric magnitude`
+- `astro-335` **Population III stars** — `Population III stars` only redirects into `Stellar population#Population III stars`
+- `astro-343` **spectroscopic binary** — `Spectroscopic binary` only redirects into `Binary star#Spectroscopic binaries`
+- `astro-344` **eclipsing binary** — `Eclipsing binary` only redirects into `Binary star#Eclipsing binaries`
+- `astro-360` **moving group** — `Moving group` only redirects into `Stellar kinematics#moving group anchor`
+- `astro-366` **eruptive variable** — `Eruptive variable` only redirects into `Variable star#Eruptive variable stars`
+- `astro-372` **giant molecular cloud** — `Giant molecular cloud` only redirects into `Molecular cloud#Giant molecular clouds`
+- `astro-374` **Jeans mass** — `Jeans mass` only redirects into `Jeans instability#Jeans mass`
+- `astro-383` **hydrogen-burning limit** — `Hydrogen-burning limit` only redirects into `Glossary of astronomy#hydrogen burning limit`
+- `astro-384` **stellar nursery** — `Stellar nursery` only redirects into `Star formation#Stellar nurseries`
+- `astro-388` **triggered star formation** — `Triggered star formation` only redirects into `Star formation#Cloud collapse`
+- `astro-394` **planet formation** — `Planet formation` only redirects into `Nebular hypothesis#Formation of planets`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1419,6 +1440,7 @@ Wikipedia treats these as part of another article. No link.
 - `ko-468` **jokbo** — `Jokbo` only redirects into `Genealogy book#Korea`
 - `ko-477` **Heumgyeonggak** — `Heumgyeonggak` only redirects into `List of landmarks in Gyeongbokgung#Ch'imjŏn`
 - `ko-653` **assassination of Itō Hirobumi** — `Assassination of Itō Hirobumi` only redirects into `An Jung-geun#Assassination of Itō Hirobumi`
+- `ko-712` **Gyeongseong** — `Gyeongseong` only redirects into `Names of Seoul#Gyeongseong`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1526,7 +1548,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1346)
+## No article found (1423)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1592,6 +1614,30 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-294` **stellar convection** — search suggests `Convection zone`, `Stellar structure`, `Stellar core`, `Stellar nucleosynthesis`, `Stellar classification`
 - `astro-297` **parallax distance** — search suggests `Parallax in astronomy`, `Parsec`, `Astronomical unit`, `Stellar parallax`, `Parallax`
 - `astro-298` **space astrometry** — search suggests `Astrometry`, `Astronomy`, `Nancy Grace Roman`, `Astro Space Center (Russia)`, `Geodetic astronomy`
+- `astro-305` **interstellar reddening**
+- `astro-307` **dynamical mass** — search suggests `Dynamical friction`, `Earth mass`, `Barycenter`, `Mass segregation (astronomy)`, `Jupiter-mass binary object`
+- `astro-308` **eclipse timing** — search suggests `Lunar eclipse`, `Methods of detecting exoplanets`, `Solar eclipse of August 2, 2027`, `Eclipse cycle`, `Eclipse of Thales`
+- `astro-314` **stellar abundance analysis** — search suggests `Stellar population`, `Star`, `Stellar classification`, `Astronomy`, `Stellar evolution`
+- `astro-323` **stellar mass sequence** — search suggests `Stellar wind`, `Main sequence`, `Pre-main-sequence star`, `Stellar nucleosynthesis`, `Stellar classification`
+- `astro-324` **main-sequence lifetime** — search suggests `Main sequence`, `Red dwarf`, `Main sequence turnoff`, `A-type main-sequence star`, `G-type main-sequence star`
+- `astro-329` **white dwarf cooling sequence** — search suggests `White dwarf`, `Dwarf star`, `Black dwarf`, `G-type main-sequence star`, `Stellar classification`
+- `astro-331` **stellar evolutionary track** — search suggests `Stellar classification`, `Glossary of astronomy`, `Stellar evolution`, `Main sequence`, `Stellar kinematics`
+- `astro-339` **lines of constant radius** — search suggests `Glossary of astronomy`, `Solar radius`, `Circle`, `Parallax in astronomy`, `Sphere`
+- `astro-346` **mass transfer**
+- `astro-351` **multiplicity fraction** — search suggests `Drake equation`, `Sun`, `Star`, `Hyades (star cluster)`, `Fermi paradox`
+- `astro-358` **globular cluster age** — search suggests `Globular cluster`, `Star cluster`, `Messier 13`, `Messier 4`, `List of largest star clusters`
+- `astro-370` **visual variable star observing** — search suggests `Observational astronomy`, `Binary star`, `Amateur astronomy`, `Variable star`, `Sun`
+- `astro-375` **shock compression** — search suggests `Heliosphere`, `Colliding-wind binary`, `Type II supernova`, `Sarah T. Stewart-Mukhopadhyay`, `Stephan's Quintet`
+- `astro-377` **protostellar disc** — search suggests `Sun`, `Circumstellar disc`, `Star`, `Solar System`, `Frost line (astrophysics)`
+- `astro-382` **zero-age main sequence**
+- `astro-389` **star formation efficiency** — search suggests `Star`, `Galaxy formation and evolution`, `Starburst galaxy`, `Whirlpool Galaxy`, `History of astronomy`
+- `astro-390` **Galactic star formation rate** — search suggests `Star formation`, `Extinction (astronomy)`, `Galaxy formation and evolution`, `Galactic Center`, `Galaxy`
+- `astro-391` **stellar feedback** — search suggests `Star`, `Star formation`, `Luminosity`, `Initial mass function`, `Quenching (astronomy)`
+- `astro-392` **massive star formation** — search suggests `Star formation`, `Star`, `Quasi-star`, `List of most massive stars`, `Green star (astronomy)`
+- `astro-393` **turbulent fragmentation** — search suggests `HH 24-26`, `Star formation`, `Accretion (astrophysics)`, `Meter-size barrier`, `Streaming instability`
+- `astro-397` **interstellar gas**
+- `astro-398` **interstellar dust**
+- `astro-399` **interstellar dust grain** — search suggests `Cosmic dust`, `Extinction (astronomy)`, `Dust astronomy`, `Presolar grains`, `Interstellar medium`
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
@@ -2551,6 +2597,59 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-680` **conscription of Koreans into the Japanese military** — search suggests `Conscription in South Korea`, `Korea under Japanese rule`, `Imjin War`, `First Sino-Japanese War`, `Koreans in Japan`
 - `ko-684` **colonial modernisation theory** — search suggests `History of modernisation theory`, `Modernization theory`, `Han (cultural)`, `Korean independence movement`, `Analysis of European colonialism and colonization`
 - `ko-685` **colonial legacy in Korea** — search suggests `Korea under Japanese rule`, `Korean independence movement`, `Korean collaborators with the Empire of Japan`, `United States Army Military Government in Korea`, `Korean nationalism`
+- `ko-701` **cultural nationalism in Korea** — search suggests `Korean nationalism`, `North Korean nationalism`, `South Korean nationalism`, `Korean Wave`, `Workers' Party of Korea`
+- `ko-704` **religious resistance in colonial Korea** — search suggests `Korean independence movement`, `Korea under Japanese rule`, `Christianity in Korea`, `South Korea`, `Religion in Korea`
+- `ko-705` **Christianity in colonial Korea** — search suggests `Christianity in Korea`, `Korea under Japanese rule`, `Religion in North Korea`, `Shinto in Korea`, `Presbyterian Church of Korea`
+- `ko-706` **women in the Korean independence movement** — search suggests `Korean independence movement`, `Independence Hall of Korea`, `March First Movement`, `Provisional Government of the Republic of Korea`, `Korean collaborators with the Empire of Japan`
+- `ko-708` **Korean diaspora activism** — search suggests `Korean Americans`, `Korean independence movement`, `Koreans in Japan`, `Korean Americans in Greater Los Angeles`, `Min Jin Lee`
+- `ko-709` **divisions in the Korean independence movement** — search suggests `Korean independence movement`, `March First Movement`, `People's Republic of Korea`, `Korean Independence Army`, `Provisional Government of the Republic of Korea`
+- `ko-710` **achievements of the Korean independence movement** — search suggests `South Korea`, `Korean Americans`, `Korean War`, `North Korea`, `Korea Review (1919)`
+- `ko-711` **colonial cities in Korea** — search suggests `Korea under Japanese rule`, `Demographics of South Korea`, `Division of Korea`, `Korean Chinese in Korea`, `Provinces of Korea`
+- `ko-713` **everyday life in colonial Korea** — search suggests `North Korea`, `History of women in Korea`, `People's Committee (postwar Korea)`, `Propaganda in North Korea`, `Culture of Korea`
+- `ko-714` **modern culture in colonial Korea** — search suggests `Culture of Korea`, `Culture of South Korea`, `Korea under Japanese rule`, `Japanese influence on Korean culture`, `Korean barbecue`
+- `ko-715` **cinema in colonial Korea** — search suggests `Cinema of Korea`, `100 Days of Deception`, `United States Army Military Government in Korea`, `History of Japan–Korea relations`, `Propaganda in North Korea`
+- `ko-718` **New Woman in Korea** — search suggests `Made in Korea (film)`, `Korea under Japanese rule`, `National Museum of Korea`, `South Korea`, `Korea`
+- `ko-719` **education in colonial Korea** — search suggests `Education in South Korea`, `Korea under Japanese rule`, `Education in North Korea`, `History of education in Korea`, `Korea University`
+- `ko-720` **population growth in colonial Korea** — search suggests `Korea under Japanese rule`, `Demographics of South Korea`, `Demographics of North Korea`, `Christianity in Korea`, `Korean Americans`
+- `ko-721` **food shortages in colonial Korea** — search suggests `Korea under Japanese rule`, `Korean War`, `Koreans in Japan`, `Economy of North Korea`, `Korean cuisine`
+- `ko-722` **Korean identity under Japanese rule** — search suggests `Korea under Japanese rule`, `Korean Chinese`, `History of Japan–Korea relations`, `Koreans in Japan`, `Korean nationalism`
+- `ko-723` **colonial legacy in South Korea** — search suggests `Korea under Japanese rule`, `Progressivism in South Korea`, `Korean nationalism`, `Korean collaborators with the Empire of Japan`, `Politics of South Korea`
+- `ko-724` **colonial legacy in North Korea** — search suggests `Korea under Japanese rule`, `North Korean nationalism`, `Religion in North Korea`, `Korean nationalism`, `Korean independence movement`
+- `ko-725` **Banmin Teugwi** — search suggests `Korean collaborators with the Empire of Japan`
+- `ko-726` **Korean historiography under Japanese rule** — search suggests `Korea under Japanese rule`, `Historiography of Korea`, `Korean nationalist historiography`, `Korean independence movement`, `History of Korea`
+- `ko-727` **colonial view of Korean history** — search suggests `Korea under Japanese rule`, `History of Korea`, `Timeline of Korean history`, `History of Japan–Korea relations`, `Korean nationalism`
+- `ko-728` **internal development theory** — search suggests `Modernization theory`, `North Korea`, `History of modernisation theory`, `Finger pinching conspiracy theory`, `Semi-periphery countries`
+- `ko-729` **Japan–South Korea claims agreement** — search suggests `Japan–South Korea relations`, `Japan–South Korea trade dispute`, `North Korea–South Korea relations`, `Japan–Korea Treaty of 1910`, `History of Japan–Korea relations`
+- `ko-732` **Japanese surrender in Korea** — search suggests `Japan–South Korea relations`, `History of Japan–Korea relations`, `Korea under Japanese rule`, `Koreans in Japan`, `Korean independence movement`
+- `ko-734` **Dean Rusk and Charles Bonesteel** — search suggests `Charles H. Bonesteel III`, `Korean War`, `South Korea`, `Division of Korea`, `Operation Blacklist Forty`
+- `ko-735` **Soviet occupation of northern Korea** — search suggests `Soviet Civil Administration`, `Division of Korea`, `North Korean occupation of South Korea`, `United States Army Military Government in Korea`, `Provisional People's Committee of North Korea`
+- `ko-738` **Moscow agreement on Korea** — search suggests `Division of Korea`, `North Korea–Russia relations`, `North Korea–Russia border`, `North Korean involvement in the Russo-Ukrainian war (2022–present)`, `Korean War`
+- `ko-739` **anti-trusteeship movement in Korea** — search suggests `Korean independence movement`, `Division of Korea`, `Anti-American sentiment in Korea`, `People's Republic of Korea`, `Korean War`
+- `ko-740` **American–Soviet Joint Commission on Korea** — search suggests `Division of Korea`, `Korean Americans`, `Korean War`, `Korean independence movement`, `Joint Security Area`
+- `ko-741` **political violence in southern Korea** — search suggests `2024 South Korean martial law crisis`, `Division of Korea`, `United States Army Military Government in Korea`, `Korean independence movement`, `South Korea`
+- `ko-744` **Jeongeup speech** — search suggests `Jeolla dialect`, `Ko P'an-rye`, `Seo Hyun-jin`, `Eun Soo-mi`
+- `ko-747` **inauguration of the Republic of Korea** — search suggests `South Korea`, `Fourth Republic of Korea`, `Fifth Republic of Korea`, `History of South Korea`, `President of South Korea`
+- `ko-748` **proclamation of the Democratic People’s Republic of Korea** — search suggests `Second Republic of Korea`, `First Republic of Korea`, `Democratic republic`, `Proclamation of the People's Republic of China`, `People's Democratic Republic of Ethiopia`
+- `ko-749` **land reform in Korea** — search suggests `Korean Empire`, `Republic of Korea Army`, `First Republic of Korea`, `Division of Korea`, `Gojong of Korea`
+- `ko-750` **separate governments in Korea** — search suggests `Provisional Government of the Republic of Korea`, `United States Army Military Government in Korea`, `Government of South Korea`, `North Korea`, `Division of Korea`
+- `ko-752` **origins of the Korean War** — search suggests `Korean War`, `Koreans`, `Imjin War`, `Korea under Japanese rule`, `North Korean involvement in the Russo-Ukrainian war (2022–present)`
+- `ko-753` **38th parallel clashes** — search suggests `Korean War`, `Division of Korea`, `Armed Forces Day (South Korea)`, `History of North Korea`, `China in the Korean War`
+- `ko-754` **Kim Il-sung’s invasion plan** — search suggests `Kim Jong Un`, `Kim Il Sung`, `Commander-in-Chief of North Korea`, `History of North Korea`, `Communist Party of Korea`
+- `ko-755` **Stalin’s telegram to Mao** — search suggests `Mao Anying`, `Mao Zedong`, `Korean War`, `China–North Korea relations`, `China in the Korean War`
+- `ko-767` **war of attrition in Korea** — search suggests `North Korean involvement in the Russo-Ukrainian war (2022–present)`, `Korean War`, `China in the Korean War`, `Bibliography of the Korean War`, `South Korea`
+- `ko-768` **air war over Korea** — search suggests `Korean War`, `Republic of Korea Air Force`, `Korean People's Army Air Force`, `Bombing of North Korea`, `Division of Korea`
+- `ko-770` **Korean War prisoners** — search suggests `Korean War`, `Human rights in North Korea`, `North Korean involvement in the Russo-Ukrainian war (2022–present)`, `Korean War POWs detained in North Korea`, `Korea under Japanese rule`
+- `ko-771` **voluntary repatriation**
+- `ko-772` **Korean armistice negotiations** — search suggests `Korean Armistice Agreement`, `United Nations Command`, `Division of Korea`, `First Republic of Korea`, `China in the Korean War`
+- `ko-774` **Geneva Conference on Korea** — search suggests `1954 Geneva Conference`, `Korean Armistice Agreement`, `Division of Korea`, `Workers' Party of Korea`, `Japan–South Korea trade dispute`
+- `ko-776` **civilian casualties of the Korean War** — search suggests `Korean War`, `War crimes in the Korean War`, `Casualties of the Iraq War`, `Vietnam War casualties`, `Civilian casualty ratio`
+- `ko-781` **economic cost of the Korean War** — search suggests `Korean War`, `South Korea in the Vietnam War`, `Korean reunification`, `Korea under Japanese rule`, `Korea–Khitan War`
+- `ko-788` **purge of the domestic faction** — search suggests `August faction incident`, `Workers' Party of North Korea`, `2nd Conference of the Workers' Party of Korea`, `Workers' Party of South Korea`, `Workers' Party of Korea`
+- `ko-790` **North Korea’s twin alliances** — search suggests `2017–2018 North Korea crisis`, `Korean War`, `Korean Armistice Agreement`, `South Korea–United States relations`, `Soviet Union in the Korean War`
+- `ko-796` **North Korea’s planned economy** — search suggests `Economy of North Korea`, `Economy of South Korea`, `North Korea`, `North Korea–South Korea relations`, `1990s North Korean famine`
+- `ko-798` **Three-Year Reconstruction Plan** — search suggests `Five-Year Plans of South Korea`, `Economy of North Korea`, `Five-year plans of the Soviet Union`, `Reconstruction era`, `Supreme Council for National Reconstruction`
+- `ko-799` **economic divergence of the two Koreas** — search suggests `Koreans`, `History of South Korea`, `South Korea`, `Korean nationalism`, `North–South differences in the Korean language`
+- `ko-800` **collectivisation of agriculture in North Korea** — search suggests `Collectivization in the Soviet Union`, `Korean DMZ Conflict`, `Agriculture in Ukraine`, `Collective farming`, `History of the Workers' Party of Korea`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`

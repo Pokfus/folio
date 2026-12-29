@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T04:32Z",
+ "generated": "2026-12-29T10:51Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10902,
-  "redirect-broader": 992,
-  "redirect-variant": 566,
-  "section-redirect": 222,
-  "none": 1346,
+  "ok": 10996,
+  "redirect-broader": 998,
+  "redirect-variant": 573,
+  "section-redirect": 235,
+  "none": 1423,
   "disambig-resolved": 112,
-  "disambiguation": 115,
+  "disambiguation": 117,
   "list-page": 5,
   "undefined": 2,
-  "search-match": 10,
+  "search-match": 11,
   "no-article": 9,
   "exact": 1
  },
@@ -110604,6 +110604,1975 @@
    "answer": "Gwangju Student Independence Movement",
    "title": "Gwangju Student Independence Movement",
    "url": "https://en.wikipedia.org/wiki/Gwangju_Student_Independence_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-301": {
+   "answer": "spectroscopic parallax",
+   "title": "Spectroscopic parallax",
+   "url": "https://en.wikipedia.org/wiki/Spectroscopic_parallax",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-302": {
+   "answer": "photometry",
+   "title": "Photometry (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Photometry_(astronomy)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-303": {
+   "answer": "colour index",
+   "title": "Color index",
+   "url": "https://en.wikipedia.org/wiki/Color_index",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Colour index"
+  },
+  "astro-304": {
+   "answer": "bolometric magnitude",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Bolometric magnitude",
+   "target": "Absolute magnitude#Bolometric magnitude"
+  },
+  "astro-305": {
+   "answer": "interstellar reddening",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-306": {
+   "answer": "interstellar extinction",
+   "title": "Extinction (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Extinction_(astronomy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-307": {
+   "answer": "dynamical mass",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dynamical friction",
+    "Earth mass",
+    "Barycenter",
+    "Mass segregation (astronomy)",
+    "Jupiter-mass binary object"
+   ]
+  },
+  "astro-308": {
+   "answer": "eclipse timing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lunar eclipse",
+    "Methods of detecting exoplanets",
+    "Solar eclipse of August 2, 2027",
+    "Eclipse cycle",
+    "Eclipse of Thales"
+   ]
+  },
+  "astro-309": {
+   "answer": "stellar interferometry",
+   "title": "Astronomical optical interferometry",
+   "url": "https://en.wikipedia.org/wiki/Astronomical_optical_interferometry",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-310": {
+   "answer": "radial velocity",
+   "title": "Radial velocity",
+   "url": "https://en.wikipedia.org/wiki/Radial_velocity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-311": {
+   "answer": "Doppler effect",
+   "title": "Doppler effect",
+   "url": "https://en.wikipedia.org/wiki/Doppler_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-312": {
+   "answer": "space velocity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Space velocity",
+   "suggestions": [
+    "Space velocity (astronomy)",
+    "Space velocity (chemistry)"
+   ]
+  },
+  "astro-313": {
+   "answer": "surface gravity",
+   "title": "Surface gravity",
+   "url": "https://en.wikipedia.org/wiki/Surface_gravity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-314": {
+   "answer": "stellar abundance analysis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar population",
+    "Star",
+    "Stellar classification",
+    "Astronomy",
+    "Stellar evolution"
+   ]
+  },
+  "astro-315": {
+   "answer": "asteroseismology",
+   "title": "Asteroseismology",
+   "url": "https://en.wikipedia.org/wiki/Asteroseismology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-316": {
+   "answer": "light curve",
+   "title": "Light curve",
+   "url": "https://en.wikipedia.org/wiki/Light_curve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-317": {
+   "answer": "astrometry",
+   "title": "Astrometry",
+   "url": "https://en.wikipedia.org/wiki/Astrometry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-318": {
+   "answer": "measurement uncertainty",
+   "title": "Measurement uncertainty",
+   "url": "https://en.wikipedia.org/wiki/Measurement_uncertainty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-319": {
+   "answer": "selection effect",
+   "title": "Selection bias",
+   "url": "https://en.wikipedia.org/wiki/Selection_bias",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-320": {
+   "answer": "Malmquist bias",
+   "title": "Malmquist bias",
+   "url": "https://en.wikipedia.org/wiki/Malmquist_bias",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-321": {
+   "answer": "Hertzsprung–Russell diagram",
+   "title": "Hertzsprung–Russell diagram",
+   "url": "https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-322": {
+   "answer": "main sequence",
+   "title": "Main sequence",
+   "url": "https://en.wikipedia.org/wiki/Main_sequence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-323": {
+   "answer": "stellar mass sequence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar wind",
+    "Main sequence",
+    "Pre-main-sequence star",
+    "Stellar nucleosynthesis",
+    "Stellar classification"
+   ]
+  },
+  "astro-324": {
+   "answer": "main-sequence lifetime",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Main sequence",
+    "Red dwarf",
+    "Main sequence turnoff",
+    "A-type main-sequence star",
+    "G-type main-sequence star"
+   ]
+  },
+  "astro-325": {
+   "answer": "giant star",
+   "title": "Giant star",
+   "url": "https://en.wikipedia.org/wiki/Giant_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-326": {
+   "answer": "red giant branch",
+   "title": "Red-giant branch",
+   "url": "https://en.wikipedia.org/wiki/Red-giant_branch",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-327": {
+   "answer": "horizontal branch",
+   "title": "Horizontal branch",
+   "url": "https://en.wikipedia.org/wiki/Horizontal_branch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-328": {
+   "answer": "asymptotic giant branch",
+   "title": "Asymptotic giant branch",
+   "url": "https://en.wikipedia.org/wiki/Asymptotic_giant_branch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-329": {
+   "answer": "white dwarf cooling sequence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "White dwarf",
+    "Dwarf star",
+    "Black dwarf",
+    "G-type main-sequence star",
+    "Stellar classification"
+   ]
+  },
+  "astro-330": {
+   "answer": "instability strip",
+   "title": "Instability strip",
+   "url": "https://en.wikipedia.org/wiki/Instability_strip",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-331": {
+   "answer": "stellar evolutionary track",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar classification",
+    "Glossary of astronomy",
+    "Stellar evolution",
+    "Main sequence",
+    "Stellar kinematics"
+   ]
+  },
+  "astro-332": {
+   "answer": "stellar isochrone",
+   "title": "Stellar isochrone",
+   "url": "https://en.wikipedia.org/wiki/Stellar_isochrone",
+   "via": "answer",
+   "status": "ok"
+  },
+  "astro-333": {
+   "answer": "main-sequence turn-off",
+   "title": "Main sequence turnoff",
+   "url": "https://en.wikipedia.org/wiki/Main_sequence_turnoff",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-334": {
+   "answer": "stellar populations",
+   "title": "Stellar population",
+   "url": "https://en.wikipedia.org/wiki/Stellar_population",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Stellar populations"
+  },
+  "astro-335": {
+   "answer": "Population III stars",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Population III stars",
+   "target": "Stellar population#Population III stars"
+  },
+  "astro-336": {
+   "answer": "initial mass function",
+   "title": "Initial mass function",
+   "url": "https://en.wikipedia.org/wiki/Initial_mass_function",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-337": {
+   "answer": "stellar luminosity function",
+   "title": "Luminosity function (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Luminosity_function_(astronomy)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-338": {
+   "answer": "solar luminosity",
+   "title": "Solar luminosity",
+   "url": "https://en.wikipedia.org/wiki/Solar_luminosity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-339": {
+   "answer": "lines of constant radius",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Glossary of astronomy",
+    "Solar radius",
+    "Circle",
+    "Parallax in astronomy",
+    "Sphere"
+   ]
+  },
+  "astro-340": {
+   "answer": "Hertzsprung gap",
+   "title": "Hertzsprung gap",
+   "url": "https://en.wikipedia.org/wiki/Hertzsprung_gap",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-341": {
+   "answer": "binary star",
+   "title": "Binary star",
+   "url": "https://en.wikipedia.org/wiki/Binary_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-342": {
+   "answer": "visual binary",
+   "title": "Visual binary",
+   "url": "https://en.wikipedia.org/wiki/Visual_binary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-343": {
+   "answer": "spectroscopic binary",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Spectroscopic binary",
+   "target": "Binary star#Spectroscopic binaries"
+  },
+  "astro-344": {
+   "answer": "eclipsing binary",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Eclipsing binary",
+   "target": "Binary star#Eclipsing binaries"
+  },
+  "astro-345": {
+   "answer": "contact binary",
+   "title": "Contact binary",
+   "url": "https://en.wikipedia.org/wiki/Contact_binary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-346": {
+   "answer": "mass transfer",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-347": {
+   "answer": "Roche lobe",
+   "title": "Roche lobe",
+   "url": "https://en.wikipedia.org/wiki/Roche_lobe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-348": {
+   "answer": "cataclysmic variable",
+   "title": "Cataclysmic variable star",
+   "url": "https://en.wikipedia.org/wiki/Cataclysmic_variable_star",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Cataclysmic variable"
+  },
+  "astro-349": {
+   "answer": "nova",
+   "title": "Nova",
+   "url": "https://en.wikipedia.org/wiki/Nova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-350": {
+   "answer": "multiple star system",
+   "title": "Star system",
+   "url": "https://en.wikipedia.org/wiki/Star_system",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-351": {
+   "answer": "multiplicity fraction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Drake equation",
+    "Sun",
+    "Star",
+    "Hyades (star cluster)",
+    "Fermi paradox"
+   ]
+  },
+  "astro-352": {
+   "answer": "star cluster",
+   "title": "Star cluster",
+   "url": "https://en.wikipedia.org/wiki/Star_cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-353": {
+   "answer": "open cluster",
+   "title": "Open cluster",
+   "url": "https://en.wikipedia.org/wiki/Open_cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-354": {
+   "answer": "Pleiades",
+   "title": "Pleiades",
+   "url": "https://en.wikipedia.org/wiki/Pleiades",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-355": {
+   "answer": "Hyades",
+   "title": "Hyades (star cluster)",
+   "url": "https://en.wikipedia.org/wiki/Hyades_(star_cluster)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-356": {
+   "answer": "globular cluster",
+   "title": "Globular cluster",
+   "url": "https://en.wikipedia.org/wiki/Globular_cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-357": {
+   "answer": "Omega Centauri",
+   "title": "Omega Centauri",
+   "url": "https://en.wikipedia.org/wiki/Omega_Centauri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-358": {
+   "answer": "globular cluster age",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Globular cluster",
+    "Star cluster",
+    "Messier 13",
+    "Messier 4",
+    "List of largest star clusters"
+   ]
+  },
+  "astro-359": {
+   "answer": "stellar association",
+   "title": "Stellar association",
+   "url": "https://en.wikipedia.org/wiki/Stellar_association",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-360": {
+   "answer": "moving group",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Moving group",
+   "target": "Stellar kinematics#moving group anchor"
+  },
+  "astro-361": {
+   "answer": "variable star",
+   "title": "Variable star",
+   "url": "https://en.wikipedia.org/wiki/Variable_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-362": {
+   "answer": "Cepheid variable",
+   "title": "Cepheid variable",
+   "url": "https://en.wikipedia.org/wiki/Cepheid_variable",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-363": {
+   "answer": "period–luminosity relation",
+   "title": "Period–luminosity relation",
+   "url": "https://en.wikipedia.org/wiki/Period%E2%80%93luminosity_relation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-364": {
+   "answer": "RR Lyrae star",
+   "title": "RR Lyrae variable",
+   "url": "https://en.wikipedia.org/wiki/RR_Lyrae_variable",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-365": {
+   "answer": "Mira variable",
+   "title": "Mira variable",
+   "url": "https://en.wikipedia.org/wiki/Mira_variable",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-366": {
+   "answer": "eruptive variable",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Eruptive variable",
+   "target": "Variable star#Eruptive variable stars"
+  },
+  "astro-367": {
+   "answer": "T Tauri star",
+   "title": "T Tauri star",
+   "url": "https://en.wikipedia.org/wiki/T_Tauri_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-368": {
+   "answer": "flare star",
+   "title": "Flare star",
+   "url": "https://en.wikipedia.org/wiki/Flare_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-369": {
+   "answer": "variable-star designation",
+   "title": "Variable-star designation",
+   "url": "https://en.wikipedia.org/wiki/Variable-star_designation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-370": {
+   "answer": "visual variable star observing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Observational astronomy",
+    "Binary star",
+    "Amateur astronomy",
+    "Variable star",
+    "Sun"
+   ]
+  },
+  "astro-371": {
+   "answer": "star formation",
+   "title": "Star formation",
+   "url": "https://en.wikipedia.org/wiki/Star_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-372": {
+   "answer": "giant molecular cloud",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Giant molecular cloud",
+   "target": "Molecular cloud#Giant molecular clouds"
+  },
+  "astro-373": {
+   "answer": "gravitational collapse",
+   "title": "Gravitational collapse",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_collapse",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-374": {
+   "answer": "Jeans mass",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Jeans mass",
+   "target": "Jeans instability#Jeans mass"
+  },
+  "astro-375": {
+   "answer": "shock compression",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Heliosphere",
+    "Colliding-wind binary",
+    "Type II supernova",
+    "Sarah T. Stewart-Mukhopadhyay",
+    "Stephan's Quintet"
+   ]
+  },
+  "astro-376": {
+   "answer": "protostar",
+   "title": "Protostar",
+   "url": "https://en.wikipedia.org/wiki/Protostar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-377": {
+   "answer": "protostellar disc",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sun",
+    "Circumstellar disc",
+    "Star",
+    "Solar System",
+    "Frost line (astrophysics)"
+   ]
+  },
+  "astro-378": {
+   "answer": "bipolar outflow",
+   "title": "Bipolar outflow",
+   "url": "https://en.wikipedia.org/wiki/Bipolar_outflow",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-379": {
+   "answer": "Herbig–Haro object",
+   "title": "Herbig–Haro object",
+   "url": "https://en.wikipedia.org/wiki/Herbig%E2%80%93Haro_object",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-380": {
+   "answer": "pre-main-sequence star",
+   "title": "Pre-main-sequence star",
+   "url": "https://en.wikipedia.org/wiki/Pre-main-sequence_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-381": {
+   "answer": "deuterium burning",
+   "title": "Deuterium fusion",
+   "url": "https://en.wikipedia.org/wiki/Deuterium_fusion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-382": {
+   "answer": "zero-age main sequence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-383": {
+   "answer": "hydrogen-burning limit",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Hydrogen-burning limit",
+   "target": "Glossary of astronomy#hydrogen burning limit"
+  },
+  "astro-384": {
+   "answer": "stellar nursery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stellar nursery",
+   "target": "Star formation#Stellar nurseries"
+  },
+  "astro-385": {
+   "answer": "Orion Nebula",
+   "title": "Orion Nebula",
+   "url": "https://en.wikipedia.org/wiki/Orion_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-386": {
+   "answer": "Eagle Nebula",
+   "title": "Eagle Nebula",
+   "url": "https://en.wikipedia.org/wiki/Eagle_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-387": {
+   "answer": "embedded cluster",
+   "title": "Embedded cluster",
+   "url": "https://en.wikipedia.org/wiki/Embedded_cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-388": {
+   "answer": "triggered star formation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Triggered star formation",
+   "target": "Star formation#Cloud collapse"
+  },
+  "astro-389": {
+   "answer": "star formation efficiency",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Star",
+    "Galaxy formation and evolution",
+    "Starburst galaxy",
+    "Whirlpool Galaxy",
+    "History of astronomy"
+   ]
+  },
+  "astro-390": {
+   "answer": "Galactic star formation rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Star formation",
+    "Extinction (astronomy)",
+    "Galaxy formation and evolution",
+    "Galactic Center",
+    "Galaxy"
+   ]
+  },
+  "astro-391": {
+   "answer": "stellar feedback",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Star",
+    "Star formation",
+    "Luminosity",
+    "Initial mass function",
+    "Quenching (astronomy)"
+   ]
+  },
+  "astro-392": {
+   "answer": "massive star formation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Star formation",
+    "Star",
+    "Quasi-star",
+    "List of most massive stars",
+    "Green star (astronomy)"
+   ]
+  },
+  "astro-393": {
+   "answer": "turbulent fragmentation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "HH 24-26",
+    "Star formation",
+    "Accretion (astrophysics)",
+    "Meter-size barrier",
+    "Streaming instability"
+   ]
+  },
+  "astro-394": {
+   "answer": "planet formation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Planet formation",
+   "target": "Nebular hypothesis#Formation of planets"
+  },
+  "astro-395": {
+   "answer": "infrared excess",
+   "title": "Infrared excess",
+   "url": "https://en.wikipedia.org/wiki/Infrared_excess",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-396": {
+   "answer": "interstellar medium",
+   "title": "Interstellar medium",
+   "url": "https://en.wikipedia.org/wiki/Interstellar_medium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-397": {
+   "answer": "interstellar gas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-398": {
+   "answer": "interstellar dust",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-399": {
+   "answer": "interstellar dust grain",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic dust",
+    "Extinction (astronomy)",
+    "Dust astronomy",
+    "Presolar grains",
+    "Interstellar medium"
+   ]
+  },
+  "astro-400": {
+   "answer": "molecular cloud",
+   "title": "Molecular cloud",
+   "url": "https://en.wikipedia.org/wiki/Molecular_cloud",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-732": {
+   "answer": "Japanese surrender in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan–South Korea relations",
+    "History of Japan–Korea relations",
+    "Korea under Japanese rule",
+    "Koreans in Japan",
+    "Korean independence movement"
+   ]
+  },
+  "ko-733": {
+   "answer": "38th parallel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "38th parallel",
+   "suggestions": [
+    "38th parallel north",
+    "38th parallel south",
+    "38th parallel structures",
+    "38th Parallel (band)"
+   ]
+  },
+  "ko-734": {
+   "answer": "Dean Rusk and Charles Bonesteel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Charles H. Bonesteel III",
+    "Korean War",
+    "South Korea",
+    "Division of Korea",
+    "Operation Blacklist Forty"
+   ]
+  },
+  "ko-751": {
+   "answer": "Korean War",
+   "title": "Korean War",
+   "url": "https://en.wikipedia.org/wiki/Korean_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-753": {
+   "answer": "38th parallel clashes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "Division of Korea",
+    "Armed Forces Day (South Korea)",
+    "History of North Korea",
+    "China in the Korean War"
+   ]
+  },
+  "ko-754": {
+   "answer": "Kim Il-sung’s invasion plan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Jong Un",
+    "Kim Il Sung",
+    "Commander-in-Chief of North Korea",
+    "History of North Korea",
+    "Communist Party of Korea"
+   ]
+  },
+  "ko-755": {
+   "answer": "Stalin’s telegram to Mao",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mao Anying",
+    "Mao Zedong",
+    "Korean War",
+    "China–North Korea relations",
+    "China in the Korean War"
+   ]
+  },
+  "ko-786": {
+   "answer": "North Korea",
+   "title": "North Korea",
+   "url": "https://en.wikipedia.org/wiki/North_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-788": {
+   "answer": "purge of the domestic faction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "August faction incident",
+    "Workers' Party of North Korea",
+    "2nd Conference of the Workers' Party of Korea",
+    "Workers' Party of South Korea",
+    "Workers' Party of Korea"
+   ]
+  },
+  "ko-789": {
+   "answer": "August Faction Incident",
+   "title": "August faction incident",
+   "url": "https://en.wikipedia.org/wiki/August_faction_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "August Faction Incident"
+  },
+  "ko-790": {
+   "answer": "North Korea’s twin alliances",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2017–2018 North Korea crisis",
+    "Korean War",
+    "Korean Armistice Agreement",
+    "South Korea–United States relations",
+    "Soviet Union in the Korean War"
+   ]
+  },
+  "ko-701": {
+   "answer": "cultural nationalism in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean nationalism",
+    "North Korean nationalism",
+    "South Korean nationalism",
+    "Korean Wave",
+    "Workers' Party of Korea"
+   ]
+  },
+  "ko-702": {
+   "answer": "Korean Language Society",
+   "title": "Korean Language Society",
+   "url": "https://en.wikipedia.org/wiki/Korean_Language_Society",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-703": {
+   "answer": "Sin Chaeho",
+   "title": "Sin Ch'aeho",
+   "url": "https://en.wikipedia.org/wiki/Sin_Ch'aeho",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Sin Chaeho"
+  },
+  "ko-704": {
+   "answer": "religious resistance in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean independence movement",
+    "Korea under Japanese rule",
+    "Christianity in Korea",
+    "South Korea",
+    "Religion in Korea"
+   ]
+  },
+  "ko-705": {
+   "answer": "Christianity in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Christianity in Korea",
+    "Korea under Japanese rule",
+    "Religion in North Korea",
+    "Shinto in Korea",
+    "Presbyterian Church of Korea"
+   ]
+  },
+  "ko-706": {
+   "answer": "women in the Korean independence movement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean independence movement",
+    "Independence Hall of Korea",
+    "March First Movement",
+    "Provisional Government of the Republic of Korea",
+    "Korean collaborators with the Empire of Japan"
+   ]
+  },
+  "ko-707": {
+   "answer": "Yu Gwan-sun",
+   "title": "Yu Gwan-sun",
+   "url": "https://en.wikipedia.org/wiki/Yu_Gwan-sun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-708": {
+   "answer": "Korean diaspora activism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean Americans",
+    "Korean independence movement",
+    "Koreans in Japan",
+    "Korean Americans in Greater Los Angeles",
+    "Min Jin Lee"
+   ]
+  },
+  "ko-709": {
+   "answer": "divisions in the Korean independence movement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean independence movement",
+    "March First Movement",
+    "People's Republic of Korea",
+    "Korean Independence Army",
+    "Provisional Government of the Republic of Korea"
+   ]
+  },
+  "ko-731": {
+   "answer": "Liberation Day in Korea",
+   "title": "National Liberation Day of Korea",
+   "url": "https://en.wikipedia.org/wiki/National_Liberation_Day_of_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-735": {
+   "answer": "Soviet occupation of northern Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Soviet Civil Administration",
+    "Division of Korea",
+    "North Korean occupation of South Korea",
+    "United States Army Military Government in Korea",
+    "Provisional People's Committee of North Korea"
+   ]
+  },
+  "ko-736": {
+   "answer": "United States Army Military Government in Korea",
+   "title": "United States Army Military Government in Korea",
+   "url": "https://en.wikipedia.org/wiki/United_States_Army_Military_Government_in_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-737": {
+   "answer": "People’s Republic of Korea",
+   "title": "People's Republic of Korea",
+   "url": "https://en.wikipedia.org/wiki/People's_Republic_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-738": {
+   "answer": "Moscow agreement on Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Division of Korea",
+    "North Korea–Russia relations",
+    "North Korea–Russia border",
+    "North Korean involvement in the Russo-Ukrainian war (2022–present)",
+    "Korean War"
+   ]
+  },
+  "ko-739": {
+   "answer": "anti-trusteeship movement in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean independence movement",
+    "Division of Korea",
+    "Anti-American sentiment in Korea",
+    "People's Republic of Korea",
+    "Korean War"
+   ]
+  },
+  "ko-740": {
+   "answer": "American–Soviet Joint Commission on Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Division of Korea",
+    "Korean Americans",
+    "Korean War",
+    "Korean independence movement",
+    "Joint Security Area"
+   ]
+  },
+  "ko-752": {
+   "answer": "origins of the Korean War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "Koreans",
+    "Imjin War",
+    "Korea under Japanese rule",
+    "North Korean involvement in the Russo-Ukrainian war (2022–present)"
+   ]
+  },
+  "ko-756": {
+   "answer": "North Korean invasion of South Korea",
+   "title": "Operation Pokpung",
+   "url": "https://en.wikipedia.org/wiki/Operation_Pokpung",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-757": {
+   "answer": "first fall of Seoul",
+   "title": "First Battle of Seoul",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_Seoul",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-758": {
+   "answer": "United Nations Command",
+   "title": "United Nations Command",
+   "url": "https://en.wikipedia.org/wiki/United_Nations_Command",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-759": {
+   "answer": "Pusan Perimeter",
+   "title": "Battle of the Pusan Perimeter",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pusan_Perimeter",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Pusan Perimeter"
+  },
+  "ko-760": {
+   "answer": "Incheon landing",
+   "title": "Battle of Inchon",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Inchon",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Incheon landing"
+  },
+  "ko-787": {
+   "answer": "Manchurian guerrilla faction",
+   "title": "Guerrilla faction",
+   "url": "https://en.wikipedia.org/wiki/Guerrilla_faction",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-791": {
+   "answer": "Juche",
+   "title": "Juche",
+   "url": "https://en.wikipedia.org/wiki/Juche",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-792": {
+   "answer": "on-the-spot guidance",
+   "title": "On-the-spot guidance",
+   "url": "https://en.wikipedia.org/wiki/On-the-spot_guidance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-793": {
+   "answer": "Supreme People’s Assembly",
+   "title": "Supreme People's Assembly",
+   "url": "https://en.wikipedia.org/wiki/Supreme_People's_Assembly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-794": {
+   "answer": "Workers’ Party of Korea",
+   "title": "Workers' Party of Korea",
+   "url": "https://en.wikipedia.org/wiki/Workers'_Party_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-795": {
+   "answer": "songbun",
+   "title": "Songbun",
+   "url": "https://en.wikipedia.org/wiki/Songbun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-710": {
+   "answer": "achievements of the Korean independence movement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "South Korea",
+    "Korean Americans",
+    "Korean War",
+    "North Korea",
+    "Korea Review (1919)"
+   ]
+  },
+  "ko-717": {
+   "answer": "Yi Kwang-su",
+   "title": "Yi Kwangsu",
+   "url": "https://en.wikipedia.org/wiki/Yi_Kwangsu",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yi Kwang-su"
+  },
+  "ko-718": {
+   "answer": "New Woman in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Made in Korea (film)",
+    "Korea under Japanese rule",
+    "National Museum of Korea",
+    "South Korea",
+    "Korea"
+   ]
+  },
+  "ko-719": {
+   "answer": "education in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Education in South Korea",
+    "Korea under Japanese rule",
+    "Education in North Korea",
+    "History of education in Korea",
+    "Korea University"
+   ]
+  },
+  "ko-726": {
+   "answer": "Korean historiography under Japanese rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Historiography of Korea",
+    "Korean nationalist historiography",
+    "Korean independence movement",
+    "History of Korea"
+   ]
+  },
+  "ko-727": {
+   "answer": "colonial view of Korean history",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "History of Korea",
+    "Timeline of Korean history",
+    "History of Japan–Korea relations",
+    "Korean nationalism"
+   ]
+  },
+  "ko-728": {
+   "answer": "internal development theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Modernization theory",
+    "North Korea",
+    "History of modernisation theory",
+    "Finger pinching conspiracy theory",
+    "Semi-periphery countries"
+   ]
+  },
+  "ko-729": {
+   "answer": "Japan–South Korea claims agreement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan–South Korea relations",
+    "Japan–South Korea trade dispute",
+    "North Korea–South Korea relations",
+    "Japan–Korea Treaty of 1910",
+    "History of Japan–Korea relations"
+   ]
+  },
+  "ko-730": {
+   "answer": "Kim–Obuchi Joint Declaration",
+   "title": "Japan–South Korea Joint Declaration of 1998",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93South_Korea_Joint_Declaration_of_1998",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-741": {
+   "answer": "political violence in southern Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2024 South Korean martial law crisis",
+    "Division of Korea",
+    "United States Army Military Government in Korea",
+    "Korean independence movement",
+    "South Korea"
+   ]
+  },
+  "ko-742": {
+   "answer": "Jeju Uprising",
+   "title": "Jeju uprising",
+   "url": "https://en.wikipedia.org/wiki/Jeju_uprising",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-743": {
+   "answer": "Yeosu–Suncheon rebellion",
+   "title": "Yeosu–Suncheon rebellion",
+   "url": "https://en.wikipedia.org/wiki/Yeosu%E2%80%93Suncheon_rebellion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-744": {
+   "answer": "Jeongeup speech",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jeolla dialect",
+    "Ko P'an-rye",
+    "Seo Hyun-jin",
+    "Eun Soo-mi"
+   ]
+  },
+  "ko-745": {
+   "answer": "Kim Il-sung",
+   "title": "Kim Il Sung",
+   "url": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kim Il-sung"
+  },
+  "ko-746": {
+   "answer": "South Korean Constituent Assembly election",
+   "title": "1948 South Korean Constitutional Assembly election",
+   "url": "https://en.wikipedia.org/wiki/1948_South_Korean_Constitutional_Assembly_election",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-747": {
+   "answer": "inauguration of the Republic of Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "South Korea",
+    "Fourth Republic of Korea",
+    "Fifth Republic of Korea",
+    "History of South Korea",
+    "President of South Korea"
+   ]
+  },
+  "ko-748": {
+   "answer": "proclamation of the Democratic People’s Republic of Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Second Republic of Korea",
+    "First Republic of Korea",
+    "Democratic republic",
+    "Proclamation of the People's Republic of China",
+    "People's Democratic Republic of Ethiopia"
+   ]
+  },
+  "ko-749": {
+   "answer": "land reform in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean Empire",
+    "Republic of Korea Army",
+    "First Republic of Korea",
+    "Division of Korea",
+    "Gojong of Korea"
+   ]
+  },
+  "ko-750": {
+   "answer": "separate governments in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Provisional Government of the Republic of Korea",
+    "United States Army Military Government in Korea",
+    "Government of South Korea",
+    "North Korea",
+    "Division of Korea"
+   ]
+  },
+  "ko-761": {
+   "answer": "recapture of Seoul",
+   "title": "Second Battle of Seoul",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Seoul",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-762": {
+   "answer": "advance to the Yalu",
+   "title": "UN offensive into North Korea",
+   "url": "https://en.wikipedia.org/wiki/UN_offensive_into_North_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-763": {
+   "answer": "Chinese intervention in the Korean War",
+   "title": "China in the Korean War",
+   "url": "https://en.wikipedia.org/wiki/China_in_the_Korean_War",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Chinese intervention in the Korean War"
+  },
+  "ko-764": {
+   "answer": "United Nations retreat from North Korea",
+   "title": "UN Forces retreat from North Korea",
+   "url": "https://en.wikipedia.org/wiki/UN_Forces_retreat_from_North_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-765": {
+   "answer": "Battle of the Chosin Reservoir",
+   "title": "Battle of Chosin Reservoir",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Battle of the Chosin Reservoir"
+  },
+  "ko-766": {
+   "answer": "second fall of Seoul",
+   "title": "Third Battle of Seoul",
+   "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Seoul",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-767": {
+   "answer": "war of attrition in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korean involvement in the Russo-Ukrainian war (2022–present)",
+    "Korean War",
+    "China in the Korean War",
+    "Bibliography of the Korean War",
+    "South Korea"
+   ]
+  },
+  "ko-768": {
+   "answer": "air war over Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "Republic of Korea Air Force",
+    "Korean People's Army Air Force",
+    "Bombing of North Korea",
+    "Division of Korea"
+   ]
+  },
+  "ko-796": {
+   "answer": "North Korea’s planned economy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of North Korea",
+    "Economy of South Korea",
+    "North Korea",
+    "North Korea–South Korea relations",
+    "1990s North Korean famine"
+   ]
+  },
+  "ko-797": {
+   "answer": "Chollima Movement",
+   "title": "Chollima Movement",
+   "url": "https://en.wikipedia.org/wiki/Chollima_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-798": {
+   "answer": "Three-Year Reconstruction Plan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Five-Year Plans of South Korea",
+    "Economy of North Korea",
+    "Five-year plans of the Soviet Union",
+    "Reconstruction era",
+    "Supreme Council for National Reconstruction"
+   ]
+  },
+  "ko-799": {
+   "answer": "economic divergence of the two Koreas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Koreans",
+    "History of South Korea",
+    "South Korea",
+    "Korean nationalism",
+    "North–South differences in the Korean language"
+   ]
+  },
+  "ko-800": {
+   "answer": "collectivisation of agriculture in North Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Collectivization in the Soviet Union",
+    "Korean DMZ Conflict",
+    "Agriculture in Ukraine",
+    "Collective farming",
+    "History of the Workers' Party of Korea"
+   ]
+  },
+  "ko-711": {
+   "answer": "colonial cities in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Demographics of South Korea",
+    "Division of Korea",
+    "Korean Chinese in Korea",
+    "Provinces of Korea"
+   ]
+  },
+  "ko-712": {
+   "answer": "Gyeongseong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Gyeongseong",
+   "target": "Names of Seoul#Gyeongseong"
+  },
+  "ko-713": {
+   "answer": "everyday life in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korea",
+    "History of women in Korea",
+    "People's Committee (postwar Korea)",
+    "Propaganda in North Korea",
+    "Culture of Korea"
+   ]
+  },
+  "ko-714": {
+   "answer": "modern culture in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Culture of Korea",
+    "Culture of South Korea",
+    "Korea under Japanese rule",
+    "Japanese influence on Korean culture",
+    "Korean barbecue"
+   ]
+  },
+  "ko-715": {
+   "answer": "cinema in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cinema of Korea",
+    "100 Days of Deception",
+    "United States Army Military Government in Korea",
+    "History of Japan–Korea relations",
+    "Propaganda in North Korea"
+   ]
+  },
+  "ko-716": {
+   "answer": "modern Korean literature",
+   "title": "Korean literature",
+   "url": "https://en.wikipedia.org/wiki/Korean_literature",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ko-720": {
+   "answer": "population growth in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Demographics of South Korea",
+    "Demographics of North Korea",
+    "Christianity in Korea",
+    "Korean Americans"
+   ]
+  },
+  "ko-721": {
+   "answer": "food shortages in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean War",
+    "Koreans in Japan",
+    "Economy of North Korea",
+    "Korean cuisine"
+   ]
+  },
+  "ko-722": {
+   "answer": "Korean identity under Japanese rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean Chinese",
+    "History of Japan–Korea relations",
+    "Koreans in Japan",
+    "Korean nationalism"
+   ]
+  },
+  "ko-723": {
+   "answer": "colonial legacy in South Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Progressivism in South Korea",
+    "Korean nationalism",
+    "Korean collaborators with the Empire of Japan",
+    "Politics of South Korea"
+   ]
+  },
+  "ko-724": {
+   "answer": "colonial legacy in North Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "North Korean nationalism",
+    "Religion in North Korea",
+    "Korean nationalism",
+    "Korean independence movement"
+   ]
+  },
+  "ko-725": {
+   "answer": "Banmin Teugwi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean collaborators with the Empire of Japan"
+   ]
+  },
+  "ko-769": {
+   "answer": "bombing of North Korea",
+   "title": "Bombing of North Korea",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_North_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-770": {
+   "answer": "Korean War prisoners",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "Human rights in North Korea",
+    "North Korean involvement in the Russo-Ukrainian war (2022–present)",
+    "Korean War POWs detained in North Korea",
+    "Korea under Japanese rule"
+   ]
+  },
+  "ko-771": {
+   "answer": "voluntary repatriation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ko-772": {
+   "answer": "Korean armistice negotiations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean Armistice Agreement",
+    "United Nations Command",
+    "Division of Korea",
+    "First Republic of Korea",
+    "China in the Korean War"
+   ]
+  },
+  "ko-773": {
+   "answer": "Korean Armistice Agreement",
+   "title": "Korean Armistice Agreement",
+   "url": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-774": {
+   "answer": "Geneva Conference on Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "1954 Geneva Conference",
+    "Korean Armistice Agreement",
+    "Division of Korea",
+    "Workers' Party of Korea",
+    "Japan–South Korea trade dispute"
+   ]
+  },
+  "ko-775": {
+   "answer": "Korean Demilitarized Zone",
+   "title": "Korean Demilitarized Zone",
+   "url": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-777": {
+   "answer": "No Gun Ri massacre",
+   "title": "No Gun Ri massacre",
+   "url": "https://en.wikipedia.org/wiki/No_Gun_Ri_massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-778": {
+   "answer": "Bodo League massacre",
+   "title": "Bodo League massacre",
+   "url": "https://en.wikipedia.org/wiki/Bodo_League_massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-779": {
+   "answer": "Sinchon massacre",
+   "title": "Sinchon Massacre",
+   "url": "https://en.wikipedia.org/wiki/Sinchon_Massacre",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Sinchon massacre"
+  },
+  "ko-780": {
+   "answer": "Hungnam evacuation",
+   "title": "Hungnam evacuation",
+   "url": "https://en.wikipedia.org/wiki/Hungnam_evacuation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-781": {
+   "answer": "economic cost of the Korean War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "South Korea in the Vietnam War",
+    "Korean reunification",
+    "Korea under Japanese rule",
+    "Korea–Khitan War"
+   ]
+  },
+  "ko-783": {
+   "answer": "NSC-68",
+   "title": "NSC 68",
+   "url": "https://en.wikipedia.org/wiki/NSC_68",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "NSC-68"
+  },
+  "ko-784": {
+   "answer": "South Korea’s Truth and Reconciliation Commission",
+   "title": "Truth and Reconciliation Commission (South Korea)",
+   "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Korea)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-785": {
+   "answer": "Korean War Veterans Memorial",
+   "title": "Korean War Veterans Memorial",
+   "url": "https://en.wikipedia.org/wiki/Korean_War_Veterans_Memorial",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-776": {
+   "answer": "civilian casualties of the Korean War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "War crimes in the Korean War",
+    "Casualties of the Iraq War",
+    "Vietnam War casualties",
+    "Civilian casualty ratio"
+   ]
+  },
+  "ko-782": {
+   "answer": "1st Commonwealth Division",
+   "title": "1st Commonwealth Division",
+   "url": "https://en.wikipedia.org/wiki/1st_Commonwealth_Division",
    "via": "glossary",
    "status": "ok"
   },

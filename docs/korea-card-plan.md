@@ -993,11 +993,22 @@ The embassies to the Qing in `ko-532` use `Joseon_missions_to_China`, which alre
 tea ceremony. An Jeong-bok joins An Hyang and An Gyeon in `ARTICLE_IS_NAME`.
 
 `ko-601`–`ko-700` finish the society and economy deck, cover the opening of Korea, the Korean
-Empire and colonial rule, and begin the resistance deck. The next card is `ko-701`. These cards
+Empire and colonial rule, and begin the resistance deck. These cards
 add 79 glossary terms, revise 16 and share five unchanged entries. The Imo Incident in `ko-625`
 is the soldiers’ revolt of 1882. The death of Crown Prince Sado in 1762 retains the separate
 entry *Imo tragedy*. The Righteous Army movement in `ko-651` covers the years from 1895 to 1910,
 while *righteous armies* also covers volunteers who fought during the Imjin War.
+
+`ko-701`–`ko-800` finish the resistance deck, cover colonial society, division and the Korean War,
+and open the North Korea deck. The next card is `ko-801`. The 100 answers add 90 glossary terms and
+update ten shared entries. The Manchurian guerrilla faction uses the existing `Guerrilla_faction` entry,
+which also covers the name *partisan faction*.
+
+The three changes of control in Seoul in `ko-757`, `ko-761` and `ko-766` have separate entries. For
+September 1950 the date of the recapture follows the end of street fighting on 28 September.
+The handover to the civilian government took place the following day. The estimates in `ko-776`
+distinguish civilian deaths from total deaths. The Sinchon figure in `ko-779` is the North Korean
+government’s claim. Accounts differ on responsibility for the killings.
 
 ## Living beside the other collections
 
@@ -1851,62 +1862,62 @@ where its findings go.
     ko-698  The historical record of Kim Il-sung's activity — Northeast Anti-Japanese United Army
     ko-699  Student movements in colonial Korea — June Tenth Movement
     ko-700  The Gwangju Student Movement of 1929
-    ko-701  Cultural nationalism
+    ko-701  Cultural nationalism — cultural nationalism in Korea
     ko-702  The Korean Language Society
-    ko-703  Sin Chaeho and nationalist history
-    ko-704  Religion and resistance in colonial Korea
+    ko-703  Sin Chaeho and nationalist history — Sin Chaeho
+    ko-704  Religion and resistance in colonial Korea — religious resistance in colonial Korea
     ko-705  Christianity in colonial Korea
-    ko-706  Women in the independence movement
+    ko-706  Women in the independence movement — women in the Korean independence movement
     ko-707  Yu Gwan-sun
-    ko-708  Diaspora activism
-    ko-709  The independence movement's divisions
-    ko-710  What the independence movement achieved
+    ko-708  Diaspora activism — Korean diaspora activism
+    ko-709  The independence movement's divisions — divisions in the Korean independence movement
+    ko-710  What the independence movement achieved — achievements of the Korean independence movement
 
 ### Colonial society and its legacies — `ko-colonialsociety`
 
     ko-711  Colonial cities in Korea
-    ko-712  Colonial Seoul
-    ko-713  Everyday life under colonial rule
+    ko-712  Colonial Seoul — Gyeongseong
+    ko-713  Everyday life under colonial rule — everyday life in colonial Korea
     ko-714  Modern culture in colonial Korea
-    ko-715  Cinema and popular culture in colonial Korea
+    ko-715  Cinema and popular culture in colonial Korea — cinema in colonial Korea
     ko-716  Modern Korean literature
     ko-717  Yi Kwang-su
     ko-718  The new woman in Korea
-    ko-719  Education and the colonial elite
-    ko-720  Health and population under colonial rule
-    ko-721  Famine and hardship in colonial Korea
-    ko-722  Korean identity under colonial rule
+    ko-719  Education and the colonial elite — education in colonial Korea
+    ko-720  Health and population under colonial rule — population growth in colonial Korea
+    ko-721  Famine and hardship in colonial Korea — food shortages in colonial Korea
+    ko-722  Korean identity under colonial rule — Korean identity under Japanese rule
     ko-723  The colonial legacy in South Korea
     ko-724  The colonial legacy in North Korea
-    ko-725  Collaborators and the reckoning that did not happen
-    ko-726  Colonial-era historiography
-    ko-727  The Japanese colonial view of Korean history
-    ko-728  Postcolonial revision of that history
-    ko-729  Japan-Korea disputes over the colonial period
-    ko-730  Apologies, treaties and unfinished business
+    ko-725  Collaborators and the reckoning that did not happen — Banmin Teugwi
+    ko-726  Colonial-era historiography — Korean historiography under Japanese rule
+    ko-727  The Japanese colonial view of Korean history — colonial view of Korean history
+    ko-728  Postcolonial revision of that history — internal development theory
+    ko-729  Japan-Korea disputes over the colonial period — Japan–South Korea claims agreement
+    ko-730  Apologies, treaties and unfinished business — Kim–Obuchi Joint Declaration
 
 ### Liberation and division — `ko-division`
 
-    ko-731  The liberation of Korea in 1945
+    ko-731  The liberation of Korea in 1945 — Liberation Day in Korea
     ko-732  The Japanese surrender in Korea
     ko-733  The 38th parallel
-    ko-734  Who drew the 38th parallel
-    ko-735  The Soviet occupation of the north
-    ko-736  The American occupation of the south
-    ko-737  The People's Republic of Korea and its suppression
-    ko-738  The Moscow agreement and trusteeship
-    ko-739  The trusteeship controversy
-    ko-740  The US-Soviet Joint Commission
-    ko-741  Political violence in the south before 1950
+    ko-734  Who drew the 38th parallel — Dean Rusk and Charles Bonesteel
+    ko-735  The Soviet occupation of the north — Soviet occupation of northern Korea
+    ko-736  The American occupation of the south — United States Army Military Government in Korea
+    ko-737  The People's Republic of Korea and its suppression — People’s Republic of Korea
+    ko-738  The Moscow agreement and trusteeship — Moscow agreement on Korea
+    ko-739  The trusteeship controversy — anti-trusteeship movement in Korea
+    ko-740  The US-Soviet Joint Commission — American–Soviet Joint Commission on Korea
+    ko-741  Political violence in the south before 1950 — political violence in southern Korea
     ko-742  The Jeju Uprising
     ko-743  The Yeosu-Suncheon rebellion
-    ko-744  The rise of Syngman Rhee
-    ko-745  The rise of Kim Il-sung
-    ko-746  The 1948 elections in the south
-    ko-747  The founding of the Republic of Korea
-    ko-748  The founding of the Democratic People's Republic of Korea
-    ko-749  Land reform north and south
-    ko-750  How Korea came to be divided
+    ko-744  The rise of Syngman Rhee — Jeongeup speech
+    ko-745  The rise of Kim Il-sung — Kim Il-sung
+    ko-746  The 1948 elections in the south — South Korean Constituent Assembly election
+    ko-747  The founding of the Republic of Korea — inauguration of the Republic of Korea
+    ko-748  The founding of the Democratic People's Republic of Korea — proclamation of the Democratic People’s Republic of Korea
+    ko-749  Land reform north and south — land reform in Korea
+    ko-750  How Korea came to be divided — separate governments in Korea
 
 ## The Korean War and the Two Koreas
 
@@ -1914,57 +1925,57 @@ where its findings go.
 
     ko-751  The Korean War
     ko-752  The origins of the Korean War
-    ko-753  Border clashes before June 1950
-    ko-754  The decision to invade
-    ko-755  The Soviet and Chinese role in the decision
-    ko-756  The invasion of 25 June 1950
-    ko-757  The fall of Seoul in 1950
-    ko-758  The United Nations response
+    ko-753  Border clashes before June 1950 — 38th parallel clashes
+    ko-754  The decision to invade — Kim Il-sung’s invasion plan
+    ko-755  The Soviet and Chinese role in the decision — Stalin’s telegram to Mao
+    ko-756  The invasion of 25 June 1950 — North Korean invasion of South Korea
+    ko-757  The fall of Seoul in 1950 — first fall of Seoul
+    ko-758  The United Nations response — United Nations Command
     ko-759  The Pusan Perimeter
     ko-760  The Incheon landing
     ko-761  The recapture of Seoul
     ko-762  The advance to the Yalu
-    ko-763  The Chinese intervention
-    ko-764  The retreat from the north
-    ko-765  The Chosin Reservoir
+    ko-763  The Chinese intervention — Chinese intervention in the Korean War
+    ko-764  The retreat from the north — United Nations retreat from North Korea
+    ko-765  The Chosin Reservoir — Battle of the Chosin Reservoir
     ko-766  The second fall of Seoul
-    ko-767  The war of attrition
+    ko-767  The war of attrition — war of attrition in Korea
     ko-768  The air war over Korea
     ko-769  The bombing of North Korea
-    ko-770  Prisoners of war in Korea
-    ko-771  The POW repatriation dispute
-    ko-772  The armistice negotiations
+    ko-770  Prisoners of war in Korea — Korean War prisoners
+    ko-771  The POW repatriation dispute — voluntary repatriation
+    ko-772  The armistice negotiations — Korean armistice negotiations
     ko-773  The Korean Armistice Agreement
-    ko-774  Why there was no peace treaty
-    ko-775  The Demilitarized Zone
-    ko-776  Civilian casualties in the Korean War
-    ko-777  The No Gun Ri killings
+    ko-774  Why there was no peace treaty — Geneva Conference on Korea
+    ko-775  The Demilitarized Zone — Korean Demilitarized Zone
+    ko-776  Civilian casualties in the Korean War — civilian casualties of the Korean War
+    ko-777  The No Gun Ri killings — No Gun Ri massacre
     ko-778  The Bodo League massacre
-    ko-779  Atrocities in the north
-    ko-780  Refugees and displacement in the Korean War
-    ko-781  The Korean War's cost to Korea
-    ko-782  Foreign forces in the Korean War
-    ko-783  The Korean War and the Cold War
-    ko-784  The Korean War in Korean memory
-    ko-785  The Korean War as the forgotten war
+    ko-779  Atrocities in the north — Sinchon massacre
+    ko-780  Refugees and displacement in the Korean War — Hungnam evacuation
+    ko-781  The Korean War's cost to Korea — economic cost of the Korean War
+    ko-782  Foreign forces in the Korean War — 1st Commonwealth Division
+    ko-783  The Korean War and the Cold War — NSC-68
+    ko-784  The Korean War in Korean memory — South Korea’s Truth and Reconciliation Commission
+    ko-785  The Korean War as the forgotten war — Korean War Veterans Memorial
 
 ### North Korea — `ko-dprk`
 
-    ko-786  The Democratic People's Republic of Korea
-    ko-787  Kim Il-sung's consolidation of power
-    ko-788  The purges of the 1950s
+    ko-786  The Democratic People's Republic of Korea — North Korea
+    ko-787  Kim Il-sung's consolidation of power — Manchurian guerrilla faction
+    ko-788  The purges of the 1950s — purge of the domestic faction
     ko-789  The August Faction Incident
-    ko-790  North Korea between Moscow and Beijing
+    ko-790  North Korea between Moscow and Beijing — North Korea’s twin alliances
     ko-791  Juche
-    ko-792  What Juche means in practice
-    ko-793  The North Korean state
+    ko-792  What Juche means in practice — on-the-spot guidance
+    ko-793  The North Korean state — Supreme People’s Assembly
     ko-794  The Workers' Party of Korea
-    ko-795  The songbun system
-    ko-796  The North Korean economy
+    ko-795  The songbun system — songbun
+    ko-796  The North Korean economy — North Korea’s planned economy
     ko-797  The Chollima movement
-    ko-798  North Korea's early industrial growth
-    ko-799  The economic divergence between north and south
-    ko-800  Agriculture and collectivisation in North Korea
+    ko-798  North Korea's early industrial growth — Three-Year Reconstruction Plan
+    ko-799  The economic divergence between north and south — economic divergence of the two Koreas
+    ko-800  Agriculture and collectivisation in North Korea — collectivisation of agriculture in North Korea
     ko-801  The cult of personality
     ko-802  The Kim family succession
     ko-803  Kim Jong-il
