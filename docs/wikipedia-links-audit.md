@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10799 | the title is the article |
-| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 10857 | the title is the article |
+| `redirect-variant` | 563 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 957 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 969 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 219 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 221 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 115 | only a disambiguation page; no link could be chosen |
-| `none` | 1293 | nothing matched; no link |
+| `none` | 1318 | nothing matched; no link |
 
-**12448 of 14082 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12521 of 14182 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (957)
+## Redirected to a differently named article — check each (969)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -644,6 +644,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-430` **conditioned stimulus** → [Classical conditioning](https://en.wikipedia.org/wiki/Classical_conditioning) (from `Conditioned stimulus`)
 - `ps-469` **serial position effect** → [Serial-position effect](https://en.wikipedia.org/wiki/Serial-position_effect) (from `Serial position effect`)
 - `ps-476` **declarative memory** → [Explicit memory](https://en.wikipedia.org/wiki/Explicit_memory) (from `Declarative memory`)
+- `ps-502` **selective attention** → [Attentional control](https://en.wikipedia.org/wiki/Attentional_control) (from `Selective attention`)
+- `ps-522` **REM sleep** → [Rapid eye movement sleep](https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep) (from `REM sleep`)
+- `ps-526` **thinking** → [Thought](https://en.wikipedia.org/wiki/Thought) (from `Thinking`)
+- `ps-534` **incubation effect** → [Incubation (psychology)](https://en.wikipedia.org/wiki/Incubation_(psychology)) (from `Incubation effect`)
+- `ps-535` **expertise** → [Expert](https://en.wikipedia.org/wiki/Expert) (from `Expertise`)
+- `ps-544` **base rate neglect** → [Base rate fallacy](https://en.wikipedia.org/wiki/Base_rate_fallacy) (from `Base rate neglect`)
+- `ps-545` **anchoring and adjustment** → [Anchoring effect](https://en.wikipedia.org/wiki/Anchoring_effect) (from `Anchoring and adjustment`)
+- `ps-552` **dual-process theories** → [Dual process theory](https://en.wikipedia.org/wiki/Dual_process_theory) (from `Dual-process theories`)
+- `ps-557` **design features of language** → [Hockett's design features](https://en.wikipedia.org/wiki/Hockett's_design_features) (from `Design features of language`)
+- `ps-566` **Sapir–Whorf hypothesis** → [Linguistic relativity](https://en.wikipedia.org/wiki/Linguistic_relativity) (from `Sapir–Whorf hypothesis`)
+- `ps-567` **bilingualism** → [Multilingualism](https://en.wikipedia.org/wiki/Multilingualism) (from `Bilingualism`)
+- `ps-591` **day care** → [Child care](https://en.wikipedia.org/wiki/Child_care) (from `Day care`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1002,7 +1014,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (111)
+## Settled from a disambiguation page (112)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1078,6 +1090,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ps-336` **sensation** → [Sense](https://en.wikipedia.org/wiki/Sense) (via the disambiguation page `Sensation`)
 - `ps-431` **acquisition** → [Learning](https://en.wikipedia.org/wiki/Learning) (via the disambiguation page `Acquisition`)
 - `ps-497` **schemas** → [Schema (psychology)](https://en.wikipedia.org/wiki/Schema_(psychology)) (via the disambiguation page `Schema`)
+- `ps-600` **resilience** → [Psychological resilience](https://en.wikipedia.org/wiki/Psychological_resilience) (via the disambiguation page `Resilience`)
 - `rm-119` **legion** → [Roman legion](https://en.wikipedia.org/wiki/Roman_legion) (via the disambiguation page `Legion`)
 - `rm-144` **praefectura** → [Praefectura (Roman settlement)](https://en.wikipedia.org/wiki/Praefectura_(Roman_settlement)) (via the disambiguation page `Praefectura`)
 - `rm-434` **Pallas** → [Pallas (freedman)](https://en.wikipedia.org/wiki/Pallas_(freedman)) (via the disambiguation page `Pallas`)
@@ -1263,7 +1276,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (219)
+## Section redirects — no dedicated page (221)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1415,6 +1428,8 @@ Wikipedia treats these as part of another article. No link.
 - `ps-474` **episodic buffer** — `Episodic buffer` only redirects into `Baddeley's model of working memory#Episodic buffer`
 - `ps-483` **retrieval cues** — `Retrieval cue` only redirects into `Recall (memory)#Cued recall`
 - `ps-495` **reconsolidation** — `Reconsolidation` only redirects into `Memory consolidation#Reconsolidation`
+- `ps-521` **sleep stages** — `Sleep stages` only redirects into `Sleep#Stages`
+- `ps-549` **sunk cost fallacy** — `Sunk cost fallacy` only redirects into `Sunk cost#Fallacy effect`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1487,7 +1502,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1293)
+## No article found (1318)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2520,6 +2535,31 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-489` **decay and interference** — search suggests `Forgetting`, `Interference theory`, `Decay theory`, `Cognitive psychology`, `Mental block`
 - `ps-493` **anterograde and retrograde amnesia** — search suggests `Anterograde amnesia`, `Retrograde amnesia`, `Amnesia`, `Post-traumatic amnesia`, `Dissociative amnesia`
 - `ps-500` **recovered memory controversy** — search suggests `Recovered-memory therapy`, `False memory`, `False memory syndrome`, `Baddeley's model of working memory`, `Cognitive psychology`
+- `ps-507` **late selection theories** — search suggests `Theoretical foundations of evolutionary psychology`, `Psychology`, `History of evolutionary psychology`, `Theories of humor`, `Costly signaling theory in evolutionary psychology`
+- `ps-508` **divided attention** — search suggests `Attention`, `Attention deficit hyperactivity disorder`, `Attention span`, `Cognitive psychology`, `Crowd psychology`
+- `ps-511` **attentional capture** — search suggests `Attention`, `Attentional control`, `Affect (psychology)`, `Flow (psychology)`, `Attentional shift`
+- `ps-513` **invisible gorilla experiment** — search suggests `Inattentional blindness`, `The Invisible Gorilla`, `Christopher Chabris`, `Mirror test`, `William James Hall (Harvard University)`
+- `ps-523` **theories of dreaming** — search suggests `Dream interpretation`, `Lucid dream`, `Dream`, `Psychology`, `Dreams in analytical psychology`
+- `ps-527` **concepts and categories** — search suggests `Concept`, `Prototype theory`, `Construct (psychology)`, `Taxonomy`, `Concept learning`
+- `ps-531` **algorithms and heuristics** — search suggests `Heuristic`, `Heuristic (psychology)`, `Algorithm`, `Travelling salesman problem`, `Moral psychology`
+- `ps-533` **mental set**
+- `ps-540` **judgement under uncertainty** — search suggests `Judgement`, `Decision theory`, `Anchoring effect`, `Risk`, `Asch conformity experiments`
+- `ps-554` **fast and frugal heuristics** — search suggests `Fast-and-frugal trees`, `Heuristic`, `Heuristic (psychology)`, `Social heuristics`, `Gerd Gigerenzer`
+- `ps-558` **phonemes and morphemes** — search suggests `Language`, `English phonology`, `Japanese phonology`, `Alphabet`, `Orthography`
+- `ps-560` **semantics and pragmatics** — search suggests `Semantics`, `Syntax–semantics interface`, `Formal semantics (natural language)`, `Geoffrey Leech`, `Scalar implicature`
+- `ps-573` **teratogens**
+- `ps-574` **newborn abilities** — search suggests `Developmental psychology`, `Prenatal and perinatal psychology`, `Intelligence quotient`, `Psychology of music`, `Numerical cognition`
+- `ps-576` **infant perception** — search suggests `Color psychology`, `Developmental psychology`, `Object permanence`, `Infant cognitive development`, `Infant visual development`
+- `ps-578` **infant habituation** — search suggests `Habituation`, `Developmental psychology`, `Psychology`, `Memory`, `Prenatal memory`
+- `ps-579` **motor development**
+- `ps-580` **maturation**
+- `ps-581` **sensitive periods**
+- `ps-586` **attachment classifications** — search suggests `Attachment theory`, `Dynamic-maturational model of attachment and adaptation`, `Attachment in children`, `Attachment therapy`, `Mary Main`
+- `ps-587` **Harlow’s monkey experiments** — search suggests `Harry Harlow`, `Pit of despair`, `Opening Skinner's Box`, `Psychology`, `Stephen Suomi`
+- `ps-589` **Romanian orphanage studies** — search suggests `English and Romanian Adoptees study`, `International adoption of Romanian children`, `Institutional syndrome`, `Nicolae Ceaușescu`, `Free play`
+- `ps-590` **paternal caregiving** — search suggests `Paternal brain`, `Attachment theory`, `Grandparent`, `Fathers as attachment figures`, `Atlas personality`
+- `ps-593` **early language development** — search suggests `Developmental psychology`, `Early childhood`, `Early Human Development`, `Cognitive development`, `Motor skill`
+- `ps-598` **gender development**
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`

@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2378 · ongoing.** 17,023 terms, 303 complete, 748 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2379 · ongoing.** 17,119 terms, 303 complete, 748 in research, 194 blocked, 15,874 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-501`–`ps-600` each have one unambiguous glossary match. The 96 new entries enter the screening queue. Hypnosis, deductive reasoning, inductive reasoning and the sunk cost fallacy keep their shared entries with revised definitions and sources. The separate entry for a sunk cost still serves `ec-028`.
+
+Ten headings date a study, a publication or the introduction of a model or term. The other entries describe concepts, recurring processes or developmental patterns without a single defining date. The image review found suitable illustrations for 31 cards and their entries. The remaining 69 cards still need pictures after a second search. The 60 outstanding reassessments below concern other cards.
 
 Astronomy cards `astro-201`–`300` added 95 terms to the screening queue. Meteoroid, Kuiper belt, Pluto, Oort cloud and Sun have additional sources and updated card checks. Their reassessments remain open. The answers “cometary coma” and “centaur object” distinguish the new entries from the Egyptian village and the mythological creature.
 
