@@ -32990,17 +32990,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (o ? quoteTranslateButton() : "") +
       (q.s ? '<span class="dq-src">' + srcPair(q.s) + "</span>" : "") + "</figcaption>");
     return '<figure class="daily-quote' + (o ? " dq-flip" : "") + '"' +
-      ' tabindex="0" aria-keyshortcuts="ArrowRight" title="Double-tap or press → for the next quote" aria-label="Daily quote">' +
+      ' tabindex="0" aria-keyshortcuts="ArrowRight" aria-label="Daily quote">' +
+      '<button type="button" class="dq-next" aria-label="Next quote" title="Next quote (→)">“</button>' +
       '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" +   // a quotation is someone's words, in a spelling and units we did not choose: EVERY entry is `.verbatim` (the pool is published translations only), and both passes skip it (2026-10-19)
       cap + "</figure>";
   }
-  const DQ_FADE = 170, DQ_DOUBLE_TAP = 300;
+  const DQ_FADE = 170;
   const DQ_PERIOD = 30000;              // milliseconds for both the timer and the countdown dash
   let _dqTimer = null;    // the one auto-advance timer
   function wireDailyQuote(root) {
     const fig = root.querySelector(".daily-quote");
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
+    const nextButton = fig.querySelector(".dq-next");
     const translate = fig.querySelector(".dq-translate");
     fig.style.setProperty("--dq-period", DQ_PERIOD + "ms");
     /* The gold dash before the author's name counts down to the next quote. It
@@ -33008,14 +33010,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        running order takes the place. The timer, not the animation, decides — a reader with animations off
        gets the same pace and a dash that stays whole. The advance is held back (and the dash restarted) while
        the tab is hidden or the reader has words of the quote selected, so nothing is taken from under them. */
-    let swapping = false, tapTimer = null;
+    let swapping = false;
     const restartDash = () => { fig.classList.toggle("dq-dash-b"); };
-    const advance = () => {
+    const advance = (manual = false) => {
       if (!fig.isConnected) return;
       clearTimeout(_dqTimer);
       _dqTimer = null;
       const sel = window.getSelection && window.getSelection();
-      const holding = document.hidden || swapping || tapTimer || (sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
+      const holding = document.hidden || swapping || (!manual && sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
       if (holding || QUOTE_ORDER.length < 2) { restartDash(); arm(); return; }
       _dqStep++;
       const done = () => {
@@ -33023,6 +33025,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         fig.insertAdjacentHTML("afterend", dailyQuoteHTML());
         const next = fig.nextElementSibling;
         if (document.activeElement === fig) next.focus({ preventScroll: true });
+        else if (document.activeElement === nextButton) next.querySelector(".dq-next").focus({ preventScroll: true });
         else if (translate && document.activeElement === translate) (next.querySelector(".dq-translate") || next).focus({ preventScroll: true });
         fig.remove();
         wireDailyQuote(root);   // (the reading box no longer turns with it — by hand only since Nov 2026, homeReadingHTML)
@@ -33085,8 +33088,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     translate?.addEventListener("click", (e) => {
       e.stopPropagation();
-      clearTimeout(tapTimer);
-      tapTimer = null;
       if (swapping || !fig.isConnected) return;
       if (prefersReducedMotion()) { swap(); return; }
       swapping = true;
@@ -33099,39 +33100,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         swapping = false;
       }, DQ_FADE);
     });
-    // A drag or text selection must not count towards a double tap to advance the quote.
-    const DQ_SLOP = 4;   // px of movement before a press stops being a click
-    let down = null, moved = false;
-    fig.addEventListener("pointerdown", (e) => { down = { x: e.clientX, y: e.clientY }; moved = false; });
-    fig.addEventListener("pointermove", (e) => {
-      if (!down || moved) return;
-      if (Math.abs(e.clientX - down.x) > DQ_SLOP || Math.abs(e.clientY - down.y) > DQ_SLOP) moved = true;
-    });
-    const selectingInFig = () => {
-      const s = window.getSelection && window.getSelection();
-      return !!(s && !s.isCollapsed && s.anchorNode && fig.contains(s.anchorNode));
-    };
-    // Keep a double-click from selecting a word before its second click reaches the figure.
-    fig.addEventListener("mousedown", (e) => {
-      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip, button")) e.preventDefault();
-    });
-    fig.addEventListener("click", (e) => {
-      const dragged = moved;
-      down = null; moved = false;
-      if (dragged || selectingInFig() || e.target.closest(".ttip") || swapping) return;
-      if (tapTimer) {
-        clearTimeout(tapTimer);
-        tapTimer = null;
-        advance();
-      } else {
-        tapTimer = setTimeout(() => { tapTimer = null; }, DQ_DOUBLE_TAP);
-      }
+    nextButton.addEventListener("click", () => {
+      if (!swapping) advance(true);
     });
     fig.addEventListener("keydown", (e) => {
-      if (swapping || e.key !== "ArrowRight" || (e.target !== fig && e.target !== translate)) return;
+      if (swapping || e.key !== "ArrowRight" || (e.target !== fig && e.target !== nextButton && e.target !== translate)) return;
       e.preventDefault();
-      clearTimeout(tapTimer);
-      tapTimer = null;
       advance();
     });
   }
