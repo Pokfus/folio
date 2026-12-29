@@ -239,8 +239,8 @@
     // A range can cross an era boundary or name a year at one end and a century at the other.
     const range = "(?:\\s*–\\s*| to (?:about )?(?:the )?)" + prefix;
     const period = century + range + "(?:" + century + "|" + year + ")|" + year + range + century;
-    // A numbered decree or order is an identifier, not the date it was issued.
-    return new RegExp("(?<!\\b(?:Decree|Order|Resolution|No\\.) )\\b" + prefix + "(?:" + period + "|" + century + "|" + span + ")\\b", "g");
+    // Exclude identifiers such as Decree 1400 and the pulsar designation CP 1919.
+    return new RegExp("(?<!\\b(?:Decree|Order|Resolution|No\\.|CP) )\\b" + prefix + "(?:" + period + "|" + century + "|" + span + ")\\b", "g");
   })();
 
   const worldDateCache = new WeakMap();
@@ -250,9 +250,10 @@
     if (cached && cached.html === source.answerDate) return cached.rows;
     const rows = [], extra = [];
     const labels = new Map();
-    let label = "", occurrence = 0;
+    let label = "", occurrence = 0, parent = null;
     for (const [, key, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
       if (key) {
+        parent = null;
         label = key;
         occurrence = (labels.get(key) || 0) + 1;
         labels.set(key, occurrence);
@@ -261,6 +262,12 @@
       // Prefer the event's full date to a year in its label. A label such as
       // "Decree 1400" is an identifier, while "Share in 2010" dates a statistic.
       const text = sub || value;
+      // The place of a birth or the event that ended a war is often
+      // on a continuation, including on cards using an empty key.
+      if (!key && parent && text && text.search(WORLD_DATE_RX) < 0) {
+        parent.continuation = text;
+        continue;
+      }
       const inKey = !sub && text.search(WORLD_DATE_RX) < 0 && label.search(WORLD_DATE_RX) >= 0;
       // Keep equivalent calendar dates and abbreviated alternatives on the back.
       const field = (inKey ? label : text)
@@ -285,7 +292,9 @@
         }
         const id = source.id + "-date-" + hashStr(label).toString(36) + (occurrence > 1 ? "-row" + occurrence : "") +
           (sub ? "-sub" : "") + (i ? "-" + i : "");
-        (i || sub ? extra : rows).push({ id, label, answer, before, after, inKey, text });
+        const row = { id, label, answer, before, after, inKey, text };
+        if (key && matches.length === 1) parent = row;
+        (i || sub ? extra : rows).push(row);
       });
     }
     // Give each labelled fact a turn before asking a second date from the same row.
@@ -356,12 +365,200 @@
   function historyDateClue(id, row, term, blank, plain) {
     const { label, before, hint } = row;
     const prefix = before.trim().toLowerCase();
+    if (id === "wh-876" && label === "Allied attacks") return "The final Allied attacks on the " + term + " spanned " + blank + ", from the French-led attack that turned the tide to the armistice that ended the fighting.";
+    if (id === "us-566" && label === "First delay") return "During the " + term + ", McClellan spent the period " + blank + " besieging Yorktown, where Magruder marched his Confederate troops about to make his force look larger.";
+    if (id === "rm-577" && label === "Church council") return "At the Council of Nicaea in " + blank + ", the emperor " + term + " used his influence to persuade the assembled church leaders to agree on a creed.";
+    if (id === "ww2-363") {
+      if (label === "Bomb explodes") return "In the " + term + ", Stauffenberg’s bomb exploded on " + blank + " inside a briefing hut at the Wolf’s Lair, leaving the intended victim only lightly injured.";
+      if (label === "Valkyrie issued") return "At about four in the afternoon on " + blank + ", the officers behind the " + term + " issued orders under Operation Valkyrie to seize the military districts.";
+      if (label === "Leaders shot") return "On the night of " + blank + ", several leaders of the " + term + " were shot after their attempt to seize power in Berlin failed.";
+    }
+    if (id === "ww2-028") {
+      if (label === "Land occupied") return "In the second half of " + blank + " the " + term + " spread to the Italian countryside in an unprecedented wave of rural strikes and land occupations.";
+      if (label === "Factories held") return "Steelworkers occupied factories in " + blank + " during the " + term + ", and Giovanni Giolitti refused to use force to restore the owners’ property.";
+      if (label === "Parliament") return "The Italian parliament elected during the " + term + " sat during " + blank + " after the first election in which Italians voted under proportional representation.";
+    }
+    if (id === "ww2-191") {
+      if (label === "Began") return "The " + term + " began on " + blank + " as the German offensive drove millions of French, Belgian and Dutch civilians onto the roads of France.";
+      if (label === "Armistice") return "The armistice signed on " + blank + " required the French government to arrange the return of people displaced by the " + term + " to the occupied zone.";
+    }
+    if (id === "wh-659") {
+      if (label === "Gama sails") return "Vasco da Gama sailed from Lisbon on " + blank + " to find a way to India by the " + term + ", swinging far out into the Atlantic.";
+      if (label === "Off Calicut") return "After rounding the southern tip of Africa on the " + term + ", Vasco da Gama anchored off Calicut on " + blank + " on the west coast of India.";
+      if (label === "Losses") return "By " + blank + " the Portuguese had lost 237 ships in 1,930 voyages along the " + term + " around southern Africa to the monsoon seas.";
+    }
+    if (id === "cnh-826" && label === "Exam standard") return "During " + blank + " generations of future officials studied " + term + " through Zhu Xi’s reading of the classics, the standard for the state examinations.";
+    if (id === "us-943" && label === "Re-elected") return "The election of " + blank + " extended the " + term + " for a second term after a landslide victory by 520 electoral votes to 17.";
+    if (id === "wh-062") {
+      if (label === "Oldest found") return "Some of the oldest known " + term + " date back at least " + blank + " and come from Bizmoune Cave in Morocco, where researchers found 33 of them.";
+      if (label === "String marks") return "The " + term + " from Qafzeh in Israel date to " + blank + " and bear traces of ochre and marks left by a string through their holes.";
+      if (label === "Grave ornament") return "Among the earliest uses of " + term + " as grave ornaments is a cone shell found beside an infant buried " + blank + " at Border Cave in southern Africa.";
+    }
+    if (id === "ww2-413" && label === "Gas used, Shanxi") return "During the " + term + " campaign in North China, a Japanese brigade used mustard gas for eight days in " + blank + " against Communist forces in Shanxi.";
+    if (id === "us-246" && label === "Struck out") return "During the debates of " + blank + " Congress struck Jefferson’s charge against the king over the Atlantic slave trade from the " + term + ".";
+    if (id === "us-070" && label === "Grand River") return "Governor Frederick Haldimand granted land to " + term + " and Britain’s other Native allies on " + blank + " in a strip along both sides of the Grand River.";
+    if (id === "in-666" && label === "Left for Bihar") return "After the " + term + ", Gandhi left his camp at Haimchar on " + blank + " to help victims of the attacks on Muslims in Bihar.";
+    if (id === "wh-015" && label === "In use") return "Archaeologists trace the use of " + term + " over the span " + blank + ", from the earliest flaked stones in Kenya to modern experiments in making stone tools.";
+    if (id === "wh-836" && label === "Date") return "At the " + term + " on " + blank + ", near the village of Palashi north of Calcutta, Clive’s force of about 3,000 men faced an army many times its size.";
+    if (id === "ps-278" && label === "Operation") return "To control his epileptic seizures, " + term + " underwent an operation on " + blank + " that left him unable to form new memories of facts and events.";
+    if (id === "jp-583" && label === "Six-year course") return "Under the school system created by the " + term + ", the Japanese government decided in " + blank + " to extend compulsory schooling from four years to six.";
+    if (id === "ps-064" && label === "Chomsky's review") return "Noam Chomsky challenged " + term + " in a review published in " + blank + ", arguing that reinforcement could not explain how children learn language.";
+    if (id === "gr-111" && label === "Low point") return `One estimate puts the population of Greece at just 250,000 to 350,000 in ${blank} during the ${term}, roughly half the number under the Mycenaean palaces.`;
+    if (id === "us-062" && label === "Debt bondage ban") return `Forced labour linked to the ${term} persisted in New Mexico under American rule until ${blank} when the United States Congress outlawed debt bondage there.`;
+    if (id === "wh-518" && label === "Agincourt") return `Henry V won the battle of Agincourt in ${blank} during the ${term}, taking advantage of civil war in France before going on to conquer Normandy.`;
+    if (id === "ru-016" && label === "Broken by Rus'") return `According to a Rus’ chronicler, Sviatoslav defeated the ${term} and their khagan in ${blank} and captured their town of Belaya Vezha.`;
+    if (id === "cnh-651" && label === "Famine") return `The ${term} struck Henan during ${blank}, when drought, locusts and grain levies by rival armies drove millions of people from their homes.`;
+    if (id === "ww2-179") {
+      if (label === "Birth") return `The German field marshal ${term} was born Fritz Erich von Lewinski in Berlin on ${blank} and was adopted by his aunt and her husband.`;
+      if (label === "Imprisoned") return `A British military court in Hamburg sentenced ${term} to 18 years for war crimes, but he served only the period ${blank} before his release.`;
+      if (label === "Death") return `The German field marshal ${term}, who commanded an army in Crimea and army groups in southern Russia, died on ${blank} at the age of 85.`;
+    }
+    if (id === "ww2-349") {
+      if (label === "Field Regulations") return `The Red Army’s Provisional Field Regulations of ${blank} set out a principle of the ${term}, striking enemy forces at every level simultaneously.`;
+      if (label === "Purges begin") return `The purges of the Red Army began in ${blank} and nearly wiped out the Soviet theory of the ${term} by killing many of its architects.`;
+      if (label === "In Belorussia") return `Soviet forces put the ${term} into practice in Belorussia during ${blank}, encircling German troops at Minsk in their offensive against Army Group Centre.`;
+    }
+    if (id === "ru-138" && label === "Reigned") return `The reign of ${term} spanned ${blank}, when Moscow won its first field victories over the Horde, most famously against Mamai at Kulikovo.`;
+    if (id === "ww2-731" && label === "Mass murder") return `The mass murder of European Jews by Nazi Germany and its allies took place during ${blank}, the deadliest phase of the ${term}, known in Hebrew as the Shoah.`;
+    if (id === "ru-234") {
+      if (label === "Start") return `The ${term} began in ${blank} when King Sigismund used Tsar Vasily Shuisky’s alliance with Sweden as a reason to intervene in Russia.`;
+      if (label === "End") return `The Truce of Deulino ended the ${term} in ${blank}, leaving Smolensk and other captured towns in the hands of the Polish–Lithuanian Commonwealth.`;
+    }
+    if (id === "us-446" && label === "First captives") return `The first recorded captives in the history of ${term} were 22 Africans landed on Manhattan on ${blank} by a Dutch West India Company ship.`;
+    if (id === "us-670" && label === "Ended by") return `The drought of the ${blank} discredited the belief that ${term} as crops failed and settlers abandoned parts of the High Plains.`;
+    if (id === "us-700") {
+      if (label === "Took its name") return `Nine Philadelphia garment cutters chose the name ${term} on ${blank} for their secret society, hoping to keep employers from punishing members.`;
+      if (label === "Peak") return `Reported membership of the ${term} reached its peak in ${blank}, when successful railway strikes and hopes of a shorter working day drew more than 700,000 members.`;
+    }
+    if (id === "ru-420" && label === "Decembrists") return `The first years of Decembrist imprisonment in the ${term} spanned ${blank}, from the commutation of death sentences to the transfer from Chita prison.`;
+    if (id === "us-920" && label === "Federal trial") return `In the federal trial over the ${term}, a jury convicted seven men on ${blank} of conspiring to violate the civil rights of the victims.`;
+    if (id === "us-936") {
+      if (label === "First big march") return `The first large march expressing ${term} took place in Washington on ${blank} at the call of Students for a Democratic Society.`;
+      if (label === "Majority view") return `A Gallup poll in ${blank} showed that ${term} had become the majority view, with 53% of respondents calling the war a mistake.`;
+      if (label === "Student strike") return `The student strike of ${blank} spread ${term} across American colleges and universities, with students at 883 campuses taking part by one count.`;
+    }
+    if (id === "us-958" && label === "Office seized") return `Protesters in the ${term} reached Washington on the Trail of Broken Treaties and seized the Bureau of Indian Affairs on ${blank}, holding it for a week.`;
+    if (id === "us-984" && label === "Prisoners") return `During the American ${term}, drug offences accounted for 45% of federal prisoners in ${blank}, compared with 13% of state prisoners a year earlier.`;
+    if (id === "us-987") {
+      if (label === "Budget") return `An economic expansion during the ${term} helped the federal government run budget surpluses in ${blank}, four consecutive years in which revenue exceeded spending.`;
+      if (label === "Impeached") return `On ${blank} the House voted to impeach the president for perjury and obstruction of justice, setting up a Senate trial during the ${term}.`;
+    }
+    if (id === "ru-749") {
+      if (label === "First imposed") return `In ${blank} the European Union and the United States first imposed ${term} over the annexation of Crimea, freezing assets and restricting travel.`;
+      if (label === "Oil price cap") return `The price cap on Russian crude oil took effect on ${blank} as part of the ${term} aimed at weakening Moscow’s ability to finance the war.`;
+    }
+    if (id === "ru-882" && label === "First revision") return `Officials compiled the first Russian ${term} during ${blank}, recording a corrected total of 5,710,715 male souls for purposes of taxation.`;
+    if (id === "ru-913") {
+      if (label === "First groups") return `Jewish intellectuals and artisans in Białystok formed the first groups of ${term} inside the empire in ${blank} with the aim of abolishing the state.`;
+      if (label === "Peak") return `At the peak of ${term} in ${blank}, the movement counted 255 groups in 180 towns, with strong support among shoemakers, tailors and other craftsmen.`;
+      if (label === "Moscow raid") return `The Cheka raided Moscow mansions on ${blank} in an attack on armed groups that had made the city a centre of ${term}.`;
+      if (label === "Mass arrests") return `A Bolshevik circular issued in ${blank} after the Kronstadt rising set off mass arrests of supporters of every branch of ${term}.`;
+    }
+    if (id === "in-447" && label === "Reigned") return `The reign of ${term} as the fifth Mughal emperor spanned ${blank} and ended when his son Aurangzeb removed him from power.`;
+    if (id === "in-481" && label === "Panipat") return `At Panipat on ${blank}, ${term} destroyed the Maratha army in a battle that left nearly 40,000 prisoners by one eyewitness account.`;
+    if (id === "in-573" && label === "Gift to Britain") return `India helped Britain with the cost of the war in ${blank} by giving £100 million, in addition to the overseas service of the ${term}.`;
+    if (id === "jp-667") {
+      if (label === "Socialist League") return `During the revival of ${term}, Sakai Toshihiko, Yamakawa Hitoshi and Ōsugi Sakae joined forces in ${blank} to found the Japan Socialist League.`;
+      if (label === "Ana-boru split") return `At a labour conference in Osaka in ${blank}, the ana-boru debate within ${term} led to an open split between anarchists and Bolsheviks.`;
+    }
+    if (id === "jp-772" && label === "SCAP in Japan") return `After accepting Japan’s surrender, ${term} oversaw the occupation of Japan during ${blank}, serving as Supreme Commander for the Allied Powers.`;
+    if (id === "jp-854") {
+      if (label === "1.57 Shock") return `Public concern about ${term} grew in ${blank} when the announcement of a fertility rate of just 1.57 children per woman shocked Japan.`;
+      if (label === "Decline began") return `Japan’s population began to shrink in ${blank}, as the falling birth rate and ageing population together known as ${term} changed the country’s demographics.`;
+    }
+    if (id === "ko-812" && label === "UN inquiry") return `The UN Human Rights Council set up a commission of inquiry into ${term} in ${blank} that later found evidence of crimes against humanity.`;
+    if (id === "ko-854" && label === "UN membership") return `A milestone for ${term} came in ${blank} when both Korean states joined the United Nations, the organisation that had helped Seoul resist the invasion.`;
+    if (id === "wh-879") {
+      if (label === "Start") return `The ${term} opened on ${blank} with a German bombardment by some 1,200 guns aimed at the French defences above the Meuse.`;
+      if (label === "End") return `By the end of the ${term} on ${blank}, French troops had regained most of the ground they had lost east of the Meuse.`;
+    }
     if (id === "wh-124") {
-      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers visited an oasis in the Jordan Valley just north of the Dead Sea.";
+      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers stayed at an oasis in the Jordan Valley just north of the Dead Sea.";
       if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + " on the western edge of the village, with an internal staircase and a wall half its height beside it.";
-      if (label === "First city walls") return "The first city walls at " + term + " date to " + blank + ", long after villagers built a stone tower with a staircase inside it on the western edge of the settlement.";
+      if (label === "First city walls") return "The first city walls at " + term + " rose in " + blank + ", long after villagers built a much earlier wall beside the settlement’s stone tower.";
+    }
+    if (id === "rm-091") {
+      if (label === "Began") return "According to Roman tradition, the " + term + " began in " + blank + " when two consuls elected for a year replaced the last king of Rome.";
+      if (label === "Conventional end") return "The Senate gave Octavian the name Augustus in " + blank + ", the year conventionally taken to mark the end of the " + term + ".";
+    }
+    if (id === "wh-353" || id === "rm-343") {
+      if (label === "Consul") return "An alliance with Pompey and Crassus helped " + term + " become consul in " + blank + ", an office he used to advance their shared aims.";
+      if (label === "Conquered Gaul" || label === "In Gaul") return "The campaigns of " + term + " in Gaul spanned the years " + blank + ", before he crossed the Rubicon into Italy and started a civil war.";
+      if (label === "Dictator") return "In " + blank + " the Roman general " + term + " became dictator for life, shortly before conspirators led by Cassius and Brutus killed him at a senate meeting.";
+      if (label === "Death") return "The Roman dictator " + term + ", who died on " + blank + ", was stabbed at a senate meeting by conspirators led by Cassius and Brutus.";
+    }
+    if (id === "astro-467") {
+      if (label === "Neutrinos") return "On " + blank + " detectors in Japan and the United States registered a brief burst of neutrinos escaping from the collapsing core of " + term + ".";
+      if (label === "Sighted in Chile") return "Before dawn on " + blank + " an observer in Chile noticed " + term + " on a photographic plate and could also see it with the naked eye.";
+    }
+    if (id === "in-882") {
+      if (label === "Urban share" && before.includes("9.3%")) return "Under British rule, " + term + " was still limited in " + blank + ", when just 9.3% of the population lived in towns and cities.";
+      if (label === "Urban share" && before.includes("31.2%")) return "The census of " + blank + " showed how far " + term + " had advanced, counting 377.1 million urban residents, or 31.2% of the population.";
+      if (label === "Million-plus") return "Only two Indian cities had more than a million residents in " + blank + ", before the rapid growth of large cities accelerated " + term + ".";
+    }
+    if (id === "us-884" && label === "First debate") return "Chicago hosted the first of the televised " + term + " on " + blank + ", bringing the two presidential candidates face to face before a national audience.";
+    if (id === "bio-369" && label === "Publication") return "John Murray published Charles Darwin’s " + term + " in London on " + blank + ", presenting his argument for descent with modification through natural selection.";
+    if (id === "ps-415" && label === "Published") return "Mario Ponzo published the " + term + " in " + blank + ", giving psychologists a way to test how perceived distance affects judgments of size.";
+    if (id === "ps-080" && label === "Emigrated") return "The German-born psychologist " + term + " emigrated to the United States in " + blank + " after working closely with the Gestalt psychologists Wertheimer, Köhler and Koffka.";
+    if (id === "wh-340") {
+      if (label === "Traditionally") return "The traditional dates of the " + term + " are " + blank + ", from the replacement of Rome’s last king by two consuls to Octavian’s rise as Augustus.";
+      if (label === "Caesar dictator") return "During the civil wars of the " + term + ", Julius Caesar first held the dictatorship briefly in " + blank + ", before eventually becoming dictator for life.";
+    }
+    if (id === "gr-484") {
+      if (label === "Mocked") return "Aristophanes mocked the " + term + " in " + blank + " by having a salesman in his comedy Birds offer a city in the clouds another town’s weights and measures.";
+      if (label === "Date" && prefix) return "One proposed date for the Athenian " + term + " is " + blank + ", close to the staging of Aristophanes’ comedy Birds with its joke about weights and measures.";
+      if (label === "Date" && hint?.startsWith("date 1")) return "An old form of the Greek letter sigma on one copy once led scholars to place the " + term + " in the " + blank + ", the earlier of two proposed decades.";
+      if (label === "Date") return "Some copies of the " + term + " come from cities that joined the Athenian empire later, supporting the later proposed decade of the " + blank + " for the law.";
+    }
+    if (id === "wh-499") {
+      if (label === "Abbey founded") return "Irish monks founded the monastery targeted in the " + term + " in " + blank + ", on an island off the coast of Northumbria that became a place of pilgrimage.";
+      if (label === "Raid") return "The " + term + " took place on " + blank + " when Vikings attacked a monastery on Holy Island, shocking Christian scholars as far away as Charlemagne’s court.";
+      if (label === "Monks left") return "Long after the " + term + ", the monks finally left the island in " + blank + ", taking the body of Saint Cuthbert with them.";
+    }
+    if (id === "ko-597" && label === "Danseong data") return "Household registers from Danseong covering " + blank + " shed light on " + term + " by showing how people once identified by personal names alone acquired family names.";
+    if (id === "ww2-484" && label === "Prime minister") return "The premiership of " + term + " spanned " + blank + " and saw Japan go to war with both the United States and Britain.";
+    if (id === "ww2-607" && label === "Bomber Command") return "The British air officer " + term + " led RAF Bomber Command during " + blank + " and became closely associated with the bombing of German cities.";
+    if (id === "ww2-654") {
+      if (label === "commander") return "As Supreme Commander of the Allied Expeditionary Force during " + blank + ", " + term + " directed the invasion of north-west Europe and the subsequent campaigns against Germany.";
+      if (label === "President") return "After directing the Allied invasion of north-west Europe, " + term + " served two terms during " + blank + " as the 34th president of the United States.";
+    }
+    if (id === "ww2-779") {
+      if (label === "Reich Leader SS") return "The tenure of " + term + " as Reich Leader of the SS spanned " + blank + ", beginning when the organisation had only 280 men.";
+      if (label === "Death") return "After being captured under a false name and handed over to the British, " + term + " died on " + blank + " by swallowing hidden cyanide.";
+    }
+    if (id === "us-456" && label === "Average price") return "Under " + term + " in the United States, the average price paid for an enslaved person was about $400 in " + blank + " before doubling over the following decade.";
+    if (id === "us-906") {
+      if (label === "Manifesto") return "As part of " + term + ", 101 members of Congress signed the Southern Manifesto on " + blank + ", denouncing the Supreme Court’s ruling in Brown as an abuse of judicial power.";
+      if (label === "Schools closed") return "Virginia’s policy of " + term + " kept nearly 13,000 students out of school in " + blank + ", when Governor Almond closed nine white schools, six of them in Norfolk.";
+    }
+    if (id === "us-936" && label === "Famous speech") return "Martin Luther King Jr spoke out on " + blank + " against the war, joining the movement known as " + term + " alongside students, clergy and veterans.";
+    if (id === "us-943" && label === "In office") return "The " + term + " spanned " + blank + " and ended with a resignation, the first by a sitting president of the United States.";
+    if (id === "in-631") {
+      if (label === "TS president") return "The presidency of " + term + " at the Theosophical Society spanned " + blank + ", long after her review of The Secret Doctrine had drawn her to Theosophy.";
+      if (label === "INC president") return "Released after internment by the Madras government, " + term + " presided over the Indian National Congress in " + blank + " at its December meeting in Calcutta.";
+    }
+    if (id === "wh-122" && /^(PPNA|PPNB)$/.test(label)) {
+      return "Archaeologists date the " + (label === "PPNA" ? "earlier" : "later") + " phase of the " + term + ", known as the " + label + ", to " + blank + " on evidence that includes changes in house building and stone tools.";
+    }
+    if (id === "bio-196") {
+      if (label === "Onset") return "Rocks in southern Africa suggest that the " + term + " began " + blank + ", when oxygen first started to accumulate on a large scale in Earth’s atmosphere.";
+      if (label === "Build-up ended") return "Oxygen continued to build up in Earth’s atmosphere during the " + term + " until " + blank + ", according to evidence from rocks in southern Africa.";
+    }
+    if (id === "astro-099" && label === "Proposed spike") {
+      return "The " + term + " takes its name from a proposed spike in impacts " + blank + ", when the Moon and the inner planets may have come under intense bombardment.";
+    }
+    if (id === "pal-636") {
+      if (label === "First skeletons") return "The oldest known " + term + " skeletons date to " + blank + " and come from rocks in southern Brazil, where some of the earliest members of this reptile group lived.";
+      if (label === "Named") return "The name " + term + " was introduced in " + blank + " for a group of reptiles originally known from just a few giant fossil animals from England.";
+      if (label === "Non-avians end") return "The extinction that wiped out every non-avian " + term + " occurred " + blank + ", leaving birds as the only surviving branch of the group.";
+    }
+    if (id === "ps-182") {
+      if (label === "Cohen's survey") return "Jacob Cohen surveyed 70 psychology articles in " + blank + " and found a median " + term + " of only 0.46 for detecting a medium-sized effect.";
+      if (label === "Re-surveyed" && hint?.startsWith("date 1")) return "In " + blank + " Peter Sedlmeier and Gerd Gigerenzer published a repeat survey that put median " + term + " for medium effects at 0.44, close to Cohen’s estimate.";
+      if (label === "Re-surveyed" && hint?.startsWith("date 2")) return "An analysis of 3,801 cognitive neuroscience and psychology papers published in " + blank + " found little improvement in " + term + " because sample sizes had remained small.";
     }
     if (id === "gr-231") {
+      if (label === "Settled") return term + ", settled in " + blank + ", held two-fifths of the Peloponnese long before its first city walls were built in late Hellenistic times.";
       if (label === "Empire") return "After defeating Athens, " + term + " ruled an empire during the years " + blank + " and was known for the common meals it credited to Lycurgus.";
       if (label === "Lost freedom") return "The city of " + term + " lost its freedom to the Achaean League in " + blank + " after once controlling two-fifths of the Peloponnese.";
     }
@@ -370,6 +567,9 @@
       if (label === "Palaces fall") return "The mainland palaces of the " + term + " fell in " + blank + ", long after the first palaces had appeared on the island of Crete.";
     }
     if (id === "wh-001") {
+      if (label === "Began") return prefix
+        ? "Flaked stones found at Lomekwi in Kenya may push the beginning of " + term + " back to " + blank + ", earlier than the usual estimate based on stone tools."
+        : "The conventional start of " + term + " is " + blank + ", based on the earliest stone tools generally accepted as evidence of human activity.";
       if (label === "Ended") return "Writing brought " + term + " to an end at different times in different parts of the world, beginning in " + blank + " with Mesopotamia.";
       if (label === "English word") return "Daniel Wilson used the English word ‘prehistoric’ in " + blank + " to describe the time before written records that we now call " + term + ".";
     }
@@ -411,6 +611,94 @@
     return "";
   }
 
+  // Recognise the date as written in the explanatory text. A range must
+  // match both endpoints, and a stand-alone year must not match a range.
+  function dateFactKey(text) {
+    return text.replace(/^c\. /, "").replace(/(\d{4}) CE\b/g, "$1")
+      .replace(/\s*(?:–|—| to | and )\s*/g, "–")
+      .replace(/ million years ago$/, " Mya").replace(/ billion years ago$/, " Gya");
+  }
+
+  function dateSentences(source) {
+    const text = (source.abstract || "").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+    return text.split(/(?<!\b[A-Z]|\bSt|\bMt|\bDr|\bMr|\bc|\bca|\bGen|\bMrs|\bJr)\. +(?=[“‘A-Z\d])/)
+      .map(s => s.replace(/\s*\([^()]*\)/g, "").trim().replace(/\.$/, ""));
+  }
+
+  // The actual dated sentence usually has better clues than the short row
+  // label. Never transfer an action to the subject just because it is on
+  // that card: another person or place can be the focus of the dated fact.
+  function datePassage(source, row, sentences, title, blank, dateTerm, plain, fits) {
+    const target = dateFactKey(row.answer);
+    if (row.hint || worldDateRows(source).some(r => r !== row && dateFactKey(r.answer) === target)) return "";
+    const number = target.match(/\d+/)[0];
+    const range = /[–—]| to /.test(row.answer);
+    // Within a narrative the year is sometimes supplied only once. Use
+    // the day and month only if they identify one date on the whole card.
+    const dayMonth = target.match(/^\d{1,2} [A-Z][a-z]+ (?=\d+(?: BCE| CE)?$)/)?.[0].trim();
+    const short = dayMonth && !worldDateRows(source).some(r => r !== row && r.answer.includes(dayMonth))
+      ? new RegExp("\\b" + dayMonth + "\\b") : null;
+    for (const sentence of sentences) {
+      if (!sentence.includes(number)) continue;
+      const s = sentence.replace(/(\d) until (?=\d)/g, "$1 to ");
+      const matches = [...s.matchAll(WORLD_DATE_RX)];
+      const m = matches.find(m => dateFactKey(m[0]) === target) || (!matches.length && short && s.match(short));
+      if (!m) continue;
+      let left = s.slice(0, m.index).replace(/\b(?:about|around|roughly|approximately) $/i, "");
+      if (range) left = left.replace(/\b(from|between) $/i, word => word[0] === word[0].toUpperCase() ? "During " : "during ")
+        .replace(/\b(to|in|of|for) during $/, "$1 ");
+      const right = s.slice(m.index + m[0].length);
+      // A caption can qualify the date rather than state it outright.
+      const relation = row.before.trim().match(/^(by|after|before|until|since|from)\b/i);
+      if (relation && !left.toLowerCase().endsWith(relation[0].toLowerCase() + " ")) continue;
+      const starts = [left], ends = [right];
+      const intro = left.match(/^[^,]+, (the |a |an |he |she |it |they |in |on |[A-Z])/);
+      if (intro) starts.push(left.slice(left.indexOf(", ") + 2).replace(/^./, c => c.toUpperCase()));
+      for (const cut of left.matchAll(/(?:, (?:and|but|while) |[;:] )(?=[A-Z]|in |on |the |he |she |it |they )/g)) {
+        starts.push(left.slice(cut.index + cut[0].length).replace(/^./, c => c.toUpperCase()));
+      }
+      for (const cut of right.matchAll(/, (?:and|but|though|while|where|when|who|which|with|after|before|the|a|an) |[;:] /g)) {
+        const part = right.slice(0, cut.index);
+        if (!part.includes(",")) ends.push(part);
+      }
+      for (const start of starts) for (const end of ends) {
+        if (!start || /^(That|Thus|So|Yet|But|And|By then|Meanwhile)\b/.test(start) ||
+            /[.!?](?:\s|$)|[;:]|\b(?:this|that) (?:year|time)\b/.test(start + end)) continue;
+        let body = start + "_____" + end;
+        if (!end.trim()) {
+          // Move a final time phrase to the front, keeping the complete clause.
+          const move = start.match(/^(.+?)[,]? (in|on|by|from|until|after|before|during) $/);
+          if (!move || /^(?:On|In|At|From|When|After|Before|During|Under|While|By|As)\b/.test(start) || /,|\b(?:but|when|while|until|before|after|though)\b/.test(move[1])) continue;
+          const clause = move[1].replace(/^(The|A|An|He|She|It|They|His|Her|Its|Their)\b/, w => w.toLowerCase());
+          body = move[2][0].toUpperCase() + move[2].slice(1) + " _____, " + clause;
+        }
+        // An independent time adjunct elsewhere in the sentence can go.
+        // Leave dates that are part of a name, comparison or range alone.
+        body = body.replace(/ (?:in|on) (?:about |around )?(?:\d{4}|\d+ (?:BCE|CE))(?=,| and | but |$)/g, "");
+        if (body.search(WORLD_DATE_RX) >= 0 || /[“”]/.test(body) || /\b(and|or|from|between|of)\s*_____\s*(?:and|or|to) \d/i.test(body)) continue;
+        if (/^(?:He|She|His|Her)\b/.test(body) && !source.tags?.some(t => t === "person" || t === "ruler") &&
+            !/^(?:Birth|Death|Born|Died|Reigned|Ruled)$/.test(row.label)) continue;
+        // Put the name in the sentence when possible. Otherwise show it as
+        // the topic, so "he", "she" or "it" still has an explicit antecedent.
+        const pos = body.toLowerCase().replace(/’/g, "'").indexOf(title.toLowerCase().replace(/’/g, "'"));
+        let q;
+        if (pos >= 0 && !/\p{L}/u.test(body[pos - 1] || "") && !/\p{L}/u.test(body[pos + title.length] || "")) {
+          q = plain(body.slice(0, pos)) + dateTerm(body.slice(pos, pos + title.length)) + plain(body.slice(pos + title.length));
+        } else {
+          q = dateTerm(title) + " — " + plain(body);
+        }
+        q = q.replace("_____", blank) + ".";
+        if (fits(q)) return q;
+        // A short statement can use the name of the event as a cue.
+        if (!row.inKey && !/^(?:Date|Dates|Period|Era|Year|From|Until|By)$/.test(row.label) && !body.toLowerCase().includes(row.label.toLowerCase())) {
+          const labelled = plain(historyDateText(row.label)) + " — " + q;
+          if (fits(labelled) && !q.includes(" — ")) return labelled;
+        }
+      }
+    }
+    return "";
+  }
+
   function historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway }) {
     const { label, answer, before, after, hint } = row;
     const clean = s => historyDateText(s.replace(/\s*\([^()]*\)/g, "")).trim();
@@ -424,15 +712,28 @@
     const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
     const ancient = /(?:ago|Mya|Gya|BP)$/.test(answer);
     const era = /centur|millennium|^\d{4}s\b/.test(answer);
-    const prep = ancient ? "" : era ? "in the " : span ? "during the period " : day ? "on " : "in ";
+    const prep = ancient ? "" : era ? "in the " : span ? "during " : day ? "on " : "in ";
     const prefix = before.trim().toLowerCase();
     const when = (/^(?:by|after|before|from|since|until)(?: the)?$/.test(prefix) ? prefix + " " :
       /^(?:perhaps|probably|possibly)$/.test(prefix) ? prefix + " " + prep :
       /^(?:about|around|at least)$/.test(prefix) ? (ancient ? "" : "in ") + prefix + " " : prep) + blank;
-    const fits = q => !givesAway(q) && worldDateFits(q) && !/[()[\]]/.test(q);
+    const continuation = plain(clean(row.continuation || ""));
+    const place = continuation && /^(?:Birth|Death|Born|Died|Found)$/.test(label) &&
+      /^(?:[A-Z]|at |in |near |on |outside )/.test(continuation) ?
+      (/^[A-Z]/.test(continuation) ? "in " : "") + continuation : "";
+    const fits = q => {
+      if (!q || givesAway(q) || !worldDateFits(q) || /[()[\]]/.test(q)) return false;
+      const text = q.replace(/<[^>]+>/g, "").replace("_____", "").trim();
+      return !/^(?:It|He|She|They|There|Its|His|Her|Their|Such|Here|This|These|Those)\b/.test(text) &&
+        !/[.!?]\s/.test(text) && !q.endsWith(blank + ".");
+    };
 
     const clue = historyDateClue(source.id, row, term, blank, plain);
     if (clue && fits(clue)) return clue;
+    const context = (lead + title + rest).replace(/<[^>]*>/g, "").replace(/\s*\([^()]*\)/g, "").replace(/\.$/, "");
+    const sentences = dateSentences(source);
+    const passage = datePassage(source, row, [...sentences, context], title, blank, dateTerm, plain, fits);
+    if (passage) return passage;
 
     // Only attach a modifier with a known grammatical relationship to the
     // subject. An office, a lifetime and the date of a treaty differ here.
@@ -460,6 +761,7 @@
         modifier = label.toLowerCase();
         if (/^, (?:as|at|by|in|under) [^,;]+$/.test(after)) notes.push(modifier + " " + when + plain(after.slice(1)));
       }
+      if (place && (predicate || modifier)) notes.push((predicate ? relative + predicate : modifier) + " " + place + " " + when);
       if (predicate) notes.push(relative + predicate + " " + when);
       if (modifier) notes.push(modifier + " " + when);
     }
@@ -503,160 +805,142 @@
       }
     }
 
-    // With no room for a modifier, give the fact its own clause. Use a
-    // calendar unit that fits the answer, including dates in deep time.
-    const unit = span ? "period" : day ? "day" : /^\d{3,4}(?: BCE| CE)?$/.test(answer) ? "year" : "date";
-    const context = (person ? "the life of " : "the history of ") + subject;
-    if ((predicate || modifier) && !prefix && !era && !ancient) {
-      const topic = plain(clean(CARD_TO_NODE[source.id].title));
-      const plural = /^ (?:are|were|have)\b/.test(rest);
-      const event = predicate || (plural ? "were " : "was ") + modifier;
-      const link = span ? "during" : day ? "on" : unit === "year" ? "in" : "at";
-      const date = blank + " as the " + unit + " " + link + " which " + subject + " " + event + ".";
-      const q = "A chronology of “" + topic + "” would mark " + date;
-      if (fits(q)) return q;
-      const longer = "If you were arranging the events of “" + topic + "” in order, you would mark " + date;
-      if (fits(longer)) return longer;
-    }
-
-    // A row can date a related event or statistic. Use its own subject
-    // instead of attributing the action to the person or place on the card.
-    const info = s => plain(clean(s).replace(/^[,;: ]+|[,;: ]+$/g, "").trim());
-    const event = plain(historyDateText(label).replace(WORLD_DATE_RX, "").replace(/[, ]+$/, ""));
-    const detail = info(after);
-    const lower = s => s[0].toLowerCase() + s.slice(1);
-    const location = /^(?:at|in|on|under|by|near|with|for|from) .+/.test(detail) ? " " + detail : "";
-    const count = before.match(/^(.+?) (in|by|on) $/);
-    if (count && /^(?:Population|Strength|Membership|Total|Deaths|Peak|Exports|Sales|Output)$/.test(label)) {
-      const q = "The figure of " + info(count[1]) + " recorded " + count[2] + " " + blank + " gives the " + lower(event) + " at that point in " + context + ".";
-      if (fits(q)) return q;
-    }
-
-    if (!row.inKey && !prefix && !hint) {
-      const words = event.split(" "), last = words[words.length - 1].toLowerCase();
-      const noun = phrase => {
-        if (/['’]s |^The /.test(phrase)) return phrase;
-        const common = !phrase.includes(" ") || /^(First|Second|Third|Last|New|Main|Early|Late|Earliest|Oldest|Royal|Final|Famous|Largest|Later|Court|Peace) /.test(phrase);
-        return "the " + (common ? lower(phrase) : phrase);
-      };
-      const actor = words.slice(0, -1).join(" ");
-      if (actor && HISTORY_NOUNS.has(words[words.length - 2].toLowerCase()) &&
-          (HISTORY_PASSIVE.has(last) || /^(began|ended|fell|opened|closed)$/.test(last))) {
-        const action = /^(began|ended|fell)$/.test(last) ? last : (actor === "Palaces" ? "were " : "was ") + last;
-        const q = "In a chronological account of " + context + ", " + blank + " marks the " + unit + " when " + noun(actor) + " " + action + location + ".";
-        if (fits(q)) return q;
-      }
-      if (HISTORY_NOUNS.has(last) && !/^(?:In|On|By|Under|At|From|After|Before|To|As|For|Named|Made|Took|Left|Won|Led|Lost|First in) /.test(event)) {
-        const q = "To read about " + noun(event) + location + ", you would turn to the entry for " + blank + " in a chronological account of " + context + ".";
-        if (fits(q)) return q;
-      }
-    }
-
-    // Some captions are just names or shorthand. Keep the date in a
-    // complete sentence outside the caption. Preserve calendar and
-    // sequence clues so two entries with the same name stay distinct.
+    // If the date is stated as a short fact, ask about it first and put
+    // the supporting clue on the next line. A fragment such as "Monks left"
+    // can refer to someone other than the subject of the original question.
+    const info = s => plain(historyDateText(s).replace(/^[,;: ]+|[,;: ]+$/g, "").trim());
+    const cap = s => s.replace(/^./, c => c.toUpperCase());
+    const event = info(label.replace(WORLD_DATE_RX, "").trim());
     const sequence = hint?.match(/^date (\d+) of/);
-    const ordinal = sequence ? ["first", "second", "third", "fourth"][Number(sequence[1]) - 1] + " " : "";
-    const time = hint?.startsWith("in ") ? "the date " + blank + " expressed " + hint : blank;
-    const link = /\b(?:in|on|since|of|at|from|by|until|to|before|after)(?: about)?(?: the)?$/i;
-    const trimLink = s => s.replace(link, "").replace(/[, ]+$/, "");
-    const key = trimLink(event);
-    const qualifier = trimLink(info(before)).replace(/^or\b/i, "alternative date").replace(/\babout the$/i, "approximate date");
-    const extra = row.inKey ? info(row.text) : [qualifier, detail].filter(Boolean).join(", ");
-    const heading = "“" + [key, extra].filter(Boolean).join(" — ") + "”";
-    const relation = (before || label).trim().match(/\b(by|from|until|after|before|since)(?: the)?$/i)?.[1]?.toLowerCase();
-    const dated = ({ by: "up to", from: "starting", until: "ending", after: "after", before: "before", since: "from" })[relation];
-    const point = dated ? "the period " + dated + " " + time : era && !hint ? "the " + time : time;
-    if (!hint && !dated) {
-      if (span) {
-        const q = "In a " + (person ? "biography" : "history") + " of " + subject + " arranged in chronological order, the section covering " + time + " would carry the title " + heading + ".";
-        if (fits(q)) return q;
-      } else if (day || unit === "year") {
-        const q = "A " + (day ? "day-by-day" : "year-by-year") + " account of " + context + " would describe the events of " + time + " under the heading " + heading + ".";
+    const ordinal = sequence ? ["First", "Second", "Third", "Fourth"][Number(sequence[1]) - 1] + " " : "";
+    const qualifier = hint?.startsWith("in ") ? ", " + hint : "";
+    const detail = info(after).replace(/^age /, "aged ");
+    const suffix = detail ? (/^(?:at|in|with|for|by|on|near|under|to|from|as|when) /.test(detail) ? " " : ", ") + detail : "";
+    const named = (article ? "The " : "") + term;
+    const time = /\b(?:by|after|before|until|from|in|on|since|of|to|planned for)$/i.test(event) ? blank : when;
+    let focus;
+    if (row.inKey) {
+      focus = plain(before) + blank + plain(after) + " — " + info(clean(row.text));
+    } else if (prefix === "or" || prefix === "or perhaps") {
+      focus = event + " — another estimate is " + blank + suffix;
+    } else if (prefix === "to") {
+      focus = event + " until " + blank + suffix;
+    } else if (!prefix && /^(Date|Dated|Dates|Period|Era|Span)$/.test(label) && !hint) {
+      focus = "Dated to " + blank + suffix;
+    } else if (prefix && !/^(?:by|after|before|from|since|until|perhaps|probably|possibly|about|around|at least)(?: the)?$/.test(prefix)) {
+      focus = event + " — " + plain(historyDateText(before.replace(/\s*\([^()]*\)/g, ""))) + blank + plain(historyDateText(after.replace(/\s*\([^()]*\)/g, "")));
+    } else {
+      const phrase = ordinal ? ordinal + event.replace(/^(Built|Date|Regent|Written|President|Census|Mayor|Bell|Later|New|Oldest|Active)\b/, w => w.toLowerCase()) : event;
+      focus = phrase + " " + time + suffix + qualifier;
+    }
+    const stems = [];
+    if (predicate || modifier) {
+      const verb = predicate || (/^ (?:are|were|have)\b/.test(rest) ? "were " : "was ") + modifier;
+      if (place) stems.push(named + " " + verb + " " + place + " " + when + suffix);
+      stems.push(named + " " + verb + " " + when + suffix);
+    }
+    if (!prefix && !hint && !row.inKey) {
+      // Preserve the actor named by a label. A meeting takes place, a
+      // treaty is signed, a book is published, a city can fall.
+      const phrase = event.replace(/^(First|Second|Third|Last|New|Main|Early|Late|Earliest|Oldest|Royal|Final|Largest|Later|Court|Peace)\b/, w => w.toLowerCase());
+      const noun = part => /^The |['’]s /.test(part) ? part : "The " + (part.includes(" ") ? part : part.toLowerCase());
+      const parts = phrase.split(" "), last = parts.pop();
+      const tail = " " + when + suffix;
+      if (parts.length && HISTORY_NOUNS.has(parts[parts.length - 1].toLowerCase()) && HISTORY_PASSIVE.has(last)) {
+        stems.push(noun(parts.join(" ")) + " was " + last + tail);
+      } else if (/\b(?:assault|attack|battle|census|conference|congress|coup|debate|election|expedition|march|meeting|operation|raid|referendum|revolt|screening|summit|survey|trial|vote|voyage)$/i.test(phrase) &&
+                 !/^(?:In|At|On|By|From|After|Under|As|Led|First in|Took|Won|Lost|Held|Called) /.test(event)) {
+        stems.push(noun(phrase) + " took place" + tail);
+      } else if (/^(?:Formed|Held|Finished|Emigrated|Married|Moved|Returned|Resigned|Arrived|Departed|Retired|Took office|Took power|Took throne|Became king|Became emperor|Reached Japan|Left office)$/.test(event) && person) {
+        stems.push(named + " " + event.toLowerCase().replace("took throne", "took the throne") + tail);
+      } else if (/^(President|Regent|Consul|Prime minister|Emperor|King|Minister|Governor|General|Duke|Chancellor)$/.test(event) && person) {
+        stems.push(named + " served as " + event.toLowerCase() + tail);
+      } else if (/^(Publication|Founding|Construction|Discovery|Creation|Adoption|Coronation|Inauguration)$/.test(event)) {
+        stems.push("The " + event.toLowerCase() + " of " + subject + " took place" + tail);
+      } else if (parts.length && /^(falls|begins|ends|dies|opens|leaves|returns)$/.test(last)) {
+        const verb = { falls:"fell", begins:"began", ends:"ended", dies:"died", opens:"opened", leaves:"left", returns:"returned" }[last];
+        const actor = parts.join(" ");
+        stems.push((HISTORY_NOUNS.has(actor.toLowerCase()) ? noun(actor) : actor) + " " + verb + tail);
+      }
+    }
+    if (continuation && !place && !row.inKey) stems.unshift(focus + " — " + continuation);
+    stems.push(focus);
+    if (clean(after) !== after.trim() && suffix) stems.push(focus.replace(suffix, (clean(after) ? ", " + info(clean(after)) : "")));
+
+    // Rank non-date clues by the event's own names, places and figures.
+    // The undated subject clue is also available on a cold/offline card.
+    const words = s => s.toLowerCase().match(/[\p{L}\d]{3,}/gu) || [];
+    const cues = words(label + " " + before + " " + after + " " + continuation).filter(w => !/^(?:about|after|from|with|date|first|last|before|until|year|years|the|and|age|for|its|then|his|her|was|were|this)$/.test(w));
+    const facts = [];
+    const add = (text, weight) => {
+      if (!text || text.replace(title, "").search(WORLD_DATE_RX) >= 0 || !/^[A-ZÀ-Þ]/.test(text) || /[;:]|\b(?:that|same) year\b/.test(text)) return;
+      const tokens = new Set(words(text));
+      const score = weight + 6 * cues.filter(w => tokens.has(w)).length;
+      const pos = text.toLowerCase().indexOf(title.toLowerCase());
+      if (pos >= 0 && !/\p{L}/u.test(text[pos - 1] || "") && !/\p{L}/u.test(text[pos + title.length] || "")) {
+        const name = dateTerm(text.slice(pos, pos + title.length));
+        facts.push({ score: score + 1, text: plain(text.slice(0, pos)) + name + plain(text.slice(pos + title.length)), named: true });
+      } else {
+        facts.push({ score, text: plain(text) });
+      }
+    };
+    const collect = (s, weight) => {
+      add(s, weight);
+      for (const cut of s.matchAll(/, (?:and|but|though|while|where|when|who|which|with|after|before|as|a|an|the) | and (?=\w+ed |was |is |had |has |made |took |gave |won )/g)) {
+        const part = s.slice(0, cut.index);
+        if (part.endsWith(title) || /[‘“]/.test(part) || (!part.includes(",") && /^\w+(?:ed|ing)\b/.test(part))) continue;
+        if (!/\b(?:is|are|was|were|had|has|have|became|made|led|won|ruled|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b/.test(part.slice(part.lastIndexOf(", ") + 1))) continue;
+        add(part, weight - 2);
+      }
+    };
+    collect(context, 4);
+    if (/,(?: (?:the|a|an))? $/i.test(lead) && /^ (?!of |in |on |and |or |at |to |with |who |which |that )[a-z]/.test(rest)) {
+      collect(cap(lead.slice(lead.lastIndexOf(", ") + 2) + title + rest.replace(/<[^>]*>/g, "").replace(/\.$/, "")), 3);
+    }
+    sentences.forEach((s, i) => collect(s, i === 0 ? 3 : 0));
+    facts.sort((a, b) => b.score - a.score);
+    for (const fact of facts) {
+      for (const stem of stems) {
+        if (stem.includes(term) && fact.named) continue;
+        const prompt = fact.named || stem.includes(term) ? stem : term + " — " + stem;
+        const q = prompt + ' <span class="date-detail">' + fact.text + ".</span>";
         if (fits(q)) return q;
       }
     }
-    const q = "In a detailed account of " + context + " arranged by date, you would find the " + ordinal + "entry for " + point + " under the heading " + heading + ".";
-    if (fits(q)) return q;
-    return "In a chronology of " + subject + ", the " + ordinal + "entry for " + point + " would be headed " + heading + ".";
+    // Without a cached background, keep the full subject clue even if it
+    // runs long. Omit a time phrase that would disclose the missing year.
+    const timePhrase = new RegExp("(?:^| )(?:[Ii]n|[Ff]rom|on|of|by|between|during|until|after|before) (?:the )?(?:Easter Sunday )?" + WORLD_DATE_RX.source + "| \\d{1,3},\\d{3} years ago", "g");
+    const offline = s => plain(s.replace(/<[^>]*>/g, "").replace(/\s*\([^()]*\)/g, "")
+      .replace(timePhrase, phrase => givesAway(phrase) ? "" : phrase)
+      .replace(/^ (\p{L})/u, (m, c) => s.startsWith(" ") ? m : c.toUpperCase()));
+    const full = offline(lead) + term + offline(rest);
+    if (givesAway(full)) return term + " — " + focus + (continuation ? " — " + continuation : "");
+    if (/^(?:He|His|Her|Its|Their)\b/.test(focus)) focus = term + " — " + focus;
+    return focus + ' <span class="date-detail">' + full + "</span>";
   }
 
   function worldDateQuestion(source, row) {
-    const { label, before, after, answer } = row;
+    const { answer } = row;
     // Keep a year out of the question even when it is part of the title,
     // a range in the deck name or just one component of the requested date.
-    const years = answer.match(/\b(?:1\d{3}|20\d{2}|\d+ (?:BCE|CE))\b/g) || [];
-    const givesAway = text => text.includes(answer) || years.some(year => text.includes(year));
-    const undated = text => givesAway(text) ? text.replace(WORLD_DATE_RX, "")
+    const dates = (answer.match(/\b(?:\d{1,2} [A-Z][a-z]+|1\d{3}|20\d{2}|\d+ (?:BCE|CE)|\d{1,3}(?:,\d{3})+|\d+\.\d+)\b/g) || [])
+      .map(year => new RegExp("\\b" + year.replace(".", "\\.") + "\\b"));
+    const givesAway = text => text.includes(answer) || text.includes(historyDateText(answer)) || dates.some(date => date.test(text));
+    const undated = text => givesAway(text) ? text.replace(/\b\d{4}–\d{2}\b/g, "").replace(WORLD_DATE_RX, "")
       .replace(/\(\s*\)/g, "").trim().replace(/(?:,| of)$/, "").trim() : text;
     // Initials and shortened labels on a data line are not sentence stops.
     const expand = text => text.replace(/&KN\{([^}]+)\}/g, "$1")
       .replace(/\bv\./g, "versus").replace(/\bCo\./g, "Company").replace(/\bSt\./g, "Saint")
       .replace(/\b([A-Z]|No|Sec|dept|pres|trad|trans|d)\.(?= |$)/g, "$1");
-    const name = expand(undated(source.answer)).replace(/^(.+\?)$/, "“$1”");
+    // The usual name of this plot gives away the day and month.
+    const name = source.id === "ww2-363" ? "plot against Hitler" : expand(undated(source.answer)).replace(/^(.+\?)$/, "“$1”");
     const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
-    const term = dateTerm(name);
     const blank = '<span class="blank">_____</span>';
     const plain = s => esc(expand(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
       .replace(/\bU\.S\./g, "US").replace(/\bS\. (?=America|Levant)/g, "South ")
       .replace(/\bGen\. /g, "General ").replace(/\bc\. /g, "about ")
       .replace(/\br\. /g, "reigned ")));
-    if (sectionOf(datePracticeCollection(source.id).id) === "History") {
-      return historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway });
-    }
-    const gap = plain(before) + blank + plain(after);
-    const key = row.inKey ? gap : plain(undated(label)) + (row.hint ? " (" + row.hint + ")" : "");
-    const value = row.inKey ? plain(row.text) : gap;
-    const cue = '<span class="date-cue"><strong>' + key + '</strong> ' + value + '</span>';
-    // Reuse the subject's historical clue, inserting the date where the
-    // subject used to be blank. A complete main clause can stand on its own
-    // when the introductory phrase would take the clue over the limit.
-    const [lead, rest = ""] = (source.question || "").split(/<span class="blank">_+<\/span>/);
-    const heads = [lead + term];
-    const main = lead.match(/, ((?:(?:the|an?|each|every) [^,]*)?)$/);
-    // Keep an introductory phrase if the remainder refers back to it.
-    if (main && rest && !/\b(?:such later|his life)\b/.test(rest)) {
-      const prefix = main[1];
-      if (prefix) heads.unshift(prefix[0].toUpperCase() + prefix.slice(1) + term);
-      else heads.unshift(dateTerm(name[0].toUpperCase() + name.slice(1)));
-    }
-    const notes = [];
-    const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
-    if (!before && !row.inKey && !row.hint && /^ [a-z]/.test(rest)) {
-      const when = (day ? "on " : /ago$/.test(answer) ? "" : "in ") + blank;
-      if (label === "Birth" && !after) notes.push(", born " + when + ",");
-      if (label === "Death") notes.push(", who died " + when + ",");
-      if (label === "Accession" && !after) notes.push(", who came to the throne " + when + ",");
-      if (/^(Start|End|Began|Ended)$/.test(label) && !after && /\b(Wars?|Rebellion|Revolution|Battle|Empire|Crisis|protests|dynasty|period)\b/.test(name)) {
-        notes.push(", which " + (/^(Start|Began)$/.test(label) ? "began " : "ended ") + when + ",");
-      }
-      if (/^(Sealed|Annulled|Confirmed|Signed|Founded|Built|Published)$/.test(label) && (!after || /^,? (at|by|under) [^,]+$/.test(after))) {
-        notes.push(", " + label.toLowerCase() + " " + when + plain(after.replace(/^,/, "")) + ",");
-      }
-    }
-    if (label === "Date" && !before && !after && !row.hint) {
-      if (day && !answer.includes("–") && !rest.startsWith(" on ")) notes.push(" on " + blank);
-      else if (/Battle|Siege/.test(name) && /^ [a-z]/.test(rest) && !answer.includes("–")) notes.push(", fought in " + blank + ",");
-    }
-    notes.push(" [" + cue + "]");
-    for (const note of notes) {
-      for (const head of heads) {
-        const q = head + note + rest;
-        // The house checker reads an initial “It” before an accented letter as a pronoun.
-        if (rest && worldDateFits(q) && !givesAway(q) && !/^<span class="date-term">It\b/.test(head)) return q;
-      }
-    }
-    // When the original sentence will not fit, use the actual collection and
-    // deck. A deck can itself be named for the date being tested.
-    const collection = esc(datePracticeCollection(source.id).title);
-    const topic = CARD_TO_NODE[source.id].title;
-    const subject = (/\bthe $/i.test(lead) ? "the " : "") + term;
-    const prompt = "which date completes the entry “" + cue + "” on the timeline for " + subject + "?";
-    const chapter = "In the " + collection + " deck on “" + esc(topic) + "”, " + prompt;
-    if (!givesAway(chapter) && worldDateFits(chapter)) return chapter;
-    const general = "In the " + collection + " collection, " + prompt;
-    if (worldDateFits(general)) return general;
-    return "In the " + collection + " collection, which date belongs in the blank in this entry on the timeline for " + subject + " — “" + cue + "”?";
+    return historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway });
   }
 
   // The setting belongs to the source deck, including in a pooled review or
@@ -46719,6 +47003,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          that tops up the queue after Suspend, the "Study N now" learning pile — and a community card
          that was never warmed is a stub with no fields, so it painted blank under a working grade bar.
          Checked here, at the one place every card passes, rather than at each place that adds one. */
+      // A data question can draw its clue from the same background as its
+      // answer. Wait on a cold first draw so the prompt never changes mid-recall.
+      if (worldDateSource(id) !== id && !cardExtraLoaded(id)) {
+        root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
+        withCardExtra(id, () => { if (root.isConnected && current?.name === "study" && queue[0] === id) renderCard(); });
+        return;
+      }
       if (!uWarmed(queue)) {
         root.innerHTML = '<div class="page-head"><span class="eyebrow">' + t("Study") + '</span><h1>' + esc(sess.where || "") + "</h1></div>" +
           '<div class="data-loading">' + t("Loading these cards…") + "</div>";
