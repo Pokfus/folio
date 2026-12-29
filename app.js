@@ -51481,7 +51481,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "Old Chinese": { "Classical Chinese": "Written language of the ancient classics" },
       "Modern spoken groups": ["Mandarin", "Wu", "Yue", "Min", "Hakka"]
     }},
-    { subjects: ["Koreanic"], root: "Koreanic", branches: {
+    { subjects: ["Koreanic", "Korean language", "Korean dialects"], root: "Koreanic", branches: {
       Korean: { "Historical stages": ["Old Korean", "Middle Korean"], "Regional varieties": ["Seoul", "Gyeongsang", "Hamgyong"] },
       Jeju: null
     }},
@@ -51706,13 +51706,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   });
   languageGlosses("Classical_Chinese", ["Classical Chinese"]);
   languageGlosses("Koreanic_languages", ["Koreanic"], {
-    Korean: "Koreanic language of the Korean Peninsula, now written chiefly in the Hangul alphabet.",
+    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
+  });
+  languageGlosses("Korean_language", ["Korean"], {
     "Old Korean": "Early stage of Korean known in part from poems and inscriptions of the kingdom of Silla.",
     "Middle Korean": "Historical stage of Korean documented in detail after the introduction of Hangul in the 15th century.",
+  });
+  languageGlosses("Korean_dialects", ["Korean dialects"], {
     Seoul: "Central Korean dialect of the capital, the basis of the South Korean standard.",
     Gyeongsang: "Group of Korean dialects of the south-east of the peninsula, including the speech of Busan.",
     Hamgyong: "Group of Korean dialects of the north-east of the peninsula.",
-    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
   });
   languageGlosses("Japanese_language", ["Japanese"], {
     Japonic: "Language family comprising Japanese and the Ryukyuan languages of the island chain between Kyushu and Taiwan.",
