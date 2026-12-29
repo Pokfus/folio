@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11066 | the title is the article |
-| `redirect-variant` | 578 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11108 | the title is the article |
+| `redirect-variant` | 579 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1009 | redirected to a differently named article — listed below, a glance each |
-| `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 238 | only a redirect into a section exists: no dedicated page, no link |
+| `search-match` | 12 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1026 | redirected to a differently named article — listed below, a glance each |
+| `list-page` | 6 | only a list / timeline / index page matched: no dedicated article, no link |
+| `section-redirect` | 240 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
-| `none` | 1434 | nothing matched; no link |
+| `none` | 1470 | nothing matched; no link |
 
-**12786 of 14582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12847 of 14682 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1009)
+## Redirected to a differently named article — check each (1026)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -613,6 +613,23 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-763` **Chinese intervention in the Korean War** → [China in the Korean War](https://en.wikipedia.org/wiki/China_in_the_Korean_War) (from `Chinese intervention in the Korean War`)
 - `ko-765` **Battle of the Chosin Reservoir** → [Battle of Chosin Reservoir](https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir) (from `Battle of the Chosin Reservoir`)
 - `ko-783` **NSC-68** → [NSC 68](https://en.wikipedia.org/wiki/NSC_68) (from `NSC-68`)
+- `ko-802` **Kim dynasty** → [Kim family (North Korea)](https://en.wikipedia.org/wiki/Kim_family_(North_Korea)) (from `Kim dynasty (North Korea)`)
+- `ko-803` **Kim Jong-il** → [Kim Jong Il](https://en.wikipedia.org/wiki/Kim_Jong_Il) (from `Kim Jong-il`)
+- `ko-804` **Arduous March** → [1990s North Korean famine](https://en.wikipedia.org/wiki/1990s_North_Korean_famine) (from `Arduous March`)
+- `ko-807` **Kim Jong-un** → [Kim Jong Un](https://en.wikipedia.org/wiki/Kim_Jong_Un) (from `Kim Jong-un`)
+- `ko-809` **North Korean nuclear programme** → [North Korea and weapons of mass destruction](https://en.wikipedia.org/wiki/North_Korea_and_weapons_of_mass_destruction) (from `North Korean nuclear program`)
+- `ko-821` **Republic of Korea** → [South Korea](https://en.wikipedia.org/wiki/South_Korea) (from `Republic of Korea`)
+- `ko-822` **First Republic of South Korea** → [First Republic of Korea](https://en.wikipedia.org/wiki/First_Republic_of_Korea) (from `First Republic of South Korea`)
+- `ko-825` **Second Republic of South Korea** → [Second Republic of Korea](https://en.wikipedia.org/wiki/Second_Republic_of_Korea) (from `Second Republic of South Korea`)
+- `ko-832` **Treaty on Basic Relations between Japan and South Korea** → [Treaty on Basic Relations Between Japan and the Republic of Korea](https://en.wikipedia.org/wiki/Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea) (from `Treaty on Basic Relations between Japan and South Korea`)
+- `ko-836` **assassination of Park Chung-hee** → [Assassination of Park Chung Hee](https://en.wikipedia.org/wiki/Assassination_of_Park_Chung_Hee) (from `Assassination of Park Chung-hee`)
+- `ko-839` **Gwangju massacre** → [Gwangju Uprising](https://en.wikipedia.org/wiki/Gwangju_Uprising) (from `Gwangju massacre`)
+- `ko-843` **Seoul Olympics** → [1988 Summer Olympics](https://en.wikipedia.org/wiki/1988_Summer_Olympics) (from `Seoul Olympics`)
+- `ko-851` **South Korean economy** → [Economy of South Korea](https://en.wikipedia.org/wiki/Economy_of_South_Korea) (from `South Korean economy`)
+- `ko-858` **inter-Korean relations** → [North Korea–South Korea relations](https://en.wikipedia.org/wiki/North_Korea%E2%80%93South_Korea_relations) (from `Inter-Korean relations`)
+- `ko-859` **Korean axe murder incident** → [Panmunjom axe murder incident](https://en.wikipedia.org/wiki/Panmunjom_axe_murder_incident) (from `Korean axe murder incident`)
+- `ko-864` **Kaesong Industrial Complex** → [Kaesong Industrial Region](https://en.wikipedia.org/wiki/Kaesong_Industrial_Region) (from `Kaesong Industrial Complex`)
+- `ko-882` **Altaic hypothesis** → [Altaic languages](https://en.wikipedia.org/wiki/Altaic_languages) (from `Altaic hypothesis`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1171,7 +1188,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (11)
+## Matched by search — check each (12)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1181,6 +1198,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ko-071` **Han commanderies** → [Four Commanderies of Han](https://en.wikipedia.org/wiki/Four_Commanderies_of_Han)
 - `ko-352` **Goryeo Buddhist painting** → [Goryeo Buddhist paintings](https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings)
 - `ko-716` **modern Korean literature** → [Korean literature](https://en.wikipedia.org/wiki/Korean_literature)
+- `ko-829` **South Korea’s five-year plans** → [Five-Year Plans of South Korea](https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
@@ -1309,17 +1327,18 @@ Pick the right article by hand, or leave the card without a link.
 - `ww2-333` **Grand Alliance** — `Grand Alliance` is a disambiguation page; its links: `Grand Alliance (World War II)`, `Grand Alliance (1815)`, `Grand Alliance (Bangladesh)`, `Grand Alliance (1971)`, `Grand Alliance (HDTV)`, `Grand Alliance (1701)`
 - `ww2-666` **requisition** — `Requisition` is a disambiguation page; its links: `Purchase requisition`
 
-## Index pages — no dedicated article (5)
+## Index pages — no dedicated article (6)
 
 The only match is a list, timeline or index page. Not a dedicated article, so no link; if a better article exists, put its title and URL in the entry and add `"manual": true`.
 
 - `cnh-041` **Neolithic China** — only an index page matched: `List of Neolithic cultures of China`
+- `ko-874` **North Korean defectors in South Korea** — only an index page matched: `List of North Korean defectors in South Korea`
 - `rm-001` **Ancient Italy** — only an index page matched: `List of ancient peoples of Italy`
 - `rm-811` **prefect of Egypt** — only an index page matched: `List of governors of Roman Egypt`
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (238)
+## Section redirects — no dedicated page (240)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1455,6 +1474,8 @@ Wikipedia treats these as part of another article. No link.
 - `ko-477` **Heumgyeonggak** — `Heumgyeonggak` only redirects into `List of landmarks in Gyeongbokgung#Ch'imjŏn`
 - `ko-653` **assassination of Itō Hirobumi** — `Assassination of Itō Hirobumi` only redirects into `An Jung-geun#Assassination of Itō Hirobumi`
 - `ko-712` **Gyeongseong** — `Gyeongseong` only redirects into `Names of Seoul#Gyeongseong`
+- `ko-834` **Yushin Constitution** — `Yushin Constitution` only redirects into `Fourth Republic of Korea#Yushin Constitution`
+- `ko-842` **Sixth Republic of South Korea** — `Sixth Republic of South Korea` only redirects into `History of South Korea#Sixth Republic (1987–present)`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1562,7 +1583,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1434)
+## No article found (1470)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2675,6 +2696,42 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-798` **Three-Year Reconstruction Plan** — search suggests `Five-Year Plans of South Korea`, `Economy of North Korea`, `Five-year plans of the Soviet Union`, `Reconstruction era`, `Supreme Council for National Reconstruction`
 - `ko-799` **economic divergence of the two Koreas** — search suggests `Koreans`, `History of South Korea`, `South Korea`, `Korean nationalism`, `North–South differences in the Korean language`
 - `ko-800` **collectivisation of agriculture in North Korea** — search suggests `Collectivization in the Soviet Union`, `Korean DMZ Conflict`, `Agriculture in Ukraine`, `Collective farming`, `History of the Workers' Party of Korea`
+- `ko-805` **North Korean famine mortality** — search suggests `1990s North Korean famine`, `Demographics of North Korea`, `Prisons in North Korea`, `Video games in North Korea`, `Human rights in North Korea`
+- `ko-813` **evidence about North Korea** — search suggests `North Korean defectors`, `North Korea and weapons of mass destruction`, `Koreans`, `North Korea–United States relations`, `North Korea`
+- `ko-814` **North Korean defector testimony** — search suggests `North Korean defectors`, `List of North Korean defectors in South Korea`, `Prisons in North Korea`, `Human rights in North Korea`, `North Korean People's Liberation Front`
+- `ko-816` **social stratification in North Korea** — search suggests `1990s North Korean famine`, `Systems of social stratification`, `Education in South Korea`, `Social mobility`, `Caste`
+- `ko-818` **North Korean revolutionary art** — search suggests `Culture of North Korea`, `Korean revolutionary opera`, `Flag of North Korea`, `Korean art`, `Propaganda in North Korea`
+- `ko-819` **North Korean historiography** — search suggests `Historiography of Korea`, `Korean nationalist historiography`, `North Korean nationalism`, `Korean War`, `Korean People's Army`
+- `ko-823` **authoritarian rule under Syngman Rhee** — search suggests `Syngman Rhee`, `Provisional Government of the Republic of Korea`, `First Republic of Korea`, `Second Republic of Korea`, `History of South Korea`
+- `ko-827` **Park Chung-hee era** — search suggests `Park Chung Hee`, `Democratic Republican Party (South Korea)`, `Fourth Republic of Korea`, `Park Chung-seop`, `Park Geun-hye`
+- `ko-835` **Yushin emergency decrees** — search suggests `Fourth Republic of Korea`, `History of South Korea`, `Kim Jae-gyu`, `Constitution of North Korea`, `Government of South Korea`
+- `ko-840` **South Korean democracy movement** — search suggests `Fifth Republic of Korea`, `Progressivism in South Korea`, `History of South Korea`, `Liberalism in South Korea`, `June Democratic Struggle`
+- `ko-844` **South Korean labour movement** — search suggests `Korean independence movement`, `Progressivism in South Korea`, `Demographics of South Korea`, `Liberalism in South Korea`, `Labor movement of South Korea`
+- `ko-845` **Kim Young-sam’s civilian government** — search suggests `Kim Young-sam`, `2024 South Korean martial law crisis`, `Kim Jae-gyu`, `Kim Dae-jung`, `Korean Demilitarized Zone`
+- `ko-846` **South Korean financial crisis of 1997** — search suggests `1997 Asian financial crisis`, `Economy of South Korea`, `2024 South Korean martial law crisis`, `Korea Development Bank`, `History of South Korea`
+- `ko-849` **party alternation in South Korea** — search suggests `History of South Korea`, `Democratic Party (South Korea, 1995)`, `Names of Korea`, `People Power Party`, `Politics of North Korea`
+- `ko-852` **labour market dualism in South Korea** — search suggests `Economy of South Korea`, `Politics of South Korea`, `Active labor market policy in South Korea`, `Women in South Korea`, `Youth unemployment in South Korea`
+- `ko-853` **South Korea’s fertility decline** — search suggests `Demographics of South Korea`, `Sexuality in South Korea`, `Aging of South Korea`, `Population decline`, `Koreans`
+- `ko-854` **South Korea as a middle power** — search suggests `Economy of South Korea`, `Demographics of South Korea`, `2026 in South Korea`, `Education in South Korea`, `Korean Wave`
+- `ko-855` **South Korean civil society** — search suggests `Economy of South Korea`, `South Korea`, `Sexuality in South Korea`, `Religion in South Korea`, `Politics of South Korea`
+- `ko-857` **rival claims to represent Korea** — search suggests `South Korea`, `Korea under Japanese rule`, `South Korea national football team`, `Workers' Party of Korea`, `North Korea`
+- `ko-863` **inter-Korean summits of 2007 and 2018** — search suggests `Inter-Korean summits`, `September 2018 inter-Korean summit`, `April 2018 inter-Korean summit`, `2018 North Korea–United States Singapore Summit`, `2007 inter-Korean summit`
+- `ko-865` **inter-Korean family reunions** — search suggests `September 2018 inter-Korean summit`, `2000 inter-Korean summit`, `May 2018 inter-Korean summit`, `Korean reunification`, `April 2018 inter-Korean summit`
+- `ko-870` **South Korea–United States alliance** — search suggests `South Korea–United States relations`, `United States military and prostitution in South Korea`, `South Korea`, `North Korea–United States relations`, `Mutual Defense Treaty (United States–South Korea)`
+- `ko-873` **Korea’s separated families** — search suggests `North Korea`, `Kim family (North Korea)`, `North Korea–South Korea relations`, `Korea`, `Korean cuisine`
+- `ko-875` **South Korea’s reunification policy** — search suggests `Korean reunification`, `North Korea–South Korea relations`, `Visa policy of South Korea`, `Democratic Front for the Reunification of Korea`, `Korean conflict`
+- `ko-876` **North Korea’s reunification policy** — search suggests `Korean reunification`, `North Korea–South Korea relations`, `Democratic Front for the Reunification of Korea`, `North Korean nationalism`, `Visa policy of North Korea`
+- `ko-877` **German reunification as a precedent for Korea** — search suggests `Proposed Peace Treaty on the Korean Peninsula`, `Constitutional Court of Korea`, `United States in the Korean War`, `Supreme Court of Korea`, `Law of Germany`
+- `ko-878` **costs of Korean reunification** — search suggests `Korean reunification`, `United States Army Military Government in Korea`, `Korean nationalism`, `German reunification`, `2018 North Korea–United States Singapore Summit`
+- `ko-879` **South Korean public opinion on reunification** — search suggests `Korean reunification`, `2025 South Korean presidential election`, `2024 South Korean legislative election`, `Workers' Party of Korea`, `South Korean nationalism`
+- `ko-880` **continuing division of Korea** — search suggests `Division of Korea`, `South Korea`, `North Korea`, `Economy of South Korea`, `Korea under Japanese rule`
+- `ko-888` **design of the Hangul alphabet** — search suggests `Obsolete Hangul jamo`, `Hangul`, `Hangul orthography`, `Origin of Hangul`, `Hangul letter names`
+- `ko-889` **Hangul syllable blocks** — search suggests `Hangul Syllables`, `Hangul consonant and vowel tables`, `Hangul`, `Hangul orthography`, `Korean language`
+- `ko-890` **Hangul and literacy** — search suggests `Hangul`, `Hangul letter names`, `Origin of Hangul`, `History of Hangul`, `Debate on the use of Korean mixed script`
+- `ko-891` **spread of Hangul** — search suggests `Hangul`, `History of Hangul`, `Hangul orthography`, `Cia-Cia language`, `Korean mixed script`
+- `ko-892` **official adoption of Hangul** — search suggests `History of Hangul`, `Hangul`, `Hangul orthography`, `Romanization of Korean`, `Korean language`
+- `ko-898` **loanwords in Korean** — search suggests `North–South differences in the Korean language`, `North Korean standard language`, `Koreanic languages`, `Sino-Korean vocabulary`, `South Korea`
+- `ko-900` **Revised Romanization and McCune–Reischauer** — search suggests `McCune–Reischauer`, `Romanization of Korean`, `Romanization of Korean (North Korea)`, `Revised Romanization of Korean`, `List of monarchs of Korea`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`

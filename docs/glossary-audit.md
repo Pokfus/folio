@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2417 · ongoing.** 17,476 terms, 465 complete, 586 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2418 · ongoing.** 17,558 terms, 465 complete, 586 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
+
+The 67 dated headings identify lives, events, works, periods and policy changes. The other 33 cover social practices, continuing relationships and features of language and writing without a single defining date.
+
+The image review added 18 card pictures and 15 glossary pictures. Three cards reuse the illustrations already on their glossary entries. After a second search, 82 cards remain open for illustration. Some Commons requests hit rate limits, and other results showed unrelated subjects. The remaining card numbers are 802, 805–806, 809–819, 821–825, 827–838, 840–842, 844–846, 848–850, 852–855, 857–866, 870, 872–893, 895–898 and 900. A dedicated article was unavailable for 39 cards.
 
 Biology cards `bio-301`–`bio-400` add 88 terms to the screening queue and update 12 shared entries. Each answer has one match. Removing the alias “fossil record” from *Fossil* gives both `pal-017` and `bio-342` the dedicated *Fossil record* entry. The eye and evolutionary senses of adaptation remain separate. The 60 outstanding reviews are outside this batch.
 
