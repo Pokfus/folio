@@ -264,33 +264,76 @@
     return result;
   }
 
+  // Count the blank as one word and ignore punctuation. The browser test also
+  // runs the original card checker against every generated question.
+  function worldDateFits(q) {
+    const words = q.replace(/<[^>]*>/g, " ").split(/\s+/).filter(w => /[\p{L}\p{N}_]/u.test(w));
+    return words.length >= 20 && words.length <= 34;
+  }
+
   function worldDateQuestion(source, row) {
-    // Don't print the answer as part of the name (Armistice of 11 November 1918).
-    const name = source.answer.endsWith(" of " + row.answer) ? source.answer.slice(0, -row.answer.length - 4) : source.answer;
-    const term = '<span class="date-term">' + esc(name) + '</span>';
+    // A year in the title would give away part of the answer.
+    const name = source.answer.replace(/ (?:of )?(?:\d{1,2} [A-Z][a-z]+ )?\d{4}$/, "");
+    const red = text => '<span class="date-term">' + esc(text) + '</span>';
+    const term = red(name);
     const blank = '<span class="blank">_____</span>';
-    const { label, before, after } = row;
+    const { label, before, after, answer } = row;
     if (source.id === "wh-124") {
-      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ".";
-      if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + ".";
-      if (label === "First city walls") return "The first city walls at " + term + " date to " + blank + ".";
+      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers visited an oasis in the Jordan Valley just north of the Dead Sea.";
+      if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + " on the western edge of the village, with an internal staircase and a wall half its height beside it.";
+      if (label === "First city walls") return "The first city walls at " + term + " date to " + blank + ", long after villagers built a stone tower with a staircase inside it on the western edge of the settlement.";
     }
-    if (!before && !row.inKey) {
-      if (label === "Birth" && !after) return "When was " + term + " born? " + blank;
-      if (label === "Death" && (!after || after.startsWith(" (age"))) return "When did " + term + " die? " + blank;
-      if (!after && label === "Date") return "When did the " + term + " take place? " + blank;
-      if (!after && /^(Start|End|Began|Ended)$/.test(label) && /\b(Wars?|Rebellion|Revolution|Battle|Empire|Crisis|protests|dynasty|period)\b/.test(name)) {
-        return "When did the " + term + (/^(Start|Began)$/.test(label) ? " begin? " : " end? ") + blank;
-      }
-    }
-    if (label === "Birth" && before === "or ") return "What alternative date is given for the birth of " + term + "? " + blank;
-    // A row's label can be anything from a verb to a place name. Keep the
-    // wording and any qualifications around the date intact.
-    const plain = (s) => esc(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"));
+    const plain = s => esc(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+      .replace(/\bS\. /g, "South ").replace(/\bGen\. /g, "General ").replace(/\bc\. /g, "about ")
+      .replace(/\br\. /g, "reigned ").replace(/\bV\. Gordon/g, "V Gordon"));
     const gap = plain(before) + blank + plain(after);
     const key = row.inKey ? gap : plain(label);
     const value = row.inKey ? plain(row.text) : gap;
-    return "Which date completes this entry for " + term + '?<span class="date-cue"><strong>' + key + '</strong> ' + value + '</span>';
+    const cue = '<span class="date-cue"><strong>' + key + '</strong> ' + value + '</span>';
+    // Reuse the subject's historical clue, inserting the date where the
+    // subject used to be blank. A complete main clause can stand on its own
+    // when the introductory phrase would take the clue over the limit.
+    const [lead, rest = ""] = (source.question || "").split(/<span class="blank">_+<\/span>/);
+    const heads = [lead + term];
+    const main = lead.match(/, ((?:(?:the|an?|each|every) [^,]*)?)$/);
+    // Keep an introductory phrase if the remainder refers back to it.
+    if (main && rest && !/\b(?:such later|his life)\b/.test(rest)) {
+      const prefix = main[1];
+      if (prefix) heads.unshift(prefix[0].toUpperCase() + prefix.slice(1) + term);
+      else heads.unshift(red(name[0].toUpperCase() + name.slice(1)));
+    }
+    const notes = [];
+    const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
+    if (!before && !row.inKey && /^ [a-z]/.test(rest)) {
+      const when = (day ? "on " : /ago$/.test(answer) ? "" : "in ") + blank;
+      if (label === "Birth" && !after) notes.push(", born " + when + ",");
+      if (label === "Death") notes.push(", who died " + when + ",");
+      if (label === "Accession" && !after) notes.push(", who came to the throne " + when + ",");
+      if (/^(Start|End|Began|Ended)$/.test(label) && !after && /\b(Wars?|Rebellion|Revolution|Battle|Empire|Crisis|protests|dynasty|period)\b/.test(name)) {
+        notes.push(", which " + (/^(Start|Began)$/.test(label) ? "began " : "ended ") + when + ",");
+      }
+      if (/^(Sealed|Annulled|Confirmed|Signed|Founded|Built|Published)$/.test(label) && (!after || /^,? (at|by|under) [^,]+$/.test(after))) {
+        notes.push(", " + label.toLowerCase() + " " + when + plain(after.replace(/^,/, "")) + ",");
+      }
+    }
+    if (label === "Date" && !before && !after) {
+      if (day && !answer.includes("–") && !rest.startsWith(" on ")) notes.push(" on " + blank);
+      else if (/Battle|Siege/.test(name) && /^ [a-z]/.test(rest) && !answer.includes("–")) notes.push(", fought in " + blank + ",");
+    }
+    notes.push(" [" + cue + "]");
+    for (const note of notes) {
+      for (const head of heads) {
+        const q = head + note + rest;
+        if (rest && worldDateFits(q) && !q.includes(answer)) return q;
+      }
+    }
+    // When the original sentence will not fit, identify the historical setting
+    // using the deck title. Leave dates out of both the title and the clue.
+    const topic = CARD_TO_NODE[source.id].title.replace(/,? \d{4}.*$/, "");
+    const subject = (/\bthe $/i.test(lead) ? "the " : "") + term;
+    const prompt = "which date completes the entry “" + cue + "” on the timeline for " + subject + "?";
+    const chapter = "In the World History section on “" + esc(topic) + "”, " + prompt;
+    return worldDateFits(chapter) ? chapter : "In World History, " + prompt;
   }
 
   // Read mastery live, including after Undo, an Again or a change of account.

@@ -3,6 +3,7 @@
 // serve only the checkout. The probe belongs to the test copy of app.js, never the site.
 const fs = require("node:fs"), path = require("node:path"), assert = require("node:assert/strict");
 const { chromium } = require("playwright");
+const { checkQuestion, words } = require("./check-questions.js");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
@@ -38,7 +39,7 @@ const probe = `
     await page.waitForFunction(() => window.datesTest);
     const audit = await page.evaluate(() => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
-      const ids = new Set(), faults = [], empty = [];
+      const ids = new Set(), faults = [], empty = [], questions = [];
       const panel = document.createElement("div");
       const dateValues = html => {
         panel.innerHTML = html;
@@ -62,17 +63,24 @@ const probe = `
               panel.querySelector(".dt-k:empty, .dt-v:empty, .dt-k + .dt-k, .dt-k:last-child, .dt-sub:first-child")) {
             faults.push([row.id, row.answer, allDates, remaining]);
           }
+          questions.push([row.id, q]);
           prompts.add(q);
           ids.add(row.id);
         }
       }
       if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
           worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
-      return { empty, faults, count: ids.size };
+      return { empty, faults, count: ids.size, questions };
     });
     assert.deepEqual(audit.faults, []);
     assert.deepEqual(audit.empty.sort(), ["wh-079","wh-192","wh-216","wh-229","wh-378","wh-379","wh-461","wh-471","wh-503","wh-608","wh-728"]);
-    console.log("Verified", audit.count, "distinct questions on all dated World History cards.");
+    const issues = [];
+    const lengths = audit.questions.map(([id, q]) => {
+      checkQuestion(q, id, issues);
+      return words(q);
+    });
+    assert.deepEqual(issues, []);
+    console.log("Verified", audit.count, "distinct World History questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.");
 
     const dates = await page.evaluate(() => {
       const { S, worldDateRows, CARD_BY_ID, NODE_BY_ID, route } = datesTest;
