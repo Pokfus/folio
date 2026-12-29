@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11270 | the title is the article |
-| `redirect-variant` | 586 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11316 | the title is the article |
+| `redirect-variant` | 590 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 12 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1055 | redirected to a differently named article — listed below, a glance each |
-| `list-page` | 8 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 266 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 1541 | nothing matched; no link |
+| `search-match` | 13 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1067 | redirected to a differently named article — listed below, a glance each |
+| `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
+| `section-redirect` | 268 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
+| `none` | 1572 | nothing matched; no link |
 
-**13046 of 14982 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13109 of 15082 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1055)
+## Redirected to a differently named article — check each (1067)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -651,6 +651,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-859` **Korean axe murder incident** → [Panmunjom axe murder incident](https://en.wikipedia.org/wiki/Panmunjom_axe_murder_incident) (from `Korean axe murder incident`)
 - `ko-864` **Kaesong Industrial Complex** → [Kaesong Industrial Region](https://en.wikipedia.org/wiki/Kaesong_Industrial_Region) (from `Kaesong Industrial Complex`)
 - `ko-882` **Altaic hypothesis** → [Altaic languages](https://en.wikipedia.org/wiki/Altaic_languages) (from `Altaic hypothesis`)
+- `ko-902` **bon-gwan** → [Korean clans](https://en.wikipedia.org/wiki/Korean_clans) (from `Bon-gwan`)
+- `ko-908` **mudang** → [Mu (shaman)](https://en.wikipedia.org/wiki/Mu_(shaman)) (from `Mudang`)
+- `ko-910` **Buddhism in Korea** → [Korean Buddhism](https://en.wikipedia.org/wiki/Korean_Buddhism) (from `Buddhism in Korea`)
+- `ko-914` **charye** → [Jesa](https://en.wikipedia.org/wiki/Jesa) (from `Charye`)
+- `ko-919` **Cheondogyo** → [Cheondoism](https://en.wikipedia.org/wiki/Cheondoism) (from `Cheondogyo`)
+- `ko-927` **Korean ceramics** → [Korean pottery and porcelain](https://en.wikipedia.org/wiki/Korean_pottery_and_porcelain) (from `Korean ceramics`)
+- `ko-963` **gugak** → [Traditional music of Korea](https://en.wikipedia.org/wiki/Traditional_music_of_Korea) (from `Gugak`)
+- `ko-966` **samulnori** → [Samul nori](https://en.wikipedia.org/wiki/Samul_nori) (from `Samulnori`)
+- `ko-971` **Korean cinema** → [Cinema of Korea](https://en.wikipedia.org/wiki/Cinema_of_Korea) (from `Korean cinema`)
+- `ko-973` **Korean television drama** → [Korean drama](https://en.wikipedia.org/wiki/Korean_drama) (from `Korean television drama`)
+- `ko-979` **kimjang** → [Gimjang](https://en.wikipedia.org/wiki/Gimjang) (from `Kimjang`)
+- `ko-995` **Seoul Capital Area** → [Seoul metropolitan area](https://en.wikipedia.org/wiki/Seoul_metropolitan_area) (from `Seoul Capital Area`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1218,7 +1230,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (12)
+## Matched by search — check each (13)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1229,13 +1241,14 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ko-352` **Goryeo Buddhist painting** → [Goryeo Buddhist paintings](https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings)
 - `ko-716` **modern Korean literature** → [Korean literature](https://en.wikipedia.org/wiki/Korean_literature)
 - `ko-829` **South Korea’s five-year plans** → [Five-Year Plans of South Korea](https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea)
+- `ko-960` **modern Korean poetry** → [Korean poetry](https://en.wikipedia.org/wiki/Korean_poetry)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (119)
+## Disambiguation pages that could not be settled (120)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1327,6 +1340,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-068` **Mahan** — `Mahan` is a disambiguation page; its links: `Mahan District`, `Mahan, Iran`, `Mahan Rural District`, `Mahan, Hamadan`, `Mahan Air`, `Mahan, Missouri`
 - `ko-407` **Hanyang** — `Hanyang` is a disambiguation page; its links: `Hanyang District`, `Hanyang, Jiangxi`, `Hanyang, Shanxi`, `Hanyang 88`, `Hanyang Arsenal`, `Hanyang Commandery`
 - `ko-733` **38th parallel** — `38th parallel` is a disambiguation page; its links: `38th parallel north`, `38th parallel south`, `38th parallel structures`, `38th Parallel (band)`
+- `ko-965` **minyo** — `Minyo` is a disambiguation page; its links: `Min'yō`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1359,7 +1373,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ww2-333` **Grand Alliance** — `Grand Alliance` is a disambiguation page; its links: `Grand Alliance (World War II)`, `Grand Alliance (1815)`, `Grand Alliance (Bangladesh)`, `Grand Alliance (1971)`, `Grand Alliance (HDTV)`, `Grand Alliance (1701)`
 - `ww2-666` **requisition** — `Requisition` is a disambiguation page; its links: `Purchase requisition`
 
-## Index pages — no dedicated article (8)
+## Index pages — no dedicated article (11)
 
 The only match is a list, timeline or index page. Not a dedicated article, so no link; if a better article exists, put its title and URL in the entry and add `"manual": true`.
 
@@ -1367,12 +1381,15 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `bio-473` **human microbiota** — only an index page matched: `List of human microbiota`
 - `cnh-041` **Neolithic China** — only an index page matched: `List of Neolithic cultures of China`
 - `ko-874` **North Korean defectors in South Korea** — only an index page matched: `List of North Korean defectors in South Korea`
+- `ko-903` **Korean given names** — only an index page matched: `List of Korean given names`
+- `ko-949` **World Heritage Sites in South Korea** — only an index page matched: `List of World Heritage Sites in South Korea`
+- `ko-998` **Korean festivals** — only an index page matched: `List of Korean traditional festivals`
 - `rm-001` **Ancient Italy** — only an index page matched: `List of ancient peoples of Italy`
 - `rm-811` **prefect of Egypt** — only an index page matched: `List of governors of Roman Egypt`
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (266)
+## Section redirects — no dedicated page (268)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1526,6 +1543,8 @@ Wikipedia treats these as part of another article. No link.
 - `ko-712` **Gyeongseong** — `Gyeongseong` only redirects into `Names of Seoul#Gyeongseong`
 - `ko-834` **Yushin Constitution** — `Yushin Constitution` only redirects into `Fourth Republic of Korea#Yushin Constitution`
 - `ko-842` **Sixth Republic of South Korea** — `Sixth Republic of South Korea` only redirects into `History of South Korea#Sixth Republic (1987–present)`
+- `ko-937` **Korean Buddhist art** — `Korean Buddhist art` only redirects into `Buddhist art#Korea`
+- `ko-938` **Korean sculpture** — `Korean sculpture` only redirects into `Korean art#Ceramics and sculpture`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1643,7 +1662,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1541)
+## No article found (1572)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2833,6 +2852,37 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-892` **official adoption of Hangul** — search suggests `History of Hangul`, `Hangul`, `Hangul orthography`, `Romanization of Korean`, `Korean language`
 - `ko-898` **loanwords in Korean** — search suggests `North–South differences in the Korean language`, `North Korean standard language`, `Koreanic languages`, `Sino-Korean vocabulary`, `South Korea`
 - `ko-900` **Revised Romanization and McCune–Reischauer** — search suggests `McCune–Reischauer`, `Romanization of Korean`, `Romanization of Korean (North Korea)`, `Revised Romanization of Korean`, `List of monarchs of Korea`
+- `ko-904` **Hangul typography** — search suggests `East Asian typography`, `Hangul`, `History of printing in East Asia`, `Whitespace character`, `Koreans`
+- `ko-905` **South Korean language policy** — search suggests `Demographics of South Korea`, `Visa policy of South Korea`, `North Korea–South Korea relations`, `Economy of South Korea`, `Education in South Korea`
+- `ko-912` **Korean temple life** — search suggests `Buddhist temples in Korea`, `Religion in South Korea`, `Korean Americans`, `Culture of Korea`, `National Museum of Korea`
+- `ko-916` **Protestantism in Korea**
+- `ko-922` **Christian activism in South Korea** — search suggests `Religion in South Korea`, `Internet activism in South Korea`, `Internet censorship in South Korea`, `Politics of South Korea`, `Progressivism in South Korea`
+- `ko-924` **pungsu**
+- `ko-925` **Korean folk beliefs** — search suggests `Superstition in Korea`, `Korean folklore`, `North Korea`, `Taoism in Korea`, `Traditional games of Korea`
+- `ko-928` **celadon glaze** — search suggests `Celadon`, `Longquan celadon`, `Goryeo ware`, `Korean pottery and porcelain`, `Goryeo`
+- `ko-929` **buncheong slip decoration** — search suggests `Buncheong`, `Korean pottery and porcelain`, `Korean art`, `Pottery`, `Cizhou ware`
+- `ko-933` **Korean landscape painting** — search suggests `Korean painting`, `Massacre in Korea`, `Ink wash painting`, `South Korea`, `Korean art`
+- `ko-934` **true-view landscape painting** — search suggests `Korean painting`, `Ink wash painting`, `Chŏng Sŏn`, `Chinese painting`, `Chinese influence on Korean culture`
+- `ko-939` **Korean metalwork** — search suggests `Korean sword`, `History of Korea`, `Three Kingdoms of Korea`, `Seoul`, `Chiwoo Craft Museum`
+- `ko-942` **Korean furniture** — search suggests `Culture of Korea`, `2024 South Korean martial law crisis`, `Korea under Japanese rule`, `Korea Furniture Museum`, `Korean art`
+- `ko-946` **Joseon royal palaces** — search suggests `Gyeongbokgung`, `Joseon`, `Gojong of Korea`, `Taejo of Joseon`, `Changdeokgung`
+- `ko-950` **Korean video art** — search suggests `Korean Wave`, `Koreans`, `Korean Americans`, `Culture of Korea`, `Seventeen (South Korean band)`
+- `ko-953` **Goryeo songs** — search suggests `Goryeo`, `Mongol invasions of Korea`, `Mokjong of Goryeo`, `Goryeo ware`, `Gwangjong of Goryeo`
+- `ko-956` **classical Korean prose** — search suggests `Old Korean`, `Korean literature`, `Classical Chinese`, `Imjin War`, `Joseon`
+- `ko-958` **Korean vernacular novels** — search suggests `Korean literature`, `Korean language`, `Culture of North Korea`, `Korean mythology`, `Joseon`
+- `ko-961` **Korean division literature** — search suggests `Korean literature`, `North Korean literature`, `South Korean literature`, `Korean War`, `Korea`
+- `ko-968` **pansori performance** — search suggests `Pansori`, `Theater in Korea`, `South Korea`, `Korean folklore`, `Traditional music of Korea`
+- `ko-970` **Korean mask theatre** — search suggests `Korean mask`, `Mask`, `Joo Won`, `Yeom Hye-ran`, `Lisa (South Korean singer)`
+- `ko-977` **rice in Korean cuisine** — search suggests `Korean cuisine`, `North Korean cuisine`, `Korean Chinese cuisine`, `List of Korean dishes`, `Korean royal court cuisine`
+- `ko-980` **fermentation in Korean cuisine** — search suggests `Korean cuisine`, `List of Korean drinks`, `Kimchi`, `Banchan`, `Gochujang`
+- `ko-982` **Korean soups and stews** — search suggests `Korean cuisine`, `List of stews`, `List of Korean dishes`, `Budae-jjigae`, `List of Japanese soups and stews`
+- `ko-987` **traditional Korean drinks** — search suggests `Drinking culture of Korea`, `List of Korean drinks`, `Culture of Korea`, `Korean alcoholic beverages`, `Korean cuisine`
+- `ko-988` **Korean tea culture** — search suggests `Korean tea`, `Culture of Korea`, `Korean tea ceremony`, `Culture of South Korea`, `Culture of North Korea`
+- `ko-989` **Korean family** — search suggests `List of Korean surnames`, `Kim family (North Korea)`, `Koreans`, `Demographics of South Korea`, `Sunjong of Korea`
+- `ko-990` **Korean lineages** — search suggests `Korea`, `Koreans`, `South Korea`, `North Korea`, `Kim family (North Korea)`
+- `ko-994` **South Korean workplace culture** — search suggests `Karina (South Korean singer)`, `Drinking culture of Korea`, `Korean Confucianism`, `North Koreans in South Korea`, `Feminism in South Korea`
+- `ko-996` **South Korean apartment complexes** — search suggests `Demographics of South Korea`, `Economy of South Korea`, `Trigger (South Korean TV series)`, `Housing in South Korea`, `Apartment 404`
+- `ko-999` **Seollal and Chuseok** — search suggests `Public holidays in South Korea`, `Culture of South Korea`, `South Korean won`, `List of Korean traditional festivals`, `Culture of Korea`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
