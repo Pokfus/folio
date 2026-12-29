@@ -234,7 +234,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 | Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
 | black-topped pottery common / rare by (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
-| the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
+| six Gebelein bodies, collective range (68.2%) / tattooed woman and man separately (95.4%) / six acquired | c. 3932 – 3030 BCE / c. 3351 – 3092 BCE and c. 3341 – 3017 BCE / 1899 | Friedman and others 2018, sections 1 and 3.1 (`eg-035`) |
 | Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
 | Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
 | Maadi: matched with Naqada I–II / radiocarbon | c. 3900 – 3400 BCE / c. 3700 – 3500 BCE | Tristant and Midant-Reynes 2011; Hartung 2013 (`eg-041`) |
@@ -413,7 +413,7 @@ eg-029: 4000; 3500
 eg-030: 3500; 3200
 eg-031: 3200; 3000
 eg-033: 4400; 3300; 3200; 3100
-eg-035: 3932; 3030; 3351; 3017
+eg-035: 3932; 3030; 3351; 3092; 3341; 3017; 1899
 eg-036: 4500; 3800; 3500
 eg-037: 3498; 3413
 eg-039: 3700; 3050

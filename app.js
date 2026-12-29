@@ -2426,6 +2426,8 @@
     Gangnido: ["Korea", "Japan"], "ko-480": ["Korea", "Japan", "China", "Italy", "Thought"], // Historical map and the verb.
     "ko-430": ["Korea", "China", "Wiryeseong"], // Joseon, including Sejo’s birthplace, and Yuan China.
     Garum: ["Spain", "Black_pepper"], "rm-819": ["Spain", "Black_pepper", "Amber", "Europe"], // Iberian fish, white pepper, sauce colour and a species name.
+    Gebelein_predynastic_mummies: ["Sheep"], "eg-035": ["Sheep"], // Possible Barbary sheep, Ammotragus lervia.
+    Genji_Monogatari_Emaki: ["Japan"], "jp-166": ["Japan"], // Heian painting.
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
     "Goguryeo_Monument,_Chungju": ["Goryeo"],

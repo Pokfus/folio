@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2452 · ongoing.** 18,032 terms, 534 complete, 517 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2453 · ongoing.** 18,032 terms, 537 complete, 514 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Gayageum (`Gayageum`), then Gebelein predynastic mummies and Genji Monogatari Emaki. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Geomungo (`Geomungo`), then Geysers of Enceladus and the gilt-bronze Buddha with the Seventh Year of Yeonga inscription. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1160,3 +1160,11 @@ The 18,032 terms include 531 complete, 520 in research, 194 blocked and 16,787 s
 * **Garum.** The earlier Greek word has an uncertain meaning. Horace describes the eel dressing in *Satires* 2.8, published in 30 or 29 BCE. The bone from Adro Vello dates to 84–394 CE at 95.4% probability. Updated rm-819 and the Rome chronology, distinguished the names of the sauces, and retained the price in Bostock and Riley’s translation. Verified the Scaurus inscription and mosaic photograph.
 
 The 18,032 terms include 534 complete, 517 in research, 194 blocked and 16,787 screened only. Objects have 417 complete and 401 in research. Object-008 has 22 complete, 17 in research and one screened only. Restored 254 approvals, leaving 643 including 126 blocked. Next is Gayageum (`Gayageum`), then Gebelein predynastic mummies and Genji Monogatari Emaki.
+
+**29 December 2026 · 1.2453 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three further object-008 approvals of 104, 108 and 102 words with five sentences each and 11 open glossary references. Verified the three cards, headings and illustrations in both themes at phone and desktop widths with keyboard, citation, scrolling and link checks.
+
+* **Gayageum.** The annals of Jinheung record the performance with Ureuk’s pupil in lunar month 3 of 551 CE and the teaching of three pupils the next year. The dates do not fix the instrument’s invention. Distinguished the court and smaller solo forms and checked the 12 strings in Visviva’s photograph.
+* **Gebelein predynastic mummies.** Seven reported bodies, six sampled. The collective 68.2% range is about 3932–3030 BCE. The individual 95.4% ranges are about 3351–3092 BCE for the tattooed woman and 3341–3017 BCE for the man. Updated eg-035 and the Egypt chronology. Matched the qualified animal identifications to the species in Friedman et al. and removed both domestic animal links.
+* **Genji Monogatari Emaki.** The order in 1119 CE was for paper for Genji pictures. Its connection to the surviving scrolls is uncertain. Kept the estimated 1120–1140 CE date, distinguished the 19 surviving paintings from fragments and checked the third Yadorigi picture against the Tokugawa attribution.
+
+The 18,032 terms include 537 complete, 514 in research, 194 blocked and 16,787 screened only. Objects have 420 complete and 398 in research. Object-008 has 25 complete, 14 in research and one screened only. Restored 257 approvals, leaving 640 including 126 blocked. Next is Geomungo (`Geomungo`), then Geysers of Enceladus and the gilt-bronze Buddha with the Seventh Year of Yeonga inscription.

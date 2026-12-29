@@ -20850,7 +20850,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kom_K_and_Kom_W": "c. 4850–4250 BCE",
 "Naqada_III": "c. 3200 – 3000 BCE",
 "Black-topped_pottery": "Common in Egypt c. 4400 – 3300 BCE",
-"Gebelein_predynastic_mummies": "c. 3932 – 3030 BCE",
+"Gebelein_predynastic_mummies": "Six bodies c. 3932 – 3030 BCE (68.2%)",
 "Cemetery_U": "c. 3700 – 3050 BCE",
 "Maadi": "c. 3900–3400 BCE",
 "Tell_es-Sakan": "c. 3300 – 2300 BCE",
@@ -23008,7 +23008,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ki_no_Tsurayuki": "872–945",
 "Jūnihitoe": "late 10th century onwards",
 "Byōdō-in": "1052",
-"Genji_Monogatari_Emaki": "c. 1120 – 1140",
+"Genji_Monogatari_Emaki": "c. 1120 – 1140 CE",
 "Jōchō": "died 1057",
 "Konjaku_Monogatarishū": "c. 1120",
 "Ogura_Hyakunin_Isshu": "1235",
@@ -26884,7 +26884,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Four_Treasures_of_the_Study": "Name attested in the 11th century CE",
 "Funerary_cone": "Plain Theban examples c. 2125 – 1985 BCE",
 "Funerary_stela": "Royal pairs at Abydos c. 3000 – 2890 BCE",
-"Garum": "In Horace’s Satires by 30 or 29 BCE"
+"Garum": "In Horace’s Satires by 30 or 29 BCE",
+"Gayageum": "Recorded performance in lunar month 3, 551 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -39511,7 +39512,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Learning_styles": ["learning styles hypothesis","learning styles","meshing hypothesis"],
 "Intelligence_testing": ["intelligence tests","intelligence test"],
 "Farnese_Hercules": ["Farnese Herakles"],
-"Frieze": ["friezes"]
+"Frieze": ["friezes"],
+"Gayageum": ["kayagum","kayagŭm","gayatgo"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
