@@ -1497,7 +1497,7 @@
     "us-262": ["Cherokee", "Early_American_currency", "United_States_House_of_Representatives"],
     "us-263": ["Early_American_currency", "Wilmington_(Delaware)"], "us-264": ["Serapis", "United_States_Congress"], "us-265": ["Serapis"],
     "us-266": ["United_States_Congress"], "us-269": ["United_States_Congress"], "us-270": ["New_York_City"], "us-271": ["Ethiopia"],
-    "us-272": ["New_York_City"], "us-273": ["Council", "Ottawa"], "us-274": ["United_States_Congress"],
+    "us-272": ["New_York_City"], "us-273": ["Council", "Ottawa"], "us-274": ["United_States_Congress", "Spain"],
     "us-275": ["Council", "Roman_censor", "United_States_Congress"], "us-276": ["Senate", "United_States_Congress"],
     "us-277": ["Princeton_University", "United_States_Congress"], "us-278": ["New_York_City", "United_States_Congress"],
     "us-279": ["United_States_Congress"], "us-280": ["United_States_Congress"], "us-282": ["New_York_City", "United_States_Congress"],
@@ -1771,6 +1771,7 @@
   Object.assign(GLOSS_OFF_CARD, {
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
     "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
+    "astro-120": ["Galileo_Galilei"], // The December 1990 spacecraft flyby.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
     "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.
     "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
@@ -1885,6 +1886,7 @@
     Dunhuang_Star_Chart: ["Great_Britain"], "cnh-982": ["Great_Britain"], // British Library.
     "Dōtaku": ["Iwakura_Tomomi"], "jp-036": ["Iwakura_Tomomi"], // The Kamo-Iwakura findspot.
     Ear_stela: ["Egypt"], // Ancient temples.
+    Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],

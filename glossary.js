@@ -25665,7 +25665,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Declaratory_Act": "18 March 1766",
 "Townshend_Acts": "1767",
 "Boston_Non-importation_agreement": "1768–1770",
-"Early_American_currency": "1690–1781",
+"Early_American_currency": "Massachusetts bill 10 December 1690 · Continentals 22 June 1775",
 "Article_One_of_the_United_States_Constitution": "1787",
 "Article_Two_of_the_United_States_Constitution": "1787",
 "United_States_Electoral_College": "1787",
@@ -26599,7 +26599,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Emotional_intelligence": "Influential account published 1990",
 "Donation_stela": "Examples from c. 945 – 525 BCE",
 "Dream_Stele": "Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)",
-"Ear_stela": "Mainly New Kingdom (c. 1550 – 1070 BCE) and later"
+"Ear_stela": "Mainly New Kingdom (c. 1550 – 1070 BCE) and later",
+"Earth": "Formed c. 4.54 billion years ago"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

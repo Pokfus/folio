@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2439 · ongoing.** 17,834 terms, 501 complete, 550 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2440 · ongoing.** 17,834 terms, 504 complete, 547 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
 
@@ -66,7 +66,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Early American currency (`Early_American_currency`), then Earth and Echinus. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Egyptian statue of Darius the Great (`Egyptian_statue_of_Darius_the_Great`), then Elastin and Electron microscope. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1043,3 +1043,11 @@ The full popup check on 1.2437 matched all 1,245 reviewed entries, 628 headings 
 Run 52581622623 failed dates, both phone steps and all seven shards. Its Atlas frame gate passed. All 26 failing browser suites also failed on main in 52576760632, which additionally failed Atlas stages, the frame gate and the generated portrait check.
 
 The 17,834 terms include 501 complete, 550 in research, 194 blocked and 16,589 screened only. Objects have 384 complete and 434 in research. Object-007 has 24 complete, 15 in research and one screened only. Restored 221 approvals, leaving 676 including 126 blocked. Next is Early American currency (`Early_American_currency`), then Earth and Echinus.
+
+**29 December 2026 · 1.2440 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three five-sentence entries of 100, 110 and 110 words, supported by 14 open references. Reviewed both paired cards and the three popups at 390 and 1280 pixels in light and dark themes, including keyboard citation returns, images, credits and scrolling.
+
+* **Early American currency.** Felt reproduces the Massachusetts bill dated 10 December 1690. The journals distinguish the Continental authorisation on 22 June 1775, the wording and denominations on 23 June and the extra million on 25 July. Section 3 of the Act of 4 August 1790 allowed subscriptions to a loan at 100 paper dollars to one in coin. Replaced the unverified price table on us-274 with the denominations in the June resolution. Its subject is narrower than the glossary heading. The illustrated 1779 bill cites the resolution of 14 January.
+* **Earth.** Used c. 4.54 billion years ago for formation, with an uncertainty of about 50 million years. The heading and astro-120 distinguish that estimate from the Apollo photograph, the Pale Blue Dot and Galileo’s flyby on 8 December 1990. Suppressed the astronomer link. The astronomical object has no single terrestrial locator.
+* **Echinus.** Checked the projection against Vitruvius and the Parthenon profile against Marquand’s fig. 104. Added a CC BY-SA 3.0 photograph of the capital by Commons contributor Codex. The architectural part has no date or window of its own. Kept the disambiguation page suppressed.
+
+The 17,834 terms include 504 complete, 547 in research, 194 blocked and 16,589 screened only. Objects have 387 complete and 431 in research. Object-007 has 27 complete, 12 in research and one screened only. Restored 224 approvals, leaving 673 including 126 blocked. Next is Egyptian statue of Darius the Great (`Egyptian_statue_of_Darius_the_Great`), then Elastin and Electron microscope.
