@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T17:35Z",
+ "generated": "2026-12-29T19:53Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11270,
-  "redirect-broader": 1055,
-  "redirect-variant": 586,
-  "section-redirect": 266,
-  "none": 1541,
-  "disambig-resolved": 113,
-  "disambiguation": 119,
+  "ok": 11327,
+  "redirect-broader": 1065,
+  "redirect-variant": 589,
+  "section-redirect": 268,
+  "none": 1566,
+  "disambig-resolved": 114,
+  "disambiguation": 120,
   "list-page": 8,
   "undefined": 2,
-  "search-match": 12,
+  "search-match": 13,
   "no-article": 9,
   "exact": 1
  },
@@ -117860,6 +117860,890 @@
     "Rumination (psychology)",
     "Valence (psychology)"
    ]
+  },
+  "ps-701": {
+   "answer": "motivation",
+   "title": "Motivation",
+   "url": "https://en.wikipedia.org/wiki/Motivation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-702": {
+   "answer": "instinct theories of motivation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Motivation",
+    "Instinct",
+    "Flow (psychology)",
+    "Libido",
+    "Psychology"
+   ]
+  },
+  "ps-703": {
+   "answer": "drive reduction theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-704": {
+   "answer": "homeostasis",
+   "title": "Homeostasis",
+   "url": "https://en.wikipedia.org/wiki/Homeostasis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-705": {
+   "answer": "Yerkes–Dodson law",
+   "title": "Yerkes–Dodson law",
+   "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-706": {
+   "answer": "incentive motivation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Incentive",
+    "Motivation crowding theory",
+    "Motivation",
+    "Overjustification effect",
+    "Intrinsic motivation (artificial intelligence)"
+   ]
+  },
+  "ps-707": {
+   "answer": "intrinsic and extrinsic motivation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Motivation",
+    "Flow (psychology)",
+    "Self-determination theory",
+    "Psychology of learning",
+    "Motivation crowding theory"
+   ]
+  },
+  "ps-708": {
+   "answer": "overjustification effect",
+   "title": "Overjustification effect",
+   "url": "https://en.wikipedia.org/wiki/Overjustification_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-709": {
+   "answer": "self-determination theory",
+   "title": "Self-determination theory",
+   "url": "https://en.wikipedia.org/wiki/Self-determination_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-710": {
+   "answer": "achievement motivation",
+   "title": "Need for achievement",
+   "url": "https://en.wikipedia.org/wiki/Need_for_achievement",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Achievement motivation"
+  },
+  "ps-711": {
+   "answer": "goal setting",
+   "title": "Goal setting",
+   "url": "https://en.wikipedia.org/wiki/Goal_setting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-712": {
+   "answer": "expectancy–value theories",
+   "title": "Expectancy-value theory",
+   "url": "https://en.wikipedia.org/wiki/Expectancy-value_theory",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ps-713": {
+   "answer": "self-efficacy",
+   "title": "Self-efficacy",
+   "url": "https://en.wikipedia.org/wiki/Self-efficacy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-714": {
+   "answer": "delay of gratification",
+   "title": "Delayed gratification",
+   "url": "https://en.wikipedia.org/wiki/Delayed_gratification",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Delay of gratification"
+  },
+  "ps-715": {
+   "answer": "marshmallow test",
+   "title": "Stanford marshmallow experiment",
+   "url": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Marshmallow test"
+  },
+  "ps-716": {
+   "answer": "hunger",
+   "title": "Hunger (physiology)",
+   "url": "https://en.wikipedia.org/wiki/Hunger_(physiology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-717": {
+   "answer": "thirst",
+   "title": "Thirst",
+   "url": "https://en.wikipedia.org/wiki/Thirst",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-718": {
+   "answer": "sexual motivation",
+   "title": "Sexual desire",
+   "url": "https://en.wikipedia.org/wiki/Sexual_desire",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sexual motivation"
+  },
+  "ps-719": {
+   "answer": "Maslow’s hierarchy of needs",
+   "title": "Maslow's hierarchy of needs",
+   "url": "https://en.wikipedia.org/wiki/Maslow's_hierarchy_of_needs",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-720": {
+   "answer": "ego depletion",
+   "title": "Ego depletion",
+   "url": "https://en.wikipedia.org/wiki/Ego_depletion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-721": {
+   "answer": "personality",
+   "title": "Personality",
+   "url": "https://en.wikipedia.org/wiki/Personality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-722": {
+   "answer": "trait theory",
+   "title": "Trait theory",
+   "url": "https://en.wikipedia.org/wiki/Trait_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-723": {
+   "answer": "Gordon Allport",
+   "title": "Gordon Allport",
+   "url": "https://en.wikipedia.org/wiki/Gordon_Allport",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-724": {
+   "answer": "16 Personality Factor Questionnaire",
+   "title": "16PF Questionnaire",
+   "url": "https://en.wikipedia.org/wiki/16PF_Questionnaire",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-725": {
+   "answer": "PEN model",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Negative priming",
+    "Big Five personality traits",
+    "Keystroke-level model",
+    "Large language model",
+    "Extraversion and introversion"
+   ]
+  },
+  "ps-726": {
+   "answer": "Big Five",
+   "title": "Big Five personality traits",
+   "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Big Five"
+  },
+  "ps-727": {
+   "answer": "openness to experience",
+   "title": "Openness to experience",
+   "url": "https://en.wikipedia.org/wiki/Openness_to_experience",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-728": {
+   "answer": "conscientiousness",
+   "title": "Conscientiousness",
+   "url": "https://en.wikipedia.org/wiki/Conscientiousness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-729": {
+   "answer": "extraversion",
+   "title": "Extraversion and introversion",
+   "url": "https://en.wikipedia.org/wiki/Extraversion_and_introversion",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Extraversion"
+  },
+  "ps-730": {
+   "answer": "agreeableness",
+   "title": "Agreeableness",
+   "url": "https://en.wikipedia.org/wiki/Agreeableness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-731": {
+   "answer": "neuroticism",
+   "title": "Neuroticism",
+   "url": "https://en.wikipedia.org/wiki/Neuroticism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-732": {
+   "answer": "HEXACO model",
+   "title": "HEXACO model of personality structure",
+   "url": "https://en.wikipedia.org/wiki/HEXACO_model_of_personality_structure",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "HEXACO model"
+  },
+  "ps-733": {
+   "answer": "personality inventory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Revised NEO Personality Inventory",
+    "Personality Assessment Inventory",
+    "Big Five personality traits",
+    "Psychopathic Personality Inventory",
+    "Narcissistic Personality Inventory"
+   ]
+  },
+  "ps-734": {
+   "answer": "Minnesota Multiphasic Personality Inventory",
+   "title": "Minnesota Multiphasic Personality Inventory",
+   "url": "https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-735": {
+   "answer": "Myers–Briggs Type Indicator",
+   "title": "Myers–Briggs Type Indicator",
+   "url": "https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-736": {
+   "answer": "projective tests",
+   "title": "Projective test",
+   "url": "https://en.wikipedia.org/wiki/Projective_test",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Projective tests"
+  },
+  "ps-737": {
+   "answer": "Rorschach test",
+   "title": "Rorschach test",
+   "url": "https://en.wikipedia.org/wiki/Rorschach_test",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-738": {
+   "answer": "Thematic Apperception Test",
+   "title": "Thematic Apperception Test",
+   "url": "https://en.wikipedia.org/wiki/Thematic_Apperception_Test",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-739": {
+   "answer": "Barnum effect",
+   "title": "Barnum effect",
+   "url": "https://en.wikipedia.org/wiki/Barnum_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-740": {
+   "answer": "psychodynamic theories of personality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Psychodynamic psychotherapy",
+    "Personality",
+    "Psychodynamics",
+    "Personality psychology",
+    "Narcissistic personality disorder"
+   ]
+  },
+  "ps-751": {
+   "answer": "Dark Triad",
+   "title": "Dark triad",
+   "url": "https://en.wikipedia.org/wiki/Dark_triad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-752": {
+   "answer": "narcissism",
+   "title": "Narcissism",
+   "url": "https://en.wikipedia.org/wiki/Narcissism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-753": {
+   "answer": "self-esteem",
+   "title": "Self-esteem",
+   "url": "https://en.wikipedia.org/wiki/Self-esteem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-754": {
+   "answer": "cross-cultural personality structure",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cross-cultural psychology",
+    "Big Five personality traits",
+    "Cultural psychology",
+    "Personality",
+    "Personality psychology"
+   ]
+  },
+  "ps-755": {
+   "answer": "idiographic and nomothetic approaches",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nomothetic and idiographic",
+    "Nomothetic",
+    "Personality psychology",
+    "Humanities",
+    "Wilhelm Dilthey"
+   ]
+  },
+  "ps-756": {
+   "answer": "intelligence",
+   "title": "Intelligence",
+   "url": "https://en.wikipedia.org/wiki/Intelligence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-757": {
+   "answer": "Binet–Simon scale",
+   "title": "Binet–Simon Intelligence Test",
+   "url": "https://en.wikipedia.org/wiki/Binet%E2%80%93Simon_Intelligence_Test",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-758": {
+   "answer": "intelligence quotient",
+   "title": "Intelligence quotient",
+   "url": "https://en.wikipedia.org/wiki/Intelligence_quotient",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-759": {
+   "answer": "Stanford–Binet Intelligence Scales",
+   "title": "Stanford–Binet Intelligence Scales",
+   "url": "https://en.wikipedia.org/wiki/Stanford%E2%80%93Binet_Intelligence_Scales",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-760": {
+   "answer": "Wechsler scales",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-761": {
+   "answer": "IQ distribution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Intelligence quotient",
+    "Nations and IQ",
+    "IQ classification",
+    "Race and intelligence",
+    "IQ and the Wealth of Nations"
+   ]
+  },
+  "ps-762": {
+   "answer": "Spearman’s g",
+   "title": "G factor (psychometrics)",
+   "url": "https://en.wikipedia.org/wiki/G_factor_(psychometrics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-763": {
+   "answer": "primary mental abilities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mental health",
+    "Mentalism",
+    "Cognition",
+    "Mental disorder",
+    "Sport psychology"
+   ]
+  },
+  "ps-764": {
+   "answer": "Cattell–Horn–Carroll model",
+   "title": "Cattell–Horn–Carroll theory",
+   "url": "https://en.wikipedia.org/wiki/Cattell%E2%80%93Horn%E2%80%93Carroll_theory",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-765": {
+   "answer": "fluid and crystallised intelligence",
+   "title": "Fluid and crystallized intelligence",
+   "url": "https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence",
+   "via": "variant",
+   "status": "ok"
+  },
+  "ps-766": {
+   "answer": "theory of multiple intelligences",
+   "title": "Theory of multiple intelligences",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_multiple_intelligences",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-767": {
+   "answer": "triarchic theory of intelligence",
+   "title": "Triarchic theory of intelligence",
+   "url": "https://en.wikipedia.org/wiki/Triarchic_theory_of_intelligence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-768": {
+   "answer": "creativity",
+   "title": "Creativity",
+   "url": "https://en.wikipedia.org/wiki/Creativity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-769": {
+   "answer": "divergent thinking tests",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Divergent thinking",
+    "Convergent thinking",
+    "Torrance Tests of Creative Thinking",
+    "Creativity",
+    "Wonderlic test"
+   ]
+  },
+  "ps-770": {
+   "answer": "Flynn effect",
+   "title": "Flynn effect",
+   "url": "https://en.wikipedia.org/wiki/Flynn_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-741": {
+   "answer": "psychosexual stages",
+   "title": "Psychosexual development",
+   "url": "https://en.wikipedia.org/wiki/Psychosexual_development",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Psychosexual stages"
+  },
+  "ps-742": {
+   "answer": "object relations theory",
+   "title": "Object relations theory",
+   "url": "https://en.wikipedia.org/wiki/Object_relations_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-743": {
+   "answer": "humanistic theories of personality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Humanistic psychology",
+    "Big Five personality traits",
+    "Personality psychology",
+    "Sensory processing sensitivity",
+    "Journal of Humanistic Psychology"
+   ]
+  },
+  "ps-744": {
+   "answer": "congruence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Congruence",
+   "suggestions": [
+    "Congruence (geometry)",
+    "Congruence (manifolds)",
+    "Congruence bias",
+    "Congruence of squares",
+    "Congruence relation",
+    "Congruence subgroup"
+   ]
+  },
+  "ps-745": {
+   "answer": "social cognitive theory",
+   "title": "Social cognitive theory",
+   "url": "https://en.wikipedia.org/wiki/Social_cognitive_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-746": {
+   "answer": "person–situation debate",
+   "title": "Person–situation debate",
+   "url": "https://en.wikipedia.org/wiki/Person%E2%80%93situation_debate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-747": {
+   "answer": "situational strength",
+   "title": "Situational strength",
+   "url": "https://en.wikipedia.org/wiki/Situational_strength",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-748": {
+   "answer": "personality stability and change",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Personality psychology",
+    "Personality",
+    "Big Five personality traits",
+    "Personality change",
+    "Histrionic personality disorder"
+   ]
+  },
+  "ps-749": {
+   "answer": "heritability of personality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Personality psychology",
+    "Big Five personality traits",
+    "Heritability",
+    "Narcissistic personality disorder",
+    "Heritability of IQ"
+   ]
+  },
+  "ps-750": {
+   "answer": "predictive validity of personality traits",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Alternative DSM-5 model for personality disorders",
+    "Big Five personality traits",
+    "Narcissistic personality disorder",
+    "Grit (personality trait)",
+    "Personality psychology"
+   ]
+  },
+  "ps-771": {
+   "answer": "group differences in test scores",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sex differences in psychology",
+    "Rorschach test",
+    "Wonderlic test",
+    "Psychological testing",
+    "Intelligence quotient"
+   ]
+  },
+  "ps-772": {
+   "answer": "stereotype threat",
+   "title": "Stereotype threat",
+   "url": "https://en.wikipedia.org/wiki/Stereotype_threat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-773": {
+   "answer": "test bias",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Confirmation bias",
+    "Implicit-association test",
+    "Cognitive bias",
+    "Cultural bias",
+    "List of cognitive biases"
+   ]
+  },
+  "ps-774": {
+   "answer": "heritability of intelligence",
+   "title": "Heritability of IQ",
+   "url": "https://en.wikipedia.org/wiki/Heritability_of_IQ",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Heritability of intelligence"
+  },
+  "ps-775": {
+   "answer": "schooling and intelligence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Religiosity and intelligence",
+    "Race and intelligence",
+    "Intelligence quotient",
+    "Intelligence and education",
+    "Human intelligence"
+   ]
+  },
+  "ps-776": {
+   "answer": "intellectual disability",
+   "title": "Intellectual disability",
+   "url": "https://en.wikipedia.org/wiki/Intellectual_disability",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-777": {
+   "answer": "giftedness",
+   "title": "Intellectual giftedness",
+   "url": "https://en.wikipedia.org/wiki/Intellectual_giftedness",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Giftedness"
+  },
+  "ps-778": {
+   "answer": "cognitive training",
+   "title": "Brain training",
+   "url": "https://en.wikipedia.org/wiki/Brain_training",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Cognitive training"
+  },
+  "ps-779": {
+   "answer": "learning styles hypothesis",
+   "title": "Learning styles",
+   "url": "https://en.wikipedia.org/wiki/Learning_styles",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-780": {
+   "answer": "intelligence testing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-781": {
+   "answer": "social psychology",
+   "title": "Social psychology",
+   "url": "https://en.wikipedia.org/wiki/Social_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-782": {
+   "answer": "social self",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-783": {
+   "answer": "self-schema",
+   "title": "Self-schema",
+   "url": "https://en.wikipedia.org/wiki/Self-schema",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-784": {
+   "answer": "self-awareness",
+   "title": "Self-awareness",
+   "url": "https://en.wikipedia.org/wiki/Self-awareness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-785": {
+   "answer": "self-presentation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Self-presentation",
+   "target": "Impression management#Self-presentation"
+  },
+  "ps-786": {
+   "answer": "impression management",
+   "title": "Impression management",
+   "url": "https://en.wikipedia.org/wiki/Impression_management",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-787": {
+   "answer": "self-serving bias",
+   "title": "Self-serving bias",
+   "url": "https://en.wikipedia.org/wiki/Self-serving_bias",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-788": {
+   "answer": "self-verification and self-enhancement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Self-enhancement",
+    "Self-assessment",
+    "Self-verification theory",
+    "Self-knowledge (psychology)",
+    "Confidence"
+   ]
+  },
+  "ps-789": {
+   "answer": "social comparison theory",
+   "title": "Social comparison theory",
+   "url": "https://en.wikipedia.org/wiki/Social_comparison_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-790": {
+   "answer": "social cognition",
+   "title": "Social cognition",
+   "url": "https://en.wikipedia.org/wiki/Social_cognition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-791": {
+   "answer": "causal attribution",
+   "title": "Attribution (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Attribution_(psychology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Causal attribution"
+  },
+  "ps-792": {
+   "answer": "correspondence bias",
+   "title": "Fundamental attribution error",
+   "url": "https://en.wikipedia.org/wiki/Fundamental_attribution_error",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Correspondence bias"
+  },
+  "ps-793": {
+   "answer": "fundamental attribution error",
+   "title": "Fundamental attribution error",
+   "url": "https://en.wikipedia.org/wiki/Fundamental_attribution_error",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-794": {
+   "answer": "actor–observer asymmetry",
+   "title": "Actor–observer asymmetry",
+   "url": "https://en.wikipedia.org/wiki/Actor%E2%80%93observer_asymmetry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-795": {
+   "answer": "cultural differences in attribution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attribution (psychology)",
+    "Fundamental attribution error",
+    "Cultural psychology",
+    "Ultimate attribution error",
+    "Cross-cultural psychology"
+   ]
+  },
+  "ps-796": {
+   "answer": "social schemas",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Social schemas",
+   "target": "Social cognition#Social schemas"
+  },
+  "ps-797": {
+   "answer": "heuristics in social judgement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Heuristic",
+    "Heuristic (psychology)",
+    "Judgement",
+    "Scarcity (social psychology)",
+    "List of cognitive biases"
+   ]
+  },
+  "ps-798": {
+   "answer": "halo effect",
+   "title": "Halo effect",
+   "url": "https://en.wikipedia.org/wiki/Halo_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-799": {
+   "answer": "impression formation",
+   "title": "Impression formation",
+   "url": "https://en.wikipedia.org/wiki/Impression_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-800": {
+   "answer": "thin slices of behaviour",
+   "title": "Thin-slicing",
+   "url": "https://en.wikipedia.org/wiki/Thin-slicing",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   }
  }
 }
