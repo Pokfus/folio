@@ -2421,6 +2421,8 @@
     "rm-975": ["National_Archaeological_Museum,_Athens", "Venice"], // Naples and Palazzo Venezia.
     Fasces: ["Labrys", "Rome"], // Vetulonia and ancient Rome.
     "cnh-945": ["European_rabbit"], // Brush materials give no species.
+    Funerary_stela: ["Egypt"], // First Dynasty at Abydos.
+    Gabinja: ["Korea"], "ko-437": ["Korea", "Wiryeseong"], // Joseon, including Hanseong in Sejo’s comparison row.
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
     "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
     "Goguryeo_Monument,_Chungju": ["Goryeo"],

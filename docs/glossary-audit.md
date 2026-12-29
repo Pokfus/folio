@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2450 · ongoing.** 18,032 terms, 528 complete, 523 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2451 · ongoing.** 18,032 terms, 531 complete, 520 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Funerary cone (`Funerary_cone`), then Funerary stela and Gabinja. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Gangnido (`Gangnido`), then Ganui and Garum. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1138,3 +1138,17 @@ The 18,032 terms include 525 complete, 526 in research, 194 blocked and 16,787 s
 * **Frieze.** Checked the architectural and decorative senses, the Doric and Ionic forms and the proportions recommended by Vitruvius. Added the plural, removed the conflicting building classification and credited the photograph separately from the temple. No date or location applies to the whole class.
 
 The 18,032 terms include 528 complete, 523 in research, 194 blocked and 16,787 screened only. Objects have 411 complete and 407 in research. Object-008 has 16 complete, 23 in research and one screened only. Restored 248 approvals, leaving 649 including 126 blocked. Next is Funerary cone (`Funerary_cone`), then Funerary stela and Gabinja.
+
+**29 December 2026 · 1.2451 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three further object-008 approvals of 109, 106 and 107 words. Each has five sentences. All 14 references are open. Checked the popups and paired cards at both widths in both themes, including keyboard navigation, citations, links, scrolling and enlarged photographs.
+
+* **Funerary cone.** Two rows of plain cones survive in the excavation record of an 11th Dynasty tomb at Asasif, about 2125–1985 BCE. The arrangement at Gebelein remains uncertain. Hayes tentatively placed the introduction of stamping late in the 17th Dynasty. Checked his text on pages 34–35, the sizes in eg-767 and the Met’s CC0 photograph of Abekh’s cone.
+* **Funerary stela.** The heading dates the royal pairs at Abydos to about 3000–2890 BCE. The Met’s stela of Mentuwoser dates to year 17 of Senusret I, about 1944 BCE. Its origin at Abydos remains probable. Replaced the previous illustration on both surfaces with the Met’s CC0 image of the public domain slab. Updated eg-771 and the Egypt chronology.
+* **Gabinja.** Day 2 of lunar month 7 in 1434 marks the order in Sejong’s annals. Ok distinguishes the start of casting on day 12 from printing on day 9 of month 9. Preserved the arguments for 1580 alongside the competing 1573 date for the next casting on ko-437. The attribution of type from the 2021 discovery is tentative. No reusable photograph of the first casting was verified.
+
+Removed links from ancient Egypt and Sejong’s kingdom to modern country profiles. In the comparison on ko-437 Sejo’s birthplace Hanseong no longer links to the earlier Baekje capital. All 24 date rows across the six dated cards revised since 1.2447 have explicit sources.
+
+Verified the encoded Korean dictionary address against the full entry and the encoded Bibliotheca Alexandrina address against the original PDF byte for byte. The latter also corrects the citation link on Figured ostracon and eg-943. Retained that approval and its history without counting it again.
+
+Across the nine approvals since 1.2447, checked all 93 rendered source destinations in both themes and widths, comprising 44 glossary references and 49 on the seven paired cards. The full popup sweep found no date or marker mismatches across 1,245 reviewed entries, 643 heading dates and 8,600 markers at each width. The updated History and Science test passed with 26,150 questions. The inherited date inference check still reports 2,092 uncited rows against a ceiling of 1,553.
+
+The 18,032 terms include 531 complete, 520 in research, 194 blocked and 16,787 screened only. Objects have 414 complete and 404 in research. Object-008 has 19 complete, 20 in research and one screened only. Restored 251 approvals, leaving 646 including 126 blocked. Next is Gangnido (`Gangnido`), then Ganui and Garum.

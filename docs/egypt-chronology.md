@@ -283,6 +283,8 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the 4.2-kiloyear event (one study's BCE date) / the interval in BP | c. 2200 BCE / c. 4300 – 3800 BP | Weiss 2022; Bini et al. (`eg-139`) |
 | the Seventh and Eighth Dynasties together (conventional) / the Eighth alone (Hornung, Krauss and Warburton) | c. 2181 – 2160 BCE / c. 2150 – 2120 BCE | the Art Institute of Chicago, after Shaw; Bárta (`eg-142`, `eg-143`) |
 | the Ninth and Tenth Dynasties together (conventional) | c. 2160 – 2025 BCE | the Art Institute of Chicago, after Shaw (`eg-145`) |
+| Royal pairs of stelae at Abydos and the stela of Mentuwoser | c. 3000 – 2890 BCE and c. 1944 BCE respectively | O’Connor 1987 and Shaw for the royal pairs, Met 12.184 for the steward’s stela in year 17 of Senusret I (`eg-771`) |
+| Plain cones at Asasif, beginnings of stamping at Thebes and the cone of Abekh | c. 2125 – 1985 BCE, late in the period c. 1580 – 1550 BCE and c. 1550 – 1300 BCE respectively | Barrios Mufrege, Hayes pp. 34–35, Shaw and Met 13.180.42 (`eg-767`) |
 | the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
 | funerary texts first and last attested | c. 2350 BCE, c. 200 – 300 CE | the Oriental Institute's timeline, after Shaw (`eg-155`) |
 | the Coffin Texts, main age (the Middle Kingdom); when they began is debated | c. 2055 – 1650 BCE | the span after Shaw; Dorman; Smith (`eg-156`) |
@@ -954,11 +956,11 @@ eg-763: 2494; 2181; 2160; 2055
 eg-764: 1773; 1650
 eg-765: 1773; 1650
 eg-766: 1479; 1425
-eg-767: 2125; 1985; 1580; 1550
+eg-767: 2125; 1985; 1580; 1550; 1300
 eg-768: 2613; 2494; 2487; 2475
 eg-769: 2558; 2532; 2300; 1504; 1069
 eg-770: 2381; 2323
-eg-771: 3000; 2055; 1650; 1069; 664
+eg-771: 3000; 2890; 1944; 1069; 664
 eg-772: 1956; 1911
 eg-774: 2686; 2160; 1069
 eg-775: 1550; 1295; 1336; 1327

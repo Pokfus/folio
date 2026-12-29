@@ -25529,7 +25529,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nongsa_chiksŏl": "1429",
 "Jeongganbo": "1447",
 "Pak_Yŏn": "1378–1458",
-"Gabinja": "1434",
+"Gabinja": "Casting began on day 12 of lunar month 7, 1434",
 "Choe_Yun-deok": "1376–1445",
 "Sejong_the_Great": "1397 – 1450",
 "Yeomillak": "1447",
@@ -26881,7 +26881,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Farnese_Hercules": "Early 3rd century CE",
 "Fasces": "Roman use into the 6th century CE",
 "Figured_ostracon": "Many Theban examples c. 1550 – 1069 BCE",
-"Four_Treasures_of_the_Study": "Name attested in the 11th century CE"
+"Four_Treasures_of_the_Study": "Name attested in the 11th century CE",
+"Funerary_cone": "Plain Theban examples c. 2125 – 1985 BCE",
+"Funerary_stela": "Royal pairs at Abydos c. 3000 – 2890 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
