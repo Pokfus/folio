@@ -2903,7 +2903,8 @@
     if (!t) return null;
     // A range such as "9th–13th centuries CE" shares the era at the end.
     // Use the first century as in glossTermStart, without changing the displayed period.
-    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)$/i.exec(t);
+    // A disputed date can give each century its own era, spanning BCE and CE.
+    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)(?: to [1-9]\d?(?:st|nd|rd|th) century (?:BCE|BC|CE|AD))?(?: \(disputed\))?$/i.exec(t);
     if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
@@ -40364,7 +40365,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     // In "15 March 44 BCE" only the era distinguishes the short year from the day.
     // Keep the first year even when a later event in the heading supplies the month.
-    const hasMonth = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s);
+    // A numbered month or lunar date can also start with a regnal year or day.
+    const hasMonth = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December|lunar month|month \d{1,2})\b/i.test(s);
     const m = hasMonth ? /\b(\d{3,4}|\d{1,2}(?=\s+(?:BCE|CE)\b))\b/.exec(s) : /(\d{1,5})(?:st|nd|rd|th)?/.exec(s);
     if (!m) return null;
     const n = +m[1], rest = s.slice(m.index + m[0].length), clause = rest.split(/[;,(]/)[0];

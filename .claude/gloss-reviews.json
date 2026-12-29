@@ -13798,7 +13798,7 @@
   "Didarganj_Yakshi": {
     "reviewedOn": "2026-12-29",
     "digest": "01ed7ae605d82eac2ec2",
-    "cardDigest": "38731bacfc12707283f0",
+    "cardDigest": "4c86145ad45dc70fa4a5",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -13817,7 +13817,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Spooner (pp. 107–11), the Patna guide and Coomaraswamy support the early attribution and the Shunga alternative. Hashmi reports the 2nd-century CE proposal. Lal compares Sisupalgarh earrings, without dating the carving. Jayaswal challenges the name in a separate article in the same journal. The 1919 report gives 18 October 1917 for discovery, the guide gives the 19th. Kept both on in-146. Checked Setu’s CC BY-SA 4.0 museum photograph, the base and the missing left arm, the article and related links. No single site for this movable sculpture.",
+    "notes": "Spooner (pp. 107–11), the Patna guide and Coomaraswamy support the early attribution and the Shunga alternative. Hashmi reports the 2nd-century CE proposal. Lal compares Sisupalgarh earrings, without dating the carving. Jayaswal challenges the name in a separate article in the same journal. The 1919 report gives 18 October 1917 for discovery, the guide gives the 19th. Kept both on in-146. Checked Setu’s CC BY-SA 4.0 museum photograph, the base and the missing left arm, the article and related links. No single site for this movable sculpture. The date line on in-146 now gives the disputed span as c. 300 BCE – 200 CE, the bounds of the proposed centuries. Checked that the glossary and card sorts use the earliest proposal and keep the discovery in its own row.",
     "issues": [],
     "history": [
       {
@@ -13843,6 +13843,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Spooner describes the riverbank find and polish. Coomaraswamy plate 17 allows a later date. Checked the Bihar Museum listing and in-146. Keep the date open for this movable sculpture. Setu’s CC BY-SA 4.0 photograph shows the whisk.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-29",
+        "digest": "01ed7ae605d82eac2ec2",
+        "cardDigest": "38731bacfc12707283f0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Spooner (pp. 107–11), the Patna guide and Coomaraswamy support the early attribution and the Shunga alternative. Hashmi reports the 2nd-century CE proposal. Lal compares Sisupalgarh earrings, without dating the carving. Jayaswal challenges the name in a separate article in the same journal. The 1919 report gives 18 October 1917 for discovery, the guide gives the 19th. Kept both on in-146. Checked Setu’s CC BY-SA 4.0 museum photograph, the base and the missing left arm, the article and related links. No single site for this movable sculpture.",
         "issues": []
       }
     ]

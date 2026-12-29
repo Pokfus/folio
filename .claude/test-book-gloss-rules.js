@@ -36,6 +36,10 @@ const T = [["c. 145 – 86 BCE", -145], ["1881–1936", 1881], ["7 December 1941
   ["9th century CE", 801], ["c. 3,100 – 30 BCE", -3100], ["29 BCE – 9 CE", -29], ["c. 2.6 Mya – 11,500 BP", -1000000], ["Iron Age – Roman period", null], ["from 1940", 1940]];
 T.push(["c. 4.568 – 4.567 Gya", -1000000]);
 const earlyDates = [
+  ["3rd century BCE to 2nd century CE (disputed)", -300],
+  ["12th day of the 11th lunar month, 1463", 1463],
+  ["Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)", -1400],
+  ["Year 1, month 3, day 19", null],
   ["Awarded January 27 BCE · dedication date disputed", -27], ["15 March 44 BCE", -44],
   ["April 69 CE", 69], ["voted 13 BCE; dedicated 30 January 9 BCE", -13],
   ["Early forms c. 1550–1295 BCE · still used in Roman Egypt", -1550], ["In literary use by c. 85 CE", 85],

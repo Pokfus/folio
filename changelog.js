@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2437", released: "2026-12-29T17:53Z" };
+window.FOLIO_VERSION = { v: "1.2438", released: "2026-12-29T18:02Z" };
 
 window.CHANGELOG = [
   {
@@ -57,7 +57,7 @@ window.CHANGELOG = [
       "On <b>Home</b>, green ticks celebrate finished games and decks, while perfect games and fully learned decks earn a sparkling gold star.",
       "The <b>Psychology</b> collection gains 200 cards, 195 new glossary entries and five updated entries.",
       "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
-      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",,
+      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",
       "The <b>4 Vesta</b> card now shows a mosaic from Dawn and links to the asteroid’s article. The Roman card still covers the goddess.",
       "Revised 74 <b>Glossary</b> entries with 45 clearer dates and periods, new sources, illustrations and photo credits.",
       "A Roman name no longer opens the glossary entry for a boarding bridge.",
@@ -66,7 +66,8 @@ window.CHANGELOG = [
       "Sorting the <b>Glossary</b> by date now puts entries dated to a century or a range of centuries in chronological order.",
       "The <b>Glossary</b> now sorts ages in millions and billions of years correctly. The Calico card explains when Britain restricted the use of printed cottons.",
       "The early archery card now maps finds from Uzbekistan, and the Bukhansan card explains why scholars favour late 568.",
-      "In <b>History</b> and <b>Science</b>, long-press an active collection or deck on Home to turn on <b>Data questions</b> and practise dates after learning each card."
+      "In <b>History</b> and <b>Science</b>, long-press an active collection or deck on Home to turn on <b>Data questions</b> and practise dates after learning each card.",
+      "The <b>Didarganj Yakshi</b> now sorts by its disputed carving period, and Library links recognise lunar dates and Egyptian regnal years."
     ]
   },
   {
