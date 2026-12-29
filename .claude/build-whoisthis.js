@@ -50,6 +50,7 @@ const EXCLUDE = {
   "rm-441": "the fleet's cistern at Misenum, not Anicetus",
   "ru-045": "a monument to Prince Mal, not Igor",
   "ww2-382": "a group photograph of Weidling and his staff: no single face to name",
+  "ko-847": "Kim Young-sam and Kim Dae-jung face each other, and either could be the answer",
 };
 
 const fold = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
