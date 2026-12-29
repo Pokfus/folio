@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2443 · ongoing.** 18,032 terms, 510 complete, 541 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2444 · ongoing.** 18,032 terms, 513 complete, 538 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Enzyme (`Enzyme`), then Enzyme inhibitor and Epitaph. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Ergosterol (`Ergosterol`), then Eunbyeong and Euphronios Krater. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1083,3 +1083,12 @@ The 17,834 terms include 510 complete, 541 in research, 194 blocked and 16,589 s
 **29 December 2026 · 1.2443 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated main through `2cb07d390`, including History question phrasing in #1296, Korea #1290 and Psychology #1295. The 198 new terms enter screening. Only *Homeostasis* and *Ego depletion* changed among existing terms. Neither had an individual review. Compared every row with both parents and retained all 1,245 reviews. The two branches both excluded the same ko-847 group portrait. Kept the article decisions for rm-390 and eg-941 and reconciled the total to 13,179 links on 15,182 cards.
 
 The 18,032 terms in 472 batches include 510 complete, 541 in research, 194 blocked and 16,787 screened only. All 230 approvals stand. Of 667 reassessments left, 126 are blocked. Object-007 has 33 complete, six in research and one screened only. Next is Enzyme (`Enzyme`), then Enzyme inhibitor and Epitaph.
+
+**29 December 2026 · 1.2444 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three five-sentence entries of 103, 108 and 103 words with 16 open references. Verified the three paired cards and both readers at 390 and 1280 pixels in light and dark themes. No single period or place applies to these molecular classes or to a form of writing used across many cultures.
+
+* **Enzyme and Enzyme inhibitor.** Checked RNA catalysis, reversible reactions, digestion and feedback. Distinguished the sugar diagram from the ribbon model and identified the inhibitor diagram as one example of competition. Updated bio-080 and bio-087, including removal of unsupported generalisations about enzyme specificity and medicines.
+* **Epitaph.** Lim and Ueda distinguish the Ye family inscriptions and their claims about origins. Replaced an unverified count and a single start date on ko-093 with two separate defeats, Baekje in 660 CE and Goguryeo in 668 CE. Master Xu’s slab of 689 CE illustrates a Chinese comparison. The Met’s CC0 photograph appears in the popup and already serves ko-923. Removed the link to modern China in this historical context.
+
+Run 52605030301 had 27 failing browser suites. Of these, 26 also failed on main in 52576760632. The additional Reading room suite opened Meditations instead of the Republic by double click and by the pane button. Both assertions reproduced locally on unmodified d00558096 and 2cb07d390, as well as 1988b9add and 4d488ce15, each 91/93. No gate changed.
+
+The 18,032 terms include 513 complete, 538 in research, 194 blocked and 16,787 screened only. Objects have 396 complete and 422 in research. Object-007 has 36 complete, 3 in research and one screened only. Restored 233 approvals, leaving 664 including 126 blocked. Next is Ergosterol (`Ergosterol`), then Eunbyeong and Euphronios Krater.

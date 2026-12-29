@@ -2158,6 +2158,7 @@
     Egyptian_statue_of_Darius_the_Great: ["Egypt"], // Achaemenid rule.
     Emakimono: ["Japan"], "jp-165": ["Japan"], // The artistic tradition.
     Enigma_machine: ["Germany"], "ww2-897": ["Germany", "Great_Britain", "Wheel"], // Wartime services and rotors.
+    Epitaph: ["China"], "ko-093": ["China"], // Tang China.
     Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
