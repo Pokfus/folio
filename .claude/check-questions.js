@@ -47,8 +47,6 @@
 "use strict";
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
-global.window = {};
-require(path.join(ROOT, "data.js"));
 
 const VERBOSE = process.argv.includes("--verbose");
 const MIN = 20, MAX = 34;
@@ -91,6 +89,34 @@ const words = s =>
   s.replace(/<[^>]*>/g, " ").replace(IMPERIAL_PAREN, " ")
    .replace(/\s+/g, " ").trim().split(" ").filter(w => COUNTS_AS_WORD.test(w)).length;
 
+// Generated study questions can use the same checks without loading the catalogue.
+function checkQuestion(q, tag, fails, isDraw = false, short = false) {
+  const p = plain(q);
+
+  if (!isDraw && !BLANK_RX.test(q)) fails.push([tag, "no blank", p]);
+  if (isDraw && BLANK_RX.test(q)) fails.push([tag, "a draw card's prompt carries no blank", p]);
+
+  const stops = (p.match(/[.!?](?:\s|$)/g) || []).length;
+  if (stops > 1) fails.push([tag, "more than one sentence", p]);
+  if (stops < 1) fails.push([tag, "no closing stop", p]);
+
+  if (CATAPHORA.test(p) && !DUMMY_IT.test(p))
+    fails.push([tag, "opens on a pronoun that only the answer can resolve", p]);
+
+  const w = words(q);
+  const lo = short ? MAP_MIN : MIN, hi = short ? MAP_MAX : MAX;
+  if (w < lo || w > hi)
+    fails.push([tag, `${w} words (want ${lo}–${hi}${short ? ", picture card" : ""})`, p]);
+
+  if (!short && new RegExp(BLANK_RX.source + "\\s*[.!?]?\\s*$").test(q))
+    fails.push([tag, "blank at the end of the sentence", p]);
+}
+
+module.exports = { checkQuestion, words };
+if (require.main !== module) return;
+
+global.window = {};
+require(path.join(ROOT, "data.js"));
 const fails = [];
 let checked = 0, mapCards = 0, artCards = 0, flagCards = 0, drawCards = 0;
 
@@ -115,26 +141,8 @@ for (const c of window.CARD_DATA) {
     if (typeof q !== "string" || !q.trim()) return;
     checked++;
     const tag = `${c.id} q${i}`;
-    const p = plain(q);
-
-    if (!isDraw && !BLANK_RX.test(q)) fails.push([tag, "no blank", p]);
-    if (isDraw && BLANK_RX.test(q)) fails.push([tag, "a draw card's prompt carries no blank", p]);
-
-    const stops = (p.match(/[.!?](?:\s|$)/g) || []).length;
-    if (stops > 1) fails.push([tag, "more than one sentence", p]);
-    if (stops < 1) fails.push([tag, "no closing stop", p]);
-
-    if (CATAPHORA.test(p) && !DUMMY_IT.test(p))
-      fails.push([tag, "opens on a pronoun that only the answer can resolve", p]);
-
-    const w = words(q);
     const short = isMap || isFlag || isDraw;
-    const lo = short ? MAP_MIN : MIN, hi = short ? MAP_MAX : MAX;
-    if (w < lo || w > hi)
-      fails.push([tag, `${w} words (want ${lo}–${hi}${short ? ", picture card" : ""})`, p]);
-
-    if (!short && new RegExp(BLANK_RX.source + "\\s*[.!?]?\\s*$").test(q))
-      fails.push([tag, "blank at the end of the sentence", p]);
+    checkQuestion(q, tag, fails, isDraw, short);
   });
 }
 
