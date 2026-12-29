@@ -1838,7 +1838,9 @@
     CSS_Alabama: ["Alabama"],
     Chinese_gold_yuan: ["Yuan_dynasty"],
     Colossus_of_Nero: ["Romani_people"],
-    Dakhla_Stela: ["Mut"],
+    Dakhla_Stela: ["Mut", "Lyon"], // Mut is the town and Lyons the officer.
+    "art-051": ["Rama"], // Daya Ram Sahni
+    "in-021": ["Rama", "Indus_River"], // Sahni and the cities of the Indus civilisation
     Dream_Stele: ["Sphinx"],
     Dunhuang_Star_Chart: ["Great_Britain"],
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],

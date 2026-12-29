@@ -22223,7 +22223,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Menkaure_and_His_Queen": "c. 2490–2472 BCE",
 "The_Seated_Scribe": "c. 2675–2545 BCE",
 "Ti_Watching_a_Hippopotamus_Hunt": "c. 2420–2389 BCE",
-"Dancing_Girl_(prehistoric_sculpture)": "c. 2700 – 2100 BCE",
+"Dancing_Girl_(prehistoric_sculpture)": "c. 2700–2100 BCE (National Museum, New Delhi)",
 "Mask_of_Sargon": "c. 2300 – 2159 BCE",
 "Victory_Stele_of_Naram-Sin": "c. 2254 – 2218 BCE",
 "Gudea_statue_B": "c. 2130 – 2090 BCE",
@@ -24485,7 +24485,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gaius_(jurist)": "2nd century CE",
 "Battle_of_the_Silarius_River": "71 BCE",
 "Old_South_Meeting_House": "1729",
-"Dartmouth_(ship)": "1767–1774",
+"Dartmouth_(ship)": "Launched 1767, lost November 1774",
 "Alsace–Lorraine": "1871–1918",
 "Council_of_the_League_of_Nations": "1920–1946",
 "Umayyad_state_of_Córdoba": "756–1031",
@@ -26279,7 +26279,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cosmetic_palette": "Badarian mudstone palettes, c. 4400–3900 BCE",
 "Crook_and_flail": "Paired in royal jubilees by the 5th Dynasty, c. 2494–2345 or 2465–2323 BCE",
 "Cross_of_Honour_of_the_German_Mother": "Instituted 16 December 1938",
-"Dahshur_boats": "Reign of Senusret III, c. 1878–1840 or 1870–1831 BCE"
+"Dahshur_boats": "Reign of Senusret III, c. 1878–1840 or 1870–1831 BCE",
+"Dakhla_Stela": "10th century BCE, probably year 5 of Shoshenq I"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
