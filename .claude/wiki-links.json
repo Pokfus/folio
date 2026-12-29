@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T15:33Z",
+ "generated": "2026-12-29T19:32Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11154,
-  "redirect-broader": 1038,
-  "redirect-variant": 583,
-  "section-redirect": 242,
-  "none": 1501,
-  "disambig-resolved": 112,
-  "disambiguation": 118,
-  "list-page": 9,
+  "ok": 11316,
+  "redirect-broader": 1067,
+  "redirect-variant": 590,
+  "section-redirect": 268,
+  "none": 1572,
+  "disambig-resolved": 113,
+  "disambiguation": 120,
+  "list-page": 11,
   "undefined": 2,
   "search-match": 13,
   "no-article": 9,
@@ -115222,6 +115222,2643 @@
     "Romanization of Korean (North Korea)",
     "Revised Romanization of Korean",
     "List of monarchs of Korea"
+   ]
+  },
+  "astro-401": {
+   "answer": "interstellar molecule",
+   "title": null,
+   "url": null,
+   "via": "glossary",
+   "status": "list-page",
+   "from": "Interstellar molecule",
+   "target": "List of interstellar and circumstellar molecules"
+  },
+  "astro-402": {
+   "answer": "H II region",
+   "title": "H II region",
+   "url": "https://en.wikipedia.org/wiki/H_II_region",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-403": {
+   "answer": "emission nebula",
+   "title": "Emission nebula",
+   "url": "https://en.wikipedia.org/wiki/Emission_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-404": {
+   "answer": "reflection nebula",
+   "title": "Reflection nebula",
+   "url": "https://en.wikipedia.org/wiki/Reflection_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-405": {
+   "answer": "dark nebula",
+   "title": "Dark nebula",
+   "url": "https://en.wikipedia.org/wiki/Dark_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-406": {
+   "answer": "21-centimetre line",
+   "title": "Hydrogen line",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen_line",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "21-centimetre line"
+  },
+  "astro-407": {
+   "answer": "phases of the interstellar medium",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Interstellar medium",
+    "Phases of ice",
+    "Solar System",
+    "Interstellar cloud",
+    "Outer space"
+   ]
+  },
+  "astro-408": {
+   "answer": "interstellar magnetic field",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-409": {
+   "answer": "cosmic ray",
+   "title": "Cosmic ray",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_ray",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-410": {
+   "answer": "superbubble",
+   "title": "Superbubble",
+   "url": "https://en.wikipedia.org/wiki/Superbubble",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-411": {
+   "answer": "galactic fountain",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy",
+    "Galactic corona",
+    "Milky Way",
+    "High-velocity cloud",
+    "Abell 2597"
+   ]
+  },
+  "astro-412": {
+   "answer": "astrochemistry",
+   "title": "Astrochemistry",
+   "url": "https://en.wikipedia.org/wiki/Astrochemistry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-413": {
+   "answer": "extinction curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extinction (astronomy)",
+    "Photometry (astronomy)",
+    "Glossary of astronomy",
+    "Asterism (astronomy)",
+    "Supernova"
+   ]
+  },
+  "astro-414": {
+   "answer": "interstellar polarisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic dust",
+    "3I/ATLAS",
+    "Astrophysical maser",
+    "Cosmic microwave background",
+    "Polarization (waves)"
+   ]
+  },
+  "astro-415": {
+   "answer": "interstellar matter cycle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic dust",
+    "Sun",
+    "List of unsolved problems in astronomy",
+    "Glossary of astronomy",
+    "Astronomy"
+   ]
+  },
+  "astro-416": {
+   "answer": "nuclear fusion",
+   "title": "Nuclear fusion",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_fusion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-417": {
+   "answer": "nuclear binding energy",
+   "title": "Nuclear binding energy",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-418": {
+   "answer": "quantum tunnelling",
+   "title": "Quantum tunnelling",
+   "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-419": {
+   "answer": "CNO cycle",
+   "title": "CNO cycle",
+   "url": "https://en.wikipedia.org/wiki/CNO_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-420": {
+   "answer": "hydrogen burning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Hydrogen burning",
+   "target": "Stellar nucleosynthesis#Hydrogen fusion"
+  },
+  "astro-421": {
+   "answer": "triple-alpha process",
+   "title": "Triple-alpha process",
+   "url": "https://en.wikipedia.org/wiki/Triple-alpha_process",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-422": {
+   "answer": "helium burning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-423": {
+   "answer": "advanced burning stages",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Carbon-burning process",
+    "Silicon-burning process",
+    "Stellar nucleosynthesis",
+    "Glossary of astronomy",
+    "Stellar evolution"
+   ]
+  },
+  "astro-424": {
+   "answer": "silicon burning",
+   "title": "Silicon-burning process",
+   "url": "https://en.wikipedia.org/wiki/Silicon-burning_process",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Silicon burning"
+  },
+  "astro-425": {
+   "answer": "iron peak",
+   "title": "Iron peak",
+   "url": "https://en.wikipedia.org/wiki/Iron_peak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-426": {
+   "answer": "s-process",
+   "title": "S-process",
+   "url": "https://en.wikipedia.org/wiki/S-process",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-427": {
+   "answer": "r-process",
+   "title": "R-process",
+   "url": "https://en.wikipedia.org/wiki/R-process",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-428": {
+   "answer": "gold",
+   "title": "Gold",
+   "url": "https://en.wikipedia.org/wiki/Gold",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-429": {
+   "answer": "mass-8 gap",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar black hole",
+    "List of lower mass gap objects",
+    "WISPIT 2",
+    "AS 209",
+    "Glossary of astronomy"
+   ]
+  },
+  "astro-430": {
+   "answer": "carbon",
+   "title": "Carbon",
+   "url": "https://en.wikipedia.org/wiki/Carbon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-431": {
+   "answer": "oxygen",
+   "title": "Oxygen",
+   "url": "https://en.wikipedia.org/wiki/Oxygen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-432": {
+   "answer": "cosmic abundance",
+   "title": "Abundance of the chemical elements",
+   "url": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cosmic abundance"
+  },
+  "astro-433": {
+   "answer": "age–metallicity relation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Metallicity",
+    "List of unsolved problems in astronomy",
+    "Astronomy",
+    "Epsilon Eridani",
+    "List of largest stars"
+   ]
+  },
+  "astro-434": {
+   "answer": "cosmic ray spallation",
+   "title": "Cosmic ray spallation",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_ray_spallation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-435": {
+   "answer": "nova nucleosynthesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar nucleosynthesis",
+    "Nucleosynthesis",
+    "Quark-nova",
+    "Supernova",
+    "Outline of astronomy"
+   ]
+  },
+  "astro-436": {
+   "answer": "galactic chemical evolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extinction (astronomy)",
+    "Glossary of astronomy",
+    "Galactic habitable zone",
+    "List of unsolved problems in astronomy",
+    "Outline of astronomy"
+   ]
+  },
+  "astro-437": {
+   "answer": "chemical tagging",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yuan-Sen Ting",
+    "Joss Bland-Hawthorn",
+    "HAT-P-4",
+    "HD 20367",
+    "(α/Fe) versus (Fe/H) diagram"
+   ]
+  },
+  "astro-438": {
+   "answer": "stellar neutrino",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Neutrino astronomy",
+    "Stellar classification",
+    "Astronomy",
+    "Stellar nucleosynthesis",
+    "Astrophysics"
+   ]
+  },
+  "astro-439": {
+   "answer": "radiative diffusion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Radiative zone",
+    "Astronomy",
+    "Radiative levitation",
+    "Opacity",
+    "Diffusion damping"
+   ]
+  },
+  "astro-440": {
+   "answer": "nuclear timescale",
+   "title": "Nuclear timescale",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_timescale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-441": {
+   "answer": "hydrogen shell burning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Red giant",
+    "Asymptotic giant branch",
+    "Stellar nucleosynthesis",
+    "Helium flash",
+    "Deuterium fusion"
+   ]
+  },
+  "astro-442": {
+   "answer": "red giant",
+   "title": "Red giant",
+   "url": "https://en.wikipedia.org/wiki/Red_giant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-443": {
+   "answer": "helium flash",
+   "title": "Helium flash",
+   "url": "https://en.wikipedia.org/wiki/Helium_flash",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-444": {
+   "answer": "subgiant branch",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Subgiant branch",
+   "target": "Subgiant#Subgiant branch"
+  },
+  "astro-445": {
+   "answer": "thermal pulse",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Thermal pulse",
+   "target": "Asymptotic giant branch#AGB stage"
+  },
+  "astro-446": {
+   "answer": "dredge-up",
+   "title": "Dredge-up",
+   "url": "https://en.wikipedia.org/wiki/Dredge-up",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-447": {
+   "answer": "stellar mass loss",
+   "title": "Stellar mass loss",
+   "url": "https://en.wikipedia.org/wiki/Stellar_mass_loss",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-448": {
+   "answer": "planetary nebula",
+   "title": "Planetary nebula",
+   "url": "https://en.wikipedia.org/wiki/Planetary_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-449": {
+   "answer": "Dumbbell Nebula",
+   "title": "Dumbbell Nebula",
+   "url": "https://en.wikipedia.org/wiki/Dumbbell_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-450": {
+   "answer": "Ring Nebula",
+   "title": "Ring Nebula",
+   "url": "https://en.wikipedia.org/wiki/Ring_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-451": {
+   "answer": "white dwarf",
+   "title": "White dwarf",
+   "url": "https://en.wikipedia.org/wiki/White_dwarf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-452": {
+   "answer": "electron degeneracy pressure",
+   "title": "Electron degeneracy pressure",
+   "url": "https://en.wikipedia.org/wiki/Electron_degeneracy_pressure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-453": {
+   "answer": "Chandrasekhar limit",
+   "title": "Chandrasekhar limit",
+   "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-454": {
+   "answer": "white dwarf luminosity function",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "White dwarf luminosity function",
+   "target": "Luminosity function (astronomy)#White dwarf luminosity function"
+  },
+  "astro-455": {
+   "answer": "future of the Sun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Future of the Sun",
+   "target": "Sun#Life phases"
+  },
+  "astro-456": {
+   "answer": "future of Earth",
+   "title": "Future of Earth",
+   "url": "https://en.wikipedia.org/wiki/Future_of_Earth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-457": {
+   "answer": "carbon star",
+   "title": "Carbon star",
+   "url": "https://en.wikipedia.org/wiki/Carbon_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-458": {
+   "answer": "OH/IR star",
+   "title": "OH/IR star",
+   "url": "https://en.wikipedia.org/wiki/OH%2FIR_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-459": {
+   "answer": "post-AGB star",
+   "title": "Post-AGB star",
+   "url": "https://en.wikipedia.org/wiki/Post-AGB_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-460": {
+   "answer": "initial–final mass relation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of unsolved problems in astronomy",
+    "Astronomy",
+    "Glossary of astronomy",
+    "Star",
+    "Chandrasekhar limit"
+   ]
+  },
+  "astro-461": {
+   "answer": "supernova",
+   "title": "Supernova",
+   "url": "https://en.wikipedia.org/wiki/Supernova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-462": {
+   "answer": "core-collapse supernova",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Core-collapse supernova",
+   "target": "Supernova#Core collapse"
+  },
+  "astro-463": {
+   "answer": "Type Ia supernova",
+   "title": "Type Ia supernova",
+   "url": "https://en.wikipedia.org/wiki/Type_Ia_supernova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-464": {
+   "answer": "supernova classification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Supernova",
+    "Type Ia supernova",
+    "History of supernova observation",
+    "Guest star (astronomy)",
+    "Stellar classification"
+   ]
+  },
+  "astro-465": {
+   "answer": "Type Ia supernova progenitor",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Type Ia supernova",
+    "Kepler's Supernova",
+    "Supernova",
+    "Type II supernova",
+    "Type Ib and Ic supernovae"
+   ]
+  },
+  "astro-466": {
+   "answer": "supernova light curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-467": {
+   "answer": "Supernova 1987A",
+   "title": "SN 1987A",
+   "url": "https://en.wikipedia.org/wiki/SN_1987A",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Supernova 1987A"
+  },
+  "astro-468": {
+   "answer": "historical supernova",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kepler's Supernova",
+    "Supernova",
+    "SN 1572",
+    "Historical astronomy",
+    "History of supernova observation"
+   ]
+  },
+  "astro-469": {
+   "answer": "supernova remnant",
+   "title": "Supernova remnant",
+   "url": "https://en.wikipedia.org/wiki/Supernova_remnant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-470": {
+   "answer": "Crab Nebula",
+   "title": "Crab Nebula",
+   "url": "https://en.wikipedia.org/wiki/Crab_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-471": {
+   "answer": "Cassiopeia A",
+   "title": "Cassiopeia A",
+   "url": "https://en.wikipedia.org/wiki/Cassiopeia_A",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-472": {
+   "answer": "neutron star",
+   "title": "Neutron star",
+   "url": "https://en.wikipedia.org/wiki/Neutron_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-473": {
+   "answer": "neutron star matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Strange star",
+    "Quark star",
+    "Neutron star",
+    "Black hole",
+    "Compact object"
+   ]
+  },
+  "astro-474": {
+   "answer": "pulsar",
+   "title": "Pulsar",
+   "url": "https://en.wikipedia.org/wiki/Pulsar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-475": {
+   "answer": "PSR B1919+21",
+   "title": "PSR B1919+21",
+   "url": "https://en.wikipedia.org/wiki/PSR_B1919%2B21",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-476": {
+   "answer": "millisecond pulsar",
+   "title": "Millisecond pulsar",
+   "url": "https://en.wikipedia.org/wiki/Millisecond_pulsar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-477": {
+   "answer": "magnetar",
+   "title": "Magnetar",
+   "url": "https://en.wikipedia.org/wiki/Magnetar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-478": {
+   "answer": "pulsar timing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Pulsar timing",
+   "target": "Methods of detecting exoplanets#Pulsar timing"
+  },
+  "astro-479": {
+   "answer": "Hulse–Taylor binary",
+   "title": "Hulse–Taylor pulsar",
+   "url": "https://en.wikipedia.org/wiki/Hulse%E2%80%93Taylor_pulsar",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hulse–Taylor binary"
+  },
+  "astro-480": {
+   "answer": "neutron star merger",
+   "title": "Neutron star merger",
+   "url": "https://en.wikipedia.org/wiki/Neutron_star_merger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-481": {
+   "answer": "kilonova",
+   "title": "Kilonova",
+   "url": "https://en.wikipedia.org/wiki/Kilonova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-482": {
+   "answer": "black hole",
+   "title": "Black hole",
+   "url": "https://en.wikipedia.org/wiki/Black_hole",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-483": {
+   "answer": "event horizon",
+   "title": "Event horizon",
+   "url": "https://en.wikipedia.org/wiki/Event_horizon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-484": {
+   "answer": "stellar-mass black hole",
+   "title": "Stellar black hole",
+   "url": "https://en.wikipedia.org/wiki/Stellar_black_hole",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Stellar-mass black hole"
+  },
+  "astro-485": {
+   "answer": "X-ray binary",
+   "title": "X-ray binary",
+   "url": "https://en.wikipedia.org/wiki/X-ray_binary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-486": {
+   "answer": "accretion disc",
+   "title": "Accretion disk",
+   "url": "https://en.wikipedia.org/wiki/Accretion_disk",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Accretion disc"
+  },
+  "astro-487": {
+   "answer": "hypernova",
+   "title": "Hypernova",
+   "url": "https://en.wikipedia.org/wiki/Hypernova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-488": {
+   "answer": "gamma-ray burst",
+   "title": "Gamma-ray burst",
+   "url": "https://en.wikipedia.org/wiki/Gamma-ray_burst",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-489": {
+   "answer": "stellar remnant",
+   "title": "Compact object",
+   "url": "https://en.wikipedia.org/wiki/Compact_object",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Stellar remnant"
+  },
+  "astro-490": {
+   "answer": "strong-field test of gravity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gravity",
+    "Tests of general relativity",
+    "Quantum gravity",
+    "Equivalence principle",
+    "Newton's law of universal gravitation"
+   ]
+  },
+  "astro-491": {
+   "answer": "exoplanet",
+   "title": "Exoplanet",
+   "url": "https://en.wikipedia.org/wiki/Exoplanet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-492": {
+   "answer": "PSR B1257+12",
+   "title": "PSR B1257+12",
+   "url": "https://en.wikipedia.org/wiki/PSR_B1257%2B12",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-493": {
+   "answer": "51 Pegasi b",
+   "title": "51 Pegasi b",
+   "url": "https://en.wikipedia.org/wiki/51_Pegasi_b",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-494": {
+   "answer": "radial velocity method",
+   "title": "Doppler spectroscopy",
+   "url": "https://en.wikipedia.org/wiki/Doppler_spectroscopy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Radial velocity method"
+  },
+  "astro-495": {
+   "answer": "transit method",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Transit method",
+   "target": "Methods of detecting exoplanets#Transit photometry"
+  },
+  "astro-496": {
+   "answer": "Kepler space telescope",
+   "title": "Kepler space telescope",
+   "url": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-497": {
+   "answer": "TESS",
+   "title": "Transiting Exoplanet Survey Satellite",
+   "url": "https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "TESS"
+  },
+  "astro-498": {
+   "answer": "transit timing variation",
+   "title": "Transit-timing variation",
+   "url": "https://en.wikipedia.org/wiki/Transit-timing_variation",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Transit timing variation"
+  },
+  "astro-499": {
+   "answer": "direct imaging",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Direct imaging",
+   "target": "Methods of detecting exoplanets#Direct imaging"
+  },
+  "astro-500": {
+   "answer": "gravitational microlensing",
+   "title": "Gravitational microlensing",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_microlensing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-401": {
+   "answer": "group selection",
+   "title": "Group selection",
+   "url": "https://en.wikipedia.org/wiki/Group_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-402": {
+   "answer": "gene-centred view of evolution",
+   "title": "Gene-centered view of evolution",
+   "url": "https://en.wikipedia.org/wiki/Gene-centered_view_of_evolution",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gene-centred view of evolution"
+  },
+  "bio-403": {
+   "answer": "biological altruism",
+   "title": "Altruism (biology)",
+   "url": "https://en.wikipedia.org/wiki/Altruism_(biology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Biological altruism"
+  },
+  "bio-404": {
+   "answer": "evolution of sex",
+   "title": "Evolution of sexual reproduction",
+   "url": "https://en.wikipedia.org/wiki/Evolution_of_sexual_reproduction",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Evolution of sex"
+  },
+  "bio-405": {
+   "answer": "evolution of ageing",
+   "title": "Evolution of ageing",
+   "url": "https://en.wikipedia.org/wiki/Evolution_of_ageing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-406": {
+   "answer": "species concept",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Species concept",
+   "target": "Species#The species problem"
+  },
+  "bio-407": {
+   "answer": "biological species concept",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Biological species concept",
+   "target": "Species#Mayr.27s biological species concept"
+  },
+  "bio-408": {
+   "answer": "reproductive isolation",
+   "title": "Reproductive isolation",
+   "url": "https://en.wikipedia.org/wiki/Reproductive_isolation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-409": {
+   "answer": "prezygotic and postzygotic barriers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Reproductive isolation",
+    "Reinforcement (speciation)",
+    "Glossary of genetics and evolutionary biology",
+    "Eukaryote hybrid genome",
+    "Allopatric speciation"
+   ]
+  },
+  "bio-410": {
+   "answer": "speciation",
+   "title": "Speciation",
+   "url": "https://en.wikipedia.org/wiki/Speciation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-411": {
+   "answer": "allopatric speciation",
+   "title": "Allopatric speciation",
+   "url": "https://en.wikipedia.org/wiki/Allopatric_speciation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-412": {
+   "answer": "sympatric speciation",
+   "title": "Sympatric speciation",
+   "url": "https://en.wikipedia.org/wiki/Sympatric_speciation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-413": {
+   "answer": "adaptive radiation",
+   "title": "Adaptive radiation",
+   "url": "https://en.wikipedia.org/wiki/Adaptive_radiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-414": {
+   "answer": "ring species",
+   "title": "Ring species",
+   "url": "https://en.wikipedia.org/wiki/Ring_species",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-415": {
+   "answer": "hybridisation",
+   "title": "Hybrid (biology)",
+   "url": "https://en.wikipedia.org/wiki/Hybrid_(biology)",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Hybridisation"
+  },
+  "bio-416": {
+   "answer": "macroevolution",
+   "title": "Macroevolution",
+   "url": "https://en.wikipedia.org/wiki/Macroevolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-417": {
+   "answer": "geological timescale",
+   "title": "Geologic time scale",
+   "url": "https://en.wikipedia.org/wiki/Geologic_time_scale",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Geological timescale"
+  },
+  "bio-418": {
+   "answer": "mass extinction",
+   "title": "Extinction event",
+   "url": "https://en.wikipedia.org/wiki/Extinction_event",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mass extinction"
+  },
+  "bio-419": {
+   "answer": "Cambrian explosion",
+   "title": "Cambrian explosion",
+   "url": "https://en.wikipedia.org/wiki/Cambrian_explosion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-420": {
+   "answer": "colonisation of land",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Colonization of land",
+   "target": "History of life#Colonization of land"
+  },
+  "bio-421": {
+   "answer": "major transitions in evolution",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-422": {
+   "answer": "abiogenesis",
+   "title": "Abiogenesis",
+   "url": "https://en.wikipedia.org/wiki/Abiogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-423": {
+   "answer": "RNA world hypothesis",
+   "title": "RNA world",
+   "url": "https://en.wikipedia.org/wiki/RNA_world",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "RNA world hypothesis"
+  },
+  "bio-424": {
+   "answer": "human evolution",
+   "title": "Human evolution",
+   "url": "https://en.wikipedia.org/wiki/Human_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-425": {
+   "answer": "taphonomy",
+   "title": "Taphonomy",
+   "url": "https://en.wikipedia.org/wiki/Taphonomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-426": {
+   "answer": "phylogeny",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-427": {
+   "answer": "phylogenetic tree",
+   "title": "Phylogenetic tree",
+   "url": "https://en.wikipedia.org/wiki/Phylogenetic_tree",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-428": {
+   "answer": "cladogram",
+   "title": "Cladogram",
+   "url": "https://en.wikipedia.org/wiki/Cladogram",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-429": {
+   "answer": "cladistics",
+   "title": "Cladistics",
+   "url": "https://en.wikipedia.org/wiki/Cladistics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-430": {
+   "answer": "monophyly",
+   "title": "Monophyly",
+   "url": "https://en.wikipedia.org/wiki/Monophyly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-431": {
+   "answer": "synapomorphy",
+   "title": "Apomorphy and synapomorphy",
+   "url": "https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Synapomorphy"
+  },
+  "bio-432": {
+   "answer": "molecular phylogenetics",
+   "title": "Molecular phylogenetics",
+   "url": "https://en.wikipedia.org/wiki/Molecular_phylogenetics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-433": {
+   "answer": "sequence alignment",
+   "title": "Sequence alignment",
+   "url": "https://en.wikipedia.org/wiki/Sequence_alignment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-434": {
+   "answer": "maximum parsimony and maximum likelihood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Maximum parsimony",
+    "Computational phylogenetics",
+    "Occam's razor",
+    "Bayesian inference in phylogeny",
+    "List of statistics articles"
+   ]
+  },
+  "bio-435": {
+   "answer": "horizontal gene transfer",
+   "title": "Horizontal gene transfer",
+   "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-436": {
+   "answer": "three-domain system",
+   "title": "Three-domain system",
+   "url": "https://en.wikipedia.org/wiki/Three-domain_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-437": {
+   "answer": "last universal common ancestor",
+   "title": "Last universal common ancestor",
+   "url": "https://en.wikipedia.org/wiki/Last_universal_common_ancestor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-438": {
+   "answer": "tree of life",
+   "title": "Tree of life (biology)",
+   "url": "https://en.wikipedia.org/wiki/Tree_of_life_(biology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-439": {
+   "answer": "phylogenetic classification",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-440": {
+   "answer": "divergence dating",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Molecular clock",
+    "Historical linguistics",
+    "Taxonomy (biology)",
+    "Tip dating",
+    "Early modern human"
+   ]
+  },
+  "bio-441": {
+   "answer": "taxonomy",
+   "title": "Taxonomy (biology)",
+   "url": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-442": {
+   "answer": "taxonomic hierarchy",
+   "title": "Taxonomic rank",
+   "url": "https://en.wikipedia.org/wiki/Taxonomic_rank",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-443": {
+   "answer": "binomial nomenclature",
+   "title": "Binomial nomenclature",
+   "url": "https://en.wikipedia.org/wiki/Binomial_nomenclature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-444": {
+   "answer": "species",
+   "title": "Species",
+   "url": "https://en.wikipedia.org/wiki/Species",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-445": {
+   "answer": "genus",
+   "title": "Genus",
+   "url": "https://en.wikipedia.org/wiki/Genus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-446": {
+   "answer": "family, order and class",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Class (taxonomy)",
+    "Taxonomic rank",
+    "Order (taxonomy)",
+    "Taxonomy (biology)",
+    "Biology"
+   ]
+  },
+  "bio-447": {
+   "answer": "phylum",
+   "title": "Phylum",
+   "url": "https://en.wikipedia.org/wiki/Phylum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-448": {
+   "answer": "biological kingdom",
+   "title": "Kingdom (taxonomy)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_(taxonomy)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Biological kingdom"
+  },
+  "bio-449": {
+   "answer": "taxonomic domain",
+   "title": "Domain (taxonomy)",
+   "url": "https://en.wikipedia.org/wiki/Domain_(taxonomy)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Taxonomic domain"
+  },
+  "bio-450": {
+   "answer": "five-kingdom system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Five-kingdom system",
+   "target": "Kingdom (taxonomy)#Five kingdoms"
+  },
+  "bio-451": {
+   "answer": "type specimen",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Type specimen",
+   "target": "Type (biology)#Type specimen"
+  },
+  "bio-452": {
+   "answer": "dichotomous key",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-453": {
+   "answer": "species description",
+   "title": "Species description",
+   "url": "https://en.wikipedia.org/wiki/Species_description",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-454": {
+   "answer": "global species richness",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Species distribution",
+    "Species–area relationship",
+    "Body size and species richness",
+    "Animal",
+    "Latitudinal gradients in species diversity"
+   ]
+  },
+  "bio-455": {
+   "answer": "cryptic species",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cryptic species",
+   "target": "Species complex#Cryptic species"
+  },
+  "bio-456": {
+   "answer": "biodiversity",
+   "title": "Biodiversity",
+   "url": "https://en.wikipedia.org/wiki/Biodiversity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-457": {
+   "answer": "natural history collection",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-458": {
+   "answer": "DNA barcoding",
+   "title": "DNA barcoding",
+   "url": "https://en.wikipedia.org/wiki/DNA_barcoding",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-459": {
+   "answer": "common name",
+   "title": "Common name",
+   "url": "https://en.wikipedia.org/wiki/Common_name",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-460": {
+   "answer": "taxonomic revision",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Taxonomic revision",
+   "target": "Taxonomy (biology)#Monograph and taxonomic revision"
+  },
+  "bio-461": {
+   "answer": "microbiology",
+   "title": "Microbiology",
+   "url": "https://en.wikipedia.org/wiki/Microbiology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-462": {
+   "answer": "bacteria",
+   "title": "Bacteria",
+   "url": "https://en.wikipedia.org/wiki/Bacteria",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-463": {
+   "answer": "bacterial cell structure",
+   "title": "Bacterial cell structure",
+   "url": "https://en.wikipedia.org/wiki/Bacterial_cell_structure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-464": {
+   "answer": "Gram stain",
+   "title": "Gram stain",
+   "url": "https://en.wikipedia.org/wiki/Gram_stain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-465": {
+   "answer": "bacterial morphology",
+   "title": "Bacterial cellular morphologies",
+   "url": "https://en.wikipedia.org/wiki/Bacterial_cellular_morphologies",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Bacterial morphology"
+  },
+  "bio-466": {
+   "answer": "bacterial reproduction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sexual reproduction",
+    "Evolution of sexual reproduction",
+    "Bacteria",
+    "Cell (biology)",
+    "Bacterial conjugation"
+   ]
+  },
+  "bio-467": {
+   "answer": "bacterial conjugation",
+   "title": "Bacterial conjugation",
+   "url": "https://en.wikipedia.org/wiki/Bacterial_conjugation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-468": {
+   "answer": "bacterial metabolism",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-469": {
+   "answer": "nitrogen-fixing bacteria",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-470": {
+   "answer": "extremophile",
+   "title": "Extremophile",
+   "url": "https://en.wikipedia.org/wiki/Extremophile",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-471": {
+   "answer": "archaea",
+   "title": "Archaea",
+   "url": "https://en.wikipedia.org/wiki/Archaea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-472": {
+   "answer": "discovery of the archaea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Archaea",
+    "Cell (biology)",
+    "Asgard archaea",
+    "Kingdom (taxonomy)",
+    "Neomura"
+   ]
+  },
+  "bio-473": {
+   "answer": "human microbiota",
+   "title": null,
+   "url": null,
+   "via": "glossary",
+   "status": "list-page",
+   "from": "Human microbiota",
+   "target": "List of human microbiota"
+  },
+  "bio-474": {
+   "answer": "microbiome",
+   "title": "Microbiome",
+   "url": "https://en.wikipedia.org/wiki/Microbiome",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-475": {
+   "answer": "antibiotic",
+   "title": "Antibiotic",
+   "url": "https://en.wikipedia.org/wiki/Antibiotic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-476": {
+   "answer": "multidrug resistance",
+   "title": "Multiple drug resistance",
+   "url": "https://en.wikipedia.org/wiki/Multiple_drug_resistance",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Multidrug resistance"
+  },
+  "bio-477": {
+   "answer": "bacterial culture",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-478": {
+   "answer": "aseptic technique",
+   "title": "Asepsis",
+   "url": "https://en.wikipedia.org/wiki/Asepsis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-479": {
+   "answer": "virus",
+   "title": "Virus",
+   "url": "https://en.wikipedia.org/wiki/Virus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-480": {
+   "answer": "capsid",
+   "title": "Capsid",
+   "url": "https://en.wikipedia.org/wiki/Capsid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-481": {
+   "answer": "lytic cycle",
+   "title": "Lytic cycle",
+   "url": "https://en.wikipedia.org/wiki/Lytic_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-482": {
+   "answer": "lysogenic cycle",
+   "title": "Lysogenic cycle",
+   "url": "https://en.wikipedia.org/wiki/Lysogenic_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-483": {
+   "answer": "bacteriophage",
+   "title": "Bacteriophage",
+   "url": "https://en.wikipedia.org/wiki/Bacteriophage",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-484": {
+   "answer": "retrovirus",
+   "title": "Retrovirus",
+   "url": "https://en.wikipedia.org/wiki/Retrovirus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-485": {
+   "answer": "HIV and AIDS",
+   "title": "HIV/AIDS",
+   "url": "https://en.wikipedia.org/wiki/HIV%2FAIDS",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "HIV and AIDS"
+  },
+  "bio-486": {
+   "answer": "antigenic drift",
+   "title": "Antigenic drift",
+   "url": "https://en.wikipedia.org/wiki/Antigenic_drift",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-487": {
+   "answer": "viral vaccine",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Viral vector",
+    "Vaccine",
+    "Viral evolution",
+    "Tetanus vaccine",
+    "Measles vaccine"
+   ]
+  },
+  "bio-488": {
+   "answer": "debate over whether viruses are alive",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Virus",
+    "Life",
+    "Marine viruses",
+    "Virus crystallisation",
+    "Drexler–Smalley debate on molecular nanotechnology"
+   ]
+  },
+  "bio-489": {
+   "answer": "prion",
+   "title": "Prion",
+   "url": "https://en.wikipedia.org/wiki/Prion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-490": {
+   "answer": "emerging infectious disease",
+   "title": "Emerging infectious disease",
+   "url": "https://en.wikipedia.org/wiki/Emerging_infectious_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-491": {
+   "answer": "protist",
+   "title": "Protist",
+   "url": "https://en.wikipedia.org/wiki/Protist",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-492": {
+   "answer": "kingdom Protista",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-493": {
+   "answer": "amoeba",
+   "title": "Amoeba",
+   "url": "https://en.wikipedia.org/wiki/Amoeba",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-494": {
+   "answer": "ciliate",
+   "title": "Ciliate",
+   "url": "https://en.wikipedia.org/wiki/Ciliate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-495": {
+   "answer": "flagellate",
+   "title": "Flagellate",
+   "url": "https://en.wikipedia.org/wiki/Flagellate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-496": {
+   "answer": "algae",
+   "title": "Algae",
+   "url": "https://en.wikipedia.org/wiki/Algae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-497": {
+   "answer": "diatom",
+   "title": "Diatom",
+   "url": "https://en.wikipedia.org/wiki/Diatom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-498": {
+   "answer": "Plasmodium",
+   "title": "Plasmodium",
+   "url": "https://en.wikipedia.org/wiki/Plasmodium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-499": {
+   "answer": "slime mould",
+   "title": "Slime mold",
+   "url": "https://en.wikipedia.org/wiki/Slime_mold",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Slime mould"
+  },
+  "bio-500": {
+   "answer": "fungus",
+   "title": "Fungus",
+   "url": "https://en.wikipedia.org/wiki/Fungus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-601": {
+   "answer": "Jean Piaget",
+   "title": "Jean Piaget",
+   "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-602": {
+   "answer": "Piaget’s theory of cognitive development",
+   "title": "Piaget's theory of cognitive development",
+   "url": "https://en.wikipedia.org/wiki/Piaget's_theory_of_cognitive_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-603": {
+   "answer": "assimilation and accommodation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Assimilation and accommodation",
+   "target": "Piaget's theory of cognitive development#Assimilation and accommodation"
+  },
+  "ps-604": {
+   "answer": "sensorimotor stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sensorimotor stage",
+   "target": "Piaget's theory of cognitive development#Sensorimotor stage"
+  },
+  "ps-605": {
+   "answer": "object permanence",
+   "title": "Object permanence",
+   "url": "https://en.wikipedia.org/wiki/Object_permanence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-606": {
+   "answer": "preoperational stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Preoperational stage",
+   "target": "Piaget's theory of cognitive development#Preoperational stage"
+  },
+  "ps-607": {
+   "answer": "egocentrism",
+   "title": "Egocentrism",
+   "url": "https://en.wikipedia.org/wiki/Egocentrism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-608": {
+   "answer": "conservation",
+   "title": "Conservation (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Conservation_(psychology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-609": {
+   "answer": "concrete operational stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Concrete operational stage",
+   "target": "Piaget's theory of cognitive development#Concrete operational stage"
+  },
+  "ps-610": {
+   "answer": "formal operational stage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Formal operational stage",
+   "target": "Piaget's theory of cognitive development#Formal operational stage"
+  },
+  "ps-611": {
+   "answer": "criticisms of Piaget",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jean Piaget",
+    "Piaget's theory of cognitive development",
+    "Psychology",
+    "Cognitive psychology",
+    "Developmental psychology"
+   ]
+  },
+  "ps-612": {
+   "answer": "Lev Vygotsky",
+   "title": "Lev Vygotsky",
+   "url": "https://en.wikipedia.org/wiki/Lev_Vygotsky",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-613": {
+   "answer": "zone of proximal development",
+   "title": "Zone of proximal development",
+   "url": "https://en.wikipedia.org/wiki/Zone_of_proximal_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-614": {
+   "answer": "scaffolding",
+   "title": "Instructional scaffolding",
+   "url": "https://en.wikipedia.org/wiki/Instructional_scaffolding",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-615": {
+   "answer": "private speech",
+   "title": "Private speech",
+   "url": "https://en.wikipedia.org/wiki/Private_speech",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-616": {
+   "answer": "information processing theory",
+   "title": "Information processing theory",
+   "url": "https://en.wikipedia.org/wiki/Information_processing_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-617": {
+   "answer": "theory of mind",
+   "title": "Theory of mind",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_mind",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-618": {
+   "answer": "false-belief task",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "False-belief task",
+   "target": "Theory of mind#False-belief task"
+  },
+  "ps-619": {
+   "answer": "core knowledge theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tree of knowledge system",
+    "Epistemology",
+    "Piaget's theory of cognitive development",
+    "Construct (psychology)",
+    "Constructivism (philosophy of education)"
+   ]
+  },
+  "ps-620": {
+   "answer": "infant numerical cognition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Numerical cognition",
+    "Comparative psychology",
+    "Primate cognition",
+    "Child development",
+    "Developmental psychology"
+   ]
+  },
+  "ps-621": {
+   "answer": "executive function in childhood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Executive functions",
+    "Executive dysfunction",
+    "Philip David Zelazo",
+    "Childhood memory",
+    "Russell Barkley"
+   ]
+  },
+  "ps-622": {
+   "answer": "memory development",
+   "title": "Memory development",
+   "url": "https://en.wikipedia.org/wiki/Memory_development",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ps-623": {
+   "answer": "metacognition",
+   "title": "Metacognition",
+   "url": "https://en.wikipedia.org/wiki/Metacognition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-624": {
+   "answer": "effects of schooling on cognition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cognitive load",
+    "Educational psychology",
+    "Cognitive effects of bilingualism",
+    "Screen time",
+    "School psychology"
+   ]
+  },
+  "ps-625": {
+   "answer": "cross-cultural cognitive development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cross-cultural psychology",
+    "Cultural psychology",
+    "Piaget's theory of cognitive development",
+    "Construct (psychology)",
+    "Cognitive anthropology"
+   ]
+  },
+  "ps-626": {
+   "answer": "social development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Social development",
+   "suggestions": [
+    "Social development theory",
+    "Social emotional development",
+    "Social Development (journal)"
+   ]
+  },
+  "ps-627": {
+   "answer": "Erikson’s stages of psychosocial development",
+   "title": "Erikson's stages of psychosocial development",
+   "url": "https://en.wikipedia.org/wiki/Erikson's_stages_of_psychosocial_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-628": {
+   "answer": "identity formation",
+   "title": "Identity formation",
+   "url": "https://en.wikipedia.org/wiki/Identity_formation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-629": {
+   "answer": "self-concept",
+   "title": "Self-concept",
+   "url": "https://en.wikipedia.org/wiki/Self-concept",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-630": {
+   "answer": "emotional development",
+   "title": "Social emotional development",
+   "url": "https://en.wikipedia.org/wiki/Social_emotional_development",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Emotional development"
+  },
+  "ps-631": {
+   "answer": "emotion regulation in childhood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotional self-regulation",
+    "Michelle Craske",
+    "Affect regulation",
+    "Supportive Parenting for Anxious Childhood Emotions",
+    "Emotional dysregulation"
+   ]
+  },
+  "ps-632": {
+   "answer": "social referencing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social psychology (sociology)",
+    "Foundation for Personality and Social Psychology",
+    "Social Psychology Network",
+    "British Journal of Social Psychology",
+    "Society for Personality and Social Psychology"
+   ]
+  },
+  "ps-633": {
+   "answer": "peer relationships",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peer group",
+    "Sibling relationship",
+    "Machiavellianism (psychology)",
+    "Interpersonal relationship",
+    "Peer-to-peer"
+   ]
+  },
+  "ps-634": {
+   "answer": "childhood friendship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Friendship",
+    "Cross-sex friendship",
+    "Psychology",
+    "Friendship jealousy",
+    "Early childhood"
+   ]
+  },
+  "ps-635": {
+   "answer": "peer rejection and bullying",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bullying",
+    "Social rejection",
+    "Relational aggression",
+    "School bullying",
+    "Peer contagion"
+   ]
+  },
+  "ps-636": {
+   "answer": "prosocial behaviour in children",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Prosocial behavior",
+    "Mindfulness",
+    "Psychology",
+    "Social behavior",
+    "Psychopathy"
+   ]
+  },
+  "ps-637": {
+   "answer": "development of aggression",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Developmental psychology",
+    "Aggression",
+    "Genetics of aggression",
+    "Relational aggression",
+    "Buss–Perry Aggression Questionnaire"
+   ]
+  },
+  "ps-638": {
+   "answer": "moral development",
+   "title": "Moral development",
+   "url": "https://en.wikipedia.org/wiki/Moral_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-639": {
+   "answer": "Kohlberg’s stages of moral development",
+   "title": "Lawrence Kohlberg's stages of moral development",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_Kohlberg's_stages_of_moral_development",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Kohlberg's stages of moral development"
+  },
+  "ps-640": {
+   "answer": "criticisms of Kohlberg",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lawrence Kohlberg's stages of moral development",
+    "Lawrence Kohlberg",
+    "Psychology",
+    "Developmental psychology",
+    "Moral hierarchy"
+   ]
+  },
+  "ps-641": {
+   "answer": "ethics of care",
+   "title": "Ethics of care",
+   "url": "https://en.wikipedia.org/wiki/Ethics_of_care",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-642": {
+   "answer": "moral emotions",
+   "title": "Moral emotions",
+   "url": "https://en.wikipedia.org/wiki/Moral_emotions",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-643": {
+   "answer": "socialisation",
+   "title": "Socialization",
+   "url": "https://en.wikipedia.org/wiki/Socialization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Socialisation"
+  },
+  "ps-644": {
+   "answer": "shared environment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Shared environment",
+   "target": "Twin study#Methods"
+  },
+  "ps-645": {
+   "answer": "sibling relationships",
+   "title": "Sibling relationship",
+   "url": "https://en.wikipedia.org/wiki/Sibling_relationship",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sibling relationships"
+  },
+  "ps-646": {
+   "answer": "children’s screen use",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Screen time",
+    "Color psychology",
+    "Media psychology",
+    "Sonia Livingstone",
+    "Psychological effects of internet use"
+   ]
+  },
+  "ps-647": {
+   "answer": "cultural influences on parenting",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Parenting styles",
+    "Tiger parenting",
+    "Parenting styles' influence on attribution bias",
+    "Parenting",
+    "Developmental psychology"
+   ]
+  },
+  "ps-648": {
+   "answer": "child poverty",
+   "title": "Child poverty",
+   "url": "https://en.wikipedia.org/wiki/Child_poverty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-649": {
+   "answer": "child maltreatment",
+   "title": "Child abuse",
+   "url": "https://en.wikipedia.org/wiki/Child_abuse",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Child maltreatment"
+  },
+  "ps-650": {
+   "answer": "developmental psychopathology",
+   "title": "Developmental psychopathology",
+   "url": "https://en.wikipedia.org/wiki/Developmental_psychopathology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-651": {
+   "answer": "adolescence",
+   "title": "Adolescence",
+   "url": "https://en.wikipedia.org/wiki/Adolescence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-652": {
+   "answer": "puberty",
+   "title": "Puberty",
+   "url": "https://en.wikipedia.org/wiki/Puberty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-653": {
+   "answer": "adolescent brain",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Brain matures at 25 myth",
+    "Adolescence",
+    "Adolescent sexuality",
+    "Adolescent sleep",
+    "Adriana Galván"
+   ]
+  },
+  "ps-654": {
+   "answer": "adolescent risk-taking",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Brain matures at 25 myth",
+    "Adolescence",
+    "Risk-seeking",
+    "Adolescent sexuality",
+    "Adriana Galván"
+   ]
+  },
+  "ps-655": {
+   "answer": "peer influence in adolescence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peer group",
+    "Adolescence",
+    "Peer pressure",
+    "Brain matures at 25 myth",
+    "Peer contagion"
+   ]
+  },
+  "ps-656": {
+   "answer": "emerging adulthood",
+   "title": "Emerging adulthood and early adulthood",
+   "url": "https://en.wikipedia.org/wiki/Emerging_adulthood_and_early_adulthood",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Emerging adulthood"
+  },
+  "ps-657": {
+   "answer": "adult cognitive development",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Adult development",
+    "Cognitive development",
+    "Piaget's theory of cognitive development",
+    "Cognitive load",
+    "Positive adult development"
+   ]
+  },
+  "ps-658": {
+   "answer": "lifespan trajectories of cognitive abilities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Brain matures at 25 myth",
+    "Early childhood",
+    "Executive functions",
+    "Evolutionary psychology",
+    "Cognitive flexibility"
+   ]
+  },
+  "ps-659": {
+   "answer": "attachment stability",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Attachment theory",
+    "Attachment in adults",
+    "Attachment therapy",
+    "Developmental psychology",
+    "Place attachment"
+   ]
+  },
+  "ps-660": {
+   "answer": "career development",
+   "title": "Career development",
+   "url": "https://en.wikipedia.org/wiki/Career_development",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-661": {
+   "answer": "parenthood",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Parenthood",
+   "suggestions": [
+    "Parenthood (Shameless)",
+    "Parenthood (film)",
+    "Parenthood (1990 TV series)",
+    "Parenthood (2010 TV series)",
+    "Parenthood (2025 TV series)"
+   ]
+  },
+  "ps-662": {
+   "answer": "midlife",
+   "title": "Middle age",
+   "url": "https://en.wikipedia.org/wiki/Middle_age",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Midlife"
+  },
+  "ps-663": {
+   "answer": "ageing",
+   "title": "Ageing",
+   "url": "https://en.wikipedia.org/wiki/Ageing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-664": {
+   "answer": "cognitive ageing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ageing",
+    "Aging and society",
+    "Aging brain",
+    "Humour",
+    "Memory"
+   ]
+  },
+  "ps-665": {
+   "answer": "successful ageing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Successful ageing",
+   "target": "Ageing#Successful ageing"
+  },
+  "ps-666": {
+   "answer": "socioemotional selectivity theory",
+   "title": "Socioemotional selectivity theory",
+   "url": "https://en.wikipedia.org/wiki/Socioemotional_selectivity_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-667": {
+   "answer": "dementia",
+   "title": "Dementia",
+   "url": "https://en.wikipedia.org/wiki/Dementia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-668": {
+   "answer": "wisdom",
+   "title": "Wisdom",
+   "url": "https://en.wikipedia.org/wiki/Wisdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-669": {
+   "answer": "bereavement",
+   "title": "Grief",
+   "url": "https://en.wikipedia.org/wiki/Grief",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Bereavement"
+  },
+  "ps-670": {
+   "answer": "lifespan perspective",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Developmental psychology",
+    "Educational psychology",
+    "Psychology",
+    "Individual psychology",
+    "Evolutionary psychology"
+   ]
+  },
+  "ps-671": {
+   "answer": "emotion",
+   "title": "Emotion",
+   "url": "https://en.wikipedia.org/wiki/Emotion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-672": {
+   "answer": "components of emotion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotion",
+    "Emotion classification",
+    "Music and emotion",
+    "Affect (psychology)",
+    "Interest (emotion)"
+   ]
+  },
+  "ps-673": {
+   "answer": "basic emotions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Basic emotions",
+   "target": "Emotion classification#Emotions as discrete categories"
+  },
+  "ps-674": {
+   "answer": "Paul Ekman",
+   "title": "Paul Ekman",
+   "url": "https://en.wikipedia.org/wiki/Paul_Ekman",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-675": {
+   "answer": "universality of facial expressions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Facial expression",
+    "The Expression of the Emotions in Man and Animals",
+    "Emotional expression",
+    "Affective computing",
+    "Paul Ekman"
+   ]
+  },
+  "ps-676": {
+   "answer": "facial feedback hypothesis",
+   "title": "Facial feedback hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Facial_feedback_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-677": {
+   "answer": "display rules",
+   "title": "Display rules",
+   "url": "https://en.wikipedia.org/wiki/Display_rules",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-678": {
+   "answer": "physiological theories of emotion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotion",
+    "Two-factor theory of emotion",
+    "James–Lange theory",
+    "Physiological psychology",
+    "Emotion classification"
+   ]
+  },
+  "ps-679": {
+   "answer": "Cannon–Bard theory",
+   "title": "Cannon–Bard theory",
+   "url": "https://en.wikipedia.org/wiki/Cannon%E2%80%93Bard_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-680": {
+   "answer": "Schachter–Singer theory",
+   "title": "Two-factor theory of emotion",
+   "url": "https://en.wikipedia.org/wiki/Two-factor_theory_of_emotion",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Schachter–Singer theory"
+  },
+  "ps-681": {
+   "answer": "appraisal theories of emotion",
+   "title": "Appraisal theory",
+   "url": "https://en.wikipedia.org/wiki/Appraisal_theory",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-682": {
+   "answer": "theory of constructed emotion",
+   "title": "Theory of constructed emotion",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_constructed_emotion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-683": {
+   "answer": "amygdala in fear learning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fear",
+    "Amygdala",
+    "Amygdala hijack",
+    "Generalization (learning)",
+    "Emotion"
+   ]
+  },
+  "ps-684": {
+   "answer": "fear conditioning",
+   "title": "Fear conditioning",
+   "url": "https://en.wikipedia.org/wiki/Fear_conditioning",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-685": {
+   "answer": "autonomic specificity of emotion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Frisson",
+    "Emotion",
+    "Physiological psychology",
+    "Functional accounts of emotion",
+    "Music and emotion"
+   ]
+  },
+  "ps-686": {
+   "answer": "emotional memory",
+   "title": "Emotion and memory",
+   "url": "https://en.wikipedia.org/wiki/Emotion_and_memory",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Emotional memory"
+  },
+  "ps-687": {
+   "answer": "flashbulb memory",
+   "title": "Flashbulb memory",
+   "url": "https://en.wikipedia.org/wiki/Flashbulb_memory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-688": {
+   "answer": "mood-congruent memory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Mood-congruent memory",
+   "target": "Emotion and memory#The mood congruence effect"
+  },
+  "ps-689": {
+   "answer": "emotion regulation",
+   "title": "Emotional self-regulation",
+   "url": "https://en.wikipedia.org/wiki/Emotional_self-regulation",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Emotion regulation"
+  },
+  "ps-690": {
+   "answer": "cognitive reappraisal",
+   "title": "Cognitive appraisal",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_appraisal",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Cognitive reappraisal"
+  },
+  "ps-691": {
+   "answer": "expressive suppression",
+   "title": "Expressive suppression",
+   "url": "https://en.wikipedia.org/wiki/Expressive_suppression",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-692": {
+   "answer": "affective forecasting",
+   "title": "Affective forecasting",
+   "url": "https://en.wikipedia.org/wiki/Affective_forecasting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-693": {
+   "answer": "subjective wellbeing",
+   "title": "Subjective well-being",
+   "url": "https://en.wikipedia.org/wiki/Subjective_well-being",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-694": {
+   "answer": "hedonic treadmill",
+   "title": "Hedonic treadmill",
+   "url": "https://en.wikipedia.org/wiki/Hedonic_treadmill",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-695": {
+   "answer": "emotional intelligence",
+   "title": "Emotional intelligence",
+   "url": "https://en.wikipedia.org/wiki/Emotional_intelligence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-696": {
+   "answer": "cultural influences on emotion",
+   "title": "Emotions and culture",
+   "url": "https://en.wikipedia.org/wiki/Emotions_and_culture",
+   "via": "search",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-697": {
+   "answer": "disgust",
+   "title": "Disgust",
+   "url": "https://en.wikipedia.org/wiki/Disgust",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-698": {
+   "answer": "anger",
+   "title": "Anger",
+   "url": "https://en.wikipedia.org/wiki/Anger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-699": {
+   "answer": "sadness",
+   "title": "Sadness",
+   "url": "https://en.wikipedia.org/wiki/Sadness",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-700": {
+   "answer": "emotion measurement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emotion",
+    "Interest (emotion)",
+    "Emotion classification",
+    "Rumination (psychology)",
+    "Valence (psychology)"
    ]
   },
   "ko-901": {

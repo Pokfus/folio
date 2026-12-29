@@ -1943,9 +1943,9 @@
   },
   "Gold": {
     "reviewedOn": "2026-12-28",
-    "digest": "501ff857f9991b443271",
-    "cardDigest": "08b616429e34e2839aae",
-    "status": "complete",
+    "digest": "5779691e30c5e4aecc9c",
+    "cardDigest": "b4b2fdb6d9e583bd81f2",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -1991,7 +1991,14 @@
         "notes": "Checked the RSC history, leaf and carat examples and Britannica on density and alloys against eg-885 and Electrum. A general element has wider uses than the Egyptian card. Removed ore-specific claims. James St. John identifies an Australian nugget photographed in Chicago. Neither place represents the element. Retained the object classification despite the paired card’s different first tag.",
         "issues": []
       }
-    ]
+    ],
+    "reassessment": {
+      "opened": "2026-12-29",
+      "previousStatus": "complete",
+      "needs": [
+        "Recheck the rapid neutron capture example on astro-428 alongside the Egyptian objects on eg-885."
+      ]
+    }
   },
   "Granite": {
     "reviewedOn": "2026-12-28",
@@ -7674,9 +7681,9 @@
   },
   "Carbon": {
     "reviewedOn": "2026-12-29",
-    "digest": "72b461e9f97cff632dc0",
-    "cardDigest": null,
-    "status": "complete",
+    "digest": "60f7034f5e2e13c44c3f",
+    "cardDigest": "79c9b588d7163506eae1",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7722,7 +7729,14 @@
         "notes": "Compared Clark on shell occupancy with Flowers on allotropes. Distinguished four neighbours in diamond from three per sheet in graphite. Added Lavinsky’s CC BY-SA 3.0 photograph after distinguishing the specimens by position and lustre. Checked the bond link, article and enlarged pair on phone and desktop. No unique geographical subject.",
         "issues": []
       }
-    ]
+    ],
+    "reassessment": {
+      "opened": "2026-12-29",
+      "previousStatus": "complete",
+      "needs": [
+        "Recheck the new carbon-12 formation sentence with astro-430 and the triple-alpha process."
+      ]
+    }
   },
   "Carbon_dioxide": {
     "reviewedOn": "2026-12-29",
@@ -20543,9 +20557,9 @@
   },
   "Oxygen": {
     "reviewedOn": "2026-12-26",
-    "digest": "906c0367b67329d36685",
-    "cardDigest": null,
-    "status": "complete",
+    "digest": "ea35b7c11ee300a7b865",
+    "cardDigest": "1a41467c7c06ab9805c0",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -20564,7 +20578,14 @@
     "cards": "na",
     "related": "ok",
     "notes": "Checked Flowers on mass fractions and Clark on the terminal electron acceptor. Avoided confusing mass and volume in air or assigning sole discovery. The blue sample in Glover’s photograph is liquid oxygen.",
-    "issues": []
+    "issues": [],
+    "reassessment": {
+      "opened": "2026-12-29",
+      "previousStatus": "complete",
+      "needs": [
+        "Recheck helium capture by carbon-12 with astro-431 and the revised Carbon entry."
+      ]
+    }
   },
   "Papyrus_roll": {
     "reviewedOn": "2026-12-26",
