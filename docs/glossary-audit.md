@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2440 · ongoing.** 17,834 terms, 504 complete, 547 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2441 · ongoing.** 17,834 terms, 507 complete, 544 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
 
@@ -66,7 +66,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Egyptian statue of Darius the Great (`Egyptian_statue_of_Darius_the_Great`), then Elastin and Electron microscope. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Emakimono (`Emakimono`), then Endoplasmic reticulum and Enigma machine. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1051,3 +1051,11 @@ The 17,834 terms include 501 complete, 550 in research, 194 blocked and 16,589 s
 * **Echinus.** Checked the projection against Vitruvius and the Parthenon profile against Marquand’s fig. 104. Added a CC BY-SA 3.0 photograph of the capital by Commons contributor Codex. The architectural part has no date or window of its own. Kept the disambiguation page suppressed.
 
 The 17,834 terms include 504 complete, 547 in research, 194 blocked and 16,589 screened only. Objects have 387 complete and 431 in research. Object-007 has 27 complete, 12 in research and one screened only. Restored 224 approvals, leaving 673 including 126 blocked. Next is Egyptian statue of Darius the Great (`Egyptian_statue_of_Darius_the_Great`), then Elastin and Electron microscope.
+
+**29 December 2026 · 1.2441 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Five sentences and 105 words per entry, with 13 open references in all. Checked the three popups and bio-099 at 390 and 1280 pixels in light and dark themes. Verified keyboard access, citation returns, scrolling, links, photographs and credits. The local world-date suite reported the same twelve items as untouched main d00558096, including the pulsar name CP 1919. The logs differed only in checkout path.
+
+* **Egyptian statue of Darius the Great.** The commission belongs to the reign of Darius I, 522–486 BCE. The exact carving date and an original site at Heliopolis remain uncertain. Yoyotte gives 24 January 1972 for the discovery at Susa. Distinguished the cuneiform claim from the prayer in hieroglyphs and removed the modern country link. Darafsh’s photograph is CC BY 3.0.
+* **Elastin.** Read the water ordering results and the ELN gene description. Removed the unsupported universal claims. Added Christian Schmelzer’s CC BY-SA 4.0 photograph of elastin from a bovine aorta. No date or location for the protein.
+* **Electron microscope.** Ruska’s fig. 3 dates the two-stage grid image to 7 April 1931. His sketch dates to 9 March. The instrument that surpassed optical resolution was ready by the end of November 1933. Added the evidence and four cited rows to bio-099. Verified the modern Titan photograph independently.
+
+The 17,834 terms include 507 complete, 544 in research, 194 blocked and 16,589 screened only. Objects have 390 complete and 428 in research. Object-007 has 30 complete, 9 in research and one screened only. Restored 227 approvals, leaving 670 including 126 blocked. Next is Emakimono (`Emakimono`), then Endoplasmic reticulum and Enigma machine.

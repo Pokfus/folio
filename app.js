@@ -1886,6 +1886,7 @@
     Dunhuang_Star_Chart: ["Great_Britain"], "cnh-982": ["Great_Britain"], // British Library.
     "Dōtaku": ["Iwakura_Tomomi"], "jp-036": ["Iwakura_Tomomi"], // The Kamo-Iwakura findspot.
     Ear_stela: ["Egypt"], // Ancient temples.
+    Egyptian_statue_of_Darius_the_Great: ["Egypt"], // Achaemenid rule.
     Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.

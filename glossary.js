@@ -23775,7 +23775,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Pelusium": "525 BCE",
 "Psamtik_III": "526–525 BCE",
 "Aryandes": "c. 525–496 BCE",
-"Egyptian_statue_of_Darius_the_Great": "c. 521–486 BCE",
+"Egyptian_statue_of_Darius_the_Great": "Commissioned under Darius I (522 – 486 BCE)",
 "Demotic_Chronicle": "c. 300–200 BCE",
 "Udjahorresnet": "fl. c. 530–519 BCE",
 "Inaros_II": "fl. c. 460 BCE",
@@ -26600,7 +26600,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Donation_stela": "Examples from c. 945 – 525 BCE",
 "Dream_Stele": "Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)",
 "Ear_stela": "Mainly New Kingdom (c. 1550 – 1070 BCE) and later",
-"Earth": "Formed c. 4.54 billion years ago"
+"Earth": "Formed c. 4.54 billion years ago",
+"Electron_microscope": "First two-stage image, 7 April 1931"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
