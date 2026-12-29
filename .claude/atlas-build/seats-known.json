@@ -578,6 +578,18 @@
     "why": "the raw row leaves it 25.2 km outside"
    }
   ],
+  "pol:sena_dynasty|Odantapuri|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1200,
+      1200
+     ]
+    ],
+    "why": "the raw row leaves it 148.4 km outside"
+   }
+  ],
   "pol:song_state|Song|card": [
    {
     "cause": "source",

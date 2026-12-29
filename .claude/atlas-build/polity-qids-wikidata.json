@@ -10552,6 +10552,714 @@
    ],
    "state": true,
    "people": true
+  },
+  "Q5066": {
+   "label": "Jin dynasty",
+   "desc": "Jurchen dynasty that ruled in northern China 1115–1234 and its eponymous empire",
+   "enwiki": "Jin dynasty (1115–1234)",
+   "classes": [
+    "Chinese dynasty",
+    "historical Chinese state"
+   ],
+   "start": [
+    "1115-01-01"
+   ],
+   "end": [
+    "1234-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7427": {
+   "label": "Western Xia",
+   "desc": "kingdom or empire in ancient China (1038–1227)",
+   "enwiki": "Western Xia",
+   "classes": [
+    "historical Chinese state"
+   ],
+   "start": [
+    "1038-01-01"
+   ],
+   "end": [
+    "1227-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q26472": {
+   "label": "Dali Kingdom",
+   "desc": "former kingdom, situated roughly in modern Yunnan province, China, from 937 to 1254",
+   "enwiki": "Dali Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0937-01-01"
+   ],
+   "end": [
+    "1253-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q55502": {
+   "label": "Kingdom of Jerusalem",
+   "desc": "medieval Christian kingdom in the Middle East",
+   "enwiki": "Kingdom of Jerusalem",
+   "classes": [
+    "Crusader states",
+    "historical country"
+   ],
+   "start": [
+    "1099-07-21"
+   ],
+   "end": [
+    "1291-05-25"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q62389": {
+   "label": "Icelandic Commonwealth",
+   "desc": "predecessor state of Iceland",
+   "enwiki": "Icelandic Commonwealth",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0930-01-01"
+   ],
+   "end": [
+    "1262-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q75613": {
+   "label": "Almoravid dynasty",
+   "desc": "Berber dynasty that once ruled over Al-Andalus and Maghreb",
+   "enwiki": "Almoravid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1040-01-01"
+   ],
+   "end": [
+    "1147-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q157070": {
+   "label": "County of Flanders",
+   "desc": "county and historic territory in the Low Countries",
+   "enwiki": "County of Flanders",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "0866-01-01"
+   ],
+   "end": [
+    "1797-10-17"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q175276": {
+   "label": "Kingdom of Leon",
+   "desc": "independent medieval kingdom in the northwest of the Iberian Peninsula (910–1230), capital León",
+   "enwiki": "Kingdom of León",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0910-01-01"
+   ],
+   "end": [
+    "1833-11-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q179293": {
+   "label": "Kingdom of Castile",
+   "desc": "European sovereign state (1065–1230)",
+   "enwiki": "Kingdom of Castile",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1065-01-01"
+   ],
+   "end": [
+    "1833-11-30"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q180114": {
+   "label": "Ayyubid dynasty",
+   "desc": "Islamic dynasty from 1171 to 1341",
+   "enwiki": "Ayyubid dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "1171-01-01"
+   ],
+   "end": [
+    "1341-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q199443": {
+   "label": "Ghurid dynasty",
+   "desc": "late 8th-century–1215 Iranian dynasty from Ghor, modern Afghanistan",
+   "enwiki": "Ghurid dynasty",
+   "classes": [
+    "Ghurid Empire",
+    "dynasty"
+   ],
+   "start": [
+    "1011-01-01"
+   ],
+   "end": [
+    "1215-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q199688": {
+   "label": "Almohad Caliphate",
+   "desc": "1121–1269 Berber empire in North Africa and Iberia",
+   "enwiki": "Almohad Caliphate",
+   "classes": [
+    "caliphate",
+    "historical country"
+   ],
+   "start": [
+    "1121-01-01"
+   ],
+   "end": [
+    "1269-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q202266": {
+   "label": "Margaret I of Denmark",
+   "desc": "Queen of Denmark, Norway, and Sweden",
+   "enwiki": "Margaret I of Denmark",
+   "classes": [
+    "human"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q235030": {
+   "label": "Principality of Antioch",
+   "desc": "Crusader state formed by Bohemond of Taranto",
+   "enwiki": "Principality of Antioch",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1098-01-01"
+   ],
+   "end": [
+    "1268-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q255931": {
+   "label": "Haripuñjaya",
+   "desc": "Mon kingdom in the north of present day Thailand, in the centuries before the Thais moved into the area",
+   "enwiki": "Haripuñjaya",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0661-01-01"
+   ],
+   "end": [
+    "1292-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q272033": {
+   "label": "County of Tripoli",
+   "desc": "last of the Crusader states",
+   "enwiki": "County of Tripoli",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "1102-01-01"
+   ],
+   "end": [
+    "1289-05-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q420759": {
+   "label": "Second Bulgarian Empire",
+   "desc": "medieval Bulgarian state (1185–1396)",
+   "enwiki": "Second Bulgarian Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1185-01-01"
+   ],
+   "end": [
+    "1396-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q459188": {
+   "label": "Kingdom of the Isles",
+   "desc": "comprised the Hebrides, the islands of the Firth of Clyde and the Isle of Man from the 9th to the 13th centuries AD",
+   "enwiki": "Kingdom of the Isles",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0900-01-01"
+   ],
+   "end": [
+    "1266-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q486918": {
+   "label": "Anushtegin dynasty",
+   "desc": "dynasty",
+   "enwiki": "Anushtegin dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "1077-01-01"
+   ],
+   "end": [
+    "1231-01-01",
+    "1260-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q538677": {
+   "label": "Angevin Empire",
+   "desc": "former collection of states in north-western Europe during the High Middle Ages",
+   "enwiki": "Angevin Empire",
+   "classes": [
+    "kingdom",
+    "personal union",
+    "retrospective label"
+   ],
+   "start": [
+    "1154-01-01"
+   ],
+   "end": [
+    "1242-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q546266": {
+   "label": "County of Champagne",
+   "desc": "countship",
+   "enwiki": "County of Champagne",
+   "classes": [
+    "comté (France)",
+    "historical country"
+   ],
+   "start": [
+    "0967-01-01"
+   ],
+   "end": [
+    "1314-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q638064": {
+   "label": "Shirvan",
+   "desc": "historical region in Azerbaijan",
+   "enwiki": "Shirvan",
+   "classes": [
+    "historical country",
+    "historical region"
+   ],
+   "start": [
+    "0400-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q756895": {
+   "label": "Kediri",
+   "desc": "former country",
+   "enwiki": "Kediri kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1045-01-01"
+   ],
+   "end": [
+    "1221-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q862304": {
+   "label": "Qara Khitai",
+   "desc": "former country in Central Asia",
+   "enwiki": "Qara Khitai",
+   "classes": [
+    "historical Chinese state",
+    "khanate"
+   ],
+   "start": [
+    "1124-01-01"
+   ],
+   "end": [
+    "1218-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q975405": {
+   "label": "Sultanate of Rum",
+   "desc": "former sultanate in Anatolia",
+   "enwiki": "Sultanate of Rum",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1077-01-01"
+   ],
+   "end": [
+    "1307-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1311990": {
+   "label": "Grand Principality of Serbia",
+   "desc": "Medieval principality in Southeastern Europe",
+   "enwiki": "Grand Principality of Serbia",
+   "classes": [
+    "principality"
+   ],
+   "start": [
+    "1084-01-01"
+   ],
+   "end": [
+    "1217-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1334322": {
+   "label": "County of Toulouse",
+   "desc": "countship",
+   "enwiki": "County of Toulouse",
+   "classes": [
+    "countship"
+   ],
+   "start": [
+    "0778-01-01"
+   ],
+   "end": [
+    "1271-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1431527": {
+   "label": "County of Boulogne",
+   "desc": "countship",
+   "enwiki": "County of Boulogne",
+   "classes": [
+    "countship"
+   ],
+   "start": [
+    "0896-01-01"
+   ],
+   "end": [
+    "1501-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1761381": {
+   "label": "Giudicato of Logudoro",
+   "desc": "historical state of Sardinia",
+   "enwiki": "Judicate of Logudoro",
+   "classes": [
+    "Sardinian medieval kingdoms",
+    "historical country",
+    "judicial district"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1259-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1991742": {
+   "label": "Kingdom of Alba",
+   "desc": "medieval kingdom in Scotland",
+   "enwiki": "Kingdom of Alba",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0900-01-01"
+   ],
+   "end": [
+    "1286-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2039087": {
+   "label": "Chandelas of Jejakabhukti",
+   "desc": "mediaeval Indian dynasty",
+   "enwiki": "Chandela Empire",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0831-01-01"
+   ],
+   "end": [
+    "1311-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2070440": {
+   "label": "County of Nevers",
+   "desc": "County of Burgundy, France",
+   "enwiki": "County of Nevers",
+   "classes": [
+    "countship"
+   ],
+   "start": [
+    "0801-01-01"
+   ],
+   "end": [
+    "1789-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2196956": {
+   "label": "Kingdom of Norway",
+   "desc": "former Kingdom from 872 to 1397",
+   "enwiki": "Kingdom of Norway (872–1397)",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0872-01-01"
+   ],
+   "end": [
+    "1397-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2272880": {
+   "label": "Takrur",
+   "desc": "historical state in West Africa",
+   "enwiki": "Takrur",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [
+    "1285-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2428714": {
+   "label": "Sena dynasty",
+   "desc": "sena Empire",
+   "enwiki": "Sena dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": true
+  },
+  "Q2723760": {
+   "label": "Giudicato of Gallura",
+   "desc": "medieval kingdom in Sardinia",
+   "enwiki": "Judicate of Gallura",
+   "classes": [
+    "Sardinian medieval kingdoms",
+    "historical country"
+   ],
+   "start": [
+    "0800-01-01"
+   ],
+   "end": [
+    "1296-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2895891": {
+   "label": "Banu Ghaniya",
+   "desc": "Sanhaja Amazigh (Berber) dynasty",
+   "enwiki": "Banu Ghaniya",
+   "classes": [
+    "dynasty",
+    "family branch"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q3167772": {
+   "label": "Kingdom of Polonnaruwa",
+   "desc": "sinhalese kingdom in present-day Sri Lanka (1055-1232)",
+   "enwiki": "Kingdom of Polonnaruwa",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1017-01-01"
+   ],
+   "end": [
+    "1236-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3627069": {
+   "label": "Banate of Bosnia",
+   "desc": "Bosnian de-facto independent feudal state during Middle Ages",
+   "enwiki": "Banate of Bosnia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1136-01-01"
+   ],
+   "end": [
+    "1377-11-03"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q7135130": {
+   "label": "Paramara dynasty",
+   "desc": "10th-14th century dynasty of Malwa in central India",
+   "enwiki": "Paramara dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [
+    "1305-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q17526620": {
+   "label": "Kingdom of Shirvan",
+   "desc": "historical country in the southeastern Caucasus",
+   "enwiki": "Shirvanshahs",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0861-01-01"
+   ],
+   "end": [
+    "1538-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q18211496": {
+   "label": "Chaulukya dynasty",
+   "desc": "Indian dynasty that ruled Gujarat from c. 940 to 1244",
+   "enwiki": "Chaulukya dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0940-01-01"
+   ],
+   "end": [
+    "1244-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q19336869": {
+   "label": "County of Blois",
+   "desc": "historical province in the Kingdom of France",
+   "enwiki": "County of Blois",
+   "classes": [
+    "countship",
+    "historical country"
+   ],
+   "start": [
+    "0500-01-01"
+   ],
+   "end": [
+    "1660-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q63134381": {
+   "label": "Khwarazmian Empire",
+   "desc": "former empire in Central Asia",
+   "enwiki": "Khwarazmian Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1077-01-01"
+   ],
+   "end": [
+    "1231-01-01"
+   ],
+   "state": true,
+   "people": true
   }
  }
 }

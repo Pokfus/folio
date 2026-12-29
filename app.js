@@ -34846,7 +34846,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function sparkStudyPaths(id) {
     const file = (SPARK_STUDY_EDGES.has(id) ? id : "book") + ".webp";
     const path = (layer) => "spark/study/" + layer + "/" + file;
-    return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
+    // Subjects uses the panorama at every width. Philosophy and Visual Art have banner-only scenery.
+    const desktop = path("desktop");
+    const banner = id === "phil" ? "spark/philosophy.svg" : id === "art" ? "spark/art.svg" : desktop;
+    return { phone: path("phone"), tablet: path("tablet"), desktop, subject: path("subject"), banner };
   }
   function sparkStudyScenes(pile) {
     const sceneOf = (c) => c && SPARK_STUDY_EDGES.has(c.id) ? c.id : "book";
@@ -39395,6 +39398,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const collEl = document.createElement("div");
     collEl.className = "collection" + (soon ? " placeholder" : "");
+    if (!soon) collEl.style.setProperty("--collection-scene", `url("${sparkStudyPaths(d.id).banner}")`);
     collEl.innerHTML = `
         <div class="collection-row" tabindex="${hasSubs ? 0 : -1}" role="button" data-libitem="${esc(d.id)}" data-libkind="col" style="--w:${total ? ((studied / total) * 100).toFixed(1) : 0}%">
           <div class="collection-deco" aria-hidden="true"></div>
