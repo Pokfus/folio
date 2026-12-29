@@ -1818,6 +1818,7 @@
     "astro-380": ["Evolution"],
     "astro-389": ["Evolution"],
     "astro-392": ["Equator"],
+    "astro-430": ["Ageing"], // The winds come from ageing stars.
     "astro-433": ["Historiē"],
     "astro-436": ["Historiē", "Evolution"],
     "astro-439": ["Diffusion"],

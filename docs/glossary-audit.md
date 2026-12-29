@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2435 · ongoing.** 17,834 terms, 492 complete, 559 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2436 · ongoing.** 17,834 terms, 495 complete, 556 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
 
@@ -66,7 +66,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** First revisit Gold, Carbon and Oxygen, reopened by #1292. Then resume object-007 at Donation stela (`Donation_stela`), followed by Dongguk jido and Dream Stele. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Donation stela (`Donation_stela`), followed by Dongguk jido and Dream Stele. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1012,3 +1012,12 @@ Before integrating #1292 and #1293, object-007 has 18 complete, 21 in research a
 **29 December 2026 · 1.2434 · integration through `fe368cd10`.** #1292 and #1293 added 177 screened terms and updated 23 others. Compared every row and review with the common base and both parents. All 30 reviewed terms in this draft are distinct from main’s 200. Kept the revised Core-formed glass alongside Core-collapse supernova, both sets of dates and images, and the two manual Wikipedia exclusions. The regenerated report has 12,986 links for 14,882 cards. The index has 465 batches and no drift. There are now 492 complete, 559 in research, 194 blocked and 16,490 screened only. Of the 685 outstanding reassessments, 126 are blocked. Gold, Carbon and Oxygen need a fresh check against astro-428, astro-430 and astro-431. None of their prior approvals or histories should be discarded.
 
 **29 December 2026 · 1.2435 · integration through `d00558096`.** #1294 added 99 screened terms and updated Dementia. All earlier reviews and register assignments are unchanged. There are 17,834 terms in 467 batches, 16,589 screened only. The refreshed Wikipedia report covers 14,982 cards with 13,044 links. Unchanged main at this commit has 1,942 inferred uncited rows against the 1,553 ceiling.
+
+**29 December 2026 · 1.2436 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Rechecked all three entries reopened by #1292, including four paired cards. Gold, Carbon and Oxygen have five sentences and 102, 107 and 106 rendered words. The 17 references are open. No heading date or geographical window would represent a chemical element.
+
+* **Gold.** The GW170817 detection was on 17 August 2017. Watson identifies strontium in the spectrum. The gold yield depends on the model, with the contribution from other sources still uncertain. On eg-885 the c. 3500 BCE objects and the mining survey are separate evidence. Klemm’s sites extend into north-eastern Sudan. Checked the nugget in Chicago, the Met’s pendant, the Turin papyrus and the ministry’s 110.4 kg coffin.
+* **Carbon and Oxygen.** Read Pols p. 91 and deBoer on the two stages of the triple-alpha process and the capture of another helium-4 nucleus by carbon-12. Checked the distinction between the formation of oxygen nuclei and the release of oxygen gas by photosynthesis. Matched the graphite and diamond positions in Lavinsky’s CC BY-SA 3.0 photograph and the liquid in Glover’s public domain photograph. Stopped ageing stars opening the human Ageing entry on astro-430.
+
+All four cards and three popups passed desktop and phone interaction checks in light and dark. Gold’s classification flag distinguishes the Egyptian material from the general element. Preserved the prior review histories for these elements, including the three approvals reopened on main. The inferred date audit reports 1,938 rows against 1,942 on unchanged main. The five element rows it lists have explicit citations in the reader.
+
+The register has 17,834 terms, 495 complete, 556 in research, 194 blocked and 16,589 screened only. All objects have 378 complete and 440 in research. Restored 215 individual approvals, leaving 682 including 126 blocked. Next is Donation stela, then Dongguk jido and Dream Stele in object-007.

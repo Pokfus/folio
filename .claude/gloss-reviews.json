@@ -1942,19 +1942,19 @@
     ]
   },
   "Gold": {
-    "reviewedOn": "2026-12-28",
-    "digest": "5779691e30c5e4aecc9c",
-    "cardDigest": "b4b2fdb6d9e583bd81f2",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "095d496dc813764ec49e",
+    "cardDigest": "e63ef68749cd67db6511",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "ok",
+    "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "retained",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -1963,7 +1963,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "RSC on aurum, stream particles, leaf and carats, Britannica article on density and malleability, Klemm et al. pp. 643 and 648 on sites and early objects. Checked Electrum, the Gold Coast and personal name exclusions, and eg-885 including the ministry’s 110.4 kg coffin. Kept the general element distinct from Egyptian use in tags, place and date. St. John identifies the Australian nugget photographed at the Field Museum, CC BY 2.0. Chicago 1892.25 and its image both returned 403. Replaced that card image with the Met’s open photograph of 16.1.3a, b, also on eg-184. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Reopened by #1292. Compared Kasen’s model yields with Watson’s strontium identification and the DOE account of neutron capture. Abbott and LIGO give 17 August 2017 for the detection on astro-428. That day and the c. 3500 BCE Egyptian objects on eg-885 do not date gold. Klemm pp. 643 and 648 cover both Egypt and north-eastern Sudan. Read the Turin labels and Diodorus 3.12–14, and checked the ministry’s 110.4 kg coffin and the Met’s open 16.1.3a, b photograph. Retained the general element, the material card and existing Electrum and name distinctions. Verified St. John’s Australian nugget photographed in Chicago, CC BY 2.0. No geographic window.",
     "issues": [],
     "history": [
       {
@@ -1990,15 +1990,33 @@
         "related": "ok",
         "notes": "Checked the RSC history, leaf and carat examples and Britannica on density and alloys against eg-885 and Electrum. A general element has wider uses than the Egyptian card. Removed ore-specific claims. James St. John identifies an Australian nugget photographed in Chicago. Neither place represents the element. Retained the object classification despite the paired card’s different first tag.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "5779691e30c5e4aecc9c",
+        "cardDigest": "b4b2fdb6d9e583bd81f2",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "ok",
+        "imageChange": "retained",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "RSC on aurum, stream particles, leaf and carats, Britannica article on density and malleability, Klemm et al. pp. 643 and 648 on sites and early objects. Checked Electrum, the Gold Coast and personal name exclusions, and eg-885 including the ministry’s 110.4 kg coffin. Kept the general element distinct from Egyptian use in tags, place and date. St. John identifies the Australian nugget photographed at the Field Museum, CC BY 2.0. Chicago 1892.25 and its image both returned 403. Replaced that card image with the Met’s open photograph of 16.1.3a, b, also on eg-184. Checked the popup, sources, links and illustration on desktop and phone.",
+        "issues": []
       }
-    ],
-    "reassessment": {
-      "opened": "2026-12-29",
-      "previousStatus": "complete",
-      "needs": [
-        "Recheck the rapid neutron capture example on astro-428 alongside the Egyptian objects on eg-885."
-      ]
-    }
+    ]
   },
   "Granite": {
     "reviewedOn": "2026-12-28",
@@ -7681,14 +7699,14 @@
   },
   "Carbon": {
     "reviewedOn": "2026-12-29",
-    "digest": "60f7034f5e2e13c44c3f",
-    "cardDigest": "79c9b588d7163506eae1",
-    "status": "research",
+    "digest": "4a5e0bfae7a85ff33ad9",
+    "cardDigest": "66c86312b7e27029f993",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
@@ -7699,9 +7717,9 @@
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "na",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Verified atomic number, electronic structure and bonding in both allotropes against Biology and Chemistry, the RSC and Clark on the pencil trace. No date for the element, no alias or matching answer card. Checked chemistry, biology and science tags, Carbon destination and contextual links. The Lavinsky photograph shows both forms and a scale bar, CC BY-SA 3.0 on Commons. Neither mineral specimen warrants a location. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "Reopened by #1292. Pols p. 91 equations 6.52–55 and deBoer on the Hoyle state explain the short-lived beryllium-8 step, carbon-12 and subsequent capture to oxygen-16. Matched astro-430 and astro-431 and checked the Sun and stellar wind passages. RSC gives 98.93% carbon-12. Biology, Chemistry fig. 18.20 and Clark distinguish electrons, bonds and planar rings. Verified Lavinsky’s CC BY-SA 3.0 graphite at left and diamond at right. Suppressed human Ageing on astro-430. Checked Carbon, the triple-alpha link and element tags. Neither a date nor a specimen location represents carbon.",
     "issues": [],
     "history": [
       {
@@ -7728,15 +7746,33 @@
         "related": "ok",
         "notes": "Compared Clark on shell occupancy with Flowers on allotropes. Distinguished four neighbours in diamond from three per sheet in graphite. Added Lavinsky’s CC BY-SA 3.0 photograph after distinguishing the specimens by position and lustre. Checked the bond link, article and enlarged pair on phone and desktop. No unique geographical subject.",
         "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-29",
+        "digest": "60f7034f5e2e13c44c3f",
+        "cardDigest": "79c9b588d7163506eae1",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Verified atomic number, electronic structure and bonding in both allotropes against Biology and Chemistry, the RSC and Clark on the pencil trace. No date for the element, no alias or matching answer card. Checked chemistry, biology and science tags, Carbon destination and contextual links. The Lavinsky photograph shows both forms and a scale bar, CC BY-SA 3.0 on Commons. Neither mineral specimen warrants a location. Checked the popup, sources, links and illustration on desktop and phone.",
+        "issues": []
       }
-    ],
-    "reassessment": {
-      "opened": "2026-12-29",
-      "previousStatus": "complete",
-      "needs": [
-        "Recheck the new carbon-12 formation sentence with astro-430 and the triple-alpha process."
-      ]
-    }
+    ]
   },
   "Carbon_dioxide": {
     "reviewedOn": "2026-12-29",
@@ -21143,10 +21179,10 @@
     }
   },
   "Oxygen": {
-    "reviewedOn": "2026-12-26",
-    "digest": "ea35b7c11ee300a7b865",
-    "cardDigest": "1a41467c7c06ab9805c0",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "1d24c13c496164ff8fc7",
+    "cardDigest": "bc457e1bfcb6936faae2",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21155,24 +21191,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "na",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Flowers on mass fractions and Clark on the terminal electron acceptor. Avoided confusing mass and volume in air or assigning sole discovery. The blue sample in Glover’s photograph is liquid oxygen.",
+    "notes": "Reopened by #1292. Pols equation 6.55 and deBoer on helium burning confirm the specific carbon-12 and helium-4 nuclei, oxygen-16 and gamma emission on astro-431. Checked stellar yields and the oxygen-burning products. RSC gives 99.757% oxygen-16. Chemistry distinguishes ozone and the oxygen mass fraction of water. Biology identifies the terminal electron acceptor. Verified Glover’s public domain US Air Force photograph, a crop of the pale blue liquid. Matched the article, Carbon and the stellar links. The element has no single date or geographic window.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-29",
-      "previousStatus": "complete",
-      "needs": [
-        "Recheck helium capture by carbon-12 with astro-431 and the revised Carbon entry."
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ea35b7c11ee300a7b865",
+        "cardDigest": "1a41467c7c06ab9805c0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked Flowers on mass fractions and Clark on the terminal electron acceptor. Avoided confusing mass and volume in air or assigning sole discovery. The blue sample in Glover’s photograph is liquid oxygen.",
+        "issues": []
+      }
+    ]
   },
   "Papyrus_roll": {
     "reviewedOn": "2026-12-26",
