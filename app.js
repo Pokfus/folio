@@ -1481,6 +1481,7 @@
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
     Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
+    "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
     "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
     "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
     "wh-686": ["Turkey"], // The Ottoman gun now at Fort Nelson.
@@ -5556,6 +5557,7 @@
     Orbital_eccentricity: { roots: ["astro"], tags: ["astronomy"] },
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Ceres_(dwarf_planet)": { roots: ["astro"], tags: ["astronomy"], popup: true },
+    "Charon_(moon)": { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     /* 2026-12-04, on request (pal-731: "the word 'moon' should never be gloss linked except in the Astronomy collection" — its "half-moon-shaped
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
@@ -5576,7 +5578,7 @@
     "Venus_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Mars_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Neptune_(planet)": { roots: ["astro"], tags: ["astronomy"] },
-    Pluto: { roots: ["astro"], tags: ["astronomy"] },
+    Pluto: { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Theme_(Byzantine_district)": { roots: [], text: /Byzantine (?:Empire|empire|emperors?|state|army|provinces?)|Byzantium|Eastern Roman Empire/, tags: ["byzantium", "byzantine", "byzantine empire"] },
     /* 2026-11-29: the Egyptian god's bare alias "Shu" took the Shu Wang Fu, a Ming prince's residence in Chengdu (gc-505),
        and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */

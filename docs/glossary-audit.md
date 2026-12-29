@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2409 · ongoing.** 17,102 terms, 455 complete, 596 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2410 · ongoing.** 17,102 terms, 458 complete, 593 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
@@ -23,7 +23,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Charioteer of Delphi (`Charioteer_of_Delphi`) in object-005, followed by Charon, Cheonsang Yeolcha Bunyajido and Cheugugi. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Chinese gold yuan (`Chinese_gold_yuan`) in object-006, followed by Chintz and Chitin. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -814,3 +814,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2408 · 455 complete, 596 in research, 194 blocked.** Reassessed Centriole, Ceres and Charcoal. Updated bio-128 and recovered astro-195. Distinguished discovery on 1 January 1801, classification on 24 August 2006 and orbit on 6 March 2015. Credited Justin Cowart’s CC BY 2.0 processing in both readers. Tested the astronomical and mythological meanings of Ceres and Vesta. The goddess lost only the title overlap flag. Follow up the existing Vesta answer mapping for astro-196, which the register currently groups with rm-910. All 46 glossary page checks passed. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 175 approvals restored, 722 reassessments open including 126 blocked.
 
 **1.2409 · 455 complete, 596 in research, 194 blocked.** Integrated English daily quotes from #1280 at `22d709a91`. The portrait pool needed the new `ko-691` from #1279. Checked the public-domain Rhee portrait and regenerated the pool with the documented helper. No glossary or card data changed.
+
+**1.2410 · 458 complete, 593 in research, 194 blocked.** Restored Charon, Cheonsang Yeolcha Bunyajido and Cheugugi. The Charioteer of Delphi stays in research. Verified the museum, Cambridge, Gardner and Stewart p. 602 n. 116. Consult the full Adornato and Mille papers before resolving gr-645. The published ranges survive as disputed, with the races distinguished from the bronze. No change to that card. Charon was discovered on 22 June 1978 and imaged during the flyby of 14 July 2015. The star map inscription uses the twelfth lunar month of 1395, which Ahn places in January 1396. The 1433 alternative is explicit. Checked the trials recorded on 19 May 1441, the 3 September proposal and the 15 June 1442 rules against the annals in Julian reckoning. Tested the linked Joseon polity and controls at both widths. Confirmed 50/50 glossary page checks. Object-005 has 38 restored, one in research and one newly screened. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 178 approvals restored, 719 reassessments open including 126 blocked.

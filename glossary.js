@@ -18701,7 +18701,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Leucippus": "active 5th century BCE",
 "Memorabilia": "after 399 BCE",
 "Atomism": "from the 5th century BCE",
-"Charioteer_of_Delphi": "c. 478 – 450 BCE",
+"Charioteer_of_Delphi": "c. 478 – 450 BCE, disputed",
 "Classical_Greek_sculpture": "c. 480 – 323 BCE",
 "Discobolus": "c. 460 – 450 BCE",
 "Doryphoros": "c. 450 – 440 BCE",
@@ -20666,7 +20666,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Amedeo_Avogadro": "1776–1856",
 "Joseon": "1392–1897",
 "Hanseongbu": "1395–1910",
-"Cheugugi": "1441",
+"Cheugugi": "Trials recorded 19 May 1441 (Julian)",
 "Gyeongbokgung": "1395",
 "Kyoto": "794",
 "Diodorus_Siculus": "1st century BCE",
@@ -24622,7 +24622,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Veritable_Records_of_the_Joseon_Dynasty": "1392–1863",
 "Gwansanggam": "1466–1894",
 "Heumgyeonggak": "1438",
-"Cheonsang_Yeolcha_Bunyajido": "1395",
+"Cheonsang_Yeolcha_Bunyajido": "Inscription, 1395 (12th lunar month)",
 "Dongguk_jido": "1463",
 "Gangnido": "1402",
 "Hyangyak_jipseongbang": "1431–1433",
@@ -25629,7 +25629,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "June_Tenth_Movement": "10 June 1926",
 "Gwangju_Student_Independence_Movement": "3 November 1929 – 1930",
 "State_General_Mobilization_Law": "1 April 1938",
-"Ceres_(dwarf_planet)": "Discovered 1 January 1801"
+"Ceres_(dwarf_planet)": "Discovered 1 January 1801",
+"Charon_(moon)": "Discovered 22 June 1978"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37607,7 +37608,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Pochonbo": ["Pochonbo raid","Battle of Bocheonbo"],
 "June_Tenth_Movement": ["June 10 Movement","June 10th Movement"],
 "Gwangju_Student_Independence_Movement": ["Gwangju Student Movement","Gwangju Students Independence Movement","Kwangju Student Movement"],
-"Ceres_(dwarf_planet)": ["Ceres","1 Ceres"]
+"Ceres_(dwarf_planet)": ["Ceres","1 Ceres"],
+"Charon_(moon)": ["Charon","Pluto I"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
