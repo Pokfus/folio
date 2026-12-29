@@ -11596,12 +11596,26 @@ body[data-theme="spark"].night.hc{
   --ink-soft:#FFFFFF; --ink-quiet:#EFEEFF; --ink-faint:#D7D6E8; --rule:#8C8CAB;
   --indigo:#C2E8FF; --indigo-bright:#C2E8FF; --zh:#FFB1CE; --good:#7DFFBE;
 }
-body[data-theme="spark"] :is(.game-tile,.active-deck){
-  --gt-gold:#E49804; --dk-gold:var(--gt-gold); --mastered:linear-gradient(110deg,#FFCB42,#FFE688);
-  --done-bg:#AFF8CC; --done-edge:#19D879;
+/* The two award finishes share their ink, enamel and rim across games and study. */
+body[data-theme="spark"] :is(.game-tile.done,.active-deck.dk-done){
+  --award-size:34px; --award-ink:#064A39; --award-edge:#12B17B; --award-depth:#09845D;
+  --award-face:linear-gradient(112deg,#D3FFEC 0%,#A4F8D1 62%,#67EBB9);
+  --award-light:#FFFFFF70; --award-shine:#FFFFFF94;
 }
-body[data-theme="spark"].night :is(.game-tile,.active-deck){
-  --gt-gold:#FFD54A; --mastered:linear-gradient(110deg,#835203,#72510B); --done-bg:#06452A;
+body[data-theme="spark"] :is(.game-tile.won,.active-deck.dk-won){
+  --award-ink:#653602; --award-edge:#F6AA15; --award-depth:#D67B02;
+  --award-face:linear-gradient(112deg,#FFF3BF 0%,#FFE47E 62%,#FFC532);
+  --award-light:#FFFFDBA0; --award-shine:#FFFFFFBD;
+}
+body[data-theme="spark"].night :is(.game-tile.done,.active-deck.dk-done){
+  --award-ink:#D2FFE9; --award-edge:#33DCA0; --award-depth:#026749;
+  --award-face:linear-gradient(112deg,#0C3336,#074B41 62%,#08624A);
+  --award-light:#A8FFCE33; --award-shine:#ADFFDA45;
+}
+body[data-theme="spark"].night :is(.game-tile.won,.active-deck.dk-won){
+  --award-ink:#FFF1BA; --award-edge:#FFCC4D; --award-depth:#9C5500;
+  --award-face:linear-gradient(112deg,#452B22,#614014 62%,#805008);
+  --award-light:#FFDF702E; --award-shine:#FFEB9A55;
 }
 body[data-theme="spark"]::before{display:none;}
 
@@ -12105,7 +12119,7 @@ body[data-theme="spark"] .spark-sample:hover{transform:translateY(-3px); border-
 body[data-theme="spark"] .spark-sample:hover .spark-forward{background:var(--indigo); color:var(--card);}
 body[data-theme="spark"] .spark-sample:active{transform:translateY(2px); box-shadow:none;}
 
-/* The four daily games retain the tap, hold-to-flip, green completion and gold seal. */
+/* The four daily games retain the tap and hold-to-flip gestures. */
 body[data-theme="spark"] .games-sec{order:0; gap:15px;}
 /* The same treasure chest runs from the progress bars to the animated reveal. */
 body[data-theme="spark"] .chest-svg{fill:url(#spark-red);}
@@ -12136,21 +12150,103 @@ body[data-theme="spark"] .games-sec button.game-tile .gt-title{
   font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:0 1.5px 0 #10244526; overflow-wrap:anywhere;
 }
 body[data-theme="spark"] .games-sec button.game-tile.done{
-  border-color:var(--done-edge); background:var(--done-bg);
+  --gt-accent:var(--award-edge); --award-size:40px; padding:8px 12px;
+  border-color:var(--award-edge); background:var(--award-face);
+  box-shadow:inset 0 2px var(--award-light),0 4px var(--award-depth);
 }
-body[data-theme="spark"] .games-sec button.game-tile.won{
-  border-color:var(--gt-gold); background:var(--mastered);
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-face{gap:9px;}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-title{
+  color:var(--award-ink); text-shadow:none;
 }
-body[data-theme="spark"] .games-sec button.game-tile.done .gt-title,
 body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{
-  color:var(--ink); background:none; box-shadow:none; text-shadow:none;
+  width:36px; height:36px; border-radius:11px; background:var(--award-light);
+  color:var(--award-ink); box-shadow:0 2px 0 #112B471A;
 }
-body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:auto;}
-body[data-theme="spark"] .games-sec button.game-tile.done .gt-face::after{
-  display:block; position:static; transform:none; order:3; flex:0 0 min(18%,42px); height:auto;
-  background:var(--ink); opacity:.27;
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-body{
+  flex-direction:column; align-items:flex-start; flex-wrap:nowrap; gap:4px;
 }
-body[data-theme="spark"] .games-sec button.game-tile.done :is(.gt-check,.gt-seal){clip-path:inset(50%);}
+body[data-theme="spark"] .games-sec .gt-result,
+body[data-theme="spark"] .active-deck .tile-award::after{
+  color:var(--award-ink); font:900 max(10px,calc(10px * var(--fs)))/1.1 var(--sans);
+  letter-spacing:.09em; text-transform:uppercase;
+}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-face::after,
+body[data-theme="spark"] .banners .active-deck.dk-done::after{content:none;}
+
+/* Keep the award in the flex row so long names, a chevron or an update button
+   cannot sit under it. The rays and small glints are free to extend beyond it. */
+body[data-theme="spark"] .banners :is(.game-tile.done,.active-deck.dk-done) .tile-award{
+  position:relative; inset:auto; z-index:3; order:3; flex:none;
+  width:auto; height:var(--award-size); min-width:0;
+  display:flex; align-items:center; gap:23px; overflow:visible; clip-path:none;
+  padding:0; border:0; box-shadow:none; filter:none; background:none; animation:none;
+}
+body[data-theme="spark"] .banners .tile-award .award-symbol{
+  display:block; width:var(--award-size); height:var(--award-size);
+  overflow:visible; color:#FFF; filter:drop-shadow(0 2px 1px #0F342426);
+}
+.banners .tile-award::before{
+  content:""; position:absolute; right:calc(-1.05 * var(--award-size)); z-index:-1;
+  width:calc(3.1 * var(--award-size)); aspect-ratio:1;
+  background:repeating-conic-gradient(from 6deg,var(--award-light) 0deg 10deg,transparent 11deg 30deg);
+  mask-image:radial-gradient(closest-side,#000 12%,transparent 100%);
+}
+.banners .tile-award.gt-check::before{
+  background:radial-gradient(closest-side,var(--award-light) 0 45%,transparent 46% 58%,var(--award-light) 59% 69%,transparent 70%);
+}
+.banners .active-deck .tile-award::after{
+  content:"Done today"; order:-1; white-space:nowrap;
+}
+.banners .active-deck.dk-won .tile-award::after{content:"Learned";}
+@media (max-width:640px){
+  .banners .active-deck .tile-award::after{display:none;}
+  body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:32px; padding:5px 9px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-face{gap:6px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-body{gap:2px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:24px; height:30px; background:none; box-shadow:none;}
+}
+@media (max-width:379px){
+  body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:27px;}
+}
+@media (max-width:359px){
+  body[data-theme="spark"] .games-sec button.game-tile.done{--award-size:24px; padding-inline:6px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:18px;}
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph svg{width:17px;}
+}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.no-anim) .award-in .award-symbol{
+    animation:awardStamp .6s var(--award-delay) backwards;
+  }
+  body:not(.no-anim) .award-in:not(.dk-att) .award-gleams{
+    transform-origin:24px 24px;
+    animation:awardGlints .8s calc(.2s + var(--award-delay)) backwards;
+  }
+  body:not(.no-anim) .banners .award-in:not(.dk-att)::before{
+    content:""; position:absolute; inset:0; z-index:1; pointer-events:none; mask:none;
+    background:linear-gradient(112deg,transparent 35%,var(--award-shine) 47%,transparent 48% 51%,var(--award-shine) 52%,transparent 65%);
+    opacity:0; animation:awardShine .9s calc(.22s + var(--award-delay));
+  }
+  body:not(.no-anim) .banners .award-symbol{transition:rotate .28s, scale .28s cubic-bezier(.3,1.8,.5,1);}
+  body:not(.no-anim) .banners :is(.game-tile,.active-deck):is(:hover,:focus-visible) .award-symbol{
+    rotate:8deg; scale:1.1;
+  }
+}
+@keyframes awardStamp{
+  0%{transform:rotate(-30deg) scale(.45); opacity:0;}
+  48%{transform:rotate(9deg) scale(1.18); opacity:1;}
+  72%{transform:rotate(-5deg) scale(.92);}
+  100%{transform:none;}
+}
+@keyframes awardGlints{
+  0%{opacity:0; transform:scale(.6);}
+  48%{opacity:1; transform:scale(1.24);}
+  100%{transform:scale(1);}
+}
+@keyframes awardShine{
+  from{transform:translateX(-75%); opacity:0;}
+  40%{opacity:.75;}
+  to{transform:translateX(75%); opacity:0;}
+}
 body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px);}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done):hover{border-color:var(--game,var(--tile));}
 body[data-theme="spark"] .games-sec button.game-tile:active{transform:translateY(2px); box-shadow:none;}
@@ -12234,9 +12330,6 @@ body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev{
   background:var(--paper); color:var(--ink-soft); border-radius:50%;
 }
 body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev:hover{background:var(--rule);}
-body[data-theme="spark"] .review-group .active-deck.dk-done:has(.dk-prog)::after{
-  z-index:2; height:100%; background:var(--ink); opacity:.27;
-}
 body[data-theme="spark"] .review-group .active-deck .dk-counts{
   background-color:inherit; border-radius:10px;
 }
@@ -12245,21 +12338,34 @@ body[data-theme="spark"] .review-group .active-deck .dk-counts{
 body[data-theme="spark"].night .review-group .active-deck.dk-att{
   --studied:#1D5481; --learned:#086B5B;
 }
-/* Keep both progress widths visible in green when today's piles are empty. */
-body[data-theme="spark"] .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
-  --dk-accent:var(--done-edge);
-  --studied:color-mix(in srgb,var(--dk-accent) 48%,var(--card));
-  --learned:color-mix(in srgb,var(--dk-accent) 75%,var(--card));
-  background:var(--done-bg);
-  border-color:var(--dk-accent);
+/* The tint shows today's result. Both lifetime progress widths stay on top,
+   with the gold face itself filling the row once every card is learned. */
+body[data-theme="spark"] .banners .review-group .active-deck.dk-done:not(.dk-into,.dk-pending){
+  --dk-accent:var(--award-edge);
+  --studied:#00BE8040; --learned:#00B56554;
+  background:var(--award-face); border-color:var(--award-edge);
+  box-shadow:inset 0 1px var(--award-light);
 }
-body[data-theme="spark"].night .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
-  --studied:#095938; --learned:#086B42;
+body[data-theme="spark"].night .banners .review-group .active-deck.dk-done{
+  --studied:#0089624D; --learned:#008F585C;
 }
+/* Let the parent carry the full effect in an expanded collection. */
+body[data-theme="spark"] .banners .active-deck.dk-done.dk-att{
+  --award-face:color-mix(in srgb,var(--award-edge) 16%,var(--card));
+}
+/* The chevron and award each keep a 34px column, even on a leaf. */
+.banners .active-deck.dk-done .dk-chev-gap{width:34px;}
+body[data-theme="spark"] .banners .active-deck.dk-att .award-symbol{width:26px; height:26px; margin-inline:4px;}
+.banners .active-deck.dk-att .tile-award::before,
+.banners .active-deck.dk-att .tile-award::after,
+.banners .active-deck.dk-att .award-gleams{display:none;}
+body[data-theme="spark"] .banners .review-group .active-deck.dk-done :is(.dk-title,.dk-ic){color:var(--award-ink);}
+body[data-theme="spark"].hc .banners :is(.game-tile.done,.active-deck.dk-done){--award-ink:#111923;}
+body[data-theme="spark"].hc.night .banners :is(.game-tile.done,.active-deck.dk-done){--award-ink:#FFF;}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill{background:var(--studied);}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill-l{background:var(--learned);}
-body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{background:var(--mastered);}
-body[data-theme="spark"] .review-group .active-deck .dk-body:has(.dk-prog.prog-done) .dk-title{color:var(--ink);}
+body[data-theme="spark"] .banners .active-deck.dk-won .dk-prog .fill{background:none;}
+body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{background:var(--award-face);}
 body[data-theme="spark"] .review-group .dk-prog:not([data-studied="0"]) .fill,
 body[data-theme="spark"] .review-group .dk-prog:not([data-learned="0"]) .fill-l{min-width:3px;}
 /* Silk on Home only. Both tints keep their collection colour under the

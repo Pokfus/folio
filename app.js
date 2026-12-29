@@ -32487,7 +32487,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // and its book/chapter/letter), shown small under the speaker; a quote whose wording is traditional
   // rather than traceable to a passage says so plainly rather than borrowing a citation it hasn't earned.
   // o = the passage as its writer set it down (text, speaker and source in that language, plus its BCP-47
-  // tag), revealed by the translate button beside the author. A quote carries one ONLY where the wording is documented:
+  // tag), kept for when daily quote originals are enabled. A quote carries one ONLY where the wording is documented:
   // Bacon wrote his essay in English, and where the exact original could not be verified there is no `o`
   // rather than a plausible-looking reconstruction — the same rule the cards and glossary run on.
   /* TWO OF THESE CARRY NO `o` BLOCK AND NEVER WILL (Aug 2026, on request that a quote with no
@@ -32903,11 +32903,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function quoteIsEdited(key) { return !!(ADMIN_EDITS.quotes && Object.prototype.hasOwnProperty.call(ADMIN_EDITS.quotes, key)); }
   function quoteIsShipped(key) { return SHIPPED_QUOTES.some((q) => q.t === key); }
-  // The translate button switches the words, speaker and source together.
-  // Both halves are in the DOM and one is `hidden`, so the
-  // toggle is a class flip with nothing to re-render. The original carries `notranslate`: it is the one
-  // thing on the page the i18n engine must leave alone, or a Spanish reader would click through to
-  // Spanish. A quote with no verified original still advances on a double tap.
+  // Keep the originals editable, but leave both the alternate text and its switch out of Home.
+  const DQ_ORIGINALS = false;
   /* The quote moves on by itself every DQ_PERIOD (Oct 2026, on request): `_dqStep` is how many quotes past
      the day's own pick the reader has been carried this visit. It lives outside the page's render, so a
      re-render (a setting, a sync) keeps the quote on screen rather than snapping back to the day's first. */
@@ -32939,7 +32936,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function dailyQuoteHTML() {
     const q = QUOTES[QUOTE_ORDER[(dayIndex() + _dqStep) % QUOTE_ORDER.length]];
-    const o = q.o;
+    const o = DQ_ORIGINALS && q.o;
     const pair = (en, orig) =>
       '<span class="dq-live">' + esc(en) + "</span>" +
       (o ? '<span class="dq-orig notranslate" lang="' + esc(o.lang) + '" hidden>' + esc(orig) + "</span>" : "");
@@ -34578,41 +34575,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
   }
-  /* THE DAY'S COMPLETION MARK — two shapes in ONE PLACE (Aug 2026, on request).
-     Merely HAVING PLAYED is a small green circled check in the top-right. A PERFECT score is a shining
-     gold WAX SEAL with the same check impressed in it, in the SAME corner and at the same anchor — where
-     it used to be a diagonal ribbon reading "Perfect!" across the whole corner.
-     WHY THE SAME PLACE IS THE POINT: the two marks answer one question — how did today go — and while
-     one of them crossed the corner and the other sat inside it, a grid of nine tiles was two different
-     kinds of announcement in two different places, and the eye had to read the shape before it could
-     read the state. Same anchor, same size class, and the DIFFERENCE is the thing that differs: green
-     circle against gold wax. The seal is a fraction of the ribbon's surface and says more, because a
-     wax seal already means "sealed, finished, done properly" before a word is read.
-     Both still carry a NAME, which is what the ribbon was built for and is not weakened by the mark
-     getting smaller: each is `role="img"` with an aria-label, since a patch of colour says nothing to a
-     screen reader whatever shape it is. The check inside the seal is `aria-hidden` — the label on the
-     seal names it once, and reading a tick out twice says nothing the second time.
-
-     IT IS AT MODULE SCOPE, BESIDE ICON, AND THAT IS WHAT THE DECK ROWS NEEDED (Sep 2026, on request:
-     an active deck finished for the day "should turn green and have a checkmark … in the same way as a
-     completed minigame, and gold if the review cards were completed perfectly"). It was a `const` inside
-     PAGES.home declared some four hundred lines BELOW the IIFE that builds the deck list, so a row
-     calling it would have thrown on the temporal dead zone — which is the same reason `ICON` itself is
-     up here. Nothing about the two shapes changed; only where they are declared.
-
-     `labels` is how a row says what it means without a second copy of the markup: a game tile was PLAYED
-     and a deck was FINISHED, and a mark whose only job is to state the fact in words to a screen reader
-     has to state the right one. It defaults to the tile's pair, so no existing caller changes. */
+  // The study banner keeps its small corner mark. Games and decks on Home share
+  // a larger award, with the full meaning of the result in its accessible name.
+  const GAME_DAY_LABELS = { done: "Played today", won: "Perfect today" };
   const GT_CHECK_SVG =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
-  const doneMarkHTML = (done, won, labels) => {
-    const L = labels || {};
-    return won
-      ? '<span class="gt-seal" role="img" aria-label="' + esc(L.won || "Perfect today") + '"><span class="gt-seal-face">' + GT_CHECK_SVG + "</span></span>"
-      : done
-        ? '<span class="gt-check" role="img" aria-label="' + esc(L.done || "Played today") + '">' + GT_CHECK_SVG + "</span>"
-        : "";
+  const doneMarkHTML = (done, won, tileLabels) => {
+    if (!done && !won) return "";
+    const name = (tileLabels || GAME_DAY_LABELS)[won ? "won" : "done"];
+    const face = tileLabels
+      ? `<svg class="award-symbol" viewBox="0 0 48 48" aria-hidden="true">
+           <use href="#spark-${won ? "star" : "check"}"/>
+           <use class="award-gleams" href="#spark-gleams"/>
+         </svg>`
+      : won ? '<span class="gt-seal-face">' + GT_CHECK_SVG + '</span>' : GT_CHECK_SVG;
+    return `<span class="${won ? "gt-seal" : "gt-check"}${tileLabels ? " tile-award" : ""}" role="img" aria-label="${esc(name)}">${face}</span>`;
   };
+
+  // A long collection list can start below the fold. Stamp each award once
+  // when it comes into view, including subdecks when their parent is opened.
+  function revealTileAwards(root) {
+    if (prefersReducedMotion() || !window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      let delay = 0;
+      for (const { target, intersectionRatio } of entries) {
+        if (intersectionRatio < 0.5) continue;
+        observer.unobserve(target);
+        target.style.setProperty("--award-delay", Math.min(delay, 320) + "ms");
+        target.classList.add("award-in");
+        delay += 80;
+      }
+    }, { threshold: 0.5 });
+    root.querySelectorAll(".game-tile.done, .active-deck.dk-done").forEach((el) => observer.observe(el));
+  }
   let _homeResize = null;   // the one resize listener the home page installs (see the foot of PAGES.home)
   /* The same three numbers on a deck row, without their labels — the banner above has just named them.
      They are THIS DECK'S OWN piles (entryPiles), not its share of the pooled review: after the daily
@@ -35802,11 +35797,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const tile = (o) => gameDormant(o.key) ? "" :   // a dormant game has no tile (see DORMANT_GAMES)
       `<button class="game-tile ${o.cls || ""}${o.done ? " done" : ""}${o.won ? " won" : ""}" id="${o.id}" data-game="${esc(o.key || "")}" style="--tile:${o.color}">
         <span class="gt-face">
-        ${doneMarkHTML(o.done, o.won)}
+        ${doneMarkHTML(o.done, o.won, GAME_DAY_LABELS)}
         <span class="gt-glyph${/^\s*<svg/.test(o.glyph) ? " gt-glyph-svg" : ""}">${o.glyph}</span>
         <div class="gt-body">
           ${o.eyebrow ? `<span class="gt-eyebrow">${o.eyebrow}</span>` : ""}
           <span class="gt-title">${o.title}</span>
+          ${o.done ? `<span class="gt-result" aria-hidden="true">${o.won ? "Perfect" : "Played"}</span>` : ""}
           ${o.sub ? `<span class="gt-sub">${o.sub}</span>` : ""}
         </div>
         </span>
@@ -36526,6 +36522,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // the banner above them held open the review's OWN options sheet (wireHoldMenu → openReviewMenu) until
     // Oct 2026, on request: "the daily study banner should have no long press menu" — see its markup
     animateProgs(root);
+    revealTileAwards(root);
   };
 
   /* ============================================================
@@ -63616,7 +63613,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           field("qT", "the quote", q.t) +
           field("qA", "who said it", q.a) +
           field("qS", "where it comes from", q.s, "— the work and its book, chapter or letter") +
-          '<div class="q-form-sub">The original, as its writer set it down. The translate button beside the author on Home shows this version. ' +
+          '<div class="q-form-sub">The original, as its writer set it down. ' +
             'Leave the language blank where the exact original cannot be verified — a plausible-looking reconstruction is worse than no original at all.</div>' +
           field("qOL", "original language", o.lang || "", "— a BCP-47 tag: la, grc, lzh, sa, fro…") +
           field("qOT", "the original words", o.t || "") +

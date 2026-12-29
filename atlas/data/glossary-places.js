@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e15ffc56fe60859","counts":{"terms":1820,"points":1584,"countries":236,"windows":2898,"faces":463,"years":149},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"368aeae8cab55f16","counts":{"terms":1820,"points":1584,"countries":236,"windows":2899,"faces":463,"years":149},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2585,6 +2585,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2e15ffc56fe60859","counts":
 "Gaegyeong":[126.553,37.972,"coord",0,0,0],
 "Gallia_Narbonensis":[3.004,43.184,"coord",0,0,0],
 "Gallic_Empire":[2.602,47.813,"polity","pol:gallic_empire",261,5.27,-5.71,42.366,8.355,55.363],
+"Gando":[129.183,43.133,"coord",0,0,0],
 "Gangaikonda_Cholapuram":[79.448,11.206,"coord",0,0,0],
 "Gangdo":[126.489,37.739,"coord",0,0,0],
 "Ganges":[88.407,22.946,"river",0,0,0],
