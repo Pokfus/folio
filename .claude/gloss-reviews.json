@@ -6427,36 +6427,56 @@
     ]
   },
   "Bull_Headed_Lyre_of_Ur": {
-    "reviewedOn": "2026-12-26",
-    "digest": "3bf7a3ba01a6ba49f5af",
-    "cardDigest": "c1c5cba006ef9acecd47",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "f96e132a05301534e616",
+    "cardDigest": "822dc3783a7926185e87",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Checked U.10556, PG 789 and B17694 against Hansen cat. 58, pp. 105–6 and Woolley’s excavation report and plate list, 105–107. The Met catalogue describes a bear supporting the instrument. Corrected the dance claim in art-046 and replaced the fragile terminal-period archive address in all four card references and here. The CC BY 2.0 Harrsch view shows the surviving head and panels. The Royal Cemetery link leads to the findspot. The object itself needs no window.",
+    "notes": "Matched U.10556 from PG 789 with B17694 and the Early Dynastic IIIA catalogue range. Distinguished the older radiocarbon estimate for the cemetery levels on art-046. Checked the head and panel heights, lost wood, restoration and beard against Greene and Woolley and the bear against Hansen. Checked both aliases, tags, Wikipedia, cemetery and related links. The movable parts need no separate site window. Verified Mary Harrsch’s CC BY 2.0 photograph apart from the ancient object. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3bf7a3ba01a6ba49f5af",
+        "cardDigest": "c1c5cba006ef9acecd47",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Checked U.10556, PG 789 and B17694 against Hansen cat. 58, pp. 105–6 and Woolley’s excavation report and plate list, 105–107. The Met catalogue describes a bear supporting the instrument. Corrected the dance claim in art-046 and replaced the fragile terminal-period archive address in all four card references and here. The CC BY 2.0 Harrsch view shows the surviving head and panels. The Royal Cemetery link leads to the findspot. The object itself needs no window.",
+        "issues": []
+      }
+    ]
   },
   "4_Vesta": {
     "reviewedOn": "2026-12-28",
@@ -8949,10 +8969,10 @@
     ]
   },
   "CI_chondrite": {
-    "reviewedOn": "2026-12-26",
-    "digest": "8c4b8c50bb349f9c8cc3",
-    "cardDigest": "c293574876cb1d8c6da7",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "0ea7b2180540ce9f9bb6",
+    "cardDigest": "1e78581f48ab5bb4a7c2",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -8961,24 +8981,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Verified Ivuna, the sodium and sulphur comparisons to magnesium and the volatile exception against the two solar abundance reviews and astro-105. Matched the Orgueil specimen to Eunostos’s CC BY-SA 4.0 museum view. Tested Tanzania, element links and enlarged texture on desktop and phone. A meteorite class is distinct from any one fall.",
+    "notes": "Compared the two abundance reviews, ratios to magnesium, volatile exceptions and Ivuna classification with astro-105. Distinguished current and earlier estimates for the Sun’s surface. The date 14 May 1864 belongs to the illustrated Orgueil fall alone. No single date or site for the class. Suppressed the Osiris link on the spacecraft name. Checked the plural, tags, meteorite and element links and destination. Matched the cracked CI1 specimen to Eunostos’s 2018 Paris exhibition image and verified CC BY-SA 4.0. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8c4b8c50bb349f9c8cc3",
+        "cardDigest": "c293574876cb1d8c6da7",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Verified Ivuna, the sodium and sulphur comparisons to magnesium and the volatile exception against the two solar abundance reviews and astro-105. Matched the Orgueil specimen to Eunostos’s CC BY-SA 4.0 museum view. Tested Tanzania, element links and enlarged texture on desktop and phone. A meteorite class is distinct from any one fall.",
+        "issues": []
+      }
+    ]
   },
   "Calcium–aluminium-rich_inclusion": {
     "reviewedOn": "2026-12-26",
@@ -10110,10 +10150,10 @@
     ]
   },
   "Buncheong": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6ffeac5045bc7fa988f9",
-    "cardDigest": "05ce37d88f2a0ccd4711",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "b3c7279effeafd7a5e99",
+    "cardDigest": "7c046c8e93408f38b6cd",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10122,24 +10162,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "replaced",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Korean encyclopaedia and Cleveland description with ko-494 on period, iron-rich clay and slip decoration. Checked the barrel vessel’s iron scrolls against the Korea Copyright Commission public domain record. Tested the Joseon and stoneware links, notes and viewer in both layouts. The fabric class spans workshops.",
+    "notes": "Kept the period of the ware separate from the marking order of day 20, fourth lunar month, 1417 in the Taejong sillok on ko-494. Checked methods, stamped London dish C.595-1918 and Jeolla technique against both museum records. Qualified the historical Mishima name and checked other aliases, tags, links and destination. Distributed production has no single window. The old Commission credit led to a blank page. Inspected Cleveland 1962.153 and verified the museum’s CC0 release for the photograph used in both readers. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6ffeac5045bc7fa988f9",
+        "cardDigest": "05ce37d88f2a0ccd4711",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Korean encyclopaedia and Cleveland description with ko-494 on period, iron-rich clay and slip decoration. Checked the barrel vessel’s iron scrolls against the Korea Copyright Commission public domain record. Tested the Joseon and stoneware links, notes and viewer in both layouts. The fabric class spans workshops.",
+        "issues": []
+      }
+    ]
   },
   "Ancile": {
     "reviewedOn": "2026-12-28",
