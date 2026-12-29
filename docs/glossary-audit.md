@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**28 December 2026 · Folio 1.2366 · ongoing.** 16,738 terms, 303 complete, 748 in research, 194 blocked, 15,493 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2375 · ongoing.** 16,835 terms, 303 complete, 748 in research, 194 blocked, 15,590 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+The 97 new Korea entries for ko-501 through ko-600 enter the screening queue. Three shared entries now cover the new cards as well. Yi Sun-sin and the Battle of Noryang also serve the Japan collection, and Joseon missions to China serves the China collection under the alias *yeonhaengsa*.
 
 The eight new terms for wh-206 and wh-466 enter the screening queue. Barada has no heading date because the entry describes the river and its irrigation channels across several periods. Samarkand uses the city in the Atlas registry. The paired card checks for Papyrus and Terracotta Army were refreshed without closing either investigation.
 
