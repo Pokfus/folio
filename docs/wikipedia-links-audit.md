@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11108 | the title is the article |
-| `redirect-variant` | 579 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11164 | the title is the article |
+| `redirect-variant` | 580 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 12 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1026 | redirected to a differently named article — listed below, a glance each |
-| `list-page` | 6 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 240 | only a redirect into a section exists: no dedicated page, no link |
+| `redirect-broader` | 1036 | redirected to a differently named article — listed below, a glance each |
+| `list-page` | 7 | only a list / timeline / index page matched: no dedicated article, no link |
+| `section-redirect` | 249 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
-| `none` | 1470 | nothing matched; no link |
+| `none` | 1493 | nothing matched; no link |
 
-**12847 of 14682 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12914 of 14782 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1026)
+## Redirected to a differently named article — check each (1036)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -74,6 +74,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-244` **solar fusion** → [Stellar nucleosynthesis](https://en.wikipedia.org/wiki/Stellar_nucleosynthesis) (from `Solar fusion`)
 - `astro-281` **spectral classification** → [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification) (from `Spectral classification`)
 - `astro-288` **stellar metallicity** → [Metallicity](https://en.wikipedia.org/wiki/Metallicity) (from `Stellar metallicity`)
+- `astro-406` **21-centimetre line** → [Hydrogen line](https://en.wikipedia.org/wiki/Hydrogen_line) (from `21-centimetre line`)
+- `astro-424` **silicon burning** → [Silicon-burning process](https://en.wikipedia.org/wiki/Silicon-burning_process) (from `Silicon burning`)
+- `astro-432` **cosmic abundance** → [Abundance of the chemical elements](https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements) (from `Cosmic abundance`)
+- `astro-467` **Supernova 1987A** → [SN 1987A](https://en.wikipedia.org/wiki/SN_1987A) (from `Supernova 1987A`)
+- `astro-479` **Hulse–Taylor binary** → [Hulse–Taylor pulsar](https://en.wikipedia.org/wiki/Hulse%E2%80%93Taylor_pulsar) (from `Hulse–Taylor binary`)
+- `astro-484` **stellar-mass black hole** → [Stellar black hole](https://en.wikipedia.org/wiki/Stellar_black_hole) (from `Stellar-mass black hole`)
+- `astro-489` **stellar remnant** → [Compact object](https://en.wikipedia.org/wiki/Compact_object) (from `Stellar remnant`)
+- `astro-494` **radial velocity method** → [Doppler spectroscopy](https://en.wikipedia.org/wiki/Doppler_spectroscopy) (from `Radial velocity method`)
+- `astro-497` **TESS** → [Transiting Exoplanet Survey Satellite](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) (from `TESS`)
+- `astro-498` **transit timing variation** → [Transit-timing variation](https://en.wikipedia.org/wiki/Transit-timing_variation) (from `Transit timing variation`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -1327,10 +1337,11 @@ Pick the right article by hand, or leave the card without a link.
 - `ww2-333` **Grand Alliance** — `Grand Alliance` is a disambiguation page; its links: `Grand Alliance (World War II)`, `Grand Alliance (1815)`, `Grand Alliance (Bangladesh)`, `Grand Alliance (1971)`, `Grand Alliance (HDTV)`, `Grand Alliance (1701)`
 - `ww2-666` **requisition** — `Requisition` is a disambiguation page; its links: `Purchase requisition`
 
-## Index pages — no dedicated article (6)
+## Index pages — no dedicated article (7)
 
 The only match is a list, timeline or index page. Not a dedicated article, so no link; if a better article exists, put its title and URL in the entry and add `"manual": true`.
 
+- `astro-401` **interstellar molecule** — only an index page matched: `List of interstellar and circumstellar molecules`
 - `cnh-041` **Neolithic China** — only an index page matched: `List of Neolithic cultures of China`
 - `ko-874` **North Korean defectors in South Korea** — only an index page matched: `List of North Korean defectors in South Korea`
 - `rm-001` **Ancient Italy** — only an index page matched: `List of ancient peoples of Italy`
@@ -1338,7 +1349,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (240)
+## Section redirects — no dedicated page (249)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1377,6 +1388,15 @@ Wikipedia treats these as part of another article. No link.
 - `astro-384` **stellar nursery** — `Stellar nursery` only redirects into `Star formation#Stellar nurseries`
 - `astro-388` **triggered star formation** — `Triggered star formation` only redirects into `Star formation#Cloud collapse`
 - `astro-394` **planet formation** — `Planet formation` only redirects into `Nebular hypothesis#Formation of planets`
+- `astro-420` **hydrogen burning** — `Hydrogen burning` only redirects into `Stellar nucleosynthesis#Hydrogen fusion`
+- `astro-444` **subgiant branch** — `Subgiant branch` only redirects into `Subgiant#Subgiant branch`
+- `astro-445` **thermal pulse** — `Thermal pulse` only redirects into `Asymptotic giant branch#AGB stage`
+- `astro-454` **white dwarf luminosity function** — `White dwarf luminosity function` only redirects into `Luminosity function (astronomy)#White dwarf luminosity function`
+- `astro-455` **future of the Sun** — `Future of the Sun` only redirects into `Sun#Life phases`
+- `astro-462` **core-collapse supernova** — `Core-collapse supernova` only redirects into `Supernova#Core collapse`
+- `astro-478` **pulsar timing** — `Pulsar timing` only redirects into `Methods of detecting exoplanets#Pulsar timing`
+- `astro-495` **transit method** — `Transit method` only redirects into `Methods of detecting exoplanets#Transit photometry`
+- `astro-499` **direct imaging** — `Direct imaging` only redirects into `Methods of detecting exoplanets#Direct imaging`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1583,7 +1603,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1470)
+## No article found (1493)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1673,6 +1693,29 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-397` **interstellar gas**
 - `astro-398` **interstellar dust**
 - `astro-399` **interstellar dust grain** — search suggests `Cosmic dust`, `Extinction (astronomy)`, `Dust astronomy`, `Presolar grains`, `Interstellar medium`
+- `astro-407` **phases of the interstellar medium** — search suggests `Interstellar medium`, `Phases of ice`, `Solar System`, `Interstellar cloud`, `Outer space`
+- `astro-408` **interstellar magnetic field**
+- `astro-411` **galactic fountain** — search suggests `Galaxy`, `Galactic corona`, `Milky Way`, `High-velocity cloud`, `Abell 2597`
+- `astro-413` **extinction curve** — search suggests `Extinction (astronomy)`, `Photometry (astronomy)`, `Glossary of astronomy`, `Asterism (astronomy)`, `Supernova`
+- `astro-414` **interstellar polarisation** — search suggests `Cosmic dust`, `3I/ATLAS`, `Astrophysical maser`, `Cosmic microwave background`, `Polarization (waves)`
+- `astro-415` **interstellar matter cycle** — search suggests `Cosmic dust`, `Sun`, `List of unsolved problems in astronomy`, `Glossary of astronomy`, `Astronomy`
+- `astro-422` **helium burning**
+- `astro-423` **advanced burning stages** — search suggests `Carbon-burning process`, `Silicon-burning process`, `Stellar nucleosynthesis`, `Glossary of astronomy`, `Stellar evolution`
+- `astro-429` **mass-8 gap** — search suggests `Stellar black hole`, `List of lower mass gap objects`, `WISPIT 2`, `AS 209`, `Glossary of astronomy`
+- `astro-433` **age–metallicity relation** — search suggests `Metallicity`, `List of unsolved problems in astronomy`, `Astronomy`, `Epsilon Eridani`, `List of largest stars`
+- `astro-435` **nova nucleosynthesis** — search suggests `Stellar nucleosynthesis`, `Nucleosynthesis`, `Quark-nova`, `Supernova`, `Outline of astronomy`
+- `astro-436` **galactic chemical evolution** — search suggests `Extinction (astronomy)`, `Glossary of astronomy`, `Galactic habitable zone`, `List of unsolved problems in astronomy`, `Outline of astronomy`
+- `astro-437` **chemical tagging** — search suggests `Yuan-Sen Ting`, `Joss Bland-Hawthorn`, `HAT-P-4`, `HD 20367`, `(α/Fe) versus (Fe/H) diagram`
+- `astro-438` **stellar neutrino** — search suggests `Neutrino astronomy`, `Stellar classification`, `Astronomy`, `Stellar nucleosynthesis`, `Astrophysics`
+- `astro-439` **radiative diffusion** — search suggests `Radiative zone`, `Astronomy`, `Radiative levitation`, `Opacity`, `Diffusion damping`
+- `astro-441` **hydrogen shell burning** — search suggests `Red giant`, `Asymptotic giant branch`, `Stellar nucleosynthesis`, `Helium flash`, `Deuterium fusion`
+- `astro-460` **initial–final mass relation** — search suggests `List of unsolved problems in astronomy`, `Astronomy`, `Glossary of astronomy`, `Star`, `Chandrasekhar limit`
+- `astro-464` **supernova classification** — search suggests `Supernova`, `Type Ia supernova`, `History of supernova observation`, `Guest star (astronomy)`, `Stellar classification`
+- `astro-465` **Type Ia supernova progenitor** — search suggests `Type Ia supernova`, `Kepler's Supernova`, `Supernova`, `Type II supernova`, `Type Ib and Ic supernovae`
+- `astro-466` **supernova light curve**
+- `astro-468` **historical supernova** — search suggests `Kepler's Supernova`, `Supernova`, `SN 1572`, `Historical astronomy`, `History of supernova observation`
+- `astro-473` **neutron star matter** — search suggests `Strange star`, `Quark star`, `Neutron star`, `Black hole`, `Compact object`
+- `astro-490` **strong-field test of gravity** — search suggests `Gravity`, `Tests of general relativity`, `Quantum gravity`, `Equivalence principle`, `Newton's law of universal gravitation`
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
