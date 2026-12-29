@@ -24890,7 +24890,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aeneid": "c. 29–19 BCE",
 "Metamorphoses": "8 CE",
 "Ammianus_Marcellinus": "c. 330 – after 391 CE",
-"Cancelleria_Reliefs": "81–96 CE",
+"Cancelleria_Reliefs": "Carved 81 – 96 CE",
 "Barbegal_aqueduct_and_mills": "2nd century CE",
 "New_Deal": "1933–1938",
 "Mexican_Repatriation": "1929–1940",
@@ -25063,7 +25063,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bombard": "Large siege guns in Europe by 1412",
 "Bow_and_arrow": "Possible use c. 80,000 years ago",
 "Calcium–aluminium-rich_inclusion": "c. 4.568 – 4.567 Gya",
-"Callisto_(moon)": "First observed 7 January 1610"
+"Callisto_(moon)": "First observed 7 January 1610",
+"Canopic_jar": "Old Kingdom (c. 2686 – 2160 BCE) to Late Period (664 – 332 BCE)",
+"Capitoline_Brutus": "c. 400 – 200 BCE or 125 – 75 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

@@ -9600,10 +9600,10 @@
     ]
   },
   "Canopic_jar": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6a639b1ce9e3eb764582",
-    "cardDigest": "bb1d21b89c735b8057cf",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "9d52d815e23f33ddc82b",
+    "cardDigest": "34169f75fa4db0750d04",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9612,25 +9612,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Dodson and the Global Egyptian Museum on the organ and deity pairings against eg-757. The Chicago image endpoint served a challenge. Used the Met CC0 group instead after checking all four lids. Tested the sons of Horus link, notes and enlarged group in both layouts. No tomb pin for a class of vessels.",
+    "notes": "Separated the class from the earlier chest, unused jars of Perneb, Senetnay’s residues and later solid copies. The cardDate reminder reflects broader period limits in the heading. The Old Kingdom range is in the background of eg-757, whose date rows identify the chest, jars, change in practice and workshop separately. Checked all four organ and lid pairings, aliases, classification, sons of Horus link and destination. No single tomb or map window. Compared the Met record and Commons deposit for DP164136. Replaced the inaccessible Chicago card photograph with the same CC0 four-jar view and checked the order of the lids. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6a639b1ce9e3eb764582",
+        "cardDigest": "bb1d21b89c735b8057cf",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Dodson and the Global Egyptian Museum on the organ and deity pairings against eg-757. The Chicago image endpoint served a challenge. Used the Met CC0 group instead after checking all four lids. Tested the sons of Horus link, notes and enlarged group in both layouts. No tomb pin for a class of vessels.",
+        "issues": []
+      }
+    ]
   },
   "Carnarvon_Tablet": {
     "reviewedOn": "2026-12-26",
@@ -10578,36 +10597,29 @@
     "issues": []
   },
   "Cancelleria_Reliefs": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9b5b2c248da6e4dcb5de",
-    "cardDigest": "18a1f327028afb180e99",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "d1c86ce910d5e159496b",
+    "cardDigest": "79b35e19d747df0e8da7",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Langer and Pfanner catalogue 2 on seven slabs and Häuber on the debated departure and recut portrait alongside rm-974. Verified Rabax63’s CC BY-SA 4.0 panel A, removed Vatican City on the museum name and tested Domitian and Nerva in both readers. Distinct from the smaller relief and no pin at a proposed original monument.",
+    "notes": "Compared catalogue 2 and the Vatican account with Häuber and Runeckles on both portraits. Retained the reign for the pair and scoped Buffalo’s 93–95 CE to A on rm-974. Distinguished Domitian’s death on 18 September 96 from undated recutting and the A4 find in November 1937. Checked capitalisation alias, classification, destination, related rulers and Vatican Museums suppression on both surfaces. No proposed arch or museum pin. Verified both CC BY-SA 4.0 photographs by Rabax63. Kept A in the glossary and added B to the card, distinct from rm-490. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -10640,14 +10652,39 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9b5b2c248da6e4dcb5de",
+        "cardDigest": "18a1f327028afb180e99",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Langer and Pfanner catalogue 2 on seven slabs and Häuber on the debated departure and recut portrait alongside rm-974. Verified Rabax63’s CC BY-SA 4.0 panel A, removed Vatican City on the museum name and tested Domitian and Nerva in both readers. Distinct from the smaller relief and no pin at a proposed original monument.",
+        "issues": []
       }
     ]
   },
   "Capitoline_Brutus": {
-    "reviewedOn": "2026-12-26",
-    "digest": "118348ab0fb928bf3b3f",
-    "cardDigest": "c5b20ba7002484ab3f69",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "6c29942d4bf9cba258cb",
+    "cardDigest": "112449106b9983b18b39",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10656,25 +10693,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Capitoline catalogue MC1183 and Boston exhibition record against rm-972. Separated the Renaissance support from the ancient head and qualified the identification. Inspected the inlaid eyes in MatthiasKabel’s CC BY-SA 3.0 photograph and checked the elder Brutus link, viewer and references on mobile and desktop. Movable portrait.",
+    "notes": "Compared MC1183, the Boston exhibition and Kilmer’s proposed later range. Matched rm-972 and separated the ancient head from the Renaissance bust, the 1564 gift and the 23 June 1796 terms. Distinguished the conjectural sitter from the statue in Plutarch and Dio. Checked tags, precise title without a bare Brutus alias, related elder Brutus and destination. No site for a movable head of uncertain origin. Verified the pale inlaid eyes in MatthiasKabel’s CC BY-SA 3.0 photograph on both surfaces. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "118348ab0fb928bf3b3f",
+        "cardDigest": "c5b20ba7002484ab3f69",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Capitoline catalogue MC1183 and Boston exhibition record against rm-972. Separated the Renaissance support from the ancient head and qualified the identification. Inspected the inlaid eyes in MatthiasKabel’s CC BY-SA 3.0 photograph and checked the elder Brutus link, viewer and references on mobile and desktop. Movable portrait.",
+        "issues": []
+      }
+    ]
   },
   "Caryatid": {
     "reviewedOn": "2026-12-26",

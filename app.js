@@ -1045,7 +1045,7 @@
     "rm-915": ["Augusta", "Greek_altar"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
-    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
+    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people", "Vatican_City"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people", "Greek_altar", "Corinth"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
     // rm-701 to 800 (docs/full-audits/rm-701-800.md)
     "rm-703": ["Taste"], "rm-706": ["Quintus_Fabius_Maximus"], "rm-716": ["Somatosensory_system"], "rm-717": ["Valerian_(emperor)"], "rm-718": ["Montu", "Battle_of_Heraclea"],
