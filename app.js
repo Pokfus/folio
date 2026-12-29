@@ -308,6 +308,39 @@
     return { id, dateSource: source, dateLabel: row.label, difficulty: source.difficulty,
       question: worldDateQuestion(source, row), answer: row.answer, answerText: row.answer };
   }
+
+  // Filter the rendered copy, after each row has received its original footnotes.
+  // A date can be in a label, a value or its continuation. Match whole dates so
+  // answering "146 BCE" doesn't shorten a different entry such as "229 – 146 BCE".
+  function worldDateDetails(html, answer) {
+    const box = document.createElement("div");
+    box.innerHTML = html;
+    for (const cell of box.querySelectorAll(".dt-k, .dt-v")) {
+      const text = cell.firstChild;
+      if (!text || text.nodeType !== 3 || !text.data.includes(answer)) continue;
+      const match = [...text.data.matchAll(WORLD_DATE_RX)].find((m) => m[0] === answer);
+      if (!match) continue;
+      // Remove the date's connecting words and punctuation, keeping details
+      // such as "over 8 metres tall" or "at Runnymede".
+      const left = text.data.slice(0, match.index).trimEnd()
+        .replace(/\b(?:(?:from|by|in|over) the|(?:perhaps |probably )?(?:from|by|in|since|after|before|until|to|over)(?: about| at least)?|at least|more than|about|perhaps|probably|around|or|r\.)$/i, "")
+        .trimEnd().replace(/[,;:]$/, "");
+      const right = text.data.slice(match.index + answer.length).replace(/^[\s,;:]+/, "");
+      text.data = left && right ? left + ", " + right : left || right;
+      if (text.data || cell.classList.contains("dt-k")) continue;
+      if (cell.classList.contains("dt-sub")) { cell.remove(); continue; }
+      const sub = cell.nextElementSibling;
+      if (sub?.classList.contains("dt-sub")) {
+        text.data = sub.textContent;
+        sub.remove();
+      } else {
+        cell.previousElementSibling.remove();
+        cell.remove();
+      }
+    }
+    return box.querySelector(".dt-v") ? box.innerHTML : "";
+  }
+
   function withWorldDates(ids) {
     if (!ids.some((id) => id.startsWith("wh-") && atCriterion(id))) return ids;
     const out = [];
@@ -50639,7 +50672,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          owns the right, and the date line stays under its term. */
       const factsHTML = cardFactsHTML(c);
       const kind = answerKindOf(c);
-      const dated = !!String(c.answerDate || "").trim();
+      const dataRow = '<div class="av-row">' + dateLineCitedHTML(c) + "</div>";
+      const details = dateAnswer ? worldDateDetails(dataRow, dateAnswer) : dataRow;
+      const dated = dateAnswer ? !!details : !!String(c.answerDate || "").trim();
       /* The data section never names the kind or counts the sources (2026-12-14, on request): the panel is
          the date line's alone, so a card with none has no panel and its term takes the whole box. */
       const ledger = !factsHTML && dated;
@@ -50664,8 +50699,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + termHTML + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + termHTML + "</span>");
-      if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
-      else html += "</div>";
+      if (!ledger) html += details;
+      html += "</div>";
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
@@ -50675,7 +50710,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
          They cannot be inside .answer-av and be on the right of it. */
       if (ledger) {
-        html += '<div class="ans-side"><div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";
+        html += '<div class="ans-side">' + details + "</div>";
       }
       html += factsHTML;
       html += "</div>";

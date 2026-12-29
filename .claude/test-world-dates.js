@@ -6,7 +6,7 @@ const { chromium } = require("playwright");
 const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
-  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, cardById,
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, worldDateDetails, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday,
     grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID };
 `;
@@ -39,17 +39,29 @@ const probe = `
     const audit = await page.evaluate(() => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
       const ids = new Set(), faults = [], empty = [];
+      const panel = document.createElement("div");
+      const dateValues = html => {
+        panel.innerHTML = html;
+        return [...panel.querySelectorAll(".dt-k, .dt-v")].flatMap(cell => cell.textContent.match(datesTest.WORLD_DATE_RX) || []);
+      };
       for (const card of CARDS) {
         const rows = worldDateRows(card);
         if (!card.id.startsWith("wh-") && rows.length) faults.push(card.id);
         if (card.id.startsWith("wh-") && !rows.length) empty.push(card.id);
         if (rows.length > 4) faults.push(card.id);
         const prompts = new Set();
+        const allDates = rows.length ? dateValues(card.answerDate) : [];
         for (const row of rows) {
           const q = worldDateQuestion(card, row);
           if (!card.answerDate.includes(row.answer) || !row.answer.match(/\d/) || ids.has(row.id) ||
               q.split('class="blank"').length !== 2 || !q.includes('class="date-term"') ||
               q.includes(row.answer) || prompts.has(q)) faults.push([row.id, q, row.answer]);
+          const details = datesTest.worldDateDetails(card.answerDate, row.answer);
+          const remaining = dateValues(details);
+          if (!allDates.includes(row.answer) || JSON.stringify(remaining) !== JSON.stringify(allDates.filter(d => d !== row.answer)) ||
+              panel.querySelector(".dt-k:empty, .dt-v:empty, .dt-k + .dt-k, .dt-k:last-child, .dt-sub:first-child")) {
+            faults.push([row.id, row.answer, allDates, remaining]);
+          }
           prompts.add(q);
           ids.add(row.id);
         }
@@ -99,6 +111,10 @@ const probe = `
     const original = await info();
     assert.equal(original[0], "Jericho");
     assert.ok(original.every(Boolean));
+    assert.ok(original[1].includes(dates[0].answer));
+    const dataRows = () => page.locator("#revealInner .dt-k").evaluateAll(keys => keys.map(k =>
+      [k.textContent, k.nextElementSibling.firstChild.textContent, [...k.nextElementSibling.querySelectorAll("sup.fn")].map(s => s.dataset.fn)]));
+    const originalRows = await dataRows();
     await grade();
     await page.waitForSelector(".date-term");
     assert.match(await question.textContent(), /Natufian camp at Jericho/);
@@ -110,7 +126,10 @@ const probe = `
     await page.fill(".blank-input", "10500 BC");
     await reveal();
     assert.equal(await page.locator(".blank-graded.ch-ok").textContent(), dates[0].answer);
-    assert.deepEqual(await info(), [dates[0].answer, ...original.slice(1)]);
+    const firstReveal = await info();
+    assert.equal(firstReveal[0], dates[0].answer);
+    assert.deepEqual(firstReveal.slice(2), original.slice(2));
+    assert.deepEqual(await dataRows(), originalRows.slice(1));
     assert.equal(await page.locator(".date-term").textContent(), "Jericho");
     assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector(".date-term")).color ===
       getComputedStyle(document.querySelector(".answer .val")).color), true);
@@ -159,16 +178,21 @@ const probe = `
     assert.ok(choices.every(s => /\d/.test(s)) && choices.includes("c. 10,500 BC"), choices.join(", "));
     await reveal();
     assert.equal((await info())[0], "c. 10,500 BC");
+    assert.ok(!(await info())[1].includes("10,500 BC"));
     await grade();
     await page.waitForFunction(() => document.querySelector(".date-term") && document.querySelector(".question").textContent.includes("stone tower"));
     await page.setViewportSize({ width: 375, height: 820 });
     await reveal();
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
     assert.equal((await info())[0], dates[1].answer);
+    const towerRows = await dataRows();
+    assert.deepEqual(towerRows[1], ["Stone tower", "over 8 metres tall", originalRows[1][2]]);
+    assert.equal(towerRows[0][1], "c. 10,500 BC");
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     if (process.env.DATE_PHONE) await page.screenshot({ path: process.env.DATE_PHONE });
     await page.reload();
     await page.waitForSelector(".blank-graded");
+    assert.deepEqual(await dataRows(), towerRows);
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
     assert.equal((await info())[0], dates[1].answer);
     await page.evaluate(() => {
