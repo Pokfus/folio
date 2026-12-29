@@ -226,7 +226,7 @@ Filled batch by batch, from the source each row names.
 | unification of Egypt: the process / the usual date | c. 3350 – 3050 BCE / c. 3100 BCE | Campagno; Egyptian Ministry (`wh-205`) |
 | hieroglyphs: Tomb U-j / last inscription / deciphered | c. 3320 BCE (itself the calibrated radiocarbon date; other scholars prefer c. 3200) / 394 CE / 1822 | Visible Language; Dreyer 2011 (`wh-206`) |
 | Rosetta Stone: decree / found | 27 March 196 BCE / July 1799 | Bevan 1927; Leclant 1999 (`wh-207`) |
-| papyrus: Hemaka roll / Merer's logbook | c. 2900 BCE, reign of Den, or up to two centuries earlier (corrected Dec 2026 from c. 3200, a passing remark in a pigment study) / c. 2600 BCE | Fournet 2021; Bausch et al. 2022; Tallet 2017 (`wh-208`) |
+| papyrus: Hemaka roll / Merer's logbook | c. 2900 BCE, reign of Den, or up to two centuries earlier (corrected Dec 2026 from c. 3200, a passing remark in a pigment study) / c. 2600 BCE, probably the year after Khufu’s 13th census | Kamrin 2015 on the blank roll, Fournet 2021 and Bausch et al. 2022 for the earlier estimate. Panegyres 2026 gives the approximate year for the logs and Tallet 2017 the relative date (`wh-208`). |
 | Step Pyramid of Djoser built | c. 2686 – 2667 BCE (Djoser's reign) | Egyptian Ministry (`wh-211`) |
 | Great Pyramid built | c. 2589 – 2566 BCE (Khufu's reign; other starts 2554 and later) | Egyptian Ministry (`wh-212`) |
 | Great Sphinx carved / Dream Stela | c. 2613 – 2494 BCE (Fourth Dynasty; usually given to Khafre, c. 2558 – 2532) / c. 1400 – 1390 BCE | Egyptian Ministry (`wh-213`) |

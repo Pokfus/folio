@@ -768,7 +768,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | procurators: set up / their judgements given force | under Augustus, 27 BCE – 14 CE (Dio 53.15 gives no year; 27 BCE is only the Loeb margin date) / 53 CE | `rm-531` |
 | Dio Chrysostom: born / exiled / last attested | c. 40 CE (Cohoon's estimate) / c. 82 – 96 CE / c. 111 CE | `rm-533` |
 | Monte Testaccio: dumping from / dated labels / cut off by the walls | the time of Augustus / 140 – 265 CE (140 – 255 CE as first published) / the 270s CE | `rm-534` |
-| the Forma Urbis Romae: carved / first fragments found | 203 – 211 CE / 1562 | `rm-535` |
+| the Forma Urbis Romae: carved / first fragments found | 203 CE to before 4 February 211 CE / 1562 | Najbjerg on the Septizodium and the joint reign (`rm-535`) |
 | the Year of the Five Emperors / the civil wars ended | 193 CE / 197 CE | `rm-536` |
 | Pertinax: born / reigned / killed | 1 August 126 CE / 193 CE / 28 March 193 CE | `rm-537` |
 | Didius Julianus: born / consul / reigned | 133 CE (Dio; the Historia Augusta implies 137 CE) / 175 CE / 28 March – 1 June 193 CE | `rm-538` |
@@ -1043,7 +1043,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the aquila the legions’ sole standard (Pliny gives Marius’s second consulship; the year is Smith’s and Grout’s) | 104 BCE | `rm-664` |
 | the urban cohorts: hold the Forum and Capitol / besieged on the Capitol / the 13th in Mauretania | 41 CE / 69 CE / before 85 CE | `rm-653` |
 | the dilectus: forced levy after the Varus disaster (Cassius Dio) | 9 CE | `rm-647` |
-| the scutum: adopted (one reconstruction) / the Dura-Europos shield | by c. 400 BCE / c. 256 CE | `rm-659` |
+| adoption of the scutum / the Dura-Europos shield | by c. 400 BCE in one reconstruction, during the 4th or early 3rd century BCE in another / mid-3rd century CE, c. 256 CE | Tomczak 2012 and Beattie 2026 on adoption. Yale 1933.715 and Sweeting 2025 on the surviving shield (`rm-659`). |
 | the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
 | the annona militaris: made regular / three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 284 – 305 CE (Diocletian) / 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
@@ -1764,7 +1764,7 @@ rm-657: 216; 200
 rm-658: 390; 360; 225; 200; 101
 rm-659: 400; 256
 rm-660: 15; 9; 122; 138
-rm-663: 20
+rm-663: 20; 2
 rm-664: 104; 9; 15; 41
 rm-666: 275
 rm-667: 89; 99

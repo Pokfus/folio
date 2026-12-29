@@ -34,6 +34,8 @@
   function cardById(id) {
     const direct = CARD_BY_ID[id] || UCARDS[id];
     if (direct) return direct;
+    const source = worldDateSource(id);
+    if (source !== id) return worldDateCard(id, source);
     const base = uCardBaseId(id);
     const note = base === id ? null : UCARDS[base];
     if (!note) return null;
@@ -195,6 +197,203 @@
     }
     return rows;
   }
+  /* World History date practice. These are study cards only. The catalogue, games and
+     editor still have one record per subject. Each date has its own ordinary schedule,
+     keyed by the row label so reordering or correcting a date can't swap two histories. */
+  function worldDateSource(id) {
+    return typeof id === "string" && id.startsWith("wh-") && id.includes("-date-") ? id.split("-date-")[0] : id;
+  }
+  const WORLD_DATE_RX = (() => {
+    // Match the source text, including its precision. A year below 1000 needs an
+    // era, and a measurement, age or population must never supply a bare year.
+    const month = "(?:January|February|March|April|May|June|July|August|September|October|November|December)";
+    const dayMonth = "(?:\\d{1,2} )?" + month;
+    const number = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?";
+    const unit = "(?:BCE|CE|BP|Mya|(?:million |billion )?years ago)";
+    const year = "(?:" + number + "s? " + unit + "|(?:1\\d{3}|20\\d{2})s?)";
+    const prefix = "(?:(?:early|late|later|mid|spring|summer|autumn|winter)[ -]|c\\. )?";
+    const join = "(?:\\s*[–—/]\\s*| (?:to|and|or) |, (?=\\d+(?:\\.\\d+)?(?:,| and| or)))";
+    const ordinal = "\\d{1,2}(?:st|nd|rd|th)";
+    const century = "(?:" + ordinal + join + ")?" + ordinal + " (?:century|centuries|millennium)(?: BCE| CE)?";
+    // In a range, the month, year and era can each be supplied only at the end.
+    const head = "(?:" + dayMonth + ",? (?:c\\. )?)?";
+    const start = "(?:" + head + number + "(?: " + unit + "|s)?|" + dayMonth + ")";
+    const span = "(?:" + start + join + prefix + "){0,3}" + head + year + "(?: – present)?";
+    return new RegExp("\\b" + prefix + "(?:" + century + "|" + span + ")\\b", "g");
+  })();
+
+  const worldDateCache = new WeakMap();
+  function worldDateRows(source) {
+    if (!source || !/^wh-\d+$/.test(source.id) || rootCollectionOf(CARD_TO_NODE[source.id])?.id !== "col-8") return [];
+    const cached = worldDateCache.get(source);
+    if (cached && cached.html === source.answerDate) return cached.rows;
+    const rows = [], extra = [];
+    let label = "";
+    for (const [, key, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      if (key) label = key;
+      if (!label) continue;
+      // Some rows date a statistic in the label itself ("Share in …").
+      const text = sub || value;
+      const inKey = !sub && label.search(WORLD_DATE_RX) >= 0;
+      // Keep equivalent calendar dates and abbreviated alternatives on the back.
+      const field = (inKey ? label : text)
+        .replace(/(?: \(|, (?:or )?)\d+ [^,()]*? (?:Old|New) Style\)?/, "")
+        .replace(/[,;] (?:perhaps (?:from )?|surely by |mainly in the )[\d,.]+(?:th)?$/, "")
+        .replace(/ \(or \d+\)/, "");
+      const matches = [...field.matchAll(WORLD_DATE_RX)];
+      matches.forEach((m, i) => {
+        const answer = m[0];
+        let before = field.slice(0, m.index), after = field.slice(m.index + answer.length);
+        // Keep the clue for this event when a row dates two separate events.
+        if (i) {
+          const gap = before.slice(matches[i - 1].index + matches[i - 1][0].length);
+          const separator = gap.includes("; ") ? "; " : ", ";
+          before = gap.includes(separator) ? gap.slice(gap.indexOf(separator) + 2) : gap.trimStart();
+        }
+        if (i + 1 < matches.length) {
+          const gap = after.slice(0, matches[i + 1].index - m.index - answer.length);
+          after = gap.split(gap.includes("; ") ? "; " : ", ")[0].trimEnd();
+        }
+        const id = source.id + "-date-" + hashStr(label).toString(36) + (sub ? "-sub" : "") + (i ? "-" + i : "");
+        (i || sub ? extra : rows).push({ id, label, answer, before, after, inKey, text });
+      });
+    }
+    // Give each labelled fact a turn before asking a second date from the same row.
+    const result = rows.concat(extra).slice(0, 4);
+    worldDateCache.set(source, { html: source.answerDate, rows: result });
+    return result;
+  }
+
+  // Count the blank as one word and ignore punctuation. The browser test also
+  // runs the original card checker against every generated question.
+  function worldDateFits(q) {
+    const words = q.replace(/<[^>]*>/g, " ").split(/\s+/).filter(w => /[\p{L}\p{N}_]/u.test(w));
+    return words.length >= 20 && words.length <= 34;
+  }
+
+  function worldDateQuestion(source, row) {
+    // A year in the title would give away part of the answer.
+    const name = source.answer.replace(/ (?:of )?(?:\d{1,2} [A-Z][a-z]+ )?\d{4}$/, "");
+    const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
+    const term = dateTerm(name);
+    const blank = '<span class="blank">_____</span>';
+    const { label, before, after, answer } = row;
+    if (source.id === "wh-124") {
+      if (label === "Natufian camp") return "The first Natufian camp at " + term + " dates to " + blank + ", when hunter-gatherers visited an oasis in the Jordan Valley just north of the Dead Sea.";
+      if (label === "Stone tower") return "The stone tower at " + term + " was built " + blank + " on the western edge of the village, with an internal staircase and a wall half its height beside it.";
+      if (label === "First city walls") return "The first city walls at " + term + " date to " + blank + ", long after villagers built a stone tower with a staircase inside it on the western edge of the settlement.";
+    }
+    const plain = s => esc(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+      .replace(/\bS\. /g, "South ").replace(/\bGen\. /g, "General ").replace(/\bc\. /g, "about ")
+      .replace(/\br\. /g, "reigned ").replace(/\bV\. Gordon/g, "V Gordon"));
+    const gap = plain(before) + blank + plain(after);
+    const key = row.inKey ? gap : plain(label);
+    const value = row.inKey ? plain(row.text) : gap;
+    const cue = '<span class="date-cue"><strong>' + key + '</strong> ' + value + '</span>';
+    // Reuse the subject's historical clue, inserting the date where the
+    // subject used to be blank. A complete main clause can stand on its own
+    // when the introductory phrase would take the clue over the limit.
+    const [lead, rest = ""] = (source.question || "").split(/<span class="blank">_+<\/span>/);
+    const heads = [lead + term];
+    const main = lead.match(/, ((?:(?:the|an?|each|every) [^,]*)?)$/);
+    // Keep an introductory phrase if the remainder refers back to it.
+    if (main && rest && !/\b(?:such later|his life)\b/.test(rest)) {
+      const prefix = main[1];
+      if (prefix) heads.unshift(prefix[0].toUpperCase() + prefix.slice(1) + term);
+      else heads.unshift(dateTerm(name[0].toUpperCase() + name.slice(1)));
+    }
+    const notes = [];
+    const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
+    if (!before && !row.inKey && /^ [a-z]/.test(rest)) {
+      const when = (day ? "on " : /ago$/.test(answer) ? "" : "in ") + blank;
+      if (label === "Birth" && !after) notes.push(", born " + when + ",");
+      if (label === "Death") notes.push(", who died " + when + ",");
+      if (label === "Accession" && !after) notes.push(", who came to the throne " + when + ",");
+      if (/^(Start|End|Began|Ended)$/.test(label) && !after && /\b(Wars?|Rebellion|Revolution|Battle|Empire|Crisis|protests|dynasty|period)\b/.test(name)) {
+        notes.push(", which " + (/^(Start|Began)$/.test(label) ? "began " : "ended ") + when + ",");
+      }
+      if (/^(Sealed|Annulled|Confirmed|Signed|Founded|Built|Published)$/.test(label) && (!after || /^,? (at|by|under) [^,]+$/.test(after))) {
+        notes.push(", " + label.toLowerCase() + " " + when + plain(after.replace(/^,/, "")) + ",");
+      }
+    }
+    if (label === "Date" && !before && !after) {
+      if (day && !answer.includes("–") && !rest.startsWith(" on ")) notes.push(" on " + blank);
+      else if (/Battle|Siege/.test(name) && /^ [a-z]/.test(rest) && !answer.includes("–")) notes.push(", fought in " + blank + ",");
+    }
+    notes.push(" [" + cue + "]");
+    for (const note of notes) {
+      for (const head of heads) {
+        const q = head + note + rest;
+        if (rest && worldDateFits(q) && !q.includes(answer)) return q;
+      }
+    }
+    // When the original sentence will not fit, identify the historical setting
+    // using the deck title. Leave dates out of both the title and the clue.
+    const topic = CARD_TO_NODE[source.id].title.replace(/,? \d{4}.*$/, "");
+    const subject = (/\bthe $/i.test(lead) ? "the " : "") + term;
+    const prompt = "which date completes the entry “" + cue + "” on the timeline for " + subject + "?";
+    const chapter = "In the World History section on “" + esc(topic) + "”, " + prompt;
+    return worldDateFits(chapter) ? chapter : "In World History, " + prompt;
+  }
+
+  // Read mastery live, including after Undo, an Again or a change of account.
+  // Previously learned dates remain in the review alongside the first unfinished one.
+  function unlockedWorldDates(id) {
+    if (!atCriterion(id)) return [];
+    const rows = worldDateRows(CARD_BY_ID[id]);
+    const next = rows.findIndex((r) => !atCriterion(r.id));
+    return next < 0 ? rows : rows.slice(0, next + 1);
+  }
+  function worldDateCard(id, parent) {
+    const row = unlockedWorldDates(parent).find((r) => r.id === id);
+    if (!row) return null;
+    const source = CARD_BY_ID[parent];
+    return { id, dateSource: source, dateLabel: row.label, difficulty: source.difficulty,
+      question: worldDateQuestion(source, row), answer: row.answer, answerText: row.answer };
+  }
+
+  // Filter the rendered copy, after each row has received its original footnotes.
+  // A date can be in a label, a value or its continuation. Match whole dates so
+  // answering "146 BCE" doesn't shorten a different entry such as "229 – 146 BCE".
+  function worldDateDetails(html, answer) {
+    const box = document.createElement("div");
+    box.innerHTML = html;
+    for (const cell of box.querySelectorAll(".dt-k, .dt-v")) {
+      const text = cell.firstChild;
+      if (!text || text.nodeType !== 3 || !text.data.includes(answer)) continue;
+      const match = [...text.data.matchAll(WORLD_DATE_RX)].find((m) => m[0] === answer);
+      if (!match) continue;
+      // Remove the date's connecting words and punctuation, keeping details
+      // such as "over 8 metres tall" or "at Runnymede".
+      const left = text.data.slice(0, match.index).trimEnd()
+        .replace(/\b(?:(?:from|by|in|over) the|(?:perhaps |probably )?(?:from|by|in|since|after|before|until|to|over)(?: about| at least)?|at least|more than|about|perhaps|probably|around|or|r\.)$/i, "")
+        .trimEnd().replace(/[,;:]$/, "");
+      const right = text.data.slice(match.index + answer.length).replace(/^[\s,;:]+/, "");
+      text.data = left && right ? left + ", " + right : left || right;
+      if (text.data || cell.classList.contains("dt-k")) continue;
+      if (cell.classList.contains("dt-sub")) { cell.remove(); continue; }
+      const sub = cell.nextElementSibling;
+      if (sub?.classList.contains("dt-sub")) {
+        text.data = sub.textContent;
+        sub.remove();
+      } else {
+        cell.previousElementSibling.remove();
+        cell.remove();
+      }
+    }
+    return box.querySelector(".dt-v") ? box.innerHTML : "";
+  }
+
+  function withWorldDates(ids) {
+    if (!ids.some((id) => id.startsWith("wh-") && atCriterion(id))) return ids;
+    const out = [];
+    ids.forEach((id) => {
+      out.push(id);
+      if (id.startsWith("wh-")) unlockedWorldDates(id).forEach((r) => out.push(r.id));
+    });
+    return out;
+  }
+
   function cardYearBasis(c) {
     if (!c) return "";
     if (c.id != null && ADMIN_EDITS && ADMIN_EDITS.chrono && c.id in ADMIN_EDITS.chrono) return "";   // the override is nobody's row
@@ -486,7 +685,7 @@
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
   const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b; `family` was heavy until 2026-12-12 and is now a LIGHT pointer into families.js ("<family>:<person>", cardFamilyHTML)
-  const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
+  const cardExtraPrefix = (id) => String(worldDateSource(id) || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
   function cardExtraLoaded(id) {
@@ -1037,7 +1236,7 @@
     "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
     "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
     "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
-    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-862": ["Vatican_City", "Amber"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
     "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
@@ -1045,7 +1244,7 @@
     "rm-915": ["Augusta", "Greek_altar"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
-    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
+    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people", "Vatican_City"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people", "Greek_altar", "Corinth"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
     // rm-701 to 800 (docs/full-audits/rm-701-800.md)
     "rm-703": ["Taste"], "rm-706": ["Quintus_Fabius_Maximus"], "rm-716": ["Somatosensory_system"], "rm-717": ["Valerian_(emperor)"], "rm-718": ["Montu", "Battle_of_Heraclea"],
@@ -1480,6 +1679,27 @@
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
+    Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
+    "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
+    "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
+    "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.
+    "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
+    "wh-686": ["Turkey"], // The Ottoman gun now at Fort Nelson.
+    Arita_ware: ["Saga_(city)"], "jp-403": ["Saga_(city)"], // The Saga domain ruled the kilns.
+    "astro-057": ["Argo"], "astro-066": ["Argo"], // The former constellation Argo Navis.
+    "astro-060": ["Plough"], // The seven stars of the Big Dipper.
+    "art-009": ["Pyŏngjin", "Ivan_Pavlov"], // Engraved lines and the Moravian settlement.
+    Vexillum: ["Augusta"], "rm-665": ["Augusta", "Ancient_Egypt"], // The legion and the textile's find country.
+    "ww2-872": ["Great_Britain"], // The UK government and its budget.
+    Yayoi_metalwork: ["Scenes_of_daily_life"], // Japanese bells, not Egyptian tomb decoration.
+    // Amber is a Rajput capital here. The resin still links in accounts of trade and jewellery.
+    "gin-507": ["Amber"], "in-381": ["Amber"], "in-414": ["Amber"], "in-418": ["Amber"], "in-419": ["Amber"],
+    "in-420": ["Amber"], "in-437": ["Amber"], "in-497": ["Amber"], "in-907": ["Amber"], "in-993": ["Amber"],
+    Jaipur: ["Amber"], Rajputana: ["Amber"], Battle_of_Haldighati: ["Amber"], Jai_Singh_II: ["Amber"], Jantar_Mantar: ["Amber"],
+    "ww2-325": ["Aegis"], // The union’s sponsorship.
+    Union_of_Polish_Patriots: ["Aegis"],
+    Aegis: ["Greece", "Libya"], // Ancient regions in Homer and Herodotus.
+    "jp-891": ["Manchuria"], // Manchurian elm.
     "astro-232": ["Centaur"], // The small bodies orbiting among the giant planets.
     // Stellar names, spacecraft and physical processes that share names with unrelated entries.
     "astro-309": ["Marcus_Atilius_Regulus", "Equator"],
@@ -1523,7 +1743,8 @@
     "in-804": ["Krishna"], // The river beside the stupa.
     Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
     Ainu_bark_cloth: ["Manchuria"],
-    Altar_of_Victory: ["Greek_altar"],
+    Altar_of_Victory: ["Greek_altar", "Rome", "Senate"], // The Curia Julia and Roman Senate already link.
+    "rm-607": ["Greek_altar"],
     CSS_Alabama: ["Alabama"],
     Chinese_gold_yuan: ["Yuan_dynasty"],
     Colossus_of_Nero: ["Romani_people"],
@@ -1803,7 +2024,7 @@
       LEAF_NODES.forEach((l) => (l.cardIds || []).forEach((cid) => { const a = m.get(cid); if (!a) m.set(cid, [l]); else if (a[a.length - 1] !== l) a.push(l); }));
       queueMicrotask(() => { if (_leavesOf === m) _leavesOf = null; });
     }
-    const a = _leavesOf.get(id);
+    const a = _leavesOf.get(worldDateSource(id));
     return a ? a.slice() : [];
   }
   function touchModified(id) {
@@ -2548,7 +2769,22 @@
   function glossStartYear(k) {
     let t = glossDatesFlat((window.GLOSSARY_DATES && window.GLOSSARY_DATES[k]) || "").replace(/[‐‑‒–—―−]/g, "-");
     if (!t) return null;
+    // A range such as "9th–13th centuries CE" shares the era at the end.
+    // Use the first century as in glossTermStart, without changing the displayed period.
+    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)$/i.exec(t);
+    if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
     const ys = [];
+    // For headings that begin with an age, use the conventional BP baseline for sorting only.
+    // Read the range before the general year parser can mistake a thousands group for a CE year.
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([GMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    if (age) {
+      // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
+      // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
+      const scale = { gya: 1e9, mya: 1e6, kya: 1e3, billion: 1e9, million: 1e6, thousand: 1e3, years: 1 };
+      const oldest = Math.max(+age[1].replace(/,/g, ""), age[2] ? +age[2].replace(/,/g, "") : 0);
+      return 1950 - Math.round(oldest * scale[age[3].toLowerCase().split(" ")[0]]);
+    }
+    t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
     t = t.replace(/(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, n, era) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
     t = t.replace(/\b(BCE|BC|CE|AD)\s*(\d{1,4})\b/gi, (m, era, n) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
@@ -3651,8 +3887,10 @@
     const ids = entryCardIds(id);
     if (!ids.length) return 0;
     const set = new Set(ids);
+    // Reset progress on dates even if a lapse has locked them again.
+    Object.keys(S.cards).forEach((cid) => { if (set.has(worldDateSource(cid))) set.add(cid); });
     let n = 0;
-    ids.forEach((cid) => {
+    set.forEach((cid) => {
       if (S.cards && S.cards[cid]) { delete S.cards[cid]; n++; }
       if (S.buried) delete S.buried[cid];
     });
@@ -5557,6 +5795,8 @@
     Vacuum: { roots: ["astro"], tags: ["astronomy", "physics"] },
     Orbital_eccentricity: { roots: ["astro"], tags: ["astronomy"] },
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Ceres_(dwarf_planet)": { roots: ["astro"], tags: ["astronomy"], popup: true },
+    "Charon_(moon)": { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     /* 2026-12-04, on request (pal-731: "the word 'moon' should never be gloss linked except in the Astronomy collection" — its "half-moon-shaped
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
@@ -5580,7 +5820,7 @@
     "Venus_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Mars_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Neptune_(planet)": { roots: ["astro"], tags: ["astronomy"] },
-    Pluto: { roots: ["astro"], tags: ["astronomy"] },
+    Pluto: { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Theme_(Byzantine_district)": { roots: [], text: /Byzantine (?:Empire|empire|emperors?|state|army|provinces?)|Byzantium|Eastern Roman Empire/, tags: ["byzantium", "byzantine", "byzantine empire"] },
     /* 2026-11-29: the Egyptian god's bare alias "Shu" took the Shu Wang Fu, a Ming prince's residence in Chengdu (gc-505),
        and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */
@@ -5602,7 +5842,7 @@
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
     // These names refer to Solar System bodies in Astronomy.
-    astro: { "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
+    astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
@@ -5698,11 +5938,13 @@
     Object.keys(GLOSS_REDIRECT_ANCIENT).forEach((k) => { const r = GLOSS_REDIRECT_ANCIENT[k]; if (y >= r[1]) anc[k] = r[0]; });
     return Object.keys(anc).length ? Object.assign(anc, own || {}) : own;
   }
-  function glossScopedOff(cardId, text) {
+  function glossScopedOff(cardId, text, hostKey) {
     const root = cardId ? cardCollectionRoot(cardId) : null, rid = root && root.id;
     return Object.keys(GLOSS_ONLY_IN).filter((k) => {
       const r = GLOSS_ONLY_IN[k];
       if (rid && r.roots.includes(rid)) return false;
+      // Only terms that opt in may also link from a popup with matching subject tags.
+      if (hostKey && r.popup && glossScopedOk(k, hostKey)) return false;
       return !(r.text && text && r.text.test(text));
     });
   }
@@ -5717,7 +5959,7 @@
     const answerKey = answer ? ((idx.byAnySurface || idx.byName)[answer] || idx.byName[answer]) : null;
     if (answerKey) linked.add(answerKey);
     if (offKeys && offKeys.length) offKeys.forEach((k) => linked.add(k));   // terms the editor removed in this card's background — keep them un-linked
-    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "").forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
+    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "", hostKey).forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
     // respect hand-added links already in the source: don't auto-link a term the editor linked manually
     rootEl.querySelectorAll(".ttip[data-k]").forEach((sp) => linked.add(sp.getAttribute("data-k")));
     // gather eligible text nodes in document order (skip links + the answer term)
@@ -5737,7 +5979,7 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
-    // A glossary popup has no card collection. Limit the moon readings to
+    // A glossary popup has no card collection. Limit Solar System readings to
     // the exact names in astronomy entries, leaving mythological plurals alone.
     const astronomy = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey]?.includes("astronomy");
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
@@ -5760,7 +6002,7 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
-        if (astronomy && (surface === "Titan" || surface === "Rhea")) key = GLOSS_REDIRECT_IN.astro[key] || key;
+        if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
            Go-Shirakawa at its SECOND mention). The pattern is case-insensitive, so "emperor Go-Shirakawa" matched the
@@ -7183,7 +7425,7 @@
       Object.keys(S.cards).forEach((id) => {
         const c = S.cards[id];
         if (!c || !c.due || c.status === "new") return;
-        if (isSuspended(id) || !avail.has(id)) return;   // set aside or in a coming-soon collection: not work
+        if (isSuspended(id) || !avail.has(worldDateSource(id))) return;   // set aside or in a coming-soon collection: not work
         const d = Math.round((c.due - t) / DAY);
         if (d >= 0 && d <= LOAD_DAYS) due[d] = (due[d] || 0) + 1;
       });
@@ -7908,7 +8150,7 @@
     const buckets = new Array(days).fill(0);
     let backlog = 0;
     Object.keys(cards).forEach((id) => {
-      if (susp[id] || !avail.has(id)) return;                 // suspended, or inside a coming-soon collection
+      if (susp[id] || !avail.has(worldDateSource(id))) return;                 // suspended, or inside a coming-soon collection
       const due = cards[id].due;
       if (!due) return;
       if (due <= end.getTime()) { buckets[0] += 1; if (due < Date.now()) backlog += 1; return; }
@@ -8209,17 +8451,17 @@
     // the common case, and the one nearly every reader is in: nothing has been dragged anywhere
     if (!Object.keys(deckNestMap()).length) {
       if (isGroupId(id)) return [];
-      if (id === COTD_ENTRY) return cotdIds();
+      if (id === COTD_ENTRY) return withWorldDates(cotdIds());
       const mine = own(id);
       if (mine) return mine;
-      return subtreeCardIds(NODE_BY_ID[id]);
+      return withWorldDates(subtreeCardIds(NODE_BY_ID[id]));
     }
     const guard = _guard || new Set();
     if (guard.has(id)) return [];
     guard.add(id);
     const out = new Set();
     if (!isGroupId(id)) {
-      if (id === COTD_ENTRY) cotdIds().forEach((c) => out.add(c));
+      if (id === COTD_ENTRY) withWorldDates(cotdIds()).forEach((c) => out.add(c));
       else {
         const mine = own(id);
         if (mine) mine.forEach((c) => out.add(c));
@@ -8232,7 +8474,7 @@
              still offers its own cards on its own account; it simply stops being counted twice. */
           (function branch(n) {
             if (!n) return;
-            if (!nodeIsBranch(n)) { (n.cardIds || []).forEach((c) => out.add(c)); return; }
+            if (!nodeIsBranch(n)) { withWorldDates(n.cardIds || []).forEach((c) => out.add(c)); return; }
             nodeChildren(n).forEach((ch) => { if (!nestParentOf(ch.id)) branch(ch); });
           })(NODE_BY_ID[id]);
         }
@@ -8289,10 +8531,15 @@
     availableCardIdSet().forEach((id) => { const c = cardById(id); if (difficultyOK(c) && !cardMapSpec(c) && !cardLocatorFront(c) && !cardArtSpec(c) && !cardFlagSpec(c) && !cardDrawSpec(c)) s.add(id); });
     return s;
   }
+  // Availability belongs to the source. Never expand the shared game/search pool.
+  function studyEntryIds(entry) {
+    const avail = availableCardIdSet();
+    return entryCardIds(entry).filter((id) => avail.has(worldDateSource(id)) && !isSuspended(id) && !isBuried(id));
+  }
   function activeCardIds() {
     const avail = availableCardIdSet();
     const set = new Set();
-    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(c)) set.add(c); }));
+    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(worldDateSource(c))) set.add(c); }));
     return [...set];
   }
   /* THE DAILY REVIEW HAS NO DECK CAP (Aug 2026, on request — the Folio level used to be one, allowing one
@@ -9373,9 +9620,7 @@
        on its decks' rows in the same way — a cap belongs to the container and cannot be attributed to any
        one row beneath it, and a deck's row has always stated what that DECK still holds for today. */
     if (entrySkippedToday(id)) return { nw: 0, lr: 0, rv: 0, skip: true };
-    const avail = availableCardIdSet();
-    // buried too: a card put off until tomorrow is not part of what this deck offers today
-    const ids = entryCardIds(id).filter((c) => avail.has(c) && !isSuspended(c) && !isBuried(c));
+    const ids = studyEntryIds(id);
     const lrIds = [], rvIds = [], nwIds = [];
     const held = isLangCtxId(id) && langAlphabetPending(id);   // the language's row deals only its alphabet as new
     const heldA1 = isLangCtxId(id) && langA1Pending(id);       // …and no phrase before A1 is introduced
@@ -9446,7 +9691,6 @@
      the review's own allowance, which is why a deck can still show new cards of its own after the review is
      finished — those are that deck's remaining share, studied by tapping its row. */
   function reviewQueue() {
-    const avail = availableCardIdSet();
     const due = [], pool = [], seen = new Set();
     // the review can sit itself out too — the banner's own sheet carries the same "Skip today" its rows do
     if (deckSkippedToday(REVIEW_ENTRY)) return { due, fresh: [], all: [] };
@@ -9466,7 +9710,7 @@
       // "Skip today" sits the deck out without removing it — its LANGUAGE can sit it out too
       if (entrySkippedToday(e)) return;
       const b = bucketFor(langCtxOf(e));
-      const ids = studyOrder(e, entryCardIds(e).filter((id) => avail.has(id) && !isSuspended(id) && !isBuried(id)));
+      const ids = studyOrder(e, studyEntryIds(e));
       let rv = deckReviewRemaining(e);
       ids.filter((id) => isDueNow(id))
         .sort(byDue)
@@ -25873,7 +26117,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Again sends the card to the back of the cram queue; any other grade takes it out of the session. */
   function cramIds(id) {
     const avail = availableCardIdSet();
-    const all = entryCardIds(id).filter((x) => avail.has(x) && !isSuspended(x));
+    const all = entryCardIds(id).filter((x) => avail.has(worldDateSource(x)) && !isSuspended(x));
     const seen = all.filter(isSeen);
     return shuffle((seen.length ? seen : all).slice());
   }
@@ -26032,7 +26276,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      author would call it. Pulled out of openCardInfo when the browser needed the same answer for 400 rows. */
   function cardTitle(id, max) {
     const c = cardById(id);
-    let title = c ? stripHtml(c.answerText || c.answer || "") : "";
+    let title = c?.dateSource ? c.dateSource.answer + " · " + c.dateLabel : c ? stripHtml(c.answerText || c.answer || "") : "";
     if (!title && c && c.fields) {
       const t = cardTypeOf(c), order = (t && t.fields) || Object.keys(c.fields);
       const k = order.find((f) => String(c.fields[f] || "").trim());
@@ -26381,7 +26625,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const dayOf = (s) => { const p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || "")); return p ? Date.UTC(+p[1], +p[2] - 1, +p[3]) : null; };
     const todayN = dayOf(today);
     const rows = [];
-    avail.forEach((id) => {
+    withWorldDates([...avail]).forEach((id) => {
       const c = S.cards[id] || null;
       const lv = cardLeaves(id);
       /* TWO deck strings, and the split is not cosmetic. `deck` is the FULL path and is what `deck:` searches,
@@ -29598,6 +29842,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
+    if (kind === "background" && c?.dateSource) c = c.dateSource;
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
@@ -39473,6 +39718,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     return out;
   }
+  // A third recall can open a date during a session. Offer it at the end,
+  // after intervening cards, without exceeding the day's new-card allowance.
+  function updateWorldDateQueue(queue, scope, id, wasLearned) {
+    if (!id.startsWith("wh-")) return queue;
+    const named = scope.type === "card" && id === scope.id;
+    if (wasLearned === atCriterion(id) && !named) return queue;
+    const source = worldDateSource(id);
+    const dates = unlockedWorldDates(source);
+    if (!atCriterion(id)) {
+      // A missed prerequisite pauses its successors without losing their progress.
+      return queue.filter((q) => q === source || worldDateSource(q) !== source || dates.some((r) => r.id === q));
+    }
+    if (!named && !["deck", "group", "review", "cotd"].includes(scope.type)) return queue;
+    const next = dates.find((r) => !atCriterion(r.id));
+    if (!next || queue.includes(next.id) || isSuspended(next.id) || isBuried(next.id)) return queue;
+    if (named) {
+      if (!isSeen(next.id) || isDueNow(next.id)) queue.push(next.id);
+      return queue;
+    }
+    if (isSeen(next.id)) return queue;
+    const entry = scope.type === "cotd" ? COTD_ENTRY : scopeEntryId(scope);
+    if (scope.type === "review") {
+      // The pooled draw also observes the contributing deck's own allowance.
+      if (!reviewQueue().fresh.includes(next.id)) return queue;
+    }
+    const remaining = deckNewRemaining(entry);
+    if (!remaining) return queue;
+    if (queue.filter((q) => !isSeen(q)).length >= remaining) {
+      // Only defer a still-unseen World History subject, never a review,
+      // a date already earned, or another deck's share of a pooled session.
+      if (scope.type === "review") return queue;
+      const slot = queue.findLastIndex((q) => /^wh-\d+$/.test(q) && !isSeen(q));
+      if (slot < 0) return queue;
+      queue.splice(slot, 1);
+    }
+    queue.push(next.id);
+    return queue;
+  }
+
   function buildSession(scope) {
     let queue, where, total;
     if (scope.type === "review") {
@@ -39512,7 +39796,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       where = scope.where || "Selected cards";
       total = queue.length;
     } else if (scope.type === "cotd") {
-      const ids = cotdIds().filter((id) => !isSuspended(id) && !isBuried(id));
+      const ids = studyEntryIds(COTD_ENTRY);
       const due = ids.filter((id) => isDueNow(id)).sort(byDue);
       queue = mixPiles(due, ids.filter((id) => !isSeen(id)));   // every card here was added BY being studied, so unseen is rare
       // this list's own Random-order switch. It has a row on the home page, so its sheet can be held open,
@@ -39530,10 +39814,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // a language is synthesised rather than stored, so there is no record to look for — its name comes
       // from the reader's own rename first and the catalogue second, which is `entryInfo`'s own order
       where = gLang ? entryInfo(scope.id).title : groupTitle(scope.id);
-      const availG = availableCardIdSet();
-      // …and not a card buried by a sibling answered elsewhere: a group is another route to the same
-      // cards, so leaving it out here would let a buried card come back through one
-      const gIds = studyOrder(scope.id, entryCardIds(scope.id).filter((id) => !isSuspended(id) && !isBuried(id) && availG.has(id)));
+      const gIds = studyOrder(scope.id, studyEntryIds(scope.id));
       const gDue = capReviews(gIds.filter((id) => isDueNow(id)).sort(byDue), deckReviewRemaining(scope.id)).take;
       // a language still learning its alphabet deals only alphabet cards as new — see langAlphabetPending
       const gHeld = gLang && langAlphabetPending(scope.id);
@@ -39577,10 +39858,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const sd = NODE_BY_ID[scope.id];
       if (!sd) return null;
       where = nodeWhere(sd);
-      const availDeck = availableCardIdSet();   // a coming-soon collection's cards are set aside, even via a deep link
       // entryCardIds rather than subtreeCardIds, so tapping a row studies exactly what that row promised:
       // a branch dragged into a group is studied there, and a guest dragged in here is studied here
-      const ids = studyOrder(sd.id, entryCardIds(sd.id).filter((id) => !isSuspended(id) && !isBuried(id) && availDeck.has(id)));
+      const ids = studyOrder(sd.id, studyEntryIds(sd.id));
       // due cards in this deck first, then new, then any unseen if you want to push on — both piles bounded
       // by THIS deck's own daily limits (long-press its row in the review to change them), so a deck the
       // pooled review only took a couple of new cards from still has the rest of its share here
@@ -39717,10 +39997,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!scope) return activeCardIds();
     if (scope.type === "review") return activeCardIds();
     if (scope.type === "card") return [scope.id];
-    if (scope.type === "cotd") return cotdIds();
-    if (scope.type === "ids") return (scope.ids || []).slice();
+    if (scope.type === "cotd") return entryCardIds(COTD_ENTRY);
+    if (scope.type === "ids") return (scope.ids || []).filter((id) => worldDateSource(id) === id || cardById(id));
     const avail = availableCardIdSet();
-    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(id));
+    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(worldDateSource(id)));
   }
 
   /* ============================================================
@@ -39913,7 +40193,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Mya|kya|BP)\b|years ago/.test(s)) return -1000000;
+    if (/\b(?:Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
@@ -45436,6 +45716,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return score;
   }
 
+  // Dates have no spelling near misses. A single digit can change the event.
+  function worldDateKey(s) {
+    return eraText(s.trim().toUpperCase().replace(/^C\.?\s*/, "").replace(/,/g, ""))
+      .replace(_SY_DASH, "-").replace(/\s+/g, "");
+  }
+
+  // Draw alternatives from dated rows, never from the pool of subject names.
+  // Similar precision matters: a lone range among three years gives itself away.
+  function worldDateChoices(card, rng) {
+    const shape = (s) => s.replace(/\d[\d,.]*/g, "#").replace(/\b[A-Z][a-z]+\b/g, "M");
+    const pattern = shape(card.answer);
+    const local = [], pool = [], fallback = [];
+    const seen = new Set([worldDateKey(card.answer)]);
+    for (const id of subtreeCardIds(COLLECTION_BY_ID["col-8"])) {
+      if (id === card.dateSource.id) continue;
+      const source = CARD_BY_ID[id];
+      for (const r of worldDateRows(source)) {
+        const key = worldDateKey(r.answer);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (shape(r.answer) !== pattern) fallback.push(r);
+        else if (source.category === card.dateSource.category) local.push(r);
+        else pool.push(r);
+      }
+    }
+    const others = [];
+    for (const group of [local, pool, fallback]) {
+      if (others.length === 3) break;
+      others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
+    }
+    return others.length ? seededShuffle([card, ...others], rng) : null;
+  }
+
   // Only widen the search for sparse groups, e.g. a collection with two canyons.
   // Keep the subject, and prefer matching terms from the reader's own collection.
   function studyChoices(card, scopeNode, seed) {
@@ -45444,6 +45757,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const leaf = (scopeNode && leaves.length > 1 && leaves.find((n) => entryChain(n.id).includes(scopeNode.id))) || leaves[0];
     if (!leaf || deckAnswerMode(leaf.id) !== "choice") return null;
     const rng = mulberry32(seed);
+    if (card.dateSource) return worldDateChoices(card, rng);
     const local = new Set(leaf.cardIds);
     const flags = !!cardDrawSpec(card);
     const root = rootCollectionOf(leaf), target = studyChoiceTraits(card);
@@ -45512,12 +45826,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
   function studyChoicesHTML(options, flags) {
+    const dates = options.some((c) => c.dateSource);
     return '<div class="opts study-choices' + (flags ? " flag-choices" : "") + '" role="group" aria-label="Choose an answer">' +
       options.map((c, i) => {
         const flag = flags && cardDrawSpec(c);
         const label = stripHtml(c.answer);
         const content = flag ? '<img src="' + esc(flag.src) + '" alt="' + esc(flag.alt) + '" draggable="false">'
-          : '<span>' + esc(/^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
+          : '<span>' + esc(dates || /^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
         return '<button type="button" class="opt" aria-keyshortcuts="' + STUDY_CHOICE_KEYS[i] + '">' + content + '</button>';
       }).join("") + '</div><span class="vh choice-feedback" role="status"></span>';
   }
@@ -45867,8 +46182,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          is what fixes the figure too — there was never a second bug there. */
       const cramEntry = scopeEntryId(params.scope);
       const remainingUnseen = (sd || ud)
-        ? studyOrder(cramEntry, entryCardIds(cramEntry).filter((id) =>
-            availStudy.has(id) && !isSeen(id) && !isSuspended(id) && !isBuried(id)))
+        ? studyOrder(cramEntry, studyEntryIds(cramEntry).filter((id) => !isSeen(id)))
         : [];
       if ((sd || ud) && remainingUnseen.length) {
         root.innerHTML = emptyPlacard(
@@ -45933,7 +46247,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .filter((id) => {
           const c = S.cards[id];
           return c && schedIsLearning(c.status) && !isDueNow(id) &&
-            availStudy.has(id) && !isSuspended(id) && !isBuried(id);
+            availStudy.has(worldDateSource(id)) && !isSuspended(id) && !isBuried(id);
         })
         .sort((a, b) => S.cards[a].due - S.cards[b].due);
       if (waitIds.length) {
@@ -46127,7 +46441,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       setupWhiteboard({ fixed: true });
       showWBTools();
       mountDrawCard(cardRoot, c);   // a draw card puts the pen down and pins the marker to its pad
-      showAdminEditBtn(id);
+      showAdminEditBtn(worldDateSource(id));
       showOwnEditBtn(id);   // …and an author's way from a card of their own to its editor
       // read-aloud: mute toggle (persisted — stays muted for future cards/decks until unmuted) + the Question play control
       const muteBtn = cardRoot.querySelector("#ttsMute");
@@ -46161,7 +46475,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       function refillAfterSuspend(oldId) {
         if (isSeen(oldId)) return;                       // a card already studied: the new-card count is untouched
         const inQ = new Set(queue), avail = availableCardIdSet();
-        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(x));
+        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(worldDateSource(x)));
         let rep = null;
         if (params.scope.type === "review") {
           const entries = activeEntryIds();
@@ -46255,13 +46569,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const attempted = !!picked || typedVals.some((v) => String(v || "").trim());
         const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
         if (fromReader) sfx(attempted && !missed ? "reveal-right" : "reveal");
-        if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
-        if (typedVals.length) noteConfusion(id, typedVals);
+        if (!c.dateSource) {
+          if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
+          if (typedVals.length) noteConfusion(id, typedVals);
+        }
         cardMapReveal(cardRoot);   // the map may now name what it was shading — the shape and its name together
         cardArtReveal(cardRoot, c);   // …and an artwork may now be titled, credited and enlarged
         cardFlagReveal(cardRoot, c);  // …and a flag may now be credited and enlarged (see cardFlagReveal)
         cardDrawReveal(cardRoot, c);  // …and a draw card's flag EXISTS for the first time (see cardDrawReveal)
         const inner = root.querySelector("#revealInner");
+        const back = c.dateSource || c;
         inner.innerHTML = buildBack(c);
         /* WHAT THEY WROTE, PUT BESIDE THE ANSWER (see deckRecall). It goes at the TOP of the reveal, above
            the answer box, so the comparison is one glance rather than a scroll; the box it was typed into
@@ -46314,12 +46631,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         inner.querySelectorAll(".lt-go").forEach((b) =>
           b.addEventListener("click", () => openCardPeek(b.dataset.lt)));
         {
-          const eh = elabPromptHTML(c);
+          const eh = elabPromptHTML(back);
           const head = inner.querySelector(".bg-head");
           if (eh && head) { head.insertAdjacentHTML("beforebegin", eh); wireElabPrompt(inner); }
         }
         openLinks(inner);
-        processAbstract(inner, c);
+        processAbstract(inner, back);
         setupTooltips(inner);
         wireFootnotes(inner);   // number the in-prose markers and join them to the source list below
         wireSpeakControls(inner);   // a card type's read-aloud spans become real, focusable controls
@@ -46329,7 +46646,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            It goes HERE, after `buildBack`, and not beside `cardMapReveal` above: the locator window is
            part of the card's BACK, so up there the chip does not exist yet and the call found nothing —
            silently, since a card with no atlas window is the ordinary case and returns early too. */
-        cardAtlasDiscover(cardLocatorFront(c) ? cardRoot : inner, c);
+        cardAtlasDiscover(cardLocatorFront(back) ? cardRoot : inner, back);
         /* …and, if this deck's sheet asked for it, say the first of them without being pressed. The FIRST
            only: a type that marks several runs is asking for a control on each, not for a recital.
            An EXAMPLE sentence's speaker (`.uc-exsay`) is never the one: a vocabulary card whose headword
@@ -46354,12 +46671,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         inner.querySelectorAll(".tr-play").forEach((btn) =>
           btn.addEventListener("click", () => speak(btn.dataset.say, btn))
         );
-        wireTTS(inner, c);                                      // the Answer / Background section play buttons
+        wireTTS(inner, c);                                         // the Answer / Background section play buttons
         wireReadAloudMenu(inner.querySelector(".abstract"));    // select text in the background -> right-click -> Copy / Read aloud
         root.querySelector("#reveal").classList.add("show");
         // auto read-aloud on reveal: the answer title (male EN) -> the Chinese (female ZH) -> the background (male EN)
         if (ttsActive()) {
-          const seq = ttsPartsFor("answer", c).concat(ttsPartsFor("background", c, inner));
+          const seq = ttsPartsFor("answer", c).concat(ttsPartsFor("background", back, inner));
           ttsSay(seq);
         }
 
@@ -46422,6 +46739,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // snapshot BEFORE anything is written, and before the queue is shifted — the queue is half of what
         // an undo has to restore, since a learning step is requeued and a graduated card is not
         const snap = undoSnapshot(id);
+        const wasLearned = atCriterion(id);
         undoStack.push(snap);
         if (undoStack.length > UNDO_CAP) undoStack.shift();
         tallyGrade(g);   // after the snapshot, so an undo takes this answer out of the summary too
@@ -46460,6 +46778,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               : "Its other " + res.buried + " cards are put off until tomorrow.");
           }
         }
+        queue = updateWorldDateQueue(queue, params.scope, id, wasLearned);
         studyRevealId = null;   // moving on: the next card (or a requeued step) opens at its question, unrevealed
         qIdx = null;            // …and picks a phrasing of its own rather than inheriting this card's
         // …and the time box, asked HERE rather than on a tick, so a session never closes mid-answer
@@ -46881,7 +47200,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       input.className = "blank-input";
       input.autocomplete = "off"; input.autocapitalize = "off"; input.spellcheck = false;
       input.setAttribute("autocorrect", "off");
-      input.setAttribute("aria-label", "Type the missing term");
+      input.setAttribute("aria-label", qEl.querySelector(".date-term") ? "Type the missing date" : "Type the missing term");
       const sizer = document.createElement("span");
       sizer.className = "blank-sizer";
       sizer.setAttribute("aria-hidden", "true");
@@ -46922,7 +47241,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       typedOut.push(typed);
       const out = document.createElement("span");
       out.className = "blank-graded";
-      if (!typed) {
+      if (qEl.querySelector(".date-term")) {
+        out.classList.add("choice-answer");
+        if (typed.trim()) {
+          if (worldDateKey(typed) === worldDateKey(ans)) out.classList.add("ch-ok");
+          else {
+            const wrong = document.createElement("del");
+            wrong.className = "ch-bad";
+            wrong.textContent = typed + " ";
+            out.appendChild(wrong);
+          }
+        }
+        out.appendChild(document.createTextNode(ans));
+      } else if (!typed) {
         out.classList.add("empty");
         out.textContent = ans || "—"; // nothing typed: just fill in the correct term
       } else {
@@ -46965,6 +47296,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   };
   const cardAnswerNorm = (c) => normAnswer(c && (c.answerText || c.answer || ""));
   function answerNear(typedVal, c) {
+    if (c?.dateSource) return worldDateKey(typedVal) === worldDateKey(c.answer);
     const a = normAnswer(typedVal); if (!a) return false;
     const b = cardAnswerNorm(c); if (!b) return false;
     return a === b || (b.length >= 6 && nearMiss(a, b));
@@ -50337,7 +50669,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ANS_KIND_ICONS[k] + "</svg>";
   }
   function buildBack(c) {
-    c = cardFillExtra(c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
+    // Date questions own the answer heading. The source still owns the data, notes and background.
+    const dateAnswer = c.dateSource ? c.answer : "";
+    c = cardFillExtra(c.dateSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
     // a community card can carry citations and the fold is not the template's to reinvent
     const typed = cardTypeSideHTML(c, "back");
@@ -50355,7 +50689,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          owns the right, and the date line stays under its term. */
       const factsHTML = cardFactsHTML(c);
       const kind = answerKindOf(c);
-      const dated = !!String(c.answerDate || "").trim();
+      const dataRow = '<div class="av-row">' + dateLineCitedHTML(c) + "</div>";
+      const details = dateAnswer ? worldDateDetails(dataRow, dateAnswer) : dataRow;
+      const dated = dateAnswer ? !!details : !!String(c.answerDate || "").trim();
       /* The data section never names the kind or counts the sources (2026-12-14, on request): the panel is
          the date line's alone, so a card with none has no panel and its term takes the whole box. */
       const ledger = !factsHTML && dated;
@@ -50366,21 +50702,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
-      const flagHTML = answerFlagHTML(c);
+      const flagHTML = dateAnswer ? "" : answerFlagHTML(c);
       /* …EXCEPT WHERE THE LOWER-CASE FIRST LETTER IS THE TERM ITSELF (Sep 2026, with the pH card).
          The ::first-letter rule above renders `pH` as `PH`, which is not a capitalised term but a
          different string — the p is what the name means. The test is the SHAPE rather than a new card
          field: a lower-case letter followed immediately by a capital is `pH`, `mRNA`, `tRNA`, `iPSC`,
          and no ordinary word, so it says all this class has to say. */
-      const noCap = /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
+      const noCap = dateAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
       /* The Chinese name's translate icon follows the term (see answerNameHTML), so a card that has one
          gets the `.av-term` row too, flag or not. A card with neither keeps its byte-identical markup. */
-      const cnHTML = answerNameHTML(c);
+      const cnHTML = dateAnswer ? "" : answerNameHTML(c);
+      const termHTML = dateAnswer ? esc(dateAnswer) : workAnswerHTML(c);
       html += '<div class="answer-av">' +
-        (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
-                            : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
-      if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
-      else html += "</div>";
+        (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + termHTML + "</span>" + cnHTML + flagHTML + "</div>"
+                            : '<span class="val' + noCap + '">' + termHTML + "</span>");
+      if (!ledger) html += details;
+      html += "</div>";
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
@@ -50390,7 +50727,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
          They cannot be inside .answer-av and be on the right of it. */
       if (ledger) {
-        html += '<div class="ans-side"><div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";
+        html += '<div class="ans-side">' + details + "</div>";
       }
       html += factsHTML;
       html += "</div>";
@@ -51200,7 +51537,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "Old Chinese": { "Classical Chinese": "Written language of the ancient classics" },
       "Modern spoken groups": ["Mandarin", "Wu", "Yue", "Min", "Hakka"]
     }},
-    { subjects: ["Koreanic"], root: "Koreanic", branches: {
+    { subjects: ["Koreanic", "Korean language", "Korean dialects"], root: "Koreanic", branches: {
       Korean: { "Historical stages": ["Old Korean", "Middle Korean"], "Regional varieties": ["Seoul", "Gyeongsang", "Hamgyong"] },
       Jeju: null
     }},
@@ -51425,13 +51762,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   });
   languageGlosses("Classical_Chinese", ["Classical Chinese"]);
   languageGlosses("Koreanic_languages", ["Koreanic"], {
-    Korean: "Koreanic language of the Korean Peninsula, now written chiefly in the Hangul alphabet.",
+    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
+  });
+  languageGlosses("Korean_language", ["Korean"], {
     "Old Korean": "Early stage of Korean known in part from poems and inscriptions of the kingdom of Silla.",
     "Middle Korean": "Historical stage of Korean documented in detail after the introduction of Hangul in the 15th century.",
+  });
+  languageGlosses("Korean_dialects", ["Korean dialects"], {
     Seoul: "Central Korean dialect of the capital, the basis of the South Korean standard.",
     Gyeongsang: "Group of Korean dialects of the south-east of the peninsula, including the speech of Busan.",
     Hamgyong: "Group of Korean dialects of the north-east of the peninsula.",
-    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
   });
   languageGlosses("Japanese_language", ["Japanese"], {
     Japonic: "Language family comprising Japanese and the Ryukyuan languages of the island chain between Kyushu and Taiwan.",
@@ -52701,6 +53041,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      `opts.expand` opens the Background fold, which is what a PREVIEW wants and a reader does not. */
   function mountCardBack(inner, c, opts) {
     if (!inner) return;
+    const answerCard = c;
+    c = c.dateSource || c;
     opts = opts || {};
     openLinks(inner);
     /* the "nearby in this collection" rail — a PEEK rather than a route, because a card back is
@@ -52742,7 +53084,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     inner.querySelectorAll(".tr-play").forEach((btn) => btn.addEventListener("click", () => speak(btn.dataset.say, btn)));
     wireAnswerSay(inner);
-    wireTTS(inner, c);
+    wireTTS(inner, answerCard);
     /* …AND `opts.noLocator` TAKES THE LOCATOR SECTION OFF ALTOGETHER (Sep 2026, on request: card popups
        on the personal atlas "should not display their Location (atlas window) section"). That panel IS a
        globe with the place already marked on it, so a second globe inside the popup answers a question
