@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2378 · ongoing.** 17,023 terms, 303 complete, 748 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2379 · ongoing.** 17,102 terms, 303 complete, 748 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
+
+The Imo Incident of 1882 and the Imo tragedy of 1762 have separate entries. *Righteous Army movement* covers resistance from 1895 to 1910, while *righteous armies* also covers the earlier volunteers. Neither overlap requires a merger. The 60 outstanding reviews below are outside this batch.
 
 Astronomy cards `astro-201`–`300` added 95 terms to the screening queue. Meteoroid, Kuiper belt, Pluto, Oort cloud and Sun have additional sources and updated card checks. Their reassessments remain open. The answers “cometary coma” and “centaur object” distinguish the new entries from the Egyptian village and the mythological creature.
 
