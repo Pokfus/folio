@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2430 · ongoing.** 17,735 terms, 462 complete, 589 in research, 194 blocked, 16,490 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2431 · ongoing.** 17,834 terms, 462 complete, 589 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
+
+Fourteen headings date lives, studies, publications or the introduction of a term or model. Barrett’s account of constructed emotion appeared online on 19 October 2016 and in the January 2017 issue. The other 86 headings cover developmental patterns, emotions and concepts without a single defining date.
+
+The image review added 29 illustrations to the cards and their glossary entries. The remaining 71 cards are open for illustration after two searches. Some results were unrelated, Commons limited some requests and the Vygotsky portrait carried a fair use restriction. Forty-two cards have no dedicated article link.
 
 Biology cards `bio-401`–`bio-500` add 81 terms to the screening queue and update 19 shared entries. All 100 answers have one glossary match. *Phylogeny* now has its own entry for evolutionary history, separate from the *Phylogenetic tree* that represents it. *Type specimen* keeps the primary tag used by Palaeontology, with the object tag for Biology. Card `bio-476` covers multidrug resistance and its consequences for treatment because `bio-351` already covers antibiotic resistance.
 

@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11224 | the title is the article |
-| `redirect-variant` | 582 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11270 | the title is the article |
+| `redirect-variant` | 586 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 113 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 12 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1047 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1055 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 8 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 256 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 117 | only a disambiguation page; no link could be chosen |
-| `none` | 1511 | nothing matched; no link |
+| `section-redirect` | 266 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
+| `none` | 1541 | nothing matched; no link |
 
-**12988 of 14882 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13046 of 14982 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1047)
+## Redirected to a differently named article — check each (1055)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -734,6 +734,14 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-566` **Sapir–Whorf hypothesis** → [Linguistic relativity](https://en.wikipedia.org/wiki/Linguistic_relativity) (from `Sapir–Whorf hypothesis`)
 - `ps-567` **bilingualism** → [Multilingualism](https://en.wikipedia.org/wiki/Multilingualism) (from `Bilingualism`)
 - `ps-591` **day care** → [Child care](https://en.wikipedia.org/wiki/Child_care) (from `Day care`)
+- `ps-649` **child maltreatment** → [Child abuse](https://en.wikipedia.org/wiki/Child_abuse) (from `Child maltreatment`)
+- `ps-656` **emerging adulthood** → [Emerging adulthood and early adulthood](https://en.wikipedia.org/wiki/Emerging_adulthood_and_early_adulthood) (from `Emerging adulthood`)
+- `ps-662` **midlife** → [Middle age](https://en.wikipedia.org/wiki/Middle_age) (from `Midlife`)
+- `ps-669` **bereavement** → [Grief](https://en.wikipedia.org/wiki/Grief) (from `Bereavement`)
+- `ps-680` **Schachter–Singer theory** → [Two-factor theory of emotion](https://en.wikipedia.org/wiki/Two-factor_theory_of_emotion) (from `Schachter–Singer theory`)
+- `ps-686` **emotional memory** → [Emotion and memory](https://en.wikipedia.org/wiki/Emotion_and_memory) (from `Emotional memory`)
+- `ps-689` **emotion regulation** → [Emotional self-regulation](https://en.wikipedia.org/wiki/Emotional_self-regulation) (from `Emotion regulation`)
+- `ps-690` **cognitive reappraisal** → [Cognitive appraisal](https://en.wikipedia.org/wiki/Cognitive_appraisal) (from `Cognitive reappraisal`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1227,7 +1235,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (117)
+## Disambiguation pages that could not be settled (119)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1324,6 +1332,8 @@ Pick the right article by hand, or leave the card without a link.
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
 - `ps-382` **apparent motion** — `Apparent motion` is a disambiguation page
 - `ps-406` **flavour** — `Flavor` is a disambiguation page; its links: `The Flavor`, `Flavor Flav`, `Flavour N'abania`, `Flavour Network`, `Flavour (particle physics)`, `Flavor (band)`
+- `ps-626` **social development** — `Social development` is a disambiguation page; its links: `Social development theory`, `Social emotional development`, `Social Development (journal)`
+- `ps-661` **parenthood** — `Parenthood` is a disambiguation page; its links: `Parenthood (Shameless)`, `Parenthood (film)`, `Parenthood (1990 TV series)`, `Parenthood (2010 TV series)`, `Parenthood (2025 TV series)`
 - `rm-663` **signum** — `Signum` is a disambiguation page; its links: `Integra Signum`, `Opel Signum`, `Signum Biosciences`, `Signum (typeface)`, `Signum (Nanoha)`, `Signum Quartet`
 - `rm-794` **matrona** — `Matrona` is a disambiguation page; its links: `Matrona of Barcelona`, `Matrona the Barefoot`, `Matrona of Chios`, `Matrona of Perge`, `Matrona Nikonova`, `Dea Matrona`
 - `rm-820` **convivium** — `Convivium` is a disambiguation page
@@ -1362,7 +1372,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (256)
+## Section redirects — no dedicated page (266)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1551,6 +1561,16 @@ Wikipedia treats these as part of another article. No link.
 - `ps-495` **reconsolidation** — `Reconsolidation` only redirects into `Memory consolidation#Reconsolidation`
 - `ps-521` **sleep stages** — `Sleep stages` only redirects into `Sleep#Stages`
 - `ps-549` **sunk cost fallacy** — `Sunk cost fallacy` only redirects into `Sunk cost#Fallacy effect`
+- `ps-603` **assimilation and accommodation** — `Assimilation and accommodation` only redirects into `Piaget's theory of cognitive development#Assimilation and accommodation`
+- `ps-604` **sensorimotor stage** — `Sensorimotor stage` only redirects into `Piaget's theory of cognitive development#Sensorimotor stage`
+- `ps-606` **preoperational stage** — `Preoperational stage` only redirects into `Piaget's theory of cognitive development#Preoperational stage`
+- `ps-609` **concrete operational stage** — `Concrete operational stage` only redirects into `Piaget's theory of cognitive development#Concrete operational stage`
+- `ps-610` **formal operational stage** — `Formal operational stage` only redirects into `Piaget's theory of cognitive development#Formal operational stage`
+- `ps-618` **false-belief task** — `False-belief task` only redirects into `Theory of mind#False-belief task`
+- `ps-644` **shared environment** — `Shared environment` only redirects into `Twin study#Methods`
+- `ps-665` **successful ageing** — `Successful ageing` only redirects into `Ageing#Successful ageing`
+- `ps-673` **basic emotions** — `Basic emotions` only redirects into `Emotion classification#Emotions as discrete categories`
+- `ps-688` **mood-congruent memory** — `Mood-congruent memory` only redirects into `Emotion and memory#The mood congruence effect`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1623,7 +1643,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1511)
+## No article found (1541)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2874,6 +2894,36 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-590` **paternal caregiving** — search suggests `Paternal brain`, `Attachment theory`, `Grandparent`, `Fathers as attachment figures`, `Atlas personality`
 - `ps-593` **early language development** — search suggests `Developmental psychology`, `Early childhood`, `Early Human Development`, `Cognitive development`, `Motor skill`
 - `ps-598` **gender development**
+- `ps-611` **criticisms of Piaget** — search suggests `Jean Piaget`, `Piaget's theory of cognitive development`, `Psychology`, `Cognitive psychology`, `Developmental psychology`
+- `ps-619` **core knowledge theory** — search suggests `Tree of knowledge system`, `Epistemology`, `Piaget's theory of cognitive development`, `Construct (psychology)`, `Constructivism (philosophy of education)`
+- `ps-620` **infant numerical cognition** — search suggests `Numerical cognition`, `Comparative psychology`, `Primate cognition`, `Child development`, `Developmental psychology`
+- `ps-621` **executive function in childhood** — search suggests `Executive functions`, `Executive dysfunction`, `Philip David Zelazo`, `Childhood memory`, `Russell Barkley`
+- `ps-624` **effects of schooling on cognition** — search suggests `Cognitive load`, `Educational psychology`, `Cognitive effects of bilingualism`, `Screen time`, `School psychology`
+- `ps-625` **cross-cultural cognitive development** — search suggests `Cross-cultural psychology`, `Cultural psychology`, `Piaget's theory of cognitive development`, `Construct (psychology)`, `Cognitive anthropology`
+- `ps-631` **emotion regulation in childhood** — search suggests `Emotional self-regulation`, `Michelle Craske`, `Affect regulation`, `Supportive Parenting for Anxious Childhood Emotions`, `Emotional dysregulation`
+- `ps-632` **social referencing** — search suggests `Social psychology (sociology)`, `Foundation for Personality and Social Psychology`, `Social Psychology Network`, `British Journal of Social Psychology`, `Society for Personality and Social Psychology`
+- `ps-633` **peer relationships** — search suggests `Peer group`, `Sibling relationship`, `Machiavellianism (psychology)`, `Interpersonal relationship`, `Peer-to-peer`
+- `ps-634` **childhood friendship** — search suggests `Friendship`, `Cross-sex friendship`, `Psychology`, `Friendship jealousy`, `Early childhood`
+- `ps-635` **peer rejection and bullying** — search suggests `Bullying`, `Social rejection`, `Relational aggression`, `School bullying`, `Peer contagion`
+- `ps-636` **prosocial behaviour in children** — search suggests `Prosocial behavior`, `Mindfulness`, `Psychology`, `Social behavior`, `Psychopathy`
+- `ps-637` **development of aggression** — search suggests `Developmental psychology`, `Aggression`, `Genetics of aggression`, `Relational aggression`, `Buss–Perry Aggression Questionnaire`
+- `ps-640` **criticisms of Kohlberg** — search suggests `Lawrence Kohlberg's stages of moral development`, `Lawrence Kohlberg`, `Psychology`, `Developmental psychology`, `Moral hierarchy`
+- `ps-646` **children’s screen use** — search suggests `Screen time`, `Color psychology`, `Media psychology`, `Sonia Livingstone`, `Psychological effects of internet use`
+- `ps-647` **cultural influences on parenting** — search suggests `Parenting styles`, `Tiger parenting`, `Parenting styles' influence on attribution bias`, `Parenting`, `Developmental psychology`
+- `ps-653` **adolescent brain** — search suggests `Brain matures at 25 myth`, `Adolescence`, `Adolescent sexuality`, `Adolescent sleep`, `Adriana Galván`
+- `ps-654` **adolescent risk-taking** — search suggests `Brain matures at 25 myth`, `Adolescence`, `Risk-seeking`, `Adolescent sexuality`, `Adriana Galván`
+- `ps-655` **peer influence in adolescence** — search suggests `Peer group`, `Adolescence`, `Peer pressure`, `Brain matures at 25 myth`, `Peer contagion`
+- `ps-657` **adult cognitive development** — search suggests `Adult development`, `Cognitive development`, `Piaget's theory of cognitive development`, `Cognitive load`, `Positive adult development`
+- `ps-658` **lifespan trajectories of cognitive abilities** — search suggests `Brain matures at 25 myth`, `Early childhood`, `Executive functions`, `Evolutionary psychology`, `Cognitive flexibility`
+- `ps-659` **attachment stability** — search suggests `Attachment theory`, `Attachment in adults`, `Attachment therapy`, `Developmental psychology`, `Place attachment`
+- `ps-664` **cognitive ageing** — search suggests `Ageing`, `Aging and society`, `Aging brain`, `Humour`, `Memory`
+- `ps-670` **lifespan perspective** — search suggests `Developmental psychology`, `Educational psychology`, `Psychology`, `Individual psychology`, `Evolutionary psychology`
+- `ps-672` **components of emotion** — search suggests `Emotion`, `Emotion classification`, `Music and emotion`, `Affect (psychology)`, `Interest (emotion)`
+- `ps-675` **universality of facial expressions** — search suggests `Facial expression`, `The Expression of the Emotions in Man and Animals`, `Emotional expression`, `Affective computing`, `Paul Ekman`
+- `ps-678` **physiological theories of emotion** — search suggests `Emotion`, `Two-factor theory of emotion`, `James–Lange theory`, `Physiological psychology`, `Emotion classification`
+- `ps-683` **amygdala in fear learning** — search suggests `Fear`, `Amygdala`, `Amygdala hijack`, `Generalization (learning)`, `Emotion`
+- `ps-685` **autonomic specificity of emotion** — search suggests `Frisson`, `Emotion`, `Physiological psychology`, `Functional accounts of emotion`, `Music and emotion`
+- `ps-700` **emotion measurement** — search suggests `Emotion`, `Interest (emotion)`, `Emotion classification`, `Rumination (psychology)`, `Valence (psychology)`
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`
