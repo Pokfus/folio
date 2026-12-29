@@ -9,7 +9,8 @@ const host = "http://127.0.0.1:39841";
 const probe = `
   window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, worldDateDetails, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday,
-    grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID };
+    grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID,
+    worldDateSource, worldDateChoices, CARD_TO_NODE, rootCollectionOf, sectionOf, cardLeaves };
 `;
 
 (async () => {
@@ -39,7 +40,7 @@ const probe = `
     await page.waitForFunction(() => window.datesTest);
     const audit = await page.evaluate(() => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
-      const ids = new Set(), faults = [], empty = [], questions = [];
+      const ids = new Set(), faults = [], empty = [], questions = [], counts = {};
       const panel = document.createElement("div");
       const dateValues = html => {
         panel.innerHTML = html;
@@ -47,7 +48,10 @@ const probe = `
       };
       for (const card of CARDS) {
         const rows = worldDateRows(card);
-        if (!card.id.startsWith("wh-") && rows.length) faults.push(card.id);
+        const collection = datesTest.rootCollectionOf(datesTest.CARD_TO_NODE[card.id]);
+        const section = datesTest.sectionOf(collection.id);
+        if (!["History", "Science"].includes(section) && rows.length) faults.push(card.id);
+        if (rows.length) counts[collection.title] = (counts[collection.title] || 0) + rows.length;
         if (card.id.startsWith("wh-") && !rows.length) empty.push(card.id);
         if (rows.length > 4) faults.push(card.id);
         const prompts = new Set();
@@ -55,6 +59,8 @@ const probe = `
         for (const row of rows) {
           const q = worldDateQuestion(card, row);
           if (!card.answerDate.includes(row.answer) || !row.answer.match(/\d/) || ids.has(row.id) ||
+              datesTest.worldDateSource(row.id) !== card.id ||
+              (collection.id !== "col-8" && q.includes("World History deck")) ||
               q.split('class="blank"').length !== 2 || !q.includes('class="date-term"') ||
               q.includes(row.answer) || prompts.has(q)) faults.push([row.id, q, row.answer]);
           const details = datesTest.worldDateDetails(card.answerDate, row.answer);
@@ -70,7 +76,7 @@ const probe = `
       }
       if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
           worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
-      return { empty, faults, count: ids.size, questions };
+      return { empty, faults, count: ids.size, counts, questions };
     });
     assert.deepEqual(audit.faults, []);
     assert.deepEqual(audit.empty.sort(), ["wh-079","wh-192","wh-216","wh-229","wh-378","wh-379","wh-461","wh-471","wh-503","wh-608","wh-728"]);
@@ -80,7 +86,50 @@ const probe = `
       return words(q);
     });
     assert.deepEqual(issues, []);
-    console.log("Verified", audit.count, "distinct World History questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.");
+    console.log("Verified", audit.count, "History and Science date questions,", Math.min(...lengths), "to", Math.max(...lengths), "words.", audit.counts);
+
+    // Exercise live scheduling and collection-local choices outside World History too.
+    await page.evaluate(() => {
+      const { S, CARD_BY_ID, worldDateRows, cardById, entryCardIds, cardLeaves, worldDateChoices,
+        updateWorldDateQueue, worldDateSource, rootCollectionOf, CARD_TO_NODE } = datesTest;
+      const examples = {
+        "eg-001": "c. 3000 BCE", "gr-001": "c. 3100 – 1050 BCE", "rm-343": "July 100 BCE",
+        "ww2-001": "7 July 1937", "us-001": "1924", "ru-734": "21 September 1993",
+        "cnh-171": "c. 475 (or 453) – 221 BCE", "jp-001": "38,000 years ago",
+        "ko-849": "2007", "in-001": "c. 50 million years ago", "ps-182": "1962",
+        "bio-196": "c. 2.46 – 2.43 Gya", "astro-099": "c. 3.9 Gya", "pal-636": "c. 233 Mya", "ec-045": "1953"
+      };
+      for (const [id, answer] of Object.entries(examples)) {
+        const rows = worldDateRows(CARD_BY_ID[id]);
+        if (rows[0]?.answer !== answer) throw Error(id + " missing " + answer);
+        const leaf = cardLeaves(id)[0].id;
+        const visible = () => entryCardIds(leaf).filter(x => x.startsWith(id + "-date-"));
+        let parent = id;
+        for (const [i, row] of rows.entries()) {
+          S.cards[parent] = { crit: ["2025-01-01", "2025-01-02"] };
+          if (visible().length !== i || cardById(row.id)) throw Error(row.id + " unlocked too early");
+          S.cards[parent].crit.push("2025-01-03");
+          const date = cardById(row.id);
+          const queue = updateWorldDateQueue([], { type: "card", id: parent }, parent, false);
+          if (visible().length !== i + 1 || date?.answer !== row.answer || queue[0] !== row.id ||
+              cardLeaves(row.id)[0].id !== leaf) throw Error(row.id + " not offered after mastery");
+          if (!i) {
+            const choices = worldDateChoices(date, () => 0.4);
+            const root = rootCollectionOf(CARD_TO_NODE[id]);
+            if (new Set(choices.map(c => c.answer)).size !== 4 ||
+                choices.some(c => rootCollectionOf(CARD_TO_NODE[worldDateSource(c.id)]) !== root)) {
+              throw Error(id + " has missing choices or a choice from another collection");
+            }
+          }
+          parent = row.id;
+        }
+        delete S.cards[id];
+        for (const r of rows) delete S.cards[r.id];
+      }
+      for (const id of ["eg-002", "astro-112"]) {
+        if (worldDateRows(CARD_BY_ID[id]).length) throw Error(id + " turned measurements into dates");
+      }
+    });
 
     const dates = await page.evaluate(() => {
       const { S, worldDateRows, CARD_BY_ID, NODE_BY_ID, route } = datesTest;
@@ -97,7 +146,10 @@ const probe = `
         ["wh-001", "Began", "c. 2.6 Mya"], ["wh-012", "Lived", "c. 3, 2.8 or 2.3 Mya"],
         ["wh-122", "PPNA", "c. 11,700 – 10,500 years ago"], ["wh-353", "Death", "15 March 44 BCE"],
         ["wh-544", "Emerged", "9th – 10th centuries CE"], ["wh-653", "Birth", "4 January 1643"],
-        ["wh-879", "Fort Douaumont", "24 October 1916"], ["wh-961", "13 days", "16 – 28 October 1962"]
+        ["wh-879", "Fort Douaumont", "24 October 1916"], ["wh-961", "13 days", "16 – 28 October 1962"],
+        ["ps-042", "Army testing", "1917–19"], ["eg-629", "Written", "2nd century BCE – 7th century CE"],
+        ["in-882", "Urban share", "1881"], ["in-882", "Urban share", "2011"],
+        ["us-074", "War of 1812", "August 1812"], ["us-001", "Census, 2020", "2020"]
       ];
       for (const [cid, label, date] of checks) {
         if (!worldDateRows(CARD_BY_ID[cid]).some(r => r.label === label && r.answer === date)) throw Error(cid + " missing " + date);

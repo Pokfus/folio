@@ -1912,9 +1912,9 @@ const SETTINGS = {
     await fixture.goto(base);
     const group = await fixture.evaluate(() => {
       const ids = (n) => n.children?.length ? n.children.flatMap(ids) : n.cardIds || [];
-      // The third deck must have a learned-only gain. A World History card can
-      // also introduce a date on that grade (covered by test-world-dates.js).
-      const c = window.COLLECTION_TREE.collections.find((n) => n.id !== "col-8" && n.children?.filter((d) => ids(d).length).length >= 4);
+      // The third deck must have a learned-only gain. Geography doesn't unlock
+      // a follow-up date on that grade (covered by test-world-dates.js).
+      const c = window.COLLECTION_TREE.collections.find((n) => n.id === "geo-world");
       const decks = c.children.filter((d) => ids(d).length).slice(0, 3);
       return { id: c.id, titles: decks.map((d) => d.title), cards: decks.map((d) => ids(d)[0]), all: [...new Set(ids(c))] };
     });
