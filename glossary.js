@@ -21703,7 +21703,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tell_el-Yahudiyeh_Ware": "c. 1750–1550 BCE",
 "Seqenenre_Tao": "before c. 1550 BCE",
 "Kamose": "c. 1555–1550 BCE",
-"Carnarvon_Tablet": "c. 1550 BCE",
+"Carnarvon_Tablet": "c. 1550 BCE, late 17th or early 18th Dynasty",
 "Kerma_culture": "c. 2450–1480 BCE",
 "Ahmose_I": "reigned c. 1550–1525 BCE",
 "Amenhotep_I": "c. 1525–1504 BCE",

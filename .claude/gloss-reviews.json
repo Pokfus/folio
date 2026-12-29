@@ -7488,10 +7488,10 @@
     ]
   },
   "Carbon": {
-    "reviewedOn": "2026-12-26",
-    "digest": "e4303ea0390a9c772a57",
+    "reviewedOn": "2026-12-29",
+    "digest": "72b461e9f97cff632dc0",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7500,7 +7500,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7509,21 +7509,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared Clark on shell occupancy with Flowers on allotropes. Distinguished four neighbours in diamond from three per sheet in graphite. Added Lavinsky’s CC BY-SA 3.0 photograph after distinguishing the specimens by position and lustre. Checked the bond link, article and enlarged pair on phone and desktop. No unique geographical subject.",
+    "notes": "Verified atomic number, electronic structure and bonding in both allotropes against Biology and Chemistry, the RSC and Clark on the pencil trace. No date for the element, no alias or matching answer card. Checked chemistry, biology and science tags, Carbon destination and contextual links. The Lavinsky photograph shows both forms and a scale bar, CC BY-SA 3.0 on Commons. Neither mineral specimen warrants a location. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e4303ea0390a9c772a57",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared Clark on shell occupancy with Flowers on allotropes. Distinguished four neighbours in diamond from three per sheet in graphite. Added Lavinsky’s CC BY-SA 3.0 photograph after distinguishing the specimens by position and lustre. Checked the bond link, article and enlarged pair on phone and desktop. No unique geographical subject.",
+        "issues": []
+      }
+    ]
   },
   "Carbon_dioxide": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9383f2e1320b9413d3e6",
+    "reviewedOn": "2026-12-29",
+    "digest": "376baadceabc2f67dfc5",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7532,7 +7552,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7541,15 +7561,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read NASA on energy balance alongside Riebeek on plant uptake and respiration, replacing the gated compound destination. Verified the atom count against Jynto’s CC0 linear model. Tested the carbon and fossil fuel links, both notes and enlarged model in the two layouts. Atmospheric cycling has no single map point.",
+    "notes": "Checked linear geometry and double bonds in Flowers and read the separate NASA treatments of biological exchange, fossil fuels and outgoing radiation. Kept CO2, the science, chemistry, climate and nature tags and Carbon dioxide destination. No date, card or Atlas location for this molecule. Verified Jynto’s CC0 illustration and the colour coding and paired rods at both ends. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9383f2e1320b9413d3e6",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read NASA on energy balance alongside Riebeek on plant uptake and respiration, replacing the gated compound destination. Verified the atom count against Jynto’s CC0 linear model. Tested the carbon and fossil fuel links, both notes and enlarged model in the two layouts. Atmospheric cycling has no single map point.",
+        "issues": []
+      }
+    ]
   },
   "Alabaster": {
     "reviewedOn": "2026-12-28",
@@ -9652,10 +9692,10 @@
     ]
   },
   "Carnarvon_Tablet": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9bb4097b3425b8c38e11",
-    "cardDigest": "8e83f720855de1ec3098",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "28b0c1c6d25df96cc2c5",
+    "cardDigest": "713a94d010b50d40fcb5",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -9664,24 +9704,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Carter and Griffith’s chapters in the digitised report and Candelora pp. 98–100 against eg-241. Separated the two boards, the front and back texts and the Kamose parallel. Checked the diagonal break in the public domain plate and tested the king and stela links and enlargement at both widths. A portable board, not the tomb.",
+    "notes": "Gardiner’s handwriting comparison places the copy within roughly fifty years of the events. His correction of Griffith’s year seven to three agrees with Candelora and Flammini. Separated reign, regnal date, copy and 1908 discovery in eg-241. Checked Nefrusy, the second face and Carter’s courtyard find. Kept Carnarvon Tablet I, Egypt, history, text and Second Intermediate Period indexing and the article. Checked the public-domain 1912 plate XXVIII photograph separately from the object. Avoided inconsistent face labels. Neither the findspot nor the campaign defines the board’s geography. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9bb4097b3425b8c38e11",
+        "cardDigest": "8e83f720855de1ec3098",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Carter and Griffith’s chapters in the digitised report and Candelora pp. 98–100 against eg-241. Separated the two boards, the front and back texts and the Kamose parallel. Checked the diagonal break in the public domain plate and tested the king and stela links and enlargement at both widths. A portable board, not the tomb.",
+        "issues": []
+      }
+    ]
   },
   "Chariots_of_Tutankhamun": {
     "reviewedOn": "2026-12-26",

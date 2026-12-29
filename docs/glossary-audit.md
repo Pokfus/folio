@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2400 · ongoing.** 17,023 terms, 440 complete, 611 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2401 · ongoing.** 17,023 terms, 443 complete, 608 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-201`–`300` added 95 terms to the screening queue. Meteoroid, Kuiper belt, Pluto, Oort cloud and Sun have additional sources and updated card checks. Their reassessments remain open. The answers “cometary coma” and “centaur object” distinguish the new entries from the Egyptian village and the mythological creature.
 
@@ -18,7 +18,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Carbon (`Carbon`) in object-005, followed by Carbon dioxide and Carnarvon Tablet. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Carotenoid (`Carotenoid`) in object-005, followed by Caryatid and Cassiterite. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -789,3 +789,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2400 · 440 complete, 611 in research, 194 blocked.** Integrated main through `215b6f6f6`. The 285 additions from Biology, Korea and Astronomy enter screening, bringing the register to 17,023 terms. Verified 15 new pairings on existing terms, the five updated astronomy reviews and all 16,738 previous batch assignments with zero drift. The 60 Atlas caption checks mentioned on main were already reconciled here. All 160 restored approvals stand. Resume with Carbon, with 737 reassessments still open including 126 blocked.
 
 [Run 52422067451](https://github.com/Pokfus/folio/actions/runs/52422067451) passed the fast checks and browser shard 4. The Atlas frame and phone checks failed again. Six shards reported all 23 suites from 52400259493 plus a whiteboard pinch check for stray ink. That check failed once in three local runs and passed three times on main at `d8e726080`. Its cause remains open.
+
+**1.2401 · 443 complete, 608 in research, 194 blocked.** Carbon and Carbon dioxide remain undated. Checked graphite layers, carbon bonding, gas exchange and molecular geometry. The Carnarvon Tablet now has a late 17th or early 18th Dynasty estimate. Separated the reign, the account in year three, the copy within about 50 years and the 1908 find on eg-241. Gardiner corrected the first reading of year seven. The credit covers the photograph in the 1912 report. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 163 approvals restored, 734 reassessments open including 126 blocked.
