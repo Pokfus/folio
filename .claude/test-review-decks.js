@@ -442,6 +442,27 @@ const SETTINGS = {
     await page.waitForSelector("#reveal.show");
     check("the matching letter answers without grading", !!await page.$(".opt.correct") && !await page.$(".opt.wrong"));
     await home();
+    await study("ps-019");
+    const definitions = await terms();
+    check("all four choices fit the 'an' before operational definition",
+      definitions.length === 4 && definitions.every((s) => /^[aeiou]/i.test(s)), JSON.stringify(definitions));
+    await home();
+    await study("ps-017");
+    const theories = await terms();
+    check("a singular 'A' prompt avoids vowel sounds and the hypothesis already named in the question",
+      theories.length === 4 && theories.every((s) => !/^(?:[aeiou]|hypothesis$)/i.test(s)), JSON.stringify(theories));
+    await home();
+    await study("gr-500");
+    const architects = await terms();
+    check("the two architects compete against other names joined by 'and'",
+      architects.length === 4 && architects.every((s) => /\band\b/.test(s)), JSON.stringify(architects));
+    await home();
+    await study("geo-902");
+    const canyons = await terms();
+    const peers = await page.evaluate(() => window.CARD_DATA.filter((c) => /canyon or gorge marked/.test(c.question)).map((c) => c.answer));
+    check("a small collection borrows canyon and gorge choices from other geography decks",
+      canyons.length === 4 && canyons.every((s) => peers.includes(s)), JSON.stringify(canyons));
+    await home();
     await study("gw-001");
     check("Geography keeps the map and offers choices", !!await page.$(".map-card") && await options.count() === 4);
     await options.first().click();

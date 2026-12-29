@@ -35,14 +35,21 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2369", released: "2026-12-29T00:18Z" };
+window.FOLIO_VERSION = { v: "1.2375", released: "2026-12-29T01:11Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-29",
-    t: "Scenery for each subject",
+    t: "Language tree links, closer answer choices and longer daily quotes",
     items: [
+      "The <b>daily quote</b> on the home page changes every 30 seconds again.",
+      "In <b>Atlas windows</b>, location dots and squares are now red on every card and in the glossary.",
+      "<b>Multiple-choice cards</b> now favour alternatives that fit the sentence and match the topic of the question.",
+      "In <b>How far?</b>, the distance, your guess and the round result each appear on a separate line.",
+      "Tap a language, dialect or family in a card’s <b>language tree</b> to open its glossary explanation.",
+      "Progress bars in <b>Your collections</b> keep their colours and catch the light once when you make progress.",
       "Each banner on the <b>Subjects</b> page now has its own scenery that darkens towards the left to keep the text clear.",
+      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates.",
     ],
   },
   {
@@ -75,7 +82,7 @@ window.CHANGELOG = [
       "The Atlas adds 59 selectable states, 53 card links, 6 period names and 4 place dates.",
       "In <b>Card</b> view, Atlas maps show all the places chosen for the card, with a short explanation above each map.",
       "The Atlas adds 31 selectable states and 22 card links.",
-      "The Atlas adds 57 historical selections and 110 card links, updates five place names and corrects three place dates."
+      "In <b>How far?</b>, the loss message starts on a new line and the Next round button spans the width of the popup."
     ]
   },
   {

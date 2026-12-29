@@ -519,7 +519,7 @@ async function browserChecks(page) {
   /* 7. A CAPITAL IS A DOT. Shading Rhode Island and asking for Providence says only which state, which is
      what was reported — and the failure is silent twice over: a dot that never resolves leaves a card that
      is a perfectly good STATE card under a city's question, and a dot drawn but never named on the reveal
-     leaves the reader looking at a gold speck nobody accounted for. So both ends are asserted, and the
+     leaves the reader looking at a red speck nobody accounted for. So both ends are asserted, and the
      resolution is asserted as `mc-failed` NOT being set, since a missing capital table is exactly what
      would take the dot away without a word. */
   sect("7. a capital card puts a dot on its city");
@@ -533,13 +533,11 @@ async function browserChecks(page) {
   ok(dotState.attr === "Providence", "the card carries its city", dotState.attr);
   ok(/providence/i.test(dotState.said) === false && /city|capital/i.test(dotState.said), "the canvas asks about a city without naming it", dotState.said);
 
-  /* The dot is the Atlas's focus mark: the gold at FULL strength, where the shape around it is a tint. So
-     the pure triple appearing in a small, round quantity is the dot and nothing else on the card — the
-     outline is `TINT_SEL.line`, a different colour, and the fill is a blend of this one. */
-  const dotPx = await page.evaluate((rgb) => {
+  // The capital's red square must remain distinct from the area tint.
+  const dotPx = await page.evaluate(() => {
     const cv = document.querySelector(".mc-canvas"), g = cv.getContext("2d");
     const d = g.getImageData(0, 0, cv.width, cv.height).data;
-    const want = rgb.split(",").map(Number);
+    const want = [200, 69, 60];
     let n = 0, minx = 1e9, maxx = -1e9, miny = 1e9, maxy = -1e9;
     for (let i = 0; i < d.length; i += 4) {
       if (d[i] === want[0] && d[i + 1] === want[1] && d[i + 2] === want[2]) {
@@ -548,7 +546,7 @@ async function browserChecks(page) {
       }
     }
     return { n: n, w: maxx - minx, h: maxy - miny, dpr: cv.width / cv.getBoundingClientRect().width };
-  }, /const TINT_SEL = \{\s*rgb:\s*"([\d,]+)"/.exec(APP)[1]);
+  });
   ok(dotPx.n > 30, "the city is painted on the globe at full strength", dotPx.n);
   ok(dotPx.w > 0 && dotPx.w <= Math.ceil(14 * dotPx.dpr) && dotPx.h <= Math.ceil(14 * dotPx.dpr), "…as a dot rather than a region", dotPx.w + "×" + dotPx.h);
 
