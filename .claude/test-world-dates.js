@@ -1,0 +1,184 @@
+#!/usr/bin/env node
+// Run with Playwright, like test-review-decks.js. Use a private browser profile and
+// serve only the checkout. The probe belongs to the test copy of app.js, never the site.
+const fs = require("node:fs"), path = require("node:path"), assert = require("node:assert/strict");
+const { chromium } = require("playwright");
+const root = path.resolve(__dirname, "..");
+const host = "http://127.0.0.1:39841";
+const probe = `
+  window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, cardById,
+    buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday,
+    grade, route, atCriterion, resetEntryProgress, worldDateKey, updateWorldDateQueue, NODE_BY_ID };
+`;
+
+(async () => {
+  const browser = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
+  try {
+    const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
+    page.setDefaultTimeout(15000);
+    const errors = [];
+    page.on("pageerror", e => { errors.push(e.message); console.error(e.message); });
+    await page.route("**/*", route => {
+      const url = new URL(route.request().url());
+      if (url.origin !== host) return route.abort();
+      const f = path.join(root, decodeURIComponent(url.pathname === "/" ? "index.html" : url.pathname));
+      if (!f.startsWith(root + path.sep) || !fs.existsSync(f) || !fs.statSync(f).isFile()) return route.fulfill({ status: 404 });
+      if (url.pathname === "/app.js") return route.fulfill({ contentType: "text/javascript",
+        body: fs.readFileSync(f, "utf8").replace(/\}\)\(\);\s*$/, probe + "})();") });
+      return route.fulfill({ path: f });
+    });
+    await page.addInitScript(() => {
+      localStorage.setItem("folio_tour_v1", "1");
+      if (!localStorage.getItem("folio_v1")) localStorage.setItem("folio_v1", JSON.stringify({
+        active: ["wh-neolithic"], settings: { sfx: false, animations: false, era: "ce", tts: false },
+        deckOpts: { "wh-neolithic": { order: "ordered", answerMode: "write", newPerDay: 1 } },
+      }));
+    });
+    await page.goto(host + "/#home");
+    await page.waitForFunction(() => window.datesTest);
+    const audit = await page.evaluate(() => {
+      const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
+      const ids = new Set(), faults = [], empty = [];
+      for (const card of CARDS) {
+        const rows = worldDateRows(card);
+        if (!card.id.startsWith("wh-") && rows.length) faults.push(card.id);
+        if (card.id.startsWith("wh-") && !rows.length) empty.push(card.id);
+        if (rows.length > 4) faults.push(card.id);
+        const prompts = new Set();
+        for (const row of rows) {
+          const q = worldDateQuestion(card, row);
+          if (!card.answerDate.includes(row.answer) || !row.answer.match(/\d/) || ids.has(row.id) ||
+              q.split('class="blank"').length !== 2 || !q.includes('class="date-term"') ||
+              q.includes(row.answer) || prompts.has(q)) faults.push([row.id, q, row.answer]);
+          prompts.add(q);
+          ids.add(row.id);
+        }
+      }
+      if (worldDateKey("c. 10,500 BCE") !== worldDateKey("10500 BC") ||
+          worldDateKey("10,501 BC") === worldDateKey("10500 BC")) faults.push("typed dates");
+      return { empty, faults, count: ids.size };
+    });
+    assert.deepEqual(audit.faults, []);
+    assert.deepEqual(audit.empty.sort(), ["wh-079","wh-192","wh-216","wh-229","wh-378","wh-379","wh-461","wh-471","wh-503","wh-608","wh-728"]);
+    console.log("Verified", audit.count, "distinct questions on all dated World History cards.");
+
+    const dates = await page.evaluate(() => {
+      const { S, worldDateRows, CARD_BY_ID, NODE_BY_ID, route } = datesTest;
+      const id = "wh-124", leaf = "wh-neolithic";
+      const days = ["2025-01-01", "2025-01-02", "2025-01-03"];
+      const prior = (n, due) => ({ status: "review", reps: n, interval: 3, ease: 2.5, first: days[0],
+        due: Date.now() + (due ? -1 : 7) * 86400000, last: Date.now() - 3 * 86400000, crit: days.slice(0, n) });
+      const scope = { type: "deck", id: leaf };
+      S.suspended = Object.fromEntries(NODE_BY_ID[leaf].cardIds.filter(x => x !== id).map(x => [x, true]));
+      S.cards[id] = prior(2, true);
+      for (const badge of datesTest.ACHIEVEMENTS) S.achievements[badge.id] = 1;
+      const dates = worldDateRows(CARD_BY_ID[id]);
+      const checks = [
+        ["wh-001", "Began", "c. 2.6 Mya"], ["wh-012", "Lived", "c. 3, 2.8 or 2.3 Mya"],
+        ["wh-122", "PPNA", "c. 11,700 – 10,500 years ago"], ["wh-353", "Death", "15 March 44 BCE"],
+        ["wh-544", "Emerged", "9th – 10th centuries CE"], ["wh-653", "Birth", "4 January 1643"],
+        ["wh-879", "Fort Douaumont", "24 October 1916"], ["wh-961", "13 days", "16 – 28 October 1962"]
+      ];
+      for (const [cid, label, date] of checks) {
+        if (!worldDateRows(CARD_BY_ID[cid]).some(r => r.label === label && r.answer === date)) throw Error(cid + " missing " + date);
+      }
+      if (worldDateRows(CARD_BY_ID["wh-627"]).length !== 4) throw Error("Five dates should yield four questions");
+      Object.assign(datesTest, { prior, dates, scope });
+      route("study", { scope });
+      return dates;
+    });
+    assert.deepEqual(dates.map(r => r.answer), ["c. 10,500 BCE", "c. 11,000 – 10,300 years ago", "c. 3000 BCE"]);
+    const question = page.locator(".study-card .question");
+    const reveal = async () => { await page.click("#reveal-btn"); await page.waitForSelector(".grade.easy"); };
+    const grade = async () => { await page.click(".grade.easy"); };
+    const info = () => page.locator("#revealInner").evaluate(el =>
+      [".answer .val", ".dt", ".abstract", ".src-list"].map(s => el.querySelector(s)?.textContent));
+    await question.waitFor();
+    assert.equal(await page.evaluate(() => datesTest.cardById(datesTest.dates[0].id)), null);
+    await reveal();
+    const original = await info();
+    assert.equal(original[0], "Jericho");
+    assert.ok(original.every(Boolean));
+    await grade();
+    await page.waitForSelector(".date-term");
+    assert.match(await question.textContent(), /Natufian camp at Jericho/);
+    await page.click("#undoGrade");
+    await page.waitForSelector(".date-term", { state: "detached" });
+    assert.equal(await page.evaluate(() => datesTest.entryPiles("wh-neolithic").nw), 0);
+    await reveal();
+    await grade();
+    await page.fill(".blank-input", "10500 BC");
+    await reveal();
+    assert.equal(await page.locator(".blank-graded.ch-ok").textContent(), dates[0].answer);
+    assert.deepEqual(await info(), original);
+    assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector(".date-term")).color ===
+      getComputedStyle(document.querySelector(".answer .val")).color), true);
+    if (process.env.DATE_SHOT) await page.screenshot({ path: process.env.DATE_SHOT });
+    await grade();
+    await page.waitForSelector(".session-summary");
+    assert.equal(await page.locator(".sc-progress > .sc-prog .sc-prog-gain").textContent(), "+1 studied · +1 learned");
+    const result = await page.evaluate(() => {
+      const { S, dates, scope, grade, prior, atCriterion, buildSession, cardById, entryPiles, entryCardIds,
+        gameCardIdSet, deckDoneToday, reviewQueue, route, updateWorldDateQueue } = datesTest;
+      const first = dates[0].id, second = dates[1].id;
+      grade(first, "easy");
+      const sameDay = S.cards[first].crit.length;
+      const done = deckDoneToday(scope.id);
+      if (cardById(second)) throw Error("Second date unlocked in one day");
+      S.cards[first] = prior(3, false);
+      const reserved = updateWorldDateQueue(["wh-125"], scope, first, false);
+      if (reserved.length !== 1 || reserved[0] !== second) throw Error("Date did not take the available new slot");
+      S.deckOpts[scope.id].newPerDay = 0;
+      if (updateWorldDateQueue([], scope, first, false).length || buildSession(scope).queue.length) throw Error("Exceeded daily cap");
+      S.deckOpts[scope.id].newPerDay = 1;
+      const fresh = buildSession(scope).queue.slice();
+      const review = reviewQueue().fresh;
+      const counts = entryPiles(scope.id);
+      const games = gameCardIdSet().has(second);
+      const ids = entryCardIds(scope.id).filter(x => x.includes("-date-"));
+      S.cards[first] = prior(2, true);
+      S.deckOpts[scope.id].answerMode = "choice";
+      S.settings.era = "ad";
+      route("study", { scope });
+      return { sameDay, done, fresh, review, counts, games, ids, learned: atCriterion("wh-124") };
+    });
+    assert.equal(result.sameDay, 1);
+    assert.equal(result.done.nw, 1);
+    assert.equal(result.learned, true);
+    assert.deepEqual(result.fresh, [dates[1].id]);
+    assert.deepEqual(result.review, result.fresh);
+    assert.equal(result.counts.nw, 1);
+    assert.equal(result.games, false);
+    assert.deepEqual(result.ids, [dates[0].id, dates[1].id]);
+    const options = page.locator(".study-choices .opt");
+    await options.first().waitFor();
+    const choices = await options.allTextContents();
+    assert.equal(new Set(choices).size, 4);
+    assert.ok(choices.every(s => /\d/.test(s)) && choices.includes("c. 10,500 BC"), choices.join(", "));
+    await reveal();
+    await grade();
+    await page.waitForFunction(() => document.querySelector(".date-term") && document.querySelector(".question").textContent.includes("stone tower"));
+    await page.setViewportSize({ width: 375, height: 820 });
+    await reveal();
+    assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    if (process.env.DATE_PHONE) await page.screenshot({ path: process.env.DATE_PHONE });
+    await page.reload();
+    await page.waitForSelector(".blank-graded");
+    assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
+    assert.deepEqual((await info()).slice(0, 1), ["Jericho"]);
+    await page.evaluate(() => {
+      const { S, CARD_BY_ID, worldDateRows, grade, cardById, resetEntryProgress } = datesTest;
+      const rows = worldDateRows(CARD_BY_ID["wh-124"]);
+      const [a,b,c] = rows.map(r => r.id);
+      S.cards[b] = { ...S.cards[a] };
+      if (!cardById(c)) throw Error("Third date did not unlock");
+      grade(a, "again");
+      if (cardById(b) || cardById(c)) throw Error("A lapse left dates unlocked");
+      resetEntryProgress("wh-neolithic");
+      if (S.cards["wh-124"] || S.cards[a] || S.cards[b]) throw Error("Reset left pending schedules");
+    });
+    assert.deepEqual(errors, []);
+    console.log("Passed Jericho study, reveal, independent scheduling, undo, daily limits, choices, reload, lapse and reset.");
+  } finally { await browser.close(); }
+})().catch(err => { console.error(err); process.exitCode = 1; });
