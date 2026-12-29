@@ -2133,33 +2133,26 @@ function scrimCheck() {
     await page.close();
   }
 
-  /* ================= 7f. the daily quote does not resize the page =================
-     Flipping the quote to its original language swaps in a block that rarely wraps to the same number of
-     lines, and everything under it — the review banner and the games below it — used to lift or drop by one. */
+  /* ================= 7f. advancing the daily quote does not resize the page ================= */
   {
     const page = await browser.newPage({ viewport: PHONE });
     await watch(page);
     await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"] })));
     await page.goto(base, { waitUntil: "load" });
-    await page.waitForSelector(".daily-quote");
-    const q = await page.evaluate(async () => {
-      const fig = document.querySelector(".daily-quote.dq-flip");
-      if (!fig) return null;   // not every day's quote has a documented original
-      const below = fig.nextElementSibling;
+    const fig = page.locator(".daily-quote");
+    const measure = () => fig.evaluate(async (el) => {
+      const below = el.nextElementSibling;
       // Measure after the banner's entrance animation has settled.
       await Promise.all(below.getAnimations().map((animation) => animation.finished));
-      const before = { h: Math.round(fig.getBoundingClientRect().height), y: Math.round(below.getBoundingClientRect().top) };
-      fig.querySelector(".dq-translate").click();
-      await new Promise((r) => setTimeout(r, 900));
-      const after = { h: Math.round(fig.getBoundingClientRect().height), y: Math.round(below.getBoundingClientRect().top) };
-      return { before, after, flipped: fig.classList.contains("dq-showing-original") };
+      return { h: el.getBoundingClientRect().height, y: below.getBoundingClientRect().top + scrollY };
     });
-    if (!q) check("the day's quote has no original to flip to — skipped", true);
-    else {
-      check("flipping the quote does flip it", q.flipped, JSON.stringify(q));
-      check("...without changing the height of its box", Math.abs(q.after.h - q.before.h) <= 1, JSON.stringify(q));
-      check("...so nothing below it moves", Math.abs(q.after.y - q.before.y) <= 1, JSON.stringify(q));
-    }
+    const before = await measure();
+    const first = await fig.elementHandle();
+    await fig.press("ArrowRight");
+    await first.waitForElementState("hidden");
+    const after = await measure();
+    check("advancing the quote keeps its height", Math.abs(after.h - before.h) <= 1, JSON.stringify({ before, after }));
+    check("...so nothing below it moves", Math.abs(after.y - before.y) <= 1, JSON.stringify({ before, after }));
     await page.close();
   }
 
