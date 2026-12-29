@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2441 · ongoing.** 17,834 terms, 507 complete, 544 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2442 · ongoing.** 17,834 terms, 510 complete, 541 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
 
@@ -66,7 +66,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Emakimono (`Emakimono`), then Endoplasmic reticulum and Enigma machine. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Enzyme (`Enzyme`), then Enzyme inhibitor and Epitaph. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1059,3 +1059,13 @@ The 17,834 terms include 504 complete, 547 in research, 194 blocked and 16,589 s
 * **Electron microscope.** Ruska’s fig. 3 dates the two-stage grid image to 7 April 1931. His sketch dates to 9 March. The instrument that surpassed optical resolution was ready by the end of November 1933. Added the evidence and four cited rows to bio-099. Verified the modern Titan photograph independently.
 
 The 17,834 terms include 507 complete, 544 in research, 194 blocked and 16,589 screened only. Objects have 390 complete and 428 in research. Object-007 has 30 complete, 9 in research and one screened only. Restored 227 approvals, leaving 670 including 126 blocked. Next is Emakimono (`Emakimono`), then Endoplasmic reticulum and Enigma machine.
+
+**29 December 2026 · 1.2442 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three entries of five sentences, 105, 107 and 103 words with 14 open references. Verified the three popups and all four cards with keyboard, source returns, scrolling and enlarged images at 390 and 1280 pixels in light and dark themes. Across 1.2439–1.2442 all 28 date rows on the nine revised cards have explicit citations. Two cards describe undated cell structures. The inference-only gate still reports 1,933 rows against 1,553, compared with 1,942 on main d00558096. No change to paired IDs, places, windows, Wikipedia decisions or the portrait index.
+
+* **Emakimono.** Illustrated sutras survive from the 8th century. The 1119 paper order may concern the surviving Genji, usually dated c. 1120–1140 CE as in jp-166. The separate Genji entry in JAANUS and the Gotoh record resolve a conflicting parenthesis in the general entry. Checked the Ban street scene against Stilerman pp. 187 and 200 and the five Kitano scrolls against Met 25.224a–e. The photograph is a faithful reproduction of a public domain painting. Removed two broad aliases. Used a numerical span for the sutras so jp-165 sorts with the early examples.
+* **Endoplasmic reticulum.** Kept the organelle and its two regions undated. The estimate in Perkins and Allan concerns cytoplasmic volume. Matched numbers 3, 4 and 5 in the CC BY 3.0 diagram to the rough and smooth regions and the ribosomes. Added that illustration to bio-117 and a separate CC BY 3.0 BruceBlaus drawing to bio-118. Retained the existing article and section redirect decisions.
+* **Enigma machine.** First marketed under that name in 1923. The patent heading gives 23 February 1918 for the effective date and 8 July 1925 for publication. Distinguished naval use from 1926 and the final army model in service on 1 June 1930. For the submarine M4, the dedicated catalogue and history agree on 1 February 1942 despite 2 February in the short index. Checked the open panel against Nassiri’s CC BY-SA 4.0 museum photograph. Removed the vehicle wheel and inappropriate country and island links.
+
+Korea #1290 and Psychology #1295 both edit shared files. Recheck their status and main before the next group. Leave Atlas #961 separate. The unresolved Charioteer and survey holds are unchanged.
+
+The 17,834 terms include 510 complete, 541 in research, 194 blocked and 16,589 screened only. Objects have 393 complete and 425 in research. Object-007 has 33 complete, 6 in research and one screened only. Restored 230 approvals, leaving 667 including 126 blocked. Next is Enzyme (`Enzyme`), then Enzyme inhibitor and Epitaph.

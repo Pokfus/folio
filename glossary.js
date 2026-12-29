@@ -22150,7 +22150,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cavity_magnetron": "1940",
 "Wernher_von_Braun": "1912–1977",
 "Peenemünde_Army_Research_Center": "1936–1945",
-"Enigma_machine": "1926–1945",
+"Enigma_machine": "First marketed as Enigma in 1923",
 "Bletchley_Park": "1939–1946",
 "Alan_Turing": "1912–1954",
 "Ultra_(cryptography)": "1941–1945",
@@ -26601,7 +26601,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dream_Stele": "Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)",
 "Ear_stela": "Mainly New Kingdom (c. 1550 – 1070 BCE) and later",
 "Earth": "Formed c. 4.54 billion years ago",
-"Electron_microscope": "First two-stage image, 7 April 1931"
+"Electron_microscope": "First two-stage image, 7 April 1931",
+"Emakimono": "Illustrated sutras from the 8th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33159,7 +33160,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shinden-zukuri": ["shinden-zukuri","Shinden zukuri","shinden style"],
 "Byōdō-in": ["Byodo-in","Byodoin","Byōdōin","Phoenix Hall"],
 "Yamato-e": ["yamato-e","Yamato e","yamato e"],
-"Emakimono": ["emakimono","emaki","Emaki","picture scroll","illustrated handscroll"],
+"Emakimono": ["emakimono","emaki","Emaki"],
 "Genji_Monogatari_Emaki": ["Genji Monogatari Emaki","Tale of Genji Scroll","Tale of Genji scrolls","Takayoshi Genji"],
 "Yosegi-zukuri": ["yosegi-zukuri","yoseki-zukuri","Yoseki-zukuri","yosegi zukuri","joined-block technique"],
 "Jōchō": ["Jocho","Jōchō Busshi"],

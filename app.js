@@ -1887,6 +1887,8 @@
     "Dōtaku": ["Iwakura_Tomomi"], "jp-036": ["Iwakura_Tomomi"], // The Kamo-Iwakura findspot.
     Ear_stela: ["Egypt"], // Ancient temples.
     Egyptian_statue_of_Darius_the_Great: ["Egypt"], // Achaemenid rule.
+    Emakimono: ["Japan"], "jp-165": ["Japan"], // The artistic tradition.
+    Enigma_machine: ["Germany"], "ww2-897": ["Germany", "Great_Britain", "Wheel"], // Wartime services and rotors.
     Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
