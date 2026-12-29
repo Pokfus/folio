@@ -103,7 +103,15 @@ const probe = `
       // Exercise the uncached path even if the collection has already warmed.
       const cold = { ...datesTest.CARD_BY_ID["ru-391"], abstract: "" };
       const prompt = worldDateQuestion(cold, worldDateRows(cold)[0]);
-      if (!/Finnish War/.test(prompt) || !/Kymmene/.test(prompt) || /1808/.test(prompt)) throw Error(prompt);
+      if (!/Finnish War/.test(prompt) || !/Kymmene/.test(prompt) || /1808|date-detail| [–—-] /.test(prompt)) throw Error(prompt);
+      for (const [id, clues] of [["ru-576", ["Russian calendar", "Western calendar"]],
+                                 ["rm-926", ["Julius Caesar", "Augustus", "Constantine"]]]) {
+        const card = { ...datesTest.CARD_BY_ID[id], abstract: "" };
+        worldDateRows(card).forEach((row, i) => {
+          const q = worldDateQuestion(card, row);
+          if (!q.includes(clues[i]) || !q.includes(card.answer) || q.includes(row.answer)) throw Error(q);
+        });
+      }
       const dated = CARDS.filter(c => worldDateRows(c).length);
       if (!await ensureCardExtra(dated.map(c => c.id))) throw Error("Missing card backgrounds");
       const boilerplate = /chronological account|in chronological order|a chronology of|year-by-year account|day-by-day account|arranged by date|on the timeline for|would (?:be headed|carry the title)|which date (?:completes|belongs)/i;
@@ -143,7 +151,11 @@ const probe = `
           const blank = panel.querySelector(".blank");
           const answer = datesTest.historyDateText(row.answer);
           const days = answer.match(/\b\d{1,2} [A-Z][a-z]+\b/g) || [];
-          if (panel.querySelector(".date-cue") || !blank || panel.textContent.includes(answer) ||
+          // The name and missing date belong in the same sentence as the clues.
+          const terms = panel.querySelectorAll(".date-term");
+          if (panel.querySelector(".date-cue, .date-detail") || !blank || panel.textContent.includes(answer) ||
+              terms.length !== 1 || !terms[0].textContent.trim() || / [–—-] |_____\.$/.test(panel.textContent) ||
+              /\b(and|during|whose|the|of|to|on|by) \1\b/i.test(panel.textContent) ||
               days.some(day => new RegExp("\\b" + day + "\\b").test(panel.textContent)) ||
               boilerplate.test(panel.textContent)) faults.push([row.id, q]);
           if (blank) blank.textContent = answer;
@@ -178,6 +190,19 @@ const probe = `
     assert.match(jericho[0], /Natufian camp at Jericho.*_____.*hunter-gatherers.*oasis.*Jordan Valley/);
     assert.match(jericho[1], /stone tower at Jericho.*_____.*internal staircase/);
     assert.match(jericho[2], /first city walls at Jericho/);
+    const yangshao = questionsFor("wh-147");
+    assert.match(yangshao[0], /Yangshao culture flourished during _____ along the middle Yellow River.*Henan/);
+    assert.match(yangshao[1], /Andersson excavated.*Yangshao culture.*_____.*western Henan/);
+    const civilWar = questionsFor("wh-812");
+    assert.match(civilWar[0], /American Civil War began on _____ when Confederate guns opened fire on Fort Sumter/);
+    assert.match(civilWar[1], /Lee surrendered at Appomattox.*_____.*end of the American Civil War/);
+    assert.match(civilWar[2], /American Civil War.*13th Amendment on _____, abolishing slavery/);
+    const senate = questionsFor("rm-289");
+    for (const [i, name] of ["Saturninus", "Catiline", "Julius Caesar"].entries()) {
+      assert.ok(senate[i + 1].includes("invoked the senatus consultum ultimum against " + name + " in _____"));
+    }
+    assert.match(questionsFor("us-971")[0], /break-in.*Watergate scandal.*_____.*bugging equipment/);
+    assert.match(questionsFor("ru-897")[2], /likbez.*census of _____.*town dwellers.*rural residents/);
     assert.doesNotMatch(questionsFor("wh-062")[0], /142,000/);
     assert.match(questionsFor("us-638")[2], /(?:aid|school work) ended/i);
     assert.match(questionsFor("us-921")[1], /senators voted 71 to 29 on _____ to end the debate/);
@@ -188,10 +213,10 @@ const probe = `
     assert.match(questionsFor("gr-484")[1], /Aristophanes.*_____.*Birds/);
     if (!historyOnly) {
       assert.match(questionsFor("bio-196")[0], /_____.*oxygen.*atmosphere/);
-      assert.match(questionsFor("bio-109")[0], /_____.*frog embryo cells/);
-      assert.match(questionsFor("bio-109")[1], /_____.*Henrietta Lacks.*HeLa/);
+      assert.match(questionsFor("bio-109")[0], /cell culture.*_____.*frog embryo cells/);
+      assert.match(questionsFor("bio-109")[1], /cell culture.*_____.*Henrietta Lacks.*HeLa/);
       assert.equal(questionsFor("astro-475").length, 1, "CP 1919 is a pulsar designation");
-      assert.match(questionsFor("astro-475")[0], /_____.*pulses/);
+      assert.match(questionsFor("astro-475")[0], /PSR B1919\+21.*_____.*pulses/);
     }
     assert.match(questionsFor("wh-353")[3], /who died on _____/);
     assert.match(questionsFor("jp-001")[0], /at least _____,/);
@@ -428,7 +453,7 @@ const probe = `
       }, { id, mode });
       await question.locator(".date-term").waitFor();
       if (id === "wh-147") {
-        assert.match(await question.locator(".date-detail").textContent(), /Henan/);
+        assert.match(await question.textContent(), /Yangshao culture flourished during .*along the middle Yellow River.*Henan/);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         if (process.env.DATE_DETAIL) await page.screenshot({ path: process.env.DATE_DETAIL });
       }

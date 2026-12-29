@@ -141,7 +141,9 @@
   const EDGE_SOFT = { light: 0.45, dark: 0.3 };
   const edgeInk = (dark, land, ink) => { const k = dark ? EDGE_SOFT.dark : EDGE_SOFT.light, c = dark ? [0.02, 0.016, 0.04] : [59 / 255, 48 / 255, 42 / 255], t = dark ? ink : land; return [0, 1, 2].map((j) => c[j] + (t[j] - c[j]) * k); };
   const HIST_BORDER_W = 1.0;   // CSS px: a past year's borders, dark — the coast's width, so a state's outline is ONE line, land and sea (2026-12-04, the owner: "land borders on historical maps are extra thick while coastal borders are non-existent"; 1.4 that morning, 1.1 from 2026-11-29)
-  const HIST_DIM_MAP = 0.88;   // 2026-11-29, on request ("countries should be contrasted from stateless areas by those stateless areas being slightly darker on historical maps"): on Map and Full the land no state or people covers in a past year is slightly darker — the borders went back to 1.1 px at the same time; Personal keeps HIST_DIM
+  // The grey state fill already scales daylight terrain to about 0.84, but lightens it at night.
+  // Keep the land outside states and peoples visibly darker than the filled side in both themes.
+  const HIST_DIM_MAP = { light: 0.65, dark: 0.88 };
   const HIST_DIM = 0.5;   // 2026-10-18: the land no state or people covers in a past year is drawn at half its luminance (the owner's 50 %; v1's Full Atlas measured 0.78, outside the 10 points that would have kept its number), on the Atlas page only — a card window and Find it never darken; since 2026-10-25 the Personal Atlas only (its undiscovered ground), never Map or Full
   const WAR_FILL_BOOST = 1.3;   // a side's tint is read against a state's own colour: 30 % stronger than a state's fill (2d)
   const SPEEDS = [1, 5, 25, 100];                 // years per second (Q-T4 b: every year is played)
@@ -409,7 +411,7 @@
               <label><input type="radio" name="atlas2-peoples" data-layer="peoples" value="linked"> Peoples a card links</label>
               <label><input type="radio" name="atlas2-peoples" data-layer="peoples" value="all"> All with a dated source <span class="atlas2-peoples-hint">Adds nothing until more peoples are built: every one built so far is linked by a card.</span></label>
               <p class="atlas2-peoples-note" aria-live="polite"></p>
-              <p class="atlas2-peoples-hint atlas2-ground-key">Darker ground: no state or people in this year. A state has no colour of its own, only its border.</p>
+              <p class="atlas2-peoples-hint atlas2-ground-key">On historical maps, borders mark states and dotted shading marks peoples. Land is darker where neither is shown.</p>
             </fieldset>
             <p class="atlas2-layers-note" hidden></p>
           </div>
@@ -1061,7 +1063,14 @@
       view.admin1 = layers.provinces && k < (EMBED && layers.admin1Max ? layers.admin1Max : ADMIN1_KM_PER_PX) && (time.present || !!view.admin1Box);   // a card window shows a state's neighbours at its opening zoom (atlas-embed.js sets admin1Max)
       if (!EMBED && view.admin1 && !adm1.started && overAdmin1File()) ensureAdmin1();   // step 3: the page's Provinces lines over a country of admin1.bin fetch it (once)
       view.admin1Layer = view.admin1Box ? null : adm1Draw(k);   // the lazy admin-1 slot (none under a window's admin-1 box: its lines are the box's alone) (docs/atlas-v2-admin1-layer.md §3.2): null until a window, the Provinces lines or the Personal Atlas ask for it
-      view.history = time.view; view.historyLevel = histLevelNow(); if (view.history) { view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0; view.history.dim = !STATIC2D && !time.present && time.hist && time.hist.ready && (!EMBED || time.spot.dim) ? (!EMBED && personalOnly() ? HIST_DIM : HIST_DIM_MAP) : 0; }   // 2026-12-06 (the owner: "make the atlas window maps pale/dark like the atlas page"): a card or glossary window of a past year darkens its empty land as Map and Full do (`time.spot.dim`, atlas-embed.js setSpot) — never a game's board   // 2026-10-25: Personal only — on Map and Full the empty land was mostly the source's gaps (Tibet and Indochina in 1943, notches in Italy), read as missing patches
+      view.history = time.view; view.historyLevel = histLevelNow();
+      if (view.history) {
+        view.history.strokePx = view.level >= 3 ? (LOD_M_RESIDENT[2] / 1000) / k * 2 : 0;
+        // Historical card and glossary windows follow the map. Games leave the ground undimmed.
+        const dim = !STATIC2D && !time.present && time.hist && time.hist.ready && (!EMBED || time.spot.dim);
+        const mapDim = histDark ? HIST_DIM_MAP.dark : HIST_DIM_MAP.light;
+        view.history.dim = !dim ? 0 : (!EMBED && personalOnly() ? HIST_DIM : mapDim);
+      }
       view.landDim = !EMBED && time.present && ppKey ? HIST_DIM : 0;   // the Personal Atlas's present day: the countries the reader has not met, darker (refreshPersonalPresent)   // the coast stroke at the tile zooms: the resident level's tolerance, both sides; the empty-land darkening in a past year, the Atlas page only (atlas-gl.js drawHistoryDim)
       view.borders = layers.borders;
       const box = view.level >= 3 || (view.relief.on && k < RELIEF_L1_KM_PER_PX) ? viewBox() : null;

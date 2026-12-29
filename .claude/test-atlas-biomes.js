@@ -7,7 +7,7 @@
         reads as its biome — the Sahara sand (red above blue), the Congo green (green above red) — where the same view with the switch off is the plain land.
      2  zoomed in (the Alps, 2 km/px) the 10° tiles arrive (biomeTilesResident > 0); with the relief on too the tint stays, and the hillshade with it.
      3  the switch: off in the Legend → no tint, saved in the Atlas's layers (biomes: false), and it survives a reload; on again → the tint.
-     4  a dark theme takes the night palette (the Sahara darker than by day).
+     4  the night palette keeps forests visible and sand darker than by day.
      5  a window (the glossary's Tanzania, on wh-016): the biome button is shown and pressed, the spec asks for the tint; a click turns it off in the
         window (and the device-local preference), the canvas changes, and the Atlas page's own switch is untouched.
      6  no console or page errors. */
@@ -147,6 +147,8 @@ const shot = async (page, name) => { if (SHOTS) { fs.mkdirSync(SHOTS, { recursiv
     const o = await openAtlas(browser, true);
     await A(o.page, (c) => { c.setView(18, 12, 12); c.setYear(2026); }); await settle(o.page); await sleep(500);
     const night = await colourAt(o.page, 15, 23);
+    const forest = await colourAt(o.page, 22, 0);
+    check("night keeps the Congo forest green and its midtones visible", forest[1] >= 100 && forest[1] > forest[0] + 5, forest.join(","));
     check("the Sahara is darker at night than by day, and still sand", night[0] + night[1] + night[2] < day[0] + day[1] + day[2] - 150 && night[0] > night[2], night.join(",") + " vs " + day.join(","));
     await shot(o.page, "page-africa-biomes-dark");
     await o.ctx.close();

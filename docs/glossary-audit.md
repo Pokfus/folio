@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2434 · ongoing.** 18,032 terms, 462 complete, 589 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2438 · ongoing.** 18,132 terms, 462 complete, 589 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
+
+The 26 dated headings identify studies, publications, theories and historical events. The other 74 describe concepts, methods and patterns of behaviour without a single defining date. Thirty terms lack a dedicated reference article.
+
+Nine cards share an illustration with their glossary entries. The other 91 remain open after repeated searches. Commons limited some requests, and other candidates lacked a clear subject match, sufficient resolution or a suitable licence. The outstanding numbers are 801–803, 805–808, 810–835, 837–840, 842–854, 856–874, 876–878, 880–882, 884–885 and 887–900.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
