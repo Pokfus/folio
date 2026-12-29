@@ -5271,6 +5271,7 @@
   }
   function glossKeyTitle(k) { return (k || "").replace(/_\([^)]*\)$/, "").replace(/_/g, " ").trim(); }   // humanized slug
   function glossTitle(k) {
+    if (typeof k === "string" && k.startsWith("lang:")) return k.slice(5);
     const u = uGlossParse(k);
     if (u) return u.entry.title || glossKeyTitle(u.slug);
     const T = window.GLOSSARY_TITLES || {};
@@ -5833,7 +5834,14 @@
   function restoreGlossWins(saved) {
     if (!saved || !Array.isArray(saved.w) || !saved.w.length) return;
     if (saved.r && current && saved.r !== current.name) return;   // only restore popups for the page they were opened on (a study popup won't float over Home)
-    const eligible = saved.w.filter((o) => o && o.k && window.GLOSSARY && (o.k in window.GLOSSARY));   // skip terms no longer in the glossary
+    // On a direct card URL the first render is a loading screen. Wait for the
+    // card itself, whose render would immediately dismiss the restored window.
+    if (current?.name === "card" && !cardExtraLoaded(current.params.id)) {
+      const owner = current;
+      withCardExtra(owner.params.id, () => { if (current === owner) restoreGlossWins(saved); });
+      return;
+    }
+    const eligible = saved.w.filter((o) => o && o.k && window.GLOSSARY && ((languageGlossView(o.k)?.key || o.k) in window.GLOSSARY));   // skip terms no longer in the glossary
     const list = isMobileGloss() ? eligible.slice(0, 1) : eligible;   // mobile shows one sheet at a time; opening a 2nd would destroy the 1st
     const seen = new Set();
     list.forEach((o) => {
@@ -6101,6 +6109,9 @@
   }
   function wireGlossDoubleTap(win) { glossDoubleTap(win, () => removeGlossWin(win, true)); }
   function openGlossWin(key, triggerEl, pos) {
+    const view = triggerEl?.dataset?.langTerm ? "lang:" + triggerEl.dataset.langTerm : key;
+    const language = languageGlossView(view);
+    if (language) key = language.key;
     if (!glossGlobalsWired) {
       glossGlobalsWired = true;
       document.addEventListener("keydown", (e) => {
@@ -6115,9 +6126,11 @@
     // to be captured here, at the top: by the time the popup below is built the term is already recorded, so
     // anything asking "is this new?" at render time would always be told no.
     const firstSeen = !isDeckGlossKey(key) && markSeen("glossSeen", key);
-    if (firstSeen) { refreshTtipNew(key); sfx("discover"); checkAchievements(); }
+    if (language) visitedLanguageNames.add(language.name);
+    if (firstSeen || language) refreshTtipNew(key);
+    if (firstSeen) { sfx("discover"); checkAchievements(); }
     const mobile = isMobileGloss();
-    const existing = glossWins.find((w) => w.dataset.k === key);
+    const existing = glossWins.find((w) => w.dataset.k === view);
     if (existing) { if (!mobile) { focusGlossWin(existing); flashGloss(existing); } return; }
 
     if (mobile) {
@@ -6130,7 +6143,7 @@
 
     const win = document.createElement("div");
     win.className = "gloss-win" + (mobile ? " gloss-sheet" : "");
-    win.dataset.k = key;
+    win.dataset.k = view;
     win.innerHTML =
       '<div class="gloss-bar">' +
         (mobile && glossBack.length ? '<button class="gloss-back" type="button" aria-label="Back to ' + esc(glossTitle(glossBack[glossBack.length - 1])) + '" title="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 5 8 12 15 19"/></svg></button>' : "") +
@@ -6147,7 +6160,14 @@
         /* No key at the foot (2026-11-13, on request): the admin's key line of Nov 2026 is gone — a
            gloss popup shows no id, unlike a card. */
       '</div>';
-    { const gt = win.querySelector(".gloss-title"); if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>"; else gt.textContent = glossTitle(key); }   // a literary work's title in italic (GLOSS_WORK_KEYS)
+    const gt = win.querySelector(".gloss-title");
+    if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>";
+    else gt.textContent = glossTitle(view);
+    if (language) {
+      win.querySelector(".gloss-body").insertAdjacentHTML("afterbegin",
+        '<div class="gloss-lang-context">' + esc(language.detail) + '</div>' +
+        '<div class="label gloss-lang-article">Related entry · ' + esc(glossTitle(key)) + '</div>');
+    }
     const dEl = win.querySelector(".gloss-dates");
     const dates = glossDates(key);
     if (dates) dEl.innerHTML = glossDatesHTML(dates); else dEl.remove();
@@ -6192,7 +6212,10 @@
         let late = glossText(key);
         if (dates) late = stripDupDates(late, glossDatesFlat(dates));
         if (!ok && !late) desc.textContent = "Couldn’t load the definition. Reopen this term to try again.";
-        else renderGlossDesc(desc, key, late);
+        else {
+          renderGlossDesc(desc, key, late);
+          setupTooltips(desc);   // these nested links replaced the ones wired when the window opened
+        }
         renderGlossImage(win.querySelector(".gloss-imgslot"), key);
         const sl = win.querySelector(".gloss-srcslot");
         sl.innerHTML = sourcesHTML(glossSources(key), { compact: true });
@@ -6312,7 +6335,8 @@
         // sentence is heard as part of the sentence
         let body = "";
         if (desc) { const cl = desc.cloneNode(true); cl.querySelectorAll("sup.fn").forEach((m) => m.remove()); body = (cl.textContent || "").replace(/\s+/g, " ").trim(); }
-        return [{ text: glossTitle(key) + ". " + (dates ? glossDatesFlat(dates) + ". " : "") + body }];
+        const intro = language ? language.name + ". " + language.detail + " Related entry. " : "";
+        return [{ text: intro + glossTitle(key) + ". " + (dates ? glossDatesFlat(dates) + ". " : "") + body }];
       };
       const bar = win.querySelector(".gloss-bar");
       const pb = document.createElement("button");
@@ -6340,7 +6364,8 @@
   function markTtipNew(el) {
     const k = el.dataset.k;
     // data-new: a curated term not yet opened; data-seen: one the reader has opened (a visited-link purple). A deck term is neither.
-    const curated = k && !isDeckGlossKey(k), seen = !!(curated && S.glossSeen && S.glossSeen[k]);
+    const curated = k && !isDeckGlossKey(k);
+    const seen = el.dataset.langTerm ? visitedLanguageNames.has(el.dataset.langTerm) : curated && S.glossSeen && S.glossSeen[k];
     if (curated && !seen) el.setAttribute("data-new", "1"); else el.removeAttribute("data-new");
     if (seen) el.setAttribute("data-seen", "1"); else el.removeAttribute("data-seen");
   }
@@ -51135,21 +51160,287 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "External relatives": "No relationship to another language family has been established."
     }}
   ];
+  // Name each sense explicitly. The site-wide index resolves e.g. French to France,
+  // Tokyo to the city, and Sakhalin Ainu to the people. For a name covered within a
+  // wider article, keep its own heading and show its place in the tree above that article.
+  const LANGUAGE_GLOSSES = new Map();
+  // Reading the note for French should not turn every Romance language purple.
+  // Keep the notes visited in this session separate from the article discovery count.
+  const visitedLanguageNames = new Set();
+  function languageGlosses(key, names, details = {}) {
+    for (const name of names) LANGUAGE_GLOSSES.set(name, { key });
+    for (const [name, detail] of Object.entries(details)) LANGUAGE_GLOSSES.set(name, { key, detail });
+  }
+  languageGlosses("Indo-European_languages", ["Indo-European", "Indo-European languages"], {
+    Italic: "Branch of Indo-European that includes Latino-Faliscan and Sabellic, both attested in ancient Italy.",
+    "Indo-Iranian": "Branch of Indo-European that includes the Indo-Aryan and Iranian languages, among them Sanskrit and Persian.",
+    "Balto-Slavic": "Branch of Indo-European that groups the Baltic languages, such as Lithuanian, with the Slavic languages, such as Russian.",
+    Germanic: "Branch of Indo-European that includes English and German in the west and the Scandinavian languages in the north.",
+    German: "West Germanic language whose standard written form developed from High German varieties.",
+    Celtic: "Branch of Indo-European that includes Irish in the Goidelic group and Welsh in the Brittonic group.",
+    Irish: "Goidelic Celtic language of Ireland, closely related to Scottish Gaelic and Manx.",
+    Welsh: "Brittonic Celtic language of Wales, closely related to Cornish and Breton.",
+    Armenian: "Indo-European language with Eastern and Western varieties, forming a branch of its own.",
+    Albanian: "Indo-European language with two major dialect groups, Gheg in the north and Tosk in the south.",
+  });
+  languageGlosses("Indo-European", [], {
+    "Proto-Indo-European": "Reconstructed ancestor of the Indo-European languages, known through comparisons of their words and grammar.",
+    Anatolian: "Extinct branch of Indo-European that includes Hittite and Luwian, recorded in ancient Anatolia.",
+    Tocharian: "Extinct Indo-European branch known chiefly from texts in Tocharian A and B in the Tarim Basin.",
+  });
+  languageGlosses("Latin", ["Latin"], {
+    "Latino-Faliscan": "Italic group comprising Latin and its close relative Faliscan.",
+    Faliscan: "Ancient Italic language closely related to Latin, known from inscriptions around Falerii, north of Rome.",
+    "Classical Latin": "Literary form of Latin used by Roman writers such as Cicero and Virgil.",
+    "Late Latin": "Written Latin of late antiquity, the period between Classical Latin and Medieval Latin.",
+    "Roman Latin": "Local variety of Latin spoken at Rome, the basis of the classical literary standard.",
+    Romance: "Group of languages descended from the spoken Latin of the Roman Empire, including Italian, French and Romanian.",
+    "Vulgar Latin": "Name for the everyday spoken varieties of Latin from which the Romance languages developed.",
+    Italian: "Romance language whose written standard developed from the Tuscan speech of Florence.",
+    French: "Romance language that developed from the varieties of northern France known as the langues d’oïl.",
+    Spanish: "Romance language also called Castilian, after the region of Castile in the Iberian Peninsula.",
+    Portuguese: "Romance language that developed alongside Galician in the north-west of the Iberian Peninsula.",
+    Romanian: "Eastern Romance language spoken chiefly in Romania and Moldova.",
+  });
+  languageGlosses("Old_Latin", ["Old Latin"], {
+    "Latin of Praeneste": "Local variety of early Latin recorded at Praeneste, modern Palestrina, east of Rome.",
+  });
+  languageGlosses("Sabellic", ["Sabellic"]);
+  languageGlosses("Oscan", ["Oscan"]);
+  languageGlosses("Umbrian_language", ["Umbrian"]);
+  languageGlosses("Etruscan_language", ["Etruscan"], {
+    Tyrsenian: "Proposed language family grouping Etruscan with Raetic in the Alps and Lemnian in the Aegean.",
+    "Northern Etruscan": "Regional variety of Etruscan known from inscriptions in northern Etruria.",
+    "Southern Etruscan": "Regional variety of Etruscan known from inscriptions in southern Etruria.",
+    Raetic: "Ancient language of the central Alps, known from inscriptions and closely related to Etruscan.",
+    Lemnian: "Ancient language recorded on the Aegean island of Lemnos, notably on the stone stele from Kaminia.",
+  });
+  languageGlosses("Eteocretan", ["Eteocretan"]);
+  languageGlosses("Ancient_Greek", [], {
+    Hellenic: "Branch of Indo-European that includes the Greek language from its Mycenaean records to its modern varieties.",
+    Greek: "Language of the Hellenic branch of Indo-European, first recorded in the Linear B tablets of the Mycenaean period.",
+  });
+  languageGlosses("Mycenaean_Greek", ["Mycenaean Greek"]);
+  languageGlosses("Ancient_Greek_dialects", ["Greek dialects"], {
+    "Attic-Ionic": "Group of ancient Greek dialects that includes Attic, the speech of Athens, and Ionic.",
+    Attic: "Ancient Greek dialect of Athens and the surrounding region of Attica, the main basis of Koine Greek.",
+    Ionic: "Ancient Greek dialect of Ionia, Euboea and many Aegean islands, used in the histories of Herodotus.",
+    Aeolic: "Traditional grouping of the ancient Greek dialects of Lesbos, Boeotia and Thessaly.",
+    Lesbian: "Aeolic Greek dialect of the island of Lesbos, known from the poetry of Sappho and Alcaeus.",
+    Boeotian: "Ancient Greek dialect of Boeotia in central Greece, traditionally grouped with Aeolic.",
+    Thessalian: "Ancient Greek dialect of Thessaly, traditionally grouped with Aeolic.",
+    "West Greek": "Grouping of ancient Greek dialects that includes Doric and Northwest Greek.",
+    Doric: "West Greek dialect group spoken in Sparta, on Crete and in many Greek settlements overseas.",
+    "Northwest Greek": "West Greek dialect group that includes the speech of ancient Aetolia and Locris.",
+  });
+  languageGlosses("Arcadocypriot", ["Arcadocypriot"], {
+    Arcadian: "Ancient Greek dialect of Arcadia in the central Peloponnese, closely related to Cypriot.",
+    Cypriot: "Ancient Greek dialect of Cyprus, written in the Cypriot syllabary and closely related to Arcadian.",
+  });
+  languageGlosses("Baltic_languages", [], { Lithuanian: "East Baltic language of Lithuania, closely related to Latvian." });
+  languageGlosses("English_language", ["English"]);
+  languageGlosses("Proto-Slavic", ["Proto-Slavic"]);
+  languageGlosses("Old_East_Slavic", ["Old East Slavic"], {
+    Belarusian: "East Slavic language of Belarus, related to Russian and Ukrainian.",
+  });
+  languageGlosses("Russian_language", ["Russian"]);
+  languageGlosses("Ukrainian_language", ["Ukrainian"]);
+  languageGlosses("Slavic_languages", [], {
+    "East Slavic": "Branch of Slavic that includes Belarusian, Russian and Ukrainian.",
+    "South Slavic": "Branch of Slavic that includes Bulgarian in the east and Serbian and Slovene in the west.",
+    "West Slavic": "Branch of Slavic that includes Polish, Czech, Slovak and the Sorbian languages.",
+    Bulgarian: "South Slavic language of Bulgaria, closely related to Macedonian.",
+    Serbian: "South Slavic language written in both the Cyrillic and Latin alphabets.",
+    Slovene: "South Slavic language of Slovenia, also called Slovenian.",
+    Polish: "West Slavic language of Poland, part of the Lechitic group.",
+    Czech: "West Slavic language of Bohemia and Moravia, closely related to Slovak.",
+    Slovak: "West Slavic language of Slovakia, closely related to Czech.",
+  });
+  languageGlosses("Church_Slavonic", ["Church Slavonic"], {
+    "Old Church Slavonic": "Earliest recorded Slavic literary language, used for translations of Christian texts in the ninth century.",
+    "Russian recension": "Regional form of Church Slavonic shaped by the copying and use of liturgical books in Russia.",
+    "Serbian recension": "Regional form of Church Slavonic shaped by the copying and use of liturgical books in Serbian lands.",
+  });
+  languageGlosses("Afroasiatic_languages", ["Afroasiatic", "Afroasiatic languages"], {
+    Cushitic: "Branch of Afroasiatic spoken mainly in the Horn of Africa, including Somali and Oromo.",
+  });
+  languageGlosses("Egyptian_language", ["Egyptian"]);
+  languageGlosses("Old_Egyptian", ["Old Egyptian"]);
+  languageGlosses("Middle_Egyptian", ["Middle Egyptian"]);
+  languageGlosses("Late_Egyptian", ["Late Egyptian"]);
+  languageGlosses("Demotic", ["Demotic"]);
+  languageGlosses("Coptic_language", ["Coptic"], {
+    "Coptic dialects": "Regional forms of the last stage of Egyptian, including Sahidic in Upper Egypt and Bohairic in the Nile Delta.",
+    Sahidic: "Coptic dialect of Upper Egypt that became a major literary language of early Egyptian Christianity.",
+    Bohairic: "Coptic dialect of the Nile Delta used in the liturgy of the Coptic Orthodox Church.",
+    Akhmimic: "Coptic dialect named after the town of Akhmim in Upper Egypt.",
+    Fayyumic: "Coptic dialect associated with the Fayyum oasis west of the Nile.",
+  });
+  languageGlosses("Berber_languages", ["Berber"]);
+  languageGlosses("Chadic_languages", ["Chadic"]);
+  languageGlosses("Semitic_languages", ["Semitic"], {
+    "Northwest Semitic": "Group of Semitic languages of the ancient Levant that includes Aramaic and the Canaanite languages.",
+    Canaanite: "Northwest Semitic group that includes Hebrew and Phoenician.",
+    Phoenician: "Canaanite language of the ancient Levantine coast, carried west by settlers who spoke its Punic variety.",
+  });
+  languageGlosses("Aramaic", ["Aramaic"], {
+    "Jewish Palestinian Aramaic": "Western Aramaic variety used in Jewish communities of Roman and Byzantine Palestine.",
+    "Western Neo-Aramaic": "Modern representative of Western Aramaic, traditionally spoken in villages north-east of Damascus.",
+    Mandaic: "Eastern Aramaic variety used in the religious literature of the Mandaeans of southern Iraq and Iran.",
+    "Jewish Babylonian Aramaic": "Eastern Aramaic variety used by the Jewish communities of Babylonia, notably in the Babylonian Talmud.",
+  });
+  languageGlosses("Syriac_language", ["Syriac"]);
+  languageGlosses("Hebrew_language", ["Hebrew"]);
+  languageGlosses("Indo-Aryan_languages", ["Indo-Aryan", "Indo-Aryan languages"], {
+    "Modern Indo-Aryan": "Most recent stage of Indo-Aryan, represented by languages such as Hindi, Urdu, Bengali, Marathi and Punjabi.",
+    Punjabi: "Indo-Aryan language of the Punjab, written mainly in Gurmukhi in India and Shahmukhi in Pakistan.",
+  });
+  languageGlosses("Old_Indo-Aryan", ["Old Indo-Aryan"]);
+  languageGlosses("Sanskrit", ["Sanskrit"], {
+    "Classical Sanskrit": "Literary form of Old Indo-Aryan whose grammar was codified by Panini.",
+  });
+  languageGlosses("Vedic_Sanskrit", ["Vedic Sanskrit"]);
+  languageGlosses("Prakrit", ["Prakrit"], {
+    "Middle Indo-Aryan": "Stage of Indo-Aryan between Old Indo-Aryan and the modern languages, including the Prakrits and Pali.",
+    Maharashtri: "Literary Prakrit associated with Maharashtra and widely used in lyric poetry.",
+    Shauraseni: "Prakrit associated with the region of Mathura, often used for dialogue in Sanskrit drama.",
+    Magadhi: "Eastern Prakrit associated with ancient Magadha in the region of modern Bihar.",
+  });
+  languageGlosses("Pali", ["Pali"]);
+  languageGlosses("Apabhraṃśa", ["Apabhramsha"]);
+  languageGlosses("Hindi", ["Hindi"], {
+    "Western Hindi": "Group of Indo-Aryan varieties that includes Hindustani, Braj Bhasha and Kannauji.",
+    Hindustani: "Indo-Aryan language of northern India whose two main standard forms are Hindi and Urdu.",
+    Kannauji: "Western Hindi variety named after the city of Kannauj in Uttar Pradesh.",
+  });
+  languageGlosses("Urdu", ["Urdu"]);
+  languageGlosses("Bengali_language", ["Bengali"]);
+  languageGlosses("Marathi_language", ["Marathi"]);
+  languageGlosses("Deccani_language", ["Dakhini"]);
+  languageGlosses("Braj_Bhasha", ["Braj Bhasha"]);
+  languageGlosses("Avestan", ["Avestan"]);
+  languageGlosses("Old_Persian", ["Old Persian"]);
+  languageGlosses("Persian_language", ["Persian"], {
+    Iranian: "Branch of Indo-Iranian that includes Persian, Kurdish, Pashto and the ancient language Avestan.",
+    "Middle Persian": "Stage of Persian between Old and New Persian, used in the Sasanian Empire.",
+    "New Persian": "Stage of Persian that emerged in the early Islamic period and includes the modern varieties of Iran, Afghanistan and Tajikistan.",
+    "Iranian Persian": "Modern Persian of Iran, also called Farsi, written in a modified Arabic script.",
+    Dari: "Name for the standard variety of Persian used in Afghanistan.",
+    Tajik: "Variety of Persian spoken chiefly in Tajikistan, where the modern standard uses Cyrillic.",
+    Kurdish: "Group of western Iranian varieties that includes Kurmanji and Sorani.",
+    Pashto: "Eastern Iranian language of the Pashtuns, spoken chiefly in Afghanistan and Pakistan.",
+  });
+  languageGlosses("Dravidian_languages", ["Dravidian languages"], {
+    "South Dravidian": "Southern branch of the Dravidian family that includes Tamil, Malayalam and Kannada.",
+    "South-Central Dravidian": "Branch of the Dravidian family that includes Telugu and the Gondi varieties.",
+    "Central Dravidian": "Branch of the Dravidian family that includes Kolami and Parji.",
+    "North Dravidian": "Branch of the Dravidian family that includes Brahui and Kurukh.",
+    Malayalam: "South Dravidian language of Kerala on the south-west coast of India, closely related to Tamil.",
+    Kannada: "South Dravidian language spoken chiefly in Karnataka in southern India.",
+    Gondi: "Group of closely related South-Central Dravidian varieties spoken by Gond communities in central India.",
+    Kolami: "Central Dravidian language spoken in parts of Maharashtra and Telangana.",
+    Brahui: "North Dravidian language spoken mainly in Balochistan in western Pakistan.",
+    Kurukh: "North Dravidian language of the Oraon people, spoken in eastern and central India.",
+  });
+  languageGlosses("Tamil_language", ["Tamil"], {
+    "Indian Tamil": "Varieties of Tamil spoken in India, especially in the southern state of Tamil Nadu.",
+    "Sri Lankan Tamil": "Regional varieties of Tamil traditionally spoken in northern and eastern Sri Lanka.",
+  });
+  languageGlosses("Telugu_language", ["Telugu"]);
+  languageGlosses("Munda_languages", ["Munda languages"], {
+    Austroasiatic: "Language family of South and Southeast Asia that includes the Munda languages, Khmer and Vietnamese.",
+    "North Munda": "Northern grouping of the Munda languages that includes Santali, Mundari, Ho and Korku.",
+    "South Munda": "Traditional southern grouping of the Munda languages that includes Sora and Gutob.",
+    Santali: "North Munda language of the Santal people, often written in the Ol Chiki script.",
+    Mundari: "North Munda language of the Munda people, spoken chiefly on the Chota Nagpur Plateau.",
+    Ho: "North Munda language of eastern India, closely related to Mundari and Santali.",
+    Korku: "North Munda language of the Satpura hills in central India.",
+    Sora: "Munda language spoken in parts of Odisha and Andhra Pradesh, also called Savara.",
+    Gutob: "Munda language of eastern India, also called Bodo Gadaba.",
+    Khmer: "Austroasiatic language of Cambodia, also called Cambodian.",
+    Vietnamese: "Austroasiatic language of the Vietic branch and the national language of Vietnam.",
+  });
+  languageGlosses("Chinese_language", ["Sinitic"], {
+    "Sino-Tibetan": "Language family that includes the Sinitic languages as well as Tibetan and Burmese.",
+    "Old Chinese": "Early stage of Chinese recorded in inscriptions and the earliest works of Chinese literature.",
+    Mandarin: "Group of Sinitic varieties that includes the Beijing speech on which the pronunciation of Standard Chinese is based.",
+    Wu: "Group of Sinitic varieties spoken around the lower Yangtze, including Shanghainese.",
+    Yue: "Group of Sinitic varieties spoken in southern China, including Cantonese.",
+    Min: "Group of Sinitic varieties originating in Fujian, including Hokkien.",
+    Hakka: "Group of Sinitic varieties spoken by Hakka communities in southern China, Taiwan and overseas.",
+  });
+  languageGlosses("Classical_Chinese", ["Classical Chinese"]);
+  languageGlosses("Koreanic_languages", ["Koreanic"], {
+    Korean: "Koreanic language of the Korean Peninsula, now written chiefly in the Hangul alphabet.",
+    "Old Korean": "Early stage of Korean known in part from poems and inscriptions of the kingdom of Silla.",
+    "Middle Korean": "Historical stage of Korean documented in detail after the introduction of Hangul in the 15th century.",
+    Seoul: "Central Korean dialect of the capital, the basis of the South Korean standard.",
+    Gyeongsang: "Group of Korean dialects of the south-east of the peninsula, including the speech of Busan.",
+    Hamgyong: "Group of Korean dialects of the north-east of the peninsula.",
+    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
+  });
+  languageGlosses("Japanese_language", ["Japanese"], {
+    Japonic: "Language family comprising Japanese and the Ryukyuan languages of the island chain between Kyushu and Taiwan.",
+  });
+  languageGlosses("Classical_Japanese", ["Classical Japanese"]);
+  languageGlosses("Japanese_dialects", ["Japanese dialects"], {
+    Tokyo: "Eastern Japanese dialect of Tokyo, the main basis of modern standard Japanese.",
+    Kansai: "Western Japanese dialect group that includes the speech of Osaka and Kyoto.",
+    Kagoshima: "Japanese dialect of southern Kyushu, part of the Satsuma dialect group.",
+  });
+  languageGlosses("Ryukyuan_languages", ["Ryukyuan languages"], {
+    "Northern Ryukyuan": "Branch of Ryukyuan that includes the languages of the Amami and Okinawa island groups.",
+    "Southern Ryukyuan": "Branch of Ryukyuan that includes Miyako, Yaeyama and Yonaguni in the Sakishima Islands.",
+    Amami: "Northern Ryukyuan varieties spoken in the Amami Islands between Kyushu and Okinawa.",
+    Kunigami: "Northern Ryukyuan language of northern Okinawa and nearby islands.",
+    Miyako: "Southern Ryukyuan language of the Miyako Islands, east of the Yaeyama Islands.",
+    Yaeyama: "Southern Ryukyuan language spoken on Ishigaki, Iriomote and neighbouring islands.",
+    Yonaguni: "Southern Ryukyuan language of Yonaguni, the westernmost inhabited island of Japan.",
+  });
+  languageGlosses("Okinawan_language", ["Okinawan"]);
+  languageGlosses("Ainu_language", ["Ainu"], {
+    "Hokkaido Ainu": "Varieties of Ainu traditionally spoken on Hokkaido, Japan’s northernmost main island.",
+    "Sakhalin Ainu": "Variety of Ainu traditionally spoken on the island of Sakhalin, north of Hokkaido.",
+    "Kuril Ainu": "Variety of Ainu once spoken in the Kuril Islands between Hokkaido and Kamchatka.",
+  });
+
+  // The window, reload and mobile Back history distinguish names even when they
+  // share an article. Only the real glossary key is used for discovery and editing.
+  function languageGlossView(view) {
+    if (typeof view !== "string" || !view.startsWith("lang:")) return null;
+    const name = view.slice(5), entry = LANGUAGE_GLOSSES.get(name);
+    return entry?.detail ? { name, ...entry } : null;
+  }
+
   function cardLanguageTreeHTML(c) {
     const subject = (c.answerText || "").trim();
     const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
     if (!tree || isCommunityCard(c.id)) return "";
     const focus = (tree.focus || subject.replace(/ language$/, "")).toLowerCase();
-    const name = (s) => s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
+    function name(s) {
+      const term = LANGUAGE_GLOSSES.get(s);
+      const text = s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
+      if (!term || !(term.key in window.GLOSSARY)) return text;
+      const context = term.detail ? ' data-lang-term="' + esc(s) + '"' : "";
+      return '<span class="ttip" data-k="' + esc(term.key) + '"' + context + '>' + text + "</span>";
+    }
+    function heading(label) {
+      if (label === "Romance descendants of Vulgar Latin") return name("Romance") + " descendants of " + name("Vulgar Latin");
+      if (label === "Earliest written Greek") return "Earliest written " + name("Greek");
+      if (label === "Other Indo-Aryan languages") return "Other " + name("Indo-Aryan languages");
+      if (label === "Other Iranian languages") return "Other " + name("Iranian") + " languages";
+      if (label === "Other Austroasiatic languages") return "Other " + name("Austroasiatic") + " languages";
+      return name(label);
+    }
     function branch(children) {
       if (!children) return "";
       if (typeof children === "string") return '<span class="lang-examples">' + esc(children) + "</span>";
       if (Array.isArray(children)) return '<span class="lang-examples">' + children.map(name).join(" · ") + "</span>";
       return "<ul>" + Object.entries(children).map(([label, group]) =>
-        "<li>" + name(label) + branch(group) + "</li>").join("") + "</ul>";
+        "<li>" + heading(label) + branch(group) + "</li>").join("") + "</ul>";
     }
     return '<section class="card-langtree" aria-label="Language tree"><span class="label">Language tree</span>' +
-      '<div class="lang-root">' + name(tree.root) + "</div>" + branch(tree.branches) + "</section>";
+      '<div class="lang-root">' + tree.root.split(" › ").map(name).join(" › ") + "</div>" + branch(tree.branches) + "</section>";
   }
 
   /* THE EXAMPLE SECTION (2026-11-20, on request). An optional HEAVY field (CARD_EXTRA_FIELDS) for a card whose
