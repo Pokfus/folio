@@ -12196,12 +12196,10 @@ body[data-theme="spark"] .page :is(.collection-add,.node-add).added{color:var(--
 body[data-theme="spark"] .page .collection-add:hover{filter:brightness(1.13);}
 body[data-theme="spark"] .page .collection-add:active{transform:translateY(2px); box-shadow:none;}
 body[data-theme="spark"] .page .collection .chev{background:var(--paper); color:var(--ink-soft); border-radius:11px;}
-/* Home uses the collection hue for progress. Collections uses it for the added banner. */
-body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
+/* Home uses the collection hue for progress. */
+body[data-theme="spark"] .review-group .active-deck{
   --band:var(--coll-bg,#1557C4);
   --light:color-mix(in srgb,var(--band),#2588FA);
-}
-body[data-theme="spark"] .review-group .active-deck{
   --studied:color-mix(in srgb,var(--light) 43%,var(--card));
   --learned:color-mix(in srgb,var(--light) 80%,var(--card));
 }
@@ -12210,7 +12208,7 @@ body[data-theme="spark"].night .review-group .active-deck{
   --learned:color-mix(in srgb,var(--light) 52%,var(--card));
 }
 @supports (color:oklch(from red l c calc(h - 29 * cos(h * 1deg)))){
-  body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
+  body[data-theme="spark"] .review-group .active-deck{
     /* Nudge earthy tones towards orange and green tones towards teal. */
     --band:oklch(from var(--coll-bg,#1557C4) .50 .20 calc(h - 29 * cos(h * 1deg)));
     --light:oklch(from var(--coll-bg,#1557C4) .71 .21 calc(h - 14 * cos(h * 1deg)));
@@ -12569,22 +12567,23 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
   display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,302px),1fr)); gap:16px;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list > .collection{
+  display:flex; flex-direction:column;
   border:2px solid var(--rule); border-radius:18px; box-shadow:var(--shadow-md);
   background:var(--card);
 }
 /* Keep the title, add button and chevron together on the first row.
-   The progress meter shares the second row with Try ten when available. */
+   The progress meter shares the second row with Preview when available. */
 body[data-theme="spark"] .page .collection-group-fold:not(.community-group) .collection.open{grid-column:1/-1;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{
-  --badge:color-mix(in srgb,var(--band) 35%,var(--light));
-  display:grid; grid-template-columns:52px minmax(0,1fr) 36px 36px;
+  flex:1 auto; display:grid; grid-template-columns:52px minmax(0,1fr) 36px 36px;
   align-items:center; gap:5px 8px; padding:8px 10px 10px 0;
+  background:linear-gradient(to left,#080E2000,#080E208F 42%,#080E20DE),
+    var(--collection-scene,none) center/cover no-repeat #18233E;
 }
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:focus-visible{outline-color:white;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic{
   grid-area:1/1/3/2; align-self:stretch; margin-block:-8px -10px; width:auto; height:auto; border-radius:0;
-  background:radial-gradient(circle at 20% 5%,#ffffff24 0 22%, transparent 22.5%),
-    radial-gradient(circle at 94% 95%,#ffffff20 0 31%, transparent 31.5%),linear-gradient(155deg,#ffffff12,#00004032),var(--badge);
-  color:white;
+  background:none; color:white;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic svg{width:30px; height:30px; stroke-width:1.8;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > :is(.collection-main,.collection-actions){display:contents;}
@@ -12604,21 +12603,16 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp{display:flex; grid-area:2/2/3/-1;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-try) .xp{grid-column-end:3;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .xp-head{flex-wrap:wrap; gap:0 4px;}
-/* The progress line starts under the count, clear of the coloured icon strip. */
+/* Keep the progress line under the count and above the scenery. */
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > .collection-deco{display:none;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp-track{
-  display:block; height:5px; background:var(--study-track,var(--rule)); border:none; margin-top:5px;
+  display:block; height:5px; background:#FFFFFF40; border:none; margin-top:5px;
 }
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{background:var(--badge);}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{background:white;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not([data-pct="0.00"]) .xp-fill{min-width:3px;}
 body[data-theme="spark"] .page .collection-row .collection-title{overflow-wrap:anywhere; line-height:1.25;}
-body[data-theme="spark"] .collection-row:has(.xp.prog-done){--band:#A95700; --light:#FFBD14;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added){
-  background:linear-gradient(110deg,var(--band) 28%,var(--light)); --badge:white; --study-track:#10235266;
-}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .coll-ic{background:none;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) :is(.collection-title,.collection-span,.xp-lvl,.xp-count,.coll-reach.is-done){
-  color:white; font-weight:700;
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row :is(.collection-title,.collection-span,.xp-lvl,.xp-count,.coll-reach.is-done){
+  color:white; font-weight:700; text-shadow:0 1px 3px #080E20A6;
 }
 @media(max-width:640px){
   body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list{gap:12px;}
