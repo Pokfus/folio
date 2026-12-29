@@ -146,10 +146,14 @@ function serve() {
     const lay = await p3.evaluate(() => { const c = document.querySelector("#hfGame").getBoundingClientRect(), b = document.querySelector("#hfBoard").getBoundingClientRect(); return { docW: document.documentElement.scrollWidth, winW: innerWidth, inside: c.left >= b.left - 1 && c.right <= b.right + 1 && c.bottom <= b.bottom + 1 }; });
     check("[phone] the card inside the board, no horizontal scroll", lay.inside && lay.docW <= lay.winW, JSON.stringify(lay));
     await shot(p3, "howfar-phone-round");
+    async function stackedFeedback(result) {
+      const [actual, guess, outcome] = (await p3.innerText("#hfFb")).split("\n", 3);
+      return actual.startsWith("It is ") && guess?.startsWith("You guessed ") && outcome === result;
+    }
     const distance = await api(p3, "a.rounds()[0].km");
     const edge = await guess(p3, distance * 1.1002);
     check("[phone] a narrow loss does not print a winning margin", /just over 10% high/.test(edge.fb) && edge.fb.includes(loss), edge.fb);
-    check("[phone] the loss starts on a new line", (await p3.innerText("#hfFb")).includes("\n" + loss));
+    check("[phone] the distance, guess and loss each have their own line", await stackedFeedback(loss));
     check("[phone] Next round fills the width of the feedback", await p3.evaluate(() =>
       document.querySelector("#hfNext").offsetWidth === document.querySelector("#hfFb").offsetWidth));
     await shot(p3, "howfar-phone-loss");
@@ -163,6 +167,7 @@ function serve() {
     await p3.click("#hfNext");
     const inclusive = await guess(p3, await api(p3, "a.rounds()[2].km * 1.1"));
     check("[judge] exactly 10% high wins", /round won/.test(inclusive.fb), inclusive.fb);
+    check("[phone] the distance, guess and win each have their own line", await stackedFeedback("Within 10% — round won!"));
     await c3.close();
 
     check("[page] no page errors", errors.length === 0, errors.slice(0, 3).join(" | "));
