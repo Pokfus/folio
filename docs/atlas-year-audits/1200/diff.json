@@ -1,5 +1,5 @@
 {
- "status": "All 18 recommendations approved and installed on work. Integrated release 1.2379.",
+ "status": "All 18 recommendations approved and installed on work. Integrated release 1.2382.",
  "baseline": "c9ff708301700e4d3d24aba0676f082703d48498",
  "history": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
  "protected_sha256": "579ea841581f4f1e1ae1f685d27634daa89ba10db1bf7fa809d56323904e959b",
@@ -624,7 +624,16 @@
    "targeted_retry": 162197344443,
    "new_after_retry": 0
   },
-  "integrated_main_run": 52431529806
+  "second_main_run": 52431529806,
+  "second_head": {
+   "sha": "c0a59686572f8da71d741832121ca3a9cc0bc20b",
+   "cancelled_push": 52436971453,
+   "pr_run": 52436981169,
+   "common": 196,
+   "new": 0,
+   "cleared": 5
+  },
+  "integrated_main_run": 52442100297
  },
  "first_integration": {
   "main": "d8e7260803a8a3b1e79a630072de90186efc549c",
@@ -639,7 +648,7 @@
   "diagnostic_range_difference_frames": 20,
   "hubs_exact": 20
  },
- "integrated": {
+ "second_integration": {
   "main": "215b6f6f66571727afa3cc7fe405308a93498a48",
   "version": "1.2379",
   "released": "2026-12-29T02:18Z",
@@ -649,5 +658,20 @@
   "existing_pr": 1267,
   "history_unchanged": true,
   "atlas_data_unchanged": true
+ },
+ "integrated": {
+  "main": "22d709a91331a7f60721aff459a29e5390375255",
+  "version": "1.2382",
+  "released": "2026-12-29T03:58Z",
+  "cards": 14182,
+  "glossary_terms": 17102,
+  "stale_reviews": 60,
+  "existing_pr": 1267,
+  "history_unchanged": true,
+  "glossary_places": {
+   "bytes": 213721,
+   "windows": 2899,
+   "digest": "368aeae8cab55f16"
+  }
  }
 }
