@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2417 · ongoing.** 17,476 terms, 465 complete, 586 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2418 · ongoing.** 17,476 terms, 468 complete, 583 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Biology cards `bio-301`–`bio-400` add 88 terms to the screening queue and update 12 shared entries. Each answer has one match. Removing the alias “fossil record” from *Fossil* gives both `pal-017` and `bio-342` the dedicated *Fossil record* entry. The eye and evolutionary senses of adaptation remain separate. The 60 outstanding reviews are outside this batch.
 
@@ -42,7 +42,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Cilium (`Cilium`) in object-006, followed by Cippus of Horus and Clay. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Clipeus virtutis (`Clipeus_virtutis`) in object-006, followed by Codex and Coenzyme. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -857,3 +857,22 @@ Both reader sweeps opened 1,245 entries with 613 headings and 8,395 markers each
 The 1.2417 sweep matched 1,245 reviewed entries, 613 heading dates and 8,404 footnote markers at each width. All ten headings with a shared era on a century range now sort from the same first year as the book rule. Confirmed 665 open references across the 162 additional approvals. The seven latest restorations changed only the intended six cards. No new animal assignments. The Biology merge left the dormant portrait pool stale. Reran its builder, inspected the six added portraits and verified the 513-card index. The old Home tile assertion still fails (25/26), also seen in 52445011713.
 
 Glossary page 53/53, images 50/50, sources 77/77, book glossary 18/18 and places 154/154. Style, documentation, questions, card standards, splits, migration, Wikipedia and plans passed. Date citations 9/10, with 1,792 uncited rows here against 1,799 on unchanged main `8bc7e8759`. Biology added the same 60 rows on each branch. The six revised cards add none. Units 50/52 with Zakros and seven unrecognised brackets. The register has 712 open reassessments, including 126 blocked. Cilium is next in object-006. Reopen the Charioteer only with the missing full texts, and keep both cave survey holds.
+
+## Continuation after #1260
+
+**29 December 2026 · 1.2418.** [PR #1260](https://github.com/Pokfus/folio/pull/1260) merged at `0fdc7bbc3` with the same tree as `4813c01c5`. Verified the 465/586/194 baseline before editing. The open Atlas work in #961 and the Home proposals in #1268 were separate.
+
+* **Cilium.** Recovered Satir and Christensen in full. Compared primary and motile cilia with the airway study and corrected bio-129, including the two single central microtubules. A cell structure has no heading date.
+* **Cippus of Horus.** Dated early forms to the 18th Dynasty, about 1550–1295 BCE, and noted continued use in Roman Egypt. Compared Harvard, Ritner and Draycott with the two Met measurements on eg-701. The photograph shows a third object, 29.2.15, about 300 BCE. Separated the photograph’s CC0 release from the slab’s public domain status.
+* **Clay.** Distinguished the material and the sediment size. The eight samples in Kagonbé and colleagues give 17.8–38.3% below 2 micrometres. Neither the samples nor the illustrated deposit date the material.
+
+Tested both widths and both themes, including keyboard search, heading dates, scrolling, footnotes and return jumps, links, enlarged photographs and credits. No Atlas changes. Inspected the three rows before regeneration and independently compared the register, review histories and assignments with merged main. Zero drift. 468 complete, 583 in research, 194 blocked, 16,231 screened only. 188 approvals restored and 709 reassessments open, including 126 blocked. Object-006 has 21 complete and 18 in research. Continue with Clipeus virtutis.
+
+**CI comparison.** Checked the jobs and available failure logs across the following runs. Counts refer to failing browser suites. Cancellation leaves coverage unknown.
+
+* 52044681882 had 22. In 52053842958 there were 15 with shard 5 cancelled. Both 52128160813 and 52156149954 had 20. The 22 in 52173060601 included Gona and the Atlas fallback. In 52193696362 the frame failed and the phone and shards were cancelled.
+* 52422067451 had 24. In 52445011713 there were 25, including the glossary page and fallbacks. In 52504358188 date citations failed and the other jobs were cancelled. 52507441880 was cancelled.
+* [52509183182](https://github.com/Pokfus/folio/actions/runs/52509183182) passed the frame, glossary page and fallbacks. Date citations failed at 1,792 against 1,553. Phone failed on the war controls and tint. The seven shards had 25 failing suites, 23 shared with 52445011713.
+* Reproduced both newly observed failures on unchanged `8bc7e8759` and the merged tree before editing. The Alps centre pixel was 95/90/83 with relief and 94/91/78 without (4/5). WebGL2 Manitoulin returned 68/87/72/255 (52/53). Canvas passed that probe at 112/114/118/255. No rendering or test changes.
+
+Keep Fa-Hien Lena and Yuchanyan Cave blocked for independent survey evidence. Leave Charioteer of Delphi in research for direct access to both full studies, Adornato (2008) and Mille and colleagues (2023). Finish the reassessments before African wild ass and American bison.

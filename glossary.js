@@ -26133,7 +26133,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hardy–Weinberg_principle": "1908",
 "Hardy–Weinberg_equation": "1908",
 "Population_genetics": "1920s and 1930s",
-"Kin_selection": "1964 term"
+"Kin_selection": "1964 term",
+"Cippus_of_Horus": "Early forms c. 1550–1295 BCE · still used in Roman Egypt"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
