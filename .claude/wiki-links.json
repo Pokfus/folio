@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T02:12Z",
+ "generated": "2026-12-29T03:09Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10799,
-  "redirect-broader": 957,
-  "redirect-variant": 561,
-  "section-redirect": 219,
-  "none": 1293,
+  "ok": 10844,
+  "redirect-broader": 980,
+  "redirect-variant": 564,
+  "section-redirect": 220,
+  "none": 1321,
   "disambig-resolved": 111,
   "disambiguation": 115,
   "list-page": 5,
@@ -109688,6 +109688,924 @@
    "status": "section-redirect",
    "from": "Standard candle",
    "target": "Cosmic distance ladder#Standard candles"
+  },
+  "ko-651": {
+   "answer": "Righteous Army movement",
+   "title": "Righteous armies",
+   "url": "https://en.wikipedia.org/wiki/Righteous_armies",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-652": {
+   "answer": "Ahn Jung-geun",
+   "title": "An Jung-geun",
+   "url": "https://en.wikipedia.org/wiki/An_Jung-geun",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ahn Jung-geun"
+  },
+  "ko-653": {
+   "answer": "assassination of Itō Hirobumi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Assassination of Itō Hirobumi",
+   "target": "An Jung-geun#Assassination of Itō Hirobumi"
+  },
+  "ko-654": {
+   "answer": "Japan–Korea Treaty of 1910",
+   "title": "Japan–Korea Treaty of 1910",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1910",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-655": {
+   "answer": "legality of the annexation of Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan–Korea Treaty of 1910",
+    "Korea under Japanese rule",
+    "History of Korea",
+    "North Korean involvement in the Russo-Ukrainian war (2022–present)",
+    "Japan–Korea Treaty of 1905"
+   ]
+  },
+  "ko-656": {
+   "answer": "Korea under Japanese rule",
+   "title": "Korea under Japanese rule",
+   "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-657": {
+   "answer": "Government-General of Korea",
+   "title": "Governor-General of Chōsen",
+   "url": "https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Government-General of Korea"
+  },
+  "ko-658": {
+   "answer": "military rule in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean independence movement",
+    "United States Army Military Government in Korea",
+    "Provisional Government of the Republic of Korea",
+    "National Liberation Day of Korea"
+   ]
+  },
+  "ko-659": {
+   "answer": "Land Survey Project",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean Demilitarized Zone",
+    "North Korea",
+    "Korail",
+    "Korean Americans",
+    "Agriculture in South Korea"
+   ]
+  },
+  "ko-660": {
+   "answer": "tenant farming in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of South Korea",
+    "Oriental Development Company",
+    "Yang Se-bong",
+    "Kim Dae-jung",
+    "Agriculture in South Korea"
+   ]
+  },
+  "ko-676": {
+   "answer": "National Mobilization Law",
+   "title": "State General Mobilization Law",
+   "url": "https://en.wikipedia.org/wiki/State_General_Mobilization_Law",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "National Mobilization Law"
+  },
+  "ko-677": {
+   "answer": "Korean forced labour",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korean defectors",
+    "Conscription in South Korea",
+    "Human rights in North Korea",
+    "Korea under Japanese rule",
+    "Forced Labour Convention"
+   ]
+  },
+  "ko-678": {
+   "answer": "Sōshi-kaimei",
+   "title": "Sōshi-kaimei",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Dshi-kaimei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-679": {
+   "answer": "Shinto shrine worship in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Shinto in Korea",
+    "Shinto shrine",
+    "State Shinto",
+    "Chōsen Shrine",
+    "Religion in South Korea"
+   ]
+  },
+  "ko-680": {
+   "answer": "conscription of Koreans into the Japanese military",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Conscription in South Korea",
+    "Korea under Japanese rule",
+    "Imjin War",
+    "First Sino-Japanese War",
+    "Koreans in Japan"
+   ]
+  },
+  "ko-681": {
+   "answer": "comfort women",
+   "title": "Comfort women",
+   "url": "https://en.wikipedia.org/wiki/Comfort_women",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-682": {
+   "answer": "Kim Hak-sun",
+   "title": "Kim Hak-sun",
+   "url": "https://en.wikipedia.org/wiki/Kim_Hak-sun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-683": {
+   "answer": "chinilpa",
+   "title": "Korean collaborators with the Empire of Japan",
+   "url": "https://en.wikipedia.org/wiki/Korean_collaborators_with_the_Empire_of_Japan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Chinilpa"
+  },
+  "ko-684": {
+   "answer": "colonial modernisation theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of modernisation theory",
+    "Modernization theory",
+    "Han (cultural)",
+    "Korean independence movement",
+    "Analysis of European colonialism and colonization"
+   ]
+  },
+  "ko-685": {
+   "answer": "colonial legacy in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean independence movement",
+    "Korean collaborators with the Empire of Japan",
+    "United States Army Military Government in Korea",
+    "Korean nationalism"
+   ]
+  },
+  "ko-601": {
+   "answer": "Namsadang nori",
+   "title": "Namsadang",
+   "url": "https://en.wikipedia.org/wiki/Namsadang",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Namsadang Nori"
+  },
+  "ko-602": {
+   "answer": "pansori",
+   "title": "Pansori",
+   "url": "https://en.wikipedia.org/wiki/Pansori",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-603": {
+   "answer": "talchum",
+   "title": "Talchum",
+   "url": "https://en.wikipedia.org/wiki/Talchum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-604": {
+   "answer": "pungsokhwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Danwon pungsokdo cheop",
+    "Chunhwa",
+    "Hyewon pungsokdo",
+    "Kim Tŭksin"
+   ]
+  },
+  "ko-605": {
+   "answer": "Kim Hongdo",
+   "title": "Kim Hongdo",
+   "url": "https://en.wikipedia.org/wiki/Kim_Hongdo",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Kim Hong-do"
+  },
+  "ko-606": {
+   "answer": "Sin Yunbok",
+   "title": "Sin Yunbok",
+   "url": "https://en.wikipedia.org/wiki/Sin_Yunbok",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Sin Yun-bok"
+  },
+  "ko-607": {
+   "answer": "Tale of Hong Gildong",
+   "title": "Hong Gildong jeon",
+   "url": "https://en.wikipedia.org/wiki/Hong_Gildong_jeon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tale of Hong Gildong"
+  },
+  "ko-608": {
+   "answer": "Tale of Chunhyang",
+   "title": "Chunhyangjeon",
+   "url": "https://en.wikipedia.org/wiki/Chunhyangjeon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-609": {
+   "answer": "Hanjungnok",
+   "title": "Memoirs of Lady Hyegyŏng",
+   "url": "https://en.wikipedia.org/wiki/Memoirs_of_Lady_Hyegy%C5%8Fng",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hanjungnok"
+  },
+  "ko-610": {
+   "answer": "Yangbanjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yoo Hyeonjong",
+    "Nam Jeong-im",
+    "Kim Seung-ho",
+    "List of South Korean films of 1966",
+    "Shin Seong-il"
+   ]
+  },
+  "ko-626": {
+   "answer": "Gapsin Coup",
+   "title": "Kapsin Coup",
+   "url": "https://en.wikipedia.org/wiki/Kapsin_Coup",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gapsin Coup"
+  },
+  "ko-627": {
+   "answer": "Kim Ok-gyun",
+   "title": "Kim Okkyun",
+   "url": "https://en.wikipedia.org/wiki/Kim_Okkyun",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Kim Ok-gyun"
+  },
+  "ko-628": {
+   "answer": "Convention of Tientsin",
+   "title": "Convention of Tientsin",
+   "url": "https://en.wikipedia.org/wiki/Convention_of_Tientsin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-629": {
+   "answer": "Donghak Peasant Revolution",
+   "title": "Tonghak Peasant Revolution",
+   "url": "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Donghak Peasant Revolution"
+  },
+  "ko-630": {
+   "answer": "First Sino-Japanese War",
+   "title": "First Sino-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/First_Sino-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-631": {
+   "answer": "Gabo Reforms",
+   "title": "Kabo Reform",
+   "url": "https://en.wikipedia.org/wiki/Kabo_Reform",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gabo Reforms"
+  },
+  "ko-632": {
+   "answer": "Eulmi Incident",
+   "title": "Assassination of Empress Myeongseong",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Empress_Myeongseong",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Eulmi Incident"
+  },
+  "ko-633": {
+   "answer": "Agwan Pacheon",
+   "title": "Gojong's internal exile to the Russian legation",
+   "url": "https://en.wikipedia.org/wiki/Gojong's_internal_exile_to_the_Russian_legation",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-634": {
+   "answer": "Korean Empire",
+   "title": "Korean Empire",
+   "url": "https://en.wikipedia.org/wiki/Korean_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-635": {
+   "answer": "Gojong of Korea",
+   "title": "Gojong of Korea",
+   "url": "https://en.wikipedia.org/wiki/Gojong_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-661": {
+   "answer": "Oriental Development Company",
+   "title": "Oriental Development Company",
+   "url": "https://en.wikipedia.org/wiki/Oriental_Development_Company",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-662": {
+   "answer": "Company Ordinance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean traditional funeral",
+    "LGBTQ rights in South Korea",
+    "Sōshi-kaimei",
+    "Democratic Party of Korea"
+   ]
+  },
+  "ko-663": {
+   "answer": "Rice Production Increase Plan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of North Korea",
+    "Five-Year Plans of South Korea",
+    "Potato production in North Korea",
+    "Rice production in South Korea",
+    "Korea under Japanese rule"
+   ]
+  },
+  "ko-664": {
+   "answer": "Chōsen Nitrogen Fertiliser Company",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Iron fertilization",
+    "Tea culture in Japan",
+    "Green roof"
+   ]
+  },
+  "ko-665": {
+   "answer": "Gyeongbu Line",
+   "title": "Gyeongbu Line",
+   "url": "https://en.wikipedia.org/wiki/Gyeongbu_Line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-666": {
+   "answer": "Korean Education Ordinance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Education in South Korea",
+    "Flag of South Korea",
+    "Korea under Japanese rule",
+    "List of Korean flags",
+    "Cabinet of North Korea"
+   ]
+  },
+  "ko-667": {
+   "answer": "common schools in colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Flag of South Korea",
+    "Korean independence movement",
+    "Christianity in Korea",
+    "Education in South Korea"
+   ]
+  },
+  "ko-668": {
+   "answer": "police summary judgement in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Seongsu Bridge disaster",
+    "Gapjil",
+    "Liancourt Rocks dispute",
+    "Dolkun Isa",
+    "Silk–Miller police murders"
+   ]
+  },
+  "ko-669": {
+   "answer": "Dong-A Ilbo",
+   "title": "The Dong-A Ilbo",
+   "url": "https://en.wikipedia.org/wiki/The_Dong-A_Ilbo",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Dong-A Ilbo"
+  },
+  "ko-670": {
+   "answer": "cultural rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korea Heritage Service",
+    "Goryeo under Mongol rule",
+    "100 Cultural Symbols of Korea",
+    "Korea"
+   ]
+  },
+  "ko-671": {
+   "answer": "Gyeongseong Spinning and Weaving Company",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Culture of South Korea"
+   ]
+  },
+  "ko-672": {
+   "answer": "Wonsan general strike",
+   "title": "Wonsan general strike",
+   "url": "https://en.wikipedia.org/wiki/Wonsan_general_strike",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-673": {
+   "answer": "emigration from colonial Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean diaspora",
+    "Korea under Japanese rule",
+    "Korean independence movement",
+    "Demographics of South Korea",
+    "South Korea"
+   ]
+  },
+  "ko-674": {
+   "answer": "Zainichi Koreans",
+   "title": "Koreans in Japan",
+   "url": "https://en.wikipedia.org/wiki/Koreans_in_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Zainichi Koreans"
+  },
+  "ko-675": {
+   "answer": "Gando",
+   "title": "Jiandao",
+   "url": "https://en.wikipedia.org/wiki/Jiandao",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-611": {
+   "answer": "samjeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "19th-century peasant rebellions in Korea",
+    "Korean sword",
+    "Inje University station",
+    "Banghwa station",
+    "National Route 14 (South Korea)"
+   ]
+  },
+  "ko-612": {
+   "answer": "minran",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-613": {
+   "answer": "Hong Gyeongnae rebellion",
+   "title": "Hong Kyŏngnae's Rebellion",
+   "url": "https://en.wikipedia.org/wiki/Hong_Ky%C5%8Fngnae's_Rebellion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-614": {
+   "answer": "Imsul uprisings",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "19th-century peasant rebellions in Korea"
+   ]
+  },
+  "ko-615": {
+   "answer": "Donghak",
+   "title": "Tonghak",
+   "url": "https://en.wikipedia.org/wiki/Tonghak",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Donghak"
+  },
+  "ko-616": {
+   "answer": "Choe Je-u",
+   "title": "Ch'oe Cheu",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Cheu",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Choe Je-u"
+  },
+  "ko-617": {
+   "answer": "Heungseon Daewongun",
+   "title": "Heungseon Daewongun",
+   "url": "https://en.wikipedia.org/wiki/Heungseon_Daewongun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-618": {
+   "answer": "suppression of the seowon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Religion in South Korea",
+    "2025 South Korea wildfires",
+    "Gwageo",
+    "Yeonsangun of Joseon",
+    "History of Joseon"
+   ]
+  },
+  "ko-619": {
+   "answer": "Byeongin persecution",
+   "title": "Catholic Persecution of 1866",
+   "url": "https://en.wikipedia.org/wiki/Catholic_Persecution_of_1866",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-620": {
+   "answer": "French and American expeditions to Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "French expedition to Korea",
+    "United States expedition to Korea",
+    "France–South Korea relations",
+    "South Korea",
+    "Korean independence movement"
+   ]
+  },
+  "ko-621": {
+   "answer": "cheokhwabi",
+   "title": "Anti-appeasement steles",
+   "url": "https://en.wikipedia.org/wiki/Anti-appeasement_steles",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-622": {
+   "answer": "Queen Min",
+   "title": "Empress Myeongseong",
+   "url": "https://en.wikipedia.org/wiki/Empress_Myeongseong",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Queen Min"
+  },
+  "ko-623": {
+   "answer": "Treaty of Ganghwa",
+   "title": "Japan–Korea Treaty of 1876",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Treaty of Ganghwa"
+  },
+  "ko-624": {
+   "answer": "Korea–United States Treaty of 1882",
+   "title": "Joseon–United States Treaty of 1882",
+   "url": "https://en.wikipedia.org/wiki/Joseon%E2%80%93United_States_Treaty_of_1882",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Korea–United States Treaty of 1882"
+  },
+  "ko-625": {
+   "answer": "Imo Incident",
+   "title": "Imo Incident",
+   "url": "https://en.wikipedia.org/wiki/Imo_Incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-636": {
+   "answer": "Gwangmu Reforms",
+   "title": "Kwangmu Reform",
+   "url": "https://en.wikipedia.org/wiki/Kwangmu_Reform",
+   "via": "variant",
+   "status": "redirect-broader",
+   "from": "Gwangmu Reform"
+  },
+  "ko-637": {
+   "answer": "Gyeongin Line",
+   "title": "Gyeongin Line",
+   "url": "https://en.wikipedia.org/wiki/Gyeongin_Line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-638": {
+   "answer": "Independence Club",
+   "title": "Independence Club",
+   "url": "https://en.wikipedia.org/wiki/Independence_Club",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-639": {
+   "answer": "Seo Jaepil",
+   "title": "Philip Jaisohn",
+   "url": "https://en.wikipedia.org/wiki/Philip_Jaisohn",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-640": {
+   "answer": "Dongnip sinmun",
+   "title": "Tongnip sinmun",
+   "url": "https://en.wikipedia.org/wiki/Tongnip_sinmun",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-641": {
+   "answer": "Nishi–Rosen Agreement",
+   "title": "Nishi–Rosen Agreement",
+   "url": "https://en.wikipedia.org/wiki/Nishi%E2%80%93Rosen_Agreement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-642": {
+   "answer": "Russo-Japanese War",
+   "title": "Russo-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-643": {
+   "answer": "Japan–Korea Protocol of 1904",
+   "title": "Japan–Korea Treaty of February 1904",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_February_1904",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Japan–Korea Protocol of 1904"
+  },
+  "ko-644": {
+   "answer": "Taft–Katsura memorandum",
+   "title": "Taft–Katsura agreement",
+   "url": "https://en.wikipedia.org/wiki/Taft%E2%80%93Katsura_agreement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-645": {
+   "answer": "Eulsa Treaty",
+   "title": "Japan–Korea Treaty of 1905",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1905",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Eulsa Treaty"
+  },
+  "ko-646": {
+   "answer": "Japanese protectorate over Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan–Korea Treaty of 1905",
+    "Korean Empire",
+    "Korea under Japanese rule",
+    "Japan–Korea Treaty of 1910",
+    "Korean independence movement"
+   ]
+  },
+  "ko-647": {
+   "answer": "Itō Hirobumi",
+   "title": "Itō Hirobumi",
+   "url": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-648": {
+   "answer": "Hague Secret Emissary Affair",
+   "title": "Hague Secret Emissary Affair",
+   "url": "https://en.wikipedia.org/wiki/Hague_Secret_Emissary_Affair",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-649": {
+   "answer": "Abdication of Gojong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gojong of Korea",
+    "Sunjong of Korea",
+    "Korean Empire",
+    "Korea under Japanese rule",
+    "House of Yi"
+   ]
+  },
+  "ko-650": {
+   "answer": "Disbandment of the Korean army",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean People's Army",
+    "Korean People's Army Ground Force",
+    "Korean Liberation Army",
+    "United States Army Military Government in Korea",
+    "Korean independence movement"
+   ]
+  },
+  "ko-686": {
+   "answer": "Korean independence movement",
+   "title": "Korean independence movement",
+   "url": "https://en.wikipedia.org/wiki/Korean_independence_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-687": {
+   "answer": "March First Movement",
+   "title": "March First Movement",
+   "url": "https://en.wikipedia.org/wiki/March_First_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-688": {
+   "answer": "Korean Declaration of Independence",
+   "title": "Korean Declaration of Independence",
+   "url": "https://en.wikipedia.org/wiki/Korean_Declaration_of_Independence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-689": {
+   "answer": "Jeamni massacre",
+   "title": "Jeam-ri massacre",
+   "url": "https://en.wikipedia.org/wiki/Jeam-ri_massacre",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jeamni massacre"
+  },
+  "ko-690": {
+   "answer": "Provisional Government of the Republic of Korea",
+   "title": "Provisional Government of the Republic of Korea",
+   "url": "https://en.wikipedia.org/wiki/Provisional_Government_of_the_Republic_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-691": {
+   "answer": "Syngman Rhee",
+   "title": "Syngman Rhee",
+   "url": "https://en.wikipedia.org/wiki/Syngman_Rhee",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-692": {
+   "answer": "Kim Ku",
+   "title": "Kim Ku",
+   "url": "https://en.wikipedia.org/wiki/Kim_Ku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-693": {
+   "answer": "Battle of Bongo-dong",
+   "title": "Battle of Fengwudong",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Fengwudong",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-694": {
+   "answer": "Battle of Cheongsanri",
+   "title": "Battle of Qingshanli",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Qingshanli",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Battle of Cheongsanri"
+  },
+  "ko-695": {
+   "answer": "Korean Liberation Army",
+   "title": "Korean Liberation Army",
+   "url": "https://en.wikipedia.org/wiki/Korean_Liberation_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-696": {
+   "answer": "Communist Party of Korea",
+   "title": "Communist Party of Korea",
+   "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-697": {
+   "answer": "Battle of Pochonbo",
+   "title": "Battle of Pochonbo",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pochonbo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-698": {
+   "answer": "Northeast Anti-Japanese United Army",
+   "title": "Northeast Anti-Japanese United Army",
+   "url": "https://en.wikipedia.org/wiki/Northeast_Anti-Japanese_United_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-699": {
+   "answer": "June Tenth Movement",
+   "title": "June Tenth Movement",
+   "url": "https://en.wikipedia.org/wiki/June_Tenth_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-700": {
+   "answer": "Gwangju Student Independence Movement",
+   "title": "Gwangju Student Independence Movement",
+   "url": "https://en.wikipedia.org/wiki/Gwangju_Student_Independence_Movement",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

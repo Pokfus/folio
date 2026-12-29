@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10799 | the title is the article |
-| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10844 | the title is the article |
+| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 957 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 980 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 219 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 220 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 115 | only a disambiguation page; no link could be chosen |
-| `none` | 1293 | nothing matched; no link |
+| `none` | 1321 | nothing matched; no link |
 
-**12448 of 14082 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12519 of 14182 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (957)
+## Redirected to a differently named article — check each (980)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -573,6 +573,29 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-573` **Bak Jega** → [Pak Chega](https://en.wikipedia.org/wiki/Pak_Chega) (from `Bak Jega`)
 - `ko-574` **Hong Daeyong** → [Hong Taeyong](https://en.wikipedia.org/wiki/Hong_Taeyong) (from `Hong Dae-yong`)
 - `ko-584` **Sinyu Persecution** → [Catholic Persecution of 1801](https://en.wikipedia.org/wiki/Catholic_Persecution_of_1801) (from `Sinyu Persecution`)
+- `ko-601` **Namsadang nori** → [Namsadang](https://en.wikipedia.org/wiki/Namsadang) (from `Namsadang Nori`)
+- `ko-607` **Tale of Hong Gildong** → [Hong Gildong jeon](https://en.wikipedia.org/wiki/Hong_Gildong_jeon) (from `Tale of Hong Gildong`)
+- `ko-609` **Hanjungnok** → [Memoirs of Lady Hyegyŏng](https://en.wikipedia.org/wiki/Memoirs_of_Lady_Hyegy%C5%8Fng) (from `Hanjungnok`)
+- `ko-615` **Donghak** → [Tonghak](https://en.wikipedia.org/wiki/Tonghak) (from `Donghak`)
+- `ko-616` **Choe Je-u** → [Ch'oe Cheu](https://en.wikipedia.org/wiki/Ch'oe_Cheu) (from `Choe Je-u`)
+- `ko-622` **Queen Min** → [Empress Myeongseong](https://en.wikipedia.org/wiki/Empress_Myeongseong) (from `Queen Min`)
+- `ko-623` **Treaty of Ganghwa** → [Japan–Korea Treaty of 1876](https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876) (from `Treaty of Ganghwa`)
+- `ko-624` **Korea–United States Treaty of 1882** → [Joseon–United States Treaty of 1882](https://en.wikipedia.org/wiki/Joseon%E2%80%93United_States_Treaty_of_1882) (from `Korea–United States Treaty of 1882`)
+- `ko-626` **Gapsin Coup** → [Kapsin Coup](https://en.wikipedia.org/wiki/Kapsin_Coup) (from `Gapsin Coup`)
+- `ko-627` **Kim Ok-gyun** → [Kim Okkyun](https://en.wikipedia.org/wiki/Kim_Okkyun) (from `Kim Ok-gyun`)
+- `ko-629` **Donghak Peasant Revolution** → [Tonghak Peasant Revolution](https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution) (from `Donghak Peasant Revolution`)
+- `ko-631` **Gabo Reforms** → [Kabo Reform](https://en.wikipedia.org/wiki/Kabo_Reform) (from `Gabo Reforms`)
+- `ko-632` **Eulmi Incident** → [Assassination of Empress Myeongseong](https://en.wikipedia.org/wiki/Assassination_of_Empress_Myeongseong) (from `Eulmi Incident`)
+- `ko-636` **Gwangmu Reforms** → [Kwangmu Reform](https://en.wikipedia.org/wiki/Kwangmu_Reform) (from `Gwangmu Reform`)
+- `ko-643` **Japan–Korea Protocol of 1904** → [Japan–Korea Treaty of February 1904](https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_February_1904) (from `Japan–Korea Protocol of 1904`)
+- `ko-645` **Eulsa Treaty** → [Japan–Korea Treaty of 1905](https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1905) (from `Eulsa Treaty`)
+- `ko-652` **Ahn Jung-geun** → [An Jung-geun](https://en.wikipedia.org/wiki/An_Jung-geun) (from `Ahn Jung-geun`)
+- `ko-657` **Government-General of Korea** → [Governor-General of Chōsen](https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen) (from `Government-General of Korea`)
+- `ko-674` **Zainichi Koreans** → [Koreans in Japan](https://en.wikipedia.org/wiki/Koreans_in_Japan) (from `Zainichi Koreans`)
+- `ko-676` **National Mobilization Law** → [State General Mobilization Law](https://en.wikipedia.org/wiki/State_General_Mobilization_Law) (from `National Mobilization Law`)
+- `ko-683` **chinilpa** → [Korean collaborators with the Empire of Japan](https://en.wikipedia.org/wiki/Korean_collaborators_with_the_Empire_of_Japan) (from `Chinilpa`)
+- `ko-689` **Jeamni massacre** → [Jeam-ri massacre](https://en.wikipedia.org/wiki/Jeam-ri_massacre) (from `Jeamni massacre`)
+- `ko-694` **Battle of Cheongsanri** → [Battle of Qingshanli](https://en.wikipedia.org/wiki/Battle_of_Qingshanli) (from `Battle of Cheongsanri`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1263,7 +1286,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (219)
+## Section redirects — no dedicated page (220)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1382,6 +1405,7 @@ Wikipedia treats these as part of another article. No link.
 - `ko-460` **Four Books** — `Four Books` only redirects into `Four Books and Five Classics#Four Books`
 - `ko-468` **jokbo** — `Jokbo` only redirects into `Genealogy book#Korea`
 - `ko-477` **Heumgyeonggak** — `Heumgyeonggak` only redirects into `List of landmarks in Gyeongbokgung#Ch'imjŏn`
+- `ko-653` **assassination of Itō Hirobumi** — `Assassination of Itō Hirobumi` only redirects into `An Jung-geun#Assassination of Itō Hirobumi`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1487,7 +1511,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1293)
+## No article found (1321)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2484,6 +2508,34 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-597` **surname adoption in Joseon** — search suggests `Korean clans`, `History of Korea`, `Korea under Japanese rule`, `Empress Myeongseong`, `Korean name`
 - `ko-598` **gongmyeongcheop** — search suggests `Yangban`, `Shin Shin-ae`
 - `ko-599` **population growth in later Joseon** — search suggests `Joseon`, `Korea under Japanese rule`, `Slavery in Korea`, `Christianity in Korea`, `Demographics of South Korea`
+- `ko-604` **pungsokhwa** — search suggests `Danwon pungsokdo cheop`, `Chunhwa`, `Hyewon pungsokdo`, `Kim Tŭksin`
+- `ko-610` **Yangbanjeon** — search suggests `Yoo Hyeonjong`, `Nam Jeong-im`, `Kim Seung-ho`, `List of South Korean films of 1966`, `Shin Seong-il`
+- `ko-611` **samjeong** — search suggests `19th-century peasant rebellions in Korea`, `Korean sword`, `Inje University station`, `Banghwa station`, `National Route 14 (South Korea)`
+- `ko-612` **minran**
+- `ko-614` **Imsul uprisings** — search suggests `19th-century peasant rebellions in Korea`
+- `ko-618` **suppression of the seowon** — search suggests `Religion in South Korea`, `2025 South Korea wildfires`, `Gwageo`, `Yeonsangun of Joseon`, `History of Joseon`
+- `ko-620` **French and American expeditions to Korea** — search suggests `French expedition to Korea`, `United States expedition to Korea`, `France–South Korea relations`, `South Korea`, `Korean independence movement`
+- `ko-646` **Japanese protectorate over Korea** — search suggests `Japan–Korea Treaty of 1905`, `Korean Empire`, `Korea under Japanese rule`, `Japan–Korea Treaty of 1910`, `Korean independence movement`
+- `ko-649` **Abdication of Gojong** — search suggests `Gojong of Korea`, `Sunjong of Korea`, `Korean Empire`, `Korea under Japanese rule`, `House of Yi`
+- `ko-650` **Disbandment of the Korean army** — search suggests `Korean People's Army`, `Korean People's Army Ground Force`, `Korean Liberation Army`, `United States Army Military Government in Korea`, `Korean independence movement`
+- `ko-655` **legality of the annexation of Korea** — search suggests `Japan–Korea Treaty of 1910`, `Korea under Japanese rule`, `History of Korea`, `North Korean involvement in the Russo-Ukrainian war (2022–present)`, `Japan–Korea Treaty of 1905`
+- `ko-658` **military rule in colonial Korea** — search suggests `Korea under Japanese rule`, `Korean independence movement`, `United States Army Military Government in Korea`, `Provisional Government of the Republic of Korea`, `National Liberation Day of Korea`
+- `ko-659` **Land Survey Project** — search suggests `Korean Demilitarized Zone`, `North Korea`, `Korail`, `Korean Americans`, `Agriculture in South Korea`
+- `ko-660` **tenant farming in colonial Korea** — search suggests `Economy of South Korea`, `Oriental Development Company`, `Yang Se-bong`, `Kim Dae-jung`, `Agriculture in South Korea`
+- `ko-662` **Company Ordinance** — search suggests `Korea under Japanese rule`, `Korean traditional funeral`, `LGBTQ rights in South Korea`, `Sōshi-kaimei`, `Democratic Party of Korea`
+- `ko-663` **Rice Production Increase Plan** — search suggests `Economy of North Korea`, `Five-Year Plans of South Korea`, `Potato production in North Korea`, `Rice production in South Korea`, `Korea under Japanese rule`
+- `ko-664` **Chōsen Nitrogen Fertiliser Company** — search suggests `Iron fertilization`, `Tea culture in Japan`, `Green roof`
+- `ko-666` **Korean Education Ordinance** — search suggests `Education in South Korea`, `Flag of South Korea`, `Korea under Japanese rule`, `List of Korean flags`, `Cabinet of North Korea`
+- `ko-667` **common schools in colonial Korea** — search suggests `Korea under Japanese rule`, `Flag of South Korea`, `Korean independence movement`, `Christianity in Korea`, `Education in South Korea`
+- `ko-668` **police summary judgement in Korea** — search suggests `Seongsu Bridge disaster`, `Gapjil`, `Liancourt Rocks dispute`, `Dolkun Isa`, `Silk–Miller police murders`
+- `ko-670` **cultural rule** — search suggests `Korea under Japanese rule`, `Korea Heritage Service`, `Goryeo under Mongol rule`, `100 Cultural Symbols of Korea`, `Korea`
+- `ko-671` **Gyeongseong Spinning and Weaving Company** — search suggests `Culture of South Korea`
+- `ko-673` **emigration from colonial Korea** — search suggests `Korean diaspora`, `Korea under Japanese rule`, `Korean independence movement`, `Demographics of South Korea`, `South Korea`
+- `ko-677` **Korean forced labour** — search suggests `North Korean defectors`, `Conscription in South Korea`, `Human rights in North Korea`, `Korea under Japanese rule`, `Forced Labour Convention`
+- `ko-679` **Shinto shrine worship in Korea** — search suggests `Shinto in Korea`, `Shinto shrine`, `State Shinto`, `Chōsen Shrine`, `Religion in South Korea`
+- `ko-680` **conscription of Koreans into the Japanese military** — search suggests `Conscription in South Korea`, `Korea under Japanese rule`, `Imjin War`, `First Sino-Japanese War`, `Koreans in Japan`
+- `ko-684` **colonial modernisation theory** — search suggests `History of modernisation theory`, `Modernization theory`, `Han (cultural)`, `Korean independence movement`, `Analysis of European colonialism and colonization`
+- `ko-685` **colonial legacy in Korea** — search suggests `Korea under Japanese rule`, `Korean independence movement`, `Korean collaborators with the Empire of Japan`, `United States Army Military Government in Korea`, `Korean nationalism`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
