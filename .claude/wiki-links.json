@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T16:33Z",
+ "generated": "2026-12-29T02:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10617,
-  "redirect-broader": 958,
-  "redirect-variant": 558,
-  "section-redirect": 204,
-  "none": 1190,
-  "disambig-resolved": 110,
-  "disambiguation": 119,
+  "ok": 10730,
+  "redirect-broader": 952,
+  "redirect-variant": 560,
+  "section-redirect": 207,
+  "none": 1281,
+  "disambig-resolved": 111,
+  "disambiguation": 114,
   "list-page": 5,
   "undefined": 2,
-  "search-match": 11,
-  "no-article": 7,
+  "search-match": 10,
+  "no-article": 9,
   "exact": 1
  },
  "cards": {
@@ -106993,6 +106993,1875 @@
    "answer": "fukoku kyōhei",
    "title": "Fukoku kyōhei",
    "url": "https://en.wikipedia.org/wiki/Fukoku_ky%C5%8Dhei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-201": {
+   "answer": "genetics",
+   "title": "Genetics",
+   "url": "https://en.wikipedia.org/wiki/Genetics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-202": {
+   "answer": "Gregor Mendel",
+   "title": "Gregor Mendel",
+   "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-203": {
+   "answer": "Mendel’s pea experiments",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Experiments on Plant Hybridization",
+    "Gregor Mendel",
+    "Pea",
+    "Mendelian inheritance",
+    "Dihybrid cross"
+   ]
+  },
+  "bio-204": {
+   "answer": "law of segregation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Law of segregation",
+   "target": "Mendelian inheritance#Law of segregation"
+  },
+  "bio-205": {
+   "answer": "law of independent assortment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Law of independent assortment",
+   "target": "Mendelian inheritance#Law of independent assortment"
+  },
+  "bio-206": {
+   "answer": "allele",
+   "title": "Allele",
+   "url": "https://en.wikipedia.org/wiki/Allele",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-207": {
+   "answer": "genetic dominance",
+   "title": "Dominance (genetics)",
+   "url": "https://en.wikipedia.org/wiki/Dominance_(genetics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-208": {
+   "answer": "phenotype",
+   "title": "Phenotype",
+   "url": "https://en.wikipedia.org/wiki/Phenotype",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-209": {
+   "answer": "zygosity",
+   "title": "Zygosity",
+   "url": "https://en.wikipedia.org/wiki/Zygosity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-211": {
+   "answer": "Punnett square",
+   "title": "Punnett square",
+   "url": "https://en.wikipedia.org/wiki/Punnett_square",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-212": {
+   "answer": "test cross",
+   "title": "Test cross",
+   "url": "https://en.wikipedia.org/wiki/Test_cross",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-210": {
+   "answer": "monohybrid cross",
+   "title": "Monohybrid cross",
+   "url": "https://en.wikipedia.org/wiki/Monohybrid_cross",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-213": {
+   "answer": "dihybrid cross",
+   "title": "Dihybrid cross",
+   "url": "https://en.wikipedia.org/wiki/Dihybrid_cross",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-214": {
+   "answer": "codominance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Codominance",
+   "target": "Dominance (genetics)#Co-dominance (non-Mendelian)"
+  },
+  "bio-215": {
+   "answer": "incomplete dominance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Incomplete dominance",
+   "target": "Dominance (genetics)#Incomplete dominance (non-Mendelian)"
+  },
+  "bio-216": {
+   "answer": "multiple alleles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Multiple alleles",
+   "target": "Allele#Multiple alleles"
+  },
+  "bio-217": {
+   "answer": "ABO blood group system",
+   "title": "ABO blood group system",
+   "url": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-218": {
+   "answer": "sex determination",
+   "title": "Sex-determination system",
+   "url": "https://en.wikipedia.org/wiki/Sex-determination_system",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-219": {
+   "answer": "sex-linked inheritance",
+   "title": "Sex linkage",
+   "url": "https://en.wikipedia.org/wiki/Sex_linkage",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sex-linked inheritance"
+  },
+  "bio-220": {
+   "answer": "autosomal linkage",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-221": {
+   "answer": "epistasis",
+   "title": "Epistasis",
+   "url": "https://en.wikipedia.org/wiki/Epistasis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-222": {
+   "answer": "polygenic inheritance",
+   "title": "Polygene",
+   "url": "https://en.wikipedia.org/wiki/Polygene",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-224": {
+   "answer": "pedigree analysis",
+   "title": "Pedigree chart",
+   "url": "https://en.wikipedia.org/wiki/Pedigree_chart",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-225": {
+   "answer": "rediscovery of Mendel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gregor Mendel",
+    "Liberty Hyde Bailey",
+    "Zoology",
+    "George Romanes",
+    "History of genetics"
+   ]
+  },
+  "bio-223": {
+   "answer": "chi-squared goodness-of-fit test",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "G-test",
+    "Logistic regression",
+    "List of statistics articles",
+    "P-value",
+    "Statistical hypothesis test"
+   ]
+  },
+  "bio-226": {
+   "answer": "chromosome",
+   "title": "Chromosome",
+   "url": "https://en.wikipedia.org/wiki/Chromosome",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-227": {
+   "answer": "karyotype",
+   "title": "Karyotype",
+   "url": "https://en.wikipedia.org/wiki/Karyotype",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-228": {
+   "answer": "homologous chromosomes",
+   "title": "Homologous chromosome",
+   "url": "https://en.wikipedia.org/wiki/Homologous_chromosome",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Homologous chromosomes"
+  },
+  "bio-229": {
+   "answer": "cell cycle",
+   "title": "Cell cycle",
+   "url": "https://en.wikipedia.org/wiki/Cell_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-230": {
+   "answer": "interphase",
+   "title": "Interphase",
+   "url": "https://en.wikipedia.org/wiki/Interphase",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-231": {
+   "answer": "mitosis",
+   "title": "Mitosis",
+   "url": "https://en.wikipedia.org/wiki/Mitosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-232": {
+   "answer": "stages of mitosis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mitosis",
+    "Interphase",
+    "Aster (cell biology)",
+    "Biological life cycle",
+    "Cell (biology)"
+   ]
+  },
+  "bio-233": {
+   "answer": "cytokinesis",
+   "title": "Cytokinesis",
+   "url": "https://en.wikipedia.org/wiki/Cytokinesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-234": {
+   "answer": "spindle apparatus",
+   "title": "Spindle apparatus",
+   "url": "https://en.wikipedia.org/wiki/Spindle_apparatus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-235": {
+   "answer": "cell cycle checkpoints",
+   "title": "Cell cycle checkpoint",
+   "url": "https://en.wikipedia.org/wiki/Cell_cycle_checkpoint",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Cell cycle checkpoints"
+  },
+  "bio-237": {
+   "answer": "oncogenes and tumour suppressor genes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tumor suppressor gene",
+    "Oncogene",
+    "Carcinogenesis",
+    "Neoplasm",
+    "Cancer"
+   ]
+  },
+  "bio-238": {
+   "answer": "meiosis",
+   "title": "Meiosis",
+   "url": "https://en.wikipedia.org/wiki/Meiosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-239": {
+   "answer": "stages of meiosis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Biological life cycle",
+    "Meiosis",
+    "Cell (biology)",
+    "Resumption of meiosis",
+    "Glossary of developmental biology"
+   ]
+  },
+  "bio-240": {
+   "answer": "crossing over",
+   "title": "Chromosomal crossover",
+   "url": "https://en.wikipedia.org/wiki/Chromosomal_crossover",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-236": {
+   "answer": "cancer",
+   "title": "Cancer",
+   "url": "https://en.wikipedia.org/wiki/Cancer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-241": {
+   "answer": "independent assortment of chromosomes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mendelian inheritance",
+    "Y chromosome",
+    "Biological sex",
+    "Genetic linkage",
+    "Meiosis"
+   ]
+  },
+  "bio-242": {
+   "answer": "genetic variation from meiosis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genetic variation",
+    "Meiosis",
+    "Human genetic variation",
+    "Genetic recombination",
+    "Homeostasis"
+   ]
+  },
+  "bio-243": {
+   "answer": "mitosis and meiosis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiosis",
+    "Mitosis",
+    "Biological life cycle",
+    "Cell division",
+    "Cell (biology)"
+   ]
+  },
+  "bio-244": {
+   "answer": "gametogenesis",
+   "title": "Gametogenesis",
+   "url": "https://en.wikipedia.org/wiki/Gametogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-245": {
+   "answer": "non-disjunction",
+   "title": "Nondisjunction",
+   "url": "https://en.wikipedia.org/wiki/Nondisjunction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-246": {
+   "answer": "chromosomal disorders",
+   "title": "Chromosome abnormality",
+   "url": "https://en.wikipedia.org/wiki/Chromosome_abnormality",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Chromosomal disorders"
+  },
+  "bio-247": {
+   "answer": "polyploidy",
+   "title": "Polyploidy",
+   "url": "https://en.wikipedia.org/wiki/Polyploidy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-248": {
+   "answer": "binary fission",
+   "title": "Fission (biology)",
+   "url": "https://en.wikipedia.org/wiki/Fission_(biology)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Binary fission"
+  },
+  "bio-249": {
+   "answer": "telomere",
+   "title": "Telomere",
+   "url": "https://en.wikipedia.org/wiki/Telomere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-250": {
+   "answer": "apoptosis",
+   "title": "Apoptosis",
+   "url": "https://en.wikipedia.org/wiki/Apoptosis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-251": {
+   "answer": "DNA",
+   "title": "DNA",
+   "url": "https://en.wikipedia.org/wiki/DNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-252": {
+   "answer": "DNA structure",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-254": {
+   "answer": "base pairing",
+   "title": "Base pair",
+   "url": "https://en.wikipedia.org/wiki/Base_pair",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Base pairing"
+  },
+  "bio-255": {
+   "answer": "discovery of DNA structure",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-253": {
+   "answer": "double helix",
+   "title": "Nucleic acid double helix",
+   "url": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Double helix"
+  },
+  "bio-256": {
+   "answer": "Photo 51",
+   "title": "Photo 51",
+   "url": "https://en.wikipedia.org/wiki/Photo_51",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-257": {
+   "answer": "Hershey–Chase experiment",
+   "title": "Hershey–Chase experiment",
+   "url": "https://en.wikipedia.org/wiki/Hershey%E2%80%93Chase_experiment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-258": {
+   "answer": "Avery–MacLeod–McCarty experiment",
+   "title": "Avery–MacLeod–McCarty experiment",
+   "url": "https://en.wikipedia.org/wiki/Avery%E2%80%93MacLeod%E2%80%93McCarty_experiment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-259": {
+   "answer": "Chargaff’s rules",
+   "title": "Chargaff's rules",
+   "url": "https://en.wikipedia.org/wiki/Chargaff's_rules",
+   "via": "search",
+   "status": "ok"
+  },
+  "bio-260": {
+   "answer": "DNA replication",
+   "title": "DNA replication",
+   "url": "https://en.wikipedia.org/wiki/DNA_replication",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-261": {
+   "answer": "semi-conservative replication",
+   "title": "Semiconservative replication",
+   "url": "https://en.wikipedia.org/wiki/Semiconservative_replication",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-262": {
+   "answer": "Meselson–Stahl experiment",
+   "title": "Meselson–Stahl experiment",
+   "url": "https://en.wikipedia.org/wiki/Meselson%E2%80%93Stahl_experiment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-263": {
+   "answer": "DNA polymerase",
+   "title": "DNA polymerase",
+   "url": "https://en.wikipedia.org/wiki/DNA_polymerase",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-264": {
+   "answer": "replication fork",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Replication fork",
+   "target": "DNA replication#Replication fork"
+  },
+  "bio-265": {
+   "answer": "leading and lagging strands",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Leading and lagging strand",
+   "target": "DNA replication#Replication fork"
+  },
+  "bio-266": {
+   "answer": "Okazaki fragments",
+   "title": "Okazaki fragments",
+   "url": "https://en.wikipedia.org/wiki/Okazaki_fragments",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-267": {
+   "answer": "DNA repair",
+   "title": "DNA repair",
+   "url": "https://en.wikipedia.org/wiki/DNA_repair",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-268": {
+   "answer": "genome",
+   "title": "Genome",
+   "url": "https://en.wikipedia.org/wiki/Genome",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-269": {
+   "answer": "gene",
+   "title": "Gene",
+   "url": "https://en.wikipedia.org/wiki/Gene",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-270": {
+   "answer": "introns and exons",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Exon",
+    "Intron",
+    "RNA splicing",
+    "Split gene theory",
+    "Exon-intron database"
+   ]
+  },
+  "bio-271": {
+   "answer": "non-coding DNA",
+   "title": "Non-coding DNA",
+   "url": "https://en.wikipedia.org/wiki/Non-coding_DNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-272": {
+   "answer": "repetitive DNA",
+   "title": "Repeated sequence (DNA)",
+   "url": "https://en.wikipedia.org/wiki/Repeated_sequence_(DNA)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Repetitive DNA"
+  },
+  "bio-273": {
+   "answer": "histone",
+   "title": "Histone",
+   "url": "https://en.wikipedia.org/wiki/Histone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-274": {
+   "answer": "RNA",
+   "title": "RNA",
+   "url": "https://en.wikipedia.org/wiki/RNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-275": {
+   "answer": "DNA and RNA",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-276": {
+   "answer": "central dogma of molecular biology",
+   "title": "Central dogma of molecular biology",
+   "url": "https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-277": {
+   "answer": "DNA transcription",
+   "title": "Transcription (biology)",
+   "url": "https://en.wikipedia.org/wiki/Transcription_(biology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-278": {
+   "answer": "RNA polymerase",
+   "title": "RNA polymerase",
+   "url": "https://en.wikipedia.org/wiki/RNA_polymerase",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-279": {
+   "answer": "promoter sequence",
+   "title": "Promoter (genetics)",
+   "url": "https://en.wikipedia.org/wiki/Promoter_(genetics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-280": {
+   "answer": "messenger RNA",
+   "title": "Messenger RNA",
+   "url": "https://en.wikipedia.org/wiki/Messenger_RNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-281": {
+   "answer": "RNA splicing",
+   "title": "RNA splicing",
+   "url": "https://en.wikipedia.org/wiki/RNA_splicing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-282": {
+   "answer": "alternative splicing",
+   "title": "Alternative splicing",
+   "url": "https://en.wikipedia.org/wiki/Alternative_splicing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-283": {
+   "answer": "genetic code",
+   "title": "Genetic code",
+   "url": "https://en.wikipedia.org/wiki/Genetic_code",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-284": {
+   "answer": "codon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Codon",
+   "target": "Genetic code#Codons"
+  },
+  "bio-285": {
+   "answer": "degeneracy of the genetic code",
+   "title": "Codon degeneracy",
+   "url": "https://en.wikipedia.org/wiki/Codon_degeneracy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-286": {
+   "answer": "deciphering the genetic code",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genetic code",
+    "Central dogma of molecular biology",
+    "Nirenberg and Matthaei experiment",
+    "Carl Woese",
+    "Amino acid"
+   ]
+  },
+  "bio-287": {
+   "answer": "translation of mRNA",
+   "title": "Translation (biology)",
+   "url": "https://en.wikipedia.org/wiki/Translation_(biology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-288": {
+   "answer": "transfer RNA",
+   "title": "Transfer RNA",
+   "url": "https://en.wikipedia.org/wiki/Transfer_RNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-289": {
+   "answer": "ribosomal RNA",
+   "title": "Ribosomal RNA",
+   "url": "https://en.wikipedia.org/wiki/Ribosomal_RNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-290": {
+   "answer": "stages of translation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Translation (biology)",
+    "Taxonomy (biology)",
+    "Cis-regulatory element",
+    "Cell (biology)",
+    "Outline of cell biology"
+   ]
+  },
+  "bio-291": {
+   "answer": "post-translational modification",
+   "title": "Post-translational modification",
+   "url": "https://en.wikipedia.org/wiki/Post-translational_modification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-292": {
+   "answer": "one gene, one enzyme hypothesis",
+   "title": "One gene–one enzyme hypothesis",
+   "url": "https://en.wikipedia.org/wiki/One_gene%E2%80%93one_enzyme_hypothesis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-293": {
+   "answer": "mutation",
+   "title": "Mutation",
+   "url": "https://en.wikipedia.org/wiki/Mutation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-294": {
+   "answer": "point mutation",
+   "title": "Point mutation",
+   "url": "https://en.wikipedia.org/wiki/Point_mutation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-295": {
+   "answer": "frameshift mutation",
+   "title": "Frameshift mutation",
+   "url": "https://en.wikipedia.org/wiki/Frameshift_mutation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-296": {
+   "answer": "silent, missense and nonsense mutations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Missense mutation",
+    "Silent mutation",
+    "Point mutation",
+    "Mutation",
+    "De novo mutation"
+   ]
+  },
+  "bio-297": {
+   "answer": "mutagen",
+   "title": "Mutagen",
+   "url": "https://en.wikipedia.org/wiki/Mutagen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-298": {
+   "answer": "sickle cell anaemia",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-299": {
+   "answer": "protein targeting",
+   "title": "Protein targeting",
+   "url": "https://en.wikipedia.org/wiki/Protein_targeting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-300": {
+   "answer": "genotype–phenotype relationship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genotype",
+    "Phenotype",
+    "Glossary of genetics and evolutionary biology",
+    "Dominance (genetics)",
+    "Index of evolutionary biology articles"
+   ]
+  },
+  "ko-502": {
+   "answer": "turtle ship",
+   "title": "Turtle ship",
+   "url": "https://en.wikipedia.org/wiki/Turtle_ship",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-503": {
+   "answer": "Yi Sun-sin’s first naval campaign",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Sun-sin",
+    "Immortal Admiral Yi Sun-sin",
+    "Imjin War",
+    "Joseon naval campaigns of 1592",
+    "Nanjung ilgi"
+   ]
+  },
+  "ko-504": {
+   "answer": "Battle of Hansan Island",
+   "title": "Battle of Hansan Island",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hansan_Island",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-505": {
+   "answer": "righteous armies",
+   "title": "Righteous armies",
+   "url": "https://en.wikipedia.org/wiki/Righteous_armies",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-506": {
+   "answer": "Joseon monk soldiers",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Imjin War",
+    "History of Korea",
+    "Hyujeong",
+    "Im Gyeong-eop"
+   ]
+  },
+  "ko-507": {
+   "answer": "Ming intervention in Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Imjin War",
+    "China in the Korean War",
+    "History of Sino-Korean relations",
+    "Three Great Campaigns of the Wanli Emperor"
+   ]
+  },
+  "ko-508": {
+   "answer": "Battle of Pyongyang",
+   "title": "Siege of Pyongyang (1593)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Pyongyang_(1593)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-509": {
+   "answer": "Siege of Jinju",
+   "title": "Siege of Jinju (1592)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jinju_(1592)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-510": {
+   "answer": "Imjin War peace negotiations",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "Belgian Volunteer Corps for Korea",
+    "Imjin War",
+    "Korean Armistice Agreement",
+    "Pak Ŭijang"
+   ]
+  },
+  "ko-501": {
+   "answer": "Yi Sun-sin",
+   "title": "Yi Sun-sin",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-511": {
+   "answer": "Jeongyu War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Imjin War",
+    "Wŏn Kyun",
+    "Royal Tombs of the Joseon Dynasty",
+    "Yi Chŏngam",
+    "Fire Rooster"
+   ]
+  },
+  "ko-512": {
+   "answer": "Yi Sun-sin’s reinstatement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Sun-sin",
+    "Immortal Admiral Yi Sun-sin",
+    "Battle of Myeongnyang",
+    "Imjin War",
+    "Deng Zilong"
+   ]
+  },
+  "ko-513": {
+   "answer": "Battle of Myeongnyang",
+   "title": "Battle of Myeongnyang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-514": {
+   "answer": "Battle of Noryang",
+   "title": "Battle of Noryang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Noryang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-515": {
+   "answer": "Japanese withdrawal from Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Japan–South Korea trade dispute",
+    "Japan–Korea Treaty of 1905",
+    "Imjin War",
+    "Division of Korea"
+   ]
+  },
+  "ko-516": {
+   "answer": "human cost of the Imjin War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean War",
+    "War crimes in the Korean War",
+    "History of Korea",
+    "Aftermath of the Korean War",
+    "Mimizuka"
+   ]
+  },
+  "ko-517": {
+   "answer": "Korean captives in Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan–Korea disputes",
+    "Imjin War",
+    "North Korean abductions of Japanese citizens",
+    "Slavery in Korea",
+    "Korean influence on Japanese culture"
+   ]
+  },
+  "ko-518": {
+   "answer": "Korean potters in Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Anti-Japanese sentiment in Korea",
+    "Imjin War",
+    "Korean pottery and porcelain",
+    "Korean influence on Japanese culture",
+    "Culture of Korea"
+   ]
+  },
+  "ko-519": {
+   "answer": "East Asian aftermath of the Imjin War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Aftermath of the Korean War",
+    "Battle of the Imjin River",
+    "Korean War",
+    "Imjin War",
+    "Battle of Haengju"
+   ]
+  },
+  "ko-520": {
+   "answer": "Nanjung ilgi",
+   "title": "Nanjung ilgi",
+   "url": "https://en.wikipedia.org/wiki/Nanjung_ilgi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-521": {
+   "answer": "postwar Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Korean independence movement",
+    "History of Korea",
+    "Later Jin invasion of Joseon",
+    "Korean War"
+   ]
+  },
+  "ko-522": {
+   "answer": "Changdeokgung",
+   "title": "Changdeokgung",
+   "url": "https://en.wikipedia.org/wiki/Changdeokgung",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-523": {
+   "answer": "Gwanghaegun",
+   "title": "Gwanghaegun of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Gwanghaegun_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gwanghaegun"
+  },
+  "ko-524": {
+   "answer": "Gwanghaegun’s foreign policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gwanghaegun of Joseon",
+    "Joseon",
+    "Gojong of Korea",
+    "19th-century peasant rebellions in Korea",
+    "Injo of Joseon"
+   ]
+  },
+  "ko-525": {
+   "answer": "Injo Restoration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Injo of Joseon",
+    "Joseon",
+    "Gwanghaegun of Joseon",
+    "Gojong of Korea",
+    "House of Yi"
+   ]
+  },
+  "ko-526": {
+   "answer": "Injo",
+   "title": "Injo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Injo_of_Joseon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-527": {
+   "answer": "First Manchu invasion of Korea",
+   "title": "Later Jin invasion of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Later_Jin_invasion_of_Joseon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "First Manchu invasion of Korea"
+  },
+  "ko-528": {
+   "answer": "Second Manchu invasion of Korea",
+   "title": "Qing invasion of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Qing_invasion_of_Joseon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Second Manchu invasion of Korea"
+  },
+  "ko-529": {
+   "answer": "Siege of Namhansanseong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea",
+    "Qing invasion of Joseon",
+    "Korean fortress",
+    "Seoul",
+    "List of fortresses in Korea"
+   ]
+  },
+  "ko-530": {
+   "answer": "surrender at Samjeondo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Samjeondo Monument",
+    "Qing invasion of Joseon",
+    "Injo of Joseon",
+    "History of Sino-Korean relations",
+    "Joseon Army"
+   ]
+  },
+  "ko-531": {
+   "answer": "Joseon hostage princes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Qing invasion of Joseon",
+    "Joseon",
+    "Later Jin invasion of Joseon",
+    "History of Korea",
+    "Imjin War"
+   ]
+  },
+  "ko-532": {
+   "answer": "yeonhaengsa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon"
+   ]
+  },
+  "ko-534": {
+   "answer": "Daebodan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Changdeokgung"
+   ]
+  },
+  "ko-535": {
+   "answer": "Little China",
+   "title": "Little China (ideology)",
+   "url": "https://en.wikipedia.org/wiki/Little_China_(ideology)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-536": {
+   "answer": "Gyeongsin famine",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kyŏngsin Famine",
+    "Those Who Cross the Line",
+    "Yi In-jwa's Rebellion",
+    "Sexagenary cycle"
+   ]
+  },
+  "ko-537": {
+   "answer": "yangjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Route 13 (South Korea)",
+    "Kwon Chang-hoon",
+    "National Route 37 (South Korea)",
+    "National Route 33 (South Korea)"
+   ]
+  },
+  "ko-538": {
+   "answer": "Daedongbeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Yuk",
+    "Silhak"
+   ]
+  },
+  "ko-539": {
+   "answer": "Five Military Commands",
+   "title": "Five Army Camps",
+   "url": "https://en.wikipedia.org/wiki/Five_Army_Camps",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-540": {
+   "answer": "jongbeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-533": {
+   "answer": "northern expedition plan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Qing invasion of Joseon",
+    "Hyojong of Joseon",
+    "South Korea",
+    "523",
+    "Korea"
+   ]
+  },
+  "ko-541": {
+   "answer": "bungdang politics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Political factions of Joseon",
+    "Military Training Agency"
+   ]
+  },
+  "ko-543": {
+   "answer": "Easterners and Westerners",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Easterners (Korean political faction)",
+    "Joseon",
+    "Westerners (Korean political faction)",
+    "Sarim",
+    "Korean Confucianism"
+   ]
+  },
+  "ko-544": {
+   "answer": "Southerners and Northerners",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Political factions of Joseon",
+    "North Korean occupation of South Korea",
+    "Northerners (Korean political faction)",
+    "Westerners (Korean political faction)",
+    "Easterners (Korean political faction)"
+   ]
+  },
+  "ko-545": {
+   "answer": "Noron and Soron",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Soron (Korean political faction)",
+    "Joseon",
+    "Gyeongjong of Joseon",
+    "Sarim",
+    "Sukjong of Joseon"
+   ]
+  },
+  "ko-546": {
+   "answer": "Yesong controversies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hyeonjong of Joseon",
+    "UN offensive into North Korea",
+    "Westerners (Korean political faction)",
+    "Queen Jangnyeol",
+    "Easterners (Korean political faction)"
+   ]
+  },
+  "ko-547": {
+   "answer": "Gisa reversal",
+   "title": "Gisa Hwanguk",
+   "url": "https://en.wikipedia.org/wiki/Gisa_Hwanguk",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-548": {
+   "answer": "literati purges",
+   "title": "Korean literati purges",
+   "url": "https://en.wikipedia.org/wiki/Korean_literati_purges",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Literati purges"
+  },
+  "ko-549": {
+   "answer": "Jo Gwang-jo",
+   "title": "Cho Kwangjo",
+   "url": "https://en.wikipedia.org/wiki/Cho_Kwangjo",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jo Gwang-jo"
+  },
+  "ko-550": {
+   "answer": "Sukjong",
+   "title": "Sukjong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Sukjong_of_Joseon",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Sukjong"
+  },
+  "ko-542": {
+   "answer": "dispute over the personnel secretaryship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of China",
+    "Politics of China",
+    "Foreign relations of China",
+    "Han Chinese",
+    "Xi Jinping"
+   ]
+  },
+  "ko-551": {
+   "answer": "hwanguk",
+   "title": "Hwan-guk",
+   "url": "https://en.wikipedia.org/wiki/Hwan-guk",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Hwanguk"
+  },
+  "ko-552": {
+   "answer": "Jang Huibin",
+   "title": "Huibin Jang",
+   "url": "https://en.wikipedia.org/wiki/Huibin_Jang",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jang Huibin"
+  },
+  "ko-553": {
+   "answer": "Yeongjo",
+   "title": "Yeongjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Yeongjo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yeongjo"
+  },
+  "ko-554": {
+   "answer": "Tangpyeong policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tangpyeong-chae",
+    "Jeongjo of Joseon",
+    "Yeongjo of Joseon",
+    "100 Great People Who Made Korea Shine",
+    "Yi In-jwa's Rebellion"
+   ]
+  },
+  "ko-555": {
+   "answer": "Crown Prince Sado",
+   "title": "Crown Prince Sado",
+   "url": "https://en.wikipedia.org/wiki/Crown_Prince_Sado",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-556": {
+   "answer": "Imo tragedy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Asia South Korea",
+    "United Nations and South Korea",
+    "MV Sewol",
+    "Timeline of the 2026 Iran war",
+    "List of Latin phrases (full)"
+   ]
+  },
+  "ko-557": {
+   "answer": "Jeongjo",
+   "title": "Jeongjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Jeongjo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jeongjo"
+  },
+  "ko-558": {
+   "answer": "Jangyongyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Jeongjo of Joseon",
+    "Joseon Army",
+    "Royal Defense Command",
+    "Five Army Camps"
+   ]
+  },
+  "ko-559": {
+   "answer": "Hwaseong Fortress",
+   "title": "Hwaseong Fortress",
+   "url": "https://en.wikipedia.org/wiki/Hwaseong_Fortress",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-560": {
+   "answer": "Kyujanggak",
+   "title": "Kyujanggak",
+   "url": "https://en.wikipedia.org/wiki/Kyujanggak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-563": {
+   "answer": "Andong Kim clan",
+   "title": "Andong Kim clan",
+   "url": "https://en.wikipedia.org/wiki/Andong_Kim_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-565": {
+   "answer": "Border Defence Council",
+   "title": "Bibyeonsa",
+   "url": "https://en.wikipedia.org/wiki/Bibyeonsa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-561": {
+   "answer": "Sunjo",
+   "title": "Sunjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Sunjo_of_Joseon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-562": {
+   "answer": "sedo politics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "History of Korea",
+    "Jeongjo of Joseon",
+    "19th-century peasant rebellions in Korea",
+    "Kim Jo-sun (politician)"
+   ]
+  },
+  "ko-564": {
+   "answer": "Heonjong",
+   "title": "Heonjong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Heonjong_of_Joseon",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Heonjong"
+  },
+  "ko-566": {
+   "answer": "Silhak",
+   "title": "Silhak",
+   "url": "https://en.wikipedia.org/wiki/Silhak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-567": {
+   "answer": "Yi Su-gwang",
+   "title": "Yi Sugwang",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sugwang",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yi Su-gwang"
+  },
+  "ko-568": {
+   "answer": "Yu Hyeongwon",
+   "title": "Yu Hyeong-won",
+   "url": "https://en.wikipedia.org/wiki/Yu_Hyeong-won",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yu Hyeongwon"
+  },
+  "ko-569": {
+   "answer": "Yi Ik",
+   "title": "Yi Ik",
+   "url": "https://en.wikipedia.org/wiki/Yi_Ik",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-570": {
+   "answer": "yeojeon system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-571": {
+   "answer": "Northern Learning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea",
+    "South Korea",
+    "Goyang",
+    "Korean War",
+    "Catholic Church in North Korea"
+   ]
+  },
+  "ko-572": {
+   "answer": "Bak Jiwon",
+   "title": "Pak Chiwŏn (philosopher)",
+   "url": "https://en.wikipedia.org/wiki/Pak_Chiw%C5%8Fn_(philosopher)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-573": {
+   "answer": "Bak Jega",
+   "title": "Pak Chega",
+   "url": "https://en.wikipedia.org/wiki/Pak_Chega",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bak Jega"
+  },
+  "ko-574": {
+   "answer": "Hong Daeyong",
+   "title": "Hong Taeyong",
+   "url": "https://en.wikipedia.org/wiki/Hong_Taeyong",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hong Dae-yong"
+  },
+  "ko-575": {
+   "answer": "Jeong Yagyong",
+   "title": "Chŏng Yagyong",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Fng_Yagyong",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-576": {
+   "answer": "Dasan Chodang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Baengnyeonsa",
+    "Chŏng Yagyong",
+    "List of neighborhoods in South Korea",
+    "Seungpyeong Budaebuin"
+   ]
+  },
+  "ko-577": {
+   "answer": "Mongmin simseo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sungkyunkwan University"
+   ]
+  },
+  "ko-578": {
+   "answer": "Gyeongse yupyo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sungkyunkwan University",
+    "Jeon Bong-jun"
+   ]
+  },
+  "ko-580": {
+   "answer": "Daedongyeojido",
+   "title": "Daedongyeojido",
+   "url": "https://en.wikipedia.org/wiki/Daedongyeojido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-579": {
+   "answer": "An Jeong-bok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yoo Jeong-bok",
+    "Oh Jeong-bok",
+    "Seo Jeong-yeon",
+    "Roh Jeong-eui",
+    "Bedevilled (2010 film)"
+   ]
+  },
+  "ko-581": {
+   "answer": "Seohak",
+   "title": "Seohak",
+   "url": "https://en.wikipedia.org/wiki/Seohak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-582": {
+   "answer": "Yi Seung-hun",
+   "title": "Yi Sŭnghun",
+   "url": "https://en.wikipedia.org/wiki/Yi_S%C5%ADnghun",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yi Seung-hun"
+  },
+  "ko-583": {
+   "answer": "Myeongnyebang community",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-584": {
+   "answer": "Sinyu Persecution",
+   "title": "Catholic Persecution of 1801",
+   "url": "https://en.wikipedia.org/wiki/Catholic_Persecution_of_1801",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sinyu Persecution"
+  },
+  "ko-585": {
+   "answer": "Yeoyudang jeonseo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-586": {
+   "answer": "Sinhae tonggong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-587": {
+   "answer": "red ginseng",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ginseng",
+    "Ginseng tea",
+    "Panax ginseng",
+    "Korea Ginseng Corporation",
+    "American ginseng"
+   ]
+  },
+  "ko-588": {
+   "answer": "sweet potato",
+   "title": "Sweet potato",
+   "url": "https://en.wikipedia.org/wiki/Sweet_potato",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-589": {
+   "answer": "jangsi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gukbap"
+   ]
+  },
+  "ko-590": {
+   "answer": "Kaesong merchants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kaesong Wang clan",
+    "North Korea",
+    "Goryeo",
+    "Korea",
+    "Islam in Korea"
+   ]
+  },
+  "ko-591": {
+   "answer": "gongin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kanggye"
+   ]
+  },
+  "ko-592": {
+   "answer": "silver mining in Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Albert Wilder Taylor",
+    "Haifukiho",
+    "Global silver trade from the 16th to 19th centuries",
+    "Bank of Chōsen",
+    "History of Asia"
+   ]
+  },
+  "ko-593": {
+   "answer": "brass casting in Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean mun",
+    "Yeopjeon",
+    "Mother coin",
+    "Korean shamanism",
+    "Dangbaekjeon"
+   ]
+  },
+  "ko-594": {
+   "answer": "Sangpyeong Tongbo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon Tongbo",
+    "Korean numismatic charm",
+    "Korean mun",
+    "Korean currency",
+    "Huachuanqian"
+   ]
+  },
+  "ko-595": {
+   "answer": "nobi jongmobeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-596": {
+   "answer": "emancipation of the gongnobi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-597": {
+   "answer": "surname adoption in Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean clans",
+    "History of Korea",
+    "Korea under Japanese rule",
+    "Empress Myeongseong",
+    "Korean name"
+   ]
+  },
+  "ko-598": {
+   "answer": "gongmyeongcheop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yangban",
+    "Shin Shin-ae"
+   ]
+  },
+  "ko-599": {
+   "answer": "population growth in later Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Korea under Japanese rule",
+    "Slavery in Korea",
+    "Christianity in Korea",
+    "Demographics of South Korea"
+   ]
+  },
+  "ko-600": {
+   "answer": "hyangyak",
+   "title": "Hyangyak",
+   "url": "https://en.wikipedia.org/wiki/Hyangyak",
    "via": "glossary",
    "status": "ok"
   }
