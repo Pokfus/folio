@@ -26275,7 +26275,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Codex": "In literary use by c. 85 CE",
 "Colossus_of_Nero": "Commissioned c. 64–68 CE",
 "Copper_statues_of_Pepi_I": "Reign of Pepi I, c. 2321–2287 or 2289–2255 BCE",
-"Core-formed_glass": "In use by the 15th century BCE"
+"Core-formed_glass": "In use by the 15th century BCE",
+"Cosmetic_palette": "Badarian mudstone palettes, c. 4400–3900 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
