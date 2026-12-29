@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2449 · ongoing.** 18,032 terms, 525 complete, 526 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2450 · ongoing.** 18,032 terms, 528 complete, 523 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Firecracker (`Firecracker`), then Four Treasures of the Study and Frieze. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Funerary cone (`Funerary_cone`), then Funerary stela and Gabinja. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1130,3 +1130,11 @@ The 18,032 terms include 522 complete, 529 in research, 194 blocked and 16,787 s
 The 18,032 terms include 525 complete, 526 in research, 194 blocked and 16,787 screened only. Objects have 408 complete and 410 in research. Object-008 has 13 complete, 26 in research and one screened only. Restored 245 approvals, leaving 652 including 126 blocked. Next is Firecracker (`Firecracker`), then Four Treasures of the Study and Frieze.
 
 **29 December 2026 · 1.2449 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated main a2f856247 (#1297). Retained the Didarganj and Library changes alongside the revised data questions, full answer row removal and the new History and Science test. All 26,148 data questions passed the merged suite, including full row removal and the 20–34 word checks. The register matched 1.2448 byte for byte. Resume at Firecracker.
+
+**29 December 2026 · 1.2450 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Three more object-008 approvals of 106, 105 and 101 words, with five sentences each and 13 open references in total. Checked desktop and phone readers, both themes, keyboard and citation navigation, links, enlarged pictures, credits and scrolling.
+
+* **Firecracker.** Kept the custom of burning bamboo distinct from the modern firework. The annotation explains the mountain demon. Liu et al. distinguish the initial ban in five districts and four development zones of Zhengzhou in 2016 from its extension in 2018. None of these dates defines the object.
+* **Four Treasures of the Study.** Recovered the full UCLA dissertation by Zhang at the direct PDF URL. The heading records the phrase in an 11th-century poem by Mei Yaochen. The ninth lunar month of 986 CE dates Su Yijian’s preface, distinct from Xu Xuan’s introduction. Updated cnh-945 and the China chronology, checked the regional craft table and removed a species link for unspecified rabbit hair.
+* **Frieze.** Checked the architectural and decorative senses, the Doric and Ionic forms and the proportions recommended by Vitruvius. Added the plural, removed the conflicting building classification and credited the photograph separately from the temple. No date or location applies to the whole class.
+
+The 18,032 terms include 528 complete, 523 in research, 194 blocked and 16,787 screened only. Objects have 411 complete and 407 in research. Object-008 has 16 complete, 23 in research and one screened only. Restored 248 approvals, leaving 649 including 126 blocked. Next is Funerary cone (`Funerary_cone`), then Funerary stela and Gabinja.

@@ -26880,7 +26880,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "False_door": "Common c. 2686 – 2055 BCE",
 "Farnese_Hercules": "Early 3rd century CE",
 "Fasces": "Roman use into the 6th century CE",
-"Figured_ostracon": "Many Theban examples c. 1550 – 1069 BCE"
+"Figured_ostracon": "Many Theban examples c. 1550 – 1069 BCE",
+"Four_Treasures_of_the_Study": "Name attested in the 11th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -39506,7 +39507,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cognitive_training": ["brain training"],
 "Learning_styles": ["learning styles hypothesis","learning styles","meshing hypothesis"],
 "Intelligence_testing": ["intelligence tests","intelligence test"],
-"Farnese_Hercules": ["Farnese Herakles"]
+"Farnese_Hercules": ["Farnese Herakles"],
+"Frieze": ["friezes"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51520,7 +51522,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pseudo-Apollodorus": ["person","literature","mythology","greece"],
 "Pasiphaë": ["person","mythology","greece","crete"],
 "Androgeus_(son_of_Minos)": ["person","mythology","greece","crete","athens"],
-"Frieze": ["object","architecture","building","art"],
+"Frieze": ["object","architecture","art","classical architecture"],
 "Lucius_Tarquinius_Collatinus": ["person","politics","history","rome","republic"],
 "Basil_II": ["person","ruler","history","byzantium","byzantine empire"],
 "Bruniquel_Cave": ["place","archaeology","prehistory","france","cave"],

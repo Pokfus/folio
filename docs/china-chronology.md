@@ -1435,7 +1435,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Arthur Waley: birth / british museum / first big book / death | 19 August 1889 (16 August in his obituary) / 1913 – 1929 / 1918 (age 28–29) / 27 June 1966 (age 76) | the card’s sources (`cnh-942`) |
 | Six principles of Chinese painting: earlier dating / later dating / ranking | c. 490 – 500 CE, under the Southern Qi / c. 502 – 519 CE, under the Liang / 27 painters in six classes | the card’s sources (`cnh-943`) |
 | Lantingji Xu: gathering / poems | 22 April 353 CE / 37 or 41, by 26 poets | the card’s sources (`cnh-944`) |
-| Four Treasures of the Study: first book / name first found | Ninth month of 986 CE / A poem by Mei Yaochen, d. 1060 | the card’s sources (`cnh-945`) |
+| Four Treasures of the Study, preface and name | Su Yijian’s preface, ninth lunar month of 986 CE. Mei Yaochen (1002–1060) uses the name in a poem. | Siku notice to Wenfang sipu and Zhang 2017, 171–76 (`cnh-945`) |
 | Wu Daozi: birth / at court / jialing mural / death | c. 685 – 690 CE / c. 720 – 750 CE / c. 750 CE (age c. 60–65) / c. 758 – 760 CE (age c. 68–75) | the card’s sources (`cnh-946`) |
 | Mustard Seed Garden Manual of Painting: part 1 / parts 2 and 3 | 1679, on landscape / 1701, or 1687 in one account | the card’s sources (`cnh-947`) |
 | Huang Quan: birth / six cranes mural / at court / death | c. 900 CE, or 903 CE / 944 CE (age c. 40–44) / To 965 CE, for the rulers of Shu / 965 CE (age c. 61–65) | the card’s sources (`cnh-948`) |
