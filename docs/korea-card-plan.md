@@ -202,7 +202,7 @@ either invent detail about the one or throw it away about the other.
 
 **And a modern deck is not the same as a modern bias.** What this plan refuses is not the weighting but
 the direction of reading: the earlier decks are not a run-up. `ko-291 Goryeo` is not there to explain
-`ko-887 Hangul`, and Silla's bone-rank system is not carded because it prefigures anything. Each period
+`ko-424 Hangul`, and Silla's bone-rank system is not carded because it prefigures anything. Each period
 is written as a place people lived in.
 
 The one deck whose size is arithmetic rather than judgement is **The Three Kingdoms at 125**, the
@@ -1000,7 +1000,7 @@ entry *Imo tragedy*. The Righteous Army movement in `ko-651` covers the years fr
 while *righteous armies* also covers volunteers who fought during the Imjin War.
 
 `ko-701`–`ko-800` finish the resistance deck, cover colonial society, division and the Korean War,
-and open the North Korea deck. The next card is `ko-801`. The 100 answers add 90 glossary terms and
+and open the North Korea deck. The 100 answers add 90 glossary terms and
 update ten shared entries. The Manchurian guerrilla faction uses the existing `Guerrilla_faction` entry,
 which also covers the name *partisan faction*.
 
@@ -1010,13 +1010,23 @@ The handover to the civilian government took place the following day. The estima
 distinguish civilian deaths from total deaths. The Sinchon figure in `ko-779` is the North Korean
 government’s claim. Accounts differ on responsibility for the killings.
 
+`ko-801`–`ko-900` finish the North Korea deck, cover South Korea and inter-Korean relations,
+and begin the language and Hangul deck. The 100 answers add 82 glossary terms and update
+18 shared entries. The next card is `ko-901`.
+
+`ko-804` covers the famine and `ko-805` explains why estimates of excess deaths vary.
+`ko-838` covers the Gwangju Uprising and `ko-839` the killing of civilians during its suppression.
+`ko-882` examines the disputed Altaic hypothesis alongside the Koreanic family in `ko-015`.
+`ko-887` explains the names of the alphabet in both states. Its invention is in `ko-424`
+and the book explaining the letters is in `ko-425`.
+
 ## Living beside the other collections
 
 **Six card titles are shared with collections already planned, and every one of them is deliberate.**
 Three with Japan — `ko-646`/`jp-648` *The Japanese protectorate over Korea*, `ko-664`/`jp-716`
 *Industrialisation in colonial Korea*, `ko-686`/`jp-721` *The Korean independence movement* — one with
 the Second World War (`ko-856`/`ww2-957` *The division of Korea*), and two with World History
-(`ko-291`/`wh-540` *Goryeo*, `ko-887`/`wh-725` *Hangul*).
+(`ko-291`/`wh-540` *Goryeo*, `ko-424`/`wh-725` *Hangul*).
 
 **Write the pair deliberately, from the side the collection is about.** Japan's `jp-716` is a card about
 what the Japanese empire built and why; Korea's `ko-664` is a card about what it did to the country it
@@ -1976,117 +1986,117 @@ where its findings go.
     ko-798  North Korea's early industrial growth — Three-Year Reconstruction Plan
     ko-799  The economic divergence between north and south — economic divergence of the two Koreas
     ko-800  Agriculture and collectivisation in North Korea — collectivisation of agriculture in North Korea
-    ko-801  The cult of personality
-    ko-802  The Kim family succession
+    ko-801  The cult of personality — North Korean cult of personality
+    ko-802  The Kim family succession — Kim dynasty
     ko-803  Kim Jong-il
-    ko-804  The Arduous March famine
-    ko-805  The scale of the famine
-    ko-806  The rise of markets in North Korea
+    ko-804  The Arduous March famine — Arduous March
+    ko-805  The scale of the famine — North Korean famine mortality
+    ko-806  The rise of markets in North Korea — jangmadang
     ko-807  Kim Jong-un
-    ko-808  North Korea's military
+    ko-808  North Korea's military — Korean People’s Army
     ko-809  The North Korean nuclear programme
-    ko-810  The nuclear crises and negotiations
-    ko-811  North Korea's foreign relations
+    ko-810  The nuclear crises and negotiations — Agreed Framework
+    ko-811  North Korea's foreign relations — North Korean foreign relations
     ko-812  Human rights in North Korea
     ko-813  The evidence about North Korea
-    ko-814  Defectors as sources
+    ko-814  Defectors as sources — North Korean defector testimony
     ko-815  Information control in North Korea
-    ko-816  North Korean society
-    ko-817  Daily life in North Korea
-    ko-818  North Korean culture and art
+    ko-816  North Korean society — social stratification in North Korea
+    ko-817  Daily life in North Korea — inminban
+    ko-818  North Korean culture and art — North Korean revolutionary art
     ko-819  North Korean historiography
-    ko-820  Reading North Korean sources
+    ko-820  Reading North Korean sources — Rodong Sinmun
 
 ### South Korea — `ko-rok`
 
     ko-821  The Republic of Korea
-    ko-822  Syngman Rhee's presidency
-    ko-823  Authoritarian rule under Rhee
-    ko-824  The April Revolution of 1960
-    ko-825  The Second Republic
-    ko-826  Park Chung-hee's coup
+    ko-822  Syngman Rhee's presidency — First Republic of South Korea
+    ko-823  Authoritarian rule under Rhee — authoritarian rule under Syngman Rhee
+    ko-824  The April Revolution of 1960 — April Revolution
+    ko-825  The Second Republic — Second Republic of South Korea
+    ko-826  Park Chung-hee's coup — May 16 coup
     ko-827  The Park Chung-hee era
-    ko-828  Export-led industrialisation
-    ko-829  The five-year plans
+    ko-828  Export-led industrialisation — Miracle on the Han River
+    ko-829  The five-year plans — South Korea’s five-year plans
     ko-830  The chaebol
     ko-831  The Saemaul Undong
-    ko-832  Normalisation with Japan in 1965
-    ko-833  Korean troops in Vietnam
+    ko-832  Normalisation with Japan in 1965 — Treaty on Basic Relations between Japan and South Korea
+    ko-833  Korean troops in Vietnam — South Korean intervention in Vietnam
     ko-834  The Yushin Constitution
-    ko-835  Repression under Yushin
+    ko-835  Repression under Yushin — Yushin emergency decrees
     ko-836  The assassination of Park Chung-hee
-    ko-837  Chun Doo-hwan's coup
+    ko-837  Chun Doo-hwan's coup — December 12 coup
     ko-838  The Gwangju Uprising
-    ko-839  The suppression of Gwangju
-    ko-840  The democracy movement in South Korea
-    ko-841  The June Struggle of 1987
-    ko-842  Democratisation
-    ko-843  The 1988 Seoul Olympics
+    ko-839  The suppression of Gwangju — Gwangju massacre
+    ko-840  The democracy movement in South Korea — South Korean democracy movement
+    ko-841  The June Struggle of 1987 — June Democratic Struggle
+    ko-842  Democratisation — Sixth Republic of South Korea
+    ko-843  The 1988 Seoul Olympics — Seoul Olympics
     ko-844  The South Korean labour movement
-    ko-845  Kim Young-sam and civilian government
-    ko-846  The 1997 financial crisis
+    ko-845  Kim Young-sam and civilian government — Kim Young-sam’s civilian government
+    ko-846  The 1997 financial crisis — South Korean financial crisis of 1997
     ko-847  Kim Dae-jung
     ko-848  The Sunshine Policy
-    ko-849  South Korean politics since 2000
-    ko-850  Presidential impeachments
-    ko-851  South Korea's economy today
-    ko-852  Inequality and social change in South Korea
-    ko-853  Demographic change and the birth rate
-    ko-854  South Korea's global position
+    ko-849  South Korean politics since 2000 — party alternation in South Korea
+    ko-850  Presidential impeachments — presidential impeachment in South Korea
+    ko-851  South Korea's economy today — South Korean economy
+    ko-852  Inequality and social change in South Korea — labour market dualism in South Korea
+    ko-853  Demographic change and the birth rate — South Korea’s fertility decline
+    ko-854  South Korea's global position — South Korea as a middle power
     ko-855  South Korean civil society
 
 ### Division, diplomacy and reunification — `ko-reunification`
 
     ko-856  The division of Korea
-    ko-857  The two states' claims to legitimacy
+    ko-857  The two states' claims to legitimacy — rival claims to represent Korea
     ko-858  Inter-Korean relations
-    ko-859  Incidents at the DMZ
-    ko-860  The 1972 joint communique
-    ko-861  The 1991 Basic Agreement
-    ko-862  The 2000 inter-Korean summit
-    ko-863  Later inter-Korean summits
+    ko-859  Incidents at the DMZ — Korean axe murder incident
+    ko-860  The 1972 joint communique — July 4 South–North Joint Communiqué
+    ko-861  The 1991 Basic Agreement — Inter-Korean Basic Agreement
+    ko-862  The 2000 inter-Korean summit — first inter-Korean summit
+    ko-863  Later inter-Korean summits — inter-Korean summits of 2007 and 2018
     ko-864  The Kaesong Industrial Complex
-    ko-865  Family reunions
+    ko-865  Family reunions — inter-Korean family reunions
     ko-866  The six-party talks
-    ko-867  North Korea and the United States
-    ko-868  North Korea and China
-    ko-869  North Korea and Russia
-    ko-870  South Korea and the United States
-    ko-871  South Korea and Japan
-    ko-872  Korea and China today
-    ko-873  Separated families
-    ko-874  North Korean defectors in the south
-    ko-875  Reunification policy in the south
-    ko-876  Reunification in North Korean policy
-    ko-877  The German comparison
-    ko-878  The costs of reunification
-    ko-879  Public opinion on reunification
-    ko-880  Korea's unfinished division
+    ko-867  North Korea and the United States — North Korea–United States relations
+    ko-868  North Korea and China — China–North Korea relations
+    ko-869  North Korea and Russia — North Korea–Russia relations
+    ko-870  South Korea and the United States — South Korea–United States alliance
+    ko-871  South Korea and Japan — Japan–South Korea relations
+    ko-872  Korea and China today — China–South Korea relations
+    ko-873  Separated families — Korea’s separated families
+    ko-874  North Korean defectors in the south — North Korean defectors in South Korea
+    ko-875  Reunification policy in the south — South Korea’s reunification policy
+    ko-876  Reunification in North Korean policy — North Korea’s reunification policy
+    ko-877  The German comparison — German reunification as a precedent for Korea
+    ko-878  The costs of reunification — costs of Korean reunification
+    ko-879  Public opinion on reunification — South Korean public opinion on reunification
+    ko-880  Korea's unfinished division — continuing division of Korea
 
 ## Korean Culture and Society
 
 ### The Korean language and Hangul — `ko-language`
 
     ko-881  The Korean language
-    ko-882  Korean's linguistic classification
+    ko-882  Korean's linguistic classification — Altaic hypothesis
     ko-883  Korean grammar
     ko-884  Korean honorifics
     ko-885  Korean dialects
-    ko-886  North and South Korean language difference
-    ko-887  Hangul
-    ko-888  The Hangul alphabet's structure
+    ko-886  North and South Korean language difference — differences between North and South Korean
+    ko-887  Hangul — names of the Korean alphabet
+    ko-888  The Hangul alphabet's structure — design of the Hangul alphabet
     ko-889  Hangul syllable blocks
     ko-890  Hangul and literacy
     ko-891  The spread of Hangul
-    ko-892  Hangul's official adoption
+    ko-892  Hangul's official adoption — official adoption of Hangul
     ko-893  Hangul Day
     ko-894  Hanja
-    ko-895  The role of Chinese characters in Korean
-    ko-896  Idu and early Korean writing
+    ko-895  The role of Chinese characters in Korean — Korean mixed script
+    ko-896  Idu and early Korean writing — idu
     ko-897  Sino-Korean vocabulary
     ko-898  Loanwords in Korean
     ko-899  Romanisation of Korean
-    ko-900  Revised Romanization and McCune-Reischauer
+    ko-900  Revised Romanization and McCune-Reischauer — Revised Romanization and McCune–Reischauer
     ko-901  Korean names
     ko-902  Korean surnames and clans
     ko-903  Korean personal names

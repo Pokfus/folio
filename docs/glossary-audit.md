@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2420 · ongoing.** 17,476 terms, 474 complete, 577 in research, 194 blocked, 16,231 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2420 · ongoing.** 17,558 terms, 474 complete, 577 in research, 194 blocked, 16,313 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Korea cards `ko-801`–`ko-900` each have one unambiguous glossary match. They add 82 terms to the screening queue and update 18 existing entries. The uprising in Gwangju and the killing of civilians during its suppression have distinct entries and share a reference article. The link for *idu* leads to the Korean writing system.
+
+The 67 dated headings identify lives, events, works, periods and policy changes. The other 33 cover social practices, continuing relationships and features of language and writing without a single defining date.
+
+The image review added 18 card pictures and 15 glossary pictures. Three cards reuse the illustrations already on their glossary entries. After a second search, 82 cards remain open for illustration. Some Commons requests hit rate limits, and other results showed unrelated subjects. The remaining card numbers are 802, 805–806, 809–819, 821–825, 827–838, 840–842, 844–846, 848–850, 852–855, 857–866, 870, 872–893, 895–898 and 900. A dedicated article was unavailable for 39 cards.
 
 Biology cards `bio-301`–`bio-400` add 88 terms to the screening queue and update 12 shared entries. Each answer has one match. Removing the alias “fossil record” from *Fossil* gives both `pal-017` and `bio-342` the dedicated *Fossil record* entry. The eye and evolutionary senses of adaptation remain separate. The 60 outstanding reviews are outside this batch.
 
@@ -898,3 +904,5 @@ Glossary page 53/53, glossary images 51/51, book glossary 18/18, Atlas windows 4
 Inspected the three rows before regeneration and independently compared the register with merged main. Zero drift, all prior histories and assignments preserved. 474 complete, 577 in research, 194 blocked, 16,231 screened only. 194 approvals restored. 703 individual reassessments remain, including 126 blocked. The object batches have 357 complete and 461 in research. Object-006 has 27 complete and 12 in research. Resume with Copper statues of Pepi I before Core-formed glass and Corvus. Keep the existing archaeological holds and finish reassessment before starting African wild ass.
 
 Checked the nine popups and five revised cards at both widths in light and dark themes. Verified keyboard access, scrolling, links, citations, credits and enlarged images. No generated geography changed. Card examples 15/15, card plans 580/580, date lines 14/14, glossary page 53/53, images 51/51 and book glossary 18/18. The 513-card portrait index is current. The earlier phone, frame and browser jobs in 52527765515 were cancelled. [Run 52529848083](https://github.com/Pokfus/folio/actions/runs/52529848083) again failed the date-citation ceiling at 1,792 against 1,553. None of the five revised cards appears in the uncited list.
+
+**29 December 2026 · Integration through `0a07f5322`.** [Korea #1286](https://github.com/Pokfus/folio/pull/1286) added 100 cards, 82 new terms and 18 changes to screened terms. Compared the register and Wikipedia ledger against both parents. All 1,245 reviews still match, including the nine reassessments through `736a1dc76`. Verified 17,558 terms, 14,682 cards, 461 batches and zero drift before continuing. The 703 open reassessments and the queue order are unchanged.

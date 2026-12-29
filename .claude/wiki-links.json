@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T13:33Z",
+ "generated": "2026-12-29T13:58Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11065,
-  "redirect-broader": 1008,
-  "redirect-variant": 578,
-  "section-redirect": 238,
-  "none": 1436,
+  "ok": 11107,
+  "redirect-broader": 1025,
+  "redirect-variant": 579,
+  "section-redirect": 240,
+  "none": 1472,
   "disambig-resolved": 112,
   "disambiguation": 117,
-  "list-page": 5,
+  "list-page": 6,
   "undefined": 2,
-  "search-match": 11,
+  "search-match": 12,
   "no-article": 9,
   "exact": 1
  },
@@ -114239,6 +114239,992 @@
    "url": "https://en.wikipedia.org/wiki/Kin_selection",
    "via": "glossary",
    "status": "ok"
+  },
+  "ko-801": {
+   "answer": "North Korean cult of personality",
+   "title": "North Korean cult of personality",
+   "url": "https://en.wikipedia.org/wiki/North_Korean_cult_of_personality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-802": {
+   "answer": "Kim dynasty",
+   "title": "Kim family (North Korea)",
+   "url": "https://en.wikipedia.org/wiki/Kim_family_(North_Korea)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Kim dynasty (North Korea)"
+  },
+  "ko-803": {
+   "answer": "Kim Jong-il",
+   "title": "Kim Jong Il",
+   "url": "https://en.wikipedia.org/wiki/Kim_Jong_Il",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kim Jong-il"
+  },
+  "ko-804": {
+   "answer": "Arduous March",
+   "title": "1990s North Korean famine",
+   "url": "https://en.wikipedia.org/wiki/1990s_North_Korean_famine",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Arduous March"
+  },
+  "ko-805": {
+   "answer": "North Korean famine mortality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "1990s North Korean famine",
+    "Demographics of North Korea",
+    "Prisons in North Korea",
+    "Video games in North Korea",
+    "Human rights in North Korea"
+   ]
+  },
+  "ko-806": {
+   "answer": "jangmadang",
+   "title": "Jangmadang",
+   "url": "https://en.wikipedia.org/wiki/Jangmadang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-807": {
+   "answer": "Kim Jong-un",
+   "title": "Kim Jong Un",
+   "url": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kim Jong-un"
+  },
+  "ko-808": {
+   "answer": "Korean People’s Army",
+   "title": "Korean People's Army",
+   "url": "https://en.wikipedia.org/wiki/Korean_People's_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-809": {
+   "answer": "North Korean nuclear programme",
+   "title": "North Korea and weapons of mass destruction",
+   "url": "https://en.wikipedia.org/wiki/North_Korea_and_weapons_of_mass_destruction",
+   "via": "variant",
+   "status": "redirect-broader",
+   "from": "North Korean nuclear program"
+  },
+  "ko-810": {
+   "answer": "Agreed Framework",
+   "title": "Agreed Framework",
+   "url": "https://en.wikipedia.org/wiki/Agreed_Framework",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-811": {
+   "answer": "North Korean foreign relations",
+   "title": "Foreign relations of North Korea",
+   "url": "https://en.wikipedia.org/wiki/Foreign_relations_of_North_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-812": {
+   "answer": "human rights in North Korea",
+   "title": "Human rights in North Korea",
+   "url": "https://en.wikipedia.org/wiki/Human_rights_in_North_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-813": {
+   "answer": "evidence about North Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korean defectors",
+    "North Korea and weapons of mass destruction",
+    "Koreans",
+    "North Korea–United States relations",
+    "North Korea"
+   ]
+  },
+  "ko-814": {
+   "answer": "North Korean defector testimony",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korean defectors",
+    "List of North Korean defectors in South Korea",
+    "Prisons in North Korea",
+    "Human rights in North Korea",
+    "North Korean People's Liberation Front"
+   ]
+  },
+  "ko-815": {
+   "answer": "information control in North Korea",
+   "title": "Censorship in North Korea",
+   "url": "https://en.wikipedia.org/wiki/Censorship_in_North_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-816": {
+   "answer": "social stratification in North Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "1990s North Korean famine",
+    "Systems of social stratification",
+    "Education in South Korea",
+    "Social mobility",
+    "Caste"
+   ]
+  },
+  "ko-817": {
+   "answer": "inminban",
+   "title": "Inminban",
+   "url": "https://en.wikipedia.org/wiki/Inminban",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-818": {
+   "answer": "North Korean revolutionary art",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Culture of North Korea",
+    "Korean revolutionary opera",
+    "Flag of North Korea",
+    "Korean art",
+    "Propaganda in North Korea"
+   ]
+  },
+  "ko-819": {
+   "answer": "North Korean historiography",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Historiography of Korea",
+    "Korean nationalist historiography",
+    "North Korean nationalism",
+    "Korean War",
+    "Korean People's Army"
+   ]
+  },
+  "ko-820": {
+   "answer": "Rodong Sinmun",
+   "title": "Rodong Sinmun",
+   "url": "https://en.wikipedia.org/wiki/Rodong_Sinmun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-821": {
+   "answer": "Republic of Korea",
+   "title": "South Korea",
+   "url": "https://en.wikipedia.org/wiki/South_Korea",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Republic of Korea"
+  },
+  "ko-822": {
+   "answer": "First Republic of South Korea",
+   "title": "First Republic of Korea",
+   "url": "https://en.wikipedia.org/wiki/First_Republic_of_Korea",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "First Republic of South Korea"
+  },
+  "ko-823": {
+   "answer": "authoritarian rule under Syngman Rhee",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Syngman Rhee",
+    "Provisional Government of the Republic of Korea",
+    "First Republic of Korea",
+    "Second Republic of Korea",
+    "History of South Korea"
+   ]
+  },
+  "ko-824": {
+   "answer": "April Revolution",
+   "title": "April Revolution",
+   "url": "https://en.wikipedia.org/wiki/April_Revolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-825": {
+   "answer": "Second Republic of South Korea",
+   "title": "Second Republic of Korea",
+   "url": "https://en.wikipedia.org/wiki/Second_Republic_of_Korea",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Second Republic of South Korea"
+  },
+  "ko-826": {
+   "answer": "May 16 coup",
+   "title": "May 16 coup",
+   "url": "https://en.wikipedia.org/wiki/May_16_coup",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-827": {
+   "answer": "Park Chung-hee era",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Park Chung Hee",
+    "Democratic Republican Party (South Korea)",
+    "Fourth Republic of Korea",
+    "Park Chung-seop",
+    "Park Geun-hye"
+   ]
+  },
+  "ko-828": {
+   "answer": "Miracle on the Han River",
+   "title": "Miracle on the Han River",
+   "url": "https://en.wikipedia.org/wiki/Miracle_on_the_Han_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-829": {
+   "answer": "South Korea’s five-year plans",
+   "title": "Five-Year Plans of South Korea",
+   "url": "https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ko-830": {
+   "answer": "chaebol",
+   "title": "Chaebol",
+   "url": "https://en.wikipedia.org/wiki/Chaebol",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-831": {
+   "answer": "Saemaul Undong",
+   "title": "Saemaul Undong",
+   "url": "https://en.wikipedia.org/wiki/Saemaul_Undong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-832": {
+   "answer": "Treaty on Basic Relations between Japan and South Korea",
+   "title": "Treaty on Basic Relations Between Japan and the Republic of Korea",
+   "url": "https://en.wikipedia.org/wiki/Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Treaty on Basic Relations between Japan and South Korea"
+  },
+  "ko-833": {
+   "answer": "South Korean intervention in Vietnam",
+   "title": "South Korea in the Vietnam War",
+   "url": "https://en.wikipedia.org/wiki/South_Korea_in_the_Vietnam_War",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-834": {
+   "answer": "Yushin Constitution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Yushin Constitution",
+   "target": "Fourth Republic of Korea#Yushin Constitution"
+  },
+  "ko-835": {
+   "answer": "Yushin emergency decrees",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fourth Republic of Korea",
+    "History of South Korea",
+    "Kim Jae-gyu",
+    "Constitution of North Korea",
+    "Government of South Korea"
+   ]
+  },
+  "ko-836": {
+   "answer": "assassination of Park Chung-hee",
+   "title": "Assassination of Park Chung Hee",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Park_Chung_Hee",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Assassination of Park Chung-hee"
+  },
+  "ko-837": {
+   "answer": "December 12 coup",
+   "title": "1979 South Korean coup d'état",
+   "url": "https://en.wikipedia.org/wiki/1979_South_Korean_coup_d'%C3%A9tat",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-838": {
+   "answer": "Gwangju Uprising",
+   "title": "Gwangju Uprising",
+   "url": "https://en.wikipedia.org/wiki/Gwangju_Uprising",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-839": {
+   "answer": "Gwangju massacre",
+   "title": "Gwangju Uprising",
+   "url": "https://en.wikipedia.org/wiki/Gwangju_Uprising",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gwangju massacre"
+  },
+  "ko-840": {
+   "answer": "South Korean democracy movement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fifth Republic of Korea",
+    "Progressivism in South Korea",
+    "History of South Korea",
+    "Liberalism in South Korea",
+    "June Democratic Struggle"
+   ]
+  },
+  "ko-841": {
+   "answer": "June Democratic Struggle",
+   "title": "June Democratic Struggle",
+   "url": "https://en.wikipedia.org/wiki/June_Democratic_Struggle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-842": {
+   "answer": "Sixth Republic of South Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sixth Republic of South Korea",
+   "target": "History of South Korea#Sixth Republic (1987–present)"
+  },
+  "ko-843": {
+   "answer": "Seoul Olympics",
+   "title": "1988 Summer Olympics",
+   "url": "https://en.wikipedia.org/wiki/1988_Summer_Olympics",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Seoul Olympics"
+  },
+  "ko-844": {
+   "answer": "South Korean labour movement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean independence movement",
+    "Progressivism in South Korea",
+    "Demographics of South Korea",
+    "Liberalism in South Korea",
+    "Labor movement of South Korea"
+   ]
+  },
+  "ko-845": {
+   "answer": "Kim Young-sam’s civilian government",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kim Young-sam",
+    "2024 South Korean martial law crisis",
+    "Kim Jae-gyu",
+    "Kim Dae-jung",
+    "Korean Demilitarized Zone"
+   ]
+  },
+  "ko-846": {
+   "answer": "South Korean financial crisis of 1997",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "1997 Asian financial crisis",
+    "Economy of South Korea",
+    "2024 South Korean martial law crisis",
+    "Korea Development Bank",
+    "History of South Korea"
+   ]
+  },
+  "ko-847": {
+   "answer": "Kim Dae-jung",
+   "title": "Kim Dae-jung",
+   "url": "https://en.wikipedia.org/wiki/Kim_Dae-jung",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-848": {
+   "answer": "Sunshine Policy",
+   "title": "Sunshine Policy",
+   "url": "https://en.wikipedia.org/wiki/Sunshine_Policy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-849": {
+   "answer": "party alternation in South Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of South Korea",
+    "Democratic Party (South Korea, 1995)",
+    "Names of Korea",
+    "People Power Party",
+    "Politics of North Korea"
+   ]
+  },
+  "ko-850": {
+   "answer": "presidential impeachment in South Korea",
+   "title": "Impeachment in South Korea",
+   "url": "https://en.wikipedia.org/wiki/Impeachment_in_South_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-851": {
+   "answer": "South Korean economy",
+   "title": "Economy of South Korea",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_South_Korea",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "South Korean economy"
+  },
+  "ko-852": {
+   "answer": "labour market dualism in South Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of South Korea",
+    "Politics of South Korea",
+    "Active labor market policy in South Korea",
+    "Women in South Korea",
+    "Youth unemployment in South Korea"
+   ]
+  },
+  "ko-853": {
+   "answer": "South Korea’s fertility decline",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Demographics of South Korea",
+    "Sexuality in South Korea",
+    "Aging of South Korea",
+    "Population decline",
+    "Koreans"
+   ]
+  },
+  "ko-854": {
+   "answer": "South Korea as a middle power",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of South Korea",
+    "Demographics of South Korea",
+    "2026 in South Korea",
+    "Education in South Korea",
+    "Korean Wave"
+   ]
+  },
+  "ko-855": {
+   "answer": "South Korean civil society",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economy of South Korea",
+    "South Korea",
+    "Sexuality in South Korea",
+    "Religion in South Korea",
+    "Politics of South Korea"
+   ]
+  },
+  "ko-856": {
+   "answer": "division of Korea",
+   "title": "Division of Korea",
+   "url": "https://en.wikipedia.org/wiki/Division_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-857": {
+   "answer": "rival claims to represent Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "South Korea",
+    "Korea under Japanese rule",
+    "South Korea national football team",
+    "Workers' Party of Korea",
+    "North Korea"
+   ]
+  },
+  "ko-858": {
+   "answer": "inter-Korean relations",
+   "title": "North Korea–South Korea relations",
+   "url": "https://en.wikipedia.org/wiki/North_Korea%E2%80%93South_Korea_relations",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Inter-Korean relations"
+  },
+  "ko-859": {
+   "answer": "Korean axe murder incident",
+   "title": "Panmunjom axe murder incident",
+   "url": "https://en.wikipedia.org/wiki/Panmunjom_axe_murder_incident",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Korean axe murder incident"
+  },
+  "ko-860": {
+   "answer": "July 4 South–North Joint Communiqué",
+   "title": "July 4 South–North Joint Statement",
+   "url": "https://en.wikipedia.org/wiki/July_4_South%E2%80%93North_Joint_Statement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-861": {
+   "answer": "Inter-Korean Basic Agreement",
+   "title": "South-North Basic Agreement",
+   "url": "https://en.wikipedia.org/wiki/South-North_Basic_Agreement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-862": {
+   "answer": "first inter-Korean summit",
+   "title": "2000 inter-Korean summit",
+   "url": "https://en.wikipedia.org/wiki/2000_inter-Korean_summit",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-863": {
+   "answer": "inter-Korean summits of 2007 and 2018",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Inter-Korean summits",
+    "September 2018 inter-Korean summit",
+    "April 2018 inter-Korean summit",
+    "2018 North Korea–United States Singapore Summit",
+    "2007 inter-Korean summit"
+   ]
+  },
+  "ko-864": {
+   "answer": "Kaesong Industrial Complex",
+   "title": "Kaesong Industrial Region",
+   "url": "https://en.wikipedia.org/wiki/Kaesong_Industrial_Region",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kaesong Industrial Complex"
+  },
+  "ko-865": {
+   "answer": "inter-Korean family reunions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "September 2018 inter-Korean summit",
+    "2000 inter-Korean summit",
+    "May 2018 inter-Korean summit",
+    "Korean reunification",
+    "April 2018 inter-Korean summit"
+   ]
+  },
+  "ko-866": {
+   "answer": "Six-party talks",
+   "title": "Six-party talks",
+   "url": "https://en.wikipedia.org/wiki/Six-party_talks",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-867": {
+   "answer": "North Korea–United States relations",
+   "title": "North Korea–United States relations",
+   "url": "https://en.wikipedia.org/wiki/North_Korea%E2%80%93United_States_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-868": {
+   "answer": "China–North Korea relations",
+   "title": "China–North Korea relations",
+   "url": "https://en.wikipedia.org/wiki/China%E2%80%93North_Korea_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-869": {
+   "answer": "North Korea–Russia relations",
+   "title": "North Korea–Russia relations",
+   "url": "https://en.wikipedia.org/wiki/North_Korea%E2%80%93Russia_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-870": {
+   "answer": "South Korea–United States alliance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "South Korea–United States relations",
+    "United States military and prostitution in South Korea",
+    "South Korea",
+    "North Korea–United States relations",
+    "Mutual Defense Treaty (United States–South Korea)"
+   ]
+  },
+  "ko-871": {
+   "answer": "Japan–South Korea relations",
+   "title": "Japan–South Korea relations",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93South_Korea_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-872": {
+   "answer": "China–South Korea relations",
+   "title": "China–South Korea relations",
+   "url": "https://en.wikipedia.org/wiki/China%E2%80%93South_Korea_relations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-873": {
+   "answer": "Korea’s separated families",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korea",
+    "Kim family (North Korea)",
+    "North Korea–South Korea relations",
+    "Korea",
+    "Korean cuisine"
+   ]
+  },
+  "ko-874": {
+   "answer": "North Korean defectors in South Korea",
+   "title": null,
+   "url": null,
+   "via": "glossary",
+   "status": "list-page",
+   "from": "North Korean defectors in South Korea",
+   "target": "List of North Korean defectors in South Korea"
+  },
+  "ko-875": {
+   "answer": "South Korea’s reunification policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean reunification",
+    "North Korea–South Korea relations",
+    "Visa policy of South Korea",
+    "Democratic Front for the Reunification of Korea",
+    "Korean conflict"
+   ]
+  },
+  "ko-876": {
+   "answer": "North Korea’s reunification policy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean reunification",
+    "North Korea–South Korea relations",
+    "Democratic Front for the Reunification of Korea",
+    "North Korean nationalism",
+    "Visa policy of North Korea"
+   ]
+  },
+  "ko-877": {
+   "answer": "German reunification as a precedent for Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Proposed Peace Treaty on the Korean Peninsula",
+    "Constitutional Court of Korea",
+    "United States in the Korean War",
+    "Supreme Court of Korea",
+    "Law of Germany"
+   ]
+  },
+  "ko-878": {
+   "answer": "costs of Korean reunification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean reunification",
+    "United States Army Military Government in Korea",
+    "Korean nationalism",
+    "German reunification",
+    "2018 North Korea–United States Singapore Summit"
+   ]
+  },
+  "ko-879": {
+   "answer": "South Korean public opinion on reunification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean reunification",
+    "2025 South Korean presidential election",
+    "2024 South Korean legislative election",
+    "Workers' Party of Korea",
+    "South Korean nationalism"
+   ]
+  },
+  "ko-880": {
+   "answer": "continuing division of Korea",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Division of Korea",
+    "South Korea",
+    "North Korea",
+    "Economy of South Korea",
+    "Korea under Japanese rule"
+   ]
+  },
+  "ko-881": {
+   "answer": "Korean language",
+   "title": "Korean language",
+   "url": "https://en.wikipedia.org/wiki/Korean_language",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-882": {
+   "answer": "Altaic hypothesis",
+   "title": "Altaic languages",
+   "url": "https://en.wikipedia.org/wiki/Altaic_languages",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Altaic hypothesis"
+  },
+  "ko-883": {
+   "answer": "Korean grammar",
+   "title": "Korean grammar",
+   "url": "https://en.wikipedia.org/wiki/Korean_grammar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-884": {
+   "answer": "Korean honorifics",
+   "title": "Korean honorifics",
+   "url": "https://en.wikipedia.org/wiki/Korean_honorifics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-885": {
+   "answer": "Korean dialects",
+   "title": "Korean dialects",
+   "url": "https://en.wikipedia.org/wiki/Korean_dialects",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-886": {
+   "answer": "differences between North and South Korean",
+   "title": "North–South differences in the Korean language",
+   "url": "https://en.wikipedia.org/wiki/North%E2%80%93South_differences_in_the_Korean_language",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-887": {
+   "answer": "names of the Korean alphabet",
+   "title": "Names of the Korean alphabet",
+   "url": "https://en.wikipedia.org/wiki/Names_of_the_Korean_alphabet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-888": {
+   "answer": "design of the Hangul alphabet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Obsolete Hangul jamo",
+    "Hangul",
+    "Hangul orthography",
+    "Origin of Hangul",
+    "Hangul letter names"
+   ]
+  },
+  "ko-889": {
+   "answer": "Hangul syllable blocks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hangul Syllables",
+    "Hangul consonant and vowel tables",
+    "Hangul",
+    "Hangul orthography",
+    "Korean language"
+   ]
+  },
+  "ko-890": {
+   "answer": "Hangul and literacy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hangul",
+    "Hangul letter names",
+    "Origin of Hangul",
+    "History of Hangul",
+    "Debate on the use of Korean mixed script"
+   ]
+  },
+  "ko-891": {
+   "answer": "spread of Hangul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hangul",
+    "History of Hangul",
+    "Hangul orthography",
+    "Cia-Cia language",
+    "Korean mixed script"
+   ]
+  },
+  "ko-892": {
+   "answer": "official adoption of Hangul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of Hangul",
+    "Hangul",
+    "Hangul orthography",
+    "Romanization of Korean",
+    "Korean language"
+   ]
+  },
+  "ko-893": {
+   "answer": "Hangul Day",
+   "title": "Hangul Day",
+   "url": "https://en.wikipedia.org/wiki/Hangul_Day",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-894": {
+   "answer": "Hanja",
+   "title": "Hanja",
+   "url": "https://en.wikipedia.org/wiki/Hanja",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-895": {
+   "answer": "Korean mixed script",
+   "title": "Korean mixed script",
+   "url": "https://en.wikipedia.org/wiki/Korean_mixed_script",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-896": {
+   "answer": "idu",
+   "title": "Idu script",
+   "url": "https://en.wikipedia.org/wiki/Idu_script",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-897": {
+   "answer": "Sino-Korean vocabulary",
+   "title": "Sino-Korean vocabulary",
+   "url": "https://en.wikipedia.org/wiki/Sino-Korean_vocabulary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-898": {
+   "answer": "loanwords in Korean",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North–South differences in the Korean language",
+    "North Korean standard language",
+    "Koreanic languages",
+    "Sino-Korean vocabulary",
+    "South Korea"
+   ]
+  },
+  "ko-899": {
+   "answer": "romanisation of Korean",
+   "title": "Romanization of Korean",
+   "url": "https://en.wikipedia.org/wiki/Romanization_of_Korean",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Romanisation of Korean"
+  },
+  "ko-900": {
+   "answer": "Revised Romanization and McCune–Reischauer",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "McCune–Reischauer",
+    "Romanization of Korean",
+    "Romanization of Korean (North Korea)",
+    "Revised Romanization of Korean",
+    "List of monarchs of Korea"
+   ]
   }
  }
 }
