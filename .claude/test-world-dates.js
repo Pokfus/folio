@@ -123,9 +123,21 @@ const probe = `
     const dataRows = () => page.locator("#revealInner .dt-k").evaluateAll(keys => keys.map(k =>
       [k.textContent, k.nextElementSibling.firstChild.textContent, [...k.nextElementSibling.querySelectorAll("sup.fn")].map(s => s.dataset.fn)]));
     const originalRows = await dataRows();
+    const color = selector => page.locator(selector).evaluate(el => getComputedStyle(el).color);
+    const answerColor = await color(".answer .val");
     await grade();
     await page.waitForSelector(".date-term");
     assert.match(await question.textContent(), /Natufian camp at Jericho/);
+    const violet = await question.evaluate(el => {
+      const probe = document.createElement("span");
+      probe.style.color = "var(--iris, var(--seenterm))";
+      el.appendChild(probe);
+      const color = getComputedStyle(probe).color;
+      probe.remove();
+      return color;
+    });
+    assert.notEqual(violet, answerColor);
+    assert.equal(await color(".date-term"), violet);
     await page.click("#undoGrade");
     await page.waitForSelector(".date-term", { state: "detached" });
     assert.equal(await page.evaluate(() => datesTest.entryPiles("wh-neolithic").nw), 0);
@@ -139,8 +151,8 @@ const probe = `
     assert.deepEqual(firstReveal.slice(2), original.slice(2));
     assert.deepEqual(await dataRows(), originalRows.slice(1));
     assert.equal(await page.locator(".date-term").textContent(), "Jericho");
-    assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector(".date-term")).color ===
-      getComputedStyle(document.querySelector(".answer .val")).color), true);
+    assert.equal(await color(".date-term"), violet);
+    assert.equal(await color(".answer .val"), answerColor);
     if (process.env.DATE_SHOT) await page.screenshot({ path: process.env.DATE_SHOT });
     await grade();
     await page.waitForSelector(".session-summary");
@@ -193,6 +205,8 @@ const probe = `
     await reveal();
     assert.equal(await page.locator(".blank-graded").textContent(), dates[1].answer);
     assert.equal((await info())[0], dates[1].answer);
+    assert.equal(await color(".date-term"), violet);
+    assert.equal(await color(".answer .val"), answerColor);
     const towerRows = await dataRows();
     assert.deepEqual(towerRows[1], ["Stone tower", "over 8 metres tall", originalRows[1][2]]);
     assert.equal(towerRows[0][1], "c. 10,500 BC");

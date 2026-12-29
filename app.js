@@ -274,8 +274,8 @@
   function worldDateQuestion(source, row) {
     // A year in the title would give away part of the answer.
     const name = source.answer.replace(/ (?:of )?(?:\d{1,2} [A-Z][a-z]+ )?\d{4}$/, "");
-    const red = text => '<span class="date-term">' + esc(text) + '</span>';
-    const term = red(name);
+    const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
+    const term = dateTerm(name);
     const blank = '<span class="blank">_____</span>';
     const { label, before, after, answer } = row;
     if (source.id === "wh-124") {
@@ -300,7 +300,7 @@
     if (main && rest && !/\b(?:such later|his life)\b/.test(rest)) {
       const prefix = main[1];
       if (prefix) heads.unshift(prefix[0].toUpperCase() + prefix.slice(1) + term);
-      else heads.unshift(red(name[0].toUpperCase() + name.slice(1)));
+      else heads.unshift(dateTerm(name[0].toUpperCase() + name.slice(1)));
     }
     const notes = [];
     const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
