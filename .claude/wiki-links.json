@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T17:10Z",
+ "generated": "2026-12-29T17:24Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11168,
-  "redirect-broader": 1037,
-  "redirect-variant": 581,
-  "section-redirect": 247,
-  "none": 1488,
+  "ok": 11224,
+  "redirect-broader": 1047,
+  "redirect-variant": 582,
+  "section-redirect": 256,
+  "none": 1511,
   "disambig-resolved": 113,
   "disambiguation": 117,
-  "list-page": 7,
+  "list-page": 8,
   "undefined": 2,
   "search-match": 12,
   "no-article": 9,
@@ -115223,6 +115223,880 @@
     "Revised Romanization of Korean",
     "List of monarchs of Korea"
    ]
+  },
+  "astro-401": {
+   "answer": "interstellar molecule",
+   "title": null,
+   "url": null,
+   "via": "glossary",
+   "status": "list-page",
+   "from": "Interstellar molecule",
+   "target": "List of interstellar and circumstellar molecules"
+  },
+  "astro-402": {
+   "answer": "H II region",
+   "title": "H II region",
+   "url": "https://en.wikipedia.org/wiki/H_II_region",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-403": {
+   "answer": "emission nebula",
+   "title": "Emission nebula",
+   "url": "https://en.wikipedia.org/wiki/Emission_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-404": {
+   "answer": "reflection nebula",
+   "title": "Reflection nebula",
+   "url": "https://en.wikipedia.org/wiki/Reflection_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-405": {
+   "answer": "dark nebula",
+   "title": "Dark nebula",
+   "url": "https://en.wikipedia.org/wiki/Dark_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-406": {
+   "answer": "21-centimetre line",
+   "title": "Hydrogen line",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen_line",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "21-centimetre line"
+  },
+  "astro-407": {
+   "answer": "phases of the interstellar medium",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Interstellar medium",
+    "Phases of ice",
+    "Solar System",
+    "Interstellar cloud",
+    "Outer space"
+   ]
+  },
+  "astro-408": {
+   "answer": "interstellar magnetic field",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-409": {
+   "answer": "cosmic ray",
+   "title": "Cosmic ray",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_ray",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-410": {
+   "answer": "superbubble",
+   "title": "Superbubble",
+   "url": "https://en.wikipedia.org/wiki/Superbubble",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-411": {
+   "answer": "galactic fountain",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy",
+    "Galactic corona",
+    "Milky Way",
+    "High-velocity cloud",
+    "Abell 2597"
+   ]
+  },
+  "astro-412": {
+   "answer": "astrochemistry",
+   "title": "Astrochemistry",
+   "url": "https://en.wikipedia.org/wiki/Astrochemistry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-413": {
+   "answer": "extinction curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extinction (astronomy)",
+    "Photometry (astronomy)",
+    "Glossary of astronomy",
+    "Asterism (astronomy)",
+    "Supernova"
+   ]
+  },
+  "astro-414": {
+   "answer": "interstellar polarisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic dust",
+    "3I/ATLAS",
+    "Astrophysical maser",
+    "Cosmic microwave background",
+    "Polarization (waves)"
+   ]
+  },
+  "astro-415": {
+   "answer": "interstellar matter cycle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic dust",
+    "Sun",
+    "List of unsolved problems in astronomy",
+    "Glossary of astronomy",
+    "Astronomy"
+   ]
+  },
+  "astro-416": {
+   "answer": "nuclear fusion",
+   "title": "Nuclear fusion",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_fusion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-417": {
+   "answer": "nuclear binding energy",
+   "title": "Nuclear binding energy",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-418": {
+   "answer": "quantum tunnelling",
+   "title": "Quantum tunnelling",
+   "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-419": {
+   "answer": "CNO cycle",
+   "title": "CNO cycle",
+   "url": "https://en.wikipedia.org/wiki/CNO_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-420": {
+   "answer": "hydrogen burning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Hydrogen burning",
+   "target": "Stellar nucleosynthesis#Hydrogen fusion"
+  },
+  "astro-421": {
+   "answer": "triple-alpha process",
+   "title": "Triple-alpha process",
+   "url": "https://en.wikipedia.org/wiki/Triple-alpha_process",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-422": {
+   "answer": "helium burning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-423": {
+   "answer": "advanced burning stages",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Carbon-burning process",
+    "Silicon-burning process",
+    "Stellar nucleosynthesis",
+    "Glossary of astronomy",
+    "Stellar evolution"
+   ]
+  },
+  "astro-424": {
+   "answer": "silicon burning",
+   "title": "Silicon-burning process",
+   "url": "https://en.wikipedia.org/wiki/Silicon-burning_process",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Silicon burning"
+  },
+  "astro-425": {
+   "answer": "iron peak",
+   "title": "Iron peak",
+   "url": "https://en.wikipedia.org/wiki/Iron_peak",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-426": {
+   "answer": "s-process",
+   "title": "S-process",
+   "url": "https://en.wikipedia.org/wiki/S-process",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-427": {
+   "answer": "r-process",
+   "title": "R-process",
+   "url": "https://en.wikipedia.org/wiki/R-process",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-428": {
+   "answer": "gold",
+   "title": "Gold",
+   "url": "https://en.wikipedia.org/wiki/Gold",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-429": {
+   "answer": "mass-8 gap",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar black hole",
+    "List of lower mass gap objects",
+    "WISPIT 2",
+    "AS 209",
+    "Glossary of astronomy"
+   ]
+  },
+  "astro-430": {
+   "answer": "carbon",
+   "title": "Carbon",
+   "url": "https://en.wikipedia.org/wiki/Carbon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-431": {
+   "answer": "oxygen",
+   "title": "Oxygen",
+   "url": "https://en.wikipedia.org/wiki/Oxygen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-432": {
+   "answer": "cosmic abundance",
+   "title": "Abundance of the chemical elements",
+   "url": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cosmic abundance"
+  },
+  "astro-433": {
+   "answer": "age–metallicity relation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Metallicity",
+    "List of unsolved problems in astronomy",
+    "Astronomy",
+    "Epsilon Eridani",
+    "List of largest stars"
+   ]
+  },
+  "astro-434": {
+   "answer": "cosmic ray spallation",
+   "title": "Cosmic ray spallation",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_ray_spallation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-435": {
+   "answer": "nova nucleosynthesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar nucleosynthesis",
+    "Nucleosynthesis",
+    "Quark-nova",
+    "Supernova",
+    "Outline of astronomy"
+   ]
+  },
+  "astro-436": {
+   "answer": "galactic chemical evolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extinction (astronomy)",
+    "Glossary of astronomy",
+    "Galactic habitable zone",
+    "List of unsolved problems in astronomy",
+    "Outline of astronomy"
+   ]
+  },
+  "astro-437": {
+   "answer": "chemical tagging",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yuan-Sen Ting",
+    "Joss Bland-Hawthorn",
+    "HAT-P-4",
+    "HD 20367",
+    "(α/Fe) versus (Fe/H) diagram"
+   ]
+  },
+  "astro-438": {
+   "answer": "stellar neutrino",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Neutrino astronomy",
+    "Stellar classification",
+    "Astronomy",
+    "Stellar nucleosynthesis",
+    "Astrophysics"
+   ]
+  },
+  "astro-439": {
+   "answer": "radiative diffusion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Radiative zone",
+    "Astronomy",
+    "Radiative levitation",
+    "Opacity",
+    "Diffusion damping"
+   ]
+  },
+  "astro-440": {
+   "answer": "nuclear timescale",
+   "title": "Nuclear timescale",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_timescale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-441": {
+   "answer": "hydrogen shell burning",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Red giant",
+    "Asymptotic giant branch",
+    "Stellar nucleosynthesis",
+    "Helium flash",
+    "Deuterium fusion"
+   ]
+  },
+  "astro-442": {
+   "answer": "red giant",
+   "title": "Red giant",
+   "url": "https://en.wikipedia.org/wiki/Red_giant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-443": {
+   "answer": "helium flash",
+   "title": "Helium flash",
+   "url": "https://en.wikipedia.org/wiki/Helium_flash",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-444": {
+   "answer": "subgiant branch",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Subgiant branch",
+   "target": "Subgiant#Subgiant branch"
+  },
+  "astro-445": {
+   "answer": "thermal pulse",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Thermal pulse",
+   "target": "Asymptotic giant branch#AGB stage"
+  },
+  "astro-446": {
+   "answer": "dredge-up",
+   "title": "Dredge-up",
+   "url": "https://en.wikipedia.org/wiki/Dredge-up",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-447": {
+   "answer": "stellar mass loss",
+   "title": "Stellar mass loss",
+   "url": "https://en.wikipedia.org/wiki/Stellar_mass_loss",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-448": {
+   "answer": "planetary nebula",
+   "title": "Planetary nebula",
+   "url": "https://en.wikipedia.org/wiki/Planetary_nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-449": {
+   "answer": "Dumbbell Nebula",
+   "title": "Dumbbell Nebula",
+   "url": "https://en.wikipedia.org/wiki/Dumbbell_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-450": {
+   "answer": "Ring Nebula",
+   "title": "Ring Nebula",
+   "url": "https://en.wikipedia.org/wiki/Ring_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-451": {
+   "answer": "white dwarf",
+   "title": "White dwarf",
+   "url": "https://en.wikipedia.org/wiki/White_dwarf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-452": {
+   "answer": "electron degeneracy pressure",
+   "title": "Electron degeneracy pressure",
+   "url": "https://en.wikipedia.org/wiki/Electron_degeneracy_pressure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-453": {
+   "answer": "Chandrasekhar limit",
+   "title": "Chandrasekhar limit",
+   "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-454": {
+   "answer": "white dwarf luminosity function",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "White dwarf luminosity function",
+   "target": "Luminosity function (astronomy)#White dwarf luminosity function"
+  },
+  "astro-455": {
+   "answer": "future of the Sun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Future of the Sun",
+   "target": "Sun#Life phases"
+  },
+  "astro-456": {
+   "answer": "future of Earth",
+   "title": "Future of Earth",
+   "url": "https://en.wikipedia.org/wiki/Future_of_Earth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-457": {
+   "answer": "carbon star",
+   "title": "Carbon star",
+   "url": "https://en.wikipedia.org/wiki/Carbon_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-458": {
+   "answer": "OH/IR star",
+   "title": "OH/IR star",
+   "url": "https://en.wikipedia.org/wiki/OH%2FIR_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-459": {
+   "answer": "post-AGB star",
+   "title": "Post-AGB star",
+   "url": "https://en.wikipedia.org/wiki/Post-AGB_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-460": {
+   "answer": "initial–final mass relation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of unsolved problems in astronomy",
+    "Astronomy",
+    "Glossary of astronomy",
+    "Star",
+    "Chandrasekhar limit"
+   ]
+  },
+  "astro-461": {
+   "answer": "supernova",
+   "title": "Supernova",
+   "url": "https://en.wikipedia.org/wiki/Supernova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-462": {
+   "answer": "core-collapse supernova",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Core-collapse supernova",
+   "target": "Supernova#Core collapse"
+  },
+  "astro-463": {
+   "answer": "Type Ia supernova",
+   "title": "Type Ia supernova",
+   "url": "https://en.wikipedia.org/wiki/Type_Ia_supernova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-464": {
+   "answer": "supernova classification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Supernova",
+    "Type Ia supernova",
+    "History of supernova observation",
+    "Guest star (astronomy)",
+    "Stellar classification"
+   ]
+  },
+  "astro-465": {
+   "answer": "Type Ia supernova progenitor",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Type Ia supernova",
+    "Kepler's Supernova",
+    "Supernova",
+    "Type II supernova",
+    "Type Ib and Ic supernovae"
+   ]
+  },
+  "astro-466": {
+   "answer": "supernova light curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-467": {
+   "answer": "Supernova 1987A",
+   "title": "SN 1987A",
+   "url": "https://en.wikipedia.org/wiki/SN_1987A",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Supernova 1987A"
+  },
+  "astro-468": {
+   "answer": "historical supernova",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kepler's Supernova",
+    "Supernova",
+    "SN 1572",
+    "Historical astronomy",
+    "History of supernova observation"
+   ]
+  },
+  "astro-469": {
+   "answer": "supernova remnant",
+   "title": "Supernova remnant",
+   "url": "https://en.wikipedia.org/wiki/Supernova_remnant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-470": {
+   "answer": "Crab Nebula",
+   "title": "Crab Nebula",
+   "url": "https://en.wikipedia.org/wiki/Crab_Nebula",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-471": {
+   "answer": "Cassiopeia A",
+   "title": "Cassiopeia A",
+   "url": "https://en.wikipedia.org/wiki/Cassiopeia_A",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-472": {
+   "answer": "neutron star",
+   "title": "Neutron star",
+   "url": "https://en.wikipedia.org/wiki/Neutron_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-473": {
+   "answer": "neutron star matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Strange star",
+    "Quark star",
+    "Neutron star",
+    "Black hole",
+    "Compact object"
+   ]
+  },
+  "astro-474": {
+   "answer": "pulsar",
+   "title": "Pulsar",
+   "url": "https://en.wikipedia.org/wiki/Pulsar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-475": {
+   "answer": "PSR B1919+21",
+   "title": "PSR B1919+21",
+   "url": "https://en.wikipedia.org/wiki/PSR_B1919%2B21",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-476": {
+   "answer": "millisecond pulsar",
+   "title": "Millisecond pulsar",
+   "url": "https://en.wikipedia.org/wiki/Millisecond_pulsar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-477": {
+   "answer": "magnetar",
+   "title": "Magnetar",
+   "url": "https://en.wikipedia.org/wiki/Magnetar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-478": {
+   "answer": "pulsar timing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Pulsar timing",
+   "target": "Methods of detecting exoplanets#Pulsar timing"
+  },
+  "astro-479": {
+   "answer": "Hulse–Taylor binary",
+   "title": "Hulse–Taylor pulsar",
+   "url": "https://en.wikipedia.org/wiki/Hulse%E2%80%93Taylor_pulsar",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hulse–Taylor binary"
+  },
+  "astro-480": {
+   "answer": "neutron star merger",
+   "title": "Neutron star merger",
+   "url": "https://en.wikipedia.org/wiki/Neutron_star_merger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-481": {
+   "answer": "kilonova",
+   "title": "Kilonova",
+   "url": "https://en.wikipedia.org/wiki/Kilonova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-482": {
+   "answer": "black hole",
+   "title": "Black hole",
+   "url": "https://en.wikipedia.org/wiki/Black_hole",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-483": {
+   "answer": "event horizon",
+   "title": "Event horizon",
+   "url": "https://en.wikipedia.org/wiki/Event_horizon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-484": {
+   "answer": "stellar-mass black hole",
+   "title": "Stellar black hole",
+   "url": "https://en.wikipedia.org/wiki/Stellar_black_hole",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Stellar-mass black hole"
+  },
+  "astro-485": {
+   "answer": "X-ray binary",
+   "title": "X-ray binary",
+   "url": "https://en.wikipedia.org/wiki/X-ray_binary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-486": {
+   "answer": "accretion disc",
+   "title": "Accretion disk",
+   "url": "https://en.wikipedia.org/wiki/Accretion_disk",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Accretion disc"
+  },
+  "astro-487": {
+   "answer": "hypernova",
+   "title": "Hypernova",
+   "url": "https://en.wikipedia.org/wiki/Hypernova",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-488": {
+   "answer": "gamma-ray burst",
+   "title": "Gamma-ray burst",
+   "url": "https://en.wikipedia.org/wiki/Gamma-ray_burst",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-489": {
+   "answer": "stellar remnant",
+   "title": "Compact object",
+   "url": "https://en.wikipedia.org/wiki/Compact_object",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Stellar remnant"
+  },
+  "astro-490": {
+   "answer": "strong-field test of gravity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gravity",
+    "Tests of general relativity",
+    "Quantum gravity",
+    "Equivalence principle",
+    "Newton's law of universal gravitation"
+   ]
+  },
+  "astro-491": {
+   "answer": "exoplanet",
+   "title": "Exoplanet",
+   "url": "https://en.wikipedia.org/wiki/Exoplanet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-492": {
+   "answer": "PSR B1257+12",
+   "title": "PSR B1257+12",
+   "url": "https://en.wikipedia.org/wiki/PSR_B1257%2B12",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-493": {
+   "answer": "51 Pegasi b",
+   "title": "51 Pegasi b",
+   "url": "https://en.wikipedia.org/wiki/51_Pegasi_b",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-494": {
+   "answer": "radial velocity method",
+   "title": "Doppler spectroscopy",
+   "url": "https://en.wikipedia.org/wiki/Doppler_spectroscopy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Radial velocity method"
+  },
+  "astro-495": {
+   "answer": "transit method",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Transit method",
+   "target": "Methods of detecting exoplanets#Transit photometry"
+  },
+  "astro-496": {
+   "answer": "Kepler space telescope",
+   "title": "Kepler space telescope",
+   "url": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-497": {
+   "answer": "TESS",
+   "title": "Transiting Exoplanet Survey Satellite",
+   "url": "https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "TESS"
+  },
+  "astro-498": {
+   "answer": "transit timing variation",
+   "title": "Transit-timing variation",
+   "url": "https://en.wikipedia.org/wiki/Transit-timing_variation",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Transit timing variation"
+  },
+  "astro-499": {
+   "answer": "direct imaging",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Direct imaging",
+   "target": "Methods of detecting exoplanets#Direct imaging"
+  },
+  "astro-500": {
+   "answer": "gravitational microlensing",
+   "title": "Gravitational microlensing",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_microlensing",
+   "via": "glossary",
+   "status": "ok"
   },
   "bio-401": {
    "answer": "group selection",
