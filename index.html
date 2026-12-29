@@ -67,6 +67,29 @@
       <linearGradient id="spark-gold" x2="0" y2="1">
         <stop stop-color="#ffef70"/><stop offset=".3" stop-color="#ffdf32"/><stop offset=".8" stop-color="#ffca12"/><stop offset="1" stop-color="#ffa407"/>
       </linearGradient>
+      <!-- Tile awards share a 48-unit face. The sparkles can move independently of the stamp. -->
+      <linearGradient id="spark-jade" x2=".28" y2="1">
+        <stop stop-color="#37E891"/><stop offset="1" stop-color="#00A96A"/>
+      </linearGradient>
+      <g id="spark-check">
+        <circle cx="24" cy="25" r="21" fill="#087454"/>
+        <circle cx="24" cy="22.5" r="20" fill="url(#spark-jade)" stroke="#07845D" stroke-width="2"/>
+        <path d="M7 22A17 17 0 0 1 39 15" fill="none" stroke="#92FFC7" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M14 24L21 31 34 17" fill="none" stroke="#008350" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M14 22L21 29 34 15" fill="none" stroke="#FFF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <path id="spark-star-edge" d="M21 5Q24 -1 27 5L32 14 42 15.5Q49 16.5 44 22L37 29 38.5 39Q39.5 45 33.5 42L24 37 14.5 42Q8.5 45 9.5 39L11 29 4 22Q-1 16.5 6 15.5L16 14Z"/>
+      <g id="spark-star">
+        <use href="#spark-star-edge" y="2.5" fill="#D67800" stroke="#AC4F02" stroke-width="2.2"/>
+        <use href="#spark-star-edge" fill="url(#spark-gold)" stroke="#D47200" stroke-width="2.2"/>
+        <path d="M24 4L24 23 16 15Z M5 18L24 23 12 28Z M24 23L24 36 12 41Z" fill="#FFF894"/>
+        <path d="M24 23L32 15 43 17Z M24 23L36 28 37 40Z M24 23L12 28 11 40Z" fill="#FFAD07"/>
+        <path d="M7 18L17.6 16 23 6" fill="none" stroke="#FFFFDA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="spark-gleams" fill="currentColor">
+        <path d="M-5 5Q-4 11 0 12Q-4 13 -5 19Q-6 13 -10 12Q-6 11 -5 5M49 32Q50 37 54 38Q50 39 49 44Q48 39 44 38Q48 37 49 32"/>
+        <circle cx="43" cy="6" r="2.5"/><circle cx="-3" cy="33" r="2"/>
+      </g>
       <linearGradient id="spark-shade" x2="0" y2="1">
         <stop stop-color="#55001f" stop-opacity=".45"/><stop offset="1" stop-color="#55001f" stop-opacity="0"/>
       </linearGradient>

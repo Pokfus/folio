@@ -986,11 +986,18 @@ Wei towns, so Joseon's took `Six_Garrisons_of_Joseon`. Only Gyeongbokgung's Atla
 ## What the fifty-first to sixtieth tens found (Dec 2026)
 
 `ko-501`–`ko-600` finish the Imjin War, cover the Manchu invasions, court factions and Silhak,
-and open the society and economy deck. The next card is `ko-601`. Of the 100 answer terms, 97 are
+and open the society and economy deck. Of the 100 answer terms, 97 are
 new to the glossary. Yi Sun-sin and the Battle of Noryang share entries with `jp-400` and `jp-401`.
 The embassies to the Qing in `ko-532` use `Joseon_missions_to_China`, which already has the alias
 *yeonhaengsa* for `cnh-797`. Use *Prince Sado* in the prose since *sado* also means the Japanese
 tea ceremony. An Jeong-bok joins An Hyang and An Gyeon in `ARTICLE_IS_NAME`.
+
+`ko-601`–`ko-700` finish the society and economy deck, cover the opening of Korea, the Korean
+Empire and colonial rule, and begin the resistance deck. The next card is `ko-701`. These cards
+add 79 glossary terms, revise 16 and share five unchanged entries. The Imo Incident in `ko-625`
+is the soldiers’ revolt of 1882. The death of Crown Prince Sado in 1762 retains the separate
+entry *Imo tragedy*. The Righteous Army movement in `ko-651` covers the years from 1895 to 1910,
+while *righteous armies* also covers volunteers who fought during the Imjin War.
 
 ## Living beside the other collections
 
@@ -1730,119 +1737,119 @@ where its findings go.
     ko-598  The purchase of yangban status — gongmyeongcheop
     ko-599  Population growth in later Joseon
     ko-600  Village society in Joseon — hyangyak
-    ko-601  Popular culture in later Joseon
+    ko-601  Popular culture in later Joseon — Namsadang nori
     ko-602  Pansori
-    ko-603  Talchum and mask dance
-    ko-604  Genre painting
+    ko-603  Talchum and mask dance — talchum
+    ko-604  Genre painting — pungsokhwa
     ko-605  Kim Hongdo
     ko-606  Sin Yunbok
-    ko-607  Vernacular fiction in Joseon
+    ko-607  Vernacular fiction in Joseon — Tale of Hong Gildong
     ko-608  The Tale of Chunhyang
-    ko-609  Women's writing in Joseon
-    ko-610  Joseon's shifting social order
+    ko-609  Women's writing in Joseon — Hanjungnok
+    ko-610  Joseon's shifting social order — Yangbanjeon
 
 ### Crisis and opening — `ko-opening`
 
-    ko-611  The nineteenth-century crisis in Joseon
-    ko-612  Peasant unrest in nineteenth-century Korea
+    ko-611  The nineteenth-century crisis in Joseon — samjeong
+    ko-612  Peasant unrest in nineteenth-century Korea — minran
     ko-613  The Hong Gyeongnae rebellion
-    ko-614  The 1862 peasant uprisings
+    ko-614  The 1862 peasant uprisings — Imsul uprisings
     ko-615  Donghak
     ko-616  Choe Jeu
-    ko-617  The Daewongun
-    ko-618  The Daewongun's reforms
-    ko-619  The persecution of 1866
+    ko-617  The Daewongun — Heungseon Daewongun
+    ko-618  The Daewongun's reforms — suppression of the seowon
+    ko-619  The persecution of 1866 — Byeongin persecution
     ko-620  The French and American expeditions to Korea
-    ko-621  Joseon's isolation policy
+    ko-621  Joseon's isolation policy — cheokhwabi
     ko-622  Queen Min
     ko-623  The Treaty of Ganghwa
-    ko-624  The opening of Korea
+    ko-624  The opening of Korea — Korea–United States Treaty of 1882
     ko-625  The Imo Incident
     ko-626  The Gapsin Coup
     ko-627  Kim Ok-gyun and the enlightenment party
-    ko-628  Chinese and Japanese rivalry in Korea
+    ko-628  Chinese and Japanese rivalry in Korea — Convention of Tientsin
     ko-629  The Donghak Peasant Revolution
-    ko-630  The First Sino-Japanese War and Korea
+    ko-630  The First Sino-Japanese War and Korea — First Sino-Japanese War
 
 ## Empire, Colony and Division
 
 ### The Korean Empire and annexation — `ko-empire`
 
     ko-631  The Gabo Reforms
-    ko-632  The assassination of Queen Min
-    ko-633  The king's flight to the Russian legation
+    ko-632  The assassination of Queen Min — Eulmi Incident
+    ko-633  The king's flight to the Russian legation — Agwan Pacheon
     ko-634  The Korean Empire
-    ko-635  Emperor Gojong
+    ko-635  Emperor Gojong — Gojong of Korea
     ko-636  The Gwangmu Reforms
-    ko-637  Modernisation under the Korean Empire
+    ko-637  Modernisation under the Korean Empire — Gyeongin Line
     ko-638  The Independence Club
     ko-639  Seo Jaepil
     ko-640  The Independent newspaper
-    ko-641  Korea between Russia and Japan
+    ko-641  Korea between Russia and Japan — Nishi–Rosen Agreement
     ko-642  The Russo-Japanese War and Korea
     ko-643  The 1904 protocol
     ko-644  The Taft-Katsura memorandum
     ko-645  The Eulsa Treaty of 1905
     ko-646  The Japanese protectorate over Korea
-    ko-647  Ito Hirobumi as resident-general
+    ko-647  Ito Hirobumi as resident-general — Itō Hirobumi
     ko-648  The Hague Secret Emissary Affair
     ko-649  The abdication of Gojong
     ko-650  The disbanding of the Korean army
     ko-651  The Righteous Army movement
-    ko-652  An Junggeun
+    ko-652  An Junggeun — Ahn Jung-geun
     ko-653  The assassination of Ito Hirobumi
-    ko-654  The annexation of 1910
-    ko-655  How the annexation was justified and contested
+    ko-654  The annexation of 1910 — Japan–Korea Treaty of 1910
+    ko-655  How the annexation was justified and contested — legality of the annexation of Korea
 
 ### Colonial rule — `ko-colonialrule`
 
     ko-656  Japanese colonial rule in Korea
     ko-657  The Government-General of Korea
-    ko-658  The military police period
-    ko-659  The land survey of 1910 to 1918
-    ko-660  Colonial land ownership
+    ko-658  The military police period — military rule in colonial Korea
+    ko-659  The land survey of 1910 to 1918 — Land Survey Project
+    ko-660  Colonial land ownership — tenant farming in colonial Korea
     ko-661  The Oriental Development Company
-    ko-662  Colonial economic policy in Korea
-    ko-663  The rice export policy
-    ko-664  Industrialisation in colonial Korea
-    ko-665  Colonial infrastructure in Korea
-    ko-666  Colonial education policy
-    ko-667  The Japanese language in Korean schools
-    ko-668  Colonial law and policing
-    ko-669  The colonial press in Korea
+    ko-662  Colonial economic policy in Korea — Company Ordinance
+    ko-663  The rice export policy — Rice Production Increase Plan
+    ko-664  Industrialisation in colonial Korea — Chōsen Nitrogen Fertiliser Company
+    ko-665  Colonial infrastructure in Korea — Gyeongbu Line
+    ko-666  Colonial education policy — Korean Education Ordinance
+    ko-667  The Japanese language in Korean schools — common schools in colonial Korea
+    ko-668  Colonial law and policing — police summary judgement in Korea
+    ko-669  The colonial press in Korea — Dong-A Ilbo
     ko-670  The cultural rule period
-    ko-671  Korean business under colonial rule
-    ko-672  Korean labour under colonial rule
-    ko-673  Migration out of colonial Korea
-    ko-674  Koreans in Japan
-    ko-675  Koreans in Manchuria
-    ko-676  The wartime mobilisation of Korea
-    ko-677  Forced labour
-    ko-678  The name-change policy
+    ko-671  Korean business under colonial rule — Gyeongseong Spinning and Weaving Company
+    ko-672  Korean labour under colonial rule — Wonsan general strike
+    ko-673  Migration out of colonial Korea — emigration from colonial Korea
+    ko-674  Koreans in Japan — Zainichi Koreans
+    ko-675  Koreans in Manchuria — Gando
+    ko-676  The wartime mobilisation of Korea — National Mobilization Law
+    ko-677  Forced labour — Korean forced labour
+    ko-678  The name-change policy — Sōshi-kaimei
     ko-679  Shinto shrine worship in Korea
-    ko-680  Conscription of Koreans
+    ko-680  Conscription of Koreans — conscription of Koreans into the Japanese military
     ko-681  The comfort women system
-    ko-682  The historical record of the comfort women
-    ko-683  Colonial collaboration
-    ko-684  The debate over colonial modernity
-    ko-685  What the colonial period did to Korea
+    ko-682  The historical record of the comfort women — Kim Hak-sun
+    ko-683  Colonial collaboration — chinilpa
+    ko-684  The debate over colonial modernity — colonial modernisation theory
+    ko-685  What the colonial period did to Korea — colonial legacy in Korea
 
 ### Resistance and the independence movement — `ko-resistance`
 
     ko-686  The Korean independence movement
     ko-687  The March First Movement
-    ko-688  The Declaration of Independence of 1919
-    ko-689  The suppression of the March First Movement
-    ko-690  The Provisional Government in Shanghai
+    ko-688  The Declaration of Independence of 1919 — Korean Declaration of Independence
+    ko-689  The suppression of the March First Movement — Jeamni massacre
+    ko-690  The Provisional Government in Shanghai — Provisional Government of the Republic of Korea
     ko-691  Syngman Rhee and the Provisional Government
     ko-692  Kim Ku
-    ko-693  Armed resistance in Manchuria
+    ko-693  Armed resistance in Manchuria — Battle of Bongo-dong
     ko-694  The Battle of Cheongsanri
     ko-695  The Korean Liberation Army
-    ko-696  Communist resistance in Korea
-    ko-697  Kim Il-sung's guerrilla activity
-    ko-698  The historical record of Kim Il-sung's activity
-    ko-699  Student movements in colonial Korea
+    ko-696  Communist resistance in Korea — Communist Party of Korea
+    ko-697  Kim Il-sung's guerrilla activity — Battle of Pochonbo
+    ko-698  The historical record of Kim Il-sung's activity — Northeast Anti-Japanese United Army
+    ko-699  Student movements in colonial Korea — June Tenth Movement
     ko-700  The Gwangju Student Movement of 1929
     ko-701  Cultural nationalism
     ko-702  The Korean Language Society
