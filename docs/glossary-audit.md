@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2438 · ongoing.** 17,834 terms, 498 complete, 553 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2439 · ongoing.** 17,834 terms, 501 complete, 550 in research, 194 blocked, 16,589 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-601`–`ps-700` each have one unambiguous glossary match. They add 99 terms to the screening queue and update the shared entry for *Dementia*. Using *Midlife* for the stage of adulthood keeps the historical period *Middle Ages* separate. The article for scaffolding concerns support for learners.
 
@@ -66,7 +66,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-007 at Dunhuang Star Chart (`Dunhuang_Star_Chart`), followed by Dōtaku and Ear stela. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-007 at Early American currency (`Early_American_currency`), then Earth and Echinus. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1033,3 +1033,13 @@ The register has 17,834 terms, 498 complete, 553 in research, 194 blocked and 16
 **29 December 2026 · 1.2438 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Compared both date readers across all 17,834 terms. Three results changed. The glossary sorts the disputed period of the Didarganj Yakshi from the 3rd century BCE. Card in-146 now gives the span of the proposed centuries as c. 300 BCE – 200 CE, keeping the find in 1917 separate. The Library takes 1463 from the lunar date for Dongguk jido and c. 1400 BCE from the Dream Stele. A numbered month and day without a calendar year supply no cutoff. Added regression cases and preserved the original reviews. No queue changes.
 
 The full popup check on 1.2437 matched all 1,245 reviewed entries, 628 headings with dates and 8,493 citation markers at each width. Rechecked the corrected card and its popup at both widths in both themes. All 40 date rows on the ten cards revised since 1.2432 display citations. The inference check still fails at 1,938 rows against the 1,553 ceiling. Comparing the list to main at d00558096 found four removals and no additions. Including explicit citations leaves 1,629 against 1,633 on main. The generated index for Who is this? passes with 513 cards here. The missing Home tile remains separate. Resume with Dunhuang Star Chart in object-007.
+
+**29 December 2026 · 1.2439 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Reassessed three more entries with five sentences each, 105, 106 and 106 rendered words and 11 open references. Verified the three popups and both cards in light and dark themes at 390 and 1280 pixels, including keyboard navigation, citation returns, scrolling, illustration credits and the Mogao map controls.
+
+* **Dunhuang Star Chart.** The 2009 article favours 649–684 CE from the treatment of two emperors’ names. Kept the competing dates. The paper counts 1,339 stars and the International Dunhuang Programme counts 1,345, both in 257 groups. Avoided their inconsistent scroll lengths and distinguished Wang Yuanlu’s discovery from Stein’s acquisition. Reused the polar scan on cnh-982. Corrected the comparison with Su Song’s maps printed in 1094 and separated the British Library from Great Britain.
+* **Dōtaku.** Tokyo J-37433 and Met 18.68 illustrate the span c. 200 BCE – 200 CE, distinct from the disputed limits of the Yayoi period. Checked Daderot’s CC0 photograph against the catalogue and kept the Kagawa findspot uncertain. Removed the link from Kamo-Iwakura to the statesman on jp-036 and in the popup.
+* **Ear stela.** The Met’s account dates most examples to the New Kingdom or later and distinguishes model ears. Removed those aliases. Checked Petrie’s nos. 25 and 49 and the Irish tablet 1908:518. The separate model at the Met and Roman votive ears on Commons would mislead. Kept the existing Wikipedia omission and excluded a modern Egypt link.
+
+Run 52581622623 failed dates, both phone steps and all seven shards. Its Atlas frame gate passed. All 26 failing browser suites also failed on main in 52576760632, which additionally failed Atlas stages, the frame gate and the generated portrait check.
+
+The 17,834 terms include 501 complete, 550 in research, 194 blocked and 16,589 screened only. Objects have 384 complete and 434 in research. Object-007 has 24 complete, 15 in research and one screened only. Restored 221 approvals, leaving 676 including 126 blocked. Next is Early American currency (`Early_American_currency`), then Earth and Echinus.

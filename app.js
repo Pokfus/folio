@@ -1882,7 +1882,9 @@
     "gr-648": ["Ancient_Rome"], // Rome is the modern findspot and museum location of the Lancellotti copy.
     Donation_stela: ["Libya", "Egypt"], "eg-525": ["Libya"], // Local Libyan rulers in ancient Egypt.
     Dream_Stele: ["Sphinx"],
-    Dunhuang_Star_Chart: ["Great_Britain"],
+    Dunhuang_Star_Chart: ["Great_Britain"], "cnh-982": ["Great_Britain"], // British Library.
+    "Dōtaku": ["Iwakura_Tomomi"], "jp-036": ["Iwakura_Tomomi"], // The Kamo-Iwakura findspot.
+    Ear_stela: ["Egypt"], // Ancient temples.
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],

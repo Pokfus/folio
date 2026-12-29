@@ -18970,7 +18970,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tachikawa_Loam": "earliest accepted occupation c. 38,000 years ago",
 "Mumun_pottery_culture": "c. 1500 – 300 BCE",
 "Yayoi_pottery": "Yayoi c. 800 BCE – 250 CE by the longer chronology",
-"Dōtaku": "c. 300 BCE – 300 CE",
+"Dōtaku": "Yayoi examples, c. 200 BCE – 200 CE",
 "Yoshinogari": "c. 300 BCE – 300 CE",
 "Wa_(Japan)": "1st – 7th century CE",
 "Hou_Han_shu": "compiled 5th century CE",
@@ -21281,7 +21281,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Wujing_Zongyao": "1044",
 "Heilongjiang_hand_cannon": "c. 1288",
 "Dream_Pool_Essays": "c. 1088",
-"Dunhuang_Star_Chart": "c. 649 – 684 CE",
+"Dunhuang_Star_Chart": "c. 649 – 684 CE (disputed)",
 "Beijing_Ancient_Observatory": "Ming–Qing",
 "SN_185": "185 CE",
 "Taichu_calendar": "104 BCE – 85 CE",
@@ -26598,7 +26598,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Flashbulb_memory": "Term introduced 1977",
 "Emotional_intelligence": "Influential account published 1990",
 "Donation_stela": "Examples from c. 945 – 525 BCE",
-"Dream_Stele": "Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)"
+"Dream_Stele": "Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)",
+"Ear_stela": "Mainly New Kingdom (c. 1550 – 1070 BCE) and later"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34572,7 +34573,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Barque_shrine": ["bark shrine","barque chapel","bark chapel","barque station"],
 "Dakhla_Stela": ["Dakhla Stela","Dakhleh Stela","Large Dakhla Stela","Dakhla stela"],
 "Offering_formula": ["offering formula","hetep-di-nesu","hotep-di-nesu","htp-di-nsw","an offering which the king gives"],
-"Ear_stela": ["ear stela","ear stelae","ear tablet","votive ear","votive ears"],
+"Ear_stela": ["ear stela","ear stelae","ear tablet","ear tablets"],
 "African_sacred_ibis": ["sacred ibis","sacred ibises","Threskiornis aethiopicus","ibises"],
 "Sacred_bull": ["sacred bull","sacred bulls"],
 "Djed": ["djed","djed pillar","djed column","djed amulet"],
