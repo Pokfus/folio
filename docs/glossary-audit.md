@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2448 · ongoing.** 18,032 terms, 525 complete, 526 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2449 · ongoing.** 18,032 terms, 525 complete, 526 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -1128,3 +1128,5 @@ The 18,032 terms include 522 complete, 529 in research, 194 blocked and 16,787 s
 * **Figured ostracon.** Many Theban examples can only be dated to the New Kingdom, c. 1550–1069 BCE. Haring explains why finer divisions by style are unreliable. On eg-943 retained each museum’s dating for the dancer and royal hunt. The photograph of Brooklyn 37.51E shows a different stone of unknown findspot. Replaced the inaccessible Chicago picture and checked all four rows of the new comparison.
 
 The 18,032 terms include 525 complete, 526 in research, 194 blocked and 16,787 screened only. Objects have 408 complete and 410 in research. Object-008 has 13 complete, 26 in research and one screened only. Restored 245 approvals, leaving 652 including 126 blocked. Next is Firecracker (`Firecracker`), then Four Treasures of the Study and Frieze.
+
+**29 December 2026 · 1.2449 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated main a2f856247 (#1297). Retained the Didarganj and Library changes alongside the revised data questions, full answer row removal and the new History and Science test. All 26,148 data questions passed the merged suite, including full row removal and the 20–34 word checks. The register matched 1.2448 byte for byte. Resume at Firecracker.
