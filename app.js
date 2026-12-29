@@ -1502,6 +1502,43 @@
     Aegis: ["Greece", "Libya"], // Ancient regions in Homer and Herodotus.
     "jp-891": ["Manchuria"], // Manchurian elm.
     "astro-232": ["Centaur"], // The small bodies orbiting among the giant planets.
+    // Stellar names, spacecraft and physical processes that share names with unrelated entries.
+    "astro-309": ["Marcus_Atilius_Regulus", "Equator"],
+    "astro-315": ["Johannes_Kepler"],
+    "astro-316": ["Amplitude"],
+    "astro-317": ["Gaia"],
+    "astro-318": ["Gaia"],
+    "astro-327": ["Gaia"],
+    "astro-328": ["Pulse_(legume)"],
+    "astro-329": ["Gaia"],
+    "astro-332": ["Historiē"],
+    "astro-343": ["Plough"],
+    "astro-346": ["Evolution"],
+    "astro-347": ["Somatosensory_system"],
+    "astro-350": ["Plough"],
+    "astro-353": ["Cancer"],
+    "astro-354": ["Gaia"],
+    "astro-355": ["Gaia"],
+    "astro-356": ["Hercules"],
+    "astro-358": ["Evolution"],
+    "astro-360": ["Plough"],
+    "astro-362": ["River_delta", "Pulse_(legume)"],
+    "astro-365": ["Mirabai"],
+    "astro-370": ["United_States"],
+    "astro-377": ["Equator"],
+    "astro-380": ["Evolution"],
+    "astro-389": ["Evolution"],
+    "astro-392": ["Equator"],
+    Light_curve: ["Amplitude"],
+    Stellar_isochrone: ["Historiē"],
+    "Mass_transfer_(astronomy)": ["Evolution"],
+    Roche_lobe: ["Somatosensory_system"],
+    Globular_cluster: ["Hercules"],
+    Globular_cluster_age: ["Evolution"],
+    Cepheid_variable: ["River_delta"],
+    Mira_variable: ["Mirabai"],
+    Protostellar_disc: ["Equator"],
+    "Mercury_(mythology)": ["Pleiades"], // Maia and her sisters.
     "ww2-923": ["Comet"], // The Comet Line was an escape network.
     "gru-935": ["Lion_Gate"], // A rock in Siberia.
     "in-804": ["Krishna"], // The river beside the stupa.
@@ -5566,6 +5603,9 @@
     Moon: { roots: ["astro"], tags: ["astronomy"] },
     // Stars on flags, fireballs from bombs and the cruiser Aurora have other meanings.
     Star: { roots: ["astro"], tags: ["astronomy"] },
+    Giant_star: { roots: ["astro"], tags: ["astronomy"] },
+    "Mass_transfer_(astronomy)": { roots: ["astro"], tags: ["astronomy"] },
+    Nova: { roots: ["astro"], tags: ["astronomy"] },
     "Fireball_(meteor)": { roots: ["astro"], tags: ["astronomy"], text: /\bmeteor(?:ite|oid)?s?\b/i },
     Aurora: { roots: ["astro"], tags: ["astronomy"], text: /\b(?:northern|southern) lights\b/i },
     /* the weight of silver, never a gift: "men of talent" in a China card is ability (2026-12-10, on request, cnh-274: "'talent' is incorrect gloss in this context"); the six cards of these collections that mean ability are in GLOSS_OFF_CARD */

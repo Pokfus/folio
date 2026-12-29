@@ -1,7 +1,10 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2412 · ongoing.** 17,102 terms, 458 complete, 593 in research, 194 blocked, 15,857 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2413 · ongoing.** 17,202 terms, 458 complete, 593 in research, 194 blocked, 15,957 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
+Astronomy cards `astro-301`–`astro-400` add 100 terms to the screening queue. Each answer has one match. The headings stay undated because they cover measurements, processes, classes of stars and long-lived astronomical objects. *Nova* describes a kind of eruption. *Interstellar extinction* and *extinction* in psychology have separate entries. The 719 outstanding reassessments are unchanged.
+
+The image review found illustrations for 19 cards and 17 glossary entries. The other 81 cards remain open for illustration after a second search. Commons rate limits restricted some searches.
 
 Korea cards `ko-601`–`ko-700` add 79 terms to the screening queue, update 16 existing entries and reuse five others. Each answer has one match. *Koreans in Japan* remains undated because the term describes a community across generations. The National Mobilization Law keeps its shared entry, with separate dates for promulgation and application in Korea.
 
@@ -822,3 +825,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 Validated 17,102 terms and 14,182 cards after integration through `22d709a91`. The two-width reader sweep after the object-005 group opened all 1,245 reviewed entries per width, including 611 dates and 8,391 markers, with no mismatches. Rechecked Vesta on both screens in both themes and verified both Learn more destinations. Glossary page 53/53, images 50/50, Atlas windows 45/45, places 154/154, sources 77/77 and book glossary 18/18. The two remaining units failures are Zakros and seven unrecognised brackets. All 303 approvals at `90e038f4e` survive, including the 23 initial restorations. The 155 additional approvals have 635 open references. No new animal assignments.
 
 **1.2412 · 458 complete, 593 in research, 194 blocked.** Integrated the Atlas terrain work from #1277 at `0071bf420`. No glossary data or assignments changed. Run 52445011713 caught a race between closing the asteroid belt popup and opening Ops. The test now scopes each close button to its own window and waits for removal before searching for another term. Both article and context assertions remain in place.
+
+**1.2413 · 17,202 terms and 14,282 cards.** Integrated Astronomy #1281 at `2d2002bb4`. Reviewed 100 new screening rows and the overlap with Extinction (psychology) before regenerating. Compared all 17,102 prior rows for status, assignment, pairings and both digests. All matched. All 1,245 reviews and histories are unchanged. Independent audit found zero drift. Both split checks, both Wikipedia checks and all 580 card plan checks passed. Continue with Chinese gold yuan.
