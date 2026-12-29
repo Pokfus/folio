@@ -7036,10 +7036,10 @@
     ]
   },
   "Cell_nucleus": {
-    "reviewedOn": "2026-12-26",
-    "digest": "48d7834e267926211bf6",
+    "reviewedOn": "2026-12-29",
+    "digest": "2ae2c84e7a43c3da9ee9",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7048,7 +7048,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -7057,21 +7057,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read Clark on the envelope, chromatin and ribosomal subunits alongside the NHGRI definition. Checked against the centriole and cell entries. Added Mariana Ruiz’s public domain cutaway after locating the pores and nucleolus in the drawing. Verified cell disambiguation, notes and keyboard image dismissal on both layouts. No Atlas subject.",
+    "notes": "Compared the two membranes, pore selectivity, DNA and protein organisation and ribosomal subunit assembly in Clark, NHGRI and Betts. Checked Cell nucleus against the atomic sense, biology tags, the cell nuclei alias, Genome and the new Biology links. The structure has no heading date, map or answer card. Verified Mariana Ruiz’s public-domain release and matched labels for both membranes, pores and nucleolus in the cutaway. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "48d7834e267926211bf6",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read Clark on the envelope, chromatin and ribosomal subunits alongside the NHGRI definition. Checked against the centriole and cell entries. Added Mariana Ruiz’s public domain cutaway after locating the pores and nucleolus in the drawing. Verified cell disambiguation, notes and keyboard image dismissal on both layouts. No Atlas subject.",
+        "issues": []
+      }
+    ]
   },
   "Cell_junction": {
-    "reviewedOn": "2026-12-26",
-    "digest": "575e35cdd08149b9f4f2",
-    "cardDigest": "48f647cc6e0ee1dfe1fb",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "7d298082c5cb37fa2b37",
+    "cardDigest": "5b6ccdb10cf5666fc2bf",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -7080,24 +7100,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked bio-132 and both treatments of intercellular contacts for sealing, mechanical attachment and diffusion. Kept the bladder example tied to tight junctions. Identified the bridging strands in OpenStax’s CC BY-SA 4.0 drawing and tested its caption, article and note links in desktop and mobile layouts. No geographic referent.",
+    "notes": "Verified anchoring contacts and channels in Clark and Betts and checked selective permeability against Green and the urinary barrier against Kreft. Removed the absolute seal claim on bio-132 and compared actin, intermediate filaments, pemphigus and cardiac conduction with the specialist papers. Kept plural and intercellular aliases, cell and tissue tags and Cell junction destination. OpenStax’s CC BY-SA 4.0 figure shows branching strands. No historical or geographic scope for the structure. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "575e35cdd08149b9f4f2",
+        "cardDigest": "48f647cc6e0ee1dfe1fb",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked bio-132 and both treatments of intercellular contacts for sealing, mechanical attachment and diffusion. Kept the bladder example tied to tight junctions. Identified the bridging strands in OpenStax’s CC BY-SA 4.0 drawing and tested its caption, article and note links in desktop and mobile layouts. No geographic referent.",
+        "issues": []
+      }
+    ]
   },
   "Cell_wall": {
     "reviewedOn": "2026-12-26",
@@ -10885,10 +10925,10 @@
     ]
   },
   "Catasta": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f3b6278b617001f6a107",
-    "cardDigest": "808e063905c40f849d34",
-    "status": "research",
+    "reviewedOn": "2026-12-29",
+    "digest": "143612bcd96617ca6ed5",
+    "cardDigest": "ed992d83042fe4fe6e7e",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -10897,24 +10937,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared Tibullus 2.3 and its gypsum note, Pliny 35.58 on whitening and Meyer et al. on the Cologne dealer against rm-804. Kept the monument as evidence for the occupation, without presenting it as a platform. Checked Cyron’s CC BY-SA 3.0 photograph, Latin link, notes and viewer in both layouts. No fixed market.",
+    "notes": "The unflagged entry lacked a period. Tibullus 2.3.60 attests the word in the late first century BCE. Separated the platform from Passia’s deed on rm-804. T.Dacia 6 gives XVI Kal. Apr., Antoninus II and Praesens II, or 17 March 139 CE by inclusive reckoning and the consular list. Verified age about six, price 205 denarii and warranty. Kept catastae, Roman trade and slavery indexing and Catasta destination. Cyron’s CC BY-SA 3.0 photograph shows the Cologne dealer’s inscription, not the stand. No single market to map. Checked the popup, sources, links and illustration on desktop and phone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f3b6278b617001f6a107",
+        "cardDigest": "808e063905c40f849d34",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Tibullus 2.3 and its gypsum note, Pliny 35.58 on whitening and Meyer et al. on the Cologne dealer against rm-804. Kept the monument as evidence for the occupation, without presenting it as a platform. Checked Cyron’s CC BY-SA 3.0 photograph, Latin link, notes and viewer in both layouts. No fixed market.",
+        "issues": []
+      }
+    ]
   },
   "Charioteer_of_Delphi": {
     "reviewedOn": "2026-12-26",

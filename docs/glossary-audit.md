@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2403 · ongoing.** 17,023 terms, 446 complete, 605 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2404 · ongoing.** 17,023 terms, 449 complete, 602 in research, 194 blocked, 15,778 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-201`–`300` added 95 terms to the screening queue. Meteoroid, Kuiper belt, Pluto, Oort cloud and Sun have additional sources and updated card checks. Their reassessments remain open. The answers “cometary coma” and “centaur object” distinguish the new entries from the Egyptian village and the mythological creature.
 
@@ -18,7 +18,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Start with Catasta (`Catasta`) in object-005, followed by Cell junction and Cell nucleus. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Start with Cell wall (`Cell_wall`) in object-005, followed by Cellulose and Cenotaph. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -795,3 +795,5 @@ The eight new terms for wh-206 and wh-466 enter the screening queue. Barada desc
 **1.2402 · 446 complete, 605 in research, 194 blocked.** Carotenoid and Cassiterite remain undated. Checked 37-carbon peridinin against 40-carbon phytoene on bio-179 and added the beta-carotene formula. Suppressed the crop link on pea aphid and the generic acid link on abscisic acid. Dated the Delphi pair on Caryatid and distinguished the Athenian accounts of 409/408 BCE from the transfer that began in 1979. Corrected the Pausanias passage on gr-503 and identified the artificial stone copies. Verified the proposed tin smelting route and the Sichuan mineral specimen. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 166 approvals restored, 731 reassessments open including 126 blocked.
 
 **1.2403 · 446 complete, 605 in research, 194 blocked.** [52433839670](https://github.com/Pokfus/folio/actions/runs/52433839670) failed the generated portrait check and the browser jobs were cancelled. Reproduced on main at `215b6f6f6`. The unmodified builder added only Gregor Mendel (bio-202). Checked the photograph and its public-domain source. The pool check passes with 506 cards. The separate Home tile assertion still fails, as in 52400259493 and 52422067451. No test changes. Continue with Catasta.
+
+**1.2404 · 449 complete, 602 in research, 194 blocked.** The unflagged Catasta now dates the word’s use in Roman poetry. The Latin deed, the consular list and the calendar place the sale of Passia on 17 March 139 CE. Her age was about six and the document does not establish a platform. Checked selective permeability and the two membranes around a nucleus. Neither cellular structure needs a date. A single named century now sorts by its first year without altering the heading. Verified the entries in desktop light and phone dark with keyboard, footnotes, scrolling, links and downloaded images. No Atlas changes. Inspected the affected rows before generation and verified zero drift afterwards. 169 approvals restored, 728 reassessments open including 126 blocked.

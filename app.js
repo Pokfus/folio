@@ -2531,6 +2531,10 @@
   function glossStartYear(k) {
     let t = glossDatesFlat((window.GLOSSARY_DATES && window.GLOSSARY_DATES[k]) || "").replace(/[‐‑‒–—―−]/g, "-");
     if (!t) return null;
+    // A single century has a sort key even when the heading gives no exact year.
+    // Use the same first year as glossTermStart and leave the displayed period intact.
+    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th) century (BCE|BC|CE|AD)$/i.exec(t);
+    if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
