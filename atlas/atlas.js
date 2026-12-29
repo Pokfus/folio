@@ -491,8 +491,11 @@
        redrawn on release, labels and picking working) with a sentence saying what is missing. FILE marks a page opened
        from a file (no fetch of a binary, no Worker, no tiles, no relief): the data comes from the `.js` twins and the
        worker's code runs on the main thread behind the same messages. */
-    const compact = !!opts.embed && compactWindows();
-    const biomeLimit = compact ? 4 : BIOME_CACHE, fineLimit = compact ? 4 : FINE_CACHE;
+    const narrow = compactWindows(), compact = !!opts.embed && narrow;
+    // The full colour array is allocated on first use. A phone needs fewer
+    // visible cells and should not reserve a desktop-sized array up front.
+    const biomeLimit = compact ? 4 : narrow ? 6 : BIOME_CACHE;
+    const fineLimit = compact ? 4 : narrow ? 8 : FINE_CACHE;
     const FILE = location.protocol === "file:";
     let STATIC2D = false;
     const R = (() => {

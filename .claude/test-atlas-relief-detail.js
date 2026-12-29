@@ -15,7 +15,8 @@
      5. the cost: the mean of 20 back-to-back R.render calls with the detail against without, at the Alps at 0.5 km/px,
         is reported and must stay under 1.6 × (software GL; the frame gate test-atlas-perf.js remains the gate);
      6. no page errors.
-   --shots DIR writes before/after PNGs of every view. */
+   --shots DIR writes before/after PNGs of every view.
+   --report also compares full redraws at the cap with 2021 cover held constant. */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
 const { chromium } = require("playwright");
@@ -74,12 +75,24 @@ const texture = (page, wantPng) => page.evaluate((wantPng) => {
   R.debug.detail = false; const off = grab(); R.debug.detail = true; R.render(c.view);
   return { on: energy(on), previous, off: energy(off), pngOn: wantPng ? png(on) : null, pngOff: wantPng ? png(off) : null };
 }, wantPng);
-const cost = (page) => page.evaluate(() => {
+const cost = (page, layer = "detail") => page.evaluate((layer) => {
   const c = document.querySelector(".atlas2").__atlas2, R = c.renderer, gl = R.gl, px = new Uint8Array(4);
   const time = () => { R.render(c.view); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); const t0 = performance.now(); for (let i = 0; i < 20; i++) { R.render(c.view); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); } return (performance.now() - t0) / 20; };
-  const off0 = (R.debug.detail = false, time()); const on = (R.debug.detail = true, time()); const off1 = (R.debug.detail = false, time()); R.debug.detail = true;
-  return { on, off: (off0 + off1) / 2 };
-});
+  const cached = R.stats().baseOn;
+  // The repeated frame normally reuses a saved base. At the zoom cap measure
+  // the actual extra texture read on each redraw, with identical geometry.
+  if (layer === "fine") R.stillCache(false);
+  try {
+    const off0 = (R.debug[layer] = false, time());
+    const on = (R.debug[layer] = true, time());
+    const off1 = (R.debug[layer] = false, time());
+    return { on, off: (off0 + off1) / 2 };
+  } finally {
+    R.debug[layer] = true;
+    if (layer === "fine") R.stillCache(cached);
+    R.render(c.view);
+  }
+}, layer);
 
 async function run(browser, profile) {
   const { ctx, page, errors } = await open(browser, profile);
@@ -99,7 +112,7 @@ async function run(browser, profile) {
       check(`the detail adds detail at ${where}`, tx.on >= 1.5 * tx.off, `neighbour |Δ| ${tx.on.toFixed(2)} with, ${tx.off.toFixed(2)} without (×${(tx.on / tx.off).toFixed(2)})`);
       if (st.k >= .6) check("no fine requests at " + where, !st.fineWanted && !st.fine);
       if (st.k <= .35) {
-        check("fine hillshade arrived and drew at " + where, st.fine > 0 && st.fine === st.fineWanted && st.fineResident <= 16, JSON.stringify(st));
+        check("fine hillshade arrived and drew at " + where, st.fine > 0 && st.fine === st.fineWanted && st.fineResident <= (profile.ctx.isMobile ? 8 : 16), JSON.stringify(st));
         check("fine contrast at " + where, tx.on >= 1.3 * tx.previous, "×" + (tx.on / tx.previous).toFixed(2));
       }
       if (SHOTS) { fs.mkdirSync(SHOTS, { recursive: true }); const base = path.join(SHOTS, `${profile.name.split(" ")[0]}-${name.replace(/\W+/g, "-")}-${st.k.toFixed(2)}`); fs.writeFileSync(base + "-detail.png", Buffer.from(tx.pngOn.split(",")[1], "base64")); fs.writeFileSync(base + "-l1.png", Buffer.from(tx.pngOff.split(",")[1], "base64")); }
@@ -122,6 +135,22 @@ async function run(browser, profile) {
     return { fine: c.statsNow().reliefFine, error: c.renderer.gl.getError() };
   });
   check(profile.name + ": fine relief returns after a wheel gesture without a GL error", post.fine > 0 && !post.error, JSON.stringify(post));
+  if (REPORT) {
+    await page.evaluate(() => {
+      const c = document.querySelector(".atlas2").__atlas2;
+      c.setYear(2026); c.setLayers({ cover: true });
+    });
+    const view = await go(7.5, 46.14, .15);
+    const ms = await cost(page, "fine");
+    const data = await page.evaluate(() => {
+      const c = document.querySelector(".atlas2").__atlas2, s = c.statsNow();
+      return { observed: s.observed, grid: s.biomeGrid, resident: s.biomeTilesResident, error: c.renderer.gl.getError(),
+        loaded: c.view.biome.tiles.length > 0 && c.view.biome.tiles.every(k => c.renderer.biomeTileLoaded(k)) };
+    });
+    check(profile.name + ": 2021 cover and fine relief survive uncached redraws", view.settled && view.fine > 0 && data.observed &&
+      data.grid === 3 && data.loaded && data.resident <= (profile.ctx.isMobile ? 6 : 12) && !data.error, JSON.stringify(data));
+    console.log(`  ${profile.name} at the cap with 2021 cover | redraw 7.5″ ${ms.on.toFixed(1)} ms / 15″ ${ms.off.toFixed(1)} ms (×${(ms.on / ms.off).toFixed(2)})`);
+  }
   if (REPORT) for (const r of rows) console.log(`  ${r.where} | wanted ${r.st.wanted} | |Δ| ${r.tx.on.toFixed(2)} / ${r.tx.off.toFixed(2)}`);
   const unexpected = errors.filter((e) => !/favicon/.test(e));
   check(`${profile.name}: no page errors`, unexpected.length === 0, unexpected.slice(0, 3).join(" | "));
