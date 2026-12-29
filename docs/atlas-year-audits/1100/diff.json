@@ -371,5 +371,31 @@
     "grid_only": 35,
     "control": 12,
     "native_only": 3
-  }
+  },
+  "approved": false,
+  "recommendedTrial": {
+    "geometry": "proposal",
+    "associations": "expanded",
+    "case": {
+      "case": "expanded",
+      "bytes": "4458632",
+      "delta": "68312",
+      "projected_history": "12435580",
+      "entities": "70",
+      "steps": "484",
+      "faces1100": "62",
+      "front_entities": "4",
+      "projected_index": "57616",
+      "strict_remaining": "2383",
+      "polities": "705",
+      "ranges": "965",
+      "seats": "129",
+      "digest": "0c21e6ed1440e813",
+      "sha256": "aa5edbea916f7b3394abac2e8b5dedeabcf3ae04e9c2b4b52ffc7a8705684af5"
+    },
+    "card_places_projected": 110501,
+    "card_links_added": 75,
+    "installed": null
+  },
+  "additional_seat_views": 40
 }

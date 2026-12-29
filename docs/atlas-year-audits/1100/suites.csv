@@ -3,11 +3,15 @@ audit-polity-names,0,"audit-polity-names --check ok: 49 overrides, every one a d
 build-card-faces,0,"build-card-faces --check ok: 980 map cards resolve, 816 keys",9abd1c76866e2160d60ac75c2ef2794dffcaae83aa861607e2b7d8b343020b2c
 build-glossary-places,0,atlas/data/glossary-places.js is in step,04006b1c46309a4f9fe354d74dccbe5c46baaf7a2fe3b769e7a6d248e394c095
 build-polity-index,0,atlas/data/polity-index.js is in step with history.bin,172fd865aeafceddf868578fc772b218cc1d20f512dd161b86b7adee0249b294
+card-plans,0,"580 passed, 0 failed",81e7256fbd6c6a3277483831a10a8bae5004142d42b604b613433d3cd0dd07d2
 check-credits,0,"5 ok, 0 failed",489077268f450df23827172058c865a9409284ed2bb7114f091eed21468d563f
 check-places,0,"35 ok, 0 failed",be9b5a15b49629574e4c3a7ad6ead5382cb18e16637b4354e324bdb5863b8bc0
-gloss-audit,0,},b073acaae3e571f47141ab3fd8d67e112d3a262ac4a7a57ec256aa493cbff8a2
+docs,0,"8 passed, 0 failed",e3ca6e2f7ed91c054af4cb7ca060e4865e8a587538afe8a87fae6991bd89d1cc
+gloss-audit,0,"17,658 terms, 465 complete batches, 780 pending entries and zero changes",b073acaae3e571f47141ab3fd8d67e112d3a262ac4a7a57ec256aa493cbff8a2
 history,0,"61 ok, 0 failed",7cf6699883460d96af70a62df6e8ea9650bb362c7d561c56ed2531b565affd1d
 migrate-places,0,"migrate-places --check: every place id resolves, every derived id is on its card, every polity's cards carry it, the spec is in step",c5cec20b197c8dcc46c2dc596a2a40e513d1d42823ca217142a77b823562241a
+sizes-final,0,Baseline size report. See inputs.csv and layers.csv for exact bytes.,8502dc956d7e47a9ce57916c50f6fbe665e1cd1287f4b30176119cd79bd50472
+style,0,Advisory findings in existing files retained in log. No style changes made.,ac032afb9e96f2f38950faad54e2b58aad2c54b81967c5e8c5905273ecd94ef3
 study,see log,"166 ok, 0 failed",cf1afac4300b1fcc443fa0cd18632cbd1711f71e3ecf5e3cd957a5a1d39546fd
 years,see log,"78 ok, 0 failed",e97e980f3f6a7b3b5c534958c7ae2516149997f05bb82c1ce155c8de5c6e481d
-sizes,see log,Quote none of this in prose -- run it. That is the whole point of the file.,8502dc956d7e47a9ce57916c50f6fbe665e1cd1287f4b30176119cd79bd50472
+sizes,see log,Baseline size report. See inputs.csv and layers.csv for exact bytes.,8502dc956d7e47a9ce57916c50f6fbe665e1cd1287f4b30176119cd79bd50472

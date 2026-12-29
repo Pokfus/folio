@@ -2645,26 +2645,66 @@ seq,point,lon,lat,year,original,source,raw,eligible,nofront-zero,nofront-all,min
 882,Sydney,151.20732,-33.86785,1099,,GeoNames 2147714,[],[],,,,,,,,True
 882,Sydney,151.20732,-33.86785,1100,,GeoNames 2147714,[],[],,,,,,,,True
 882,Sydney,151.20732,-33.86785,1101,,GeoNames 2147714,[],[],,,,,,,,True
+s0a,Old City of Jerusalem,35.23417,31.77667,1099,,P0a,"[""4751.0""]",[],,pol:kingdom_of_jerusalem,,,,,,True
 s0a,Old City of Jerusalem,35.23417,31.77667,1100,,P0a,"[""4751.0""]",[],,pol:kingdom_of_jerusalem,,,,,,True
+s0a,Old City of Jerusalem,35.23417,31.77667,1101,,P0a,"[""4751.0""]",[],,,,,,,,True
+s0b,Church of the Holy Sepulchre,35.22972,31.77833,1099,,P0b,"[""4751.0""]",[],,pol:kingdom_of_jerusalem,,,,,,True
 s0b,Church of the Holy Sepulchre,35.22972,31.77833,1100,,P0b,"[""4751.0""]",[],,pol:kingdom_of_jerusalem,,,,,,True
+s0b,Church of the Holy Sepulchre,35.22972,31.77833,1101,,P0b,"[""4751.0""]",[],,,,,,,,True
+s1a,Church of the Nativity,35.207583,31.704306,1099,,P1a,"[""4751.0""]",[],,pol:kingdom_of_jerusalem,,,,,,True
 s1a,Church of the Nativity,35.207583,31.704306,1100,,P1a,"[""4751.0""]",[],,pol:kingdom_of_jerusalem,,,,,,True
+s1a,Church of the Nativity,35.207583,31.704306,1101,,P1a,"[""4751.0""]",[],,,,,,,,True
+s8a,Ascalon,34.54611,31.66194,1099,,P8a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
 s8a,Ascalon,34.54611,31.66194,1100,,P8a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
+s8a,Ascalon,34.54611,31.66194,1101,,P8a,[],[],,,,,,,,True
+s9a,Jaffa,34.75306,32.05222,1099,,P9a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
 s9a,Jaffa,34.75306,32.05222,1100,,P9a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
+s9a,Jaffa,34.75306,32.05222,1101,,P9a,[],[],,,,,,,,True
+s11a,Caesarea Maritima,34.89167,32.5,1099,,P11a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
 s11a,Caesarea Maritima,34.89167,32.5,1100,,P11a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
+s11a,Caesarea Maritima,34.89167,32.5,1101,,P11a,[],[],,,,,,,,True
+s13a,Haifa,34.99917,32.81917,1099,,P13a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
 s13a,Haifa,34.99917,32.81917,1100,,P13a,[],[],,pol:kingdom_of_jerusalem,,,,,,True
+s13a,Haifa,34.99917,32.81917,1101,,P13a,[],[],,,,,,,,True
+s14a,"Acre, Israel",35.08167,32.92778,1099,pol:seljuk,P14a,"[""4559.0"",""4738.2""]","[""seljuk""]",pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
 s14a,"Acre, Israel",35.08167,32.92778,1100,pol:seljuk,P14a,"[""4559.0"",""4738.2""]","[""seljuk""]",pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
+s14a,"Acre, Israel",35.08167,32.92778,1101,pol:seljuk,P14a,"[""4559.0"",""4738.2""]","[""seljuk""]",pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
+s15b,Tiberias,35.53333,32.79444,1099,pol:seljuk,P15b,"[""4559.0"",""4738.2""]","[""seljuk""]",pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
 s15b,Tiberias,35.53333,32.79444,1100,pol:seljuk,P15b,"[""4559.0"",""4738.2""]","[""seljuk""]",pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
+s15b,Tiberias,35.53333,32.79444,1101,pol:seljuk,P15b,"[""4559.0"",""4738.2""]","[""seljuk""]",pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
+s163,Lemnos,25.25,39.917,1099,pol:byzantium,P163,"[""4760.10""]","[""byzantium""]",pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,True
 s163,Lemnos,25.25,39.917,1100,pol:byzantium,P163,"[""4760.10""]","[""byzantium""]",pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,True
+s163,Lemnos,25.25,39.917,1101,pol:byzantium,P163,"[""4760.10""]","[""byzantium""]",pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,True
+s566,Qila Rai Pithora,77.18,28.52,1099,,P566,"[""4724.0""]",[],,pol:ghaznavid_empire,,,,,,True
 s566,Qila Rai Pithora,77.18,28.52,1100,,P566,"[""4724.0""]",[],,pol:ghaznavid_empire,,,,,,True
+s566,Qila Rai Pithora,77.18,28.52,1101,,P566,"[""4724.0""]",[],,pol:ghaznavid_empire,,,,,,True
+s744a,Ayer Keroh,102.283,2.267,1099,pol:srivijaya,P744a,"[""3198.8""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
 s744a,Ayer Keroh,102.283,2.267,1100,pol:srivijaya,P744a,"[""3198.8""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
+s744a,Ayer Keroh,102.283,2.267,1101,pol:srivijaya,P744a,"[""3198.8""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
+s648,Bairin Left Banner,119.3632,43.9608,1099,,P648,"[""4387.1""]",[],,pol:liao_dynasty,pol:liao_dynasty,pol:liao_dynasty,pol:liao_dynasty,,pol:liao_dynasty,True
 s648,Bairin Left Banner,119.3632,43.9608,1100,,P648,"[""4387.1""]",[],,pol:liao_dynasty,pol:liao_dynasty,pol:liao_dynasty,pol:liao_dynasty,,pol:liao_dynasty,True
+s648,Bairin Left Banner,119.3632,43.9608,1101,,P648,"[""4387.1""]",[],,pol:liao_dynasty,pol:liao_dynasty,pol:liao_dynasty,pol:liao_dynasty,,pol:liao_dynasty,True
+s807,Chichen Itza,-88.56861,20.68306,1099,,P807,"[""3879.0""]",[],,,,,,,,True
 s807,Chichen Itza,-88.56861,20.68306,1100,,P807,"[""3879.0""]",[],,,,,,,,True
+s807,Chichen Itza,-88.56861,20.68306,1101,,P807,"[""3879.0""]",[],,,,,,,,True
+s861x,Monks Mound,-90.0620444,38.660667,1099,,P861x,[],[],,,,,,,,True
 s861x,Monks Mound,-90.0620444,38.660667,1100,,P861x,[],[],,,,,,,,True
+s861x,Monks Mound,-90.0620444,38.660667,1101,,P861x,[],[],,,,,,,,True
+s19b,"Tripoli, Lebanon",35.83444,34.43667,1099,pol:seljuk,P19b,[],[],pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
 s19b,"Tripoli, Lebanon",35.83444,34.43667,1100,pol:seljuk,P19b,[],[],pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
+s19b,"Tripoli, Lebanon",35.83444,34.43667,1101,pol:seljuk,P19b,[],[],pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,pol:seljuk,True
+s725a,Palembang,104.75556,-2.98611,1099,pol:srivijaya,P725a,"[""3198.3""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
 s725a,Palembang,104.75556,-2.98611,1100,pol:srivijaya,P725a,"[""3198.3""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
+s725a,Palembang,104.75556,-2.98611,1101,pol:srivijaya,P725a,"[""3198.3""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
+s192x,Carlisle Castle,-2.941936,54.89726,1099,,P192x,"[""4744.1"",""4749.1""]",[],,,,,,,,True
 s192x,Carlisle Castle,-2.941936,54.89726,1100,,P192x,"[""4744.1"",""4749.1""]",[],,pol:england,pol:england,pol:england,pol:england,pol:england,pol:england,True
+s192x,Carlisle Castle,-2.941936,54.89726,1101,,P192x,"[""4744.1"",""4749.1""]",[],,pol:england,pol:england,pol:england,pol:england,pol:england,pol:england,True
+M,Malacca fixed,102.2511,2.1889,1099,pol:srivijaya,brief,"[""3198.8""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
 M,Malacca fixed,102.2511,2.1889,1100,pol:srivijaya,brief,"[""3198.8""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
+M,Malacca fixed,102.2511,2.1889,1101,pol:srivijaya,brief,"[""3198.8""]","[""srivijaya""]",pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,pol:srivijaya,True
+L,Lemnos check,25.21525,39.92425,1099,pol:byzantium,brief,"[""4760.10""]","[""byzantium""]",pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,True
 L,Lemnos check,25.21525,39.92425,1100,pol:byzantium,brief,"[""4760.10""]","[""byzantium""]",pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,True
+L,Lemnos check,25.21525,39.92425,1101,pol:byzantium,brief,"[""4760.10""]","[""byzantium""]",pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,pol:byzantium,True
 C2212.0,Alodia,33.68984325574657,16.71115493774414,1100,pol:alodia,raw representative,"[""2212.0""]","[""alodia""]",pol:alodia,pol:alodia,pol:alodia,pol:alodia,pol:alodia,pol:alodia,pol:alodia,True
 C2655.0,Classic Veracruz Culture,-96.71790504455566,19.571949005126953,1100,pol:classic_veracruz,raw representative,"[""2655.0""]","[""classic_veracruz""]",pol:classic_veracruz,pol:classic_veracruz,pol:classic_veracruz,pol:classic_veracruz,pol:classic_veracruz,pol:classic_veracruz,pol:classic_veracruz,True
 C3144.0,Makuria,32.34997421798563,21.050536155700684,1100,pol:makuria,raw representative,"[""3144.0""]","[""makuria""]",pol:makuria,pol:makuria,pol:makuria,pol:makuria,pol:makuria,pol:makuria,pol:makuria,True
