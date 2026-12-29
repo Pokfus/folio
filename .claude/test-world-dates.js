@@ -10,7 +10,7 @@ const probe = `
   window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, worldDateDetails, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday,
     grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateWorldDateQueue, NODE_BY_ID,
-    worldDateSource, worldDateChoices, CARD_TO_NODE, rootCollectionOf, sectionOf, cardLeaves };
+    worldDateSource, worldDateChoices, CARD_TO_NODE, rootCollectionOf, sectionOf, cardLeaves, dueForecast };
 `;
 
 (async () => {
@@ -32,12 +32,70 @@ const probe = `
     await page.addInitScript(() => {
       localStorage.setItem("folio_tour_v1", "1");
       if (!localStorage.getItem("folio_v1")) localStorage.setItem("folio_v1", JSON.stringify({
-        active: ["wh-neolithic"], settings: { sfx: false, animations: false, era: "ce", tts: false },
+        active: ["col-8", "wh-neolithic", "bio", "geo-world"], settings: { sfx: false, animations: false, era: "ce", tts: false },
         deckOpts: { "wh-neolithic": { order: "ordered", answerMode: "write", newPerDay: 1 } },
       }));
     });
     await page.goto(host + "/#home");
     await page.waitForFunction(() => window.datesTest);
+    // A profile from before the switch can already have a due date card.
+    // It should disappear until the reader opts in, without losing its history.
+    const savedDate = await page.evaluate(() => {
+      const { S, worldDateRows, CARD_BY_ID } = datesTest;
+      const first = worldDateRows(CARD_BY_ID["wh-124"])[0].id;
+      const learned = { status: "review", reps: 3, crit: ["2025-01-01", "2025-01-02", "2025-01-03"] };
+      S.cards["wh-124"] = { ...learned, due: Date.now() + 7 * 86400000 };
+      S.cards[first] = { ...learned, due: Date.now() - 86400000 };
+      return first;
+    });
+    const hold = async id => {
+      await page.locator('[data-review="' + id + '"]').first().dispatchEvent("contextmenu");
+      await page.waitForSelector(".deck-menu");
+    };
+    const datesSwitch = page.getByRole("switch", { name: "Data questions" });
+    const availability = () => page.evaluate(first => {
+      const { S, cardById, entryCardIds, reviewQueue, dueForecast } = datesTest;
+      return [!!cardById(first), entryCardIds("col-8").includes(first), reviewQueue().due.includes(first),
+        dueForecast(S, 1).buckets[0], S.cards[first].crit.length];
+    }, savedDate);
+    const off = [false, false, false, 0, 3], on = [true, true, true, 1, 3];
+    assert.deepEqual(await availability(), off);
+    await hold("geo-world");
+    assert.equal(await datesSwitch.count(), 0);
+    await page.keyboard.press("Escape");
+    await hold("bio");
+    assert.equal(await datesSwitch.getAttribute("aria-checked"), "false");
+    await page.keyboard.press("Escape");
+    await hold("col-8");
+    assert.equal(await datesSwitch.getAttribute("aria-checked"), "false");
+    const count = page.locator(".deck-menu .dm-studied");
+    assert.match(await count.textContent(), /^1\//);
+    assert.match(await page.locator('[data-act="resetprog"] small').textContent(), /2 cards.*including data questions/);
+    if (process.env.DATE_MENU) await page.locator(".dm-box").screenshot({ path: process.env.DATE_MENU });
+    await datesSwitch.press("Space");
+    assert.equal(await datesSwitch.getAttribute("aria-checked"), "true");
+    assert.match(await count.textContent(), /^2\//);
+    assert.deepEqual(await availability(), on);
+    await page.keyboard.press("Escape");
+    await page.reload();
+    await page.waitForFunction(() => window.datesTest);
+    assert.deepEqual(await availability(), on);
+    await hold("wh-neolithic");
+    const dateRow = page.locator('.dm-switch[data-act="dataQuestions"]');
+    assert.match(await dateRow.locator(".dm-inherit").textContent(), /World History/);
+    await dateRow.dispatchEvent("click");
+    assert.deepEqual(await availability(), off);
+    await page.keyboard.press("Escape");
+    await hold("wh-neolithic");
+    await page.locator('.deck-menu [data-act="follow"]').dispatchEvent("click");
+    assert.deepEqual(await availability(), on);
+    await page.evaluate(() => {
+      const { S } = datesTest;
+      S.cards = {};
+      S.active = ["wh-neolithic"];
+      S.deckOpts["wh-neolithic"] = { order: "ordered", answerMode: "write", newPerDay: 1 };
+    });
+    console.log("Passed opt-in, inheritance, overrides, follow, reload, review and forecast.");
     const audit = await page.evaluate(() => {
       const { CARDS, worldDateRows, worldDateQuestion, worldDateKey } = datesTest;
       const ids = new Set(), faults = [], empty = [], questions = [], counts = {};
@@ -103,6 +161,7 @@ const probe = `
         const rows = worldDateRows(CARD_BY_ID[id]);
         if (rows[0]?.answer !== answer) throw Error(id + " missing " + answer);
         const leaf = cardLeaves(id)[0].id;
+        S.deckOpts[leaf] = { dataQuestions: true };
         const visible = () => entryCardIds(leaf).filter(x => x.startsWith(id + "-date-"));
         let parent = id;
         for (const [i, row] of rows.entries()) {
@@ -124,6 +183,7 @@ const probe = `
           parent = row.id;
         }
         delete S.cards[id];
+        delete S.deckOpts[leaf];
         for (const r of rows) delete S.cards[r.id];
       }
       for (const id of ["eg-002", "astro-112"]) {

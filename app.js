@@ -200,11 +200,14 @@
   /* History and Science date practice. These are study cards only. The catalogue, games and
      editor still have one record per subject. Each date has its own ordinary schedule,
      keyed by the row label so reordering or correcting a date can't swap two histories. */
-  function datePracticeCollection(id) {
-    const root = rootCollectionOf(CARD_TO_NODE[id]);
-    if (!root || !CARD_BY_ID[id]?.answerDate) return null;
+  function datePracticeRoot(node) {
+    const root = rootCollectionOf(node);
+    if (!root) return null;
     const section = sectionOf(root.id);
     return section === "History" || section === "Science" ? root : null;
+  }
+  function datePracticeCollection(id) {
+    return CARD_BY_ID[id]?.answerDate ? datePracticeRoot(CARD_TO_NODE[id]) : null;
   }
   function worldDateSource(id) {
     const marker = typeof id === "string" ? id.lastIndexOf("-date-") : -1;
@@ -389,10 +392,15 @@
     return "In the " + collection + " collection, which date belongs in the blank in this entry on the timeline for " + subject + " — “" + cue + "”?";
   }
 
+  // The setting belongs to the source deck, including in a pooled review or
+  // a resumed session. Hiding dates never deletes their schedules.
+  function deckDataQuestions(id) {
+    return deckOpt(id, "dataQuestions")?.value === true;
+  }
   // Read mastery live, including after Undo, an Again or a change of account.
   // Previously learned dates remain in the review alongside the first unfinished one.
   function unlockedWorldDates(id) {
-    if (!atCriterion(id)) return [];
+    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDataQuestions(CARD_TO_NODE[id].id)) return [];
     const rows = worldDateRows(CARD_BY_ID[id]);
     const next = rows.findIndex((r) => !atCriterion(r.id));
     return next < 0 ? rows : rows.slice(0, next + 1);
@@ -403,6 +411,12 @@
     const source = CARD_BY_ID[parent];
     return { id, dateSource: source, dateLabel: row.label, difficulty: source.difficulty,
       question: worldDateQuestion(source, row), answer: row.answer, answerText: row.answer };
+  }
+
+  // Forecasts walk saved schedules directly, including paused date cards.
+  function scheduledCardAvailable(avail, id) {
+    const source = worldDateSource(id);
+    return avail.has(source) && (source === id || unlockedWorldDates(source).some(row => row.id === id));
   }
 
   // Filter the rendered copy, after each row has received its original footnotes.
@@ -3958,12 +3972,15 @@
      history for a card with no record; the archive itself is what the FSRS optimiser fits on, and
      deleting somebody's measurements because they re-started a deck is a different act from forgetting
      where they had got to. */
-  function resetEntryProgress(id) {
-    const ids = entryCardIds(id);
-    if (!ids.length) return 0;
+  function entryProgressIds(ids) {
     const set = new Set(ids);
-    // Reset progress on dates even if a lapse has locked them again.
+    // Both the reset and its confirmation include paused and locked dates.
     Object.keys(S.cards).forEach((cid) => { if (set.has(worldDateSource(cid))) set.add(cid); });
+    return set;
+  }
+  function resetEntryProgress(id) {
+    const set = entryProgressIds(entryCardIds(id));
+    if (!set.size) return 0;
     let n = 0;
     set.forEach((cid) => {
       if (S.cards && S.cards[cid]) { delete S.cards[cid]; n++; }
@@ -7500,7 +7517,7 @@
       Object.keys(S.cards).forEach((id) => {
         const c = S.cards[id];
         if (!c || !c.due || c.status === "new") return;
-        if (isSuspended(id) || !avail.has(worldDateSource(id))) return;   // set aside or in a coming-soon collection: not work
+        if (isSuspended(id) || !scheduledCardAvailable(avail, id)) return;
         const d = Math.round((c.due - t) / DAY);
         if (d >= 0 && d <= LOAD_DAYS) due[d] = (due[d] || 0) + 1;
       });
@@ -8225,7 +8242,7 @@
     const buckets = new Array(days).fill(0);
     let backlog = 0;
     Object.keys(cards).forEach((id) => {
-      if (susp[id] || !avail.has(worldDateSource(id))) return;                 // suspended, or inside a coming-soon collection
+      if (susp[id] || !scheduledCardAvailable(avail, id)) return;
       const due = cards[id].due;
       if (!due) return;
       if (due <= end.getTime()) { buckets[0] += 1; if (due < Date.now()) backlog += 1; return; }
@@ -9239,7 +9256,7 @@
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
-  const DECK_OPT_INHERIT = ["order", "random", "answerMode", "autoSpeak", "burySiblings", "pairNew"];
+  const DECK_OPT_INHERIT = ["order", "random", "answerMode", "dataQuestions", "autoSpeak", "burySiblings", "pairNew"];
   function entryChain(id) {
     const out = [], seen = new Set();
     const push = (e) => { if (e && typeof e === "string" && !seen.has(e)) { seen.add(e); out.push(e); } };
@@ -25583,9 +25600,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      this window only has to cover a DELIBERATE tap made too early. A full second is long enough that a reader
      reaching straight for a row would meet a sheet that ignores them, which is the same complaint again. */
   const DECK_SHEET_ARM_MS = 500;
-  function closeDeckMenu() { if (_deckMenuClose) _deckMenuClose(); }
+  function closeDeckMenu() { if (_deckMenuClose) _deckMenuClose(false); }
   // one shell for the sheet and its two dialogs, so Escape, the backdrop and the focus trap are written once
-  function deckSheet(labelText, innerHTML, wire) {
+  function deckSheet(labelText, innerHTML, wire, onDismiss) {
     closeDeckMenu();
     const ov = document.createElement("div");
     ov.className = "deck-menu";
@@ -25613,12 +25630,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        otherwise entirely animated. The overlay is un-hit-testable the instant `closing` lands, so the
        gesture is finished immediately whatever the paint is still doing, and `_deckMenuClose` is cleared
        at the same moment: a second close (Escape over a backdrop click) must not restart the timer. */
-    const close = () => {
+    const close = (dismissed = true) => {
       if (_deckMenuClose !== close) return;
       _deckMenuClose = null;
       document.removeEventListener("keydown", onKey, true);
       if (!motionOff()) { ov.classList.add("closing"); setTimeout(() => ov.remove(), DECK_SHEET_OUT_MS); }
       else ov.remove();
+      // Navigation and a page repaint already rebuild the underlying view.
+      if (dismissed && onDismiss) onDismiss();
     };
     function onKey(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } }
     document.addEventListener("keydown", onKey, true);
@@ -25879,13 +25898,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const mode = deckAnswerMode(id);
     const modeLabel = { choice: "Multiple choice", write: "Write" };
     const modeNote = { choice: "Switch to Write", write: "Switch to multiple choice" };
+    const canStudyDates = !!datePracticeRoot(NODE_BY_ID[id]);
+    const datesOn = "Practise dates after three days of correct recall";
+    const datesOff = "Only the original cards appear";
+    let datesChanged = false;
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
        sit at the right of the row in the review list, where it competed with the deck's name for a 390px
        line; the bar stays there and says the same thing at a glance, and the count is here, where a reader
        who wants the number has come to look. Derived from the card records like every other figure in this
        sheet, so it answers for a deck, for a community deck, for the Card-of-the-day list and for the
        pooled review alike. */
-    const ids = entryCardIds(id), total = ids.length, studied = ids.filter(isSeen).length;
+    const ids = entryCardIds(id), total = ids.length, visibleStudied = ids.filter(isSeen).length;
+    const saved = canStudyDates || isGroup || isReview || id === COTD_ENTRY
+      ? [...entryProgressIds(ids)].filter(isSeen) : null;
+    const studied = saved ? saved.length : visibleStudied;
+    const includesDates = saved?.some(cid => worldDateSource(cid) !== cid);
     // the catalogue deck files behind this row, if any — see entryLangDecks
     const redlDecks = entryLangDecks(id);
     // the nearest row above this one, and whatever this one has been given of its own — see clearDeckOverrides
@@ -25905,10 +25932,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<div class="dm-head"><div class="dm-headmain"><span class="dm-title">' + esc(info.title) + "</span>" +
         (isReview ? '<span class="dm-where">Applies to every added deck</span>'
                   : (info.parent ? '<span class="dm-where">' + esc(info.parent) + "</span>" : "")) + "</div>" +
-        (total ? '<span class="dm-studied">' + studied + "/" + total + " studied</span>" : "") + "</div>" +
+        (total ? '<span class="dm-studied">' + visibleStudied + "/" + total + " studied</span>" : "") + "</div>" +
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
       (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
+      (canStudyDates ? swRow("dataQuestions", "Data questions", datesOn, datesOff,
+        deckDataQuestions(id), false, fromMark(["dataQuestions"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
@@ -25981,7 +26010,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          destructive row on a deck the reader has never opened is a row that can only disappoint. It sits
          with the other destructive rows and carries their red. */
       (studied ? item("resetprog", "Reset progress",
-        "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing, "dm-danger") : "") +
+        "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing +
+        (includesDates ? ", including data questions" : ""), "dm-danger") : "") +
       (isGroup ? item("ungroup", "Ungroup", "Take the group apart — the decks inside stay in your review", "dm-danger")
        : isReview ? "" : item("remove", "Remove",
            isLang ? "Take every deck of this language out of the daily study"
@@ -25991,8 +26021,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          behind it; a switch is a setting, and taking the sheet away is what makes a reader wonder
          whether the throw landed. And it must not repaint either, which is the part worth writing down:
          render() closes this very sheet (closeDeckMenu is in its list), so a switch that repainted would
-         dismiss itself on every flip. Nothing on the page behind depends on either setting — both
-         change what a SESSION deals out, not what the home page shows — so there is nothing to repaint.
+         dismiss itself on every flip. Data questions change the home counts, so the sheet updates its
+         own total immediately and refreshes the home page in place upon dismissal.
          The row's own note is rewritten instead, and it says what the switch is now doing rather than
          what it could be changed to, so the sheet reads as a sentence in both positions. */
       /* The bury row's value is DERIVED while pairing is on, so throwing pairing has to re-state it here —
@@ -26059,7 +26089,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           sw.classList.toggle("on", on);
           sw.setAttribute("aria-checked", on ? "true" : "false");
           markOwn(rowEl);
-          if (rowEl.dataset.act === "pair") {
+          if (rowEl.dataset.act === "dataQuestions") {
+            setDeckLimits(id, { dataQuestions: on });
+            bumpLoadMap();
+            datesChanged = true;
+            note.textContent = on ? datesOn : datesOff;
+            const count = ov.querySelector(".dm-studied");
+            if (count) {
+              const cards = entryCardIds(id);
+              count.textContent = cards.filter(isSeen).length + "/" + cards.length + " studied";
+            }
+          } else if (rowEl.dataset.act === "pair") {
             setDeckPairNew(id, on);
             note.textContent = on ? "The day's new words arrive both ways, spaced apart"
                                   : "Each direction is introduced in its own pass, forward first";
@@ -26083,6 +26123,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (act === "browse") { close(); route("browse"); return; }
         if (act === "follow") {
           clearDeckOverrides(id);
+          if (own.includes("dataQuestions")) {
+            datesChanged = true;
+            DL_MEMO = {};
+            bumpLoadMap();
+          }
           close();
           toast("Following " + entryInfo(followFrom).title);
           return;
@@ -26173,6 +26218,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         render();
         toast(isLang ? "Removed from the daily study" : "Removed from review");
       }));
+    }, () => {
+      if (datesChanged && current.name === "home") renderInPlace();
     });
   }
   // the banner's sheet is the deck sheet, one level up — see openDeckMenu
