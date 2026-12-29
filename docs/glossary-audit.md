@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2445 · ongoing.** 18,032 terms, 516 complete, 535 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**29 December 2026 · Folio 1.2446 · ongoing.** 18,032 terms, 519 complete, 532 in research, 194 blocked, 16,787 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-701`–`ps-800` each have one unambiguous glossary match. They add 98 terms to the screening queue and update *Homeostasis* and *Ego depletion*. The definition of homeostasis also serves Biology card `bio-005`. The entry for ego depletion covers the original hypothesis and the results of a preregistered replication.
 
@@ -76,7 +76,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Eye of Horus (`Eye_of_Horus`), then Fabergé egg and Falernian wine. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at False door (`False_door`), then Farnese Hercules and Fasces. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1100,3 +1100,13 @@ The 18,032 terms include 513 complete, 538 in research, 194 blocked and 16,787 s
 * **Euphronios Krater.** Kept c. 515 BCE for the bowl and the uncertain attribution to a tomb near Cerveteri. Distinguished the purchase agreed in August 1972, the return to Italy on 18 January 2008 and the move to Cerveteri in 2014. The 2015 announcement confirms the venue. Kept Sleep and Death, corrected the link to physiological sleep and distinguished the ancient work from the CC BY-SA photograph.
 
 The 18,032 terms include 516 complete, 535 in research, 194 blocked and 16,787 screened only. Objects have 399 complete and 419 in research. Object-007 has 39 complete, 0 in research and one screened only. Restored 236 approvals, leaving 661 including 126 blocked. Next is Eye of Horus (`Eye_of_Horus`), then Fabergé egg and Falernian wine.
+
+**29 December 2026 · 1.2446 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Resumed object-008 after the existing four approvals. Three five-sentence entries of 101, 102 and 104 words use 16 open references. Verified the three pairs on phone and desktop in light and dark themes. All eight card changes since 1.2443 have complete citation coverage on the 24 date rows across the six dated cards.
+
+* **Eye of Horus.** Dated amulet evidence rather than the myth. The Met’s carnelian eye dates to c. 2150–1950 BCE, the gold example to 332–30 BCE. Replaced the inaccessible Art Institute card picture and the popup diagram with the verified CC0 image of 59.103.11. Kept its reported Aswan provenance uncertain. Distinguished Thoth’s restoration from Hathor healing both eyes in the Contendings. Rebuilt the example on eg-723.
+* **Fabergé egg.** The imperial gifts span 1885–1916 with a break in 1904 and 1905. Two intended for 1917 never reached the family. The museum’s catalogue explicitly describes the pictured 1911 egg as lacking a separate surprise. Corrected ru-981 and removed modern country links.
+* **Falernian wine.** The consular date on a jar attests the name by 102 BCE. Kept the drinking ages attributed to Galen. Removed the export cutoff, which had only an abstract for support. The illustrated jar from the Grand Congloué B wreck is illustrative of the trade. Checked the northern Campania locator and its controls on rm-862 and removed the Spartan Amyclae link for an Italian gulf.
+
+The places suite passed 154/154 with both source hashes restored on an isolated rerun. Glossary images passed 51/51, glossary page 53/53, date line 14/14, sources 77/77, card examples 15/15 and book glossary 18/18. Date citations 9/10 with 2,092 uncited rows against a ceiling of 1,553 on the test’s inference path, down from 2,102 on 2cb07d390. With explicit citations the reader leaves 1,730, down from 1,741. World dates reproduced the same Astronomy and Psychology failures as main. Units 50/52 (Zakros and six measurement brackets) and Who is this 25/26 (Home tile) remain open.
+
+The 18,032 terms include 519 complete, 532 in research, 194 blocked and 16,787 screened only. Objects have 402 complete and 416 in research. Object-007 has 39 complete, 0 in research and one screened only. Restored 239 approvals, leaving 658 including 126 blocked. Next is False door (`False_door`), then Farnese Hercules and Fasces.

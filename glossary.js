@@ -26873,7 +26873,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Self-determination_theory": "Deci and Ryan’s book published in 1985",
 "Rorschach_test": "Introduced in 1921",
 "Self-schema": "Markus’s study published in 1977",
-"Eunbyeong": "Stamped from 1101 · smaller vases 1331 – 1408"
+"Eunbyeong": "Stamped from 1101 · smaller vases 1331 – 1408",
+"Eye_of_Horus": "Amulets from at least c. 2150 – 1950 BCE",
+"Fabergé_egg": "Imperial gifts 1885 – 1916 · two undelivered in 1917",
+"Falernian_wine": "Attested by 102 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

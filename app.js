@@ -1595,7 +1595,7 @@
     "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
     "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
     "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
-    "rm-862": ["Vatican_City", "Amber"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-862": ["Vatican_City", "Amber", "Amyclae"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
     "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
@@ -2162,6 +2162,7 @@
     Early_American_currency: ["Great_Britain", "Spain"], // Colonial rule and the silver dollar.
     Eunbyeong: ["Sukjong_of_Joseon"], "ko-330": ["Sukjong_of_Joseon"], // Goryeo’s namesake king.
     Euphronios_Krater: ["National_Archaeological_Museum,_Athens", "Sleep"], "art-094": ["Sleep"], // Hypnos.
+    "Fabergé_egg": ["Russia"], "ru-981": ["Russia", "Japan"], // The two empires.
     Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
     Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
     "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
