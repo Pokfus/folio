@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T02:07Z",
+ "generated": "2026-12-29T02:12Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10730,
-  "redirect-broader": 952,
-  "redirect-variant": 560,
-  "section-redirect": 207,
-  "none": 1281,
+  "ok": 10799,
+  "redirect-broader": 957,
+  "redirect-variant": 561,
+  "section-redirect": 219,
+  "none": 1293,
   "disambig-resolved": 111,
-  "disambiguation": 114,
+  "disambiguation": 115,
   "list-page": 5,
   "undefined": 2,
   "search-match": 10,
@@ -108864,6 +108864,830 @@
    "url": "https://en.wikipedia.org/wiki/Hyangyak",
    "via": "glossary",
    "status": "ok"
+  },
+  "astro-201": {
+   "answer": "rubble-pile asteroid",
+   "title": "Rubble pile",
+   "url": "https://en.wikipedia.org/wiki/Rubble_pile",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-202": {
+   "answer": "comet",
+   "title": "Comet",
+   "url": "https://en.wikipedia.org/wiki/Comet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-203": {
+   "answer": "comet nucleus",
+   "title": "Comet nucleus",
+   "url": "https://en.wikipedia.org/wiki/Comet_nucleus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-204": {
+   "answer": "comet tail",
+   "title": "Comet tail",
+   "url": "https://en.wikipedia.org/wiki/Comet_tail",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-205": {
+   "answer": "cometary coma",
+   "title": "Coma (comet)",
+   "url": "https://en.wikipedia.org/wiki/Coma_(comet)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-206": {
+   "answer": "short-period comet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Short-period comet",
+   "target": "Comet#Short period"
+  },
+  "astro-207": {
+   "answer": "Halley's Comet",
+   "title": "Halley's Comet",
+   "url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-208": {
+   "answer": "great comet",
+   "title": "Great comet",
+   "url": "https://en.wikipedia.org/wiki/Great_comet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-209": {
+   "answer": "Jupiter-family comet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Jupiter-family comet",
+   "target": "Comet#Short period"
+  },
+  "astro-210": {
+   "answer": "meteoroid",
+   "title": "Meteoroid",
+   "url": "https://en.wikipedia.org/wiki/Meteoroid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-211": {
+   "answer": "meteor shower",
+   "title": "Meteor shower",
+   "url": "https://en.wikipedia.org/wiki/Meteor_shower",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-212": {
+   "answer": "Perseids",
+   "title": "Perseids",
+   "url": "https://en.wikipedia.org/wiki/Perseids",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-213": {
+   "answer": "fireball",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Fireball",
+   "suggestions": [
+    "Fireball (meteor)",
+    "The Fireball",
+    "The Fireballs",
+    "Atomic Fireball",
+    "Augusta FireBall",
+    "Fireball (dinghy)"
+   ]
+  },
+  "astro-214": {
+   "answer": "meteorite classification",
+   "title": "Meteorite classification",
+   "url": "https://en.wikipedia.org/wiki/Meteorite_classification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-215": {
+   "answer": "chondrule",
+   "title": "Chondrule",
+   "url": "https://en.wikipedia.org/wiki/Chondrule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-216": {
+   "answer": "meteorite dating",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cape York meteorite",
+    "Meteorite",
+    "Murchison meteorite",
+    "Aletai meteorite",
+    "Nakhla meteorite"
+   ]
+  },
+  "astro-217": {
+   "answer": "impact event",
+   "title": "Impact event",
+   "url": "https://en.wikipedia.org/wiki/Impact_event",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-218": {
+   "answer": "Chicxulub impactor",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Chicxulub impactor",
+   "target": "Chicxulub crater#Astronomical origin and type of impactor"
+  },
+  "astro-219": {
+   "answer": "Tunguska event",
+   "title": "Tunguska event",
+   "url": "https://en.wikipedia.org/wiki/Tunguska_event",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-220": {
+   "answer": "planetary defence",
+   "title": "Asteroid impact avoidance",
+   "url": "https://en.wikipedia.org/wiki/Asteroid_impact_avoidance",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Planetary defence"
+  },
+  "astro-221": {
+   "answer": "Kuiper belt",
+   "title": "Kuiper belt",
+   "url": "https://en.wikipedia.org/wiki/Kuiper_belt",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-222": {
+   "answer": "Pluto",
+   "title": "Pluto",
+   "url": "https://en.wikipedia.org/wiki/Pluto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-223": {
+   "answer": "Sputnik Planitia",
+   "title": "Sputnik Planitia",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_Planitia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-224": {
+   "answer": "orbital clearing",
+   "title": "Clearing the neighbourhood",
+   "url": "https://en.wikipedia.org/wiki/Clearing_the_neighbourhood",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-225": {
+   "answer": "dwarf planet",
+   "title": "Dwarf planet",
+   "url": "https://en.wikipedia.org/wiki/Dwarf_planet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-226": {
+   "answer": "plutoid",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Plutoid",
+   "target": "Dwarf planet#Name"
+  },
+  "astro-227": {
+   "answer": "trans-Neptunian object",
+   "title": "Trans-Neptunian object",
+   "url": "https://en.wikipedia.org/wiki/Trans-Neptunian_object",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-228": {
+   "answer": "resonant trans-Neptunian object",
+   "title": "Resonant trans-Neptunian object",
+   "url": "https://en.wikipedia.org/wiki/Resonant_trans-Neptunian_object",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-229": {
+   "answer": "scattered disc",
+   "title": "Scattered disc",
+   "url": "https://en.wikipedia.org/wiki/Scattered_disc",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-230": {
+   "answer": "detached object",
+   "title": "Detached object",
+   "url": "https://en.wikipedia.org/wiki/Detached_object",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-231": {
+   "answer": "Oort cloud",
+   "title": "Oort cloud",
+   "url": "https://en.wikipedia.org/wiki/Oort_cloud",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-232": {
+   "answer": "centaur object",
+   "title": "Centaur (small Solar System body)",
+   "url": "https://en.wikipedia.org/wiki/Centaur_(small_Solar_System_body)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-233": {
+   "answer": "heliosphere",
+   "title": "Heliosphere",
+   "url": "https://en.wikipedia.org/wiki/Heliosphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-234": {
+   "answer": "termination shock",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Termination shock",
+   "target": "Heliosphere#Termination shock"
+  },
+  "astro-235": {
+   "answer": "heliopause",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Heliopause",
+   "target": "Heliosphere#Heliopause"
+  },
+  "astro-236": {
+   "answer": "Voyager programme",
+   "title": "Voyager program",
+   "url": "https://en.wikipedia.org/wiki/Voyager_program",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Voyager programme"
+  },
+  "astro-237": {
+   "answer": "Planet Nine",
+   "title": "Planet Nine",
+   "url": "https://en.wikipedia.org/wiki/Planet_Nine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-238": {
+   "answer": "interstellar object",
+   "title": "Interstellar object",
+   "url": "https://en.wikipedia.org/wiki/Interstellar_object",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-239": {
+   "answer": "Galactic tide",
+   "title": "Galactic tide",
+   "url": "https://en.wikipedia.org/wiki/Galactic_tide",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-240": {
+   "answer": "volatile ices",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Volatile (astrogeology)",
+    "Ices",
+    "Frost line (astrophysics)",
+    "Dwarf planet",
+    "Halley's Comet"
+   ]
+  },
+  "astro-241": {
+   "answer": "Sun",
+   "title": "Sun",
+   "url": "https://en.wikipedia.org/wiki/Sun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-242": {
+   "answer": "standard solar model",
+   "title": "Standard solar model",
+   "url": "https://en.wikipedia.org/wiki/Standard_solar_model",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-243": {
+   "answer": "solar core",
+   "title": "Solar core",
+   "url": "https://en.wikipedia.org/wiki/Solar_core",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-244": {
+   "answer": "solar fusion",
+   "title": "Stellar nucleosynthesis",
+   "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Solar fusion"
+  },
+  "astro-245": {
+   "answer": "proton–proton chain",
+   "title": "Proton–proton chain",
+   "url": "https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-246": {
+   "answer": "radiative zone",
+   "title": "Radiative zone",
+   "url": "https://en.wikipedia.org/wiki/Radiative_zone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-247": {
+   "answer": "solar convection zone",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Convection zone",
+    "Solar core",
+    "Radiative zone",
+    "Sun",
+    "Solar rotation"
+   ]
+  },
+  "astro-248": {
+   "answer": "photosphere",
+   "title": "Photosphere",
+   "url": "https://en.wikipedia.org/wiki/Photosphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-249": {
+   "answer": "solar granule",
+   "title": "Solar granule",
+   "url": "https://en.wikipedia.org/wiki/Solar_granule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-250": {
+   "answer": "sunspot",
+   "title": "Sunspot",
+   "url": "https://en.wikipedia.org/wiki/Sunspot",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-251": {
+   "answer": "solar cycle",
+   "title": "Solar cycle",
+   "url": "https://en.wikipedia.org/wiki/Solar_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-252": {
+   "answer": "Maunder minimum",
+   "title": "Maunder Minimum",
+   "url": "https://en.wikipedia.org/wiki/Maunder_Minimum",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Maunder minimum"
+  },
+  "astro-253": {
+   "answer": "chromosphere",
+   "title": "Chromosphere",
+   "url": "https://en.wikipedia.org/wiki/Chromosphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-254": {
+   "answer": "solar corona",
+   "title": "Solar corona",
+   "url": "https://en.wikipedia.org/wiki/Solar_corona",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-255": {
+   "answer": "coronal heating problem",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Coronal heating problem",
+   "target": "Solar corona#Coronal heating problem"
+  },
+  "astro-256": {
+   "answer": "solar flare",
+   "title": "Solar flare",
+   "url": "https://en.wikipedia.org/wiki/Solar_flare",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-257": {
+   "answer": "coronal mass ejection",
+   "title": "Coronal mass ejection",
+   "url": "https://en.wikipedia.org/wiki/Coronal_mass_ejection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-258": {
+   "answer": "solar wind",
+   "title": "Solar wind",
+   "url": "https://en.wikipedia.org/wiki/Solar_wind",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-259": {
+   "answer": "space weather",
+   "title": "Space weather",
+   "url": "https://en.wikipedia.org/wiki/Space_weather",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-260": {
+   "answer": "aurora",
+   "title": "Aurora",
+   "url": "https://en.wikipedia.org/wiki/Aurora",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-261": {
+   "answer": "solar dynamo",
+   "title": "Solar dynamo",
+   "url": "https://en.wikipedia.org/wiki/Solar_dynamo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-262": {
+   "answer": "helioseismology",
+   "title": "Helioseismology",
+   "url": "https://en.wikipedia.org/wiki/Helioseismology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-263": {
+   "answer": "solar neutrino",
+   "title": "Solar neutrino",
+   "url": "https://en.wikipedia.org/wiki/Solar_neutrino",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-264": {
+   "answer": "solar neutrino problem",
+   "title": "Solar neutrino problem",
+   "url": "https://en.wikipedia.org/wiki/Solar_neutrino_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-265": {
+   "answer": "solar constant",
+   "title": "Solar constant",
+   "url": "https://en.wikipedia.org/wiki/Solar_constant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-266": {
+   "answer": "solar abundances",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Abundance of the chemical elements",
+    "Solar System",
+    "Sun",
+    "Galactic astronomy",
+    "Solar analog"
+   ]
+  },
+  "astro-267": {
+   "answer": "solar evolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Outline of astronomy",
+    "Galactic astronomy",
+    "Sun",
+    "Glossary of astronomy",
+    "Astronomy"
+   ]
+  },
+  "astro-268": {
+   "answer": "faint young Sun paradox",
+   "title": "Faint young Sun paradox",
+   "url": "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-269": {
+   "answer": "solar viewer",
+   "title": "Solar viewer",
+   "url": "https://en.wikipedia.org/wiki/Solar_viewer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-270": {
+   "answer": "G-type main-sequence star",
+   "title": "G-type main-sequence star",
+   "url": "https://en.wikipedia.org/wiki/G-type_main-sequence_star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-271": {
+   "answer": "star",
+   "title": "Star",
+   "url": "https://en.wikipedia.org/wiki/Star",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-272": {
+   "answer": "hydrostatic equilibrium",
+   "title": "Hydrostatic equilibrium",
+   "url": "https://en.wikipedia.org/wiki/Hydrostatic_equilibrium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-273": {
+   "answer": "radiation pressure",
+   "title": "Radiation pressure",
+   "url": "https://en.wikipedia.org/wiki/Radiation_pressure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-274": {
+   "answer": "stellar mass",
+   "title": "Stellar mass",
+   "url": "https://en.wikipedia.org/wiki/Stellar_mass",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-275": {
+   "answer": "mass–luminosity relation",
+   "title": "Mass–luminosity relation",
+   "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93luminosity_relation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-276": {
+   "answer": "stellar luminosity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stellar luminosity",
+   "target": "Luminosity#In astronomy"
+  },
+  "astro-277": {
+   "answer": "effective temperature",
+   "title": "Effective temperature",
+   "url": "https://en.wikipedia.org/wiki/Effective_temperature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-278": {
+   "answer": "stellar radius",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stellar radius",
+   "target": "Star#Diameter"
+  },
+  "astro-279": {
+   "answer": "blackbody radiation",
+   "title": "Black-body radiation",
+   "url": "https://en.wikipedia.org/wiki/Black-body_radiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-280": {
+   "answer": "stellar colour",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar classification",
+    "Green star (astronomy)",
+    "Star",
+    "Astronomy",
+    "Marcel Minnaert"
+   ]
+  },
+  "astro-281": {
+   "answer": "spectral classification",
+   "title": "Stellar classification",
+   "url": "https://en.wikipedia.org/wiki/Stellar_classification",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Spectral classification"
+  },
+  "astro-282": {
+   "answer": "OBAFGKM sequence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar classification",
+    "Timeline of stellar astronomy"
+   ]
+  },
+  "astro-283": {
+   "answer": "luminosity class",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Luminosity class",
+   "target": "Stellar classification#Luminosity class"
+  },
+  "astro-284": {
+   "answer": "Harvard spectral classification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Harvard spectral classification",
+   "target": "Stellar classification#Harvard spectral classification"
+  },
+  "astro-285": {
+   "answer": "brown dwarf",
+   "title": "Brown dwarf",
+   "url": "https://en.wikipedia.org/wiki/Brown_dwarf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-286": {
+   "answer": "red dwarf",
+   "title": "Red dwarf",
+   "url": "https://en.wikipedia.org/wiki/Red_dwarf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-287": {
+   "answer": "very massive star",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Star",
+    "List of most massive stars",
+    "Wolf–Rayet star",
+    "Glossary of astronomy",
+    "Quasi-star"
+   ]
+  },
+  "astro-288": {
+   "answer": "stellar metallicity",
+   "title": "Metallicity",
+   "url": "https://en.wikipedia.org/wiki/Metallicity",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Stellar metallicity"
+  },
+  "astro-289": {
+   "answer": "stellar rotation",
+   "title": "Stellar rotation",
+   "url": "https://en.wikipedia.org/wiki/Stellar_rotation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-290": {
+   "answer": "stellar magnetic activity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar magnetic field",
+    "Stellar rotation",
+    "Glossary of astronomy",
+    "Star",
+    "Sun"
+   ]
+  },
+  "astro-291": {
+   "answer": "starspot",
+   "title": "Starspot",
+   "url": "https://en.wikipedia.org/wiki/Starspot",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-292": {
+   "answer": "stellar wind",
+   "title": "Stellar wind",
+   "url": "https://en.wikipedia.org/wiki/Stellar_wind",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-293": {
+   "answer": "stellar atmosphere",
+   "title": "Stellar atmosphere",
+   "url": "https://en.wikipedia.org/wiki/Stellar_atmosphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-294": {
+   "answer": "stellar convection",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Convection zone",
+    "Stellar structure",
+    "Stellar core",
+    "Stellar nucleosynthesis",
+    "Stellar classification"
+   ]
+  },
+  "astro-295": {
+   "answer": "stellar evolution",
+   "title": "Stellar evolution",
+   "url": "https://en.wikipedia.org/wiki/Stellar_evolution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-296": {
+   "answer": "stellar parallax",
+   "title": "Stellar parallax",
+   "url": "https://en.wikipedia.org/wiki/Stellar_parallax",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-297": {
+   "answer": "parallax distance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Parallax in astronomy",
+    "Parsec",
+    "Astronomical unit",
+    "Stellar parallax",
+    "Parallax"
+   ]
+  },
+  "astro-298": {
+   "answer": "space astrometry",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Astrometry",
+    "Astronomy",
+    "Nancy Grace Roman",
+    "Astro Space Center (Russia)",
+    "Geodetic astronomy"
+   ]
+  },
+  "astro-299": {
+   "answer": "cosmic distance ladder",
+   "title": "Cosmic distance ladder",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_distance_ladder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-300": {
+   "answer": "standard candle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Standard candle",
+   "target": "Cosmic distance ladder#Standard candles"
   }
  }
 }

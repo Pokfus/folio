@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10730 | the title is the article |
-| `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10799 | the title is the article |
+| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 952 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 957 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 114 | only a disambiguation page; no link could be chosen |
-| `none` | 1281 | nothing matched; no link |
+| `section-redirect` | 219 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 115 | only a disambiguation page; no link could be chosen |
+| `none` | 1293 | nothing matched; no link |
 
-**12373 of 13982 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12448 of 14082 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (952)
+## Redirected to a differently named article — check each (957)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -69,6 +69,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-180` **irregular satellites** → [Irregular moon](https://en.wikipedia.org/wiki/Irregular_moon) (from `Irregular satellites`)
 - `astro-189` **cryovolcanism** → [Cryovolcano](https://en.wikipedia.org/wiki/Cryovolcano) (from `Cryovolcanism`)
 - `astro-199` **Trojan asteroids** → [Trojan (celestial body)](https://en.wikipedia.org/wiki/Trojan_(celestial_body)) (from `Trojan asteroids`)
+- `astro-220` **planetary defence** → [Asteroid impact avoidance](https://en.wikipedia.org/wiki/Asteroid_impact_avoidance) (from `Planetary defence`)
+- `astro-236` **Voyager programme** → [Voyager program](https://en.wikipedia.org/wiki/Voyager_program) (from `Voyager programme`)
+- `astro-244` **solar fusion** → [Stellar nucleosynthesis](https://en.wikipedia.org/wiki/Stellar_nucleosynthesis) (from `Solar fusion`)
+- `astro-281` **spectral classification** → [Stellar classification](https://en.wikipedia.org/wiki/Stellar_classification) (from `Spectral classification`)
+- `astro-288` **stellar metallicity** → [Metallicity](https://en.wikipedia.org/wiki/Metallicity) (from `Stellar metallicity`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -1128,12 +1133,13 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (114)
+## Disambiguation pages that could not be settled (115)
 
 Pick the right article by hand, or leave the card without a link.
 
 - `astro-080` **totality** — `Totality` is a disambiguation page; its links: `Plan Totality`, `Totality and Infinity`, `Totality principle`, `Totality (album)`, `Totality Corporation`
 - `astro-095` **volatiles** — `Volatility` is a disambiguation page; its links: `Volatile (astrogeology)`, `Volatile acid`, `Volatile anaesthetic`, `Volatile memory`, `Volatile variable`, `Volatile organic compound`
+- `astro-213` **fireball** — `Fireball` is a disambiguation page; its links: `Fireball (meteor)`, `The Fireball`, `The Fireballs`, `Atomic Fireball`, `Augusta FireBall`, `Fireball (dinghy)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-072` **ATP** — `ATP` is a disambiguation page; its links: `ATP Tour`, `ATP Recordings`, `ATP (treaty)`, `ATP architects engineers`, `ATP Oil and Gas`, `British Aerospace ATP`
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
@@ -1257,7 +1263,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (207)
+## Section redirects — no dedicated page (219)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1272,6 +1278,18 @@ Wikipedia treats these as part of another article. No link.
 - `astro-190` **moonquakes** — `Moonquakes` only redirects into `Quake (natural phenomenon)#Moonquake`
 - `astro-193` **exploded planet hypothesis** — `Exploded planet hypothesis` only redirects into `Phaeton (hypothetical planet)#Other hypotheses`
 - `astro-198` **near-Earth asteroids** — `Near-Earth asteroids` only redirects into `Near-Earth object#Near-Earth asteroids`
+- `astro-206` **short-period comet** — `Short-period comet` only redirects into `Comet#Short period`
+- `astro-209` **Jupiter-family comet** — `Jupiter-family comet` only redirects into `Comet#Short period`
+- `astro-218` **Chicxulub impactor** — `Chicxulub impactor` only redirects into `Chicxulub crater#Astronomical origin and type of impactor`
+- `astro-226` **plutoid** — `Plutoid` only redirects into `Dwarf planet#Name`
+- `astro-234` **termination shock** — `Termination shock` only redirects into `Heliosphere#Termination shock`
+- `astro-235` **heliopause** — `Heliopause` only redirects into `Heliosphere#Heliopause`
+- `astro-255` **coronal heating problem** — `Coronal heating problem` only redirects into `Solar corona#Coronal heating problem`
+- `astro-276` **stellar luminosity** — `Stellar luminosity` only redirects into `Luminosity#In astronomy`
+- `astro-278` **stellar radius** — `Stellar radius` only redirects into `Star#Diameter`
+- `astro-283` **luminosity class** — `Luminosity class` only redirects into `Stellar classification#Luminosity class`
+- `astro-284` **Harvard spectral classification** — `Harvard spectral classification` only redirects into `Stellar classification#Harvard spectral classification`
+- `astro-300` **standard candle** — `Standard candle` only redirects into `Cosmic distance ladder#Standard candles`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1469,7 +1487,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1281)
+## No article found (1293)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1523,6 +1541,18 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-157` **winds of Neptune** — search suggests `Neptune`, `Exploration of Neptune`, `Triton (moon)`, `Green star (astronomy)`, `Uranus`
 - `astro-161` **helium rain** — search suggests `History of astronomy`, `Jupiter`, `Saturn`, `Wolf–Rayet star`, `Zeta Puppis`
 - `astro-176` **plumes of Enceladus** — search suggests `Enceladus`, `Saturn`, `Enceladus Orbilander`, `Enceladus Life Finder`, `Europa (moon)`
+- `astro-216` **meteorite dating** — search suggests `Cape York meteorite`, `Meteorite`, `Murchison meteorite`, `Aletai meteorite`, `Nakhla meteorite`
+- `astro-240` **volatile ices** — search suggests `Volatile (astrogeology)`, `Ices`, `Frost line (astrophysics)`, `Dwarf planet`, `Halley's Comet`
+- `astro-247` **solar convection zone** — search suggests `Convection zone`, `Solar core`, `Radiative zone`, `Sun`, `Solar rotation`
+- `astro-266` **solar abundances** — search suggests `Abundance of the chemical elements`, `Solar System`, `Sun`, `Galactic astronomy`, `Solar analog`
+- `astro-267` **solar evolution** — search suggests `Outline of astronomy`, `Galactic astronomy`, `Sun`, `Glossary of astronomy`, `Astronomy`
+- `astro-280` **stellar colour** — search suggests `Stellar classification`, `Green star (astronomy)`, `Star`, `Astronomy`, `Marcel Minnaert`
+- `astro-282` **OBAFGKM sequence** — search suggests `Stellar classification`, `Timeline of stellar astronomy`
+- `astro-287` **very massive star** — search suggests `Star`, `List of most massive stars`, `Wolf–Rayet star`, `Glossary of astronomy`, `Quasi-star`
+- `astro-290` **stellar magnetic activity** — search suggests `Stellar magnetic field`, `Stellar rotation`, `Glossary of astronomy`, `Star`, `Sun`
+- `astro-294` **stellar convection** — search suggests `Convection zone`, `Stellar structure`, `Stellar core`, `Stellar nucleosynthesis`, `Stellar classification`
+- `astro-297` **parallax distance** — search suggests `Parallax in astronomy`, `Parsec`, `Astronomical unit`, `Stellar parallax`, `Parallax`
+- `astro-298` **space astrometry** — search suggests `Astrometry`, `Astronomy`, `Nancy Grace Roman`, `Astro Space Center (Russia)`, `Geodetic astronomy`
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
