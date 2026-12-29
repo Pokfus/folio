@@ -34613,41 +34613,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
   }
-  /* THE DAY'S COMPLETION MARK — two shapes in ONE PLACE (Aug 2026, on request).
-     Merely HAVING PLAYED is a small green circled check in the top-right. A PERFECT score is a shining
-     gold WAX SEAL with the same check impressed in it, in the SAME corner and at the same anchor — where
-     it used to be a diagonal ribbon reading "Perfect!" across the whole corner.
-     WHY THE SAME PLACE IS THE POINT: the two marks answer one question — how did today go — and while
-     one of them crossed the corner and the other sat inside it, a grid of nine tiles was two different
-     kinds of announcement in two different places, and the eye had to read the shape before it could
-     read the state. Same anchor, same size class, and the DIFFERENCE is the thing that differs: green
-     circle against gold wax. The seal is a fraction of the ribbon's surface and says more, because a
-     wax seal already means "sealed, finished, done properly" before a word is read.
-     Both still carry a NAME, which is what the ribbon was built for and is not weakened by the mark
-     getting smaller: each is `role="img"` with an aria-label, since a patch of colour says nothing to a
-     screen reader whatever shape it is. The check inside the seal is `aria-hidden` — the label on the
-     seal names it once, and reading a tick out twice says nothing the second time.
-
-     IT IS AT MODULE SCOPE, BESIDE ICON, AND THAT IS WHAT THE DECK ROWS NEEDED (Sep 2026, on request:
-     an active deck finished for the day "should turn green and have a checkmark … in the same way as a
-     completed minigame, and gold if the review cards were completed perfectly"). It was a `const` inside
-     PAGES.home declared some four hundred lines BELOW the IIFE that builds the deck list, so a row
-     calling it would have thrown on the temporal dead zone — which is the same reason `ICON` itself is
-     up here. Nothing about the two shapes changed; only where they are declared.
-
-     `labels` is how a row says what it means without a second copy of the markup: a game tile was PLAYED
-     and a deck was FINISHED, and a mark whose only job is to state the fact in words to a screen reader
-     has to state the right one. It defaults to the tile's pair, so no existing caller changes. */
+  // The study banner keeps its small corner mark. Games and decks on Home share
+  // a larger award, with the full meaning of the result in its accessible name.
+  const GAME_DAY_LABELS = { done: "Played today", won: "Perfect today" };
   const GT_CHECK_SVG =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
-  const doneMarkHTML = (done, won, labels) => {
-    const L = labels || {};
-    return won
-      ? '<span class="gt-seal" role="img" aria-label="' + esc(L.won || "Perfect today") + '"><span class="gt-seal-face">' + GT_CHECK_SVG + "</span></span>"
-      : done
-        ? '<span class="gt-check" role="img" aria-label="' + esc(L.done || "Played today") + '">' + GT_CHECK_SVG + "</span>"
-        : "";
+  const doneMarkHTML = (done, won, tileLabels) => {
+    if (!done && !won) return "";
+    const name = (tileLabels || GAME_DAY_LABELS)[won ? "won" : "done"];
+    const face = tileLabels
+      ? `<svg class="award-symbol" viewBox="0 0 48 48" aria-hidden="true">
+           <use href="#spark-${won ? "star" : "check"}"/>
+           <use class="award-gleams" href="#spark-gleams"/>
+         </svg>`
+      : won ? '<span class="gt-seal-face">' + GT_CHECK_SVG + '</span>' : GT_CHECK_SVG;
+    return `<span class="${won ? "gt-seal" : "gt-check"}${tileLabels ? " tile-award" : ""}" role="img" aria-label="${esc(name)}">${face}</span>`;
   };
+
+  // A long collection list can start below the fold. Stamp each award once
+  // when it comes into view, including subdecks when their parent is opened.
+  function revealTileAwards(root) {
+    if (prefersReducedMotion() || !window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      let delay = 0;
+      for (const { target, intersectionRatio } of entries) {
+        if (intersectionRatio < 0.5) continue;
+        observer.unobserve(target);
+        target.style.setProperty("--award-delay", Math.min(delay, 320) + "ms");
+        target.classList.add("award-in");
+        delay += 80;
+      }
+    }, { threshold: 0.5 });
+    root.querySelectorAll(".game-tile.done, .active-deck.dk-done").forEach((el) => observer.observe(el));
+  }
   let _homeResize = null;   // the one resize listener the home page installs (see the foot of PAGES.home)
   /* The same three numbers on a deck row, without their labels — the banner above has just named them.
      They are THIS DECK'S OWN piles (entryPiles), not its share of the pooled review: after the daily
@@ -35834,11 +35832,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const tile = (o) => gameDormant(o.key) ? "" :   // a dormant game has no tile (see DORMANT_GAMES)
       `<button class="game-tile ${o.cls || ""}${o.done ? " done" : ""}${o.won ? " won" : ""}" id="${o.id}" data-game="${esc(o.key || "")}" style="--tile:${o.color}">
         <span class="gt-face">
-        ${doneMarkHTML(o.done, o.won)}
+        ${doneMarkHTML(o.done, o.won, GAME_DAY_LABELS)}
         <span class="gt-glyph${/^\s*<svg/.test(o.glyph) ? " gt-glyph-svg" : ""}">${o.glyph}</span>
         <div class="gt-body">
           ${o.eyebrow ? `<span class="gt-eyebrow">${o.eyebrow}</span>` : ""}
           <span class="gt-title">${o.title}</span>
+          ${o.done ? `<span class="gt-result" aria-hidden="true">${o.won ? "Perfect" : "Played"}</span>` : ""}
           ${o.sub ? `<span class="gt-sub">${o.sub}</span>` : ""}
         </div>
         </span>
@@ -36558,6 +36557,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // the banner above them held open the review's OWN options sheet (wireHoldMenu → openReviewMenu) until
     // Oct 2026, on request: "the daily study banner should have no long press menu" — see its markup
     animateProgs(root);
+    revealTileAwards(root);
   };
 
   /* ============================================================
