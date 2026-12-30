@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T22:46Z",
+ "generated": "2026-12-30T15:18Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11430,
-  "redirect-broader": 1083,
-  "redirect-variant": 598,
-  "section-redirect": 272,
-  "none": 1625,
+  "ok": 11493,
+  "redirect-broader": 1099,
+  "redirect-variant": 601,
+  "section-redirect": 275,
+  "none": 1639,
   "disambig-resolved": 115,
-  "disambiguation": 121,
+  "disambiguation": 122,
   "list-page": 11,
   "undefined": 2,
   "search-match": 15,
@@ -120593,6 +120593,842 @@
     "International Classification of Diseases",
     "Avoidant personality disorder",
     "Dependent personality disorder"
+   ]
+  },
+  "bio-501": {
+   "answer": "fungal thallus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lichen",
+    "Conocephalum",
+    "Lichen morphology",
+    "Soredium",
+    "Mycorrhiza"
+   ]
+  },
+  "bio-502": {
+   "answer": "mycelium",
+   "title": "Mycelium",
+   "url": "https://en.wikipedia.org/wiki/Mycelium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-503": {
+   "answer": "fungal reproduction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fungus",
+    "Fungal Genetics and Biology",
+    "Plant reproduction",
+    "Asexual reproduction",
+    "Soil biology"
+   ]
+  },
+  "bio-504": {
+   "answer": "yeast",
+   "title": "Yeast",
+   "url": "https://en.wikipedia.org/wiki/Yeast",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-505": {
+   "answer": "mould",
+   "title": "Mold",
+   "url": "https://en.wikipedia.org/wiki/Mold",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Mould"
+  },
+  "bio-506": {
+   "answer": "mushroom",
+   "title": "Mushroom",
+   "url": "https://en.wikipedia.org/wiki/Mushroom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-507": {
+   "answer": "mycorrhiza",
+   "title": "Mycorrhiza",
+   "url": "https://en.wikipedia.org/wiki/Mycorrhiza",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-508": {
+   "answer": "lichen",
+   "title": "Lichen",
+   "url": "https://en.wikipedia.org/wiki/Lichen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-509": {
+   "answer": "fungal decomposition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Soil biology",
+    "Fungus",
+    "Decomposer",
+    "Decomposition",
+    "Fungal extracellular enzyme activity"
+   ]
+  },
+  "bio-510": {
+   "answer": "mycosis",
+   "title": "Fungal infection",
+   "url": "https://en.wikipedia.org/wiki/Fungal_infection",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mycosis"
+  },
+  "bio-511": {
+   "answer": "plant",
+   "title": "Plant",
+   "url": "https://en.wikipedia.org/wiki/Plant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-512": {
+   "answer": "evolution of land plants",
+   "title": "Evolutionary history of plants",
+   "url": "https://en.wikipedia.org/wiki/Evolutionary_history_of_plants",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-513": {
+   "answer": "alternation of generations",
+   "title": "Alternation of generations",
+   "url": "https://en.wikipedia.org/wiki/Alternation_of_generations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-514": {
+   "answer": "bryophyte",
+   "title": "Bryophyte",
+   "url": "https://en.wikipedia.org/wiki/Bryophyte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-515": {
+   "answer": "moss",
+   "title": "Moss",
+   "url": "https://en.wikipedia.org/wiki/Moss",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-516": {
+   "answer": "fern",
+   "title": "Fern",
+   "url": "https://en.wikipedia.org/wiki/Fern",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-517": {
+   "answer": "vascular plants",
+   "title": "Vascular plant",
+   "url": "https://en.wikipedia.org/wiki/Vascular_plant",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Vascular plants"
+  },
+  "bio-518": {
+   "answer": "gymnosperm",
+   "title": "Gymnosperm",
+   "url": "https://en.wikipedia.org/wiki/Gymnosperm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-519": {
+   "answer": "conifer",
+   "title": "Conifer",
+   "url": "https://en.wikipedia.org/wiki/Conifer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-520": {
+   "answer": "angiosperm",
+   "title": "Flowering plant",
+   "url": "https://en.wikipedia.org/wiki/Flowering_plant",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Angiosperm"
+  },
+  "bio-521": {
+   "answer": "flower",
+   "title": "Flower",
+   "url": "https://en.wikipedia.org/wiki/Flower",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-522": {
+   "answer": "monocots and eudicots",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Monocotyledon",
+    "Eudicots",
+    "Dicotyledon",
+    "Mesangiospermae",
+    "Pentapetalae"
+   ]
+  },
+  "bio-523": {
+   "answer": "angiosperm diversification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Flowering plant",
+    "Lamiales",
+    "Cretaceous Terrestrial Revolution",
+    "Rosids",
+    "Fossil history of flowering plants"
+   ]
+  },
+  "bio-524": {
+   "answer": "seed",
+   "title": "Seed",
+   "url": "https://en.wikipedia.org/wiki/Seed",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-525": {
+   "answer": "annual, biennial and perennial plants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Perennial",
+    "Annual plant",
+    "Weed",
+    "Herbaceous plant",
+    "Annual vs. perennial plant evolution"
+   ]
+  },
+  "bio-526": {
+   "answer": "grass",
+   "title": "Poaceae",
+   "url": "https://en.wikipedia.org/wiki/Poaceae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-527": {
+   "answer": "tree",
+   "title": "Tree",
+   "url": "https://en.wikipedia.org/wiki/Tree",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-528": {
+   "answer": "carnivorous plant",
+   "title": "Carnivorous plant",
+   "url": "https://en.wikipedia.org/wiki/Carnivorous_plant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-529": {
+   "answer": "parasitic plant",
+   "title": "Parasitic plant",
+   "url": "https://en.wikipedia.org/wiki/Parasitic_plant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-530": {
+   "answer": "economic botany",
+   "title": "Economic botany",
+   "url": "https://en.wikipedia.org/wiki/Economic_botany",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-531": {
+   "answer": "animal",
+   "title": "Animal",
+   "url": "https://en.wikipedia.org/wiki/Animal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-532": {
+   "answer": "animal body plan",
+   "title": "Body plan",
+   "url": "https://en.wikipedia.org/wiki/Body_plan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-533": {
+   "answer": "animal symmetry",
+   "title": "Symmetry in biology",
+   "url": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Animal symmetry"
+  },
+  "bio-534": {
+   "answer": "sponge",
+   "title": "Sponge",
+   "url": "https://en.wikipedia.org/wiki/Sponge",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-535": {
+   "answer": "cnidarian",
+   "title": "Cnidaria",
+   "url": "https://en.wikipedia.org/wiki/Cnidaria",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cnidarian"
+  },
+  "bio-536": {
+   "answer": "flatworm",
+   "title": "Flatworm",
+   "url": "https://en.wikipedia.org/wiki/Flatworm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-537": {
+   "answer": "roundworm",
+   "title": "Nematode",
+   "url": "https://en.wikipedia.org/wiki/Nematode",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Roundworm"
+  },
+  "bio-538": {
+   "answer": "annelid",
+   "title": "Annelid",
+   "url": "https://en.wikipedia.org/wiki/Annelid",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-539": {
+   "answer": "mollusc",
+   "title": "Mollusca",
+   "url": "https://en.wikipedia.org/wiki/Mollusca",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mollusc"
+  },
+  "bio-540": {
+   "answer": "cephalopod",
+   "title": "Cephalopod",
+   "url": "https://en.wikipedia.org/wiki/Cephalopod",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-541": {
+   "answer": "arthropod",
+   "title": "Arthropod",
+   "url": "https://en.wikipedia.org/wiki/Arthropod",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-542": {
+   "answer": "arthropod exoskeleton",
+   "title": "Arthropod exoskeleton",
+   "url": "https://en.wikipedia.org/wiki/Arthropod_exoskeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-543": {
+   "answer": "crustacean",
+   "title": "Crustacean",
+   "url": "https://en.wikipedia.org/wiki/Crustacean",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-544": {
+   "answer": "arachnid",
+   "title": "Arachnid",
+   "url": "https://en.wikipedia.org/wiki/Arachnid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-545": {
+   "answer": "insect",
+   "title": "Insect",
+   "url": "https://en.wikipedia.org/wiki/Insect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-546": {
+   "answer": "insect metamorphosis",
+   "title": "Metamorphosis",
+   "url": "https://en.wikipedia.org/wiki/Metamorphosis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-547": {
+   "answer": "insect diversity",
+   "title": "Insect biodiversity",
+   "url": "https://en.wikipedia.org/wiki/Insect_biodiversity",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-548": {
+   "answer": "echinoderm",
+   "title": "Echinoderm",
+   "url": "https://en.wikipedia.org/wiki/Echinoderm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-549": {
+   "answer": "invertebrates",
+   "title": "Invertebrate",
+   "url": "https://en.wikipedia.org/wiki/Invertebrate",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Invertebrates"
+  },
+  "bio-550": {
+   "answer": "invertebrate ecosystem services",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Marine ecosystem",
+    "Aquatic ecosystem",
+    "Marine coastal ecosystem",
+    "Freshwater ecosystem",
+    "Conservation biology"
+   ]
+  },
+  "bio-551": {
+   "answer": "chordate",
+   "title": "Chordate",
+   "url": "https://en.wikipedia.org/wiki/Chordate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-552": {
+   "answer": "vertebrate",
+   "title": "Vertebrate",
+   "url": "https://en.wikipedia.org/wiki/Vertebrate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-553": {
+   "answer": "vertebral column",
+   "title": "Spinal column",
+   "url": "https://en.wikipedia.org/wiki/Spinal_column",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Vertebral column"
+  },
+  "bio-554": {
+   "answer": "jawless fishes",
+   "title": "Agnatha",
+   "url": "https://en.wikipedia.org/wiki/Agnatha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jawless fishes"
+  },
+  "bio-555": {
+   "answer": "cartilaginous fishes",
+   "title": "Chondrichthyes",
+   "url": "https://en.wikipedia.org/wiki/Chondrichthyes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cartilaginous fishes"
+  },
+  "bio-556": {
+   "answer": "bony fishes",
+   "title": "Osteichthyes",
+   "url": "https://en.wikipedia.org/wiki/Osteichthyes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bony fishes"
+  },
+  "bio-557": {
+   "answer": "fish–tetrapod transition",
+   "title": "Evolution of tetrapods",
+   "url": "https://en.wikipedia.org/wiki/Evolution_of_tetrapods",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-558": {
+   "answer": "amphibian",
+   "title": "Amphibian",
+   "url": "https://en.wikipedia.org/wiki/Amphibian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-559": {
+   "answer": "amniotic egg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-560": {
+   "answer": "reptile",
+   "title": "Reptile",
+   "url": "https://en.wikipedia.org/wiki/Reptile",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-561": {
+   "answer": "crocodilian",
+   "title": "Crocodylia",
+   "url": "https://en.wikipedia.org/wiki/Crocodylia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Crocodilian"
+  },
+  "bio-562": {
+   "answer": "origin of birds",
+   "title": "Origin of birds",
+   "url": "https://en.wikipedia.org/wiki/Origin_of_birds",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-563": {
+   "answer": "bird",
+   "title": "Bird",
+   "url": "https://en.wikipedia.org/wiki/Bird",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-564": {
+   "answer": "powered flight",
+   "title": "Flying and gliding animals",
+   "url": "https://en.wikipedia.org/wiki/Flying_and_gliding_animals",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-565": {
+   "answer": "mammal",
+   "title": "Mammal",
+   "url": "https://en.wikipedia.org/wiki/Mammal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-566": {
+   "answer": "monotremes and marsupials",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Monotreme",
+    "List of mammals",
+    "Marsupial",
+    "Cloaca",
+    "Glans penis"
+   ]
+  },
+  "bio-567": {
+   "answer": "placental mammal",
+   "title": "Placentalia",
+   "url": "https://en.wikipedia.org/wiki/Placentalia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Placental mammal"
+  },
+  "bio-568": {
+   "answer": "endothermy",
+   "title": "Endotherm",
+   "url": "https://en.wikipedia.org/wiki/Endotherm",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Endothermy"
+  },
+  "bio-569": {
+   "answer": "primate",
+   "title": "Primate",
+   "url": "https://en.wikipedia.org/wiki/Primate",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-570": {
+   "answer": "vertebrate diversity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vertebrate",
+    "Biology",
+    "Animal",
+    "Fish",
+    "Taxonomy (biology)"
+   ]
+  },
+  "bio-571": {
+   "answer": "plant anatomy",
+   "title": "Plant anatomy",
+   "url": "https://en.wikipedia.org/wiki/Plant_anatomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-572": {
+   "answer": "root",
+   "title": "Root",
+   "url": "https://en.wikipedia.org/wiki/Root",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-573": {
+   "answer": "root hair cell",
+   "title": "Root hair",
+   "url": "https://en.wikipedia.org/wiki/Root_hair",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-574": {
+   "answer": "stem",
+   "title": "Plant stem",
+   "url": "https://en.wikipedia.org/wiki/Plant_stem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-575": {
+   "answer": "leaf",
+   "title": "Leaf",
+   "url": "https://en.wikipedia.org/wiki/Leaf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-576": {
+   "answer": "spongy mesophyll",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Spongy mesophyll",
+   "target": "Leaf#Mesophyll"
+  },
+  "bio-577": {
+   "answer": "plant tissue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Plant tissue",
+   "target": "Tissue (biology)#Plant tissue"
+  },
+  "bio-578": {
+   "answer": "meristem",
+   "title": "Meristem",
+   "url": "https://en.wikipedia.org/wiki/Meristem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-579": {
+   "answer": "plant epidermis",
+   "title": "Epidermis (botany)",
+   "url": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Plant epidermis"
+  },
+  "bio-580": {
+   "answer": "stoma",
+   "title": "Stoma",
+   "url": "https://en.wikipedia.org/wiki/Stoma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-581": {
+   "answer": "guard cell",
+   "title": "Guard cell",
+   "url": "https://en.wikipedia.org/wiki/Guard_cell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-582": {
+   "answer": "xylem",
+   "title": "Xylem",
+   "url": "https://en.wikipedia.org/wiki/Xylem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-583": {
+   "answer": "phloem",
+   "title": "Phloem",
+   "url": "https://en.wikipedia.org/wiki/Phloem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-584": {
+   "answer": "vascular bundle",
+   "title": "Vascular bundle",
+   "url": "https://en.wikipedia.org/wiki/Vascular_bundle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-585": {
+   "answer": "parenchyma, collenchyma and sclerenchyma",
+   "title": "Ground tissue",
+   "url": "https://en.wikipedia.org/wiki/Ground_tissue",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-586": {
+   "answer": "secondary growth",
+   "title": "Secondary growth",
+   "url": "https://en.wikipedia.org/wiki/Secondary_growth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-587": {
+   "answer": "wood",
+   "title": "Wood",
+   "url": "https://en.wikipedia.org/wiki/Wood",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-588": {
+   "answer": "bark",
+   "title": "Bark (botany)",
+   "url": "https://en.wikipedia.org/wiki/Bark_(botany)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-589": {
+   "answer": "xerophyte",
+   "title": "Xerophyte",
+   "url": "https://en.wikipedia.org/wiki/Xerophyte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-590": {
+   "answer": "hydrophyte",
+   "title": "Aquatic plant",
+   "url": "https://en.wikipedia.org/wiki/Aquatic_plant",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Hydrophyte"
+  },
+  "bio-591": {
+   "answer": "vascular transport in plants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vascular bundle",
+    "Vascular plant",
+    "Vascular tissue",
+    "Vascular cambium",
+    "Plant stem"
+   ]
+  },
+  "bio-592": {
+   "answer": "root water uptake",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Root hair",
+    "Magnesium in biology",
+    "Root",
+    "Soil biology",
+    "Mangrove"
+   ]
+  },
+  "bio-593": {
+   "answer": "transpiration stream",
+   "title": "Transpiration stream",
+   "url": "https://en.wikipedia.org/wiki/Transpiration_stream",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-594": {
+   "answer": "transpiration",
+   "title": "Transpiration",
+   "url": "https://en.wikipedia.org/wiki/Transpiration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-595": {
+   "answer": "cohesion–tension theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cohesion-tension theory",
+   "target": "Xylem#Cohesion-tension theory"
+  },
+  "bio-596": {
+   "answer": "transpiration rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Transpiration",
+    "Outline of biology",
+    "Xylem",
+    "Vascular plant",
+    "Water-use efficiency"
+   ]
+  },
+  "bio-597": {
+   "answer": "potometer",
+   "title": "Potometer",
+   "url": "https://en.wikipedia.org/wiki/Potometer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-598": {
+   "answer": "translocation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Translocation",
+   "suggestions": [
+    "Translocation (botany)",
+    "Chromosomal translocation",
+    "Nonreciprocal translocation",
+    "Protein translocation",
+    "Robertsonian translocation",
+    "Species translocation"
+   ]
+  },
+  "bio-599": {
+   "answer": "mass flow hypothesis",
+   "title": "Pressure flow hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Pressure_flow_hypothesis",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mass flow hypothesis"
+  },
+  "bio-600": {
+   "answer": "sugar sources and sinks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pressure flow hypothesis",
+    "Transfer cell",
+    "Phloem",
+    "Sap",
+    "Carbon-based life"
    ]
   }
  }
