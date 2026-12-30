@@ -27352,7 +27352,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fermi_bubbles": "Announced on 9 November 2010",
 "Sagittarius_Dwarf_Spheroidal_Galaxy": "Discovered in 1994",
 "Japanese_lacquerware": "In use since the Jōmon period",
-"Japanese_pottery_and_porcelain": "Pottery by c. 13,000 BCE · Arita porcelain in the 1610s"
+"Japanese_pottery_and_porcelain": "Pottery by c. 13,000 BCE · Arita porcelain in the 1610s",
+"Japanese_sword": "Straight blades by the 3rd century CE · Curved form by the late Heian period",
+"Japanese_yen": "Adopted 27 June 1871",
+"Jian_ware": "Tea bowls by the 10th century CE · Flourished under the Song (960–1279)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

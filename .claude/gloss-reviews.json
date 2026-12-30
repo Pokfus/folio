@@ -19744,43 +19744,62 @@
     ]
   },
   "Japanese_sword": {
-    "reviewedOn": "2026-12-26",
-    "digest": "73ddef9885c84c4c669c",
-    "cardDigest": "075723560eefbe50b1ad",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "21f8814d7b1e838b631c",
+    "cardDigest": "fb03c4005448570202e7",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "ok",
+    "links": "improved",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Kyoto distinguishes grain from the quenched pattern. Checked the earlier straight form and scope of the edict against the tourism history and jp-996. The Honolulu display includes several separate weapons. Retained the photographer’s team credit.",
+    "notes": "Distinguished early straight ken from mounted warriors’ curved blades. Read the museum accounts of grain, clay and quenching, Aston on Kusanagi, Chamberlain on the 28 March 1876 edict and the society on its February 1948 foundation. Checked the separate Honolulu blades, dagger and guards. Added the retoucher to Team_Yatta’s CC BY 2.5 credit. Suppressed Leaf for the verb on jp-996 and retained the real leaves on cnh-457. No fixed site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "73ddef9885c84c4c669c",
+        "cardDigest": "075723560eefbe50b1ad",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Kyoto distinguishes grain from the quenched pattern. Checked the earlier straight form and scope of the edict against the tourism history and jp-996. The Honolulu display includes several separate weapons. Retained the photographer’s team credit.",
+        "issues": []
+      }
+    ]
   },
   "Japanese_yen": {
-    "reviewedOn": "2026-12-26",
-    "digest": "66e9bd5161f88aa8408f",
-    "cardDigest": "6866785f1c347f0bbc3a",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "7339b9b04b2b0e89b3d1",
+    "cardDigest": "87457a4e8e823f43e1a1",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -19793,26 +19812,46 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Kotobank’s units against Matsukata and the central bank’s separate foundation and issue dates. Compared jp-560 and wartime monetary uses. Passed over a modern banknote scan with a reproduction warning. Currency has no window.",
+    "notes": "Read the scanned Bank of Japan chronology on pp. 6, 13 and 17. It pairs day ten of month five with 27 June 1871. Checked the ordinance in Matsukata, the start of business on 10 October 1882, ten yen notes on 9 May 1885 and the monetary reform effective 1 October 1897. The silver trade coin preceded nationwide acceptance. Retained the case restriction and the decision against the restricted banknote image. No currency pin.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "66e9bd5161f88aa8408f",
+        "cardDigest": "6866785f1c347f0bbc3a",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Kotobank’s units against Matsukata and the central bank’s separate foundation and issue dates. Compared jp-560 and wartime monetary uses. Passed over a modern banknote scan with a reproduction warning. Currency has no window.",
+        "issues": []
+      }
+    ]
   },
   "Jar_sealing": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7e5bfebf88a9f4d9360d",
+    "reviewedOn": "2026-12-30",
+    "digest": "f996d87c9162c650efd6",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -19830,21 +19869,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Petrie p. 24 explains the rope and crossed impressions. Stauder’s catalogue 74 dates readable signs. Removed the restricted chapter and comparison with Mesopotamia. No dedicated article. A loose cylinder would not show the cap or its fastening, and no cleared photograph of the assembled example was available.",
+    "notes": "Read Petrie p. 24, UCL’s tomb list and MacArthur, pp. 119 and 133. The prior review misattributed the Iry-Hor passage to Stauder. Readable signs do not date the invention of a closure. Catalogue 76 is Anedjib’s tomb X at Abydos. The cone still has its stopper and names Sab. No dedicated page or cleared matching photograph. A portable closure has no fixed site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7e5bfebf88a9f4d9360d",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Petrie p. 24 explains the rope and crossed impressions. Stauder’s catalogue 74 dates readable signs. Removed the restricted chapter and comparison with Mesopotamia. No dedicated article. A loose cylinder would not show the cap or its fastening, and no cleared photograph of the assembled example was available.",
+        "issues": []
+      }
+    ]
   },
   "Jian_ware": {
-    "reviewedOn": "2026-12-26",
-    "digest": "c0926afdef112fb9995e",
-    "cardDigest": "a26bbc41b5dbed6da3c0",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "f078e4a7feeb8522478d",
+    "cardDigest": "5d7e7ebbaabd780bae66",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -19853,24 +19912,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Nature failed. Used Tao’s yellow-brown samples for oxides, Cleveland for contrast and Montreal for the body, drops and Japanese name. Distinguished the Met bowl from Cleveland’s tribute example. Checked cnh-457.",
+    "notes": "Recovered the full diffraction study including the two samples and checked Tao’s results. Distinguished the kiln sequence from evidence for bowls by the tenth century. Read Cai on heat, colour and hare’s fur. Checked Cleveland’s tribute inference separately from the Met’s CC0 image DP372022. The current accession record for 91.1.226 dates it to the 11th or 12th century and supersedes the older Commons caption. No map for movable bowls.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "c0926afdef112fb9995e",
+        "cardDigest": "a26bbc41b5dbed6da3c0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Nature failed. Used Tao’s yellow-brown samples for oxides, Cleveland for contrast and Montreal for the body, drops and Japanese name. Distinguished the Met bowl from Cleveland’s tribute example. Checked cnh-457.",
+        "issues": []
+      }
+    ]
   },
   "Jupiter_analogue": {
     "reviewedOn": "2026-12-26",

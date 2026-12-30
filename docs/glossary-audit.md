@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2473 · ongoing.** 18,416 terms, 586 complete, 465 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2474 · ongoing.** 18,416 terms, 590 complete, 461 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
@@ -101,7 +101,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-010 at Japanese sword, Japanese yen and Jar sealing. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-010 at Jupiter analogue, Jōmon pottery and Jūnihitoe. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1305,3 +1305,7 @@ Run 52786190904 failed dates, difficulty, phone, the Atlas frame gate and 25 bro
 **30 December 2026 · 1.2473 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-010, Iron pillar of Delhi through Japanese pottery and porcelain.** The pillar praises Chandra after death without dating the inscription. The likely identification with Chandragupta II supports an early fifth-century estimate. Kept alternative attributions and both reign ranges. Its full length includes buried iron. Checked the Mehrauli map. Sejong’s annals record first use of Jagyeongnu on day one of lunar month seven, 1434 (5 August Julian). The pavilion completed on day seven of lunar month one in 1438 housed another clock. The surviving vessels date to 1536. Separated use of lacquer in the Jōmon period from the age of trees, and plain pottery by about 13,000 BCE from later decoration. Arita porcelain dates to the 1610s, with 1616 traditional. Verified the museum photograph of the Eight Bridges box and the 1937 plate of Kōetsu’s bowl separately from the works. All 14 card rows have explicit and inferred support. Checked both widths and both themes, references, keyboard, scrolling, illustrations, links and the pillar map.
 
 Of 18,416 entries, 586 are complete, 465 in research, 194 blocked and 17,171 screened only. Objects have 469 complete, 349 in research and 135 screened only. Restored 306 approvals with 591 reassessments left, including 126 blocked. Next in object-010 (11 complete, 28 in research and 1 screened only) are Japanese sword, Japanese yen and Jar sealing.
+
+**30 December 2026 · 1.2474 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-010, Japanese sword through Jian ware.** The 1876 sword edict was issued on 28 March. The preservation society dates to February 1948. Credited Auge=mit’s retouch and removed a botanical link from the verb on jp-996. The Bank of Japan chronology prints both dates for the yen ordinance on p. 6, day ten of month five and 27 June 1871. Business began on 10 October 1882. The first ten yen notes followed on 9 May 1885. The 1897 reform took effect on 1 October. Corrected the attribution of the jar sealing evidence to MacArthur. The marks on a clay cap from Anedjib’s tomb name a storehouse supervisor. The dates of the tomb and the first readable signs cannot date a generic closure. Recovered the full Jian diffraction paper. Distinguished tenth-century production of bowls from the earlier kilns and updated the Met photograph to its current 11th–12th century attribution. All 12 card rows have explicit and inferred support. Checked both readers and themes, image credits, links, citations, keyboard and scroll.
+
+Of 18,416 entries, 590 are complete, 461 in research, 194 blocked and 17,171 screened only. Objects have 473 complete, 345 in research and 135 screened only. Restored 310 approvals with 587 reassessments left, including 126 blocked. Next in object-010 (15 complete, 24 in research and 1 screened only) are Jupiter analogue, Jōmon pottery and Jūnihitoe.
