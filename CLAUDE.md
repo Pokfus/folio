@@ -287,9 +287,9 @@ have not this session.
 | Psychology | `psych` | `ps-` | `docs/psychology-card-plan.md` | 9 / 38 | complete: 1000 plan lines, 1000 cards |
 | Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 100 cards, contiguous — next is `phi-101` |
 | Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | live |
-| Palaeontology | `paleo` | `pal-` | `docs/palaeontology-card-plan.md` | 10 / 46 | live: the 100 Dinosaurs cards renumbered into it (scattered, appendix of the plan); next is `pal-001` |
+| Palaeontology | `paleo` | `pal-` | `docs/palaeontology-card-plan.md` | 10 / 46 | live: 200 cards including 100 reused Dinosaurs cards (see plan appendix), next is `pal-141` |
 | Astronomy | `astro` | `astro-` | `docs/astronomy-card-plan.md` | 9 / 45 | live: `astro-001`–`600` written, next is `astro-601` |
-| Economics | `econ` | `ec-` | `docs/economics-card-plan.md` | 9 / 40 | live: `ec-001`–`100` written, next is `ec-101` |
+| Economics | `econ` | `ec-` | `docs/economics-card-plan.md` | 9 / 40 | live: `ec-001`–`200` written, next is `ec-201` |
 | Korea | `korea` | `ko-` | `docs/korea-card-plan.md` | 9 / 43 | live |
 | France | `france` | `fr-` | `docs/france-card-plan.md` | 9 / 43 | empty |
 | Ancient Mesopotamia | `mesopotamia` | `me-` | `docs/mesopotamia-card-plan.md` | 9 / 40 | empty |

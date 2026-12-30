@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11595 | the title is the article |
-| `redirect-variant` | 613 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11790 | the title is the article |
+| `redirect-variant` | 637 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1115 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1138 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 285 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 302 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 1698 | nothing matched; no link |
+| `none` | 1739 | nothing matched; no link |
 
-**13464 of 15582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13706 of 15882 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1115)
+## Redirected to a differently named article — check each (1138)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -151,6 +151,20 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-579` **plant epidermis** → [Epidermis (botany)](https://en.wikipedia.org/wiki/Epidermis_(botany)) (from `Plant epidermis`)
 - `bio-590` **hydrophyte** → [Aquatic plant](https://en.wikipedia.org/wiki/Aquatic_plant) (from `Hydrophyte`)
 - `bio-599` **mass flow hypothesis** → [Pressure flow hypothesis](https://en.wikipedia.org/wiki/Pressure_flow_hypothesis) (from `Mass flow hypothesis`)
+- `bio-619` **ethene** → [Ethylene](https://en.wikipedia.org/wiki/Ethylene) (from `Ethene`)
+- `bio-628` **plant defence against herbivory** → [Plant defense against herbivory](https://en.wikipedia.org/wiki/Plant_defense_against_herbivory) (from `Plant defence against herbivory`)
+- `bio-633` **vegetative propagation** → [Vegetative reproduction](https://en.wikipedia.org/wiki/Vegetative_reproduction) (from `Vegetative propagation`)
+- `bio-638` **insect pollination** → [Entomophily](https://en.wikipedia.org/wiki/Entomophily) (from `Insect pollination`)
+- `bio-639` **wind pollination** → [Anemophily](https://en.wikipedia.org/wiki/Anemophily) (from `Wind pollination`)
+- `bio-652` **epithelial tissue** → [Epithelium](https://en.wikipedia.org/wiki/Epithelium) (from `Epithelial tissue`)
+- `bio-654` **muscle tissue** → [Muscle](https://en.wikipedia.org/wiki/Muscle) (from `Muscle tissue`)
+- `bio-663` **blood glucose regulation** → [Blood sugar regulation](https://en.wikipedia.org/wiki/Blood_sugar_regulation) (from `Blood glucose regulation`)
+- `bio-665` **diabetes mellitus** → [Diabetes](https://en.wikipedia.org/wiki/Diabetes) (from `Diabetes mellitus`)
+- `bio-669` **mastication** → [Chewing](https://en.wikipedia.org/wiki/Chewing) (from `Mastication`)
+- `bio-679` **balanced diet** → [Healthy diet](https://en.wikipedia.org/wiki/Healthy_diet) (from `Balanced diet`)
+- `bio-681` **dietary mineral** → [Mineral (nutrient)](https://en.wikipedia.org/wiki/Mineral_(nutrient)) (from `Dietary mineral`)
+- `bio-682` **dietary fibre** → [Dietary fiber](https://en.wikipedia.org/wiki/Dietary_fiber) (from `Dietary fibre`)
+- `bio-685` **filter feeding** → [Filter feeder](https://en.wikipedia.org/wiki/Filter_feeder) (from `Filter feeding`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -228,6 +242,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-085` **strong sustainability** → [Weak and strong sustainability](https://en.wikipedia.org/wiki/Weak_and_strong_sustainability) (from `Strong sustainability`)
 - `ec-096` **supply curve** → [Supply (economics)](https://en.wikipedia.org/wiki/Supply_(economics)) (from `Supply curve`)
 - `ec-098` **market equilibrium** → [Economic equilibrium](https://en.wikipedia.org/wiki/Economic_equilibrium) (from `Market equilibrium`)
+- `ec-106` **cross-price elasticity of demand** → [Cross elasticity of demand](https://en.wikipedia.org/wiki/Cross_elasticity_of_demand) (from `Cross-price elasticity of demand`)
+- `ec-115` **economic incidence** → [Tax incidence](https://en.wikipedia.org/wiki/Tax_incidence) (from `Economic incidence`)
+- `ec-141` **firm** → [Business](https://en.wikipedia.org/wiki/Business) (from `Firm (economics)`)
+- `ec-157` **economic profit** → [Profit (economics)](https://en.wikipedia.org/wiki/Profit_(economics)) (from `Economic profit`)
+- `ec-159` **shutdown point** → [Shutdown (economics)](https://en.wikipedia.org/wiki/Shutdown_(economics)) (from `Shutdown point`)
+- `ec-171` **monopoly pricing** → [Monopoly price](https://en.wikipedia.org/wiki/Monopoly_price) (from `Monopoly pricing`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
 - `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
@@ -683,11 +703,14 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-973` **Korean television drama** → [Korean drama](https://en.wikipedia.org/wiki/Korean_drama) (from `Korean television drama`)
 - `ko-979` **kimjang** → [Gimjang](https://en.wikipedia.org/wiki/Gimjang) (from `Kimjang`)
 - `ko-995` **Seoul Capital Area** → [Seoul metropolitan area](https://en.wikipedia.org/wiki/Seoul_metropolitan_area) (from `Seoul Capital Area`)
+- `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
 - `pal-048` **intraspecific variation** → [Polymorphism (biology)](https://en.wikipedia.org/wiki/Polymorphism_(biology)) (from `Intraspecific variation`)
 - `pal-052` **geological timescale** → [Geologic time scale](https://en.wikipedia.org/wiki/Geologic_time_scale) (from `Geological timescale`)
+- `pal-092` **potassium–argon dating** → [K–Ar dating](https://en.wikipedia.org/wiki/K%E2%80%93Ar_dating) (from `Potassium–argon dating`)
+- `pal-114` **asphalt seeps** → [Tar pit](https://en.wikipedia.org/wiki/Tar_pit) (from `Asphalt seeps`)
 - `pal-637` **Dinosauria** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Dinosauria`)
 - `pal-645` **non-avian dinosaur** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Non-avian dinosaur`)
 - `pal-661` **vertebral column** → [Spinal column](https://en.wikipedia.org/wiki/Spinal_column) (from `Vertebral column`)
@@ -1444,7 +1467,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (285)
+## Section redirects — no dedicated page (302)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1528,6 +1551,10 @@ Wikipedia treats these as part of another article. No link.
 - `bio-576` **spongy mesophyll** — `Spongy mesophyll` only redirects into `Leaf#Mesophyll`
 - `bio-577` **plant tissue** — `Plant tissue` only redirects into `Tissue (biology)#Plant tissue`
 - `bio-595` **cohesion–tension theory** — `Cohesion-tension theory` only redirects into `Xylem#Cohesion-tension theory`
+- `bio-611` **plant growth** — `Plant growth` only redirects into `Plant development#Growth`
+- `bio-651` **animal tissue** — `Animal tissue` only redirects into `Tissue (biology)#Animal tissue`
+- `bio-696` **open circulatory system** — `Open circulatory system` only redirects into `Circulatory system#Open circulatory system`
+- `bio-697` **double circulation** — `Double circulation` only redirects into `Circulatory system#Other animals`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1542,6 +1569,14 @@ Wikipedia treats these as part of another article. No link.
 - `ec-077` **interpersonal comparisons of utility** — `Interpersonal comparisons of utility` only redirects into `Utility#Interpersonal comparisons of utility`
 - `ec-088` **unpaid care work** — `Unpaid care work` only redirects into `Unpaid work#Unpaid care work`
 - `ec-094` **change in demand** — `Change in demand` only redirects into `Demand curve#Change in demand`
+- `ec-109` **consumer surplus** — `Consumer surplus` only redirects into `Economic surplus#Consumer surplus`
+- `ec-110` **producer surplus** — `Producer surplus` only redirects into `Economic surplus#Producer surplus`
+- `ec-119` **diminishing marginal utility** — `Diminishing marginal utility` only redirects into `Marginal utility#Law of diminishing marginal utility`
+- `ec-139` **utility function** — `Utility function` only redirects into `Utility#Functions`
+- `ec-155` **short run** — `Short run` only redirects into `Long run and short run#Short run`
+- `ec-158` **normal profit** — `Normal profit` only redirects into `Profit (economics)#Normal profit`
+- `ec-193` **negative externality** — `Negative externality` only redirects into `Externality#Negative`
+- `ec-194` **positive externality** — `Positive externality` only redirects into `Externality#Positive`
 - `eg-018` **Faiyum A culture** — `Faiyum A culture` only redirects into `Prehistoric Egypt#Faiyum A culture`
 - `eg-096` **Heb-sed court** — `Heb-sed court` only redirects into `Pyramid of Djoser#Heb-sed court`
 - `eg-100` **Meidum Pyramid** — `Meidum Pyramid` only redirects into `Meidum#Pyramid`
@@ -1611,6 +1646,11 @@ Wikipedia treats these as part of another article. No link.
 - `ko-937` **Korean Buddhist art** — `Korean Buddhist art` only redirects into `Buddhist art#Korea`
 - `ko-938` **Korean sculpture** — `Korean sculpture` only redirects into `Korean art#Ceramics and sculpture`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
+- `pal-083` **index fossil** — `Index fossil` only redirects into `Biostratigraphy#Index fossils`
+- `pal-109` **pyritisation** — `Pyritization` only redirects into `Permineralization#Pyritization`
+- `pal-115` **natural mummification** — `Natural mummification` only redirects into `Mummy#Natural`
+- `pal-116` **subfossil** — `Subfossil` only redirects into `Fossil#Subfossils`
+- `pal-118` **preservation potential** — `Preservation potential` only redirects into `Taphonomy#Taphonomic biases in the fossil record`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
 - `pal-666` **ossified tendons** — `Ossified tendons` only redirects into `Tendon#Ossified tendons`
@@ -1734,7 +1774,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1698)
+## No article found (1739)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1948,6 +1988,18 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-592` **root water uptake** — search suggests `Root hair`, `Magnesium in biology`, `Root`, `Soil biology`, `Mangrove`
 - `bio-596` **transpiration rate** — search suggests `Transpiration`, `Outline of biology`, `Xylem`, `Vascular plant`, `Water-use efficiency`
 - `bio-600` **sugar sources and sinks** — search suggests `Pressure flow hypothesis`, `Transfer cell`, `Phloem`, `Sap`, `Carbon-based life`
+- `bio-629` **plant growth regulator**
+- `bio-632` **asexual reproduction in plants** — search suggests `Asexual reproduction`, `Plant reproduction`, `Vegetative reproduction`, `Reproduction`, `Sexual reproduction`
+- `bio-634` **floral anatomy**
+- `bio-635` **stamens and carpels** — search suggests `Gynoecium`, `Homology (biology)`, `Symmetry in biology`, `Fruit`, `Pentapetalae`
+- `bio-640` **plant–pollinator coevolution** — search suggests `Coevolution`, `Pollination`, `Evolutionary history of plants`, `Entomophily`, `Mosaic coevolution`
+- `bio-641` **self-pollination and cross-pollination** — search suggests `Pollinator decline`, `Pollinator`, `Fruit tree pollination`, `Pollination`, `Entomophily`
+- `bio-644` **seed development**
+- `bio-649` **crop domestication**
+- `bio-657` **animal homeostasis** — search suggests `Homeostasis`, `Thermoregulation`, `Biology`, `Cell (biology)`, `Outline of biology`
+- `bio-662` **mammalian thermoregulation** — search suggests `Mammal`, `Thermoregulation`, `Bat`, `Warm-blooded`, `Marsupial`
+- `bio-664` **insulin and glucagon** — search suggests `Glucagon`, `Glucagon-like peptide-1`, `Insulin`, `Blood sugar regulation`, `Retatrutide`
+- `bio-687` **respiratory surface** — search suggests `Respiratory system`, `Respiratory epithelium`, `Lung`, `Gas exchange`, `Respiratory syncytial virus`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`
@@ -2083,6 +2135,15 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ec-086` **quality adjustment** — search suggests `Quality-adjusted life year`, `Structural adjustment`, `Hedonic regression`, `Happiness economics`, `Health economics`
 - `ec-087` **production boundary** — search suggests `Economics`, `Production-possibility frontier`, `Production function`, `Thermoeconomics`, `Unpaid work`
 - `ec-097` **change in supply** — search suggests `Elasticity (economics)`, `Supply (economics)`, `Supply-side economics`, `Price elasticity of supply`, `Supply`
+- `ec-102` **elastic demand** — search suggests `Elasticity (economics)`, `Price elasticity of demand`, `Demand`, `Demand curve`, `Law of demand`
+- `ec-138` **habit formation**
+- `ec-164` **multi-establishment firm** — search suggests `Economics`, `Multinational corporation`, `Verition Fund Management`, `Mossack Fonseca`, `Magnetar Capital`
+- `ec-165` **firm size distribution** — search suggests `Economies of scale`, `Esteban Rossi-Hansberg`, `Theory of the firm`, `Economics`, `The Nature of the Firm`
+- `ec-168` **price taker**
+- `ec-179` **strategic interdependence** — search suggests `Complex interdependence`, `Outline of economics`, `Profit (economics)`, `Neoliberalism`, `Strategic depth`
+- `ec-181` **cartel instability** — search suggests `OPEC`, `Limitation of the Vend`, `Neoliberalism`, `Economic bubble`, `Robert Pindyck`
+- `ec-190` **dynamic competition** — search suggests `The Economics of Imperfect Competition`, `Competition (economics)`, `Economic equilibrium`, `Competition`, `Competition law theory`
+- `ec-199` **Coasean bargaining**
 - `eg-016` **African cattle pastoralism** — search suggests `Pastoral period`, `Sanga cattle`, `Ancient Egyptian race controversy`, `Zebu`, `Nomadic pastoralism`
 - `eg-026` **Predynastic period** — search suggests `Prehistoric Egypt`, `Predynastic Egyptian mummies`, `Naqada III`, `Gebelein predynastic mummies`, `Ancient Egypt`
 - `eg-032` **contracted burial** — search suggests `Ancient Egyptian funerary practices`, `Burial`, `Discovery of the tomb of Tutankhamun`, `Egypt`, `Predynastic Egyptian mummies`
@@ -3003,7 +3064,27 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-994` **South Korean workplace culture** — search suggests `Karina (South Korean singer)`, `Drinking culture of Korea`, `Korean Confucianism`, `North Koreans in South Korea`, `Feminism in South Korea`
 - `ko-996` **South Korean apartment complexes** — search suggests `Demographics of South Korea`, `Economy of South Korea`, `Trigger (South Korean TV series)`, `Housing in South Korea`, `Apartment 404`
 - `ko-999` **Seollal and Chuseok** — search suggests `Public holidays in South Korea`, `Culture of South Korea`, `South Korean won`, `List of Korean traditional festivals`, `Culture of Korea`
+- `pal-003` **body fossils and trace fossils** — search suggests `Trace fossil`, `Fossil`, `Trace fossil classification`, `Transitional fossil`, `Fossil preparation`
+- `pal-013` **actualism**
+- `pal-016` **palaeontological reconstruction** — search suggests `Zdeněk Burian`, `Darren Naish`, `Palaeontology (journal)`, `Yamaga Formation`, `Paleontology`
+- `pal-020` **cumulative species richness** — search suggests `GC skew`, `Phytoplankton`, `Bioindicator`, `Dolichousnea longissima`, `Community (ecology)`
+- `pal-026` **paratypes, lectotypes and neotypes** — search suggests `Type (biology)`, `Paratype`, `Holotype`, `List of sauropodomorph type specimens`, `List of Greek and Latin roots in English/P–Z`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
+- `pal-036` **monophyly, paraphyly and polyphyly** — search suggests `Polyphyly`, `Monophyly`, `Paraphyly`, `Created kind`, `Vertebrate`
+- `pal-037` **crown group and stem group** — search suggests `Crown group`, `Fasciculus`, `Tetrapodomorpha`, `Clade`, `Stem`
+- `pal-056` **geochronological units** — search suggests `Geologic time scale`, `Geochronology`, `Global Boundary Stratotype Section and Point`, `Geological event`, `Gallic epoch`
+- `pal-084` **stratigraphic correlation** — search suggests `Perspective geological correlation`, `Stratum`, `Dakota Formation`, `Trace fossil`, `Lithostratigraphy`
+- `pal-098` **age bracketing** — search suggests `California Digital Age Assurance Act`, `Online age verification laws by country`, `Gilded Age`, `Fauja Singh`, `Thai lottery`
+- `pal-102` **disarticulation**
+- `pal-103` **rapid burial** — search suggests `Burial`, `Tullimonstrum`, `Christian burial`, `Akal Wood Fossil Park`, `Hunsrück Slate`
+- `pal-106` **mineral replacement** — search suggests `Clastic rock`, `Mineralogy`, `Fossil`, `Meal replacement`, `Celestine (mineral)`
+- `pal-107` **moulds and casts** — search suggests `Plaster cast`, `Elgin Marbles`, `Lost-wax casting`, `Rangea`, `Pattern (casting)`
+- `pal-113` **permafrost mummies** — search suggests `List of Ice Age species preserved as permafrost mummies`, `Children of Llullaillaco`, `Late Pleistocene extinctions`, `Ice age`, `Siberian Ice Maiden`
+- `pal-117` **experimental taphonomy** — search suggests `Taphonomy`, `Susan M. Kidwell`, `Lucinda Backwell`, `Urbilaterian`, `Ediacaran biota`
+- `pal-119` **time-averaging** — search suggests `Moving average`, `Reynolds-averaged Navier–Stokes equations`, `Velocity`, `Signal averaging`, `Periodogram`
+- `pal-120` **fossil record bias** — search suggests `OpenAlex`, `Fossil`, `Taphonomy`, `Survivorship bias`, `Mastodon`
+- `pal-124` **palaeoproteomics**
+- `pal-127` **Konservat-Lagerstätten and Konzentrat-Lagerstätten** — search suggests `Lagerstätte`, `List of lagerstätten`, `List of Triassic lagerstätten`, `Wheeler Shale`, `List of Cretaceous lagerstätten`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`
