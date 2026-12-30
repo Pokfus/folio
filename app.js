@@ -2954,6 +2954,7 @@
     "ru-841": ["Sanctuary", "Greek_altar", "Byzantium"],
     Imagines_maiorum: ["Attention"], "rm-824": ["Attention"], // Public notice at a funeral.
     Inariyama_sword: ["Saitama_(city)"],
+    "jp-057": ["Saitama_(city)", "Kumamoto", "Burakumin"], // Two prefectures and the Eta Funayama mound.
     Lakes_and_rivers_of_Titan: ["Titans"],
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
@@ -3961,9 +3962,17 @@
     if (!t) return null;
     // A range such as "9th–13th centuries CE" shares the era at the end.
     // Use the first century as in glossTermStart, without changing the displayed period.
-    // A disputed date can give each century its own era, spanning BCE and CE.
-    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)(?: to [1-9]\d?(?:st|nd|rd|th) century (?:BCE|BC|CE|AD))?(?: \(disputed\))?$/i.exec(t);
-    if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
+    // A later date or a second era must not displace the opening century or millennium.
+    const period = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*(?:(?:early|mid|late) )?[1-9]\d?(?:st|nd|rd|th))? (centur(?:y|ies)|millenni(?:um|a)) (BCE|BC|CE|AD)\b/i.exec(t);
+    if (period) {
+      const span = /^m/i.test(period[2]) ? 1000 : 100;
+      return /^b/i.test(period[3]) ? -span * period[1] : span * (period[1] - 1) + 1;
+    }
+    // A year and an ordinal can share an era, as in "1000 – 1st century BCE".
+    const mixed = /^\D*(\d{3,4})\s*-\s*(?:(?:early|mid|late) )?\d{1,2}(?:st|nd|rd|th) century (BCE|BC|CE|AD)\b/i.exec(t);
+    if (mixed) return /^b/i.test(mixed[2]) ? -mixed[1] : +mixed[1];
+    // A final era can apply to a range and an alternative date together.
+    t = t.replace(/(\b\d{1,4}\s*-\s*\d{1,4})(\s+or\s+(?:c\.\s*)?\d{1,4}\s*(BCE|BC|CE|AD)\b)/gi, "$1 $3$2");
     const ys = [];
     // For headings that begin with an age, use the conventional BP baseline for sorting only.
     // Read the range before the general year parser can mistake a thousands group for a CE year.
@@ -41431,9 +41440,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const here = /^\s*(?:centur(?:y|ies)\s*)?(BCE|CE)\b/.exec(rest);
     const bce = here ? here[1] === "BCE" : /\bBCE\b/.test(clause);
     let y;
-    if (/^(?:\s*[–-]\s*\d{1,2}(?:st|nd|rd|th))?\s+centur/.test(rest)) y = bce ? -n * 100 : (n - 1) * 100 + 1;
-    else if (/^(?:\s*[–-]\s*\d{1,2}(?:st|nd|rd|th))?\s+millenni/.test(rest)) y = bce ? -n * 1000 : (n - 1) * 1000 + 1;
-    else y = bce ? -n : n;
+    const period = /^(?:\s*[–-]\s*(?:(?:early|mid|late) )?\d{1,2}(?:st|nd|rd|th))?\s+(centur|millenni)/i.exec(rest);
+    // A year followed by a century, as in "1293 – early 16th century", still starts with a year.
+    if (period && /(?:st|nd|rd|th)$/i.test(m[0])) {
+      const span = /^m/i.test(period[1]) ? 1000 : 100;
+      y = bce ? -n * span : (n - 1) * span + 1;
+    } else y = bce ? -n : n;
     // "d. 43 BCE" dates a death; the life began up to a long lifetime before it
     if (/\b(?:d\.|died)\s*(?:c\.\s*)?$/i.test(s.slice(0, m.index))) y -= 90;
     return y;

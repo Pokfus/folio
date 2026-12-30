@@ -19285,7 +19285,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Baekje": "to 660 CE",
 "Toraijin": "c. 400 – 700 CE",
 "Kanji": "adopted c. 400 – 500 CE",
-"Inariyama_sword": "inscribed c. 471 CE",
+"Inariyama_sword": "Seventh month, probably 471 CE",
 "Kofun_aristocracy": "c. 400 – 600 CE",
 "Terminal_Kofun_period": "c. 550 – 710 CE",
 "Five_kings_of_Wa": "421 – 478 CE",
@@ -22698,7 +22698,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhou_account_of_the_Shang": "c. 1046 – 771 BCE",
 "Shang_in_later_memory": "1046 BCE",
 "Sundo_(monk)": "fl. 372–375",
-"Imsin_Seogiseok": "552 or 612 CE",
+"Imsin_Seogiseok": "Loyalty oath, day 16 of the sixth lunar month, probably 552 or 612 CE",
 "Cholbon": "c. 37 BCE – 3 CE",
 "Dongmyeong_of_Goguryeo": "37–19 BCE, by tradition",
 "Taejo_of_Goguryeo": "r. 53–146, by tradition",
@@ -27031,7 +27031,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hotchkiss_gun": "US Army purchase, 1876",
 "Hounds_and_jackals": "Late 3rd – early 2nd millennium BCE",
 "Iconostasis": "9th – 11th century CE",
-"Imagines_maiorum": "Before early 3rd century BCE – possibly 6th century CE"
+"Imagines_maiorum": "Before early 3rd century BCE – possibly 6th century CE",
+"Indigo_dye": "In Peru c. 4250 – 4050 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

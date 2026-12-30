@@ -18979,10 +18979,10 @@
     ]
   },
   "Imsin_Seogiseok": {
-    "reviewedOn": "2026-12-26",
-    "digest": "a597d64ec904bf509d74",
-    "cardDigest": "6626eda4f5790a2c4cc0",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "52bb347eb50edf12f635",
+    "cardDigest": "0ca5a58e157140b872af",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18991,24 +18991,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Lee transcribes both vows and dates the discovery. Nam discusses the order of the characters. Retained both candidate years with the era, matching ko-103. Verified National Museum of Korea’s KOGL Type 1 release for Treasure 1411. The stone is movable.",
+    "notes": "Read both vows in Lee’s transcription. Day 16 of lunar month six belongs to the loyalty oath. The study vow dates to day 22 of month seven in the preceding year. Compared Nam, the Heritage Portal and the 60-year sequence. Prefer 552 or 612 CE and preserve the 732 proposal. Verified the Treasure designation on 26 June 2004 and the museum’s KOGL Type 1 release. Added the photograph to ko-103. The Gyeongju map marks the nearby city. No dedicated English Wikipedia article or fixed pin for the stone.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -19041,14 +19034,39 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a597d64ec904bf509d74",
+        "cardDigest": "6626eda4f5790a2c4cc0",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Lee transcribes both vows and dates the discovery. Nam discusses the order of the characters. Retained both candidate years with the era, matching ko-103. Verified National Museum of Korea’s KOGL Type 1 release for Treasure 1411. The stone is movable.",
+        "issues": []
       }
     ]
   },
   "Inariyama_sword": {
-    "reviewedOn": "2026-12-26",
-    "digest": "8117f0764f5c821814f3",
-    "cardDigest": "665f3f10f4db444fd712",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "dbda60431eba2832d1ca",
+    "cardDigest": "91a88147caf44e49a748",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -19057,30 +19075,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "The museum limits the superlative to swords. Checked the name Bu in Song shu 97 and the museum’s proposed identification. Compared jp-057, including the later heritage designation. Saigen Jiro’s public domain view shows the inscription. The sword is distinct from the burial mound. Excluded the link to Saitama city.",
+    "notes": "Read the gold inscription date in the Agency register, the museum’s account of the find in Showa 43 and the proposed reading against Song shu 97 and the Eta Funayama catalogue. The seventh month of Xinhai probably falls in 471 CE. The cycle also fits 531. The title and identification with Bu are interpretations. The record distinguishes the two heritage designations. Confirmed Saigen Jiro’s public domain release. Suppressed two cities and the social group incorrectly linked from the mound’s name. No fixed site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "8117f0764f5c821814f3",
+        "cardDigest": "665f3f10f4db444fd712",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The museum limits the superlative to swords. Checked the name Bu in Song shu 97 and the museum’s proposed identification. Compared jp-057, including the later heritage designation. Saigen Jiro’s public domain view shows the inscription. The sword is distinct from the burial mound. Excluded the link to Saitama city.",
+        "issues": []
+      }
+    ]
   },
   "Indigo_dye": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b82553c708ebfee9760c",
+    "reviewedOn": "2026-12-30",
+    "digest": "6dc5c7f23fdad390b915",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -19089,24 +19127,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the historical trade citations in Yule and Burnell and the vat sequence and import figures in Britannica. Compared geo-728 and the American uses. Stroe’s CC BY-SA 3.0 photograph shows cake indigo without asserting its origin. Traded dye, no pin.",
+    "notes": "Read Splitstoser et al., stratum 44, table 1 and the chromatographic results. The range is for Peruvian use and derives from dated layers either side, with 1950 as the BP reference. The plant remains uncertain. Checked both Britannica accounts and the trade quotations in Hobson-Jobson. Stroe’s CC BY-SA 3.0 cake photograph does not establish a source plant or origin. No pin for a traded dye.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b82553c708ebfee9760c",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the historical trade citations in Yule and Burnell and the vat sequence and import figures in Britannica. Compared geo-728 and the American uses. Stroe’s CC BY-SA 3.0 photograph shows cake indigo without asserting its origin. Traded dye, no pin.",
+        "issues": []
+      }
+    ]
   },
   "Indo-Greek_coinage": {
     "reviewedOn": "2026-12-26",

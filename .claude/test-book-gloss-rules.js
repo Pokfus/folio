@@ -36,6 +36,12 @@ const T = [["c. 145 – 86 BCE", -145], ["1881–1936", 1881], ["7 December 1941
   ["9th century CE", 801], ["c. 3,100 – 30 BCE", -3100], ["29 BCE – 9 CE", -29], ["c. 2.6 Mya – 11,500 BP", -1000000], ["Iron Age – Roman period", null], ["from 1940", 1940]];
 T.push(["c. 4.568 – 4.567 Gya", -1000000]);
 const earlyDates = [
+  ["c. 2130 – 2110 or c. 2090 BCE", -2130], ["Late 3rd – early 2nd millennium BCE", -3000],
+  ["Before early 3rd century BCE – possibly 6th century CE", -300],
+  ["c. 1000 – 1st century BCE", -1000], ["985–15th century", 985],
+  ["1293 – early 16th century CE", 1293], ["3rd century BCE; found 1974", -300],
+  ["Loyalty oath, day 16 of the sixth lunar month, probably 552 or 612 CE", 552],
+  ["Seventh month, probably 471 CE", 471], ["In Peru c. 4250 – 4050 BCE", -4250],
   ["3rd century BCE to 2nd century CE (disputed)", -300],
   ["12th day of the 11th lunar month, 1463", 1463],
   ["Year 1 of Thutmose IV, month 3 of inundation, day 19 (c. 1400 BCE)", -1400],
