@@ -1,0 +1,95 @@
+trial,test,reason
+g1,projected-check,pol:trial_4068: Q2899771 is not in polity-qids-wikidata.json (run --fetch-qids)
+g10,projected-check,pol:trial_3220: Q207017 is not in polity-qids-wikidata.json (run --fetch-qids)
+g10,projected-check,pol:trial_3968: Q138803 is not in polity-qids-wikidata.json (run --fetch-qids)
+g10,projected-check,pol:trial_3972: Q12844800 is not in polity-qids-wikidata.json (run --fetch-qids)
+g10,projected-check,pol:trial_4093: Q494354 is not in polity-qids-wikidata.json (run --fetch-qids)
+g10,evidence-check,"pol:trial_3220 ""Ziyadid dynasty"" 950–1039: Q207017 ""Ziyadid dynasty"" (dynasty) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+g10,evidence-check,"pol:trial_3968 ""Qarmatians"" 980–1065: Q138803 ""Qarmatians"" (religious group) fails CLASS (religious group, religious denomination) — correct it in polity-qids.json fixes or allow it with a reason"
+g10,evidence-check,"pol:trial_3972 ""Ghaznavid Empire"" 980–1014: Q12844800 ""Ghaznavids"" (a Medieval Muslim Turkic dynasty ruling at eastern Iran and northern India (977–1196)) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+g11,projected-check,pol:trial_3820: Q5032034 is not in polity-qids-wikidata.json (run --fetch-qids)
+g11,evidence-check,"pol:trial_3820 ""Chandra Dynasty"" 950–1045: Q5032034 ""Chandra dynasty"" (ancient Indian dynasty of Bengal region) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+g12,projected-check,pol:trial_3464: Q2662180 is not in polity-qids-wikidata.json (run --fetch-qids)
+g12,projected-check,pol:trial_4071: Q1000124 is not in polity-qids-wikidata.json (run --fetch-qids)
+g13,projected-check,pol:trial_2745: Q402580 is not in polity-qids-wikidata.json (run --fetch-qids)
+g13,projected-check,pol:trial_3028: Q1332305 is not in polity-qids-wikidata.json (run --fetch-qids)
+g13,projected-check,pol:trial_3492: Q5519387 is not in polity-qids-wikidata.json (run --fetch-qids)
+g14,projected-check,pol:trial_3164: Q478805 is not in polity-qids-wikidata.json (run --fetch-qids)
+g14,projected-check,pol:trial_3587: Q187897 is not in polity-qids-wikidata.json (run --fetch-qids)
+g14,projected-check,"pol:trial_3879 ""Later Mayan City-States"" 960–1067: Q28567 ""Maya civilization"" (Mesoamerican former civilization) fails CLASS (ancient civilization, civilization, group, pre-Columbian era) — correct it in polity-qids.json fixes or allow it with a reason"
+g14,evidence-check,"pol:trial_3164 ""Puebloans - Chaco Regional System"" 950–1039: Q478805 ""Ancestral Puebloans"" (ancient Native American culture in Four Corners region of the United States) fails CLASS (historical ethnic group, archaeological culture, civilization) — correct it in polity-qids.json fixes or allow it with a reason"
+g14,evidence-check,"pol:trial_3587 ""Toltec"" 950–1067: Q187897 ""Tolteca"" (pre-columbian civilization in Tula, Hidalgo, Mexico) fails CLASS (indigenous people) — correct it in polity-qids.json fixes or allow it with a reason"
+g14,evidence-check,"pol:trial_3879 ""Later Mayan City-States"" 960–1067: Q28567 ""Maya civilization"" (Mesoamerican former civilization) fails CLASS (ancient civilization, civilization, group, pre-Columbian era) — correct it in polity-qids.json fixes or allow it with a reason"
+g2,projected-check,pol:trial_4016: Q2162698 is not in polity-qids-wikidata.json (run --fetch-qids)
+g3,projected-check,pol:trial_3866: Q686312 is not in polity-qids-wikidata.json (run --fetch-qids)
+g3,projected-check,pol:trial_3876: Q118780154 is not in polity-qids-wikidata.json (run --fetch-qids)
+g3,projected-check,pol:trial_4019: Q267816 is not in polity-qids-wikidata.json (run --fetch-qids)
+g3,projected-check,pol:trial_4046: Q1280122 is not in polity-qids-wikidata.json (run --fetch-qids)
+g3,projected-check,pol:trial_4056: Q1065299 is not in polity-qids-wikidata.json (run --fetch-qids)
+g3,projected-check,pol:trial_4061: Q1051600 is not in polity-qids-wikidata.json (run --fetch-qids)
+g4,projected-check,pol:trial_3971: Q124661 is not in polity-qids-wikidata.json (run --fetch-qids)
+g4,evidence-check,"pol:trial_3971 ""Strathclyde"" 980–1027: Q124661 ""Strathclyde"" (former local government region of Scotland) fails DATES (1975 CE – 1996 CE against the span) and CLASS (Scottish region) — correct it in polity-qids.json fixes or allow it with a reason"
+g5,projected-check,pol:trial_4048: Q756617 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,projected-check,pol:trial_4022: Q2295939 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,projected-check,pol:trial_4028: Q3271735 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,projected-check,pol:trial_4045: Q171740 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,projected-check,pol:trial_4058: Q2991084 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,projected-check,pol:trial_4059: Q7703611 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,projected-check,pol:trial_4078: Q7038 is not in polity-qids-wikidata.json (run --fetch-qids)
+g6,evidence-check,"pol:trial_4078 ""County of Barcelona"" 990–1002: Q7038 ""Girona"" (municipality and capital city of the Province of Girona, Catalonia, Spain) fails CLASS (municipality of Catalonia) — correct it in polity-qids.json fixes or allow it with a reason"
+g7,projected-check,pol:trial_2987: Q7903 is not in polity-qids-wikidata.json (run --fetch-qids)
+g7,projected-check,pol:trial_3984: Q1709337 is not in polity-qids-wikidata.json (run --fetch-qids)
+g7,evidence-check,"pol:trial_2987 ""Barghawata Conference"" 950–1014: Q7903 ""Casablanca"" (largest city of Morocco) fails CLASS (city) — correct it in polity-qids.json fixes or allow it with a reason"
+g8,projected-check,pol:trial_4066: Q858841 is not in polity-qids-wikidata.json (run --fetch-qids)
+g9,projected-check,pol:trial_3793: Q2622868 is not in polity-qids-wikidata.json (run --fetch-qids)
+g9,projected-check,pol:trial_4072: Q5228183 is not in polity-qids-wikidata.json (run --fetch-qids)
+package,projected-check,pol:trial_3972: Q12844800 is not in polity-qids-wikidata.json (run --fetch-qids)
+package,projected-check,pol:trial_4016: Q2162698 is not in polity-qids-wikidata.json (run --fetch-qids)
+package,projected-check,pol:trial_4045: Q171740 is not in polity-qids-wikidata.json (run --fetch-qids)
+package,projected-check,pol:trial_4093: Q494354 is not in polity-qids-wikidata.json (run --fetch-qids)
+package,evidence-check,"pol:trial_3972 ""Ghaznavid Empire"" 980–1014: Q12844800 ""Ghaznavids"" (a Medieval Muslim Turkic dynasty ruling at eastern Iran and northern India (977–1196)) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+protect,projected-check,pol:trial_4016: Q2162698 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_2745: Q402580 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_2987: Q7903 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3028: Q1332305 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3164: Q478805 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3220: Q207017 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3464: Q2662180 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3492: Q5519387 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3587: Q187897 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3793: Q2622868 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3820: Q5032034 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3866: Q686312 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3876: Q118780154 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,"pol:trial_3879 ""Later Mayan City-States"" 960–1067: Q28567 ""Maya civilization"" (Mesoamerican former civilization) fails CLASS (ancient civilization, civilization, group, pre-Columbian era) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,projected-check,pol:trial_3968: Q138803 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3971: Q124661 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3972: Q12844800 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_3984: Q1709337 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4016: Q2162698 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4019: Q267816 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4022: Q2295939 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4028: Q3271735 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4045: Q171740 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4046: Q1280122 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4048: Q756617 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4055: Q7038 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4056: Q1065299 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4058: Q2991084 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4059: Q7703611 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4061: Q1051600 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4066: Q858841 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4068: Q2899771 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4071: Q1000124 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4072: Q5228183 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,projected-check,pol:trial_4093: Q494354 is not in polity-qids-wikidata.json (run --fetch-qids)
+stress,evidence-check,"pol:trial_2987 ""Barghawata Conference"" 950–1014: Q7903 ""Casablanca"" (largest city of Morocco) fails CLASS (city) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3164 ""Puebloans - Chaco Regional System"" 950–1039: Q478805 ""Ancestral Puebloans"" (ancient Native American culture in Four Corners region of the United States) fails CLASS (historical ethnic group, archaeological culture, civilization) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3220 ""Ziyadid dynasty"" 950–1039: Q207017 ""Ziyadid dynasty"" (dynasty) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3587 ""Toltec"" 950–1067: Q187897 ""Tolteca"" (pre-columbian civilization in Tula, Hidalgo, Mexico) fails CLASS (indigenous people) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3820 ""Chandra Dynasty"" 950–1045: Q5032034 ""Chandra dynasty"" (ancient Indian dynasty of Bengal region) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3879 ""Later Mayan City-States"" 960–1067: Q28567 ""Maya civilization"" (Mesoamerican former civilization) fails CLASS (ancient civilization, civilization, group, pre-Columbian era) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3968 ""Qarmatians"" 980–1065: Q138803 ""Qarmatians"" (religious group) fails CLASS (religious group, religious denomination) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3971 ""Strathclyde"" 980–1027: Q124661 ""Strathclyde"" (former local government region of Scotland) fails DATES (1975 CE – 1996 CE against the span) and CLASS (Scottish region) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_3972 ""Ghaznavid Empire"" 980–1014: Q12844800 ""Ghaznavids"" (a Medieval Muslim Turkic dynasty ruling at eastern Iran and northern India (977–1196)) fails CLASS (dynasty) — correct it in polity-qids.json fixes or allow it with a reason"
+stress,evidence-check,"pol:trial_4055 ""County of Barcelona"" 990–1002: Q7038 ""Girona"" (municipality and capital city of the Province of Girona, Catalonia, Spain) fails CLASS (municipality of Catalonia) — correct it in polity-qids.json fixes or allow it with a reason"
