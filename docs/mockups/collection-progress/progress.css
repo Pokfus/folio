@@ -1,0 +1,109 @@
+/* Each style decorates Home's two existing fills. The theme still owns
+   their base colours, and the progress numbers still own their widths. */
+[data-look] .dk-prog :is(.fill, .fill-l) {
+  overflow: hidden;
+  transform-origin: left center;
+}
+[data-look] .dk-prog :is(.fill, .fill-l)::before,
+[data-look] .dk-prog :is(.fill, .fill-l)::after {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Soft glass. The top reflection and lower bevel leave the centre clear. */
+[data-look="glass"] .active-deck .dk-prog:not(.prog-done) :is(.fill, .fill-l) {
+  border-radius: 0 12px 12px 0;
+  box-shadow: inset 0 2px 0 #ffffff60, inset -2px -3px 0 #0b215614;
+}
+[data-look="glass"] .dk-prog:not(.prog-done) :is(.fill, .fill-l)::before {
+  content: "";
+  background: linear-gradient(#ffffff45, transparent 38%, transparent 76%, #1228570d);
+}
+[data-look="glass"] .dk-prog:not(.prog-done) .fill-l::after {
+  content: "";
+  inset: 5px 8px auto auto;
+  width: min(32%, 40px);
+  height: 3px;
+  border-radius: 10px;
+  background: #ffffff70;
+}
+
+/* Pinstripes. Only cards already learned get the texture. */
+[data-look="stripe"] .dk-prog:not(.prog-done) .fill-l::before {
+  content: "";
+  background: repeating-linear-gradient(120deg, #ffffff21 0 3px, transparent 3px 10px);
+}
+
+/* Silk. A still diagonal fold remains after the light passes. */
+[data-look="silk"] .dk-prog:not(.prog-done) :is(.fill, .fill-l)::before {
+  content: "";
+  background: linear-gradient(118deg, transparent 17%, #ffffff35 52%,
+    transparent 53%, transparent 58%, #ffffff21 59%, transparent 82%);
+}
+
+/* Tide. The last few pixels are cut to a single wave, even on narrow
+   fills. Both layers move together and meet at the same profile. */
+[data-look="tide"] .dk-prog:not(.prog-done) :is(.fill, .fill-l) {
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H6q12 12.5 0 25t0 25t0 25t0 25H0Z'/%3E%3C/svg%3E");
+  --lip: min(12px, 30%);
+  mask: linear-gradient(black 0 0) left top / calc(100% - var(--lip) + .5px) 100% no-repeat,
+        var(--wave) right top / var(--lip) 200% no-repeat;
+}
+[data-look="tide"] .dk-prog:not(.prog-done) :is(.fill, .fill-l)::before {
+  content: "";
+  background: #ffffff45;
+  mask: none, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 100' preserveAspectRatio='none'%3E%3Cpath d='M6 0q12 12.5 0 25t0 25t0 25t0 25H18V0Z'/%3E%3C/svg%3E")
+    right top / calc(var(--lip) * 1.5) 200% no-repeat;
+}
+
+/* Starlight. Keep both glints away from the title's baseline. */
+[data-look="stars"] .dk-prog:not(.prog-done) .fill-l::before,
+[data-look="stars"] .dk-prog:not(.prog-done) .fill-l::after {
+  content: "";
+  inset: 5px 7px auto auto;
+  width: 13px;
+  height: 13px;
+  background: white;
+  opacity: .68;
+  clip-path: polygon(50% 0, 63% 36%, 100% 50%, 63% 64%, 50% 100%, 37% 64%, 0 50%, 37% 36%);
+}
+[data-look="stars"] .dk-prog:not(.prog-done) .fill-l::after {
+  inset: auto 23px 6px auto;
+  width: 9px;
+  height: 9px;
+  opacity: .55;
+}
+
+/* Softer reflections beneath white lettering in night mode. */
+.night [data-look]:not([data-look="stars"]) .dk-prog :is(.fill, .fill-l)::before,
+.night [data-look="silk"] .dk-prog .fill-l::after {
+  opacity: .55;
+}
+
+/* Only the example with a gain moves. No idle animation or hover loop. */
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.no-anim) .dk-prog.gain :is(.fill, .fill-l) {
+    animation: progress-gain .9s var(--ease);
+  }
+  body:not(.no-anim) [data-look="silk"] .gain .fill-l::after {
+    content: "";
+    background: linear-gradient(115deg, transparent 26%, #ffffff60 49%, transparent 72%);
+    animation: silk-pass 1s .1s ease-in-out both;
+  }
+  body:not(.no-anim) [data-look="tide"] .gain :is(.fill, .fill-l) {
+    animation: progress-gain .9s var(--ease), ripple 1.15s ease-in-out;
+  }
+  body:not(.no-anim) [data-look="tide"] .gain :is(.fill, .fill-l)::before {
+    animation: ripple 1.15s ease-in-out;
+  }
+  body:not(.no-anim) [data-look="stars"] .gain .fill-l::before { animation: glint .65s .32s ease-in-out; }
+  body:not(.no-anim) [data-look="stars"] .gain .fill-l::after { animation: glint .6s .55s ease-in-out; }
+}
+@keyframes progress-gain { from { transform: scaleX(.8); } }
+@keyframes silk-pass { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@keyframes ripple { to { mask-position: left top, right bottom; } }
+@keyframes glint {
+  24% { opacity: .4; transform: scale(.72); }
+  55% { opacity: 1; transform: scale(1.38); }
+}
