@@ -2991,6 +2991,7 @@
     "K-ration": ["Tin"], "ww2-920": ["Tin"], // A food container.
     Khadi: ["Wheel"], "in-664": ["Wheel"], // A spinning wheel for yarn.
     "eg-234": ["Libya"], // A Libyan in a scene of Seti I.
+    "pal-112": ["Somatosensory_system"], // Insects touch the resin.
     "art-039": ["Thought"], // What the conservators expected.
     "Kohl_(cosmetics)": ["Egypt"], // The Badarian period, with ancient Egypt already linked.
     "cnh-525": ["Panama"], // The ruins of the city.
