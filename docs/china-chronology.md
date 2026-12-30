@@ -447,7 +447,8 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | Warring States warfare | c. 475 (or 453) – 221 BCE; cavalry is older than Zhao's dress order of 307 BCE | `cnh-171` |
 | the crossbow: oldest trigger dug up / the Shiji's massed crossbows at Maling | c. 600 – 500 BCE (Qufu) / 341 BCE | `cnh-172` |
 | mass infantry: Wu and Yue / in use / Changping | 506 – 476 BCE / 453 – 221 BCE / 260 BCE | `cnh-173` |
-| iron: oldest castings / annealing | c. 900 – 700 BCE (two scraps, perhaps accidental) / by c. 500 – 400 BCE | Han and Chen 2013 (`cnh-175`) |
+| Tianma-Qucun fragments, possibly accidental | c. 900 – 700 BCE, narrowed to c. 800 – 700 BCE | Han and Chen 2013, 169, fig. 1 and Liu and Wood 2025, §3.2 (`cnh-175`) |
+| Annealing and the Warring States period | by c. 500 – 400 BCE, usual period 475 – 221 BCE | Liu and Wood 2025, §3.2 and Cartwright, “Warring States Period” (`cnh-175`) |
 | coinage: the Guanzhuang mint / round coins / Qin's ban liang / after conquest | c. 640 – 550 BCE / from about 350 BCE / 336 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
 | cities: the period / Han takes Zheng's capital / Linzi sacked | 453 – 221 BCE / 375 BCE / 284 BCE | `cnh-177` |
 | the alliances: joint attacks on Qin / unification (the league of 333 BCE is only the Shiji's story of Su Qin) | 318, 296 and 287 BCE / 221 BCE | Pines 2020 (`cnh-178`) |
@@ -1805,7 +1806,7 @@ cnh-170: 338; 221; 325; 316
 cnh-171: 475; 453; 221
 cnh-172: 600; 500; 341
 cnh-173: 453; 221; 260
-cnh-175: 900; 700; 500; 400
+cnh-175: 900; 700; 800; 500; 400; 475; 221
 cnh-176: 640; 550; 336
 cnh-177: 453; 221; 284
 cnh-178: 318; 296; 287; 221

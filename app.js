@@ -2955,6 +2955,8 @@
     Imagines_maiorum: ["Attention"], "rm-824": ["Attention"], // Public notice at a funeral.
     Inariyama_sword: ["Saitama_(city)"],
     "jp-057": ["Saitama_(city)", "Kumamoto", "Burakumin"], // Two prefectures and the Eta Funayama mound.
+    "Indo-Greek_coinage": ["Menander"], "in-158": ["Menander"], // Menander I is the king throughout.
+    "in-018": ["Indus_River"], // The cities and the script of the Indus civilisation.
     Lakes_and_rivers_of_Titan: ["Titans"],
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],

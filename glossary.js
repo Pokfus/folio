@@ -26076,7 +26076,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Perioikoi": "Fought at Plataea 479 BCE<br>Coastal towns lost 195 BCE",
 "Hippeis": "At Mantinea 418 BCE",
 "Mora_(military_unit)": "First recorded 403 BCE<br>Defeated near Lechaeum 390 BCE",
-"Iron_money": "First silver coins early 3rd century BCE",
+"Iron_money": "Described by Polybius in the 2nd century BCE",
 "Hyacinthia": "Delayed Spartan army 479 BCE<br>In treaty with Athens 421 BCE",
 "Menelaion": "Worship began c. 700 BCE<br>Present shrine mid-6th century BCE",
 "Spartan_army": "Won at Plataea 479 BCE<br>Lost at Leuctra 371 BCE",
@@ -26459,7 +26459,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Great_Bath,_Mohenjo-daro": "Urban phase, c. 2600 – 1900 BCE",
 "Sanitation_of_the_Indus_Valley_Civilisation": "c. 2600 – 1900 BCE",
 "Indus_craft_production": "c. 2600 – 1900 BCE",
-"Indus_seals": "c. 2600 – 1900 BCE",
+"Indus_seals": "Animal and script by c. 2800 BCE",
 "Pashupati_seal": "c. 2600 – 1900 BCE",
 "Brahmana": "c. 900 – 700 BCE",
 "Yajurveda": "c. 1200 – 800 BCE",
@@ -27136,7 +27136,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "General_adaptation_syndrome": "Initial report published in 1936",
 "Daily_hassles": "Comparison with life events published in 1981",
 "Cognitive_appraisal": "Lazarus and Folkman’s book published in 1984",
-"Type_A_and_Type_B_personality_theory": "Friedman and Rosenman’s study published in 1959"
+"Type_A_and_Type_B_personality_theory": "Friedman and Rosenman’s study published in 1959",
+"Indo-Greek_coinage": "Main issues, 2nd – 1st century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

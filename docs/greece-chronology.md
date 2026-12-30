@@ -352,7 +352,7 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Spartan army | Plataea 479 BCE; Sphacteria 425 BCE; Mantinea 418 BCE; Nemea 394 BCE; Leuctra 371 BCE, some 700 full citizens of about 2,500 in four morai | Herodotus 9.28; Hawkins 2011; Kulesza 2022 (`gr-255`) |
 | Mantinea; Lechaeum | 418 BCE; 390 BCE (Hawkins gives 391; the collection keeps 390 with Xenophon's Perseus edition and `gr-180`) | Thucydides 5.68–72; Xenophon, *Hellenica* 4.5 (`gr-181`, `gr-256`, `gr-257`) |
 | Hippeis of Sparta | Mantinea 418 BCE; arrest of Cinadon c. 399 BCE (Kulesza lists 401/400 to 397) | Thucydides 5.72; Kulesza 2022, 256 (`gr-257`) |
-| Spartan iron money | private coins banned 404 BCE, after Plutarch; first silver coins early 3rd century BCE, under Areus I | Kulesza 2022, 35, 254, 289; Cartledge 1975, 272 (`gr-258`) |
+| Spartan iron money | Plutarch reports a debate over private possession of gold and silver in 404 BCE. First Spartan silver coins under Areus I, early 3rd century BCE. Polybius names iron in the 2nd century BCE. | Plutarch, Lysander 17, Polybius 6.49, Kulesza 2022, 35, 289 and Cartledge 1975, 272 (`gr-258`) |
 | Hyacinthia | delayed the Spartan army 479 BCE; named in the treaty with Athens 421 BCE; Hyacinthus not traceable at Amyclae before the 6th century BCE | Kulesza 2022, 194, 234–35; Pavlides 2011, 55, 59 (`gr-259`) |
 | delete the pins 1025 and 725: they date feasting at the sanctuary, not the festival | the sources of `gr-259` (`gr-259`) |  |
 | Mora | first recorded 403 BCE, perhaps created 418 – 403 BCE; Lechaeum 390 BCE; Leuctra 371 BCE; 12 lochoi in the 360s BCE | Kulesza 2022, 162–64; Christesen 2025, 201–2; Hawkins 2011 (`gr-256`) |
