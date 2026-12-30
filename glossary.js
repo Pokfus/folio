@@ -27786,7 +27786,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Coma_Cluster": "Missing mass inferred in 1933",
 "Kyphi": "Oldest surviving recipe c. 1550 – 1500 BCE",
 "Lakes_and_rivers_of_Titan": "Northern lakes imaged by radar on 21 July 2006",
-"Lion_Capital_of_Ashoka": "c. 250 BCE, possibly as late as 242 – 232 BCE"
+"Lion_Capital_of_Ashoka": "c. 250 BCE, possibly as late as 242 – 232 BCE",
+"Lorica_segmentata": "c. 15 – 9 BCE to the 3rd century CE, possibly into the 4th",
+"Lunar_mare": "Lava flows c. 4.2 to possibly 1.2 billion years ago"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

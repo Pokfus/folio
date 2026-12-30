@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2486 · ongoing.** 18,793 terms, 617 complete, 434 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2487 · ongoing.** 18,793 terms, 621 complete, 430 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Local Interstellar Cloud, Lorica segmentata and Lunar mare. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Luopan, Mace (bludgeon) and Manpasikjeok. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1400,3 +1400,9 @@ Of 18,793 entries, 614 are complete, 437 in research, 194 blocked and 17,548 scr
 **30 December 2026 · 1.2486 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · The Lion Capital, lipids and lipoproteins.** At Sarnath, kept about 250 BCE alongside the 242–232 BCE estimate. Oertel’s 28 November 1904 to 28 February 1905 dates cover the whole excavation season. The four 24-spoke wheels on the drum differ from the possible 32-spoke wheel above the lions. Credited the photographer and crop separately. Lipids can have parts that attract water. Distinguished chylomicrons in the illustration from LDL and HDL and checked the four structural formulas on light and dark backgrounds. Three definitions cite 14 open works. Both date rows on the two paired cards passed explicit and inferred checks. Desktop and phone checks covered both themes, images, citations, keyboard, links, scrolling and the Sarnath map.
 
 Of 18,793 entries, 617 are complete, 434 in research, 194 blocked and 17,548 screened only. Objects have 500 complete, 318 in research and 208 screened only. Restored 337 approvals with 560 reassessments left, including 126 blocked. Next in object-011 (10 complete, 29 in research and 1 screened only) are Local Interstellar Cloud, Lorica segmentata and Lunar mare.
+
+**30 December 2026 · 1.2487 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · The Local Interstellar Cloud through Lung.** Gas at the edge of the Local Interstellar Cloud may mix with the G Cloud. Added a CC0 diagram with the model qualified. Cowan’s previously unavailable review and Kleiser distinguish the early fittings around 15–9 BCE from the later Kalkriese and Corbridge finds. The lunar heading distinguishes the age of a sampled basalt from the possible younger end inferred from crater counts. The Lung picture now credits the cardiologist as well as the illustrator. Retained Oertel’s exact excavation season in the Sarnath background and used the data section for the carving, stone and design. Preserved that review in history.
+
+The four definitions cite 15 open works. Checked these entries and Sarnath on desktop and phone in both themes, including scrolling, keyboard, links, citations, images and the Sarnath map. All 12 rows on the four cards passed explicit and inferred checks after expanding the lunar coverage label. Main f2f67de70 has 2,409 inferred and 1,903 reader gaps against 2,380 and 1,873 here. Both trees fail the same two units tests (Zakros and seven unrecognised brackets on main, five here), the Psychology flags and the missing Home tile. Main run 52840078116 also failed the frame gate, phone year labels and all seven browser shards.
+
+Of 18,793 entries, 621 are complete, 430 in research, 194 blocked and 17,548 screened only. Objects have 504 complete, 314 in research and 208 screened only. Restored 341 approvals with 556 reassessments left, including 126 blocked. Next in object-011 (14 complete, 25 in research and 1 screened only) are Luopan, Mace (bludgeon) and Manpasikjeok.
