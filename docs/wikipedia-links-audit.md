@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11479 | the title is the article |
-| `redirect-variant` | 609 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11542 | the title is the article |
+| `redirect-variant` | 612 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 15 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1095 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1111 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 275 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
-| `none` | 1650 | nothing matched; no link |
+| `section-redirect` | 278 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
+| `none` | 1664 | nothing matched; no link |
 
-**13323 of 15382 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13405 of 15482 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1095)
+## Redirected to a differently named article — check each (1111)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -131,6 +131,22 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-449` **taxonomic domain** → [Domain (taxonomy)](https://en.wikipedia.org/wiki/Domain_(taxonomy)) (from `Taxonomic domain`)
 - `bio-476` **multidrug resistance** → [Multiple drug resistance](https://en.wikipedia.org/wiki/Multiple_drug_resistance) (from `Multidrug resistance`)
 - `bio-485` **HIV and AIDS** → [HIV/AIDS](https://en.wikipedia.org/wiki/HIV%2FAIDS) (from `HIV and AIDS`)
+- `bio-510` **mycosis** → [Fungal infection](https://en.wikipedia.org/wiki/Fungal_infection) (from `Mycosis`)
+- `bio-520` **angiosperm** → [Flowering plant](https://en.wikipedia.org/wiki/Flowering_plant) (from `Angiosperm`)
+- `bio-533` **animal symmetry** → [Symmetry in biology](https://en.wikipedia.org/wiki/Symmetry_in_biology) (from `Animal symmetry`)
+- `bio-535` **cnidarian** → [Cnidaria](https://en.wikipedia.org/wiki/Cnidaria) (from `Cnidarian`)
+- `bio-537` **roundworm** → [Nematode](https://en.wikipedia.org/wiki/Nematode) (from `Roundworm`)
+- `bio-539` **mollusc** → [Mollusca](https://en.wikipedia.org/wiki/Mollusca) (from `Mollusc`)
+- `bio-553` **vertebral column** → [Spinal column](https://en.wikipedia.org/wiki/Spinal_column) (from `Vertebral column`)
+- `bio-554` **jawless fishes** → [Agnatha](https://en.wikipedia.org/wiki/Agnatha) (from `Jawless fishes`)
+- `bio-555` **cartilaginous fishes** → [Chondrichthyes](https://en.wikipedia.org/wiki/Chondrichthyes) (from `Cartilaginous fishes`)
+- `bio-556` **bony fishes** → [Osteichthyes](https://en.wikipedia.org/wiki/Osteichthyes) (from `Bony fishes`)
+- `bio-561` **crocodilian** → [Crocodylia](https://en.wikipedia.org/wiki/Crocodylia) (from `Crocodilian`)
+- `bio-567` **placental mammal** → [Placentalia](https://en.wikipedia.org/wiki/Placentalia) (from `Placental mammal`)
+- `bio-568` **endothermy** → [Endotherm](https://en.wikipedia.org/wiki/Endotherm) (from `Endothermy`)
+- `bio-579` **plant epidermis** → [Epidermis (botany)](https://en.wikipedia.org/wiki/Epidermis_(botany)) (from `Plant epidermis`)
+- `bio-590` **hydrophyte** → [Aquatic plant](https://en.wikipedia.org/wiki/Aquatic_plant) (from `Hydrophyte`)
+- `bio-599` **mass flow hypothesis** → [Pressure flow hypothesis](https://en.wikipedia.org/wiki/Pressure_flow_hypothesis) (from `Mass flow hypothesis`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1280,7 +1296,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (121)
+## Disambiguation pages that could not be settled (122)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1290,6 +1306,7 @@ Pick the right article by hand, or leave the card without a link.
 - `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-333` **biological variation** — `Biological variation` is a disambiguation page
+- `bio-598` **translocation** — `Translocation` is a disambiguation page; its links: `Translocation (botany)`, `Chromosomal translocation`, `Nonreciprocal translocation`, `Protein translocation`, `Robertsonian translocation`, `Species translocation`
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
 - `cnh-153` **Jin** — `Jin` is a disambiguation page; its links: `Jin dynasty (266–420)`, `Jin dynasty (1115–1234)`, `Jin (Later Tang precursor)`, `Later Jin (Five Dynasties)`, `Jin (Chinese state)`, `Jîn`
 - `cnh-166` **Li Kui** — `Li Kui` is a disambiguation page; its links: `Li Kui (legalist)`, `Li Kui (chancellor)`, `Li Kui (Water Margin)`
@@ -1422,7 +1439,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (275)
+## Section redirects — no dedicated page (278)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1496,6 +1513,9 @@ Wikipedia treats these as part of another article. No link.
 - `bio-451` **type specimen** — `Type specimen` only redirects into `Type (biology)#Type specimen`
 - `bio-455` **cryptic species** — `Cryptic species` only redirects into `Species complex#Cryptic species`
 - `bio-460` **taxonomic revision** — `Taxonomic revision` only redirects into `Taxonomy (biology)#Monograph and taxonomic revision`
+- `bio-576` **spongy mesophyll** — `Spongy mesophyll` only redirects into `Leaf#Mesophyll`
+- `bio-577` **plant tissue** — `Plant tissue` only redirects into `Tissue (biology)#Plant tissue`
+- `bio-595` **cohesion–tension theory** — `Cohesion-tension theory` only redirects into `Xylem#Cohesion-tension theory`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1702,7 +1722,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1650)
+## No article found (1664)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1868,6 +1888,20 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-487` **viral vaccine** — search suggests `Viral vector`, `Vaccine`, `Viral evolution`, `Tetanus vaccine`, `Measles vaccine`
 - `bio-488` **debate over whether viruses are alive** — search suggests `Virus`, `Life`, `Marine viruses`, `Virus crystallisation`, `Drexler–Smalley debate on molecular nanotechnology`
 - `bio-492` **kingdom Protista**
+- `bio-501` **fungal thallus** — search suggests `Lichen`, `Conocephalum`, `Lichen morphology`, `Soredium`, `Mycorrhiza`
+- `bio-503` **fungal reproduction** — search suggests `Fungus`, `Fungal Genetics and Biology`, `Plant reproduction`, `Asexual reproduction`, `Soil biology`
+- `bio-509` **fungal decomposition** — search suggests `Soil biology`, `Fungus`, `Decomposer`, `Decomposition`, `Fungal extracellular enzyme activity`
+- `bio-522` **monocots and eudicots** — search suggests `Monocotyledon`, `Eudicots`, `Dicotyledon`, `Mesangiospermae`, `Pentapetalae`
+- `bio-523` **angiosperm diversification** — search suggests `Flowering plant`, `Lamiales`, `Cretaceous Terrestrial Revolution`, `Rosids`, `Fossil history of flowering plants`
+- `bio-525` **annual, biennial and perennial plants** — search suggests `Perennial`, `Annual plant`, `Weed`, `Herbaceous plant`, `Annual vs. perennial plant evolution`
+- `bio-550` **invertebrate ecosystem services** — search suggests `Marine ecosystem`, `Aquatic ecosystem`, `Marine coastal ecosystem`, `Freshwater ecosystem`, `Conservation biology`
+- `bio-559` **amniotic egg**
+- `bio-566` **monotremes and marsupials** — search suggests `Monotreme`, `List of mammals`, `Marsupial`, `Cloaca`, `Glans penis`
+- `bio-570` **vertebrate diversity** — search suggests `Vertebrate`, `Biology`, `Animal`, `Fish`, `Taxonomy (biology)`
+- `bio-591` **vascular transport in plants** — search suggests `Vascular bundle`, `Vascular plant`, `Vascular tissue`, `Vascular cambium`, `Plant stem`
+- `bio-592` **root water uptake** — search suggests `Root hair`, `Magnesium in biology`, `Root`, `Soil biology`, `Mangrove`
+- `bio-596` **transpiration rate** — search suggests `Transpiration`, `Outline of biology`, `Xylem`, `Vascular plant`, `Water-use efficiency`
+- `bio-600` **sugar sources and sinks** — search suggests `Pressure flow hypothesis`, `Transfer cell`, `Phloem`, `Sap`, `Carbon-based life`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`

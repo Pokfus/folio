@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2441 · ongoing.** 18,225 terms, 462 complete, 589 in research, 194 blocked, 16,980 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2442 · ongoing.** 18,319 terms, 462 complete, 589 in research, 194 blocked, 17,074 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Biology cards `bio-501`–`bio-600` each have one unambiguous glossary match. They add 94 terms to the screening queue and update six shared entries for yeast, conifer, vertebrate, spinal column, bird and mammal. The broader *Mesophyll* entry for `bio-177` gains a third source. Its former alias *spongy mesophyll* now has a separate entry for `bio-576`.
+
+Four headings date fossil evidence and two date published models of transport in plants. The other 94 describe groups of organisms, structures, processes and methods without a single defining date. Eighteen terms lack a dedicated reference article.
+
+The cards share 66 illustrations with their entries, including the existing bird photograph. Repeated searches left 34 cards open for illustration. Commons limited some requests, and other candidates lacked a clear subject match, sufficient resolution or a suitable licence. The outstanding numbers are 503, 506, 508, 510, 521, 524, 536–538, 541–543, 545, 552–553, 557, 559–560, 564–565, 576–577, 581–582, 585–586, 589, 592–596 and 598–599.
 
 Psychology cards `ps-901`–`ps-1000` complete the collection. All 100 have an unambiguous glossary match. The batch adds 93 terms and updates seven existing entries for psychotherapy and branches of psychology. All 100 remain at the screening stage. Card `ps-981` covers implementation science because `ps-007` already asks about applied psychology.
 
