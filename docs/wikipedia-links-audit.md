@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11594 | the title is the article |
-| `redirect-variant` | 613 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11662 | the title is the article |
+| `redirect-variant` | 615 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1114 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1128 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 285 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 289 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 1700 | nothing matched; no link |
+| `none` | 1712 | nothing matched; no link |
 
-**13462 of 15582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13546 of 15682 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1114)
+## Redirected to a differently named article — check each (1128)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -151,6 +151,20 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-579` **plant epidermis** → [Epidermis (botany)](https://en.wikipedia.org/wiki/Epidermis_(botany)) (from `Plant epidermis`)
 - `bio-590` **hydrophyte** → [Aquatic plant](https://en.wikipedia.org/wiki/Aquatic_plant) (from `Hydrophyte`)
 - `bio-599` **mass flow hypothesis** → [Pressure flow hypothesis](https://en.wikipedia.org/wiki/Pressure_flow_hypothesis) (from `Mass flow hypothesis`)
+- `bio-619` **ethene** → [Ethylene](https://en.wikipedia.org/wiki/Ethylene) (from `Ethene`)
+- `bio-628` **plant defence against herbivory** → [Plant defense against herbivory](https://en.wikipedia.org/wiki/Plant_defense_against_herbivory) (from `Plant defence against herbivory`)
+- `bio-633` **vegetative propagation** → [Vegetative reproduction](https://en.wikipedia.org/wiki/Vegetative_reproduction) (from `Vegetative propagation`)
+- `bio-638` **insect pollination** → [Entomophily](https://en.wikipedia.org/wiki/Entomophily) (from `Insect pollination`)
+- `bio-639` **wind pollination** → [Anemophily](https://en.wikipedia.org/wiki/Anemophily) (from `Wind pollination`)
+- `bio-652` **epithelial tissue** → [Epithelium](https://en.wikipedia.org/wiki/Epithelium) (from `Epithelial tissue`)
+- `bio-654` **muscle tissue** → [Muscle](https://en.wikipedia.org/wiki/Muscle) (from `Muscle tissue`)
+- `bio-663` **blood glucose regulation** → [Blood sugar regulation](https://en.wikipedia.org/wiki/Blood_sugar_regulation) (from `Blood glucose regulation`)
+- `bio-665` **diabetes mellitus** → [Diabetes](https://en.wikipedia.org/wiki/Diabetes) (from `Diabetes mellitus`)
+- `bio-669` **mastication** → [Chewing](https://en.wikipedia.org/wiki/Chewing) (from `Mastication`)
+- `bio-679` **balanced diet** → [Healthy diet](https://en.wikipedia.org/wiki/Healthy_diet) (from `Balanced diet`)
+- `bio-681` **dietary mineral** → [Mineral (nutrient)](https://en.wikipedia.org/wiki/Mineral_(nutrient)) (from `Dietary mineral`)
+- `bio-682` **dietary fibre** → [Dietary fiber](https://en.wikipedia.org/wiki/Dietary_fiber) (from `Dietary fibre`)
+- `bio-685` **filter feeding** → [Filter feeder](https://en.wikipedia.org/wiki/Filter_feeder) (from `Filter feeding`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1443,7 +1457,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (285)
+## Section redirects — no dedicated page (289)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1527,6 +1541,10 @@ Wikipedia treats these as part of another article. No link.
 - `bio-576` **spongy mesophyll** — `Spongy mesophyll` only redirects into `Leaf#Mesophyll`
 - `bio-577` **plant tissue** — `Plant tissue` only redirects into `Tissue (biology)#Plant tissue`
 - `bio-595` **cohesion–tension theory** — `Cohesion-tension theory` only redirects into `Xylem#Cohesion-tension theory`
+- `bio-611` **plant growth** — `Plant growth` only redirects into `Plant development#Growth`
+- `bio-651` **animal tissue** — `Animal tissue` only redirects into `Tissue (biology)#Animal tissue`
+- `bio-696` **open circulatory system** — `Open circulatory system` only redirects into `Circulatory system#Open circulatory system`
+- `bio-697` **double circulation** — `Double circulation` only redirects into `Circulatory system#Other animals`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1733,7 +1751,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1700)
+## No article found (1712)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1947,6 +1965,18 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-592` **root water uptake** — search suggests `Root hair`, `Magnesium in biology`, `Root`, `Soil biology`, `Mangrove`
 - `bio-596` **transpiration rate** — search suggests `Transpiration`, `Outline of biology`, `Xylem`, `Vascular plant`, `Water-use efficiency`
 - `bio-600` **sugar sources and sinks** — search suggests `Pressure flow hypothesis`, `Transfer cell`, `Phloem`, `Sap`, `Carbon-based life`
+- `bio-629` **plant growth regulator**
+- `bio-632` **asexual reproduction in plants** — search suggests `Asexual reproduction`, `Plant reproduction`, `Vegetative reproduction`, `Reproduction`, `Sexual reproduction`
+- `bio-634` **floral anatomy**
+- `bio-635` **stamens and carpels** — search suggests `Gynoecium`, `Homology (biology)`, `Symmetry in biology`, `Fruit`, `Pentapetalae`
+- `bio-640` **plant–pollinator coevolution** — search suggests `Coevolution`, `Pollination`, `Evolutionary history of plants`, `Entomophily`, `Mosaic coevolution`
+- `bio-641` **self-pollination and cross-pollination** — search suggests `Pollinator decline`, `Pollinator`, `Fruit tree pollination`, `Pollination`, `Entomophily`
+- `bio-644` **seed development**
+- `bio-649` **crop domestication**
+- `bio-657` **animal homeostasis** — search suggests `Homeostasis`, `Thermoregulation`, `Biology`, `Cell (biology)`, `Outline of biology`
+- `bio-662` **mammalian thermoregulation** — search suggests `Mammal`, `Thermoregulation`, `Bat`, `Warm-blooded`, `Marsupial`
+- `bio-664` **insulin and glucagon** — search suggests `Glucagon`, `Glucagon-like peptide-1`, `Insulin`, `Blood sugar regulation`, `Retatrutide`
+- `bio-687` **respiratory surface** — search suggests `Respiratory system`, `Respiratory epithelium`, `Lung`, `Gas exchange`, `Respiratory syncytial virus`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`

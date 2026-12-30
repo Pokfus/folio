@@ -224,9 +224,8 @@ They are usually taught apart, in the plant chapter and the animal chapter, whic
 away thinking one is a plant process and the other an animal one. Plants respire.
 
 **The plant KINGDOM is in the diversity deck and plant PHYSIOLOGY is its own deck.** The split follows
-the two questions: what plants there are, and how a plant works. `bio-521` (the flower as an
-evolutionary innovation) is diversity; `bio-634` (the flower) is anatomy, and they are written as a
-pair.
+two questions about the kinds of plants that exist and how they work. Card `bio-521` treats the
+flower as an evolutionary innovation and `bio-634` examines its anatomy.
 
 **Human biology is not a deck.** Humans appear throughout deck 7 as the worked example, and `bio-946` to
 `bio-970` card human health as its own subject. A separate human deck would either duplicate the
@@ -1099,14 +1098,14 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-600  Source and sink
     bio-601  Mineral nutrition in plants
     bio-602  Nitrogen and plant growth
-    bio-603  Mineral deficiencies
-    bio-604  Soil and plant roots
+    bio-603  Chlorosis and mineral deficiencies
+    bio-604  Soil texture and plant roots
     bio-605  Root nodules and nitrogen fixation
     bio-606  Mycorrhizal nutrition
-    bio-607  Xerophytes
-    bio-608  Hydrophytes
+    bio-607  Succulent plants as xerophytes
+    bio-608  Aerenchyma in hydrophytes
     bio-609  Halophytes
-    bio-610  Plant water relations
+    bio-610  Turgor pressure and plant water relations
 
 ### Plant growth and hormones — `bio-plantgrowth`
 
@@ -1122,7 +1121,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-620  Apical dominance
     bio-621  Photoperiodism
     bio-622  Phytochrome
-    bio-623  Flowering time
+    bio-623  Florigen and flowering time
     bio-624  Vernalisation
     bio-625  Dormancy
     bio-626  Germination
@@ -1136,7 +1135,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-631  Plant reproduction
     bio-632  Asexual reproduction in plants
     bio-633  Vegetative propagation
-    bio-634  The flower
+    bio-634  Floral anatomy
     bio-635  Stamens and carpels
     bio-636  Pollen
     bio-637  Pollination
@@ -1195,7 +1194,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-682  Dietary fibre
     bio-683  Malnutrition
     bio-684  Digestion in ruminants
-    bio-685  Feeding adaptations in animals
+    bio-685  Filter feeding in animals
 
 ### Gas exchange and circulation — `bio-circulation`
 
@@ -1206,7 +1205,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-690  The human respiratory system
     bio-691  The alveolus
     bio-692  Ventilation
-    bio-693  Lung volumes
+    bio-693  Tidal volume and other lung volumes
     bio-694  Smoking and lung disease
     bio-695  The circulatory system
     bio-696  Open and closed circulation
