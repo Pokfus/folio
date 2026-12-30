@@ -21517,10 +21517,10 @@
     "issues": []
   },
   "Lion_Capital_of_Ashoka": {
-    "reviewedOn": "2026-12-26",
-    "digest": "e487167a54952f88b092",
-    "cardDigest": "95de8a7daab5dab79165",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "c110c78909ed5210ce2b",
+    "cardDigest": "c017db998cb28227e5a0",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21529,31 +21529,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Sahni describes the four reliefs and the running horse. Hultzsch treats the pillar inscription separately. Checked in-133 and Ashoka Chakra. Chrisi1964’s detail shows the capital, not a basis for a Sarnath window.",
+    "notes": "Sahni A 1 and Oertel distinguish four 24-spoke wheels on the drum from the fragmentary wheel above. Retained both c. 250 and Smith’s 242–232 BCE. The exact dates bound the whole excavation, with no day claimed for the find. Read the pillar order and checked the sermon tradition, Sarnath map, aliases, links and both CC BY-SA 4.0 photograph credits.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "e487167a54952f88b092",
+        "cardDigest": "95de8a7daab5dab79165",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Sahni describes the four reliefs and the running horse. Hultzsch treats the pillar inscription separately. Checked in-133 and Ashoka Chakra. Chrisi1964’s detail shows the capital, not a basis for a Sarnath window.",
+        "issues": []
+      }
+    ]
   },
   "Lipid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6de35a13f4780de0bf7f",
-    "cardDigest": "03ba295b81de2b81bfef",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "7fbdf5a9008a0c98952c",
+    "cardDigest": "578ed91c7c2886f76b60",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21562,30 +21581,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Replaced a failed publisher route and a Bookshelf challenge with Biology 2e. Compared Kim and Yoo on membrane diversity, bio-055 and the phospholipid entry. Innerstream’s four formulas show the structural differences.",
+    "notes": "ChEBI and the texts allow polar groups alongside regions that mix poorly with water. Checked membrane fluidity, triglycerides, the revised question and all four labelled structures in Innerstream’s public-domain drawing in both themes. No single date or Atlas period suits this chemical class.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6de35a13f4780de0bf7f",
+        "cardDigest": "03ba295b81de2b81bfef",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Replaced a failed publisher route and a Bookshelf challenge with Biology 2e. Compared Kim and Yoo on membrane diversity, bio-055 and the phospholipid entry. Innerstream’s four formulas show the structural differences.",
+        "issues": []
+      }
+    ]
   },
   "Lipoprotein": {
-    "reviewedOn": "2026-12-26",
-    "digest": "9347404ab238cfc561f5",
+    "reviewedOn": "2026-12-30",
+    "digest": "97c56243b97248de8c5b",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21594,7 +21633,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -21603,15 +21642,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared intestinal absorption in Betts with the remnant pathways in Kiss and the endocytosis link. Kept the different sources of circulating particles clear. Xvazquez depicts a chylomicron in section.",
+    "notes": "Checked the intestinal and lymph route of chylomicrons and their remnants separately from the origin of LDL and the role of HDL. Verified Xvazquez’s licensed illustration shows a chylomicron, checked related terms and kept this class undated without a window.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "9347404ab238cfc561f5",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared intestinal absorption in Betts with the remnant pathways in Kiss and the endocytosis link. Kept the different sources of circulating particles clear. Xvazquez depicts a chylomicron in section.",
+        "issues": []
+      }
+    ]
   },
   "Local_Interstellar_Cloud": {
     "reviewedOn": "2026-12-26",

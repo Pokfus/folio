@@ -27785,7 +27785,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hubble_sequence": "Classification published in 1926",
 "Coma_Cluster": "Missing mass inferred in 1933",
 "Kyphi": "Oldest surviving recipe c. 1550 – 1500 BCE",
-"Lakes_and_rivers_of_Titan": "Northern lakes imaged by radar on 21 July 2006"
+"Lakes_and_rivers_of_Titan": "Northern lakes imaged by radar on 21 July 2006",
+"Lion_Capital_of_Ashoka": "c. 250 BCE, possibly as late as 242 – 232 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
