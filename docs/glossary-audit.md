@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2459 · ongoing.** 18,132 terms, 546 complete, 505 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2460 · ongoing.** 18,132 terms, 549 complete, 502 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Goguryeo Monument, Chungju, Golgi apparatus and Gommateshwara statue. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Gordian Knot, Goryeo ware and Great Mendes Stela. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1212,3 +1212,11 @@ The classic gogok emerged in the 4th century CE. The jadeite peak belongs to the
 Eleven open glossary references. Checked the three popups and both cards in light and dark at desktop and phone widths, including the reader’s AD form of the century. Only these three terms changed in the register.
 
 Of 18,132 entries, 546 are complete, 505 in research, 194 blocked and 16,887 screened only. Objects have 429 complete, 389 in research and 135 screened only. Restored 266 approvals with 631 reassessments left, including 126 blocked. Next in object-008 (34 complete, 5 in research and 1 screened only) are Goguryeo Monument, Chungju, Golgi apparatus and Gommateshwara statue.
+
+**30 December 2026 · 1.2460 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-008.** The disputed date around 450 CE belongs to the Chungju stone. The university examination on 8 April 1979 and designation on 18 March 1981 have separate rows. The new card map shows the city. Golgi reported the network in cerebellar nerve cells in Pavia on 19 April 1898. The 1954 electron micrographs show membranes and vesicles.
+
+The reported consecration of Gommateshwara on 13 March 981 conflicts with estimated completion around 983. The inscription study bounds the later enclosure by records of 1115 and 1118, favouring 1117 over the gazetteer’s 1116. Its quotation of the 1 January 1865 measurement supports 57 feet. Retained the 58-foot accounts separately. The locator now uses the monument’s coordinates and the hill name. The town retains its own pin.
+
+Used the place migration’s `--keep-existing` option after the default run attempted to prune unrelated sites. Restored the original spec and verified that only ko-115 gained a registry link. The rebuilt report also counts all 900 Psychology cards. Checked all three popups and cards in both themes and widths, both maps and all nine rows with both citation checks. The glossary references include 12 open works and one newspaper article marked paywalled. The totals remain 2,084 inferred and 1,722 reader gaps.
+
+Of 18,132 entries, 549 are complete, 502 in research, 194 blocked and 16,887 screened only. Objects have 432 complete, 386 in research and 135 screened only. Restored 269 approvals with 628 reassessments left, including 126 blocked. Next in object-008 (37 complete, 2 in research and 1 screened only) are Gordian Knot, Goryeo ware and Great Mendes Stela.

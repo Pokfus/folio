@@ -23141,7 +23141,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bimbisara": "c. 544–492 BCE",
 "Ajatashatru": "c. 492–460 BCE",
 "Two-streams_hypothesis": "1983–1992",
-"Golgi_apparatus": "1898",
+"Golgi_apparatus": "Reported 19 April 1898",
 "Slavery_during_the_American_Civil_War": "1861 – 1865",
 "Contraband_(American_Civil_War)": "from May 1861",
 "Confiscation_Acts": "6 August 1861 – 17 July 1862",
@@ -27017,7 +27017,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rosenhan_experiment": "Published 19 January 1973",
 "Gilt-bronze_Incense_Burner_of_Baekje": "Possibly 601 – 650 CE",
 "Gladius": "Spanish type in use by 200 BCE",
-"Gogok": "Classic form in the 4th century CE"
+"Gogok": "Classic form in the 4th century CE",
+"Goguryeo_Monument,_Chungju": "Possibly c. 450 CE",
+"Gommateshwara_statue": "981 or c. 983 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32915,7 +32917,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Gwanggaeto_the_Great": ["Gwanggaeto","King Gwanggaeto"],
 "Jangsu_of_Goguryeo": ["Jangsu","King Jangsu"],
 "Anhakkung": ["Anhak Palace","Anhakgung"],
-"Goguryeo_Monument,_Chungju": ["Chungju Goguryeo Stele","Jungwon Goguryeo Stele"],
+"Goguryeo_Monument,_Chungju": ["Chungju Goguryeo Stele","Jungwon Goguryeo Stele","Chungwon Goguryeo Monument"],
 "Mohe_people": ["Mohe","Malgal"],
 "Daedaero": ["daedaero","tojol"],
 "Gyeongdang": ["gyeongdang"],

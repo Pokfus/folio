@@ -2943,7 +2943,7 @@
     "ko-152": ["Buyeo", "China"], // The town near the temple, and the legendary mountain.
     Gladius: ["Spain"], // The ancient sword type.
     "Goguryeo_Monument,_Chungju": ["Goryeo"],
-    Gommateshwara_statue: ["Ganges", "Rice"],
+    Gommateshwara_statue: ["Ganges", "Rice"], "in-823": ["Ganges"], // The Ganga dynasty.
     Handscroll: ["Colophon_(publishing)"],
     Hansatsu: ["Fukui_(city)"],
     Hiawatha_Belt: ["Council"],
