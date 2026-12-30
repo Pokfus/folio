@@ -18384,19 +18384,19 @@
     ]
   },
   "Hemicellulose": {
-    "reviewedOn": "2026-12-26",
-    "digest": "da808147d3646454ad33",
+    "reviewedOn": "2026-12-30",
+    "digest": "3bf7e48969f5cb370c2f",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "kept",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -18405,30 +18405,50 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Ning gives the biomass range and sugar classes. Fülöp describes hydrolysis and the wall network. Cross-checked Lignin and Lignocellulosic biomass. LadyofHats’s public domain diagram labels hemicellulose between the fibres and puts the chemistry in context. No geography.",
+    "notes": "Compared the wall network, sugar classes and branching in Ning, Fülöp and Britannica. Inspected LadyofHats’s public domain cutaway and the distinction between green hemicellulose and blue cellulose fibres. No specimen, date or site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "da808147d3646454ad33",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Ning gives the biomass range and sugar classes. Fülöp describes hydrolysis and the wall network. Cross-checked Lignin and Lignocellulosic biomass. LadyofHats’s public domain diagram labels hemicellulose between the fibres and puts the chemistry in context. No geography.",
+        "issues": []
+      }
+    ]
   },
   "Hiawatha_Belt": {
-    "reviewedOn": "2026-12-26",
-    "digest": "d348f432b97da586a17d",
+    "reviewedOn": "2026-12-30",
+    "digest": "796a7fcaa4ecd9aa8ebd",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "kept",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -18437,22 +18457,41 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read the Onondaga Nation’s account of the order, dating and council role alongside the Confederacy’s description of the design. Oneida PDF unavailable. Checked the Hiawatha section. SargassoShearwater’s CC0 drawing uses the 960 px rendition because the original had no visible height in the reader. Excluded the Greek council. No pin for a belt.",
+    "notes": "Onondaga says the creation date is unknown. Checked the five nations from east to west, the council role, shell beads and tree against two Onondaga works and the Confederacy’s account. Verified the Hiawatha section and SargassoShearwater’s CC0 drawing. The belt is distinct from the territory.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d348f432b97da586a17d",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read the Onondaga Nation’s account of the order, dating and council role alongside the Confederacy’s description of the design. Oneida PDF unavailable. Checked the Hiawatha section. SargassoShearwater’s CC0 drawing uses the 960 px rendition because the original had no visible height in the reader. Excluded the Greek council. No pin for a belt.",
+        "issues": []
+      }
+    ]
   },
   "Hopae": {
-    "reviewedOn": "2026-12-26",
-    "digest": "1a4197d776e60bb03328",
-    "cardDigest": "f3aa65743ca1a3931f62",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "2f9a4f3c952703c49c63",
+    "cardDigest": "4760f802532b566b3ff7",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18461,25 +18500,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Han’s materials table and full sequence including the short 1610 and 1626 revivals against Taejong’s annals on movement and adoption. Compared ko-414 and the Taejong entry. Eggmoon’s CC BY-SA 3.0 set shows three tallies. No location for an identity document.",
+    "notes": "Read the annals for 1413, lunar 8/21, 9/1 and 12/1. Distinguished proposal, approval, production and wear. Checked Han’s materials and suspensions, including 1416, 1610 and 1626, against the historical accounts. Verified ko-414 and the three labels in Eggmoon’s CC BY-SA 3.0 photograph. No single site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "1a4197d776e60bb03328",
+        "cardDigest": "f3aa65743ca1a3931f62",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Han’s materials table and full sequence including the short 1610 and 1626 revivals against Taejong’s annals on movement and adoption. Compared ko-414 and the Taejong entry. Eggmoon’s CC BY-SA 3.0 set shows three tallies. No location for an identity document.",
+        "issues": []
+      }
+    ]
   },
   "Hopanoids": {
     "reviewedOn": "2026-12-26",
@@ -18507,10 +18565,10 @@
     "issues": []
   },
   "Hotchkiss_gun": {
-    "reviewedOn": "2026-12-26",
-    "digest": "45a9d06da36fed8ab4ec",
+    "reviewedOn": "2026-12-30",
+    "digest": "15007262a4abc13c067f",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18519,24 +18577,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "NPS contrasts the two guns. The National Library of Medicine identifies the four guns, and the historic register locates the grave and fire. Removed the unrelated photograph claim. Checked us-093. Public domain NPS image illustrates the type without assigning it to the massacre. A weapon, no location.",
+    "notes": "Dated the US purchase from Howser. Checked the earlier howitzer with NPS and the four guns at Wounded Knee against NLM and the site register. The public domain NPS image has no named photographer and makes no claim about that engagement. No location for the type.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "45a9d06da36fed8ab4ec",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "NPS contrasts the two guns. The National Library of Medicine identifies the four guns, and the historic register locates the grave and fire. Removed the unrelated photograph claim. Checked us-093. Public domain NPS image illustrates the type without assigning it to the massacre. A weapon, no location.",
+        "issues": []
+      }
+    ]
   },
   "Houmuwu_ding": {
     "reviewedOn": "2026-12-26",

@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2465 · ongoing.** 18,132 terms, 564 complete, 487 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2466 · ongoing.** 18,132 terms, 568 complete, 483 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-009 at Hemicellulose, Hiawatha Belt and Hopae. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-009 at Hounds and jackals, Ice and Ice sheet. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1250,3 +1250,7 @@ Of 18,132 entries, 561 are complete, 490 in research, 194 blocked and 16,887 scr
 **30 December 2026 · 1.2465 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, three Egyptian objects.** Head cones appear in art across a much longer period than the Amarna burials, c. 1347–1332 BCE, found in 2010 and 2015. The Louvre identifies the illustrated scene as Niay’s tomb, c. 1295–1069 BCE. Replaced an abstract and an inaccessible link with readable accounts. Dated the Egyptian headrest depiction by Djoser’s reign and separated the Cairo headrest from the iron amulet. The Chicago catalogue’s reference to the First Intermediate Period on p. 183 points to chapter 2, whose figure 2.9 instead names Dynasty 13, also given by chapter 12 and entry 6. The heading records attestation, leaving the first use open. Hatnefer’s scarab carries 30A, unlike most examples. Eleven date and detail rows pass both checks. Checked images, credits, scrolling, links, citations and keyboard navigation on desktop and phone in both themes.
 
 Of 18,132 entries, 564 are complete, 487 in research, 194 blocked and 16,887 screened only. Objects have 447 complete, 371 in research and 135 screened only. Restored 284 approvals with 613 reassessments left, including 126 blocked. Next in object-009 (21 complete, 18 in research and 1 screened only) are Hemicellulose, Hiawatha Belt and Hopae.
+
+**30 December 2026 · 1.2466 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, Hemicellulose to Hotchkiss gun.** Two entries remain deliberately undated. Hemicellulose denotes a class of plant carbohydrates and the Onondaga Nation explicitly leaves the Hiawatha Belt’s creation date open. King Taejong’s annals place the proposal on day 21 of lunar month eight in 1413, adoption on day one of month nine, planned distribution from day 11 of month ten and wearing on day one of month twelve. The 1391 precedent and revivals are separate. The American purchase of a Hotchkiss mountain gun in 1876 is distinct from its use at Wounded Knee on 29 December 1890. Checked all four card rows both ways and all four entries on desktop and phone in light and dark, including citations, images and keyboard controls.
+
+Of 18,132 entries, 568 are complete, 483 in research, 194 blocked and 16,887 screened only. Objects have 451 complete, 367 in research and 135 screened only. Restored 288 approvals with 609 reassessments left, including 126 blocked. Next in object-009 (25 complete, 14 in research and 1 screened only) are Hounds and jackals, Ice and Ice sheet.
