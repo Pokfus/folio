@@ -2946,6 +2946,7 @@
     Gommateshwara_statue: ["Ganges", "Rice"], "in-823": ["Ganges"], // The Ganga dynasty.
     Guqin: ["Somatosensory_system"],
     Handscroll: ["Colophon_(publishing)"],
+    Head_cone: ["Thought"], // A verb describing an earlier interpretation.
     Hansatsu: ["Fukui_(city)"],
     Hiawatha_Belt: ["Council"],
     "Iapetus_(moon)": ["Equator"],

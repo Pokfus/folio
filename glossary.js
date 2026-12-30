@@ -27023,7 +27023,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Guan_ware": "Southern Song court, 1127 – 1279",
 "Gupta_coinage": "4th – 6th century CE",
 "Guqin": "Early form, c. 433 BCE",
-"Handscroll": "Painted in China by the 4th century CE"
+"Handscroll": "Painted in China by the 4th century CE",
+"Head_cone": "Depicted c. 1550 – 30 BCE",
+"Headrest_(furniture)": "Egyptian depictions, c. 2667 – 2648 BCE",
+"Heart_scarab": "Spells attested by c. 1773 – 1650 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

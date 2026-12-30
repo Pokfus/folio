@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2464 · ongoing.** 18,132 terms, 561 complete, 490 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2465 · ongoing.** 18,132 terms, 564 complete, 487 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-009 at Head cone, Headrest (furniture) and Heart scarab. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-009 at Hemicellulose, Hiawatha Belt and Hopae. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1246,3 +1246,7 @@ Of 18,132 entries, 558 are complete, 493 in research, 194 blocked and 16,887 scr
 **30 December 2026 · 1.2464 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, Gwanggaeto Stele to Handscroll.** The Academy of Korean Studies gives both day 19 and day 29 for the move to the royal tomb. The inscription reads 廿九, day 29 of the ninth lunar month of 414. It mentions erection next without supplying a separate day. Kept the disputed 391 passage open to different readings. The Ji’an marker identifies the city, with the monument north-east of its ancient centre. Checked zoom, keyboard panning, relief and return. Gypsum has several routes of formation and no suitable heading date. Chinese painted handscrolls are attested by the fourth century CE. The illustrated 1508 painting is attributed to Tang Yin. All seven revised rows have explicit and inferred support. Desktop and phone checks in light and dark covered images, navigation, sources, links and scrolling.
 
 Of 18,132 entries, 561 are complete, 490 in research, 194 blocked and 16,887 screened only. Objects have 444 complete, 374 in research and 135 screened only. Restored 281 approvals with 616 reassessments left, including 126 blocked. Next in object-009 (18 complete, 21 in research and 1 screened only) are Head cone, Headrest (furniture) and Heart scarab.
+
+**30 December 2026 · 1.2465 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, three Egyptian objects.** Head cones appear in art across a much longer period than the Amarna burials, c. 1347–1332 BCE, found in 2010 and 2015. The Louvre identifies the illustrated scene as Niay’s tomb, c. 1295–1069 BCE. Replaced an abstract and an inaccessible link with readable accounts. Dated the Egyptian headrest depiction by Djoser’s reign and separated the Cairo headrest from the iron amulet. The Chicago catalogue’s reference to the First Intermediate Period on p. 183 points to chapter 2, whose figure 2.9 instead names Dynasty 13, also given by chapter 12 and entry 6. The heading records attestation, leaving the first use open. Hatnefer’s scarab carries 30A, unlike most examples. Eleven date and detail rows pass both checks. Checked images, credits, scrolling, links, citations and keyboard navigation on desktop and phone in both themes.
+
+Of 18,132 entries, 564 are complete, 487 in research, 194 blocked and 16,887 screened only. Objects have 447 complete, 371 in research and 135 screened only. Restored 284 approvals with 613 reassessments left, including 126 blocked. Next in object-009 (21 complete, 18 in research and 1 screened only) are Hemicellulose, Hiawatha Belt and Hopae.
