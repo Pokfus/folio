@@ -24904,7 +24904,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Brihadratha_Maurya": "d. c. 185 BCE",
 "Ashoka_Chakra": "1947",
 "Faxian": "337 – c. 422 CE",
-"Iron_pillar_of_Delhi": "c. 400 CE",
+"Iron_pillar_of_Delhi": "Probably early 5th century CE",
 "Kalidasa": "c. 4th – 5th century CE",
 "Aryabhata": "476–c. 550",
 "Varāhamihira": "c. 505–587",
@@ -25908,7 +25908,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dongmunseon": "1478",
 "Taejong_of_Joseon": "1367 – 1422",
 "Treaty_of_Kyehae": "1443",
-"Jagyeongnu": "1434",
+"Jagyeongnu": "First used 5 August 1434 (Julian)",
 "Chiljeongsan": "1442–1444",
 "Nongsa_chiksŏl": "1429",
 "Jeongganbo": "1447",
@@ -27350,7 +27350,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sagittarius_A*": "Compact radio source reported in 1974",
 "S2_(star)": "Close approach on 19 May 2018",
 "Fermi_bubbles": "Announced on 9 November 2010",
-"Sagittarius_Dwarf_Spheroidal_Galaxy": "Discovered in 1994"
+"Sagittarius_Dwarf_Spheroidal_Galaxy": "Discovered in 1994",
+"Japanese_lacquerware": "In use since the Jōmon period",
+"Japanese_pottery_and_porcelain": "Pottery by c. 13,000 BCE · Arita porcelain in the 1610s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
