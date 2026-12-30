@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2443 · ongoing.** 18,416 terms, 462 complete, 589 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2444 · ongoing.** 18,513 terms, 462 complete, 589 in research, 194 blocked, 17,268 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Biology cards `bio-601`–`bio-700` each have one unambiguous glossary match. The batch adds 97 terms to the screening queue and revises *Pollen* and *Seed dormancy*. The review for *Bile* now covers `bio-678`. Its diagram of bile salts around a fat droplet complements the card’s photograph of bile.
+
+The heading for the Green Revolution dates the first major phase of adoption from 1966 to 1985. The card also dates earlier wheat crosses and trials. The other 99 headings describe organisms, structures, substances, processes and concepts without a single defining date. Sixteen entries lack a dedicated reference article. All 100 cards have illustrations and 99 share them with their glossary entries.
 
 Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
 
