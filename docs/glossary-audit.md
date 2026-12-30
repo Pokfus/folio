@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2438 · ongoing.** 18,132 terms, 462 complete, 589 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2441 · ongoing.** 18,225 terms, 462 complete, 589 in research, 194 blocked, 16,980 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-901`–`ps-1000` complete the collection. All 100 have an unambiguous glossary match. The batch adds 93 terms and updates seven existing entries for psychotherapy and branches of psychology. All 100 remain at the screening stage. Card `ps-981` covers implementation science because `ps-007` already asks about applied psychology.
+
+Eleven headings date a publication, study or historical change. The other 89 describe conditions, concepts, disciplines or ongoing practices without a single defining date. Twenty-eight terms lack a dedicated reference article.
+
+Eight cards share an illustration with their glossary entries. The remaining 92 are 901–903, 905–911, 913–932, 934–956, 960–976, 978–995 and 997–1000. Commons limited some requests on repeated searches. Other candidates lacked a clear subject match, sufficient resolution or a suitable licence.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
