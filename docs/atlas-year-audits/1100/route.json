@@ -1,0 +1,54 @@
+[
+  {
+    "w": 796,
+    "h": 721,
+    "touch": true,
+    "route": "#map?perf",
+    "box": {
+      "x": 0,
+      "y": 74,
+      "width": 796,
+      "height": 647
+    },
+    "pass": true
+  },
+  {
+    "w": 802,
+    "h": 711,
+    "touch": true,
+    "route": "#map?perf",
+    "box": {
+      "x": 0,
+      "y": 74,
+      "width": 802,
+      "height": 637
+    },
+    "pass": false
+  },
+  {
+    "w": 796,
+    "h": 721,
+    "touch": false,
+    "route": "#map?perf",
+    "box": {
+      "x": 0,
+      "y": 74,
+      "width": 796,
+      "height": 647
+    },
+    "pass": true
+  },
+  {
+    "w": 796,
+    "h": 721,
+    "touch": true,
+    "route": "#map",
+    "box": {
+      "x": 0,
+      "y": 74,
+      "width": 796,
+      "height": 647
+    },
+    "pass": true
+  }
+]

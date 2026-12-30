@@ -279,6 +279,18 @@
       "label": "Normandy",
       "cliopatria": [
         "Duchy of Normandy"
+      ],
+      "years": [
+        922,
+        1071
+      ],
+      "rowsAt": [
+        [
+          1100,
+          1105,
+          1100,
+          "Norman England"
+        ]
       ]
     },
     "england": {
@@ -301,6 +313,12 @@
         ]
       ],
       "rowsAt": [
+        [
+          1100,
+          1105,
+          1100,
+          "Norman England"
+        ],
         [
           1200,
           1200,
@@ -2885,6 +2903,12 @@
       ],
       "rowsAt": [
         [
+          1099,
+          1106,
+          1099,
+          "Kingdom of Alba"
+        ],
+        [
           1200,
           1200,
           1200,
@@ -3891,6 +3915,12 @@
       ],
       "rowsAt": [
         [
+          1094,
+          1110,
+          1094,
+          "Eastern Ganga Kingdom"
+        ],
+        [
           1199,
           1201,
           1199,
@@ -3962,6 +3992,12 @@
       ],
       "rowsAt": [
         [
+          1099,
+          1106,
+          1099,
+          "Sultanate of Rum"
+        ],
+        [
           1200,
           1200,
           1200,
@@ -4004,6 +4040,12 @@
         "Holy Roman Empire"
       ],
       "rowsAt": [
+        [
+          1099,
+          1110,
+          1099,
+          "Holy Roman Empire"
+        ],
         [
           1199,
           1201,
@@ -4117,6 +4159,12 @@
       ],
       "rowsAt": [
         [
+          1094,
+          1110,
+          1094,
+          "Western Xia"
+        ],
+        [
           1199,
           1201,
           1199,
@@ -4145,6 +4193,12 @@
       ],
       "rowsAt": [
         [
+          1096,
+          1107,
+          1096,
+          "Kingdom of Dali"
+        ],
+        [
           1199,
           1201,
           1199,
@@ -4159,10 +4213,72 @@
       ],
       "rowsAt": [
         [
+          1094,
+          1110,
+          1094,
+          "Takrur"
+        ],
+        [
           1199,
           1201,
           1199,
           "Takrur"
+        ]
+      ]
+    },
+    "county_of_edessa": {
+      "label": "County of Edessa",
+      "cliopatria": [
+        "County of Edessa"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1103,
+          1099,
+          "County of Edessa"
+        ]
+      ]
+    },
+    "liao_dynasty": {
+      "label": "Liao dynasty",
+      "cliopatria": [
+        "Liao Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Liao Dynasty"
+        ]
+      ]
+    },
+    "western_chalukyas": {
+      "label": "Western Chalukyas",
+      "cliopatria": [
+        "Western Chalukya Empire"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1110,
+          1099,
+          "Western Chalukya Empire"
+        ]
+      ]
+    },
+    "pala_dynasty": {
+      "label": "Pala dynasty",
+      "cliopatria": [
+        "Pala Empire"
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Pala Empire"
         ]
       ]
     }
@@ -4997,7 +5113,8 @@
       "area": [
         "song",
         "western_xia",
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "wh-535": {
@@ -5007,7 +5124,8 @@
     },
     "wh-540": {
       "area": [
-        "goryeo"
+        "goryeo",
+        "liao_dynasty"
       ]
     },
     "wh-545": {
@@ -6710,7 +6828,8 @@
     },
     "in-247": {
       "area": [
-        "hoysala_empire"
+        "hoysala_empire",
+        "western_chalukyas"
       ]
     },
     "in-248": {
@@ -6725,7 +6844,8 @@
     },
     "in-244": {
       "area": [
-        "kakatiya_dynasty"
+        "kakatiya_dynasty",
+        "western_chalukyas"
       ]
     },
     "in-245": {
@@ -6768,7 +6888,8 @@
       "area": [
         "kingdom_of_jerusalem",
         "principality_of_antioch",
-        "county_of_tripoli"
+        "county_of_tripoli",
+        "county_of_edessa"
       ]
     },
     "wh-597": {
@@ -6809,12 +6930,14 @@
     },
     "cnh-411": {
       "area": [
-        "western_liao"
+        "western_liao",
+        "liao_dynasty"
       ]
     },
     "cnh-412": {
       "area": [
-        "western_liao"
+        "western_liao",
+        "liao_dynasty"
       ]
     },
     "in-214": {
@@ -6877,12 +7000,14 @@
     },
     "in-242": {
       "area": [
-        "paramara_dynasty"
+        "paramara_dynasty",
+        "western_chalukyas"
       ]
     },
     "in-204": {
       "area": [
-        "sena_dynasty"
+        "sena_dynasty",
+        "pala_dynasty"
       ]
     },
     "in-205": {
@@ -6912,7 +7037,8 @@
     },
     "cnh-417": {
       "area": [
-        "western_xia"
+        "western_xia",
+        "liao_dynasty"
       ]
     },
     "cnh-424": {
@@ -6932,7 +7058,8 @@
     },
     "cnh-431": {
       "area": [
-        "western_xia"
+        "western_xia",
+        "liao_dynasty"
       ]
     },
     "cnh-440": {
@@ -6944,7 +7071,8 @@
     "cnh-465": {
       "area": [
         "western_xia",
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-466": {
@@ -6969,7 +7097,8 @@
     },
     "cnh-470": {
       "area": [
-        "western_xia"
+        "western_xia",
+        "liao_dynasty"
       ]
     },
     "cnh-471": {
@@ -6990,27 +7119,34 @@
     },
     "cnh-414": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-415": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-419": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty",
+        "song"
       ]
     },
     "cnh-420": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-421": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty",
+        "song"
       ]
     },
     "cnh-425": {
@@ -7050,12 +7186,15 @@
     },
     "cnh-445": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "song",
+        "liao_dynasty"
       ]
     },
     "cnh-446": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "song"
       ]
     },
     "cnh-447": {
@@ -7110,7 +7249,8 @@
     },
     "cnh-473": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-474": {
@@ -7120,12 +7260,14 @@
     },
     "cnh-475": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-476": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-477": {
@@ -7135,7 +7277,8 @@
     },
     "cnh-478": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-479": {
@@ -7185,7 +7328,8 @@
     },
     "cnh-511": {
       "area": [
-        "jurchen_jin"
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "cnh-881": {
@@ -7201,6 +7345,241 @@
     "gc-836": {
       "area": [
         "kingdom_of_dali"
+      ]
+    },
+    "cnh-413": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-416": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-418": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "in-274": {
+      "area": [
+        "western_chalukyas"
+      ]
+    },
+    "in-276": {
+      "area": [
+        "western_chalukyas"
+      ]
+    },
+    "in-277": {
+      "area": [
+        "western_chalukyas"
+      ]
+    },
+    "cnh-030": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-016": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-017": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-399": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-400": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-401": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-402": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-403": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-405": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-409": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-410": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-423": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-874": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "gc-903": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "gw-944": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-266": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-271": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-272": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-277": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-291": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-294": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-297": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-298": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-302": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-303": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-306": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-307": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-308": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-309": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-310": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-354": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-325": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-326": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-328": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-333": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-334": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-335": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-339": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-344": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-347": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-312": {
+      "area": [
+        "liao_dynasty"
       ]
     }
   }

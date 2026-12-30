@@ -230,6 +230,52 @@ const PRESENT = new Date().getUTCFullYear();
     }
     check("no registry battle row is marked or named in a year that is not its own", !stray.length, regB.length + " rows × 3 years" + (stray.length ? ": " + stray.join("; ") : ""));
 
+    // The 1100 audit. Check the real history and dated name table, then the settled page.
+    const H = require("../atlas/atlas-format").read(fs.readFileSync(path.join(ROOT, "atlas/data/history.bin"))).header;
+    const active = (year, id) => H.steps.some(([e, a, z]) => H.entities[e].id === "pol:" + id && a <= year && year <= z);
+    for (const [id, first, last] of [
+      ["england", 1100, 1105], ["normandy", 1100, 1105], ["county_of_edessa", 1099, 1103],
+      ["valencia", 1099, 1101], ["leon_castile", 1099, 1101], ["liao_dynasty", 1094, 1110],
+      ["kingdom_of_dali", 1096, 1107], ["kingdom_of_polonnaruwa", 1094, 1109]
+    ]) {
+      check(id + " covers its 1100 interval and respects both gaps", active(first, id) && active(last, id) && !active(first - 1, id) && !active(last + 1, id));
+    }
+    const julianDay = (month, day, gregorian) => {
+      const a = Math.floor((14 - month) / 12), m = month + 12 * a - 3, y = 1100 + 4800 - a;
+      return day + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) +
+        (gregorian ? -Math.floor(y / 100) + Math.floor(y / 400) - 32045 : -32083);
+    };
+    check("Julian leap day in 1100 precedes the seven-day offset", julianDay(1, 1, false) === julianDay(1, 7, true) &&
+      julianDay(2, 29, false) === julianDay(3, 7, true) && julianDay(3, 1, false) === julianDay(3, 8, true));
+    const cutoff = julianDay(12, 31, true);
+    check("Monday ends the Gregorian year before Christmas in the Julian calendar", cutoff % 7 === 0 &&
+      cutoff === julianDay(12, 24, false) && cutoff + 1 === julianDay(12, 25, false));
+    const seats = H.cities.filter((v) => v.from <= 1100 && v.to >= 1100);
+    check("Cairo remains a Fatimid seat and the Kaifeng place has no added seat", seats.some((v) => v.name === "Cairo" && v.entity === "pol:fatimid") &&
+      !seats.some((v) => v.entity === "pol:song" || v.entity === "pol:county_of_edessa"));
+    const nw = {};
+    new Function("window", fs.readFileSync(path.join(ROOT, "atlas/data/polity-names.js"), "utf8"))(nw);
+    const song = (y) => nw.ATLAS_POLITY_NAMES.names["pol:song"].find(([a, z]) => a <= y && y <= z)[2];
+    check("the Song name respects both dated transitions", song(1027) === "Northern Song" && song(1028) === "Northern Song dynasty" &&
+      song(1126) === "Northern Song dynasty" && song(1127) === "Southern Song");
+    await A(page, (c) => c.study.setMode("map"));
+    for (const [site, at, owner] of [
+      ["London", [-0.12574, 51.50853], "pol:england"], ["Rouen", [1.09932, 49.44313], "pol:normandy"],
+      ["Edessa", [38.79392, 37.16708], "pol:county_of_edessa"], ["Jerusalem", [35.21633, 31.76904], null],
+      ["Antioch", [36.15722, 36.20655], null], ["Valencia", [-0.72426, 39.86999], "pol:valencia"]
+    ]) {
+      await view(page, 1100, at, 0.6);
+      const result = await A(page, (c) => { const [w, h] = c.frame(); return c.probeAt(w / 2, h / 2); });
+      check(site + " ground in 1100", result.land && (result.state || null) === owner, JSON.stringify(result));
+    }
+    const canvas = await page.locator(".atlas2-canvas").boundingBox();
+    await page.mouse.click(canvas.x + canvas.width / 2, canvas.y + canvas.height / 2);
+    await page.waitForFunction(() => document.querySelector(".atlas2").__atlas2.card().open, null, { timeout: 5000 }).catch(() => {});
+    check("Valencia opens by pointer in Standard", await A(page, (c) => c.selectedId() === "pol:valencia" && c.card().id === "pol:valencia" && c.card().open));
+    await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
+    await view(page, 1100, [-0.72426, 39.86999], 0.6);
+    check("Valencia stays out of Personal", await A(page, (c) => !c.alive().some((v) => v.entity === "pol:valencia") && !c.study.tappable("pol:valencia")));
+
     console.log("\n\x1b[1m6  the Personal Atlas, nothing studied\x1b[0m");
     await A(page, (c) => c.study.setMode("personal")); s = await view(page, Y, BAT.at, 2);
     check("no battle is marked for a reader who has not studied its card", !s.marks.some((m) => m.cls === "battle") && !s.labels.some((l) => l.style === "battle"));

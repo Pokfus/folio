@@ -1,0 +1,26 @@
+group,fid,key,label,start,end,component_code,registry
+2,4728,county_of_edessa,County of Edessa,1099,1103,,linked
+3,4732,sultanate_of_rum,Sultanate of Rum,1099,1106,,linked
+3,4734,danishmendids,Danishmendids,1099,1106,,unlinked
+4,4744,england,England,1100,1105,1,linked
+4,4744,normandy,Normandy,1100,1105,0,linked
+4,4733,scotland,Kingdom of Scotland,1099,1106,,linked
+5,4727,leon_castile,León and Castile,1099,1101,1,unlinked
+5,4727,valencia,Valencia under Jimena,1099,1101,0,unlinked
+5,4748,aragon_and_pamplona,Aragon and Pamplona,1100,1103,,unlinked
+6,4731,taifa_of_zaragoza,Taifa of Zaragoza,1099,1109,,unlinked
+6,4737,taifa_of_albarrac_n,Taifa of Albarracín,1099,1103,,unlinked
+7,4752,holy_roman_empire,Holy Roman Empire,1099,1110,,linked
+7,4213,judicate_of_cagliari,Judicate of Cagliari,1094,1110,,unlinked
+7,4218,judicate_of_gallura,Judicate of Gallura,1094,1110,,unlinked
+7,4600,judicate_of_arborea,Judicate of Arborea,1094,1110,,unlinked
+7,4635,judicate_of_logudoro,Judicate of Logudoro,1094,1110,,unlinked
+10,4387,liao_dynasty,Liao dynasty,1094,1110,,linked
+10,4353,western_xia,Western Xia,1094,1110,,linked
+10,4497,kingdom_of_dali,Kingdom of Dali,1096,1107,,linked
+11,4508,eastern_ganga_dynasty,Eastern Ganga dynasty,1094,1110,,linked
+11,4599,kingdom_of_polonnaruwa,Kingdom of Polonnaruwa,1094,1109,,unlinked
+11,4681,pala_dynasty,Pala dynasty,1094,1110,,linked
+11,4750,western_chalukyas,Western Chalukyas,1099,1110,,linked
+13,4467,takrur,Takrur,1094,1110,,linked
+14,3755,icelandic_commonwealth,Icelandic Commonwealth,1094,1110,,unlinked

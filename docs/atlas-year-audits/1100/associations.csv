@@ -1,0 +1,664 @@
+id,status,header,places,registry,glossary_text_match,past_keys
+pol:sumer,linked,"[""wh-172""]","[""wh-172"",""hs-011""]","[""hs-011"",""wh-172""]","[""Sumer""]","[""Sumer""]"
+pol:elam,linked,"[""wh-199""]","[""wh-199"",""hs-007""]","[""hs-007"",""wh-199""]","[""Elam""]","[""Elam""]"
+pol:akkad,linked,"[""wh-185""]","[""wh-185"",""hs-005""]","[""hs-005"",""wh-185""]","[""Akkadian_Empire""]","[""Akkadian Empire""]"
+pol:shang,linked,"[""cnh-066"",""cnh-103"",""wh-245""]","[""wh-245"",""cnh-066"",""cnh-068"",""cnh-103"",""hs-010""]","[""cnh-066"",""cnh-068"",""cnh-103"",""hs-010"",""wh-245""]","[""Shang_dynasty""]","[""Shang""]"
+pol:mitanni,linked,"[""wh-200""]","[""wh-200"",""eg-282"",""hs-008""]","[""eg-282"",""hs-008"",""wh-200""]","[""Mitanni""]","[""Mitanni""]"
+pol:mycenaean,linked,"[""gr-056""]","[""gr-056"",""hs-012""]","[""gr-056"",""hs-012""]","[""Mycenaean_Greece""]","[""Mycenaean Greece""]"
+pol:israel,linked,"[""wh-290""]","[""wh-290"",""hs-014""]","[""hs-014"",""wh-290""]","[""Kingdom_of_Israel_(Samaria)""]","[""Kingdom of Israel""]"
+pol:kush,linked,"[""wh-416""]","[""wh-416"",""hs-004""]","[""hs-004"",""wh-416""]","[""Kingdom_of_Kush"",""Kushan_Empire""]","[""Kingdom of Kush""]"
+pol:zhou,linked,"[""cnh-111"",""wh-251"",""wh-396""]","[""wh-251"",""wh-396"",""cnh-103"",""cnh-111"",""hs-003""]","[""cnh-103"",""cnh-111"",""hs-003"",""wh-251"",""wh-396""]",[],"[""Zhou Dynasty""]"
+pol:judah,linked,"[""wh-290""]","[""wh-290"",""hs-015""]","[""hs-015"",""wh-290""]","[""Kingdom_of_Judah""]","[""Kingdom of Judah""]"
+pol:neo_assyria,linked,"[""wh-282""]","[""wh-282"",""hs-001""]","[""hs-001"",""wh-282""]","[""Neo-Assyrian_Empire""]","[""Neo-Assyrian Empire""]"
+pol:sabaeans,unlinked,[],[],[],[],[]
+pol:urartu,linked,"[""wh-296""]","[""wh-296"",""hs-009""]","[""hs-009"",""wh-296""]",[],"[""Urartu""]"
+pol:chu,linked,"[""cnh-154"",""cnh-164"",""cnh-188""]","[""cnh-154"",""cnh-164"",""cnh-188""]","[""cnh-154"",""cnh-164"",""cnh-188""]",[],"[""Chu""]"
+pol:etruscans,linked,"[""rm-022"",""rm-158""]","[""rm-022"",""rm-023"",""rm-024"",""rm-025"",""rm-026"",""rm-028"",""rm-029"",""rm-030"",""rm-031"",""rm-037"",""rm-038"",""rm-041"",""rm-045"",""rm-158""]","[""rm-022"",""rm-023"",""rm-024"",""rm-025"",""rm-026"",""rm-028"",""rm-029"",""rm-030"",""rm-031"",""rm-037"",""rm-038"",""rm-041"",""rm-045"",""rm-158""]","[""Etruscan_civilisation""]","[""Etruria""]"
+pol:jin_state,linked,"[""cnh-153""]","[""cnh-153""]","[""cnh-153""]",[],"[""Jin""]"
+pol:lu,linked,"[""cnh-156""]","[""cnh-156"",""hs-013""]","[""cnh-156"",""hs-013""]",[],"[""Lu""]"
+pol:qi,linked,"[""cnh-152"",""cnh-164"",""cnh-188""]","[""cnh-152"",""cnh-164"",""cnh-188""]","[""cnh-152"",""cnh-164"",""cnh-188""]","[""Qing_dynasty""]","[""Qi""]"
+pol:qin,linked,"[""cnh-155"",""cnh-164"",""cnh-170"",""cnh-188"",""cnh-191"",""cnh-205"",""wh-405""]","[""wh-405"",""cnh-155"",""cnh-164"",""cnh-170"",""cnh-188"",""cnh-191"",""cnh-205""]","[""cnh-155"",""cnh-164"",""cnh-170"",""cnh-188"",""cnh-191"",""cnh-205"",""wh-405""]","[""Qing_dynasty""]","[""Qin Dynasty""]"
+pol:roman_kingdom,linked,"[""rm-046"",""rm-091"",""wh-339"",""wh-340""]","[""rm-046"",""rm-091"",""wh-339"",""wh-340"",""hs-016""]","[""hs-016"",""rm-046"",""rm-091"",""wh-339"",""wh-340""]",[],"[""Roman Kingdom""]"
+pol:song_state,linked,"[""cnh-157""]","[""cnh-157""]","[""cnh-157""]",[],"[""Song""]"
+pol:yan,linked,"[""cnh-164"",""cnh-188"",""ko-056""]","[""ko-056"",""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188"",""ko-056""]","[""Yan_(state)"",""Yangshao_culture""]","[""Yan""]"
+pol:hadhramaut,unlinked,[],[],[],[],[]
+pol:lydia,linked,"[""gr-383"",""wh-297""]","[""gr-383"",""wh-297"",""hs-006""]","[""gr-383"",""hs-006"",""wh-297""]",[],"[""Lydia""]"
+pol:macedon,linked,"[""gr-755"",""gr-770"",""rm-240"",""rm-249"",""wh-310"",""wh-349""]","[""wh-310"",""wh-349"",""rm-239"",""rm-240"",""rm-249"",""gr-755"",""gr-770"",""hs-103""]","[""gr-755"",""gr-770"",""hs-103"",""rm-239"",""rm-240"",""rm-249"",""wh-310"",""wh-349""]","[""Macedonia_(ancient_kingdom)""]","[""Macedonian Empire""]"
+pol:carthage,linked,"[""gr-448"",""rm-182"",""rm-186"",""rm-209"",""rm-234""]","[""wh-345"",""rm-182"",""rm-186"",""rm-209"",""rm-234"",""gr-448""]","[""gr-448"",""rm-182"",""rm-186"",""rm-209"",""rm-234"",""wh-345""]",[],"[""Carthage""]"
+pol:neo_babylonia,linked,"[""wh-286""]","[""wh-286"",""hs-002""]","[""hs-002"",""wh-286""]","[""Neo-Babylonian_Empire""]","[""Neo-Babylonian Empire""]"
+pol:achaemenid,linked,"[""gr-381"",""gr-383"",""wh-301"",""wh-310"",""wh-319""]","[""gr-381"",""gr-383"",""wh-301"",""wh-310"",""wh-319"",""hs-101""]","[""gr-381"",""gr-383"",""hs-101"",""wh-301"",""wh-310"",""wh-319""]","[""Achaemenid_Empire""]","[""Achaemenid Empire""]"
+pol:peloponnesian_league,linked,"[""gr-521"",""gr-561"",""wh-330""]","[""wh-330"",""gr-521"",""gr-561""]","[""gr-521"",""gr-561"",""wh-330""]",[],"[""Peloponnesian League""]"
+pol:yue,linked,"[""cnh-158""]","[""cnh-158""]","[""cnh-158""]",[],"[""Yue""]"
+pol:zapotec,unlinked,[],[],[],[],[]
+pol:rome,linked,"[""rm-091"",""rm-152"",""rm-153"",""rm-156"",""rm-158"",""rm-159"",""rm-162"",""rm-186"",""rm-209"",""rm-234"",""rm-237"",""rm-240"",""rm-245"",""rm-249"",""rm-255"",""rm-262"",""rm-263"",""rm-265"",""rm-292"",""rm-310"",""rm-333"",""rm-350"",""wh-340"",""wh-349"",""wh-354"",""wh-358""]","[""rm-091"",""wh-340"",""wh-345"",""wh-349"",""wh-354"",""wh-358"",""rm-151"",""rm-152"",""rm-153"",""rm-156"",""rm-158"",""rm-159"",""rm-162"",""rm-186"",""rm-209"",""rm-234"",""rm-237"",""rm-240"",""rm-245"",""rm-249"",""rm-255"",""rm-261"",""rm-262"",""rm-263"",""rm-265"",""rm-292"",""rm-310"",""rm-333"",""rm-350"",""hs-201""]","[""hs-201"",""rm-091"",""rm-151"",""rm-152"",""rm-153"",""rm-156"",""rm-158"",""rm-159"",""rm-162"",""rm-186"",""rm-209"",""rm-234"",""rm-237"",""rm-240"",""rm-245"",""rm-249"",""rm-255"",""rm-261"",""rm-262"",""rm-263"",""rm-265"",""rm-292"",""rm-310"",""rm-333"",""rm-350"",""wh-340"",""wh-345"",""wh-349"",""wh-354"",""wh-358""]",[],"[""Roman Empire""]"
+pol:bosporus,linked,"[""ru-010""]","[""ru-010""]","[""ru-010""]","[""Bosporan_Kingdom""]","[""Bosporan Kingdom""]"
+pol:han_state,linked,"[""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188""]",[],"[""Han (state)""]"
+pol:wei,linked,"[""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188""]","[""Weimar_Republic""]","[""Wei""]"
+pol:zhao,linked,"[""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188""]","[""cnh-164"",""cnh-188""]","[""Zhao_(state)""]","[""Zhao""]"
+pol:athenian_league,linked,"[""gr-676""]","[""gr-676""]","[""gr-676""]",[],"[""Second Athenian League""]"
+pol:ptolemaic,linked,"[""gr-767""]","[""gr-767""]","[""gr-767""]","[""Ptolemaic_Egypt""]","[""Ptolemaic Egypt""]"
+pol:armenia_kingdom,unlinked,[],[],[],[],[]
+pol:athenian_coalition,linked,"[""gr-755""]","[""gr-755""]","[""gr-755""]",[],"[""Athenian Coalition""]"
+pol:maurya,linked,"[""wh-383""]","[""wh-383"",""hs-104""]","[""hs-104"",""wh-383""]","[""Maurya_Empire""]","[""Maurya Empire""]"
+pol:seleucid,linked,"[""gr-769"",""rm-245""]","[""rm-245"",""gr-769""]","[""gr-769"",""rm-245""]","[""Seleucid_Empire""]","[""Seleucid Empire""]"
+pol:anuradhapura,unlinked,[],[],[],[],[]
+pol:early_cheras,unlinked,[],[],[],[],[]
+pol:early_cholas,unlinked,[],[],[],[],[]
+pol:early_pandyas,unlinked,[],[],[],[],[]
+pol:aetolian_league,linked,"[""wh-349""]","[""wh-349""]","[""wh-349""]",[],"[""Aetolian League""]"
+pol:pontus,linked,"[""rm-310"",""rm-333""]","[""rm-310"",""rm-333""]","[""rm-310"",""rm-333""]",[],"[""Pontus""]"
+pol:achaean_league,linked,"[""rm-255"",""wh-349""]","[""wh-349"",""rm-255""]","[""rm-255"",""wh-349""]",[],"[""Achaean League""]"
+pol:pergamon,linked,"[""gr-789""]","[""gr-789""]","[""gr-789""]","[""Attalid_dynasty""]","[""Attalid dynasty""]"
+pol:illyria,linked,"[""rm-237""]","[""rm-237""]","[""rm-237""]",[],"[""Illyrian kingdom""]"
+pol:sophene,unlinked,[],[],[],[],[]
+pol:bactria,linked,"[""gr-783""]","[""gr-783""]","[""gr-783""]",[],"[""Graeco-Bactria""]"
+pol:maya_city_states,unlinked,[],[],[],[],[]
+pol:parthia,unlinked,[],[],[],[],[]
+pol:satavahana,unlinked,[],[],[],[],[]
+pol:xiongnu,linked,"[""cnh-224""]","[""cnh-224"",""wh-588"",""hs-102""]","[""cnh-224"",""hs-102"",""wh-588""]","[""Xiongnu""]","[""Xiongnu""]"
+pol:nanyue,linked,"[""cnh-232""]","[""cnh-232""]","[""cnh-232""]","[""Nanyue""]","[""Nanyue""]"
+pol:han,linked,"[""cnh-213"",""cnh-224"",""cnh-253"",""wh-408""]","[""wh-408"",""cnh-213"",""cnh-224"",""cnh-253"",""hs-202""]","[""cnh-213"",""cnh-224"",""cnh-253"",""hs-202"",""wh-408""]","[""Han-Zhao"",""Han_dynasty""]","[""Han dynasty""]"
+pol:numidia,linked,"[""rm-292""]","[""rm-292""]","[""rm-292""]",[],"[""Numidia""]"
+pol:wiman_joseon,linked,"[""ko-054""]","[""ko-054""]","[""ko-054""]","[""Wiman_Joseon""]","[""Wiman Joseon""]"
+pol:wusun,unlinked,[],[],[],[],[]
+pol:nabataeans,unlinked,[],[],[],[],[]
+pol:indo_scythians,unlinked,[],[],[],[],[]
+pol:indo_greeks,linked,"[""gr-784"",""wh-390""]","[""wh-390"",""gr-784""]","[""gr-784"",""wh-390""]","[""Indo-Greek_Kingdom""]","[""Indo-Greek kingdom""]"
+pol:himyar,unlinked,[],[],[],[],[]
+pol:byeonhan_confederacy,unlinked,[],[],[],[],[]
+pol:dongye,unlinked,[],[],[],[],[]
+pol:jinhan_confederacy,unlinked,[],[],[],[],[]
+pol:mahan,unlinked,[],[],[],[],[]
+pol:adiabene,unlinked,[],[],[],[],[]
+pol:caucasian_albania,unlinked,[],[],[],[],[]
+pol:caucasian_iberia,unlinked,[],[],[],[],[]
+pol:gordyene,unlinked,[],[],[],[],[]
+pol:lazica,unlinked,[],[],[],[],[]
+pol:osroene,unlinked,[],[],[],[],[]
+pol:aksum,linked,"[""wh-418""]","[""wh-418""]","[""wh-418""]","[""Kingdom_of_Aksum""]","[""Kingdom of Aksum""]"
+pol:teotihuacan,unlinked,[],[],[],[],[]
+pol:dong_okjeo,unlinked,[],[],[],[],[]
+pol:goguryeo_kingdom,unlinked,[],[],[],[],[]
+pol:xin,linked,"[""cnh-245""]","[""cnh-245""]","[""cnh-245""]","[""Xin_dynasty""]","[""Xin dynasty""]"
+pol:goths,unlinked,[],[],[],[],[]
+pol:kushan,linked,"[""wh-391""]","[""wh-391""]","[""wh-391""]","[""Kushan_Empire""]","[""Kushan Empire""]"
+pol:western_satraps,unlinked,[],[],[],[],[]
+pol:funan,unlinked,[],[],[],[],[]
+pol:southern_xiongnu,unlinked,[],[],[],[],[]
+pol:xianbei,unlinked,[],[],[],[],[]
+pol:pyu_city_states,unlinked,[],[],[],[],[]
+pol:western_regions,unlinked,[],[],[],[],[]
+pol:burgundians,unlinked,[],[],[],[],[]
+pol:norse,unlinked,[],[],[],[],[]
+pol:champa,linked,"[""cnh-506"",""cnh-762"",""cnh-798"",""hs-402"",""wh-559""]","[""wh-559"",""cnh-506"",""cnh-762"",""cnh-798"",""hs-402""]","[""cnh-506"",""cnh-762"",""cnh-798"",""hs-402"",""wh-559""]",[],"[""Champa""]"
+pol:eastern_wu,linked,"[""cnh-284"",""cnh-295""]","[""cnh-284"",""cnh-295""]","[""cnh-284"",""cnh-295""]","[""Eastern_Wu""]","[""Eastern Wu""]"
+pol:sasanian,linked,"[""rm-553"",""wh-463""]","[""wh-463"",""rm-553""]","[""rm-553"",""wh-463""]","[""Sasanian_Empire""]","[""Sasanian Empire""]"
+pol:cao_wei,linked,"[""cnh-277""]","[""cnh-277""]","[""cnh-277""]","[""Cao_Wei""]","[""Cao Wei""]"
+pol:shu_han,linked,"[""cnh-279""]","[""cnh-279""]","[""cnh-279""]","[""Shu_Han""]","[""Shu Han""]"
+pol:gallic_empire,linked,"[""rm-559""]","[""rm-559""]","[""rm-559""]","[""Gallic_Empire""]","[""Gallic Empire""]"
+pol:palmyra,linked,"[""rm-561""]","[""rm-561""]","[""rm-561""]","[""Palmyrene_Empire""]","[""Palmyrene Empire""]"
+pol:tamna,linked,"[""ko-226""]","[""ko-226""]","[""ko-226""]","[""Tamna""]","[""Tamna""]"
+pol:western_jin,linked,"[""cnh-293"",""cnh-295"",""cnh-313""]","[""cnh-293"",""cnh-295"",""cnh-313""]","[""cnh-293"",""cnh-295"",""cnh-313""]","[""Jin_dynasty_(266–420)""]","[""Western Jin""]"
+pol:lakhmids,unlinked,[],[],[],[],[]
+pol:late_pallava,linked,"[""in-257""]","[""in-257""]","[""in-257""]","[""Pallava_dynasty""]","[""Pallava dynasty""]"
+pol:saxons,unlinked,[],[],[],[],[]
+pol:tuyuhun,unlinked,[],[],[],[],[]
+pol:han_zhao,linked,"[""cnh-305""]","[""cnh-305""]","[""cnh-305""]","[""Han-Zhao""]","[""Han-Zhao""]"
+pol:gupta,linked,"[""wh-393""]","[""wh-393""]","[""wh-393""]","[""Gupta_Empire""]","[""Gupta Empire""]"
+pol:former_yan,linked,"[""cnh-307""]","[""cnh-307""]","[""cnh-307""]","[""Former_Yan""]","[""Former Yan""]"
+pol:alodia,linked,"[""eg-476""]","[""eg-476""]","[""eg-476""]",[],"[""Alodia""]"
+pol:baekje,linked,"[""jp-054""]","[""jp-054""]","[""jp-054""]","[""Baekje""]","[""Baekje""]"
+pol:makuria,linked,"[""wh-585""]","[""wh-585""]","[""wh-585""]","[""Makuria""]","[""Makuria""]"
+pol:nobatia,unlinked,[],[],[],[],[]
+pol:former_qin,linked,"[""cnh-308""]","[""cnh-308""]","[""cnh-308""]","[""Former_Qin""]","[""Former Qin""]"
+pol:kalabhra,unlinked,[],[],[],[],[]
+pol:kamarupa,unlinked,[],[],[],[],[]
+pol:tarumanagara,unlinked,[],[],[],[],[]
+pol:silla_kingdom,linked,"[""ko-161""]","[""ko-161""]","[""ko-161""]","[""Silla""]","[""Silla""]"
+pol:northern_wei,linked,"[""cnh-330""]","[""cnh-330""]","[""cnh-330""]","[""Northern_Wei""]","[""Northern Wei""]"
+pol:byzantium,linked,"[""wh-436"",""wh-463""]","[""wh-436"",""wh-463"",""rm-637""]","[""rm-637"",""wh-436"",""wh-463""]","[""Byzantine_Empire""]","[""Eastern Roman Empire""]"
+pol:burgundian_kingdom,unlinked,[],[],[],[],[]
+pol:liu_song,linked,"[""cnh-324""]","[""cnh-324""]","[""cnh-324""]","[""Liu_Song_dynasty""]","[""Liu Song""]"
+pol:visigoths,linked,"[""rm-626""]","[""rm-626""]","[""rm-626""]","[""Visigothic_Kingdom""]","[""Visigothic Kingdom""]"
+pol:brythons,unlinked,[],[],[],[],[]
+pol:franks,unlinked,[],[],[],[],[]
+pol:maitraka,unlinked,[],[],[],[],[]
+pol:lombards,unlinked,[],[],[],[],[]
+pol:southern_qi,linked,"[""cnh-325""]","[""cnh-325""]","[""cnh-325""]","[""Southern_Qi""]","[""Southern Qi""]"
+pol:kent,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Kent""]"
+pol:sussex,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Sussex""]"
+pol:scandinavian_kingdoms,unlinked,[],[],[],[],[]
+pol:ghassanids,unlinked,[],[],[],[],[]
+pol:liang,linked,"[""cnh-326""]","[""cnh-326""]","[""cnh-326""]","[""Liang_dynasty""]","[""Liang dynasty""]"
+pol:wihtgar,unlinked,[],[],[],[],[]
+pol:deira,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Deira""]"
+pol:east_anglia,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of East Anglia""]"
+pol:eastern_wei,linked,"[""cnh-338""]","[""cnh-338""]","[""cnh-338""]","[""Eastern_Wei""]","[""Eastern Wei""]"
+pol:essex,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Essex""]"
+pol:lindsey,unlinked,[],[],[],[],[]
+pol:mercia,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Mercia""]"
+pol:wessex,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Wessex""]"
+pol:asuka,linked,"[""jp-061""]","[""jp-061""]","[""jp-061""]",[],"[""Asuka Japan""]"
+pol:bavarians,unlinked,[],[],[],[],[]
+pol:brycheiniog,unlinked,[],[],[],[],[]
+pol:dal_riata,unlinked,[],[],[],[],[]
+pol:gwent,unlinked,[],[],[],[],[]
+pol:gwynedd,unlinked,[],[],[],[],[]
+pol:morgannwg,unlinked,[],[],[],[],[]
+pol:powys,unlinked,[],[],[],[],[]
+pol:early_ly,unlinked,[],[],[],[],[]
+pol:bernicia,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Kingdom of Bernicia""]"
+pol:chalukya,linked,"[""in-233""]","[""in-233""]","[""in-233""]","[""Chalukya_dynasty""]","[""Chalukya dynasty""]"
+pol:chenla,unlinked,[],[],[],[],[]
+pol:classic_veracruz,unlinked,[],[],[],[],[]
+pol:maukhari,linked,"[""in-200""]","[""in-200""]","[""in-200""]","[""Maukharis_of_Kannauj""]","[""Maukhari dynasty""]"
+pol:yenisei_kyrgyz,unlinked,[],[],[],[],[]
+pol:chen,linked,"[""cnh-329""]","[""cnh-329""]","[""cnh-329""]","[""Chen_dynasty""]","[""Chen dynasty""]"
+pol:northern_zhou,linked,"[""cnh-339""]","[""cnh-339""]","[""cnh-339""]","[""Northern_Zhou""]","[""Northern Zhou""]"
+pol:turk_shahis,unlinked,[],[],[],[],[]
+pol:thuringia,unlinked,[],[],[],[],[]
+pol:hwicce,linked,"[""wh-490""]","[""wh-490""]","[""wh-490""]",[],"[""Hwicce""]"
+pol:breton_kingdoms,unlinked,[],[],[],[],[]
+pol:eastern_gokturks,linked,"[""wh-591""]","[""wh-591""]","[""wh-591""]",[],"[""Eastern Göktürks""]"
+pol:sui,linked,"[""wh-521""]","[""wh-521""]","[""wh-521""]","[""Sui_dynasty""]","[""Sui dynasty""]"
+pol:western_gokturks,linked,"[""wh-591""]","[""wh-591""]","[""wh-591""]",[],"[""Western Göktürks""]"
+pol:dunoting,unlinked,[],[],[],[],[]
+pol:pandya,linked,"[""in-265"",""in-266"",""in-293"",""in-294"",""in-300"",""in-317""]","[""in-265"",""in-266"",""in-293"",""in-294"",""in-300"",""in-317""]","[""in-265"",""in-266"",""in-293"",""in-294"",""in-300"",""in-317""]","[""Pandya_dynasty""]","[""Pandya dynasty""]"
+pol:rheged,unlinked,[],[],[],[],[]
+pol:gauda,unlinked,[],[],[],[],[]
+pol:magna_frisia,unlinked,[],[],[],[],[]
+pol:dumnonia,unlinked,[],[],[],[],[]
+pol:tang,linked,"[""wh-523""]","[""wh-523"",""hs-302""]","[""hs-302"",""wh-523""]","[""Tang_dynasty""]","[""Tang dynasty""]"
+pol:rashidun,linked,"[""wh-462"",""wh-463""]","[""wh-462"",""wh-463""]","[""wh-462"",""wh-463""]","[""Rashidun_Caliphate""]","[""Rashidun Caliphate""]"
+pol:umayyad,linked,"[""wh-465""]","[""wh-465"",""hs-301""]","[""hs-301"",""wh-465""]","[""Umayyad_Caliphate""]","[""Umayyad Caliphate""]"
+pol:srivijaya,linked,"[""wh-554""]","[""wh-554""]","[""wh-554""]","[""Srivijaya""]","[""Srivijaya""]"
+pol:volga_bulgaria,linked,"[""ru-015""]","[""ru-015""]","[""ru-015""]","[""Volga_Bulgaria""]","[""Volga Bulgaria""]"
+pol:bulgaria_first,linked,"[""wh-449""]","[""wh-449""]","[""wh-449""]","[""First_Bulgarian_Empire""]","[""First Bulgarian Empire""]"
+pol:venice,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Venice""]"
+pol:abbasid,linked,"[""wh-469""]","[""wh-469""]","[""wh-469""]","[""Abbasid_Caliphate""]","[""Abbasid Caliphate""]"
+pol:papal_states,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Papal States""]"
+pol:ghana_empire,linked,"[""wh-566""]","[""wh-566""]","[""wh-566""]","[""Ghana_Empire""]","[""Ghana Empire""]"
+pol:khmer,linked,"[""wh-556""]","[""wh-556""]","[""wh-556""]","[""Khmer_Empire""]","[""Khmer Empire""]"
+pol:chola,linked,"[""wh-547""]","[""wh-547""]","[""wh-547""]","[""Chola_dynasty""]","[""Chola dynasty""]"
+pol:pagan,linked,"[""wh-558""]","[""wh-558""]","[""wh-558""]",[],"[""Pagan Kingdom""]"
+pol:rus,linked,"[""ru-036"",""wh-448""]","[""wh-448"",""ru-036""]","[""ru-036"",""wh-448""]","[""Kievan_Rus'"",""Russian_Empire""]","[""Kievan Rus'""]"
+pol:fatimid,linked,"[""wh-478""]","[""wh-478""]","[""wh-478""]","[""Fatimid_Caliphate""]","[""Fatimid Caliphate""]"
+pol:goryeo,linked,"[""wh-540""]","[""wh-540"",""ko-291""]","[""ko-291"",""wh-540""]","[""Goryeo""]","[""Goryeo""]"
+pol:normandy,linked,"[""wh-504""]","[""wh-504""]","[""wh-504""]",[],"[""Normandy""]"
+pol:england,linked,"[""fd-021"",""fl-021"",""wh-504"",""wh-518""]","[""wh-504"",""wh-518"",""fl-021"",""fd-021""]","[""fd-021"",""fl-021"",""wh-504"",""wh-518""]",[],"[""England""]"
+pol:dai_viet,linked,"[""cnh-798"",""wh-559""]","[""wh-559"",""cnh-798""]","[""cnh-798"",""wh-559""]",[],"[""Dai Viet""]"
+pol:zagwe,linked,"[""wh-581""]","[""wh-581""]","[""wh-581""]","[""Zagwe_dynasty""]","[""Zagwe dynasty""]"
+pol:song,linked,"[""wh-528""]","[""wh-528""]","[""wh-528""]","[""Song_dynasty"",""Songhai_Empire""]","[""Southern Song""]"
+pol:france,linked,"[""wh-518""]","[""wh-518""]","[""wh-518""]",[],"[""France""]"
+pol:genoa,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Genoa""]"
+pol:georgia,linked,"[""ru-371"",""ru-810"",""wh-454""]","[""wh-454"",""ru-371"",""ru-810""]","[""ru-371"",""ru-810"",""wh-454""]","[""Kingdom_of_Georgia""]","[""Kingdom of Georgia""]"
+pol:pisa,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Pisa""]"
+pol:seljuk,linked,"[""wh-483""]","[""wh-483""]","[""wh-483""]","[""Seljuk_Empire""]","[""Seljuk Empire""]"
+pol:polotsk,linked,"[""ru-084""]","[""ru-084""]","[""ru-084""]","[""Principality_of_Polotsk""]","[""Principality of Polotsk""]"
+pol:vladimir_suzdal,linked,"[""ru-079""]","[""ru-079""]","[""ru-079""]","[""Vladimir-Suzdal""]","[""Principality of Rostov-Suzdal""]"
+pol:chernigov,linked,"[""ru-085""]","[""ru-085""]","[""ru-085""]","[""Principality_of_Chernigov""]","[""Principality of Chernigov""]"
+pol:kanem_bornu,linked,"[""wh-573""]","[""wh-573""]","[""wh-573""]","[""Kanem–Bornu_Empire""]","[""Bornu Empire""]"
+pol:novgorod,linked,"[""ru-076""]","[""ru-076""]","[""ru-076""]","[""Novgorod_Republic""]","[""Novgorod Republic""]"
+pol:kamakura,linked,"[""wh-545""]","[""wh-545"",""jp-201""]","[""jp-201"",""wh-545""]","[""Kamakura_shogunate""]","[""Kamakura shogunate""]"
+pol:banate_of_bosnia,unlinked,[],[],[],[],[]
+pol:chandela_kingdom,linked,"[""in-210"",""in-211"",""in-212"",""in-302""]","[""in-210"",""in-211"",""in-212"",""in-302""]","[""in-210"",""in-211"",""in-212"",""in-302""]",[],"[""Chandela Kingdom""]"
+pol:chaulukya_dynasty,linked,"[""gin-009"",""in-209"",""in-214"",""in-215""]","[""gin-009"",""in-209"",""in-214"",""in-215""]","[""gin-009"",""in-209"",""in-214"",""in-215""]","[""Chaulukya_dynasty""]","[""Chaulukya Dynasty""]"
+pol:county_of_blois,unlinked,[],[],[],[],[]
+pol:county_of_boulogne,unlinked,[],[],[],[],[]
+pol:county_of_champagne,unlinked,[],[],[],[],[]
+pol:county_of_nevers,unlinked,[],[],[],[],[]
+pol:county_of_toulouse,unlinked,[],[],[],[],[]
+pol:county_of_urgell,unlinked,[],[],[],[],[]
+pol:crown_of_aragon,linked,"[""wh-520""]","[""wh-520""]","[""wh-520""]",[],"[""Crown of Aragon""]"
+pol:eastern_ganga_dynasty,linked,"[""in-219"",""in-220""]","[""in-219"",""in-220""]","[""in-219"",""in-220""]","[""Eastern_Ganga_dynasty""]","[""Eastern Ganga dynasty""]"
+pol:hariphunchai,unlinked,[],[],[],[],[]
+pol:holy_roman_empire,linked,"[""wh-497""]","[""wh-497""]","[""wh-497""]",[],"[""Holy Roman Empire""]"
+pol:hoysala_empire,linked,"[""in-247"",""in-248"",""in-249""]","[""in-247"",""in-248"",""in-249""]","[""in-247"",""in-248"",""in-249""]","[""Hoysala_Empire""]","[""Hoysala Empire""]"
+pol:icelandic_commonwealth,unlinked,[],[],[],[],[]
+pol:judicate_of_arborea,unlinked,[],[],[],[],[]
+pol:judicate_of_gallura,unlinked,[],[],[],[],[]
+pol:judicate_of_logudoro,unlinked,[],[],[],[],[]
+pol:jurchen_jin,linked,"[""cnh-414"",""cnh-415"",""cnh-419"",""cnh-420"",""cnh-421"",""cnh-425"",""cnh-427"",""cnh-434"",""cnh-435"",""cnh-436"",""cnh-440"",""cnh-442"",""cnh-443"",""cnh-445"",""cnh-446"",""cnh-447"",""cnh-448"",""cnh-450"",""cnh-451"",""cnh-452"",""cnh-453"",""cnh-454"",""cnh-456"",""cnh-461"",""cnh-462"",""cnh-465"",""cnh-472"",""cnh-473"",""cnh-474"",""cnh-475"",""cnh-476"",""cnh-477"",""cnh-478"",""cnh-479"",""cnh-480"",""cnh-481"",""cnh-482"",""cnh-484"",""cnh-487"",""cnh-488"",""cnh-492"",""cnh-499"",""cnh-511"",""cnh-881"",""ko-047"",""wh-528"",""wh-593"",""wh-594"",""wh-595""]","[""wh-528"",""wh-593"",""wh-594"",""wh-595"",""cnh-414"",""cnh-415"",""cnh-419"",""cnh-420"",""cnh-421"",""cnh-425"",""cnh-427"",""cnh-434"",""cnh-435"",""cnh-436"",""cnh-440"",""cnh-442"",""cnh-443"",""cnh-445"",""cnh-446"",""cnh-447"",""cnh-448"",""cnh-450"",""cnh-451"",""cnh-452"",""cnh-453"",""cnh-454"",""cnh-456"",""cnh-461"",""cnh-462"",""cnh-465"",""cnh-472"",""cnh-473"",""cnh-474"",""cnh-475"",""cnh-476"",""cnh-477"",""cnh-478"",""cnh-479"",""cnh-480"",""cnh-481"",""cnh-482"",""cnh-484"",""cnh-487"",""cnh-488"",""cnh-492"",""cnh-499"",""cnh-511"",""cnh-881"",""ko-047""]","[""cnh-414"",""cnh-415"",""cnh-419"",""cnh-420"",""cnh-421"",""cnh-425"",""cnh-427"",""cnh-434"",""cnh-435"",""cnh-436"",""cnh-440"",""cnh-442"",""cnh-443"",""cnh-445"",""cnh-446"",""cnh-447"",""cnh-448"",""cnh-450"",""cnh-451"",""cnh-452"",""cnh-453"",""cnh-454"",""cnh-456"",""cnh-461"",""cnh-462"",""cnh-465"",""cnh-472"",""cnh-473"",""cnh-474"",""cnh-475"",""cnh-476"",""cnh-477"",""cnh-478"",""cnh-479"",""cnh-480"",""cnh-481"",""cnh-482"",""cnh-484"",""cnh-487"",""cnh-488"",""cnh-492"",""cnh-499"",""cnh-511"",""cnh-881"",""ko-047"",""wh-528"",""wh-593"",""wh-594"",""wh-595""]","[""Jin_dynasty_(1115–1234)""]","[""Jurchen Jin""]"
+pol:kakatiya_dynasty,linked,"[""in-244"",""in-245"",""in-246"",""in-253""]","[""in-244"",""in-245"",""in-246"",""in-253""]","[""in-244"",""in-245"",""in-246"",""in-253""]","[""Kakatiya_dynasty""]","[""Kakatiya dynasty""]"
+pol:kediri_kingdom,unlinked,[],[],[],[],[]
+pol:kingdom_of_dali,linked,"[""gc-836""]","[""gc-836""]","[""gc-836""]",[],"[""Kingdom of Dali""]"
+pol:kingdom_of_leon,unlinked,[],[],[],[],[]
+pol:kingdom_of_norway,unlinked,[],[],[],[],[]
+pol:kingdom_of_sicily,unlinked,[],[],[],[],[]
+pol:paramara_dynasty,linked,"[""in-211"",""in-213"",""in-214"",""in-242""]","[""in-211"",""in-213"",""in-214"",""in-242""]","[""in-211"",""in-213"",""in-214"",""in-242""]","[""Paramara_dynasty""]","[""Paramara Dynasty""]"
+pol:portugal_1800,linked,"[""wh-675"",""wh-726""]","[""wh-675"",""wh-726""]","[""wh-675"",""wh-726""]",[],"[""Kingdom of Portugal""]"
+pol:seuna_dynasty,linked,"[""in-243""]","[""in-243""]","[""in-243""]","[""Seuna_(Yadava)_dynasty""]","[""Seuna dynasty""]"
+pol:shirvan,unlinked,[],[],[],[],[]
+pol:sunda_kingdom,unlinked,[],[],[],[],[]
+pol:takrur,linked,"[""wh-566""]","[""wh-566""]","[""wh-566""]",[],"[""Takrur""]"
+pol:western_liao,linked,"[""cnh-411"",""cnh-412""]","[""cnh-411"",""cnh-412""]","[""cnh-411"",""cnh-412""]",[],"[""Western Liao""]"
+pol:western_xia,linked,"[""cnh-417"",""cnh-424"",""cnh-426"",""cnh-429"",""cnh-431"",""cnh-440"",""cnh-465"",""cnh-466"",""cnh-467"",""cnh-468"",""cnh-469"",""cnh-470"",""cnh-471"",""cnh-472"",""cnh-493"",""ru-092"",""wh-528"",""wh-593"",""wh-595""]","[""wh-528"",""wh-593"",""wh-595"",""ru-092"",""cnh-417"",""cnh-424"",""cnh-426"",""cnh-429"",""cnh-431"",""cnh-440"",""cnh-465"",""cnh-466"",""cnh-467"",""cnh-468"",""cnh-469"",""cnh-470"",""cnh-471"",""cnh-472"",""cnh-493""]","[""cnh-417"",""cnh-424"",""cnh-426"",""cnh-429"",""cnh-431"",""cnh-440"",""cnh-465"",""cnh-466"",""cnh-467"",""cnh-468"",""cnh-469"",""cnh-470"",""cnh-471"",""cnh-472"",""cnh-493"",""ru-092"",""wh-528"",""wh-593"",""wh-595""]","[""Western_Xia""]","[""Western Xia""]"
+pol:almohad_caliphate,linked,"[""wh-468"",""wh-520"",""wh-567""]","[""wh-468"",""wh-520"",""wh-567""]","[""wh-468"",""wh-520"",""wh-567""]",[],"[""Almohad Caliphate""]"
+pol:angevin_lands,unlinked,[],[],[],[],[]
+pol:armenian_kingdom_of_cilicia,unlinked,[],[],[],[],[]
+pol:ayyubid_realms,linked,"[""wh-484"",""wh-485""]","[""wh-484"",""wh-485""]","[""wh-484"",""wh-485""]",[],"[""Ayyubid realms""]"
+pol:banu_ghaniya_in_the_balearics,unlinked,[],[],[],[],[]
+pol:county_of_flanders,unlinked,[],[],[],[],[]
+pol:county_of_tripoli,linked,"[""wh-507""]","[""wh-507""]","[""wh-507""]",[],"[""County of Tripoli""]"
+pol:ghurid_realms,linked,"[""in-214"",""in-228"",""in-229""]","[""in-228"",""in-229"",""in-214""]","[""in-214"",""in-228"",""in-229""]",[],"[""Ghurid realms""]"
+pol:grand_principality_of_serbia,unlinked,[],[],[],[],[]
+pol:khwarazmian_empire,linked,"[""ru-092"",""wh-593"",""wh-595""]","[""wh-593"",""wh-595"",""ru-092""]","[""ru-092"",""wh-593"",""wh-595""]",[],"[""Khwarazmian Empire""]"
+pol:kingdom_of_castile,linked,"[""wh-468"",""wh-520""]","[""wh-468"",""wh-520""]","[""wh-468"",""wh-520""]",[],"[""Kingdom of Castile""]"
+pol:kingdom_of_cyprus,unlinked,[],[],[],[],[]
+pol:kingdom_of_hungary,unlinked,[],[],[],[],[]
+pol:kingdom_of_jerusalem,linked,"[""wh-484"",""wh-507""]","[""wh-484"",""wh-507""]","[""wh-484"",""wh-507""]",[],"[""Kingdom of Jerusalem""]"
+pol:kingdom_of_navarre,unlinked,[],[],[],[],[]
+pol:kingdom_of_polonnaruwa,unlinked,[],[],[],[],[]
+pol:kingdom_of_the_isles,unlinked,[],[],[],[],[]
+pol:lordship_of_ireland,unlinked,[],[],[],[],[]
+pol:principality_of_antioch,linked,"[""wh-507"",""wh-597""]","[""wh-507"",""wh-597""]","[""wh-507"",""wh-597""]",[],"[""Principality of Antioch""]"
+pol:scotland,linked,"[""fd-021"",""fl-021"",""gw-021""]","[""gw-021"",""fl-021"",""fd-021""]","[""fd-021"",""fl-021"",""gw-021""]",[],"[""Kingdom of Scotland""]"
+pol:second_bulgarian_empire,unlinked,[],[],[],[],[]
+pol:sena_dynasty,linked,"[""in-204"",""in-205"",""in-206"",""in-218"",""in-339"",""in-811""]","[""in-204"",""in-205"",""in-206"",""in-218"",""in-339"",""in-811""]","[""in-204"",""in-205"",""in-206"",""in-218"",""in-339"",""in-811""]","[""Sena_dynasty""]","[""Sena Dynasty""]"
+pol:sultanate_of_rum,linked,"[""wh-483""]","[""wh-483""]","[""wh-483""]",[],"[""Sultanate of Rum""]"
+pol:galicia_volhynia,linked,"[""ru-083""]","[""ru-083""]","[""ru-083""]","[""Kingdom_of_Galicia–Volhynia""]","[""Principality of Galicia-Volhynia""]"
+pol:mongol,linked,"[""ru-091"",""wh-594""]","[""wh-594"",""wh-595"",""ru-091"",""ru-092"",""hs-401""]","[""hs-401"",""ru-091"",""ru-092"",""wh-594"",""wh-595""]","[""Mongol_Empire""]","[""Mongol Empire""]"
+pol:delhi_sultanate,linked,"[""in-333"",""in-334"",""wh-548""]","[""wh-548"",""in-333"",""in-334""]","[""in-333"",""in-334"",""wh-548""]","[""Delhi_Sultanate""]","[""Delhi Sultanate""]"
+pol:mali,linked,"[""wh-568""]","[""wh-568""]","[""wh-568""]","[""Mali_Empire""]","[""Mali Empire""]"
+pol:mamluk_egypt,linked,"[""wh-485""]","[""wh-485""]","[""wh-485""]","[""Mamluk_Sultanate""]","[""Mamluk Sultanate""]"
+pol:florence,linked,"[""wh-622"",""wh-624""]","[""wh-622"",""wh-624""]","[""wh-622"",""wh-624""]",[],"[""Florence""]"
+pol:savoy,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Savoy""]"
+pol:golden_horde,linked,"[""wh-598""]","[""wh-598""]","[""wh-598""]","[""Golden_Horde""]","[""Golden Horde""]"
+pol:majapahit,linked,"[""wh-555""]","[""wh-555""]","[""wh-555""]","[""Majapahit""]","[""Majapahit""]"
+pol:yuan,linked,"[""wh-535""]","[""wh-535"",""hs-402""]","[""hs-402"",""wh-535""]","[""Yuan_dynasty""]","[""Yuan dynasty""]"
+pol:chagatai_khanate,linked,"[""wh-594""]","[""wh-594""]","[""wh-594""]",[],"[""Chagatai Khanate""]"
+pol:chimu,unlinked,[],[],[],[],[]
+pol:crown_of_castile,linked,"[""wh-520""]","[""wh-520""]","[""wh-520""]",[],"[""Crown of Castile""]"
+pol:emirate_of_granada,linked,"[""wh-520""]","[""wh-520""]","[""wh-520""]",[],"[""Emirate of Granada""]"
+pol:empire_of_trebizond,linked,"[""wh-688""]","[""wh-688""]","[""wh-688""]",[],"[""Empire of Trebizond""]"
+pol:grand_duchy_of_lithuania,linked,"[""ru-113"",""ru-114"",""ru-115"",""ru-146""]","[""ru-113"",""ru-114"",""ru-115"",""ru-146""]","[""ru-113"",""ru-114"",""ru-115"",""ru-146""]","[""Grand_Duchy_of_Lithuania""]","[""Grand Duchy of Lithuania""]"
+pol:hafsid_ifriqiya,unlinked,[],[],[],[],[]
+pol:hanthawaddy_kingdom,unlinked,[],[],[],[],[]
+pol:ifat_sultanate,unlinked,[],[],[],[],[]
+pol:ilkhanate,linked,"[""hs-401"",""ru-116"",""wh-594""]","[""wh-594"",""ru-116"",""hs-401""]","[""hs-401"",""ru-116"",""wh-594""]",[],"[""Ilkhanate""]"
+pol:kingdom_of_bohemia,linked,"[""wh-497""]","[""wh-497""]","[""wh-497""]",[],"[""Kingdom of Bohemia""]"
+pol:kingdom_of_majorca,unlinked,[],[],[],[],[]
+pol:kingdom_of_naples,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Kingdom of Naples (1300)""]"
+pol:kingdom_of_tlemcen,unlinked,[],[],[],[],[]
+pol:lan_na,unlinked,[],[],[],[],[]
+pol:myinsaing_kingdom,unlinked,[],[],[],[],[]
+pol:principality_of_tver,linked,"[""ru-134"",""ru-135"",""ru-138"",""ru-165""]","[""ru-134"",""ru-135"",""ru-138"",""ru-165""]","[""ru-134"",""ru-135"",""ru-138"",""ru-165""]","[""Principality_of_Tver""]","[""Principality of Tver""]"
+pol:sukhothai_kingdom,unlinked,[],[],[],[],[]
+pol:ottoman,linked,"[""wh-687""]","[""wh-687"",""hs-502""]","[""hs-502"",""wh-687""]","[""Ottoman_Empire""]","[""Ottoman Empire""]"
+pol:vijayanagara,linked,"[""wh-549""]","[""wh-549""]","[""wh-549""]","[""Vijayanagara_Empire""]","[""Vijayanagara Empire""]"
+pol:ming,linked,"[""cnh-509"",""cnh-798"",""wh-711""]","[""wh-711"",""cnh-509"",""cnh-798""]","[""cnh-509"",""cnh-798"",""wh-711""]","[""Ming_dynasty""]","[""Ming dynasty""]"
+pol:ashikaga_shogunate,linked,"[""jp-260"",""jp-267"",""jp-268"",""wh-538""]","[""wh-538"",""jp-260"",""jp-267"",""jp-268""]","[""jp-260"",""jp-267"",""jp-268"",""wh-538""]","[""Muromachi_period""]","[""Ashikaga shogunate""]"
+pol:ava_kingdom,unlinked,[],[],[],[],[]
+pol:ayutthaya,linked,"[""wh-556""]","[""wh-556""]","[""wh-556""]",[],"[""Ayutthaya Kingdom""]"
+pol:bahmani_sultanate,linked,"[""in-319"",""in-351"",""in-358"",""in-366"",""in-367"",""in-374""]","[""in-319"",""in-351"",""in-358"",""in-366"",""in-367"",""in-374""]","[""in-319"",""in-351"",""in-358"",""in-366"",""in-367"",""in-374""]","[""Bahmani_Kingdom""]","[""Bahmani Sultanate""]"
+pol:bengal_sultanate,linked,"[""wh-552""]","[""wh-552""]","[""wh-552""]",[],"[""Bengal Sultanate""]"
+pol:brandenburg_electorate,linked,"[""wh-497"",""wh-647""]","[""wh-497"",""wh-647""]","[""wh-497"",""wh-647""]",[],"[""Electoral Brandenburg and dependencies""]"
+pol:chuzan,linked,"[""jp-914"",""jp-916"",""jp-917"",""jp-920""]","[""jp-914"",""jp-916"",""jp-917"",""jp-920""]","[""jp-914"",""jp-916"",""jp-917"",""jp-920""]",[],"[""Chūzan""]"
+pol:comtat_venaissin,unlinked,[],[],[],[],[]
+pol:duchy_of_brittany,unlinked,[],[],[],[],[]
+pol:electorate_of_saxony,linked,"[""wh-497""]","[""wh-497""]","[""wh-497""]",[],"[""Electorate of Saxony (1399)""]"
+pol:english_pale,unlinked,[],[],[],[],[]
+pol:ethiopian_empire,unlinked,[],[],[],[],[]
+pol:grand_principality_of_moscow,linked,"[""ru-126"",""ru-146""]","[""ru-126"",""ru-146""]","[""ru-126"",""ru-146""]","[""Grand_Principality_of_Moscow""]","[""Grand Principality of Moscow""]"
+pol:hokuzan,linked,"[""jp-915"",""jp-917""]","[""jp-915"",""jp-917""]","[""jp-915"",""jp-917""]",[],"[""Hokuzan""]"
+pol:hre_minor_states,linked,"[""wh-497"",""wh-647""]","[""wh-497"",""wh-647""]","[""wh-497"",""wh-647""]",[],"[""Holy Roman Empire Minor States""]"
+pol:jaffna_kingdom,unlinked,[],[],[],[],[]
+pol:jaunpur_sultanate,linked,"[""in-338""]","[""in-338""]","[""in-338""]","[""Jaunpur_Sultanate""]","[""Jaunpur Sultanate""]"
+pol:joseon,linked,"[""cnh-797"",""jp-438"",""jp-439"",""ko-010"",""ko-011"",""ko-012"",""ko-279"",""ko-401"",""ko-409"",""ko-410"",""ko-411"",""ko-431"",""ko-456"",""ko-458"",""ko-462"",""ko-464"",""ko-495""]","[""ko-010"",""ko-011"",""ko-012"",""cnh-797"",""ko-279"",""jp-438"",""jp-439"",""ko-456"",""ko-458"",""ko-401"",""ko-409"",""ko-410"",""ko-462"",""ko-464"",""ko-411"",""ko-431"",""ko-495""]","[""cnh-797"",""jp-438"",""jp-439"",""ko-010"",""ko-011"",""ko-012"",""ko-279"",""ko-401"",""ko-409"",""ko-410"",""ko-411"",""ko-431"",""ko-456"",""ko-458"",""ko-462"",""ko-464"",""ko-495""]","[""Joseon""]","[""Joseon""]"
+pol:kashmir_sultanate,unlinked,[],[],[],[],[]
+pol:kingdom_of_poland,linked,"[""ru-115""]","[""ru-115""]","[""ru-115""]",[],"[""Kingdom of Poland""]"
+pol:lan_xang,linked,"[""fd-103"",""fl-103""]","[""fl-103"",""fd-103""]","[""fd-103"",""fl-103""]",[],"[""Lan Xang""]"
+pol:margraviate_of_moravia,unlinked,[],[],[],[],[]
+pol:marinid_sultanate,unlinked,[],[],[],[],[]
+pol:moghulistan,linked,"[""ru-122"",""ru-124""]","[""ru-122"",""ru-124""]","[""ru-122"",""ru-124""]",[],"[""Moghulistan""]"
+pol:nanzan,linked,"[""jp-917""]","[""jp-917""]","[""jp-917""]",[],"[""Nanzan""]"
+pol:northern_yuan,linked,"[""cnh-502"",""ko-404""]","[""cnh-502"",""ko-404""]","[""cnh-502"",""ko-404""]","[""Northern_Yuan""]","[""Northern Yuan""]"
+pol:old_swiss_confederacy,unlinked,[],[],[],[],[]
+pol:patriarchate_of_aquileia,unlinked,[],[],[],[],[]
+pol:principality_of_moldavia,linked,"[""fd-145"",""fl-145"",""gw-067"",""ru-352"",""ru-393""]","[""gw-067"",""fl-145"",""fd-145"",""ru-352"",""ru-393""]","[""fd-145"",""fl-145"",""gw-067"",""ru-352"",""ru-393""]",[],"[""Principality of Moldavia""]"
+pol:principality_of_theodoro,unlinked,[],[],[],[],[]
+pol:pskov_republic,linked,"[""ru-110"",""ru-185""]","[""ru-110"",""ru-185""]","[""ru-110"",""ru-185""]","[""Pskov_Republic""]","[""Pskov Republic""]"
+pol:rasulid_yemen,unlinked,[],[],[],[],[]
+pol:republic_of_ragusa,unlinked,[],[],[],[],[]
+pol:samma_sindh,unlinked,[],[],[],[],[]
+pol:sultanate_of_brunei,unlinked,[],[],[],[],[]
+pol:teutonic_state,linked,"[""ru-110"",""ru-115""]","[""ru-110"",""ru-115""]","[""ru-110"",""ru-115""]",[],"[""State of the Teutonic Order""]"
+pol:tocco_possessions,unlinked,[],[],[],[],[]
+pol:milan,linked,"[""wh-622""]","[""wh-622""]","[""wh-622""]",[],"[""Milan""]"
+pol:aztec,linked,"[""wh-605""]","[""wh-605""]","[""wh-605""]","[""Aztec_Empire""]","[""Aztec Empire""]"
+pol:inca,linked,"[""wh-612""]","[""wh-612""]","[""wh-612""]","[""Inca_Empire""]","[""Inca Empire""]"
+pol:kongo,linked,"[""wh-580""]","[""wh-580""]","[""wh-580""]","[""Kingdom_of_Kongo""]","[""Kingdom of Kongo""]"
+pol:crimean_khanate,linked,"[""wh-710""]","[""wh-710""]","[""wh-710""]","[""Crimean_Khanate""]","[""Crimean Khanate""]"
+pol:malacca,linked,"[""wh-565""]","[""wh-565""]","[""wh-565""]","[""Malacca_Sultanate""]","[""Malacca Sultanate""]"
+pol:songhai,linked,"[""wh-572""]","[""wh-572""]","[""wh-572""]","[""Songhai_Empire""]","[""Songhai Empire""]"
+pol:portuguese_empire,linked,"[""wh-675""]","[""wh-675""]","[""wh-675""]","[""Portuguese_Empire""]","[""Portuguese Empire""]"
+pol:safavid,linked,"[""wh-695""]","[""wh-695""]","[""wh-695""]","[""Safavid_Empire""]","[""Safavid Empire""]"
+pol:spanish_empire,linked,"[""wh-674""]","[""wh-674"",""hs-602""]","[""hs-602"",""wh-674""]","[""Spanish_Empire""]","[""Spanish Empire""]"
+pol:sultanate_of_banjar,unlinked,[],[],[],[],[]
+pol:mughal,linked,"[""wh-699""]","[""wh-699""]","[""wh-699""]","[""Mughal_Empire""]","[""Mughal Empire""]"
+pol:kantipur,unlinked,[],[],[],[],[]
+pol:madurai_nayaks,linked,"[""in-266"",""in-345"",""in-349"",""in-361"",""in-362"",""in-363""]","[""in-266"",""in-345"",""in-349"",""in-361"",""in-362"",""in-363""]","[""in-266"",""in-345"",""in-349"",""in-361"",""in-362"",""in-363""]","[""Madurai_Nayak_dynasty""]","[""Madurai Nayaks""]"
+pol:gorkha_kingdom,linked,"[""gw-551""]","[""gw-551""]","[""gw-551""]",[],"[""Gorkha Kingdom""]"
+pol:khanate_of_khiva,linked,"[""ru-457"",""ru-481""]","[""ru-457"",""ru-481""]","[""ru-457"",""ru-481""]",[],"[""Khanate of Khiva""]"
+pol:ireland_1800,linked,"[""fd-021"",""fl-021""]","[""fl-021"",""fd-021""]","[""fd-021"",""fl-021""]",[],"[""Kingdom of Ireland""]"
+pol:ahmadnagar,linked,"[""gin-002"",""gw-930"",""in-359"",""in-366"",""in-369"",""in-370"",""in-371"",""in-377"",""in-378"",""in-417"",""in-454""]","[""gw-930"",""gin-002"",""in-359"",""in-366"",""in-369"",""in-370"",""in-371"",""in-377"",""in-378"",""in-417"",""in-454""]","[""gin-002"",""gw-930"",""in-359"",""in-366"",""in-369"",""in-370"",""in-371"",""in-377"",""in-378"",""in-417"",""in-454""]","[""Ahmadnagar_Sultanate""]","[""Ahmadnagar Sultanate""]"
+pol:bali_kingdom,unlinked,[],[],[],[],[]
+pol:bavaria_1800,linked,"[""wh-647""]","[""wh-647""]","[""wh-647""]",[],"[""Electorate of Bavaria""]"
+pol:bidar,linked,"[""in-359"",""in-366"",""in-369"",""in-370""]","[""in-359"",""in-366"",""in-369"",""in-370""]","[""in-359"",""in-366"",""in-369"",""in-370""]","[""Bidar_Sultanate""]","[""Bidar Sultanate""]"
+pol:bijapur,linked,"[""gw-930"",""in-359"",""in-366"",""in-368"",""in-369"",""in-370"",""in-372"",""in-377"",""in-454"",""in-462"",""wh-704"",""wh-707""]","[""wh-704"",""wh-707"",""gw-930"",""in-359"",""in-366"",""in-368"",""in-369"",""in-370"",""in-372"",""in-377"",""in-454"",""in-462""]","[""gw-930"",""in-359"",""in-366"",""in-368"",""in-369"",""in-370"",""in-372"",""in-377"",""in-454"",""in-462"",""wh-704"",""wh-707""]","[""Bijapur_Sultanate""]","[""Bijapur Sultanate""]"
+pol:blambangan,unlinked,[],[],[],[],[]
+pol:bone_sultanate,unlinked,[],[],[],[],[]
+pol:bukhara_khanate,unlinked,[],[],[],[],[]
+pol:ceylon_interior,linked,"[""fd-061"",""fl-061"",""gw-325"",""gw-561""]","[""gw-561"",""fl-061"",""fd-061"",""gw-325""]","[""fd-061"",""fl-061"",""gw-325"",""gw-561""]",[],"[""Kandy and Jaffna""]"
+pol:cirebon,linked,"[""gw-504""]","[""gw-504""]","[""gw-504""]",[],"[""Sultanate of Cirebon""]"
+pol:denmark_norway,linked,"[""ru-286"",""wh-726""]","[""wh-726"",""ru-286""]","[""ru-286"",""wh-726""]",[],"[""Denmark–Norway""]"
+pol:don_cossacks,linked,"[""gru-006"",""gru-813"",""ru-270"",""ru-272""]","[""gru-006"",""gru-813"",""ru-272"",""ru-270""]","[""gru-006"",""gru-813"",""ru-270"",""ru-272""]",[],"[""Don Cossacks""]"
+pol:ducal_prussia,linked,"[""wh-824""]","[""wh-824""]","[""wh-824""]",[],"[""Duchy of Prussia""]"
+pol:duchy_of_savoy,linked,"[""wh-639""]","[""wh-639""]","[""wh-639""]",[],"[""Duchy of Savoy""]"
+pol:dutch_republic,linked,"[""ru-276"",""ru-296"",""us-121"",""wh-647"",""wh-755"",""wh-788""]","[""wh-647"",""wh-755"",""wh-788"",""us-121"",""ru-276"",""ru-296""]","[""ru-276"",""ru-296"",""us-121"",""wh-647"",""wh-755"",""wh-788""]",[],"[""Dutch Republic""]"
+pol:funj_sultanate,unlinked,[],[],[],[],[]
+pol:golconda,linked,"[""gin-012"",""gw-930"",""in-359"",""in-366"",""in-370"",""in-375"",""in-376"",""in-454"",""wh-704""]","[""wh-704"",""gw-930"",""gin-012"",""in-359"",""in-366"",""in-370"",""in-375"",""in-376"",""in-454""]","[""gin-012"",""gw-930"",""in-359"",""in-366"",""in-370"",""in-375"",""in-376"",""in-454"",""wh-704""]","[""Golconda_Sultanate""]","[""Golconda Sultanate""]"
+pol:gowa,unlinked,[],[],[],[],[]
+pol:habsburg_1800,linked,"[""ru-357"",""ru-377"",""ru-385"",""wh-757"",""wh-762"",""wh-763""]","[""wh-757"",""wh-762"",""wh-763"",""ru-377"",""ru-385"",""ru-357""]","[""ru-357"",""ru-377"",""ru-385"",""wh-757"",""wh-762"",""wh-763""]",[],"[""Habsburg monarchy""]"
+pol:haudenosaunee,linked,"[""geo-511"",""us-036"",""us-037"",""us-038"",""us-051"",""us-052"",""us-053"",""us-054"",""us-064"",""us-065"",""us-069"",""us-070"",""us-071"",""us-114"",""us-116"",""us-117"",""us-118"",""us-182"",""us-196"",""us-198"",""us-200"",""us-269"",""wh-131"",""wh-681"",""wh-753"",""wh-755""]","[""wh-131"",""geo-511"",""us-036"",""us-037"",""us-038"",""us-051"",""us-052"",""us-053"",""us-054"",""us-064"",""us-065"",""us-069"",""us-070"",""us-071"",""wh-681"",""wh-753"",""wh-755"",""us-114"",""us-116"",""us-117"",""us-118"",""us-182"",""us-196"",""us-198"",""us-200"",""us-269""]","[""geo-511"",""us-036"",""us-037"",""us-038"",""us-051"",""us-052"",""us-053"",""us-054"",""us-064"",""us-065"",""us-069"",""us-070"",""us-071"",""us-114"",""us-116"",""us-117"",""us-118"",""us-182"",""us-196"",""us-198"",""us-200"",""us-269"",""wh-131"",""wh-681"",""wh-753"",""wh-755""]",[],"[""Haudenosaunee""]"
+pol:itza,linked,"[""wh-428""]","[""wh-428""]","[""wh-428""]",[],"[""Itza kingdom""]"
+pol:japan_transition,linked,"[""jp-404"",""jp-406"",""wh-723""]","[""wh-723"",""jp-404"",""jp-406""]","[""jp-404"",""jp-406"",""wh-723""]",[],"[""Japan (Tokugawa ascendancy)""]"
+pol:japan_west,unlinked,[],[],[],[],[]
+pol:kazakh_khanate,linked,"[""ru-224"",""wh-600""]","[""wh-600"",""ru-224""]","[""ru-224"",""wh-600""]",[],"[""Kazakh Khanate""]"
+pol:lorraine,unlinked,[],[],[],[],[]
+pol:mac,unlinked,[],[],[],"[""Macedonia_(ancient_kingdom)""]",[]
+pol:mataram_sultanate,unlinked,[],[],[],[],[]
+pol:mrauk_u,unlinked,[],[],[],[],[]
+pol:mysore,linked,"[""gin-508"",""in-493"",""in-494"",""in-520"",""in-523"",""in-524"",""in-527""]","[""gin-508"",""in-493"",""in-494"",""in-520"",""in-523"",""in-524"",""in-527""]","[""gin-508"",""in-493"",""in-494"",""in-520"",""in-523"",""in-524"",""in-527""]",[],"[""Kingdom of Mysore""]"
+pol:nguyen_lords,linked,"[""wh-559""]","[""wh-559""]","[""wh-559""]",[],"[""Nguyễn lords""]"
+pol:patani,linked,"[""wh-864""]","[""wh-864""]","[""wh-864""]",[],"[""Patani Kingdom""]"
+pol:perak_sultanate,unlinked,[],[],[],[],[]
+pol:polish_lithuanian_commonwealth,linked,"[""gw-042"",""ru-161"",""ru-166"",""ru-207"",""ru-208"",""ru-209"",""ru-226"",""ru-234"",""ru-242"",""ru-249"",""ru-254"",""ru-266"",""ru-268"",""ru-269"",""ru-270"",""ru-286"",""ru-360"",""ru-361"",""ru-362"",""ru-363"",""ru-377"",""ru-820"",""wh-710""]","[""gw-042"",""wh-710"",""ru-161"",""ru-166"",""ru-242"",""ru-249"",""ru-226"",""ru-234"",""ru-207"",""ru-208"",""ru-209"",""ru-254"",""ru-266"",""ru-268"",""ru-269"",""ru-270"",""ru-286"",""ru-377"",""ru-360"",""ru-361"",""ru-362"",""ru-363"",""ru-820""]","[""gw-042"",""ru-161"",""ru-166"",""ru-207"",""ru-208"",""ru-209"",""ru-226"",""ru-234"",""ru-242"",""ru-249"",""ru-254"",""ru-266"",""ru-268"",""ru-269"",""ru-270"",""ru-286"",""ru-360"",""ru-361"",""ru-362"",""ru-363"",""ru-377"",""ru-820"",""wh-710""]",[],"[""Polish–Lithuanian Commonwealth""]"
+pol:portuguese_ceylon,linked,"[""gw-325"",""wh-675""]","[""wh-675"",""gw-325""]","[""gw-325"",""wh-675""]",[],"[""Portuguese Ceylon""]"
+pol:portuguese_colonies_1800,linked,"[""in-396"",""in-398"",""wh-675""]","[""wh-675"",""in-396"",""in-398""]","[""in-396"",""in-398"",""wh-675""]",[],"[""Portuguese possessions in Asia""]"
+pol:portuguese_overseas,linked,"[""wh-675""]","[""wh-675""]","[""wh-675""]",[],"[""Portuguese possessions in America and Africa""]"
+pol:post_angkor,unlinked,[],[],[],[],[]
+pol:ryukyu,linked,"[""jp-532""]","[""jp-532""]","[""jp-532""]",[],"[""Ryukyu Kingdom""]"
+pol:saadi,unlinked,[],[],[],[],[]
+pol:saxony_1800,linked,"[""ru-286"",""wh-497"",""wh-636"",""wh-646""]","[""wh-497"",""wh-636"",""wh-646"",""ru-286""]","[""ru-286"",""wh-497"",""wh-636"",""wh-646""]",[],"[""Electorate of Saxony""]"
+pol:southern_netherlands,unlinked,[],[],[],[],[]
+pol:spain_1800,linked,"[""wh-674"",""wh-726"",""wh-757""]","[""wh-674"",""wh-726"",""wh-757""]","[""wh-674"",""wh-726"",""wh-757""]",[],"[""Kingdom of Spain""]"
+pol:spanish_overseas,linked,"[""wh-674""]","[""wh-674""]","[""wh-674""]",[],"[""Spanish colonies""]"
+pol:sultanate_of_aceh,linked,"[""gw-306""]","[""gw-306""]","[""gw-306""]",[],"[""Sultanate of Aceh""]"
+pol:sultanate_of_banten,unlinked,[],[],[],[],[]
+pol:sultanate_of_johor,unlinked,[],[],[],[],[]
+pol:sultanate_of_kedah,unlinked,[],[],[],[],[]
+pol:sultanate_of_maguindanao,unlinked,[],[],[],[],[]
+pol:sultanate_of_sulu,unlinked,[],[],[],[],[]
+pol:sweden_1800,linked,"[""ru-385"",""ru-391"",""ru-392""]","[""ru-385"",""ru-391"",""ru-392""]","[""ru-385"",""ru-391"",""ru-392""]",[],"[""Sweden""]"
+pol:taungoo,unlinked,[],[],[],[],[]
+pol:thanjavur,linked,"[""in-349"",""in-361"",""in-362"",""in-363""]","[""in-349"",""in-361"",""in-362"",""in-363""]","[""in-349"",""in-361"",""in-362"",""in-363""]","[""Thanjavur_Nayak_kingdom""]","[""Thanjavur Nayak kingdom""]"
+pol:transylvania,unlinked,[],[],[],[],[]
+pol:trier,unlinked,[],[],[],[],[]
+pol:trinh_lords,linked,"[""wh-559""]","[""wh-559""]","[""wh-559""]",[],"[""Trịnh lords""]"
+pol:tsardom_russia,linked,"[""ru-246"",""ru-276"",""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-296"",""ru-303"",""ru-306""]","[""ru-246"",""ru-276"",""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-296"",""ru-303"",""ru-306""]","[""ru-246"",""ru-276"",""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-296"",""ru-303"",""ru-306""]",[],"[""Tsardom of Russia""]"
+pol:tumed,linked,"[""cnh-781""]","[""cnh-781""]","[""cnh-781""]",[],"[""Tümed""]"
+pol:wallachia_1800,linked,"[""gw-067"",""ru-352"",""ru-393""]","[""gw-067"",""ru-352"",""ru-393""]","[""gw-067"",""ru-352"",""ru-393""]",[],"[""Principality of Wallachia""]"
+pol:yarkent,unlinked,[],[],[],[],[]
+pol:tokugawa,linked,"[""wh-723""]","[""wh-723""]","[""wh-723""]","[""Tokugawa_shogunate""]","[""Tokugawa shogunate""]"
+pol:kartli,unlinked,[],[],[],[],[]
+pol:principality_of_guria,unlinked,[],[],[],[],[]
+pol:qing,linked,"[""wh-716""]","[""wh-716"",""hs-501""]","[""hs-501"",""wh-716""]","[""Qing_dynasty""]","[""Qing Dynasty""]"
+pol:sultanate_of_sambas,unlinked,[],[],[],[],[]
+pol:sultanate_of_sukadana,unlinked,[],[],[],[],[]
+pol:sultanate_of_bima,unlinked,[],[],[],[],[]
+pol:kalmyk_khanate,linked,"[""ru-818""]","[""ru-818""]","[""ru-818""]",[],"[""Kalmyk Khanate""]"
+pol:sultanate_of_darfur,unlinked,[],[],[],[],[]
+pol:wadai_empire,unlinked,[],[],[],[],[]
+pol:jesuit_reductions,unlinked,[],[],[],[],[]
+pol:monaco_1700,linked,"[""gw-214""]","[""gw-214""]","[""gw-214""]",[],"[""Principality of Monaco""]"
+pol:kutai,unlinked,[],[],[],[],[]
+pol:danish_gold_coast,unlinked,[],[],[],[],[]
+pol:astrakhan_khanate,unlinked,[],[],[],[],[]
+pol:sloboda_ukraine,unlinked,[],[],[],[],[]
+pol:sultanate_of_jambi,unlinked,[],[],[],[],[]
+pol:sultanate_of_palembang,unlinked,[],[],[],[],[]
+pol:french_india,unlinked,[],[],[],[],[]
+pol:maratha,linked,"[""wh-707""]","[""wh-707""]","[""wh-707""]","[""Maratha_Empire""]","[""Maratha Empire""]"
+pol:dai_viet_1800,linked,"[""wh-559""]","[""wh-559""]","[""wh-559""]",[],"[""Đại Việt""]"
+pol:kingdom_of_bhutan,unlinked,[],[],[],[],[]
+pol:oyo_empire,linked,"[""wh-726"",""wh-737""]","[""wh-726"",""wh-737""]","[""wh-726"",""wh-737""]",[],"[""Oyo Empire""]"
+pol:swedish_empire,linked,"[""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-303""]","[""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-303""]","[""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-303""]",[],"[""Swedish Empire""]"
+pol:yemeni_zaidi_state,unlinked,[],[],[],[],[]
+pol:zaporozhian_cossacks,linked,"[""ru-266"",""ru-269"",""ru-271"",""ru-364"",""ru-366"",""ru-765""]","[""ru-271"",""ru-266"",""ru-269"",""ru-364"",""ru-366"",""ru-765""]","[""ru-266"",""ru-269"",""ru-271"",""ru-364"",""ru-366"",""ru-765""]",[],"[""Zaporozhian Cossacks""]"
+pol:kandy,linked,"[""fd-061"",""fl-061"",""gw-325""]","[""fl-061"",""fd-061"",""gw-325""]","[""fd-061"",""fl-061"",""gw-325""]",[],"[""Kingdom of Kandy""]"
+pol:morocco_1800,linked,"[""us-341""]","[""us-341""]","[""us-341""]",[],"[""Morocco""]"
+pol:new_netherland,unlinked,[],[],[],[],[]
+pol:small_horde,unlinked,[],[],[],[],[]
+pol:sultanate_of_malacca,unlinked,[],[],[],[],[]
+pol:dzungar,linked,"[""cnh-545"",""cnh-546"",""cnh-547"",""cnh-785"",""gru-817"",""gru-904"",""ru-813"",""wh-717""]","[""wh-717"",""cnh-545"",""cnh-546"",""cnh-547"",""cnh-785"",""gru-817"",""gru-904"",""ru-813""]","[""cnh-545"",""cnh-546"",""cnh-547"",""cnh-785"",""gru-817"",""gru-904"",""ru-813"",""wh-717""]","[""Dzungar_Khanate""]","[""Dzungar Khanate""]"
+pol:cambodia_delta,unlinked,[],[],[],[],[]
+pol:dutch_cape,unlinked,[],[],[],[],[]
+pol:dutch_gold_coast,unlinked,[],[],[],[],[]
+pol:english_colonies,linked,"[""us-054"",""us-121"",""us-122"",""us-160"",""us-196""]","[""us-054"",""us-121"",""us-122"",""us-160"",""us-196""]","[""us-054"",""us-121"",""us-122"",""us-160"",""us-196""]",[],"[""English overseas possessions""]"
+pol:ganden_phodrang,unlinked,[],[],[],[],[]
+pol:kingdom_of_imereti,linked,"[""ru-810""]","[""ru-810""]","[""ru-810""]",[],"[""Kingdom of Imereti""]"
+pol:new_france,linked,"[""us-052"",""us-062"",""us-113"",""us-114"",""us-115"",""us-116"",""us-118"",""us-197"",""us-201"",""us-203"",""wh-681""]","[""us-052"",""us-062"",""wh-681"",""us-113"",""us-114"",""us-115"",""us-116"",""us-118"",""us-197"",""us-201"",""us-203""]","[""us-052"",""us-062"",""us-113"",""us-114"",""us-115"",""us-116"",""us-118"",""us-197"",""us-201"",""us-203"",""wh-681""]",[],"[""New France""]"
+pol:principality_of_abkhazia,unlinked,[],[],[],[],[]
+pol:principality_of_mingrelia,unlinked,[],[],[],[],[]
+pol:thanjavur_maratha,linked,"[""in-362""]","[""in-362""]","[""in-362""]",[],"[""Thanjavur Maratha Kingdom""]"
+pol:yarubid,unlinked,[],[],[],[],[]
+pol:ashanti,linked,"[""wh-738""]","[""wh-738""]","[""wh-738""]","[""Ashanti_Empire""]","[""Ashanti Empire""]"
+pol:great_britain,linked,"[""gw-021"",""ru-378"",""us-321"",""us-325"",""wh-726"",""wh-757"",""wh-767""]","[""gw-021"",""wh-726"",""wh-757"",""wh-767"",""us-321"",""us-325"",""ru-378""]","[""gw-021"",""ru-378"",""us-321"",""us-325"",""wh-726"",""wh-757"",""wh-767""]",[],"[""Kingdom of Great Britain""]"
+pol:kingdom_of_lunda,unlinked,[],[],[],[],[]
+pol:principality_of_liechtenstein,unlinked,[],[],[],[],[]
+pol:terengganu_sultanate,unlinked,[],[],[],[],[]
+pol:sultanate_of_kutai_kartanegara,unlinked,[],[],[],[],[]
+pol:sultanate_of_mempawah,unlinked,[],[],[],[],[]
+pol:surakarta_sunanate,unlinked,[],[],[],[],[]
+pol:yogyakarta_sultanate,unlinked,[],[],[],[],[]
+pol:sheikhdom_of_kuwait,unlinked,[],[],[],[],[]
+pol:kelantan_1800,unlinked,[],[],[],[],[]
+pol:pontianak_kadriyah_sultanate,unlinked,[],[],[],[],[]
+pol:negeri_sembilan,unlinked,[],[],[],[],[]
+pol:principality_of_svaneti,unlinked,[],[],[],[],[]
+pol:sultanate_of_selangor,unlinked,[],[],[],[],[]
+pol:usa,linked,"[""us-071"",""us-072""]","[""us-071"",""us-072""]","[""us-071"",""us-072""]",[],"[""United States""]"
+pol:chiang_mai,unlinked,[],[],[],[],[]
+pol:greenland_1800,unlinked,[],[],[],[],[]
+pol:khanate_of_kokand,unlinked,[],[],[],[],[]
+pol:kingdom_of_luang_phrabang,unlinked,[],[],[],[],[]
+pol:regency_of_algiers,linked,"[""us-341""]","[""us-341""]","[""us-341""]",[],"[""Regency of Algiers""]"
+pol:konbaung_dynasty,unlinked,[],[],[],[],[]
+pol:nepal_1800,linked,"[""cnh-548"",""wh-718""]","[""wh-718"",""cnh-548""]","[""cnh-548"",""wh-718""]",[],"[""Nepal""]"
+pol:batavian_republic,unlinked,[],[],[],[],[]
+pol:beylik_of_tunis,linked,"[""us-341""]","[""us-341""]","[""us-341""]",[],"[""Beylik of Tunis""]"
+pol:british_ceylon,unlinked,[],[],[],[],[]
+pol:kingdom_of_champasak,unlinked,[],[],[],[],[]
+pol:kingdom_of_hawaii,unlinked,[],[],[],[],[]
+pol:kingdom_of_vientiane,unlinked,[],[],[],[],[]
+pol:merina_kingdom,unlinked,[],[],[],[],[]
+pol:rattanakosin_kingdom,unlinked,[],[],[],[],[]
+pol:tripoli_1800,linked,"[""us-341""]","[""us-341""]","[""us-341""]",[],"[""Tripoli""]"
+pol:british_cape_colony,unlinked,[],[],[],[],[]
+pol:prussia_1800,linked,"[""ru-377"",""wh-757"",""wh-762"",""wh-763""]","[""wh-757"",""wh-762"",""wh-763"",""ru-377""]","[""ru-377"",""wh-757"",""wh-762"",""wh-763""]",[],"[""Kingdom of Prussia""]"
+pol:russia_1800,linked,"[""ru-296"",""ru-359"",""ru-378"",""ru-385"",""ru-810"",""wh-762"",""wh-763""]","[""wh-762"",""wh-763"",""ru-296"",""ru-378"",""ru-385"",""ru-359"",""ru-810""]","[""ru-296"",""ru-359"",""ru-378"",""ru-385"",""ru-810"",""wh-762"",""wh-763""]","[""Russian_Empire""]","[""Russian Empire""]"
+pol:awadh,linked,"[""in-491"",""in-498"",""in-499""]","[""in-491"",""in-498"",""in-499""]","[""in-491"",""in-498"",""in-499""]","[""Awadh""]","[""Awadh""]"
+pol:bamana_empire,unlinked,[],[],[],[],[]
+pol:british_colonies_1800,unlinked,[],[],[],[],[]
+pol:british_empire_1800,linked,"[""ru-378""]","[""ru-378""]","[""ru-378""]",[],"[""British Empire""]"
+pol:carnatic_sultanate,linked,"[""in-523""]","[""in-523""]","[""in-523""]",[],"[""Carnatic Sultanate""]"
+pol:cispadane_republic,unlinked,[],[],[],[],[]
+pol:danish_india,unlinked,[],[],[],[],[]
+pol:durrani_empire,linked,"[""in-481""]","[""in-481""]","[""in-481""]",[],"[""Durrani Empire""]"
+pol:dutch_indies_1800,unlinked,[],[],[],[],[]
+pol:electorate_of_hanover,unlinked,[],[],[],[],[]
+pol:emirate_of_bukhara,linked,"[""ru-458""]","[""ru-458""]","[""ru-458""]","[""Emirate_of_Bukhara""]","[""Emirate of Bukhara""]"
+pol:first_saudi_state,unlinked,[],[],[],[],[]
+pol:french_louisiana,linked,"[""us-337""]","[""us-337""]","[""us-337""]",[],"[""French Louisiana""]"
+pol:french_republic,linked,"[""ru-359"",""ru-378"",""us-325"",""wh-726"",""wh-757"",""wh-762""]","[""wh-726"",""wh-757"",""wh-762"",""us-325"",""ru-378"",""ru-359""]","[""ru-359"",""ru-378"",""us-325"",""wh-726"",""wh-757"",""wh-762""]",[],"[""French First Republic""]"
+pol:grand_duchy_of_tuscany,unlinked,[],[],[],[],[]
+pol:helvetic_republic,linked,"[""fd-100"",""fl-100""]","[""fl-100"",""fd-100""]","[""fd-100"",""fl-100""]",[],"[""Helvetic Republic""]"
+pol:kingdom_of_sardinia,unlinked,[],[],[],[],[]
+pol:naples_1800,linked,"[""ru-385""]","[""ru-385""]","[""ru-385""]",[],"[""Kingdom of Naples""]"
+pol:omani_empire,linked,"[""wh-739""]","[""wh-739""]","[""wh-739""]",[],"[""Omani Empire""]"
+pol:qajar_persia,linked,"[""wh-863""]","[""wh-863""]","[""wh-863""]","[""Qajar_Iran""]","[""Qajar Iran""]"
+pol:saint_domingue,linked,"[""us-337"",""us-497"",""wh-726"",""wh-730"",""wh-733"",""wh-741"",""wh-757"",""wh-762"",""wh-763"",""wh-767"",""wh-768""]","[""wh-726"",""wh-730"",""wh-733"",""wh-741"",""wh-757"",""wh-762"",""wh-763"",""wh-767"",""wh-768"",""us-337"",""us-497""]","[""us-337"",""us-497"",""wh-726"",""wh-730"",""wh-733"",""wh-741"",""wh-757"",""wh-762"",""wh-763"",""wh-767"",""wh-768""]",[],"[""Saint-Domingue""]"
+pol:septinsular_republic,linked,"[""ru-359""]","[""ru-359""]","[""ru-359""]",[],"[""Septinsular Republic""]"
+pol:sikh_confederacy,linked,"[""in-496""]","[""in-496""]","[""in-496""]",[],"[""Sikh Confederacy""]"
+pol:sikh_empire,linked,"[""in-495"",""in-496""]","[""in-495"",""in-496""]","[""in-495"",""in-496""]","[""Sikh_Empire""]","[""Sikh Empire""]"
+pol:tay_son_dynasty,unlinked,[],[],[],[],[]
+pol:uk_1801,linked,"[""ru-385"",""ru-391"",""us-337"",""wh-763""]","[""wh-763"",""us-337"",""ru-385"",""ru-391""]","[""ru-385"",""ru-391"",""us-337"",""wh-763""]",[],"[""United Kingdom of Great Britain and Ireland""]"
+pol:ecuador,unlinked,[],[],[],[],[]
+pol:andorra,unlinked,[],[],[],[],[]
+pol:costa_rica,unlinked,[],[],[],[],[]
+pol:el_salvador,unlinked,[],[],[],[],[]
+pol:guatemala,unlinked,[],[],[],[],[]
+pol:perlis,unlinked,[],[],[],[],[]
+pol:monaco,unlinked,[],[],[],[],[]
+pol:bali,unlinked,[],[],[],[],[]
+pol:italy,linked,"[""ww2-001"",""ww2-042""]","[""ww2-001"",""ww2-042""]","[""ww2-001"",""ww2-042""]",[],"[""Italy""]"
+pol:haiti,unlinked,[],[],[],[],[]
+pol:colombia,unlinked,[],[],[],[],[]
+pol:uruguay,unlinked,[],[],[],[],[]
+pol:austria_hungary,linked,"[""wh-807""]","[""wh-807""]","[""wh-807""]","[""Austria-Hungary""]","[""Austria-Hungary""]"
+pol:japan,linked,"[""ww2-001"",""ww2-081"",""ww2-096"",""ww2-100""]","[""ww2-001"",""ww2-081"",""ww2-096"",""ww2-100"",""cnh-631""]","[""cnh-631"",""ww2-001"",""ww2-081"",""ww2-096"",""ww2-100""]","[""Empire_of_Japan""]","[""Empire of Japan""]"
+pol:denmark,unlinked,[],[],[],[],[]
+pol:netherlands,unlinked,[],[],[],[],[]
+pol:switzerland,unlinked,[],[],[],[],[]
+pol:aceh,unlinked,[],[],[],[],[]
+pol:dominican_republic,unlinked,[],[],[],[],[]
+pol:france_third_republic,unlinked,[],[],[],[],[]
+pol:netherlands_antilles,unlinked,[],[],[],[],[]
+pol:paraguay,unlinked,[],[],[],[],[]
+pol:argentina,unlinked,[],[],[],[],[]
+pol:bolivia,unlinked,[],[],[],[],[]
+pol:bulgaria,unlinked,[],[],[],"[""First_Bulgarian_Empire""]",[]
+pol:chile,unlinked,[],[],[],[],[]
+pol:greece,unlinked,[],[],[],[],[]
+pol:montenegro,unlinked,[],[],[],[],[]
+pol:peru,unlinked,[],[],[],[],[]
+pol:serbia,unlinked,[],[],[],[],[]
+pol:bhutan,unlinked,[],[],[],[],[]
+pol:brazil,unlinked,[],[],[],[],[]
+pol:italian_africa,linked,"[""ww2-042""]","[""ww2-042""]","[""ww2-042""]",[],"[""Italian Africa""]"
+pol:luxembourg,unlinked,[],[],[],[],[]
+pol:mexico,unlinked,[],[],[],[],[]
+pol:morocco,unlinked,[],[],[],[],[]
+pol:nepal,unlinked,[],[],[],[],[]
+pol:new_hebrides,unlinked,[],[],[],[],[]
+pol:afghanistan,unlinked,[],[],[],[],[]
+pol:british_india,linked,"[""in-552"",""wh-837""]","[""wh-837"",""in-552""]","[""in-552"",""wh-837""]","[""British_Raj""]","[""British India""]"
+pol:greenland,unlinked,[],[],[],[],[]
+pol:honduras,unlinked,[],[],[],[],[]
+pol:jabal_shammar,unlinked,[],[],[],[],[]
+pol:kedah,unlinked,[],[],[],[],[]
+pol:liberia,unlinked,[],[],[],[],[]
+pol:ottoman_tripolitania,unlinked,[],[],[],[],[]
+pol:portugal,unlinked,[],[],[],[],[]
+pol:siam,unlinked,[],[],[],[],[]
+pol:united_kingdom,unlinked,[],[],[],[],[]
+pol:wadai,unlinked,[],[],[],[],[]
+pol:dutch_east_indies,unlinked,[],[],[],[],[]
+pol:nicaragua,unlinked,[],[],[],[],[]
+pol:portuguese_colonies,unlinked,[],[],[],[],[]
+pol:belgium,unlinked,[],[],[],[],[]
+pol:british_africa,unlinked,[],[],[],[],[]
+pol:british_colonies,unlinked,[],[],[],[],[]
+pol:congo_free_state,linked,"[""wh-829""]","[""wh-829""]","[""wh-829""]","[""Congo_Free_State""]","[""Congo Free State""]"
+pol:cretan_state,unlinked,[],[],[],[],[]
+pol:ethiopia,linked,"[""ww2-042""]","[""ww2-042""]","[""ww2-042""]",[],"[""Ethiopian Empire""]"
+pol:french_africa,unlinked,[],[],[],[],[]
+pol:french_indochina,unlinked,[],[],[],[],[]
+pol:german_africa,unlinked,[],[],[],[],[]
+pol:german_empire,unlinked,[],[],[],[],[]
+pol:jambi,unlinked,[],[],[],[],[]
+pol:kelantan,unlinked,[],[],[],[],[]
+pol:korean_empire,unlinked,[],[],[],[],[]
+pol:muscat_oman,unlinked,[],[],[],[],[]
+pol:natal,unlinked,[],[],[],[],[]
+pol:romania,unlinked,[],[],[],[],[]
+pol:russia_1900,unlinked,[],[],[],[],[]
+pol:sokoto,unlinked,[],[],[],[],[]
+pol:swaziland,unlinked,[],[],[],[],[]
+pol:sweden_norway,unlinked,[],[],[],[],[]
+pol:terengganu,unlinked,[],[],[],[],[]
+pol:united_states,unlinked,[],[],[],[],[]
+pol:venezuela,unlinked,[],[],[],[],[]
+pol:roc,linked,"[""ww2-001"",""ww2-096""]","[""ww2-001"",""ww2-096"",""cnh-631""]","[""cnh-631"",""ww2-001"",""ww2-096""]",[],"[""Republic of China""]"
+pol:finland,linked,"[""ww2-008"",""ww2-159""]","[""ww2-008"",""ww2-159""]","[""ww2-008"",""ww2-159""]",[],"[""Finland""]"
+pol:austria_1918,linked,"[""ww2-008""]","[""ww2-008""]","[""ww2-008""]",[],"[""Republic of Austria""]"
+pol:czechoslovakia,linked,"[""ww2-008""]","[""ww2-008""]","[""ww2-008""]",[],"[""Czechoslovakia""]"
+pol:estonia_1918,linked,"[""ww2-008""]","[""ww2-008""]","[""ww2-008""]",[],"[""Estonia""]"
+pol:hungary_1918,linked,"[""ww2-001"",""ww2-008""]","[""ww2-001"",""ww2-008""]","[""ww2-001"",""ww2-008""]",[],"[""Kingdom of Hungary""]"
+pol:lithuania_1918,linked,"[""ww2-008""]","[""ww2-008""]","[""ww2-008""]",[],"[""Lithuania""]"
+pol:poland_1918,linked,"[""ww2-008""]","[""ww2-008""]","[""ww2-008""]",[],"[""Second Polish Republic""]"
+pol:afghanistan_1920,linked,[],[],[],[],[]
+pol:albania_1920,linked,[],[],[],[],[]
+pol:andorra_1920,linked,[],[],[],[],[]
+pol:argentina_1920,linked,[],[],[],[],[]
+pol:asir_1920,linked,[],[],[],[],[]
+pol:australia_1920,linked,[],[],[],[],[]
+pol:belgian_congo_1920,linked,[],[],[],[],[]
+pol:belgium_1920,linked,[],[],[],[],[]
+pol:bhutan_1920,linked,[],[],[],[],[]
+pol:bolivia_1920,linked,[],[],[],[],[]
+pol:brazil_1920,linked,[],[],[],[],[]
+pol:british_africa_1920,linked,[],[],[],[],[]
+pol:british_raj_1920,linked,[],[],[],[],[]
+pol:bulgaria_1920,linked,[],[],[],[],[]
+pol:canada_1920,linked,[],[],[],[],[]
+pol:chile_1920,linked,[],[],[],[],[]
+pol:china_1920,linked,[],[],[],[],[]
+pol:colombia_1920,linked,[],[],[],[],[]
+pol:costa_rica_1920,linked,[],[],[],[],[]
+pol:cuba_1920,linked,[],[],[],[],[]
+pol:danzig_1920,linked,[],[],[],[],[]
+pol:denmark_1920,linked,[],[],[],[],[]
+pol:dutch_east_indies_1920,linked,[],[],[],[],[]
+pol:ecuador_1920,linked,[],[],[],[],[]
+pol:el_salvador_1920,linked,[],[],[],[],[]
+pol:france_1920,linked,[],[],[],[],[]
+pol:french_africa_1920,linked,[],[],[],[],[]
+pol:french_indochina_1920,linked,[],[],[],[],[]
+pol:french_levant_1920,linked,[],[],[],[],[]
+pol:georgia_1920,linked,[],[],[],[],[]
+pol:greece_1920,linked,[],[],[],[],[]
+pol:guatemala_1920,linked,[],[],[],[],[]
+pol:hejaz_1920,linked,[],[],[],[],[]
+pol:honduras_1920,linked,[],[],[],[],[]
+pol:jabal_shammar_1920,linked,[],[],[],[],[]
+pol:latvia_1918,linked,"[""ww2-008""]","[""ww2-008""]","[""ww2-008""]",[],"[""Latvia""]"
+pol:liberia_1920,linked,[],[],[],[],[]
+pol:luxembourg_1920,linked,[],[],[],[],[]
+pol:mexico_1920,linked,[],[],[],[],[]
+pol:muscat_1920,linked,[],[],[],[],[]
+pol:nejd_1920,linked,[],[],[],[],[]
+pol:nepal_1920,linked,[],[],[],[],[]
+pol:netherlands_1920,linked,[],[],[],[],[]
+pol:netherlands_antilles_1920,linked,[],[],[],[],[]
+pol:new_hebrides_1920,linked,[],[],[],[],[]
+pol:new_zealand_1920,linked,[],[],[],[],[]
+pol:nicaragua_1920,linked,[],[],[],[],[]
+pol:north_yemen_1920,linked,[],[],[],[],[]
+pol:norway_1920,linked,[],[],[],[],[]
+pol:panama_1920,linked,[],[],[],[],[]
+pol:paraguay_1920,linked,[],[],[],[],[]
+pol:persia_1920,linked,[],[],[],[],[]
+pol:peru_1920,linked,[],[],[],[],[]
+pol:portugal_1920,linked,[],[],[],[],[]
+pol:romania_1920,linked,[],[],[],[],[]
+pol:siam_1920,linked,[],[],[],[],[]
+pol:soviet_1920,linked,[],[],[],[],[]
+pol:spain_1920,linked,[],[],[],[],[]
+pol:sweden_1920,linked,[],[],[],[],[]
+pol:switzerland_1920,linked,[],[],[],[],[]
+pol:tangier_1920,linked,[],[],[],[],[]
+pol:tibet_1920,linked,[],[],[],[],[]
+pol:uk_1920,linked,[],[],[],[],[]
+pol:uruguay_1920,linked,[],[],[],[],[]
+pol:usa_1920,linked,[],[],[],[],[]
+pol:venezuela_1920,linked,[],[],[],[],[]
+pol:weimar,linked,"[""ww2-015""]","[""ww2-015""]","[""ww2-015""]","[""Weimar_Republic""]","[""Weimar Republic""]"
+pol:yugoslavia_1920,linked,[],[],[],[],[]
+pol:ussr,linked,"[""ww2-001"",""ww2-100"",""ww2-159""]","[""ww2-001"",""ww2-100"",""ww2-159"",""wh-900"",""hs-601""]","[""hs-601"",""wh-900"",""ww2-001"",""ww2-100"",""ww2-159""]","[""Soviet_Union""]","[""Soviet Union""]"
+pol:mongolia_pr,linked,"[""ww2-001"",""ww2-100""]","[""ww2-001"",""ww2-100""]","[""ww2-001"",""ww2-100""]",[],"[""Mongolian People's Republic""]"
+pol:ccp,linked,"[""ww2-001"",""ww2-096""]","[""ww2-001"",""ww2-096"",""cnh-631""]","[""cnh-631"",""ww2-001"",""ww2-096""]",[],"[""Chinese Communist base areas""]"
+pol:british_raj,linked,"[""ww2-001""]","[""ww2-001""]","[""ww2-001""]",[],"[""British Raj""]"
+pol:south_africa,linked,"[""ww2-001""]","[""ww2-001""]","[""ww2-001""]",[],"[""Union of South Africa""]"
+pol:yugoslavia,linked,"[""ww2-001""]","[""ww2-001""]","[""ww2-001""]",[],"[""Kingdom of Yugoslavia""]"

@@ -139,7 +139,8 @@
   {"series": "banu_ghaniya_in_the_balearics", "from": {"qid": "Q75613", "wiki": "Almoravid dynasty"}, "to": {"qid": "Q2895891", "wiki": "Banu Ghaniya"}, "basis": "label", "note": "Atlas 1200. The Balearic component covers the government of the Banu Ghaniya branch after the fall of the mainland Almoravids."},
   {"series": "kingdom_of_norway", "from": {"qid": "Q202266", "wiki": "Norway"}, "to": {"qid": "Q2196956", "wiki": "Kingdom of Norway (872–1397)"}, "basis": "label", "note": "Atlas 1200. Use the medieval Norwegian kingdom for the reign of Sverre and the civil wars of this period."},
   {"series": "khwarazmian_empire", "from": {"qid": "Q486918", "wiki": "Anushtegin dynasty"}, "to": {"qid": "Q63134381", "wiki": "Khwarazmian Empire"}, "basis": "label", "note": "Atlas 1200. The selection identifies the polity under Tekish and Muhammad II. The source item identifies its ruling family."},
-  {"series": "shirvan", "from": {"qid": "Q638064", "wiki": "Shirvan"}, "to": {"qid": "Q17526620", "wiki": "Shirvanshahs"}, "basis": "label", "note": "Atlas 1200. The Shirvanshahs governed the territory in these years. The source item is a geographic region."}
+  {"series": "shirvan", "from": {"qid": "Q638064", "wiki": "Shirvan"}, "to": {"qid": "Q17526620", "wiki": "Shirvanshahs"}, "basis": "label", "note": "Atlas 1200. The Shirvanshahs governed the territory in these years. The source item is a geographic region."},
+  {"series":"valencia","from":{"qid":"Q179293","wiki":"Kingdom of Castile"},"to":{"qid":"Q15714699","wiki":"Lordship of Valencia"},"basis":"label","note":"Jimena after Rodrigo, the separate component at Valencia, 1099 to 1101. Wikidata Q15714699."}
  ],
  "allow": [
   {"id": "pol:golconda", "qid": "Q1148042", "rules": ["class"], "reason": "Atlas 1600. This is the Qutb Shahi ruling dynasty of the Golconda Sultanate in 1518–1687. Its seat was at Hyderabad by 1600."},

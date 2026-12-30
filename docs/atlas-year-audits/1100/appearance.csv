@@ -1,0 +1,614 @@
+id,registry_name,start,end,eligible,overrides,titles,stack_caption,stack_member,marks,sample_frame,observed_text_or_stack
+pl:q189685,Abomey,,,"[1099,1100,1101]",,12,0,0,12,WestAfrica-1280-0-full-1099-base,"[""Abomey""]"
+pl:q380096,Adwa,,,"[1099,1100,1101]",,6,0,0,15,NileHorn-1280-0-full-1099-base,"[""Adwa""]"
+pl:q324293,Anyang,,,"[1099,1100,1101]",,0,21,21,0,SongLiao-1280-0-full-1099-base,"[""Anyang""]"
+pl:q2749,Augsburg,-15,,"[1099,1100,1101]",,21,0,0,33,Europe-1280-0-full-1099-base,"[""Augsburg""]"
+pl:q186040,Ayodhya,,,"[1099,1100,1101]",,6,0,0,9,Delhi-1280-0-full-1099-base,"[""Ayodhya""]"
+pl:q290097,Baiae,-330,,"[1099,1100,1101]",,0,36,36,0,Europe-1280-0-full-1099-base,"[""Baiae""]"
+pl:q5776,Bethlehem,-30,,"[1099,1100,1101]",,27,0,0,45,Europe-1280-0-full-1099-base,"[""Bethlehem""]"
+pl:q223917,"Boma, Democratic Republic of the Congo",,,"[1099,1100,1101]",,9,0,0,9,AtlanticFar-1280-0-full-1099-base,"[""Boma""]"
+pl:q131128,Braunau am Inn,810,,"[1099,1100,1101]",,15,0,0,36,Europe-1280-0-full-1099-base,"[""Braunau am Inn""]"
+pl:q1163924,Celaenae,,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Celaenae""]"
+pl:q200133,Chalcis,,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q75336,"Chaoyang, Liaoning",,,"[1099,1100,1101]",,18,0,0,24,Mongolia-1280-0-full-1099-base,"[""Chaoyang""]"
+pl:q58675,Chengde,,,"[1099,1100,1101]",,15,0,0,21,Mongolia-1280-0-full-1099-base,"[""Chengde""]"
+pl:q31094,Chungju,,,"[1099,1100,1101]",,18,0,0,18,Mongolia-1280-0-full-1099-base,"[""Chungju""]"
+pl:q114045,Chuzhou,,,"[1099,1100,1101]",,12,0,0,12,SongLiao-1280-0-full-1099-base,"[""Chuzhou""]"
+pl:q843729,Clusium,-750,,"[1099,1100,1101]",,15,0,0,42,Europe-1280-0-full-1099-base,"[""Clusium""]"
+pl:q16869,Constantinople,330,1922,"[1099,1100,1101]",,18,0,0,33,Europe-1280-0-full-1099-base,"[""Constantinople""]"
+pl:q6231,Cremona,-400,,"[1099,1100,1101]",,9,0,0,39,Europe-1280-0-full-1099-base,"[""Cremona""]"
+pl:q233733,Ferney-Voltaire,,,"[1099,1100,1101]","[[1399,1401,""Fernex"",""Q233733""]]",15,0,0,36,Europe-1280-0-full-1099-base,"[""Ferney-Voltaire""]"
+pl:q497115,Frombork,,,"[1099,1100,1101]",,27,0,0,36,Europe-1280-0-full-1099-base,"[""Frombork""]"
+pl:q105084,Gliwice,,,"[1099,1100,1101]",,31,0,0,39,Europe-1280-0-full-1099-base,"[""Gliwice""]"
+pl:q515573,Hanzhong,,,"[1099,1100,1101]",,12,0,0,15,SongLiao-1280-0-full-1099-base,"[""Hanzhong""]"
+pl:q71247,Jingzhou,,,"[1099,1100,1101]",,0,0,0,3,Dali-1280-0-full-1099-base,[]
+pl:q11864,Junagadh,,,"[1099,1100,1101]",,6,0,0,9,Gujarat-1280-0-full-1099-base,"[""Junagadh""]"
+pl:q208471,Kaifeng,,,"[1099,1100,1101]",,15,0,0,21,SongLiao-1280-0-full-1099-base,"[""Kaifeng""]"
+pl:q200267,Kamakura,,,"[1099,1100,1101]",,3,0,0,9,Goryeo-1280-0-full-1099-base,"[""Kamakura""]"
+pl:q2088176,Kargil,,,"[1099,1100,1101]",,3,0,0,6,Transoxiana-1280-0-full-1099-base,"[""Kargil""]"
+pl:q11443,Kediri (city),879,,"[1099,1100,1101]",,12,0,0,12,EastIndies-1280-0-full-1099-base,"[""Kediri""]"
+pl:q1025625,Khuldabad,,,"[1099,1100,1101]",,9,0,0,12,Gujarat-1280-0-full-1099-base,"[""Khuldabad""]"
+pl:q158904,Korosten,,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Korosten""]"
+pl:q28729,Kozhikode,,,"[1099,1100,1101]",,9,0,0,12,Tamil-1280-0-full-1099-base,"[""Kozhikode""]"
+pl:q35710384,Lagos,,,"[1099,1100,1101]",,9,0,0,27,Europe-1280-0-full-1099-base,"[""Lagos""]"
+pl:q192980,Lamia (city),-550,,"[1099,1100,1101]",,12,0,0,30,Europe-1280-0-full-1099-base,"[""Lamia""]"
+pl:q2079,Leipzig,,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Leipzig""]"
+pl:q75203,Liaoyang,,,"[1099,1100,1101]",,18,0,0,24,Mongolia-1280-0-full-1099-base,"[""Liaoyang""]"
+pl:q13373,Lucca,-330,,"[1099,1100,1101]",,18,0,0,42,Europe-1280-0-full-1099-base,"[""Lucca""]"
+pl:q2843,Lübeck,,,"[1099,1100,1101]",,30,0,0,36,Europe-1280-0-full-1099-base,"[""Lübeck""]"
+pl:q13666,Messina,-900,,"[1099,1100,1101]",,0,0,0,45,Europe-1280-0-full-1099-base,[]
+pl:q162677,Murom,862,,"[1099,1100,1101]",,27,0,0,27,Europe-1280-0-full-1099-base,"[""Murom""]"
+pl:q526822,Murzuk,,,"[1099,1100,1101]",,12,0,0,12,WestAfrica-1280-0-full-1099-base,"[""Murzuk""]"
+pl:q189059,Mytilene,,,"[1099,1100,1101]",,15,0,0,27,Europe-1280-0-full-1099-base,"[""Mytilene""]"
+pl:q31918813,Mérida,,,"[1099,1100,1101]",,21,0,0,27,Europe-1280-0-full-1099-base,"[""Mérida""]"
+pl:q2742,Münster,,,"[1099,1100,1101]",,12,0,0,39,Europe-1280-0-full-1099-base,"[""Münster""]"
+pl:q782278,Nafpaktos,,,"[1099,1100,1101]",,3,0,0,33,Europe-1280-0-full-1099-base,"[""Nafpaktos""]"
+pl:q3869982,Naissus,-30,,"[1099,1100,1101]",,24,0,0,33,Europe-1280-0-full-1099-base,"[""Naissus""]"
+pl:q41262,Nottingham,600,,"[1099,1100,1101]",,18,0,0,39,Europe-1280-0-full-1099-base,"[""Nottingham""]"
+pl:q147758,Novhorod-Siverskyi,989,,"[1099,1100,1101]",,3,0,0,30,Europe-1280-0-full-1099-base,"[""Novhorod-Siverskyi""]"
+pl:q42807,Nîmes,-550,,"[1099,1100,1101]",,18,0,0,45,Europe-1280-0-full-1099-base,"[""Nîmes""]"
+pl:q267258,Odawara,,,"[1099,1100,1101]",,9,0,0,9,Goryeo-1280-0-full-1099-base,"[""Odawara""]"
+pl:q34217,Oxford,901,,"[1099,1100,1101]",,12,0,0,33,Europe-1280-0-full-1099-base,"[""Oxford""]"
+pl:q7342,Oświęcim,1101,,[1101],,11,0,0,13,Europe-1280-0-full-1101-base,"[""Oświęcim""]"
+pl:q617,Padua,-1183,,"[1099,1100,1101]",,9,0,0,42,Europe-1280-0-full-1099-base,"[""Padua""]"
+pl:q22988494,Palaepaphos,,,"[1099,1100,1101]",,18,0,0,27,Aegean-1280-0-full-1099-base,"[""Palaepaphos""]"
+pl:q58976,Piraeus,-750,,"[1099,1100,1101]",,0,30,30,0,Europe-1280-0-full-1099-base,[]
+pl:q6419912,Porbandar,,,"[1099,1100,1101]",,3,0,0,9,Gujarat-1280-0-full-1099-base,"[""Porbandar""]"
+pl:q265115,Port Maria,,,"[1099,1100,1101]",,12,0,0,12,Caribbean-1280-0-full-1099-base,"[""Port Maria""]"
+pl:q7263152,Pylos,,,"[1099,1100,1101]",,0,0,0,24,Aegean-1280-0-full-1099-base,[]
+pl:q42666,Shaoxing,,,"[1099,1100,1101]",,6,0,0,6,Xia-1280-0-full-1099-base,"[""Shaoxing""]"
+pl:q203308,Shimonoseki,869,,"[1099,1100,1101]",,15,0,0,15,SongLiao-1280-0-full-1099-base,"[""Shimonoseki""]"
+pl:q182428,Silistra,300,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Silistra""]"
+pl:q6829,Speyer,150,,"[1099,1100,1101]",,24,0,0,42,Europe-1280-0-full-1099-base,"[""Speyer""]"
+pl:q13670,"Syracuse, Sicily",-733,,"[1099,1100,1101]",,12,0,0,27,Atlantic-1280-0-full-1099-base,"[""Syracuse""]"
+pl:q13498,Taranto,-706,,"[1099,1100,1101]",,9,0,0,36,Europe-1280-0-full-1099-base,"[""Taranto""]"
+pl:q602564,Thurii,-750,,"[1099,1100,1101]",,18,0,0,45,Europe-1280-0-full-1099-base,"[""Thurii""]"
+pl:q9427,Timbuktu,1100,,"[1100,1101]",,10,0,0,10,WestAfrica-1280-0-full-1100-base,"[""Timbuktu""]"
+pl:q3138,Trier,-16,,"[1099,1100,1101]",,12,0,0,36,Europe-1280-0-full-1099-base,"[""Trier""]"
+pl:q2028,Verona,-550,,"[1099,1100,1101]",,6,0,0,39,Europe-1280-0-full-1099-base,"[""Verona""]"
+pl:q1004257,Vyshhorod,,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q172157,Winchester,,,"[1099,1100,1101]",,15,0,0,39,Europe-1280-0-full-1099-base,"[""Winchester""]"
+pl:q6837,Wittenberg,,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Wittenberg""]"
+pl:q58576,Xingtai,,,"[1099,1100,1101]",,15,0,0,21,SongLiao-1280-0-full-1099-base,"[""Xingtai""]"
+pl:q404529,Xuchang,,,"[1099,1100,1101]",,12,0,0,18,SongLiao-1280-0-full-1099-base,"[""Xuchang""]"
+pl:q515388,Yan'an,1089,,"[1099,1100,1101]",,15,0,0,21,SongLiao-1280-0-full-1099-base,"[""Yan'an""]"
+pl:q57906,Yangzhou,,,"[1099,1100,1101]",,0,0,0,15,SongLiao-1280-0-full-1099-base,[]
+pl:q59164,Zhaoqing,,,"[1099,1100,1101]",,3,0,0,3,Dali-1280-0-full-1099-base,"[""Zhaoqing""]"
+pl:q57958,Zhenjiang,,,"[1099,1100,1101]",,0,0,0,15,SongLiao-1280-0-full-1099-base,[]
+pl:q28994,Zunyi,,,"[1099,1100,1101]",,6,0,0,9,Pagan-1280-0-full-1099-base,"[""Zunyi""]"
+pl:q576319,Acharnae,-550,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q2336187,Acropolis (neighbourhood),,,"[1099,1100,1101]",,0,0,30,0,Europe-1280-0-full-1099-base,"[""Athens""]"
+pl:q19283711,"Akadimia, Athens",-387,,"[1099,1100,1101]",,0,0,30,0,Europe-1280-0-full-1099-base,"[""Athens""]"
+pl:q30940,"Albert, Somme",,,"[1099,1100,1101]",,39,0,0,48,Europe-1280-0-full-1099-base,"[""Albert""]"
+pl:q53216,Aquileia,,,"[1099,1100,1101]",,33,0,0,42,Europe-1280-0-full-1099-base,"[""Aquileia""]"
+pl:q34638,Arquà Petrarca,,,"[1099,1100,1101]",,3,0,0,42,Europe-1280-0-full-1099-base,"[""Arquà Petrarca""]"
+pl:q17173672,Asuka,,,"[1099,1100,1101]",,9,0,0,9,Goryeo-1280-0-full-1099-base,"[""Asuka""]"
+pl:q709298,Barrackpore,,,"[1099,1100,1101]",,15,0,0,18,Bengal-1280-0-full-1099-base,"[""Barrackpore""]"
+pl:q740141,Bisotun,,,"[1099,1100,1101]",,18,0,0,27,Anatolia-1280-0-full-1099-base,"[""Bisotun""]"
+pl:q848800,Boğazkale,,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Boğazkale""]"
+pl:q58477,Capua,,,"[1099,1100,1101]",,3,0,0,39,Europe-1280-0-full-1099-base,"[""Capua""]"
+pl:q2600301,Chauri Chaura,,,"[1099,1100,1101]",,9,0,0,12,Delhi-1280-0-full-1099-base,"[""Chauri Chaura""]"
+pl:q1235930,Colonus (Attica),-550,,"[1099,1100,1101]",,0,0,30,0,Europe-1280-0-full-1099-base,"[""Athens""]"
+pl:q180871,Compiègne,,,"[1099,1100,1101]",,24,0,0,45,Europe-1280-0-full-1099-base,"[""Compiègne""]"
+pl:q855228,Dali City,,,"[1099,1100,1101]",,9,0,0,12,Pagan-1280-0-full-1099-base,"[""Dali City""]"
+pl:q1159699,Dangyang,,,"[1099,1100,1101]",,3,0,0,12,Xia-1280-0-full-1099-base,"[""Dangyang""]"
+pl:q319114,Dunhuang,,,"[1099,1100,1101]",,6,0,0,15,Mongolia-1280-0-full-1099-base,"[""Dunhuang""]"
+pl:q968662,Elmina,,,"[1099,1100,1101]",,15,0,0,15,WestAfrica-1280-0-full-1099-base,"[""Elmina""]"
+pl:q13142,Fano,-330,,"[1099,1100,1101]",,30,0,0,45,Europe-1280-0-full-1099-base,"[""Fano""]"
+pl:q1435589,"Folsom, New Mexico",,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q1363661,Gaoping,,,"[1099,1100,1101]",,12,0,0,18,SongLiao-1280-0-full-1099-base,"[""Gaoping""]"
+pl:q39971,Gela,-689,,"[1099,1100,1101]",,12,0,0,27,Atlantic-1280-0-full-1099-base,"[""Gela""]"
+pl:q607961,Guanghan,,,"[1099,1100,1101]",,15,0,0,18,SongLiao-1280-0-full-1099-base,"[""Guanghan""]"
+pl:q29245,Hastings,,,"[1099,1100,1101]",,30,0,0,51,Europe-1280-0-full-1099-base,"[""Hastings""]"
+pl:q842950,Hetu Ala,,,"[1099,1100,1101]",,18,0,0,24,Mongolia-1280-0-full-1099-base,"[""Hetu Ala""]"
+pl:q4567858,"Huayuankou, Henan",,,"[1099,1100,1101]",,0,0,0,21,SongLiao-1280-0-full-1099-base,[]
+pl:q1135534,Izborsk,,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Izborsk""]"
+pl:q6192085,Ji (Beijing),,,"[1099,1100,1101]",,18,0,0,24,Mongolia-1280-0-full-1099-base,"[""Ji""]"
+pl:q957273,"Kalinovka, Khomutovsky District, Kursk Oblast",,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Kalinovka""]"
+pl:q60176450,Kalkriese,-30,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Kalkriese""]"
+pl:q614890,Kannauj,,,"[1099,1100,1101]",,9,0,0,12,Delhi-1280-0-full-1099-base,"[""Kannauj""]"
+pl:q1341882,"Kawa, Sudan",-1370,,"[1099,1100,1101]",,6,0,0,15,NileHorn-1280-0-full-1099-base,"[""Kawa""]"
+pl:q26156285,Kerkeosiris,,,"[1099,1100,1101]",,6,0,0,18,Cairo-1280-0-full-1099-base,"[""Kerkeosiris""]"
+pl:q244712,La Brède,,,"[1099,1100,1101]",,36,0,0,42,Europe-1280-0-full-1099-base,"[""La Brède""]"
+pl:q207590,Lalibela,,,"[1099,1100,1101]",,9,0,0,12,NileHorn-1280-0-full-1099-base,"[""Lalibela""]"
+pl:q57506528,Les Eyzies,,,"[1099,1100,1101]",,12,0,0,48,Europe-1280-0-full-1099-base,"[""Les Eyzies""]"
+pl:q76561,Liubech,882,,"[1099,1100,1101]",,18,0,0,30,Europe-1280-0-full-1099-base,"[""Liubech""]"
+pl:q589934,Maadi,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q2238564,Mahad,,,"[1099,1100,1101]",,3,0,0,6,Deccan-1280-0-full-1099-base,"[""Mahad""]"
+pl:q2034500,"Malpas, Cheshire",,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Malpas""]"
+pl:q6247,Mantua,,,"[1099,1100,1101]",,6,0,0,39,Europe-1280-0-full-1099-base,"[""Mantua""]"
+pl:q212150,"Marathon, Greece",-550,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q481514,Marsala,,,"[1099,1100,1101]",,18,0,0,30,Atlantic-1280-0-full-1099-base,"[""Marsala""]"
+pl:q207620,Meaux,,,"[1099,1100,1101]",,15,0,0,42,Europe-1280-0-full-1099-base,"[""Meaux""]"
+pl:q35733005,Montignac,,,"[1099,1100,1101]",,15,0,0,45,Europe-1280-0-full-1099-base,"[""Montignac""]"
+pl:q743108,New Lanark,,,"[1099,1100,1101]",,15,0,0,30,Europe-1280-0-full-1099-base,"[""New Lanark""]"
+pl:q72288,Nola,-750,,"[1099,1100,1101]",,9,0,0,39,Europe-1280-0-full-1099-base,"[""Nola""]"
+pl:q993299,Nomonhan Burd Obo,,,"[1099,1100,1101]",,6,0,0,12,Mongolia-1280-0-full-1099-base,"[""Nomonhan Burd Obo""]"
+pl:q489451,Noyelles-sur-Mer,,,"[1099,1100,1101]",,27,0,0,51,Europe-1280-0-full-1099-base,"[""Noyelles-sur-Mer""]"
+pl:q663353,Oropos,,,"[1099,1100,1101]",,3,0,0,30,Europe-1280-0-full-1099-base,"[""Oropos""]"
+pl:q3346548,Palashi,,,"[1099,1100,1101]",,12,0,0,15,Bengal-1280-0-full-1099-base,"[""Palashi""]"
+pl:q3117935,Palmiry,,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Palmiry""]"
+pl:q56208,Piazza Armerina,,,"[1099,1100,1101]",,12,0,0,27,Atlantic-1280-0-full-1099-base,"[""Piazza Armerina""]"
+pl:q1779576,Pokhran,,,"[1099,1100,1101]",,9,0,0,12,Delhi-1280-0-full-1099-base,"[""Pokhran""]"
+pl:q52327,Policoro,,,"[1099,1100,1101]",,9,0,0,42,Europe-1280-0-full-1099-base,"[""Policoro""]"
+pl:q99950,Predappio,,,"[1099,1100,1101]",,9,0,0,42,Europe-1280-0-full-1099-base,"[""Predappio""]"
+pl:q1760467,Prima Porta,-330,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+pl:q548283,Qaw el-Kebir,-2010,,"[1099,1100,1101]",,3,0,0,12,NileHorn-390-0-full-1099-base,"[""Qaw el-Kebir""]"
+pl:q2429969,Rainhill,,,"[1099,1100,1101]",,15,0,0,39,Europe-1280-0-full-1099-base,"[""Rainhill""]"
+pl:q243699,Rashid,,,"[1099,1100,1101]",,6,0,0,18,Cairo-1280-0-full-1099-base,"[""Rashid""]"
+pl:q656999,"Raynham, Norfolk",,,"[1099,1100,1101]",,33,0,0,42,Europe-1280-0-full-1099-base,"[""Raynham""]"
+pl:q188731,Rhodes (city),,,"[1099,1100,1101]",,9,0,0,18,Aegean-1280-0-full-1099-base,"[""Rhodes""]"
+pl:q13396,Rieti,-550,,"[1099,1100,1101]",,9,0,0,36,Europe-1280-0-full-1099-base,"[""Rieti""]"
+pl:q117211,Roccasecca,,,"[1099,1100,1101]",,6,0,0,39,Europe-1280-0-full-1099-base,"[""Roccasecca""]"
+pl:q193342,Rostov Veliky,,,"[1099,1100,1101]",,18,0,0,30,Europe-1280-0-full-1099-base,"[""Rostov Veliky""]"
+pl:q49364942,Sagres,,,"[1099,1100,1101]",,15,0,0,27,Europe-1280-0-full-1099-base,"[""Sagres""]"
+pl:q189153,Saint-Cloud,,,"[1099,1100,1101]",,30,0,0,42,Europe-1280-0-full-1099-base,"[""Saint-Cloud""]"
+pl:q160506,Saint-Denis,,,"[1099,1100,1101]",,0,0,0,42,Europe-1280-0-full-1099-base,[]
+pl:q210887,Sanlúcar de Barrameda,,,"[1099,1100,1101]",,21,0,0,27,Europe-1280-0-full-1099-base,"[""Sanlúcar de Barrameda""]"
+pl:q493817,Santillana del Mar,,,"[1099,1100,1101]",,27,0,0,36,Europe-1280-0-full-1099-base,"[""Santillana del Mar""]"
+pl:q12725121,Sarmizegetusa,-30,,"[1099,1100,1101]",,0,0,0,36,Europe-1280-0-full-1099-base,[]
+pl:q99956,Sarsina,-550,,"[1099,1100,1101]",,9,0,0,39,Europe-1280-0-full-1099-base,"[""Sarsina""]"
+pl:q15709786,Sellasia,,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q838542,Shaoshan,,,"[1099,1100,1101]",,3,0,0,3,Dali-1280-0-full-1099-base,"[""Shaoshan""]"
+pl:q2036966,Shivpuri,,,"[1099,1100,1101]",,12,0,0,15,Delhi-1280-0-full-1099-base,"[""Shivpuri""]"
+pl:q2297905,"Soho, West Midlands",,,"[1099,1100,1101]",,15,0,0,33,Europe-1280-0-full-1099-base,"[""Soho""]"
+pl:q123219,Spitalfields,,,"[1099,1100,1101]",,12,0,0,33,Europe-1280-0-full-1099-base,"[""Spitalfields""]"
+pl:q216794,Staraya Ladoga,753,,"[1099,1100,1101]",,12,0,0,24,Baltic-1280-0-full-1099-base,"[""Staraya Ladoga""]"
+pl:q7684406,Tapae,,,"[1099,1100,1101]",,12,0,0,36,Europe-1280-0-full-1099-base,"[""Tapae""]"
+pl:q179999,Tarquinia,,,"[1099,1100,1101]",,0,33,33,0,Europe-1280-0-full-1099-base,"[""Tarquinia""]"
+pl:q2096879,Taung,,,"[1099,1100,1101]",,9,0,0,9,Cape-1280-0-full-1099-base,"[""Taung""]"
+pl:q15982250,Tell al-Nabi Mando,,,"[1099,1100,1101]",,27,0,0,39,Aegean-1280-0-full-1099-base,"[""Tell al-Nabi Mando""]"
+pl:q22640,Thionville,,,"[1099,1100,1101]",,15,0,0,39,Europe-1280-0-full-1099-base,"[""Thionville""]"
+pl:q286004,Tordesillas,,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Tordesillas""]"
+pl:q196678,Torzhok,801,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Torzhok""]"
+pl:q1353133,"Tula de Allende, Hidalgo",,,"[1099,1100,1101]",,12,0,0,12,Mexico-1280-0-full-1099-base,"[""Tula de Allende""]"
+pl:q238386,Vallon-Pont-d'Arc,,,"[1099,1100,1101]",,18,0,0,45,Europe-1280-0-full-1099-base,"[""Vallon-Pont-d'Arc""]"
+pl:q2511513,Veleia,,,"[1099,1100,1101]",,21,0,0,48,Europe-1280-0-full-1099-base,"[""Veleia""]"
+pl:q154748,Verdun,-30,,"[1099,1100,1101]",,12,0,0,36,Europe-1280-0-full-1099-base,"[""Verdun""]"
+pl:q379644,Vers-Pont-du-Gard,,,"[1099,1100,1101]",,18,0,0,45,Europe-1280-0-full-1099-base,"[""Vers-Pont-du-Gard""]"
+pl:q30031896,Vinci,,,"[1099,1100,1101]",,15,0,0,42,Europe-1280-0-full-1099-base,"[""Vinci""]"
+pl:q189960,Westminster,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,"[""London""]"
+pl:q1617033,Worsley,,,"[1099,1100,1101]",,15,0,0,39,Europe-1280-0-full-1099-base,"[""Worsley""]"
+pl:q8044256,"Xiaogang, Anhui",,,"[1099,1100,1101]",,9,0,0,12,SongLiao-1280-0-full-1099-base,"[""Xiaogang""]"
+pl:q1201091,Xingping,,,"[1099,1100,1101]",,0,0,0,15,SongLiao-1280-0-full-1099-base,[]
+pl:q1360089,Xingyang,,,"[1099,1100,1101]",,0,0,0,18,SongLiao-1280-0-full-1099-base,[]
+pl:q79883,Strait of Hormuz,,,"[1099,1100,1101]",,6,0,0,0,AtlanticFar-1280-0-full-1099-base,"[""Strait of Hormuz""]"
+pl:q2344806,Hakata Bay,,,"[1099,1100,1101]",,15,0,0,0,SongLiao-1280-0-full-1099-base,"[""Hakata Bay""]"
+pl:q83628,Erhai Lake,,,"[1099,1100,1101]",,9,0,0,0,Pagan-1280-0-full-1099-base,"[""Erhai Lake""]"
+pl:q714023,Heaven Lake,,,"[1099,1100,1101]",,24,0,0,0,Mongolia-1280-0-full-1099-base,"[""Heaven Lake""]"
+pl:q1154914,Hongze Lake,,,"[1099,1100,1101]",,15,0,0,0,SongLiao-1280-0-full-1099-base,"[""Hongze Lake""]"
+pl:q17051922,Lake Regillus,,,"[1099,1100,1101]",,6,0,0,0,Rome-1280-0-full-1099-base,"[""Lake Regillus""]"
+pl:q183360,Lake Toba,,,"[1099,1100,1101]",,6,0,0,0,Malacca-1280-0-full-1099-base,"[""Lake Toba""]"
+pl:q319412,Lop Nur,,,"[1099,1100,1101]",,9,0,0,0,Mongolia-1280-0-full-1099-base,"[""Lop Nur""]"
+pl:q502371,West Lake,,,"[1099,1100,1101]",,6,0,0,0,Xia-1280-0-full-1099-base,"[""West Lake""]"
+pl:q7361660,Xuanwu Lake,,,"[1099,1100,1101]",,3,0,0,0,SongLiao-390-0-full-1099-base,"[""Xuanwu Lake""]"
+pl:q369581,Allia,,,"[1099,1100,1101]",,6,0,0,0,Rome-1280-0-full-1099-base,"[""Allia""]"
+pl:q2292234,Asinaro,,,"[1099,1100,1101]",,12,0,0,0,Sicily-1280-0-full-1099-base,"[""Asinaro""]"
+pl:q4163154,Dnieper rapids,,,"[1099,1100,1101]",,18,0,0,0,Europe-1280-0-full-1099-base,"[""Dnieper rapids""]"
+pl:q99785,Huangpu River,,,"[1099,1100,1101]",,9,0,0,0,SongLiao-1280-0-full-1099-base,"[""Huangpu River""]"
+pl:q334225,Li River,,,"[1099,1100,1101]",,3,0,0,0,Dali-1280-0-full-1099-base,"[""Li River""]"
+pl:q966140,Lingqu,,,"[1099,1100,1101]",,3,0,0,0,Dali-1280-0-full-1099-base,"[""Lingqu""]"
+pl:q3650380,Saru River,,,"[1099,1100,1101]",,3,0,0,0,Japan-1280-0-full-1099-base,"[""Saru River""]"
+pl:q847641,Wei River,,,"[1099,1100,1101]",,3,0,0,0,SongLiao-390-0-full-1099-base,"[""Wei River""]"
+pl:q974205,Xerxes Canal,,,"[1099,1100,1101]",,3,0,0,0,Apulia-1280-0-full-1099-base,"[""Xerxes Canal""]"
+pl:q213730,Antikythera,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Antikythera""]"
+pl:q173292,Capri,,,"[1099,1100,1101]",,12,0,0,0,Rome-1280-0-full-1099-base,"[""Capri""]"
+pl:q173148,Delos,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Delos""]"
+pl:q187471,Ithaca (island),,,"[1099,1100,1101]",,27,0,0,0,Europe-1280-0-full-1099-base,"[""Ithaca""]"
+pl:q29151,Jeju Island,,,"[1099,1100,1101]",,15,0,0,0,SongLiao-1280-0-full-1099-base,"[""Jeju Island""]"
+pl:q1443132,Kalaureia,,,"[1099,1100,1101]",,6,0,0,0,Aegean-1280-0-full-1099-base,"[""Kalaureia""]"
+pl:q546109,Keros,,,"[1099,1100,1101]",,3,0,0,0,Aegean-1280-0-full-1099-base,"[""Keros""]"
+pl:q1741475,Kilwa Kisiwani,,,"[1099,1100,1101]",,12,0,0,0,Swahili-1280-0-full-1099-base,"[""Kilwa Kisiwani""]"
+pl:q1799887,Lade,,,"[1099,1100,1101]",,6,0,0,0,Aegean-1280-0-full-1099-base,"[""Lade""]"
+pl:q192483,Lemnos,,,"[1099,1100,1101]",,18,0,0,0,Aegean-1280-0-full-1099-base,"[""Lemnos""]"
+pl:q842587,Liugong Island,,,"[1099,1100,1101]",,18,0,0,0,Mongolia-1280-0-full-1099-base,"[""Liugong Island""]"
+pl:q25094151,Mochlos,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Mochlos""]"
+pl:q188527,Naxos,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Naxos""]"
+pl:q2696558,Pharos,,,"[1099,1100,1101]",,6,0,0,0,Cairo-1280-0-full-1099-base,"[""Pharos""]"
+pl:q473606,Pseira,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Pseira""]"
+pl:q156882,Samos,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Samos""]"
+pl:q203175,Samothrace,,,"[1099,1100,1101]",,18,0,0,0,Aegean-1280-0-full-1099-base,"[""Samothrace""]"
+pl:q129296,Santorini,,,"[1099,1100,1101]",,12,0,0,0,Aegean-1280-0-full-1099-base,"[""Santorini""]"
+pl:q217214,Serifos,,,"[1099,1100,1101]",,6,0,0,0,Aegean-1280-0-full-1099-base,"[""Serifos""]"
+pl:q3077260,Shika Island,,,"[1099,1100,1101]",,3,0,0,0,Goryeo-390-0-full-1099-base,"[""Shika Island""]"
+pl:q208566,Skyros,,,"[1099,1100,1101]",,12,0,0,0,Apulia-1280-0-full-1099-base,"[""Skyros""]"
+pl:q1303524,Sphacteria,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""Sphacteria""]"
+pl:q23822737,Arginusae,,,"[1099,1100,1101]",,6,0,0,0,Aegean-1280-0-full-1099-base,"[""Arginusae""]"
+pl:q739411,Banda Islands,,,"[1099,1100,1101]",,3,0,0,0,EastIndies-1280-0-full-1099-base,"[""Banda Islands""]"
+pl:q1129380,Alban Hills,,,"[1099,1100,1101]",,6,0,0,0,Rome-1280-0-full-1099-base,"[""ALBAN HILLS""]"
+pl:q1285,Apennine Mountains,,,"[1099,1100,1101]",,12,0,0,0,Rome-1280-0-full-1099-base,"[""APENNINE MOUNTAINS""]"
+pl:q705583,Baekdu-daegan,,,"[1099,1100,1101]",,18,0,0,0,Mongolia-1280-0-full-1099-base,"[""BAEKDU-DAEGAN""]"
+pl:q508454,Flaming Mountains,,,"[1099,1100,1101]",,3,0,0,0,Mongolia-1280-0-full-1099-base,"[""FLAMING MOUNTAINS""]"
+pl:q1360486,Great Smoky Mountains,,,"[1099,1100,1101]",,3,0,0,0,AtlanticFar-1280-0-full-1099-base,"[""GREAT SMOKY MOUNTAINS""]"
+pl:q172351,Hengduan Mountains,,,"[1099,1100,1101]",,9,0,0,0,Pagan-1280-0-full-1099-base,"[""HENGDUAN MOUNTAINS""]"
+pl:q112568,Mount Hua,,,"[1099,1100,1101]",,9,0,0,0,SongLiao-1280-0-full-1099-base,"[""MOUNT HUA""]"
+pl:q1127771,Mount Ida (Turkey),,,"[1099,1100,1101]",,18,0,0,0,Aegean-1280-0-full-1099-base,"[""MOUNT IDA""]"
+pl:q562098,Taebaek Mountains,,,"[1099,1100,1101]",,18,0,0,0,Mongolia-1280-0-full-1099-base,"[""TAEBAEK MOUNTAINS""]"
+pl:q1556007,White Mountains,,,"[1099,1100,1101]",,3,0,0,0,AtlanticFar-1280-0-full-1099-base,"[""WHITE MOUNTAINS""]"
+pl:q4034,Wudang Mountains,,,"[1099,1100,1101]",,12,0,0,0,SongLiao-1280-0-full-1099-base,"[""WUDANG MOUNTAINS""]"
+pl:q2495811,Achaea,,,"[1099,1100,1101]",,6,0,0,0,Apulia-1280-0-full-1099-base,"[""ACHAEA""]"
+pl:q26857,Aetolia,,,"[1099,1100,1101]",,3,0,0,0,Apulia-1280-0-full-1099-base,"[""AETOLIA""]"
+pl:q396547,Agri Decumates,,,"[1099,1100,1101]",,12,0,0,0,Empire-1280-0-full-1099-base,"[""AGRI DECUMATES""]"
+pl:q48782131,Atapuerca Mountains,,,"[1099,1100,1101]",,15,0,0,0,Gascony-1280-0-full-1099-base,"[""ATAPUERCA MOUNTAINS""]"
+pl:q132646,Bactria,,,"[1099,1100,1101]",,15,0,0,0,Steppe-1280-0-full-1099-base,"[""BACTRIA""]"
+pl:q306216,Badlands,,,"[1099,1100,1101]",,6,0,0,0,Santiago-1280-0-full-1099-base,"[""BADLANDS""]"
+pl:q983252,Ban Gioc–Detian Falls,,,"[1099,1100,1101]",,6,0,0,0,Pagan-1280-0-full-1099-base,"[""BAN GIOC–DETIAN FALLS""]"
+pl:q190927,Beringia,,,"[1099,1100,1101]",,6,0,0,0,Santiago-1280-0-full-1099-base,"[""BERINGIA""]"
+pl:q1438,Campania,,,"[1099,1100,1101]",,12,0,0,0,Rome-1280-0-full-1099-base,"[""CAMPANIA""]"
+pl:q48723573,Champaran,,,"[1099,1100,1101]",,12,0,0,0,Delhi-1280-0-full-1099-base,"[""CHAMPARAN""]"
+pl:q1123749,Coele-Syria,,,"[1099,1100,1101]",,39,0,0,0,Europe-1280-0-full-1099-base,"[""COELE-SYRIA""]"
+pl:q59898,Daming County,,,"[1099,1100,1101]",,3,0,0,0,Goryeo-1280-0-full-1099-base,"[""DAMING COUNTY""]"
+pl:q1159662,Dangtu County,,,"[1099,1100,1101]",,9,0,0,0,SongLiao-1280-0-full-1099-base,"[""DANGTU COUNTY""]"
+pl:q113491323,Dingtao County,,,"[1099,1100,1101]",,3,0,0,0,Goryeo-1280-0-full-1099-base,"[""DINGTAO COUNTY""]"
+pl:q1138308,Doggerland,,,"[1099,1100,1101]",,15,0,0,0,WalesIreland-1280-0-full-1099-base,"[""DOGGERLAND""]"
+pl:q1063649,Elis,,,"[1099,1100,1101]",,9,0,0,0,Apulia-1280-0-full-1099-base,"[""ELIS""]"
+pl:q597281,Everglades,,,"[1099,1100,1101]",,6,0,0,0,Caribbean-1280-0-full-1099-base,"[""EVERGLADES""]"
+pl:q170526,Fertile Crescent,,,"[1099,1100,1101]",,21,0,0,0,Anatolia-1280-0-full-1099-base,"[""FERTILE CRESCENT""]"
+pl:q192860,Gallipoli,,,"[1099,1100,1101]",,3,0,0,0,Constantinople-1280-0-full-1099-base,"[""GALLIPOLI""]"
+pl:q186513,Hispania,,,"[1099,1100,1101]",,24,0,0,0,Europe-1280-0-full-1099-base,"[""HISPANIA""]"
+pl:q38432,Huangguoshu Waterfall,,,"[1099,1100,1101]",,6,0,0,0,Pagan-1280-0-full-1099-base,"[""HUANGGUOSHU WATERFALL""]"
+pl:q620874,Ionia,,,"[1099,1100,1101]",,3,0,0,0,Aegean-390-0-full-1099-base,"[""IONIA""]"
+pl:q145694,Italian Peninsula,,,"[1099,1100,1101]",,15,0,0,0,Rome-1280-0-full-1099-base,"[""ITALIAN PENINSULA""]"
+pl:q1152195,"Jing County, Anhui",,,"[1099,1100,1101]",,6,0,0,0,Xia-1280-0-full-1099-base,"[""JING COUNTY""]"
+pl:q1198076,Ju County,,,"[1099,1100,1101]",,18,0,0,0,SongLiao-1280-0-full-1099-base,"[""JU COUNTY""]"
+pl:q209010,Karelian Isthmus,,,"[1099,1100,1101]",,21,0,0,0,Baltic-1280-0-full-1099-base,"[""KARELIAN ISTHMUS""]"
+pl:q4217543,Katyn Forest,,,"[1099,1100,1101]",,21,0,0,0,Europe-1280-0-full-1099-base,"[""KATYN FOREST""]"
+pl:q428570,Kharga Oasis,,,"[1099,1100,1101]",,3,0,0,0,NileHorn-1280-0-full-1099-base,"[""KHARGA OASIS""]"
+pl:q11723836,Laconia,,,"[1099,1100,1101]",,9,0,0,0,Aegean-1280-0-full-1099-base,"[""LACONIA""]"
+pl:q1256,Liguria,,,"[1099,1100,1101]",,36,0,0,0,Europe-1280-0-full-1099-base,"[""LIGURIA""]"
+pl:q735628,Messapia,,,"[1099,1100,1101]",,9,0,0,0,Apulia-1280-0-full-1099-base,"[""MESSAPIA""]"
+pl:q192017,Monument Valley,,,"[1099,1100,1101]",,3,0,0,0,Santiago-1280-0-full-1099-base,"[""MONUMENT VALLEY""]"
+pl:q23079,Northumberland,,,"[1099,1100,1101]",,21,0,0,0,Europe-1280-0-full-1099-base,"[""NORTHUMBERLAND""]"
+pl:q2625955,Pallene (Chalcidice),,,"[1099,1100,1101]",,6,0,0,0,Apulia-1280-0-full-1099-base,"[""PALLENE""]"
+pl:q1198543,"Qi County, Kaifeng",,,"[1099,1100,1101]",,3,0,0,0,Goryeo-1280-0-full-1099-base,"[""QI COUNTY""]"
+pl:q19658174,Sambia,,,"[1099,1100,1101]",,30,0,0,0,Europe-1280-0-full-1099-base,"[""SAMBIA""]"
+pl:q463459,Samnium,,,"[1099,1100,1101]",,12,0,0,0,Rome-1280-0-full-1099-base,"[""SAMNIUM""]"
+pl:q2008735,Siwa Oasis,,,"[1099,1100,1101]",,3,0,0,0,Cairo-1280-0-full-1099-base,"[""SIWA OASIS""]"
+pl:q2735583,Stone Forest,,,"[1099,1100,1101]",,9,0,0,0,Pagan-1280-0-full-1099-base,"[""STONE FOREST""]"
+pl:q2369687,Susiana,,,"[1099,1100,1101]",,9,0,0,0,Mesopotamia-1280-0-full-1099-base,"[""SUSIANA""]"
+pl:q1460797,Tiger Leaping Gorge,,,"[1099,1100,1101]",,12,0,0,0,Pagan-1280-0-full-1099-base,"[""TIGER LEAPING GORGE""]"
+pl:q284780,Turpan Depression,,,"[1099,1100,1101]",,3,0,0,0,Mongolia-1280-0-full-1099-base,"[""TURPAN DEPRESSION""]"
+pl:q1280,Umbria,,,"[1099,1100,1101]",,9,0,0,0,Rome-1280-0-full-1099-base,"[""UMBRIA""]"
+pl:q60130,Veracruz,,,"[1099,1100,1101]",,6,0,0,0,Mexico-1280-0-full-1099-base,"[""VERACRUZ""]"
+pl:q517081,Westerplatte,,,"[1099,1100,1101]",,27,0,0,0,Europe-1280-0-full-1099-base,"[""WESTERPLATTE""]"
+pl:q4187,Wulingyuan,,,"[1099,1100,1101]",,3,0,0,0,Dali-1280-0-full-1099-base,"[""WULINGYUAN""]"
+pl:q10939259,Xiaozhai Tiankeng,,,"[1099,1100,1101]",,12,0,0,0,SongLiao-1280-0-full-1099-base,"[""XIAOZHAI TIANKENG""]"
+pl:q643026,Xochimilco,,,"[1099,1100,1101]",,9,0,0,0,Mexico-1280-0-full-1099-base,"[""XOCHIMILCO""]"
+pl:q1197322,Ying County,,,"[1099,1100,1101]",,15,0,0,0,Mongolia-1280-0-full-1099-base,"[""YING COUNTY""]"
+pl:q10566197,Ying Prefecture (Anhui),528,1735,"[1099,1100,1101]",,12,0,0,0,SongLiao-1280-0-full-1099-base,"[""YING PREFECTURE""]"
+pl:q197124,Zhabei,,,"[1099,1100,1101]",,12,0,0,0,SongLiao-1280-0-full-1099-base,"[""ZHABEI""]"
+pl:q331488,Abritus,-330,,"[1099,1100,1101]",,21,0,0,36,Europe-1280-0-full-1099-base,"[""Abritus""]"
+pl:q2038886,Abu Gorab,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q335278,Abu Rawash,,,"[1099,1100,1101]",,6,0,0,18,Cairo-1280-0-full-1099-base,"[""Abu Rawash""]"
+pl:q336098,Abusir,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q336446,Abydos (Hellespont),-750,,"[1099,1100,1101]",,3,0,0,36,Europe-1280-0-full-1099-base,"[""Abydos""]"
+pl:q192268,"Abydos, Egypt",,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q216551,Actium,-750,,"[1099,1100,1101]",,12,0,0,33,Europe-1280-0-full-1099-base,"[""Actium""]"
+pl:q60790078,Aegium,-750,,"[1099,1100,1101]",,3,0,0,30,Europe-1280-0-full-1099-base,"[""Aegium""]"
+pl:q404513,Aegospotami,-550,,"[1099,1100,1101]",,3,0,0,36,Europe-1280-0-full-1099-base,"[""Aegospotami""]"
+pl:q857845,Ai-Khanoum,-281,,"[1099,1100,1101]",,9,0,0,18,Steppe-1280-0-full-1099-base,"[""Ai-Khanoum""]"
+pl:q2830434,Alalia,-750,,"[1099,1100,1101]",,15,0,0,30,Europe-1280-0-full-1099-base,"[""Alalia""]"
+pl:q4735811,Alsium,-750,,"[1099,1100,1101]",,0,0,0,36,Europe-1280-0-full-1099-base,[]
+pl:q661559,Ambracia,-750,,"[1099,1100,1101]",,6,0,0,30,Europe-1280-0-full-1099-base,"[""Ambracia""]"
+pl:q217414,Amphipolis,-437,,"[1099,1100,1101]",,0,0,0,36,Europe-1280-0-full-1099-base,[]
+pl:q124281,Antinoöpolis,130,,"[1099,1100,1101]",,6,0,0,15,Cairo-1280-0-full-1099-base,"[""Antinoöpolis""]"
+pl:q16010710,Antium,-750,,"[1099,1100,1101]",,9,0,0,33,Europe-1280-0-full-1099-base,"[""Antium""]"
+pl:q618495,Aphrodisias,-550,,"[1099,1100,1101]",,3,0,0,24,Europe-1280-0-full-1099-base,"[""Aphrodisias""]"
+pl:q383071,Aquae Cutiliae,-30,,"[1099,1100,1101]",,6,0,0,36,Europe-1280-0-full-1099-base,"[""Aquae Cutiliae""]"
+pl:q13533353,Argos,-1500,,"[1099,1100,1101]",,0,0,0,27,Europe-1280-0-full-1099-base,[]
+pl:q936920,Ascra,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q5684,Babylon,-1894,,"[1099,1100,1101]",,12,0,0,21,Mesopotamia-1280-0-full-1099-base,"[""Babylon""]"
+pl:q798844,Badarian culture,,,"[1099,1100,1101]",,0,0,0,12,NileHorn-390-0-full-1099-base,[]
+pl:q491993,Banbhore,,,"[1099,1100,1101]",,9,0,0,12,Delhi-1280-0-full-1099-base,"[""Banbhore""]"
+pl:q806929,Banpo,-4800,,"[1099,1100,1101]",,15,0,0,18,SongLiao-1280-0-full-1099-base,"[""Banpo""]"
+pl:q836108,Baths of Diocletian,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q811456,Bauli,,,"[1099,1100,1101]",,0,0,36,0,Europe-1280-0-full-1099-base,"[""Baiae""]"
+pl:q105706880,Beneventum,-330,,"[1099,1100,1101]",,12,0,0,39,Europe-1280-0-full-1099-base,"[""Beneventum""]"
+pl:q637954,Betar (ancient city),-330,,"[1099,1100,1101]",,24,0,0,45,Europe-1280-0-full-1099-base,"[""Betar""]"
+pl:q331603,Bhimbetka rock shelters,,,"[1099,1100,1101]",,12,0,0,15,Gujarat-1280-0-full-1099-base,"[""Bhimbetka rock shelters""]"
+pl:q884971,Blombos Cave,,,"[1099,1100,1101]",,3,0,0,12,Cape-1280-0-full-1099-base,"[""Blombos Cave""]"
+pl:q42798,Borobudur,701,,"[1099,1100,1101]",,12,0,0,12,EastIndies-1280-0-full-1099-base,"[""Borobudur""]"
+pl:q127429784,Bostra,-1344,,"[1099,1100,1101]",,18,0,0,27,Coast-1280-0-full-1099-base,"[""Bostra""]"
+pl:q11909916,Bovianum,,,"[1099,1100,1101]",,12,0,0,39,Europe-1280-0-full-1099-base,"[""Bovianum""]"
+pl:q3645134,Brixellum,-30,,"[1099,1100,1101]",,9,0,0,42,Europe-1280-0-full-1099-base,"[""Brixellum""]"
+pl:q103155084,Brundisium,-750,,"[1099,1100,1101]",,12,0,0,30,Europe-1280-0-full-1099-base,"[""Brundisium""]"
+pl:q1002656,Buhen,,,"[1099,1100,1101]",,6,0,0,15,NileHorn-1280-0-full-1099-base,"[""Buhen""]"
+pl:q739278,Buto,-4500,,"[1099,1100,1101]",,9,0,0,18,Cairo-1280-0-full-1099-base,"[""Buto""]"
+pl:q2914373,Caere,,,"[1099,1100,1101]",,0,0,0,36,Europe-1280-0-full-1099-base,[]
+pl:q320210,Caesar's Rhine bridges,,,"[1099,1100,1101]",,12,0,0,39,Europe-1280-0-full-1099-base,"[""Caesar's Rhine bridges""]"
+pl:q333661,Cahokia,1050,,"[1099,1100,1101]",,3,0,0,3,Santiago-1280-0-full-1099-base,"[""Cahokia""]"
+pl:q1027253,Calleva Atrebatum,-20,,"[1099,1100,1101]",,15,0,0,36,Europe-1280-0-full-1099-base,"[""Calleva Atrebatum""]"
+pl:q630604,Camulodunum,-30,,"[1099,1100,1101]",,27,0,0,42,Europe-1280-0-full-1099-base,"[""Camulodunum""]"
+pl:q568611,Cannae,-750,,"[1099,1100,1101]",,24,0,0,42,Europe-1280-0-full-1099-base,"[""Cannae""]"
+pl:q1145180,"Canopus, Egypt",-750,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q333906,Capitoline Museums,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q965581,Cardia (Thrace),-550,,"[1099,1100,1101]",,3,0,0,36,Europe-1280-0-full-1099-base,"[""Cardia""]"
+pl:q273195,Carlsbad Caverns,,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q508815,Carnuntum,-30,,"[1099,1100,1101]",,24,0,0,33,Europe-1280-0-full-1099-base,"[""Carnuntum""]"
+pl:q6343,Carthage,-900,,"[1099,1100,1101]",,15,0,0,27,Iberia-1280-0-full-1099-base,"[""Carthage""]"
+pl:q2727884,Carthago Nova,-227,,"[1099,1100,1101]",,24,0,0,33,Europe-1280-0-full-1099-base,"[""Carthago Nova""]"
+pl:q81248,Cassandreia,,,"[1099,1100,1101]",,18,0,0,36,Europe-1280-0-full-1099-base,"[""Cassandreia""]"
+pl:q935991,Cave of Zeus,,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q111565756,Cenchreae,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q337381,Chalcedon,-680,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+pl:q6501000,Chang'an,,,"[1099,1100,1101]",,0,0,0,15,SongLiao-1280-0-full-1099-base,[]
+pl:q638445,Chersonesus,-600,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Chersonesus""]"
+pl:q5859,Chichen Itza,455,1178,"[1099,1100,1101]",,9,0,0,12,Caribbean-1280-0-full-1099-base,"[""Chichen Itza""]"
+pl:q3515347,Chrysopolis (Bithynia),-550,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+pl:q207808,Circus Maximus,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q1108919,Collatia,-750,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+pl:q2428630,Corfinium,,,"[1099,1100,1101]",,6,0,0,36,Europe-1280-0-full-1099-base,"[""Corfinium""]"
+pl:q1363688,Corinth,-900,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q56427665,Cranon,-750,,"[1099,1100,1101]",,12,0,0,33,Europe-1280-0-full-1099-base,"[""Cranon""]"
+pl:q243456,Cumae,-750,1207,"[1099,1100,1101]",,6,0,0,36,Europe-1280-0-full-1099-base,"[""Cumae""]"
+pl:q44112,"Cyrene, Libya",-630,,"[1099,1100,1101]",,3,0,0,9,AtlanticFar-1280-0-full-1099-base,"[""Cyrene""]"
+pl:q114571906,Cythera (ancient town),,,"[1099,1100,1101]",,12,0,0,21,Aegean-1280-0-full-1099-base,"[""Cythera""]"
+pl:q615449,Cyzicus,-750,,"[1099,1100,1101]",,18,0,0,36,Europe-1280-0-full-1099-base,"[""Cyzicus""]"
+pl:q685414,Dahshur,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q950952,Dardanus (city),-750,,"[1099,1100,1101]",,3,0,0,36,Europe-1280-0-full-1099-base,"[""Dardanus""]"
+pl:q1157646,Deir El Bersha,,,"[1099,1100,1101]",,6,0,0,15,Cairo-1280-0-full-1099-base,"[""Deir El Bersha""]"
+pl:q373909,Deir el-Bahari,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q75459,Delphi,,,"[1099,1100,1101]",,3,0,0,30,Europe-1280-0-full-1099-base,"[""Delphi""]"
+pl:q1150349,Demetrias,-294,,"[1099,1100,1101]",,15,0,0,30,Europe-1280-0-full-1099-base,"[""Demetrias""]"
+pl:q29019,Dendera,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q1029322,Denisova Cave,,,"[1099,1100,1101]",,6,0,0,6,Santiago-1280-0-full-1099-base,"[""Denisova Cave""]"
+pl:q9468,Dholavira,-3000,,"[1099,1100,1101]",,6,0,0,9,Gujarat-1280-0-full-1099-base,"[""Dholavira""]"
+pl:q1226902,Diolkos,-700,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q141633315,Dmanisi archaeological site,,,"[1099,1100,1101]",,21,0,0,30,Anatolia-1280-0-full-1099-base,"[""Dmanisi archaeological site""]"
+pl:q5306985,Dreros,,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q622719,Dur-Kurigalzu,-2000,,"[1099,1100,1101]",,9,0,0,21,Mesopotamia-1280-0-full-1099-base,"[""Dur-Kurigalzu""]"
+pl:q958954,Eboracum,-30,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Eboracum""]"
+pl:q1268859,Eion,-550,,"[1099,1100,1101]",,6,0,0,36,Europe-1280-0-full-1099-base,"[""Eion""]"
+pl:q56924,El Lahun,-2010,,"[1099,1100,1101]",,9,0,0,18,Cairo-1280-0-full-1099-base,"[""El Lahun""]"
+pl:q11918833,Eleusis,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q2548027,Emesa,-20,,"[1099,1100,1101]",,24,0,0,39,Aegean-1280-0-full-1099-base,"[""Emesa""]"
+pl:q93335904,Emporion,-575,,"[1099,1100,1101]",,24,0,0,33,Europe-1280-0-full-1099-base,"[""Emporion""]"
+pl:q47611,Ephesus,-1100,,"[1099,1100,1101]",,6,0,0,27,Europe-1280-0-full-1099-base,"[""Ephesus""]"
+pl:q233576,Epidaurus,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q626031,Esna,-2600000,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q614916,Famen Temple,201,,"[1099,1100,1101]",,12,0,0,15,SongLiao-1280-0-full-1099-base,"[""Famen Temple""]"
+pl:q3078607,Forum Iulii,-330,,"[1099,1100,1101]",,30,0,0,45,Europe-1280-0-full-1099-base,"[""Forum Iulii""]"
+pl:q614510,Gabii,-750,,"[1099,1100,1101]",,3,0,0,33,Europe-1280-0-full-1099-base,"[""Gabii""]"
+pl:q109412796,Gaixia Site,,,"[1099,1100,1101]",,15,0,0,15,SongLiao-1280-0-full-1099-base,"[""Gaixia Site""]"
+pl:q12582656,Gameunsa,682,,"[1099,1100,1101]",,15,0,0,18,Mongolia-1280-0-full-1099-base,"[""Gameunsa""]"
+pl:q1496830,Gebelein,-6000,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q1047061,Giant Wild Goose Pagoda,652,,"[1099,1100,1101]",,0,0,0,15,SongLiao-1280-0-full-1099-base,[]
+pl:q636506,Gla,-1300,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q11924352,Glisas,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q542854,Gordion,-750,,"[1099,1100,1101]",,24,0,0,33,Europe-1280-0-full-1099-base,"[""Gordion""]"
+pl:q1540236,Gournia,-2000,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q209217,Great Zimbabwe,,,"[1099,1100,1101]",,6,0,0,9,AtlanticFar-1280-0-full-1099-base,"[""Great Zimbabwe""]"
+pl:q214944,Göbekli Tepe,-10000,,"[1099,1100,1101]",,24,0,0,33,Europe-1280-0-full-1099-base,"[""Göbekli Tepe""]"
+pl:q1567353,"Hadar, Ethiopia",,,"[1099,1100,1101]",,12,0,0,12,NileHorn-1280-0-full-1099-base,"[""Hadar""]"
+pl:q5843680,Halicarnassus,-1100,,"[1099,1100,1101]",,9,0,0,27,Europe-1280-0-full-1099-base,"[""Halicarnassus""]"
+pl:q26237,Hawara,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q2070087,Heraion of Perachora,,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q841207,Heraion of Samos,,,"[1099,1100,1101]",,0,0,0,27,Europe-1280-0-full-1099-base,[]
+pl:q278988,Hierakonpolis,-4500,,"[1099,1100,1101]",,6,0,0,15,NileHorn-1280-0-full-1099-base,"[""Hierakonpolis""]"
+pl:q858024,Hippo Regius,-330,,"[1099,1100,1101]",,12,0,0,27,Iberia-1280-0-full-1099-base,"[""Hippo Regius""]"
+pl:q3792526,Ikuvium,,,"[1099,1100,1101]",,15,0,0,45,Europe-1280-0-full-1099-base,"[""Ikuvium""]"
+pl:q2309575,Inchtuthil,-30,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Inchtuthil""]"
+pl:q2732880,Ipsus,,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Ipsus""]"
+pl:q11378977,Isedōtai Site,,,"[1099,1100,1101]",,9,0,0,9,Goryeo-1280-0-full-1099-base,"[""Isedōtai Site""]"
+pl:q1360503,Issus (Cilicia),-550,,"[1099,1100,1101]",,27,0,0,45,Europe-1280-0-full-1099-base,"[""Issus""]"
+pl:q696362,Izumo-taisha,,,"[1099,1100,1101]",,15,0,0,15,SongLiao-1280-0-full-1099-base,"[""Izumo-taisha""]"
+pl:q10904104,Jallianwala Bagh,,,"[1099,1100,1101]",,6,0,0,9,Delhi-1280-0-full-1099-base,"[""Jallianwala Bagh""]"
+pl:q522862,Karnak,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q1738167,Kelenderis,-750,,"[1099,1100,1101]",,30,0,0,42,Europe-1280-0-full-1099-base,"[""Kelenderis""]"
+pl:q630974,Kerameikos,,,"[1099,1100,1101]",,0,0,30,0,Europe-1280-0-full-1099-base,"[""Athens""]"
+pl:q1107569,Kerma,-2500,,"[1099,1100,1101]",,3,0,0,15,NileHorn-1280-0-full-1099-base,"[""Kerma""]"
+pl:q173527,Knossos,-7000,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q13526919,Kroton,-750,,"[1099,1100,1101]",,27,0,0,36,Europe-1280-0-full-1099-base,"[""Kroton""]"
+pl:q1165562,Kuk Swamp,,,"[1099,1100,1101]",,3,0,0,3,EastIndies-1280-0-full-1099-base,"[""Kuk Swamp""]"
+pl:q926195,Kumma,-1870,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q189113,L'Anse aux Meadows,,,"[1099,1100,1101]",,12,0,0,12,AtlanticFar-1280-0-full-1099-base,"[""L'Anse aux Meadows""]"
+pl:q672146,Laetoli,,,"[1099,1100,1101]",,0,0,0,15,Swahili-1280-0-full-1099-base,[]
+pl:q1309744,Lambaesis,-30,,"[1099,1100,1101]",,15,0,0,24,Iberia-1280-0-full-1099-base,"[""Lambaesis""]"
+pl:q696803,Las Médulas,-30,,"[1099,1100,1101]",,36,0,0,36,Europe-1280-0-full-1099-base,"[""Las Médulas""]"
+pl:q1352586,Lavinium,-750,,"[1099,1100,1101]",,6,0,0,33,Europe-1280-0-full-1099-base,"[""Lavinium""]"
+pl:q387771,Lechuguilla Cave,,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q634655,Lefkandi,-2100,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+pl:q1236078,Lerna,-2000,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q287779,Lisht,,,"[1099,1100,1101]",,6,0,0,18,Cairo-1280-0-full-1099-base,"[""Lisht""]"
+pl:q927198,Londinium,50,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,"[""London""]"
+pl:q273834,Longmen Grottoes,,,"[1099,1100,1101]",,0,0,0,18,SongLiao-1280-0-full-1099-base,[]
+pl:q9443,Lothal,-2400,,"[1099,1100,1101]",,9,0,0,12,Gujarat-1280-0-full-1099-base,"[""Lothal""]"
+pl:q1232473,Ludus Magnus,81,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q665,Lugdunum,-43,,"[1099,1100,1101]",,27,0,0,39,Europe-1280-0-full-1099-base,"[""Lugdunum""]"
+pl:q270273,Lutetia,-330,,"[1099,1100,1101]",,0,0,0,42,Europe-1280-0-full-1099-base,[]
+pl:q319841,Luxor Temple,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q1001533,Lyktos,-750,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q134960293,Lysimacheia,,,"[1099,1100,1101]",,3,0,0,36,Europe-1280-0-full-1099-base,"[""Lysimacheia""]"
+pl:q35464055,Mal'ta,,,"[1099,1100,1101]",,12,0,0,12,Mongolia-1280-0-full-1099-base,"[""Mal'ta""]"
+pl:q1887316,Malia (archaeological site),-2000,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q2666855,Mammoth Cave,,,"[1099,1100,1101]",,0,0,0,6,AtlanticFar-1280-0-full-1099-base,[]
+pl:q1160195,Mantinea,-750,,"[1099,1100,1101]",,0,0,0,27,Europe-1280-0-full-1099-base,[]
+pl:q17276497,Marathon tumuli,-550,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q431280,Marcianopolis,-30,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Marcianopolis""]"
+pl:q186312,Masada,-330,,"[1099,1100,1101]",,21,0,0,27,Jerusalem-1280-0-full-1099-base,"[""Masada""]"
+pl:q729978,Mediolanum,,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Mediolanum""]"
+pl:q36024972,Megalopolis,-371,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q1457477,Megara Hyblaea,-728,,"[1099,1100,1101]",,0,0,0,27,Atlantic-1280-0-full-1099-base,[]
+pl:q5715,"Memphis, Egypt",-3100,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q23069794,Menelaion,,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q49693597,Mesa Verde,,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q17051264,Mevania,-330,,"[1099,1100,1101]",,6,0,0,42,Europe-1280-0-full-1099-base,"[""Mevania""]"
+pl:q502897,Midea (Argolid),-2000,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q169460,Miletus,-1200,1500,"[1099,1100,1101]",,0,0,0,27,Europe-1280-0-full-1099-base,[]
+pl:q19900818,Misenum,,,"[1099,1100,1101]",,0,0,0,36,Europe-1280-0-full-1099-base,[]
+pl:q43286,Mogao Caves,,,"[1099,1100,1101]",,12,0,0,15,Mongolia-1280-0-full-1099-base,"[""Mogao Caves""]"
+pl:q571790,Mogontiacum,,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Mogontiacum""]"
+pl:q5725,Mohenjo-daro,-3000,,"[1099,1100,1101]",,12,0,0,15,Iran-1280-0-full-1099-base,"[""Mohenjo-daro""]"
+pl:q11786862,Mutina,,,"[1099,1100,1101]",,21,0,0,42,Europe-1280-0-full-1099-base,"[""Mutina""]"
+pl:q2974112,Muziris,,,"[1099,1100,1101]",,9,0,0,12,Tamil-1280-0-full-1099-base,"[""Muziris""]"
+pl:q132564,Mycenae,,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q1535226,Nabta Playa,,,"[1099,1100,1101]",,9,0,0,15,NileHorn-1280-0-full-1099-base,"[""Nabta Playa""]"
+pl:q959859,Naqada,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q648705,Naqsh-e Rostam,-750,,"[1099,1100,1101]",,9,0,0,15,Mesopotamia-1280-0-full-1099-base,"[""Naqsh-e Rostam""]"
+pl:q11938382,Narbo Martius,-118,,"[1099,1100,1101]",,24,0,0,42,Europe-1280-0-full-1099-base,"[""Narbo Martius""]"
+pl:q137721,Naucratis,-615,,"[1099,1100,1101]",,6,0,0,18,Cairo-1280-0-full-1099-base,"[""Naucratis""]"
+pl:q2449559,Naulochus,-330,,"[1099,1100,1101]",,21,0,0,42,Europe-1280-0-full-1099-base,"[""Naulochus""]"
+pl:q748108,Nemea,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q339503,Newgrange,-3200,,"[1099,1100,1101]",,27,0,0,27,Europe-1280-0-full-1099-base,"[""Newgrange""]"
+pl:q739037,Nicaea,-550,,"[1099,1100,1101]",,24,0,0,36,Europe-1280-0-full-1099-base,"[""Nicaea""]"
+pl:q1595514,Nichoria,-2000,,"[1099,1100,1101]",,0,0,0,24,Aegean-1280-0-full-1099-base,[]
+pl:q2026618,Norba,-750,,"[1099,1100,1101]",,9,0,0,33,Europe-1280-0-full-1099-base,"[""Norba""]"
+pl:q217043,Olduvai Gorge,,,"[1099,1100,1101]",,0,0,0,15,Swahili-1280-0-full-1099-base,[]
+pl:q38888,"Olympia, Greece",,,"[1099,1100,1101]",,9,0,0,21,Aegean-1280-0-full-1099-base,"[""Olympia""]"
+pl:q2475401,Ordu-Baliq,,,"[1099,1100,1101]",,6,0,0,12,Mongolia-1280-0-full-1099-base,"[""Ordu-Baliq""]"
+pl:q7101665,Orestias,-1750,,"[1099,1100,1101]",,27,0,0,36,Europe-1280-0-full-1099-base,"[""Orestias""]"
+pl:q100707898,Osca,-330,,"[1099,1100,1101]",,30,0,0,39,Europe-1280-0-full-1099-base,"[""Osca""]"
+pl:q1012797,Ostia Antica,-800,,"[1099,1100,1101]",,0,0,0,36,Europe-1280-0-full-1099-base,[]
+pl:q2047396,Palace of Nestor,-1300,,"[1099,1100,1101]",,0,0,0,24,Aegean-1280-0-full-1099-base,[]
+pl:q2031943,Palazzo della Cancelleria,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q5747,Palmyra,-1600,,"[1099,1100,1101]",,15,0,0,24,Anatolia-1280-0-full-1099-base,"[""Palmyra""]"
+pl:q1310950,Panionium,-750,,"[1099,1100,1101]",,0,0,0,27,Europe-1280-0-full-1099-base,[]
+pl:q99309,"Pantheon, Rome",,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q213679,Pella,-750,,"[1099,1100,1101]",,27,0,0,36,Europe-1280-0-full-1099-base,"[""Pella""]"
+pl:q1145715,Pelusium,-2670,,"[1099,1100,1101]",,9,0,0,18,Cairo-1280-0-full-1099-base,"[""Pelusium""]"
+pl:q719815,Perga,-1000,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Perga""]"
+pl:q18986,Pergamon,-900,,"[1099,1100,1101]",,12,0,0,27,Europe-1280-0-full-1099-base,"[""Pergamon""]"
+pl:q1130478,Perusia,-750,,"[1099,1100,1101]",,15,0,0,42,Europe-1280-0-full-1099-base,"[""Perusia""]"
+pl:q4359567,Peryn,,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Peryn""]"
+pl:q3901049,Petras,-3100,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q249707,Phaistos,-3100,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q378091,Phasis (town),-550,,"[1099,1100,1101]",,21,0,0,36,Europe-1280-0-full-1099-base,"[""Phasis""]"
+pl:q379652,Philippi,-550,,"[1099,1100,1101]",,21,0,0,39,Europe-1280-0-full-1099-base,"[""Philippi""]"
+pl:q781463,Phoenice,-750,,"[1099,1100,1101]",,27,0,0,39,Europe-1280-0-full-1099-base,"[""Phoenice""]"
+pl:q742538,Plataea,-750,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q43332,Pompeii,-700,,"[1099,1100,1101]",,9,0,0,39,Europe-1280-0-full-1099-base,"[""Pompeii""]"
+pl:q2037271,Portus,46,,"[1099,1100,1101]",,6,0,0,36,Europe-1280-0-full-1099-base,"[""Portus""]"
+pl:q964745,Poverty Point,,,"[1099,1100,1101]",,3,0,0,6,AtlanticFar-1280-0-full-1099-base,"[""Poverty Point""]"
+pl:q11942554,Praesus,-750,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q1724661,Pyrgi,-750,,"[1099,1100,1101]",,6,0,0,36,Europe-1280-0-full-1099-base,"[""Pyrgi""]"
+pl:q2121357,Qafzeh Cave,,,"[1099,1100,1101]",,18,0,0,30,Coast-1280-0-full-1099-base,"[""Qafzeh Cave""]"
+pl:q950653,Qianling Mausoleum,,,"[1099,1100,1101]",,0,0,0,15,SongLiao-1280-0-full-1099-base,[]
+pl:q935454,Qift,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q7306648,Reed Flute Cave,,,"[1099,1100,1101]",,3,0,0,3,Dali-1280-0-full-1099-base,"[""Reed Flute Cave""]"
+pl:q3429952,Rhegion,-723,,"[1099,1100,1101]",,15,0,0,45,Europe-1280-0-full-1099-base,"[""Rhegion""]"
+pl:q180212,Roman Forum,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q3443476,Roussolakkos,,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q1069204,Sagala,-330,,"[1099,1100,1101]",,9,0,0,12,Transoxiana-1280-0-full-1099-base,"[""Sagala""]"
+pl:q4406882,Samosdelka,,,"[1099,1100,1101]",,18,0,0,24,Baltic-1280-0-full-1099-base,"[""Samosdelka""]"
+pl:q192134,Saqqara,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q232615,Sardis,-1750,,"[1099,1100,1101]",,12,0,0,27,Europe-1280-0-full-1099-base,"[""Sardis""]"
+pl:q1068190,Sarkel,834,,"[1099,1100,1101]",,18,0,0,27,Europe-1280-0-full-1099-base,"[""Sarkel""]"
+pl:q739802,Sarmizegetusa Regia,-330,,"[1099,1100,1101]",,24,0,0,36,Europe-1280-0-full-1099-base,"[""Sarmizegetusa Regia""]"
+pl:q1228725,Saticula,-750,,"[1099,1100,1101]",,0,0,0,39,Europe-1280-0-full-1099-base,[]
+pl:q2137162,Satricum,-750,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+pl:q8777773,Scotussa,-750,,"[1099,1100,1101]",,6,0,0,33,Europe-1280-0-full-1099-base,"[""Scotussa""]"
+pl:q1136681,Seleucia,-305,,"[1099,1100,1101]",,12,0,0,21,Mesopotamia-1280-0-full-1099-base,"[""Seleucia""]"
+pl:q1485667,Semna (Nubia),,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q683244,Sentinum,-550,,"[1099,1100,1101]",,21,0,0,48,Europe-1280-0-full-1099-base,"[""Sentinum""]"
+pl:q521646,Serapeum of Alexandria,,,"[1099,1100,1101]",,3,0,0,15,Cairo-1280-0-full-1099-base,"[""Serapeum of Alexandria""]"
+pl:q907052,Shuri Castle,,,"[1099,1100,1101]",,6,0,0,6,Okinawa-1280-0-full-1099-base,"[""Shuri Castle""]"
+pl:q368628,Sicyon,-750,,"[1099,1100,1101]",,3,0,0,30,Europe-1280-0-full-1099-base,"[""Sicyon""]"
+pl:q1334331,Sijilmasa,757,1393,"[1099,1100,1101]",,15,0,0,15,Atlantic-1280-0-full-1099-base,"[""Sijilmasa""]"
+pl:q107557833,Sinope,-1750,,"[1099,1100,1101]",,24,0,0,30,Europe-1280-0-full-1099-base,"[""Sinope""]"
+pl:q1349926,Sinuessa,-296,,"[1099,1100,1101]",,6,0,0,33,Europe-1280-0-full-1099-base,"[""Sinuessa""]"
+pl:q833060,Sirmium,-30,,"[1099,1100,1101]",,27,0,0,36,Europe-1280-0-full-1099-base,"[""Sirmium""]"
+pl:q5690,Sparta,-910,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q39671,Stonehenge,-3100,,"[1099,1100,1101]",,24,0,0,36,Europe-1280-0-full-1099-base,"[""Stonehenge""]"
+pl:q119240047,Suessa Aurunca,-750,,"[1099,1100,1101]",,3,0,0,33,Europe-1280-0-full-1099-base,"[""Suessa Aurunca""]"
+pl:q20108952,Sulmo,-750,,"[1099,1100,1101]",,3,0,0,36,Europe-1280-0-full-1099-base,"[""Sulmo""]"
+pl:q180773,Susa,-4395,1218,"[1099,1100,1101]",,12,0,0,21,Mesopotamia-1280-0-full-1099-base,"[""Susa""]"
+pl:q210598,Tanis,,,"[1099,1100,1101]",,6,0,0,18,Cairo-1280-0-full-1099-base,"[""Tanis""]"
+pl:q3515797,Tarquinia,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,"[""Tarquinia""]"
+pl:q645234,Tegea,-750,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q135678492,Tell el-Farkha,,,"[1099,1100,1101]",,0,0,0,18,Cairo-1280-0-full-1099-base,[]
+pl:q7697545,Tell es-Sakan,-4000,,"[1099,1100,1101]",,15,0,0,30,Jerusalem-1280-0-full-1099-base,"[""Tell es-Sakan""]"
+pl:q380530,Temple of Castor and Pollux,-484,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q339822,"Temple of Confucius, Qufu",,,"[1099,1100,1101]",,3,0,0,21,SongLiao-1280-0-full-1099-base,"[""Temple of Confucius""]"
+pl:q11225429,Thebes,-2100,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q101583,"Thebes, Egypt",-3200,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q15940498,Therapne,-750,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q194450,Thermopylae,-550,,"[1099,1100,1101]",,9,0,0,33,Europe-1280-0-full-1099-base,"[""Thermopylae""]"
+pl:q3036391,Thyrea (Greece),-750,,"[1099,1100,1101]",,0,0,0,21,Aegean-1280-0-full-1099-base,[]
+pl:q181172,Tikal,-500,,"[1099,1100,1101]",,12,0,0,12,Caribbean-1280-0-full-1099-base,"[""Tikal""]"
+pl:q459629,Timgad,100,,"[1099,1100,1101]",,18,0,0,27,Iberia-1280-0-full-1099-base,"[""Timgad""]"
+pl:q217379,Tiryns,-2000,,"[1099,1100,1101]",,0,0,0,27,Europe-1280-0-full-1099-base,[]
+pl:q61750,Tiwanaku,180,,"[1099,1100,1101]",,12,0,0,12,Andes-1280-0-full-1099-base,"[""Tiwanaku""]"
+pl:q192784,Trajan's Column,113,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q211295,Trajan's Forum,112,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q3991738,Tyre,-10000,,"[1099,1100,1101]",,18,0,0,27,Coast-1280-0-full-1099-base,"[""Tyre""]"
+pl:q853955,Umm El Qa'ab,-4500,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q168518,Uruk,-3200,,"[1099,1100,1101]",,15,0,0,21,Mesopotamia-1280-0-full-1099-base,"[""Uruk""]"
+pl:q27102003,Utica,,,"[1099,1100,1101]",,12,0,0,27,Iberia-1280-0-full-1099-base,"[""Utica""]"
+pl:q133423,Valley of the Kings,-1548,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q677935,Veii,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q2513101,Venusia,-330,,"[1099,1100,1101]",,12,0,0,39,Europe-1280-0-full-1099-base,"[""Venusia""]"
+pl:q532466,Vetera,-30,,"[1099,1100,1101]",,21,0,0,33,Europe-1280-0-full-1099-base,"[""Vetera""]"
+pl:q1231824,Viminacium,,,"[1099,1100,1101]",,18,0,0,36,Europe-1280-0-full-1099-base,"[""Viminacium""]"
+pl:q931172,Vulci,,,"[1099,1100,1101]",,9,0,0,36,Europe-1280-0-full-1099-base,"[""Vulci""]"
+pl:q1479250,Wadi Hammamat,,,"[1099,1100,1101]",,6,0,0,15,NileHorn-1280-0-full-1099-base,"[""Wadi Hammamat""]"
+pl:q1548813,Wadi Maghareh,,,"[1099,1100,1101]",,9,0,0,15,Cairo-1280-0-full-1099-base,"[""Wadi Maghareh""]"
+pl:q71551737,Western Deffufa,,,"[1099,1100,1101]",,0,0,0,15,NileHorn-1280-0-full-1099-base,[]
+pl:q9375154,Wind Cave,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q2543042,Wonderwerk Cave,,,"[1099,1100,1101]",,3,0,0,9,Cape-1280-0-full-1099-base,"[""Wonderwerk Cave""]"
+pl:q464936,Xanthos,-550,,"[1099,1100,1101]",,6,0,0,15,Aegean-1280-0-full-1099-base,"[""Xanthos""]"
+pl:q1274372,Ye (Hebei),,,"[1099,1100,1101]",,0,0,0,21,SongLiao-1280-0-full-1099-base,[]
+pl:q464904,Yinxu,,,"[1099,1100,1101]",,0,0,21,0,SongLiao-1280-0-full-1099-base,"[""Anyang""]"
+pl:q308805,Yungang Grottoes,,,"[1099,1100,1101]",,15,0,0,24,Mongolia-1280-0-full-1099-base,"[""Yungang Grottoes""]"
+pl:q140345,Zagora,,,"[1099,1100,1101]",,6,0,0,27,Europe-1280-0-full-1099-base,"[""Zagora""]"
+pl:q60218,Zakros,-2000,,"[1099,1100,1101]",,0,0,0,18,Aegean-1280-0-full-1099-base,[]
+pl:q499552,Zhoukoudian Peking Man Site,,,"[1099,1100,1101]",,3,0,0,24,Mongolia-1280-0-full-1099-base,"[""Zhoukoudian Peking Man Site""]"
+pl:q11437550,Ōyu Stone Circles,,,"[1099,1100,1101]",,3,0,0,9,Goryeo-1280-0-full-1099-base,"[""Ōyu Stone Circles""]"
+pl:q1010335,Burkhan Khaldun,,,"[1099,1100,1101]",,6,0,0,12,Mongolia-1280-0-full-1099-base,"[""Burkhan Khaldun""]"
+pl:q130018,Denali,,,"[1099,1100,1101]",,6,0,0,6,Santiago-1280-0-full-1099-base,"[""Denali""]"
+pl:q306201,Devils Tower,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q2078034,Grand Teton,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q925252,Half Dome,,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q43512,K2,,,"[1099,1100,1101]",,6,0,0,9,Transoxiana-1280-0-full-1099-base,"[""K2""]"
+pl:q697119,Kahlenberg,,,"[1099,1100,1101]",,3,0,0,33,Europe-1280-0-full-1099-base,"[""Kahlenberg""]"
+pl:q1858056,Katahdin,,,"[1099,1100,1101]",,3,0,0,9,AtlanticFar-1280-0-full-1099-base,"[""Katahdin""]"
+pl:q621247,Kawagarbo,,,"[1099,1100,1101]",,6,0,0,9,Dali-1280-0-full-1099-base,"[""Kawagarbo""]"
+pl:q188698,Kīlauea,,,"[1099,1100,1101]",,6,0,0,6,Hawaii-1280-0-full-1099-base,"[""Kīlauea""]"
+pl:q131230,Mauna Kea,,,"[1099,1100,1101]",,6,0,0,6,Hawaii-1280-0-full-1099-base,"[""Mauna Kea""]"
+pl:q159762,Mauna Loa,,,"[1099,1100,1101]",,6,0,0,6,Hawaii-1280-0-full-1099-base,"[""Mauna Loa""]"
+pl:q1729630,Monte Cavo,,,"[1099,1100,1101]",,0,0,27,6,Europe-1280-0-full-1099-base,[]
+pl:q657225,Mount Elbert,,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q43105,Mount Elbrus,,,"[1099,1100,1101]",,21,0,0,30,Europe-1280-0-full-1099-base,"[""Mount Elbrus""]"
+pl:q134927,Mount Emei,,,"[1099,1100,1101]",,3,0,0,6,Dali-1280-0-full-1099-base,"[""Mount Emei""]"
+pl:q16990,Mount Etna,,,"[1099,1100,1101]",,12,0,0,30,Atlantic-1280-0-full-1099-base,"[""Mount Etna""]"
+pl:q513,Mount Everest,,,"[1099,1100,1101]",,9,0,0,12,Delhi-1280-0-full-1099-base,"[""Mount Everest""]"
+pl:q1537157,Mount Gongga,,,"[1099,1100,1101]",,6,0,0,9,Dali-1280-0-full-1099-base,"[""Mount Gongga""]"
+pl:q215516,Mount Helicon,,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q644965,Mount Heng (Hunan),,,"[1099,1100,1101]",,3,0,0,3,Dali-1280-0-full-1099-base,"[""Mount Heng""]"
+pl:q275662,Mount Hood,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q229107,Mount Kailash,,,"[1099,1100,1101]",,3,0,0,6,Delhi-1280-0-full-1099-base,"[""Mount Kailash""]"
+pl:q7296,Mount Kilimanjaro,,,"[1099,1100,1101]",,12,0,0,15,Swahili-1280-0-full-1099-base,"[""Mount Kilimanjaro""]"
+pl:q615337,Mount Mitchell,,,"[1099,1100,1101]",,0,0,0,6,AtlanticFar-1280-0-full-1099-base,[]
+pl:q80344,Mount Olympus,,,"[1099,1100,1101]",,12,0,0,36,Europe-1280-0-full-1099-base,"[""Mount Olympus""]"
+pl:q105261,Mount Parnassus,,,"[1099,1100,1101]",,0,0,0,30,Europe-1280-0-full-1099-base,[]
+pl:q194057,Mount Rainier,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q83497,Mount Rushmore,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q748355,Mount Shasta,,,"[1099,1100,1101]",,3,0,0,6,Santiago-1280-0-full-1099-base,"[""Mount Shasta""]"
+pl:q1140980,Mount Song,,,"[1099,1100,1101]",,0,0,0,18,SongLiao-1280-0-full-1099-base,[]
+pl:q4675,Mount St. Helens,,,"[1099,1100,1101]",,0,0,0,6,Santiago-1280-0-full-1099-base,[]
+pl:q216059,Mount Tai,,,"[1099,1100,1101]",,15,0,0,21,SongLiao-1280-0-full-1099-base,"[""Mount Tai""]"
+pl:q524,Mount Vesuvius,,,"[1099,1100,1101]",,0,0,0,39,Europe-1280-0-full-1099-base,[]
+pl:q572801,Mount Washington,,,"[1099,1100,1101]",,0,0,0,9,AtlanticFar-1280-0-full-1099-base,[]
+pl:q235539,Mount Whitney,,,"[1099,1100,1101]",,3,0,0,3,Santiago-1280-0-full-1099-base,"[""Mount Whitney""]"
+pl:q120314,Mount Wutai,,,"[1099,1100,1101]",,21,0,0,27,Mongolia-1280-0-full-1099-base,"[""Mount Wutai""]"
+pl:q630579,Muztagh Ata,,,"[1099,1100,1101]",,6,0,0,12,Steppe-1280-0-full-1099-base,"[""Muztagh Ata""]"
+pl:q665321,Pikes Peak,,,"[1099,1100,1101]",,0,0,0,3,Santiago-1280-0-full-1099-base,[]
+pl:q1518125,Qubbet el-Hawa,,,"[1099,1100,1101]",,9,0,0,15,NileHorn-1280-0-full-1099-base,"[""Qubbet el-Hawa""]"
+pl:q697937,Similaun,,,"[1099,1100,1101]",,27,0,0,39,Europe-1280-0-full-1099-base,"[""Similaun""]"
+pl:q609700,Stone Mountain,,,"[1099,1100,1101]",,0,0,0,6,AtlanticFar-1280-0-full-1099-base,[]
+pl:q193401,Cape Canaveral,,,"[1099,1100,1101]",,9,0,0,9,Caribbean-1280-0-full-1099-base,"[""Cape Canaveral""]"
+pl:q4092,Cape of Good Hope,,,"[1099,1100,1101]",,12,0,0,12,Cape-1280-0-full-1099-base,"[""Cape of Good Hope""]"
+pl:q202487,Areopagus,,,"[1099,1100,1101]",,0,0,30,0,Europe-1280-0-full-1099-base,"[""Athens""]"
+pl:q194103,Aventine Hill,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q34925,Capitoline Hill,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q1611219,Munichia,,,"[1099,1100,1101]",,0,0,30,0,Europe-1280-0-full-1099-base,[]
+pl:q200642,Palatine Hill,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q550215,Pincian Hill,,,"[1099,1100,1101]",,0,0,33,0,Europe-1280-0-full-1099-base,[]
+pl:q1053000,Vatican Hill,,,"[1099,1100,1101]",,0,0,0,33,Europe-1280-0-full-1099-base,[]
+city:1159151595,Beijing,,,"[1099,1100,1101]","[[1199,1201,""Zhongdu"",""Q956""],[1399,1401,""Beiping"",""Q956""]]",0,0,0,0,,[]
+city:1159151577,London,47,,"[1099,1100,1101]",,0,33,0,0,Europe-1280-0-full-1099-base,"[""London""]"
+city:1159151593,Rome,-753,,"[1099,1100,1101]",,0,33,0,0,Europe-1280-0-full-1099-base,[]
+city:1159151545,Athens,,,"[1099,1100,1101]",,0,30,0,0,Europe-1280-0-full-1099-base,"[""Athens""]"
+city:1159151203,Jerusalem,-3300,,"[1099,1100,1101]",,0,0,0,0,,[]
+city:1159149967,Kyoto,794,,"[1099,1100,1101]",,0,0,0,0,,[]
+city:1159149553,Ryazan,1095,,"[1099,1100,1101]",,0,0,0,0,,[]
+city:1159148319,Melaka City,,,"[1099,1100,1101]",,0,0,0,0,,[]

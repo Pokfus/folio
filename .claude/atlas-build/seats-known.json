@@ -250,6 +250,22 @@
     "why": "the raw row leaves it 312.5 km outside"
    }
   ],
+  "pol:liao_dynasty|Kaesong|card": [
+   {
+    "cause": "source",
+    "years": [
+     [
+      1097,
+      1097
+     ],
+     [
+      1101,
+      1101
+     ]
+    ],
+    "why": "the raw row leaves it 158.3 km outside"
+   }
+  ],
   "pol:makuria|Old Dongola|capital": [
    {
     "cause": "source",

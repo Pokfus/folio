@@ -18,9 +18,8 @@
         state's fill is the land colour. A PEOPLE (the Scythians over the Black Sea, 450 BCE) is handed to the renderer in the same neutral ink as every
         other people (`probeAt().peopleFill`), and its pixels are that ink's stipple over the land: the per-channel darkening at every sampled pixel
         agrees across the channels (an achromatic ink multiplied over the land), where a hue would pull one channel apart from the others.
-     2  THE EMPTY LAND (2026-10-18: "areas of the map that do not have any states or peoples or anything should be 50 % darker, like in Atlas v1"; since
-        2026-10-25 on the Personal Atlas only — on Map the factor EMPTY_K is 1, so read "half" below as "the land"): at Europe in 1500, light theme and folio's night, every flat window of land the ID pass puts under NO state and NO people reads at
-        half the land's luminance (HIST_DIM = 0.5, ±3 %) while a state's reads at the land's; under a people (the Scythians, 450 BCE) the ground
+     2  THE EMPTY LAND: in Europe in 1500, the ground under no state or people is visibly darker than the grey states in both themes.
+        Section 4 checks the same dimming with the relief and biome layers. Under a people (the Scythians, 450 BCE) the ground
         between the dots is NOT darkened (the brightest quarter of its pixels is the land); in the present day nothing darkens (every land window, the
         Antarctic included, is the land); and in every light theme a name over the darker land keeps its contrast — the ink on its paper halo ≥ 7:1, the halo on the
         darker land ≥ 3:1 (`contrastAudit`; the ink against the darker land itself is reported: 2.9–3.7:1 at half the luminance).
@@ -151,11 +150,10 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     await ctx.close();
   }
 
-  /* 2026-10-25 (the owner: "random squares or blocky patches missing"): the darkening is the PERSONAL Atlas's only — on Map, where this suite runs, the land no state
-     covers is the land, like a state's (test-atlas-personal.js and test-atlas-popups.js keep the Personal darkening) */
-  const EMPTY_K = 0.88;   // HIST_DIM_MAP (2026-11-29: slightly darker on Map and Full; 1 from 2026-10-25, 0.5 before)
-  sect("2) on Map the land no state or people covers is slightly darker (EMPTY_K; Personal's darkening is 0.5); a state's is its slot colour; a people's and the present day's are the land");
+  const emptyScale = (night) => night ? 0.88 : 0.65;
+  sect("2) on Map uncovered land is darker than a state's fill in both themes, with peoples and the present day spared");
   for (const night of [false, true]) {
+    const EMPTY_K = emptyScale(night);
     const th = night ? "folio night" : "folio light";
     const { ctx, page } = await openAtlas(browser, [960, 640], night);
     const land = await A(page, (c) => c.palette().land.map((v) => Math.round(v * 255)));
@@ -168,6 +166,9 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     check(`${th}: every one reads at the land's luminance (${EMPTY_K} ± 0.03): ${empty.length - offE} of ${empty.length}`, empty.length >= 20 && offE === 0, ratios.length ? `min ${Math.min(...ratios).toFixed(3)} max ${Math.max(...ratios).toFixed(3)}` : "");
     const want2 = await slotWant(page, [...new Set(states.map((r) => r.state))]);
     const offS = states.filter((r) => !want2[r.state] || !near(r.rgb, want2[r.state], 2)).length;
+    // Compare the rendered fills directly. At 0.88 in daylight the two were almost identical.
+    const gap = Math.min(...states.map((r) => lum(r.rgb))) - Math.max(...empty.map((r) => lum(r.rgb)));
+    check(`${th}: states are at least 30 levels lighter than uncovered land`, states.length && empty.length && gap >= 30, gap.toFixed(1));
     check(`${th}: a state's ground is its own slot colour over the land, never darkened (${states.length - offS} of ${states.length} windows)`, states.length >= 6 && offS === 0);
     // under a people: the land between the dots
     await viewAt(page, 34, 45, 4, -450); await pixels(page);
@@ -275,12 +276,13 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
      under no state and no people, the 3 x 3 block of the GL canvas is compared with the same block of the present-day frame:
        · inside a state: equal (every channel within 1 level) — before the change a state was the land colour at alpha 0.42 over the relief, so every hillside inside it was
          pulled toward the flat land (the grey wash the owner saw: the hills of Yunnan differed by tens of levels);
-       · under no state and no people: EMPTY_K of it (every channel within 3 levels; 1 on Map since 2026-10-25, 0.5 before) — the darker land of the colours thread, relief and all;
+       · under no state and no people: EMPTY_K of it (every channel within 3 levels), relief and all;
        · and the share of probed state points that are NOT flat land is reported, so a run on a view with no relief cannot pass for free (>= 15 % of the state windows must
          differ from the flat land colour by more than 8 levels with the relief on). */
   /* the biomes (2026-12-05): with the tint on — relief off is what a reader has by default — the land pass runs and a state's fill is laid over it by the relief's rule (atlas.js `relOn`), so those
      two runs use the relief's sum (one straight map per state and channel); the present-day frame of the same view carries the same tint, so "the same place with no state" still holds */
   for (const night of [false, true]) for (const [relief, biomes] of [[true, false], [false, false], [false, true], [true, true]]) {
+    const EMPTY_K = emptyScale(night);
     const th = (night ? "folio night" : "folio light") + ", relief " + (relief ? "on" : "off") + (biomes ? ", biomes on" : "");
     const { ctx, page } = await openAtlas(browser, [960, 640], night);
     await A(page, (c, r) => c.setLayers({ relief: r[0], biomes: r[1] }), [relief, biomes]);
@@ -289,7 +291,8 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     await pixels(page); await page.evaluate(() => { window.__pxHist = window.__px; });
     const rows = await scan(page, 36);
     const slots4 = await slotRaw(page, [...new Set(rows.filter((r) => r.state).map((r) => r.state))]);
-    await A(page, (c) => c.spotlight(false));   // the reference is the land with NOTHING over it: today's countries carry Spotlight's slots too since its second pass
+    // Sample bare terrain. A modern border close in colour to the night vegetation can escape lineNear.
+    await A(page, (c) => { c.spotlight(false); c.setLayers({ borders: false }); });
     await viewAt(page, 108, 32, 10, 2026);
     await pixels(page); await page.evaluate(() => { window.__pxNow = window.__px; });
     await A(page, (c) => c.spotlight(true));

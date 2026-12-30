@@ -25360,6 +25360,114 @@
     ],
     "minInsideM": 10
    }
+  },
+  {
+   "id": "audit-1100-england",
+   "series": "england",
+   "name": "Norman England",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4744.1 for Henry I after the death of William II.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §4"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1146": "ec6b4a43895e02dd368b12a47297e71b3ea9cc11364d7f9708d9c42bc1d85e32"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4744.1",
+    "point": [
+     -1.566879936289435,
+     52.95635986328125
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1100,
+    1105
+   ]
+  },
+  {
+   "id": "audit-1100-normandy",
+   "series": "normandy",
+   "name": "Norman England",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4744.0 for Robert Curthose after his return from crusade.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §4"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1146": "ec6b4a43895e02dd368b12a47297e71b3ea9cc11364d7f9708d9c42bc1d85e32"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4744.0",
+    "point": [
+     0.04191838831766104,
+     49.11751174926758
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1100,
+    1105
+   ]
+  },
+  {
+   "id": "audit-1100-leon-castile",
+   "series": "leon_castile",
+   "name": "Kingdom of Castile",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4727.1 for Alfonso VI outside the lordship of Valencia.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §5"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1110": "6006d1c6dfaed98f1314a4160a4a3e026c83c1ef3500571384516116e9822f59"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4727.1",
+    "point": [
+     -5.401756795354349,
+     41.65179443359375
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1099,
+    1101
+   ]
+  },
+  {
+   "id": "audit-1100-valencia",
+   "series": "valencia",
+   "name": "Kingdom of Castile",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4727.0 for the lordship of Rodrigo Díaz and Jimena before the evacuation.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §5"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1110": "6006d1c6dfaed98f1314a4160a4a3e026c83c1ef3500571384516116e9822f59"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4727.0",
+    "point": [
+     -0.7242601299493404,
+     39.8699893951416
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1099,
+    1101
+   ]
   }
  ]
 }
