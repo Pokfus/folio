@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2445 · ongoing.** 18,610 terms, 462 complete, 589 in research, 194 blocked, 17,365 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2446 · ongoing.** 18,695 terms, 461 complete, 590 in research, 194 blocked, 17,450 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+The first 100 open Palaeontology slots through `pal-140` each have one glossary match. They add 85 terms and update 14. The remaining card, `pal-112`, reuses *Amber* unchanged. Its previous sign-off is preserved in the review history. The new card link awaits a desktop and phone check. *Argon dating* covers both potassium–argon dating and the argon–argon method on `pal-091`.
+
+The 24 geological headings give the interval or age of the subject or deposit. *Ancient DNA* retains the date of the first recovery, now supported by the 1984 quagga paper. The other 75 terms have no single defining date. The new cards have 75 dedicated article links and the corresponding terms have 74. The shared argon entry covers two methods with separate articles.
+
+Fifty-two cards share an illustration with their glossary entries, including six existing images. Repeated searches left 48 without a verified, distinct illustration. The open numbers are 010, 012–016, 020, 024, 026, 036–042, 050, 055, 059–060, 067, 081, 083–084, 095–103, 106–107, 113, 115–116, 118–122, 124–125, 127–128 and 136.
 
 Economics cards `ec-101`–`ec-200` each have one unambiguous glossary match. They add 97 terms to the screening queue, revise the definitions and sources for *Principal–agent problem* and *Monopoly*, and reuse *Bounded rationality* from Psychology. The broader *Elasticity* entry no longer claims the alias *elastic demand*, which now opens the entry for `ec-102`.
 
