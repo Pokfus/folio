@@ -21338,7 +21338,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Diocletian's_Palace": "305 CE",
 "Conference_of_Carnuntum": "308 CE",
 "Battle_of_the_Milvian_Bridge": "312 CE",
-"Labarum": "327 CE",
+"Labarum": "In use by 327 CE",
 "Edict_of_Milan": "313 CE",
 "Los_Angeles": "Founded 1781",
 "Houston": "Founded 1836",
@@ -23410,7 +23410,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Guhyeong_of_Geumgwan_Gaya": "r. 521–532",
 "Garakguk-gi": "1075–1084",
 "Eleusis_Amphora": "c. 670–650 BCE",
-"Lady_of_Auxerre": "c. 640–620 BCE",
+"Lady_of_Auxerre": "c. 640 – 620 BCE",
 "New_York_Kouros": "c. 610–580 BCE",
 "Kleobis_and_Biton": "c. 580 BCE",
 "Sophilos_Dinos": "c. 580 BCE",
@@ -27784,7 +27784,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Friedmann_equations": "First published in 1922",
 "Hubble_sequence": "Classification published in 1926",
 "Coma_Cluster": "Missing mass inferred in 1933",
-"Kyphi": "Oldest surviving recipe c. 1550 – 1500 BCE"
+"Kyphi": "Oldest surviving recipe c. 1550 – 1500 BCE",
+"Lakes_and_rivers_of_Titan": "Northern lakes imaged by radar on 21 July 2006"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

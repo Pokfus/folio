@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2483 · ongoing.** 18,793 terms, 607 complete, 444 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2484 · ongoing.** 18,793 terms, 610 complete, 441 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-010 at Labarum, Lady of Auxerre and Lakes and rivers of Titan. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-010 at Lararium, Lateran Obelisk and Lead (metal). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1382,3 +1382,9 @@ The Kuiper belt stays undated. The first observations reported in IAU Circular 5
 All three popups have 104 words and together cite 13 open works. Tested the readers in both themes at 1280 and 390 pixels, including both Kritios cards. All 14 rows have explicit and inferred support. Added honey and raisins to disambiguate the inferred Plutarch marker. The branch now has 2,380 inferred and 1,873 reader gaps.
 
 Of 18,793 entries, 607 are complete, 444 in research, 194 blocked and 17,548 screened only. Objects have 490 complete, 328 in research and 208 screened only. Restored 327 approvals with 570 reassessments left, including 126 blocked. Next in object-010 (32 complete, 7 in research and 1 screened only) are Labarum, Lady of Auxerre and Lakes and rivers of Titan.
+
+**30 December 2026 · 1.2484 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · The labarum, the Lady of Auxerre and Titan’s lakes.** Separated the battle on 28 October 312 CE from the standard attested by 327 and Eusebius’s later biography. Corrected the coin legend against CNG. The Louvre’s 640–620 BCE interval is unchanged in substance. Its June 1909 inventory entry dates neither the sculpture nor its discovery. Eleutherna remains tentative. The museum’s original and university cast have different catalogue ranges.
+
+Cassini obtained the northern lake radar images on 21 July 2006. Preserved the distinction between the Ligeia scans, the eastern shore of Kraken on 21 August 2014 and the smaller lakes on 22 April 2017. Checked the NASA credits and adaptation of the 2004–13 mosaic. The geography is extraterrestrial. Rechecked the labarum guard against the legacy matcher and removed the stray link from radar pulses to legumes. All nine detail rows have both kinds of citation support. These three definitions cite 12 open works.
+
+Of 18,793 entries, 610 are complete, 441 in research, 194 blocked and 17,548 screened only. Objects have 493 complete, 325 in research and 208 screened only. Restored 330 approvals with 567 reassessments left, including 126 blocked. Next in object-010 (35 complete, 4 in research and 1 screened only) are Lararium, Lateran Obelisk and Lead (metal).
