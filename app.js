@@ -593,6 +593,56 @@
     if (id === "in-666" && label === "Left for Bihar") return "After the " + term + ", Gandhi left his camp at Haimchar on " + blank + " to help victims of the attacks on Muslims in Bihar.";
     if (id === "wh-015" && label === "In use") return "Archaeologists trace the use of " + term + " over the span " + blank + ", from the earliest flaked stones in Kenya to modern experiments in making stone tools.";
     if (id === "wh-836" && label === "Date") return "At the " + term + " on " + blank + ", near the village of Palashi north of Calcutta, Clive’s force of about 3,000 men faced an army many times its size.";
+    if (id === "ps-001") {
+      if (label === "As a science") return "In the " + blank + ", " + term + " gained recognition as an independent academic discipline, taking up questions about the mind that philosophers had long studied.";
+      if (label === "First institute") return "In " + blank + ", Wilhelm Wundt founded the world’s first institute for experimental " + term + " in Leipzig, four years after he began lecturing there.";
+    }
+    // An “As …” caption can date a career, a publication or even the first use of a name.
+    if (id === "gr-654") {
+      if (label === "As painter") return "During " + blank + ", " + term + " worked as a red-figure vase painter in Athens, where he painted a mixing bowl showing Herakles strangling the giant Antaios.";
+      if (label === "Sarpedon bowl") return "On a mixing bowl dating to " + blank + ", the Athenian vase painter " + term + " depicted Sleep and Death lifting the body of Sarpedon as the god Hermes watched.";
+      if (label === "As potter") return "After his career as a vase painter, " + term + " ran a pottery workshop in Athens during " + blank + ", signing cups decorated by younger artists.";
+    }
+    if (id === "cnh-286" && label === "As a god") return "In " + blank + ", the Ming court granted the rank of emperor to " + term + ", a general whom people across China worshipped as a god.";
+    if (id === "cnh-300" && label === "As a group") return "The earliest surviving texts to name the " + term + " date from the " + blank + ", although scholars doubt that the seven writers ever met as a group.";
+    if (id === "us-300" && label === "As a book") return "In " + blank + ", all 85 essays in the " + term + " were collected in two volumes titled The Federalist after most had appeared in newspapers.";
+    if (id === "us-523" && label === "As a book") return "On " + blank + ", a Boston publisher issued Harriet Beecher Stowe’s " + term + " in two volumes before the last instalment appeared in The National Era.";
+    if (id === "us-964" && label === "As a book") return "After appearing in three parts in The New Yorker, Rachel Carson’s " + term + " came out as a book on " + blank + ", warning readers about the dangers of pesticides.";
+    if (id === "eg-483" && label === "As pharaohs") return "Rulers from the " + term + " reigned as pharaohs of Egypt during " + blank + ", the period usually assigned to Egypt’s 25th Dynasty.";
+    if (id === "eg-532" && label === "As pharaoh") return "After defeating Psamtik III at Pelusium, the Persian king " + term + " ruled Egypt as pharaoh during " + blank + ", founding its 27th Dynasty.";
+    if (id === "wh-261" && label === "In China") return "The horse-drawn " + term + " first appeared in China in " + blank + ", arriving from the northern steppes towards the end of the Shang dynasty.";
+    if (id === "wh-261" && label === "Earliest") return "The earliest firm evidence for the " + term + " comes from Sintashta graves dating to " + blank + ", where archaeologists found traces of spoked wheels alongside pairs of horses.";
+    if (id === "in-875") {
+      if (label === "Anti-nautch") return "In " + blank + ", Christian missionaries in Madras began a campaign against temple and court dancing, including the dances a " + term + " performed before a deity.";
+      if (label === "Madras ban") return "A law passed in Madras in " + blank + " made it illegal to dedicate a girl to the service of a Hindu temple as a " + term + " dancer.";
+    }
+    if (id === "cnh-009" && label === "Classic telling") return "In " + blank + ", Sima Qian described the Yellow Emperor’s victory over Chiyou at the " + term + " in the first chapter of his Shiji.";
+    if (id === "gr-780") {
+      if (label === "Founding") return "In " + blank + ", Seleucus I founded " + term + " on the banks of the Orontes in northern Syria and settled it with people from nearby Antigonia.";
+      if (label === "Capital") return "By " + blank + ", " + term + " was the capital of the Seleucid empire, home to the royal court and the largest mint in the kingdom.";
+      if (label === "Roman rule") return "When the Roman general Pompey took control of Syria in " + blank + ", the Greek city of " + term + " became the capital of the new province.";
+    }
+    if (id === "ru-340" && label === "Coup") return "On " + blank + " by the Julian calendar, the guards of Saint Petersburg staged the " + term + " that replaced Emperor Peter III with his wife Catherine II.";
+    if (id === "ru-340" && label === "Gregorian") return "On " + blank + " by the Gregorian calendar, guards in Saint Petersburg overthrew Peter III in the " + term + " that brought Catherine II to the throne.";
+    if (id === "jp-956" && label === "Inoue lectures") return "In lectures published during " + blank + ", the Buddhist philosopher Inoue Enryō examined more than 400 mysteries and helped popularise the word " + term + " in Japan.";
+    if (id === "jp-358" && label === "Counted") return "In " + blank + ", Alessandro Valignano estimated that the " + term + " numbered 150,000 in Japan, roughly a quarter of all the Christians in Asia.";
+    if (id === "jp-358" && label === "At the ban") return "When the Tokugawa government banned Christianity in " + blank + ", Japan had nearly 300,000 " + term + ", many of whom continued to practise their faith in secret.";
+    if (id === "jp-358" && label === "Claimed") return "By the time Francis Xavier left Japan in " + blank + ", the Jesuits claimed that the " + term + ", Japan’s converts to Catholicism, numbered 1,000.";
+    if (id === "wh-738") {
+      if (label === "Denkyira beaten") return "Dutch reports date Osei Tutu’s victory over Denkyira at Feyiase to " + blank + ", a turning point in the rise of the " + term + " in present-day Ghana.";
+      if (label === "Governor slain") return "In " + blank + ", the army of the " + term + " killed the British governor Sir Charles MacCarthy, two years before its defeat at Dodowa.";
+      if (label === "Palace burned") return "British troops burned the royal palace of the " + term + " in " + blank + " after taking Kumasi during the war over the port of Elmina.";
+    }
+    if (id === "rm-246" && label === "Date") return "The " + term + " in " + blank + " ended the Greek campaign of Antiochus III at the pass where Leonidas and his Spartans had faced the Persians.";
+    if (id === "rm-261") {
+      if (label === "First landing") return "The " + term + " began in " + blank + " when Gnaeus Scipio landed at Emporium during the war against Hannibal and secured the coast as far as the Ebro.";
+      if (label === "Two provinces") return "During the " + term + ", two praetors drew lots in " + blank + " to decide who would govern Hispania Citerior and who would govern Hispania Ulterior.";
+      if (label === "Numantia fell") return "During the " + term + ", Scipio Aemilianus forced Numantia to surrender in " + blank + " by cutting off the food supply to the town.";
+      if (label === "Cantabrian wars") return "The Cantabrian Wars of " + blank + " completed the " + term + " by bringing the northern mountains under Roman rule in campaigns led in part by Augustus.";
+    }
+    if (id === "rm-629" && label === "Checked Attila") return "When Attila invaded Gaul in " + blank + ", " + term + " joined forces with the Visigoths to face the Huns on the Catalaunian Plains.";
+    if (id === "gr-849" && label === "First treaty") return "Under the first treaty of the " + term + ", signed in " + blank + ", Queen Teuta agreed to pay tribute to Rome and give up most of Illyria.";
+    if (id === "astro-569" && label === "Detected") return "On " + blank + ", the Big Ear radio telescope in Ohio picked up the " + term.replace("Wow!", "“Wow!”") + ", a burst of radio emission that lasted about 72 seconds.";
     if (id === "ps-278" && label === "Operation") return "To control his epileptic seizures, " + term + " underwent an operation on " + blank + " that left him unable to form new memories of facts and events.";
     if (id === "jp-583" && label === "Six-year course") return "Under the school system created by the " + term + ", the Japanese government decided in " + blank + " to extend compulsory schooling from four years to six.";
     if (id === "ps-064" && label === "Chomsky's review") return "Noam Chomsky challenged " + term + " in a review published in " + blank + ", arguing that reinforcement could not explain how children learn language.";
@@ -1174,16 +1224,22 @@
       if (!s.toLowerCase().includes(title.toLowerCase())) continue;
       const weight = i <= 1 ? 4 : 0;
       const variants = [s];
+      // A clause lifted out of a longer sentence needs to stand on its own.
+      // Keep the original sentence intact when it opens with e.g. “When …, …”.
+      const addClause = clause => {
+        if (/^(?:and|or|but|who|whom|whose|which|that|when|where|while|if|unless|though|although|because|since|until|as)\b/i.test(clause)) return;
+        variants.push(cap(clause));
+      };
       const core = s.replace(/^[^,]{4,}, (?=(?:the |a |an )?[^,]*\b(?:is|are|has|had|was|were|became|made|led|won|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b)/, "");
-      if (core !== s && core.toLowerCase().includes(title.toLowerCase()) && !/^(?:and|or|who|which|a |an |then|before|during|after|when|but|as|while|if)\b/.test(core)) variants.push(cap(core));
+      if (core !== s && core.toLowerCase().includes(title.toLowerCase()) && !/^(?:a |an |then|before|during|after)\b/.test(core)) addClause(core);
       const undated = s.replace(/ (?:in|on|by|from|during|until|after|before) (?:about |around )?(?:\d{4}|\d+ (?:BCE|CE))(?=,| and | but |$)/g, "");
       if (undated !== s) variants.push(undated);
       const idx = s.toLowerCase().indexOf(title.toLowerCase());
       if (idx > 4 && /, (?:the |a |an )?$/i.test(s.slice(0, idx)) && /^ (?:is|are|has|had|was|were|became|made|led|won|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b/.test(s.slice(idx + title.length))) {
-        variants.push(cap(s.slice(s.lastIndexOf(", ", idx) + 2)));
+        addClause(s.slice(s.lastIndexOf(", ", idx) + 2));
       }
       const main = s.match(/, ((?:the |a |an )?[^,]+)$/i);
-      if (main && main[1].toLowerCase().includes(title.toLowerCase())) variants.push(cap(main[1]));
+      if (main && main[1].toLowerCase().includes(title.toLowerCase())) addClause(main[1]);
       const shorter = s.replace(/, (?:a |an |who |which |where |the |known |named |called |then |now |born |at |in |as |one of )[^,:;]+, /g, " ");
       if (shorter !== s) variants.push(shorter);
       for (const v of variants) {
@@ -1301,7 +1357,8 @@
       if (verb) link(verb);
       if (event === "World Heritage") note("given World Heritage status " + time);
       if (person && (titles.test(low) || / (?:Guru|chief|head|editor|president|secretary|director|commander)$/.test(field))) link("served as " + (/^(?:[A-Z]|Sikh)/.test(field) ? field : low));
-      if (/^(?:in|on|under|at|near|back in|with|as) /.test(low)) link(past + " " + low);
+      if (/^as /.test(low)) passive("known " + low);
+      if (/^(?:in|on|under|at|near|back in|with) /.test(low)) link(past + " " + low);
       if (/^(?:from|by) /.test(low)) note("recorded " + low + " " + time);
       if (/^(?:in|by|from|on|until|to|at|after|before)$/.test(last)) note(relative + (active.test(first) ? "" : past + " ") + low + " " + blank);
       if (/^to /.test(low)) link("went " + low);
