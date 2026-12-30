@@ -17439,42 +17439,10 @@
     ]
   },
   "Gordian_Knot": {
-    "reviewedOn": "2026-12-26",
-    "digest": "3b97388f669aba3f4001",
-    "cardDigest": "2f645ac1b4d85b078f08",
-    "status": "research",
-    "action": "improved",
-    "description": "improved",
-    "facts": "ok",
-    "citations": "improved",
-    "links": "ok",
-    "wiki": "ok",
-    "image": "improved",
-    "imageCheck": "ok",
-    "imageChange": "added",
-    "atlas": "ok",
-    "window": "na",
-    "windowChange": "na",
-    "date": "ok",
-    "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
-    "related": "ok",
-    "notes": "Compared Arrian II.3 and Plutarch 18 on the prophecy and the pin. Burke gives spring 333 and Penn the idiom. Gordionproject’s CC BY-SA 4.0 photograph locates the story on gr-714 without claiming the knot survives. The legendary fastening is distinct from mapped Gordium.",
-    "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
-  },
-  "Goryeo_ware": {
-    "reviewedOn": "2026-12-26",
-    "digest": "84b4e337944d3cdbc2b1",
-    "cardDigest": "b094e4d7d009be359ec6",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "fbe17cf7c8e441843b4a",
+    "cardDigest": "ac280f4c35b59bc1cd39",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -17483,24 +17451,96 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Jeong describes ware and kilns. Xu Jing’s chapter on vessels describes colour and workmanship. Dropped the unavailable paper. Compared ko-350 and ko-351. Hiart’s CC0 Honolulu ewer shows a later example. No locator for pottery.",
+    "notes": "Burke dates the visit to spring 333 BCE. Compared Arrian 2.3, Plutarch 18, Justin 11.7 and Curtius 3.1 for the wagon, kingship, prize and two ways of undoing the knot. Kept the accompanying Plutarch passage and the Gordion pin on gr-714. The CC BY-SA 4.0 photograph by Gordionproject shows the citadel in 2015, not a surviving wagon. No separate window for the legend.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3b97388f669aba3f4001",
+        "cardDigest": "2f645ac1b4d85b078f08",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared Arrian II.3 and Plutarch 18 on the prophecy and the pin. Burke gives spring 333 and Penn the idiom. Gordionproject’s CC BY-SA 4.0 photograph locates the story on gr-714 without claiming the knot survives. The legendary fastening is distinct from mapped Gordium.",
+        "issues": []
+      }
+    ]
+  },
+  "Goryeo_ware": {
+    "reviewedOn": "2026-12-30",
+    "digest": "4c37547aef0f478bc812",
+    "cardDigest": "054a22db8506510cb713",
+    "status": "complete",
+    "action": "improved",
+    "description": "improved",
+    "facts": "improved",
+    "citations": "improved",
+    "links": "ok",
+    "wiki": "ok",
+    "image": "improved",
+    "imageCheck": "ok",
+    "imageChange": "metadata",
+    "atlas": "ok",
+    "window": "na",
+    "windowChange": "na",
+    "date": "improved",
+    "tags": "ok",
+    "aliases": "ok",
+    "cards": "improved",
+    "related": "ok",
+    "notes": "The Met gives 918–1392 for Goryeo. Earlier wares had Chinese precedents. Xu Jing’s chapter 32 praises the burner. His visit in 1123 and Mun Gong-yu’s death in 1159 supply context, not firing dates. Checked the palace sample of 1,089 sherds in Chung and colleagues, and compared the inlay on ko-351. Hiart’s CC0 photograph shows Honolulu 3179.1, a later ewer. No common site for a dynasty’s ceramics.",
+    "issues": [],
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "84b4e337944d3cdbc2b1",
+        "cardDigest": "b094e4d7d009be359ec6",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Jeong describes ware and kilns. Xu Jing’s chapter on vessels describes colour and workmanship. Dropped the unavailable paper. Compared ko-350 and ko-351. Hiart’s CC0 Honolulu ewer shows a later example. No locator for pottery.",
+        "issues": []
+      }
+    ]
   },
   "Grave_goods": {
     "reviewedOn": "2026-12-26",
@@ -17528,10 +17568,10 @@
     "issues": []
   },
   "Great_Mendes_Stela": {
-    "reviewedOn": "2026-12-26",
-    "digest": "33653ea81e15fc7557cb",
+    "reviewedOn": "2026-12-30",
+    "digest": "8b191505241a00ded725",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -17549,15 +17589,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Read Cairo CG 22181 on the temple and Pachons. Publisher refused the PDF. Magnelli and Senesi’s deposited bilingual abstract explicitly proposes June 268 from a different text. Separate that debate from the date of the slab. Checked gr-776. No verified image of this particular stela. The slab is distinct from Mendes.",
+    "notes": "Birch’s Cairo CG 22181 puts the report of temple completion in year 21, c. 264 BCE, distinct from the consecration in Pachons of year 15. Van Oppen discusses 270 and 268 BCE and Lendering gives 268. The proposed tenth day is restored text and neither death year is secure. Replaced the abstract-only lead. No verified reusable photograph of this exact slab. It is not the city of Mendes.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "33653ea81e15fc7557cb",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read Cairo CG 22181 on the temple and Pachons. Publisher refused the PDF. Magnelli and Senesi’s deposited bilingual abstract explicitly proposes June 268 from a different text. Separate that debate from the date of the slab. Checked gr-776. No verified image of this particular stela. The slab is distinct from Mendes.",
+        "issues": []
+      }
+    ]
   },
   "Great_Red_Spot": {
     "reviewedOn": "2026-12-26",

@@ -943,7 +943,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Miletus: Date | Summer 334 BCE | Arrian, The Anabasis of Alexander 1.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-712`) |
 | siege of Miletus: Afterwards | Lost to the Persians again, until 332 BCE | Arrian, The Anabasis of Alexander 1.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-712`) |
 | siege of Halicarnassus: Date | Autumn 334 BCE | Arrian, The Anabasis of Alexander 1.20–23 and 2.5, trans. E. J. Chinnock (London:… (`gr-713`) |
-| Gordian Knot: Undone | Spring 333 BCE, by Alexander | Brendan Burke, “Anatolian Origins of the Gordian Knot Legend,” Greek, Roman, and… (`gr-714`) |
+| Gordian Knot: Visit | Spring 333 BCE, by Alexander | Brendan Burke, “Anatolian Origins of the Gordian Knot Legend,” Greek, Roman, and… (`gr-714`) |
 | battle of Issus: Date | Autumn 333 BCE, about November | Arrian, The Anabasis of Alexander 2.6–14, trans. E. J. Chinnock (London: Hodder and… (`gr-715`) |
 | Darius III: Birth | c. 380 BCE | Diodorus Siculus, Library of History 17.5, trans. C. Bradford Welles, Loeb… (`gr-716`) |
 | Darius III: Became king | c. autumn 336 BCE, after the killing of Arses | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
