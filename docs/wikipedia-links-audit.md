@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11663 | the title is the article |
-| `redirect-variant` | 615 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11720 | the title is the article |
+| `redirect-variant` | 630 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1129 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1132 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 289 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 294 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 1710 | nothing matched; no link |
+| `none` | 1730 | nothing matched; no link |
 
-**13548 of 15682 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13623 of 15782 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1129)
+## Redirected to a differently named article — check each (1132)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -697,11 +697,14 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-973` **Korean television drama** → [Korean drama](https://en.wikipedia.org/wiki/Korean_drama) (from `Korean television drama`)
 - `ko-979` **kimjang** → [Gimjang](https://en.wikipedia.org/wiki/Gimjang) (from `Kimjang`)
 - `ko-995` **Seoul Capital Area** → [Seoul metropolitan area](https://en.wikipedia.org/wiki/Seoul_metropolitan_area) (from `Seoul Capital Area`)
+- `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
 - `pal-048` **intraspecific variation** → [Polymorphism (biology)](https://en.wikipedia.org/wiki/Polymorphism_(biology)) (from `Intraspecific variation`)
 - `pal-052` **geological timescale** → [Geologic time scale](https://en.wikipedia.org/wiki/Geologic_time_scale) (from `Geological timescale`)
+- `pal-092` **potassium–argon dating** → [K–Ar dating](https://en.wikipedia.org/wiki/K%E2%80%93Ar_dating) (from `Potassium–argon dating`)
+- `pal-114` **asphalt seeps** → [Tar pit](https://en.wikipedia.org/wiki/Tar_pit) (from `Asphalt seeps`)
 - `pal-637` **Dinosauria** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Dinosauria`)
 - `pal-645` **non-avian dinosaur** → [Dinosaur](https://en.wikipedia.org/wiki/Dinosaur) (from `Non-avian dinosaur`)
 - `pal-661` **vertebral column** → [Spinal column](https://en.wikipedia.org/wiki/Spinal_column) (from `Vertebral column`)
@@ -1458,7 +1461,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (289)
+## Section redirects — no dedicated page (294)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1629,6 +1632,11 @@ Wikipedia treats these as part of another article. No link.
 - `ko-937` **Korean Buddhist art** — `Korean Buddhist art` only redirects into `Buddhist art#Korea`
 - `ko-938` **Korean sculpture** — `Korean sculpture` only redirects into `Korean art#Ceramics and sculpture`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
+- `pal-083` **index fossil** — `Index fossil` only redirects into `Biostratigraphy#Index fossils`
+- `pal-109` **pyritisation** — `Pyritization` only redirects into `Permineralization#Pyritization`
+- `pal-115` **natural mummification** — `Natural mummification` only redirects into `Mummy#Natural`
+- `pal-116` **subfossil** — `Subfossil` only redirects into `Fossil#Subfossils`
+- `pal-118` **preservation potential** — `Preservation potential` only redirects into `Taphonomy#Taphonomic biases in the fossil record`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
 - `pal-666` **ossified tendons** — `Ossified tendons` only redirects into `Tendon#Ossified tendons`
@@ -1752,7 +1760,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1710)
+## No article found (1730)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3033,7 +3041,27 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-994` **South Korean workplace culture** — search suggests `Karina (South Korean singer)`, `Drinking culture of Korea`, `Korean Confucianism`, `North Koreans in South Korea`, `Feminism in South Korea`
 - `ko-996` **South Korean apartment complexes** — search suggests `Demographics of South Korea`, `Economy of South Korea`, `Trigger (South Korean TV series)`, `Housing in South Korea`, `Apartment 404`
 - `ko-999` **Seollal and Chuseok** — search suggests `Public holidays in South Korea`, `Culture of South Korea`, `South Korean won`, `List of Korean traditional festivals`, `Culture of Korea`
+- `pal-003` **body fossils and trace fossils** — search suggests `Trace fossil`, `Fossil`, `Trace fossil classification`, `Transitional fossil`, `Fossil preparation`
+- `pal-013` **actualism**
+- `pal-016` **palaeontological reconstruction** — search suggests `Zdeněk Burian`, `Darren Naish`, `Palaeontology (journal)`, `Yamaga Formation`, `Paleontology`
+- `pal-020` **cumulative species richness** — search suggests `GC skew`, `Phytoplankton`, `Bioindicator`, `Dolichousnea longissima`, `Community (ecology)`
+- `pal-026` **paratypes, lectotypes and neotypes** — search suggests `Type (biology)`, `Paratype`, `Holotype`, `List of sauropodomorph type specimens`, `List of Greek and Latin roots in English/P–Z`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
+- `pal-036` **monophyly, paraphyly and polyphyly** — search suggests `Polyphyly`, `Monophyly`, `Paraphyly`, `Created kind`, `Vertebrate`
+- `pal-037` **crown group and stem group** — search suggests `Crown group`, `Fasciculus`, `Tetrapodomorpha`, `Clade`, `Stem`
+- `pal-056` **geochronological units** — search suggests `Geologic time scale`, `Geochronology`, `Global Boundary Stratotype Section and Point`, `Geological event`, `Gallic epoch`
+- `pal-084` **stratigraphic correlation** — search suggests `Perspective geological correlation`, `Stratum`, `Dakota Formation`, `Trace fossil`, `Lithostratigraphy`
+- `pal-098` **age bracketing** — search suggests `California Digital Age Assurance Act`, `Online age verification laws by country`, `Gilded Age`, `Fauja Singh`, `Thai lottery`
+- `pal-102` **disarticulation**
+- `pal-103` **rapid burial** — search suggests `Burial`, `Tullimonstrum`, `Christian burial`, `Akal Wood Fossil Park`, `Hunsrück Slate`
+- `pal-106` **mineral replacement** — search suggests `Clastic rock`, `Mineralogy`, `Fossil`, `Meal replacement`, `Celestine (mineral)`
+- `pal-107` **moulds and casts** — search suggests `Plaster cast`, `Elgin Marbles`, `Lost-wax casting`, `Rangea`, `Pattern (casting)`
+- `pal-113` **permafrost mummies** — search suggests `List of Ice Age species preserved as permafrost mummies`, `Children of Llullaillaco`, `Late Pleistocene extinctions`, `Ice age`, `Siberian Ice Maiden`
+- `pal-117` **experimental taphonomy** — search suggests `Taphonomy`, `Susan M. Kidwell`, `Lucinda Backwell`, `Urbilaterian`, `Ediacaran biota`
+- `pal-119` **time-averaging** — search suggests `Moving average`, `Reynolds-averaged Navier–Stokes equations`, `Velocity`, `Signal averaging`, `Periodogram`
+- `pal-120` **fossil record bias** — search suggests `OpenAlex`, `Fossil`, `Taphonomy`, `Survivorship bias`, `Mastodon`
+- `pal-124` **palaeoproteomics**
+- `pal-127` **Konservat-Lagerstätten and Konzentrat-Lagerstätten** — search suggests `Lagerstätte`, `List of lagerstätten`, `List of Triassic lagerstätten`, `Wheeler Shale`, `List of Cretaceous lagerstätten`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`

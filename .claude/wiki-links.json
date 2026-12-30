@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T19:24Z",
+ "generated": "2026-12-30T19:50Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11663,
-  "redirect-broader": 1129,
-  "redirect-variant": 615,
-  "section-redirect": 289,
-  "none": 1710,
+  "ok": 11720,
+  "redirect-broader": 1132,
+  "redirect-variant": 630,
+  "section-redirect": 294,
+  "none": 1730,
   "disambig-resolved": 115,
   "disambiguation": 122,
   "list-page": 11,
@@ -124021,6 +124021,857 @@
    "title": "Heart rate",
    "url": "https://en.wikipedia.org/wiki/Heart_rate",
    "via": "glossary",
+   "status": "ok"
+  },
+  "pal-001": {
+   "answer": "palaeontology",
+   "title": "Paleontology",
+   "url": "https://en.wikipedia.org/wiki/Paleontology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeontology"
+  },
+  "pal-002": {
+   "answer": "fossil",
+   "title": "Fossil",
+   "url": "https://en.wikipedia.org/wiki/Fossil",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-003": {
+   "answer": "body fossils and trace fossils",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Trace fossil",
+    "Fossil",
+    "Trace fossil classification",
+    "Transitional fossil",
+    "Fossil preparation"
+   ]
+  },
+  "pal-004": {
+   "answer": "vertebrate palaeontology",
+   "title": "Vertebrate paleontology",
+   "url": "https://en.wikipedia.org/wiki/Vertebrate_paleontology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Vertebrate palaeontology"
+  },
+  "pal-005": {
+   "answer": "invertebrate palaeontology",
+   "title": "Invertebrate paleontology",
+   "url": "https://en.wikipedia.org/wiki/Invertebrate_paleontology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Invertebrate palaeontology"
+  },
+  "pal-006": {
+   "answer": "palaeobotany",
+   "title": "Paleobotany",
+   "url": "https://en.wikipedia.org/wiki/Paleobotany",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeobotany"
+  },
+  "pal-007": {
+   "answer": "micropalaeontology",
+   "title": "Micropaleontology",
+   "url": "https://en.wikipedia.org/wiki/Micropaleontology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Micropalaeontology"
+  },
+  "pal-008": {
+   "answer": "palaeoanthropology",
+   "title": "Paleoanthropology",
+   "url": "https://en.wikipedia.org/wiki/Paleoanthropology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeoanthropology"
+  },
+  "pal-009": {
+   "answer": "archaeology",
+   "title": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Archaeology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-010": {
+   "answer": "palaeobiology",
+   "title": "Paleobiology",
+   "url": "https://en.wikipedia.org/wiki/Paleobiology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeobiology"
+  },
+  "pal-011": {
+   "answer": "palaeoecology",
+   "title": "Paleoecology",
+   "url": "https://en.wikipedia.org/wiki/Paleoecology",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeoecology"
+  },
+  "pal-012": {
+   "answer": "uniformitarianism",
+   "title": "Uniformitarianism",
+   "url": "https://en.wikipedia.org/wiki/Uniformitarianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-013": {
+   "answer": "actualism",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-014": {
+   "answer": "comparative anatomy",
+   "title": "Comparative anatomy",
+   "url": "https://en.wikipedia.org/wiki/Comparative_anatomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-015": {
+   "answer": "extant phylogenetic bracketing",
+   "title": "Phylogenetic bracketing",
+   "url": "https://en.wikipedia.org/wiki/Phylogenetic_bracketing",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Extant phylogenetic bracketing"
+  },
+  "pal-016": {
+   "answer": "palaeontological reconstruction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Zdeněk Burian",
+    "Darren Naish",
+    "Palaeontology (journal)",
+    "Yamaga Formation",
+    "Paleontology"
+   ]
+  },
+  "pal-018": {
+   "answer": "pseudofossils",
+   "title": "Pseudofossil",
+   "url": "https://en.wikipedia.org/wiki/Pseudofossil",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Pseudofossils"
+  },
+  "pal-020": {
+   "answer": "cumulative species richness",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "GC skew",
+    "Phytoplankton",
+    "Bioindicator",
+    "Dolichousnea longissima",
+    "Community (ecology)"
+   ]
+  },
+  "pal-024": {
+   "answer": "International Code of Zoological Nomenclature",
+   "title": "International Code of Zoological Nomenclature",
+   "url": "https://en.wikipedia.org/wiki/International_Code_of_Zoological_Nomenclature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-026": {
+   "answer": "paratypes, lectotypes and neotypes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Type (biology)",
+    "Paratype",
+    "Holotype",
+    "List of sauropodomorph type specimens",
+    "List of Greek and Latin roots in English/P–Z"
+   ]
+  },
+  "pal-036": {
+   "answer": "monophyly, paraphyly and polyphyly",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Polyphyly",
+    "Monophyly",
+    "Paraphyly",
+    "Created kind",
+    "Vertebrate"
+   ]
+  },
+  "pal-037": {
+   "answer": "crown group and stem group",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Crown group",
+    "Fasciculus",
+    "Tetrapodomorpha",
+    "Clade",
+    "Stem"
+   ]
+  },
+  "pal-038": {
+   "answer": "maximum parsimony",
+   "title": "Maximum parsimony",
+   "url": "https://en.wikipedia.org/wiki/Maximum_parsimony",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Maximum parsimony (phylogenetics)"
+  },
+  "pal-039": {
+   "answer": "Bayesian tip dating",
+   "title": "Tip dating",
+   "url": "https://en.wikipedia.org/wiki/Tip_dating",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "pal-040": {
+   "answer": "molecular clock",
+   "title": "Molecular clock",
+   "url": "https://en.wikipedia.org/wiki/Molecular_clock",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-041": {
+   "answer": "ghost lineage",
+   "title": "Ghost lineage",
+   "url": "https://en.wikipedia.org/wiki/Ghost_lineage",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-042": {
+   "answer": "Lazarus taxon",
+   "title": "Lazarus taxon",
+   "url": "https://en.wikipedia.org/wiki/Lazarus_taxon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-050": {
+   "answer": "form classification",
+   "title": "Form classification",
+   "url": "https://en.wikipedia.org/wiki/Form_classification",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-054": {
+   "answer": "Global Boundary Stratotype Section and Point",
+   "title": "Global Boundary Stratotype Section and Point",
+   "url": "https://en.wikipedia.org/wiki/Global_Boundary_Stratotype_Section_and_Point",
+   "via": "answer",
+   "status": "ok"
+  },
+  "pal-055": {
+   "answer": "International Commission on Stratigraphy",
+   "title": "International Commission on Stratigraphy",
+   "url": "https://en.wikipedia.org/wiki/International_Commission_on_Stratigraphy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-056": {
+   "answer": "geochronological units",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Geologic time scale",
+    "Geochronology",
+    "Global Boundary Stratotype Section and Point",
+    "Geological event",
+    "Gallic epoch"
+   ]
+  },
+  "pal-057": {
+   "answer": "Hadean",
+   "title": "Hadean",
+   "url": "https://en.wikipedia.org/wiki/Hadean",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-058": {
+   "answer": "Archean",
+   "title": "Archean",
+   "url": "https://en.wikipedia.org/wiki/Archean",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-059": {
+   "answer": "Proterozoic",
+   "title": "Proterozoic",
+   "url": "https://en.wikipedia.org/wiki/Proterozoic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-060": {
+   "answer": "Phanerozoic",
+   "title": "Phanerozoic",
+   "url": "https://en.wikipedia.org/wiki/Phanerozoic",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-064": {
+   "answer": "Cambrian",
+   "title": "Cambrian",
+   "url": "https://en.wikipedia.org/wiki/Cambrian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-065": {
+   "answer": "Ordovician",
+   "title": "Ordovician",
+   "url": "https://en.wikipedia.org/wiki/Ordovician",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-066": {
+   "answer": "Silurian",
+   "title": "Silurian",
+   "url": "https://en.wikipedia.org/wiki/Silurian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-067": {
+   "answer": "Devonian",
+   "title": "Devonian",
+   "url": "https://en.wikipedia.org/wiki/Devonian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-068": {
+   "answer": "Carboniferous",
+   "title": "Carboniferous",
+   "url": "https://en.wikipedia.org/wiki/Carboniferous",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-069": {
+   "answer": "Permian",
+   "title": "Permian",
+   "url": "https://en.wikipedia.org/wiki/Permian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-073": {
+   "answer": "Palaeogene",
+   "title": "Paleogene",
+   "url": "https://en.wikipedia.org/wiki/Paleogene",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeogene"
+  },
+  "pal-074": {
+   "answer": "Neogene",
+   "title": "Neogene",
+   "url": "https://en.wikipedia.org/wiki/Neogene",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-075": {
+   "answer": "Quaternary",
+   "title": "Quaternary",
+   "url": "https://en.wikipedia.org/wiki/Quaternary",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-077": {
+   "answer": "law of superposition",
+   "title": "Law of superposition",
+   "url": "https://en.wikipedia.org/wiki/Law_of_superposition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-078": {
+   "answer": "principle of original horizontality",
+   "title": "Principle of original horizontality",
+   "url": "https://en.wikipedia.org/wiki/Principle_of_original_horizontality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-079": {
+   "answer": "cross-cutting relationships",
+   "title": "Cross-cutting relationships",
+   "url": "https://en.wikipedia.org/wiki/Cross-cutting_relationships",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-080": {
+   "answer": "unconformity",
+   "title": "Unconformity",
+   "url": "https://en.wikipedia.org/wiki/Unconformity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-081": {
+   "answer": "principle of faunal succession",
+   "title": "Principle of faunal succession",
+   "url": "https://en.wikipedia.org/wiki/Principle_of_faunal_succession",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-083": {
+   "answer": "index fossil",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Index fossil",
+   "target": "Biostratigraphy#Index fossils"
+  },
+  "pal-084": {
+   "answer": "stratigraphic correlation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Perspective geological correlation",
+    "Stratum",
+    "Dakota Formation",
+    "Trace fossil",
+    "Lithostratigraphy"
+   ]
+  },
+  "pal-085": {
+   "answer": "lithostratigraphy",
+   "title": "Lithostratigraphy",
+   "url": "https://en.wikipedia.org/wiki/Lithostratigraphy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-090": {
+   "answer": "zircon",
+   "title": "Zircon",
+   "url": "https://en.wikipedia.org/wiki/Zircon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-092": {
+   "answer": "potassium–argon dating",
+   "title": "K–Ar dating",
+   "url": "https://en.wikipedia.org/wiki/K%E2%80%93Ar_dating",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Potassium–argon dating"
+  },
+  "pal-093": {
+   "answer": "radiocarbon dating",
+   "title": "Radiocarbon dating",
+   "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-094": {
+   "answer": "magnetostratigraphy",
+   "title": "Magnetostratigraphy",
+   "url": "https://en.wikipedia.org/wiki/Magnetostratigraphy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-095": {
+   "answer": "tephrochronology",
+   "title": "Tephrochronology",
+   "url": "https://en.wikipedia.org/wiki/Tephrochronology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-096": {
+   "answer": "chemostratigraphy",
+   "title": "Chemostratigraphy",
+   "url": "https://en.wikipedia.org/wiki/Chemostratigraphy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-097": {
+   "answer": "astrochronology",
+   "title": "Astrochronology",
+   "url": "https://en.wikipedia.org/wiki/Astrochronology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-098": {
+   "answer": "age bracketing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "California Digital Age Assurance Act",
+    "Online age verification laws by country",
+    "Gilded Age",
+    "Fauja Singh",
+    "Thai lottery"
+   ]
+  },
+  "pal-099": {
+   "answer": "luminescence dating",
+   "title": "Luminescence dating",
+   "url": "https://en.wikipedia.org/wiki/Luminescence_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-100": {
+   "answer": "electron spin resonance dating",
+   "title": "Electron spin resonance dating",
+   "url": "https://en.wikipedia.org/wiki/Electron_spin_resonance_dating",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-101": {
+   "answer": "taphonomy",
+   "title": "Taphonomy",
+   "url": "https://en.wikipedia.org/wiki/Taphonomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-102": {
+   "answer": "disarticulation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-103": {
+   "answer": "rapid burial",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Burial",
+    "Tullimonstrum",
+    "Christian burial",
+    "Akal Wood Fossil Park",
+    "Hunsrück Slate"
+   ]
+  },
+  "pal-104": {
+   "answer": "permineralisation",
+   "title": "Permineralization",
+   "url": "https://en.wikipedia.org/wiki/Permineralization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Permineralisation"
+  },
+  "pal-105": {
+   "answer": "petrified wood",
+   "title": "Petrified wood",
+   "url": "https://en.wikipedia.org/wiki/Petrified_wood",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-106": {
+   "answer": "mineral replacement",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clastic rock",
+    "Mineralogy",
+    "Fossil",
+    "Meal replacement",
+    "Celestine (mineral)"
+   ]
+  },
+  "pal-107": {
+   "answer": "moulds and casts",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Plaster cast",
+    "Elgin Marbles",
+    "Lost-wax casting",
+    "Rangea",
+    "Pattern (casting)"
+   ]
+  },
+  "pal-108": {
+   "answer": "compression fossils",
+   "title": "Compression fossil",
+   "url": "https://en.wikipedia.org/wiki/Compression_fossil",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Compression fossils"
+  },
+  "pal-109": {
+   "answer": "pyritisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Pyritization",
+   "target": "Permineralization#Pyritization"
+  },
+  "pal-110": {
+   "answer": "phosphatisation",
+   "title": "Phosphatization",
+   "url": "https://en.wikipedia.org/wiki/Phosphatization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Phosphatisation"
+  },
+  "pal-111": {
+   "answer": "Burgess Shale-type preservation",
+   "title": "Burgess Shale-type preservation",
+   "url": "https://en.wikipedia.org/wiki/Burgess_Shale-type_preservation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-112": {
+   "answer": "amber",
+   "title": "Amber",
+   "url": "https://en.wikipedia.org/wiki/Amber",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-113": {
+   "answer": "permafrost mummies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Ice Age species preserved as permafrost mummies",
+    "Children of Llullaillaco",
+    "Late Pleistocene extinctions",
+    "Ice age",
+    "Siberian Ice Maiden"
+   ]
+  },
+  "pal-114": {
+   "answer": "asphalt seeps",
+   "title": "Tar pit",
+   "url": "https://en.wikipedia.org/wiki/Tar_pit",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Asphalt seeps"
+  },
+  "pal-115": {
+   "answer": "natural mummification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Natural mummification",
+   "target": "Mummy#Natural"
+  },
+  "pal-116": {
+   "answer": "subfossil",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Subfossil",
+   "target": "Fossil#Subfossils"
+  },
+  "pal-117": {
+   "answer": "experimental taphonomy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Taphonomy",
+    "Susan M. Kidwell",
+    "Lucinda Backwell",
+    "Urbilaterian",
+    "Ediacaran biota"
+   ]
+  },
+  "pal-118": {
+   "answer": "preservation potential",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Preservation potential",
+   "target": "Taphonomy#Taphonomic biases in the fossil record"
+  },
+  "pal-119": {
+   "answer": "time-averaging",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Moving average",
+    "Reynolds-averaged Navier–Stokes equations",
+    "Velocity",
+    "Signal averaging",
+    "Periodogram"
+   ]
+  },
+  "pal-120": {
+   "answer": "fossil record bias",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "OpenAlex",
+    "Fossil",
+    "Taphonomy",
+    "Survivorship bias",
+    "Mastodon"
+   ]
+  },
+  "pal-121": {
+   "answer": "Signor–Lipps effect",
+   "title": "Signor–Lipps effect",
+   "url": "https://en.wikipedia.org/wiki/Signor%E2%80%93Lipps_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-122": {
+   "answer": "pull of the Recent",
+   "title": "Pull of the recent",
+   "url": "https://en.wikipedia.org/wiki/Pull_of_the_recent",
+   "via": "search",
+   "status": "ok"
+  },
+  "pal-123": {
+   "answer": "biomineralisation",
+   "title": "Biomineralization",
+   "url": "https://en.wikipedia.org/wiki/Biomineralization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Biomineralisation"
+  },
+  "pal-124": {
+   "answer": "palaeoproteomics",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "pal-125": {
+   "answer": "ancient DNA",
+   "title": "Ancient DNA",
+   "url": "https://en.wikipedia.org/wiki/Ancient_DNA",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-127": {
+   "answer": "Konservat-Lagerstätten and Konzentrat-Lagerstätten",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lagerstätte",
+    "List of lagerstätten",
+    "List of Triassic lagerstätten",
+    "Wheeler Shale",
+    "List of Cretaceous lagerstätten"
+   ]
+  },
+  "pal-128": {
+   "answer": "bone bed",
+   "title": "Bone bed",
+   "url": "https://en.wikipedia.org/wiki/Bone_bed",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-129": {
+   "answer": "Rhynie chert",
+   "title": "Rhynie chert",
+   "url": "https://en.wikipedia.org/wiki/Rhynie_chert",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-130": {
+   "answer": "Hunsrück Slate",
+   "title": "Hunsrück Slate",
+   "url": "https://en.wikipedia.org/wiki/Hunsr%C3%BCck_Slate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-131": {
+   "answer": "Mazon Creek fossil beds",
+   "title": "Mazon Creek fossil beds",
+   "url": "https://en.wikipedia.org/wiki/Mazon_Creek_fossil_beds",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-132": {
+   "answer": "Bear Gulch Limestone",
+   "title": "Bear Gulch Limestone",
+   "url": "https://en.wikipedia.org/wiki/Bear_Gulch_Limestone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-133": {
+   "answer": "Posidonia Shale",
+   "title": "Posidonia Shale",
+   "url": "https://en.wikipedia.org/wiki/Posidonia_Shale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-134": {
+   "answer": "Solnhofen Limestone",
+   "title": "Solnhofen Limestone",
+   "url": "https://en.wikipedia.org/wiki/Solnhofen_Limestone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-136": {
+   "answer": "Jehol Biota",
+   "title": "Jehol Biota",
+   "url": "https://en.wikipedia.org/wiki/Jehol_Biota",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-137": {
+   "answer": "Santana Group",
+   "title": "Santana Group",
+   "url": "https://en.wikipedia.org/wiki/Santana_Group",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-138": {
+   "answer": "Burmese amber",
+   "title": "Burmese amber",
+   "url": "https://en.wikipedia.org/wiki/Burmese_amber",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-139": {
+   "answer": "Baltic amber",
+   "title": "Baltic amber",
+   "url": "https://en.wikipedia.org/wiki/Baltic_amber",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "pal-140": {
+   "answer": "Messel Pit",
+   "title": "Messel Pit",
+   "url": "https://en.wikipedia.org/wiki/Messel_Pit",
+   "via": "answer",
    "status": "ok"
   }
  }

@@ -7868,11 +7868,11 @@
     ]
   },
   "Amber": {
-    "reviewedOn": "2026-12-28",
-    "digest": "676ed8d3e73fc4e4a204",
-    "cardDigest": null,
-    "status": "complete",
-    "action": "improved",
+    "reviewedOn": "2026-12-30",
+    "digest": "f7ff37914780b6a150bb",
+    "cardDigest": "d33c742ab9334d5d56eb",
+    "status": "research",
+    "action": "unchanged",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
@@ -7887,10 +7887,12 @@
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "na",
+    "cards": "research",
     "related": "ok",
-    "notes": "Read Causey on polymerisation and the lack of a fixed age threshold. Checked GIA on inclusions. Murillo-Barroso et al. give different end dates for the whole burial phase (3370 and 3363 BCE). Table 1 gives 3523–3370 at 90.9% and 3623–3606 at 4.5% for CF-Y34-C4-373. These are bone dates, not the age of the bead. Checked the four spectra, weathering and the proposal of a Baltic source. The material has no single date or location. Verified the article and all inbound contexts, separating the Rajput capital and a wine colour from resin and trade. No generic alias for Baltic succinite. Inspected Lanzi’s photograph and checked the Commons CC BY-SA 3.0 migration without inferring an origin. Checked the popup, sources, links and illustration on desktop and phone.",
-    "issues": [],
+    "notes": "The previously reviewed definition, three sources, tags and photograph are unchanged. The new card pal-112 covers the same fossil resin, including its use in ornaments and the preservation of inclusions. Checked the unique answer match, citation markers, Commons image and credit shared with the entry. The separate Baltic and Burmese amber entries cover deposits of different ages.",
+    "issues": [
+      "Check the new pal-112 link to the Amber popup on phone and desktop."
+    ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -7915,6 +7917,31 @@
         "cards": "na",
         "related": "ok",
         "notes": "Read the GIA account of fossil resin and inclusions and checked the four analyses of one bead in Murillo-Barroso et al. The date describes the burial context. Verified the resin link and chose Lanzi’s CC BY-SA 3.0 group for colour variation after checking two Commons options. Tested zoom and notes in both layouts. The Iberian find is an example, not an origin pin. Retested the 4th millennium BCE date after correcting the era suffix.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "676ed8d3e73fc4e4a204",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Read Causey on polymerisation and the lack of a fixed age threshold. Checked GIA on inclusions. Murillo-Barroso et al. give different end dates for the whole burial phase (3370 and 3363 BCE). Table 1 gives 3523–3370 at 90.9% and 3623–3606 at 4.5% for CF-Y34-C4-373. These are bone dates, not the age of the bead. Checked the four spectra, weathering and the proposal of a Baltic source. The material has no single date or location. Verified the article and all inbound contexts, separating the Rajput capital and a wine colour from resin and trade. No generic alias for Baltic succinite. Inspected Lanzi’s photograph and checked the Commons CC BY-SA 3.0 migration without inferring an origin. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]

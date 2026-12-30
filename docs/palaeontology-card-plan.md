@@ -17,8 +17,8 @@ every card in *The Age of Reptiles*.
 
 **The next card to write is the lowest `pal-NNN` not yet in `data.js`** — `node .claude/next-cards.js pal- 5`
 prints it with its deck id. **All 100 Dinosaurs cards were renumbered into this plan** (the table at the
-foot of this file), so the written cards are scattered rather than a run from `pal-001`: the next card is
-`pal-001` itself, and the reused numbers are simply skipped as the work reaches them.
+foot of this file), so the original cards are scattered throughout the plan. The helper skips their
+numbers as the work reaches them.
 
     node .claude/add-card.js <card.json> <deckId>
 
@@ -458,7 +458,7 @@ have reached it first.
     pal-134  The Solnhofen Limestone
     pal-135  The Yixian Formation
     pal-136  The Jehol Biota
-    pal-137  The Crato and Santana formations
+    pal-137  The Santana Group and its Crato and Romualdo formations
     pal-138  Burmese amber and the ethics of collecting it
     pal-139  Baltic amber
     pal-140  The Messel Pit
