@@ -2991,6 +2991,9 @@
     "K-ration": ["Tin"], "ww2-920": ["Tin"], // A food container.
     Khadi: ["Wheel"], "in-664": ["Wheel"], // A spinning wheel for yarn.
     "eg-234": ["Libya"], // A Libyan in a scene of Seti I.
+    "art-039": ["Thought"], // What the conservators expected.
+    "Kohl_(cosmetics)": ["Egypt"], // The Badarian period, with ancient Egypt already linked.
+    "cnh-525": ["Panama"], // The ruins of the city.
     Kaaper: ["Thought"], "eg-940": ["Thought"], // The workmen thought they saw a likeness.
     "Indo-Greek_coinage": ["Menander"], "in-158": ["Menander"], // Menander I is the king throughout.
     "in-018": ["Indus_River"], // The cities and the script of the Indus civilisation.

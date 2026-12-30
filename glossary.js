@@ -21386,7 +21386,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ming_Great_Wall": "1437–1620",
 "Wokou": "13th–16th century",
 "Single_whip_law": "1531–1581",
-"Kraak_ware": "c. 1570–1644",
+"Kraak_ware": "From about 1570 or 1580 to the 1640s in China",
 "Jesuit_China_missions": "1583–1773",
 "Matteo_Ricci": "1552–1610",
 "Wang_Yangming": "1472–1529",
@@ -27361,7 +27361,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ka_statue": "Private statue chambers by the 4th Dynasty (c. 2613–2494 BCE)",
 "Kashmir_shawl": "Probably by the 15th century, documented in the 16th",
 "Khopesh": "By c. 1830–1730 BCE at Byblos",
-"Kimono": "Kosode as the main outer robe from the 16th century"
+"Kimono": "Kosode as the main outer robe from the 16th century",
+"Kohl_(cosmetics)": "Egyptian eye paint by the Badarian period (c. 4400–3700 BCE in one model)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
