@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2469 · ongoing.** 18,132 terms, 577 complete, 474 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2470 · ongoing.** 18,225 terms, 577 complete, 474 in research, 194 blocked, 16,980 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Psychology cards `ps-901`–`ps-1000` complete the collection. All 100 have an unambiguous glossary match. The batch adds 93 terms and updates seven existing entries for psychotherapy and branches of psychology. All 100 remain at the screening stage. Card `ps-981` covers implementation science because `ps-007` already asks about applied psychology.
+
+Eleven headings date a publication, study or historical change. The other 89 describe conditions, concepts, disciplines or ongoing practices without a single defining date. Twenty-eight terms lack a dedicated reference article.
+
+Eight cards share an illustration with their glossary entries. The remaining 92 are 901–903, 905–911, 913–932, 934–956, 960–976, 978–995 and 997–1000. Commons limited some requests on repeated searches. Other candidates lacked a clear subject match, sufficient resolution or a suitable licence.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -1268,3 +1274,5 @@ Of 18,132 entries, 574 are complete, 477 in research, 194 blocked and 16,887 scr
 **Date parsing.** Compared all 8,896 dated headings. The sort was picking 2090 BCE for Gudea, losing the crossing of eras for the Roman portraits and missing the game’s millennium range. The Library read the last as year 3 BCE. Corrected the shared era and ordinal handling and added regression cases including Majapahit, whose first figure is a year. Inspected all 83 changes in the two parsers. The displayed dates are unchanged by this fix.
 
 Of 18,132 entries, 577 are complete, 474 in research, 194 blocked and 16,887 screened only. Objects have 460 complete, 358 in research and 135 screened only. Restored 297 approvals with 600 reassessments left, including 126 blocked. Next in object-009 (34 complete, 5 in research and 1 screened only) are Indo-Greek coinage, Indus seals and Iron in the Warring States.
+
+**30 December 2026 · 1.2470 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Psychology integration.** Integrated main 2d17e2b23 (#1302) into 3aa8156fa. Compared all 15,282 existing cards with the PR parent and all 100 additions with main. Compared each glossary field against its parent for the 93 new and seven revised terms and the 18,125 remaining terms. Verified all 1,245 reviews, all prior batch assignments and all Wikipedia decisions. The reports now cover 13,321 linked cards out of 15,382. Tested the 100 incoming popups, 37 revised object popups and both senses of Altruism at each width (139 popups, 39 dates and 788 markers per width). Inference leaves 2,079 rows without citations and the reader leaves 1,717, against 2,102 and 1,741 on unchanged main. The register has 18,225 entries in 476 batches with zero drift. There are 577 complete, 474 in research, 194 blocked and 16,980 screened only. The 297 restored approvals and 600 outstanding reassessments are unchanged. Resume object-009 at Indo-Greek coinage.

@@ -1514,7 +1514,7 @@ more work here than in any collection since Greece.
     ps-916  Suicide and self-harm
     ps-917  Schizophrenia
     ps-918  Positive and negative symptoms
-    ps-919  Theories of schizophrenia
+    ps-919  Theories of schizophrenia and the neurodevelopmental hypothesis
     ps-920  The dopamine hypothesis
     ps-921  Eating disorders
     ps-922  Anorexia nervosa and bulimia nervosa
@@ -1585,7 +1585,7 @@ more work here than in any collection since Greece.
 
 ### Work, law, education and sport — `ps-work`
 
-    ps-981  Applied psychology
+    ps-981  Implementation science and the application of research in practice
     ps-982  Occupational psychology
     ps-983  Personnel selection
     ps-984  The employment interview and its validity
@@ -1594,7 +1594,7 @@ more work here than in any collection since Greece.
     ps-987  Leadership in organisations
     ps-988  Human factors and ergonomics
     ps-989  Educational psychology
-    ps-990  Learning and instruction
+    ps-990  Cognitive load theory in learning and instruction
     ps-991  The testing effect
     ps-992  Spacing and distributed practice
     ps-993  Desirable difficulties
@@ -1604,4 +1604,4 @@ more work here than in any collection since Greece.
     ps-997  Offender profiling and its evidence
     ps-998  Sport psychology
     ps-999  Consumer and economic psychology
-    ps-1000  Where psychology is going
+    ps-1000  Where psychology is going — multi-site replication
