@@ -1,0 +1,171 @@
+{
+ "taps": {
+  "reader": 359,
+  "explicit": 132,
+  "successByKindMode": {
+   "linked map": 41,
+   "linked full": 41,
+   "unlinked map": 18,
+   "unlinked full": 18
+  },
+  "targets": {
+   "centre hit": 100,
+   "centre miss": 32,
+   "clear hit": 14,
+   "clear miss": 7,
+   "title hit": 115,
+   "trial-on-before hit": 43,
+   "trial-on-before miss": 7,
+   "nested-title hit": 7,
+   "nested-title miss": 1,
+   "seeded miss": 19,
+   "seeded hit": 1,
+   "prior miss": 2,
+   "prior hit": 7,
+   "seam miss": 4
+  }
+ },
+ "intervals": {
+  "requests": 39,
+  "ids_faces_wrong": 0,
+  "bounds_wrong": 1
+ },
+ "hub": {
+  "samples": 25,
+  "unsettled": 15,
+  "wrong": 0
+ },
+ "after": {
+  "images": 1113,
+  "ready": 1113,
+  "boxPairs": 886,
+  "rectPairs": 0,
+  "clipFrames": 0,
+  "byMode": {
+   "map": 453,
+   "full": 642,
+   "personal": 18
+  },
+  "titles": {
+   "same": 2732,
+   "partner": 102,
+   "other": 106,
+   "sea": 176,
+   "land blank": 119
+  },
+  "pairs": 804,
+  "changed": {
+   "pixel_count": 804,
+   "live": 402,
+   "faces": 402,
+   "labels": 107,
+   "positions": 117,
+   "marks": 18,
+   "capitals": 0,
+   "stacks": 37,
+   "owner": 37,
+   "selection": 0
+  }
+ },
+ "after-edges": {
+  "images": 388,
+  "ready": 388,
+  "boxPairs": 311,
+  "rectPairs": 0,
+  "clipFrames": 0,
+  "byMode": {
+   "full": 368,
+   "map": 20
+  },
+  "titles": {
+   "same": 726,
+   "land blank": 71,
+   "sea": 80,
+   "partner": 66,
+   "other": 14
+  },
+  "pairs": 303,
+  "changed": {
+   "pixel_count": 303,
+   "live": 278,
+   "faces": 279,
+   "labels": 147,
+   "positions": 189,
+   "marks": 16,
+   "capitals": 0,
+   "stacks": 40,
+   "owner": 39,
+   "selection": 0
+  }
+ },
+ "oldLinks": {
+  "count": 17,
+  "exact": 17,
+  "ready": 17,
+  "intervalIssues": 0
+ },
+ "newLinks": {
+  "count": 17,
+  "exact": 17,
+  "ready": 17,
+  "intervalIssues": 0
+ },
+ "replayed": {
+  "before": [
+   241,
+   51,
+   44,
+   44
+  ],
+  "after": [
+   359,
+   150,
+   142,
+   142
+  ]
+ },
+ "pairedFrames": {
+  "before": {
+   "total": 1113,
+   "pixels": 897,
+   "live": 1107,
+   "faces": 1113,
+   "labels": 649,
+   "positions": 673,
+   "stacks": 213,
+   "owner": 213
+  },
+  "edges": {
+   "total": 388,
+   "pixels": 377,
+   "live": 203,
+   "faces": 311,
+   "labels": 109,
+   "positions": 113,
+   "stacks": 29,
+   "owner": 29
+  },
+  "seats": {
+   "total": 40,
+   "faces": 40,
+   "pixels": 30,
+   "live": 32,
+   "labels": 16,
+   "positions": 16,
+   "stacks": 8,
+   "owner": 8,
+   "pressed": 5,
+   "card": 5
+  },
+  "link-control/old": {
+   "total": 3,
+   "pixels": 3,
+   "live": 3,
+   "faces": 3,
+   "labels": 3,
+   "positions": 3,
+   "stacks": 3,
+   "owner": 3
+  }
+ }
+}

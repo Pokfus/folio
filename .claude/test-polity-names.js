@@ -45,7 +45,10 @@ check("no two dated names of one entity overlap", overlap === 0);
 const components = multi.filter((e) => !ROWS[e.id]);
 const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
 const expectedDefaults = [
-  // The new components introduce a second donor for these four states.
+  // 1100. Norman England supplies a different part to each state. Normandy also needs its earlier run.
+  ["pol:england", 1100, 1105, "England"], ["pol:normandy", 922, 1071, "Normandy"],
+  ["pol:normandy", 1100, 1105, "Normandy"], ["pol:scotland", 1099, 1106, "Kingdom of Scotland"],
+  // 1200. The components introduce a second donor for these four states.
   // Pin all of their pre-existing returns as well as the 1200 intervals.
   ["pol:england", 936, 1017, "England"], ["pol:england", 1046, 1071, "England"],
   ["pol:england", 1200, 1200, "England"], ["pol:england", 1210, 1652, "England"], ["pol:england", 1662, 1706, "England"],
@@ -98,13 +101,28 @@ const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name)
 const in1600 = [1600, 1601], inUnion = [...in1600, 1602, 1603, 1608];
 const seated = (key, name, y) => H.cities.some((c) => c.entity === "pol:" + key && c.name === name && c.from <= y && y <= c.to);
 const visible = (key, y) => H.steps.some(([i, a, z]) => H.entities[i].id === "pol:" + key && a <= y && y <= z);
-// Atlas 1200, 1300 and 1400. Check the Julian cut-off independently of the annual display and July name rule.
+// Atlas 1100, 1200, 1300 and 1400. Check the Julian cut-off independently of the annual display and July name rule.
 // The Julian day number for 1 January 1970 Gregorian is 2440588.
 const fromJulian = (year, m, d) => {
   const shift = Math.floor((14 - m) / 12), y = year + 4800 - shift;
   const jdn = d + Math.floor((153 * (m + 12 * shift - 3) + 2) / 5) + 365 * y + Math.floor(y / 4) - 32083;
   return new Date((jdn - 2440588) * 86400000).toISOString().slice(0, 10);
 };
+check("1100 changes Julian offsets across February and separates Christmas from the cutoff",
+  [[1099, 12, 25, "1099-12-31"], [1099, 12, 26, "1100-01-01"], [1100, 1, 1, "1100-01-07"],
+    [1100, 2, 28, "1100-03-06"], [1100, 2, 29, "1100-03-07"], [1100, 3, 1, "1100-03-08"],
+    [1100, 12, 23, "1100-12-30"], [1100, 12, 24, "1100-12-31"], [1100, 12, 25, "1101-01-01"],
+    [1100, 12, 31, "1101-01-07"], [1101, 1, 1, "1101-01-08"], [1101, 12, 24, "1101-12-31"]]
+    .every(([y, m, d, iso]) => fromJulian(y, m, d) === iso));
+check("1100 separates both pairs of components and keeps Valencia's identity",
+  holds(1100, -0.12574, 51.50853, "england") && holds(1100, 1.09932, 49.44313, "normandy") &&
+  holds(1100, -5.40176, 41.65179, "leon_castile") && holds(1100, -0.37966, 39.47391, "valencia") &&
+  byId.get("pol:valencia")?.qid === "Q15714699" && byId.get("pol:valencia")?.unlinked);
+check("1100 separates Edessa, Byzantine Nicaea, Rum and the Danishmendids",
+  holds(1100, 38.79392, 37.16708, "county_of_edessa") && holds(1100, 29.72111, 40.42861, "byzantium") &&
+  holds(1100, 32.48464, 37.87135, "sultanate_of_rum") && holds(1100, 37.01611, 39.74833, "danishmendids"));
+check("1100 Kaifeng has Song's period name and state item",
+  holds(1100, 114.345, 34.795, "song") && byId.get("pol:song")?.qid === "Q7462" && titled("song", 1100) === "Northern Song dynasty");
 check("1200 is a leap year in both calendars and Julian Christmas is outside the snapshot",
   [[1199, 12, 24, "1199-12-31"], [1199, 12, 25, "1200-01-01"], [1200, 2, 28, "1200-03-06"],
     [1200, 2, 29, "1200-03-07"], [1200, 3, 1, "1200-03-08"], [1200, 12, 23, "1200-12-30"],

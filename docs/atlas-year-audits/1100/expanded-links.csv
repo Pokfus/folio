@@ -1,0 +1,76 @@
+card,answer,polity,first_tag
+cnh-030,Jade Emperor,pol:liao_dynasty,deity
+ko-016,Goryeo long wall,pol:liao_dynasty,building
+ko-017,Amnok River,pol:liao_dynasty,river
+wh-507,First Crusade,pol:county_of_edessa,event
+wh-528,Song dynasty,pol:liao_dynasty,dynasty
+wh-540,Goryeo,pol:liao_dynasty,dynasty
+cnh-399,Later Tang,pol:liao_dynasty,dynasty
+cnh-400,Sixteen Prefectures,pol:liao_dynasty,place
+cnh-401,Shi Jingtang,pol:liao_dynasty,person
+cnh-402,Later Zhou,pol:liao_dynasty,dynasty
+cnh-403,Chai Rong,pol:liao_dynasty,person
+cnh-405,Wuyue,pol:liao_dynasty,state
+cnh-409,Feng Dao,pol:liao_dynasty,person
+cnh-410,Northern Han,pol:liao_dynasty,state
+cnh-411,Liao dynasty,pol:liao_dynasty,dynasty
+cnh-412,Khitan people,pol:liao_dynasty,people
+cnh-413,Abaoji,pol:liao_dynasty,person
+cnh-414,Bureau of Military Affairs,pol:liao_dynasty,institution
+cnh-415,Khitan scripts,pol:liao_dynasty,text
+cnh-416,Battle of Gaoliang River,pol:liao_dynasty,battle
+cnh-417,Chanyuan Treaty,pol:liao_dynasty,event
+cnh-418,Pagoda of Fogong Temple,pol:liao_dynasty,building
+cnh-419,Alliance Conducted at Sea,pol:liao_dynasty,event
+cnh-419,Alliance Conducted at Sea,pol:song,event
+cnh-420,Emperor Tianzuo of Liao,pol:liao_dynasty,person
+cnh-421,Song dynasty,pol:liao_dynasty,dynasty
+cnh-421,Song dynasty,pol:song,dynasty
+cnh-423,Shi Shouxin,pol:liao_dynasty,person
+cnh-431,New Policies,pol:liao_dynasty,event
+cnh-445,Emperor Huizong of Song,pol:song,ruler
+cnh-445,Emperor Huizong of Song,pol:liao_dynasty,ruler
+cnh-446,Jingkang incident,pol:song,event
+cnh-465,Western Xia,pol:liao_dynasty,state
+cnh-470,Battle of Haoshuichuan,pol:liao_dynasty,battle
+cnh-473,Jurchen Jin,pol:liao_dynasty,dynasty
+cnh-475,Wanyan Aguda,pol:liao_dynasty,person
+cnh-476,Battle of Hubudagang,pol:liao_dynasty,battle
+cnh-478,Meng'an mouke,pol:liao_dynasty,institution
+cnh-511,Beijing,pol:liao_dynasty,city
+cnh-874,Fengshan,pol:liao_dynasty,practice
+gc-903,Gobi Desert,pol:liao_dynasty,place
+gw-944,Gobi Desert,pol:liao_dynasty,place
+in-274,Rajaraja I,pol:western_chalukyas,ruler
+in-276,Rajendra I,pol:western_chalukyas,ruler
+in-277,Chola expedition to the Ganges,pol:western_chalukyas,war
+in-204,Pala Empire,pol:pala_dynasty,empire
+in-242,Western Chalukya Empire,pol:western_chalukyas,empire
+in-244,Kakatiya dynasty,pol:western_chalukyas,dynasty
+in-247,Hoysala Empire,pol:western_chalukyas,empire
+ko-266,Balhae,pol:liao_dynasty,state
+ko-271,Heishui Mohe,pol:liao_dynasty,people
+ko-272,Sanggyeong,pol:liao_dynasty,city
+ko-277,Dongdan,pol:liao_dynasty,state
+ko-291,Goryeo,pol:liao_dynasty,state
+ko-294,Ten Injunctions,pol:liao_dynasty,text
+ko-297,Seogyeong,pol:liao_dynasty,city
+ko-298,Cauly,pol:liao_dynasty,concept
+ko-302,Seongjong,pol:liao_dynasty,ruler
+ko-303,Simu 28-jo,pol:liao_dynasty,text
+ko-306,Gaegyeong,pol:liao_dynasty,city
+ko-307,Manbu Bridge incident,pol:liao_dynasty,event
+ko-308,Goryeo–Khitan War,pol:liao_dynasty,war
+ko-309,Seo Hui,pol:liao_dynasty,person
+ko-310,Battle of Gwiju,pol:liao_dynasty,battle
+ko-354,najeon,pol:liao_dynasty,technology
+ko-325,Goryeo Code,pol:liao_dynasty,text
+ko-326,Two Armies and Six Divisions,pol:liao_dynasty,institution
+ko-328,Byeongnando,pol:liao_dynasty,place
+ko-333,Gaoli tujing,pol:liao_dynasty,text
+ko-334,Jin dynasty,pol:liao_dynasty,state
+ko-335,Yun Gwan,pol:liao_dynasty,person
+ko-339,Uicheon,pol:liao_dynasty,person
+ko-344,Chojo Daejanggyeong,pol:liao_dynasty,object
+ko-347,Gyojang,pol:liao_dynasty,text
+ko-312,Eosadae,pol:liao_dynasty,institution

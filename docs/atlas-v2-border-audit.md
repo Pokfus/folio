@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**693 seats** (129 capital statements, 564 card-place years) over the card-linked polities; **127 (polity, seat, step) rows fail**, which is **53 entries over 45 polities** once steps are merged into year intervals.
+**725 seats** (129 capital statements, 596 card-place years) over the card-linked polities; **130 (polity, seat, step) rows fail**, which is **54 entries over 46 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 52 | 123 |
+| source | 53 | 126 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -104,6 +104,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | japan_transition | Battle of Sekigahara (card, jp-406) | 1600 CE | 40.3 | 40.3 | source | the raw row leaves it 40.3 km outside; the point lies in japan_west |
 | joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
 | kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
+| liao_dynasty | Kaesong (card, ko-339) | 1097 CE, 1101 CE | 158.5 | 158.3 | source | the raw row leaves it 158.3 km outside; the point lies in goryeo |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
@@ -785,6 +786,22 @@ Keep the whole continental polygon (243,319.44 km²), including Rouen and Bordea
 ### 8.67 Kingdom of Norway (5167.0, 1199–1201)
 
 Exclude the northern Scottish mainland polygon (9,979.36 km²). Retain the distinct islands, including Orkney and Shetland. The exclusion does not assign that land to Scotland. The checked interior point is (-4.3892662, 58.2503815). The row hash is `772fe7b51ea6f15dc9d91796bfc78bd9a1cfdd8668089ae4cde5b08ad0ffad80`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.68 England (4744.1, 1100–1105)
+
+Keep the British part of Norman England (148,864.24 km² before conflation). Henry took the English throne in 1100. The Channel separates this land from Robert's after his return. The checked point is (−1.5668799, 52.9563599). Marcher authority and the Scottish frontier remain approximate. The 1099–1146 donor has hash `ec6b4a43895e02dd368b12a47297e71b3ea9cc11364d7f9708d9c42bc1d85e32`. See [decision 4](atlas-year-audits/1100/decisions.md) and [components](atlas-year-audits/1100/components.csv).
+
+### 8.69 Normandy (4744.0, 1100–1105)
+
+Use only the continental part of the same pinned row as §8.68 (37,909.95 km²). Robert Curthose resumed government. The 1101 invasion and Alton agreement leave the two selections separate. Stop before Tinchebray. The checked point is (0.0419184, 49.1175117). No extra territory for claims in Maine. See [decision 4](atlas-year-audits/1100/decisions.md).
+
+### 8.70 León and Castile (4727.1, 1099–1101)
+
+Retain the western component (245,201.92 km²) for Alfonso VI. The source combines governments and does not resolve counties within this polygon. The checked point is (−5.4017568, 41.6517944). The 1099–1110 donor has hash `6006d1c6dfaed98f1314a4160a4a3e026c83c1ef3500571384516116e9822f59`. See [decision 5](atlas-year-audits/1100/decisions.md) and [components](atlas-year-audits/1100/components.csv).
+
+### 8.71 Valencia (4727.0, 1099–1101)
+
+Keep the separate eastern component (11,946.49 km²) of §8.70 for Jimena following Rodrigo's death. Stop before the 1102 evacuation. The checked point is (−0.7242601, 39.8699894). Support from Alfonso does not settle local administration. The extent is approximate. See [decision 5](atlas-year-audits/1100/decisions.md) and [donor checks](atlas-year-audits/1100/donors.csv).
 
 ## 9. Islands with no owner (2026-12-06)
 

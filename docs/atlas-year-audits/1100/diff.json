@@ -1,0 +1,832 @@
+{
+  "taps": {
+    "reader": 241,
+    "explicit": 81,
+    "successByKindMode": {
+      "linked map": 28,
+      "linked full": 28,
+      "unlinked map": 6,
+      "unlinked full": 6
+    },
+    "targets": {
+      "centre hit": 56,
+      "centre miss": 25,
+      "clear hit": 8,
+      "clear miss": 6,
+      "title hit": 67,
+      "trial-on-before miss": 50,
+      "nested-title hit": 7,
+      "nested-title miss": 1,
+      "seeded miss": 7,
+      "seeded hit": 1,
+      "prior miss": 2,
+      "prior hit": 7,
+      "seam miss": 4
+    }
+  },
+  "intervals": {
+    "requests": 39,
+    "ids_faces_wrong": 0,
+    "bounds_wrong": 1
+  },
+  "hub": {
+    "samples": 18,
+    "unsettled": 8,
+    "wrong": 0
+  },
+  "before": {
+    "images": 1113,
+    "ready": 1113,
+    "boxPairs": 699,
+    "rectPairs": 0,
+    "clipFrames": 0,
+    "byMode": {
+      "map": 453,
+      "full": 642,
+      "personal": 18
+    },
+    "titles": {
+      "same": 1578,
+      "partner": 102,
+      "sea": 132,
+      "other": 15,
+      "land blank": 127
+    },
+    "pairs": 804,
+    "changed": {
+      "pixel_count": 804,
+      "live": 48,
+      "faces": 48,
+      "labels": 26,
+      "positions": 44,
+      "marks": 18,
+      "capitals": 0,
+      "stacks": 10,
+      "owner": 10,
+      "selection": 0
+    }
+  },
+  "edges": {
+    "images": 388,
+    "ready": 388,
+    "boxPairs": 304,
+    "rectPairs": 0,
+    "clipFrames": 0,
+    "byMode": {
+      "full": 368,
+      "map": 20
+    },
+    "titles": {
+      "same": 598,
+      "land blank": 70,
+      "sea": 63,
+      "partner": 66,
+      "other": 7
+    },
+    "pairs": 303,
+    "changed": {
+      "pixel_count": 303,
+      "live": 251,
+      "faces": 252,
+      "labels": 68,
+      "positions": 121,
+      "marks": 16,
+      "capitals": 0,
+      "stacks": 19,
+      "owner": 18,
+      "selection": 0
+    }
+  },
+  "installation": {
+    "build": "a0c8ca43d",
+    "dataTree": "6182e8627b5ce3314f109ba7bc148a9d03e3352d",
+    "files": {
+      "card-faces.js": {
+        "before": 109508,
+        "after": 109948,
+        "change": 440,
+        "sha256_before": "e97005a7dcb77e540e513d1475c11645a39881fa9631e7b68bca10563a85692c",
+        "sha256_after": "2ac416c61011775d58f80a72ec83db5a04108b38992e3e59627990ecc2a77815"
+      },
+      "card-neighbours.js": {
+        "before": 48216,
+        "after": 48403,
+        "change": 187,
+        "sha256_before": "d90dde74c80bdbc60b5728da37770703f4897e9adc43417c51cf4b99a3c4e921",
+        "sha256_after": "47b80f0569478d30baec5296fdd7c9339b7000ec7f1f97aa9b8c3ec984723c47"
+      },
+      "card-places.js": {
+        "before": 109690,
+        "after": 110501,
+        "change": 811,
+        "sha256_before": "b5b64438f6bf606e6d85b4ea2e94cf529bdfc75bbe4fc5a2173f8c825e7b8872",
+        "sha256_after": "3a9c9c7abf4c33aa4c049f83d1b3f4b1e0a5916f797adae7c68288322003c0e5"
+      },
+      "credits.js": {
+        "before": 96272,
+        "after": 97170,
+        "change": 898,
+        "sha256_before": "f055771c459de979150f88a99b06c2baf56788f3d20f39bcbf158b123c602b42",
+        "sha256_after": "5b1d11233f46ac7a50bcc32c1a5b20c53ab0adbe71583097e74969393c5a431b"
+      },
+      "glossary-places.js": {
+        "before": 213822,
+        "after": 214017,
+        "change": 195,
+        "sha256_before": "4d4ed121174326ecdc5e5ab3a2f8724e9fb21b2dd76673c825e37b65d7a7f283",
+        "sha256_after": "fcf9ba0f8f62ca3a36169428776d3b271204290a09f374d907642b188345c9a0"
+      },
+      "history-wars.bin": {
+        "before": 2453696,
+        "after": 2455056,
+        "change": 1360,
+        "sha256_before": "9a7136811521a8c9d2a5a8d3cfae4840631fbb123f532185f577e09218fa5f24",
+        "sha256_after": "819a36f08f97247a51797b3ee7854d7d1666f8b846fdecfcf1b8c6eab0afc4c1"
+      },
+      "history-wars.bin.js": {
+        "before": 1160087,
+        "after": 1161481,
+        "change": 1394,
+        "sha256_before": "e71ab7d34babdedf35d5064dc29dc6bc66ec5f1077260583163914b800888e20",
+        "sha256_after": "83e1ff4ccf19dc86718e097345fa870bb69f031a11115a159c0d7120f66d684e"
+      },
+      "history-ww2.bin": {
+        "before": 4783580,
+        "after": 4784636,
+        "change": 1056,
+        "sha256_before": "a1b9c6cf0da0b354f2f8f67500eba4571d4d4439d245643f0a6e41b7c292941c",
+        "sha256_after": "29e8c26607d5726cfe569d458c55a319540b1e985c201aa2009f9e3d2f23d767"
+      },
+      "history-ww2.bin.js": {
+        "before": 1823344,
+        "after": 1824326,
+        "change": 982,
+        "sha256_before": "be2c9975c2c2d53a6d6f54610fbed539ff17df858f5cc6bd4eefad25f81a86a7",
+        "sha256_after": "0724a1ebcd766e8887f95e544ae3332753061b9653d4443cc04591a1c59b30f5"
+      },
+      "history.bin": {
+        "before": 12367268,
+        "after": 12395704,
+        "change": 28436,
+        "sha256_before": "3735449cc088ad237108df799f67f51fa98c5ab6ed53f28b73ed129ac060a10b",
+        "sha256_after": "0da46c09b9288bdc042b76fa387560d5985703be3416c4a59a026c8037bf1c9c"
+      },
+      "polity-index.js": {
+        "before": 56837,
+        "after": 58314,
+        "change": 1477,
+        "sha256_before": "9dc39098068aceb14dfdabe230b03d95dbd579c786de425ecc4e6a4ba1891a5e",
+        "sha256_after": "b88c1377337930b9f9f4fe845dcd9a33ec7a120f7b78144bbede2f9796d81cf7"
+      },
+      "polity-names.js": {
+        "before": 19635,
+        "after": 19898,
+        "change": 263,
+        "sha256_before": "b2538a477fac10aaefcd4812ffba42bd4a3312cc2407c88f6be9846045956dd1",
+        "sha256_after": "829d95a6cda9898e521f61a6ff851ec625721fb5596627b232a359a92227758a"
+      }
+    },
+    "annual": [
+      {
+        "year": 1099,
+        "steps": 59,
+        "entities": 59,
+        "linked": 39,
+        "unlinked": 17,
+        "nested": 2,
+        "contested": 1
+      },
+      {
+        "year": 1100,
+        "steps": 62,
+        "entities": 62,
+        "linked": 41,
+        "unlinked": 18,
+        "nested": 2,
+        "contested": 1
+      },
+      {
+        "year": 1101,
+        "steps": 62,
+        "entities": 62,
+        "linked": 41,
+        "unlinked": 18,
+        "nested": 2,
+        "contested": 1
+      }
+    ],
+    "links": 75,
+    "cards": 72,
+    "series": 705,
+    "neutral": 294,
+    "intervals": 836,
+    "pairs": 26335,
+    "changed": 421,
+    "added": 289,
+    "shape": 81,
+    "name": 68,
+    "comparison": [
+      {
+        "set": "probes",
+        "total": 6309,
+        "preserved": 5260,
+        "new": 1049,
+        "lost": 0,
+        "transferred": 0,
+        "unexpected": 0,
+        "grid_errors": 0
+      },
+      {
+        "set": "outer-probes",
+        "total": 55198,
+        "preserved": 50924,
+        "new": 4143,
+        "lost": 90,
+        "transferred": 41,
+        "unexpected": 0,
+        "grid_errors": 0
+      },
+      {
+        "set": "prior-grid",
+        "total": 62940,
+        "preserved": 62940,
+        "new": 0,
+        "lost": 0,
+        "transferred": 0,
+        "unexpected": 0,
+        "grid_errors": 0
+      },
+      {
+        "set": "islands",
+        "total": 3481,
+        "preserved": 3300,
+        "new": 181,
+        "lost": 0,
+        "transferred": 0,
+        "unexpected": 0,
+        "grid_errors": 0
+      },
+      {
+        "set": "residual-points",
+        "total": 20,
+        "preserved": 0,
+        "new": 11,
+        "lost": 6,
+        "transferred": 3,
+        "unexpected": 0,
+        "grid_errors": 0
+      }
+    ],
+    "runtime": {
+      "taps": {
+        "reader": 359,
+        "explicit": 132,
+        "successByKindMode": {
+          "linked map": 41,
+          "linked full": 41,
+          "unlinked map": 18,
+          "unlinked full": 18
+        },
+        "targets": {
+          "centre hit": 100,
+          "centre miss": 32,
+          "clear hit": 14,
+          "clear miss": 7,
+          "title hit": 115,
+          "trial-on-before hit": 43,
+          "trial-on-before miss": 7,
+          "nested-title hit": 7,
+          "nested-title miss": 1,
+          "seeded miss": 19,
+          "seeded hit": 1,
+          "prior miss": 2,
+          "prior hit": 7,
+          "seam miss": 4
+        }
+      },
+      "intervals": {
+        "requests": 39,
+        "ids_faces_wrong": 0,
+        "bounds_wrong": 1
+      },
+      "hub": {
+        "samples": 25,
+        "unsettled": 15,
+        "wrong": 0
+      },
+      "after": {
+        "images": 1113,
+        "ready": 1113,
+        "boxPairs": 886,
+        "rectPairs": 0,
+        "clipFrames": 0,
+        "byMode": {
+          "map": 453,
+          "full": 642,
+          "personal": 18
+        },
+        "titles": {
+          "same": 2732,
+          "partner": 102,
+          "other": 106,
+          "sea": 176,
+          "land blank": 119
+        },
+        "pairs": 804,
+        "changed": {
+          "pixel_count": 804,
+          "live": 402,
+          "faces": 402,
+          "labels": 107,
+          "positions": 117,
+          "marks": 18,
+          "capitals": 0,
+          "stacks": 37,
+          "owner": 37,
+          "selection": 0
+        }
+      },
+      "after-edges": {
+        "images": 388,
+        "ready": 388,
+        "boxPairs": 311,
+        "rectPairs": 0,
+        "clipFrames": 0,
+        "byMode": {
+          "full": 368,
+          "map": 20
+        },
+        "titles": {
+          "same": 726,
+          "land blank": 71,
+          "sea": 80,
+          "partner": 66,
+          "other": 14
+        },
+        "pairs": 303,
+        "changed": {
+          "pixel_count": 303,
+          "live": 278,
+          "faces": 279,
+          "labels": 147,
+          "positions": 189,
+          "marks": 16,
+          "capitals": 0,
+          "stacks": 40,
+          "owner": 39,
+          "selection": 0
+        }
+      },
+      "oldLinks": {
+        "count": 17,
+        "exact": 17,
+        "ready": 17,
+        "intervalIssues": 0
+      },
+      "newLinks": {
+        "count": 17,
+        "exact": 17,
+        "ready": 17,
+        "intervalIssues": 0
+      },
+      "replayed": {
+        "before": [
+          241,
+          51,
+          44,
+          44
+        ],
+        "after": [
+          359,
+          150,
+          142,
+          142
+        ]
+      },
+      "pairedFrames": {
+        "before": {
+          "total": 1113,
+          "pixels": 897,
+          "live": 1107,
+          "faces": 1113,
+          "labels": 649,
+          "positions": 673,
+          "stacks": 213,
+          "owner": 213
+        },
+        "edges": {
+          "total": 388,
+          "pixels": 377,
+          "live": 203,
+          "faces": 311,
+          "labels": 109,
+          "positions": 113,
+          "stacks": 29,
+          "owner": 29
+        },
+        "seats": {
+          "total": 40,
+          "faces": 40,
+          "pixels": 30,
+          "live": 32,
+          "labels": 16,
+          "positions": 16,
+          "stacks": 8,
+          "owner": 8,
+          "pressed": 5,
+          "card": 5
+        },
+        "link-control/old": {
+          "total": 3,
+          "pixels": 3,
+          "live": 3,
+          "faces": 3,
+          "labels": 3,
+          "positions": 3,
+          "stacks": 3,
+          "owner": 3
+        }
+      },
+      "replayFields": [
+        "attempts",
+        "ownerChanged",
+        "selectionChanged",
+        "openedCardChanged"
+      ],
+      "integration": {
+        "total": 56,
+        "pixelOnly": 14
+      },
+      "integration1297": {
+        "total": 56,
+        "pixelOnly": 27
+      },
+      "colour": {
+        "after to colour-after": {
+          "total": 59,
+          "night": 8,
+          "pixels_different": 54,
+          "year": 0,
+          "camera": 0,
+          "theme": 0,
+          "mode": 0,
+          "dark": 0,
+          "layers": 0,
+          "viewport": 0,
+          "alive": 0,
+          "labels": 0,
+          "marks": 0,
+          "layoutMarks": 0,
+          "selected": 0,
+          "centre": 0
+        },
+        "before to colour-before": {
+          "total": 59,
+          "night": 8,
+          "pixels_different": 56,
+          "year": 0,
+          "camera": 0,
+          "theme": 0,
+          "mode": 0,
+          "dark": 0,
+          "layers": 0,
+          "viewport": 0,
+          "alive": 0,
+          "labels": 0,
+          "marks": 0,
+          "layoutMarks": 0,
+          "selected": 0,
+          "centre": 0
+        },
+        "colour-before to colour-after": {
+          "total": 59,
+          "night": 8,
+          "pixels_different": 50,
+          "year": 0,
+          "camera": 0,
+          "theme": 0,
+          "mode": 0,
+          "dark": 0,
+          "layers": 0,
+          "viewport": 0,
+          "alive": 59,
+          "labels": 50,
+          "marks": 0,
+          "layoutMarks": 0,
+          "selected": 0,
+          "centre": 18
+        }
+      }
+    },
+    "pairedPerformance": {
+      "checkout": "e8976a48d",
+      "originalFailures": 11,
+      "installedFailures": 9,
+      "shared": 6,
+      "installedOnly": 3,
+      "originalOnly": 5,
+      "originalLog": "78ac498f66e390669094bc6a01e4112d94168aae1f198e9827713ed7bbe1e6b1",
+      "installedLog": "9dbe8726485db2a87304484a8e1cc98ae6305be021d2cfc875f7ff6cdba0c0a3"
+    }
+  },
+  "prices": {
+    "nofront-zero": {
+      "1099": {
+        "faces": {
+          "unchanged": 37
+        },
+        "points": {}
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 37
+        },
+        "points": {}
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 37
+        },
+        "points": {}
+      },
+      "islands": {
+        "assignments": 981,
+        "points": 2089,
+        "wrong": 0,
+        "water": 68
+      }
+    },
+    "nofront-all": {
+      "1099": {
+        "faces": {
+          "added": 85,
+          "geometry": 15,
+          "unchanged": 22
+        },
+        "points": {
+          "new": 762,
+          "lost": 1,
+          "transfer": 28
+        }
+      },
+      "1100": {
+        "faces": {
+          "added": 87,
+          "geometry": 16,
+          "unchanged": 21
+        },
+        "points": {
+          "new": 818,
+          "lost": 1,
+          "transfer": 28
+        }
+      },
+      "1101": {
+        "faces": {
+          "added": 85,
+          "geometry": 16,
+          "unchanged": 21
+        },
+        "points": {
+          "new": 746,
+          "lost": 1,
+          "transfer": 28
+        }
+      },
+      "islands": {
+        "assignments": 2908,
+        "points": 4019,
+        "wrong": 0,
+        "water": 168
+      }
+    },
+    "minimal": {
+      "1099": {
+        "faces": {
+          "unchanged": 34,
+          "geometry": 3,
+          "added": 11
+        },
+        "points": {
+          "new": 115
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 33,
+          "geometry": 4,
+          "added": 13
+        },
+        "points": {
+          "new": 171
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 33,
+          "geometry": 4,
+          "added": 13
+        },
+        "points": {
+          "new": 171
+        }
+      },
+      "islands": {
+        "assignments": 1622,
+        "points": 2873,
+        "wrong": 0,
+        "water": 92
+      }
+    },
+    "focus": {
+      "1099": {
+        "faces": {
+          "unchanged": 30,
+          "geometry": 7,
+          "added": 23
+        },
+        "points": {
+          "new": 320,
+          "lost": 1,
+          "transfer": 1
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 29,
+          "added": 26,
+          "geometry": 8
+        },
+        "points": {
+          "new": 384,
+          "lost": 1,
+          "transfer": 1
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 29,
+          "added": 26,
+          "geometry": 8
+        },
+        "points": {
+          "new": 384,
+          "lost": 1,
+          "transfer": 1
+        }
+      },
+      "islands": {
+        "assignments": 2059,
+        "points": 3465,
+        "wrong": 0,
+        "water": 108
+      }
+    },
+    "focus2": {
+      "1099": {
+        "faces": {
+          "unchanged": 32,
+          "geometry": 5,
+          "added": 22
+        },
+        "points": {
+          "new": 307
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "islands": {
+        "assignments": 2067,
+        "points": 3477,
+        "wrong": 0,
+        "water": 108
+      }
+    },
+    "protect": {
+      "1099": {
+        "faces": {
+          "unchanged": 35,
+          "geometry": 2,
+          "added": 17
+        },
+        "points": {
+          "new": 249
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 34,
+          "added": 20,
+          "geometry": 3
+        },
+        "points": {
+          "new": 313
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 34,
+          "added": 20,
+          "geometry": 3
+        },
+        "points": {
+          "new": 313
+        }
+      },
+      "islands": {
+        "assignments": 1795,
+        "points": 3072,
+        "wrong": 0,
+        "water": 96
+      }
+    },
+    "proposal": {
+      "1099": {
+        "faces": {
+          "unchanged": 32,
+          "geometry": 5,
+          "added": 22
+        },
+        "points": {
+          "new": 307
+        }
+      },
+      "1100": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "1101": {
+        "faces": {
+          "unchanged": 31,
+          "added": 25,
+          "geometry": 6
+        },
+        "points": {
+          "new": 371
+        }
+      },
+      "islands": {
+        "assignments": 2069,
+        "points": 3481,
+        "wrong": 0,
+        "water": 108
+      }
+    }
+  },
+  "preservation": {
+    "same": 62890,
+    "grid_only": 35,
+    "control": 12,
+    "native_only": 3
+  },
+  "approved": true,
+  "recommendedTrial": {
+    "geometry": "proposal",
+    "associations": "expanded",
+    "case": {
+      "case": "expanded",
+      "bytes": "4458632",
+      "delta": "68312",
+      "projected_history": "12435580",
+      "entities": "70",
+      "steps": "484",
+      "faces1100": "62",
+      "front_entities": "4",
+      "projected_index": "57616",
+      "strict_remaining": "2383",
+      "polities": "705",
+      "ranges": "965",
+      "seats": "129",
+      "digest": "0c21e6ed1440e813",
+      "sha256": "aa5edbea916f7b3394abac2e8b5dedeabcf3ae04e9c2b4b52ffc7a8705684af5"
+    },
+    "card_places_projected": 110501,
+    "card_links_added": 75,
+    "installed": true
+  },
+  "additional_seat_views": 40
+}

@@ -1,0 +1,180 @@
+year,id,name,lon,lat,start,end,card,own_step,finest
+1099,pol:abbasid,Baghdad,44.3661,33.3153,892,1258,wh-469,False,pol:seljuk
+1099,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1099,pol:chernigov,Chernihiv,31.2947,51.4939,1056,1240,ru-085,True,nested:chernigov+rus
+1099,pol:chola,Puhar,79.855,11.144,850,1259,wh-547,True,pol:chola
+1099,pol:fatimid,Cairo,31.2358,30.0444,973,1171,wh-478,True,pol:fatimid
+1099,pol:georgia,Kutaisi,42.7056,42.2717,1010,1122,wh-454,True,pol:georgia
+1099,pol:ghana_empire,Koumbi Saleh,-7.9714,15.7561,793,1201,wh-566,True,pol:ghana_empire
+1099,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1099,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1099,pol:pagan,Bagan,94.86,21.1725,850,1293,wh-558,True,pol:pagan
+1099,pol:rus,Kyiv,30.5236,50.45,882,1240,ru-036,True,pol:rus
+1099,pol:seljuk,Isfahan,51.6747,32.6525,1051,1117,wh-483,True,pol:seljuk
+1099,pol:srivijaya,Palembang,104.7644,-2.9833,674,1293,wh-554,True,pol:srivijaya
+1099,pol:zagwe,Lalibela,39.0462,12.0356,947,1271,wh-581,True,pol:zagwe
+1100,pol:abbasid,Baghdad,44.3661,33.3153,892,1258,wh-469,False,pol:seljuk
+1100,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1100,pol:chernigov,Chernihiv,31.2947,51.4939,1056,1240,ru-085,True,nested:chernigov+rus
+1100,pol:chola,Puhar,79.855,11.144,850,1259,wh-547,True,pol:chola
+1100,pol:fatimid,Cairo,31.2358,30.0444,973,1171,wh-478,True,pol:fatimid
+1100,pol:georgia,Kutaisi,42.7056,42.2717,1010,1122,wh-454,True,pol:georgia
+1100,pol:ghana_empire,Koumbi Saleh,-7.9714,15.7561,793,1201,wh-566,True,pol:ghana_empire
+1100,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1100,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1100,pol:pagan,Bagan,94.86,21.1725,850,1293,wh-558,True,pol:pagan
+1100,pol:rus,Kyiv,30.5236,50.45,882,1240,ru-036,True,pol:rus
+1100,pol:seljuk,Isfahan,51.6747,32.6525,1051,1117,wh-483,True,pol:seljuk
+1100,pol:srivijaya,Palembang,104.7644,-2.9833,674,1293,wh-554,True,pol:srivijaya
+1100,pol:zagwe,Lalibela,39.0462,12.0356,947,1271,wh-581,True,pol:zagwe
+1101,pol:abbasid,Baghdad,44.3661,33.3153,892,1258,wh-469,False,pol:seljuk
+1101,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1101,pol:chernigov,Chernihiv,31.2947,51.4939,1056,1240,ru-085,True,nested:chernigov+rus
+1101,pol:chola,Puhar,79.855,11.144,850,1259,wh-547,True,pol:chola
+1101,pol:fatimid,Cairo,31.2358,30.0444,973,1171,wh-478,True,pol:fatimid
+1101,pol:georgia,Kutaisi,42.7056,42.2717,1010,1122,wh-454,True,pol:georgia
+1101,pol:ghana_empire,Koumbi Saleh,-7.9714,15.7561,793,1201,wh-566,True,pol:ghana_empire
+1101,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1101,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1101,pol:pagan,Bagan,94.86,21.1725,850,1293,wh-558,True,pol:pagan
+1101,pol:rus,Kyiv,30.5236,50.45,882,1240,ru-036,True,pol:rus
+1101,pol:seljuk,Isfahan,51.6747,32.6525,1051,1117,wh-483,True,pol:seljuk
+1101,pol:srivijaya,Palembang,104.7644,-2.9833,674,1293,wh-554,True,pol:srivijaya
+1101,pol:zagwe,Lalibela,39.0462,12.0356,947,1271,wh-581,True,pol:zagwe
+1199,pol:abbasid,Baghdad,44.3661,33.3153,892,1258,wh-469,False,
+1199,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1199,pol:chernigov,Chernihiv,31.2947,51.4939,1056,1240,ru-085,True,nested:chernigov+rus
+1199,pol:chola,Puhar,79.855,11.144,850,1259,wh-547,True,pol:chola
+1199,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1199,pol:ghana_empire,Koumbi Saleh,-7.9714,15.7561,793,1201,wh-566,True,pol:ghana_empire
+1199,pol:kamakura,Kamakura,139.5519,35.3188,1188,1332,wh-545,True,pol:kamakura
+1199,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1199,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1199,pol:novgorod,Veliky Novgorod,31.2758,58.521,1136,1478,ru-076,True,contested:novgorod+rus
+1199,pol:pagan,Bagan,94.86,21.1725,850,1293,wh-558,True,pol:pagan
+1199,pol:rus,Kyiv,30.5236,50.45,882,1240,ru-036,True,pol:rus
+1199,pol:srivijaya,Palembang,104.7644,-2.9833,674,1293,wh-554,True,pol:srivijaya
+1199,pol:zagwe,Lalibela,39.0462,12.0356,947,1271,wh-581,True,pol:zagwe
+1200,pol:abbasid,Baghdad,44.3661,33.3153,892,1258,wh-469,False,
+1200,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1200,pol:chernigov,Chernihiv,31.2947,51.4939,1056,1240,ru-085,True,nested:chernigov+rus
+1200,pol:chola,Puhar,79.855,11.144,850,1259,wh-547,True,pol:chola
+1200,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1200,pol:ghana_empire,Koumbi Saleh,-7.9714,15.7561,793,1201,wh-566,True,pol:ghana_empire
+1200,pol:kamakura,Kamakura,139.5519,35.3188,1188,1332,wh-545,True,pol:kamakura
+1200,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1200,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1200,pol:novgorod,Veliky Novgorod,31.2758,58.521,1136,1478,ru-076,True,contested:novgorod+rus
+1200,pol:pagan,Bagan,94.86,21.1725,850,1293,wh-558,True,pol:pagan
+1200,pol:rus,Kyiv,30.5236,50.45,882,1240,ru-036,True,pol:rus
+1200,pol:srivijaya,Palembang,104.7644,-2.9833,674,1293,wh-554,True,pol:srivijaya
+1200,pol:zagwe,Lalibela,39.0462,12.0356,947,1271,wh-581,True,pol:zagwe
+1201,pol:abbasid,Baghdad,44.3661,33.3153,892,1258,wh-469,False,
+1201,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1201,pol:chernigov,Chernihiv,31.2947,51.4939,1056,1240,ru-085,True,nested:chernigov+rus
+1201,pol:chola,Puhar,79.855,11.144,850,1259,wh-547,True,pol:chola
+1201,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1201,pol:ghana_empire,Koumbi Saleh,-7.9714,15.7561,793,1201,wh-566,True,pol:ghana_empire
+1201,pol:kamakura,Kamakura,139.5519,35.3188,1188,1332,wh-545,True,pol:kamakura
+1201,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1201,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1201,pol:novgorod,Veliky Novgorod,31.2758,58.521,1136,1478,ru-076,True,contested:novgorod+rus
+1201,pol:pagan,Bagan,94.86,21.1725,850,1293,wh-558,True,pol:pagan
+1201,pol:rus,Kyiv,30.5236,50.45,882,1240,ru-036,True,pol:rus
+1201,pol:srivijaya,Palembang,104.7644,-2.9833,674,1293,wh-554,True,pol:srivijaya
+1201,pol:zagwe,Lalibela,39.0462,12.0356,947,1271,wh-581,True,pol:zagwe
+1300,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1300,pol:delhi_sultanate,Delhi,77.2167,28.6667,1214,1327,wh-548,True,pol:delhi_sultanate
+1300,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,False,pol:ilkhanate
+1300,pol:kamakura,Kamakura,139.5519,35.3188,1188,1332,wh-545,True,pol:kamakura
+1300,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1300,pol:majapahit,Trowulan,112.3667,-7.55,1294,1518,wh-555,True,pol:majapahit
+1300,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1300,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1300,pol:mamluk_egypt,Cairo,31.2358,30.0444,1241,1518,wh-485,True,pol:mamluk_egypt
+1300,pol:novgorod,Veliky Novgorod,31.2758,58.521,1136,1478,ru-076,True,pol:novgorod
+1300,pol:yuan,Khanbaliq,116.4,39.9333,1294,1374,wh-535,True,pol:yuan
+1400,pol:byzantium,Constantinople,28.976,41.0122,395,1453,wh-436,True,pol:byzantium
+1400,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,
+1400,pol:khmer,Yasodharapura,103.8667,13.4125,802,1431,wh-556,True,pol:khmer
+1400,pol:majapahit,Trowulan,112.3667,-7.55,1294,1518,wh-555,True,pol:majapahit
+1400,pol:makuria,Old Dongola,30.7439,18.2231,347,1414,wh-585,True,
+1400,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1400,pol:mamluk_egypt,Cairo,31.2358,30.0444,1241,1518,wh-485,True,pol:mamluk_egypt
+1400,pol:ming,Nanjing,118.7667,32.05,1375,1421,wh-711,True,pol:ming
+1400,pol:novgorod,Veliky Novgorod,31.2758,58.521,1136,1478,ru-076,True,pol:novgorod
+1400,pol:ottoman,Edirne,26.5736,41.673,1365,1453,wh-687,True,pol:ottoman
+1459,pol:aztec,Tenochtitlan,-99.1314,19.435,1429,1520,wh-605,True,pol:aztec
+1459,pol:crimean_khanate,Chufut-Kale,33.9245,44.741,1450,1490,wh-710,True,pol:crimean_khanate
+1459,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1459,pol:inca,Cusco,-71.9786,-13.5169,1440,1571,wh-612,True,pol:inca
+1459,pol:kongo,M'banza-Kongo,14.25,-6.2667,1440,1669,wh-580,True,pol:kongo
+1459,pol:majapahit,Trowulan,112.3667,-7.55,1294,1518,wh-555,True,pol:majapahit
+1459,pol:malacca,Malacca,102.2511,2.1889,1459,1511,wh-565,True,
+1459,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1459,pol:mamluk_egypt,Cairo,31.2358,30.0444,1241,1518,wh-485,True,pol:mamluk_egypt
+1459,pol:ming,Beijing,116.3914,39.905,1441,1644,wh-711,True,pol:ming
+1459,pol:novgorod,Veliky Novgorod,31.2758,58.521,1136,1478,ru-076,True,pol:novgorod
+1459,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,contested:byzantium+ottoman
+1485,pol:aztec,Tenochtitlan,-99.1314,19.435,1429,1520,wh-605,True,pol:aztec
+1485,pol:crimean_khanate,Chufut-Kale,33.9245,44.741,1450,1490,wh-710,True,pol:crimean_khanate
+1485,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1485,pol:inca,Cusco,-71.9786,-13.5169,1440,1571,wh-612,True,pol:inca
+1485,pol:kongo,M'banza-Kongo,14.25,-6.2667,1440,1669,wh-580,True,pol:kongo
+1485,pol:majapahit,Trowulan,112.3667,-7.55,1294,1518,wh-555,True,pol:majapahit
+1485,pol:malacca,Malacca,102.2511,2.1889,1459,1511,wh-565,True,
+1485,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1485,pol:mamluk_egypt,Cairo,31.2358,30.0444,1241,1518,wh-485,True,pol:mamluk_egypt
+1485,pol:ming,Beijing,116.3914,39.905,1441,1644,wh-711,True,pol:ming
+1485,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,pol:ottoman
+1485,pol:songhai,Gao,-0.05,16.2667,1463,1594,wh-572,True,pol:songhai
+1500,pol:aztec,Tenochtitlan,-99.1314,19.435,1429,1520,wh-605,True,pol:aztec
+1500,pol:crimean_khanate,Bakhchysarai,33.8608,44.7528,1490,1782,wh-710,True,pol:crimean_khanate
+1500,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1500,pol:inca,Cusco,-71.9786,-13.5169,1440,1571,wh-612,True,pol:inca
+1500,pol:kongo,M'banza-Kongo,14.25,-6.2667,1440,1669,wh-580,True,pol:kongo
+1500,pol:majapahit,Trowulan,112.3667,-7.55,1294,1518,wh-555,True,pol:majapahit
+1500,pol:malacca,Malacca,102.2511,2.1889,1459,1511,wh-565,True,
+1500,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1500,pol:mamluk_egypt,Cairo,31.2358,30.0444,1241,1518,wh-485,True,pol:mamluk_egypt
+1500,pol:ming,Beijing,116.3914,39.905,1441,1644,wh-711,True,pol:ming
+1500,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,pol:ottoman
+1500,pol:songhai,Gao,-0.05,16.2667,1463,1594,wh-572,True,pol:songhai
+1511,pol:aztec,Tenochtitlan,-99.1314,19.435,1429,1520,wh-605,True,pol:aztec
+1511,pol:crimean_khanate,Bakhchysarai,33.8608,44.7528,1490,1782,wh-710,True,pol:crimean_khanate
+1511,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1511,pol:inca,Cusco,-71.9786,-13.5169,1440,1571,wh-612,True,pol:inca
+1511,pol:kongo,M'banza-Kongo,14.25,-6.2667,1440,1669,wh-580,True,pol:kongo
+1511,pol:majapahit,Trowulan,112.3667,-7.55,1294,1518,wh-555,True,pol:majapahit
+1511,pol:malacca,Malacca,102.2511,2.1889,1459,1511,wh-565,True,
+1511,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1511,pol:mamluk_egypt,Cairo,31.2358,30.0444,1241,1518,wh-485,True,pol:mamluk_egypt
+1511,pol:ming,Beijing,116.3914,39.905,1441,1644,wh-711,True,pol:ming
+1511,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,pol:ottoman
+1511,pol:portuguese_empire,Lisbon,-9.139,38.708,1502,1599,wh-675,True,pol:portuguese_empire
+1511,pol:songhai,Gao,-0.05,16.2667,1463,1594,wh-572,True,pol:songhai
+1600,pol:crimean_khanate,Bakhchysarai,33.8608,44.7528,1490,1782,wh-710,True,pol:crimean_khanate
+1600,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,False,pol:ottoman
+1600,pol:kongo,M'banza-Kongo,14.25,-6.2667,1440,1669,wh-580,True,pol:kongo
+1600,pol:mali,Kangaba,-8.4167,11.9333,1236,1611,wh-568,True,pol:mali
+1600,pol:ming,Beijing,116.3914,39.905,1441,1644,wh-711,True,pol:ming
+1600,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,pol:ottoman
+1600,pol:portugal_1800,Lisbon,-9.139,38.708,1600,1601,wh-675,True,pol:portugal_1800
+1700,pol:crimean_khanate,Bakhchysarai,33.8608,44.7528,1490,1782,wh-710,True,pol:crimean_khanate
+1700,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,False,pol:safavid
+1700,pol:mughal,Old Delhi,77.23,28.66,1648,1857,wh-699,True,pol:mughal
+1700,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,pol:ottoman
+1700,pol:portugal_1800,Lisbon,-9.139,38.708,1700,1705,wh-675,True,pol:portugal_1800
+1700,pol:qing,Beijing,116.3914,39.905,1644,1911,wh-716,True,pol:qing
+1700,pol:qing,Mukden,123.4199,41.7883,1644,1905,wh-716,True,pol:qing
+1700,pol:spain_1800,Madrid,-3.6876,40.4084,1700,1701,wh-674,True,pol:spain_1800
+1700,pol:tokugawa,Edo,139.7744,35.6839,1603,1869,wh-723,True,pol:tokugawa
+1800,pol:ashanti,Kumasi,-1.625,6.7,1702,1897,wh-738,True,pol:ashanti
+1800,pol:georgia,Tbilisi,44.7925,41.7225,1122,1800,wh-454,True,pol:georgia
+1800,pol:mughal,Old Delhi,77.23,28.66,1648,1857,wh-699,True,pol:mughal
+1800,pol:ottoman,Constantinople,28.976,41.0122,1453,1922,wh-687,True,pol:ottoman
+1800,pol:portugal_1800,Lisbon,-9.139,38.708,1800,1802,wh-675,True,pol:portugal_1800
+1800,pol:qing,Beijing,116.3914,39.905,1644,1911,wh-716,True,pol:qing
+1800,pol:qing,Mukden,123.4199,41.7883,1644,1905,wh-716,True,pol:qing
+1800,pol:spain_1800,Madrid,-3.6876,40.4084,1800,1802,wh-674,True,pol:spain_1800
+1800,pol:tokugawa,Edo,139.7744,35.6839,1603,1869,wh-723,True,pol:tokugawa

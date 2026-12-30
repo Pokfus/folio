@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d2c5155e14fe7249","counts":{"terms":1820,"points":1584,"countries":236,"windows":2901,"faces":463,"years":149},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4cddbae689ac21e4","counts":{"terms":1820,"points":1584,"countries":236,"windows":2903,"faces":463,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3219,6 +3219,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d2c5155e14fe7249","counts":
 "Li_River":[110.633,24.633,"river",0,0,0],
 "Liang_Bua":[120.443583,-8.530667,"coord",0,0,0],
 "Liang_dynasty":[110.181,26.988,"polity","pol:liang",510,3.54,100.881,16.936,122.41,34.807],
+"Liao_dynasty":[116.667,44.278,"polity","pol:liao_dynasty",1094,2.34,97.942,38.481,138.367,48.787],
 "Liaoning":[123.07,41.386,"admin1","adm1:chn:cn-ln",0,13.13,118.848,38.721,125.769,43.472],
 "Liberia":[-9.46,6.45,"country","adm0:lbr",0,16.27,-11.48,4.35,-7.38,8.56],
 "Libreville":[9.458,0.385,"capital",0,0,0],
@@ -3737,6 +3738,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d2c5155e14fe7249","counts":
 "Pagan_Kingdom":[94.86,21.173,"coord",0,0,0],
 "Pagoda_of_Fogong_Temple":[113.191,39.554,"coord",0,0,0],
 "Pakistan":[68.55,29.33,"country","adm0:pak",0,4.9,60.84,23.69,77.05,37.05],
+"Pala_Empire":[86.014,25.097,"polity","pol:pala_dynasty",1094,15.9,83.331,23.494,88.1,27.158],
 "Palace_of_Facets":[37.617,55.75,"site",0,0,0],
 "Palace_of_Nestor":[21.695,37.027,"site",0,0,0],
 "Palace_of_the_Governors":[-105.937,35.688,"coord",0,0,0],

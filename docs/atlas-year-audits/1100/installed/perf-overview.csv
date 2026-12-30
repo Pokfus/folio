@@ -1,0 +1,21 @@
+build,line
+original,"WebGL2 renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+original,"drag      v2         during the gesture: n 1209 p90    33.4 max   183.2;  release frames: 83.3 / 166.7 / 183.4 ms, worst 183.4 ms"
+original,"drag      v2+relief  during the gesture: n 1197 p90   100.0 max   466.5;  release frames: 216.7 / 316.6 / 250.0 ms, worst 316.6 ms"
+original,"pinch     v2         during the gesture: n 409 p90    66.7 max   300.1;  release frames: 300.0 / 316.6 / 233.3 / 149.9 / 183.3 / 116.7 ms, worst 316.6 ms at LOD 0: 92208 tri + 22709 seg, 2555 river, 2663 lake seg, 2423 lake tri, 158 draws"
+original,"pinch     v2+relief  during the gesture: n 410 p90    83.3 max   533.2;  release frames: 216.8 / 116.7 / 216.6 / 316.6 / 16.7 / 150.0 ms, worst 316.6 ms at LOD 0: 92006 tri + 21732 seg, 2739 river, 2753 lake seg, 2504 lake tri, 157 draws"
+original,"relief first-use cost per patch (5 patches, ungated): fetch+decode p50 2466 ms max 3134; compose p50 1599 ms max 1713; upload p50 21.5 ms max 62.8; 0 8.9 MB 421+516+39.6 ms, 1:1-0 4.2 MB 1430+1713+7.7 ms, 1:3-0 4.5 MB 2466+696+62.8 ms, 1:0-0 4.2 MB 3115+1601+6.4 ms, 1:2-0 4.0 MB 3134+1599+21.5 ms"
+original,"ready: v2 12196 ms (fetch 251 ms, 3018212 bytes, first paint 1681 ms, worker 4757 ms; water 4355348 bytes in 270 ms)"
+original,"JS heap: v2 61 MB (budget 98 MB, read off CI); v2 pick at centre: ""Niger""; v2 relief loaded: true (5 textures, 25.8 MB)"
+original,"marks at the start: 757 drawn of 763 laid out (mode full); the marks' own pass: mean 1.12 ms, p95 3.30 ms, max 26.20 ms over 600 frames (the labels' whole pass p95 5.20 ms)"
+original,heap 61 MB  dpr 1  792×644  phone
+installed,"WebGL2 renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+installed,"drag      v2         during the gesture: n 1216 p90    83.4 max   599.9;  release frames: 166.7 / 233.2 / 333.3 ms, worst 333.3 ms"
+installed,"drag      v2+relief  during the gesture: n 1214 p90    66.6 max   333.4;  release frames: 333.2 / 133.3 / 166.6 ms, worst 333.2 ms"
+installed,"pinch     v2         during the gesture: n 407 p90    50.0 max   133.3;  release frames: 166.6 / 166.6 / 133.3 / 133.3 / 133.3 / 200.0 ms, worst 200.0 ms at LOD 0: 92208 tri + 22709 seg, 2555 river, 2663 lake seg, 2423 lake tri, 158 draws"
+installed,"pinch     v2+relief  during the gesture: n 400 p90    66.6 max   616.7;  release frames: 199.9 / 116.6 / 66.7 / 133.3 / 250.1 / 133.4 ms, worst 250.1 ms at LOD 1: 138430 tri + 42543 seg, 5756 river, 26284 lake seg, 25746 lake tri, 301 draws"
+installed,"relief first-use cost per patch (5 patches, ungated): fetch+decode p50 1196 ms max 1253; compose p50 481 ms max 919; upload p50 5.6 ms max 30.2; 0 8.9 MB 372+481+30.2 ms, 1:0-0 4.2 MB 1011+316+7.3 ms, 1:3-0 4.5 MB 1196+444+5.6 ms, 1:1-0 4.2 MB 1246+642+1.8 ms, 1:2-0 4.0 MB 1253+919+2.7 ms"
+installed,"ready: v2 11232 ms (fetch 211 ms, 3018212 bytes, first paint 1043 ms, worker 4284 ms; water 4355348 bytes in 155 ms)"
+installed,"JS heap: v2 61 MB (budget 98 MB, read off CI); v2 pick at centre: ""Niger""; v2 relief loaded: true (5 textures, 25.8 MB)"
+installed,"marks at the start: 757 drawn of 763 laid out (mode full); the marks' own pass: mean 1.07 ms, p95 3.40 ms, max 12.10 ms over 600 frames (the labels' whole pass p95 5.00 ms)"
+installed,heap 61 MB  dpr 1  792×644  phone

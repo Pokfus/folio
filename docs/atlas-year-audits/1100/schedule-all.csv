@@ -1,0 +1,81 @@
+group,fid,key,label,start,end,component_code,registry
+1,4751,kingdom_of_jerusalem,Kingdom of Jerusalem,1099,1100,,linked
+2,4728,county_of_edessa,County of Edessa,1099,1103,,unlinked
+2,4764,principality_of_antioch,Principality of Antioch,1099,1103,,linked
+2,4739,armenian_kingdom_of_cilicia,Armenian Kingdom of Cilicia,1099,1103,,unlinked
+2,4595,uyunid_emirate,Uyunid Emirate,1094,1110,,unlinked
+2,4660,zurayids,Zurayids,1094,1110,,unlinked
+3,4732,sultanate_of_rum,Sultanate of Rum,1099,1106,,linked
+3,4734,danishmendids,Danishmendids,1099,1106,,unlinked
+3,4701,kingdom_of_duklja,Kingdom of Duklja,1094,1110,,unlinked
+3,4721,ra_ka,Raška,1094,1110,,unlinked
+4,4744,england,England,1100,1105,1,linked
+4,4744,normandy,Normandy,1100,1105,0,linked
+4,4733,scotland,Kingdom of Scotland,1099,1106,,linked
+4,4712,kingdom_of_the_isles,Kingdom of the Isles,1098,1102,-1,unlinked
+5,4063,duchy_of_brittany,Duchy of Brittany,1094,1110,,unlinked
+5,4153,county_of_flanders,County of Flanders,1094,1110,,unlinked
+5,4474,county_of_nevers,County of Nevers,1094,1110,,unlinked
+5,4530,county_of_toulouse,County of Toulouse,1094,1110,,unlinked
+5,4672,county_of_blois,County of Blois,1094,1110,0,unlinked
+5,4726,county_of_champagne,County of Champagne,1094,1110,,unlinked
+5,4587,county_of_anjou,County of Anjou,1094,1110,,unlinked
+5,4680,duchy_of_aquitaine,Duchy of Aquitaine,1094,1110,,unlinked
+5,4684,county_of_vermandois,County of Vermandois,1094,1110,,unlinked
+5,4727,leon_castile,León and Castile,1099,1101,1,unlinked
+5,4727,valencia,Valencia under Jimena,1099,1101,0,unlinked
+5,4748,aragon_and_pamplona,Aragon and Pamplona,1099,1103,,unlinked
+5,4740,county_of_barcelona,County of Barcelona,1099,1110,,unlinked
+5,4755,county_of_urgell,County of Urgell,1099,1110,,unlinked
+5,4569,county_of_roussillon,County of Roussillon,1094,1110,,unlinked
+5,4389,county_of_emp_ries,County of Empúries,1094,1110,,unlinked
+5,4366,county_of_pallars_juss,County of Pallars Jussà,1094,1110,,unlinked
+5,4368,county_of_pallars_sobir,County of Pallars Sobirà,1094,1110,,unlinked
+6,4532,balearic_taifa,Balearic taifa,1094,1110,-1,unlinked
+6,4731,taifa_of_zaragoza,Taifa of Zaragoza,1099,1109,,unlinked
+6,4737,taifa_of_albarrac_n,Taifa of Albarracín,1099,1103,,unlinked
+6,4736,almoravid_realms,Almoravid realms,1099,1110,,unlinked
+6,4580,zirids,Zirids,1094,1110,,unlinked
+6,4609,hammadids,Hammadids,1094,1110,,unlinked
+7,4752,holy_roman_empire,Holy Roman Empire,1099,1110,,linked
+7,4703,norman_italy,Norman southern Italy and Sicily,1094,1100,-1,unlinked
+7,4295,duchy_of_naples,Duchy of Naples,1094,1110,,unlinked
+7,4213,judicate_of_cagliari,Judicate of Cagliari,1094,1110,,unlinked
+7,4218,judicate_of_gallura,Judicate of Gallura,1094,1110,,unlinked
+7,4600,judicate_of_arborea,Judicate of Arborea,1094,1110,,unlinked
+7,4635,judicate_of_logudoro,Judicate of Logudoro,1094,1110,,unlinked
+8,4475,piast_poland,Poland,1097,1101,,unlinked
+8,4742,kingdom_of_hungary,Kingdom of Hungary,1099,1101,,unlinked
+8,4442,danish_kingdom,Denmark,1094,1110,,unlinked
+8,4512,swedish_kingdom,Sweden,1094,1110,,unlinked
+8,4537,kingdom_of_norway,Kingdom of Norway,1098,1102,-15,unlinked
+8,4455,principality_of_volhynia,Principality of Volhynia,1097,1110,,unlinked
+8,4606,principality_of_pereyaslavl,Principality of Pereyaslavl,1097,1110,,unlinked
+8,4638,principality_of_smolensk,Principality of Smolensk,1097,1110,,unlinked
+8,4655,principality_of_peremyshl,Principality of Peremyshl,1097,1110,,unlinked
+8,4691,principality_of_kiev,Principality of Kiev,1097,1110,,unlinked
+8,4694,principality_of_terebovlia,Principality of Terebovlia,1097,1110,,unlinked
+9,4715,eastern_karakhanids,Eastern Karakhanids,1094,1110,,unlinked
+9,4724,ghaznavid_empire,Ghaznavid Empire,1094,1110,,unlinked
+9,4380,qocho_kingdom,Qocho Kingdom,1094,1110,,unlinked
+10,4387,liao_dynasty,Liao dynasty,1094,1110,,unlinked
+10,4353,western_xia,Western Xia,1094,1110,,linked
+10,4497,kingdom_of_dali,Kingdom of Dali,1094,1110,,linked
+10,4711,heian_japan,Heian Japan,1094,1106,,unlinked
+10,4720,northern_fujiwara,Northern Fujiwara,1094,1110,,unlinked
+11,3889,chaulukya_dynasty,Chaulukya Dynasty,1094,1110,,linked
+11,4471,chahamanas_of_shakambhari,Chahamanas of Shakambhari,1094,1110,,unlinked
+11,4508,eastern_ganga_dynasty,Eastern Ganga dynasty,1094,1110,,linked
+11,4510,paramara_dynasty,Paramara Dynasty,1094,1110,,linked
+11,4599,kingdom_of_polonnaruwa,Kingdom of Polonnaruwa,1072,1110,,unlinked
+11,4641,gahadavalas,Gahadavalas,1094,1110,,unlinked
+11,4674,chandela_kingdom,Chandela Kingdom,1094,1110,,linked
+11,4681,pala_dynasty,Pala dynasty,1094,1110,,unlinked
+11,4750,western_chalukyas,Western Chalukyas,1099,1110,,unlinked
+12,4287,sunda_kingdom,Sunda Kingdom,1094,1110,,unlinked
+12,4395,janggala,Janggala,1094,1110,,unlinked
+12,4444,kediri_kingdom,Kediri Kingdom,1094,1110,,unlinked
+12,4547,lavo,Lavo,1094,1110,,unlinked
+12,4585,hariphunchai,Hariphunchai,1094,1110,,unlinked
+13,4467,takrur,Takrur,1094,1110,,linked
+14,3755,icelandic_commonwealth,Icelandic Commonwealth,1094,1110,,unlinked
