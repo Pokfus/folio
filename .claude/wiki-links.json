@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T19:50Z",
+ "generated": "2026-12-30T19:53Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11720,
-  "redirect-broader": 1132,
-  "redirect-variant": 630,
-  "section-redirect": 294,
-  "none": 1730,
+  "ok": 11790,
+  "redirect-broader": 1138,
+  "redirect-variant": 637,
+  "section-redirect": 302,
+  "none": 1739,
   "disambig-resolved": 115,
   "disambiguation": 122,
   "list-page": 11,
@@ -124022,6 +124022,785 @@
    "url": "https://en.wikipedia.org/wiki/Heart_rate",
    "via": "glossary",
    "status": "ok"
+  },
+  "ec-101": {
+   "answer": "price elasticity of demand",
+   "title": "Price elasticity of demand",
+   "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-102": {
+   "answer": "elastic demand",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Elasticity (economics)",
+    "Price elasticity of demand",
+    "Demand",
+    "Demand curve",
+    "Law of demand"
+   ]
+  },
+  "ec-103": {
+   "answer": "total revenue test",
+   "title": "Total revenue test",
+   "url": "https://en.wikipedia.org/wiki/Total_revenue_test",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-104": {
+   "answer": "price elasticity of supply",
+   "title": "Price elasticity of supply",
+   "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_supply",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-105": {
+   "answer": "income elasticity of demand",
+   "title": "Income elasticity of demand",
+   "url": "https://en.wikipedia.org/wiki/Income_elasticity_of_demand",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-106": {
+   "answer": "cross-price elasticity of demand",
+   "title": "Cross elasticity of demand",
+   "url": "https://en.wikipedia.org/wiki/Cross_elasticity_of_demand",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cross-price elasticity of demand"
+  },
+  "ec-107": {
+   "answer": "substitute goods",
+   "title": "Substitute goods",
+   "url": "https://en.wikipedia.org/wiki/Substitute_goods",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ec-108": {
+   "answer": "inferior good",
+   "title": "Inferior good",
+   "url": "https://en.wikipedia.org/wiki/Inferior_good",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-109": {
+   "answer": "consumer surplus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Consumer surplus",
+   "target": "Economic surplus#Consumer surplus"
+  },
+  "ec-110": {
+   "answer": "producer surplus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Producer surplus",
+   "target": "Economic surplus#Producer surplus"
+  },
+  "ec-111": {
+   "answer": "total surplus",
+   "title": "Economic surplus",
+   "url": "https://en.wikipedia.org/wiki/Economic_surplus",
+   "status": "ok",
+   "via": "glossary",
+   "manual": true
+  },
+  "ec-112": {
+   "answer": "price ceiling",
+   "title": "Price ceiling",
+   "url": "https://en.wikipedia.org/wiki/Price_ceiling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-113": {
+   "answer": "price floor",
+   "title": "Price floor",
+   "url": "https://en.wikipedia.org/wiki/Price_floor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-114": {
+   "answer": "rent control",
+   "title": "Rent control",
+   "url": "https://en.wikipedia.org/wiki/Rent_control",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ec-115": {
+   "answer": "economic incidence",
+   "title": "Tax incidence",
+   "url": "https://en.wikipedia.org/wiki/Tax_incidence",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Economic incidence"
+  },
+  "ec-116": {
+   "answer": "consumer choice",
+   "title": "Consumer choice",
+   "url": "https://en.wikipedia.org/wiki/Consumer_choice",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-117": {
+   "answer": "utility",
+   "title": "Utility",
+   "url": "https://en.wikipedia.org/wiki/Utility",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-118": {
+   "answer": "ordinal utility",
+   "title": "Ordinal utility",
+   "url": "https://en.wikipedia.org/wiki/Ordinal_utility",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-119": {
+   "answer": "diminishing marginal utility",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Diminishing marginal utility",
+   "target": "Marginal utility#Law of diminishing marginal utility"
+  },
+  "ec-120": {
+   "answer": "preference relation",
+   "title": "Preference relation",
+   "url": "https://en.wikipedia.org/wiki/Preference_relation",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ec-121": {
+   "answer": "indifference curve",
+   "title": "Indifference curve",
+   "url": "https://en.wikipedia.org/wiki/Indifference_curve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-122": {
+   "answer": "budget constraint",
+   "title": "Budget constraint",
+   "url": "https://en.wikipedia.org/wiki/Budget_constraint",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-123": {
+   "answer": "utility maximisation",
+   "title": "Utility maximization problem",
+   "url": "https://en.wikipedia.org/wiki/Utility_maximization_problem",
+   "via": "variant",
+   "status": "redirect-variant",
+   "from": "Utility maximization"
+  },
+  "ec-124": {
+   "answer": "substitution effect",
+   "title": "Substitution effect",
+   "url": "https://en.wikipedia.org/wiki/Substitution_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-125": {
+   "answer": "Giffen good",
+   "title": "Giffen good",
+   "url": "https://en.wikipedia.org/wiki/Giffen_good",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-126": {
+   "answer": "revealed preference",
+   "title": "Revealed preference",
+   "url": "https://en.wikipedia.org/wiki/Revealed_preference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-127": {
+   "answer": "expected utility",
+   "title": "Expected utility hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Expected_utility_hypothesis",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Expected utility"
+  },
+  "ec-128": {
+   "answer": "risk aversion",
+   "title": "Risk aversion",
+   "url": "https://en.wikipedia.org/wiki/Risk_aversion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-129": {
+   "answer": "insurance",
+   "title": "Insurance",
+   "url": "https://en.wikipedia.org/wiki/Insurance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-130": {
+   "answer": "intertemporal choice",
+   "title": "Intertemporal choice",
+   "url": "https://en.wikipedia.org/wiki/Intertemporal_choice",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-131": {
+   "answer": "saving",
+   "title": "Saving",
+   "url": "https://en.wikipedia.org/wiki/Saving",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-132": {
+   "answer": "time preference",
+   "title": "Time preference",
+   "url": "https://en.wikipedia.org/wiki/Time_preference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-133": {
+   "answer": "hyperbolic discounting",
+   "title": "Hyperbolic discounting",
+   "url": "https://en.wikipedia.org/wiki/Hyperbolic_discounting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-134": {
+   "answer": "labour supply",
+   "title": "Labour supply",
+   "url": "https://en.wikipedia.org/wiki/Labour_supply",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-135": {
+   "answer": "household production",
+   "title": "Household production function",
+   "url": "https://en.wikipedia.org/wiki/Household_production_function",
+   "status": "ok",
+   "via": "glossary",
+   "manual": true
+  },
+  "ec-136": {
+   "answer": "life-cycle hypothesis",
+   "title": "Life-cycle hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Life-cycle_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-137": {
+   "answer": "permanent income hypothesis",
+   "title": "Permanent income hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Permanent_income_hypothesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-138": {
+   "answer": "habit formation",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-139": {
+   "answer": "utility function",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Utility function",
+   "target": "Utility#Functions"
+  },
+  "ec-140": {
+   "answer": "bounded rationality",
+   "title": "Bounded rationality",
+   "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-141": {
+   "answer": "firm",
+   "title": "Business",
+   "url": "https://en.wikipedia.org/wiki/Business",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Firm (economics)"
+  },
+  "ec-142": {
+   "answer": "theory of the firm",
+   "title": "Theory of the firm",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_the_firm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-143": {
+   "answer": "transaction costs",
+   "title": "Transaction cost",
+   "url": "https://en.wikipedia.org/wiki/Transaction_cost",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Transaction costs"
+  },
+  "ec-144": {
+   "answer": "vertical integration",
+   "title": "Vertical integration",
+   "url": "https://en.wikipedia.org/wiki/Vertical_integration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-145": {
+   "answer": "production function",
+   "title": "Production function",
+   "url": "https://en.wikipedia.org/wiki/Production_function",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-146": {
+   "answer": "factors of production",
+   "title": "Factors of production",
+   "url": "https://en.wikipedia.org/wiki/Factors_of_production",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-147": {
+   "answer": "diminishing returns",
+   "title": "Diminishing returns",
+   "url": "https://en.wikipedia.org/wiki/Diminishing_returns",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-148": {
+   "answer": "returns to scale",
+   "title": "Returns to scale",
+   "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-149": {
+   "answer": "fixed costs",
+   "title": "Fixed cost",
+   "url": "https://en.wikipedia.org/wiki/Fixed_cost",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Fixed costs"
+  },
+  "ec-150": {
+   "answer": "marginal cost",
+   "title": "Marginal cost",
+   "url": "https://en.wikipedia.org/wiki/Marginal_cost",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-151": {
+   "answer": "average cost curve",
+   "title": "Average cost",
+   "url": "https://en.wikipedia.org/wiki/Average_cost",
+   "status": "ok",
+   "via": "glossary",
+   "manual": true
+  },
+  "ec-152": {
+   "answer": "economies of scale",
+   "title": "Economies of scale",
+   "url": "https://en.wikipedia.org/wiki/Economies_of_scale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-153": {
+   "answer": "diseconomies of scale",
+   "title": "Diseconomies of scale",
+   "url": "https://en.wikipedia.org/wiki/Diseconomies_of_scale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-154": {
+   "answer": "economies of scope",
+   "title": "Economies of scope",
+   "url": "https://en.wikipedia.org/wiki/Economies_of_scope",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-155": {
+   "answer": "short run",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Short run",
+   "target": "Long run and short run#Short run"
+  },
+  "ec-156": {
+   "answer": "profit maximisation",
+   "title": "Profit maximization",
+   "url": "https://en.wikipedia.org/wiki/Profit_maximization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Profit maximisation"
+  },
+  "ec-157": {
+   "answer": "economic profit",
+   "title": "Profit (economics)",
+   "url": "https://en.wikipedia.org/wiki/Profit_(economics)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Economic profit"
+  },
+  "ec-158": {
+   "answer": "normal profit",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Normal profit",
+   "target": "Profit (economics)#Normal profit"
+  },
+  "ec-159": {
+   "answer": "shutdown point",
+   "title": "Shutdown (economics)",
+   "url": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Shutdown point"
+  },
+  "ec-160": {
+   "answer": "free entry and exit",
+   "title": "Free entry",
+   "url": "https://en.wikipedia.org/wiki/Free_entry",
+   "status": "ok",
+   "via": "glossary",
+   "manual": true
+  },
+  "ec-161": {
+   "answer": "principal–agent problem",
+   "title": "Principal–agent problem",
+   "url": "https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-162": {
+   "answer": "corporate governance",
+   "title": "Corporate governance",
+   "url": "https://en.wikipedia.org/wiki/Corporate_governance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-163": {
+   "answer": "satisficing",
+   "title": "Satisficing",
+   "url": "https://en.wikipedia.org/wiki/Satisficing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-164": {
+   "answer": "multi-establishment firm",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economics",
+    "Multinational corporation",
+    "Verition Fund Management",
+    "Mossack Fonseca",
+    "Magnetar Capital"
+   ]
+  },
+  "ec-165": {
+   "answer": "firm size distribution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Economies of scale",
+    "Esteban Rossi-Hansberg",
+    "Theory of the firm",
+    "Economics",
+    "The Nature of the Firm"
+   ]
+  },
+  "ec-166": {
+   "answer": "market structure",
+   "title": "Market structure",
+   "url": "https://en.wikipedia.org/wiki/Market_structure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-167": {
+   "answer": "perfect competition",
+   "title": "Perfect competition",
+   "url": "https://en.wikipedia.org/wiki/Perfect_competition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-168": {
+   "answer": "price taker",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-169": {
+   "answer": "productive efficiency",
+   "title": "Productive efficiency",
+   "url": "https://en.wikipedia.org/wiki/Productive_efficiency",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-170": {
+   "answer": "monopoly",
+   "title": "Monopoly",
+   "url": "https://en.wikipedia.org/wiki/Monopoly",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Monopoly (economics)"
+  },
+  "ec-171": {
+   "answer": "monopoly pricing",
+   "title": "Monopoly price",
+   "url": "https://en.wikipedia.org/wiki/Monopoly_price",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Monopoly pricing"
+  },
+  "ec-172": {
+   "answer": "deadweight loss",
+   "title": "Deadweight loss",
+   "url": "https://en.wikipedia.org/wiki/Deadweight_loss",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-173": {
+   "answer": "natural monopoly",
+   "title": "Natural monopoly",
+   "url": "https://en.wikipedia.org/wiki/Natural_monopoly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-174": {
+   "answer": "price discrimination",
+   "title": "Price discrimination",
+   "url": "https://en.wikipedia.org/wiki/Price_discrimination",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-175": {
+   "answer": "monopolistic competition",
+   "title": "Monopolistic competition",
+   "url": "https://en.wikipedia.org/wiki/Monopolistic_competition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-176": {
+   "answer": "product differentiation",
+   "title": "Product differentiation",
+   "url": "https://en.wikipedia.org/wiki/Product_differentiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-177": {
+   "answer": "advertising",
+   "title": "Advertising",
+   "url": "https://en.wikipedia.org/wiki/Advertising",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-178": {
+   "answer": "oligopoly",
+   "title": "Oligopoly",
+   "url": "https://en.wikipedia.org/wiki/Oligopoly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-179": {
+   "answer": "strategic interdependence",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Complex interdependence",
+    "Outline of economics",
+    "Profit (economics)",
+    "Neoliberalism",
+    "Strategic depth"
+   ]
+  },
+  "ec-180": {
+   "answer": "cartel",
+   "title": "Cartel",
+   "url": "https://en.wikipedia.org/wiki/Cartel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-181": {
+   "answer": "cartel instability",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "OPEC",
+    "Limitation of the Vend",
+    "Neoliberalism",
+    "Economic bubble",
+    "Robert Pindyck"
+   ]
+  },
+  "ec-182": {
+   "answer": "collusion",
+   "title": "Collusion",
+   "url": "https://en.wikipedia.org/wiki/Collusion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-183": {
+   "answer": "barriers to entry",
+   "title": "Barriers to entry",
+   "url": "https://en.wikipedia.org/wiki/Barriers_to_entry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-184": {
+   "answer": "contestable market",
+   "title": "Contestable market",
+   "url": "https://en.wikipedia.org/wiki/Contestable_market",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ec-185": {
+   "answer": "market power",
+   "title": "Market power",
+   "url": "https://en.wikipedia.org/wiki/Market_power",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-186": {
+   "answer": "market concentration",
+   "title": "Market concentration",
+   "url": "https://en.wikipedia.org/wiki/Market_concentration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-187": {
+   "answer": "two-sided market",
+   "title": "Two-sided market",
+   "url": "https://en.wikipedia.org/wiki/Two-sided_market",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-188": {
+   "answer": "network effect",
+   "title": "Network effect",
+   "url": "https://en.wikipedia.org/wiki/Network_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-189": {
+   "answer": "winner-take-all market",
+   "title": "Winner-take-all market",
+   "url": "https://en.wikipedia.org/wiki/Winner-take-all_market",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-190": {
+   "answer": "dynamic competition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "The Economics of Imperfect Competition",
+    "Competition (economics)",
+    "Economic equilibrium",
+    "Competition",
+    "Competition law theory"
+   ]
+  },
+  "ec-191": {
+   "answer": "market failure",
+   "title": "Market failure",
+   "url": "https://en.wikipedia.org/wiki/Market_failure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-192": {
+   "answer": "externality",
+   "title": "Externality",
+   "url": "https://en.wikipedia.org/wiki/Externality",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-193": {
+   "answer": "negative externality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Negative externality",
+   "target": "Externality#Negative"
+  },
+  "ec-194": {
+   "answer": "positive externality",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Positive externality",
+   "target": "Externality#Positive"
+  },
+  "ec-195": {
+   "answer": "social cost",
+   "title": "Social cost",
+   "url": "https://en.wikipedia.org/wiki/Social_cost",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-196": {
+   "answer": "Pigouvian tax",
+   "title": "Pigouvian tax",
+   "url": "https://en.wikipedia.org/wiki/Pigouvian_tax",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-197": {
+   "answer": "tradable permits",
+   "title": "Emissions trading",
+   "url": "https://en.wikipedia.org/wiki/Emissions_trading",
+   "status": "ok",
+   "via": "glossary",
+   "manual": true
+  },
+  "ec-198": {
+   "answer": "Coase theorem",
+   "title": "Coase theorem",
+   "url": "https://en.wikipedia.org/wiki/Coase_theorem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ec-199": {
+   "answer": "Coasean bargaining",
+   "title": null,
+   "url": null,
+   "status": "none",
+   "via": "manual",
+   "manual": true
+  },
+  "ec-200": {
+   "answer": "public goods",
+   "title": "Public good",
+   "url": "https://en.wikipedia.org/wiki/Public_good",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Public goods"
   },
   "pal-001": {
    "answer": "palaeontology",
