@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2443 · ongoing.** 18,416 terms, 462 complete, 589 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2444 · ongoing.** 18,513 terms, 462 complete, 589 in research, 194 blocked, 17,268 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Economics cards `ec-101`–`ec-200` each have one unambiguous glossary match. They add 97 terms to the screening queue, revise the definitions and sources for *Principal–agent problem* and *Monopoly*, and reuse *Bounded rationality* from Psychology. The broader *Elasticity* entry no longer claims the alias *elastic demand*, which now opens the entry for `ec-102`.
+
+Six headings date a paper, a model or the introduction of a term. The other 94 cover concepts, market arrangements and patterns of behaviour without a single defining date. None calls for an Atlas location. Nineteen terms lack a dedicated reference link.
+
+Card `ec-103` shares a demand and revenue diagram with its entry. Illustrations remain open for 101–102 and 104–200. Repeat searches returned unrelated results or hit Commons rate limits, and the textbook diagrams reviewed fell below the resolution threshold.
 
 Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
 

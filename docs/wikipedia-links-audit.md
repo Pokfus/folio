@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11595 | the title is the article |
-| `redirect-variant` | 613 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11665 | the title is the article |
+| `redirect-variant` | 620 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1115 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1121 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 285 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 293 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 1698 | nothing matched; no link |
+| `none` | 1707 | nothing matched; no link |
 
-**13464 of 15582 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13547 of 15682 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1115)
+## Redirected to a differently named article — check each (1121)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -228,6 +228,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-085` **strong sustainability** → [Weak and strong sustainability](https://en.wikipedia.org/wiki/Weak_and_strong_sustainability) (from `Strong sustainability`)
 - `ec-096` **supply curve** → [Supply (economics)](https://en.wikipedia.org/wiki/Supply_(economics)) (from `Supply curve`)
 - `ec-098` **market equilibrium** → [Economic equilibrium](https://en.wikipedia.org/wiki/Economic_equilibrium) (from `Market equilibrium`)
+- `ec-106` **cross-price elasticity of demand** → [Cross elasticity of demand](https://en.wikipedia.org/wiki/Cross_elasticity_of_demand) (from `Cross-price elasticity of demand`)
+- `ec-115` **economic incidence** → [Tax incidence](https://en.wikipedia.org/wiki/Tax_incidence) (from `Economic incidence`)
+- `ec-141` **firm** → [Business](https://en.wikipedia.org/wiki/Business) (from `Firm (economics)`)
+- `ec-157` **economic profit** → [Profit (economics)](https://en.wikipedia.org/wiki/Profit_(economics)) (from `Economic profit`)
+- `ec-159` **shutdown point** → [Shutdown (economics)](https://en.wikipedia.org/wiki/Shutdown_(economics)) (from `Shutdown point`)
+- `ec-171` **monopoly pricing** → [Monopoly price](https://en.wikipedia.org/wiki/Monopoly_price) (from `Monopoly pricing`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
 - `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
@@ -1444,7 +1450,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (285)
+## Section redirects — no dedicated page (293)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1542,6 +1548,14 @@ Wikipedia treats these as part of another article. No link.
 - `ec-077` **interpersonal comparisons of utility** — `Interpersonal comparisons of utility` only redirects into `Utility#Interpersonal comparisons of utility`
 - `ec-088` **unpaid care work** — `Unpaid care work` only redirects into `Unpaid work#Unpaid care work`
 - `ec-094` **change in demand** — `Change in demand` only redirects into `Demand curve#Change in demand`
+- `ec-109` **consumer surplus** — `Consumer surplus` only redirects into `Economic surplus#Consumer surplus`
+- `ec-110` **producer surplus** — `Producer surplus` only redirects into `Economic surplus#Producer surplus`
+- `ec-119` **diminishing marginal utility** — `Diminishing marginal utility` only redirects into `Marginal utility#Law of diminishing marginal utility`
+- `ec-139` **utility function** — `Utility function` only redirects into `Utility#Functions`
+- `ec-155` **short run** — `Short run` only redirects into `Long run and short run#Short run`
+- `ec-158` **normal profit** — `Normal profit` only redirects into `Profit (economics)#Normal profit`
+- `ec-193` **negative externality** — `Negative externality` only redirects into `Externality#Negative`
+- `ec-194` **positive externality** — `Positive externality` only redirects into `Externality#Positive`
 - `eg-018` **Faiyum A culture** — `Faiyum A culture` only redirects into `Prehistoric Egypt#Faiyum A culture`
 - `eg-096` **Heb-sed court** — `Heb-sed court` only redirects into `Pyramid of Djoser#Heb-sed court`
 - `eg-100` **Meidum Pyramid** — `Meidum Pyramid` only redirects into `Meidum#Pyramid`
@@ -1734,7 +1748,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1698)
+## No article found (1707)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2083,6 +2097,15 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ec-086` **quality adjustment** — search suggests `Quality-adjusted life year`, `Structural adjustment`, `Hedonic regression`, `Happiness economics`, `Health economics`
 - `ec-087` **production boundary** — search suggests `Economics`, `Production-possibility frontier`, `Production function`, `Thermoeconomics`, `Unpaid work`
 - `ec-097` **change in supply** — search suggests `Elasticity (economics)`, `Supply (economics)`, `Supply-side economics`, `Price elasticity of supply`, `Supply`
+- `ec-102` **elastic demand** — search suggests `Elasticity (economics)`, `Price elasticity of demand`, `Demand`, `Demand curve`, `Law of demand`
+- `ec-138` **habit formation**
+- `ec-164` **multi-establishment firm** — search suggests `Economics`, `Multinational corporation`, `Verition Fund Management`, `Mossack Fonseca`, `Magnetar Capital`
+- `ec-165` **firm size distribution** — search suggests `Economies of scale`, `Esteban Rossi-Hansberg`, `Theory of the firm`, `Economics`, `The Nature of the Firm`
+- `ec-168` **price taker**
+- `ec-179` **strategic interdependence** — search suggests `Complex interdependence`, `Outline of economics`, `Profit (economics)`, `Neoliberalism`, `Strategic depth`
+- `ec-181` **cartel instability** — search suggests `OPEC`, `Limitation of the Vend`, `Neoliberalism`, `Economic bubble`, `Robert Pindyck`
+- `ec-190` **dynamic competition** — search suggests `The Economics of Imperfect Competition`, `Competition (economics)`, `Economic equilibrium`, `Competition`, `Competition law theory`
+- `ec-199` **Coasean bargaining**
 - `eg-016` **African cattle pastoralism** — search suggests `Pastoral period`, `Sanga cattle`, `Ancient Egyptian race controversy`, `Zebu`, `Nomadic pastoralism`
 - `eg-026` **Predynastic period** — search suggests `Prehistoric Egypt`, `Predynastic Egyptian mummies`, `Naqada III`, `Gebelein predynastic mummies`, `Ancient Egypt`
 - `eg-032` **contracted burial** — search suggests `Ancient Egyptian funerary practices`, `Burial`, `Discovery of the tomb of Tutankhamun`, `Egypt`, `Predynastic Egyptian mummies`
