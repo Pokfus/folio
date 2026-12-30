@@ -1,0 +1,449 @@
+table,variant,name,metric,original,installed,changed,delta
+views,off,globe,level,0,0,False,0.0
+views,off,globe,tiles,0,0,False,0.0
+views,off,globe,triangles,85358,85358,False,0.0
+views,off,globe,segments,19917,19917,False,0.0
+views,off,globe,rivers,2670,2670,False,0.0
+views,off,globe,lake_segments,2968,2968,False,0.0
+views,off,globe,lake_tri,2703,2703,False,0.0
+views,off,globe,relief,off,off,False,
+views,off,globe,draws,98,98,False,0.0
+views,off,globe,mean,21.6,23.6,True,2.0
+views,off,globe,p95,50.0,50.0,False,0.0
+views,off,globe,max,66.7,83.3,True,16.6
+views,off,globe,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,off,Europe,level,2,2,False,0.0
+views,off,Europe,tiles,0,0,False,0.0
+views,off,Europe,triangles,266506,266506,False,0.0
+views,off,Europe,segments,101049,101049,False,0.0
+views,off,Europe,rivers,22172,22172,False,0.0
+views,off,Europe,lake_segments,58067,58067,False,0.0
+views,off,Europe,lake_tri,58956,58956,False,0.0
+views,off,Europe,relief,off,off,False,
+views,off,Europe,draws,337,337,False,0.0
+views,off,Europe,mean,18.4,25.3,True,6.9
+views,off,Europe,p95,16.8,100.1,True,83.3
+views,off,Europe,max,183.4,216.7,True,33.3
+views,off,Europe,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,off,Aegean,level,3,3,False,0.0
+views,off,Aegean,tiles,1,1,False,0.0
+views,off,Aegean,triangles,51482,51482,False,0.0
+views,off,Aegean,segments,22750,22750,False,0.0
+views,off,Aegean,rivers,4390,4390,False,0.0
+views,off,Aegean,lake_segments,1851,1851,False,0.0
+views,off,Aegean,lake_tri,1758,1758,False,0.0
+views,off,Aegean,relief,off,off,False,
+views,off,Aegean,draws,131,131,False,0.0
+views,off,Aegean,mean,19.2,20.2,True,1.0
+views,off,Aegean,p95,33.4,33.4,False,0.0
+views,off,Aegean,max,100.0,66.6,True,-33.4
+views,off,Aegean,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,off,Aegean at the cap,level,4,4,False,0.0
+views,off,Aegean at the cap,tiles,1,1,False,0.0
+views,off,Aegean at the cap,triangles,40760,40760,False,0.0
+views,off,Aegean at the cap,segments,18297,18297,False,0.0
+views,off,Aegean at the cap,rivers,3268,3268,False,0.0
+views,off,Aegean at the cap,lake_segments,296,296,False,0.0
+views,off,Aegean at the cap,lake_tri,273,273,False,0.0
+views,off,Aegean at the cap,relief,off,off,False,
+views,off,Aegean at the cap,draws,108,108,False,0.0
+views,off,Aegean at the cap,mean,17.7,18.2,True,0.5
+views,off,Aegean at the cap,p95,16.8,16.8,False,0.0
+views,off,Aegean at the cap,max,66.7,66.7,False,0.0
+views,off,Aegean at the cap,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,off,"Mediterranean, 1 CE",level,1,1,False,0.0
+views,off,"Mediterranean, 1 CE",tiles,0,0,False,0.0
+views,off,"Mediterranean, 1 CE",triangles,47714,47714,False,0.0
+views,off,"Mediterranean, 1 CE",segments,24046,24046,False,0.0
+views,off,"Mediterranean, 1 CE",rivers,4957,4957,False,0.0
+views,off,"Mediterranean, 1 CE",lake_segments,10292,10292,False,0.0
+views,off,"Mediterranean, 1 CE",lake_tri,9943,9943,False,0.0
+views,off,"Mediterranean, 1 CE",relief,off,off,False,
+views,off,"Mediterranean, 1 CE",draws,236,236,False,0.0
+views,off,"Mediterranean, 1 CE",mean,22.7,23.4,True,0.7
+views,off,"Mediterranean, 1 CE",p95,33.4,50.0,True,16.6
+views,off,"Mediterranean, 1 CE",max,133.3,116.7,True,-16.6
+views,off,"Mediterranean, 1 CE",history_tri_seg_faces,10811/1249/36,10811/1249/36,False,
+views,off,"Europe, 1500",level,2,2,False,0.0
+views,off,"Europe, 1500",tiles,0,0,False,0.0
+views,off,"Europe, 1500",triangles,133253,133253,False,0.0
+views,off,"Europe, 1500",segments,96933,96933,False,0.0
+views,off,"Europe, 1500",rivers,22172,22172,False,0.0
+views,off,"Europe, 1500",lake_segments,59662,59662,False,0.0
+views,off,"Europe, 1500",lake_tri,60298,60298,False,0.0
+views,off,"Europe, 1500",relief,off,off,False,
+views,off,"Europe, 1500",draws,280,280,False,0.0
+views,off,"Europe, 1500",mean,23.0,23.6,True,0.6
+views,off,"Europe, 1500",p95,33.3,83.2,True,49.9
+views,off,"Europe, 1500",max,166.7,150.1,True,-16.6
+views,off,"Europe, 1500",history_tri_seg_faces,30405/1162/30,30405/1162/30,False,
+views,off,"Europe, 1900",level,2,2,False,0.0
+views,off,"Europe, 1900",tiles,0,0,False,0.0
+views,off,"Europe, 1900",triangles,133253,133253,False,0.0
+views,off,"Europe, 1900",segments,96933,96933,False,0.0
+views,off,"Europe, 1900",rivers,22172,22172,False,0.0
+views,off,"Europe, 1900",lake_segments,59662,59662,False,0.0
+views,off,"Europe, 1900",lake_tri,60298,60298,False,0.0
+views,off,"Europe, 1900",relief,off,off,False,
+views,off,"Europe, 1900",draws,316,316,False,0.0
+views,off,"Europe, 1900",mean,26.7,28.3,True,1.6
+views,off,"Europe, 1900",p95,50.0,50.0,False,0.0
+views,off,"Europe, 1900",max,183.4,216.6,True,33.2
+views,off,"Europe, 1900",history_tri_seg_faces,451181/7892/82,451181/7892/82,False,
+views,off,"Steppe, 450 CE",level,1,1,False,0.0
+views,off,"Steppe, 450 CE",tiles,0,0,False,0.0
+views,off,"Steppe, 450 CE",triangles,62570,62570,False,0.0
+views,off,"Steppe, 450 CE",segments,27286,27286,False,0.0
+views,off,"Steppe, 450 CE",rivers,7438,7438,False,0.0
+views,off,"Steppe, 450 CE",lake_segments,13219,13219,False,0.0
+views,off,"Steppe, 450 CE",lake_tri,12689,12689,False,0.0
+views,off,"Steppe, 450 CE",relief,off,off,False,
+views,off,"Steppe, 450 CE",draws,312,312,False,0.0
+views,off,"Steppe, 450 CE",mean,23.0,22.3,True,-0.7
+views,off,"Steppe, 450 CE",p95,33.4,33.4,False,0.0
+views,off,"Steppe, 450 CE",max,99.9,83.3,True,-16.6
+views,off,"Steppe, 450 CE",history_tri_seg_faces,14454/1753/39,14454/1753/39,False,
+views,off,"Black Sea, 450 BCE",level,2,2,False,0.0
+views,off,"Black Sea, 450 BCE",tiles,0,0,False,0.0
+views,off,"Black Sea, 450 BCE",triangles,166496,166496,False,0.0
+views,off,"Black Sea, 450 BCE",segments,86832,86832,False,0.0
+views,off,"Black Sea, 450 BCE",rivers,35876,35876,False,0.0
+views,off,"Black Sea, 450 BCE",lake_segments,77851,77851,False,0.0
+views,off,"Black Sea, 450 BCE",lake_tri,83498,83498,False,0.0
+views,off,"Black Sea, 450 BCE",relief,off,off,False,
+views,off,"Black Sea, 450 BCE",draws,261,261,False,0.0
+views,off,"Black Sea, 450 BCE",mean,23.2,23.9,True,0.7
+views,off,"Black Sea, 450 BCE",p95,33.4,66.6,True,33.2
+views,off,"Black Sea, 450 BCE",max,216.6,200.0,True,-16.6
+views,off,"Black Sea, 450 BCE",history_tri_seg_faces,27551/650/19,27551/650/19,False,
+views,off,"Steppe, 660 CE",level,1,1,False,0.0
+views,off,"Steppe, 660 CE",tiles,0,0,False,0.0
+views,off,"Steppe, 660 CE",triangles,63270,63270,False,0.0
+views,off,"Steppe, 660 CE",segments,27727,27727,False,0.0
+views,off,"Steppe, 660 CE",rivers,7410,7410,False,0.0
+views,off,"Steppe, 660 CE",lake_segments,13383,13383,False,0.0
+views,off,"Steppe, 660 CE",lake_tri,12840,12840,False,0.0
+views,off,"Steppe, 660 CE",relief,off,off,False,
+views,off,"Steppe, 660 CE",draws,365,365,False,0.0
+views,off,"Steppe, 660 CE",mean,19.1,18.7,True,-0.4
+views,off,"Steppe, 660 CE",p95,33.3,33.3,False,0.0
+views,off,"Steppe, 660 CE",max,133.3,116.6,True,-16.7
+views,off,"Steppe, 660 CE",history_tri_seg_faces,23237/2742/54,23237/2742/54,False,
+views,off,"Western Europe, June 1944 (no front line)",level,2,2,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",tiles,0,0,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",triangles,133253,133253,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",segments,96933,96933,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",rivers,22172,22172,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",lake_segments,58997,58997,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",lake_tri,59871,59871,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",relief,off,off,False,
+views,off,"Western Europe, June 1944 (no front line)",draws,235,235,False,0.0
+views,off,"Western Europe, June 1944 (no front line)",mean,19.4,20.4,True,1.0
+views,off,"Western Europe, June 1944 (no front line)",p95,16.8,66.6,True,49.8
+views,off,"Western Europe, June 1944 (no front line)",max,133.4,133.3,True,-0.1
+views,off,"Western Europe, June 1944 (no front line)",history_tri_seg_faces,91401/1530/10,91401/1530/10,False,
+views,off,"Mediterranean, 216 BCE (no war tint)",level,1,1,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",tiles,0,0,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",triangles,47714,47714,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",segments,24046,24046,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",rivers,4957,4957,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",lake_segments,10292,10292,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",lake_tri,9943,9943,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",relief,off,off,False,
+views,off,"Mediterranean, 216 BCE (no war tint)",draws,241,241,False,0.0
+views,off,"Mediterranean, 216 BCE (no war tint)",mean,18.3,22.1,True,3.8
+views,off,"Mediterranean, 216 BCE (no war tint)",p95,33.3,33.4,True,0.1
+views,off,"Mediterranean, 216 BCE (no war tint)",max,100.0,83.4,True,-16.6
+views,off,"Mediterranean, 216 BCE (no war tint)",history_tri_seg_faces,7055/1263/27,7055/1263/27,False,
+views,on,globe                   24,level,0,0,False,0.0
+views,on,globe                   24,tiles,85358,85358,False,0.0
+views,on,globe                   24,triangles,19917,19917,False,0.0
+views,on,globe                   24,segments,2670,2670,False,0.0
+views,on,globe                   24,rivers,2968,2968,False,0.0
+views,on,globe                   24,lake_segments,2703,2703,False,0.0
+views,on,globe                   24,lake_tri,0p,0p,False,
+views,on,globe                   24,relief,f1.0,f1.0,False,
+views,on,globe                   24,draws,98,98,False,0.0
+views,on,globe                   24,mean,21.1,22.6,True,1.5
+views,on,globe                   24,p95,50.0,50.0,False,0.0
+views,on,globe                   24,max,100.0,99.9,True,-0.1
+views,on,globe                   24,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,on,Europe                   3,level,0,0,False,0.0
+views,on,Europe                   3,tiles,266506,266506,False,0.0
+views,on,Europe                   3,triangles,101049,101049,False,0.0
+views,on,Europe                   3,segments,22172,22172,False,0.0
+views,on,Europe                   3,rivers,58067,58067,False,0.0
+views,on,Europe                   3,lake_segments,58956,58956,False,0.0
+views,on,Europe                   3,lake_tri,2p,2p,False,
+views,on,Europe                   3,relief,f1.0,f1.0,False,
+views,on,Europe                   3,draws,340,340,False,0.0
+views,on,Europe                   3,mean,18.3,21.9,True,3.6
+views,on,Europe                   3,p95,16.7,16.8,True,0.1
+views,on,Europe                   3,max,166.6,250.0,True,83.4
+views,on,Europe                   3,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,on,Aegean                 0.5,level,1,1,False,0.0
+views,on,Aegean                 0.5,tiles,51482,51482,False,0.0
+views,on,Aegean                 0.5,triangles,22750,22750,False,0.0
+views,on,Aegean                 0.5,segments,4390,4390,False,0.0
+views,on,Aegean                 0.5,rivers,1851,1851,False,0.0
+views,on,Aegean                 0.5,lake_segments,1758,1758,False,0.0
+views,on,Aegean                 0.5,lake_tri,1p,1p,False,
+views,on,Aegean                 0.5,relief,f1.0,f1.0,False,
+views,on,Aegean                 0.5,draws,136,136,False,0.0
+views,on,Aegean                 0.5,mean,19.1,19.6,True,0.5
+views,on,Aegean                 0.5,p95,16.8,33.4,True,16.6
+views,on,Aegean                 0.5,max,116.6,133.3,True,16.7
+views,on,Aegean                 0.5,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,on,Aegean at the cap     0.15,level,1,1,False,0.0
+views,on,Aegean at the cap     0.15,tiles,40760,40760,False,0.0
+views,on,Aegean at the cap     0.15,triangles,18297,18297,False,0.0
+views,on,Aegean at the cap     0.15,segments,3268,3268,False,0.0
+views,on,Aegean at the cap     0.15,rivers,296,296,False,0.0
+views,on,Aegean at the cap     0.15,lake_segments,273,273,False,0.0
+views,on,Aegean at the cap     0.15,lake_tri,1p,1p,False,
+views,on,Aegean at the cap     0.15,relief,f1.0,f1.0,False,
+views,on,Aegean at the cap     0.15,draws,111,111,False,0.0
+views,on,Aegean at the cap     0.15,mean,21.0,18.6,True,-2.4
+views,on,Aegean at the cap     0.15,p95,33.4,33.3,True,-0.1
+views,on,Aegean at the cap     0.15,max,83.3,83.3,False,0.0
+views,on,Aegean at the cap     0.15,history_tri_seg_faces,0/0/0,0/0/0,False,
+views,on,"Mediterranean, 1 CE      6",level,0,0,False,0.0
+views,on,"Mediterranean, 1 CE      6",tiles,47714,47714,False,0.0
+views,on,"Mediterranean, 1 CE      6",triangles,24046,24046,False,0.0
+views,on,"Mediterranean, 1 CE      6",segments,4957,4957,False,0.0
+views,on,"Mediterranean, 1 CE      6",rivers,10292,10292,False,0.0
+views,on,"Mediterranean, 1 CE      6",lake_segments,9943,9943,False,0.0
+views,on,"Mediterranean, 1 CE      6",lake_tri,2p,2p,False,
+views,on,"Mediterranean, 1 CE      6",relief,f1.0,f1.0,False,
+views,on,"Mediterranean, 1 CE      6",draws,239,239,False,0.0
+views,on,"Mediterranean, 1 CE      6",mean,22.9,19.8,True,-3.1
+views,on,"Mediterranean, 1 CE      6",p95,33.4,33.4,False,0.0
+views,on,"Mediterranean, 1 CE      6",max,116.7,116.6,True,-0.1
+views,on,"Mediterranean, 1 CE      6",history_tri_seg_faces,10811/1249/36,10811/1249/36,False,
+views,on,"Europe, 1500             3",level,0,0,False,0.0
+views,on,"Europe, 1500             3",tiles,133253,133253,False,0.0
+views,on,"Europe, 1500             3",triangles,96933,96933,False,0.0
+views,on,"Europe, 1500             3",segments,22172,22172,False,0.0
+views,on,"Europe, 1500             3",rivers,59662,59662,False,0.0
+views,on,"Europe, 1500             3",lake_segments,60298,60298,False,0.0
+views,on,"Europe, 1500             3",lake_tri,2p,2p,False,
+views,on,"Europe, 1500             3",relief,f1.0,f1.0,False,
+views,on,"Europe, 1500             3",draws,283,283,False,0.0
+views,on,"Europe, 1500             3",mean,24.0,21.0,True,-3.0
+views,on,"Europe, 1500             3",p95,83.4,33.3,True,-50.1
+views,on,"Europe, 1500             3",max,183.4,200.0,True,16.6
+views,on,"Europe, 1500             3",history_tri_seg_faces,30405/1162/30,30405/1162/30,False,
+views,on,"Europe, 1900             3",level,0,0,False,0.0
+views,on,"Europe, 1900             3",tiles,133253,133253,False,0.0
+views,on,"Europe, 1900             3",triangles,96933,96933,False,0.0
+views,on,"Europe, 1900             3",segments,22172,22172,False,0.0
+views,on,"Europe, 1900             3",rivers,59662,59662,False,0.0
+views,on,"Europe, 1900             3",lake_segments,60298,60298,False,0.0
+views,on,"Europe, 1900             3",lake_tri,2p,2p,False,
+views,on,"Europe, 1900             3",relief,f1.0,f1.0,False,
+views,on,"Europe, 1900             3",draws,319,319,False,0.0
+views,on,"Europe, 1900             3",mean,28.4,27.9,True,-0.5
+views,on,"Europe, 1900             3",p95,66.7,66.7,False,0.0
+views,on,"Europe, 1900             3",max,216.7,216.6,True,-0.1
+views,on,"Europe, 1900             3",history_tri_seg_faces,451181/7892/82,451181/7892/82,False,
+views,on,"Steppe, 450 CE           6",level,0,0,False,0.0
+views,on,"Steppe, 450 CE           6",tiles,62570,62570,False,0.0
+views,on,"Steppe, 450 CE           6",triangles,27286,27286,False,0.0
+views,on,"Steppe, 450 CE           6",segments,7438,7438,False,0.0
+views,on,"Steppe, 450 CE           6",rivers,13219,13219,False,0.0
+views,on,"Steppe, 450 CE           6",lake_segments,12689,12689,False,0.0
+views,on,"Steppe, 450 CE           6",lake_tri,3p,3p,False,
+views,on,"Steppe, 450 CE           6",relief,f1.0,f1.0,False,
+views,on,"Steppe, 450 CE           6",draws,317,317,False,0.0
+views,on,"Steppe, 450 CE           6",mean,19.0,18.8,True,-0.2
+views,on,"Steppe, 450 CE           6",p95,33.3,16.8,True,-16.5
+views,on,"Steppe, 450 CE           6",max,133.3,133.4,True,0.1
+views,on,"Steppe, 450 CE           6",history_tri_seg_faces,14454/1753/39,14454/1753/39,False,
+views,on,"Black Sea, 450 BCE       4",level,0,0,False,0.0
+views,on,"Black Sea, 450 BCE       4",tiles,166496,166496,False,0.0
+views,on,"Black Sea, 450 BCE       4",triangles,86832,86832,False,0.0
+views,on,"Black Sea, 450 BCE       4",segments,35876,35876,False,0.0
+views,on,"Black Sea, 450 BCE       4",rivers,77851,77851,False,0.0
+views,on,"Black Sea, 450 BCE       4",lake_segments,83498,83498,False,0.0
+views,on,"Black Sea, 450 BCE       4",lake_tri,1p,1p,False,
+views,on,"Black Sea, 450 BCE       4",relief,f1.0,f1.0,False,
+views,on,"Black Sea, 450 BCE       4",draws,262,262,False,0.0
+views,on,"Black Sea, 450 BCE       4",mean,20.8,20.3,True,-0.5
+views,on,"Black Sea, 450 BCE       4",p95,33.3,33.2,True,-0.1
+views,on,"Black Sea, 450 BCE       4",max,200.1,183.4,True,-16.7
+views,on,"Black Sea, 450 BCE       4",history_tri_seg_faces,27551/650/19,27551/650/19,False,
+views,on,"Steppe, 660 CE           6",level,0,0,False,0.0
+views,on,"Steppe, 660 CE           6",tiles,63270,63270,False,0.0
+views,on,"Steppe, 660 CE           6",triangles,27727,27727,False,0.0
+views,on,"Steppe, 660 CE           6",segments,7410,7410,False,0.0
+views,on,"Steppe, 660 CE           6",rivers,13383,13383,False,0.0
+views,on,"Steppe, 660 CE           6",lake_segments,12840,12840,False,0.0
+views,on,"Steppe, 660 CE           6",lake_tri,3p,3p,False,
+views,on,"Steppe, 660 CE           6",relief,f1.0,f1.0,False,
+views,on,"Steppe, 660 CE           6",draws,370,370,False,0.0
+views,on,"Steppe, 660 CE           6",mean,19.1,19.3,True,0.2
+views,on,"Steppe, 660 CE           6",p95,33.3,33.3,False,0.0
+views,on,"Steppe, 660 CE           6",max,150.0,166.7,True,16.7
+views,on,"Steppe, 660 CE           6",history_tri_seg_faces,23237/2742/54,23237/2742/54,False,
+views,on,"Western Europe, June 1944 (no front line)     3",level,0,0,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",tiles,133253,133253,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",triangles,96933,96933,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",segments,22172,22172,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",rivers,58997,58997,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",lake_segments,59871,59871,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",lake_tri,2p,2p,False,
+views,on,"Western Europe, June 1944 (no front line)     3",relief,f1.0,f1.0,False,
+views,on,"Western Europe, June 1944 (no front line)     3",draws,238,238,False,0.0
+views,on,"Western Europe, June 1944 (no front line)     3",mean,20.2,20.7,True,0.5
+views,on,"Western Europe, June 1944 (no front line)     3",p95,33.4,33.3,True,-0.1
+views,on,"Western Europe, June 1944 (no front line)     3",max,133.3,166.7,True,33.4
+views,on,"Western Europe, June 1944 (no front line)     3",history_tri_seg_faces,91401/1530/10,91401/1530/10,False,
+views,on,"Mediterranean, 216 BCE (no war tint)     6",level,0,0,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",tiles,47714,47714,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",triangles,24046,24046,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",segments,4957,4957,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",rivers,10292,10292,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",lake_segments,9943,9943,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",lake_tri,2p,2p,False,
+views,on,"Mediterranean, 216 BCE (no war tint)     6",relief,f1.0,f1.0,False,
+views,on,"Mediterranean, 216 BCE (no war tint)     6",draws,244,244,False,0.0
+views,on,"Mediterranean, 216 BCE (no war tint)     6",mean,19.0,18.3,True,-0.7
+views,on,"Mediterranean, 216 BCE (no war tint)     6",p95,33.3,33.2,True,-0.1
+views,on,"Mediterranean, 216 BCE (no war tint)     6",max,133.4,100.0,True,-33.4
+views,on,"Mediterranean, 216 BCE (no war tint)     6",history_tri_seg_faces,7055/1263/27,7055/1263/27,False,
+marks,,globe,drawn,670,670,False,0.0
+marks,,globe,laid,672,672,False,0.0
+marks,,globe,ms,1.20,0.90,True,-0.3
+marks,,globe,p95,1.10,1.30,True,0.2
+marks,,Europe,drawn,118,118,False,0.0
+marks,,Europe,laid,297,297,False,0.0
+marks,,Europe,ms,0.30,0.20,True,-0.1
+marks,,Europe,p95,1.10,1.30,True,0.2
+marks,,Aegean,drawn,25,25,False,0.0
+marks,,Aegean,laid,55,55,False,0.0
+marks,,Aegean,ms,0.10,0.10,False,0.0
+marks,,Aegean,p95,1.10,1.30,True,0.2
+marks,,Aegean at the cap,drawn,1,1,False,0.0
+marks,,Aegean at the cap,laid,1,1,False,0.0
+marks,,Aegean at the cap,ms,0.00,0.10,True,0.1
+marks,,Aegean at the cap,p95,1.10,1.30,True,0.2
+marks,,"Mediterranean, 1 CE",drawn,303,303,False,0.0
+marks,,"Mediterranean, 1 CE",laid,328,328,False,0.0
+marks,,"Mediterranean, 1 CE",ms,0.50,0.50,False,0.0
+marks,,"Mediterranean, 1 CE",p95,1.10,1.30,True,0.2
+marks,,"Europe, 1500",drawn,73,73,False,0.0
+marks,,"Europe, 1500",laid,219,219,False,0.0
+marks,,"Europe, 1500",ms,0.20,0.10,True,-0.1
+marks,,"Europe, 1500",p95,1.10,1.30,True,0.2
+marks,,"Europe, 1900",drawn,74,74,False,0.0
+marks,,"Europe, 1900",laid,219,219,False,0.0
+marks,,"Europe, 1900",ms,0.30,0.40,True,0.1
+marks,,"Europe, 1900",p95,1.10,1.30,True,0.2
+marks,,"Steppe, 450 CE",drawn,141,141,False,0.0
+marks,,"Steppe, 450 CE",laid,321,321,False,0.0
+marks,,"Steppe, 450 CE",ms,0.30,0.20,True,-0.1
+marks,,"Steppe, 450 CE",p95,1.10,1.30,True,0.2
+marks,,"Black Sea, 450 BCE",drawn,106,106,False,0.0
+marks,,"Black Sea, 450 BCE",laid,227,227,False,0.0
+marks,,"Black Sea, 450 BCE",ms,0.30,0.20,True,-0.1
+marks,,"Black Sea, 450 BCE",p95,1.10,1.30,True,0.2
+marks,,"Steppe, 660 CE",drawn,123,123,False,0.0
+marks,,"Steppe, 660 CE",laid,316,316,False,0.0
+marks,,"Steppe, 660 CE",ms,0.20,0.30,True,0.1
+marks,,"Steppe, 660 CE",p95,1.10,1.30,True,0.2
+marks,,"Western Europe, June 1944 (no front line)",drawn,79,79,False,0.0
+marks,,"Western Europe, June 1944 (no front line)",laid,224,224,False,0.0
+marks,,"Western Europe, June 1944 (no front line)",ms,0.30,0.30,False,0.0
+marks,,"Western Europe, June 1944 (no front line)",p95,1.10,1.30,True,0.2
+marks,,"Mediterranean, 216 BCE (no war tint)",drawn,283,283,False,0.0
+marks,,"Mediterranean, 216 BCE (no war tint)",laid,306,306,False,0.0
+marks,,"Mediterranean, 216 BCE (no war tint)",ms,0.30,0.30,False,0.0
+marks,,"Mediterranean, 216 BCE (no war tint)",p95,1.10,1.30,True,0.2
+gestures,v2 stage0,drag,n,1242,1250,True,8.0
+gestures,v2 stage0,drag,mean,27.2,29.0,True,1.8
+gestures,v2 stage0,drag,p50,16.7,16.7,False,0.0
+gestures,v2 stage0,drag,p90,66.6,66.6,False,0.0
+gestures,v2 stage0,drag,p95,66.7,66.7,False,0.0
+gestures,v2 stage0,drag,p99,83.3,83.4,True,0.1
+gestures,v2 stage0,drag,max,100.1,199.9,True,99.8
+gestures,v2 stage0,drag,over50,170,197,True,27.0
+gestures,v2,drag,n,1151,1210,True,59.0
+gestures,v2,drag,mean,19.7,19.0,True,-0.7
+gestures,v2,drag,p50,16.7,16.7,False,0.0
+gestures,v2,drag,p90,16.8,16.8,False,0.0
+gestures,v2,drag,p95,33.3,33.3,False,0.0
+gestures,v2,drag,p99,99.9,99.9,False,0.0
+gestures,v2,drag,max,133.3,150.0,True,16.7
+gestures,v2,drag,over50,30,18,True,-12.0
+gestures,v2+relief,drag,n,1167,1147,True,-20.0
+gestures,v2+relief,drag,mean,19.9,19.6,True,-0.3
+gestures,v2+relief,drag,p50,16.7,16.7,False,0.0
+gestures,v2+relief,drag,p90,16.8,16.8,False,0.0
+gestures,v2+relief,drag,p95,33.4,33.3,True,-0.1
+gestures,v2+relief,drag,p99,100.0,100.0,False,0.0
+gestures,v2+relief,drag,max,149.9,149.9,False,0.0
+gestures,v2+relief,drag,over50,30,27,True,-3.0
+gestures,v2,wheel,n,309,307,True,-2.0
+gestures,v2,wheel,mean,21.4,21.1,True,-0.3
+gestures,v2,wheel,p50,16.7,16.7,False,0.0
+gestures,v2,wheel,p90,16.8,16.7,True,-0.1
+gestures,v2,wheel,p95,33.4,16.8,True,-16.6
+gestures,v2,wheel,p99,166.6,166.6,False,0.0
+gestures,v2,wheel,max,166.7,166.8,True,0.1
+gestures,v2,wheel,over50,14,13,True,-1.0
+gestures,v2+relief,wheel,n,302,309,True,7.0
+gestures,v2+relief,wheel,mean,21.0,19.9,True,-1.1
+gestures,v2+relief,wheel,p50,16.7,16.7,False,0.0
+gestures,v2+relief,wheel,p90,16.7,16.8,True,0.1
+gestures,v2+relief,wheel,p95,33.4,33.2,True,-0.2
+gestures,v2+relief,wheel,p99,116.6,100.0,True,-16.6
+gestures,v2+relief,wheel,max,266.7,133.4,True,-133.3
+gestures,v2+relief,wheel,over50,10,11,True,1.0
+gestures,v2,pinch,n,535,532,True,-3.0
+gestures,v2,pinch,mean,21.8,22.2,True,0.4
+gestures,v2,pinch,p50,16.7,16.7,False,0.0
+gestures,v2,pinch,p90,33.4,33.4,False,0.0
+gestures,v2,pinch,p95,50.0,50.0,False,0.0
+gestures,v2,pinch,p99,83.4,83.4,False,0.0
+gestures,v2,pinch,max,183.4,133.3,True,-50.1
+gestures,v2,pinch,over50,26,19,True,-7.0
+gestures,v2+relief,pinch,n,530,536,True,6.0
+gestures,v2+relief,pinch,mean,22.2,21.9,True,-0.3
+gestures,v2+relief,pinch,p50,16.7,16.7,False,0.0
+gestures,v2+relief,pinch,p90,33.4,33.4,False,0.0
+gestures,v2+relief,pinch,p95,50.1,50.0,True,-0.1
+gestures,v2+relief,pinch,p99,83.4,83.3,True,-0.1
+gestures,v2+relief,pinch,max,150.0,116.7,True,-33.3
+gestures,v2+relief,pinch,over50,27,24,True,-3.0
+gestures,v2,scrub,n,527,480,True,-47.0
+gestures,v2,scrub,mean,18.3,17.7,True,-0.6
+gestures,v2,scrub,p50,16.7,16.7,False,0.0
+gestures,v2,scrub,p90,16.7,16.7,False,0.0
+gestures,v2,scrub,p95,33.3,16.8,True,-16.5
+gestures,v2,scrub,p99,49.9,33.4,True,-16.5
+gestures,v2,scrub,max,133.3,150.0,True,16.7
+gestures,v2,scrub,over50,5,2,True,-3.0
+gestures,v2 Full,drag,n,1162,1223,True,61.0
+gestures,v2 Full,drag,mean,21.1,20.1,True,-1.0
+gestures,v2 Full,drag,p50,16.7,16.7,False,0.0
+gestures,v2 Full,drag,p90,33.3,33.3,False,0.0
+gestures,v2 Full,drag,p95,33.4,33.4,False,0.0
+gestures,v2 Full,drag,p99,100.0,83.3,True,-16.7
+gestures,v2 Full,drag,max,116.7,133.3,True,16.6
+gestures,v2 Full,drag,over50,30,17,True,-13.0
+gestures,v2 Full,wheel,n,318,305,True,-13.0
+gestures,v2 Full,wheel,mean,19.0,20.9,True,1.9
+gestures,v2 Full,wheel,p50,16.7,16.7,False,0.0
+gestures,v2 Full,wheel,p90,16.7,16.8,True,0.1
+gestures,v2 Full,wheel,p95,16.8,33.4,True,16.6
+gestures,v2 Full,wheel,p99,83.3,133.4,True,50.1
+gestures,v2 Full,wheel,max,150.0,166.6,True,16.6
+gestures,v2 Full,wheel,over50,10,13,True,3.0
+gestures,v2 Full,pinch,n,533,533,False,0.0
+gestures,v2 Full,pinch,mean,22.3,23.4,True,1.1
+gestures,v2 Full,pinch,p50,16.7,16.7,False,0.0
+gestures,v2 Full,pinch,p90,33.4,49.9,True,16.5
+gestures,v2 Full,pinch,p95,50.0,50.1,True,0.1
+gestures,v2 Full,pinch,p99,83.3,83.3,False,0.0
+gestures,v2 Full,pinch,max,116.7,150.0,True,33.3
+gestures,v2 Full,pinch,over50,25,29,True,4.0

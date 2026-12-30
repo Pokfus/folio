@@ -1,0 +1,191 @@
+key,older_main,older_work,perf_main,perf_work,latest_main,latest_work
+...and every measurement-looking bracket is one the engine RECOGNISES,1,1,1,1,1,1
+...and no ink is laid,0,0,1,0,0,0
+"...one mark per century BCE then CE, in order, none repeated, no old broad group",1,1,1,1,1,1
+...the top bar's Collections tab points at #decks and sits between Home and Library,1,1,1,1,1,1
+...titled Collections,1,1,1,1,1,1
+...with a Collections <title>,1,1,1,1,1,1
+...with no imperial bracket left behind,1,1,1,1,1,1
+"ArrowRight steps on (N BCE, step N of N)",1,1,1,1,1,1
+"Card: ...but the collection's home city is always on the map, as a square",1,1,1,1,1,1
+"Home moves the pin to the first step: N BCE, the window's year follows (data-map-year), the previous button disables",1,1,1,1,1,1
+"India, Map (every state line of admin1.bin): the gesture frames of the drag and the pinch together (N)",0,1,1,0,0,0
+"N. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±N)",1,1,1,1,1,1
+"N. ...and settled, with the outline and shadow drawn, the same pixel still reads the tint (±N): the sample point is beyond the shadow",1,1,1,1,1,1
+"N. ...and they sample to the SAME colour, the one grey, the colour round N's modern country read (±N per channel): N of N",1,1,1,1,1,1
+"N. ...it is unlit ground before the tap: the ONE grey of Monochrome over the land (greyOf at the slot alpha, ±N), not the bare land",1,1,1,1,1,1
+N. ...only the picked region is lit: every other state stays the grey (not the tint; the shadow of a neighbour's outline may bleed a few levels) (N read),1,1,1,1,1,1
+"N. Clear puts the light out (the grey again, ±N)",1,1,1,1,1,1
+"N. Clear puts the state's light out (the grey again, ±N)",1,1,1,1,1,1
+"N. a tap on a state: two frames later its pixels (beyond the glow's reach) are the same TINT_SEL over the land, in place of the grey (±N)",1,1,1,1,1,1
+N. a tap on another country lights it and the first goes out (only the picked region is lit),1,1,1,1,1,1
+"N. one tap, two frames later: the picked country's pixels (beyond the shadow's reach) are TINT_SEL over the land, in place of the grey (land + (amber − land) × N, ±N)",1,1,1,1,1,1
+"WebGL2: Manitoulin Island (Lake Huron's largest island) is land, not lake",1,1,1,1,1,1
+[390px] ...at the TOP right,1,1,1,1,1,1
+[390px] Home carries the editor button,1,1,1,1,1,1
+[390px] the review title is on one line,1,1,1,1,1,1
+[home] a Who is this? tile,1,1,1,1,1,1
+[wy] …and the answer is a readable year,1,1,1,1,1,1
+a pair of marks N–N px apart with nothing else within N px exists in the Full Atlas at N km/px,1,1,1,1,1,1
+a plain drag at N×N stays at stage N (every real frame is fast here),1,1,0,0,0,0
+a point with two states under it,1,1,1,1,1,1
+a press in the middle of the rail snaps the pin to the step nearest that time (the war ran N–N BCE: the middle is N or N BCE),1,1,1,1,1,1
+"drag: DURING the gesture, across N repeats at most N % of frames over N ms and none over N ms (relief off)",0,0,0,0,1,0
+"first account: home shows the ordinary review banner, not the first-run hero",1,1,1,1,1,1
+"folio's light theme: the selected colour is the ochre darkened toward the ink (#N), the halo the paper, the halo N px",1,1,1,1,1,1
+"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (N of N)",1,1,1,1,1,1
+"folio's night, the darker land: marks are read (>= N lone, >= N stack)",1,1,1,1,1,1
+"gr-N dies c. N BCE at Metapontum (Huffman), not c. N",1,1,1,1,1,1
+"gr-N has Epicurus and his school, N BCE to the 2nd century CE",1,1,1,1,1,1
+"gr-N has Kephisodoros' N slaves, a Thracian woman first and a Lydian woman last",1,1,1,1,1,1
+"gr-N has Mycenae age by age, the first rulers first and Pausanias last",1,1,1,1,1,1
+"gr-N has Sparta's rise and fall, the League first and Alaric last",1,1,1,1,1,1
+"gr-N has her life, the birth first and her death last",1,1,1,1,1,1
+"gr-N has his life and dated plays, from his birth to the Bacchae",1,1,1,1,1,1
+"gr-N has his life and speeches, from N to N BCE",1,1,1,1,1,1
+"gr-N has his life, from Stagira to Chalcis",1,1,1,1,1,1
+"gr-N has his life, from his birth to his death",1,1,1,1,1,1
+"gr-N has his plays year by year, N to N BCE",1,1,1,1,1,1
+"gr-N has his reign year by year, from N to N BCE",1,1,1,1,1,1
+"gr-N has its history as a table, the older temple first and the restorations last",1,1,1,1,1,1
+"gr-N has its table, Who was cursed, and why?",1,1,1,1,1,1
+"gr-N has the Spartan army in the field, Plataea first and Leuctra last",1,1,1,1,1,1
+"gr-N has the campaign step by step, winter N–N BCE to Nicopolis",1,1,1,1,1,1
+"gr-N has the war year by year, the raid on Plataea first and the surrender last",1,1,1,1,1,1
+"gr-N has what later Athens said about Draco, the inscription first and other writers last",1,1,1,1,1,1
+"gr-N has when the allies agreed and when they did not, c. N BCE first and N BCE last",1,1,1,1,1,1
+gr-N links the oligarchy of N to the Four Hundred and citizenship to nothing,1,1,1,1,1,1
+"gr-N lists the suspects in its destruction, N BCE to the slow fires",1,1,1,1,1,1
+gr-N's data section gives the birth as c. N BCE,1,1,1,1,1,1
+gr-N's data section holds the prose's three dates,1,1,1,1,1,1
+"gr-N's data section is birth, Thurii, still writing and death",1,1,1,1,1,1
+gr-N's data section is four rows and its date is no day,1,1,1,1,1,1
+gr-N's data section is four rows and its date is no day (the days are disputed),1,1,1,1,1,1
+"gr-N's data section is the archonship, N/N BCE, his old age, the banned loans and the Seven Sages",1,1,1,1,1,1
+"gr-N's data section is the date, the two fleets and the outcome, late September N BCE",1,1,1,1,1,1
+"light: the river is v1's blue deepened to N:N over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",1,1,1,1,1,1
+night: the river has about N % of the names' luminance (N to N of #7eb6e4's): N % raised to N:N over the countries' grey,1,1,1,1,1,1
+night: the river names' own colour is unchanged (#7eb6e4),1,1,1,1,1,1
+no main-thread task after the mount ran past N ms (the shim yields),0,0,0,0,1,0
+rm-N counts the senators from Romulus to Augustus,1,1,1,1,1,1
+rm-N dates his death in his seventh consulship and spells out no age (the disputed age left in the December N audit),1,1,1,1,1,1
+rm-N follows Britain and Rome in eight steps,1,1,1,1,1,1
+"rm-N has Antony's career, Gaul to his death at Alexandria",1,1,1,1,1,1
+"rm-N has Attila's career, joint rule first and the death last",1,1,1,1,1,1
+"rm-N has Jupiter's titles, Optimus Maximus to Tonans",1,1,1,1,1,1
+"rm-N has Pompey's extraordinary career, N BCE first and the civil war last",1,1,1,1,1,1
+"rm-N has Rome's falls one by one, Britain to the western empire",1,1,1,1,1,1
+"rm-N has Tacitus's legions of N CE, Italy's fleets to the praetorians",1,1,1,1,1,1
+"rm-N has a new man's career, the quaestorship first and his death last",1,1,1,1,1,1
+"rm-N has four years in power, N to N CE",1,1,1,1,1,1
+"rm-N has fourteen years, N to N CE",1,1,1,1,1,1
+"rm-N has his life as tradition tells it, birth to the second dictatorship",1,1,1,1,1,1
+rm-N has his life from birth to Argos,1,1,1,1,1,1
+"rm-N has the Apennines in Rome's story, Polybius to the N earthquakes",1,1,1,1,1,1
+"rm-N has the Capitoline's long history, the first settlement to late antiquity",1,1,1,1,1,1
+"rm-N has the Circus Maximus stage by stage, legend to N CE",1,1,1,1,1,1
+"rm-N has the Forum through the ages, landfill to N",1,1,1,1,1,1
+"rm-N has the Tiber through Rome's history, N BCE to N CE, then the flood of N",1,1,1,1,1,1
+"rm-N has the citizen counts, tradition to N CE",1,1,1,1,1,1
+"rm-N has the city's troubles under Rome, N CE to the end of the Serapeum",1,1,1,1,1,1
+rm-N has the consulship from N BCE to late antiquity,1,1,1,1,1,1
+rm-N has the dictatorship from N to N BCE,1,1,1,1,1,1
+"rm-N has the geese in Roman memory, N BCE to Pliny and Plutarch",1,1,1,1,1,1
+rm-N has the patrician order from Romulus to Claudius,1,1,1,1,1,1
+"rm-N has the quarrel of the orders, N to N BCE",1,1,1,1,1,1
+"rm-N has the road stage by stage, N BCE to Procopius",1,1,1,1,1,1
+"rm-N has the road to sole power, the chief priesthood first and the dictatorship for life last",1,1,1,1,1,1
+rm-N has the tribunate from the secession to Augustus,1,1,1,1,1,1
+"rm-N has the war year by year, N to N BCE",1,1,1,1,1,1
+"rm-N has the wolf and twins in statues and coins, N BCE to N and after",1,1,1,1,1,1
+"rm-N has who had which rights, citizens to peregrines",1,1,1,1,1,1
+rm-N lists five of Juno's titles,1,1,1,1,1,1
+rm-N lists six bishops of Rome from Linus to Gelasius,1,1,1,1,1,1
+rm-N lists the Vestals who were put on trial,1,1,1,1,1,1
+rm-N lists who governed Judaea in seven rows,1,1,1,1,1,1
+rm-N sets out Agrippa's life from his birth to his death,1,1,1,1,1,1
+rm-N sets out Arminius's career,1,1,1,1,1,1
+rm-N sets out Brutus's life from his birth to Philippi,1,1,1,1,1,1
+"rm-N sets out Carthage's wars for Sicily, c. N to N BCE",1,1,1,1,1,1
+rm-N sets out Masada through time,1,1,1,1,1,1
+rm-N sets out Tiberius's life from his birth to Misenum,1,1,1,1,1,1
+rm-N sets out Titus's life from his birth to his death,1,1,1,1,1,1
+"rm-N sets out Vercingetorix's rising from his father's fate to his execution, with no birth year (Caesar gives none)",1,1,1,1,1,1
+rm-N sets out Vespasian's life from his birth to his death near Reate,1,1,1,1,1,1
+rm-N sets out landmarks of the violence from N to N BCE,1,1,1,1,1,1
+"rm-N sets out the First Punic War year by year, N to N BCE",1,1,1,1,1,1
+rm-N sets out the Pantheon through time,1,1,1,1,1,1
+"rm-N sets out the Second Punic War year by year, N to N BCE",1,1,1,1,1,1
+"rm-N sets out the conventional limits of the crisis, N to N BCE",1,1,1,1,1,1
+rm-N sets out the course of the alliance from N to N BCE,1,1,1,1,1,1
+rm-N sets out the course of the triumvirate,1,1,1,1,1,1
+rm-N sets out the course of the war,1,1,1,1,1,1
+"rm-N sets out the elephants in six battles, Heraclea to Thapsus",1,1,1,1,1,1
+rm-N sets out the landmarks of the guard,1,1,1,1,1,1
+rm-N sets out the plot from the Senate's decree to the executions and the last battle,1,1,1,1,1,1
+rm-N sets out towers at four sieges,1,1,1,1,1,1
+"rm-N sets out what Rome took from the Greeks, field by field",1,1,1,1,1,1
+"rm-N sets the remark in Plutarch, Diodorus and Dio side by side",1,1,1,1,1,1
+rm-N shades Carthage on the borders of N BCE,1,1,1,1,1,1
+rm-N shows the realm in N CE,1,1,1,1,1,1
+rm-N tells Seneca's life from his birth,1,1,1,1,1,1
+rm-N tells Virgil's life from his birth,1,1,1,1,1,1
+rm-N tells the temple's story in seven rows,1,1,1,1,1,1
+"rm-N's data section and background agree on his birth, Zama and death",1,1,1,1,1,1
+"rm-N's data section gives Marius's recruits, Augustus's pay, the legions and the later strength; its kind, Institution, stands in the answer box",1,1,1,1,1,1
+"rm-N's data section gives begun, dedicated, size and seating",1,1,1,1,1,1
+"rm-N's data section gives begun, the garrison, the garrisons' leaving and the length",1,1,1,1,1,1
+"rm-N's data section gives joint rule, Gaul, Italy and death, no birth and no ages",1,1,1,1,1,1
+"rm-N's data section gives the birth only with its source beside it in the background (N CE, one modern list, footnote N)",1,1,1,1,1,1
+"rm-N's data section gives the burial under the ash, the finds of N and N and the victims",1,1,1,1,1,1
+"rm-N's data section gives the colony, the burial, the excavation and the population",1,1,1,1,1,1
+"rm-N's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain",1,1,1,1,1,1
+"rm-N's data section gives the destruction, N BCE",1,1,1,1,1,1
+"rm-N's data section gives the division of N, the sack of N, Carthage and the usual end",1,1,1,1,1,1
+"rm-N's data section gives the killing, the amnesty, the funeral and the N wounds, and the card has no map (N-N-N, on request)",1,1,1,1,1,1
+"rm-N's data section gives the night of the crossing and Plutarch's N,N foot",1,1,1,1,1,1
+"rm-N's data section gives the outbreak, N July N CE",1,1,1,1,1,1
+"rm-N's data section gives the revolt, the towns destroyed, who defeated her and her death",1,1,1,1,1,1
+"rm-N's data section has Actium among five rows, the tribune's power of N BCE added",1,1,1,1,1,1
+rm-N's data section has Britain N CE and four rows,1,1,1,1,1,1
+"rm-N's data section is birth, reign, Met Antony and death, four rows",1,1,1,1,1,1
+"rm-N's data section is birth, the name he was born with, accession, the fire and death",1,1,1,1,1,1
+"rm-N's data section is birth, triumvir, Actium and death, four rows",1,1,1,1,1,1
+"rm-N's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)",1,1,1,1,1,1
+"rm-N's data section is the settlement's growth, c. N – N BCE, the hills walled first and later, and the rock",1,1,1,1,1,1
+"rm-N's data section is the victory, the building, the rebuilding and the size",1,1,1,1,1,1
+"rm-N's data section opens with the Satricum stone, late 6th century BCE, then temple, realm and sons",1,1,1,1,1,1
+"rm-N's data section opens with the temple of N BCE, then realm, Greek match and son",1,1,1,1,1,1
+"rm-N's data section starts in January N BCE (rm-N's month) and gives Pharsalus and Thapsus, with no Result row",1,1,1,1,1,1
+rm-N's life table opens with Cato's birth and runs to his death,1,1,1,1,1,1
+rm-N's life table opens with Cato's birth in N BCE and ends at Utica,1,1,1,1,1,1
+rm-N's life table opens with Crassus's birth and ends at Carrhae,1,1,1,1,1,1
+rm-N's life table opens with Gaius's birth and ends with his death in N BCE,1,1,1,1,1,1
+rm-N's life table opens with Marius's birth and ends with his seventh consulship and death,1,1,1,1,1,1
+rm-N's life table opens with Sulla's birth and ends with his death in N BCE,1,1,1,1,1,1
+rm-N's life table opens with Tiberius's birth and ends with his killing,1,1,1,1,1,1
+rm-N's life table runs from his birth at Rome to his death at Liternum,1,1,1,1,1,1
+rm-N's reign starts on N March N CE and ends on N January N CE,1,1,1,1,1,1
+"rm-N's table outlines his life, birth to death (N-N-N, on request)",1,1,1,1,1,1
+rows left uncited stay at or under the ceiling,1,1,1,1,1,1
+ten injected N ms stalls during a drag leave the stage at N and are counted as ignored,0,1,0,0,0,0
+the Alps' centre pixel changes with relief on and returns to the fill when off,1,1,1,1,1,1
+"the flag is only ever written as true, never as a note or a falsy leftover",1,1,1,1,1,1
+"the label under the pin is that step's year, the rail's ends are the war's own years (N BCE, N BCE)",1,1,1,1,1,1
+"the light theme, relief: the fill reads at least N:N against the ground behind it on every mark",1,1,1,1,1,1
+"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (N of N)",1,1,1,1,1,1
+"the light theme, the darker land: marks are read (>= N lone, >= N stack)",1,1,1,1,1,1
+"the light theme, the darker land: the fill or the outline reads at least N:N against the ground on every mark",1,1,1,1,1,1
+the next button steps on,1,1,1,1,1,1
+the question on the card names the year,1,1,1,1,1,1
+"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (N plain, N empty, N water, N border pixels (N away from any plain land))",1,1,1,1,1,1
+"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (N-N-N) the hillshade multipl",1,1,1,1,1,1
+"with High contrast on, every text colour clears its WCAG ratio",1,1,1,1,1,1
+"…its years counted from N BCE (14th N and 15th N, 93rd N)",1,1,1,1,1,1
+"…with Caesarion born in N BCE, probably in summer",1,1,1,1,1,1
+…with Chrysippus head from around N to N BCE,1,1,1,1,1,1
+"…with Kylon in the 7th century BCE, never c. N",1,1,1,1,1,1
+…with Nestor's Cup c. N – N BCE and linked,1,1,1,1,1,1
+…with Troy III dated c. N – N BCE and Troy VI c. N – N BCE,1,1,1,1,1,1
+…with the Garden bought in N/N BCE,1,1,1,1,1,1
+"…with the years N, N, N, N, N and N BCE",1,1,1,1,1,1

@@ -1,0 +1,48 @@
+local,key,latest_main,performance_main,preflight_main,previous_work_pr
+final-test-date-cites,rows left uncited stay at or under the ceiling,True,True,True,True
+final-test-difficulty,"the flag is only ever written as true, never as a note or a falsy leftover",True,True,True,True
+gate-test-date-cites,rows left uncited stay at or under the ceiling,True,True,True,True
+gate-test-difficulty,"the flag is only ever written as true, never as a note or a falsy leftover",True,True,True,True
+loopback-new-library-room,...and so does the pane's button,False,False,False,False
+loopback-new-library-room,each row of the rail carries the number of texts it would show,False,False,False,False
+loopback-new-library-sort,"...one mark per century BCE then CE, in order, none repeated, no old broad group",True,True,True,True
+new-atlas-dark-labels,"folio's light theme: the selected colour is the ochre darkened toward the ink (#N), the halo the paper, the halo N px",True,True,True,True
+new-atlas-mark-outline,"the light theme, relief: the fill reads at least N:N against the ground behind it on every mark",True,True,True,True
+new-atlas-mark-outline,"the light theme, the darker land: marks are read (>= N lone, >= N stack)",True,True,True,True
+new-atlas-mark-outline,"the light theme, the darker land: every mark reads ground, then the outline's colour, then the fill (N of N)",True,True,True,True
+new-atlas-mark-outline,"the light theme, the darker land: the fill or the outline reads at least N:N against the ground on every mark",True,True,True,True
+new-atlas-mark-outline,"folio's night, the darker land: marks are read (>= N lone, >= N stack)",True,True,True,True
+new-atlas-mark-outline,"folio's night, the darker land: every mark reads ground, then the outline's colour, then the fill (N of N)",True,True,True,True
+new-atlas-popups,a point with two states under it,True,True,True,True
+new-atlas-relief,the Alps' centre pixel changes with relief on and returns to the fill when off,True,True,True,True
+new-atlas-rivers,night: the river has about N % of the names' luminance (N to N of #7eb6e4's): N % raised to N:N over the countries' grey,True,True,True,True
+new-atlas-rivers,night: the river names' own colour is unchanged (#7eb6e4),True,True,True,True
+new-atlas-rivers,"light: the river is v1's blue deepened to N:N over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink",True,True,True,True
+new-atlas-search,the move is eased (still flying N ms in),False,False,False,False
+new-atlas-stages,a plain drag at N×N stays at stage N (every real frame is fast here),False,False,True,False
+new-atlas-stages,ten injected N ms stalls during a drag leave the stage at N and are counted as ignored,False,False,False,False
+new-atlas-study,a pair of marks N–N px apart with nothing else within N px exists in the Full Atlas at N km/px,True,True,True,True
+new-atlas-study,TypeError: Cannot read properties of null (reading 'N'),False,False,False,False
+new-atlas-time,"at N years a second the counter advanced N years in N s of page time (N a second), monotonically",False,False,False,False
+new-atlas-undiscovered,"the reader of three cards, the world: no border-coloured pixel lies away from a discovered country's edge or a coast (N plain, N empty, N water, N border pixels (N away from any plain land))",True,True,True,True
+new-atlas-windows,"Card: ...but the collection's home city is always on the map, as a square",True,True,True,True
+new-card-windows-fixes,"a state card (Texas): a drag frame stays inside the frame gate's ceiling (relief off, none over N ms in the best of three drags)",False,False,False,False
+new-card-windows-fixes,"a country card (India): a drag frame stays inside the frame gate's ceiling (relief off, none over N ms in the best of three drags)",False,False,False,False
+new-library,...titled Collections,True,True,True,True
+new-library,...with a Collections <title>,True,True,True,True
+new-library,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True,True,True
+new-library,the Latin chapter renders at all,False,False,False,False
+new-library,"...and the Virgil it quotes is on the page, not only in the file",False,False,False,False
+new-library,"[reduced motion] the switch is immediate, not held for a fade",False,False,False,False
+new-past-states,the question on the card names the year,True,True,True,True
+new-war-timeline,"the label under the pin is that step's year, the rail's ends are the war's own years (N BCE, N BCE)",True,True,True,True
+new-war-timeline,"Home moves the pin to the first step: N BCE, the window's year follows (data-map-year), the previous button disables",True,True,True,True
+new-war-timeline,"ArrowRight steps on (N BCE, step N of N)",True,True,True,True
+new-war-timeline,the next button steps on,True,True,True,True
+new-war-timeline,a press in the middle of the rail snaps the pin to the step nearest that time (the war ran N–N BCE: the middle is N or N BCE),True,True,True,True
+solo-new-atlas-embed,"the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (N-N-N) the hillshade multipl",True,True,True,True
+solo-new-library-room,a double click opens a text,False,False,False,False
+solo-new-library-room,...and so does the pane's button,False,False,False,False
+solo-new-library,...titled Collections,True,True,True,True
+solo-new-library,...with a Collections <title>,True,True,True,True
+solo-new-library,...the top bar's Collections tab points at #decks and sits between Home and Library,True,True,True,True
