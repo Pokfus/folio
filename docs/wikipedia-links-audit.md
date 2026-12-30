@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11478 | the title is the article |
-| `redirect-variant` | 609 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11594 | the title is the article |
+| `redirect-variant` | 613 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 15 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1094 | redirected to a differently named article — listed below, a glance each |
+| `search-match` | 16 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 1114 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 275 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
-| `none` | 1652 | nothing matched; no link |
+| `section-redirect` | 285 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
+| `none` | 1700 | nothing matched; no link |
 
-**13321 of 15382 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13462 of 15582 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1094)
+## Redirected to a differently named article — check each (1114)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -84,6 +84,10 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-494` **radial velocity method** → [Doppler spectroscopy](https://en.wikipedia.org/wiki/Doppler_spectroscopy) (from `Radial velocity method`)
 - `astro-497` **TESS** → [Transiting Exoplanet Survey Satellite](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) (from `TESS`)
 - `astro-498` **transit timing variation** → [Transit-timing variation](https://en.wikipedia.org/wiki/Transit-timing_variation) (from `Transit timing variation`)
+- `astro-521` **radius valley** → [Small planet radius gap](https://en.wikipedia.org/wiki/Small_planet_radius_gap) (from `Radius valley`)
+- `astro-550` **Earth analogue** → [Earth analog](https://en.wikipedia.org/wiki/Earth_analog) (from `Earth analogue`)
+- `astro-568` **SETI** → [Search for extraterrestrial intelligence](https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence) (from `SETI`)
+- `astro-588` **Galactic Centre** → [Galactic Center](https://en.wikipedia.org/wiki/Galactic_Center) (from `Galactic Centre`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -131,6 +135,22 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-449` **taxonomic domain** → [Domain (taxonomy)](https://en.wikipedia.org/wiki/Domain_(taxonomy)) (from `Taxonomic domain`)
 - `bio-476` **multidrug resistance** → [Multiple drug resistance](https://en.wikipedia.org/wiki/Multiple_drug_resistance) (from `Multidrug resistance`)
 - `bio-485` **HIV and AIDS** → [HIV/AIDS](https://en.wikipedia.org/wiki/HIV%2FAIDS) (from `HIV and AIDS`)
+- `bio-510` **mycosis** → [Fungal infection](https://en.wikipedia.org/wiki/Fungal_infection) (from `Mycosis`)
+- `bio-520` **angiosperm** → [Flowering plant](https://en.wikipedia.org/wiki/Flowering_plant) (from `Angiosperm`)
+- `bio-533` **animal symmetry** → [Symmetry in biology](https://en.wikipedia.org/wiki/Symmetry_in_biology) (from `Animal symmetry`)
+- `bio-535` **cnidarian** → [Cnidaria](https://en.wikipedia.org/wiki/Cnidaria) (from `Cnidarian`)
+- `bio-537` **roundworm** → [Nematode](https://en.wikipedia.org/wiki/Nematode) (from `Roundworm`)
+- `bio-539` **mollusc** → [Mollusca](https://en.wikipedia.org/wiki/Mollusca) (from `Mollusc`)
+- `bio-553` **vertebral column** → [Spinal column](https://en.wikipedia.org/wiki/Spinal_column) (from `Vertebral column`)
+- `bio-554` **jawless fishes** → [Agnatha](https://en.wikipedia.org/wiki/Agnatha) (from `Jawless fishes`)
+- `bio-555` **cartilaginous fishes** → [Chondrichthyes](https://en.wikipedia.org/wiki/Chondrichthyes) (from `Cartilaginous fishes`)
+- `bio-556` **bony fishes** → [Osteichthyes](https://en.wikipedia.org/wiki/Osteichthyes) (from `Bony fishes`)
+- `bio-561` **crocodilian** → [Crocodylia](https://en.wikipedia.org/wiki/Crocodylia) (from `Crocodilian`)
+- `bio-567` **placental mammal** → [Placentalia](https://en.wikipedia.org/wiki/Placentalia) (from `Placental mammal`)
+- `bio-568` **endothermy** → [Endotherm](https://en.wikipedia.org/wiki/Endotherm) (from `Endothermy`)
+- `bio-579` **plant epidermis** → [Epidermis (botany)](https://en.wikipedia.org/wiki/Epidermis_(botany)) (from `Plant epidermis`)
+- `bio-590` **hydrophyte** → [Aquatic plant](https://en.wikipedia.org/wiki/Aquatic_plant) (from `Hydrophyte`)
+- `bio-599` **mass flow hypothesis** → [Pressure flow hypothesis](https://en.wikipedia.org/wiki/Pressure_flow_hypothesis) (from `Mass flow hypothesis`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1259,10 +1279,11 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (15)
+## Matched by search — check each (16)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
+- `astro-592` **Milky Way satellite galaxy** → [Satellite galaxies of the Milky Way](https://en.wikipedia.org/wiki/Satellite_galaxies_of_the_Milky_Way)
 - `cnh-013` **Chinese flood myth** → [Chinese flood myths](https://en.wikipedia.org/wiki/Chinese_flood_myths)
 - `gr-499` **Parthenon metopes** → [Metopes of the Parthenon](https://en.wikipedia.org/wiki/Metopes_of_the_Parthenon)
 - `jp-037` **moated settlement** → [Moated settlements](https://en.wikipedia.org/wiki/Moated_settlements)
@@ -1279,7 +1300,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (121)
+## Disambiguation pages that could not be settled (122)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1289,6 +1310,7 @@ Pick the right article by hand, or leave the card without a link.
 - `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-333` **biological variation** — `Biological variation` is a disambiguation page
+- `bio-598` **translocation** — `Translocation` is a disambiguation page; its links: `Translocation (botany)`, `Chromosomal translocation`, `Nonreciprocal translocation`, `Protein translocation`, `Robertsonian translocation`, `Species translocation`
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
 - `cnh-153` **Jin** — `Jin` is a disambiguation page; its links: `Jin dynasty (266–420)`, `Jin dynasty (1115–1234)`, `Jin (Later Tang precursor)`, `Later Jin (Five Dynasties)`, `Jin (Chinese state)`, `Jîn`
 - `cnh-166` **Li Kui** — `Li Kui` is a disambiguation page; its links: `Li Kui (legalist)`, `Li Kui (chancellor)`, `Li Kui (Water Margin)`
@@ -1421,7 +1443,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (275)
+## Section redirects — no dedicated page (285)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1469,6 +1491,13 @@ Wikipedia treats these as part of another article. No link.
 - `astro-478` **pulsar timing** — `Pulsar timing` only redirects into `Methods of detecting exoplanets#Pulsar timing`
 - `astro-495` **transit method** — `Transit method` only redirects into `Methods of detecting exoplanets#Transit photometry`
 - `astro-499` **direct imaging** — `Direct imaging` only redirects into `Methods of detecting exoplanets#Direct imaging`
+- `astro-511` **secondary eclipse** — `Secondary eclipse` only redirects into `Binary star#Eclipsing binaries`
+- `astro-522` **rocky exoplanet** — `Rocky exoplanet` only redirects into `Terrestrial planet#Extrasolar terrestrial planets`
+- `astro-532` **exoplanet atmosphere** — `Exoplanet atmosphere` only redirects into `Extraterrestrial atmosphere#Exoplanets`
+- `astro-557` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
+- `astro-586` **black hole shadow** — `Black hole shadow` only redirects into `Black hole#Black hole shadow`
+- `astro-589` **Fermi bubbles** — `Fermi bubbles` only redirects into `Galactic Center#Gamma- and X-ray emitting Fermi bubbles`
+- `astro-591` **stellar stream** — `Stellar stream` only redirects into `Stellar kinematics#Stellar streams`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1495,6 +1524,9 @@ Wikipedia treats these as part of another article. No link.
 - `bio-451` **type specimen** — `Type specimen` only redirects into `Type (biology)#Type specimen`
 - `bio-455` **cryptic species** — `Cryptic species` only redirects into `Species complex#Cryptic species`
 - `bio-460` **taxonomic revision** — `Taxonomic revision` only redirects into `Taxonomy (biology)#Monograph and taxonomic revision`
+- `bio-576` **spongy mesophyll** — `Spongy mesophyll` only redirects into `Leaf#Mesophyll`
+- `bio-577` **plant tissue** — `Plant tissue` only redirects into `Tissue (biology)#Plant tissue`
+- `bio-595` **cohesion–tension theory** — `Cohesion-tension theory` only redirects into `Xylem#Cohesion-tension theory`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1701,7 +1733,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1652)
+## No article found (1700)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1814,6 +1846,40 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-468` **historical supernova** — search suggests `Kepler's Supernova`, `Supernova`, `SN 1572`, `Historical astronomy`, `History of supernova observation`
 - `astro-473` **neutron star matter** — search suggests `Strange star`, `Quark star`, `Neutron star`, `Black hole`, `Compact object`
 - `astro-490` **strong-field test of gravity** — search suggests `Gravity`, `Tests of general relativity`, `Quantum gravity`, `Equivalence principle`, `Newton's law of universal gravitation`
+- `astro-501` **astrometric method** — search suggests `Pleiades`, `Astronomy`, `List of nearest stars`, `Methods of detecting exoplanets`, `Radar astronomy`
+- `astro-503` **exoplanet detection bias** — search suggests `Exoplanet`, `List of largest exoplanets`, `Methods of detecting exoplanets`, `List of potentially habitable exoplanets`, `Spectro-Polarimetric High-Contrast Exoplanet Research`
+- `astro-504` **transit probability** — search suggests `Astronomical transit`, `Methods of detecting exoplanets`, `HD 10180`, `1639 transit of Venus`, `HD 137010`
+- `astro-505` **exoplanet confirmation** — search suggests `List of largest exoplanets`, `List of directly imaged exoplanets`, `List of potentially habitable exoplanets`, `Exoplanet`, `List of nearest exoplanets`
+- `astro-506` **transit false positive** — search suggests `Methods of detecting exoplanets`, `TOI-4616 b`, `List of exoplanets discovered by the Kepler space telescope: 1501–2000`, `Kepler object of interest`, `Kepler-725`
+- `astro-508` **transit depth** — search suggests `Mean radius (astronomy)`, `Exoplanet Transit Database`, `Glossary of astronomy`, `Methods of detecting exoplanets`, `TOI-6883`
+- `astro-509` **exoplanet density** — search suggests `List of largest exoplanets`, `List of potentially habitable exoplanets`, `List of nearest exoplanets`, `List of exoplanet extremes`, `Exoplanet`
+- `astro-510` **transmission spectroscopy**
+- `astro-514` **planet occurrence rate** — search suggests `Planet`, `Neptune`, `Planet-hosting star`, `Pulsar planet`, `Exoplanet`
+- `astro-515` **planetary abundance in the Milky Way** — search suggests `Milky Way`, `Galactic astronomy`, `Planet`, `Sun`, `Solar System`
+- `astro-517` **local formation of hot Jupiters** — search suggests `Astronomy`, `List of unsolved problems in astronomy`, `Outline of astronomy`, `Glossary of astronomy`, `Sun`
+- `astro-520` **mini-Neptune**
+- `astro-527` **M dwarf planet** — search suggests `Dwarf planet`, `Eris (dwarf planet)`, `List of possible dwarf planets`, `Orcus (dwarf planet)`, `White dwarf`
+- `astro-530` **planetary system architecture** — search suggests `Planetary system`, `Solar System`, `List of unsolved problems in astronomy`, `Formation and evolution of the Solar System`, `List of exoplanets and planetary debris around giant stars`
+- `astro-531` **resonant chain**
+- `astro-533` **exoplanet haze** — search suggests `Methods of detecting exoplanets`, `K2-18b`, `Extraterrestrial atmosphere`, `Nancy Grace Roman Space Telescope`, `List of terrestrial exoplanet candidates for atmosphere detection`
+- `astro-534` **substellar point**
+- `astro-538` **PDS 70 b**
+- `astro-539` **planet–planet scattering** — search suggests `Saturn`, `Neptune`, `Planet Nine`, `Uranus`, `Solar System`
+- `astro-540` **compact multiplanet system** — search suggests `List of multiplanetary systems`, `List of exoplanets discovered in 2026`, `Planetary system`, `List of exoplanets discovered in 2025`, `List of nearest exoplanets`
+- `astro-544` **stellar flare**
+- `astro-547` **continuously habitable zone**
+- `astro-548` **exomoon habitability** — search suggests `Habitability of natural satellites`, `Exomoon`, `List of exomoon candidates`, `List of potentially habitable exoplanets`, `Planetary habitability`
+- `astro-552` **abiotic oxygen** — search suggests `Great Oxidation Event`, `Abiogenesis`, `Water`, `Extraterrestrial atmosphere`, `Europa (moon)`
+- `astro-554` **earthshine**
+- `astro-562` **Viking landers**
+- `astro-565` **communicative lifetime** — search suggests `Drake equation`, `Fermi paradox`, `Astrobiology`, `Herbert Spencer`, `Photography`
+- `astro-576` **Galactic bar** — search suggests `Galactic Center`, `Barred spiral galaxy`, `Spiral galaxy`, `Galactic bulge`, `Extinction (astronomy)`
+- `astro-581` **HI4PI survey** — search suggests `Interstellar medium`
+- `astro-582` **Gaia star catalogue** — search suggests `Gaia catalogues`, `Star catalogue`, `List of astronomical catalogues`, `Pleiades`, `Gaia (spacecraft)`
+- `astro-583` **Milky Way rotation curve** — search suggests `Galaxy rotation curve`, `Dark matter halo`, `Glossary of astronomy`, `Galactic Center`, `Milky Way`
+- `astro-584` **Milky Way dark matter halo** — search suggests `Dark matter halo`, `Galactic halo`, `Dark matter`, `Galactic astronomy`, `Sagittarius A*`
+- `astro-590` **Milky Way globular cluster system** — search suggests `Globular cluster`, `Galactic astronomy`, `Open cluster`, `Omega Centauri`, `Satellite galaxies of the Milky Way`
+- `astro-596` **Galactic archaeology**
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`
@@ -1867,6 +1933,20 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-487` **viral vaccine** — search suggests `Viral vector`, `Vaccine`, `Viral evolution`, `Tetanus vaccine`, `Measles vaccine`
 - `bio-488` **debate over whether viruses are alive** — search suggests `Virus`, `Life`, `Marine viruses`, `Virus crystallisation`, `Drexler–Smalley debate on molecular nanotechnology`
 - `bio-492` **kingdom Protista**
+- `bio-501` **fungal thallus** — search suggests `Lichen`, `Conocephalum`, `Lichen morphology`, `Soredium`, `Mycorrhiza`
+- `bio-503` **fungal reproduction** — search suggests `Fungus`, `Fungal Genetics and Biology`, `Plant reproduction`, `Asexual reproduction`, `Soil biology`
+- `bio-509` **fungal decomposition** — search suggests `Soil biology`, `Fungus`, `Decomposer`, `Decomposition`, `Fungal extracellular enzyme activity`
+- `bio-522` **monocots and eudicots** — search suggests `Monocotyledon`, `Eudicots`, `Dicotyledon`, `Mesangiospermae`, `Pentapetalae`
+- `bio-523` **angiosperm diversification** — search suggests `Flowering plant`, `Lamiales`, `Cretaceous Terrestrial Revolution`, `Rosids`, `Fossil history of flowering plants`
+- `bio-525` **annual, biennial and perennial plants** — search suggests `Perennial`, `Annual plant`, `Weed`, `Herbaceous plant`, `Annual vs. perennial plant evolution`
+- `bio-550` **invertebrate ecosystem services** — search suggests `Marine ecosystem`, `Aquatic ecosystem`, `Marine coastal ecosystem`, `Freshwater ecosystem`, `Conservation biology`
+- `bio-559` **amniotic egg**
+- `bio-566` **monotremes and marsupials** — search suggests `Monotreme`, `List of mammals`, `Marsupial`, `Cloaca`, `Glans penis`
+- `bio-570` **vertebrate diversity** — search suggests `Vertebrate`, `Biology`, `Animal`, `Fish`, `Taxonomy (biology)`
+- `bio-591` **vascular transport in plants** — search suggests `Vascular bundle`, `Vascular plant`, `Vascular tissue`, `Vascular cambium`, `Plant stem`
+- `bio-592` **root water uptake** — search suggests `Root hair`, `Magnesium in biology`, `Root`, `Soil biology`, `Mangrove`
+- `bio-596` **transpiration rate** — search suggests `Transpiration`, `Outline of biology`, `Xylem`, `Vascular plant`, `Water-use efficiency`
+- `bio-600` **sugar sources and sinks** — search suggests `Pressure flow hypothesis`, `Transfer cell`, `Phloem`, `Sap`, `Carbon-based life`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`

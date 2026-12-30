@@ -21703,8 +21703,8 @@
     }
   },
   "Mesophyll": {
-    "reviewedOn": "2026-12-26",
-    "digest": "33937b997fdfe25e1843",
+    "reviewedOn": "2026-12-30",
+    "digest": "f3f0ee930a7c0d68c0a9",
     "cardDigest": "eba6e07cfc1d941bc545",
     "status": "research",
     "action": "improved",
@@ -21721,18 +21721,52 @@
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
-    "aliases": "ok",
+    "aliases": "improved",
     "cards": "ok",
     "related": "ok",
-    "notes": "Compared the anatomy and photosynthesis chapters with bio-177 and C4 fixation. Kept the Leaf section suppressed. Used Mnolf’s actual cross-section in place of a leaf montage. The two specialist DOI routes did not yield text.",
+    "notes": "Compared the anatomy and photosynthesis chapters with bio-177 and C4 fixation. Kept the Leaf section suppressed. Used Mnolf’s actual cross-section in place of a leaf montage. The two specialist DOI routes did not yield text. Compared the palisade and spongy layers with the leaf sections in Biology 2e, Botany and The Science of Plants. The general entry still serves bio-177. Spongy mesophyll now has a separate entry for bio-576.",
     "issues": [],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work"
+        "review of revised sources and alias split"
       ]
-    }
+    },
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "33937b997fdfe25e1843",
+        "cardDigest": "eba6e07cfc1d941bc545",
+        "status": "research",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the anatomy and photosynthesis chapters with bio-177 and C4 fixation. Kept the Leaf section suppressed. Used Mnolf’s actual cross-section in place of a leaf montage. The two specialist DOI routes did not yield text.",
+        "issues": [],
+        "reassessment": {
+          "opened": "2026-12-27",
+          "previousStatus": "complete",
+          "needs": [
+            "third work"
+          ]
+        }
+      }
+    ]
   },
   "Meteoroid": {
     "reviewedOn": "2026-12-29",

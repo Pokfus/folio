@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-30T15:35Z",
+ "generated": "2026-12-30T18:18Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11478,
-  "redirect-broader": 1094,
-  "redirect-variant": 609,
-  "section-redirect": 275,
-  "none": 1652,
+  "ok": 11594,
+  "redirect-broader": 1114,
+  "redirect-variant": 613,
+  "section-redirect": 285,
+  "none": 1700,
   "disambig-resolved": 115,
-  "disambiguation": 121,
+  "disambiguation": 122,
   "list-page": 11,
   "undefined": 2,
-  "search-match": 15,
+  "search-match": 16,
   "no-article": 9,
   "exact": 1
  },
@@ -121484,6 +121484,1755 @@
     "Embodied cognition",
     "J. Gayle Beck"
    ]
+  },
+  "bio-501": {
+   "answer": "fungal thallus",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lichen",
+    "Conocephalum",
+    "Lichen morphology",
+    "Soredium",
+    "Mycorrhiza"
+   ]
+  },
+  "bio-502": {
+   "answer": "mycelium",
+   "title": "Mycelium",
+   "url": "https://en.wikipedia.org/wiki/Mycelium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-503": {
+   "answer": "fungal reproduction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fungus",
+    "Fungal Genetics and Biology",
+    "Plant reproduction",
+    "Asexual reproduction",
+    "Soil biology"
+   ]
+  },
+  "bio-504": {
+   "answer": "yeast",
+   "title": "Yeast",
+   "url": "https://en.wikipedia.org/wiki/Yeast",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-505": {
+   "answer": "mould",
+   "title": "Mold",
+   "url": "https://en.wikipedia.org/wiki/Mold",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Mould"
+  },
+  "bio-506": {
+   "answer": "mushroom",
+   "title": "Mushroom",
+   "url": "https://en.wikipedia.org/wiki/Mushroom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-507": {
+   "answer": "mycorrhiza",
+   "title": "Mycorrhiza",
+   "url": "https://en.wikipedia.org/wiki/Mycorrhiza",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-508": {
+   "answer": "lichen",
+   "title": "Lichen",
+   "url": "https://en.wikipedia.org/wiki/Lichen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-509": {
+   "answer": "fungal decomposition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Soil biology",
+    "Fungus",
+    "Decomposer",
+    "Decomposition",
+    "Fungal extracellular enzyme activity"
+   ]
+  },
+  "bio-510": {
+   "answer": "mycosis",
+   "title": "Fungal infection",
+   "url": "https://en.wikipedia.org/wiki/Fungal_infection",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mycosis"
+  },
+  "bio-511": {
+   "answer": "plant",
+   "title": "Plant",
+   "url": "https://en.wikipedia.org/wiki/Plant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-512": {
+   "answer": "evolution of land plants",
+   "title": "Evolutionary history of plants",
+   "url": "https://en.wikipedia.org/wiki/Evolutionary_history_of_plants",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-513": {
+   "answer": "alternation of generations",
+   "title": "Alternation of generations",
+   "url": "https://en.wikipedia.org/wiki/Alternation_of_generations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-514": {
+   "answer": "bryophyte",
+   "title": "Bryophyte",
+   "url": "https://en.wikipedia.org/wiki/Bryophyte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-515": {
+   "answer": "moss",
+   "title": "Moss",
+   "url": "https://en.wikipedia.org/wiki/Moss",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-516": {
+   "answer": "fern",
+   "title": "Fern",
+   "url": "https://en.wikipedia.org/wiki/Fern",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-517": {
+   "answer": "vascular plants",
+   "title": "Vascular plant",
+   "url": "https://en.wikipedia.org/wiki/Vascular_plant",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Vascular plants"
+  },
+  "bio-518": {
+   "answer": "gymnosperm",
+   "title": "Gymnosperm",
+   "url": "https://en.wikipedia.org/wiki/Gymnosperm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-519": {
+   "answer": "conifer",
+   "title": "Conifer",
+   "url": "https://en.wikipedia.org/wiki/Conifer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-520": {
+   "answer": "angiosperm",
+   "title": "Flowering plant",
+   "url": "https://en.wikipedia.org/wiki/Flowering_plant",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Angiosperm"
+  },
+  "bio-521": {
+   "answer": "flower",
+   "title": "Flower",
+   "url": "https://en.wikipedia.org/wiki/Flower",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-522": {
+   "answer": "monocots and eudicots",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Monocotyledon",
+    "Eudicots",
+    "Dicotyledon",
+    "Mesangiospermae",
+    "Pentapetalae"
+   ]
+  },
+  "bio-523": {
+   "answer": "angiosperm diversification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Flowering plant",
+    "Lamiales",
+    "Cretaceous Terrestrial Revolution",
+    "Rosids",
+    "Fossil history of flowering plants"
+   ]
+  },
+  "bio-524": {
+   "answer": "seed",
+   "title": "Seed",
+   "url": "https://en.wikipedia.org/wiki/Seed",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-525": {
+   "answer": "annual, biennial and perennial plants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Perennial",
+    "Annual plant",
+    "Weed",
+    "Herbaceous plant",
+    "Annual vs. perennial plant evolution"
+   ]
+  },
+  "bio-526": {
+   "answer": "grass",
+   "title": "Poaceae",
+   "url": "https://en.wikipedia.org/wiki/Poaceae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-527": {
+   "answer": "tree",
+   "title": "Tree",
+   "url": "https://en.wikipedia.org/wiki/Tree",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-528": {
+   "answer": "carnivorous plant",
+   "title": "Carnivorous plant",
+   "url": "https://en.wikipedia.org/wiki/Carnivorous_plant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-529": {
+   "answer": "parasitic plant",
+   "title": "Parasitic plant",
+   "url": "https://en.wikipedia.org/wiki/Parasitic_plant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-530": {
+   "answer": "economic botany",
+   "title": "Economic botany",
+   "url": "https://en.wikipedia.org/wiki/Economic_botany",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-531": {
+   "answer": "animal",
+   "title": "Animal",
+   "url": "https://en.wikipedia.org/wiki/Animal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-532": {
+   "answer": "animal body plan",
+   "title": "Body plan",
+   "url": "https://en.wikipedia.org/wiki/Body_plan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-533": {
+   "answer": "animal symmetry",
+   "title": "Symmetry in biology",
+   "url": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Animal symmetry"
+  },
+  "bio-534": {
+   "answer": "sponge",
+   "title": "Sponge",
+   "url": "https://en.wikipedia.org/wiki/Sponge",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-535": {
+   "answer": "cnidarian",
+   "title": "Cnidaria",
+   "url": "https://en.wikipedia.org/wiki/Cnidaria",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cnidarian"
+  },
+  "bio-536": {
+   "answer": "flatworm",
+   "title": "Flatworm",
+   "url": "https://en.wikipedia.org/wiki/Flatworm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-537": {
+   "answer": "roundworm",
+   "title": "Nematode",
+   "url": "https://en.wikipedia.org/wiki/Nematode",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Roundworm"
+  },
+  "bio-538": {
+   "answer": "annelid",
+   "title": "Annelid",
+   "url": "https://en.wikipedia.org/wiki/Annelid",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-539": {
+   "answer": "mollusc",
+   "title": "Mollusca",
+   "url": "https://en.wikipedia.org/wiki/Mollusca",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mollusc"
+  },
+  "bio-540": {
+   "answer": "cephalopod",
+   "title": "Cephalopod",
+   "url": "https://en.wikipedia.org/wiki/Cephalopod",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-541": {
+   "answer": "arthropod",
+   "title": "Arthropod",
+   "url": "https://en.wikipedia.org/wiki/Arthropod",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-542": {
+   "answer": "arthropod exoskeleton",
+   "title": "Arthropod exoskeleton",
+   "url": "https://en.wikipedia.org/wiki/Arthropod_exoskeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-543": {
+   "answer": "crustacean",
+   "title": "Crustacean",
+   "url": "https://en.wikipedia.org/wiki/Crustacean",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-544": {
+   "answer": "arachnid",
+   "title": "Arachnid",
+   "url": "https://en.wikipedia.org/wiki/Arachnid",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-545": {
+   "answer": "insect",
+   "title": "Insect",
+   "url": "https://en.wikipedia.org/wiki/Insect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-546": {
+   "answer": "insect metamorphosis",
+   "title": "Metamorphosis",
+   "url": "https://en.wikipedia.org/wiki/Metamorphosis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-547": {
+   "answer": "insect diversity",
+   "title": "Insect biodiversity",
+   "url": "https://en.wikipedia.org/wiki/Insect_biodiversity",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-548": {
+   "answer": "echinoderm",
+   "title": "Echinoderm",
+   "url": "https://en.wikipedia.org/wiki/Echinoderm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-549": {
+   "answer": "invertebrates",
+   "title": "Invertebrate",
+   "url": "https://en.wikipedia.org/wiki/Invertebrate",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Invertebrates"
+  },
+  "bio-550": {
+   "answer": "invertebrate ecosystem services",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Marine ecosystem",
+    "Aquatic ecosystem",
+    "Marine coastal ecosystem",
+    "Freshwater ecosystem",
+    "Conservation biology"
+   ]
+  },
+  "bio-551": {
+   "answer": "chordate",
+   "title": "Chordate",
+   "url": "https://en.wikipedia.org/wiki/Chordate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-552": {
+   "answer": "vertebrate",
+   "title": "Vertebrate",
+   "url": "https://en.wikipedia.org/wiki/Vertebrate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-553": {
+   "answer": "vertebral column",
+   "title": "Spinal column",
+   "url": "https://en.wikipedia.org/wiki/Spinal_column",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Vertebral column"
+  },
+  "bio-554": {
+   "answer": "jawless fishes",
+   "title": "Agnatha",
+   "url": "https://en.wikipedia.org/wiki/Agnatha",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jawless fishes"
+  },
+  "bio-555": {
+   "answer": "cartilaginous fishes",
+   "title": "Chondrichthyes",
+   "url": "https://en.wikipedia.org/wiki/Chondrichthyes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Cartilaginous fishes"
+  },
+  "bio-556": {
+   "answer": "bony fishes",
+   "title": "Osteichthyes",
+   "url": "https://en.wikipedia.org/wiki/Osteichthyes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bony fishes"
+  },
+  "bio-557": {
+   "answer": "fish–tetrapod transition",
+   "title": "Evolution of tetrapods",
+   "url": "https://en.wikipedia.org/wiki/Evolution_of_tetrapods",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-558": {
+   "answer": "amphibian",
+   "title": "Amphibian",
+   "url": "https://en.wikipedia.org/wiki/Amphibian",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-559": {
+   "answer": "amniotic egg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "bio-560": {
+   "answer": "reptile",
+   "title": "Reptile",
+   "url": "https://en.wikipedia.org/wiki/Reptile",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-561": {
+   "answer": "crocodilian",
+   "title": "Crocodylia",
+   "url": "https://en.wikipedia.org/wiki/Crocodylia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Crocodilian"
+  },
+  "bio-562": {
+   "answer": "origin of birds",
+   "title": "Origin of birds",
+   "url": "https://en.wikipedia.org/wiki/Origin_of_birds",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-563": {
+   "answer": "bird",
+   "title": "Bird",
+   "url": "https://en.wikipedia.org/wiki/Bird",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-564": {
+   "answer": "powered flight",
+   "title": "Flying and gliding animals",
+   "url": "https://en.wikipedia.org/wiki/Flying_and_gliding_animals",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-565": {
+   "answer": "mammal",
+   "title": "Mammal",
+   "url": "https://en.wikipedia.org/wiki/Mammal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-566": {
+   "answer": "monotremes and marsupials",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Monotreme",
+    "List of mammals",
+    "Marsupial",
+    "Cloaca",
+    "Glans penis"
+   ]
+  },
+  "bio-567": {
+   "answer": "placental mammal",
+   "title": "Placentalia",
+   "url": "https://en.wikipedia.org/wiki/Placentalia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Placental mammal"
+  },
+  "bio-568": {
+   "answer": "endothermy",
+   "title": "Endotherm",
+   "url": "https://en.wikipedia.org/wiki/Endotherm",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Endothermy"
+  },
+  "bio-569": {
+   "answer": "primate",
+   "title": "Primate",
+   "url": "https://en.wikipedia.org/wiki/Primate",
+   "via": "answer",
+   "status": "ok"
+  },
+  "bio-570": {
+   "answer": "vertebrate diversity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vertebrate",
+    "Biology",
+    "Animal",
+    "Fish",
+    "Taxonomy (biology)"
+   ]
+  },
+  "bio-571": {
+   "answer": "plant anatomy",
+   "title": "Plant anatomy",
+   "url": "https://en.wikipedia.org/wiki/Plant_anatomy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-572": {
+   "answer": "root",
+   "title": "Root",
+   "url": "https://en.wikipedia.org/wiki/Root",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-573": {
+   "answer": "root hair cell",
+   "title": "Root hair",
+   "url": "https://en.wikipedia.org/wiki/Root_hair",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-574": {
+   "answer": "stem",
+   "title": "Plant stem",
+   "url": "https://en.wikipedia.org/wiki/Plant_stem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-575": {
+   "answer": "leaf",
+   "title": "Leaf",
+   "url": "https://en.wikipedia.org/wiki/Leaf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-576": {
+   "answer": "spongy mesophyll",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Spongy mesophyll",
+   "target": "Leaf#Mesophyll"
+  },
+  "bio-577": {
+   "answer": "plant tissue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Plant tissue",
+   "target": "Tissue (biology)#Plant tissue"
+  },
+  "bio-578": {
+   "answer": "meristem",
+   "title": "Meristem",
+   "url": "https://en.wikipedia.org/wiki/Meristem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-579": {
+   "answer": "plant epidermis",
+   "title": "Epidermis (botany)",
+   "url": "https://en.wikipedia.org/wiki/Epidermis_(botany)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Plant epidermis"
+  },
+  "bio-580": {
+   "answer": "stoma",
+   "title": "Stoma",
+   "url": "https://en.wikipedia.org/wiki/Stoma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-581": {
+   "answer": "guard cell",
+   "title": "Guard cell",
+   "url": "https://en.wikipedia.org/wiki/Guard_cell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-582": {
+   "answer": "xylem",
+   "title": "Xylem",
+   "url": "https://en.wikipedia.org/wiki/Xylem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-583": {
+   "answer": "phloem",
+   "title": "Phloem",
+   "url": "https://en.wikipedia.org/wiki/Phloem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-584": {
+   "answer": "vascular bundle",
+   "title": "Vascular bundle",
+   "url": "https://en.wikipedia.org/wiki/Vascular_bundle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-585": {
+   "answer": "parenchyma, collenchyma and sclerenchyma",
+   "title": "Ground tissue",
+   "url": "https://en.wikipedia.org/wiki/Ground_tissue",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-586": {
+   "answer": "secondary growth",
+   "title": "Secondary growth",
+   "url": "https://en.wikipedia.org/wiki/Secondary_growth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-587": {
+   "answer": "wood",
+   "title": "Wood",
+   "url": "https://en.wikipedia.org/wiki/Wood",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-588": {
+   "answer": "bark",
+   "title": "Bark (botany)",
+   "url": "https://en.wikipedia.org/wiki/Bark_(botany)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-589": {
+   "answer": "xerophyte",
+   "title": "Xerophyte",
+   "url": "https://en.wikipedia.org/wiki/Xerophyte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-590": {
+   "answer": "hydrophyte",
+   "title": "Aquatic plant",
+   "url": "https://en.wikipedia.org/wiki/Aquatic_plant",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Hydrophyte"
+  },
+  "bio-591": {
+   "answer": "vascular transport in plants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vascular bundle",
+    "Vascular plant",
+    "Vascular tissue",
+    "Vascular cambium",
+    "Plant stem"
+   ]
+  },
+  "bio-592": {
+   "answer": "root water uptake",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Root hair",
+    "Magnesium in biology",
+    "Root",
+    "Soil biology",
+    "Mangrove"
+   ]
+  },
+  "bio-593": {
+   "answer": "transpiration stream",
+   "title": "Transpiration stream",
+   "url": "https://en.wikipedia.org/wiki/Transpiration_stream",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-594": {
+   "answer": "transpiration",
+   "title": "Transpiration",
+   "url": "https://en.wikipedia.org/wiki/Transpiration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-595": {
+   "answer": "cohesion–tension theory",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cohesion-tension theory",
+   "target": "Xylem#Cohesion-tension theory"
+  },
+  "bio-596": {
+   "answer": "transpiration rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Transpiration",
+    "Outline of biology",
+    "Xylem",
+    "Vascular plant",
+    "Water-use efficiency"
+   ]
+  },
+  "bio-597": {
+   "answer": "potometer",
+   "title": "Potometer",
+   "url": "https://en.wikipedia.org/wiki/Potometer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-598": {
+   "answer": "translocation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Translocation",
+   "suggestions": [
+    "Translocation (botany)",
+    "Chromosomal translocation",
+    "Nonreciprocal translocation",
+    "Protein translocation",
+    "Robertsonian translocation",
+    "Species translocation"
+   ]
+  },
+  "bio-599": {
+   "answer": "mass flow hypothesis",
+   "title": "Pressure flow hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Pressure_flow_hypothesis",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Mass flow hypothesis"
+  },
+  "bio-600": {
+   "answer": "sugar sources and sinks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pressure flow hypothesis",
+    "Transfer cell",
+    "Phloem",
+    "Sap",
+    "Carbon-based life"
+   ]
+  },
+  "astro-501": {
+   "answer": "astrometric method",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pleiades",
+    "Astronomy",
+    "List of nearest stars",
+    "Methods of detecting exoplanets",
+    "Radar astronomy"
+   ]
+  },
+  "astro-502": {
+   "answer": "pulsar planet",
+   "title": "Pulsar planet",
+   "url": "https://en.wikipedia.org/wiki/Pulsar_planet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-503": {
+   "answer": "exoplanet detection bias",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Exoplanet",
+    "List of largest exoplanets",
+    "Methods of detecting exoplanets",
+    "List of potentially habitable exoplanets",
+    "Spectro-Polarimetric High-Contrast Exoplanet Research"
+   ]
+  },
+  "astro-504": {
+   "answer": "transit probability",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Astronomical transit",
+    "Methods of detecting exoplanets",
+    "HD 10180",
+    "1639 transit of Venus",
+    "HD 137010"
+   ]
+  },
+  "astro-505": {
+   "answer": "exoplanet confirmation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of largest exoplanets",
+    "List of directly imaged exoplanets",
+    "List of potentially habitable exoplanets",
+    "Exoplanet",
+    "List of nearest exoplanets"
+   ]
+  },
+  "astro-506": {
+   "answer": "transit false positive",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Methods of detecting exoplanets",
+    "TOI-4616 b",
+    "List of exoplanets discovered by the Kepler space telescope: 1501–2000",
+    "Kepler object of interest",
+    "Kepler-725"
+   ]
+  },
+  "astro-507": {
+   "answer": "minimum mass",
+   "title": "Minimum mass",
+   "url": "https://en.wikipedia.org/wiki/Minimum_mass",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-508": {
+   "answer": "transit depth",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mean radius (astronomy)",
+    "Exoplanet Transit Database",
+    "Glossary of astronomy",
+    "Methods of detecting exoplanets",
+    "TOI-6883"
+   ]
+  },
+  "astro-509": {
+   "answer": "exoplanet density",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of largest exoplanets",
+    "List of potentially habitable exoplanets",
+    "List of nearest exoplanets",
+    "List of exoplanet extremes",
+    "Exoplanet"
+   ]
+  },
+  "astro-510": {
+   "answer": "transmission spectroscopy",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Transmission spectroscopy",
+   "manual": true
+  },
+  "astro-511": {
+   "answer": "secondary eclipse",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Secondary eclipse",
+   "target": "Binary star#Eclipsing binaries"
+  },
+  "astro-512": {
+   "answer": "phase curve",
+   "title": "Phase curve (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Phase_curve_(astronomy)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-513": {
+   "answer": "NASA Exoplanet Archive",
+   "title": "NASA Exoplanet Archive",
+   "url": "https://en.wikipedia.org/wiki/NASA_Exoplanet_Archive",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-514": {
+   "answer": "planet occurrence rate",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Planet",
+    "Neptune",
+    "Planet-hosting star",
+    "Pulsar planet",
+    "Exoplanet"
+   ]
+  },
+  "astro-515": {
+   "answer": "planetary abundance in the Milky Way",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Milky Way",
+    "Galactic astronomy",
+    "Planet",
+    "Sun",
+    "Solar System"
+   ]
+  },
+  "astro-516": {
+   "answer": "hot Jupiter",
+   "title": "Hot Jupiter",
+   "url": "https://en.wikipedia.org/wiki/Hot_Jupiter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-517": {
+   "answer": "local formation of hot Jupiters",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Astronomy",
+    "List of unsolved problems in astronomy",
+    "Outline of astronomy",
+    "Glossary of astronomy",
+    "Sun"
+   ]
+  },
+  "astro-518": {
+   "answer": "planetary migration",
+   "title": "Planetary migration",
+   "url": "https://en.wikipedia.org/wiki/Planetary_migration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-519": {
+   "answer": "super-Earth",
+   "title": "Super-Earth",
+   "url": "https://en.wikipedia.org/wiki/Super-Earth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-520": {
+   "answer": "mini-Neptune",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Mini-Neptune",
+   "manual": true
+  },
+  "astro-521": {
+   "answer": "radius valley",
+   "title": "Small planet radius gap",
+   "url": "https://en.wikipedia.org/wiki/Small_planet_radius_gap",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Radius valley"
+  },
+  "astro-522": {
+   "answer": "rocky exoplanet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Rocky exoplanet",
+   "target": "Terrestrial planet#Extrasolar terrestrial planets"
+  },
+  "astro-523": {
+   "answer": "ultra-short-period planet",
+   "title": "Ultra-short period planet",
+   "url": "https://en.wikipedia.org/wiki/Ultra-short_period_planet",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-524": {
+   "answer": "eccentric Jupiter",
+   "title": "Eccentric Jupiter",
+   "url": "https://en.wikipedia.org/wiki/Eccentric_Jupiter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-525": {
+   "answer": "circumbinary planet",
+   "title": "Circumbinary planet",
+   "url": "https://en.wikipedia.org/wiki/Circumbinary_planet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-526": {
+   "answer": "rogue planet",
+   "title": "Rogue planet",
+   "url": "https://en.wikipedia.org/wiki/Rogue_planet",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-527": {
+   "answer": "M dwarf planet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dwarf planet",
+    "Eris (dwarf planet)",
+    "List of possible dwarf planets",
+    "Orcus (dwarf planet)",
+    "White dwarf"
+   ]
+  },
+  "astro-528": {
+   "answer": "TRAPPIST-1",
+   "title": "TRAPPIST-1",
+   "url": "https://en.wikipedia.org/wiki/TRAPPIST-1",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-529": {
+   "answer": "Proxima Centauri b",
+   "title": "Proxima Centauri b",
+   "url": "https://en.wikipedia.org/wiki/Proxima_Centauri_b",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-530": {
+   "answer": "planetary system architecture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Planetary system",
+    "Solar System",
+    "List of unsolved problems in astronomy",
+    "Formation and evolution of the Solar System",
+    "List of exoplanets and planetary debris around giant stars"
+   ]
+  },
+  "astro-531": {
+   "answer": "resonant chain",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Resonant chain",
+   "manual": true
+  },
+  "astro-532": {
+   "answer": "exoplanet atmosphere",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Exoplanet atmosphere",
+   "target": "Extraterrestrial atmosphere#Exoplanets"
+  },
+  "astro-533": {
+   "answer": "exoplanet haze",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Methods of detecting exoplanets",
+    "K2-18b",
+    "Extraterrestrial atmosphere",
+    "Nancy Grace Roman Space Telescope",
+    "List of terrestrial exoplanet candidates for atmosphere detection"
+   ]
+  },
+  "astro-534": {
+   "answer": "substellar point",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Substellar point",
+   "manual": true
+  },
+  "astro-535": {
+   "answer": "exomoon",
+   "title": "Exomoon",
+   "url": "https://en.wikipedia.org/wiki/Exomoon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-536": {
+   "answer": "debris disc",
+   "title": "Debris disk",
+   "url": "https://en.wikipedia.org/wiki/Debris_disk",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Debris disc"
+  },
+  "astro-537": {
+   "answer": "circumstellar disc",
+   "title": "Circumstellar disc",
+   "url": "https://en.wikipedia.org/wiki/Circumstellar_disc",
+   "via": "answer",
+   "status": "ok"
+  },
+  "astro-538": {
+   "answer": "PDS 70 b",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "PDS 70 b",
+   "manual": true
+  },
+  "astro-539": {
+   "answer": "planet–planet scattering",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Saturn",
+    "Neptune",
+    "Planet Nine",
+    "Uranus",
+    "Solar System"
+   ]
+  },
+  "astro-540": {
+   "answer": "compact multiplanet system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of multiplanetary systems",
+    "List of exoplanets discovered in 2026",
+    "Planetary system",
+    "List of exoplanets discovered in 2025",
+    "List of nearest exoplanets"
+   ]
+  },
+  "astro-541": {
+   "answer": "habitable zone",
+   "title": "Habitable zone",
+   "url": "https://en.wikipedia.org/wiki/Habitable_zone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-542": {
+   "answer": "planetary habitability",
+   "title": "Planetary habitability",
+   "url": "https://en.wikipedia.org/wiki/Planetary_habitability",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-543": {
+   "answer": "extraterrestrial liquid water",
+   "title": "Extraterrestrial liquid water",
+   "url": "https://en.wikipedia.org/wiki/Extraterrestrial_liquid_water",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-544": {
+   "answer": "stellar flare",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Stellar flare",
+   "manual": true
+  },
+  "astro-545": {
+   "answer": "greenhouse effect",
+   "title": "Greenhouse effect",
+   "url": "https://en.wikipedia.org/wiki/Greenhouse_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-546": {
+   "answer": "magnetosphere",
+   "title": "Magnetosphere",
+   "url": "https://en.wikipedia.org/wiki/Magnetosphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-547": {
+   "answer": "continuously habitable zone",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Continuously habitable zone",
+   "manual": true
+  },
+  "astro-548": {
+   "answer": "exomoon habitability",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Habitability of natural satellites",
+    "Exomoon",
+    "List of exomoon candidates",
+    "List of potentially habitable exoplanets",
+    "Planetary habitability"
+   ]
+  },
+  "astro-549": {
+   "answer": "Galactic habitable zone",
+   "title": "Galactic habitable zone",
+   "url": "https://en.wikipedia.org/wiki/Galactic_habitable_zone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-550": {
+   "answer": "Earth analogue",
+   "title": "Earth analog",
+   "url": "https://en.wikipedia.org/wiki/Earth_analog",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Earth analogue"
+  },
+  "astro-551": {
+   "answer": "biosignature",
+   "title": "Biosignature",
+   "url": "https://en.wikipedia.org/wiki/Biosignature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-552": {
+   "answer": "abiotic oxygen",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Great Oxidation Event",
+    "Abiogenesis",
+    "Water",
+    "Extraterrestrial atmosphere",
+    "Europa (moon)"
+   ]
+  },
+  "astro-553": {
+   "answer": "technosignature",
+   "title": "Technosignature",
+   "url": "https://en.wikipedia.org/wiki/Technosignature",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-554": {
+   "answer": "earthshine",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Earthshine",
+   "manual": true
+  },
+  "astro-555": {
+   "answer": "Confidence of Life Detection scale",
+   "title": "Confidence of Life Detection Scale",
+   "url": "https://en.wikipedia.org/wiki/Confidence_of_Life_Detection_Scale",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-556": {
+   "answer": "astrobiology",
+   "title": "Astrobiology",
+   "url": "https://en.wikipedia.org/wiki/Astrobiology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-557": {
+   "answer": "CHNOPS",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "CHNOPS",
+   "target": "Biochemistry#CHNOPS"
+  },
+  "astro-558": {
+   "answer": "extremophile",
+   "title": "Extremophile",
+   "url": "https://en.wikipedia.org/wiki/Extremophile",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-559": {
+   "answer": "abiogenesis",
+   "title": "Abiogenesis",
+   "url": "https://en.wikipedia.org/wiki/Abiogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-560": {
+   "answer": "panspermia",
+   "title": "Panspermia",
+   "url": "https://en.wikipedia.org/wiki/Panspermia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-561": {
+   "answer": "extraterrestrial life",
+   "title": "Extraterrestrial life",
+   "url": "https://en.wikipedia.org/wiki/Extraterrestrial_life",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-562": {
+   "answer": "Viking landers",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Viking lander",
+   "manual": true
+  },
+  "astro-563": {
+   "answer": "planetary protection",
+   "title": "Planetary protection",
+   "url": "https://en.wikipedia.org/wiki/Planetary_protection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-564": {
+   "answer": "Drake equation",
+   "title": "Drake equation",
+   "url": "https://en.wikipedia.org/wiki/Drake_equation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-565": {
+   "answer": "communicative lifetime",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Drake equation",
+    "Fermi paradox",
+    "Astrobiology",
+    "Herbert Spencer",
+    "Photography"
+   ]
+  },
+  "astro-566": {
+   "answer": "Fermi paradox",
+   "title": "Fermi paradox",
+   "url": "https://en.wikipedia.org/wiki/Fermi_paradox",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-567": {
+   "answer": "Great Filter",
+   "title": "Great Filter",
+   "url": "https://en.wikipedia.org/wiki/Great_Filter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-568": {
+   "answer": "SETI",
+   "title": "Search for extraterrestrial intelligence",
+   "url": "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "SETI"
+  },
+  "astro-569": {
+   "answer": "Wow! signal",
+   "title": "Wow! signal",
+   "url": "https://en.wikipedia.org/wiki/Wow!_signal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-570": {
+   "answer": "Arecibo message",
+   "title": "Arecibo message",
+   "url": "https://en.wikipedia.org/wiki/Arecibo_message",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-571": {
+   "answer": "Milky Way",
+   "title": "Milky Way",
+   "url": "https://en.wikipedia.org/wiki/Milky_Way",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-572": {
+   "answer": "Great Rift",
+   "title": "Great Rift (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Great_Rift_(astronomy)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-573": {
+   "answer": "barred spiral galaxy",
+   "title": "Barred spiral galaxy",
+   "url": "https://en.wikipedia.org/wiki/Barred_spiral_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-574": {
+   "answer": "galactic disc",
+   "title": "Galactic disc",
+   "url": "https://en.wikipedia.org/wiki/Galactic_disc",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-575": {
+   "answer": "spiral arm",
+   "title": "Spiral arm",
+   "url": "https://en.wikipedia.org/wiki/Spiral_arm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-576": {
+   "answer": "Galactic bar",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galactic Center",
+    "Barred spiral galaxy",
+    "Spiral galaxy",
+    "Galactic bulge",
+    "Extinction (astronomy)"
+   ]
+  },
+  "astro-577": {
+   "answer": "galactic bulge",
+   "title": "Galactic bulge",
+   "url": "https://en.wikipedia.org/wiki/Galactic_bulge",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-578": {
+   "answer": "galactic halo",
+   "title": "Galactic halo",
+   "url": "https://en.wikipedia.org/wiki/Galactic_halo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-579": {
+   "answer": "Orion Arm",
+   "title": "Orion Arm",
+   "url": "https://en.wikipedia.org/wiki/Orion_Arm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-580": {
+   "answer": "galactic year",
+   "title": "Galactic year",
+   "url": "https://en.wikipedia.org/wiki/Galactic_year",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-581": {
+   "answer": "HI4PI survey",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Interstellar medium"
+   ]
+  },
+  "astro-582": {
+   "answer": "Gaia star catalogue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gaia catalogues",
+    "Star catalogue",
+    "List of astronomical catalogues",
+    "Pleiades",
+    "Gaia (spacecraft)"
+   ]
+  },
+  "astro-583": {
+   "answer": "Milky Way rotation curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy rotation curve",
+    "Dark matter halo",
+    "Glossary of astronomy",
+    "Galactic Center",
+    "Milky Way"
+   ]
+  },
+  "astro-584": {
+   "answer": "Milky Way dark matter halo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter halo",
+    "Galactic halo",
+    "Dark matter",
+    "Galactic astronomy",
+    "Sagittarius A*"
+   ]
+  },
+  "astro-585": {
+   "answer": "Sagittarius A*",
+   "title": "Sagittarius A*",
+   "url": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-586": {
+   "answer": "black hole shadow",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Black hole shadow",
+   "target": "Black hole#Black hole shadow"
+  },
+  "astro-587": {
+   "answer": "star S2",
+   "title": "S2 (star)",
+   "url": "https://en.wikipedia.org/wiki/S2_(star)",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-588": {
+   "answer": "Galactic Centre",
+   "title": "Galactic Center",
+   "url": "https://en.wikipedia.org/wiki/Galactic_Center",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Galactic Centre"
+  },
+  "astro-589": {
+   "answer": "Fermi bubbles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Fermi bubbles",
+   "target": "Galactic Center#Gamma- and X-ray emitting Fermi bubbles"
+  },
+  "astro-590": {
+   "answer": "Milky Way globular cluster system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Globular cluster",
+    "Galactic astronomy",
+    "Open cluster",
+    "Omega Centauri",
+    "Satellite galaxies of the Milky Way"
+   ]
+  },
+  "astro-591": {
+   "answer": "stellar stream",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stellar stream",
+   "target": "Stellar kinematics#Stellar streams"
+  },
+  "astro-592": {
+   "answer": "Milky Way satellite galaxy",
+   "title": "Satellite galaxies of the Milky Way",
+   "url": "https://en.wikipedia.org/wiki/Satellite_galaxies_of_the_Milky_Way",
+   "via": "search",
+   "status": "search-match"
+  },
+  "astro-593": {
+   "answer": "Magellanic Clouds",
+   "title": "Magellanic Clouds",
+   "url": "https://en.wikipedia.org/wiki/Magellanic_Clouds",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-594": {
+   "answer": "Sagittarius Dwarf Spheroidal Galaxy",
+   "title": "Sagittarius Dwarf Spheroidal Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Sagittarius_Dwarf_Spheroidal_Galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-595": {
+   "answer": "Gaia–Enceladus",
+   "title": "Gaia Sausage",
+   "url": "https://en.wikipedia.org/wiki/Gaia_Sausage",
+   "via": "glossary",
+   "status": "ok",
+   "suggestions": [
+    "Gaia Sausage",
+    "Gaia (spacecraft)",
+    "BD+20 2457",
+    "Giants (Greek mythology)",
+    "Messier 2"
+   ],
+   "manual": true
+  },
+  "astro-596": {
+   "answer": "Galactic archaeology",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "from": "Galactic archaeology",
+   "manual": true
+  },
+  "astro-597": {
+   "answer": "virial mass",
+   "title": "Virial mass",
+   "url": "https://en.wikipedia.org/wiki/Virial_mass",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-598": {
+   "answer": "star count",
+   "title": "Star count",
+   "url": "https://en.wikipedia.org/wiki/Star_count",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-599": {
+   "answer": "Local Bubble",
+   "title": "Local Bubble",
+   "url": "https://en.wikipedia.org/wiki/Local_Bubble",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-600": {
+   "answer": "Zone of Avoidance",
+   "title": "Zone of Avoidance",
+   "url": "https://en.wikipedia.org/wiki/Zone_of_Avoidance",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

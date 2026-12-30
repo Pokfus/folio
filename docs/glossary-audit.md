@@ -1,6 +1,19 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2471 · ongoing.** 18,225 terms, 582 complete, 469 in research, 194 blocked, 16,980 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2472 · ongoing.** 18,416 terms, 582 complete, 469 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+
+Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
+
+Sixteen headings date discoveries, observations, announcements or proposals. The other 84 cover natural objects, phenomena, methods or concepts without a single defining date. The NASA Exoplanet Archive citation points to the catalogue itself. The Galactic Centre lies outside the scope of the terrestrial Atlas. Forty-one entries lack a dedicated reference link.
+
+Sixteen cards share an illustration with their glossary entries. The remaining 84 are open after repeat searches returned unrelated results or hit Commons rate limits. Outstanding numbers are 501, 503–507, 509–520, 522–527, 530–537, 539–553, 555–563, 565–570, 574–576, 578–584 and 589–600.
+
+Biology cards `bio-501`–`bio-600` each have one unambiguous glossary match. They add 94 terms to the screening queue and update six shared entries for yeast, conifer, vertebrate, spinal column, bird and mammal. The broader *Mesophyll* entry for `bio-177` gains a third source. Its former alias *spongy mesophyll* now has a separate entry for `bio-576`.
+
+Four headings date fossil evidence and two date published models of transport in plants. The other 94 describe groups of organisms, structures, processes and methods without a single defining date. Eighteen terms lack a dedicated reference article.
+
+The cards share 66 illustrations with their entries, including the existing bird photograph. Repeated searches left 34 cards open for illustration. Commons limited some requests, and other candidates lacked a clear subject match, sufficient resolution or a suitable licence. The outstanding numbers are 503, 506, 508, 510, 521, 524, 536–538, 541–543, 545, 552–553, 557, 559–560, 564–565, 576–577, 581–582, 585–586, 589, 592–596 and 598–599.
 
 Psychology cards `ps-901`–`ps-1000` complete the collection. All 100 have an unambiguous glossary match. The batch adds 93 terms and updates seven existing entries for psychotherapy and branches of psychology. All 100 remain at the screening stage. Card `ps-981` covers implementation science because `ps-007` already asks about applied psychology.
 
@@ -1284,3 +1297,7 @@ Kenoyer dates the combination of animals with writing on Indus seals to about 28
 **Checks since 1.2462.** All 27 revised entries and 20 paired cards passed at 390 and 1280 pixels in light and dark, including keyboard, sources, scrolling, links, available pictures and applicable map controls. There are 121 open references, 20 dated headings and 19 new or improved dates. All 66 date and detail rows have explicit and inferred support, including the latest 16. The three Egyptian cards in 1.2465 have ten rows, correcting the count of eleven in that note. On the integrated branch and unchanged main 2d17e2b23 the same Zakros conversion, unrecognised measurement brackets, 33 false Psychology flags and missing Home tile still fail. The branch has six unrecognised brackets and main has seven. PR run 52782935349 on 38e79207c reported both the date ceiling (2,079 against 1,553) and the difficulty flags before the browser jobs ran. Unchanged main has 2,102 uncovered rows. No thresholds changed.
 
 Of 18,225 entries, 582 are complete, 469 in research, 194 blocked and 16,980 screened only. Objects have 465 complete, 353 in research and 135 screened only. Restored 302 approvals with 595 reassessments left, including 126 blocked. Next in object-010 (7 complete, 32 in research and 1 screened only) are Iron pillar of Delhi, Jagyeongnu and Japanese lacquerware.
+
+**30 December 2026 · 1.2472 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Biology and Astronomy integration.** Merged main 95152bef1 (#1303 and #1304) into c0b38d4be. Compared 15,382 existing cards and 200 additions to the respective parents, including Wikipedia decisions. The integrated ledger links 13,462 of 15,582 cards. Compared all 18,416 terms including 191 additions and ten updates. Kept the previous Mesophyll review in its history and the incoming reassessment open. Verified 1,245 reviews, all assignments and zero register drift across 483 batches. The 245 affected and recently checked popups passed at each width with 54 dates and 1,220 markers. The preceding full sweep on 1.2471 passed at both widths with 667 dates and 8,705 markers per width, including separate checks for multi-link works and line breaks.
+
+Run 52786190904 failed dates, difficulty, phone, the Atlas frame gate and 25 browser suites. All 25 also failed on 2d17e2b23 in 52780536268, which additionally failed whiteboard but passed the frame gate. Full Atlas and both India views exceeded their frame budgets on the PR. The integrated branch leaves 2,166 rows uncited by inference and 1,717 in the reader, compared with 2,189 and 1,741 on 95152bef1. No test limits changed. Continue object-010 at Iron pillar of Delhi.
