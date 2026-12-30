@@ -27028,7 +27028,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Headrest_(furniture)": "Egyptian depictions, c. 2667 – 2648 BCE",
 "Heart_scarab": "Spells attested by c. 1773 – 1650 BCE",
 "Hopae": "Joseon rules, day 1 of the ninth lunar month of 1413",
-"Hotchkiss_gun": "US Army purchase, 1876"
+"Hotchkiss_gun": "US Army purchase, 1876",
+"Hounds_and_jackals": "Late 3rd – early 2nd millennium BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

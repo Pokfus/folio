@@ -18642,10 +18642,10 @@
     "issues": []
   },
   "Hounds_and_jackals": {
-    "reviewedOn": "2026-12-26",
-    "digest": "b6ab8dd07a652c2102f0",
-    "cardDigest": "bbd5c3587df485948511",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "2c659b9f8fcc32cc0c4e",
+    "cardDigest": "ec654b360588b85decc3",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18654,24 +18654,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Dunn-Vaturi discusses modern names and reconstruction. Crist and Abdullayev challenge the origin. Hayes questions the species and interprets the penalty lines. Matched eg-850. The Met’s CC0 Reniseneb set shows both ear shapes. Distributed game, no pin.",
+    "notes": "Checked the Caspian sites and el-Asasif against Crist and Abdullayev, the Met records against Hayes and Carter, and the alternative dates for Amenemhat IV against the Alexandria king list. The early board differs from the set excavated in 1910. Rules and the identification of jackals are uncertain. The Met releases the photograph under CC0. The game has no single site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "b6ab8dd07a652c2102f0",
+        "cardDigest": "bbd5c3587df485948511",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Dunn-Vaturi discusses modern names and reconstruction. Crist and Abdullayev challenge the origin. Hayes questions the species and interprets the penalty lines. Matched eg-850. The Met’s CC0 Reniseneb set shows both ear shapes. Distributed game, no pin.",
+        "issues": []
+      }
+    ]
   },
   "Iapetus_(moon)": {
     "reviewedOn": "2026-12-26",
@@ -18699,10 +18719,10 @@
     "issues": []
   },
   "Ice": {
-    "reviewedOn": "2026-12-26",
-    "digest": "3bd7f032a4f885f9d100",
-    "cardDigest": "2ff4102bff25bacce444",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "28baae50660e64b43c32",
+    "cardDigest": "a8f10d5713a6cba9d3c6",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18711,30 +18731,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Verified the volume minimum and bonding in DiGiacomo et al. via PMC. Replaced the NCBI challenge with OpenStax on the lattice and lake. Compared bio-032 and the geography uses. Mollerus’s CC BY 2.0 photograph shows solid water. No single site.",
+    "notes": "Read the accounts of hydrogen bonding, density, winter ponds, freezing points, frazil and brine pockets. Compared the fresh water and seawater temperatures and checked the conversions. Verified Mollerus’s Canal Park photograph and CC BY 2.0 licence. A phase of water has no historical date or fixed place.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "3bd7f032a4f885f9d100",
+        "cardDigest": "2ff4102bff25bacce444",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Verified the volume minimum and bonding in DiGiacomo et al. via PMC. Replaced the NCBI challenge with OpenStax on the lattice and lake. Compared bio-032 and the geography uses. Mollerus’s CC BY 2.0 photograph shows solid water. No single site.",
+        "issues": []
+      }
+    ]
   },
   "Ice_sheet": {
-    "reviewedOn": "2026-12-26",
-    "digest": "35c0db497598d1cb2cc3",
+    "reviewedOn": "2026-12-30",
+    "digest": "66d41c1f793ac1e7f970",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18743,7 +18783,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -18752,15 +18792,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the NSIDC definition and water shares. NASA gives both 266 and 264 on one page. Used 264 from the explicitly dated 2002–25 series. Compared wh-050 and wh-051. The public domain USGS image illustrates Greenland. Two sheets, no single location.",
+    "notes": "Checked the size threshold, firn, ice streams, current distribution and satellite evidence of mass loss. The measurement series does not date ice sheets. Avoided mixing estimates of annual loss. Checked the NASA image of Greenland, public domain via USGS. Neither a single geographic pin nor an era fits the type.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "35c0db497598d1cb2cc3",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the NSIDC definition and water shares. NASA gives both 266 and 264 on one page. Used 264 from the explicitly dated 2002–25 series. Compared wh-050 and wh-051. The public domain USGS image illustrates Greenland. Two sheets, no single location.",
+        "issues": []
+      }
+    ]
   },
   "Iconostasis": {
     "reviewedOn": "2026-12-26",

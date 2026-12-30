@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2466 · ongoing.** 18,132 terms, 568 complete, 483 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2467 · ongoing.** 18,132 terms, 571 complete, 480 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-009 at Hounds and jackals, Ice and Ice sheet. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-009 at Iconostasis, Imagines maiorum and Impact crater. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1254,3 +1254,7 @@ Of 18,132 entries, 564 are complete, 487 in research, 194 blocked and 16,887 scr
 **30 December 2026 · 1.2466 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, Hemicellulose to Hotchkiss gun.** Two entries remain deliberately undated. Hemicellulose denotes a class of plant carbohydrates and the Onondaga Nation explicitly leaves the Hiawatha Belt’s creation date open. King Taejong’s annals place the proposal on day 21 of lunar month eight in 1413, adoption on day one of month nine, planned distribution from day 11 of month ten and wearing on day one of month twelve. The 1391 precedent and revivals are separate. The American purchase of a Hotchkiss mountain gun in 1876 is distinct from its use at Wounded Knee on 29 December 1890. Checked all four card rows both ways and all four entries on desktop and phone in light and dark, including citations, images and keyboard controls.
 
 Of 18,132 entries, 568 are complete, 483 in research, 194 blocked and 16,887 screened only. Objects have 451 complete, 367 in research and 135 screened only. Restored 288 approvals with 609 reassessments left, including 126 blocked. Next in object-009 (25 complete, 14 in research and 1 screened only) are Hounds and jackals, Ice and Ice sheet.
+
+**30 December 2026 · 1.2467 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, Hounds and jackals through Ice sheet.** The early el-Asasif board has a modelled range of c. 2064–1952 BCE. Finds in Azerbaijan leave the game’s origin open. The set from Reniseneb’s tomb, found in 1910, dates to Amenemhat IV. Kept the Met’s chronology of c. 1814–1805 BCE and the alternative c. 1786–1777 BCE on separate rows. The rules are a reconstruction and even the pointed ears could belong to dogs. All four date rows have explicit and inferred support. Distinguished the density maximum of fresh water from the freezing point of seawater and the salt in pockets of brine. Left both ice headings undated. The satellite series begins in 2002. Checked keyboard use, citations, links, pictures and scrolling at both widths in both themes.
+
+Of 18,132 entries, 571 are complete, 480 in research, 194 blocked and 16,887 screened only. Objects have 454 complete, 364 in research and 135 screened only. Restored 291 approvals with 606 reassessments left, including 126 blocked. Next in object-009 (28 complete, 11 in research and 1 screened only) are Iconostasis, Imagines maiorum and Impact crater.
