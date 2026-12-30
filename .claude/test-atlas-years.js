@@ -240,8 +240,8 @@ const PRESENT = new Date().getUTCFullYear();
     ]) {
       check(id + " covers its 1100 interval and respects both gaps", active(first, id) && active(last, id) && !active(first - 1, id) && !active(last + 1, id));
     }
-    const julianDay = (month, day, gregorian) => {
-      const a = Math.floor((14 - month) / 12), m = month + 12 * a - 3, y = 1100 + 4800 - a;
+    const julianDay = (month, day, gregorian, year = 1100) => {
+      const a = Math.floor((14 - month) / 12), m = month + 12 * a - 3, y = year + 4800 - a;
       return day + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) +
         (gregorian ? -Math.floor(y / 100) + Math.floor(y / 400) - 32045 : -32083);
     };
@@ -275,6 +275,43 @@ const PRESENT = new Date().getUTCFullYear();
     await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
     await view(page, 1100, [-0.72426, 39.86999], 0.6);
     check("Valencia stays out of Personal", await A(page, (c) => !c.alive().some((v) => v.entity === "pol:valencia") && !c.study.tappable("pol:valencia")));
+
+    // The 1000 audit. The 990 source step returns on the same neutral series in 1199.
+    const leon = "pol:kingdom_of_leon", kingdom = H.entities.find((e) => e.id === leon);
+    const intervals = H.steps.filter(([e]) => H.entities[e].id === leon).map(([, a, b]) => [a, b]);
+    check("León has two disjoint runs, with the three later steps intact",
+      JSON.stringify(intervals) === JSON.stringify([[990, 1009], [1199, 1199], [1200, 1200], [1201, 1201]]), JSON.stringify(intervals));
+    check("León reuses the neutral item without a study link or a seat",
+      kingdom && kingdom.unlinked && !kingdom.cards.length && kingdom.qid === "Q175276" && !H.cities.some((v) => v.entity === leon));
+    check("León and Castile is a different state in 1100", active(1100, "leon_castile") && !active(1100, "kingdom_of_leon"));
+    const j = (m, d) => julianDay(m, d, false, 1000), g = (m, d) => julianDay(m, d, true, 1000);
+    check("1000 has a Julian leap day and the offset changes from five to six days",
+      j(1, 1) === g(1, 6) && j(2, 29) === g(3, 6) && j(3, 1) === g(3, 7) && j(12, 25) === g(12, 31));
+    await A(page, (c) => c.study.setMode("map"));
+    for (const year of [989, 990, 1009, 1010, 1000]) {
+      await view(page, year, [-5.57032, 42.60003], 1.15);
+      const here = await A(page, (c) => { const [w, h] = c.frame(); return c.probeAt(w / 2, h / 2); });
+      check("León ground at the source edge in " + year, here.land && (here.state || null) ===
+        (year >= 990 && year <= 1009 ? leon : null), JSON.stringify(here));
+    }
+    const input = page.locator(".atlas2-rail-year");
+    for (const value of ["0999", "1000", "1001", "999", "1000"]) {
+      await input.fill(value);
+      await input.press("Enter");
+      await page.waitForFunction((y) => document.querySelector(".atlas2").__atlas2.year() === y, Number(value), { timeout: 5000 }).catch(() => {});
+      check("the year rail accepts " + value, await A(page, (c) => c.year()) === Number(value));
+    }
+    await input.blur();
+    await view(page, 1000, [-5.57032, 42.60003], 1.15);
+    check("León has a title in Standard", await A(page, (c, id) => c.labelsLive().some((l) => l.p.id === id), leon));
+    const box = await page.locator(".atlas2-canvas").boundingBox();
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    await page.waitForFunction(() => document.querySelector(".atlas2").__atlas2.card().open, null, { timeout: 5000 }).catch(() => {});
+    check("León opens a named popup without a study card", await A(page, (c, id) => c.selectedId() === id && c.card().open &&
+      c.card().id === id && c.card().title === "Kingdom of León" && !document.querySelector(".atlas2-card .atlas2-study-card"), leon));
+    await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
+    await view(page, 1000, [-5.57032, 42.60003], 1.15);
+    check("León is absent in Personal", await A(page, (c, id) => !c.alive().some((v) => v.entity === id) && !c.study.tappable(id), leon));
 
     console.log("\n\x1b[1m6  the Personal Atlas, nothing studied\x1b[0m");
     await A(page, (c) => c.study.setMode("personal")); s = await view(page, Y, BAT.at, 2);

@@ -1,0 +1,86 @@
+{
+  "steps": {
+    "before": 5534,
+    "installed": 5535,
+    "renumbered": 3415,
+    "added": [
+      [
+        "pol:kingdom_of_leon",
+        990,
+        1009
+      ]
+    ],
+    "removed": [],
+    "changed": 0
+  },
+  "approved": {
+    "i": 1912,
+    "hash": "4b771c0abf4afabbe779ff20c09625255c03491cdf7e46e2740e0d47dfb5be5b",
+    "n": 6,
+    "km2": 130349,
+    "anchor": [
+      -6.1655,
+      42.11775
+    ],
+    "cls": 1
+  },
+  "trial_match": true,
+  "entities": 1,
+  "seats": [
+    129,
+    129,
+    true
+  ],
+  "years": [
+    990,
+    991,
+    992,
+    993,
+    994,
+    995,
+    996,
+    997,
+    998,
+    999,
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009
+  ],
+  "index_changes": 1,
+  "index_capitals_same": true,
+  "counts": [
+    {
+      "vertices": 613540,
+      "arcs": 160568,
+      "faces": 5083,
+      "entities": 791,
+      "steps": 5534
+    },
+    {
+      "vertices": 613590,
+      "arcs": 160578,
+      "faces": 5084,
+      "entities": 791,
+      "steps": 5535
+    }
+  ],
+  "index_counts": [
+    {
+      "polities": 705,
+      "ranges": 965,
+      "capitals": 129
+    },
+    {
+      "polities": 705,
+      "ranges": 966,
+      "capitals": 129
+    }
+  ]
+}

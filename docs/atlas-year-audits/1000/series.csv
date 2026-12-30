@@ -1,0 +1,692 @@
+key,label,cliopatria,years,pool,links,yearsWhy,exceptYears,rowsAt,coast,sites,snapshot,nestedIn,capitalFrom,borrowNote,unlinked,by
+rome,Rome,"[""Roman Republic"",""Roman Empire"",""Western Roman Empire""]","[-500,476]",linked,"[""rm-091"",""rm-152"",""rm-153"",""rm-156"",""rm-158"",""rm-159"",""rm-162"",""rm-186"",""rm-209"",""rm-234"",""rm-237"",""rm-240"",""rm-245"",""rm-249"",""rm-255"",""rm-262"",""rm-263"",""rm-265"",""rm-292"",""rm-310"",""rm-333"",""rm-350"",""wh-340"",""wh-354"",""wh-358""]",,,,,,,,,,,
+roman_kingdom,Roman Kingdom,"[""Roman Kingdom""]","[-753,-481]",linked,"[""rm-046"",""rm-091"",""wh-339"",""wh-340""]",,,,,,,,,,,
+carthage,Carthage,"[""Carthage""]","[-650,-146]",linked,"[""gr-448"",""rm-182"",""rm-186"",""rm-209"",""rm-234""]",,,,,,,,,,,
+shang,Shang,"[""Shang Dynasty""]",,linked,"[""cnh-066"",""cnh-103"",""wh-245""]",,,,,,,,,,,
+achaemenid,Achaemenid Empire,"[""Achaemenid Empire""]",,linked,"[""gr-381"",""gr-383"",""wh-301"",""wh-310"",""wh-319""]",,,,,,,,,,,
+bosporus,Bosporan Kingdom,"[""Cimmerian Bosporus""]",,linked,"[""ru-010""]",,,,,,,,,,,
+japan,Empire of Japan,"[""Empire of Japan""]",,linked,"[""ww2-081"",""ww2-096"",""ww2-100""]",,,,,,,,,,,
+nanyue,Nanyue,"[""Nanyue""]",,linked,"[""cnh-232""]",,,,,,,,,,,
+ptolemaic,Ptolemaic Egypt,"[""Ptolemaic Kingdom""]",,linked,"[""gr-767""]",,,,,,,,,,,
+macedon,Macedon,"[""Macedonian Empire"",""Antigonid Dynasty"",""Antigonid Macedonia""]",,linked,"[""gr-755"",""gr-770"",""rm-240"",""rm-249"",""wh-310""]",,,,,,,,,,,
+bactria,Graeco-Bactria,"[""Greco-Bactrian Kingdom""]",,linked,"[""gr-783""]",,,,,,,,,,,
+mongol,Mongol Empire,"[""Mongol Empire""]",,linked,"[""ru-091"",""wh-594""]",,,,,,,,,,,
+aztec,Aztec Empire,"[""Aztec Triple Alliance""]",,linked,"[""wh-605""]",,,,,,,,,,,
+inca,Inca Empire,"[""Inca Empire""]",,linked,"[""wh-612""]",,,,,,,,,,,
+volga_bulgaria,Volga Bulgaria,"[""Volga Bulgaria""]",,linked,"[""ru-015""]",,,,,,,,,,,
+rus,Kievan Rus',"[""Rus'"",""Kievan Rus'""]",,linked,"[""ru-036"",""wh-448""]",,,,,,,,,,,
+seleucid,Seleucid Empire,"[""Seleucid Empire""]",,linked,"[""gr-769"",""rm-245""]",,,,,,,,,,,
+pontus,Pontus,"[""Kingdom of Pontus""]",,linked,"[""rm-310"",""rm-333""]",,,,,,,,,,,
+numidia,Numidia,"[""Kingdom of Numidia""]",,linked,"[""rm-292""]",,,,,,,,,,,
+achaean_league,Achaean League,"[""Achaean League""]",,linked,"[""rm-255""]",,,,,,,,,,,
+lydia,Lydia,"[""Lydia""]",,linked,"[""gr-383"",""wh-297""]",,,,,,,,,,,
+etruscans,Etruria,"[""Etruscans""]",,linked,"[""rm-022"",""rm-158""]",,,,,,,,,,,
+illyria,Illyrian kingdom,"[""Illyrian Kingdom""]",,linked,"[""rm-237""]",,,,,,,,,,,
+peloponnesian_league,Peloponnesian League,"[""Peloponnesian League""]",,linked,"[""gr-561""]",,,,,,,,,,,
+athenian_league,Second Athenian League,"[""Second Athenian League""]",,linked,"[""gr-676""]",,,,,,,,,,,
+qin,Qin,"[""Qin"",""Qin Dynasty""]",,linked,"[""cnh-155"",""cnh-164"",""cnh-170"",""cnh-188"",""cnh-191"",""cnh-205"",""wh-405""]",,,,,,,,,,,
+han_state,Han (state),"[""Han""]",,linked,"[""cnh-164"",""cnh-188""]",,,,,,,,,,,
+zhao,Zhao,"[""Zhao""]",,linked,"[""cnh-164"",""cnh-188""]",,,,,,,,,,,
+wei,Wei,"[""Wei""]",,linked,"[""cnh-164"",""cnh-188""]",,,,,,,,,,,
+chu,Chu,"[""Chu""]",,linked,"[""cnh-154"",""cnh-164"",""cnh-188""]",,,,,,,,,,,
+yan,Yan,"[""Yan""]",,linked,"[""cnh-164"",""cnh-188"",""ko-056""]",,,,,,,,,,,
+qi,Qi,"[""Qi""]",,linked,"[""cnh-152"",""cnh-164"",""cnh-188""]",,,,,,,,,,,
+han,Han dynasty,"[""Han Dynasty""]",,linked,"[""cnh-213"",""cnh-224"",""cnh-253"",""wh-408""]",,,,,,,,,,,
+xiongnu,Xiongnu,"[""Xiongnu""]","[-208,90]",linked,"[""cnh-224""]","2026-12-06, the year audit of 100 CE (finding A1g, the owner's decision 2): the series ends with 90 CE, so the state is gone from 91, the year the northern chanyu was beaten and fled — Hou Hanshu 90: the Xianbei ""moved in and held his land"" (鮮卑因此轉徙據其地, https://zh.wikisource.org/wiki/後漢書/卷90). Cliopatria v0.2.0 draws the Xiongnu over central Mongolia to 105 (row 91..105, 1.44 million km²) and a remnant in Dzungaria to 153 (rows 106..126, 127..153); the Xianbei (unlinked-series.json) cover the years after. -208 is the first row's own start.",,,,,,,,,,
+western_jin,Western Jin,"[""Western Jin""]",,linked,"[""cnh-293"",""cnh-295"",""cnh-313""]",,,,,,,,,,,
+eastern_wu,Eastern Wu,"[""Eastern Wu""]",,linked,"[""cnh-284"",""cnh-295""]",,,,,,,,,,,
+rashidun,Rashidun Caliphate,"[""Rashidun Caliphate""]",,linked,"[""wh-462"",""wh-463""]",,,,,,,,,,,
+byzantium,Eastern Roman Empire,"[""Eastern Roman Empire"",""Byzantine Empire""]","[395,1474]",linked,"[""wh-436"",""wh-463""]",,"[1300,1300]","[[1300,1300,1300,""Byzantine Empire""]]",,,,,,,,
+sasanian,Sasanian Empire,"[""Sasanian Empire""]",,linked,"[""rm-553"",""wh-463""]",,,,,,,,,,,
+normandy,Normandy,"[""Duchy of Normandy""]","[922,1071]",linked,"[""wh-504""]",,,"[[1100,1105,1100,""Norman England""]]",,,,,,,,
+england,England,"[""Kingdom of England""]","[936,1706]",linked,"[""wh-504"",""wh-518"",""fl-021"",""fd-021""]",,"[[1300,1300],[1399,1401]]","[[1100,1105,1100,""Norman England""],[1200,1200,1200,""Angevin Empire""],[1300,1300,1300,""Kingdom of England""],[1399,1401]]",,,,,,,,
+france,France,"[""Kingdom of France""]",,linked,"[""wh-518""]",,,,,,,,,,,
+usa,United States,"[""United States of America""]","[1776,1802]",linked,"[""us-071"",""us-072""]",,,,,,,,,,,
+italy,Italy,"[""Kingdom of Italy""]","[1861,1946]",linked,"[""ww2-042""]",,,,,,,,,,,
+italian_africa,Italian Africa,"[""Italian Africa""]",,linked,"[""ww2-042""]",,,,,,,,,,,
+ethiopia,Ethiopian Empire,"[""Ethiopian Empire""]","[1900,1935]",linked,"[""ww2-042""]",,,,,,,,,,,
+roc,Republic of China,"[""Republic of China""]","[1912,1949]",linked,"[""ww2-096""]",,,,,,,,,,,
+ccp,Chinese Communist base areas,"[""Communist Party of China""]",,linked,"[""ww2-096""]",,,,,,,,,,,
+ussr,Soviet Union,"[""Union of Soviet Socialist Republics""]","[1922,1945]",linked,"[""ww2-100"",""ww2-159""]",,,,,,,,,,,
+mongolia_pr,Mongolian People's Republic,"[""Mongolian People's Republic""]","[1926,1945]",linked,"[""ww2-100""]",,,,,,,,,,,
+finland,Finland,"[""Republic of Finland""]","[1918,1945]",linked,"[""ww2-008"",""ww2-159""]",,,,,,,,,,,
+sumer,Sumer,"[""Sumerian City-States""]",,linked,"[""wh-172""]",,,,,,,,,,,
+mycenaean,Mycenaean Greece,"[""Mycenaean Greece""]",,linked,"[""gr-056""]",,,,,,,,,,,
+scythia,Scythia,"[""Scythia""]",,linked,"[""ru-005""]",,,,,,,,,,,
+galatia,Galatia,"[""Galatia""]",,linked,"[""gr-788""]",,,,,,,,,,,
+gothia,Gothia,"[""Gothia""]",,linked,"[""ru-011""]",,,,,,,,,,,
+huns,Huns,"[""Huns"",""Hunnic Empire""]","[106,468]",linked,"[""ru-012""]",,,,,,,,,,,
+avars,Avars,"[""Avar Khaganate""]",,linked,"[""ru-013""]",,,,,,,,,,,
+old_great_bulgaria,Old Great Bulgaria,"[""Old Great Bulgaria""]",,linked,"[""ru-014""]",,,,,,,,,,,
+khazaria,Khazaria,"[""Khazaria""]",,linked,"[""ru-016""]",,,,,,,,,,,
+magyars,Magyars,"[""Magyars""]",,linked,"[""ru-019""]",,,,,,,,,,,
+zhou,Zhou,"[""Zhou Dynasty"",""Later Zhou""]","[-1046,-256]",linked,"[""cnh-111"",""wh-251"",""wh-396""]",,,,,,,,,,,
+indo_greeks,Indo-Greek kingdom,"[""Indo-Greeks""]",,linked,"[""gr-784"",""wh-390""]",,,,,,,,,,,
+venice,Venice,"[""Republic of Venice""]",,linked,"[""wh-622""]",,,,,,,,,,,
+genoa,Genoa,"[""Republic of Genoa""]","[1010,1795]",linked,"[""wh-622""]",,"[1300,1300]","[[1300,1300,1300,""Republic of Genoa""]]",,,,,,,,
+pisa,Pisa,"[""Republic of Pisa""]",,linked,"[""wh-622""]",,,,,,,,,,,
+florence,Florence,"[""Republic of Florence""]",,linked,"[""wh-622"",""wh-624""]",,,,,,,,,,,
+milan,Milan,"[""Duchy of Milan""]",,linked,"[""wh-622""]",,,,,,,,,,,
+papal_states,Papal States,"[""Papal States""]",,linked,"[""wh-622""]",,,,,,,,,,,
+savoy,Savoy,"[""County of Savoy""]",,linked,"[""wh-622""]",,,,,,,,,,,
+cyclades,Cyclades,,,linked,"[""gr-002""]",,,,"{""country"":""Greece"",""points"":[[25.4,37.05],[25.15,37.08],[24.42,36.72],[24.92,37.44],[25.15,37.6],[24.85,37.85],[25.3,36.72],[25.88,36.83],[25.43,36.4],[24.33,37.63],[24.42,37.4],[24.48,37.16],[24.7,36.97],[25.35,37.45]]}",,,,,,,
+crete,Crete,,,linked,"[""gr-006"",""gr-047"",""wh-262""]",,,,"{""country"":""Greece"",""points"":[[24.9,35.2]]}",,,,,,,
+yangshao,Yangshao culture,,,linked,"[""cnh-045"",""wh-147""]",,,,,yangshao,,,,,,
+longshan,Longshan culture,,,linked,"[""cnh-050"",""wh-148""]",,,,,longshan,,,,,,
+akkad,Akkadian Empire,"[""Akkadian Empire""]",,linked,"[""wh-185""]",,,,,,,,,,,
+elam,Elam,"[""Elam""]",,linked,"[""wh-199""]",,,,,,,,,,,
+mitanni,Mitanni,"[""Mitanni""]",,linked,"[""wh-200""]",,,,,,,,,,,
+neo_assyria,Neo-Assyrian Empire,"[""Neo-Assyrian Empire""]",,linked,"[""wh-282""]",,,,,,,,,,,
+neo_babylonia,Neo-Babylonian Empire,"[""Neo-Babylonian Empire""]",,linked,"[""wh-286""]",,,,,,,,,,,
+israel,Kingdom of Israel,"[""Kingdom of Israel""]",,linked,"[""wh-290""]",,,,,,,,,,,
+judah,Kingdom of Judah,"[""Kingdom of Judah""]",,linked,"[""wh-290""]",,,,,,,,,,,
+urartu,Urartu,"[""Kingdom of Urartu""]",,linked,"[""wh-296""]",,,,,,,,,,,
+maurya,Maurya Empire,"[""Maurya Empire""]",,linked,"[""wh-383""]",,,,,,,,,,,
+kushan,Kushan Empire,"[""Kushan Empire""]",,linked,"[""wh-391""]",,,,,,,,,,,
+gupta,Gupta Empire,"[""Gupta Empire""]",,linked,"[""wh-393""]",,,,,,,,,,,
+kush,Kingdom of Kush,"[""Kingdom of Kush""]",,linked,"[""wh-416""]",,,,,,,,,,,
+aksum,Kingdom of Aksum,"[""Kingdom of Axum""]",,linked,"[""wh-418""]",,,,,,,,,,,
+bulgaria_first,First Bulgarian Empire,"[""First Bulgarian Empire""]",,linked,"[""wh-449""]",,,,,,,,,,,
+georgia,Kingdom of Georgia,"[""Kingdom of Georgia""]","[1010,1800]",linked,"[""wh-454"",""ru-810"",""ru-371""]",,,,,,,,,,,
+umayyad,Umayyad Caliphate,"[""Umayyad Caliphate""]",,linked,"[""wh-465""]",,,,,,,,,,,
+abbasid,Abbasid Caliphate,"[""Abbasid Caliphate""]",,linked,"[""wh-469""]",,,,,,,,,,,
+fatimid,Fatimid Caliphate,"[""Fatimid Caliphate""]",,linked,"[""wh-478""]",,,,,,,,,,,
+seljuk,Seljuk Empire,"[""Great Seljuk Empire""]",,linked,"[""wh-483""]",,"[1194,1201]",,,,,,,,,
+mamluk_egypt,Mamluk Sultanate,"[""Mamluk Sultanate""]",,linked,"[""wh-485""]",,,,,,,,,,,
+estonia_1918,Estonia,"[""Estonia""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+latvia_1918,Latvia,"[""Republic of Latvia""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+lithuania_1918,Lithuania,"[""Kingdom of Lithuania""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+poland_1918,Second Polish Republic,"[""Second Polish Republic""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+czechoslovakia,Czechoslovakia,"[""Czechoslovakia""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+austria_1918,Republic of Austria,"[""Republic of Austria""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+hungary_1918,Hungarian Republic,"[""Hungarian Republic""]",,linked,"[""ww2-008""]",,,,,,,,,,,
+weimar,Weimar Republic,"[""Weimar Republic""]","[1918,1933]",linked,"[""ww2-015""]",,,,,,,,,,,
+wiman_joseon,Wiman Joseon,"[""Gojoseon""]",,linked,"[""ko-054""]",,,,,,,,,,,
+baekje,Baekje,"[""Baekje""]",,linked,"[""jp-054""]",,,,,,,,,,,
+jin_state,Jin,"[""Jin""]",,linked,"[""cnh-153""]",,,,,,,,,,,
+lu,Lu,"[""Lu""]",,linked,"[""cnh-156""]",,,,,,,,,,,
+song_state,Song,"[""Song""]",,linked,"[""cnh-157""]",,,,,,,,,,,
+yue,Yue,"[""Yue""]",,linked,"[""cnh-158""]",,,,,,,,,,,
+xin,Xin dynasty,"[""Xin Dynasty""]",,linked,"[""cnh-245""]",,,,,,,,,,,
+sui,Sui dynasty,"[""Sui Dynasty""]",,linked,"[""wh-521""]",,,,,,,,,,,
+tang,Tang dynasty,"[""Tang Dynasty""]",,linked,"[""wh-523""]",,,,,,,,,,,
+song,Song dynasty,"[""Northern Song"",""Southern Song""]",,linked,"[""wh-528"",""cnh-419"",""cnh-421"",""cnh-445"",""cnh-446""]",,,,,,,,,,,
+yuan,Yuan dynasty,"[""Yuan Dynasty""]",,linked,"[""wh-535""]",,,,,,,,,,,
+goryeo,Goryeo,"[""Goryeo""]",,linked,"[""wh-540""]",,,,,,,,,,,
+kamakura,Kamakura shogunate,"[""Kamakura Shogunate""]",,linked,"[""wh-545""]",,,,,,,,,,,
+chola,Chola dynasty,"[""Chola Empire""]",,linked,"[""wh-547""]",,,,,,,,,,,
+delhi_sultanate,Delhi Sultanate,"[""(Delhi Sultanate)""]",,linked,"[""wh-548"",""in-333"",""in-334""]",,,,,,,,,,,
+vijayanagara,Vijayanagara Empire,"[""Vijayanagara Empire""]",,linked,"[""wh-549""]",,,,,,,,,,,
+srivijaya,Srivijaya,"[""Srivijaya""]",,linked,"[""wh-554""]",,,,,,,,,,,
+majapahit,Majapahit,"[""Majapahit""]","[1294,1518]",linked,"[""wh-555""]",,"[1300,1300]","[[1300,1300,1300,""Majapahit""]]",,,,,,,,
+khmer,Khmer Empire,"[""Khmer Empire""]","[802,1431]",linked,"[""wh-556""]",,,,,,,,,,,
+pagan,Pagan Kingdom,"[""Pagan Kingdom""]",,linked,"[""wh-558""]",,,,,,,,,,,
+dai_viet,Dai Viet,"[""Ngô Dynasty""]",,linked,"[""wh-559"",""cnh-798""]",,,,,,,,,,,
+pergamon,Attalid dynasty,"[""Kingdom of Pergamon""]",,linked,"[""gr-789""]",,,,,,,,,,,
+malacca,Malacca Sultanate,"[""Sultanate of Malacca""]","[1409,1511]",linked,"[""wh-565""]",,,,,,,,,,,
+ghana_empire,Ghana Empire,"[""Ghana Empire""]",,linked,"[""wh-566""]",,,,,,,,,,,
+mali,Mali Empire,"[""Mali Empire""]",,linked,"[""wh-568""]",,,,,,,,,,,
+songhai,Songhai Empire,"[""Songhai Empire""]",,linked,"[""wh-572""]",,"[1595,1608]",,,,,,,,,
+kanem_bornu,Kanem-Bornu,"[""Empire of Kanem"",""Bornu Empire""]",,linked,"[""wh-573""]",,,,,,,,,,,
+kongo,Kingdom of Kongo,"[""Kingdom of Kongo""]",,linked,"[""wh-580""]",,,,,,,,,,,
+zagwe,Zagwe dynasty,"[""Zagwe dynasty""]",,linked,"[""wh-581""]",,,,,,,,,,,
+makuria,Makuria,"[""Makuria""]",,linked,"[""wh-585""]",,,,,,,,,,,
+golden_horde,Golden Horde,"[""Golden Horde""]","[1242,1502]",linked,"[""wh-598""]",,,,,,,,,,,
+spanish_empire,Spanish Empire,"[""(Spanish Empire)""]",,linked,"[""wh-674""]",,"[[1600,1608],[1700,1701],[1800,1802],[1920,1920]]",,,,,,,,,
+portuguese_empire,Portuguese Empire,"[""(Portuguese Empire)""]",,linked,"[""wh-675""]",,"[[1600,1608],[1700,1705],[1800,1802]]",,,,,,,,,
+ottoman,Ottoman Empire,"[""Ottoman Empire""]",,linked,"[""wh-687""]",,,,,,,,,,,
+safavid,Safavid Empire,"[""Safavid Dynasty""]",,linked,"[""wh-695""]",,,,,,,,,,,
+mughal,Mughal Empire,"[""Mughal Empire""]",,linked,"[""wh-699""]",,,,,,,,,,,
+maratha,Maratha Empire,"[""Maratha Empire""]",,linked,"[""wh-707""]",,,,,,,,,,,
+crimean_khanate,Crimean Khanate,"[""Crimean Khanate""]",,linked,"[""wh-710""]",,,,,,,,,,,
+ming,Ming dynasty,"[""Ming Dynasty""]",,linked,"[""wh-711"",""cnh-798"",""cnh-509""]",,,,,,,,,,,
+qing,Qing dynasty,"[""Later Jin Dynasty"",""Qing Dynasty""]",,linked,"[""wh-716""]",,,,,,,,,,,
+tokugawa,Tokugawa shogunate,"[""Tokugawa Shogunate""]",,linked,"[""wh-723""]",,"[1600,1602]",,,,,,,,,
+ashanti,Ashanti Empire,"[""Ashanti Empire""]",,linked,"[""wh-738""]",,,,,,,,,,,
+austria_hungary,Austria-Hungary,"[""Austria-Hungary""]",,linked,"[""wh-807""]",,,,,,,,,,,
+novgorod,Novgorod Republic,"[""Novgorod Republic""]","[1136,1478]",linked,"[""ru-076""]",,,,,,,,,,,
+vladimir_suzdal,Vladimir-Suzdal,"[""Principality of Rostov-Suzdal"",""Principality of Vladimir-Suzdal""]",,linked,"[""ru-079""]",,,,,,,,,,,
+galicia_volhynia,Galicia–Volhynia,"[""Principality of Galicia-Volhynia"",""Galicia-Volhynia""]",,linked,"[""ru-083""]",,,,,,,,,,,
+polotsk,Principality of Polotsk,"[""Principality of Polotsky""]",,linked,"[""ru-084""]",,,,,,,,,,,
+chernigov,Principality of Chernigov,"[""Principality of Chernigov""]",,linked,"[""ru-085""]",,,,,,,,,,,
+cao_wei,Cao Wei,"[""Cao Wei""]",,linked,"[""cnh-277""]",,,,,,,,,,,
+shu_han,Shu Han,"[""Shu Han""]",,linked,"[""cnh-279""]",,,,,,,,,,,
+han_zhao,Han-Zhao,"[""Former Zhao""]",,linked,"[""cnh-305""]",,,,,,,,,,,
+former_yan,Former Yan,"[""Former Yan""]",,linked,"[""cnh-307""]",,,,,,,,,,,
+former_qin,Former Qin,"[""Former Qin""]",,linked,"[""cnh-308""]",,,,,,,,,,,
+liu_song,Liu Song,"[""Liu Song Dynasty""]",,linked,"[""cnh-324""]",,,,,,,,,,,
+southern_qi,Southern Qi,"[""Southern Qi""]",,linked,"[""cnh-325""]",,,,,,,,,,,
+liang,Liang dynasty,"[""Liang Dynasty""]",,linked,"[""cnh-326""]",,,,,,,,,,,
+chen,Chen dynasty,"[""Chen Dynasty""]",,linked,"[""cnh-329""]",,,,,,,,,,,
+northern_wei,Northern Wei,"[""Northern Wei""]",,linked,"[""cnh-330""]",,,,,,,,,,,
+gallic_empire,Gallic Empire,"[""Gallic Empire""]","[260,274]",linked,"[""rm-559""]",,,,,,,,,,,
+palmyra,Palmyrene Empire,"[""Palmyrene Empire""]",,linked,"[""rm-561""]",,,,,,,,,,,
+eastern_wei,Eastern Wei,"[""Eastern Wei""]",,linked,"[""cnh-338""]",,,,,,,,,,,
+northern_zhou,Northern Zhou,"[""Northern Zhou""]",,linked,"[""cnh-339""]",,,,,,,,,,,
+uk_1920,United Kingdom,"[""Kingdom of Great Britain""]","[1920,1920]",linked,[],,,,,,True,,,,,
+british_africa_1920,British Africa,"[""British Africa""]","[1920,1920]",linked,[],,,,,,True,,,,,
+australia_1920,Australia,"[""Commonwealth of Australia""]","[1920,1920]",linked,[],,,,,,True,,,,,
+canada_1920,Canada,"[""Canada""]",,linked,[],,,"[[1920,1920,1932]]",,,True,,,,,
+new_zealand_1920,New Zealand,"[""New Zealand""]",,linked,[],,,"[[1920,1920,1948]]",,,True,,,,,
+south_africa_1920,Union of South Africa,"[""South Africa""]",,linked,[],,,"[[1920,1920,1932]]",,,True,,,,,
+haiti_1920,Haiti,"[""Republic of Haiti""]",,linked,[],,,"[[1920,1920,1936]]",,,True,,,,,
+dominican_1920,Dominican Republic,"[""Dominican Republic""]",,linked,[],,,"[[1920,1920,1924]]",,,True,,,,,
+france_1920,France,"[""French Third Republic""]","[1920,1920]",linked,[],,,,,,True,,,,,
+french_africa_1920,French Africa,"[""French Africa""]","[1920,1920]",linked,[],,,,,,True,,,,,
+french_indochina_1920,French Indochina,"[""French Indochina""]","[1920,1920]",linked,[],,,,,,True,,,,,
+french_levant_1920,French Mandate for Syria and Lebanon,"[""French Mandate for Syria and Lebanon""]","[1920,1920]",linked,[],,,,,,True,,,,,
+belgium_1920,Belgium,"[""Kingdom of Belgium""]","[1920,1920]",linked,[],,,,,,True,,,,,
+belgian_congo_1920,Belgian Congo,"[""Belgian Congo""]","[1920,1920]",linked,[],,,,,,True,,,,,
+netherlands_1920,Netherlands,"[""Netherlands""]","[1920,1920]",linked,[],,,,,,True,,,,,
+dutch_east_indies_1920,Dutch East Indies,"[""Dutch East Indies""]","[1920,1920]",linked,[],,,,,,True,,,,,
+netherlands_antilles_1920,Netherlands Antilles,"[""Netherlands Antilles""]","[1920,1920]",linked,[],,,,,,True,,,,,
+denmark_1920,Denmark,"[""Denmark-Norway""]","[1920,1920]",linked,[],,,,,,True,,,,,
+iceland_1920,Iceland,"[""Kingdom of Iceland""]","[1920,1920]",linked,[],,,,,,True,"[""denmark_1920""]",,,,
+norway_1920,Norway,"[""Kingdom of Norway""]","[1920,1920]",linked,[],,,,,,True,,,,,
+sweden_1920,Sweden,"[""Kingdom of Sweden""]","[1920,1920]",linked,[],,,,,,True,,,,,
+switzerland_1920,Switzerland,"[""Swiss Confederation""]","[1920,1920]",linked,[],,,,,,True,,,,,
+luxembourg_1920,Luxembourg,"[""Luxembourg""]","[1920,1920]",linked,[],,,,,,True,,,,,
+monaco_1920,Monaco,"[""Kingdom of Monaco""]","[1920,1920]",linked,[],,,,,,True,,,,,
+andorra_1920,Andorra,"[""Principality of Andorra""]","[1920,1920]",linked,[],,,,,,True,,,,,
+danzig_1920,Free City of Danzig,"[""Free City of Danzig""]","[1920,1920]",linked,[],,,,,,True,,,,,
+portugal_1920,Portugal,"[""Portuguese Republic""]","[1920,1920]",linked,[],,,,,,True,,,,,
+romania_1920,Romania,"[""Kingdom of Romania""]","[1920,1920]",linked,[],,,,,,True,,,,,
+bulgaria_1920,Bulgaria,"[""Principality of Bulgaria""]","[1920,1920]",linked,[],,,,,,True,,,,,
+albania_1920,Albania,"[""Albania""]","[1920,1920]",linked,[],,,,,,True,,,,,
+greece_1920,Greece,"[""First Hellenic Republic""]","[1920,1920]",linked,[],,,,,,True,,,,,
+yugoslavia_1920,"Kingdom of the Serbs, Croats and Slovenes","[""Yugoslavia""]","[1920,1920]",linked,[],,,,,,True,,,,,
+georgia_1920,Georgia,"[""Georgia""]","[1920,1920]",linked,[],,,,,,True,,,,,
+soviet_1920,Soviet Russia,"[""Republics of the Soviet Union""]","[1920,1920]",linked,[],,,,,,True,,,,,
+persia_1920,Persia,"[""Qajar Dynasty""]","[1920,1920]",linked,[],,,,,,True,,,,,
+afghanistan_1920,Afghanistan,"[""Emirate of Afghanistan""]","[1920,1920]",linked,[],,,,,,True,,,,,
+hejaz_1920,Hejaz,"[""Kingdom of Hejaz""]","[1920,1920]",linked,[],,,,,,True,,,,,
+nejd_1920,Nejd,"[""Emirate of Nejd""]","[1920,1920]",linked,[],,,,,,True,,,,,
+jabal_shammar_1920,Jabal Shammar,"[""Emirate of Jabal Shammar""]","[1920,1920]",linked,[],,,,,,True,,,,,
+asir_1920,Asir,"[""Asir""]","[1920,1920]",linked,[],,,,,,True,,,,,
+north_yemen_1920,Yemen,"[""North Yemen""]","[1920,1920]",linked,[],,,,,,True,,,,,
+muscat_1920,Muscat and Oman,"[""Sultanate of Muscat and Oman""]","[1920,1920]",linked,[],,,,,,True,,,,,
+tibet_1920,Tibet,"[""Tibet""]","[1920,1920]",linked,[],,,,,,True,,,,,
+nepal_1920,Nepal,"[""Nepal""]","[1920,1920]",linked,[],,,,,,True,,,,,
+bhutan_1920,Bhutan,"[""Kingdom of Bhutan""]","[1920,1920]",linked,[],,,,,,True,,,,,
+siam_1920,Siam,"[""Rattanakosin Kingdom""]","[1920,1920]",linked,[],,,,,,True,,,,,
+china_1920,China,"[""Kuomintang""]","[1920,1920]",linked,[],,,,,,True,,,,,
+british_raj_1920,British India,"[""British Raj""]","[1920,1920]",linked,[],,,,,,True,,,,,
+usa_1920,United States,"[""United States of America""]","[1920,1920]",linked,[],,,,,,True,,,,,
+mexico_1920,Mexico,"[""Mexico""]","[1920,1920]",linked,[],,,,,,True,,,,,
+guatemala_1920,Guatemala,"[""Guatemala""]","[1920,1920]",linked,[],,,,,,True,,,,,
+honduras_1920,Honduras,"[""Honduras""]","[1920,1920]",linked,[],,,,,,True,,,,,
+el_salvador_1920,El Salvador,"[""Republic of El Salvador""]","[1920,1920]",linked,[],,,,,,True,,,,,
+nicaragua_1920,Nicaragua,"[""Republic of Nicaragua""]","[1920,1920]",linked,[],,,,,,True,,,,,
+costa_rica_1920,Costa Rica,"[""Republic of Costa Rica""]","[1920,1920]",linked,[],,,,,,True,,,,,
+panama_1920,Panama,"[""Republic of Panama""]","[1920,1920]",linked,[],,,,,,True,,,,,
+cuba_1920,Cuba,"[""Republic of Cuba""]","[1920,1920]",linked,[],,,,,,True,,,,,
+colombia_1920,Colombia,"[""Republic of Colombia""]","[1920,1920]",linked,[],,,,,,True,,,,,
+venezuela_1920,Venezuela,"[""Venezuela""]","[1920,1920]",linked,[],,,,,,True,,,,,
+ecuador_1920,Ecuador,"[""Republic of Ecuador""]","[1920,1920]",linked,[],,,,,,True,,,,,
+peru_1920,Peru,"[""Republic of Peru""]","[1920,1920]",linked,[],,,,,,True,,,,,
+bolivia_1920,Bolivia,"[""Bolivia""]","[1920,1920]",linked,[],,,,,,True,,,,,
+brazil_1920,Brazil,"[""Brazilian Republic""]","[1920,1920]",linked,[],,,,,,True,,,,,
+paraguay_1920,Paraguay,"[""Paraguay""]","[1920,1920]",linked,[],,,,,,True,,,,,
+uruguay_1920,Uruguay,"[""Oriental Republic of Uruguay""]","[1920,1920]",linked,[],,,,,,True,,,,,
+argentina_1920,Argentina,"[""Argentine Confederation""]","[1920,1920]",linked,[],,,,,,True,,,,,
+chile_1920,Chile,"[""Republic of Chile""]","[1920,1920]",linked,[],,,,,,True,,,,,
+liberia_1920,Liberia,"[""Republic of Liberia""]","[1920,1920]",linked,[],,,,,,True,,,,,
+new_hebrides_1920,New Hebrides,"[""New Hebrides""]","[1920,1920]",linked,[],,,,,,True,,,,,
+tangier_1920,Tangier International Zone,"[""Tangier International Zone""]","[1920,1920]",linked,[],,,,,,True,,,,,
+spain_1920,Spain,"[""Kingdom of Spain""]","[1920,1920]",linked,[],,,,,,True,,,,,
+silla_kingdom,Silla,"[""Silla""]",,linked,"[""ko-161""]",,,,,,,,,,,
+tamna,Tamna,"[""Tamna""]",,linked,"[""ko-226""]",,,,,,,,,,,
+asuka,Asuka Japan,"[""Asuka Japan""]",,linked,"[""jp-061""]",,,,,,,,,,,
+western_gokturks,Western Göktürks,"[""Western Göktürks""]",,linked,"[""wh-591""]",,,,,,,,,,,
+eastern_gokturks,Eastern Göktürks,"[""Eastern Göktürks""]",,linked,"[""wh-591""]",,,,,,,,,,,
+visigoths,Visigothic Kingdom,"[""Visigothic Kingdom""]",,linked,"[""rm-626""]",,,,,,,,,,,
+kent,Kingdom of Kent,"[""Kingdom of Kent""]",,linked,"[""wh-490""]",,,,,,,,,,,
+sussex,Kingdom of Sussex,"[""Kingdom of Sussex""]",,linked,"[""wh-490""]",,,,,,,,,,,
+wessex,Kingdom of Wessex,"[""Kingdom of Wessex""]",,linked,"[""wh-490""]",,,,,,,,,,,
+essex,Kingdom of Essex,"[""Kingdom of Essex""]",,linked,"[""wh-490""]",,,,,,,,,,,
+east_anglia,Kingdom of East Anglia,"[""Kingdom of East Anglia""]",,linked,"[""wh-490""]",,,,,,,,,,,
+mercia,Kingdom of Mercia,"[""Kingdom of Mercia""]",,linked,"[""wh-490""]",,,,,,,,,,,
+deira,Kingdom of Deira,"[""Kingdom of Deira""]",,linked,"[""wh-490""]",,,,,,,,,,,
+bernicia,Kingdom of Bernicia,"[""Kingdom of Bernicia""]",,linked,"[""wh-490""]",,,,,,,,,,,
+hwicce,Hwicce,"[""Hwicce""]",,linked,"[""wh-490""]",,,,,,,,,,,
+maukhari,Maukhari dynasty,"[""Maukhari Dynasty""]",,linked,"[""in-200""]",,,,,,,,,,,
+chalukya,Chalukya dynasty,"[""Chalukya Dynasty""]",,linked,"[""in-233""]",,,,,,,,,,,
+late_pallava,Pallava dynasty,"[""Late Pallava Empire""]",,linked,"[""in-257""]",,,,,,,,,,,
+pandya,Pandya dynasty,"[""Pandya Dynasty"",""Pandya Empire""]","[592,921]",linked,"[""in-265"",""in-266"",""in-293"",""in-294"",""in-300"",""in-317""]",,,"[[1300,1300,1300,""Pandya Empire""]]",,,,,,,,
+british_india,British India,"[""British Raj""]","[1895,1910]",linked,"[""wh-837"",""in-552""]",,,,,,,,,,,
+congo_free_state,Congo Free State,"[""Belgian Congo""]","[1900,1910]",linked,"[""wh-829""]",,,,,,,,,,,
+qajar_persia,Qajar Iran,"[""Qajar Dynasty""]","[1898,1914]",linked,"[""wh-863""]",,,"[[1800,1804]]",,,,,,,,
+joseon,Joseon,"[""Joseon""]","[1640,1859]",linked,"[""ko-401"",""jp-438"",""jp-439"",""cnh-797"",""ko-279"",""ko-456"",""ko-458"",""ko-409"",""ko-462"",""ko-464"",""ko-431"",""ko-495"",""ko-010"",""ko-011"",""ko-012"",""ko-410"",""ko-411""]",,,"[[1399,1401,1399,""Joseon""],[1600,1601]]",,,,,,,,
+portugal_1800,Kingdom of Portugal,"[""Kingdom of Portugal""]","[1800,1802]",linked,"[""wh-675"",""wh-726""]",,,"[[1199,1201,1199,""Kingdom of Portugal""],[1300,1300,1300,""Kingdom of Portugal""],[1399,1401,1399,""Kingdom of Portugal""],[1600,1601,1581],[1602,1608,1581],[1700,1705]]",,,,,portuguese_empire,In 1600–08 Folio separates the Portuguese crown using the last mainland outline before Cliopatria joins the peninsula. The 1640 mainland matches it exactly. See the 1600 audit for the island and Gulf components.,,
+oyo_empire,Oyo Empire,"[""Oyo Empire""]","[1769,1819]",linked,"[""wh-737"",""wh-726""]",,,"[[1683,1733]]",,,,,,,,
+morocco_1800,Morocco,"[""Morocco""]","[1769,1860]",linked,"[""us-341""]",,,"[[1687,1740]]",,,,,,,,
+portuguese_overseas,Portuguese possessions in America and Africa,"[""Portuguese Empire""]","[1800,1802]",linked,"[""wh-675""]",,,"[[1600,1608,1600,""Spanish Empire""],[1700,1705]]",,,,,,,,
+saxony_1800,Electorate of Saxony,"[""Electorate of Saxony""]","[1791,1802]",linked,"[""wh-497"",""ru-286"",""wh-636"",""wh-646""]",,,"[[1600,1601],[1700,1701,1700,""Polish-Lithuanian Commonwealth""]]",,,,,,,,
+regency_of_algiers,Regency of Algiers,"[""Regency of Algiers""]","[1792,1829]",linked,"[""us-341""]",,,,,,,,,,,
+beylik_of_tunis,Beylik of Tunis,"[""Beylik of Tunis""]","[1796,1829]",linked,"[""us-341""]",,,,,,,,,,,
+tripoli_1800,Tripoli,"[""Karamanli Dynasty""]","[1796,1835]",linked,"[""us-341""]",,,,,,,,,,,
+prussia_1800,Kingdom of Prussia,"[""Kingdom of Prussia""]","[1797,1802]",linked,"[""wh-757"",""wh-762"",""wh-763"",""ru-377""]",,,,,,,,,,,
+hre_minor_states,Holy Roman Empire Minor States,"[""Holy Roman Empire Minor States""]","[1797,1802]",linked,"[""wh-497"",""wh-647""]",,,"[[1399,1401,1399,""Holy Roman Empire Minor States""],[1600,1601],[1700,1701]]",,,,,,,,
+russia_1800,Russian Empire,"[""Russian Empire""]",,linked,"[""wh-762"",""wh-763"",""ru-296"",""ru-378"",""ru-810"",""ru-385"",""ru-359""]",,,"[[1799,1800],[1801,1802]]",,,,,,,,
+awadh,Awadh,"[""Nawab of Awadh""]","[1800,1802]",linked,"[""in-491"",""in-499"",""in-498""]",,,,,,,,,,,
+spanish_overseas,Spanish colonies,"[""Spanish Empire""]","[1800,1802]",linked,"[""wh-674""]",,,"[[1600,1608],[1700,1701]]",,,,,,,,
+spain_1800,Kingdom of Spain,"[""Kingdom of Spain""]","[1800,1802]",linked,"[""wh-674"",""wh-726"",""wh-757""]",,,"[[1600,1601,1600,""Iberian Union""],[1602,1608,1602,""Iberian Union""],[1700,1701]]",,,,,spanish_empire,,,
+sikh_empire,Sikh Empire,"[""Sikh Empire""]","[1800,1802]",linked,"[""in-495"",""in-496""]",,,,,,,,,,,
+saint_domingue,Saint-Domingue,"[""Haiti""]","[1800,1802]",linked,"[""wh-726"",""wh-757"",""wh-762"",""wh-763"",""wh-730"",""wh-733"",""wh-741"",""wh-767"",""wh-768"",""us-337"",""us-497""]",,,,,,,,,,,
+portuguese_colonies_1800,Portuguese possessions in Asia,"[""Portuguese Colonies""]","[1800,1802]",linked,"[""wh-675"",""in-396"",""in-398""]",,,"[[1600,1608],[1700,1705]]",,,,,,,,
+durrani_empire,Durrani Empire,"[""Durrani Empire""]","[1800,1802]",linked,"[""in-481""]",,,,,,,,,,,
+french_louisiana,French Louisiana,"[""French Louisiana""]","[1800,1802]",linked,"[""us-337""]",,,,,,,,,,,
+french_republic,French First Republic,"[""French Consulate""]","[1800,1802]",linked,"[""wh-726"",""wh-757"",""wh-762"",""ru-378"",""us-325"",""ru-359""]",,,,,,,,,,,
+great_britain,Kingdom of Great Britain,"[""Kingdom of Great Britain"",""Kingdom of England""]","[1799,1800]",linked,"[""wh-726"",""wh-757"",""ru-378"",""wh-767"",""us-325"",""us-321"",""gw-021""]",,,"[[1707,1708],[1709,1756]]",,,,,,,,
+habsburg_1800,Habsburg monarchy,"[""Habsburg Monarchy""]","[1800,1802]",linked,"[""wh-757"",""wh-762"",""wh-763"",""ru-377"",""ru-357"",""ru-385""]",,,"[[1600,1601],[1700,1701]]",,,,,,,,
+sikh_confederacy,Sikh Confederacy,"[""Sikh Confederacy""]","[1800,1802]",linked,"[""in-496""]",,,,,,,,,,,
+uk_1801,United Kingdom of Great Britain and Ireland,"[""Kingdom of Great Britain""]","[1801,1819]",linked,"[""wh-763"",""us-337"",""ru-385"",""ru-391""]",,,,,,,,,,,
+sweden_1800,Sweden,"[""Swedish Empire""]","[1763,1808]",linked,"[""ru-385"",""ru-391"",""ru-392""]",,,"[[1600,1601,1600,""Kingdom of Sweden""]]",,,,,,,,
+principality_of_moldavia,Principality of Moldavia,"[""Principality of Moldavia""]","[1792,1806]",linked,"[""ru-393"",""gw-067"",""ru-352"",""fd-145"",""fl-145""]",,,"[[1399,1401,1399,""Principality of Moldavia""],[1600,1601,1599],[1696,1712]]",,,,,,"In 1600–01 Cliopatria groups Wallachia, Transylvania and Moldavia in one polygon. Folio uses their last separate 1599 outlines. The borders are approximate and do not show military occupations.",,
+wallachia_1800,Principality of Wallachia,"[""Principality of Wallachia""]","[1792,1804]",linked,"[""ru-393"",""gw-067"",""ru-352""]",,,"[[1600,1601,1599],[1696,1717]]",,,,,,"In 1600–01 Cliopatria groups Wallachia, Transylvania and Moldavia in one polygon. Folio uses their last separate 1599 outlines. The borders are approximate and do not show military occupations.",,
+nepal_1800,Nepal,"[""Nepal""]","[1794,1802]",linked,"[""wh-718"",""cnh-548""]",,,,,,,,,,,
+carnatic_sultanate,Carnatic Sultanate,"[""Carnatic Sultanate""]","[1800,1802]",linked,"[""in-523""]",,,,,,,,,,,
+british_empire_1800,British Empire,"[""British Empire""]","[1800,1802]",linked,"[""ru-378""]",,,,,,,,,,,
+denmark_norway,Denmark–Norway,"[""Denmark-Norway""]","[1775,1806]",linked,"[""wh-726"",""ru-286""]",,,"[[1600,1601],[1670,1708]]",,,,,,,,
+emirate_of_bukhara,Emirate of Bukhara,"[""Emirate of Bukhara""]","[1800,1802]",linked,"[""ru-458""]",,,,,,,,,,,
+helvetic_republic,Helvetic Republic,"[""Helvetic Republic""]","[1800,1802]",linked,"[""fl-100"",""fd-100""]",,,,,,,,,,,
+omani_empire,Omani Empire,"[""Sultanate of Oman""]","[1800,1802]",linked,"[""wh-739""]",,,,,,,,,,,
+septinsular_republic,Septinsular Republic,"[""Septinsular Republic""]","[1800,1807]",linked,"[""ru-359""]",,,,,,,,,,,
+dai_viet_1800,Đại Việt,"[""Đại Việt""]","[1800,1802]",linked,"[""wh-559""]",,,"[[1683,1793]]",,,,,,,,
+naples_1800,Kingdom of Naples,"[""Kingdom of Naples (Napoleonic)""]","[1800,1802]",linked,"[""ru-385""]",,,,,,,,,,,
+bavaria_1800,Electorate of Bavaria,"[""Duchy of Bavaria""]","[1797,1802]",linked,"[""wh-647""]",,,"[[1600,1601],[1636,1701]]",,,,,,,,
+khanate_of_khiva,Khanate of Khiva,"[""Khanate of Khiva""]","[1800,1821]",linked,"[""ru-457"",""ru-481""]",,,"[[1588,1717]]",,,,,,,,
+kingdom_of_imereti,Kingdom of Imereti,"[""Kingdom of Imereti""]","[1775,1802]",linked,"[""ru-810""]",,,"[[1700,1720]]",,,,,,,,
+scotland,Kingdom of Scotland,"[""Kingdom of Scotland""]",,linked,"[""fl-021"",""fd-021"",""gw-021""]",,,"[[1099,1106,1099,""Kingdom of Alba""],[1200,1200,1200,""Kingdom of Alba""],[1300,1300,1300,""Kingdom of Scotland""],[1399,1401,1399,""Kingdom of Scotland""],[1595,1601],[1602,1608],[1691,1706,1608]]",,,,,,The map uses Cliopatria’s 1608 Scottish boundary without its Ulster component for 1691–1706. It puts Berwick on the Scottish side in error.,,
+ireland_1800,Kingdom of Ireland,"[""Kingdom of Great Britain"",""Kingdom of England""]","[1799,1800]",linked,"[""fl-021"",""fd-021""]",,,"[[1595,1599,1595,""Kingdom of England""],[1600,1601,1600,""Kingdom of England""],[1602,1608,1602,""Kingdom of England""],[1691,1705],[1706,1708],[1709,1756]]",,,,,,,,
+brandenburg_electorate,Electoral Brandenburg and dependencies,"[""Brandenburg-Prussia""]","[1700,1717]",linked,"[""wh-497"",""wh-647""]",,,"[[1399,1401,1399,""Margraviate of Brandenburg""],[1600,1601,1600,""Electorate of Brandenburg""]]",,,,,,,,
+polish_lithuanian_commonwealth,Polish–Lithuanian Commonwealth,"[""Polish-Lithuanian Commonwealth""]","[1700,1701]",linked,"[""wh-710"",""ru-377"",""gw-042"",""ru-161"",""ru-166"",""ru-207"",""ru-208"",""ru-209"",""ru-226"",""ru-234"",""ru-242"",""ru-249"",""ru-254"",""ru-266"",""ru-268"",""ru-269"",""ru-270"",""ru-360"",""ru-361"",""ru-362"",""ru-363"",""ru-820"",""ru-286""]",,,"[[1600,1601]]",,,,,,,,
+dutch_republic,Dutch Republic,"[""Dutch Republic""]","[1700,1701]",linked,"[""ru-296"",""wh-647"",""wh-755"",""wh-788"",""us-121"",""ru-276""]",,,"[[1600,1601]]",,,,,,,,
+kandy,Kingdom of Kandy,"[""Dutch Ceylon""]","[1687,1768]",linked,"[""fl-061"",""fd-061"",""gw-325""]",,,,,,,,,,,
+duchy_of_savoy,Duchy of Savoy,"[""House of Savoy""]","[1696,1701]",linked,"[""wh-639""]",,,"[[1600,1601]]",,,,,,,,
+madurai_nayaks,Madurai Nayaks,"[""Nayaks of Madurai""]","[1572,1712]",linked,"[""in-266"",""in-345"",""in-349"",""in-361"",""in-362"",""in-363""]",,,,,,,,,,,
+gorkha_kingdom,Gorkha Kingdom,"[""Gorkha Kingdom""]","[1588,1717]",linked,"[""gw-551""]",,,,,,,,,,,
+kalmyk_khanate,Kalmyk Khanate,"[""Kalmyk Khanate""]","[1636,1737]",linked,"[""ru-818""]",,,,,,,,,,,
+lan_xang,Lan Xang,"[""Lan Xang""]","[1659,1705]",linked,"[""fl-103"",""fd-103""]",,,"[[1399,1401,1399,""Lan Xang""],[1600,1601]]",,,,,,,,
+trinh_lords,Trịnh lords,"[""Trịnh lords""]","[1677,1708]",linked,"[""wh-559""]",,,"[[1600,1601]]",,,,,,,,
+swedish_empire,Swedish Empire,"[""Swedish Empire""]","[1683,1701]",linked,"[""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-303""]",,,,,,,,,,,
+zaporozhian_cossacks,Zaporozhian Cossacks,"[""Zaporozhian Cossacks""]","[1683,1751]",linked,"[""ru-266"",""ru-269"",""ru-271"",""ru-364"",""ru-366"",""ru-765""]",,,,,,,,,,,
+haudenosaunee,Haudenosaunee,"[""Haudenosaunee""]","[1687,1701]",linked,"[""us-071"",""wh-755"",""wh-131"",""wh-681"",""us-036"",""us-037"",""us-051"",""us-052"",""us-053"",""us-054"",""us-064"",""us-069"",""us-070"",""us-114"",""us-117"",""us-196"",""us-198"",""us-200"",""us-269"",""wh-753"",""us-116"",""us-118"",""us-038"",""us-065"",""us-182"",""geo-511""]",,,"[[1600,1601]]",,,,,,,,
+ayutthaya,Ayutthaya Kingdom,"[""Ayutthaya Kingdom""]","[1691,1708]",linked,"[""wh-556""]",,,"[[1399,1401,1399,""Ayutthaya Kingdom""],[1600,1601]]",,,,,,,,
+mysore,Kingdom of Mysore,"[""Kingdom of Mysore""]","[1691,1708]",linked,"[""in-523"",""gin-508"",""in-493"",""in-494"",""in-520"",""in-524"",""in-527""]",,,"[[1600,1601]]",,,,,,,,
+tsardom_russia,Tsardom of Russia,"[""Tsardom of Russia""]","[1696,1701]",linked,"[""ru-296"",""ru-276"",""ru-286"",""ru-288"",""ru-292"",""ru-293"",""ru-295"",""ru-303"",""ru-246"",""ru-306""]",,,"[[1600,1601]]",,,,,,,,
+dzungar,Dzungar Khanate,"[""Dzungar Khanate""]","[1696,1708]",linked,"[""wh-717"",""cnh-545"",""cnh-546"",""cnh-547"",""cnh-785"",""gru-817"",""gru-904"",""ru-813""]",,,,,,,,,,,
+new_france,New France,"[""New France""]","[1700,1701]",linked,"[""wh-681"",""us-052"",""us-114"",""us-062"",""us-113"",""us-115"",""us-116"",""us-118"",""us-197"",""us-201"",""us-203""]",,,,,,,,,,,
+english_colonies,English overseas possessions,"[""English Colonial Empire""]","[1700,1701]",linked,"[""us-121"",""us-054"",""us-196"",""us-122"",""us-160""]",,,,,,,,,,,
+nguyen_lords,Nguyễn lords,"[""Nguyễn dynasty"",""Nguyễn lords""]","[1800,1802]",linked,"[""wh-559""]",,,"[[1600,1601,1600,""Nguyễn lords""],[1700,1701]]",,,,,,,,
+ducal_prussia,Duchy of Prussia,"[""Brandenburg-Prussia""]","[1700,1717]",linked,"[""wh-824""]",,,"[[1600,1601,1600,""Duchy of Prussia""]]",,,,,,,,
+thanjavur_maratha,Thanjavur Maratha Kingdom,"[""Thanjavur Maratha Kingdom""]","[1700,1712]",linked,"[""in-362""]",,,,,,,,,,,
+monaco_1700,Principality of Monaco,"[""Principality of Monaco""]","[1645,1793]",linked,"[""gw-214""]",,,,,,,,,,,
+champa,Champa,"[""Chámpa""]",,linked,"[""wh-559"",""cnh-506"",""cnh-762"",""cnh-798"",""hs-402""]",,,,,,,,,,,
+itza,Itza kingdom,"[""Itza Mayans""]",,linked,"[""wh-428""]",,,"[[1600,1601]]",,,,,,,,
+sultanate_of_aceh,Sultanate of Aceh,"[""Sultanate of Aceh""]","[1640,1861]",linked,"[""gw-306""]",,,"[[1600,1601]]",,,,,,,,
+cirebon,Sultanate of Cirebon,"[""Sultanate of Cirebon""]",,linked,"[""gw-504""]",,,"[[1600,1601]]",,,,,,,,
+thanjavur,Thanjavur Nayak kingdom,"[""Nayaks of Thanjavur""]",,linked,"[""in-349"",""in-361"",""in-362"",""in-363""]",,,"[[1600,1601]]",,,,,,,,
+bidar,Bidar Sultanate,"[""Bidar Sultanate""]",,linked,"[""in-359"",""in-366"",""in-369"",""in-370""]",,,"[[1600,1601]]",,,,,,,,
+bijapur,Bijapur Sultanate,"[""Bijapur Sultanate""]",,linked,"[""wh-707"",""in-359"",""in-366"",""in-369"",""in-370"",""wh-704"",""gw-930"",""in-368"",""in-372"",""in-377"",""in-454"",""in-462""]",,,"[[1600,1601]]",,,,,,,,
+golconda,Golconda Sultanate,"[""Golconda Sultanate""]",,linked,"[""in-359"",""in-366"",""in-370"",""wh-704"",""gw-930"",""in-454"",""gin-012"",""in-375"",""in-376""]",,,"[[1600,1601]]",,,,,,,,
+ahmadnagar,Ahmadnagar Sultanate,"[""Ahmadnagar Sultanate""]",,linked,"[""in-359"",""in-366"",""in-369"",""in-370"",""gw-930"",""in-377"",""in-454"",""gin-002"",""in-371"",""in-378"",""in-417""]",,,"[[1600,1601]]",,,,,,,,
+tumed,Tümed,"[""Tümed""]",,linked,"[""cnh-781""]",,,"[[1600,1601]]",,,,,,,,
+don_cossacks,Don Cossacks,"[""Don Cossacks""]",,linked,"[""ru-270"",""ru-272"",""gru-006"",""gru-813""]",,,"[[1600,1601]]",,,,,,,,
+kazakh_khanate,Kazakh Khanate,"[""Kazakh Khanate""]","[1796,1802]",linked,"[""wh-600"",""ru-224""]",,,"[[1600,1601],[1687,1717]]",,,,,,,,
+patani,Patani Kingdom,"[""Patani Kingdom""]",,linked,"[""wh-864""]",,,"[[1600,1601]]",,,,,,,,
+ryukyu,Ryukyu Kingdom,"[""Tokugawa Shogunate""]",,linked,"[""jp-532""]",,,"[[1600,1601],[1602,1608]]",,,,,,,,
+japan_transition,Japan (Tokugawa ascendancy),"[""Tokugawa Shogunate""]",,linked,"[""wh-723"",""jp-404"",""jp-406""]",,,"[[1600,1601],[1602,1602]]",,,,,,,,
+ceylon_interior,Kandy and Jaffna,"[""Portuguese Ceylon""]",,linked,"[""fl-061"",""fd-061"",""gw-325"",""gw-561""]",,,"[[1600,1608]]",,,,,,,,
+portuguese_ceylon,Portuguese Ceylon,"[""Spanish Empire""]",,linked,"[""wh-675"",""gw-325""]",,,"[[1600,1608]]",,,,,,,,
+emirate_of_granada,Emirate of Granada,"[""Emirate of Granada""]","[1399,1401]",linked,"[""wh-520""]",,,"[[1300,1300,1300,""Emirate of Granada""]]",,,,,,,,
+crown_of_aragon,Crown of Aragon,"[""Crown of Aragon""]","[1399,1401]",linked,"[""wh-520""]",,,"[[1199,1201,1199,""Crown of Aragon""],[1300,1300,1300,""Crown of Aragon""]]",,,,,,,,
+crown_of_castile,Crown of Castile,"[""Crown of Castile""]","[1399,1401]",linked,"[""wh-520""]",,,"[[1300,1300,1300,""Crown of Castile""]]",,,,,,,,
+kingdom_of_bohemia,Kingdom of Bohemia,"[""Kingdom of Bohemia""]","[1399,1401]",linked,"[""wh-497""]",,,"[[1300,1300,1300,""Kingdom of Bohemia""]]",,,,,,,,
+kingdom_of_poland,Kingdom of Poland,"[""Kingdom of Poland""]","[1399,1401]",linked,"[""ru-115""]",,,,,,,,,,,
+grand_principality_of_moscow,Grand Principality of Moscow,"[""Grand Principality of Moscow""]","[1399,1401]",linked,"[""ru-126"",""ru-146""]",,,,,,,,,,,
+grand_duchy_of_lithuania,Grand Duchy of Lithuania,"[""Grand Duchy of Lithuania""]","[1399,1401]",linked,"[""ru-115"",""ru-146"",""ru-113"",""ru-114""]",,,"[[1300,1300,1300,""Grand Duchy of Lithuania""]]",,,,,,,,
+empire_of_trebizond,Empire of Trebizond,"[""Empire of Trebizond""]","[1399,1401]",linked,"[""wh-688""]",,,"[[1300,1300,1300,""Empire of Trebizond""]]",,,,,,,,
+bahmani_sultanate,Bahmani Sultanate,"[""Bahmani Sultanate""]","[1399,1401]",linked,"[""in-366"",""in-319"",""in-351"",""in-358"",""in-367"",""in-374""]",,,,,,,,,,,
+bengal_sultanate,Bengal Sultanate,"[""Sultanate of Bengal""]","[1399,1401]",linked,"[""wh-552""]",,,,,,,,,,,
+jaunpur_sultanate,Jaunpur Sultanate,"[""Jaunpur Sultanate""]","[1399,1401]",linked,"[""in-338""]",,,,,,,,,,,
+northern_yuan,Northern Yuan,"[""Northern Yuan""]","[1399,1401]",linked,"[""cnh-502"",""ko-404""]",,,,,,,,,,,
+ashikaga_shogunate,Ashikaga shogunate,"[""Ashikaga Shogunate""]","[1399,1401]",linked,"[""wh-538"",""jp-260"",""jp-267"",""jp-268""]",,,,,,,,,,,
+chuzan,Chūzan,"[""Chüzan""]","[1399,1401]",linked,"[""jp-914"",""jp-916"",""jp-917"",""jp-920""]",,,,,,,,,,,
+hokuzan,Hokuzan,"[""Hokuzan""]","[1399,1401]",linked,"[""jp-917"",""jp-915""]",,,,,,,,,,,
+nanzan,Nanzan,"[""Nanzan""]","[1399,1401]",linked,"[""jp-917""]",,,,,,,,,,,
+alodia,Alodia,"[""Alodia""]",,linked,"[""eg-476""]",,,,,,,,,,,
+electorate_of_saxony,Electorate of Saxony,"[""Electorate of Saxony""]","[1399,1401]",linked,"[""wh-497""]",,,,,,,,,,,
+pskov_republic,Pskov Republic,"[""Pskov Republic""]","[1399,1401]",linked,"[""ru-185"",""ru-110""]",,,,,,,,,,,
+teutonic_state,State of the Teutonic Order,"[""Teutonic Order""]","[1399,1401]",linked,"[""ru-115"",""ru-110""]",,,,,,,,,,,
+principality_of_tver,Principality of Tver,"[""Tver""]","[1399,1401]",linked,"[""ru-135"",""ru-138"",""ru-134"",""ru-165""]",,,"[[1300,1300,1300,""Tver""]]",,,,,,,,
+moghulistan,Moghulistan,"[""Chagatai Khanate""]","[1399,1401]",linked,"[""ru-122"",""ru-124""]",,,,,,,,,,,
+ilkhanate,Ilkhanate,"[""Ilkhanate""]","[1300,1300]",linked,"[""wh-594"",""ru-116"",""hs-401""]",,,,,,,,,,,
+chagatai_khanate,Chagatai Khanate,"[""Chagatai Khanate""]","[1300,1300]",linked,"[""wh-594""]",,,,,,,,,,,
+kingdom_of_naples,Kingdom of Naples,"[""Kingdom of Naples""]","[1399,1401]",linked,"[""wh-622""]",,,"[[1300,1300,1300,""Kingdom of Naples""]]",,,,,,,,
+hoysala_empire,Hoysala Empire,"[""Hoysala Kingdom""]","[1300,1300]",linked,"[""in-247"",""in-248"",""in-249""]",,,"[[1199,1201,1199,""Hoysala Kingdom""]]",,,,,,,,
+kakatiya_dynasty,Kakatiya dynasty,"[""Kakatiya Dynasty""]","[1300,1300]",linked,"[""in-244"",""in-245"",""in-246"",""in-253""]",,,"[[1199,1201,1199,""Kakatiya Dynasty""]]",,,,,,,,
+seuna_dynasty,Seuna dynasty,"[""Yadava Dynasty""]","[1300,1300]",linked,"[""in-243""]",,,"[[1199,1201,1199,""Yadava Dynasty""]]",,,,,,,,
+eastern_ganga_dynasty,Eastern Ganga dynasty,"[""Eastern Ganga Kingdom""]","[1300,1300]",linked,"[""in-219"",""in-220""]",,,"[[1094,1110,1094,""Eastern Ganga Kingdom""],[1199,1201,1199,""Eastern Ganga Kingdom""]]",,,,,,,,
+ayyubid_realms,Ayyubid realms,"[""Ayyubid Sultanate""]",,linked,"[""wh-485"",""wh-484""]",,,"[[1200,1201,1202,""Ayyubid Sultanate""]]",,,,,,"For 1200–01 the Atlas uses Cliopatria’s 1202 outline to approximate the Ayyubid family governments. It leaves out Mosul and Mardin, but also misses Mayyafariqin.",,
+kingdom_of_jerusalem,Kingdom of Jerusalem,"[""Kingdom of Jerusalem""]",,linked,"[""wh-484"",""wh-507""]",,,"[[1200,1200,1200,""Kingdom of Jerusalem""]]",,,,,,,,
+principality_of_antioch,Principality of Antioch,"[""Principality of Antioch""]",,linked,"[""wh-507"",""wh-597""]",,,"[[1200,1200,1200,""Principality of Antioch""]]",,,,,,,,
+county_of_tripoli,County of Tripoli,"[""County of Tripoli""]",,linked,"[""wh-507""]",,,"[[1200,1200,1200,""County of Tripoli""]]",,,,,,,,
+sultanate_of_rum,Sultanate of Rum,"[""Sultanate of Rum""]",,linked,"[""wh-483""]",,,"[[1099,1106,1099,""Sultanate of Rum""],[1200,1200,1200,""Sultanate of Rum""]]",,,,,,,,
+kingdom_of_castile,Kingdom of Castile,"[""Kingdom of Castile""]",,linked,"[""wh-520"",""wh-468""]",,,"[[1200,1201,1202,""Kingdom of Castile""]]",,,,,,For 1200–01 the Atlas uses Cliopatria’s 1202 outline to show the transfer of Vitoria and San Sebastián to Castile. The rest of the frontier is approximate.,,
+almohad_caliphate,Almohad Caliphate,"[""Almohad Caliphate""]",,linked,"[""wh-520"",""wh-468"",""wh-567""]",,,"[[1200,1200,1200,""Almohad Caliphate""]]",,,,,,,,
+holy_roman_empire,Holy Roman Empire,"[""Holy Roman Empire""]",,linked,"[""wh-497""]",,,"[[1099,1110,1099,""Holy Roman Empire""],[1199,1201,1199,""Holy Roman Empire""]]",,,,,,,,
+khwarazmian_empire,Khwarazmian Empire,"[""Khwarezmid Dynasty""]",,linked,"[""ru-092"",""wh-593"",""wh-595""]",,,"[[1200,1200,1200,""Khwarezmid Dynasty""]]",,,,,,,,
+western_liao,Western Liao,"[""Kara-Khitans""]",,linked,"[""cnh-411"",""cnh-412""]",,,"[[1199,1201,1199,""Kara-Khitans""]]",,,,,,,,
+ghurid_realms,Ghurid realms,"[""Ghurid Dynasty""]",,linked,"[""in-214"",""in-228"",""in-229""]",,,"[[1200,1200,1200,""Ghurid Dynasty""]]",,,,,,,,
+chaulukya_dynasty,Chaulukya Dynasty,"[""Chaulukya Dynasty""]",,linked,"[""in-214"",""gin-009"",""in-209"",""in-215""]",,,"[[1199,1201,1199,""Chaulukya Dynasty""]]",,,,,,,,
+chandela_kingdom,Chandela Kingdom,"[""Chandela Kingdom""]",,linked,"[""in-210"",""in-211"",""in-212"",""in-302""]",,,"[[1199,1201,1199,""Chandela Kingdom""]]",,,,,,,,
+paramara_dynasty,Paramara Dynasty,"[""Paramara Dynasty""]",,linked,"[""in-214"",""in-211"",""in-213"",""in-242""]",,,"[[1199,1201,1199,""Paramara Dynasty""]]",,,,,,,,
+sena_dynasty,Sena Dynasty,"[""Sena Dynasty""]",,linked,"[""in-204"",""in-205"",""in-206"",""in-218"",""in-339"",""in-811""]",,,"[[1200,1200,1200,""Sena Dynasty""]]",,,,,,,,
+western_xia,Western Xia,"[""Western Xia""]",,linked,"[""wh-528"",""ru-092"",""wh-593"",""wh-595"",""cnh-417"",""cnh-424"",""cnh-426"",""cnh-429"",""cnh-431"",""cnh-440"",""cnh-465"",""cnh-466"",""cnh-467"",""cnh-468"",""cnh-469"",""cnh-470"",""cnh-471"",""cnh-472"",""cnh-493""]",,,"[[1094,1110,1094,""Western Xia""],[1199,1201,1199,""Western Xia""]]",,,,,,,,
+jurchen_jin,Jurchen Jin,"[""Great Jin""]",,linked,"[""wh-528"",""wh-594"",""wh-593"",""wh-595"",""cnh-440"",""cnh-465"",""cnh-472"",""cnh-414"",""cnh-415"",""cnh-419"",""cnh-420"",""cnh-421"",""cnh-425"",""cnh-427"",""cnh-434"",""cnh-435"",""cnh-436"",""cnh-442"",""cnh-443"",""cnh-445"",""cnh-446"",""cnh-447"",""cnh-448"",""cnh-450"",""cnh-451"",""cnh-452"",""cnh-453"",""cnh-454"",""cnh-456"",""cnh-461"",""cnh-462"",""cnh-473"",""cnh-474"",""cnh-475"",""cnh-476"",""cnh-477"",""cnh-478"",""cnh-479"",""cnh-480"",""cnh-481"",""cnh-482"",""cnh-484"",""cnh-487"",""cnh-488"",""cnh-492"",""cnh-499"",""cnh-511"",""cnh-881"",""ko-047""]",,,"[[1199,1201,1199,""Great Jin""]]",,,,,,,,
+kingdom_of_dali,Kingdom of Dali,"[""Kingdom of Dali""]",,linked,"[""gc-836""]",,,"[[1096,1107,1096,""Kingdom of Dali""],[1199,1201,1199,""Kingdom of Dali""]]",,,,,,,,
+takrur,Takrur,"[""Takrur""]",,linked,"[""wh-566""]",,,"[[1094,1110,1094,""Takrur""],[1199,1201,1199,""Takrur""]]",,,,,,,,
+county_of_edessa,County of Edessa,"[""County of Edessa""]",,linked,"[""wh-507""]",,,"[[1099,1103,1099,""County of Edessa""]]",,,,,,,,
+liao_dynasty,Liao dynasty,"[""Liao Dynasty""]",,linked,"[""wh-528"",""wh-540"",""cnh-411"",""cnh-412"",""cnh-417"",""cnh-431"",""cnh-465"",""cnh-470"",""cnh-414"",""cnh-415"",""cnh-419"",""cnh-420"",""cnh-421"",""cnh-445"",""cnh-473"",""cnh-475"",""cnh-476"",""cnh-478"",""cnh-511"",""cnh-413"",""cnh-416"",""cnh-418"",""cnh-030"",""ko-016"",""ko-017"",""cnh-399"",""cnh-400"",""cnh-401"",""cnh-402"",""cnh-403"",""cnh-405"",""cnh-409"",""cnh-410"",""cnh-423"",""cnh-874"",""gc-903"",""gw-944"",""ko-266"",""ko-271"",""ko-272"",""ko-277"",""ko-291"",""ko-294"",""ko-297"",""ko-298"",""ko-302"",""ko-303"",""ko-306"",""ko-307"",""ko-308"",""ko-309"",""ko-310"",""ko-354"",""ko-325"",""ko-326"",""ko-328"",""ko-333"",""ko-334"",""ko-335"",""ko-339"",""ko-344"",""ko-347"",""ko-312""]",,,"[[1094,1110,1094,""Liao Dynasty""]]",,,,,,,,
+western_chalukyas,Western Chalukyas,"[""Western Chalukya Empire""]",,linked,"[""in-247"",""in-244"",""in-242"",""in-274"",""in-276"",""in-277""]",,,"[[1099,1110,1099,""Western Chalukya Empire""]]",,,,,,,,
+pala_dynasty,Pala dynasty,"[""Pala Empire""]",,linked,"[""in-204""]",,,"[[1094,1110,1094,""Pala Empire""]]",,,,,,,,
+parthia,Parthian Empire,"[""Parthian Empire""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+xianbei,Xianbei,"[""Xianbei""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+satavahana,Satavahana dynasty,"[""Satavahana Dynasty""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+himyar,Himyarite Kingdom,"[""Himyarite Kingdom""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+western_satraps,Western Satraps,"[""Western Satraps""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+funan,Funan,"[""Funan""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+armenia_kingdom,Kingdom of Armenia,"[""Kingdom of Armenia""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+maya_city_states,Maya city-states,"[""Mayan City-States""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+southern_xiongnu,Southern Xiongnu,"[""Southern Xiongnu""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+indo_scythians,Indo-Scythians,"[""Indo-Scythians""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+goths,Goths,"[""Goths""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+pyu_city_states,Pyu city-states,"[""Pyu City-States""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+goguryeo_kingdom,Goguryeo,"[""Goguryeo""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+nabataeans,Nabataeans,"[""Nabataeans""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+hadhramaut,Hadhramaut,"[""Hadhramaut""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+anuradhapura,Anurādhapura,"[""Anurādhapura""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+zapotec,Zapotec civilization,"[""Zapotec Civilization""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+osroene,Kingdom of Osroene,"[""Kingdom of Osroene""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+caucasian_albania,Caucasian Albania,"[""Caucasian Albania""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+mahan,Mahan,"[""Mahan""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+wusun,Wusun,"[""Wusun""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+caucasian_iberia,Caucasian Iberia,"[""Caucasian Iberia""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+early_pandyas,Early Pandyas,"[""Early Pandyas""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+dong_okjeo,Dong-okjeo,"[""Dong-okjeo""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+dongye,Dongye,"[""Dongye""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+early_cholas,Early Cholas,"[""Early Cholas""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+early_cheras,Early Cheras,"[""Early Cheras""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+sophene,Kingdom of Sophene,"[""Kingdom of Sophene""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+jinhan_confederacy,Jinhan,"[""Jinhan""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+lazica,Lazica,"[""Lazica""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+gordyene,Kingdom of Gordyene,"[""Kingdom of Gordyene""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+adiabene,Kingdom of Adiabene,"[""Kingdom of Adiabene""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+byeonhan_confederacy,Byeonhan,"[""Byeonhan""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+teotihuacan,Teotihuacan,"[""Teotihuacan""]",,unlinked,[],,,,,,,,,,True,atlas year audit 100 CE
+western_regions,Protectorate of the Western Regions,"[""Protectorate of the Western Regions""]",,unlinked,[],,,,,,,,,,True,atlas year audit 200 CE
+sabaeans,Sabaeans,"[""Sabaeans""]",,unlinked,[],,,,,,,,,,True,atlas year audit 200 CE
+norse,Norse,"[""Norse""]",,unlinked,[],,,,,,,,,,True,atlas year audit 200 CE
+burgundians,Burgundians,"[""Burgundians""]",,unlinked,[],,,,,,,,,,True,atlas year audit 200 CE
+franks,Kingdom of the Franks,"[""Kingdom of the Franks""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+burgundian_kingdom,Burgundian Kingdom,"[""Burgundian Kingdom""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+lombards,Kingdom of the Lombards,"[""Lombards"",""Kingdom of Italy""]","[480,774]",unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+tuyuhun,Tuyuhun,"[""Tuyuhun""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+yenisei_kyrgyz,Yenisei Kyrgyz,"[""Yenisei Kyrgyz""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+scandinavian_kingdoms,Scandinavian minor kingdoms,"[""Scandinavian minor kingdoms""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+ghassanids,Ghassanids,"[""Ghassanids""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+lakhmids,Lakhmid Kingdom,"[""Lakhmid Kingdom""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+chenla,Chenla,"[""Chenla""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+maitraka,Maitraka dynasty,"[""Maitraka Dynasty""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+nobatia,Nobatia,"[""Nobatia""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+turk_shahis,Turk Shahis,"[""Turk Shahis""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+kamarupa,Kamarupa,"[""Kamarupa Kingdom""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+early_ly,Early Lý dynasty,"[""Early Lý Dynasty""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+saxons,Saxons,"[""Saxons""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+bavarians,Bavarians,"[""Bavarians""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+kalabhra,Kalabhra dynasty,"[""Kalabhra Dynasty""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+brythons,Brythons,"[""Brythons""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+thuringia,Duchy of Thuringia,"[""Duchy of Thuringia""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+tarumanagara,Tarumanagara,"[""Tarumanagara""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+breton_kingdoms,Breton kingdoms,"[""Breton Kingdoms""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+dal_riata,Dál Riata,"[""Dál Riata""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+rheged,Kingdom of Rheged,"[""Kingdom of Rheged""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+gwynedd,Kingdom of Gwynedd,"[""Kingdom of Gwynedd""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+powys,Kingdom of Powys,"[""Kingdom of Powys""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+brycheiniog,Kingdom of Brycheiniog,"[""Kingdom of Brycheiniog""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+gwent,Kingdom of Gwent,"[""Kingdom of Gwent""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+dunoting,Kingdom of Dunoting,"[""Kingdom of Dunoting""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+morgannwg,Kingdom of Morgannwg,"[""Kingdom of Morgannwg""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+lindsey,Kingdom of Lindsey,"[""Kingdom of Lindsey""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+wihtgar,Wihtgar,"[""Wihtgar""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+classic_veracruz,Classic Veracruz culture,"[""Classic Veracruz Culture""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+gauda,Gauda Kingdom,"[""Gauda Kingdom""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+magna_frisia,Frisian Kingdom,"[""Magna Frisia""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+dumnonia,Kingdom of Dumnonia,"[""Dumnonia""]",,unlinked,[],,,,,,,,,,True,atlas year audit 600 CE
+russia_1900,Russian Empire,"[""Russian Empire""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+british_colonies,British Empire,"[""British Colonial Empire""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+united_states,United States,"[""United States of America""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+brazil,Brazil,"[""Brazilian Republic""]","[1890,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+british_africa,British Africa,"[""British Africa""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+french_africa,French Africa,"[""French Africa""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+argentina,Argentina,"[""Argentine Confederation""]","[1885,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+german_africa,German Africa,"[""German Africa""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+mexico,Mexico,"[""Mexico""]","[1890,1910]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+portugal,Kingdom of Portugal,"[""Kingdom of Portugal""]","[1895,1910]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+dutch_east_indies,Dutch East Indies,"[""Dutch East Indies""]","[1898,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+bolivia,Bolivia,"[""Bolivia""]","[1885,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+peru,Peru,"[""Republic of Peru""]","[1885,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+colombia,Colombia,"[""Republic of Colombia""]","[1866,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+venezuela,Venezuela,"[""Venezuela""]","[1900,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+ottoman_tripolitania,Ottoman Tripolitania,"[""Ottoman Tripolitania""]","[1895,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+german_empire,German Empire,"[""German Empire""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+sweden_norway,Sweden-Norway,"[""United Kingdoms of Sweden and Norway""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+sokoto,Sokoto Caliphate,"[""Sokoto Caliphate""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+united_kingdom,United Kingdom,"[""Kingdom of Great Britain""]","[1895,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+chile,Chile,"[""Republic of Chile""]","[1885,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+french_indochina,French Indochina,"[""French Indochina""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+jabal_shammar,Emirate of Jabal Shammar,"[""Emirate of Jabal Shammar""]","[1895,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+afghanistan,Emirate of Afghanistan,"[""Emirate of Afghanistan""]","[1895,1917]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+france_third_republic,France,"[""French Third Republic""]","[1873,1914]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+siam,Siam,"[""Rattanakosin Kingdom""]","[1895,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+morocco,Morocco,"[""Morocco""]","[1890,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+wadai,Wadai Empire,"[""Wadai Empire""]","[1895,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+ecuador,Ecuador,"[""Republic of Ecuador""]","[1834,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+korean_empire,Korean Empire,"[""Korean Empire""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+uruguay,Uruguay,"[""Oriental Republic of Uruguay""]","[1866,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+denmark,Denmark,"[""Denmark-Norway""]","[1871,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+paraguay,Paraguay,"[""Paraguay""]","[1877,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+netherlands_antilles,Dutch West Indies,"[""Netherlands Antilles""]","[1877,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+nepal,Nepal,"[""Nepal""]","[1890,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+nicaragua,Nicaragua,"[""Republic of Nicaragua""]","[1898,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+romania,Kingdom of Romania,"[""United Principalities of Moldavia and Wallachia""]","[1900,1912]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+muscat_oman,Muscat and Oman,"[""Sultanate of Muscat and Oman""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+honduras,Honduras,"[""Honduras""]","[1895,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+guatemala,Guatemala,"[""Guatemala""]","[1842,1912]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+greenland,Greenland,"[""Greenland""]","[1895,1907]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+bulgaria,Principality of Bulgaria,"[""Principality of Bulgaria""]","[1885,1911]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+liberia,Liberia,"[""Republic of Liberia""]","[1895,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+greece,Kingdom of Greece,"[""First Hellenic Republic""]","[1885,1907]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+natal,Colony of Natal,"[""Natalia Republic""]","[1900,1907]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+costa_rica,Costa Rica,"[""Republic of Costa Rica""]","[1840,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+dominican_republic,Dominican Republic,"[""Dominican Republic""]","[1865,1915]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+serbia,Kingdom of Serbia,"[""Serbs""]","[1885,1910]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+aceh,Sultanate of Aceh,"[""Sultanate of Aceh""]","[1873,1913]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+switzerland,Switzerland,"[""Swiss Confederation""]","[1871,1914]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+netherlands,Netherlands,"[""Netherlands""]","[1871,1916]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+bhutan,Bhutan,"[""Kingdom of Bhutan""]","[1890,1911]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+haiti,Haiti,"[""Empire of Haiti""]","[1865,1914]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+belgium,Belgium,"[""Kingdom of Belgium""]","[1900,1918]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+jambi,Sultanate of Jambi,"[""Sultanate of Jambi""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+portuguese_colonies,Portuguese Colonies,"[""Portuguese Colonies""]","[1898,1907]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+el_salvador,El Salvador,"[""Republic of El Salvador""]","[1840,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+swaziland,Swaziland,"[""Swaziland""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+new_hebrides,New Hebrides,"[""New Hebrides""]","[1890,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+terengganu,Terengganu,"[""Sultanate of Terengganu""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+kedah,Kedah,"[""Sultanate of Kedah""]","[1895,1907]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+montenegro,Montenegro,"[""Montenegro""]","[1885,1910]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+kelantan,Kelantan,"[""Kelantan""]","[1900,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+cretan_state,Cretan State,"[""Cretan State""]","[1898,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+bali,Bali,"[""Bali""]","[1849,1904]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+luxembourg,Luxembourg,"[""Luxembourg""]","[1890,1914]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+perlis,Perlis,"[""Kedah-Perlis District""]","[1842,1907]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+andorra,Andorra,"[""Principality of Andorra""]","[1840,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+monaco,Monaco,"[""Kingdom of Monaco""]","[1848,1919]",unlinked,[],,,,,,,,,,True,atlas year audit 1900 CE
+sultanate_of_banjar,Sultanate of Banjar,"[""Sultanate of Banjar""]","[1526,1858]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+perak_sultanate,Perak Sultanate,"[""Sultanate of Perak""]","[1609,1821]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1800 CE
+sultanate_of_maguindanao,Sultanate of Maguindanao,"[""Sultanate of Maguindanao""]","[1612,1848]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1800 CE
+sultanate_of_sukadana,Sultanate of Sukadana,"[""Sultanate of Sukadana""]","[1619,1829]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_sambas,Sultanate of Sambas,"[""Sultanate of Sambas""]","[1619,1819]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_mempawah,Sultanate of Mempawah,"[""Sultanate of Mempawah""]","[1740,1824]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_bima,Sultanate of Bima,"[""Sultanate of Bima""]","[1626,1865]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+wadai_empire,Wadai Empire,"[""Wadai Empire""]","[1636,1889]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_darfur,Sultanate of Darfur,"[""Sultanate of Darfur""]","[1636,1821]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_palembang,Sultanate of Palembang,"[""Sultanate of Palembang""]","[1670,1808]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+bone_sultanate,Bone Sultanate,"[""Sultanate of Bone""]","[1670,1856]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1800 CE
+sultanate_of_jambi,Sultanate of Jambi,"[""Sultanate of Jambi""]","[1670,1821]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_brunei,Sultanate of Brunei,"[""Sultanate of Brunei""]","[1673,1841]",unlinked,[],,,"[[1399,1401,1399,""Sultanate of Brunei""],[1600,1601]]",,,,,,,True,atlas year audit 1800 CE
+sultanate_of_banten,Sultanate of Banten,"[""Sultanate of Banten""]","[1677,1806]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1800 CE
+bali_kingdom,Bali Kingdom,"[""Bali""]","[1687,1848]",unlinked,[],,,"[[1600,1601,1600,""Balinese Kingdom""]]",,,,,,,True,atlas year audit 1800 CE
+kingdom_of_lunda,Kingdom of Lunda,"[""Kingdom of Lunda""]","[1709,1855]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+principality_of_liechtenstein,Principality of Liechtenstein,"[""Principality of Liechtenstein""]","[1721,1813]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+terengganu_sultanate,Terengganu Sultanate,"[""Sultanate of Terengganu""]","[1727,1899]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_johor,Sultanate of Johor,"[""Sultanate of Johor""]","[1727,1819]",unlinked,[],,,"[[1600,1601],[1691,1726]]",,,,,,,True,atlas year audit 1800 CE
+sultanate_of_kutai_kartanegara,Sultanate of Kutai Kartanegara,"[""Sultanate of Kutai Kartanegara""]","[1734,1841]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+french_india,French India,"[""French India""]","[1800,1802]",unlinked,[],,,"[[1677,1720]]",,,,,,,True,atlas year audit 1800 CE
+yogyakarta_sultanate,Yogyakarta Sultanate,"[""Sultan of Yogyakarta""]","[1755,1827]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+surakarta_sunanate,Surakarta Sunanate,"[""Surakarta Sunanate""]","[1755,1827]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_sulu,Sultanate of Sulu,"[""Sultanate of Sulu""]","[1752,1829]",unlinked,[],,,"[[1600,1601],[1673,1747]]",,,,,,,True,atlas year audit 1800 CE
+sheikhdom_of_kuwait,Sheikhdom of Kuwait,"[""Kuwait""]","[1757,1804]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+kelantan_1800,Kelantan,"[""Kelantan""]","[1762,1889]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+funj_sultanate,Funj Sultanate,"[""Funj Sultanate""]","[1769,1819]",unlinked,[],,,"[[1600,1601],[1636,1768]]",,,,,,,True,atlas year audit 1800 CE
+ethiopian_empire,Ethiopian Empire,"[""Ethiopian Empire""]","[1769,1889]",unlinked,[],,,"[[1399,1401,1399,""Ethiopian Empire""],[1600,1601],[1636,1768]]",,,,,,,True,atlas year audit 1800 CE
+principality_of_guria,Principality of Guria,"[""Principality of Guria""]","[1772,1827]",unlinked,[],,,"[[1612,1726]]",,,,,,,True,atlas year audit 1800 CE
+republic_of_ragusa,Republic of Ragusa,"[""Republic of Ragusa""]","[1772,1806]",unlinked,[],,,"[[1399,1401,1399,""Republic of Ragusa""],[1429,1771]]",,,,,,,True,atlas year audit 1800 CE
+pontianak_kadriyah_sultanate,Pontianak Kadriyah Sultanate,"[""Pontianak Kadriyah Sultanate""]","[1772,1824]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+principality_of_svaneti,Principality of Svaneti,"[""Principality of Svaneti""]","[1775,1810]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+negeri_sembilan,Negeri Sembilan,"[""Negeri Sembilan""]","[1775,1872]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_selangor,Sultanate of Selangor,"[""Sultanate of Selangor""]","[1775,1872]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+chiang_mai,Chiang Mai,"[""Chiangmai""]","[1783,1852]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+principality_of_abkhazia,Principality of Abkhazia,"[""Principality of Abkhazia""]","[1788,1810]",unlinked,[],,,"[[1700,1726]]",,,,,,,True,atlas year audit 1800 CE
+khanate_of_kokand,Khanate of Kokand,"[""Khanate of Kokand""]","[1788,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+greenland_1800,Greenland,"[""Greenland""]","[1788,1804]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+principality_of_mingrelia,Principality of Mingrelia,"[""Principality of Mingrelia""]","[1788,1808]",unlinked,[],,,"[[1700,1720]]",,,,,,,True,atlas year audit 1800 CE
+kingdom_of_luang_phrabang,Kingdom of Luang Phrabang,"[""Kingdom of Luang Phrabang""]","[1791,1827]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+kingdom_of_bhutan,Kingdom of Bhutan,"[""Kingdom of Bhutan""]","[1794,1813]",unlinked,[],,,"[[1683,1787]]",,,,,,,True,atlas year audit 1800 CE
+konbaung_dynasty,Konbaung dynasty,"[""Konbaung Dynasty""]","[1794,1814]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+post_angkor,Post-Angkor Cambodia,"[""Khmer Empire""]","[1796,1802]",unlinked,[],,,"[[1600,1601],[1700,1701]]",,,,,,,True,atlas year audit 1800 CE
+kingdom_of_vientiane,Kingdom of Vientiane,"[""Vientiane""]","[1796,1824]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+batavian_republic,Batavian Republic,"[""Batavian Republic""]","[1796,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+merina_kingdom,Merina Kingdom,"[""Merina Kingdom""]","[1796,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+kingdom_of_hawaii,Kingdom of Hawaiʻi,"[""Kingdom of Hawaï'i""]","[1796,1810]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+kingdom_of_champasak,Kingdom of Champasak,"[""Kingdom of Champasak""]","[1796,1827]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+british_ceylon,British Ceylon,"[""British Ceylon""]","[1796,1813]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+rattanakosin_kingdom,Rattanakosin Kingdom,"[""Rattanakosin Kingdom""]","[1796,1821]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+british_cape_colony,British Cape Colony,"[""British Cape Colony""]","[1797,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+county_of_urgell,County of Urgell,"[""County of Urgell""]","[1797,1802]",unlinked,[],,,"[[1199,1201,1199,""County of Urgell""],[1399,1401,1399,""County of Urgell""],[1642,1701]]",,,,,,,True,atlas year audit 1800 CE
+yemeni_zaidi_state,Yemeni Zaidi State,"[""Qasimids""]","[1800,1802]",unlinked,[],,,"[[1683,1733]]",,,,,,,True,atlas year audit 1800 CE
+first_saudi_state,First Saudi State,"[""Emirate of Diriyah""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+sultanate_of_malacca,Sultanate of Malacca,"[""Sultanate of Malacca""]","[1800,1802]",unlinked,[],,,"[[1691,1743]]",,,,,,,True,atlas year audit 1800 CE
+cispadane_republic,Cispadane Republic,"[""Cispadane Republic""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+kingdom_of_sardinia,Kingdom of Sardinia,"[""Kingdom of Sardinia""]","[1800,1813]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+british_colonies_1800,British colonies,"[""British Colonial Empire""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+new_netherland,New Netherland,"[""New Netherland""]","[1800,1802]",unlinked,[],,,"[[1691,1701]]",,,,,,,True,atlas year audit 1800 CE
+electorate_of_hanover,Electorate of Hanover,"[""Electorate of Hanover""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+cambodia_delta,Cambodia,"[""Cambodia""]","[1800,1802]",unlinked,[],,,"[[1700,1756]]",,,,,,,True,atlas year audit 1800 CE
+sultanate_of_kedah,Sultanate of Kedah,"[""Sultanate of Kedah""]","[1800,1821]",unlinked,[],,,"[[1600,1601],[1691,1799]]",,,,,,,True,atlas year audit 1800 CE
+dutch_indies_1800,Dutch East Indies,"[""Dutch East Indies""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+danish_india,Danish India,"[""Danish India""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+bamana_empire,Bamana Empire,"[""Bamana Empire""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+grand_duchy_of_tuscany,Grand Duchy of Tuscany,"[""Grand Duchy of Tuscany""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+tay_son_dynasty,Tây Sơn dynasty,"[""Tây Sơn dynasty""]","[1800,1802]",unlinked,[],,,,,,,,,,True,atlas year audit 1800 CE
+dutch_gold_coast,Dutch Gold Coast,"[""Dutch Cape Coast""]","[1700,1720]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+dutch_cape,Dutch Cape Colony,"[""Dutch Cape Coast""]","[1700,1720]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+kantipur,Kingdom of Kantipur,"[""Kathmandu""]","[1560,1743]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+kartli,Kingdom of Kartli,"[""Kingdom of Kartli""]","[1612,1701]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+blambangan,Blambangan Kingdom,"[""Blambangan Kingdom""]","[1622,1740]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+jesuit_reductions,Jesuit missions among the Guaraní,"[""Jesuit Reducciones""]","[1640,1737]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+kutai,Kutai Kingdom,"[""Kutai Kingdom""]","[1648,1726]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+danish_gold_coast,Danish Gold Coast,"[""Danish India""]","[1659,1733]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+sloboda_ukraine,Sloboda Ukraine,"[""Sloboda Ukraine""]","[1670,1751]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+mrauk_u,Kingdom of Mrauk U,"[""Kingdom of Mrauk U""]","[1670,1740]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+astrakhan_khanate,Astrakhan Khanate,"[""Astrakhan Khanate""]","[1670,1762]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+saadi,Saadi Sultanate,"[""Saadi Sultanate""]","[1670,1737]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+comtat_venaissin,Comtat Venaissin,"[""Comtat Venaissin""]","[1677,1699]",unlinked,[],,,"[[1399,1401,1399,""Comtat Venaissin""],[1600,1601],[1700,1701]]",,,,,,,True,atlas year audit 1700 CE
+mataram_sultanate,Mataram Sultanate,"[""Mataram Sultanate""]","[1683,1705]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+taungoo,Taungoo dynasty,"[""First Toungoo Empire""]","[1683,1733]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+bukhara_khanate,Khanate of Bukhara,"[""Khanate of Bukhara""]","[1687,1708]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+small_horde,Small Horde,"[""Small Horde""]","[1691,1733]",unlinked,[],,,[],,,,,,,True,atlas year audit 1700 CE
+old_swiss_confederacy,Old Swiss Confederacy,"[""Swiss Confederation""]","[1696,1733]",unlinked,[],,,"[[1399,1401,1399,""Swiss Confederation""],[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+lorraine,Duchy of Lorraine,"[""Duchy of Lorraine""]","[1700,1701]",unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1700 CE
+yarubid,Yarubid dynasty,"[""Yarubid dynasty""]","[1700,1717]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+ganden_phodrang,Ganden Phodrang,"[""Tibet""]","[1700,1701]",unlinked,[],,,,,,,,,,True,atlas year audit 1700 CE
+gowa,Sultanate of Gowa,"[""Sultanate of Gowa""]",,unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1600 CE
+trier,Electorate of Trier,"[""Electorate of Trier""]",,unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1600 CE
+yarkent,Yarkent Khanate,"[""Eastern Moghulistan""]",,unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1600 CE
+mac,Mạc dynasty,"[""Đại Việt""]",,unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1600 CE
+lan_na,Lan Na,"[""Lan Na""]",,unlinked,[],,,"[[1300,1300,1300,""Lan Na Kingdom""],[1399,1401,1399,""Lan Na Kingdom""],[1600,1601]]",,,,,,,True,atlas year audit 1600 CE
+japan_west,Japan (other domains),"[""Warring States Japan""]",,unlinked,[],,,"[[1600,1601]]",,,,,,,True,atlas year audit 1600 CE
+transylvania,Principality of Transylvania,"[""Principality of Transylvania""]",,unlinked,[],,,"[[1600,1601,1599]]",,,,,,"In 1600–01 Cliopatria groups Wallachia, Transylvania and Moldavia in one polygon. Folio uses their last separate 1599 outlines. The borders are approximate and do not show military occupations.",True,atlas year audit 1600 CE
+southern_netherlands,Spanish Netherlands,"[""Iberian Union""]",,unlinked,[],,,"[[1600,1601],[1602,1608]]",,,,,,,True,atlas year audit 1600 CE
+kingdom_of_navarre,Kingdom of Navarre,"[""Kingdom of Navarre""]","[1399,1401]",unlinked,[],,,"[[1200,1201,1202,""Kingdom of Navarre""]]",,,,,,For 1200–01 the Atlas uses Cliopatria’s 1202 outline for Navarre after the loss of Vitoria and San Sebastián. The rest of the frontier is approximate.,True,atlas year audit 1400 CE
+kingdom_of_hungary,Kingdom of Hungary,"[""Kingdom of Hungary""]","[1399,1401]",unlinked,[],,,"[[1200,1200,1200,""Kingdom of Hungary""]]",,,,,,,True,atlas year audit 1400 CE
+marinid_sultanate,Marinid Sultanate,"[""Marinid Sultanate""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+english_pale,English Pale,"[""Kingdom of England""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+kingdom_of_sicily,Kingdom of Sicily,"[""Crown of Aragon""]","[1399,1401]",unlinked,[],,,"[[1199,1201,1199,""Kingdom of Sicily""],[1300,1300,1300,""Crown of Aragon""]]",,,,,,,True,atlas year audit 1400 CE
+duchy_of_brittany,Duchy of Brittany,"[""Duchy of Brittany""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+judicate_of_arborea,Judicate of Arborea,"[""Giudicato of Arborea""]","[1399,1401]",unlinked,[],,,"[[1094,1110,1094,""Giudicato of Arborea""],[1199,1201,1199,""Giudicato of Arborea""]]",,,,,,,True,atlas year audit 1400 CE
+patriarchate_of_aquileia,Patriarchate of Aquileia,"[""Patriarchate of Aquileia""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+margraviate_of_moravia,Margraviate of Moravia,"[""Margraviate of Moravia""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+rasulid_yemen,Rasulid Yemen,"[""Rasulid Dynasty""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+kingdom_of_cyprus,Kingdom of Cyprus,"[""Kingdom of Cyprus""]","[1399,1401]",unlinked,[],,,"[[1200,1200,1200,""Kingdom of Cyprus""],[1300,1300,1300,""Kingdom of Cyprus""]]",,,,,,,True,atlas year audit 1400 CE
+tocco_possessions,Tocco possessions,"[""House of Tocco""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+principality_of_theodoro,Principality of Theodoro,"[""Principality of Theodoro""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+samma_sindh,Samma Sindh,"[""Sind-Samma Dynasty""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+jaffna_kingdom,Jaffna kingdom,"[""Jaffna kingdom""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+ava_kingdom,Ava Kingdom,"[""Ava Kingdom""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+hanthawaddy_kingdom,Hanthawaddy Kingdom,"[""Hanthawaddy Kingdom""]","[1399,1401]",unlinked,[],,,"[[1300,1300,1300,""Hanthawaddy Kingdom""]]",,,,,,,True,atlas year audit 1400 CE
+kashmir_sultanate,Kashmir Sultanate,"[""Kashmiri Sultanate""]","[1399,1401]",unlinked,[],,,,,,,,,,True,atlas year audit 1400 CE
+sunda_kingdom,Sunda Kingdom,"[""Sunda Kingdom""]","[1399,1401]",unlinked,[],,,"[[1199,1201,1199,""Sunda Kingdom""],[1300,1300,1300,""Sunda Kingdom""]]",,,,,,,True,atlas year audit 1400 CE
+kingdom_of_tlemcen,Kingdom of Tlemcen,"[""Zayyanid dynasty""]","[1399,1401]",unlinked,[],,,"[[1300,1300,1300,""Zayyanid dynasty""]]",,,,,,,True,atlas year audit 1400 CE
+hafsid_ifriqiya,Hafsid Ifriqiya,"[""Hafsid Dynasty""]","[1399,1401]",unlinked,[],,,"[[1300,1300,1300,""Hafsid Dynasty""]]",,,,,,,True,atlas year audit 1400 CE
+chimu,Chimú,"[""Chimu Empire""]","[1399,1401]",unlinked,[],,,"[[1300,1300,1300,""Chimu Empire""]]",,,,,,,True,atlas year audit 1400 CE
+lordship_of_ireland,Lordship of Ireland,"[""Kingdom of England""]","[1300,1300]",unlinked,[],,,"[[1200,1200,1200,""Angevin Empire""]]",,,,,,,True,atlas year audit 1300 CE
+kingdom_of_majorca,Kingdom of Majorca,"[""Kingdom of Majorca""]","[1300,1300]",unlinked,[],,,,,,,,,,True,atlas year audit 1300 CE
+armenian_kingdom_of_cilicia,Armenian Kingdom of Cilicia,"[""Armenian Kingdom of Cilicia""]","[1300,1300]",unlinked,[],,,"[[1200,1200,1200,""Armenian Kingdom of Cilicia""]]",,,,,,,True,atlas year audit 1300 CE
+myinsaing_kingdom,Myinsaing Kingdom,"[""Myinsaing Kingdom""]","[1300,1300]",unlinked,[],,,,,,,,,,True,atlas year audit 1300 CE
+sukhothai_kingdom,Sukhothai Kingdom,"[""Sukhothai Kingdom""]","[1300,1300]",unlinked,[],,,,,,,,,,True,atlas year audit 1300 CE
+ifat_sultanate,Ifat Sultanate,"[""Ifat Sultanate""]","[1300,1300]",unlinked,[],,,,,,,,,,True,atlas year audit 1300 CE
+second_bulgarian_empire,Second Bulgarian Empire,"[""Second Bulgarian Empire""]",,unlinked,[],,,"[[1200,1200,1200,""Second Bulgarian Empire""]]",,,,,,,True,atlas year audit 1200 CE
+banate_of_bosnia,Banate of Bosnia,"[""Banate of Bosnia""]",,unlinked,[],,,"[[1199,1201,1199,""Banate of Bosnia""]]",,,,,,,True,atlas year audit 1200 CE
+grand_principality_of_serbia,Grand Principality of Serbia,"[""Kingdom of Serbia""]",,unlinked,[],,,"[[1200,1200,1200,""Kingdom of Serbia""]]",,,,,,,True,atlas year audit 1200 CE
+kingdom_of_the_isles,Kingdom of the Isles,"[""Kingdom of Mann""]",,unlinked,[],,,"[[1200,1200,1200,""Kingdom of Mann""]]",,,,,,,True,atlas year audit 1200 CE
+angevin_lands,Continental Angevin lands,"[""Angevin Empire""]",,unlinked,[],,,"[[1200,1200,1200,""Angevin Empire""]]",,,,,,,True,atlas year audit 1200 CE
+county_of_champagne,County of Champagne,"[""County of Champagne""]",,unlinked,[],,,"[[1199,1201,1199,""County of Champagne""]]",,,,,,,True,atlas year audit 1200 CE
+county_of_blois,County of Blois,"[""County of Blôis""]",,unlinked,[],,,"[[1199,1201,1199,""County of Blôis""]]",,,,,,,True,atlas year audit 1200 CE
+county_of_nevers,County of Nevers,"[""County of Nevers""]",,unlinked,[],,,"[[1199,1201,1199,""County of Nevers""]]",,,,,,,True,atlas year audit 1200 CE
+county_of_flanders,County of Flanders,"[""County of Flanders""]",,unlinked,[],,,"[[1200,1200,1200,""County of Flanders""]]",,,,,,,True,atlas year audit 1200 CE
+county_of_toulouse,County of Toulouse,"[""County of Toulouse""]",,unlinked,[],,,"[[1199,1201,1199,""County of Toulouse""]]",,,,,,,True,atlas year audit 1200 CE
+county_of_boulogne,County of Boulogne,"[""County of Boulogne""]",,unlinked,[],,,"[[1199,1201,1199,""County of Boulogne""]]",,,,,,,True,atlas year audit 1200 CE
+kingdom_of_leon,Kingdom of León,"[""Kingdom of León""]",,unlinked,[],,,"[[1199,1201,1199,""Kingdom of León""]]",,,,,,,True,atlas year audit 1200 CE
+banu_ghaniya_in_the_balearics,Banu Ghaniya in the Balearics,"[""Almoravid Dynasty""]",,unlinked,[],,,"[[1200,1200,1200,""Almoravid Dynasty""]]",,,,,,,True,atlas year audit 1200 CE
+judicate_of_gallura,Judicate of Gallura,"[""Giudicato of Gallura""]",,unlinked,[],,,"[[1094,1110,1094,""Giudicato of Gallura""],[1199,1201,1199,""Giudicato of Gallura""]]",,,,,,,True,atlas year audit 1200 CE
+judicate_of_logudoro,Judicate of Logudoro,"[""Giudicato of Logudoro""]",,unlinked,[],,,"[[1094,1110,1094,""Giudicato of Logudoro""],[1199,1201,1199,""Giudicato of Logudoro""]]",,,,,,,True,atlas year audit 1200 CE
+icelandic_commonwealth,Icelandic Commonwealth,"[""Icelandic Commonwealth""]",,unlinked,[],,,"[[1094,1110,1094,""Icelandic Commonwealth""],[1199,1201,1199,""Icelandic Commonwealth""]]",,,,,,,True,atlas year audit 1200 CE
+kingdom_of_norway,Kingdom of Norway,"[""Old Kingdom of Norway""]",,unlinked,[],,,"[[1199,1201,1199,""Old Kingdom of Norway""]]",,,,,,,True,atlas year audit 1200 CE
+shirvan,Shirvan,"[""Shirvan""]",,unlinked,[],,,"[[1199,1201,1199,""Shirvan""]]",,,,,,,True,atlas year audit 1200 CE
+kingdom_of_polonnaruwa,Kingdom of Polonnaruwa,"[""Kingdom of Polonnaruwa""]",,unlinked,[],,,"[[1094,1109,1094,""Kingdom of Polonnaruwa""],[1200,1200,1200,""Kingdom of Polonnaruwa""]]",,,,,,,True,atlas year audit 1200 CE
+kediri_kingdom,Kediri Kingdom,"[""Kediri Kingdom""]",,unlinked,[],,,"[[1199,1201,1199,""Kediri Kingdom""]]",,,,,,,True,atlas year audit 1200 CE
+hariphunchai,Hariphunchai,"[""Haripuñjaya""]",,unlinked,[],,,"[[1199,1201,1199,""Haripuñjaya""]]",,,,,,,True,atlas year audit 1200 CE
+danishmendids,Danishmendids,"[""Danishmendids""]",,unlinked,[],,,"[[1099,1106,1099,""Danishmendids""]]",,,,,,,True,atlas year audit 1100 CE
+leon_castile,León and Castile,"[""Kingdom of Castile""]",,unlinked,[],,,"[[1099,1101,1099,""Kingdom of Castile""]]",,,,,,,True,atlas year audit 1100 CE
+valencia,Valencia under Jimena,"[""Kingdom of Castile""]",,unlinked,[],,,"[[1099,1101,1099,""Kingdom of Castile""]]",,,,,,,True,atlas year audit 1100 CE
+aragon_and_pamplona,Aragon and Pamplona,"[""Kingdom of Aragon""]",,unlinked,[],,,"[[1100,1103,1100,""Kingdom of Aragon""]]",,,,,,,True,atlas year audit 1100 CE
+taifa_of_zaragoza,Taifa of Zaragoza,"[""Taifa of Zaragoza""]",,unlinked,[],,,"[[1099,1109,1099,""Taifa of Zaragoza""]]",,,,,,,True,atlas year audit 1100 CE
+taifa_of_albarrac_n,Taifa of Albarracín,"[""Taifa of Albarracín""]",,unlinked,[],,,"[[1099,1103,1099,""Taifa of Albarracín""]]",,,,,,,True,atlas year audit 1100 CE
+judicate_of_cagliari,Judicate of Cagliari,"[""Giudicato of Cagliari""]",,unlinked,[],,,"[[1094,1110,1094,""Giudicato of Cagliari""]]",,,,,,,True,atlas year audit 1100 CE
+british_raj,British Raj,"[""British Raj""]","[1937,1945]",war,[],,,,,,,,,,,
+south_africa,Union of South Africa,"[""South Africa""]","[1937,1945]",war,[],,,,,,,,,,,
+yugoslavia,Kingdom of Yugoslavia,"[""Yugoslavia""]","[1937,1945]",war,[],,,,,,,,,,,
+aetolian_league,Aetolian League,"[""Aetolian League""]","[-284,-189]",war,[],,,,,,,,,,,
+athenian_coalition,Athenian Coalition,"[""Athenian Coalition""]","[-323,-319]",war,[],,,,,,,,,,,

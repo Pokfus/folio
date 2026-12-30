@@ -1,0 +1,3 @@
+label,line
+gate-build-area-sets,"build-area-sets --check: ok — us-reservations: current 336 areas / 1525 rings, former 29 areas / 29 rings; 119305 B (budget 204800); regeneration skipped (source not cached or mapshaper not installed)"
+gate-build-area-sets,build-area-sets --check: ok — lakota-reservations: current 5 areas / 249 rings; 16818 B (budget 204800); regeneration skipped (source not cached or mapshaper not installed)
