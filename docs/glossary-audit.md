@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2444 · ongoing.** 18,513 terms, 462 complete, 589 in research, 194 blocked, 17,268 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2445 · ongoing.** 18,610 terms, 462 complete, 589 in research, 194 blocked, 17,365 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Economics cards `ec-101`–`ec-200` each have one unambiguous glossary match. They add 97 terms to the screening queue, revise the definitions and sources for *Principal–agent problem* and *Monopoly*, and reuse *Bounded rationality* from Psychology. The broader *Elasticity* entry no longer claims the alias *elastic demand*, which now opens the entry for `ec-102`.
+
+Six headings date a paper, a model or the introduction of a term. The other 94 cover concepts, market arrangements and patterns of behaviour without a single defining date. None calls for an Atlas location. Nineteen terms lack a dedicated reference link.
+
+Card `ec-103` shares a demand and revenue diagram with its entry. Illustrations remain open for 101–102 and 104–200. Repeat searches returned unrelated results or hit Commons rate limits, and the textbook diagrams reviewed fell below the resolution threshold.
 
 Biology cards `bio-601`–`bio-700` each have one unambiguous glossary match. The batch adds 97 terms to the screening queue and revises *Pollen* and *Seed dormancy*. The review for *Bile* now covers `bio-678`. Its diagram of bile salts around a fat droplet complements the card’s photograph of bile.
 
