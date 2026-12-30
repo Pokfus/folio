@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2462 · ongoing.** 18,132 terms, 555 complete, 496 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2463 · ongoing.** 18,132 terms, 558 complete, 493 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-009 at Gudea statue B, Gupta coinage and Guqin. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-009 at Gwanggaeto Stele, Gypsum and Handscroll. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1236,3 +1236,9 @@ The Kyiv and Novgorod grivnas differed in form and weight. Their use as payment 
 All 12 rows pass both citation checks. The four reader layouts cover sources, keyboard navigation, images, links, scrolling and the Murom and Hangzhou maps. Since 1.2457 the 15 reassessments cite 57 glossary references, 56 open. The 12 cards have 40 date and detail rows in all. Gaps remain at 2,084 by inference and 1,722 in the reader, compared with 2,102 and 1,741 on unchanged main. The Wikipedia register retains 13,250 card links. No new animal assignments.
 
 Of 18,132 entries, 555 are complete, 496 in research, 194 blocked and 16,887 screened only. Objects have 438 complete, 380 in research and 135 screened only. Restored 275 approvals with 622 reassessments left, including 126 blocked. Next in object-009 (12 complete, 27 in research and 1 screened only) are Gudea statue B, Gupta coinage and Guqin.
+
+**30 December 2026 · 1.2463 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009, Gudea to Guqin.** The two published chronologies for Gudea statue B disagree. Münster gives about 2130–2110 BCE and the catalogue entry on p. 427 of the Met’s *Art of the First Cities* gives about 2090 BCE for the same Louvre statue. Recovered the catalogue essays in the museum’s complete volume. Gupta coinage belongs to the fourth through sixth centuries. The Sanchi gift and first and fifth Damodarpur plates now have their own named months, days and Gupta years. Removed a mountain range from the Dinara card with a manual no-link decision (13,249 of 15,282 linked). The guqin heading dates an early form around 433 BCE. Its illustrated example is late 16th century. The inaccessible UNESCO record and general proclamation notice did not independently verify the old heritage rows. The earlier account remains in git.
+
+Ten date and detail rows pass both citation checks. Checked both reader widths and themes, including images, sources, scrolling and keyboard navigation. PR run 52754953623 and main 52744572789 both failed dates, difficulty, phone and 26 browser suites each, with 25 suites in common. Both passed the Atlas frame gate. Whiteboard failed on main alone. Atlas fallbacks exceeded 150 ms on the PR (156 ms) and passed on main in CI. The same timing failure reproduced locally on unchanged main (817 ms). No test changed.
+
+Of 18,132 entries, 558 are complete, 493 in research, 194 blocked and 16,887 screened only. Objects have 441 complete, 377 in research and 135 screened only. Restored 278 approvals with 619 reassessments left, including 126 blocked. Next in object-009 (15 complete, 24 in research and 1 screened only) are Gwanggaeto Stele, Gypsum and Handscroll.

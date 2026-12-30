@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T23:46Z",
+ "generated": "2026-12-30T14:42Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11430,
+  "ok": 11429,
   "redirect-broader": 1082,
   "redirect-variant": 598,
   "section-redirect": 272,
-  "none": 1626,
+  "none": 1627,
   "disambig-resolved": 115,
   "disambiguation": 121,
   "list-page": 11,
@@ -90096,10 +90096,11 @@
   },
   "in-184": {
    "answer": "Dinara",
-   "title": "Dinara",
-   "url": "https://en.wikipedia.org/wiki/Dinara",
-   "via": "answer",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "in-185": {
    "answer": "Iron pillar of Delhi",

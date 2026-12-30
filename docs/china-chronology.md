@@ -1459,7 +1459,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Wu Liang Shrine: carved / honours / dug out | c. 150 CE, the traditional date / Wu Liang, who died on 4 July 151 CE / autumn 1786, by Huang Yi | the card’s sources (`cnh-966`) |
 | Bianzhong: early sets / Marquis Yi | c. 1046 – 771 BCE, the Western Zhou / Buried no earlier than 433 BCE | the card’s sources (`cnh-967`) |
 | Pipa: name explained / famous poem / music printed | 25 – 220 CE, in an Eastern Han dictionary / autumn 816 CE, by Bai Juyi / 1818, the first pipa anthology | the card’s sources (`cnh-968`) |
-| Guqin: early form / proclaimed / on unesco’s list / strings | c. 433 BCE, short, with ten strings / 7 November 2003, by UNESCO / 4 November 2008 / Seven, over 13 small studs | the card’s sources (`cnh-969`) |
+| Guqin: early form / strings / studs / illustrated | c. 433 BCE, ten strings / Seven / 13 small studs / Late 16th century | the card’s sources (`cnh-969`) |
 | Kunqu: new style / proclaimed / on unesco’s list | 1500s, shaped by Wei Liangfu / 18 May 2001, by UNESCO / 4 November 2008 | the card’s sources (`cnh-970`) |
 | Mei Lanfang: birth / stage debut / new york opening / death | 22 October 1894 / 17 August 1904 (age 9) / 17 February 1930 (age 35) / 8 August 1961 (age 66) | the card’s sources (`cnh-971`) |
 | Dingjun Mountain: filmed / first showing | 1905, three scenes of an opera / 28 December 1905, by one account | the card’s sources (`cnh-972`) |

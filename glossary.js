@@ -22800,7 +22800,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dancing_Girl_(prehistoric_sculpture)": "c. 2700–2100 BCE (National Museum, New Delhi)",
 "Mask_of_Sargon": "c. 2300 – 2159 BCE",
 "Victory_Stele_of_Naram-Sin": "c. 2254 – 2218 BCE",
-"Gudea_statue_B": "c. 2130 – 2090 BCE",
+"Gudea_statue_B": "c. 2130 – 2110 or c. 2090 BCE",
 "Priest-King_(sculpture)": "c. 2000 BCE",
 "Spring_Fresco": "Late Cycladic I · painted c. 1600 – 1500 BCE",
 "Lioness_Devouring_a_Boy": "c. 900–700 BCE",
@@ -27020,7 +27020,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gogok": "Classic form in the 4th century CE",
 "Goguryeo_Monument,_Chungju": "Possibly c. 450 CE",
 "Gommateshwara_statue": "981 or c. 983 CE",
-"Guan_ware": "Southern Song court, 1127 – 1279"
+"Guan_ware": "Southern Song court, 1127 – 1279",
+"Gupta_coinage": "4th – 6th century CE",
+"Guqin": "Early form, c. 433 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

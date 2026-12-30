@@ -2944,6 +2944,7 @@
     Gladius: ["Spain"], // The ancient sword type.
     "Goguryeo_Monument,_Chungju": ["Goryeo"],
     Gommateshwara_statue: ["Ganges", "Rice"], "in-823": ["Ganges"], // The Ganga dynasty.
+    Guqin: ["Somatosensory_system"],
     Handscroll: ["Colophon_(publishing)"],
     Hansatsu: ["Fukui_(city)"],
     Hiawatha_Belt: ["Council"],
