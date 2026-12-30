@@ -1441,7 +1441,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Huang Quan: birth / six cranes mural / at court / death | c. 900 CE, or 903 CE / 944 CE (age c. 40–44) / To 965 CE, for the rulers of Shu / 965 CE (age c. 61–65) | the card’s sources (`cnh-948`) |
 | Night Revels of Han Xizai: original / surviving copy | c. 900 – 1000 CE, by Gu Hongzhong / c. 1127 – 1279, by one curator’s view | the card’s sources (`cnh-949`) |
 | Four Masters of the Yuan dynasty: lives / famous scroll | 1269 – 1385, first birth to last death / Huang’s Fuchun Mountains, c. 1347 – 1350 | the card’s sources (`cnh-950`) |
-| Handscroll: painted since / usual height | At least c. 300 – 400 CE / 23 – 36 cm (9 – 14 in) | the card’s sources (`cnh-951`) |
+| Handscroll: painted by / usual height / illustrated | 4th century CE / 23 – 36 centimetres (9 – 14 inches) / 1508 | the card’s sources (`cnh-951`) |
 | Xiling Seal Society: founded / first president | 1904, in late autumn by its own story / Wu Changshuo, elected in 1913 | the card’s sources (`cnh-952`) |
 | Mao Gong ding: cast / found / size / inscription | c. 827 – 782 BCE, under King Xuan / c. 1850, known by 1852 / 53.8 cm (21.2 in) high, 34.7 kg (76.5 lb) / 497 characters by one count, 499 by another | the card’s sources (`cnh-953`) |
 | Jade burial suit, period / personal prohibition / tomb entered | Han dynasty, 206 BCE – 220 CE / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May or June 1968, accounts differ | the card’s sources (`cnh-954`) |

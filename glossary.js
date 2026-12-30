@@ -22704,7 +22704,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Taejo_of_Goguryeo": "r. 53–146, by tradition",
 "Goguryeo–Wei_War": "244–245",
 "Gwanggaeto_the_Great": "374–412",
-"Gwanggaeto_Stele": "414 CE",
+"Gwanggaeto_Stele": "414 CE, burial on day 29 of the ninth lunar month",
 "Jangsu_of_Goguryeo": "394–491",
 "Goguryeo_tombs": "c. 300–668",
 "Anak_Tomb_No._3": "inscription dated 357 CE",
@@ -27022,7 +27022,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gommateshwara_statue": "981 or c. 983 CE",
 "Guan_ware": "Southern Song court, 1127 – 1279",
 "Gupta_coinage": "4th – 6th century CE",
-"Guqin": "Early form, c. 433 BCE"
+"Guqin": "Early form, c. 433 BCE",
+"Handscroll": "Painted in China by the 4th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

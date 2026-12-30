@@ -17989,10 +17989,10 @@
     ]
   },
   "Gwanggaeto_Stele": {
-    "reviewedOn": "2026-12-26",
-    "digest": "f354883da5cca0443614",
-    "cardDigest": "c8006dc4e8fc646eb762",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "5ee58759d6233c7bc443",
+    "cardDigest": "ffc506ae084d5072a89d",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -18001,25 +18001,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked the Korean account on height, lost characters and the disputed passage, and Lee’s three sections against ko-112 and ko-115. Added the era. Yumeto’s CC BY-SA 4.0 photograph shows the protected stone. The inscription is the subject, distinct from the tomb complex at Ji’an.",
+    "notes": "The text reads 甲寅年九月廿九日乙酉 for the move to the tomb, then mentions erection. This resolves the Academy entry’s 19/29 inconsistency without assuming a modern calendar date. Checked the disputed Sinmyo passage, counts and tomb duties, ko-112 and the Ji’an city locator. Yumeto’s CC BY-SA 4.0 photograph shows the protected stone. No separate inscription window.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date precision or scope"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -18053,23 +18045,48 @@
             "date precision or scope"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "f354883da5cca0443614",
+        "cardDigest": "c8006dc4e8fc646eb762",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the Korean account on height, lost characters and the disputed passage, and Lee’s three sections against ko-112 and ko-115. Added the era. Yumeto’s CC BY-SA 4.0 photograph shows the protected stone. The inscription is the subject, distinct from the tomb complex at Ji’an.",
+        "issues": []
       }
     ]
   },
   "Gypsum": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7ac089b03375f89550e2",
+    "reviewedOn": "2026-12-30",
+    "digest": "454f4df2bbc4cd6df395",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
     "links": "ok",
     "wiki": "ok",
-    "image": "improved",
+    "image": "ok",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "kept",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -18078,47 +18095,87 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Compared the USGS mineral profile with its commodity overview on wallboard. The annual PDF refused access. Dropped the absolute cement claim. Descouens’s CC BY-SA 4.0 specimen is from Carresse-Cassaber. Checked gr-010 and the geology uses. Worldwide mineral.",
+    "notes": "The Handbook confirms the dihydrate structure and alternative formation from anhydrite. Checked evaporite beds, gypsum alabaster, wallboard and cement setting separately. Descouens’s CC BY-SA 4.0 photograph shows the Carresse-Cassaber specimen. No date or location for the mineral itself.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7ac089b03375f89550e2",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Compared the USGS mineral profile with its commodity overview on wallboard. The annual PDF refused access. Dropped the absolute cement claim. Descouens’s CC BY-SA 4.0 specimen is from Carresse-Cassaber. Checked gr-010 and the geology uses. Worldwide mineral.",
+        "issues": []
+      }
+    ]
   },
   "Handscroll": {
-    "reviewedOn": "2026-12-26",
-    "digest": "a084eee6c84ab1170f17",
-    "cardDigest": "0634a288f11e94dc5226",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "d14c9119f3bfa159f466",
+    "cardDigest": "b6064f7f1b7329de7993",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
-    "facts": "ok",
+    "facts": "improved",
     "citations": "improved",
-    "links": "improved",
+    "links": "ok",
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Ebrey gives the dimensions, the Asian Art Museum the handling and additions, Naitove the early chronology. Compared cnh-951 and the adjacent painting cards. The Met marks Tang Yin’s 1508 work public domain. The format has no single location. Suppressed the book-production sense of colophon in this context.\n",
+    "notes": "Naitove gives a fourth-century terminus for the painted Chinese format, distinct from earlier books. Matched cnh-951, seals, viewing and dimensions to Ebrey and Delbanco. Met 1989.363.53 is attributed to Tang Yin, datable to 1508, with a CC0 image. Retained the colophon suppression. No single site.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "a084eee6c84ab1170f17",
+        "cardDigest": "0634a288f11e94dc5226",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "ok",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Ebrey gives the dimensions, the Asian Art Museum the handling and additions, Naitove the early chronology. Compared cnh-951 and the adjacent painting cards. The Met marks Tang Yin’s 1508 work public domain. The format has no single location. Suppressed the book-production sense of colophon in this context.\n",
+        "issues": []
+      }
+    ]
   },
   "Hansatsu": {
     "reviewedOn": "2026-12-26",
