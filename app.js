@@ -2950,7 +2950,9 @@
     Hansatsu: ["Fukui_(city)"],
     Hiawatha_Belt: ["Council"],
     "Iapetus_(moon)": ["Equator"],
-    Iconostasis: ["Sanctuary", "Greek_altar"],
+    Iconostasis: ["Sanctuary", "Greek_altar", "Byzantium"], // Orthodox worship and the Byzantine Empire.
+    "ru-841": ["Sanctuary", "Greek_altar", "Byzantium"],
+    Imagines_maiorum: ["Attention"], "rm-824": ["Attention"], // Public notice at a funeral.
     Inariyama_sword: ["Saitama_(city)"],
     Lakes_and_rivers_of_Titan: ["Titans"],
     Lignin: ["Alcohol_(drug)"],
