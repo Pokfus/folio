@@ -87,7 +87,16 @@ File | Contents
 after.zip | Main screenshots and runtime, seats, both variants of the additional five-card control
 after-edges.zip | Edge-year screenshots and runtime, including rejected camera or setting attempts separately
 installed-data.zip | Full installed history, expanded index, layers, packing, rings and build reports
-evidence.zip | Scripts, suite logs, extended comparison tables, interaction traces and two sets of 56 integrated frames
+evidence.zip | Scripts, suite logs, extended comparison tables, interaction traces and two sets of 56 integrated frames and both 59-frame terrain controls
 comparison.zip | Workflow identities, jobs, checkout evidence, red assertions, timing comparison and parser
 
 For performance, `perf` runs the two histories on the same checkout with a restore trap. `timing` separately reproduces the playback assertions. The suite register includes intermediate failures and diagnostics. The history build duration uses the creation and final modification times of the complete log. The build's own clock covers generation of the binary. The project still has the historical evidence limitations described above.
+
+
+### Later comparisons
+
+The two 56-frame checks follow merges of subject and date changes with an unchanged renderer and history. The colour checks then compare the old and new renderers on each historical dataset and finally the two histories under the new renderer. The latter comparison uses the contributor's tip before this audit, reproduced by a read-only archive on disk. A value of one in the centre column means that any data in the centre observation changed. It is not necessarily a change of state. `colour.py` verifies every JSON and PNG against its camera record. The original, history-only and subsequent versions are kept separately.
+
+For exact reproductions of the timing probes use the checkout recorded for the pair. `performance.py` reads logs, without launching a browser. `motion.js` traces requests on the performance route in two contexts, with a different response for the positive-control history request. `static-redraw.js` logs a separate 2D interaction. These are diagnostics, outside the two frame-gate measurements. The `isolated` script uses the project's viewport filter for the phone failure. The first run used all viewports.
+
+The CI archive groups results by run and attempt. The jobs table retains skip and cancellation information, and the SHA file records the checkout in each log. Failure keys shorten details for pairing, so consult the full diagnostic columns and excerpts as well as counts. No workflow result is inferred from local results.

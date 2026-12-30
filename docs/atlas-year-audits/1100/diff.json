@@ -460,7 +460,73 @@
       "integration1297": {
         "total": 56,
         "pixelOnly": 27
+      },
+      "colour": {
+        "after to colour-after": {
+          "total": 59,
+          "night": 8,
+          "pixels_different": 54,
+          "year": 0,
+          "camera": 0,
+          "theme": 0,
+          "mode": 0,
+          "dark": 0,
+          "layers": 0,
+          "viewport": 0,
+          "alive": 0,
+          "labels": 0,
+          "marks": 0,
+          "layoutMarks": 0,
+          "selected": 0,
+          "centre": 0
+        },
+        "before to colour-before": {
+          "total": 59,
+          "night": 8,
+          "pixels_different": 56,
+          "year": 0,
+          "camera": 0,
+          "theme": 0,
+          "mode": 0,
+          "dark": 0,
+          "layers": 0,
+          "viewport": 0,
+          "alive": 0,
+          "labels": 0,
+          "marks": 0,
+          "layoutMarks": 0,
+          "selected": 0,
+          "centre": 0
+        },
+        "colour-before to colour-after": {
+          "total": 59,
+          "night": 8,
+          "pixels_different": 50,
+          "year": 0,
+          "camera": 0,
+          "theme": 0,
+          "mode": 0,
+          "dark": 0,
+          "layers": 0,
+          "viewport": 0,
+          "alive": 59,
+          "labels": 50,
+          "marks": 0,
+          "layoutMarks": 0,
+          "selected": 0,
+          "centre": 18
+        }
       }
+    },
+    "pairedPerformance": {
+      "checkout": "e8976a48d",
+      "originalFailures": 11,
+      "installedFailures": 9,
+      "shared": 6,
+      "installedOnly": 3,
+      "originalOnly": 5,
+      "originalLog": "78ac498f66e390669094bc6a01e4112d94168aae1f198e9827713ed7bbe1e6b1",
+      "installedLog": "9dbe8726485db2a87304484a8e1cc98ae6305be021d2cfc875f7ff6cdba0c0a3"
     }
   },
   "prices": {
