@@ -27788,7 +27788,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lakes_and_rivers_of_Titan": "Northern lakes imaged by radar on 21 July 2006",
 "Lion_Capital_of_Ashoka": "c. 250 BCE, possibly as late as 242 – 232 BCE",
 "Lorica_segmentata": "c. 15 – 9 BCE to the 3rd century CE, possibly into the 4th",
-"Lunar_mare": "Lava flows c. 4.2 to possibly 1.2 billion years ago"
+"Lunar_mare": "Lava flows c. 4.2 to possibly 1.2 billion years ago",
+"Luopan": "Compass bearing for graves recorded in 1041",
+"Manpasikjeok": "By legend, 682 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31842,7 +31844,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Wenchang_Wang": ["Wenchang Dijun"],
 "Qingming_Festival": ["Tomb-Sweeping Day","Qingming Jie"],
 "City_God_(China)": ["Chenghuang","City God"],
-"Luopan": ["Lo ching","Luo pan","Lo pan"],
+"Luopan": ["Lo ching","Luo pan","Lo pan","Luojing"],
 "Tung_Shing": ["Chinese almanac","Tong Shu","Tung Shu","Tongshu"],
 "Feng_Shan": ["Fengshan","Feng-shan","Feng and Shan sacrifices"],
 "Mingtang": ["Ming Tang","Hall of Light"],

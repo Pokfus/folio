@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2487 · ongoing.** 18,793 terms, 621 complete, 430 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2488 · ongoing.** 18,793 terms, 624 complete, 427 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Luopan, Mace (bludgeon) and Manpasikjeok. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Mao Gong ding, Mao Kun map and Mars (planet). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1406,3 +1406,9 @@ Of 18,793 entries, 617 are complete, 434 in research, 194 blocked and 17,548 scr
 The four definitions cite 15 open works. Checked these entries and Sarnath on desktop and phone in both themes, including scrolling, keyboard, links, citations, images and the Sarnath map. All 12 rows on the four cards passed explicit and inferred checks after expanding the lunar coverage label. Main f2f67de70 has 2,409 inferred and 1,903 reader gaps against 2,380 and 1,873 here. Both trees fail the same two units tests (Zakros and seven unrecognised brackets on main, five here), the Psychology flags and the missing Home tile. Main run 52840078116 also failed the frame gate, phone year labels and all seven browser shards.
 
 Of 18,793 entries, 621 are complete, 430 in research, 194 blocked and 17,548 screened only. Objects have 504 complete, 314 in research and 208 screened only. Restored 341 approvals with 556 reassessments left, including 126 blocked. Next in object-011 (14 complete, 25 in research and 1 screened only) are Luopan, Mace (bludgeon) and Manpasikjeok.
+
+**30 December 2026 · 1.2488 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · A feng shui compass, a mace and a legendary flute.** The luopan heading dates a bearing recorded for graves in 1041, with no invention date implied. Checked the rings and the different ways of suspending a needle. The Met’s CC0 photograph of 09.182.1 now accompanies the Egypt card. Its disc is distinct from the Scorpion macehead and Carter’s ceremonial finds. Kept the competing reign dates for Tutankhamun in separate rows. In the Manpasikjeok story the bamboo is cut on day 16 of the fifth lunar month of 682 CE. The flute is made on the king’s return. The Baengnyulsa account puts the longer title after the sighting on day 17 of the sixth lunar month of 693 CE. These are dates in a legend. The card now agrees with the glossary on omitting the broader Daegeum redirect. Only ko-229 changed in the Wikipedia decisions, leaving 13,771 links among 15,982 cards.
+
+Three definitions cite twelve open works. Checked twelve data rows explicitly and by inference, plus all three entries on phone and desktop in light and dark themes. There are 2,379 inferred citation gaps and 1,872 in the reader, down one each. The 1.2486 PR job in run 52847613460 failed the same citation ceiling and Psychology flags as main 52840078116.
+
+Of 18,793 entries, 624 are complete, 427 in research, 194 blocked and 17,548 screened only. Objects have 507 complete, 311 in research and 208 screened only. Restored 344 approvals with 553 reassessments left, including 126 blocked. Next in object-011 (17 complete, 22 in research and 1 screened only) are Mao Gong ding, Mao Kun map and Mars (planet).

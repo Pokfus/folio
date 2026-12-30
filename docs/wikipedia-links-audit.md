@@ -30,17 +30,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `redirect-variant` | 639 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1144 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1143 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 310 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 123 | only a disambiguation page; no link could be chosen |
-| `none` | 1764 | nothing matched; no link |
+| `none` | 1765 | nothing matched; no link |
 
-**13772 of 15982 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13771 of 15982 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1144)
+## Redirected to a differently named article — check each (1143)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -601,7 +601,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-217` **Silla–Tang alliance** → [Goguryeo–Tang War](https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Tang_War) (from `Silla–Tang alliance`)
 - `ko-218` **Baekje–Tang War** → [Paekche–Tang War](https://en.wikipedia.org/wiki/Paekche%E2%80%93Tang_War) (from `Baekje–Tang War`)
 - `ko-228` **Gameunsa** → [Kamŭnsa](https://en.wikipedia.org/wiki/Kam%C5%ADnsa) (from `Gameunsa`)
-- `ko-229` **Manpasikjeok** → [Daegeum](https://en.wikipedia.org/wiki/Daegeum) (from `Manpasikjeok`)
 - `ko-233` **Middle Period** → [Middle Ages](https://en.wikipedia.org/wiki/Middle_Ages) (from `Middle Period`)
 - `ko-264` **Jang Bogo** → [Chang Pogo](https://en.wikipedia.org/wiki/Chang_Pogo) (from `Jang Bogo`)
 - `ko-266` **Balhae** → [Parhae](https://en.wikipedia.org/wiki/Parhae) (from `Balhae`)
@@ -1789,7 +1788,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1764)
+## No article found (1765)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2791,6 +2790,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-223` **Battle of Gibeolpo** — search suggests `Silla–Tang War`, `Silla`, `List of naval battles`
 - `ko-224` **Soburi Province** — search suggests `List of administrative division name changes`, `Paekche`
 - `ko-227` **Paegang garrison** — search suggests `Kim Am`, `Parhae`
+- `ko-229` **Manpasikjeok**
 - `ko-230` **Gyerim Area Command** — search suggests `Gyerim Territory Area Command`, `Gyerim`, `Ungjin Commandery`, `Military history of Korea`, `Protectorate General to Pacify the East`
 - `ko-231` **Bodeok** — search suggests `Bodeok-dong`, `Ansŭng`, `Tohamsan`, `Goguryeo restoration movement`, `Gyeongju`
 - `ko-232` **Nine Oath Banners** — search suggests `Vertical banner`, `Jimin`, `Atomwaffen Division`, `Kim Dae-jung`, `January 6 United States Capitol attack`

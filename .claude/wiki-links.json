@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T21:34Z",
+ "generated": "2026-12-30T22:10Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 11848,
-  "redirect-broader": 1144,
+  "redirect-broader": 1143,
   "redirect-variant": 639,
   "section-redirect": 310,
-  "none": 1764,
+  "none": 1765,
   "disambig-resolved": 115,
   "disambiguation": 123,
   "list-page": 11,
@@ -92049,11 +92049,11 @@
   },
   "ko-229": {
    "answer": "Manpasikjeok",
-   "title": "Daegeum",
-   "url": "https://en.wikipedia.org/wiki/Daegeum",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Manpasikjeok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ko-230": {
    "answer": "Gyerim Area Command",

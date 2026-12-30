@@ -21931,10 +21931,10 @@
     ]
   },
   "Luopan": {
-    "reviewedOn": "2026-12-26",
-    "digest": "92adaeee363bd5e05614",
-    "cardDigest": "b7347cf256524332bd5f",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "6d901ce25eb875e6ce30",
+    "cardDigest": "4fdb9cca5d8c7abfd284",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -21943,25 +21943,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
-    "aliases": "ok",
-    "cards": "ok",
+    "aliases": "improved",
+    "cards": "improved",
     "related": "ok",
-    "notes": "De Groot describes the pivot and guide line. Brown explains why different stellar scales coexist. Distinguished the instrument from the early attestations on cnh-872. Wellcome’s CC BY example shows the nested rings.",
+    "notes": "Compared Yang Weide’s dated bearing in the navigation history with Shen Kuo’s own description of the needle and tests, de Groot’s pivot, Brown’s competing measurements and Penn’s instrument. The heading records the 1041 attestation, not an invention. Verified the Wellcome CC BY 4.0 photograph separately, added Luojing and checked the rings in the example.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "92adaeee363bd5e05614",
+        "cardDigest": "b7347cf256524332bd5f",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "De Groot describes the pivot and guide line. Brown explains why different stellar scales coexist. Distinguished the instrument from the early attestations on cnh-872. Wellcome’s CC BY example shows the nested rings.",
+        "issues": []
+      }
+    ]
   },
   "Lysine": {
     "reviewedOn": "2026-12-26",
@@ -22014,10 +22033,10 @@
     "issues": []
   },
   "Mace_(bludgeon)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "7e975e562a9eed05238e",
-    "cardDigest": "6ac888c8ea6ffde718a6",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "0fd74f4b57a8d0fd6f77",
+    "cardDigest": "45276749102da5349c5d",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22026,24 +22045,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "The UCLA download returned a challenge. Compared Kellenbarger’s image of Den with the Ashmolean record and eg-819. The hoe is depicted on a macehead. The photograph shows later Asian examples of the general form, not Egyptian finds.",
+    "notes": "Read Hayes in full text on the Merimde find, Stevenson on changing shapes, the Met’s diorite record, the Den label, McNamara’s account of the Scorpion hoe and Carter’s burial chamber account alongside object 233. Kept two reign chronologies apart and left the general weapon undated. Verified the general CC BY-SA photograph and the Met CC0 image for the Egyptian card separately.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "7e975e562a9eed05238e",
+        "cardDigest": "6ac888c8ea6ffde718a6",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The UCLA download returned a challenge. Compared Kellenbarger’s image of Den with the Ashmolean record and eg-819. The hoe is depicted on a macehead. The photograph shows later Asian examples of the general form, not Egyptian finds.",
+        "issues": []
+      }
+    ]
   },
   "Mandarin_square": {
     "reviewedOn": "2026-12-26",
@@ -22071,10 +22110,10 @@
     "issues": []
   },
   "Manpasikjeok": {
-    "reviewedOn": "2026-12-26",
-    "digest": "59b0d23f8e1bb5b953d9",
-    "cardDigest": "08b37ce094f30f40d710",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "9d60406d7549b13c404c",
+    "cardDigest": "59b2f35c731d14430416",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22087,21 +22126,40 @@
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared both chronicles with the Korean encyclopedia and ko-229. The Sagi expressly doubts the tale. Daegeum covers a broader instrument, so suppressed that tile. A photograph of a modern performer would not establish the legendary object.",
+    "notes": "Samguk yusa 2 dates the report, visit and cutting of bamboo, not the making of the flute, to days 1, 7 and 16 of the fifth lunar month of 682. Book 3 places the new title after the second sighting in the sixth lunar month of 693. Retained the Samguk sagi’s doubt. The Daegeum redirect is too broad on both surfaces. A modern instrument cannot depict the legendary treasure. Verified the palace against UNESCO and the capital history. Cite both sections of the same chronicle together. The revised card has four English works, one in Korean and one in Chinese.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work",
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "59b0d23f8e1bb5b953d9",
+        "cardDigest": "08b37ce094f30f40d710",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "improved",
+        "image": "ok",
+        "imageCheck": "na",
+        "imageChange": "omitted",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared both chronicles with the Korean encyclopedia and ko-229. The Sagi expressly doubts the tale. Daegeum covers a broader instrument, so suppressed that tile. A photograph of a modern performer would not establish the legendary object.",
+        "issues": []
+      }
+    ]
   },
   "Mao_Gong_ding": {
     "reviewedOn": "2026-12-26",
