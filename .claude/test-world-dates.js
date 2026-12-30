@@ -115,8 +115,21 @@ const probe = `
       const dated = CARDS.filter(c => worldDateRows(c).length);
       if (!await ensureCardExtra(dated.map(c => c.id))) throw Error("Missing card backgrounds");
       const boilerplate = /chronological account|in chronological order|a chronology of|year-by-year account|day-by-day account|arranged by date|on the timeline for|would (?:be headed|carry the title)|which date (?:completes|belongs)/i;
+      // A caption is not a predicate, and a relative clause cannot stand alone.
+      const fragment = /^(?:Which|Whose|Who|Whom)\b|\b(?:was|were) as (?:an? |pharaohs?\b|painter\b|potter\b)/;
       const ids = new Set(), faults = [], detailFaults = [], empty = [], questions = [], counts = {};
       const panel = document.createElement("div");
+      if (!historyOnly) {
+        const card = datesTest.CARD_BY_ID["ps-001"];
+        const cold = { ...card, abstract: "" };
+        for (const row of worldDateRows(cold)) {
+          if (worldDateQuestion(cold, row) !== worldDateQuestion(card, row)) throw Error(row.id);
+        }
+        // Exercise the shared generator without the bespoke wording for “As a science”.
+        const row = { ...worldDateRows(card)[0], label: "As a discipline" };
+        panel.innerHTML = worldDateQuestion(card, row);
+        if (/^When psychology\b/.test(panel.textContent) || fragment.test(panel.textContent)) throw Error(panel.textContent);
+      }
       // Compare all surviving cells, including undated text and both forms of continuation.
       const dataRows = html => {
         panel.innerHTML = html;
@@ -157,7 +170,7 @@ const probe = `
               terms.length !== 1 || !terms[0].textContent.trim() || / [–—-] |_____\.$/.test(panel.textContent) ||
               /\b(and|during|whose|the|of|to|on|by) \1\b/i.test(panel.textContent) ||
               days.some(day => new RegExp("\\b" + day + "\\b").test(panel.textContent)) ||
-              boilerplate.test(panel.textContent)) faults.push([row.id, q]);
+              fragment.test(panel.textContent) || boilerplate.test(panel.textContent)) faults.push([row.id, q]);
           if (blank) blank.textContent = answer;
           if (/[()[\]]/.test(panel.textContent)) faults.push([row.id, panel.textContent]);
           const details = datesTest.worldDateDetails(card.answerDate, row.answer);
@@ -211,7 +224,13 @@ const probe = `
     assert.match(questionsFor("wh-499")[2], /monks.*left the island.*_____.*Cuthbert/);
     assert.match(questionsFor("gr-484")[0], /sigma.*Coinage Decree.*_____/);
     assert.match(questionsFor("gr-484")[1], /Aristophanes.*_____.*Birds/);
+    assert.match(questionsFor("gr-654")[2], /ran a pottery workshop.*during _____/);
+    assert.match(questionsFor("rm-629")[0], /^The general Flavius Aetius, who became patrician in _____, held Gaul/);
+    assert.match(questionsFor("gr-780")[2], /^When .* in _____, .*Antioch became the capital/);
     if (!historyOnly) {
+      const psychology = questionsFor("ps-001");
+      assert.match(psychology[0], /^In the _____, psychology gained recognition as an independent academic discipline,/);
+      assert.match(psychology[1], /^In _____, Wilhelm Wundt founded .*institute for experimental psychology in Leipzig,/);
       assert.match(questionsFor("bio-196")[0], /_____.*oxygen.*atmosphere/);
       assert.match(questionsFor("bio-109")[0], /cell culture.*_____.*frog embryo cells/);
       assert.match(questionsFor("bio-109")[1], /cell culture.*_____.*Henrietta Lacks.*HeLa/);
@@ -436,7 +455,8 @@ const probe = `
     // starting years in the Chinese date without printing parentheses.
     for (const [id, mode, expected] of [
       ["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"],
-      ["rm-091", "write", "509 BCE"], ["wh-147", "write", "c. 5000 – 3000 BCE"]
+      ["rm-091", "write", "509 BCE"], ["wh-147", "write", "c. 5000 – 3000 BCE"],
+      ...(historyOnly ? [] : [["ps-001", "write", "late 1800s"]])
     ]) {
       await page.evaluate(({ id, mode }) => {
         const { S, route, NODE_BY_ID, cardLeaves, CARD_BY_ID, worldDateRows } = datesTest;
@@ -474,11 +494,16 @@ const probe = `
       } else if (id === "gr-231") {
         assert.match(await question.textContent(), /Sparta, settled in c\. 950 BCE, held/);
         if (process.env.DATE_SPARTA) await page.screenshot({ path: process.env.DATE_SPARTA });
+      } else if (id === "ps-001") {
+        assert.match(await question.textContent(), /^In the late 1800s, psychology gained recognition as an independent academic discipline,/);
+        assert.deepEqual((await dataRows()).map(r => r[0]), ["First institute"]);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+        if (process.env.DATE_PSYCHOLOGY) await page.screenshot({ path: process.env.DATE_PSYCHOLOGY });
       } else if (id === "cnh-171") assert.doesNotMatch((await info())[1], /475/);
       await grade();
       await page.waitForSelector(".session-summary");
     }
     assert.deepEqual(errors, []);
-    console.log("Passed study, reveal, independent scheduling, undo, daily limits, choices, reload, lapse, reset and mobile History questions.");
+    console.log("Passed study, reveal, independent scheduling, undo, daily limits, choices, reload, lapse, reset and mobile date questions.");
   } finally { await browser.close(); }
 })().catch(err => { console.error(err); process.exitCode = 1; });
