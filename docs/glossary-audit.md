@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2446 · ongoing.** 18,695 terms, 461 complete, 590 in research, 194 blocked, 17,450 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2447 · ongoing.** 18,793 terms, 461 complete, 590 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
+
+Sixteen headings date classifications, discoveries, observations or publications. The other 84 cover natural objects, physical processes and measurements without a single defining date. The outcome of the Milky Way’s future encounter with Andromeda remains uncertain. Thirty-three answers lack a dedicated reference link.
+
+Thirty-six cards share an illustration with the corresponding entry, including the existing Andromeda photograph. After two searches, 64 remain open because of search limits or a lack of suitable, verified images. The remaining card numbers are 609, 613–616, 619–622, 624–625, 628–629, 632, 634, 636–641, 643–647, 650, 652–653, 656–659, 661–667, 669–670, 672–674, 676, 680–681, 683–694 and 697–700.
 
 The first 100 open Palaeontology slots through `pal-140` each have one glossary match. They add 85 terms and update 14. The remaining card, `pal-112`, reuses *Amber* unchanged. Its previous sign-off is preserved in the review history. The new card link awaits a desktop and phone check. *Argon dating* covers both potassium–argon dating and the argon–argon method on `pal-091`.
 
