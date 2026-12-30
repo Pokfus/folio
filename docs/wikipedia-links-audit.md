@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11483 | the title is the article |
-| `redirect-variant` | 599 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11532 | the title is the article |
+| `redirect-variant` | 610 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1087 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1099 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 279 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 282 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
-| `none` | 1659 | nothing matched; no link |
+| `none` | 1684 | nothing matched; no link |
 
-**13310 of 15382 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13382 of 15482 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1087)
+## Redirected to a differently named article — check each (1099)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -774,6 +774,18 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ps-872` **mere exposure effect** → [Mere-exposure effect](https://en.wikipedia.org/wiki/Mere-exposure_effect) (from `Mere exposure effect`)
 - `ps-888` **media violence** → [Effects of violence in mass media](https://en.wikipedia.org/wiki/Effects_of_violence_in_mass_media) (from `Media violence`)
 - `ps-895` **psychiatric classification** → [Classification of mental disorders](https://en.wikipedia.org/wiki/Classification_of_mental_disorders) (from `Psychiatric classification`)
+- `ps-905` **generalised anxiety disorder** → [Generalized anxiety disorder](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder) (from `Generalised anxiety disorder`)
+- `ps-927` **autism spectrum disorder** → [Autism](https://en.wikipedia.org/wiki/Autism) (from `Autism spectrum disorder`)
+- `ps-935` **case formulation** → [Clinical formulation](https://en.wikipedia.org/wiki/Clinical_formulation) (from `Case formulation`)
+- `ps-937` **psychodynamic therapy** → [Psychodynamic psychotherapy](https://en.wikipedia.org/wiki/Psychodynamic_psychotherapy) (from `Psychodynamic therapy`)
+- `ps-947` **person-centred therapy** → [Person-centered therapy](https://en.wikipedia.org/wiki/Person-centered_therapy) (from `Person-centred therapy`)
+- `ps-949` **group therapy** → [Group psychotherapy](https://en.wikipedia.org/wiki/Group_psychotherapy) (from `Group therapy`)
+- `ps-960` **online therapy** → [Online counseling](https://en.wikipedia.org/wiki/Online_counseling) (from `Online therapy`)
+- `ps-966` **coping strategies** → [Coping](https://en.wikipedia.org/wiki/Coping) (from `Coping strategies`)
+- `ps-975` **nocebo effect** → [Nocebo](https://en.wikipedia.org/wiki/Nocebo) (from `Nocebo effect`)
+- `ps-981` **implementation science** → [Implementation research](https://en.wikipedia.org/wiki/Implementation_research) (from `Implementation science`)
+- `ps-982` **occupational psychology** → [Industrial and organizational psychology](https://en.wikipedia.org/wiki/Industrial_and_organizational_psychology) (from `Occupational psychology`)
+- `ps-985` **job design** → [Work design](https://en.wikipedia.org/wiki/Work_design) (from `Job design`)
 - `rm-015` **Umbrians** → [Umbri](https://en.wikipedia.org/wiki/Umbri) (from `Umbrians`)
 - `rm-016` **Iguvine Tables** → [Iguvine Tablets](https://en.wikipedia.org/wiki/Iguvine_Tablets) (from `Iguvine Tables`)
 - `rm-018` **Ligurians** → [Ligures](https://en.wikipedia.org/wiki/Ligures) (from `Ligurians`)
@@ -1415,7 +1427,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (279)
+## Section redirects — no dedicated page (282)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1627,6 +1639,9 @@ Wikipedia treats these as part of another article. No link.
 - `ps-796` **social schemas** — `Social schemas` only redirects into `Social cognition#Social schemas`
 - `ps-810` **self-construal** — `Self-construal` only redirects into `Construal#"The self"`
 - `ps-857` **Robbers Cave experiment** — `Robbers Cave experiment` only redirects into `Realistic conflict theory#Robbers Cave study`
+- `ps-911` **depressive disorders** — `Depressive disorders` only redirects into `Mood disorder#Depressive disorders`
+- `ps-963` **general adaptation syndrome** — `General adaptation syndrome` only redirects into `Stress (biology)#General adaptation syndrome`
+- `ps-976` **sleep health** — `Sleep health` only redirects into `Sleep#Sleep health`
 - `rm-006` **Bronze Age Italy** — `Bronze Age Italy` only redirects into `Prehistoric Italy#Bronze Age`
 - `rm-025` **Etruscan league** — `Etruscan league` only redirects into `Etruscan civilization#Etruscan League`
 - `rm-030` **Etrusca disciplina** — `Etrusca disciplina` only redirects into `Etruscan religion#Etrusca Disciplina`
@@ -1699,7 +1714,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1659)
+## No article found (1684)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2960,6 +2975,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-002` **behaviour and mental processes** — search suggests `Compulsive sexual behaviour disorder`, `Social science`, `Mind`, `Structuralism (psychology)`, `Ironic process theory`
 - `ps-030` **localisation of function** — search suggests `Id, ego and superego`, `Functional specialization (brain)`, `Neuropsychology`, `Lateralization of brain function`, `Interaural time difference`
 - `ps-033` **specific nerve energies** — search suggests `Perception`, `Pain theories`, `Sense`, `Physiological psychology`, `Parasympathetic nervous system`
+- `ps-1000` **multi-site replication** — search suggests `Replication crisis`, `Memory`, `Heuristic (psychology)`, `Embodied cognition`, `J. Gayle Beck`
 - `ps-116` **within-subjects design** — search suggests `Repeated measures design`, `Between-group design experiment`, `Mixed-design analysis of variance`, `Single-subject design`, `Experimental psychology`
 - `ps-121` **experimenter expectancy effect** — search suggests `Observer-expectancy effect`, `Hawthorne effect`, `Placebo`, `Pygmalion effect`, `Nocebo`
 - `ps-126` **third-variable problem** — search suggests `Psychology`, `Birthday problem`, `Moderation (statistics)`, `Mediation (statistics)`, `Instrumental variables`
@@ -3098,6 +3114,30 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ps-893` **medical model of mental illness** — search suggests `Medical model`, `Medical psychology`, `Biopsychosocial model`, `Models of abnormality`, `Mental health`
 - `ps-897` **ICD-11 Chapter 06** — search suggests `ICD-11`, `Classification of personality disorders`, `International Classification of Diseases`, `Avoidant personality disorder`, `Dependent personality disorder`
 - `ps-899` **diagnostic validity** — search suggests `Diagnostic and Statistical Manual of Mental Disorders`, `Dissociation (psychology)`, `Construct (psychology)`, `Vanderbilt ADHD Diagnostic Rating Scale`, `Autism Diagnostic Interview`
+- `ps-902` **mental illness stigma** — search suggests `Mental disorder`, `Mental health`, `Social stigma`, `National Alliance on Mental Illness`, `Mental health of LGBTQ people`
+- `ps-913` **theories of depression** — search suggests `Behavioral theories of depression`, `Psychology`, `Evolutionary approaches to depression`, `Rumination (psychology)`, `Depression (mood)`
+- `ps-914` **cognitive theory of depression** — search suggests `Theory of mind`, `Beck's cognitive triad`, `Cognitive behavioral therapy`, `Cognitive vulnerability`, `Cognitive psychology`
+- `ps-918` **positive and negative symptoms** — search suggests `Punishment (psychology)`, `Schizophrenia`, `Affect (psychology)`, `Rumination (psychology)`, `Positive psychology`
+- `ps-919` **neurodevelopmental hypothesis of schizophrenia** — search suggests `Traumagenic neurodevelopmental model of psychosis`, `Schizophrenia`, `Risk factors of schizophrenia`, `Evolution of schizophrenia`, `Imprinted brain hypothesis`
+- `ps-930` **cultural concepts of distress**
+- `ps-932` **clinical assessment** — search suggests `Clinical psychology`, `Forensic psychology`, `Clinical neuropsychology`, `Psychology`, `Journal of Clinical Psychology`
+- `ps-933` **clinical interview** — search suggests `Clinical psychology`, `David H. Barlow`, `Michelle Craske`, `Psychology`, `Clinical neuropsychology`
+- `ps-934` **clinical rating scales** — search suggests `Vanderbilt ADHD Diagnostic Rating Scale`, `ADHD Rating Scale`, `List of diagnostic classification and rating scales used in psychiatry`, `Hamilton Rating Scale for Depression`, `Young Mania Rating Scale`
+- `ps-945` **third-wave therapies** — search suggests `Acceptance and commitment therapy`, `Psychology`, `Mindfulness-based cognitive therapy`, `Cognitive behavioral therapy`, `Third-wave feminism`
+- `ps-946` **mindfulness-based interventions** — search suggests `Mindfulness`, `Mindfulness-based stress reduction`, `Rumination (psychology)`, `Mindfulness-based cognitive therapy`, `Effects of meditation`
+- `ps-950` **psychotherapy outcome research** — search suggests `Psychotherapy`, `Body psychotherapy`, `Clinical psychology`, `Eclectic psychotherapy`, `Counseling psychology`
+- `ps-964` **daily hassles** — search suggests `Psychological stress`, `Negative affectivity`, `Academic buoyancy`, `Affective events theory`, `Well-being contributing factors`
+- `ps-967` **stress and immunity** — search suggests `Psychological stress`, `Psychoneuroimmunology`, `Post-traumatic stress disorder`, `Stress management`, `Mindfulness-based stress reduction`
+- `ps-969` **stress and cardiovascular disease** — search suggests `Occupational health psychology`, `Occupational cardiovascular disease`, `Type A and Type B personality theory`, `Occupational stress`, `Stress (biology)`
+- `ps-971` **stress-buffering hypothesis** — search suggests `Social buffering`, `Psychological stress`, `Occupational stress`, `Psychological resilience`, `Stress management`
+- `ps-972` **health behaviour change** — search suggests `Behavior change method`, `Health psychology`, `Behavioural change theories`, `Compulsive sexual behaviour disorder`, `Behavioural sciences`
+- `ps-977` **exercise and mental health**
+- `ps-978` **positive psychology interventions** — search suggests `Positive psychology`, `Zest (positive psychology)`, `School psychology`, `Culture and positive psychology`, `Health psychology`
+- `ps-979` **social gradient in health** — search suggests `Social determinants of health`, `Social epidemiology`, `Timeline of psychology`, `Relationships and health`, `Social stress`
+- `ps-980` **public health psychology** — search suggests `Doctor of Psychology`, `Health psychology`, `Developmental psychology`, `Subfields of psychology`, `Popular psychology`
+- `ps-984` **structured employment interview** — search suggests `Job interview`, `Interview`, `Situation, task, action, result`, `Affinity bias`, `Employment`
+- `ps-987` **organisational leadership** — search suggests `Industrial and organizational psychology`, `Sally Maitlis`, `Leadership`, `Leadership style`, `Authentic leadership`
+- `ps-999` **consumer psychology**
 - `rm-031` **Etruscan tomb painting** — search suggests `Etruscan art`, `François Tomb`, `Etruscan architecture`, `Etruscan civilization`, `Painting in ancient Rome`
 - `rm-034` **Banditaccia necropolis** — search suggests `Cerveteri`, `Necropolis`, `Monterozzi necropolis`, `Tholos (architecture)`, `Etruscan architecture`
 - `rm-037` **Etruscan bronzework** — search suggests `Etruscan art`, `Italic peoples`, `Ficoroni Cista`, `Griffin`, `Minoan civilization`

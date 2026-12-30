@@ -1,12 +1,18 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2441 · ongoing.** 18,229 terms, 462 complete, 589 in research, 194 blocked, 16,984 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2442 · ongoing.** 18,322 terms, 462 complete, 589 in research, 194 blocked, 17,077 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
 
 Sixteen headings date discoveries, observations, announcements or proposals. The other 84 cover natural objects, phenomena, methods or concepts without a single defining date. The NASA Exoplanet Archive citation points to the catalogue itself. The Galactic Centre lies outside the scope of the terrestrial Atlas. Forty-one entries lack a dedicated reference link.
 
 Sixteen cards share an illustration with their glossary entries. The remaining 84 are open after repeat searches returned unrelated results or hit Commons rate limits. Outstanding numbers are 501, 503–507, 509–520, 522–527, 530–537, 539–553, 555–563, 565–570, 574–576, 578–584 and 589–600.
+
+Psychology cards `ps-901`–`ps-1000` complete the collection. All 100 have an unambiguous glossary match. The batch adds 93 terms and updates seven existing entries for psychotherapy and branches of psychology. All 100 remain at the screening stage. Card `ps-981` covers implementation science because `ps-007` already asks about applied psychology.
+
+Eleven headings date a publication, study or historical change. The other 89 describe conditions, concepts, disciplines or ongoing practices without a single defining date. Twenty-eight terms lack a dedicated reference article.
+
+Eight cards share an illustration with their glossary entries. The remaining 92 are 901–903, 905–911, 913–932, 934–956, 960–976, 978–995 and 997–1000. Commons limited some requests on repeated searches. Other candidates lacked a clear subject match, sufficient resolution or a suitable licence.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
