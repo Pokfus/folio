@@ -22162,10 +22162,10 @@
     ]
   },
   "Mao_Gong_ding": {
-    "reviewedOn": "2026-12-26",
-    "digest": "339214c3505fe803de2a",
-    "cardDigest": "a6cf8bdc354c5ff13edf",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "fa6111030cab6e534ab6",
+    "cardDigest": "72139a2d80f4d7f2a304",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22174,24 +22174,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "The museum’s vessel and rubbing records give distinct evidence. Used its explicit count rather than reconciling 497 by guesswork. Compared cnh-953 and the related bronzes. The collection photo shows the feet and handles, not the reported findspot.",
+    "notes": "Read Škrabal on the order and date, Major and Cook on the reign, Shaughnessy on the collection and authenticity debate, and the museum’s vessel and rubbing records separately. The Chinese catalogue gives 53.8 cm. Attributed the different counts of 499 and 500. The Qishan marker denotes the county of the reported discovery. Verified the museum photograph’s CC BY 4.0 credit.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -22224,14 +22217,39 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "339214c3505fe803de2a",
+        "cardDigest": "a6cf8bdc354c5ff13edf",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "The museum’s vessel and rubbing records give distinct evidence. Used its explicit count rather than reconciling 497 by guesswork. Compared cnh-953 and the related bronzes. The collection photo shows the feet and handles, not the reported findspot.",
+        "issues": []
       }
     ]
   },
   "Mao_Kun_map": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6e9d69f6d4a52cab39b8",
-    "cardDigest": "be21a90fd45348c28f90",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "e469471f0ff5ddcce4ff",
+    "cardDigest": "ff137218bc48e1d91c25",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -22240,24 +22258,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked Zhu’s compass rose and final sheets against Pelliot’s dates and Batchelor’s chart comparison. Kept the tentative original date on cnh-981 separate from printing. First sheet of the book, not a modern route window.",
+    "notes": "Compared Yee, Zhu, Liang and Pelliot on the route, orientation, astronomical diagrams, possible original date, preface and presentation to the throne. No named cartographer is certain. The opening sheet is public domain. The chart spans several seas and no single point or window represents it.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6e9d69f6d4a52cab39b8",
+        "cardDigest": "be21a90fd45348c28f90",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked Zhu’s compass rose and final sheets against Pelliot’s dates and Batchelor’s chart comparison. Kept the tentative original date on cnh-981 separate from printing. First sheet of the book, not a modern route window.",
+        "issues": []
+      }
+    ]
   },
   "Mars_(planet)": {
     "reviewedOn": "2026-12-26",

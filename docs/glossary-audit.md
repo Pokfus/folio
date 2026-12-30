@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2488 · ongoing.** 18,793 terms, 624 complete, 427 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2489 · ongoing.** 18,793 terms, 626 complete, 425 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Mao Gong ding, Mao Kun map and Mars (planet). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Mars (planet), Martian surface and Mask of Sargon. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1412,3 +1412,9 @@ Of 18,793 entries, 621 are complete, 430 in research, 194 blocked and 17,548 scr
 Three definitions cite twelve open works. Checked twelve data rows explicitly and by inference, plus all three entries on phone and desktop in light and dark themes. There are 2,379 inferred citation gaps and 1,872 in the reader, down one each. The 1.2486 PR job in run 52847613460 failed the same citation ceiling and Psychology flags as main 52840078116.
 
 Of 18,793 entries, 624 are complete, 427 in research, 194 blocked and 17,548 screened only. Objects have 507 complete, 311 in research and 208 screened only. Restored 344 approvals with 553 reassessments left, including 126 blocked. Next in object-011 (17 complete, 22 in research and 1 screened only) are Mao Gong ding, Mao Kun map and Mars (planet).
+
+**30 December 2026 · 1.2489 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · The Mao Gong ding and Mao Kun map.** The bronze dates to the late ninth century BCE within the reign of King Xuan. The museum’s Chinese record gives the height as 53.8 cm. Its rubbing record counts 499 characters and the vessel catalogue gives 500. The find in Qishan is reported late in the Daoguang reign, which ended in 1850. Could not corroborate the older 497 count or the 1852 claim. Replaced them with the attributed records and aligned the China chronology. The map marker identifies the county only. For the Mao Kun map, 1425–1430 is one proposed date for the original. The surviving book has a preface dated 1621 and was presented to the throne in 1628. Checked its changing orientation, forty pages of charts and four pages of star diagrams.
+
+Both popups and cards passed on phone and desktop in both themes, with nine open references for the two definitions and eight supporting rows checked both ways. Across 1.2483–1.2489 the 22 definitions cite 91 open references and have 14 heading dates and 21 illustrations. All 67 date and detail rows on the 20 paired cards passed explicit and inferred citation checks. The register keeps 493 batches and the Wikipedia register has 13,771 links among 15,982 cards. There are 2,379 inferred citation gaps and 1,872 in the reader, compared with 2,409 and 1,903 on main f2f67de70. PR runs 52847613460 and 52850029612 failed the date ceiling and difficulty checks with the other nine jobs cancelled in each.
+
+Of 18,793 entries, 626 are complete, 425 in research, 194 blocked and 17,548 screened only. Objects have 509 complete, 309 in research and 208 screened only. Restored 346 approvals with 551 reassessments left, including 126 blocked. Next in object-011 (19 complete, 20 in research and 1 screened only) are Mars (planet), Martian surface and Mask of Sargon.

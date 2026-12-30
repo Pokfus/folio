@@ -1444,7 +1444,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 | Four Masters of the Yuan dynasty: lives / famous scroll | 1269 – 1385, first birth to last death / Huang’s Fuchun Mountains, c. 1347 – 1350 | the card’s sources (`cnh-950`) |
 | Handscroll: painted by / usual height / illustrated | 4th century CE / 23 – 36 centimetres (9 – 14 inches) / 1508 | the card’s sources (`cnh-951`) |
 | Xiling Seal Society: founded / first president | 1904, in late autumn by its own story / Wu Changshuo, elected in 1913 | the card’s sources (`cnh-952`) |
-| Mao Gong ding: cast / found / size / inscription | c. 827 – 782 BCE, under King Xuan / c. 1850, known by 1852 / 53.8 cm (21.2 in) high, 34.7 kg (76.5 lb) / 497 characters by one count, 499 by another | the card’s sources (`cnh-953`) |
+| Mao Gong ding | King Xuan reigned c. 827 – 782 BCE. Škrabal dates the casting to the late ninth century BCE. Reportedly found late in the Daoguang reign, which ended in 1850. Height 53.8 cm (21.2 in), weight 34.7 kg (76.5 lb). The museum lists 499 characters for the rubbing and 500 for the vessel. | National Palace Museum and Škrabal (`cnh-953`) |
 | Jade burial suit, period / personal prohibition / tomb entered | Han dynasty, 206 BCE – 220 CE / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May or June 1968, accounts differ | the card’s sources (`cnh-954`) |
 | Ding ware: made / most admired | c. 800 – 1300 CE, late Tang to Yuan / 1111 – 1125 CE, by a guide of 1387 | the card’s sources (`cnh-955`) |
 | Longquan celadon: dated pieces / shipwreck / unesco listing | c. 1000 – 1450, Northern Song to early Ming / 1323, over 12,000 pieces aboard, by one count / 28 September – 2 October 2009 session | the card’s sources (`cnh-956`) |

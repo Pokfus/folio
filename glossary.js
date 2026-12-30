@@ -22230,7 +22230,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lantingji_Xu": "353 CE",
 "Mustard_Seed_Garden_Manual_of_Painting": "1679–1701",
 "Xiling_Seal_Society": "1904–present",
-"Mao_Gong_ding": "c. 827 – 782 BCE",
+"Mao_Gong_ding": "Late 9th century BCE, under King Xuan (c. 827 – 782 BCE)",
 "Jade_burial_suit": "Han dynasty, 206 BCE – 220 CE",
 "Ding_ware": "c. 800 – 1300 CE",
 "Longquan_celadon": "c. 1000 – 1450 CE",
@@ -27790,7 +27790,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lorica_segmentata": "c. 15 – 9 BCE to the 3rd century CE, possibly into the 4th",
 "Lunar_mare": "Lava flows c. 4.2 to possibly 1.2 billion years ago",
 "Luopan": "Compass bearing for graves recorded in 1041",
-"Manpasikjeok": "By legend, 682 CE"
+"Manpasikjeok": "By legend, 682 CE",
+"Mao_Kun_map": "Original possibly 1425 – 1430, preserved in a 17th-century book"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
