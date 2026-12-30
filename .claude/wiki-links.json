@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-30T19:53Z",
+ "generated": "2026-12-30T20:01Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11790,
-  "redirect-broader": 1138,
-  "redirect-variant": 637,
-  "section-redirect": 302,
-  "none": 1739,
+  "ok": 11848,
+  "redirect-broader": 1145,
+  "redirect-variant": 639,
+  "section-redirect": 311,
+  "none": 1762,
   "disambig-resolved": 115,
-  "disambiguation": 122,
+  "disambiguation": 123,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -125652,6 +125652,899 @@
    "url": "https://en.wikipedia.org/wiki/Messel_Pit",
    "via": "answer",
    "status": "ok"
+  },
+  "astro-601": {
+   "answer": "galaxy",
+   "title": "Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-602": {
+   "answer": "Hubble sequence",
+   "title": "Hubble sequence",
+   "url": "https://en.wikipedia.org/wiki/Hubble_sequence",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-603": {
+   "answer": "spiral galaxy",
+   "title": "Spiral galaxy",
+   "url": "https://en.wikipedia.org/wiki/Spiral_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-604": {
+   "answer": "bar fraction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Fraction",
+    "Barred spiral galaxy",
+    "RSGC3",
+    "Sexagesimal",
+    "Refractory (planetary science)"
+   ]
+  },
+  "astro-605": {
+   "answer": "elliptical galaxy",
+   "title": "Elliptical galaxy",
+   "url": "https://en.wikipedia.org/wiki/Elliptical_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-609": {
+   "answer": "ultra-diffuse galaxy",
+   "title": "Ultra-diffuse galaxy",
+   "url": "https://en.wikipedia.org/wiki/Ultra-diffuse_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-606": {
+   "answer": "lenticular galaxy",
+   "title": "Lenticular galaxy",
+   "url": "https://en.wikipedia.org/wiki/Lenticular_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-607": {
+   "answer": "irregular galaxy",
+   "title": "Irregular galaxy",
+   "url": "https://en.wikipedia.org/wiki/Irregular_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-608": {
+   "answer": "dwarf galaxy",
+   "title": "Dwarf galaxy",
+   "url": "https://en.wikipedia.org/wiki/Dwarf_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-610": {
+   "answer": "Andromeda Galaxy",
+   "title": "Andromeda Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-612": {
+   "answer": "starburst galaxy",
+   "title": "Starburst galaxy",
+   "url": "https://en.wikipedia.org/wiki/Starburst_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-613": {
+   "answer": "low-surface-brightness galaxy",
+   "title": "Low surface brightness galaxy",
+   "url": "https://en.wikipedia.org/wiki/Low_surface_brightness_galaxy",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Low-surface-brightness galaxy"
+  },
+  "astro-614": {
+   "answer": "galaxy luminosity function",
+   "title": "Luminosity function (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Luminosity_function_(astronomy)",
+   "via": "manual",
+   "status": "ok",
+   "suggestions": [
+    "Luminosity function (astronomy)",
+    "Andromeda Galaxy",
+    "Milky Way",
+    "Galaxy",
+    "Whirlpool Galaxy"
+   ],
+   "manual": true
+  },
+  "astro-611": {
+   "answer": "Triangulum Galaxy",
+   "title": "Triangulum Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Triangulum_Galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-615": {
+   "answer": "mass-to-light ratio",
+   "title": "Mass-to-light ratio",
+   "url": "https://en.wikipedia.org/wiki/Mass-to-light_ratio",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-616": {
+   "answer": "galaxy rotation curve",
+   "title": "Galaxy rotation curve",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_rotation_curve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-617": {
+   "answer": "density wave theory",
+   "title": "Density wave theory",
+   "url": "https://en.wikipedia.org/wiki/Density_wave_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-618": {
+   "answer": "bulge-to-total ratio",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extinction (astronomy)",
+    "Sombrero Galaxy",
+    "Lenticular galaxy",
+    "Galaxy morphological classification",
+    "Glossary of astronomy"
+   ]
+  },
+  "astro-619": {
+   "answer": "stellar population synthesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Stellar nucleosynthesis",
+    "Star",
+    "Stellar encounter",
+    "Astronomical spectroscopy",
+    "Hertzsprung–Russell diagram"
+   ]
+  },
+  "astro-620": {
+   "answer": "galaxy colour",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Spiral arm",
+    "Photometry (astronomy)",
+    "Astronomy",
+    "Radio galaxy",
+    "Galaxy Zoo"
+   ]
+  },
+  "astro-621": {
+   "answer": "galaxy colour–magnitude diagram",
+   "title": "Galaxy color–magnitude diagram",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_color%E2%80%93magnitude_diagram",
+   "via": "variant",
+   "status": "ok"
+  },
+  "astro-622": {
+   "answer": "galaxy gas fraction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy merger",
+    "Milky Way",
+    "Galaxy",
+    "Satellite galaxy",
+    "Starburst galaxy"
+   ]
+  },
+  "astro-623": {
+   "answer": "dust attenuation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extinction (astronomy)",
+    "Optical depth",
+    "List of unsolved problems in astronomy",
+    "Submillimetre astronomy",
+    "List of galaxies"
+   ]
+  },
+  "astro-624": {
+   "answer": "morphology–density relation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Astronomy",
+    "Glossary of astronomy",
+    "Little Red Dots",
+    "Spiral arm",
+    "Sun"
+   ]
+  },
+  "astro-625": {
+   "answer": "Galaxy Zoo",
+   "title": "Galaxy Zoo",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_Zoo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-626": {
+   "answer": "active galactic nucleus",
+   "title": "Active galactic nucleus",
+   "url": "https://en.wikipedia.org/wiki/Active_galactic_nucleus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-627": {
+   "answer": "supermassive black hole",
+   "title": "Supermassive black hole",
+   "url": "https://en.wikipedia.org/wiki/Supermassive_black_hole",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-629": {
+   "answer": "3C 273",
+   "title": "3C 273",
+   "url": "https://en.wikipedia.org/wiki/3C_273",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-630": {
+   "answer": "Seyfert galaxy",
+   "title": "Seyfert galaxy",
+   "url": "https://en.wikipedia.org/wiki/Seyfert_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-628": {
+   "answer": "quasar",
+   "title": "Quasar",
+   "url": "https://en.wikipedia.org/wiki/Quasar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-631": {
+   "answer": "radio galaxy",
+   "title": "Radio galaxy",
+   "url": "https://en.wikipedia.org/wiki/Radio_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-632": {
+   "answer": "blazar",
+   "title": "Blazar",
+   "url": "https://en.wikipedia.org/wiki/Blazar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-633": {
+   "answer": "relativistic jet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Relativistic jet",
+   "target": "Astrophysical jet#Relativistic jet"
+  },
+  "astro-634": {
+   "answer": "unified model of active galactic nuclei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Active galactic nucleus",
+    "Seyfert galaxy",
+    "Galaxy",
+    "Blazar",
+    "Cosmic ray"
+   ]
+  },
+  "astro-635": {
+   "answer": "black hole accretion disc",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Accretion disk",
+    "Supermassive black hole",
+    "Black hole",
+    "Sagittarius A*",
+    "TON 618"
+   ]
+  },
+  "astro-636": {
+   "answer": "Eddington limit",
+   "title": "Eddington luminosity",
+   "url": "https://en.wikipedia.org/wiki/Eddington_luminosity",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Eddington limit"
+  },
+  "astro-637": {
+   "answer": "reverberation mapping",
+   "title": "Reverberation mapping",
+   "url": "https://en.wikipedia.org/wiki/Reverberation_mapping",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-638": {
+   "answer": "M–sigma relation",
+   "title": "M–sigma relation",
+   "url": "https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-639": {
+   "answer": "black hole and galaxy coevolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Supermassive black hole",
+    "Elliptical galaxy",
+    "Coevolution",
+    "M–sigma relation",
+    "Galaxy formation and evolution"
+   ]
+  },
+  "astro-640": {
+   "answer": "active galactic nucleus feedback",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Active galactic nucleus",
+    "Quenching (astronomy)",
+    "Galaxy",
+    "NGC 5643",
+    "Seyfert galaxy"
+   ]
+  },
+  "astro-641": {
+   "answer": "M87*",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "M87*",
+   "target": "Messier 87#Supermassive black hole M87*"
+  },
+  "astro-642": {
+   "answer": "tidal disruption event",
+   "title": "Tidal disruption event",
+   "url": "https://en.wikipedia.org/wiki/Tidal_disruption_event",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-643": {
+   "answer": "black hole seed",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Direct collapse black hole",
+    "Black hole",
+    "Supermassive black hole",
+    "UHZ1",
+    "Primordial black hole"
+   ]
+  },
+  "astro-644": {
+   "answer": "Lyman-alpha forest",
+   "title": "Lyman-alpha forest",
+   "url": "https://en.wikipedia.org/wiki/Lyman-alpha_forest",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-645": {
+   "answer": "dormant black hole",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of nearest known black holes",
+    "Gaia BH21",
+    "History of black hole physics",
+    "Ansky (black hole)",
+    "Gaia BH3"
+   ]
+  },
+  "astro-646": {
+   "answer": "Local Group",
+   "title": "Local Group",
+   "url": "https://en.wikipedia.org/wiki/Local_Group",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-647": {
+   "answer": "galaxy group",
+   "title": "Galaxy group",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_group",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-648": {
+   "answer": "galaxy cluster",
+   "title": "Galaxy cluster",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-649": {
+   "answer": "Virgo Cluster",
+   "title": "Virgo Cluster",
+   "url": "https://en.wikipedia.org/wiki/Virgo_Cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-650": {
+   "answer": "Coma Cluster",
+   "title": "Coma Cluster",
+   "url": "https://en.wikipedia.org/wiki/Coma_Cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-651": {
+   "answer": "intracluster medium",
+   "title": "Intracluster medium",
+   "url": "https://en.wikipedia.org/wiki/Intracluster_medium",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-652": {
+   "answer": "thermal bremsstrahlung",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Thermal bremsstrahlung",
+   "target": "Bremsstrahlung#Thermal bremsstrahlung: emission and absorption"
+  },
+  "astro-653": {
+   "answer": "Sunyaev–Zel'dovich effect",
+   "title": "Sunyaev–Zeldovich effect",
+   "url": "https://en.wikipedia.org/wiki/Sunyaev%E2%80%93Zeldovich_effect",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Sunyaev–Zel'dovich effect"
+  },
+  "astro-654": {
+   "answer": "gravitational lensing",
+   "title": "Gravitational lens",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_lens",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gravitational lensing"
+  },
+  "astro-655": {
+   "answer": "Bullet Cluster",
+   "title": "Bullet Cluster",
+   "url": "https://en.wikipedia.org/wiki/Bullet_Cluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-656": {
+   "answer": "supercluster",
+   "title": "Supercluster",
+   "url": "https://en.wikipedia.org/wiki/Supercluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-657": {
+   "answer": "Laniakea Supercluster",
+   "title": "Laniakea Supercluster",
+   "url": "https://en.wikipedia.org/wiki/Laniakea_Supercluster",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-658": {
+   "answer": "cosmic void",
+   "title": "Void (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Void_(astronomy)",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Cosmic void"
+  },
+  "astro-659": {
+   "answer": "cosmic web",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cosmic web",
+   "target": "Large-scale structure of the universe#Cosmic Web: walls, filaments, nodes, and voids"
+  },
+  "astro-660": {
+   "answer": "redshift survey",
+   "title": "Redshift survey",
+   "url": "https://en.wikipedia.org/wiki/Redshift_survey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-661": {
+   "answer": "baryon acoustic oscillations",
+   "title": "Baryon acoustic oscillations",
+   "url": "https://en.wikipedia.org/wiki/Baryon_acoustic_oscillations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-662": {
+   "answer": "two-point correlation function",
+   "title": "Correlation function (astronomy)",
+   "url": "https://en.wikipedia.org/wiki/Correlation_function_(astronomy)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Two-point correlation function"
+  },
+  "astro-663": {
+   "answer": "Great Attractor",
+   "title": "Great Attractor",
+   "url": "https://en.wikipedia.org/wiki/Great_Attractor",
+   "via": "answer",
+   "status": "ok"
+  },
+  "astro-664": {
+   "answer": "Sloan Great Wall",
+   "title": "Sloan Great Wall",
+   "url": "https://en.wikipedia.org/wiki/Sloan_Great_Wall",
+   "via": "answer",
+   "status": "ok"
+  },
+  "astro-665": {
+   "answer": "gravitational instability",
+   "title": "Gravitational instability",
+   "url": "https://en.wikipedia.org/wiki/Gravitational_instability",
+   "via": "answer",
+   "status": "ok"
+  },
+  "astro-666": {
+   "answer": "galaxy formation",
+   "title": "Galaxy formation and evolution",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Galaxy formation"
+  },
+  "astro-667": {
+   "answer": "hierarchical structure formation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Star formation",
+    "Structure formation",
+    "Large-scale structure of the universe",
+    "Void (astronomy)",
+    "Star system"
+   ]
+  },
+  "astro-668": {
+   "answer": "galaxy merger",
+   "title": "Galaxy merger",
+   "url": "https://en.wikipedia.org/wiki/Galaxy_merger",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-669": {
+   "answer": "major merger",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy merger",
+    "School of Physics and Astronomy, University of Edinburgh",
+    "Astronomy",
+    "First observation of gravitational waves",
+    "Kraken galaxy"
+   ]
+  },
+  "astro-670": {
+   "answer": "tidal tail",
+   "title": "Tidal tail",
+   "url": "https://en.wikipedia.org/wiki/Tidal_tail",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-671": {
+   "answer": "Milky Way–Andromeda encounter",
+   "title": "Andromeda–Milky Way collision",
+   "url": "https://en.wikipedia.org/wiki/Andromeda%E2%80%93Milky_Way_collision",
+   "via": "manual",
+   "status": "ok",
+   "suggestions": [
+    "Andromeda Galaxy",
+    "Milky Way",
+    "Galaxy",
+    "Future of an expanding universe",
+    "Interacting galaxy"
+   ],
+   "manual": true
+  },
+  "astro-672": {
+   "answer": "ram-pressure stripping",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-673": {
+   "answer": "star formation quenching",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Quenching (astronomy)",
+    "Black hole",
+    "Dead disk",
+    "Galaxy formation and evolution",
+    "List of Arabic star names"
+   ]
+  },
+  "astro-674": {
+   "answer": "cosmic star formation history",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Astronomy",
+    "Outline of astronomy",
+    "Star formation",
+    "Cosmic ray astronomy",
+    "Galactic astronomy"
+   ]
+  },
+  "astro-675": {
+   "answer": "high-redshift galaxy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Redshift",
+    "Lyman-break galaxy",
+    "Void (astronomy)",
+    "List of galaxies",
+    "Redshift survey"
+   ]
+  },
+  "astro-676": {
+   "answer": "first galaxies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Extragalactic astronomy",
+    "Galactic astronomy",
+    "Astronomy",
+    "Galaxy filament",
+    "Whirlpool Galaxy"
+   ]
+  },
+  "astro-677": {
+   "answer": "reionisation",
+   "title": "Reionization",
+   "url": "https://en.wikipedia.org/wiki/Reionization",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Reionisation"
+  },
+  "astro-678": {
+   "answer": "Lyman-break galaxy",
+   "title": "Lyman-break galaxy",
+   "url": "https://en.wikipedia.org/wiki/Lyman-break_galaxy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-679": {
+   "answer": "Hubble Deep Field",
+   "title": "Hubble Deep Field",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-680": {
+   "answer": "future of galaxies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy",
+    "Galaxy filament",
+    "Astronomy",
+    "Antennae Galaxies",
+    "Milky Way"
+   ]
+  },
+  "astro-681": {
+   "answer": "cosmology",
+   "title": "Cosmology",
+   "url": "https://en.wikipedia.org/wiki/Cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-682": {
+   "answer": "cosmological principle",
+   "title": "Cosmological principle",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_principle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-683": {
+   "answer": "Olbers' paradox",
+   "title": "Olbers' paradox",
+   "url": "https://en.wikipedia.org/wiki/Olbers'_paradox",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-684": {
+   "answer": "redshift",
+   "title": "Redshift",
+   "url": "https://en.wikipedia.org/wiki/Redshift",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-685": {
+   "answer": "cosmological redshift",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cosmological redshift",
+   "target": "Redshift#Cosmological"
+  },
+  "astro-686": {
+   "answer": "Hubble's law",
+   "title": "Hubble's law",
+   "url": "https://en.wikipedia.org/wiki/Hubble's_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-687": {
+   "answer": "Hubble constant",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-688": {
+   "answer": "standard siren",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Standard siren",
+   "target": "Cosmic distance ladder#Standard siren"
+  },
+  "astro-689": {
+   "answer": "Hubble tension",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Hubble tension",
+   "target": "Hubble's law#Hubble tension"
+  },
+  "astro-690": {
+   "answer": "expansion of the universe",
+   "title": "Expansion of the universe",
+   "url": "https://en.wikipedia.org/wiki/Expansion_of_the_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-691": {
+   "answer": "scale factor",
+   "title": "Scale factor (cosmology)",
+   "url": "https://en.wikipedia.org/wiki/Scale_factor_(cosmology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-692": {
+   "answer": "observable universe",
+   "title": "Observable universe",
+   "url": "https://en.wikipedia.org/wiki/Observable_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-693": {
+   "answer": "particle horizon",
+   "title": "Particle horizon",
+   "url": "https://en.wikipedia.org/wiki/Particle_horizon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-694": {
+   "answer": "comoving distance",
+   "title": "Comoving and proper distances",
+   "url": "https://en.wikipedia.org/wiki/Comoving_and_proper_distances",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Comoving distance"
+  },
+  "astro-695": {
+   "answer": "lookback time",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-696": {
+   "answer": "age of the universe",
+   "title": "Age of the universe",
+   "url": "https://en.wikipedia.org/wiki/Age_of_the_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-697": {
+   "answer": "spatial curvature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Spatial curvature",
+   "target": "Friedmann–Lemaître–Robertson–Walker metric#Curvature"
+  },
+  "astro-698": {
+   "answer": "flat universe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Flat universe",
+   "target": "Shape of the universe#Flat universe"
+  },
+  "astro-699": {
+   "answer": "Friedmann equations",
+   "title": "Friedmann equations",
+   "url": "https://en.wikipedia.org/wiki/Friedmann_equations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-700": {
+   "answer": "critical density",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Critical density",
+   "suggestions": [
+    "Critical density (cosmology)",
+    "Critical density (thermodynamics)",
+    "Critical plasma density"
+   ]
   }
  }
 }
