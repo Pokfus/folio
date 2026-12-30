@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2474 · ongoing.** 18,416 terms, 590 complete, 461 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2475 · ongoing.** 18,416 terms, 593 complete, 458 in research, 194 blocked, 17,171 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 
 Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
@@ -101,7 +101,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-010 at Jupiter analogue, Jōmon pottery and Jūnihitoe. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-010 at K-ration, Ka statue and Kaaper. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1309,3 +1309,7 @@ Of 18,416 entries, 586 are complete, 465 in research, 194 blocked and 17,171 scr
 **30 December 2026 · 1.2474 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-010, Japanese sword through Jian ware.** The 1876 sword edict was issued on 28 March. The preservation society dates to February 1948. Credited Auge=mit’s retouch and removed a botanical link from the verb on jp-996. The Bank of Japan chronology prints both dates for the yen ordinance on p. 6, day ten of month five and 27 June 1871. Business began on 10 October 1882. The first ten yen notes followed on 9 May 1885. The 1897 reform took effect on 1 October. Corrected the attribution of the jar sealing evidence to MacArthur. The marks on a clay cap from Anedjib’s tomb name a storehouse supervisor. The dates of the tomb and the first readable signs cannot date a generic closure. Recovered the full Jian diffraction paper. Distinguished tenth-century production of bowls from the earlier kilns and updated the Met photograph to its current 11th–12th century attribution. All 12 card rows have explicit and inferred support. Checked both readers and themes, image credits, links, citations, keyboard and scroll.
 
 Of 18,416 entries, 590 are complete, 461 in research, 194 blocked and 17,171 screened only. Objects have 473 complete, 345 in research and 135 screened only. Restored 310 approvals with 587 reassessments left, including 126 blocked. Next in object-010 (15 complete, 24 in research and 1 screened only) are Jupiter analogue, Jōmon pottery and Jūnihitoe.
+
+**30 December 2026 · 1.2475 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-010, Jupiter analogue through Jūnihitoe.** Replaced the assumption of an unchanged orbit with the measured properties used to select analogues. Eight detections in 202 stars give about 6% after the survey’s correction. The HIP 11915 illustration shows one interpretation of the signal. Removed the country and state links inside survey names. Recovered both previously inaccessible PNAS papers at PubMed Central. Distinguished the 143 Torihama vessels from the wider sample, plain pottery by c. 13,000 BCE from later decoration and a chemical estimate of local production from an island separation. The court costume probably took shape by the late tenth century and became particularly lavish from the late 11th to the late 12th century. The palace chronology dates the enthronement in Kyoto to 10 November 1928. The 1926 in the file name is the accession year. Verified both readers and themes, scrolling, citations, keyboard, images and links. All six dated and descriptive card rows have explicit and inferred support.
+
+Of 18,416 entries, 593 are complete, 458 in research, 194 blocked and 17,171 screened only. Objects have 476 complete, 342 in research and 135 screened only. Restored 313 approvals with 584 reassessments left, including 126 blocked. Next in object-010 (18 complete, 21 in research and 1 screened only) are K-ration, Ka statue and Kaaper.

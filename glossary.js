@@ -23390,7 +23390,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tosa_Nikki": "935",
 "Kokin_Wakashū": "905",
 "Ki_no_Tsurayuki": "872–945",
-"Jūnihitoe": "late 10th century onwards",
+"Jūnihitoe": "Probably by the late 10th century CE",
 "Byōdō-in": "1052",
 "Genji_Monogatari_Emaki": "c. 1120 – 1140 CE",
 "Jōchō": "died 1057",
@@ -27355,7 +27355,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Japanese_pottery_and_porcelain": "Pottery by c. 13,000 BCE · Arita porcelain in the 1610s",
 "Japanese_sword": "Straight blades by the 3rd century CE · Curved form by the late Heian period",
 "Japanese_yen": "Adopted 27 June 1871",
-"Jian_ware": "Tea bowls by the 10th century CE · Flourished under the Song (960–1279)"
+"Jian_ware": "Tea bowls by the 10th century CE · Flourished under the Song (960–1279)",
+"Jōmon_pottery": "In use by c. 13,000 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

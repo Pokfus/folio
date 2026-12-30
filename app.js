@@ -2987,6 +2987,7 @@
     Inariyama_sword: ["Saitama_(city)"],
     "jp-057": ["Saitama_(city)", "Kumamoto", "Burakumin"], // Two prefectures and the Eta Funayama mound.
     "jp-996": ["Leaf"], // Hammering steel leaves a grain.
+    "astro-110": ["Australia", "California"], // Names of radial velocity surveys.
     "Indo-Greek_coinage": ["Menander"], "in-158": ["Menander"], // Menander I is the king throughout.
     "in-018": ["Indus_River"], // The cities and the script of the Indus civilisation.
     Lakes_and_rivers_of_Titan: ["Titans"],
