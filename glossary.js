@@ -26612,7 +26612,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Meidum_Geese": "c. 2613 – 2589 BCE",
 "Egyptian_blue": "from c. 3100 BCE",
 "Seated_statues_of_Rahotep_and_Nofret": "c. 2613 – 2589 BCE",
-"Kaaper": "c. 2558 – 2487 BCE",
+"Kaaper": "Second half of the 4th or early 5th Dynasty (c. 2500 BCE)",
 "Tomb_of_Two_Brothers": "c. 1900–1800 BCE",
 "Obelisk": "3rd millennium BCE onwards",
 "Ancient_Egyptian_mathematics": "late 4th millennium BCE onwards",
@@ -27356,7 +27356,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Japanese_sword": "Straight blades by the 3rd century CE · Curved form by the late Heian period",
 "Japanese_yen": "Adopted 27 June 1871",
 "Jian_ware": "Tea bowls by the 10th century CE · Flourished under the Song (960–1279)",
-"Jōmon_pottery": "In use by c. 13,000 BCE"
+"Jōmon_pottery": "In use by c. 13,000 BCE",
+"K-ration": "Standardisation announced November 1942",
+"Ka_statue": "Private statue chambers by the 4th Dynasty (c. 2613–2494 BCE)"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

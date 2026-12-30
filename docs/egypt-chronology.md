@@ -385,6 +385,12 @@ The range c. 2375 – 2181 BCE on `eg-713` spans the reign of Unas through the e
 
 See Hays, *The Organization of the Pyramid Texts*, chronology and PT 600, and the Metropolitan Museum’s *List of Rulers of Ancient Egypt and Nubia* and object 21.2.66, linked on `eg-713`.
 
+### Kaaper and private statue chambers
+
+For `eg-940` Porter and Moss place C 8 in the late Fourth or early Fifth Dynasty. Bárta allows the second half of the Fourth on architectural grounds. Around 2500 BCE expresses this uncertainty in the conventional chronology. No evidence ties the tomb to particular regnal boundaries. The Egyptian Museum places the statue in the Fifth Dynasty in its own chronology.
+
+For `eg-950` the conventional Fourth Dynasty range dates evidence for dedicated private statue chambers in Bárta. Earlier statue placements remain possible. The royal figure of Hor belongs to the early Thirteenth Dynasty. Neale’s table 1.4 shows why the surviving king list cannot supply his regnal years. The old endpoints of 1773 and 1650 BCE describe a wider period. Aufrère dates entry into the tomb to 10 April 1894.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
@@ -1113,7 +1119,7 @@ eg-934: 2445; 2421
 eg-936: 2613; 2589
 eg-937: 3100
 eg-938: 2613; 2589
-eg-940: 2558; 2487
+eg-940: 2500
 eg-941: 2055; 1650
 eg-943: 1550; 1069; 1295; 1292; 1077; 1200; 1080
 eg-944: 1900; 1800
@@ -1121,7 +1127,7 @@ eg-945: 3200
 eg-946: 1479; 1425
 eg-947: 1961; 1878; 1910
 eg-948: 3000; 2890; 1390; 1352
-eg-950: 1773; 1650
+eg-950: 2613; 2494; 1894
 eg-951: 2667; 2648
 eg-954: 2667; 2648
 eg-955: 2000
