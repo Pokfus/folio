@@ -1,0 +1,9 @@
+id,piece,dir,area,start,end,witness,native_before,native_trial,grid_before,grid_trial,boundary
+pol:county_of_blois,west.0.gain.0,gain,11237.074423495284,990,1027,"[""1.5110188060731558"",""47.763000000000005""]",,pol:county_of_blois,,pol:county_of_blois,False
+pol:county_of_toulouse,west.1.gain.0,gain,21294.43969774519,990,1027,"[""1.631078125"",""43.700375""]",,pol:county_of_toulouse,,pol:county_of_toulouse,False
+pol:kingdom_of_leon,west.2.gain.0,gain,130537.61308028139,990,1009,"[""-6.651938823387873"",""41.87025""]",,pol:kingdom_of_leon,,pol:kingdom_of_leon,False
+pol:kingdom_of_leon,west.2.gain.1,gain,0.6615350093859732,990,1009,"[""-8.846279761904764"",""42.4935""]",,pol:kingdom_of_leon,,pol:kingdom_of_leon,False
+pol:kingdom_of_leon,west.2.gain.2,gain,0.3055989633820057,990,1009,"[""-8.784829326923074"",""42.616375000000005""]",,pol:kingdom_of_leon,,pol:kingdom_of_leon,False
+pol:kingdom_of_leon,west.2.gain.3,gain,6.135292801694631,990,1009,"[""-8.867184210526315"",""42.553375""]",,pol:kingdom_of_leon,,pol:kingdom_of_leon,False
+pol:kingdom_of_leon,west.2.gain.4,gain,0.49477030465626715,990,1009,"[""-8.8438375"",""43.357625""]",,pol:kingdom_of_leon,,pol:kingdom_of_leon,False
+pol:kingdom_of_leon,west.2.gain.5,gain,1.6522406644952594,990,1009,"[""-8.905236323016563"",""42.199124999999995""]",,pol:kingdom_of_leon,,pol:kingdom_of_leon,False
