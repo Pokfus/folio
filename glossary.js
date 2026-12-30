@@ -20396,7 +20396,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Classical_Greek_sculpture": "c. 480 – 323 BCE",
 "Discobolus": "c. 460 – 450 BCE",
 "Doryphoros": "c. 450 – 440 BCE",
-"Kritios_Boy": "c. 485 – 470 BCE",
+"Kritios_Boy": "c. 485 – 480 or c. 475 – 470 BCE",
 "Myron": "active mid-5th century BCE",
 "Polykleitos": "active mid to late 5th century BCE",
 "Riace_bronzes": "5th century BCE",
@@ -27783,7 +27783,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hubble's_law": "Published by Lemaître in 1927 and Hubble in 1929",
 "Friedmann_equations": "First published in 1922",
 "Hubble_sequence": "Classification published in 1926",
-"Coma_Cluster": "Missing mass inferred in 1933"
+"Coma_Cluster": "Missing mass inferred in 1933",
+"Kyphi": "Oldest surviving recipe c. 1550 – 1500 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

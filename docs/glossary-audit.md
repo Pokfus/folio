@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2482 · ongoing.** 18,793 terms, 604 complete, 447 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2483 · ongoing.** 18,793 terms, 607 complete, 444 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-010 at Kritios Boy, Kuiper belt and Kyphi. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-010 at Labarum, Lady of Auxerre and Lakes and rivers of Titan. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1374,3 +1374,11 @@ All 1,245 reviews and batches checked independently with zero drift. The 52 card
 **30 December 2026 · 1.2482 · Astronomy integration.** Merged f2f67de70 (#1308) into 96a44de00. Compared all 15,882 previous cards, the 100 incoming cards, 18,793 definitions and 13,771 linked cards to their respective parents. Preserved all 1,245 reviews, including the earlier Andromeda Galaxy decision in its history, and the Wikipedia decisions on rm-390, eg-941, ko-202 and in-184. The 101 affected popups passed at both widths with 16 heading dates and 432 citation markers each. All 493 batches have zero drift. The 98 incoming terms are screened only, including 36 in Objects. The 573 outstanding reassessments still start with Kritios Boy.
 
 The branch leaves 2,382 rows uncited by inference and 1,875 in the reader, compared with 2,409 and 1,903 on f2f67de70. Date citations remain 9/10 and difficulty 84/85 with 33 Psychology flags. The portrait index is current at 514. All 26 browser suites that failed in PR run 52831134784 also failed on its unchanged main in 52828179948. Both runs failed date citations, difficulty and the phone war timeline’s BC/BCE expectation. The PR passed the frame budget. Main also failed the whiteboard and India Map frame checks.
+
+**30 December 2026 · 1.2483 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Kritios Boy, Kuiper belt and Kyphi.** The two Kritios cards now give separate estimates of about 485–480 and 475–470 BCE. Perseus and Stewart date the torso to 1865. A different head occupied the join in 1880–88. The present head was found in 1888 and Cambridge doubts the join. The two photographs are separately licensed by Marsyas.
+
+The Kuiper belt stays undated. The first observations reported in IAU Circular 5611 are from 30 August 1992. Kept both flybys separate from that observation and WilyD’s plot. Kyphi’s name predates the earliest surviving recipe. Britannica and Sridi support the range about 1550–1500 BCE used for the Ebers Papyrus on eg-988. Corrected the offering hand and pellet cup on eg-686 and kept the censer’s own date distinct.
+
+All three popups have 104 words and together cite 13 open works. Tested the readers in both themes at 1280 and 390 pixels, including both Kritios cards. All 14 rows have explicit and inferred support. Added honey and raisins to disambiguate the inferred Plutarch marker. The branch now has 2,380 inferred and 1,873 reader gaps.
+
+Of 18,793 entries, 607 are complete, 444 in research, 194 blocked and 17,548 screened only. Objects have 490 complete, 328 in research and 208 screened only. Restored 327 approvals with 570 reassessments left, including 126 blocked. Next in object-010 (32 complete, 7 in research and 1 screened only) are Labarum, Lady of Auxerre and Lakes and rivers of Titan.
