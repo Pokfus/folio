@@ -20438,7 +20438,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Church_Slavonic": "from the 9th century CE",
 "Detinets": "9th – 15th century CE",
 "Druzhina": "9th – 12th century CE",
-"Grivna": "11th – 14th century CE",
+"Grivna": "Silver ingots, 11th – 15th century CE",
 "Kyiv_Pechersk_Lavra": "founded 1051 CE",
 "Old_East_Slavic": "11th – 13th century",
 "Rota_system": "11th – 13th century CE",
@@ -23187,7 +23187,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Militia_Act_of_1862": "1862",
 "Thirteenth_Amendment_to_the_United_States_Constitution": "1865",
 "Southern_bread_riots": "1863–1864",
-"Greenback_(1860s_money)": "1862–1879",
+"Greenback_(1860s_money)": "Demand notes authorised 17 July 1861",
 "Confederate_States_dollar": "First notes authorised 9 March 1861 · in use into 1865",
 "Confederate_conscription": "1862–1865",
 "New_York_City_draft_riots": "1863",
@@ -27019,7 +27019,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gladius": "Spanish type in use by 200 BCE",
 "Gogok": "Classic form in the 4th century CE",
 "Goguryeo_Monument,_Chungju": "Possibly c. 450 CE",
-"Gommateshwara_statue": "981 or c. 983 CE"
+"Gommateshwara_statue": "981 or c. 983 CE",
+"Guan_ware": "Southern Song court, 1127 – 1279"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

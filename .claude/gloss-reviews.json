@@ -17645,10 +17645,10 @@
     "issues": []
   },
   "Greenback_(1860s_money)": {
-    "reviewedOn": "2026-12-26",
-    "digest": "ae8cf3c603a93c0f82e9",
-    "cardDigest": "fe344ec6c8c107a7e5af",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "7eabcc0446fe8b92bdc6",
+    "cardDigest": "57478d23617f96c05dbb",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -17657,30 +17657,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked the 1862 act’s exceptions against Mitchell, Knox and the resumption language in Juilliard. Distinguished the timeline on us-614 from the life of an individual note. Both faces on the public domain print agree. No locator for currency.",
+    "notes": "The U.S. Currency Education Program gives both kinds the nickname. Read the acts of 17 July 1861 and 25 February and 11 July 1862 alongside Mitchell’s account, including the New York delivery on 5 April and the 11 July 1864 gold low. The coin provision from 1 January 1879 was a redemption rule, not an end date. Checked both sides of the dollar dated 1 August 1862. Public domain currency. Godot13’s reproduction credits the National Numismatic Collection at the National Museum of American History under CC BY-SA 4.0. No currency pin.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date precision or scope"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "ae8cf3c603a93c0f82e9",
+        "cardDigest": "fe344ec6c8c107a7e5af",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked the 1862 act’s exceptions against Mitchell, Knox and the resumption language in Juilliard. Distinguished the timeline on us-614 from the life of an individual note. Both faces on the public domain print agree. No locator for currency.",
+        "issues": []
+      }
+    ]
   },
   "Grivna": {
-    "reviewedOn": "2026-12-26",
-    "digest": "38f1ec657e65a3be5ae4",
-    "cardDigest": "b7e49e887f12464caa87",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "f82fb6b4dfc13bd18530",
+    "cardDigest": "f2f8e882dcf8a21bf00e",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -17689,24 +17709,17 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "ok",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit.",
+    "notes": "Read the Novgorod annals for 1016, 1127 and 1128 and retained the appendix on ru-069. Compared Kluchevsky’s fractions and Murom hoard with Zvarich on weights, the shift from 25 to 50 kuny and the 15th-century end of ingot payments. Distinguished Yaroslav’s tribute from his troop payments. The Murom pin concerns dirhams. Shakko’s CC BY-SA 4.0 photograph shows the Kyiv hoard of 56 ingots at the State Historical Museum. No basis to date the burial more closely or to map the unit.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    },
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -17739,14 +17752,39 @@
             "third work"
           ]
         }
+      },
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "38f1ec657e65a3be5ae4",
+        "cardDigest": "b7e49e887f12464caa87",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Compared the Chronicle glossary, annals and appendix with Kluchevsky’s tribute passage. The pound gloss is not a constant weight. Avoided unreadable fractional OCR and kept ru-069’s coin period distinct. Shakko’s CC BY-SA 4.0 hoard shows ingots, not small coins. No point for a unit.",
+        "issues": []
       }
     ]
   },
   "Guan_ware": {
-    "reviewedOn": "2026-12-26",
-    "digest": "6218bb3f72b0294bba84",
-    "cardDigest": "c7a17a66aac55ddb4318",
-    "status": "research",
+    "reviewedOn": "2026-12-30",
+    "digest": "1889a2bf100b77ee45e3",
+    "cardDigest": "faa9a1747befef4d9628",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -17755,24 +17793,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
-    "date": "na",
+    "date": "improved",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Read Cleveland 1957.48 and V&A C.25-1935 on crackle and layers. The transmitted Ye Zhi passage names a northern kiln. Avoid identifying a disputed excavated site on the strength of inaccessible papers. Compared cnh-456. National Palace Museum bowl, CC BY 4.0. Ware is portable.",
+    "notes": "Read Ye Zhi in Tao Zongyi 29. Theobald lists 1111–1117 and Chonghe in 1118. Song shi 21 places the change in the eleventh lunar month of 1118. The Northern Song report leaves the kiln site uncertain. Separated the Southern Song dates, Hangzhou as capital from 1138 and the V&A vase type from the mid-12th century. Checked the six Jiaotanxia specimens in Ren and colleagues, figure 3. The National Palace Museum’s CC BY 4.0 bowl has a lobed rim. Retained the city map and Jurchen Jin study link. No single site for the ware.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "date or period"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "6218bb3f72b0294bba84",
+        "cardDigest": "c7a17a66aac55ddb4318",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Read Cleveland 1957.48 and V&A C.25-1935 on crackle and layers. The transmitted Ye Zhi passage names a northern kiln. Avoid identifying a disputed excavated site on the strength of inaccessible papers. Compared cnh-456. National Palace Museum bowl, CC BY 4.0. Ware is portable.",
+        "issues": []
+      }
+    ]
   },
   "Gudea_statue_B": {
     "reviewedOn": "2026-12-26",

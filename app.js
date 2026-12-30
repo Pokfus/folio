@@ -2708,7 +2708,7 @@
     "cnh-410": ["Eastern_Han", "Emperor_Taizong_of_Tang"], "cnh-414": ["Eastern_Han"],
     "cnh-416": ["Namgyeong", "Jin_dynasty_(266–420)", "Emperor_Taizong_of_Tang"],
     "cnh-422": ["Jingnan_campaign", "Emperor_Taizong_of_Tang"], "cnh-423": ["Seogyeong"], "cnh-425": ["Eastern_Han"],
-    "cnh-442": ["Impressment"], "cnh-456": ["Greek_altar"], "cnh-454": ["Hui_Shi"],
+    "cnh-442": ["Impressment"], "cnh-456": ["Greek_altar", "Thought"], "cnh-454": ["Hui_Shi"],
     "cnh-477": ["Emperor_Wu_of_Song"],
     "cnh-472": ["Xia_dynasty"],
     "cnh-497": ["Shakya"],

@@ -777,7 +777,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
 | the huizi issued by the state / small notes / permanent / 329 million strings | Ordered in 1160, issued in 1160 or 1161 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | Theobald dates government issues to 1160, von Glahn 2025 p. 11 to 1161. The Song shi 181 dates the order to Shaoxing 30 and mentions the office the next year (`cnh-454`) |
 | Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
-| Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1118 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
+| Guan ware, northern kiln and Hangzhou production | Ye Zhi places the northern kiln in the Zhenghe era, which began in 1111. The change to Chonghe came in the eleventh lunar month of 1118. Southern Song court 1127 – 1279, capital at Hangzhou from 1138. The V&A vase type dates from the mid-12th century. | Ye Zhi in Tao Zongyi 29, [Song shi 21](https://zh.wikisource.org/wiki/宋史/卷021), Theobald, Cartwright, the Met and V&A C.25-1935 (`cnh-456`) |
 | Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
 | the Mengliang lu's preface | mid-autumn of a jiaxu year: probably 1274, 1334 also suggested | Duan 2014, 18–19 (`cnh-458`) |
 | Zhu Xi: born / White Deer Grotto / commentaries settled / died | 18 October 1130 / from 1179 / by 1189 / 23 April 1200 (days printed by Wittenborn) | Wittenborn 1979, 10–12; Liu 2014, 279–80 (`cnh-459`) |
@@ -2208,7 +2208,7 @@ cnh-452: 1141; 1142; 1161
 cnh-453: 1161
 cnh-454: 1160; 1161; 1163; 1168
 cnh-455: 711; 1087; 2021
-cnh-456: 1111; 1118; 1127
+cnh-456: 1111; 1118; 1127; 1279; 1138
 cnh-458: 1274
 cnh-459: 1130; 1179; 1189; 1200
 cnh-460: 1196; 1202; 1241; 1313

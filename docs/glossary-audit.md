@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2461 · ongoing.** 18,132 terms, 552 complete, 499 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2462 · ongoing.** 18,132 terms, 555 complete, 496 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-009 at Greenback (1860s money), Grivna and Guan ware. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-009 at Gudea statue B, Gupta coinage and Guqin. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1228,3 +1228,11 @@ On the Great Mendes Stela, year 21 concerns completion of the temple. The readin
 Eleven open glossary references. Both cards pass explicit and inferred checks on all eight rows. Tested search, keyboard navigation, citations, links and scrolling in four layouts, both images and the Gordion map. The date gaps are unchanged.
 
 Of 18,132 entries, 552 are complete, 499 in research, 194 blocked and 16,887 screened only. Objects have 435 complete, 383 in research and 135 screened only. Restored 272 approvals with 625 reassessments left, including 126 blocked. Next in object-009 (9 complete, 30 in research and 1 screened only) are Greenback (1860s money), Grivna and Guan ware.
+
+**30 December 2026 · 1.2462 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-009.** Demand notes authorised on 17 July 1861 and United States notes authorised on 25 February 1862 both went by the name greenback. The first shipment in New York, the gold low, the coin redemption date and the date on the illustrated note describe different events. Corrected the credit for the digital reproduction.
+
+The Kyiv and Novgorod grivnas differed in form and weight. Their use as payment ended in the 15th century. Compared the annals for 1016, 1127 and 1128 and kept the book passage. Murom marks a hoard of imported coins. For Guan ware, the change to Chonghe came during 1118. A northern kiln is reported but its location remains uncertain. Distinguished the Southern Song court from the date of the vase type. Preserved Hangzhou and the Jurchen Jin link and suppressed the link from the verb “thought”.
+
+All 12 rows pass both citation checks. The four reader layouts cover sources, keyboard navigation, images, links, scrolling and the Murom and Hangzhou maps. Since 1.2457 the 15 reassessments cite 57 glossary references, 56 open. The 12 cards have 40 date and detail rows in all. Gaps remain at 2,084 by inference and 1,722 in the reader, compared with 2,102 and 1,741 on unchanged main. The Wikipedia register retains 13,250 card links. No new animal assignments.
+
+Of 18,132 entries, 555 are complete, 496 in research, 194 blocked and 16,887 screened only. Objects have 438 complete, 380 in research and 135 screened only. Restored 275 approvals with 622 reassessments left, including 126 blocked. Next in object-009 (12 complete, 27 in research and 1 screened only) are Gudea statue B, Gupta coinage and Guqin.
