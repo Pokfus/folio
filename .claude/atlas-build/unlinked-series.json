@@ -278,7 +278,7 @@
     "county_of_flanders": { "label": "County of Flanders", "cliopatria": ["County of Flanders"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1200,1200,1200,"County of Flanders"]] },
     "county_of_toulouse": { "label": "County of Toulouse", "cliopatria": ["County of Toulouse"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1199,1201,1199,"County of Toulouse"]] },
     "county_of_boulogne": { "label": "County of Boulogne", "cliopatria": ["County of Boulogne"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1199,1201,1199,"County of Boulogne"]] },
-    "kingdom_of_leon": { "label": "Kingdom of León", "cliopatria": ["Kingdom of León"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1199,1201,1199,"Kingdom of León"]] },
+    "kingdom_of_leon": { "label": "Kingdom of León", "cliopatria": ["Kingdom of León"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[990,1009,990,"Kingdom of León"],[1199,1201,1199,"Kingdom of León"]] },
     "banu_ghaniya_in_the_balearics": { "label": "Banu Ghaniya in the Balearics", "cliopatria": ["Almoravid Dynasty"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1200,1200,1200,"Almoravid Dynasty"]] },
     "judicate_of_gallura": { "label": "Judicate of Gallura", "cliopatria": ["Giudicato of Gallura"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1094,1110,1094,"Giudicato of Gallura"],[1199,1201,1199,"Giudicato of Gallura"]] },
     "judicate_of_logudoro": { "label": "Judicate of Logudoro", "cliopatria": ["Giudicato of Logudoro"], "unlinked": true, "by": "atlas year audit 1200 CE", "rowsAt": [[1094,1110,1094,"Giudicato of Logudoro"],[1199,1201,1199,"Giudicato of Logudoro"]] },
