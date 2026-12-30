@@ -2989,6 +2989,8 @@
     "jp-996": ["Leaf"], // Hammering steel leaves a grain.
     "astro-110": ["Australia", "California"], // Names of radial velocity surveys.
     "K-ration": ["Tin"], "ww2-920": ["Tin"], // A food container.
+    Khadi: ["Wheel"], "in-664": ["Wheel"], // A spinning wheel for yarn.
+    "eg-234": ["Libya"], // A Libyan in a scene of Seti I.
     Kaaper: ["Thought"], "eg-940": ["Thought"], // The workmen thought they saw a likeness.
     "Indo-Greek_coinage": ["Menander"], "in-158": ["Menander"], // Menander I is the king throughout.
     "in-018": ["Indus_River"], // The cities and the script of the Indus civilisation.

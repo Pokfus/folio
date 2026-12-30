@@ -27358,7 +27358,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jian_ware": "Tea bowls by the 10th century CE · Flourished under the Song (960–1279)",
 "Jōmon_pottery": "In use by c. 13,000 BCE",
 "K-ration": "Standardisation announced November 1942",
-"Ka_statue": "Private statue chambers by the 4th Dynasty (c. 2613–2494 BCE)"
+"Ka_statue": "Private statue chambers by the 4th Dynasty (c. 2613–2494 BCE)",
+"Kashmir_shawl": "Probably by the 15th century, documented in the 16th",
+"Khopesh": "By c. 1830–1730 BCE at Byblos",
+"Kimono": "Kosode as the main outer robe from the 16th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
