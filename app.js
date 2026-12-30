@@ -2361,7 +2361,7 @@
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
     "rm-895": ["Marius_and_Sulla"], "rm-896": ["Marcus_Licinius_Crassus"], "rm-897": ["Marius_and_Sulla"], "rm-898": ["Marius_and_Sulla"],
-    "rm-915": ["Augusta", "Greek_altar"],
+    "rm-915": ["Augusta", "Greek_altar", "Epigram", "Cupid"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people", "Vatican_City"], "rm-976": ["Taste"],
@@ -3052,6 +3052,8 @@
     "Indo-Greek_coinage": ["Menander"], "in-158": ["Menander"], // Menander I is the king throughout.
     "in-018": ["Indus_River"], // The cities and the script of the Indus civilisation.
     Lakes_and_rivers_of_Titan: ["Titans"],
+    Lararium: ["Greek_altar"], // A Roman household shrine.
+    "rm-466": ["Leaf"], // A gap in the records leaves the interval uncertain.
     Lignin: ["Alcohol_(drug)"],
     Lignocellulosic_biomass: ["Alcohol_(drug)"],
     Lung: ["Air_sac"],

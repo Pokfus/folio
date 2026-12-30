@@ -391,6 +391,10 @@ For `eg-940` Porter and Moss place C 8 in the late Fourth or early Fifth Dynasty
 
 For `eg-950` the conventional Fourth Dynasty range dates evidence for dedicated private statue chambers in Bárta. Earlier statue placements remain possible. The royal figure of Hor belongs to the early Thirteenth Dynasty. Neale’s table 1.4 shows why the surviving king list cannot supply his regnal years. The old endpoints of 1773 and 1650 BCE describe a wider period. Aufrère dates entry into the tomb to 10 April 1894.
 
+### The Lateran Obelisk
+
+The Karnak heading on `eg-395` uses the reign of Thutmose IV on `eg-273`, about 1400–1390 BCE. The south inscription in Breasted §833 gives 35 years in the workshop and no regnal year for the erection. The [City of Rome](https://www.turismoroma.it/en/places/lateran-obelisk) and [the Roman inventory of obelisks](https://www.romeartlover.it/Obelisks.html) support 357 CE for the Circus Maximus. Digital Karnak gives 356. The latter source's 33.1 metres for the Karnak monument and the city's 32.18 metres for the shaft in Rome belong to different settings. The pieces were found in 1587. The city dates the inauguration of the restored monument to 3 August 1588.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
@@ -685,7 +689,7 @@ eg-391: 1550; 1069
 eg-392: 2112; 2063; 1294; 1279
 eg-393: 2112; 2063
 eg-394: 1294; 1213
-eg-395: 1400; 1390; 357
+eg-395: 1400; 1390; 357; 1587; 1588
 eg-396: 1479; 1425
 eg-397: 1479; 1425
 eg-398: 1390; 1352; 1279; 1213

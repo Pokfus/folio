@@ -712,7 +712,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the arcanum imperii: the years / the Histories written | 68 – 69 CE / c. 104 – 109 CE (the Loeb editor) | `rm-463` |
 | the revolt of the Batavi | 69 – 70 CE | `rm-464` |
 | Vespasian: born / reigned / died | 17 November 9 CE / 69 – 79 CE / 23 June (Suetonius) or 24 June 79 CE (the Cambridge Ancient History) | `rm-465` |
-| the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | December 69 CE, probably law early in 70 CE / before May 1347 / 1576 | `rm-466` |
+| the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | 21 or 22 December 69 CE (the day after Vitellius died, Charlesworth puts the vote on 22 December), publication possibly early in January 70 CE (Hellems) / before Cola became tribune in May 1347 / 1576 | `rm-466` |
 | the fiscus: a central chest / fiscal courts | 41 – 54 CE (one older view) / 53 CE | `rm-467` |
 | adlectio: Claudius censor / the Flavian censors / Domitian censor for life | 47 – 48 CE / 73 – 74 CE / 85 CE (Trajan dropped the title) | `rm-468` |
 | the siege of Jerusalem / the outer wall taken | April – September 70 CE / May 70 CE | `rm-469` |
@@ -1577,7 +1577,7 @@ rm-462: 69
 rm-463: 68; 104; 109
 rm-464: 69; 70
 rm-465: 9; 69; 79
-rm-466: 69; 1347; 1576
+rm-466: 69; 70; 1347; 1576
 rm-467: 41; 54; 53
 rm-468: 47; 48; 73; 74; 85
 rm-469: 70

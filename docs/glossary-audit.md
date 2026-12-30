@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2484 · ongoing.** 18,793 terms, 610 complete, 441 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2485 · ongoing.** 18,793 terms, 614 complete, 437 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -122,7 +122,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-010 at Lararium, Lateran Obelisk and Lead (metal). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Lion Capital of Ashoka, Lipid and Lipoprotein. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1388,3 +1388,11 @@ Of 18,793 entries, 607 are complete, 444 in research, 194 blocked and 17,548 scr
 Cassini obtained the northern lake radar images on 21 July 2006. Preserved the distinction between the Ligeia scans, the eastern shore of Kraken on 21 August 2014 and the smaller lakes on 22 April 2017. Checked the NASA credits and adaptation of the 2004–13 mosaic. The geography is extraterrestrial. Rechecked the labarum guard against the legacy matcher and removed the stray link from radar pulses to legumes. All nine detail rows have both kinds of citation support. These three definitions cite 12 open works.
 
 Of 18,793 entries, 610 are complete, 441 in research, 194 blocked and 17,548 screened only. Objects have 493 complete, 325 in research and 208 screened only. Restored 330 approvals with 567 reassessments left, including 126 blocked. Next in object-010 (35 complete, 4 in research and 1 screened only) are Lararium, Lateran Obelisk and Lead (metal).
+
+**30 December 2026 · 1.2485 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Closing the prior approvals in object-010.** All 39 previously reviewed entries in object-010 have regained approval. One screened assignment stays untouched. Lararium now has its own English article. Refreshed just the stale title, checked the full article and added both links. The register now links 13,772 of 15,982 cards. The prohibition of 8 November 392 CE does not date the beginning or end of household worship. Distinguished grape residue from certain proof of a wine offering. The new illustration for Lead is the cut sample under CC BY 3.0.
+
+Rome’s present shaft measurement and inauguration date distinguish the Lateran restoration from the ancient erection. The previous map centred on open water and cropped both sites. Removing the fixed zoom restored both labels at both widths. Kept the two locations on the card. The Vespasian tablet is 164 by 113 cm. Charlesworth’s day after Vitellius died falls on 21 or 22 December 69 CE depending on the death chronology. Early January 70 is an estimate for publication. The Capitoline catalogue dates the tablet to 69–70. The earlier Lateran speech preceded the tribunate in May 1347.
+
+The four entries cite 16 open works. All 12 detail rows passed both citation checks. Checked both themes and widths, navigation and both card maps. The 33 standing Psychology flags, the dates threshold and the earlier archaeological holds are unchanged.
+
+Of 18,793 entries, 614 are complete, 437 in research, 194 blocked and 17,548 screened only. Objects have 497 complete, 321 in research and 208 screened only. Restored 334 approvals with 563 reassessments left, including 126 blocked. Next in object-011 (7 complete, 32 in research and 1 screened only) are Lion Capital of Ashoka, Lipid and Lipoprotein.

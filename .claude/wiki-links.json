@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T21:09Z",
+ "generated": "2026-12-30T21:34Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11847,
+  "ok": 11848,
   "redirect-broader": 1144,
   "redirect-variant": 639,
-  "section-redirect": 311,
+  "section-redirect": 310,
   "none": 1764,
   "disambig-resolved": 115,
   "disambiguation": 123,
@@ -44269,12 +44269,10 @@
   },
   "rm-915": {
    "answer": "lararium",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Lararium",
-   "target": "Lares#Lararia"
+   "title": "Lararium",
+   "url": "https://en.wikipedia.org/wiki/Lararium",
+   "via": "glossary",
+   "status": "ok"
   },
   "rm-916": {
    "answer": "feriae",

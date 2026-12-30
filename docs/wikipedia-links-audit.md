@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11847 | the title is the article |
+| `ok` | 11848 | the title is the article |
 | `redirect-variant` | 639 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 1144 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 311 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 310 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 123 | only a disambiguation page; no link could be chosen |
 | `none` | 1764 | nothing matched; no link |
 
-**13771 of 15982 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13772 of 15982 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1474,7 +1474,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (311)
+## Section redirects — no dedicated page (310)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1744,7 +1744,6 @@ Wikipedia treats these as part of another article. No link.
 - `rm-824` **imagines maiorum** — `Imagines maiorum` only redirects into `Roman funerary practices#Imagines ("images")`
 - `rm-887` **Fasti Praenestini** — `Fasti Praenestini` only redirects into `Fasti#Extant fasti`
 - `rm-892` **pax deorum** — `Pax deorum` only redirects into `Glossary of ancient Roman religion#pax deorum`
-- `rm-915` **lararium** — `Lararium` only redirects into `Lares#Lararia`
 - `rm-920` **prodigium** — `Prodigium` only redirects into `Glossary of ancient Roman religion#prodigium`
 - `rm-930` **superstitio** — `Superstitio` only redirects into `Glossary of ancient Roman religion#superstitio`
 - `rm-938` **Roman satire** — `Satura` only redirects into `Satire#Term`
