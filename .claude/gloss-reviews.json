@@ -6866,11 +6866,11 @@
     ]
   },
   "Andromeda_Galaxy": {
-    "reviewedOn": "2026-12-28",
-    "digest": "c971965dca5d87bac127",
-    "cardDigest": null,
+    "reviewedOn": "2026-12-30",
+    "digest": "a844328a8af502272c4c",
+    "cardDigest": "8258b6235355b4d364c9",
     "status": "complete",
-    "action": "improved",
+    "action": "unchanged",
     "description": "improved",
     "facts": "improved",
     "citations": "improved",
@@ -6885,9 +6885,9 @@
     "date": "na",
     "tags": "ok",
     "aliases": "improved",
-    "cards": "na",
+    "cards": "ok",
     "related": "ok",
-    "notes": "No single date for the galaxy. Separated the 5–6 October 1923 exposure from the recognition of V1 and the later estimate using 12 Cepheids. Compared OpenStax and the Hubble history with the current Messier catalogue and Chandra for 2.5 million light-years. Verified M31, Messier 31, the specific galaxy article, Light-year and the two Astronomy mentions. Checked the 31.4-day light curve and avoided a spurious link to edible pulses. Retained the inclined disc and dust lanes in Luc Viatour’s photograph under his offered BY-SA 2.5 licence with the requested credit. No paired card or terrestrial map. Checked the popup, sources, links and illustration on desktop and phone.",
+    "notes": "The new card, astro-610, agrees with the existing entry on Messier 31, the spiral classification and a distance of about 2.5 million light-years. Its discussion of orbital uncertainty agrees with astro-671. Checked the unique answer match, the shared Luc Viatour photograph and the existing popup opened from the Local Group card, astro-646. Both the popup and astro-610 fit at 390 and 1280 pixels. The entry and its sources are unchanged. The earlier assessment is preserved below.",
     "issues": [],
     "history": [
       {
@@ -6913,6 +6913,31 @@
         "cards": "na",
         "related": "ok",
         "notes": "Checked NASA’s 2.5 million light-years and OpenStax on Hubble’s early 900,000 estimate using Cepheids. Preserved M31 and separated galaxy from constellation. Selected Luc Viatour’s BY-SA 2.5 photograph in place of a generic astronomy icon. Checked the inclined bright disc and dust lanes. Celestial coordinates do not belong on the globe.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-28",
+        "digest": "c971965dca5d87bac127",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "improved",
+        "cards": "na",
+        "related": "ok",
+        "notes": "No single date for the galaxy. Separated the 5–6 October 1923 exposure from the recognition of V1 and the later estimate using 12 Cepheids. Compared OpenStax and the Hubble history with the current Messier catalogue and Chandra for 2.5 million light-years. Verified M31, Messier 31, the specific galaxy article, Light-year and the two Astronomy mentions. Checked the 31.4-day light curve and avoided a spurious link to edible pulses. Retained the inclined disc and dust lanes in Luc Viatour’s photograph under his offered BY-SA 2.5 licence with the requested credit. No paired card or terrestrial map. Checked the popup, sources, links and illustration on desktop and phone.",
         "issues": []
       }
     ]

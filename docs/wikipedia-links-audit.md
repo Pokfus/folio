@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11789 | the title is the article |
-| `redirect-variant` | 637 | spelling / plural / qualifier differed; same subject |
+| `ok` | 11847 | the title is the article |
+| `redirect-variant` | 639 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 115 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1137 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1144 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 302 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
-| `none` | 1741 | nothing matched; no link |
+| `section-redirect` | 311 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 123 | only a disambiguation page; no link could be chosen |
+| `none` | 1764 | nothing matched; no link |
 
-**13704 of 15882 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13771 of 15982 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1137)
+## Redirected to a differently named article — check each (1144)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -88,6 +88,13 @@ The answer redirects to an article with another name. Most are the same subject 
 - `astro-550` **Earth analogue** → [Earth analog](https://en.wikipedia.org/wiki/Earth_analog) (from `Earth analogue`)
 - `astro-568` **SETI** → [Search for extraterrestrial intelligence](https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence) (from `SETI`)
 - `astro-588` **Galactic Centre** → [Galactic Center](https://en.wikipedia.org/wiki/Galactic_Center) (from `Galactic Centre`)
+- `astro-613` **low-surface-brightness galaxy** → [Low surface brightness galaxy](https://en.wikipedia.org/wiki/Low_surface_brightness_galaxy) (from `Low-surface-brightness galaxy`)
+- `astro-636` **Eddington limit** → [Eddington luminosity](https://en.wikipedia.org/wiki/Eddington_luminosity) (from `Eddington limit`)
+- `astro-654` **gravitational lensing** → [Gravitational lens](https://en.wikipedia.org/wiki/Gravitational_lens) (from `Gravitational lensing`)
+- `astro-658` **cosmic void** → [Void (astronomy)](https://en.wikipedia.org/wiki/Void_(astronomy)) (from `Cosmic void`)
+- `astro-662` **two-point correlation function** → [Correlation function (astronomy)](https://en.wikipedia.org/wiki/Correlation_function_(astronomy)) (from `Two-point correlation function`)
+- `astro-666` **galaxy formation** → [Galaxy formation and evolution](https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution) (from `Galaxy formation`)
+- `astro-694` **comoving distance** → [Comoving and proper distances](https://en.wikipedia.org/wiki/Comoving_and_proper_distances) (from `Comoving distance`)
 - `bio-009` **control group** → [Treatment and control groups](https://en.wikipedia.org/wiki/Treatment_and_control_groups) (from `Control group`)
 - `bio-010` **measurement error** → [Observational error](https://en.wikipedia.org/wiki/Observational_error) (from `Measurement error`)
 - `bio-016` **emergent property** → [Emergence](https://en.wikipedia.org/wiki/Emergence) (from `Emergent property`)
@@ -1323,7 +1330,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (122)
+## Disambiguation pages that could not be settled (123)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1331,6 +1338,7 @@ Pick the right article by hand, or leave the card without a link.
 - `astro-095` **volatiles** — `Volatility` is a disambiguation page; its links: `Volatile (astrogeology)`, `Volatile acid`, `Volatile anaesthetic`, `Volatile memory`, `Volatile variable`, `Volatile organic compound`
 - `astro-213` **fireball** — `Fireball` is a disambiguation page; its links: `Fireball (meteor)`, `The Fireball`, `The Fireballs`, `Atomic Fireball`, `Augusta FireBall`, `Fireball (dinghy)`
 - `astro-312` **space velocity** — `Space velocity` is a disambiguation page; its links: `Space velocity (astronomy)`, `Space velocity (chemistry)`
+- `astro-700` **critical density** — `Critical density` is a disambiguation page; its links: `Critical density (cosmology)`, `Critical density (thermodynamics)`, `Critical plasma density`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-333` **biological variation** — `Biological variation` is a disambiguation page
 - `bio-598` **translocation** — `Translocation` is a disambiguation page; its links: `Translocation (botany)`, `Chromosomal translocation`, `Nonreciprocal translocation`, `Protein translocation`, `Robertsonian translocation`, `Species translocation`
@@ -1466,7 +1474,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (302)
+## Section redirects — no dedicated page (311)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1521,6 +1529,15 @@ Wikipedia treats these as part of another article. No link.
 - `astro-586` **black hole shadow** — `Black hole shadow` only redirects into `Black hole#Black hole shadow`
 - `astro-589` **Fermi bubbles** — `Fermi bubbles` only redirects into `Galactic Center#Gamma- and X-ray emitting Fermi bubbles`
 - `astro-591` **stellar stream** — `Stellar stream` only redirects into `Stellar kinematics#Stellar streams`
+- `astro-633` **relativistic jet** — `Relativistic jet` only redirects into `Astrophysical jet#Relativistic jet`
+- `astro-641` **M87*** — `M87*` only redirects into `Messier 87#Supermassive black hole M87*`
+- `astro-652` **thermal bremsstrahlung** — `Thermal bremsstrahlung` only redirects into `Bremsstrahlung#Thermal bremsstrahlung: emission and absorption`
+- `astro-659` **cosmic web** — `Cosmic web` only redirects into `Large-scale structure of the universe#Cosmic Web: walls, filaments, nodes, and voids`
+- `astro-685` **cosmological redshift** — `Cosmological redshift` only redirects into `Redshift#Cosmological`
+- `astro-688` **standard siren** — `Standard siren` only redirects into `Cosmic distance ladder#Standard siren`
+- `astro-689` **Hubble tension** — `Hubble tension` only redirects into `Hubble's law#Hubble tension`
+- `astro-697` **spatial curvature** — `Spatial curvature` only redirects into `Friedmann–Lemaître–Robertson–Walker metric#Curvature`
+- `astro-698` **flat universe** — `Flat universe` only redirects into `Shape of the universe#Flat universe`
 - `bio-008` **null hypothesis** — `Null hypothesis` only redirects into `Statistical hypothesis test#Definition of terms`
 - `bio-021` **CHNOPS** — `CHNOPS` only redirects into `Biochemistry#CHNOPS`
 - `bio-028` **polar molecule** — `Polar molecule` only redirects into `Chemical polarity#Polar molecules`
@@ -1773,7 +1790,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1741)
+## No article found (1764)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1920,6 +1937,29 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `astro-584` **Milky Way dark matter halo** — search suggests `Dark matter halo`, `Galactic halo`, `Dark matter`, `Galactic astronomy`, `Sagittarius A*`
 - `astro-590` **Milky Way globular cluster system** — search suggests `Globular cluster`, `Galactic astronomy`, `Open cluster`, `Omega Centauri`, `Satellite galaxies of the Milky Way`
 - `astro-596` **Galactic archaeology**
+- `astro-604` **bar fraction** — search suggests `Fraction`, `Barred spiral galaxy`, `RSGC3`, `Sexagesimal`, `Refractory (planetary science)`
+- `astro-618` **bulge-to-total ratio** — search suggests `Extinction (astronomy)`, `Sombrero Galaxy`, `Lenticular galaxy`, `Galaxy morphological classification`, `Glossary of astronomy`
+- `astro-619` **stellar population synthesis** — search suggests `Stellar nucleosynthesis`, `Star`, `Stellar encounter`, `Astronomical spectroscopy`, `Hertzsprung–Russell diagram`
+- `astro-620` **galaxy colour** — search suggests `Spiral arm`, `Photometry (astronomy)`, `Astronomy`, `Radio galaxy`, `Galaxy Zoo`
+- `astro-622` **galaxy gas fraction** — search suggests `Galaxy merger`, `Milky Way`, `Galaxy`, `Satellite galaxy`, `Starburst galaxy`
+- `astro-623` **dust attenuation** — search suggests `Extinction (astronomy)`, `Optical depth`, `List of unsolved problems in astronomy`, `Submillimetre astronomy`, `List of galaxies`
+- `astro-624` **morphology–density relation** — search suggests `Astronomy`, `Glossary of astronomy`, `Little Red Dots`, `Spiral arm`, `Sun`
+- `astro-634` **unified model of active galactic nuclei** — search suggests `Active galactic nucleus`, `Seyfert galaxy`, `Galaxy`, `Blazar`, `Cosmic ray`
+- `astro-635` **black hole accretion disc** — search suggests `Accretion disk`, `Supermassive black hole`, `Black hole`, `Sagittarius A*`, `TON 618`
+- `astro-639` **black hole and galaxy coevolution** — search suggests `Supermassive black hole`, `Elliptical galaxy`, `Coevolution`, `M–sigma relation`, `Galaxy formation and evolution`
+- `astro-640` **active galactic nucleus feedback** — search suggests `Active galactic nucleus`, `Quenching (astronomy)`, `Galaxy`, `NGC 5643`, `Seyfert galaxy`
+- `astro-643` **black hole seed** — search suggests `Direct collapse black hole`, `Black hole`, `Supermassive black hole`, `UHZ1`, `Primordial black hole`
+- `astro-645` **dormant black hole** — search suggests `List of nearest known black holes`, `Gaia BH21`, `History of black hole physics`, `Ansky (black hole)`, `Gaia BH3`
+- `astro-667` **hierarchical structure formation** — search suggests `Star formation`, `Structure formation`, `Large-scale structure of the universe`, `Void (astronomy)`, `Star system`
+- `astro-669` **major merger** — search suggests `Galaxy merger`, `School of Physics and Astronomy, University of Edinburgh`, `Astronomy`, `First observation of gravitational waves`, `Kraken galaxy`
+- `astro-672` **ram-pressure stripping**
+- `astro-673` **star formation quenching** — search suggests `Quenching (astronomy)`, `Black hole`, `Dead disk`, `Galaxy formation and evolution`, `List of Arabic star names`
+- `astro-674` **cosmic star formation history** — search suggests `Astronomy`, `Outline of astronomy`, `Star formation`, `Cosmic ray astronomy`, `Galactic astronomy`
+- `astro-675` **high-redshift galaxy** — search suggests `Redshift`, `Lyman-break galaxy`, `Void (astronomy)`, `List of galaxies`, `Redshift survey`
+- `astro-676` **first galaxies** — search suggests `Extragalactic astronomy`, `Galactic astronomy`, `Astronomy`, `Galaxy filament`, `Whirlpool Galaxy`
+- `astro-680` **future of galaxies** — search suggests `Galaxy`, `Galaxy filament`, `Astronomy`, `Antennae Galaxies`, `Milky Way`
+- `astro-687` **Hubble constant**
+- `astro-695` **lookback time**
 - `bio-074` **structure-function relationship** — search suggests `Outline of biology`, `Morphology (biology)`, `Biology`, `Function`, `History of molecular biology`
 - `bio-079` **energy coupling** — search suggests `Energy`, `Förster resonance energy transfer`, `Wireless power transfer`, `Quantum biology`, `Resonant inductive coupling`
 - `bio-085` **optimum temperature** — search suggests `Operating temperature`, `Human body temperature`, `Thermal optimum`, `Geothermobacterium ferrireducens`, `Middle Eocene Climatic Optimum`

@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2481 · ongoing.** 18,695 terms, 604 complete, 447 in research, 194 blocked, 17,450 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2482 · ongoing.** 18,793 terms, 604 complete, 447 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
+
+Sixteen headings date classifications, discoveries, observations or publications. The other 84 cover natural objects, physical processes and measurements without a single defining date. The outcome of the Milky Way’s future encounter with Andromeda remains uncertain. Thirty-three answers lack a dedicated reference link.
+
+Thirty-six cards share an illustration with the corresponding entry, including the existing Andromeda photograph. After two searches, 64 remain open because of search limits or a lack of suitable, verified images. The remaining card numbers are 609, 613–616, 619–622, 624–625, 628–629, 632, 634, 636–641, 643–647, 650, 652–653, 656–659, 661–667, 669–670, 672–674, 676, 680–681, 683–694 and 697–700.
 
 The first 100 open Palaeontology slots through `pal-140` each have one glossary match. They add 85 terms and update 14. The remaining card, `pal-112`, reuses *Amber* unchanged. Its previous sign-off is preserved in the review history. The new card link awaits a desktop and phone check. *Argon dating* covers both potassium–argon dating and the argon–argon method on `pal-091`.
 
@@ -1364,3 +1370,7 @@ Amber’s definition, three sources, photograph and lack of a heading date remai
 Across the 490 batches, 604 are complete, 447 in research, 194 blocked and 17,450 screened only. The object batches have 487 complete, 331 in research and 172 screened only. There are 324 restored approvals and 573 outstanding reassessments, including 126 blocked. Resume object-010 with Kritios Boy (`gr-644` and `art-098`), Kuiper belt, Kyphi and Labarum. The two earlier batches each retain 39 approvals. Leave animal assignments on hold.
 
 All 1,245 reviews and batches checked independently with zero drift. The 52 cards from the reassessments and the new Amber pairing together have 170 detail rows with both explicit and inferred support. Inference leaves 2,324 rows uncited on the branch and 2,351 on c1f54291f. The reader leaves 1,875 and 1,903 respectively. The 33 false Psychology flags persist. On 57f1ac470, run 52825803462 also failed the Full Atlas, India Map and India Personal gesture budgets. The local source test passed 77/77 on rerun after an import failed to land in time on the first attempt.
+
+**30 December 2026 · 1.2482 · Astronomy integration.** Merged f2f67de70 (#1308) into 96a44de00. Compared all 15,882 previous cards, the 100 incoming cards, 18,793 definitions and 13,771 linked cards to their respective parents. Preserved all 1,245 reviews, including the earlier Andromeda Galaxy decision in its history, and the Wikipedia decisions on rm-390, eg-941, ko-202 and in-184. The 101 affected popups passed at both widths with 16 heading dates and 432 citation markers each. All 493 batches have zero drift. The 98 incoming terms are screened only, including 36 in Objects. The 573 outstanding reassessments still start with Kritios Boy.
+
+The branch leaves 2,382 rows uncited by inference and 1,875 in the reader, compared with 2,409 and 1,903 on f2f67de70. Date citations remain 9/10 and difficulty 84/85 with 33 Psychology flags. The portrait index is current at 514. All 26 browser suites that failed in PR run 52831134784 also failed on its unchanged main in 52828179948. Both runs failed date citations, difficulty and the phone war timeline’s BC/BCE expectation. The PR passed the frame budget. Main also failed the whiteboard and India Map frame checks.
