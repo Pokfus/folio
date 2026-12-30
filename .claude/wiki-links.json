@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T15:18Z",
+ "generated": "2026-12-30T17:57Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11493,
-  "redirect-broader": 1099,
-  "redirect-variant": 601,
-  "section-redirect": 275,
-  "none": 1639,
+  "ok": 11542,
+  "redirect-broader": 1111,
+  "redirect-variant": 612,
+  "section-redirect": 278,
+  "none": 1664,
   "disambig-resolved": 115,
   "disambiguation": 122,
   "list-page": 11,
@@ -120593,6 +120593,899 @@
     "International Classification of Diseases",
     "Avoidant personality disorder",
     "Dependent personality disorder"
+   ]
+  },
+  "ps-901": {
+   "answer": "anti-psychiatry",
+   "title": "Anti-psychiatry",
+   "url": "https://en.wikipedia.org/wiki/Anti-psychiatry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-902": {
+   "answer": "mental illness stigma",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mental disorder",
+    "Mental health",
+    "Social stigma",
+    "National Alliance on Mental Illness",
+    "Mental health of LGBTQ people"
+   ]
+  },
+  "ps-903": {
+   "answer": "psychiatric epidemiology",
+   "title": "Psychiatric epidemiology",
+   "url": "https://en.wikipedia.org/wiki/Psychiatric_epidemiology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-904": {
+   "answer": "anxiety disorders",
+   "title": "Anxiety disorder",
+   "url": "https://en.wikipedia.org/wiki/Anxiety_disorder",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Anxiety disorders"
+  },
+  "ps-905": {
+   "answer": "generalised anxiety disorder",
+   "title": "Generalized anxiety disorder",
+   "url": "https://en.wikipedia.org/wiki/Generalized_anxiety_disorder",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Generalised anxiety disorder"
+  },
+  "ps-906": {
+   "answer": "panic disorder",
+   "title": "Panic disorder",
+   "url": "https://en.wikipedia.org/wiki/Panic_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-907": {
+   "answer": "specific phobia",
+   "title": "Specific phobia",
+   "url": "https://en.wikipedia.org/wiki/Specific_phobia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-908": {
+   "answer": "social anxiety disorder",
+   "title": "Social anxiety disorder",
+   "url": "https://en.wikipedia.org/wiki/Social_anxiety_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-909": {
+   "answer": "obsessive-compulsive disorder",
+   "title": "Obsessive–compulsive disorder",
+   "url": "https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Obsessive-compulsive disorder"
+  },
+  "ps-910": {
+   "answer": "post-traumatic stress disorder",
+   "title": "Post-traumatic stress disorder",
+   "url": "https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-911": {
+   "answer": "depressive disorders",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Depressive disorders",
+   "target": "Mood disorder#Depressive disorders"
+  },
+  "ps-912": {
+   "answer": "major depressive disorder",
+   "title": "Major depressive disorder",
+   "url": "https://en.wikipedia.org/wiki/Major_depressive_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-913": {
+   "answer": "theories of depression",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Behavioral theories of depression",
+    "Psychology",
+    "Evolutionary approaches to depression",
+    "Rumination (psychology)",
+    "Depression (mood)"
+   ]
+  },
+  "ps-914": {
+   "answer": "cognitive theory of depression",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Theory of mind",
+    "Beck's cognitive triad",
+    "Cognitive behavioral therapy",
+    "Cognitive vulnerability",
+    "Cognitive psychology"
+   ]
+  },
+  "ps-915": {
+   "answer": "bipolar disorder",
+   "title": "Bipolar disorder",
+   "url": "https://en.wikipedia.org/wiki/Bipolar_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-916": {
+   "answer": "self-harm",
+   "title": "Self-harm",
+   "url": "https://en.wikipedia.org/wiki/Self-harm",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-917": {
+   "answer": "schizophrenia",
+   "title": "Schizophrenia",
+   "url": "https://en.wikipedia.org/wiki/Schizophrenia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-918": {
+   "answer": "positive and negative symptoms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Punishment (psychology)",
+    "Schizophrenia",
+    "Affect (psychology)",
+    "Rumination (psychology)",
+    "Positive psychology"
+   ]
+  },
+  "ps-919": {
+   "answer": "neurodevelopmental hypothesis of schizophrenia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Traumagenic neurodevelopmental model of psychosis",
+    "Schizophrenia",
+    "Risk factors of schizophrenia",
+    "Evolution of schizophrenia",
+    "Imprinted brain hypothesis"
+   ]
+  },
+  "ps-920": {
+   "answer": "dopamine hypothesis of schizophrenia",
+   "title": "Dopamine hypothesis of schizophrenia",
+   "url": "https://en.wikipedia.org/wiki/Dopamine_hypothesis_of_schizophrenia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-921": {
+   "answer": "eating disorders",
+   "title": "Eating disorder",
+   "url": "https://en.wikipedia.org/wiki/Eating_disorder",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Eating disorders"
+  },
+  "ps-922": {
+   "answer": "anorexia nervosa",
+   "title": "Anorexia",
+   "url": "https://en.wikipedia.org/wiki/Anorexia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-923": {
+   "answer": "substance use disorders",
+   "title": "Substance use disorder",
+   "url": "https://en.wikipedia.org/wiki/Substance_use_disorder",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Substance use disorders"
+  },
+  "ps-924": {
+   "answer": "personality disorders",
+   "title": "Personality disorder",
+   "url": "https://en.wikipedia.org/wiki/Personality_disorder",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Personality disorders"
+  },
+  "ps-925": {
+   "answer": "borderline personality disorder",
+   "title": "Borderline personality disorder",
+   "url": "https://en.wikipedia.org/wiki/Borderline_personality_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-926": {
+   "answer": "antisocial personality disorder",
+   "title": "Antisocial personality disorder",
+   "url": "https://en.wikipedia.org/wiki/Antisocial_personality_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-927": {
+   "answer": "autism spectrum disorder",
+   "title": "Autism",
+   "url": "https://en.wikipedia.org/wiki/Autism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Autism spectrum disorder"
+  },
+  "ps-928": {
+   "answer": "attention deficit hyperactivity disorder",
+   "title": "Attention deficit hyperactivity disorder",
+   "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-929": {
+   "answer": "neurodevelopmental disorders",
+   "title": "Neurodevelopmental disorder",
+   "url": "https://en.wikipedia.org/wiki/Neurodevelopmental_disorder",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Neurodevelopmental disorders"
+  },
+  "ps-930": {
+   "answer": "cultural concepts of distress",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-931": {
+   "answer": "clinical psychology",
+   "title": "Clinical psychology",
+   "url": "https://en.wikipedia.org/wiki/Clinical_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-932": {
+   "answer": "clinical assessment",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clinical psychology",
+    "Forensic psychology",
+    "Clinical neuropsychology",
+    "Psychology",
+    "Journal of Clinical Psychology"
+   ]
+  },
+  "ps-933": {
+   "answer": "clinical interview",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clinical psychology",
+    "David H. Barlow",
+    "Michelle Craske",
+    "Psychology",
+    "Clinical neuropsychology"
+   ]
+  },
+  "ps-934": {
+   "answer": "clinical rating scales",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vanderbilt ADHD Diagnostic Rating Scale",
+    "ADHD Rating Scale",
+    "List of diagnostic classification and rating scales used in psychiatry",
+    "Hamilton Rating Scale for Depression",
+    "Young Mania Rating Scale"
+   ]
+  },
+  "ps-935": {
+   "answer": "case formulation",
+   "title": "Clinical formulation",
+   "url": "https://en.wikipedia.org/wiki/Clinical_formulation",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Case formulation"
+  },
+  "ps-936": {
+   "answer": "psychotherapy",
+   "title": "Psychotherapy",
+   "url": "https://en.wikipedia.org/wiki/Psychotherapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-937": {
+   "answer": "psychodynamic therapy",
+   "title": "Psychodynamic psychotherapy",
+   "url": "https://en.wikipedia.org/wiki/Psychodynamic_psychotherapy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Psychodynamic therapy"
+  },
+  "ps-938": {
+   "answer": "transference",
+   "title": "Transference",
+   "url": "https://en.wikipedia.org/wiki/Transference",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-939": {
+   "answer": "behaviour therapy",
+   "title": "Behaviour therapy",
+   "url": "https://en.wikipedia.org/wiki/Behaviour_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-940": {
+   "answer": "systematic desensitisation",
+   "title": "Systematic desensitization",
+   "url": "https://en.wikipedia.org/wiki/Systematic_desensitization",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Systematic desensitisation"
+  },
+  "ps-941": {
+   "answer": "exposure therapy",
+   "title": "Exposure therapy",
+   "url": "https://en.wikipedia.org/wiki/Exposure_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-942": {
+   "answer": "aversion therapy",
+   "title": "Aversion therapy",
+   "url": "https://en.wikipedia.org/wiki/Aversion_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-943": {
+   "answer": "cognitive therapy",
+   "title": "Cognitive therapy",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-944": {
+   "answer": "cognitive behavioural therapy",
+   "title": "Cognitive behavioral therapy",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Cognitive behavioural therapy"
+  },
+  "ps-945": {
+   "answer": "third-wave therapies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Acceptance and commitment therapy",
+    "Psychology",
+    "Mindfulness-based cognitive therapy",
+    "Cognitive behavioral therapy",
+    "Third-wave feminism"
+   ]
+  },
+  "ps-946": {
+   "answer": "mindfulness-based interventions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mindfulness",
+    "Mindfulness-based stress reduction",
+    "Rumination (psychology)",
+    "Mindfulness-based cognitive therapy",
+    "Effects of meditation"
+   ]
+  },
+  "ps-947": {
+   "answer": "person-centred therapy",
+   "title": "Person-centered therapy",
+   "url": "https://en.wikipedia.org/wiki/Person-centered_therapy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Person-centred therapy"
+  },
+  "ps-948": {
+   "answer": "family therapy",
+   "title": "Family therapy",
+   "url": "https://en.wikipedia.org/wiki/Family_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-949": {
+   "answer": "group therapy",
+   "title": "Group psychotherapy",
+   "url": "https://en.wikipedia.org/wiki/Group_psychotherapy",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Group therapy"
+  },
+  "ps-950": {
+   "answer": "psychotherapy outcome research",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Psychotherapy",
+    "Body psychotherapy",
+    "Clinical psychology",
+    "Eclectic psychotherapy",
+    "Counseling psychology"
+   ]
+  },
+  "ps-951": {
+   "answer": "Dodo bird verdict",
+   "title": "Dodo bird verdict",
+   "url": "https://en.wikipedia.org/wiki/Dodo_bird_verdict",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-952": {
+   "answer": "common factors in psychotherapy",
+   "title": "Common factors theory",
+   "url": "https://en.wikipedia.org/wiki/Common_factors_theory",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-953": {
+   "answer": "therapeutic alliance",
+   "title": "Therapeutic alliance",
+   "url": "https://en.wikipedia.org/wiki/Therapeutic_alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-954": {
+   "answer": "evidence-based practice",
+   "title": "Evidence-based practice",
+   "url": "https://en.wikipedia.org/wiki/Evidence-based_practice",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-955": {
+   "answer": "psychopharmacology",
+   "title": "Psychopharmacology",
+   "url": "https://en.wikipedia.org/wiki/Psychopharmacology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-956": {
+   "answer": "antidepressants",
+   "title": "Antidepressant",
+   "url": "https://en.wikipedia.org/wiki/Antidepressant",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Antidepressants"
+  },
+  "ps-957": {
+   "answer": "antipsychotics",
+   "title": "Antipsychotic",
+   "url": "https://en.wikipedia.org/wiki/Antipsychotic",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Antipsychotics"
+  },
+  "ps-958": {
+   "answer": "electroconvulsive therapy",
+   "title": "Electroconvulsive therapy",
+   "url": "https://en.wikipedia.org/wiki/Electroconvulsive_therapy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-959": {
+   "answer": "deinstitutionalisation",
+   "title": "Deinstitutionalisation",
+   "url": "https://en.wikipedia.org/wiki/Deinstitutionalisation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-960": {
+   "answer": "online therapy",
+   "title": "Online counseling",
+   "url": "https://en.wikipedia.org/wiki/Online_counseling",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Online therapy"
+  },
+  "ps-961": {
+   "answer": "health psychology",
+   "title": "Health psychology",
+   "url": "https://en.wikipedia.org/wiki/Health_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-962": {
+   "answer": "psychological stress",
+   "title": "Psychological stress",
+   "url": "https://en.wikipedia.org/wiki/Psychological_stress",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-963": {
+   "answer": "general adaptation syndrome",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "General adaptation syndrome",
+   "target": "Stress (biology)#General adaptation syndrome"
+  },
+  "ps-964": {
+   "answer": "daily hassles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Psychological stress",
+    "Negative affectivity",
+    "Academic buoyancy",
+    "Affective events theory",
+    "Well-being contributing factors"
+   ]
+  },
+  "ps-965": {
+   "answer": "cognitive appraisal of stress",
+   "title": "Cognitive appraisal",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_appraisal",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-966": {
+   "answer": "coping strategies",
+   "title": "Coping",
+   "url": "https://en.wikipedia.org/wiki/Coping",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Coping strategies"
+  },
+  "ps-967": {
+   "answer": "stress and immunity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Psychological stress",
+    "Psychoneuroimmunology",
+    "Post-traumatic stress disorder",
+    "Stress management",
+    "Mindfulness-based stress reduction"
+   ]
+  },
+  "ps-968": {
+   "answer": "psychoneuroimmunology",
+   "title": "Psychoneuroimmunology",
+   "url": "https://en.wikipedia.org/wiki/Psychoneuroimmunology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-969": {
+   "answer": "stress and cardiovascular disease",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Occupational health psychology",
+    "Occupational cardiovascular disease",
+    "Type A and Type B personality theory",
+    "Occupational stress",
+    "Stress (biology)"
+   ]
+  },
+  "ps-970": {
+   "answer": "Type A behaviour pattern",
+   "title": "Type A and Type B personality theory",
+   "url": "https://en.wikipedia.org/wiki/Type_A_and_Type_B_personality_theory",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-971": {
+   "answer": "stress-buffering hypothesis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social buffering",
+    "Psychological stress",
+    "Occupational stress",
+    "Psychological resilience",
+    "Stress management"
+   ]
+  },
+  "ps-972": {
+   "answer": "health behaviour change",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Behavior change method",
+    "Health psychology",
+    "Behavioural change theories",
+    "Compulsive sexual behaviour disorder",
+    "Behavioural sciences"
+   ]
+  },
+  "ps-973": {
+   "answer": "treatment adherence",
+   "title": "Patient adherence",
+   "url": "https://en.wikipedia.org/wiki/Patient_adherence",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-974": {
+   "answer": "pain management",
+   "title": "Pain management",
+   "url": "https://en.wikipedia.org/wiki/Pain_management",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-975": {
+   "answer": "nocebo effect",
+   "title": "Nocebo",
+   "url": "https://en.wikipedia.org/wiki/Nocebo",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Nocebo effect"
+  },
+  "ps-976": {
+   "answer": "sleep health",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sleep health",
+   "target": "Sleep#Sleep health"
+  },
+  "ps-977": {
+   "answer": "exercise and mental health",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-978": {
+   "answer": "positive psychology interventions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Positive psychology",
+    "Zest (positive psychology)",
+    "School psychology",
+    "Culture and positive psychology",
+    "Health psychology"
+   ]
+  },
+  "ps-979": {
+   "answer": "social gradient in health",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Social determinants of health",
+    "Social epidemiology",
+    "Timeline of psychology",
+    "Relationships and health",
+    "Social stress"
+   ]
+  },
+  "ps-980": {
+   "answer": "public health psychology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Doctor of Psychology",
+    "Health psychology",
+    "Developmental psychology",
+    "Subfields of psychology",
+    "Popular psychology"
+   ]
+  },
+  "ps-981": {
+   "answer": "implementation science",
+   "title": "Implementation research",
+   "url": "https://en.wikipedia.org/wiki/Implementation_research",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Implementation science"
+  },
+  "ps-982": {
+   "answer": "occupational psychology",
+   "title": "Industrial and organizational psychology",
+   "url": "https://en.wikipedia.org/wiki/Industrial_and_organizational_psychology",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Occupational psychology"
+  },
+  "ps-983": {
+   "answer": "personnel selection",
+   "title": "Personnel selection",
+   "url": "https://en.wikipedia.org/wiki/Personnel_selection",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-984": {
+   "answer": "structured employment interview",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Job interview",
+    "Interview",
+    "Situation, task, action, result",
+    "Affinity bias",
+    "Employment"
+   ]
+  },
+  "ps-985": {
+   "answer": "job design",
+   "title": "Work design",
+   "url": "https://en.wikipedia.org/wiki/Work_design",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Job design"
+  },
+  "ps-986": {
+   "answer": "job satisfaction",
+   "title": "Job satisfaction",
+   "url": "https://en.wikipedia.org/wiki/Job_satisfaction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-987": {
+   "answer": "organisational leadership",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Industrial and organizational psychology",
+    "Sally Maitlis",
+    "Leadership",
+    "Leadership style",
+    "Authentic leadership"
+   ]
+  },
+  "ps-988": {
+   "answer": "human factors and ergonomics",
+   "title": "Ergonomics",
+   "url": "https://en.wikipedia.org/wiki/Ergonomics",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-989": {
+   "answer": "educational psychology",
+   "title": "Educational psychology",
+   "url": "https://en.wikipedia.org/wiki/Educational_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-990": {
+   "answer": "cognitive load theory",
+   "title": "Cognitive load",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_load",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ps-991": {
+   "answer": "testing effect",
+   "title": "Testing effect",
+   "url": "https://en.wikipedia.org/wiki/Testing_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-992": {
+   "answer": "spacing effect",
+   "title": "Spacing effect",
+   "url": "https://en.wikipedia.org/wiki/Spacing_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-993": {
+   "answer": "desirable difficulties",
+   "title": "Desirable difficulty",
+   "url": "https://en.wikipedia.org/wiki/Desirable_difficulty",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Desirable difficulties"
+  },
+  "ps-994": {
+   "answer": "forensic psychology",
+   "title": "Forensic psychology",
+   "url": "https://en.wikipedia.org/wiki/Forensic_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-995": {
+   "answer": "false confession",
+   "title": "False confession",
+   "url": "https://en.wikipedia.org/wiki/False_confession",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-996": {
+   "answer": "polygraph",
+   "title": "Polygraph",
+   "url": "https://en.wikipedia.org/wiki/Polygraph",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-997": {
+   "answer": "offender profiling",
+   "title": "Offender profiling",
+   "url": "https://en.wikipedia.org/wiki/Offender_profiling",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-998": {
+   "answer": "sport psychology",
+   "title": "Sport psychology",
+   "url": "https://en.wikipedia.org/wiki/Sport_psychology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ps-999": {
+   "answer": "consumer psychology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "ps-1000": {
+   "answer": "multi-site replication",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Replication crisis",
+    "Memory",
+    "Heuristic (psychology)",
+    "Embodied cognition",
+    "J. Gayle Beck"
    ]
   },
   "bio-501": {

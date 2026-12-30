@@ -284,7 +284,7 @@ have not this session.
 | The Cold War | `coldwar` | `cw-` | `docs/coldwar-card-plan.md` | 9 / 36 | empty |
 | The Viking Age | `vikingage` | `vk-` | `docs/vikingage-card-plan.md` | 9 / 39 | empty |
 | Japan | `japan` | `jp-` | `docs/japan-card-plan.md` | 9 / 34 | complete: 1000 plan lines, 1000 cards |
-| Psychology | `psych` | `ps-` | `docs/psychology-card-plan.md` | 9 / 38 | live |
+| Psychology | `psych` | `ps-` | `docs/psychology-card-plan.md` | 9 / 38 | complete: 1000 plan lines, 1000 cards |
 | Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 100 cards, contiguous — next is `phi-101` |
 | Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | live |
 | Palaeontology | `paleo` | `pal-` | `docs/palaeontology-card-plan.md` | 10 / 46 | live: the 100 Dinosaurs cards renumbered into it (scattered, appendix of the plan); next is `pal-001` |
