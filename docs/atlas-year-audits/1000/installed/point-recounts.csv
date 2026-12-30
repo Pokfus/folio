@@ -1,0 +1,15 @@
+source,precision,checks,changes,occupied_changes,gains,edge_changes,exceptions
+probes,native,12636,69,0,69,0,0
+probes,grid,12636,69,0,69,0,0
+replay,native,69240,0,0,0,0,0
+replay,grid,69240,0,0,0,0,0
+recheck-1100,native,44100,0,0,0,0,0
+recheck-1100,grid,44100,0,0,0,0,0
+leon-band,native,1210,460,0,460,0,0
+leon-band,grid,1210,460,0,460,0,0
+witness-leon,native,360,240,0,240,0,0
+witness-leon,grid,360,240,0,240,0,0
+donor-point-leon,native,3420,1820,0,1820,0,0
+donor-point-leon,grid,3420,1620,0,1620,160,0
+islands,native,4138,0,0,0,0,0
+islands,grid,4138,0,0,0,0,0

@@ -1,0 +1,4 @@
+file,changed_bytes,before,after,remainder_sha256
+history-wars.bin,69,"""sha256"":""0da46c09b9288bdc042b76fa387560d5985703be3416c4a59a026c8037bf1c9c"",""bytes"":12395704,""steps"":5534,""faces"":5083,""arcs"":160568","""sha256"":""ea8fa360614d6c87cbb8b5376281589cfde87377f9c9c25bef5e2efff1cd4a38"",""bytes"":12396320,""steps"":5535,""faces"":5084,""arcs"":160578",24f65c6b5afec588372ccdbd8c1e858b94c60c7eb35a661e5393880c1a97e91f
+history-ww2.bin,69,"""sha256"":""0da46c09b9288bdc042b76fa387560d5985703be3416c4a59a026c8037bf1c9c"",""bytes"":12395704,""steps"":5534,""faces"":5083,""arcs"":160568","""sha256"":""ea8fa360614d6c87cbb8b5376281589cfde87377f9c9c25bef5e2efff1cd4a38"",""bytes"":12396320,""steps"":5535,""faces"":5084,""arcs"":160578",5efe560ab1e677221d9a594790d850e8f810d680c45c7193b21bca1d48e0af9f
+credits.js,11,"""generated"": ""2026-12-29T20:20:17.890Z""","""generated"": ""2026-12-30T18:51:26.746Z""",efd7694ef9ea0ef5dc2fe4f37cda9e27a9769710245d2e9d57cd6d1a0df39f38
