@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**29 December 2026 · Folio 1.2438 · ongoing.** 18,132 terms, 462 complete, 589 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2441 · ongoing.** 18,229 terms, 462 complete, 589 in research, 194 blocked, 16,984 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Astronomy cards `astro-501`–`astro-600` each have one unambiguous glossary match. They add 97 terms to the screening queue, update *CHNOPS* and reuse *Extremophile* and *Abiogenesis* from Biology. All three shared entries retain their Biology matches.
+
+Sixteen headings date discoveries, observations, announcements or proposals. The other 84 cover natural objects, phenomena, methods or concepts without a single defining date. The NASA Exoplanet Archive citation points to the catalogue itself. The Galactic Centre lies outside the scope of the terrestrial Atlas. Forty-one entries lack a dedicated reference link.
+
+Sixteen cards share an illustration with their glossary entries. The remaining 84 are open after repeat searches returned unrelated results or hit Commons rate limits. Outstanding numbers are 501, 503–507, 509–520, 522–527, 530–537, 539–553, 555–563, 565–570, 574–576, 578–584 and 589–600.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
