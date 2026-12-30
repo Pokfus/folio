@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2457 · ongoing.** 18,132 terms, 540 complete, 511 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**30 December 2026 · Folio 1.2458 · ongoing.** 18,132 terms, 543 complete, 508 in research, 194 blocked, 16,887 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Psychology cards `ps-801`–`ps-900` add 100 terms to the screening queue. Each card has one unambiguous glossary match. *Altruism* covers the motivation to help another person. *Altruism (biology)* retains its separate definition in terms of reproductive fitness. The entries for social priming and the Rosenhan experiment cover challenges to the original findings.
 
@@ -82,7 +82,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-008 at Gilt-bronze Incense Burner of Baekje (`Gilt-bronze_Incense_Burner_of_Baekje`), then Glacier and Gladius. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-008 at Glucose, Glycogen and Gogok. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1196,3 +1196,11 @@ The 18,132 terms comprise 540 complete, 511 in research, 194 blocked and 16,887 
 **30 December 2026 · 1.2457 · [PR #1285](https://github.com/Pokfus/folio/pull/1285).** Integrated #1299 and #1301 through `6d3ac89d7`. Retained both Atlas release notes. The 72 incoming card edits match main, including the Liao link on ko-344. Archived the preceding Chojo Daejanggyeong review and retained its approval. Only Liao dynasty and Pala Empire changed in the index. Both gained windows. The total is now 2,903 windows. All 18,132 assignments and 1,245 reviews remain in place, with zero drift on the independent comparison. The card places, faces, migration and Wikipedia checks passed.
 
 Run [52639942948](https://github.com/Pokfus/folio/actions/runs/52639942948) finished red. All 26 failing browser suites also failed on its base in [52636516935](https://github.com/Pokfus/folio/actions/runs/52636516935), which additionally failed whiteboard. Both failed the phone checks and India Map frame budget. India Personal missed here too, as on earlier main runs. The local post-Psychology comparison with unchanged `6d3ac89d7` gives 2,088 versus 2,102 gaps by inference and 1,726 versus 1,741 in the reader. Both have the same 33 false Psychology flags and missing Home tile. Units passed 50 of 52 on both with Zakros and six unrecognised brackets here, seven on main. No thresholds changed.
+
+**30 December 2026 · 1.2458 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-008.** The Baekje censer may date to 601–650 CE. The nomination and Korean object record separate the reliquary of 567 from the find on 12 December 1993. The Academy gives 62.5 cm and Kang gives 61.8 cm. Both give 11.8 kg. The museum photograph has its own KOGL Type 1 licence. The date on the Greenland glacier photograph applies only to the flight.
+
+The Spanish gladius was in cavalry use by 200 BCE. The disputed adoption interval of 216–209 BCE, possible earlier use and postwar alternative are separate from the probable burial around 175 BCE. Updated the Roman chronology and the card comparison. Corrected contextual links for the town, sword types and geographical names.
+
+Three entries cite ten open works. Tested the popups and both cards in light and dark on desktop and phone, including keyboard, sources, scrolling, images and map controls. All eight rows have explicit and inferred support. The remaining totals are 2,087 inference gaps and 1,725 in the reader. Preserved all assignments and review histories.
+
+Of 18,132 entries, 543 are complete, 508 in research, 194 blocked and 16,887 screened only. Objects have 426 complete, 392 in research and 135 screened only. Restored 263 approvals with 634 reassessments left, including 126 blocked. Next in object-008 (31 complete, 8 in research and 1 screened only) are Glucose, Glycogen and Gogok.

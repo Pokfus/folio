@@ -27014,7 +27014,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Frustration–aggression_hypothesis": "Original account 1939",
 "Diagnostic_and_Statistical_Manual_of_Mental_Disorders": "First edition 1952",
 "ICD-11_Chapter_06": "Adoption May 2019",
-"Rosenhan_experiment": "Published 19 January 1973"
+"Rosenhan_experiment": "Published 19 January 1973",
+"Gilt-bronze_Incense_Burner_of_Baekje": "Possibly 601 – 650 CE",
+"Gladius": "Spanish type in use by 200 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32939,7 +32941,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Great_Eight_Families": ["Great Eight Families","Eight Great Families","daeseong palchok"],
 "Marananta": ["Malananta","Maranant'a"],
 "Rock-carved_triad_buddha_in_Seosan": ["Seosan Buddha Triad"],
-"Gilt-bronze_Incense_Burner_of_Baekje": ["Baekje Gilt-bronze Incense Burner"],
+"Gilt-bronze_Incense_Burner_of_Baekje": ["Baekje Gilt-bronze Incense Burner","Great Gilt-bronze Incense Burner of Baekje"],
 "Seven-Branched_Sword": ["Chiljido"],
 "Seong_of_Baekje": ["King Seong","Seongmyeong"],
 "Wani_(scholar)": ["Wani","Wangin"],
@@ -39697,7 +39699,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "ICD-11_Chapter_06": ["ICD-11 classification of mental disorders"],
 "Comorbidity": ["psychiatric comorbidity"],
 "Diagnostic_validity": ["validity of psychiatric diagnosis"],
-"Rosenhan_experiment": ["Rosenhan study","On Being Sane in Insane Places"]
+"Rosenhan_experiment": ["Rosenhan study","On Being Sane in Insane Places"],
+"Gladius": ["gladii"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

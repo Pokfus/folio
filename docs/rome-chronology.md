@@ -477,7 +477,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
 | the auxilia: a levy listed by Livy / the Batavian revolt / the Constitutio Antoniniana | 171 BCE / 69–70 CE / 212 CE | `rm-651` |
 | the ala: the grant to the turma Salluitana at Asculum | 89 BCE | `rm-652` |
-| the gladius: adopted (span of modern estimates) / the oldest finds | c. 216 – 200 BCE / c. 175 BCE | `rm-657` |
+| the gladius: proposed adoption (possibly gradual) / cavalry use / Šmihel burial | 216 – 209 BCE or after the war / by 200 BCE / c. 175 BCE | `rm-657` |
 | the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
 | the marching camp: said by Frontinus to copy Pyrrhus’s camp | taken 275 BCE | `rm-666` |
 | circumvallation: Agrigentum / Numantia / Alesia / Jerusalem / Masada | 262 BCE / 133 BCE / 52 BCE / 70 CE / 73 or 74 CE | `rm-671` |
@@ -1761,7 +1761,7 @@ rm-653: 41; 69; 85
 rm-654: 6; 31; 205
 rm-655: 261; 241; 31
 rm-656: 27; 15; 69; 79
-rm-657: 216; 200
+rm-657: 216; 209; 200; 175
 rm-658: 390; 360; 225; 200; 101
 rm-659: 400; 256
 rm-660: 15; 9; 122; 138
