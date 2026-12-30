@@ -27016,7 +27016,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "ICD-11_Chapter_06": "Adoption May 2019",
 "Rosenhan_experiment": "Published 19 January 1973",
 "Gilt-bronze_Incense_Burner_of_Baekje": "Possibly 601 – 650 CE",
-"Gladius": "Spanish type in use by 200 BCE"
+"Gladius": "Spanish type in use by 200 BCE",
+"Gogok": "Classic form in the 4th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42355,7 +42356,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Disaccharide": ["concept","science","chemistry"],
 "Polysaccharide": ["concept","science","chemistry"],
 "Starch": ["object","science","chemistry"],
-"Glycogen": ["object","science","chemistry"],
+"Glycogen": ["object","science","biology","chemistry"],
 "Cellulose": ["object","science","chemistry"],
 "Chitin": ["object","science","biology","chemistry"],
 "Lipid": ["object","science","biology","chemistry"],
