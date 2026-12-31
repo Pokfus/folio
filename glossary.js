@@ -2870,8 +2870,6 @@ window.GLOSSARY = {
 "Empress_Jitō": "",
 "Hakusukinoe": "",
 "Heijō-kyō": "",
-"Kentōshi": "",
-"Kuratsukuri_no_Tori": "",
 "Nara_period": "",
 "Sōjō": "",
 "Tōdai-ji": "",
@@ -19141,7 +19139,9 @@ window.GLOSSARY = {
 "Book_of_the_Later_Han": "",
 "Introduction_of_Buddhism_to_Japan": "",
 "Kabane": "",
-"Japanese_missions_to_Sui_China": ""
+"Japanese_missions_to_Sui_China": "",
+"Tori_Busshi": "",
+"Japanese_missions_to_Tang_China": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20316,11 +20316,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Taihō_Code": "701 CE",
 "Chang'an": "capital 583 – 904 CE",
 "Emperor_Shōmu": "724 – 749 CE",
-"Empress_Jitō": "690 – 697 CE",
-"Hakusukinoe": "663 CE",
+"Empress_Jitō": "690 – 697 CE (reign)",
+"Hakusukinoe": "4–5 October 663 CE",
 "Heijō-kyō": "710 – 784 CE",
-"Kentōshi": "7th – 9th centuries CE",
-"Kuratsukuri_no_Tori": "active c. 600 – 620 CE",
 "Nara_period": "710 – 794 CE",
 "Sōjō": "from 624 CE",
 "Tōdai-ji": "founded 8th century CE",
@@ -28210,7 +28208,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yamatai_debate": "Argued for more than 280 years",
 "Introduction_of_Buddhism_to_Japan": "538 or 552 CE",
 "Kabane": "5th century CE – 1872",
-"Japanese_missions_to_Sui_China": "600 – 614 CE"
+"Japanese_missions_to_Sui_China": "600 – 614 CE",
+"Tori_Busshi": "early 7th century CE (active)",
+"Japanese_missions_to_Tang_China": "630 – 838 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29939,8 +29939,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hōryū-ji": ["Horyuji","Hōryūji","Ikaruga-dera"],
 "Empress_Suiko": ["Suiko","Suiko Tennō","Princess Nukatabe"],
 "Emperor_Shōmu": ["Shōmu"],
-"Empress_Jitō": ["Jitō"],
-"Kuratsukuri_no_Tori": ["Tori Busshi"],
+"Empress_Jitō": ["Jitō","Jito","Empress Jito","Jitō Tennō","Princess Uno no Sarara"],
 "Emperor_Jinmu": ["Jinmu"],
 "Peiligang_culture": ["Peiligang","Peiligang Culture"],
 "Shang_royal_women": ["Shang queens","Shang royal woman"],
@@ -41588,7 +41587,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Emperor_Tenji": ["Tenji","Tenchi","Naka no Ōe","Prince Naka no Ōe","Emperor Tenchi"],
 "Jinshin_War": ["Jinshin war","Jinshin Rebellion","Jinshin Disturbance","Jinshin no ran"],
 "Emperor_Tenmu": ["Tenmu","Temmu","Emperor Temmu","Prince Ōama"],
-"Ritsuryō": ["ritsuryō","ritsuryō system","ritsuryō state","ritsuryo"]
+"Ritsuryō": ["ritsuryō","ritsuryō system","ritsuryō state","ritsuryo"],
+"Hakusukinoe": ["Battle of Hakusukinoe","Battle of Baekgang","Battle of Baijiangkou","Hakusonkō","Battle of Hakusonko"],
+"Sōjō": ["Sojo","sōjō","Supreme Priest","archbishop (Japanese Buddhism)"],
+"Tori_Busshi": ["Kuratsukuri no Tori","Kuratsukuri-no-Tori","Tori the sculptor","Shiba no Tori"],
+"Japanese_missions_to_Tang_China": ["kentōshi","Kentoshi","Japanese embassies to Tang China","embassies to Tang","missions to Tang China"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44834,10 +44837,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Chang'an": ["place","city","history","china","japan"],
 "Emperor_Shōmu": ["ruler","person","history","japan","buddhism"],
 "Empress_Jitō": ["ruler","person","history","japan","politics"],
-"Hakusukinoe": ["event","history","japan","warfare","korea"],
+"Hakusukinoe": ["battle","event","war","history","japan","korea","china"],
 "Heijō-kyō": ["place","city","history","japan","architecture"],
-"Kentōshi": ["practice","institution","history","japan","china"],
-"Kuratsukuri_no_Tori": ["person","history","japan","art","buddhism"],
 "Nara_period": ["era","history","japan","politics","buddhism"],
 "Sōjō": ["title","institution","history","japan","buddhism"],
 "Tōdai-ji": ["building","place","history","japan","buddhism"],
@@ -61107,7 +61108,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Book_of_the_Later_Han": ["text","history","china","japan"],
 "Introduction_of_Buddhism_to_Japan": ["event","history","religion","japan","buddhism"],
 "Kabane": ["concept","title","history","japan"],
-"Japanese_missions_to_Sui_China": ["event","history","japan","china","diplomacy"]
+"Japanese_missions_to_Sui_China": ["event","history","japan","china","diplomacy"],
+"Tori_Busshi": ["person","history","japan","art","sculpture","buddhism"],
+"Japanese_missions_to_Tang_China": ["event","history","japan","china","diplomacy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
