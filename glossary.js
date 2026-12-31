@@ -26522,13 +26522,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hamzanama": "c. 1562–1577",
 "Tulsidas": "c. 1532–1623",
 "Azuchi–Momoyama_period": "1568–1603",
-"Oda_Nobunaga": "1534–1582",
+"Oda_Nobunaga": "23 June 1534 – 21 June 1582",
 "Kiyosu_Castle": "c. 1405–1610",
-"Ashikaga_Yoshiaki": "1537–1597",
-"Siege_of_Mount_Hiei": "1571",
+"Ashikaga_Yoshiaki": "5 December 1537 – 9 October 1597",
+"Siege_of_Mount_Hiei": "30 September 1571",
 "Ishiyama_Hongan-ji_War": "1570–1580",
-"Battle_of_Nagashino": "1575",
-"Azuchi_Castle": "1576–1582",
+"Battle_of_Nagashino": "29 June 1575",
+"Azuchi_Castle": "1576–1585; keep burned July 1582",
 "Sengoku_daimyō": "c. 1467 – 1590",
 "Bunkokuhō": "c. 1490 – 1600",
 "Takeda_Shingen": "1521–1573",
@@ -28603,7 +28603,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nanban_art": "late 16th – mid-17th century",
 "Nanbanjin": "16th – 17th centuries",
 "Christianity_in_Japan": "1549–present",
-"Kakure_Kirishitan": "named from 1873; roots in the 17th century"
+"Kakure_Kirishitan": "named from 1873; roots in the 17th century",
+"Volley_fire": "by the 11th century with crossbows; by 1560 with matchlock guns",
+"Erizeni-rei": "1485–1569"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42127,7 +42129,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vitthala_Temple,_Hampi": ["Vittala Temple","Vitthala Temple"],
 "Nayankara_system": ["nayankara","nayamkara"],
 "Amaranayaka": ["amara-nayaka"],
-"Sack_of_Vijayanagara": ["Fall of Vijayanagara"]
+"Sack_of_Vijayanagara": ["Fall of Vijayanagara"],
+"Battle_of_Nagashino": ["Nagashino no tatakai","Battle of Shitaragahara"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -57854,8 +57857,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Okinawa_Prefecture": ["place","geography","japan","prefecture","ryukyu"],
 "Azuchi–Momoyama_period": ["era","history","japan","azuchi-momoyama"],
 "Oda_Nobunaga": ["person","history","japan","sengoku","warfare"],
-"Kiyosu_Castle": ["building","history","japan","sengoku"],
-"Ashikaga_Yoshiaki": ["person","history","japan","sengoku","politics"],
+"Kiyosu_Castle": ["castle","building","history","japan","sengoku"],
+"Ashikaga_Yoshiaki": ["person","ruler","history","japan","sengoku","politics"],
 "Siege_of_Mount_Hiei": ["battle","history","japan","sengoku","religion"],
 "Ishiyama_Hongan-ji_War": ["war","history","japan","sengoku","religion"],
 "Battle_of_Nagashino": ["battle","history","japan","sengoku","warfare"],
