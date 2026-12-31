@@ -40,7 +40,7 @@ window.FOLIO_VERSION = { v: "1.2467", released: "2026-12-31T04:09Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-31",
-    t: "More years filled in on the Atlas, new cards and three planned collections",
+    t: "More Atlas coverage, new cards and three planned collections",
     items: [
       "The <b>Atlas</b> now shows more states in 4,349 years, including every year from 1969 to 1990, when the map used to be blank.",
       "Great Britain, the Middle Ages and the Netherlands join Planned, each with nine decks and 40 subdecks.",
