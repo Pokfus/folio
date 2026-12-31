@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2501 · ongoing.** 18,805 terms, 650 complete, 401 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2502 · ongoing.** 18,805 terms, 650 complete, 401 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1480,3 +1480,5 @@ Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 scr
 Sixteen open glossary references. Tested all four popups and the Japanese card in both themes at both widths. The original card under #1315 hides the answers to follow-up questions. Verified all four rows by inference, explicit citations and the rendered answers. Only these four entries and jp-245 changed in the register check.
 
 Of 18,805 entries, 650 are complete, 401 in research, 194 blocked and 17,560 screened only. Objects have 533 complete, 285 in research and 208 screened only. Restored 370 approvals with 527 reassessments left, including 126 blocked. Next in object-012 (11 complete, 28 in research and 1 screened only) are Natron, Navicert and Nazi gold.
+
+**31 December 2026 · 1.2502 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · History questions.** Integrated #1316 at `0bd843e7b`. The specific questions now distinguish the German Workers’ Party from the Nazi Party and the September Dow high from the October crash. The mobile test waits for the long-press guard. Kept all 1,245 reviews and the glossary branch’s register, cards, maps and image records unchanged. Resume object-012 at Natron, then Navicert and Nazi gold.
