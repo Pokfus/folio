@@ -2802,7 +2802,8 @@
     "ru-097": ["Yaroslav_the_Wise", "Chōnin"], "ru-098": ["Rashid"], "ru-100": ["Chōnin"],
   };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
-     languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet). */
+     languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet); in-101 to in-200 (2026-12-31, docs/full-audits/in-101-200.md: the monk Yijing → the I Ching,
+     the sage Nara → the Japanese city, the Manus of the Puranas → the hand). */
   const GLOSS_OFF_CARD_IN = {
     "in-004": ["Millet_(Ottoman_Empire)"], "in-012": ["Greek_altar"], "in-014": ["Greek_altar"], "in-024": ["Millet_(Ottoman_Empire)"],
     "in-026": ["Shu_(Egyptian_god)"], "in-027": ["Greek_altar"], "in-028": ["Princely_state", "Council"], "in-030": ["Millet_(Ottoman_Empire)"],
@@ -2811,6 +2812,17 @@
     "in-070": ["Council"], "in-073": ["Greek_altar"], "in-075": ["Taste"], "in-076": ["Taste"], "in-083": ["Princely_state"],
     "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda", "Council", "Wooden_wall_oracle"], "in-092": ["Oiran"],
     "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-096": ["Puranas"], "in-097": ["Symposium", "Jain_literature", "Historiē"], "in-098": ["Maya_civilisation"],
+    "in-101": ["Leaf"], "in-102": ["Historiē", "Yangban"], "in-103": ["Council", "Heart"], "in-105": ["Do_no_harm"], "in-106": ["Root"],
+    "in-107": ["Somatosensory_system"], "in-108": ["Root", "Ājīvika"], "in-109": ["Earth"], "in-111": ["Battle_of_the_Hydaspes"],
+    "in-113": ["Battle_of_the_Hydaspes"], "in-115": ["Heart"], "in-116": ["Wooden_wall_oracle"], "in-119": ["Somatosensory_system"],
+    "in-121": ["Leaf"], "in-122": ["Wooden_wall_oracle"], "in-124": ["Firm_(economics)"], "in-132": ["Thought"], "in-133": ["Thought"],
+    "in-138": ["Council"], "in-145": ["Thought"], "in-151": ["Beat_Generation"], "in-153": ["Maya_civilisation"], "in-154": ["Four_gateways"],
+    "in-155": ["Demetrius_I_Poliorcetes", "Thought"], "in-157": ["Love", "Thought"], "in-162": ["Thought", "Council", "God"],
+    "in-163": ["Council", "Parshvanatha"], "in-166": ["Leaf"], "in-168": ["Yajna"], "in-170": ["Firm_(economics)"], "in-171": ["Joint"],
+    "in-174": ["Eudoxus_of_Cnidus"], "in-175": ["Common_name", "Council", "Joint"], "in-177": ["Thought"], "in-181": ["Chōnin"],
+    "in-182": ["Council"], "in-184": ["Thought", "Chanakya"], "in-186": ["Nara_(city)"], "in-187": ["Cell_(biology)"], "in-189": ["Nymph"],
+    "in-192": ["Thought"], "in-193": ["I_Ching"], "in-194": ["Manus_(anatomy)"], "in-196": ["Mountain_fortress"], "in-197": ["Thought", "Leaf"],
+    "in-199": ["Leaf"],
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
