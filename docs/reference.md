@@ -5563,6 +5563,10 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `derivativeRows` gives each populated value a question, including continuation lines and details
   such as the place alongside a date. History and Science keep their original date IDs first.
   Flag cards use the design description and flag events only. Language decks have no derivatives.
+  Study loads the authored date clues and detail questions from `derivative-clues.js` on
+  demand. Keep the labels in `REVIEWED_DETAILS` aligned with the source rows and include the
+  affected cards in `hasDetailClues` for study and offline saves. Scheduling and progress
+  use the original rows in `app.js` and work before the text loads.
   After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
   Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
   profiles keep their defaults and the per-deck `dataQuestions` key. Run `test-world-dates.js` after
