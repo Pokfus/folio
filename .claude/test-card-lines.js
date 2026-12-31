@@ -144,6 +144,8 @@ function roundTripIsClean() {
     check("unknown field → 400", r400.status === 400 && /unknown field: tags/.test(r400.error));
     const rEmpty = await L.prepareSave(dt, ex, { id: A.id, fields: { answer: "<b></b>" }, base: cur });
     check("empty answer → 400", rEmpty.status === 400);
+    const rAge = await L.prepareSave(dt, ex, { id: A.id, fields: { abstract: "About 625 kya." }, base: cur });
+    check("direct saves refuse abbreviated ages and supply the full date", rAge.status === 400 && rAge.error.includes("625.000 years ago"));
     const rImg = await L.prepareSave(dt, ex, { id: A.id, fields: { image: { src: "https://x.org/a.jpg", title: "t" } }, base: cur });
     check("uncredited picture → 400", rImg.status === 400 && /uncredited/.test(rImg.error));
     const r404 = await L.prepareSave(dt, ex, { id: "zz-999", fields: {}, base: "" });

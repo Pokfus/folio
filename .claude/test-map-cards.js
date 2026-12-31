@@ -192,7 +192,7 @@ function staticChecks() {
   // a state card must NOT carry one: the shape is the whole question there, and a dot would answer it
   ok(maps.filter((c) => !c.map.dot).length > 0, "…and at least one card whose question is the shape alone");
   const withFacts = cards.filter((c) => c.facts && c.facts.length);
-  ok(withFacts.length > 0, "map cards carry a facts box", withFacts.length);
+  ok(withFacts.length > 0, "map cards carry facts for derivative questions", withFacts.length);
   withFacts.forEach((c) => {
     ok(c.facts.every((f) => Array.isArray(f) && f.length === 2 && typeof f[0] === "string" && typeof f[1] === "string"), c.id + ": facts are [label, value] string pairs");
     ok(c.facts.every((f) => !/[<>]/.test(f[0] + f[1])), c.id + ": facts are plain text");
@@ -476,8 +476,7 @@ async function browserChecks(page) {
   const back = await page.evaluate(() => ({
     answer: (document.querySelector(".answer .val") || {}).textContent,
     mapKept: !!document.querySelector(".map-card"),
-    facts: [...document.querySelectorAll(".cf-tile")].map((t) => t.querySelector(".cf-k").textContent),
-    factVals: [...document.querySelectorAll(".cf-tile")].map((t) => t.querySelector(".cf-v").textContent),
+    data: !!document.querySelector(".answer .dt, .card-facts"),
     sources: document.querySelectorAll(".src-item").length,
     markers: [...document.querySelectorAll("sup.fn")].map((s) => s.textContent),
     canvas: document.querySelector(".map-card canvas").toDataURL().length,
@@ -485,8 +484,7 @@ async function browserChecks(page) {
   ok(/Rhode Island/i.test(back.answer || ""), "the answer names the state", back.answer);
   ok(back.mapKept, "the map stays on the back of the card");
   ok(back.canvas !== before, "revealing repaints the map (it names what it was shading)");
-  ok(back.facts.length >= 3, "the facts box has tiles", back.facts.join(" / "));
-  ok(back.factVals.every((v) => v && v.trim()), "every fact tile has a value");
+  ok(!back.data, "the map answer has no data rows or figure tiles");
   ok(back.sources >= 5, "the card meets the five-source bar", back.sources);
   ok(back.markers.length >= 5, "the abstract carries footnote markers", back.markers.length);
   ok(back.markers.every((m) => /^\d+$/.test(m)), "every marker was numbered by wireFootnotes", back.markers.join(","));

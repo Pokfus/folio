@@ -358,10 +358,14 @@ Ten bullets, in the order they appeared in CLAUDE.md:
   `checkAchievements` and `markGamePlayed(won)` → win. Gated by **Settings → Audio → Sound effects**
   (`S.settings.sfx`, default ON); the shared `AudioContext` is lazily created + resumed inside the gesture (autoplay-safe).
   Volumes are deliberately tiny — keep them subtle.
-- **Read-aloud TTS — SET ASIDE (July 2026)**: the whole system is disabled site-wide — `ttsEnabled()` in app.js
-  returns `false` unconditionally, which hides every play control, the card mute button, the pronunciation button,
-  auto-read and the selection Read-aloud menu; the Settings "Audio" card was removed. The machinery below and the
-  baked `audio/` files stay dormant for a later revival — everything in this bullet describes that dormant system.
+- **Read cards automatically** in Settings → Audio is off by default. With `S.settings.ttsAutoRead` enabled,
+  Study and subject previews read the question when it appears. Revealing the answer interrupts the question
+  and reads the main term, then the Background prose and any quotation, even when collapsed. The table,
+  citations and alternate pronunciations stay silent. Restoring an already revealed card also stays silent.
+  The headphones can be hidden independently. Both modes use the same voice, speed and player.
+  Language and community decks keep their own speech controls. See `test-speak.js` §7.
+- **Legacy site-wide reader (July 2026)**. The following notes describe the dormant reader behind
+  `ttsEnabled()`. The current card player uses the device voice and leaves baked audio disabled.
   (Web Speech API, zero-dependency; the `/* text-to-speech */` block in app.js): a slow MALE English voice
   (`ttsVoiceEn`, rate 0.85) + a slow FEMALE Chinese voice (`ttsVoiceZh`, rate 0.7 — also used by the `.tr-play` pronunciation
   buttons via `speak()`). **Voice choice is quality-scored** (`ttsPickVoice`): neural/natural/enhanced/premium names +8, network
@@ -413,9 +417,8 @@ everything below; re-run it after touching `PAGES.settings`, `inlineModal` or th
   itself, not a summary of it; the button is tied to the sentence's last word (`.set-tail`) so it never
   wraps to a line of its own, and is named "More about <row>" for a screen reader. A row's status line
   (storage, last backup, the review order's note) is `sub`, always shown.
-- **The cards.** Appearance (theme, Match my device, Night mode) spans both columns. Left: Study, Data.
-  Right: Accessibility (Text size, High contrast, Animations, Describe geography maps — out of Appearance and
-  Study), Reading, Audio, Atlas. Then **Help and about** — the walkthrough, "How Folio studies you", the
+- **The cards.** Appearance (theme, Match my device, Night mode) spans both columns. Study, Data and Atlas
+  sit on the left. Accessibility, Reading and Audio sit on the right. Then **Help and about** — the walkthrough, "How Folio studies you", the
   keyboard sheet and Sources and credits as one strip of links (`.set-links`; the ids `#replayTour`,
   `#howLink`, `#creditsBtn` and `[data-keysheet]` are unchanged) — and the danger zone. The two columns are
   grouped to come out level; re-measure when a row is added.
@@ -428,8 +431,8 @@ everything below; re-run it after touching `PAGES.settings`, `inlineModal` or th
 - **Daily limits** opens `openGlobalLimits()`: the "All decks" half of the Daily limits dialog on its own.
   The figures themselves stay in that dialog, where they went in Aug 2026; an untouched Save writes nothing
   (it would set `limitsCustom` and take every kind of deck off its own default).
-- **Rows that belong to a switch are in the page only while it is on**: the read-aloud voice and speed
-  (`.tts-dep`, `ttsRowsOn()`), and the reminder's time (`#remindTimeRow`, `hidden`). "Play sample" stands
+- **Conditional settings**. The voice and speed rows (`.tts-dep`, `ttsRowsOn()`) appear when either
+  read-aloud switch is on. The reminder time (`#remindTimeRow`) appears with reminders enabled. "Play sample" stands
   beside the voice select. The reminder's platform note is behind "More", and is opened by the switch when
   the browser cannot fire one in the background.
 - **Back up and restore** are one row with both buttons under the prose.

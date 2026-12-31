@@ -3,7 +3,7 @@
 // sources identified only by dates in their title.
 const fs = require("fs"), path = require("path");
 const app = fs.readFileSync(path.join(__dirname, "../app.js"), "utf8");
-const start = app.indexOf("const DATE_CITE_STOP = "), stop = app.indexOf("// the date line as the card back prints it", start);
+const start = app.indexOf("const DATE_CITE_STOP = "), stop = app.indexOf("/* ---------- END DATE LINE CITATIONS ---------- */", start);
 if (start < 0 || stop < 0) throw Error("Missing date citation resolver");
 const resolve = new Function("cardSources", app.slice(start, stop) + "\nreturn dateLineRowCites;")(c => c.sources || []);
 

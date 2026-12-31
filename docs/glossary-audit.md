@@ -1,6 +1,14 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2450 · ongoing.** 18,805 terms, 461 complete, 590 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2459 · ongoing.** 18,884 terms, 461 complete, 590 in research, 194 blocked, 17,639 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Biology cards `bio-701`–`bio-800` each have one unambiguous glossary match. They add 79 terms to screening, revise 19 definitions and reuse *Hormone* and *Autonomic nervous system* unchanged. The phrase *resting membrane potential* now opens *Resting potential* on `bio-743`. *Muscle* and *Muscle tissue* distinguish the organ from the tissue and share a reference article.
+
+The heading for *Sliding filament theory* dates the two papers published on 22 May 1954. The other 99 subjects have no single defining date. All 400 data rows have explicit citations. Fourteen subjects lack a dedicated article link. A second reader checked 20 randomly selected cards and entries against their sources.
+
+Eighty-three cards share an illustration with the corresponding entry. Repeat searches and checks of open textbooks left 17 without a suitable image because of search limits, licensing, resolution or subject mismatches. The open numbers are 737–739, 745, 749, 751, 765, 770, 777–778, 780–782, 785–786 and 788–789.
+
+Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 

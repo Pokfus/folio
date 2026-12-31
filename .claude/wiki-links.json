@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T02:35Z",
+ "generated": "2026-12-31T02:43Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11853,
-  "redirect-broader": 1145,
-  "redirect-variant": 639,
-  "section-redirect": 311,
-  "none": 1762,
-  "disambig-resolved": 115,
+  "ok": 11920,
+  "redirect-broader": 1153,
+  "redirect-variant": 648,
+  "section-redirect": 316,
+  "none": 1771,
+  "disambig-resolved": 117,
   "disambiguation": 123,
   "list-page": 11,
   "undefined": 2,
@@ -126545,6 +126545,799 @@
     "Critical density (thermodynamics)",
     "Critical plasma density"
    ]
+  },
+  "bio-701": {
+   "answer": "electrocardiogram",
+   "title": "Electrocardiography",
+   "url": "https://en.wikipedia.org/wiki/Electrocardiography",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Electrocardiogram"
+  },
+  "bio-702": {
+   "answer": "blood vessel",
+   "title": "Blood vessel",
+   "url": "https://en.wikipedia.org/wiki/Blood_vessel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-703": {
+   "answer": "capillary exchange",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Capillary",
+    "Gas exchange",
+    "Pulmonary alveolus",
+    "Capillary bridge",
+    "Glomerulus (kidney)"
+   ]
+  },
+  "bio-704": {
+   "answer": "blood pressure",
+   "title": "Blood pressure",
+   "url": "https://en.wikipedia.org/wiki/Blood_pressure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-705": {
+   "answer": "blood",
+   "title": "Blood",
+   "url": "https://en.wikipedia.org/wiki/Blood",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-706": {
+   "answer": "red blood cell",
+   "title": "Red blood cell",
+   "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-707": {
+   "answer": "haemoglobin",
+   "title": "Hemoglobin",
+   "url": "https://en.wikipedia.org/wiki/Hemoglobin",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Haemoglobin"
+  },
+  "bio-708": {
+   "answer": "oxygen dissociation curve",
+   "title": "Oxygen–hemoglobin dissociation curve",
+   "url": "https://en.wikipedia.org/wiki/Oxygen%E2%80%93hemoglobin_dissociation_curve",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Oxygen dissociation curve"
+  },
+  "bio-709": {
+   "answer": "Bohr effect",
+   "title": "Bohr effect",
+   "url": "https://en.wikipedia.org/wiki/Bohr_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-710": {
+   "answer": "cardiovascular disease",
+   "title": "Cardiovascular disease",
+   "url": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-711": {
+   "answer": "excretion",
+   "title": "Excretion",
+   "url": "https://en.wikipedia.org/wiki/Excretion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-712": {
+   "answer": "nitrogenous waste",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Nitrogenous waste",
+   "target": "Metabolic waste#Nitrogen wastes"
+  },
+  "bio-713": {
+   "answer": "urea",
+   "title": "Urea",
+   "url": "https://en.wikipedia.org/wiki/Urea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-714": {
+   "answer": "kidney",
+   "title": "Kidney",
+   "url": "https://en.wikipedia.org/wiki/Kidney",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-715": {
+   "answer": "nephron",
+   "title": "Nephron",
+   "url": "https://en.wikipedia.org/wiki/Nephron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-716": {
+   "answer": "glomerular filtration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Glomerular filtration",
+   "target": "Glomerulus (kidney)#Filtration"
+  },
+  "bio-717": {
+   "answer": "selective reabsorption",
+   "title": "Selective reabsorption",
+   "url": "https://en.wikipedia.org/wiki/Selective_reabsorption",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-718": {
+   "answer": "loop of Henle",
+   "title": "Loop of Henle",
+   "url": "https://en.wikipedia.org/wiki/Loop_of_Henle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-719": {
+   "answer": "osmoregulation",
+   "title": "Osmoregulation",
+   "url": "https://en.wikipedia.org/wiki/Osmoregulation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-720": {
+   "answer": "antidiuretic hormone",
+   "title": "Vasopressin",
+   "url": "https://en.wikipedia.org/wiki/Vasopressin",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Antidiuretic hormone"
+  },
+  "bio-721": {
+   "answer": "dialysis",
+   "title": "Kidney dialysis",
+   "url": "https://en.wikipedia.org/wiki/Kidney_dialysis",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Dialysis"
+  },
+  "bio-722": {
+   "answer": "osmoregulation in fish",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Osmoregulation",
+    "Fish",
+    "Jellyfish",
+    "Juvenile fish",
+    "Fish gill"
+   ]
+  },
+  "bio-723": {
+   "answer": "hepatic detoxification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Liver",
+    "Hepatocyte",
+    "Liver regeneration",
+    "Copper in biology",
+    "Glutathione"
+   ]
+  },
+  "bio-724": {
+   "answer": "Malpighian tubule",
+   "title": "Malpighian tubule system",
+   "url": "https://en.wikipedia.org/wiki/Malpighian_tubule_system",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Malpighian tubule"
+  },
+  "bio-725": {
+   "answer": "kangaroo rat",
+   "title": "Kangaroo rat",
+   "url": "https://en.wikipedia.org/wiki/Kangaroo_rat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-726": {
+   "answer": "musculoskeletal system",
+   "title": "Human musculoskeletal system",
+   "url": "https://en.wikipedia.org/wiki/Human_musculoskeletal_system",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Musculoskeletal system"
+  },
+  "bio-727": {
+   "answer": "skeleton",
+   "title": "Skeleton",
+   "url": "https://en.wikipedia.org/wiki/Skeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-728": {
+   "answer": "hydrostatic skeleton",
+   "title": "Hydrostatic skeleton",
+   "url": "https://en.wikipedia.org/wiki/Hydrostatic_skeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-729": {
+   "answer": "exoskeleton",
+   "title": "Exoskeleton",
+   "url": "https://en.wikipedia.org/wiki/Exoskeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-730": {
+   "answer": "endoskeleton",
+   "title": "Endoskeleton",
+   "url": "https://en.wikipedia.org/wiki/Endoskeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-731": {
+   "answer": "bone",
+   "title": "Bone",
+   "url": "https://en.wikipedia.org/wiki/Bone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-732": {
+   "answer": "joint",
+   "title": "Joint",
+   "url": "https://en.wikipedia.org/wiki/Joint",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-733": {
+   "answer": "muscle",
+   "title": "Muscle",
+   "url": "https://en.wikipedia.org/wiki/Muscle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-734": {
+   "answer": "skeletal muscle",
+   "title": "Skeletal muscle",
+   "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-735": {
+   "answer": "sarcomere",
+   "title": "Sarcomere",
+   "url": "https://en.wikipedia.org/wiki/Sarcomere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-736": {
+   "answer": "sliding filament theory",
+   "title": "Sliding filament theory",
+   "url": "https://en.wikipedia.org/wiki/Sliding_filament_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-737": {
+   "answer": "cross-bridge cycle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cross-bridge cycle",
+   "target": "Muscle contraction#Cross-bridge cycle"
+  },
+  "bio-738": {
+   "answer": "muscle fibre types",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Muscle cell",
+    "Muscle",
+    "Skeletal muscle",
+    "Tissue (biology)",
+    "Striated muscle tissue"
+   ]
+  },
+  "bio-739": {
+   "answer": "antagonistic muscles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Antagonistic muscle",
+   "target": "Anatomical terms of muscle#Agonist"
+  },
+  "bio-740": {
+   "answer": "locomotion",
+   "title": "Animal locomotion",
+   "url": "https://en.wikipedia.org/wiki/Animal_locomotion",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Locomotion"
+  },
+  "bio-741": {
+   "answer": "nervous system",
+   "title": "Nervous system",
+   "url": "https://en.wikipedia.org/wiki/Nervous_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-742": {
+   "answer": "neuron",
+   "title": "Neuron",
+   "url": "https://en.wikipedia.org/wiki/Neuron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-743": {
+   "answer": "resting potential",
+   "title": "Resting potential",
+   "url": "https://en.wikipedia.org/wiki/Resting_potential",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-744": {
+   "answer": "action potential",
+   "title": "Action potential",
+   "url": "https://en.wikipedia.org/wiki/Action_potential",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-745": {
+   "answer": "saltatory conduction",
+   "title": "Saltatory conduction",
+   "url": "https://en.wikipedia.org/wiki/Saltatory_conduction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-746": {
+   "answer": "synapse",
+   "title": "Synapse",
+   "url": "https://en.wikipedia.org/wiki/Synapse",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-747": {
+   "answer": "neurotransmitter",
+   "title": "Neurotransmitter",
+   "url": "https://en.wikipedia.org/wiki/Neurotransmitter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-748": {
+   "answer": "reflex arc",
+   "title": "Reflex arc",
+   "url": "https://en.wikipedia.org/wiki/Reflex_arc",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-749": {
+   "answer": "central nervous system",
+   "title": "Central nervous system",
+   "url": "https://en.wikipedia.org/wiki/Central_nervous_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-750": {
+   "answer": "autonomic nervous system",
+   "title": "Autonomic nervous system",
+   "url": "https://en.wikipedia.org/wiki/Autonomic_nervous_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-751": {
+   "answer": "brain",
+   "title": "Brain",
+   "url": "https://en.wikipedia.org/wiki/Brain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-752": {
+   "answer": "sense organs",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sense organs",
+   "target": "Sense#Sensory organs"
+  },
+  "bio-753": {
+   "answer": "eye",
+   "title": "Human eye",
+   "url": "https://en.wikipedia.org/wiki/Human_eye",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-754": {
+   "answer": "retina",
+   "title": "Retina",
+   "url": "https://en.wikipedia.org/wiki/Retina",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-755": {
+   "answer": "ear",
+   "title": "Ear",
+   "url": "https://en.wikipedia.org/wiki/Ear",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-756": {
+   "answer": "vestibular system",
+   "title": "Vestibular system",
+   "url": "https://en.wikipedia.org/wiki/Vestibular_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-757": {
+   "answer": "chemoreception",
+   "title": "Chemoreceptor",
+   "url": "https://en.wikipedia.org/wiki/Chemoreceptor",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Chemoreception"
+  },
+  "bio-758": {
+   "answer": "mechanoreception",
+   "title": "Mechanoreceptor",
+   "url": "https://en.wikipedia.org/wiki/Mechanoreceptor",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mechanoreception"
+  },
+  "bio-759": {
+   "answer": "endocrine system",
+   "title": "Endocrine system",
+   "url": "https://en.wikipedia.org/wiki/Endocrine_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-760": {
+   "answer": "hormone",
+   "title": "Hormone",
+   "url": "https://en.wikipedia.org/wiki/Hormone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-761": {
+   "answer": "pituitary gland",
+   "title": "Pituitary gland",
+   "url": "https://en.wikipedia.org/wiki/Pituitary_gland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-762": {
+   "answer": "adrenal glands",
+   "title": "Adrenal gland",
+   "url": "https://en.wikipedia.org/wiki/Adrenal_gland",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Adrenal glands"
+  },
+  "bio-763": {
+   "answer": "thyroid gland",
+   "title": "Thyroid",
+   "url": "https://en.wikipedia.org/wiki/Thyroid",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Thyroid gland"
+  },
+  "bio-764": {
+   "answer": "neuroendocrine control",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Neuroendocrine tumor",
+    "Homeostasis",
+    "Neuroendocrinology",
+    "Senescence",
+    "Hypothalamic–pituitary–adrenal axis"
+   ]
+  },
+  "bio-765": {
+   "answer": "pheromones",
+   "title": "Pheromone",
+   "url": "https://en.wikipedia.org/wiki/Pheromone",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Pheromones"
+  },
+  "bio-766": {
+   "answer": "disease",
+   "title": "Disease",
+   "url": "https://en.wikipedia.org/wiki/Disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-767": {
+   "answer": "pathogen",
+   "title": "Pathogen",
+   "url": "https://en.wikipedia.org/wiki/Pathogen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-768": {
+   "answer": "disease transmission",
+   "title": "Pathogen transmission",
+   "url": "https://en.wikipedia.org/wiki/Pathogen_transmission",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Disease transmission"
+  },
+  "bio-769": {
+   "answer": "immune system",
+   "title": "Immune system",
+   "url": "https://en.wikipedia.org/wiki/Immune_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-770": {
+   "answer": "barrier defences",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Coral reef",
+    "Synthetic biology",
+    "Innate immune system",
+    "Placenta",
+    "Skin"
+   ]
+  },
+  "bio-771": {
+   "answer": "phagocytes",
+   "title": "Phagocyte",
+   "url": "https://en.wikipedia.org/wiki/Phagocyte",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Phagocytes"
+  },
+  "bio-772": {
+   "answer": "inflammation",
+   "title": "Inflammation",
+   "url": "https://en.wikipedia.org/wiki/Inflammation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-773": {
+   "answer": "lymphocytes",
+   "title": "Lymphocyte",
+   "url": "https://en.wikipedia.org/wiki/Lymphocyte",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Lymphocytes"
+  },
+  "bio-774": {
+   "answer": "B cells",
+   "title": "B cell",
+   "url": "https://en.wikipedia.org/wiki/B_cell",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "B cells"
+  },
+  "bio-775": {
+   "answer": "antibody",
+   "title": "Antibody",
+   "url": "https://en.wikipedia.org/wiki/Antibody",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-776": {
+   "answer": "T cell",
+   "title": "T cell",
+   "url": "https://en.wikipedia.org/wiki/T_cell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-777": {
+   "answer": "primary and secondary immune responses",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Immune response",
+    "Lymphatic system",
+    "Immunity (medicine)",
+    "Immunopathology",
+    "Immunodeficiency"
+   ]
+  },
+  "bio-778": {
+   "answer": "immunological memory",
+   "title": "Immunological memory",
+   "url": "https://en.wikipedia.org/wiki/Immunological_memory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-779": {
+   "answer": "vaccination",
+   "title": "Vaccination",
+   "url": "https://en.wikipedia.org/wiki/Vaccination",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-780": {
+   "answer": "herd immunity",
+   "title": "Herd immunity",
+   "url": "https://en.wikipedia.org/wiki/Herd_immunity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-781": {
+   "answer": "active and passive immunity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Immunity (medicine)",
+    "Adaptive immune system",
+    "Milk immunity",
+    "Immune system",
+    "Innate immune system"
+   ]
+  },
+  "bio-782": {
+   "answer": "monoclonal antibody",
+   "title": "Monoclonal antibody",
+   "url": "https://en.wikipedia.org/wiki/Monoclonal_antibody",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-783": {
+   "answer": "autoimmune disease",
+   "title": "Autoimmune disease",
+   "url": "https://en.wikipedia.org/wiki/Autoimmune_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-784": {
+   "answer": "allergy",
+   "title": "Allergy",
+   "url": "https://en.wikipedia.org/wiki/Allergy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-785": {
+   "answer": "immunodeficiency",
+   "title": "Immunodeficiency",
+   "url": "https://en.wikipedia.org/wiki/Immunodeficiency",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-786": {
+   "answer": "reproduction",
+   "title": "Reproduction",
+   "url": "https://en.wikipedia.org/wiki/Reproduction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-787": {
+   "answer": "asexual reproduction in animals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Asexual reproduction",
+    "Reproduction",
+    "Sexual reproduction",
+    "Asexual reproduction in starfish",
+    "Echinoderm"
+   ]
+  },
+  "bio-788": {
+   "answer": "sexual reproduction",
+   "title": "Sexual reproduction",
+   "url": "https://en.wikipedia.org/wiki/Sexual_reproduction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-789": {
+   "answer": "male reproductive system",
+   "title": "Male reproductive system",
+   "url": "https://en.wikipedia.org/wiki/Male_reproductive_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-790": {
+   "answer": "female reproductive system",
+   "title": "Female reproductive system",
+   "url": "https://en.wikipedia.org/wiki/Female_reproductive_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-791": {
+   "answer": "spermatogenesis",
+   "title": "Spermatogenesis",
+   "url": "https://en.wikipedia.org/wiki/Spermatogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-792": {
+   "answer": "oogenesis",
+   "title": "Oogenesis",
+   "url": "https://en.wikipedia.org/wiki/Oogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-793": {
+   "answer": "menstrual cycle",
+   "title": "Menstrual cycle",
+   "url": "https://en.wikipedia.org/wiki/Menstrual_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-794": {
+   "answer": "hypothalamic–pituitary–gonadal axis",
+   "title": "Hypothalamic–pituitary–gonadal axis",
+   "url": "https://en.wikipedia.org/wiki/Hypothalamic%E2%80%93pituitary%E2%80%93gonadal_axis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-795": {
+   "answer": "fertilisation",
+   "title": "Fertilisation",
+   "url": "https://en.wikipedia.org/wiki/Fertilisation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-796": {
+   "answer": "contraception",
+   "title": "Birth control",
+   "url": "https://en.wikipedia.org/wiki/Birth_control",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Contraception"
+  },
+  "bio-797": {
+   "answer": "assisted reproductive technology",
+   "title": "Assisted reproductive technology",
+   "url": "https://en.wikipedia.org/wiki/Assisted_reproductive_technology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-798": {
+   "answer": "placenta",
+   "title": "Placenta",
+   "url": "https://en.wikipedia.org/wiki/Placenta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-799": {
+   "answer": "oxytocin",
+   "title": "Oxytocin",
+   "url": "https://en.wikipedia.org/wiki/Oxytocin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-800": {
+   "answer": "embryonic development",
+   "title": "Animal embryonic development",
+   "url": "https://en.wikipedia.org/wiki/Animal_embryonic_development",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Embryonic development"
   },
   "hs-105": {
    "answer": "Seleucid Empire",
