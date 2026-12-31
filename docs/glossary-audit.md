@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2450 · ongoing.** 18,805 terms, 461 complete, 590 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2453 · ongoing.** 18,878 terms, 461 complete, 590 in research, 194 blocked, 17,633 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
+
+Nine cards share an illustration with the glossary. After Commons search limits and a second check of selected subjects, the remaining cards still need a verified image. The illustrated cards are `me-003`, `me-005`, `me-035`, `me-044`, `me-046`, `me-055` and `me-091`–`me-093`.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 

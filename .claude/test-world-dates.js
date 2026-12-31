@@ -195,6 +195,12 @@ const probe = `
     console.log("Verified complete answer row removal for", audit.count, "data questions.");
     const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
       .map(([, q]) => q.replace(/<[^>]+>/g, ""));
+    for (let i = 1; i <= 100; i++) {
+      const id = "me-" + String(i).padStart(3, "0");
+      assert.equal(questionsFor(id).length, 1, id);
+    }
+    assert.match(questionsFor("me-001")[0], /^By _____, Uruk in southern Mesopotamia/);
+    assert.match(questionsFor("me-100")[0], /published on _____ combined an archaeological survey/);
     const sparta = questionsFor("gr-231");
     assert.match(sparta[0], /^Sparta, settled in _____, held two-fifths of the Peloponnese/);
     assert.match(sparta[1], /empire during the years _____/);
