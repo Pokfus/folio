@@ -217,6 +217,10 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
+### Russia 201–300 · 1.2475
+
+The combined audit of `ru-201`–`ru-300` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. Fifteen slugs are new, 14 of them for cards whose answer changed; the entries of the old answers stay. The register was regenerated after its list of changes had been inspected: entries paired with these cards, those of India 201–300, whose card digests had moved on `main`, and a few whose alias or card had changed. *Shōsōin medicines*, retired on `main`, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-201-300.md`.
+
 ### Japan 101–200 · 1.2474
 
 The combined audit of `jp-101`–`jp-200` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. *Engishiki* and *Ennin* are new slugs, and none is retired. Eleven headings stay blank, for the reasons given in the report. The register was regenerated after its list of changes had been inspected: only entries paired with these cards, and five whose card or alias had moved. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/jp-101-200.md`.
