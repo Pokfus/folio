@@ -27447,7 +27447,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Skyphos": "Corinthian examples, 7th–6th centuries BCE",
 "4_Vesta": "Discovered 29 March 1807",
 "Aes_grave": "First cast c. 280–264 BCE",
-"Allahabad_Pillar": "Earliest inscriptions 3rd century BCE",
+"Allahabad_Pillar": "3rd century BCE; Gupta text 4th or early 5th century CE",
 "Altar_of_Victory": "Removed 357 CE, 382 CE",
 "Hazael": "King of Damascus, 9th century BCE",
 "Muawiya_I": "Caliph 661–680 CE",
