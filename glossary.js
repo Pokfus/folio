@@ -27816,7 +27816,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pope_Leo_III": "Elected 26 December 795 CE, died 12 June 816 CE",
 "Louis_the_Pious": "16 April 778 – 20 June 840 CE",
 "Aachen": "Charlemagne’s main residence from the 790s CE",
-"Merkhet": "Examples from the 14th century BCE to c. 600 BCE"
+"Merkhet": "Examples from the 14th century BCE to c. 600 BCE",
+"Mohur": "In use by the 16th century",
+"Mokkan": "Examples from the 7th and 8th centuries CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

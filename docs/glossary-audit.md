@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2496 · ongoing.** 18,805 terms, 639 complete, 412 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2497 · ongoing.** 18,805 terms, 642 complete, 409 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Mitochondrion, Mohur and Mokkan. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Monument of Aemilius Paullus, Moons of Mars and Mummy board. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1454,3 +1454,9 @@ Of 18,805 entries, 634 are complete, 417 in research, 194 blocked and 17,560 scr
 Five definitions cite 19 open references. Verified the four paired cards, all eight data rows by both citation routes and the readers on desktop and phone. Inferred gaps fell to 2,376 and reader gaps to 1,869. The full layout run on the #1314 integration timed out at desktop Undo. The same Undo section passed 9/9 on both unchanged 9315da7f9 and the #1313 integration.
 
 Of 18,805 entries, 639 are complete, 412 in research, 194 blocked and 17,560 screened only. Objects have 522 complete, 296 in research and 208 screened only. Restored 359 approvals with 538 reassessments left, including 126 blocked. Next in object-011 (32 complete, 7 in research and 1 screened only) are Mitochondrion, Mohur and Mokkan.
+
+**31 December 2026 · 1.2497 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Mitochondria, gold and wooden records.** Verified the direction of ion flow, fusion and bacterial ancestry on bio-122. The human mitochondrial genome has 37 genes. The Indian mohur was comparable in weight to a silver rupee, with a much higher value. The zodiacal silver Gemini coin of 1618 differs from the gold ram of 1619. Company issues predate the 1835 standard and the pictured coin bears 1862. For Mokkan, distinguished the 7th and 8th-century examples, including a Wakasa label from 687, from their modern replicas. Saidaiji label b gives the 11th day of the 12th lunar month of 792. Dates on the label, in the legislative chronology and in the excavation report now have separate rows.
+
+Three definitions cite 15 open references. Verified the two added heading dates, both widths and themes, all three cards and all eight data rows by both citation routes. Inferred gaps fell to 2,375 and reader gaps to 1,868.
+
+Of 18,805 entries, 642 are complete, 409 in research, 194 blocked and 17,560 screened only. Objects have 525 complete, 293 in research and 208 screened only. Restored 362 approvals with 535 reassessments left, including 126 blocked. Next in object-011 (35 complete, 4 in research and 1 screened only) are Monument of Aemilius Paullus, Moons of Mars and Mummy board.
