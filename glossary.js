@@ -37782,7 +37782,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "First_Battle_of_Panipat": ["Battle of Panipat (1526)","first battle of Panipat"],
 "Grand_Trunk_Road": ["GT Road","Grand Trunk road","Sarak-i Azam","Sadak-e-Azam"],
 "Humayun's_Tomb": ["Humayun's tomb","Humayun’s Tomb","Maqbara-e-Humayun","tomb of Humayun"],
-"Humayun": ["Humāyūn","Nasir-ud-din Humayun","Humayun's exile","Humayun's exile and return"],
+"Humayun": ["Humāyūn","Nasir-ud-din Humayun"],
 "Rupee": ["rupee","rupiya","rupees"],
 "Second_Battle_of_Panipat": ["Battle of Panipat (1556)","second battle of Panipat"],
 "Sher_Shah_Suri": ["Sher Shah","Sher Khan","Farid Khan","Sher Shah Suri's administration","Sher Shah's administration"],
