@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-31",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -98342,6 +98342,17 @@
    ],
    "label": "Zhoukoudian Peking Man Site",
    "title": "Zhoukoudian Peking Man Site"
+  },
+  "Q6259": {
+   "coord": [
+    9.155,
+    45.1853
+   ],
+   "classes": [
+    "Q747074"
+   ],
+   "label": "Pavia",
+   "title": "Pavia"
   }
  },
  "links": {
