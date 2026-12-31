@@ -28249,7 +28249,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Excavations_at_Nimrud": "Layard began 1845",
 "German_excavations_at_Babylon": "Began 26 March 1899",
 "Excavations_at_Ur": "Joint expedition 1922 – 1934",
-"Pilum": "Examples from c. 225–200 BCE"
+"Pilum": "Examples from c. 225–200 BCE",
+"Plastered_human_skulls": "Levantine examples, Pre-Pottery Neolithic B"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
