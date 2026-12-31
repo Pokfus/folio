@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2453", released: "2026-12-31T00:35Z" };
+window.FOLIO_VERSION = { v: "1.2454", released: "2026-12-31T01:05Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-31",
     t: "Derivative questions, daily progress, Undo and World History updates",
     items: [
+      "History questions now name the German Workers’ Party when asking about its founding and later name change.",
       "You can now practise the facts that used to appear in the data section as <b>Derivative questions</b> after three days of correct recall.",
       "New readers start in <b>Write</b> mode with derivative questions on in every subject except languages.",
       "One <b>World History</b> card now links to 12 new glossary entries and shows the empire at its greatest extent.",

@@ -324,6 +324,13 @@ const probe = `
     assert.match(questionsFor("us-638")[2], /(?:aid|school work) ended/i);
     assert.match(questionsFor("us-921")[1], /senators voted 71 to 29 on _____ to end the debate/);
     assert.doesNotMatch(questionsFor("ww2-363")[0], /20 July/);
+    const nazism = questionsFor("ww2-043");
+    assert.match(nazism[0], /^The German Workers’ Party, from which Nazism grew, was founded in Munich on _____,/);
+    assert.match(nazism[1], /Adolf Hitler joined the German Workers’ Party/);
+    assert.match(nazism[2], /German Workers’ Party.*adopted the name National Socialist German Workers’ Party/);
+    assert.match(nazism[3], /Nazi Party’s 25-point programme, published in _____/);
+    assert.match(questionsFor("ww2-046")[2], /ban on the Nazi Party.*Beer Hall Putsch/);
+    assert.match(questionsFor("us-375")[1], /formed the Anti-Masonic Party in _____/);
     assert.match(questionsFor("rm-091")[0], /Roman Republic began in _____.*two consuls/);
     assert.match(questionsFor("wh-499")[2], /monks.*left the island.*_____.*Cuthbert/);
     assert.match(questionsFor("gr-484")[0], /sigma.*Coinage Decree.*_____/);
@@ -564,6 +571,7 @@ const probe = `
     for (const [id, mode, expected] of [
       ["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"],
       ["rm-091", "write", "509 BCE"], ["wh-147", "write", "c. 5000 – 3000 BCE"],
+      ["ww2-043", "write", "5 January 1919"],
       ...(historyOnly ? [] : [["ps-001", "write", "late 1800s"]])
     ]) {
       await page.evaluate(({ id, mode }) => {
@@ -580,6 +588,11 @@ const probe = `
         route("study", { scope: { type: "deck", id: leaf } });
       }, { id, mode });
       await question.locator(".date-term").waitFor();
+      if (id === "ww2-043") {
+        assert.equal(await question.locator(".date-term").textContent(), "Nazism");
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+        if (process.env.DATE_PARTY) await page.screenshot({ path: process.env.DATE_PARTY });
+      }
       if (id === "wh-147") {
         assert.match(await question.textContent(), /Yangshao culture flourished during .*along the middle Yellow River.*Henan/);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);

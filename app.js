@@ -356,7 +356,7 @@
     "construction convention copy council coup court crisis death debate declaration decree defeat defence " +
     "discovery dynasty edict election embassy empire example expedition fall famine find fire fleet founding " +
     "government group independence invasion journey king law league line loss march massacre meeting ministry " +
-    "mission monument mosque movement museum occupation opening order pact palace palaces peak pilgrimage plan " +
+    "mission monument mosque movement museum occupation opening order pact palace palaces party peak pilgrimage plan " +
     "poem prize publication raid rebellion record referendum reform reign release report restoration return " +
     "revolt revolution rising road ruling school settlement siege speech state statue strike summit surrender " +
     "survey system temple text tomb town treaty trial university uprising victory vote voyage wall war win " +
@@ -569,6 +569,15 @@
       if (label === "Valkyrie issued") return "At about four in the afternoon on " + blank + ", the officers behind the " + term + " issued orders under Operation Valkyrie to seize the military districts.";
       if (label === "Leaders shot") return "On the night of " + blank + ", several leaders of the " + term + " were shot after their attempt to seize power in Berlin failed.";
     }
+    // The party was founded and renamed. The card's term is the ideology.
+    if (id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in Munich on " + blank + ", several months before Adolf Hitler joined it.";
+      if (label === "Hitler joins") return "In " + blank + ", Adolf Hitler joined the German Workers’ Party, a small antisemitic group in Munich that gave rise to " + term + ".";
+      if (label === "Renamed") return "At a meeting of 2,000 people on " + blank + ", the German Workers’ Party, from which " + term + " grew, adopted the name National Socialist German Workers’ Party.";
+      if (label === "Programme") return "The Nazi Party’s 25-point programme, published in " + blank + ", reflected the antisemitism of " + term + " in its demand that Jews be denied German citizenship.";
+    }
+    if (id === "ww2-046" && label === "Party banned") return "The ban on the Nazi Party during the years " + blank + " followed the failure of the " + term + ", Hitler’s attempt to seize power in Bavaria.";
+    if (id === "us-375" && label === "Party formed") return "Opponents of the Freemasons formed the " + term + " in " + blank + " after a convention in the town of LeRoy in New York State.";
     if (id === "ww2-028") {
       if (label === "Land occupied") return "In the second half of " + blank + " the " + term + " spread to the Italian countryside in an unprecedented wave of rural strikes and land occupations.";
       if (label === "Factories held") return "Steelworkers occupied factories in " + blank + " during the " + term + ", and Giovanni Giolitti refused to use force to restore the owners’ property.";
@@ -1710,6 +1719,10 @@
     // contains its location. Use the original map or clues in those cases.
     let term = marked(subject);
     const answer = factText(row.answer);
+    if (source.id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
+      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+    }
     if (subject.toLowerCase().includes(answer.toLowerCase())) {
       const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
       if (subject.search(hidden) >= 0) {
