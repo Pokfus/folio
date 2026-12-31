@@ -19256,7 +19256,10 @@ window.GLOSSARY = {
 "Nayankara_system": "",
 "Amaranayaka": "",
 "Vijayanagara_horse_trade": "",
-"Sack_of_Vijayanagara": ""
+"Sack_of_Vijayanagara": "",
+"Humayun's_exile_and_return": "",
+"Akbar's_conquests": "",
+"Akbar's_Rajput_policy": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21345,7 +21348,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Abbas_the_Great": "1571 – 1629",
 "Mughal_Empire": "1526–1858",
 "Babur": "1483–1530",
-"Akbar": "1542 – 1605 CE",
+"Akbar": "1542–1605",
 "Shah_Jahan": "1592 – 1666 CE",
 "Taj_Mahal": "Built 1632 – 1653",
 "Aurangzeb": "Reigned 1658 – 1707",
@@ -25933,10 +25936,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Khanwa": "1527",
 "First_Battle_of_Panipat": "1526",
 "Grand_Trunk_Road": "1540s",
-"Humayun's_Tomb": "c. 1562–1570",
+"Humayun's_Tomb": "c. 1562–1571",
 "Humayun": "1508–1556",
-"Rupee": "1540s",
-"Second_Battle_of_Panipat": "1556",
+"Rupee": "from 1540–1545",
+"Second_Battle_of_Panipat": "5 November 1556",
 "Sher_Shah_Suri": "died 1545",
 "Siege_of_Chittorgarh_(1567–1568)": "1567–1568",
 "Sur_Empire": "1540–1556",
@@ -28587,7 +28590,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Deccan_painting": "c. 1565 – 18th century",
 "Cartaz": "from 1502",
 "Portuguese_India": "1505 – 1961",
-"Sack_of_Vijayanagara": "1565"
+"Sack_of_Vijayanagara": "1565",
+"Humayun's_exile_and_return": "1540–1555",
+"Akbar's_conquests": "1561–1601",
+"Akbar's_Rajput_policy": "from 1562"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37762,12 +37768,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Khanwa": ["Battle of Khanua","Khanua"],
 "First_Battle_of_Panipat": ["Battle of Panipat (1526)","first battle of Panipat"],
 "Grand_Trunk_Road": ["GT Road","Grand Trunk road","Sarak-i Azam","Sadak-e-Azam"],
-"Humayun's_Tomb": ["Humayun's tomb","Maqbara-e-Humayun","tomb of Humayun"],
+"Humayun's_Tomb": ["Humayun's tomb","Humayun’s Tomb","Maqbara-e-Humayun","tomb of Humayun"],
 "Humayun": ["Humāyūn","Nasir-ud-din Humayun","Humayun's exile","Humayun's exile and return"],
 "Rupee": ["rupee","rupiya","rupees"],
 "Second_Battle_of_Panipat": ["Battle of Panipat (1556)","second battle of Panipat"],
 "Sher_Shah_Suri": ["Sher Shah","Sher Khan","Farid Khan","Sher Shah Suri's administration","Sher Shah's administration"],
-"Siege_of_Chittorgarh_(1567–1568)": ["Akbar's siege of Chittorgarh","Siege of Chittor (1568)","siege of Chitor (1567–1568)"],
+"Siege_of_Chittorgarh_(1567–1568)": ["Akbar’s siege of Chittorgarh","Akbar's siege of Chittorgarh","Siege of Chittor (1568)","siege of Chitor (1567–1568)"],
 "Sur_Empire": ["Sur dynasty","Suri dynasty","Sur Empire"],
 "Maharana_Pratap": ["Pratap Singh","Rana Pratap","Rana Kika","Partap Singh"],
 "Jizya": ["Jiziya","Jizyah","Jezia","Abolition of the jizya"],
@@ -42111,7 +42117,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vitthala_Temple,_Hampi": ["Vittala Temple","Vitthala Temple"],
 "Nayankara_system": ["nayankara","nayamkara"],
 "Amaranayaka": ["amara-nayaka"],
-"Sack_of_Vijayanagara": ["Fall of Vijayanagara"]
+"Sack_of_Vijayanagara": ["Fall of Vijayanagara"],
+"Humayun's_exile_and_return": ["Humayun’s exile and return","Humayun's exile and return","Humayun's exile","exile of Humayun"],
+"Akbar's_conquests": ["Akbar’s conquests","Akbar's conquests","conquests of Akbar"],
+"Akbar's_Rajput_policy": ["Akbar’s Rajput policy","Akbar's Rajput policy","Rajput policy of Akbar"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -56243,8 +56252,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Zheng_Xuan": ["person","literature","philosophy","china","han dynasty"],
 "Zhu_Jun": ["person","history","warfare","china","han dynasty"],
 "Baburnama": ["text","history","literature","mughal empire","india"],
-"Bairam_Khan": ["person","general","history","mughal empire","india"],
-"Battle_of_Haldighati": ["battle","history","warfare","mughal empire","rajasthan","india"],
+"Bairam_Khan": ["history","person","india","mughal empire"],
+"Battle_of_Haldighati": ["history","battle","india","mughal empire"],
 "Battle_of_Khanwa": ["battle","history","warfare","mughal empire","rajasthan","india"],
 "First_Battle_of_Panipat": ["battle","history","warfare","mughal empire","india"],
 "Grand_Trunk_Road": ["infrastructure","road","history","sur empire","india"],
@@ -56253,7 +56262,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Rupee": ["currency","object","history","economics","india"],
 "Second_Battle_of_Panipat": ["battle","history","warfare","mughal empire","haryana","india"],
 "Sher_Shah_Suri": ["ruler","person","history","sur empire","india"],
-"Siege_of_Chittorgarh_(1567–1568)": ["battle","history","warfare","mughal empire","rajasthan","india"],
+"Siege_of_Chittorgarh_(1567–1568)": ["history","battle","india","mughal empire"],
 "Sur_Empire": ["empire","state","history","sur empire","india"],
 "Maharana_Pratap": ["ruler","politics","warfare","rajputs","india"],
 "Jizya": ["concept","religion","politics","law","india"],
@@ -61745,7 +61754,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Nayankara_system": ["institution","politics","land tenure","south india","india"],
 "Amaranayaka": ["title","politics","military","south india","india"],
 "Vijayanagara_horse_trade": ["trade","economy","warfare","vijayanagara","india"],
-"Sack_of_Vijayanagara": ["event","warfare","history","india"]
+"Sack_of_Vijayanagara": ["event","warfare","history","india"],
+"Humayun's_exile_and_return": ["event","history","mughal empire","politics","india"],
+"Akbar's_conquests": ["history","war","india","mughal empire"],
+"Akbar's_Rajput_policy": ["history","concept","india","mughal empire"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
