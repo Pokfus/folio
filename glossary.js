@@ -19187,7 +19187,11 @@ window.GLOSSARY = {
 "Tepe_Gawra": "",
 "Ubaid_expansion": "",
 "Eridu_cemetery": "",
-"Artificial_cranial_deformation": ""
+"Artificial_cranial_deformation": "",
+"Uruk_period": "",
+"Primate_city": "",
+"Eanna": "",
+"Monumental_architecture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28417,7 +28421,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Halaf_pottery": "c. 6000 – 5300 BCE",
 "Tell_Arpachiyah": "c. 6000 – 5000 BCE",
 "Late_Chalcolithic": "c. 4500 – 3100 BCE",
-"Ubaid_expansion": "c. 5300 – 4300 BCE"
+"Ubaid_expansion": "c. 5300 – 4300 BCE",
+"Uruk_period": "c. 4000 – 3100 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41868,7 +41873,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tepe_Gawra": ["Tepe Gawra","Gawra"],
 "Ubaid_expansion": ["Ubaid expansion","Ubaid horizon"],
 "Eridu_cemetery": ["Eridu cemetery","cemetery of Eridu","cemetery at Eridu"],
-"Artificial_cranial_deformation": ["artificial cranial deformation","cranial deformation","cranial modification","head shaping","headshaping","head binding"]
+"Artificial_cranial_deformation": ["artificial cranial deformation","cranial deformation","cranial modification","head shaping","headshaping","head binding"],
+"Uruk_period": ["Uruk Period","Uruk culture"],
+"Primate_city": ["primate cities","urban primacy"],
+"Eanna": ["Eana","E-anna","Eanna precinct"],
+"Monumental_architecture": ["monumental building","monumentality"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61433,7 +61442,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tepe_Gawra": ["archaeological site","mesopotamia","iraq","ubaid"],
 "Ubaid_expansion": ["concept","mesopotamia","ubaid","archaeology"],
 "Eridu_cemetery": ["archaeological site","burial","mesopotamia","ubaid"],
-"Artificial_cranial_deformation": ["practice","anthropology","body modification","prehistory"]
+"Artificial_cranial_deformation": ["practice","anthropology","body modification","prehistory"],
+"Uruk_period": ["era","mesopotamia","prehistory","uruk"],
+"Primate_city": ["concept","geography","cities","urbanism"],
+"Eanna": ["building","mesopotamia","religion","uruk"],
+"Monumental_architecture": ["concept","architecture","building","archaeology"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -929,6 +929,11 @@
     "me-148": ["Tar that once sealed a @ was left behind in {Kuwait remains} at a settlement on the coast of Kuwait, where the pieces still show the print of the hull."],
     "me-149": ["Mourners had filled much of the @ {Mostly dug}, laying most of their dead in boxes of mud brick with a few pots at the head or the feet."],
     "me-150": ["Graves from Mesopotamia, Iran and eastern Turkey show that @ was at its most common in the Near East during {Most widespread}, when infants in many communities had their heads bound."],
+    "me-156": ["During {Span}, the @ brought the first cities, crude bevelled-rim bowls and the earliest written records to the plains of southern Iraq, where Ubaid villages had stood before."],
+    "me-157": ["@ grew during {Grew into a city} from one settlement among many into the largest place on the southern plain, with crowded precincts for the goddess Inanna and the sky god."],
+    "me-158": ["During {Uruk's lead}, Uruk counted as a @, because it far outgrew every other settlement on the southern Mesopotamian plain and drew people and power towards itself.","The idea of the @ was put forward in {Term coined} by a geographer who noticed that a country's leading place is often out of all proportion to the rest."],
+    "me-159": ["Builders at Uruk filled the @ with enormous halls and courts during {Main early halls}, sweeping away older structures to make room for each new design."],
+    "me-160": ["The @ put up at Uruk during {At Uruk} enlarged the plan of an ordinary house into huge mud-brick halls, a task for skilled builders and crowds of labourers."],
   };
 
   const WW2_PEOPLE = {
