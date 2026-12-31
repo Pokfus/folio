@@ -23060,7 +23060,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Isidore_of_Kiev": "c. 1385–1463",
 "Ivan_III_of_Russia": "1440–1505",
 "Battle_of_Shelon": "14 July 1471",
-"Great_Stand_on_the_Ugra_River": "1480",
+"Great_Stand_on_the_Ugra_River": "October – 11 November 1480",
 "Sudebnik_of_1497": "1497",
 "Aristotele_Fioravanti": "c. 1415 – after 1485",
 "Joseph_Volotsky": "1439–1515",
@@ -28220,7 +28220,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mestnichestvo": "16th century – 1682",
 "Gathering_of_the_Russian_lands": "14th–16th centuries",
 "Marfa_Boretskaya": "arrested 7 February 1478",
-"Principality_of_Tver": "13th century – 1485"
+"Principality_of_Tver": "13th century – 1485",
+"Great_Horde": "mid-15th century – 1502",
+"Sophia_Palaiologina": "c. 1450 – 7 April 1503",
+"Sovereign_of_all_Russia": "by 1485",
+"Double-headed_eagle": "Bronze Age to today; on Moscow’s seal from 1497"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33314,7 +33318,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Principality_of_Tver": ["Grand Principality of Tver","Tver principality"],
 "Great_Stand_on_the_Ugra_River": ["Great Stand on the Ugra","stand on the Ugra"],
 "Great_Horde": ["Ulugh Orda"],
-"Sophia_Palaiologina": ["Sophia Palaeologus"],
+"Sophia_Palaiologina": ["Sophia Palaeologus","Zoe Palaiologina"],
 "Sovereign_of_all_Russia": ["sovereign of all Rus'","gosudar vseya Rusi"],
 "Double-headed_eagle": ["two-headed eagle"],
 "Marfa_Boretskaya": ["Marfa Posadnitsa","Martha the Posadnitsa"],
@@ -49997,11 +50001,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Gathering_of_the_Russian_lands": ["concept","politics","history","russia","muscovy"],
 "Battle_of_Shelon": ["battle","warfare","history","russia","muscovy","novgorod"],
 "Principality_of_Tver": ["state","politics","history","russia","tver"],
-"Great_Stand_on_the_Ugra_River": ["event","warfare","history","russia","golden horde"],
-"Great_Horde": ["state","history","politics","golden horde","steppe"],
-"Sophia_Palaiologina": ["person","politics","history","russia","byzantium"],
+"Great_Stand_on_the_Ugra_River": ["battle","warfare","history","russia","muscovy","golden horde"],
+"Great_Horde": ["state","politics","history","russia","golden horde","steppe"],
+"Sophia_Palaiologina": ["person","politics","history","russia","muscovy","byzantium"],
 "Sovereign_of_all_Russia": ["title","politics","history","russia","muscovy"],
-"Double-headed_eagle": ["object","art","history","politics","heraldry"],
+"Double-headed_eagle": ["object","art","politics","history","russia","muscovy","byzantium"],
 "Marfa_Boretskaya": ["person","politics","history","russia","novgorod"],
 "Sudebnik_of_1497": ["text","law","history","russia"],
 "Pomeshchik": ["institution","society","history","russia"],

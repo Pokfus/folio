@@ -58943,17 +58943,11 @@
   },
   "ru-169": {
    "answer": "sovereign of all Rus'",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Sovereign of all Russia",
-    "Tsar of all Russia",
-    "Ivan III of Russia",
-    "List of Russian monarchs",
-    "Great Russia"
-   ]
+   "title": "Sovereign of all Russia",
+   "url": "https://en.wikipedia.org/wiki/Sovereign_of_all_Russia",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-170": {
    "answer": "double-headed eagle",
