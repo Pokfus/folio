@@ -311,13 +311,19 @@ The four bullets below are as they stood in CLAUDE.md, verbatim.
     collections should by default appear collapsed in the active decks list, like the other collections
     already do") — both used to seed open, the language because it lay above everything the reader added and
     an own deck because its subdecks are the reason it has rows; a fold the reader sets is remembered
-    (`adFoldSet`) and still beats the default. **THE FOLD ALSO DECIDES WHAT THE COMPLETION SCREEN OFFERS NEXT**
-    (Oct 2026, on request): `adSyncFold` rewrites `adRowOrder` from the rows on screen, so "Continue with" names
-    the next banner the reader can see — never a deck inside a folded collection — skipping rows finished for the
-    day, and draws it as that banner (`adRowBannerHTML`) rather than as a button naming it. **Since Oct 2026 it
-    offers EVERY unfinished row, not the next alone** (on request: "every active collection that has not yet
-    been completed for that day"): `nextStudyRows` is the same walk returning all of them, stacked in the
-    list's order from the row after the one just finished; `nextStudyRow` is its head.
+    (`adFoldSet`) and still beats the default.
+  · **Continue with** uses Home's `activeDeckRowsHTML` and `wireDeckFolds`, including on a reload directly
+    into study. `nextStudyRows` keeps unfinished rows in Home order with their section headings. A parent
+    with no work can still label its open children. **Keep studying** uses `nextStudyRow` to find the
+    next visible, eligible row after the one just studied, wrapping once. It skips folded descendants,
+    skipped entries, finished entries and the current row. When there is no next row, Back home becomes
+    the primary action. Opening a spent deck explicitly still offers study ahead.
+  · **The completion summary covers the subject's study day.** `subjectToday` reads each card in the
+    subject once, including cards studied separately in its decks. `grade` keeps `dayStats` on the card
+    as [answers, Agains, active milliseconds] for the study day of `last`. This fixed-size total follows
+    the card through Undo and sync. Older cards fall back to their local review log for that day.
+    `first` and the third recall in `crit` date the gains. A cram keeps its own in-memory summary.
+    Section 22 of `.claude/test-review-decks.js` covers both paths.
     **UNGROUP DISSOLVES, IT DOES NOT DELETE.** The members are freed to the level the group stood at, keeping
     the order they had inside it — losing a deck because you tidied a container away is the one outcome a
     grouping feature must never produce — and `removeActive` re-homes a container's children one level up for
