@@ -129,7 +129,7 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
       let gold = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 215 && d[i + 1] > 150 && d[i + 1] < 235 && d[i + 2] < 190 && d[i] - d[i + 2] > 45) gold++;
       return { engine: h.getAttribute("data-map-engine"), year: h.getAttribute("data-map-year"), key: h.getAttribute("data-map-key"), plain: h.classList.contains("mc-plain"), names: m.boxes().names.map((n) => n.text), states: m.stateNames().length,
         spec: p ? { year: p.spec.year, neutral: !!p.spec.layers.neutral, provinces: !!p.spec.layers.provinces, hl: (p.spec.highlights || []).map((x) => ({ ids: x.ids, exact: !!x.exact })) } : null,
-        view: m.view(), scope: !!h.querySelector(".mc-scope"), gold: gold / (d.length / 4), label: c.getAttribute("aria-label"), q: (document.querySelector(".card") || document.body).textContent };
+        view: m.view(), scope: !!h.querySelector(".mc-scope"), gold: gold / (d.length / 4), label: c.getAttribute("aria-label"), q: h.closest(".question").textContent };
     });
     check("drawn by the engine with WebGL2, not the plain sentence", front.engine === "v2" && !front.plain, front.engine);
     check("the window stands on the layer's year", front.year === String(year) && !!front.spec && front.spec.year === year, front.year + " / " + (front.spec && front.spec.year));
@@ -140,7 +140,8 @@ const settled = (page, ms) => page.waitForFunction(() => { const h = document.qu
     check("NOTHING is named before the answer — no name of its own, no other state's", front.names.length === 0 && front.states === 0, front.names.join(", "));
     check("no Collection / All switch: a place studied in another year is not on this map", !front.scope);
     check("the canvas says what it shows without naming it", /year of the past/.test(front.label || "") && front.label.indexOf(answer) < 0);
-    check("the question on the card names the year", namesYear(front.q, year));
+    const displayedYear = await page.evaluate((s) => window.FolioEraText(s), yearText(year));
+    check("the question on the card names the year", front.q.includes("In " + displayedYear + ","), front.q);
     await page.evaluate(() => document.querySelector("#reveal-btn").click());
     await page.waitForFunction((a) => { const h = document.querySelector(".map-card"); return !!(h && h._folioMap && h._folioMap.boxes().names.some((n) => n.text === a)); }, answer, { timeout: 60000 });
     await page.waitForFunction(() => { const h = document.querySelector(".map-card"); return h._folioMap.stateNames().length > 0; }, null, { timeout: 60000 }).catch(() => {});

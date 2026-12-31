@@ -292,10 +292,10 @@ have not this session.
 | Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 100 cards, contiguous — next is `phi-101` |
 | Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | live |
 | Palaeontology | `paleo` | `pal-` | `docs/palaeontology-card-plan.md` | 10 / 46 | live: 200 cards including 100 reused Dinosaurs cards (see plan appendix), next is `pal-141` |
-| Astronomy | `astro` | `astro-` | `docs/astronomy-card-plan.md` | 9 / 45 | live: `astro-001`–`700` written, next is `astro-701` |
+| Astronomy | `astro` | `astro-` | `docs/astronomy-card-plan.md` | 9 / 45 | live: `astro-001`–`800` written, next is `astro-801` |
 | Economics | `econ` | `ec-` | `docs/economics-card-plan.md` | 9 / 40 | live: `ec-001`–`200` written, next is `ec-201` |
 | Korea | `korea` | `ko-` | `docs/korea-card-plan.md` | 9 / 43 | live |
-| France | `france` | `fr-` | `docs/france-card-plan.md` | 9 / 43 | empty |
+| France | `france` | `fr-` | `docs/france-card-plan.md` | 9 / 43 | live: `fr-001`–`100` written, next is `fr-101` |
 | Ancient Mesopotamia | `mesopotamia` | `me-` | `docs/mesopotamia-card-plan.md` | 9 / 40 | empty |
 | Visual Art | `art` | `art-` | `docs/art-card-plan.md` | 9 / 39 | 30 cards, contiguous — next is `art-031`; not a history collection (artwork-card format) |
 | Geography | `geo-us` | `geo-` | `docs/geography-card-plan.md` | 5 / 5 | complete: map decks, plus water (`geo-801`–`840`) and mountains (`geo-901`–`940`), map questions on a locator (`locator.ask`, `cardLocatorFront`) |
@@ -312,7 +312,7 @@ have not this session.
 | North America (Geography) | `geo-north-america` | `gna-` | `docs/north-america-geography-card-plan.md` | 5 / 5 | planned (2026-12-19), no cards: 38 countries and 38 capitals as twins of World Geography's `gw-` cards (UN M49 regions; the twin check must exist before the first), 100 cities (UN WUP 2025), 50 water and 50 mountains locators; the three locator decks can start now |
 | South America (Geography) | `geo-south-america` | `gsa-` | `docs/south-america-geography-card-plan.md` | 5 / 5 | planned (2026-12-19), no cards: 13 countries and 15 capitals as twins of World Geography's `gw-` cards (UN M49 regions; the twin check must exist before the first), 60 cities (UN WUP 2025), 40 water and 40 mountains locators; the three locator decks can start now |
 | Oceania (Geography) | `geo-oceania` | `goc-` | `docs/oceania-geography-card-plan.md` | 5 / 5 | planned (2026-12-19), no cards: 24 countries and 24 capitals as twins of World Geography's `gw-` cards (UN M49 regions; the twin check must exist before the first), 28 cities (UN WUP 2025), 40 water and 40 mountains locators; the three locator decks can start now |
-| Historical States | `geo-states` | `hs-` | `docs/historical-states-card-plan.md` | 7 / 7 | live: 30 of 137 written — the whole first deck (`hs-001`–`016`), `hs-101`–`104`, and the first two of each other period deck; a state of the PAST as the map question (layer `past-states`, drawn at the year of its greatest extent from `history.bin`; the question names that year and `build-card-faces.js --check` holds it) |
+| Historical States | `geo-states` | `hs-` | `docs/historical-states-card-plan.md` | 7 / 7 | live: 35 of 137 written — the whole first deck (`hs-001`–`016`), `hs-101`–`109`, and the first two of each other period deck; a state of the PAST as the map question (layer `past-states`, drawn at the year of its greatest extent from `history.bin`; the question names that year and `build-card-faces.js --check` holds it) |
 
 **Dinosaurs (`dino`) is DORMANT** (2026-11-12): out of the tree, its plan kept, its cards renumbered into Palaeontology; `DINO_TO_PAL` / `migrateDinoIds` in `app.js` carry readers' progress — keep that table equal to the plan's appendix. **Philosophy's card ids are `phi-NNN`** (renamed from `ph-NNN` on 2026-11-26; its deck ids stay `ph-…`): `PH_CARD` / `idRemap` in the same migration carry progress, the review archive and a stored admin overlay (`normalizeAdminEdits`) — never reuse a `ph-NNN` id.
 

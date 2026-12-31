@@ -186,6 +186,14 @@ const probe = `
         if (deckDerivativeQuestions(id) || deckAnswerMode(id)) throw Error("Options leaked onto " + id);
       }
       const rows = id => derivativeRows(CARD_BY_ID[id]);
+      // A fact and its date can produce two prompts from the same source row.
+      for (let n = 701; n <= 800; n++) {
+        const id = "astro-" + n;
+        const covered = new Set(rows(id).map(r => r.citeIndex));
+        for (let i = 0; i < 4; i++) {
+          if (!covered.has(i)) throw Error(id + " missing a derivative for data row " + (i + 1));
+        }
+      }
       for (const id of ["ww2-033", "wh-907", "us-793"]) {
         for (const [level, clue] of [["381.17", "high before"], ["41.22", "low after"]]) {
           const row = rows(id).find(r => r.kind === "detail" && r.answer.includes(level));
@@ -306,6 +314,17 @@ const probe = `
     }, historyOnly);
     const questionsFor = id => audit.questions.filter(([key]) => key.startsWith(id + "-date-"))
       .map(([, q]) => q.replace(/<[^>]+>/g, ""));
+    // Separate visits from discovery, disputed dates from one another and joint from sole rule.
+    const chauvet = questionsFor("fr-008");
+    assert.match(chauvet[0], /first known human visits to Chauvet Cave took place _____/);
+    assert.match(chauvet[1], /returned to Chauvet Cave _____/);
+    assert.match(chauvet[2], /Three cavers entered Chauvet Cave on _____/);
+    const baptism = questionsFor("fr-063");
+    assert.match(baptism[0], /traditional date of _____ for the baptism of Clovis/);
+    assert.match(baptism[1], /as late as Christmas in _____/);
+    const louis = questionsFor("fr-091");
+    assert.match(louis[1], /Louis the Pious joint emperor at Aachen on _____/);
+    assert.match(louis[2], /On _____ the death of Charlemagne left Louis the Pious sole ruler/);
     const sparta = questionsFor("gr-231");
     assert.match(sparta[0], /^Sparta, settled in _____, held two-fifths of the Peloponnese/);
     assert.match(sparta[1], /empire during the years _____/);
@@ -363,6 +382,9 @@ const probe = `
       assert.match(questionsFor("bio-109")[1], /cell culture.*_____.*Henrietta Lacks.*HeLa/);
       assert.equal(questionsFor("astro-475").length, 1, "CP 1919 is a pulsar designation");
       assert.match(questionsFor("astro-475")[0], /PSR B1919\+21.*_____.*pulses/);
+      const radiation = questionsFor("astro-797");
+      assert.match(radiation[0], /Josef Stefan.*_____.*experimental measurements/);
+      assert.match(radiation[1], /Ludwig Boltzmann.*_____.*thermodynamics/);
     }
     assert.match(questionsFor("wh-353")[3], /who died on _____/);
     assert.match(questionsFor("jp-001")[0], /at least _____,/);

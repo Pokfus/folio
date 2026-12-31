@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T20:01Z",
+ "generated": "2026-12-31T03:10Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11848,
-  "redirect-broader": 1145,
-  "redirect-variant": 639,
-  "section-redirect": 311,
-  "none": 1762,
-  "disambig-resolved": 115,
+  "ok": 12042,
+  "redirect-broader": 1160,
+  "redirect-variant": 656,
+  "section-redirect": 322,
+  "none": 1826,
+  "disambig-resolved": 119,
   "disambiguation": 123,
   "list-page": 11,
   "undefined": 2,
@@ -126545,6 +126545,2643 @@
     "Critical density (thermodynamics)",
     "Critical plasma density"
    ]
+  },
+  "bio-701": {
+   "answer": "electrocardiogram",
+   "title": "Electrocardiography",
+   "url": "https://en.wikipedia.org/wiki/Electrocardiography",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Electrocardiogram"
+  },
+  "bio-702": {
+   "answer": "blood vessel",
+   "title": "Blood vessel",
+   "url": "https://en.wikipedia.org/wiki/Blood_vessel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-703": {
+   "answer": "capillary exchange",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Capillary",
+    "Gas exchange",
+    "Pulmonary alveolus",
+    "Capillary bridge",
+    "Glomerulus (kidney)"
+   ]
+  },
+  "bio-704": {
+   "answer": "blood pressure",
+   "title": "Blood pressure",
+   "url": "https://en.wikipedia.org/wiki/Blood_pressure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-705": {
+   "answer": "blood",
+   "title": "Blood",
+   "url": "https://en.wikipedia.org/wiki/Blood",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-706": {
+   "answer": "red blood cell",
+   "title": "Red blood cell",
+   "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-707": {
+   "answer": "haemoglobin",
+   "title": "Hemoglobin",
+   "url": "https://en.wikipedia.org/wiki/Hemoglobin",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Haemoglobin"
+  },
+  "bio-708": {
+   "answer": "oxygen dissociation curve",
+   "title": "Oxygen–hemoglobin dissociation curve",
+   "url": "https://en.wikipedia.org/wiki/Oxygen%E2%80%93hemoglobin_dissociation_curve",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Oxygen dissociation curve"
+  },
+  "bio-709": {
+   "answer": "Bohr effect",
+   "title": "Bohr effect",
+   "url": "https://en.wikipedia.org/wiki/Bohr_effect",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-710": {
+   "answer": "cardiovascular disease",
+   "title": "Cardiovascular disease",
+   "url": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-711": {
+   "answer": "excretion",
+   "title": "Excretion",
+   "url": "https://en.wikipedia.org/wiki/Excretion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-712": {
+   "answer": "nitrogenous waste",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Nitrogenous waste",
+   "target": "Metabolic waste#Nitrogen wastes"
+  },
+  "bio-713": {
+   "answer": "urea",
+   "title": "Urea",
+   "url": "https://en.wikipedia.org/wiki/Urea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-714": {
+   "answer": "kidney",
+   "title": "Kidney",
+   "url": "https://en.wikipedia.org/wiki/Kidney",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-715": {
+   "answer": "nephron",
+   "title": "Nephron",
+   "url": "https://en.wikipedia.org/wiki/Nephron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-716": {
+   "answer": "glomerular filtration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Glomerular filtration",
+   "target": "Glomerulus (kidney)#Filtration"
+  },
+  "bio-717": {
+   "answer": "selective reabsorption",
+   "title": "Selective reabsorption",
+   "url": "https://en.wikipedia.org/wiki/Selective_reabsorption",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-718": {
+   "answer": "loop of Henle",
+   "title": "Loop of Henle",
+   "url": "https://en.wikipedia.org/wiki/Loop_of_Henle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-719": {
+   "answer": "osmoregulation",
+   "title": "Osmoregulation",
+   "url": "https://en.wikipedia.org/wiki/Osmoregulation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-720": {
+   "answer": "antidiuretic hormone",
+   "title": "Vasopressin",
+   "url": "https://en.wikipedia.org/wiki/Vasopressin",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Antidiuretic hormone"
+  },
+  "bio-721": {
+   "answer": "dialysis",
+   "title": "Kidney dialysis",
+   "url": "https://en.wikipedia.org/wiki/Kidney_dialysis",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Dialysis"
+  },
+  "bio-722": {
+   "answer": "osmoregulation in fish",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Osmoregulation",
+    "Fish",
+    "Jellyfish",
+    "Juvenile fish",
+    "Fish gill"
+   ]
+  },
+  "bio-723": {
+   "answer": "hepatic detoxification",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Liver",
+    "Hepatocyte",
+    "Liver regeneration",
+    "Copper in biology",
+    "Glutathione"
+   ]
+  },
+  "bio-724": {
+   "answer": "Malpighian tubule",
+   "title": "Malpighian tubule system",
+   "url": "https://en.wikipedia.org/wiki/Malpighian_tubule_system",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Malpighian tubule"
+  },
+  "bio-725": {
+   "answer": "kangaroo rat",
+   "title": "Kangaroo rat",
+   "url": "https://en.wikipedia.org/wiki/Kangaroo_rat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-726": {
+   "answer": "musculoskeletal system",
+   "title": "Human musculoskeletal system",
+   "url": "https://en.wikipedia.org/wiki/Human_musculoskeletal_system",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Musculoskeletal system"
+  },
+  "bio-727": {
+   "answer": "skeleton",
+   "title": "Skeleton",
+   "url": "https://en.wikipedia.org/wiki/Skeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-728": {
+   "answer": "hydrostatic skeleton",
+   "title": "Hydrostatic skeleton",
+   "url": "https://en.wikipedia.org/wiki/Hydrostatic_skeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-729": {
+   "answer": "exoskeleton",
+   "title": "Exoskeleton",
+   "url": "https://en.wikipedia.org/wiki/Exoskeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-730": {
+   "answer": "endoskeleton",
+   "title": "Endoskeleton",
+   "url": "https://en.wikipedia.org/wiki/Endoskeleton",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-731": {
+   "answer": "bone",
+   "title": "Bone",
+   "url": "https://en.wikipedia.org/wiki/Bone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-732": {
+   "answer": "joint",
+   "title": "Joint",
+   "url": "https://en.wikipedia.org/wiki/Joint",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-733": {
+   "answer": "muscle",
+   "title": "Muscle",
+   "url": "https://en.wikipedia.org/wiki/Muscle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-734": {
+   "answer": "skeletal muscle",
+   "title": "Skeletal muscle",
+   "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-735": {
+   "answer": "sarcomere",
+   "title": "Sarcomere",
+   "url": "https://en.wikipedia.org/wiki/Sarcomere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-736": {
+   "answer": "sliding filament theory",
+   "title": "Sliding filament theory",
+   "url": "https://en.wikipedia.org/wiki/Sliding_filament_theory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-737": {
+   "answer": "cross-bridge cycle",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Cross-bridge cycle",
+   "target": "Muscle contraction#Cross-bridge cycle"
+  },
+  "bio-738": {
+   "answer": "muscle fibre types",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Muscle cell",
+    "Muscle",
+    "Skeletal muscle",
+    "Tissue (biology)",
+    "Striated muscle tissue"
+   ]
+  },
+  "bio-739": {
+   "answer": "antagonistic muscles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Antagonistic muscle",
+   "target": "Anatomical terms of muscle#Agonist"
+  },
+  "bio-740": {
+   "answer": "locomotion",
+   "title": "Animal locomotion",
+   "url": "https://en.wikipedia.org/wiki/Animal_locomotion",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Locomotion"
+  },
+  "bio-741": {
+   "answer": "nervous system",
+   "title": "Nervous system",
+   "url": "https://en.wikipedia.org/wiki/Nervous_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-742": {
+   "answer": "neuron",
+   "title": "Neuron",
+   "url": "https://en.wikipedia.org/wiki/Neuron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-743": {
+   "answer": "resting potential",
+   "title": "Resting potential",
+   "url": "https://en.wikipedia.org/wiki/Resting_potential",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-744": {
+   "answer": "action potential",
+   "title": "Action potential",
+   "url": "https://en.wikipedia.org/wiki/Action_potential",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-745": {
+   "answer": "saltatory conduction",
+   "title": "Saltatory conduction",
+   "url": "https://en.wikipedia.org/wiki/Saltatory_conduction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-746": {
+   "answer": "synapse",
+   "title": "Synapse",
+   "url": "https://en.wikipedia.org/wiki/Synapse",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-747": {
+   "answer": "neurotransmitter",
+   "title": "Neurotransmitter",
+   "url": "https://en.wikipedia.org/wiki/Neurotransmitter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-748": {
+   "answer": "reflex arc",
+   "title": "Reflex arc",
+   "url": "https://en.wikipedia.org/wiki/Reflex_arc",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-749": {
+   "answer": "central nervous system",
+   "title": "Central nervous system",
+   "url": "https://en.wikipedia.org/wiki/Central_nervous_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-750": {
+   "answer": "autonomic nervous system",
+   "title": "Autonomic nervous system",
+   "url": "https://en.wikipedia.org/wiki/Autonomic_nervous_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-751": {
+   "answer": "brain",
+   "title": "Brain",
+   "url": "https://en.wikipedia.org/wiki/Brain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-752": {
+   "answer": "sense organs",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Sense organs",
+   "target": "Sense#Sensory organs"
+  },
+  "bio-753": {
+   "answer": "eye",
+   "title": "Human eye",
+   "url": "https://en.wikipedia.org/wiki/Human_eye",
+   "via": "glossary",
+   "status": "ok",
+   "manual": true
+  },
+  "bio-754": {
+   "answer": "retina",
+   "title": "Retina",
+   "url": "https://en.wikipedia.org/wiki/Retina",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-755": {
+   "answer": "ear",
+   "title": "Ear",
+   "url": "https://en.wikipedia.org/wiki/Ear",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-756": {
+   "answer": "vestibular system",
+   "title": "Vestibular system",
+   "url": "https://en.wikipedia.org/wiki/Vestibular_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-757": {
+   "answer": "chemoreception",
+   "title": "Chemoreceptor",
+   "url": "https://en.wikipedia.org/wiki/Chemoreceptor",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Chemoreception"
+  },
+  "bio-758": {
+   "answer": "mechanoreception",
+   "title": "Mechanoreceptor",
+   "url": "https://en.wikipedia.org/wiki/Mechanoreceptor",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mechanoreception"
+  },
+  "bio-759": {
+   "answer": "endocrine system",
+   "title": "Endocrine system",
+   "url": "https://en.wikipedia.org/wiki/Endocrine_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-760": {
+   "answer": "hormone",
+   "title": "Hormone",
+   "url": "https://en.wikipedia.org/wiki/Hormone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-761": {
+   "answer": "pituitary gland",
+   "title": "Pituitary gland",
+   "url": "https://en.wikipedia.org/wiki/Pituitary_gland",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-762": {
+   "answer": "adrenal glands",
+   "title": "Adrenal gland",
+   "url": "https://en.wikipedia.org/wiki/Adrenal_gland",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Adrenal glands"
+  },
+  "bio-763": {
+   "answer": "thyroid gland",
+   "title": "Thyroid",
+   "url": "https://en.wikipedia.org/wiki/Thyroid",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Thyroid gland"
+  },
+  "bio-764": {
+   "answer": "neuroendocrine control",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Neuroendocrine tumor",
+    "Homeostasis",
+    "Neuroendocrinology",
+    "Senescence",
+    "Hypothalamic–pituitary–adrenal axis"
+   ]
+  },
+  "bio-765": {
+   "answer": "pheromones",
+   "title": "Pheromone",
+   "url": "https://en.wikipedia.org/wiki/Pheromone",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Pheromones"
+  },
+  "bio-766": {
+   "answer": "disease",
+   "title": "Disease",
+   "url": "https://en.wikipedia.org/wiki/Disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-767": {
+   "answer": "pathogen",
+   "title": "Pathogen",
+   "url": "https://en.wikipedia.org/wiki/Pathogen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-768": {
+   "answer": "disease transmission",
+   "title": "Pathogen transmission",
+   "url": "https://en.wikipedia.org/wiki/Pathogen_transmission",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Disease transmission"
+  },
+  "bio-769": {
+   "answer": "immune system",
+   "title": "Immune system",
+   "url": "https://en.wikipedia.org/wiki/Immune_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-770": {
+   "answer": "barrier defences",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Coral reef",
+    "Synthetic biology",
+    "Innate immune system",
+    "Placenta",
+    "Skin"
+   ]
+  },
+  "bio-771": {
+   "answer": "phagocytes",
+   "title": "Phagocyte",
+   "url": "https://en.wikipedia.org/wiki/Phagocyte",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Phagocytes"
+  },
+  "bio-772": {
+   "answer": "inflammation",
+   "title": "Inflammation",
+   "url": "https://en.wikipedia.org/wiki/Inflammation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-773": {
+   "answer": "lymphocytes",
+   "title": "Lymphocyte",
+   "url": "https://en.wikipedia.org/wiki/Lymphocyte",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Lymphocytes"
+  },
+  "bio-774": {
+   "answer": "B cells",
+   "title": "B cell",
+   "url": "https://en.wikipedia.org/wiki/B_cell",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "B cells"
+  },
+  "bio-775": {
+   "answer": "antibody",
+   "title": "Antibody",
+   "url": "https://en.wikipedia.org/wiki/Antibody",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-776": {
+   "answer": "T cell",
+   "title": "T cell",
+   "url": "https://en.wikipedia.org/wiki/T_cell",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-777": {
+   "answer": "primary and secondary immune responses",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Immune response",
+    "Lymphatic system",
+    "Immunity (medicine)",
+    "Immunopathology",
+    "Immunodeficiency"
+   ]
+  },
+  "bio-778": {
+   "answer": "immunological memory",
+   "title": "Immunological memory",
+   "url": "https://en.wikipedia.org/wiki/Immunological_memory",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-779": {
+   "answer": "vaccination",
+   "title": "Vaccination",
+   "url": "https://en.wikipedia.org/wiki/Vaccination",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-780": {
+   "answer": "herd immunity",
+   "title": "Herd immunity",
+   "url": "https://en.wikipedia.org/wiki/Herd_immunity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-781": {
+   "answer": "active and passive immunity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Immunity (medicine)",
+    "Adaptive immune system",
+    "Milk immunity",
+    "Immune system",
+    "Innate immune system"
+   ]
+  },
+  "bio-782": {
+   "answer": "monoclonal antibody",
+   "title": "Monoclonal antibody",
+   "url": "https://en.wikipedia.org/wiki/Monoclonal_antibody",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-783": {
+   "answer": "autoimmune disease",
+   "title": "Autoimmune disease",
+   "url": "https://en.wikipedia.org/wiki/Autoimmune_disease",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-784": {
+   "answer": "allergy",
+   "title": "Allergy",
+   "url": "https://en.wikipedia.org/wiki/Allergy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-785": {
+   "answer": "immunodeficiency",
+   "title": "Immunodeficiency",
+   "url": "https://en.wikipedia.org/wiki/Immunodeficiency",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-786": {
+   "answer": "reproduction",
+   "title": "Reproduction",
+   "url": "https://en.wikipedia.org/wiki/Reproduction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-787": {
+   "answer": "asexual reproduction in animals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Asexual reproduction",
+    "Reproduction",
+    "Sexual reproduction",
+    "Asexual reproduction in starfish",
+    "Echinoderm"
+   ]
+  },
+  "bio-788": {
+   "answer": "sexual reproduction",
+   "title": "Sexual reproduction",
+   "url": "https://en.wikipedia.org/wiki/Sexual_reproduction",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-789": {
+   "answer": "male reproductive system",
+   "title": "Male reproductive system",
+   "url": "https://en.wikipedia.org/wiki/Male_reproductive_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-790": {
+   "answer": "female reproductive system",
+   "title": "Female reproductive system",
+   "url": "https://en.wikipedia.org/wiki/Female_reproductive_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-791": {
+   "answer": "spermatogenesis",
+   "title": "Spermatogenesis",
+   "url": "https://en.wikipedia.org/wiki/Spermatogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-792": {
+   "answer": "oogenesis",
+   "title": "Oogenesis",
+   "url": "https://en.wikipedia.org/wiki/Oogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-793": {
+   "answer": "menstrual cycle",
+   "title": "Menstrual cycle",
+   "url": "https://en.wikipedia.org/wiki/Menstrual_cycle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-794": {
+   "answer": "hypothalamic–pituitary–gonadal axis",
+   "title": "Hypothalamic–pituitary–gonadal axis",
+   "url": "https://en.wikipedia.org/wiki/Hypothalamic%E2%80%93pituitary%E2%80%93gonadal_axis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-795": {
+   "answer": "fertilisation",
+   "title": "Fertilisation",
+   "url": "https://en.wikipedia.org/wiki/Fertilisation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-796": {
+   "answer": "contraception",
+   "title": "Birth control",
+   "url": "https://en.wikipedia.org/wiki/Birth_control",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Contraception"
+  },
+  "bio-797": {
+   "answer": "assisted reproductive technology",
+   "title": "Assisted reproductive technology",
+   "url": "https://en.wikipedia.org/wiki/Assisted_reproductive_technology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-798": {
+   "answer": "placenta",
+   "title": "Placenta",
+   "url": "https://en.wikipedia.org/wiki/Placenta",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-799": {
+   "answer": "oxytocin",
+   "title": "Oxytocin",
+   "url": "https://en.wikipedia.org/wiki/Oxytocin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "bio-800": {
+   "answer": "embryonic development",
+   "title": "Animal embryonic development",
+   "url": "https://en.wikipedia.org/wiki/Animal_embryonic_development",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Embryonic development"
+  },
+  "astro-701": {
+   "answer": "cosmological parameters",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Lambda-CDM model",
+    "Age of the universe",
+    "Observable universe",
+    "Physical cosmology",
+    "Cosmological constant problem"
+   ]
+  },
+  "astro-703": {
+   "answer": "luminosity distance",
+   "title": "Luminosity distance",
+   "url": "https://en.wikipedia.org/wiki/Luminosity_distance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-705": {
+   "answer": "distance ladder calibration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Pleiades",
+    "Cosmic distance ladder",
+    "Parallax in astronomy",
+    "Astronomy",
+    "Length measurement"
+   ]
+  },
+  "astro-702": {
+   "answer": "ΛCDM model",
+   "title": "Lambda-CDM model",
+   "url": "https://en.wikipedia.org/wiki/Lambda-CDM_model",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-704": {
+   "answer": "supernova standardisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cassiopeia (constellation)",
+    "Large Magellanic Cloud",
+    "Coma Berenices",
+    "Brian Schmidt",
+    "Antares"
+   ]
+  },
+  "astro-706": {
+   "answer": "Big Bang",
+   "title": "Big Bang",
+   "url": "https://en.wikipedia.org/wiki/Big_Bang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-707": {
+   "answer": "centre of the universe",
+   "title": "Center of the universe",
+   "url": "https://en.wikipedia.org/wiki/Center_of_the_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-708": {
+   "answer": "radiation era",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Radiation era",
+   "target": "Scale factor (cosmology)#Radiation-dominated era"
+  },
+  "astro-709": {
+   "answer": "Planck epoch",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Planck epoch",
+   "target": "Chronology of the universe#Planck epoch"
+  },
+  "astro-710": {
+   "answer": "cosmic inflation",
+   "title": "Cosmic inflation",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-711": {
+   "answer": "inflationary stretching",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic inflation",
+    "Chronology of the universe",
+    "Big Bang",
+    "Cosmic microwave background",
+    "Fred Hoyle"
+   ]
+  },
+  "astro-713": {
+   "answer": "baryogenesis",
+   "title": "Baryogenesis",
+   "url": "https://en.wikipedia.org/wiki/Baryogenesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-714": {
+   "answer": "baryon asymmetry",
+   "title": "Baryon asymmetry",
+   "url": "https://en.wikipedia.org/wiki/Baryon_asymmetry",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-715": {
+   "answer": "quark epoch",
+   "title": "Quark epoch",
+   "url": "https://en.wikipedia.org/wiki/Quark_epoch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-716": {
+   "answer": "Big Bang nucleosynthesis",
+   "title": "Big Bang nucleosynthesis",
+   "url": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-717": {
+   "answer": "primordial abundances",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Big Bang nucleosynthesis",
+    "Primordial black hole",
+    "Abundance of the chemical elements",
+    "Cosmological lithium problem",
+    "Void (astronomy)"
+   ]
+  },
+  "astro-718": {
+   "answer": "cosmological recombination",
+   "title": "Recombination (cosmology)",
+   "url": "https://en.wikipedia.org/wiki/Recombination_(cosmology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-719": {
+   "answer": "surface of last scattering",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "astro-720": {
+   "answer": "cosmic microwave background",
+   "title": "Cosmic microwave background",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-721": {
+   "answer": "relic radiation prediction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Cosmic neutrino background",
+    "Gravitational wave",
+    "Redshift",
+    "Supermassive black hole"
+   ]
+  },
+  "astro-722": {
+   "answer": "Far Infrared Absolute Spectrophotometer",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Spectrophotometry",
+    "Cosmic Background Explorer",
+    "Photometry (astronomy)",
+    "Optical spectrometer",
+    "List of astronomy acronyms"
+   ]
+  },
+  "astro-723": {
+   "answer": "microwave background anisotropy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic background radiation",
+    "Cosmic microwave background",
+    "Wilkinson Microwave Anisotropy Probe",
+    "Discovery of cosmic microwave background radiation",
+    "Cosmic Background Explorer"
+   ]
+  },
+  "astro-724": {
+   "answer": "acoustic peaks",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Daniel Eisenstein",
+    "Baryon acoustic oscillations",
+    "Sound",
+    "Amplitude"
+   ]
+  },
+  "astro-725": {
+   "answer": "microwave background satellites",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Submillimeter Wave Astronomy Satellite",
+    "Discovery of cosmic microwave background radiation",
+    "Cosmic background radiation",
+    "Cosmic Background Explorer",
+    "Cosmic microwave background"
+   ]
+  },
+  "astro-727": {
+   "answer": "cosmic dark ages",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic ray astronomy",
+    "Age of the universe",
+    "Dark energy",
+    "Chronology of the universe",
+    "Cosmic microwave background"
+   ]
+  },
+  "astro-728": {
+   "answer": "cosmic dawn",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Niels Bohr Institute",
+    "Cosmic dust",
+    "List of unsolved problems in astronomy",
+    "X-ray astronomy",
+    "Astronomer"
+   ]
+  },
+  "astro-729": {
+   "answer": "21 cm cosmology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hydrogen line",
+    "Astronomy",
+    "Cosmic microwave background",
+    "Physical cosmology",
+    "History of astronomy"
+   ]
+  },
+  "astro-730": {
+   "answer": "cosmic neutrino background",
+   "title": "Cosmic neutrino background",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_neutrino_background",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-712": {
+   "answer": "primordial power spectrum",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Matter power spectrum",
+    "Primordial fluctuations",
+    "Primordial black hole",
+    "Lambda-CDM model"
+   ]
+  },
+  "astro-726": {
+   "answer": "microwave background polarisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "List of astronomy acronyms",
+    "Polarization (waves)",
+    "List of cosmic microwave background experiments",
+    "Astrophysical maser"
+   ]
+  },
+  "astro-731": {
+   "answer": "dark matter",
+   "title": "Dark matter",
+   "url": "https://en.wikipedia.org/wiki/Dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-732": {
+   "answer": "flat rotation curve",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Galaxy rotation curve",
+    "Modern flat Earth beliefs",
+    "Phase curve (astronomy)",
+    "Glossary of astronomy",
+    "Flat Earth"
+   ]
+  },
+  "astro-733": {
+   "answer": "cluster mass discrepancy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of unsolved problems in astronomy",
+    "Milky Way",
+    "Bullet Cluster",
+    "Sigma Orionis",
+    "Sun"
+   ]
+  },
+  "astro-734": {
+   "answer": "weak gravitational lensing",
+   "title": "Weak gravitational lensing",
+   "url": "https://en.wikipedia.org/wiki/Weak_gravitational_lensing",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-735": {
+   "answer": "third acoustic peak",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "CoRoT",
+    "Dark Energy Spectroscopic Instrument",
+    "Nancy Grace Roman Space Telescope",
+    "Dark matter"
+   ]
+  },
+  "astro-736": {
+   "answer": "dark matter fraction",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Dark energy",
+    "Lambda-CDM model",
+    "Void (astronomy)",
+    "Cold dark matter"
+   ]
+  },
+  "astro-737": {
+   "answer": "cold dark matter",
+   "title": "Cold dark matter",
+   "url": "https://en.wikipedia.org/wiki/Cold_dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-739": {
+   "answer": "dark matter halo",
+   "title": "Dark matter halo",
+   "url": "https://en.wikipedia.org/wiki/Dark_matter_halo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-740": {
+   "answer": "missing satellites problem",
+   "title": "Dwarf galaxy problem",
+   "url": "https://en.wikipedia.org/wiki/Dwarf_galaxy_problem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-738": {
+   "answer": "dark matter halo assembly",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Vera Rubin",
+    "Milky Way",
+    "Glossary of astronomy",
+    "List of astronomy acronyms"
+   ]
+  },
+  "astro-741": {
+   "answer": "core–cusp problem",
+   "title": "Cuspy halo problem",
+   "url": "https://en.wikipedia.org/wiki/Cuspy_halo_problem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-742": {
+   "answer": "weakly interacting massive particle",
+   "title": "Weakly interacting massive particle",
+   "url": "https://en.wikipedia.org/wiki/Weakly_interacting_massive_particle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-743": {
+   "answer": "axion",
+   "title": "Axion",
+   "url": "https://en.wikipedia.org/wiki/Axion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-744": {
+   "answer": "direct detection of dark matter",
+   "title": "Direct detection of dark matter",
+   "url": "https://en.wikipedia.org/wiki/Direct_detection_of_dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-745": {
+   "answer": "indirect detection of dark matter",
+   "title": "Indirect detection of dark matter",
+   "url": "https://en.wikipedia.org/wiki/Indirect_detection_of_dark_matter",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-746": {
+   "answer": "collider searches for dark matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Indirect detection of dark matter",
+    "Physics",
+    "CERN Axion Solar Telescope",
+    "Big Bang"
+   ]
+  },
+  "astro-747": {
+   "answer": "modified Newtonian dynamics",
+   "title": "Modified Newtonian dynamics",
+   "url": "https://en.wikipedia.org/wiki/Modified_Newtonian_dynamics",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-748": {
+   "answer": "mass–gas separation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Glossary of astronomy",
+    "Star",
+    "Outline of astrophysics",
+    "WISPIT 2",
+    "X-ray astronomy"
+   ]
+  },
+  "astro-749": {
+   "answer": "non-baryonic dark matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Baryonic dark matter",
+    "Cold dark matter",
+    "Dark matter halo",
+    "Dark energy"
+   ]
+  },
+  "astro-750": {
+   "answer": "electromagnetic invisibility of dark matter",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Electromagnetic radiation",
+    "Milky Way",
+    "Physics",
+    "Gravity"
+   ]
+  },
+  "astro-751": {
+   "answer": "dark energy",
+   "title": "Dark energy",
+   "url": "https://en.wikipedia.org/wiki/Dark_energy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-752": {
+   "answer": "accelerated expansion of the universe",
+   "title": "Accelerating expansion of the universe",
+   "url": "https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-753": {
+   "answer": "supernova Hubble diagram",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hertzsprung–Russell diagram",
+    "Type Ia supernova",
+    "Outline of astronomy",
+    "Hubble's law",
+    "Supernova"
+   ]
+  },
+  "astro-754": {
+   "answer": "cosmological constant",
+   "title": "Cosmological constant",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_constant",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-755": {
+   "answer": "cosmological constant problem",
+   "title": "Cosmological constant problem",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_constant_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-756": {
+   "answer": "quintessence",
+   "title": "Quintessence (physics)",
+   "url": "https://en.wikipedia.org/wiki/Quintessence_(physics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-757": {
+   "answer": "dark energy equation of state",
+   "title": "Equation of state (cosmology)",
+   "url": "https://en.wikipedia.org/wiki/Equation_of_state_(cosmology)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-758": {
+   "answer": "dark energy constraints",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark matter",
+    "Dark energy",
+    "Dark Energy Survey",
+    "Dark fluid",
+    "Baryon acoustic oscillations"
+   ]
+  },
+  "astro-759": {
+   "answer": "geometrical degeneracy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Void (astronomy)",
+    "Stellar evolution",
+    "Black hole",
+    "Cosmic distance ladder",
+    "Chirp mass"
+   ]
+  },
+  "astro-760": {
+   "answer": "cosmic energy budget",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nancy Grace Roman Space Telescope",
+    "Cosmic Vision",
+    "Compton Gamma Ray Observatory",
+    "Spherical Earth",
+    "European Space Agency Science Programme"
+   ]
+  },
+  "astro-761": {
+   "answer": "ultimate fate of the universe",
+   "title": "Ultimate fate of the universe",
+   "url": "https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-762": {
+   "answer": "heat death of the universe",
+   "title": "Heat death of the universe",
+   "url": "https://en.wikipedia.org/wiki/Heat_death_of_the_universe",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-763": {
+   "answer": "Big Rip",
+   "title": "Big Rip",
+   "url": "https://en.wikipedia.org/wiki/Big_Rip",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-764": {
+   "answer": "Big Crunch",
+   "title": "Big Crunch",
+   "url": "https://en.wikipedia.org/wiki/Big_Crunch",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-765": {
+   "answer": "stelliferous era",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Stelliferous era",
+   "target": "Future of an expanding universe#The Stelliferous Era"
+  },
+  "astro-766": {
+   "answer": "galactic evaporation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of unsolved problems in astronomy",
+    "Astronomical radio source",
+    "Open cluster",
+    "Supermassive black hole",
+    "Stellar kinematics"
+   ]
+  },
+  "astro-767": {
+   "answer": "proton decay",
+   "title": "Proton decay",
+   "url": "https://en.wikipedia.org/wiki/Proton_decay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-768": {
+   "answer": "cosmological event horizon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmological horizon",
+    "Event horizon",
+    "Glossary of astronomy",
+    "Observable universe",
+    "Cosmic inflation"
+   ]
+  },
+  "astro-769": {
+   "answer": "cosmic isolation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic Background Explorer",
+    "Archaeoastronomy",
+    "George Darwin Lectureship",
+    "Frank Drake",
+    "Star formation"
+   ]
+  },
+  "astro-770": {
+   "answer": "future evolution of dark energy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dark energy",
+    "Void (astronomy)",
+    "Astronomy",
+    "Dark matter",
+    "Chronology of the universe"
+   ]
+  },
+  "astro-771": {
+   "answer": "horizon problem",
+   "title": "Horizon problem",
+   "url": "https://en.wikipedia.org/wiki/Horizon_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-772": {
+   "answer": "flatness problem",
+   "title": "Flatness problem",
+   "url": "https://en.wikipedia.org/wiki/Flatness_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-773": {
+   "answer": "monopole problem",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Monopole problem",
+   "target": "Cosmic inflation#Magnetic-monopole problem"
+  },
+  "astro-774": {
+   "answer": "initial singularity",
+   "title": "Initial singularity",
+   "url": "https://en.wikipedia.org/wiki/Initial_singularity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-775": {
+   "answer": "Big Bounce",
+   "title": "Big Bounce",
+   "url": "https://en.wikipedia.org/wiki/Big_Bounce",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-776": {
+   "answer": "multiverse",
+   "title": "Multiverse",
+   "url": "https://en.wikipedia.org/wiki/Multiverse",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-777": {
+   "answer": "eternal inflation",
+   "title": "Eternal inflation",
+   "url": "https://en.wikipedia.org/wiki/Eternal_inflation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-778": {
+   "answer": "anthropic principle",
+   "title": "Anthropic principle",
+   "url": "https://en.wikipedia.org/wiki/Anthropic_principle",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-779": {
+   "answer": "fine-tuning of the universe",
+   "title": "Fine-tuned universe",
+   "url": "https://en.wikipedia.org/wiki/Fine-tuned_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-780": {
+   "answer": "quantum gravity",
+   "title": "Quantum gravity",
+   "url": "https://en.wikipedia.org/wiki/Quantum_gravity",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-782": {
+   "answer": "loop quantum cosmology",
+   "title": "Loop quantum cosmology",
+   "url": "https://en.wikipedia.org/wiki/Loop_quantum_cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-783": {
+   "answer": "cosmic topology",
+   "title": "Shape of the universe",
+   "url": "https://en.wikipedia.org/wiki/Shape_of_the_universe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-784": {
+   "answer": "microwave background anomalies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cosmic microwave background",
+    "Void (astronomy)",
+    "CMB cold spot",
+    "Wilkinson Microwave Anisotropy Probe",
+    "Chronology of the universe"
+   ]
+  },
+  "astro-785": {
+   "answer": "cosmological lithium problem",
+   "title": "Cosmological lithium problem",
+   "url": "https://en.wikipedia.org/wiki/Cosmological_lithium_problem",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-786": {
+   "answer": "S8 tension",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "S8 tension",
+   "target": "Lambda-CDM model#S8 tension"
+  },
+  "astro-787": {
+   "answer": "growth rate of structure",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Void (astronomy)",
+    "Meter-size barrier",
+    "Outline of astrophysics",
+    "Sun",
+    "List of unsolved problems in astronomy"
+   ]
+  },
+  "astro-789": {
+   "answer": "historical inference in cosmology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Inhomogeneous cosmology",
+    "Universe",
+    "Copernican principle",
+    "Dark matter",
+    "Kalam cosmological argument"
+   ]
+  },
+  "astro-790": {
+   "answer": "multi-probe cosmology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Outline of astronomy",
+    "Wilkinson Microwave Anisotropy Probe",
+    "Lambda-CDM model",
+    "Astronomy",
+    "Physical cosmology"
+   ]
+  },
+  "astro-788": {
+   "answer": "cosmic variance",
+   "title": "Cosmic variance",
+   "url": "https://en.wikipedia.org/wiki/Cosmic_variance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-781": {
+   "answer": "string cosmology",
+   "title": "String cosmology",
+   "url": "https://en.wikipedia.org/wiki/String_cosmology",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-791": {
+   "answer": "electromagnetic radiation",
+   "title": "Electromagnetic radiation",
+   "url": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-792": {
+   "answer": "electromagnetic spectrum",
+   "title": "Electromagnetic spectrum",
+   "url": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-793": {
+   "answer": "Planck relation",
+   "title": "Planck relation",
+   "url": "https://en.wikipedia.org/wiki/Planck_relation",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-794": {
+   "answer": "photon",
+   "title": "Photon",
+   "url": "https://en.wikipedia.org/wiki/Photon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-795": {
+   "answer": "Planck’s law",
+   "title": "Planck's law",
+   "url": "https://en.wikipedia.org/wiki/Planck's_law",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Planck’s law"
+  },
+  "astro-796": {
+   "answer": "Wien’s displacement law",
+   "title": "Wien's displacement law",
+   "url": "https://en.wikipedia.org/wiki/Wien's_displacement_law",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Wien’s displacement law"
+  },
+  "astro-797": {
+   "answer": "Stefan–Boltzmann law",
+   "title": "Stefan–Boltzmann law",
+   "url": "https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "astro-798": {
+   "answer": "inverse-square law of light",
+   "title": "Inverse-square law",
+   "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-799": {
+   "answer": "bound–bound transition",
+   "title": "Atomic electron transition",
+   "url": "https://en.wikipedia.org/wiki/Atomic_electron_transition",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "astro-800": {
+   "answer": "spectral line",
+   "title": "Spectral line",
+   "url": "https://en.wikipedia.org/wiki/Spectral_line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-105": {
+   "answer": "Seleucid Empire",
+   "title": "Seleucid Empire",
+   "url": "https://en.wikipedia.org/wiki/Seleucid_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-106": {
+   "answer": "Qin dynasty",
+   "title": "Qin dynasty",
+   "url": "https://en.wikipedia.org/wiki/Qin_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-107": {
+   "answer": "Greco-Bactrian Kingdom",
+   "title": "Greco-Bactrian Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Greco-Bactrian_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-108": {
+   "answer": "Indo-Greek Kingdom",
+   "title": "Indo-Greek Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-109": {
+   "answer": "Nanyue",
+   "title": "Nanyue",
+   "url": "https://en.wikipedia.org/wiki/Nanyue",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-001": {
+   "answer": "France",
+   "title": "France",
+   "url": "https://en.wikipedia.org/wiki/France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-002": {
+   "answer": "Hexagon",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "fr-003": {
+   "answer": "Massif Central",
+   "title": "Massif Central",
+   "url": "https://en.wikipedia.org/wiki/Massif_Central",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-004": {
+   "answer": "Loire",
+   "title": "Loire",
+   "url": "https://en.wikipedia.org/wiki/Loire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-005": {
+   "answer": "Le Moustier",
+   "title": "Le Moustier",
+   "url": "https://en.wikipedia.org/wiki/Le_Moustier",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-006": {
+   "answer": "cave painting",
+   "title": "Cave painting",
+   "url": "https://en.wikipedia.org/wiki/Cave_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-007": {
+   "answer": "Lascaux",
+   "title": "Lascaux",
+   "url": "https://en.wikipedia.org/wiki/Lascaux",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-008": {
+   "answer": "Chauvet Cave",
+   "title": "Chauvet Cave",
+   "url": "https://en.wikipedia.org/wiki/Chauvet_Cave",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-009": {
+   "answer": "Neolithic France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Neolithic France",
+   "target": "Prehistory of France#The Neolithic"
+  },
+  "fr-010": {
+   "answer": "Carnac stones",
+   "title": "Carnac stones",
+   "url": "https://en.wikipedia.org/wiki/Carnac_stones",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-011": {
+   "answer": "Bell Beaker culture",
+   "title": "Bell Beaker culture",
+   "url": "https://en.wikipedia.org/wiki/Bell_Beaker_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-012": {
+   "answer": "Hallstatt culture",
+   "title": "Hallstatt culture",
+   "url": "https://en.wikipedia.org/wiki/Hallstatt_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-013": {
+   "answer": "Hecataeus of Miletus",
+   "title": "Hecataeus of Miletus",
+   "url": "https://en.wikipedia.org/wiki/Hecataeus_of_Miletus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-014": {
+   "answer": "Massalia",
+   "title": "Massalia",
+   "url": "https://en.wikipedia.org/wiki/Massalia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-015": {
+   "answer": "anachronism",
+   "title": "Anachronism",
+   "url": "https://en.wikipedia.org/wiki/Anachronism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-016": {
+   "answer": "Gaul",
+   "title": "Gaul",
+   "url": "https://en.wikipedia.org/wiki/Gaul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-017": {
+   "answer": "Gauls",
+   "title": "Gauls",
+   "url": "https://en.wikipedia.org/wiki/Gauls",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-018": {
+   "answer": "Aedui",
+   "title": "Aedui",
+   "url": "https://en.wikipedia.org/wiki/Aedui",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-019": {
+   "answer": "Gaulish society",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gaulish",
+    "Gauls",
+    "Demographics of France",
+    "Old French",
+    "History of France"
+   ]
+  },
+  "fr-020": {
+   "answer": "Druids",
+   "title": "Druid",
+   "url": "https://en.wikipedia.org/wiki/Druid",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Druids"
+  },
+  "fr-021": {
+   "answer": "Gaulish religion",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "fr-022": {
+   "answer": "Oppidum",
+   "title": "Oppidum",
+   "url": "https://en.wikipedia.org/wiki/Oppidum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-023": {
+   "answer": "Bibracte",
+   "title": "Bibracte",
+   "url": "https://en.wikipedia.org/wiki/Bibracte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-024": {
+   "answer": "Gaulish agriculture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paris",
+    "Demographics of France",
+    "French language",
+    "Vichy France",
+    "Asia–France relations"
+   ]
+  },
+  "fr-025": {
+   "answer": "Gaulish coinage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Celtic coinage",
+    "Greeks in pre-Roman Gaul",
+    "Aquitani",
+    "Armorica",
+    "Vercingetorix"
+   ]
+  },
+  "fr-026": {
+   "answer": "Wine trade in Gaul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Greeks in pre-Roman Gaul",
+    "French wine",
+    "Ancient Rome and wine",
+    "Roman Gaul",
+    "History of wine"
+   ]
+  },
+  "fr-027": {
+   "answer": "Gaulish language",
+   "title": "Gaulish",
+   "url": "https://en.wikipedia.org/wiki/Gaulish",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gaulish language"
+  },
+  "fr-028": {
+   "answer": "Gallia Narbonensis",
+   "title": "Gallia Narbonensis",
+   "url": "https://en.wikipedia.org/wiki/Gallia_Narbonensis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-029": {
+   "answer": "Gallic Wars",
+   "title": "Gallic Wars",
+   "url": "https://en.wikipedia.org/wiki/Gallic_Wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-030": {
+   "answer": "Vercingetorix",
+   "title": "Vercingetorix",
+   "url": "https://en.wikipedia.org/wiki/Vercingetorix",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-031": {
+   "answer": "Siege of Alesia",
+   "title": "Battle of Alesia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Siege of Alesia"
+  },
+  "fr-032": {
+   "answer": "Parisii",
+   "title": "Parisii (Gaul)",
+   "url": "https://en.wikipedia.org/wiki/Parisii_(Gaul)",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Parisii"
+  },
+  "fr-033": {
+   "answer": "Statue of Vercingetorix",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vercingetorix Monument",
+    "Vercingetorix",
+    "Statue of Liberty",
+    "Conservation-restoration of the Statue of Liberty",
+    "Battle of Alesia"
+   ]
+  },
+  "fr-034": {
+   "answer": "Our ancestors the Gauls",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gauls",
+    "History of France",
+    "Name of France",
+    "Lyon Tablet",
+    "France"
+   ]
+  },
+  "fr-035": {
+   "answer": "Asterix",
+   "title": "Asterix",
+   "url": "https://en.wikipedia.org/wiki/Asterix",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-036": {
+   "answer": "Roman Gaul",
+   "title": "Roman Gaul",
+   "url": "https://en.wikipedia.org/wiki/Roman_Gaul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-037": {
+   "answer": "Three Gauls",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Amphitheatre of the Three Gauls",
+    "Gauls",
+    "Sanctuary of the Three Gauls",
+    "Gaul",
+    "History of France"
+   ]
+  },
+  "fr-038": {
+   "answer": "Lugdunum",
+   "title": "Lugdunum",
+   "url": "https://en.wikipedia.org/wiki/Lugdunum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-039": {
+   "answer": "Augustodunum",
+   "title": "Autun",
+   "url": "https://en.wikipedia.org/wiki/Autun",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Augustodunum"
+  },
+  "fr-040": {
+   "answer": "Via Domitia",
+   "title": "Via Domitia",
+   "url": "https://en.wikipedia.org/wiki/Via_Domitia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-041": {
+   "answer": "Pont du Gard",
+   "title": "Pont du Gard",
+   "url": "https://en.wikipedia.org/wiki/Pont_du_Gard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-042": {
+   "answer": "Nîmes and Arles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nîmes–Alès–Camargue–Cévennes Airport",
+    "Nîmes",
+    "Arles",
+    "Téji Savanier",
+    "Nîmes Cathedral"
+   ]
+  },
+  "fr-043": {
+   "answer": "Roman villa",
+   "title": "Roman villa",
+   "url": "https://en.wikipedia.org/wiki/Roman_villa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-044": {
+   "answer": "Gallo-Romans",
+   "title": "Gallo-Roman culture",
+   "url": "https://en.wikipedia.org/wiki/Gallo-Roman_culture",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Gallo-Romans"
+  },
+  "fr-045": {
+   "answer": "Romanisation",
+   "title": "Romanization",
+   "url": "https://en.wikipedia.org/wiki/Romanization",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Romanisation"
+  },
+  "fr-046": {
+   "answer": "Gallo-Roman religion",
+   "title": "Gallo-Roman religion",
+   "url": "https://en.wikipedia.org/wiki/Gallo-Roman_religion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-047": {
+   "answer": "Latin",
+   "title": "Latin",
+   "url": "https://en.wikipedia.org/wiki/Latin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-048": {
+   "answer": "Gallic Empire",
+   "title": "Gallic Empire",
+   "url": "https://en.wikipedia.org/wiki/Gallic_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-049": {
+   "answer": "Early Christianity in Gaul",
+   "title": "Christianity in Gaul",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Gaul",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-050": {
+   "answer": "martyrs of Lyon",
+   "title": "Persecution in Lyon",
+   "url": "https://en.wikipedia.org/wiki/Persecution_in_Lyon",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Martyrs of Lyon"
+  },
+  "fr-051": {
+   "answer": "Saint Martin of Tours",
+   "title": "Martin of Tours",
+   "url": "https://en.wikipedia.org/wiki/Martin_of_Tours",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Saint Martin of Tours"
+  },
+  "fr-052": {
+   "answer": "bishops of Roman Gaul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Roman Gaul",
+    "Gallo-Roman culture",
+    "Primate of the Gauls",
+    "Christianity in Gaul",
+    "Clovis I"
+   ]
+  },
+  "fr-053": {
+   "answer": "Crisis of the Third Century",
+   "title": "Crisis of the Third Century",
+   "url": "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-054": {
+   "answer": "late Roman army",
+   "title": "Late Roman army",
+   "url": "https://en.wikipedia.org/wiki/Late_Roman_army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-055": {
+   "answer": "foederati",
+   "title": "Foederati",
+   "url": "https://en.wikipedia.org/wiki/Foederati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-056": {
+   "answer": "Visigothic Kingdom",
+   "title": "Visigothic Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Visigothic_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-057": {
+   "answer": "Burgundians",
+   "title": "Burgundians",
+   "url": "https://en.wikipedia.org/wiki/Burgundians",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-058": {
+   "answer": "Syagrius",
+   "title": "Syagrius",
+   "url": "https://en.wikipedia.org/wiki/Syagrius",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-059": {
+   "answer": "late antiquity in Gaul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Greeks in pre-Roman Gaul",
+    "Late antiquity",
+    "Christianity in Gaul",
+    "Anderitum (Gaul)",
+    "Dying Gaul"
+   ]
+  },
+  "fr-060": {
+   "answer": "civitas",
+   "title": "Civitas",
+   "url": "https://en.wikipedia.org/wiki/Civitas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-061": {
+   "answer": "Franks",
+   "title": "Franks",
+   "url": "https://en.wikipedia.org/wiki/Franks",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-062": {
+   "answer": "Clovis I",
+   "title": "Clovis I",
+   "url": "https://en.wikipedia.org/wiki/Clovis_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-063": {
+   "answer": "baptism of Clovis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clovis I",
+    "Audovera",
+    "Holy Ampulla",
+    "Clotilde",
+    "Franco-Gothic War (507–511)"
+   ]
+  },
+  "fr-064": {
+   "answer": "Christianisation of the Franks",
+   "title": "Christianization of the Franks",
+   "url": "https://en.wikipedia.org/wiki/Christianization_of_the_Franks",
+   "via": "variant",
+   "status": "ok"
+  },
+  "fr-065": {
+   "answer": "Frankish kingdom",
+   "title": "Francia",
+   "url": "https://en.wikipedia.org/wiki/Francia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Frankish kingdom"
+  },
+  "fr-066": {
+   "answer": "Salic law",
+   "title": "Salic law",
+   "url": "https://en.wikipedia.org/wiki/Salic_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-067": {
+   "answer": "Merovingian dynasty",
+   "title": "Merovingian dynasty",
+   "url": "https://en.wikipedia.org/wiki/Merovingian_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-068": {
+   "answer": "partition of Clovis’s kingdom",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clovis I",
+    "France in the early modern period",
+    "France",
+    "Merovingian dynasty",
+    "Kingdom of Burgundy"
+   ]
+  },
+  "fr-069": {
+   "answer": "Austrasia",
+   "title": "Austrasia",
+   "url": "https://en.wikipedia.org/wiki/Austrasia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-070": {
+   "answer": "Gregory of Tours",
+   "title": "Gregory of Tours",
+   "url": "https://en.wikipedia.org/wiki/Gregory_of_Tours",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-071": {
+   "answer": "wergild",
+   "title": "Weregild",
+   "url": "https://en.wikipedia.org/wiki/Weregild",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Wergild"
+  },
+  "fr-072": {
+   "answer": "Merovingian trade",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Merovingian dynasty",
+    "Slavery in France",
+    "France",
+    "Slavery in Merovingian Francia",
+    "End of slavery in France"
+   ]
+  },
+  "fr-073": {
+   "answer": "Luxeuil Abbey",
+   "title": "Luxeuil Abbey",
+   "url": "https://en.wikipedia.org/wiki/Luxeuil_Abbey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-074": {
+   "answer": "Columbanus",
+   "title": "Columbanus",
+   "url": "https://en.wikipedia.org/wiki/Columbanus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-075": {
+   "answer": "Dagobert I",
+   "title": "Dagobert I",
+   "url": "https://en.wikipedia.org/wiki/Dagobert_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-076": {
+   "answer": "rois fainéants",
+   "title": "Roi fainéant",
+   "url": "https://en.wikipedia.org/wiki/Roi_fain%C3%A9ant",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Rois fainéants"
+  },
+  "fr-077": {
+   "answer": "mayor of the palace",
+   "title": "Mayor of the palace",
+   "url": "https://en.wikipedia.org/wiki/Mayor_of_the_palace",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-078": {
+   "answer": "Charles Martel",
+   "title": "Charles Martel",
+   "url": "https://en.wikipedia.org/wiki/Charles_Martel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-079": {
+   "answer": "Battle of Tours",
+   "title": "Battle of Tours",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-080": {
+   "answer": "Childeric III",
+   "title": "Childeric III",
+   "url": "https://en.wikipedia.org/wiki/Childeric_III",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-081": {
+   "answer": "Pepin the Short",
+   "title": "Pepin the Short",
+   "url": "https://en.wikipedia.org/wiki/Pepin_the_Short",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-082": {
+   "answer": "Carolingian coup",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Carolingian dynasty",
+    "List of French monarchs",
+    "French First Republic",
+    "France",
+    "French Second Republic"
+   ]
+  },
+  "fr-083": {
+   "answer": "Donation of Pepin",
+   "title": "Donation of Pepin",
+   "url": "https://en.wikipedia.org/wiki/Donation_of_Pepin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-084": {
+   "answer": "Charlemagne",
+   "title": "Charlemagne",
+   "url": "https://en.wikipedia.org/wiki/Charlemagne",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-085": {
+   "answer": "imperial coronation of Charlemagne",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Crown of Charlemagne",
+    "Charlemagne",
+    "Crown of Napoleon",
+    "Imperial Crown of the Holy Roman Empire",
+    "French Crown Jewels"
+   ]
+  },
+  "fr-086": {
+   "answer": "capitularies",
+   "title": "Capitulary",
+   "url": "https://en.wikipedia.org/wiki/Capitulary",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Capitularies"
+  },
+  "fr-087": {
+   "answer": "missi dominici",
+   "title": "Missus dominicus",
+   "url": "https://en.wikipedia.org/wiki/Missus_dominicus",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Missi dominici"
+  },
+  "fr-088": {
+   "answer": "Carolingian Renaissance",
+   "title": "Carolingian Renaissance",
+   "url": "https://en.wikipedia.org/wiki/Carolingian_Renaissance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-089": {
+   "answer": "Carolingian minuscule",
+   "title": "Carolingian minuscule",
+   "url": "https://en.wikipedia.org/wiki/Carolingian_minuscule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-090": {
+   "answer": "Aachen",
+   "title": "Aachen",
+   "url": "https://en.wikipedia.org/wiki/Aachen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-091": {
+   "answer": "Louis the Pious",
+   "title": "Louis the Pious",
+   "url": "https://en.wikipedia.org/wiki/Louis_the_Pious",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-092": {
+   "answer": "Oaths of Strasbourg",
+   "title": "Oaths of Strasbourg",
+   "url": "https://en.wikipedia.org/wiki/Oaths_of_Strasbourg",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-093": {
+   "answer": "Treaty of Verdun",
+   "title": "Treaty of Verdun",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-094": {
+   "answer": "West Francia",
+   "title": "West Francia",
+   "url": "https://en.wikipedia.org/wiki/West_Francia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-095": {
+   "answer": "Viking raids on Francia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Viking Age",
+    "Viking raids in the Rhineland",
+    "Siege of Paris (845)",
+    "Rudolph of France",
+    "Viking expansion"
+   ]
+  },
+  "fr-096": {
+   "answer": "Treaty of Saint-Clair-sur-Epte",
+   "title": "Treaty of Saint-Clair-sur-Epte",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-097": {
+   "answer": "Charles the Fat",
+   "title": "Charles the Fat",
+   "url": "https://en.wikipedia.org/wiki/Charles_the_Fat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-098": {
+   "answer": "count of Flanders",
+   "title": "Count of Flanders",
+   "url": "https://en.wikipedia.org/wiki/Count_of_Flanders",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-099": {
+   "answer": "Louis V",
+   "title": "Louis V of France",
+   "url": "https://en.wikipedia.org/wiki/Louis_V_of_France",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Louis V"
+  },
+  "fr-100": {
+   "answer": "name of France",
+   "title": "Name of France",
+   "url": "https://en.wikipedia.org/wiki/Name_of_France",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

@@ -1228,23 +1228,23 @@ vocabulary on the site, this collection will add more glossary terms than any ot
 
     bio-711  Excretion
     bio-712  Nitrogenous waste
-    bio-713  Ammonia, urea and uric acid
+    bio-713  Urea, ammonia and uric acid
     bio-714  The kidney
     bio-715  The nephron
-    bio-716  Ultrafiltration
+    bio-716  Glomerular filtration
     bio-717  Selective reabsorption
     bio-718  The loop of Henle
     bio-719  Osmoregulation
     bio-720  Antidiuretic hormone
     bio-721  Kidney failure and dialysis
-    bio-722  Osmoregulation in freshwater and marine animals
-    bio-723  The liver and detoxification
-    bio-724  Excretion in insects
-    bio-725  Water balance in desert animals
+    bio-722  Osmoregulation in freshwater and marine fish
+    bio-723  Hepatic detoxification
+    bio-724  Malpighian tubules and excretion in insects
+    bio-725  Water balance in the kangaroo rat
 
 ### Support and movement — `bio-movement`
 
-    bio-726  Support and movement in animals
+    bio-726  The musculoskeletal system
     bio-727  Skeletons
     bio-728  The hydrostatic skeleton
     bio-729  The exoskeleton
@@ -1255,9 +1255,9 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-734  Skeletal muscle structure
     bio-735  The sarcomere
     bio-736  The sliding filament theory
-    bio-737  Muscle contraction and ATP
-    bio-738  Fast and slow muscle fibres
-    bio-739  Antagonistic muscle pairs
+    bio-737  The cross-bridge cycle and ATP
+    bio-738  Muscle fibre types
+    bio-739  Antagonistic muscles
     bio-740  Locomotion
 
 ### Nerves, senses and hormones — `bio-nervous`
@@ -1277,7 +1277,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-753  The eye
     bio-754  The retina and photoreception
     bio-755  The ear and hearing
-    bio-756  Balance
+    bio-756  The vestibular system and balance
     bio-757  Chemoreception
     bio-758  Mechanoreception
     bio-759  The endocrine system
@@ -1285,23 +1285,23 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-761  The pituitary gland
     bio-762  The adrenal glands
     bio-763  The thyroid gland
-    bio-764  Comparing nervous and hormonal control
+    bio-764  Neuroendocrine control
     bio-765  Pheromones
 
 ### Immunity and disease — `bio-immunity`
 
     bio-766  Health and disease
     bio-767  Pathogens
-    bio-768  Transmission of disease
+    bio-768  Disease transmission
     bio-769  The immune system
-    bio-770  Physical and chemical barriers
+    bio-770  Physical and chemical barrier defences
     bio-771  Phagocytes
-    bio-772  The inflammatory response
+    bio-772  Inflammation
     bio-773  Lymphocytes
     bio-774  B cells and antibodies
     bio-775  Antibody structure
     bio-776  T cells
-    bio-777  The primary and secondary immune response
+    bio-777  Primary and secondary immune responses
     bio-778  Immunological memory
     bio-779  Vaccination
     bio-780  Herd immunity
@@ -1321,12 +1321,12 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-791  Spermatogenesis
     bio-792  Oogenesis
     bio-793  The menstrual cycle
-    bio-794  Hormonal control of reproduction
+    bio-794  The hypothalamic–pituitary–gonadal axis
     bio-795  Fertilisation
     bio-796  Contraception
-    bio-797  Assisted reproduction
+    bio-797  Assisted reproductive technology
     bio-798  Pregnancy and the placenta
-    bio-799  Birth and lactation
+    bio-799  Oxytocin in birth and lactation
     bio-800  Embryonic development
     bio-801  Gastrulation
     bio-802  Differentiation

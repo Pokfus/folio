@@ -404,6 +404,430 @@
         : "The Dow Jones Industrial Average peaked on " + blank + " near the end of the " + term + ", having risen about sixfold since 1921.";
       if (label === "Crash") return "On " + blank + ", near the end of the " + term + ", the Dow Jones Industrial Average fell nearly 13% on the first day and nearly 12% on the second.";
     }
+    switch (id) { // France — each clue follows its data row even if the rows move.
+      case "fr-001":
+        if (label === "Estates-General") return "Representatives of the clergy, nobility and the rest of the people of " + term + " met at Versailles on " + blank + " for the opening of the Estates-General.";
+        if (label === "European Union") return "The European Union dates the membership of " + term + " to " + blank + ", when the Treaty of Rome establishing the European Economic Community came into force.";
+        if (label === "Constitution") return "The constitution of " + blank + " established the institutions of the Fifth Republic in " + term + ", with a president who appoints the prime minister.";
+        break;
+      case "fr-002":
+        if (label === "Press example") return "On " + blank + " the French weekly <i>Le Nouvel Observateur</i> used the familiar nickname of the " + term + " in a discussion of customs barriers around metropolitan France.";
+        break;
+      case "fr-003":
+        if (label === "UNESCO listing") return "The Chaîne des Puys and the Limagne fault in the " + term + " joined the World Heritage List in " + blank + " for their record of continental rifting.";
+        break;
+      case "fr-004":
+        if (label === "Valley listed") return "In " + blank + " the valley of the " + term + " between Sully-sur-Loire and Chalonnes entered the World Heritage List for its landscape of towns, châteaux and cultivated land.";
+        break;
+      case "fr-005":
+        if (label === "First skeleton") return "The first Neanderthal skeleton found at " + term + " came to light in " + blank + " and belonged to an adolescent whose skull showed a strongly projecting face.";
+        break;
+      case "fr-006":
+        if (label === "Chauvet drawings") return "Radiocarbon measurements date most of the black drawings tested at Chauvet to " + blank + ", an early period in the history of French " + term + ".";
+        if (label === "Vézère listed") return "The Vézère valley in France, famous for Palaeolithic " + term + " at sites including Lascaux, joined the World Heritage List in " + blank + " with a group of prehistoric sites.";
+        break;
+      case "fr-007":
+        if (label === "Human visits") return "Radiocarbon dates on reindeer bones place people inside " + term + " " + blank + ", although the link between these visits and the paintings remains uncertain.";
+        if (label === "Found") return "Four teenagers entered " + term + " on " + blank + " and discovered an extraordinary collection of paintings and engravings in a cave near Montignac in the Dordogne.";
+        if (label === "Closed") return "The original cave of " + term + " closed to the public in " + blank + " after crowds of visitors altered conditions around the prehistoric paintings.";
+        break;
+      case "fr-008":
+        if (label === "Early visits") return "The first known human visits to " + term + " took place " + blank + ", when artists made most of the black drawings that have yielded radiocarbon dates.";
+        if (label === "Later visits") return "Charcoal traces show that people returned to " + term + " " + blank + ", long after artists had made most of the dated black drawings on its walls.";
+        if (label === "Found") return "Three cavers entered " + term + " on " + blank + " and found extraordinary drawings of lions and rhinoceroses in chambers that rockfalls had sealed for millennia.";
+        break;
+      case "fr-009":
+        if (label === "Southern farming") return "Charred grains dated to " + blank + " place some of the first farming communities of " + term + " near the Mediterranean coast of the Hérault.";
+        if (label === "Bury burial gap") return "At Bury in the Paris Basin, a break in burials dated to " + blank + " separates two groups who used the same stone tomb in " + term + ".";
+        break;
+      case "fr-010":
+        if (label === "Morbihan complex") return "The wider group of monuments around the Gulf of Morbihan that includes the " + term + " took shape during the period " + blank + " over many generations of building.";
+        if (label === "World Heritage") return "In " + blank + " the " + term + " and neighbouring monuments around the Gulf of Morbihan joined the World Heritage List as a single archaeological landscape.";
+        break;
+      case "fr-011":
+        if (label === "Pottery spreads") return "The distinctive pottery of the " + term + " spread across western and central Europe during the period " + blank + ", often accompanying copper objects in individual graves.";
+        if (label === "In France") return "By " + blank + " the characteristic vessels of the " + term + " had reached communities on both the Atlantic and the Mediterranean sides of present-day France.";
+        break;
+      case "fr-012":
+        if (label === "Iron Age phase") return "During the period " + blank + " the Iron Age communities of the " + term + " traded with the Mediterranean and buried some of their dead with costly imported goods.";
+        break;
+      case "fr-013":
+        if (label === "Active") return "The Greek geographer " + term + " was active in " + blank + " and left one of the earliest written references to the Celts near the port of Massalia.";
+        if (label === "Ionian Revolt") return "When the leaders of Miletus debated revolt against the Persian king in " + blank + ", " + term + " tried to dissuade them by listing the peoples under Persian rule.";
+        break;
+      case "fr-014":
+        if (label === "Founded") return "Settlers from the Greek city of Phocaea founded " + term + " in " + blank + " on the Mediterranean coast of Gaul at the site of modern Marseille.";
+        if (label === "Local wine jars") return "The Greek port of " + term + " began to produce its own wine jars in " + blank + " as Etruscan vessels became less common along the coast of southern Gaul.";
+        if (label === "Siege") return "After backing Pompey against Julius Caesar in the Roman civil war, " + term + " surrendered its warships and treasury in " + blank + " at the end of a siege.";
+        break;
+      case "fr-015":
+        if (label === "Verdun partition") return "The division of the Frankish empire at Verdun in " + blank + " helps explain why calling ancient Gaul France is an " + term + ".";
+        break;
+      case "fr-016":
+        if (label === "Narbo founded") return "Rome founded the colony of Narbo Martius in southern " + term + " in " + blank + " on the overland route between Italy and the Roman possessions in Spain.";
+        if (label === "Caesar’s wars") return "Julius Caesar used the lower Rhône valley as a base for his campaigns of " + blank + " to bring the independent peoples of " + term + " under Roman control.";
+        break;
+      case "fr-017":
+        if (label === "Caesar invaded") return "Among the " + term + " whom Julius Caesar encountered when he marched north in " + blank + " were the Aedui, who had already appealed to Rome for help.";
+        if (label === "Great revolt") return "Many of the " + term + " rose against Julius Caesar in " + blank + " under the leadership of Vercingetorix, who won support even among Rome’s longstanding allies the Aedui.";
+        break;
+      case "fr-018":
+        if (label === "Roman alliance") return "The alliance between Rome and the " + term + " dates back to " + blank + " and grew so close that the Romans called their Gallic allies brothers.";
+        if (label === "Joined revolt") return "The " + term + " turned against their Roman allies in " + blank + " and hosted the assembly at Bibracte that confirmed Vercingetorix as commander of the revolt.";
+        if (label === "Senate access") return "Leading men of the " + term + " won the right to enter the Roman Senate in " + blank + ", ahead of their neighbours in central Gaul.";
+        break;
+      case "fr-019":
+        if (label === "Caesar’s wars") return "In his account of the campaigns of " + blank + ", Julius Caesar singled out druids and horsemen as the two groups of men who enjoyed particular respect in " + term + ".";
+        break;
+      case "fr-020":
+        if (label === "Caesar’s wars") return "In his account of the wars he fought in Gaul during " + blank + ", Julius Caesar describes the " + term + " presiding over sacrifices for households and entire communities.";
+        if (label === "Claudius ruled") return "During the reign of Claudius, which spanned " + blank + ", the Roman government tried to suppress the religious practices of the " + term + " in Gaul.";
+        break;
+      case "fr-021":
+        if (label === "Caesar’s account") return "When Julius Caesar described " + term + " in his account of the campaigns of " + blank + ", he gave the god of war the familiar Roman name Mars.";
+        break;
+      case "fr-022":
+        if (label === "Expansion") return "‘" + term + "’ is the term archaeologists use for a type of large settlement that spread rapidly towards the end of the period " + blank + " in Iron Age Gaul.";
+        break;
+      case "fr-023":
+        if (label === "Helvetian defeat") return "Julius Caesar defeated the migrating Helvetii near " + term + " in " + blank + " after turning towards the capital of the Aedui in search of grain.";
+        if (label === "Gallic assembly") return "At an assembly held at " + term + " in " + blank + ", representatives of the Gallic peoples chose Vercingetorix to lead their revolt against Rome despite a rival bid from the Aedui.";
+        break;
+      case "fr-024":
+        if (label === "Avaricum siege") return term + " helped feed the Roman invaders after the siege of Avaricum in " + blank + ", when Caesar’s soldiers captured the grain stored inside the town.";
+        break;
+      case "fr-025":
+        if (label === "Revolt issues") return term + " from the uprising against Rome in " + blank + " includes gold pieces bearing the name of Vercingetorix, the Arvernian leader who united many of the Gallic peoples.";
+        break;
+      case "fr-026":
+        if (label === "Massalia founded") return term + " owed much to the Greek settlers who founded Massalia " + blank + " and planted vines near their port on the site of modern Marseille.";
+        if (label === "Lattara imports") return term + " left traces in the Etruscan jars of " + blank + " found at Lattara, where residues in the pottery reveal what merchants brought across the Mediterranean.";
+        if (label === "Lattara press") return term + " involved local production as well as imports, according to evidence from a limestone press dating to " + blank + " found at the coastal settlement of Lattara.";
+        break;
+      case "fr-027":
+        if (label === "Caesar’s wars") return "A clue to how people wrote the " + term + " comes from Caesar’s account of the campaigns of " + blank + ", which mentions the use of Greek letters for public records.";
+        break;
+      case "fr-028":
+        if (label === "Early Roman aid") return "Roman soldiers came to the region later called " + term + " in " + blank + " when the Greek city of Massalia appealed for help against its neighbours.";
+        if (label === "Coast annexed") return "Rome annexed part of the future province of " + term + " in " + blank + ", securing the coast between the area of modern Montpellier and the Pyrenees.";
+        if (label === "Narbo founded") return "The province of " + term + " took its name from Narbo Martius, a colony that Rome founded in " + blank + " at a river crossing on the Via Domitia.";
+        break;
+      case "fr-029":
+        if (label === "Start") return "The " + term + " began in " + blank + " when the migration of the Helvetii gave Julius Caesar a reason to take his army beyond the Roman frontier.";
+        if (label === "Alesia") return "The siege of Alesia marked a turning point in the " + term + " in " + blank + ", when the failure of a relief army forced Vercingetorix to surrender.";
+        if (label === "Uxellodunum") return "Late in the " + term + ", Roman soldiers besieging Uxellodunum in " + blank + " tunnelled into the hillside to divert the spring that supplied the defenders with drinking water.";
+        if (label === "End") return "The " + term + " ended with Caesar’s departure in " + blank + ", by which time formerly independent peoples across Gaul had become subjects of the Roman Republic.";
+        break;
+      case "fr-030":
+        if (label === "Gergovia victory") return term + " defeated Julius Caesar at Gergovia in " + blank + " by using the steep ground above the Roman camps to beat back an assault.";
+        if (label === "Surrender") return term + " surrendered to Julius Caesar at Alesia in " + blank + " after a Gallic relief army failed to break through the outer line of Roman fortifications.";
+        if (label === "Death") return "The Romans held " + term + " captive until " + blank + ", when Julius Caesar displayed the defeated Gallic commander at his triumph in Rome and had him put to death.";
+        break;
+      case "fr-031":
+        if (label === "Date") return "During the " + term + " in " + blank + ", Julius Caesar surrounded the forces of Vercingetorix and built a second line of defences to hold off a Gallic relief army.";
+        break;
+      case "fr-032":
+        if (label === "Gallic council") return "Julius Caesar summoned a council of Gallic peoples in " + blank + " to meet at Lutetia, a settlement of the " + term + " at a crossing of the Seine.";
+        if (label === "Joined revolt") return "The " + term + " joined the revolt against Rome in " + blank + " and faced an army under Titus Labienus, one of Caesar’s commanders, along the Seine.";
+        break;
+      case "fr-033":
+        if (label === "Erected") return "The " + term + " by Aimé Millet went up on Mont Auxois in " + blank + " at the command of Napoleon III, overlooking the site of the Gallic defeat at Alesia.";
+        break;
+      case "fr-034":
+        if (label === "Third Republic") return "The phrase ‘" + term + "’ became familiar to French schoolchildren under the Third Republic, which governed France during " + blank + " and held up Vercingetorix as a model of patriotism.";
+        if (label === "Illustrated text") return "In the schoolbook tradition of ‘" + term + "’, an illustration published in " + blank + " showed French pupils the moment when Vercingetorix threw down his weapons before Julius Caesar.";
+        break;
+      case "fr-035":
+        if (label === "Debut") return "The comic hero " + term + " made his debut on " + blank + " in the first issue of the French magazine Pilote, in an adventure that also introduced Obelix.";
+        break;
+      case "fr-036":
+        if (label === "Coast annexed") return "The Mediterranean province of " + term + " grew out of the annexation of coastal territory in " + blank + " that helped secure the route between Italy and Spain.";
+        if (label === "Caesar’s wars") return "The territory of " + term + " expanded far beyond the Mediterranean coast during the campaigns of " + blank + ", when Julius Caesar defeated a series of Gallic coalitions.";
+        break;
+      case "fr-037":
+        if (label === "Augustus ruled") return "The " + term + " took shape under the emperor Augustus, whose reign spanned " + blank + ", when Rome organised its conquests beyond the Alps into Aquitania, Lugdunensis and Belgica.";
+        break;
+      case "fr-038":
+        if (label === "Colony founded") return "Lucius Munatius Plancus founded the Roman colony of " + term + " in " + blank + " at the meeting of the Rhône and the Saône, on the site of modern Lyon.";
+        if (label === "Altar dedicated") return "Ancient accounts place the dedication of the altar to Rome and Augustus at " + term + " in " + blank + ", on the hill where representatives of the Three Gauls met.";
+        if (label === "Claudius born") return "The future emperor Claudius was born at " + term + " on " + blank + ", the day Suetonius associates with the dedication of the altar to Rome and Augustus.";
+        if (label === "Persecution") return "Christians living in " + term + " suffered persecution in " + blank + " during the reign of Marcus Aurelius, when the city was still a prosperous centre of Roman government.";
+        break;
+      case "fr-039":
+        if (label === "Founded") return "The foundation of " + term + " dates to " + blank + ", when the Aedui began to replace their old capital at Bibracte with a new town under Roman rule.";
+        if (label === "Revolt") return "Julius Sacrovir took control of " + term + " in " + blank + ", hoping that by seizing the pupils in its schools he could win their influential parents over to his revolt.";
+        if (label === "Theatre built") return "The Roman theatre at " + term + " dates to " + blank + ", when builders took advantage of a natural slope east of the town centre to lay out its curved seating.";
+        break;
+      case "fr-040":
+        if (label === "Coast annexed") return "Rome secured the approaches to the Pyrenees by annexing coastal territory in " + blank + ", clearing the way for the construction of the " + term + " across southern Gaul.";
+        if (label === "Road built") return "Construction of the " + term + " began " + blank + ", when Rome also founded the colony of Narbo Martius at a river crossing on the route to Spain.";
+        break;
+      case "fr-041":
+        if (label === "Built") return "Roman engineers probably built the " + term + " during the period " + blank + " to carry water from a spring near Uzès across the Gardon towards Nîmes.";
+        if (label === "World Heritage") return "The " + term + " joined the World Heritage List in " + blank + ", long after water ceased to flow across its three tiers of Roman arches.";
+        break;
+      case "fr-042":
+        if (label === "Arena cleared") return "Of the Roman arenas preserved in " + term + ", the one at Nîmes lost its interior buildings in " + blank + " after centuries of use as a fortress and residential quarter.";
+        break;
+      case "fr-043":
+        if (label === "Avitacum letter") return "In a letter dating to the period " + blank + ", Sidonius Apollinaris invited a friend to visit his " + term + " at Avitacum and described its lakeside dining room.";
+        break;
+      case "fr-044":
+        if (label === "Citizenship") return "The edict that Caracalla issued in " + blank + " gave almost all free " + term + " the legal status that some had previously gained by holding local office.";
+        break;
+      case "fr-045":
+        if (label === "South annexed") return "The establishment of a province in southern Gaul in " + blank + " encouraged " + term + " by bringing Roman soldiers and merchants along the route between Italy and Spain.";
+        if (label === "Caesar’s wars") return "The campaigns of Julius Caesar during " + blank + " extended the reach of " + term + " to communities of northern Gaul that retained many of their older political boundaries.";
+        if (label === "Citizenship") return "One legal milestone in the history of " + term + " came in " + blank + ", when the emperor Caracalla granted Roman citizenship to almost all free inhabitants of the empire.";
+        break;
+      case "fr-046":
+        if (label === "Boatmen’s pillar") return "An important monument of " + term + " dates to the years " + blank + ", when Parisian boatmen dedicated a pillar to Jupiter during the reign of Tiberius.";
+        break;
+      case "fr-047":
+        if (label === "Spread in Gaul") return "After the campaigns of Julius Caesar during " + blank + ", many inhabitants of Gaul learned " + term + " while continuing to speak the languages of their own communities.";
+        if (label === "Strasbourg Oaths") return "The Strasbourg Oaths of " + blank + " preserve an early attempt to write a Romance language of northern Gaul using spelling conventions inherited from " + term + ".";
+        break;
+      case "fr-048":
+        if (label === "Founded") return "The " + term + " began in " + blank + " when troops on the Rhine proclaimed Postumus emperor and his forces seized Cologne from the family of Gallienus.";
+        if (label === "Postumus killed") return "The first ruler of the " + term + " died in " + blank + " when his own troops killed him after he put down a challenge to his rule at Mainz.";
+        if (label === "Defeated") return "The " + term + " came to an end in " + blank + " when Aurelian defeated Tetricus in Gaul after recovering the eastern territories held by Palmyra.";
+        break;
+      case "fr-049":
+        if (label === "Lyon persecution") return term + " comes into view in a letter sent to Asia Minor after the persecution of " + blank + " by survivors from the churches of Lyon and Vienne.";
+        if (label === "Against Heresies") return term + " found a defender in Bishop Irenaeus of Lyon, whose work Against Heresies dates to " + blank + " and appeals to the authority of the apostles.";
+        break;
+      case "fr-050":
+        if (label === "Persecution") return "A letter preserved by Eusebius describes how the " + term + " faced persecution in " + blank + " under Marcus Aurelius, from attacks in the streets to questioning by the governor.";
+        break;
+      case "fr-051":
+        if (label === "Birth") return "The birth of " + term + " at Sabaria in Pannonia dates to " + blank + ", before his childhood in Italy and his service in the Roman army.";
+        if (label === "Became bishop") return "The townspeople who chose " + term + " as their bishop in " + blank + " drew him away from the community of monks he had gathered at Ligugé.";
+        if (label === "Death") return "After a journey to settle a quarrel among the clergy, " + term + " died on " + blank + " at Candes and his tomb later drew pilgrims to Tours.";
+        break;
+      case "fr-052":
+        if (label === "Lyon bishop") return "Among the earliest known " + term + " was Pothinus, who died during the persecution of " + blank + " at Lyon and was succeeded by the priest Irenaeus.";
+        if (label === "Nicaea council") return "The Council of Nicaea in " + blank + " recognised the authority of the bishop of each provincial capital over appointments such as those of the " + term + ".";
+        if (label === "Bourges election") return "Among the " + term + " was Sidonius Apollinaris, whom the citizens of Bourges called upon in " + blank + " to help settle a dispute over their choice of bishop.";
+        break;
+      case "fr-053":
+        if (label === "Began") return "Historians traditionally date the start of the " + term + " to " + blank + ", when Roman soldiers murdered Severus Alexander and opened a succession of short imperial reigns.";
+        if (label === "Valerian taken") return "During the " + term + " the Persian king Shapur captured Valerian in " + blank + ", leaving Gallienus to confront renewed threats along the Rhine.";
+        if (label === "Gaul recovered") return "Aurelian restored imperial rule over Gaul during the " + term + " by defeating Tetricus in " + blank + " at a battle near the town of Châlons.";
+        if (label === "Diocletian") return "The accession of Diocletian in " + blank + " marks the conventional end of the " + term + " and the beginning of a reorganisation of Roman government.";
+        break;
+      case "fr-054":
+        if (label === "Strasbourg") return "Leading troops of the " + term + " near Strasbourg in " + blank + ", Julian defeated the Alamanni and carried the fighting across the Rhine.";
+        if (label === "Paris") return "Soldiers of the " + term + " proclaimed Julian emperor at Paris in " + blank + " after orders to send troops east to fight the Persians provoked opposition.";
+        break;
+      case "fr-055":
+        if (label === "Visigoths") return "After campaigns in Spain, the Visigoths settled in Aquitaine in " + blank + " as " + term + " whose kings could supply fighting men to Roman commanders.";
+        if (label === "Against Attila") return "Among the " + term + " who joined the Roman general Aetius in " + blank + " were the Visigoths under Theodoric, who died fighting the forces of Attila.";
+        break;
+      case "fr-056":
+        if (label === "Settled in Gaul") return "The " + term + " grew from the settlement of a Gothic army in Aquitaine in " + blank + " after Roman commanders recalled the troops from Spain.";
+        if (label === "Vouillé") return "The " + term + " lost much of Aquitaine after the battle of Vouillé in " + blank + ", when Clovis defeated Alaric and the Gothic king died in the fighting.";
+        if (label === "Muslim conquest") return "The Muslim conquest of Spain began in " + blank + " and brought down the " + term + ", whose rulers had once governed from Toulouse in southern Gaul.";
+        break;
+      case "fr-057":
+        if (label === "Resettled") return "After losing their kingdom on the Rhine, the " + term + " received new lands from the Romans in " + blank + " in the district of Sapaudia near Lake Geneva.";
+        if (label === "Conquered") return "The Frankish kings Childebert and Chlotar completed their conquest of the " + term + " in " + blank + ", bringing the Rhône valley under Merovingian rule.";
+        break;
+      case "fr-058":
+        if (label === "Defeated") return "The defeat of " + term + " by Clovis dates to " + blank + ", when the Roman ruler fled from northern Gaul to the Visigothic court in Toulouse.";
+        break;
+      case "fr-059":
+        if (label === "Goths settled") return "One of the kingdoms that emerged during " + term + " grew from the Roman settlement of the Visigoths in " + blank + " in the province of Aquitaine.";
+        if (label === "Aetius killed") return "The Roman general Aetius, a leading figure of " + term + ", was killed in " + blank + " after bringing together an alliance strong enough to face Attila.";
+        if (label === "Provence ceded") return "One of the last Roman concessions during " + term + " came in " + blank + ", when the imperial government ceded its remaining possessions in Provence to the Visigoths.";
+        if (label === "Clovis died") return "By the death of Clovis in " + blank + ", Frankish conquests during " + term + " had brought much of Aquitaine as well as northern territories under Merovingian rule.";
+        break;
+      case "fr-060":
+        if (label === "Citizenship") return "Although Caracalla extended Roman citizenship to almost all free inhabitants in " + blank + ", the " + term + " remained an important unit of local government in Gaul.";
+        break;
+      case "fr-061":
+        if (label === "Salians settled") return "The future emperor Julian reached an agreement with the Salian " + term + " in " + blank + " after they moved into Roman territory west of the Rhine.";
+        if (label === "Clovis died") return "By the time Clovis died in " + blank + ", the " + term + " ruled enough of Gaul for each of his four sons to inherit a substantial kingdom.";
+        break;
+      case "fr-062":
+        if (label === "Birth") return "The birth of " + term + " dates to " + blank + ", when his father Childeric ruled a group of Salian Franks from Tournai in northern Gaul.";
+        if (label === "Accession") return "When " + term + " succeeded his father Childeric in " + blank + ", he inherited a kingdom centred on Tournai in what is now Belgium.";
+        if (label === "Beat Visigoths") return "Victory over the Visigoths at Vouillé in " + blank + " gave " + term + " control of much of Aquitaine and left his rivals a narrow strip along the Mediterranean coast.";
+        if (label === "Death") return "When " + term + " died in Paris on " + blank + ", his four surviving sons divided the lands he had brought together through his conquests in Gaul.";
+        break;
+      case "fr-063":
+        if (label === "Traditional date") return "The traditional date of " + blank + " for the " + term + " at Reims rests on a disputed sequence of events linking the king’s conversion with victory over the Alamanni.";
+        if (label === "Possible date") return "Some historians place the " + term + " as late as Christmas in " + blank + " on the evidence of a letter from Bishop Avitus of Vienne congratulating the king.";
+        break;
+      case "fr-064":
+        if (label === "Orléans council") return "The " + term + " brought bishops into royal government when Clovis summoned them in " + blank + " to a council in the city of Orléans.";
+        break;
+      case "fr-065":
+        if (label === "Clovis acceded") return "Clovis began his reign over the " + term + " in " + blank + " when he succeeded his father Childeric as ruler of the Salian Franks at Tournai.";
+        if (label === "Realm divided") return "After the death of Clovis in " + blank + ", his four sons divided the " + term + " among themselves and sometimes joined forces against their neighbours.";
+        if (label === "Pepin acceded") return "Pepin the Short became the first Carolingian ruler of the " + term + " in " + blank + " when he deposed the last king of the Merovingian dynasty.";
+        if (label === "Treaty of Verdun") return "The Treaty of Verdun in " + blank + " ended a war among the grandsons of Charlemagne by dividing the lands of the " + term + " into three shares.";
+        break;
+      case "fr-066":
+        if (label === "Probable origin") return "The Salian Franks probably first put the " + term + " into writing in " + blank + ", when Clovis was extending his rule across Gaul.";
+        if (label === "Royal dispute") return "When Louis X died in " + blank + ", the claim of his daughter to the French crown raised a question that later lawyers tried to settle by invoking the " + term + ".";
+        break;
+      case "fr-067":
+        if (label === "Clovis succeeds") return "Clovis of the " + term + " succeeded his father Childeric at Tournai in " + blank + " and went on to bring much of Gaul under Frankish rule.";
+        if (label === "First partition") return "Four brothers of the " + term + " shared the Frankish kingdom in " + blank + " after the death of their father Clovis left them his conquests in Gaul.";
+        if (label === "Supplanted") return "Pepin the Short ended the rule of the " + term + " in " + blank + " when he deposed Childeric and took the Frankish crown for himself.";
+        break;
+      case "fr-068":
+        if (label === "Division") return "The " + term + " in " + blank + " gave the Frankish king’s four sons separate courts at Reims, Orléans, Paris and Soissons after their father died.";
+        if (label === "Reunited") return "Chlothar outlived his brothers and in " + blank + " brought the lands they had shared at the " + term + " back under a single ruler.";
+        if (label === "Divided again") return "When Chlothar died in " + blank + ", his four sons shared the Frankish realm much as he and his brothers had done at the " + term + ".";
+        break;
+      case "fr-069":
+        if (label === "Eastern kingdom") return "Sigebert received the eastern lands known as " + term + " in " + blank + " when he and his brothers divided the kingdom of their father Chlothar.";
+        if (label === "Tertry victory") return "Pepin of Herstal led the forces of " + term + " to victory at Tertry in " + blank + ", extending his authority over the western kingdom of Neustria.";
+        break;
+      case "fr-070":
+        if (label === "Birth") return "Born in " + blank + ", probably at Clermont, " + term + " belonged to a prominent family in Gaul that had already supplied the church with several bishops.";
+        if (label === "Bishop") return "When " + term + " became a bishop in " + blank + ", he took charge of a city famous for the shrine of Saint Martin and the miracles attributed to him.";
+        if (label === "Trial") return "An accusation that " + term + " had slandered Queen Fredegund brought the bishop to trial in " + blank + " during the reign of her husband Chilperic.";
+        if (label === "Death") return "The bishop and historian " + term + " died probably on " + blank + " in the city where he had spent years recording the deeds of Frankish kings.";
+        break;
+      case "fr-071":
+        if (label === "Frankish code") return "The Salian Franks probably began writing down their laws in " + blank + ", giving us a record of how the " + term + " owed for a killing varied with social rank.";
+        break;
+      case "fr-072":
+        if (label === "Provence gained") return "The Frankish kings gained a Mediterranean port for " + term + " in " + blank + ", when the Ostrogoths handed over Provence and the harbour of Marseille.";
+        if (label === "Eastern conflict") return "An attack on Frankish merchants at the eastern limits of " + term + " led to a military campaign in " + blank + " against the Slavs under Samo.";
+        break;
+      case "fr-073":
+        if (label === "Founder exiled") return "After the expulsion of Columbanus in " + blank + ", Eustace took charge of " + term + " and continued the work of its Irish founder in eastern Gaul.";
+        break;
+      case "fr-074":
+        if (label === "Birth") return "Born in Leinster in " + blank + ", the Irish monk " + term + " trained at Bangor before crossing the sea to establish religious communities in Gaul.";
+        if (label === "Left Ireland") return "The abbot " + term + " left Ireland in " + blank + " with a company of 12 monks who helped him establish religious communities in Gaul.";
+        if (label === "Expelled") return "The expulsion of " + term + " from Luxeuil in " + blank + " followed disputes with Frankish bishops over the date of Easter and with the king over his conduct.";
+        if (label === "Death") return "The Irish abbot " + term + " died on " + blank + " at Bobbio in Italy, where a gift of land from the Lombard king had allowed him to found a monastery.";
+        break;
+      case "fr-075":
+        if (label === "Birth") return "Born in " + blank + ", " + term + " was a son of the Frankish king Chlothar and began his own reign in the eastern kingdom of Austrasia.";
+        if (label === "Austrasian king") return "Leading families in Austrasia wanted a ruler with a court of his own in their lands, and in " + blank + " the Frankish king sent his son " + term + " to govern them.";
+        if (label === "Frankish king") return "After the death of his father Chlothar in " + blank + ", " + term + " gained the wider Frankish kingship and moved his court west from Austrasia to Paris.";
+        if (label === "Death") return "The Frankish king " + term + " died on " + blank + " and was buried at the abbey of Saint-Denis near Paris, a house he had generously supported.";
+        break;
+      case "fr-076":
+        if (label === "Usual start") return "The period of the " + term + " is usually dated from the death of Dagobert in " + blank + ", when leading nobles governed on behalf of his young sons.";
+        if (label === "Last king ousted") return "Pepin the Short deposed the last of the " + term + " in " + blank + ", sending Childeric to a monastery and founding a new Frankish royal line.";
+        break;
+      case "fr-077":
+        if (label === "Tertry victory") return "Pepin of Herstal, the " + term + " in Austrasia, defeated his western rivals at Tertry in " + blank + " and extended his authority into Neustria.";
+        if (label === "Pepin elected") return "The Franks elected Pepin the Short as king in " + blank + ", giving the " + term + " the royal title to match the power he already held.";
+        break;
+      case "fr-078":
+        if (label === "Birth") return "Born in " + blank + ", " + term + " was a son of Pepin of Herstal who fought for control of the Frankish kingdoms after his father died.";
+        if (label === "Mayor") return "From " + blank + ", " + term + " held the office of mayor of the palace in Austrasia and fought to establish his authority over the other Frankish kingdoms.";
+        if (label === "Tours victory") return "The Franks under " + term + " defeated a Muslim army from Spain in " + blank + " between Poitiers and Tours, strengthening their influence in neighbouring Aquitaine.";
+        if (label === "Death") return "Before his death at Quierzy on " + blank + ", " + term + " arranged for his sons Pepin and Carloman to divide responsibility for governing the Frankish lands.";
+        break;
+      case "fr-079":
+        if (label === "Date") return "Charles Martel led the Franks to victory at the " + term + " in " + blank + " against an army that had marched north from the Umayyad territories in Spain.";
+        break;
+      case "fr-080":
+        if (label === "King of Franks") return "The last Merovingian king " + term + " ruled during the years " + blank + " until Pepin the Short deposed him and took the Frankish crown himself.";
+        if (label === "Death") return "The last Merovingian king " + term + " died in " + blank + " after Pepin the Short had stripped him of his crown and sent him to a monastery.";
+        break;
+      case "fr-081":
+        if (label === "Birth") return "Born in " + blank + ", " + term + " succeeded his father Charles Martel as one of the chief officers of the Frankish kingdom alongside his brother Carloman.";
+        if (label === "Accession") return "The Franks elected " + term + " as their king in " + blank + " after he removed Childeric, the last of the long-haired Merovingian rulers.";
+        if (label === "Papal anointing") return "At Saint-Denis in " + blank + ", Pope Stephen anointed " + term + " and his sons Charles and Carloman while seeking Frankish help against the Lombards in Italy.";
+        if (label === "Death") return "The death of " + term + " at Saint-Denis on " + blank + " left the Frankish kingdom to his two sons, Charles and his younger brother Carloman.";
+        break;
+      case "fr-082":
+        if (label === "Election") return "The election of Pepin the Short as king at Soissons in " + blank + " marked the " + term + " that ended Merovingian rule over the Franks.";
+        if (label === "Sons anointed") return "Pope Stephen strengthened the new dynasty after the " + term + " by anointing Pepin and both his sons in " + blank + " at the abbey of Saint-Denis.";
+        break;
+      case "fr-083":
+        if (label === "First meeting") return "The negotiations that led to the " + term + " began at Ponthion on " + blank + " when Pope Stephen met the Frankish king to seek help against the Lombards.";
+        if (label === "Promise") return "At Quierzy in " + blank + ", the Frankish king made the promise known as the " + term + " to secure territory in Italy for Pope Stephen.";
+        if (label === "Settlement") return "The settlement imposed on the Lombard king Aistulf in " + blank + " gave effect to the " + term + " and helped lay the foundations of the Papal States.";
+        break;
+      case "fr-084":
+        if (label === "Birth") return "The Frankish king " + term + " was born in " + blank + ", one of two sons of Pepin the Short who would inherit their father’s kingdom together.";
+        if (label === "Frankish king") return "After the death of Pepin the Short in " + blank + ", " + term + " became king of the Franks alongside his younger brother Carloman.";
+        if (label === "Emperor") return "Pope Leo placed an imperial crown on the head of " + term + " on " + blank + " in Rome as the assembled Romans acclaimed the Frankish king as emperor.";
+        if (label === "Death") return "The emperor " + term + " died at Aachen on " + blank + " and was buried in the church he had built beside his palace near the hot springs.";
+        break;
+      case "fr-085":
+        if (label === "Pope attacked") return "A violent attack on Pope Leo in Rome in " + blank + " sent him across the Alps to seek Frankish help before the " + term + ".";
+        if (label === "Coronation") return "At the " + term + " on " + blank + ", Pope Leo placed a crown on the Frankish king’s head in Saint Peter’s and the assembled Romans acclaimed him as emperor.";
+        if (label === "East recognises") return "Only in " + blank + ", after years of conflict following the " + term + ", did the emperor in Constantinople recognise his Frankish rival’s imperial title.";
+        break;
+      case "fr-086":
+        if (label === "School reforms") return "Charlemagne called for the establishment of schools in one of his " + term + " in " + blank + " as part of a wider effort to improve the education of the clergy.";
+        if (label === "Envoys’ orders") return "Among the " + term + " issued by Charlemagne in " + blank + " was an order to his envoys to stop counts from letting their relatives escape military service.";
+        break;
+      case "fr-087":
+        if (label === "Inspection rules") return "The emperor Charlemagne issued orders in " + blank + " for the " + term + " to investigate abuses by local officials and bring difficult cases to his attention.";
+        break;
+      case "fr-088":
+        if (label === "Flourished") return "The " + term + " flourished during the years " + blank + " as scholars at court and in monasteries improved the teaching of Latin and copied ancient texts.";
+        if (label === "Schools decree") return "A decree issued by Charlemagne in " + blank + " promoted the " + term + " by calling for schools where boys could learn to read the books of the church.";
+        if (label === "Alcuin at Tours") return "The scholar Alcuin helped spread the " + term + " through his work at Tours during the years " + blank + ", when he headed the abbey of Saint Martin.";
+        break;
+      case "fr-089":
+        if (label === "Example") return "The Gospels of Lothair, copied at Tours in " + blank + ", show how scribes at the abbey of Saint Martin used the clear script known as " + term + ".";
+        break;
+      case "fr-090":
+        if (label === "Assembly") return "Charlemagne called an assembly at " + term + " in " + blank + ", bringing leading figures in his empire to one of his favourite residences near the hot springs.";
+        if (label === "Charlemagne died") return "Charlemagne died at " + term + " on " + blank + " and was buried beside his palace in the octagonal church that still forms the heart of the cathedral.";
+        if (label === "Otto I crowned") return "The coronation of Otto at " + term + " in " + blank + " began a long series of ceremonies in which German kings laid claim to the legacy of Charlemagne.";
+        break;
+      case "fr-091":
+        if (label === "Birth") return "Born at Chasseneuil near Poitiers on " + blank + ", " + term + " became king of Aquitaine as a child and later inherited the Frankish empire.";
+        if (label === "Co-emperor") return "Charlemagne made " + term + " joint emperor at Aachen on " + blank + " after the deaths of two older sons left Louis as heir to the empire.";
+        if (label === "Sole emperor") return "On " + blank + " the death of Charlemagne left " + term + " sole ruler of the empire and free to begin reforms at the imperial court in Aachen.";
+        if (label === "Death") return "When " + term + " died on " + blank + " on the island of Petersau in the Rhine, his surviving sons renewed their struggle for control of the empire.";
+        break;
+      case "fr-092":
+        if (label === "Fontenoy") return "Before exchanging the " + term + ", Charles the Bald and Louis the German defeated their brother Lothar at Fontenoy on " + blank + " in a battle that Nithard witnessed.";
+        if (label === "Oaths sworn") return "Charles the Bald and Louis the German swore the " + term + " on " + blank + " to pledge their support for one another against their elder brother Lothar.";
+        break;
+      case "fr-093":
+        if (label === "Agreed") return "Three grandsons of Charlemagne agreed to the " + term + " in " + blank + ", dividing the empire into western, middle and eastern kingdoms under separate rulers.";
+        break;
+      case "fr-094":
+        if (label === "Partition") return "The division of the Frankish empire at Verdun in " + blank + " gave Charles the Bald control of " + term + ", including Aquitaine and the lands around Paris.";
+        if (label === "Odo elected") return "The leading men of " + term + " elected Odo king in " + blank + " after the count had distinguished himself by defending Paris against a Viking fleet.";
+        if (label === "New dynasty") return "Hugh Capet became king of " + term + " in " + blank + ", beginning a dynasty that would occupy the throne much longer than earlier rivals of the Carolingians.";
+        break;
+      case "fr-095":
+        if (label === "Paris attacked") return "During the " + term + ", a Scandinavian fleet rowed up the Seine to attack Paris in " + blank + ", revealing how vulnerable the inland city was to seaborne raiders.";
+        if (label === "Bridges built") return "To obstruct the passage of ships during the " + term + ", the Franks built bridges in " + blank + " linking the island at the heart of Paris to both riverbanks.";
+        if (label === "Siege begins") return "One of the longest sieges of the " + term + " began on " + blank + " when a large fleet reached the fortified bridges blocking the Seine at Paris.";
+        if (label === "Siege ends") return "In " + blank + " the emperor Charles the Fat paid silver to end the siege of Paris, one of the most sustained attacks of the " + term + ".";
+        break;
+      case "fr-096":
+        if (label === "Agreement") return "Under the " + term + " in " + blank + ", the West Frankish king Charles the Simple recognised Rollo’s control of lands along the lower Seine around Rouen.";
+        break;
+      case "fr-097":
+        if (label === "Birth") return "Born in " + blank + " as the youngest son of Louis the German, " + term + " eventually held kingdoms on both sides of the Rhine.";
+        if (label === "Emperor") return "During his imperial reign of " + blank + ", " + term + " briefly reunited most of Charlemagne’s former lands before a rebellion broke his hold on the eastern kingdom.";
+        if (label === "Deposed") return "A revolt in the eastern Frankish kingdom in " + blank + " brought down " + term + " and transferred power to his nephew Arnulf at the end of a brief imperial reunion.";
+        if (label === "Death") return "The deposed emperor " + term + " died at Neidingen on " + blank + ", shortly after a rebellion in the eastern kingdom had brought his nephew Arnulf to power.";
+        break;
+      case "fr-098":
+        if (label === "Baldwin I") return "Baldwin Iron Arm, the first known " + term + ", ruled during the years " + blank + " after marrying Judith, daughter of the West Frankish king Charles the Bald.";
+        if (label === "Baldwin II") return "Baldwin II held office as " + term + " during the years " + blank + " and extended the influence of the family that his father Baldwin Iron Arm had established.";
+        if (label === "Arnulf I") return "During the years " + blank + " Arnulf I held the title of " + term + " and used his patronage of monasteries to strengthen the position of his dynasty.";
+        break;
+      case "fr-099":
+        if (label === "Birth") return "Born in " + blank + " to Lothar and Emma, " + term + " became the last member of the Carolingian dynasty to rule the western Frankish kingdom.";
+        if (label === "Crowned") return "Lothar had his son " + term + " crowned on " + blank + " to give the boy a public claim to royal authority during his father’s lifetime.";
+        if (label === "Sole king") return "The death of Lothar on " + blank + " left " + term + " as sole ruler of the western Frankish kingdom after several years of shared kingship.";
+        if (label === "Death") return "A hunting accident led to the death of " + term + " on " + blank + " and opened the way for the election of Hugh Capet as king.";
+        break;
+      case "fr-100":
+        if (label === "Western division") return "The Latin word Francia, the source of the modern " + term + ", came to designate the western kingdom that Charles the Bald received in " + blank + " at Verdun.";
+        break;
+    }
     if (id === "rm-335") {
       if (label === "Jerusalem taken") return "In the course of " + term + ", Roman forces took Jerusalem in " + blank + " after a three-month siege of the Temple, whose treasure Pompey left untouched according to Josephus.";
       if (label === "Syria annexed") return "The annexation of Syria in " + blank + " as part of " + term + " deposed Antiochus XIII after rival Seleucid princes proved unable to keep order.";
@@ -3267,6 +3691,94 @@
     "astro-698": ["Scale_(zoology)"],
     "astro-699": ["Scale_(zoology)"],
     "astro-700": ["Behaviour", "Geological_epoch"],
+    "astro-701": ["Scale_(zoology)"],
+    "astro-702": ["Evolution"],
+    "astro-703": ["Historiē"],
+    "astro-704": ["Behaviour"],
+    "astro-706": ["Evolution"],
+    "astro-707": ["Scale_(zoology)"],
+    "astro-708": ["Behaviour", "Species"],
+    "astro-709": ["Behaviour", "Geological_epoch"],
+    "astro-711": ["Thought"],
+    "astro-712": ["Leaf", "Scale_(zoology)"],
+    "astro-715": ["Geological_epoch"],
+    "astro-718": ["Scale_(zoology)"],
+    "astro-724": ["Leaf", "Scale_(zoology)"],
+    "astro-725": ["Seed"],
+    "astro-726": ["Scale_(zoology)"],
+    "astro-728": ["Leaf"],
+    "astro-730": ["Scale_(zoology)", "Species"],
+    "astro-732": ["Behaviour"],
+    "astro-737": ["Scale_(zoology)"],
+    "astro-738": ["Scale_(zoology)"],
+    "astro-740": ["Behaviour", "Scale_(zoology)"],
+    "astro-742": ["Attention", "Thought"],
+    "astro-745": ["Leaf"],
+    "astro-746": ["Leaf"],
+    "astro-747": ["Evolution"],
+    "astro-748": ["Gas_exchange"],
+    "astro-750": ["Leaf"],
+    "astro-751": ["Scale_(zoology)"],
+    "astro-752": ["Scale_(zoology)"],
+    "astro-754": ["Scale_(zoology)"],
+    "astro-756": ["Behaviour", "Historiē"],
+    "astro-757": ["Historiē", "Scale_(zoology)"],
+    "astro-758": ["Historiē", "Scale_(zoology)"],
+    "astro-759": ["Historiē"],
+    "astro-760": ["Behaviour"],
+    "astro-761": ["Behaviour"],
+    "astro-763": ["Behaviour"],
+    "astro-764": ["Leaf"],
+    "astro-765": ["Evolution"],
+    "astro-768": ["Behaviour", "Event_horizon"],
+    "astro-770": ["Evolution", "Historiē", "Scale_(zoology)"],
+    "astro-774": ["Historiē"],
+    "astro-775": ["Behaviour", "Historiē", "Leaf"],
+    "astro-776": ["Historiē"],
+    "astro-777": ["Behaviour", "Historiē"],
+    "astro-780": ["Historiē"],
+    "astro-781": ["Evolution"],
+    "astro-782": ["Historiē"],
+    "astro-783": ["Scale_(zoology)"],
+    "astro-784": ["Attention"],
+    "astro-786": ["Behaviour", "Scale_(zoology)"],
+    "astro-787": ["Scale_(zoology)"],
+    "astro-789": ["Evolution"],
+    "astro-791": ["Sense"],
+    "astro-796": ["Leaf"],
+    "Accelerated_expansion_of_the_universe": ["Scale_(zoology)"],
+    "Acoustic_peaks": ["Scale_(zoology)"],
+    "Big_Bang": ["Evolution"],
+    "Big_Bounce": ["Behaviour"],
+    "Big_Rip": ["Behaviour"],
+    "Centre_of_the_universe": ["Scale_(zoology)"],
+    "Cold_dark_matter": ["Scale_(zoology)"],
+    "Collider_searches_for_dark_matter": ["Leaf"],
+    "Cosmic_topology": ["Scale_(zoology)"],
+    "Cosmological_constant": ["Scale_(zoology)"],
+    "Cosmological_event_horizon": ["Event_horizon"],
+    "Cosmological_parameters": ["Scale_(zoology)"],
+    "Dark_energy": ["Scale_(zoology)"],
+    "Dark_energy_equation_of_state": ["Historiē"],
+    "Dark_matter_halo_assembly": ["Scale_(zoology)"],
+    "Electromagnetic_invisibility_of_dark_matter": ["Leaf"],
+    "Eternal_inflation": ["Historiē"],
+    "Flat_rotation_curve": ["Behaviour"],
+    "Future_evolution_of_dark_energy": ["Evolution"],
+    "Geometrical_degeneracy": ["Historiē"],
+    "Growth_rate_of_structure": ["Scale_(zoology)"],
+    "Inflationary_stretching": ["Thought"],
+    "Initial_singularity": ["Historiē"],
+    "Luminosity_distance": ["Historiē"],
+    "Microwave_background_polarisation": ["Scale_(zoology)"],
+    "Modified_Newtonian_dynamics": ["Evolution"],
+    "Multiverse": ["Historiē"],
+    "Planck_epoch": ["Behaviour", "Geological_epoch"],
+    "Quark_epoch": ["Geological_epoch"],
+    "Stelliferous_era": ["Evolution"],
+    "String_cosmology": ["Evolution"],
+    "Wien’s_displacement_law": ["Leaf"],
+    "ΛCDM_model": ["Evolution"],
     "3C_273": ["Cambridge"],
     Black_hole_and_galaxy_coevolution: ["Coevolution"],
     Black_hole_seed: ["Seed"],
@@ -31209,8 +31721,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_RATES = { slow: 0.7, normal: TTS_RATE_EN, fast: 1.05 };
   function ttsRateEn() { return TTS_RATES[S.settings.ttsRate] || TTS_RATE_EN; }
   function ttsSupported() { return !!(window.speechSynthesis && typeof SpeechSynthesisUtterance !== "undefined"); }
-  // TTS is SET ASIDE site-wide for now: the whole read-aloud system is disabled — no play buttons, no card mute
-  // button, no auto-read, no Settings controls. The machinery below stays dormant so it can be revived later.
+  // The legacy site-wide reader stays off. Card playback has its own controls in Settings → Audio.
   function ttsEnabled() { return false; }
   function ttsActive() { return ttsEnabled() && !S.settings.ttsMuted; }
   let _ttsSeq = 0;   // generation counter — bumped by ttsStop() so a pending delayed read (e.g. the gloss 0.5s pause) dies
@@ -31301,7 +31812,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return "audio/cards/" + ttsNarrator() + "/" + cardId + "-" + sec + ".mp3";
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
-  let _ttsDock = null;      // only a manual card section gets a player
+  let _ttsDock = null;      // the current card section's player
   // Invalidate callbacks before cancelling. Pausing and seeking keep the same player and focus.
   function ttsCancelSpeech() {
     _ttsSeq++;
@@ -31433,20 +31944,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
     if (_ttsDock && _ttsDock.btn === btn && btn.classList.contains("tts-paused")) { _ttsDock.toggle(); return; }
     if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
+    ttsStartSection(parts, btn);
+  }
+  function ttsStartSection(parts, btn, kind = btn?.dataset.tts, next) {
     const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
-    if (!list.length) return;
-    list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
     ttsStop();
+    if (!list.length) { next?.(); return; }
+    list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
     // ttsPartsFor supplies one English part per section. The Settings sample has no player.
-    if (btn?.dataset.tts) _ttsDock = ttsOpenDock(btn, list[0].text);
+    if (kind) _ttsDock = ttsOpenDock(btn, list[0].text, kind, next);
     ttsReadSection(list, btn);
+  }
+  function ttsAutoRead(kind, c, container) {
+    if (S.settings.ttsAutoRead !== true || !ttsSectionOk(c)) return;
+    // Keep the player available even when the reader hides the headphones. Only a
+    // naturally completed answer continues into the prose, including when folded.
+    const anchor = container.querySelector('[data-tts="' + kind + '"]') || container;
+    const next = kind === "answer" ? () => ttsAutoRead("background", c, container) : null;
+    ttsStartSection(ttsPartsFor(kind, c, container), anchor, kind, next);
   }
   function ttsReadSection(list, btn) {
     ttsQueue(list, 0, () => {
       clearTimeout(silenceCheck);   // a short answer may have already finished
       if (!_ttsDock) return;   // Settings sample
       const returnFocus = document.activeElement?.closest(".tts-dock");
-      ttsStop();
+      const next = _ttsDock.next;
+      if (next) next();
+      else ttsStop();
       if (returnFocus) btn.focus({ preventScroll: true });
     });
     const gen = _ttsSeq;
@@ -31491,9 +32015,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
   // The Library's dock in miniature, for the current card section only.
-  function ttsOpenDock(btn, text) {
+  function ttsOpenDock(btn, text, kind, next) {
     const el = document.createElement("div");
-    const kind = btn.dataset.tts;
     el.className = "ls-dock tts-dock";
     el.setAttribute("role", "region");
     el.setAttribute("aria-label", "Read aloud");
@@ -31594,7 +32117,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
     if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
     const dock = {
-      btn,
+      btn, next,
       progress(start, end) {
         if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
         clearInterval(timer);
@@ -31634,20 +32157,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     dock.sync();
     return dock;
   }
-  /* THE SECTION PLAY BUTTONS ARE LIVE ON EVERY CURATED COLLECTION (Oct 2026, on request; first History, Science and Special only),
-     and they are NOT the set-aside read-aloud system: `ttsEnabled()` is still false, so auto-read, the card
-     mute button, the gloss popup's speaker and the selection menu stay off. Like `.uc-tts` this is a control
-     a reader presses, so it deliberately bypasses that switch (see `ttsSectionClick`). The section is the
-     card's collection ROOT's, via `sectionOf`; a card in no collection (a community or language deck's) has
-     no root and gets no button. Offered wherever the API exists — never hidden on an empty voice list, which
-     arrives asynchronously; a press that comes back silent says why instead. */
+  // Manual and automatic reading share the curated collections. Language and community decks
+  // have their own pronunciation controls. Voice lists arrive asynchronously, so check only the API.
   function ttsSectionOk(c) {
-    if (!c || !c.id || !ttsSupported() || S.settings.ttsButtons === false) return false;   // Settings → Audio → Read-aloud buttons
-    return !!cardCollectionRoot(c.id);   // every curated collection (History, Geography, Science, Philosophy, The Arts, Special); language and community decks have no root
+    return !!c?.id && ttsSupported() && !!cardCollectionRoot(c.id);
   }
   // headphones beside a section title; span=true renders a role=button span (for inside the .bg-head <button>)
   function ttsPlayHTML(kind, span, c) {
-    if (!ttsEnabled() && !ttsSectionOk(c)) return "";
+    if (!ttsEnabled() && (S.settings.ttsButtons === false || !ttsSectionOk(c))) return "";
     const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
     return span
       ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
@@ -38938,6 +39455,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          it away, so `cardMapReveal` waits for `show()` exactly as the study page's does. */
       mountCardMaps(root);
       wireTTS(root, c);   // the Question button; the Answer and Background ones are wired by mountCardBack in show()
+      ttsAutoRead("question", c, root.querySelector(".study-card"));
       const show = (picked) => {
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
@@ -38956,6 +39474,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           inner.append(answer, more);
         }
         mountCardBack(inner, c, { expand: true, shutSources: true, elab: true });
+        ttsAutoRead("answer", c, inner);
         cardMapReveal(root);
         const ratings = document.createElement("div");
         ratings.className = "smp-ratings";
@@ -38983,6 +39502,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (choices && root.querySelector("#smpShow") && !overlayOpen()) studyChoiceKey(root, e);
       });
       const move = (step) => {
+        ttsStop();
         i += step;
         if (i < ids.length) draw();
         else done();
@@ -48075,7 +48595,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         muteBtn.setAttribute("aria-label", S.settings.ttsMuted ? "Unmute read-aloud" : "Mute read-aloud");
       });
       wireTTS(cardRoot, c);
-      if (ttsActive()) ttsSay(ttsPartsFor("question", c));   // the slow male voice reads the question ("blank" for the ____)
       root.querySelector("#exit").addEventListener("click", () =>
         route("home")
       );
@@ -48295,11 +48814,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         wireTTS(inner, c);                                         // the Answer / Background section play buttons
         wireReadAloudMenu(inner.querySelector(".abstract"));    // select text in the background -> right-click -> Copy / Read aloud
         root.querySelector("#reveal").classList.add("show");
-        // auto read-aloud on reveal: the answer title (male EN) -> the Chinese (female ZH) -> the background (male EN)
-        if (ttsActive()) {
-          const seq = ttsPartsFor("answer", c).concat(ttsPartsFor("background", back, inner));
-          ttsSay(seq);
-        }
+        if (fromReader) ttsAutoRead("answer", c, inner);
 
         /* In a cram the intervals would be a promise the grade does not keep — nothing is scheduled — so each
            button says what it does to THIS run instead (see startCram). */
@@ -48472,6 +48987,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // its source list stay visible in the new language rather than snapping back to the question — and the
       // same line is what brings a reloaded session back to a card that was already revealed
       if (studyRevealId === id) showAnswer();
+      else ttsAutoRead("question", c, cardRoot);
     }
 
     // Read the subject afresh at completion. A card counts once, but every
@@ -52336,7 +52852,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
     const hasVid = !hasImg && !!(c.video && c.video.src && videoSource(c.video.src));
-    if (c.abstract || hasImg || hasVid) {
+    const exampleHTML = cardExampleHTML(c);
+    if (c.abstract || hasImg || hasVid || exampleHTML) {
       const bgCol = !!S.settings.bgCollapsed;
       html +=
         '<button class="bg-head" type="button" aria-expanded="' + (bgCol ? "false" : "true") + '" aria-label="Show or hide background">' +
@@ -52372,12 +52889,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           html += '<p class="abstract">' + ab + "</p>" + qh;
         }
       }
-      html += "</div></div>";
+      html += exampleHTML + "</div></div>";
     }
     html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
     // Keep the causal links immediately above the Atlas and the timeline immediately below it.
-    // All four sections are optional and stay visible with the Background closed.
-    html += cardExampleHTML(c);
+    // All three sections are optional and stay visible with the Background closed.
     html += cardLeadsToHTML(c);
     html += cardLocatorHTML(c);
     html += cardTimelineHTML(c);
@@ -53040,6 +53556,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      "language" tag (also used for scripts and literature). Branches name the relationship where
      we show periods, registers or dialects alongside genetic groupings. Leaves are examples. */
   const LANGUAGE_TREES = [
+    { subjects: ["Gaulish language"], root: "Indo-European › Celtic", branches: {
+      "Continental Celtic": ["Gaulish"],
+      "Insular Celtic": ["Irish", "Welsh", "Breton"]
+    } },
     { subjects: ["Latin", "Old Latin", "Oscan"], root: "Indo-European › Italic", branches: {
       "Latino-Faliscan": {
         Latin: {
@@ -53169,6 +53689,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "Proto-Indo-European": "Reconstructed ancestor of the Indo-European languages, known through comparisons of their words and grammar.",
     Anatolian: "Extinct branch of Indo-European that includes Hittite and Luwian, recorded in ancient Anatolia.",
     Tocharian: "Extinct Indo-European branch known chiefly from texts in Tocharian A and B in the Tarim Basin.",
+  });
+  languageGlosses("Gaulish_language", ["Gaulish"], {
+    "Continental Celtic": "Group of ancient Celtic languages spoken on the European mainland, including Gaulish.",
+    "Insular Celtic": "Group of Celtic languages from Britain and Ireland, including Breton, which speakers from Britain brought to Brittany.",
+    Breton: "Brittonic Celtic language spoken in Brittany in north-western France, closely related to Cornish and Welsh.",
   });
   languageGlosses("Latin", ["Latin"], {
     "Latino-Faliscan": "Italic group comprising Latin and its close relative Faliscan.",
@@ -61607,7 +62132,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (tail ? tail[1] + '<span class="set-tail">' + tail[2] + " " + btn + "</span>" : short + (btn ? " " + btn : "")) + "</p>" +
         (more ? '<p class="set-extra" id="' + id + '" hidden>' + more + "</p>" : "") + (sub || "") + "</div>";
     };
-    const ttsRowsOn = () => ttsSupported() && S.settings.ttsButtons !== false;
+    const ttsRowsOn = () => ttsSupported() && (S.settings.ttsButtons !== false || S.settings.ttsAutoRead === true);
     // Chrome's Data Saver: lightMode() is on whatever the switch says, so the switch is drawn as the readout it is
     const browserSaver = !!(navigator.connection && navigator.connection.saveData === true);
     const setHead = (accent, svg, title) => `<div class="set-head" style="--msn-accent:${accent}"><span class="msn-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${svg}</svg></span><h2>${title}</h2></div>`;
@@ -61645,7 +62170,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               is formatted poorly and has big empty spaces"). Auto-placement pairs cards by ROW, so a one-row card sat
               beside the ten-row Study card with ~1900px of nothing under it. Each column is its own stack, grouped so
               the two come out about level (Nov 2026, re-measured after the descriptions went behind "More"): Study
-              and Data on the left; Accessibility, Reading, Audio and Atlas on the right. On a phone the columns
+              with Data and Atlas on the left, Accessibility with Reading and Audio on the right. On a phone the columns
               simply stack in this order. See .settings / .set-col in styles.css. */""}
         <div class="set-col">
         <div class="set-card">
@@ -61769,6 +62294,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl set-ctl-line"><button class="btn ghost" id="export" type="button" aria-label="Export a backup file">Export</button><button class="btn ghost" id="importBtn" type="button" aria-label="Import\u2026 restore from a backup file">Import…</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
           </div>
         </div>
+        <div class="set-card">
+          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
+          <div class="set-row set-row-stack">
+            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
+            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
+            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
+          </div>
+        </div>
         </div>
         <div class="set-col">
         <div class="set-card">
@@ -61863,20 +62396,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${info("Sound effects", "Soft clicks and chimes for buttons, card reveals, grades and level-ups.")}
             <div class="ctl"><div class="switch ${S.settings.sfx !== false ? "on" : ""}" id="sw-sfx" role="switch" aria-label="Sound effects" tabindex="0" aria-checked="${S.settings.sfx !== false}"></div></div>
           </div>
-          ${/* READ ALOUD (Oct 2026, on request). The play triangles beside Question, Answer and Background on history,
-                science and special cards — see ttsSectionOk. The voice list arrives asynchronously, so the select
-                is re-filled by `_ttsVoicesHook` rather than read once; it is never hidden on an empty list, which
-                is what the device reports before its voices load. */""}
-          ${/* THE VOICE AND THE SPEED BELONG TO THE SWITCH (Nov 2026, out of the page audit): both rows are `.tts-dep`
-                and are in the page only while the buttons are on and the browser can speak — they stayed live with
-                the switch off, which is three controls for a feature that is not there. "Play sample" stands beside
-                the voice it plays, where it was a row of its own. */""}
+          ${/* Both reading modes use the same voice and speed. */""}
           <div class="set-row">
             ${ttsSupported()
               ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "Pause, resume or drag the slider to skip ahead or go back. Times are estimates. The player closes when the section ends.")
               : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
+          ${ttsSupported() ? `<div class="set-row">
+            ${info("Read cards automatically", "Hear the question first, then the answer and Background on reveal.", "Folio reads the main answer term and the Background text, even when collapsed. It skips tables. Language decks keep their own audio settings.")}
+            <div class="ctl"><div class="switch ${S.settings.ttsAutoRead === true ? "on" : ""}" id="sw-tts-auto" role="switch" aria-label="Read cards automatically" tabindex="0" aria-checked="${S.settings.ttsAutoRead === true}"></div></div>
+          </div>` : ""}
           <div class="set-row set-row-stack tts-dep"${ttsRowsOn() ? "" : " hidden"}>
             <div class="info"><h3>Voice</h3><p id="ttsVoiceNote">Automatic picks the most natural English voice your device has.</p></div>
             <div class="ctl set-ctl-line"><select class="set-sel" id="ttsVoiceSel" aria-label="Read-aloud voice"></select><button type="button" class="btn ghost" id="ttsTry">Play sample</button></div>
@@ -61886,14 +62416,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><div class="fs-pick units-pick" id="ttsRatePick" role="group" aria-label="Reading speed">${
               [["slow", "Slow"], ["normal", "Normal"], ["fast", "Fast"]].map((r) => { const on = (TTS_RATES[S.settings.ttsRate] ? S.settings.ttsRate : "normal") === r[0]; return `<button type="button" data-ttsrate="${r[0]}" class="${on ? "on" : ""}" aria-pressed="${on}">${r[1]}</button>`; }).join("")
             }</div></div>
-          </div>
-        </div>
-        <div class="set-card">
-          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
-          <div class="set-row set-row-stack">
-            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
-            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
-            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
           </div>
         </div>
         </div>
@@ -61982,17 +62504,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     if (swSfx) { swSfx.addEventListener("click", toggleSfx); swSfx.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleSfx(); } }); }
 
-    // read-aloud: the buttons switch, the voice list, the speed and a sample
-    const swTts = root.querySelector("#sw-tts");
-    const toggleTts = () => {
-      S.settings.ttsButtons = S.settings.ttsButtons === false;   // flip: false -> true, anything else -> false
-      save();
-      swTts.classList.toggle("on", S.settings.ttsButtons !== false);
-      swTts.setAttribute("aria-checked", String(S.settings.ttsButtons !== false));
-      if (S.settings.ttsButtons === false) ttsStop();
-      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !ttsRowsOn(); });   // the voice and the speed go with the switch
-    };
-    if (swTts) { swTts.addEventListener("click", toggleTts); swTts.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleTts(); } }); }
+    // The device can deliver its voice list asynchronously.
     const ttsSel = root.querySelector("#ttsVoiceSel");
     const fillTtsVoices = () => {
       if (!ttsSel || !ttsSel.isConnected) return;
@@ -62052,6 +62564,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.addEventListener("click", flip);
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
     };
+    const updateTtsRows = () => {
+      const on = ttsRowsOn();
+      if (!on) ttsStop();
+      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !on; });
+    };
+    wireSwitch("#sw-tts", () => S.settings.ttsButtons !== false, (v) => { S.settings.ttsButtons = v; updateTtsRows(); });
+    wireSwitch("#sw-tts-auto", () => S.settings.ttsAutoRead === true, (v) => { S.settings.ttsAutoRead = v; updateTtsRows(); });
     wireSwitch("#sw-anim", () => S.settings.animations !== false, (v) => { S.settings.animations = v; });
     wireSwitch("#sw-contrast", () => !!S.settings.contrast, (v) => { S.settings.contrast = v; });
     /* Load balancing. It goes through the same wireSwitch as the two above — the extra call is

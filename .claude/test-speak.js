@@ -674,10 +674,54 @@ const holdRow = (page, match) => page.evaluate((m) => {
   await page.waitForTimeout(300);
   check("Play sample stops a sample that is playing", (await page.evaluate(() => window.__spoken.length)) === 0);
   await page.click("#sw-tts");
+  const auto = page.getByRole("switch", { name: "Read cards automatically" });
+  check("automatic reading is off by default", await auto.getAttribute("aria-checked") === "false");
+  await auto.press("Space");
+  check("automatic reading saves independently and keeps the voice and speed controls",
+    await auto.getAttribute("aria-checked") === "true" && await page.locator("#ttsVoiceSel").isVisible() &&
+    await page.locator("#ttsRatePick").isVisible() && await page.evaluate(() => JSON.parse(localStorage.folio_v1).settings.ttsAutoRead));
+  await page.evaluate(() => { speechSynthesis.speak = window.__working; window.__spoken = []; });
   await page.evaluate(() => { location.hash = "#card/wh-001"; });
   await page.waitForTimeout(1200);
   check("switching the buttons off in Settings removes them from cards",
     (await page.evaluate(() => document.querySelectorAll(".tts-play").length)) === 0);
+
+  // 7. A real study reveal interrupts the question, then only the completed term starts the prose.
+  check("the already open card page stays quiet", await page.evaluate(() => !window.__spoken.length));
+  await page.click("#cpgStudy");
+  await page.waitForSelector(".tts-dock .ls-play:enabled");
+  check("the question reads the blank without giving away the answer", /\bblank\b/.test(await queued()) &&
+    !(await queued()).includes(answer) && await dock.locator(".ls-where-t").textContent() === "Question");
+  await page.evaluate(() => { window.__question = window.__utterance; });
+  await page.click("#reveal-btn");
+  await page.waitForSelector(".tts-dock .ls-play:enabled");
+  await page.evaluate(() => window.__question.onend());
+  check("reveal replaces the question with just the main term at the chosen voice and speed",
+    await queued() === answer && await dock.locator(".ls-where-t").textContent() === "Answer" &&
+    await page.evaluate(() => window.__utterance.voice.name === "Test US" && window.__utterance.rate > 0.85));
+  await page.click(".bg-head .label");
+  await toggle.click();
+  check("pausing the answer clears the queue", !await queued());
+  await toggle.click();
+  await page.waitForFunction(() => window.__queue.length);
+  await page.evaluate(() => window.__utterance.onend());
+  await page.waitForSelector(".tts-dock .ls-play:enabled");
+  const prose = await page.locator("#revealInner .abstract, #revealInner .card-quote blockquote").evaluateAll(blocks =>
+    blocks.map(el => {
+      const copy = el.cloneNode(true);
+      copy.querySelectorAll(".fn").forEach(fn => fn.remove());
+      return copy.textContent.trim();
+    }).join(" ").replace(/\s+/g, " "));
+  check("after pause and resume the term leads into the folded Background, skipping its table",
+    await dock.locator(".ls-where-t").textContent() === "Background" &&
+    await page.locator(".bg-collapse.collapsed .card-example table").count() === 1 &&
+    await queued() === prose);
+  await page.evaluate(() => window.__utterance.onend());
+  check("the player closes after the Background", await playerGone());
+  await page.reload();
+  await page.waitForSelector("#reveal.show");
+  await page.waitForTimeout(300);
+  check("restoring a revealed card reads neither side again", await playerGone() && await page.evaluate(() => !window.__spoke.length));
 
   const own = errs.filter((e) => !/fonts\.googleapis|gstatic|ERR_CONNECTION_RESET/.test(e));
   check("no same-origin console errors", own.length === 0, own.slice(0, 3).join(" | "));

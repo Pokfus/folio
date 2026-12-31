@@ -19,8 +19,8 @@ It is **137 numbers in seven decks**, one deck per period, a state filed by the 
 | The early modern world, 1500 – 1800 | `geo-states-early-modern` | `hs-501`–`hs-514` | 14 |
 | The modern world, 1800 – 1945 | `geo-states-modern` | `hs-601`–`hs-611` | 11 |
 
-There is no capitals deck and no cities deck (the request). **Written so far (2026-12-17): 30 cards** — the whole
-first deck, `hs-101`–`104`, and the first two of every other deck. The next card is the lowest `hs-NNN` of a deck that is not in `data.js`:
+There is no capitals deck and no cities deck (the request). **Written so far (2026-12-31): 35 cards** — the whole
+first deck, `hs-101`–`109`, and the first two of every other deck. The next card is the lowest `hs-NNN` of a deck that is not in `data.js`:
 
     node .claude/next-cards.js hs- 5
 
@@ -70,7 +70,7 @@ A card is a **map card** (📖 `docs/map-cards.md`) on a layer of its own, **`pa
 - **`answer`**: the name a reader would give — the plan line's, which is not always the Atlas's key (`Byzantine
   Empire` on the key `Eastern Roman Empire`, `Song dynasty` on `Southern Song`).
 - **`answerDate`**: at most four rows, the last always **`Map year`** — the year the window is drawn in.
-- **`facts`**: three to five rows — `Heartland` (the present-day region of its core), `Capital` or `Capitals`, and
+- **`facts`**: three to five rows — `Peak population` (or “no agreed estimate” where uncertain), `Capital` or `Capitals`, and
   **`Area as drawn`**, the area of the state's faces in that year computed from `history.bin` (`entityExtent`'s
   `km2`; the tables under the list below print it — three significant figures, km² first, `1.39M km² (539k sq mi)`).
   It is the area of THIS map's shape, labelled so, not a historian's estimate, and it is never repeated in the
@@ -149,6 +149,10 @@ grows harder as it goes; the rule is arithmetic, so nobody has to rank fame. The
   new glossary term `Kingdom_of_Israel_(Samaria)`; `Macedonia_(ancient_kingdom)` gained the alias Macedonian Empire,
   and `hs-014` and `hs-103` carry hand Wikipedia links (the plain titles are a disambiguation page and a section
   redirect). Areas re-measured: Zhou 693k km², Mycenaean Greece 72.2k km² (the table had 691k and 70k).
+- **2026-12-31 — five more classical cards**, `hs-105`–`109`. The Seleucid card distinguishes the division
+  of territory after Ipsus in 301 BCE from the later extent under Antiochus III when dependent kingdoms are
+  counted. The Indo-Greek card explains why one name covers several realms. Each card includes a cited table.
+  The current Nanyue outline measures 608,858 km², rounded to 609k km².
 
 ---
 
@@ -232,7 +236,7 @@ Each deck: its running order (the id and the card's answer), then a table of eve
 | `hs-106` | Qin Dynasty | 210 BCE | 2.12M km² |
 | `hs-107` | Graeco-Bactria | 170 BCE | 1.36M km² |
 | `hs-108` | Indo-Greek kingdom | 126 BCE | 786k km² |
-| `hs-109` | Nanyue | 170 BCE | 608k km² |
+| `hs-109` | Nanyue | 170 BCE | 609k km² |
 | `hs-110` | Pontus | 87 BCE | 596k km² |
 | `hs-111` | Chu | 284 BCE | 586k km² |
 | `hs-112` | Carthage | 218 BCE | 463k km² |
