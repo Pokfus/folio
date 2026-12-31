@@ -19264,7 +19264,8 @@ window.GLOSSARY = {
 "Cost_of_the_Petrine_reforms": "",
 "Image_of_Peter_the_Great": "",
 "Ural_ironworks": "",
-"Petrine_cultural_reforms": ""
+"Petrine_cultural_reforms": "",
+"Philosophes": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23993,11 +23994,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nakaz": "30 July 1767",
 "Legislative_Commission": "30 July 1767 – December 1768",
 "Free_Economic_Society": "1765",
-"Secularisation_of_church_lands_in_Russia": "1764",
+"Secularisation_of_church_lands_in_Russia": "26 February 1764",
 "Denis_Diderot": "1713–1784",
 "Grigory_Orlov": "1734–1783",
 "Grigory_Potemkin": "1739–1791",
-"Russo-Turkish_War_(1768–1774)": "1768–1774",
+"Russo-Turkish_War_(1768–1774)": "25 September 1768 – 10 July 1774 (Old Style)",
 "Spiritual_Regulation": "1721",
 "Soul_tax": "1724 – 1887",
 "Decree_on_Single_Inheritance": "1714–1731",
@@ -24035,9 +24036,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Friedland": "1807",
 "Treaties_of_Tilsit": "1807",
 "Continental_System": "1806 – 1814",
-"Battle_of_Chesma": "1770",
-"Treaty_of_Küçük_Kaynarca": "1774",
-"1783_Russian_annexation_of_Crimea": "1783",
+"Battle_of_Chesma": "24–26 June 1770",
+"Treaty_of_Küçük_Kaynarca": "10 July 1774",
+"1783_Russian_annexation_of_Crimea": "8 April 1783",
 "Novorossiya": "1764–1802",
 "Sevastopol": "1783",
 "Russo-Turkish_War_(1787–1792)": "1787–1792",
@@ -28612,7 +28613,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Russian_Baroque": "late 17th century – 1760s",
 "Peter_III_of_Russia": "21 February 1728 – 17 July 1762",
 "Manifesto_on_the_Freedom_of_the_Nobility": "18 February 1762",
-"Coup_of_1762": "28 June 1762"
+"Coup_of_1762": "28 June 1762",
+"Philosophes": "18th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42148,7 +42150,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kunstkamera": ["Peter the Great Museum of Anthropology and Ethnography"],
 "Imperial_Academy_of_Arts": ["Academy of Arts in Saint Petersburg"],
 "Battle_of_Kunersdorf": ["Battle of Kunersdorf"],
-"Enlightened_absolutism": ["enlightened despotism"]
+"Enlightened_absolutism": ["enlightened despotism"],
+"Philosophes": ["philosophe"],
+"Grigory_Orlov": ["Grigori Orlov"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52237,10 +52241,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Peter_III_of_Russia": ["ruler","politics","history","russia"],
 "Manifesto_on_the_Freedom_of_the_Nobility": ["text","law","politics","history","russia"],
 "Coup_of_1762": ["event","politics","history","russia"],
-"Battle_of_Chesma": ["battle","warfare","history","russia","ottoman empire"],
-"Treaty_of_Küçük_Kaynarca": ["event","diplomacy","history","russia","ottoman empire"],
-"1783_Russian_annexation_of_Crimea": ["event","politics","history","russia","crimea"],
-"Novorossiya": ["place","history","russia","ukraine","geography"],
+"Battle_of_Chesma": ["battle","warfare","history","russia","ottoman empire","navy"],
+"Treaty_of_Küçük_Kaynarca": ["event","diplomacy","history","russia","ottoman empire","crimea"],
+"1783_Russian_annexation_of_Crimea": ["event","politics","history","russia","crimea","empire"],
+"Novorossiya": ["place","history","russia","ukraine","empire"],
 "Potemkin_village": ["concept","history","russia","politics","language"],
 "Sevastopol": ["city","history","crimea","navy","geography"],
 "Russo-Turkish_War_(1787–1792)": ["war","warfare","history","russia","ottoman empire"],
@@ -61790,7 +61794,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cost_of_the_Petrine_reforms": ["concept","society","history","russia","taxation"],
 "Image_of_Peter_the_Great": ["concept","memory","history","russia"],
 "Ural_ironworks": ["industry","technology","serfdom","history","russia"],
-"Petrine_cultural_reforms": ["practice","culture","society","history","russia"]
+"Petrine_cultural_reforms": ["practice","culture","society","history","russia"],
+"Philosophes": ["people","philosophy","enlightenment","france","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
