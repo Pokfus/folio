@@ -11,3 +11,9 @@ The plans [expected.json](expected.json) and [supplement.json](supplement.json) 
 The pre-edit integrity check passed all 61 rules on the integrated data. It measured 1,936 and 1,220 crossings at the two coarse levels, zero finest crossings, 264 distinct arc pairs by level and 84,929 one-sided arcs across 517 alive sets. All 12 listed exception keys fired. No threshold change was authorized. The seat check held for 338 of 382 capital facts with 44 known source faults. The integrated glossary check saw 18,805 terms, 784 pending reviews and zero changes. No review was written.
 
 The new source is a single declaration in 5ec064f5d. All 31 years select Cliopatria 3342.0 at 879. Use the complete polygon with ordinary coastal fitting. The original name, seat, interaction and layer controls stay in force.
+
+## Separating integration effects
+
+The [94 merged-checkout controls](integration.csv) used the same saved bytes as the first pass. Across the two runs 34 frames had differences totalling 5,121 pixels. All controls agreed on live ID sets, label IDs, wording and measured boxes, marks, centre owners, current selections, capitals and centre stacks. The empty [detail table](integration-detail.csv) is intentional. Pixel counts include ordinary drawing variability and the surrounding interface.
+
+In the shorter sample, Map was the first World view in 900. On both viewports the undiscovered option started off. In the full matrix that view followed 899 Full, which left the option on. Running [all twelve World views](sequence-plan.json) in the original order [recovered both settings](sequence.csv). The 12 controls differ by just 30 pixels in three images, with no change in live geometry, labels, marks, layers or point results. The difference is reproducible with the same historical data. Both samples remain in the archive.
