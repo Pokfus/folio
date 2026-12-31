@@ -96,7 +96,10 @@ const UNSUPPORTED_DAYS = {
   "cnh-805": { birth: "23 April 1521" },  // Dec 2026: the Dictionary of Ming Biography prints only 1521 (and corrects the death date)
   "cnh-887": { birth: "16 February 538 CE", death: "3 August 597 CE" },  // Dec 2026: only wikis print the days; his biography puts the death in the 11th lunar month
   "jp-065": { birth: "7 February 574 CE" },  // Dec 2026: only wikis print a day, and they disagree on it; the opened sources give 574 at most
-  "jp-089": { birth: "22 September 701 CE" }  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
+  "jp-089": { birth: "22 September 701 CE" },  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
+  "ru-260": { birth: "7 May 1605" },  // Dec 2026: only wikis print the 7th, church lives give 24 May or 3 June; the opened biography says May 1605
+  "ru-265": { "timeline from": "1668-06-22" },  // Dec 2026: no opened source prints the day, and they differ (autumn 1668; troops on the island only in July 1669)
+  "ru-284": { "timeline from": "1698-06-06" }  // Dec 2026: no opened source prints the day the four regiments mutinied; a sermon of the time puts the march between 5 and 11 June
 };
 function lostPrecision(before, after) {
   const findings = [];
@@ -110,6 +113,7 @@ function lostPrecision(before, after) {
   }
   for (const k of ["at", "from", "to"]) {
     if (!before.timeline?.[k] || !after.timeline?.[k]) continue;
+    if (UNSUPPORTED_DAYS[after.id]?.["timeline " + k] === before.timeline[k]) continue;
     if (String(before.timeline[k]).startsWith(after.timeline[k] + "-")) {
       findings.push(["D.precision", "timeline " + k + " was " + before.timeline[k] + ", now " + after.timeline[k]]);
     }

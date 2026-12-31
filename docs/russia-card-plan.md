@@ -4,6 +4,8 @@
 
 **31 Dec 2026:** `ru-101`–`ru-200` are audited (`docs/full-audits/ru-101-200.md`); nine answers changed: `ru-103` Mongol tribute, `ru-110` Teutonic Order, `ru-123` Tokhtamysh–Timur war, `ru-124` breakup of the Golden Horde, `ru-131` move of the metropolitan see to Moscow, `ru-139` white-stone Kremlin, `ru-145` monastic colonisation, `ru-178` Crimean Khanate, `ru-190` Sigismund von Herberstein.
 
+**31 Dec 2026:** `ru-201`–`ru-300` are audited (`docs/full-audits/ru-201-300.md`); 16 answers changed, mostly back to the line's own words: `ru-201` military reforms of Ivan IV, `ru-203` annexation of the Khanate of Kazan, `ru-208` Livonian Order, `ru-218` abolition of the oprichnina, `ru-219` Tsarevich Ivan Ivanovich, `ru-229` founding of the Moscow Patriarchate, `ru-241` Polish occupation of Moscow, `ru-244` First Militia, `ru-245` Minin and Pozharsky, `ru-246` liberation of Moscow in 1612, `ru-248` election of Michael Romanov, `ru-258` enserfment of the Russian peasants, `ru-261` Nikonian reforms, `ru-280` Peter's seizure of power, `ru-289` founding of Saint Petersburg, `ru-290` building of Saint Petersburg. The table of answer terms under "What carried this batch — `ru-201` to `ru-300`" is the record of 2026-11-08 and gives the older ones.
+
 The running order for the `col-42` Russia collection. Every card has a number, a topic and a deck,
 fixed in advance, so the collection can be grown one card at a time across many sessions without
 anyone having to remember where it had got to.
