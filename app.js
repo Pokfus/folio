@@ -48034,11 +48034,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <button class="grade good" data-g="good"><span class="gl">Good</span><span class="gi">${gi("good")}</span><span class="gk">3</span></button>
               <button class="grade easy" data-g="easy"><span class="gl">Easy</span><span class="gi">${gi("easy")}</span><span class="gk">4</span></button>
             </div>
-            ${/* the phone's copy of Undo: the study bar is a scroll above a card that runs several screens,
-                  so on a phone the one way back from a misclicked grade was off screen at the moment it was
-                  wanted. CSS shows this only below 640px and hides the study bar's copy while the grade bar
-                  is up, so no card ever carries two. */""}
-            ${canUndo() ? '<button class="gb-undo" id="undoGradeBar" type="button" title="' + esc(undoLabel()) + ' (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg>Undo</button>' : ""}
           </div>`,
           (g) => doGrade(g)
         );
@@ -48047,8 +48042,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
-        const undoBarBtn = document.getElementById("undoGradeBar");
-        if (undoBarBtn) undoBarBtn.addEventListener("click", undoGrade);
         tourNotify("reveal");   // the walkthrough's "Your first card" step waits for exactly this
       }
 
