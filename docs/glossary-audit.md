@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2516 · ongoing.** 19,052 terms, 678 complete, 373 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2517 · ongoing.** 19,052 terms, 681 complete, 370 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 France cards `fr-001`–`fr-100` each match one glossary entry. The 70 new entries join screening. Of the 30 existing entries, five gain revised prose or references and two gain dates. All 100 have 100–120 words and at least three sources. The Bell Beaker card dates the spread of the pottery while the glossary also covers the end of the culture. The new entry for the Gauls covers the people and the existing Gaul entry covers the territory.
 
@@ -146,7 +146,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-013 at Peter the Great Interrogating the Tsarevich Alexei Petrovich at Peterhof, Phospholipid and Phytosterol. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-013 at Pillars of Ashoka, Pilum and Pink triangle. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1562,3 +1562,7 @@ Checked 100 affected popups with 91 dates and 684 markers per width, 400 rendere
 **31 December 2026 · 1.2516 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Object-012 reassessments finished.** All 39 previously reviewed entries in object-012 have regained approval. Comet tail stays screened. Qualified the Korean interval for the Pensive Bodhisattva and added the museum image to ko-203. Kept the organelle undated on Peroxisome, explained catalase and updated bio-125. Distinguished the Achaemenid period from Alexander’s adoption of court dress in 330 BCE. Checked 15 open glossary references and five paired rows by both citation paths, with six derivative questions at each width.
 
 Of 19,052 entries, 678 are complete, 373 in research, 194 blocked and 17,807 screened only. Objects have 561 complete, 257 in research and 208 screened only. Restored 398 approvals with 499 reassessments left, including 126 blocked. Next in object-013 (10 complete, 29 in research and 1 screened only) are Peter the Great Interrogating the Tsarevich Alexei Petrovich at Peterhof, Phospholipid and Phytosterol.
+
+**31 December 2026 · 1.2517 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Ge’s painting, Phospholipid and Phytosterol.** The gallery dates the painting to 1871 and confirms the sale before the first Wanderers exhibition. Alexei returned on 31 January 1718 Old Style, or 11 February Gregorian. Kept both molecular classes undated, explained differences between the two sides of a membrane and distinguished plant sterols from stanols. Checked ten open glossary references, the illustrations and both readers, including the 1871 row and its derivative question.
+
+Of 19,052 entries, 681 are complete, 370 in research, 194 blocked and 17,807 screened only. Objects have 564 complete, 254 in research and 208 screened only. Restored 401 approvals with 496 reassessments left, including 126 blocked. Next in object-013 (13 complete, 26 in research and 1 screened only) are Pillars of Ashoka, Pilum and Pink triangle.

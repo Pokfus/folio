@@ -25525,10 +25525,10 @@
     ]
   },
   "Peter_the_Great_Interrogating_the_Tsarevich_Alexei_Petrovich_at_Peterhof": {
-    "reviewedOn": "2026-12-26",
-    "digest": "dc076dbd8813f97425dd",
-    "cardDigest": "2e27a594fc396b41fd8c",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "3011337fe623499bbc87",
+    "cardDigest": "a032ba9d71f6ed62aa97",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -25537,30 +25537,50 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "ok",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Matched Tretyakov inventory 2630 to ru-978. Checked Bain for 1718. The journal host failed but Chukcheeva’s publisher PDF confirms 1871 in the text and figure despite 1872 in the abstract. Rejected the later Rybinsk version and the unrelated bronze. No palace pin.",
+    "notes": "Tretyakov inventory 2630 gives 1871, oil on canvas, 134.8 by 172.7 cm. Yudenkova confirms purchase before the Wanderers’ first show. Read the gallery’s account of Ge’s visit to Monplaisir and checked Chukcheeva’s figure and opening text against the misleading 1872 reference. Distinguished the scene from the return on 31 January Old Style or 11 February 1718 Gregorian, Alexei’s death on 7 July Gregorian and the London exhibition of 1873. Matched the dedicated article, shorter card title, checked floor, paper, pose and public domain reproduction on ru-978. A painted scene needs no palace pin.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "dc076dbd8813f97425dd",
+        "cardDigest": "2e27a594fc396b41fd8c",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "ok",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Matched Tretyakov inventory 2630 to ru-978. Checked Bain for 1718. The journal host failed but Chukcheeva’s publisher PDF confirms 1871 in the text and figure despite 1872 in the abstract. Rejected the later Rybinsk version and the unrelated bronze. No palace pin.",
+        "issues": []
+      }
+    ]
   },
   "Phospholipid": {
-    "reviewedOn": "2026-12-26",
-    "digest": "d1ce698f87e833be1861",
-    "cardDigest": "a37c4afe9ac642a4ee3c",
-    "status": "research",
+    "reviewedOn": "2026-12-31",
+    "digest": "a8cbf34f897871744687",
+    "cardDigest": "3fa18fe26a66e5308ceb",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -25569,24 +25589,44 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
     "date": "na",
     "tags": "ok",
     "aliases": "ok",
-    "cards": "ok",
+    "cards": "improved",
     "related": "ok",
-    "notes": "Checked bio-059 against the textbook and Kim and Yoo on the variety of head groups. The Cooper route returned a browser check. Identified the particular choline example and the bent chain in the diagram.",
+    "notes": "Compared the diagram and textbook accounts of a typical glycerol-based phospholipid with Kim and Yoo on head groups, tail diversity and the unequal distribution between layers. Qualified the previous universal claim about two tails and membranes on bio-059. Checked the choline group and the bend in one tail against Explore Biology’s CC BY 4.0 illustration. Checked the article, plural alias, adjacent membrane terms and both readers. No date or location for this class of molecules.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "d1ce698f87e833be1861",
+        "cardDigest": "a37c4afe9ac642a4ee3c",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "ok",
+        "related": "ok",
+        "notes": "Checked bio-059 against the textbook and Kim and Yoo on the variety of head groups. The Cooper route returned a browser check. Identified the particular choline example and the bent chain in the diagram.",
+        "issues": []
+      }
+    ]
   },
   "Photosystem": {
     "reviewedOn": "2026-12-26",
@@ -25614,10 +25654,10 @@
     "issues": []
   },
   "Phytosterol": {
-    "reviewedOn": "2026-12-26",
-    "digest": "21a24df97acb980ecce2",
+    "reviewedOn": "2026-12-31",
+    "digest": "fca78c51f1d5b3abc7d9",
     "cardDigest": null,
-    "status": "research",
+    "status": "complete",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -25626,7 +25666,7 @@
     "wiki": "ok",
     "image": "improved",
     "imageCheck": "ok",
-    "imageChange": "added",
+    "imageChange": "metadata",
     "atlas": "ok",
     "window": "na",
     "windowChange": "na",
@@ -25635,15 +25675,35 @@
     "aliases": "ok",
     "cards": "na",
     "related": "ok",
-    "notes": "Checked the comparison with cholesterol against the plant sterol review and Jordá and Puig’s distinction from fungal sterols. Used Mysid’s specific sitosterol structure. No therapeutic claims inferred from dietary intake.",
+    "notes": "Compared Shen on plant membranes and food sources with Jordá and Puig on ergosterol and the Linus Pauling Institute on the nutritional convention including stanols. Kept absorption distinct from intake. Checked the double bond and hydroxyl group of beta-sitosterol against Mysid’s public domain structure, the article, plant sterol alias, linked sterols and absence of a paired card. No date or Atlas feature for the chemical class.",
     "issues": [],
-    "reassessment": {
-      "opened": "2026-12-27",
-      "previousStatus": "complete",
-      "needs": [
-        "third work"
-      ]
-    }
+    "history": [
+      {
+        "reviewedOn": "2026-12-26",
+        "digest": "21a24df97acb980ecce2",
+        "cardDigest": null,
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "ok",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "added",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "na",
+        "related": "ok",
+        "notes": "Checked the comparison with cholesterol against the plant sterol review and Jordá and Puig’s distinction from fungal sterols. Used Mysid’s specific sitosterol structure. No therapeutic claims inferred from dietary intake.",
+        "issues": []
+      }
+    ]
   },
   "Pillars_of_Ashoka": {
     "reviewedOn": "2026-12-26",
