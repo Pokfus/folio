@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-31T04:13:23.383Z",
+ "generated": "2026-12-31T12:55:05.963Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 698,
  "sources": [
@@ -707,6 +707,36 @@ window.ATLAS_CREDITS = {
        "series": "valencia",
        "date": "2026-12-29",
        "what": "Keep only Cliopatria 4727.0 for the lordship of Rodrigo Díaz and Jimena before the evacuation.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "australia",
+       "date": "2026-12-31",
+       "what": "Australia from 1975. Omit the islands of Papua New Guinea and the component at the northern tip of New Zealand.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "france_fifth_republic",
+       "date": "2026-12-31",
+       "what": "France, 1963–2021. Omit Algeria, the Berlin and Rhine occupation areas, Djibouti and outlying Comoros components from the French state outline.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "portugal_republic",
+       "date": "2026-12-31",
+       "what": "Portugal from 2000. Omit Macau after the 1999 handover.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "uk_modern",
+       "date": "2026-12-31",
+       "what": "United Kingdom, 1969–2021. Omit the separate Gulf protectorates, Oman and Berlin occupation sector from the UK state outline.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "united_states",
+       "date": "2026-12-31",
+       "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],

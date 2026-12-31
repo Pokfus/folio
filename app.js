@@ -2461,7 +2461,20 @@
     "wh-849": ["Plantations_in_the_American_South"], "wh-852": ["Historiē", "State_of_Palestine"], "wh-853": ["Botany"], "wh-854": ["Heka_(god)"],
     "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"],
     "wh-873": ["Apis_(deity)"], "wh-876": ["Tide"], "wh-879": ["Via_Sacra"], "wh-886": ["Georgetown,_Guyana"],
-    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"]
+    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"],
+    "wh-906": ["Montu", "Root"], "wh-908": ["Hyakushō_ikki"], "wh-911": ["Mixed_government"], "wh-914": ["Marriage_bar"], "wh-916": ["Eastern_Front_(World_War_I)", "Historiē", "Marco_Polo"],
+    "wh-920": ["Historiē"], "wh-922": ["Historiē", "Tide"], "wh-924": ["Montu", "Saving"], "wh-925": ["Roman_censor", "Plant"], "wh-927": ["Jingwei", "Marco_Polo"],
+    "wh-933": ["Tide", "Armour"], "wh-935": ["Tin", "Plant"],
+    "wh-938": ["Eastern_Front_(World_War_I)"], "wh-939": ["Leaf"], "wh-940": ["Roman_censor"], "wh-943": ["State_of_Palestine"], "wh-945": ["Hanseatic_League"],
+    "wh-946": ["The_Holocaust", "Root"], "wh-947": ["Dog", "Fruit"], "wh-951": ["Root"], "wh-952": ["Roman_censor"], "wh-953": ["Fruit"],
+    "wh-954": ["Republic_of_China_(1912–1949)"], "wh-957": ["Leaf"],
+    "wh-902": ["Plant"], "wh-909": ["Plant"], "wh-918": ["Firm_(economics)"], "wh-923": ["Leaf"],
+    "wh-960": ["Roman_censor", "Utility"], "wh-962": ["Talent_(measurement)"], "wh-966": ["Root"], "wh-968": ["Historiē", "Chōnin", "Firm_(economics)", "Roman_censor"], "wh-969": ["Roman_censor"],
+    "wh-975": ["Round_Table_Conferences_(India)", "Eurasia", "Madurai"],
+    "wh-986": ["Roman_censor"], "wh-988": ["Kohl_(cosmetics)"], "wh-989": ["Root", "Leaf"], "wh-990": ["Leaf"],
+    "wh-976": ["State_of_Palestine"], "wh-977": ["Ancient_Egypt"], "wh-994": ["Somatosensory_system", "Congo_River"],
+    "wh-979": ["Congo_River"], "wh-980": ["Supreme_Council_for_the_Direction_of_the_War", "Ancient_Egypt"],
+    "wh-996": ["Leaf"], "wh-997": ["Ancient_Egypt"], "wh-998": ["Somatosensory_system"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the

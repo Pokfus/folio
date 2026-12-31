@@ -893,95 +893,106 @@ Filled batch by batch, from the source each row names.
 | Bolsheviks: split / Prague conference / took power / renamed | July – August 1903 / January 1912 / 25 October (Old Style) = 7 November 1917 / 8 March 1918 CE | Koenker; Coombs; Rabinowitch; the Seventh Congress (`wh-898`) |
 | Russian Civil War: main war / Whites stopped at Orel / Kronstadt crushed / dead | May 1918 – November 1920 (wider count October 1917 – 1922) / October 1919 / 18 March 1921 CE / 7–10 million in 1917–21, an estimate | Raleigh; Frame; Kopisto; von Geldern (`wh-899`) |
 | Soviet Union: founded / constitution / war dead / Sputnik 1 / Gorbachev resigned / dissolved | 30 December 1922 / 31 January 1924 / 26–27 million in 1941–45 / 4 October 1957 / 25 December 1991 / 26 December 1991 CE | Siegelbaum; Brainerd; NASA; Encyclopedia of Ukraine; Office of the Historian (`wh-900`) |
-| Joseph Stalin: general secretary / died | 1922 / 5 March 1953 CE | the *Encyclopedia of Ukraine*; Siegelbaum (`wh-901`); no birth date, no source read settles it |
-| Five-year plans: first plan / declared fulfilled / second plan | 1928 – 1932 / 7 January 1933 / 1933 – 1937 CE | Siegelbaum; Stalin's report; the resolution of January 1932 (`wh-902`) |
-| Holodomor: famine / exit from Ukraine and the Kuban banned | 1932 – 1933 / 22 January 1933 CE | Klid and Makuch; Werth (`wh-903`) |
-| Great Purge: Kirov killed / Order 00447 / height | 1 December 1934 / 30 July 1937 / 1936 – 1938 CE | Siegelbaum; Werth (`wh-904`) |
-| Weimar Republic: proclaimed / constitution signed / ended | 9 November 1918 / 11 August 1919 / 30 January 1933 CE | the German Historical Institute; the Weimar constitution (`wh-905`) |
-| German hyperinflation: span (Brunnermeier and others) / Rentenmark issued | July 1922 – November 1923 / 15 November 1923 CE | the 2024 preprint; Kunzel, LeMO (`wh-906`) |
-| Wall Street Crash: Dow peak / Black Thursday / Black Tuesday / Dow low | 3 September 1929 / 24 October 1929 / 29 October 1929 / 8 July 1932 CE | the Federal Reserve history; the Senate (`wh-907`) |
-| Great Depression: began / low point / ended (Federal Reserve) | August 1929 / March 1933 / 1941 CE | Richardson, Federal Reserve History (`wh-908`) |
-| New Deal: pledged / bank holiday / Recovery Act / Social Security | 2 July 1932 / 6 March 1933 / 16 June 1933 / August 1935 CE | Roosevelt's speech; the Federal Reserve history; the National Archives (`wh-909`) |
-| Benito Mussolini: born / in power / died | 29 July 1883 / 1922 – 1943 / 28 April 1945 CE | Gentile, *Dizionario Biografico*; the Holocaust Museum (`wh-911`) |
-| Adolf Hitler: born / chancellor / died | 20 April 1889 / 30 January 1933 / 30 April 1945 CE | the Holocaust Museum; the National WWII Museum (`wh-912`) |
-| Nazi seizure of power: appointed / Enabling Act / one-party law / complete | 30 January 1933 / 23 March 1933 / 14 July 1933 / August 1934 CE | the Holocaust Museum; GHDI; the Nuremberg judgment (`wh-913`) |
-| Nuremberg Laws: announced / Jew defined | 15 September 1935 / 14 November 1935 CE | the Holocaust Museum; GHDI (`wh-914`) |
-| Second World War: began, Asia / began, Europe / ended, Europe / ended, Asia | 7 July 1937 / 1 September 1939 / 8 May 1945 (Reims 7 May) / 2 September 1945 CE | the State Department; the Holocaust Museum; Avalon (`wh-916`) |
-| Molotov-Ribbentrop Pact: dated / ended / declared void | 23 August 1939 / 22 June 1941 / December 1989 CE | Avalon; the German record of the talks; the Baltic Way form (`wh-917`) |
-| Invasion of Poland: German attack / Soviet attack / last surrender | 1 September 1939 / 17 September 1939 / 6 October 1939 CE | the Holocaust Museum (`wh-918`) |
-| Battle of France: attack began / Meuse crossed / Paris fell / armistice signed | 10 May 1940 / 13 May 1940 / 14 June 1940 / 22 June 1940 CE | House; Koch; the Compiègne armistice (`wh-920`) |
-| Dunkirk evacuation: Operation Dynamo | 26 May – 4 June 1940 CE | Ramsay's despatch; Ellis (`wh-921`) |
-| Battle of Britain: British dating / Eagle Day | 10 July – 31 October 1940 / 13 August 1940 CE | Collier; Boog (`wh-922`); Dowding dates it differently, see the card |
-| The Blitz: began / Coventry raid / worst raid on London | 7 September 1940 / 14 November 1940 / 10 – 11 May 1941 CE | the RAF Museum; Collier (`wh-923`) |
-| Operation Barbarossa: Directive 21 / launched / Soviet counter-attack | 18 December 1940 / 22 June 1941 / 6 December 1941 CE | Hitler's directive; the Holocaust Museum (`wh-924`) |
+| Joseph Stalin: born / general secretary / died | 18 December 1878 (6 December Old Style; official birthday 21 December 1879) / 3 April 1922 / 5 March 1953 CE | Pisch, from the seminary records; Coombs; the *Encyclopedia of Ukraine* (`wh-901`) |
+| Five-year plans: first plan / declared fulfilled / second plan | 1928 – 1932 / 7 January 1933 / 1933 – 1937 CE | Gregory; Stalin’s report; Cadioli (`wh-902`) |
+| Holodomor: famine / exit from Ukraine and the Kuban banned | 1932 – 1933 / 22 January 1933 CE; 3.9 million extra deaths in Ukraine, estimates 2.6 to 5 million | Klid and Makuch; Werth; Levchuk et al. (`wh-903`) |
+| Great Purge: show trials / Order 00447 / mass operations halted | August 1936 – March 1938 / 30 July 1937 / 17 November 1938 CE; 681,692 shot in police records of 1937–38 | Werth; Martin; Whitewood (`wh-904`) |
+| Weimar Republic: proclaimed / constitution signed, in force / ended | 9 November 1918 / 11 August 1919, 14 August 1919 / 30 January 1933 CE | Jensen; the Weimar constitution (`wh-905`) |
+| German hyperinflation: span (over 50% a month) / Ruhr occupied / Rentenmark issued | July 1922 – November 1923 / January 1923 / 15 November 1923 CE | Brunnermeier and others 2024; Kunzel, LeMO (`wh-906`) |
+| Wall Street Crash: Dow peak / Black Thursday / Black Tuesday / Dow low | 3 September 1929 / 24 October 1929 / 29 October 1929 / 8 July 1932 CE | the Federal Reserve history; Smith 2026 (`wh-907`) |
+| Great Depression: began / low point (United States) / ended (American dating) | August 1929 / March 1933 / 1941 CE; western European low 1932 | Richardson, Federal Reserve History; Klein and Otsu 2022 (`wh-908`) |
+| New Deal: name / bank holiday / Recovery Act / Social Security Act / minimum wage law | 2 July 1932 / 6 March 1933 / 16 June 1933 / 14 August 1935 / 25 June 1938 CE | Roosevelt’s speech; Jabaily; National Archives; CRS R42713 (`wh-909`) |
+| Fascism: first movement / power in Italy / invasion of Ethiopia | 1919 / October 1922 / 3 October 1935 CE | Forlenza 2026; Holocaust Encyclopedia; Buelli 2023 (`wh-910`) |
+| Benito Mussolini: born / Fascism founded / in power / died | 29 July 1883 / 23 March 1919 / 31 October 1922 – 25 July 1943 / 28 April 1945 CE | Gentile, *Dizionario Biografico*; the Holocaust Museum (`wh-911`) |
+| Adolf Hitler: born / chancellor / Führer / died | 20 April 1889 / 30 January 1933 / 2 August 1934 / 30 April 1945 CE | the Holocaust Museum; Kurlander 2021; Goeschel 2023 (`wh-912`) |
+| Nazi seizure of power: Hitler appointed / Enabling Act / one legal party / completed | 30 January 1933 / 23 March 1933 / 14 July 1933 / 2 August 1934 CE | German Bundestag; the Nuremberg judgment; Goeschel 2023 (`wh-913`) |
+| Nuremberg Laws: announced / Jew defined | 15 September 1935 / 14 November 1935 CE | GHDI; Lenaerts 2012; the Holocaust Museum (`wh-914`) |
+| Appeasement: naval agreement / Rhineland / Munich / Prague occupied | June 1935 / 7 March 1936 / 29–30 September 1938 / 15 March 1939 CE | the Holocaust Museum; Trubowitz and Harris 2015 (`wh-915`) |
+| Second World War: began, Asia / began, Europe / ended, Europe / ended, Asia | 7 July 1937 / 1 September 1939 / 8 May 1945 / 2 September 1945 CE | the State Department; the Holocaust Museum; Avalon (`wh-916`) |
+| Molotov-Ribbentrop Pact: dated / ended / condemned | 23 August 1939 (protocol settled in the night of 23–24 August) / 22 June 1941 / 24 December 1989 CE | Avalon; the Holocaust Museum; Cienciala 2003 (`wh-917`) |
+| Invasion of Poland: German attack / Soviet attack / last surrender | 1 September 1939 / 17 September 1939 / 6 October 1939 CE | the Holocaust Museum; Kennedy 1956 (`wh-918`) |
+| Blitzkrieg: early printed use / chief success / failure outside Moscow | October 1938 / 1940 / December 1941 CE | Citino 2011; the Holocaust Museum (`wh-919`) |
+| Battle of France: attack began / Meuse crossed / Paris fell / armistice signed / in force | 10 May 1940 / 13 May 1940 / 14 June 1940 / 22 June 1940 / 25 June 1940 CE | House; the Holocaust Museum; the German report of July 1940 (`wh-920`) |
+| Dunkirk evacuation: Operation Dynamo | 26 May – 4 June 1940 CE | Ellis; English Heritage (`wh-921`) |
+| Battle of Britain: British dating / Eagle Day | 10 July – 31 October 1940 / 13 August 1940 CE | Collier; Boog (`wh-922`); Dowding and German historians date it differently |
+| The Blitz: began / Coventry raid / last great raid on London | 7 September 1940 / 14 – 15 November 1940 / 10 – 11 May 1941 CE | Collier; Titmuss for the dead (`wh-923`); a last raid on Birmingham followed on 16 May |
+| Operation Barbarossa: directive / invasion / Soviet counter-attack | 18 December 1940 / 22 June 1941 / 5 December 1941 CE | Directive No. 21; USHMM; Murray (`wh-924`); others date the counter-offensive from 6 December |
 | Siege of Leningrad: besieged / corridor opened | 8 September 1941 – 27 January 1944 / January 1943 CE | Bidlack; Ziemke (`wh-925`) |
-| Battle of Stalingrad: start (Soviet) / city bombed / encircled / surrendered | 17 July 1942 / 23 August 1942 / 19 – 23 November 1942 / 31 January – 2 February 1943 CE | Ziemke; Siegelbaum (`wh-926`) |
-| Second Sino-Japanese War: began / Tribunal's start / ended | 7 July 1937 / 18 September 1931 / 2 September 1945 CE | the Tokyo judgment; Reed (`wh-927`) |
-| Nanjing Massacre: city fell / tribunal's span / Kasahara's span | 13 December 1937 / 13 December 1937 – early February 1938 / 4 December 1937 – 28 March 1938 CE | the Tokyo judgment; Yoshida (`wh-928`) |
-| Attack on Pearl Harbor: fleet sailed / attacked | 26 November 1941 / 7 December 1941 CE | the Strategic Bombing Survey; Matloff (`wh-929`) |
-| Pacific War: began (Tokyo's date) / Potsdam terms accepted / surrender signed | 8 December 1941 / 14 August 1945 / 2 September 1945 CE | JACAR; Avalon (`wh-930`) |
-| Battle of Midway: first contact / carriers hit / Yorktown sunk | 3 June 1942 / 4 June 1942 / 7 June 1942 CE | Nimitz's report; the National WWII Museum (`wh-931`) |
-| North African campaign: Italy invades Egypt / Rommel lands / Torch landings / last surrender | 13 September 1940 / 11 February 1941 / 8 November 1942 / 13 May 1943 CE | the National Army Museum; Alexander's despatch (`wh-932`) |
-| Second Battle of El Alamein | 23 October – 4 November 1942 CE | the National Army Museum; Alexander (`wh-933`) |
-| The Holocaust (Holocaust Museum's span) | 1933 – 1945 CE | the Holocaust Museum (`wh-934`) |
-| Auschwitz: first prisoners / gassing began / liberated | 14 June 1940 / March 1942 / 27 January 1945 CE | the Holocaust Museum, Key Dates (`wh-935`) |
-| Normandy landings: landings / campaign (Canadian War Museum) | 6 June 1944 / 6 June – 21 August 1944 CE | the National Army Museum; the Canadian War Museum (`wh-937`) |
-| Battle of the Bulge: began / Bastogne relieved / end (National WWII Museum) | 16 December 1944 / 26 December 1944 / 25 January 1945 CE | the National WWII Museum; Cole (`wh-938`) |
-| Battle of Berlin | 16 April – 2 May 1945 CE | Ziemke; the Holocaust Museum (`wh-939`) |
-| Atomic bombings: Hiroshima / Nagasaki | 6 August 1945 / 9 August 1945 CE | the National Archives; Truman's statement (`wh-940`) |
-| Surrender of Japan: terms accepted / broadcast / instrument signed | 14 August 1945 / 15 August 1945 / 2 September 1945 CE | Truman's news conference; Avalon (`wh-941`) |
-| Nuremberg trials: tribunal made / main trial / later trials | 8 August 1945 / 20 November 1945 – 1 October 1946 / December 1946 – April 1949 CE | the London Agreement; the Nuremberg municipal museum (`wh-942`); the Holocaust Museum gives April 1948 for the end of the later trials |
-| Displaced persons: DP camps | 1945 – 1952 CE | the Holocaust Museum (`wh-943`) |
-| United Nations: Charter signed / in force | 26 June 1945 / 24 October 1945 CE | the UN San Francisco page (`wh-944`) |
-| Universal Declaration of Human Rights: adopted | 10 December 1948 CE | the General Assembly record A/PV.183 (`wh-945`) |
-| Cold War: State Department span / Orwell's essay / Bush's declaration | 1947 – 1989 / 19 October 1945 / 25 December 1991 CE | the State Department; Orwell Foundation; American Presidency Project (`wh-946`); the card says historians date it differently |
-| Truman Doctrine: announced / Senate vote / House vote / signed | 12 March 1947 / 22 April 1947 / 9 May 1947 / 22 May 1947 CE | Truman's address; FRUS (`wh-948`) |
-| Marshall Plan: proposed / Act signed | 5 June 1947 / 3 April 1948 CE | the Marshall Foundation (`wh-949`) |
-| Berlin Blockade: blockade / airlift / Western currency | 24 June 1948 – 12 May 1949 / 26 June 1948 – 30 September 1949 / 20 June 1948 CE | Miller; the four-power communiqué, FRUS (`wh-950`) |
-| NATO: signed / in force | 4 April 1949 / 24 August 1949 CE | the North Atlantic Treaty; Truman's address (`wh-951`) |
-| Warsaw Pact: signed / military cooperation ended / protocol signed | 14 May 1955 / 25 February 1991 / 1 July 1991 CE | the treaty; Czarnecka; the protocol (`wh-952`); the protocol took effect in 1993 by one page |
-| Chinese Communist Revolution (the party's account) | 1921 – 1949 CE | the 1981 resolution (`wh-953`) |
-| Mao Zedong: born / died | 1893 / 9 September 1976 CE | Snow; *Peking Review* (`wh-954`) |
-| Korean War: began / armistice | 25 June 1950 / 27 July 1953 CE | FRUS; the Armistice Agreement (`wh-955`); 24 June in Washington |
-| Nuclear arms race: Soviet A-bomb / US thermonuclear test / FAS peak / INF signed | 29 August 1949 / 1 November 1952 / 1986 / 8 December 1987 CE | the Department of Energy history; FAS (`wh-956`) |
-| Hungarian Revolution: began / neutrality declared / Soviet attack | 23 October 1956 / 1 November 1956 / 4 November 1956 CE | the UN Special Committee; the cabinet minutes (`wh-958`) |
-| Berlin Wall: ordered / stood | 12 August 1961 / 13 August 1961 – 9 November 1989 CE | the Council of Ministers' resolution; the Berlin Wall Foundation (`wh-959`) |
-| Cuban Revolution: Moncada / landing / Batista fled / socialism (in Castro's speech) | 26 July 1953 / 2 December 1956 / 1 January 1959 / 1 May 1961 CE | Castro; Guevara; FRUS (`wh-960`) |
-| Cuban Missile Crisis: Soviet warheads (National Security Archive) / photographed / US "thirteen days" / quarantine ended | 4 October – 1 December 1962 CE / 14 October 1962 CE / 16 – 28 October 1962 CE / 20 November 1962 CE | the Archive; FRUS; the Kennedy Library (`wh-961`); the Washington count, Moscow seven hours ahead |
-| Space Race (usual start) | 4 October 1957 CE | the State Department's Office of the Historian (`wh-962`) |
-| Apollo 11: launched / landed / first step / splashdown | 16 July 1969, 13:32 UTC / 20 July 1969, 20:17 UTC / 21 July 1969, 02:56 UTC / 24 July 1969, 16:50 UTC | the Mission Report; NASA (`wh-963`); 20 July on the report's Eastern clock |
-| Vietnam War: US legal start / Tonkin vote / peace signed / fall of Saigon | 1 November 1955 / 7 August 1964 / 27 January 1973 / 30 April 1975 CE | the statute; the National Archives; the Agreement (`wh-964`); no single start date exists |
-| Prague Spring: Dubček elected / Action Programme / invasion / Moscow Protocol | January 1968 / 5 April 1968 / 20 – 21 August 1968 / 26 August 1968 CE | Kramer; the Programme; FRUS; the Czech Academy's edition (`wh-965`) |
-| Détente (State Department span) / ABM Treaty / Basic Principles / Final Act | 1969 – 1979 / 26 May 1972 / 29 May 1972 / 1 August 1975 CE | Office of the Historian; the texts (`wh-966`); no single beginning or end |
-| Great Leap Forward: campaign / famine | 1958 – 1960 / 1959 – 1961 CE | the 1981 resolution; Meng, Qian and Yared (`wh-967`) |
-| Cultural Revolution: dated by the Party / most killings | May 1966 – October 1976 / 1968 – 1971 CE | the 1981 resolution; Walder and Su (`wh-968`) |
-| Soviet–Afghan War: began (US view) / entry (UN) / Accords signed / troops out | 24 December 1979 / 27 December 1979 / 14 April 1988 / 15 February 1989 CE | State Department history; the UN history; Pravda (`wh-969`) |
-| Fall of the Berlin Wall: border opened | 9 November 1989 CE | Hertle; the CWIHP Bulletin (`wh-970`) |
-| Indian independence movement: the Museum's start / dominions set up | 1857 / 15 August 1947 CE | the National Army Museum; the Indian Independence Act (`wh-972`); the movement has no agreed start |
-| Mahatma Gandhi: lived | 2 October 1869 – 30 January 1948 CE | the Collected Works editors; the Nobel page (`wh-973`) |
-| Partition of India: plan announced / Act passed / Award dated / dominions set up | 3 June 1947 / 18 July 1947 / 12 August 1947 / 15 August 1947 CE | the plan; the Act; the Boundary Commission's Award (`wh-974`) |
-| Indonesian National Revolution: proclaimed / recognised | 17 August 1945 / 27 December 1949 CE | Library of Congress; the Round Table charter (`wh-975`) |
-| Suez Crisis: nationalised / Israel attacked / ceasefire / last withdrawal | 26 July 1956 / 29 October 1956 / 6 November 1956 / 8 March 1957 CE | FRUS; Hansard; the protocol (`wh-977`) |
-| Algerian War: began / Évian Accords / referendum / independence day | 1 November 1954 / 18 March 1962 / 1 July 1962 / 5 July 1962 CE | the Front's proclamation; the Accords; the UN resolution (`wh-978`) |
-| Year of Africa: independences / joined the UN | 1 January – 28 November 1960 / 20 September – 7 October 1960 CE | CBC; the UN's list (`wh-979`) |
-| Kwame Nkrumah: born / independence / overthrown / died | 1909 / 6 March 1957 / 24 February 1966 / 27 April 1972 CE | the Schomburg guide; Hansard (`wh-980`); the day of birth is disputed, the line gives the year |
-| Non-Aligned Movement: first summit (Belgrade) / Lusaka summit | September 1961 / September 1970 CE | the State Department; Stubbs (`wh-981`) |
-| Apartheid (policy began / Acts in force / ended, Dugard) | 26 May 1948 / 7 July 1950 / 1990 CE | the Truth and Reconciliation Commission; the Acts; Dugard (`wh-982`) |
-| Nelson Mandela: born / sentenced / released / inaugurated | 18 July 1918 / 12 June 1964 / 11 February 1990 / 10 May 1994 CE | the Nobel biography; the UN edition (`wh-983`); the Rivonia conviction was on 11 June |
-| Iranian Revolution: span / Shah left / government fell / referendum | 1978 – 1979 / 16 January 1979 / 11 February 1979 / 30 – 31 March 1979 CE | the State Department; the referendum record (`wh-984`); the republic was declared on 1 April |
-| Ujamaa: pamphlet / Arusha Declaration | April 1962 / 5 February 1967 CE | Nyerere's pamphlet; the Declaration (`wh-985`) |
-| Tiananmen Square protests: began / martial law / crackdown | 15 April 1989 / 20 May 1989 / 3 – 4 June 1989 CE | the State Department; Calhoun (`wh-986`); Calhoun dates martial law at midnight on 19 May |
-| Dissolution of the Soviet Union: coup attempt / Minsk agreement / Gorbachev resigned / declared ended | 19 – 21 August 1991 / 8 December 1991 / 25 December 1991 / 26 December 1991 CE | the speech; the Council of the Republics' declaration (`wh-987`) |
-| German reunification: treaty / Two Plus Four / unified | 31 August 1990 / 12 September 1990 / 3 October 1990 CE | the treaties (`wh-988`) |
-| European Union: created / Maastricht signed | 1 November 1993 / 7 February 1992 CE | the European Parliament fact sheets; Craig (`wh-989`) |
-| Reform and opening up: plenum / zones approved | 18 – 22 December 1978 / 26 August 1980 CE | the communiqué; the regulations (`wh-990`) |
-| Yugoslav Wars: fought / Srebrenica / Dayton signed / NATO air war | 1991 – 2001 / July 1995 / 14 December 1995 / 24 March – 10 June 1999 CE | the tribunal; the ICJ; OHR; NATO (`wh-991`) |
-| Rwandan genocide: dated by the ICTR / tribunal set up / Akayesu verdict | 6 April – 17 July 1994 / 8 November 1994 / 2 September 1998 CE | the appeals judges' judicial notice; the UN outreach page ends it on 4 July (`wh-992`) |
-| Internet: first message / TCP/IP switch | 29 October 1969 / 1 January 1983 CE | Kleinrock; RFC 801; the Internet Society (`wh-994`) |
-| September 11 attacks | 11 September 2001 CE | the Commission (`wh-995`) |
-| War on terror: Bush's address to Congress | 20 September 2001 CE | the address (`wh-996`) |
-| Arab Spring: self-immolation / Ben Ali fled / Mubarak resigned / Libya mandate | 17 December 2010 / 14 January 2011 / 11 February 2011 / 17 March 2011 CE | UN texts (`wh-997`) |
-| COVID-19 pandemic: reported to WHO / called pandemic / emergency ended | 31 December 2019 / 11 March 2020 / 5 May 2023 CE | WHO (`wh-999`) |
+| Battle of Stalingrad: start (Soviet) / city bombed / encircled / surrendered | 17 July 1942 / 23 August 1942 / 19 – 23 November 1942 / 31 January – 2 February 1943 CE | Ziemke; Bondarenko; Deutsches Historisches Museum (`wh-926`) |
+| Second Sino-Japanese War: began / Tribunal’s start / ended | 7 July 1937 / 18 September 1931 / 2 September 1945 CE | the Tokyo judgment; Reed; Matson (`wh-927`) |
+| Nanjing Massacre: city fell / tribunal’s span | 13 December 1937 / 13 December 1937 – early February 1938 CE | the Tokyo judgment; Askew (`wh-928`) |
+| Attack on Pearl Harbor: fleet sailed / attacked | 26 November 1941 / 7 December 1941 CE (8 December in Japan) | the congressional inquiry; Morton (`wh-929`) |
+| Pacific War: began / Potsdam terms accepted / surrender signed | 7 December 1941 (8 December in Asia) / 14 August 1945 / 2 September 1945 CE | Morton; Frank; Avalon (`wh-930`) |
+| Battle of Midway: battle / carriers hit / Yorktown sunk | 4 – 7 June 1942 / 4 June 1942 / 7 June 1942 CE (the first contact, with the invasion transports, was on 3 June) | Nimitz’s report; Cox, H-Gram 006; Judge 2011 (`wh-931`) |
+| North African campaign: Italy declares war / invades Egypt / Alamein won / last surrender | 10 June 1940 / 13 September 1940 / 4 November 1942 / 13 May 1943 CE (dated from the invasion of Egypt, as in `ww2-569`) | Playfair 1954; Hammond 2013; Alexander’s despatch; Howe 1957 (`wh-932`) |
+| Second Battle of El Alamein | 23 October – 4 November 1942 CE (some works count the pursuit, to 11 November) | Playfair 1966; Alexander’s despatch; O’Connor 2020 (`wh-933`) |
+| The Holocaust (persecution and murder; mass murder from June 1941) | 1933 – 1945 CE | the Holocaust Museum; Burzlaff 2026 on the narrower and wider spans (`wh-934`) |
+| Auschwitz: first prisoners / mass gassing at Birkenau / liberated | 14 June 1940 / March 1942 / 27 January 1945 CE | the Holocaust Museum; Dąbrowski 2020 (`wh-935`) |
+| Resistance movements: span / Kragujevac shootings / Warsaw ghetto rising | 1937–1945 / 19–21 October 1941 / April–May 1943 CE | Kochanski 2022; Esherick 2017; Tomanić 2020; USHMM (`wh-936`) |
+| Normandy landings: landings / campaign | 6 June 1944 / 6 June – 21 August 1944 CE | the National Army Museum; the Canadian War Museum (`wh-937`) |
+| Battle of the Bulge: began / Bastogne relieved / German line restored | 16 December 1944 / 26 December 1944 / 28 January 1945 CE | Cole 1965; MacDonald 1973; the US National Archives (`wh-938`) |
+| Battle of Berlin: began / city surrounded / Hitler’s suicide / city surrendered | 16 April / 25 April / 30 April / 2 May 1945 CE | Ziemke 1968; Sokolov 2023 for the official count of 81,116 killed or missing (`wh-939`) |
+| Atomic bombings: Hiroshima / Nagasaki / surrender broadcast | 6 August 1945 / 9 August 1945 / 15 August 1945 CE | US Department of Energy; Hasegawa 2007 (`wh-940`) |
+| Surrender of Japan: demanded / first offer / terms accepted / broadcast / instrument signed | 26 July 1945 / 10 August 1945 / 14 August 1945 / 15 August 1945 / 2 September 1945 CE | Potsdam Declaration; National Security Archive; Bix; Avalon (`wh-941`) |
+| Nuremberg trials: tribunal made / main trial / executions / later trials | 8 August 1945 / 20 November 1945 – 1 October 1946 / 16 October 1946 / 1946 – 1949 CE | the Charter; the Holocaust Museum (which gives April 1948 for the end of the later trials); Caldwell (`wh-942`) |
+| Displaced persons: estimate / returned / International Refugee Organization / emigrated | May 1945 / September 1945 / July 1947 / end of 1951 CE | the Arolsen Archives (`wh-943`) |
+| United Nations: Charter signed / in force / 193rd member | 26 June 1945 / 24 October 1945 / 2011 CE | the UN San Francisco and membership pages (`wh-944`) |
+| Universal Declaration of Human Rights: adopted / two covenants adopted / in force | 10 December 1948 / 1966 / 1976 CE | the General Assembly record A/PV.183; Harvard working paper RWP09-024 (`wh-945`) |
+| Cold War: phrase in Orwell / customary start / customary end / Bush’s declaration | 19 October 1945 / 1947 / 1991 / 25 December 1991 CE | Orwell Foundation; Menand 2023; American Presidency Project (`wh-946`); other spans start in 1917 or 1945 or end in 1989 |
+| Iron Curtain: Snowden’s use / Churchill’s telegram / Fulton speech / Hungary opens its border | 1920 / 12 May 1945 / 5 March 1946 / 11 September 1989 CE | Haerpfer; <i>FRUS</i>; Churchill Society; National Security Archive (`wh-947`) |
+| Truman Doctrine: announced / law signed / Stalin tells the Yugoslavs to end the Greek rising | 12 March 1947 / 22 May 1947 / February 1948 CE | Truman’s address; Public Law 75; Horncastle 2016 (`wh-948`) |
+| Marshall Plan: proposed / Act signed / agency closed / last funds | 5 June 1947 / 3 April 1948 / end of 1951 / 30 June 1952 CE | Marshall’s speech; Public Law 472; CRS R45079 (`wh-949`) |
+| Berlin Blockade: blockade / airlift / Western currency | 24 June 1948 – 12 May 1949 / 26 June 1948 – 30 September 1949 / 20 June 1948 CE | Miller 1998; the four-power communiqué, FRUS (`wh-950`) |
+| NATO: treaty signed / Article 5 invoked / 32nd member | 4 April 1949 / 12 September 2001 / 7 March 2024 CE | the North Atlantic Treaty; Szenes 2024; NATO member page (`wh-951`) |
+| Warsaw Pact: signed / invasion of Czechoslovakia / Albania leaves / protocol ending the treaty signed | 14 May 1955 / 20–21 August 1968 / 12 September 1968 / 1 July 1991 CE | the treaty; Smaçi 2023; the protocol, in force from 18 February 1993 (`wh-952`) |
+| Chinese Communist Revolution: party founded / Nanchang rising / all-out civil war / People’s Republic proclaimed | 1921 / 1 August 1927 / summer 1946 / 1 October 1949 CE | the 1981 resolution; Hsu 2012; Bjorge 2003; the proclamation (`wh-953`) |
+| Mao Zedong: born / leadership dated from (party’s account) / People’s Republic proclaimed / died | 26 December 1893 / January 1935 / 1 October 1949 / 9 September 1976 CE | Wylie; the 1981 resolution (`wh-954`) |
+| Korean War: began / China enters / armistice | 25 June 1950 / 19 October 1950 / 27 July 1953 CE | Matray 2012; Li in Blaxland and others 2020; the Armistice Agreement (`wh-955`); 24 June in Washington |
+| Nuclear arms race: Soviet A-bomb / US hydrogen bomb test / world peak / START I signed | 29 August 1949 / 1 November 1952 (local time; 31 October in Washington) / 1986 / 31 July 1991 CE | Grosche et al.; Carr, Los Alamos; FAS; FRUS 1989–92 (`wh-956`) |
+| Mutual assured destruction: “assured destruction” in McNamara’s memorandum / ABM Treaty | December 1963 / 26 May 1972 CE | Kunsman and Lawson, Sandia; Office of the Historian (`wh-957`) |
+| Hungarian Revolution: began / neutrality declared / Soviet attack / general fighting ended | 23 October 1956 / 1 November 1956 / 4 November 1956 / 11 November 1956 CE | the UN Special Committee; the cabinet minutes; Kramer (`wh-958`) |
+| Berlin Wall: stood | 13 August 1961 – 9 November 1989 CE | Haubold-Stolle and Klausmeier; Hertle (`wh-959`) |
+| Cuban Revolution: Moncada / landing / Batista fled | 26 July 1953 / 2 December 1956 / 1 January 1959 CE | FIU chronology; Guevara; FRUS (`wh-960`) |
+| Cuban Missile Crisis: sites photographed / the 13 days / quarantine announced – ended / US missiles out of Turkey / Soviet warheads in Cuba | 14 October 1962 CE / 16 – 28 October 1962 CE / 22 October – 20 November 1962 CE / April 1963 CE / 4 October – 1 December 1962 CE | Glaeser 2025; US Office of the Historian; National Security Archive BB 809; Washington dates (`wh-961`) |
+| Space Race: usual start / Gagarin / Moon landing (one end) / Apollo–Soyuz docking (the other end) | 4 October 1957 CE / 12 April 1961 CE / 20 July 1969 CE / 17 July 1975 CE | US Office of the Historian; Launius; Portree; Geppert 2025 (`wh-962`) |
+| Apollo 11: launched / landed / first step / splashdown | 16 July 1969, 13:32 UTC / 20 July 1969, 20:17 UTC / 21 July 1969, 02:56 UTC / 24 July 1969, 16:50 UTC | the Mission Report; Lunar Surface Journal; Launius (`wh-963`); 20 July by American time for the first step |
+| Vietnam War: American legal start / peace agreement / fall of Saigon | 1 November 1955 / 27 January 1973 / 30 April 1975 CE | 38 CFR § 3.2; Office of the Historian; Brown 2023 (`wh-964`); no single start date exists, the North’s turn to armed revolt is January 1959 |
+| Prague Spring: Dubček chosen / Action Programme / invasion / Husák replaces Dubček | 5 January 1968 / 5 April 1968 / 20 – 21 August 1968 / April 1969 CE | Poláčková and van Duin 2019; the Programme; Office of the Historian (`wh-965`) |
+| Détente (State Department span) / SALT I with the ABM Treaty / Helsinki Final Act | 1969 – 1979 / 26 May 1972 / 1 August 1975 CE | Office of the Historian; Peterson 2009; the Final Act (`wh-966`); other historians use late 1960s – early or late 1970s |
+| Great Leap Forward: campaign / famine | 1958 – 1960 / 1959 – 1961 (some count 1958 – 1962) CE | the 1981 resolution; Zhou 2016; Bianco 2016, 2021 (`wh-967`); announced January 1958, general line May 1958, reversed from winter 1960 |
+| Cultural Revolution: circular / deadliest phase / end | 16 May 1966 / 1968 – 1971 / October 1976 CE | the circular; the 1981 resolution; Walder 2014 (`wh-968`) |
+| Soviet–Afghan War: first landings / border crossed / Amin killed / Accords signed / troops out | 24 December 1979 / 25 December 1979 / 27 December 1979 / 14 April 1988 / 15 February 1989 CE | Halliday; Greentree; Swartz; the UN history (which gives 27 December for the entry); National Security Archive (`wh-969`) |
+| Berlin Wall: begun / border opened / Germany united | 13 August 1961 / 9 November 1989 / 3 October 1990 CE | Haubold-Stolle and Klausmeier; Hertle; the Unification Treaty (`wh-970`) |
+| Decolonisation: Ghana independent / UN declaration (resolution 1514) / Angola and Mozambique independent / last trust territory | 6 March 1957 / 14 December 1960 / 1975 / 1994 CE; no agreed start or end | Office of the Historian; Leake & Manela 2026; Newitt 2024; UN (`wh-971`) |
+| Indian independence movement: Congress first meets / Salt March sets out / Quit India / dominions set up | 28 December 1885 / 12 March 1930 / 8 August 1942 / 15 August 1947 CE; no agreed start (the National Army Museum begins with 1857) | Sitaramayya 1935; Huacuja Alonso 2023; the Indian Independence Act (`wh-972`) |
+| Mahatma Gandhi: lived / Salt March / assassinated | 2 October 1869 – 30 January 1948 / 12 March – 5 April 1930 CE | South African History Online; Sitaramayya 1935; Khan 2011 (`wh-973`) |
+| Partition of India: plan announced / Act passed / dominions set up / border published | 3 June 1947 / 18 July 1947 / 15 August 1947 / 17 August 1947 CE | Hansard; the Act; Chatterji 1999 (`wh-974`); the Award is dated 12 August |
+| Indonesian National Revolution: proclaimed / recognised | 17 August 1945 / 27 December 1949 CE | Frederick & Worden 2011 (`wh-975`) |
+| Arab–Israeli conflict: partition vote / Israel declared / 1948 refugees / Six-Day War / Oslo accord / Hamas attack / Gaza ceasefire | 29 November 1947 / 14 May 1948 / 726,000 (UN, 1949; not the 774,000 maximum, which includes 48,000 inside Israel) / 5–10 June 1967 / 13 September 1993 / 7 October 2023 / 10 October 2025 CE | US Office of the Historian; UN Survey Mission 1949; Mall-Dibiasi 2012; CRS 2026; OCHA 17 December 2026 (`wh-976`) |
+| Suez Crisis: canal company nationalised / Sèvres deal / Israel attacked / Port Said landings / ceasefire / British and French out / last Israeli troops out / canal reopened | 26 July 1956 / 24 October 1956 / 29 October 1956 / 5 November 1956 / midnight GMT, 6 November 1956 / 22 December 1956 / 8 March 1957 / April 1957 CE | FRUS vol. 16; UN Peacekeeping; Cormier 2017; IWM (`wh-977`) |
+| Algerian War: began / Philippeville attacks / de Gaulle’s offer / generals’ revolt / Évian Accords / ceasefire / referendum / independence day | 1 November 1954 / 20 August 1955 / 16 September 1959 / April 1961 / 18 March 1962 / 19 March 1962 / 1 July 1962 / 5 July 1962 CE | Evans 2017; Leake 2025; Love 2026; Éduscol; Office of the Historian (`wh-978`) |
+| Year of Africa: first independence, Cameroon / Macmillan in Cape Town / Congo / Somalia / Nigeria / last, Mauritania / UN declaration | 1 January 1960 / 3 February 1960 / 30 June 1960 / 1 July 1960 / 1 October 1960 / 28 November 1960 / 14 December 1960 CE | Royal Museum for Central Africa 2020; Office of the Historian; Barabanov 2026 (`wh-979`) |
+| Kwame Nkrumah: born / prime minister / independence / president / overthrown / died | 21 September 1909 (the usual date) / 21 March 1952 / 6 March 1957 / 1 July 1960 / 24 February 1966 / 27 April 1972 CE | Häussler 2017; Harvey 1966; Frimpong and Agyeman-Budu 2018; Cole 1952 (`wh-980`) |
+| Non-Aligned Movement: first summit (Belgrade) / organised at Lusaka | 1–6 September 1961 / September 1970 CE | Vukman 2012; Bogetić 2021; Stubbs 2022 (`wh-981`) |
+| Apartheid: National Party elected / Sharpeville / Soweto rising begins / first election open to all | 26 May 1948 / 21 March 1960 / 16 June 1976 / 27 April 1994 CE | Waddy 2010; Molina Campano and Moloi 2025; Truth and Reconciliation Commission; Marschall 2010 (`wh-982`) |
+| Nelson Mandela: born / life sentence / released / president / died | 18 July 1918 / 12 June 1964 / 11 February 1990 / 10 May 1994 – 16 June 1999 / 5 December 2013 CE | the Nelson Mandela Foundation; his farewell speech of 16 June 1999 (`wh-983`); the Rivonia conviction was on 11 June; Parliament chose his successor on 14 June, who was sworn in on 16 June |
+| Iranian Revolution: unrest begins / Shah left / monarchy fell / republic declared | 9 January 1978 / 16 January 1979 / 11 February 1979 / 1 April 1979 CE | a doctoral thesis on British diplomacy for the Qom shootings, an American document chronology for the rest (`wh-984`); that chronology dates Qom to 8 January; the timeline runs from Qom to the fall of the last royal government; some writers begin in 1977 with open letters; the referendum was on 30 – 31 March 1979 |
+| Ujamaa: pamphlet / Arusha Declaration / compulsory villages / Nyerere stepped aside | 1962 / 5 February 1967 / 1973 – 1976 / 1985 CE | Nyerere’s pamphlet; the Declaration (`wh-985`); the party ruled in September 1973 that living in villages was national policy, and the order was to be complete by the end of 1976 |
+| Tiananmen Square protests: began / martial law / crackdown | 15 April 1989 / 20 May 1989, 10 AM / 3 – 4 June 1989 CE | Brown, chronology; Su; the State Department (`wh-986`); Calhoun and Walder and Gong put the announcement of martial law at midnight on 19 May |
+| Dissolution of the Soviet Union: Lithuania declares independence / referendum / coup attempt / Ukraine votes / Minsk agreement / Gorbachev resigned / declared ended | 11 March 1990 / 17 March 1991 / 19 – 21 August 1991 / 1 December 1991 / 8 December 1991 / 25 December 1991 / 26 December 1991 CE | CIA chronology; Siegelbaum; Yekelchyk; the Minsk agreement; Encyclopedia of Ukraine (`wh-987`) |
+| German reunification: election / currency union / unity treaty / Two Plus Four signed / unified / Two Plus Four in force | 18 March 1990 / 1 July 1990 / 31 August 1990 / 12 September 1990 / 3 October 1990 / 15 March 1991 CE | Jaggi; Jarausch and Welsh; Frowein; the Two Plus Four Treaty (`wh-988`) |
+| European Union: Maastricht signed / created / United Kingdom left / Bulgaria adopts the euro | 7 February 1992 / 1 November 1993 / 31 January 2020 / 2026 CE | Fiszer; Craig; the European Central Bank (`wh-989`) |
+| Reform and opening up: plenum / zones approved / WTO joined | 18 – 22 December 1978 / 26 August 1980 / 11 December 2001 CE | Cai, Garnaut and Song; the regulations; the WTO (`wh-990`) |
+| Yugoslav Wars: Slovenia and Croatia independent / Srebrenica / Dayton signed / NATO air war / Ohrid agreement | 25 June 1991 / July 1995 / 14 December 1995 / 24 March – 10 June 1999 / 13 August 2001 CE | the tribunal; Crnić-Grotić; the Dayton agreement; Mammadli; Ragaru (`wh-991`) |
+| Rwandan genocide: plane shot down / killing begins / UN force cut / killing ends / tribunal set up | 6 April 1994 / 7 April 1994 / 21 April 1994 / mid July 1994 (4, 17, 18 or 19 July by different sources) / 8 November 1994 CE | Lemarchand; the Akayesu judgment; the UN outreach page; McDoom (`wh-992`) |
+| Globalisation: first wave / second wave / World Trade Organization set up / newest trade share | 19th century – 1914 / from 1945 / 1 January 1995 / 2024 CE | WTO; Our World in Data; World Bank (`wh-993`) |
+| Internet: first message / TCP/IP switch / Web made free / newest user figure | 29 October 1969 / 1 January 1983 / 30 April 1993 / 2026 CE | Kleinrock; DARPA; RFC 801; Berners-Lee 1993; ITU 2026 (`wh-994`) |
+| September 11 attacks / strikes on Afghanistan begin | 11 September 2001 / 7 October 2001 CE | the 9/11 Commission; Bush 2001 (`wh-995`) |
+| War on terror: Bush’s address to Congress / attack on Afghanistan / invasion of Iraq / last American forces leave Kabul | 20 September 2001 / 7 October 2001 / 20 March 2003 / 30 August 2021 CE | the address; 9/11 Commission; Jenkins 2026; AJIL 2021 (`wh-996`) |
+| Arab Spring: Bouazizi sets himself on fire / Ben Ali falls / Mubarak resigns / Morsi removed / Rabaa killings / Assad overthrown | 17 December 2010 / 14 January 2011 / 11 February 2011 / 3 July 2013 / 14 August 2013 / 8 December 2024 CE | Lotan et al. 2011; Human Rights Watch 2014; SWP 2025 (`wh-997`) |
+| Climate change: Foote / Tyndall / Arrhenius / Keeling / Paris Agreement adopted / second withdrawal of the United States in effect | 1856 / 1859 / 1896 / 1960 / 12 December 2015 / 27 January 2026 CE | Weart 2026; Paris Agreement 2015; Harvard EELP 2026 (`wh-998`) |
+| COVID-19 pandemic: reported to WHO / emergency declared / called pandemic / emergency ended | 31 December 2019 / 30 January 2020 / 11 March 2020 / 5 May 2023 CE | Independent Panel 2021; WHO 2023 (`wh-999`) |
+| Anthropocene: start proposed / term launched / rejected as an epoch / rejection ratified | 1952 / 2000 / 4 March 2024 / 20 March 2024 CE | the working group; Crutzen and Stoermer; Colombo 2026 (`wh-1000`) |
 
 ## Chronology pins
 
@@ -1873,104 +1884,104 @@ wh-897: 22 April 1870; 10 April; 8 November 1917; 5 September 1918; March 1921; 
 wh-898: 1903; January 1912; 7 November 1917; 25 October; 8 March 1918
 wh-899: May 1918; October 1919; November 1920; 18 March 1921; 7 to 10 million
 wh-900: 30 December 1922; 31 January 1924; 26 December 1991; 15
-wh-901: 18; 1878; 3; 1922; 16; 1952; 1936; 1938; 5; 1953
-wh-902: 1928; 1932; 7; 1933; 1937
-wh-903: 1932; 1933; 22; 2.6; 7
-wh-904: 1; 1934; 1936; 1938; 30; 1937; 1,550,000
-wh-905: 9; 1918; 11; 1919; 30; 1933
-wh-906: 1922; 1923; 15; 4.2
-wh-907: 3; 1929; 381.17; 24; 29; 8; 1932; 41.22
-wh-908: 1929; 1933; 1941
-wh-909: 2; 1932; 6; 1933; 16; 1935
-wh-910: 1919; 1922
-wh-911: 29; 1883; 23; 1919; 31; 1922; 25; 1943; 28; 1945
-wh-912: 20; 1889; 30; 1933; 1934; 1945
-wh-913: 30; 1933; 23; 14; 1934
-wh-914: 15; 1935; 14
-wh-915: 1935; 7; 1936; 29; 1938; 1939
-wh-916: 1; 1939; 2; 1945; 55; 60
-wh-917: 23; 1939; 22; 1941; 1989
-wh-918: 1; 6; 1939; 1.5
-wh-919: 1940; 1941
-wh-920: 10; 25; 1940; 50,000; 90,000; 22
-wh-921: 26; 4; 1940; 338,226
-wh-922: 10; 31; 1940; 449
-wh-923: 7; 1940; 14; 23,767; 19,918; 1941; 16
-wh-924: 18; 1940; 22; 1941; 6; 3
-wh-925: 8; 1941; 27; 1944; 632,253; 1
-wh-926: 17; 1942; 2; 1943; 220,000; 300,000
-wh-927: 7; 1937; 2; 1945; 14
-wh-928: 13; 1937; 1938; 100,000; 300,000; 20,000
-wh-929: 7; 1941; 2,402
-wh-930: 8; 1941; 1942; 2; 1945
-wh-931: 3; 7; 1942
-wh-932: 1940; 1942; 13; 1943
-wh-933: 23; 4; 1942; 190,000; 116,000
-wh-934: 1933; 1945; 20; 1942; 6
+wh-901: 18 December 1878; 3 April 1922; 1937 – 1938; June 1941; 5 March 1953
+wh-902: 1928 – 1932; 7 January 1933; 1933 – 1937
+wh-903: 1932; 1933; 22; 3.9; 2.6; 5
+wh-904: 1936; 1938; 30; 1937; 17; 681,692; 800,000
+wh-905: 9; 1918; 11; 1919; 14; 30; 1933
+wh-906: July 1922; November 1923; January 1923; 15 November 1923; 4.2 trillion
+wh-907: 3 September 1929; 381.17; 24 October 1929; 29 October 1929; 8 July 1932; 41.22
+wh-908: August 1929; March 1933; 1932; 1941
+wh-909: 2 July 1932; 6 March 1933; 16 June 1933; 14 August 1935; 25 June 1938
+wh-910: 1919; October 1922; 3 October 1935
+wh-911: 29 July 1883; 23 March 1919; 31 October 1922; 25 July 1943; 28 April 1945
+wh-912: 20 April 1889; 30 January 1933; 2 August 1934; 30 April 1945
+wh-913: 30 January 1933; 23 March 1933; 14 July 1933; 2 August 1934
+wh-914: 15 September 1935; 14 November 1935
+wh-915: June 1935; 7 March 1936; 29 – 30 September 1938; 15 March 1939
+wh-916: 1 September 1939; 2 September 1945; 55; 75
+wh-917: 23 August 1939; 22 June 1941; 24 December 1989
+wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600; 70,000
+wh-919: October 1938; 1940; December 1941
+wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 92,000; 100,000
+wh-921: 26 May; 4 June 1940; 338,226
+wh-922: 10 July; 31 October 1940; 449; 1,733; 915
+wh-923: 7 September 1940; 14; 10; 11 May 1941; 43,685
+wh-924: 22 June 1941; 5 December
+wh-925: 8 September 1941; 27 January 1944; 872; 632,253; 1 million
+wh-926: 17; 1942; 2; 1943; 400,000; 91,000
+wh-927: 7 July 1937; 2 September 1945; 14; 20; 95.4
+wh-928: 13; 1937; 1938; 200,000; 300,000; 20,000
+wh-929: 7; 1941; 2,403; 1,177
+wh-930: 7 December 1941; June 1942; 2 September 1945; 3; 21
+wh-931: 7 June 1942
+wh-932: 13 September 1940; 13 May 1943
+wh-933: 23 October; 4 November 1942; 13,500
+wh-934: 1933; 1941; 1945; 6
 wh-935: 14; 1940; 1942; 27; 1945; 1.1
-wh-936: 1943
-wh-937: 6; 1944; 10,300; 4,436
-wh-938: 16; 1944; 25; 1945; 19,250
-wh-939: 16; 2; 1945; 2.5; 6,250
-wh-940: 6; 1945; 9; 110,000; 210,000
-wh-941: 14; 1945; 15; 2
-wh-942: 8; 1945; 20; 1; 1946; 1949; 19; 12
-wh-943: 10; 12; 1945; 6; 1948; 700,000; 1951
-wh-944: 1; 1942; 26; 1945; 24; 51
-wh-945: 10; 1948; 48; 8; 30
-wh-946: 19; 1945; 1947; 1989; 25; 1991
-wh-947: 1920; 5; 1946; 13; 1961; 11; 1989
-wh-948: 12; 1947; 22; 400
-wh-949: 5; 1947; 3; 1948; 12; 13.3; 16
-wh-950: 24; 1948; 12; 1949; 26; 30; 2.3; 45
-wh-951: 4; 1949; 24; 2001; 12
-wh-952: 14; 1955; 25; 1991; 1
-wh-953: 1921; 1949; 1935; 1
-wh-954: 26; 1893; 20; 1943; 9; 1976; 1; 1949
-wh-955: 25; 1950; 27; 1953; 36,576; 137,899
-wh-956: 29; 1949; 1; 1952; 70,300; 1986; 8; 1987
-wh-957: 1963; 1969; 26; 1972
-wh-958: 23; 1956; 1; 4; 2,500; 3,000
-wh-959: 13; 1961; 9; 1989; 155; 96; 140; 91
-wh-960: 26; 1953; 2; 1956; 1; 1959; 1961
-wh-961: 4; 1; 1962; 16; 28; 22; 20
-wh-962: 4; 1957; 12; 1961; 20; 1969; 17; 1975
-wh-963: 16; 1969; 20; 24
-wh-964: 1; 1955; 7; 1964; 30; 1975; 58,220
-wh-965: 1968; 5; 20; 21; 26
-wh-966: 1969; 1979; 26; 1972; 1; 1975
-wh-967: 1958; 1960; 1959; 1961; 16.5; 45
-wh-968: 1966; 1976; 1968; 1971; 500,000; 8
-wh-969: 24; 1979; 14; 1988; 15; 1989; 13,833
-wh-970: 9; 1989; 3; 1990; 11; 30
-wh-971: 1945; 1960; 6; 1957; 80
-wh-972: 1857; 1885; 12; 1930; 15; 1947
-wh-973: 2; 1869; 1893; 1914; 12; 1930; 30; 1948
-wh-974: 3; 1947; 15; 500,000; 2; 10; 14
-wh-975: 17; 1945; 1947; 1948; 27; 1949; 100,000; 250,000
-wh-976: 29; 1947; 14; 1948; 5; 10; 1967; 13; 1993
-wh-977: 26; 1956; 29; 6; 8; 1957
-wh-978: 1; 1954; 19; 1962; 5; 300,000; 1.5
-wh-979: 1; 28; 1960; 30; 14; 17
-wh-980: 18; 21; 1909; 1952; 24; 1966; 6; 1957; 27; 1972
-wh-981: 1961; 25; 53; 1970
-wh-982: 26; 1948; 7; 1950; 21; 1960; 1990
-wh-983: 18; 1918; 11; 1990; 10; 1994; 14; 1999; 5; 2013
-wh-984: 1978; 1979; 16; 1
-wh-985: 1962; 5; 1967
-wh-986: 15; 1989; 20; 3; 4
-wh-987: 19; 21; 1991; 8; 25; 26
-wh-988: 1; 1990; 31; 12; 3
-wh-989: 7; 1992; 1; 1993; 31; 2020; 27
-wh-990: 18; 22; 1978; 26; 1980; 14; 1984; 8.9
-wh-991: 1; 1991; 14; 1995; 13; 2001
-wh-992: 6; 17; 1994; 8; 500,000; 1,074,017; 1.2
-wh-993: 1820; 1914; 1960; 1; 1995; 61; 2007
-wh-994: 29; 1969; 1; 1983; 30; 1993; 6; 2025; 74
-wh-995: 11; 2001; 2,977; 19
-wh-996: 20; 2001; 7; 31; 2021; 2003; 940,000
-wh-997: 17; 2010; 14; 2011; 11
-wh-998: 1960; 1988; 1997; 12; 2015
-wh-999: 31; 2019; 11; 2020; 14.9; 18.2; 2021; 5; 2023
-wh-1000: 1952; 2000; 4; 2024
+wh-936: 1937–1945
+wh-937: 6 June 1944; 4,436
+wh-938: 16 December 1944; 28 January 1945; 19,276
+wh-939: 16 April; 2 May 1945; 30 April 1945; 81,116
+wh-940: 6 August 1945; 9 August 1945; 110,000; 210,000
+wh-941: 26 July 1945; 14 August 1945; 15 August 1945; 2 September 1945
+wh-942: 8 August 1945; 20 November 1945 – 1 October 1946; 1946 – 1949
+wh-943: May 1945; September 1945; July 1947; 1951
+wh-944: 26 June 1945; 24 October 1945; 2011
+wh-945: 10 December 1948; 1966; 1976
+wh-946: 19 October 1945; 1947; 1991
+wh-947: 5 March 1946; 11 September 1989
+wh-948: 12 March 1947; 22 May 1947
+wh-949: 5 June 1947; 3 April 1948; 1952
+wh-950: 24 June 1948; 12 May 1949; 26 June 1948; 30 September 1949
+wh-951: 4 April 1949; 12 September 2001; 7 March 2024; 32
+wh-952: 14 May 1955; 20 – 21 August 1968; 1 July 1991; 8
+wh-953: 1 August 1927; 1946; 1 October 1949; 1.2 million
+wh-954: 26 December 1893; January 1935; 1 October 1949; 9 September 1976
+wh-955: 25 June 1950; 19 October 1950; 27 July 1953; 3 million
+wh-956: 29 August 1949; 1 November 1952; 1986; 31 July 1991
+wh-957: December 1963; 26 May 1972
+wh-958: 23 October 1956; 1 November 1956; 4 November 1956; 11 November 1956
+wh-959: 13 August 1961; 9 November 1989
+wh-960: 26 July 1953; 2 December 1956; 1 January 1959
+wh-961: 14 October 1962; 16; 28; 22 October; 20 November 1962; April 1963
+wh-962: 4 October 1957; 12 April 1961; 20 July 1969; 17 July 1975
+wh-963: 16 July 1969; 20 July; 21 July 1969; 24 July 1969
+wh-964: 1 November 1955; 27 January 1973; 30 April 1975
+wh-965: 5 January 1968; 5 April 1968; 137
+wh-966: 1969; 1979; 26 May 1972; 1 August 1975
+wh-967: 1958; 1960; 1959; 1961; 15; 55
+wh-968: 16 May 1966; October 1976; 1968; 1971; 500,000; 8
+wh-969: 24; 1979; 14; 15; 1989; 14,500; 877,000
+wh-970: 9; 1989; 3; 1990; 11; 30; 13; 1961; 140
+wh-971: 1945; 6 March 1957; 1960; 14 December 1960
+wh-972: 28 December 1885; 12 March 1930; 8 August 1942; 15 August 1947
+wh-973: 2 October 1869; 1893; 1914; 12 March 1930; 30 January 1948
+wh-974: 3 June 1947; 15 August 1947
+wh-975: 17 August 1945; 27 December 1949
+wh-976: 14 May 1948; 7 October 2023; 10 October 2025
+wh-977: 26 July 1956; 29 October 1956; 8 March 1957
+wh-978: 1 November 1954; 19 March 1962; 5 July 1962
+wh-979: 1 January 1960; 30 June 1960; 28 November 1960
+wh-980: 21 September 1909; 21 March 1952; 6 March 1957; 1 July 1960; 24 February 1966; 27 April 1972
+wh-981: 1 – 6 September 1961; 25
+wh-982: 26 May 1948; 21 March 1960; 16 June 1976; 27 April 1994
+wh-983: 18 July 1918; 12 June 1964; 11 February 1990; 10 May 1994 – 16 June 1999; 5 December 2013
+wh-984: 9 January 1978; 16 January 1979; 11 February 1979; 1 April 1979
+wh-985: 1962; 5 February 1967; 1985
+wh-986: 15 April 1989; 20 May 1989; 4 June 1989
+wh-987: 21 August 1991; 8 December 1991; 25 December 1991; 26 December 1991
+wh-988: 18 March 1990; 1 July 1990; 12 September 1990; 3 October 1990; 15 March 1991
+wh-989: 7 February 1992; 1 November 1993; 31 January 2020; 27; 451
+wh-990: 18 – 22 December 1978; 26 August 1980; 11 December 2001; 800
+wh-991: 25 June 1991; July 1995; 13 August 2001
+wh-992: 21 April 1994; 8 November 1994
+wh-993: 1914; 1945; 1 January 1995
+wh-994: 29 October 1969; 1 January 1983; 30 April 1993
+wh-995: 11 September 2001; 2,977; 90; 19; 7 October 2001
+wh-996: 20 September 2001; 7 October 2001; 20 March 2003; 30 August 2021; 940,000
+wh-997: 17 December 2010; 14 January 2011; 11 February 2011; 8 December 2024
+wh-998: 12 December 2015
+wh-999: 30 January 2020; 11 March 2020; 5 May 2023; 22.1 million; 7 million
+wh-1000: 1952; 2000; 4 March 2024; 12 votes to 4
 ```

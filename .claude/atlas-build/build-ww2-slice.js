@@ -9,7 +9,7 @@
 
    WHAT IT KEEPS (from the committed history.bin and atlas/data/wars.js; nothing is recomputed and nothing is invented):
      A  the front: every step of every `front` entity (all 93 plate dates, months and days in the steps' YYYYMMDD years) and the header's `fronts` block whole (the plates);
-     B  every state alive in any YEAR a plate falls in (1939–1945) and in the war's display year — the states the window draws plain around the front (presence layers are not: a window draws them only as a side);
+     B  every state the window draws around the front in a plate year (1939–1945) or the display year. As in build-war-slice.js, unlinked states belong only to the Atlas page;
      C  every step that overlaps the war's years, of each entity either side names (`m` members and the authored extent `x`): the frame (`warFrame`) and the names (`warSidesOf`) read them;
    and the faces those steps stand on, the arcs those faces walk and the junction arcs (lib/history-cut.js). Entities are kept in the file's own order.
 
@@ -117,7 +117,7 @@ function plan(R, M, wars) {
   const stepKeep = M.steps.map((st) => {
     const [ei, from, to] = st;
     if (frontSet.has(ei)) return true;
-    if (!NOT_DRAWN.has(ents[ei].kind) && yearList.some((y) => from <= y && y <= to)) return true;
+    if (!ents[ei].unlinked && !NOT_DRAWN.has(ents[ei].kind) && yearList.some((y) => from <= y && y <= to)) return true;
     return sides.some((s) => s.ei === ei && to >= s.y0 && from <= s.y1);
   });
   return { stepKeep, yearList, cards, frontSet, sides };
@@ -212,13 +212,18 @@ function proof(fullBytes, sliceBytes, wars, wz) {
   // every plate date is a step of some front entity, in both
   const datesOf = (steps) => new Set(frontIds.flatMap((id) => (steps.get(id) || []).flatMap((st) => [st[1], st[2]])));
   const dA = datesOf(stepsA), dB = datesOf(stepsB); if (dA.size !== dB.size || [...dA].some((d) => !dB.has(d))) fails.push("the front steps' dates differ");
-  // the states alive in every plate year, and each side's steps in the war's years: the full file's, exactly
+  // Match every visible state and side exactly, without carrying page-only steps.
   let states = 0, sideSteps = 0;
   const yearList = hb.plateYears || [];
   const cards = hb.cards || [];
   const years = new Set(yearList); for (const c of cards) years.add(displayYear(wars.wars[c]));
   for (const y of years) for (const [eid, list] of stepsA) {
-    const kind = A.header.entities[idA.indexOf(eid)].kind; if (NOT_DRAWN.has(kind)) continue;
+    const entity = A.header.entities[idA.indexOf(eid)];
+    if (entity.unlinked) {
+      if (stepsB.has(eid)) fails.push(`@${y}: the slice carries the unlinked state ${eid}`);
+      continue;
+    }
+    if (NOT_DRAWN.has(entity.kind)) continue;
     const a = list.filter((st) => st[1] <= y && y <= st[2]), b = (stepsB.get(eid) || []).filter((st) => st[1] <= y && y <= st[2]);
     if (a.length !== b.length) { fails.push(`@${y}: ${eid} has ${a.length} steps alive in the full file, ${b.length} in the slice`); continue; }
     a.forEach((st, i) => { states++; if (st[1] !== b[i][1] || st[2] !== b[i][2]) fails.push(`@${y}: ${eid}'s step years differ`); else if (gA(st[3]) !== gB(b[i][3])) fails.push(`@${y}: ${eid}'s face differs at some level`); else if (A.header.faceClass[st[3]] !== B.header.faceClass[b[i][3]]) fails.push(`${eid}'s face class differs`); });

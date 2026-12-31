@@ -49,14 +49,25 @@ function build(count, cellU, segOf) {
   const cellStart = new Uint32Array(nCells + 1), cellId = new Uint32Array(nCells);
   let c = 0; for (let i = 0; i < total; i++) { if (i === 0 || cellKey[i] !== cellKey[i - 1]) { cellId[c] = cellKey[i]; cellStart[c] = i; c++; } }
   cellStart[nCells] = total;
-  const find = (ck) => { let lo = 0, hi = nCells - 1; while (lo <= hi) { const m = (lo + hi) >> 1; if (cellId[m] < ck) lo = m + 1; else if (cellId[m] > ck) hi = m - 1; else return m; } return -1; };
+  const lowerBound = (ck) => { let lo = 0, hi = nCells; while (lo < hi) { const m = (lo + hi) >> 1; if (cellId[m] < ck) lo = m + 1; else hi = m; } return lo; };
   return {
     total, nCells, cellU,
-    cell(cx, cy, fn) { const c = find(K(cx, cy)); if (c < 0) return; for (let i = cellStart[c]; i < cellStart[c + 1]; i++) fn(sid[i]); },
+    cell(cx, cy, fn) { const key = K(cx, cy), c = lowerBound(key); if (cellId[c] !== key) return; for (let i = cellStart[c]; i < cellStart[c + 1]; i++) fn(sid[i]); },
     near(x, y, rU, fn) {
       const cx0 = Math.floor((x - rU) / cellU), cx1 = Math.floor((x + rU) / cellU), cy0 = Math.floor((y - rU) / cellU), cy1 = Math.floor((y + rU) / cellU);
       const seen = new Set();
-      for (let cx = cx0; cx <= cx1; cx++) for (let cy = cy0; cy <= cy1; cy++) this.cell(cx, cy, (s) => { if (!seen.has(s)) { seen.add(s); fn(s); } });
+      // Wide queries on the world map can cover hundreds of thousands of empty
+      // cells. Each column is contiguous in key order. Visit only occupied cells,
+      // in the same x, y, segment order as repeated calls to cell().
+      for (let cx = cx0; cx <= cx1; cx++) {
+        const last = K(cx, cy1);
+        for (let c = lowerBound(K(cx, cy0)); c < nCells && cellId[c] <= last; c++) {
+          for (let i = cellStart[c]; i < cellStart[c + 1]; i++) {
+            const s = sid[i];
+            if (!seen.has(s)) { seen.add(s); fn(s); }
+          }
+        }
+      }
     },
     pairs(fn) {
       // a pair sharing several cells is reported once: from the lowest-keyed cell both bounding boxes

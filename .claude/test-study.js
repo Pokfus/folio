@@ -210,6 +210,20 @@ console.log("\n6) search across years: only years the data holds\n");
   check("atlas/data/polity-index.js is exactly what history.bin's header builds", builtIndex.ok);
   check("the compact search index restores every range, name and capital from the history header",
     JSON.stringify(PX.ATLAS_POLITY_INDEX) === JSON.stringify(builtIndex.index));
+  // Count actual steps, not the span between a state's first and last appearance.
+  const statesAt = (year) => new Set(PX.ATLAS_POLITY_INDEX.polities
+    .filter((row) => !row[7] && row[5].some(([from, to]) => from <= year && year <= to))
+    .map((row) => row[0]));
+  const thin = [];
+  for (let year = 1946; year <= 2021; year++) if (statesAt(year).size < 30) thin.push(year);
+  check("at least thirty states in every postwar year through 2021, including the former 1969–90 gap", !thin.length, thin.join(", "));
+  check("the atlas includes states between audited years across the timeline",
+    statesAt(-1250).has("pol:new_kingdom_of_egypt") && statesAt(775).has("pol:tibetan_empire") &&
+    statesAt(1850).has("pol:united_states"));
+  const coldWar = statesAt(1975), later = statesAt(2000);
+  check("the two German states and reunited Germany appear in their own years",
+    coldWar.has("pol:east_germany") && coldWar.has("pol:west_germany") && !coldWar.has("pol:germany") &&
+    !later.has("pol:east_germany") && !later.has("pol:west_germany") && later.has("pol:germany"));
   /* 40,000 bytes until the year audit of 1900 CE (2026-12-19): its 72 new polities took the index from 39,959 to 46,041 bytes, and the owner has more
      states to come ("we'll add many more maps and states"), so the cap is 60,000 — still about 1 % of history.bin, which a keystroke never fetches. */
   check("…and is small (the history file is not fetched by a keystroke)", fs.statSync(Bp.TARGET).size < 60000, fs.statSync(Bp.TARGET).size + " bytes");
