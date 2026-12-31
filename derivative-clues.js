@@ -914,6 +914,21 @@
     "me-128": ["At Sabi Abyad in northern Syria a @ might live in a small round house from {Round homes} onwards, while rectangular buildings came to serve mainly as shared stores."],
     "me-129": ["At Bestansur in the foothills of Iraqi Kurdistan, @ during {At Bestansur} placed the remains of dozens of villagers beneath the floors of a single room in one large building."],
     "me-130": ["The @ of Sabi Abyad in northern Syria were shaped from sun-dried clay around {Sabi Abyad set} and lay inside the village’s houses when these burned down in a great fire."],
+    "me-151": ["Families at Ur and Eridu placed a few @ in graves during {Buried with dead}, in the last part of the Ubaid period, although older ones had been used only inside the villages."],
+    "me-152": ["Tell Brak and other northern towns swelled during the @, which lasted during {Period} and joined the age of Ubaid villages to the age of the first great cities."],
+    "me-153": ["The first ages worked out by @ were published in {Published}, and the method has since allowed villages older than any written record to be placed in time."],
+    "me-154": ["Farming villages on the southern plain developed skilled crafts, temples and other early signs of @ during {Ubaid period}, before the great cities of the Uruk period arose there."],
+    "me-155": ["The mound whose painted pottery gave the Ubaid @ its name was first explored in {Ubaid site dug}, and matching pots were later reported from Turkey to the shores of the Gulf."],
+    "me-141": ["Villagers and temple builders in Mesopotamia both relied on the plan of the @ during {Widely used}, before homes laid out around a central courtyard took its place."],
+    "me-142": ["Samples taken from a @ near Nippur show that river water was already building up silt there during {Dated at Nippur}, although farmers farther south may have used such banks earlier still."],
+    "me-143": ["Evidence for a @ is stronger in south-western Iran, where copper and luxury pottery reveal a prominent elite at Susa {Elites at Susa}, than in the plain graves of southern Mesopotamia."],
+    "me-144": ["Graves reveal @ most plainly during {Rich tombs}, when a few adults at Tepe Gawra were buried with gold ornaments, ivory combs and lapis lazuli while other people received far less."],
+    "me-145": ["Visitors who came to @ during {Small temple} would have found a small temple with a deep porch at the eastern edge of the settlement, facing out towards the villages around it.","After a brief exploration in the previous century, full excavation of @ began in {First main dig} with an American expedition from Pennsylvania, which returned to the mound for further seasons."],
+    "me-146": ["Communities from the Gulf to eastern Turkey were using similar painted pottery when the @ was at its greatest, during {Widest reach}, although each region kept many habits of its own."],
+    "me-147": ["Painted pots from southern Mesopotamia travelled along the @ in growing numbers {Trade flourishes}, when villages near Ur and Eridu lay on or close to its shore."],
+    "me-148": ["Tar that once sealed a @ was left behind in {Kuwait remains} at a settlement on the coast of Kuwait, where the pieces still show the print of the hull."],
+    "me-149": ["Mourners had filled much of the @ {Mostly dug}, laying most of their dead in boxes of mud brick with a few pots at the head or the feet."],
+    "me-150": ["Graves from Mesopotamia, Iran and eastern Turkey show that @ was at its most common in the Near East during {Most widespread}, when infants in many communities had their heads bound."],
   };
 
   const WW2_PEOPLE = {

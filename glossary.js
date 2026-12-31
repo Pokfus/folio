@@ -19178,7 +19178,16 @@ window.GLOSSARY = {
 "Exchange_network": "",
 "Neolithic_household": "",
 "Intramural_burial": "",
-"Female_figurine": ""
+"Female_figurine": "",
+"Ophidian_figurine": "",
+"Late_Chalcolithic": "",
+"Social_complexity": "",
+"Tripartite_house": "",
+"Natural_levee": "",
+"Tepe_Gawra": "",
+"Ubaid_expansion": "",
+"Eridu_cemetery": "",
+"Artificial_cranial_deformation": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28406,7 +28415,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Samarra_culture": "from c. 6200 BCE",
 "Halaf_culture": "c. 6000 – 5300 BCE",
 "Halaf_pottery": "c. 6000 – 5300 BCE",
-"Tell_Arpachiyah": "c. 6000 – 5000 BCE"
+"Tell_Arpachiyah": "c. 6000 – 5000 BCE",
+"Late_Chalcolithic": "c. 4500 – 3100 BCE",
+"Ubaid_expansion": "c. 5300 – 4300 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41848,7 +41859,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Exchange_network": ["exchange networks","networks of exchange"],
 "Neolithic_household": ["Neolithic households","Neolithic house","Neolithic houses"],
 "Intramural_burial": ["intramural burials","burial under floors","sub-floor burial","subfloor burial"],
-"Female_figurine": ["female figurines"]
+"Female_figurine": ["female figurines"],
+"Ophidian_figurine": ["ophidian figurine","ophidian figurines","Ubaid figurines","lizard-headed figurines"],
+"Late_Chalcolithic": ["Late Chalcolithic period","LC 1–5"],
+"Social_complexity": ["complex society","complex societies"],
+"Tripartite_house": ["tripartite house","tripartite houses","tripartite plan","tripartite building"],
+"Natural_levee": ["natural levee","natural levees","river levee","river levees"],
+"Tepe_Gawra": ["Tepe Gawra","Gawra"],
+"Ubaid_expansion": ["Ubaid expansion","Ubaid horizon"],
+"Eridu_cemetery": ["Eridu cemetery","cemetery of Eridu","cemetery at Eridu"],
+"Artificial_cranial_deformation": ["artificial cranial deformation","cranial deformation","cranial modification","head shaping","headshaping","head binding"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61404,7 +61424,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Exchange_network": ["concept","trade","economy","neolithic","history"],
 "Neolithic_household": ["concept","family","neolithic","history","archaeology"],
 "Intramural_burial": ["practice","burial","archaeology","history"],
-"Female_figurine": ["object","art","archaeology","prehistory","history"]
+"Female_figurine": ["object","art","archaeology","prehistory","history"],
+"Ophidian_figurine": ["object","mesopotamia","ubaid","prehistory"],
+"Late_Chalcolithic": ["era","mesopotamia","prehistory","chalcolithic"],
+"Social_complexity": ["concept","society","archaeology","mesopotamia"],
+"Tripartite_house": ["architecture","house","mesopotamia","ubaid"],
+"Natural_levee": ["geography","rivers","irrigation","landform"],
+"Tepe_Gawra": ["archaeological site","mesopotamia","iraq","ubaid"],
+"Ubaid_expansion": ["concept","mesopotamia","ubaid","archaeology"],
+"Eridu_cemetery": ["archaeological site","burial","mesopotamia","ubaid"],
+"Artificial_cranial_deformation": ["practice","anthropology","body modification","prehistory"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
