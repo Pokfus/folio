@@ -1,0 +1,1247 @@
+seq,line,point,cc,geoname,current,ascii,admin,kind,lon,lat,population,status,candidates,source
+0,96,Esztergom,HU,3053163,Esztergom,Esztergom,12,PPLA2,18.74148,47.7928,28785,name match,1,GeoNames cities500 3053163
+1,96,Székesfehérvár,HU,3044774,Székesfehérvár,Szekesfehervar,08,PPLA,18.41034,47.18995,101600,name match,1,GeoNames cities500 3044774
+2,96,Veszprém,HU,3042929,Veszprém,Veszprem,23,PPLA,17.91149,47.09327,56927,name match,1,GeoNames cities500 3042929
+3,96,Pannonhalma,HU,3046693,Pannonhalma,Pannonhalma,09,PPLA2,17.75535,47.54946,4089,name match,1,GeoNames cities500 3046693
+4,96,Győr,HU,3052009,Győr,Gyor,09,PPLA,17.63512,47.68333,129301,name match,1,GeoNames cities500 3052009
+5,96,Buda,HU,3054643,Budapest,Budapest,05,PPLC,19.04045,47.49835,1741041,proxy,1,GeoNames cities500 3054643
+6,96,Óbuda,HU,3047211,Óbuda,Obuda,05,PPLX,19.039,47.538,33836,name match,1,GeoNames cities500 3047211
+7,96,Pest,HU,3054643,Budapest,Budapest,05,PPLC,19.04045,47.49835,1741041,proxy,1,GeoNames cities500 3054643
+8,96,Pressburg,SK,3060972,Bratislava,Bratislava,02,PPLC,17.10674,48.14816,423737,proxy,1,GeoNames cities500 3060972
+9,96,Nitra,SK,3058531,Nitra,Nitra,04,PPLA,18.08453,48.30763,86329,name match,1,GeoNames cities500 3058531
+10,96,Sopron,HU,3045190,Sopron,Sopron,09,PPL,16.59049,47.68501,62246,name match,1,GeoNames cities500 3045190
+11,96,Pécs,HU,3046526,Pécs,Pecs,02,PPLA,18.22814,46.07617,145347,name match,1,GeoNames cities500 3046526
+12,96,Somogyvár,HU,3045212,Somogyvár,Somogyvar,17,PPL,17.66289,46.5814,2023,name match,1,GeoNames cities500 3045212
+13,96,Kalocsa,HU,3050719,Kalocsa,Kalocsa,01,PPLA2,18.97283,46.52981,18242,name match,1,GeoNames cities500 3050719
+14,96,Vác,HU,3043293,Vác,Vac,16,PPL,19.13612,47.77591,33646,name match,1,GeoNames cities500 3043293
+15,96,Bihar,RO,684882,Biharia,Biharia,05,PPLA2,21.91667,47.15,3493,proxy,1,GeoNames cities500 684882
+16,96,Alba Iulia,RO,686578,Alba Iulia,Alba Iulia,01,PPLA,23.58333,46.06667,64227,name match,1,GeoNames cities500 686578
+17,96,Kolozsvár,RO,681290,Cluj-Napoca,Cluj-Napoca,13,PPLA,23.6,46.76667,286598,proxy,1,GeoNames cities500 681290
+18,96,Cenad,RO,682428,Cenad,Cenad,36,PPLA2,20.58333,46.13333,4218,name match,1,GeoNames cities500 682428
+19,96,Temesvár,RO,665087,Timişoara,Timisoara,36,PPLA,21.22571,45.75372,250849,proxy,1,GeoNames cities500 665087
+20,96,Sava,HU SK RO HR RS,,,,,,,,,unresolved,,
+21,96,Drava,HU SK RO HR RS,,,,,,,,,unresolved,,
+22,96,Somogy,HU,3046526,Pécs,Pecs,02,PPLA,18.22814,46.07617,145347,proxy,1,GeoNames cities500 3046526
+23,96,Transylvania,HU SK RO HR RS,,,,,,,,,unresolved,,
+24,96,Gyula,HU,720334,Gyula,Gyula,03,PPLA2,21.28333,46.65,32269,name match,1,GeoNames cities500 720334
+25,96,Maros,RO,675311,Izvoru Mureșului,Izvoru Muresului,20,PPL,25.68274,46.6271,800,proxy,1,GeoNames cities500 675311
+26,96,Međimurje,HU SK RO HR RS,,,,,,,,,unresolved,,
+27,96,Syrmia,HU SK RO HR RS,,,,,,,,,unresolved,,
+28,100,Gniezno,PL,3099112,Gniezno,Gniezno,86,PPLA2,17.58259,52.53481,70269,name match,1,GeoNames cities500 3099112
+29,100,Poznań,PL,3088171,Poznań,Poznan,86,PPLA,16.92993,52.40692,536151,name match,2,GeoNames cities500 3088171
+30,100,Ostrów Lednicki,PL CZ DE UA,,,,,,,,,unresolved,,
+31,100,Kruszwica,PL,3094585,Kruszwica,Kruszwica,73,PPLA3,18.33131,52.67562,9494,name match,1,GeoNames cities500 3094585
+32,100,Płock,PL,3088825,Płock,Plock,78,PPLA2,19.70638,52.54682,127474,name match,2,GeoNames cities500 3088825
+33,100,Gdańsk,PL,3099434,Gdańsk,Gdansk,82,PPLA,18.64912,54.35227,487371,name match,1,GeoNames cities500 3099434
+34,100,Kołobrzeg,PL,3095795,Kołobrzeg,Kolobrzeg,87,PPLA3,15.58342,54.17565,44377,name match,1,GeoNames cities500 3095795
+35,100,Szczecin,PL,3083829,Szczecin,Szczecin,87,PPLA,14.55302,53.42894,395513,name match,1,GeoNames cities500 3083829
+36,100,Wolin,PL,3081471,Wolin,Wolin,87,PPLA3,14.61465,53.84214,12438,name match,2,GeoNames cities500 3081471
+37,100,Warsaw,PL,756135,Warsaw,Warsaw,78,PPLC,21.01178,52.22977,1702139,name match,1,GeoNames cities500 756135
+38,100,Kraków,PL,3094802,Kraków,Krakow,77,PPLA,19.93658,50.06143,816614,name match,2,GeoNames cities500 3094802
+39,100,Wrocław,PL,3081368,Wrocław,Wroclaw,72,PPLA,17.03006,51.10286,672545,name match,1,GeoNames cities500 3081368
+40,100,Sandomierz,PL,759603,Sandomierz,Sandomierz,84,PPLA2,21.74898,50.68265,25087,name match,1,GeoNames cities500 759603
+41,100,Przemyśl,PL,761168,Przemyśl,Przemysl,80,PPLA2,22.76728,49.78498,67013,name match,1,GeoNames cities500 761168
+42,100,Cherven,PL CZ DE UA,,,,,,,,,unresolved,,
+43,100,Prague,CZ,3067696,Prague,Prague,52,PPLC,14.42076,50.08804,1165581,name match,1,GeoNames cities500 3067696
+44,100,Vyšehrad,CZ,3067696,Prague,Prague,52,PPLC,14.42076,50.08804,1165581,proxy,1,GeoNames cities500 3067696
+45,100,Libice,CZ,3071947,Libice nad Cidlinou,Libice nad Cidlinou,88,PPL,15.1782,50.12677,1219,proxy,1,GeoNames cities500 3071947
+46,100,Brno,CZ,3078610,Brno,Brno,78,PPLA,16.60796,49.19522,404296,name match,1,GeoNames cities500 3078610
+47,100,Olomouc,CZ,3069011,Olomouc,Olomouc,84,PPLA,17.25175,49.59552,99496,name match,1,GeoNames cities500 3069011
+48,100,Znojmo,CZ,3061344,Znojmo,Znojmo,78,PPLA2,16.0488,48.8555,35280,name match,1,GeoNames cities500 3061344
+49,100,Bautzen,DE,2951881,Bautzen,Bautzen,13,PPLA3,14.43494,51.18035,41972,name match,1,GeoNames cities500 2951881
+50,100,Meissen,DE,2872155,Meissen,Meissen,13,PPLA3,13.4737,51.16158,28492,name match,1,GeoNames cities500 2872155
+51,100,Elbe,DE,3208598,Elbe,Elbe,06,PPLA4,10.28333,52.08333,1853,name match,1,GeoNames cities500 3208598
+52,100,Oder,PL CZ DE UA,,,,,,,,,unresolved,,
+53,100,Silesia,PL CZ DE UA,,,,,,,,,unresolved,,
+54,100,Pomerania,PL CZ DE UA,,,,,,,,,unresolved,,
+55,100,Moravia,PL CZ DE UA,,,,,,,,,unresolved,,
+56,100,Lusatia,PL CZ DE UA,,,,,,,,,unresolved,,
+57,100,Cherven towns,PL CZ DE UA,,,,,,,,,unresolved,,
+58,104,Aachen,DE,3247449,Aachen,Aachen,07,PPLA3,6.08342,50.77664,265208,name match,1,GeoNames cities500 3247449
+59,104,Cologne,IT,3178287,Cologne,Cologne,09,PPLA3,9.9418,45.57862,7032,ambiguous,3,GeoNames cities500 3178287
+60,104,Mainz,DE,2874225,Mainz,Mainz,08,PPLA,8.28008,49.98185,222889,name match,1,GeoNames cities500 2874225
+61,104,Trier,DE,2821164,Trier,Trier,08,PPLA4,6.63935,49.75565,100129,name match,1,GeoNames cities500 2821164
+62,104,Frankfurt,DE,2925533,Frankfurt am Main,Frankfurt am Main,05,PPLA3,8.68417,50.11552,650000,proxy,2,GeoNames cities500 2925533
+63,104,Worms,DE,2806142,Worms,Worms,08,PPLA3,8.35916,49.63278,81099,name match,1,GeoNames cities500 2806142
+64,104,Speyer,DE,2830582,Speyer,Speyer,08,PPLA3,8.43111,49.32083,50343,name match,1,GeoNames cities500 2830582
+65,104,Quedlinburg,DE,2851465,Quedlinburg,Quedlinburg,14,PPL,11.15006,51.78843,23139,name match,1,GeoNames cities500 2851465
+66,104,Magdeburg,DE,2874545,Magdeburg,Magdeburg,14,PPLA,11.63189,52.13129,244329,name match,1,GeoNames cities500 2874545
+67,104,Hildesheim,DE,2904789,Hildesheim,Hildesheim,06,PPLA3,9.95112,52.15077,103052,name match,1,GeoNames cities500 2904789
+68,104,Merseburg,DE,2871736,Merseburg,Merseburg,14,PPLA3,11.98923,51.35478,34780,name match,1,GeoNames cities500 2871736
+69,104,Regensburg,DE,2849483,Regensburg,Regensburg,02,PPLA2,12.10161,49.01513,151389,name match,1,GeoNames cities500 2849483
+70,104,Bamberg,DE,2952984,Bamberg,Bamberg,02,PPLA3,10.90067,49.89873,70047,name match,1,GeoNames cities500 2952984
+71,104,Augsburg,DE,2954172,Augsburg,Augsburg,02,PPLA2,10.89851,48.37154,301105,name match,1,GeoNames cities500 2954172
+72,104,Salzburg,AT,2766824,Salzburg,Salzburg,05,PPLA,13.04399,47.79941,157834,name match,2,GeoNames cities500 2766824
+73,104,Hamburg,DE,2911298,Hamburg,Hamburg,04,PPLA,9.99302,53.55073,1973896,name match,1,GeoNames cities500 2911298
+74,104,Bremen,DE,2944388,Bremen,Bremen,03,PPLA,8.80717,53.07582,546501,name match,1,GeoNames cities500 2944388
+75,104,Lübeck,DE,2875601,Lübeck,Luebeck,10,PPLA3,10.68729,53.86893,212207,name match,1,GeoNames cities500 2875601
+76,104,Brandenburg,DE,2945358,Brandenburg an der Havel,Brandenburg an der Havel,11,PPL,12.55,52.41667,59826,proxy,1,GeoNames cities500 2945358
+77,104,Havelberg,DE,2908644,Havelberg,Havelberg,14,PPL,12.07552,52.83088,7078,name match,1,GeoNames cities500 2908644
+78,104,Berlin,DE,2950159,Berlin,Berlin,16,PPLC,13.41053,52.52437,3426354,name match,2,GeoNames cities500 2950159
+79,104,Dresden,DE,2935022,Dresden,Dresden,13,PPLA,13.73832,51.05089,564904,name match,1,GeoNames cities500 2935022
+80,104,Nuremberg,DE,2861650,Nuremberg,Nuremberg,02,PPLA3,11.07752,49.45421,515543,name match,1,GeoNames cities500 2861650
+81,104,Munich,DE,2867714,Munich,Munich,02,PPLA,11.57549,48.13743,1505005,name match,1,GeoNames cities500 2867714
+82,104,Strasbourg,FR,2973783,Strasbourg,Strasbourg,44,PPLA,7.74553,48.58392,274845,name match,1,GeoNames cities500 2973783
+83,104,Basel,CH,2661604,Basel,Basel,BS,PPLA,7.57327,47.55839,177595,name match,1,GeoNames cities500 2661604
+84,104,Zürich,CH,2657896,Zürich,Zuerich,ZH,PPLA,8.55,47.36667,415367,name match,1,GeoNames cities500 2657896
+85,104,Bern,CH,2661552,Bern,Bern,BE,PPLC,7.44744,46.94809,121631,name match,2,GeoNames cities500 2661552
+86,104,Chur,CH,2661169,Chur,Chur,GR,PPLA,9.53287,46.84986,35373,name match,1,GeoNames cities500 2661169
+87,104,Schwyz,CH,2658665,Schwyz,Schwyz,SZ,PPLA,8.65414,47.02076,15181,name match,1,GeoNames cities500 2658665
+88,104,Vienna,AT,2761369,Vienna,Vienna,09,PPLC,16.37208,48.20849,1691468,name match,1,GeoNames cities500 2761369
+89,104,Melk,AT,2771682,Melk,Melk,03,PPLA3,15.33186,48.22737,4276,name match,1,GeoNames cities500 2771682
+90,104,Krems,AT,2773549,Krems an der Donau,Krems an der Donau,03,PPLA3,15.61415,48.40921,15103,proxy,1,GeoNames cities500 2773549
+91,104,Graz,AT,2778067,Graz,Graz,06,PPLA,15.44197,47.06733,303270,name match,1,GeoNames cities500 2778067
+92,104,Innsbruck,AT,2775220,Innsbruck,Innsbruck,07,PPLA,11.39454,47.26266,132493,name match,1,GeoNames cities500 2775220
+93,104,Ljubljana,SI,3196359,Ljubljana,Ljubljana,61,PPLC,14.50513,46.05108,272220,name match,1,GeoNames cities500 3196359
+94,104,Aquileia,IT,3182943,Aquileia,Aquileia,06,PPLA3,13.36779,45.7683,2939,name match,1,GeoNames cities500 3182943
+95,104,Gorizia,IT,3175986,Gorizia,Gorizia,06,PPLA2,13.62167,45.94088,34428,name match,1,GeoNames cities500 3175986
+96,104,Luxembourg,FR,2997000,Paris 06 Luxembourg,Paris 06 Luxembourg,11,PPL,2.33,48.8493,40389,proxy,1,GeoNames cities500 2997000
+97,104,Liège,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+98,104,Namur,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+99,104,Carinthia,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+100,104,Styria,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+101,104,Bavaria,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+102,104,Swabia,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+103,104,Franconia,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+104,104,Lotharingia,DE AT CH SI IT FR,,,,,,,,,unresolved,,
+105,108,Rome,IT,3169070,Rome,Rome,07,PPLC,12.51133,41.89193,2318895,name match,1,GeoNames cities500 3169070
+106,108,Lateran,IT,3169070,Rome,Rome,07,PPLC,12.51133,41.89193,2318895,proxy,1,GeoNames cities500 3169070
+107,108,Castel Sant’Angelo,IT,3179476,Castel Sant'Angelo,Castel Sant'Angelo,07,PPLA3,13.02738,42.39373,480,name match,2,GeoNames cities500 3179476
+108,108,Ravenna,IT,3169561,Ravenna,Ravenna,05,PPLA2,12.20121,44.41344,80868,name match,1,GeoNames cities500 3169561
+109,108,Classe,IT,3178555,Classe,Classe,05,PPL,12.23654,44.37955,1989,name match,1,GeoNames cities500 3178555
+110,108,Pavia,IT,3171366,Pavia,Pavia,09,PPLA2,9.15917,45.19205,65734,name match,1,GeoNames cities500 3171366
+111,108,Milan,IT,3173435,Milan,Milan,09,PPLA,9.18951,45.46427,1371498,name match,1,GeoNames cities500 3173435
+112,108,Ivrea,IT,3175384,Ivrea,Ivrea,12,PPLA3,7.87617,45.46723,23599,name match,1,GeoNames cities500 3175384
+113,108,Turin,IT,3165524,Turin,Turin,12,PPLA,7.68682,45.07049,847287,name match,1,GeoNames cities500 3165524
+114,108,Como,IT,3178229,Como,Como,09,PPLA2,9.0832,45.80819,84808,name match,1,GeoNames cities500 3178229
+115,108,Verona,IT,3164527,Verona,Verona,20,PPLA2,10.9938,45.43854,258031,name match,1,GeoNames cities500 3164527
+116,108,Padua,IT,3171728,Padua,Padua,20,PPLA2,11.88586,45.40797,203725,name match,1,GeoNames cities500 3171728
+117,108,Venice,IT,3164603,Venice,Venice,20,PPLA,12.33265,45.43713,51298,name match,1,GeoNames cities500 3164603
+118,108,Torcello,IT FR,,,,,,,,,unresolved,,
+119,108,Grado,IT,3175960,Grado,Grado,06,PPLA3,13.40323,45.67774,6767,name match,1,GeoNames cities500 3175960
+120,108,Treviso,IT,3165201,Treviso,Treviso,20,PPLA2,12.2416,45.66673,85760,name match,1,GeoNames cities500 3165201
+121,108,Brescia,IT,3181554,Brescia,Brescia,09,PPLA2,10.21472,45.53558,200423,name match,1,GeoNames cities500 3181554
+122,108,Bergamo,IT,3182164,Bergamo,Bergamo,09,PPLA2,9.66721,45.69601,121200,name match,1,GeoNames cities500 3182164
+123,108,Vicenza,IT,3164419,Vicenza,Vicenza,20,PPLA2,11.5475,45.54672,111980,name match,1,GeoNames cities500 3164419
+124,108,Mantua,IT,3174051,Mantua,Mantua,09,PPLA2,10.79784,45.16031,39260,name match,1,GeoNames cities500 3174051
+125,108,Cremona,IT,3177838,Cremona,Cremona,09,PPLA2,10.02129,45.13325,71223,name match,1,GeoNames cities500 3177838
+126,108,Bologna,IT,3181928,Bologna,Bologna,05,PPLA,11.33875,44.49381,394843,name match,1,GeoNames cities500 3181928
+127,108,Ferrara,IT,3177090,Ferrara,Ferrara,05,PPLA2,11.62057,44.83804,132009,name match,2,GeoNames cities500 3177090
+128,108,Canossa,IT FR,,,,,,,,,unresolved,,
+129,108,Lucca,IT,3174530,Lucca,Lucca,16,PPLA2,10.50447,43.84369,81748,name match,1,GeoNames cities500 3174530
+130,108,Pisa,IT,3170647,Pisa,Pisa,16,PPLA2,10.4036,43.70853,109960,name match,1,GeoNames cities500 3170647
+131,108,Florence,IT,3176959,Florence,Florence,16,PPLA,11.24626,43.77925,367150,name match,1,GeoNames cities500 3176959
+132,108,Siena,IT,3166548,Siena,Siena,16,PPLA2,11.33064,43.31822,53901,name match,1,GeoNames cities500 3166548
+133,108,Arezzo,IT,3182884,Arezzo,Arezzo,16,PPLA2,11.88068,43.46276,100734,name match,1,GeoNames cities500 3182884
+134,108,Spoleto,IT,3166236,Spoleto,Spoleto,18,PPLA3,12.73899,42.74071,19266,name match,1,GeoNames cities500 3166236
+135,108,Perugia,IT,3171180,Perugia,Perugia,18,PPLA,12.38878,43.1122,120137,name match,1,GeoNames cities500 3171180
+136,108,Ancona,IT,3183089,Ancona,Ancona,10,PPLA,13.5103,43.60717,89994,name match,1,GeoNames cities500 3183089
+137,108,Genoa,IT,3176219,Genoa,Genoa,08,PPLA,8.94439,44.40478,580097,name match,1,GeoNames cities500 3176219
+138,108,Savona,IT,3167022,Savona,Savona,08,PPLA2,8.47715,44.30905,61345,name match,1,GeoNames cities500 3167022
+139,108,Nice,FR,2990440,Nice,Nice,93,PPLA2,7.26608,43.70313,342669,name match,1,GeoNames cities500 2990440
+140,108,Cagliari,IT,2525473,Cagliari,Cagliari,14,PPLA,9.11917,39.23054,149257,name match,1,GeoNames cities500 2525473
+141,108,Oristano,IT,2523964,Oristano,Oristano,14,PPLA2,8.59257,39.9036,31671,name match,1,GeoNames cities500 2523964
+142,108,Torres,IT,3170069,Porto Torres,Porto Torres,14,PPLA3,8.40531,40.83375,21653,proxy,1,GeoNames cities500 3170069
+143,108,Sassari,IT,3167096,Sassari,Sassari,14,PPLA2,8.55552,40.72586,91895,name match,1,GeoNames cities500 3167096
+144,108,Gallura,IT FR,,,,,,,,,unresolved,,
+145,108,Bonifacio,FR,3031801,Bonifacio,Bonifacio,94,PPL,9.15667,41.38723,2781,name match,1,GeoNames cities500 3031801
+146,108,Corsica,IT,12022808,Corsica,Corsica,09,PPLX,9.23149,45.46337,19658,name match,1,GeoNames cities500 12022808
+147,108,Sardinia,IT FR,,,,,,,,,unresolved,,
+148,108,Tuscany,IT FR,,,,,,,,,unresolved,,
+149,110,Capua,IT,3180601,Capua,Capua,04,PPLA3,14.21269,41.10519,15438,name match,1,GeoNames cities500 3180601
+150,110,Benevento,IT,3182179,Benevento,Benevento,04,PPLA2,14.77816,41.1307,58418,name match,1,GeoNames cities500 3182179
+151,110,Salerno,IT,3168673,Salerno,Salerno,04,PPLA2,14.79328,40.67545,125797,name match,1,GeoNames cities500 3168673
+152,110,Naples,IT,3172394,Naples,Naples,04,PPLA,14.26811,40.85216,909048,name match,1,GeoNames cities500 3172394
+153,110,Gaeta,IT,3176438,Gaeta,Gaeta,07,PPLA3,13.57082,41.21408,19936,name match,1,GeoNames cities500 3176438
+154,110,Amalfi,IT,3183130,Amalfi,Amalfi,04,PPLA3,14.60238,40.6349,4933,name match,1,GeoNames cities500 3183130
+155,110,Monte Cassino,IT MT,,,,,,,,,unresolved,,
+156,110,Bari,IT,3182351,Bari,Bari,13,PPLA,16.86982,41.12066,316491,name match,1,GeoNames cities500 3182351
+157,110,Trani,IT,3165322,Trani,Trani,13,PPLA2,16.41011,41.27733,53981,name match,1,GeoNames cities500 3165322
+158,110,Taranto,IT,3165926,Taranto,Taranto,13,PPLA2,17.24707,40.46438,198585,name match,1,GeoNames cities500 3165926
+159,110,Otranto,IT,3171785,Otranto,Otranto,13,PPLA3,18.48682,40.14789,4914,name match,1,GeoNames cities500 3171785
+160,110,Matera,IT,3173721,Matera,Matera,02,PPLA2,16.60463,40.66599,60403,name match,1,GeoNames cities500 3173721
+161,110,Rossano,IT,2523578,Rossano,Rossano,03,PPLA3,16.63447,39.57622,5194,name match,1,GeoNames cities500 2523578
+162,110,Reggio,IT,2523630,Reggio Calabria,Reggio Calabria,03,PPLA2,15.66129,38.11047,182455,proxy,1,GeoNames cities500 2523630
+163,110,Messina,IT,2524170,Messina,Messina,15,PPLA2,15.55256,38.19394,219948,name match,1,GeoNames cities500 2524170
+164,110,Taormina,IT,2522975,Taormina,Taormina,15,PPLA3,15.28851,37.85358,5790,name match,1,GeoNames cities500 2522975
+165,110,Catania,IT,2525068,Catania,Catania,15,PPLA2,15.07041,37.49223,311584,name match,1,GeoNames cities500 2525068
+166,110,Palermo,IT,2523920,Palermo,Palermo,15,PPLA,13.3636,38.1166,648260,name match,1,GeoNames cities500 2523920
+167,110,Syracuse,IT,2523083,Siracusa,Siracusa,15,PPLA2,15.28664,37.07542,121605,proxy,1,GeoNames cities500 2523083
+168,110,Noto,IT,2523998,Noto,Noto,15,PPLA3,15.06977,36.89244,18421,name match,1,GeoNames cities500 2523998
+169,110,Mazara,IT,2524205,Mazara del Vallo,Mazara del Vallo,15,PPLA3,12.58986,37.65535,51534,proxy,1,GeoNames cities500 2524205
+170,110,Trapani,IT,2522876,Trapani,Trapani,15,PPLA2,12.53617,38.0176,67531,name match,1,GeoNames cities500 2522876
+171,110,Mdina,MT,2562746,Imdina,Imdina,20,PPLA,14.40312,35.88636,193,proxy,1,GeoNames cities500 2562746
+172,110,Gozo,MT,2562619,Victoria,Victoria,46,PPLA,14.24118,36.04473,6596,proxy,1,GeoNames cities500 2562619
+173,110,Malta,IT MT,,,,,,,,,unresolved,,
+174,110,Sicily,IT MT,,,,,,,,,unresolved,,
+175,110,Calabria,IT MT,,,,,,,,,unresolved,,
+176,110,Apulia,IT MT,,,,,,,,,unresolved,,
+177,116,London,GB,2643743,London,London,ENG,PPLC,-0.12574,51.50853,8961989,name match,2,GeoNames cities500 2643743
+178,116,Westminster,GB,2634341,City of Westminster,City of Westminster,ENG,PPLA3,-0.1357,51.4975,247614,proxy,1,GeoNames cities500 2634341
+179,116,Winchester,GB,2633858,Winchester,Winchester,ENG,PPLA2,-1.3187,51.06513,46074,name match,1,GeoNames cities500 2633858
+180,116,Canterbury,GB,2653877,Canterbury,Canterbury,ENG,PPL,1.07992,51.27904,55087,name match,1,GeoNames cities500 2653877
+181,116,Dover,GB,2651048,Dover,Dover,ENG,PPL,1.31257,51.12598,41709,name match,1,GeoNames cities500 2651048
+182,116,Southampton,GB,2637487,Southampton,Southampton,ENG,PPLA2,-1.40428,50.90395,269781,name match,1,GeoNames cities500 2637487
+183,116,Portsmouth,GB,2639996,Portsmouth,Portsmouth,ENG,PPLA2,-1.09125,50.79899,208100,name match,1,GeoNames cities500 2639996
+184,116,Exeter,GB,2649808,Exeter,Exeter,ENG,PPLA2,-3.52751,50.7236,130709,name match,1,GeoNames cities500 2649808
+185,116,Tavistock,GB,2636174,Tavistock,Tavistock,ENG,PPL,-4.14418,50.54944,12675,name match,1,GeoNames cities500 2636174
+186,116,Lydford,GB,,,,,,,,,unresolved,,
+187,116,Wareham,GB,2634776,Wareham,Wareham,ENG,PPL,-2.11058,50.68792,7592,name match,1,GeoNames cities500 2634776
+188,116,Bristol,GB,2654675,Bristol,Bristol,ENG,PPLA2,-2.59665,51.45523,479024,name match,1,GeoNames cities500 2654675
+189,116,Bath,GB,2656173,Bath,Bath,ENG,PPLA2,-2.36172,51.3751,101557,name match,1,GeoNames cities500 2656173
+190,116,Oxford,GB,2640729,Oxford,Oxford,ENG,PPLA2,-1.25596,51.75222,162100,name match,1,GeoNames cities500 2640729
+191,116,Cambridge,GB,2653941,Cambridge,Cambridge,ENG,PPLA2,0.11667,52.2,145674,name match,1,GeoNames cities500 2653941
+192,116,Maldon,GB,2643160,Maldon,Maldon,ENG,PPL,0.67463,51.7311,23380,name match,1,GeoNames cities500 2643160
+193,116,Ipswich,GB,2646057,Ipswich,Ipswich,ENG,PPLA2,1.15545,52.05917,178835,name match,1,GeoNames cities500 2646057
+194,116,Norwich,GB,2641181,Norwich,Norwich,ENG,PPLA2,1.29834,52.62783,143135,name match,1,GeoNames cities500 2641181
+195,116,York,GB,2633352,York,York,ENG,PPLA2,-1.08271,53.95763,156135,name match,1,GeoNames cities500 2633352
+196,116,Lincoln,GB,2644487,Lincoln,Lincoln,ENG,PPLA2,-0.53792,53.22683,103813,name match,1,GeoNames cities500 2644487
+197,116,Nottingham,GB,2641170,Nottingham,Nottingham,ENG,PPLA2,-1.15047,52.9536,323632,name match,1,GeoNames cities500 2641170
+198,116,Chester,GB,2653228,Chester,Chester,ENG,PPLA2,-2.89189,53.1905,90524,name match,1,GeoNames cities500 2653228
+199,116,Carlisle,GB,2653775,Carlisle,Carlisle,ENG,PPLA2,-2.9382,54.8951,78470,name match,1,GeoNames cities500 2653775
+200,116,Bamburgh,GB,2656425,Bamburgh,Bamburgh,ENG,PPLA3,-1.71704,55.60652,279,name match,1,GeoNames cities500 2656425
+201,116,Durham,GB,2650628,Durham,Durham,ENG,PPLA2,-1.57566,54.77676,47785,name match,1,GeoNames cities500 2650628
+202,116,Lindisfarne,GB,,,,,,,,,unresolved,,
+203,116,Berwick,GB,2655819,Berwick-Upon-Tweed,Berwick-Upon-Tweed,ENG,PPL,-2.00537,55.76868,12043,proxy,1,GeoNames cities500 2655819
+204,116,Cumberland,GB,,,,,,,,,unresolved,,
+205,116,Northumbria,GB,,,,,,,,,unresolved,,
+206,116,Lothian,GB,,,,,,,,,unresolved,,
+207,116,Carham,GB,,,,,,,,,unresolved,,
+208,118,Edinburgh,GB,2650225,Edinburgh,Edinburgh,SCT,PPLA,-3.19648,55.95206,514990,name match,1,GeoNames cities500 2650225
+209,118,Stirling,GB,2636910,Stirling,Stirling,SCT,PPLA2,-3.93682,56.11903,37910,name match,1,GeoNames cities500 2636910
+210,118,Glasgow,GB,2648579,Glasgow,Glasgow,SCT,PPLA2,-4.25763,55.86515,626410,name match,1,GeoNames cities500 2648579
+211,118,Dumbarton,GB,2650802,Dumbarton,Dumbarton,SCT,PPLA2,-4.57061,55.94433,19950,name match,1,GeoNames cities500 2650802
+212,118,Perth,GB,2640358,Perth,Perth,SCT,PPLA2,-3.43139,56.39522,47350,name match,1,GeoNames cities500 2640358
+213,118,Scone,GB,2641577,Scone,Scone,SCT,PPL,-3.40507,56.41942,5030,name match,1,GeoNames cities500 2641577
+214,118,Dunkeld,GB,2650716,Dunkeld,Dunkeld,SCT,PPL,-3.58559,56.5655,1330,name match,1,GeoNames cities500 2650716
+215,118,Aberdeen,GB,2657832,Aberdeen,Aberdeen,SCT,PPLA2,-2.09814,57.14369,198590,name match,1,GeoNames cities500 2657832
+216,118,Inverness,GB,2646088,Inverness,Inverness,SCT,PPLA2,-4.22398,57.47908,47790,name match,1,GeoNames cities500 2646088
+217,118,Forres,GB,2649192,Forres,Forres,SCT,PPL,-3.62115,57.60997,9900,name match,1,GeoNames cities500 2649192
+218,118,Iona,GB IM,,,,,,,,,unresolved,,
+219,118,Kintyre,GB IM,,,,,,,,,unresolved,,
+220,118,Islay,GB,8299862,Isle of Islay,Isle of Islay,SCT,PPLL,-6.23886,55.78526,3457,proxy,1,GeoNames cities500 8299862
+221,118,Lewis,GB,8299620,Isle of Lewis,Isle of Lewis,SCT,PPLL,-6.38803,58.21901,18500,proxy,1,GeoNames cities500 8299620
+222,118,Man,IM,3042237,Douglas,Douglas,9782170,PPLC,-4.48333,54.15,26218,proxy,2,GeoNames cities500 3042237
+223,118,Orkney,GB,2645198,Kirkwall,Kirkwall,SCT,PPLA2,-2.95873,58.98479,7150,proxy,1,GeoNames cities500 2645198
+224,118,Shetland,GB,2644605,Lerwick,Lerwick,SCT,PPLA2,-1.14427,60.15339,6760,proxy,1,GeoNames cities500 2644605
+225,118,Anglesey,GB,2644037,Llangefni,Llangefni,WLS,PPLA2,-4.31063,53.25561,4864,proxy,1,GeoNames cities500 2644037
+226,118,Aberffraw,GB,2657819,Aberffraw,Aberffraw,WLS,PPL,-4.46543,53.19223,620,name match,1,GeoNames cities500 2657819
+227,118,Conwy,GB,2652426,Conwy,Conwy,WLS,PPLA2,-3.83039,53.28077,3873,name match,1,GeoNames cities500 2652426
+228,118,Caernarfon,GB,2654092,Caernarfon,Caernarfon,WLS,PPLA2,-4.27016,53.14126,9730,name match,1,GeoNames cities500 2654092
+229,118,Harlech,GB,2647471,Harlech,Harlech,WLS,PPL,-4.10831,52.85941,1762,name match,1,GeoNames cities500 2647471
+230,118,Cardiff,GB,2653822,Cardiff,Cardiff,WLS,PPLA,-3.18,51.48,372089,name match,1,GeoNames cities500 2653822
+231,118,Caerwent,GB,2654087,Caerwent,Caerwent,WLS,PPL,-2.76865,51.6112,1201,name match,1,GeoNames cities500 2654087
+232,118,Pembroke,GB,2640503,Pembroke,Pembroke,WLS,PPL,-4.91286,51.67464,7552,name match,1,GeoNames cities500 2640503
+233,118,Carmarthen,GB,2653755,Carmarthen,Carmarthen,WLS,PPLA2,-4.30535,51.85552,15854,name match,1,GeoNames cities500 2653755
+234,118,Dinefwr,GB,2644135,Llandeilo,Llandeilo,WLS,PPL,-3.99154,51.88459,1795,proxy,1,GeoNames cities500 2644135
+235,118,St Davids,GB,2638822,Saint Davids,Saint Davids,WLS,PPL,-5.26554,51.88094,1751,proxy,1,GeoNames cities500 2638822
+236,118,Shrewsbury,GB,2637891,Shrewsbury,Shrewsbury,ENG,PPLA2,-2.75208,52.71009,76782,name match,1,GeoNames cities500 2637891
+237,118,Alba,GB IM,,,,,,,,,unresolved,,
+238,118,Strathclyde,GB IM,,,,,,,,,unresolved,,
+239,118,Cumbria,GB IM,,,,,,,,,unresolved,,
+240,118,Moray,GB IM,,,,,,,,,unresolved,,
+241,118,Caithness,GB IM,,,,,,,,,unresolved,,
+242,118,Hebrides,GB IM,,,,,,,,,unresolved,,
+243,118,Gwynedd,GB IM,,,,,,,,,unresolved,,
+244,118,Powys,GB IM,,,,,,,,,unresolved,,
+245,118,Deheubarth,GB IM,,,,,,,,,unresolved,,
+246,118,Gwent,GB IM,,,,,,,,,unresolved,,
+247,118,Morgannwg,GB IM,,,,,,,,,unresolved,,
+248,120,Dublin,IE,2964574,Dublin,Dublin,L,PPLC,-6.24889,53.33306,1024027,name match,1,GeoNames cities500 2964574
+249,120,Glen Máma,IE GB,,,,,,,,,unresolved,,
+250,120,Tara,IE,2961096,Tulla,Tulla,M,PPL,-8.76056,52.86472,661,proxy,1,GeoNames cities500 2961096
+251,120,Kells,IE,2963528,Kells,Kells,L,PPL,-6.87917,53.72639,4820,name match,1,GeoNames cities500 2963528
+252,120,Clonmacnoise,IE GB,,,,,,,,,unresolved,,
+253,120,Athlone,IE,3313472,Athlone,Athlone,L,PPL,-7.93722,53.42278,22869,name match,1,GeoNames cities500 3313472
+254,120,Armagh,GB,2657060,Armagh,Armagh,NIR,PPLA2,-6.66667,54.35,14801,name match,1,GeoNames cities500 2657060
+255,120,Downpatrick,GB,2651023,Downpatrick,Downpatrick,NIR,PPLA2,-5.71529,54.32814,10507,name match,1,GeoNames cities500 2651023
+256,120,Derry,GB,2643736,Derry,Derry,NIR,PPLA2,-7.30934,54.9981,83652,proxy,1,GeoNames cities500 2643736
+257,120,Ailech,IE GB,,,,,,,,,unresolved,,
+258,120,Galway,IE,2964180,Galway,Galway,C,PPLA,-9.05095,53.27245,85910,name match,1,GeoNames cities500 2964180
+259,120,Kincora or Killaloe,IE,2963376,Killaloe,Killaloe,M,PPL,-8.44361,52.80667,1484,proxy,1,GeoNames cities500 2963376
+260,120,Cashel,IE,2965664,Cashel,Cashel,M,PPL,-7.88556,52.51583,4422,name match,1,GeoNames cities500 2965664
+261,120,Limerick,IE,2962943,Limerick,Limerick,M,PPLA2,-8.62306,52.66472,102287,name match,1,GeoNames cities500 2962943
+262,120,Cork,IE,2965140,Cork,Cork,M,PPLA2,-8.47061,51.89797,224004,name match,1,GeoNames cities500 2965140
+263,120,Waterford,IE,2960992,Waterford,Waterford,M,PPLA2,-7.11194,52.25833,60079,name match,1,GeoNames cities500 2960992
+264,120,Wexford,IE,2960964,Wexford,Wexford,L,PPLA2,-6.4575,52.33417,21524,name match,1,GeoNames cities500 2960964
+265,120,Kilkenny,IE,2963398,Kilkenny,Kilkenny,L,PPLA2,-7.25222,52.65417,21589,name match,1,GeoNames cities500 2963398
+266,120,Leinster,IE GB,,,,,,,,,unresolved,,
+267,120,Connacht,IE GB,,,,,,,,,unresolved,,
+268,120,Killaloe,IE,2963376,Killaloe,Killaloe,M,PPL,-8.44361,52.80667,1484,name match,1,GeoNames cities500 2963376
+269,120,Clontarf,IE GB,,,,,,,,,unresolved,,
+270,120,Glen of the Downs,IE GB,,,,,,,,,unresolved,,
+271,120,Dunlavin,IE,2964507,Dunlavin,Dunlavin,L,PPL,-6.70389,53.05556,838,name match,1,GeoNames cities500 2964507
+272,124,Jelling,DK,2619340,Jelling,Jelling,21,PPL,9.4258,55.75588,4038,name match,1,GeoNames cities500 2619340
+273,124,Ribe,DK,2614813,Ribe,Ribe,21,PPL,8.76966,55.33051,8403,name match,1,GeoNames cities500 2614813
+274,124,Hedeby,DE,2838634,Schleswig,Schleswig,10,PPLA3,9.56829,54.52021,24114,proxy,1,GeoNames cities500 2838634
+275,124,Schleswig,DE,2838634,Schleswig,Schleswig,10,PPLA3,9.56829,54.52021,24114,name match,1,GeoNames cities500 2838634
+276,124,Roskilde,DK,2614481,Roskilde,Roskilde,20,PPLA2,12.08035,55.64152,51916,name match,1,GeoNames cities500 2614481
+277,124,Odense,DK,2615876,Odense,Odense,21,PPLA2,10.38831,55.39594,180863,name match,1,GeoNames cities500 2615876
+278,124,Copenhagen,DK,2618425,Copenhagen,Copenhagen,17,PPLC,12.56553,55.67594,1153615,name match,1,GeoNames cities500 2618425
+279,124,Lund,SE,2693678,Lund,Lund,27,PPLA2,13.19321,55.70584,87244,name match,2,GeoNames cities500 2693678
+280,124,Sigtuna,SE,2679302,Sigtuna,Sigtuna,26,PPLA2,17.72361,59.61731,9074,name match,1,GeoNames cities500 2679302
+281,124,Birka,SE,2716586,Ekerö,Ekeroe,26,PPLA2,17.81212,59.291,11505,proxy,1,GeoNames cities500 2716586
+282,124,Uppsala,SE,2666199,Uppsala,Uppsala,21,PPLA,17.63889,59.85882,177074,name match,1,GeoNames cities500 2666199
+283,124,Stockholm,SE,2673730,Stockholm,Stockholm,26,PPLC,18.06871,59.32938,1515017,name match,1,GeoNames cities500 2673730
+284,124,Kalmar,SE,2702261,Kalmar,Kalmar,09,PPLA,16.36163,56.66157,38408,name match,1,GeoNames cities500 2702261
+285,124,Visby,SE,2662689,Visby,Visby,05,PPLA,18.29602,57.64089,23402,name match,1,GeoNames cities500 2662689
+286,124,Gotland,SE,2662689,Visby,Visby,05,PPLA,18.29602,57.64089,23402,proxy,1,GeoNames cities500 2662689
+287,124,Rügen,DE,2950620,Bergen auf Rügen,Bergen auf Ruegen,12,PPL,13.43349,54.41823,13457,proxy,1,GeoNames cities500 2950620
+288,124,Øresund,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+289,124,Svǫlðr,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+290,124,Oslo,NO,3143244,Oslo,Oslo,12,PPLC,10.74609,59.91273,1082575,name match,1,GeoNames cities500 3143244
+291,124,Kaupang,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+292,124,Bergen,NO,3161732,Bergen,Bergen,46,PPLA,5.32415,60.39299,294029,name match,8,GeoNames cities500 3161732
+293,124,Avaldsnes,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+294,124,Trondheim,NO,3133880,Trondheim,Trondheim,21,PPL,10.39506,63.43049,216518,name match,1,GeoNames cities500 3133880
+295,124,Tórshavn,FO,2611396,Tórshavn,Torshavn,ST,PPLC,-6.77164,62.00973,13200,name match,1,GeoNames cities500 2611396
+296,124,Reykjavík,IS,3413829,Reykjavík,Reykjavik,39,PPLC,-21.89541,64.13548,118918,name match,1,GeoNames cities500 3413829
+297,124,Þingvellir,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+298,124,Skálholt,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+299,124,northern Iceland,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+300,124,Turku,FI,633679,Turku,Turku,02,PPLA,22.26869,60.45148,206655,name match,1,GeoNames cities500 633679
+301,124,Helsinki,FI,658225,Helsinki,Helsinki,01,PPLC,24.93545,60.16952,658864,name match,1,GeoNames cities500 658225
+302,124,Ösel,EE,590939,Kuressaare,Kuressaare,14,PPLA,22.49217,58.25382,12698,proxy,1,GeoNames cities500 590939
+303,124,Reval,EE,588409,Tallinn,Tallinn,01,PPLC,24.75353,59.43696,394024,proxy,1,GeoNames cities500 588409
+304,124,Tartu,EE,588335,Tartu,Tartu,18,PPLA,26.72509,58.38062,91407,name match,1,GeoNames cities500 588335
+305,124,Narva,EE,590031,Narva,Narva,03,PPLA2,28.19028,59.37722,54409,name match,1,GeoNames cities500 590031
+306,124,Riga,LV,456172,Riga,Riga,25,PPLC,24.10589,56.946,742572,name match,1,GeoNames cities500 456172
+307,124,Ikšķile,LV,459598,Ikšķile,Ikskile,21,PPL,24.49679,56.83399,7448,name match,1,GeoNames cities500 459598
+308,124,Daugavgrīva,LV,460416,Daugavgrīva,Daugavgriva,25,PPLX,24.03613,57.04315,9952,name match,1,GeoNames cities500 460416
+309,124,Vilnius,LT,593116,Vilnius,Vilnius,65,PPLC,25.2798,54.68916,542366,name match,1,GeoNames cities500 593116
+310,124,Kaunas,LT,598316,Kaunas,Kaunas,57,PPLA,23.90909,54.90156,289380,name match,1,GeoNames cities500 598316
+311,124,Trakai,LT,593871,Trakai,Trakai,65,PPL,24.93433,54.63783,5530,name match,1,GeoNames cities500 593871
+312,124,Marienburg,PL,3092472,Malbork,Malbork,82,PPL,19.0266,54.03591,36709,proxy,1,GeoNames cities500 3092472
+313,124,Königsberg,RU,554234,Kaliningrad,Kaliningrad,23,PPLA,20.51102,54.70639,475056,proxy,2,GeoNames cities500 554234
+314,124,Neva–Okhta junction,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+315,124,Ladoga,RU,489158,Staraya Ladoga,Staraya Ladoga,42,PPL,32.29413,59.99872,2000,proxy,1,GeoNames cities500 489158
+316,124,sides of Lake Peipus,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+317,124,Viken,SE,2663036,Viken,Viken,27,PPL,12.57429,56.15063,5610,ambiguous,2,GeoNames cities500 2663036
+318,124,Jutland,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+319,124,Scania,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+320,124,Trøndelag,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+321,124,Faroes,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+322,124,Iceland,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+323,124,Lake Peipus,DK DE SE NO FI FO IS EE LV LT PL RU,,,,,,,,,unresolved,,
+324,124,Akureyri,IS,2633274,Akureyri,Akureyri,40,PPLA,-18.0878,65.68353,19219,name match,1,GeoNames cities500 2633274
+325,128,Kyiv,UA,703448,Kyiv,Kyiv,12,PPLC,30.5238,50.45466,2952301,name match,1,GeoNames cities500 703448
+326,128,Vyshhorod,UA,688723,Vyshhorod,Vyshhorod,13,PPLA2,30.48566,50.58312,33109,name match,1,GeoNames cities500 688723
+327,128,Bilhorod,RU,578072,Belgorod,Belgorod,09,PPLA,36.58091,50.60343,345289,proxy,1,GeoNames cities500 578072
+328,128,Pereiaslav,UA,697637,Pereiaslav,Pereiaslav,13,PPL,31.44969,50.06739,26273,name match,1,GeoNames cities500 697637
+329,128,Chernigov,UA,710735,Chernihiv,Chernihiv,02,PPLA,31.28656,51.50541,282747,proxy,1,GeoNames cities500 710735
+330,128,Liubech,UA,702477,Liubech,Liubech,02,PPLA3,30.66018,51.70219,1890,name match,1,GeoNames cities500 702477
+331,128,Turov,BY,620676,Turaŭ,Turau,02,PPL,27.735,52.0683,3100,proxy,1,GeoNames cities500 620676
+332,128,Volodymyr,UA,689378,Volodymyr-Volynskyi,Volodymyr-Volynskyi,24,PPLA2,24.32119,50.85033,37910,proxy,1,GeoNames cities500 689378
+333,128,Halych,UA,709034,Halych,Halych,06,PPLA2,24.72748,49.12374,6086,name match,1,GeoNames cities500 709034
+334,128,Terebovlia,UA,691693,Terebovlia,Terebovlia,22,PPLA2,25.68886,49.29967,13425,name match,1,GeoNames cities500 691693
+335,128,Smolensk,RU,491687,Smolensk,Smolensk,69,PPLA,32.05088,54.77826,330025,name match,1,GeoNames cities500 491687
+336,128,Minsk,BY,625144,Minsk,Minsk,04,PPLC,27.56653,53.90019,1742124,name match,1,GeoNames cities500 625144
+337,128,Polotsk,BY,623317,Polotsk,Polotsk,07,PPLA2,28.7856,55.4879,79285,name match,1,GeoNames cities500 623317
+338,128,Pskov,RU,504341,Pskov,Pskov,60,PPLA,28.33181,57.81922,210501,name match,1,GeoNames cities500 504341
+339,128,Novgorod,RU,519336,Velikiy Novgorod,Velikiy Novgorod,52,PPLA,31.27104,58.52131,222868,proxy,1,GeoNames cities500 519336
+340,128,Rostov,RU,501175,Rostov-on-Don,Rostov-on-Don,61,PPLA,39.70769,47.21997,1130305,proxy,2,GeoNames cities500 501175
+341,128,Suzdal,RU,485824,Suzdal’,Suzdal',83,PPLA2,40.44978,56.42408,11183,name match,1,GeoNames cities500 485824
+342,128,Murom,RU,524294,Murom,Murom,83,PPLA2,42.02388,55.56853,126931,name match,1,GeoNames cities500 524294
+343,128,Ryazan,RU,500096,Ryazan’,Ryazan',62,PPLA,39.70415,54.62696,538962,name match,1,GeoNames cities500 500096
+344,128,Moscow,RU,524901,Moscow,Moscow,48,PPLC,37.61781,55.75204,10381222,name match,1,GeoNames cities500 524901
+345,128,Vladimir,RU,473247,Vladimir,Vladimir,83,PPLA,40.39976,56.13854,357024,name match,4,GeoNames cities500 473247
+346,128,Tver,RU,480060,Tver,Tver,77,PPLA,35.90057,56.85836,420065,name match,1,GeoNames cities500 480060
+347,128,Nizhny Novgorod,RU,520555,Nizhniy Novgorod,Nizhniy Novgorod,51,PPLA,44.00205,56.32867,1259013,proxy,1,GeoNames cities500 520555
+348,128,Tmutarakan,RU,484670,Taman,Taman,38,PPL,36.71609,45.2117,9417,proxy,1,GeoNames cities500 484670
+349,128,Kerch,UA,706524,Kerch,Kerch,11,PPLA2,36.47542,45.35675,148932,name match,1,GeoNames cities500 706524
+350,128,Cherson,UA,694423,Sevastopol,Sevastopol,20,PPLA,33.52134,44.60795,547820,proxy,1,GeoNames cities500 694423
+351,128,Soldaia,UA,692315,Sudak,Sudak,11,PPLA2,34.97471,44.84924,16597,proxy,1,GeoNames cities500 692315
+352,128,Caffa,UA,709161,Feodosiya,Feodosiya,11,PPLA2,35.38153,45.03199,68562,proxy,1,GeoNames cities500 709161
+353,128,Tana,RU,580054,Azov,Azov,61,PPLA2,39.41486,47.1069,82133,proxy,3,GeoNames cities500 580054
+354,128,Sarkel,UA BY RU,,,,,,,,,unresolved,,
+355,128,Itil,UA BY RU,,,,,,,,,unresolved,,
+356,128,Sarai,RU,498711,Sarayi,Sarayi,62,PPLA2,41.00219,53.72947,6439,proxy,1,GeoNames cities500 498711
+357,128,Bolghar,RU,570990,Bolgar,Bolgar,73,PPL,49.03083,54.97417,8640,proxy,1,GeoNames cities500 570990
+358,128,Kazan,RU,551487,Kazan,Kazan,73,PPLA,49.12214,55.78874,1243500,name match,1,GeoNames cities500 551487
+359,128,Astrakhan,RU,580497,Astrakhan,Astrakhan,07,PPLA,48.04076,46.34968,533925,name match,1,GeoNames cities500 580497
+360,128,lower Volga,UA BY RU,,,,,,,,,unresolved,,
+361,128,Urals,UA BY RU,,,,,,,,,unresolved,,
+362,128,Volhynia,UA BY RU,,,,,,,,,unresolved,,
+363,128,Galicia,UA,709034,Halych,Halych,06,PPLA2,24.72748,49.12374,6086,proxy,1,GeoNames cities500 709034
+364,128,Khazaria,UA BY RU,,,,,,,,,unresolved,,
+365,128,Siberia,UA BY RU,,,,,,,,,unresolved,,
+366,134,Paris,FR,2988507,Paris,Paris,11,PPLC,2.3488,48.85341,2138551,name match,1,GeoNames cities500 2988507
+367,134,Saint-Denis,FR,2980916,Saint-Denis,Saint-Denis,11,PPLA3,2.35387,48.93564,96128,name match,19,GeoNames cities500 2980916
+368,134,Orléans,FR,2989317,Orléans,Orleans,24,PPLA,1.90407,47.90248,116344,name match,1,GeoNames cities500 2989317
+369,134,Reims,FR,2984114,Reims,Reims,44,PPLA3,4.02853,49.26526,196565,name match,1,GeoNames cities500 2984114
+370,134,Laon,FR,3007477,Laon,Laon,32,PPLA2,3.62714,49.5631,28688,name match,1,GeoNames cities500 3007477
+371,134,Senlis,FR,2975088,Senlis,Senlis,32,PPLA3,2.58661,49.20724,19160,name match,2,GeoNames cities500 2975088
+372,134,Rouen,FR,2982652,Rouen,Rouen,28,PPLA,1.09932,49.44313,116331,name match,1,GeoNames cities500 2982652
+373,134,Caen,FR,3029241,Caen,Caen,28,PPLA2,-0.35912,49.18585,110624,name match,1,GeoNames cities500 3029241
+374,134,Bayeux,FR,3034483,Bayeux,Bayeux,28,PPLA3,-0.7039,49.27732,15963,name match,1,GeoNames cities500 3034483
+375,134,Gisors,FR,3015926,Gisors,Gisors,28,PPL,1.7801,49.28178,12363,name match,1,GeoNames cities500 3015926
+376,134,Château Gaillard,FR,3002172,Les Andelys,Les Andelys,28,PPLA3,1.41168,49.24557,9655,proxy,1,GeoNames cities500 3002172
+377,134,Calais,FR,3029162,Calais,Calais,32,PPLA3,1.85635,50.95194,74433,name match,1,GeoNames cities500 3029162
+378,134,Boulogne,FR,3031133,Boulogne-sur-Mer,Boulogne-sur-Mer,32,PPLA3,1.61373,50.72485,47013,proxy,1,GeoNames cities500 3031133
+379,134,Rennes,FR,2983990,Rennes,Rennes,53,PPLA,-1.67431,48.11109,227830,name match,1,GeoNames cities500 2983990
+380,134,Nantes,FR,2990969,Nantes,Nantes,52,PPLA,-1.55336,47.21725,325070,name match,1,GeoNames cities500 2990969
+381,134,Angers,FR,3037656,Angers,Angers,52,PPLA2,-0.55202,47.47156,168279,name match,1,GeoNames cities500 3037656
+382,134,Saumur,FR,2975758,Saumur,Saumur,52,PPLA3,-0.07808,47.25931,33229,name match,1,GeoNames cities500 2975758
+383,134,Le Mans,FR,3003603,Le Mans,Le Mans,52,PPLA2,0.20251,48.0021,144515,name match,1,GeoNames cities500 3003603
+384,134,Tours,FR,2972191,Tours,Tours,24,PPLA2,0.70398,47.39484,141621,name match,5,GeoNames cities500 2972191
+385,134,Blois,FR,3032213,Blois,Blois,24,PPLA2,1.32912,47.59432,53660,name match,1,GeoNames cities500 3032213
+386,134,Chartres,FR,3026467,Chartres,Chartres,24,PPLA2,1.48925,48.44685,43838,name match,2,GeoNames cities500 3026467
+387,134,Troyes,FR,2971549,Troyes,Troyes,44,PPLA2,4.08524,48.30073,60785,name match,1,GeoNames cities500 2971549
+388,134,Poitiers,FR,2986495,Poitiers,Poitiers,75,PPLA2,0.34348,46.58261,85960,name match,1,GeoNames cities500 2986495
+389,134,La Rochelle,FR,3006787,La Rochelle,La Rochelle,75,PPLA2,-1.15222,46.16308,76810,name match,1,GeoNames cities500 3006787
+390,134,Bordeaux,FR,3031582,Bordeaux,Bordeaux,75,PPLA,-0.58046,44.84124,265328,name match,1,GeoNames cities500 3031582
+391,134,Bayonne,FR,3034475,Bayonne,Bayonne,75,PPLA3,-1.473,43.49316,44396,name match,1,GeoNames cities500 3034475
+392,134,La Réole,FR,3006979,La Réole,La Reole,75,PPL,-0.03857,44.58239,4651,name match,1,GeoNames cities500 3006979
+393,134,Saintes,FR,2980340,Saintes,Saintes,75,PPLA3,-0.63489,45.74742,29512,name match,2,GeoNames cities500 2980340
+394,134,Limoges,FR,2998286,Limoges,Limoges,75,PPLA2,1.24759,45.83362,141176,name match,1,GeoNames cities500 2998286
+395,134,Clermont-Ferrand,FR,3024635,Clermont-Ferrand,Clermont-Ferrand,84,PPLA2,3.08682,45.77969,147865,name match,1,GeoNames cities500 3024635
+396,134,Toulouse,FR,2972315,Toulouse,Toulouse,76,PPLA,1.44367,43.60426,511684,name match,1,GeoNames cities500 2972315
+397,134,Cahors,FR,3029213,Cahors,Cahors,76,PPLA2,1.43663,44.4491,23331,name match,1,GeoNames cities500 3029213
+398,134,Foix,FR,3018174,Foix,Foix,76,PPLA2,1.60705,42.96535,9860,name match,1,GeoNames cities500 3018174
+399,134,Pau,FR,2988358,Pau,Pau,75,PPLA2,-0.35583,43.31117,82697,name match,1,GeoNames cities500 2988358
+400,134,Narbonne,FR,2990919,Narbonne,Narbonne,76,PPLA3,3.00141,43.18396,50776,name match,1,GeoNames cities500 2990919
+401,134,Carcassonne,FR,3028641,Carcassonne,Carcassonne,76,PPLA2,2.34863,43.21649,49600,name match,1,GeoNames cities500 3028641
+402,134,Montpellier,FR,2992166,Montpellier,Montpellier,76,PPLA2,3.87635,43.61093,248252,name match,2,GeoNames cities500 2992166
+403,134,Lyon,FR,2996944,Lyon,Lyon,84,PPLA,4.84789,45.74906,520774,name match,1,GeoNames cities500 2996944
+404,134,Arles,FR,3036938,Arles,Arles,93,PPLA3,4.63031,43.67681,53431,name match,2,GeoNames cities500 3036938
+405,134,Marseille,FR,2995469,Marseille,Marseille,93,PPLA,5.38107,43.29695,877215,name match,2,GeoNames cities500 2995469
+406,134,Avignon,FR,3035681,Avignon,Avignon,93,PPLA2,4.80892,43.94834,89769,name match,1,GeoNames cities500 3035681
+407,134,Orange,FR,2989460,Orange,Orange,93,PPL,4.81025,44.13806,30530,name match,1,GeoNames cities500 2989460
+408,134,Dijon,FR,3021372,Dijon,Dijon,27,PPLA,5.01391,47.31344,159941,name match,1,GeoNames cities500 3021372
+409,134,Autun,FR,3035883,Autun,Autun,27,PPLA3,4.29869,46.95104,18283,name match,1,GeoNames cities500 3035883
+410,134,Besançon,FR,3033123,Besançon,Besancon,27,PPLA2,6.01815,47.24878,128426,name match,1,GeoNames cities500 3033123
+411,134,Geneva,CH,2660646,Geneva,Geneva,GE,PPLA,6.14569,46.20222,201741,name match,1,GeoNames cities500 2660646
+412,134,Lausanne,CH,2659994,Lausanne,Lausanne,VD,PPLA,6.63282,46.516,139111,name match,1,GeoNames cities500 2659994
+413,134,Chambéry,FR,3027422,Chambéry,Chambery,84,PPLA2,5.92079,45.56628,61640,name match,1,GeoNames cities500 3027422
+414,134,Bruges,FR,3029799,Bruges,Bruges,75,PPL,-0.61222,44.88287,12650,name match,2,GeoNames cities500 3029799
+415,134,Ghent,BE,2797656,Gent,Gent,VLG,PPL,3.71667,51.05,265086,proxy,1,GeoNames cities500 2797656
+416,134,Ypres,BE,2795100,Ieper,Ieper,VLG,PPLA3,2.88569,50.85114,35089,proxy,1,GeoNames cities500 2795100
+417,134,Lille,FR,2998324,Lille,Lille,32,PPLA,3.05512,50.63391,238695,name match,2,GeoNames cities500 2998324
+418,134,Kortrijk,BE,2794055,Kortrijk,Kortrijk,VLG,PPL,3.26487,50.82803,73879,name match,1,GeoNames cities500 2794055
+419,134,Valenciennes,FR,2971041,Valenciennes,Valenciennes,32,PPLA3,3.52506,50.35909,44821,name match,1,GeoNames cities500 2971041
+420,134,Mons,BE,2790869,Mons,Mons,WAL,PPL,3.95229,50.45413,95299,name match,7,GeoNames cities500 2790869
+421,134,Brussels,BE,2800866,Brussels,Brussels,BRU,PPLC,4.34878,50.85045,1019022,name match,1,GeoNames cities500 2800866
+422,134,Antwerp,BE,2803138,Antwerp,Antwerp,VLG,PPL,4.40026,51.22047,529247,name match,1,GeoNames cities500 2803138
+423,134,Amsterdam,NL,2759794,Amsterdam,Amsterdam,07,PPLC,4.88969,52.37403,741636,name match,1,GeoNames cities500 2759794
+424,134,Dordrecht,NL,2756669,Dordrecht,Dordrecht,11,PPL,4.67361,51.81,119260,name match,1,GeoNames cities500 2756669
+425,134,Utrecht,NL,2745912,Utrecht,Utrecht,09,PPLA,5.12222,52.09083,376435,name match,1,GeoNames cities500 2745912
+426,134,Maastricht,NL,2751283,Maastricht,Maastricht,05,PPLA,5.68889,50.84833,122378,name match,1,GeoNames cities500 2751283
+427,134,Brittany,FR NL BE CH LU,,,,,,,,,unresolved,,
+428,134,Burgundy,FR NL BE CH LU,,,,,,,,,unresolved,,
+429,134,Gascony,FR NL BE CH LU,,,,,,,,,unresolved,,
+430,134,Provence,FR NL BE CH LU,,,,,,,,,unresolved,,
+431,134,Aquitaine,FR NL BE CH LU,,,,,,,,,unresolved,,
+432,134,Savoy,FR NL BE CH LU,,,,,,,,,unresolved,,
+433,134,Flanders,FR NL BE CH LU,,,,,,,,,unresolved,,
+434,134,Hainaut,FR NL BE CH LU,,,,,,,,,unresolved,,
+435,134,Holland,FR NL BE CH LU,,,,,,,,,unresolved,,
+436,134,Zeeland,NL,2744014,Zeeland,Zeeland,06,PPL,5.67639,51.6975,4750,name match,1,GeoNames cities500 2744014
+437,134,Brabant,FR NL BE CH LU,,,,,,,,,unresolved,,
+438,134,Champagne,FR,3027260,Champagné,Champagne,52,PPL,0.33096,48.02185,3475,ambiguous,10,GeoNames cities500 3027260
+439,134,Maine,FR NL BE CH LU,,,,,,,,,unresolved,,
+440,140,León,ES,3118532,León,Leon,55,PPLA2,-5.57032,42.60003,124772,name match,3,GeoNames cities500 3118532
+441,140,Zamora,ES,3104342,Zamora,Zamora,55,PPLA2,-5.74456,41.50633,61827,name match,1,GeoNames cities500 3104342
+442,140,Astorga,ES,3129231,Astorga,Astorga,55,PPLA3,-6.05601,42.45879,12078,name match,1,GeoNames cities500 3129231
+443,140,Salamanca,ES,6544491,Salamanca,Salamanca,29,PPLX,-3.67975,40.42972,147707,ambiguous,2,GeoNames cities500 6544491
+444,140,Santiago de Compostela,ES,3109642,Santiago de Compostela,Santiago de Compostela,58,PPLA,-8.54569,42.88052,99536,proxy,1,GeoNames cities500 3109642
+445,140,Braga,PT,2742032,Braga,Braga,04,PPLA,-8.42311,41.5514,193324,name match,1,GeoNames cities500 2742032
+446,140,Guimarães,PT,2738752,Guimarães,Guimaraes,04,PPLA2,-8.29619,41.44443,40604,name match,1,GeoNames cities500 2738752
+447,140,Porto,PT,2735943,Porto,Porto,17,PPLA,-8.61097,41.1485,252687,name match,3,GeoNames cities500 2735943
+448,140,Coimbra,PT,2740637,Coimbra,Coimbra,07,PPLA,-8.41996,40.20686,140796,name match,1,GeoNames cities500 2740637
+449,140,Santarém,PT,2263480,Santarém,Santarem,18,PPLA,-8.68617,39.23379,29385,name match,1,GeoNames cities500 2263480
+450,140,Lisbon,PT,2267057,Lisbon,Lisbon,14,PPLC,-9.1498,38.72509,517802,name match,1,GeoNames cities500 2267057
+451,140,Évora,PT,2268406,Évora,Evora,08,PPLA,-7.90405,38.56587,53591,name match,2,GeoNames cities500 2268406
+452,140,Elvas,PT,2268615,Elvas,Elvas,16,PPLA2,-7.16282,38.8815,9904,name match,1,GeoNames cities500 2268615
+453,140,Badajoz,ES,2521420,Badajoz,Badajoz,57,PPLA3,-6.97061,38.87789,150530,name match,1,GeoNames cities500 2521420
+454,140,Silves,PT,2262926,Silves,Silves,09,PPLA2,-8.43822,37.18921,10917,name match,1,GeoNames cities500 2262926
+455,140,Faro,PT,2268339,Faro,Faro,09,PPLA,-7.92716,37.01869,70347,name match,1,GeoNames cities500 2268339
+456,140,Coria,ES,2519234,Coria,Coria,57,PPLA3,-6.53603,39.98406,12896,name match,1,GeoNames cities500 2519234
+457,140,Burgos,ES,3127461,Burgos,Burgos,55,PPLA2,-3.70184,42.34106,176418,name match,1,GeoNames cities500 3127461
+458,140,Simancas,ES,11550027,Simancas,Simancas,29,PPLX,-3.6251,40.43533,28765,ambiguous,2,GeoNames cities500 11550027
+459,140,Valladolid,ES,3106672,Valladolid,Valladolid,55,PPLA,-4.72353,41.65541,300618,name match,1,GeoNames cities500 3106672
+460,140,Sepúlveda,ES,3109139,Sepúlveda,Sepulveda,55,PPLA3,-3.74221,41.29695,1361,name match,1,GeoNames cities500 3109139
+461,140,Gormaz,ES,3121285,Gormaz,Gormaz,55,PPLA3,-3.005,41.49232,19,name match,1,GeoNames cities500 3121285
+462,140,Medinaceli,ES,3117011,Medinaceli,Medinaceli,55,PPLA3,-2.43476,41.17224,674,name match,1,GeoNames cities500 3117011
+463,140,Cervera battlefield candidates,ES PT FR GI,,,,,,,,,unresolved,,
+464,140,Logroño,ES,3118150,Logroño,Logrono,27,PPLA,-2.45115,42.46615,151164,name match,1,GeoNames cities500 3118150
+465,140,Pamplona,ES,3114472,Pamplona,Pamplona,32,PPLA,-1.64323,42.81687,208243,name match,1,GeoNames cities500 3114472
+466,140,Nájera,ES,3115780,Nájera,Najera,27,PPLA3,-2.72865,42.41822,7789,name match,1,GeoNames cities500 3115780
+467,140,Vitoria,ES,3104499,Gasteiz / Vitoria,Gasteiz / Vitoria,59,PPLA,-2.67268,42.84998,257407,proxy,1,GeoNames cities500 3104499
+468,140,San Sebastián,ES,3110044,Donostia / San Sebastián,San Sebastian,59,PPLA2,-1.97499,43.31283,185357,name match,2,GeoNames cities500 3110044
+469,140,Jaca,ES,3120211,Jaca,Jaca,52,PPLA3,-0.54987,42.56898,13396,name match,1,GeoNames cities500 3120211
+470,140,Zaragoza,ES,3104324,Zaragoza,Zaragoza,52,PPLA,-0.87734,41.65606,686986,name match,1,GeoNames cities500 3104324
+471,140,Huesca,ES,3120514,Huesca,Huesca,52,PPLA2,-0.4087,42.13615,53956,name match,1,GeoNames cities500 3120514
+472,140,Barbastro,ES,3128795,Barbastro,Barbastro,52,PPLA3,0.12686,42.03565,16924,name match,1,GeoNames cities500 3128795
+473,140,Barcelona,ES,3128760,Barcelona,Barcelona,56,PPLA,2.15899,41.38879,1686208,name match,1,GeoNames cities500 3128760
+474,140,Girona,ES,3121456,Girona,Girona,56,PPLA2,2.82493,41.98311,100266,name match,1,GeoNames cities500 3121456
+475,140,Vic,ES,3106050,Vic,Vic,56,PPLA3,2.25486,41.93012,39844,name match,7,GeoNames cities500 3106050
+476,140,Lleida,ES,3118514,Lleida,Lleida,56,PPLA2,0.62218,41.61674,140797,name match,1,GeoNames cities500 3118514
+477,140,Tarragona,ES,3108288,Tarragona,Tarragona,56,PPLA2,1.24544,41.11905,141542,name match,1,GeoNames cities500 3108288
+478,140,Tortosa,ES,3107677,Tortosa,Tortosa,56,PPLA3,0.5216,40.81249,35143,name match,1,GeoNames cities500 3107677
+479,140,Perpignan,FR,2987914,Perpignan,Perpignan,76,PPLA2,2.89541,42.69764,110706,name match,1,GeoNames cities500 2987914
+480,140,La Seu d’Urgell,ES,3109143,La Seu d'Urgell,La Seu d'Urgell,56,PPL,1.46144,42.35877,12041,name match,1,GeoNames cities500 3109143
+481,140,Toledo,ES,2510409,Toledo,Toledo,54,PPLA,-4.02263,39.8581,86526,name match,1,GeoNames cities500 2510409
+482,140,Madrid,ES,3117735,Madrid,Madrid,29,PPLC,-3.70256,40.4165,3255944,name match,1,GeoNames cities500 3117735
+483,140,Cuenca,ES,3124132,Cuenca,Cuenca,54,PPLA2,-2.13333,40.06667,54898,name match,2,GeoNames cities500 3124132
+484,140,Valencia,ES,2509954,Valencia,Valencia,60,PPLA,-0.37966,39.47391,824340,name match,2,GeoNames cities500 2509954
+485,140,Sagunto,ES,2511619,Sagunto,Sagunto,60,PPL,-0.26667,39.68333,66070,name match,1,GeoNames cities500 2511619
+486,140,Alicante,ES,2521978,Alicante,Alicante,60,PPLA2,-0.48149,38.34517,348901,name match,1,GeoNames cities500 2521978
+487,140,Murcia,ES,2513416,Murcia,Murcia,31,PPLA,-1.13004,37.98704,471982,name match,1,GeoNames cities500 2513416
+488,140,Córdoba,ES,2519240,Córdoba,Cordoba,51,PPLA2,-4.77275,37.89155,325708,name match,1,GeoNames cities500 2519240
+489,140,two palace-city,ES PT FR GI,,,,,,,,,unresolved,,
+490,140,Seville,ES,2510911,Sevilla,Sevilla,51,PPLA,-5.97317,37.38283,686741,proxy,1,GeoNames cities500 2510911
+491,140,Jaén,ES,2516395,Jaén,Jaen,51,PPLA2,-3.79028,37.76922,113457,name match,1,GeoNames cities500 2516395
+492,140,Granada,ES,2517117,Granada,Granada,51,PPLA2,-3.60667,37.18817,233532,name match,1,GeoNames cities500 2517117
+493,140,Madīnat Ilbīra,ES PT FR GI,,,,,,,,,unresolved,,
+494,140,Málaga,ES,2514256,Málaga,Malaga,51,PPLA2,-4.42034,36.72016,592346,name match,1,GeoNames cities500 2514256
+495,140,Almería,ES,2521886,Almería,Almeria,51,PPLA2,-2.45974,36.83814,196851,name match,1,GeoNames cities500 2521886
+496,140,Gibraltar,GI,2411585,Gibraltar,Gibraltar,00,PPLC,-5.35257,36.14474,26544,name match,1,GeoNames cities500 2411585
+497,140,Tarifa,ES,2510599,Tarifa,Tarifa,51,PPLA3,-5.60695,36.01393,18169,name match,1,GeoNames cities500 2510599
+498,140,Algeciras,ES,2522013,Algeciras,Algeciras,51,PPLA3,-5.45051,36.13326,121414,name match,1,GeoNames cities500 2522013
+499,140,Cádiz,ES,2520600,Cadiz,Cadiz,51,PPLA2,-6.2891,36.52672,116979,name match,1,GeoNames cities500 2520600
+500,140,Palma,ES,2512989,Palma,Palma,07,PPLA,2.65024,39.56939,438234,name match,1,GeoNames cities500 2512989
+501,140,Menorca,ES,2514301,Maó,Mao,07,PPLA3,4.26583,39.88853,29125,proxy,1,GeoNames cities500 2514301
+502,140,Ibiza,ES,2516479,Ibiza,Ibiza,07,PPLA3,1.43296,38.90883,49727,ambiguous,2,GeoNames cities500 2516479
+503,140,Castile,ES PT FR GI,,,,,,,,,unresolved,,
+504,140,Aragon,ES PT FR GI,,,,,,,,,unresolved,,
+505,140,Sobrarbe,ES PT FR GI,,,,,,,,,unresolved,,
+506,140,Ribagorza,ES PT FR GI,,,,,,,,,unresolved,,
+507,140,Galicia,ES PT FR GI,,,,,,,,,unresolved,,
+508,140,Cervera,ES,3125308,Cervera,Cervera,56,PPL,1.2721,41.67003,8724,name match,5,GeoNames cities500 3125308
+509,140,Calatañazor,ES,3127048,Calatañazor,Calatanazor,55,PPLA3,-2.81837,41.69879,60,name match,1,GeoNames cities500 3127048
+510,140,Madīnat al-Zahrāʾ,ES PT FR GI,,,,,,,,,unresolved,,
+511,140,al-Zāhira,ES PT FR GI,,,,,,,,,unresolved,,
+512,144,Ceuta,ES,6362987,Ceuta,Ceuta,CE,PPLA,-5.32042,35.88919,83179,name match,1,GeoNames cities500 6362987
+513,144,Tangier,MA,2530335,Tangier,Tangier,01,PPLA,-5.79975,35.76727,1035141,name match,1,GeoNames cities500 2530335
+514,144,Melilla,ES,2513947,Melilla,Melilla,ML,PPLA,-2.93833,35.29369,85985,name match,1,GeoNames cities500 2513947
+515,144,Fez,MA,2548885,Fes,Fes,03,PPLA,-5.00028,34.03313,1191905,proxy,1,GeoNames cities500 2548885
+516,144,Aghmat,MA,8556210,Aghmat,Aghmat,07,PPL,-7.80111,31.4225,1319,name match,1,GeoNames cities500 8556210
+517,144,Sijilmasa,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+518,144,Nakur,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+519,144,Oujda,MA,2540483,Oujda,Oujda,02,PPLA,-1.90858,34.68139,539711,name match,1,GeoNames cities500 2540483
+520,144,Marrakesh,MA,2542997,Marrakesh,Marrakesh,07,PPLA,-7.99994,31.63416,995871,name match,1,GeoNames cities500 2542997
+521,144,Tlemcen,DZ,2475687,Tlemcen,Tlemcen,15,PPLA,-1.315,34.87833,173531,name match,1,GeoNames cities500 2475687
+522,144,Oran,DZ,2485926,Oran,Oran,09,PPLA,-0.63588,35.69906,803329,name match,1,GeoNames cities500 2485926
+523,144,Algiers,DZ,2507480,Algiers,Algiers,01,PPLC,3.08746,36.73225,2364230,name match,1,GeoNames cities500 2507480
+524,144,Ashir,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+525,144,Qalʿa of the Banu Hammad,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+526,144,Béjaïa,DZ,2505329,Béjaïa,Bejaia,18,PPLA,5.08433,36.75587,176139,name match,1,GeoNames cities500 2505329
+527,144,Constantine,DZ,2501152,Constantine,Constantine,04,PPLA,6.61472,36.365,448028,name match,1,GeoNames cities500 2501152
+528,144,Kairouan,TN,2473449,Kairouan,Kairouan,03,PPLA,10.09633,35.6781,139070,name match,1,GeoNames cities500 2473449
+529,144,Ṣabra al-Manṣūriyya,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+530,144,Tunis,TN,2464470,Tunis,Tunis,36,PPLC,10.16579,36.81897,693210,name match,1,GeoNames cities500 2464470
+531,144,Mahdia,TN,2473572,Mahdia,Mahdia,15,PPLA,11.06222,35.50472,51803,name match,2,GeoNames cities500 2473572
+532,144,Gabès,TN,2468369,Gabès,Gabes,29,PPLA,10.0982,33.88146,110075,name match,1,GeoNames cities500 2468369
+533,144,Tripoli in Libya,LY,2210247,Tripoli,Tripoli,77,PPLC,13.18733,32.88743,1302947,proxy,1,GeoNames cities500 2210247
+534,144,Fuerteventura,ES,2512186,Puerto del Rosario,Puerto del Rosario,53,PPLA3,-13.86272,28.50038,35667,proxy,1,GeoNames cities500 2512186
+535,144,Gran Canaria,ES,2515270,Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,53,PPLA,-15.41573,28.10178,383516,proxy,1,GeoNames cities500 2515270
+536,144,Tenerife,ES,2511174,Santa Cruz de Tenerife,Santa Cruz de Tenerife,53,PPLA,-16.25462,28.46824,211359,proxy,1,GeoNames cities500 2511174
+537,144,Madeira,PT,2267827,Funchal,Funchal,10,PPLA,-16.92547,32.66568,105795,proxy,1,GeoNames cities500 2267827
+538,144,Azores,PT,6941014,Ponta Delgada,Ponta Delgada,23,PPLA,-25.66874,37.73952,20056,proxy,1,GeoNames cities500 6941014
+539,144,Cape Verde,CV,3374333,Praia,Praia,14,PPLC,-23.51254,14.93152,137868,proxy,3,GeoNames cities500 3374333
+540,144,São Tomé without implying later settlements,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+541,144,Maghreb,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+542,144,Ifriqiya,MA DZ TN LY ES PT CV ST,,,,,,,,,unresolved,,
+543,144,Lanzarote,ES,2521570,Arrecife,Arrecife,53,PPLA3,-13.54769,28.96302,61351,proxy,1,GeoNames cities500 2521570
+544,152,Constantinople,TR,745044,Istanbul,Istanbul,34,PPLA,28.94966,41.01384,15701602,proxy,1,GeoNames cities500 745044
+545,152,Galata,TR,745044,Istanbul,Istanbul,34,PPLA,28.94966,41.01384,15701602,proxy,1,GeoNames cities500 745044
+546,152,Adrianople,TR,747712,Edirne,Edirne,22,PPLA,26.55597,41.67719,180002,proxy,1,GeoNames cities500 747712
+547,152,Gallipoli,TR,746983,Gelibolu,Gelibolu,17,PPLA2,26.67174,40.40836,25178,proxy,1,GeoNames cities500 746983
+548,152,Thessalonica,GR,734077,Thessaloníki,Thessaloniki,ESYE12,PPLA,22.93493,40.64072,317778,proxy,1,GeoNames cities500 734077
+549,152,Serres,GR,734330,Sérres,Serres,ESYE12,PPLA2,23.54757,41.08499,58287,name match,1,GeoNames cities500 734330
+550,152,Kleidion,GR,735695,Kleidí,Kleidi,ESYE12,PPL,22.59033,40.56632,1412,proxy,1,GeoNames cities500 735695
+551,152,Prespa,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+552,152,Ohrid,MK,787487,Ohrid,Ohrid,E2,PPLA,20.80175,41.11701,42033,name match,1,GeoNames cities500 787487
+553,152,Bitola,MK,792578,Bitola,Bitola,06,PPLA,21.33553,41.03226,69287,name match,1,GeoNames cities500 792578
+554,152,Skopje,MK,785842,Skopje,Skopje,F6,PPLC,21.43141,41.99646,474889,name match,1,GeoNames cities500 785842
+555,152,Prizren,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+556,152,Pliska,BG,728199,Pliska,Pliska,54,PPL,27.11667,43.36667,1263,name match,1,GeoNames cities500 728199
+557,152,Great,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+558,152,Little Preslav,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+559,152,Dorostolon,BG,727221,Silistra,Silistra,55,PPLA,27.26056,44.1171,29498,proxy,1,GeoNames cities500 727221
+560,152,Tarnovo,BG,725993,Veliko Tŭrnovo,Veliko Turnovo,62,PPLA,25.62904,43.08124,59166,proxy,1,GeoNames cities500 725993
+561,152,Vidin,BG,725905,Vidin,Vidin,63,PPLA,22.88236,43.99159,34797,name match,1,GeoNames cities500 725905
+562,152,Sofia,BG,727011,Sofia,Sofia,42,PPLC,23.32415,42.69751,1152556,name match,1,GeoNames cities500 727011
+563,152,Trajan’s Gate,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+564,152,Varna,BG,726050,Varna,Varna,61,PPLA,27.91024,43.21912,318737,name match,2,GeoNames cities500 726050
+565,152,Mesembria,BG,728825,Nesebar,Nesebar,39,PPL,27.73602,42.65921,13347,proxy,1,GeoNames cities500 728825
+566,152,Plovdiv,BG,728193,Plovdiv,Plovdiv,51,PPLA,24.75001,42.15387,329489,name match,1,GeoNames cities500 728193
+567,152,Belgrade,RS,792680,Belgrade,Belgrade,SE,PPLC,20.46513,44.80401,1273651,name match,1,GeoNames cities500 792680
+568,152,Niš,RS,787657,Niš,Nis,SE,PPLA2,21.90333,43.32472,250000,name match,1,GeoNames cities500 787657
+569,152,Ras,RS,787595,Novi Pazar,Novi Pazar,SE,PPLA3,20.51222,43.13667,85996,ambiguous,2,GeoNames cities500 787595
+570,152,Shkodër,AL,3184081,Shkodër,Shkoder,49,PPLA,19.51258,42.06828,95553,name match,1,GeoNames cities500 3184081
+571,152,Bar,ME,3204509,Bar,Bar,02,PPLA,19.09841,42.0937,15868,name match,1,GeoNames cities500 3204509
+572,152,Zeta,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+573,152,Kotor,ME,3197538,Kotor,Kotor,10,PPLA,18.76825,42.42067,5345,name match,2,GeoNames cities500 3197538
+574,152,Dubrovnik,HR,3201047,Dubrovnik,Dubrovnik,03,PPLA,18.10909,42.64125,26922,name match,1,GeoNames cities500 3201047
+575,152,Durrës,AL,3185728,Durrës,Durres,42,PPLA,19.45469,41.32355,195920,name match,1,GeoNames cities500 3185728
+576,152,Zagreb,HR,3186886,Zagreb,Zagreb,21,PPLC,15.97798,45.81444,663592,name match,1,GeoNames cities500 3186886
+577,152,Knin,HR,3197986,Knin,Knin,13,PPLA2,16.19662,44.04063,8262,name match,1,GeoNames cities500 3197986
+578,152,Biograd,HR,3204121,Biograd na Moru,Biograd na Moru,19,PPLA2,15.45194,43.94333,5601,proxy,1,GeoNames cities500 3204121
+579,152,Split,HR,3190261,Split,Split,15,PPLA,16.43915,43.50891,149830,name match,1,GeoNames cities500 3190261
+580,152,Trogir,HR,3188763,Trogir,Trogir,15,PPLA2,16.25167,43.5125,10107,name match,1,GeoNames cities500 3188763
+581,152,Šibenik,HR,3190941,Šibenik,Sibenik,13,PPLA,15.8942,43.73429,31115,name match,1,GeoNames cities500 3190941
+582,152,Zadar,HR,3186952,Zadar,Zadar,19,PPLA,15.22514,44.11578,67309,name match,1,GeoNames cities500 3186952
+583,152,Istria,HR,3193561,Pazin,Pazin,04,PPLA,13.93945,45.23917,3981,proxy,1,GeoNames cities500 3193561
+584,152,Pula,HR,3192224,Pula,Pula,04,PPLA2,13.84806,44.86833,52220,name match,1,GeoNames cities500 3192224
+585,152,Rijeka,HR,3191648,Rijeka,Rijeka,12,PPLA,14.44241,45.32673,107964,name match,2,GeoNames cities500 3191648
+586,152,Krk,HR,3197208,Krk,Krk,12,PPLA2,14.57542,45.02744,3935,name match,1,GeoNames cities500 3197208
+587,152,Rab,HR,3192178,Rab,Rab,12,PPLA2,14.76083,44.75694,364,name match,1,GeoNames cities500 3192178
+588,152,Cres,HR,3202523,Cres,Cres,12,PPLA2,14.41246,44.96092,2185,name match,1,GeoNames cities500 3202523
+589,152,Hvar,HR,3199180,Hvar,Hvar,15,PPLA2,16.44278,43.1725,3519,name match,1,GeoNames cities500 3199180
+590,152,Korčula,HR,3197710,Korčula,Korcula,03,PPLA2,17.13525,42.96038,2659,name match,1,GeoNames cities500 3197710
+591,152,Lastovo,HR,3196754,Lastovo,Lastovo,03,PPLA2,16.89708,42.76757,309,name match,1,GeoNames cities500 3196754
+592,152,Corfu,GR,2463679,Corfu,Corfu,ESYE22,PPLA,19.92016,39.62441,40047,name match,1,GeoNames cities500 2463679
+593,152,Zante,GR,251280,Zakynthos,Zakynthos,ESYE22,PPLA2,20.89555,37.78022,11541,proxy,1,GeoNames cities500 251280
+594,152,Cephalonia,GR,264668,Argostólion,Argostolion,ESYE22,PPLA2,20.48903,38.18109,9820,proxy,1,GeoNames cities500 264668
+595,152,Arta,GR,264559,Árta,Arta,ESYE21,PPLA2,20.98561,39.16014,21895,name match,2,GeoNames cities500 264559
+596,152,Larissa,GR,258576,Lárisa,Larisa,ESYE14,PPLA,22.42112,39.62847,146926,proxy,1,GeoNames cities500 258576
+597,152,Athens,GR,264371,Athens,Athens,ESYE31,PPLC,23.72784,37.98376,664046,name match,1,GeoNames cities500 264371
+598,152,Thebes,GR,252910,Thívai,Thivai,ESYE24,PPL,23.31889,38.325,32410,proxy,1,GeoNames cities500 252910
+599,152,Corinth,GR,259289,Kórinthos,Korinthos,ESYE25,PPLA2,22.9513,37.94007,30176,proxy,1,GeoNames cities500 259289
+600,152,Patras,GR,255683,Pátra,Patra,ESYE23,PPLA,21.73508,38.2462,168034,proxy,1,GeoNames cities500 255683
+601,152,Monemvasia,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+602,152,Modon,GR,257122,Methóni,Methoni,ESYE25,PPL,21.70486,36.81973,2157,ambiguous,2,GeoNames cities500 257122
+603,152,Coron,GR,259265,Koróni,Koroni,ESYE25,PPL,21.95794,36.79526,3600,proxy,1,GeoNames cities500 259265
+604,152,Negroponte,GR,260133,Chalkída,Chalkida,ESYE24,PPLA2,23.60284,38.46354,59125,proxy,1,GeoNames cities500 260133
+605,152,Naxos,GR,256632,Náxos,Naxos,ESYE42,PPLA3,25.37639,37.10556,7070,name match,1,GeoNames cities500 256632
+606,152,Crete,GR,261745,Irákleion,Irakleion,ESYE43,PPLA,25.14341,35.32787,137154,proxy,1,GeoNames cities500 261745
+607,152,Rhodes,GR,400666,Rhodes,Rhodes,ESYE42,PPLA2,28.22199,36.43556,56128,name match,1,GeoNames cities500 400666
+608,152,Kos,GR,259245,Kos,Kos,ESYE42,PPLA3,27.28768,36.89295,19244,name match,2,GeoNames cities500 259245
+609,152,Chios,GR,259973,Chios,Chios,ESYE41,PPLA2,26.13718,38.36875,23953,name match,1,GeoNames cities500 259973
+610,152,Lesbos,GR,256866,Mytilene,Mytilene,ESYE41,PPLA,26.55529,39.10772,28322,proxy,1,GeoNames cities500 256866
+611,152,Lemnos,GR,256930,Mýrina,Myrina,ESYE41,PPLA3,25.06359,39.87483,5406,ambiguous,2,GeoNames cities500 256930
+612,152,Samothrace,GR,734359,Samothráki,Samothraki,ESYE11,PPLA3,25.52222,40.47333,719,proxy,1,GeoNames cities500 734359
+613,152,Duklja,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+614,152,Raška,RS,793790,Raška,Raska,SE,PPLA3,20.61528,43.28722,4,name match,1,GeoNames cities500 793790
+615,152,Zahumlje,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+616,152,Ragusa,HR,3201047,Dubrovnik,Dubrovnik,03,PPLA,18.10909,42.64125,26922,proxy,1,GeoNames cities500 3201047
+617,152,Dyrrhachium,AL,3185728,Durrës,Durres,42,PPLA,19.45469,41.32355,195920,proxy,1,GeoNames cities500 3185728
+618,152,Bosnia,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+619,152,Croatia,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+620,152,Dalmatia,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+621,152,Spercheios,GR TR MK BG RS AL ME HR BA,,,,,,,,,unresolved,,
+622,152,Great Preslav,BG,727987,Veliki Preslav,Veliki Preslav,54,PPL,26.81667,43.16667,9425,proxy,1,GeoNames cities500 727987
+623,154,Nicomedia,TR,745028,İzmit,Izmit,41,PPLA,29.92928,40.76499,196571,proxy,1,GeoNames cities500 745028
+624,154,Bursa,TR,750269,Bursa,Bursa,16,PPLA,29.06013,40.19559,3101833,name match,1,GeoNames cities500 750269
+625,154,Söğüt,TR,300468,Söğüt,Soeguet,11,PPLA2,30.18486,40.0143,0,name match,1,GeoNames cities500 300468
+626,154,Dorylaeum,TR,315202,Eskişehir,Eskisehir,26,PPLA,30.52056,39.77667,921630,proxy,1,GeoNames cities500 315202
+627,154,Ankara,TR,323786,Ankara,Ankara,68,PPLC,32.85427,39.91987,3517182,name match,1,GeoNames cities500 323786
+628,154,Konya,TR,306571,Konya,Konya,71,PPLA,32.48464,37.87135,1433861,name match,1,GeoNames cities500 306571
+629,154,Kayseri,TR,308464,Kayseri,Kayseri,38,PPLA,35.48528,38.73222,1452458,name match,1,GeoNames cities500 308464
+630,154,Sivas,TR,300619,Sivas,Sivas,58,PPLA,37.01611,39.74833,264022,name match,1,GeoNames cities500 300619
+631,154,Amasya,TR,752015,Amasya,Amasya,05,PPLA,35.83306,40.65333,114921,name match,1,GeoNames cities500 752015
+632,154,Tokat,TR,738743,Tokat,Tokat,60,PPLA,36.55444,40.31389,129702,name match,1,GeoNames cities500 738743
+633,154,Kastamonu,TR,743882,Kastamonu,Kastamonu,37,PPLA,33.77528,41.37805,125622,name match,1,GeoNames cities500 743882
+634,154,Sinop,TR,739600,Sinop,Sinop,57,PPLA,35.16253,42.02683,34834,name match,1,GeoNames cities500 739600
+635,154,Trebizond,TR,738648,Trabzon,Trabzon,61,PPLA,39.72694,41.005,244083,proxy,1,GeoNames cities500 738648
+636,154,Erzurum,TR,315368,Erzurum,Erzurum,25,PPLA,41.27694,39.90861,767848,name match,1,GeoNames cities500 315368
+637,154,Erzincan,TR,315373,Erzincan,Erzincan,24,PPLA,39.49015,39.73919,150714,name match,1,GeoNames cities500 315373
+638,154,Divriği,TR,316544,Divriği,Divrigi,58,PPLA2,38.1137,39.371,13139,name match,1,GeoNames cities500 316544
+639,154,Ahlat,TR,325103,Ahlat,Ahlat,13,PPLA2,42.48007,38.7489,64695,name match,1,GeoNames cities500 325103
+640,154,Van,TR,298117,Van,Van,65,PPLA,43.38323,38.49457,525016,name match,1,GeoNames cities500 298117
+641,154,Kütahya,TR,305268,Kütahya,Kuetahya,43,PPLA,29.98333,39.42417,185008,name match,1,GeoNames cities500 305268
+642,154,Philadelphia,TR,324172,Alaşehir,Alasehir,45,PPLA2,28.51718,38.35083,48147,proxy,1,GeoNames cities500 324172
+643,154,Smyrna,TR,311046,İzmir,Izmir,35,PPLA,27.13838,38.41273,2938292,proxy,1,GeoNames cities500 311046
+644,154,Ephesus,TR,301256,Selçuk,Selcuk,35,PPL,27.36849,37.95137,29101,proxy,1,GeoNames cities500 301256
+645,154,Miletus,TR,322215,Balat,Balat,09,PPL,27.27917,37.51278,1036,proxy,1,GeoNames cities500 322215
+646,154,Antalya,TR,323777,Antalya,Antalya,07,PPLA,30.69556,36.90812,1335002,name match,1,GeoNames cities500 323777
+647,154,Alanya,TR,324190,Alanya,Alanya,07,PPLA2,31.99982,36.54375,364180,name match,1,GeoNames cities500 324190
+648,154,Tarsus,TR,299817,Tarsus,Tarsus,32,PPLA2,34.89277,36.91766,350732,name match,1,GeoNames cities500 299817
+649,154,Adana,TR,325363,Adana,Adana,81,PPLA,35.32531,36.98615,1816750,name match,1,GeoNames cities500 325363
+650,154,Mamistra,TR,297882,Yakapınar,Yakapinar,81,PPLA3,35.62043,36.97342,2801,proxy,1,GeoNames cities500 297882
+651,154,Sis,TR,306112,Kozan,Kozan,81,PPLA2,35.81573,37.45517,88115,proxy,2,GeoNames cities500 306112
+652,154,Marash,TR,310859,Kahramanmaraş,Kahramanmaras,46,PPLA,36.92641,37.5847,384953,proxy,1,GeoNames cities500 310859
+653,154,Melitene,TR,304922,Malatya,Malatya,44,PPLA,38.31667,38.35018,750491,proxy,2,GeoNames cities500 304922
+654,154,Nicosia,CY,146268,Nicosia,Nicosia,04,PPLC,33.35397,35.17284,200452,name match,1,GeoNames cities500 146268
+655,154,Famagusta,CY,146617,Famagusta,Famagusta,01,PPLA,33.94135,35.12489,42526,name match,1,GeoNames cities500 146617
+656,154,Limassol,CY,146384,Limassol,Limassol,05,PPLA,33.03794,34.68406,154000,name match,1,GeoNames cities500 146384
+657,154,Paphos,CY,146214,Paphos,Paphos,06,PPLA,32.42451,34.77679,35961,name match,1,GeoNames cities500 146214
+658,154,Cilicia,TR CY,,,,,,,,,unresolved,,
+659,154,Cyprus,TR CY,,,,,,,,,unresolved,,
+660,154,Anatolia,TR CY,,,,,,,,,unresolved,,
+661,154,Nicaea,TR,745026,İznik,Iznik,16,PPLA2,29.72111,40.42861,22230,proxy,1,GeoNames cities500 745026
+662,158,Kutaisi,GE,613607,Kutaisi,Kutaisi,66,PPLA,42.69459,42.26791,135201,name match,1,GeoNames cities500 613607
+663,158,Mtskheta,GE,612890,Mtskheta,Mtskheta,69,PPLA,44.71875,41.84514,7380,name match,1,GeoNames cities500 612890
+664,158,Tbilisi,GE,611717,Tbilisi,Tbilisi,51,PPLC,44.83412,41.69143,1331485,name match,1,GeoNames cities500 611717
+665,158,Kakheti,GE,611694,Telavi,Telavi,67,PPLA,45.47002,41.91957,19875,proxy,1,GeoNames cities500 611694
+666,158,Samtskhe,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+667,158,Abkhazia,GE,611847,Sokhumi,Sokhumi,02,PPLA,40.9893,43.00697,65439,proxy,1,GeoNames cities500 611847
+668,158,Mingrelia,GE,610824,Zugdidi,Zugdidi,71,PPLA,41.86796,42.5084,40067,proxy,1,GeoNames cities500 610824
+669,158,Tao,TR,741160,Oltu,Oltu,25,PPLA2,41.98722,40.53945,23504,proxy,1,GeoNames cities500 741160
+670,158,Oltu,TR,741160,Oltu,Oltu,25,PPLA2,41.98722,40.53945,23504,name match,1,GeoNames cities500 741160
+671,158,Theodosiopolis,TR,315368,Erzurum,Erzurum,25,PPLA,41.27694,39.90861,767848,proxy,1,GeoNames cities500 315368
+672,158,Manzikert,TR,304916,Malazgirt,Malazgirt,49,PPLA2,42.53536,39.1465,26108,ambiguous,2,GeoNames cities500 304916
+673,158,Akhlat,TR,325103,Ahlat,Ahlat,13,PPLA2,42.48007,38.7489,64695,proxy,1,GeoNames cities500 325103
+674,158,Ani,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+675,158,Kars,TR,743952,Kars,Kars,84,PPLA,43.08548,40.59825,96915,name match,2,GeoNames cities500 743952
+676,158,Dvin,AM,616741,Dvin,Dvin,02,PPL,44.58376,40.01984,2884,name match,1,GeoNames cities500 616741
+677,158,Lori,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+678,158,Yerevan,AM,616052,Yerevan,Yerevan,11,PPLC,44.5126,40.17765,1144700,name match,1,GeoNames cities500 616052
+679,158,Nakhchivan,AZ,147429,Naxçıvan,Naxcivan,35,PPLA,45.41222,39.20889,97200,proxy,1,GeoNames cities500 147429
+680,158,Ganja,AZ,586523,Ganja,Ganja,20,PPLA,46.36134,40.68157,330663,name match,1,GeoNames cities500 586523
+681,158,Derbent,RU,566532,Derbent,Derbent,17,PPLA2,48.28759,42.06622,105965,name match,3,GeoNames cities500 566532
+682,158,Baku,AZ,587084,Baku,Baku,09,PPLC,49.89201,40.37767,2351300,name match,1,GeoNames cities500 587084
+683,158,Shamakhi,AZ,585156,Shamakhi,Shamakhi,50,PPLA,48.64137,40.63141,40300,name match,1,GeoNames cities500 585156
+684,158,Tabriz,IR,113646,Tabriz,Tabriz,33,PPLA,46.2919,38.08,1424641,name match,1,GeoNames cities500 113646
+685,158,Maragha,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+686,158,Kartli,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+687,158,Hereti,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+688,158,Syunik,AM,13132983,Syunik,Syunik,08,PPL,46.47158,39.20162,645,name match,1,GeoNames cities500 13132983
+689,158,Vaspurakan,GE AM AZ TR RU IR,,,,,,,,,unresolved,,
+690,165,Jerusalem,IL,281184,Jerusalem,Jerusalem,06,PPLA,35.21633,31.76904,971800,name match,1,GeoNames cities500 281184
+691,165,Bethlehem,PS,284315,Bethlehem,Bethlehem,WE,PPLA2,35.20376,31.70487,29019,name match,1,GeoNames cities500 284315
+692,165,Jericho,PS,284899,Jericho,Jericho,WE,PPLA,35.45,31.86667,19783,name match,1,GeoNames cities500 284899
+693,165,Nablus,PS,282615,Nablus,Nablus,WE,PPLA2,35.25444,32.22111,130326,name match,1,GeoNames cities500 282615
+694,165,Ramla,IL,293768,Ramla,Ramla,02,PPLA,34.8635,31.92624,76246,name match,2,GeoNames cities500 293768
+695,165,Lydda,IL,294421,Lod,Lod,02,PPL,34.89167,31.95257,94189,proxy,1,GeoNames cities500 294421
+696,165,Hebron,PS,285066,Hebron,Hebron,WE,PPLA2,35.0938,31.52935,160470,name match,1,GeoNames cities500 285066
+697,165,Gaza,PS,281133,Gaza,Gaza,GZ,PPLA,34.46672,31.50161,410000,name match,1,GeoNames cities500 281133
+698,165,Ascalon,IL,295620,Ashkelon,Ashkelon,01,PPL,34.57149,31.66926,166864,proxy,1,GeoNames cities500 295620
+699,165,Jaffa,IL,293253,Jaffa,Jaffa,05,PPLX,34.75224,32.05043,100000,name match,1,GeoNames cities500 293253
+700,165,Arsuf,IL PS JO LB SY TR IQ,,,,,,,,,unresolved,,
+701,165,Caesarea,IL,7117228,Caesarea,Caesarea,04,PPL,34.90459,32.51888,5343,name match,3,GeoNames cities500 7117228
+702,165,Atlit,IL,295613,Atlit,Atlit,04,PPL,34.94236,32.68889,11611,name match,1,GeoNames cities500 295613
+703,165,Haifa,IL,294801,Haifa,Haifa,04,PPLA,34.99928,32.81303,285316,name match,1,GeoNames cities500 294801
+704,165,Acre,IL,295721,Acre,Acre,03,PPL,35.07647,32.92814,52885,name match,1,GeoNames cities500 295721
+705,165,Tyre,LB,267008,Tyre,Tyre,06,PPLA2,35.19389,33.27333,135204,name match,1,GeoNames cities500 267008
+706,165,Sidon,LB,268064,Sidon,Sidon,06,PPLA,35.37148,33.55751,163554,name match,1,GeoNames cities500 268064
+707,165,Beirut,LB,276781,Beirut,Beirut,04,PPLC,35.50157,33.89332,1916100,name match,1,GeoNames cities500 276781
+708,165,Gibelet,LB,273203,Byblos,Byblos,05,PPLA2,35.64806,34.12111,20784,proxy,1,GeoNames cities500 273203
+709,165,Tripoli in Lebanon,LB,266826,Tripoli,Tripoli,09,PPLA,35.84415,34.43352,229398,proxy,1,GeoNames cities500 266826
+710,165,Tortosa in Syria,SY,163345,Ţarţūs,Tartus,14,PPLA,35.88659,34.88902,458327,proxy,1,GeoNames cities500 163345
+711,165,Arwad,SY,172880,Arwād,Arwad,14,PPLA3,35.85854,34.85604,0,name match,1,GeoNames cities500 172880
+712,165,Latakia,SY,173576,Latakia,Latakia,02,PPLA,35.79088,35.53125,709000,name match,1,GeoNames cities500 173576
+713,165,Antioch,TR,323779,Antakya,Antakya,31,PPLA,36.15722,36.20655,399045,proxy,1,GeoNames cities500 323779
+714,165,Alexandretta,TR,311111,İskenderun,Iskenderun,31,PPLA2,36.17347,36.58718,251682,proxy,1,GeoNames cities500 311111
+715,165,Sea of Galilee,IL PS JO LB SY TR IQ,,,,,,,,,unresolved,,
+716,165,Tiberias,IL,293322,Tiberias,Tiberias,03,PPL,35.53152,32.79396,52123,name match,1,GeoNames cities500 293322
+717,165,Kerak,JO,250624,Qīr Moāv,Qir Moav,19,PPL,35.69999,31.18248,22581,ambiguous,2,GeoNames cities500 250624
+718,165,Shawbak,IL PS JO LB SY TR IQ,,,,,,,,,unresolved,,
+719,165,Damascus,SY,170654,Damascus,Damascus,13,PPLC,36.29128,33.5102,1569394,name match,1,GeoNames cities500 170654
+720,165,Baalbek,LB,277130,Baalbek,Baalbek,11,PPLA,36.21806,34.00583,30916,name match,1,GeoNames cities500 277130
+721,165,Homs,SY,169577,Homs,Homs,11,PPLA,36.72559,34.72405,775404,name match,1,GeoNames cities500 169577
+722,165,Hama,SY,170017,Ḩamāh,Hamah,10,PPLA,36.75783,35.13179,460602,proxy,1,GeoNames cities500 170017
+723,165,Apamea,TR,321062,Birecik,Birecik,63,PPLA2,37.97841,37.02577,44284,proxy,1,GeoNames cities500 321062
+724,165,Shaizar,IL PS JO LB SY TR IQ,,,,,,,,,unresolved,,
+725,165,Aleppo,SY,170063,Aleppo,Aleppo,09,PPLA,37.16117,36.20124,2098210,name match,1,GeoNames cities500 170063
+726,165,Manbij,SY,167357,Manbij,Manbij,09,PPLA2,37.95495,36.52815,99497,name match,1,GeoNames cities500 167357
+727,165,Aintab,TR,314830,Gaziantep,Gaziantep,83,PPLA,37.3825,37.05944,2222415,proxy,1,GeoNames cities500 314830
+728,165,Birecik,TR,321062,Birecik,Birecik,63,PPLA2,37.97841,37.02577,44284,name match,1,GeoNames cities500 321062
+729,165,Edessa,TR,298333,Şanlıurfa,Sanliurfa,63,PPLA,38.79392,37.16708,449549,proxy,1,GeoNames cities500 298333
+730,165,Harran,TR,312531,Harran,Harran,63,PPLA2,39.03139,36.86,13640,name match,1,GeoNames cities500 312531
+731,165,Raqqa,SY,172955,Ar Raqqah,Ar Raqqah,04,PPLA,39.00788,35.95283,531952,proxy,1,GeoNames cities500 172955
+732,165,Mosul,IQ,99072,Mosul,Mosul,15,PPLA,43.11889,36.335,1683000,name match,1,GeoNames cities500 99072
+733,165,Sinjar,IQ,448149,Sinjār,Sinjar,15,PPLA2,41.87656,36.3209,38294,name match,2,GeoNames cities500 448149
+734,165,Mardin,TR,304797,Mardin,Mardin,72,PPLA,40.74357,37.31309,129864,name match,1,GeoNames cities500 304797
+735,165,Amid,TR,316541,Diyarbakır,Diyarbakir,21,PPLA,40.21721,37.91363,1833684,proxy,1,GeoNames cities500 316541
+736,165,Hisn Kayfa,TR,13715556,Hasankeyf,Hasankeyf,04,PPLX,44.08817,39.56016,6603,ambiguous,2,GeoNames cities500 13715556
+737,165,Mayyafariqin,TR,300796,Silvan,Silvan,21,PPLA2,41.00817,38.13708,65956,proxy,1,GeoNames cities500 300796
+738,165,Erbil,IQ,95446,Erbil,Erbil,11,PPLA,44.00943,36.19117,1612700,name match,1,GeoNames cities500 95446
+739,165,Tikrit,IQ,90150,Tikrīt,Tikrit,18,PPLA,43.67861,34.61581,42477,name match,1,GeoNames cities500 90150
+740,165,Palestine,IL PS JO LB SY TR IQ,,,,,,,,,unresolved,,
+741,165,Jazira,IQ,98459,Aş Şuwayrah,As Suwayrah,16,PPLA2,44.77583,32.92556,77200,proxy,1,GeoNames cities500 98459
+742,169,Baghdad,IQ,98182,Baghdad,Baghdad,07,PPLC,44.40088,33.34058,7216000,name match,2,GeoNames cities500 98182
+743,169,Samarra,IQ,91597,Sāmarrā’,Samarra',18,PPL,43.88568,34.1959,158508,name match,1,GeoNames cities500 91597
+744,169,Wasit,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+745,169,Kufa,IQ,99135,Kufa,Kufa,17,PPL,44.44017,32.05114,110000,name match,1,GeoNames cities500 99135
+746,169,Najaf,IQ,98860,Najaf,Najaf,17,PPLA,44.34625,32.02594,482576,name match,2,GeoNames cities500 98860
+747,169,Karbala,IQ,94824,Karbala,Karbala,12,PPLA,44.02488,32.61603,1218732,name match,1,GeoNames cities500 94824
+748,169,Basra,IQ,99532,Basrah,Basrah,02,PPLA,47.7804,30.50852,1326564,proxy,1,GeoNames cities500 99532
+749,169,Siraf,IR,113596,Bandar-e Sīraf,Bandar-e Siraf,22,PPLA3,52.34616,27.66573,6992,proxy,1,GeoNames cities500 113596
+750,169,mainland Hormuz,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+751,169,Rayy,IR,9533872,Rey,Rey,26,PPLA2,51.43997,35.59354,0,proxy,1,GeoNames cities500 9533872
+752,169,Hamadan,IR,132144,Hamadān,Hamadan,09,PPLA,48.51456,34.79922,528256,name match,1,GeoNames cities500 132144
+753,169,Isfahan,IR,418863,Isfahan,Isfahan,28,PPLA,51.67462,32.65246,1547164,name match,1,GeoNames cities500 418863
+754,169,Shiraz,IR,115019,Shiraz,Shiraz,07,PPLA,52.53113,29.61031,1249942,name match,2,GeoNames cities500 115019
+755,169,Yazd,IR,111822,Yazd,Yazd,40,PPLA,54.3675,31.89722,477905,name match,1,GeoNames cities500 111822
+756,169,Kerman,IR,128234,Kerman,Kerman,29,PPLA,57.07879,30.28321,577514,name match,1,GeoNames cities500 128234
+757,169,Alamut,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+758,169,Qazvin,IR,119505,Qazvin,Qazvin,38,PPLA,50.0041,36.26877,333635,name match,1,GeoNames cities500 119505
+759,169,Gurgan,IR,132892,Gorgān,Gorgan,37,PPLA,54.44391,36.8427,244937,proxy,1,GeoNames cities500 132892
+760,169,Amol,IR,143534,Āmol,Amol,35,PPLA2,52.35072,36.46961,237528,name match,1,GeoNames cities500 143534
+761,169,Sari,IR,116996,Sari,Sari,35,PPLA,53.06009,36.56332,255396,name match,1,GeoNames cities500 116996
+762,169,Cairo,EG,360630,Cairo,Cairo,11,PPLC,31.24967,30.06263,9606916,name match,1,GeoNames cities500 360630
+763,169,Fustat,EG,360630,Cairo,Cairo,11,PPLC,31.24967,30.06263,9606916,proxy,1,GeoNames cities500 360630
+764,169,Alexandria,EG,361058,Alexandria,Alexandria,06,PPLA,29.91582,31.20176,5263542,name match,2,GeoNames cities500 361058
+765,169,Damietta,EG,358048,Damietta,Damietta,20,PPLA,31.81332,31.41648,305920,name match,1,GeoNames cities500 358048
+766,169,Aswan,EG,359792,Aswān,Aswan,16,PPLA,32.89942,24.09082,379774,name match,1,GeoNames cities500 359792
+767,169,Mecca,SA,104515,Makkah,Makkah,14,PPLA,39.82563,21.42664,1578722,proxy,1,GeoNames cities500 104515
+768,169,Medina,SA,109223,Madinah,Madinah,05,PPLA,39.61417,24.46861,1300000,ambiguous,2,GeoNames cities500 109223
+769,169,Jeddah,SA,105343,Jeddah,Jeddah,14,PPL,39.18624,21.49012,4697000,name match,1,GeoNames cities500 105343
+770,169,Zabid,YE,69500,Zabīd,Zabid,08,PPLA2,43.31518,14.1951,52590,name match,1,GeoNames cities500 69500
+771,169,Sana’a,YE,71137,Sanaa,Sanaa,26,PPLC,44.20646,15.35452,1937451,name match,1,GeoNames cities500 71137
+772,169,Saada,YE,71334,Sa'dah,Sa'dah,15,PPLA,43.76393,16.94021,51870,proxy,1,GeoNames cities500 71334
+773,169,Jibla,YE,74185,Jiblah,Jiblah,23,PPLA2,44.14668,13.92162,0,proxy,1,GeoNames cities500 74185
+774,169,Aden,YE,415189,Aden,Aden,02,PPLA,45.03852,12.77957,1079670,name match,1,GeoNames cities500 415189
+775,169,Muscat,OM,287286,Muscat,Muscat,06,PPLC,58.40778,23.58413,797000,name match,1,GeoNames cities500 287286
+776,169,Sohar,OM,286282,Sohar,Sohar,11,PPLA,56.70937,24.34745,108274,name match,1,GeoNames cities500 286282
+777,169,Qalhat,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+778,169,Bahrain island,BH,290340,Manama,Manama,16,PPLC,50.58565,26.22787,147074,proxy,1,GeoNames cities500 290340
+779,169,al-Ahsa,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+780,169,Fars,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+781,169,Kirman,IR,128234,Kerman,Kerman,29,PPLA,57.07879,30.28321,577514,proxy,1,GeoNames cities500 128234
+782,169,Jibal,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+783,169,Hadramawt,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+784,169,Yemen,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+785,169,Bahrayn,IQ IR EG SA YE OM BH,,,,,,,,,unresolved,,
+786,173,Nishapur,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+787,173,Tus,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+788,173,Merv,TM,1218667,Mary,Mary,05,PPLA,61.83031,37.59378,167027,proxy,1,GeoNames cities500 1218667
+789,173,Herat,AF,1140026,Herāt,Herat,11,PPLA,62.19967,34.34817,574300,name match,1,GeoNames cities500 1140026
+790,173,Balkh,AF,1147290,Balkh,Balkh,30,PPLA2,66.8972,36.75635,114883,name match,1,GeoNames cities500 1147290
+791,173,Ghazni,AF,1141269,Ghazni,Ghazni,08,PPLA,68.42096,33.55391,141000,name match,1,GeoNames cities500 1141269
+792,173,Kabul,AF,1138958,Kabul,Kabul,13,PPLC,69.17233,34.52813,4434550,name match,1,GeoNames cities500 1138958
+793,173,Kandahar,AF,1138336,Kandahār,Kandahar,23,PPLA,65.71013,31.61332,523300,name match,1,GeoNames cities500 1138336
+794,173,Jam,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+795,173,Bust,AF,1134720,Lashkar Gāh,Lashkar Gah,10,PPLA,64.37161,31.59382,43934,proxy,1,GeoNames cities500 1134720
+796,173,Zaranj,AF,1120985,Zaranj,Zaranj,19,PPLA,61.86037,30.95962,49851,name match,1,GeoNames cities500 1120985
+797,173,Gurganj,TM,601608,Köneürgenç,Koeneuergenc,03,PPL,59.15307,42.32613,37176,proxy,1,GeoNames cities500 601608
+798,173,Kath,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+799,173,Khiva,UZ,1513604,Xiva,Xiva,05,PPLA2,60.36408,41.38555,115000,proxy,1,GeoNames cities500 1513604
+800,173,Samarkand,UZ,1216265,Samarkand,Samarkand,10,PPLA,66.96445,39.65456,595200,name match,2,GeoNames cities500 1216265
+801,173,Bukhara,UZ,1217662,Bukhara,Bukhara,02,PPLA,64.43069,39.77026,280187,name match,1,GeoNames cities500 1217662
+802,173,Termez,UZ,1215957,Tirmiz,Tirmiz,12,PPLA,67.27833,37.22417,182800,proxy,1,GeoNames cities500 1215957
+803,173,Khujand,TJ,1514879,Khujand,Khujand,03,PPLA,69.62216,40.28256,191000,name match,1,GeoNames cities500 1514879
+804,173,Tashkent,UZ,1512569,Tashkent,Tashkent,13,PPLC,69.21627,41.26465,1978028,name match,1,GeoNames cities500 1512569
+805,173,Andijan,UZ,1514588,Andijon,Andijon,01,PPLA,72.35067,40.78338,747800,proxy,1,GeoNames cities500 1514588
+806,173,Balasagun,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+807,173,Taraz,KZ,1516905,Taraz,Taraz,17,PPLA,71.37334,42.89799,358153,name match,1,GeoNames cities500 1516905
+808,173,Almaliq,UZ,1513064,Olmaliq,Olmaliq,14,PPL,69.59833,40.84472,133400,proxy,1,GeoNames cities500 1513064
+809,173,Kashgar,CN,1280849,Kashgar,Kashgar,13,PPLA2,75.98675,39.46718,506640,name match,2,GeoNames cities500 1280849
+810,173,Yarkand,CN,1280037,Shache,Shache,13,PPL,77.24056,38.41667,128145,proxy,1,GeoNames cities500 1280037
+811,173,Khotan,CN,1281019,Gujangbagh,Gujangbagh,13,PPLA3,79.93433,37.10927,408894,proxy,1,GeoNames cities500 1281019
+812,173,Turfan,CN,1529114,Turpan,Turpan,13,PPLA2,89.17886,42.94769,273385,proxy,1,GeoNames cities500 1529114
+813,173,Qocho,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+814,173,Hami,CN,1529484,Hami,Hami,13,PPL,93.50601,42.83393,246373,name match,1,GeoNames cities500 1529484
+815,173,Tarim Basin,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+816,173,sides of the Altai,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+817,173,Khwarazm,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+818,173,Ghur,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+819,173,Amu Darya,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+820,173,Khurasan,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+821,173,Oxus,AF TM TJ UZ KZ KG CN,,,,,,,,,unresolved,,
+822,179,Lamghan,AF,1133574,Mehtar Lām,Mehtar Lam,35,PPLA,70.20944,34.67139,17345,proxy,1,GeoNames cities500 1133574
+823,179,Peshawar,PK,1168197,Peshawar,Peshawar,03,PPLA,71.57849,34.008,4758762,name match,1,GeoNames cities500 1168197
+824,179,Hund,PK IN BD AF,,,,,,,,,unresolved,,
+825,179,Nandana,PK IN BD AF,,,,,,,,,unresolved,,
+826,179,Multan,PK,1169825,Multan,Multan,04,PPLA2,71.47824,30.19679,2169915,name match,1,GeoNames cities500 1169825
+827,179,Lahore,PK,1172451,Lahore,Lahore,04,PPLA,74.35071,31.558,13004135,name match,1,GeoNames cities500 1172451
+828,179,Sialkot,PK,1164909,Sialkot,Sialkot,04,PPLA2,74.53134,32.49268,911817,name match,1,GeoNames cities500 1164909
+829,179,Uch,PK IN BD AF,,,,,,,,,unresolved,,
+830,179,Thatta,PK,1163582,Thatta,Thatta,05,PPLA2,67.92353,24.74745,44302,name match,2,GeoNames cities500 1163582
+831,179,Mansura,PK IN BD AF,,,,,,,,,unresolved,,
+832,179,Delhi,IN,1273294,Delhi,Delhi,07,PPLA,77.23149,28.65195,11034555,name match,1,GeoNames cities500 1273294
+833,179,Mehrauli,PK IN BD AF,,,,,,,,,unresolved,,
+834,179,Siri,IN,1256486,Shirgaon,Shirgaon,16,PPL,72.71527,19.69589,5971,proxy,1,GeoNames cities500 1256486
+835,179,Agra,IN,1279259,Agra,Agra,36,PPLA2,78.01667,27.18333,1430055,name match,1,GeoNames cities500 1279259
+836,179,Ajmer,IN,1279159,Ajmer,Ajmer,24,PPL,74.63867,26.4521,542321,name match,1,GeoNames cities500 1279159
+837,179,Sambhar,IN,1257539,Sāmbhar,Sambhar,24,PPL,75.19137,26.90806,22828,name match,1,GeoNames cities500 1257539
+838,179,Tarain,IN,1254413,Tirāwari,Tirawari,10,PPL,76.92825,29.80147,25944,proxy,1,GeoNames cities500 1254413
+839,179,Kannauj,IN,1268011,Kannauj,Kannauj,36,PPL,79.9188,27.05524,76714,name match,1,GeoNames cities500 1268011
+840,179,Varanasi,IN,1253405,Varanasi,Varanasi,36,PPL,83.01041,25.31668,1164404,name match,1,GeoNames cities500 1253405
+841,179,Bihar Sharif,IN,1275716,Bihār Sharīf,Bihar Sharif,34,PPL,85.52389,25.20084,297268,name match,1,GeoNames cities500 1275716
+842,179,Nalanda,PK IN BD AF,,,,,,,,,unresolved,,
+843,179,Vikramashila,PK IN BD AF,,,,,,,,,unresolved,,
+844,179,Gauda,PK IN BD AF,,,,,,,,,unresolved,,
+845,179,Paharpur,PK,1168633,Paharpur,Paharpur,03,PPL,70.97055,32.10502,76027,name match,3,GeoNames cities500 1168633
+846,179,Nabadwip,IN,1261669,Navadwīp,Navadwip,28,PPL,88.36861,23.4067,111123,proxy,1,GeoNames cities500 1261669
+847,179,Lakhnauti,PK IN BD AF,,,,,,,,,unresolved,,
+848,179,Pandua,IN,1260527,Pandua,Pandua,28,PPL,88.28637,23.07492,28205,name match,1,GeoNames cities500 1260527
+849,179,Sonargaon,BD,1187530,Sonārgaon,Sonargaon,81,PPL,90.61667,23.65,130000,name match,1,GeoNames cities500 1187530
+850,179,Dhaka,BD,1185241,Dhaka,Dhaka,81,PPLC,90.40744,23.7104,10356500,name match,2,GeoNames cities500 1185241
+851,179,Mainamati,PK IN BD AF,,,,,,,,,unresolved,,
+852,179,Chittagong,BD,1205733,Chattogram,Chattogram,84,PPLA,91.83168,22.3384,3920222,proxy,1,GeoNames cities500 1205733
+853,179,Waihind,PK IN BD AF,,,,,,,,,unresolved,,
+854,179,Punjab,PK IN BD AF,,,,,,,,,unresolved,,
+855,179,Sindh,PK IN BD AF,,,,,,,,,unresolved,,
+856,179,Kamarupa,PK IN BD AF,,,,,,,,,unresolved,,
+857,181,Srinagar,IN,1255634,Srinagar,Srinagar,12,PPLA,74.80555,34.08565,1206419,name match,2,GeoNames cities500 1255634
+858,181,Lohara,IN,1264845,Lohāra,Lohara,16,PPL,78.09027,20.38983,22664,ambiguous,2,GeoNames cities500 1264845
+859,181,Kathmandu,NP,1283240,Kathmandu,Kathmandu,3,PPLC,85.3206,27.70169,1442271,name match,1,GeoNames cities500 1283240
+860,181,Patan in Nepal,NP,1282931,Pātan,Patan,3,PPL,85.31417,27.67658,299283,proxy,1,GeoNames cities500 1282931
+861,181,Anahilavada Patan,IN,1260173,Pātan,Patan,09,PPL,72.12963,23.8507,133737,ambiguous,6,GeoNames cities500 1260173
+862,181,Ahmedabad,IN,1279233,Ahmedabad,Ahmedabad,09,PPL,72.58727,23.02579,6357693,name match,1,GeoNames cities500 1279233
+863,181,Champaner,IN NP,,,,,,,,,unresolved,,
+864,181,Surat,IN,1255364,Surat,Surat,09,PPLA2,72.83023,21.19594,4591246,name match,2,GeoNames cities500 1255364
+865,181,Cambay,IN,1267090,Khambhāt,Khambhat,09,PPL,72.61916,22.31744,99164,proxy,1,GeoNames cities500 1267090
+866,181,Diu,IN,1272502,Diu,Diu,52,PPL,70.98224,20.71405,23991,name match,1,GeoNames cities500 1272502
+867,181,Somnath,IN NP,,,,,,,,,unresolved,,
+868,181,Jaisalmer,IN,1269507,Jaisalmer,Jaisalmer,24,PPL,70.90387,26.91763,67604,name match,1,GeoNames cities500 1269507
+869,181,Ranthambore,IN NP,,,,,,,,,unresolved,,
+870,181,Chittor,IN,1274040,Chittorgarh,Chittorgarh,24,PPL,74.62403,24.88963,116406,proxy,1,GeoNames cities500 1274040
+871,181,Dhar,IN,1272892,Dhār,Dhar,35,PPL,75.29774,22.59373,93917,name match,1,GeoNames cities500 1272892
+872,181,Ujjain,IN,1253914,Ujjain,Ujjain,35,PPL,75.77643,23.18239,515215,name match,1,GeoNames cities500 1253914
+873,181,Mandu,IN,1263833,Māndu,Mandu,35,PPL,75.4013,22.34125,10657,ambiguous,2,GeoNames cities500 1263833
+874,181,Khajuraho,IN,1267154,Khajuraho Group of Monuments,Khajuraho Group of Monuments,35,PPL,79.93351,24.84809,25662,proxy,1,GeoNames cities500 1267154
+875,181,Kalinjar,IN NP,,,,,,,,,unresolved,,
+876,181,Mahoba,IN,1264359,Mahobā,Mahoba,36,PPL,79.87533,25.2905,89170,name match,1,GeoNames cities500 1264359
+877,181,Tripuri,IN NP,,,,,,,,,unresolved,,
+878,181,Kashmir,IN NP,,,,,,,,,unresolved,,
+879,181,Gujarat,IN NP,,,,,,,,,unresolved,,
+880,185,Manyakheta,IN,,,,,,,,,unresolved,,
+881,185,Kalyani,IN,1276783,Basavakalyan,Basavakalyan,19,PPL,76.94972,17.87445,69717,proxy,1,GeoNames cities500 1276783
+882,185,Talakad,IN,,,,,,,,,unresolved,,
+883,185,Devagiri,IN,,,,,,,,,unresolved,,
+884,185,Warangal,IN,1252948,Warangal,Warangal,40,PPLA2,79.58333,18,704570,name match,1,GeoNames cities500 1252948
+885,185,Hanamkonda,IN,,,,,,,,,unresolved,,
+886,185,Dvarasamudra,IN,,,,,,,,,unresolved,,
+887,185,Gulbarga,IN,1270752,Kalaburagi,Kalaburagi,19,PPL,76.83757,17.33583,543147,proxy,1,GeoNames cities500 1270752
+888,185,Bidar,IN,1275738,Bidar,Bidar,19,PPL,77.51524,17.90802,216020,name match,1,GeoNames cities500 1275738
+889,185,Berar,IN,,,,,,,,,unresolved,,
+890,185,Bijapur,IN,1275700,Bījāpur,Bijapur,37,PPL,80.81599,18.79387,16129,name match,2,GeoNames cities500 1275700
+891,185,Golconda,IN,,,,,,,,,unresolved,,
+892,185,Goa,IN,1263494,Mormugao,Mormugao,33,PPL,73.81491,15.38914,102345,proxy,1,GeoNames cities500 1263494
+893,185,Hampi,IN,1270448,Hampi,Hampi,19,PPL,76.4603,15.3352,10000,name match,1,GeoNames cities500 1270448
+894,185,Anegundi,IN,,,,,,,,,unresolved,,
+895,185,Raichur,IN,1259012,Rāichūr,Raichur,19,PPL,77.35567,16.20546,234073,name match,1,GeoNames cities500 1259012
+896,185,Vengi,IN,,,,,,,,,unresolved,,
+897,185,Rajahmundry,IN,1258932,Rajamahendravaram,Rajamahendravaram,02,PPL,81.77784,17.00517,376333,proxy,1,GeoNames cities500 1258932
+898,185,Madurai,IN,1264521,Madurai,Madurai,25,PPLA2,78.11953,9.919,1465625,name match,1,GeoNames cities500 1264521
+899,185,Tanjore,IN,1254649,Thanjavur,Thanjavur,25,PPL,79.13909,10.78523,291067,proxy,1,GeoNames cities500 1254649
+900,185,Gangaikonda Cholapuram,IN,,,,,,,,,unresolved,,
+901,185,Uraiyur,IN,,,,,,,,,unresolved,,
+902,185,Srirangam,IN,,,,,,,,,unresolved,,
+903,185,Kanchi,IN,1268159,Kanchipuram,Kanchipuram,25,PPL,79.70006,12.83515,221715,proxy,1,GeoNames cities500 1268159
+904,185,Puri,IN,1259184,Puri,Puri,21,PPL,85.82494,19.79825,200564,name match,1,GeoNames cities500 1259184
+905,185,Cuttack,IN,1273780,Cuttack,Cuttack,21,PPL,85.87927,20.46497,610189,name match,1,GeoNames cities500 1273780
+906,185,Mahodayapuram,IN,,,,,,,,,unresolved,,
+907,185,Calicut,IN,1265873,Kozhikode,Kozhikode,13,PPLA2,75.7804,11.24802,550440,proxy,1,GeoNames cities500 1265873
+908,185,Cochin,IN,1273874,Kochi,Kochi,13,PPL,76.26022,9.93988,633553,proxy,1,GeoNames cities500 1273874
+909,185,Cannanore,IN,1274987,Kannur,Kannur,13,PPL,75.35763,11.86752,62836,proxy,1,GeoNames cities500 1274987
+910,185,Quilon,IN,1259091,Kollam,Kollam,13,PPLA2,76.58469,8.88113,367107,proxy,1,GeoNames cities500 1259091
+911,185,Bombay,IN,1275339,Mumbai,Mumbai,16,PPLA,72.88261,19.07283,12691836,proxy,1,GeoNames cities500 1275339
+912,185,Madras,IN,1264527,Chennai,Chennai,25,PPLA,80.27847,13.08784,4681087,proxy,1,GeoNames cities500 1264527
+913,185,Calcutta,IN,1275004,Kolkata,Kolkata,28,PPLA,88.36304,22.56263,4631392,proxy,1,GeoNames cities500 1275004
+914,185,Kalinga,IN,,,,,,,,,unresolved,,
+915,185,Kandalur Salai,IN,,,,,,,,,unresolved,,
+916,185,Malabar,IN,,,,,,,,,unresolved,,
+917,185,Raichur Doab,IN,,,,,,,,,unresolved,,
+918,187,Sri Lanka,LK IN MV,,,,,,,,,unresolved,,
+919,187,Pamban,IN,1260628,Pāmban,Pamban,25,PPL,79.21086,9.27904,30926,name match,1,GeoNames cities500 1260628
+920,187,Mannar,LK,1236150,Mannar,Mannar,38,PPL,79.87842,8.98945,35817,name match,2,GeoNames cities500 1236150
+921,187,Jaffna,LK,1242833,Jaffna,Jaffna,38,PPLA,80.00742,9.66845,169102,name match,1,GeoNames cities500 1242833
+922,187,Trincomalee,LK,1226260,Trincomalee,Trincomalee,37,PPLA,81.2289,8.5778,108420,name match,1,GeoNames cities500 1226260
+923,187,Polonnaruwa,LK,1229901,Polonnaruwa,Polonnaruwa,30,PPL,81.00274,7.93965,13900,name match,1,GeoNames cities500 1229901
+924,187,Anuradhapura,LK,1251081,Anuradhapura,Anuradhapura,30,PPLA,80.41306,8.31223,60943,name match,1,GeoNames cities500 1251081
+925,187,Ruhuna,LK,1244926,Hambantota,Hambantota,34,PPL,81.1185,6.1241,19999,proxy,1,GeoNames cities500 1244926
+926,187,Dambadeniya,LK IN MV,,,,,,,,,unresolved,,
+927,187,Yapahuwa,LK IN MV,,,,,,,,,unresolved,,
+928,187,Kurunegala,LK,1237980,Kurunegala,Kurunegala,32,PPLA,80.3683,7.4839,28571,name match,1,GeoNames cities500 1237980
+929,187,Kotte,LK,1238992,Sri Jayewardenepura Kotte,Sri Jayewardenepura Kotte,36,PPL,79.90708,6.88297,115826,proxy,1,GeoNames cities500 1238992
+930,187,Gampola,LK,1246000,Gampola,Gampola,29,PPL,80.5696,7.1643,24283,name match,1,GeoNames cities500 1246000
+931,187,Kandy,LK,1241622,Kandy,Kandy,29,PPLA,80.6336,7.2906,111701,name match,1,GeoNames cities500 1241622
+932,187,Colombo,LK,1248991,Colombo,Colombo,36,PPLC,79.84868,6.93548,648034,name match,1,GeoNames cities500 1248991
+933,187,Galle,LK,1246294,Galle,Galle,34,PPLA,80.2103,6.0461,93118,name match,1,GeoNames cities500 1246294
+934,187,Maldives,MV,1282027,Male,Male,38,PPLC,73.50916,4.17521,103693,proxy,1,GeoNames cities500 1282027
+935,193,Kaifeng,CN,1804879,Kaifeng,Kaifeng,09,PPL,114.30742,34.7986,1451741,name match,1,GeoNames cities500 1804879
+936,193,Luoyang,CN,1801792,Luoyang,Luoyang,09,PPLA2,112.43684,34.67345,1390581,name match,9,GeoNames cities500 1801792
+937,193,Hangzhou,CN,1808926,Hangzhou,Hangzhou,02,PPLA,120.16142,30.29365,11936010,name match,1,GeoNames cities500 1808926
+938,193,Liao Nanjing at the modern Beijing,CN TW,,,,,,,,,unresolved,,
+939,193,Liao Shangjing,CN,2036082,Lindong,Lindong,20,PPLA3,119.4,43.98333,0,proxy,1,GeoNames cities500 2036082
+940,193,Dongjing at Liaoyang,CN TW,,,,,,,,,unresolved,,
+941,193,Zhongjing,CN TW,,,,,,,,,unresolved,,
+942,193,Xijing,CN,1910348,Xijing,Xijing,26,PPLA4,109.81816,34.04857,0,name match,1,GeoNames cities500 1910348
+943,193,distinct modern Nanjing,CN TW,,,,,,,,,unresolved,,
+944,193,Chanyuan,CN,1798425,Puyang,Puyang,02,PPLA3,119.88872,29.45679,3590000,ambiguous,5,GeoNames cities500 1798425
+945,193,Dingzhou,CN,1812728,Dingzhou,Dingzhou,10,PPLA3,114.9868,38.51473,152934,name match,1,GeoNames cities500 1812728
+946,193,Youzhou,CN,1816670,Beijing,Beijing,22,PPLC,116.39723,39.9075,18960744,proxy,1,GeoNames cities500 1816670
+947,193,Yanmenguan,CN,1787129,Yanmenguan,Yanmenguan,24,PPLA4,112.85946,39.19018,0,name match,1,GeoNames cities500 1787129
+948,193,Datong,CN,2037799,Datong,Datong,24,PPL,113.29139,40.09361,3105591,name match,12,GeoNames cities500 2037799
+949,193,Taiyuan,CN,1793511,Taiyuan,Taiyuan,24,PPLA,112.56028,37.86944,5305061,name match,5,GeoNames cities500 1793511
+950,193,Xiangyang,CN,1790587,Xiangyang,Xiangyang,12,PPLA2,112.14479,32.0422,1294733,name match,16,GeoNames cities500 1790587
+951,193,Huai River,CN TW,,,,,,,,,unresolved,,
+952,193,Xi’an,CN,1790630,Xi’an,Xi'an,26,PPLA,108.92861,34.25833,12952907,name match,5,GeoNames cities500 1790630
+953,193,Quanzhou,CN,1797353,Quanzhou,Quanzhou,07,PPLA2,118.58583,24.91389,1469157,name match,2,GeoNames cities500 1797353
+954,193,Guangzhou,CN,1809858,Guangzhou,Guangzhou,30,PPLA,113.25,23.11667,18676605,name match,1,GeoNames cities500 1809858
+955,193,Chengdu,CN,1815286,Chengdu,Chengdu,32,PPLA,104.06667,30.66667,20937757,name match,1,GeoNames cities500 1815286
+956,193,Lingzhou,CN,12324550,Lingwu,Lingwu,21,PPLA4,106.34017,38.10191,52863,proxy,2,GeoNames cities500 12324550
+957,193,Yinchuan,CN,1786657,Yinchuan,Yinchuan,21,PPLA,106.27306,38.46806,2859074,name match,1,GeoNames cities500 1786657
+958,193,Xiazhou,CN TW,,,,,,,,,unresolved,,
+959,193,Xining,CN,1788852,Xining,Xining,06,PPLA,101.75739,36.62554,2467965,name match,1,GeoNames cities500 1788852
+960,193,Liangzhou,CN,1803936,Wuwei,Wuwei,15,PPLA2,102.63202,37.92672,1010295,proxy,2,GeoNames cities500 1803936
+961,193,Ganzhou,CN,1785036,Zhangye,Zhangye,15,PPLA2,100.45167,38.93417,507433,proxy,1,GeoNames cities500 1785036
+962,193,Dunhuang,CN,1529531,Dunhuang,Dunhuang,15,PPLA3,94.68333,40.16667,186027,name match,1,GeoNames cities500 1529531
+963,193,Dali,CN,1814093,Dali,Dali,29,PPLA2,100.21229,25.58474,235305,name match,3,GeoNames cities500 1814093
+964,193,Kunming,CN,1804651,Kunming,Kunming,29,PPLA,102.71833,25.03889,5950578,name match,1,GeoNames cities500 1804651
+965,193,Lhasa,CN,1280737,Lhasa,Lhasa,14,PPLA,91.1,29.65,867900,name match,1,GeoNames cities500 1280737
+966,193,Sakya,CN,1280107,Sajia,Sajia,14,PPLA3,88.05,28.91667,0,proxy,1,GeoNames cities500 1280107
+967,193,Tholing,CN TW,,,,,,,,,unresolved,,
+968,193,Hami,CN,1529484,Hami,Hami,13,PPL,93.50601,42.83393,246373,name match,1,GeoNames cities500 1529484
+969,193,Shangdu,CN,8054418,Shangdu,Shangdu,20,PPLA3,116.00798,42.25005,0,name match,2,GeoNames cities500 8054418
+970,193,Liaodong,CN TW,,,,,,,,,unresolved,,
+971,193,Penghu,CN,1798941,Penghu,Penghu,07,PPLA4,118.15167,25.38306,0,name match,1,GeoNames cities500 1798941
+972,193,Taiwan,CN,1813416,Dawan,Dawan,30,PPLA4,111.62993,22.82107,0,proxy,1,GeoNames cities500 1813416
+973,193,Beijing,CN,1816670,Beijing,Beijing,22,PPLC,116.39723,39.9075,18960744,name match,1,GeoNames cities500 1816670
+974,193,Nanjing,CN,1799962,Nanjing,Nanjing,04,PPLA,118.77778,32.06167,9314685,name match,4,GeoNames cities500 1799962
+975,193,Liaoyang,CN,2036113,Liaoyang,Liaoyang,19,PPL,123.17306,41.27194,687890,name match,3,GeoNames cities500 2036113
+976,193,Yanzhou,CN,1787031,Yanzhou,Yanzhou,25,PPL,116.82861,35.55278,375500,name match,2,GeoNames cities500 1787031
+977,193,Shaanxi,CN TW,,,,,,,,,unresolved,,
+978,193,Guge,CN TW,,,,,,,,,unresolved,,
+979,193,Tsongkha,CN TW,,,,,,,,,unresolved,,
+980,193,Kham,CN TW,,,,,,,,,unresolved,,
+981,193,Sixteen Prefectures,CN TW,,,,,,,,,unresolved,,
+982,193,Tibet,CN TW,,,,,,,,,unresolved,,
+983,193,Dadu,CN,1816670,Beijing,Beijing,22,PPLC,116.39723,39.9075,18960744,proxy,1,GeoNames cities500 1816670
+984,195,Onon,MN,2029610,Onon,Onon,11,PPLA2,110.6,48.61667,0,name match,1,GeoNames cities500 2029610
+985,195,Kherlen,MN,2030764,Herlen,Herlen,11,PPLA2,110.56667,47.3,0,proxy,1,GeoNames cities500 2030764
+986,195,Tuul valleys,MN RU CN,,,,,,,,,unresolved,,
+987,195,Burkhan Khaldun,MN RU CN,,,,,,,,,unresolved,,
+988,195,Ulaanbaatar,MN,2028462,Ulan Bator,Ulan Bator,20,PPLC,106.88324,47.90771,844818,proxy,1,GeoNames cities500 2028462
+989,195,Lake Buir,MN RU CN,,,,,,,,,unresolved,,
+990,195,Orkhon valley,MN RU CN,,,,,,,,,unresolved,,
+991,195,Karakorum,MN,7648891,Kharkhorin,Kharkhorin,15,PPLA2,102.81349,47.19245,14765,proxy,1,GeoNames cities500 7648891
+992,197,Kaesong,KP,1876373,Kaesŏng,Kaesong,19,PPLA,126.55444,37.97083,338155,name match,2,GeoNames cities500 1876373
+993,197,Hanyang,KR,1835848,Seoul,Seoul,11,PPLC,126.9784,37.566,10349312,proxy,1,GeoNames cities500 1835848
+994,197,Pyongyang,KP,1871859,Pyongyang,Pyongyang,12,PPLC,125.75432,39.03385,3222000,name match,1,GeoNames cities500 1871859
+995,197,Hamheung,KP,1877449,Hamhŭng,Hamhung,03,PPLA,127.53639,39.91833,559056,proxy,1,GeoNames cities500 1877449
+996,197,Busan,KR,1838524,Busan,Busan,10,PPLA,129.03004,35.10168,3285147,name match,1,GeoNames cities500 1838524
+997,197,Jeju,KR,1846266,Jeju City,Jeju City,01,PPLA,126.52194,33.50972,488844,proxy,1,GeoNames cities500 1846266
+998,197,Yalu,CN,2033225,Zhalantun,Zhalantun,20,PPLA3,122.73651,48.00945,132224,proxy,1,GeoNames cities500 2033225
+999,197,disputed northern forts,KR KP CN,,,,,,,,,unresolved,,
+1000,197,Tamna,KR,1846266,Jeju City,Jeju City,01,PPLA,126.52194,33.50972,488844,proxy,1,GeoNames cities500 1846266
+1001,197,Seoul,KR,1835848,Seoul,Seoul,11,PPLC,126.9784,37.566,10349312,name match,1,GeoNames cities500 1835848
+1002,199,Nakijin,JP,1855713,Nakijin,Nakijin,47,PPL,127.97167,26.67583,8894,name match,1,GeoNames cities500 1855713
+1003,199,Urasoe,JP,6822152,Urasoe,Urasoe,47,PPLA2,127.73012,26.25902,115690,name match,1,GeoNames cities500 6822152
+1004,199,Shuri,JP,1856035,Naha,Naha,47,PPLA,127.67851,26.213,317625,proxy,1,GeoNames cities500 1856035
+1005,199,Naha,JP,1856035,Naha,Naha,47,PPLA,127.67851,26.213,317625,name match,1,GeoNames cities500 1856035
+1006,199,southern strongholds,JP,,,,,,,,,unresolved,,
+1007,199,Kyoto,JP,1857910,Kyoto,Kyoto,22,PPLA,135.75385,35.02107,1463723,name match,1,GeoNames cities500 1857910
+1008,199,Nara,JP,1855612,Nara-shi,Nara-shi,28,PPLA,135.80485,34.68505,367353,proxy,1,GeoNames cities500 1855612
+1009,199,Kamakura,JP,1860672,Kamakura,Kamakura,19,PPLA2,139.54698,35.31085,172929,name match,1,GeoNames cities500 1860672
+1010,199,Hiraizumi,JP,2110812,Tateishi,Tateishi,16,PPL,141.11667,38.98333,7252,proxy,1,GeoNames cities500 2110812
+1011,199,Sakai,JP,1853195,Sakai,Sakai,32,PPLA2,135.46653,34.58216,826161,ambiguous,9,GeoNames cities500 1853195
+1012,199,Hakata,JP,1863967,Fukuoka,Fukuoka,07,PPLA,130.41667,33.6,1612392,proxy,1,GeoNames cities500 1863967
+1013,199,Dazaifu,JP,7422816,Dazaifu,Dazaifu,07,PPLA2,130.52389,33.51278,73164,name match,1,GeoNames cities500 7422816
+1014,199,Tsushima,JP,1849539,Tsushima,Tsushima,01,PPLA2,136.71667,35.16667,67658,ambiguous,2,GeoNames cities500 1849539
+1015,199,Iki,JP,11612327,Iki,Iki,27,PPLA2,129.7209,33.78286,30352,name match,1,GeoNames cities500 11612327
+1016,199,Osaka,JP,1853909,Osaka,Osaka,32,PPLA,135.50107,34.69379,2753862,name match,1,GeoNames cities500 1853909
+1017,199,Edo,JP,1850147,Tokyo,Tokyo,40,PPLC,139.69171,35.6895,9733276,proxy,1,GeoNames cities500 1850147
+1018,199,Hokkaido,JP,2130188,Hakodate,Hakodate,12,PPLA2,140.73667,41.77583,275730,proxy,1,GeoNames cities500 2130188
+1019,199,Tokyo,JP,1850147,Tokyo,Tokyo,40,PPLC,139.69171,35.6895,9733276,name match,1,GeoNames cities500 1850147
+1020,199,Okinawa,JP,1894616,Okinawa,Okinawa,47,PPLA2,127.80139,26.33583,142752,name match,1,GeoNames cities500 1894616
+1021,201,Hoa Lư,VN,1571968,Hoa Lư,Hoa Lu,37,PPLA,105.97965,20.25809,319125,proxy,1,GeoNames cities500 1571968
+1022,201,Đại La,VN,1581130,Hanoi,Hanoi,01,PPLC,105.84117,21.0245,8053663,proxy,2,GeoNames cities500 1581130
+1023,201,Thăng Long,VN,1581130,Hanoi,Hanoi,01,PPLC,105.84117,21.0245,8053663,proxy,2,GeoNames cities500 1581130
+1024,201,Thiên Trường,VN,,,,,,,,,unresolved,,
+1025,201,Tây Đô,VN,,,,,,,,,unresolved,,
+1026,201,Thanh Hóa,VN,1566166,Thanh Hóa,Thanh Hoa,38,PPLA,105.76667,19.8,850000,name match,2,GeoNames cities500 1566166
+1027,201,northern Cham frontier,VN,,,,,,,,,unresolved,,
+1028,201,Huế,VN,1580240,Huế,Hue,46,PPLA,107.59546,16.4619,1380000,name match,1,GeoNames cities500 1580240
+1029,201,Đồng Dương,VN,,,,,,,,,unresolved,,
+1030,201,Mỹ Sơn,VN,,,,,,,,,unresolved,,
+1031,201,Vijaya,VN,1594308,An Nhơn,An Nhon,52,PPLA2,109.10823,13.88579,308396,proxy,1,GeoNames cities500 1594308
+1032,201,Phan Rang,VN,1571067,Phan Rang-Tháp Chàm,Phan Rang-Thap Cham,56,PPLA,108.98858,11.56432,207998,proxy,1,GeoNames cities500 1571067
+1033,201,Champa,VN,,,,,,,,,unresolved,,
+1034,201,Indrapura,VN,,,,,,,,,unresolved,,
+1035,201,Hanoi,VN,1581130,Hanoi,Hanoi,01,PPLC,105.84117,21.0245,8053663,name match,2,GeoNames cities500 1581130
+1036,203,Pagan,KH LA TH MM,,,,,,,,,unresolved,,
+1037,203,Myinsaing,KH LA TH MM,,,,,,,,,unresolved,,
+1038,203,Kyaukse,MM,1316703,Kyaukse,Kyaukse,08,PPL,96.13508,21.6056,50480,name match,1,GeoNames cities500 1316703
+1039,203,Tagaung,KH LA TH MM,,,,,,,,,unresolved,,
+1040,203,Sagaing,MM,1298482,Sagaing,Sagaing,10,PPLA2,95.97965,21.8787,78739,name match,1,GeoNames cities500 1298482
+1041,203,Ava,KH LA TH MM,,,,,,,,,unresolved,,
+1042,203,Prome,MM,1299154,Pyay,Pyay,16,PPL,95.21562,18.81996,135308,proxy,1,GeoNames cities500 1299154
+1043,203,Pegu,MM,1300466,Bago,Bago,16,PPLA,96.48135,17.33521,244376,proxy,1,GeoNames cities500 1300466
+1044,203,Martaban,MM,1310460,Martaban,Martaban,13,PPL,97.6157,16.52834,48629,name match,1,GeoNames cities500 1310460
+1045,203,Thaton,MM,1292288,Thaton,Thaton,13,PPL,97.37001,16.91867,123727,name match,1,GeoNames cities500 1292288
+1046,203,Toungoo,MM,1290596,Taungoo,Taungoo,16,PPL,96.43408,18.94291,106945,proxy,1,GeoNames cities500 1290596
+1047,203,Vesali,KH LA TH MM,,,,,,,,,unresolved,,
+1048,203,Launggyet,KH LA TH MM,,,,,,,,,unresolved,,
+1049,203,Phimai,TH,1607716,Phimai,Phimai,27,PPLA2,102.49473,15.22324,13084,name match,1,GeoNames cities500 1607716
+1050,203,Angkor,KH,1822214,Siem Reap,Siem Reap,24,PPLA,103.86056,13.36179,139458,proxy,2,GeoNames cities500 1822214
+1051,203,Phnom Penh,KH,1821306,Phnom Penh,Phnom Penh,22,PPLC,104.91601,11.56245,1573544,name match,1,GeoNames cities500 1821306
+1052,203,Ayutthaya,TH,1607532,Phra Nakhon Si Ayutthaya,Phra Nakhon Si Ayutthaya,36,PPLA,100.57739,14.35167,50830,proxy,1,GeoNames cities500 1607532
+1053,203,Sukhothai,TH,1150533,Sukhothai,Sukhothai,09,PPLA,99.823,17.00778,37000,name match,1,GeoNames cities500 1150533
+1054,203,Lavo,TH,1609032,Lop Buri,Lop Buri,34,PPLA,100.65397,14.79808,57761,proxy,1,GeoNames cities500 1609032
+1055,203,Hariphunchai,TH,1152468,Lamphun,Lamphun,05,PPLA,99.00745,18.58054,43196,proxy,1,GeoNames cities500 1152468
+1056,203,Chiang Mai,TH,1153671,Chiang Mai,Chiang Mai,02,PPLA,98.98468,18.79038,127240,name match,1,GeoNames cities500 1153671
+1057,203,Chiang Rai,TH,1153669,Chiang Rai,Chiang Rai,03,PPLA,99.8325,19.90858,78756,name match,1,GeoNames cities500 1153669
+1058,203,Luang Prabang,LA,1655559,Luang Prabang,Luang Prabang,17,PPLA,102.1525,19.8933,55027,name match,1,GeoNames cities500 1655559
+1059,203,Vientiane,LA,1651944,Vientiane,Vientiane,24,PPLC,102.6,17.96667,840940,name match,1,GeoNames cities500 1651944
+1060,203,Ta Keo,KH,1821940,Takeo,Takeo,19,PPLA,104.78498,10.99081,843931,name match,1,GeoNames cities500 1821940
+1061,203,Chao Phraya,KH LA TH MM,,,,,,,,,unresolved,,
+1062,203,Arakan,KH LA TH MM,,,,,,,,,unresolved,,
+1063,203,Mrauk U,MM,1307658,Mrauk U,Mrauk U,01,PPL,93.19062,20.59,36139,name match,1,GeoNames cities500 1307658
+1064,205,Palembang,ID,1633070,Palembang,Palembang,32,PPLA,104.7458,-2.91673,1801367,name match,1,GeoNames cities500 1633070
+1065,205,Melayu,MY ID SG TH,,,,,,,,,unresolved,,
+1066,205,Jambi,ID,1642858,Jambi City,Jambi City,05,PPLA,103.61667,-1.6,635101,proxy,1,GeoNames cities500 1642858
+1067,205,Dharmasraya,MY ID SG TH,,,,,,,,,unresolved,,
+1068,205,Kedah,MY ID SG TH,,,,,,,,,unresolved,,
+1069,205,Patani,TH,1607978,Pattani,Pattani,69,PPLA,101.25009,6.86814,43690,proxy,1,GeoNames cities500 1607978
+1070,205,Pasai,MY ID SG TH,,,,,,,,,unresolved,,
+1071,205,Temasek,SG,1880252,Singapore,Singapore,,PPLC,103.85007,1.28967,5638700,proxy,1,GeoNames cities500 1880252
+1072,205,Muar,MY,1732869,Muar,Muar,01,PPL,102.5689,2.0442,314776,name match,1,GeoNames cities500 1732869
+1073,205,Johor,MY,1732752,Johor Bahru,Johor Bahru,01,PPLA,103.7578,1.4655,858118,proxy,1,GeoNames cities500 1732752
+1074,205,Malacca,MY,1734759,Malacca,Malacca,04,PPLA,102.2405,2.196,579000,proxy,1,GeoNames cities500 1734759
+1075,205,Ayer Keroh,MY,1734753,Kampung Ayer Keroh,Kampung Ayer Keroh,04,PPL,102.2801,2.2654,37716,proxy,1,GeoNames cities500 1734753
+1076,205,Nagapattinam,MY ID SG TH,,,,,,,,,unresolved,,
+1077,205,Singapore,SG,1880252,Singapore,Singapore,,PPLC,103.85007,1.28967,5638700,name match,1,GeoNames cities500 1880252
+1078,207,Medang centres,ID PH BN,,,,,,,,,unresolved,,
+1079,207,Daha or Kediri,ID PH BN,,,,,,,,,unresolved,,
+1080,207,Kahuripan,ID,8024174,Kahuripan,Kahuripan,30,PPLA3,108.2281,-7.3471,0,name match,1,GeoNames cities500 8024174
+1081,207,Trowulan,ID PH BN,,,,,,,,,unresolved,,
+1082,207,Singhasari,ID PH BN,,,,,,,,,unresolved,,
+1083,207,Sunda,ID PH BN,,,,,,,,,unresolved,,
+1084,207,Sunda Kelapa,ID,1642911,Jakarta,Jakarta,04,PPLC,106.84513,-6.21462,8540121,proxy,1,GeoNames cities500 1642911
+1085,207,Banten,ID PH BN,,,,,,,,,unresolved,,
+1086,207,Bali,ID PH BN,,,,,,,,,unresolved,,
+1087,207,Makassar,ID,1622786,Makassar,Makassar,38,PPLA,119.43194,-5.14861,1474393,name match,1,GeoNames cities500 1622786
+1088,207,Brunei,BN,1820906,Bandar Seri Begawan,Bandar Seri Begawan,02,PPLC,114.94006,4.89035,64409,proxy,1,GeoNames cities500 1820906
+1089,207,Sulu,PH,1710141,Jolo,Jolo,14,PPLA3,121.00222,6.05222,101002,proxy,1,GeoNames cities500 1710141
+1090,207,Cebu,PH,1717512,Cebu City,Cebu City,07,PPLA,123.89071,10.31672,965332,proxy,1,GeoNames cities500 1717512
+1091,207,Tondo,ID PH BN,,,,,,,,,unresolved,,
+1092,207,Namayan,PH,1698395,Namayan,Namayan,NCR,PPL,121.0226,14.5783,7670,name match,1,GeoNames cities500 1698395
+1093,207,Manila,PH,1701668,Manila,Manila,NCR,PPLC,120.9822,14.6042,1600000,name match,1,GeoNames cities500 1701668
+1094,207,Ternate,ID,1624041,Ternate,Ternate,29,PPL,127.38424,0.79065,210836,name match,2,GeoNames cities500 1624041
+1095,207,Tidore,ID PH BN,,,,,,,,,unresolved,,
+1096,207,Medang,ID,8071048,Medang,Medang,07,PPLA4,111.4396,-6.9136,0,name match,1,GeoNames cities500 8071048
+1097,207,Kediri,ID,1640660,Kediri,Kediri,08,PPL,112.01667,-7.81667,301424,name match,2,GeoNames cities500 1640660
+1098,207,Java,ID PH BN,,,,,,,,,unresolved,,
+1099,207,Sumatra,ID PH BN,,,,,,,,,unresolved,,
+1100,207,Philippines,ID PH BN,,,,,,,,,unresolved,,
+1101,207,Laguna,ID PH BN,,,,,,,,,unresolved,,
+1102,207,Batavia,ID,1642911,Jakarta,Jakarta,04,PPLC,106.84513,-6.21462,8540121,proxy,1,GeoNames cities500 1642911
+1103,212,Awdaghust,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1104,212,Koumbi Saleh,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1105,212,Takrur,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1106,212,Gao,ML,2457163,Gao,Gao,09,PPLA,-0.04472,16.27167,133110,name match,1,GeoNames cities500 2457163
+1107,212,Timbuktu,ML,2449067,Timbuktu,Timbuktu,08,PPLA,-3.00742,16.77348,84208,name match,1,GeoNames cities500 2449067
+1108,212,Jenne,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1109,212,Kano,NG,2335204,Kano,Kano,29,PPLA,8.51672,12.00012,4910000,name match,1,GeoNames cities500 2335204
+1110,212,Kanem,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1111,212,Bornu,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1112,212,Manding,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1113,212,Sosso,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1114,212,Old Oyo,MR ML SN NG BJ GH TD,,,,,,,,,unresolved,,
+1115,212,Ife,NG,2338900,Ile-Ife,Ile-Ife,42,PPLA2,4.56032,7.4824,560000,proxy,1,GeoNames cities500 2338900
+1116,212,Benin City,NG,2347283,Benin City,Benin City,37,PPLA,5.62575,6.33815,1782000,name match,1,GeoNames cities500 2347283
+1117,212,Elmina,GH,2301190,Elmina,Elmina,04,PPL,-1.35093,5.0847,34403,name match,1,GeoNames cities500 2301190
+1118,214,Lalibela,ET,332288,Lalibela,Lalibela,46,PPL,39.04756,12.03219,39100,name match,1,GeoNames cities500 332288
+1119,214,Aksum,ET,344420,Aksum,Aksum,53,PPL,38.72337,14.12109,94500,name match,1,GeoNames cities500 344420
+1120,214,Gondar,ET,336014,Gonder,Gonder,46,PPL,37.46667,12.6,466000,proxy,1,GeoNames cities500 336014
+1121,214,Old Dongola,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1122,214,Qasr Ibrim,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1123,214,Faras,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1124,214,Soba,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1125,214,Sennar,SD,367644,Sennar,Sennar,58,PPL,33.56718,13.56907,130122,name match,1,GeoNames cities500 367644
+1126,214,Shewa,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1127,214,Zeila,SO,52078,Saylac,Saylac,21,PPL,43.4731,11.3539,18600,proxy,1,GeoNames cities500 52078
+1128,214,Harar,ET,335035,Harar,Harar,50,PPLA,42.11815,9.31387,157000,name match,1,GeoNames cities500 335035
+1129,214,Makuria,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1130,214,Nobadia,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1131,214,Alodia,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1132,214,Kongo,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1133,214,M’banza-Kongo,AO,2239520,Mbanza Kongo,Mbanza Kongo,16,PPLA,14.23833,-6.26667,148000,name match,1,GeoNames cities500 2239520
+1134,214,Luanda,AO,2240449,Luanda,Luanda,20,PPLC,13.23432,-8.83682,2776168,name match,3,GeoNames cities500 2240449
+1135,214,Ndongo,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1136,214,Schroda,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1137,214,K2,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1138,214,Mapungubwe,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1139,214,Great Zimbabwe,ZW,886763,Masvingo,Masvingo,08,PPLA,30.82766,-20.06373,90286,proxy,1,GeoNames cities500 886763
+1140,214,Sofala,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1141,214,Mozambique Island,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1142,214,Kilwa,TZ,157377,Kilwa Masoko,Kilwa Masoko,07,PPL,39.5131,-8.9251,21519,proxy,1,GeoNames cities500 157377
+1143,214,Zanzibar,TZ,148730,Zanzibar,Zanzibar,25,PPLA,39.19793,-6.16394,709809,name match,1,GeoNames cities500 148730
+1144,214,Unguja Ukuu,AO ZW ZA MZ TZ KE ET SD EG SO,,,,,,,,,unresolved,,
+1145,214,Mombasa,KE,186301,Mombasa,Mombasa,37,PPLA,39.66359,-4.05466,1208333,name match,1,GeoNames cities500 186301
+1146,214,Malindi,KE,187968,Malindi,Malindi,23,PPL,40.11692,-3.21799,119859,name match,1,GeoNames cities500 187968
+1147,214,Cape Town,ZA,3369157,Cape Town,Cape Town,11,PPLA,18.42322,-33.92584,4772846,name match,1,GeoNames cities500 3369157
+1148,216,Tenochtitlan,MX,3530597,Mexico City,Mexico City,09,PPLC,-99.12766,19.42847,12294193,proxy,1,GeoNames cities500 3530597
+1149,216,Tlatelolco as land or lake separately from foundation traditions,MX GT,,,,,,,,,unresolved,,
+1150,216,Tula,MX,3515064,Tula de Allende,Tula de Allende,13,PPLA2,-99.34398,20.05561,28577,proxy,1,GeoNames cities500 3515064
+1151,216,Tollan,MX GT,,,,,,,,,unresolved,,
+1152,216,Chichén Itzá,MX,3530978,Chichén-Itzá,Chichen-Itza,31,PPL,-88.56667,20.66667,18000,name match,1,GeoNames cities500 3530978
+1153,216,Puuc,MX GT,,,,,,,,,unresolved,,
+1154,216,Uxmal,MX GT,,,,,,,,,unresolved,,
+1155,216,Mayapán,MX,3523430,Mayapan,Mayapan,31,PPL,-89.21395,20.46839,3263,name match,1,GeoNames cities500 3523430
+1156,216,Veracruz,MX,3514783,Veracruz,Veracruz,30,PPLA2,-96.1429,19.18095,428323,name match,3,GeoNames cities500 3514783
+1157,216,Tututepec,MX,3800514,Santa Ana Tututepec,Santa Ana Tututepec,20,PPL,-97.53063,16.18248,609,proxy,1,GeoNames cities500 3800514
+1158,216,Tilantongo,MX,3800912,Santiago Tilantongo,Santiago Tilantongo,20,PPLA2,-97.3396,17.28379,474,proxy,1,GeoNames cities500 3800912
+1159,216,Cholula,MX,3530757,Cholula,Cholula,21,PPL,-98.30352,19.06406,292881,name match,1,GeoNames cities500 3530757
+1160,216,Culhuacan,MX GT,,,,,,,,,unresolved,,
+1161,216,Azcapotzalco,MX,3532497,Azcapotzalco,Azcapotzalco,09,PPL,-99.18594,19.48698,414711,name match,1,GeoNames cities500 3532497
+1162,216,Tenayuca,MX,3971782,Tenayuca,Tenayuca,14,PPL,-102.65799,21.50318,1901,name match,1,GeoNames cities500 3971782
+1163,216,Coatlinchan,MX,3518277,San Miguel Coatlinchán,San Miguel Coatlinchan,15,PPL,-98.87399,19.45057,22619,proxy,1,GeoNames cities500 3518277
+1164,216,Texcoco,MX,3515715,Texcoco de Mora,Texcoco de Mora,15,PPLA2,-98.8815,19.51362,105165,proxy,1,GeoNames cities500 3515715
+1165,216,Tlacopan,MX GT,,,,,,,,,unresolved,,
+1166,216,Tlaxcala,MX,3815415,Tlaxcala,Tlaxcala,29,PPLA,-98.23846,19.31777,84670,name match,3,GeoNames cities500 3815415
+1167,216,Tzintzuntzan,MX,3980828,Tzintzuntzan,Tzintzuntzan,16,PPLA2,-101.57764,19.62828,3534,name match,1,GeoNames cities500 3980828
+1168,216,Oaxaca,MX,3522507,Oaxaca,Oaxaca,20,PPLA,-96.72544,17.06025,255029,name match,1,GeoNames cities500 3522507
+1169,216,Monte Albán,MX GT,,,,,,,,,unresolved,,
+1170,216,Mitla,MX,3518117,San Pablo Villa de Mitla,San Pablo Villa de Mitla,20,PPLA2,-96.36288,16.92168,8167,proxy,1,GeoNames cities500 3518117
+1171,216,Soconusco,MX,3516611,Soconusco,Soconusco,30,PPLA2,-94.88097,17.96315,5825,ambiguous,2,GeoNames cities500 3516611
+1172,216,Nojpetén,GT,3595725,Flores,Flores,12,PPLA,-89.89941,16.92258,20464,proxy,4,GeoNames cities500 3595725
+1173,216,K’iche’,MX GT,,,,,,,,,unresolved,,
+1174,216,Tlatelolco,MX,3530597,Mexico City,Mexico City,09,PPLC,-99.12766,19.42847,12294193,proxy,1,GeoNames cities500 3530597
+1175,218,Wari,PE BO CL EC,,,,,,,,,unresolved,,
+1176,218,Tiwanaku,BO,3903046,Tiahuanaco,Tiahuanaco,04,PPL,-68.67953,-16.55228,3037,proxy,1,GeoNames cities500 3903046
+1177,218,Cusco,PE,3941584,Cusco,Cusco,08,PPLA,-71.96701,-13.53188,428450,name match,2,GeoNames cities500 3941584
+1178,218,Chanka,PE BO CL EC,,,,,,,,,unresolved,,
+1179,218,Chan Chan,PE BO CL EC,,,,,,,,,unresolved,,
+1180,218,Sicán,PE BO CL EC,,,,,,,,,unresolved,,
+1181,218,Cajamarca,PE,3699088,Cajamarca,Cajamarca,06,PPLA,-78.50027,-7.16378,201329,name match,1,GeoNames cities500 3699088
+1182,218,Quito,EC,3652462,Quito,Quito,18,PPLC,-78.52495,-0.22985,2781641,name match,1,GeoNames cities500 3652462
+1183,218,Lima,PE,3936456,Lima,Lima,LMA,PPLC,-77.02824,-12.04318,7737002,name match,1,GeoNames cities500 3936456
+1184,218,Pachacamac,PE BO CL EC,,,,,,,,,unresolved,,
+1185,218,Lake Titicaca,PE BO CL EC,,,,,,,,,unresolved,,
+1186,218,Potosí,BO,3907584,Potosí,Potosi,07,PPLA,-65.75306,-19.58361,141251,name match,1,GeoNames cities500 3907584
+1187,218,Santiago,CL,3871336,Santiago,Santiago,12,PPLC,-70.64827,-33.45694,4837295,name match,7,GeoNames cities500 3871336
+1188,218,Maule,CL,3880312,Maule,Maule,11,PPL,-71.68891,-35.52249,7366,name match,1,GeoNames cities500 3880312
+1189,218,Mapuche,PE BO CL EC,,,,,,,,,unresolved,,
+1190,220,Santo Domingo,DO,3492908,Santo Domingo,Santo Domingo,34,PPLC,-69.89232,18.47186,2201941,name match,3,GeoNames cities500 3492908
+1191,220,La Isabela,DO,3491929,Villa Isabela,Villa Isabela,18,PPL,-71.06056,19.81564,3887,proxy,1,GeoNames cities500 3491929
+1192,220,La Vega,DO,3509382,La Vega,La Vega,30,PPLA,-70.53101,19.22031,102426,name match,1,GeoNames cities500 3509382
+1193,220,Cuba,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1194,220,Jamaica,CU,3556406,Jamaica,Jamaica,MA,PPL,-82.16852,22.97559,15000,name match,1,GeoNames cities500 3556406
+1195,220,Puerto Rico,AR,3429732,Puerto Rico,Puerto Rico,14,PPLA2,-55.02147,-26.8089,17491,name match,2,GeoNames cities500 3429732
+1196,220,Bahamas,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1197,220,Lesser Antilles,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1198,220,Monte Pascoal,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1199,220,Porto Seguro,BR,3452640,Porto Seguro,Porto Seguro,05,PPL,-39.06472,-16.44972,182630,name match,3,GeoNames cities500 3452640
+1200,220,Salvador,BR,3450554,Salvador,Salvador,05,PPLA,-38.49096,-12.97563,2711840,name match,1,GeoNames cities500 3450554
+1201,220,Recife,BR,3390760,Recife,Recife,30,PPLA,-34.88111,-8.05389,1653461,name match,1,GeoNames cities500 3390760
+1202,220,Rio de Janeiro,BR,3451190,Rio de Janeiro,Rio de Janeiro,21,PPLA,-43.18223,-22.90642,6747815,name match,1,GeoNames cities500 3451190
+1203,220,São Vicente,BR,3448136,São Vicente,Sao Vicente,27,PPL,-46.39194,-23.96306,338326,name match,7,GeoNames cities500 3448136
+1204,220,Amazonia,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1205,220,Marajó,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1206,220,Río de la Plata,DO CU JM PR BS BR AR,,,,,,,,,unresolved,,
+1207,220,Buenos Aires,AR,3435910,Buenos Aires,Buenos Aires,07,PPLC,-58.37723,-34.61315,2891082,name match,2,GeoNames cities500 3435910
+1208,222,Onondaga,CA US,,,,,,,,,unresolved,,
+1209,222,Stadacona,CA,6325494,Québec,Quebec,10,PPLA,-71.21454,46.81228,531902,proxy,2,GeoNames cities500 6325494
+1210,222,Hochelaga,CA,6077243,Montréal,Montreal,10,PPLA2,-73.58781,45.50884,1762949,proxy,3,GeoNames cities500 6077243
+1211,222,Cahokia,US,4234969,Cahokia,Cahokia,IL,PPL,-90.19011,38.57088,14402,name match,1,GeoNames cities500 4234969
+1212,222,Moundville,US,4077349,Moundville,Moundville,AL,PPL,-87.63001,32.99762,2460,name match,2,GeoNames cities500 4077349
+1213,222,Mesa Verde,US,5372433,Mesa Verde,Mesa Verde,CA,PPL,-114.73107,33.60586,1023,name match,1,GeoNames cities500 5372433
+1214,222,Chaco Canyon,CA US,,,,,,,,,unresolved,,
+1215,222,Boston,US,4930956,Boston,Boston,MA,PPLA,-71.05977,42.35843,653833,name match,8,GeoNames cities500 4930956
+1216,222,New York,US,5128581,New York City,New York City,NY,PPL,-74.00597,40.71427,8804190,proxy,3,GeoNames cities500 5128581
+1217,222,Jamestown,US,5122534,Jamestown,Jamestown,NY,PPL,-79.23533,42.097,30075,ambiguous,15,GeoNames cities500 5122534
+1218,222,St Augustine,US,4170894,Saint Augustine,Saint Augustine,FL,PPLA2,-81.31452,29.89469,12975,proxy,1,GeoNames cities500 4170894
+1219,222,Newfoundland,CA US,,,,,,,,,unresolved,,
+1220,222,Cape Breton,CA US,,,,,,,,,unresolved,,
+1221,222,New Amsterdam,US,5128581,New York City,New York City,NY,PPL,-74.00597,40.71427,8804190,proxy,1,GeoNames cities500 5128581
+1222,222,Québec,CA,6325494,Québec,Quebec,10,PPLA,-71.21454,46.81228,531902,name match,2,GeoNames cities500 6325494
+1223,222,Philadelphia,CA US,,,,,,,,,unresolved,,
+1224,224,L’Anse aux Meadows,CA GL,,,,,,,,,unresolved,,
+1225,224,Helluland,CA GL,,,,,,,,,unresolved,,
+1226,224,Markland,CA GL,,,,,,,,,unresolved,,
+1227,224,Vinland,CA GL,,,,,,,,,unresolved,,
+1228,224,and Labrador,CA GL,,,,,,,,,unresolved,,
+1229,224,Greenland,GL,3421319,Nuuk,Nuuk,07,PPLC,-51.72157,64.18347,14798,proxy,1,GeoNames cities500 3421319
+1230,224,Brattahlíð,GL,3420846,Qaqortoq,Qaqortoq,04,PPLA,-46.03561,60.71839,3224,proxy,1,GeoNames cities500 3420846
+1231,224,Hvalsey,CA GL,,,,,,,,,unresolved,,
+1232,224,Garðar,CA GL,,,,,,,,,unresolved,,
+1233,224,Sandnæs,CA GL,,,,,,,,,unresolved,,
+1234,224,Labrador,CA GL,,,,,,,,,unresolved,,
+1235,226,Hawaiʻi,US,5855927,Hilo,Hilo,HI,PPLA2,-155.09073,19.72991,43263,proxy,1,GeoNames cities500 5855927
+1236,226,Tonga,TO,4032402,Nuku‘alofa,Nuku'alofa,02,PPLC,-175.20114,-21.13683,22400,proxy,1,GeoNames cities500 4032402
+1237,226,Samoa,WS,4035413,Apia,Apia,10,PPLC,-171.76666,-13.83333,40407,proxy,1,GeoNames cities500 4035413
+1238,226,Fiji,FJ,2198148,Suva,Suva,01,PPLC,178.42531,-18.13683,77366,proxy,1,GeoNames cities500 2198148
+1239,226,Tahiti,PF,4033936,Papeete,Papeete,01,PPLC,-149.56843,-17.5347,26357,proxy,1,GeoNames cities500 4033936
+1240,226,Marquesas,US TO WS FJ PF CL NZ PG AU,,,,,,,,,unresolved,,
+1241,226,Rapa Nui,CL,4030754,Hanga Roa,Hanga Roa,01,PPLA2,-109.42438,-27.15253,7322,proxy,1,GeoNames cities500 4030754
+1242,226,Wairau Bar,NZ,6243926,Blenheim,Blenheim,F4,PPLA,173.9528,-41.51603,29800,proxy,1,GeoNames cities500 6243926
+1243,226,New Guinea,US TO WS FJ PF CL NZ PG AU,,,,,,,,,unresolved,,
+1244,226,Sydney,AU,2147714,Sydney,Sydney,02,PPLA,151.20732,-33.86785,5638830,name match,2,GeoNames cities500 2147714
+1245,226,Tasmania,AU,2163355,Hobart,Hobart,06,PPLA,147.32941,-42.87936,254930,ambiguous,5,GeoNames cities500 2163355

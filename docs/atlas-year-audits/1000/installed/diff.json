@@ -1,0 +1,634 @@
+{
+  "phase": "installed",
+  "original": "../diff.json",
+  "original_diff_sha256": "48fffbe434569b7a9e5a2399d04195c92c6fb4c35f4614d2f449fbf7e040578a",
+  "branch": "work",
+  "revisions": {
+    "original": "6d3ac89d70017bcf485d3fd41f91ad001a66949f",
+    "before_install": "654924d1a94a5b1430858d902f2a6b822e8ec833",
+    "first_install": "2e4689b4b3c54c227dc0cb668eb3c910bc0813bc",
+    "performance": "80bb32b65731d67cd158a6644db3e28891d747f2",
+    "integrated_release": "67d539afdd21bc2fe04696e2bceac12e1ff29840",
+    "main_at_integration": "f2f67de700397be1b038f0b3e97b6014cae4847e",
+    "work_at_integration": "333cc875b5c3ae731b644348265c853bec5ace64"
+  },
+  "version": "1.2448",
+  "decision": {
+    "source": "4023.0",
+    "name": "Kingdom of León",
+    "item": "Q175276",
+    "inclusive": [
+      990,
+      1009
+    ],
+    "neutral": true,
+    "added_capitals": 0,
+    "added_links": 0,
+    "separate_return": [
+      1199,
+      1201
+    ]
+  },
+  "files_compared": 11594,
+  "files_changed": [
+    {
+      "path": "atlas/data/credits.js",
+      "before_bytes": 97170,
+      "current_bytes": 97170,
+      "before_sha256": "5b1d11233f46ac7a50bcc32c1a5b20c53ab0adbe71583097e74969393c5a431b",
+      "current_sha256": "6557cc59c4441dd26929baae9fe1627f00bc945528dc7ebf732725baf5854951",
+      "changed": true,
+      "delta_bytes": 0
+    },
+    {
+      "path": "atlas/data/history-wars.bin",
+      "before_bytes": 2455056,
+      "current_bytes": 2455056,
+      "before_sha256": "819a36f08f97247a51797b3ee7854d7d1666f8b846fdecfcf1b8c6eab0afc4c1",
+      "current_sha256": "a10722faf576fa663cf277d362a79f32363e8d008c9ecf208f4ef84107a264ae",
+      "changed": true,
+      "delta_bytes": 0
+    },
+    {
+      "path": "atlas/data/history-wars.bin.js",
+      "before_bytes": 1161481,
+      "current_bytes": 1161485,
+      "before_sha256": "83e1ff4ccf19dc86718e097345fa870bb69f031a11115a159c0d7120f66d684e",
+      "current_sha256": "05030e99cf2223d3a85b64cf1d68c55822ac3c2e5f4cadcc9a956ad25ed2fe5c",
+      "changed": true,
+      "delta_bytes": 4
+    },
+    {
+      "path": "atlas/data/history-ww2.bin",
+      "before_bytes": 4784636,
+      "current_bytes": 4784636,
+      "before_sha256": "29e8c26607d5726cfe569d458c55a319540b1e985c201aa2009f9e3d2f23d767",
+      "current_sha256": "e9e5f63be049a92144bff2ddbc9b2a9365bab4327b2bdf742ac7d5db1fc9f872",
+      "changed": true,
+      "delta_bytes": 0
+    },
+    {
+      "path": "atlas/data/history-ww2.bin.js",
+      "before_bytes": 1824326,
+      "current_bytes": 1824330,
+      "before_sha256": "0724a1ebcd766e8887f95e544ae3332753061b9653d4443cc04591a1c59b30f5",
+      "current_sha256": "cc9da60b8f902c2727b079f0fc542b5639738d19c0460699d64413b976403ded",
+      "changed": true,
+      "delta_bytes": 4
+    },
+    {
+      "path": "atlas/data/history.bin",
+      "before_bytes": 12395704,
+      "current_bytes": 12396320,
+      "before_sha256": "0da46c09b9288bdc042b76fa387560d5985703be3416c4a59a026c8037bf1c9c",
+      "current_sha256": "ea8fa360614d6c87cbb8b5376281589cfde87377f9c9c25bef5e2efff1cd4a38",
+      "changed": true,
+      "delta_bytes": 616
+    },
+    {
+      "path": "atlas/data/polity-index.js",
+      "before_bytes": 58314,
+      "current_bytes": 58337,
+      "before_sha256": "b88c1377337930b9f9f4fe845dcd9a33ec7a120f7b78144bbede2f9796d81cf7",
+      "current_sha256": "468bf2b014cd4b2634b0ab28f45ce4a20116c1ce5e50ece1d9b72b983198d081",
+      "changed": true,
+      "delta_bytes": 23
+    }
+  ],
+  "history": {
+    "steps": {
+      "before": 5534,
+      "installed": 5535,
+      "renumbered": 3415,
+      "added": [
+        [
+          "pol:kingdom_of_leon",
+          990,
+          1009
+        ]
+      ],
+      "removed": [],
+      "changed": 0
+    },
+    "approved": {
+      "i": 1912,
+      "hash": "4b771c0abf4afabbe779ff20c09625255c03491cdf7e46e2740e0d47dfb5be5b",
+      "n": 6,
+      "km2": 130349,
+      "anchor": [
+        -6.1655,
+        42.11775
+      ],
+      "cls": 1
+    },
+    "trial_match": true,
+    "entities": 1,
+    "seats": [
+      129,
+      129,
+      true
+    ],
+    "years": [
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997,
+      998,
+      999,
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009
+    ],
+    "index_changes": 1,
+    "index_capitals_same": true,
+    "counts": [
+      {
+        "vertices": 613540,
+        "arcs": 160568,
+        "faces": 5083,
+        "entities": 791,
+        "steps": 5534
+      },
+      {
+        "vertices": 613590,
+        "arcs": 160578,
+        "faces": 5084,
+        "entities": 791,
+        "steps": 5535
+      }
+    ],
+    "index_counts": [
+      {
+        "polities": 705,
+        "ranges": 965,
+        "capitals": 129
+      },
+      {
+        "polities": 705,
+        "ranges": 966,
+        "capitals": 129
+      }
+    ]
+  },
+  "annual": [
+    {
+      "year": 989,
+      "before_linked": 22,
+      "before_neutral": 12,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 34,
+      "before_entities": 34,
+      "before_seats": 11,
+      "linked": 22,
+      "neutral": 12,
+      "nested": 0,
+      "contested": 0,
+      "faces": 34,
+      "entities": 34,
+      "seats": 11,
+      "changed": false
+    },
+    {
+      "year": 990,
+      "before_linked": 23,
+      "before_neutral": 12,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 35,
+      "before_entities": 35,
+      "before_seats": 11,
+      "linked": 23,
+      "neutral": 13,
+      "nested": 0,
+      "contested": 0,
+      "faces": 36,
+      "entities": 36,
+      "seats": 11,
+      "changed": true
+    },
+    {
+      "year": 999,
+      "before_linked": 23,
+      "before_neutral": 12,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 35,
+      "before_entities": 35,
+      "before_seats": 11,
+      "linked": 23,
+      "neutral": 13,
+      "nested": 0,
+      "contested": 0,
+      "faces": 36,
+      "entities": 36,
+      "seats": 11,
+      "changed": true
+    },
+    {
+      "year": 1000,
+      "before_linked": 23,
+      "before_neutral": 12,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 35,
+      "before_entities": 35,
+      "before_seats": 11,
+      "linked": 23,
+      "neutral": 13,
+      "nested": 0,
+      "contested": 0,
+      "faces": 36,
+      "entities": 36,
+      "seats": 11,
+      "changed": true
+    },
+    {
+      "year": 1001,
+      "before_linked": 23,
+      "before_neutral": 12,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 35,
+      "before_entities": 35,
+      "before_seats": 11,
+      "linked": 23,
+      "neutral": 13,
+      "nested": 0,
+      "contested": 0,
+      "faces": 36,
+      "entities": 36,
+      "seats": 11,
+      "changed": true
+    },
+    {
+      "year": 1009,
+      "before_linked": 23,
+      "before_neutral": 11,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 34,
+      "before_entities": 34,
+      "before_seats": 11,
+      "linked": 23,
+      "neutral": 12,
+      "nested": 0,
+      "contested": 0,
+      "faces": 35,
+      "entities": 35,
+      "seats": 11,
+      "changed": true
+    },
+    {
+      "year": 1010,
+      "before_linked": 26,
+      "before_neutral": 11,
+      "before_nested": 0,
+      "before_contested": 0,
+      "before_faces": 37,
+      "before_entities": 37,
+      "before_seats": 12,
+      "linked": 26,
+      "neutral": 11,
+      "nested": 0,
+      "contested": 0,
+      "faces": 37,
+      "entities": 37,
+      "seats": 12,
+      "changed": false
+    }
+  ],
+  "points": [
+    {
+      "source": "probes",
+      "precision": "native",
+      "checks": 12636,
+      "changes": 69,
+      "occupied_changes": 0,
+      "gains": 69,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "probes",
+      "precision": "grid",
+      "checks": 12636,
+      "changes": 69,
+      "occupied_changes": 0,
+      "gains": 69,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "replay",
+      "precision": "native",
+      "checks": 69240,
+      "changes": 0,
+      "occupied_changes": 0,
+      "gains": 0,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "replay",
+      "precision": "grid",
+      "checks": 69240,
+      "changes": 0,
+      "occupied_changes": 0,
+      "gains": 0,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "recheck-1100",
+      "precision": "native",
+      "checks": 44100,
+      "changes": 0,
+      "occupied_changes": 0,
+      "gains": 0,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "recheck-1100",
+      "precision": "grid",
+      "checks": 44100,
+      "changes": 0,
+      "occupied_changes": 0,
+      "gains": 0,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "leon-band",
+      "precision": "native",
+      "checks": 1210,
+      "changes": 460,
+      "occupied_changes": 0,
+      "gains": 460,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "leon-band",
+      "precision": "grid",
+      "checks": 1210,
+      "changes": 460,
+      "occupied_changes": 0,
+      "gains": 460,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "witness-leon",
+      "precision": "native",
+      "checks": 360,
+      "changes": 240,
+      "occupied_changes": 0,
+      "gains": 240,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "witness-leon",
+      "precision": "grid",
+      "checks": 360,
+      "changes": 240,
+      "occupied_changes": 0,
+      "gains": 240,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "donor-point-leon",
+      "precision": "native",
+      "checks": 3420,
+      "changes": 1820,
+      "occupied_changes": 0,
+      "gains": 1820,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "donor-point-leon",
+      "precision": "grid",
+      "checks": 3420,
+      "changes": 1620,
+      "occupied_changes": 0,
+      "gains": 1620,
+      "edge_changes": 160,
+      "exceptions": 0
+    },
+    {
+      "source": "islands",
+      "precision": "native",
+      "checks": 4138,
+      "changes": 0,
+      "occupied_changes": 0,
+      "gains": 0,
+      "edge_changes": 0,
+      "exceptions": 0
+    },
+    {
+      "source": "islands",
+      "precision": "grid",
+      "checks": 4138,
+      "changes": 0,
+      "occupied_changes": 0,
+      "gains": 0,
+      "edge_changes": 0,
+      "exceptions": 0
+    }
+  ],
+  "frames": {
+    "phase": "installed",
+    "expected": 1508,
+    "accepted": 1508,
+    "missing": [],
+    "unexpected": [],
+    "bounds_misses": 0,
+    "year_pairs": 1068,
+    "title_centers": 3434,
+    "envelopes": 830,
+    "tight_envelopes": 0,
+    "clipped_labels": 0,
+    "compared_frames": 1508,
+    "frames_affected": {
+      "enters": 1388,
+      "leaves": 0,
+      "face": 1508,
+      "renamed": 0,
+      "appear": 119,
+      "vanish": 18,
+      "moved": 29,
+      "marks": 0,
+      "painted": 0,
+      "selection": 0,
+      "stack": 0,
+      "center": 0,
+      "seats": 0,
+      "changedLabels": 0,
+      "changedGeometry": 0,
+      "changedBounds": 0,
+      "changedPixels": 412
+    },
+    "outside_interval": {
+      "enters": 0,
+      "leaves": 0,
+      "face": 120,
+      "renamed": 0,
+      "appear": 0,
+      "vanish": 0,
+      "moved": 0,
+      "marks": 0,
+      "painted": 0,
+      "selection": 0,
+      "stack": 0,
+      "center": 0,
+      "seats": 0,
+      "changedLabels": 0,
+      "changedGeometry": 0,
+      "changedBounds": 0,
+      "changedPixels": 21
+    },
+    "polity_titles": {
+      "owner": 2296,
+      "other": 62,
+      "blank": 268,
+      "outside": 219
+    },
+    "centres_without_polity_owner_match_including_capitals": 1138,
+    "capital_centres": 589,
+    "leon_centres": {
+      "owner": 83,
+      "outside": 21,
+      "blank": 15
+    }
+  },
+  "selection": {
+    "standard": 216,
+    "full_1000": 72,
+    "title_1000": 72,
+    "paired_taps": [
+      {
+        "tested": "installed",
+        "target_source": "original",
+        "taps": 463,
+        "ground_change": 0,
+        "selection_change": 0,
+        "open_change": 0
+      },
+      {
+        "tested": "original",
+        "target_source": "installed",
+        "taps": 479,
+        "ground_change": 16,
+        "selection_change": 16,
+        "open_change": 16
+      }
+    ],
+    "additional_leon_title_hits": {
+      "original": 0,
+      "installed": 119
+    },
+    "legacy_taps_equal": 600
+  },
+  "performance": [
+    {
+      "build": "original",
+      "start": "2026-12-30T21:25:19Z",
+      "end": "2026-12-30T21:34:02Z",
+      "exit": 0,
+      "changed": "atlas/data/history.bin",
+      "checks": 156,
+      "failed": 0,
+      "log_sha256": "9aff7cf1d687992d4a0d5052801af8ef46d4d5bc09f831989bf5362d5dfc19ca",
+      "served_sha256": "0da46c09b9288bdc042b76fa387560d5985703be3416c4a59a026c8037bf1c9c"
+    },
+    {
+      "build": "installed",
+      "start": "2026-12-30T21:16:31Z",
+      "end": "2026-12-30T21:25:13Z",
+      "exit": 0,
+      "changed": "",
+      "checks": 156,
+      "failed": 0,
+      "log_sha256": "85102ca6ba7de2b2c684ec551753c27b920a296213a842c7970975f26d756ef0",
+      "served_sha256": "ea8fa360614d6c87cbb8b5376281589cfde87377f9c9c25bef5e2efff1cd4a38"
+    }
+  ],
+  "checks": {
+    "invocations_by_status": {
+      "pass": 244,
+      "fail": 52,
+      "harness": 10
+    },
+    "commands": "suites.csv",
+    "comparisons": "suite-comparison.csv",
+    "failures": "failures.csv",
+    "skips": "skips.csv",
+    "performance": "perf-differences.csv"
+  },
+  "ci": {
+    "published": false,
+    "local_head_runs": [],
+    "observations": [
+      {
+        "id": "52828003515",
+        "workflow": "343993210",
+        "event": "push",
+        "branch": "work",
+        "head": "333cc875b5c3ae731b644348265c853bec5ace64",
+        "tree": "3ecd75c50312cf1f002e743777c7049a642a7a69",
+        "attempt": "1",
+        "status": "completed",
+        "result": "cancelled",
+        "start": "2026-12-30T19:54:23Z",
+        "last_update": "2026-12-30T19:54:30Z",
+        "jobs": "4"
+      },
+      {
+        "id": "52828019454",
+        "workflow": "343993210",
+        "event": "pull_request",
+        "branch": "work",
+        "head": "333cc875b5c3ae731b644348265c853bec5ace64",
+        "tree": "3ecd75c50312cf1f002e743777c7049a642a7a69",
+        "attempt": "1",
+        "status": "completed",
+        "result": "failure",
+        "start": "2026-12-30T19:54:29Z",
+        "last_update": "2026-12-30T20:39:33Z",
+        "jobs": "10"
+      },
+      {
+        "id": "52840078116",
+        "workflow": "343993210",
+        "event": "push",
+        "branch": "main",
+        "head": "f2f67de700397be1b038f0b3e97b6014cae4847e",
+        "tree": "5ca35fd326d354ce557b1c7b71e04113152b05aa",
+        "attempt": "1",
+        "status": "completed",
+        "result": "failure",
+        "start": "2026-12-30T21:07:06Z",
+        "last_update": "2026-12-30T21:44:50Z",
+        "jobs": "10"
+      }
+    ],
+    "jobs": "ci-jobs.csv",
+    "comparison": "ci-compare.csv",
+    "history": "ci-history.csv"
+  }
+}

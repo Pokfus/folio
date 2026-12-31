@@ -1,0 +1,1247 @@
+seq,control,request_line,status,match,lon,lat,source,coordinate_system,raw1000,native1000,grid1000
+0,Esztergom,96,gazetteer candidate,name match,18.74148,47.7928,GeoNames cities500 3053163,WGS84,"[""4088.0""]",,
+1,Székesfehérvár,96,gazetteer candidate,name match,18.41034,47.18995,GeoNames cities500 3044774,WGS84,"[""4088.0""]",,
+2,Veszprém,96,gazetteer candidate,name match,17.91149,47.09327,GeoNames cities500 3042929,WGS84,"[""4088.0""]",,
+3,Pannonhalma,96,gazetteer candidate,name match,17.75535,47.54946,GeoNames cities500 3046693,WGS84,"[""4088.0""]",,
+4,Győr,96,gazetteer candidate,name match,17.63512,47.68333,GeoNames cities500 3052009,WGS84,"[""4088.0""]",,
+5,Buda,96,approximation,proxy,19.04045,47.49835,GeoNames cities500 3054643,WGS84,"[""4088.0""]",,
+6,Óbuda,96,gazetteer candidate,name match,19.039,47.538,GeoNames cities500 3047211,WGS84,"[""4088.0""]",,
+7,Pest,96,approximation,proxy,19.04045,47.49835,GeoNames cities500 3054643,WGS84,"[""4088.0""]",,
+8,Pressburg,96,approximation,proxy,17.10674,48.14816,GeoNames cities500 3060972,WGS84,"[""4088.0""]",,
+9,Nitra,96,gazetteer candidate,name match,18.08453,48.30763,GeoNames cities500 3058531,WGS84,"[""4088.0""]",,
+10,Sopron,96,gazetteer candidate,name match,16.59049,47.68501,GeoNames cities500 3045190,WGS84,"[""4088.0""]",,
+11,Pécs,96,gazetteer candidate,name match,18.22814,46.07617,GeoNames cities500 3046526,WGS84,"[""4088.0""]",,
+12,Somogyvár,96,gazetteer candidate,name match,17.66289,46.5814,GeoNames cities500 3045212,WGS84,"[""4088.0""]",,
+13,Kalocsa,96,gazetteer candidate,name match,18.97283,46.52981,GeoNames cities500 3050719,WGS84,"[""4088.0""]",,
+14,Vác,96,gazetteer candidate,name match,19.13612,47.77591,GeoNames cities500 3043293,WGS84,"[""4088.0""]",,
+15,Bihar,96,approximation,proxy,21.91667,47.15,GeoNames cities500 684882,WGS84,"[""4088.0""]",,
+16,Alba Iulia,96,gazetteer candidate,name match,23.58333,46.06667,GeoNames cities500 686578,WGS84,"[""4088.0""]",,
+17,Kolozsvár,96,approximation,proxy,23.6,46.76667,GeoNames cities500 681290,WGS84,"[""4088.0""]",,
+18,Cenad,96,gazetteer candidate,name match,20.58333,46.13333,GeoNames cities500 682428,WGS84,"[""4088.0""]",,
+19,Temesvár,96,approximation,proxy,21.22571,45.75372,GeoNames cities500 665087,WGS84,"[""4088.0""]",,
+20,Sava,96,unverified point,multiple article points,20.44389,44.82417,W504,unknown,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+21,Drava,96,unverified point,multiple article points,12.25444,46.71917,W293,unknown,"[""4017.3"",""4062.3""]",,
+22,Somogy,96,approximation,proxy,18.22814,46.07617,GeoNames cities500 3046526,WGS84,"[""4088.0""]",,
+23,Transylvania,96,unverified point,article locator,24.5,46.5,W563,unknown,"[""4088.0""]",,
+24,Gyula,96,gazetteer candidate,name match,21.28333,46.65,GeoNames cities500 720334,WGS84,"[""4088.0""]",,
+25,Maros,96,approximation,proxy,25.68274,46.6271,GeoNames cities500 675311,WGS84,[],,
+26,Međimurje,96,unverified point,article locator,16.414,46.466,W433,unknown,"[""4090.0""]",,
+27,Syrmia,96,unverified point,article locator,19.567,45.1,W544,unknown,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+28,Gniezno,100,gazetteer candidate,name match,17.58259,52.53481,GeoNames cities500 3099112,WGS84,"[""4026.0"",""4030.0""]",,
+29,Poznań,100,gazetteer candidate,name match,16.92993,52.40692,GeoNames cities500 3088171,WGS84,"[""4026.0"",""4030.0""]",,
+30,Ostrów Lednicki,100,unverified point,article locator,17.3778,52.52667,W464,unknown,"[""4026.0"",""4030.0""]",,
+31,Kruszwica,100,gazetteer candidate,name match,18.33131,52.67562,GeoNames cities500 3094585,WGS84,"[""4026.0"",""4030.0""]",,
+32,Płock,100,gazetteer candidate,name match,19.70638,52.54682,GeoNames cities500 3088825,WGS84,"[""4026.0"",""4030.0""]",,
+33,Gdańsk,100,gazetteer candidate,name match,18.64912,54.35227,GeoNames cities500 3099434,WGS84,"[""4026.0"",""4030.0""]",,
+34,Kołobrzeg,100,gazetteer candidate,name match,15.58342,54.17565,GeoNames cities500 3095795,WGS84,"[""4026.0"",""4030.0""]",,
+35,Szczecin,100,gazetteer candidate,name match,14.55302,53.42894,GeoNames cities500 3083829,WGS84,"[""4026.0"",""4030.0""]",,
+36,Wolin,100,gazetteer candidate,name match,14.61465,53.84214,GeoNames cities500 3081471,WGS84,"[""4026.0"",""4030.0""]",,
+37,Warsaw,100,gazetteer candidate,name match,21.01178,52.22977,GeoNames cities500 756135,WGS84,"[""4026.0"",""4030.0""]",,
+38,Kraków,100,gazetteer candidate,name match,19.93658,50.06143,GeoNames cities500 3094802,WGS84,"[""4026.0"",""4030.0""]",,
+39,Wrocław,100,gazetteer candidate,name match,17.03006,51.10286,GeoNames cities500 3081368,WGS84,"[""4026.0"",""4030.0""]",,
+40,Sandomierz,100,gazetteer candidate,name match,21.74898,50.68265,GeoNames cities500 759603,WGS84,"[""4026.0"",""4030.0""]",,
+41,Przemyśl,100,gazetteer candidate,name match,22.76728,49.78498,GeoNames cities500 761168,WGS84,[],,
+42,Cherven,100,unresolved,synthetic range test only,,,,unknown,,,
+43,Prague,100,gazetteer candidate,name match,14.42076,50.08804,GeoNames cities500 3067696,WGS84,"[""4073.0""]",,
+44,Vyšehrad,100,approximation,proxy,14.42076,50.08804,GeoNames cities500 3067696,WGS84,"[""4073.0""]",,
+45,Libice,100,approximation,proxy,15.1782,50.12677,GeoNames cities500 3071947,WGS84,"[""4073.0""]",,
+46,Brno,100,gazetteer candidate,name match,16.60796,49.19522,GeoNames cities500 3078610,WGS84,"[""4073.0""]",,
+47,Olomouc,100,gazetteer candidate,name match,17.25175,49.59552,GeoNames cities500 3069011,WGS84,"[""4073.0""]",,
+48,Znojmo,100,gazetteer candidate,name match,16.0488,48.8555,GeoNames cities500 3061344,WGS84,"[""4073.0""]",,
+49,Bautzen,100,gazetteer candidate,name match,14.43494,51.18035,GeoNames cities500 2951881,WGS84,"[""4017.3"",""4062.3""]",,
+50,Meissen,100,gazetteer candidate,name match,13.4737,51.16158,GeoNames cities500 2872155,WGS84,"[""4017.3"",""4062.3""]",,
+51,Elbe,100,gazetteer candidate,name match,10.28333,52.08333,GeoNames cities500 3208598,WGS84,"[""4017.3"",""4062.3""]",,
+52,Oder,100,unverified point,multiple article points,14.52361,53.67194,W459,unknown,"[""4026.0"",""4030.0""]",,
+53,Silesia,100,unverified point,article locator,17.2,51.6,W519,unknown,"[""4026.0"",""4030.0""]",,
+54,Pomerania,100,unverified point,article locator,18.15,54.29,W479,unknown,"[""4026.0"",""4030.0""]",,
+55,Moravia,100,unverified point,article locator,17.0,49.5,W439,unknown,"[""4073.0""]",,
+56,Lusatia,100,unverified point,article locator,14.72614,51.5450653,W401,unknown,"[""4017.3"",""4062.3""]",,
+57,Cherven towns,100,unresolved,synthetic range test only,,,,unknown,,,
+58,Aachen,104,gazetteer candidate,name match,6.08342,50.77664,GeoNames cities500 3247449,WGS84,"[""4017.3"",""4062.3""]",,
+59,Cologne,104,unresolved,synthetic range test only,,,,unknown,,,
+60,Mainz,104,gazetteer candidate,name match,8.28008,49.98185,GeoNames cities500 2874225,WGS84,"[""4017.3"",""4062.3""]",,
+61,Trier,104,gazetteer candidate,name match,6.63935,49.75565,GeoNames cities500 2821164,WGS84,"[""4017.3"",""4062.3""]",,
+62,Frankfurt,104,approximation,proxy,8.68417,50.11552,GeoNames cities500 2925533,WGS84,"[""4017.3"",""4062.3""]",,
+63,Worms,104,gazetteer candidate,name match,8.35916,49.63278,GeoNames cities500 2806142,WGS84,"[""4017.3"",""4062.3""]",,
+64,Speyer,104,gazetteer candidate,name match,8.43111,49.32083,GeoNames cities500 2830582,WGS84,"[""4017.3"",""4062.3""]",,
+65,Quedlinburg,104,gazetteer candidate,name match,11.15006,51.78843,GeoNames cities500 2851465,WGS84,"[""4017.3"",""4062.3""]",,
+66,Magdeburg,104,gazetteer candidate,name match,11.63189,52.13129,GeoNames cities500 2874545,WGS84,"[""4017.3"",""4062.3""]",,
+67,Hildesheim,104,gazetteer candidate,name match,9.95112,52.15077,GeoNames cities500 2904789,WGS84,"[""4017.3"",""4062.3""]",,
+68,Merseburg,104,gazetteer candidate,name match,11.98923,51.35478,GeoNames cities500 2871736,WGS84,"[""4017.3"",""4062.3""]",,
+69,Regensburg,104,gazetteer candidate,name match,12.10161,49.01513,GeoNames cities500 2849483,WGS84,"[""4017.3"",""4062.3""]",,
+70,Bamberg,104,gazetteer candidate,name match,10.90067,49.89873,GeoNames cities500 2952984,WGS84,"[""4017.3"",""4062.3""]",,
+71,Augsburg,104,gazetteer candidate,name match,10.89851,48.37154,GeoNames cities500 2954172,WGS84,"[""4017.3"",""4062.3""]",,
+72,Salzburg,104,gazetteer candidate,name match,13.04399,47.79941,GeoNames cities500 2766824,WGS84,"[""4017.3"",""4062.3""]",,
+73,Hamburg,104,gazetteer candidate,name match,9.99302,53.55073,GeoNames cities500 2911298,WGS84,"[""4017.3"",""4062.3""]",,
+74,Bremen,104,gazetteer candidate,name match,8.80717,53.07582,GeoNames cities500 2944388,WGS84,"[""4017.3"",""4062.3""]",,
+75,Lübeck,104,gazetteer candidate,name match,10.68729,53.86893,GeoNames cities500 2875601,WGS84,[],,
+76,Brandenburg,104,approximation,proxy,12.55,52.41667,GeoNames cities500 2945358,WGS84,[],,
+77,Havelberg,104,gazetteer candidate,name match,12.07552,52.83088,GeoNames cities500 2908644,WGS84,[],,
+78,Berlin,104,gazetteer candidate,name match,13.41053,52.52437,GeoNames cities500 2950159,WGS84,[],,
+79,Dresden,104,gazetteer candidate,name match,13.73832,51.05089,GeoNames cities500 2935022,WGS84,"[""4017.3"",""4062.3""]",,
+80,Nuremberg,104,gazetteer candidate,name match,11.07752,49.45421,GeoNames cities500 2861650,WGS84,"[""4017.3"",""4062.3""]",,
+81,Munich,104,gazetteer candidate,name match,11.57549,48.13743,GeoNames cities500 2867714,WGS84,"[""4017.3"",""4062.3""]",,
+82,Strasbourg,104,gazetteer candidate,name match,7.74553,48.58392,GeoNames cities500 2973783,WGS84,"[""4017.3"",""4062.3""]",,
+83,Basel,104,gazetteer candidate,name match,7.57327,47.55839,GeoNames cities500 2661604,WGS84,"[""4028.0""]",,
+84,Zürich,104,gazetteer candidate,name match,8.55,47.36667,GeoNames cities500 2657896,WGS84,"[""4017.3"",""4062.3""]",,
+85,Bern,104,gazetteer candidate,name match,7.44744,46.94809,GeoNames cities500 2661552,WGS84,"[""4028.0""]",,
+86,Chur,104,gazetteer candidate,name match,9.53287,46.84986,GeoNames cities500 2661169,WGS84,"[""4017.3"",""4062.3""]",,
+87,Schwyz,104,gazetteer candidate,name match,8.65414,47.02076,GeoNames cities500 2658665,WGS84,"[""4017.3"",""4062.3""]",,
+88,Vienna,104,gazetteer candidate,name match,16.37208,48.20849,GeoNames cities500 2761369,WGS84,"[""4017.3"",""4062.3""]",,
+89,Melk,104,gazetteer candidate,name match,15.33186,48.22737,GeoNames cities500 2771682,WGS84,"[""4017.3"",""4062.3""]",,
+90,Krems,104,approximation,proxy,15.61415,48.40921,GeoNames cities500 2773549,WGS84,"[""4017.3"",""4062.3""]",,
+91,Graz,104,gazetteer candidate,name match,15.44197,47.06733,GeoNames cities500 2778067,WGS84,"[""4017.3"",""4062.3""]",,
+92,Innsbruck,104,gazetteer candidate,name match,11.39454,47.26266,GeoNames cities500 2775220,WGS84,"[""4017.3"",""4062.3""]",,
+93,Ljubljana,104,gazetteer candidate,name match,14.50513,46.05108,GeoNames cities500 3196359,WGS84,"[""4017.3"",""4062.3""]",,
+94,Aquileia,104,gazetteer candidate,name match,13.36779,45.7683,GeoNames cities500 3182943,WGS84,[],,
+95,Gorizia,104,gazetteer candidate,name match,13.62167,45.94088,GeoNames cities500 3175986,WGS84,"[""4017.3"",""4062.3""]",,
+96,Luxembourg,104,approximation,proxy,2.33,48.8493,GeoNames cities500 2997000,WGS84,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+97,Liège,104,unverified point,article locator,5.57056,50.63972,W396,unknown,"[""4017.3"",""4062.3""]",,
+98,Namur,104,unverified point,article locator,4.867,50.467,W449,unknown,"[""4017.3"",""4062.3""]",,
+99,Carinthia,104,unverified point,article locator,13.819,46.761,W251,unknown,"[""4017.3"",""4062.3""]",,
+100,Styria,104,unverified point,article locator,15.167,47.25,W536,unknown,"[""4017.3"",""4062.3""]",,
+101,Bavaria,104,unverified point,article locator,11.5,49.0,W233,unknown,"[""4017.3"",""4062.3""]",,
+102,Swabia,104,unresolved,synthetic range test only,,,,unknown,,,
+103,Franconia,104,unverified point,multiple article points,10.865,49.816,W303,unknown,"[""4017.3"",""4062.3""]",,
+104,Lotharingia,104,unresolved,synthetic range test only,,,,unknown,,,
+105,Rome,108,gazetteer candidate,name match,12.51133,41.89193,GeoNames cities500 3169070,WGS84,"[""4025.1""]",pol:papal_states,pol:papal_states
+106,Lateran,108,approximation,proxy,12.51133,41.89193,GeoNames cities500 3169070,WGS84,"[""4025.1""]",pol:papal_states,pol:papal_states
+107,Castel Sant’Angelo,108,unresolved,synthetic range test only,,,,unknown,,,
+108,Ravenna,108,gazetteer candidate,name match,12.20121,44.41344,GeoNames cities500 3169561,WGS84,[],,
+109,Classe,108,gazetteer candidate,name match,12.23654,44.37955,GeoNames cities500 3178555,WGS84,[],,
+110,Pavia,108,gazetteer candidate,name match,9.15917,45.19205,GeoNames cities500 3171366,WGS84,"[""4017.3"",""4062.3""]",,
+111,Milan,108,gazetteer candidate,name match,9.18951,45.46427,GeoNames cities500 3173435,WGS84,"[""4017.3"",""4062.3""]",,
+112,Ivrea,108,gazetteer candidate,name match,7.87617,45.46723,GeoNames cities500 3175384,WGS84,"[""4017.3"",""4062.3""]",,
+113,Turin,108,gazetteer candidate,name match,7.68682,45.07049,GeoNames cities500 3165524,WGS84,"[""4017.3"",""4062.3""]",,
+114,Como,108,gazetteer candidate,name match,9.0832,45.80819,GeoNames cities500 3178229,WGS84,"[""4017.3"",""4062.3""]",,
+115,Verona,108,gazetteer candidate,name match,10.9938,45.43854,GeoNames cities500 3164527,WGS84,"[""4017.3"",""4062.3""]",,
+116,Padua,108,gazetteer candidate,name match,11.88586,45.40797,GeoNames cities500 3171728,WGS84,"[""4017.3"",""4062.3""]",,
+117,Venice,108,gazetteer candidate,name match,12.33265,45.43713,GeoNames cities500 3164603,WGS84,[],,
+118,Torcello,108,unverified point,article locator,12.417313,45.496565,W560,unknown,[],pol:venice,pol:venice
+119,Grado,108,gazetteer candidate,name match,13.40323,45.67774,GeoNames cities500 3175960,WGS84,[],,
+120,Treviso,108,gazetteer candidate,name match,12.2416,45.66673,GeoNames cities500 3165201,WGS84,"[""4081.5""]",pol:venice,pol:venice
+121,Brescia,108,gazetteer candidate,name match,10.21472,45.53558,GeoNames cities500 3181554,WGS84,"[""4017.3"",""4062.3""]",,
+122,Bergamo,108,gazetteer candidate,name match,9.66721,45.69601,GeoNames cities500 3182164,WGS84,"[""4017.3"",""4062.3""]",,
+123,Vicenza,108,gazetteer candidate,name match,11.5475,45.54672,GeoNames cities500 3164419,WGS84,"[""4017.3"",""4062.3""]",,
+124,Mantua,108,gazetteer candidate,name match,10.79784,45.16031,GeoNames cities500 3174051,WGS84,"[""4017.3"",""4062.3""]",,
+125,Cremona,108,gazetteer candidate,name match,10.02129,45.13325,GeoNames cities500 3177838,WGS84,"[""4017.3"",""4062.3""]",,
+126,Bologna,108,gazetteer candidate,name match,11.33875,44.49381,GeoNames cities500 3181928,WGS84,"[""4017.3"",""4062.3""]",,
+127,Ferrara,108,gazetteer candidate,name match,11.62057,44.83804,GeoNames cities500 3177090,WGS84,"[""4017.3"",""4062.3""]",,
+128,Canossa,108,unverified point,article locator,10.417,44.6,W248,unknown,"[""4017.3"",""4062.3""]",,
+129,Lucca,108,gazetteer candidate,name match,10.50447,43.84369,GeoNames cities500 3174530,WGS84,"[""4017.3"",""4062.3""]",,
+130,Pisa,108,gazetteer candidate,name match,10.4036,43.70853,GeoNames cities500 3170647,WGS84,"[""4017.3"",""4062.3""]",,
+131,Florence,108,gazetteer candidate,name match,11.24626,43.77925,GeoNames cities500 3176959,WGS84,"[""4017.3"",""4062.3""]",,
+132,Siena,108,gazetteer candidate,name match,11.33064,43.31822,GeoNames cities500 3166548,WGS84,"[""4017.3"",""4062.3""]",,
+133,Arezzo,108,gazetteer candidate,name match,11.88068,43.46276,GeoNames cities500 3182884,WGS84,"[""4017.3"",""4062.3""]",,
+134,Spoleto,108,gazetteer candidate,name match,12.73899,42.74071,GeoNames cities500 3166236,WGS84,"[""4017.3"",""4062.3""]",,
+135,Perugia,108,gazetteer candidate,name match,12.38878,43.1122,GeoNames cities500 3171180,WGS84,"[""4017.3"",""4062.3""]",,
+136,Ancona,108,gazetteer candidate,name match,13.5103,43.60717,GeoNames cities500 3183089,WGS84,[],,
+137,Genoa,108,gazetteer candidate,name match,8.94439,44.40478,GeoNames cities500 3176219,WGS84,[],,
+138,Savona,108,gazetteer candidate,name match,8.47715,44.30905,GeoNames cities500 3167022,WGS84,[],,
+139,Nice,108,gazetteer candidate,name match,7.26608,43.70313,GeoNames cities500 2990440,WGS84,[],,
+140,Cagliari,108,gazetteer candidate,name match,9.11917,39.23054,GeoNames cities500 2525473,WGS84,"[""3636.0""]",,
+141,Oristano,108,gazetteer candidate,name match,8.59257,39.9036,GeoNames cities500 2523964,WGS84,"[""3235.0""]",,
+142,Torres,108,approximation,proxy,8.40531,40.83375,GeoNames cities500 3170069,WGS84,"[""3225.0""]",,
+143,Sassari,108,gazetteer candidate,name match,8.55552,40.72586,GeoNames cities500 3167096,WGS84,"[""3225.0""]",,
+144,Gallura,108,unverified point,article locator,9.3,41.0,W305,unknown,"[""3222.0""]",,
+145,Bonifacio,108,gazetteer candidate,name match,9.15667,41.38723,GeoNames cities500 3031801,WGS84,"[""4017.1"",""4062.1""]",,
+146,Corsica,108,gazetteer candidate,name match,9.23149,45.46337,GeoNames cities500 12022808,WGS84,"[""4017.3"",""4062.3""]",,
+147,Sardinia,108,unverified point,article locator,9.0,40.0,W502,unknown,"[""3235.0""]",,
+148,Tuscany,108,unverified point,article locator,11.2,43.45,W570,unknown,"[""4017.3"",""4062.3""]",,
+149,Capua,110,gazetteer candidate,name match,14.21269,41.10519,GeoNames cities500 3180601,WGS84,"[""4019.1""]",,
+150,Benevento,110,gazetteer candidate,name match,14.77816,41.1307,GeoNames cities500 3182179,WGS84,"[""4019.1""]",,
+151,Salerno,110,gazetteer candidate,name match,14.79328,40.67545,GeoNames cities500 3168673,WGS84,[],,
+152,Naples,110,gazetteer candidate,name match,14.26811,40.85216,GeoNames cities500 3172394,WGS84,[],,
+153,Gaeta,110,gazetteer candidate,name match,13.57082,41.21408,GeoNames cities500 3176438,WGS84,[],pol:papal_states,pol:papal_states
+154,Amalfi,110,gazetteer candidate,name match,14.60238,40.6349,GeoNames cities500 3183130,WGS84,[],,
+155,Monte Cassino,110,unverified point,article locator,13.81389,41.49,W437,unknown,"[""4025.1""]",pol:papal_states,pol:papal_states
+156,Bari,110,gazetteer candidate,name match,16.86982,41.12066,GeoNames cities500 3182351,WGS84,[],pol:byzantium,pol:byzantium
+157,Trani,110,gazetteer candidate,name match,16.41011,41.27733,GeoNames cities500 3165322,WGS84,[],pol:byzantium,pol:byzantium
+158,Taranto,110,gazetteer candidate,name match,17.24707,40.46438,GeoNames cities500 3165926,WGS84,[],pol:byzantium,pol:byzantium
+159,Otranto,110,gazetteer candidate,name match,18.48682,40.14789,GeoNames cities500 3171785,WGS84,[],pol:byzantium,pol:byzantium
+160,Matera,110,gazetteer candidate,name match,16.60463,40.66599,GeoNames cities500 3173721,WGS84,"[""4098.10""]",pol:byzantium,pol:byzantium
+161,Rossano,110,gazetteer candidate,name match,16.63447,39.57622,GeoNames cities500 2523578,WGS84,[],pol:byzantium,pol:byzantium
+162,Reggio,110,approximation,proxy,15.66129,38.11047,GeoNames cities500 2523630,WGS84,[],pol:byzantium,pol:byzantium
+163,Messina,110,gazetteer candidate,name match,15.55256,38.19394,GeoNames cities500 2524170,WGS84,"[""3876.0""]",,
+164,Taormina,110,gazetteer candidate,name match,15.28851,37.85358,GeoNames cities500 2522975,WGS84,[],,
+165,Catania,110,gazetteer candidate,name match,15.07041,37.49223,GeoNames cities500 2525068,WGS84,[],,
+166,Palermo,110,gazetteer candidate,name match,13.3636,38.1166,GeoNames cities500 2523920,WGS84,"[""3876.0""]",,
+167,Syracuse,110,approximation,proxy,15.28664,37.07542,GeoNames cities500 2523083,WGS84,[],,
+168,Noto,110,gazetteer candidate,name match,15.06977,36.89244,GeoNames cities500 2523998,WGS84,"[""3876.0""]",,
+169,Mazara,110,approximation,proxy,12.58986,37.65535,GeoNames cities500 2524205,WGS84,[],,
+170,Trapani,110,gazetteer candidate,name match,12.53617,38.0176,GeoNames cities500 2522876,WGS84,[],,
+171,Mdina,110,approximation,proxy,14.40312,35.88636,GeoNames cities500 2562746,WGS84,"[""4039.2""]",pol:fatimid,pol:fatimid
+172,Gozo,110,approximation,proxy,14.24118,36.04473,GeoNames cities500 2562619,WGS84,[],,
+173,Malta,110,unverified point,multiple article points,14.517,35.9,W414,unknown,"[""4039.2""]",pol:fatimid,pol:fatimid
+174,Sicily,110,unverified point,article locator,14.0,37.5,W516,unknown,"[""3876.0""]",,
+175,Calabria,110,unverified point,article locator,16.5,39.0,W247,unknown,"[""4098.10""]",pol:byzantium,pol:byzantium
+176,Apulia,110,unverified point,article locator,16.0,41.0,W213,unknown,"[""4098.10""]",pol:byzantium,pol:byzantium
+177,London,116,gazetteer candidate,name match,-0.12574,51.50853,GeoNames cities500 2643743,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+178,Westminster,116,approximation,proxy,-0.1357,51.4975,GeoNames cities500 2634341,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+179,Winchester,116,gazetteer candidate,name match,-1.3187,51.06513,GeoNames cities500 2633858,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+180,Canterbury,116,gazetteer candidate,name match,1.07992,51.27904,GeoNames cities500 2653877,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+181,Dover,116,gazetteer candidate,name match,1.31257,51.12598,GeoNames cities500 2651048,WGS84,[],pol:england,pol:england
+182,Southampton,116,gazetteer candidate,name match,-1.40428,50.90395,GeoNames cities500 2637487,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+183,Portsmouth,116,gazetteer candidate,name match,-1.09125,50.79899,GeoNames cities500 2639996,WGS84,[],,
+184,Exeter,116,gazetteer candidate,name match,-3.52751,50.7236,GeoNames cities500 2649808,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+185,Tavistock,116,gazetteer candidate,name match,-4.14418,50.54944,GeoNames cities500 2636174,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+186,Lydford,116,unverified point,article locator,-4.106,50.646,W402,unknown,"[""3989.0"",""3996.0""]",pol:england,pol:england
+187,Wareham,116,gazetteer candidate,name match,-2.11058,50.68792,GeoNames cities500 2634776,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+188,Bristol,116,gazetteer candidate,name match,-2.59665,51.45523,GeoNames cities500 2654675,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+189,Bath,116,gazetteer candidate,name match,-2.36172,51.3751,GeoNames cities500 2656173,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+190,Oxford,116,gazetteer candidate,name match,-1.25596,51.75222,GeoNames cities500 2640729,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+191,Cambridge,116,gazetteer candidate,name match,0.11667,52.2,GeoNames cities500 2653941,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+192,Maldon,116,gazetteer candidate,name match,0.67463,51.7311,GeoNames cities500 2643160,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+193,Ipswich,116,gazetteer candidate,name match,1.15545,52.05917,GeoNames cities500 2646057,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+194,Norwich,116,gazetteer candidate,name match,1.29834,52.62783,GeoNames cities500 2641181,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+195,York,116,gazetteer candidate,name match,-1.08271,53.95763,GeoNames cities500 2633352,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+196,Lincoln,116,gazetteer candidate,name match,-0.53792,53.22683,GeoNames cities500 2644487,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+197,Nottingham,116,gazetteer candidate,name match,-1.15047,52.9536,GeoNames cities500 2641170,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+198,Chester,116,gazetteer candidate,name match,-2.89189,53.1905,GeoNames cities500 2653228,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+199,Carlisle,116,gazetteer candidate,name match,-2.9382,54.8951,GeoNames cities500 2653775,WGS84,"[""3981.1"",""3988.1""]",pol:england,pol:england
+200,Bamburgh,116,gazetteer candidate,name match,-1.71704,55.60652,GeoNames cities500 2656425,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+201,Durham,116,gazetteer candidate,name match,-1.57566,54.77676,GeoNames cities500 2650628,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+202,Lindisfarne,116,unverified point,multiple article points,-1.8025,55.68,W393,unknown,"[""3989.0"",""3996.0""]",,
+203,Berwick,116,approximation,proxy,-2.00537,55.76868,GeoNames cities500 2655819,WGS84,"[""3989.0"",""3996.0""]",,
+204,Cumberland,116,unverified point,article locator,-3.0,54.75,W281,unknown,"[""3981.1"",""3988.1""]",pol:brythons,pol:brythons
+205,Northumbria,116,unverified point,article locator,-2.5,55.0,W458,unknown,"[""3989.0"",""3996.0""]",pol:england,pol:england
+206,Lothian,116,unverified point,article locator,-3.08444,55.90917,W400,unknown,"[""3986.0""]",,
+207,Carham,116,unverified point,article locator,-2.322065,55.638232,W250,unknown,"[""3986.0""]",,
+208,Edinburgh,118,gazetteer candidate,name match,-3.19648,55.95206,GeoNames cities500 2650225,WGS84,"[""3986.0""]",,
+209,Stirling,118,gazetteer candidate,name match,-3.93682,56.11903,GeoNames cities500 2636910,WGS84,"[""3986.0""]",,
+210,Glasgow,118,gazetteer candidate,name match,-4.25763,55.86515,GeoNames cities500 2648579,WGS84,"[""3971.0"",""3988.1""]",,
+211,Dumbarton,118,gazetteer candidate,name match,-4.57061,55.94433,GeoNames cities500 2650802,WGS84,"[""3971.0"",""3988.1""]",,
+212,Perth,118,gazetteer candidate,name match,-3.43139,56.39522,GeoNames cities500 2640358,WGS84,"[""3986.0""]",,
+213,Scone,118,gazetteer candidate,name match,-3.40507,56.41942,GeoNames cities500 2641577,WGS84,"[""3986.0""]",,
+214,Dunkeld,118,gazetteer candidate,name match,-3.58559,56.5655,GeoNames cities500 2650716,WGS84,"[""3986.0""]",,
+215,Aberdeen,118,gazetteer candidate,name match,-2.09814,57.14369,GeoNames cities500 2657832,WGS84,[],,
+216,Inverness,118,gazetteer candidate,name match,-4.22398,57.47908,GeoNames cities500 2646088,WGS84,"[""3986.0""]",,
+217,Forres,118,gazetteer candidate,name match,-3.62115,57.60997,GeoNames cities500 2649192,WGS84,"[""3986.0""]",,
+218,Iona,118,unverified point,article locator,-6.41,56.33,W345,unknown,[],,
+219,Kintyre,118,unverified point,article locator,-5.583,55.5,W372,unknown,"[""4053.1""]",,
+220,Islay,118,approximation,proxy,-6.23886,55.78526,GeoNames cities500 8299862,WGS84,"[""4053.2""]",,
+221,Lewis,118,approximation,proxy,-6.38803,58.21901,GeoNames cities500 8299620,WGS84,"[""4053.8""]",,
+222,Man,118,approximation,proxy,-4.48333,54.15,GeoNames cities500 3042237,WGS84,[],,
+223,Orkney,118,approximation,proxy,-2.95873,58.98479,GeoNames cities500 2645198,WGS84,"[""4053.10""]",,
+224,Shetland,118,approximation,proxy,-1.14427,60.15339,GeoNames cities500 2644605,WGS84,[],,
+225,Anglesey,118,approximation,proxy,-4.31063,53.25561,GeoNames cities500 2644037,WGS84,"[""3849.0"",""3988.0""]",pol:gwynedd,pol:gwynedd
+226,Aberffraw,118,gazetteer candidate,name match,-4.46543,53.19223,GeoNames cities500 2657819,WGS84,"[""3849.0"",""3988.0""]",pol:gwynedd,pol:gwynedd
+227,Conwy,118,gazetteer candidate,name match,-3.83039,53.28077,GeoNames cities500 2652426,WGS84,"[""3849.0"",""3988.0""]",pol:gwynedd,pol:gwynedd
+228,Caernarfon,118,gazetteer candidate,name match,-4.27016,53.14126,GeoNames cities500 2654092,WGS84,"[""3849.0"",""3988.0""]",pol:gwynedd,pol:gwynedd
+229,Harlech,118,gazetteer candidate,name match,-4.10831,52.85941,GeoNames cities500 2647471,WGS84,"[""3849.0"",""3988.0""]",pol:gwynedd,pol:gwynedd
+230,Cardiff,118,gazetteer candidate,name match,-3.18,51.48,GeoNames cities500 2653822,WGS84,"[""3899.0"",""3988.0""]",pol:morgannwg,pol:morgannwg
+231,Caerwent,118,gazetteer candidate,name match,-2.76865,51.6112,GeoNames cities500 2654087,WGS84,"[""3855.0"",""3988.0""]",pol:gwent,pol:gwent
+232,Pembroke,118,gazetteer candidate,name match,-4.91286,51.67464,GeoNames cities500 2640503,WGS84,"[""3981.0"",""3988.0""]",pol:brythons,pol:brythons
+233,Carmarthen,118,gazetteer candidate,name match,-4.30535,51.85552,GeoNames cities500 2653755,WGS84,"[""3981.0"",""3988.0""]",pol:brythons,pol:brythons
+234,Dinefwr,118,approximation,proxy,-3.99154,51.88459,GeoNames cities500 2644135,WGS84,"[""3981.0"",""3988.0""]",pol:brythons,pol:brythons
+235,St Davids,118,approximation,proxy,-5.26554,51.88094,GeoNames cities500 2638822,WGS84,"[""3981.0"",""3988.0""]",pol:brythons,pol:brythons
+236,Shrewsbury,118,gazetteer candidate,name match,-2.75208,52.71009,GeoNames cities500 2637891,WGS84,"[""3989.0"",""3996.0""]",pol:england,pol:england
+237,Alba,118,unresolved,synthetic range test only,,,,unknown,,,
+238,Strathclyde,118,unverified point,article locator,-5.033,55.733,W535,unknown,[],,
+239,Cumbria,118,unverified point,article locator,-3.25,54.5,W282,unknown,"[""3981.1"",""3988.1""]",pol:brythons,pol:brythons
+240,Moray,118,unverified point,article locator,-3.25,57.417,W440,unknown,"[""3986.0""]",,
+241,Caithness,118,unverified point,article locator,-3.5,58.417,W246,unknown,"[""4053.9""]",,
+242,Hebrides,118,unverified point,article locator,-7.0,57.0,W328,unknown,[],,
+243,Gwynedd,118,unverified point,article locator,-3.917,52.833,W323,unknown,"[""3849.0"",""3988.0""]",pol:gwynedd,pol:gwynedd
+244,Powys,118,unverified point,article locator,-3.417,52.3,W480,unknown,"[""3895.0"",""3988.0""]",pol:powys,pol:powys
+245,Deheubarth,118,unverified point,article locator,-4.0184,51.8768,W287,unknown,"[""3981.0"",""3988.0""]",pol:brythons,pol:brythons
+246,Gwent,118,unresolved,synthetic range test only,,,,unknown,,,
+247,Morgannwg,118,unresolved,synthetic range test only,,,,unknown,,,
+248,Dublin,120,gazetteer candidate,name match,-6.24889,53.33306,GeoNames cities500 2964574,WGS84,"[""4095.9""]",,
+249,Glen Máma,120,unresolved,synthetic range test only,,,,unknown,,,
+250,Tara,120,approximation,proxy,-8.76056,52.86472,GeoNames cities500 2961096,WGS84,[],,
+251,Kells,120,gazetteer candidate,name match,-6.87917,53.72639,GeoNames cities500 2963528,WGS84,[],,
+252,Clonmacnoise,120,unverified point,article locator,-7.99111,53.32389,W272,unknown,[],,
+253,Athlone,120,gazetteer candidate,name match,-7.93722,53.42278,GeoNames cities500 3313472,WGS84,[],,
+254,Armagh,120,gazetteer candidate,name match,-6.66667,54.35,GeoNames cities500 2657060,WGS84,[],,
+255,Downpatrick,120,gazetteer candidate,name match,-5.71529,54.32814,GeoNames cities500 2651023,WGS84,[],,
+256,Derry,120,approximation,proxy,-7.30934,54.9981,GeoNames cities500 2643736,WGS84,[],,
+257,Ailech,120,unverified point,article locator,-7.428509,55.023386,W201,unknown,[],,
+258,Galway,120,gazetteer candidate,name match,-9.05095,53.27245,GeoNames cities500 2964180,WGS84,[],,
+259,Kincora or Killaloe,120,approximation,proxy,-8.44361,52.80667,GeoNames cities500 2963376,WGS84,[],,
+260,Cashel,120,gazetteer candidate,name match,-7.88556,52.51583,GeoNames cities500 2965664,WGS84,[],,
+261,Limerick,120,gazetteer candidate,name match,-8.62306,52.66472,GeoNames cities500 2962943,WGS84,[],,
+262,Cork,120,gazetteer candidate,name match,-8.47061,51.89797,GeoNames cities500 2965140,WGS84,"[""4095.1""]",,
+263,Waterford,120,gazetteer candidate,name match,-7.11194,52.25833,GeoNames cities500 2960992,WGS84,[],,
+264,Wexford,120,gazetteer candidate,name match,-6.4575,52.33417,GeoNames cities500 2960964,WGS84,"[""4095.7""]",,
+265,Kilkenny,120,gazetteer candidate,name match,-7.25222,52.65417,GeoNames cities500 2963398,WGS84,[],,
+266,Leinster,120,unverified point,article locator,-6.25972,53.34778,W387,unknown,"[""4095.9""]",,
+267,Connacht,120,unverified point,article locator,-9.0,54.0,W275,unknown,[],,
+268,Killaloe,120,gazetteer candidate,name match,-8.44361,52.80667,GeoNames cities500 2963376,WGS84,[],,
+269,Clontarf,120,unresolved,synthetic range test only,,,,unknown,,,
+270,Glen of the Downs,120,unverified point,article locator,-6.11333,53.13278,W314,unknown,[],,
+271,Dunlavin,120,gazetteer candidate,name match,-6.70389,53.05556,GeoNames cities500 2964507,WGS84,[],,
+272,Jelling,124,gazetteer candidate,name match,9.4258,55.75588,GeoNames cities500 2619340,WGS84,"[""4048.2"",""4060.2""]",,
+273,Ribe,124,gazetteer candidate,name match,8.76966,55.33051,GeoNames cities500 2614813,WGS84,"[""4048.2"",""4060.2""]",,
+274,Hedeby,124,approximation,proxy,9.56829,54.52021,GeoNames cities500 2838634,WGS84,"[""4048.2"",""4060.2""]",,
+275,Schleswig,124,gazetteer candidate,name match,9.56829,54.52021,GeoNames cities500 2838634,WGS84,"[""4048.2"",""4060.2""]",,
+276,Roskilde,124,gazetteer candidate,name match,12.08035,55.64152,GeoNames cities500 2614481,WGS84,"[""4048.3"",""4060.3""]",,
+277,Odense,124,gazetteer candidate,name match,10.38831,55.39594,GeoNames cities500 2615876,WGS84,"[""4048.2"",""4060.2""]",,
+278,Copenhagen,124,gazetteer candidate,name match,12.56553,55.67594,GeoNames cities500 2618425,WGS84,[],,
+279,Lund,124,gazetteer candidate,name match,13.19321,55.70584,GeoNames cities500 2693678,WGS84,"[""4048.3"",""4060.3""]",,
+280,Sigtuna,124,gazetteer candidate,name match,17.72361,59.61731,GeoNames cities500 2679302,WGS84,"[""4092.0""]",,
+281,Birka,124,approximation,proxy,17.81212,59.291,GeoNames cities500 2716586,WGS84,"[""4092.0""]",,
+282,Uppsala,124,gazetteer candidate,name match,17.63889,59.85882,GeoNames cities500 2666199,WGS84,"[""4092.0""]",,
+283,Stockholm,124,gazetteer candidate,name match,18.06871,59.32938,GeoNames cities500 2673730,WGS84,"[""4092.0""]",,
+284,Kalmar,124,gazetteer candidate,name match,16.36163,56.66157,GeoNames cities500 2702261,WGS84,"[""4079.0""]",pol:scandinavian_kingdoms,pol:scandinavian_kingdoms
+285,Visby,124,gazetteer candidate,name match,18.29602,57.64089,GeoNames cities500 2662689,WGS84,"[""4079.1""]",pol:scandinavian_kingdoms,pol:scandinavian_kingdoms
+286,Gotland,124,approximation,proxy,18.29602,57.64089,GeoNames cities500 2662689,WGS84,"[""4079.1""]",pol:scandinavian_kingdoms,pol:scandinavian_kingdoms
+287,Rügen,124,approximation,proxy,13.43349,54.41823,GeoNames cities500 2950620,WGS84,[],,
+288,Øresund,124,unverified point,article locator,12.75,55.75,W611,unknown,[],,
+289,Svǫlðr,124,unresolved,synthetic range test only,,,,unknown,,,
+290,Oslo,124,gazetteer candidate,name match,10.74609,59.91273,GeoNames cities500 3143244,WGS84,"[""4053.13""]",,
+291,Kaupang,124,unverified point,article locator,10.1075,59.03083,W364,unknown,[],,
+292,Bergen,124,gazetteer candidate,name match,5.32415,60.39299,GeoNames cities500 3161732,WGS84,"[""4053.13""]",,
+293,Avaldsnes,124,unverified point,article locator,5.28324,59.35392,W222,unknown,"[""4053.13""]",,
+294,Trondheim,124,gazetteer candidate,name match,10.39506,63.43049,GeoNames cities500 3133880,WGS84,"[""4053.13""]",,
+295,Tórshavn,124,gazetteer candidate,name match,-6.77164,62.00973,GeoNames cities500 2611396,WGS84,"[""4095.11""]",,
+296,Reykjavík,124,gazetteer candidate,name match,-21.89541,64.13548,GeoNames cities500 3413829,WGS84,"[""3755.0""]",,
+297,Þingvellir,124,unresolved,synthetic range test only,,,,unknown,,,
+298,Skálholt,124,unverified point,multiple article points,-20.52417,64.12556,W524,unknown,"[""3755.0""]",,
+299,northern Iceland,124,unresolved,synthetic range test only,,,,unknown,,,
+300,Turku,124,gazetteer candidate,name match,22.26869,60.45148,GeoNames cities500 633679,WGS84,[],,
+301,Helsinki,124,gazetteer candidate,name match,24.93545,60.16952,GeoNames cities500 658225,WGS84,[],,
+302,Ösel,124,approximation,proxy,22.49217,58.25382,GeoNames cities500 590939,WGS84,[],,
+303,Reval,124,approximation,proxy,24.75353,59.43696,GeoNames cities500 588409,WGS84,[],,
+304,Tartu,124,gazetteer candidate,name match,26.72509,58.38062,GeoNames cities500 588335,WGS84,[],,
+305,Narva,124,gazetteer candidate,name match,28.19028,59.37722,GeoNames cities500 590031,WGS84,"[""4034.2""]",pol:rus,pol:rus
+306,Riga,124,gazetteer candidate,name match,24.10589,56.946,GeoNames cities500 456172,WGS84,[],,
+307,Ikšķile,124,gazetteer candidate,name match,24.49679,56.83399,GeoNames cities500 459598,WGS84,[],,
+308,Daugavgrīva,124,gazetteer candidate,name match,24.03613,57.04315,GeoNames cities500 460416,WGS84,[],,
+309,Vilnius,124,gazetteer candidate,name match,25.2798,54.68916,GeoNames cities500 593116,WGS84,"[""4034.2""]",pol:rus,pol:rus
+310,Kaunas,124,gazetteer candidate,name match,23.90909,54.90156,GeoNames cities500 598316,WGS84,[],,
+311,Trakai,124,gazetteer candidate,name match,24.93433,54.63783,GeoNames cities500 593871,WGS84,[],,
+312,Marienburg,124,approximation,proxy,19.0266,54.03591,GeoNames cities500 3092472,WGS84,"[""4026.0"",""4030.0""]",,
+313,Königsberg,124,approximation,proxy,20.51102,54.70639,GeoNames cities500 554234,WGS84,[],,
+314,Neva–Okhta junction,124,unresolved,synthetic range test only,,,,unknown,,,
+315,Ladoga,124,approximation,proxy,32.29413,59.99872,GeoNames cities500 489158,WGS84,"[""4034.2""]",pol:rus,pol:rus
+316,sides of Lake Peipus,124,unresolved,synthetic range test only,,,,unknown,,,
+317,Viken,124,unresolved,synthetic range test only,,,,unknown,,,
+318,Jutland,124,unverified point,article locator,9.0,55.0,W352,unknown,"[""4048.2"",""4060.2""]",,
+319,Scania,124,unverified point,article locator,13.617,55.8,W506,unknown,"[""4048.3"",""4060.3""]",,
+320,Trøndelag,124,unverified point,article locator,10.39306,63.42694,W566,unknown,"[""4053.13""]",,
+321,Faroes,124,unverified point,article locator,-6.783,62.0,W300,unknown,"[""4095.11""]",,
+322,Iceland,124,unverified point,multiple article points,-18.0,65.0,W341,unknown,"[""3755.0""]",,
+323,Lake Peipus,124,unverified point,article locator,27.483,58.683,W382,unknown,[],,
+324,Akureyri,124,gazetteer candidate,name match,-18.0878,65.68353,GeoNames cities500 2633274,WGS84,"[""3755.0""]",,
+325,Kyiv,128,gazetteer candidate,name match,30.5238,50.45466,GeoNames cities500 703448,WGS84,"[""4034.2""]",pol:rus,pol:rus
+326,Vyshhorod,128,gazetteer candidate,name match,30.48566,50.58312,GeoNames cities500 688723,WGS84,"[""4034.2""]",pol:rus,pol:rus
+327,Bilhorod,128,approximation,proxy,36.58091,50.60343,GeoNames cities500 578072,WGS84,"[""4034.2""]",pol:rus,pol:rus
+328,Pereiaslav,128,gazetteer candidate,name match,31.44969,50.06739,GeoNames cities500 697637,WGS84,"[""4034.2""]",pol:rus,pol:rus
+329,Chernigov,128,approximation,proxy,31.28656,51.50541,GeoNames cities500 710735,WGS84,"[""4034.2""]",pol:rus,pol:rus
+330,Liubech,128,gazetteer candidate,name match,30.66018,51.70219,GeoNames cities500 702477,WGS84,"[""4034.2""]",pol:rus,pol:rus
+331,Turov,128,approximation,proxy,27.735,52.0683,GeoNames cities500 620676,WGS84,"[""4034.2""]",pol:rus,pol:rus
+332,Volodymyr,128,approximation,proxy,24.32119,50.85033,GeoNames cities500 689378,WGS84,"[""4034.2""]",pol:rus,pol:rus
+333,Halych,128,gazetteer candidate,name match,24.72748,49.12374,GeoNames cities500 709034,WGS84,[],,
+334,Terebovlia,128,gazetteer candidate,name match,25.68886,49.29967,GeoNames cities500 691693,WGS84,"[""4034.2""]",pol:rus,pol:rus
+335,Smolensk,128,gazetteer candidate,name match,32.05088,54.77826,GeoNames cities500 491687,WGS84,"[""4034.2""]",pol:rus,pol:rus
+336,Minsk,128,gazetteer candidate,name match,27.56653,53.90019,GeoNames cities500 625144,WGS84,"[""4034.2""]",pol:rus,pol:rus
+337,Polotsk,128,gazetteer candidate,name match,28.7856,55.4879,GeoNames cities500 623317,WGS84,"[""4034.2""]",pol:rus,pol:rus
+338,Pskov,128,gazetteer candidate,name match,28.33181,57.81922,GeoNames cities500 504341,WGS84,"[""4034.2""]",pol:rus,pol:rus
+339,Novgorod,128,approximation,proxy,31.27104,58.52131,GeoNames cities500 519336,WGS84,"[""4034.2""]",pol:rus,pol:rus
+340,Rostov,128,approximation,proxy,39.70769,47.21997,GeoNames cities500 501175,WGS84,[],,
+341,Suzdal,128,gazetteer candidate,name match,40.44978,56.42408,GeoNames cities500 485824,WGS84,"[""4034.2""]",pol:rus,pol:rus
+342,Murom,128,gazetteer candidate,name match,42.02388,55.56853,GeoNames cities500 524294,WGS84,[],,
+343,Ryazan,128,gazetteer candidate,name match,39.70415,54.62696,GeoNames cities500 500096,WGS84,[],,
+344,Moscow,128,gazetteer candidate,name match,37.61781,55.75204,GeoNames cities500 524901,WGS84,"[""4034.2""]",pol:rus,pol:rus
+345,Vladimir,128,gazetteer candidate,name match,40.39976,56.13854,GeoNames cities500 473247,WGS84,"[""4034.2""]",pol:rus,pol:rus
+346,Tver,128,gazetteer candidate,name match,35.90057,56.85836,GeoNames cities500 480060,WGS84,"[""4034.2""]",pol:rus,pol:rus
+347,Nizhny Novgorod,128,approximation,proxy,44.00205,56.32867,GeoNames cities500 520555,WGS84,[],,
+348,Tmutarakan,128,approximation,proxy,36.71609,45.2117,GeoNames cities500 484670,WGS84,[],pol:rus,pol:rus
+349,Kerch,128,gazetteer candidate,name match,36.47542,45.35675,GeoNames cities500 706524,WGS84,[],,
+350,Cherson,128,approximation,proxy,33.52134,44.60795,GeoNames cities500 694423,WGS84,"[""4098.24""]",pol:byzantium,pol:byzantium
+351,Soldaia,128,approximation,proxy,34.97471,44.84924,GeoNames cities500 692315,WGS84,[],,
+352,Caffa,128,approximation,proxy,35.38153,45.03199,GeoNames cities500 709161,WGS84,[],,
+353,Tana,128,approximation,proxy,39.41486,47.1069,GeoNames cities500 580054,WGS84,[],,
+354,Sarkel,128,unverified point,article locator,42.27306,47.705,W503,unknown,[],,
+355,Itil,128,unresolved,synthetic range test only,,,,unknown,,,
+356,Sarai,128,approximation,proxy,41.00219,53.72947,GeoNames cities500 498711,WGS84,[],,
+357,Bolghar,128,approximation,proxy,49.03083,54.97417,GeoNames cities500 570990,WGS84,"[""2607.0""]",pol:volga_bulgaria,pol:volga_bulgaria
+358,Kazan,128,gazetteer candidate,name match,49.12214,55.78874,GeoNames cities500 551487,WGS84,"[""2607.0""]",pol:volga_bulgaria,pol:volga_bulgaria
+359,Astrakhan,128,gazetteer candidate,name match,48.04076,46.34968,GeoNames cities500 580497,WGS84,[],,
+360,lower Volga,128,unverified point,article locator,50.0,55.0,W601,unknown,"[""2607.0""]",pol:volga_bulgaria,pol:volga_bulgaria
+361,Urals,128,unverified point,article locator,59.0,60.0,W576,unknown,[],,
+362,Volhynia,128,unverified point,article locator,25.32333,50.73889,W585,unknown,"[""4034.2""]",pol:rus,pol:rus
+363,Galicia,128,unresolved,synthetic range test only,,,,unknown,,,
+364,Khazaria,128,unresolved,synthetic range test only,,,,unknown,,,
+365,Siberia,128,unverified point,article locator,105.0,61.0,W515,unknown,[],,
+366,Paris,134,gazetteer candidate,name match,2.3488,48.85341,GeoNames cities500 2988507,WGS84,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+367,Saint-Denis,134,gazetteer candidate,name match,2.35387,48.93564,GeoNames cities500 2980916,WGS84,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+368,Orléans,134,gazetteer candidate,name match,1.90407,47.90248,GeoNames cities500 2989317,WGS84,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+369,Reims,134,gazetteer candidate,name match,4.02853,49.26526,GeoNames cities500 2984114,WGS84,"[""4038.0"",""4051.0"",""4057.0""]",,
+370,Laon,134,gazetteer candidate,name match,3.62714,49.5631,GeoNames cities500 3007477,WGS84,"[""4038.0"",""4044.0"",""4051.0""]",,
+371,Senlis,134,gazetteer candidate,name match,2.58661,49.20724,GeoNames cities500 2975088,WGS84,"[""4038.0"",""4044.0"",""4051.0""]",,
+372,Rouen,134,gazetteer candidate,name match,1.09932,49.44313,GeoNames cities500 2982652,WGS84,"[""4038.0"",""4051.0"",""4065.0""]",pol:normandy,pol:normandy
+373,Caen,134,gazetteer candidate,name match,-0.35912,49.18585,GeoNames cities500 3029241,WGS84,"[""4038.0"",""4051.0"",""4065.0""]",pol:normandy,pol:normandy
+374,Bayeux,134,gazetteer candidate,name match,-0.7039,49.27732,GeoNames cities500 3034483,WGS84,"[""4038.0"",""4051.0"",""4065.0""]",pol:normandy,pol:normandy
+375,Gisors,134,gazetteer candidate,name match,1.7801,49.28178,GeoNames cities500 3015926,WGS84,"[""4038.0"",""4051.0"",""4065.0""]",pol:normandy,pol:normandy
+376,Château Gaillard,134,approximation,proxy,1.41168,49.24557,GeoNames cities500 3002172,WGS84,"[""4038.0"",""4051.0"",""4065.0""]",pol:normandy,pol:normandy
+377,Calais,134,gazetteer candidate,name match,1.85635,50.95194,GeoNames cities500 3029162,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+378,Boulogne,134,approximation,proxy,1.61373,50.72485,GeoNames cities500 3031133,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+379,Rennes,134,gazetteer candidate,name match,-1.67431,48.11109,GeoNames cities500 2983990,WGS84,"[""4038.0"",""4051.0"",""4063.0""]",,
+380,Nantes,134,gazetteer candidate,name match,-1.55336,47.21725,GeoNames cities500 2990969,WGS84,"[""4038.0"",""4051.0"",""4063.0""]",,
+381,Angers,134,gazetteer candidate,name match,-0.55202,47.47156,GeoNames cities500 3037656,WGS84,"[""4038.0"",""4051.0"",""4058.0""]",,
+382,Saumur,134,gazetteer candidate,name match,-0.07808,47.25931,GeoNames cities500 2975758,WGS84,"[""4038.0"",""4051.0"",""4058.0""]",,
+383,Le Mans,134,gazetteer candidate,name match,0.20251,48.0021,GeoNames cities500 3003603,WGS84,"[""4038.0"",""4043.0"",""4051.0""]",,
+384,Tours,134,gazetteer candidate,name match,0.70398,47.39484,GeoNames cities500 2972191,WGS84,"[""4024.0"",""4038.0"",""4051.0""]",,
+385,Blois,134,gazetteer candidate,name match,1.32912,47.59432,GeoNames cities500 3032213,WGS84,"[""4024.0"",""4038.0"",""4051.0""]",,
+386,Chartres,134,gazetteer candidate,name match,1.48925,48.44685,GeoNames cities500 3026467,WGS84,"[""4024.0"",""4038.0"",""4051.0""]",,
+387,Troyes,134,gazetteer candidate,name match,4.08524,48.30073,GeoNames cities500 2971549,WGS84,"[""4038.0"",""4051.0"",""4057.0""]",,
+388,Poitiers,134,gazetteer candidate,name match,0.34348,46.58261,GeoNames cities500 2986495,WGS84,"[""4038.0"",""4051.0"",""4059.0""]",,
+389,La Rochelle,134,gazetteer candidate,name match,-1.15222,46.16308,GeoNames cities500 3006787,WGS84,"[""4038.0"",""4051.0"",""4059.0""]",,
+390,Bordeaux,134,gazetteer candidate,name match,-0.58046,44.84124,GeoNames cities500 3031582,WGS84,"[""4022.0"",""4038.0"",""4051.0""]",,
+391,Bayonne,134,gazetteer candidate,name match,-1.473,43.49316,GeoNames cities500 3034475,WGS84,"[""4022.0"",""4038.0"",""4051.0""]",,
+392,La Réole,134,gazetteer candidate,name match,-0.03857,44.58239,GeoNames cities500 3006979,WGS84,"[""4038.0"",""4051.0"",""4059.0""]",,
+393,Saintes,134,gazetteer candidate,name match,-0.63489,45.74742,GeoNames cities500 2980340,WGS84,"[""4038.0"",""4051.0"",""4059.0""]",,
+394,Limoges,134,gazetteer candidate,name match,1.24759,45.83362,GeoNames cities500 2998286,WGS84,"[""4038.0"",""4051.0"",""4059.0""]",,
+395,Clermont-Ferrand,134,gazetteer candidate,name match,3.08682,45.77969,GeoNames cities500 3024635,WGS84,"[""4038.0"",""4051.0"",""4059.0""]",,
+396,Toulouse,134,gazetteer candidate,name match,1.44367,43.60426,GeoNames cities500 2972315,WGS84,"[""4020.0"",""4038.0"",""4051.0""]",,
+397,Cahors,134,gazetteer candidate,name match,1.43663,44.4491,GeoNames cities500 3029213,WGS84,"[""4020.0"",""4038.0"",""4051.0""]",,
+398,Foix,134,gazetteer candidate,name match,1.60705,42.96535,GeoNames cities500 3018174,WGS84,"[""4020.0"",""4038.0"",""4051.0""]",,
+399,Pau,134,gazetteer candidate,name match,-0.35583,43.31117,GeoNames cities500 2988358,WGS84,"[""4022.0"",""4038.0"",""4051.0""]",,
+400,Narbonne,134,gazetteer candidate,name match,3.00141,43.18396,GeoNames cities500 2990919,WGS84,"[""4038.0"",""4047.0"",""4051.0""]",,
+401,Carcassonne,134,gazetteer candidate,name match,2.34863,43.21649,GeoNames cities500 3028641,WGS84,"[""4038.0"",""4047.0"",""4051.0""]",,
+402,Montpellier,134,gazetteer candidate,name match,3.87635,43.61093,GeoNames cities500 2992166,WGS84,"[""4038.0"",""4047.0"",""4051.0""]",,
+403,Lyon,134,gazetteer candidate,name match,4.84789,45.74906,GeoNames cities500 2996944,WGS84,"[""4028.0""]",,
+404,Arles,134,gazetteer candidate,name match,4.63031,43.67681,GeoNames cities500 3036938,WGS84,"[""4028.0""]",,
+405,Marseille,134,gazetteer candidate,name match,5.38107,43.29695,GeoNames cities500 2995469,WGS84,[],,
+406,Avignon,134,gazetteer candidate,name match,4.80892,43.94834,GeoNames cities500 3035681,WGS84,"[""4028.0""]",,
+407,Orange,134,gazetteer candidate,name match,4.81025,44.13806,GeoNames cities500 2989460,WGS84,"[""4028.0""]",,
+408,Dijon,134,gazetteer candidate,name match,5.01391,47.31344,GeoNames cities500 3021372,WGS84,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+409,Autun,134,gazetteer candidate,name match,4.29869,46.95104,GeoNames cities500 3035883,WGS84,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+410,Besançon,134,gazetteer candidate,name match,6.01815,47.24878,GeoNames cities500 3033123,WGS84,"[""4028.0""]",,
+411,Geneva,134,gazetteer candidate,name match,6.14569,46.20222,GeoNames cities500 2660646,WGS84,"[""4028.0""]",,
+412,Lausanne,134,gazetteer candidate,name match,6.63282,46.516,GeoNames cities500 2659994,WGS84,"[""4028.0""]",,
+413,Chambéry,134,gazetteer candidate,name match,5.92079,45.56628,GeoNames cities500 3027422,WGS84,"[""4028.0""]",,
+414,Bruges,134,gazetteer candidate,name match,-0.61222,44.88287,GeoNames cities500 3029799,WGS84,"[""4022.0"",""4038.0"",""4051.0""]",,
+415,Ghent,134,approximation,proxy,3.71667,51.05,GeoNames cities500 2797656,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+416,Ypres,134,approximation,proxy,2.88569,50.85114,GeoNames cities500 2795100,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+417,Lille,134,gazetteer candidate,name match,3.05512,50.63391,GeoNames cities500 2998324,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+418,Kortrijk,134,gazetteer candidate,name match,3.26487,50.82803,GeoNames cities500 2794055,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+419,Valenciennes,134,gazetteer candidate,name match,3.52506,50.35909,GeoNames cities500 2971041,WGS84,"[""4038.0"",""4040.0"",""4051.0""]",,
+420,Mons,134,gazetteer candidate,name match,3.95229,50.45413,GeoNames cities500 2790869,WGS84,"[""4017.3"",""4062.3""]",,
+421,Brussels,134,gazetteer candidate,name match,4.34878,50.85045,GeoNames cities500 2800866,WGS84,"[""4017.3"",""4062.3""]",,
+422,Antwerp,134,gazetteer candidate,name match,4.40026,51.22047,GeoNames cities500 2803138,WGS84,"[""4017.3"",""4062.3""]",,
+423,Amsterdam,134,gazetteer candidate,name match,4.88969,52.37403,GeoNames cities500 2759794,WGS84,"[""4017.3"",""4062.3""]",,
+424,Dordrecht,134,gazetteer candidate,name match,4.67361,51.81,GeoNames cities500 2756669,WGS84,"[""4017.3"",""4062.3""]",,
+425,Utrecht,134,gazetteer candidate,name match,5.12222,52.09083,GeoNames cities500 2745912,WGS84,"[""4017.3"",""4062.3""]",,
+426,Maastricht,134,gazetteer candidate,name match,5.68889,50.84833,GeoNames cities500 2751283,WGS84,"[""4017.3"",""4062.3""]",,
+427,Brittany,134,unverified point,article locator,-3.0,48.0,W241,unknown,"[""4038.0"",""4051.0"",""4063.0""]",,
+428,Burgundy,134,unverified point,article locator,4.5,47.0,W243,unknown,"[""4038.0"",""4051.0"",""4067.0""]",pol:france,pol:france
+429,Gascony,134,unverified point,article locator,-0.5,44.0,W309,unknown,"[""4022.0"",""4038.0"",""4051.0""]",,
+430,Provence,134,unverified point,article locator,5.5,43.5,W484,unknown,"[""4028.0""]",,
+431,Aquitaine,134,unresolved,synthetic range test only,,,,unknown,,,
+432,Savoy,134,unresolved,synthetic range test only,,,,unknown,,,
+433,Flanders,134,unverified point,article locator,4.5,51.0,W302,unknown,"[""4017.3"",""4062.3""]",,
+434,Hainaut,134,unresolved,synthetic range test only,,,,unknown,,,
+435,Holland,134,unverified point,article locator,4.667,52.25,W335,unknown,"[""4017.3"",""4062.3""]",,
+436,Zeeland,134,gazetteer candidate,name match,5.67639,51.6975,GeoNames cities500 2744014,WGS84,"[""4017.3"",""4062.3""]",,
+437,Brabant,134,unresolved,synthetic range test only,,,,unknown,,,
+438,Champagne,134,unresolved,synthetic range test only,,,,unknown,,,
+439,Maine,134,unverified point,article locator,-69.0,45.0,W411,unknown,[],,
+440,León,140,gazetteer candidate,name match,-5.57032,42.60003,GeoNames cities500 3118532,WGS84,"[""4023.0""]",,
+441,Zamora,140,gazetteer candidate,name match,-5.74456,41.50633,GeoNames cities500 3104342,WGS84,"[""4023.0""]",,
+442,Astorga,140,gazetteer candidate,name match,-6.05601,42.45879,GeoNames cities500 3129231,WGS84,"[""4023.0""]",,
+443,Salamanca,140,unresolved,synthetic range test only,,,,unknown,,,
+444,Santiago de Compostela,140,unresolved,synthetic range test only,,,,unknown,,,
+445,Braga,140,gazetteer candidate,name match,-8.42311,41.5514,GeoNames cities500 2742032,WGS84,"[""4023.0""]",,
+446,Guimarães,140,gazetteer candidate,name match,-8.29619,41.44443,GeoNames cities500 2738752,WGS84,"[""4023.0""]",,
+447,Porto,140,gazetteer candidate,name match,-8.61097,41.1485,GeoNames cities500 2735943,WGS84,"[""4023.0""]",,
+448,Coimbra,140,gazetteer candidate,name match,-8.41996,40.20686,GeoNames cities500 2740637,WGS84,"[""4045.2""]",,
+449,Santarém,140,gazetteer candidate,name match,-8.68617,39.23379,GeoNames cities500 2263480,WGS84,"[""4045.2""]",,
+450,Lisbon,140,gazetteer candidate,name match,-9.1498,38.72509,GeoNames cities500 2267057,WGS84,"[""4045.2""]",,
+451,Évora,140,gazetteer candidate,name match,-7.90405,38.56587,GeoNames cities500 2268406,WGS84,"[""4045.2""]",,
+452,Elvas,140,gazetteer candidate,name match,-7.16282,38.8815,GeoNames cities500 2268615,WGS84,"[""4045.2""]",,
+453,Badajoz,140,gazetteer candidate,name match,-6.97061,38.87789,GeoNames cities500 2521420,WGS84,"[""4045.2""]",,
+454,Silves,140,gazetteer candidate,name match,-8.43822,37.18921,GeoNames cities500 2262926,WGS84,"[""4045.2""]",,
+455,Faro,140,gazetteer candidate,name match,-7.92716,37.01869,GeoNames cities500 2268339,WGS84,"[""4045.2""]",,
+456,Coria,140,gazetteer candidate,name match,-6.53603,39.98406,GeoNames cities500 2519234,WGS84,"[""4045.2""]",,
+457,Burgos,140,gazetteer candidate,name match,-3.70184,42.34106,GeoNames cities500 3127461,WGS84,"[""3903.0""]",,
+458,Simancas,140,unresolved,synthetic range test only,,,,unknown,,,
+459,Valladolid,140,gazetteer candidate,name match,-4.72353,41.65541,GeoNames cities500 3106672,WGS84,"[""4023.0""]",,
+460,Sepúlveda,140,gazetteer candidate,name match,-3.74221,41.29695,GeoNames cities500 3109139,WGS84,"[""3903.0""]",,
+461,Gormaz,140,gazetteer candidate,name match,-3.005,41.49232,GeoNames cities500 3121285,WGS84,"[""3903.0""]",,
+462,Medinaceli,140,gazetteer candidate,name match,-2.43476,41.17224,GeoNames cities500 3117011,WGS84,"[""4045.2""]",,
+463,Cervera battlefield candidates,140,unresolved,synthetic range test only,,,,unknown,,,
+464,Logroño,140,gazetteer candidate,name match,-2.45115,42.46615,GeoNames cities500 3118150,WGS84,"[""3903.0""]",,
+465,Pamplona,140,gazetteer candidate,name match,-1.64323,42.81687,GeoNames cities500 3114472,WGS84,"[""4015.0""]",,
+466,Nájera,140,gazetteer candidate,name match,-2.72865,42.41822,GeoNames cities500 3115780,WGS84,"[""3903.0""]",,
+467,Vitoria,140,approximation,proxy,-2.67268,42.84998,GeoNames cities500 3104499,WGS84,"[""4015.0""]",,
+468,San Sebastián,140,gazetteer candidate,name match,-1.97499,43.31283,GeoNames cities500 3110044,WGS84,"[""4015.0""]",,
+469,Jaca,140,gazetteer candidate,name match,-0.54987,42.56898,GeoNames cities500 3120211,WGS84,"[""4015.0""]",,
+470,Zaragoza,140,gazetteer candidate,name match,-0.87734,41.65606,GeoNames cities500 3104324,WGS84,"[""4045.2""]",,
+471,Huesca,140,gazetteer candidate,name match,-0.4087,42.13615,GeoNames cities500 3120514,WGS84,"[""4045.2""]",,
+472,Barbastro,140,gazetteer candidate,name match,0.12686,42.03565,GeoNames cities500 3128795,WGS84,"[""4015.0""]",,
+473,Barcelona,140,gazetteer candidate,name match,2.15899,41.38879,GeoNames cities500 3128760,WGS84,"[""4078.0""]",,
+474,Girona,140,gazetteer candidate,name match,2.82493,41.98311,GeoNames cities500 3121456,WGS84,"[""4078.0""]",,
+475,Vic,140,gazetteer candidate,name match,2.25486,41.93012,GeoNames cities500 3106050,WGS84,"[""4089.1""]",,
+476,Lleida,140,gazetteer candidate,name match,0.62218,41.61674,GeoNames cities500 3118514,WGS84,"[""4045.2""]",,
+477,Tarragona,140,gazetteer candidate,name match,1.24544,41.11905,GeoNames cities500 3108288,WGS84,[],,
+478,Tortosa,140,gazetteer candidate,name match,0.5216,40.81249,GeoNames cities500 3107677,WGS84,"[""4045.2""]",,
+479,Perpignan,140,gazetteer candidate,name match,2.89541,42.69764,GeoNames cities500 2987914,WGS84,"[""4080.0""]",,
+480,La Seu d’Urgell,140,gazetteer candidate,name match,1.46144,42.35877,GeoNames cities500 3109143,WGS84,"[""4084.0""]",,
+481,Toledo,140,gazetteer candidate,name match,-4.02263,39.8581,GeoNames cities500 2510409,WGS84,"[""4045.2""]",,
+482,Madrid,140,gazetteer candidate,name match,-3.70256,40.4165,GeoNames cities500 3117735,WGS84,"[""4045.2""]",,
+483,Cuenca,140,gazetteer candidate,name match,-2.13333,40.06667,GeoNames cities500 3124132,WGS84,"[""4045.2""]",,
+484,Valencia,140,gazetteer candidate,name match,-0.37966,39.47391,GeoNames cities500 2509954,WGS84,"[""4045.2""]",,
+485,Sagunto,140,gazetteer candidate,name match,-0.26667,39.68333,GeoNames cities500 2511619,WGS84,[],,
+486,Alicante,140,gazetteer candidate,name match,-0.48149,38.34517,GeoNames cities500 2521978,WGS84,[],,
+487,Murcia,140,gazetteer candidate,name match,-1.13004,37.98704,GeoNames cities500 2513416,WGS84,"[""4045.2""]",,
+488,Córdoba,140,gazetteer candidate,name match,-4.77275,37.89155,GeoNames cities500 2519240,WGS84,"[""4045.2""]",,
+489,two palace-city,140,unresolved,synthetic range test only,,,,unknown,,,
+490,Seville,140,approximation,proxy,-5.97317,37.38283,GeoNames cities500 2510911,WGS84,"[""4045.2""]",,
+491,Jaén,140,gazetteer candidate,name match,-3.79028,37.76922,GeoNames cities500 2516395,WGS84,"[""4045.2""]",,
+492,Granada,140,gazetteer candidate,name match,-3.60667,37.18817,GeoNames cities500 2517117,WGS84,"[""4045.2""]",,
+493,Madīnat Ilbīra,140,unresolved,synthetic range test only,,,,unknown,,,
+494,Málaga,140,gazetteer candidate,name match,-4.42034,36.72016,GeoNames cities500 2514256,WGS84,[],,
+495,Almería,140,gazetteer candidate,name match,-2.45974,36.83814,GeoNames cities500 2521886,WGS84,[],,
+496,Gibraltar,140,gazetteer candidate,name match,-5.35257,36.14474,GeoNames cities500 2411585,WGS84,[],,
+497,Tarifa,140,gazetteer candidate,name match,-5.60695,36.01393,GeoNames cities500 2510599,WGS84,[],,
+498,Algeciras,140,gazetteer candidate,name match,-5.45051,36.13326,GeoNames cities500 2522013,WGS84,[],,
+499,Cádiz,140,gazetteer candidate,name match,-6.2891,36.52672,GeoNames cities500 2520600,WGS84,[],,
+500,Palma,140,gazetteer candidate,name match,2.65024,39.56939,GeoNames cities500 2512989,WGS84,"[""4045.3""]",,
+501,Menorca,140,approximation,proxy,4.26583,39.88853,GeoNames cities500 2514301,WGS84,"[""4045.4""]",,
+502,Ibiza,140,unverified point,ambiguous,1.43296,38.90883,GeoNames cities500 2516479,WGS84,"[""4045.1""]",,
+503,Castile,140,unresolved,synthetic range test only,,,,unknown,,,
+504,Aragon,140,unverified point,article locator,-1.0,41.0,W215,unknown,"[""4045.2""]",,
+505,Sobrarbe,140,unverified point,article locator,-0.15,42.45,W526,unknown,"[""4015.0""]",,
+506,Ribagorza,140,unresolved,synthetic range test only,,,,unknown,,,
+507,Galicia,140,unresolved,synthetic range test only,,,,unknown,,,
+508,Cervera,140,gazetteer candidate,name match,1.2721,41.67003,GeoNames cities500 3125308,WGS84,"[""4045.2""]",,
+509,Calatañazor,140,gazetteer candidate,name match,-2.81837,41.69879,GeoNames cities500 3127048,WGS84,"[""3903.0""]",,
+510,Madīnat al-Zahrāʾ,140,unresolved,synthetic range test only,,,,unknown,,,
+511,al-Zāhira,140,unresolved,synthetic range test only,,,,unknown,,,
+512,Ceuta,144,gazetteer candidate,name match,-5.32042,35.88919,GeoNames cities500 6362987,WGS84,[],,
+513,Tangier,144,gazetteer candidate,name match,-5.79975,35.76727,GeoNames cities500 2530335,WGS84,"[""4045.0""]",,
+514,Melilla,144,gazetteer candidate,name match,-2.93833,35.29369,GeoNames cities500 2513947,WGS84,"[""3984.0""]",,
+515,Fez,144,approximation,proxy,-5.00028,34.03313,GeoNames cities500 2548885,WGS84,"[""4045.0""]",,
+516,Aghmat,144,gazetteer candidate,name match,-7.80111,31.4225,GeoNames cities500 8556210,WGS84,[],,
+517,Sijilmasa,144,unverified point,article locator,-4.28,31.28,W518,unknown,[],,
+518,Nakur,144,unverified point,multiple article points,77.30444,29.91889,W446,unknown,[],,
+519,Oujda,144,gazetteer candidate,name match,-1.90858,34.68139,GeoNames cities500 2540483,WGS84,"[""4045.0""]",,
+520,Marrakesh,144,gazetteer candidate,name match,-7.99994,31.63416,GeoNames cities500 2542997,WGS84,"[""4045.0""]",,
+521,Tlemcen,144,gazetteer candidate,name match,-1.315,34.87833,GeoNames cities500 2475687,WGS84,"[""4045.0""]",,
+522,Oran,144,gazetteer candidate,name match,-0.63588,35.69906,GeoNames cities500 2485926,WGS84,"[""4045.0""]",,
+523,Algiers,144,gazetteer candidate,name match,3.08746,36.73225,GeoNames cities500 2507480,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+524,Ashir,144,unverified point,article locator,51.31361,36.38389,W220,unknown,"[""4076.1""]",,
+525,Qalʿa of the Banu Hammad,144,unresolved,synthetic range test only,,,,unknown,,,
+526,Béjaïa,144,gazetteer candidate,name match,5.08433,36.75587,GeoNames cities500 2505329,WGS84,[],pol:fatimid,pol:fatimid
+527,Constantine,144,gazetteer candidate,name match,6.61472,36.365,GeoNames cities500 2501152,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+528,Kairouan,144,gazetteer candidate,name match,10.09633,35.6781,GeoNames cities500 2473449,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+529,Ṣabra al-Manṣūriyya,144,unresolved,synthetic range test only,,,,unknown,,,
+530,Tunis,144,gazetteer candidate,name match,10.16579,36.81897,GeoNames cities500 2464470,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+531,Mahdia,144,gazetteer candidate,name match,11.06222,35.50472,GeoNames cities500 2473572,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+532,Gabès,144,gazetteer candidate,name match,10.0982,33.88146,GeoNames cities500 2468369,WGS84,[],pol:fatimid,pol:fatimid
+533,Tripoli in Libya,144,approximation,proxy,13.18733,32.88743,GeoNames cities500 2210247,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+534,Fuerteventura,144,approximation,proxy,-13.86272,28.50038,GeoNames cities500 2512186,WGS84,[],,
+535,Gran Canaria,144,approximation,proxy,-15.41573,28.10178,GeoNames cities500 2515270,WGS84,[],,
+536,Tenerife,144,approximation,proxy,-16.25462,28.46824,GeoNames cities500 2511174,WGS84,[],,
+537,Madeira,144,approximation,proxy,-16.92547,32.66568,GeoNames cities500 2267827,WGS84,[],,
+538,Azores,144,approximation,proxy,-25.66874,37.73952,GeoNames cities500 6941014,WGS84,[],,
+539,Cape Verde,144,approximation,proxy,-23.51254,14.93152,GeoNames cities500 3374333,WGS84,[],,
+540,São Tomé without implying later settlements,144,unresolved,synthetic range test only,,,,unknown,,,
+541,Maghreb,144,unresolved,synthetic range test only,,,,unknown,,,
+542,Ifriqiya,144,unverified point,article locator,7.0,35.0,W342,unknown,"[""4039.0""]",pol:fatimid,pol:fatimid
+543,Lanzarote,144,approximation,proxy,-13.54769,28.96302,GeoNames cities500 2521570,WGS84,[],,
+544,Constantinople,152,approximation,proxy,28.94966,41.01384,GeoNames cities500 745044,WGS84,[],pol:byzantium,pol:byzantium
+545,Galata,152,approximation,proxy,28.94966,41.01384,GeoNames cities500 745044,WGS84,[],pol:byzantium,pol:byzantium
+546,Adrianople,152,approximation,proxy,26.55597,41.67719,GeoNames cities500 747712,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+547,Gallipoli,152,approximation,proxy,26.67174,40.40836,GeoNames cities500 746983,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+548,Thessalonica,152,approximation,proxy,22.93493,40.64072,GeoNames cities500 734077,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+549,Serres,152,gazetteer candidate,name match,23.54757,41.08499,GeoNames cities500 734330,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+550,Kleidion,152,unresolved,synthetic range test only,,,,unknown,,,
+551,Prespa,152,unverified point,article locator,20.98275,40.855222,W482,unknown,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+552,Ohrid,152,gazetteer candidate,name match,20.80175,41.11701,GeoNames cities500 787487,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+553,Bitola,152,gazetteer candidate,name match,21.33553,41.03226,GeoNames cities500 792578,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+554,Skopje,152,gazetteer candidate,name match,21.43141,41.99646,GeoNames cities500 785842,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+555,Prizren,152,unverified point,article locator,20.73917,42.21278,W483,unknown,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+556,Pliska,152,gazetteer candidate,name match,27.11667,43.36667,GeoNames cities500 728199,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+557,Great,152,unresolved,synthetic range test only,,,,unknown,,,
+558,Little Preslav,152,unverified point,article locator,28.917,45.15,W394,unknown,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+559,Dorostolon,152,approximation,proxy,27.26056,44.1171,GeoNames cities500 727221,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+560,Tarnovo,152,approximation,proxy,25.62904,43.08124,GeoNames cities500 725993,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+561,Vidin,152,gazetteer candidate,name match,22.88236,43.99159,GeoNames cities500 725905,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+562,Sofia,152,gazetteer candidate,name match,23.32415,42.69751,GeoNames cities500 727011,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+563,Trajan’s Gate,152,unresolved,synthetic range test only,,,,unknown,,,
+564,Varna,152,gazetteer candidate,name match,27.91024,43.21912,GeoNames cities500 726050,WGS84,[],pol:bulgaria_first,pol:bulgaria_first
+565,Mesembria,152,approximation,proxy,27.73602,42.65921,GeoNames cities500 728825,WGS84,[],,
+566,Plovdiv,152,gazetteer candidate,name match,24.75001,42.15387,GeoNames cities500 728193,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+567,Belgrade,152,gazetteer candidate,name match,20.46513,44.80401,GeoNames cities500 792680,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+568,Niš,152,gazetteer candidate,name match,21.90333,43.32472,GeoNames cities500 787657,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+569,Ras,152,unverified point,ambiguous,20.51222,43.13667,GeoNames cities500 787595,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+570,Shkodër,152,gazetteer candidate,name match,19.51258,42.06828,GeoNames cities500 3184081,WGS84,"[""4098.12""]",pol:byzantium,pol:byzantium
+571,Bar,152,gazetteer candidate,name match,19.09841,42.0937,GeoNames cities500 3204509,WGS84,[],pol:byzantium,pol:byzantium
+572,Zeta,152,unresolved,synthetic range test only,,,,unknown,,,
+573,Kotor,152,gazetteer candidate,name match,18.76825,42.42067,GeoNames cities500 3197538,WGS84,"[""4098.12""]",pol:byzantium,pol:byzantium
+574,Dubrovnik,152,gazetteer candidate,name match,18.10909,42.64125,GeoNames cities500 3201047,WGS84,[],pol:byzantium,pol:byzantium
+575,Durrës,152,gazetteer candidate,name match,19.45469,41.32355,GeoNames cities500 3185728,WGS84,[],pol:bulgaria_first,pol:bulgaria_first
+576,Zagreb,152,gazetteer candidate,name match,15.97798,45.81444,GeoNames cities500 3186886,WGS84,"[""4090.0""]",,
+577,Knin,152,gazetteer candidate,name match,16.19662,44.04063,GeoNames cities500 3197986,WGS84,"[""4090.0""]",,
+578,Biograd,152,approximation,proxy,15.45194,43.94333,GeoNames cities500 3204121,WGS84,"[""4081.9""]",pol:venice,pol:venice
+579,Split,152,gazetteer candidate,name match,16.43915,43.50891,GeoNames cities500 3190261,WGS84,[],pol:venice,pol:venice
+580,Trogir,152,gazetteer candidate,name match,16.25167,43.5125,GeoNames cities500 3188763,WGS84,[],,
+581,Šibenik,152,gazetteer candidate,name match,15.8942,43.73429,GeoNames cities500 3190941,WGS84,[],pol:venice,pol:venice
+582,Zadar,152,gazetteer candidate,name match,15.22514,44.11578,GeoNames cities500 3186952,WGS84,[],pol:venice,pol:venice
+583,Istria,152,approximation,proxy,13.93945,45.23917,GeoNames cities500 3193561,WGS84,"[""4017.3"",""4062.3""]",,
+584,Pula,152,gazetteer candidate,name match,13.84806,44.86833,GeoNames cities500 3192224,WGS84,[],pol:venice,pol:venice
+585,Rijeka,152,gazetteer candidate,name match,14.44241,45.32673,GeoNames cities500 3191648,WGS84,[],,
+586,Krk,152,gazetteer candidate,name match,14.57542,45.02744,GeoNames cities500 3197208,WGS84,[],,
+587,Rab,152,gazetteer candidate,name match,14.76083,44.75694,GeoNames cities500 3192178,WGS84,[],pol:venice,pol:venice
+588,Cres,152,gazetteer candidate,name match,14.41246,44.96092,GeoNames cities500 3202523,WGS84,[],pol:venice,pol:venice
+589,Hvar,152,gazetteer candidate,name match,16.44278,43.1725,GeoNames cities500 3199180,WGS84,[],pol:venice,pol:venice
+590,Korčula,152,gazetteer candidate,name match,17.13525,42.96038,GeoNames cities500 3197710,WGS84,[],,
+591,Lastovo,152,gazetteer candidate,name match,16.89708,42.76757,GeoNames cities500 3196754,WGS84,[],,
+592,Corfu,152,gazetteer candidate,name match,19.92016,39.62441,GeoNames cities500 2463679,WGS84,[],pol:byzantium,pol:byzantium
+593,Zante,152,approximation,proxy,20.89555,37.78022,GeoNames cities500 251280,WGS84,"[""4098.4""]",pol:byzantium,pol:byzantium
+594,Cephalonia,152,approximation,proxy,20.48903,38.18109,GeoNames cities500 264668,WGS84,"[""4098.6""]",,pol:byzantium
+595,Arta,152,gazetteer candidate,name match,20.98561,39.16014,GeoNames cities500 264559,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+596,Larissa,152,approximation,proxy,22.42112,39.62847,GeoNames cities500 258576,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+597,Athens,152,gazetteer candidate,name match,23.72784,37.98376,GeoNames cities500 264371,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+598,Thebes,152,approximation,proxy,23.31889,38.325,GeoNames cities500 252910,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+599,Corinth,152,approximation,proxy,22.9513,37.94007,GeoNames cities500 259289,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+600,Patras,152,approximation,proxy,21.73508,38.2462,GeoNames cities500 255683,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+601,Monemvasia,152,unverified point,article locator,23.05556,36.68778,W435,unknown,[],,
+602,Modon,152,unverified point,ambiguous,21.70486,36.81973,GeoNames cities500 257122,WGS84,[],pol:byzantium,pol:byzantium
+603,Coron,152,approximation,proxy,21.95794,36.79526,GeoNames cities500 259265,WGS84,[],pol:byzantium,pol:byzantium
+604,Negroponte,152,approximation,proxy,23.60284,38.46354,GeoNames cities500 260133,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+605,Naxos,152,gazetteer candidate,name match,25.37639,37.10556,GeoNames cities500 256632,WGS84,"[""4098.17""]",pol:byzantium,pol:byzantium
+606,Crete,152,approximation,proxy,25.14341,35.32787,GeoNames cities500 261745,WGS84,[],pol:byzantium,pol:byzantium
+607,Rhodes,152,gazetteer candidate,name match,28.22199,36.43556,GeoNames cities500 400666,WGS84,"[""4098.15""]",pol:byzantium,pol:byzantium
+608,Kos,152,gazetteer candidate,name match,27.28768,36.89295,GeoNames cities500 259245,WGS84,[],pol:byzantium,pol:byzantium
+609,Chios,152,gazetteer candidate,name match,26.13718,38.36875,GeoNames cities500 259973,WGS84,"[""4098.19""]",pol:byzantium,pol:byzantium
+610,Lesbos,152,approximation,proxy,26.55529,39.10772,GeoNames cities500 256866,WGS84,"[""4098.21""]",pol:byzantium,pol:byzantium
+611,Lemnos,152,unverified point,ambiguous,25.06359,39.87483,GeoNames cities500 256930,WGS84,"[""4098.22""]",pol:byzantium,pol:byzantium
+612,Samothrace,152,approximation,proxy,25.52222,40.47333,GeoNames cities500 734359,WGS84,[],pol:byzantium,pol:byzantium
+613,Duklja,152,unresolved,synthetic range test only,,,,unknown,,,
+614,Raška,152,gazetteer candidate,name match,20.61528,43.28722,GeoNames cities500 793790,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+615,Zahumlje,152,unresolved,synthetic range test only,,,,unknown,,,
+616,Ragusa,152,approximation,proxy,18.10909,42.64125,GeoNames cities500 3201047,WGS84,[],pol:byzantium,pol:byzantium
+617,Dyrrhachium,152,approximation,proxy,19.45469,41.32355,GeoNames cities500 3185728,WGS84,[],pol:bulgaria_first,pol:bulgaria_first
+618,Bosnia,152,unverified point,multiple article points,18.0,44.0,W238,unknown,"[""4090.0""]",,
+619,Croatia,152,unverified point,multiple article points,15.5,45.167,W276,unknown,"[""4090.0""]",,
+620,Dalmatia,152,unresolved,synthetic range test only,,,,unknown,,,
+621,Spercheios,152,unverified point,article locator,22.57639,38.86389,W531,unknown,"[""4098.20""]",,
+622,Great Preslav,152,approximation,proxy,26.81667,43.16667,GeoNames cities500 727987,WGS84,"[""4075.1""]",pol:bulgaria_first,pol:bulgaria_first
+623,Nicomedia,154,approximation,proxy,29.92928,40.76499,GeoNames cities500 745028,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+624,Bursa,154,gazetteer candidate,name match,29.06013,40.19559,GeoNames cities500 750269,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+625,Söğüt,154,gazetteer candidate,name match,30.18486,40.0143,GeoNames cities500 300468,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+626,Dorylaeum,154,approximation,proxy,30.52056,39.77667,GeoNames cities500 315202,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+627,Ankara,154,gazetteer candidate,name match,32.85427,39.91987,GeoNames cities500 323786,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+628,Konya,154,gazetteer candidate,name match,32.48464,37.87135,GeoNames cities500 306571,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+629,Kayseri,154,gazetteer candidate,name match,35.48528,38.73222,GeoNames cities500 308464,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+630,Sivas,154,gazetteer candidate,name match,37.01611,39.74833,GeoNames cities500 300619,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+631,Amasya,154,gazetteer candidate,name match,35.83306,40.65333,GeoNames cities500 752015,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+632,Tokat,154,gazetteer candidate,name match,36.55444,40.31389,GeoNames cities500 738743,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+633,Kastamonu,154,gazetteer candidate,name match,33.77528,41.37805,GeoNames cities500 743882,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+634,Sinop,154,gazetteer candidate,name match,35.16253,42.02683,GeoNames cities500 739600,WGS84,[],pol:byzantium,pol:byzantium
+635,Trebizond,154,approximation,proxy,39.72694,41.005,GeoNames cities500 738648,WGS84,[],pol:byzantium,pol:byzantium
+636,Erzurum,154,gazetteer candidate,name match,41.27694,39.90861,GeoNames cities500 315368,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+637,Erzincan,154,gazetteer candidate,name match,39.49015,39.73919,GeoNames cities500 315373,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+638,Divriği,154,gazetteer candidate,name match,38.1137,39.371,GeoNames cities500 316544,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+639,Ahlat,154,gazetteer candidate,name match,42.48007,38.7489,GeoNames cities500 325103,WGS84,"[""4072.0""]",,
+640,Van,154,gazetteer candidate,name match,43.38323,38.49457,GeoNames cities500 298117,WGS84,"[""4072.0""]",,
+641,Kütahya,154,gazetteer candidate,name match,29.98333,39.42417,GeoNames cities500 305268,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+642,Philadelphia,154,approximation,proxy,28.51718,38.35083,GeoNames cities500 324172,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+643,Smyrna,154,approximation,proxy,27.13838,38.41273,GeoNames cities500 311046,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+644,Ephesus,154,approximation,proxy,27.36849,37.95137,GeoNames cities500 301256,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+645,Miletus,154,approximation,proxy,27.27917,37.51278,GeoNames cities500 322215,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+646,Antalya,154,gazetteer candidate,name match,30.69556,36.90812,GeoNames cities500 323777,WGS84,[],pol:byzantium,pol:byzantium
+647,Alanya,154,gazetteer candidate,name match,31.99982,36.54375,GeoNames cities500 324190,WGS84,[],pol:byzantium,pol:byzantium
+648,Tarsus,154,gazetteer candidate,name match,34.89277,36.91766,GeoNames cities500 299817,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+649,Adana,154,gazetteer candidate,name match,35.32531,36.98615,GeoNames cities500 325363,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+650,Mamistra,154,approximation,proxy,35.62043,36.97342,GeoNames cities500 297882,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+651,Sis,154,approximation,proxy,35.81573,37.45517,GeoNames cities500 306112,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+652,Marash,154,approximation,proxy,36.92641,37.5847,GeoNames cities500 310859,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+653,Melitene,154,approximation,proxy,38.31667,38.35018,GeoNames cities500 304922,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+654,Nicosia,154,gazetteer candidate,name match,33.35397,35.17284,GeoNames cities500 146268,WGS84,"[""4098.14""]",pol:byzantium,pol:byzantium
+655,Famagusta,154,gazetteer candidate,name match,33.94135,35.12489,GeoNames cities500 146617,WGS84,"[""4098.14""]",pol:byzantium,pol:byzantium
+656,Limassol,154,gazetteer candidate,name match,33.03794,34.68406,GeoNames cities500 146384,WGS84,"[""4098.14""]",pol:byzantium,pol:byzantium
+657,Paphos,154,gazetteer candidate,name match,32.42451,34.77679,GeoNames cities500 146214,WGS84,"[""4098.14""]",pol:byzantium,pol:byzantium
+658,Cilicia,154,unverified point,article locator,35.12,36.985,W270,unknown,"[""4098.20""]",pol:byzantium,pol:byzantium
+659,Cyprus,154,unverified point,multiple article points,33.0,35.0,W283,unknown,"[""4098.14""]",pol:byzantium,pol:byzantium
+660,Anatolia,154,unverified point,article locator,35.0,39.0,W208,unknown,"[""4098.20""]",pol:byzantium,pol:byzantium
+661,Nicaea,154,approximation,proxy,29.72111,40.42861,GeoNames cities500 745026,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+662,Kutaisi,158,gazetteer candidate,name match,42.69459,42.26791,GeoNames cities500 613607,WGS84,"[""4001.0""]",,
+663,Mtskheta,158,gazetteer candidate,name match,44.71875,41.84514,GeoNames cities500 612890,WGS84,"[""4001.0""]",,
+664,Tbilisi,158,gazetteer candidate,name match,44.83412,41.69143,GeoNames cities500 611717,WGS84,[],,
+665,Kakheti,158,approximation,proxy,45.47002,41.91957,GeoNames cities500 611694,WGS84,[],,
+666,Samtskhe,158,unverified point,article locator,43.267,41.583,W500,unknown,"[""4001.0""]",,
+667,Abkhazia,158,approximation,proxy,40.9893,43.00697,GeoNames cities500 611847,WGS84,[],,
+668,Mingrelia,158,approximation,proxy,41.86796,42.5084,GeoNames cities500 610824,WGS84,"[""4001.0""]",,
+669,Tao,158,approximation,proxy,41.98722,40.53945,GeoNames cities500 741160,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+670,Oltu,158,gazetteer candidate,name match,41.98722,40.53945,GeoNames cities500 741160,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+671,Theodosiopolis,158,approximation,proxy,41.27694,39.90861,GeoNames cities500 315368,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+672,Manzikert,158,unverified point,ambiguous,42.53536,39.1465,GeoNames cities500 304916,WGS84,"[""4072.0""]",,
+673,Akhlat,158,approximation,proxy,42.48007,38.7489,GeoNames cities500 325103,WGS84,"[""4072.0""]",,
+674,Ani,158,unverified point,article locator,43.57278,40.5075,W212,unknown,"[""4094.0""]",,
+675,Kars,158,gazetteer candidate,name match,43.08548,40.59825,GeoNames cities500 743952,WGS84,"[""4094.0""]",,
+676,Dvin,158,gazetteer candidate,name match,44.58376,40.01984,GeoNames cities500 616741,WGS84,"[""4094.0""]",,
+677,Lori,158,unresolved,synthetic range test only,,,,unknown,,,
+678,Yerevan,158,gazetteer candidate,name match,44.5126,40.17765,GeoNames cities500 616052,WGS84,"[""4094.0""]",,
+679,Nakhchivan,158,approximation,proxy,45.41222,39.20889,GeoNames cities500 147429,WGS84,"[""4069.0""]",,
+680,Ganja,158,gazetteer candidate,name match,46.36134,40.68157,GeoNames cities500 586523,WGS84,"[""4006.0""]",,
+681,Derbent,158,gazetteer candidate,name match,48.28759,42.06622,GeoNames cities500 566532,WGS84,[],,
+682,Baku,158,gazetteer candidate,name match,49.89201,40.37767,GeoNames cities500 587084,WGS84,[],,
+683,Shamakhi,158,gazetteer candidate,name match,48.64137,40.63141,GeoNames cities500 585156,WGS84,"[""4006.0""]",,
+684,Tabriz,158,gazetteer candidate,name match,46.2919,38.08,GeoNames cities500 113646,WGS84,"[""4069.0""]",,
+685,Maragha,158,unverified point,article locator,46.23778,37.38944,W422,unknown,"[""4069.0""]",,
+686,Kartli,158,unverified point,article locator,44.50278,41.26667,W361,unknown,[],,
+687,Hereti,158,unverified point,article locator,47.17056,41.19194,W331,unknown,[],,
+688,Syunik,158,gazetteer candidate,name match,46.47158,39.20162,GeoNames cities500 13132983,WGS84,"[""4094.0""]",,
+689,Vaspurakan,158,unverified point,article locator,44.0,38.8,W578,unknown,"[""4072.0""]",,
+690,Jerusalem,165,gazetteer candidate,name match,35.21633,31.76904,GeoNames cities500 281184,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+691,Bethlehem,165,gazetteer candidate,name match,35.20376,31.70487,GeoNames cities500 284315,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+692,Jericho,165,gazetteer candidate,name match,35.45,31.86667,GeoNames cities500 284899,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+693,Nablus,165,gazetteer candidate,name match,35.25444,32.22111,GeoNames cities500 282615,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+694,Ramla,165,gazetteer candidate,name match,34.8635,31.92624,GeoNames cities500 293768,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+695,Lydda,165,approximation,proxy,34.89167,31.95257,GeoNames cities500 294421,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+696,Hebron,165,gazetteer candidate,name match,35.0938,31.52935,GeoNames cities500 285066,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+697,Gaza,165,gazetteer candidate,name match,34.46672,31.50161,GeoNames cities500 281133,WGS84,[],pol:fatimid,pol:fatimid
+698,Ascalon,165,approximation,proxy,34.57149,31.66926,GeoNames cities500 295620,WGS84,[],pol:fatimid,pol:fatimid
+699,Jaffa,165,gazetteer candidate,name match,34.75224,32.05043,GeoNames cities500 293253,WGS84,[],pol:fatimid,pol:fatimid
+700,Arsuf,165,unverified point,article locator,34.80667,32.19528,W219,unknown,"[""4039.0""]",pol:fatimid,pol:fatimid
+701,Caesarea,165,gazetteer candidate,name match,34.90459,32.51888,GeoNames cities500 7117228,WGS84,[],pol:fatimid,pol:fatimid
+702,Atlit,165,gazetteer candidate,name match,34.94236,32.68889,GeoNames cities500 295613,WGS84,[],pol:fatimid,pol:fatimid
+703,Haifa,165,gazetteer candidate,name match,34.99928,32.81303,GeoNames cities500 294801,WGS84,[],pol:fatimid,pol:fatimid
+704,Acre,165,gazetteer candidate,name match,35.07647,32.92814,GeoNames cities500 295721,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+705,Tyre,165,gazetteer candidate,name match,35.19389,33.27333,GeoNames cities500 267008,WGS84,[],pol:fatimid,pol:fatimid
+706,Sidon,165,gazetteer candidate,name match,35.37148,33.55751,GeoNames cities500 268064,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+707,Beirut,165,gazetteer candidate,name match,35.50157,33.89332,GeoNames cities500 276781,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+708,Gibelet,165,approximation,proxy,35.64806,34.12111,GeoNames cities500 273203,WGS84,[],pol:fatimid,pol:fatimid
+709,Tripoli in Lebanon,165,approximation,proxy,35.84415,34.43352,GeoNames cities500 266826,WGS84,[],pol:fatimid,pol:fatimid
+710,Tortosa in Syria,165,approximation,proxy,35.88659,34.88902,GeoNames cities500 163345,WGS84,[],pol:byzantium,pol:byzantium
+711,Arwad,165,gazetteer candidate,name match,35.85854,34.85604,GeoNames cities500 172880,WGS84,[],,
+712,Latakia,165,gazetteer candidate,name match,35.79088,35.53125,GeoNames cities500 173576,WGS84,[],pol:byzantium,pol:byzantium
+713,Antioch,165,approximation,proxy,36.15722,36.20655,GeoNames cities500 323779,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+714,Alexandretta,165,approximation,proxy,36.17347,36.58718,GeoNames cities500 311111,WGS84,[],pol:byzantium,pol:byzantium
+715,Sea of Galilee,165,unverified point,article locator,35.583,32.833,W508,unknown,"[""4039.0""]",pol:fatimid,pol:fatimid
+716,Tiberias,165,gazetteer candidate,name match,35.53152,32.79396,GeoNames cities500 293322,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+717,Kerak,165,unverified point,ambiguous,35.69999,31.18248,GeoNames cities500 250624,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+718,Shawbak,165,unverified point,article locator,35.56,30.5313,W512,unknown,"[""4039.0""]",pol:fatimid,pol:fatimid
+719,Damascus,165,gazetteer candidate,name match,36.29128,33.5102,GeoNames cities500 170654,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+720,Baalbek,165,gazetteer candidate,name match,36.21806,34.00583,GeoNames cities500 277130,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+721,Homs,165,gazetteer candidate,name match,36.72559,34.72405,GeoNames cities500 169577,WGS84,"[""4069.0""]",,
+722,Hama,165,approximation,proxy,36.75783,35.13179,GeoNames cities500 170017,WGS84,"[""4069.0""]",,
+723,Apamea,165,approximation,proxy,37.97841,37.02577,GeoNames cities500 321062,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+724,Shaizar,165,unverified point,article locator,36.56667,35.26778,W510,unknown,"[""4069.0""]",,
+725,Aleppo,165,gazetteer candidate,name match,37.16117,36.20124,GeoNames cities500 170063,WGS84,"[""4069.0""]",,
+726,Manbij,165,gazetteer candidate,name match,37.95495,36.52815,GeoNames cities500 167357,WGS84,"[""4069.0""]",,
+727,Aintab,165,approximation,proxy,37.3825,37.05944,GeoNames cities500 314830,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+728,Birecik,165,gazetteer candidate,name match,37.97841,37.02577,GeoNames cities500 321062,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+729,Edessa,165,approximation,proxy,38.79392,37.16708,GeoNames cities500 298333,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+730,Harran,165,gazetteer candidate,name match,39.03139,36.86,GeoNames cities500 312531,WGS84,"[""4069.0""]",,
+731,Raqqa,165,approximation,proxy,39.00788,35.95283,GeoNames cities500 172955,WGS84,"[""4069.0""]",,
+732,Mosul,165,gazetteer candidate,name match,43.11889,36.335,GeoNames cities500 99072,WGS84,"[""4069.0""]",,
+733,Sinjar,165,gazetteer candidate,name match,41.87656,36.3209,GeoNames cities500 448149,WGS84,"[""4069.0""]",,
+734,Mardin,165,gazetteer candidate,name match,40.74357,37.31309,GeoNames cities500 304797,WGS84,"[""4069.0""]",,
+735,Amid,165,approximation,proxy,40.21721,37.91363,GeoNames cities500 316541,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+736,Hisn Kayfa,165,unresolved,synthetic range test only,,,,unknown,,,
+737,Mayyafariqin,165,approximation,proxy,41.00817,38.13708,GeoNames cities500 300796,WGS84,"[""4098.20""]",pol:byzantium,pol:byzantium
+738,Erbil,165,gazetteer candidate,name match,44.00943,36.19117,GeoNames cities500 95446,WGS84,"[""4069.0""]",,
+739,Tikrit,165,gazetteer candidate,name match,43.67861,34.61581,GeoNames cities500 90150,WGS84,"[""4069.0""]",,
+740,Palestine,165,unverified point,article locator,35.25,32.0,W469,unknown,"[""4039.0""]",pol:fatimid,pol:fatimid
+741,Jazira,165,approximation,proxy,44.77583,32.92556,GeoNames cities500 98459,WGS84,"[""4076.1""]",,
+742,Baghdad,169,gazetteer candidate,name match,44.40088,33.34058,GeoNames cities500 98182,WGS84,"[""4076.1""]",,
+743,Samarra,169,gazetteer candidate,name match,43.88568,34.1959,GeoNames cities500 91597,WGS84,"[""4076.1""]",,
+744,Wasit,169,unverified point,article locator,46.298,32.188,W588,unknown,"[""4076.1""]",,
+745,Kufa,169,gazetteer candidate,name match,44.44017,32.05114,GeoNames cities500 99135,WGS84,"[""4076.1""]",,
+746,Najaf,169,gazetteer candidate,name match,44.34625,32.02594,GeoNames cities500 98860,WGS84,"[""4076.1""]",,
+747,Karbala,169,gazetteer candidate,name match,44.02488,32.61603,GeoNames cities500 94824,WGS84,"[""4076.1""]",,
+748,Basra,169,approximation,proxy,47.7804,30.50852,GeoNames cities500 99532,WGS84,"[""4076.1""]",,
+749,Siraf,169,approximation,proxy,52.34616,27.66573,GeoNames cities500 113596,WGS84,[],,
+750,mainland Hormuz,169,unresolved,synthetic range test only,,,,unknown,,,
+751,Rayy,169,approximation,proxy,51.43997,35.59354,GeoNames cities500 9533872,WGS84,"[""4076.1""]",,
+752,Hamadan,169,gazetteer candidate,name match,48.51456,34.79922,GeoNames cities500 132144,WGS84,"[""4076.1""]",,
+753,Isfahan,169,gazetteer candidate,name match,51.67462,32.65246,GeoNames cities500 418863,WGS84,"[""4076.1""]",,
+754,Shiraz,169,gazetteer candidate,name match,52.53113,29.61031,GeoNames cities500 115019,WGS84,"[""4076.1""]",,
+755,Yazd,169,gazetteer candidate,name match,54.3675,31.89722,GeoNames cities500 111822,WGS84,"[""4076.1""]",,
+756,Kerman,169,gazetteer candidate,name match,57.07879,30.28321,GeoNames cities500 128234,WGS84,"[""4076.1""]",,
+757,Alamut,169,unverified point,article locator,50.58639,36.44472,W202,unknown,"[""4076.1""]",,
+758,Qazvin,169,gazetteer candidate,name match,50.0041,36.26877,GeoNames cities500 119505,WGS84,"[""4076.1""]",,
+759,Gurgan,169,approximation,proxy,54.44391,36.8427,GeoNames cities500 132892,WGS84,"[""4076.1""]",,
+760,Amol,169,gazetteer candidate,name match,52.35072,36.46961,GeoNames cities500 143534,WGS84,"[""4076.1""]",,
+761,Sari,169,gazetteer candidate,name match,53.06009,36.56332,GeoNames cities500 116996,WGS84,"[""4076.1""]",,
+762,Cairo,169,gazetteer candidate,name match,31.24967,30.06263,GeoNames cities500 360630,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+763,Fustat,169,approximation,proxy,31.24967,30.06263,GeoNames cities500 360630,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+764,Alexandria,169,gazetteer candidate,name match,29.91582,31.20176,GeoNames cities500 361058,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+765,Damietta,169,gazetteer candidate,name match,31.81332,31.41648,GeoNames cities500 358048,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+766,Aswan,169,gazetteer candidate,name match,32.89942,24.09082,GeoNames cities500 359792,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+767,Mecca,169,approximation,proxy,39.82563,21.42664,GeoNames cities500 104515,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+768,Medina,169,unverified point,ambiguous,39.61417,24.46861,GeoNames cities500 109223,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+769,Jeddah,169,gazetteer candidate,name match,39.18624,21.49012,GeoNames cities500 105343,WGS84,"[""4039.0""]",pol:fatimid,pol:fatimid
+770,Zabid,169,gazetteer candidate,name match,43.31518,14.1951,GeoNames cities500 69500,WGS84,"[""3220.0""]",,
+771,Sana’a,169,gazetteer candidate,name match,44.20646,15.35452,GeoNames cities500 71137,WGS84,"[""3220.0""]",,
+772,Saada,169,approximation,proxy,43.76393,16.94021,GeoNames cities500 71334,WGS84,"[""3220.0""]",,
+773,Jibla,169,approximation,proxy,44.14668,13.92162,GeoNames cities500 74185,WGS84,"[""3220.0""]",,
+774,Aden,169,gazetteer candidate,name match,45.03852,12.77957,GeoNames cities500 415189,WGS84,"[""3220.0""]",,
+775,Muscat,169,gazetteer candidate,name match,58.40778,23.58413,GeoNames cities500 287286,WGS84,"[""4076.0""]",,
+776,Sohar,169,gazetteer candidate,name match,56.70937,24.34745,GeoNames cities500 286282,WGS84,"[""4076.0""]",,
+777,Qalhat,169,unverified point,multiple article points,59.367,22.7,W487,unknown,[],,
+778,Bahrain island,169,approximation,proxy,50.58565,26.22787,GeoNames cities500 290340,WGS84,"[""3968.1""]",,
+779,al-Ahsa,169,unresolved,synthetic range test only,,,,unknown,,,
+780,Fars,169,unresolved,synthetic range test only,,,,unknown,,,
+781,Kirman,169,approximation,proxy,57.07879,30.28321,GeoNames cities500 128234,WGS84,"[""4076.1""]",,
+782,Jibal,169,unresolved,synthetic range test only,,,,unknown,,,
+783,Hadramawt,169,unverified point,article locator,49.0,16.0,W325,unknown,[],,
+784,Yemen,169,unverified point,article locator,44.20639,15.34833,W592,unknown,"[""3220.0""]",,
+785,Bahrayn,169,unverified point,multiple article points,50.553472,26.076389,W228,unknown,"[""3968.1""]",,
+786,Nishapur,173,unverified point,article locator,58.79333,36.20611,W455,unknown,"[""4097.0""]",,
+787,Tus,173,unresolved,synthetic range test only,,,,unknown,,,
+788,Merv,173,approximation,proxy,61.83031,37.59378,GeoNames cities500 1218667,WGS84,"[""4097.0""]",,
+789,Herat,173,gazetteer candidate,name match,62.19967,34.34817,GeoNames cities500 1140026,WGS84,"[""4097.0""]",,
+790,Balkh,173,gazetteer candidate,name match,66.8972,36.75635,GeoNames cities500 1147290,WGS84,"[""4097.0""]",,
+791,Ghazni,173,gazetteer candidate,name match,68.42096,33.55391,GeoNames cities500 1141269,WGS84,"[""4097.0""]",,
+792,Kabul,173,gazetteer candidate,name match,69.17233,34.52813,GeoNames cities500 1138958,WGS84,"[""4097.0""]",,
+793,Kandahar,173,gazetteer candidate,name match,65.71013,31.61332,GeoNames cities500 1138336,WGS84,"[""4097.0""]",,
+794,Jam,173,unresolved,synthetic range test only,,,,unknown,,,
+795,Bust,173,approximation,proxy,64.37161,31.59382,GeoNames cities500 1134720,WGS84,"[""4097.0""]",,
+796,Zaranj,173,gazetteer candidate,name match,61.86037,30.95962,GeoNames cities500 1120985,WGS84,"[""4097.0""]",,
+797,Gurganj,173,approximation,proxy,59.15307,42.32613,GeoNames cities500 601608,WGS84,"[""4097.0""]",,
+798,Kath,173,unresolved,synthetic range test only,,,,unknown,,,
+799,Khiva,173,approximation,proxy,60.36408,41.38555,GeoNames cities500 1513604,WGS84,"[""4097.0""]",,
+800,Samarkand,173,gazetteer candidate,name match,66.96445,39.65456,GeoNames cities500 1216265,WGS84,"[""4093.0""]",,
+801,Bukhara,173,gazetteer candidate,name match,64.43069,39.77026,GeoNames cities500 1217662,WGS84,"[""4093.0""]",,
+802,Termez,173,approximation,proxy,67.27833,37.22417,GeoNames cities500 1215957,WGS84,"[""4097.0""]",,
+803,Khujand,173,gazetteer candidate,name match,69.62216,40.28256,GeoNames cities500 1514879,WGS84,"[""4093.0""]",,
+804,Tashkent,173,gazetteer candidate,name match,69.21627,41.26465,GeoNames cities500 1512569,WGS84,"[""4093.0""]",,
+805,Andijan,173,approximation,proxy,72.35067,40.78338,GeoNames cities500 1514588,WGS84,"[""4093.0""]",,
+806,Balasagun,173,unverified point,article locator,75.24861,42.74694,W229,unknown,"[""4093.0""]",,
+807,Taraz,173,gazetteer candidate,name match,71.37334,42.89799,GeoNames cities500 1516905,WGS84,"[""4093.0""]",,
+808,Almaliq,173,approximation,proxy,69.59833,40.84472,GeoNames cities500 1513064,WGS84,"[""4093.0""]",,
+809,Kashgar,173,gazetteer candidate,name match,75.98675,39.46718,GeoNames cities500 1280849,WGS84,"[""4096.0""]",,
+810,Yarkand,173,approximation,proxy,77.24056,38.41667,GeoNames cities500 1280037,WGS84,[],,
+811,Khotan,173,approximation,proxy,79.93433,37.10927,GeoNames cities500 1281019,WGS84,"[""4096.0""]",,
+812,Turfan,173,approximation,proxy,89.17886,42.94769,GeoNames cities500 1529114,WGS84,"[""3464.0""]",,
+813,Qocho,173,unresolved,synthetic range test only,,,,unknown,,,
+814,Hami,173,gazetteer candidate,name match,93.50601,42.83393,GeoNames cities500 1529484,WGS84,[],,
+815,Tarim Basin,173,unverified point,article locator,83.0,39.0,W548,unknown,"[""3464.0""]",,
+816,sides of the Altai,173,unresolved,synthetic range test only,,,,unknown,,,
+817,Khwarazm,173,unverified point,article locator,59.15,42.3,W370,unknown,"[""4097.0""]",,
+818,Ghur,173,unverified point,article locator,65.0,34.0,W312,unknown,"[""4097.0""]",,
+819,Amu Darya,173,unverified point,multiple article points,59.68111,44.10833,W206,unknown,[],,
+820,Khurasan,173,unverified point,article locator,62.0,36.0,W369,unknown,"[""4097.0""]",,
+821,Oxus,173,unverified point,multiple article points,59.68111,44.10833,W465,unknown,[],,
+822,Lamghan,179,approximation,proxy,70.20944,34.67139,GeoNames cities500 1133574,WGS84,"[""4097.0""]",,
+823,Peshawar,179,gazetteer candidate,name match,71.57849,34.008,GeoNames cities500 1168197,WGS84,"[""4097.0""]",,
+824,Hund,179,unresolved,synthetic range test only,,,,unknown,,,
+825,Nandana,179,unverified point,article locator,73.235893,32.728014,W450,unknown,[],,
+826,Multan,179,gazetteer candidate,name match,71.47824,30.19679,GeoNames cities500 1169825,WGS84,[],,
+827,Lahore,179,gazetteer candidate,name match,74.35071,31.558,GeoNames cities500 1172451,WGS84,[],,
+828,Sialkot,179,gazetteer candidate,name match,74.53134,32.49268,GeoNames cities500 1164909,WGS84,[],,
+829,Uch,179,unverified point,article locator,71.067,29.233,W573,unknown,"[""3994.0""]",,
+830,Thatta,179,gazetteer candidate,name match,67.92353,24.74745,GeoNames cities500 1163582,WGS84,"[""3994.0""]",,
+831,Mansura,179,unverified point,multiple article points,31.38333,31.05,W417,unknown,"[""4039.0""]",pol:fatimid,pol:fatimid
+832,Delhi,179,gazetteer candidate,name match,77.23149,28.65195,GeoNames cities500 1273294,WGS84,[],,
+833,Mehrauli,179,unverified point,article locator,77.1775,28.51583,W430,unknown,[],,
+834,Siri,179,approximation,proxy,72.71527,19.69589,GeoNames cities500 1256486,WGS84,[],,
+835,Agra,179,gazetteer candidate,name match,78.01667,27.18333,GeoNames cities500 1279259,WGS84,[],,
+836,Ajmer,179,gazetteer candidate,name match,74.63867,26.4521,GeoNames cities500 1279159,WGS84,"[""4004.0""]",,
+837,Sambhar,179,gazetteer candidate,name match,75.19137,26.90806,GeoNames cities500 1257539,WGS84,"[""4004.0""]",,
+838,Tarain,179,approximation,proxy,76.92825,29.80147,GeoNames cities500 1254413,WGS84,[],,
+839,Kannauj,179,gazetteer candidate,name match,79.9188,27.05524,GeoNames cities500 1268011,WGS84,"[""3980.0""]",,
+840,Varanasi,179,gazetteer candidate,name match,83.01041,25.31668,GeoNames cities500 1253405,WGS84,[],,
+841,Bihar Sharif,179,gazetteer candidate,name match,85.52389,25.20084,GeoNames cities500 1275716,WGS84,"[""4083.0""]",,
+842,Nalanda,179,unverified point,article locator,85.4426079,25.13662,W447,unknown,"[""4083.0""]",,
+843,Vikramashila,179,unresolved,synthetic range test only,,,,unknown,,,
+844,Gauda,179,unresolved,synthetic range test only,,,,unknown,,,
+845,Paharpur,179,gazetteer candidate,name match,70.97055,32.10502,GeoNames cities500 1168633,WGS84,[],,
+846,Nabadwip,179,approximation,proxy,88.36861,23.4067,GeoNames cities500 1261669,WGS84,"[""4083.0""]",,
+847,Lakhnauti,179,unverified point,multiple article points,88.13333,24.86667,W384,unknown,"[""4083.0""]",,
+848,Pandua,179,gazetteer candidate,name match,88.28637,23.07492,GeoNames cities500 1260527,WGS84,[],,
+849,Sonargaon,179,gazetteer candidate,name match,90.61667,23.65,GeoNames cities500 1187530,WGS84,"[""4083.0""]",,
+850,Dhaka,179,gazetteer candidate,name match,90.40744,23.7104,GeoNames cities500 1185241,WGS84,"[""4083.0""]",,
+851,Mainamati,179,unverified point,article locator,91.1378,23.4261,W410,unknown,[],,
+852,Chittagong,179,approximation,proxy,91.83168,22.3384,GeoNames cities500 1205733,WGS84,"[""3820.0""]",,
+853,Waihind,179,unresolved,synthetic range test only,,,,unknown,,,
+854,Punjab,179,unverified point,article locator,74.0,31.0,W485,unknown,[],,
+855,Sindh,179,unverified point,article locator,68.85,26.35,W521,unknown,"[""3994.0""]",,
+856,Kamarupa,179,unresolved,synthetic range test only,,,,unknown,,,
+857,Srinagar,181,gazetteer candidate,name match,74.80555,34.08565,GeoNames cities500 1255634,WGS84,"[""3873.0""]",,
+858,Lohara,181,unresolved,synthetic range test only,,,,unknown,,,
+859,Kathmandu,181,gazetteer candidate,name match,85.3206,27.70169,GeoNames cities500 1283240,WGS84,[],,
+860,Patan in Nepal,181,approximation,proxy,85.31417,27.67658,GeoNames cities500 1282931,WGS84,[],,
+861,Anahilavada Patan,181,unverified point,ambiguous,72.12963,23.8507,GeoNames cities500 1260173,WGS84,"[""3889.0""]",,
+862,Ahmedabad,181,gazetteer candidate,name match,72.58727,23.02579,GeoNames cities500 1279233,WGS84,"[""3889.0""]",,
+863,Champaner,181,unverified point,multiple article points,73.5371,22.4859,W258,unknown,"[""3889.0""]",,
+864,Surat,181,gazetteer candidate,name match,72.83023,21.19594,GeoNames cities500 1255364,WGS84,"[""3889.0""]",,
+865,Cambay,181,approximation,proxy,72.61916,22.31744,GeoNames cities500 1267090,WGS84,"[""3889.0""]",,
+866,Diu,181,gazetteer candidate,name match,70.98224,20.71405,GeoNames cities500 1272502,WGS84,[],,
+867,Somnath,181,unverified point,article locator,70.401389,20.888028,W529,unknown,[],,
+868,Jaisalmer,181,gazetteer candidate,name match,70.90387,26.91763,GeoNames cities500 1269507,WGS84,"[""3994.0""]",,
+869,Ranthambore,181,unresolved,synthetic range test only,,,,unknown,,,
+870,Chittor,181,approximation,proxy,74.62403,24.88963,GeoNames cities500 1274040,WGS84,"[""3995.0""]",,
+871,Dhar,181,gazetteer candidate,name match,75.29774,22.59373,GeoNames cities500 1272892,WGS84,"[""3995.0""]",,
+872,Ujjain,181,gazetteer candidate,name match,75.77643,23.18239,GeoNames cities500 1253914,WGS84,"[""3995.0""]",,
+873,Mandu,181,unverified point,ambiguous,75.4013,22.34125,GeoNames cities500 1263833,WGS84,"[""3995.0""]",,
+874,Khajuraho,181,approximation,proxy,79.93351,24.84809,GeoNames cities500 1267154,WGS84,"[""3882.0""]",,
+875,Kalinjar,181,unverified point,article locator,80.4852,24.9997,W356,unknown,"[""3882.0""]",,
+876,Mahoba,181,gazetteer candidate,name match,79.87533,25.2905,GeoNames cities500 1264359,WGS84,"[""3882.0""]",,
+877,Tripuri,181,unresolved,synthetic range test only,,,,unknown,,,
+878,Kashmir,181,unverified point,article locator,76.5,34.5,W362,unknown,"[""4091.0""]",,
+879,Gujarat,181,unverified point,article locator,72.655,23.22,W321,unknown,"[""3889.0""]",,
+880,Manyakheta,185,unverified point,article locator,77.16083,17.195,W418,unknown,"[""4086.0""]",,
+881,Kalyani,185,approximation,proxy,76.94972,17.87445,GeoNames cities500 1276783,WGS84,"[""4086.0""]",,
+882,Talakad,185,unverified point,article locator,77.03,12.22,W547,unknown,"[""4085.0""]",pol:chola,pol:chola
+883,Devagiri,185,unverified point,article locator,75.213164,19.942724,W288,unknown,"[""4086.0""]",,
+884,Warangal,185,gazetteer candidate,name match,79.58333,18,GeoNames cities500 1252948,WGS84,"[""4086.0""]",,
+885,Hanamkonda,185,unverified point,article locator,79.54807861,18.00605972,W327,unknown,"[""4086.0""]",,
+886,Dvarasamudra,185,unverified point,article locator,75.9914,13.2157,W295,unknown,"[""4086.0""]",,
+887,Gulbarga,185,approximation,proxy,76.83757,17.33583,GeoNames cities500 1270752,WGS84,"[""4086.0""]",,
+888,Bidar,185,gazetteer candidate,name match,77.51524,17.90802,GeoNames cities500 1275738,WGS84,"[""4086.0""]",,
+889,Berar,185,unresolved,synthetic range test only,,,,unknown,,,
+890,Bijapur,185,gazetteer candidate,name match,80.81599,18.79387,GeoNames cities500 1275700,WGS84,[],,
+891,Golconda,185,unverified point,article locator,78.40111,17.38306,W318,unknown,"[""4086.0""]",,
+892,Goa,185,approximation,proxy,73.81491,15.38914,GeoNames cities500 1263494,WGS84,"[""4086.0""]",,
+893,Hampi,185,gazetteer candidate,name match,76.4603,15.3352,GeoNames cities500 1270448,WGS84,"[""4086.0""]",,
+894,Anegundi,185,unverified point,article locator,76.4919,15.3527,W210,unknown,"[""4086.0""]",,
+895,Raichur,185,gazetteer candidate,name match,77.35567,16.20546,GeoNames cities500 1259012,WGS84,"[""4086.0""]",,
+896,Vengi,185,unresolved,synthetic range test only,,,,unknown,,,
+897,Rajahmundry,185,approximation,proxy,81.77784,17.00517,GeoNames cities500 1258932,WGS84,[],,
+898,Madurai,185,gazetteer candidate,name match,78.11953,9.919,GeoNames cities500 1264521,WGS84,"[""4085.0""]",pol:chola,pol:chola
+899,Tanjore,185,approximation,proxy,79.13909,10.78523,GeoNames cities500 1254649,WGS84,"[""4085.0""]",pol:chola,pol:chola
+900,Gangaikonda Cholapuram,185,unverified point,article locator,79.44833,11.206444,W306,unknown,"[""4085.0""]",pol:chola,pol:chola
+901,Uraiyur,185,unverified point,article locator,78.6799,10.8308,W575,unknown,"[""4085.0""]",pol:chola,pol:chola
+902,Srirangam,185,unverified point,article locator,78.68,10.87,W533,unknown,"[""4085.0""]",pol:chola,pol:chola
+903,Kanchi,185,approximation,proxy,79.70006,12.83515,GeoNames cities500 1268159,WGS84,"[""4085.0""]",pol:chola,pol:chola
+904,Puri,185,gazetteer candidate,name match,85.82494,19.79825,GeoNames cities500 1259184,WGS84,[],,
+905,Cuttack,185,gazetteer candidate,name match,85.87927,20.46497,GeoNames cities500 1273780,WGS84,[],,
+906,Mahodayapuram,185,unverified point,article locator,76.194634,10.233761,W409,unknown,"[""4085.0""]",pol:chola,pol:chola
+907,Calicut,185,approximation,proxy,75.7804,11.24802,GeoNames cities500 1265873,WGS84,"[""4085.0""]",pol:chola,pol:chola
+908,Cochin,185,approximation,proxy,76.26022,9.93988,GeoNames cities500 1273874,WGS84,"[""4085.0""]",pol:chola,pol:chola
+909,Cannanore,185,approximation,proxy,75.35763,11.86752,GeoNames cities500 1274987,WGS84,[],pol:chola,pol:chola
+910,Quilon,185,approximation,proxy,76.58469,8.88113,GeoNames cities500 1259091,WGS84,"[""4085.0""]",pol:chola,pol:chola
+911,Bombay,185,approximation,proxy,72.88261,19.07283,GeoNames cities500 1275339,WGS84,[],,
+912,Madras,185,approximation,proxy,80.27847,13.08784,GeoNames cities500 1264527,WGS84,"[""4085.0""]",pol:chola,pol:chola
+913,Calcutta,185,approximation,proxy,88.36304,22.56263,GeoNames cities500 1275004,WGS84,[],,
+914,Kalinga,185,unresolved,synthetic range test only,,,,unknown,,,
+915,Kandalur Salai,185,unresolved,synthetic range test only,,,,unknown,,,
+916,Malabar,185,unresolved,synthetic range test only,,,,unknown,,,
+917,Raichur Doab,185,unresolved,synthetic range test only,,,,unknown,,,
+918,Sri Lanka,187,unverified point,multiple article points,81.0,7.0,W532,unknown,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+919,Pamban,187,gazetteer candidate,name match,79.21086,9.27904,GeoNames cities500 1260628,WGS84,[],pol:chola,pol:chola
+920,Mannar,187,gazetteer candidate,name match,79.87842,8.98945,GeoNames cities500 1236150,WGS84,[],pol:anuradhapura,pol:anuradhapura
+921,Jaffna,187,gazetteer candidate,name match,80.00742,9.66845,GeoNames cities500 1242833,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+922,Trincomalee,187,gazetteer candidate,name match,81.2289,8.5778,GeoNames cities500 1226260,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+923,Polonnaruwa,187,gazetteer candidate,name match,81.00274,7.93965,GeoNames cities500 1229901,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+924,Anuradhapura,187,gazetteer candidate,name match,80.41306,8.31223,GeoNames cities500 1251081,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+925,Ruhuna,187,approximation,proxy,81.1185,6.1241,GeoNames cities500 1244926,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+926,Dambadeniya,187,unverified point,multiple article points,80.15,7.367,W286,unknown,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+927,Yapahuwa,187,unverified point,article locator,80.310746,7.816784,W591,unknown,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+928,Kurunegala,187,gazetteer candidate,name match,80.3683,7.4839,GeoNames cities500 1237980,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+929,Kotte,187,approximation,proxy,79.90708,6.88297,GeoNames cities500 1238992,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+930,Gampola,187,gazetteer candidate,name match,80.5696,7.1643,GeoNames cities500 1246000,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+931,Kandy,187,gazetteer candidate,name match,80.6336,7.2906,GeoNames cities500 1241622,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+932,Colombo,187,gazetteer candidate,name match,79.84868,6.93548,GeoNames cities500 1248991,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+933,Galle,187,gazetteer candidate,name match,80.2103,6.0461,GeoNames cities500 1246294,WGS84,"[""2261.0""]",pol:anuradhapura,pol:anuradhapura
+934,Maldives,187,approximation,proxy,73.50916,4.17521,GeoNames cities500 1282027,WGS84,[],,
+935,Kaifeng,193,gazetteer candidate,name match,114.30742,34.7986,GeoNames cities500 1804879,WGS84,"[""4035.1""]",pol:song,pol:song
+936,Luoyang,193,gazetteer candidate,name match,112.43684,34.67345,GeoNames cities500 1801792,WGS84,"[""4035.1""]",pol:song,pol:song
+937,Hangzhou,193,gazetteer candidate,name match,120.16142,30.29365,GeoNames cities500 1808926,WGS84,"[""4035.1""]",pol:song,pol:song
+938,Liao Nanjing at the modern Beijing,193,unresolved,synthetic range test only,,,,unknown,,,
+939,Liao Shangjing,193,approximation,proxy,119.4,43.98333,GeoNames cities500 2036082,WGS84,"[""4027.0""]",,
+940,Dongjing at Liaoyang,193,unresolved,synthetic range test only,,,,unknown,,,
+941,Zhongjing,193,unverified point,article locator,123.176,41.279,W595,unknown,"[""4027.0""]",,
+942,Xijing,193,gazetteer candidate,name match,109.81816,34.04857,GeoNames cities500 1910348,WGS84,"[""4035.1""]",pol:song,pol:song
+943,distinct modern Nanjing,193,unresolved,synthetic range test only,,,,unknown,,,
+944,Chanyuan,193,unresolved,synthetic range test only,,,,unknown,,,
+945,Dingzhou,193,gazetteer candidate,name match,114.9868,38.51473,GeoNames cities500 1812728,WGS84,"[""4027.0""]",,
+946,Youzhou,193,approximation,proxy,116.39723,39.9075,GeoNames cities500 1816670,WGS84,"[""4027.0""]",,
+947,Yanmenguan,193,gazetteer candidate,name match,112.85946,39.19018,GeoNames cities500 1787129,WGS84,"[""4027.0""]",,
+948,Datong,193,gazetteer candidate,name match,113.29139,40.09361,GeoNames cities500 2037799,WGS84,"[""4027.0""]",,
+949,Taiyuan,193,gazetteer candidate,name match,112.56028,37.86944,GeoNames cities500 1793511,WGS84,"[""4035.1""]",pol:song,pol:song
+950,Xiangyang,193,gazetteer candidate,name match,112.14479,32.0422,GeoNames cities500 1790587,WGS84,"[""4035.1""]",pol:song,pol:song
+951,Huai River,193,unverified point,multiple article points,119.7035,32.3078,W336,unknown,"[""4035.1""]",pol:song,pol:song
+952,Xi’an,193,gazetteer candidate,name match,108.92861,34.25833,GeoNames cities500 1790630,WGS84,"[""4035.1""]",pol:song,pol:song
+953,Quanzhou,193,gazetteer candidate,name match,118.58583,24.91389,GeoNames cities500 1797353,WGS84,"[""4035.1""]",pol:song,pol:song
+954,Guangzhou,193,gazetteer candidate,name match,113.25,23.11667,GeoNames cities500 1809858,WGS84,"[""4035.1""]",pol:song,pol:song
+955,Chengdu,193,gazetteer candidate,name match,104.06667,30.66667,GeoNames cities500 1815286,WGS84,"[""4035.1""]",pol:song,pol:song
+956,Lingzhou,193,approximation,proxy,106.34017,38.10191,GeoNames cities500 12324550,WGS84,"[""4035.1""]",pol:song,pol:song
+957,Yinchuan,193,gazetteer candidate,name match,106.27306,38.46806,GeoNames cities500 1786657,WGS84,[],,
+958,Xiazhou,193,unresolved,synthetic range test only,,,,unknown,,,
+959,Xining,193,gazetteer candidate,name match,101.75739,36.62554,GeoNames cities500 1788852,WGS84,[],,
+960,Liangzhou,193,approximation,proxy,102.63202,37.92672,GeoNames cities500 1803936,WGS84,[],,
+961,Ganzhou,193,approximation,proxy,100.45167,38.93417,GeoNames cities500 1785036,WGS84,"[""4071.0""]",,
+962,Dunhuang,193,gazetteer candidate,name match,94.68333,40.16667,GeoNames cities500 1529531,WGS84,"[""3464.0""]",,
+963,Dali,193,gazetteer candidate,name match,100.21229,25.58474,GeoNames cities500 1814093,WGS84,"[""3931.0""]",,
+964,Kunming,193,gazetteer candidate,name match,102.71833,25.03889,GeoNames cities500 1804651,WGS84,"[""3931.0""]",,
+965,Lhasa,193,gazetteer candidate,name match,91.1,29.65,GeoNames cities500 1280737,WGS84,"[""3877.0""]",,
+966,Sakya,193,approximation,proxy,88.05,28.91667,GeoNames cities500 1280107,WGS84,"[""3877.0""]",,
+967,Tholing,193,unverified point,article locator,79.80056,31.48417,W551,unknown,"[""3877.0""]",,
+968,Hami,193,gazetteer candidate,name match,93.50601,42.83393,GeoNames cities500 1529484,WGS84,[],,
+969,Shangdu,193,gazetteer candidate,name match,116.00798,42.25005,GeoNames cities500 8054418,WGS84,"[""4027.0""]",,
+970,Liaodong,193,unverified point,article locator,122.5,40.0,W391,unknown,"[""4027.0""]",,
+971,Penghu,193,gazetteer candidate,name match,118.15167,25.38306,GeoNames cities500 1798941,WGS84,"[""4035.1""]",pol:song,pol:song
+972,Taiwan,193,approximation,proxy,111.62993,22.82107,GeoNames cities500 1813416,WGS84,"[""4035.1""]",pol:song,pol:song
+973,Beijing,193,gazetteer candidate,name match,116.39723,39.9075,GeoNames cities500 1816670,WGS84,"[""4027.0""]",,
+974,Nanjing,193,gazetteer candidate,name match,118.77778,32.06167,GeoNames cities500 1799962,WGS84,"[""4035.1""]",pol:song,pol:song
+975,Liaoyang,193,gazetteer candidate,name match,123.17306,41.27194,GeoNames cities500 2036113,WGS84,"[""4027.0""]",,
+976,Yanzhou,193,gazetteer candidate,name match,116.82861,35.55278,GeoNames cities500 1787031,WGS84,"[""4035.1""]",pol:song,pol:song
+977,Shaanxi,193,unverified point,article locator,109.3,35.6,W509,unknown,"[""4035.1""]",pol:song,pol:song
+978,Guge,193,unverified point,article locator,79.80028,31.48194,W320,unknown,"[""3877.0""]",,
+979,Tsongkha,193,unresolved,synthetic range test only,,,,unknown,,,
+980,Kham,193,unverified point,article locator,96.8415528,30.6016694,W367,unknown,"[""3877.0""]",,
+981,Sixteen Prefectures,193,unresolved,synthetic range test only,,,,unknown,,,
+982,Tibet,193,unresolved,synthetic range test only,,,,unknown,,,
+983,Dadu,193,approximation,proxy,116.39723,39.9075,GeoNames cities500 1816670,WGS84,"[""4027.0""]",,
+984,Onon,195,gazetteer candidate,name match,110.6,48.61667,GeoNames cities500 2029610,WGS84,[],,
+985,Kherlen,195,approximation,proxy,110.56667,47.3,GeoNames cities500 2030764,WGS84,"[""4027.0""]",,
+986,Tuul valleys,195,unresolved,synthetic range test only,,,,unknown,,,
+987,Burkhan Khaldun,195,unverified point,article locator,109.0102959,48.7619601,W244,unknown,[],,
+988,Ulaanbaatar,195,approximation,proxy,106.88324,47.90771,GeoNames cities500 2028462,WGS84,[],,
+989,Lake Buir,195,unverified point,article locator,117.69222,47.80694,W381,unknown,"[""4027.0""]",,
+990,Orkhon valley,195,unresolved,synthetic range test only,,,,unknown,,,
+991,Karakorum,195,approximation,proxy,102.81349,47.19245,GeoNames cities500 7648891,WGS84,[],,
+992,Kaesong,197,gazetteer candidate,name match,126.55444,37.97083,GeoNames cities500 1876373,WGS84,"[""3787.0""]",pol:goryeo,pol:goryeo
+993,Hanyang,197,approximation,proxy,126.9784,37.566,GeoNames cities500 1835848,WGS84,"[""3787.0""]",pol:goryeo,pol:goryeo
+994,Pyongyang,197,gazetteer candidate,name match,125.75432,39.03385,GeoNames cities500 1871859,WGS84,"[""3787.0""]",pol:goryeo,pol:goryeo
+995,Hamheung,197,approximation,proxy,127.53639,39.91833,GeoNames cities500 1877449,WGS84,"[""4027.0""]",,
+996,Busan,197,gazetteer candidate,name match,129.03004,35.10168,GeoNames cities500 1838524,WGS84,"[""3787.0""]",pol:goryeo,pol:goryeo
+997,Jeju,197,approximation,proxy,126.52194,33.50972,GeoNames cities500 1846266,WGS84,"[""3750.0""]",pol:tamna,pol:tamna
+998,Yalu,197,approximation,proxy,122.73651,48.00945,GeoNames cities500 2033225,WGS84,[],,
+999,disputed northern forts,197,unresolved,synthetic range test only,,,,unknown,,,
+1000,Tamna,197,approximation,proxy,126.52194,33.50972,GeoNames cities500 1846266,WGS84,"[""3750.0""]",pol:tamna,pol:tamna
+1001,Seoul,197,gazetteer candidate,name match,126.9784,37.566,GeoNames cities500 1835848,WGS84,"[""3787.0""]",pol:goryeo,pol:goryeo
+1002,Nakijin,199,gazetteer candidate,name match,127.97167,26.67583,GeoNames cities500 1855713,WGS84,[],,
+1003,Urasoe,199,gazetteer candidate,name match,127.73012,26.25902,GeoNames cities500 6822152,WGS84,[],,
+1004,Shuri,199,approximation,proxy,127.67851,26.213,GeoNames cities500 1856035,WGS84,[],,
+1005,Naha,199,gazetteer candidate,name match,127.67851,26.213,GeoNames cities500 1856035,WGS84,[],,
+1006,southern strongholds,199,unresolved,synthetic range test only,,,,unknown,,,
+1007,Kyoto,199,gazetteer candidate,name match,135.75385,35.02107,GeoNames cities500 1857910,WGS84,"[""3055.0""]",,
+1008,Nara,199,approximation,proxy,135.80485,34.68505,GeoNames cities500 1855612,WGS84,"[""3055.0""]",,
+1009,Kamakura,199,gazetteer candidate,name match,139.54698,35.31085,GeoNames cities500 1860672,WGS84,"[""3055.0""]",,
+1010,Hiraizumi,199,approximation,proxy,141.11667,38.98333,GeoNames cities500 2110812,WGS84,[],,
+1011,Sakai,199,unverified point,ambiguous,135.46653,34.58216,GeoNames cities500 1853195,WGS84,"[""3055.0""]",,
+1012,Hakata,199,approximation,proxy,130.41667,33.6,GeoNames cities500 1863967,WGS84,"[""3055.0""]",,
+1013,Dazaifu,199,gazetteer candidate,name match,130.52389,33.51278,GeoNames cities500 7422816,WGS84,"[""3055.0""]",,
+1014,Tsushima,199,unresolved,synthetic range test only,,,,unknown,,,
+1015,Iki,199,gazetteer candidate,name match,129.7209,33.78286,GeoNames cities500 11612327,WGS84,[],,
+1016,Osaka,199,gazetteer candidate,name match,135.50107,34.69379,GeoNames cities500 1853909,WGS84,"[""3055.0""]",,
+1017,Edo,199,approximation,proxy,139.69171,35.6895,GeoNames cities500 1850147,WGS84,"[""3055.0""]",,
+1018,Hokkaido,199,approximation,proxy,140.73667,41.77583,GeoNames cities500 2130188,WGS84,[],,
+1019,Tokyo,199,gazetteer candidate,name match,139.69171,35.6895,GeoNames cities500 1850147,WGS84,"[""3055.0""]",,
+1020,Okinawa,199,gazetteer candidate,name match,127.80139,26.33583,GeoNames cities500 1894616,WGS84,[],,
+1021,Hoa Lư,201,approximation,proxy,105.97965,20.25809,GeoNames cities500 1571968,WGS84,"[""3992.1""]",pol:dai_viet,pol:dai_viet
+1022,Đại La,201,approximation,proxy,105.84117,21.0245,GeoNames cities500 1581130,WGS84,"[""3992.1""]",pol:dai_viet,pol:dai_viet
+1023,Thăng Long,201,approximation,proxy,105.84117,21.0245,GeoNames cities500 1581130,WGS84,"[""3992.1""]",pol:dai_viet,pol:dai_viet
+1024,Thiên Trường,201,unresolved,synthetic range test only,,,,unknown,,,
+1025,Tây Đô,201,unverified point,article locator,105.61278,20.0975,W572,unknown,"[""3992.1""]",pol:dai_viet,pol:dai_viet
+1026,Thanh Hóa,201,gazetteer candidate,name match,105.76667,19.8,GeoNames cities500 1566166,WGS84,"[""3992.1""]",pol:dai_viet,pol:dai_viet
+1027,northern Cham frontier,201,unresolved,synthetic range test only,,,,unknown,,,
+1028,Huế,201,gazetteer candidate,name match,107.59546,16.4619,GeoNames cities500 1580240,WGS84,"[""3306.0""]",pol:champa,pol:champa
+1029,Đồng Dương,201,unverified point,article locator,108.2786915282762,15.657061148266365,W613,unknown,"[""3306.0""]",pol:champa,pol:champa
+1030,Mỹ Sơn,201,unverified point,article locator,108.86367361408807,11.67190358019626,W444,unknown,"[""3306.0""]",pol:champa,pol:champa
+1031,Vijaya,201,approximation,proxy,109.10823,13.88579,GeoNames cities500 1594308,WGS84,"[""3306.0""]",pol:champa,pol:champa
+1032,Phan Rang,201,approximation,proxy,108.98858,11.56432,GeoNames cities500 1571067,WGS84,"[""3306.0""]",pol:champa,pol:champa
+1033,Champa,201,unresolved,synthetic range test only,,,,unknown,,,
+1034,Indrapura,201,unresolved,synthetic range test only,,,,unknown,,,
+1035,Hanoi,201,gazetteer candidate,name match,105.84117,21.0245,GeoNames cities500 1581130,WGS84,"[""3992.1""]",pol:dai_viet,pol:dai_viet
+1036,Pagan,203,unresolved,synthetic range test only,,,,unknown,,,
+1037,Myinsaing,203,unverified point,article locator,96.2,21.6,W443,unknown,"[""3892.2""]",pol:pagan,pol:pagan
+1038,Kyaukse,203,gazetteer candidate,name match,96.13508,21.6056,GeoNames cities500 1316703,WGS84,"[""3892.2""]",pol:pagan,pol:pagan
+1039,Tagaung,203,unverified point,multiple article points,96.03333,23.5,W546,unknown,"[""3871.0""]",pol:pyu_city_states,pol:pyu_city_states
+1040,Sagaing,203,gazetteer candidate,name match,95.97965,21.8787,GeoNames cities500 1298482,WGS84,"[""3892.2""]",pol:pagan,pol:pagan
+1041,Ava,203,unresolved,synthetic range test only,,,,unknown,,,
+1042,Prome,203,approximation,proxy,95.21562,18.81996,GeoNames cities500 1299154,WGS84,"[""3871.0""]",pol:pyu_city_states,pol:pyu_city_states
+1043,Pegu,203,approximation,proxy,96.48135,17.33521,GeoNames cities500 1300466,WGS84,[],,
+1044,Martaban,203,gazetteer candidate,name match,97.6157,16.52834,GeoNames cities500 1310460,WGS84,[],,
+1045,Thaton,203,gazetteer candidate,name match,97.37001,16.91867,GeoNames cities500 1292288,WGS84,[],,
+1046,Toungoo,203,approximation,proxy,96.43408,18.94291,GeoNames cities500 1290596,WGS84,[],,
+1047,Vesali,203,unverified point,article locator,85.109,26.0137,W581,unknown,"[""4083.0""]",,
+1048,Launggyet,203,unverified point,article locator,93.242625,20.5448111,W386,unknown,"[""3820.0""]",,
+1049,Phimai,203,gazetteer candidate,name match,102.49473,15.22324,GeoNames cities500 1607716,WGS84,"[""3298.1""]",pol:khmer,pol:khmer
+1050,Angkor,203,approximation,proxy,103.86056,13.36179,GeoNames cities500 1822214,WGS84,"[""3298.1""]",pol:khmer,pol:khmer
+1051,Phnom Penh,203,gazetteer candidate,name match,104.91601,11.56245,GeoNames cities500 1821306,WGS84,"[""3298.1""]",pol:khmer,pol:khmer
+1052,Ayutthaya,203,approximation,proxy,100.57739,14.35167,GeoNames cities500 1607532,WGS84,"[""3028.0""]",,
+1053,Sukhothai,203,gazetteer candidate,name match,99.823,17.00778,GeoNames cities500 1150533,WGS84,"[""2545.0""]",,
+1054,Lavo,203,approximation,proxy,100.65397,14.79808,GeoNames cities500 1609032,WGS84,"[""3028.0""]",,
+1055,Hariphunchai,203,approximation,proxy,99.00745,18.58054,GeoNames cities500 1152468,WGS84,"[""2545.0""]",,
+1056,Chiang Mai,203,gazetteer candidate,name match,98.98468,18.79038,GeoNames cities500 1153671,WGS84,"[""2545.0""]",,
+1057,Chiang Rai,203,gazetteer candidate,name match,99.8325,19.90858,GeoNames cities500 1153669,WGS84,"[""2545.0""]",,
+1058,Luang Prabang,203,gazetteer candidate,name match,102.1525,19.8933,GeoNames cities500 1655559,WGS84,[],,
+1059,Vientiane,203,gazetteer candidate,name match,102.6,17.96667,GeoNames cities500 1651944,WGS84,[],,
+1060,Ta Keo,203,gazetteer candidate,name match,104.78498,10.99081,GeoNames cities500 1821940,WGS84,"[""3298.1""]",pol:khmer,pol:khmer
+1061,Chao Phraya,203,unverified point,multiple article points,100.58972,13.54028,W262,unknown,"[""3028.0""]",,
+1062,Arakan,203,unresolved,synthetic range test only,,,,unknown,,,
+1063,Mrauk U,203,gazetteer candidate,name match,93.19062,20.59,GeoNames cities500 1307658,WGS84,"[""3820.0""]",,
+1064,Palembang,205,gazetteer candidate,name match,104.7458,-2.91673,GeoNames cities500 1633070,WGS84,"[""3198.3""]",pol:srivijaya,pol:srivijaya
+1065,Melayu,205,unresolved,synthetic range test only,,,,unknown,,,
+1066,Jambi,205,approximation,proxy,103.61667,-1.6,GeoNames cities500 1642858,WGS84,"[""3198.3""]",pol:srivijaya,pol:srivijaya
+1067,Dharmasraya,205,unresolved,synthetic range test only,,,,unknown,,,
+1068,Kedah,205,unverified point,article locator,100.36278,6.12833,W365,unknown,"[""3198.8""]",pol:srivijaya,pol:srivijaya
+1069,Patani,205,approximation,proxy,101.25009,6.86814,GeoNames cities500 1607978,WGS84,"[""3198.8""]",pol:srivijaya,pol:srivijaya
+1070,Pasai,205,unresolved,synthetic range test only,,,,unknown,,,
+1071,Temasek,205,approximation,proxy,103.85007,1.28967,GeoNames cities500 1880252,WGS84,[],pol:srivijaya,pol:srivijaya
+1072,Muar,205,gazetteer candidate,name match,102.5689,2.0442,GeoNames cities500 1732869,WGS84,"[""3198.8""]",pol:srivijaya,pol:srivijaya
+1073,Johor,205,approximation,proxy,103.7578,1.4655,GeoNames cities500 1732752,WGS84,"[""3198.8""]",pol:srivijaya,pol:srivijaya
+1074,Malacca,205,approximation,proxy,102.2405,2.196,GeoNames cities500 1734759,WGS84,"[""3198.8""]",pol:srivijaya,pol:srivijaya
+1075,Ayer Keroh,205,approximation,proxy,102.2801,2.2654,GeoNames cities500 1734753,WGS84,"[""3198.8""]",pol:srivijaya,pol:srivijaya
+1076,Nagapattinam,205,unverified point,multiple article points,79.8449,10.7672,W445,unknown,"[""4085.0""]",pol:chola,pol:chola
+1077,Singapore,205,gazetteer candidate,name match,103.85007,1.28967,GeoNames cities500 1880252,WGS84,[],pol:srivijaya,pol:srivijaya
+1078,Medang centres,207,unresolved,synthetic range test only,,,,unknown,,,
+1079,Daha or Kediri,207,unresolved,synthetic range test only,,,,unknown,,,
+1080,Kahuripan,207,gazetteer candidate,name match,108.2281,-7.3471,GeoNames cities500 8024174,WGS84,"[""3492.0""]",,
+1081,Trowulan,207,unverified point,article locator,112.3909833,-7.5418889,W565,unknown,"[""2745.0""]",,
+1082,Singhasari,207,unresolved,synthetic range test only,,,,unknown,,,
+1083,Sunda,207,unresolved,synthetic range test only,,,,unknown,,,
+1084,Sunda Kelapa,207,approximation,proxy,106.84513,-6.21462,GeoNames cities500 1642911,WGS84,"[""3507.0""]",,
+1085,Banten,207,unverified point,article locator,106.25,-6.5,W231,unknown,"[""3507.0""]",,
+1086,Bali,207,unverified point,article locator,115.08806,-8.335,W230,unknown,"[""3669.0""]",,
+1087,Makassar,207,gazetteer candidate,name match,119.43194,-5.14861,GeoNames cities500 1622786,WGS84,[],,
+1088,Brunei,207,approximation,proxy,114.94006,4.89035,GeoNames cities500 1820906,WGS84,[],,
+1089,Sulu,207,approximation,proxy,121.00222,6.05222,GeoNames cities500 1710141,WGS84,[],,
+1090,Cebu,207,approximation,proxy,123.89071,10.31672,GeoNames cities500 1717512,WGS84,[],,
+1091,Tondo,207,unresolved,synthetic range test only,,,,unknown,,,
+1092,Namayan,207,gazetteer candidate,name match,121.0226,14.5783,GeoNames cities500 1698395,WGS84,[],,
+1093,Manila,207,gazetteer candidate,name match,120.9822,14.6042,GeoNames cities500 1701668,WGS84,[],,
+1094,Ternate,207,gazetteer candidate,name match,127.38424,0.79065,GeoNames cities500 1624041,WGS84,[],,
+1095,Tidore,207,unverified point,article locator,127.4,0.683,W554,unknown,[],,
+1096,Medang,207,gazetteer candidate,name match,111.4396,-6.9136,GeoNames cities500 8071048,WGS84,"[""2745.0""]",,
+1097,Kediri,207,gazetteer candidate,name match,112.01667,-7.81667,GeoNames cities500 1640660,WGS84,"[""2745.0""]",,
+1098,Java,207,unverified point,article locator,110.00444,-7.49167,W349,unknown,"[""2745.0""]",,
+1099,Sumatra,207,unverified point,article locator,102.0,0.0,W537,unknown,"[""3198.3""]",pol:srivijaya,pol:srivijaya
+1100,Philippines,207,unverified point,article locator,122.0,13.0,W476,unknown,[],,
+1101,Laguna,207,unresolved,synthetic range test only,,,,unknown,,,
+1102,Batavia,207,approximation,proxy,106.84513,-6.21462,GeoNames cities500 1642911,WGS84,"[""3507.0""]",,
+1103,Awdaghust,212,unverified point,article locator,-10.417,17.417,W223,unknown,[],,
+1104,Koumbi Saleh,212,unverified point,article locator,-7.96861,15.76556,W375,unknown,"[""2984.0""]",pol:ghana_empire,pol:ghana_empire
+1105,Takrur,212,unresolved,synthetic range test only,,,,unknown,,,
+1106,Gao,212,gazetteer candidate,name match,-0.04472,16.27167,GeoNames cities500 2457163,WGS84,[],,
+1107,Timbuktu,212,gazetteer candidate,name match,-3.00742,16.77348,GeoNames cities500 2449067,WGS84,[],,
+1108,Jenne,212,unresolved,synthetic range test only,,,,unknown,,,
+1109,Kano,212,gazetteer candidate,name match,8.51672,12.00012,GeoNames cities500 2335204,WGS84,[],,
+1110,Kanem,212,unresolved,synthetic range test only,,,,unknown,,,
+1111,Bornu,212,unresolved,synthetic range test only,,,,unknown,,,
+1112,Manding,212,unresolved,synthetic range test only,,,,unknown,,,
+1113,Sosso,212,unresolved,synthetic range test only,,,,unknown,,,
+1114,Old Oyo,212,unverified point,article locator,4.3075,8.97472,W461,unknown,[],,
+1115,Ife,212,approximation,proxy,4.56032,7.4824,GeoNames cities500 2338900,WGS84,[],,
+1116,Benin City,212,gazetteer candidate,name match,5.62575,6.33815,GeoNames cities500 2347283,WGS84,[],,
+1117,Elmina,212,gazetteer candidate,name match,-1.35093,5.0847,GeoNames cities500 2301190,WGS84,[],,
+1118,Lalibela,214,gazetteer candidate,name match,39.04756,12.03219,GeoNames cities500 332288,WGS84,"[""3807.0""]",pol:zagwe,pol:zagwe
+1119,Aksum,214,gazetteer candidate,name match,38.72337,14.12109,GeoNames cities500 344420,WGS84,[],,
+1120,Gondar,214,approximation,proxy,37.46667,12.6,GeoNames cities500 336014,WGS84,[],,
+1121,Old Dongola,214,unverified point,article locator,30.74389,18.22306,W460,unknown,[],,
+1122,Qasr Ibrim,214,unverified point,article locator,31.99278,22.64972,W489,unknown,"[""3144.0""]",pol:makuria,pol:makuria
+1123,Faras,214,unverified point,article locator,31.4666,22.2,W299,unknown,"[""3144.0""]",pol:makuria,pol:makuria
+1124,Soba,214,unresolved,synthetic range test only,,,,unknown,,,
+1125,Sennar,214,gazetteer candidate,name match,33.56718,13.56907,GeoNames cities500 367644,WGS84,[],,
+1126,Shewa,214,unverified point,article locator,39.0,9.0,W513,unknown,[],,
+1127,Zeila,214,approximation,proxy,43.4731,11.3539,GeoNames cities500 52078,WGS84,[],,
+1128,Harar,214,gazetteer candidate,name match,42.11815,9.31387,GeoNames cities500 335035,WGS84,[],,
+1129,Makuria,214,unverified point,article locator,30.7425,18.22444,W140,unknown,[],,
+1130,Nobadia,214,unresolved,synthetic range test only,,,,unknown,,,
+1131,Alodia,214,unverified point,article locator,32.68083,15.52389,W141,unknown,"[""2212.0""]",pol:alodia,pol:alodia
+1132,Kongo,214,unresolved,synthetic range test only,,,,unknown,,,
+1133,M’banza-Kongo,214,gazetteer candidate,name match,14.23833,-6.26667,GeoNames cities500 2239520,WGS84,[],,
+1134,Luanda,214,gazetteer candidate,name match,13.23432,-8.83682,GeoNames cities500 2240449,WGS84,[],,
+1135,Ndongo,214,unresolved,synthetic range test only,,,,unknown,,,
+1136,Schroda,214,unverified point,article locator,17.283,52.233,W507,unknown,"[""4026.0"",""4030.0""]",,
+1137,K2,214,unverified point,article locator,76.51333,35.8825,W353,unknown,"[""4091.0""]",,
+1138,Mapungubwe,214,unverified point,article locator,29.23889,-22.1925,W421,unknown,[],,
+1139,Great Zimbabwe,214,approximation,proxy,30.82766,-20.06373,GeoNames cities500 886763,WGS84,[],,
+1140,Sofala,214,unverified point,article locator,34.717,-20.15,W528,unknown,[],,
+1141,Mozambique Island,214,unverified point,article locator,40.73278,-15.03667,W442,unknown,[],,
+1142,Kilwa,214,approximation,proxy,39.5131,-8.9251,GeoNames cities500 157377,WGS84,[],,
+1143,Zanzibar,214,gazetteer candidate,name match,39.19793,-6.16394,GeoNames cities500 148730,WGS84,[],,
+1144,Unguja Ukuu,214,unverified point,article locator,39.3744,-6.317199833,W574,unknown,[],,
+1145,Mombasa,214,gazetteer candidate,name match,39.66359,-4.05466,GeoNames cities500 186301,WGS84,[],,
+1146,Malindi,214,gazetteer candidate,name match,40.11692,-3.21799,GeoNames cities500 187968,WGS84,[],,
+1147,Cape Town,214,gazetteer candidate,name match,18.42322,-33.92584,GeoNames cities500 3369157,WGS84,[],,
+1148,Tenochtitlan,216,approximation,proxy,-99.12766,19.42847,GeoNames cities500 3530597,WGS84,[],,
+1149,Tlatelolco as land or lake separately from foundation traditions,216,unresolved,synthetic range test only,,,,unknown,,,
+1150,Tula,216,approximation,proxy,-99.34398,20.05561,GeoNames cities500 3515064,WGS84,[],,
+1151,Tollan,216,unresolved,synthetic range test only,,,,unknown,,,
+1152,Chichén Itzá,216,gazetteer candidate,name match,-88.56667,20.66667,GeoNames cities500 3530978,WGS84,"[""3879.0""]",,
+1153,Puuc,216,unverified point,article locator,-89.4088667,20.1427278,W486,unknown,"[""3879.0""]",,
+1154,Uxmal,216,unverified point,article locator,-89.77139,20.35944,W577,unknown,"[""3879.0""]",,
+1155,Mayapán,216,gazetteer candidate,name match,-89.21395,20.46839,GeoNames cities500 3523430,WGS84,"[""3879.0""]",,
+1156,Veracruz,216,gazetteer candidate,name match,-96.1429,19.18095,GeoNames cities500 3514783,WGS84,"[""2655.0""]",pol:classic_veracruz,pol:classic_veracruz
+1157,Tututepec,216,approximation,proxy,-97.53063,16.18248,GeoNames cities500 3800514,WGS84,[],,
+1158,Tilantongo,216,approximation,proxy,-97.3396,17.28379,GeoNames cities500 3800912,WGS84,[],,
+1159,Cholula,216,gazetteer candidate,name match,-98.30352,19.06406,GeoNames cities500 3530757,WGS84,[],,
+1160,Culhuacan,216,unresolved,synthetic range test only,,,,unknown,,,
+1161,Azcapotzalco,216,gazetteer candidate,name match,-99.18594,19.48698,GeoNames cities500 3532497,WGS84,[],,
+1162,Tenayuca,216,gazetteer candidate,name match,-102.65799,21.50318,GeoNames cities500 3971782,WGS84,[],,
+1163,Coatlinchan,216,approximation,proxy,-98.87399,19.45057,GeoNames cities500 3518277,WGS84,[],,
+1164,Texcoco,216,approximation,proxy,-98.8815,19.51362,GeoNames cities500 3515715,WGS84,[],,
+1165,Tlacopan,216,unresolved,synthetic range test only,,,,unknown,,,
+1166,Tlaxcala,216,gazetteer candidate,name match,-98.23846,19.31777,GeoNames cities500 3815415,WGS84,[],,
+1167,Tzintzuntzan,216,gazetteer candidate,name match,-101.57764,19.62828,GeoNames cities500 3980828,WGS84,[],,
+1168,Oaxaca,216,gazetteer candidate,name match,-96.72544,17.06025,GeoNames cities500 3522507,WGS84,[],,
+1169,Monte Albán,216,unverified point,article locator,-96.76778,17.04389,W436,unknown,[],,
+1170,Mitla,216,approximation,proxy,-96.36288,16.92168,GeoNames cities500 3518117,WGS84,[],,
+1171,Soconusco,216,unresolved,synthetic range test only,,,,unknown,,,
+1172,Nojpetén,216,approximation,proxy,-89.89941,16.92258,GeoNames cities500 3595725,WGS84,[],,
+1173,K’iche’,216,unresolved,synthetic range test only,,,,unknown,,,
+1174,Tlatelolco,216,approximation,proxy,-99.12766,19.42847,GeoNames cities500 3530597,WGS84,[],,
+1175,Wari,218,unresolved,synthetic range test only,,,,unknown,,,
+1176,Tiwanaku,218,approximation,proxy,-68.67953,-16.55228,GeoNames cities500 3903046,WGS84,[],,
+1177,Cusco,218,gazetteer candidate,name match,-71.96701,-13.53188,GeoNames cities500 3941584,WGS84,[],,
+1178,Chanka,218,unresolved,synthetic range test only,,,,unknown,,,
+1179,Chan Chan,218,unverified point,article locator,-79.07444,-8.10583,W259,unknown,"[""3637.0""]",,
+1180,Sicán,218,unresolved,synthetic range test only,,,,unknown,,,
+1181,Cajamarca,218,gazetteer candidate,name match,-78.50027,-7.16378,GeoNames cities500 3699088,WGS84,[],,
+1182,Quito,218,gazetteer candidate,name match,-78.52495,-0.22985,GeoNames cities500 3652462,WGS84,[],,
+1183,Lima,218,gazetteer candidate,name match,-77.02824,-12.04318,GeoNames cities500 3936456,WGS84,[],,
+1184,Pachacamac,218,unverified point,article locator,-76.90028,-12.25667,W466,unknown,[],,
+1185,Lake Titicaca,218,unverified point,article locator,-69.325,-15.825,W383,unknown,[],,
+1186,Potosí,218,gazetteer candidate,name match,-65.75306,-19.58361,GeoNames cities500 3907584,WGS84,[],,
+1187,Santiago,218,gazetteer candidate,name match,-70.64827,-33.45694,GeoNames cities500 3871336,WGS84,[],,
+1188,Maule,218,gazetteer candidate,name match,-71.68891,-35.52249,GeoNames cities500 3880312,WGS84,[],,
+1189,Mapuche,218,unresolved,synthetic range test only,,,,unknown,,,
+1190,Santo Domingo,220,gazetteer candidate,name match,-69.89232,18.47186,GeoNames cities500 3492908,WGS84,[],,
+1191,La Isabela,220,approximation,proxy,-71.06056,19.81564,GeoNames cities500 3491929,WGS84,[],,
+1192,La Vega,220,gazetteer candidate,name match,-70.53101,19.22031,GeoNames cities500 3509382,WGS84,[],,
+1193,Cuba,220,unverified point,multiple article points,-80.0,22.0,W279,unknown,[],,
+1194,Jamaica,220,gazetteer candidate,name match,-82.16852,22.97559,GeoNames cities500 3556406,WGS84,[],,
+1195,Puerto Rico,220,gazetteer candidate,name match,-55.02147,-26.8089,GeoNames cities500 3429732,WGS84,[],,
+1196,Bahamas,220,unverified point,multiple article points,-77.4,25.0,W227,unknown,[],,
+1197,Lesser Antilles,220,unverified point,article locator,-61.0,14.0,W389,unknown,[],,
+1198,Monte Pascoal,220,unverified point,article locator,-39.407814,-16.895965,W438,unknown,[],,
+1199,Porto Seguro,220,gazetteer candidate,name match,-39.06472,-16.44972,GeoNames cities500 3452640,WGS84,[],,
+1200,Salvador,220,gazetteer candidate,name match,-38.49096,-12.97563,GeoNames cities500 3450554,WGS84,[],,
+1201,Recife,220,gazetteer candidate,name match,-34.88111,-8.05389,GeoNames cities500 3390760,WGS84,[],,
+1202,Rio de Janeiro,220,gazetteer candidate,name match,-43.18223,-22.90642,GeoNames cities500 3451190,WGS84,[],,
+1203,São Vicente,220,gazetteer candidate,name match,-46.39194,-23.96306,GeoNames cities500 3448136,WGS84,[],,
+1204,Amazonia,220,unverified point,article locator,-60.0,-3.0,W205,unknown,[],,
+1205,Marajó,220,unverified point,article locator,-49.583,-0.983,W423,unknown,[],,
+1206,Río de la Plata,220,unverified point,multiple article points,-55.7,-35.1,W496,unknown,[],,
+1207,Buenos Aires,220,gazetteer candidate,name match,-58.37723,-34.61315,GeoNames cities500 3435910,WGS84,[],,
+1208,Onondaga,222,unresolved,synthetic range test only,,,,unknown,,,
+1209,Stadacona,222,approximation,proxy,-71.21454,46.81228,GeoNames cities500 6325494,WGS84,[],,
+1210,Hochelaga,222,approximation,proxy,-73.58781,45.50884,GeoNames cities500 6077243,WGS84,[],,
+1211,Cahokia,222,gazetteer candidate,name match,-90.19011,38.57088,GeoNames cities500 4234969,WGS84,[],,
+1212,Moundville,222,gazetteer candidate,name match,-87.63001,32.99762,GeoNames cities500 4077349,WGS84,[],,
+1213,Mesa Verde,222,gazetteer candidate,name match,-114.73107,33.60586,GeoNames cities500 5372433,WGS84,[],,
+1214,Chaco Canyon,222,unverified point,article locator,-107.96,36.06,W256,unknown,"[""3164.0""]",,
+1215,Boston,222,gazetteer candidate,name match,-71.05977,42.35843,GeoNames cities500 4930956,WGS84,[],,
+1216,New York,222,approximation,proxy,-74.00597,40.71427,GeoNames cities500 5128581,WGS84,[],,
+1217,Jamestown,222,unresolved,synthetic range test only,,,,unknown,,,
+1218,St Augustine,222,approximation,proxy,-81.31452,29.89469,GeoNames cities500 4170894,WGS84,[],,
+1219,Newfoundland,222,unverified point,article locator,-60.0,53.23,W454,unknown,[],,
+1220,Cape Breton,222,unverified point,article locator,-60.67,46.295,W249,unknown,[],,
+1221,New Amsterdam,222,approximation,proxy,-74.00597,40.71427,GeoNames cities500 5128581,WGS84,[],,
+1222,Québec,222,gazetteer candidate,name match,-71.21454,46.81228,GeoNames cities500 6325494,WGS84,[],,
+1223,Philadelphia,222,unverified point,article locator,-75.1636,39.9528,W475,unknown,[],,
+1224,L’Anse aux Meadows,224,unverified point,article locator,-55.53333,51.59639,W404,unknown,"[""4095.0""]",,
+1225,Helluland,224,unresolved,synthetic range test only,,,,unknown,,,
+1226,Markland,224,unresolved,synthetic range test only,,,,unknown,,,
+1227,Vinland,224,unresolved,synthetic range test only,,,,unknown,,,
+1228,and Labrador,224,unresolved,synthetic range test only,,,,unknown,,,
+1229,Greenland,224,approximation,proxy,-51.72157,64.18347,GeoNames cities500 3421319,WGS84,"[""4095.5""]",,
+1230,Brattahlíð,224,unresolved,synthetic range test only,,,,unknown,,,
+1231,Hvalsey,224,unverified point,article locator,-45.78278,60.82861,W338,unknown,[],,
+1232,Garðar,224,unresolved,synthetic range test only,,,,unknown,,,
+1233,Sandnæs,224,unverified point,article locator,-50.17556,64.24361,W501,unknown,"[""4095.5""]",,
+1234,Labrador,224,unverified point,article locator,-62.0,54.0,W379,unknown,[],,
+1235,Hawaiʻi,226,approximation,proxy,-155.09073,19.72991,GeoNames cities500 5855927,WGS84,[],,
+1236,Tonga,226,approximation,proxy,-175.20114,-21.13683,GeoNames cities500 4032402,WGS84,[],,
+1237,Samoa,226,approximation,proxy,-171.76666,-13.83333,GeoNames cities500 4035413,WGS84,[],,
+1238,Fiji,226,approximation,proxy,178.42531,-18.13683,GeoNames cities500 2198148,WGS84,[],,
+1239,Tahiti,226,approximation,proxy,-149.56843,-17.5347,GeoNames cities500 4033936,WGS84,[],,
+1240,Marquesas,226,unverified point,article locator,-139.6,-8.9,W425,unknown,[],,
+1241,Rapa Nui,226,approximation,proxy,-109.42438,-27.15253,GeoNames cities500 4030754,WGS84,[],,
+1242,Wairau Bar,226,approximation,proxy,173.9528,-41.51603,GeoNames cities500 6243926,WGS84,[],,
+1243,New Guinea,226,unverified point,article locator,142.0,-6.0,W453,unknown,[],,
+1244,Sydney,226,gazetteer candidate,name match,151.20732,-33.86785,GeoNames cities500 2147714,WGS84,[],,
+1245,Tasmania,226,unverified point,ambiguous,147.32941,-42.87936,GeoNames cities500 2163355,WGS84,[],,

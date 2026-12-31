@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**30 December 2026 · Folio 1.2489 · ongoing.** 18,793 terms, 626 complete, 425 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2490 · ongoing.** 18,793 terms, 626 complete, 425 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -1418,3 +1418,7 @@ Of 18,793 entries, 624 are complete, 427 in research, 194 blocked and 17,548 scr
 Both popups and cards passed on phone and desktop in both themes, with nine open references for the two definitions and eight supporting rows checked both ways. Across 1.2483–1.2489 the 22 definitions cite 91 open references and have 14 heading dates and 21 illustrations. All 67 date and detail rows on the 20 paired cards passed explicit and inferred citation checks. The register keeps 493 batches and the Wikipedia register has 13,771 links among 15,982 cards. There are 2,379 inferred citation gaps and 1,872 in the reader, compared with 2,409 and 1,903 on main f2f67de70. PR runs 52847613460 and 52850029612 failed the date ceiling and difficulty checks with the other nine jobs cancelled in each.
 
 Of 18,793 entries, 626 are complete, 425 in research, 194 blocked and 17,548 screened only. Objects have 509 complete, 309 in research and 208 screened only. Restored 346 approvals with 551 reassessments left, including 126 blocked. Next in object-011 (19 complete, 20 in research and 1 screened only) are Mars (planet), Martian surface and Mask of Sargon.
+
+**31 December 2026 · 1.2490 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Main through 6f2a3fce9.** Integrated the date questions from #1309 and the Atlas year 1000 changes from #1310. Kept both sets of changelog entries and regenerated the places report. The 1.2489 reader check covered all 1,245 reviewed entries on desktop and phone, with 687 dates and 8,816 citation markers at each width. All 237 date and detail rows on the 72 cards paired with the 86 reassessments since Baekje and the additional Amber card passed both citation checks. The next entry remains Mars (planet) in object-011.
+
+The report was rebuilt with `--keep-existing` to retain places referenced by `place-years.json`. All 26,338 History and Science date questions passed with study and phone checks. In PR run 52852928979 all 26 failing browser suites, the phone year labels, citation ceiling and difficulty flags also failed on main f2f67de70 in run 52840078116. Main additionally failed test-atlas-fallbacks and the frame gate.
