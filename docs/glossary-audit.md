@@ -217,6 +217,10 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
+### World History 901–1000 · 1.2467
+
+The combined audit of `wh-901`–`wh-1000` rewrote 74 paired entries to three to five sentences and 100–120 words, each with at least three works, and gave a date to those that could carry one. The register was regenerated after its list of changes had been inspected: only entries paired with these cards. All of them stay screened only, because no individual entry review was done. The stale review of *Jupiter (planet)* was there on main before. The card records are in `docs/full-audits/wh-901-1000.md`.
+
 ### History cards · 1.2248
 
 Added Aguada Fénix, Cassava, Ankh and Bucephalus to the register and linked the singular “squash” to the plant. The Maya civilisation card now shades the region. The glossary no longer shows a point in Egypt for this civilisation, as the Egyptian official Maya and the civilisation have conflicting coordinates. Thebes gives geographic context for Nebamun’s tomb on the card only. The tomb’s exact site remains unknown. The Mayflower card maps the approximate 1620 voyage. Rechecked its link to the glossary entry and retained the existing illustration and prose.
