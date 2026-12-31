@@ -992,7 +992,7 @@ Filled batch by batch, from the source each row names.
 | Arab Spring: Bouazizi sets himself on fire / Ben Ali falls / Mubarak resigns / Morsi removed / Rabaa killings / Assad overthrown | 17 December 2010 / 14 January 2011 / 11 February 2011 / 3 July 2013 / 14 August 2013 / 8 December 2024 CE | Lotan et al. 2011; Human Rights Watch 2014; SWP 2025 (`wh-997`) |
 | Climate change: Foote / Tyndall / Arrhenius / Keeling / Paris Agreement adopted / second withdrawal of the United States in effect | 1856 / 1859 / 1896 / 1960 / 12 December 2015 / 27 January 2026 CE | Weart 2026; Paris Agreement 2015; Harvard EELP 2026 (`wh-998`) |
 | COVID-19 pandemic: reported to WHO / emergency declared / called pandemic / emergency ended | 31 December 2019 / 30 January 2020 / 11 March 2020 / 5 May 2023 CE | Independent Panel 2021; WHO 2023 (`wh-999`) |
-| Anthropocene: start proposed / term launched / rejected as an epoch | 1952 / 2000 / 4 March 2024 CE | the working group; Crutzen and Stoermer; Rull 2025 (`wh-1000`) |
+| Anthropocene: start proposed / term launched / rejected as an epoch / rejection ratified | 1952 / 2000 / 4 March 2024 / 20 March 2024 CE | the working group; Crutzen and Stoermer; Colombo 2026 (`wh-1000`) |
 
 ## Chronology pins
 
