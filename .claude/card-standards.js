@@ -101,7 +101,10 @@ const UNSUPPORTED_DAYS = {
   "jp-252": { birth: "26 November 1288" },  // Dec 2026: the day (Shōō 1/11/2) is printed only by lists and wikis; the opened sources give 1288
   "jp-253": { birth: "18 August 1305" },  // Dec 2026: likewise (Kagen 3/7/27); the opened sources give 1305
   "jp-285": { birth: "19 November 1464" },  // Dec 2026: likewise (Kanshō 5/10/20); the opened sources give 1464
-  "jp-089": { birth: "22 September 701 CE" }  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
+  "jp-089": { birth: "22 September 701 CE" },  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
+  "ru-260": { birth: "7 May 1605" },  // Dec 2026: only wikis print the 7th, church lives give 24 May or 3 June; the opened biography says May 1605
+  "ru-265": { "timeline from": "1668-06-22" },  // Dec 2026: no opened source prints the day, and they differ (autumn 1668; troops on the island only in July 1669)
+  "ru-284": { "timeline from": "1698-06-06" }  // Dec 2026: no opened source prints the day the four regiments mutinied; a sermon of the time puts the march between 5 and 11 June
 };
 function lostPrecision(before, after) {
   const findings = [];
@@ -115,6 +118,7 @@ function lostPrecision(before, after) {
   }
   for (const k of ["at", "from", "to"]) {
     if (!before.timeline?.[k] || !after.timeline?.[k]) continue;
+    if (UNSUPPORTED_DAYS[after.id]?.["timeline " + k] === before.timeline[k]) continue;
     if (String(before.timeline[k]).startsWith(after.timeline[k] + "-")) {
       findings.push(["D.precision", "timeline " + k + " was " + before.timeline[k] + ", now " + after.timeline[k]]);
     }

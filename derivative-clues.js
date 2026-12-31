@@ -2156,8 +2156,10 @@
     }
     if (id === "ru-138" && label === "Grand prince") return `A rival from Suzdal held the title at first, but a new khan made ${term} grand prince of Vladimir in ${blank}.`;
     if (id === "ru-234") {
-      if (label === "Start") return `The ${term} began in ${blank} when King Sigismund used Tsar Vasily Shuisky’s alliance with Sweden as a reason to intervene in Russia.`;
-      if (label === "End") return `The Truce of Deulino ended the ${term} in ${blank}, leaving Smolensk and other captured towns in the hands of the Polish–Lithuanian Commonwealth.`;
+      if (label === "Siege begins") return `King Sigismund III of Poland opened the ${term} on ${blank}, when his army began a siege that would last for more than a year and a half.`;
+      if (label === "In Moscow") return `During the ${term}, a Polish garrison held the Kremlin in ${blank}, until hunger and a Russian militia forced it to surrender.`;
+      if (label === "Smolensk falls") return `In the ${term}, the fortress of Smolensk fell to a storming party on ${blank}, about 20 months after the siege began.`;
+      if (label === "Truce of Deulino") return `The Truce of Deulino ended the fighting of the ${term} on ${blank}, leaving Smolensk and other captured towns to the Polish–Lithuanian Commonwealth.`;
     }
     if (id === "us-446" && label === "First captives") return `The first recorded captives in the history of ${term} were 22 Africans landed on Manhattan on ${blank} by a Dutch West India Company ship.`;
     if (id === "us-670" && label === "Ended by") return `The drought of the ${blank} discredited the belief that ${term} as crops failed and settlers abandoned parts of the High Plains.`;
