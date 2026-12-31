@@ -2844,7 +2844,6 @@ window.GLOSSARY = {
 "Toraijin": "",
 "Kanji": "",
 "Inariyama_sword": "",
-"Kofun_aristocracy": "",
 "Terminal_Kofun_period": "",
 "Five_kings_of_Wa": "",
 "Asuka_period": "",
@@ -19140,7 +19139,9 @@ window.GLOSSARY = {
 "Legacy_of_Kievan_Rus'": "",
 "Jōmon_burial": "",
 "Yayoi_people": "",
-"Book_of_the_Later_Han": ""
+"Book_of_the_Later_Han": "",
+"Introduction_of_Buddhism_to_Japan": "",
+"Kabane": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -20291,16 +20292,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Horse-rider_theory": "proposed 1948",
 "Baekje": "to 660 CE",
 "Toraijin": "c. 5th – 7th century CE",
-"Kanji": "adopted c. 400 – 500 CE",
-"Inariyama_sword": "inscribed c. 471 CE",
-"Kofun_aristocracy": "c. 400 – 600 CE",
-"Terminal_Kofun_period": "c. 550 – 710 CE",
+"Kanji": "In Japan from the 5th century CE",
+"Inariyama_sword": "Probably 471 CE",
+"Terminal_Kofun_period": "c. 600 – 700 CE",
 "Five_kings_of_Wa": "421 – 478 CE",
 "Asuka_period": "592 – 710 CE",
 "Asukadera": "588 – 596 CE",
-"Mononobe_clan": "destroyed 587 CE",
-"Soga_clan": "c. 530 – 645 CE",
-"Prince_Shōtoku": "regent 593 – 621 CE",
+"Mononobe_clan": "defeated 587 CE",
+"Soga_clan": "536 – 645 CE (in power)",
+"Prince_Shōtoku": "574 – 622 CE",
 "Seventeen-article_constitution": "604 CE",
 "Hōryū-ji": "founded c. 601 – 607 CE",
 "Kenzuishi": "600 – 614 CE",
@@ -28208,7 +28208,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yayoi_chiefdom": "Leaders appear c. 200 – 100 BCE",
 "Yayoi_warfare": "c. 900 BCE – 250 CE",
 "Book_of_the_Later_Han": "written in the first half of the 5th century CE",
-"Yamatai_debate": "Argued for more than 280 years"
+"Yamatai_debate": "Argued for more than 280 years",
+"Introduction_of_Buddhism_to_Japan": "538 or 552 CE",
+"Kabane": "5th century CE – 1872"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29931,9 +29933,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Daisenryō_Kofun": ["Daisenryo Kofun","Daisen Kofun","Nintoku-tenno-ryo Kofun"],
 "Haniwa": ["haniwa figure","haniwa figures"],
 "Uji_(clan)": ["uji","Uji clan","Japanese clans (uji)","ujizoku"],
-"Inariyama_sword": ["Inariyama Sword"],
+"Inariyama_sword": ["Inariyama Sword","Inariyama tekken","Kinsakumei tekken"],
 "Asukadera": ["Hōkō-ji"],
-"Prince_Shōtoku": ["Shōtoku Taishi","Umayado"],
+"Prince_Shōtoku": ["Shōtoku Taishi","Umayado","Prince Shotoku","Shotoku Taishi"],
 "Hōryū-ji": ["Horyuji"],
 "Kenzuishi": ["embassies to Sui"],
 "Empress_Suiko": ["Suiko"],
@@ -41571,7 +41573,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Book_of_the_Later_Han": ["Hou Han shu","Hou Hanshu","Houhanshu","History of the Later Han","Gokanjo"],
 "Horse-rider_theory": ["horserider theory","horse rider theory","horse-rider hypothesis","kiba minzoku theory","horse-riding-race theory"],
 "Baekje": ["Paekche","Kudara","Baekche","Kingdom of Baekje"],
-"Toraijin": ["kikajin","torai-jin","immigrants to ancient Japan"]
+"Toraijin": ["kikajin","torai-jin","immigrants to ancient Japan"],
+"Asuka_period": ["Asuka era"],
+"Introduction_of_Buddhism_to_Japan": ["introduction of Buddhism to Japan","Bukkyō kōden","Bukkyo koden"],
+"Mononobe_clan": ["Mononobe","Mononobe no uji"],
+"Soga_clan": ["Soga","Soga no uji"],
+"Kanji": ["kanji","Chinese characters in Japanese","Japanese kanji"],
+"Kabane": ["kabane","Kabane system","Uji-kabane system","Yakusa no kabane"],
+"Terminal_Kofun_period": ["Final Kofun period","Shūmatsuki Kofun period","End of the Kofun period"],
+"Five_kings_of_Wa": ["five kings of Wa","Five Kings of Wa","Wa no goō","San, Chin, Sai, Kō and Bu"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44791,11 +44801,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Horse-rider_theory": ["theory","history","japan","korea","kofun period"],
 "Baekje": ["state","history","korea","japan","asia"],
 "Toraijin": ["people","history","japan","korea","migration"],
-"Kanji": ["concept","writing","language","japan","china"],
-"Inariyama_sword": ["object","history","writing","japan","kofun period"],
-"Kofun_aristocracy": ["concept","history","society","japan","kofun period"],
+"Kanji": ["concept","writing","history","japan","china"],
+"Inariyama_sword": ["object","history","japan","kofun period","writing"],
 "Terminal_Kofun_period": ["era","history","japan","kofun period"],
-"Five_kings_of_Wa": ["people","history","diplomacy","japan","china"],
+"Five_kings_of_Wa": ["people","history","japan","china","diplomacy"],
 "Asuka_period": ["era","history","japan","buddhism","politics"],
 "Asukadera": ["building","history","religion","japan","buddhism"],
 "Mononobe_clan": ["institution","history","japan","warfare","buddhism"],
@@ -61089,7 +61098,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Legacy_of_Kievan_Rus'": ["concept","historiography","history","kievan rus","russia","ukraine","belarus"],
 "Jōmon_burial": ["practice","religion","archaeology","japan"],
 "Yayoi_people": ["people","archaeology","prehistory","japan"],
-"Book_of_the_Later_Han": ["text","history","china","japan"]
+"Book_of_the_Later_Han": ["text","history","china","japan"],
+"Introduction_of_Buddhism_to_Japan": ["event","history","religion","japan","buddhism"],
+"Kabane": ["concept","title","history","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -1529,11 +1529,12 @@
   "Wright": "NOMATCH: different person sharing surname"
  },
  "us-851": {
-  "James Franck": "ACTOR: chairman of the committee of project scientists that wrote the report of 11 June 1945",
-  "Franck": "ACTOR: chairman of the committee of project scientists that wrote the report of 11 June 1945"
+  "Compton": "ACTOR: participant or witness, not scholar",
+  "Lawrence": "ACTOR: participant or witness, not scholar",
+  "Bard": "ACTOR: participant or witness, not scholar"
  },
  "us-853": {
-  "Stimson": "ACTOR: Henry Stimson, the secretary of war who defended the bombings in 1947"
+  "Hersey": "ACTOR: participant or witness, not scholar"
  },
  "us-858": {
   "Kennan": "ORIGINATOR: coined, wrote or devised the answer term"
@@ -2348,6 +2349,13 @@
  },
  "us-753": {
   "García": "ACTOR: Calixto García, the commander of the Cuban rebels at Santiago in 1898"
+ },
+ "us-851": {
+  "James Franck": "ACTOR: chairman of the committee of project scientists that wrote the report of 11 June 1945",
+  "Franck": "ACTOR: chairman of the committee of project scientists that wrote the report of 11 June 1945"
+ },
+ "us-853": {
+  "Stimson": "ACTOR: Henry Stimson, the secretary of war who defended the bombings in 1947"
  },
  "us-857": {
   "Lippmann": "ACTOR: Walter Lippmann, the newspaper columnist who attacked containment in 1947"
