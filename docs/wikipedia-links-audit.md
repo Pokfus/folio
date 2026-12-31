@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12102 | the title is the article |
-| `redirect-variant` | 655 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12107 | the title is the article |
+| `redirect-variant` | 652 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1165 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1164 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 326 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
-| `none` | 1861 | nothing matched; no link |
+| `none` | 1860 | nothing matched; no link |
 
-**14061 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14062 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1165)
+## Redirected to a differently named article — check each (1164)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -542,7 +542,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-091` **Great Buddha of Nara** → [Tōdai-ji](https://en.wikipedia.org/wiki/T%C5%8Ddai-ji) (from `Great Buddha of Nara`)
 - `jp-095` **Ganjin** → [Jianzhen](https://en.wikipedia.org/wiki/Jianzhen) (from `Ganjin`)
 - `jp-100` **Emperor Jinmu** → [Emperor Jimmu](https://en.wikipedia.org/wiki/Emperor_Jimmu) (from `Emperor Jinmu`)
-- `jp-131` **kentoshi** → [Japanese missions to Tang China](https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China) (from `Kentōshi`)
 - `jp-151` **nikki bungaku** → [Poetic diary](https://en.wikipedia.org/wiki/Poetic_diary) (from `Nikki bungaku`)
 - `jp-187` **Later Three-Year War** → [Gosannen War](https://en.wikipedia.org/wiki/Gosannen_War) (from `Later Three-Year War`)
 - `jp-231` **Great Buddha of Kamakura** → [Kōtoku-in](https://en.wikipedia.org/wiki/K%C5%8Dtoku-in) (from `Great Buddha of Kamakura`)
@@ -1827,7 +1826,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1861)
+## No article found (1860)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2719,7 +2718,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-124` **Kiroku Shoen Kenkeijo**
 - `jp-125` **zuryo** — search suggests `Kokushi (official)`
 - `jp-126` **kebiishi** — search suggests `Emperor Saga`, `Emakimono`, `Taira no Masakado`, `In a Grove`, `Hasebe Nobutsura`
-- `jp-127` **nenju gyoji** — search suggests `Buddhism in Japan`, `Takamikura`, `Tenpō Reforms`, `International Research Center for Japanese Studies`, `Ishi (chair)`
 - `jp-129` **katatagae** — search suggests `Konjin`, `Japanese folklore`, `Onmyōdō`, `Guardians of the directions`, `The Lives of John Lennon`
 - `jp-132` **kokufu bunka** — search suggests `Shinden-zukuri`, `Japanese literature`, `Japanese clothing`, `Japanese architecture`, `Heian period`
 - `jp-141` **nyobo** — search suggests `Nyōbō kotoba`, `List of legendary creatures (U)`, `Japanese cuisine`, `Folktales from Japan`, `Kitsune`
