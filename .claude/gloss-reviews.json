@@ -17348,7 +17348,7 @@
   "Jupiter_analogue": {
     "reviewedOn": "2026-12-26",
     "digest": "c80237afa8c9b678861d",
-    "cardDigest": "73e0bd1b419eb8ed0a45",
+    "cardDigest": "89741849bb6cc825c851",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -19286,7 +19286,7 @@
   "Meteoroid": {
     "reviewedOn": "2026-12-29",
     "digest": "fbeaa610a97233d8fedf",
-    "cardDigest": "34fae5816c61eeef3749",
+    "cardDigest": "97a7c9e98e8f1fca30e1",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -31184,7 +31184,7 @@
   "Sun": {
     "reviewedOn": "2026-12-29",
     "digest": "864311af06c2056c1c09",
-    "cardDigest": "910f3cbdce5f8af67602",
+    "cardDigest": "01a3d95ecb0d2e380dc0",
     "status": "research",
     "action": "improved",
     "description": "improved",

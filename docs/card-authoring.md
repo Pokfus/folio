@@ -85,8 +85,14 @@ exists).
 
 ### Tables, pictures and references
 
-Every difficulty gets a table. A cited `example.table` with `head` and `rows` takes precedence over the live
-comparison with related cards. Verify the result. Inspect candidates from `review-card-images.js` and follow
+Every difficulty gets a table. A cited `example.table` with `head` and `rows` takes precedence.
+Otherwise the card displays a short history from its own cited background and date line. Review the result.
+When it misses key events or the dates are sparse, write a table with `example.label` set to `History`,
+column headings `Date or period` and `Development`, and at least two cited rows in chronological order.
+Use documented stages when dates are unknown. Distinguish publication years from the events studied.
+Run `node .claude/test-card-standards.js` to check coverage across the collection.
+
+Inspect candidates from `review-card-images.js` and follow
 `docs/combined-audit.md` for alternate sources and image review. Every source must have a reference on the card.
 Reindex remaining markers, including dates, family, tables and overview, when removing an entry.
 

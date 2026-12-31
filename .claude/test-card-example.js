@@ -4,7 +4,7 @@
    note }) is drawn by cardExampleHTML as `.card-example`:
    · phi-049 has the section, labelled "Example", with a header row and four body rows of T/F;
    · it stands AFTER the Background fold and BEFORE the sources;
-   · a card without the field (phi-022) compares related terms;
+   · cards without authored tables tell the history of the topic, with sources and row headings;
    · on a phone the table never widens the page (it scrolls inside `.ex-scroll`);
    · a table wider than its box starts at the box's LEFT edge, so all of it can be scrolled to (2026-12-15: a centring
      flex box left the left half unreachable), and a narrow one is still centred.
@@ -56,9 +56,22 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       check("...and a narrow table (phi-049) is still centred", c <= 2, String(c));
     }
     const n = await open(page, "phi-022");
-    check("phi-022 compares terms without an authored example", n.has && n.rows.length >= 2 && n.pageFits && n.afterBg && n.beforeSrc);
-    const gr = await open(page, "gr-579");
-    check("a higher difficulty history card has a table and linked comparisons", gr.has && gr.rows.length >= 2 && gr.pageFits && await page.locator(".card-compare [data-kin]").count() > 0);
+    check("history follows Background and precedes sources", n.label === "History" && n.pageFits && n.afterBg && n.beforeSrc);
+    check("phi-022 traces the idea from Aristotle to present usage", n.rows[0].includes("Aristotle") && n.rows.at(-1).includes("Present day"));
+    for (const [id, first, last] of [
+      ["gr-579", "Background", "Later accounts"], ["gr-001", "3100", "1050 BC"],
+      ["astro-207", "1066", "1986"], ["wh-016", "million years ago", "1934"]
+    ]) {
+      const t = await open(page, id);
+      check(id + " shows a history table", t.label === "History" && t.head.join("/") === "Date or period/Development" &&
+        t.rows.length >= 2 && t.rows[0].includes(first) && t.rows.at(-1).includes(last), t.rows?.length + " rows");
+      const history = page.locator(".card-history");
+      check(id + " has row headers, footnotes and no peer links", await history.locator('tbody th[scope="row"]').count() === t.rows.length &&
+        await history.locator("tbody tr:has(.fn[data-fn])").count() === t.rows.length && !await history.locator("[data-kin]").count());
+      check(id + " fits without horizontal scrolling", t.pageFits && await history.locator(".ex-scroll").evaluate(el => el.scrollWidth <= el.clientWidth + 1));
+    }
+    const research = await open(page, "gr-138");
+    check("dates of research are marked as publication years", research.label === "History of research" && research.head[0] === "Published");
     await page.close();
   }
   check("no page errors", !errs.length, errs.slice(0, 3).join(" | "));

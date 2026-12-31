@@ -53448,50 +53448,186 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
   }
   document.addEventListener("click", langPromoClick);
-  // Every curated card has a table. For a card without an authored breakdown, compare
-  // neighbours in its own deck. Read their live data rows so edits never go stale.
-  function cardComparisonHTML(c) {
-    if (!c || !c.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
-    const ids = new Set(cardLeaves(c.id).flatMap((leaf) => leaf.cardIds || []));
-    if (ids.size < 3) relatedCards(c.id, 4).forEach((r) => ids.add(r.id));
-    const peers = Array.from(ids, cardById).filter((o) => o && o.id !== c.id);
-    const text = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
-    const name = (o) => text(o.answerText || o.answer);
-    const bg = text(c.abstract).toLowerCase();
-    const ranked = peers.map((o) => {
-      const term = name(o).toLowerCase();
-      const mentioned = term.length >= 4 && bg.includes(term);
-      return { o, score: cardKinship(c, o) + (mentioned ? 10 : 0), distance: Math.abs(c.num - o.num) };
-    }).sort((a, b) => b.score - a.score || a.distance - b.distance);
-    const group = [c, ...ranked.slice(0, 3).map((r) => r.o)];
-    const entries = group.map((o) => {
-      const rows = dateLineRows(o).filter((r) => r.label);
-      if (!rows.length && Array.isArray(o.facts)) {
-        for (const f of o.facts) if (Array.isArray(f)) rows.push({ label: f[0], value: f[1] });
-      }
-      return rows;
-    });
-    const shared = entries[0].filter((r) => entries.every((rows) => rows.some((v) => v.label === r.label))).slice(0, 2);
-    const cell = (r) => '<b>' + esc(text(r.label)) + '</b><br>' + esc(text(r.value));
-    const byTerm = group.length > 1;
-    const heads = byTerm ? ["Term", ...(shared.length === 2 ? shared.map((r) => r.label) : ["Key facts"])] : ["Feature", "Detail"];
-    const body = byTerm ? group.map((o, i) => {
-      const title = i ? '<button type="button" class="compare-link" data-kin="' + esc(o.id) + '">' + esc(name(o)) + '</button>' : esc(name(o));
-      const rows = entries[i];
-      const facts = shared.length === 2 ? shared.map((r) => esc(text(rows.find((v) => v.label === r.label).value)))
-        : [rows.length ? rows.slice(0, 2).map(cell).join("<br>") : esc(text(o.category || (o.tags || []).join(", ")))];
-      return '<tr><th scope="row">' + title + '</th><td>' + facts.join("</td><td>") + '</td></tr>';
-    }).join("") : entries[0].map((r) => '<tr><th scope="row">' + esc(text(r.label)) + '</th><td>' + esc(text(r.value)) + '</td></tr>').join("");
-    if (!body) return "";
-    return '<div class="card-example card-compare"><span class="label">' + (byTerm ? "Compare related terms" : "Key facts") +
-      '</span><div class="ex-scroll"><table class="ex-table"><thead><tr>' +
-      heads.map((h) => '<th scope="col">' + esc(text(h)) + '</th>').join("") + '</tr></thead><tbody>' + body + '</tbody></table></div></div>';
+  // A chronology belongs to one card. Keep a complete claim and its footnotes
+  // together, including qualifications and competing dates in the same sentence.
+  function historyDate(text) {
+    for (const match of text.matchAll(WORLD_DATE_RX)) {
+      let raw = match[0];
+      const before = text.slice(0, match.index), after = text.slice(match.index + raw.length);
+      // The practice matcher also sees prose here. A measurement, catalogue
+      // number or fraction of a larger figure is not a historical milestone.
+      if (/\b(?:NGC|IC|BD|HD|Kepler|Messier|ISO|Route|Highway|Flight|Catalogue|number|model|Series|Form|Act No\.|Resolution|Order|Code|Pulsar|J|Article)[- ]$/i.test(before)
+        || /\d[.,:]$/.test(before) || /^(?:[.,]\d|%|\s*(?:km|kg|miles?|metres?|feet|kilometres?|light[- ]years?|tonnes?|people|men|soldiers|ships|years?|million|billion|times|degrees|square|hectares)\b)/i.test(after)) continue;
+      // If an era is shared across two periods, take it from the second.
+      // An unqualified prehistoric millennium cannot be sorted as a future year.
+      if (raw.endsWith("millennium") && /^ and [^.]{0,50}millennium BCE/.test(after)) raw += " BCE";
+      const era = /\bBCE\b/.test(raw);
+      const century = /^\D*?(\d{1,2})(?:st|nd|rd|th).*?\b(centur\w+|millennium)/.exec(raw);
+      const factor = century && century[2] === "millennium" ? 1000 : 100;
+      const years = cardYears({ answerDate: raw.replace(/(\d)s\b/g, "$1").replace(/\b(and|or|to)\b/g, "–") });
+      const year = century ? (era ? -Number(century[1]) : Number(century[1]) - 1) * factor
+        : years.length ? years[0] : null;
+      if (!Number.isFinite(year) || year > new Date().getFullYear()) continue;
+      const calendarYear = year + (/years? ago$/.test(raw) ? new Date().getFullYear() : /BP$/.test(raw) ? 1950 : 0);
+      const month = TL_MONTHS.indexOf(raw.match(/[A-Z][a-z]+(?= \d)/)?.[0]) + 1;
+      const day = month ? Number(/^(\d{1,2})[ –—-]/.exec(raw)?.[1] || 0) : 0;
+      const qualifier = before.match(/\b(about|around|roughly|approximately|at least|more than|nearly|before|after|by|until|since) $/i);
+      const date = (qualifier ? qualifier[0] : "") + raw;
+      return { date: date.startsWith("c. ") ? date : date[0].toUpperCase() + date.slice(1), year, order: calendarYear * 10000 + month * 100 + day };
+    }
+    return null;
   }
+
+  function cardHistoryRows(c) {
+    const plain = s => s.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ")
+      .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
+    const sources = cardSources(c);
+    const claims = [];
+    for (const [, body, marks] of (c.abstract || "").matchAll(/([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g)) {
+      const text = plain(body);
+      const nums = Array.from(marks.matchAll(/data-fn="(\d+)"/g), m => +m[1]).filter(n => n > 0 && n <= sources.length);
+      if (!text || !nums.length) continue;
+      // A footnote may be attached to a clause in the middle of a sentence.
+      const prev = claims.at(-1);
+      if (prev && /^[,;:]|^[a-z]/.test(text)) {
+        prev.text += (/^[,;:]/.test(text) ? "" : " ") + text;
+        prev.nums = [...new Set([...prev.nums, ...nums])];
+        if (!prev.date) Object.assign(prev, historyDate(text));
+      } else claims.push({ text, nums, ...historyDate(text) });
+    }
+    const rows = claims.filter(r => r.date);
+    // Keep distinct full dates in the same year. Prefer the actual event
+    // over a bare year and an abbreviated label from the data section.
+    if (rows.length < 5 && c.answerDate) {
+      for (const r of dateLineRowCites(c, c.answerDate)) {
+        if (!r.nums.length) continue;
+        const value = plain(r.value), label = plain(r.label), when = historyDate(value);
+        if (!when || rows.some(row => row.order === when.order || (row.year === when.year && when.order === when.year * 10000))) continue;
+        // A date line with an explicit era can identify an otherwise
+        // ambiguous short year in the cited account (e.g. "in 882").
+        const event = when.year > 0 && when.year < 1000 && / CE$/.test(when.date) &&
+          claims.find(rec => !rec.date && rec.nums.some(n => r.nums.includes(n)) &&
+            new RegExp("\\b(?:in|by|of|from|until|after|before) " + when.year + "\\b").test(rec.text));
+        if (event) {
+          Object.assign(event, when);
+          rows.push(event);
+          continue;
+        }
+        if (/^(date|period|year|when|time|gregorian|julian)$/i.test(label)) {
+          // A full date often repeats the year of the opening sentence.
+          const same = rows.find(row => row.year === when.year && /^(?:\d+)(?: B?CE)?$/.test(row.date));
+          if (same && when.order !== same.order && !/[–—]/.test(when.date)) {
+            Object.assign(same, when, { nums: [...new Set([...same.nums, ...r.nums])] });
+          }
+          continue;
+        }
+        const rest = value.toLowerCase().startsWith(when.date.toLowerCase()) ? value.slice(when.date.length).replace(/^[, ]+/, "") : value;
+        if (label && !rows.some(row => row.year === when.year && row.date.includes(when.date))) {
+          rows.push({ ...when, text: label + (rest ? " — " + rest : ""), nums: r.nums });
+        }
+      }
+    }
+    const unique = rows.filter((row, i) => rows.findIndex(r => r.order === row.order) === i).sort((a, b) => a.order - b.order);
+    if (unique.length >= 2) {
+      // Cover the beginning, middle and end even on cards with many dates.
+      return unique.length <= 5 ? unique : [0, 1, 2, 3, 4].map(i => unique[Math.round(i * (unique.length - 1) / 4)]);
+    }
+    const stages = historyStages(claims, unique[0]);
+    if (stages.length >= 2) return stages;
+    const research = researchHistory(claims, sources);
+    if (!unique.length) return research.length > 1 ? research : stages;
+    // A single event can have a dated account, excavation or study much
+    // later. Explicitly identify it as a publication, keeping its citation.
+    const dated = unique[0];
+    const records = research.filter(r => r.order > Math.floor(dated.order / 10000) && r.text !== dated.text);
+    if (records.length) return [dated, ...records.slice(-2).map(r => ({ ...r, date: "Published in " + r.date }))];
+    return stages;
+  }
+  // Some subjects have only one calendar date, or none at all. Look for
+  // explicit stages in the account, without assigning an inferred year.
+  const HISTORY_STAGES = [
+    ["Background", /^(?:It|This|The \w+) followed |\b(?:in the run-up|in the years before|the year before|the previous year|on the eve of|sowed the seeds|set the stage|led up to|precursor|forerunner)\b/i],
+    ["Origins", /\b(?:origins?|originated|descended from|emerged from|began as|traced? (?:it )?back|grew out of|originally|at first|initially|inherited from|formed (?:in|when|as|from|by|out)|took shape|began in|was born|came into being|was established|was founded)\b/i],
+    ["Early evidence", /\b(?:earliest|oldest|first (?:known|recorded|appeared|attested|mentioned|evidence|traces|accounts?|examples?|written|described))\b/i],
+    ["Early accounts", /\b(?:Aristotle|Plato|Herodotus|Homer|Thucydides|ancient (?:Greeks|writers|sources|tradition|accounts)|early (?:texts|writers|records|sources))\b/],
+    ["Earlier views", /\b(?:once (?:believed|thought|held|regarded|supposed|considered|pictured)|long (?:believed|thought|held|assumed)|used to (?:think|believe)|formerly|traditional (?:account|view|explanation|interpretation))\b/i],
+    ["Fighting", /\b(?:attacked|ambushed|opened fire|struck the column|stormed the|assaulted|launched (?:an?|the) attack|counterattacked|chariots struck)\b/i],
+    ["The next day", /\bthe (?:next|following) day\b/i],
+    ["Outcome", /\b(?:surrendered|capitulated|forced to retreat|forced to withdraw|routed|was defeated|were defeated|freed the .*prisoners|signed (?:an? |the )?(?:peace|treaty)|accepted the terms|relief efforts defeated)\b/i],
+    ["Aftermath", /\b(?:aftermath|within (?:weeks|months|days|years)|resulted in|after the (?:war|battle|defeat)|as a result of the (?:war|battle|defeat))\b/i],
+    ["Development", /\b(?:evolved|became|changed|developed|grew into|changed from|gave rise to|gave way to|took over|spread (?:across|through|from)|gradually|expanded|introduced|was built|was adopted)\b/i],
+    ["Discovery", /\b(?:discovered|uncovered|excavated|identified as|first (?:detected|observed|found|seen|recognised)|came to light|was found)\b/i],
+    ["Later accounts", /\b(?:spoke|wrote|writing|recorded|related|recounted)\b.{0,50}\b(?:years|decades|centuries) later\b/i],
+    ["New evidence", /\b(?:(?:recent|newer|later) (?:work|research|studies|excavations?|evidence|study|finds|observations?|analysis|surveys?)|key evidence|that view has been given up)\b/i],
+    ["Later developments", /\b(?:later|afterwards|subsequently|eventually|over time|soon after|in the following|the next (?:morning|year)|replaced|declined|disappeared|came to an end|outlived)\b/i],
+    ["Legacy", /\b(?:legacy|remembered|commemorated|memorial|influenced|remained|survived|long after|preserved in|lasted until)\b/i],
+    ["Present day", /\b(?:today|now|nowadays|present-day|modern (?:research|scholars|historians|scientists|astronomers|studies|practice|understanding|usage)|at present|to this day)\b/i]
+  ];
+
+  function historyStages(claims, dated) {
+    const rows = new Map();
+    for (const claim of claims) {
+      if (claim.date) continue;
+      const stage = HISTORY_STAGES.findIndex(([, re]) => re.test(claim.text));
+      if (stage < 0 || rows.has(HISTORY_STAGES[stage][0])) continue;
+      const date = HISTORY_STAGES[stage][0];
+      rows.set(date, { ...claim, date, mode: "stage", order: stage });
+    }
+    const selected = [...rows.values()].sort((a, b) => a.order - b.order);
+    if (dated) {
+      const prior = selected.filter(r => r.date === "Background" || r.date === "Origins");
+      const later = selected.filter(r => !prior.includes(r));
+      return [...prior.slice(0, 1), dated, ...later.slice(0, 2)];
+    }
+    return selected.length > 4 ? [...selected.slice(0, 3), selected.at(-1)] : selected;
+  }
+
+  // Publication dates describe the record of research, not the age of a
+  // phenomenon. Use only a work cited for that exact point, never its URL,
+  // access date, page, or a year in its title.
+  function researchHistory(claims, sources) {
+    const rows = [];
+    sources.forEach((source, i) => {
+      const citation = source.split(/https?:|accessed/i)[0].replace(/“[^”]*”|"[^"]*"|<i>.*?<\/i>/g, "");
+      const year = citation.match(/(?:\(|, |\b(?:January|February|March|April|May|June|July|August|September|October|November|December) )((?:1[5-9]|20)\d\d)(?=\)|,|\.|$)/)?.[1];
+      if (!year || rows.some(r => r.date === year)) return;
+      const claim = claims.find(r => r.nums.includes(i + 1) && !rows.some(x => x.text === r.text));
+      if (!claim) return;
+      const title = source.match(/“([^”]+)”/)?.[1] || source.match(/<i>([^<]+)<\/i>/)?.[1];
+      const work = (title || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/[,.]$/, "");
+      const nums = [i + 1, ...claim.nums.filter(n => n !== i + 1)];
+      rows.push({ date: year, text: claim.text, work, nums, order: +year, mode: "research" });
+    });
+    return rows.sort((a, b) => a.order - b.order).slice(0, 4);
+  }
+
+  function cardHistoryHTML(c) {
+    if (!c?.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
+    const history = cardHistoryRows(c);
+    if (!history.length) return "";
+    const research = history.every(row => row.mode === "research");
+    return cardExampleSectionHTML({
+      label: research ? "History of research" : "History",
+      table: {
+        head: research ? ["Published", "What the source documents"] : ["Date or period", "Development"],
+        rows: history.map(({ date, text, nums, work }) => {
+          const title = work && work.length <= 120 && !/\b(?:[bmgk]ya)\b/i.test(work) ? "<i>" + work + "</i><br>" : "";
+          const marks = nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+          return [date, title + text + marks];
+        })
+      }
+    });
+  }
+
   function cardExampleHTML(c) {
     const ex = c && c.example;
-    if (!ex || typeof ex !== "object") return cardComparisonHTML(c);
+    if (!ex || typeof ex !== "object") return cardHistoryHTML(c);
+    if (ex.table?.rows?.length) return cardExampleSectionHTML(ex);
+    return (ex.intro ? cardExampleSectionHTML(ex) : "") + cardHistoryHTML(c);
+  }
+
+  function cardExampleSectionHTML(ex) {
     const t = ex.table && Array.isArray(ex.table.rows) ? ex.table : null;
-    if (!t && !ex.intro) return cardComparisonHTML(c);
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
@@ -53504,17 +53640,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
       /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
       .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
-    let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
+    const history = (label === "History" || label === "History of research") && t?.head?.length === 2;
+    let h = '<div class="card-example' + (history ? ' card-history' : '') + '"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
-      h += '<div class="ex-scroll"><table class="ex-table">';
+      h += '<div class="ex-scroll"><table class="ex-table"' + (history ? ' aria-label="' + label + '"' : '') + '>';
       if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + cell(x) + "</th>").join("") + "</tr></thead>";
       /* a truth value's cell is coloured (2026-11-26, on request, phi-049: "T cells should have a green filling, F cells red") */
       const tv = (x) => { const v = String(x == null ? "" : x).trim(); return v === "T" ? ' class="ex-t"' : v === "F" ? ' class="ex-f"' : ""; };
-      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+      const bodyCell = (x, i) => history && i === 0 ? '<th scope="row">' + cell(x) + '</th>' : "<td" + tv(x) + ">" + cell(x) + "</td>";
+      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map(bodyCell).join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
-    return h + "</div>" + (t && t.rows.length ? "" : cardComparisonHTML(c));
+    return h + "</div>";
   }
   /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
      main answer box and the background section, add an 'Overview' section. On the left side it should show one side

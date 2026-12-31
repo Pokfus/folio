@@ -9770,6 +9770,16 @@ and the card's empty footnote markers — restored after escaping, so nothing el
 Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the
 Background already linked is linked again in its row (wh-004's hominins); `test-card-page-extras.js` §7.
 
+**History tables (2026-12-31).** Curated cards without a filled `example.table` use `cardHistoryHTML` in the
+same position. `cardHistoryRows` selects up to five dated claims from the card’s own cited background and
+date line. It keeps the source numbers with each claim and uses the existing date matcher and year parser.
+For sparse dates it uses documented stages or dates of cited publications, explicitly marked as such.
+An authored table takes precedence. An intro without a table still appears above the history. Community
+cards keep their own content. The separate Timeline and related-card links are independent of this table.
+Both kinds of table use `cardExampleSectionHTML` and its cell escaping. On phones `.card-history` stacks
+each date above the event. Run `node .claude/test-card-standards.js` for corpus coverage and
+`node .claude/test-card-example.js` for layout, headings and footnotes.
+
 ### Date line citations (2026-12-03)
 
 A derivative answer can link to the sources for its data row. `dateLineCites` reads the background,
