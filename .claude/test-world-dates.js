@@ -186,6 +186,12 @@ const probe = `
         if (deckDerivativeQuestions(id) || deckAnswerMode(id)) throw Error("Options leaked onto " + id);
       }
       const rows = id => derivativeRows(CARD_BY_ID[id]);
+      for (const id of ["ww2-033", "wh-907", "us-793"]) {
+        for (const [level, clue] of [["381.17", "high before"], ["41.22", "low after"]]) {
+          const row = rows(id).find(r => r.kind === "detail" && r.answer.includes(level));
+          if (!row || !factQuestion(CARD_BY_ID[id], row).includes(clue)) throw Error("Ambiguous Dow level on " + id);
+        }
+      }
       if (!rows("wh-627").some(r => r.answer === "2 May 1519") ||
           !rows("wh-627").some(r => r.answer === "67") ||
           !rows("wh-483").some(r => r.answer === "1194") ||
@@ -325,6 +331,15 @@ const probe = `
     assert.match(questionsFor("us-638")[2], /(?:aid|school work) ended/i);
     assert.match(questionsFor("us-921")[1], /senators voted 71 to 29 on _____ to end the debate/);
     assert.doesNotMatch(questionsFor("ww2-363")[0], /20 July/);
+    for (const id of ["ww2-033", "wh-907", "us-793"]) {
+      const crash = questionsFor(id);
+      assert.match(crash[0], /^The Dow Jones Industrial Average closed at a record 381\.17 points on _____, .*before the Wall Street crash in October\./i);
+      assert.match(crash[3], /after the Wall Street crash.*Dow Jones Industrial Average closed at 41\.22 points/i);
+    }
+    assert.match(questionsFor("ww2-033")[1], /nearly 13% on _____.*Black Monday/);
+    assert.match(questionsFor("ww2-033")[2], /nearly 12% on _____.*Black Tuesday/);
+    assert.match(questionsFor("us-789")[1], /Dow Jones Industrial Average peaked on _____.*since 1921/);
+    assert.match(questionsFor("us-789")[3], /six times its August _____ level/);
     const nazism = questionsFor("ww2-043");
     assert.match(nazism[0], /^The German Workers’ Party, from which Nazism grew, was founded in Munich on _____,/);
     assert.match(nazism[1], /Adolf Hitler joined the German Workers’ Party/);
@@ -573,6 +588,7 @@ const probe = `
       ["gr-231", "write", "c. 950 BCE"], ["cnh-171", "choice", "c. 475 or 453 – 221 BCE"],
       ["rm-091", "write", "509 BCE"], ["wh-147", "write", "c. 5000 – 3000 BCE"],
       ["ww2-043", "write", "5 January 1919"],
+      ["ww2-033", "write", "3 September 1929"],
       ...(historyOnly ? [] : [["ps-001", "write", "late 1800s"]])
     ]) {
       await page.evaluate(({ id, mode }) => {
@@ -609,6 +625,12 @@ const probe = `
       assert.equal(await question.locator(".blank-graded").textContent(), expected);
       assert.doesNotMatch(await question.textContent(), /[()[\]]/);
       assert.equal((await info())[0], expected);
+      if (id === "ww2-033") {
+        assert.match(await question.textContent(), /381\.17 points on 3 September 1929, several weeks before the Wall Street crash/);
+        assert.deepEqual(await answerCites(), [1]);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+        if (process.env.DATE_DOW) await page.screenshot({ path: process.env.DATE_DOW });
+      }
       if (id === "rm-091") {
         if (process.env.DATE_ROME) await page.screenshot({ path: process.env.DATE_ROME });
       } else if (id === "gr-231") {
