@@ -19158,7 +19158,8 @@ window.GLOSSARY = {
 "Liberation_of_Moscow_in_1612": "",
 "Election_of_Michael_Romanov": "",
 "Enserfment_of_the_Russian_peasants": "",
-"Nikonian_reforms": ""
+"Nikonian_reforms": "",
+"Peter's_seizure_of_power": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22139,7 +22140,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yangzhou_massacre": "1645",
 "Revolt_of_the_Three_Feudatories": "1673–1681",
 "Battle_of_Penghu": "1683",
-"Treaty_of_Nerchinsk": "1689",
+"Treaty_of_Nerchinsk": "27 August 1689 (7 September New Style)",
 "Yongzheng_Emperor": "1678–1735",
 "Grand_Council_(Qing_dynasty)": "1729–1911",
 "Siku_Quanshu": "1773–1782",
@@ -22667,7 +22668,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Alexander_I_of_Russia": "1777 – 1825",
 "Aurora_University_(Shanghai)": "1903–1952",
 "René_Pleven": "1901 - 1993",
-"Peter_the_Great": "1672 - 1725",
+"Peter_the_Great": "1672–1725",
 "Gustavus_Adolphus": "1594 - 1632",
 "Treaty_of_Stolbovo": "1617",
 "Shang_bronze_inscriptions": "c. 1300 – 1046 BCE",
@@ -23572,12 +23573,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tushino_Camp": "June 1608 – March 1610",
 "Ingrian_War": "1610 – 27 February 1617",
 "Battle_of_Klushino": "24 June 1610 (4 July New Style)",
-"Zaporozhian_Sich": "c. 1550–1775",
-"Stepan_Razin": "died 1671",
-"Ivan_Moskvitin": "1639–1641",
+"Zaporozhian_Sich": "c. 1552–1775",
+"Stepan_Razin": "c. 1630–1671",
+"Ivan_Moskvitin": "active 1639–1645",
 "Feodor_III_of_Russia": "1661–1682",
 "Sophia_Alekseyevna": "1657–1704",
-"Moscow_uprising_of_1682": "1682",
+"Moscow_uprising_of_1682": "15 May – 6 November 1682",
 "Crimean_campaigns": "1687–1689",
 "Fyodor_Shaklovity": "died 1689",
 "Decree_on_Service": "1555–1556",
@@ -28348,7 +28349,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cossacks": "from the 15th century",
 "Nikonian_reforms": "1653–1656",
 "Schism_of_the_Russian_Church": "1653–1667",
-"Old_Believers": "from the 1650s"
+"Old_Believers": "from the 1650s",
+"Peter's_seizure_of_power": "August–September 1689"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34111,12 +34113,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tushino_Camp": ["Tushino camp"],
 "Ingrian_War": ["Russo-Swedish War of 1610–1617"],
 "Battle_of_Klushino": ["Battle of Kłuszyn"],
-"Zaporozhian_Sich": ["Zaporizhian Sich","Sich"],
+"Zaporozhian_Sich": ["Zaporizhian Sich","Zaporozhian Sech"],
 "Stepan_Razin": ["Stenka Razin","Stepan Timofeyevich Razin"],
 "Ivan_Moskvitin": ["Ivan Yuryevich Moskvitin"],
 "Feodor_III_of_Russia": ["Feodor III","Fyodor III","Fedor III","Theodore III"],
-"Sophia_Alekseyevna": ["Sophia Alekseyevna","Sofia Alekseyevna","Tsarevna Sophia"],
-"Moscow_uprising_of_1682": ["Moscow Uprising of 1682","Streltsy uprising of 1682","Khovanshchina"],
+"Sophia_Alekseyevna": ["Sofia Alekseyevna","Sophia Alexeyevna","Tsarevna Sophia"],
+"Moscow_uprising_of_1682": ["Streltsy uprising of 1682","Khovanshchina"],
 "Crimean_campaigns": ["Crimean campaigns of 1687 and 1689","Golitsyn's Crimean campaigns"],
 "Fyodor_Shaklovity": ["Shaklovity","Feodor Shaklovity","Fyodor Leontyevich Shaklovity"],
 "Decree_on_Service": ["Ulozhenie o sluzhbe","Code of Service of 1556"],
@@ -41768,7 +41770,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pustosh": ["pustoshi"],
 "Smolensk_War": ["Russo-Polish War of 1632–1634"],
 "Enserfment_of_the_Russian_peasants": ["enserfment of the peasants","enserfment in Russia"],
-"Nikonian_reforms": ["Nikon’s reforms","Reforms of Patriarch Nikon"]
+"Nikonian_reforms": ["Nikon’s reforms","Reforms of Patriarch Nikon"],
+"Peter_the_Great": ["Peter I","Peter I of Russia","Tsar Peter"],
+"Peter's_seizure_of_power": ["Peter the Great's seizure of power","Overthrow of Sophia Alekseyevna"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61304,7 +61308,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Liberation_of_Moscow_in_1612": ["battle","warfare","history","russia","poland"],
 "Election_of_Michael_Romanov": ["event","politics","history","russia","muscovy"],
 "Enserfment_of_the_Russian_peasants": ["event","serfdom","law","history","russia"],
-"Nikonian_reforms": ["event","religion","church","history","russia"]
+"Nikonian_reforms": ["event","religion","church","history","russia"],
+"Peter's_seizure_of_power": ["event","history","politics","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
