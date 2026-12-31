@@ -28435,7 +28435,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ink_wash_painting": "From the 7th–8th centuries",
 "Kanō_school": "15th–19th centuries",
 "Hine-no-shō": "Founded 1234",
-"Bashaku": "From the late Kamakura period",
+"Bashaku": "Medieval period",
 "Noh": "From the 14th century",
 "Kyōgen": "From the 14th century",
 "Japanese_tea_ceremony": "In its present form, from the 16th century",
