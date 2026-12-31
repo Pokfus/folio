@@ -40,8 +40,9 @@ window.FOLIO_VERSION = { v: "1.2451", released: "2026-12-31T00:24Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-31",
-    t: "Today’s progress by subject",
+    t: "Daily study progress and new World History links",
     items: [
+      "One <b>World History</b> card now links to 12 new glossary entries and shows the empire at its greatest extent.",
       "Session summaries now cover the whole day in each subject, <b>Keep studying</b> opens the next unfinished subject and <b>Continue with</b> uses the same list as Home.",
       "Today’s <b>New cards</b> and <b>Learned</b> totals appear above a progress ring for the subject and a single bar for each deck you studied."
     ]
