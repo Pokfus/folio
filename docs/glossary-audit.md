@@ -981,3 +981,7 @@ The combined audit of the first hundred Russia cards rewrote or added the 88 ent
 ### India `in-101`–`in-200` · 31 December 2026
 
 The combined audit of the second hundred India cards rewrote 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Eight that had been signed off earlier are reopened as `research` until their popups are seen again: Allahabad Pillar, Didarganj Yakshi, Gupta coinage, Indo-Greek coinage, Iron pillar of Delhi, Kumhrar, Lion Capital of Ashoka and Pillars of Ashoka. Lumbini and Nalanda gain the pins of their cards. *Ajivika* and *Ājīvika* are two entries for one sect and should be merged. The stale review of Jupiter (planet) was already on main.
+
+### India `in-201`–`in-300` · 31 December 2026
+
+The combined audit of the third hundred India cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Chola bronzes had been signed off earlier and is reopened as `research` until its popup is seen again. The Gommateshwara statue entry is unchanged, but its card now gives c. 981 – 983 CE. The slug of the Pandyan Civil War still carries the years 1308–1323, which the entry no longer uses. The stale reviews of the Japanese entries and of Jupiter (planet) were already on main.
