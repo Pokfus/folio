@@ -9123,12 +9123,17 @@
     const preInterval = Number(c.interval) || 0;   // …and the interval it was on, which the grade overwrites
     // the card's FIRST attempt today (c.last is still the previous review) — only a first attempt can decide
     // "right first try", since a learning card comes back later in the same session
-    const firstToday = !c.last || dayKey(c.last) !== todayStr();
+    const today = todayStr();
+    const firstToday = !c.last || dayKey(c.last) !== today;
+    const [answers, misses, spent] = firstToday ? [0, 0, 0] : cardDayStats(id, c, today);
     const t = now();
 
     // the whole of the schedule — see THE SCHEDULER above. The config comes from the card's OWN deck, so a
     // deck on FSRS is scheduled by FSRS wherever it was studied from (see cardEntryId).
     c = schedAnswer(c, g, t, id, schedCfgFor(id));
+    // One fixed-size total for the day of c.last. The card already travels with
+    // progress and Undo, including when a parent subject and a subdeck overlap.
+    c.dayStats = [answers + 1, misses + (g === "again" ? 1 : 0), spent + (activeMs ?? ms ?? 0)];
     S.cards[id] = c;
     /* SUCCESSIVE RELEARNING — the day this card was recalled, if it was recalled at all (see CRIT_DAYS).
        It is written HERE rather than inside the scheduler because `schedAnswer` is pure and must stay so:
@@ -9282,7 +9287,7 @@
     if (_infoAnchor) { _infoAnchor.setAttribute("aria-expanded", "false"); _infoAnchor = null; }
   }
   function infoBubbleHTML(kind, id, anchor) {
-    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-label")) + '</b>';
+    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-description")) + '</b>';
     const c = cardById(id);
     if (kind === "stars") {
       const d = c ? cardDifficultyShown(c) : null;
@@ -9484,6 +9489,21 @@
     for (let i = 0; i < log.length; i++) if (log[i] && log[i][0] === id) out.push(revRead(log[i]));
     return out;
   }
+
+  // Older saves have only the local review log, whose durations are capped.
+  // Read it for a card last answered today until the first new grade replaces it.
+  function cardDayStats(id, card, today) {
+    if (Array.isArray(card.dayStats) && card.dayStats.length === 3) return card.dayStats;
+    let answers = 0, misses = 0, ms = 0;
+    for (const row of revForCard(S, id)) {
+      if (dayKey(row.t) !== today) continue;
+      answers++;
+      if (!row.correct) misses++;
+      ms += row.secs * 1000;
+    }
+    return [answers, misses, ms];
+  }
+
   /* Rows → one sequence of `{t, g}` per card, in order: the shape the FSRS optimiser fits against.
      IT LIVES HERE, BESIDE `revRead`, and not in the optimiser, because it is the only part of the fit that
      knows what a row IS — the row shape is documented as living in exactly two places and this would have
@@ -35781,59 +35801,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      schedule should carry between devices. The cap prunes oldest-first; a reader who has folded four
      hundred rows has more rows than the review can usefully hold anyway. */
   const adOpen = new Set();
-  /* ---------- THE ORDER THE LIST WAS LAST DRAWN IN (Aug 2026, on request) ----------
-     "When a deck's daily study has been completed … it should also offer to continue with the next
-     deck/collection listed in the active decks section, so users who simply work down the list can easily
-     progress to the next one."
-
-     The completion screen is a different page from the one that draws the list, and the list's order is
-     not a thing that can be recomputed cheaply or reliably: it is the reader's own drag order at every
-     level, folded through groups, language containers, nested decks and the tree, and reproducing that
-     walk in a second place is a copy that would drift the first time either changed. So the list PUBLISHES
-     what it drew — the studiable rows, in the order they appear, top to bottom — and the completion screen
-     reads it.
-
-     Only rows the reader can actually tap are recorded — every row carrying `data-review`: a collection,
-     a deck, a group header, a language header, their own deck — while an ancestor CONTEXT signpost and a
-     deck not yet on this device are not, and offering either would be offering something the list itself
-     refuses to open. AND ONLY ROWS ON SCREEN (Oct 2026, on request): `adSyncFold` rewrites it from the
-     rows that are not folded away whenever a fold changes, so a deck inside a shut collection is never
-     offered, and is the moment the collection is unfolded. Each record carries what the completion screen
-     needs to draw the row as a banner (see adRowBannerHTML): id, title, parent, hue, and its kind.
-
-     It is a module-level array rather than state, like `adOpen` beside it — it describes a page that was
-     drawn, not a preference — so a reader who reloads straight onto `#study` has an empty one and simply
-     gets no offer, which is honest: nothing knows what their list looks like until it has been drawn. */
-  let adRowOrder = [];
-  /* EVERY row with work still in it, in the list's order starting after the row just finished and wrapping
-     to the top. Wrapping is deliberate: a reader who tapped into the third deck of five would otherwise be
-     offered nothing from the two above it, and each row NAMES the deck it opens, so there is nothing to be
-     surprised by in coming back round to the first. The row just finished is always skipped — it can still
-     report work (a learning card on its ten-minute step, see the Still learning placard), and offering
-     "continue with" the deck the reader has just left is the one answer that helps nobody.
-     ALL OF THEM, NOT THE NEXT ONE (Oct 2026, on request: "the continue with part should not only show the
-     very next collection to study, but every active collection that has not yet been completed for that
-     day") — the completion screen stacks them as the home list would, so a reader can go anywhere unfinished
-     from where they are; `nextStudyRow` is the head of the same walk, for anything that wants one. */
-  function nextStudyRows(afterId) {
-    if (!adRowOrder.length) return [];
-    const n = adRowOrder.length, out = [];
-    // -1 for a scope with no row of its own (the pooled review, the Card of the day reached from its
-    // tile), so the walk starts at the TOP of the list rather than nowhere
-    const at = adRowOrder.findIndex((r) => r.id === afterId);
-    for (let k = 1; k <= n; k++) {
-      const r = adRowOrder[(((at + k) % n) + n) % n];
-      if (!r || r.id === afterId) continue;
-      const p = entryPiles(r.id);
-      if (p.skip || !(p.nw + p.lr + p.rv > 0)) continue;
-      // …and a row the list marks finished for the day (or gold for every card learned) is skipped
-      // too, whatever its piles say (Oct 2026, on request): the offer walks the banners as drawn
-      if (adDay(r.id).cls) continue;
-      out.push(r);
+  // Use Home's tree even on a reload straight into study. Keep the ancestors of
+  // unfinished rows for context, but never offer an exhausted parent as a session.
+  function nextStudyRows(rows, afterId, reviewIdOf) {
+    const keep = new Set();
+    for (let i = rows.length - 1; i >= 0; i--) {
+      const row = rows[i], id = reviewIdOf(row);
+      if (id && id !== afterId) row.day = adDay(id);
+      if (row.day?.ready) keep.add(row.drag);
+      else if (!adOpen.has(row.drag)) keep.delete(row.drag);
+      if (keep.has(row.drag) && row.parent) keep.add(row.parent);
     }
-    return out;
+    // A folded, finished branch must not leak its children into the list.
+    const shown = new Set();
+    return rows.filter((row) => {
+      if (!keep.has(row.drag) || (row.parent && !shown.has(row.parent))) return false;
+      shown.add(row.drag);
+      return true;
+    });
   }
-  function nextStudyRow(afterId) { return nextStudyRows(afterId)[0] || null; }
+
+  // Follow Home's order from the row just studied, wrapping once. A row inside
+  // a closed subject is available via its chevron but never chosen automatically.
+  function nextStudyRow(list, afterId) {
+    const visible = new Set(Array.from(list.querySelectorAll(".active-deck[data-review]:not(.dk-shut)"), (el) => el.dataset.review));
+    const at = adRows.findIndex((r) => r.review === afterId);
+    for (let k = 1; k <= adRows.length; k++) {
+      const id = adRows[(at + k) % adRows.length].review;
+      if (visible.has(id)) return id;
+    }
+    return null;
+  }
+
   /* THE DECK LIST'S EDITOR MODE STOOD HERE AND IS GONE (Oct 2026, on request: "remove that button and
      its system entirely"). From Aug 2026 an Edit button — at the foot of the list, then the banner's
      corner, then beside the "Your collections" heading — opened a live mode with an undo stack
@@ -35977,24 +35976,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.classList.toggle("dk-cont", depth(vis[i + 1]) > 0);
     });
     [...listEl.children].forEach((el) => { if (el.classList.contains("dk-shut")) el.classList.remove("dk-att", "dk-cont"); });
-    /* …AND THE ORDER THE COMPLETION SCREEN READS IS THE ORDER ON SCREEN (Oct 2026, on request: "if I have a
-       collection folded, the 'continue with' button banner should never display a deck within that folded
-       collection; if I unfold it on the home page, it should be displayed"). It used to be recorded from the
-       build, folded rows and all; here it is read off the same `vis` the corners were, every time a fold
-       changes, so it can only ever name a row the reader can see. Every tappable row counts — a collection,
-       a deck, a group, a language header — since each is a banner on this list. */
-    adRowOrder = vis.filter((el) => el.hasAttribute("data-review")).map((el) => ({
-      id: el.dataset.review,
-      title: ((el.querySelector(".dk-title") || {}).textContent || el.dataset.review).trim(),
-      parent: el.dataset.parent || "",
-      /* the row's own hue, or the one it INHERITS from its container (Oct 2026, on a bug report: a lecture
-         deck of Politics: East Asia came out uncoloured on the completion screen) — a deck inside a
-         collection carries no `--coll-bg` of its own, the chain above it does, and drawn alone on the
-         completion screen it has no chain to inherit from, so the computed value is read here instead */
-      hue: (el.style.getPropertyValue("--coll-bg") || getComputedStyle(el).getPropertyValue("--coll-bg") || "").trim(),
-      langhead: el.classList.contains("dk-langhead"),
-      group: el.classList.contains("deck-group"),
-    }));
   }
   /* ---------- DRAGGING A ROW OF THE REVIEW LIST INTO PLACE (Aug 2026, on request) ----------
      Anki lets a reader arrange their deck list; this is the same thing done by dragging, which is what
@@ -36438,12 +36419,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const counts = adCounts(c);
     const all = entryCardIds(entryId) || [];
     const won = all.length > 0 && all.every(atCriterion);
-    const ids = won ? all : (c.skip || c.nw + c.lr + c.rv > 0 ? null : all);
-    if (!ids || !ids.length) return { counts: counts, cls: "", mark: "" };
+    const ready = !won && !c.skip && c.nw + c.lr + c.rv > 0;
+    const done = won || (!ready && !c.skip && all.length > 0);
     return {
-      counts: counts,
-      cls: won ? " dk-done dk-won" : " dk-done",
-      mark: doneMarkHTML(true, won, DK_DAY_LABELS),
+      counts, ready,
+      cls: won ? " dk-done dk-won" : done ? " dk-done" : "",
+      mark: doneMarkHTML(done, won, DK_DAY_LABELS),
     };
   };
   /* Every row in the review list carries how far through it the reader is — the bar replaced a bare blue
@@ -36555,13 +36536,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the walk PASSES a colour down and a row only computes one when nothing above it has. */
   const hueStyle = (hue) => (hue ? ' style="--coll-bg:' + esc(hue) + ";" : ' style="');
 
-  /* THE NEXT ROW, DRAWN AS THE ROW IT IS (Oct 2026, on request: the completion screen's "continue with"
-     "should instead be a banner of the next collection or deck displayed in the active collections
-     list"). One function draws it with the home list's own helpers — same hue, icon, piles, bar and
-     done mark — so the banner on the completion screen IS the row the reader would have tapped on the
-     home page, read fresh at the moment it is drawn rather than copied from a list drawn before the
-     session. No grip and no chevron: it is a single row standing alone, not a list to fold or reorder.
-     `r` is a record of `adRowOrder` (id, title, parent, hue, langhead, group). */
   /* "12 days left" after a deck's title when it is being paced to a date (see deckDeadlineLive). A row ABOVE a
      paced deck (the collection banner on the home list) has no date of its own, so it carries the nearest
      one beneath it, named in its tooltip. */
@@ -36575,20 +36549,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
     return d ? `<span class="${cls || "dk-sup"} dk-days" title="Ready by ${esc(d.date)}${via ? " \u2014 " + esc(via) : ""}">\u00b7 ${d.days} day${d.days === 1 ? "" : "s"} left</span>` : "";
-  }
-  function adRowBannerHTML(r) {
-    const day = adDay(r.id);
-    const kind = r.langhead ? " dk-langhead" : r.group ? " deck-group" : "";
-    return `<div class="active-deck sc-next-row${kind}${day.cls}" data-review="${esc(r.id)}" role="button" tabindex="0" title="${esc(t("Continue with"))} ${esc(r.title)}"${hueStyle(r.hue)}padding-left:calc(2px + var(--dk-grip-w))">
-      ${day.mark}
-      ${adIcon(r.id, r.parent)}
-      ${day.counts}
-      <div class="dk-body">
-        <div class="dk-line"><span class="dk-title">${esc(r.title)}</span>${deadlineTagHTML(r.id)}</div>
-        ${adProg(entryCardIds(r.id))}
-      </div>
-      <span class="dk-chev-gap" aria-hidden="true"></span>
-    </div>`;
   }
   // Only shipped collection ids can name a file. Other decks share the library scene.
   // The embossed edge uses a darker shade of each scene's lower fifth,
@@ -36890,110 +36850,43 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
   }
 
-  PAGES.home = function (root) {
-    // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
-    if (!_homeBootSettled) {
-      root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
-      return;
-    }
-    /* …AND SO DOES A NAVIGATION INTO IT FROM ANOTHER PAGE (Nov 2026, on request: "when clicking the home page while in
-       another page … the load screen is not shown, and the current page simply freezes until the home page loads").
-       The page is built in one synchronous pass that takes a noticeable moment on a tablet, and nothing painted
-       until it was done, so the tap looked ignored. Now the same placard is put up first, one frame is given to
-       paint it, and the page is then built as a quiet repaint (renderInPlace) over it. The placard fades in only
-       after a short delay (`.home-nav-loading`), so a build that is quick never flashes it; it cannot be left
-       standing, since the repaint replaces the whole page, and a reader who has moved on meanwhile is not pulled back. */
-    if (!_renderQuiet && _renderFrom && _renderFrom !== "home") {
-      root.innerHTML = '<div class="data-loading home-nav-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
-      const nav = current;
-      requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
-      return;
-    }
-    // Resetting progress must leave the deck list visible. A pending language
-    // deck needs its Download button even before it supplies any cards.
-    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
-      !(S.active || []).some((id) => entryPending(id));
-    if (fresh && !tourRunning() && !current.params.dashboard) return firstHome(root, firstVisit && guestNow());
-    firstVisit = false;
-    /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
-       used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
-       and finally by the About line alone — each of which was brought into line on request, always in the
-       direction of what the phone already showed. Nothing here is built at one width and not the other any
-       more, so there is no `phone` flag to read and no resize listener to rebuild the page on a breakpoint
-       cross (see the foot of this function); what still differs is layout, and the stylesheet answers for
-       that on its own. */
-    const q = reviewQueue();
-    /* Load the day's community-deck cards while the reader is looking at this page. Their content lives per
-       note and is fetched when needed, and the moment it is needed is the moment Start is pressed — so
-       fetching it at idle here is what keeps the study page's loading placard a fallback rather than
-       something seen every day. Costs nothing when nothing is installed, and nothing on a second visit. */
-    if (q.all.length && !uWarmed(q.all)) whenIdle(() => uWarm(q.all));
-    /* The day's pile split Anki's way (Aug 2026, on request): NEW cards never studied, LEARNING cards
-       answered wrong and still working their way out of it, REVIEW cards graduated and due back. The old
-       Due / New pair folded the last two together, which hides the pile a reader most wants to see the size
-       of. Both the banner and each deck row under it read the SAME two sets, so a row can never claim work
-       the banner does not — the sets already exclude suspended and coming-soon cards, and `fresh` is today's
-       allowance rather than the whole unseen backlog. */
-    /* …AND SINCE OCT 2026 (on request) THE BANNER'S THREE PILES ARE THE LIST'S OWN — the sum of the rows
-       under it (listPiles), not the pooled review's capped draw. The banner starts nothing now, so what it
-       states is what the list still holds for today, and `pile.ids` is the cards behind the figures, for
-       the estimate and the preview. A LEARNING card counts from the moment it is answered wrong until it
-       graduates, whether or not its step has come round — entryPiles has always read it that way.
-       …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
-       has built the list and seeded its fold — see the line after that build. */
-    const activeIds = activeEntryIds();
-    /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
-       "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
-       should turn green and have a checkmark in the right of the deck background, in the same way as a
-       completed minigame, and gold if the review cards were completed perfectly").
+  function wireDeckFolds(adList, onFold) {
+    adList.querySelectorAll(".dk-chev").forEach((chev) => {
+      const row = chev.closest(".active-deck");
+      // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
+      // collection does — a group has no node behind it and would otherwise carry a chevron that does nothing
+      const id = row && row.dataset.drag;
+      if (!id) return;
+      chev.addEventListener("pointerdown", (e) => e.stopPropagation());
+      /* …and the KEYBOARD needs the same treatment, which the pointer half does not make obvious.
+         `wireHoldMenu` also binds Enter/Space on the row, and a native <button> activated from the
+         keyboard fires a keydown that bubbles BEFORE the click it synthesises — so without this the
+         chevron folded the row and then the row's own handler carried the reader off into a study
+         session. Stopping the key here leaves the button's own default alone, so the click still
+         arrives and the fold still happens. */
+      chev.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); });
+      chev.addEventListener("click", (e) => {
+        e.stopPropagation();
+        e.preventDefault();
+        const open = !adOpen.has(id);
+        if (open) adOpen.add(id); else adOpen.delete(id);
+        adFoldSet(id, open);   // the reader's own answer, and the one thing a reload must not undo
+        const before = new Set([...adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)")]);
+        adSyncFold(adList);
+        onFold();
+        if (open) {
+          adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)").forEach((el) => {
+            if (before.has(el)) return;
+            el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+          });
+        }
+      });
+    });
+  }
 
-       DONE IS THE ROW'S OWN THREE COUNTS AT ZERO, and nothing else. The reader's words define it — no
-       new or review cards remaining — and taking the test from `entryPiles`, which is what DRAWS those
-       three numbers, is what makes the mark and the numbers beside it arithmetically incapable of
-       disagreeing. So a deck whose day was spent goes green, and so does one that simply has nothing due
-       today; both are the row saying *there is nothing here for you now*, which is what a reader reads a
-       list of decks to find out. A SKIPPED deck is deliberately NOT green: `entryPiles` already returns
-       three zeroes for one sitting the day out, and green would tell a reader they had finished work they
-       have only postponed. A row claiming no cards at all is not green either, for the same reason a
-       chevron is not drawn on a leaf: nothing was completed.
-
-       GOLD IS THE BANNER'S OWN READING OF "PERFECTLY", not a narrower one. `reviewDayRec()` counts every
-       card's FIRST attempt today, new and review alike, and the banner directly above these rows turns
-       gold when none of them was missed — so a row using a different rule would be a second answer to the
-       same question on the same screen. It is measured per deck out of `S.revlog`, since that is the only
-       record that says WHICH cards were answered; the two Sets are built ONCE for the whole list rather
-       than per row, and built BACKWARDS so the walk can stop at the first row that is not today's.
-       KNOWN LIMIT, STATED RATHER THAN PAPERED OVER: `revlog` is not in the synced blob (it has a table of
-       its own), so a deck finished perfectly on the phone shows GREEN rather than gold on a laptop that
-       has not pulled the log. That is an understatement rather than a false claim, which is the right way
-       round for a flourish. */
-    const _today = todayStr();
-    const dayAnswered = new Set(), dayMissed = new Set();
-    (function () {
-      const log = S.revlog || [];
-      for (let i = log.length - 1; i >= 0; i--) {
-        const r = revRead(log[i]);
-        if (!r || !r.id) continue;
-        if (dayKey(r.t) !== _today) break;   // chronological, so everything before this is older still
-        /* walking backwards, the LAST thing written for a card is its EARLIEST row today — which is the
-           first attempt, the only one that can decide "right first try" (see logReviewDay) */
-        dayAnswered.add(r.id);
-        if (r.correct) dayMissed.delete(r.id); else dayMissed.add(r.id);
-      }
-    })();
-    /* …AND GOLD NOW MEANS THE WHOLE DECK IS LEARNED, NOT A PERFECT DAY (Sep 2026, on request: "decks
-       should not turn gold when all review cards in a day were correctly answered, but only when the whole
-       deck has been completed, i.e. every card in it studied 3 days with the dots"). A perfect day is a
-       small thing that happens most days on a short deck, and spending the site's achievement gold on it
-       left nothing to say when a deck was genuinely finished. The test is `atCriterion` over every card
-       the row claims — the same three separate days the dots on each card count — so the row goes gold on
-       exactly the day the last card's third dot fills, and it stays gold whatever the day's piles say. The
-       green mark for a day's work finished is unchanged. `dayAnswered` / `dayMissed` above are no longer
-       read by the row and are kept for nothing else; they are left because the walk is cheap and the
-       banner's own reading of "perfectly" is the same rule, stated in one place.
-       (`adDay`, `adCounts` and the row's other drawing helpers now sit at MODULE level, just above
-       PAGES.home, so the completion screen can draw the next row exactly as this list does — see
-       adRowBannerHTML. Oct 2026.) */
+  // Home and Continue with share ordering, fold memory and the row templates.
+  // Only Home offers deck management. Completion offers today's remaining work.
+  function activeDeckRowsHTML(activeIds, afterId) {
     /* THE HANDLE a row is dragged by (Aug 2026, on request — see setupDeckDrag for the gesture). It is a
        real <button>, not a decorative span: the grip is the only way to reorder, and a control reachable
        by pointer alone is one a keyboard reader is simply shut out of — so it takes a tab stop and answers
@@ -37010,7 +36903,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>';
     const gripHTML = (name) =>
       `<button class="dk-grip" type="button" aria-label="Reorder ${esc(name)}" title="Drag to reorder">${GRIP_SVG}</button>`;
-    const activeHTML = (function () {
+    return (function () {
       const activeSet = new Set(activeIds);
       const show = new Set();
       activeIds.forEach((id) => { let n = NODE_BY_ID[id]; while (n) { show.add(n.id); n = n.parentId ? NODE_BY_ID[n.parentId] : null; } });
@@ -37268,8 +37161,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .map((id, i) => ({ id, i, r: secRank(secOf(id)) }))
         .sort((a, b) => a.r - b.r || a.i - b.i)
         .forEach(({ id }) => { const at = rows.length; emit(id, 0, "", ""); if (rows[at]) rows[at].sec = secOf(id); });
-      const secHeads = new Set(rows.filter((r) => r.sec).map((r) => r.sec)).size > 1;
-      let lastSec = "";
+
       /* Which rows have something to fold, and which start folded. A chevron is drawn "where appropriate" —
          that is, only where a row genuinely has children IN THIS LIST, so a leaf deck and an added deck whose
          subdecks are all empty carry none. The default is seeded once per row (see adSeeded): an ADDED row
@@ -37287,7 +37179,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          level still has somewhere to go, and without a handle there is no way to take it there. So it is
          drawn wherever the LIST holds more than one row, which is the honest reading of "has somewhere to
          go" now, and still nowhere on a list of one. */
-      const canDrag = rows.length > 1;
+      const canDrag = !afterId && rows.length > 1;
       /* What starts OPEN is a row lying entirely ABOVE everything the reader added — nothing on the path
          from it down to their choice is in S.active. Those are the pure signposts, and folding one hides
          the reader's own deck behind a row they cannot even tap.
@@ -37325,6 +37217,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the container chain each row hangs from, for the fold — the same reading adSyncFold takes off the DOM
       const parentOf = new Map();
       rows.forEach((r) => parentOf.set(r.drag, r.parent || ""));
+      const entries = afterId ? nextStudyRows(rows, afterId, reviewIdOf) : rows;
+      const secHeads = new Set(entries.filter((r) => r.sec).map((r) => r.sec)).size > 1;
+      let lastSec = "";
+      if (afterId) {
+        hasKids.clear();
+        entries.forEach((r) => { if (r.parent) hasKids.add(r.parent); });
+      }
       /* EVERY COLLECTION ROW OFFERS ONE BUTTON FOR WHAT IS WAITING UNDER IT (Nov 2026, on request: "if an
          active collection has any decks inside it that need updating or downloading, the collection's own
          banner should include a single Download (or Update) button that installs all of them at once"). It
@@ -37336,7 +37235,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const dlUnder = new Map();
       const isCollRow = (r) => !!(r.langhead || r.group || r.coll || (r.node && !r.node.parentId));
       const rowByDrag = new Map(rows.map((r) => [r.drag, r]));
-      rows.forEach((r) => {
+      if (!afterId) rows.forEach((r) => {
         const dl = r.pending && !r.shared && langCatalogById(r.pending) ? r.pending : "";
         const sh = r.pending && r.shared ? r.shared : "";
         const up = r.update || "";
@@ -37364,10 +37263,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          expression — the drag handle's label and the row's own title. A reader's rename beats everything
          (see `adOwnTitle`), then whatever the build put on the row, then the node's title; a group's
          `r.title` is already `groupTitle(id)`, which reads the same override, so the two agree by
-         construction rather than by coincidence. (The completion screen's "continue with" order used to be
-         recorded here too; since Oct 2026 `adSyncFold` reads it off the rows actually on screen.) */
+         construction rather than by coincidence. */
       const rowTitle = (r) => adOwnTitle(r.drag) || r.title || (r.node ? nodeTitle(r.node) : r.drag);
-      return rows
+      return entries
         .map((r) => {
           /* The indent that carries the hierarchy, plus whatever column the drag handle is currently
              taking. That second part is a CSS VARIABLE rather than a number, because it changes with the
@@ -37405,9 +37303,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const nodeAttr = r.node ? ` data-node="${esc(r.node.id)}"` : "";
           /* The row's three piles AND its day state, from ONE walk of the entry (see adDay). A `pending`
              row has no cards on this device and a `context` row claims none, so neither asks. */
-          const day = r.pending || (!r.langhead && !r.group && !r.flat && !r.active)
-            ? { counts: "", cls: "", mark: "" }
-            : adDay(r.active ? r.node.id : r.drag);
+          const review = reviewIdOf(r);
+          const day = r.day || (review && !afterId ? adDay(review) : { counts: "", cls: "", mark: "" });
+          const contextOnly = afterId && !day.ready;
           /* A LANGUAGE HEADER (Aug 2026, on a bug report: "the languages collection headers in the active
              decks section looks greyed out and lacks the colored numbers on the left"). It used to fall
              through to the quiet `context` template at the foot of this list, which paints `--paper-2`
@@ -37429,7 +37327,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              opens the options. Its own `data-langhead` walk went with the change — two walks binding one
              row would have opened the sheet twice. (The earlier fix that walk was written for still
              stands: holding it must do something, and now it does what holding every other row does.) */
-          if (r.langhead) {
+          if (r.langhead && !contextOnly) {
             return secHead + `<div class="active-deck dk-langhead${shut}${open}${day.cls}"${nodeAttr} data-review="${esc(r.drag)}" role="button" tabindex="0" title="Study everything in ${esc(title)}" data-langhead="${esc(r.drag)}" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -37451,7 +37349,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              reader is, which is what every other row on the list says, so a header and its decks no longer
              answer the same question two different ways. What still marks it as a header is the wash and the
              deeper indent of the rows beneath it. */
-          if (r.group) {
+          if (r.group && !contextOnly) {
             return secHead + `<div class="active-deck deck-group${shut}${open}${day.cls}" data-review="${esc(r.drag)}"${nodeAttr} data-group="${esc(r.drag)}" role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Study everything in ${esc(title)}">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -37489,11 +37387,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           }
           // one of the reader's own decks, or the Card-of-the-day list: nothing of the tree under it, but an
           // ordinary row of the list in every other way — this one included
-          if (r.flat) {
+          if (r.flat && !contextOnly) {
             /* The row keeps its counts, its bar and its tap: a stale deck is perfectly studiable and
                taking that away to advertise an update would be the worse trade. The button stops its own
                press, like Download's, or holding it would open the options sheet over the fetch. */
-            const up = r.update ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}" title="A newer copy of this deck has been published. Updating keeps your progress.">Update</button>` : "";
+            const up = r.update && !afterId ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}" title="A newer copy of this deck has been published. Updating keeps your progress.">Update</button>` : "";
             return secHead + `<div class="active-deck${r.coll ? " dk-coll" : ""}${shut}${open}${day.cls}" data-review="${esc(r.drag)}" role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Review just ${esc(title)}">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -37506,7 +37404,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               ${chev}
             </div>`;
           }
-          if (r.active) {
+          if (r.active && !contextOnly) {
             return secHead + `<div class="active-deck${shut}${open}${day.cls}" data-review="${esc(r.node.id)}"${nodeAttr} role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Review just ${esc(r.node.title)}">
               ${grip}${day.mark}
               ${adIcon(r.node.id, r.parent)}
@@ -37527,6 +37425,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              at least one of them. It goes gold only when every one of them is gold. A skipped or still-open
              deck keeps it plain, exactly as it keeps that deck's own row plain (adDay). */
           const ctx = (function () {
+            if (contextOnly) return { cls: "", mark: "" };
             const below = rows.filter((x) => x !== r && (function () {
               for (let p = parentOf.get(x.drag); p; p = parentOf.get(p)) if (p === r.drag) return true;
               return false;
@@ -37557,6 +37456,110 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         })
         .join("");
     })();
+  }
+
+  PAGES.home = function (root) {
+    // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
+    if (!_homeBootSettled) {
+      root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
+      return;
+    }
+    /* …AND SO DOES A NAVIGATION INTO IT FROM ANOTHER PAGE (Nov 2026, on request: "when clicking the home page while in
+       another page … the load screen is not shown, and the current page simply freezes until the home page loads").
+       The page is built in one synchronous pass that takes a noticeable moment on a tablet, and nothing painted
+       until it was done, so the tap looked ignored. Now the same placard is put up first, one frame is given to
+       paint it, and the page is then built as a quiet repaint (renderInPlace) over it. The placard fades in only
+       after a short delay (`.home-nav-loading`), so a build that is quick never flashes it; it cannot be left
+       standing, since the repaint replaces the whole page, and a reader who has moved on meanwhile is not pulled back. */
+    if (!_renderQuiet && _renderFrom && _renderFrom !== "home") {
+      root.innerHTML = '<div class="data-loading home-nav-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
+      const nav = current;
+      requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
+      return;
+    }
+    // Resetting progress must leave the deck list visible. A pending language
+    // deck needs its Download button even before it supplies any cards.
+    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
+      !(S.active || []).some((id) => entryPending(id));
+    if (fresh && !tourRunning() && !current.params.dashboard) return firstHome(root, firstVisit && guestNow());
+    firstVisit = false;
+    /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
+       used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
+       and finally by the About line alone — each of which was brought into line on request, always in the
+       direction of what the phone already showed. Nothing here is built at one width and not the other any
+       more, so there is no `phone` flag to read and no resize listener to rebuild the page on a breakpoint
+       cross (see the foot of this function); what still differs is layout, and the stylesheet answers for
+       that on its own. */
+    const q = reviewQueue();
+    /* Load the day's community-deck cards while the reader is looking at this page. Their content lives per
+       note and is fetched when needed, and the moment it is needed is the moment Start is pressed — so
+       fetching it at idle here is what keeps the study page's loading placard a fallback rather than
+       something seen every day. Costs nothing when nothing is installed, and nothing on a second visit. */
+    if (q.all.length && !uWarmed(q.all)) whenIdle(() => uWarm(q.all));
+    /* The day's pile split Anki's way (Aug 2026, on request): NEW cards never studied, LEARNING cards
+       answered wrong and still working their way out of it, REVIEW cards graduated and due back. The old
+       Due / New pair folded the last two together, which hides the pile a reader most wants to see the size
+       of. Both the banner and each deck row under it read the SAME two sets, so a row can never claim work
+       the banner does not — the sets already exclude suspended and coming-soon cards, and `fresh` is today's
+       allowance rather than the whole unseen backlog. */
+    /* …AND SINCE OCT 2026 (on request) THE BANNER'S THREE PILES ARE THE LIST'S OWN — the sum of the rows
+       under it (listPiles), not the pooled review's capped draw. The banner starts nothing now, so what it
+       states is what the list still holds for today, and `pile.ids` is the cards behind the figures, for
+       the estimate and the preview. A LEARNING card counts from the moment it is answered wrong until it
+       graduates, whether or not its step has come round — entryPiles has always read it that way.
+       …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
+       has built the list and seeded its fold — see the line after that build. */
+    const activeIds = activeEntryIds();
+    /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
+       "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
+       should turn green and have a checkmark in the right of the deck background, in the same way as a
+       completed minigame, and gold if the review cards were completed perfectly").
+
+       DONE IS THE ROW'S OWN THREE COUNTS AT ZERO, and nothing else. The reader's words define it — no
+       new or review cards remaining — and taking the test from `entryPiles`, which is what DRAWS those
+       three numbers, is what makes the mark and the numbers beside it arithmetically incapable of
+       disagreeing. So a deck whose day was spent goes green, and so does one that simply has nothing due
+       today; both are the row saying *there is nothing here for you now*, which is what a reader reads a
+       list of decks to find out. A SKIPPED deck is deliberately NOT green: `entryPiles` already returns
+       three zeroes for one sitting the day out, and green would tell a reader they had finished work they
+       have only postponed. A row claiming no cards at all is not green either, for the same reason a
+       chevron is not drawn on a leaf: nothing was completed.
+
+       GOLD IS THE BANNER'S OWN READING OF "PERFECTLY", not a narrower one. `reviewDayRec()` counts every
+       card's FIRST attempt today, new and review alike, and the banner directly above these rows turns
+       gold when none of them was missed — so a row using a different rule would be a second answer to the
+       same question on the same screen. It is measured per deck out of `S.revlog`, since that is the only
+       record that says WHICH cards were answered; the two Sets are built ONCE for the whole list rather
+       than per row, and built BACKWARDS so the walk can stop at the first row that is not today's.
+       KNOWN LIMIT, STATED RATHER THAN PAPERED OVER: `revlog` is not in the synced blob (it has a table of
+       its own), so a deck finished perfectly on the phone shows GREEN rather than gold on a laptop that
+       has not pulled the log. That is an understatement rather than a false claim, which is the right way
+       round for a flourish. */
+    const _today = todayStr();
+    const dayAnswered = new Set(), dayMissed = new Set();
+    (function () {
+      const log = S.revlog || [];
+      for (let i = log.length - 1; i >= 0; i--) {
+        const r = revRead(log[i]);
+        if (!r || !r.id) continue;
+        if (dayKey(r.t) !== _today) break;   // chronological, so everything before this is older still
+        /* walking backwards, the LAST thing written for a card is its EARLIEST row today — which is the
+           first attempt, the only one that can decide "right first try" (see logReviewDay) */
+        dayAnswered.add(r.id);
+        if (r.correct) dayMissed.delete(r.id); else dayMissed.add(r.id);
+      }
+    })();
+    /* …AND GOLD NOW MEANS THE WHOLE DECK IS LEARNED, NOT A PERFECT DAY (Sep 2026, on request: "decks
+       should not turn gold when all review cards in a day were correctly answered, but only when the whole
+       deck has been completed, i.e. every card in it studied 3 days with the dots"). A perfect day is a
+       small thing that happens most days on a short deck, and spending the site's achievement gold on it
+       left nothing to say when a deck was genuinely finished. The test is `atCriterion` over every card
+       the row claims — the same three separate days the dots on each card count — so the row goes gold on
+       exactly the day the last card's third dot fills, and it stays gold whatever the day's piles say. The
+       green mark for a day's work finished is unchanged. `dayAnswered` / `dayMissed` above are no longer
+       read by the row and are kept for nothing else; they are left because the walk is cheap and the
+       banner's own reading of "perfectly" is the same rule, stated in one place. */
+    const activeHTML = activeDeckRowsHTML(activeIds);
     // the banner's three piles, read now that the list above has been built and its fold seeded (see listPiles)
     const pile = listPiles();
     const pileN = pile.nw + pile.lr + pile.rv;
@@ -38289,37 +38292,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         adRows = Array.from(adList.querySelectorAll(".active-deck[data-drag]"), (el) => byDrag.get(el.dataset.drag));
         refreshReviewBanner();
       });
-      adList.querySelectorAll(".dk-chev").forEach((chev) => {
-        const row = chev.closest(".active-deck");
-        // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
-        // collection does — a group has no node behind it and would otherwise carry a chevron that does nothing
-        const id = row && row.dataset.drag;
-        if (!id) return;
-        chev.addEventListener("pointerdown", (e) => e.stopPropagation());
-        /* …and the KEYBOARD needs the same treatment, which the pointer half does not make obvious.
-           `wireHoldMenu` also binds Enter/Space on the row, and a native <button> activated from the
-           keyboard fires a keydown that bubbles BEFORE the click it synthesises — so without this the
-           chevron folded the row and then the row's own handler carried the reader off into a study
-           session. Stopping the key here leaves the button's own default alone, so the click still
-           arrives and the fold still happens. */
-        chev.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); });
-        chev.addEventListener("click", (e) => {
-          e.stopPropagation();
-          e.preventDefault();
-          const open = !adOpen.has(id);
-          if (open) adOpen.add(id); else adOpen.delete(id);
-          adFoldSet(id, open);   // the reader's own answer, and the one thing a reload must not undo
-          const before = new Set([...adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)")]);
-          adSyncFold(adList);
-          refreshReviewBanner();   // the figures on screen have changed, so the banner's sum has
-          if (open) {
-            adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)").forEach((el) => {
-              if (before.has(el)) return;
-              el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
-            });
-          }
-        });
-      });
+      wireDeckFolds(adList, refreshReviewBanner);
     }
     // the editor mode's wiring (Edit / Undo / Revert / Done, the Icons switch, the injected crosses and the
     // click-to-rename titles) stood here until Oct 2026 — see the note where `adOwnTitle` is defined
@@ -47486,14 +47459,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* A CRAM (see startCram): its own queue, carried on the params so a repaint through render() picks the
        run up where it was rather than dealing it again. Nothing about it is scheduled or stored. */
     const cram = !resume && params.cram && Array.isArray(params.cram.queue) ? params.cram : null;
-    /* THE SESSION SUMMARY'S TALLIES (Nov 2026, on request) — what renderComplete reports: answers given, how
-       many were Again, the active time spent on the cards answered, and the Agains per card. In memory only,
-       never in `S` or the synced blob; carried on the params for the cram queue's reason, so a repaint
-       mid-session does not zero them. A reload starts a fresh tally (its params are new). */
-    const tally = params._tally || (params._tally = { n: 0, again: 0, ms: 0, cards: {}, misses: {} });
-    // Keep the studied scope and its deck order across repaints. Cram schedules nothing.
-    const prog0 = cram ? null : (params._prog0 || (params._prog0 = (() => {
-      const e = scopeEntryId(params.scope), deck = uDeckIdOf(e);
+    // A cram has no scheduled answers. Its summary lives only as long as this run.
+    const cramTally = cram && (params._tally ||= { n: 0, again: 0, ms: 0, cards: new Set(), misses: {} });
+    const entry = params.scope.type === "cotd" ? COTD_ENTRY : scopeEntryId(params.scope);
+    // A single card and an explicit drill have no subject bar of their own.
+    const targeted = params.scope.type === "card" || params.scope.type === "ids";
+    const prog0 = cram || targeted ? null : (params._prog0 || (params._prog0 = (() => {
+      const e = entry, deck = uDeckIdOf(e);
       // The immediate decks in the same order as Home, including decks moved into this collection.
       let children = nodeChildren(NODE_BY_ID[e]).map((n) => n.id);
       if (isLangCtxId(e)) children = langCtxEntries(e);
@@ -47681,8 +47653,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         intro: S.intro ? Object.assign({}, S.intro) : null,
         streak: S.streak ? Object.assign({}, S.streak) : null,
         studied: studiedThisSession,
-        // …and the summary's tallies, so an undone answer is not counted in it either
-        tally: JSON.parse(JSON.stringify(tally)),
         /* WHICH PHRASING WAS ON SCREEN. A card carries up to three ways of asking the same thing and
            `renderCard` picks one at random when `qIdx` is null, so an undo that did not record it would
            bring the card back asking something else — which reads as the undo having fetched a different
@@ -47736,7 +47706,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (s.streak) S.streak = s.streak;
       queue = s.queue;
       studiedThisSession = s.studied;
-      if (s.tally) Object.assign(tally, s.tally);
       save();
       /* IT COMES BACK AT ITS QUESTION, NOT AT ITS ANSWER (Aug 2026, on request). It used to be restored
          REVEALED, on the grade row it was mis-answered on, which is the fastest way to re-grade and the
@@ -48301,21 +48270,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         tourNotify("reveal");   // the walkthrough's "Your first card" step waits for exactly this
       }
 
-      // the summary's tallies for one answer (see `tally`) — the active time is the card's, as logReview counts it
-      function tallyGrade(g) {
-        tally.n++;
-        tally.ms += cardActiveNow();
-        // Keep the state before the first grade, even if an Again brings the card back.
-        // A newly learned card counts even when another lost its learned status.
-        if (!tally.cards[id]) tally.cards[id] = !isSeen(id) ? "new" : atCriterion(id) ? "learned" : "learning";
-        if (g === "again") { tally.again++; tally.misses[id] = (tally.misses[id] || 0) + 1; }
-      }
       function doGrade(g) {
         /* A CRAM GRADE WRITES NOTHING (see startCram). It returns before the undo snapshot, before grade()
            and before the Card of the day, so the only things that move are this closure's queue and the
            summary's in-memory tallies. Again goes to the back of the run; anything else takes the card out. */
         if (cram) {
-          tallyGrade(g);
+          cramTally.n++;
+          cramTally.ms += cardActiveNow();
+          cramTally.cards.add(id);
+          if (g === "again") {
+            cramTally.again++;
+            cramTally.misses[id] = (cramTally.misses[id] || 0) + 1;
+          }
           studiedThisSession++;
           queue.shift();
           if (g === "again") queue.push(id);
@@ -48332,8 +48298,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const wasLearned = atCriterion(id);
         undoStack.push(snap);
         if (undoStack.length > UNDO_CAP) undoStack.shift();
-        tallyGrade(g);   // after the snapshot, so an undo takes this answer out of the summary too
-        const wasSeen = isSeen(id);
         /* How long this card took, measured from the moment its question was painted (`shownAt`). It is the
            reader's own thinking time, so a card revealed and left for lunch is CAPPED rather than counted —
            the cap lives in logReviewEntry, which is where the figure is stored and where the reason is. The
@@ -48344,8 +48308,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // …and the grade itself, so undoGrade can take it back out of the community pool without reading
         // the review row — which the log is allowed not to have (an old save, a pruned session)
         snap.g = g;
-        if (!wasSeen) studiedThisSession++;
-        else studiedThisSession++; // count every review as a study event for the session tally
+        studiedThisSession++;
         // grading the Card of the day is what adds it to the reader's daily review — reading it and walking
         // away does not, which is why this sits here and not in the tile's button
         if (params.scope.addTo === "cotd") cotdAdd(id);
@@ -48456,26 +48419,42 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (studyRevealId === id) showAnswer();
     }
 
-    /* THE SESSION SUMMARY (Nov 2026, on request), on the completion screen of every session and every cram:
-       the cards answered, the share NOT answered Again, the active time on them, and up to three cards with
-       the most Agains, each a link to its own read-only page. Drawn from `tally` alone, so nothing is
-       stored; a session that answered nothing (every card suspended, say) gets no summary. */
-    function sessionSummaryHTML() {
+    // Read the subject afresh at completion. A card counts once, but every
+    // attempt contributes to time, accuracy and the hardest cards.
+    function subjectToday() {
+      const today = todayStr();
+      const ids = targeted ? scopeAllIds(params.scope) : entryCardIds(entry);
+      const tally = { today, n: 0, again: 0, ms: 0, cards: new Set(), misses: {} };
+      for (const id of ids) {
+        const c = S.cards[id];
+        if (!c?.last || dayKey(c.last) !== today || tally.cards.has(id)) continue;
+        const [answers, misses, ms] = cardDayStats(id, c, today);
+        if (!answers) continue;
+        tally.cards.add(id);
+        tally.n += answers;
+        tally.again += misses;
+        tally.ms += ms;
+        if (misses) tally.misses[id] = misses;
+      }
+      return tally;
+    }
+
+    function sessionSummaryHTML(tally) {
       if (!tally.n) return "";
-      const cards = Object.keys(tally.cards).length;
+      const cards = tally.cards.size;
       const acc = Math.round(100 * (tally.n - tally.again) / tally.n);
       const hard = Object.keys(tally.misses)
         .sort((a, b) => tally.misses[b] - tally.misses[a])
         .slice(0, 3);
       const stat = (v, k) => '<div class="ss-stat"><b>' + esc(String(v)) + "</b><span>" + esc(k) + "</span></div>";
-      return '<div class="session-summary" aria-label="Session summary">' +
+      return '<div class="session-summary" aria-label="' + (cram ? "Cram summary" : "Today’s summary") + '">' +
         '<div class="ss-stats">' +
           stat(cards, cards === 1 ? "card reviewed" : "cards reviewed") +
           stat(acc + "%", "accuracy") +
           stat(fmtStudyTime(tally.ms), "time spent") +
         "</div>" +
         (hard.length
-          ? '<div class="ss-hard"><span class="ss-hard-label">Hardest this session</span><ol>' +
+          ? '<div class="ss-hard"><span class="ss-hard-label">' + (cram ? "Hardest this session" : "Hardest today") + '</span><ol>' +
               hard.map((cid) => '<li><a href="#card/' + encodeURIComponent(cid) + '" data-card="' + esc(cid) + '">' +
                 esc(cardTitle(cid, 60) || cid) + '</a><span class="ss-miss">' + tally.misses[cid] + " × Again</span></li>").join("") +
             "</ol></div>"
@@ -48483,57 +48462,73 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "</div>";
     }
 
-    function sessionProgHTML() {
+    function sessionProgHTML(tally) {
       if (!prog0) return "";
-      const summary = progressRow(prog0.e, false);
+      const summary = progressRow(prog0.e, false, tally);
       if (!summary) return "";
-      const decks = prog0.decks.map((id) => progressRow(id, true)).join("");
+      const decks = prog0.decks.map((id) => progressRow(id, true, tally)).join("");
       return '<div class="sc-progress">' + summary +
-        (decks ? '<div class="sc-decks" role="group" aria-label="Decks with progress this session">' + decks + '</div>' : "") +
+        (decks ? '<div class="sc-decks" role="group" aria-label="Decks studied today">' + decks + '</div>' : "") +
         '</div>';
     }
 
-    function progressRow(e, isDeck) {
+    function progressRow(e, isDeck, tally) {
       const ids = entryCardIds(e), total = ids.length;
       if (!total) return "";
-      let learned = 0, learning = 0, first = 0, newlyLearned = 0;
+      let studied = 0, learned = 0, first = 0, newlyLearned = 0, reviewed = 0;
       for (const id of ids) {
-        if (!isSeen(id)) continue;
-        const start = tally.cards[id];
+        const c = S.cards[id];
+        if (!c) continue;
+        studied++;
+        if (tally.cards.has(id)) reviewed++;
         if (atCriterion(id)) {
-          if (start && start !== "learned") newlyLearned++;
-          else learned++;
-        } else if (start === "new") first++;
-        else learning++;
+          learned++;
+          if (critDays(c).includes(tally.today)) newlyLearned++;
+        } else if (c.first === tally.today) first++;
       }
-      if (isDeck && !first && !newlyLearned) return "";
-      const studied = learned + newlyLearned + learning + first;
-      const title = adOwnTitle(e) || entryInfo(e).title;
-      const gain = [
-        first ? "+" + first + " studied" : "",
-        newlyLearned ? '<span class="sc-learn-new">+' + newlyLearned + ' learned</span>' : "",
-      ].filter(Boolean).join(" · ");
-      const parts = [
-        ["learn", "Previously learned", learned],
-        ["learn-new", "Learned this session", newlyLearned],
-        ["seen", "Still learning", learning],
-        ["seen-new", "First studied this session", first],
-        ["unseen", "Not yet studied", total - studied],
-      ].filter(([, , count]) => count);
-      // A single card can be narrower than a pixel. The key opens the same
-      // count without widening any segment of the bar.
-      const button = ([kind, label, count], inKey) => {
-        const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
-        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
-          esc(text) + '">' + (inKey ? label : "") + '</button>';
-      };
-      const segments = parts.map((part) => button(part, false)).join("");
-      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
-      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
-        '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
-          (gain ? ' <b class="sc-prog-gain">' + gain + "</b>" : "") + "</span></div>" +
-        '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
+      if (isDeck && !reviewed && !first && !newlyLearned) return "";
+
+      // Both the ring and the deck tracks measure coverage. Keep the breakdown
+      // on tap so even a one-card change has a full-sized target.
+      const fmt = (n) => n.toLocaleString("en-GB");
+      const title = esc(adOwnTitle(e) || entryInfo(e).title);
+      const share = 100 * studied / total;
+      const info = (text) => 'data-info="progress" aria-expanded="false" aria-description="' + esc(text) + '"';
+      const details = info(fmt(learned) + " learned · " + fmt(studied - learned) + " still learning · " + fmt(total - studied) + " not yet studied");
+      if (!isDeck) {
+        const percent = share > 0 && share < 1 ? "&lt;1%" : share > 99 && share < 100 ? "&gt;99%" : Math.round(share) + "%";
+        return `
+          <div class="sc-today">Today</div>
+          <div class="sc-metrics">
+            <button type="button" class="sc-new" ${info("Cards you studied for the first time today.")}>
+              <b>${fmt(first)}</b>New cards
+            </button>
+            <button type="button" class="sc-learned" ${info("A card counts as learned on the third separate day you recall it correctly without a miss.")}>
+              <b>${fmt(newlyLearned)}</b>Learned
+            </button>
+          </div>
+          <button type="button" class="sc-subject" ${details}>
+            <span class="sc-ring">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36"/>
+                ${studied ? '<circle cx="40" cy="40" r="36" pathLength="100" stroke-dasharray="' + share + ' 100"/>' : ""}
+              </svg>
+              ${percent}
+            </span>
+            <span class="sc-coverage"><b>${title}</b><strong>${fmt(studied)}</strong> of ${fmt(total)} studied</span>
+          </button>`;
+      }
+
+      const gains = [
+        first ? '<span class="sc-new">' + plural(first, "new card", "new cards") + '</span>' : "",
+        newlyLearned ? '<span class="sc-learned">' + plural(newlyLearned, "card learned", "cards learned") + '</span>' : "",
+        !first && !newlyLearned ? '<span>' + plural(reviewed, "card reviewed", "cards reviewed") + '</span>' : "",
+      ].join("");
+      return `<button type="button" class="sc-prog" ${details}>
+        <span class="sc-prog-h"><span class="sc-prog-t">${title}</span><span class="sc-prog-n">${fmt(studied)} of ${fmt(total)}</span></span>
+        <span class="sc-prog-track" aria-hidden="true"><span style="width:${share}%"></span></span>
+        <span class="sc-prog-gain">${gains}</span>
+      </button>`;
     }
 
     function renderComplete(how) {
@@ -48547,73 +48542,71 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       hideWBTools();
       root.innerHTML = "";
       const card = document.createElement("div");
+      const tally = cramTally || subjectToday();
+      const count = tally.cards.size;
+      const title = targeted ? sess.where : adOwnTitle(entry) || entryInfo(entry).title;
+      const message = cram
+        ? "You reviewed " + plural(count, "card", "cards") + ". Nothing was scheduled — your reviews are where they were."
+        : "You reviewed " + plural(count, "card", "cards") + " in " + title + " today. Your progress is saved.";
       card.className = "placard";
       card.innerHTML = `
         <div class="big">${how && how.timeUp ? "⏱" : "✓"}</div>
         <h2>${how && how.timeUp ? "Time's up" : cram ? "Cram complete" : "Session complete"}</h2>
-        <p>You worked through ${studiedThisSession} card${studiedThisSession === 1 ? "" : "s"}${how && how.timeUp ? " in " + Math.round(boxMs / 60000) + " minutes" : ""}.${cram ? " Nothing was scheduled — your reviews are where they were." : " Your progress is saved."}</p>
-        ${sessionSummaryHTML()}
-        ${sessionProgHTML()}
+        <p>${esc(message)}</p>
+        ${sessionSummaryHTML(tally)}
+        ${sessionProgHTML(tally)}
         ${/* THREE EQUAL BUTTONS ON ONE LINE (Oct 2026, on request: "these three should be formatted more
               neatly"). They were a wrapping flex row, which on most widths put two on one line and the
               third alone under them. `.sc-actions` is a grid of equal columns, however many of the three
               are drawn, stacking to one column on a phone. */""}
         <div class="row sc-actions">
           <button class="btn" id="more">${cram ? "Cram again" : "Keep studying"}</button>
-          ${canUndo() ? '<button class="btn ghost" id="undoLast" title="${esc(undoLabel())}">Undo the last card</button>' : ""}
+          ${canUndo() ? `<button class="btn ghost" id="undoLast" title="${esc(undoLabel())}">Undo the last card</button>` : ""}
           <button class="btn ghost" id="home">Back home</button>
         </div>`;
-      /* …AND THE NEXT ROW DOWN THE LIST (Aug 2026, on request). A reader working through their active
-         decks in order had to go back to the home page between every one of them, which for four decks is
-         four round trips through a page they have already read. It sits BELOW the three above rather than
-         among them, as asked. It was a button naming the deck — "Continue with Spanish A1" — and is now
-         THE ROW ITSELF (Oct 2026, on request: "a banner of the next collection or deck displayed in the
-         active collections list"), drawn by adRowBannerHTML exactly as the home list draws it, under a
-         small "Continue with" label. It is drawn only when there is somewhere to go: see nextStudyRows,
-         which walks the rows the home page is showing and skips anything folded away, finished for the
-         day, or with no work left in it. EVERY SUCH ROW IS DRAWN, not the next alone (Oct 2026, on
-         request), stacked in the list's order from the row after this one. */
-      const nextRows = cram ? [] : nextStudyRows(scopeEntryId(params.scope));   // a cram is a detour, not a step down the list
-      if (nextRows.length) {
-        const nx = document.createElement("div");
-        nx.className = "sc-next";
-        nx.innerHTML = '<span class="sc-next-label">' + esc(t("Continue with")) + '</span>'
-          + '<div class="review-group sc-next-list"><div class="active-decks">' + nextRows.map(adRowBannerHTML).join("") + "</div></div>";
-        card.appendChild(nx);
-        /* …with its progress painted (Oct 2026, on a bug report: the row came out uncoloured). The fills are
-           sized by animateProgs after the home page renders, and this copy of the row never got that pass. */
-        animateProgs(nx);
-      }
       root.appendChild(card);
-      card.querySelector("#home").addEventListener("click", () =>
-        route("home")
-      );
+      const more = card.querySelector("#more"), home = card.querySelector("#home");
+      home.addEventListener("click", () => route("home"));
       // the last card of a session is exactly where a misclick is hardest to live with — the queue is empty
       // and there is no card left to press Undo on, so the way back sits here too
       { const ul = card.querySelector("#undoLast"); if (ul) ul.addEventListener("click", undoGrade); }
-      /* Keep studying after a spent box would otherwise end on the very first card, the clock having run
-         out before the button was pressed: the box is dropped rather than restarted, since a reader who
-         asked for ten minutes and then asked for more has plainly stopped counting. */
-      // (a fresh object without `_tally`, so the next session is summarised on its own; a cram deals again)
-      card.querySelector("#more").addEventListener("click", () => {
-        boxMs = 0; boxFrom = 0;
-        if (cram) { startCram(cram.entry); return; }
-        const next = Object.assign({}, params, { box: 0 });
-        delete next._tally; delete next._prog0;
-        route("study", next);
-      });
+      if (cram) more.addEventListener("click", () => startCram(cram.entry));
+      else {
+        const rows = activeDeckRowsHTML(activeEntryIds(), entry);
+        const nx = document.createElement("section");
+        nx.className = "banners sc-next";
+        nx.innerHTML = `<div class="review-group has-active sc-next-list">
+          <div class="rv-sec-h"><h2 class="rv-sec-l sc-next-label">Continue with</h2></div>
+          <div class="active-decks">${rows}</div>
+        </div>`;
+        const list = nx.querySelector(".active-decks");
+        const go = (id) => route("study", { scope: entryScope(id) });
+        const updateNext = () => {
+          const id = nextStudyRow(list, entry);
+          more.hidden = !id;
+          more.title = id ? "Continue with " + (adOwnTitle(id) || entryInfo(id).title) : "";
+          home.classList.toggle("ghost", !!id);
+          more.onclick = id ? () => go(id) : null;
+        };
+        if (rows) {
+          root.appendChild(nx);
+          adSyncFold(list);
+          wireDeckFolds(list, updateNext);
+          list.querySelectorAll("[data-review]").forEach((row) => {
+            row.addEventListener("click", () => go(row.dataset.review));
+            row.addEventListener("keydown", (e) => {
+              if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(row.dataset.review); }
+            });
+          });
+          animateProgs(list);
+        }
+        updateNext();
+      }
       // the summary's hardest cards open at their own address, which is read-only (see PAGES.card)
       card.querySelectorAll(".ss-hard a[data-card]").forEach((a) => a.addEventListener("click", (e) => {
         e.preventDefault();
         route("card", { id: a.dataset.card });
       }));
-      // the scope a row is tapped with on the home page, which is the one place that decides what a row
-      // means: a community deck, a subdeck and a direction all ride in on the same entry id
-      card.querySelectorAll(".sc-next [data-review]").forEach((nb) => {
-        const go = () => route("study", { scope: entryScope(nb.dataset.review) });
-        nb.addEventListener("click", go);
-        nb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
-      });
     }
   };
 
