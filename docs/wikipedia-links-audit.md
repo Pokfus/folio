@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12107 | the title is the article |
+| `ok` | 12113 | the title is the article |
 | `redirect-variant` | 652 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1164 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1159 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 326 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
-| `none` | 1860 | nothing matched; no link |
+| `section-redirect` | 325 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
+| `none` | 1861 | nothing matched; no link |
 
-**14062 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14063 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1164)
+## Redirected to a differently named article — check each (1159)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -949,15 +949,10 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ru-130` **Ivan Kalita** → [Ivan I of Moscow](https://en.wikipedia.org/wiki/Ivan_I_of_Moscow) (from `Ivan Kalita`)
 - `ru-133` **Metropolitan Alexius** → [Alexius, Metropolitan of Kiev](https://en.wikipedia.org/wiki/Alexius,_Metropolitan_of_Kiev) (from `Metropolitan Alexius`)
 - `ru-136` **Simeon the Proud** → [Simeon of Moscow](https://en.wikipedia.org/wiki/Simeon_of_Moscow) (from `Simeon the Proud`)
-- `ru-174` **Moscow Kremlin** → [Kremlin](https://en.wikipedia.org/wiki/Kremlin) (from `Moscow Kremlin`)
-- `ru-178` **Mengli Giray** → [Meñli I Giray](https://en.wikipedia.org/wiki/Me%C3%B1li_I_Giray) (from `Mengli Giray`)
-- `ru-179` **Judaisers** → [Judaizers](https://en.wikipedia.org/wiki/Judaizers) (from `Judaisers`)
 - `ru-180` **Joseph of Volokolamsk** → [Joseph Volotsky](https://en.wikipedia.org/wiki/Joseph_Volotsky) (from `Joseph of Volokolamsk`)
 - `ru-181` **Nil Sorsky** → [Nilus of Sora](https://en.wikipedia.org/wiki/Nilus_of_Sora) (from `Nil Sorsky`)
-- `ru-183` **Third Rome** → [Succession of the Roman Empire](https://en.wikipedia.org/wiki/Succession_of_the_Roman_Empire) (from `Third Rome`)
 - `ru-184` **Vasily III** → [Vasili III of Russia](https://en.wikipedia.org/wiki/Vasili_III_of_Russia) (from `Vasily III`)
 - `ru-186` **Grand Principality of Ryazan** → [Principality of Ryazan](https://en.wikipedia.org/wiki/Principality_of_Ryazan) (from `Grand Principality of Ryazan`)
-- `ru-190` **Rerum Moscoviticarum Commentarii** → [Notes on Muscovite Affairs](https://en.wikipedia.org/wiki/Notes_on_Muscovite_Affairs) (from `Rerum Moscoviticarum Commentarii`)
 - `ru-214` **Metropolitan Philip** → [Philip II, Metropolitan of Moscow](https://en.wikipedia.org/wiki/Philip_II,_Metropolitan_of_Moscow) (from `Metropolitan Philip`)
 - `ru-235` **Vasily IV** → [Vasili IV of Russia](https://en.wikipedia.org/wiki/Vasili_IV_of_Russia) (from `Vasily IV`)
 - `ru-236` **Bolotnikov rebellion** → [Ivan Bolotnikov](https://en.wikipedia.org/wiki/Ivan_Bolotnikov) (from `Bolotnikov rebellion`)
@@ -1353,7 +1348,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (121)
+## Disambiguation pages that could not be settled (120)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1464,7 +1459,6 @@ Pick the right article by hand, or leave the card without a link.
 - `ru-018` **Itil** — `Itil` is a disambiguation page; its links: `ITIL`, `Itil (river)`
 - `ru-027` **Merya** — `Merya` is a disambiguation page; its links: `Merya people`, `Merya language`, `Merya (Tanzanian ward)`
 - `ru-043` **Rus'–Byzantine treaties** — `Rus'–Byzantine Treaty` is a disambiguation page; its links: `Rus'–Byzantine Treaty (907)`, `Rus'–Byzantine Treaty (911)`, `Rus'–Byzantine Treaty (945)`
-- `ru-132` **Metropolitan Peter** — `Metropolitan Peter` is a disambiguation page
 - `ru-794` **Chuvash** — `Chuvash` is a disambiguation page; its links: `Chuvash language`, `Chuvash people`, `Chuvash Autonomous Soviet Socialist Republic`, `Chuvash Autonomous Oblast`
 - `ru-881` **Yuri's Day** — `Yuri's Day` is a disambiguation page; its links: `Yuri's Day in Autumn`, `Yuri's Day in Spring`, `Yuri's Day (film)`
 - `ru-903` **byt** — `Byt` is a disambiguation page
@@ -1495,7 +1489,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (326)
+## Section redirects — no dedicated page (325)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1784,7 +1778,6 @@ Wikipedia treats these as part of another article. No link.
 - `rm-920` **prodigium** — `Prodigium` only redirects into `Glossary of ancient Roman religion#prodigium`
 - `rm-930` **superstitio** — `Superstitio` only redirects into `Glossary of ancient Roman religion#superstitio`
 - `rm-938` **Roman satire** — `Satura` only redirects into `Satire#Term`
-- `ru-106` **Tatar yoke** — `Tatar yoke` only redirects into `Mongol invasion of Kievan Rus'#Legacy`
 - `ru-158` **Boyar Duma** — `Boyar Duma` only redirects into `Duma#Boyar duma`
 - `ru-212` **oprichnik** — `Oprichnik` only redirects into `Oprichnina#Organization`
 - `ru-308` **civil script** — `Civil script` only redirects into `Reforms of Russian orthography#18th-century changes`
@@ -1826,7 +1819,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1860)
+## No article found (1861)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3537,15 +3530,16 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-997` **fabri tignarii**
 - `ru-073` **Instruction of Vladimir Monomakh** — search suggests `Vladimir II Monomakh`, `Nicholas II`, `Social security system in Russia`, `Gytha of Wessex`, `Coat of arms of Russia`
 - `ru-081` **sack of Kyiv** — search suggests `Kyiv`, `Battle of Kyiv`, `Timeline of Kyiv`, `Siege of Kiev (1240)`, `Kyiv Pechersk Lavra`
-- `ru-103` **vykhod** — search suggests `Nataliya Medvedeva (singer)`, `Sudebnik of 1497`, `Landed Army`, `Golden Horde`, `Battle of Kozelsk`
+- `ru-103` **Mongol tribute**
 - `ru-104` **Mongol census** — search suggests `Mongol invasion of Kievan Rus'`, `2010 Russian census`, `Mongols`, `Mongol Empire`, `2021 Russian census`
 - `ru-118` **Diocese of Sarai** — search suggests `Sarai (city)`, `Krutitsy`, `Turkic Christians`, `Juvenal Poyarkov`, `Ivan I of Moscow`
-- `ru-135` **Tver uprising** — search suggests `Tver Uprising of 1327`, `Principality of Tver`, `Aleksandr of Tver`, `Mikhail of Tver`, `Ivan I of Moscow`
-- `ru-169` **sovereign of all Rus'** — search suggests `Sovereign of all Russia`, `Tsar of all Russia`, `Ivan III of Russia`, `List of Russian monarchs`, `Great Russia`
+- `ru-124` **breakup of the Golden Horde**
+- `ru-131` **move of the metropolitan see to Moscow**
+- `ru-139` **white-stone Kremlin**
+- `ru-145` **monastic colonisation**
 - `ru-172` **pomestie** — search suggests `Ivan III of Russia`, `Novgorod Republic`, `Matvei Bashkin`, `Boyar scions`
 - `ru-193` **boyar rule** — search suggests `Boyar`, `Good tsar, bad boyars`, `Seven Boyars`, `Tsardom of Russia`, `Feodor I of Russia`
 - `ru-194` **coronation of Ivan IV** — search suggests `Feodor I of Russia`, `Ivan the Terrible`, `Ivan III of Russia`, `Tsar of all Russia`, `Coronation of the Russian monarch`
-- `ru-196` **Moscow uprising of 1547** — search suggests `Moscow Uprising`, `Moscow`, `Fire of Moscow (1547)`, `Tsardom of Russia`, `List of Russian monarchs`
 - `ru-201` **Decree on Service** — search suggests `Orders, decorations, and medals of Russia`, `FSB Border Service of Russia`, `Federal Security Service`, `Decree`, `Special Communications Service of Russia`
 - `ru-258` **urochnye leta** — search suggests `Fixed years`, `Forbidden years`
 - `ru-301` **Spiritual Regulation** — search suggests `Central Spiritual Board of Buddhists of the USSR`, `Russian Empire`, `United Russia`, `Catherine the Great`, `French invasion of Russia`
