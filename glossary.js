@@ -25618,7 +25618,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chandragupta_I": "reigned c. 319 – 335 CE",
 "Samudragupta": "reigned c. 335 – 375 CE",
 "Chandragupta_II": "reigned c. 375 or 380 – 415 CE",
-"Major_Pillar_Edicts": "c. 243–237 BCE",
+"Major_Pillar_Edicts": "c. 243 – 242 BCE",
 "Decipherment_of_Brahmi": "1837–1838",
 "Brahmi_script": "c. 350 BCE–450 CE",
 "Kharosthi": "c. 400 BCE–400 CE",
@@ -28198,7 +28198,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "COVID-19_pandemic": "2019–2023",
 "Ajivika": "c. 600 BCE – after 1300 CE",
 "Indica_(Megasthenes)": "c. 300 BCE",
-"Ashoka's_policy_of_Dhamma": "from c. 257 BCE"
+"Ashoka's_policy_of_Dhamma": "from c. 257 BCE",
+"Lion_Capital_of_Ashoka": "c. 250 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
