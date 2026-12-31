@@ -19142,7 +19142,9 @@ window.GLOSSARY = {
 "Tori_Busshi": "",
 "Japanese_missions_to_Tang_China": "",
 "Great_Buddha_of_Nara": "",
-"Shōsōin_treasures": ""
+"Shōsōin_treasures": "",
+"Ennin": "",
+"Engishiki": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24098,10 +24100,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Empress_Shōshi": "988 CE – 25 October 1074",
 "Cloistered_rule": "3 January 1087 – 1185",
 "Emperor_Shirakawa": "1053 – 24 July 1129; reigned 1073 – 1087",
-"Kiroku_Shōen_Kenkeijo": "1069",
-"Sugawara_no_Michizane": "845–903",
-"Kūkai": "774–835",
-"Saichō": "767–822",
+"Kiroku_Shōen_Kenkeijo": "Founded 1069",
+"Sugawara_no_Michizane": "845 – 903 CE",
+"Kūkai": "Probably 774 – 835 CE",
+"Saichō": "766 or 767 – 822 CE",
 "Ōjōyōshū": "985",
 "Fujiwara_no_Yorimichi": "992–1074",
 "Murasaki_Shikibu": "c. 973 – c. 1014",
@@ -28243,7 +28245,17 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Soyōchō": "In the Taihō Code of 701 CE",
 "Emishi": "Named in records of the 7th – 9th centuries CE",
 "Mokkan": "7th – 8th centuries CE",
-"Sesshō_and_Kampaku": "866 CE – 1868"
+"Sesshō_and_Kampaku": "866 CE – 1868",
+"Ennin": "793 or 794 – 864 CE",
+"Kokufū_bunka": "10th – 12th century",
+"Shingon_Buddhism": "Founded in the early 9th century CE",
+"Engishiki": "Ordered 905 CE; in force 967 CE",
+"Tendai": "Recognised 806 CE",
+"Mount_Hiei": "Temple founded 788 CE",
+"Sōhei": "Mainly late 11th – 16th century",
+"Daijō-kan": "Set out in law 701 CE",
+"Shōen": "8th century CE to the end of the Middle Ages",
+"Zuryō": "10th and 11th centuries"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34761,21 +34773,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cloistered_rule": ["insei","Insei","cloister government","cloistered government","cloistered rule"],
 "Emperor_Shirakawa": ["Shirakawa","Shirakawa-tennō","Shirakawa Tennō","Emperor Shirakawa","Shirakawa-in"],
 "Kugyō": ["kugyō","Kugyo","kugyo"],
-"Shōen": ["shōen","Shoen","shoen"],
-"Kiroku_Shōen_Kenkeijo": ["Kiroku Shoen Kenkeijo"],
-"Zuryō": ["zuryō","Zuryo","zuryo"],
-"Kebiishi": ["kebiishi"],
+"Shōen": ["shōen","Shoen","shoen","shō"],
+"Kiroku_Shōen_Kenkeijo": ["Kiroku Shoen Kenkeijo","Kirokujo","Kirokusho"],
+"Zuryō": ["zuryō","Zuryo","zuryo","custodial governor","custodial governors"],
+"Kebiishi": ["kebiishi","kebiishi-chō","kebiishichō"],
 "Nenjū_gyōji": ["nenjū gyōji","nenju gyoji","Nenju gyoji","nenchū gyōji"],
 "Onmyōdō": ["Onmyodo","onmyōdō","onmyodo","Way of Yin and Yang"],
-"Katatagae": ["katatagae","kata-tagae"],
+"Katatagae": ["katatagae","kata-tagae","katatagai","directional taboo"],
 "Sugawara_no_Michizane": ["Michizane","Kankō"],
-"Kokufū_bunka": ["Kokufu bunka","kokufū bunka","kokufu bunka"],
+"Kokufū_bunka": ["Kokufu bunka","kokufū","National-style culture","National culture"],
 "Kūkai": ["Kukai","Kōbō Daishi","Kobo Daishi"],
-"Shingon_Buddhism": ["Shingon","Shingon school","Shingon-shū"],
+"Shingon_Buddhism": ["Shingon","Shingon school","Shingon-shū","Shingon-shu"],
 "Saichō": ["Saicho","Dengyō Daishi","Dengyo Daishi"],
-"Tendai": ["Tendai school","Tendai Buddhism","Tendai-shū"],
-"Mount_Hiei": ["Hieizan","Hiei-zan","Mt. Hiei"],
-"Sōhei": ["Sohei","sōhei","sohei","warrior monks","monk-soldiers"],
+"Tendai": ["Tendai school","Tendai Buddhism","Tendai-shū","Tendai-shu"],
+"Mount_Hiei": ["Hieizan","Hiei-zan","Mt. Hiei","Mt Hiei"],
+"Sōhei": ["Sohei","sōhei","sohei","monk-soldiers"],
 "Ōjōyōshū": ["Ojoyoshu","Ōjō yōshū","Essentials of Salvation"],
 "Fujiwara_no_Yorimichi": ["Yorimichi","Uji Kanpaku"],
 "Nyōbō": ["nyōbō","Nyobo","nyobo"],
@@ -41640,7 +41652,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shōsōin_treasures": ["Shosoin treasures","Shōsōin medicines","Shosoin medicines","treasures of the Shōsōin"],
 "Kojiki": ["Records of Ancient Matters","Record of Ancient Matters"],
 "Shōsōin": ["Shosoin","Shōsō-in","Shoso-in","Shōsōin Repository"],
-"Emishi": ["Emishi","Yemishi"]
+"Emishi": ["Emishi","Yemishi"],
+"Ennin": ["Jikaku Daishi"],
+"Engishiki": ["Engi shiki","Engi-shiki","Procedures of the Engi Era","Yengishiki"],
+"Daijō-kan": ["Daijōkan","Daijokan","Dajōkan","Dajokan","Great Council of State","Grand Council of State"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49077,7 +49092,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Li_(unit)": ["concept","measurement","history","china","korea"],
 "Kyoto": ["city","place","history","japan","capital"],
 "Ise_Grand_Shrine": ["building","religion","history","japan","shinto"],
-"Daijō-kan": ["institution","history","politics","japan","law"],
+"Daijō-kan": ["institution","history","politics","japan","heian"],
 "Huainanzi": ["text","philosophy","literature","history","china"],
 "Parodos": ["concept","literature","theatre","music","greece"],
 "Prologue": ["concept","literature","theatre","greece"],
@@ -52246,21 +52261,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Empress_Shōshi": ["person","history","politics","japan","heian","women"],
 "Cloistered_rule": ["institution","history","politics","japan","heian"],
 "Emperor_Shirakawa": ["ruler","person","history","japan","heian","politics"],
-"Kugyō": ["title","history","japan","heian","politics"],
-"Shōen": ["institution","history","japan","economy"],
-"Kiroku_Shōen_Kenkeijo": ["institution","history","japan","heian","law"],
-"Zuryō": ["title","history","japan","heian","politics"],
+"Kugyō": ["title","history","politics","japan","heian"],
+"Shōen": ["institution","history","economy","japan","heian"],
+"Kiroku_Shōen_Kenkeijo": ["institution","history","law","economy","japan","heian"],
+"Zuryō": ["title","history","politics","economy","japan","heian"],
 "Kebiishi": ["institution","history","japan","heian","law"],
 "Nenjū_gyōji": ["practice","history","japan","ritual"],
 "Onmyōdō": ["practice","history","japan","religion","divination"],
 "Katatagae": ["practice","history","japan","heian","divination"],
-"Sugawara_no_Michizane": ["person","history","japan","heian","literature"],
+"Sugawara_no_Michizane": ["person","history","japan","heian","politics","literature"],
 "Kokufū_bunka": ["concept","history","japan","heian","culture"],
 "Kūkai": ["person","history","japan","buddhism","heian"],
 "Shingon_Buddhism": ["religion","history","japan","buddhism","heian"],
 "Saichō": ["person","history","japan","buddhism","heian"],
-"Tendai": ["religion","history","japan","buddhism","heian"],
-"Mount_Hiei": ["place","history","japan","buddhism","religion"],
+"Tendai": ["religion","institution","history","japan","buddhism","heian"],
+"Mount_Hiei": ["place","mountain","history","japan","buddhism","religion"],
 "Sōhei": ["institution","history","japan","warfare","buddhism"],
 "Ōjōyōshū": ["text","history","japan","buddhism","religion"],
 "Fujiwara_no_Yorimichi": ["person","history","japan","heian","politics"],
@@ -61160,7 +61175,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tori_Busshi": ["person","history","japan","art","sculpture","buddhism"],
 "Japanese_missions_to_Tang_China": ["event","history","japan","china","diplomacy"],
 "Great_Buddha_of_Nara": ["object","history","japan","buddhism","art","sculpture"],
-"Shōsōin_treasures": ["object","history","japan","art","buddhism"]
+"Shōsōin_treasures": ["object","history","japan","art","buddhism"],
+"Ennin": ["person","history","japan","heian","buddhism"],
+"Engishiki": ["text","history","japan","heian","law"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
