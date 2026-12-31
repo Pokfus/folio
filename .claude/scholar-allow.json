@@ -781,6 +781,12 @@
  "in-308": {
   "Barani": "PRE1800: born 1800 or earlier"
  },
+ "in-309": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
+ "in-310": {
+  "Barani": "PRE1800: medieval chronicler"
+ },
  "in-311": {
   "Barani": "PRE1800: born 1800 or earlier"
  },
@@ -2204,6 +2210,27 @@
  },
  "in-328": {
   "Nizami": "NOMATCH: the sentence names the 12th-century Persian poet Nizami Ganjavi, not K. A. Nizami"
+ },
+ "in-341": {
+  "Razzaq": "PRE1800: envoy who came in 1443"
+ },
+ "in-344": {
+  "Razzaq": "PRE1800: envoy who came in 1443"
+ },
+ "in-351": {
+  "Razzaq": "PRE1800: envoy who came in 1443"
+ },
+ "in-354": {
+  "Nuniz": "PRE1800: horse trader at Vijayanagara in the 1530s"
+ },
+ "in-355": {
+  "Nuniz": "PRE1800: horse trader at Vijayanagara in the 1530s"
+ },
+ "in-359": {
+  "Federici": "PRE1800: Venetian traveller who reached Vijayanagara about 1567"
+ },
+ "in-360": {
+  "Federici": "PRE1800: Venetian traveller who reached Vijayanagara about 1567"
  },
  "wh-028": {
   "Prestwich": "ACTOR: named as the geologist who saw a worked flint in situ in the Somme gravel in 1859 (a witness), not for an argument"
