@@ -20305,12 +20305,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hōryū-ji": "founded 607 CE, by tradition; rebuilt c. 680 – 710 CE",
 "Empress_Suiko": "554 – 628 CE",
 "Taika_Reform": "646 CE, by tradition",
-"Emperor_Tenji": "668 – 671 CE",
-"Emperor_Tenmu": "673 – 686 CE",
+"Emperor_Tenji": "626 – 672 CE",
+"Emperor_Tenmu": "673 – 686 CE (reign)",
 "Fujiwara-kyō": "694 – 710 CE",
 "Handen": "7th – 10th centuries CE",
-"Isshi_incident": "645 CE",
-"Jinshin_War": "672 CE",
+"Isshi_incident": "10 July 645 CE",
+"Jinshin_War": "24 July – 21 August 672 CE",
 "Kokugunri_system": "8th – 10th centuries CE",
 "Ritsuryō": "7th – 10th centuries CE",
 "Taihō_Code": "701 CE",
@@ -41583,7 +41583,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Five_kings_of_Wa": ["five kings of Wa","Five Kings of Wa","Wa no goō","San, Chin, Sai, Kō and Bu"],
 "Seventeen-article_constitution": ["Seventeen-Article Constitution","Constitution of Prince Shōtoku","Jūshichijō kenpō"],
 "Japanese_missions_to_Sui_China": ["Kenzuishi","Japanese embassies to Sui China","embassies to Sui","missions to Sui China"],
-"Taika_Reform": ["Taika Reforms","Taika reforms","Taika Reform Edict","Taika no kaishin"]
+"Taika_Reform": ["Taika Reforms","Taika reforms","Taika Reform Edict","Taika no kaishin"],
+"Isshi_incident": ["Isshi Incident","Isshi coup","Isshi no hen"],
+"Emperor_Tenji": ["Tenji","Tenchi","Naka no Ōe","Prince Naka no Ōe","Emperor Tenchi"],
+"Jinshin_War": ["Jinshin war","Jinshin Rebellion","Jinshin Disturbance","Jinshin no ran"],
+"Emperor_Tenmu": ["Tenmu","Temmu","Emperor Temmu","Prince Ōama"],
+"Ritsuryō": ["ritsuryō","ritsuryō system","ritsuryō state","ritsuryo"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -44821,7 +44826,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Fujiwara-kyō": ["place","city","history","japan","architecture"],
 "Handen": ["practice","history","japan","law","agriculture"],
 "Isshi_incident": ["event","history","japan","politics","asuka period"],
-"Jinshin_War": ["event","history","japan","warfare","asuka period"],
+"Jinshin_War": ["event","war","history","japan","asuka period"],
 "Kokugunri_system": ["institution","history","japan","politics","law"],
 "Ritsuryō": ["concept","history","japan","law","politics"],
 "Taihō_Code": ["text","history","japan","law","politics"],
