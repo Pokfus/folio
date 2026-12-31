@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T03:28Z",
+ "generated": "2026-12-31T03:32Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12010,
-  "redirect-broader": 1154,
-  "redirect-variant": 650,
-  "section-redirect": 321,
-  "none": 1808,
-  "disambig-resolved": 117,
+  "ok": 12076,
+  "redirect-broader": 1161,
+  "redirect-variant": 656,
+  "section-redirect": 322,
+  "none": 1826,
+  "disambig-resolved": 119,
   "disambiguation": 123,
   "list-page": 11,
   "undefined": 2,
@@ -128348,6 +128348,838 @@
    "answer": "Nanyue",
    "title": "Nanyue",
    "url": "https://en.wikipedia.org/wiki/Nanyue",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-001": {
+   "answer": "France",
+   "title": "France",
+   "url": "https://en.wikipedia.org/wiki/France",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-002": {
+   "answer": "Hexagon",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "fr-003": {
+   "answer": "Massif Central",
+   "title": "Massif Central",
+   "url": "https://en.wikipedia.org/wiki/Massif_Central",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-004": {
+   "answer": "Loire",
+   "title": "Loire",
+   "url": "https://en.wikipedia.org/wiki/Loire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-005": {
+   "answer": "Le Moustier",
+   "title": "Le Moustier",
+   "url": "https://en.wikipedia.org/wiki/Le_Moustier",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-006": {
+   "answer": "cave painting",
+   "title": "Cave painting",
+   "url": "https://en.wikipedia.org/wiki/Cave_painting",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-007": {
+   "answer": "Lascaux",
+   "title": "Lascaux",
+   "url": "https://en.wikipedia.org/wiki/Lascaux",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-008": {
+   "answer": "Chauvet Cave",
+   "title": "Chauvet Cave",
+   "url": "https://en.wikipedia.org/wiki/Chauvet_Cave",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-009": {
+   "answer": "Neolithic France",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Neolithic France",
+   "target": "Prehistory of France#The Neolithic"
+  },
+  "fr-010": {
+   "answer": "Carnac stones",
+   "title": "Carnac stones",
+   "url": "https://en.wikipedia.org/wiki/Carnac_stones",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-011": {
+   "answer": "Bell Beaker culture",
+   "title": "Bell Beaker culture",
+   "url": "https://en.wikipedia.org/wiki/Bell_Beaker_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-012": {
+   "answer": "Hallstatt culture",
+   "title": "Hallstatt culture",
+   "url": "https://en.wikipedia.org/wiki/Hallstatt_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-013": {
+   "answer": "Hecataeus of Miletus",
+   "title": "Hecataeus of Miletus",
+   "url": "https://en.wikipedia.org/wiki/Hecataeus_of_Miletus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-014": {
+   "answer": "Massalia",
+   "title": "Massalia",
+   "url": "https://en.wikipedia.org/wiki/Massalia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-015": {
+   "answer": "anachronism",
+   "title": "Anachronism",
+   "url": "https://en.wikipedia.org/wiki/Anachronism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-016": {
+   "answer": "Gaul",
+   "title": "Gaul",
+   "url": "https://en.wikipedia.org/wiki/Gaul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-017": {
+   "answer": "Gauls",
+   "title": "Gauls",
+   "url": "https://en.wikipedia.org/wiki/Gauls",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-018": {
+   "answer": "Aedui",
+   "title": "Aedui",
+   "url": "https://en.wikipedia.org/wiki/Aedui",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-019": {
+   "answer": "Gaulish society",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gaulish",
+    "Gauls",
+    "Demographics of France",
+    "Old French",
+    "History of France"
+   ]
+  },
+  "fr-020": {
+   "answer": "Druids",
+   "title": "Druid",
+   "url": "https://en.wikipedia.org/wiki/Druid",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Druids"
+  },
+  "fr-021": {
+   "answer": "Gaulish religion",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "fr-022": {
+   "answer": "Oppidum",
+   "title": "Oppidum",
+   "url": "https://en.wikipedia.org/wiki/Oppidum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-023": {
+   "answer": "Bibracte",
+   "title": "Bibracte",
+   "url": "https://en.wikipedia.org/wiki/Bibracte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-024": {
+   "answer": "Gaulish agriculture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paris",
+    "Demographics of France",
+    "French language",
+    "Vichy France",
+    "Asia–France relations"
+   ]
+  },
+  "fr-025": {
+   "answer": "Gaulish coinage",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Celtic coinage",
+    "Greeks in pre-Roman Gaul",
+    "Aquitani",
+    "Armorica",
+    "Vercingetorix"
+   ]
+  },
+  "fr-026": {
+   "answer": "Wine trade in Gaul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Greeks in pre-Roman Gaul",
+    "French wine",
+    "Ancient Rome and wine",
+    "Roman Gaul",
+    "History of wine"
+   ]
+  },
+  "fr-027": {
+   "answer": "Gaulish language",
+   "title": "Gaulish",
+   "url": "https://en.wikipedia.org/wiki/Gaulish",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gaulish language"
+  },
+  "fr-028": {
+   "answer": "Gallia Narbonensis",
+   "title": "Gallia Narbonensis",
+   "url": "https://en.wikipedia.org/wiki/Gallia_Narbonensis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-029": {
+   "answer": "Gallic Wars",
+   "title": "Gallic Wars",
+   "url": "https://en.wikipedia.org/wiki/Gallic_Wars",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-030": {
+   "answer": "Vercingetorix",
+   "title": "Vercingetorix",
+   "url": "https://en.wikipedia.org/wiki/Vercingetorix",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-031": {
+   "answer": "Siege of Alesia",
+   "title": "Battle of Alesia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Siege of Alesia"
+  },
+  "fr-032": {
+   "answer": "Parisii",
+   "title": "Parisii (Gaul)",
+   "url": "https://en.wikipedia.org/wiki/Parisii_(Gaul)",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Parisii"
+  },
+  "fr-033": {
+   "answer": "Statue of Vercingetorix",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Vercingetorix Monument",
+    "Vercingetorix",
+    "Statue of Liberty",
+    "Conservation-restoration of the Statue of Liberty",
+    "Battle of Alesia"
+   ]
+  },
+  "fr-034": {
+   "answer": "Our ancestors the Gauls",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gauls",
+    "History of France",
+    "Name of France",
+    "Lyon Tablet",
+    "France"
+   ]
+  },
+  "fr-035": {
+   "answer": "Asterix",
+   "title": "Asterix",
+   "url": "https://en.wikipedia.org/wiki/Asterix",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-036": {
+   "answer": "Roman Gaul",
+   "title": "Roman Gaul",
+   "url": "https://en.wikipedia.org/wiki/Roman_Gaul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-037": {
+   "answer": "Three Gauls",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Amphitheatre of the Three Gauls",
+    "Gauls",
+    "Sanctuary of the Three Gauls",
+    "Gaul",
+    "History of France"
+   ]
+  },
+  "fr-038": {
+   "answer": "Lugdunum",
+   "title": "Lugdunum",
+   "url": "https://en.wikipedia.org/wiki/Lugdunum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-039": {
+   "answer": "Augustodunum",
+   "title": "Autun",
+   "url": "https://en.wikipedia.org/wiki/Autun",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Augustodunum"
+  },
+  "fr-040": {
+   "answer": "Via Domitia",
+   "title": "Via Domitia",
+   "url": "https://en.wikipedia.org/wiki/Via_Domitia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-041": {
+   "answer": "Pont du Gard",
+   "title": "Pont du Gard",
+   "url": "https://en.wikipedia.org/wiki/Pont_du_Gard",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-042": {
+   "answer": "Nîmes and Arles",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nîmes–Alès–Camargue–Cévennes Airport",
+    "Nîmes",
+    "Arles",
+    "Téji Savanier",
+    "Nîmes Cathedral"
+   ]
+  },
+  "fr-043": {
+   "answer": "Roman villa",
+   "title": "Roman villa",
+   "url": "https://en.wikipedia.org/wiki/Roman_villa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-044": {
+   "answer": "Gallo-Romans",
+   "title": "Gallo-Roman culture",
+   "url": "https://en.wikipedia.org/wiki/Gallo-Roman_culture",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Gallo-Romans"
+  },
+  "fr-045": {
+   "answer": "Romanisation",
+   "title": "Romanization",
+   "url": "https://en.wikipedia.org/wiki/Romanization",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Romanisation"
+  },
+  "fr-046": {
+   "answer": "Gallo-Roman religion",
+   "title": "Gallo-Roman religion",
+   "url": "https://en.wikipedia.org/wiki/Gallo-Roman_religion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-047": {
+   "answer": "Latin",
+   "title": "Latin",
+   "url": "https://en.wikipedia.org/wiki/Latin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-048": {
+   "answer": "Gallic Empire",
+   "title": "Gallic Empire",
+   "url": "https://en.wikipedia.org/wiki/Gallic_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-049": {
+   "answer": "Early Christianity in Gaul",
+   "title": "Christianity in Gaul",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Gaul",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "fr-050": {
+   "answer": "martyrs of Lyon",
+   "title": "Persecution in Lyon",
+   "url": "https://en.wikipedia.org/wiki/Persecution_in_Lyon",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Martyrs of Lyon"
+  },
+  "fr-051": {
+   "answer": "Saint Martin of Tours",
+   "title": "Martin of Tours",
+   "url": "https://en.wikipedia.org/wiki/Martin_of_Tours",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Saint Martin of Tours"
+  },
+  "fr-052": {
+   "answer": "bishops of Roman Gaul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Roman Gaul",
+    "Gallo-Roman culture",
+    "Primate of the Gauls",
+    "Christianity in Gaul",
+    "Clovis I"
+   ]
+  },
+  "fr-053": {
+   "answer": "Crisis of the Third Century",
+   "title": "Crisis of the Third Century",
+   "url": "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-054": {
+   "answer": "late Roman army",
+   "title": "Late Roman army",
+   "url": "https://en.wikipedia.org/wiki/Late_Roman_army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-055": {
+   "answer": "foederati",
+   "title": "Foederati",
+   "url": "https://en.wikipedia.org/wiki/Foederati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-056": {
+   "answer": "Visigothic Kingdom",
+   "title": "Visigothic Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Visigothic_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-057": {
+   "answer": "Burgundians",
+   "title": "Burgundians",
+   "url": "https://en.wikipedia.org/wiki/Burgundians",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-058": {
+   "answer": "Syagrius",
+   "title": "Syagrius",
+   "url": "https://en.wikipedia.org/wiki/Syagrius",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-059": {
+   "answer": "late antiquity in Gaul",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Greeks in pre-Roman Gaul",
+    "Late antiquity",
+    "Christianity in Gaul",
+    "Anderitum (Gaul)",
+    "Dying Gaul"
+   ]
+  },
+  "fr-060": {
+   "answer": "civitas",
+   "title": "Civitas",
+   "url": "https://en.wikipedia.org/wiki/Civitas",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-061": {
+   "answer": "Franks",
+   "title": "Franks",
+   "url": "https://en.wikipedia.org/wiki/Franks",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-062": {
+   "answer": "Clovis I",
+   "title": "Clovis I",
+   "url": "https://en.wikipedia.org/wiki/Clovis_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-063": {
+   "answer": "baptism of Clovis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clovis I",
+    "Audovera",
+    "Holy Ampulla",
+    "Clotilde",
+    "Franco-Gothic War (507–511)"
+   ]
+  },
+  "fr-064": {
+   "answer": "Christianisation of the Franks",
+   "title": "Christianization of the Franks",
+   "url": "https://en.wikipedia.org/wiki/Christianization_of_the_Franks",
+   "via": "variant",
+   "status": "ok"
+  },
+  "fr-065": {
+   "answer": "Frankish kingdom",
+   "title": "Francia",
+   "url": "https://en.wikipedia.org/wiki/Francia",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Frankish kingdom"
+  },
+  "fr-066": {
+   "answer": "Salic law",
+   "title": "Salic law",
+   "url": "https://en.wikipedia.org/wiki/Salic_law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-067": {
+   "answer": "Merovingian dynasty",
+   "title": "Merovingian dynasty",
+   "url": "https://en.wikipedia.org/wiki/Merovingian_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-068": {
+   "answer": "partition of Clovis’s kingdom",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Clovis I",
+    "France in the early modern period",
+    "France",
+    "Merovingian dynasty",
+    "Kingdom of Burgundy"
+   ]
+  },
+  "fr-069": {
+   "answer": "Austrasia",
+   "title": "Austrasia",
+   "url": "https://en.wikipedia.org/wiki/Austrasia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-070": {
+   "answer": "Gregory of Tours",
+   "title": "Gregory of Tours",
+   "url": "https://en.wikipedia.org/wiki/Gregory_of_Tours",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-071": {
+   "answer": "wergild",
+   "title": "Weregild",
+   "url": "https://en.wikipedia.org/wiki/Weregild",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Wergild"
+  },
+  "fr-072": {
+   "answer": "Merovingian trade",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Merovingian dynasty",
+    "Slavery in France",
+    "France",
+    "Slavery in Merovingian Francia",
+    "End of slavery in France"
+   ]
+  },
+  "fr-073": {
+   "answer": "Luxeuil Abbey",
+   "title": "Luxeuil Abbey",
+   "url": "https://en.wikipedia.org/wiki/Luxeuil_Abbey",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-074": {
+   "answer": "Columbanus",
+   "title": "Columbanus",
+   "url": "https://en.wikipedia.org/wiki/Columbanus",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-075": {
+   "answer": "Dagobert I",
+   "title": "Dagobert I",
+   "url": "https://en.wikipedia.org/wiki/Dagobert_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-076": {
+   "answer": "rois fainéants",
+   "title": "Roi fainéant",
+   "url": "https://en.wikipedia.org/wiki/Roi_fain%C3%A9ant",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Rois fainéants"
+  },
+  "fr-077": {
+   "answer": "mayor of the palace",
+   "title": "Mayor of the palace",
+   "url": "https://en.wikipedia.org/wiki/Mayor_of_the_palace",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-078": {
+   "answer": "Charles Martel",
+   "title": "Charles Martel",
+   "url": "https://en.wikipedia.org/wiki/Charles_Martel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-079": {
+   "answer": "Battle of Tours",
+   "title": "Battle of Tours",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-080": {
+   "answer": "Childeric III",
+   "title": "Childeric III",
+   "url": "https://en.wikipedia.org/wiki/Childeric_III",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-081": {
+   "answer": "Pepin the Short",
+   "title": "Pepin the Short",
+   "url": "https://en.wikipedia.org/wiki/Pepin_the_Short",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-082": {
+   "answer": "Carolingian coup",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Carolingian dynasty",
+    "List of French monarchs",
+    "French First Republic",
+    "France",
+    "French Second Republic"
+   ]
+  },
+  "fr-083": {
+   "answer": "Donation of Pepin",
+   "title": "Donation of Pepin",
+   "url": "https://en.wikipedia.org/wiki/Donation_of_Pepin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-084": {
+   "answer": "Charlemagne",
+   "title": "Charlemagne",
+   "url": "https://en.wikipedia.org/wiki/Charlemagne",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-085": {
+   "answer": "imperial coronation of Charlemagne",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Crown of Charlemagne",
+    "Charlemagne",
+    "Crown of Napoleon",
+    "Imperial Crown of the Holy Roman Empire",
+    "French Crown Jewels"
+   ]
+  },
+  "fr-086": {
+   "answer": "capitularies",
+   "title": "Capitulary",
+   "url": "https://en.wikipedia.org/wiki/Capitulary",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Capitularies"
+  },
+  "fr-087": {
+   "answer": "missi dominici",
+   "title": "Missus dominicus",
+   "url": "https://en.wikipedia.org/wiki/Missus_dominicus",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Missi dominici"
+  },
+  "fr-088": {
+   "answer": "Carolingian Renaissance",
+   "title": "Carolingian Renaissance",
+   "url": "https://en.wikipedia.org/wiki/Carolingian_Renaissance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-089": {
+   "answer": "Carolingian minuscule",
+   "title": "Carolingian minuscule",
+   "url": "https://en.wikipedia.org/wiki/Carolingian_minuscule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-090": {
+   "answer": "Aachen",
+   "title": "Aachen",
+   "url": "https://en.wikipedia.org/wiki/Aachen",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-091": {
+   "answer": "Louis the Pious",
+   "title": "Louis the Pious",
+   "url": "https://en.wikipedia.org/wiki/Louis_the_Pious",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-092": {
+   "answer": "Oaths of Strasbourg",
+   "title": "Oaths of Strasbourg",
+   "url": "https://en.wikipedia.org/wiki/Oaths_of_Strasbourg",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-093": {
+   "answer": "Treaty of Verdun",
+   "title": "Treaty of Verdun",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-094": {
+   "answer": "West Francia",
+   "title": "West Francia",
+   "url": "https://en.wikipedia.org/wiki/West_Francia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-095": {
+   "answer": "Viking raids on Francia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Viking Age",
+    "Viking raids in the Rhineland",
+    "Siege of Paris (845)",
+    "Rudolph of France",
+    "Viking expansion"
+   ]
+  },
+  "fr-096": {
+   "answer": "Treaty of Saint-Clair-sur-Epte",
+   "title": "Treaty of Saint-Clair-sur-Epte",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-097": {
+   "answer": "Charles the Fat",
+   "title": "Charles the Fat",
+   "url": "https://en.wikipedia.org/wiki/Charles_the_Fat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-098": {
+   "answer": "count of Flanders",
+   "title": "Count of Flanders",
+   "url": "https://en.wikipedia.org/wiki/Count_of_Flanders",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "fr-099": {
+   "answer": "Louis V",
+   "title": "Louis V of France",
+   "url": "https://en.wikipedia.org/wiki/Louis_V_of_France",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Louis V"
+  },
+  "fr-100": {
+   "answer": "name of France",
+   "title": "Name of France",
+   "url": "https://en.wikipedia.org/wiki/Name_of_France",
    "via": "glossary",
    "status": "ok"
   },
