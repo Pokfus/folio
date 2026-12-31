@@ -19265,7 +19265,8 @@ window.GLOSSARY = {
 "Image_of_Peter_the_Great": "",
 "Ural_ironworks": "",
 "Petrine_cultural_reforms": "",
-"Philosophes": ""
+"Philosophes": "",
+"Founding_of_Sevastopol_and_Odesa": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24041,15 +24042,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "1783_Russian_annexation_of_Crimea": "8 April 1783",
 "Novorossiya": "1764–1802",
 "Sevastopol": "1783",
-"Russo-Turkish_War_(1787–1792)": "1787–1792",
-"Alexander_Suvorov": "1730–1800",
-"Fyodor_Ushakov": "1745–1817",
-"Partitions_of_Poland": "1772–1795",
-"First_Partition_of_Poland": "1772–1773",
-"Kościuszko_Uprising": "1794",
-"Third_Partition_of_Poland": "1795",
-"Pugachev's_Rebellion": "1773–1775",
-"Yemelyan_Pugachev": "c. 1742–1775",
+"Russo-Turkish_War_(1787–1792)": "19 August 1787 – 9 January 1792 (New Style)",
+"Alexander_Suvorov": "13 November 1729 or 1730 – 6 May 1800",
+"Fyodor_Ushakov": "13 February 1745 – 2 October 1817",
+"Partitions_of_Poland": "5 August 1772 – 24 October 1795 (New Style)",
+"First_Partition_of_Poland": "5 August 1772",
+"Kościuszko_Uprising": "24 March – 16 November 1794",
+"Third_Partition_of_Poland": "24 October 1795",
+"Pugachev's_Rebellion": "17 September 1773 – 10 January 1775",
+"Yemelyan_Pugachev": "c. 1742 – 10 January 1775",
 "Liquidation_of_the_Zaporozhian_Sich": "1775",
 "Provincial_reform_of_1775": "1775",
 "Charter_to_the_Gentry": "1785",
@@ -28614,7 +28615,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peter_III_of_Russia": "21 February 1728 – 17 July 1762",
 "Manifesto_on_the_Freedom_of_the_Nobility": "18 February 1762",
 "Coup_of_1762": "28 June 1762",
-"Philosophes": "18th century"
+"Philosophes": "18th century",
+"Founding_of_Sevastopol_and_Odesa": "1783 – 1795"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34844,7 +34846,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Russo-Turkish_War_(1787–1792)": ["Russo-Turkish War of 1787–1792","Russo-Turkish War of 1787–1791"],
 "Alexander_Suvorov": ["Suvorov","Alexander Vasilyevich Suvorov"],
 "Fyodor_Ushakov": ["Ushakov","Fyodor Fyodorovich Ushakov","Theodore Ushakov"],
-"Partitions_of_Poland": ["partition of Poland","partitions of the Polish–Lithuanian Commonwealth"],
+"Partitions_of_Poland": ["partitions of Poland","partition of Poland","partitions of the Polish–Lithuanian Commonwealth"],
 "Pugachev's_Rebellion": ["Pugachev rebellion","Pugachev's Revolt"],
 "Yemelyan_Pugachev": ["Emelyan Pugachev","Pugachev"],
 "Liquidation_of_the_Zaporozhian_Sich": ["destruction of the Zaporozhian Sich"],
@@ -42152,7 +42154,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Kunersdorf": ["Battle of Kunersdorf"],
 "Enlightened_absolutism": ["enlightened despotism"],
 "Philosophes": ["philosophe"],
-"Grigory_Orlov": ["Grigori Orlov"]
+"Grigory_Orlov": ["Grigori Orlov"],
+"Founding_of_Sevastopol_and_Odesa": ["founding of Sevastopol and Odesa","founding of Sevastopol","founding of Odesa"],
+"Kościuszko_Uprising": ["Kosciuszko Uprising","Kościuszko Insurrection"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52247,10 +52251,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Novorossiya": ["place","history","russia","ukraine","empire"],
 "Potemkin_village": ["concept","history","russia","politics","language"],
 "Sevastopol": ["city","history","crimea","navy","geography"],
-"Russo-Turkish_War_(1787–1792)": ["war","warfare","history","russia","ottoman empire"],
-"Alexander_Suvorov": ["person","warfare","history","russia"],
-"Fyodor_Ushakov": ["person","warfare","history","russia","navy"],
-"Partitions_of_Poland": ["event","diplomacy","history","poland","russia"],
+"Russo-Turkish_War_(1787–1792)": ["war","warfare","history","russia","ottoman empire","austria"],
+"Alexander_Suvorov": ["person","general","military","history","russia"],
+"Fyodor_Ushakov": ["person","admiral","military","history","russia"],
+"Partitions_of_Poland": ["event","diplomacy","history","russia","poland","lithuania"],
 "First_Partition_of_Poland": ["event","diplomacy","history","poland","russia"],
 "Kościuszko_Uprising": ["event","warfare","rebellion","poland"],
 "Third_Partition_of_Poland": ["event","diplomacy","history","poland","russia"],
@@ -61795,7 +61799,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Image_of_Peter_the_Great": ["concept","memory","history","russia"],
 "Ural_ironworks": ["industry","technology","serfdom","history","russia"],
 "Petrine_cultural_reforms": ["practice","culture","society","history","russia"],
-"Philosophes": ["people","philosophy","enlightenment","france","history"]
+"Philosophes": ["people","philosophy","enlightenment","france","history"],
+"Founding_of_Sevastopol_and_Odesa": ["event","cities","history","russia","ukraine","crimea"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
