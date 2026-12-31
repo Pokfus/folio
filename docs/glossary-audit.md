@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2497 · ongoing.** 18,805 terms, 642 complete, 409 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2498 · ongoing.** 18,805 terms, 646 complete, 405 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Monument of Aemilius Paullus, Moons of Mars and Mummy board. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Mustard gas, Mōko Shūrai Ekotoba and Nanhai One. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1451,7 +1451,7 @@ Of 18,805 entries, 634 are complete, 417 in research, 194 blocked and 17,560 scr
 
 **31 December 2026 · 1.2496 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Leaves, meteors, the Metternich Stela, microtubules and Miranda.** Checked Mesophyll and bio-177 against the leaf section and maize anatomy. On astro-210 a shooting star no longer links to Star and the surviving piece is a meteorite as soon as it reaches the ground. The animated labels distinguish all three terms. The stela belongs to 360–343 BCE. Its probable original temple at Heliopolis is distinct from Alexandria and from the small marble comparison. Used the Met’s exact 83.5 cm and the inscription on the base. Checked the locator at both widths. Replaced the disputed public domain photograph on Microtubule and bio-127 with a licensed illustration. NASA dates Kuiper’s discovery to 16 February 1948 and Voyager 2’s close pass to 24 January 1986. Neither dates Miranda itself.
 
-Five definitions cite 19 open references. Verified the four paired cards, all eight data rows by both citation routes and the readers on desktop and phone. Inferred gaps fell to 2,376 and reader gaps to 1,869. The full layout run on the #1314 integration timed out at desktop Undo. The same Undo section passed 9/9 on both unchanged 9315da7f9 and the #1313 integration.
+Five definitions cite 18 open references. Verified the four paired cards, all eight data rows by both citation routes and the readers on desktop and phone. Inferred gaps fell to 2,376 and reader gaps to 1,869. The full layout run on the #1314 integration timed out at desktop Undo. The same Undo section passed 9/9 on both unchanged 9315da7f9 and the #1313 integration.
 
 Of 18,805 entries, 639 are complete, 412 in research, 194 blocked and 17,560 screened only. Objects have 522 complete, 296 in research and 208 screened only. Restored 359 approvals with 538 reassessments left, including 126 blocked. Next in object-011 (32 complete, 7 in research and 1 screened only) are Mitochondrion, Mohur and Mokkan.
 
@@ -1460,3 +1460,9 @@ Of 18,805 entries, 639 are complete, 412 in research, 194 blocked and 17,560 scr
 Three definitions cite 15 open references. Verified the two added heading dates, both widths and themes, all three cards and all eight data rows by both citation routes. Inferred gaps fell to 2,375 and reader gaps to 1,868.
 
 Of 18,805 entries, 642 are complete, 409 in research, 194 blocked and 17,560 screened only. Objects have 525 complete, 293 in research and 208 screened only. Restored 362 approvals with 535 reassessments left, including 126 blocked. Next in object-011 (35 complete, 4 in research and 1 screened only) are Monument of Aemilius Paullus, Moons of Mars and Mummy board.
+
+**31 December 2026 · 1.2498 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Delphi, the moons of Mars and two Egyptian coverings.** Object-011 now has all 39 previous approvals restored. Comet nucleus remains screened only. The Delphi inscription dates to 167 BCE, distinct from the battle on 22 June 168. Hall recorded the Washington nights of 11 and 17 August 1877. Mars’s moons have no calendar heading. The Met’s open photograph shows Henettawy’s board inside its case beside the lid. Kept the different starting dates for the First Intermediate Period and distinguished separately made masks from the earlier modelled plaster. Checked Senbi, Wah and the mask spell.
+
+Four definitions cite 19 open references. Verified both paired cards and the eight data rows in the reader and by inference. Across the five groups from Mars through Mummy mask, 20 definitions and 18 cards have been reassessed. Inferred gaps stand at 2,375 and reader gaps at 1,868.
+
+Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 screened only. Objects have 529 complete, 289 in research and 208 screened only. Restored 366 approvals with 531 reassessments left, including 126 blocked. Next in object-012 (7 complete, 32 in research and 1 screened only) are Mustard gas, Mōko Shūrai Ekotoba and Nanhai One.

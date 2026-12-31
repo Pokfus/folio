@@ -27818,7 +27818,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aachen": "Charlemagne’s main residence from the 790s CE",
 "Merkhet": "Examples from the 14th century BCE to c. 600 BCE",
 "Mohur": "In use by the 16th century",
-"Mokkan": "Examples from the 7th and 8th centuries CE"
+"Mokkan": "Examples from the 7th and 8th centuries CE",
+"Mummy_board": "Examples from c. 1000–945 BCE",
+"Mummy_mask": "Separate masks by c. 2055 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

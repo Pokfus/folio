@@ -3174,6 +3174,7 @@
     "art-052": ["Akkadian_language"], // The king.
     "art-036": ["White_movement"], // Inlaid eyes.
     "eg-964": ["Bes"], // This Bes was a priest of Horus at Edfu.
+    "eg-763": ["Australia"], // Australian is part of the museum’s name.
     Prometheus: ["Iapetus_(moon)"],
     "gw-320": ["Iapetus_(moon)"],
     "gw-698": ["Iapetus_(moon)"],
