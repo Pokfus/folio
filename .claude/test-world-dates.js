@@ -186,6 +186,15 @@ const probe = `
         if (deckDerivativeQuestions(id) || deckAnswerMode(id)) throw Error("Options leaked onto " + id);
       }
       const rows = id => derivativeRows(CARD_BY_ID[id]);
+      for (let n = 1; n <= 100; n++) {
+        const id = "me-" + String(n).padStart(3, "0");
+        const questions = rows(id);
+        const covered = new Set(questions.map(row => row.citeIndex));
+        if (questions.length !== 4 || covered.size !== 4 ||
+            questions.some(row => !CARD_BY_ID[id].dateCites?.[row.citeIndex]?.length)) {
+          throw Error(id + " needs four cited derivative questions");
+        }
+      }
       // A fact and its date can produce two prompts from the same source row.
       for (let n = 701; n <= 800; n++) {
         const id = "astro-" + n;
@@ -325,6 +334,12 @@ const probe = `
     const louis = questionsFor("fr-091");
     assert.match(louis[1], /Louis the Pious joint emperor at Aachen on _____/);
     assert.match(louis[2], /On _____ the death of Charlemagne left Louis the Pious sole ruler/);
+    for (let i = 1; i <= 100; i++) {
+      const id = "me-" + String(i).padStart(3, "0");
+      assert.equal(questionsFor(id).length, 1, id);
+    }
+    assert.match(questionsFor("me-001")[0], /^By _____, Uruk in southern Mesopotamia/);
+    assert.match(questionsFor("me-100")[0], /published on _____ combined an archaeological survey/);
     const sparta = questionsFor("gr-231");
     assert.match(sparta[0], /^Sparta, settled in _____, held two-fifths of the Peloponnese/);
     assert.match(sparta[1], /empire during the years _____/);

@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2462 · ongoing.** 19,052 terms, 461 complete, 590 in research, 194 blocked, 17,807 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2463 · ongoing.** 19,125 terms, 461 complete, 590 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
+
+Nine Ancient Mesopotamia cards share an illustration with the glossary. After Commons search limits and a second check of selected subjects, the remaining cards still need a verified image. The illustrated cards are `me-003`, `me-005`, `me-035`, `me-044`, `me-046`, `me-055` and `me-091`–`me-093`.
 
 France cards `fr-001`–`fr-100` each match one glossary entry. The 70 new entries join screening. Of the 30 existing entries, five gain revised prose or references and two gain dates. All 100 have 100–120 words and at least three sources. The Bell Beaker card dates the spread of the pottery while the glossary also covers the end of the culture. The new entry for the Gauls covers the people and the existing Gaul entry covers the territory.
 
