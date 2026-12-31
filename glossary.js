@@ -25622,10 +25622,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Decipherment_of_Brahmi": "1837–1838",
 "Brahmi_script": "from the 3rd century BCE",
 "Kharosthi": "c. 250 BCE – 400 CE",
-"Tosali": "c. 261 BCE",
+"Tosali": "from c. 260 BCE",
 "Lumbini_pillar_inscription": "c. 249 BCE",
 "Brihadratha_Maurya": "d. c. 185 BCE",
-"Ashoka_Chakra": "1947",
+"Ashoka_Chakra": "22 July 1947",
 "Faxian": "337 – c. 422 CE",
 "Iron_pillar_of_Delhi": "c. 400 CE",
 "Kalidasa": "c. 4th – 5th century CE",
@@ -28202,7 +28202,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lion_Capital_of_Ashoka": "c. 250 BCE",
 "Dharma_Vijaya": "c. 256 BCE",
 "Mahinda_(Buddhist_monk)": "3rd century BCE",
-"Mahamatra": "c. 257 – 242 BCE"
+"Mahamatra": "c. 257 – 242 BCE",
+"Mauryan_art": "c. 321 – 184 BCE",
+"Didarganj_Yakshi": "c. 300 – 200 BCE, or c. 1 – 200 CE",
+"Dharmarajika_Stupa": "c. 250 – 50 BCE",
+"Sanchi_Stupa": "c. 300 BCE – 1200 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
