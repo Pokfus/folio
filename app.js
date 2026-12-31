@@ -2472,6 +2472,7 @@
     "wh-960": ["Roman_censor", "Utility"], "wh-962": ["Talent_(measurement)"], "wh-966": ["Root"], "wh-968": ["Historiē", "Chōnin", "Firm_(economics)", "Roman_censor"], "wh-969": ["Roman_censor"],
     "wh-975": ["Round_Table_Conferences_(India)", "Eurasia", "Madurai"],
     "wh-986": ["Roman_censor"], "wh-988": ["Kohl_(cosmetics)"], "wh-989": ["Root", "Leaf"], "wh-990": ["Leaf"],
+    "wh-976": ["State_of_Palestine"], "wh-977": ["Ancient_Egypt"], "wh-994": ["Somatosensory_system", "Congo_River"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
