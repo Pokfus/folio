@@ -4065,6 +4065,8 @@
     Minoan_road: ["Royal_Road"], // The route at Knossos predates the Persian highway.
     Onion_dome: ["Alexander_Pushkin"],
     Osnaburg: ["Alexandria"], // Ramsay’s shop was in Virginia.
+    "rm-658": ["Joint"], // Iron fastened to a wooden shaft.
+    "ww2-795": ["Thought"], // How prisoners described themselves.
     Overseer_shabti: ["Overseer"], // A funerary figure in Egypt. The linked occupation concerns US plantations.
     "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
     "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],

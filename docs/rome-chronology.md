@@ -478,7 +478,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the auxilia: a levy listed by Livy / the Batavian revolt / the Constitutio Antoniniana | 171 BCE / 69–70 CE / 212 CE | `rm-651` |
 | the ala: the grant to the turma Salluitana at Asculum | 89 BCE | `rm-652` |
 | the gladius: proposed adoption (possibly gradual) / cavalry use / Šmihel burial | 216 – 209 BCE or after the war / by 200 BCE / c. 175 BCE | `rm-657` |
-| the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
+| the pilum: proposed tactical changes / Castellruf finds / Marius's pin as reported by Plutarch | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
 | the marching camp: said by Frontinus to copy Pyrrhus’s camp | taken 275 BCE | `rm-666` |
 | circumvallation: Agrigentum / Numantia / Alesia / Jerusalem / Masada | 262 BCE / 133 BCE / 52 BCE / 70 CE / 73 or 74 CE | `rm-671` |
 | triplex acies: Caesar against the Helvetii / Pharsalus, a fourth line / Arrian’s phalanx | 58 BCE / 48 BCE / 135 CE (Parker: 136) | `rm-673` |

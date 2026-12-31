@@ -23422,7 +23422,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Liberation_of_Nazi_concentration_camps": "1944 – 1945",
 "Romani_Holocaust": "1939–1945",
 "Hadamar_killing_centre": "1941–1945",
-"Pink_triangle": "1937–1945",
+"Pink_triangle": "Nazi camp badge, 1937–1945",
 "Order_No._270": "16 August 1941",
 "Japanese_war_crimes": "1937–1945",
 "Hell_ship": "Japanese prisoner transports, 1942 – 1945",
@@ -28248,7 +28248,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hymn_to_Babylon": "Surviving copies, 7th to 2nd or 1st century BCE",
 "Excavations_at_Nimrud": "Layard began 1845",
 "German_excavations_at_Babylon": "Began 26 March 1899",
-"Excavations_at_Ur": "Joint expedition 1922 – 1934"
+"Excavations_at_Ur": "Joint expedition 1922 – 1934",
+"Pilum": "Examples from c. 225–200 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
