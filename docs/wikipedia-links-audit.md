@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12133 | the title is the article |
+| `ok` | 12163 | the title is the article |
 | `redirect-variant` | 653 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1162 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1167 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 325 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 328 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
-| `none` | 1877 | nothing matched; no link |
+| `none` | 1899 | nothing matched; no link |
 
-**14087 of 16427 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14122 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1162)
+## Redirected to a differently named article — check each (1167)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -732,6 +732,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `me-114` **domestication of animals** → [Domestication of vertebrates](https://en.wikipedia.org/wiki/Domestication_of_vertebrates) (from `Domestication of animals`)
 - `me-133` **alluviation** → [Aggradation](https://en.wikipedia.org/wiki/Aggradation) (from `Alluviation`)
 - `me-135` **Neolithic package** → [Neolithic Revolution](https://en.wikipedia.org/wiki/Neolithic_Revolution) (from `Neolithic package`)
+- `me-152` **Late Chalcolithic** → [Chalcolithic](https://en.wikipedia.org/wiki/Chalcolithic) (from `Late Chalcolithic`)
+- `me-162` **White Temple** → [Wat Rong Khun](https://en.wikipedia.org/wiki/Wat_Rong_Khun) (from `White Temple`)
+- `me-188` **water transport** → [Maritime transport](https://en.wikipedia.org/wiki/Maritime_transport) (from `Water transport`)
+- `me-192` **agricultural surplus** → [Agriculture](https://en.wikipedia.org/wiki/Agriculture) (from `Agricultural surplus`)
+- `me-198` **city walls** → [Defensive wall](https://en.wikipedia.org/wiki/Defensive_wall) (from `City walls`)
 - `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
@@ -1492,7 +1497,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (325)
+## Section redirects — no dedicated page (328)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1694,6 +1699,9 @@ Wikipedia treats these as part of another article. No link.
 - `me-081` **critical edition** — `Critical edition` only redirects into `Textual criticism#Critical edition`
 - `me-087` **lexical ambiguity** — `Lexical ambiguity` only redirects into `Ambiguity#Lexical ambiguity`
 - `me-099` **occupation layers** — `Occupation layers` only redirects into `Glossary of archaeology#occupation earth`
+- `me-142` **natural levee** — `Natural levee` only redirects into `Levee#Natural levee`
+- `me-151` **ophidian figurines** — `Ophidian figurines` only redirects into `Ubaid period#Figurines`
+- `me-189` **water management** — `Water management` only redirects into `Water resources#Water resource management`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-083` **index fossil** — `Index fossil` only redirects into `Biostratigraphy#Index fossils`
 - `pal-109` **pyritisation** — `Pyritization` only redirects into `Permineralization#Pyritization`
@@ -1822,7 +1830,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1877)
+## No article found (1899)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -3249,6 +3257,28 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `me-134` **Choga Mami Transitional**
 - `me-138` **E-abzu**
 - `me-139` **Ubaid pottery**
+- `me-141` **tripartite house** — search suggests `Prehistory of Mesopotamia`, `Architecture of Mesopotamia`, `Uruk period`, `Ubaid period`, `Uruk`
+- `me-146` **Ubaid expansion** — search suggests `Ubaid period`, `History of Mesopotamia`, `Late Neolithic`, `Sumer`, `Prehistory of Mesopotamia`
+- `me-149` **Eridu cemetery** — search suggests `Eridu`, `Ubaid period`, `Sumer`, `Prehistory of Mesopotamia`, `Early Dynastic Period (Mesopotamia)`
+- `me-160` **monumental architecture** — search suggests `Architecture of Mesopotamia`, `Uruk period`, `Architecture`, `Upper Mesopotamia`, `Vestibule (architecture)`
+- `me-161` **clay cone mosaic**
+- `me-164` **bevelled-rim bowl** — search suggests `Beveled rim bowl`, `Bowl`, `Uruk period`, `Chaff-Faced Ware`, `Coba bowl`
+- `me-165` **bread mould** — search suggests `Uruk period`, `History of beer`, `Cottage cheese`, `Easter egg`, `Ancient Israelite cuisine`
+- `me-166` **ration system** — search suggests `Proto-cuneiform`, `History of Mesopotamia`, `Military rations`, `Beveled rim bowl`, `Jemdet Nasr period`
+- `me-167` **clay sealing** — search suggests `Uruk period`, `Jemdet Nasr period`, `History of Mesopotamia`, `Indo-Mesopotamia relations`, `Early Dynastic Period (Mesopotamia)`
+- `me-168` **clay tokens** — search suggests `Clay tablet`, `Uruk period`, `Prehistory of Mesopotamia`, `Proto-cuneiform`, `Bulla (seal)`
+- `me-169` **token theory** — search suggests `History of ancient numeral systems`, `Uruk period`, `Egypt–Mesopotamia relations`, `Ubaid period`, `Bulla (seal)`
+- `me-170` **clay bulla** — search suggests `Bulla (seal)`, `Uruk period`, `Proto-cuneiform`, `History of ancient numeral systems`, `Sign-value notation`
+- `me-173` **priest-king of Uruk**
+- `me-175` **Uruk IV tablets**
+- `me-178` **Uruk expansion**
+- `me-179` **Hacinebi**
+- `me-182` **Uruk collapse**
+- `me-190` **hydraulic hypothesis**
+- `me-191` **small-scale irrigation**
+- `me-193` **craft specialisation**
+- `me-195` **great organisations**
+- `me-196` **temple household**
 - `pal-003` **body fossils and trace fossils** — search suggests `Trace fossil`, `Fossil`, `Trace fossil classification`, `Transitional fossil`, `Fossil preparation`
 - `pal-013` **actualism**
 - `pal-016` **palaeontological reconstruction** — search suggests `Zdeněk Burian`, `Darren Naish`, `Palaeontology (journal)`, `Yamaga Formation`, `Paleontology`
