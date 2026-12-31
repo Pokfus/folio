@@ -19267,7 +19267,8 @@ window.GLOSSARY = {
 "Petrine_cultural_reforms": "",
 "Philosophes": "",
 "Founding_of_Sevastopol_and_Odesa": "",
-"Assassination_of_Paul_I": ""
+"Assassination_of_Paul_I": "",
+"Annexation_of_Bessarabia": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24033,11 +24034,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mikhail_Speransky": "1 January 1772 – 11 February 1839",
 "Ministerial_reform_in_the_Russian_Empire": "8 September 1802 – 25 June 1811",
 "War_of_the_Third_Coalition": "11 April – 26 December 1805",
-"Battle_of_Austerlitz": "1805",
-"Battle_of_Eylau": "1807",
-"Battle_of_Friedland": "1807",
-"Treaties_of_Tilsit": "1807",
-"Continental_System": "1806 – 1814",
+"Battle_of_Austerlitz": "2 December 1805",
+"Battle_of_Eylau": "7 – 8 February 1807",
+"Battle_of_Friedland": "14 June 1807",
+"Treaties_of_Tilsit": "7 and 9 July 1807",
+"Continental_System": "21 November 1806 – 1813",
 "Battle_of_Chesma": "24–26 June 1770",
 "Treaty_of_Küçük_Kaynarca": "10 July 1774",
 "1783_Russian_annexation_of_Crimea": "8 April 1783",
@@ -24062,10 +24063,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Russo-Turkish_War_(1806–1812)": "1806–1812",
 "Bessarabia_Governorate": "1812–1917",
 "Russo-Persian_War_(1804–1813)": "1804–1813",
-"Treaty_of_Gulistan": "1813",
-"French_invasion_of_Russia": "1812",
-"Mikhail_Kutuzov": "1745–1813",
-"Battle_of_Smolensk_(1812)": "16–18 August 1812",
+"Treaty_of_Gulistan": "12 October 1813",
+"French_invasion_of_Russia": "24 June – 14 December 1812",
+"Mikhail_Kutuzov": "5 September 1745 – 16 April 1813",
+"Battle_of_Smolensk_(1812)": "16 – 18 August 1812",
 "Battle_of_Borodino": "7 September 1812",
 "Phineas_Gage": "1823–1860",
 "Henry_Molaison": "1926–2008",
@@ -28618,7 +28619,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Coup_of_1762": "28 June 1762",
 "Philosophes": "18th century",
 "Founding_of_Sevastopol_and_Odesa": "1783 – 1795",
-"Assassination_of_Paul_I": "11 March 1801"
+"Assassination_of_Paul_I": "11 March 1801",
+"Annexation_of_Bessarabia": "1812"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34830,8 +34832,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Private_Committee": ["Unofficial Committee"],
 "Mikhail_Speransky": ["Speransky"],
 "Ministerial_reform_in_the_Russian_Empire": ["ministerial reform of 1802"],
-"Battle_of_Eylau": ["Battle of Preussisch Eylau"],
-"Treaties_of_Tilsit": ["Peace of Tilsit","Treaty of Tilsit"],
+"Battle_of_Eylau": ["Battle of Eylau","Battle of Preussisch Eylau"],
+"Treaties_of_Tilsit": ["Treaties of Tilsit","Treaty of Tilsit","Peace of Tilsit"],
 "Francesco_Bartolomeo_Rastrelli": ["Bartolomeo Rastrelli"],
 "Seven_Years'_War": ["Seven Years War"],
 "1760_raid_on_Berlin": ["raid on Berlin"],
@@ -42162,7 +42164,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nikolay_Novikov": ["Nikolai Novikov","Novikov"],
 "Pauline_Laws": ["Pauline Laws","Pauline Law"],
 "Assassination_of_Paul_I": ["assassination of Paul I","murder of Paul I"],
-"Alexander_I_of_Russia": ["Alexander I"]
+"Alexander_I_of_Russia": ["Alexander I"],
+"Battle_of_Austerlitz": ["Battle of Austerlitz","Battle of the Three Emperors"],
+"Battle_of_Friedland": ["Battle of Friedland"],
+"Continental_System": ["Continental System","Continental Blockade"],
+"Finnish_War": ["Finnish War"],
+"Grand_Duchy_of_Finland": ["Grand Duchy of Finland"],
+"Annexation_of_Bessarabia": ["annexation of Bessarabia"],
+"Treaty_of_Gulistan": ["Gulistan Treaty","Treaty of Golestan"],
+"French_invasion_of_Russia": ["Patriotic War of 1812","Napoleon’s invasion of Russia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52236,11 +52246,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mikhail_Speransky": ["person","politics","law","history","russia","reform"],
 "Ministerial_reform_in_the_Russian_Empire": ["event","politics","law","history","russia","reform"],
 "War_of_the_Third_Coalition": ["war","warfare","history","russia","france","napoleonic wars"],
-"Battle_of_Austerlitz": ["battle","warfare","history","france","europe"],
-"Battle_of_Eylau": ["battle","warfare","history","france","europe"],
-"Battle_of_Friedland": ["battle","warfare","history","france","europe"],
-"Treaties_of_Tilsit": ["event","diplomacy","history","france","europe"],
-"Continental_System": ["event","economics","history","france","europe"],
+"Battle_of_Austerlitz": ["battle","warfare","history","russia","france","austria"],
+"Battle_of_Eylau": ["battle","warfare","history","russia","france","prussia"],
+"Battle_of_Friedland": ["battle","warfare","history","russia","france","prussia"],
+"Treaties_of_Tilsit": ["event","treaty","diplomacy","history","russia","france","prussia"],
+"Continental_System": ["event","economics","trade","history","france","russia"],
 "Imperial_Academy_of_Arts": ["institution","art","history","russia"],
 "Francesco_Bartolomeo_Rastrelli": ["person","architecture","art","russia"],
 "Winter_Palace": ["building","architecture","russia","saint petersburg"],
@@ -52271,11 +52281,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Charter_to_the_Gentry": ["law","text","society","nobility","russia"],
 "Charter_to_the_Towns": ["law","text","society","russia"],
 "Pale_of_Settlement": ["institution","law","history","jews","russia"],
-"Finnish_War": ["war","history","warfare","russia","sweden","finland"],
+"Finnish_War": ["war","history","russia","sweden","finland"],
 "Grand_Duchy_of_Finland": ["state","history","politics","russia","finland"],
-"Russo-Turkish_War_(1806–1812)": ["war","history","warfare","russia","ottoman empire","balkans"],
+"Russo-Turkish_War_(1806–1812)": ["war","history","russia","ottoman empire","balkans"],
 "Bessarabia_Governorate": ["state","history","politics","russia","moldova"],
-"Russo-Persian_War_(1804–1813)": ["war","history","warfare","russia","iran","caucasus"],
+"Russo-Persian_War_(1804–1813)": ["war","history","russia","iran","caucasus"],
 "Treaty_of_Gulistan": ["event","diplomacy","history","russia","iran","caucasus"],
 "French_invasion_of_Russia": ["war","history","warfare","russia","france"],
 "Mikhail_Kutuzov": ["person","history","warfare","russia"],
@@ -61807,7 +61817,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Petrine_cultural_reforms": ["practice","culture","society","history","russia"],
 "Philosophes": ["people","philosophy","enlightenment","france","history"],
 "Founding_of_Sevastopol_and_Odesa": ["event","cities","history","russia","ukraine","crimea"],
-"Assassination_of_Paul_I": ["event","murder","history","russia","monarchy"]
+"Assassination_of_Paul_I": ["event","murder","history","russia","monarchy"],
+"Annexation_of_Bessarabia": ["event","history","politics","russia","moldova"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
