@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2463 · ongoing.** 19,125 terms, 461 complete, 590 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2472 · ongoing.** 19,147 terms, 461 complete, 590 in research, 194 blocked, 17,902 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
@@ -217,7 +217,7 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
-### Japan 101–200 · 1.2472
+### Japan 101–200 · 1.2473
 
 The combined audit of `jp-101`–`jp-200` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. *Engishiki* and *Ennin* are new slugs, and none is retired. Eleven headings stay blank, for the reasons given in the report. The register was regenerated after its list of changes had been inspected: only entries paired with these cards, and five whose card or alias had moved. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/jp-101-200.md`.
 
@@ -977,6 +977,10 @@ Both reader sweeps opened 1,245 entries with 613 headings and 8,395 markers each
 The 1.2417 sweep matched 1,245 reviewed entries, 613 heading dates and 8,404 footnote markers at each width. All ten headings with a shared era on a century range now sort from the same first year as the book rule. Confirmed 665 open references across the 162 additional approvals. The seven latest restorations changed only the intended six cards. No new animal assignments. The Biology merge left the dormant portrait pool stale. Reran its builder, inspected the six added portraits and verified the 513-card index. The old Home tile assertion still fails (25/26), also seen in 52445011713.
 
 Glossary page 53/53, images 50/50, sources 77/77, book glossary 18/18 and places 154/154. Style, documentation, questions, card standards, splits, migration, Wikipedia and plans passed. Date citations 9/10, with 1,792 uncited rows here against 1,799 on unchanged main `8bc7e8759`. Biology added the same 60 rows on each branch. The six revised cards add none. Units 50/52 with Zakros and seven unrecognised brackets. The register has 712 open reassessments, including 126 blocked. Cilium is next in object-006. Reopen the Charioteer only with the missing full texts, and keep both cave survey holds.
+
+### Russia `ru-101`–`ru-200` · 31 December 2026
+
+The combined audit of the second hundred Russia cards rewrote or added the 100 entries that go with them. Each has 100–120 words, every sentence cited and at least three works. They are screened only, and the popups were not opened one by one. Double-headed eagle, complete on main, was rewritten with `ru-170` and is open again. Trinity (Andrei Rublev) now has its third work and its date, and stays open for a look at the popup.
 
 ### Russia `ru-001`–`ru-100` · 31 December 2026
 
