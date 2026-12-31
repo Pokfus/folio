@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12091 | the title is the article |
-| `redirect-variant` | 659 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 119 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 12161 | the title is the article |
+| `redirect-variant` | 665 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 120 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1167 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1177 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 327 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 331 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 124 | only a disambiguation page; no link could be chosen |
-| `none` | 1861 | nothing matched; no link |
+| `none` | 1870 | nothing matched; no link |
 
-**14062 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14149 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1167)
+## Redirected to a differently named article — check each (1177)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -180,6 +180,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `bio-763` **thyroid gland** → [Thyroid](https://en.wikipedia.org/wiki/Thyroid) (from `Thyroid gland`)
 - `bio-768` **disease transmission** → [Pathogen transmission](https://en.wikipedia.org/wiki/Pathogen_transmission) (from `Disease transmission`)
 - `bio-796` **contraception** → [Birth control](https://en.wikipedia.org/wiki/Birth_control) (from `Contraception`)
+- `bio-802` **cell differentiation** → [Cellular differentiation](https://en.wikipedia.org/wiki/Cellular_differentiation) (from `Cell differentiation`)
+- `bio-826` **ecological community** → [Community (ecology)](https://en.wikipedia.org/wiki/Community_(ecology)) (from `Ecological community`)
+- `bio-850` **island biogeography** → [Insular biogeography](https://en.wikipedia.org/wiki/Insular_biogeography) (from `Island biogeography`)
+- `bio-853` **primary productivity** → [Primary production](https://en.wikipedia.org/wiki/Primary_production) (from `Primary productivity`)
+- `bio-860` **nutrient cycling** → [Nutrient cycle](https://en.wikipedia.org/wiki/Nutrient_cycle) (from `Nutrient cycling`)
+- `bio-872` **ecological disturbance** → [Disturbance (ecology)](https://en.wikipedia.org/wiki/Disturbance_(ecology)) (from `Ecological disturbance`)
+- `bio-883` **boreal forest** → [Taiga](https://en.wikipedia.org/wiki/Taiga) (from `Boreal forest`)
+- `bio-886` **mountain ecosystem** → [Montane ecosystem](https://en.wikipedia.org/wiki/Montane_ecosystem) (from `Mountain ecosystem`)
+- `bio-897` **species extinction** → [Extinction](https://en.wikipedia.org/wiki/Extinction) (from `Species extinction`)
+- `bio-898` **sixth mass extinction** → [Holocene extinction](https://en.wikipedia.org/wiki/Holocene_extinction) (from `Sixth mass extinction`)
 - `cnh-014` **Houyi** → [Hou Yi](https://en.wikipedia.org/wiki/Hou_Yi) (from `Houyi`)
 - `cnh-029` **Chuci** → [Chu Ci](https://en.wikipedia.org/wiki/Chu_Ci) (from `Chuci`)
 - `cnh-033` **Zao Jun** → [Kitchen God](https://en.wikipedia.org/wiki/Kitchen_God) (from `Zao Jun`)
@@ -1212,7 +1222,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (119)
+## Settled from a disambiguation page (120)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1223,6 +1233,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `bio-415` **hybridisation** → [Hybrid (biology)](https://en.wikipedia.org/wiki/Hybrid_(biology)) (via the disambiguation page `Hybridisation`)
 - `bio-721` **dialysis** → [Kidney dialysis](https://en.wikipedia.org/wiki/Kidney_dialysis) (via the disambiguation page `Dialysis`)
 - `bio-740` **locomotion** → [Animal locomotion](https://en.wikipedia.org/wiki/Animal_locomotion) (via the disambiguation page `Locomotion`)
+- `bio-807` **population** → [Population (biology)](https://en.wikipedia.org/wiki/Population_(biology)) (via the disambiguation page `Population`)
 - `cnh-113` **King Wen** → [King Wen of Zhou](https://en.wikipedia.org/wiki/King_Wen_of_Zhou) (via the disambiguation page `King Wen`)
 - `cnh-114` **King Wu** → [King Wu of Zhou](https://en.wikipedia.org/wiki/King_Wu_of_Zhou) (via the disambiguation page `Wu Wang`)
 - `cnh-132` **King Mu** → [King Mu of Zhou](https://en.wikipedia.org/wiki/King_Mu_of_Zhou) (via the disambiguation page `King Mu`)
@@ -1502,7 +1513,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (327)
+## Section redirects — no dedicated page (331)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1609,6 +1620,10 @@ Wikipedia treats these as part of another article. No link.
 - `bio-737` **cross-bridge cycle** — `Cross-bridge cycle` only redirects into `Muscle contraction#Cross-bridge cycle`
 - `bio-739` **antagonistic muscles** — `Antagonistic muscle` only redirects into `Anatomical terms of muscle#Agonist`
 - `bio-752` **sense organs** — `Sense organs` only redirects into `Sense#Sensory organs`
+- `bio-830` **resource partitioning** — `Resource partitioning` only redirects into `Ecological niche#Resource partitioning`
+- `bio-848` **Shannon diversity index** — `Shannon diversity index` only redirects into `Diversity index#Shannon index`
+- `bio-854` **net primary production** — `Net primary production` only redirects into `Primary production#GPP and NPP`
+- `bio-857` **pyramid of biomass** — `Pyramid of biomass` only redirects into `Ecological pyramid#Pyramid of biomass`
 - `cnh-212` **fall of the Qin** — `Fall of the Qin` only redirects into `Qin dynasty#Fall from power`
 - `cnh-253` **Eastern Han** — `Eastern Han` only redirects into `Han dynasty#Eastern Han (25–220 AD)`
 - `cnh-313` **Eastern Jin** — `Eastern Jin` only redirects into `Jin dynasty (266–420)#Eastern Jin (317–420)`
@@ -1834,7 +1849,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1861)
+## No article found (1870)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2129,6 +2144,15 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `bio-777` **primary and secondary immune responses** — search suggests `Immune response`, `Lymphatic system`, `Immunity (medicine)`, `Immunopathology`, `Immunodeficiency`
 - `bio-781` **active and passive immunity** — search suggests `Immunity (medicine)`, `Adaptive immune system`, `Milk immunity`, `Immune system`, `Innate immune system`
 - `bio-787` **asexual reproduction in animals** — search suggests `Asexual reproduction`, `Reproduction`, `Sexual reproduction`, `Asexual reproduction in starfish`, `Echinoderm`
+- `bio-811` **logistic growth**
+- `bio-817` **age structure**
+- `bio-818` **population size estimation** — search suggests `Effective population size`, `Minimum viable population`, `Small population size`, `Abundance estimation`, `Estimation statistics`
+- `bio-821` **predator–prey cycle** — search suggests `Lotka–Volterra equations`, `Predation`, `Apex predator`, `Saber-toothed predator`, `Ambush predator`
+- `bio-823` **human population growth**
+- `bio-856` **pyramid of numbers**
+- `bio-858` **pyramid of energy**
+- `bio-873` **restoration ecology**
+- `bio-875` **ecosystem boundaries** — search suggests `Conservation biology`, `Marine biology`, `Ecosystem management`, `Freshwater ecosystem`, `Marine ecosystem`
 - `cnh-032` **ten courts of hell** — search suggests `Diyu`, `Haw Par Villa`, `Jade Record`, `Yanluo Wang`, `Ox-Head and Horse-Face`
 - `cnh-040` **Chinese legendary period** — search suggests `Timeline of Chinese history`, `Han Chinese`, `Jin (Chinese state)`, `History of China`, `Chinese folklore`
 - `cnh-043` **millet and rice farming** — search suggests `Millet`, `Paddy field`, `Foxtail millet`, `Agriculture in China`, `Congee`

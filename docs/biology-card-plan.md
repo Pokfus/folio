@@ -347,7 +347,7 @@ assessment, or a museum or agency with a research department — opened and read
 
 ## Living beside the other collections
 
-**PSYCHOLOGY IS THE CLOSE NEIGHBOUR AND EIGHTEEN CARD TITLES ARE SHARED VERBATIM.** Twelve are in one
+**Psychology and Biology have 18 closely related or easily confused titles.** Twelve are in one
 subdeck. The pairs, so nobody has to find them:
 
     bio-741 = ps-246  The nervous system        bio-742 = ps-221  The neuron
@@ -358,7 +358,7 @@ subdeck. The pairs, so nobody has to find them:
     bio-753 = ps-357  The eye                   bio-759 = ps-321  The endocrine system
     bio-761 = ps-322  The pituitary gland       bio-005 = ps-704  Homeostasis
     bio-307 = ps-309  Epigenetics               bio-340 = ps-314  Sexual selection
-    bio-927 = ps-320  Ethology                  bio-897 = ps-432  Extinction
+    bio-897 ≠ ps-432  Species extinction        bio-927 = ps-320  Ethology
 
 **Three operational rules follow, and the third is the one that will actually bite.**
 
@@ -373,13 +373,11 @@ ships with a glossary entry for its answer term; for a shared pair that entry is
 collection reaches it first, cited at the bar, and the second card links to the existing term rather
 than adding a second key. **Check `GLOSSARY` before writing the term, not after.**
 
-**`bio-897` AND `ps-432` ARE NOT THE SAME WORD.** Biology's *extinction* is the loss of a species;
-psychology's is the weakening of a conditioned response when the reinforcer stops. They are unrelated
-technical senses of one English word, they cannot share a glossary key, and whichever is keyed
-`Extinction` will auto-link on the other collection's cards and be wrong there. **This needs a
-disambiguated key** — `Extinction_(biology)` and `Extinction_(learning)`, with `glossKeyTitle`'s rule in
-mind: a key with a parenthetical does NOT claim the bare name, so if either wants the bare surface it
-must say so with an alias, and both wanting it is exactly the collision `check-gloss-links.js` reports.
+**Keep the senses of extinction separate.** In Biology, *species extinction* means the worldwide loss of a
+species. In Psychology, *extinction learning* concerns the weakening of a conditioned response. The
+corresponding keys are `Extinction_(biology)` and `Extinction_(psychology)`. Astronomy uses
+`Extinction_(astronomy)` for the attenuation of light. Give each term its specific alias and keep the
+bare word unclaimed.
 The same care is owed to *adaptation*, *plasticity*, *conditioning* and *culture*, which mean different
 things in the two collections.
 
@@ -1329,7 +1327,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-799  Oxytocin in birth and lactation
     bio-800  Embryonic development
     bio-801  Gastrulation
-    bio-802  Differentiation
+    bio-802  Cell differentiation
     bio-803  Morphogenesis
     bio-804  Metamorphosis
     bio-805  Parental care and life histories
@@ -1340,24 +1338,24 @@ vocabulary on the site, this collection will add more glossary terms than any ot
 
     bio-806  Ecology
     bio-807  The population
-    bio-808  Population size and density
+    bio-808  Population density and size
     bio-809  Population growth
     bio-810  Exponential growth
     bio-811  Logistic growth
     bio-812  Carrying capacity
-    bio-813  Limiting factors
-    bio-814  Density-dependent and density-independent factors
+    bio-813  Ecological limiting factors
+    bio-814  Density dependence and density independence
     bio-815  Life history strategies
     bio-816  Survivorship curves
     bio-817  Age structure
-    bio-818  Estimating population size
-    bio-819  Mark-release-recapture
+    bio-818  Population size estimation
+    bio-819  Mark–release–recapture
     bio-820  Quadrats and transects
     bio-821  Predator-prey cycles
     bio-822  Intraspecific competition
     bio-823  Human population growth
     bio-824  The demographic transition
-    bio-825  Population ecology in conservation
+    bio-825  Population viability analysis in conservation
 
 ### Communities and interactions — `bio-communities`
 
@@ -1380,10 +1378,10 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-842  Trophic levels
     bio-843  Trophic cascades
     bio-844  Ecological succession
-    bio-845  Primary and secondary succession
+    bio-845  Secondary and primary succession
     bio-846  The climax community
-    bio-847  Species richness and evenness
-    bio-848  Measuring biodiversity
+    bio-847  Species evenness and richness
+    bio-848  Measuring biodiversity with the Shannon diversity index
     bio-849  The species-area relationship
     bio-850  Island biogeography
 
@@ -1392,7 +1390,7 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-851  The ecosystem
     bio-852  Energy flow through ecosystems
     bio-853  Primary productivity
-    bio-854  Gross and net primary production
+    bio-854  Net and gross primary production
     bio-855  Ecological efficiency
     bio-856  The pyramid of numbers
     bio-857  The pyramid of biomass
@@ -1405,15 +1403,15 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-864  The water cycle
     bio-865  The sulphur cycle
     bio-866  Ecosystem services
-    bio-867  Agriculture as an ecosystem
+    bio-867  The agroecosystem
     bio-868  Eutrophication
     bio-869  Bioaccumulation
     bio-870  Biomagnification
-    bio-871  Ecosystem stability and resilience
+    bio-871  Ecological resilience and stability
     bio-872  Disturbance
     bio-873  Restoration ecology
     bio-874  Modelling ecosystems
-    bio-875  The ecosystem concept and its critics
+    bio-875  Ecosystem boundaries and the limits of the ecosystem concept
 
 ### Biomes and biogeography — `bio-biomes`
 
@@ -1429,21 +1427,21 @@ vocabulary on the site, this collection will add more glossary terms than any ot
     bio-885  Mediterranean scrub
     bio-886  Mountain ecosystems
     bio-887  Freshwater ecosystems
-    bio-888  Rivers and streams
+    bio-888  River and stream ecosystems
     bio-889  Wetlands
     bio-890  Estuaries
     bio-891  Marine ecosystems
     bio-892  Coral reefs
     bio-893  The deep sea
-    bio-894  Biogeography
-    bio-895  Wallace's line
+    bio-894  Biogeographic realms
+    bio-895  Wallace’s line
 
 ### Conservation and global change — `bio-conservation`
 
     bio-896  Conservation biology
-    bio-897  Extinction
-    bio-898  The current extinction crisis
-    bio-899  Habitat loss and fragmentation
+    bio-897  Species extinction
+    bio-898  The sixth mass extinction debate
+    bio-899  Habitat fragmentation and loss
     bio-900  Invasive species
     bio-901  Overexploitation
     bio-902  Pollution

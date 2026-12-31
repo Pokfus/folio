@@ -1,6 +1,12 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2463 · ongoing.** 19,125 terms, 461 complete, 590 in research, 194 blocked, 17,880 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2467 · ongoing.** 19,213 terms, 461 complete, 590 in research, 194 blocked, 17,968 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+Biology cards `bio-801`–`bio-900` each match one glossary entry. The 88 new entries join screening and 12 existing entries have revised definitions. Each has four sentences and at least three sources. The subjects describe processes, concepts and environments without a single defining date. The cards add 100 cited tables and 400 written derivative questions, each with its own references.
+
+The alias *ecological limiting factor* shares the definition used in photosynthesis. *Biogeographic realm* distinguishes the new card from the earlier introduction to biogeography. *Species extinction* points to the biological sense and leaves the Psychology and Astronomy links intact. Savanna, taiga, tundra and estuary retain their geographical classification for existing uses. Rechecked the paired Jupiter review after the addition of citations for Zeus on `rm-904`. The Roman and astronomical links still resolve separately.
+
+Seventy-five cards have verified illustrations. The glossary shares 73 and retains its earlier images for metamorphosis and savanna. After two searches and open textbook checks, the following numbers still lack a suitable, verified illustration because of search limits, subject mismatches or licensing gaps. The open numbers are 813–814, 818–819, 824–825, 828, 831, 843, 848, 850, 855–857, 860, 869, 871, 874, 881–883, 885, 892 and 894–895. Thirteen subjects lack a dedicated article link, at 811, 817–818, 821, 823, 830, 848, 854, 856–858, 873 and 875.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
