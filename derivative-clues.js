@@ -944,6 +944,16 @@
     "me-168": ["People in a few early farming villages of the Near East were already shaping @ around {First appear}, thousands of years before anyone sealed such little objects inside hollow balls of clay."],
     "me-169": ["In a book published in {Major study}, Denise Schmandt-Besserat set out the @ at length and argued that small clay counters from ancient villages had gradually turned into the first written signs."],
     "me-170": ["Officials at Uruk began to seal small counting tokens inside the hollow @ around {First made}, at about the same time as numbers were first pressed into flat clay tablets."],
+    "me-171": ["Villagers in northern Iraq pressed the first @ into clay during {First known}, and the practice soon spread to their neighbours in Syria, Anatolia and Iran.","The @ had closed jars and doors for many centuries when a new engraved form that could be rolled over clay came into use around {Joined by} in Iran and Mesopotamia."],
+    "me-172": ["Officials, merchants and rulers across Mesopotamia and Iran rolled the engraved @ over clay jars, doors and tablets during {In use}, and Assyrian offices late in that span often preferred stamps."],
+    "me-173": ["A marble cylinder seal on which the @ feeds plants to animals was carved around {Uruk seal}, close to the time when his image vanished from Mesopotamian art."],
+    "me-174": ["The @ appears beside numbers on clay accounts from the city of Uruk that date to around {In accounts by}, among the oldest written records known from Mesopotamia."],
+    "me-175": ["The @ from the Eanna precinct, most of them brief accounts of goods and animals, are usually dated to the years {Written}, before the more regular script of the Uruk III group."],
+    "me-176": ["The @ accounts, with their large quantities of barley and malt for a brewery at Uruk, were written during {Tablets from}, when the script was still used almost entirely for bookkeeping."],
+    "me-177": ["One of the @, the catalogue of titles and professions, was already being copied by scribes in the city of Uruk around {Already at Uruk}, when writing itself was new.","Scribes at Fara were still copying @ from Uruk around {Copied at Fara}, although many of the words and sign forms in them had disappeared from everyday use."],
+    "me-178": ["In the course of the @, groups from southern Mesopotamia founded one settlement after another beside the middle Euphrates during {On the Euphrates}, among them Sheikh Hassan and Habuba Kabira."],
+    "me-179": ["Before any southern colonists arrived, the people of @ built storerooms and a tall stone enclosure wall during {Local phase}, and they already traded for shells and obsidian.","Potters, seal users and builders with southern Mesopotamian habits lived in one corner of @ during {Uruk contact}, while their Anatolian neighbours kept to their own traditions."],
+    "me-180": ["Around {Founded} settlers from southern Mesopotamia chose a thinly peopled stretch of the middle Euphrates for @, a town which they laid out with regular plots and drains.","The walled colony of @ was deserted during {Abandoned}, at about the same time as other southern settlements on the middle Euphrates in Syria."],
   };
 
   const WW2_PEOPLE = {

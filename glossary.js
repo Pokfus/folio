@@ -19200,7 +19200,16 @@ window.GLOSSARY = {
 "Clay_sealing": "",
 "Clay_token": "",
 "Token_theory": "",
-"Bulla_(seal)": ""
+"Bulla_(seal)": "",
+"Stamp_seal": "",
+"Priest-king_of_Uruk": "",
+"Logogram": "",
+"Uruk_IV_tablets": "",
+"Kushim_(Uruk_period)": "",
+"Lexical_lists": "",
+"Uruk_expansion": "",
+"Hacınebi": "",
+"Habuba_Kabira": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28433,7 +28442,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ubaid_expansion": "c. 5300 – 4300 BCE",
 "Uruk_period": "c. 4000 – 3100 BCE",
 "White_Temple_(Uruk)": "c. 3500 – 3350 BCE",
-"Beveled_rim_bowl": "c. 3900 – 3100 BCE"
+"Beveled_rim_bowl": "c. 3900 – 3100 BCE",
+"Uruk_IV_tablets": "c. 3350 – 3200 BCE",
+"Kushim_(Uruk_period)": "c. 3200 – 3000 BCE",
+"Uruk_expansion": "c. 3600 – 3000 BCE",
+"Habuba_Kabira": "c. 3500 – 3000 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41897,7 +41910,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Clay_sealing": ["Clay sealings","Sealing (clay)","Door sealing","Door sealings","Seal impression on clay"],
 "Clay_token": ["Clay tokens","Clay counter","Clay counters","Accounting token","Accounting tokens","Tokens (clay)"],
 "Token_theory": ["Token theories","Token hypothesis","Schmandt-Besserat's theory","Schmandt-Besserat’s theory","Token theory of writing"],
-"Bulla_(seal)": ["Clay bulla","Clay bullae","Bullae","Clay envelope","Clay envelopes","Token envelope","Hollow clay ball","Hollow clay balls"]
+"Bulla_(seal)": ["Clay bulla","Clay bullae","Bullae","Clay envelope","Clay envelopes","Token envelope","Hollow clay ball","Hollow clay balls"],
+"Stamp_seal": ["stamp seals","button seal"],
+"Priest-king_of_Uruk": ["priest-king","Uruk priest-king","man in the net skirt"],
+"Logogram": ["logograms","logographic","word sign","word-sign"],
+"Uruk_IV_tablets": ["Uruk IV texts","Uruk IV script","Uruk IVa tablets"],
+"Kushim_(Uruk_period)": ["Kushim","Kušim","KU ŠIM"],
+"Lexical_lists": ["lexical list","cuneiform lexical lists","word lists"],
+"Uruk_expansion": ["Uruk Expansion","Uruk phenomenon","Uruk colonies"],
+"Hacınebi": ["Hacinebi","Hacınebi Tepe","Hacinebi Tepe"],
+"Habuba_Kabira": ["Habuba Kabira South","Habuba Kabira-Süd","Habuba Kebira"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61475,7 +61497,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Clay_sealing": ["object","administration","archaeology","mesopotamia"],
 "Clay_token": ["object","counting","archaeology","mesopotamia"],
 "Token_theory": ["theory","writing","counting","mesopotamia"],
-"Bulla_(seal)": ["object","administration","seals","mesopotamia"]
+"Bulla_(seal)": ["object","administration","seals","mesopotamia"],
+"Stamp_seal": ["object","seals","administration"],
+"Priest-king_of_Uruk": ["concept","kingship","art","uruk"],
+"Logogram": ["concept","writing","language"],
+"Uruk_IV_tablets": ["text","writing","uruk","administration"],
+"Kushim_(Uruk_period)": ["person","writing","administration","uruk"],
+"Lexical_lists": ["text","writing","education","cuneiform"],
+"Uruk_expansion": ["event","trade","colonies","uruk"],
+"Hacınebi": ["place","archaeological site","anatolia","uruk"],
+"Habuba_Kabira": ["city","archaeological site","syria","uruk"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
