@@ -23467,7 +23467,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Standard_of_Ur": "c. 2600–2400 BCE",
 "Ram_in_a_Thicket": "c. 2600–2400 BCE",
 "Bull_Headed_Lyre_of_Ur": "Early Dynastic IIIA, c. 2550 – 2400 BCE",
-"Menkaure_and_His_Queen": "c. 2490–2472 BCE",
+"Menkaure_and_His_Queen": "Reign of Menkaure, c. 2490 – 2472 BCE",
 "The_Seated_Scribe": "c. 2675–2545 BCE",
 "Ti_Watching_a_Hippopotamus_Hunt": "c. 2420–2389 BCE",
 "Dancing_Girl_(prehistoric_sculpture)": "c. 2700–2100 BCE (National Museum, New Delhi)",
@@ -27815,7 +27815,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Christmas": "25 December in the Western calendar",
 "Pope_Leo_III": "Elected 26 December 795 CE, died 12 June 816 CE",
 "Louis_the_Pious": "16 April 778 – 20 June 840 CE",
-"Aachen": "Charlemagne’s main residence from the 790s CE"
+"Aachen": "Charlemagne’s main residence from the 790s CE",
+"Merkhet": "Examples from the 14th century BCE to c. 600 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

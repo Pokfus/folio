@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2492 · ongoing.** 18,805 terms, 630 complete, 421 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2493 · ongoing.** 18,805 terms, 634 complete, 417 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-011 at Membrane protein, Menkaure and His Queen and Mercury (planet). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-011 at Mesophyll, Meteoroid and Metternich Stela. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1436,3 +1436,11 @@ Four definitions cite fifteen open references. Verified seven date and detail ro
 Of 18,793 entries, 630 are complete, 421 in research, 194 blocked and 17,548 screened only. Objects have 513 complete, 305 in research and 208 screened only. Restored 350 approvals with 547 reassessments left, including 126 blocked. Next in object-011 (23 complete, 16 in research and 1 screened only) are Membrane protein, Menkaure and His Queen and Mercury (planet).
 
 **31 December 2026 · 1.2492 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Main through fe36bd460.** Preserved all eight outgoing glossary dates and the twelve new terms from #1312. Independently compared the 15,981 unchanged cards, wh-495, Wikipedia decisions and 18,805 terms to the relevant parent. The 1,245 reviews match c42836886. All twelve new popups passed at both widths with twelve dates and 95 markers each. The 493 batches have zero drift. The 350 restored approvals leave 547 prior reviews in the queue, starting with Membrane protein. Main has 2,409 inferred gaps and 1,903 reader gaps against 2,379 and 1,872 here.
+
+**31 December 2026 · 1.2493 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Membrane protein, Menkaure and His Queen, Mercury and the merkhet.** The membrane survey counted transporters with at least six helices. The Museum of Fine Arts gives an overall height of 142.2 cm for the Menkaure pair. The exhibition catalogue records 139 cm. Its journal extract and the museum narrative place the discovery on 18 January 1910, despite the 1909 provenance field. The museum accession followed on 2 March 1911. The reign remains approximately 2490–2472 BCE.
+
+The Mercury card separates rotation from solar day, uses NASA’s night low of about −180 °C and dates the illustrated flyby to 6 October 2008. The 18 March 2011 orbital insertion follows the timed mission account. The merkhet heading covers examples from the 14th century BCE to about 600 BCE. Hor’s instruments, the handle naming Tutankhamun and the bronze of Bes are distinct. The illustrated weight is a replica. Removed the link from the priest to his divine namesake.
+
+Four definitions cite thirteen open references. Checked all four popups and cards in both themes and widths, and all eleven data rows by explicit citation and inference. There are 2,377 inferred gaps and 1,870 reader gaps.
+
+Of 18,805 entries, 634 are complete, 417 in research, 194 blocked and 17,560 screened only. Objects have 517 complete, 301 in research and 208 screened only. Restored 354 approvals with 543 reassessments left, including 126 blocked. Next in object-011 (27 complete, 12 in research and 1 screened only) are Mesophyll, Meteoroid and Metternich Stela.
