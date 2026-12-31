@@ -25660,10 +25660,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Muhammad_of_Ghor": "Ruled 1173 – 1206",
 "Battle_of_Tarain": "1191 and 1192",
 "Ahom_kingdom": "1228 – 1826",
-"Elephanta_Caves": "c. 500–1000 CE",
-"Western_Chalukya_Empire": "973–c. 1189 CE",
-"Seuna_(Yadava)_dynasty": "c. 1187–1318 CE",
-"Kakatiya_dynasty": "c. 1160–1323 CE",
+"Elephanta_Caves": "c. 550 CE",
+"Western_Chalukya_Empire": "973 – c. 1189 CE",
+"Seuna_(Yadava)_dynasty": "c. 1187 – 1317 CE",
+"Kakatiya_dynasty": "1163 – 1323 CE",
 "Hoysala_Empire": "c. 1006–1343 CE",
 "Hoysala_architecture": "c. 1100–1311 CE",
 "Chennakeshava_Temple,_Belur": "1117 CE",
@@ -28260,7 +28260,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Prithviraj_Chauhan": "1177 – 1192",
 "Indian_feudalism": "c. 300–1200 CE",
 "Pattadakal": "Temples mainly 7th – 8th centuries CE",
-"Ellora_Caves": "Mostly c. 500 – 1000 CE"
+"Ellora_Caves": "Mostly c. 500 – 1000 CE",
+"Rudrama_Devi": "c. 1262 – 1289 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37217,7 +37218,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Eastern_Ganga_dynasty": ["Eastern Gangas","Eastern Ganga","Ganga dynasty of Orissa","Imperial Gangas"],
 "Konark_Sun_Temple": ["Konark","Konarak","Black Pagoda","Konark Sun temple","Sun Temple at Konark"],
 "Elephanta_Caves": ["Elephanta","Gharapuri"],
-"Western_Chalukya_Empire": ["Chalukyas of Kalyani","Kalyani Chalukyas","Later Chalukyas"],
+"Western_Chalukya_Empire": ["Chalukyas of Kalyani","Kalyani Chalukyas","Later Chalukyas","Western Chalukyas"],
 "Seuna_(Yadava)_dynasty": ["Seuna dynasty","Seunas","Yadavas of Devagiri","Sevuna dynasty"],
 "Kakatiya_dynasty": ["Kakatiyas","Kakatiya"],
 "Rudrama_Devi": ["Rudramadevi","Rudramba","Rudrama"],
@@ -55477,10 +55478,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Eastern_Ganga_dynasty": ["dynasty","history","politics","odisha","india"],
 "Konark_Sun_Temple": ["building","religion","architecture","odisha","india"],
 "Elephanta_Caves": ["building","religion","art","india"],
-"Western_Chalukya_Empire": ["empire","history","india"],
-"Seuna_(Yadava)_dynasty": ["dynasty","history","india"],
-"Kakatiya_dynasty": ["dynasty","history","india"],
-"Rudrama_Devi": ["ruler","history","india"],
+"Western_Chalukya_Empire": ["empire","history","politics","india"],
+"Seuna_(Yadava)_dynasty": ["dynasty","history","politics","india"],
+"Kakatiya_dynasty": ["dynasty","history","politics","india"],
+"Rudrama_Devi": ["ruler","person","history","india"],
 "Warangal": ["city","history","india"],
 "Hoysala_Empire": ["empire","history","india"],
 "Hoysala_architecture": ["architecture","art","religion","india"],
