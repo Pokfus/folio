@@ -23,10 +23,9 @@ say, `gw-audit.js`'s four rules, the date line), and 📖 **`docs/russia-geograp
 recent collection built on both and the closest model — **read the sections each deck below points at before
 writing a card**. This file records only the running orders and the decisions particular to India.
 
-**Written by 31 December 2026 — 53 cards.** All 36 states and union territories are in the first deck.
-The capitals deck has 16 cards (`gin-501`–`gin-508` and `gin-511`–`gin-518`), and Other great cities has
-Ahmedabad (`gin-701`). Water and mountains have no cards yet. The first two results below, `gin-509` and
-`gin-510`, are deferred for sourcing (see “As written”). Continue with **`gin-520` Srinagar**.
+**Written by 31 December 2026 — 71 cards.** The first two decks are complete with 36 state and union
+territory cards and 34 capital cards. Other great cities has Ahmedabad (`gin-701`). Water and mountains
+have no cards yet. The next planned card is **`gin-702` Surat**.
 
     node .claude/next-cards.js gin- 5
 
@@ -247,6 +246,17 @@ the same care.
 
 ## As written
 
+**31 December 2026 — `gin-509`–`gin-510`, `gin-520`–`gin-530` and `gin-532`–`gin-536`.** These 18 cards
+finish The capitals. Prakash M. Apte’s account and reporting by *The Indian Express* document the planning
+of Gandhinagar. Andhra Pradesh’s order of 9 June 2015 defines the capital area of Amaravati. Its table
+follows the dates of the capital project, which began after the 2011 census. The background covers the
+2019–2024 dispute and the 2026 amendment that names Amaravati with effect from 2 June 2024.
+
+Population tables identify counts that include outgrowths. Srinagar and Leh start in 2001 because
+Jammu and Kashmir had no 1991 census. Itanagar gives the number of municipal wards and Kohima labels
+its council area. Srinagar’s question specifies summer and the background names Jammu as the winter seat.
+The city card for Puducherry links to *Pondicherry*. The union territory retains its own article.
+
 **31 December 2026 — `gin-020`–`gin-036`.** These 17 cards finish the first deck. Each table compares 1991,
 2001 and 2011 on present boundaries using the census series published by City Population. The 1991 figures
 for Jammu and Kashmir and Ladakh are estimates. Their areas cover the land India administers. For
@@ -296,12 +306,7 @@ sandbox (knowindia, up.gov.in, ap.gov.in, surveyofindia, data.gov.in); **these a
   time it appeared; a date already on the date line was taken out of the prose; and every IGI page was re-searched
   before commit.
 
-**Deferred (written later or never, never renumbered):**
-- **`gin-509` Gandhinagar** — no opened source gives the planned capital's founding and history (the only open study,
-  Purswani et al. 2022, gives one line); five sentences of history cannot be written honestly from it.
-- **`gin-510` Amaravati** — no opened source covers the capital's founding or the 2019–2024 dispute over its status that
-  this plan requires the card to state with dates (the open literature found is stormwater and finance studies). The
-  ancient Buddhist site of the name is told on `gin-010`.
+Gandhinagar and Amaravati were deferred in November for lack of sources. Both were completed in December.
 
 ---
 
@@ -350,7 +355,7 @@ All 36 cards are complete. Card numbers follow the 2011 census population rankin
 
 ## The capitals — `geo-india-capitals`
 
-Each of the 34 planned cards is numbered 500 above its unit. The plan leaves `gin-519` (Delhi) and
+All 34 cards are complete. Each is numbered 500 above its unit. The plan leaves `gin-519` (Delhi) and
 `gin-531` (Chandigarh) unused.
 
   gin-501  Lucknow  [Uttar Pradesh]

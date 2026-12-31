@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdb97dce776a9d0b","counts":{"terms":1837,"points":1601,"countries":236,"windows":2922,"faces":479,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a1caae6e5f425532","counts":{"terms":1838,"points":1602,"countries":236,"windows":2924,"faces":479,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1513,6 +1513,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdb97dce776a9d0b","counts":
 "Springfield_(Illinois)":"city:1159146271",
 "Sri_Jayawardenepura_Kotte":"pl:q41963",
 "Sri_Lanka":"adm0:lka",
+"Srinagar":"city:1159150001",
 "St._Louis":"city:1159151231",
 "St._Paul":"city:1159149197",
 "St_George's_Church,_Gravesend":"pl:q7593137",
@@ -3095,6 +3096,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdb97dce776a9d0b","counts":
 "Kobe":[135.17,34.68,"city",0,0,0],
 "Koblenz":[7.598,50.36,"city",0,0,0],
 "Kodaira,_Tokyo":[139.477,35.729,"coord",0,0,0],
+"Kohima":[94.1,25.67,"coord",0,0,0],
 "Kolkata":[88.323,22.497,"city",0,0,0],
 "Kolyma_(river)":[161.364,69.548,"coord",0,0,0],
 "Komi_Republic":[55.818,64.119,"admin1","adm1:rus:ru-ko",0,7.43,45.427,59.208,66.21,68.431],
@@ -4249,6 +4251,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"cdb97dce776a9d0b","counts":
 "Springfield_(Illinois)":[-89.65,39.82,"town",0,0,0],
 "Sri_Jayawardenepura_Kotte":[79.916,6.9,"city",0,0,0],
 "Sri_Lanka":[80.7,7.58,"country","adm0:lka",0,17.52,79.66,5.92,81.88,9.83],
+"Srinagar":[74.813,34.102,"city",0,0,0],
 "Srirangam":[78.68,10.87,"coord",0,0,0],
 "Srivijaya":[103.207,-2.143,"polity","pol:srivijaya",718,4.34,98.211,-5.938,108.221,9.862],
 "St._Augustine,_Florida":[-81.304,29.889,"coord",0,0,0],

@@ -682,6 +682,7 @@ window.GLOSSARY_WIKI = {
 "Spartiates": "Spartiate",
 "Spiritual_(music)": "Spirituals",
 "Springfield_(Illinois)": "Springfield, Illinois",
+"Sri_Vijaya_Puram": "Port Blair",
 "St._Paul": "Paul the Apostle",
 "State_of_Palestine": "Palestine",
 "Stepan_Razin": "Stenka Razin",

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-31T03:13Z",
+ "generated": "2026-12-31T03:28Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 11993,
-  "redirect-broader": 1153,
+  "ok": 12010,
+  "redirect-broader": 1154,
   "redirect-variant": 650,
   "section-redirect": 321,
   "none": 1808,
@@ -128467,6 +128467,134 @@
    "answer": "Lakshadweep",
    "title": "Lakshadweep",
    "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-509": {
+   "answer": "Gandhinagar",
+   "title": "Gandhinagar",
+   "url": "https://en.wikipedia.org/wiki/Gandhinagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-510": {
+   "answer": "Amaravati",
+   "title": "Amaravati",
+   "url": "https://en.wikipedia.org/wiki/Amaravati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-520": {
+   "answer": "Srinagar",
+   "title": "Srinagar",
+   "url": "https://en.wikipedia.org/wiki/Srinagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-521": {
+   "answer": "Dehradun",
+   "title": "Dehradun",
+   "url": "https://en.wikipedia.org/wiki/Dehradun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-522": {
+   "answer": "Shimla",
+   "title": "Shimla",
+   "url": "https://en.wikipedia.org/wiki/Shimla",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-523": {
+   "answer": "Agartala",
+   "title": "Agartala",
+   "url": "https://en.wikipedia.org/wiki/Agartala",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-524": {
+   "answer": "Shillong",
+   "title": "Shillong",
+   "url": "https://en.wikipedia.org/wiki/Shillong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-525": {
+   "answer": "Imphal",
+   "title": "Imphal",
+   "url": "https://en.wikipedia.org/wiki/Imphal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-526": {
+   "answer": "Kohima",
+   "title": "Kohima",
+   "url": "https://en.wikipedia.org/wiki/Kohima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-527": {
+   "answer": "Panaji",
+   "title": "Panaji",
+   "url": "https://en.wikipedia.org/wiki/Panaji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-528": {
+   "answer": "Itanagar",
+   "title": "Itanagar",
+   "url": "https://en.wikipedia.org/wiki/Itanagar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-529": {
+   "answer": "Puducherry",
+   "title": "Pondicherry",
+   "url": "https://en.wikipedia.org/wiki/Pondicherry",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gin-530": {
+   "answer": "Aizawl",
+   "title": "Aizawl",
+   "url": "https://en.wikipedia.org/wiki/Aizawl",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-532": {
+   "answer": "Gangtok",
+   "title": "Gangtok",
+   "url": "https://en.wikipedia.org/wiki/Gangtok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-533": {
+   "answer": "Daman",
+   "title": "Daman, India",
+   "url": "https://en.wikipedia.org/wiki/Daman,_India",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-534": {
+   "answer": "Sri Vijaya Puram",
+   "title": "Port Blair",
+   "url": "https://en.wikipedia.org/wiki/Port_Blair",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sri Vijaya Puram"
+  },
+  "gin-535": {
+   "answer": "Leh",
+   "title": "Leh",
+   "url": "https://en.wikipedia.org/wiki/Leh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-536": {
+   "answer": "Kavaratti",
+   "title": "Kavaratti",
+   "url": "https://en.wikipedia.org/wiki/Kavaratti",
    "via": "glossary",
    "status": "ok"
   }

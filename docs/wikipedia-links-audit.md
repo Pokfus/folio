@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 11993 | the title is the article |
+| `ok` | 12010 | the title is the article |
 | `redirect-variant` | 650 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 117 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1153 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1154 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 321 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 123 | only a disambiguation page; no link could be chosen |
 | `none` | 1808 | nothing matched; no link |
 
-**13939 of 16204 cards get a link.** The three "no link" rows are the honest state: a card whose
+**13957 of 16222 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1153)
+## Redirected to a differently named article — check each (1154)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -317,6 +317,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `geo-929` **Wind Cave** → [Wind Cave National Park](https://en.wikipedia.org/wiki/Wind_Cave_National_Park) (from `Wind Cave`)
 - `geo-931` **Bryce Canyon** → [Bryce Canyon National Park](https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park) (from `Bryce Canyon`)
 - `geo-940` **Mount Katahdin** → [Katahdin](https://en.wikipedia.org/wiki/Katahdin) (from `Mount Katahdin`)
+- `gin-534` **Sri Vijaya Puram** → [Port Blair](https://en.wikipedia.org/wiki/Port_Blair) (from `Sri Vijaya Puram`)
 - `gjp-910` **Mount Okuhotaka** → [Mount Hotaka](https://en.wikipedia.org/wiki/Mount_Hotaka) (from `undefined`)
 - `gr-001` **Aegean Bronze Age** → [Aegean civilization](https://en.wikipedia.org/wiki/Aegean_civilization) (from `Aegean Bronze Age`)
 - `gr-002` **Cycladic civilisation** → [Cycladic culture](https://en.wikipedia.org/wiki/Cycladic_culture) (from `Cycladic civilisation`)

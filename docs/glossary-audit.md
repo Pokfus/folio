@@ -1,6 +1,8 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2462 · ongoing.** 18,998 terms, 461 complete, 590 in research, 194 blocked, 17,753 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2463 · ongoing.** 19,016 terms, 461 complete, 590 in research, 194 blocked, 17,771 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+India capital cards `gin-509`–`gin-510`, `gin-520`–`gin-530` and `gin-532`–`gin-536` add 18 city entries to screening. The name *Puducherry* still identifies the union territory in the glossary. *Pondicherry* and *Puducherry city* identify the capital. The city card links to its own article.
 
 India geography cards `gin-020`–`gin-036` add 16 terms to screening. Each of the 17 answers has a single glossary match. The union territory card for Chandigarh shares the entry used by the capital cards for Punjab and Haryana. The entries for Jammu and Kashmir and Puducherry identify the union territories.
 

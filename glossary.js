@@ -18998,7 +18998,25 @@ window.GLOSSARY = {
 "Dadra_and_Nagar_Haveli_and_Daman_and_Diu": "",
 "Andaman_and_Nicobar_Islands": "",
 "Ladakh": "",
-"Lakshadweep": ""
+"Lakshadweep": "",
+"Gandhinagar": "",
+"Amaravati": "",
+"Srinagar": "",
+"Dehradun": "",
+"Shimla": "",
+"Agartala": "",
+"Shillong": "",
+"Imphal": "",
+"Kohima": "",
+"Panaji": "",
+"Itanagar": "",
+"Pondicherry": "",
+"Aizawl": "",
+"Gangtok": "",
+"Daman,_India": "",
+"Sri_Vijaya_Puram": "",
+"Leh": "",
+"Kavaratti": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -27965,7 +27983,25 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dadra_and_Nagar_Haveli_and_Daman_and_Diu": "Merger 26 January 2020",
 "Andaman_and_Nicobar_Islands": "Capital renamed 13 September 2024",
 "Ladakh": "Union territory 31 October 2019",
-"Lakshadweep": "Renamed 1 November 1973"
+"Lakshadweep": "Renamed 1 November 1973",
+"Gandhinagar": "Offices moved 1970",
+"Amaravati": "Foundation stone 22 October 2015",
+"Srinagar": "Union territory 31 October 2019",
+"Dehradun": "State formed 9 November 2000",
+"Shimla": "Railway 1903",
+"Agartala": "Museum named 2013",
+"Shillong": "State capital 1972",
+"Imphal": "Siege lifted 22 June 1944",
+"Kohima": "State capital 1 December 1963",
+"Panaji": "Capital 1843",
+"Itanagar": "Corporation 2020",
+"Pondicherry": "Indian control 1 November 1954",
+"Aizawl": "State capital 20 February 1987",
+"Gangtok": "State capital 1975",
+"Daman,_India": "Merger 26 January 2020",
+"Sri_Vijaya_Puram": "Renamed 13 September 2024",
+"Leh": "Union territory 31 October 2019",
+"Kavaratti": "Secretariat March 1964"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41239,7 +41275,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jammu_and_Kashmir_(union_territory)": ["Jammu and Kashmir"],
 "Uttarakhand": ["Uttaranchal"],
 "Puducherry_(union_territory)": ["Puducherry"],
-"Lakshadweep": ["Laccadive, Minicoy and Amindivi Islands"]
+"Lakshadweep": ["Laccadive, Minicoy and Amindivi Islands"],
+"Dehradun": ["Dehra Dun"],
+"Shimla": ["Simla"],
+"Panaji": ["Panjim"],
+"Pondicherry": ["Puducherry city"],
+"Daman,_India": ["Daman"],
+"Sri_Vijaya_Puram": ["Port Blair"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -60614,7 +60656,25 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Dadra_and_Nagar_Haveli_and_Daman_and_Diu": ["place","geography","india","union territory","west india"],
 "Andaman_and_Nicobar_Islands": ["place","geography","india","union territory","andaman sea"],
 "Ladakh": ["place","geography","india","union territory","north india"],
-"Lakshadweep": ["place","geography","india","union territory","arabian sea"]
+"Lakshadweep": ["place","geography","india","union territory","arabian sea"],
+"Gandhinagar": ["place","city","geography","capital","india"],
+"Amaravati": ["place","city","geography","capital","india"],
+"Srinagar": ["place","city","geography","capital","india"],
+"Dehradun": ["place","city","geography","capital","india"],
+"Shimla": ["place","city","geography","capital","india"],
+"Agartala": ["place","city","geography","capital","india"],
+"Shillong": ["place","city","geography","capital","india"],
+"Imphal": ["place","city","geography","capital","india"],
+"Kohima": ["place","city","geography","capital","india"],
+"Panaji": ["place","city","geography","capital","india"],
+"Itanagar": ["place","city","geography","capital","india"],
+"Pondicherry": ["place","city","geography","capital","india"],
+"Aizawl": ["place","city","geography","capital","india"],
+"Gangtok": ["place","city","geography","capital","india"],
+"Daman,_India": ["place","city","geography","capital","india"],
+"Sri_Vijaya_Puram": ["place","city","geography","capital","india"],
+"Leh": ["place","city","geography","capital","india"],
+"Kavaratti": ["place","city","geography","capital","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
