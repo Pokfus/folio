@@ -2800,6 +2800,24 @@
     "ru-085": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I"], "ru-086": ["Yaroslav_the_Wise", "Igor_of_Kiev"],
     "ru-089": ["Battle_of_Dyrrhachium"], "ru-093": ["Rashid"], "ru-094": ["Yaroslav_the_Wise"], "ru-096": ["Rashid", "Historiē"],
     "ru-097": ["Yaroslav_the_Wise", "Chōnin"], "ru-098": ["Rashid"], "ru-100": ["Chōnin"],
+    /* ru-101 to ru-200 (2026-12-31, docs/full-audits/ru-101-200.md): later princes named Oleg or Yaroslav, the last tsar's brother Mikhail
+       for a prince of Tver, the Prophet for Khan Ulugh Muhammad, church councils, monks' cells, and everyday verbs (leaves, thought, firm). */
+    "ru-102": ["Grand_Duke_Michael_Alexandrovich_of_Russia"], "ru-103": ["Firm_(economics)"], "ru-105": ["Root"], "ru-106": ["Yaroslav_the_Wise"],
+    "ru-107": ["Yaroslav_the_Wise"], "ru-111": ["Republic_of_Karelia", "Leaf"], "ru-112": ["Firm_(economics)", "Yaroslav_the_Wise", "Chōnin"],
+    "ru-114": ["Grand_Duke_Michael_Alexandrovich_of_Russia", "Joint", "Water"], "ru-115": ["Heart"], "ru-116": ["Root", "Thought"], "ru-119": ["Thought"],
+    "ru-120": ["Water", "Council"], "ru-121": ["Muhammad"], "ru-123": ["Muhammad"], "ru-124": ["Muhammad"], "ru-125": ["Muhammad", "Council"],
+    "ru-127": ["Firm_(economics)", "Oleg_the_Wise", "Sviatoslav_I", "Thought"], "ru-128": ["Starets"], "ru-131": ["Council"], "ru-132": ["Leaf", "Thought", "Council"],
+    "ru-133": ["Grand_Duke_Michael_Alexandrovich_of_Russia"], "ru-135": ["Chōnin"], "ru-138": ["Grand_Duke_Michael_Alexandrovich_of_Russia"], "ru-140": ["Oleg_the_Wise"],
+    "ru-141": ["Igor_of_Kiev"], "ru-142": ["Chōnin", "Water", "Oleg_the_Wise"], "ru-143": ["Water", "Oleg_the_Wise"], "ru-144": ["Greek_altar"],
+    "ru-145": ["Ancient_Egypt"], "ru-146": ["Thought"], "ru-147": ["Muhammad"], "ru-149": ["Muhammad"], "ru-151": ["Latins", "Anger", "Council"], "ru-152": ["Council"],
+    "ru-153": ["Council"], "ru-154": ["Thought"], "ru-156": ["Thought", "Council"], "ru-157": ["Trinity_(nuclear_test)", "Council"],
+    "ru-158": ["Landed_gentry_in_China", "Council"], "ru-160": ["Tree", "Thought", "Council"], "ru-163": ["Chōnin"], "ru-164": ["Starets"],
+    "ru-165": ["Yaroslav_the_Wise"], "ru-170": ["Roman_emperor"], "ru-173": ["Landed_gentry_in_China"], "ru-174": ["Heart", "Wooden_wall_oracle", "Thought"],
+    "ru-179": ["Council"], "ru-180": ["Council"], "ru-181": ["Cell_(biology)", "Council"], "ru-182": ["Cell_(biology)", "Council"], "ru-184": ["Thought"],
+    "ru-186": ["Yaroslav_the_Wise"], "ru-187": ["Leaf", "Persuasion"], "ru-188": ["Cell_(biology)", "Council"], "ru-189": ["Firm_(economics)"], "ru-190": ["Attention"],
+    "ru-191": ["Starets", "Jerome", "Council"], "ru-192": ["Starets", "Iron", "Council"], "ru-194": ["Roman_emperor"], "ru-195": ["Roman_emperor"],
+    "ru-196": ["Council", "Chōnin", "Water"], "ru-197": ["Council"], "ru-198": ["Council", "Starets"], "ru-199": ["Council", "Starets", "Thought"],
+    "ru-200": ["Joint", "Jerusalem"],
   };
   /* …and Japan's jp-001 to jp-100 (2026-12-31, docs/full-audits/jp-001-100.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */

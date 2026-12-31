@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3460d2c3eab89549","counts":{"terms":1821,"points":1585,"countries":236,"windows":2912,"faces":463,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e1f0ccbd4f85caf8","counts":{"terms":1821,"points":1585,"countries":236,"windows":2912,"faces":463,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3464,7 +3464,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3460d2c3eab89549","counts":
 "Mortuary_temple_of_Hatshepsut":[32.607,25.738,"coord",0,0,0],
 "Moscow":[37.614,55.754,"capital",0,0,0],
 "Moscow_Kremlin":[37.618,55.756,"coord",0,0,0],
-"Moscow_Kremlin_Wall":[37.614,55.754,"coord",0,0,0],
 "Moscow_Oblast":[38.671,55.151,"admin1","adm1:rus:ru-mow",0,24.08,35.171,54.245,40.206,56.953],
 "Moskva_(river)":[37.618,55.751,"coord",0,0,0],
 "Moundville":[-87.631,33.005,"coord",0,0,0],
@@ -3793,7 +3792,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3460d2c3eab89549","counts":
 "Penza_Oblast":[44.816,53.056,"admin1","adm1:rus:ru-pnz",0,23.34,42.087,52.316,46.983,54.017],
 "Peoria,_Illinois":[-89.59,40.693,"town",0,0,0],
 "Perachora":[22.853,38.028,"site",0,0,0],
-"Pereslavl-Zalessky":[38.856,56.738,"coord",0,0,0],
 "Perm":[56.248,58.002,"town",0,0,0],
 "Perm_Krai":[56.588,58.874,"admin1","adm1:rus:ru-per",0,12.27,51.774,56.101,59.472,61.682],
 "Persepolis":[52.89,29.935,"site",0,0,0],
@@ -4064,6 +4062,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3460d2c3eab89549","counts":
 "Sanxingdui":[104.199444,30.993889,"coord",0,0,0],
 "Sapporo":[141.338,43.077,"city",0,0,0],
 "Saqqara":[31.218732,29.871323,"coord",0,0,0],
+"Sarai_(city)":[46.167,48.283,"coord",0,0,0],
 "Sarajevo":[18.383,43.85,"capital",0,0,0],
 "Saransk":[45.18,54.17,"town",0,0,0],
 "Saratov":[46.028,51.582,"town",0,0,0],
@@ -4626,6 +4625,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3460d2c3eab89549","counts":
 "Western_Sahara":[-12.63,23.97,"country","adm0:sah",0,8.92,-17.1,20.77,-8.68,27.66],
 "Western_United_States":[-113,40,"region",0,0,0],
 "Western_Xia":[103.371,39.854,"polity","pol:western_xia",1199,5.48,96.209,37.642,112.578,42.698],
+"White-stone_Kremlin":[37.614,55.754,"coord",0,0,0],
 "White_Chapel":[32.658,25.718,"coord",0,0,0],
 "White_Cloud_Temple":[116.386,39.931,"coord",0,0,0],
 "White_Horse_Temple":[112.468,34.682,"coord",0,0,0],

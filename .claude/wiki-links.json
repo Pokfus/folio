@@ -58410,18 +58410,12 @@
    "from": "Yarlyk"
   },
   "ru-103": {
-   "answer": "vykhod",
+   "answer": "Mongol tribute",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nataliya Medvedeva (singer)",
-    "Sudebnik of 1497",
-    "Landed Army",
-    "Golden Horde",
-    "Battle of Kozelsk"
-   ]
+   "manual": true
   },
   "ru-104": {
    "answer": "Mongol census",
@@ -58447,12 +58441,11 @@
   },
   "ru-106": {
    "answer": "Tatar yoke",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Tatar yoke",
-   "target": "Mongol invasion of Kievan Rus'#Legacy"
+   "title": "Tatar yoke",
+   "url": "https://en.wikipedia.org/wiki/Tatar_yoke",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-107": {
    "answer": "Alexander Nevsky",
@@ -58476,11 +58469,12 @@
    "status": "ok"
   },
   "ru-110": {
-   "answer": "Livonian Order",
-   "title": "Livonian Order",
-   "url": "https://en.wikipedia.org/wiki/Livonian_Order",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Teutonic Order",
+   "title": "Teutonic Order",
+   "url": "https://en.wikipedia.org/wiki/Teutonic_Order",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-111": {
    "answer": "Swedish–Novgorodian Wars",
@@ -58576,18 +58570,20 @@
    "status": "ok"
   },
   "ru-123": {
-   "answer": "Battle of the Terek River",
-   "title": "Battle of the Terek River",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Terek_River",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tokhtamysh–Timur war",
+   "title": "Tokhtamysh–Timur war",
+   "url": "https://en.wikipedia.org/wiki/Tokhtamysh%E2%80%93Timur_war",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-124": {
-   "answer": "Edigu",
-   "title": "Edigu",
-   "url": "https://en.wikipedia.org/wiki/Edigu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "breakup of the Golden Horde",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-125": {
    "answer": "Khanate of Kazan",
@@ -58633,20 +58629,20 @@
    "from": "Ivan Kalita"
   },
   "ru-131": {
-   "answer": "Metropolis of Kiev and all Rus'",
-   "title": "Metropolis of Kiev and all Rus'",
-   "url": "https://en.wikipedia.org/wiki/Metropolis_of_Kiev_and_all_Rus'",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-132": {
-   "answer": "Metropolitan Peter",
+   "answer": "move of the metropolitan see to Moscow",
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "Metropolitan Peter",
-   "suggestions": []
+   "status": "none",
+   "manual": true
+  },
+  "ru-132": {
+   "answer": "Metropolitan Peter",
+   "title": "Peter of Moscow",
+   "url": "https://en.wikipedia.org/wiki/Peter_of_Moscow",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-133": {
    "answer": "Metropolitan Alexius",
@@ -58665,17 +58661,11 @@
   },
   "ru-135": {
    "answer": "Tver uprising",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Tver Uprising of 1327",
-    "Principality of Tver",
-    "Aleksandr of Tver",
-    "Mikhail of Tver",
-    "Ivan I of Moscow"
-   ]
+   "title": "Tver Uprising of 1327",
+   "url": "https://en.wikipedia.org/wiki/Tver_Uprising_of_1327",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-136": {
    "answer": "Simeon the Proud",
@@ -58700,11 +58690,12 @@
    "status": "ok"
   },
   "ru-139": {
-   "answer": "Moscow Kremlin Wall",
-   "title": "Moscow Kremlin Wall",
-   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin_Wall",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "white-stone Kremlin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-140": {
    "answer": "Battle of the Vozha River",
@@ -58735,18 +58726,20 @@
    "status": "ok"
   },
   "ru-144": {
-   "answer": "Trinity Lavra of St Sergius",
+   "answer": "Trinity Lavra of Saint Sergius",
    "title": "Trinity Lavra of St. Sergius",
    "url": "https://en.wikipedia.org/wiki/Trinity_Lavra_of_St._Sergius",
-   "via": "glossary",
-   "status": "ok"
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-145": {
-   "answer": "Northern Thebaid",
-   "title": "Northern Thebaid",
-   "url": "https://en.wikipedia.org/wiki/Northern_Thebaid",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "monastic colonisation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "ru-146": {
    "answer": "Vasily I",
@@ -58793,11 +58786,12 @@
    "status": "ok"
   },
   "ru-152": {
-   "answer": "Isidore of Kiev",
+   "answer": "Isidore of Kyiv",
    "title": "Isidore of Kiev",
    "url": "https://en.wikipedia.org/wiki/Isidore_of_Kiev",
-   "via": "glossary",
-   "status": "ok"
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-153": {
    "answer": "autocephaly",
@@ -58916,17 +58910,11 @@
   },
   "ru-169": {
    "answer": "sovereign of all Rus'",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Sovereign of all Russia",
-    "Tsar of all Russia",
-    "Ivan III of Russia",
-    "List of Russian monarchs",
-    "Great Russia"
-   ]
+   "title": "Sovereign of all Russia",
+   "url": "https://en.wikipedia.org/wiki/Sovereign_of_all_Russia",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-170": {
    "answer": "double-headed eagle",
@@ -58964,11 +58952,11 @@
   },
   "ru-174": {
    "answer": "Moscow Kremlin",
-   "title": "Kremlin",
-   "url": "https://en.wikipedia.org/wiki/Kremlin",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Moscow Kremlin"
+   "title": "Moscow Kremlin",
+   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-175": {
    "answer": "Dormition Cathedral",
@@ -58992,20 +58980,20 @@
    "status": "ok"
   },
   "ru-178": {
-   "answer": "Mengli Giray",
-   "title": "Meñli I Giray",
-   "url": "https://en.wikipedia.org/wiki/Me%C3%B1li_I_Giray",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Mengli Giray"
+   "answer": "Crimean Khanate",
+   "title": "Crimean Khanate",
+   "url": "https://en.wikipedia.org/wiki/Crimean_Khanate",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-179": {
    "answer": "Judaisers",
-   "title": "Judaizers",
-   "url": "https://en.wikipedia.org/wiki/Judaizers",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Judaisers"
+   "title": "Heresy of the Judaizers",
+   "url": "https://en.wikipedia.org/wiki/Heresy_of_the_Judaizers",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-180": {
    "answer": "Joseph of Volokolamsk",
@@ -59032,11 +59020,11 @@
   },
   "ru-183": {
    "answer": "Third Rome",
-   "title": "Succession of the Roman Empire",
-   "url": "https://en.wikipedia.org/wiki/Succession_of_the_Roman_Empire",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Third Rome"
+   "title": "Moscow, third Rome",
+   "url": "https://en.wikipedia.org/wiki/Moscow,_third_Rome",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-184": {
    "answer": "Vasily III",
@@ -59083,12 +59071,12 @@
    "status": "ok"
   },
   "ru-190": {
-   "answer": "Rerum Moscoviticarum Commentarii",
-   "title": "Notes on Muscovite Affairs",
-   "url": "https://en.wikipedia.org/wiki/Notes_on_Muscovite_Affairs",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Rerum Moscoviticarum Commentarii"
+   "answer": "Sigismund von Herberstein",
+   "title": "Sigismund von Herberstein",
+   "url": "https://en.wikipedia.org/wiki/Sigismund_von_Herberstein",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-191": {
    "answer": "Ivan the Terrible",
@@ -59141,17 +59129,11 @@
   },
   "ru-196": {
    "answer": "Moscow uprising of 1547",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Moscow Uprising",
-    "Moscow",
-    "Fire of Moscow (1547)",
-    "Tsardom of Russia",
-    "List of Russian monarchs"
-   ]
+   "title": "Fire of Moscow (1547)",
+   "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1547)",
+   "via": "search",
+   "status": "ok",
+   "manual": true
   },
   "ru-197": {
    "answer": "Chosen Council",
