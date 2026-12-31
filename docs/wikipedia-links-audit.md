@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12163 | the title is the article |
-| `redirect-variant` | 653 | spelling / plural / qualifier differed; same subject |
+| `ok` | 12158 | the title is the article |
+| `redirect-variant` | 651 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1167 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1164 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 328 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 120 | only a disambiguation page; no link could be chosen |
-| `none` | 1899 | nothing matched; no link |
+| `none` | 1909 | nothing matched; no link |
 
-**14122 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14112 of 16487 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1167)
+## Redirected to a differently named article — check each (1164)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -733,9 +733,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `me-133` **alluviation** → [Aggradation](https://en.wikipedia.org/wiki/Aggradation) (from `Alluviation`)
 - `me-135` **Neolithic package** → [Neolithic Revolution](https://en.wikipedia.org/wiki/Neolithic_Revolution) (from `Neolithic package`)
 - `me-152` **Late Chalcolithic** → [Chalcolithic](https://en.wikipedia.org/wiki/Chalcolithic) (from `Late Chalcolithic`)
-- `me-162` **White Temple** → [Wat Rong Khun](https://en.wikipedia.org/wiki/Wat_Rong_Khun) (from `White Temple`)
-- `me-188` **water transport** → [Maritime transport](https://en.wikipedia.org/wiki/Maritime_transport) (from `Water transport`)
-- `me-192` **agricultural surplus** → [Agriculture](https://en.wikipedia.org/wiki/Agriculture) (from `Agricultural surplus`)
 - `me-198` **city walls** → [Defensive wall](https://en.wikipedia.org/wiki/Defensive_wall) (from `City walls`)
 - `pal-015` **extant phylogenetic bracketing** → [Phylogenetic bracketing](https://en.wikipedia.org/wiki/Phylogenetic_bracketing) (from `Extant phylogenetic bracketing`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
@@ -1830,7 +1827,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1899)
+## No article found (1909)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2652,8 +2649,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `in-321` **Token currency of Muhammad bin Tughlaq** — search suggests `Tughlaq dynasty`, `Muhammad bin Tughluq`, `History of the taka`, `Madurai Sultanate`, `Coinage of India`
 - `in-324` **Administration of the Delhi Sultanate** — search suggests `Delhi Sultanate`, `Muslim period in the Indian subcontinent`, `Mamluk dynasty (Delhi)`, `Golconda Sultanate`, `Gujarat Sultanate`
 - `in-325` **Army of the Delhi Sultanate** — search suggests `Delhi Sultanate`, `Malwa Sultanate`, `Mongol invasion of India (1306)`, `Jaunpur Sultanate`, `Gujarat Sultanate`
-- `in-333` **Timur's invasion of India** — search suggests `Mongol invasions of India`, `Timurid conquests and invasions`, `Muslim conquests in the Indian subcontinent`, `Sack of Delhi (1398)`, `History of India`
-- `in-334` **Timur's sack of Delhi** — search suggests `Sack of Delhi (1398)`, `Timur`, `Sack of Delhi (1757)`, `Delhi`, `History of Delhi`
+- `in-333` **Timur’s invasion of India** — search suggests `Mongol invasions of India`, `Timurid conquests and invasions`, `Muslim conquests in the Indian subcontinent`, `Delhi`, `Timur`
+- `in-334` **Timur’s sack of Delhi** — search suggests `Sack of Delhi (1398)`, `Sack of Delhi (1757)`, `Delhi`, `History of Delhi`, `Timur`
 - `in-347` **Vittala Temple** — search suggests `Vithoba`, `Vishnu`, `Sri Lakshmi Narasimha Temple, Thalassery`, `Hampi`, `Vaishnava Nambi and Thirukurungudivalli Nachiar temple`
 - `in-349` **Nayankara system** — search suggests `Nayaka dynasties`, `Harihara I`, `Vijayanagara Army`, `Balija`
 - `in-350` **Amaranayaka** — search suggests `Vijayanagara Army`, `Philadelphia`, `Pennsylvania`
@@ -3245,7 +3242,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `me-102` **State Board of Antiquities and Heritage**
 - `me-104` **looting of the Iraq Museum**
 - `me-107` **destruction of Nimrud**
-- `me-108` **repatriation of antiquities**
 - `me-109` **digital reconstruction**
 - `me-110` **unexcavated sites**
 - `me-113` **domestication of cereals**
@@ -3262,20 +3258,20 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `me-149` **Eridu cemetery** — search suggests `Eridu`, `Ubaid period`, `Sumer`, `Prehistory of Mesopotamia`, `Early Dynastic Period (Mesopotamia)`
 - `me-160` **monumental architecture** — search suggests `Architecture of Mesopotamia`, `Uruk period`, `Architecture`, `Upper Mesopotamia`, `Vestibule (architecture)`
 - `me-161` **clay cone mosaic**
-- `me-164` **bevelled-rim bowl** — search suggests `Beveled rim bowl`, `Bowl`, `Uruk period`, `Chaff-Faced Ware`, `Coba bowl`
+- `me-162` **White Temple**
 - `me-165` **bread mould** — search suggests `Uruk period`, `History of beer`, `Cottage cheese`, `Easter egg`, `Ancient Israelite cuisine`
 - `me-166` **ration system** — search suggests `Proto-cuneiform`, `History of Mesopotamia`, `Military rations`, `Beveled rim bowl`, `Jemdet Nasr period`
 - `me-167` **clay sealing** — search suggests `Uruk period`, `Jemdet Nasr period`, `History of Mesopotamia`, `Indo-Mesopotamia relations`, `Early Dynastic Period (Mesopotamia)`
 - `me-168` **clay tokens** — search suggests `Clay tablet`, `Uruk period`, `Prehistory of Mesopotamia`, `Proto-cuneiform`, `Bulla (seal)`
 - `me-169` **token theory** — search suggests `History of ancient numeral systems`, `Uruk period`, `Egypt–Mesopotamia relations`, `Ubaid period`, `Bulla (seal)`
-- `me-170` **clay bulla** — search suggests `Bulla (seal)`, `Uruk period`, `Proto-cuneiform`, `History of ancient numeral systems`, `Sign-value notation`
 - `me-173` **priest-king of Uruk**
 - `me-175` **Uruk IV tablets**
 - `me-178` **Uruk expansion**
-- `me-179` **Hacinebi**
 - `me-182` **Uruk collapse**
+- `me-188` **water transport**
 - `me-190` **hydraulic hypothesis**
 - `me-191` **small-scale irrigation**
+- `me-192` **agricultural surplus**
 - `me-193` **craft specialisation**
 - `me-195` **great organisations**
 - `me-196` **temple household**
@@ -3589,8 +3585,19 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-172` **pomestie** — search suggests `Ivan III of Russia`, `Novgorod Republic`, `Matvei Bashkin`, `Boyar scions`
 - `ru-193` **boyar rule** — search suggests `Boyar`, `Good tsar, bad boyars`, `Seven Boyars`, `Tsardom of Russia`, `Feodor I of Russia`
 - `ru-194` **coronation of Ivan IV** — search suggests `Feodor I of Russia`, `Ivan the Terrible`, `Ivan III of Russia`, `Tsar of all Russia`, `Coronation of the Russian monarch`
-- `ru-201` **Decree on Service** — search suggests `Orders, decorations, and medals of Russia`, `FSB Border Service of Russia`, `Federal Security Service`, `Decree`, `Special Communications Service of Russia`
-- `ru-258` **urochnye leta** — search suggests `Fixed years`, `Forbidden years`
+- `ru-201` **military reforms of Ivan IV**
+- `ru-203` **annexation of the Khanate of Kazan**
+- `ru-218` **abolition of the oprichnina**
+- `ru-229` **founding of the Moscow Patriarchate**
+- `ru-241` **Polish occupation of Moscow**
+- `ru-244` **First Militia**
+- `ru-245` **Minin and Pozharsky**
+- `ru-250` **pustosh**
+- `ru-258` **enserfment of the Russian peasants**
+- `ru-261` **Nikonian reforms**
+- `ru-280` **Peter's seizure of power**
+- `ru-289` **founding of Saint Petersburg**
+- `ru-290` **building of Saint Petersburg**
 - `ru-301` **Spiritual Regulation** — search suggests `Central Spiritual Board of Buddhists of the USSR`, `Russian Empire`, `United Russia`, `Catherine the Great`, `French invasion of Russia`
 - `ru-302` **soul tax** — search suggests `The Russian Tax Debate of 1870–1871`, `Dead Souls`, `Poll tax`, `Matryoshka doll`, `Russian Empire`
 - `ru-303` **recruit levy** — search suggests `Levy`, `Iraq Levies`, `Clifford J. Levy`, `Russian Empire`, `Tsarist Russia`

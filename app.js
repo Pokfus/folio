@@ -2818,6 +2818,32 @@
     "ru-191": ["Starets", "Jerome", "Council"], "ru-192": ["Starets", "Iron", "Council"], "ru-194": ["Roman_emperor"], "ru-195": ["Roman_emperor"],
     "ru-196": ["Council", "Chōnin", "Water"], "ru-197": ["Council"], "ru-198": ["Council", "Starets"], "ru-199": ["Council", "Starets", "Thought"],
     "ru-200": ["Joint", "Jerusalem"],
+    /* ru-201 to ru-300 (2026-12-31, docs/full-audits/ru-201-300.md): Poland–Lithuania is not the Commonwealth of Nations, Sigismund
+       Augustus not the Roman emperor, elder brothers, church and state councils, a Maya river, a St Anthony of the north. */
+    "ru-201": ["Thought", "Impressment"], "ru-202": ["Chōnin", "Water"], "ru-203": ["Indirect_rule"], "ru-204": ["Embassy"],
+    "ru-206": ["Greek_altar"], "ru-207": ["Augustus", "Commonwealth_of_Nations"], "ru-208": ["Sōhei", "Augustus"],
+    "ru-209": ["Commonwealth_of_Nations"], "ru-210": ["Commonwealth_of_Nations", "Augustus"], "ru-211": ["Chōnin"],
+    "ru-212": ["Landed_gentry_in_China"], "ru-213": ["Augustus", "Chōnin", "Thought", "Jerome", "Impossible_object"], "ru-214": ["Council"],
+    "ru-215": ["Landed_gentry_in_China", "Thought", "Jerome"], "ru-216": ["Augustus"], "ru-217": ["Wooden_wall_oracle", "Leaf"],
+    "ru-218": ["Landed_gentry_in_China"], "ru-219": ["Starets", "Taste", "Anthony_the_Great", "Blood", "Jerome"], "ru-220": ["Augustus", "Expert"],
+    "ru-222": ["Joint"], "ru-225": ["Leaf", "Byzantium"], "ru-227": ["Starets"], "ru-229": ["Council"], "ru-230": ["Prince_Nagaya", "Thought"],
+    "ru-233": ["Council"], "ru-234": ["Commonwealth_of_Nations"], "ru-235": ["Republic_of_Karelia"],
+    "ru-236": ["Turkey", "Landed_gentry_in_China", "Chōnin", "Heart"], "ru-238": ["Landed_gentry_in_China"], "ru-239": ["Republic_of_Karelia"],
+    "ru-240": ["Wood"], "ru-241": ["Council"], "ru-242": ["Commonwealth_of_Nations"], "ru-243": ["Thought"], "ru-244": ["Chōnin", "Council"],
+    "ru-245": ["Starets", "Chōnin", "Council"], "ru-246": ["Commonwealth_of_Nations"],
+    "ru-247": ["Landed_gentry_in_China", "Chōnin", "Historiē", "Turkey"], "ru-248": ["Chōnin"], "ru-249": ["Commonwealth_of_Nations", "Chōnin"],
+    "ru-251": ["Blood"], "ru-252": ["Commonwealth_of_Nations"], "ru-253": ["Joint"], "ru-254": ["Commonwealth_of_Nations"], "ru-255": ["Council"],
+    "ru-256": ["Chōnin"], "ru-257": ["Chōnin", "Landed_gentry_in_China"], "ru-258": ["Landed_gentry_in_China"], "ru-259": ["Commonwealth_of_Nations"],
+    "ru-260": ["Council", "Jerusalem"], "ru-261": ["Council", "Greek_altar"], "ru-262": ["Firm_(economics)", "Council", "Leaf"],
+    "ru-264": ["Chōnin", "Council"], "ru-265": ["Council"], "ru-266": ["Commonwealth_of_Nations", "Anger"], "ru-267": ["Council", "Chōnin", "Turkey"],
+    "ru-268": ["Commonwealth_of_Nations", "Chōnin"], "ru-269": ["Commonwealth_of_Nations"], "ru-271": ["Council"], "ru-272": ["Turkey", "Root"],
+    "ru-273": ["Maya_civilisation", "Root"], "ru-275": ["Starets", "Thought", "Council"], "ru-276": ["Turkey", "Council", "Sangmin"],
+    "ru-277": ["Firm_(economics)"], "ru-278": ["Anger", "Joint"], "ru-279": ["Water"], "ru-280": ["Joint", "Personal_rule", "Starets"],
+    "ru-282": ["Turkey"], "ru-283": ["Embassy", "Expert", "Augustus"], "ru-285": ["Chōnin", "Anger"], "ru-286": ["Augustus", "Republic_of_Karelia"],
+    "ru-287": ["Augustus"], "ru-289": ["Council"], "ru-290": ["Water"], "ru-291": ["Water"], "ru-292": ["Augustus"],
+    "ru-294": ["Vizier_(Ancient_Egypt)", "Water"], "ru-295": ["Republic_of_Karelia"], "ru-296": ["Republic_of_Karelia"],
+    "ru-297": ["Sangmin", "Lieutenant_general_(United_States)", "Procurator_(ancient_Rome)"], "ru-298": ["Alexander_Pushkin", "Leo_Tolstoy"],
+    "ru-299": ["Council", "Procurator_(ancient_Rome)", "State_Council_of_Joseon"], "ru-300": ["Council"],
   };
   /* …and Japan's jp-001 to jp-200 (2026-12-31, docs/full-audits/jp-001-100.md and jp-101-200.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
@@ -2854,7 +2880,8 @@
   };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
      languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet); in-101 to in-200 (2026-12-31, docs/full-audits/in-101-200.md: the monk Yijing → the I Ching,
-     the sage Nara → the Japanese city, the Manus of the Puranas → the hand); in-201 to in-300 (2026-12-31, docs/full-audits/in-201-300.md). */
+     the sage Nara → the Japanese city, the Manus of the Puranas → the hand); in-201 to in-300 (2026-12-31, docs/full-audits/in-201-300.md); in-301 to in-400 (2026-12-31,
+     docs/full-audits/in-301-400.md: the Turkish slaves of Central Asia → modern Turkey, the tanka coin → the Japanese poem, Rama Raya → the god). */
   const GLOSS_OFF_CARD_IN = {
     "in-004": ["Millet_(Ottoman_Empire)"], "in-012": ["Greek_altar"], "in-014": ["Greek_altar"], "in-024": ["Millet_(Ottoman_Empire)"],
     "in-026": ["Shu_(Egyptian_god)"], "in-027": ["Greek_altar"], "in-028": ["Princely_state", "Council"], "in-030": ["Millet_(Ottoman_Empire)"],
@@ -2888,6 +2915,25 @@
     "in-288": ["Merchant_guild_(Russian_Empire)"], "in-289": ["Mahinda_(Buddhist_monk)"], "in-290": ["East_Asia"], "in-292": ["Love"],
     "in-296": ["Yamuna"], "in-297": ["Tirtha_(Hinduism)"], "in-298": ["Princely_state", "Love", "Firm_(economics)"], "in-299": ["Heart"],
     "in-300": ["Joint"],
+    "in-301": ["Turkey"], "in-302": ["Turkey", "Muhammad"], "in-303": ["Common_name", "Turkey"], "in-304": ["Muhammad"],
+    "in-306": ["Turkey", "Waka_(poetry)"], "in-307": ["Turkey", "Historiē"], "in-308": ["Turkey", "Meshwesh"], "in-309": ["Turkey", "Muhammad"],
+    "in-310": ["Muhammad", "Khusrau_Mirza"], "in-311": ["Khusrau_Mirza"], "in-312": ["Indirect_rule"], "in-313": ["Sarai_(city)", "Waka_(poetry)"],
+    "in-314": ["Somatosensory_system"], "in-315": ["Devi"], "in-316": ["Khusrau_Mirza", "Muhammad", "Historiē"],
+    "in-317": ["Khusrau_Mirza", "Indirect_rule", "Rama"], "in-318": ["Khusrau_Mirza"], "in-319": ["Muhammad"], "in-320": ["Thought", "Desert"],
+    "in-321": ["Waka_(poetry)"], "in-322": ["Muhammad"], "in-324": ["Muhammad"], "in-325": ["Thought"],
+    "in-328": ["Turkey", "Muhammad", "Khusrau_Mirza", "Leaf", "Language"], "in-329": ["Khusrau_Mirza", "Language"],
+    "in-330": ["Yangban", "Muhammad_al-Bukhari"], "in-331": ["Muryeong_of_Baekje"], "in-332": ["Plebeian", "Khusrau_Mirza", "Council"],
+    "in-333": ["Muhammad"], "in-334": ["Muhammad", "Historiē", "Shahjahanabad", "Chōnin"], "in-337": ["Beat_Generation"],
+    "in-338": ["Historiē", "Muhammad"], "in-339": ["Princely_state", "Ganesha", "Muhammad"], "in-340": ["Bahadur_Shah_Zafar"],
+    "in-341": ["Krishna", "Historiē", "Rama"], "in-344": ["Thought"], "in-346": ["Heart"], "in-349": ["Root"], "in-350": ["China"],
+    "in-351": ["Turkey"], "in-352": ["Krishna", "Thought"], "in-353": ["Thought", "Language"], "in-355": ["Turkey", "Rama"],
+    "in-358": ["Krishna", "Heart"], "in-359": ["Nizam_of_Hyderabad", "Rama", "Krishna", "Firm_(economics)"], "in-360": ["Rama"], "in-361": ["Rama"],
+    "in-364": ["Language"], "in-365": ["Princely_state", "Raja", "Siege_of_Seringapatam_(1799)"], "in-366": ["Tree", "Heart", "Krishna", "Muhammad"],
+    "in-367": ["Muhammad"], "in-368": ["Language"], "in-370": ["Root", "Taste", "Nizam_of_Hyderabad"], "in-371": ["Nizam_of_Hyderabad"],
+    "in-372": ["Muhammad"], "in-373": ["Muhammad"], "in-375": ["Sheep", "Muhammad"], "in-376": ["Thought"], "in-377": ["Nizam_of_Hyderabad"],
+    "in-379": ["Taste", "Muhammad"], "in-380": ["Taste", "Ra", "Language"], "in-382": ["Bahadur_Shah_Zafar"], "in-383": ["Mandan"],
+    "in-385": ["Firm_(economics)", "Durga"], "in-387": ["Krishna"], "in-391": ["Chōnin"], "in-392": ["Firm_(economics)"], "in-395": ["Chōnin"],
+    "in-396": ["Albuquerque"], "in-398": ["German_World_War_II_fortresses"], "in-399": ["Ancient_Egypt", "Historiē"],
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {

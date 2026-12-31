@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2475 · ongoing.** 19,226 terms, 450 complete, 580 in research, 190 blocked, 24 stale, 17,982 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2477 · ongoing.** 19,256 terms, 450 complete, 579 in research, 190 blocked, 25 stale, 18,012 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Ancient Mesopotamia cards `me-101`–`me-200` each match one glossary entry. The batch adds 77 terms to screening, revises nine descriptions and retains 14 others. The revised entries are *Neolithic Revolution*, *Cereal domestication*, *Animal domestication*, *Eridu*, *Archaeological culture*, *Chiefdom*, *State formation*, *Reed boat* and *Persian Gulf*. Of the 77 new headings, 26 carry dates. The others name methods, institutions, objects and ideas without a single defining date. The pairings with *Choga Mami*, *Cylinder seal*, *Göbekli Tepe* and *Obsidian* were compared with their existing reviews.
 
@@ -220,6 +220,10 @@ The word standard is **100–120 rendered words inclusive**. The former five-sen
 The first ten reviewed entries were below 100 words. Each has been revised against the cited passages, including the comparison of moving clocks, the full set of rules in the Discourse, the 29.5-day lunar phase cycle and the sample of 39 cattle teeth at Arbon. The two writing helpers warn on out-of-range prose. The audit requires a term to be in range for sign-off. Source-only and metadata edits can still proceed without rewriting unrelated prose.
 
 ## Review log
+
+### Russia 201–300 · 1.2475
+
+The combined audit of `ru-201`–`ru-300` rewrote all 100 paired entries to three to five sentences and 100–120 words, each with at least three works. Fifteen slugs are new, 14 of them for cards whose answer changed; the entries of the old answers stay. The register was regenerated after its list of changes had been inspected: entries paired with these cards, those of India 201–300, whose card digests had moved on `main`, and a few whose alias or card had changed. *Shōsōin medicines*, retired on `main`, is off the list. All of the entries stay screened only, because no individual entry review was done. The card records are in `docs/full-audits/ru-201-300.md`.
 
 ### Japan 101–200 · 1.2474
 
@@ -997,3 +1001,7 @@ The combined audit of the second hundred India cards rewrote 99 entries that go 
 ### India `in-201`–`in-300` · 31 December 2026
 
 The combined audit of the third hundred India cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Chola bronzes had been signed off earlier and is reopened as `research` until its popup is seen again. The Gommateshwara statue entry is unchanged, but its card now gives c. 981 – 983 CE. The slug of the Pandyan Civil War still carries the years 1308–1323, which the entry no longer uses. The stale reviews of the Japanese entries and of Jupiter (planet) were already on main.
+
+### India `in-301`–`in-400` · 31 December 2026
+
+The combined audit of the fourth hundred India cards rewrote or added the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Hampi was already reopened as `research` and stays so. Portuguese India is a new entry, split from the Portuguese Empire; it has no map, since the borders available show the whole empire. The aliases Deva Raya and Goa Velha were taken off entries they did not fit.

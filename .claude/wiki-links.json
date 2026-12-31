@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T20:57Z",
+ "generated": "2026-12-31T22:02Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12163,
-  "redirect-broader": 1167,
-  "redirect-variant": 653,
+  "ok": 12158,
+  "redirect-broader": 1164,
+  "redirect-variant": 651,
   "section-redirect": 328,
-  "none": 1899,
+  "none": 1909,
   "disambig-resolved": 118,
   "disambiguation": 120,
   "list-page": 11,
@@ -62124,11 +62124,12 @@
    "status": "ok"
   },
   "ru-218": {
-   "answer": "zemshchina",
-   "title": "Zemshchina",
-   "url": "https://en.wikipedia.org/wiki/Zemshchina",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "abolition of the oprichnina",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-219": {
    "answer": "Ivan Ivanovich",
@@ -62146,11 +62147,12 @@
    "status": "ok"
   },
   "ru-241": {
-   "answer": "Seven Boyars",
-   "title": "Seven Boyars",
-   "url": "https://en.wikipedia.org/wiki/Seven_Boyars",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Polish occupation of Moscow",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-242": {
    "answer": "Władysław IV Vasa",
@@ -62168,26 +62170,28 @@
    "from": "Patriarch Hermogenes"
   },
   "ru-244": {
-   "answer": "Prokopy Lyapunov",
-   "title": "Prokopy Petrovich Lyapunov",
-   "url": "https://en.wikipedia.org/wiki/Prokopy_Petrovich_Lyapunov",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Prokopy Lyapunov"
+   "answer": "First Militia",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-245": {
-   "answer": "Kuzma Minin",
-   "title": "Kuzma Minin",
-   "url": "https://en.wikipedia.org/wiki/Kuzma_Minin",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Minin and Pozharsky",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-246": {
-   "answer": "Dmitry Pozharsky",
-   "title": "Dmitry Pozharsky",
-   "url": "https://en.wikipedia.org/wiki/Dmitry_Pozharsky",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "liberation of Moscow in 1612",
+   "title": "Battle of Moscow (1612)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow_(1612)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-247": {
    "answer": "Zemsky Sobor",
@@ -62197,11 +62201,12 @@
    "status": "ok"
   },
   "ru-248": {
-   "answer": "Ipatiev Monastery",
-   "title": "Ipatiev Monastery",
-   "url": "https://en.wikipedia.org/wiki/Ipatiev_Monastery",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "election of Michael Romanov",
+   "title": "Zemsky Sobor of 1613",
+   "url": "https://en.wikipedia.org/wiki/Zemsky_Sobor_of_1613",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-249": {
    "answer": "Truce of Deulino",
@@ -62212,10 +62217,11 @@
   },
   "ru-250": {
    "answer": "pustosh",
-   "title": "Pustosh",
-   "url": "https://en.wikipedia.org/wiki/Pustosh",
-   "via": "glossary",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-221": {
    "answer": "Richard Chancellor",
@@ -62276,12 +62282,12 @@
    "status": "ok"
   },
   "ru-229": {
-   "answer": "Patriarch Job",
-   "title": "Patriarch Job of Moscow",
-   "url": "https://en.wikipedia.org/wiki/Patriarch_Job_of_Moscow",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Patriarch Job"
+   "answer": "founding of the Moscow Patriarchate",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-230": {
    "answer": "Dmitry of Uglich",
@@ -62425,31 +62431,27 @@
   },
   "ru-279": {
    "answer": "Crimean campaigns",
-   "title": "Crimean campaign",
-   "url": "https://en.wikipedia.org/wiki/Crimean_campaign",
-   "via": "variant",
-   "status": "ok"
+   "title": "Crimean campaigns (1687–1689)",
+   "url": "https://en.wikipedia.org/wiki/Crimean_campaigns_(1687%E2%80%931689)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-280": {
-   "answer": "Fyodor Shaklovity",
-   "title": "Fyodor Shaklovity",
-   "url": "https://en.wikipedia.org/wiki/Fyodor_Shaklovity",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "ru-201": {
-   "answer": "Decree on Service",
+   "answer": "Peter's seizure of power",
    "title": null,
    "url": null,
-   "via": null,
+   "via": "manual",
    "status": "none",
-   "suggestions": [
-    "Orders, decorations, and medals of Russia",
-    "FSB Border Service of Russia",
-    "Federal Security Service",
-    "Decree",
-    "Special Communications Service of Russia"
-   ]
+   "manual": true
+  },
+  "ru-201": {
+   "answer": "military reforms of Ivan IV",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-202": {
    "answer": "siege of Kazan",
@@ -62460,11 +62462,12 @@
    "from": "Siege of Kazan (1552)"
   },
   "ru-203": {
-   "answer": "Sviyazhsk",
-   "title": "Sviyazhsk",
-   "url": "https://en.wikipedia.org/wiki/Sviyazhsk",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "annexation of the Khanate of Kazan",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-204": {
    "answer": "Astrakhan Khanate",
@@ -62495,11 +62498,12 @@
    "status": "ok"
   },
   "ru-208": {
-   "answer": "Duchy of Courland and Semigallia",
-   "title": "Duchy of Courland and Semigallia",
-   "url": "https://en.wikipedia.org/wiki/Duchy_of_Courland_and_Semigallia",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Livonian Order",
+   "title": "Livonian Order",
+   "url": "https://en.wikipedia.org/wiki/Livonian_Order",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-209": {
    "answer": "Truce of Yam-Zapolsky",
@@ -62569,15 +62573,12 @@
    "status": "ok"
   },
   "ru-258": {
-   "answer": "urochnye leta",
+   "answer": "enserfment of the Russian peasants",
    "title": null,
    "url": null,
-   "via": null,
+   "via": "manual",
    "status": "none",
-   "suggestions": [
-    "Fixed years",
-    "Forbidden years"
-   ]
+   "manual": true
   },
   "ru-259": {
    "answer": "Copper Riot",
@@ -62595,11 +62596,12 @@
    "from": "Patriarch Nikon"
   },
   "ru-261": {
-   "answer": "Great Moscow Synod",
-   "title": "Great Moscow Synod",
-   "url": "https://en.wikipedia.org/wiki/Great_Moscow_Synod",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nikonian reforms",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-262": {
    "answer": "Raskol",
@@ -62726,18 +62728,20 @@
    "status": "ok"
   },
   "ru-289": {
-   "answer": "Peter and Paul Fortress",
-   "title": "Peter and Paul Fortress",
-   "url": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "founding of Saint Petersburg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-290": {
-   "answer": "Vasilyevsky Island",
-   "title": "Vasilyevsky Island",
-   "url": "https://en.wikipedia.org/wiki/Vasilyevsky_Island",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "building of Saint Petersburg",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "ru-291": {
    "answer": "Imperial Russian Navy",
@@ -91228,7 +91232,7 @@
    "status": "ok"
   },
   "in-333": {
-   "answer": "Timur's invasion of India",
+   "answer": "Timur’s invasion of India",
    "title": null,
    "url": null,
    "via": null,
@@ -91237,22 +91241,22 @@
     "Mongol invasions of India",
     "Timurid conquests and invasions",
     "Muslim conquests in the Indian subcontinent",
-    "Sack of Delhi (1398)",
-    "History of India"
+    "Delhi",
+    "Timur"
    ]
   },
   "in-334": {
-   "answer": "Timur's sack of Delhi",
+   "answer": "Timur’s sack of Delhi",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
     "Sack of Delhi (1398)",
-    "Timur",
     "Sack of Delhi (1757)",
     "Delhi",
-    "History of Delhi"
+    "History of Delhi",
+    "Timur"
    ]
   },
   "in-335": {
@@ -91430,7 +91434,7 @@
    "status": "ok"
   },
   "in-356": {
-   "answer": "Niccolo de' Conti",
+   "answer": "Niccolo de’ Conti",
    "title": "Niccolò de' Conti",
    "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_de'_Conti",
    "via": "glossary",
