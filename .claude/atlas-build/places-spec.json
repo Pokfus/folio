@@ -21734,6 +21734,27 @@
    },
    "cards": 1
   },
+  "pl:q6259": {
+   "name": "Pavia",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q6259",
+   "at": [
+    9.155,
+    45.1853
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Pavia",
+   "manual": true,
+   "reason": "Pavia in the glossary for wh-495",
+   "evidence": {
+    "classes": [
+     "Q747074"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q626031": {
    "name": "Esna",
    "kind": "site",

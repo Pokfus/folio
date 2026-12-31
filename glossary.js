@@ -18793,7 +18793,19 @@ window.GLOSSARY = {
 "Spatial_curvature": "",
 "Flat_universe": "",
 "Friedmann_equations": "",
-"Critical_density": ""
+"Critical_density": "",
+"Franks": "",
+"Einhard": "",
+"Pepin_the_Short": "",
+"Carloman_I": "",
+"Pavia": "",
+"Lombards": "",
+"Saxons": "",
+"Verden,_Aller": "",
+"Christmas": "",
+"Pope_Leo_III": "",
+"Louis_the_Pious": "",
+"Aachen": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -27717,7 +27729,19 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hubble's_law": "Published by Lemaître in 1927 and Hubble in 1929",
 "Friedmann_equations": "First published in 1922",
 "Hubble_sequence": "Classification published in 1926",
-"Coma_Cluster": "Missing mass inferred in 1933"
+"Coma_Cluster": "Missing mass inferred in 1933",
+"Franks": "First recorded in the 3rd century CE",
+"Einhard": "c. 770 – 14 March 840 CE",
+"Pepin_the_Short": "c. 714 – 24 September 768 CE",
+"Carloman_I": "751 – 4 December 771 CE",
+"Pavia": "Lombard rule from 572 to 774 CE",
+"Lombards": "Kingdom in Italy, 568 – 774 CE",
+"Saxons": "Frankish conquest of Saxony, 772 – 804 CE",
+"Verden,_Aller": "Saxon executions in 782 CE",
+"Christmas": "25 December in the Western calendar",
+"Pope_Leo_III": "Elected 26 December 795 CE, died 12 June 816 CE",
+"Louis_the_Pious": "16 April 778 – 20 June 840 CE",
+"Aachen": "Charlemagne’s main residence from the 790s CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -40847,7 +40871,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Expansion_of_the_universe": ["cosmic expansion"],
 "Hubble_sequence": ["Hubble tuning fork"],
 "Spiral_galaxy": ["spiral galaxies"],
-"Elliptical_galaxy": ["elliptical galaxies"]
+"Elliptical_galaxy": ["elliptical galaxies"],
+"Einhard": ["Eginhard"],
+"Pepin_the_Short": ["Pippin the Short","Pippin III","Pepin III"],
+"Lombards": ["Longobards"],
+"Verden,_Aller": ["Verden","Verden an der Aller","Verden (Aller)"],
+"Christmas": ["Christmas Day"],
+"Pope_Leo_III": ["Pope Saint Leo III"],
+"Aachen": ["Aix-la-Chapelle"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -41208,7 +41239,19 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Higher_Civil_Service_Examination": true,
 "Han_system": true,
 "Moon": true,
-"Huizi_(currency)": true
+"Huizi_(currency)": true,
+"Franks": true,
+"Einhard": true,
+"Pepin_the_Short": true,
+"Carloman_I": true,
+"Pavia": true,
+"Lombards": true,
+"Saxons": true,
+"Verden,_Aller": true,
+"Christmas": true,
+"Pope_Leo_III": true,
+"Louis_the_Pious": true,
+"Aachen": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -60005,7 +60048,19 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Spatial_curvature": ["concept","science","astronomy","cosmology","geometry"],
 "Flat_universe": ["concept","science","astronomy","cosmology","geometry"],
 "Friedmann_equations": ["concept","science","astronomy","cosmology","general relativity"],
-"Critical_density": ["concept","science","astronomy","cosmology","density"]
+"Critical_density": ["concept","science","astronomy","cosmology","density"],
+"Franks": ["people","history","europe","france","germany"],
+"Einhard": ["person","history","literature","europe"],
+"Pepin_the_Short": ["person","ruler","history","europe","france"],
+"Carloman_I": ["person","ruler","history","europe","france"],
+"Pavia": ["city","geography","history","italy"],
+"Lombards": ["people","history","europe","italy"],
+"Saxons": ["people","history","europe","germany"],
+"Verden,_Aller": ["city","geography","history","germany"],
+"Christmas": ["practice","religion","christianity"],
+"Pope_Leo_III": ["person","religion","christianity","rome","italy"],
+"Louis_the_Pious": ["person","ruler","history","europe","france"],
+"Aachen": ["city","geography","history","germany"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

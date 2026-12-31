@@ -1,8 +1,12 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2450 · ongoing.** 18,793 terms, 461 complete, 590 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2451 · ongoing.** 18,805 terms, 461 complete, 590 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews.
+
+World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
+
+Pavia uses the town Q6259, Verden uses the GeoNames town point on the Aller and Aachen uses the existing card location. The Franks, Lombards and Saxons remain outside the glossary map registry. The card’s Atlas window uses the first year of Cliopatria’s largest Frankish territory during Charlemagne’s reign, 806–813 CE.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
