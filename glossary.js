@@ -19261,7 +19261,8 @@ window.GLOSSARY = {
 "Akbar's_conquests": "",
 "Akbar's_Rajput_policy": "",
 "Administration_of_Akbar": "",
-"Mughal_painting_under_Jahangir": ""
+"Mughal_painting_under_Jahangir": "",
+"Jesuit_missions_to_Akbar": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25949,9 +25950,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Todar_Mal": "died 1589",
 "Abul_Fazl": "1551–1602",
 "Fatehpur_Sikri": "founded 1571",
-"Razmnama": "c. 1582",
+"Razmnama": "1582–c. 1586",
 "Tansen": "d. 1589",
-"Akbar's_tomb": "1605–1613",
+"Akbar's_tomb": "1605–c. 1614",
 "Jahangir": "1569–1627",
 "Khusrau_Mirza": "1587–1622",
 "Nur_Jahan": "c. 1577–1645",
@@ -28601,7 +28602,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Din-i_Ilahi": "from c. 1582",
 "Ibadat_Khana": "1575–1576",
 "Sulh-i-kul": "from c. 1587",
-"Mughal_painting_under_Jahangir": "1605–1627"
+"Mughal_painting_under_Jahangir": "1605–1627",
+"Akbarnama": "c. 1590–1602",
+"Ain-i-Akbari": "finished 1597–1598",
+"Mughal_painting": "16th to 18th centuries",
+"Jesuit_missions_to_Akbar": "1580–1605"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37796,10 +37801,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ain-i-Akbari": ["Ain-i Akbari","Ain i Akbari","Ayeen-i-Akbari","Institutes of Akbar"],
 "Fatehpur_Sikri": ["Fathpur Sikri","Fatehpur-Sikri","Fathabad"],
 "Mughal_painting": ["Mughal miniature","Mughal miniatures","Mughal school of painting"],
-"Razmnama": ["Razmnamah","Razm-nama","Razm Nama","Book of Wars"],
-"Navaratnas": ["Navaratna","Nauratna","Nau Ratna","Nine Jewels","Nine Gems"],
-"Tansen": ["Tan Sen","Miyan Tansen","Mian Tansen","Tansain"],
-"Akbar's_tomb": ["Akbar’s tomb","Akbar's tomb","Tomb of Akbar","Akbar’s Mausoleum","Akbar's Mausoleum","Sikandra"],
+"Razmnama": ["Razmnamah","Razm-nama","Razm Nama","Book of War","Book of Wars"],
+"Navaratnas": ["Navaratna","Navratnas","Nauratna","Nau Ratna","Nine Jewels","Nine Gems"],
+"Tansen": ["Tan Sen","Miyan Tansen","Mian Tansen","Tansain","Tānsen"],
+"Akbar's_tomb": ["Akbar’s tomb","Akbar's tomb","Tomb of Akbar","Akbar’s Mausoleum","Akbar's Mausoleum","Bihishtabad"],
 "Jahangir": ["Salim","Nur-ud-din Muhammad Jahangir","Jehangir","Jahangeer"],
 "Khusrau_Mirza": ["Khusrau","Khusrau Mirza","Khusro","Khusrav","Revolt of Khusrau"],
 "Nur_Jahan": ["Nur Jehan","Noor Jahan","Nur Mahal","Mihr-un-Nisa","Mehr-un-Nissa"],
@@ -42133,7 +42138,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Administration_of_Akbar": ["administration of Akbar","Akbar’s administration","Akbar's administration"],
 "Mughal_painting_under_Jahangir": ["Jahangiri painting","Jahangir-period painting"],
 "Shah_Jahan": ["Shah Jahan","Shahjahan","Prince Khurram","Shah Jahan I"],
-"Taj_Mahal": ["the Taj","Taj Mahal, Agra"]
+"Taj_Mahal": ["the Taj","Taj Mahal, Agra"],
+"Jesuit_missions_to_Akbar": ["Jesuit missions to Akbar","Jesuit mission to Akbar","Jesuit missions to the Mughal court"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61772,7 +61778,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Akbar's_conquests": ["history","war","india","mughal empire"],
 "Akbar's_Rajput_policy": ["history","concept","india","mughal empire"],
 "Administration_of_Akbar": ["institution","politics","history","india","mughal empire"],
-"Mughal_painting_under_Jahangir": ["art","practice","history","mughal empire","india"]
+"Mughal_painting_under_Jahangir": ["art","practice","history","mughal empire","india"],
+"Jesuit_missions_to_Akbar": ["event","history","religion","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
