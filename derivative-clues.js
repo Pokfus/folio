@@ -1181,8 +1181,7 @@
     "rm-913": {"Shown as": "How did Roman artists usually depict the household @?", "House shrine": "What was the household shrine to the @ called, and where was it often located?", "Festival": "Which festival honoured the @ at crossroads, and when was it held?", "Worshipped with": "Which other household gods did Romans worship alongside the @?"},
     "rm-914": {"For women": "What was the usual name for a Roman woman’s counterpart to a man’s @?", "Honoured with": "What did a Roman man offer to his @ on his birthday?", "In paintings": "How did Roman household paintings usually depict a man’s @?", "The emperor’s": "How did Romans invoke the emperor’s @ when making solemn promises?"},
     "rm-922": {"Also called": "By what other name was the @ known, and where did her cult originate?", "Temple dedicated": "On which Roman hill was the temple of the @ dedicated in 191 BCE?", "Festival": "Which festival honoured the @ in Rome, and in what month was it held?"},
-    "ru-026": {"Sworn by": "In what kinds of agreements did the Rus’ swear by @ in 907, 945 and 971 CE?", "Idols raised": "In which two cities were idols of @ set up in 980 CE?", "Thrown down": "Where was the idol of @ in Kyiv thrown in 988 CE?"},
-    "ru-052": {"Named": "Which chronicle lists @ among the gods whose idols Vladimir set up in Kyiv in 980 CE?", "Named again": "Which manuscript preserves another reference to @ under the year 1114?"},
+    "ru-026": {"God of": "Which forces of nature did the Slavs believe @ ruled?", "Oaths by him": "In what kind of agreement did the Rus’ swear by @ in 907, 944 and 971 CE?", "Idol raised": "In which city does the chronicle say that an idol of @ was set up in 980 CE?", "Thrown down": "Where was the idol of @ in Kyiv thrown in 988 CE?"},
     "ww2-001": {"Start": "What happened in China on 7 July 1937 at the start of full-scale fighting in Asia during the @?", "In Europe": "Which invasion on 1 September 1939 opened the @ in Europe?", "Europe ends": "What is the common abbreviation for the day that marked victory in Europe in the @?", "End": "Which formal act on 2 September 1945 ended the @?", "Casualties": "What is the estimated total death toll of the @?"},
     "ww2-002": {"Signed": "At what time in the morning was the @ signed at Compiègne?", "Guns silent": "When did firing cease on the Western Front after the signing of the @?", "Ran for": "How long was the initial term of the @, and could it be extended?"},
     "ww2-003": {"Delegations": "How many countries sent delegations to the @?", "Plenary met": "How often did the full @ meet in plenary session?", "Treaties": "How many main peace treaties followed the @, and which came first and last?"},
@@ -1933,9 +1932,7 @@
       if (label === "Vostok 1") return "On " + blank + " the Soviet pilot " + term + " became the first person to fly in space when he completed a single orbit of Earth aboard Vostok 1.";
     }
     if (id === "ru-036") {
-      if (label === "Founded") return "Tradition dates the founding of " + term + " to " + blank + ", when Oleg seized power in Kyiv, a centre of trade along the rivers of eastern Europe.";
-      if (label === "Rurikid polity") return "A study of the Rurikid princes who ruled from Kyiv during " + blank + " avoids the name " + term + " because it imposes modern ideas on a pagan society.";
-      if (label === "Kyiv chronicle") return "A lost chronicle composed in Kyiv in the " + blank + " placed the people of " + term + " in world history as a Christian people with a powerful state.";
+      if (label === "Seat at Kyiv") return "Tradition dates the founding of " + term + " to " + blank + ", when Oleg seized power in Kyiv, a centre of trade along the rivers of eastern Europe.";
       if (label === "Ended") return "The Mongol siege of Kyiv in " + blank + " is often taken to mark the end of " + term + ", and the Novgorod Chronicle calls it the city’s final calamity.";
     }
     if (id === "ww2-903") {
@@ -2001,7 +1998,7 @@
     if (id === "jp-766" && label === "Fight to the end") return "The " + term + " adopted a policy on " + blank + " in the emperor’s presence that called on the whole Japanese nation to fight to the end.";
     if (id === "gr-006" && label === "New palaces") return "The New Palace phase of " + term + " spanned " + blank + ", when rebuilt palaces on Crete helped extend the island’s influence across the Aegean.";
     if (id === "wh-737" && label === "Losses in 1892") return "The French invasion of the " + term + " in " + blank + " cost an estimated 2,000 to 4,000 Dahomean soldiers their lives in seven weeks of fighting.";
-    if (id === "ru-098" && label === "Date") return "The Mongol " + term + " lasted through the period " + blank + ", ending in the fall of the city that housed the metropolitan of all Rus’.";
+    if (id === "ru-098" && label === "City fell") return "The Mongol " + term + " ended on " + blank + " with the fall of the city that housed the metropolitan of all Rus’.";
     if (id === "wh-838" && label === "Delhi stormed") return "British forces stormed Delhi on " + blank + " during the " + term + " and later exiled Bahadur Shah Zafar, the last Mughal emperor, to Burma.";
     if (id === "wh-940") {
       if (label === "Hiroshima bombed") return "The first of the " + term + " took place on " + blank + ", when the United States dropped a uranium bomb on Hiroshima.";
@@ -2047,7 +2044,6 @@
       const opponent = hint.startsWith("date 1") ? "Saturninus" : hint.startsWith("date 2") ? "Catiline" : "Julius Caesar";
       return "The Roman Senate invoked the " + term + " against " + opponent + " in " + blank + ", using its strongest emergency measure against someone it regarded as an enemy at home.";
     }
-    if (id === "ru-077" && label === "Mayor killed") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of two recorded occasions when Novgorod’s " + term + " acted against a mayor came in " + blank + ", when the officeholder faced execution or proscription.";
     if (id === "ru-373" && label === "New charters") return "The " + (hint?.startsWith("date 1") ? "earlier" : "later") + " of the two new charters granted to the " + term + " came in " + blank + " and renewed its privileges in Russia’s Alaskan colonies.";
     if (id === "ru-742" && label === "Ukraine cut-offs") return hint?.startsWith("date 1")
       ? "A dispute over gas prices between " + term + " and Ukraine in " + blank + " reduced supplies to Central and Western Europe and raised doubts over Russia’s reliability."
@@ -2152,7 +2148,6 @@
     if (id === "gr-111" && label === "Low point") return `One estimate puts the population of Greece at just 250,000 to 350,000 in ${blank} during the ${term}, roughly half the number under the Mycenaean palaces.`;
     if (id === "us-062" && label === "Debt bondage ban") return `Forced labour linked to the ${term} persisted in New Mexico under American rule until ${blank} when the United States Congress outlawed debt bondage there.`;
     if (id === "wh-518" && label === "Agincourt") return `Henry V won the battle of Agincourt in ${blank} during the ${term}, taking advantage of civil war in France before going on to conquer Normandy.`;
-    if (id === "ru-016" && label === "Broken by Rus'") return `According to a Rus’ chronicler, Sviatoslav defeated the ${term} and their khagan in ${blank} and captured their town of Belaya Vezha.`;
     if (id === "cnh-651" && label === "Famine") return `The ${term} struck Henan during ${blank}, when drought, locusts and grain levies by rival armies drove millions of people from their homes.`;
     if (id === "ww2-349") {
       if (label === "Field Regulations") return `The Red Army’s Provisional Field Regulations of ${blank} set out a principle of the ${term}, striking enemy forces at every level simultaneously.`;
