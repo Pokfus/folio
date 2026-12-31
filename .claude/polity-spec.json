@@ -251,6 +251,22 @@
       "cliopatria": [
         "Eastern Roman Empire",
         "Byzantine Empire"
+      ],
+      "exceptYears": [
+        1300,
+        1300
+      ],
+      "years": [
+        395,
+        1474
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Byzantine Empire"
+        ]
       ]
     },
     "sasanian": {
@@ -263,12 +279,62 @@
       "label": "Normandy",
       "cliopatria": [
         "Duchy of Normandy"
+      ],
+      "years": [
+        922,
+        1071
+      ],
+      "rowsAt": [
+        [
+          1100,
+          1105,
+          1100,
+          "Norman England"
+        ]
       ]
     },
     "england": {
       "label": "England",
       "cliopatria": [
         "Kingdom of England"
+      ],
+      "years": [
+        936,
+        1706
+      ],
+      "exceptYears": [
+        [
+          1300,
+          1300
+        ],
+        [
+          1399,
+          1401
+        ]
+      ],
+      "rowsAt": [
+        [
+          1100,
+          1105,
+          1100,
+          "Norman England"
+        ],
+        [
+          1200,
+          1200,
+          1200,
+          "Angevin Empire"
+        ],
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of England"
+        ],
+        [
+          1399,
+          1401
+        ]
       ]
     },
     "france": {
@@ -284,7 +350,7 @@
       ],
       "years": [
         1776,
-        1800
+        1802
       ]
     },
     "italy": {
@@ -451,6 +517,22 @@
       "label": "Genoa",
       "cliopatria": [
         "Republic of Genoa"
+      ],
+      "exceptYears": [
+        1300,
+        1300
+      ],
+      "years": [
+        1010,
+        1795
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Republic of Genoa"
+        ]
       ]
     },
     "pisa": {
@@ -655,6 +737,10 @@
       "label": "Kingdom of Georgia",
       "cliopatria": [
         "Kingdom of Georgia"
+      ],
+      "years": [
+        1010,
+        1800
       ]
     },
     "umayyad": {
@@ -679,6 +765,10 @@
       "label": "Seljuk Empire",
       "cliopatria": [
         "Great Seljuk Empire"
+      ],
+      "exceptYears": [
+        1194,
+        1201
       ]
     },
     "mamluk_egypt": {
@@ -846,6 +936,22 @@
       "label": "Majapahit",
       "cliopatria": [
         "Majapahit"
+      ],
+      "years": [
+        1294,
+        1518
+      ],
+      "exceptYears": [
+        1300,
+        1300
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Majapahit"
+        ]
       ]
     },
     "khmer": {
@@ -902,6 +1008,10 @@
       "label": "Songhai Empire",
       "cliopatria": [
         "Songhai Empire"
+      ],
+      "exceptYears": [
+        1595,
+        1608
       ]
     },
     "kanem_bornu": {
@@ -945,14 +1055,42 @@
         "(Spanish Empire)"
       ],
       "exceptYears": [
-        1920,
-        1920
+        [
+          1600,
+          1608
+        ],
+        [
+          1700,
+          1701
+        ],
+        [
+          1800,
+          1802
+        ],
+        [
+          1920,
+          1920
+        ]
       ]
     },
     "portuguese_empire": {
       "label": "Portuguese Empire",
       "cliopatria": [
         "(Portuguese Empire)"
+      ],
+      "exceptYears": [
+        [
+          1600,
+          1608
+        ],
+        [
+          1700,
+          1705
+        ],
+        [
+          1800,
+          1802
+        ]
       ]
     },
     "ottoman": {
@@ -1002,6 +1140,10 @@
       "label": "Tokugawa shogunate",
       "cliopatria": [
         "Tokugawa Shogunate"
+      ],
+      "exceptYears": [
+        1600,
+        1602
       ]
     },
     "ashanti": {
@@ -2050,7 +2192,20 @@
     "pandya": {
       "label": "Pandya dynasty",
       "cliopatria": [
-        "Pandya Dynasty"
+        "Pandya Dynasty",
+        "Pandya Empire"
+      ],
+      "years": [
+        592,
+        921
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Pandya Empire"
+        ]
       ]
     },
     "british_india": {
@@ -2081,6 +2236,2050 @@
       "years": [
         1898,
         1914
+      ],
+      "rowsAt": [
+        [
+          1800,
+          1804
+        ]
+      ]
+    },
+    "joseon": {
+      "label": "Joseon",
+      "cliopatria": [
+        "Joseon"
+      ],
+      "years": [
+        1640,
+        1859
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Joseon"
+        ],
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "portugal_1800": {
+      "label": "Kingdom of Portugal",
+      "cliopatria": [
+        "Kingdom of Portugal"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "capitalFrom": "portuguese_empire",
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Kingdom of Portugal"
+        ],
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Portugal"
+        ],
+        [
+          1399,
+          1401,
+          1399,
+          "Kingdom of Portugal"
+        ],
+        [
+          1600,
+          1601,
+          1581
+        ],
+        [
+          1602,
+          1608,
+          1581
+        ],
+        [
+          1700,
+          1705
+        ]
+      ],
+      "borrowNote": "In 1600–08 Folio separates the Portuguese crown using the last mainland outline before Cliopatria joins the peninsula. The 1640 mainland matches it exactly. See the 1600 audit for the island and Gulf components."
+    },
+    "oyo_empire": {
+      "label": "Oyo Empire",
+      "cliopatria": [
+        "Oyo Empire"
+      ],
+      "years": [
+        1769,
+        1819
+      ],
+      "rowsAt": [
+        [
+          1683,
+          1733
+        ]
+      ]
+    },
+    "morocco_1800": {
+      "label": "Morocco",
+      "cliopatria": [
+        "Morocco"
+      ],
+      "years": [
+        1769,
+        1860
+      ],
+      "rowsAt": [
+        [
+          1687,
+          1740
+        ]
+      ]
+    },
+    "portuguese_overseas": {
+      "label": "Portuguese possessions in America and Africa",
+      "cliopatria": [
+        "Portuguese Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1608,
+          1600,
+          "Spanish Empire"
+        ],
+        [
+          1700,
+          1705
+        ]
+      ]
+    },
+    "saxony_1800": {
+      "label": "Electorate of Saxony",
+      "cliopatria": [
+        "Electorate of Saxony"
+      ],
+      "years": [
+        1791,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1700,
+          1701,
+          1700,
+          "Polish-Lithuanian Commonwealth"
+        ]
+      ]
+    },
+    "regency_of_algiers": {
+      "label": "Regency of Algiers",
+      "cliopatria": [
+        "Regency of Algiers"
+      ],
+      "years": [
+        1792,
+        1829
+      ]
+    },
+    "beylik_of_tunis": {
+      "label": "Beylik of Tunis",
+      "cliopatria": [
+        "Beylik of Tunis"
+      ],
+      "years": [
+        1796,
+        1829
+      ]
+    },
+    "tripoli_1800": {
+      "label": "Tripoli",
+      "cliopatria": [
+        "Karamanli Dynasty"
+      ],
+      "years": [
+        1796,
+        1835
+      ]
+    },
+    "prussia_1800": {
+      "label": "Kingdom of Prussia",
+      "cliopatria": [
+        "Kingdom of Prussia"
+      ],
+      "years": [
+        1797,
+        1802
+      ]
+    },
+    "hre_minor_states": {
+      "label": "Holy Roman Empire Minor States",
+      "cliopatria": [
+        "Holy Roman Empire Minor States"
+      ],
+      "years": [
+        1797,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Holy Roman Empire Minor States"
+        ],
+        [
+          1600,
+          1601
+        ],
+        [
+          1700,
+          1701
+        ]
+      ]
+    },
+    "russia_1800": {
+      "label": "Russian Empire",
+      "cliopatria": [
+        "Russian Empire"
+      ],
+      "rowsAt": [
+        [
+          1799,
+          1800
+        ],
+        [
+          1801,
+          1802
+        ]
+      ]
+    },
+    "awadh": {
+      "label": "Awadh",
+      "cliopatria": [
+        "Nawab of Awadh"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "spanish_overseas": {
+      "label": "Spanish colonies",
+      "cliopatria": [
+        "Spanish Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1608
+        ],
+        [
+          1700,
+          1701
+        ]
+      ]
+    },
+    "spain_1800": {
+      "label": "Kingdom of Spain",
+      "cliopatria": [
+        "Kingdom of Spain"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "capitalFrom": "spanish_empire",
+      "rowsAt": [
+        [
+          1600,
+          1601,
+          1600,
+          "Iberian Union"
+        ],
+        [
+          1602,
+          1608,
+          1602,
+          "Iberian Union"
+        ],
+        [
+          1700,
+          1701
+        ]
+      ]
+    },
+    "sikh_empire": {
+      "label": "Sikh Empire",
+      "cliopatria": [
+        "Sikh Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "saint_domingue": {
+      "label": "Saint-Domingue",
+      "cliopatria": [
+        "Haiti"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "portuguese_colonies_1800": {
+      "label": "Portuguese possessions in Asia",
+      "cliopatria": [
+        "Portuguese Colonies"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1608
+        ],
+        [
+          1700,
+          1705
+        ]
+      ]
+    },
+    "durrani_empire": {
+      "label": "Durrani Empire",
+      "cliopatria": [
+        "Durrani Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "french_louisiana": {
+      "label": "French Louisiana",
+      "cliopatria": [
+        "French Louisiana"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "french_republic": {
+      "label": "French First Republic",
+      "cliopatria": [
+        "French Consulate"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "great_britain": {
+      "label": "Kingdom of Great Britain",
+      "cliopatria": [
+        "Kingdom of Great Britain",
+        "Kingdom of England"
+      ],
+      "years": [
+        1799,
+        1800
+      ],
+      "rowsAt": [
+        [
+          1707,
+          1708
+        ],
+        [
+          1709,
+          1756
+        ]
+      ]
+    },
+    "habsburg_1800": {
+      "label": "Habsburg monarchy",
+      "cliopatria": [
+        "Habsburg Monarchy"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1700,
+          1701
+        ]
+      ]
+    },
+    "sikh_confederacy": {
+      "label": "Sikh Confederacy",
+      "cliopatria": [
+        "Sikh Confederacy"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "uk_1801": {
+      "label": "United Kingdom of Great Britain and Ireland",
+      "cliopatria": [
+        "Kingdom of Great Britain"
+      ],
+      "years": [
+        1801,
+        1819
+      ]
+    },
+    "sweden_1800": {
+      "label": "Sweden",
+      "cliopatria": [
+        "Swedish Empire"
+      ],
+      "years": [
+        1763,
+        1808
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601,
+          1600,
+          "Kingdom of Sweden"
+        ]
+      ]
+    },
+    "principality_of_moldavia": {
+      "label": "Principality of Moldavia",
+      "cliopatria": [
+        "Principality of Moldavia"
+      ],
+      "years": [
+        1792,
+        1806
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Principality of Moldavia"
+        ],
+        [
+          1600,
+          1601,
+          1599
+        ],
+        [
+          1696,
+          1712
+        ]
+      ],
+      "borrowNote": "In 1600–01 Cliopatria groups Wallachia, Transylvania and Moldavia in one polygon. Folio uses their last separate 1599 outlines. The borders are approximate and do not show military occupations."
+    },
+    "wallachia_1800": {
+      "label": "Principality of Wallachia",
+      "cliopatria": [
+        "Principality of Wallachia"
+      ],
+      "years": [
+        1792,
+        1804
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601,
+          1599
+        ],
+        [
+          1696,
+          1717
+        ]
+      ],
+      "borrowNote": "In 1600–01 Cliopatria groups Wallachia, Transylvania and Moldavia in one polygon. Folio uses their last separate 1599 outlines. The borders are approximate and do not show military occupations."
+    },
+    "nepal_1800": {
+      "label": "Nepal",
+      "cliopatria": [
+        "Nepal"
+      ],
+      "years": [
+        1794,
+        1802
+      ]
+    },
+    "carnatic_sultanate": {
+      "label": "Carnatic Sultanate",
+      "cliopatria": [
+        "Carnatic Sultanate"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "british_empire_1800": {
+      "label": "British Empire",
+      "cliopatria": [
+        "British Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "denmark_norway": {
+      "label": "Denmark–Norway",
+      "cliopatria": [
+        "Denmark-Norway"
+      ],
+      "years": [
+        1775,
+        1806
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1670,
+          1708
+        ]
+      ]
+    },
+    "emirate_of_bukhara": {
+      "label": "Emirate of Bukhara",
+      "cliopatria": [
+        "Emirate of Bukhara"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "helvetic_republic": {
+      "label": "Helvetic Republic",
+      "cliopatria": [
+        "Helvetic Republic"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "omani_empire": {
+      "label": "Omani Empire",
+      "cliopatria": [
+        "Sultanate of Oman"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "septinsular_republic": {
+      "label": "Septinsular Republic",
+      "cliopatria": [
+        "Septinsular Republic"
+      ],
+      "years": [
+        1800,
+        1807
+      ]
+    },
+    "dai_viet_1800": {
+      "label": "Đại Việt",
+      "cliopatria": [
+        "Đại Việt"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1683,
+          1793
+        ]
+      ]
+    },
+    "naples_1800": {
+      "label": "Kingdom of Naples",
+      "cliopatria": [
+        "Kingdom of Naples (Napoleonic)"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "bavaria_1800": {
+      "label": "Electorate of Bavaria",
+      "cliopatria": [
+        "Duchy of Bavaria"
+      ],
+      "years": [
+        1797,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1636,
+          1701
+        ]
+      ]
+    },
+    "khanate_of_khiva": {
+      "label": "Khanate of Khiva",
+      "cliopatria": [
+        "Khanate of Khiva"
+      ],
+      "years": [
+        1800,
+        1821
+      ],
+      "rowsAt": [
+        [
+          1588,
+          1717
+        ]
+      ]
+    },
+    "kingdom_of_imereti": {
+      "label": "Kingdom of Imereti",
+      "cliopatria": [
+        "Kingdom of Imereti"
+      ],
+      "years": [
+        1775,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1700,
+          1720
+        ]
+      ]
+    },
+    "scotland": {
+      "label": "Kingdom of Scotland",
+      "cliopatria": [
+        "Kingdom of Scotland"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1106,
+          1099,
+          "Kingdom of Alba"
+        ],
+        [
+          1200,
+          1200,
+          1200,
+          "Kingdom of Alba"
+        ],
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Scotland"
+        ],
+        [
+          1399,
+          1401,
+          1399,
+          "Kingdom of Scotland"
+        ],
+        [
+          1595,
+          1601
+        ],
+        [
+          1602,
+          1608
+        ],
+        [
+          1691,
+          1706,
+          1608
+        ]
+      ],
+      "borrowNote": "The map uses Cliopatria’s 1608 Scottish boundary without its Ulster component for 1691–1706. It puts Berwick on the Scottish side in error."
+    },
+    "ireland_1800": {
+      "label": "Kingdom of Ireland",
+      "cliopatria": [
+        "Kingdom of Great Britain",
+        "Kingdom of England"
+      ],
+      "years": [
+        1799,
+        1800
+      ],
+      "rowsAt": [
+        [
+          1595,
+          1599,
+          1595,
+          "Kingdom of England"
+        ],
+        [
+          1600,
+          1601,
+          1600,
+          "Kingdom of England"
+        ],
+        [
+          1602,
+          1608,
+          1602,
+          "Kingdom of England"
+        ],
+        [
+          1691,
+          1705
+        ],
+        [
+          1706,
+          1708
+        ],
+        [
+          1709,
+          1756
+        ]
+      ]
+    },
+    "brandenburg_electorate": {
+      "label": "Electoral Brandenburg and dependencies",
+      "cliopatria": [
+        "Brandenburg-Prussia"
+      ],
+      "years": [
+        1700,
+        1717
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Margraviate of Brandenburg"
+        ],
+        [
+          1600,
+          1601,
+          1600,
+          "Electorate of Brandenburg"
+        ]
+      ]
+    },
+    "polish_lithuanian_commonwealth": {
+      "label": "Polish–Lithuanian Commonwealth",
+      "cliopatria": [
+        "Polish-Lithuanian Commonwealth"
+      ],
+      "years": [
+        1700,
+        1701
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "dutch_republic": {
+      "label": "Dutch Republic",
+      "cliopatria": [
+        "Dutch Republic"
+      ],
+      "years": [
+        1700,
+        1701
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "kandy": {
+      "label": "Kingdom of Kandy",
+      "cliopatria": [
+        "Dutch Ceylon"
+      ],
+      "years": [
+        1687,
+        1768
+      ]
+    },
+    "duchy_of_savoy": {
+      "label": "Duchy of Savoy",
+      "cliopatria": [
+        "House of Savoy"
+      ],
+      "years": [
+        1696,
+        1701
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "madurai_nayaks": {
+      "label": "Madurai Nayaks",
+      "cliopatria": [
+        "Nayaks of Madurai"
+      ],
+      "years": [
+        1572,
+        1712
+      ]
+    },
+    "gorkha_kingdom": {
+      "label": "Gorkha Kingdom",
+      "cliopatria": [
+        "Gorkha Kingdom"
+      ],
+      "years": [
+        1588,
+        1717
+      ]
+    },
+    "kalmyk_khanate": {
+      "label": "Kalmyk Khanate",
+      "cliopatria": [
+        "Kalmyk Khanate"
+      ],
+      "years": [
+        1636,
+        1737
+      ]
+    },
+    "lan_xang": {
+      "label": "Lan Xang",
+      "cliopatria": [
+        "Lan Xang"
+      ],
+      "years": [
+        1659,
+        1705
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Lan Xang"
+        ],
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "trinh_lords": {
+      "label": "Trịnh lords",
+      "cliopatria": [
+        "Trịnh lords"
+      ],
+      "years": [
+        1677,
+        1708
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "swedish_empire": {
+      "label": "Swedish Empire",
+      "cliopatria": [
+        "Swedish Empire"
+      ],
+      "years": [
+        1683,
+        1701
+      ]
+    },
+    "zaporozhian_cossacks": {
+      "label": "Zaporozhian Cossacks",
+      "cliopatria": [
+        "Zaporozhian Cossacks"
+      ],
+      "years": [
+        1683,
+        1751
+      ]
+    },
+    "haudenosaunee": {
+      "label": "Haudenosaunee",
+      "cliopatria": [
+        "Haudenosaunee"
+      ],
+      "years": [
+        1687,
+        1701
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "ayutthaya": {
+      "label": "Ayutthaya Kingdom",
+      "cliopatria": [
+        "Ayutthaya Kingdom"
+      ],
+      "years": [
+        1691,
+        1708
+      ],
+      "rowsAt": [
+        [
+          1399,
+          1401,
+          1399,
+          "Ayutthaya Kingdom"
+        ],
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "mysore": {
+      "label": "Kingdom of Mysore",
+      "cliopatria": [
+        "Kingdom of Mysore"
+      ],
+      "years": [
+        1691,
+        1708
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "tsardom_russia": {
+      "label": "Tsardom of Russia",
+      "cliopatria": [
+        "Tsardom of Russia"
+      ],
+      "years": [
+        1696,
+        1701
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "dzungar": {
+      "label": "Dzungar Khanate",
+      "cliopatria": [
+        "Dzungar Khanate"
+      ],
+      "years": [
+        1696,
+        1708
+      ]
+    },
+    "new_france": {
+      "label": "New France",
+      "cliopatria": [
+        "New France"
+      ],
+      "years": [
+        1700,
+        1701
+      ]
+    },
+    "english_colonies": {
+      "label": "English overseas possessions",
+      "cliopatria": [
+        "English Colonial Empire"
+      ],
+      "years": [
+        1700,
+        1701
+      ]
+    },
+    "nguyen_lords": {
+      "label": "Nguyễn lords",
+      "cliopatria": [
+        "Nguyễn dynasty",
+        "Nguyễn lords"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601,
+          1600,
+          "Nguyễn lords"
+        ],
+        [
+          1700,
+          1701
+        ]
+      ]
+    },
+    "ducal_prussia": {
+      "label": "Duchy of Prussia",
+      "cliopatria": [
+        "Brandenburg-Prussia"
+      ],
+      "years": [
+        1700,
+        1717
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601,
+          1600,
+          "Duchy of Prussia"
+        ]
+      ]
+    },
+    "thanjavur_maratha": {
+      "label": "Thanjavur Maratha Kingdom",
+      "cliopatria": [
+        "Thanjavur Maratha Kingdom"
+      ],
+      "years": [
+        1700,
+        1712
+      ]
+    },
+    "monaco_1700": {
+      "label": "Principality of Monaco",
+      "cliopatria": [
+        "Principality of Monaco"
+      ],
+      "years": [
+        1645,
+        1793
+      ]
+    },
+    "champa": {
+      "label": "Champa",
+      "cliopatria": [
+        "Chámpa"
+      ]
+    },
+    "itza": {
+      "label": "Itza kingdom",
+      "cliopatria": [
+        "Itza Mayans"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "sultanate_of_aceh": {
+      "label": "Sultanate of Aceh",
+      "cliopatria": [
+        "Sultanate of Aceh"
+      ],
+      "years": [
+        1640,
+        1861
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "cirebon": {
+      "label": "Sultanate of Cirebon",
+      "cliopatria": [
+        "Sultanate of Cirebon"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "thanjavur": {
+      "label": "Thanjavur Nayak kingdom",
+      "cliopatria": [
+        "Nayaks of Thanjavur"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "bidar": {
+      "label": "Bidar Sultanate",
+      "cliopatria": [
+        "Bidar Sultanate"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "bijapur": {
+      "label": "Bijapur Sultanate",
+      "cliopatria": [
+        "Bijapur Sultanate"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "golconda": {
+      "label": "Golconda Sultanate",
+      "cliopatria": [
+        "Golconda Sultanate"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "ahmadnagar": {
+      "label": "Ahmadnagar Sultanate",
+      "cliopatria": [
+        "Ahmadnagar Sultanate"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "tumed": {
+      "label": "Tümed",
+      "cliopatria": [
+        "Tümed"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "don_cossacks": {
+      "label": "Don Cossacks",
+      "cliopatria": [
+        "Don Cossacks"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "kazakh_khanate": {
+      "label": "Kazakh Khanate",
+      "cliopatria": [
+        "Kazakh Khanate"
+      ],
+      "years": [
+        1796,
+        1802
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1687,
+          1717
+        ]
+      ]
+    },
+    "patani": {
+      "label": "Patani Kingdom",
+      "cliopatria": [
+        "Patani Kingdom"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ]
+      ]
+    },
+    "ryukyu": {
+      "label": "Ryukyu Kingdom",
+      "cliopatria": [
+        "Tokugawa Shogunate"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1602,
+          1608
+        ]
+      ]
+    },
+    "japan_transition": {
+      "label": "Japan (Tokugawa ascendancy)",
+      "cliopatria": [
+        "Tokugawa Shogunate"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1601
+        ],
+        [
+          1602,
+          1602
+        ]
+      ]
+    },
+    "ceylon_interior": {
+      "label": "Kandy and Jaffna",
+      "cliopatria": [
+        "Portuguese Ceylon"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1608
+        ]
+      ]
+    },
+    "portuguese_ceylon": {
+      "label": "Portuguese Ceylon",
+      "cliopatria": [
+        "Spanish Empire"
+      ],
+      "rowsAt": [
+        [
+          1600,
+          1608
+        ]
+      ]
+    },
+    "emirate_of_granada": {
+      "label": "Emirate of Granada",
+      "cliopatria": [
+        "Emirate of Granada"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Emirate of Granada"
+        ]
+      ]
+    },
+    "crown_of_aragon": {
+      "label": "Crown of Aragon",
+      "cliopatria": [
+        "Crown of Aragon"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Crown of Aragon"
+        ],
+        [
+          1300,
+          1300,
+          1300,
+          "Crown of Aragon"
+        ]
+      ]
+    },
+    "crown_of_castile": {
+      "label": "Crown of Castile",
+      "cliopatria": [
+        "Crown of Castile"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Crown of Castile"
+        ]
+      ]
+    },
+    "kingdom_of_bohemia": {
+      "label": "Kingdom of Bohemia",
+      "cliopatria": [
+        "Kingdom of Bohemia"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Bohemia"
+        ]
+      ]
+    },
+    "kingdom_of_poland": {
+      "label": "Kingdom of Poland",
+      "cliopatria": [
+        "Kingdom of Poland"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "grand_principality_of_moscow": {
+      "label": "Grand Principality of Moscow",
+      "cliopatria": [
+        "Grand Principality of Moscow"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "grand_duchy_of_lithuania": {
+      "label": "Grand Duchy of Lithuania",
+      "cliopatria": [
+        "Grand Duchy of Lithuania"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Grand Duchy of Lithuania"
+        ]
+      ]
+    },
+    "empire_of_trebizond": {
+      "label": "Empire of Trebizond",
+      "cliopatria": [
+        "Empire of Trebizond"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Empire of Trebizond"
+        ]
+      ]
+    },
+    "bahmani_sultanate": {
+      "label": "Bahmani Sultanate",
+      "cliopatria": [
+        "Bahmani Sultanate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "bengal_sultanate": {
+      "label": "Bengal Sultanate",
+      "cliopatria": [
+        "Sultanate of Bengal"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "jaunpur_sultanate": {
+      "label": "Jaunpur Sultanate",
+      "cliopatria": [
+        "Jaunpur Sultanate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "northern_yuan": {
+      "label": "Northern Yuan",
+      "cliopatria": [
+        "Northern Yuan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "ashikaga_shogunate": {
+      "label": "Ashikaga shogunate",
+      "cliopatria": [
+        "Ashikaga Shogunate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "chuzan": {
+      "label": "Chūzan",
+      "cliopatria": [
+        "Chüzan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "hokuzan": {
+      "label": "Hokuzan",
+      "cliopatria": [
+        "Hokuzan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "nanzan": {
+      "label": "Nanzan",
+      "cliopatria": [
+        "Nanzan"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "alodia": {
+      "label": "Alodia",
+      "cliopatria": [
+        "Alodia"
+      ]
+    },
+    "electorate_of_saxony": {
+      "label": "Electorate of Saxony",
+      "cliopatria": [
+        "Electorate of Saxony"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "pskov_republic": {
+      "label": "Pskov Republic",
+      "cliopatria": [
+        "Pskov Republic"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "teutonic_state": {
+      "label": "State of the Teutonic Order",
+      "cliopatria": [
+        "Teutonic Order"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "principality_of_tver": {
+      "label": "Principality of Tver",
+      "cliopatria": [
+        "Tver"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Tver"
+        ]
+      ]
+    },
+    "moghulistan": {
+      "label": "Moghulistan",
+      "cliopatria": [
+        "Chagatai Khanate"
+      ],
+      "years": [
+        1399,
+        1401
+      ]
+    },
+    "ilkhanate": {
+      "label": "Ilkhanate",
+      "cliopatria": [
+        "Ilkhanate"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "chagatai_khanate": {
+      "label": "Chagatai Khanate",
+      "cliopatria": [
+        "Chagatai Khanate"
+      ],
+      "years": [
+        1300,
+        1300
+      ]
+    },
+    "kingdom_of_naples": {
+      "label": "Kingdom of Naples",
+      "cliopatria": [
+        "Kingdom of Naples"
+      ],
+      "years": [
+        1399,
+        1401
+      ],
+      "rowsAt": [
+        [
+          1300,
+          1300,
+          1300,
+          "Kingdom of Naples"
+        ]
+      ]
+    },
+    "hoysala_empire": {
+      "label": "Hoysala Empire",
+      "cliopatria": [
+        "Hoysala Kingdom"
+      ],
+      "years": [
+        1300,
+        1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Hoysala Kingdom"
+        ]
+      ]
+    },
+    "kakatiya_dynasty": {
+      "label": "Kakatiya dynasty",
+      "cliopatria": [
+        "Kakatiya Dynasty"
+      ],
+      "years": [
+        1300,
+        1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Kakatiya Dynasty"
+        ]
+      ]
+    },
+    "seuna_dynasty": {
+      "label": "Seuna dynasty",
+      "cliopatria": [
+        "Yadava Dynasty"
+      ],
+      "years": [
+        1300,
+        1300
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Yadava Dynasty"
+        ]
+      ]
+    },
+    "eastern_ganga_dynasty": {
+      "label": "Eastern Ganga dynasty",
+      "cliopatria": [
+        "Eastern Ganga Kingdom"
+      ],
+      "years": [
+        1300,
+        1300
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Eastern Ganga Kingdom"
+        ],
+        [
+          1199,
+          1201,
+          1199,
+          "Eastern Ganga Kingdom"
+        ]
+      ]
+    },
+    "ayyubid_realms": {
+      "label": "Ayyubid realms",
+      "cliopatria": [
+        "Ayyubid Sultanate"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1201,
+          1202,
+          "Ayyubid Sultanate"
+        ]
+      ],
+      "borrowNote": "For 1200–01 the Atlas uses Cliopatria’s 1202 outline to approximate the Ayyubid family governments. It leaves out Mosul and Mardin, but also misses Mayyafariqin."
+    },
+    "kingdom_of_jerusalem": {
+      "label": "Kingdom of Jerusalem",
+      "cliopatria": [
+        "Kingdom of Jerusalem"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Kingdom of Jerusalem"
+        ]
+      ]
+    },
+    "principality_of_antioch": {
+      "label": "Principality of Antioch",
+      "cliopatria": [
+        "Principality of Antioch"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Principality of Antioch"
+        ]
+      ]
+    },
+    "county_of_tripoli": {
+      "label": "County of Tripoli",
+      "cliopatria": [
+        "County of Tripoli"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "County of Tripoli"
+        ]
+      ]
+    },
+    "sultanate_of_rum": {
+      "label": "Sultanate of Rum",
+      "cliopatria": [
+        "Sultanate of Rum"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1106,
+          1099,
+          "Sultanate of Rum"
+        ],
+        [
+          1200,
+          1200,
+          1200,
+          "Sultanate of Rum"
+        ]
+      ]
+    },
+    "kingdom_of_castile": {
+      "label": "Kingdom of Castile",
+      "cliopatria": [
+        "Kingdom of Castile"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1201,
+          1202,
+          "Kingdom of Castile"
+        ]
+      ],
+      "borrowNote": "For 1200–01 the Atlas uses Cliopatria’s 1202 outline to show the transfer of Vitoria and San Sebastián to Castile. The rest of the frontier is approximate."
+    },
+    "almohad_caliphate": {
+      "label": "Almohad Caliphate",
+      "cliopatria": [
+        "Almohad Caliphate"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Almohad Caliphate"
+        ]
+      ]
+    },
+    "holy_roman_empire": {
+      "label": "Holy Roman Empire",
+      "cliopatria": [
+        "Holy Roman Empire"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1110,
+          1099,
+          "Holy Roman Empire"
+        ],
+        [
+          1199,
+          1201,
+          1199,
+          "Holy Roman Empire"
+        ]
+      ]
+    },
+    "khwarazmian_empire": {
+      "label": "Khwarazmian Empire",
+      "cliopatria": [
+        "Khwarezmid Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Khwarezmid Dynasty"
+        ]
+      ]
+    },
+    "western_liao": {
+      "label": "Western Liao",
+      "cliopatria": [
+        "Kara-Khitans"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Kara-Khitans"
+        ]
+      ]
+    },
+    "ghurid_realms": {
+      "label": "Ghurid realms",
+      "cliopatria": [
+        "Ghurid Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Ghurid Dynasty"
+        ]
+      ]
+    },
+    "chaulukya_dynasty": {
+      "label": "Chaulukya Dynasty",
+      "cliopatria": [
+        "Chaulukya Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Chaulukya Dynasty"
+        ]
+      ]
+    },
+    "chandela_kingdom": {
+      "label": "Chandela Kingdom",
+      "cliopatria": [
+        "Chandela Kingdom"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Chandela Kingdom"
+        ]
+      ]
+    },
+    "paramara_dynasty": {
+      "label": "Paramara Dynasty",
+      "cliopatria": [
+        "Paramara Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Paramara Dynasty"
+        ]
+      ]
+    },
+    "sena_dynasty": {
+      "label": "Sena Dynasty",
+      "cliopatria": [
+        "Sena Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1200,
+          1200,
+          1200,
+          "Sena Dynasty"
+        ]
+      ]
+    },
+    "western_xia": {
+      "label": "Western Xia",
+      "cliopatria": [
+        "Western Xia"
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Western Xia"
+        ],
+        [
+          1199,
+          1201,
+          1199,
+          "Western Xia"
+        ]
+      ]
+    },
+    "jurchen_jin": {
+      "label": "Jurchen Jin",
+      "cliopatria": [
+        "Great Jin"
+      ],
+      "rowsAt": [
+        [
+          1199,
+          1201,
+          1199,
+          "Great Jin"
+        ]
+      ]
+    },
+    "kingdom_of_dali": {
+      "label": "Kingdom of Dali",
+      "cliopatria": [
+        "Kingdom of Dali"
+      ],
+      "rowsAt": [
+        [
+          1096,
+          1107,
+          1096,
+          "Kingdom of Dali"
+        ],
+        [
+          1199,
+          1201,
+          1199,
+          "Kingdom of Dali"
+        ]
+      ]
+    },
+    "takrur": {
+      "label": "Takrur",
+      "cliopatria": [
+        "Takrur"
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Takrur"
+        ],
+        [
+          1199,
+          1201,
+          1199,
+          "Takrur"
+        ]
+      ]
+    },
+    "county_of_edessa": {
+      "label": "County of Edessa",
+      "cliopatria": [
+        "County of Edessa"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1103,
+          1099,
+          "County of Edessa"
+        ]
+      ]
+    },
+    "liao_dynasty": {
+      "label": "Liao dynasty",
+      "cliopatria": [
+        "Liao Dynasty"
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Liao Dynasty"
+        ]
+      ]
+    },
+    "western_chalukyas": {
+      "label": "Western Chalukyas",
+      "cliopatria": [
+        "Western Chalukya Empire"
+      ],
+      "rowsAt": [
+        [
+          1099,
+          1110,
+          1099,
+          "Western Chalukya Empire"
+        ]
+      ]
+    },
+    "pala_dynasty": {
+      "label": "Pala dynasty",
+      "cliopatria": [
+        "Pala Empire"
+      ],
+      "rowsAt": [
+        [
+          1094,
+          1110,
+          1094,
+          "Pala Empire"
+        ]
       ]
     }
   },
@@ -2658,6 +4857,9 @@
     "us-071": {
       "v": [
         "usa"
+      ],
+      "area": [
+        "haudenosaunee"
       ]
     },
     "us-072": {
@@ -2871,12 +5073,14 @@
     },
     "wh-483": {
       "area": [
-        "seljuk"
+        "seljuk",
+        "sultanate_of_rum"
       ]
     },
     "wh-485": {
       "area": [
-        "mamluk_egypt"
+        "mamluk_egypt",
+        "ayyubid_realms"
       ]
     },
     "wh-504": {
@@ -2907,7 +5111,10 @@
     },
     "wh-528": {
       "area": [
-        "song"
+        "song",
+        "western_xia",
+        "jurchen_jin",
+        "liao_dynasty"
       ]
     },
     "wh-535": {
@@ -2917,7 +5124,8 @@
     },
     "wh-540": {
       "area": [
-        "goryeo"
+        "goryeo",
+        "liao_dynasty"
       ]
     },
     "wh-545": {
@@ -2952,7 +5160,8 @@
     },
     "wh-556": {
       "area": [
-        "khmer"
+        "khmer",
+        "ayutthaya"
       ]
     },
     "wh-558": {
@@ -2962,7 +5171,11 @@
     },
     "wh-559": {
       "area": [
-        "dai_viet"
+        "dai_viet",
+        "dai_viet_1800",
+        "trinh_lords",
+        "nguyen_lords",
+        "champa"
       ]
     },
     "wh-565": {
@@ -2972,7 +5185,8 @@
     },
     "wh-566": {
       "area": [
-        "ghana_empire"
+        "ghana_empire",
+        "takrur"
       ]
     },
     "wh-568": {
@@ -3007,7 +5221,10 @@
     },
     "wh-594": {
       "area": [
-        "mongol"
+        "mongol",
+        "ilkhanate",
+        "chagatai_khanate",
+        "jurchen_jin"
       ]
     },
     "wh-598": {
@@ -3033,17 +5250,24 @@
         "florence",
         "milan",
         "papal_states",
-        "savoy"
+        "savoy",
+        "kingdom_of_naples"
       ]
     },
     "wh-674": {
       "area": [
-        "spanish_empire"
+        "spanish_empire",
+        "spanish_overseas",
+        "spain_1800"
       ]
     },
     "wh-675": {
       "area": [
-        "portuguese_empire"
+        "portuguese_empire",
+        "portugal_1800",
+        "portuguese_overseas",
+        "portuguese_colonies_1800",
+        "portuguese_ceylon"
       ]
     },
     "wh-687": {
@@ -3063,12 +5287,14 @@
     },
     "wh-707": {
       "area": [
-        "maratha"
+        "maratha",
+        "bijapur"
       ]
     },
     "wh-710": {
       "area": [
-        "crimean_khanate"
+        "crimean_khanate",
+        "polish_lithuanian_commonwealth"
       ]
     },
     "wh-711": {
@@ -3083,7 +5309,8 @@
     },
     "wh-723": {
       "area": [
-        "tokugawa"
+        "tokugawa",
+        "japan_transition"
       ]
     },
     "wh-738": {
@@ -3230,6 +5457,2129 @@
     "wh-863": {
       "area": [
         "qajar_persia"
+      ]
+    },
+    "ko-401": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "wh-737": {
+      "area": [
+        "oyo_empire"
+      ]
+    },
+    "wh-726": {
+      "area": [
+        "oyo_empire",
+        "saint_domingue",
+        "great_britain",
+        "portugal_1800",
+        "denmark_norway",
+        "spain_1800",
+        "french_republic"
+      ]
+    },
+    "us-341": {
+      "area": [
+        "morocco_1800",
+        "regency_of_algiers",
+        "beylik_of_tunis",
+        "tripoli_1800"
+      ]
+    },
+    "wh-497": {
+      "area": [
+        "saxony_1800",
+        "hre_minor_states",
+        "brandenburg_electorate",
+        "kingdom_of_bohemia",
+        "electorate_of_saxony",
+        "holy_roman_empire"
+      ]
+    },
+    "wh-757": {
+      "area": [
+        "prussia_1800",
+        "saint_domingue",
+        "french_republic",
+        "great_britain",
+        "habsburg_1800",
+        "spain_1800"
+      ]
+    },
+    "wh-762": {
+      "area": [
+        "prussia_1800",
+        "russia_1800",
+        "saint_domingue",
+        "french_republic",
+        "habsburg_1800"
+      ]
+    },
+    "wh-763": {
+      "area": [
+        "prussia_1800",
+        "russia_1800",
+        "saint_domingue",
+        "habsburg_1800",
+        "uk_1801"
+      ]
+    },
+    "ru-377": {
+      "area": [
+        "prussia_1800",
+        "habsburg_1800",
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-296": {
+      "area": [
+        "russia_1800",
+        "dutch_republic",
+        "tsardom_russia"
+      ]
+    },
+    "ru-378": {
+      "area": [
+        "russia_1800",
+        "great_britain",
+        "british_empire_1800",
+        "french_republic"
+      ]
+    },
+    "ru-810": {
+      "area": [
+        "russia_1800",
+        "georgia",
+        "kingdom_of_imereti"
+      ]
+    },
+    "in-491": {
+      "area": [
+        "awadh"
+      ]
+    },
+    "in-499": {
+      "area": [
+        "awadh"
+      ]
+    },
+    "in-498": {
+      "area": [
+        "awadh"
+      ]
+    },
+    "ru-371": {
+      "area": [
+        "georgia"
+      ]
+    },
+    "in-495": {
+      "area": [
+        "sikh_empire"
+      ]
+    },
+    "in-496": {
+      "area": [
+        "sikh_empire",
+        "sikh_confederacy"
+      ]
+    },
+    "wh-730": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "wh-733": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "wh-741": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "wh-767": {
+      "area": [
+        "saint_domingue",
+        "great_britain"
+      ]
+    },
+    "wh-768": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "us-337": {
+      "area": [
+        "saint_domingue",
+        "french_louisiana",
+        "uk_1801"
+      ]
+    },
+    "us-497": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "in-481": {
+      "area": [
+        "durrani_empire"
+      ]
+    },
+    "us-325": {
+      "area": [
+        "french_republic",
+        "great_britain"
+      ]
+    },
+    "ru-357": {
+      "area": [
+        "habsburg_1800"
+      ]
+    },
+    "ru-385": {
+      "area": [
+        "sweden_1800",
+        "uk_1801",
+        "russia_1800",
+        "naples_1800",
+        "habsburg_1800"
+      ]
+    },
+    "ru-391": {
+      "area": [
+        "sweden_1800",
+        "uk_1801"
+      ]
+    },
+    "ru-392": {
+      "area": [
+        "sweden_1800"
+      ]
+    },
+    "ru-393": {
+      "area": [
+        "principality_of_moldavia",
+        "wallachia_1800"
+      ]
+    },
+    "wh-718": {
+      "area": [
+        "nepal_1800"
+      ]
+    },
+    "cnh-548": {
+      "area": [
+        "nepal_1800"
+      ]
+    },
+    "in-523": {
+      "area": [
+        "carnatic_sultanate",
+        "mysore"
+      ]
+    },
+    "us-321": {
+      "area": [
+        "great_britain"
+      ]
+    },
+    "jp-438": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "jp-439": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "cnh-797": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-279": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-456": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-458": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-409": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-462": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-464": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-431": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-495": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ru-359": {
+      "area": [
+        "russia_1800",
+        "septinsular_republic",
+        "french_republic"
+      ]
+    },
+    "ru-458": {
+      "area": [
+        "emirate_of_bukhara"
+      ]
+    },
+    "fl-100": {
+      "area": [
+        "helvetic_republic"
+      ]
+    },
+    "fd-100": {
+      "area": [
+        "helvetic_republic"
+      ]
+    },
+    "wh-739": {
+      "area": [
+        "omani_empire"
+      ]
+    },
+    "wh-647": {
+      "area": [
+        "bavaria_1800",
+        "hre_minor_states",
+        "brandenburg_electorate",
+        "dutch_republic"
+      ]
+    },
+    "ru-457": {
+      "area": [
+        "khanate_of_khiva"
+      ]
+    },
+    "ru-481": {
+      "area": [
+        "khanate_of_khiva"
+      ]
+    },
+    "wh-624": {
+      "area": [
+        "florence"
+      ]
+    },
+    "fl-021": {
+      "area": [
+        "scotland",
+        "ireland_1800",
+        "england"
+      ]
+    },
+    "fd-021": {
+      "area": [
+        "scotland",
+        "ireland_1800",
+        "england"
+      ]
+    },
+    "gw-021": {
+      "area": [
+        "scotland",
+        "great_britain"
+      ]
+    },
+    "gw-042": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-161": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-166": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-207": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-208": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-209": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-226": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-234": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-242": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-249": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-254": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-266": {
+      "area": [
+        "polish_lithuanian_commonwealth",
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-268": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-269": {
+      "area": [
+        "polish_lithuanian_commonwealth",
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-270": {
+      "area": [
+        "polish_lithuanian_commonwealth",
+        "don_cossacks"
+      ]
+    },
+    "ru-360": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-361": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-362": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-363": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "ru-820": {
+      "area": [
+        "polish_lithuanian_commonwealth"
+      ]
+    },
+    "wh-755": {
+      "area": [
+        "dutch_republic",
+        "haudenosaunee"
+      ]
+    },
+    "wh-788": {
+      "area": [
+        "dutch_republic"
+      ]
+    },
+    "us-121": {
+      "area": [
+        "dutch_republic",
+        "english_colonies"
+      ]
+    },
+    "ru-276": {
+      "area": [
+        "dutch_republic",
+        "tsardom_russia"
+      ]
+    },
+    "fl-061": {
+      "area": [
+        "kandy",
+        "ceylon_interior"
+      ]
+    },
+    "fd-061": {
+      "area": [
+        "kandy",
+        "ceylon_interior"
+      ]
+    },
+    "gw-325": {
+      "area": [
+        "kandy",
+        "ceylon_interior",
+        "portuguese_ceylon"
+      ]
+    },
+    "wh-639": {
+      "area": [
+        "duchy_of_savoy"
+      ]
+    },
+    "in-266": {
+      "area": [
+        "madurai_nayaks",
+        "pandya"
+      ]
+    },
+    "in-345": {
+      "area": [
+        "madurai_nayaks"
+      ]
+    },
+    "in-349": {
+      "area": [
+        "madurai_nayaks",
+        "thanjavur"
+      ]
+    },
+    "in-361": {
+      "area": [
+        "madurai_nayaks",
+        "thanjavur"
+      ]
+    },
+    "in-362": {
+      "area": [
+        "madurai_nayaks",
+        "thanjavur_maratha",
+        "thanjavur"
+      ]
+    },
+    "in-363": {
+      "area": [
+        "madurai_nayaks",
+        "thanjavur"
+      ]
+    },
+    "gw-551": {
+      "area": [
+        "gorkha_kingdom"
+      ]
+    },
+    "ru-818": {
+      "area": [
+        "kalmyk_khanate"
+      ]
+    },
+    "fl-103": {
+      "area": [
+        "lan_xang"
+      ]
+    },
+    "fd-103": {
+      "area": [
+        "lan_xang"
+      ]
+    },
+    "ru-286": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia",
+        "polish_lithuanian_commonwealth",
+        "saxony_1800",
+        "denmark_norway"
+      ]
+    },
+    "ru-288": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-292": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-293": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-295": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-303": {
+      "area": [
+        "swedish_empire",
+        "tsardom_russia"
+      ]
+    },
+    "ru-271": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-364": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-366": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "ru-765": {
+      "area": [
+        "zaporozhian_cossacks"
+      ]
+    },
+    "wh-131": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "wh-681": {
+      "area": [
+        "haudenosaunee",
+        "new_france"
+      ]
+    },
+    "us-036": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-037": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-051": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-052": {
+      "area": [
+        "haudenosaunee",
+        "new_france"
+      ]
+    },
+    "us-053": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-054": {
+      "area": [
+        "haudenosaunee",
+        "english_colonies"
+      ]
+    },
+    "us-064": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-069": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-070": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-114": {
+      "area": [
+        "haudenosaunee",
+        "new_france"
+      ]
+    },
+    "us-117": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-196": {
+      "area": [
+        "haudenosaunee",
+        "english_colonies"
+      ]
+    },
+    "us-198": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-200": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-269": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "wh-753": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "gin-508": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-493": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-494": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-520": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-524": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "in-527": {
+      "area": [
+        "mysore"
+      ]
+    },
+    "ru-246": {
+      "area": [
+        "tsardom_russia"
+      ]
+    },
+    "ru-306": {
+      "area": [
+        "tsardom_russia"
+      ]
+    },
+    "wh-717": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-545": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-546": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-547": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "cnh-785": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "gru-817": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "gru-904": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "ru-813": {
+      "area": [
+        "dzungar"
+      ]
+    },
+    "us-062": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-113": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-115": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-116": {
+      "area": [
+        "new_france",
+        "haudenosaunee"
+      ]
+    },
+    "us-118": {
+      "area": [
+        "new_france",
+        "haudenosaunee"
+      ]
+    },
+    "us-197": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-201": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-203": {
+      "area": [
+        "new_france"
+      ]
+    },
+    "us-122": {
+      "area": [
+        "english_colonies"
+      ]
+    },
+    "us-160": {
+      "area": [
+        "english_colonies"
+      ]
+    },
+    "wh-824": {
+      "area": [
+        "ducal_prussia"
+      ]
+    },
+    "gw-214": {
+      "area": [
+        "monaco_1700"
+      ]
+    },
+    "us-038": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-065": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "us-182": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "geo-511": {
+      "area": [
+        "haudenosaunee"
+      ]
+    },
+    "cnh-506": {
+      "area": [
+        "champa"
+      ]
+    },
+    "cnh-762": {
+      "area": [
+        "champa"
+      ]
+    },
+    "cnh-798": {
+      "area": [
+        "champa",
+        "dai_viet",
+        "ming"
+      ]
+    },
+    "hs-402": {
+      "area": [
+        "champa"
+      ]
+    },
+    "wh-428": {
+      "area": [
+        "itza"
+      ]
+    },
+    "gw-306": {
+      "area": [
+        "sultanate_of_aceh"
+      ]
+    },
+    "gw-504": {
+      "area": [
+        "cirebon"
+      ]
+    },
+    "in-359": {
+      "area": [
+        "bidar",
+        "bijapur",
+        "golconda",
+        "ahmadnagar"
+      ]
+    },
+    "in-366": {
+      "area": [
+        "bidar",
+        "bijapur",
+        "golconda",
+        "ahmadnagar",
+        "bahmani_sultanate"
+      ]
+    },
+    "in-369": {
+      "area": [
+        "bidar",
+        "bijapur",
+        "ahmadnagar"
+      ]
+    },
+    "in-370": {
+      "area": [
+        "bidar",
+        "bijapur",
+        "golconda",
+        "ahmadnagar"
+      ]
+    },
+    "wh-704": {
+      "area": [
+        "bijapur",
+        "golconda"
+      ]
+    },
+    "gw-930": {
+      "area": [
+        "bijapur",
+        "golconda",
+        "ahmadnagar"
+      ]
+    },
+    "in-368": {
+      "area": [
+        "bijapur"
+      ]
+    },
+    "in-372": {
+      "area": [
+        "bijapur"
+      ]
+    },
+    "in-377": {
+      "area": [
+        "bijapur",
+        "ahmadnagar"
+      ]
+    },
+    "in-454": {
+      "area": [
+        "bijapur",
+        "golconda",
+        "ahmadnagar"
+      ]
+    },
+    "in-462": {
+      "area": [
+        "bijapur"
+      ]
+    },
+    "gin-012": {
+      "area": [
+        "golconda"
+      ]
+    },
+    "in-375": {
+      "area": [
+        "golconda"
+      ]
+    },
+    "in-376": {
+      "area": [
+        "golconda"
+      ]
+    },
+    "gin-002": {
+      "area": [
+        "ahmadnagar"
+      ]
+    },
+    "in-371": {
+      "area": [
+        "ahmadnagar"
+      ]
+    },
+    "in-378": {
+      "area": [
+        "ahmadnagar"
+      ]
+    },
+    "in-417": {
+      "area": [
+        "ahmadnagar"
+      ]
+    },
+    "cnh-781": {
+      "area": [
+        "tumed"
+      ]
+    },
+    "ru-272": {
+      "area": [
+        "don_cossacks"
+      ]
+    },
+    "gru-006": {
+      "area": [
+        "don_cossacks"
+      ]
+    },
+    "gru-813": {
+      "area": [
+        "don_cossacks"
+      ]
+    },
+    "wh-600": {
+      "area": [
+        "kazakh_khanate"
+      ]
+    },
+    "ru-224": {
+      "area": [
+        "kazakh_khanate"
+      ]
+    },
+    "wh-864": {
+      "area": [
+        "patani"
+      ]
+    },
+    "jp-532": {
+      "area": [
+        "ryukyu"
+      ]
+    },
+    "jp-404": {
+      "area": [
+        "japan_transition"
+      ]
+    },
+    "jp-406": {
+      "area": [
+        "japan_transition"
+      ]
+    },
+    "gw-561": {
+      "area": [
+        "ceylon_interior"
+      ]
+    },
+    "in-396": {
+      "area": [
+        "portuguese_colonies_1800"
+      ]
+    },
+    "in-398": {
+      "area": [
+        "portuguese_colonies_1800"
+      ]
+    },
+    "wh-636": {
+      "area": [
+        "saxony_1800"
+      ]
+    },
+    "wh-646": {
+      "area": [
+        "saxony_1800"
+      ]
+    },
+    "gw-067": {
+      "area": [
+        "principality_of_moldavia",
+        "wallachia_1800"
+      ]
+    },
+    "ru-352": {
+      "area": [
+        "principality_of_moldavia",
+        "wallachia_1800"
+      ]
+    },
+    "fd-145": {
+      "area": [
+        "principality_of_moldavia"
+      ]
+    },
+    "fl-145": {
+      "area": [
+        "principality_of_moldavia"
+      ]
+    },
+    "wh-520": {
+      "area": [
+        "emirate_of_granada",
+        "crown_of_aragon",
+        "crown_of_castile",
+        "kingdom_of_castile",
+        "almohad_caliphate"
+      ]
+    },
+    "ru-115": {
+      "area": [
+        "kingdom_of_poland",
+        "grand_duchy_of_lithuania",
+        "teutonic_state"
+      ]
+    },
+    "ru-126": {
+      "area": [
+        "grand_principality_of_moscow"
+      ]
+    },
+    "ru-146": {
+      "area": [
+        "grand_principality_of_moscow",
+        "grand_duchy_of_lithuania"
+      ]
+    },
+    "ru-113": {
+      "area": [
+        "grand_duchy_of_lithuania"
+      ]
+    },
+    "ru-114": {
+      "area": [
+        "grand_duchy_of_lithuania"
+      ]
+    },
+    "wh-688": {
+      "area": [
+        "empire_of_trebizond"
+      ]
+    },
+    "in-319": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-351": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-358": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-367": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "in-374": {
+      "area": [
+        "bahmani_sultanate"
+      ]
+    },
+    "wh-552": {
+      "area": [
+        "bengal_sultanate"
+      ]
+    },
+    "in-338": {
+      "area": [
+        "jaunpur_sultanate"
+      ]
+    },
+    "cnh-502": {
+      "area": [
+        "northern_yuan"
+      ]
+    },
+    "ko-404": {
+      "area": [
+        "northern_yuan"
+      ]
+    },
+    "ko-010": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-011": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-012": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-410": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-411": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "wh-538": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-260": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-267": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-268": {
+      "area": [
+        "ashikaga_shogunate"
+      ]
+    },
+    "jp-914": {
+      "area": [
+        "chuzan"
+      ]
+    },
+    "jp-916": {
+      "area": [
+        "chuzan"
+      ]
+    },
+    "jp-917": {
+      "area": [
+        "chuzan",
+        "hokuzan",
+        "nanzan"
+      ]
+    },
+    "jp-920": {
+      "area": [
+        "chuzan"
+      ]
+    },
+    "jp-915": {
+      "area": [
+        "hokuzan"
+      ]
+    },
+    "eg-476": {
+      "area": [
+        "alodia"
+      ]
+    },
+    "cnh-509": {
+      "area": [
+        "ming"
+      ]
+    },
+    "in-333": {
+      "area": [
+        "delhi_sultanate"
+      ]
+    },
+    "in-334": {
+      "area": [
+        "delhi_sultanate"
+      ]
+    },
+    "ru-185": {
+      "area": [
+        "pskov_republic"
+      ]
+    },
+    "ru-110": {
+      "area": [
+        "pskov_republic",
+        "teutonic_state"
+      ]
+    },
+    "ru-135": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "ru-138": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "ru-122": {
+      "area": [
+        "moghulistan"
+      ]
+    },
+    "ru-124": {
+      "area": [
+        "moghulistan"
+      ]
+    },
+    "ru-116": {
+      "area": [
+        "ilkhanate"
+      ]
+    },
+    "hs-401": {
+      "area": [
+        "ilkhanate"
+      ]
+    },
+    "ru-134": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "ru-165": {
+      "area": [
+        "principality_of_tver"
+      ]
+    },
+    "in-293": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-294": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-300": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-317": {
+      "area": [
+        "pandya"
+      ]
+    },
+    "in-247": {
+      "area": [
+        "hoysala_empire",
+        "western_chalukyas"
+      ]
+    },
+    "in-248": {
+      "area": [
+        "hoysala_empire"
+      ]
+    },
+    "in-249": {
+      "area": [
+        "hoysala_empire"
+      ]
+    },
+    "in-244": {
+      "area": [
+        "kakatiya_dynasty",
+        "western_chalukyas"
+      ]
+    },
+    "in-245": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-246": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-253": {
+      "area": [
+        "kakatiya_dynasty"
+      ]
+    },
+    "in-243": {
+      "area": [
+        "seuna_dynasty"
+      ]
+    },
+    "in-219": {
+      "area": [
+        "eastern_ganga_dynasty"
+      ]
+    },
+    "in-220": {
+      "area": [
+        "eastern_ganga_dynasty"
+      ]
+    },
+    "wh-484": {
+      "area": [
+        "ayyubid_realms",
+        "kingdom_of_jerusalem"
+      ]
+    },
+    "wh-507": {
+      "area": [
+        "kingdom_of_jerusalem",
+        "principality_of_antioch",
+        "county_of_tripoli",
+        "county_of_edessa"
+      ]
+    },
+    "wh-597": {
+      "area": [
+        "principality_of_antioch"
+      ]
+    },
+    "wh-468": {
+      "area": [
+        "kingdom_of_castile",
+        "almohad_caliphate"
+      ]
+    },
+    "wh-567": {
+      "area": [
+        "almohad_caliphate"
+      ]
+    },
+    "ru-092": {
+      "area": [
+        "khwarazmian_empire",
+        "western_xia"
+      ]
+    },
+    "wh-593": {
+      "area": [
+        "khwarazmian_empire",
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "wh-595": {
+      "area": [
+        "khwarazmian_empire",
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-411": {
+      "area": [
+        "western_liao",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-412": {
+      "area": [
+        "western_liao",
+        "liao_dynasty"
+      ]
+    },
+    "in-214": {
+      "area": [
+        "ghurid_realms",
+        "chaulukya_dynasty",
+        "paramara_dynasty"
+      ]
+    },
+    "in-228": {
+      "area": [
+        "ghurid_realms"
+      ]
+    },
+    "in-229": {
+      "area": [
+        "ghurid_realms"
+      ]
+    },
+    "gin-009": {
+      "area": [
+        "chaulukya_dynasty"
+      ]
+    },
+    "in-209": {
+      "area": [
+        "chaulukya_dynasty"
+      ]
+    },
+    "in-215": {
+      "area": [
+        "chaulukya_dynasty"
+      ]
+    },
+    "in-210": {
+      "area": [
+        "chandela_kingdom"
+      ]
+    },
+    "in-211": {
+      "area": [
+        "chandela_kingdom",
+        "paramara_dynasty"
+      ]
+    },
+    "in-212": {
+      "area": [
+        "chandela_kingdom"
+      ]
+    },
+    "in-302": {
+      "area": [
+        "chandela_kingdom"
+      ]
+    },
+    "in-213": {
+      "area": [
+        "paramara_dynasty"
+      ]
+    },
+    "in-242": {
+      "area": [
+        "paramara_dynasty",
+        "western_chalukyas"
+      ]
+    },
+    "in-204": {
+      "area": [
+        "sena_dynasty",
+        "pala_dynasty"
+      ]
+    },
+    "in-205": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-206": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-218": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-339": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "in-811": {
+      "area": [
+        "sena_dynasty"
+      ]
+    },
+    "cnh-417": {
+      "area": [
+        "western_xia",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-424": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-426": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-429": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-431": {
+      "area": [
+        "western_xia",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-440": {
+      "area": [
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-465": {
+      "area": [
+        "western_xia",
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-466": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-467": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-468": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-469": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-470": {
+      "area": [
+        "western_xia",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-471": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-472": {
+      "area": [
+        "western_xia",
+        "jurchen_jin"
+      ]
+    },
+    "cnh-493": {
+      "area": [
+        "western_xia"
+      ]
+    },
+    "cnh-414": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-415": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-419": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty",
+        "song"
+      ]
+    },
+    "cnh-420": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-421": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty",
+        "song"
+      ]
+    },
+    "cnh-425": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-427": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-434": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-435": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-436": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-442": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-443": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-445": {
+      "area": [
+        "jurchen_jin",
+        "song",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-446": {
+      "area": [
+        "jurchen_jin",
+        "song"
+      ]
+    },
+    "cnh-447": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-448": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-450": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-451": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-452": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-453": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-454": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-456": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-461": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-462": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-473": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-474": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-475": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-476": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-477": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-478": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-479": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-480": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-481": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-482": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-484": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-487": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-488": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-492": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-499": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "cnh-511": {
+      "area": [
+        "jurchen_jin",
+        "liao_dynasty"
+      ]
+    },
+    "cnh-881": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "ko-047": {
+      "area": [
+        "jurchen_jin"
+      ]
+    },
+    "gc-836": {
+      "area": [
+        "kingdom_of_dali"
+      ]
+    },
+    "cnh-413": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-416": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-418": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "in-274": {
+      "area": [
+        "western_chalukyas"
+      ]
+    },
+    "in-276": {
+      "area": [
+        "western_chalukyas"
+      ]
+    },
+    "in-277": {
+      "area": [
+        "western_chalukyas"
+      ]
+    },
+    "cnh-030": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-016": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-017": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-399": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-400": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-401": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-402": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-403": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-405": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-409": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-410": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-423": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "cnh-874": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "gc-903": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "gw-944": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-266": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-271": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-272": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-277": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-291": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-294": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-297": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-298": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-302": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-303": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-306": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-307": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-308": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-309": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-310": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-354": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-325": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-326": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-328": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-333": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-334": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-335": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-339": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-344": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-347": {
+      "area": [
+        "liao_dynasty"
+      ]
+    },
+    "ko-312": {
+      "area": [
+        "liao_dynasty"
       ]
     }
   }

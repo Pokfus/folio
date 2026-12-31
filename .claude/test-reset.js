@@ -58,7 +58,7 @@ function serve() {
 
   const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1") || "{}"));
   const readHome = () => page.evaluate(() => ({
-    hero: !!document.querySelector(".banner.hero"),
+    hero: !!document.querySelector(".welcome-subjects, .banner.hero"),
     decks: document.querySelectorAll(".active-deck[data-review]").length,
     title: (document.querySelector("#b-review .review-title") || {}).textContent,
   }));
@@ -162,7 +162,7 @@ function serve() {
   await page.reload({ waitUntil: "load" });
   await page.waitForTimeout(600);
   const after = await page.evaluate(() => ({
-    hero: !!document.querySelector(".banner.hero"),
+    hero: !!document.querySelector(".welcome-subjects, .banner.hero"),
     decks: document.querySelectorAll(".active-deck[data-review]").length,
     theme: document.body.dataset.theme,
     night: document.body.classList.contains("night"),

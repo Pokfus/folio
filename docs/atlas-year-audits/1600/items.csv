@@ -1,0 +1,237 @@
+item,itemLabel,itemDescription,start,end,kindLabel
+Q1057292,Don Cossacks,ethnic group that originated in Southern Russia,,,branch of service
+Q1057292,Don Cossacks,ethnic group that originated in Southern Russia,,,cossack host
+Q1057292,Don Cossacks,ethnic group that originated in Southern Russia,,,dependent territory
+Q1057292,Don Cossacks,ethnic group that originated in Southern Russia,,,ethnic group
+Q1057292,Don Cossacks,ethnic group that originated in Southern Russia,,,social group
+Q1059707,Lanna,,1292-01-01T00:00:00Z,1775-01-15T00:00:00Z,1600 name query
+Q1059707,Lanna,Indianized state centered in present-day Northern Thailand from the 13th to 18th centuries,1292-01-01T00:00:00Z,1775-01-15T00:00:00Z,historical country
+Q1061057,Aceh Sultanate,former sultanate in Southeast Asia,1496-01-01T00:00:00Z,1903-01-01T00:00:00Z,historical country
+Q10791211,Kingdom of Mrauk U,"kingdom in Arakan, Myanmar (1429–1785)",1429-01-01T00:00:00Z,1785-01-01T00:00:00Z,historical country
+Q10921634,Khoshut Khanate,Tibetan kingdom from 1642-1717,1650-01-01T00:00:00Z,1724-01-01T00:00:00Z,historical country
+Q10921634,Khoshut Khanate,Tibetan kingdom from 1642-1717,1650-01-01T00:00:00Z,1724-01-01T00:00:00Z,khanate
+Q10957559,Principality of Moldavia,principality in Southeast Europe between 1346–1859,1346-01-01T00:00:00Z,1859-01-01T00:00:00Z,historical country
+Q1122980,Comtat Venaissin,historical countship,1274-01-01T00:00:00Z,1791-09-14T00:00:00Z,Q131689823
+Q1122980,Comtat Venaissin,historical countship,1274-01-01T00:00:00Z,1791-09-14T00:00:00Z,countship
+Q1122980,Comtat Venaissin,historical countship,1274-01-01T00:00:00Z,1791-09-14T00:00:00Z,enclave
+Q1122980,Comtat Venaissin,historical countship,1274-01-01T00:00:00Z,1791-09-14T00:00:00Z,historical country
+Q1122980,Comtat Venaissin,historical countship,1274-01-01T00:00:00Z,1791-09-14T00:00:00Z,parçan of Occitania
+Q1122980,Comtat Venaissin,historical countship,1274-01-01T00:00:00Z,1791-09-14T00:00:00Z,vassal state
+Q1136188,Saadi dynasty,,1549-01-01T00:00:00Z,1659-01-01T00:00:00Z,1600 name query
+Q1136188,Saadi dynasty,ruling dynasty of Morocco (1549–1659),1549-01-01T00:00:00Z,1659-01-01T00:00:00Z,dynasty
+Q1136188,Saadi dynasty,ruling dynasty of Morocco (1549–1659),1549-01-01T00:00:00Z,1659-01-01T00:00:00Z,historical country
+Q1139762,Kanem-Bornu Empire,former country in Africa,1100-01-01T00:00:00Z,1900-04-22T00:00:00Z,historical country
+Q1148042,Qutb Shahi dynasty,"Muslim royal dynasty, rulers of the Golconda Sultanate from 1518-1687",1518-01-01T00:00:00Z,1687-01-01T00:00:00Z,dynasty
+Q1150344,Johor Sultanate,Malay sultanate founded in 1528,1528-01-01T00:00:00Z,1946-01-01T00:00:00Z,historical country
+Q1150344,Johor Sultanate,Malay sultanate founded in 1528,1528-01-01T00:00:00Z,1946-01-01T00:00:00Z,sultanate
+Q1188459,Yarkent Khanate,,1514-01-01T00:00:00Z,1679-01-01T00:00:00Z,1600 name query
+Q1188459,Yarkent Khanate,"former khanate in Central Asia, ruled by descendants of Chagatai Khan",1514-01-01T00:00:00Z,1679-01-01T00:00:00Z,historical country
+Q1188459,Yarkent Khanate,"former khanate in Central Asia, ruled by descendants of Chagatai Khan",1514-01-01T00:00:00Z,1679-01-01T00:00:00Z,khanate
+Q1191125,Moghulistan,Mongol breakaway khanate of the Chagatai Khanate,1347-01-01T00:00:00Z,1570-01-01T00:00:00Z,historical country
+Q1191125,Moghulistan,Mongol breakaway khanate of the Chagatai Khanate,1347-01-01T00:00:00Z,1570-01-01T00:00:00Z,khanate
+Q12491027,Bali Kingdom,series of Hindu-Buddhist kingdoms that once ruled some parts of the volcanic island of Bali,0914-01-01T00:00:00Z,1908-01-01T00:00:00Z,historical country
+Q12491027,Bali Kingdom,series of Hindu-Buddhist kingdoms that once ruled some parts of the volcanic island of Bali,0914-01-01T00:00:00Z,1908-01-01T00:00:00Z,realm
+Q12548,Holy Roman Empire,,0962-02-07T00:00:00Z,1806-08-06T00:00:00Z,1600 name query
+Q12548,Holy Roman Empire,multi-ethnic complex of territories in Western and Central Europe (800/962–1806),0962-02-07T00:00:00Z,1806-08-06T00:00:00Z,historical country
+Q12560,Ottoman Empire,empire with the monarchs from the Ottoman dynasty (1299–1922),1299-08-05T00:00:00Z,1922-11-17T00:00:00Z,empire
+Q12560,Ottoman Empire,empire with the monarchs from the Ottoman dynasty (1299–1922),1299-08-05T00:00:00Z,1922-11-17T00:00:00Z,historical country
+Q12560,Ottoman Empire,empire with the monarchs from the Ottoman dynasty (1299–1922),1299-08-05T00:00:00Z,1922-11-17T00:00:00Z,sultanate
+Q1317579,Kedah Sultanate,sultanate in the Malay Peninsula,1136-01-01T00:00:00Z,1909-01-01T00:00:00Z,historical country
+Q1317991,Mạc dynasty,,1527-01-01T00:00:00Z,1677-01-01T00:00:00Z,1600 name query
+Q1317991,Mạc dynasty,Vietnamese northern dynasty ruled from 1527 to 1677,1527-01-01T00:00:00Z,1677-01-01T00:00:00Z,dynasty
+Q1408641,Sultanate of Gowa,"former kingdom in South Sulawesi, Indonesia",1320-01-01T00:00:00Z,1911-01-01T00:00:00Z,historical country
+Q1433867,Kazakh Khanate,,1465-01-01T00:00:00Z,1847-01-01T00:00:00Z,1600 name query
+Q1433867,Kazakh Khanate,"former Islamic monarchy in Central Asia, a successor to the Golden Horde",1465-01-01T00:00:00Z,1847-01-01T00:00:00Z,historical country
+Q1433867,Kazakh Khanate,"former Islamic monarchy in Central Asia, a successor to the Golden Horde",1465-01-01T00:00:00Z,1847-01-01T00:00:00Z,khanate
+Q1475713,Sennar Sultanate,Funj sultanate in Sudan (1505–1821),1505-01-01T00:00:00Z,1821-01-01T00:00:00Z,sultanate
+Q148499,Margraviate of Brandenburg,,1157-06-18T00:00:00Z,1806-01-01T00:00:00Z,1600 name query
+Q148499,Margraviate of Brandenburg,Holy Roman Empire principality (1157–1806),1157-06-18T00:00:00Z,1806-01-01T00:00:00Z,historical country
+Q148499,Margraviate of Brandenburg,Holy Roman Empire principality (1157–1806),1157-06-18T00:00:00Z,1806-01-01T00:00:00Z,historical period
+Q148540,Republic of Florence,city-state on the Appenine Peninsula between 1115–1532/69,1115-01-01T00:00:00Z,1532-01-01T00:00:00Z,historical country
+Q148540,Republic of Florence,city-state on the Appenine Peninsula between 1115–1532/69,1115-01-01T00:00:00Z,1569-01-01T00:00:00Z,historical country
+Q1514510,County of Urgell,Medieval Catalonian county (785–1413),0785-01-01T00:00:00Z,1413-01-01T00:00:00Z,condado
+Q1514510,County of Urgell,Medieval Catalonian county (785–1413),0785-01-01T00:00:00Z,1413-01-01T00:00:00Z,historical country
+Q1530838,Madurai Nayak dynasty,Telugu dynasty in southern India (16th–18th centuries),,,dynasty
+Q153091,Duchy of Prussia,,1525-01-01T00:00:00Z,1618-01-01T00:00:00Z,1600 name query
+Q153091,Duchy of Prussia,historical state (1525–1701),1525-01-01T00:00:00Z,1618-01-01T00:00:00Z,historical country
+Q154849,Grand Duchy of Tuscany,,1569-09-06T00:00:00Z,1860-01-01T00:00:00Z,1600 name query
+Q154849,Grand Duchy of Tuscany,former Italian state (1569–1801; 1815–1859),1569-09-06T00:00:00Z,1860-01-01T00:00:00Z,historical country
+Q155019,Duchy of Lorraine,former state,0959-01-01T00:00:00Z,1766-01-01T00:00:00Z,historical country
+Q156199,Electorate of Saxony,,1356-01-01T00:00:00Z,1806-12-19T00:00:00Z,1600 name query
+Q156199,Electorate of Saxony,"state of the Holy Roman Empire, established when Emperor Charles IV raised the Ascanian duchy of Saxe-Wittenberg to the status of an Electorate 1356",1356-01-01T00:00:00Z,1806-12-19T00:00:00Z,electoral principate
+Q156199,Electorate of Saxony,"state of the Holy Roman Empire, established when Emperor Charles IV raised the Ascanian duchy of Saxe-Wittenberg to the status of an Electorate 1356",1356-01-01T00:00:00Z,1806-12-19T00:00:00Z,historical country
+Q156199,Electorate of Saxony,"state of the Holy Roman Empire, established when Emperor Charles IV raised the Ascanian duchy of Saxe-Wittenberg to the status of an Electorate 1356",1356-01-01T00:00:00Z,1806-12-19T00:00:00Z,state in the Holy Roman Empire
+Q1588434,Thanjavur Nayak kingdom,,1532-01-01T00:00:00Z,1673-01-01T00:00:00Z,1600 name query
+Q1588434,Thanjavur Nayak kingdom,Telugu kingdom and rulers of Thanjavur principality of Tamil Nadu in the 16th and 17th centuries,1532-01-01T00:00:00Z,1673-01-01T00:00:00Z,dynasty
+Q1588434,Thanjavur Nayak kingdom,Telugu kingdom and rulers of Thanjavur principality of Tamil Nadu in the 16th and 17th centuries,1532-01-01T00:00:00Z,1673-01-01T00:00:00Z,historical country
+Q1588434,Thanjavur Nayak kingdom,Telugu kingdom and rulers of Thanjavur principality of Tamil Nadu in the 16th and 17th centuries,1532-01-01T00:00:00Z,1673-01-01T00:00:00Z,kingdom
+Q160440,Crimean Khanate,former state at the Crimean Peninsula until April 1783,1441-01-01T00:00:00Z,1783-04-19T00:00:00Z,historical country
+Q161205,Safavid dynasty,dynasty from Safi-ad-din Ardabili generation and ruler of Safavid Iran (1501–1736),1501-01-01T00:00:00Z,1736-01-01T00:00:00Z,dynasty
+Q161205,Safavid dynasty,dynasty from Safi-ad-din Ardabili generation and ruler of Safavid Iran (1501–1736),1501-01-01T00:00:00Z,1736-01-01T00:00:00Z,tribe
+Q1660566,Sultanate of Banjar,"sultanate based in South Kalimantan (1520–1860/1905), restored in 2010",1526-01-01T00:00:00Z,1860-01-01T00:00:00Z,historical country
+Q1660566,Sultanate of Banjar,"sultanate based in South Kalimantan (1520–1860/1905), restored in 2010",1526-01-01T00:00:00Z,1860-01-01T00:00:00Z,sultanate
+Q170072,Dutch Republic,,1581-08-05T00:00:00Z,1795-01-19T00:00:00Z,1600 name query
+Q170072,Dutch Republic,predecessor state of the Netherlands (1581–1795),1581-08-05T00:00:00Z,1795-01-19T00:00:00Z,historical country
+Q170174,Papal States,territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870,0754-01-01T00:00:00Z,1870-09-20T00:00:00Z,historic state of Italy
+Q170174,Papal States,territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870,0754-01-01T00:00:00Z,1870-09-20T00:00:00Z,historical country
+Q1709007,Portuguese Ceylon,,1505-01-01T00:00:00Z,1658-01-01T00:00:00Z,1600 name query
+Q1709007,Portuguese Ceylon,former Portuguese possession in Southern Asia,1505-01-01T00:00:00Z,1658-01-01T00:00:00Z,colony
+Q172107,Polish–Lithuanian Commonwealth,historical multinational monarchist state in Eastern Europe (Crown of the Kingdom of Poland and the Grand Duchy of Lithuania),1569-06-21T00:00:00Z,1795-10-24T00:00:00Z,historical country
+Q172107,Polish–Lithuanian Commonwealth,historical multinational monarchist state in Eastern Europe (Crown of the Kingdom of Poland and the Grand Duchy of Lithuania),1569-06-21T00:00:00Z,1795-10-24T00:00:00Z,rump state
+Q172107,Polish–Lithuanian Commonwealth,historical multinational monarchist state in Eastern Europe (Crown of the Kingdom of Poland and the Grand Duchy of Lithuania),1569-06-21T00:00:00Z,1795-10-24T00:00:00Z,sovereign state
+Q174306,Republic of Genoa,medieval and early modern maritime republic from (1005-1797),1005-01-01T00:00:00Z,1797-06-14T00:00:00Z,historical country
+Q1794352,Electorate of Trier,former archdiocese and state of the Holy Roman Empire (898–1801),0898-01-01T00:00:00Z,1801-11-29T00:00:00Z,Prince-Archbishopric
+Q1794352,Electorate of Trier,former archdiocese and state of the Holy Roman Empire (898–1801),0898-01-01T00:00:00Z,1801-11-29T00:00:00Z,electoral principate
+Q1794352,Electorate of Trier,former archdiocese and state of the Holy Roman Empire (898–1801),0898-01-01T00:00:00Z,1801-11-29T00:00:00Z,historical country
+Q1794352,Electorate of Trier,former archdiocese and state of the Holy Roman Empire (898–1801),0898-01-01T00:00:00Z,1801-11-29T00:00:00Z,state in the Holy Roman Empire
+Q179876,Kingdom of England,historic kingdom on the British Isles (927–1649; 1660–1707),0927-01-01T00:00:00Z,1707-05-11T00:00:00Z,historical country
+Q184536,Mali Empire,empire in West Africa from c.1230 to 1670,1235-01-01T00:00:00Z,1670-01-01T00:00:00Z,historical country
+Q186096,Tsardom of Russia,,1547-01-01T00:00:00Z,1721-11-02T00:00:00Z,1600 name query
+Q186096,Tsardom of Russia,Russian state from 1547 to 1721,1547-01-01T00:00:00Z,1721-11-02T00:00:00Z,historical country
+Q19927420,Mongol khanate,Wikimedia disambiguation page,,,Wikimedia disambiguation page
+Q200229,House of Savoy,royal dynasty of Southern Europe,1003-01-01T00:00:00Z,1946-06-12T00:00:00Z,noble family
+Q200464,Portuguese Empire,,1415-08-30T00:00:00Z,1999-12-20T00:00:00Z,1600 name query
+Q200464,Portuguese Empire,global empire centered in Portugal (1415–1999),1415-08-30T00:00:00Z,1999-12-20T00:00:00Z,historical country
+Q201705,Khmer Empire,802–1431 empire in Southeast Asia,0802-01-01T00:00:00Z,1431-01-01T00:00:00Z,historical country
+Q201705,Khmer Empire,802–1431 empire in Southeast Asia,0802-01-01T00:00:00Z,1431-01-01T00:00:00Z,historical period
+Q202687,Songhai Empire,former state located in western Africa,1464-01-01T00:00:00Z,1591-03-12T00:00:00Z,historical country
+Q204023,Sengoku period,period of Japanese history from 1467 to 1615,,,historical period
+Q205662,Tokugawa shogunate,,1603-03-24T00:00:00Z,1867-11-09T00:00:00Z,1600 name query
+Q205662,Tokugawa shogunate,1603–1868 Japanese military government,1603-03-24T00:00:00Z,1867-11-09T00:00:00Z,government agency
+Q205662,Tokugawa shogunate,1603–1868 Japanese military government,1603-03-24T00:00:00Z,1867-11-09T00:00:00Z,historical country
+Q205662,Tokugawa shogunate,1603–1868 Japanese military government,1603-03-24T00:00:00Z,1867-11-09T00:00:00Z,shogunate
+Q207162,Bourbon Restoration in France,"period of French history, 1814–1830",1815-01-01T00:00:00Z,1830-08-09T00:00:00Z,historical country
+Q207162,Bourbon Restoration in France,"period of French history, 1814–1830",1815-01-01T00:00:00Z,1830-08-09T00:00:00Z,regime
+Q207521,Ethiopian Empire,,1270-01-01T00:00:00Z,1975-03-12T00:00:00Z,1600 name query
+Q207521,Ethiopian Empire,1270–1974 state in the Horn of Africa,1270-01-01T00:00:00Z,1975-03-12T00:00:00Z,historical country
+Q2077648,Sultanate of Cirebon,15th century Sultanate in Java,1447-01-01T00:00:00Z,1677-01-01T00:00:00Z,historical country
+Q2077648,Sultanate of Cirebon,15th century Sultanate in Java,1447-01-01T00:00:00Z,1677-01-01T00:00:00Z,sultanate
+Q208169,Republic of Ragusa,former maritime republic in southeast Europe (1358–1808),1358-06-04T00:00:00Z,1806-05-27T00:00:00Z,historical country
+Q215530,Kingdom of Ireland,,1542-01-01T00:00:00Z,1801-01-01T00:00:00Z,1600 name query
+Q215530,Kingdom of Ireland,kingdom on the island of Ireland between 1542 and 1801,1542-01-01T00:00:00Z,1801-01-01T00:00:00Z,historical country
+Q216786,Champa,Cham polities on the coast of central and southern Vietnam (2nd century–1832),0192-01-01T00:00:00Z,1832-01-01T00:00:00Z,historical region
+Q2267508,Trịnh lords,,,,1600 name query
+Q2267508,Trịnh lords,noble feudal Vietnamese clan,,,
+Q2301908,Nguyễn lords,,1558-01-01T00:00:00Z,1802-01-01T00:00:00Z,1600 name query
+Q2301908,Nguyễn lords,"noble feudal clan of Southern Vietnam, 1558 to 1774",1558-01-01T00:00:00Z,1802-01-01T00:00:00Z,dynasty
+Q2301908,Nguyễn lords,"noble feudal clan of Southern Vietnam, 1558 to 1774",1558-01-01T00:00:00Z,1802-01-01T00:00:00Z,lord
+Q2301908,Nguyễn lords,"noble feudal clan of Southern Vietnam, 1558 to 1774",1558-01-01T00:00:00Z,1802-01-01T00:00:00Z,noble title
+Q23039102,First Toungoo Empire,,1510-10-26T00:00:00Z,1599-12-19T00:00:00Z,1600 name query
+Q23039102,First Toungoo Empire,16th-century Southeast Asian kingdom,1510-10-26T00:00:00Z,1599-12-19T00:00:00Z,historical country
+Q230791,Kingdom of Scotland,,0843-01-01T00:00:00Z,1707-04-30T00:00:00Z,1600 name query
+Q230791,Kingdom of Scotland,historic sovereign kingdom on the British Isles from the 9th century and up to 1707,0843-01-01T00:00:00Z,1707-04-30T00:00:00Z,historical country
+Q248572,Sultanate of Maguindanao,former sultanate in the Philippines,1515-01-01T00:00:00Z,1889-01-01T00:00:00Z,historical country
+Q248572,Sultanate of Maguindanao,former sultanate in the Philippines,1515-01-01T00:00:00Z,1889-01-01T00:00:00Z,sultanate
+Q2649311,Sultan of Perak,King of Perak,,,position
+Q266923,Kingdom of Mysore,monarchy in India (1399–1947),1399-01-01T00:00:00Z,1950-01-01T00:00:00Z,historical country
+Q266923,Kingdom of Mysore,monarchy in India (1399–1947),1399-01-01T00:00:00Z,1950-01-01T00:00:00Z,kingdom
+Q266923,Kingdom of Mysore,monarchy in India (1399–1947),1399-01-01T00:00:00Z,1950-01-01T00:00:00Z,princely state
+Q266923,Kingdom of Mysore,monarchy in India (1399–1947),1399-01-01T00:00:00Z,1950-01-01T00:00:00Z,vassal state
+Q28025,Ryukyu Kingdom,,1429-01-01T00:00:00Z,1879-01-01T00:00:00Z,1600 name query
+Q28025,Ryukyu Kingdom,historical kingdom in parts of present-day Japan,1429-01-01T00:00:00Z,1879-01-01T00:00:00Z,historical country
+Q28179,Joseon,,1392-08-13T00:00:00Z,1897-10-12T00:00:00Z,1600 name query
+Q28405,Gojoseon,"ancient state, based in northern Korean peninsula and Manchuria",-2332-01-01T00:00:00Z,-0107-01-01T00:00:00Z,ancient civilization
+Q28405,Gojoseon,"ancient state, based in northern Korean peninsula and Manchuria",-2332-01-01T00:00:00Z,-0107-01-01T00:00:00Z,historical country
+Q28405,Gojoseon,"ancient state, based in northern Korean peninsula and Manchuria",-2332-01-01T00:00:00Z,-0107-01-01T00:00:00Z,kingdom
+Q287996,Kingdom of Blambangan,Javanese Hindu kingdom (c. 13th-18th centuries CE),,1743-01-01T00:00:00Z,historical country
+Q3037,Kathmandu,capital of Nepal,0723-01-01T00:00:00Z,,big city
+Q3037,Kathmandu,capital of Nepal,0723-01-01T00:00:00Z,,city
+Q3037,Kathmandu,capital of Nepal,0723-01-01T00:00:00Z,,federal capital
+Q3037,Kathmandu,capital of Nepal,0723-01-01T00:00:00Z,,largest city
+Q3037,Kathmandu,capital of Nepal,0723-01-01T00:00:00Z,,municipality
+Q33296,Mughal Empire,great Turkic descent empire ruling India (1526–1857),1526-01-01T00:00:00Z,1857-09-21T00:00:00Z,historical country
+Q3332217,Gorkha Kingdom,former kingdom located in present-day western Nepal,1559-01-01T00:00:00Z,1768-01-01T00:00:00Z,historical country
+Q3332217,Gorkha Kingdom,former kingdom located in present-day western Nepal,1559-01-01T00:00:00Z,1768-01-01T00:00:00Z,kingdom
+Q34,Sweden,country in Northern Europe,0900-01-01T00:00:00Z,,constitutional monarchy
+Q34,Sweden,country in Northern Europe,0900-01-01T00:00:00Z,,country
+Q34,Sweden,country in Northern Europe,0900-01-01T00:00:00Z,,country bordering the Baltic Sea
+Q34,Sweden,country in Northern Europe,0900-01-01T00:00:00Z,,sovereign state
+Q34,Sweden,country in Northern Europe,0900-01-01T00:00:00Z,,unitary state
+Q3402317,Tumed,ethnic group,,,isolated human group
+Q3503555,Palembang Sultanate,Malay Sultanate in Southeast Asia,,,historical country
+Q3503555,Palembang Sultanate,Malay Sultanate in Southeast Asia,,,principality
+Q377350,Iberian Union,"union of Castile, Aragon and Portugal, 1580–1640",1580-09-22T00:00:00Z,1640-12-01T00:00:00Z,dynastic union
+Q377350,Iberian Union,"union of Castile, Aragon and Portugal, 1580–1640",1580-09-22T00:00:00Z,1640-12-01T00:00:00Z,historical country
+Q377350,Iberian Union,"union of Castile, Aragon and Portugal, 1580–1640",1580-09-22T00:00:00Z,1640-12-01T00:00:00Z,historical period
+Q377350,Iberian Union,"union of Castile, Aragon and Portugal, 1580–1640",1580-09-22T00:00:00Z,1640-12-01T00:00:00Z,personal union
+Q39,Switzerland,country in Central Europe,1848-09-12T00:00:00Z,,country
+Q39,Switzerland,country in Central Europe,1848-09-12T00:00:00Z,,federation
+Q39,Switzerland,country in Central Europe,1848-09-12T00:00:00Z,,landlocked country
+Q39,Switzerland,country in Central Europe,1848-09-12T00:00:00Z,,sovereign state
+Q39,Switzerland,country in Central Europe,1848-09-12T00:00:00Z,,state
+Q400998,Ahmadnagar Sultanate,,1490-01-01T00:00:00Z,1636-01-01T00:00:00Z,1600 name query
+Q400998,Ahmadnagar Sultanate,southern Indian kingdom (1490–1636),1490-01-01T00:00:00Z,1636-01-01T00:00:00Z,historical country
+Q400998,Ahmadnagar Sultanate,southern Indian kingdom (1490–1636),1490-01-01T00:00:00Z,1636-01-01T00:00:00Z,sultanate
+Q402145,Mataram Sultanate,former sovereign state in Java,1586-01-01T00:00:00Z,1755-01-01T00:00:00Z,historical country
+Q422065,Sultanate of Sulu,"historic sultanate state based on the islands of Sulu, Palawan, and northeastern Borneo",1405-01-01T00:00:00Z,1915-01-01T00:00:00Z,historical country
+Q422065,Sultanate of Sulu,"historic sultanate state based on the islands of Sulu, Palawan, and northeastern Borneo",1405-01-01T00:00:00Z,1915-01-01T00:00:00Z,sultanate
+Q426025,Duchy of Savoy,state in Western Europe that existed from 1416 to 1848,1416-01-01T00:00:00Z,1860-04-23T00:00:00Z,historical country
+Q43292,sultan,noble title with several historical meanings,,,honorific
+Q43292,sultan,noble title with several historical meanings,,,noble title
+Q43292,sultan,noble title with several historical meanings,,,position
+Q4526612,Sri Lanka,,,,1600 name query
+Q45670,Kingdom of Portugal,,1139-08-01T00:00:00Z,1910-10-05T00:00:00Z,1600 name query
+Q465960,Jesuit missions among the Guaraní,"Catholic missionary initiative and set of missions in Paraguay, Argentina and Brazil",1609-12-29T00:00:00Z,,cultural heritage
+Q465960,Jesuit missions among the Guaraní,"Catholic missionary initiative and set of missions in Paraguay, Argentina and Brazil",1609-12-29T00:00:00Z,,mission station
+Q465960,Jesuit missions among the Guaraní,"Catholic missionary initiative and set of missions in Paraguay, Argentina and Brazil",1609-12-29T00:00:00Z,,transboundary site
+Q46652,Malacca sultanate,1400–1511 state on the Malay Peninsula,1400-01-01T00:00:00Z,1511-08-25T00:00:00Z,historical country
+Q46652,Malacca sultanate,1400–1511 state on the Malay Peninsula,1400-01-01T00:00:00Z,1511-08-25T00:00:00Z,sultanate
+Q47261,Duchy of Bavaria,,0907-01-01T00:00:00Z,1805-01-01T00:00:00Z,1600 name query
+Q47261,Duchy of Bavaria,Duchy of the Holy Roman Empire (907–1805),0907-01-01T00:00:00Z,1805-01-01T00:00:00Z,historical country
+Q491106,Khanate of Khiva,"khanate in Khwarazm, Central Asia (1511–1920)",1511-01-01T00:00:00Z,1920-01-01T00:00:00Z,historical country
+Q4919413,Post-Angkor Cambodia,,1431-01-01T00:00:00Z,1863-01-01T00:00:00Z,1600 name query
+Q4919413,Post-Angkor Cambodia,aspect of Cambodian history,1431-01-01T00:00:00Z,1863-01-01T00:00:00Z,historical country
+Q4919413,Post-Angkor Cambodia,aspect of Cambodian history,1431-01-01T00:00:00Z,1863-01-01T00:00:00Z,time interval
+Q4948,Republic of Venice,"former state (697–1797) controlling, at various times, parts of northeastern Italy, the Balkans, and Mediterranean islands",0697-01-01T00:00:00Z,1797-05-12T00:00:00Z,historical country
+Q519718,Taungoo dynasty,,1485-01-01T00:00:00Z,1752-03-23T00:00:00Z,1600 name query
+Q519718,Taungoo dynasty,ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752,1485-01-01T00:00:00Z,1752-03-23T00:00:00Z,dynasty
+Q519718,Taungoo dynasty,ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752,1485-01-01T00:00:00Z,1752-03-23T00:00:00Z,historical country
+Q519718,Taungoo dynasty,ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752,1485-01-01T00:00:00Z,1752-03-23T00:00:00Z,realm
+Q521263,history of Tibet,aspect of history,,,aspect of history
+Q577668,Khanate of Bukhara,"former state (16th–18th century) in Central Asia, centered on Bukhara",1500-01-01T00:00:00Z,1785-01-01T00:00:00Z,historical country
+Q577668,Khanate of Bukhara,"former state (16th–18th century) in Central Asia, centered on Bukhara",1500-01-01T00:00:00Z,1785-01-01T00:00:00Z,khanate
+Q584435,Patani Kingdom,former Malay sultanate in what is now southern Thailand,1516-01-01T00:00:00Z,1902-01-01T00:00:00Z,historical country
+Q600093,Habsburg Spain,,1516-01-01T00:00:00Z,1700-01-01T00:00:00Z,1600 name query
+Q600093,Habsburg Spain,period of Spain under rule by the Spanish Branch of the House of Habsburg in the 16th and 17th centuries,1516-01-01T00:00:00Z,1700-01-01T00:00:00Z,historical country
+Q600093,Habsburg Spain,period of Spain under rule by the Spanish Branch of the House of Habsburg in the 16th and 17th centuries,1516-01-01T00:00:00Z,1700-01-01T00:00:00Z,royal house
+Q606377,Itza people,ethnic group,,,ethnic group
+Q622783,Spanish Netherlands,,1581-01-01T00:00:00Z,1714-01-01T00:00:00Z,1600 name query
+Q622783,Spanish Netherlands,parts of the Netherlands held by the Spanish crown (1581-1714),1581-01-01T00:00:00Z,1714-01-01T00:00:00Z,personal union
+Q622783,Spanish Netherlands,parts of the Netherlands held by the Spanish crown (1581-1714),1581-01-01T00:00:00Z,1714-01-01T00:00:00Z,state in the Holy Roman Empire
+Q62651,Denmark–Norway,,1536-01-01T00:00:00Z,1814-01-01T00:00:00Z,1600 name query
+Q62651,Denmark–Norway,political union (1524–1814),1536-01-01T00:00:00Z,1814-01-01T00:00:00Z,historical country
+Q62651,Denmark–Norway,political union (1524–1814),1536-01-01T00:00:00Z,1814-01-01T00:00:00Z,personal union
+Q62651,Denmark–Norway,political union (1524–1814),1536-01-01T00:00:00Z,1814-01-01T00:00:00Z,real union
+Q631210,Nogai Horde,Turkic confederation north of the Caspian Sea (1440–1634),1440-01-01T00:00:00Z,1634-01-01T00:00:00Z,historical country
+Q631210,Nogai Horde,Turkic confederation north of the Caspian Sea (1440–1634),1440-01-01T00:00:00Z,1634-01-01T00:00:00Z,horde
+Q655621,Principality of Transylvania,,1111-01-01T00:00:00Z,1711-01-01T00:00:00Z,1600 name query
+Q655621,Principality of Transylvania,,1570-08-26T00:00:00Z,1711-01-01T00:00:00Z,1600 name query
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1111-01-01T00:00:00Z,1711-01-01T00:00:00Z,historical country
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1111-01-01T00:00:00Z,1711-01-01T00:00:00Z,principality
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1111-01-01T00:00:00Z,1711-01-01T00:00:00Z,vassal and tributary state of the Ottoman Empire
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1111-01-01T00:00:00Z,1711-01-01T00:00:00Z,vassal state
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1570-08-26T00:00:00Z,1711-01-01T00:00:00Z,historical country
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1570-08-26T00:00:00Z,1711-01-01T00:00:00Z,principality
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1570-08-26T00:00:00Z,1711-01-01T00:00:00Z,vassal and tributary state of the Ottoman Empire
+Q655621,Principality of Transylvania,semi-independent principality in Eastern Europe between 1570 and 1711,1570-08-26T00:00:00Z,1711-01-01T00:00:00Z,vassal state
+Q66504140,Habsburg Austria,Wikimedia disambiguation page,,,Wikimedia disambiguation page
+Q669317,Bidar Sultanate,Deccan sultanate in India,1527-01-01T00:00:00Z,1619-01-01T00:00:00Z,historical country
+Q68518,Iroquois,,,,1600 name query
+Q68518,Iroquois,confederacy of northeast Native American people,,,hexad
+Q68518,Iroquois,confederacy of northeast Native American people,,,nation
+Q734867,Banten Sultanate,"sultanate located in north west Java, which functioned as one of the main hubs of the early modern spice trade",1527-01-01T00:00:00Z,1813-01-01T00:00:00Z,historical country
+Q796583,Kingdom of Kongo,former African kingdom located in west central Africa,1395-01-01T00:00:00Z,1888-01-01T00:00:00Z,culture
+Q796583,Kingdom of Kongo,former African kingdom located in west central Africa,1395-01-01T00:00:00Z,1888-01-01T00:00:00Z,historical country
+Q796583,Kingdom of Kongo,former African kingdom located in west central Africa,1395-01-01T00:00:00Z,1888-01-01T00:00:00Z,realm
+Q796583,Kingdom of Kongo,former African kingdom located in west central Africa,1395-01-01T00:00:00Z,1888-01-01T00:00:00Z,style
+Q79965,Golden Horde,medieval state in Eurasia,1243-01-01T00:00:00Z,1502-07-08T00:00:00Z,historical country
+Q80702,Spanish Empire,colonial empire governed by Spain between 1492 and 1976,1402-01-01T00:00:00Z,1976-02-26T00:00:00Z,historical country
+Q83821,Bijapur Sultanate,sultanate in southern India (1490-1686); based in the city of Bijapur,1490-01-01T00:00:00Z,1686-01-01T00:00:00Z,historical country
+Q83821,Bijapur Sultanate,sultanate in southern India (1490-1686); based in the city of Bijapur,1490-01-01T00:00:00Z,1686-01-01T00:00:00Z,sultanate
+Q841337,Japanese archipelago,,,,1600 name query
+Q841364,Ayutthaya Kingdom,1350–1767 Siamese kingdom in Southeast Asia,1350-01-01T00:00:00Z,1767-04-07T00:00:00Z,historical country
+Q853477,Lan Xang,"unified kingdom from 1354 to 1707, one of the largest kingdoms in Southeast Asia",1354-01-01T00:00:00Z,1707-01-01T00:00:00Z,historical country
+Q887803,Bruneian Sultanate,"Malay sultanate, centred in Brunei on the northern coast of Borneo island in Southeast Asia from 1368 to 1888",1368-01-01T00:00:00Z,1888-01-01T00:00:00Z,historical country
+Q887803,Bruneian Sultanate,"Malay sultanate, centred in Brunei on the northern coast of Borneo island in Southeast Asia from 1368 to 1888",1368-01-01T00:00:00Z,1888-01-01T00:00:00Z,sultanate
+Q9903,Ming dynasty,imperial dynasty of China from 1368 to 1644,1368-01-01T00:00:00Z,1644-01-01T00:00:00Z,historical Chinese state
+Q9903,Ming dynasty,imperial dynasty of China from 1368 to 1644,1368-01-01T00:00:00Z,1644-01-01T00:00:00Z,historical period

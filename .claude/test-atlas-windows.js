@@ -118,8 +118,8 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       await L.page.goto(url("#study"), { waitUntil: "load" });
       await L.page.waitForSelector(".card-loc .map-card", { timeout: 60000 });
       await windowReady(L.page, ".card-loc .map-card");
-      check("a locator window has no go button (CHANGED 2026-12-16: its zoom buttons are back above 640 px, hidden on a phone)", (await L.page.$('.card-loc .map-card [data-mc="go"]')) === null);
-      check("…and its zoom buttons show above 640 px and are hidden on a phone", (await L.page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, '.card-loc .map-card [data-mc="in"], .card-loc .map-card [data-mc="out"]')));
+      check("a locator window has no go button", (await L.page.$('.card-loc .map-card [data-mc="go"]')) === null);
+      check("both locator zoom buttons are visible", await L.page.locator('.card-loc [data-mc="in"]').isVisible() && await L.page.locator('.card-loc [data-mc="out"]').isVisible());
       await L.ctx.close();
     }
   }
@@ -656,12 +656,13 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
 
   /* ---------------- 12) a border pack's state as a members group (2026-11-20; docs/atlas-v2-border-packs.md) ---------------- */
   if (want(12)) {
-    sect("12) border packs: a state history.bin does not carry, drawn from its lazy pack — ru-341, ru-276, ko-106, ko-161");
+    sect("12) border packs: a state drawn from its lazy pack — ru-341, ru-276, ko-106, ko-161, wh-495");
     const CASES = [
       { id: "ru-341", pack: "russian-empire", year: 1796, name: "Russian Empire", min: 4000 },
       { id: "ru-276", pack: "russian-empire", year: 1724, name: "Russian Empire", min: 4000 },
       { id: "ko-106", pack: "goguryeo", year: 480, name: "Goguryeo", min: 1500 },
       { id: "ko-161", pack: "silla", year: 682, name: "Silla", min: 800 },
+      { id: "wh-495", pack: "carolingian-empire", year: 806, name: "Carolingian Empire", min: 4000 },
     ];
     for (const C of CASES) {
       const { ctx, page } = await newPage(browser, { viewport: { width: 1100, height: 900 } });

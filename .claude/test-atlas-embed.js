@@ -10,8 +10,8 @@
      2  ONE CONTEXT FOR THE PAGE: twenty windows on one page are one WebGL2 context (getContext is wrapped and counted), they all settle, and when the last goes away the hub is disposed
         after the idle time and the next window recreates it (created 2, disposed 1) — the "destroyed and recreated as cards change" of the design.
      3  A MAP CARD (Texas, a state; Rhode Island with its capital; the world layer with a country): the engine drew it, the shaded place is the selection gold as a TINT (the pixel at the centre is
-        the land blended with TINT_SEL at its alpha — solved back out and required to be land, as test-map-cards.js does), the dot is the gold square, the zoom buttons and a drag change the view.
-     4  A LOCATOR WINDOW (a point, a river with its own river in gold, a region clipped to land): the gold mark is there, the siblings' red is absent on a fresh profile, and a tap on the window
+        the land blended with TINT_SEL at its alpha — solved back out and required to be land, as test-map-cards.js does), the dot is the red square, the zoom buttons and a drag change the view.
+     4  A LOCATOR WINDOW (a point, a river with its own river in gold, a region clipped to land): the card's own location is marked, and a tap on the window
         does NOT open the Atlas (only the globe button does).
      5  A WAR WINDOW, IN ITS YEARS AND NONE OUTSIDE: the Second Punic War's window is drawn at its timeline's LAST step (202 BCE; CHANGED 2026-10-19: it was the middle of its years, 209 BCE) with green and red on screen, the same hub asked for a year after the war
         draws neither, and the go button opens #map at that year (CHANGED 2026-10-19: with no war in the address, and the Atlas, opened there, draws none — test-atlas-no-wars.js).
@@ -136,6 +136,34 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     check("all twenty drew and settled", r.mid.settled === 20, r.mid.settled + " of 20");
     check("when the last window goes the hub is disposed after the idle time", r.gone.stats.live === 0 && r.gone.stats.disposed === 1 && !r.gone.hub, JSON.stringify(r.gone.stats));
     check("the next window recreates it and draws (created 2, still one context live)", r.again.stats.created === 2 && r.again.stats.live === 1 && r.again.lit > 1000, JSON.stringify([r.again.stats.created, r.again.stats.live, r.again.lit]));
+    // Find it and How far? share a renderer with study cards. Sample the same land and ocean
+    // pixels on a game board and on the windows drawn immediately before and after it.
+    const tones = await page.evaluate(async () => {
+      const hub = AtlasEmbed.hub(), c = document.createElement("canvas");
+      c.width = 180; c.height = 140;
+      const ctx = c.getContext("2d", { willReadFrequently: true });
+      const pixel = (game, lon) => {
+        hub.draw({ w: c.width, h: c.height, lon, lat: 26, zoom: 2, layers: {}, game }, ctx, { dpr: 1 });
+        return Array.from(ctx.getImageData(90, 70, 1, 1).data.slice(0, 3));
+      };
+      document.body.dataset.theme = "spark";
+      await Promise.resolve();
+      const day = pixel(false, 14), board = pixel(true, 14);
+      document.body.classList.add("night");
+      await Promise.resolve();
+      const card = pixel(false, 14), sea = pixel(false, -30), land = pixel(true, 14), ocean = pixel(true, -30);
+      return { day, board, card, sea, land, ocean, nextCard: pixel(false, 14) };
+    });
+    const luminance = (rgb) => rgb.reduce((sum, v, i) => {
+      v /= 255;
+      return sum + [0.2126, 0.7152, 0.0722][i] * (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+    }, 0);
+    check("night game land is grey and at least 3:1 lighter than the ocean",
+      Math.max(...tones.land) - Math.min(...tones.land) < 20 &&
+      (luminance(tones.land) + 0.05) / (luminance(tones.ocean) + 0.05) >= 3, JSON.stringify(tones));
+    check("the ocean, daytime boards and following card retain their usual colours",
+      tones.ocean.join() === tones.sea.join() && tones.day.join() === tones.board.join() &&
+      tones.nextCard.join() === tones.card.join() && tones.land.join() !== tones.card.join());
     await ctx.close();
   }
 
@@ -162,8 +190,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     const want = far.map((v, i) => v + (trgb[i] - v) * ta);
     check("the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)", cen.slice(0, 3).every((v, i) => v / want[i] >= 0.55 && v / want[i] <= 1.1) && cen[0] > cen[1] && cen[1] > cen[2] && cen.slice(0, 3).some((v, i) => Math.abs(v - trgb[i]) > 12), `centre ${cen.slice(0, 3)}, want ${want.map(Math.round)}, the palette's land ${far}`);
     const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
-    // CHANGED 2026-12-16 (on request): the zoom buttons are back above 640 px (gone everywhere 2026-12-15); a phone pinches
-    check("the window's zoom buttons show above 640 px and are hidden on a phone", (await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, ".map-card [data-mc='in'], .map-card [data-mc='out']")));
+    check("both zoom buttons are visible", await page.locator('.map-card [data-mc="in"]').isVisible() && await page.locator('.map-card [data-mc="out"]').isVisible());
     const box = await (await page.$(".map-card .mc-canvas")).boundingBox();
     await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.wheel(0, -300); await sleep(300);
     const v1 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
@@ -174,10 +201,10 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     await page.click(".map-card [data-mc='home']"); await sleep(300);
     const v3 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
     check("home returns to the opening view", Math.abs(v3.lon - v0.lon) < 1e-6 && Math.abs(v3.zoom - v0.zoom) < 1e-6);
-    // a card with a capital: the gold square is on the canvas and the key's layer is the states'
+    // a card with a capital: the red square is on the canvas and the key's layer is the states'
     await openCard(page, "geo-504"); await settled(page);
-    const sq = await page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), x = c.getContext("2d"), d = x.getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] === 255 && d[i + 1] === 178 && d[i + 2] === 46 && d[i + 3] === 255) n++; return n; });
-    check("Providence's dot is the gold square (pure TINT_SEL pixels, a small round quantity)", sq > 40 && sq < 400, String(sq));
+    const sq = await page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), x = c.getContext("2d"), d = x.getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] === 200 && d[i + 1] === 69 && d[i + 2] === 60 && d[i + 3] === 255) n++; return n; });
+    check("Providence's dot is the red square (solid red pixels)", sq > 40 && sq < 400, String(sq));
     await openCard(page, "gw-503"); await settled(page);
     const wv = await page.evaluate(() => ({ eng: document.querySelector(".map-card").getAttribute("data-map-engine"), failed: document.querySelector(".map-card").classList.contains("mc-failed") }));
     check("a world-layer card (a country with its capital) is drawn by the engine", wv.eng === "v2" && !wv.failed, JSON.stringify(wv));
@@ -254,7 +281,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     check("the board deals the day's five rounds", v2r.length === 5 && v2r.every((r) => r.n), JSON.stringify(v2r.map((r) => r.n)));
     check("the cartouche reads TODAY on a country round", (await page.textContent("#mapCartouche")) === "TODAY");
     check("a round opens with nothing picked: Guess and Clear are collapsed and the score is 0", (await page.isHidden("#mgConfirm")) && (await page.isHidden("#mgClear")) && (await page.textContent("#mgScore")) === "0 found");
-    const settleBoard = async () => { await page.waitForFunction(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h._finditApi.win(); return w && w.isSettled(); }, null, { timeout: 60000 }).catch(() => {}); await sleep(300); };
+    const settleBoard = async (boardPage = page) => { await boardPage.waitForFunction(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h._finditApi.win(); return w && w.isSettled(); }, null, { timeout: 60000 }).catch(() => {}); await sleep(300); };
     const viewTo = async (lon, lat, zoom) => { await sleep(1000); await page.evaluate(([a, b, z]) => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); h._finditApi.win().setView(a, b, z); }, [lon, lat, zoom]); await settleBoard(); };
     const tapCentre = async () => { const bx = await (await page.$("#fi2Board")).boundingBox(); await page.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2); await sleep(400); };
     const faces = await page.evaluate(() => window.ATLAS_CARD_FACES.layers.world);
@@ -311,7 +338,7 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     await rm.page.waitForFunction(() => { const m = document.querySelector("#mapGame"); return m && !m.hidden && document.querySelector("#findit2"); }, null, { timeout: 180000 });
     const rr = await rm.page.evaluate(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const a = h._finditApi, c = window.ATLAS_CARD_FACES.layers.world[a.rounds()[0].n]; return { lon: c[1], lat: c[2] }; });
     await rm.page.evaluate(([a, b]) => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); h._finditApi.win().setView(a, b, 1.8); }, [rr.lon, rr.lat]);
-    await sleep(2500);
+    await settleBoard(rm.page);   // The terrain may still be loading when the board first appears.
     const bx2 = await (await rm.page.$("#fi2Board")).boundingBox(); await rm.page.mouse.click(bx2.x + bx2.width / 2, bx2.y + bx2.height / 2); await sleep(400); await rm.page.click("#mgConfirm"); await sleep(120);
     const rv = await rm.page.evaluate(() => { const h = [...document.querySelectorAll("*")].find((e) => e._finditApi); const w = h._finditApi.win(), c = window.ATLAS_CARD_FACES.layers.world[h._finditApi.rounds()[0].n]; return { lon: w.st.lon, lat: w.st.lat, tl: c[1], tb: c[2] }; });
     check("under reduced motion the reveal's fly is instant (the view is already at the answer 120 ms after the guess)", Math.abs(rv.lon - rv.tl) < 0.01 && Math.abs(rv.lat - rv.tb) < 0.01, JSON.stringify(rv));

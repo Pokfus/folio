@@ -9,7 +9,7 @@
      and the marks, no outline glow, no war tint, the zoom held at 5 km/px) or "none" (the engine could not start: a plain sentence and the card's own key).
      WHAT THE ENGINE DRAWS: the coast, the borders, the admin-1 lines of the three layers, the rivers and lakes (a locator, and the two layers with a hi-res row in v1), and the shaded place — its
      FACE, from the entity table of topology.bin (`atlas/data/card-faces.js` is the join from a layer's key to an entity id), with the Atlas's selection gold as a translucent tint and a gold
-     outline and glow from the engine's own mask pass. WHAT THE WINDOW DRAWS ON TOP, as it always did: the gold mark (square, circle, swords), the card's authored area and range spine, the
+     outline and glow from the engine's own mask pass. WHAT THE WINDOW DRAWS ON TOP, as it always did: the location mark (square, circle, swords), the card's authored area and range spine, the
      siblings and the collection's home square with their names, and the place's name after the reveal. Nothing about the card's content moved. */
 (function (W) {
   "use strict";
@@ -131,7 +131,7 @@
     let areaSet = null;
     const isWar = warAttr;   // a war window is drawn at a year of the war on the engine's history: its sides tinted in the years they fought, nothing outside them
     /* A GLOSSARY WINDOW (2026-10-23, the owner; docs/glossary-atlas-windows.md): host class `map-gloss`, the card windows' zoom, recentre and relief buttons (the host's markup since 2026-10-24, wired below like any window's; no globe button), a drag, a pinch or the wheel move and zoom it
-       (AtlasEmbed.view's own), and the term's place is THE ONLY thing marked: a gold mark and the name for a point (the square a present-day capital's, the circle any other's, 2026-11-16), the name alone for an area, and for `data-map-face` — a present-day country or province (as a
+       (AtlasEmbed.view's own), and the term's place is THE ONLY thing marked: a mark and the name for a point (the square a present-day capital's, the circle any other's, 2026-11-16), the name alone for an area, and for `data-map-face` — a present-day country or province (as a
        map card's), or a history.bin entity at `data-map-year`, THE YEAR OF ITS GREATEST EXTENT — the selection gold over its face; a people or a culture (`data-map-facekind`) is its presence alone (`peopleOnly`), no
        other people's. A year asks the hub for the WHOLE history (as Find it's area round does); until it lands the window is today's map centred on the place, and it is not settled. No siblings, no home square, no
        "Discovered!" chip and no `placesSeen`: a term is no card and the Personal Atlas is the cards' (Q-P3 c). On the still renderer (no WebGL2) a state of the past cannot be drawn, so the window is `plain` and
@@ -306,9 +306,9 @@
     const sibOutline = (cardId) => { const T = window.ATLAS_AREA_OUTLINES; return T && cardId ? outlineOf((T.cards || {})[cardId]) : null; };
     /* RELIEF FOLLOWS THE ATLAS (2026-10-18, the owner's decision c): a map card, a locator and a war window draw relief when the reader has it on in the Atlas's Legend, at the
        strength set there (AtlasEmbed.reliefSetting: the Atlas's saved layers, re-read on change), and never under light mode or on a cellular connection — the idle warm-up's own
-       two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. Find it never asks for it. */
+       two rules (app.js lightMode / onCellular), since the L0 sheet alone is 9 MB. */
     const onCellular = (() => { try { return !!(typeof navigator !== "undefined" && navigator.connection && navigator.connection.type === "cellular"); } catch (e) { return false; } })();
-    /* THE BIOMES (2026-12-05; off by default since 2026-12-06): a card or glossary window draws the biome tint only when the reader turned the windows' own switch on (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js), never for Find it */
+    /* THE BIOMES (2026-12-05; off by default since 2026-12-06): a card or glossary window draws the biome tint only when the reader turned the windows' own switch on (AtlasEmbed.biomeSetting); not under light mode, never on the still renderer (atlas-embed.js) */
     const biomeNow = () => !lightReader && !!(window.AtlasEmbed && window.AtlasEmbed.biomeSetting && window.AtlasEmbed.biomeSetting());
     const reliefNow = () => { const r = !lightReader && !onCellular && window.AtlasEmbed && window.AtlasEmbed.reliefSetting ? window.AtlasEmbed.reliefSetting() : null; return r && r.on ? { relief: true, strength: r.strength } : { relief: false }; };
     const subdiv = sibCard ? (CMAP_SUBDIV[(root0 || {}).id] || null) : null;
@@ -332,6 +332,9 @@
     try { if (sibOf && !isWar && !isGloss && localStorage.getItem(scopeKey) === "col") scope = "col"; } catch (e) { /* storage unavailable */ }
     const scopeNow = () => scope;
     const sibFor = () => { if (!sibOf) return { dots: [], termName: new Map(), own: new Set() }; const s = locatorSiblings(sibOf); return scopeNow() === "card" ? { dots: [], termName: s.termName, own: s.own } : s; };
+    // Both scopes share all the authored places, even when the prose uses a different name.
+    const meLoc = sibOf ? cardLocator(CARD_BY_ID[sibOf]) : null;
+    const extras = (meLoc && meLoc.also) || [];
     let sib = sibFor();
     /* A MAP CARD WHOSE KEY IS ITS PLACES (2026-11-15, docs/map-cards.md "The key is the card's places"): no `data-map-key`, so the shaded shape is the card's places read through card-faces.js
        (cardMapKeys) once `atlas2cards` and the light card → places index `atlas2places` are in; a sibling map card drawn on this window is resolved the same way */
@@ -340,10 +343,12 @@
     const anchor = (() => {
       const a = sibCard && root0 ? CMAP_ANCHOR[root0.id] : null;
       if (!a || isWar) return null;   // a war window spends red on the defeated side
-      const k = a.n.toLowerCase(); if (locWithin === k) return null;
-      const me = sibCard ? cardLocator(CARD_BY_ID[sibCard]) : null;
-      return me && String(me.name || "").trim().toLowerCase() === k ? null : a;
+      const k = a.n.toLowerCase();
+      return locWithin === k || (meLoc && meLoc.name.toLowerCase() === k) ? null : a;
     })();
+    // Keep suppressing studied duplicates even when a card's own mark replaces the home square.
+    const showHome = anchor && !extras.some((p) => !p.label && (p.name.toLowerCase() === anchor.n.toLowerCase() ||
+      (Math.abs(p.at[0] - anchor.c[0]) < 0.03 && Math.abs(p.at[1] - anchor.c[1]) < 0.03)));
     const wantsOwnRiver = !isWar && locKind === "river" && sib.own && sib.own.size > 0;
     const wantsAlt = !!(S.settings && S.settings.mapAlt) && !sibCard && (!!key || !!keyCard);   // "Describe geography maps": the sentence naming the shaded shape's neighbours (docs/atlas-v2-phase5-plan.md §4.3)
     const need = [ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2cards")];
@@ -487,7 +492,7 @@
       }
       /* A PERSON'S PLACES ARE FRAMED TOGETHER (2026-11-18): a locator whose `also` entries carry a role (birth, death, capital) opens on all of them, not on its first dot alone */
       if (!targets.length && !(ext && ext.length) && dot && sibOf && !isMembers) {
-        const ml = cardLocator(CARD_BY_ID[sibOf]), pts = ((ml && ml.also) || []).filter((a) => a.role).map((a) => a.at);
+        const pts = extras.filter((a) => a.role).map((a) => a.at);
         if (pts.length) {
           const all = [dot.c].concat(pts), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
           const x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
@@ -860,6 +865,20 @@
         ctx.drawImage(extCv, 0, 0); ctx.restore();
       }
     }
+    // Card and glossary windows use size to distinguish the featured locations.
+    // Keep the fill independent of the selection tint for areas and routes.
+    function paintPoint(ctx, p, square, radius, width) {
+      ctx.save();
+      ctx.beginPath();
+      if (square) ctx.rect(p[0] - radius, p[1] - radius, 2 * radius, 2 * radius);
+      else ctx.arc(p[0], p[1], radius, 0, Math.PI * 2);
+      ctx.fillStyle = "#c8453c";
+      ctx.fill();
+      ctx.lineWidth = width;
+      ctx.strokeStyle = "rgba(255,255,255,.85)";
+      ctx.stroke();
+      ctx.restore();
+    }
     function marks(st, api, ctx) {
       cols();
       ctx.save(); ctx.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
@@ -964,7 +983,7 @@
       /* a war window draws the card's OWN further places (`locator.also`, 2026-12-13, on request, rm-350: the battle sites of the Gallic Wars) but still no studied sibling and no home square */
       if (sibOf) {
         const groups = new Map();
-        const meLoc = cardLocator(CARD_BY_ID[sibOf]), hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
+        const hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
         const myKeys = new Set(key ? key.split("|") : []);
         for (let d of isWar ? [] : sib.dots) {
           if (hideSet.size && (hideSet.has(String(d.n || "").trim().toLowerCase()) || hideSet.has(String(d.within || "").trim().toLowerCase()))) continue;
@@ -994,14 +1013,12 @@
         // a region's name that a studied DOT of the same name already carries (Uruk: the city's card and the Uruk period's region, 2026-11-15) is named once, at the dot
         if (faceAt.length && sibAt.length) { const dotNames = new Set(sibAt.map((sa) => String(sa[2] || "").trim().toLowerCase())); faceAt = faceAt.filter((fa) => !(fa[3] && dotNames.has(String(fa[2] || "").trim().toLowerCase()))); }
         // the card's own further places (`locator.also`): drawn whether or not anything has been studied, as named dots beside its own
-        /* …in the card's own gold when the entry has a role (a person's birth and death places, a ruler's capital as the square; 2026-11-18), as a region's italic name alone when it is a `label`,
+        /* …with a larger mark when the entry has a role (a person's birth and death places, a ruler's capital as the square; 2026-11-18), as a region's italic name alone when it is a `label`,
            else the red sibling dot it always was */
-        for (const a of (meLoc && meLoc.also) || []) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : "point"]); }   // `peak` (rm-327's Vesuvius, 2026-12-17): the red peak triangle
+        for (const a of extras) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : "point"]); }   // `peak` (rm-327's Vesuvius, 2026-12-17): the red peak triangle
         if (alsoAt.length) { const an = new Set(alsoAt.map((aa) => String(aa[2] || "").trim().toLowerCase())); sibAt = sibAt.filter((sa) => !an.has(String(sa[2] || "").trim().toLowerCase())); }   // a studied sibling at one of the card's own role'd places (wh-327's Athens) is that mark, not a second one
         for (const aa of alsoAt) addMark(aa[3] === "peak" ? "peak" : aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
-        // the collection's home square where one of the card's own `also` places stands (gr-328's Athens, the Greece collection's home): the card's own mark and name, drawn once
-        const alsoIsHome = anchor && ((meLoc && meLoc.also) || []).some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
-        if (anchor && !alsoIsHome && !isWar) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
+        if (scopeNow() === "col" && showHome) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
         for (const sa of sibAt) addMark(sa[3] === "battle" ? "swords" : sa[3] === "peak" ? "peak" : sa[3] === "capital" ? "square" : "dot", sa[0], sa[1], sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6, sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6);
         if (anchorAt) addMark("home", anchorAt[0], anchorAt[1], 5.6, 5.6);
       }
@@ -1013,8 +1030,8 @@
       const ownDesert = !isGloss && !!dot && !!window.AtlasStudy && !!window.AtlasStudy.areaOf && window.AtlasStudy.areaOf(locKind === "point" ? "" : locKind, dot.n) === "desert";   // a desert is an area: no dot once named, as a water (2026-11-19)
       const isWater = waterName() || !!(oo && oo.water), noDotWater = ((isWater || ownDesert) && (revealed || !!locArea || !!wr)) || !!oo, isPeak = !isWater && peakMark();
       /* THE SQUARE IS A CAPITAL'S (2026-11-16, the owner: "in gloss popup atlas windows, locations should only ever use square icons if they are currently the capital city of a country"):
-         a glossary window's own point is the gold square only when its registry kind is `capital` (a present-day national capital; app.js glossWindowHTML clears the kind where Natural
-         Earth's flag is not one), every other point the gold circle. A card's window keeps its rule: the square without a sibling, the circle with them. */
+         a glossary window's own point is the red square only when its registry kind is `capital` (a present-day national capital; app.js glossWindowHTML clears the kind where Natural
+         Earth's flag is not one), every other point the red circle. A card's window keeps its rule: the square without a sibling, the circle with them. */
       const ownSquare = isGloss ? placeKind === "capital" : (!sibCard || (isMembers && memYear != null && !cardLocator(CARD_BY_ID[sibCard])) || ((cardLocator(CARD_BY_ID[sibCard]) || {}).role === "capital") || capitalCard(sibCard));   // the seat is the square only when it IS the dot: a card with a locator draws the locator's place there (rm-371's Nola, a death place, 2026-11-19), square only by `locator.role`   // a ruler's capital at the card's own dot (`locator.role`, 2026-11-18)   // a state's seat on its own year's borders is its capital: the square (2026-11-18)
       if (dot && !noDotWater && !(locKind === "river" && !!ownLines) && locKind !== "range" && !isWall && locKind !== "region" && locKind !== "sea" && locKind !== "shelf") { const p = api.project(dot.c[0], dot.c[1]); if (p[2] >= 0) { ownDotAt = p; addMark(locKind === "battle" ? "swords" : isPeak ? "peak" : ownSquare ? "square" : "dot", p[0], p[1], locKind === "battle" ? 9 : 7, locKind === "battle" ? 9 : 7); } }
       // ---- the names, in priority order ----
@@ -1074,21 +1091,19 @@
         ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
         ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
       }
-      if (sibOf) {   // on a war window only the card's own role'd places (`also` with a role, gold): a red dot there would read as the defeated side's mark
+      if (sibOf) {   // war windows show only the card's own places with a role
         for (const sa of isWar ? [] : sibAt) {
           if (sa[3] === "battle") paintSwords(ctx, sa[0], sa[1], 6.5);
           else if (sa[3] === "peak") { ctx.beginPath(); ctx.moveTo(sa[0], sa[1] - 5); ctx.lineTo(sa[0] + 5, sa[1] + 3.6); ctx.lineTo(sa[0] - 5, sa[1] + 3.6); ctx.closePath(); ctx.lineJoin = "round"; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // a studied mountain: the Atlas's peak triangle, in the siblings' red
-          else if (sa[3] === "capital") { const q = 3.6; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fillRect(sa[0] - q, sa[1] - q, q * 2, q * 2); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.strokeRect(sa[0] - q, sa[1] - q, q * 2, q * 2); }   // a capital among the siblings: the square (capitalName)
-          else { ctx.beginPath(); ctx.arc(sa[0], sa[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }
+          else paintPoint(ctx, sa, sa[3] === "capital", sa[3] === "capital" ? 3.6 : 3.4, 1);
         }
         for (const aa of alsoAt) {
-          ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 1.4; ctx.strokeStyle = "rgba(60,40,0,.75)";
-          if (aa[3] === "peak") { ctx.beginPath(); ctx.moveTo(aa[0], aa[1] - 6); ctx.lineTo(aa[0] + 6, aa[1] + 4); ctx.lineTo(aa[0] - 6, aa[1] + 4); ctx.closePath(); ctx.fill(); ctx.stroke(); }
-          else if (aa[3] === "capital") { ctx.fillRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); ctx.strokeRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); }
-          else { ctx.beginPath(); ctx.arc(aa[0], aa[1], 4.6, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
-          ctx.restore();
+          if (aa[3] === "peak") {
+            ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 1.4; ctx.strokeStyle = "rgba(60,40,0,.75)";
+            ctx.beginPath(); ctx.moveTo(aa[0], aa[1] - 6); ctx.lineTo(aa[0] + 6, aa[1] + 4); ctx.lineTo(aa[0] - 6, aa[1] + 4); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore();
+          } else paintPoint(ctx, aa, aa[3] === "capital", aa[3] === "capital" ? 4.5 : 4.6, 1.4);
         }
-        if (anchorAt) { const q = 4.4; ctx.fillStyle = "rgba(200,69,60,.92)"; ctx.fillRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.strokeRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); }
+        if (anchorAt) paintPoint(ctx, anchorAt, true, 4.4, 1.2);
       }
       if (ownLines) { ctx.save(); ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
       if (locSpine && !isWall) {   // a range: a row of small peaks along its spine
@@ -1099,13 +1114,12 @@
       }
       if (ownDotAt) {
         const p = ownDotAt;
-        if (!isPeak && host.hasAttribute("data-map-plain")) { ctx.beginPath(); ctx.arc(p[0], p[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // `locator.plain`: the own point as a red sibling dot
+        if (!isPeak && host.hasAttribute("data-map-plain")) paintPoint(ctx, p, false, 3.4, 1);
         else if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
         else if (isPeak) {   // a mountain: the peak triangle, in the own mark's gold
           ctx.save(); ctx.beginPath(); ctx.moveTo(p[0], p[1] - 7); ctx.lineTo(p[0] + 7, p[1] + 5); ctx.lineTo(p[0] - 7, p[1] + 5); ctx.closePath(); ctx.lineJoin = "round";
           ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.restore();
-        } else if (ownSquare) { ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fillRect(p[0] - 5, p[1] - 5, 10, 10); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.strokeRect(p[0] - 5, p[1] - 5, 10, 10); ctx.restore(); }
-        else { ctx.save(); ctx.beginPath(); ctx.arc(p[0], p[1], 5.5, 0, Math.PI * 2); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.restore(); }
+        } else paintPoint(ctx, p, ownSquare, ownSquare ? 5 : 5.5, 1.6);
       }
       ctx.beginPath(); ctx.arc(api.cx, api.cy, api.radius, 0, Math.PI * 2); ctx.strokeStyle = "rgba(0,0,0,0.28)"; ctx.lineWidth = 1; ctx.stroke();
       if (sb) paintScaleBar(ctx, sb);
@@ -1163,7 +1177,7 @@
         if (dx || dy) {   // the leader: from the route's point to the box's nearest edge, with a small dot on the route
           const ex = Math.max(x, Math.min(x + w, p[0])), ey = Math.max(y, Math.min(y + h, p[1]));
           ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(ex, ey); ctx.lineWidth = 1.4; ctx.strokeStyle = winDark ? "rgba(255,210,122,.85)" : "rgba(60,40,0,.75)"; ctx.stroke();
-          ctx.beginPath(); ctx.arc(p[0], p[1], 2.6, 0, Math.PI * 2); ctx.fillStyle = winDark ? "#ffd27a" : "#3c2800"; ctx.fill();
+          paintPoint(ctx, p, false, 2.6, 1);
         }
         ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(x, y, w, h, 4); else ctx.rect(x, y, w, h);
         ctx.fillStyle = winDark ? "rgba(34,28,18,.94)" : "rgba(255,250,240,.96)"; ctx.fill();
@@ -1365,8 +1379,23 @@
     function mountScope() {
       if (!sibOf || isWar || isGloss || host.querySelector(".mc-scope")) return;
       const el = document.createElement("div"); el.className = "mc-scope"; el.setAttribute("role", "group"); el.setAttribute("aria-label", "Places shown on this map");
-      el.innerHTML = '<button type="button" data-scope="card" title="Only this card\'s own place">Card</button><button type="button" data-scope="col" title="This card\'s place and the places you have studied in this collection">Collection</button>';
-      const paint = () => el.querySelectorAll("button").forEach((b) => { const on = b.dataset.scope === scopeNow(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+      el.innerHTML = '<button type="button" data-scope="card" title="Only this card’s places">Card</button><button type="button" data-scope="col" title="This card’s places and places studied in this collection">Collection</button>';
+      const caption = host.previousElementSibling;
+      const context = caption && caption.matches(".mc-caption, .war-key") &&
+        (caption.querySelector(".mc-context") || caption.appendChild(document.createElement("span")));
+      if (context) {
+        context.className = "mc-context";
+        context.textContent = (showHome ? anchor.n + " marks the collection’s home. " : "") +
+          "Collection adds places from cards you’ve studied.";
+      }
+      const paint = () => {
+        el.querySelectorAll("button").forEach((b) => {
+          const on = b.dataset.scope === scopeNow();
+          b.classList.toggle("on", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        if (context) context.hidden = scopeNow() !== "col";
+      };
       el.addEventListener("click", (e) => {
         const b = e.target.closest("[data-scope]"); if (!b) return; e.stopPropagation();
         if (b.dataset.scope === scope) return;
@@ -1461,7 +1490,7 @@
         if (tlSteps.length) mountTimeline(hub);
         host.querySelectorAll(".mc-btn").forEach((b) => b.addEventListener("click", (e) => {
           e.stopPropagation(); const w = b.getAttribute("data-mc");
-          if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);   // the + / − buttons: gone 2026-12-15, back 2026-12-16 above 640 px (styles.css `.mc-zstep`); a phone pinches or uses the keyboard
+          if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);
           else if (w === "relief" && W.AtlasEmbed && W.AtlasEmbed.setWindowRelief) W.AtlasEmbed.setWindowRelief(!reliefNow().relief);
           else if (w === "biome" && W.AtlasEmbed && W.AtlasEmbed.setWindowBiome) W.AtlasEmbed.setWindowBiome(!biomeNow());
         }));
@@ -1479,6 +1508,24 @@
     }
   }
 
+  // Terrain is decorative on a game board. Keep the borders, history and picking on every device.
+  function gameLayers(X, area = false) {
+    const terrain = !(W.AtlasV2.compactWindows && W.AtlasV2.compactWindows()) && !(X.lightMode && X.lightMode());
+    return { borders: true, provinces: false, relief: terrain, strength: 0.7, biome: terrain, peoples: area ? "all" : "off", flat: area };
+  }
+
+  // The router replaces the page. A body observer left connected would retain the board
+  // and restart the shared engine's idle timer on every subsequent DOM change.
+  function watchBoard(board, stop) {
+    const observer = new MutationObserver(() => {
+      if (board.isConnected) return;
+      observer.disconnect();
+      stop();
+      board.width = board.height = 0;
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
   /* ---------- (2) FIND IT ON THE ATLAS v2 ENGINE (Oct 2026, Atlas v2 Phase 4; docs/atlas-v2-card-windows.md, docs/minigames.md) ----------
      STAGE A, behind the preview switch like the card windows: with `atlas2Preview()` on, `PAGES.findit` plays the day on a board drawn by the engine (atlas-embed.js, one context) instead of
      on the v1 Atlas page in game mode. NOTHING ABOUT THE GAME MOVES: the day's five rounds are dealt by a copy of `finditPools` / `buildGameRounds` (same seeds, same pools, same bars —
@@ -1488,7 +1535,7 @@
      PASS — the entity ids under the tap, asked of the engine, against the entity the round names — where v1 hit-tested a polygon list and `pointInRings`'d a dated outline. A place is still
      scored by distance, and an authored extent with no entity (no polity behind the card) by the card's own ring, as before. */
   function findIt(rootEl, X) {
-    const { CARDS, CARD_BY_ID, GAME_MAX_DIFFICULTY, availableCardIdSet, cardDifficulty, cardDifficultyRank, cardMapSpec, cardSpanYears, cardWar, cardWarYears, checkAchievements, ensureData, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, save, seededShuffle, sfx, todayStr } = X;
+    const { CARDS, CARD_BY_ID, GAME_MAX_DIFFICULTY, availableCardIdSet, cardDifficulty, cardDifficultyRank, cardMapSpec, cardSpanYears, cardWar, cardWarYears, checkAchievements, ensureData, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, seededShuffle, sfx, todayStr } = X;
   const FI2_AREA_MAX_DIFFICULTY = 3;   // = FINDIT_AREA_MAX_DIFFICULTY inside PAGES.map: "known to the interested"
   const fi2Hav = (lon1, lat1, lon2, lat2) => { const DEG = Math.PI / 180, dLa = (lat2 - lat1) * DEG, dLo = (lon2 - lon1) * DEG; const a = Math.sin(dLa / 2) * Math.sin(dLa / 2) + Math.cos(lat1 * DEG) * Math.cos(lat2 * DEG) * Math.sin(dLo / 2) * Math.sin(dLo / 2); return 2 * 6371 * Math.asin(Math.sqrt(a)); };
   /* ---------- FIND IT'S POOL: the register of every place any card names (moved here from app.js in Phase 5; it was v1's Personal-Atlas register, `atlasRegister`, and Find it's pools were its only reader once v1's page went) ----------
@@ -1593,7 +1640,7 @@
     const kept = []; places.forEach((pl) => { if (!kept.some((k) => fi2Hav(pl.lon, pl.lat, k.lon, k.lat) <= Math.max(pl.tol, k.tol))) kept.push(pl); });
     return { countryNames: countryNames, areas: areas, places: kept };
   }
-  function fi2Rounds() {
+  function fi2Rounds(played) {
     const MAXY2 = new Date().getFullYear();
     const rngC = mulberry32(hashStr("findit-c-" + todayStr())), rngT = mulberry32(hashStr("findit-t-" + todayStr())), rngK = mulberry32(hashStr("findit-k-" + todayStr()));
     const WL = (window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.layers.world) || {}, pools = fi2Pools(), GEO2 = Object.keys(WL).map((n) => ({ n, a: WL[n][7] }));   // the world's shapes in the order v1's file listed them, each with the largest ring's box area (frozen from it)
@@ -1603,6 +1650,16 @@
     const c1 = pick(countries), a1 = pick(areas), c2 = pick(countries), a2 = pick(areas), p1 = pick(places);
     const area = (a) => a && { kind: "area", n: a.n, year: a.shown, shown: a.shown, rings: a.rings, lon: a.lon, lat: a.lat, ids: a.ids, slugs: a.slugs };
     const out = [c1 && { kind: "entity", n: c1.n, year: MAXY2 }, area(a1), c2 && { kind: "entity", n: c2.n, year: MAXY2 }, area(a2), p1 && { kind: "point", n: p1.n, lon: p1.lon, lat: p1.lat, tol: p1.tol, cap: p1.cap, ids: p1.ids, year: MAXY2 }].filter(Boolean);
+    // A verified historical target can differ from the first seeded candidate.
+    // Reopen the actual question without blocking a score on the history download.
+    out.forEach((r, i) => {
+      if (r.kind !== "area" || !played?.[i]) return;
+      const a = areas.find((item) => item.n === played[i]);
+      if (a) {
+        used.add(a.n.toLowerCase());
+        out[i] = { ...area(a), sound: true };
+      }
+    });
     out.spare = () => { const a = pick(areas); return a ? area(a) : null; };   // the next area of the day's seeded order: what replaces an area round whose answer has no ground of its own in its year (fi2AreaSound)
     return out;
   }
@@ -1626,12 +1683,12 @@
   const FI2_AREA_FLOOR = 0.01, FI2_AREA_SOUND = 0.25;
   const fi2RingArea = (ring) => { let a = 0; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { let dx = ring[i][0] - ring[j][0]; if (dx > 180) dx -= 360; else if (dx < -180) dx += 360; a += dx * Math.cos((ring[i][1] + ring[j][1]) * Math.PI / 360) * (ring[i][1] + ring[j][1]); } return Math.abs(a / 2); };   // deg² of a lon/lat ring, the longitude scaled by cos(lat): enough for a ratio
   const fi2VecRing = (v) => { const out = []; for (let k = 0; k + 2 < v.length; k += 3) out.push([Math.atan2(v[k + 1], v[k]) * 180 / Math.PI, Math.asin(Math.max(-1, Math.min(1, v[k + 2]))) * 180 / Math.PI]); return out; };
-  function fi2AreaSound(hub, r) {   // Promise of true / false; true whenever it cannot tell (no history, the still renderer, no frozen rings)
+  function fi2AreaSound(hub, r, cancelled) {   // Promise of true / false; true whenever it cannot tell (no history, the still renderer, no frozen rings)
     if (!hub || hub.canvas2d || !hub.entityRings || !r.slugs || !r.slugs.length || !r.rings || !r.rings.length) return Promise.resolve(true);
     const want = r.rings.reduce((t, g) => t + fi2RingArea(g), 0); if (!(want > 0)) return Promise.resolve(true);
-    const t0 = Date.now();
-    const ask = () => hub.entityRings(r.slugs.map((s) => "pol:" + s), r.shown, 0).then((res) => {
-      if (!res || (hub.historyKind && hub.historyKind() !== "full")) { if (Date.now() - t0 > 20000 || (hub.historyFailed && hub.historyFailed())) return true; return new Promise((ok) => setTimeout(ok, 250)).then(ask); }   // the history is not in yet
+    const t0 = performance.now();
+    const ask = () => cancelled() ? Promise.resolve(true) : hub.entityRings(r.slugs.map((s) => "pol:" + s), r.shown, 0).then((res) => {
+      if (!res || (hub.historyKind && hub.historyKind() !== "full")) { if (performance.now() - t0 > 20000 || (hub.historyFailed && hub.historyFailed())) return true; return new Promise((ok) => setTimeout(ok, 250)).then(ask); }   // the history is not in yet
       const got = (res.rings || []).reduce((t, v) => t + fi2RingArea(fi2VecRing(v)), 0);
       return got >= FI2_AREA_FLOOR && got >= want * FI2_AREA_SOUND;
     }, () => true);
@@ -1653,7 +1710,8 @@
           <div class="mg-card">
             <div class="mg-head"><span class="mg-round" id="mgRound"></span><span class="mg-score" id="mgScore"></span></div>
             <div class="mg-q" id="mgQ"></div>
-            <div class="mg-feedback" id="mgFeedback" hidden></div>
+            <div class="game-cue" id="fiCue"></div>
+            <div class="mg-feedback" id="mgFeedback" role="status" hidden></div>
             <div class="mg-acts"><button class="btn mg-confirm" id="mgConfirm" type="button" hidden></button><button class="btn ghost mg-clear" id="mgClear" type="button" hidden>Clear</button><button class="btn mg-next" id="mgNext" type="button" hidden></button></div>
           </div>
         </div>
@@ -1661,18 +1719,23 @@
         <div class="data-loading fi2-loading fi2-veil" id="fi2Veil" role="status" aria-live="polite" hidden><span class="dl-globe" aria-hidden="true"></span><strong id="fi2VeilMsg"></strong></div>
       </div>`;
     const board = root.querySelector("#fi2Board"), cart = root.querySelector("#mapCartouche"), mgEl = root.querySelector("#mapGame"), roundEl = root.querySelector("#mgRound"), scoreEl = root.querySelector("#mgScore"), qEl = root.querySelector("#mgQ"), fbEl = root.querySelector("#mgFeedback"), nextEl = root.querySelector("#mgNext"), confirmEl = root.querySelector("#mgConfirm"), clearEl = root.querySelector("#mgClear"), loadEl = root.querySelector("#fi2Loading"), veilEl = root.querySelector("#fi2Veil"), veilMsg = root.querySelector("#fi2VeilMsg");
-    let shareGrid = [];   // one mark a round for the shared result: "1" first try, "2" second, "0" missed
+    const shareGrid = [];   // one mark a round for the shared result: "1" first try, "2" second, "0" missed
+    let dealtDay, pendingMiss = null, missPin = null;
+    const cue = root.querySelector("#fiCue"), saved = X.dailyRun("findit");
+    const reviewing = !X.gameArchiveOn() && X.gamePlayedToday("findit");
+    let mode = "play";   // view and practice never change the daily record
     let rounds = [], ri = 0, tries = 0, found = 0, firstTry = 0, lock = false, over = false, pick = null, win = null, hubRef = null, marks = [], pin = null, pickPin = null, pulse = null, disposed = false, shown = null, named = null, waiting = false, veilT = 0, veilGiveUp = 0;   // waiting: the round's map is not drawn yet (veil); named: an area round's other states, named after the reveal (stateNames); shown: an area round's rings, drawn by the window on the still renderer
     const reduced = () => prefersReducedMotion();
-    const MAXY2 = new Date().getFullYear();
     const need = [ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2cards"), ensureData("atlas2prose"), ensureData("atlas2findit"), ensureData("atlas2countries"), ensureData("atlas2places")];   // atlas2places: a world map card's country is its places (cardMapKeys, 2026-11-15)
     const fail = () => { if (!root.isConnected) return; root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>Find it could not be set up</strong><span class="dl-note">The map did not load. Check your connection and try again.</span><button class="btn" type="button" id="fi2Retry">Reload</button></div>'; const b = root.querySelector("#fi2Retry"); if (b) b.addEventListener("click", () => location.reload()); };   // the engine could not start at all (a refused bundle): a sentence, never a blank page
     Promise.all(need).then((ok) => {
       if (!root.isConnected) return;
       if (!ok.every(Boolean) || !window.AtlasEmbed) { fail(); return; }
       return window.AtlasEmbed.ensure({ host: {}, needHistory: "full" }).then((hub) => {
-        if (!root.isConnected) return; if (!hub) { fail(); return; }
-        hubRef = hub; rounds = fi2Rounds(); root._finditRounds = () => rounds.map((r) => ({ kind: r.kind, n: r.n, year: r.year })); root._finditApi = { waiting: () => waiting, names: () => namedNow.slice(), panel: (r) => revealPanel(r), win: () => win, rounds: () => rounds, round: () => ri };   // read by test-atlas-embed.js
+        if (disposed || !root.isConnected) { if (hub) window.AtlasEmbed.release(); return; }
+        if (!hub) { fail(); return; }
+        hubRef = hub; dealtDay = todayStr(); rounds = fi2Rounds(saved?.names);
+        root._finditRounds = () => rounds.map((r) => ({ kind: r.kind, n: r.n, year: r.year })); root._finditApi = { waiting: () => waiting, names: () => namedNow.slice(), panel: (r) => revealPanel(r), win: () => win, rounds: () => rounds, round: () => ri };   // read by test-atlas-embed.js
         if (!rounds.length) { route("map"); return; }
         loadEl.hidden = true;
         win = window.AtlasEmbed.view(board, {
@@ -1686,20 +1749,39 @@
         win.setHome(15, 20, 1); win.setView(15, 20, 1);
         for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
         root.querySelectorAll("[data-fi]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-fi"); if (w === "home") fly(15, 20, 1); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
-        nextEl.addEventListener("click", () => { if (over) { route("home"); return; } ri++; if (ri >= rounds.length) end(); else showRound(); });
+        nextEl.addEventListener("click", () => {
+          if (over) return route("home");
+          if (mode !== "play") return summary();
+          if (++ri >= rounds.length) end(); else showRound();
+        });
         confirmEl.addEventListener("click", commit);
         clearEl.addEventListener("click", () => { clearPick(); win.schedule(); });
         board.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); if (pick && !confirmEl.hidden) commit(); else if (!pick) tapAt({ clientX: board.getBoundingClientRect().left + board.clientWidth / 2, clientY: board.getBoundingClientRect().top + board.clientHeight / 2 }); } });
-        mgEl.hidden = false; verifyAreas(); showRound();
+        // Save only outcomes and the one outstanding miss. Rebuild the score from the
+        // marks, including a fifth answer saved before "See your score" was pressed.
+        const held = reviewing ? saved.marks : X.gameProgress("findit") || [];
+        for (const mark of held.slice(0, rounds.length)) {
+          if (mark !== "0" && mark !== "1" && mark !== "2") {
+            if (mark && typeof mark.miss === "string") pendingMiss = mark;
+            break;
+          }
+          shareGrid.push(mark);
+          if (mark !== "0") found++;
+          if (mark === "1") firstTry++;
+        }
+        ri = shareGrid.length;
+        mgEl.hidden = false;
+        if (ri === rounds.length) end();
+        else { verifyAreas(); showRound(); }
       });
     }).catch(() => { if (!disposed) fail(); });
-    new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
+    watchBoard(board, () => { disposed = true; endWait(); if (win) win.stop(); });
     // ---- the board ----
     const roundNow = () => rounds[ri] || null;
     function specNow() {
       const r = roundNow(), area = r && r.kind === "area";
       const hl = []; for (const m of marks) if (m.ids && m.ids.length) hl.push({ ids: m.ids, rgb: m.tint.rgb, a: m.tint.a, exact: true, line: m.tint.line || "rgba(" + m.tint.rgb.join(",") + ",1)", lineWidth: 2.6, glow: m.tint.glow || "rgba(" + m.tint.rgb.join(",") + ",0.7)", glowBlur: 9 });
-      return { layers: { borders: true, provinces: false, peoples: area ? "all" : "off", flat: area }, year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
+      return { layers: gameLayers(X, area), year: area ? r.shown : undefined, highlights: hl, game: true };   // `game`: the board keeps the slot colours until a pick (atlas-embed.js setSpot)
     }
     let flyId = 0;   // a reader who touches the board mid-flight takes it over: the flight stops
     function fly(lon, lat, zoom) {
@@ -1715,12 +1797,16 @@
         for (const rg of shown.rings) { let pen = false; for (const q of rg) { const p = api.project(q[0], q[1]); if (p[2] < 0) { pen = false; continue; } if (pen) ctx.lineTo(p[0], p[1]); else { ctx.moveTo(p[0], p[1]); pen = true; } } }
         ctx.fillStyle = "rgba(" + shown.tint.rgb.join(",") + "," + shown.tint.a + ")"; ctx.strokeStyle = "rgba(" + shown.tint.rgb.join(",") + ",1)"; ctx.lineWidth = 2; ctx.fill("evenodd"); ctx.stroke(); ctx.restore();
       }
+      if (missPin) {
+        const p = api.project(missPin[0], missPin[1]);
+        if (p[2] >= 0) { ring(p[0], p[1], 6, "#ffffff", 5); ring(p[0], p[1], 6, RED, 3); }
+      }
       if (pickPin) { const p = api.project(pickPin[0], pickPin[1]); if (p[2] >= 0) {   // the pick where there is no region to light (a place round, a tap on no state of the year): the selection's gold, its tint, its glow
         ctx.save(); ctx.fillStyle = "rgba(" + SEL.rgb + "," + SEL.fillA + ")"; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.fill();
         ctx.strokeStyle = "rgba(" + SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.moveTo(p[0] - 15, p[1]); ctx.lineTo(p[0] - 5, p[1]); ctx.moveTo(p[0] + 5, p[1]); ctx.lineTo(p[0] + 15, p[1]); ctx.moveTo(p[0], p[1] - 15); ctx.lineTo(p[0], p[1] - 5); ctx.moveTo(p[0], p[1] + 5); ctx.lineTo(p[0], p[1] + 15); ctx.stroke(); ctx.restore(); } }
       if (pin) { const p = api.project(pin.lon, pin.lat); if (p[2] >= 0) { ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, Math.PI * 2); ctx.fillStyle = pin.col; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.font = "600 13px system-ui, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.lineWidth = 3; ctx.strokeStyle = "rgba(255,255,255,0.94)"; ctx.strokeText(pin.name, p[0] + 11, p[1]); ctx.fillStyle = "#221808"; ctx.fillText(pin.name, p[0] + 11, p[1]); } }
       if (named) stateNames(st, api, ctx);
-      if (pulse) { const k = reduced() ? 0.5 : Math.min(1, (performance.now() - pulse.t0) / 900); const p = api.project(pulse.lon, pulse.lat); if (p[2] >= 0) ring(p[0], p[1], 8 + 36 * k, pulse.col.replace(/1\)$/, (1 - k).toFixed(2) + ")"), 3); if (k < 1) { win.schedule(); } else pulse = null; }
+      if (pulse) { const k = reduced() ? 0.5 : Math.min(1, (performance.now() - pulse.t0) / 900); const p = api.project(pulse.lon, pulse.lat); if (p[2] >= 0) ring(p[0], p[1], 8 + 36 * k, pulse.col.replace(/1\)$/, (1 - k).toFixed(2) + ")"), 3); if (k < 1) { if (!reduced()) win.schedule(); } else pulse = null; }
       ctx.restore();
     }
     /* AFTER THE REVEAL, EVERY OTHER STATE OF THE YEAR IS NAMED (Nov 2026, on request: "once an answer has been revealed for a question, all the other states on the map of that year should show their
@@ -1769,7 +1855,7 @@
       let chain = Promise.resolve();
       rounds.forEach((r0, i) => {
         if (r0.kind !== "area") return;
-        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r).then((ok) => {
+        const chk = () => { const r = rounds[i]; if (!r || r.sound || disposed) return; return fi2AreaSound(hubRef, r, () => disposed).then((ok) => {
           if (disposed) return; if (ok) { r.sound = true; return; }
           const alt = rounds.spare && rounds.spare(); if (!alt) { r.sound = true; return; }   // nothing left to deal: keep it rather than lose the round
           rounds[i] = alt; return chk();
@@ -1781,7 +1867,9 @@
     // ---- the game (rules, scoring and wording as v1's) ----
     function clearPick() { pick = null; pickPin = null; marks = marks.filter((m) => !m.pick); confirmEl.hidden = true; clearEl.hidden = true; }
     function showRound() {
-      const r = rounds[ri];
+      const r = roundNow();
+      fbEl.replaceChildren();
+      missPin = null; cue.textContent = ""; cue.hidden = false;
       if (r.kind === "area" && !r.sound) {   // its check (verifyAreas, begun at the deal) has not answered yet: the veil until it does
         tries = 0; lock = true; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick(); fbEl.hidden = true; nextEl.hidden = true;
         roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found"; qEl.textContent = "…";
@@ -1790,10 +1878,26 @@
         return;
       }
       tries = 0; lock = false; pulse = null; marks = []; pin = null; shown = null; named = null; namedNow = []; clearPick();
-      roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = found + " found";
+      roundEl.textContent = mode === "play" ? "Round " + (ri + 1) + " / " + rounds.length : mode === "practice" ? "Practice · Unscored" : "Map review";
+      scoreEl.textContent = mode === "play" ? found + " found" : "";
+      const rule = r.kind === "entity" ? "Tap inside the country" : r.kind === "area" ? "Tap inside the historical borders"
+        : fi2WaterRings(r.n) ? "Tap in the water or within " + FI2_WATER_SLACK_KM + " km of its edge" : "Tap within " + r.tol + " km";
+      cue.textContent = rule + " · Two tries";
       qEl.innerHTML = r.kind === "area" ? "Find <b>" + esc(r.n) + "</b> — as it stood in " + fi2Year(r.shown) : (r.kind === "point" && r.cap ? "Find the city of <b>" + esc(r.n) + "</b>" : "Find <b>" + esc(fi2Name(r.n)) + "</b>") + " on today's map";
       cart.textContent = r.kind === "area" ? "FULL ATLAS · " + fi2Year(r.shown) : "TODAY";
       fbEl.hidden = true; nextEl.hidden = true;
+      if (pendingMiss) {
+        if (pendingMiss.miss === r.n) {
+          const ids = pendingMiss.ids;
+          if (Array.isArray(ids) && ids.length && ids.every((id) => typeof id === "string")) marks.push({ ids, tint: TINT.miss });
+          showMiss(pendingMiss.km, pendingMiss.ll);
+        }
+        pendingMiss = null;
+      }
+      if (mode === "view") {
+        reveal(r, shareGrid[ri] !== "0");
+        return;
+      }
       fly(15, 20, 1);   // every round starts on the whole earth: flying to an area round's state gave the answer away (Nov 2026, on request)
       startWait(r.kind === "area" ? "Drawing the world of " + fi2Year(r.shown) + "…" : "Drawing today’s map…");
       win.schedule();
@@ -1824,6 +1928,50 @@
       confirmEl.textContent = "Guess"; confirmEl.hidden = false; clearEl.hidden = false; sfx("click"); win.schedule();   // one full frame: the fill, its outline and its glow arrive together (Nov 2026, on request: a fast fills-only frame first left the outline a beat behind)
     }
     function edgeKm(rings, lon, lat) { let best = Infinity; for (const ring of rings) for (const q of ring) { const d = fi2Hav(lon, lat, q[0], q[1]); if (d < best) best = d; } return best; }
+    function checkpoint(miss) {
+      if (mode === "play" && todayStr() === dealtDay) {
+        X.setGameProgress("findit", miss ? shareGrid.concat(miss) : shareGrid,
+          { names: rounds.slice(0, ri + 1).map((r) => r.n) });
+      }
+    }
+    // Use real Atlas label points as orientation aids. A historical territory
+    // may span several modern states, so never claim the point is its border.
+    function landmark(r, clue = false) {
+      const centre = fi2Target(r);
+      if (!centre) return "";
+      const world = window.ATLAS_CARD_FACES.layers.world;
+      let nearest = "", best = Infinity;
+      for (const [name, face] of Object.entries(world)) {
+        if (name === r.n || (!face[1] && !face[2]) || (clue && face[7] < 30)) continue;
+        const d = fi2Hav(centre[0], centre[1], face[1], face[2]);
+        // Use a wider reference on the second try than at the reveal.
+        if (clue && (d < 600 || d > 1800)) continue;
+        if (d < best) { best = d; nearest = name; }
+      }
+      if (!nearest) return "";
+      if (clue) return "Look within about 1,800 km of modern " + fi2Name(nearest) + ".";
+      return (best <= 1500 ? "Nearby on today’s map" : "Closest country label") + " · " + fi2Name(nearest);
+    }
+    function showMiss(km, ll) {
+      tries = 1;
+      missPin = Array.isArray(ll) && ll.length === 2 && ll.every(Number.isFinite) ? ll : null;
+      const r = roundNow(), target = fi2Target(r);
+      cue.textContent = "";
+      if (missPin && Number.isFinite(km) && km <= 500) {
+        const zoom = document.createElement("button");
+        zoom.type = "button"; zoom.className = "btn ghost"; zoom.textContent = "Zoom to my guess";
+        zoom.addEventListener("click", () => {
+          fly(missPin[0], missPin[1], Math.max(win.st.zoom, Math.min(20, 2400 / Math.max(1, km))));
+        });
+        cue.appendChild(zoom);
+      } else if (target) {
+        cue.textContent = landmark(r, true) || ("Look " + (target[1] >= 0 ? "north" : "south") + " of the equator, " +
+          (target[0] >= 0 ? "east" : "west") + " of the prime meridian.");
+      }
+      const prefix = r.kind === "entity" ? "Its map label is " : "";
+      fbEl.textContent = (Number.isFinite(km) ? prefix + Math.round(km).toLocaleString("en-US") + " km away — " : "Not there — ") + "one more try!";
+      fbEl.hidden = false;
+    }
     function commit() {
       const r = roundNow(); if (!r || over || lock || !pick) return;
       const ll = pick.ll, ids = pick.ids, country = pick.country; clearPick();
@@ -1843,26 +1991,40 @@
         const t = targetIds(r); correct = !!country && t.indexOf(country) >= 0;
         if (!correct) { const c = fi2Target(r); if (c) distKm = fi2Hav(ll[0], ll[1], c[0], c[1]); }
       }
-      if (correct) { found++; if (tries === 0) firstTry++; sfx("good"); reveal(r, true); return; }
+      if (correct) {
+        if (mode === "play") { found++; if (tries === 0) firstTry++; }
+        sfx("good"); reveal(r, true); return;
+      }
       if (r.kind === "entity" && country && !marks.some((m) => m.ids[0] === country)) marks.push({ ids: [country], tint: TINT.miss });
       if (r.kind === "area") { const s = ids.filter((id) => /^(pol|ext):/.test(id) && targetIds(r).indexOf(id) < 0); if (s.length) marks.push({ ids: s, tint: TINT.miss }); }
-      if (tries === 0) { tries = 1; sfx("bad"); fbEl.textContent = (distKm != null ? Math.round(distKm).toLocaleString("en-US") + " km away — " : "Not there — ") + "one more try!"; fbEl.hidden = false; win.schedule(); }
-      else { sfx("bad"); reveal(r, false); }
+      if (tries === 0) {
+        checkpoint({ miss: r.n, km: distKm, ll, ids: marks.length ? marks[0].ids : [] });
+        showMiss(distKm, ll); sfx("bad"); win.schedule();
+      } else { sfx("bad"); reveal(r, false); }
     }
     function fi2Target(r) { if (r.kind !== "entity") return [r.lon, r.lat]; const L = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.layers.world, g = L && L[r.n]; return g ? [g[1], g[2]] : null; }
     function reveal(r, ok) {
       lock = true; clearPick();
-      shareGrid[ri] = ok ? (tries === 0 ? "1" : "2") : "0";
+      if (mode === "play") {
+        shareGrid[ri] = ok ? (tries === 0 ? "1" : "2") : "0";
+        checkpoint();
+      }
+      cue.textContent = landmark(r);
       const tgt = fi2Target(r), tint = ok ? TINT.found : TINT.answer, col = ok ? GREEN : GOLD;
       if (r.kind === "entity") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); }
       else if (r.kind === "area") { const t = targetIds(r); if (t.length) marks.push({ ids: t, tint }); else if (hubRef && hubRef.canvas2d && r.rings) shown = { rings: r.rings, tint }; named = { year: r.shown, skip: new Set(t), states: null, rows: null, asked: "" }; }
       else { pin = { lon: r.lon, lat: r.lat, name: r.n, col }; }
       pulse = { lon: tgt ? tgt[0] : r.lon, lat: tgt ? tgt[1] : r.lat, t0: performance.now(), col };
-      if (tgt) fly(tgt[0], tgt[1], Math.max(win.st.zoom, r.kind === "point" ? 2.8 : 1.5));
+      if (tgt) fly(tgt[0], tgt[1], Math.max(mode === "view" ? 1 : win.st.zoom, r.kind === "point" ? 2.8 : 1.5));
       fbEl.textContent = ok ? (tries === 0 ? "Found it — first try!" : "Found it!") : "It was here."; fbEl.hidden = false;
-      scoreEl.textContent = found + " found";
-      revealPanel(r);
-      nextEl.textContent = ri + 1 >= rounds.length ? "See your score" : "Next round"; nextEl.hidden = false; win.schedule();
+      if (mode === "play") {
+        scoreEl.textContent = found + " found";
+        revealPanel(r);
+      } else if (mode === "view") {
+        fbEl.textContent = ok ? (shareGrid[ri] === "1" ? "Found on the first try." : "Found on the second try.") : "Missed in today’s game.";
+      }
+      nextEl.textContent = mode !== "play" ? "Back to results" : ri + 1 >= rounds.length ? "See your score" : "Next round";
+      nextEl.hidden = false; win.schedule();
     }
     /* THE REVEAL PANEL IS GONE (Oct 2026, on request: "remove this whole window/section for all questions/answers"): a round now ends on the question's own card — "Found it", and the Next button. What stays is the bookkeeping the panel
        did on the way: finding a country for the first time still records it as discovered on the reader's Atlas (`study.discover`, the same `placesSeen` register), silently. */
@@ -1872,16 +2034,41 @@
       if (r.kind === "entity" && SU && SU.discover) { try { SU.discover(r.n); } catch (e) { /* a failed record must not stop the round */ } }
     }
     function end() {
-      over = true; const n = rounds.length, perfect = n >= 5 && found >= n;
-      markGamePlayed("findit", perfect, found, n); save(); checkAchievements();
+      const record = !reviewing && todayStr() === dealtDay && !X.gameArchiveOn();
+      if (record) {
+        markGamePlayed("findit", found === rounds.length && found >= 5, found, rounds.length);
+        X.setGameProgress("findit", null, { marks: shareGrid.slice(), names: rounds.map((r) => r.n) });
+      }
+      summary();
+      if (record) X.dailyAchievements(mgEl);
+    }
+    function summary() {
+      over = true; lock = true; cue.hidden = true; ri = rounds.length;
+      marks = []; pin = missPin = pulse = shown = named = null;
+      fly(15, 20, 1);
+      const n = rounds.length, perfect = n >= 5 && found >= n;
       roundEl.textContent = "Done!"; scoreEl.textContent = "";
       qEl.innerHTML = "<b>" + found + " / " + n + "</b> found" + (perfect ? " — perfect!" : ".");
       const fiNext = X.gameNextLine ? X.gameNextLine("Come back tomorrow for five new places.") : "Come back tomorrow for five new places.";
       fbEl.innerHTML = esc((firstTry < found ? firstTry + " of them on the first try. " : "") + fiNext) +
         (X.gameShareHTML ? X.gameShareHTML("findit", found, n, rounds.map((_, i) => shareGrid[i] || "0").join("")) : ""); fbEl.hidden = false;
+      const recap = rounds.map((r, i) => {
+        const name = reviewing ? saved.names[i] : r.n;
+        const changed = name !== r.n;
+        const what = shareGrid[i] === "0" ? "Missed" : shareGrid[i] === "1" ? "First try" : "Second try";
+        return `<li><span><b>${esc(fi2Name(name))}</b><small>${what}${!changed && r.kind === "area" ? " · " + fi2Year(r.shown) : ""}</small></span>
+          ${changed ? "Map changed" : `<button class="btn ghost" type="button" data-place="${i}" aria-label="View ${esc(fi2Name(name))}">View</button>` +
+            (shareGrid[i] === "0" ? `<button class="btn ghost" type="button" data-place="${i}" data-practice aria-label="Practise ${esc(fi2Name(name))}">Practise</button>` : "")}</li>`;
+      }).join("");
+      fbEl.insertAdjacentHTML("afterbegin", '<ol class="map-recap">' + recap + '</ol>');
+      fbEl.insertAdjacentHTML("beforeend", X.dailyNextHTML());
+      fbEl.querySelectorAll("[data-place]").forEach((btn) => btn.addEventListener("click", () => {
+        ri = Number(btn.dataset.place);
+        over = false; mode = btn.hasAttribute("data-practice") ? "practice" : "view";
+        showRound();
+      }));
       nextEl.textContent = "Back to Home"; nextEl.hidden = false;
     }
-    void MAXY2;
     }
     run(rootEl);
   }
@@ -1949,12 +2136,13 @@
           <div class="mg-card">
             <div class="mg-head"><span class="mg-round" id="hfRound"></span><span class="mg-score" id="hfScore"></span></div>
             <div class="mg-q" id="hfQ"></div>
+            <div class="game-cue" id="hfCue"></div>
             <form class="hf-form" id="hfForm" novalidate>
               <label class="hf-field"><input class="hf-input" id="hfIn" type="number" inputmode="numeric" min="1" step="any" autocomplete="off" aria-label="Your guess, in ${unitWord}" placeholder="Your guess"><span class="hf-unit" aria-hidden="true">${unit}</span></label>
               <button class="btn mg-confirm" id="hfGo" type="submit">Guess</button>
             </form>
             <div class="mg-feedback" id="hfFb" role="status" aria-live="polite" hidden></div>
-            <div class="mg-acts"><button class="btn mg-next" id="hfNext" type="button" hidden></button></div>
+            <div class="mg-acts"><button class="btn block mg-next" id="hfNext" type="button" hidden></button></div>
           </div>
         </div>
         <div class="data-loading fi2-loading" id="hfLoading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five distances</strong></div>
@@ -1962,6 +2150,11 @@
     const $ = (s) => root.querySelector(s);
     const board = $("#hfBoard"), gameEl = $("#hfGame"), roundEl = $("#hfRound"), scoreEl = $("#hfScore"), qEl = $("#hfQ"), formEl = $("#hfForm"), inEl = $("#hfIn"), fbEl = $("#hfFb"), nextEl = $("#hfNext"), loadEl = $("#hfLoading");
     let rounds = [], ri = 0, results = [], answered = false, over = false, win = null, disposed = false, arc = null, flyId = 0;
+    const day = X.todayStr(), saved = X.dailyRun("howfar");
+    const reviewing = !X.gameArchiveOn() && X.gamePlayedToday("howfar");
+    const guesses = saved ? saved.guesses.slice() : [];
+    let practice = false, currentHit = false;
+    const cue = $("#hfCue");
     const fail = () => { if (!root.isConnected) return; root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>How far? could not be set up</strong><span class="dl-note">The map did not load. Check your connection and try again.</span><button class="btn" type="button" id="hfRetry">Reload</button></div>'; const b = root.querySelector("#hfRetry"); if (b) b.addEventListener("click", () => location.reload()); };
     Promise.all([ensureData("atlas2"), ensureData("atlas2embed"), ensureData("atlas2gaz")]).then((ok) => {
       if (!root.isConnected) return;
@@ -1970,20 +2163,25 @@
       if (rounds.length < HF_ROUNDS) { fail(); return; }
       root._howfarApi = { rounds: () => rounds.map((r) => ({ a: r.a.n, b: r.b.n, km: r.km })), round: () => ri, win: () => win };   // read by the suite
       return window.AtlasEmbed.ensure({ host: {} }).then((hub) => {
-        if (!root.isConnected) return; if (!hub) { fail(); return; }
+        if (disposed || !root.isConnected) { if (hub) window.AtlasEmbed.release(); return; }
+        if (!hub) { fail(); return; }
         loadEl.hidden = true;
-        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: { borders: true, provinces: false, peoples: "off" }, highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
+        win = window.AtlasEmbed.view(board, { zmin: 0.6, zmax: 400, spec: () => ({ layers: gameLayers(X), highlights: [], game: true }), draw: (st, api, ctx) => overlay(api, ctx), minDrag: 6 });
         for (const t of ["pointerdown", "wheel", "keydown"]) board.addEventListener(t, () => { flyId++; }, { passive: true });
         root.querySelectorAll("[data-hf]").forEach((b) => b.addEventListener("click", () => { const w = b.getAttribute("data-hf"); if (w === "home") frame(true); else win.zoomBy(w === "in" ? 1.45 : 1 / 1.45); }));
         formEl.addEventListener("submit", (e) => { e.preventDefault(); commit(); });
-        nextEl.addEventListener("click", () => { if (over) { route("home"); return; } ri++; if (ri >= rounds.length) end(); else showRound(); });
-        const held = (X.gameProgress && X.gameProgress("howfar")) || [];   // A ROUND ANSWERED STAYS ANSWERED: a run left half way resumes where it stopped
+        nextEl.addEventListener("click", () => {
+          if (over) return route("home");
+          if (practice) return summary();
+          if (++ri >= rounds.length) end(); else showRound();
+        });
+        const held = reviewing ? saved.results : X.gameProgress("howfar") || [];   // A ROUND ANSWERED STAYS ANSWERED: a run left half way resumes where it stopped
         results = held.slice(0, rounds.length); ri = results.length;
         gameEl.hidden = false;
         if (ri >= rounds.length) end(); else showRound();
       });
     }).catch(() => { if (!disposed) fail(); });
-    new MutationObserver(() => { if (!root.isConnected) { disposed = true; if (win) win.stop(); } }).observe(document.body, { childList: true, subtree: true });
+    watchBoard(board, () => { disposed = true; if (win) win.stop(); });
     const won = () => results.filter(Boolean).length;
     /* the view that shows the whole line in the board's FREE area, above the card: zoomed so each end sits at 0.36 of that area's short side from the line's midpoint (the globe's radius is
        0.46 × the board's short side × zoom, and an end lies radius × sin(half the arc) from the midpoint), and the centre moved south so the midpoint stands in the middle of the free area */
@@ -1995,7 +2193,7 @@
       return { lon: mid[0], lat: Math.max(-85, Math.min(85, mid[1] - offPx * degPx)), zoom };
     }
     function frame(animate) {
-      const r = rounds[ri]; if (!r || !win) return; const f = fitOf();
+      const r = rounds[ri]; if (!r || !win || !arc) return; const f = fitOf();
       if (!animate || prefersReducedMotion()) { win.setView(f.lon, f.lat, f.zoom); return; }
       const my = ++flyId, s = win.st, from = { lon: s.lon, lat: s.lat, zoom: s.zoom }; let dl = f.lon - from.lon; if (dl > 180) dl -= 360; else if (dl < -180) dl += 360;
       const t0 = performance.now(), D = 700; const step = (t) => { if (disposed || my !== flyId) return; const k = Math.min(1, (t - t0) / D), e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; win.setView(from.lon + dl * e, from.lat + (f.lat - from.lat) * e, from.zoom * Math.pow(f.zoom / from.zoom, e), { fast: k < 1 }); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step);
@@ -2005,7 +2203,7 @@
       ctx.save(); ctx.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
       const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16);
       const dark = isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128;   // the theme's paper, as the card windows read it
-      const ink = answered ? (results[ri] ? (dark ? "#7fd39a" : "#2a8a4e") : (dark ? "#f3aca5" : "#a6261d")) : (dark ? "#f3aca5" : "#a6261d"), halo = dark ? "rgba(16,14,10,0.9)" : "rgba(255,255,255,0.92)", text = dark ? "#f4efe4" : "#1d160a";
+      const ink = answered ? (currentHit ? (dark ? "#7fd39a" : "#2a8a4e") : (dark ? "#f3aca5" : "#a6261d")) : (dark ? "#f3aca5" : "#a6261d"), halo = dark ? "rgba(16,14,10,0.9)" : "rgba(255,255,255,0.92)", text = dark ? "#f4efe4" : "#1d160a";
       const segs = []; let cur = null;
       for (const q of arc.pts) { const p = api.project(q[0], q[1]); if (!p || p[2] < 0) { cur = null; continue; } if (!cur) { cur = []; segs.push(cur); } cur.push(p); }
       const path = () => { ctx.beginPath(); for (const s of segs) s.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); };
@@ -2014,8 +2212,13 @@
       path(); ctx.strokeStyle = ink; ctx.lineWidth = 2.6; ctx.stroke();
       const label = (txt, x, y, side, bold) => {
         ctx.font = (bold ? "700 " : "600 ") + "13px system-ui, sans-serif"; ctx.textBaseline = "middle";
-        const w = ctx.measureText(txt).width, right = side === "auto" ? x + 12 + w < api.cw - 8 : side === "right";
-        const tx = right ? x + 11 : x - 11; ctx.textAlign = right ? "left" : "right";
+        const w = ctx.measureText(txt).width;
+        const outward = side === "right" ? x + 11 : x - 11 - w;
+        const tx = Math.max(8, Math.min(api.cw - 8 - w, outward));
+        // When the name will not fit outside its dot, lift it off the line.
+        if (tx !== outward) y += y < 30 ? 18 : -18;
+        y = Math.max(12, Math.min(api.ch - 12, y));
+        ctx.textAlign = "left";
         ctx.lineWidth = 3.2; ctx.strokeStyle = halo; ctx.strokeText(txt, tx, y); ctx.fillStyle = text; ctx.fillText(txt, tx, y);
       };
       const ends = [r.a, r.b].map((e) => ({ e, p: api.project(e.lon, e.lat) }));
@@ -2028,10 +2231,22 @@
       if (answered) { const m = arc.pts[Math.floor(arc.pts.length / 2)], p = api.project(m[0], m[1]); if (p && p[2] >= 0) { ctx.textAlign = "center"; ctx.font = "700 14px system-ui, sans-serif"; ctx.textBaseline = "bottom"; const t = fmt(r.km); ctx.lineWidth = 3.4; ctx.strokeStyle = halo; ctx.strokeText(t, p[0], p[1] - 8); ctx.fillStyle = text; ctx.fillText(t, p[0], p[1] - 8); } }
       ctx.restore();
     }
+    // The full track spans the longest normal route. Extend both tracks
+    // together for a longer guess, preserving the ratio on the reveal.
+    const distanceBar = (label, km, scale = 12500) =>
+      `<div class="hf-bar"><span>${label}</span><meter min="0" max="${scale}" value="${km}" aria-label="${label} ${fmt(km)}"></meter><b>${fmt(km)}</b></div>`;
     const placeHTML = (e) => "<b>" + esc(e.n) + "</b>" + (e.country ? ' <span class="hf-country">(' + esc(e.country) + ")</span>" : "");
     function showRound() {
+      fbEl.replaceChildren();
       const r = rounds[ri]; answered = false; arc = hfArc(r.a, r.b, Math.max(24, Math.ceil(r.km / 120)));
-      roundEl.textContent = "Round " + (ri + 1) + " / " + rounds.length; scoreEl.textContent = won() + " won";
+      roundEl.textContent = practice ? "Practice · Unscored" : "Round " + (ri + 1) + " / " + rounds.length;
+      scoreEl.textContent = practice ? "" : won() + " won";
+      cue.hidden = false;
+      cue.textContent = "One guess · Within 10% to win";
+      if (ri > 0) {
+        const last = rounds[ri - 1];
+        cue.insertAdjacentHTML("beforeend", `<div class="hf-reference">Previous route · ${esc(last.a.n)} to ${esc(last.b.n)}${distanceBar("Actual", last.km)}</div>`);
+      }
       qEl.innerHTML = "How far is it from " + placeHTML(r.a) + " to " + placeHTML(r.b) + " in a straight line?";
       formEl.hidden = false; inEl.value = ""; inEl.disabled = false; fbEl.hidden = true; nextEl.hidden = true;
       frame(ri > 0 || results.length > 0); win.schedule();
@@ -2041,25 +2256,60 @@
       const r = rounds[ri]; if (!r || answered || over) return;
       const g = parseFloat(String(inEl.value).replace(/,/g, ""));
       if (!isFinite(g) || g <= 0) { fbEl.textContent = "Type a distance in " + unitWord + " first."; fbEl.hidden = false; inEl.focus(); return; }
-      const gKm = imperial ? g * HF_KM_PER_MI : g, off = (gKm - r.km) / r.km, ok = Math.abs(off) <= HF_MARGIN;
-      answered = true; results[ri] = ok; inEl.disabled = true; formEl.hidden = true;
-      if (X.setGameProgress) X.setGameProgress("howfar", results.slice(0, ri + 1));
+      const gKm = imperial ? g * HF_KM_PER_MI : g, off = (gKm - r.km) / r.km;
+      const ok = gKm >= r.km * (1 - HF_MARGIN) && gKm <= r.km * (1 + HF_MARGIN);
+      answered = true; currentHit = ok; inEl.disabled = true; formEl.hidden = true;
+      cue.hidden = true;
+      if (!practice) {
+        results[ri] = ok;
+        guesses[ri] = gKm;
+        if (day === X.todayStr()) X.setGameProgress("howfar", results, { results: results.slice(), guesses: guesses.slice() });
+      }
       sfx(ok ? "good" : "bad");
       const raw = Math.abs(off) * 100, pct = raw < 20 ? Math.round(raw * 10) / 10 : Math.round(raw);   // a tenth near the edge, so 9.5 % never reads as the "10%" it beat
-      fbEl.innerHTML = "It is <b>" + esc(fmt(r.km)) + "</b>. You guessed <b class='hf-guess " + (ok ? "ok" : "no") + "'>" + esc(fmt(gKm)) + "</b> — " + (pct === 0 || fmt(gKm) === fmt(r.km) ? "spot on" : pct + "% " + (off > 0 ? "over" : "under")) + ". " + (ok ? "Within 10% — round won!" : "Outside 10% — round lost.");
-      fbEl.hidden = false; scoreEl.textContent = won() + " won";
-      nextEl.textContent = ri + 1 >= rounds.length ? "See your score" : "Next round"; nextEl.hidden = false; nextEl.focus({ preventScroll: true });
+      const error = !ok && pct === 10 ? "just over 10% " + (off > 0 ? "high" : "low")
+        : fmt(gKm) === fmt(r.km) ? "spot on" : (pct || "less than 0.1") + "% " + (off > 0 ? "over" : "under");
+      fbEl.innerHTML = "It is <b>" + esc(fmt(r.km)) + "</b>.<br>" +
+        "You guessed <b class='hf-guess " + (ok ? "ok" : "no") + "'>" + esc(fmt(gKm)) + "</b> — " + error + ".<br>" +
+        (ok ? "Within 10% — round won!" : "Outside the margin. Round lost.");
+      const scale = Math.max(12500, gKm);
+      fbEl.insertAdjacentHTML("beforeend", distanceBar("Actual", r.km, scale) + distanceBar("Guess", gKm, scale));
+      fbEl.hidden = false; scoreEl.textContent = practice ? "" : won() + " won";
+      nextEl.textContent = practice ? "Back to results" : ri + 1 >= rounds.length ? "See your score" : "Next round";
+      nextEl.hidden = false; nextEl.focus({ preventScroll: true });
       frame(true); win.schedule();
     }
     function end() {
-      over = true; arc = null; const n = rounds.length, s = won(), perfect = n >= HF_ROUNDS && s >= n;
-      markGamePlayed("howfar", perfect, s, n); if (X.setGameProgress) X.setGameProgress("howfar", null); save(); checkAchievements();
+      if (!reviewing && !X.gameArchiveOn() && day === X.todayStr()) {
+        markGamePlayed("howfar", won() === HF_ROUNDS, won(), rounds.length);
+        X.setGameProgress("howfar", null);
+      }
+      summary();
+      if (!reviewing && !X.gameArchiveOn() && day === X.todayStr()) X.dailyAchievements(gameEl);
+    }
+    function summary() {
+      over = true; arc = null; ++flyId; cue.hidden = true;
+      const n = rounds.length, s = won(), perfect = n >= HF_ROUNDS && s >= n;
       roundEl.textContent = "Done!"; scoreEl.textContent = "";
       qEl.innerHTML = "<b>" + s + " / " + n + "</b> within 10%" + (perfect ? " — perfect!" : ".");
       const hfNext = X.gameNextLine ? X.gameNextLine("Come back tomorrow for five new distances.") : "Come back tomorrow for five new distances.";
-      formEl.hidden = true; fbEl.innerHTML = esc(hfNext) +
+      const errors = rounds.flatMap((r, i) => Number.isFinite(guesses[i]) ? [{ i, off: (guesses[i] - r.km) / r.km }] : []);
+      const wide = errors.filter(({ i }) => fmt(guesses[i]) !== fmt(rounds[i].km));
+      const high = wide.filter((e) => e.off > 0).length, low = wide.length - high;
+      const trend = [high && high + " high", low && low + " low", errors.length > wide.length && (errors.length - wide.length) + " spot on"].filter(Boolean).join(" · ");
+      const best = errors.sort((a, b) => Math.abs(a.off) - Math.abs(b.off))[0];
+      const recap = rounds.map((r, i) => `<li><span><b>${results[i] ? '<span class="hf-mark ok">✓</span>' : '<span class="hf-mark no">✗</span>'} ${esc(r.a.n)} – ${esc(r.b.n)}</b>
+        <small>${fmt(r.km)}${Number.isFinite(guesses[i]) ? " · You guessed " + fmt(guesses[i]) : ""}${best?.i === i ? " · Closest" : ""}</small></span>
+        ${results[i] ? "" : `<button class="btn ghost" type="button" data-hf-retry="${i}" aria-label="Practise ${esc(r.a.n)} to ${esc(r.b.n)}">Practise</button>`}</li>`).join("");
+      formEl.hidden = true; fbEl.innerHTML = trend +
+        '<ol class="map-recap">' + recap + '</ol>' + esc(hfNext) +
         (X.gameShareHTML ? X.gameShareHTML("howfar", s, n, rounds.map((_, i) => (results[i] ? "1" : "0")).join("")) : ""); fbEl.hidden = false;
       nextEl.textContent = "Back to Home"; nextEl.hidden = false;
+      fbEl.insertAdjacentHTML("beforeend", X.dailyNextHTML());
+      fbEl.querySelectorAll("[data-hf-retry]").forEach((btn) => btn.addEventListener("click", () => {
+        practice = true; over = false; ri = Number(btn.dataset.hfRetry);
+        showRound();
+      }));
       if (win) { win.setView(15, 20, 1); win.schedule(); }
     }
   }

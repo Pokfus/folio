@@ -34,6 +34,8 @@
   function cardById(id) {
     const direct = CARD_BY_ID[id] || UCARDS[id];
     if (direct) return direct;
+    const source = derivativeSource(id);
+    if (source !== id) return derivativeCard(id, source);
     const base = uCardBaseId(id);
     const note = base === id ? null : UCARDS[base];
     if (!note) return null;
@@ -105,15 +107,24 @@
      A signed year is still just a number (-3300000 = 3.3 Mya); these helpers only read and write it. */
   const DEEP_MAG = { thousand: 1e3, k: 1e3, ka: 1e3, kya: 1e3, kyr: 1e3, million: 1e6, m: 1e6, mn: 1e6, ma: 1e6, mya: 1e6, myr: 1e6, billion: 1e9, b: 1e9, ga: 1e9, gya: 1e9, gyr: 1e9, bya: 1e9 };
   const deepNum = (s) => parseFloat(String(s).replace(/,/g, ""));
+  // Only a count of individual years uses a dot as a thousands separator.
+  // In "4.568 billion years ago" the dot is still a decimal point.
+  function ageCount(s, scale = 1) {
+    if (scale !== 1) return deepNum(s) * scale;
+    return deepNum(s.replace(/^([+-]?\d{1,3})\.(\d{3})$/, "$1$2"));
+  }
+  function yearsAgo(n) {
+    return n.toLocaleString("de-DE") + " years ago";
+  }
   // a signed year written for a human. Deep time gets its own units so a sort key stays readable, and
   // every form below parses back through parseChronoYear \u2014 the editor's chronology field round-trips.
   function yearLabel(y) {
     if (y == null || isNaN(y)) return "";
     if (y >= 0) return y + " CE";
     const a = -y, trim = (n) => String(Math.round(n * 1000) / 1000);
-    if (a >= 1e9) return trim(a / 1e9) + " Gya";
-    if (a >= 1e6) return trim(a / 1e6) + " Mya";
-    if (a >= 1e4) return trim(a / 1e3) + " kya";
+    if (a >= 1e9) return trim(a / 1e9) + " billion years ago";
+    if (a >= 1e6) return trim(a / 1e6) + " million years ago";
+    if (a >= 1e4) return yearsAgo(a);
     return a + " BCE";
   }
   // every signed year mentioned in a card's answer term (BCE negative, CE positive)
@@ -125,17 +136,18 @@
       .replace(/\s+/g, " ").replace(_SY_DASH, "-").trim();
     const years = [];
     // deep time first, consumed as it matches so the BCE/CE rules below can't re-read its digits.
-    // A range's units carry leftwards only when the first number is small and ungrouped: "3.3 to 2.6
-    // million years ago" is two millions, but "700,000 and 1.5 million years ago" is not.
+    // Geological ranges can run to thousands of millions ("4,567 – 4,031 million years ago").
+    // A separate count like "700,000 and 1.5 million years ago" already gives the years.
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*(?:to|and|or|-)\s*(?:about|around|roughly|approximately|some|c\.|ca\.)?\s*([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s+years?\s+ago\b/gi,
       (m0, a, u1, b, u2) => {
         const k2 = u2 ? DEEP_MAG[u2.toLowerCase()] : 1;
-        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (a.indexOf(",") < 0 && deepNum(a) < 1000 ? k2 : 1);
-        years.push(-Math.round(deepNum(a) * k1), -Math.round(deepNum(b) * k2));
+        const shared = deepNum(a) < 1000 || (k2 === 1e6 && m0.includes("-") && deepNum(a) < 10000);
+        const k1 = u1 ? DEEP_MAG[u1.toLowerCase()] : (shared ? k2 : 1);
+        years.push(-Math.round(ageCount(a, k1)), -Math.round(ageCount(b, k2)));
         return " ";
       });
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(thousand|million|billion)?\s*years?\s+ago\b/gi,
-      (m0, a, u) => { years.push(-Math.round(deepNum(a) * (u ? DEEP_MAG[u.toLowerCase()] : 1))); return " "; });
+      (m0, a, u) => { years.push(-Math.round(ageCount(a, u && DEEP_MAG[u.toLowerCase()]))); return " "; });
     // the unambiguous abbreviations only \u2014 bare "ka"/"ma"/"ga" are too easy to hit inside ordinary prose.
     // The RANGE form comes first, and there the unit always carries leftwards: "4.2 - 2 Mya" is one unit
     // written once, unlike the spelled-out "700,000 and 1.5 million years ago" above. Without this the
@@ -195,6 +207,1299 @@
     }
     return rows;
   }
+  // Only built-in subject trees have derivative questions. Language decks,
+  // groups and the pooled review aren't collection nodes. Each question
+  // has an ordinary schedule but no separate catalogue, game or editor entry.
+  function derivativeRoot(node) {
+    const root = rootCollectionOf(node);
+    return root && COLLECTION_BY_ID[root.id] && sectionOf(root.id) !== "Languages" ? root : null;
+  }
+  function derivativeCollection(id) {
+    return derivativeRoot(CARD_TO_NODE[id]);
+  }
+  function derivativeSource(id) {
+    const marker = typeof id === "string" ? id.search(/-(?:date|fact)-/) : -1;
+    if (marker < 0 || CARD_BY_ID[id] || isCommunityCard(id)) return id;
+    const parent = id.slice(0, marker);
+    return CARD_BY_ID[parent] ? parent : id;
+  }
+  const WORLD_DATE_RX = (() => {
+    // Match the source text, including its precision. A year below 1000 needs an
+    // era, and a measurement, age or population must never supply a bare year.
+    const month = "(?:January|February|March|April|May|June|July|August|September|October|November|December)";
+    const dayMonth = "(?:\\d{1,2} )?" + month;
+    const number = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?";
+    const unit = "(?:BCE|CE|BP|Mya|Gya|(?:million |billion )?years ago)";
+    // Abbreviated years end a range ("1917–19"). A number in a comparison
+    // such as "1881 – 31.2% in 2011" belongs to the next statistic instead.
+    const shortEnd = "(?:\\s*–\\s*\\d{2}(?=$|[,;:)]))?";
+    const year = "(?:" + number + "s? " + unit + "|(?:1\\d{3}|20\\d{2})s?" + shortEnd + ")";
+    const season = "(?:[Ss]pring|[Ss]ummer|[Aa]utumn|[Ww]inter)";
+    const prefix = "(?:(?:[Ee]arly|[Ll]ate|later|[Mm]id|" + season + ")[ -]|c\\. )?";
+    const join = "(?:\\s*[–—/]\\s*| (?:to the|to|and|or) |, (?=(?:c\\. )?\\d+(?:\\.\\d+)?(?:,| and| or)))";
+    const ordinal = "\\d{1,2}(?:st|nd|rd|th)";
+    const century = "(?:" + ordinal + join + prefix + ")?" + ordinal + "[ -](?:century|centuries|millennium)(?: BCE| CE)?";
+    // In a range, the month, year and era can each be supplied only at the end.
+    const head = "(?:" + dayMonth + ",? (?:c\\. )?)?";
+    const alternatives = "(?: \\(or \\d+(?:, or \\d+)?\\))?";
+    const start = "(?:" + head + number + alternatives + "(?: " + unit + "|s)?|" + dayMonth + "|" + season + ")";
+    const span = "(?:" + start + join + "(?:after )?" + prefix + "){0,4}" + head + year + "(?: – present)?";
+    // A range can cross an era boundary or name a year at one end and a century at the other.
+    const range = "(?:\\s*–\\s*| to (?:about )?(?:the )?)" + prefix;
+    const period = century + range + "(?:" + century + "|" + year + ")|" + year + range + century;
+    // Exclude identifiers such as Decree 1400 and the pulsar designation CP 1919.
+    return new RegExp("(?<!\\b(?:Decree|Order|Resolution|No\\.|CP) )\\b" + prefix + "(?:" + period + "|" + century + "|" + span + ")\\b", "g");
+  })();
+
+  const worldDateCache = new WeakMap();
+  function worldDateRows(source) {
+    // Keep the original History and Science prompts and their schedule IDs
+    // intact. derivativeRows fills in the rest of the card around them.
+    const root = source?.answerDate && derivativeCollection(source.id);
+    if (!root || !["History", "Science"].includes(sectionOf(root.id))) return [];
+    const cached = worldDateCache.get(source);
+    if (cached && cached.html === source.answerDate) return cached.rows;
+    const rows = [], extra = [];
+    const labels = new Map();
+    let label = "", occurrence = 0, parent = null, cell = -1, citeIndex = -1;
+    for (const [, key, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      cell++;
+      if (sub == null) citeIndex++;
+      if (key) {
+        parent = null;
+        label = key;
+        occurrence = (labels.get(key) || 0) + 1;
+        labels.set(key, occurrence);
+      }
+      if (!label) continue;
+      // Prefer the event's full date to a year in its label. A label such as
+      // "Decree 1400" is an identifier, while "Share in 2010" dates a statistic.
+      const text = sub || value;
+      // The place of a birth or the event that ended a war is often
+      // on a continuation, including on cards using an empty key.
+      if (!key && parent && text && text.search(WORLD_DATE_RX) < 0) {
+        parent.continuation = text;
+        continue;
+      }
+      const inKey = !sub && text.search(WORLD_DATE_RX) < 0 && label.search(WORLD_DATE_RX) >= 0;
+      // Keep equivalent calendar dates and abbreviated alternatives on the back.
+      const field = (inKey ? label : text)
+        .replace(/(?: \(|, (?:or )?)\d+ [^,()]*? (?:Old|New) Style\)?/, "")
+        .replace(/[,;] (?:perhaps (?:from )?|surely by |mainly in the )\d{1,3}(?:,\d{3}|\.\d+|th)?$/, "")
+        .replace(/ \(or \d+\)(?! – )/, "");
+      const matches = [...field.matchAll(WORLD_DATE_RX)];
+      matches.forEach((m, i) => {
+        const answer = m[0];
+        let before = field.slice(0, m.index), after = field.slice(m.index + answer.length);
+        // Keep the clue for this event when a row dates two separate events.
+        if (i) {
+          const gap = before.slice(matches[i - 1].index + matches[i - 1][0].length);
+          const separator = gap.includes("; ") ? "; " : ", ";
+          before = gap.includes(separator) ? gap.slice(gap.indexOf(separator) + 2)
+            : gap.trimStart().replace(/^(?:[:–] |and |to (?=c\. ))/, "");
+        }
+        if (i + 1 < matches.length) {
+          const gap = after.slice(0, matches[i + 1].index - m.index - answer.length);
+          after = /^(?::| \(| –| (?:to|and|or)\b)/.test(gap) ? ""
+            : gap.split(gap.includes("; ") ? "; " : ", ")[0].trimEnd();
+        }
+        const id = source.id + "-date-" + hashStr(label).toString(36) + (occurrence > 1 ? "-row" + occurrence : "") +
+          (sub ? "-sub" : "") + (i ? "-" + i : "");
+        const row = { id, label, answer, before, after, inKey, text, cell, citeIndex };
+        if (key && matches.length === 1) parent = row;
+        (i || sub ? extra : rows).push(row);
+      });
+    }
+    // These four come first so a new fact cannot lock an existing review.
+    const result = rows.concat(extra).slice(0, 4);
+    // Two censuses, terms of office or surveys can share an identical clue.
+    // Distinguish the requested entry without giving away another date.
+    for (const row of result) {
+      const same = result.filter(r => r.label === row.label && r.before === row.before && r.after === row.after);
+      if (same.length > 1) {
+        const periods = same.filter(r => /centur|millennium/.test(r.answer));
+        row.hint = same.length === 2 && periods.length === 1
+          ? (periods.includes(row) ? "in centuries" : "in years")
+          : "date " + (same.indexOf(row) + 1) + " of " + same.length;
+      }
+    }
+    worldDateCache.set(source, { html: source.answerDate, rows: result });
+    return result;
+  }
+
+  // Count the blank as one word and ignore punctuation. The browser test also
+  // runs the original card checker against every generated question.
+  function worldDateFits(q) {
+    const words = q.replace(/<[^>]*>/g, " ").split(/\s+/).filter(w => /[\p{L}\p{N}_]/u.test(w));
+    return words.length >= 20 && words.length <= 34;
+  }
+
+  // A date on a History card must read as part of the sentence, including
+  // after reveal. Keep alternative years, but not the source's parentheses.
+  function historyDateText(text) {
+    return text.replace(/[()[\]]/g, "");
+  }
+
+  // Only accept known passive forms. A suffix alone cannot distinguish
+  // "founded" from "reigned", and the distinction changes the fact.
+  const HISTORY_PASSIVE = new Set((
+    "abandoned abolished acquired admitted adopted agreed annexed announced applied appointed approved " +
+    "arrested attacked attested banned baptised begun built buried burned canonised captured carved chartered " +
+    "cited closed codified collected commissioned compiled completed composed conquered constituted copied " +
+    "created crowned debated deciphered declared decreed dedicated defeated defined delivered demolished " +
+    "depicted deposed described designed destroyed developed devised disbanded discovered dismantled dismissed " +
+    "displayed dissolved divided drafted elected enacted enlarged erected established excavated executed " +
+    "exiled expelled extended formed formulated fought found founded granted honoured identified imported " +
+    "inscribed installed introduced invaded invented issued killed laid-down launched liberated made mentioned " +
+    "named occupied opened ordered organised overthrown painted passed performed presented printed proclaimed " +
+    "prohibited promoted promulgated proposed prosecuted published put-forward quoted raised ratified rebuilt " +
+    "recognised recognized reconstructed recorded rediscovered reformed registered released renamed renewed " +
+    "renovated reopened reorganised repaired repealed replaced reported rescinded restored reversed revised " +
+    "revived sacked sculpted sealed sentenced set-down set-up settled shown signed staged submitted sunk " +
+    "suppressed taken translated used worshipped written written-down"
+  ).split(" "));
+
+  const HISTORY_NOUNS = new Set((
+    "act agreement alliance amendment anniversary appeal armistice army arrest arrival assault assembly attack " +
+    "ban battle bill birth book bridge building camp campaign canal capital cathedral census centre charter " +
+    "church city closing code college colony commission company conference congress conquest constitution " +
+    "construction convention copy council coup court crisis death debate declaration decree defeat defence " +
+    "discovery dynasty edict election embassy empire example expedition fall famine find fire fleet founding " +
+    "government group independence invasion journey king law league line loss march massacre meeting ministry " +
+    "mission monument mosque movement museum occupation opening order pact palace palaces party peak pilgrimage plan " +
+    "poem prize publication raid rebellion record referendum reform reign release report restoration return " +
+    "revolt revolution rising road ruling school settlement siege speech state statue strike summit surrender " +
+    "survey system temple text tomb town treaty trial university uprising victory vote voyage wall war win " +
+    "withdrawal work"
+  ).split(" "));
+
+  // Keep the catalogue and review keys unchanged. In a sentence, a range
+  // introduced by "from" needs "to" between its endpoints. Sometimes the
+  // day and month of the first date already appear in the question.
+  function ww2FromDate(source, question) {
+    return source.id.startsWith("ww2-") && /\bfrom (?:\d{1,2} [A-Z][a-z]+ )?<span class="blank">/.test(question);
+  }
+
+  function ww2Range(text) {
+    return text.replace(/\s*–\s*/, " to ");
+  }
+
+  function reviewedText(text, title, mark, blank) {
+    return text.split(/(@|\[[^\]]+\]|_)/).map(part => {
+      if (part === "_") return blank;
+      if (part === "@") return mark(title);
+      if (part.startsWith("[")) return mark(part.slice(1, -1));
+      return esc(part);
+    }).join("");
+  }
+
+  function reviewKey(rows, row) {
+    let n = 0;
+    for (const other of rows) {
+      if (other.label === row.label) n++;
+      if (other.id === row.id) break;
+    }
+    return row.label + (n > 1 ? "#" + n : "");
+  }
+
+  function reviewedDate(source, row, title, blank, mark) {
+    const id = source.id;
+    if (!window.FolioDerivativeClues) return "";
+    const { REVIEWED_DATES, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const person = WW2_PEOPLE[id];
+    if (person && (row.label === "Birth" || row.label === "Death")) {
+      const born = row.label === "Birth";
+      const place = row.continuation || "";
+      const age = row.after.match(/age (\d+)/)?.[1];
+      if (!place && !age) return "";
+      const where = place ? (/^near /.test(place) ? " " : id === "ww2-774" && !born ? " at " : " in ") + esc(place.replace(/D\.C\./g, "DC")) : "";
+      const action = born ? "was born" : id === "ww2-527" ? "reportedly died" : id === "ww2-704" ? "probably died" : "died";
+      return mark(title) + ", who " + esc(person) + ", " + action +
+        (/^\d{4}$/.test(row.answer) ? " in " : " on ") + blank + (where || " at the age of " + age) + ".";
+    }
+    const action = WW2_ACTIONS[id];
+    if (action && row.label === "Date") {
+      const term = mark(title);
+      if (id === "ww2-170") return "The events of the " + term + " spanned " + blank + ", from the clash with British cruisers to the scuttling of the Admiral Graf Spee.";
+      if (id === "ww2-220") return "British fighters repelled major daylight attacks on London on " + blank + ", a date now commemorated each year as " + term + ".";
+      if (id === "ww2-553") return "German submarines attacked " + term + " from " + blank + " in the mid-ocean air gap, sinking 21 merchant ships at the cost of one submarine.";
+      if (id === "ww2-639") return "American troops landed at " + term + " on " + blank + " under heavy fire in one of the most difficult assaults of the Normandy invasion.";
+      const event = (title.startsWith("Operation ") ? "" : "the ") + term;
+      const date = /–/.test(row.answer) ? "from " : "on ";
+      return "In " + event + " " + date + blank + ", " + esc(action.replace(/^(A|The) /, s => s.toLowerCase())) + ".";
+    }
+    const entries = REVIEWED_DATES[id];
+    if (!entries) return "";
+    const rows = worldDateRows(source);
+    const key = reviewKey(rows, row);
+    for (const text of entries) {
+      let found = false;
+      const prompt = text.replace(/ ?\{(?:(on|in|from):)?([^}]+)\}/g, (slot, prep, label) => {
+        if (key === label) {
+          found = true;
+          return prep ? " " + prep + " _" : " _";
+        }
+        if (prep) return "";
+        const other = rows.find(r => reviewKey(rows, r) === label);
+        return other ? " " + historyDateText(other.answer) : slot;
+      });
+      if (found && !prompt.includes("{")) return reviewedText(prompt, title, mark, blank);
+    }
+    return "";
+  }
+
+  // Repair fragments left by splitting a figure from its date. Keep the
+  // existing row IDs, citation indices and review histories.
+  const DETAIL_FRAGMENTS = {
+    "rm-908": { "Mars Ultor, dedicated": "Mars Ultor, dedicated in 2 BCE" },
+    "cnh-005": { "another count": "another count puts the start of his legendary reign earlier" },
+    "cnh-006": { "reign began": "his legendary reign began", "one table": "one table gives this date, but other chronologies disagree" },
+    "cnh-015": { "told": "the story of her flight to the moon, told in the Huainanzi" },
+    "cnh-018": { "the Huainanzi, presented": "the Huainanzi, probably presented in 139 BCE" },
+    "cnh-034": { "Shenshu and Yulü, described": "Shenshu and Yulü, described around 76–84 CE" },
+    "cnh-039": { "Guan Yu, died": "Guan Yu, who died in 219 or early 220 CE" },
+    "eg-683": { "the image is as old": "the name is recorded around the 16th century BCE and the image is at least as old" },
+    "in-770": { "not later than the": "not later than the 9th century" },
+    "ww2-011": { "article 22, signed": "article 22, signed on 28 June 1919" },
+    "ww2-015": { "Hitler chancellor": "Hitler as chancellor" },
+    "ww2-021": { "Germany joined": "Germany joined the League" },
+    "ww2-027": { "and quit the League": "quit the League of Nations", "ended in an arms-traffic treaty": "an arms-traffic treaty" },
+    "ww2-030": { "Germany renounces to Japan": "Germany renounces its rights in favour of Japan" },
+    "ww2-046": { "5 years, under nine served": "5 years, under nine months served" },
+    "ww2-047": { "expired end": "expired at the end of 2015" },
+    "ww2-048": { "völkisch, and": "völkisch" },
+    "ww2-059": { "SS control of the police": "increased SS control of the police" },
+    "ww2-319": { end: "end of June 1942" },
+    "ww2-549": { end: "end of 1941" },
+    "ww2-831": { end: "end of 1944" },
+    "ww2-884": { end: "end of 1941" },
+    "ww2-704": { "probably (age 44)": "44" },
+    "ww2-872": { "for Series E": "the bonds issued for Series E" },
+  };
+  function hasDetailClues(source) {
+    return source?.id.startsWith("ww2-") || source?.tags?.includes("deity") ||
+      source?.answerDate?.includes('class="dt-k">Domain</span>');
+  }
+  function normaliseDetails(source, rows) {
+    for (const row of rows) {
+      if (row.kind !== "detail") continue;
+      const fix = DETAIL_FRAGMENTS[source.id]?.[row.answer];
+      if (typeof fix === "string") row.answer = fix;
+      else row.answer = row.answer.replace(/,$/, "").replace(/^\((.*)\)$/, "$1");
+    }
+  }
+
+  function reviewedDetail(source, row, title, blank, mark) {
+    const id = source.id;
+    if (!window.FolioDerivativeClues) return "";
+    const { REVIEWED_DETAILS, WW2_PEOPLE, WW2_ACTIONS } = window.FolioDerivativeClues;
+    const details = REVIEWED_DETAILS[id];
+    if (details) {
+      const key = reviewKey(derivativeRows(source).filter(r => r.kind === "detail"), row);
+      const text = details[key];
+      if (typeof text === "string") {
+        return reviewedText(text, title, mark, blank) + (text.endsWith("?") ? "<br>" + blank : "");
+      }
+    }
+    if (!id.startsWith("ww2-")) return "";
+    const term = mark(title);
+    if (WW2_PEOPLE[id]) {
+      const event = worldDateRows(source).find(d => d.label === row.label);
+      if (!event) return "";
+      const when = (/^\d{4}$/.test(event.answer) ? " in " : " on ") + esc(event.answer);
+      if (row.label === "Birth") return "Where was " + term + " born" + when + "?<br>" + blank;
+      if (row.label === "Death") {
+        const verb = id === "ww2-527" ? " reportedly die" : id === "ww2-704" ? " probably die" : " die";
+        if (row.context) return "Where did " + term + verb + when + "?<br>" + blank;
+        if (id === "ww2-774") return "When in 1945 did " + term + " die at Bergen-Belsen, and how old was she?<br>" + blank;
+        return "How old was " + term + " at the time of death" + when + "?<br>" + blank;
+      }
+      if (/\(age $/.test(row.before || "")) {
+        const q = worldDateQuestion(source, event).replace('<span class="blank">_____</span>', esc(ww2Range(event.answer)));
+        return q + "<br>How old was " + esc(title) + " at the time?<br>" + blank;
+      }
+    }
+    const dates = worldDateRows(source);
+    if (row.label === "Location" && WW2_ACTIONS[id] && dates.length) {
+      return mark(dates[0].answer) + "<br>" + esc(WW2_ACTIONS[id]) + ".<br>Where did this take place?<br>" + blank;
+    }
+    const battle = (/^(Operation |Convoys |Battle of Britain Day)/.test(title) ? "" : "the ") + term;
+    if (row.label === "Result") return "What was the outcome of " + battle + "?<br>" + blank;
+    if (row.label === "Troops") return "How many troops fought on each side in " + battle + "?<br>" + blank;
+    if (row.label === "Start" || row.label === "End") {
+      const date = dates.find(d => d.label === row.label);
+      if (!date) return "";
+      if (row.label === "End" && row.before) return "How long did " + battle + " last?<br>" + blank;
+      const event = row.label === "Start" ? "beginning" : "end";
+      return "What marked the " + event + " of " + battle + " " +
+        (/^\d+ /.test(date.answer) ? "on " : "in ") + esc(date.answer) + "?<br>" + blank;
+    }
+    return "";
+  }
+
+  // The highs and lows on these cards belong to the index. The crash
+  // itself took place in October, between the two closing prices.
+  const WALL_STREET_CARDS = new Set(["ww2-033", "wh-907", "us-793"]);
+  const DOW_EXTREMES = {
+    Peak: "high", "Dow peak": "high",
+    Bottom: "low", "Dow low": "low", "Lowest point": "low",
+  };
+
+  // Recognise the date as written in the explanatory text. A range must
+  // match both endpoints, and a stand-alone year must not match a range.
+  function dateFactKey(text) {
+    return text.replace(/^c\. /, "").replace(/(\d{4}) CE\b/g, "$1")
+      .replace(/\s*(?:–|—| to | and )\s*/g, "–")
+      .replace(/ million years ago$/, " Mya").replace(/ billion years ago$/, " Gya");
+  }
+
+  function dateSentences(source) {
+    const text = (source.abstract || "").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+    return text.split(/(?<!\b[A-Z]|\bSt|\bMt|\bDr|\bMr|\bc|\bca|\bGen|\bMrs|\bJr)\. +(?=[“‘A-Z\d])/)
+      .map(s => s.replace(/\s*\([^()]*\)/g, "").trim().replace(/\.$/, ""));
+  }
+
+  // Lowercase an initial common word when a sentence becomes a clause.
+  // Leave names and acronyms intact.
+  const DATE_CLAUSE_STARTS = new Set((
+    "A About According Accounts Admirers After Against All Along Although Among An Another Archaeological " +
+    "Archaeologists Archaeology Armed Around As At Attacks Attempts Authorities Battles Because Before " +
+    "Between Born Both Building Built By Called Carried Cattle Charged Companies Conditions Courts Created " +
+    "Critics Deaths Defeat Described Despite Discussions Driven During Each Earlier Early Eight Elected " +
+    "Estimates Even Eventually Evidence Excavations Exports Farmers Few Fighting First Five Following For " +
+    "Forces Founded Four From Growing He Her His Historians How Hundreds In Intelligence It Its Just Kings " +
+    "Known Later Leaders Led Local Made Many Members Men Military Modern More Most Much Named Negotiations " +
+    "New No Not Of Officers Officials On Once One Only Ordered Originally Other Out Over People Perhaps " +
+    "Plans Prices Probably Protests Published Quarrels Raised Ranks Rebels Recent Records Relations " +
+    "Reporters Researchers Riots Scholars Schools Scientists Sent Set Settlements Settlers Several She " +
+    "Simple Since Six Soldiers Some Soon Sources Strikes Studies Study Supported Supporters Surviving " +
+    "Survivors Tens Testimony The Their They Thousands Three Through To Today Trade Tradition Troops Two " +
+    "Under Until Used Villages Violence Voters Wartime What When While With Within Without Women Women’s " +
+    "Work Workers Working Writers Written Young"
+  ).split(" "));
+  const lowerClause = s => s.replace(/^[A-Z][a-z]*/, w => DATE_CLAUSE_STARTS.has(w) ? w.toLowerCase() : w);
+
+  // Background prose often uses a pronoun or a surname after the first
+  // mention. Put the full term back inside the clause being asked about.
+  function dateSubject(body, source, topic) {
+    const { title, subject, named, person, term, dateTerm, plain } = topic;
+    const fold = s => s.toLowerCase().replace(/’/g, "'");
+    const at = fold(body).indexOf(fold(title));
+    if (at >= 0 && !/\p{L}/u.test(body[at - 1] || "") && !/\p{L}/u.test(body[at + title.length] || "")) {
+      return plain(body.slice(0, at)) + dateTerm(body.slice(at, at + title.length)) + plain(body.slice(at + title.length));
+    }
+    const replace = (m, word) => plain(body.slice(0, m.index)) + word + plain(body.slice(m.index + m[0].length));
+    if (person) {
+      const surname = title.split(" ").pop();
+      if (/^[A-Z]\p{L}{3,}$/u.test(surname) && !/^(?:Elder|Younger|Great|King|Queen|Emperor|Saint|Pope)$/.test(surname)) {
+        const last = body.match(new RegExp("\\b" + surname + "\\b"));
+        if (last && !/[A-Z]\w+ $/.test(body.slice(0, last.index))) return replace(last, term);
+      }
+      const m = body.match(/\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]im|[Hh]er)\b/);
+      if (m && (!m.index || !/\b(?:he|she|his|her|him|who|whose|king|emperor)\b/i.test(body.slice(0, m.index)))) {
+        const possessive = /^his$/i.test(m[0]) || (/^her$/i.test(m[0]) && !/^(?:[.,]| (?:in|on|by|as|to|from|and|for|at)\b|$)/.test(body.slice(m.index + 3)));
+        return replace(m, (m.index ? subject : named) + (possessive ? "’s" : ""));
+      }
+    } else {
+      const m = body.match(/\b(?:[Ii]ts?|[Tt]hey|[Tt]heir)\b/);
+      if (m && (!m.index || /^(?:(?:In|On|By|From|During|After|Before|Until|At|With|When|As) [^,]*?[,]? |_____ |[^,]+, )$/.test(body.slice(0, m.index)) || /(?:gave|brought|called|found|made|used|described|added|published|declared|recognised|recognized|took|annexed|at|built|named|signed|introduced|discovered|captured|opened|sold|wrote|destroyed|seized) $/.test(body.slice(0, m.index))) && !/^it (?:was |is )?(?:not until|only|possible|likely|unclear|said|thought|seems|took|remains unclear)\b/i.test(body.slice(m.index)) &&
+          (/^the/i.test(m[0]) === topic.plural)) {
+        const poss = /^(?:Their|Its)$/i.test(m[0]);
+        if (poss && !m.index) {
+          const object = body.match(/^(?:Its|Their) (?:first |last |oldest |second |earliest |largest |main |great |new )?(?:summit|president|founder|meeting|name|leader|king|capital|army|government|construction|author|date|buildings|palaces|walls|site|ruler|city|origins|ruins|remains|members|headquarters|text|title|end|discovery|power|use|history|influence|population|centre|establishment|opening|fall|collapse)\b(?! of )/);
+          if (object) return replace(object, plain(object[0].replace(/^(?:Its|Their)/,"The")) + " of " + subject);
+        }
+        return replace(m, (m.index ? subject : named) + (poss ? (topic.plural ? "’" : "’s") : ""));
+      }
+      // A repeated noun often stands for the full name in the background.
+      // Keep that noun in its original grammatical role.
+      const last = title.split(" ").pop();
+      if (/^(?:act|agreement|amendment|army|association|attack|battle|book|branch|campaign|cave|church|city|civilisation|code|colony|committee|company|conference|constitution|council|crisis|crusade|decree|disease|document|dynasty|empire|expedition|federation|fort|government|group|incident|industry|inscription|inspection|invasion|island|kingdom|language|law|league|letter|massacre|model|monument|movement|museum|network|organisation|organization|palace|party|people|plan|poem|prison|programme|project|railroad|railway|rebellion|reform|regime|religion|report|republic|revolt|revolution|river|scandal|school|siege|society|species|split|state|statue|story|strike|system|talks|temple|theory|trade|treaty|union|uprising|vote|war)$/i.test(last)) {
+        const name = last.toLowerCase() === "conference" ? "(?:talks|conference)" : last;
+        const m = body.match(new RegExp("\\b(?:the|this) " + name + "\\b(?! of )", "i"));
+        if (m && !/\b(?:other|after) $/.test(body.slice(0, m.index))) return replace(m, m.index ? subject : named);
+      }
+      // Attach the name to a noun already in the passage, such as a
+      // king, an edition, a capital or a building at an excavation.
+      const owner = body.match(/\b(?:[Tt]he|[Ii]ts) (?:first |last |oldest |second |earliest |third |fourth |fifth |largest |main |new |royal )?(?:king|ruler|leader|emperor|president|founder|commander|director|editor|members|headquarters|name|term|capital|centre|government|population|founding|construction|discovery|publication|reconstruction|formation|opening|creation|establishment|fall|collapse|destruction|end|beginning|origins|edition|volume|text|title|author|site|excavation|remains|ruins|walls|palaces|tombs|buildings|inhabitants|defenders|settlement|city walls|chiefs|kings|rulers|inscription|translation|performance)\b(?! of | to |['’])/);
+      if (owner && (owner.index === 0 || !/^its /i.test(owner[0])) &&
+          (/\b(?:king|kings|ruler|rulers|emperor|capital|government|queen|palaces)\b/i.test(owner[0]) ? /\b(?:empire|sultanate|republic|kingdom|state|dynasty|caliphate|khanate)\b/i.test(title) :
+           /\b(?:edition|volume|text|author|translation|performance)\b/i.test(owner[0]) || source.tags?.includes("place") || source.tags?.includes("institution"))) {
+        const noun = owner[0].replace(/^Its /, "The ");
+        return replace(owner, plain(noun) + " of " + subject);
+      }
+    }
+    // A named setting or participant belongs in the sentence as well,
+    // even when a different person performs the action.
+    if (/^(?:He|His|She|Her|They|Their|It|Its|This|These|Those|That|There|Such)\b/.test(body)) return "";
+    if (/^(?:In|On|By|From|During|After|Before|Until) _____,? (?:he|she|they|his|her|their)\b/.test(body)) return "";
+    const place = !person && (source.tags?.includes("place") || /\b(?:River|Sea|Valley|Cave|City|Bay|Island|Lake|Fort|Park|Site|Palace|Temple|Town|Castle|Mountains|Plain|Desert|Mountain|Peninsula|Basin|Province|District|Kingdom|Empire|Sultanate|Republic)\b/.test(title));
+    // A beginning or an ending is part of the clue. A date alone
+    // inside an account of a war need not identify which one it is.
+    const action = body.match(/^(In|On|During) _____,? (.+)$/);
+    if (action && /^(?:Start|Began|End|Ended)$/.test(topic.label) && !person &&
+        !/^(?:it|its|they|their|he|she|his|her|when|as|on|in|by|after|during|before|and|but)\b/i.test(action[2])) {
+      const verb = /^(?:Start|Began)$/.test(topic.label) ? "began" : "ended";
+      const full = named + " " + verb + " " + action[1].toLowerCase() + " _____ when " + plain(lowerClause(action[2]));
+      if (topic.fits(full.replace("_____", topic.blank) + ".")) return full;
+    }
+    const prep = place ? (/temple|site|cave|palace|monastery|fort|tomb/i.test(title) ? "At " : "In ") :
+      /\b(?:era|period|age|siege|revolt|uprising|wars?|campaign|battle|rebellion|expedition|revolution|voyage|invasion|massacre|presidency|occupation|coup)(?:$| of | in )/i.test(title) ? "During " :
+      /^(?:treaty|constitution|law|act|edict|agreement|decree|reign|code|policy) of |\b(?:Acts?|Treaty|Constitution|Code|Law|system|Policy|dynasty|regime)$/i.test(title) ? "Under " : "For ";
+    const dateFirst = body.match(/^(In|On|By|From|During|After|Before|Until) _____,? (.+)$/);
+    if (dateFirst && prep !== "For " && prep.toLowerCase().trim() !== dateFirst[1].toLowerCase()) {
+      return dateFirst[1] + " _____ " + prep.toLowerCase() + subject + ", " + plain(lowerClause(dateFirst[2]));
+    }
+    return prep + subject + ", " + plain(lowerClause(body));
+  }
+
+  // The actual dated sentence usually has better clues than the short row
+  // label. Keep the actor and action together when selecting a shorter clause.
+  function datePassage(source, row, sentences, topic) {
+    const { blank, fits } = topic;
+    const target = dateFactKey(row.answer);
+    if (worldDateRows(source).some(r => r !== row && dateFactKey(r.answer) === target)) return "";
+    const century = target.match(/^(\d+(?:st|nd|rd|th) century) CE$/)?.[1];
+    const number = target.match(/\d+/)[0];
+    const range = /[–—]| to /.test(row.answer);
+    const dayMonth = target.match(/^\d{1,2} [A-Z][a-z]+ (?=\d+(?: BCE| CE)?$)/)?.[0].trim();
+    const short = dayMonth && !worldDateRows(source).some(r => r !== row && r.answer.includes(dayMonth))
+      ? new RegExp("\\b" + dayMonth + "\\b(?! \\d)") : null;
+    const bare = /^\d{2,3} (?:CE|BCE)$/.test(target) ? new RegExp("\\b" + number + "\\b(?! (?:BCE|CE|years|days|months|men|people|ships|soldiers|metres)\\b)") : null;
+    let reserve = "";
+    const month = target.match(/^(?:\d{1,2} )?([A-Z][a-z]+ \d{4})$/)?.[1];
+    const numbers = target.match(/\d[\d,.]*/g);
+    const interval = range && numbers.length === 2 ? new RegExp("\\b" + numbers.join("(?:–| to | and )") + "\\b(?! (?:BCE|CE|years|days|BP|Mya|Gya))") : null;
+    const year = target.match(/^(?:\d{1,2} )?(?:[A-Z][a-z]+ )?(\d{4})$/)?.[1];
+    const unique = year && !worldDateRows(source).some(r => r !== row && r.answer.includes(year));
+    for (const sentence of sentences) {
+      if (!sentence.includes(number) && !(unique && sentence.includes(year))) continue;
+      const s = sentence.replace(/\b(?:between|from) (?:about |around )(?=\d)/gi, w => w.split(" ")[0] + " ")
+        .replace(/\b([Ii]n|[Oo]n) (?:about |around )(?=\d)/g, "$1 ")
+        .replace(/(\d) until (?=\d)/g, "$1 to ")
+        .replace(/(\d) (?:to|and) (?:about |around )(?=\d)/g, "$1 to ")
+        .replace(/(\d) (million |billion )?years old\b/g, "$1 $2years ago");
+      const matches = [...s.matchAll(WORLD_DATE_RX)];
+      let m = matches.find(m => dateFactKey(m[0]) === target);
+      if (!m && century) m = matches.find(m => m[0] === century);
+      if (!m && interval) m = s.match(interval);
+      if (!m && month && unique && dayMonth) m = matches.find(m => m[0] === month);
+      if (!m && short && !matches.some(t => t[0].includes(dayMonth))) m = s.match(short);
+      if (!m && bare) {
+        const year = s.match(bare);
+        if (year && /\b(?:in|by|from|until|after|before|of|around|about|during) $/i.test(s.slice(0, year.index))) m = year;
+      }
+      if (!m && unique && matches.length === 1 && /^(?:\d{1,2} )?(?:[A-Z][a-z]+ )?\d{4}$/.test(matches[0][0]) && matches[0][0].endsWith(year) &&
+          (matches[0][0] === year || target === year) && !/^(?:Start|End|Began|Ended|Death|Birth)$/.test(row.label) &&
+          row.label.toLowerCase().split(" ").some(w => w.length >= 5 && s.toLowerCase().includes(w))) m = matches[0];
+      if (!m) continue;
+      let left = s.slice(0, m.index).replace(/\b(?:about|around|roughly|approximately) $/i, "");
+      if (!left && /^(?:About|Around|Roughly|Approximately) /.test(s)) left = "Around ";
+      if ((m[0] === year || m[0] === month) && dayMonth) left = left.replace(/\bin $/i, t => t === "In " ? "On " : "on ");
+      if (target === year && /^\d+ [A-Z]/.test(m[0])) left = left.replace(/\bon $/i, t => t === "On " ? "In " : "in ");
+      if (range) left = left.replace(/\b(dates?|dating) from $/, "$1 to ").replace(/\b(from|between) $/i, word => word[0] === word[0].toUpperCase() ? "During " : "during ")
+        .replace(/\b(to|in|of|for) during $/, "$1 ");
+      const right = s.slice(m.index + m[0].length);
+      const relation = row.before.trim().match(/^(by|after|before|until|since|from)\b/i);
+      if (relation && !left.toLowerCase().endsWith(relation[0].toLowerCase() + " ") &&
+          !(/^from$/i.test(relation[0]) && /\b(?:since|began in|started in|date[sd]? to|dating to) $/.test(left))) continue;
+      const starts = [left], ends = [right];
+      const mainClause = left.match(/^.+?[:;] (.+)$/);
+      if (mainClause) starts.push(mainClause[1].replace(/^./, c => c.toUpperCase()));
+      if (/\b(?:before|after|since|in|by|on|under|during) \d+/.test(left)) {
+        const cleaned = left.replace(/ (?:in|on) \d{1,2} [A-Z][a-z]+ \d{4}(?=,| and | but )/g, "");
+        if (cleaned !== left) starts.push(cleaned);
+      }
+      for (const cut of right.matchAll(/ (?:and|but) (?=[a-z]+ed |was |is |had |has |made |took |gave |won |became |began |led |went |fought )| (?:on|at|with|for|before|after|under|when|as|where|by|which|who|whose|that) (?=the |a |an |[A-Z]|he |she |it |they |his |her |its |their |now )/g)) {
+        const part = right.slice(0, cut.index);
+        if (!part.includes(",") && !/(?:,| and| but| was| is| were| has| of| to| only| just| then| into| over| also| than)$/.test(part)) ends.push(part);
+      }
+      const aside = /, (?:a |an |who |which |where |the |known |named |called |then |now |born |at |in |as |one of )[^,:;]+, /g;
+      if (left.replace(aside, " ") !== left) starts.push(left.replace(aside, " "));
+      if (right.replace(aside, " ") !== right) ends.push(right.replace(aside, " "));
+      const intro = left.match(/^[^,]+, (the |a |an |he |she |it |they |in |on |[A-Z])/);
+      if (intro) starts.push(left.slice(left.indexOf(", ") + 2).replace(/^./, c => c.toUpperCase()));
+      for (const cut of left.matchAll(/(?:, (?:and|but|while) |[;:] )(?=[A-Z]|in |on |the |he |she |it |they )/g)) {
+        starts.push(left.slice(cut.index + cut[0].length).replace(/^./, c => c.toUpperCase()));
+      }
+      for (const cut of right.matchAll(/, (?:and|but|though|while|where|when|who|which|with|after|before|the|a|an) |[;:] /g)) {
+        const part = right.slice(0, cut.index);
+        if (!/^[, ]+$/.test(part)) ends.push(part);
+      }
+      for (const start of starts) for (const end of ends) {
+        if ((!start && !end.includes(" ")) || /^(That|Thus|So|Yet|But|And|By then|Meanwhile)\b/.test(start) ||
+            /[.!?](?:\s|$)|[;:]|\b(?:this|that) (?:year|time)\b/.test(start + end)) continue;
+        let body = start + "_____" + end;
+        if (!end.trim()) {
+          const final = start.match(/^(.+?) (in|on|by|during|from|until|after|before) $/);
+          if (final) {
+            const head = final[1];
+            const shifted = head.replace(/, (who|which|where|when) (?=[a-z]+ed |was |is |were |had |led |went |began |took |broke |came |won |gave |built )/, ", $1 " + final[2] + " _____ ");
+            if (shifted !== head && !/\b(?:date|dates|accounts|go|goes|or|and)$/.test(shifted)) {
+              const phrase = dateSubject(shifted, source, topic);
+              if (phrase && fits(phrase.replace("_____", blank) + ".")) return phrase.replace("_____", blank) + ".";
+            }
+          }
+          if (/\b(?:was|were|had|has|is|are|[a-z]{3,}ed|began|took|won|came|found|broke|told|became|fell|saw|led|gave|went|left|wrote|made|sent|set|opened|built)\b/.test(start) &&
+              !/^(?:Although|When|As|After|Before|Though|While|Which|Who)\b/.test(start)) {
+            const phrase = dateSubject(body, source, topic);
+            if (phrase) topic.events.push(phrase.replace("_____", blank));
+          }
+          // Move a final time phrase only if it qualifies the whole clause.
+          const move = start.match(/^(.+?)[,]? (in|on|by|from|until|after|before|during) $/);
+          if (!move || /\b(?:was|is|were|are) (?:a |an |the )/.test(start) || /^(?:When|While|Although|In|On|At|During|By|Since|From|After|Before)\b/.test(start) || /\b(?:but|when|while|until|before|after|though)\b|, (?:and|who|which|where) /.test(move[1])) continue;
+          const clause = lowerClause(move[1]);
+          body = move[2][0].toUpperCase() + move[2].slice(1) + " _____, " + clause;
+        }
+        body = body.replace(/ (?:in|on) (?:about |around )?(?:\d{4}|\d+ (?:BCE|CE))(?=,| and | but |$)/g, "");
+        if (/^the (?:year|time) when/i.test(body) || /[“”]/.test(body) || /\b(and|or|from|between|of)\s*_____\s*(?:and|or|to) \d/i.test(body)) continue;
+        if (/^_____/.test(body)) {
+          if (!/^_____ (?:years|saw|marked|brought|was)/.test(body)) continue;
+          if (!/^_____ years/.test(body)) body = "The year " + body;
+        }
+        if (/^(?:As|When|Though|Although|While|If|By the time|Until|Because)\b/.test(body) && !body.includes(",")) continue;
+        if (/^(?:In|On|By|During|From) _____, (?:in|on|during|from|by) \d/i.test(body)) continue;
+        if (!/\b(?:is|are|was|were|has|had|have|did|[a-z]{3,}ed|left|led|died|made|fell|rose|took|told|gave|wrote|saw|met|set|won|got|came|broke|became|grew|drove|found|held|lost|built|fought|cut|put|burnt|sent|sold|ran|lay|went|dates|calls|says|known|could|can|may|began|lasted|kept|struck|taught|reached|fled|paid|drew|sent|lay|brought|stood|goes|spread|led|read|cost)\b/.test(body)) continue;
+        const phrase = dateSubject(body, source, topic);
+        if (!phrase) continue;
+        const q = phrase.replace("_____", blank) + ".";
+        if (fits(q)) {
+          if (body.search(WORLD_DATE_RX) < 0 && !/^For /.test(q)) return q;
+          if (!reserve) reserve = q;
+        } else {
+          if (body.split(" ").length < 33) topic.events.push(phrase.replace("_____", blank));
+          if (reserve) continue;
+          const cleft = phrase.match(/^(In|On|By|During|After|Before) _____,? (.+)$/);
+          if (cleft && !/, (?:but|while|and) /.test(phrase)) {
+            const longer = "It was " + cleft[1].toLowerCase() + " " + blank + " that " + lowerClause(cleft[2]) + ".";
+            if (fits(longer)) reserve = longer;
+          }
+        }
+      }
+    }
+    return reserve;
+  }
+
+  function historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway }) {
+    const { label, answer, before, after, hint } = row;
+    const clean = s => historyDateText(s.replace(/\s*\([^()]*\)/g, "")).trim();
+    const [lead, rest = ""] = (source.question || "").split(/<span class="blank">_+<\/span>/);
+    const title = clean(name).replace(/\bJr\.$/, "Jr");
+    const term = dateTerm(title);
+    const article = !/^\S+['’]s\b/.test(title) && (/\bthe $/i.test(lead) || (source.abstract || "").toLowerCase().startsWith("the " + title.toLowerCase() + " ") || /^(?:War|Battle|Siege|Treaty|Kingdom|Republic) of /.test(title));
+    const subject = (article ? "the " : "") + term;
+    const person = source.tags?.some(t => t === "person" || t === "ruler");
+    const span = /[–—]|\bto\b/.test(answer);
+    const day = /^\d{1,2} [A-Z][a-z]+ /.test(answer);
+    const ancient = /(?:ago|Mya|Gya|BP)$/.test(answer);
+    const era = /centur|millennium|^\d{4}s\b/.test(answer);
+    const prep = ancient ? "" : era ? "in the " : span ? "during " : day ? "on " : "in ";
+    const prefix = before.trim().toLowerCase();
+    const when = (/^(?:by|after|before|from|since|until)(?: the)?$/.test(prefix) ? prefix + " " :
+      /^(?:perhaps|probably|possibly)$/.test(prefix) ? prefix + " " + prep :
+      /^(?:about|around|at least)$/.test(prefix) ? (ancient ? "" : "in ") + prefix + " " : prep) + blank;
+    const continuation = plain(clean(row.continuation || ""));
+    const place = continuation && /^(?:Birth|Death|Born|Died|Found)$/.test(label) &&
+      /^(?:[A-Z]|at |in |near |on |outside )/.test(continuation) ?
+      (/^[A-Z]/.test(continuation) ? "in " : "") + continuation : "";
+    const fits = q => {
+      if (!q || givesAway(q) || !worldDateFits(q) || /[()[\]]| — | – /.test(q)) return false;
+      const text = q.replace(/<[^>]+>/g, "").replace("_____", "").trim();
+      return !/ (?:the|in|for|to|by|while|a|which|about|before|as|on|and|when|who|of|was|were|that|from|an|with|or|his|its|her|their|because|under|at|during|near|than|into|early|late|presided over|appear only|begin only|and the [a-z]+ only)\.$/i.test(text) && !/^(?:It(?! was )|He|She|They|There|Its|His|Her|Their|Such|Here|This|These|Those)\b/.test(text) &&
+        !/[.!?]\s/.test(text) && !q.endsWith(blank + ".");
+    };
+
+    const reviewed = reviewedDate(source, row, title, blank, dateTerm);
+    if (reviewed && fits(reviewed)) return reviewed;
+    const dowEvent = WALL_STREET_CARDS.has(source.id) ? DOW_EXTREMES[row.label] || "crash" : "";
+    const clue = window.FolioDerivativeClues?.historyDateClue(source.id, row, term, blank, plain, dowEvent);
+    if (clue && fits(clue)) return clue;
+    const context = (lead + title + rest).replace(/<[^>]*>/g, "").replace(/\s*\([^()]*\)/g, "").replace(/\.$/, "");
+    const sentences = dateSentences(source);
+    const plural = /^ (?:are|were|have)\b/.test(rest) || (/s$/.test(title) && !/^ (?:is|was|has)\b/.test(rest));
+    const named = article ? "The " + term : dateTerm(title.replace(/^./, c => c.toUpperCase()));
+    const topic = { events: [], label, title, plural, subject, named, person, term, blank, dateTerm, plain, fits };
+    const passage = datePassage(source, row, [...sentences, context], topic);
+    if (passage && !passage.startsWith("For ")) return passage;
+
+    // Only attach a modifier with a known grammatical relationship to the
+    // subject. An office, a lifetime and the date of a treaty differ here.
+    let modifier = "", predicate = "";
+    const notes = [];
+    const relative = person || /^(Reigned|Death|Died|Accession)$/.test(label) ? "who " : "which ";
+    if (!row.inKey && !hint && /^(?:|by|after|before|from|since|until|perhaps|probably|possibly|about|around|at least)$/.test(prefix)) {
+      if (/^(Birth|Born)$/.test(label)) modifier = "born";
+      else if (/^(Death|Died)$/.test(label)) predicate = "died";
+      else if (label === "In Gaul" && person) predicate = "was in Gaul";
+      else if (label === "Accession") predicate = "came to the throne";
+      else if (/^(Reigned|Ruled|Lived|Flourished|Emerged|Fell|Surrendered|Took shape|Seized power|Took power|Met Asia|Conquered Gaul|Set out|Broke up|Returned|Sailed|Arrived|Faded|Expanded)$/.test(label)) {
+        predicate = plain(label[0].toLowerCase() + label.slice(1));
+      } else if (/^(Start|End|Began|Ended)$/.test(label)) {
+        predicate = /^(Start|Began)$/.test(label) ? "began" : "ended";
+        if (/^, (as|when|with) [^,;]+$/.test(after)) notes.push("which " + predicate + " " + when + plain(after.slice(1)));
+      } else if (label === "Date" && /\b(battle|war)\b/i.test(name)) modifier = "fought";
+      else if (label === "Date" && source.tags?.includes("event")) predicate = "took place";
+      else if (/^(Date|Dated|Dates|Period|Era|Span)$/.test(label)) notes.push("dated to " + blank);
+      else if (/^(Lasted|Main period)$/.test(label) && span) notes.push("which spanned " + blank);
+      else if (/^(Consul|President|Regent|Dictator|Commissioner)$/.test(label) && person) predicate = "served as " + label.toLowerCase();
+      else if (/^(In use|In force|Active|In office|In power)$/.test(label)) modifier = label.toLowerCase();
+      else if (label === "UN member") predicate = "joined the United Nations";
+      else if (HISTORY_PASSIVE.has(label.toLowerCase().replace(/^first /, "").replace(/ /g, "-"))) {
+        modifier = label.toLowerCase();
+        if (/^, (?:as|at|by|in|under) [^,;]+$/.test(after)) notes.push(modifier + " " + when + plain(after.slice(1)));
+      }
+      if (place && (predicate || modifier)) notes.push((predicate ? relative + predicate : modifier) + " " + place + " " + when);
+      if (predicate) notes.push(relative + predicate + " " + when);
+      if (modifier) notes.push(modifier + " " + when);
+    }
+
+    // A period can qualify an entire sentence, including one where
+    // the highlighted term is an object instead of the subject.
+    if (/^(Dates|Period|Era|Span|Lasted)$/.test(label) && !prefix && !hint && span && rest.startsWith(",")) {
+      if (/^, (a|an) /.test(rest) && /\bthe $/i.test(lead) && !/^, a name\b|, [a-z]+ such as /.test(rest)) {
+        const q = "Dated to " + blank + ", " + subject + " was" + rest.slice(1);
+        if (fits(q)) return q;
+      }
+      if (/^(The|Long|Rulers|In|A|An)\b/.test(lead)) {
+        const q = "During " + blank + ", " + lead[0].toLowerCase() + lead.slice(1) + term + rest;
+        if (fits(q)) return q;
+      }
+    }
+
+    // Keep an intact subject and predicate. If the full clue is too long,
+    // try omitting an introductory phrase or a trailing subordinate clause.
+    if (notes.length && /^ [a-z]/.test(rest) && !/^ (?:of|in|on|to|by|at|for|from|under|and|or|with|as|who|that|which|a|an|the|near|against|between|during|culture|dynasty|period|empire|kingdom)\b/.test(rest)) {
+      const heads = [lead + term];
+      const main = lead.match(/, ((?:(?:the|an?|each|every) [^,]*)?)$/);
+      if (main && !/^ (?:then|also|later|soon)\b|^ \w+ (?:it|her)\b|\b(?:them|him|there|such later|his life)\b/.test(rest)) {
+        const start = main[1];
+        heads.push(start ? start[0].toUpperCase() + start.slice(1) + term : dateTerm(title.replace(/^./, c => c.toUpperCase())));
+      }
+      const tails = [rest];
+      for (const cut of rest.matchAll(/, (?:which|where|when|who|while|though|but|and|with|after|before|as|a |an )|(?:,| and) (?=\w+ed\b|wrote\b|won\b|built\b|took\b|made\b|gave\b|became\b)/g)) {
+        const part = rest.slice(0, cut.index);
+        if (!/[,‘“]|<i>[^<]*$/.test(part)) tails.push(part + ".");
+      }
+      for (const tail of tails) {
+        for (const head of heads) {
+          for (const note of notes) {
+            const word = (modifier || predicate).split(" ")[0];
+            if (word && (head.toLowerCase().startsWith(word + " ") || tail.startsWith(" " + word + " "))) continue;
+            const q = head + ", " + note + "," + tail;
+            if (fits(q) && !(/\bthe $/i.test(lead) && /^\S+[’']s /.test(title)) && !/^<span class="date-term">It\b/.test(head)) return q;
+          }
+        }
+      }
+    }
+
+    if (passage) return passage;
+    // Build complete clauses when the date table supplies only a caption.
+    // Prefer a clause from the account of the event, then an action whose
+    // subject and tense are known from the caption.
+    const cues = (label + " " + before + " " + after + " " + continuation).toLowerCase().match(/[\p{L}\d]{3,}/gu) || [];
+    const key = cues.filter(w => !/^(?:the|in|from|then|his|her|was|were|its|and|for|with|after|before|about|years|year|age|date|dates|early|late|first|last|until|during|this|that|new|also|time|main)$/.test(w));
+    const relevance = text => key.reduce((n, w) => n + (text.toLowerCase().includes(w) ? 1 : 0), 0);
+    const cap = s => s.replace(/^./, c => c.toUpperCase());
+    const info = s => plain(clean(s).replace(/^[,;: ]+|[,;: ]+$/g, ""));
+    const event = info(label.replace(WORLD_DATE_RX, "").replace(/ during$/, "").trim());
+    const detail = info(after);
+    const facts = [];
+    const consider = (s, weight) => {
+      if (!s || s.length < 18 || givesAway(s) || /[;:“”]|[.!?] |\b(?:same|that|this) year\b/.test(s) ||
+          /^(?:And|But|This|Also|There|So|Later|Such|That|These|Those|Then|Here|Though|However|Instead|Yet|Most of them)\b/.test(s)) return;
+      const pos = s.toLowerCase().indexOf(title.toLowerCase());
+      if (pos < 0 || /\p{L}/u.test(s[pos - 1] || "") || /\p{L}/u.test(s[pos + title.length] || "")) return;
+      const tail = s.slice(pos + title.length);
+      const head = s.slice(0, pos);
+      const full = plain(head) + (head ? term : named) + plain(tail);
+      facts.push({ head, tail, full, score: 6 * relevance(s) + weight });
+    };
+    for (const [i, s] of [context, ...sentences].entries()) {
+      if (!s.toLowerCase().includes(title.toLowerCase())) continue;
+      const weight = i <= 1 ? 4 : 0;
+      const variants = [s];
+      // A clause lifted out of a longer sentence needs to stand on its own.
+      // Keep the original sentence intact when it opens with e.g. “When …, …”.
+      const addClause = clause => {
+        if (/^(?:and|or|but|who|whom|whose|which|that|when|where|while|if|unless|though|although|because|since|until|as)\b/i.test(clause)) return;
+        variants.push(cap(clause));
+      };
+      const core = s.replace(/^[^,]{4,}, (?=(?:the |a |an )?[^,]*\b(?:is|are|has|had|was|were|became|made|led|won|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b)/, "");
+      if (core !== s && core.toLowerCase().includes(title.toLowerCase()) && !/^(?:a |an |then|before|during|after)\b/.test(core)) addClause(core);
+      const undated = s.replace(/ (?:in|on|by|from|during|until|after|before) (?:about |around )?(?:\d{4}|\d+ (?:BCE|CE))(?=,| and | but |$)/g, "");
+      if (undated !== s) variants.push(undated);
+      const idx = s.toLowerCase().indexOf(title.toLowerCase());
+      if (idx > 4 && /, (?:the |a |an )?$/i.test(s.slice(0, idx)) && /^ (?:is|are|has|had|was|were|became|made|led|won|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b/.test(s.slice(idx + title.length))) {
+        addClause(s.slice(s.lastIndexOf(", ", idx) + 2));
+      }
+      const main = s.match(/, ((?:the |a |an )?[^,]+)$/i);
+      if (main && main[1].toLowerCase().includes(title.toLowerCase())) addClause(main[1]);
+      const shorter = s.replace(/, (?:a |an |who |which |where |the |known |named |called |then |now |born |at |in |as |one of )[^,:;]+, /g, " ");
+      if (shorter !== s) variants.push(shorter);
+      for (const v of variants) {
+        consider(v, weight);
+        for (const cut of v.matchAll(/ (?:in|at|during|by|under|from|on|with|against|for|after|before) (?=the |a |an |[A-Z])|, (?:and|but|though|while|where|when|who|which|with|after|before|as|a|an|the|one|whose|including) | and (?=\w+ed |was |is |had |has |made |took |gave |won |led )| (?:who|which|whose|that|where|when) (?=[a-z]{4,}ed |was |is |the |had |has |he |she |it |they |made |took |gave |won |led )/g)) {
+          const part = v.slice(0, cut.index);
+          if (/\b(?:the|in|for|to|by|while|a|which|about|before|as|on|and|when|who|of|was|were|that|from|an|with|or|his|its|her|their|because|under|at|during|near|only|over|into|than|just|still|also)$/.test(part)) continue;
+          if (part.endsWith(title) || /[‘“]/.test(part)) continue;
+          if (!/\b(?:is|are|was|were|had|has|have|became|made|led|won|ruled|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b/.test(part.slice(part.lastIndexOf(", ") + 1))) continue;
+          if (/^\w+(?:ed|ing)\b/.test(part) && !part.includes(",")) continue;
+          consider(part, weight - 1);
+        }
+      }
+    }
+    facts.sort((a, b) => b.score - a.score);
+    // Expand a short event with a description of its subject, or attach
+    // a further fact as a coordinated clause of the same sentence.
+    const descriptions = facts.map(f => f.tail.match(/^ (?:was|is|were|are) ((?:a |an |the |one of )[^,;]+)(?:,|$)/)?.[1])
+      .filter(s => s && !/\b(?:who|that|which|whose|and|years|then|where|at the time|first to)\b/.test(s) && s.split(" ").length <= 14);
+    const combine = (stem, needsName) => {
+      if (!stem || givesAway(stem)) return "";
+      if (!needsName && !stem.endsWith(blank)) {
+        for (const desc of descriptions) {
+          if (stem.includes(desc) || !stem.includes(term + " ") || stem.startsWith("For ")) continue;
+          const q = stem.replace(term + " ", term + ", " + plain(desc) + ", ") + ".";
+          if (fits(q)) return q;
+        }
+      }
+      for (const fact of facts) {
+        if (needsName) {
+          const q = stem + ", and " + lowerClause(fact.full) + ".";
+          if (fits(q)) return q;
+        } else if (/^(?:the |a |an )?$/i.test(fact.head) && /^ (?:is|are|was|were|had|has|became|made|led|won|ruled|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b/.test(fact.tail)) {
+          const rest = plain(fact.tail);
+          const conjunction = stem.startsWith(named + " ") ? " and" : "";
+          if (conjunction && !stem.includes(",") && !stem.includes(rest)) {
+            const q = stem + conjunction + rest + ".";
+            if (fits(q)) return q;
+          }
+          if (stem.startsWith(named + " ") && !stem.endsWith(blank) && !rest.includes(",") && !stem.includes(rest)) {
+            const q = named + ", " + relative + rest.trim() + "," + stem.slice(named.length) + ".";
+            if (fits(q)) return q;
+          }
+        }
+      }
+      return "";
+    };
+    for (const stem of new Set(topic.events)) {
+      if (fits(stem + ".")) return stem + ".";
+      const expanded = combine(stem, false);
+      if (expanded) return expanded;
+    }
+    // The label may give an action of the term itself, an action by
+    // somebody else ("Lee surrenders"), or an object ("oldest copy").
+    // Only the first kind can be used as a verb of the term.
+    const extra = info(before).replace(/\b(?:in|on|by|from)$/, "").trim();
+    const tail = detail || (place ? "" : continuation);
+    const qualifier = /^(?:at|in|with|for|by|on|near|under|to|from|as|when|after|before|during|against|into|outside|following|according to|without) /.test(tail) && !/[;:]| by tradition /.test(" " + tail) ? " " + tail : "";
+    const repeated = worldDateRows(source).filter(r => r.label === label);
+    const order = repeated.indexOf(row);
+    const alternative = /^or\b|^also dated|^another/i.test(prefix || event);
+    const ordinal = hint?.startsWith("date ") ? ["first", "second", "third", "fourth"][order] : "";
+    const again = ordinal ? [" for the first time", " for the second time", " for the third time", " for the fourth time"][order] : "";
+    const precision = hint?.startsWith("in ") ? " " + hint : "";
+    const time = when + precision;
+    const past = plural && !person ? "were" : "was";
+    const field = event.replace(/^[A-Z][a-z]+(?= |$)/, w => {
+      // Preserve proper names such as Beijing and the Vatican.
+      const proper = sentences.some(s => s.includes(" " + w + " ") || s.includes(" " + w + "’") || s.includes(" " + w + ",") || s.includes(" " + w + "'") || s.endsWith(" " + w)) && !sentences.some(s => s.includes(" " + w.toLowerCase() + " "));
+      return proper && !/^(?:First|Last|New|Main|Early|Late|Earliest|Oldest|Royal|Final|Largest|Later|Great|Original|Famous|Major|Possible|Usual|Traditional|Next|Only|Second|Third|Fourth)$/.test(w) ? w : w.toLowerCase();
+    });
+    const parts = field.split(" "), first = parts[0], last = parts.at(-1);
+    const lowerFirst = s => s.replace(/^[A-Z]/, c => c.toLowerCase());
+    const low = lowerFirst(field);
+    const actions = [], modifiers = [];
+    const note = v => { if (v && !modifiers.includes(v)) modifiers.push(v); };
+    const act = v => { if (v && !actions.includes(v)) actions.push(v); };
+    const link = (verb, t = time) => {
+      const v = verb + again + " " + t;
+      note(relative + v);
+      act(named + " " + v);
+    };
+    const passive = verb => {
+      note(verb + again + " " + time);
+      link(past + " " + verb);
+    };
+    const active = /^(?:arose|arrived|appeared|became|began|broke|came|ceased|closed|collapsed|continued|declined|died|disappeared|emerged|emigrated|ended|entered|expanded|expired|failed|fell|fled|flourished|grew|landed|lasted|left|lived|married|met|moved|opened|peaked|reigned|resigned|retired|returned|rose|ruled|sailed|sank|served|split|spread|started|stood|struck|surrendered|survived|travelled|went|worked)$/;
+    const participle = v => HISTORY_PASSIVE.has(v) || /^(?:(?!(?:red|deed|seed|sacred|hundred|speed|need)$)\w{3,}ed|beaten|begun|broken|burnt|chosen|cut|drawn|driven|dug|given|held|heard|kept|laid|lost|made|seen|sent|set|shot|shown|shut|sold|split|struck|taken|taught|retaken|overthrown|torn|won|written)$/.test(v);
+    const simple = /^(?:|by|after|before|from|since|until|perhaps|probably|possibly|about|around|at least)(?: the)?$/.test(prefix);
+    const titles = /^(?:(?:chief|prime|vice|general|first|foreign|war|army|party|finance|defence|home|civil|royal|military|naval) )?(?:commissar|editor|director|minister|deputy|emperor|king|queen|empress|sultan|general|captain|commander|consul|president|ruler|prince|governor|mayor|bishop|chancellor|secretary|pope|ambassador|monk|regent|shogun|professor|leader|critic|judge|head|officer|dictator|viceroy|patriarch|painter|teacher|pharaoh|pasha|baron|admiral|congressman|senator|chief|colonel|justice|envoy|lecturer|magistrate|dean|censor|pontiff|archbishop|monarch|treasurer|writer|vice-president|architect|poet|reformer|vizier|caliph)(?: of .+| in .+| to .+)?$/i;
+    const dateOnly = /^(?:(?:first|usual|conventional|approximate|main|traditional|possible|also|working|estimated|proposed|alternative|earliest|latest|other|standard|second|another) )?(?:date|dates|dated|period|span|dating|era|years|life|lifespan|age|lifetime|time|when|range|duration|view|estimate|date range|time span|chronology)$/i.test(field);
+    if (/^(?:begins|starts|ends|opens|surrenders)$/.test(low)) link({ begins: "began", starts: "started", ends: "ended", opens: "opened", surrenders: "surrendered" }[low]);
+    if (row.inKey) {
+      const value = info(row.text);
+      if (/\b(?:were|was|had|have|wanted|made|lived|died|held|voted|came|kept|saw|called)\b/.test(value)) act(cap(time) + " " + value);
+      note(relative + "recorded " + value + " " + time);
+    } else if (dateOnly || /^(?:traditional|by tradition|also given|also placed|date proposed|dated to|wider view|earliest|first|latest|also)$/i.test(field)) {
+      if (person && /life|lifetime|dates/.test(low)) link("lived");
+      if (source.tags?.includes("event") || /\b(?:battle|war|siege|revolt|uprising|riot|strike|massacre|march|rebellion|expedition)\b/i.test(title)) link("took place");
+      note((alternative ? "also " : "") + "dated to " + blank + precision);
+      link(past + " dated to", blank + precision);
+    } else if (/^(?:gregorian|julian|new style|old style)$/.test(low)) {
+      note("dated to " + blank + " by the " + (/^(?:julian|old style)$/.test(low) ? "Julian" : "Gregorian") + " calendar");
+    } else {
+      if (!simple && !alternative && extra) {
+        if (modifier && /^(?:by|in|as|at|on|from|under|with) /.test(extra)) note(modifier + " " + extra + " " + time);
+        if (/^(?:[a-z]+ed |made |began |took |won |led |gave |built )/.test(extra)) note(relative + (HISTORY_PASSIVE.has(extra.split(" ")[0]) && !person ? past + " " : "") + extra + " " + time);
+        if (modifier && /^([A-Z][a-z]+){1,2}$/.test(extra)) note(modifier + " in " + extra + " " + time);
+        if (/\b(?:was|were|had|voted|became|held|received|made|won|took|died|fell|gave|began|ended|joined|led|saw)\b/.test(extra)) act(cap(extra) + " " + time);
+        if (/^\d/.test(extra) && !/\b(?:of|or|and|from|in|on|to|the)$/.test(extra)) note(relative + "recorded " + extra + " " + time);
+      }
+      if (predicate) link(predicate + (place ? " " + place : ""));
+      if (modifier) passive(modifier + (place ? " " + place : ""));
+      const verb = {founding:"was founded", foundation:"was founded", publication:"was published", construction:"was built", discovery:"was discovered", creation:"was created", accession:"came to the throne", birth:"was born", death:"died", coronation:"was crowned", formation:"was formed", collapse:"collapsed", fall:"fell", arrival:"arrived", end:"ended", start:"began", emergence:"emerged", return:"returned", reign:"reigned", marriage:"married", peak:"reached its peak", height:"reached its height", heyday:"flourished", "world heritage":"was added to the World Heritage List", "nobel prize":"won the Nobel Prize", "in opposition":"was in opposition", "in exile":"was in exile"}[low];
+      if (verb) link(verb);
+      if (event === "World Heritage") note("given World Heritage status " + time);
+      if (person && (titles.test(low) || / (?:Guru|chief|head|editor|president|secretary|director|commander)$/.test(field))) link("served as " + (/^(?:[A-Z]|Sikh)/.test(field) ? field : low));
+      if (/^as /.test(low)) passive("known " + low);
+      if (/^(?:in|on|under|at|near|back in|with) /.test(low)) link(past + " " + low);
+      if (/^(?:from|by) /.test(low)) note("recorded " + low + " " + time);
+      if (/^(?:in|by|from|on|until|to|at|after|before)$/.test(last)) note(relative + (active.test(first) ? "" : past + " ") + low + " " + blank);
+      if (/^to /.test(low)) link("went " + low);
+      const adjectival = /^(?:unused|failed|revised|proposed|estimated|supposed|earliest|recorded|lost|mixed|united|related|armed|forced|printed|accepted|combined|sacred|hundred|red|first|last|oldest|new|named|classical|surviving|known)$/.test(lowerFirst(first)) && parts.length > 1;
+      if ((!adjectival && active.test(lowerFirst(first))) || (person && /^(?:took|joined|reached|led|won|lost|wrote|built|gave|fought|defeated|invaded|crossed|conquered|visited|captured|launched|attacked|succeeded|signed|made|commanded|published|spoke|saw|held|set|formed|drew|declared|issued|proposed|founded|seized)$/.test(lowerFirst(first)) && parts.length > 1)) link(low);
+      if (!adjectival && participle(lowerFirst(first)) && !active.test(lowerFirst(first))) passive(low);
+      if (/^(?:in use|in force|in office|in power|active|known|dominant|open|independent|ready|extant|extinct|available|legal|first used|best known|first built|first known|first found|in print)$/.test(low)) passive(low);
+      const v = {leads:"led", falls:"fell", begins:"began", ends:"ended", dies:"died", opens:"opened", leaves:"left", returns:"returned", wins:"won", arrives:"arrived", surrenders:"surrendered", moves:"moved", closes:"closed", starts:"started", escapes:"escaped", meets:"met", enters:"entered", expands:"expanded", joins:"joined", rises:"rose", resigns:"resigned", takes:"took", rules:"ruled", fails:"failed"}[last];
+      if (parts.length > 1 && (v || active.test(last) || participle(last))) {
+        const actor = parts.slice(0, -1).join(" ");
+        const many = /s$/.test(actor) && !/ss$/.test(actor);
+        const proper = /^[A-Z]/.test(actor) && !HISTORY_NOUNS.has(actor.toLowerCase());
+        const what = v || (active.test(last) ? last : (many ? "were " : "was ") + last);
+        if (!proper) note("whose " + actor + " " + what + again + " " + time);
+        act((proper ? actor : "The " + actor) + " " + what + again + " " + time);
+      }
+      if (/\b(?:war|attack|siege|voyage|march|execution|strike|demonstration|dispute|ceremony|riot|protest|rebellion|raid|expedition|revolt|uprising|battle|meeting|summit|council|census|vote|disaster|election|trial|congress|assassination|offensive|counterattack|assault|purge|conference|fight|campaign|invasion|reform|massacre|fire|clash|rising|mutiny|debate|convention|festival|exhibition|exercise|speech|expulsion|coup|rescue|incident|flood|inquiry|hearing|search|celebration|clashes|demonstrations|riots|floods|offerings|excavations|talks|tests|raids|campaigns|killings|battles|bombing|air raid|inquest|visit|coronation|prosecution|departure|assembly|race|competition|victory|defeat|conquest|annexation|proclamation|arrest|revolution|arrival)\b$/i.test(field)) {
+        note("whose " + field + " took place " + time);
+        act("The " + field + " took place " + time);
+      }
+      if (!verb && !/^(?:in|under|to|at|from|on|by|until|as|over|before|after|between|with) /.test(low) && !participle(last) && !active.test(last) && !v && (adjectival || !participle(lowerFirst(first)))) {
+        if (!/^[A-Z]|['’]s| (?:from|until|by|in|of|to)$/.test(field)) {
+          note("whose " + field + (/[^s]s$/.test(field) ? " date to " : " dates to ") + blank + precision);
+          act("The " + field + (/[^s]s$/.test(field) ? " date to " : " dates to ") + blank + precision);
+        }
+        const definite = /^[A-Z].* (?:Act|Treaty|Convention|Code|Manifesto|Agreement|Constitution|Conference|Museum|War|Rebellion|Uprising|Campaign|Protocol|Committee|Report|Edict|Pact|School|Strike|Raid|Order|Plan|Speech|Charter|Movement|Amendment|Expedition|Battle|Decree|Congress|Crisis|Line|Council|Empire|Party|Prize|Law|Ruling|Temple|Society|Temple|Palace)$/i.test(field);
+        note("linked to " + (!/['’]s/.test(field) && (definite || !/^[A-Z]/.test(field)) ? "the " : "") + field + " " + time);
+      }
+    }
+    const distinguish = (s) => {
+      if (alternative) return s + " by another estimate";
+      if (ordinal && !s.includes(again)) return s + " on the " + ordinal + " occasion";
+      if (order > 0 && !ordinal && !precision && !/^(?:or|to)$/.test(prefix)) return s + " by another account";
+      return s;
+    };
+    for (const suffix of [...new Set([qualifier, ""])]) {
+      for (const modifier of modifiers) {
+        const phrase = distinguish(modifier + suffix);
+        for (const { head, tail, full } of facts) {
+          if (!/^[ ,]/.test(tail) || /^ (?:or|and|dynasty|period|empire|kingdom|the|a|an|war|of|that|region|culture|era|system|movement|family|school|party|group|people|law|act)\b/.test(tail)) continue;
+          const q = plain(head) + (head ? term : named) + ", " + phrase + (tail.startsWith(",") ? "" : ",") + plain(tail) + ".";
+          if (fits(q)) return q;
+          if (/^(?:the |a |an |)$/i.test(head) && !/^(?:who|which|whose|when)\b/.test(phrase)) {
+            const y = cap(phrase) + ", " + lowerClause(full) + ".";
+            if (fits(y)) return y;
+          }
+        }
+      }
+      for (const action of actions) {
+        const q = combine(distinguish(action + suffix), !action.includes(term) && !action.includes(named));
+        if (q) return q;
+      }
+    }
+    // A compact fact in the background can supply the other half of a
+    // sentence even if it originally used a pronoun for the topic.
+    const extraFacts = [];
+    for (const [i, sentence] of sentences.entries()) {
+      if (!sentence || /[;:“”]|[.!?] |\b(?:same|that|this) year\b/.test(sentence) || /^(?:And|But|This|Also|There|So|Later|Such|That|These|Those|Then|Here|Though|However|Instead|Yet|Most of them)\b/.test(sentence)) continue;
+      const bits = [sentence];
+      for (const cut of sentence.matchAll(/, (?:and|but|though|while|where|when|who|which|with|after|before|as|a|an|the|one|whose|including) /g)) {
+        const part = sentence.slice(0, cut.index);
+        if (!part.includes(",") && !/^(?:As|When|If|After|While|Before|Though|Although|\w+ed|\w+ing)\b/.test(part) &&
+            /\b(?:was|were|is|are|has|had|held|made|led|won|went|became|brought|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b/.test(part)) bits.push(part);
+      }
+      for (const s of bits) {
+        if (s.length < 22 || s.split(" ").length > 30 || givesAway(s)) continue;
+        extraFacts.push({ s, score: 6 * relevance(s) + (i === 0 ? 4 : 0) - (s.search(WORLD_DATE_RX) >= 0 ? 10 : 0) });
+      }
+    }
+    extraFacts.sort((a, b) => b.score - a.score);
+    for (const mod of modifiers) {
+      if (/^(?:which|who) /.test(mod)) act(named + " " + mod.replace(/^(?:which|who) /,""));
+      else if (mod.startsWith("whose ")) {
+        const part = mod.slice(6);
+        if (!/^(?:the |a |an )/i.test(part)) act(named + (plural ? "’ " : "’s ") + part);
+      } else act(named + " " + past + " " + mod);
+    }
+    for (const { s } of extraFacts) {
+      const phrase = plain(lowerClause(s));
+      for (const a of actions) {
+        const stem = distinguish(a + qualifier);
+        if (stem.includes(term) || stem.includes(named)) {
+          const q = stem + ", and " + phrase + ".";
+          if (fits(q)) return q;
+        } else {
+          const expanded = dateSubject(s, source, topic);
+          if (!expanded || expanded.startsWith("For ")) continue;
+          const q = stem + ", and " + lowerClause(expanded) + ".";
+          if (fits(q)) return q;
+        }
+      }
+      const short = dateSubject(s, source, topic);
+      if (short && !short.startsWith("For ") && !short.includes(term + "’")) {
+        for (const mod of modifiers) {
+          const q = short.replace(term + " ", term + ", " + distinguish(mod) + ", ") + ".";
+          if (q.includes(blank) && fits(q)) return q;
+        }
+      }
+    }
+    // Without a cached background, keep the full subject clue even if it
+    // runs long. Omit a time phrase that would disclose the missing year.
+    const timePhrase = new RegExp("(?:^| )(?:[Ii]n|[Ff]rom|on|of|by|between|during|until|after|before) (?:the )?(?:Easter Sunday )?" + WORLD_DATE_RX.source + "| \\d{1,3},\\d{3} years ago", "g");
+    const offline = s => plain(s.replace(/<[^>]*>/g, "").replace(/\s*\([^()]*\)/g, "")
+      .replace(timePhrase, phrase => givesAway(phrase) ? "" : phrase)
+      .replace(/^ (\p{L})/u, (m, c) => s.startsWith(" ") ? m : c.toUpperCase()));
+    const intro = offline(lead);
+    const head = intro + (intro ? term : named);
+    const ending = offline(rest).replace(/ — /g, ", ").replace(/([^.!?])$/, "$1.");
+    const full = head + ending;
+    const phrase = distinguish((modifiers[0] || ("associated with " + field + " " + time)) + qualifier);
+    if (!givesAway(full) && !givesAway(phrase) && ending.trim().length > 1) {
+      // Keep e.g. "of England" with the noun it qualifies.
+      const suffix = ending.match(/^ of [^,]+(?=,| (?:was|is|were|are|has|had|became|made|led|won|ruled|began|took|built|gave|wrote|saw|kept|came|[a-z]{3,}ed)\b)/)?.[0] || "";
+      const tail = ending.slice(suffix.length);
+      const eventClause = actions.find(a => !a.includes(term) && !a.includes(named) && !givesAway(a));
+      if (eventClause && (!modifiers.length || /^ (?:and|of|or|in|to|on|as|at|from|with|for|by)\b/.test(tail))) {
+        return distinguish(eventClause) + ", and " + lowerClause(full);
+      }
+      return head + suffix + ", " + phrase + (tail.startsWith(",") ? "" : ",") + tail;
+    }
+    // A card without usable prose can still supply an independent clause.
+    const action = actions.find(a => (a.includes(term) || a.includes(named)) && !givesAway(a));
+    return (action || named + " " + past + " associated with " + field + " " + time) + ".";
+  }
+
+  function worldDateQuestion(source, row) {
+    const { answer } = row;
+    // Keep a year out of the question even when it is part of the title,
+    // a range in the deck name or just one component of the requested date.
+    const dates = (answer.match(/\b(?:\d{1,2} [A-Z][a-z]+|1\d{3}|20\d{2}|\d+ (?:BCE|CE)|\d{1,3}(?:,\d{3})+|\d+\.\d+)\b/g) || [])
+      .map(year => new RegExp("\\b" + year.replace(".", "\\.") + "\\b"));
+    const givesAway = text => text.includes(answer) || text.includes(historyDateText(answer)) || dates.some(date => date.test(text));
+    const undated = text => givesAway(text) ? text.replace(/\b\d{4}–\d{2}\b/g, "").replace(WORLD_DATE_RX, "")
+      .replace(/\(\s*\)/g, "").trim().replace(/(?:,| of)$/, "").trim() : text;
+    // Initials and shortened labels on a data line are not sentence stops.
+    const expand = text => text.replace(/&KN\{([^}]+)\}/g, "$1")
+      .replace(/\bv\./g, "versus").replace(/\bCo\./g, "Company").replace(/\bSt\./g, "Saint")
+      .replace(/\b([A-Z]|No|Sec|dept|pres|trad|trans|d)\.(?= |$)/g, "$1");
+    // The usual name of this plot gives away the day and month.
+    const name = source.id === "ww2-363" ? "plot against Hitler" : expand(undated(source.answer)).replace(/^(.+\?)$/, "“$1”");
+    const dateTerm = text => '<span class="date-term">' + esc(text) + '</span>';
+    const blank = '<span class="blank">_____</span>';
+    const plain = s => esc(expand(s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+      .replace(/\bU\.S\./g, "US").replace(/\bS\. (?=America|Levant)/g, "South ")
+      .replace(/\bGen\. /g, "General ").replace(/\bc\. /g, "about ")
+      .replace(/\br\. /g, "reigned ")));
+    return historyDateQuestion(source, row, { name, blank, dateTerm, plain, givesAway });
+  }
+
+  // Both directions in Flags share country cards' figures. Some also have
+  // country history in the date line. Only take rows about the flag itself.
+  const FLAG_EVENTS = new Set([
+    "adopted", "first adopted", "readopted", "re-adopted", "adopted by plo",
+    "restored", "first used", "in use", "in force", "approved",
+    "confirmed", "chosen", "first chosen", "designed", "standardised",
+    "defined", "defined in law", "shades defined", "fixed by law", "size fixed",
+    "made official", "made national", "unveiled", "current form", "current version",
+    "current order", "present pattern", "wiphala added", "takbir added", "sun added",
+    "seventh point", "bo leaves", "white sun", "brighter green", "turquoise",
+    "olive branches", "rays redrawn", "28:37 allowed", "meaning revised", "clockwise fixed",
+    "rules of use", "private use", "in constitution", "first decreed", "decreed",
+    "current decree", "current law",
+  ]);
+  // These rows describe a flag in the cited account for this pair of
+  // cards. The same headings can describe a country's history elsewhere.
+  const FLAG_CONTEXT = {
+    "012": { Enacted: "Flag law enacted" }, "016": { "Reunited state": "Flag retained at reunification" },
+    "019": { "Hambach Festival": "Tricolour raised at the Hambach Festival" },
+    "025": { Constitution: "Tricolour written into the constitution" },
+    "029": { Proclaimed: "Proclaimed the national flag" },
+    "037": { "Commons vote": "Commons vote on the maple leaf", Proclaimed: "Flag proclaimed" },
+    "044": { Named: "Flag named" }, "051": { Constitution: "Constitution specifying the flag" },
+    "072": { "First recorded": "First record of the flag" },
+    "080": { Constitution: "Flag fixed in the constitution" }, "083": { Constitution: "Constitution specifying the flag" },
+    "087": { "Guáimaro": "Flag chosen at Guáimaro" }, "088": { "Kept by Czechia": "Flag retained by Czechia" },
+    "097": { "Act XXI": "Act XXI on the national colours" }, "099": { Referendum: "Referendum on the flag" },
+    "101": { Constitution: "Constitution specifying the flag" }, "106": { Replaced: "Flag replaced" },
+    "111": { Constitution: "Constitution specifying the flag" }, "115": { "Legendary origin": "Legendary origin of the flag" },
+    "119": { "Storting vote": "Storting vote on the flag" }, "120": { Constitution: "Arms added by the constitution" },
+    "121": { "Over the GPO": "Raised over the General Post Office", Constitution: "Flag confirmed by the constitution" },
+    "123": { "Kept by vote": "Flag retained by vote" }, "131": { "Organic law": "Organic law on the flag" },
+    "136": { Imposed: "Flag imposed" }, "144": { "Law passed": "Emblems law passed" },
+    "148": { Constitution: "Constitution describing the flag" },
+    "154": { "Treaty signed": "Treaty specifying the flag", Proclamation: "Proclamation describing the flag" },
+    "156": { Consecrated: "Flag consecrated" }, "159": { Registered: "Flag registered" },
+    "160": { Registered: "Flag registered" }, "162": { "Change dropped": "Proposed flag change dropped" },
+    "163": { Referendum: "Vote on the constitution specifying the flag", "Revised text": "Revised text describing the flag" },
+    "166": { Constitution: "Meaning of the flag set out in the constitution" },
+    "178": { "Royal decree": "Royal decree on the flag" }, "185": { Retained: "Flag retained" },
+    "186": { "Border law": "Law specifying the red border" }, "189": { Launched: "Flag launched" },
+    "194": { "Made unalterable": "Flag made unalterable" }, "195": { Proclaimed: "Flag proclaimed" },
+    "199": { "Signs law": "Law on state signs" }, "201": { "Royal Warrant": "Flag granted by Royal Warrant" },
+    "203": { "Shipping order": "Shipping order naming the ensign" },
+    "204": { "Landsting vote": "Landsting vote on the flag" },
+    "205": { Recognised: "Flag recognised by Britain", "Home rule": "Flag recognised by Denmark" },
+    "217": { "Assembly vote": "Assembly vote on the flag" }, "223": { "Canton treaty": "Treaty on the flag’s canton" },
+    "230": { "Schedule amended": "Flag schedule amended" },
+  };
+  function flagDetail(source, label) {
+    const caption = FLAG_CONTEXT[source.id.slice(3)]?.[label];
+    if (caption) return caption;
+    return (FLAG_EVENTS.has(label.toLowerCase()) ||
+      /\b(flags?|ensign|banner|tricolour|colours?|design|hoist|hoisted|flown|raised|arms|emblems?|stars?|cross|stripes|bands?|ratio|proportion|badge|ornament|crown|shield|symbols?|union mark|jack)\b/i.test(label)) ? label : null;
+  }
+
+  // A design clue is available even when the dates are all about the
+  // country. Leave a single gap in the flag's own accessible description.
+  function flagDesign(source) {
+    const text = source.answerFlag?.alt || "";
+    const colours = /\b(?:blue|white|green|red|yellow|black|gold|orange|saffron|maroon|crimson|purple)\b/gi;
+    const features = /\b(?:emblem|cross|stars?|shield|tree|disc|coat of arms|horizontal|vertical|hoist|fly)\b/gi;
+    for (const pattern of [colours, features]) {
+      const words = [...text.matchAll(pattern)];
+      const gap = words.find(m => words.filter(w => w[0].toLowerCase() === m[0].toLowerCase()).length === 1);
+      if (gap) return { id: source.id + "-fact-design", kind: "design", label: "Design", colour: pattern === colours,
+        answer: gap[0], before: text.slice(0, gap.index), after: text.slice(gap.index + gap[0].length) };
+    }
+    return null;
+  }
+
+  // Give an accompanying place, age or other fact its own blank. Leave
+  // punctuation, prepositions and qualifications attached to the date.
+  const DATE_QUALIFIERS = new Set((
+    "and or the a an in on at to by of c. from since until after before about around between during " +
+    "least more than over perhaps probably traditionally age aged again later mainly disputed tradition " +
+    "convention julian estimate modern one date usual dating begun started ended last revised force up"
+  ).split(" "));
+  function detailGaps(text, dates) {
+    if (!dates.length && !text.includes("; ")) return [{ answer: text }];
+    const gaps = [];
+    let start = 0;
+    for (const date of [...dates, null]) {
+      const end = date ? text.indexOf(date.answer, start) : text.length;
+      if (end < 0) continue;
+      for (const fragment of text.slice(start, end).matchAll(/[^;]+/g)) {
+        const part = fragment[0].replace(/^[\s,:–—)]+|[\s,:–—(]+$/g, "");
+        const answer = part.match(/^\(age (.+)\)$/)?.[1] || part
+          .replace(/^(?:by|in|on|at|from|with|under|near|of) /i, "")
+          .replace(/(?:, the last)? (?:by|in|on|at|from|until|of|to)$/i, "");
+        if (!/[\p{L}\d]/u.test(answer) || answer.toLowerCase().split(/\s+/).every(w => DATE_QUALIFIERS.has(w))) continue;
+        const i = text.indexOf(answer, start + fragment.index);
+        gaps.push({ before: text.slice(0, i), answer, after: text.slice(i + answer.length) });
+      }
+      start = end + (date?.answer.length || 0);
+    }
+    return gaps;
+  }
+
+  // Cache only authored text. Unit, spelling and era preferences and the
+  // reader's mastery can all change without the source card changing.
+  const derivativeCache = new WeakMap();
+  function derivativeRows(source) {
+    const root = source && derivativeCollection(source.id);
+    if (!root) return [];
+    const flags = root.id === "flags";
+    const alt = flags && source.answerFlag?.alt;
+    const cached = derivativeCache.get(source);
+    if (cached && cached.html === source.answerDate && cached.facts === source.facts && cached.alt === alt) return cached.rows;
+    const dates = worldDateRows(source);
+    const rows = dates.slice();
+    const counts = new Map();
+    function key(kind, label) {
+      const stem = source.id + "-fact-" + kind + "-" + hashStr(label).toString(36);
+      const n = (counts.get(stem) || 0) + 1;
+      counts.set(stem, n);
+      return { id: stem + (n > 1 ? "-" + n : ""), kind, label, occurrence: n };
+    }
+    if (flags) {
+      const design = flagDesign(source);
+      if (design) rows.push(design);
+    } else {
+      for (const [index, [label, value]] of cardFacts(source).entries()) {
+        // A question mark in the figures grid means no figure is available.
+        const text = String(value).trim();
+        if (text === "?") continue;
+        const year = text.match(/ \((\d{4})\)$/)?.[1];
+        rows.push({ ...key("figure", label), index, year, answer: year ? text.slice(0, -7) : text });
+      }
+    }
+
+    // Each date line pair has a citation slot. A dt-sub shares the slot
+    // above it, whereas even an empty dt-k starts its own slot.
+    let citeIndex = -1, cell = -1, field, context, continuation;
+    for (const [, label, value, sub] of (source.answerDate || "").matchAll(_DT_ROW_RX)) {
+      cell++;
+      if (sub == null) citeIndex++;
+      if (label) {
+        const caption = flags ? flagDetail(source, label) : label;
+        field = caption ? { ...key("detail", label), caption } : null;
+        context = "";
+        continuation = 0;
+      } else continuation++;
+      if (!field) continue;
+      const text = (value || sub || "").trim();
+      if (!text || text === "?") continue;
+      // A state may give both its capital in a box and the year it
+      // became capital in the data section. Ask for the year separately.
+      const capital = label === "Capital" && text.match(/^(.+), from (\d{4})$/);
+      if (capital && rows.some(r => r.kind === "figure" && r.label === label && r.answer === capital[1])) {
+        rows.push({ ...field, cell, citeIndex, capital: capital[1], answer: capital[2] });
+        context = text;
+        continue;
+      }
+      const base = { ...field, cell, citeIndex, context, id: field.id + (continuation ? "-sub" + continuation : "") };
+      // The original date prompts stop at four. Beyond those, and in
+      // other subjects, split mixed dates from places, ages and outcomes.
+      const spans = dates.filter(r => r.cell === cell && !r.inKey);
+      for (const m of text.matchAll(WORLD_DATE_RX)) {
+        if (m[0] === text || spans.some(r => r.answer === m[0])) continue;
+        const after = text.slice(m.index + m[0].length);
+        if (/^\s*(?:km|m|ft|kg|lb|mm|cm)\b|^\s*%/.test(after)) continue;
+        const gap = { before: text.slice(0, m.index), answer: m[0], after };
+        rows.push({ ...base, ...gap, id: base.id + "-when" + spans.length });
+        spans.push(gap);
+      }
+      for (const [i, gap] of detailGaps(text, spans).entries()) {
+        rows.push({ ...base, ...gap, id: base.id + (i ? "-part" + i : "") });
+      }
+      context = context ? context + " · " + text : text;
+    }
+    if (hasDetailClues(source)) normaliseDetails(source, rows);
+    derivativeCache.set(source, { html: source.answerDate, facts: source.facts, alt, rows });
+    return rows;
+  }
+
+  function factText(text) {
+    return unitizeText(String(text).replace(/&KN\{([^}]+)\}/g, "$1"), unitSystem() === "imperial");
+  }
+  function factQuestion(source, row) {
+    const blank = '<span class="blank">_____</span>';
+    const marked = name => '<span class="date-term fact-term">' + esc(name) + '</span>';
+    const subject = stripHtml(source.answer);
+    const flags = derivativeCollection(source.id).id === "flags";
+    const label = (row.caption || row.label) + (row.occurrence > 1 ? " (" + row.occurrence + ")" : "");
+    const before = esc(factText(row.before || "")), after = esc(factText(row.after || ""));
+    if (flags) {
+      const term = marked("Flag of " + subject);
+      if (row.kind === "design") return term + "<br>" + before + blank + after;
+      if (!before && !after && /^(?:Adopted|First adopted|First hoisted|First raised|First flown|First used|Restored|Approved|Confirmed|Designed|Readopted)$/.test(label)) {
+        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on" : "in";
+        return "The flag of " + marked(subject) + " was " + label.toLowerCase() + " " + when + " " + blank + ".";
+      }
+      return term + "<br>" + esc(label) + " · " + before + blank + after;
+    }
+
+    // Some capitals share the country's name, and a battle's name often
+    // contains its location. Use the original map or clues in those cases.
+    let term = marked(subject);
+    const answer = factText(row.answer);
+    if (row.kind === "detail" && hasDetailClues(source)) {
+      const reviewed = reviewedDetail(source, row, subject, blank, marked);
+      if (reviewed) return reviewed;
+    }
+    if (WALL_STREET_CARDS.has(source.id) && DOW_EXTREMES[label]) {
+      const event = DOW_EXTREMES[label] === "high" ? "high before" : "low after";
+      return "On " + before.split(",")[0] + ", the Dow Jones Industrial Average reached its closing " +
+        event + " the " + term + ". At what level did it close?<br>" + blank;
+    }
+    if (source.id === "ww2-043") {
+      if (label === "Party founded") return "The German Workers’ Party, from which " + term + " grew, was founded in the city of " + blank + ".";
+      if (label === "Programme") return "The Nazi Party set out the aims of " + term + " in a programme of " + blank + " published in 1920.";
+    }
+    if (subject.toLowerCase().includes(answer.toLowerCase())) {
+      const hidden = new RegExp("(?<![\\p{L}\\d])" + answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "giu");
+      if (subject.search(hidden) >= 0) {
+        const map = cardMapSpec(source);
+        if (map) {
+          const place = map.dot ? "the marked city" : "the shaded territory";
+          return cardMapHTML(map) + marked(place) + "<br>" + esc(label) + " · " + blank;
+        }
+        const title = subject.replace(hidden, "…");
+        const clue = stripHtml(source.question).replace(hidden, "…");
+        term = clue.includes("_____") ? esc(clue).replace("_____", () => marked(title)) : marked(title);
+      }
+    }
+    if (row.capital) return esc(row.capital) + " became the capital of " + term + " in " + blank + ".";
+    const year = row.year ? " in " + row.year : "";
+    if (row.kind === "figure") {
+      if (/^(Capital|Largest city|Highest point|Population|Area|Surface area|Length|Height|Maximum depth|Average depth|Elevation)$/.test(label)) {
+        return "The " + label.toLowerCase() + " of " + term + year + (year ? " was " : " is ") + blank + ".";
+      }
+      if (label === "Artist") return "The artist who created " + term + " was " + blank + ".";
+      if (label === "Range") return "The mountain range that includes " + term + " is the " + blank + ".";
+      if (/^(Country|State|Province)$/.test(label)) return term + " is in " + blank + ".";
+      if (label === "Material") return term + " was made from " + blank + ".";
+      if (label === "Location" && source.artwork) return term + " is held at " + blank + ".";
+      if (label === "Prefecture") return term + " is in the prefecture of " + blank + ".";
+    }
+    if (row.kind === "detail" && !row.context && !before && !after) {
+      if (label === "System" && answer.toLowerCase() === subject.toLowerCase() + " system") {
+        return "The " + term + " belongs to the " + blank + ".";
+      }
+      if (/^(?:Length|Height|Width|Depth|Diameter|Mass|Population|Area|Capital|Main export)$/.test(label)) {
+        return "The " + label.toLowerCase() + " of " + term + " is " + blank + ".";
+      }
+      if (/^(?:Carved|Painted|Sculpted|Built|Founded|Published|Signed|Adopted)$/.test(label) &&
+          row.answer.match(WORLD_DATE_RX)?.[0] === row.answer) {
+        const when = /^\d{1,2} [A-Z]/.test(row.answer) ? "on " : /ago$/.test(row.answer) ? "" : "in ";
+        return term + " was " + label.toLowerCase() + " " + when + blank + ".";
+      }
+    }
+    const cue = row.context ? label + " · " + row.context : label + year;
+    return term + "<br>" + esc(factText(cue)) + " · " + before + blank + after;
+  }
+
+  // The setting belongs to the source deck, including in a pooled review or
+  // a resumed session. Keep the saved dataQuestions key for older profiles.
+  function deckDerivativeQuestions(id) {
+    return !!derivativeRoot(NODE_BY_ID[id]) && (deckOpt(id, "dataQuestions")?.value ?? S.settings.derivativeQuestions);
+  }
+  // Read mastery live, including after Undo, an Again or a change of account.
+  // Previously learned questions remain in the review alongside the first unfinished one.
+  function unlockedDerivatives(id) {
+    if (!atCriterion(id) || !CARD_TO_NODE[id] || !deckDerivativeQuestions(CARD_TO_NODE[id].id)) return [];
+    const rows = derivativeRows(CARD_BY_ID[id]);
+    const next = rows.findIndex((r) => !atCriterion(r.id));
+    return next < 0 ? rows : rows.slice(0, next + 1);
+  }
+  function derivativeCard(id, parent) {
+    const row = unlockedDerivatives(parent).find((r) => r.id === id);
+    if (!row) return null;
+    const source = CARD_BY_ID[parent];
+    const question = row.kind ? factQuestion(source, row) : worldDateQuestion(source, row);
+    const answer = row.kind ? factText(row.answer) :
+      historyDateText(ww2FromDate(source, question) ? ww2Range(row.answer) : row.answer);
+    return { id, derivativeSource: source, derivative: row, difficulty: source.difficulty, question, answer, answerText: answer };
+  }
+
+  // Forecasts walk saved schedules directly, including paused derivative questions.
+  function scheduledCardAvailable(avail, id) {
+    const source = derivativeSource(id);
+    return avail.has(source) && (source === id || unlockedDerivatives(source).some(row => row.id === id));
+  }
+
+  function withDerivatives(ids) {
+    let out;
+    ids.forEach((id, i) => {
+      if (out) out.push(id);
+      if (!S.cards[id]) return;
+      const rows = unlockedDerivatives(id);
+      if (!rows.length) return;
+      if (!out) out = ids.slice(0, i + 1);
+      rows.forEach((r) => out.push(r.id));
+    });
+    return out || ids;
+  }
+
   function cardYearBasis(c) {
     if (!c) return "";
     if (c.id != null && ADMIN_EDITS && ADMIN_EDITS.chrono && c.id in ADMIN_EDITS.chrono) return "";   // the override is nobody's row
@@ -486,7 +1791,7 @@
      this declaration out by text and fails if the two have drifted, because a field app.js expects
      lazily and the splitter leaves eager is a field that ships twice. */
   const CARD_EXTRA_FIELDS = ["abstract", "sources", "why", "quote", "image", "wiki", "questions", "places", "example", "overview"];   // `places` (Atlas v2 Phase 3a): the registry ids a card points at; nothing reads it until 3b; `family` was heavy until 2026-12-12 and is now a LIGHT pointer into families.js ("<family>:<person>", cardFamilyHTML)
-  const cardExtraPrefix = (id) => String(id || "").replace(/-\d+$/, "");
+  const cardExtraPrefix = (id) => String(derivativeSource(id) || "").replace(/-\d+$/, "");
   /* Has this card's heavy half arrived? A community card never has one (its whole record is in the
      deck file), and a card with no prefix we ship simply answers yes so nothing waits for ever. */
   function cardExtraLoaded(id) {
@@ -974,7 +2279,7 @@
     "gr-898": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
     "gr-899": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
     "gr-900": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
-    "gr-906": ["Kore", "Abductive_reasoning"], "gr-907": ["Truth"], "gr-908": ["Fat"], "gr-913": ["Earth"],
+    "gr-906": ["Kore", "Abductive_reasoning"], "gr-907": ["Truth"], "gr-908": ["Fat", "Iapetus_(moon)"], "gr-913": ["Earth"],
     "gr-914": ["Earth", "Spoke"], "gr-915": ["Memory", "Sound", "Truth"], "gr-917": ["Earth", "Human_eye"], "gr-918": ["Earth"],
     "gr-919": ["Ear"], "gr-920": ["Spoke", "Battle_of_Heraclea"],
     "gr-922": ["Megara"], "gr-928": ["Council", "Fugitive_slaves_in_the_United_States"], "gr-930": ["Pain"],
@@ -1037,7 +2342,7 @@
     "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
     "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
     "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
-    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-862": ["Vatican_City", "Amber"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
     "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
     "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
     "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
@@ -1045,7 +2350,7 @@
     "rm-915": ["Augusta", "Greek_altar"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
-    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
+    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people", "Vatican_City"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people", "Greek_altar", "Corinth"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
     // rm-701 to 800 (docs/full-audits/rm-701-800.md)
     "rm-703": ["Taste"], "rm-706": ["Quintus_Fabius_Maximus"], "rm-716": ["Somatosensory_system"], "rm-717": ["Valerian_(emperor)"], "rm-718": ["Montu", "Battle_of_Heraclea"],
@@ -1303,7 +2608,66 @@
     "us-879": ["White_movement"], "us-880": ["Gene", "New_York_City"],
     "us-867": ["Republic_of_China_(1912–1949)", "Senate", "Republic"], "us-882": ["Bernard_Montgomery"], "us-885": ["Dog"], "us-888": ["Anderson_shelter"],
     "us-886": ["New_York_City"], "us-891": ["Rice", "Savanna", "Mongolia"], "us-892": ["Homer", "White_movement"], "us-894": ["Leonidas_I", "Border_states_(American_Civil_War)", "Senate"], "us-895": ["John_Calvin"],
-    "us-806": ["Senate"], "us-826": ["Senate"], "us-829": ["Senate"], "us-862": ["Senate"], "us-868": ["Senate"], "us-869": ["Senate"], "us-898": ["Senate"]
+    "us-806": ["Senate"], "us-826": ["Senate"], "us-829": ["Senate"], "us-862": ["Senate"], "us-868": ["Senate"], "us-869": ["Senate"], "us-898": ["Senate"],
+    "us-903": ["Bernard_Montgomery", "Senate"],
+    "us-904": ["Senate", "White_movement"],
+    "us-905": ["Castle"],
+    "us-906": ["Council"],
+    "us-908": ["Common_sunflower"],
+    "us-909": ["Bernard_Montgomery", "Council"],
+    "us-910": ["Bernard_Montgomery"],
+    "us-911": ["Bernard_Montgomery", "Senate"],
+    "us-912": ["Senate", "Crusades"],
+    "us-913": ["Richmond", "Alexandria", "Ice"],
+    "us-914": ["White_movement"],
+    "us-915": ["Bernard_Montgomery"],
+    "us-917": ["Memorial_(society)", "Tribute"],
+    "us-918": ["Memorial_(society)", "White_movement"],
+    "us-919": ["Mississippian_culture"],
+    "us-920": ["Mississippian_culture", "Horace", "Jordan"],
+    "us-921": ["Senate", "Filibuster_(military)"],
+    "us-922": ["Bloody_Sunday_(1905)"],
+    "us-924": ["Pilgrims_(Plymouth_Colony)"],
+    "us-925": ["Isaac_Newton"],
+    "us-930": ["Latin"],
+    "us-931": ["United_Nations_Security_Council"],
+    "us-932": ["Senate"],
+    "us-933": ["Historiē"],
+    "us-935": ["Tian_(Chinese_religion)"],
+    "us-937": ["Medes"],
+    "us-941": ["Senate", "John_Smith_(explorer)"],
+    "us-945": ["Truth", "Memorial_(society)"],
+    "us-947": ["New_York_City"],
+    "us-948": ["Tian_(Chinese_religion)"],
+    "us-949": ["Memorial_(society)"],
+    "us-950": ["Memorial_(society)", "Maya_civilisation", "James_Watt"],
+    "us-954": ["Senate"],
+    "us-955": ["New_York_City"],
+    "us-956": ["Latin", "Crusades"],
+    "us-957": ["New_York_City"],
+    "us-958": ["Council"],
+    "us-960": ["Cat"],
+    "us-964": ["Senate"],
+    "us-966": ["Senate"],
+    "us-970": ["New_York_City"],
+    "us-971": ["Senate"],
+    "us-976": ["Senate"],
+    "us-978": ["Senate"],
+    "us-981": ["United_Nations_Security_Council"],
+    "us-982": ["Flint"],
+    "us-984": ["Hostis", "Tsar"],
+    "us-985": ["Senate"],
+    "us-986": ["Senate"],
+    "us-987": ["Senate"],
+    "us-988": ["Senate", "Maya_civilisation"],
+    "us-989": ["Senate"],
+    "us-991": ["Senate"],
+    "us-993": ["Medes"],
+    "us-994": ["Mass_deportation", "Senate"],
+    "us-995": ["Senate"],
+    "us-996": ["Senate"],
+    "us-997": ["Senate"],
+    "us-999": ["New_York_City"]
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
@@ -1400,14 +2764,448 @@
   /* …and Ancient Egypt's eg-801 to eg-900 (2026-12-24, docs/full-audits/eg-801-900.md). `Overseer` is the American plantation's manager, so no
      Egypt card may open it for an Egyptian official's title. */
   const GLOSS_OFF_CARD_EG = {
+    "eg-841": ["Hatshepsut"],   // Nebamun’s wife shares the pharaoh’s name
     "eg-806": ["Maya_civilisation"], "eg-812": ["Prophet"], "eg-815": ["Prophet"], "eg-822": ["State_of_Palestine"], "eg-828": ["Raga"],
     "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
     "eg-869": ["Akhet_(hieroglyph)"], "eg-871": ["Allotment"], "eg-877": ["Jordan"], "eg-888": ["Chōnin"], "eg-898": ["Perception"],
     "eg-899": ["Athanasius_of_Alexandria", "Cleopatra_VII"],
+    /* eg-901 to eg-1000 (2026-12-24, docs/full-audits/eg-901-1000.md) */
+    "eg-911": ["State_of_Palestine", "Chōnin"], "eg-922": ["Somatosensory_system"], "eg-927": ["Inaros_II"], "eg-941": ["Colossus_of_Rhodes"],
+    "eg-942": ["Mari_people"], "eg-945": ["Cell_(biology)"], "eg-954": ["Composite_order", "Opet_Festival"], "eg-960": ["Great_Palace_of_Constantinople"],
+    "eg-965": ["Assur"], "eg-967": ["Greek_altar"], "eg-970": ["Taste"], "eg-979": ["Compass"], "eg-980": ["Akhet_(hieroglyph)"], "eg-987": ["Academy"],
+    "eg-989": ["Cataracts_of_the_Nile"], "eg-997": ["Melting_pot"], "eg-1000": ["Earth_and_water"],
   };
+  /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
+     languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet). */
+  const GLOSS_OFF_CARD_IN = {
+    "in-004": ["Millet_(Ottoman_Empire)"], "in-012": ["Greek_altar"], "in-014": ["Greek_altar"], "in-024": ["Millet_(Ottoman_Empire)"],
+    "in-026": ["Shu_(Egyptian_god)"], "in-027": ["Greek_altar"], "in-028": ["Princely_state", "Council"], "in-030": ["Millet_(Ottoman_Empire)"],
+    "in-032": ["Red_Fort"], "in-037": ["Battle_of_Munda"], "in-044": ["Battle_of_Munda"], "in-045": ["Ghana"], "in-048": ["Porus", "Suda"],
+    "in-049": ["Porus", "Suda", "Kabul"], "in-050": ["Princely_state", "Kabul"], "in-063": ["Taste"], "in-066": ["Princely_state", "Porus"],
+    "in-070": ["Council"], "in-073": ["Greek_altar"], "in-075": ["Taste"], "in-076": ["Taste"], "in-083": ["Princely_state"],
+    "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda", "Council", "Wooden_wall_oracle"], "in-092": ["Oiran"],
+    "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-096": ["Puranas"], "in-097": ["Symposium", "Jain_literature", "Historiē"], "in-098": ["Maya_civilisation"],
+  };
+  // Per-entry exclusions for ambiguous museum, species, monument and ship names.
+  Object.assign(GLOSS_OFF_CARD, {
+    // Language and archaeology use such words as “root”, “stem” and “impressed” in different senses.
+    "me-003": ["Battle_of_Gaugamela"],
+    "me-004": ["Attention"],
+    "me-006": ["Root"],
+    "me-008": ["Leaf"],
+    "me-010": ["Historiē"],
+    "me-012": ["Impressment"],
+    "me-013": ["Attention", "Historiē"],
+    "me-014": ["Historiē"],
+    "me-017": ["Impressment"],
+    "me-018": ["Attachment_in_children", "Heart"],
+    "me-020": ["Human_eye"],
+    "me-021": ["Arabs"],
+    "me-022": ["Arabs", "Leaf"],
+    "me-045": ["Earth_and_water", "Mold"],
+    "me-046": ["Leaf"],
+    "me-050": ["Attention", "Expert", "Vigilance_(psychology)"],
+    "me-053": ["Historiē"],
+    "me-056": ["Memory"],
+    "me-057": ["Leaf"],
+    "me-061": ["Attention"],
+    "me-073": ["Historiē"],
+    "me-074": ["Plant_stem"],
+    "me-076": ["Root"],
+    "me-078": ["Ancient_Rome", "Leaf"],
+    "me-082": ["Leaf"],
+    "me-087": ["Leaf"],
+    "me-088": ["Attention"],
+    "me-089": ["Ancient_Rome"],
+    "me-090": ["Attention"],
+    "me-091": ["Attention"],
+    "me-093": ["Attention"],
+    "me-095": ["Auspices"],
+    "me-097": ["Attention"],
+    "me-098": ["Attention"],
+    "me-099": ["Firm_(economics)"],
+    "Assyriologist": ["Ancient_Rome"],
+    "Civic_identity": ["Attachment_in_children", "Heart"],
+    "Clay_tablet": ["Leaf"],
+    "Cradle_of_civilization": ["Attention", "Historiē"],
+    "Euphrates": ["Arabs", "Leaf"],
+    "Foundation_inscription": ["Memory"],
+    "German_excavations_at_Babylon": ["Auspices"],
+    "History_of_Mesopotamia": ["Leaf"],
+    "Lexical_ambiguity": ["Leaf"],
+    "Machine_translation": ["Ancient_Rome"],
+    "Mudbrick": ["Mold"],
+    "Occupation_layers": ["Firm_(economics)"],
+    "Proto-cuneiform": ["Impressment"],
+    "Specialisation_in_Assyriology": ["Attention"],
+    "Sumerian_language": ["Root"],
+    "Tigris": ["Arabs"],
+    "Unpublished_tablets": ["Attention", "Vigilance_(psychology)"],
+    Carotenoid: ["Pea"], "bio-179": ["Pea", "Acid"], // The pea aphid and the hormone abscisic acid.
+    "astro-185": ["Lernaean_Hydra", "Cerberus"], // Hydra and Kerberos are moons of Pluto here.
+    "astro-191": ["Galileo_Galilei", "Mount_Ida", "Vesta_(mythology)"], // The spacecraft and asteroids.
+    "astro-196": ["Marcus_Antonius_Pallas", "Juno_(mythology)", "Juno_(spacecraft)"], // Pallas and Juno are the second and third asteroids.
+    "astro-105": ["Osiris"], // OSIRIS-REx brought samples back from Bennu.
+    "wh-686": ["Turkey"], // The Ottoman gun now at Fort Nelson.
+    Arita_ware: ["Saga_(city)"], "jp-403": ["Saga_(city)"], // The Saga domain ruled the kilns.
+    "astro-057": ["Argo"], "astro-066": ["Argo"], // The former constellation Argo Navis.
+    "astro-060": ["Plough"], // The seven stars of the Big Dipper.
+    "art-009": ["Pyŏngjin", "Ivan_Pavlov"], // Engraved lines and the Moravian settlement.
+    Vexillum: ["Augusta"], "rm-665": ["Augusta", "Ancient_Egypt"], // The legion and the textile's find country.
+    "ww2-872": ["Great_Britain"], // The UK government and its budget.
+    Yayoi_metalwork: ["Scenes_of_daily_life"], // Japanese bells, not Egyptian tomb decoration.
+    // Amber is a Rajput capital here. The resin still links in accounts of trade and jewellery.
+    "gin-507": ["Amber"], "in-381": ["Amber"], "in-414": ["Amber"], "in-418": ["Amber"], "in-419": ["Amber"],
+    "in-420": ["Amber"], "in-437": ["Amber"], "in-497": ["Amber"], "in-907": ["Amber"], "in-993": ["Amber"],
+    Jaipur: ["Amber"], Rajputana: ["Amber"], Battle_of_Haldighati: ["Amber"], Jai_Singh_II: ["Amber"], Jantar_Mantar: ["Amber"],
+    "ww2-325": ["Aegis"], // The union’s sponsorship.
+    Union_of_Polish_Patriots: ["Aegis"],
+    Aegis: ["Greece", "Libya"], // Ancient regions in Homer and Herodotus.
+    "jp-891": ["Manchuria"], // Manchurian elm.
+    "astro-232": ["Centaur"], // The small bodies orbiting among the giant planets.
+    // Stellar names, spacecraft and physical processes that share names with unrelated entries.
+    "astro-309": ["Marcus_Atilius_Regulus", "Equator"],
+    "astro-315": ["Johannes_Kepler"],
+    "astro-316": ["Amplitude"],
+    "astro-317": ["Gaia"],
+    "astro-318": ["Gaia"],
+    "astro-327": ["Gaia"],
+    "astro-328": ["Pulse_(legume)"],
+    "astro-329": ["Gaia"],
+    "astro-332": ["Historiē"],
+    "astro-343": ["Plough"],
+    "astro-346": ["Evolution"],
+    "astro-347": ["Somatosensory_system"],
+    "astro-350": ["Plough"],
+    "astro-353": ["Cancer"],
+    "astro-354": ["Gaia"],
+    "astro-355": ["Gaia"],
+    "astro-356": ["Hercules"],
+    "astro-358": ["Evolution"],
+    "astro-360": ["Plough"],
+    "astro-362": ["River_delta", "Pulse_(legume)"],
+    "astro-365": ["Mirabai"],
+    "astro-370": ["United_States"],
+    "astro-377": ["Equator"],
+    "astro-380": ["Evolution"],
+    "astro-389": ["Evolution"],
+    "astro-392": ["Equator"],
+    "astro-433": ["Historiē"],
+    "astro-436": ["Historiē", "Evolution"],
+    "astro-439": ["Diffusion"],
+    "astro-447": ["Burakumin", "Evolution"], // Eta Carinae.
+    "astro-454": ["Evolution"],
+    "astro-455": ["Evolution"],
+    "astro-456": ["Tide"], // The bulge raised in the Sun.
+    "astro-459": ["Evolution"],
+    "astro-461": ["Pulse_(legume)"],
+    "astro-470": ["Pulse_(legume)"],
+    "astro-472": ["Pulse_(legume)"],
+    "astro-474": ["Pulse_(legume)"],
+    "astro-475": ["Pulse_(legume)"],
+    "astro-476": ["Pulse_(legume)", "Equator"],
+    "astro-478": ["Pulse_(legume)"],
+    "astro-479": ["Pulse_(legume)"],
+    "astro-484": ["Gaia", "Attention"],
+    "astro-485": ["Pulse_(legume)"],
+    "astro-489": ["Evolution"],
+    "astro-490": ["Pulse_(legume)"],
+    "astro-491": ["Johannes_Kepler"],
+    "astro-492": ["Pulse_(legume)"],
+    "astro-496": ["Wheel"],
+    "astro-497": ["Attention"],
+    "astro-498": ["Johannes_Kepler"],
+    "astro-500": ["USS_Monitor"],
+    "astro-501": ["Gaia"],
+    "astro-502": ["Pulse_(legume)"],
+    "astro-507": ["Thought"],
+    "astro-508": ["Johannes_Kepler"],
+    "astro-509": ["Johannes_Kepler"],
+    "astro-515": ["Johannes_Kepler"],
+    "astro-516": ["Tide"],
+    "astro-517": ["Tide"],
+    "astro-518": ["Tide"],
+    "astro-521": ["Johannes_Kepler"],
+    "astro-522": ["Johannes_Kepler"],
+    "astro-523": ["Johannes_Kepler"],
+    "astro-524": ["Tide"],
+    "astro-525": ["Johannes_Kepler"],
+    "astro-531": ["Johannes_Kepler"],
+    "astro-534": ["Tide"],
+    "astro-535": ["Johannes_Kepler", "Tide"],
+    "astro-539": ["Tide"],
+    "astro-549": ["Ecumene"],
+    "astro-551": ["Galileo_Galilei"],
+    "astro-553": ["Pulse_(legume)"],
+    "astro-558": ["Thought"],
+    "astro-589": ["Enrico_Fermi"],
+    "astro-592": ["Historiē"],
+    "astro-595": ["Gaia"],
+    "astro-598": ["Gaia"],
+    "astro-605": ["Leaf"],
+    "astro-609": ["Qiman_al-Arus"],
+    "astro-611": ["Separate_system"],
+    "astro-616": ["Leaf"],
+    "astro-619": ["Evolution"],
+    "astro-625": ["Leaf"],
+    "astro-627": ["Historiē"],
+    "astro-629": ["Cambridge"],
+    "astro-630": ["Attention"],
+    "astro-636": ["Equator"],
+    "astro-638": ["Scale_(zoology)"],
+    "astro-639": ["Coevolution"],
+    "astro-643": ["Seed"],
+    "astro-650": ["Berenice_Troglodytica", "Leaf", "Qiman_al-Arus"],
+    "astro-651": ["Leaf"],
+    "astro-655": ["Leaf"],
+    "astro-657": ["Leaf", "Lernaean_Hydra"],
+    "astro-658": ["Scarcity"],
+    "astro-662": ["Scale_(zoology)"],
+    "astro-663": ["Convergent_evolution", "Lernaean_Hydra"],
+    "astro-664": ["Great_Wall_of_China"],
+    "astro-665": ["Scale_(zoology)"],
+    "astro-667": ["Enceladus_(moon)", "Leaf", "Scale_(zoology)", "Separate_system"],
+    "astro-668": ["Evolution"],
+    "astro-674": ["Ageing"],
+    "astro-682": ["Scale_(zoology)"],
+    "astro-688": ["Siren"],
+    "astro-690": ["Scale_(zoology)"],
+    "astro-691": ["Scale_(zoology)"],
+    "astro-695": ["Geological_epoch"],
+    "astro-697": ["Scale_(zoology)"],
+    "astro-698": ["Scale_(zoology)"],
+    "astro-699": ["Scale_(zoology)"],
+    "astro-700": ["Behaviour", "Geological_epoch"],
+    "astro-701": ["Scale_(zoology)"],
+    "astro-702": ["Evolution"],
+    "astro-703": ["Historiē"],
+    "astro-704": ["Behaviour"],
+    "astro-706": ["Evolution"],
+    "astro-707": ["Scale_(zoology)"],
+    "astro-708": ["Behaviour", "Species"],
+    "astro-709": ["Behaviour", "Geological_epoch"],
+    "astro-711": ["Thought"],
+    "astro-712": ["Leaf", "Scale_(zoology)"],
+    "astro-715": ["Geological_epoch"],
+    "astro-718": ["Scale_(zoology)"],
+    "astro-724": ["Leaf", "Scale_(zoology)"],
+    "astro-725": ["Seed"],
+    "astro-726": ["Scale_(zoology)"],
+    "astro-728": ["Leaf"],
+    "astro-730": ["Scale_(zoology)", "Species"],
+    "astro-732": ["Behaviour"],
+    "astro-737": ["Scale_(zoology)"],
+    "astro-738": ["Scale_(zoology)"],
+    "astro-740": ["Behaviour", "Scale_(zoology)"],
+    "astro-742": ["Attention", "Thought"],
+    "astro-745": ["Leaf"],
+    "astro-746": ["Leaf"],
+    "astro-747": ["Evolution"],
+    "astro-748": ["Gas_exchange"],
+    "astro-750": ["Leaf"],
+    "astro-751": ["Scale_(zoology)"],
+    "astro-752": ["Scale_(zoology)"],
+    "astro-754": ["Scale_(zoology)"],
+    "astro-756": ["Behaviour", "Historiē"],
+    "astro-757": ["Historiē", "Scale_(zoology)"],
+    "astro-758": ["Historiē", "Scale_(zoology)"],
+    "astro-759": ["Historiē"],
+    "astro-760": ["Behaviour"],
+    "astro-761": ["Behaviour"],
+    "astro-763": ["Behaviour"],
+    "astro-764": ["Leaf"],
+    "astro-765": ["Evolution"],
+    "astro-768": ["Behaviour", "Event_horizon"],
+    "astro-770": ["Evolution", "Historiē", "Scale_(zoology)"],
+    "astro-774": ["Historiē"],
+    "astro-775": ["Behaviour", "Historiē", "Leaf"],
+    "astro-776": ["Historiē"],
+    "astro-777": ["Behaviour", "Historiē"],
+    "astro-780": ["Historiē"],
+    "astro-781": ["Evolution"],
+    "astro-782": ["Historiē"],
+    "astro-783": ["Scale_(zoology)"],
+    "astro-784": ["Attention"],
+    "astro-786": ["Behaviour", "Scale_(zoology)"],
+    "astro-787": ["Scale_(zoology)"],
+    "astro-789": ["Evolution"],
+    "astro-791": ["Sense"],
+    "astro-796": ["Leaf"],
+    "Accelerated_expansion_of_the_universe": ["Scale_(zoology)"],
+    "Acoustic_peaks": ["Scale_(zoology)"],
+    "Big_Bang": ["Evolution"],
+    "Big_Bounce": ["Behaviour"],
+    "Big_Rip": ["Behaviour"],
+    "Centre_of_the_universe": ["Scale_(zoology)"],
+    "Cold_dark_matter": ["Scale_(zoology)"],
+    "Collider_searches_for_dark_matter": ["Leaf"],
+    "Cosmic_topology": ["Scale_(zoology)"],
+    "Cosmological_constant": ["Scale_(zoology)"],
+    "Cosmological_event_horizon": ["Event_horizon"],
+    "Cosmological_parameters": ["Scale_(zoology)"],
+    "Dark_energy": ["Scale_(zoology)"],
+    "Dark_energy_equation_of_state": ["Historiē"],
+    "Dark_matter_halo_assembly": ["Scale_(zoology)"],
+    "Electromagnetic_invisibility_of_dark_matter": ["Leaf"],
+    "Eternal_inflation": ["Historiē"],
+    "Flat_rotation_curve": ["Behaviour"],
+    "Future_evolution_of_dark_energy": ["Evolution"],
+    "Geometrical_degeneracy": ["Historiē"],
+    "Growth_rate_of_structure": ["Scale_(zoology)"],
+    "Inflationary_stretching": ["Thought"],
+    "Initial_singularity": ["Historiē"],
+    "Luminosity_distance": ["Historiē"],
+    "Microwave_background_polarisation": ["Scale_(zoology)"],
+    "Modified_Newtonian_dynamics": ["Evolution"],
+    "Multiverse": ["Historiē"],
+    "Planck_epoch": ["Behaviour", "Geological_epoch"],
+    "Quark_epoch": ["Geological_epoch"],
+    "Stelliferous_era": ["Evolution"],
+    "String_cosmology": ["Evolution"],
+    "Wien’s_displacement_law": ["Leaf"],
+    "ΛCDM_model": ["Evolution"],
+    "3C_273": ["Cambridge"],
+    Black_hole_and_galaxy_coevolution: ["Coevolution"],
+    Black_hole_seed: ["Seed"],
+    Coma_Cluster: ["Berenice_Troglodytica", "Qiman_al-Arus"],
+    Cosmic_void: ["Scarcity"],
+    Cosmological_principle: ["Scale_(zoology)"],
+    Elliptical_galaxy: ["Leaf"],
+    Expansion_of_the_universe: ["Scale_(zoology)"],
+    Flat_universe: ["Scale_(zoology)"],
+    Friedmann_equations: ["Scale_(zoology)"],
+    Gravitational_instability: ["Scale_(zoology)"],
+    Great_Attractor: ["Convergent_evolution", "Lernaean_Hydra"],
+    Laniakea_Supercluster: ["Lernaean_Hydra"],
+    Lookback_time: ["Geological_epoch"],
+    Sloan_Great_Wall: ["Great_Wall_of_China"],
+    Spatial_curvature: ["Scale_(zoology)"],
+    Standard_siren: ["Siren"],
+    Stellar_population_synthesis: ["Evolution"],
+    Galaxy: ["Thought"],
+    Fermi_bubbles: ["Enrico_Fermi"],
+    Pulsar_planet: ["Pulse_(legume)"],
+    Substellar_point: ["Tide"],
+    "Super-Earth": ["Uranus_(mythology)"],
+    Technosignature: ["Pulse_(legume)"],
+    Radiative_diffusion: ["Diffusion"],
+    Galactic_chemical_evolution: ["Evolution"],
+    White_dwarf_luminosity_function: ["Evolution"],
+    Pulsar: ["Pulse_(legume)"],
+    "PSR_B1919+21": ["Pulse_(legume)"],
+    Millisecond_pulsar: ["Pulse_(legume)"],
+    Pulsar_timing: ["Pulse_(legume)"],
+    "Hulse–Taylor_binary": ["Pulse_(legume)"],
+    "Strong-field_test_of_gravity": ["Pulse_(legume)"],
+    "PSR_B1257+12": ["Pulse_(legume)"],
+    Transiting_Exoplanet_Survey_Satellite: ["Attention"],
+    Light_curve: ["Amplitude"],
+    Stellar_isochrone: ["Historiē"],
+    "Mass_transfer_(astronomy)": ["Evolution"],
+    Roche_lobe: ["Somatosensory_system"],
+    Globular_cluster: ["Hercules"],
+    Globular_cluster_age: ["Evolution"],
+    Cepheid_variable: ["River_delta"],
+    Mira_variable: ["Mirabai"],
+    Protostellar_disc: ["Equator"],
+    "Mercury_(mythology)": ["Pleiades"], // Maia and her sisters.
+    "ww2-923": ["Comet"], // The Comet Line was an escape network.
+    "gru-935": ["Lion_Gate"], // A rock in Siberia.
+    "in-804": ["Krishna"], // The river beside the stupa.
+    Achilles_and_Ajax_Playing_a_Game: ["Vatican_City"],
+    Ainu_bark_cloth: ["Manchuria"],
+    Altar_of_Victory: ["Greek_altar", "Rome", "Senate"], // The Curia Julia and Roman Senate already link.
+    "rm-607": ["Greek_altar"],
+    CSS_Alabama: ["Alabama"],
+    Chinese_gold_yuan: ["Yuan_dynasty"],
+    Colossus_of_Nero: ["Romani_people"],
+    Dakhla_Stela: ["Mut"],
+    Dream_Stele: ["Sphinx"],
+    Dunhuang_Star_Chart: ["Great_Britain"],
+    Euphronios_Krater: ["National_Archaeological_Museum,_Athens"],
+    Fangmatan: ["KV5"], // Tomb 5 here is a Han burial in Gansu.
+    Farnese_Hercules: ["National_Archaeological_Museum,_Athens"],
+    "Gilt-bronze_Buddha_with_Inscription:_\"Seventh_Year_of_Yeonga\"": ["Lelang"],
+    "Gilt-bronze_Incense_Burner_of_Baekje": ["Buyeo"],
+    "Goguryeo_Monument,_Chungju": ["Goryeo"],
+    Gommateshwara_statue: ["Ganges", "Rice"],
+    Handscroll: ["Colophon_(publishing)"],
+    Hansatsu: ["Fukui_(city)"],
+    Hiawatha_Belt: ["Council"],
+    "Iapetus_(moon)": ["Equator"],
+    Iconostasis: ["Sanctuary", "Greek_altar"],
+    Inariyama_sword: ["Saitama_(city)"],
+    Lakes_and_rivers_of_Titan: ["Titans"],
+    Lignin: ["Alcohol_(drug)"],
+    Lignocellulosic_biomass: ["Alcohol_(drug)"],
+    Lung: ["Air_sac"],
+    Minoan_road: ["Royal_Road"], // The route at Knossos predates the Persian highway.
+    Onion_dome: ["Alexander_Pushkin"],
+    "Rock-carved_triad_buddha_in_Seosan": ["Buyeo"],
+    "Rylands_Library_Papyrus_P52": ["Ancient_Egypt"],
+    "SS_Exodus": ["State_of_Palestine"],
+    "Servant_statue": ["Somatosensory_system"],
+    "Shepherd_moon": ["Uranus_(mythology)"],
+    "Shuriken": ["Iga_Province"],
+    "Sterol": ["Alcohol_(drug)"],
+    "Tell_Asmar_Worshipper": ["White_movement", "Greek_altar"],
+    Thirteen_Altars: ["Greek_altar"], // Sanctuary at Lavinium in Latium.
+    "Sue_ware": ["Kagoshima"],
+    Songgungni: ["Buyeo"], // Modern Buyeo in South Korea, distinct from the ancient state.
+    "Ssangbuk-ri": ["Buyeo"],
+    Swat_District: ["Khyber_Pass"], // Khyber Pakhtunkhwa is the province.
+    "Sword_of_Stalingrad": ["Tribute"],
+    "Trojan_(celestial_body)": ["Troy", "Wolf"],
+    Tura: ["Troy"], // Strabo's village in Egypt.
+    "USS_Arizona_(BB-39)": ["Pennsylvania"],
+    "USS_Missouri_(BB-63)": ["Iowa"],
+    "USS_Monitor": ["Croatan", "Sanctuary"],
+    "Umataka_flame_pot": ["Nagaoka-kyō"],
+    "Uranus_(planet)": ["Uranus_(mythology)"],
+    "Ushabti": ["Overseer"],
+    "Victory_Stele_of_Naram-Sin": ["Akkadian_language"],
+    "Victory_Stele_of_Piye": ["Ancient_Egypt"],
+    "Animal_style": ["Cat"],
+    "Benin_Bronzes": ["Benin"],
+    "Bison_Licking_Insect_Bite": ["American_bison"],
+    "Volksempfänger": ["Somatosensory_system"],
+    "Volute": ["Compass"],
+    "White-ground_lekythos": ["Somatosensory_system"],
+    Rings_of_Saturn: ["Equator"],
+    "Electrical_telegraph": ["Pulse_(legume)"],
+    "Enceladus_(moon)": ["Tide"],
+    "Fawn_with_Birds": ["Meshwesh"],
+    "Io_(moon)": ["Tide"],
+    "Metope": ["Somatosensory_system"],
+    "Microscope": ["Mark_Antony"],
+    "Polychrome_Ceiling_of_Altamira": ["American_bison"],
+    "Cave_of_Altamira": ["American_bison"],
+    "Canaba": ["Pyŏngjin"],
+    "Chauvet_Cave": ["Christianity"],
+    "Zoo_Rock": ["Princely_state"],
+    "Pig_iron": ["Pig"],
+    "Serpent_Column": ["Pausanias"],
+    "Steamship": ["Sirius"],
+    "Trireme": ["Olympias"],
+    "Yurt": ["Kyrgyzstan"],
+    Plaster: ["Paris"],
+    Cast_iron: ["Pig"],
+    Chigi_vase: ["Paris"],
+    Pensive_Bodhisattva: ["Somatosensory_system"],
+    Mask_of_Tutankhamun: ["White_movement"],
+    Mask_of_Sargon: ["Akkadian_language"],
+    Prometheus: ["Iapetus_(moon)"],
+    "gw-320": ["Iapetus_(moon)"],
+    "gw-698": ["Iapetus_(moon)"],
+    "gw-948": ["Iapetus_(moon)"],
+    "Europa_(moon)": ["Galileo_Galilei"],
+    Cancelleria_Reliefs: ["Vatican_City"],
+    Charioteer_of_Delphi: ["Via_Sacra"],
+    Bombard: ["Turkey"]
+  });
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
@@ -1457,6 +3255,7 @@
      few thousand lines further down would still be in its temporal dead zone when it did — which throws,
      at boot, on a line that looks like tidying. The same reason `_locSibCache` sits here. */
   let _answerIdx = null;
+  let _choiceTraits = new WeakMap();
   /* HOW MANY BYTES A DECK'S CARDS WEIGH (Aug 2026, on request: "make it so that both Language decks and
      now also History decks mention the file size to download"). A language deck's figure is the size of
      the file that will be fetched, read off disk by `.claude/build-lang-decks.js`; a curated deck has no
@@ -1485,7 +3284,7 @@
      because mounting or deleting a community deck is exactly what takes one off the pending list. It is
      also busted by `deckSyncWrite`, the sync record being the other half of the answer. */
   let _sharedPend = null;
-  function uCacheBust() { _uStudyCache = new Map(); _availCache = null; _cardBytes = new Map(); _nodeBytes = new Map(); _locSibCache = null; _wordFreq = new Map(); _answerIdx = null; _sharedPend = null; }
+  function uCacheBust() { _uStudyCache = new Map(); _availCache = null; _cardBytes = new Map(); _nodeBytes = new Map(); _locSibCache = null; _wordFreq = new Map(); _answerIdx = null; _choiceTraits = new WeakMap(); _sharedPend = null; }
   let _byteEnc = null;
   function cardBytes(id) {
     let n = _cardBytes.get(id);
@@ -1596,7 +3395,7 @@
       LEAF_NODES.forEach((l) => (l.cardIds || []).forEach((cid) => { const a = m.get(cid); if (!a) m.set(cid, [l]); else if (a[a.length - 1] !== l) a.push(l); }));
       queueMicrotask(() => { if (_leavesOf === m) _leavesOf = null; });
     }
-    const a = _leavesOf.get(id);
+    const a = _leavesOf.get(derivativeSource(id));
     return a ? a.slice() : [];
   }
   function touchModified(id) {
@@ -1615,6 +3414,7 @@
 
   function setCardEdit(id, field, value) {
     const c = CARD_BY_ID[id]; if (!c) return;
+    if (typeof value === "string") value = window.FolioCardLines.expandDeepTime(value);
     c[field] = value; // study pages read CARD_BY_ID, so the change is live immediately
     if (isCreatedCard(id)) {
       ADMIN_EDITS.created[id][field] = value;
@@ -1766,7 +3566,7 @@
       y = Math.round(Math.abs(deepNum(m[1])) * mult) * sign;
     // a plain count of years before the present — "780,000 years ago", "12000 BP"
     } else if ((m = /^([+-]?[\d][\d,]*(?:\.\d+)?)\s*(?:years?|yrs?)?\s*(?:ago|bp|b\.p\.|before present)\.?$/i.exec(t))) {
-      y = -Math.round(Math.abs(deepNum(m[1])));
+      y = -Math.round(Math.abs(ageCount(m[1])));
     } else if (/^[+-]?[\d][\d,]*$/.test(t)) y = deepNum(t);     // explicit signed year ("-200", "618", "-300,000")
     else { m = /\b([\d][\d,]*)\s*(BCE|BC)\b/i.exec(t); if (m) y = -deepNum(m[1]);
       else { m = /\b([\d][\d,]*)\s*(CE|AD)\b/i.exec(t); if (m) y = deepNum(m[1]);
@@ -2057,6 +3857,7 @@
 
   function setGlossEdit(key, value) {
     if (!window.GLOSSARY) return;
+    value = window.FolioCardLines.expandDeepTime(value);
     window.GLOSSARY[key] = value;
     if (value === PRISTINE_GLOSS[key]) delete ADMIN_EDITS.glossary[key];
     else ADMIN_EDITS.glossary[key] = value;
@@ -2089,14 +3890,14 @@
     queueAdminSave();
   }
   function setGlossDateEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_DATES[key] = v; else delete window.GLOSSARY_DATES[key];
     if (v === (PRISTINE_GLOSS_DATES[key] || "")) delete ADMIN_EDITS.glossaryDates[key];
     else ADMIN_EDITS.glossaryDates[key] = v;
     queueAdminSave();
   }
   function setGlossTitleEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_TITLES[key] = v; else delete window.GLOSSARY_TITLES[key];
     if (v === (PRISTINE_GLOSS_TITLES[key] || "")) delete ADMIN_EDITS.glossaryTitles[key];
     else ADMIN_EDITS.glossaryTitles[key] = v;
@@ -2168,14 +3969,14 @@
      never gets one (a deck key is namespaced; the check is explicit rather than accidental). Terms do not contribute to the Personal Atlas (Q-P3 c): the button only opens the place. */
   function glossPlaceId(key) { const t = window.ATLAS_GLOSSARY_PLACES; return key && !isDeckGlossKey(key) && t && t.ids && t.ids[key] || null; }
   /* THE POPUP'S OWN ATLAS WINDOW (2026-10-23, on request; docs/glossary-atlas-windows.md). A term that IS a location — a place, or a state, an empire or a people — shows a small map in its popup, drawn by the
-     card windows' engine (startCardGlobe → atlas-windows.js, host class `map-gloss`): the card windows' zoom, recentre and relief buttons (2026-10-24; no globe button), a drag and a pinch or the wheel move and zoom it, and the term's place is the ONLY thing marked — a gold square and the
+     card windows' engine (startCardGlobe → atlas-windows.js, host class `map-gloss`): the card windows' zoom, recentre and relief buttons (2026-10-24; no globe button), a drag and a pinch or the wheel move and zoom it, and the term's place is the ONLY thing marked — a location symbol and the
      name for a point, the name alone for a region or a sea, the Atlas's selection gold over the face of a country, a province or a state, a state or a people AT THE YEAR OF ITS GREATEST EXTENT. Which terms, and where,
      is `windows` of the same lazy table (`atlas/data/glossary-places.js`, build-glossary-places.js: [lon, lat, kind, face, year, zoom]); the rule there is the owner's — only a term specifically about that location
      (the town of Versailles, never the Treaty of Versailles). It NEVER touches the Personal Atlas: nothing here calls markSeen("placesSeen") — a term is no card (Q-P3 c). No window on the Atlas page itself (a map in a
      popup over the map; the precedent is the Atlas's card popup, which strips the locator block), none for a community deck's term; and when the engine cannot draw it (the bundle refused, no WebGL2 for a state of the
      past, a face the engine cannot find) the block GOES rather than the card window's sentence — a popup without a map is the popup of before. WHERE IT SITS (the owner, 2026-10-23): below the
      description and the Library banner, above the Sources fold — the definition is read first, the map is where it happened, the works come last. */
-  const GLOSS_POINT_KINDS = ["capital", "city", "town", "site", "mountain", "cape", "hill", "island", "coord"];   // drawn as a gold mark: the square a present-day capital's, the circle any other's (2026-11-16), a mountain or a hill the peak triangle (2026-11-14); every other kind as the name alone (a region, a sea, a lake, a range, a river — water in blue italic, atlas-windows.js)
+  const GLOSS_POINT_KINDS = ["capital", "city", "town", "site", "mountain", "cape", "hill", "island", "coord"];   // a red square for a present-day capital, a red circle for other points (2026-11-16), a mountain or a hill the peak triangle (2026-11-14); every other kind as the name alone (a region, a sea, a lake, a range, a river — water in blue italic, atlas-windows.js)
   function glossWindowSpec(key) { const t = window.ATLAS_GLOSSARY_PLACES; const w = key && !isDeckGlossKey(key) && t && t.windows && t.windows[key]; return Array.isArray(w) && w.length >= 6 && isFinite(w[0]) && isFinite(w[1]) ? { lon: w[0], lat: w[1], kind: String(w[2] || ""), face: w[3] ? String(w[3]) : "", year: w[4] ? Number(w[4]) : 0, zoom: w[5] ? Number(w[5]) : 0, box: w.length >= 10 && w.slice(6, 10).every(isFinite) ? w.slice(6, 10) : null } : null; }   // box: a face's frame, which the window fits (2026-12-10)
   /* A PRESENT-DAY NATIONAL CAPITAL IS THE ONLY SQUARE (2026-11-16, on request; atlas-windows.js `ownSquare`). The registry's `capital` is Natural Earth's ADM0CAP flag, which also marks
      Johannesburg, not one of South Africa's three capitals (Pretoria, Cape Town and Bloemfontein). Its kind is read as a city's here. */
@@ -2185,14 +3986,16 @@
     if (w.kind === "capital" && GLOSS_NOT_CAPITAL.has(key)) w = Object.assign({}, w, { kind: "city" });
     const said = (w.face ? name + " shaded on an interactive globe" + (w.year ? ", at its greatest extent in " + yearLabel(w.year) : "") : name + " marked on an interactive globe") + ". Drag to turn it; pinch or scroll to zoom; the arrow keys turn it and + and − zoom.";
     const kind = w.face ? "region" : GLOSS_POINT_KINDS.indexOf(w.kind) >= 0 ? "point" : "region";   // "region": no dot, the name centred on the point — a face carries its own shading
-    return '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
+    const caption = w.face ? (w.year ? "The highlighted area shows the extent of " + name + " in " + yearLabel(w.year) + "." : "The shading outlines " + name + ".")
+      : w.kind === "capital" ? "The square marks " + name + ", a national capital." : "The map shows the location of " + name + ".";
+    return mapCaptionHTML(caption) + '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
       (w.face ? ' data-map-face="' + esc(w.face) + '" data-map-facekind="' + esc(w.kind) + '"' : "") + (w.year ? ' data-map-year="' + w.year + '"' : "") + (w.zoom ? ' data-map-zoom="' + w.zoom + '"' : "") + (w.box ? ' data-map-box="' + w.box.join(",") + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' + GLOSS_ZOOM_HTML + "</div>" +
       // the year whose borders are drawn, under every window that shades a state (2026-11-13, on request)
       (w.face && w.year ? '<p class="map-borders">Borders of ' + esc(yearLabel(w.year)) + (w.kind === "people" || w.kind === "culture" ? "" : ", at its greatest extent") + "</p>" : "");
   }
   /* THE WINDOW'S BUTTONS (2026-10-24, on request: "they do not have any buttons like we have in the atlas windows of the cards to zoom in or turn on and off the relief"): the card windows' own column —
-     zoom in and out (`.mc-zstep`: gone 2026-12-15, back 2026-12-16 above 640 px only — a phone pinches), recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
+     zoom in and out, recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
   const GLOSS_ZOOM_HTML = '<div class="mc-zoom">' +
     '<button type="button" class="mc-btn mc-zstep" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
     '<button type="button" class="mc-btn mc-zstep" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
@@ -2339,7 +4142,22 @@
   function glossStartYear(k) {
     let t = glossDatesFlat((window.GLOSSARY_DATES && window.GLOSSARY_DATES[k]) || "").replace(/[‐‑‒–—―−]/g, "-");
     if (!t) return null;
+    // A range such as "9th–13th centuries CE" shares the era at the end.
+    // Use the first century as in glossTermStart, without changing the displayed period.
+    const century = /^\D*\b([1-9]\d?)(?:st|nd|rd|th)(?:\s*-\s*[1-9]\d?(?:st|nd|rd|th))? centur(?:y|ies) (BCE|BC|CE|AD)$/i.exec(t);
+    if (century) return /^b/i.test(century[2]) ? -100 * century[1] : 100 * (century[1] - 1) + 1;
     const ys = [];
+    // For headings that begin with an age, use the conventional BP baseline for sorting only.
+    // Read the range before the general year parser can mistake a thousands group for a CE year.
+    const age = /^\D*(\d[\d,]*(?:\.\d+)?)(?:\s*-\s*(\d[\d,]*(?:\.\d+)?))?\s+([BGMk]ya|(?:(?:billion|million|thousand) )?years ago)\b/i.exec(t);
+    if (age) {
+      // In "4.568 – 4.567 Gya" the unit applies to both ends. With separate
+      // units ("2.6 Mya – 11,500 BP") the first age already gives the start.
+      const scale = DEEP_MAG[age[3].toLowerCase().split(" ")[0]] || 1;
+      const oldest = Math.max(ageCount(age[1], scale), age[2] ? ageCount(age[2], scale) : 0);
+      return 1950 - Math.round(oldest);
+    }
+    t = t.replace(/^(\D*\d{3}0)s\b/, "$1");   // "1610s, traditionally 1616" sorts from 1610
     t = t.replace(/(\d{1,4})\s*-\s*(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /^b/i.test(era) ? -1 : 1; ys.push(s * +a, s * +b); return " "; });
     t = t.replace(/(\d{1,4})\s*(BCE|BC|CE|AD)\b/gi, (m, n, era) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
     t = t.replace(/\b(BCE|BC|CE|AD)\s*(\d{1,4})\b/gi, (m, era, n) => { ys.push((/^b/i.test(era) ? -1 : 1) * +n); return " "; });
@@ -2426,6 +4244,8 @@
   /* ---------- state / persistence ---------- */
   cardDeltaPruneAndStore();   // saved edits the shipped files now carry leave the overlay (see cardDeltaPrune)
   const STORE_KEY = "folio_v1";
+  const TOUR_KEY = "folio_tour_v1";
+  const HOME_SEEN_KEY = "folio_home_seen_v1";
   const DEFAULT_THEME = "spark";
   function defaultState() {
     return {
@@ -2438,7 +4258,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, attemptFirst: false, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { derivativeQuestions: true, answerMode: "write", night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ad", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -2674,7 +4494,14 @@
       if (JSON.stringify(now) !== was) st[k] = now;
     });
   }
+  // Remember the state on arrival, before boot or a preview can save preferences.
+  // Keep the welcome page available across hash navigation during this visit.
+  let firstVisit = true;
+  // An older profile used choices and opted into follow-ups. Preserve
+  // both defaults without creating overrides on any of its decks.
+  const legacyStudyDefaults = { derivativeQuestions: false, answerMode: "choice" };
   let S = load();
+  S.settings = { ...legacyStudyDefaults, ...S.settings };
   migrateDinoIds(S);
   if (S.settings && !S.settings.home) S.settings.home = { name: "Netherlands", lon: 5.32, lat: 52.1 };   // back-fill for saves made before Home location existed (settings are shallow-merged, so an older save's settings object lacks it)
   if (S.settings && S.settings.tts === undefined) S.settings.tts = false;         // back-fill: TTS is OFF by default (an explicit stored choice is kept)
@@ -2778,6 +4605,7 @@
   function load() {
     try {
       const raw = localStorage.getItem(STORE_KEY);
+      firstVisit = !raw && !localStorage.getItem(HOME_SEEN_KEY) && !localStorage.getItem(TOUR_KEY);
       if (!raw) return defaultState();
       return Object.assign(defaultState(), JSON.parse(raw));
     } catch (e) {
@@ -3355,7 +5183,7 @@
      `studySettings`, picked from `S.settings` by `SYNCED_SETTINGS` and written back by `applyProgress`; `S.settings` stays the one
      place every reader reads, so nothing migrates. A blob without the field (an older row, a fresh account) leaves this device's
      settings as they are, and only keys the blob carries are written. */
-  const SYNCED_SETTINGS = ["newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "attemptFirst", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
+  const SYNCED_SETTINGS = ["derivativeQuestions", "answerMode", "newPerDay", "maxReviewsPerDay", "limitsCustom", "reviewRandom", "reviewOrder", "questionVariety", "loadBalance", "easyDays", "recallFirst", "dayEnd", "sched", "retention", "fsrsParams"];
   function studySettingsBlob() { const o = {}, st = (S && S.settings) || {}; SYNCED_SETTINGS.forEach((k) => { if (st[k] !== undefined) o[k] = st[k]; }); return o; }
   function applyStudySettings(o) {
     if (!o || typeof o !== "object" || Array.isArray(o) || !S.settings) return;
@@ -3377,13 +5205,18 @@
   function applyProgress(p, keepLog) {
     const base = emptyProgress();
     PROGRESS_FIELDS.forEach((k) => { S[k] = JSON.parse(JSON.stringify(p && p[k] !== undefined ? p[k] : base[k])); });
-    applyStudySettings(p && p.studySettings);   // the synced study defaults (see SYNCED_SETTINGS); absent = this device's stay
+    applyStudySettings({ ...legacyStudyDefaults, ...p?.studySettings });
     migrateDinoIds(S);   // an old record from another device may still name the Dinosaurs ids (see DINO_TO_PAL)
     if (keepLog) { if (!Array.isArray(S.revlog)) S.revlog = []; return; }
     S.revlog = Array.isArray(p && p.revlog) ? JSON.parse(JSON.stringify(p.revlog)) : [];
     try { localStorage.removeItem(REV_SYNC_KEY); } catch (e) {}
   }
-  function emptyProgress() { const d = defaultState(), p = {}; PROGRESS_FIELDS.forEach((k) => { p[k] = d[k]; }); return p; }
+  function emptyProgress() {
+    const d = defaultState(), { derivativeQuestions, answerMode } = d.settings;
+    const p = { studySettings: { derivativeQuestions, answerMode } };
+    PROGRESS_FIELDS.forEach((k) => { p[k] = d[k]; });
+    return p;
+  }
   /* SETTINGS → DANGER ZONE → RESET PROGRESS CLEARS PROGRESS, AND NOTHING ELSE (Aug 2026, on a bug report:
      "I purposely reset my study progress and then encountered that bug" — the bug being that the home page
      turned back into a first-time visitor's and the reader's Daily study decks were gone).
@@ -3432,12 +5265,17 @@
      history for a card with no record; the archive itself is what the FSRS optimiser fits on, and
      deleting somebody's measurements because they re-started a deck is a different act from forgetting
      where they had got to. */
-  function resetEntryProgress(id) {
-    const ids = entryCardIds(id);
-    if (!ids.length) return 0;
+  function entryProgressIds(ids) {
     const set = new Set(ids);
+    // Both the reset and its confirmation include paused and locked derivative questions.
+    Object.keys(S.cards).forEach((cid) => { if (set.has(derivativeSource(cid))) set.add(cid); });
+    return set;
+  }
+  function resetEntryProgress(id) {
+    const set = entryProgressIds(entryCardIds(id));
+    if (!set.size) return 0;
     let n = 0;
-    ids.forEach((cid) => {
+    set.forEach((cid) => {
       if (S.cards && S.cards[cid]) { delete S.cards[cid]; n++; }
       if (S.buried) delete S.buried[cid];
     });
@@ -4395,6 +6233,13 @@
       }
     }, 4000);
   }
+  function playingGame() { return current.name === "gamearchive" || !!GAME_NAMES[current.name]; }
+  // A slow first download can finish after Home's loading timeout. Apply the data now,
+  // but leave a live board or study session intact. The next navigation uses the new data.
+  function repaintAfterOverrides() {
+    if (!current || current.name === "study" || playingGame()) return;
+    render();
+  }
   async function cloudBootOverrides() {
     /* TWO REQUESTS, AND THE FIRST IS A TIMESTAMP (Aug 2026). This selected `data` up front, which
        downloads the WHOLE published overlay on every page load before anything has decided whether it
@@ -4415,7 +6260,7 @@
     if (surelyNotAdmin && CARD_FILE_KINDS.some((k) => ADMIN_EDITS[k] && Object.keys(ADMIN_EDITS[k]).length)) {
       reapplyAdminOverlay(overlayFromCloud(ADMIN_EDITS, false));
       try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); } catch (e) {}
-      if (current) render();
+      repaintAfterOverrides();
     }
     let baseline = null; try { baseline = localStorage.getItem(CLOUD_TS_KEY); } catch (e) {}
     const fresh = head.data[0].updated_at !== baseline;
@@ -4430,7 +6275,7 @@
       reapplyAdminOverlay(overlayFromCloud(row.data || {}, cloudCanPublish()));
       try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); localStorage.setItem(CLOUD_TS_KEY, row.updated_at); } catch (e) {}
       _cloudLastSent = remote;
-      if (current) render();
+      repaintAfterOverrides();
     } else {
       _cloudLastSent = remote;
       if (cloudCanPublish() && stableJson(overlayForCloud(ADMIN_EDITS)) !== remote) cloudQueuePush();   // this admin device edited while offline → publish
@@ -5088,6 +6933,7 @@
   }
   function glossKeyTitle(k) { return (k || "").replace(/_\([^)]*\)$/, "").replace(/_/g, " ").trim(); }   // humanized slug
   function glossTitle(k) {
+    if (typeof k === "string" && k.startsWith("lang:")) return k.slice(5);
     const u = uGlossParse(k);
     if (u) return u.entry.title || glossKeyTitle(u.slug);
     const T = window.GLOSSARY_TITLES || {};
@@ -5098,6 +6944,7 @@
     const m = String(name || "").match(/^(.*?)(\S+)$/);
     if (!m) return [];
     const pre = m[1], w = m[2], out = [];
+    if (/^papyrus$/i.test(w)) out.push(pre + w.slice(0, -2) + "i");
     if (/[^aeiou]y$/i.test(w)) out.push(pre + w.slice(0, -1) + "ies");                 // city -> cities
     else if (/(s|x|z|ch|sh|o)$/i.test(w)) { out.push(pre + w + "es"); out.push(pre + w + "s"); } // hero -> heroes (also lenient +s)
     else out.push(pre + w + "s");                                                       // dragon -> dragons
@@ -5293,6 +7140,10 @@
      collection root is listed (pass the card's id as `cardId`), and in a glossary popup only when the term being
      read is itself tagged with one of `tags`; everywhere else it stays plain text. A hand-written data-k still links. */
   const GLOSS_ONLY_IN = {
+    // Enceladus in the Gigantomachy is a giant.
+    "Enceladus_(moon)": { roots: ["astro"], tags: ["astronomy"] },
+    // “The totality of natural numbers” is unrelated to eclipses.
+    "Totality_(eclipse)": { roots: ["astro"], tags: ["astronomy", "eclipses"], text: /\beclipses?\b/i },
     Sense: { roots: ["psych", "bio"], tags: ["psychology", "biology", "neuroscience"] },
     Pain: { roots: ["psych", "bio"], tags: ["psychology", "biology", "neuroscience", "medicine"] },
     /* "behaviour" in a history card ("his behaviour at court") is not the science term (2026-11-14, on request: "'behaviour' should only ever be a gloss link within the biology and psychology collections") */
@@ -5329,11 +7180,22 @@
     Vacuum: { roots: ["astro"], tags: ["astronomy", "physics"] },
     Orbital_eccentricity: { roots: ["astro"], tags: ["astronomy"] },
     "Jupiter_(planet)": { roots: ["astro"], tags: ["astronomy"] },
+    "Ceres_(dwarf_planet)": { roots: ["astro"], tags: ["astronomy"], popup: true },
+    "Charon_(moon)": { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Saturn_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     /* 2026-12-04, on request (pal-731: "the word 'moon' should never be gloss linked except in the Astronomy collection" — its "half-moon-shaped
        wrist bone" linked the Moon). The planets' bare names are aliases here only, as Jupiter's and Saturn's are: in a Roman card
        Mercury, Venus, Mars and Neptune are the gods, and Pluto in a Greek or Egyptian card is the god of the dead */
     Moon: { roots: ["astro"], tags: ["astronomy"] },
+    // Stars on flags, fireballs from bombs and the cruiser Aurora have other meanings.
+    Star: { roots: ["astro"], tags: ["astronomy"] },
+    Giant_star: { roots: ["astro"], tags: ["astronomy"] },
+    "Mass_transfer_(astronomy)": { roots: ["astro"], tags: ["astronomy"] },
+    Nova: { roots: ["astro"], tags: ["astronomy"] },
+    // The 21 cm radio line is distinct from the optical hydrogen lines in stellar spectra.
+    Hydrogen_line: { roots: [], tags: [], text: /\b(?:21[ -]?(?:cm|centimet(?:re|er)s?)|1,?420\s*(?:MHz|megahertz)|hyperfine)\b/i },
+    "Fireball_(meteor)": { roots: ["astro"], tags: ["astronomy"], text: /\bmeteor(?:ite|oid)?s?\b/i },
+    Aurora: { roots: ["astro"], tags: ["astronomy"], text: /\b(?:northern|southern) lights\b/i },
     /* the weight of silver, never a gift: "men of talent" in a China card is ability (2026-12-10, on request, cnh-274: "'talent' is incorrect gloss in this context"); the six cards of these collections that mean ability are in GLOSS_OFF_CARD */
     /* the Homeric hero (2026-12-10): elsewhere a Diomedes is a Roman grammarian or the islands of the Bering Strait */
     Diomedes: { roots: ["col-13"], tags: ["greece", "mythology"] },
@@ -5345,7 +7207,7 @@
     "Venus_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Mars_(planet)": { roots: ["astro"], tags: ["astronomy"] },
     "Neptune_(planet)": { roots: ["astro"], tags: ["astronomy"] },
-    Pluto: { roots: ["astro"], tags: ["astronomy"] },
+    Pluto: { roots: ["astro"], tags: ["astronomy"], popup: true },
     "Theme_(Byzantine_district)": { roots: [], text: /Byzantine (?:Empire|empire|emperors?|state|army|provinces?)|Byzantium|Eastern Roman Empire/, tags: ["byzantium", "byzantine", "byzantine empire"] },
     /* 2026-11-29: the Egyptian god's bare alias "Shu" took the Shu Wang Fu, a Ming prince's residence in Chengdu (gc-505),
        and the astronomer's black hole took Calcutta's "Black Hole" (gin-504); each now links by itself only where it belongs */
@@ -5366,6 +7228,9 @@
      Collection root id → { the key a surface resolves to: the key it opens instead }. Applied to a card's own
      auto-links only (pass `cardId`); a hand-written data-k is left as written. */
   const GLOSS_REDIRECT_IN = {
+    bio: { Translation: "Translation_(biology)" },
+    // These names refer to Solar System bodies in Astronomy.
+    astro: { "Vesta_(mythology)": "4_Vesta", "Uranus_(mythology)": "Uranus_(planet)", "Rhea_(mythology)": "Rhea_(moon)", Titans: "Titan_(moon)" },
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
@@ -5374,7 +7239,7 @@
     /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §3): in a Roman card "Spain" is Hispania, "Syria" Roman
        Syria, "Britain" Roman Britain, "Greek(s)" the ancient Greeks, "Egypt" ancient Egypt and a capitalised "Earth" the goddess Terra (Tellus, Mother
        Earth) — GLOSS_REDIRECT_ANCIENT reached only the dated cards; the few sentences that mean the modern sense opt out in GLOSS_OFF_CARD_RM */
-    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", Italy: "Roman_Italy", Spain: "Hispania", Syria: "Roman_Syria", Great_Britain: "Roman_Britain",
+    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", "Mars_(planet)": "Mars_(mythology)", Italy: "Roman_Italy", Spain: "Hispania", Syria: "Roman_Syria", Great_Britain: "Roman_Britain",
       Greece: "Ancient_Greece", Egypt: "Ancient_Egypt", Earth: "Terra_(mythology)" },   /* 2026-12-10, on request (rm-716): "Italian should be an alias for Italia throughout the ancient Rome collection" */
     /* 2026-12-10, on request (gr-899: "Sun (collection specific gloss, only capitalised links)"): a capitalised "Sun" in a Greek card is the god Helios — the
        star's key is case-sensitive, so "the sun" stays plain; gr-826 (Aristarchus' Sizes and Distances of the Sun and Moon) is the star and opts out */
@@ -5392,6 +7257,9 @@
      backbone), while "spinal column" still links everywhere; "Roman" / "Romans" open Ancient_Rome only in Ancient Rome. A popup applies
      `tags` to the term being read, as GLOSS_ONLY_IN does. A hand-written data-k still links. */
   const GLOSS_SURFACE_ONLY_IN = {
+    // The bare verb is common. Keep the archaeological term searchable without linking verbs.
+    tell: { roots: [], tags: [] },
+    tells: { roots: [], tags: [] },
     /* 2026-12-19, on request (the Greece full audit, §3): four surfaces that linked in the wrong sense across the Greece collection. "elder(s)" is a
        starets only in Russia (Sparta's council of elders, a chorus of elders, an elder brother were opening an Orthodox monk); "spoke" is almost always
        the verb, so it never links bare ("spokes" and "spoked wheel" still do); "liberator(s)" is Garrison's newspaper only in the United States (Zeus
@@ -5461,15 +7329,17 @@
     Object.keys(GLOSS_REDIRECT_ANCIENT).forEach((k) => { const r = GLOSS_REDIRECT_ANCIENT[k]; if (y >= r[1]) anc[k] = r[0]; });
     return Object.keys(anc).length ? Object.assign(anc, own || {}) : own;
   }
-  function glossScopedOff(cardId, text) {
+  function glossScopedOff(cardId, text, hostKey) {
     const root = cardId ? cardCollectionRoot(cardId) : null, rid = root && root.id;
     return Object.keys(GLOSS_ONLY_IN).filter((k) => {
       const r = GLOSS_ONLY_IN[k];
       if (rid && r.roots.includes(rid)) return false;
+      // Only terms that opt in may also link from a popup with matching subject tags.
+      if (hostKey && r.popup && glossScopedOk(k, hostKey)) return false;
       return !(r.text && text && r.text.test(text));
     });
   }
-  function autoLinkGlossary(rootEl, answerText, offKeys, scope, cardId) {
+  function autoLinkGlossary(rootEl, answerText, offKeys, scope, cardId, hostKey) {
     if (!rootEl) return;
     const idx = glossIndexFor(scope);
     if (!idx || !idx.re) return;
@@ -5480,7 +7350,7 @@
     const answerKey = answer ? ((idx.byAnySurface || idx.byName)[answer] || idx.byName[answer]) : null;
     if (answerKey) linked.add(answerKey);
     if (offKeys && offKeys.length) offKeys.forEach((k) => linked.add(k));   // terms the editor removed in this card's background — keep them un-linked
-    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "").forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
+    if (!scope || scope === GLOSS_SCOPE_SITE) glossScopedOff(cardId, rootEl.textContent || "", hostKey).forEach((k) => linked.add(k));   // GLOSS_ONLY_IN: a collection-bound term stays plain outside its collections
     // respect hand-added links already in the source: don't auto-link a term the editor linked manually
     rootEl.querySelectorAll(".ttip[data-k]").forEach((sp) => linked.add(sp.getAttribute("data-k")));
     // gather eligible text nodes in document order (skip links + the answer term)
@@ -5500,6 +7370,11 @@
     let nd;
     while ((nd = walk.nextNode())) nodes.push(nd);
     const redir = (!scope || scope === GLOSS_SCOPE_SITE) ? glossRedirectsFor(cardId) : null;   // GLOSS_REDIRECT_IN
+    // A glossary popup has no card collection. Limit Solar System readings to
+    // the exact names in astronomy entries, leaving mythological plurals alone.
+    const hostTags = scope === GLOSS_SCOPE_SITE && hostKey && window.GLOSSARY_TAGS?.[hostKey];
+    const astronomy = hostTags && hostTags.includes("astronomy");
+    const proteinSynthesis = hostTags && hostTags.includes("biology") && /\b(?:genes?|RNA|mRNA|codons?|ribosomes?)\b/i.test(rootEl.textContent);
     const surfRoot = cardId ? ((cardCollectionRoot(cardId) || {}).id || null) : null;   // GLOSS_SURFACE_ONLY_IN
     for (const tn of nodes) {
       const text = tn.nodeValue;
@@ -5520,6 +7395,8 @@
             if (k2) { key = k2; surface = pre; idx.re.lastIndex = m.index + pre.length; }
           }
         }
+        if (proteinSynthesis && key === "Translation") key = GLOSS_REDIRECT_IN.bio.Translation;
+        if (astronomy && (surface === "Titan" || surface === "Rhea" || surface === "Vesta")) key = GLOSS_REDIRECT_IN.astro[key] || key;
         if (key && redir && redir[key] && (redir[key] in (window.GLOSSARY || {}))) key = redir[key];
         /* A MATCH THAT RESOLVES TO NOTHING MUST NOT SWALLOW THE NAME INSIDE IT (2026-11-22, on a report: jp-202 linked
            Go-Shirakawa at its SECOND mention). The pattern is case-insensitive, so "emperor Go-Shirakawa" matched the
@@ -5639,7 +7516,14 @@
   function restoreGlossWins(saved) {
     if (!saved || !Array.isArray(saved.w) || !saved.w.length) return;
     if (saved.r && current && saved.r !== current.name) return;   // only restore popups for the page they were opened on (a study popup won't float over Home)
-    const eligible = saved.w.filter((o) => o && o.k && window.GLOSSARY && (o.k in window.GLOSSARY));   // skip terms no longer in the glossary
+    // On a direct card URL the first render is a loading screen. Wait for the
+    // card itself, whose render would immediately dismiss the restored window.
+    if (current?.name === "card" && !cardExtraLoaded(current.params.id)) {
+      const owner = current;
+      withCardExtra(owner.params.id, () => { if (current === owner) restoreGlossWins(saved); });
+      return;
+    }
+    const eligible = saved.w.filter((o) => o && o.k && window.GLOSSARY && ((languageGlossView(o.k)?.key || o.k) in window.GLOSSARY));   // skip terms no longer in the glossary
     const list = isMobileGloss() ? eligible.slice(0, 1) : eligible;   // mobile shows one sheet at a time; opening a 2nd would destroy the 1st
     const seen = new Set();
     list.forEach((o) => {
@@ -5907,6 +7791,9 @@
   }
   function wireGlossDoubleTap(win) { glossDoubleTap(win, () => removeGlossWin(win, true)); }
   function openGlossWin(key, triggerEl, pos) {
+    const view = triggerEl?.dataset?.langTerm ? "lang:" + triggerEl.dataset.langTerm : key;
+    const language = languageGlossView(view);
+    if (language) key = language.key;
     if (!glossGlobalsWired) {
       glossGlobalsWired = true;
       document.addEventListener("keydown", (e) => {
@@ -5921,9 +7808,11 @@
     // to be captured here, at the top: by the time the popup below is built the term is already recorded, so
     // anything asking "is this new?" at render time would always be told no.
     const firstSeen = !isDeckGlossKey(key) && markSeen("glossSeen", key);
-    if (firstSeen) { refreshTtipNew(key); sfx("discover"); checkAchievements(); }
+    if (language) visitedLanguageNames.add(language.name);
+    if (firstSeen || language) refreshTtipNew(key);
+    if (firstSeen) { sfx("discover"); checkAchievements(); }
     const mobile = isMobileGloss();
-    const existing = glossWins.find((w) => w.dataset.k === key);
+    const existing = glossWins.find((w) => w.dataset.k === view);
     if (existing) { if (!mobile) { focusGlossWin(existing); flashGloss(existing); } return; }
 
     if (mobile) {
@@ -5936,7 +7825,7 @@
 
     const win = document.createElement("div");
     win.className = "gloss-win" + (mobile ? " gloss-sheet" : "");
-    win.dataset.k = key;
+    win.dataset.k = view;
     win.innerHTML =
       '<div class="gloss-bar">' +
         (mobile && glossBack.length ? '<button class="gloss-back" type="button" aria-label="Back to ' + esc(glossTitle(glossBack[glossBack.length - 1])) + '" title="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 5 8 12 15 19"/></svg></button>' : "") +
@@ -5953,13 +7842,21 @@
         /* No key at the foot (2026-11-13, on request): the admin's key line of Nov 2026 is gone — a
            gloss popup shows no id, unlike a card. */
       '</div>';
-    { const gt = win.querySelector(".gloss-title"); if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>"; else gt.textContent = glossTitle(key); }   // a literary work's title in italic (GLOSS_WORK_KEYS)
+    const gt = win.querySelector(".gloss-title");
+    if (GLOSS_WORK_KEYS.has(key) || GLOSS_FOREIGN_KEYS.has(key)) gt.innerHTML = "<i>" + esc(glossTitle(key)) + "</i>";
+    else gt.textContent = glossTitle(view);
+    if (language) {
+      win.querySelector(".gloss-body").insertAdjacentHTML("afterbegin",
+        '<div class="gloss-lang-context">' + esc(language.detail) + '</div>' +
+        '<div class="label gloss-lang-article">Related entry · ' + esc(glossTitle(key)) + '</div>');
+    }
     const dEl = win.querySelector(".gloss-dates");
     const dates = glossDates(key);
     if (dates) dEl.innerHTML = glossDatesHTML(dates); else dEl.remove();
     let descText = glossText(key);
     if (dates) descText = stripDupDates(descText, glossDatesFlat(dates)); // drop a parenthetical date identical to the label
-    renderGlossDesc(win.querySelector(".gloss-desc"), key, descText);   // render its HTML + auto-link other terms
+    const desc = win.querySelector(".gloss-desc");
+    renderGlossDesc(desc, key, descText);   // render its HTML + auto-link other terms
     renderGlossImage(win.querySelector(".gloss-imgslot"), key);         // the term's illustration, floated top-right
     // the works behind the description, as a compact fold under it. It sits AFTER the floated image slot
     // in the flow, so it clears the picture rather than wrapping beside it.
@@ -5974,21 +7871,33 @@
     { const ws = win.querySelector(".gloss-wikislot");
       ws.innerHTML = glossWikiHTML(key);
       if (!dataReady("glossWiki") && !isDeckGlossKey(key)) ensureData("glossWiki").then(() => { if (win.isConnected) ws.innerHTML = glossWikiHTML(key); }); }
+    function showLoadingBefore(anchor) {
+      const status = document.createElement("div");
+      status.className = "data-loading gloss-loading";
+      status.setAttribute("role", "status");
+      status.innerHTML = '<span class="dl-globe" aria-hidden="true"></span>Loading…';
+      anchor.before(status);
+      return status;
+    }
     /* The description, the picture and the Sources fold are fed by the lazy `glossExtra` bundle
        (glossary-extra.js: the texts since Oct 2026, GLOSSARY_IMAGES + GLOSSARY_SOURCES since Sep).
-       It is warmed at idle after boot, so in practice it is already here — but a reader who opens
-       a term within a second of first paint would otherwise get a popup with an empty paragraph, no
-       picture and no Sources fold, and NOTHING would say so or ever put them there. So: fill now with
-       whatever is loaded, and fill the three slots again if the bundle lands afterwards.
+       On a phone the first popup usually starts the download. Fill whatever is already
+       loaded, then fill the three slots again when the bundle lands.
        It re-fills the SLOTS rather than re-opening the popup, which would take away a scroll
        position, a drag and any nested term the reader had already opened. `win.isConnected`
        because the popup may be long closed by the time the file arrives. */
-    if (!dataReady("glossExtra")) {
-      ensureData("glossExtra").then(() => {
+    if (!dataReady("glossExtra") && !isDeckGlossKey(key)) {
+      const loading = !descText && showLoadingBefore(desc);
+      ensureData("glossExtra").then((ok) => {
         if (!win.isConnected) return;
+        if (loading) loading.remove();
         let late = glossText(key);
         if (dates) late = stripDupDates(late, glossDatesFlat(dates));
-        renderGlossDesc(win.querySelector(".gloss-desc"), key, late);
+        if (!ok && !late) desc.textContent = "Couldn’t load the definition. Reopen this term to try again.";
+        else {
+          renderGlossDesc(desc, key, late);
+          setupTooltips(desc);   // these nested links replaced the ones wired when the window opened
+        }
         renderGlossImage(win.querySelector(".gloss-imgslot"), key);
         const sl = win.querySelector(".gloss-srcslot");
         sl.innerHTML = sourcesHTML(glossSources(key), { compact: true });
@@ -6017,10 +7926,13 @@
       const ready = !pic || (pic.complete && pic.naturalWidth);
       if (!ready) {
         win.dataset.imgwait = "1";
+        // The entire body is transparent during this wait, so put the icon beside it.
+        const loading = showLoadingBefore(win.querySelector(".gloss-body"));
         let done = false;
         const release = () => {
           if (done || !win.isConnected) return;
           done = true;
+          loading.remove();
           delete win.dataset.imgwait;
           if (!mobile) { if (pos && isFinite(pos.left) && isFinite(pos.top)) clampGlossWin(win); else positionGlossBeside(win, triggerEl); }
         };
@@ -6105,13 +8017,14 @@
         // sentence is heard as part of the sentence
         let body = "";
         if (desc) { const cl = desc.cloneNode(true); cl.querySelectorAll("sup.fn").forEach((m) => m.remove()); body = (cl.textContent || "").replace(/\s+/g, " ").trim(); }
-        return [{ text: glossTitle(key) + ". " + (dates ? glossDatesFlat(dates) + ". " : "") + body }];
+        const intro = language ? language.name + ". " + language.detail + " Related entry. " : "";
+        return [{ text: intro + glossTitle(key) + ". " + (dates ? glossDatesFlat(dates) + ". " : "") + body }];
       };
       const bar = win.querySelector(".gloss-bar");
       const pb = document.createElement("button");
       pb.className = "tts-play gloss-play"; pb.type = "button";
       pb.setAttribute("aria-label", "Read this entry aloud"); pb.setAttribute("title", "Read aloud");
-      pb.innerHTML = TTS_PLAY_SVG;
+      pb.innerHTML = TTS_HEADPHONES_SVG;
       bar.insertBefore(pb, bar.querySelector(".gloss-edit") || bar.querySelector(".gloss-close"));
       pb.addEventListener("click", (e) => { e.stopPropagation(); ttsPlayClick(glossParts(), pb); });
       // opening a gloss link interrupts the current read: half a second of silence, then the popup is read instead
@@ -6133,7 +8046,8 @@
   function markTtipNew(el) {
     const k = el.dataset.k;
     // data-new: a curated term not yet opened; data-seen: one the reader has opened (a visited-link purple). A deck term is neither.
-    const curated = k && !isDeckGlossKey(k), seen = !!(curated && S.glossSeen && S.glossSeen[k]);
+    const curated = k && !isDeckGlossKey(k);
+    const seen = el.dataset.langTerm ? visitedLanguageNames.has(el.dataset.langTerm) : curated && S.glossSeen && S.glossSeen[k];
     if (curated && !seen) el.setAttribute("data-new", "1"); else el.removeAttribute("data-new");
     if (seen) el.setAttribute("data-seen", "1"); else el.removeAttribute("data-seen");
   }
@@ -6905,7 +8819,7 @@
       Object.keys(S.cards).forEach((id) => {
         const c = S.cards[id];
         if (!c || !c.due || c.status === "new") return;
-        if (isSuspended(id) || !avail.has(id)) return;   // set aside or in a coming-soon collection: not work
+        if (isSuspended(id) || !scheduledCardAvailable(avail, id)) return;
         const d = Math.round((c.due - t) / DAY);
         if (d >= 0 && d <= LOAD_DAYS) due[d] = (due[d] || 0) + 1;
       });
@@ -7068,12 +8982,17 @@
     const preInterval = Number(c.interval) || 0;   // …and the interval it was on, which the grade overwrites
     // the card's FIRST attempt today (c.last is still the previous review) — only a first attempt can decide
     // "right first try", since a learning card comes back later in the same session
-    const firstToday = !c.last || dayKey(c.last) !== todayStr();
+    const today = todayStr();
+    const firstToday = !c.last || dayKey(c.last) !== today;
+    const [answers, misses, spent] = firstToday ? [0, 0, 0] : cardDayStats(id, c, today);
     const t = now();
 
     // the whole of the schedule — see THE SCHEDULER above. The config comes from the card's OWN deck, so a
     // deck on FSRS is scheduled by FSRS wherever it was studied from (see cardEntryId).
     c = schedAnswer(c, g, t, id, schedCfgFor(id));
+    // One fixed-size total for the day of c.last. The card already travels with
+    // progress and Undo, including when a parent subject and a subdeck overlap.
+    c.dayStats = [answers + 1, misses + (g === "again" ? 1 : 0), spent + (activeMs ?? ms ?? 0)];
     S.cards[id] = c;
     /* SUCCESSIVE RELEARNING — the day this card was recalled, if it was recalled at all (see CRIT_DAYS).
        It is written HERE rather than inside the scheduler because `schedAnswer` is pure and must stay so:
@@ -7227,7 +9146,7 @@
     if (_infoAnchor) { _infoAnchor.setAttribute("aria-expanded", "false"); _infoAnchor = null; }
   }
   function infoBubbleHTML(kind, id, anchor) {
-    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-label")) + '</b>';
+    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-description")) + '</b>';
     const c = cardById(id);
     if (kind === "stars") {
       const d = c ? cardDifficultyShown(c) : null;
@@ -7429,6 +9348,21 @@
     for (let i = 0; i < log.length; i++) if (log[i] && log[i][0] === id) out.push(revRead(log[i]));
     return out;
   }
+
+  // Older saves have only the local review log, whose durations are capped.
+  // Read it for a card last answered today until the first new grade replaces it.
+  function cardDayStats(id, card, today) {
+    if (Array.isArray(card.dayStats) && card.dayStats.length === 3) return card.dayStats;
+    let answers = 0, misses = 0, ms = 0;
+    for (const row of revForCard(S, id)) {
+      if (dayKey(row.t) !== today) continue;
+      answers++;
+      if (!row.correct) misses++;
+      ms += row.secs * 1000;
+    }
+    return [answers, misses, ms];
+  }
+
   /* Rows → one sequence of `{t, g}` per card, in order: the shape the FSRS optimiser fits against.
      IT LIVES HERE, BESIDE `revRead`, and not in the optimiser, because it is the only part of the fit that
      knows what a row IS — the row shape is documented as living in exactly two places and this would have
@@ -7630,7 +9564,7 @@
     const buckets = new Array(days).fill(0);
     let backlog = 0;
     Object.keys(cards).forEach((id) => {
-      if (susp[id] || !avail.has(id)) return;                 // suspended, or inside a coming-soon collection
+      if (susp[id] || !scheduledCardAvailable(avail, id)) return;
       const due = cards[id].due;
       if (!due) return;
       if (due <= end.getTime()) { buckets[0] += 1; if (due < Date.now()) backlog += 1; return; }
@@ -7931,17 +9865,17 @@
     // the common case, and the one nearly every reader is in: nothing has been dragged anywhere
     if (!Object.keys(deckNestMap()).length) {
       if (isGroupId(id)) return [];
-      if (id === COTD_ENTRY) return cotdIds();
+      if (id === COTD_ENTRY) return withDerivatives(cotdIds());
       const mine = own(id);
       if (mine) return mine;
-      return subtreeCardIds(NODE_BY_ID[id]);
+      return withDerivatives(subtreeCardIds(NODE_BY_ID[id]));
     }
     const guard = _guard || new Set();
     if (guard.has(id)) return [];
     guard.add(id);
     const out = new Set();
     if (!isGroupId(id)) {
-      if (id === COTD_ENTRY) cotdIds().forEach((c) => out.add(c));
+      if (id === COTD_ENTRY) withDerivatives(cotdIds()).forEach((c) => out.add(c));
       else {
         const mine = own(id);
         if (mine) mine.forEach((c) => out.add(c));
@@ -7954,7 +9888,7 @@
              still offers its own cards on its own account; it simply stops being counted twice. */
           (function branch(n) {
             if (!n) return;
-            if (!nodeIsBranch(n)) { (n.cardIds || []).forEach((c) => out.add(c)); return; }
+            if (!nodeIsBranch(n)) { withDerivatives(n.cardIds || []).forEach((c) => out.add(c)); return; }
             nodeChildren(n).forEach((ch) => { if (!nestParentOf(ch.id)) branch(ch); });
           })(NODE_BY_ID[id]);
         }
@@ -8011,10 +9945,15 @@
     availableCardIdSet().forEach((id) => { const c = cardById(id); if (difficultyOK(c) && !cardMapSpec(c) && !cardLocatorFront(c) && !cardArtSpec(c) && !cardFlagSpec(c) && !cardDrawSpec(c)) s.add(id); });
     return s;
   }
+  // Availability belongs to the source. Never expand the shared game/search pool.
+  function studyEntryIds(entry) {
+    const avail = availableCardIdSet();
+    return entryCardIds(entry).filter((id) => avail.has(derivativeSource(id)) && !isSuspended(id) && !isBuried(id));
+  }
   function activeCardIds() {
     const avail = availableCardIdSet();
     const set = new Set();
-    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(c)) set.add(c); }));
+    activeEntryIds().forEach((id) => entryCardIds(id).forEach((c) => { if (avail.has(derivativeSource(c))) set.add(c); }));
     return [...set];
   }
   /* THE DAILY REVIEW HAS NO DECK CAP (Aug 2026, on request — the Folio level used to be one, allowing one
@@ -8635,11 +10574,11 @@
      reads as a control that did nothing: `deckOptFrom` reports the entry a value was found on, the sheet
      marks a row it INHERITS with the name of the deck above it, and throwing the switch there writes an
      override on this row and says so. */
-  /* `attempt`, `recall`, `sched`, `retention` and `fsrsParams` were in this list until Oct 2026: they are
+  /* `recall`, `sched`, `retention` and `fsrsParams` were in this list until Oct 2026: they are
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
-  const DECK_OPT_INHERIT = ["order", "random", "autoSpeak", "burySiblings", "pairNew"];   // "variety" left with question variety, 2026-12-11
+  const DECK_OPT_INHERIT = ["order", "random", "answerMode", "dataQuestions", "autoSpeak", "burySiblings", "pairNew"];
   function entryChain(id) {
     const out = [], seen = new Set();
     const push = (e) => { if (e && typeof e === "string" && !seen.has(e)) { seen.add(e); out.push(e); } };
@@ -8709,25 +10648,13 @@
      `S.settings.reviewRandom` survives as the REVIEW's own stored value — it is what an older build reads,
      and `setDeckOrderMode` keeps it in step. */
   function deckRandom(id) { return deckOrderMode(id) === "random"; }
-  /* ANSWER BEFORE REVEALING (Sep 2026) — a POLICY, so it cascades from a collection to its subdecks and
-     directions, with a global default in Settings behind it.
-     THE FINDING IT ACTS ON is that retrieval EFFORT is the whole mechanism of the testing effect: a
-     reader who presses Space and reads the answer has performed a rereading trial in a flashcard's
-     clothes, and gets very little of what makes flashcards work. Folio has had a typed blank since it
-     shipped and has never required anything to be put in it.
-     IT IS OFF BY DEFAULT AND IT HAS AN ESCAPE HATCH, both deliberately. An unskippable prompt is how
-     studying becomes a chore, and a reader who genuinely cannot remember must be able to say so — see
-     the "I don't know" button, which reveals and pre-selects Again. What the switch removes is the
-     ACCIDENTAL reveal, not the deliberate one.
-     ONE ANSWER FOR EVERY DECK since Oct 2026 (on request): the per-entry switch and its cascade are gone,
-     and the Settings page's switch is the whole of it. The entry id is still taken so that every caller
-     reads the same way; a `deckOpts[id].attempt` an older save carries is ignored. */
-  function deckAttempt(id) {
-    void id;
-    return !!(S.settings && S.settings.attemptFirst);
+  // Only entries in these subject trees offer a choice of answer formats. In particular,
+  // sectionOf defaults to History, so never ask it about a language, a group or the review.
+  function deckAnswerMode(id) {
+    if (!derivativeRoot(NODE_BY_ID[id])) return null;
+    return (deckOpt(id, "answerMode")?.value ?? S.settings.answerMode) === "choice" ? "choice" : "write";
   }
-  /* RECALL IN FULL (Sep 2026) — the second half of the same finding, and a POLICY beside `attempt` for
-     the same reason. A cloze blank sits inside a sentence that has already narrowed the answer to one
+  /* RECALL IN FULL (Sep 2026). A cloze blank sits inside a sentence that has already narrowed the answer to one
      word; free recall — write down everything you can remember, then look — is the harder retrieval and
      the one an exam actually asks for. What the reader writes is theirs to mark: it is shown BESIDE the
      answer at the reveal and then thrown away, because a matcher over a paragraph of free prose would
@@ -8735,7 +10662,7 @@
      NOTHING IS STORED. It is not a note (see cardNoteHTML, which is), it is the attempt itself, and an
      attempt is worth exactly as long as it takes to compare it with the answer. */
   function deckRecall(id) {
-    void id;   // one answer for every deck since Oct 2026 — see deckAttempt
+    void id;   // one setting for every deck
     return !!(S.settings && S.settings.recallFirst);
   }
   /* ---------- A THIRD ORDER: BY DIFFICULTY (Aug 2026, on request) ----------
@@ -9106,9 +11033,7 @@
        on its decks' rows in the same way — a cap belongs to the container and cannot be attributed to any
        one row beneath it, and a deck's row has always stated what that DECK still holds for today. */
     if (entrySkippedToday(id)) return { nw: 0, lr: 0, rv: 0, skip: true };
-    const avail = availableCardIdSet();
-    // buried too: a card put off until tomorrow is not part of what this deck offers today
-    const ids = entryCardIds(id).filter((c) => avail.has(c) && !isSuspended(c) && !isBuried(c));
+    const ids = studyEntryIds(id);
     const lrIds = [], rvIds = [], nwIds = [];
     const held = isLangCtxId(id) && langAlphabetPending(id);   // the language's row deals only its alphabet as new
     const heldA1 = isLangCtxId(id) && langA1Pending(id);       // …and no phrase before A1 is introduced
@@ -9179,7 +11104,6 @@
      the review's own allowance, which is why a deck can still show new cards of its own after the review is
      finished — those are that deck's remaining share, studied by tapping its row. */
   function reviewQueue() {
-    const avail = availableCardIdSet();
     const due = [], pool = [], seen = new Set();
     // the review can sit itself out too — the banner's own sheet carries the same "Skip today" its rows do
     if (deckSkippedToday(REVIEW_ENTRY)) return { due, fresh: [], all: [] };
@@ -9199,7 +11123,7 @@
       // "Skip today" sits the deck out without removing it — its LANGUAGE can sit it out too
       if (entrySkippedToday(e)) return;
       const b = bucketFor(langCtxOf(e));
-      const ids = studyOrder(e, entryCardIds(e).filter((id) => avail.has(id) && !isSuspended(id) && !isBuried(id)));
+      const ids = studyOrder(e, studyEntryIds(e));
       let rv = deckReviewRemaining(e);
       ids.filter((id) => isDueNow(id))
         .sort(byDue)
@@ -12049,7 +13973,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const vals = order.map((f) => String(c.fields[f] || "")).filter((v) => v.trim());
         front = front || vals[0] || ""; back = back || vals.slice(1).join("<br>");
       }
-      if (c.answerDate && !c.fields) back += "<br>" + c.answerDate;
       if (!String(front).trim()) { left++; return; }
       const tags = (Array.isArray(c.tags) ? c.tags : []).map((t) => String(t).trim().replace(/\s+/g, "_")).filter(Boolean).join(" ");
       out.push([front, back, deckOf(cid), tags].map(cell).join("\t"));
@@ -13079,6 +15002,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      start — without them a late-arriving file silently clobbers the admin overlay.
      ============================================================ */
   const DATA_BUNDLES = {
+    derivativeClues: { files: ["derivative-clues.js"] },
     /* THE LIBRARY'S READ-ALOUD PLAYER (Dec 2026, docs/library-audiobook-plan.md): the sentence arithmetic, the index of
        the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
        here" only; a book's own lexicon is its own bundle (`pronBundle`). */
@@ -13219,7 +15143,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function warmActiveCardExtra() {
     whenIdleAfterGlobe(() => {
       try {
-        if (lightMode()) return;
+        if (!shouldWarmExtras()) return;
         const pre = new Set();
         activeEntryIds().forEach((eid) => entryCardIds(eid).slice(0, 400).forEach((id) => {
           const p = cardExtraPrefix(id);
@@ -23485,10 +25409,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const PAGE_META = {
     home:      ["Folio — a study companion", "Spaced-repetition flashcards for history, science, art and languages, daily games and an interactive atlas."],
     search:    ["Search — Folio", "Find a card, a glossary term or a book by name, across everything Folio holds."],
-    sample:    ["Try ten cards — Folio", "Ten cards from a Folio collection, read rather than studied — nothing is scheduled."],
+    sample:    ["Preview flashcards — Folio", "Try flashcards from a subject without changing your daily study."],
     card:      ["A card — Folio", "One of Folio's cards, with its background, its dates and the works it rests on."],
     u:         ["A profile — Folio", "A Folio reader's profile. What they study is shown to their friends."],
-    decks:     ["Collections — Folio", "Browse Folio's collections and decks, and pick what to review each day."],
+    decks:     ["Subjects — Folio", "Browse flashcards by subject and choose what to study each day."],
     library:   ["Library — Folio", "Read whole works of history and philosophy in public-domain English translations."],
     book:      ["Library — Folio", "Read a public-domain English translation, with the glossary linked through it."],
     study:     ["Study — Folio", "Review the cards that are due, one at a time."],
@@ -23560,13 +25484,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        `route()` are all covered by one line. `warofages` joins `admin`: the tab is hidden for everybody
        else (applyMode), but a hidden tab is not a guard — the address is typeable. */
     if (ADMIN_ROUTES.indexOf(name) >= 0 && !isAdmin()) name = "home";
+    // Reset on navigation only. Repainting an open editor must keep its section.
+    // PAGES.admin applies any explicit card, glossary or tab target after this.
+    if (name === "admin") { adminState.tab = "dashboard"; adminState.preview = false; }
     if (DORMANT_GAMES.indexOf(name) >= 0) name = "home";   // a dormant game's address is typeable too (see DAILY_GAMES)
     if (name !== "gamearchive") GAME_DAY = null;   // leaving the games archive leaves its sandbox (PAGES.gamearchive sets it again)
     /* THE FIRST SESSION ON A DECK ASKS HOW IT SHOULD BE DEALT (see PAGES.order). One choke point rather
        than a guard in `PAGES.study`, so the home page's rows, the review banner, the Collections page and
        a pasted `#study` link are all covered by the same line — and RESUME is exempt, since a reader
-       coming back to a session already in progress is not starting one. */
-    if (name === "study" && params && params.scope && !params.resume && !params.cram) {   // a cram deals its own cards (startCram)
+       coming back to a session already in progress is not starting one. Start learning also goes
+       directly to the cards, using existing settings without recording an order preference. */
+    if (name === "study" && params && params.scope && !params.resume && !params.cram && !params.startNow) {   // a cram deals its own cards (startCram)
       const ask = orderAskEntry(params.scope);
       if (ask) { name = "order"; params = { entry: ask, scope: params.scope }; }
     }
@@ -23749,6 +25677,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const root = view.firstElementChild;
     _renderFrom = _renderLast; _renderLast = current.name;
     (PAGES[current.name] || PAGES.home)(root, current.params);
+    document.body.classList.toggle("first-home", root.classList.contains("welcome"));
     // one system of measurement, the reader's — see the units block above
     unitizeTree(root);
     // …and one system of spelling, likewise. Deliberately AFTER the units pass: `kilometres` becomes
@@ -24809,13 +26738,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   /* ---------- THE ERA LABELS (2026-11-18, on request: "add the option to switch between BC/AD and BCE/CE. This should
      automatically apply across the entire website") ----------
-     Content is authored BCE / CE; a reader who chooses BC / AD gets a text-node pass, exactly as the spelling and units
+     Content is authored BCE / CE; a reader using BC / AD gets a text-node pass, exactly as the spelling and units
      switches do it — nothing stored changes. BCE becomes BC wherever it stands; a CE year becomes AD placed BEFORE it, as
      the convention has it ("c. 200 – 900 CE" → "c. AD 200 – 900", "43 CE" → "AD 43"), and "1st century CE" → "1st
      century AD". A bare "CE" with no number or century before it is left alone (it is too often something else). The
      same skips as spelling: citations (`.notranslate`), quotations (`.verbatim`), the Library's books, a foreign card.
      The Atlas's own year box and timeline labels ask `window.FolioEra()` (atlas.js, atlas-windows.js). */
   const ERAS = ["ce", "ad"];
+  // New installs start on BC / AD. Older saves without a date preference keep their BCE / CE display.
   function eraSystem() { return ERAS.includes(S.settings && S.settings.era) ? S.settings.era : "ce"; }
   window.FolioEra = () => eraSystem();
   const ERA_BCE_RX = /\bBCE\b/g;
@@ -24826,9 +26756,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return t.replace(ERA_BCE_RX, "BC").replace(ERA_CE_RX, (m, c, a, rest) => (c || "") + "AD " + a + rest).replace(ERA_CENT_RX, "$1 AD");
   }
   window.FolioEraText = (t) => (eraSystem() === "ad" ? eraText(t) : t);
-  function eraTree(root) {
+  function eraTree(root, foreign) {
     if (!root || eraSystem() !== "ad") return;
-    const foreign = !!(document.querySelector(SPELL_FOREIGN_SEL));
+    if (foreign === undefined) foreign = !!document.querySelector(SPELL_FOREIGN_SEL);
     if (root.nodeType === 3) {
       if (spellSkip(root.parentNode, foreign)) return;
       const v = eraText(root.nodeValue); if (v !== root.nodeValue) root.nodeValue = v;
@@ -24850,9 +26780,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (eraSystem() !== "ad") return;   // the authored labels: no pass, no observer
     eraTree(document.body);
     _eraObserver = new MutationObserver((muts) => {
+      // The editor can insert thousands of rows together. Scan the document once per batch.
+      const foreign = !!document.querySelector(SPELL_FOREIGN_SEL);
       muts.forEach((m) => {
-        if (m.type === "characterData") { eraTree(m.target); return; }
-        m.addedNodes && m.addedNodes.forEach((nd) => eraTree(nd));
+        if (m.type === "characterData") { eraTree(m.target, foreign); return; }
+        m.addedNodes && m.addedNodes.forEach((nd) => eraTree(nd, foreign));
       });
     });
     _eraObserver.observe(document.body, { childList: true, subtree: true, characterData: true });
@@ -24989,9 +26921,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      this window only has to cover a DELIBERATE tap made too early. A full second is long enough that a reader
      reaching straight for a row would meet a sheet that ignores them, which is the same complaint again. */
   const DECK_SHEET_ARM_MS = 500;
-  function closeDeckMenu() { if (_deckMenuClose) _deckMenuClose(); }
+  function closeDeckMenu() { if (_deckMenuClose) _deckMenuClose(false); }
   // one shell for the sheet and its two dialogs, so Escape, the backdrop and the focus trap are written once
-  function deckSheet(labelText, innerHTML, wire) {
+  function deckSheet(labelText, innerHTML, wire, onDismiss) {
     closeDeckMenu();
     const ov = document.createElement("div");
     ov.className = "deck-menu";
@@ -25019,12 +26951,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        otherwise entirely animated. The overlay is un-hit-testable the instant `closing` lands, so the
        gesture is finished immediately whatever the paint is still doing, and `_deckMenuClose` is cleared
        at the same moment: a second close (Escape over a backdrop click) must not restart the timer. */
-    const close = () => {
+    const close = (dismissed = true) => {
       if (_deckMenuClose !== close) return;
       _deckMenuClose = null;
       document.removeEventListener("keydown", onKey, true);
       if (!motionOff()) { ov.classList.add("closing"); setTimeout(() => ov.remove(), DECK_SHEET_OUT_MS); }
       else ov.remove();
+      // Navigation and a page repaint already rebuild the underlying view.
+      if (dismissed && onDismiss) onDismiss();
     };
     function onKey(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } }
     document.addEventListener("keydown", onKey, true);
@@ -25282,13 +27216,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const order = deckOrderMode(id);
     // shown only where something in this entry can actually speak — see entryHasSpeech
     const canSpeak = entryHasSpeech(id), autoSpeak = deckAutoSpeak(id);
+    const mode = deckAnswerMode(id);
+    const modeLabel = { choice: "Multiple choice", write: "Write" };
+    const modeNote = { choice: "Switch to Write", write: "Switch to multiple choice" };
+    const canStudyDerivatives = !!derivativeRoot(NODE_BY_ID[id]);
+    const derivativesOn = "Practise facts from each card after three days of correct recall";
+    const derivativesOff = "Only the original cards appear";
+    let derivativesChanged = false;
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
        sit at the right of the row in the review list, where it competed with the deck's name for a 390px
        line; the bar stays there and says the same thing at a glance, and the count is here, where a reader
        who wants the number has come to look. Derived from the card records like every other figure in this
        sheet, so it answers for a deck, for a community deck, for the Card-of-the-day list and for the
        pooled review alike. */
-    const ids = entryCardIds(id), total = ids.length, studied = ids.filter(isSeen).length;
+    const ids = entryCardIds(id), total = ids.length, visibleStudied = ids.filter(isSeen).length;
+    const saved = canStudyDerivatives || isGroup || isReview || id === COTD_ENTRY
+      ? [...entryProgressIds(ids)].filter(isSeen) : null;
+    const studied = saved ? saved.length : visibleStudied;
+    const includesDerivatives = saved?.some(cid => derivativeSource(cid) !== cid);
     // the catalogue deck files behind this row, if any — see entryLangDecks
     const redlDecks = entryLangDecks(id);
     // the nearest row above this one, and whatever this one has been given of its own — see clearDeckOverrides
@@ -25308,14 +27253,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<div class="dm-head"><div class="dm-headmain"><span class="dm-title">' + esc(info.title) + "</span>" +
         (isReview ? '<span class="dm-where">Applies to every added deck</span>'
                   : (info.parent ? '<span class="dm-where">' + esc(info.parent) + "</span>" : "")) + "</div>" +
-        (total ? '<span class="dm-studied">' + studied + "/" + total + " studied</span>" : "") + "</div>" +
+        (total ? '<span class="dm-studied">' + visibleStudied + "/" + total + " studied</span>" : "") + "</div>" +
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
+      (mode ? cyRow("answer", "Answer mode", modeNote[mode], modeLabel[mode], fromMark(["answerMode"])) : "") +
+      (canStudyDerivatives ? swRow("dataQuestions", "Derivative questions", derivativesOn, derivativesOff,
+        deckDerivativeQuestions(id), false, fromMark(["dataQuestions"])) : "") +
       /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
          on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
-      /* ANSWER BEFORE REVEALING and RECALL IN FULL stood here as per-entry switches from Sep 2026 until Oct
-         2026 (on request: "those on the settings page should apply to all cards on the website ... need not
-         be deck-specific settings") — they are the Settings page's two switches alone now, see deckAttempt. */
       (canSpeak ? swRow("speak", "Read aloud automatically",
         "The answer is spoken as soon as it is revealed",
         "Press the speaker on a card to hear it", autoSpeak, false, fromMark(["autoSpeak"])) : "") +
@@ -25366,8 +27311,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            a pooled review's sheet: the review is every deck at once, so "ready by" would be a date for a
            body of work that has no end. */
         (isReview ? "" : item("deadline", "Ready by a date", "Work backwards from an exam or a deadline")) +
-        /* WHICH SCHEDULER was a row here from Aug 2026 until Oct 2026 (on request, with Answer before revealing
-           and Recall in full): it is one choice for every deck now, on the Settings page — see openSchedSheet. */
+        // Scheduling applies to every deck and lives in Settings (see openSchedSheet).
         item("skip", skipped ? "Study today after all" : "Skip today",
           skipped ? "This " + thing + " is sitting today out"
                   : (isReview ? "Leave today's review out altogether"
@@ -25387,7 +27331,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          destructive row on a deck the reader has never opened is a row that can only disappoint. It sits
          with the other destructive rows and carries their red. */
       (studied ? item("resetprog", "Reset progress",
-        "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing, "dm-danger") : "") +
+        "Forget the " + studied + " card" + (studied === 1 ? "" : "s") + " you have studied in this " + thing +
+        (includesDerivatives ? ", including derivative questions" : ""), "dm-danger") : "") +
       (isGroup ? item("ungroup", "Ungroup", "Take the group apart — the decks inside stay in your review", "dm-danger")
        : isReview ? "" : item("remove", "Remove",
            isLang ? "Take every deck of this language out of the daily study"
@@ -25397,8 +27342,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          behind it; a switch is a setting, and taking the sheet away is what makes a reader wonder
          whether the throw landed. And it must not repaint either, which is the part worth writing down:
          render() closes this very sheet (closeDeckMenu is in its list), so a switch that repainted would
-         dismiss itself on every flip. Nothing on the page behind depends on either setting — both
-         change what a SESSION deals out, not what the home page shows — so there is nothing to repaint.
+         dismiss itself on every flip. Derivative questions change the home counts, so the sheet updates its
+         own total immediately and refreshes the home page in place upon dismissal.
          The row's own note is rewritten instead, and it says what the switch is now doing rather than
          what it could be changed to, so the sheet reads as a sentence in both positions. */
       /* The bury row's value is DERIVED while pairing is on, so throwing pairing has to re-state it here —
@@ -25444,6 +27389,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         };
         cyEl.addEventListener("click", step);
       }
+      const answerRow = ov.querySelector('.dm-cycle[data-act="answer"]');
+      if (answerRow) answerRow.addEventListener("click", () => {
+        const next = deckAnswerMode(id) === "write" ? "choice" : "write";
+        setDeckLimits(id, { answerMode: next });
+        answerRow.querySelector(".dm-cyval").textContent = modeLabel[next];
+        answerRow.querySelector("small").textContent = modeNote[next];
+        markOwn(answerRow);
+      });
       ov.querySelectorAll(".dm-switch").forEach((rowEl) => {
         const sw = rowEl.querySelector(".switch"), note = rowEl.querySelector("small");
         const flip = () => {
@@ -25457,7 +27410,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           sw.classList.toggle("on", on);
           sw.setAttribute("aria-checked", on ? "true" : "false");
           markOwn(rowEl);
-          if (rowEl.dataset.act === "pair") {
+          if (rowEl.dataset.act === "dataQuestions") {
+            setDeckLimits(id, { dataQuestions: on });
+            bumpLoadMap();
+            derivativesChanged = true;
+            note.textContent = on ? derivativesOn : derivativesOff;
+            const count = ov.querySelector(".dm-studied");
+            if (count) {
+              const cards = entryCardIds(id);
+              count.textContent = cards.filter(isSeen).length + "/" + cards.length + " studied";
+            }
+          } else if (rowEl.dataset.act === "pair") {
             setDeckPairNew(id, on);
             note.textContent = on ? "The day's new words arrive both ways, spaced apart"
                                   : "Each direction is introduced in its own pass, forward first";
@@ -25481,6 +27444,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (act === "browse") { close(); route("browse"); return; }
         if (act === "follow") {
           clearDeckOverrides(id);
+          if (own.includes("dataQuestions")) {
+            derivativesChanged = true;
+            DL_MEMO = {};
+            bumpLoadMap();
+          }
           close();
           toast("Following " + entryInfo(followFrom).title);
           return;
@@ -25571,6 +27539,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         render();
         toast(isLang ? "Removed from the daily study" : "Removed from review");
       }));
+    }, () => {
+      if (derivativesChanged && current.name === "home") renderInPlace();
     });
   }
   // the banner's sheet is the deck sheet, one level up — see openDeckMenu
@@ -25590,7 +27560,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Again sends the card to the back of the cram queue; any other grade takes it out of the session. */
   function cramIds(id) {
     const avail = availableCardIdSet();
-    const all = entryCardIds(id).filter((x) => avail.has(x) && !isSuspended(x));
+    const all = entryCardIds(id).filter((x) => avail.has(derivativeSource(x)) && !isSuspended(x));
     const seen = all.filter(isSeen);
     return shuffle((seen.length ? seen : all).slice());
   }
@@ -25749,7 +27719,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      author would call it. Pulled out of openCardInfo when the browser needed the same answer for 400 rows. */
   function cardTitle(id, max) {
     const c = cardById(id);
-    let title = c ? stripHtml(c.answerText || c.answer || "") : "";
+    let title = c?.derivativeSource ? c.derivativeSource.answer + " · " + c.derivative.label : c ? stripHtml(c.answerText || c.answer || "") : "";
     if (!title && c && c.fields) {
       const t = cardTypeOf(c), order = (t && t.fields) || Object.keys(c.fields);
       const k = order.find((f) => String(c.fields[f] || "").trim());
@@ -26098,7 +28068,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const dayOf = (s) => { const p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || "")); return p ? Date.UTC(+p[1], +p[2] - 1, +p[3]) : null; };
     const todayN = dayOf(today);
     const rows = [];
-    avail.forEach((id) => {
+    withDerivatives([...avail]).forEach((id) => {
       const c = S.cards[id] || null;
       const lv = cardLeaves(id);
       /* TWO deck strings, and the split is not cosmetic. `deck` is the FULL path and is what `deck:` searches,
@@ -26725,8 +28695,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* THE FORGETTING CURVE, as drawn on the About page — a function at module scope so the walkthrough's
      second step can show the very same figure (Sep 2026, on request) rather than a second drawing of it
      that would drift. Theme colours only, so it reads in every theme and at night. */
-  function forgettingCurveFigureHTML() {
+  function forgettingCurveFigureHTML(enlargeable = false) {
     return `<figure class="msn-curve">
+      ${enlargeable ? '<button class="msn-curve-open" type="button" aria-label="Enlarge memory curve" aria-haspopup="dialog">' : ""}
       <svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <line x1="42" y1="24" x2="42" y2="192" stroke="var(--rule)" stroke-width="1.5"/>
         <line x1="42" y1="192" x2="624" y2="192" stroke="var(--rule)" stroke-width="1.5"/>
@@ -26755,10 +28726,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           <text x="370" y="169.5" fill="var(--ink-soft)">without</text>
         </g>
       </svg>
+      ${enlargeable ? "</button>" : ""}
       <figcaption>Each review lands just before you would forget, and each one makes the memory last longer.</figcaption>
     </figure>`;
   }
-  const TOUR_KEY = "folio_tour_v1";
   function tourSeen() { try { return localStorage.getItem(TOUR_KEY) === "1"; } catch (e) { return true; } }
   function setTourSeen() { try { localStorage.setItem(TOUR_KEY, "1"); } catch (e) {} }
   const TOUR_PEN =
@@ -26834,7 +28805,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       route: "home",
       title: "Nothing is scheduled until you choose it",
       body: "Folio does not pick your subjects. You add decks, and only those decks are dealt.<p>The " +
-        "<b>Collections</b> tab in the bar is the way to them: the top bar on a wide screen, the bar " +
+        "<b>Subjects</b> tab in the bar is the way to them: the top bar on a wide screen, the bar " +
         "along the bottom on a phone.</p>",
       target: [".topbar .tab[data-route='decks']", ".tabbar .tab[data-route='decks']", ".rv-sec-h"],
     },
@@ -26906,8 +28877,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       title: "Your first card",
       /* The button says "Reveal answer" and the undiscovered-term mark is BLUE: a walkthrough naming a
          control by a label the page has not got is worse than one that names no control at all. */
-      body: "A card asks for one missing name, date or term. Think of the answer, or type it into the blank, " +
-        "then press <b>Reveal answer</b>. The space bar does the same.<p>Behind the answer sits a page of " +
+      body: "Choose an answer to see how you did. In <b>Write</b> mode, fill in the blank and press " +
+        "<b>Reveal answer</b>.<p>Behind the answer sits a page of " +
         "background and the sources it rests on. Terms in <b class=\"tour-newterm\">blue</b> are glossary " +
         "entries you have not opened yet; a tap defines them, and ones you have read turn <b class=\"tour-seenterm\">purple</b>.</p>",
       target: [".cardwrap", ".study-card"],
@@ -27048,9 +29019,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (_achPending.length) setTimeout(() => { if (!tourEl && _achPending.length) openAchPop(_achPending.splice(0)); }, 0);
     if (remember) {
       setTourSeen();
-      // the offer card is first-run markup on the home page — drop it now rather than leave it standing
-      // behind a tour the reader has just finished
-      if (current && current.name === "home" && document.querySelector(".tour-offer")) render();
+      // Restore the subject chooser if the walkthrough ended before a deck was added.
+      if (current && current.name === "home" && document.querySelector(".tour-offer, .banner.hero")) render();
     }
   }
   /* THE LAST STEP HANDS OVER TO THE HOME PAGE (Sep 2026, on request). The walkthrough ends on the study
@@ -28614,8 +30584,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        cannot see, and the Background one sits INSIDE the `.bg-head` button, which CTL_SEL would find first and
        so a tap meant for the speaker folded the section instead. They are asked about first, and activate as a
        click at pointerup like any other control. They draw no ink; the 6px halo `.tts-play::before` gives them
-       is the target, a 9px triangle being too small for a pen. */
-    const controlUnder = (e) => hitUnder(e, ".tts-play, .tts-pause") || hitUnder(e, CTL_SEL);
+       is the target for a pen. */
+    const controlUnder = (e) => hitUnder(e, ".tts-play") || hitUnder(e, CTL_SEL);
     /* …and a term INSIDE a control is that control's (a gloss link cannot be, but the test costs nothing
        and keeps the two kinds from both claiming one press). */
     const tipUnder = (e) => (hitUnder(e, CTL_SEL) ? null : hitUnder(e, TIP_SEL));
@@ -29044,8 +31014,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const TTS_RATES = { slow: 0.7, normal: TTS_RATE_EN, fast: 1.05 };
   function ttsRateEn() { return TTS_RATES[S.settings.ttsRate] || TTS_RATE_EN; }
   function ttsSupported() { return !!(window.speechSynthesis && typeof SpeechSynthesisUtterance !== "undefined"); }
-  // TTS is SET ASIDE site-wide for now: the whole read-aloud system is disabled — no play buttons, no card mute
-  // button, no auto-read, no Settings controls. The machinery below stays dormant so it can be revived later.
+  // The legacy site-wide reader stays off. Card playback has its own controls in Settings → Audio.
   function ttsEnabled() { return false; }
   function ttsActive() { return ttsEnabled() && !S.settings.ttsMuted; }
   let _ttsSeq = 0;   // generation counter — bumped by ttsStop() so a pending delayed read (e.g. the gloss 0.5s pause) dies
@@ -29136,36 +31105,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return "audio/cards/" + ttsNarrator() + "/" + cardId + "-" + sec + ".mp3";
   }
   let _ttsAudio = null;   // the <audio> playing a baked file (null while the speech engine is talking)
-  let _ttsPaused = false;   // the section reader is paused (see ttsPauseToggle); ttsStop clears it
-  function ttsStop() {
+  let _ttsDock = null;      // the current card section's player
+  // Invalidate callbacks before cancelling. Pausing and seeking keep the same player and focus.
+  function ttsCancelSpeech() {
     _ttsSeq++;
     if (_ttsAudio) { try { _ttsAudio.onended = _ttsAudio.onerror = null; _ttsAudio.pause(); } catch (e) {} _ttsAudio = null; }
     if (ttsSupported()) try {
       speechSynthesis.cancel();
-      /* Chrome keeps a cancelled-while-paused queue paused, so the NEXT utterance would sit silent: resume it. */
-      if (_ttsPaused) speechSynthesis.resume();
+      if (speechSynthesis.paused) speechSynthesis.resume();
     } catch (e) {}
-    _ttsPaused = false;
-    document.querySelectorAll(".tts-playing").forEach((b) => b.classList.remove("tts-playing"));
-    ttsPausedMarks();
   }
-  // mirror _ttsPaused onto the controls: the playing button stops pulsing, the pause button says Resume
-  function ttsPausedMarks() {
-    document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.toggle("tts-paused", _ttsPaused && b.classList.contains("tts-playing")));
-    document.querySelectorAll(".tts-pause").forEach((b) => {
-      b.classList.toggle("on", _ttsPaused);
-      b.setAttribute("aria-label", _ttsPaused ? "Resume reading" : "Pause reading");
-      b.setAttribute("title", _ttsPaused ? "Resume" : "Pause");
-    });
-  }
-  function ttsPauseToggle() {
-    if (!ttsSupported() || !document.querySelector(".tts-playing")) return;
-    try {
-      if (_ttsPaused) { speechSynthesis.resume(); if (_ttsAudio) _ttsAudio.play(); }
-      else { speechSynthesis.pause(); if (_ttsAudio) _ttsAudio.pause(); }
-      _ttsPaused = !_ttsPaused;
-    } catch (e) {}
-    ttsPausedMarks();
+  function ttsStop() {
+    ttsCancelSpeech();
+    if (_ttsDock) { _ttsDock.remove(); _ttsDock = null; }
+    document.querySelectorAll(".tts-playing, .tts-paused").forEach((b) => b.classList.remove("tts-playing", "tts-paused"));
   }
   // split long English text into sentence-ish chunks (~220 chars) — Chrome's synthesis cuts out on very long utterances
   function ttsChunks(text) {
@@ -29187,9 +31140,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!list.length) return;
     if (!ttsSupported() && !list.some((p) => p.baked)) return;   // no engine and nothing baked → nothing can play
     ttsStop();
+    ttsQueue(list, delayMs);
+  }
+  function ttsQueue(list, delayMs, finished) {
     const gen = _ttsSeq;
     let i = 0;
-    const next = () => { if (gen !== _ttsSeq) return; const p = list[i++]; if (p) runTTSPart(p, gen, next); };
+    const next = () => {
+      if (gen !== _ttsSeq) return;
+      const p = list[i++];
+      if (p) runTTSPart(p, gen, next);
+      else if (finished) finished();
+    };
     setTimeout(next, Math.max(60, delayMs || 0));   // ≥60ms: Chrome can swallow a speak() issued synchronously after cancel()
   }
   function runTTSPart(p, gen, done) {
@@ -29214,7 +31175,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const text = ((p && p.text) || "").trim();
     if (!text) { done(); return; }
     const chunks = (p.zh || p.native) ? [text] : ttsChunks(text);
+    let offset = 0;
     chunks.forEach((chunk, i) => {
+      if (gen !== _ttsSeq) return;
+      const start = offset;
+      offset += chunk.length + 1;
       const u = new SpeechSynthesisUtterance(chunk);
       if (p.zh) { u.lang = "zh-CN"; u.rate = TTS_RATE_ZH; const v = ttsVoiceZh(); if (v) u.voice = v; }
       else if (p.native) {
@@ -29233,12 +31198,28 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (v.lang) u.lang = String(v.lang).replace(/_/g, "-");
         }
       }
-      if (p.btn && i === 0) u.onstart = () => p.btn.classList.add("tts-playing");
-      if (i === chunks.length - 1) {
-        const fin = () => { if (p.btn) p.btn.classList.remove("tts-playing"); if (gen === _ttsSeq) done(); };
-        u.onend = fin; u.onerror = fin;
-      }
-      try { speechSynthesis.speak(u); } catch (e) {}
+      // Some engines report only utterance starts. Use those chunk boundaries when word events are absent.
+      u.onstart = () => {
+        if (gen !== _ttsSeq) return;
+        if (p.btn) p.btn.classList.add("tts-playing");
+        if (_ttsDock) _ttsDock.progress(start, start + chunk.length);
+      };
+      if (_ttsDock) u.onboundary = (e) => {
+        if (gen !== _ttsSeq || e.name === "sentence" || !(e.charIndex > 0 && e.charIndex < chunk.length)) return;
+        const space = chunk.indexOf(" ", e.charIndex + 1);
+        _ttsDock.progress(start + e.charIndex, start + (space < 0 ? chunk.length : space));
+      };
+      if (i === chunks.length - 1) u.onend = () => {
+        if (gen !== _ttsSeq) return;
+        if (p.btn) p.btn.classList.remove("tts-playing");
+        done();
+      };
+      u.onerror = () => {
+        if (gen !== _ttsSeq) return;
+        if (_ttsDock) { ttsStop(); toast(ttsSilentNote(), TTS_NOTE_MS); }
+        else if (u.onend) u.onend();
+      };
+      try { speechSynthesis.speak(u); } catch (e) { u.onerror(); }
     });
   }
   // an explicit play-button press: respects the master toggle + mute (with a hint instead of silence)
@@ -29254,17 +31235,43 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      of an Answer is dropped — the request is for an English voice. */
   function ttsSectionClick(parts, btn) {
     if (!ttsSupported()) { toast(ttsSilentNote(), TTS_NOTE_MS); return; }
-    if (btn && btn.classList.contains("tts-paused")) { ttsPauseToggle(); return; }   // paused: the play button resumes
-    if (btn && btn.classList.contains("tts-playing")) { ttsStop(); return; }
-    const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native);
+    if (_ttsDock && _ttsDock.btn === btn && btn.classList.contains("tts-paused")) { _ttsDock.toggle(); return; }
+    if (btn && (btn.classList.contains("tts-playing") || _ttsDock?.btn === btn)) { ttsStop(); return; }
+    ttsStartSection(parts, btn);
+  }
+  function ttsStartSection(parts, btn, kind = btn?.dataset.tts, next) {
+    const list = (Array.isArray(parts) ? parts : [parts]).filter((p) => p && !p.zh && !p.native && ((p.text || "").trim() || p.baked));
+    ttsStop();
+    if (!list.length) { next?.(); return; }
     list.forEach((p) => { if (btn && !p.btn) p.btn = btn; });
-    ttsSay(list, 0);
+    // ttsPartsFor supplies one English part per section. The Settings sample has no player.
+    if (kind) _ttsDock = ttsOpenDock(btn, list[0].text, kind, next);
+    ttsReadSection(list, btn);
+  }
+  function ttsAutoRead(kind, c, container) {
+    if (S.settings.ttsAutoRead !== true || !ttsSectionOk(c)) return;
+    // Keep the player available even when the reader hides the headphones. Only a
+    // naturally completed answer continues into the prose, including when folded.
+    const anchor = container.querySelector('[data-tts="' + kind + '"]') || container;
+    const next = kind === "answer" ? () => ttsAutoRead("background", c, container) : null;
+    ttsStartSection(ttsPartsFor(kind, c, container), anchor, kind, next);
+  }
+  function ttsReadSection(list, btn) {
+    ttsQueue(list, 0, () => {
+      clearTimeout(silenceCheck);   // a short answer may have already finished
+      if (!_ttsDock) return;   // Settings sample
+      const returnFocus = document.activeElement?.closest(".tts-dock");
+      const next = _ttsDock.next;
+      if (next) next();
+      else ttsStop();
+      if (returnFocus) btn.focus({ preventScroll: true });
+    });
     const gen = _ttsSeq;
-    setTimeout(() => {
+    const silenceCheck = setTimeout(() => {
       if (gen !== _ttsSeq) return;
       let live = !!(btn && btn.classList.contains("tts-playing"));
       try { live = live || !!(speechSynthesis.speaking || speechSynthesis.pending); } catch (e) {}
-      if (!live) toast(ttsSilentNote(), TTS_NOTE_MS);
+      if (!live) { ttsStop(); toast(ttsSilentNote(), TTS_NOTE_MS); }
     }, 60 + TTS_SILENT_MS);
   }
   function ttsStrip(html) { const d = document.createElement("div"); d.innerHTML = html || ""; return (d.textContent || "").replace(/\s+/g, " ").trim(); }
@@ -29272,10 +31279,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // the parts a section play-button reads (container = where the rendered .abstract lives, for the background).
   // Each English part carries its baked-MP3 URL when a fresh one exists (bakedUrl hash-checks the text).
   function ttsPartsFor(kind, c, container) {
+    if (kind === "background" && c?.derivativeSource) c = c.derivativeSource;
     const id = c && c.id;
     if (kind === "question") { const t = ttsQuestionText(c); return [{ text: t, baked: bakedUrl(id, "q", t) }]; }
     if (kind === "answer") {
-      const t = ttsStrip((c && (c.answerText || c.answer)) || "");
+      const t = ttsStrip(c.answerText || c.answer);
       const parts = [{ text: t, baked: bakedUrl(id, "a", t) }];
       /* the answer's native name stays on the device voice (no commercially-safe Piper voice for any of them). Only a
          Chinese one is `zh`; a Japanese, Korean, Russian or (2026-11-26) ancient Greek one carries its own language,
@@ -29296,30 +31304,164 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     else t = ttsStrip(c && c.abstract);
     return [{ text: t, baked: bakedUrl(id, "bg", t) }];
   }
+  const TTS_HEADPHONES_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>';
   const TTS_PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 19 12 7 20"/></svg>';
   const TTS_PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1"/><rect x="13.5" y="4" width="4.5" height="16" rx="1"/></svg>';
-  // tiny play control behind a section title; span=true renders a role=button span (for inside the .bg-head <button>)
-  /* THE SECTION PLAY BUTTONS ARE LIVE ON EVERY CURATED COLLECTION (Oct 2026, on request; first History, Science and Special only),
-     and they are NOT the set-aside read-aloud system: `ttsEnabled()` is still false, so auto-read, the card
-     mute button, the gloss popup's speaker and the selection menu stay off. Like `.uc-tts` this is a control
-     a reader presses, so it deliberately bypasses that switch (see `ttsSectionClick`). The section is the
-     card's collection ROOT's, via `sectionOf`; a card in no collection (a community or language deck's) has
-     no root and gets no button. Offered wherever the API exists — never hidden on an empty voice list, which
-     arrives asynchronously; a press that comes back silent says why instead. */
-  function ttsSectionOk(c) {
-    if (!c || !c.id || !ttsSupported() || S.settings.ttsButtons === false) return false;   // Settings → Audio → Read-aloud buttons
-    return !!cardCollectionRoot(c.id);   // every curated collection (History, Geography, Science, Philosophy, The Arts, Special); language and community decks have no root
+  // The Library's dock in miniature, for the current card section only.
+  function ttsOpenDock(btn, text, kind, next) {
+    const el = document.createElement("div");
+    el.className = "ls-dock tts-dock";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Read aloud");
+    el.innerHTML = `
+      <div class="ls-desk">
+        <div class="tts-timeline">
+          <span class="tts-elapsed" aria-hidden="true"></span>
+          <input type="range" class="tts-seek" aria-label="Reading position" min="0" max="100" step="any" value="0">
+          <span class="tts-duration" aria-hidden="true" title="Estimated duration"></span>
+        </div>
+        <div class="ls-row">
+          <div class="ls-where"><div class="ls-where-t"></div><div class="ls-where-s" role="status"></div></div>
+          <div class="ls-ctl">
+            <button type="button" class="ls-b" data-act="restart" aria-label="Read from the beginning" title="Read from the beginning">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 3v5h5"/></svg>
+            </button>
+            <button type="button" class="ls-play" data-act="toggle" disabled></button>
+          </div>
+          <button type="button" class="ls-b ls-close" data-act="close" aria-label="Close the player" title="Close the player">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>`;
+    const toggle = el.querySelector(".ls-play"), bar = el.querySelector(".tts-seek");
+    el.querySelector(".ls-where-t").textContent = kind[0].toUpperCase() + kind.slice(1);
+    // Web Speech has no duration or seek API. Estimate time at the Library's rate, correcting the
+    // cursor at each reported word (or chunk for voices that don't report individual words).
+    const cps = 15 * ttsRateEn();
+    const clock = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    const duration = clock(Math.ceil(text.length / cps));
+    const elapsed = el.querySelector(".tts-elapsed");
+    el.querySelector(".tts-duration").textContent = "≈" + duration;
+    let position = 0, base = 0, timer = 0;
+    let paused = false, seeking = false;
+    function display(offset) {
+      position = offset;
+      const pct = 100 * position / text.length;
+      if (!seeking) bar.value = pct;
+      bar.style.setProperty("--tts-progress", pct + "%");
+      elapsed.textContent = clock(Math.floor(position / cps));
+      bar.setAttribute("aria-valuetext", Math.round(pct) + "%, " + elapsed.textContent + " of about " + duration);
+    }
+    function interrupt() {
+      clearInterval(timer);
+      ttsCancelSpeech();
+    }
+    // Some mobile engines cancel on pause or silently ignore resume. Requeue from a whole word.
+    const wordStart = offset => text.lastIndexOf(" ", Math.floor(offset)) + 1;
+    function play() {
+      base = wordStart(position);
+      paused = false;
+      btn.classList.remove("tts-playing");
+      display(base);
+      dock.sync();
+      ttsReadSection([{ text: text.slice(base), btn }], btn);
+    }
+    function finishSeek() {
+      if (!seeking) return;
+      seeking = false;
+      if (!paused) play();
+    }
+    bar.addEventListener("input", () => {
+      if (!seeking) { seeking = true; interrupt(); }
+      display(bar.valueAsNumber * text.length / 100);
+    });
+    bar.addEventListener("change", finishSeek);
+    bar.addEventListener("pointerup", finishSeek);
+    bar.addEventListener("pointercancel", finishSeek);
+    bar.addEventListener("blur", finishSeek);
+    // The default 1% arrow step often lands back on the same word in a short question.
+    bar.addEventListener("keydown", e => {
+      const forward = e.key === "ArrowRight" || e.key === "ArrowUp";
+      if (!forward && e.key !== "ArrowLeft" && e.key !== "ArrowDown") return;
+      e.preventDefault();
+      const start = wordStart(position);
+      const target = forward ? text.indexOf(" ", start) + 1 : wordStart(start - 2);
+      if (target === start || (forward && !target)) return;
+      interrupt();
+      display(target);
+      if (!paused) play();
+    });
+    el.querySelector('[data-act="restart"]').addEventListener("click", () => {
+      interrupt();
+      position = 0;
+      play();
+    });
+    toggle.addEventListener("click", () => dock.toggle());
+    el.querySelector(".ls-close").addEventListener("click", () => {
+      ttsStop();
+      btn.focus({ preventScroll: true });
+    });
+    // Grading can start while the question is playing. Measure the actual bar, including Undo and safe area.
+    const grades = current && current.name === "study" ? ensureGradeBar() : null;
+    const fit = () => {
+      if (!btn.isConnected && _ttsDock === dock) { ttsStop(); return; }
+      if (grades) el.style.setProperty("--tts-grade-h", grades.offsetHeight + "px");
+    };
+    const resize = typeof ResizeObserver === "function" ? new ResizeObserver(fit) : null;
+    if (resize) { resize.observe(btn); if (grades) resize.observe(grades); }
+    const dock = {
+      btn, next,
+      progress(start, end) {
+        if (toggle.disabled) { toggle.disabled = false; dock.sync(); }
+        clearInterval(timer);
+        const anchor = base + start, limit = base + end - 1, since = performance.now();
+        display(anchor);
+        timer = setInterval(() => {
+          display(Math.min(limit, anchor + (performance.now() - since) * cps / 1000));
+          if (position === limit) clearInterval(timer);
+        }, 120);
+      },
+      toggle() {
+        if (paused) { play(); return; }
+        interrupt();
+        paused = true;
+        dock.sync();
+      },
+      sync() {
+        btn.classList.toggle("tts-paused", paused);
+        const label = paused ? "Resume" : "Pause";
+        toggle.title = label;
+        toggle.setAttribute("aria-label", label);
+        toggle.innerHTML = paused ? TTS_PLAY_SVG : TTS_PAUSE_SVG;
+        el.querySelector(".ls-where-s").textContent = paused ? "Paused" : toggle.disabled ? "Starting…" : "Reading aloud";
+      },
+      remove() {
+        clearInterval(timer);
+        seeking = false;
+        if (resize) resize.disconnect();
+        el.remove();
+        document.body.classList.remove("tts-listening");
+      },
+    };
+    document.body.appendChild(el);
+    document.body.classList.add("tts-listening");
+    fit();
+    display(0);
+    dock.sync();
+    return dock;
   }
+  // Manual and automatic reading share the curated collections. Language and community decks
+  // have their own pronunciation controls. Voice lists arrive asynchronously, so check only the API.
+  function ttsSectionOk(c) {
+    return !!c?.id && ttsSupported() && !!cardCollectionRoot(c.id);
+  }
+  // headphones beside a section title; span=true renders a role=button span (for inside the .bg-head <button>)
   function ttsPlayHTML(kind, span, c) {
-    if (!ttsEnabled() && !ttsSectionOk(c)) return "";
-    const aria = 'aria-label="Read this section aloud" title="Read aloud"';
-    // the pause control sits right after the play one and is shown only while that one is playing (see styles.css)
-    const pause = span
-      ? '<span class="tts-pause" role="button" tabindex="0" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</span>"
-      : '<button class="tts-pause" type="button" aria-label="Pause reading" title="Pause">' + TTS_PAUSE_SVG + "</button>";
-    return (span
-      ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_PLAY_SVG + "</span>"
-      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_PLAY_SVG + "</button>") + pause;
+    if (!ttsEnabled() && (S.settings.ttsButtons === false || !ttsSectionOk(c))) return "";
+    const aria = 'aria-label="Read the ' + kind + ' aloud" title="Read aloud"';
+    return span
+      ? '<span class="tts-play" role="button" tabindex="0" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</span>"
+      : '<button class="tts-play" type="button" data-tts="' + kind + '" ' + aria + ">" + TTS_HEADPHONES_SVG + "</button>";
   }
   // wire every [data-tts] play control inside container to read its section of card c
   function wireTTS(container, c) {
@@ -29330,13 +31472,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const act = (e) => { e.stopPropagation(); ttsSectionClick(ttsPartsFor(b.dataset.tts, c, container), b); };
       b.addEventListener("click", act);
       if (b.tagName !== "BUTTON") b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); act(e); } });
-      const pb = b.nextElementSibling;
-      if (pb && pb.classList.contains("tts-pause") && !pb._ttsWired) {
-        pb._ttsWired = true;
-        const pact = (e) => { e.stopPropagation(); ttsPauseToggle(); };
-        pb.addEventListener("click", pact);
-        if (pb.tagName !== "BUTTON") pb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pact(e); } });
-      }
     });
   }
   function ttsMuteIconSVG(muted) {
@@ -31129,8 +33264,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (own ? "Everything you have collected" : "Everything this scholar has collected") +
         " — " + n + " artefact" + (n === 1 ? "" : "s") + '">See Reliquary</button>'
       : "") + "</div>";
-    return head + '<div class="showcase">' + cells + '</div>' +
-      (own ? '<p class="ar-note">Pin an artefact from your Reliquary — up to ' + SHOWCASE_MAX + ', shown to anyone who visits your profile.</p>' : "");
+    return head + '<div class="showcase">' + cells + '</div>';
   }
   /* THE WAITING-CHESTS BANNER, at the very top of the account page (Aug 2026, on request, with the chest
      overlay's own "Save for later"). The two halves are one feature: a chest may now be put by, so there
@@ -31176,8 +33310,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<button type="button" class="btn gn-go" data-guestgo>Sign in or create an account</button></div>';
   }
   document.addEventListener("click", (e) => { if (e.target && e.target.closest && e.target.closest("[data-guestgo]")) route("account"); });
+  function gamesProgressHTML() {
+    const finished = gamesPlayedTodayCount(S), locked = finished < DAILY_GAMES.length;
+    const ready = playChestReady();
+    const note = locked ? "Finish all for a chest" : ready ? "Daily chest earned" : "Daily chest claimed";
+    const label = locked ? "Locked until you finish all daily games" : ready ? "Open daily chest" : "Daily chest claimed";
+    return `<span class="games-count">
+      <span>${finished} of ${DAILY_GAMES.length} finished · ${note}</span>
+      <button type="button" class="sweep-chest${locked ? "" : ready ? " ready" : " claimed"}" id="gamesChest"
+        title="${label}" aria-label="${label}"${ready ? "" : " disabled"}>${chestSVG()}${locked ? LOCK_SVG : ""}</button>
+    </span>`;
+  }
   function chestBannerHTML() {
-    // Spark offers the daily games reward here. It enters the balance only on a press.
+    // The banner and the icon beside Daily games share one reward. It enters the balance only on a press.
     const n = bannerChestCount() + (playChestReady() ? 1 : 0);
     if (!n) return "";
     return '<div class="chest-banner" id="chestBanner">' +
@@ -31310,26 +33455,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // one artefact, opened from a tile: the plate, over a backdrop, with the pin control on your own copy
   let _artefactClose = null;
   function closeArtefactWin() { if (_artefactClose) _artefactClose(); }
-  function openArtefactWin(id) {
+  function openArtefactWin(id, afterClose) {
     const a = ARTEFACT_BY_ID[id];
     if (!a) return;
     /* The plate IS the lazy half — description, citations and picture — so on the rare open that beats
        the idle warm, wait and re-enter rather than drawing an empty plate. Re-entering rather than
        filling slots in place (which is what openGlossWin does) because unlike a definition there is
        nothing else on a plate to look at meanwhile: without its prose it is a title over white space. */
-    if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id)); return; }
+    if (!dataReady("artefactExtra")) { ensureData("artefactExtra").then(() => openArtefactWin(id, afterClose)); return; }
     closeArtefactWin();
     const own = ownsArtefact(id);
+    const pinLabel = (on) => on ? "Remove from profile" : "Display on profile";
     const ov = document.createElement("div");
     ov.className = "artefact-pop";
     ov.innerHTML = artefactPlateHTML(a, {
       close: true,
       attrs: ' role="dialog" aria-modal="true" aria-label="' + esc(a.name) + '"',
-      pin: own ? (inShowcase(id) ? "Remove from profile" : "Show on profile") : "",
+      pin: own ? pinLabel(inShowcase(id)) : "",
     });
     document.body.appendChild(ov);
     wireArtefactPlate(ov, a);
-    const close = () => { ov.remove(); document.removeEventListener("keydown", onKey, true); _artefactClose = null; };
+    const close = () => {
+      ov.remove(); document.removeEventListener("keydown", onKey, true); _artefactClose = null;
+      if (afterClose) afterClose();
+    };
     _artefactClose = close;
     function onKey(e) { if (e.key === "Escape" && !escTakenAbovePlate()) { e.preventDefault(); e.stopPropagation(); close(); } }
     document.addEventListener("keydown", onKey, true);
@@ -31339,7 +33488,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (pin) pin.addEventListener("click", () => {
       if (!toggleShowcase(id)) { toast("Your profile holds " + SHOWCASE_MAX + " artefacts — remove one first."); return; }
       const on = inShowcase(id);
-      pin.textContent = on ? "Remove from profile" : "Show on profile";
+      pin.textContent = pinLabel(on);
       toast(on ? "Pinned to your profile" : "Removed from your profile");
       refreshReliquary();
     });
@@ -31412,13 +33561,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (sc) { sc.innerHTML = showcaseHTML(S, true); wireReliquary(sc, S, true); }
   }
   function wireChestBanner(host) {
-    const b = host && host.querySelector("#cbOpen");
-    if (b) b.addEventListener("click", () => {
+    host?.querySelectorAll("#cbOpen, #gamesChest.ready").forEach((b) => b.addEventListener("click", () => {
       if (claimPlayChest()) {
         renderInPlace();
         openChestPop({ src: "play" });
-      } else openChestPop();
-    });
+      } else if (b.id === "cbOpen") openChestPop();
+    }));
   }
   /* one delegated listener per rendered container — the tiles are rebuilt whenever a pin changes.
      `prog` and `own` are what the "See all" button opens the collection FOR: a friend's showcase must
@@ -31427,6 +33575,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function wireReliquary(host, prog, own) {
     if (!host) return;
     const p = prog || S, mine = own === undefined ? true : !!own;
+    // Phones skip idle preloading. Fill only the still-visible tiles on either profile
+    // when the artwork arrives, keeping the buttons, focus and open tab intact.
+    const placeholders = host.querySelectorAll(".showcase [data-artefact] .ar-noimg");
+    if (placeholders.length && !dataReady("artefactExtra")) {
+      ensureData("artefactExtra").then((loaded) => {
+        if (!loaded) return;
+        for (const slot of placeholders) {
+          if (!slot.isConnected) continue;
+          const item = ARTEFACT_BY_ID[slot.closest("[data-artefact]").dataset.artefact];
+          if (item) slot.outerHTML = artefactArtHTML(item);
+        }
+      });
+    }
     host.querySelectorAll("[data-artefact]").forEach((b) => b.addEventListener("click", () => openArtefactWin(b.dataset.artefact)));
     const open = host.querySelector("#arOpen");
     if (open) open.addEventListener("click", () => openChestPop());
@@ -31725,7 +33886,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function settleChestItem(item) {
     if (item.kind !== "artefact") return item;
     const skip = {};
-    let cur = item;
+    // The roll may predate artefactExtra. Its ingest rebuilds the pool, so fetch the same find
+    // by id for both the picture preload and the reveal's description.
+    let cur = { kind: "artefact", artefact: ARTEFACT_BY_ID[item.artefact.id] || item.artefact };
     for (let i = 0; i < CHEST_IMG_TRIES; i++) {
       if (await preloadArtefactImage(cur.artefact)) return cur;
       skip[cur.artefact.id] = 1;
@@ -31742,9 +33905,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const k = artefactSet(a), t = ARTEFACT_SET_BY_ID[k];
     const row = setProgress(S).find((r) => r.set.id === k);
     if (!t || !row) return "";
-    return row.owned >= row.total
-      ? '<div class="chest-set done">Set complete: ' + esc(t.label) + ", all " + row.total + "</div>"
-      : '<div class="chest-set">' + esc(t.label) + ": " + row.owned + " of " + row.total + " found</div>";
+    const done = row.owned >= row.total;
+    // The find has already been saved. Start the meter one object back, then fill just the new share.
+    return `<div class="chest-set${done ? " done" : ""}">
+      <b>${esc(t.label)}</b><span>${done ? "Set complete · " + row.total + "/" + row.total : row.owned + " of " + row.total + " found"}</span>
+      <div class="chest-meter" aria-hidden="true"><i style="width:${100 * row.owned / row.total}%;--from:${(row.owned - 1) / row.owned}"></i></div>
+    </div>`;
+  }
+  // The light radiates behind the artwork. Only the rays turn, keeping the find and its label still.
+  const REWARD_RAYS = '<i class="reward-rays" aria-hidden="true"></i>';
+  function chestHeroHTML(title, art, label) {
+    return `<div class="chest-hero">
+      ${REWARD_RAYS}
+      ${art ? `<div class="chest-kicker">${esc(title)}</div>
+        <div class="chest-art">${art}</div><span class="ar-chip">${esc(label)}</span>`
+        : `<h3 class="chest-kicker chest-name">${esc(title)}</h3>`}
+    </div>`;
   }
   const MARK_SVG =
     '<svg class="mark-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -31761,7 +33937,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        appears rather than when the lid is tapped: the reader has to read the hint and reach for the
        chest, which is the whole of the head start this needs. The tap then awaits — a plate revealed
        with an empty description is the one outcome worth a spinner. */
-    ensureData("artefactExtra");
+    const details = ensureData("artefactExtra");
     const src = nextChestSrc(opts.src);
     const why = chestSrcLine(src);
     const ov = document.createElement("div");
@@ -31771,15 +33947,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        if it fails, a replacement tried) while the reader reads the hint, so the tap rarely waits on the network. The tap uses this roll. */
     const preItem = rollChestItem(src), nothingLeft = preItem.kind === "mark";
     let preSettled = null;
-    const preSettle = () => preSettled || (preSettled = (preItem.kind === "artefact" ? ensureData("artefactExtra") : Promise.resolve()).then(() => settleChestItem(preItem)));
-    if (preItem.kind === "artefact") setTimeout(() => { if (_chestClose === close) preSettle(); }, 0);
+    const preSettle = () => preSettled || (preSettled = settleChestItem(preItem));
+    // A failed download leaves the lid free to retry without caching an incomplete find.
+    if (preItem.kind === "artefact") details.then((ok) => { if (ok && _chestClose === close) preSettle(); });
     const many = bannerChestCount();
     ov.innerHTML =
-      '<div class="chest-stage" role="dialog" aria-live="polite">' +
+      '<div class="chest-stage" role="dialog" aria-modal="true" aria-label="Treasure chest" aria-live="polite">' +
         (opts.level ? '<div class="chest-lvl">Level ' + esc(String(opts.level)) + ' reached</div>' : "") +
         '<div class="chest-body">' +
           '<button type="button" class="chest-btn" id="chestBtn" aria-label="Open the chest">' + chestSVG() + '</button>' +
-          '<div class="chest-rays" aria-hidden="true"></div>' +
+          '<div class="chest-rays" aria-hidden="true">' + REWARD_RAYS + '</div>' +
         '</div>' +
         '<div class="chest-loader" aria-hidden="true"><i></i></div>' +   // the loading bar (2026-12-10): shown, moving, whenever the chest waits on a file
         '<div class="chest-hint" id="chestHint">' + (nothingLeft
@@ -31790,24 +33967,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (why ? '<div class="chest-why" id="chestWhy">' + esc(why) + '</div>' : "") +
         (nothingLeft ? '<div class="chest-why">This chest holds a curator’s mark instead, and new artefacts will come first as they are added.</div>' : "") +
         (many > 1 ? '<div class="chest-more" id="chestMore">' + many + ' chests waiting</div>' : "") +
-        '<div class="chest-reveal" id="chestReveal" hidden></div>' +
+        '<div class="chest-reveal" id="chestReveal" tabindex="0" hidden></div>' +
         '<div class="chest-acts" id="chestActs" hidden></div>' +
       '</div>';
     document.body.appendChild(ov);
     // closing repaints the Reliquary under it: an artefact was claimed and a chest spent, and the section
     // the reader is about to be looking at would otherwise still be describing the moment before
-    const close = () => {
+    const leave = () => {
       ov.remove(); document.removeEventListener("keydown", onKey, true); _chestClose = null; refreshReliquary();
       if (current && current.name === "home") renderInPlace();   // the level chest at the end of the bar reads S.chests
       tourNotify("chest");                                    // the walkthrough's badge step waits for this
-      if (_achPending.length && !tourRunning()) openAchPop(_achPending.splice(0));   // a badge that queued behind it
     };
+    // A badge earned by this find waits through "Read about it" and "Open another" too.
+    function showQueuedBadges() {
+      if (_achPending.length && !tourRunning()) openAchPop(_achPending.splice(0));
+    }
+    function close() { leave(); showQueuedBadges(); }
+    function readFind(id) { leave(); openArtefactWin(id, showQueuedBadges); }
     _chestClose = close;
-    function onKey(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } }
+    function onKey(e) {
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); }
+      if (e.key === "Tab") {
+        const stops = Array.from(ov.querySelectorAll('button, [tabindex="0"]')).filter((el) => el.offsetWidth);
+        const first = stops[0], last = stops[stops.length - 1];
+        if (document.activeElement === (e.shiftKey ? first : last)) {
+          e.preventDefault();
+          (e.shiftKey ? last : first).focus();
+        }
+      }
+    }
     document.addEventListener("keydown", onKey, true);
     requestAnimationFrame(() => ov.classList.add("show"));
 
     const btn = ov.querySelector("#chestBtn");
+    const rev = ov.querySelector("#chestReveal");
+    btn.focus({ preventScroll: true });
     /* SAVE FOR LATER (Aug 2026, on request). A chest arrives unasked — on the grade that happens to finish
        an XP bar, in the middle of a study session — and the only ways out of the overlay were Escape and
        the ×, neither of which says what happens to the chest. `S.chests` has always kept it, so this makes
@@ -31840,10 +34034,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         return;
       }
       const r = item.kind === "mark" ? "rare" : rarityId(item.artefact);
-      startOpening(r);
+      const dur = startOpening(r);
       /* The animation is on a clock and the picture is on the network: reveal when BOTH are done. A chest
          whose picture is still on its way keeps working (`.waiting`) rather than showing an empty frame. */
-      const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       const clock = new Promise((res) => setTimeout(res, dur));
       const settled = item === preItem ? preSettle() : settleChestItem(item);
       clock.then(() => { if (_chestClose === close) { ov.classList.add("waiting", "loading"); ov.querySelector("#chestHint").textContent = "Opening…"; } });
@@ -31856,40 +34049,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const r = isMark ? "rare" : rarityId(a);   // a replacement may differ in rarity only when its own rarity ran out
         ov.dataset.rar = r;
         if (isMark) claimMark(src); else claimArtefact(a, src);
-        sfx("loot-" + r);
-        ov.classList.add("opened");
-        const rev = ov.querySelector("#chestReveal");
-        rev.hidden = false;
-        rev.dataset.rar = r;
         if (isMark) {
           const n = S.curatorMarks | 0;
-          rev.innerHTML =
-            '<span class="ar-chip" data-rar="' + r + '">Curator’s mark</span>' +
-            '<div class="chest-art chest-mark">' + MARK_SVG + '</div>' +
-            '<h3 class="chest-name">Curator’s mark' + (n > 1 ? " · " + n : "") + '</h3>' +
-            '<p class="chest-lede">Your collection is complete. Every chest you open from now on adds a mark to your Reliquary, until Folio adds new artefacts.</p>';
+          rev.innerHTML = chestHeroHTML("Collection complete!", MARK_SVG, "Curator’s mark") +
+            '<h3 class="chest-name">' + n + (n === 1 ? " mark earned" : " marks earned") + '</h3>' +
+            '<p class="chest-lede">You’ve found every artefact. Each chest adds a mark to your Reliquary until there are new artefacts to find.</p>';
           addAct("See your Reliquary", () => { close(); route("reliquary"); });
         } else {
           const lede = artefactLede(a);
-          rev.innerHTML =
-            '<span class="ar-chip" data-rar="' + r + '">' + esc(rarityLabel(r)) + '</span>' +
-            '<div class="chest-art">' + artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big") + '</div>' +
+          const art = artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big");
+          rev.innerHTML = chestHeroHTML("Artefact unlocked!", art, rarityLabel(r)) +
             '<h3 class="chest-name">' + esc(a.name) + '</h3>' +
-            (a.date ? '<div class="chest-meta">' + esc(a.date) + '</div>' : "") +
-            (a.origin ? '<div class="chest-meta">' + esc(a.origin) + '</div>' : "") +
+            '<div class="chest-meta">' + [a.date, a.origin].filter(Boolean).map(esc).join(" · ") + '</div>' +
             (lede ? '<p class="chest-lede">' + esc(lede) + '</p>' : "") +
             chestSetLine(a);
-          addAct("Read about it", () => { close(); openArtefactWin(a.id); });
+          addAct("Read about it", () => readFind(a.id));
         }
-        if (bannerChestCount() > 0) addAct("Open another", () => { close(); openChestPop(); }, true);
-        addAct("Close", close, true);
-        unitizeTree(rev);
+        reveal(r);
       });
     }
-    // the shared start of a single opening and of "Open all": the lid goes, the confetti and the hinge sound fire
+    // the shared start of a single opening and of "Open all": the lid goes and the hinge sounds
     function startOpening(r) {
       const dur = prefersReducedMotion() ? 120 : (CHEST_MS[r] || 900);
       ov.dataset.rar = r;
+      ov.style.setProperty("--opening", dur + "ms");
       ov.classList.add("opening");
       ov.querySelector("#chestHint").textContent = "";
       const more = ov.querySelector("#chestMore"); if (more) more.hidden = true;
@@ -31897,7 +34080,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (all) all.remove();
       ov.querySelector("#chestActs").hidden = true;
       sfx("chest");
-      if (!prefersReducedMotion()) chestConfetti(ov, r);
       return dur;
     }
     /* Every chest in the banner, claimed one after another BEFORE anything is shown — each roll has to see
@@ -31932,11 +34114,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         Promise.all(finds.map((f) => f.kind === "artefact" ? preloadArtefactImage(f.artefact).then((ok) => { if (!ok) f.noPic = true; }) : null)),
       ]);
       if (_chestClose !== close) return;
-      sfx("loot-" + r);
-      ov.classList.add("opened", "batch");
-      const rev = ov.querySelector("#chestReveal");
-      rev.hidden = false;
-      rev.dataset.rar = r;
+      ov.classList.add("batch");
       const done = new Set();
       const setLines = [];
       finds.forEach((f) => {
@@ -31948,7 +34126,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (row && row.owned >= row.total) setLines.push('<div class="chest-set done">Set complete: ' + esc(row.set.label) + ", all " + row.total + "</div>");
       });
       rev.innerHTML =
-        '<h3 class="chest-name">' + finds.length + " chests opened</h3>" +
+        chestHeroHTML(finds.length + " chests opened!") +
         '<div class="chest-batch">' + finds.map((f) => {
           const sw = chestSrcLine(f.src).replace(/\..*$/, "");
           if (f.kind === "mark") {
@@ -31961,11 +34139,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<span class="cb-name">' + esc(a.name) + '</span><span class="ar-trar">' + esc(rarityLabel(ar)) + '</span>' +
             (sw ? '<span class="cb-src">' + esc(sw) + '</span>' : "") + "</button>";
         }).join("") + "</div>" + setLines.join("");
-      rev.querySelectorAll("[data-find]").forEach((b) => b.addEventListener("click", () => { close(); openArtefactWin(b.dataset.find); }));
+      rev.querySelectorAll("[data-find]").forEach((b) => b.addEventListener("click", () => readFind(b.dataset.find)));
       addAct("See your Reliquary", () => { close(); route("reliquary"); });
-      if (bannerChestCount() > 0) addAct("Open another", () => { close(); openChestPop(); }, true);
-      addAct("Close", close, true);
+      reveal(r);
+    }
+    function reveal(r) {
+      sfx("loot-" + r);
+      if (!prefersReducedMotion()) chestConfetti(ov, r);
+      ov.classList.add("opened");
+      rev.dataset.rar = r;
+      rev.hidden = false;
+      if (bannerChestCount() > 0) addAct("Open another", () => { leave(); openChestPop(); }, true);
+      const dismiss = addAct("×", close, true);
+      dismiss.classList.add("chest-close");
+      dismiss.setAttribute("aria-label", "Close");
       unitizeTree(rev);
+      rev.focus({ preventScroll: true });
     }
     btn.addEventListener("click", () => openLid());
     function addAct(label, fn, ghost) {
@@ -32013,7 +34202,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // and its book/chapter/letter), shown small under the speaker; a quote whose wording is traditional
   // rather than traceable to a passage says so plainly rather than borrowing a citation it hasn't earned.
   // o = the passage as its writer set it down (text, speaker and source in that language, plus its BCP-47
-  // tag), revealed by clicking the quote. A quote carries one ONLY where the wording is documented:
+  // tag), kept for when daily quote originals are enabled. A quote carries one ONLY where the wording is documented:
   // Bacon wrote his essay in English, and where the exact original could not be verified there is no `o`
   // rather than a plausible-looking reconstruction — the same rule the cards and glossary run on.
   /* TWO OF THESE CARRY NO `o` BLOCK AND NEVER WILL (Aug 2026, on request that a quote with no
@@ -32429,11 +34618,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function quoteIsEdited(key) { return !!(ADMIN_EDITS.quotes && Object.prototype.hasOwnProperty.call(ADMIN_EDITS.quotes, key)); }
   function quoteIsShipped(key) { return SHIPPED_QUOTES.some((q) => q.t === key); }
-  // Clicking the quote turns it into the original — words, speaker and source — and clicking again
-  // returns it to the reader's own language. Both halves are in the DOM and one is `hidden`, so the
-  // toggle is a class flip with nothing to re-render. The original carries `notranslate`: it is the one
-  // thing on the page the i18n engine must leave alone, or a Spanish reader would click through to
-  // Spanish. A quote with no verified original still advances on a double tap.
+  // Keep the originals editable, but leave both the alternate text and its switch out of Home.
+  const DQ_ORIGINALS = false;
   /* The quote moves on by itself every DQ_PERIOD (Oct 2026, on request): `_dqStep` is how many quotes past
      the day's own pick the reader has been carried this visit. It lives outside the page's render, so a
      re-render (a setting, a sync) keeps the quote on screen rather than snapping back to the day's first. */
@@ -32457,9 +34643,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     return plain.length ? cap.replace("<figcaption>", '<figcaption data-gloss-plain="' + esc(JSON.stringify(plain)) + '">') : cap;
   }
+  function quoteTranslateButton() {
+    const label = esc(t("Show the original"));
+    return '<button type="button" class="dq-translate" title="' + label + '" aria-label="' + label + '">' +
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M2 5h13M8.5 2v3M12.5 5C11.5 10 8 14 3 17M5 8c1 3 3.5 5.5 6 7M12 22l5-12 5 12M14 18h6"/></svg></button>';
+  }
   function dailyQuoteHTML() {
     const q = QUOTES[QUOTE_ORDER[(dayIndex() + _dqStep) % QUOTE_ORDER.length]];
-    const o = q.o;
+    const o = DQ_ORIGINALS && q.o;
     const pair = (en, orig) =>
       '<span class="dq-live">' + esc(en) + "</span>" +
       (o ? '<span class="dq-orig notranslate" lang="' + esc(o.lang) + '" hidden>' + esc(orig) + "</span>" : "");
@@ -32470,34 +34662,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // is also what it is, the modern reference for the passage rather than a second language of it.
     const srcPair = (en) => (o && o.s ? pair(en, o.s) : esc(en));
     const cap = dqCaptionGloss(q.g, "<figcaption>" + pair(q.a, o && o.a) +   // the caption's dash is the gold ::before rule, not a text em-dash
+      (o ? quoteTranslateButton() : "") +
       (q.s ? '<span class="dq-src">' + srcPair(q.s) + "</span>" : "") + "</figcaption>");
     return '<figure class="daily-quote' + (o ? " dq-flip" : "") + '"' +
-      ' tabindex="0" role="button" aria-keyshortcuts="ArrowRight" title="' +
-      (o ? "Show the original · " : "") + 'Double-tap or press → for the next quote" aria-label="' +
-      (o ? "Show the original" : "Next quote") + '">' +
+      ' tabindex="0" aria-keyshortcuts="ArrowRight" aria-label="Daily quote">' +
+      '<button type="button" class="dq-next" aria-label="Next quote" title="Next quote (→)">“</button>' +
       '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" +   // a quotation is someone's words, in a spelling and units we did not choose: EVERY entry is `.verbatim` (the pool is published translations only), and both passes skip it (2026-10-19)
       cap + "</figure>";
   }
-  const DQ_FADE = 170, DQ_DOUBLE_TAP = 300;
-  const DQ_PERIOD = 60000;              // ms a quote stays; keep in step with --dq-period (the dash's run) in styles.css
+  const DQ_FADE = 170;
+  const DQ_PERIOD = 30000;              // milliseconds for both the timer and the countdown dash
   let _dqTimer = null;    // the one auto-advance timer
   function wireDailyQuote(root) {
     const fig = root.querySelector(".daily-quote");
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
-    /* THE QUOTE MOVES ON EVERY MINUTE, and the gold dash before the author's name is the countdown: it
+    const nextButton = fig.querySelector(".dq-next");
+    const translate = fig.querySelector(".dq-translate");
+    fig.style.setProperty("--dq-period", DQ_PERIOD + "ms");
+    /* The gold dash before the author's name counts down to the next quote. It
        shrinks from its left edge to its right (CSS, `dq-dash`) and when it is gone the next quote of the
        running order takes the place. The timer, not the animation, decides — a reader with animations off
        gets the same pace and a dash that stays whole. The advance is held back (and the dash restarted) while
        the tab is hidden or the reader has words of the quote selected, so nothing is taken from under them. */
-    let swapping = false, tapTimer = null;
+    let swapping = false;
     const restartDash = () => { fig.classList.toggle("dq-dash-b"); };
-    const advance = () => {
+    const advance = (manual = false) => {
       if (!fig.isConnected) return;
       clearTimeout(_dqTimer);
       _dqTimer = null;
       const sel = window.getSelection && window.getSelection();
-      const holding = document.hidden || swapping || tapTimer || (sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
+      const holding = document.hidden || swapping || (!manual && sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
       if (holding || QUOTE_ORDER.length < 2) { restartDash(); arm(); return; }
       _dqStep++;
       const done = () => {
@@ -32505,6 +34700,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         fig.insertAdjacentHTML("afterend", dailyQuoteHTML());
         const next = fig.nextElementSibling;
         if (document.activeElement === fig) next.focus({ preventScroll: true });
+        else if (document.activeElement === nextButton) next.querySelector(".dq-next").focus({ preventScroll: true });
+        else if (translate && document.activeElement === translate) (next.querySelector(".dq-translate") || next).focus({ preventScroll: true });
         fig.remove();
         wireDailyQuote(root);   // (the reading box no longer turns with it — by hand only since Nov 2026, homeReadingHTML)
         if (!prefersReducedMotion() && next) {
@@ -32555,18 +34752,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         setupTooltips(cap);
       } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
     }
-    const canFlip = fig.classList.contains("dq-flip");
     const swap = () => {
       const original = fig.classList.toggle("dq-showing-original");
       fig.querySelectorAll(".dq-live").forEach((el) => { el.hidden = original; });
       fig.querySelectorAll(".dq-orig").forEach((el) => { el.hidden = !original; });
       const label = t(original ? "Show the translation" : "Show the original");
-      fig.title = label + " · Double-tap or press → for the next quote";
-      fig.setAttribute("aria-label", label);
+      translate.title = label;
+      translate.setAttribute("aria-label", label);
       fig.scrollTop = 0;
     };
-    const flip = () => {
-      if (!canFlip || swapping || !fig.isConnected) return;
+    translate?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (swapping || !fig.isConnected) return;
       if (prefersReducedMotion()) { swap(); return; }
       swapping = true;
       fig.classList.add("dq-out");
@@ -32577,52 +34774,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         requestAnimationFrame(() => requestAnimationFrame(() => fig.classList.remove("dq-in")));
         swapping = false;
       }, DQ_FADE);
-    };
-    /* THE QUOTE SELECTS AS TEXT, so the click that flips it has to be told from the click that ENDS a
-       selection (Aug 2026, on request — it used to be `user-select:none`, which settled this by making the
-       words uncopyable). Two guards, and both are needed:
-       · a live selection inside the figure means the reader has just swept words —
-         a click always follows either, and flipping there takes the very words away;
-       · a press that MOVED is a drag, and a drag that selected nothing (empty space beside a short line)
-         leaves no selection to test. Same classification the book's own tap-to-turn makes. */
-    const DQ_SLOP = 4;   // px of movement before a press stops being a click
-    let down = null, moved = false;
-    fig.addEventListener("pointerdown", (e) => { down = { x: e.clientX, y: e.clientY }; moved = false; });
-    fig.addEventListener("pointermove", (e) => {
-      if (!down || moved) return;
-      if (Math.abs(e.clientX - down.x) > DQ_SLOP || Math.abs(e.clientY - down.y) > DQ_SLOP) moved = true;
     });
-    const selectingInFig = () => {
-      const s = window.getSelection && window.getSelection();
-      return !!(s && !s.isCollapsed && s.anchorNode && fig.contains(s.anchorNode));
-    };
-    // Keep a double-click from selecting a word before its second click reaches the figure.
-    fig.addEventListener("mousedown", (e) => {
-      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip")) e.preventDefault();
-    });
-    fig.addEventListener("click", (e) => {
-      const dragged = moved;
-      down = null; moved = false;
-      if (dragged || selectingInFig() || e.target.closest(".ttip") || swapping) return;
-      if (tapTimer) {
-        clearTimeout(tapTimer);
-        tapTimer = null;
-        advance();
-      } else {
-        // Wait for a possible second tap even on quotes without a translation.
-        tapTimer = setTimeout(() => {
-          tapTimer = null;
-          if (!selectingInFig()) flip();
-        }, DQ_DOUBLE_TAP);
-      }
+    nextButton.addEventListener("click", () => {
+      if (!swapping) advance(true);
     });
     fig.addEventListener("keydown", (e) => {
-      if (swapping || e.target !== fig || !["Enter", " ", "ArrowRight"].includes(e.key)) return;
+      if (swapping || e.key !== "ArrowRight" || (e.target !== fig && e.target !== nextButton && e.target !== translate)) return;
       e.preventDefault();
-      clearTimeout(tapTimer);
-      tapTimer = null;
-      if (e.key === "ArrowRight" || !canFlip) advance();
-      else flip();
+      advance();
     });
   }
   /* `dailyPick` (the date-seeded "same pick all day" chooser) and `startMiniGlobe` (the 170px turning
@@ -33243,13 +35402,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const k = dataReady("glossExtra") ? homeTermPick() : null;
     return '<button class="home-box home-term" id="b-term" type="button"' + (k ? ' data-k="' + esc(k) + '"' : "") + ">" + homeTermInner(k) + "</button>";
   }
+  // The term box is hidden up to 1024px. A hidden box must not fetch the entire glossary.
+  const smallScreenMQ = matchMedia("(max-width:1024px)");
+  function fillHomeTerm(b) {
+    if (!b || b.dataset.k || smallScreenMQ.matches) return;
+    ensureData("glossExtra").then(() => {
+      if (!b.isConnected) return;
+      const k = homeTermPick(); if (!k) return;
+      b.dataset.k = k; b.innerHTML = homeTermInner(k);
+    }).catch(() => {});
+  }
+  const refreshHomeTerm = () => fillHomeTerm(document.getElementById("b-term"));
+  if (smallScreenMQ.addEventListener) smallScreenMQ.addEventListener("change", refreshHomeTerm);
+  else if (smallScreenMQ.addListener) smallScreenMQ.addListener(refreshHomeTerm);
   function homeTermWire(root) {
     const b = root.querySelector("#b-term");
     if (!b) return;
-    if (!b.dataset.k) ensureData("glossExtra").then(() => {
-      const k = homeTermPick(); if (!k || !b.isConnected) return;
-      b.dataset.k = k; b.innerHTML = homeTermInner(k);
-    }).catch(() => {});
+    fillHomeTerm(b);
     b.addEventListener("click", () => { if (b.dataset.k) openGlossWin(b.dataset.k, b); });
   }
   /* ---------- ON THIS DAY (2026-11-15, on request) ----------
@@ -33497,59 +35666,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      schedule should carry between devices. The cap prunes oldest-first; a reader who has folded four
      hundred rows has more rows than the review can usefully hold anyway. */
   const adOpen = new Set();
-  /* ---------- THE ORDER THE LIST WAS LAST DRAWN IN (Aug 2026, on request) ----------
-     "When a deck's daily study has been completed … it should also offer to continue with the next
-     deck/collection listed in the active decks section, so users who simply work down the list can easily
-     progress to the next one."
-
-     The completion screen is a different page from the one that draws the list, and the list's order is
-     not a thing that can be recomputed cheaply or reliably: it is the reader's own drag order at every
-     level, folded through groups, language containers, nested decks and the tree, and reproducing that
-     walk in a second place is a copy that would drift the first time either changed. So the list PUBLISHES
-     what it drew — the studiable rows, in the order they appear, top to bottom — and the completion screen
-     reads it.
-
-     Only rows the reader can actually tap are recorded — every row carrying `data-review`: a collection,
-     a deck, a group header, a language header, their own deck — while an ancestor CONTEXT signpost and a
-     deck not yet on this device are not, and offering either would be offering something the list itself
-     refuses to open. AND ONLY ROWS ON SCREEN (Oct 2026, on request): `adSyncFold` rewrites it from the
-     rows that are not folded away whenever a fold changes, so a deck inside a shut collection is never
-     offered, and is the moment the collection is unfolded. Each record carries what the completion screen
-     needs to draw the row as a banner (see adRowBannerHTML): id, title, parent, hue, and its kind.
-
-     It is a module-level array rather than state, like `adOpen` beside it — it describes a page that was
-     drawn, not a preference — so a reader who reloads straight onto `#study` has an empty one and simply
-     gets no offer, which is honest: nothing knows what their list looks like until it has been drawn. */
-  let adRowOrder = [];
-  /* EVERY row with work still in it, in the list's order starting after the row just finished and wrapping
-     to the top. Wrapping is deliberate: a reader who tapped into the third deck of five would otherwise be
-     offered nothing from the two above it, and each row NAMES the deck it opens, so there is nothing to be
-     surprised by in coming back round to the first. The row just finished is always skipped — it can still
-     report work (a learning card on its ten-minute step, see the Still learning placard), and offering
-     "continue with" the deck the reader has just left is the one answer that helps nobody.
-     ALL OF THEM, NOT THE NEXT ONE (Oct 2026, on request: "the continue with part should not only show the
-     very next collection to study, but every active collection that has not yet been completed for that
-     day") — the completion screen stacks them as the home list would, so a reader can go anywhere unfinished
-     from where they are; `nextStudyRow` is the head of the same walk, for anything that wants one. */
-  function nextStudyRows(afterId) {
-    if (!adRowOrder.length) return [];
-    const n = adRowOrder.length, out = [];
-    // -1 for a scope with no row of its own (the pooled review, the Card of the day reached from its
-    // tile), so the walk starts at the TOP of the list rather than nowhere
-    const at = adRowOrder.findIndex((r) => r.id === afterId);
-    for (let k = 1; k <= n; k++) {
-      const r = adRowOrder[(((at + k) % n) + n) % n];
-      if (!r || r.id === afterId) continue;
-      const p = entryPiles(r.id);
-      if (p.skip || !(p.nw + p.lr + p.rv > 0)) continue;
-      // …and a row the list marks finished for the day (or gold for every card learned) is skipped
-      // too, whatever its piles say (Oct 2026, on request): the offer walks the banners as drawn
-      if (adDay(r.id).cls) continue;
-      out.push(r);
+  // Use Home's tree even on a reload straight into study. Keep the ancestors of
+  // unfinished rows for context, but never offer an exhausted parent as a session.
+  function nextStudyRows(rows, afterId, reviewIdOf) {
+    const keep = new Set();
+    for (let i = rows.length - 1; i >= 0; i--) {
+      const row = rows[i], id = reviewIdOf(row);
+      if (id && id !== afterId) row.day = adDay(id);
+      if (row.day?.ready) keep.add(row.drag);
+      else if (!adOpen.has(row.drag)) keep.delete(row.drag);
+      if (keep.has(row.drag) && row.parent) keep.add(row.parent);
     }
-    return out;
+    // A folded, finished branch must not leak its children into the list.
+    const shown = new Set();
+    return rows.filter((row) => {
+      if (!keep.has(row.drag) || (row.parent && !shown.has(row.parent))) return false;
+      shown.add(row.drag);
+      return true;
+    });
   }
-  function nextStudyRow(afterId) { return nextStudyRows(afterId)[0] || null; }
+
+  // Follow Home's order from the row just studied, wrapping once. A row inside
+  // a closed subject is available via its chevron but never chosen automatically.
+  function nextStudyRow(list, afterId) {
+    const visible = new Set(Array.from(list.querySelectorAll(".active-deck[data-review]:not(.dk-shut)"), (el) => el.dataset.review));
+    const at = adRows.findIndex((r) => r.review === afterId);
+    for (let k = 1; k <= adRows.length; k++) {
+      const id = adRows[(at + k) % adRows.length].review;
+      if (visible.has(id)) return id;
+    }
+    return null;
+  }
+
   /* THE DECK LIST'S EDITOR MODE STOOD HERE AND IS GONE (Oct 2026, on request: "remove that button and
      its system entirely"). From Aug 2026 an Edit button — at the foot of the list, then the banner's
      corner, then beside the "Your collections" heading — opened a live mode with an undo stack
@@ -33693,24 +35841,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.classList.toggle("dk-cont", depth(vis[i + 1]) > 0);
     });
     [...listEl.children].forEach((el) => { if (el.classList.contains("dk-shut")) el.classList.remove("dk-att", "dk-cont"); });
-    /* …AND THE ORDER THE COMPLETION SCREEN READS IS THE ORDER ON SCREEN (Oct 2026, on request: "if I have a
-       collection folded, the 'continue with' button banner should never display a deck within that folded
-       collection; if I unfold it on the home page, it should be displayed"). It used to be recorded from the
-       build, folded rows and all; here it is read off the same `vis` the corners were, every time a fold
-       changes, so it can only ever name a row the reader can see. Every tappable row counts — a collection,
-       a deck, a group, a language header — since each is a banner on this list. */
-    adRowOrder = vis.filter((el) => el.hasAttribute("data-review")).map((el) => ({
-      id: el.dataset.review,
-      title: ((el.querySelector(".dk-title") || {}).textContent || el.dataset.review).trim(),
-      parent: el.dataset.parent || "",
-      /* the row's own hue, or the one it INHERITS from its container (Oct 2026, on a bug report: a lecture
-         deck of Politics: East Asia came out uncoloured on the completion screen) — a deck inside a
-         collection carries no `--coll-bg` of its own, the chain above it does, and drawn alone on the
-         completion screen it has no chain to inherit from, so the computed value is read here instead */
-      hue: (el.style.getPropertyValue("--coll-bg") || getComputedStyle(el).getPropertyValue("--coll-bg") || "").trim(),
-      langhead: el.classList.contains("dk-langhead"),
-      group: el.classList.contains("deck-group"),
-    }));
   }
   /* ---------- DRAGGING A ROW OF THE REVIEW LIST INTO PLACE (Aug 2026, on request) ----------
      Anki lets a reader arrange their deck list; this is the same thing done by dragging, which is what
@@ -34095,41 +36225,39 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }
   }
-  /* THE DAY'S COMPLETION MARK — two shapes in ONE PLACE (Aug 2026, on request).
-     Merely HAVING PLAYED is a small green circled check in the top-right. A PERFECT score is a shining
-     gold WAX SEAL with the same check impressed in it, in the SAME corner and at the same anchor — where
-     it used to be a diagonal ribbon reading "Perfect!" across the whole corner.
-     WHY THE SAME PLACE IS THE POINT: the two marks answer one question — how did today go — and while
-     one of them crossed the corner and the other sat inside it, a grid of nine tiles was two different
-     kinds of announcement in two different places, and the eye had to read the shape before it could
-     read the state. Same anchor, same size class, and the DIFFERENCE is the thing that differs: green
-     circle against gold wax. The seal is a fraction of the ribbon's surface and says more, because a
-     wax seal already means "sealed, finished, done properly" before a word is read.
-     Both still carry a NAME, which is what the ribbon was built for and is not weakened by the mark
-     getting smaller: each is `role="img"` with an aria-label, since a patch of colour says nothing to a
-     screen reader whatever shape it is. The check inside the seal is `aria-hidden` — the label on the
-     seal names it once, and reading a tick out twice says nothing the second time.
-
-     IT IS AT MODULE SCOPE, BESIDE ICON, AND THAT IS WHAT THE DECK ROWS NEEDED (Sep 2026, on request:
-     an active deck finished for the day "should turn green and have a checkmark … in the same way as a
-     completed minigame, and gold if the review cards were completed perfectly"). It was a `const` inside
-     PAGES.home declared some four hundred lines BELOW the IIFE that builds the deck list, so a row
-     calling it would have thrown on the temporal dead zone — which is the same reason `ICON` itself is
-     up here. Nothing about the two shapes changed; only where they are declared.
-
-     `labels` is how a row says what it means without a second copy of the markup: a game tile was PLAYED
-     and a deck was FINISHED, and a mark whose only job is to state the fact in words to a screen reader
-     has to state the right one. It defaults to the tile's pair, so no existing caller changes. */
+  // The study banner keeps its small corner mark. Games and decks on Home share
+  // a larger award, with the full meaning of the result in its accessible name.
+  const GAME_DAY_LABELS = { done: "Played today", won: "Perfect today" };
   const GT_CHECK_SVG =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
-  const doneMarkHTML = (done, won, labels) => {
-    const L = labels || {};
-    return won
-      ? '<span class="gt-seal" role="img" aria-label="' + esc(L.won || "Perfect today") + '"><span class="gt-seal-face">' + GT_CHECK_SVG + "</span></span>"
-      : done
-        ? '<span class="gt-check" role="img" aria-label="' + esc(L.done || "Played today") + '">' + GT_CHECK_SVG + "</span>"
-        : "";
+  const doneMarkHTML = (done, won, tileLabels) => {
+    if (!done && !won) return "";
+    const name = (tileLabels || GAME_DAY_LABELS)[won ? "won" : "done"];
+    const face = tileLabels
+      ? `<svg class="award-symbol" viewBox="0 0 48 48" aria-hidden="true">
+           <use href="#spark-${won ? "star" : "check"}"/>
+           <use class="award-gleams" href="#spark-gleams"/>
+         </svg>`
+      : won ? '<span class="gt-seal-face">' + GT_CHECK_SVG + '</span>' : GT_CHECK_SVG;
+    return `<span class="${won ? "gt-seal" : "gt-check"}${tileLabels ? " tile-award" : ""}" role="img" aria-label="${esc(name)}">${face}</span>`;
   };
+
+  // A long collection list can start below the fold. Stamp each award once
+  // when it comes into view, including subdecks when their parent is opened.
+  function revealTileAwards(root) {
+    if (prefersReducedMotion() || !window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      let delay = 0;
+      for (const { target, intersectionRatio } of entries) {
+        if (intersectionRatio < 0.5) continue;
+        observer.unobserve(target);
+        target.style.setProperty("--award-delay", Math.min(delay, 320) + "ms");
+        target.classList.add("award-in");
+        delay += 80;
+      }
+    }, { threshold: 0.5 });
+    root.querySelectorAll(".game-tile.done, .active-deck.dk-done").forEach((el) => observer.observe(el));
+  }
   let _homeResize = null;   // the one resize listener the home page installs (see the foot of PAGES.home)
   /* The same three numbers on a deck row, without their labels — the banner above has just named them.
      They are THIS DECK'S OWN piles (entryPiles), not its share of the pooled review: after the daily
@@ -34156,12 +36284,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const counts = adCounts(c);
     const all = entryCardIds(entryId) || [];
     const won = all.length > 0 && all.every(atCriterion);
-    const ids = won ? all : (c.skip || c.nw + c.lr + c.rv > 0 ? null : all);
-    if (!ids || !ids.length) return { counts: counts, cls: "", mark: "" };
+    const ready = !won && !c.skip && c.nw + c.lr + c.rv > 0;
+    const done = won || (!ready && !c.skip && all.length > 0);
     return {
-      counts: counts,
-      cls: won ? " dk-done dk-won" : " dk-done",
-      mark: doneMarkHTML(true, won, DK_DAY_LABELS),
+      counts, ready,
+      cls: won ? " dk-done dk-won" : done ? " dk-done" : "",
+      mark: doneMarkHTML(done, won, DK_DAY_LABELS),
     };
   };
   /* Every row in the review list carries how far through it the reader is — the bar replaced a bare blue
@@ -34232,6 +36360,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <div class="track"><div class="fill"></div><div class="fill-l"></div></div>
     </div>`;
   };
+  // Home rebuilds the list on every visit. Keep the last bar values in memory
+  // so unchanged rows stay still and only a real gain gets the Silk sweep.
+  let adProgress = new Map();
+  function prepareHomeProgress(list) {
+    const previous = adProgress;
+    adProgress = new Map();
+    if (!list || prefersReducedMotion()) return;
+    for (const row of list.querySelectorAll(".active-deck[data-review]")) {
+      const bar = row.querySelector(".dk-prog");
+      if (!bar) continue;
+      const { total, pct, pctl } = bar.dataset;
+      const studied = +bar.dataset.studied, learned = +bar.dataset.learned;
+      const id = row.dataset.review, last = previous.get(id);
+      adProgress.set(id, { reader: ACCT.current, total, studied, learned, pct, pctl });
+      if (!last || last.reader !== ACCT.current || last.total !== total || row.classList.contains("dk-shut")) continue;
+      // animateProgs supplies the final widths on the next frame.
+      const light = bar.querySelector(".fill"), deep = bar.querySelector(".fill-l");
+      light.style.width = (studied > last.studied ? last.pct : pct) + "%";
+      deep.style.width = (learned > last.learned ? last.pctl : pctl) + "%";
+      if (studied <= last.studied && learned <= last.learned) continue;
+      // An expanded collection shows the same gain in the deck beneath it.
+      if (row.classList.contains("dk-open") || bar.classList.contains("prog-done")) continue;
+
+      // Sweep the deeper fill, or the light one before any card is learned.
+      const fill = learned ? deep : light;
+      fill.classList.add("dk-silk");
+      const clear = () => fill.classList.remove("dk-silk");
+      fill.addEventListener("animationend", clear, { once: true });
+      fill.addEventListener("animationcancel", clear, { once: true });
+    }
+  }
   /* Each added deck's row wears its COLLECTION's identity hue rather than the review's own (Aug 2026, on
      request), so the list under the banner reads as the same decks the reader picked out of the Library.
      The hue is the one COLL_THEME gives the root collection, set as `--coll-bg` on the row; a community
@@ -34242,13 +36401,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the walk PASSES a colour down and a row only computes one when nothing above it has. */
   const hueStyle = (hue) => (hue ? ' style="--coll-bg:' + esc(hue) + ";" : ' style="');
 
-  /* THE NEXT ROW, DRAWN AS THE ROW IT IS (Oct 2026, on request: the completion screen's "continue with"
-     "should instead be a banner of the next collection or deck displayed in the active collections
-     list"). One function draws it with the home list's own helpers — same hue, icon, piles, bar and
-     done mark — so the banner on the completion screen IS the row the reader would have tapped on the
-     home page, read fresh at the moment it is drawn rather than copied from a list drawn before the
-     session. No grip and no chevron: it is a single row standing alone, not a list to fold or reorder.
-     `r` is a record of `adRowOrder` (id, title, parent, hue, langhead, group). */
   /* "12 days left" after a deck's title when it is being paced to a date (see deckDeadlineLive). A row ABOVE a
      paced deck (the collection banner on the home list) has no date of its own, so it carries the nearest
      one beneath it, named in its tooltip. */
@@ -34263,26 +36415,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     return d ? `<span class="${cls || "dk-sup"} dk-days" title="Ready by ${esc(d.date)}${via ? " \u2014 " + esc(via) : ""}">\u00b7 ${d.days} day${d.days === 1 ? "" : "s"} left</span>` : "";
   }
-  function adRowBannerHTML(r) {
-    const day = adDay(r.id);
-    const kind = r.langhead ? " dk-langhead" : r.group ? " deck-group" : "";
-    return `<div class="active-deck sc-next-row${kind}${day.cls}" data-review="${esc(r.id)}" role="button" tabindex="0" title="${esc(t("Continue with"))} ${esc(r.title)}"${hueStyle(r.hue)}padding-left:calc(2px + var(--dk-grip-w))">
-      ${day.mark}
-      ${adIcon(r.id, r.parent)}
-      ${day.counts}
-      <div class="dk-body">
-        <div class="dk-line"><span class="dk-title">${esc(r.title)}</span>${deadlineTagHTML(r.id)}</div>
-        ${adProg(entryCardIds(r.id))}
-      </div>
-      <span class="dk-chev-gap" aria-hidden="true"></span>
-    </div>`;
-  }
-  // Only shipped collection ids can name a file. A custom deck, an unillustrated
-  // collection or an empty day gets the book without looking further down the list.
+  // Only shipped collection ids can name a file. Other decks share the library scene.
   // The embossed edge uses a darker shade of each scene's lower fifth,
   // averaged across the phone, tablet and desktop artwork.
   const SPARK_STUDY_EDGES = new Map([
-    ["col-8", "#05576C"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
+    ["col-8", "#6D2D29"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
     ["col-40", "#5B1129"], ["ww2", "#064752"], ["col-41", "#054D7A"],
     ["col-42", "#658A9E"], ["china", "#00423C"], ["japan", "#161245"],
     ["korea", "#044C60"], ["col-43", "#662046"], ["france", "#468227"],
@@ -34298,14 +36435,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function sparkStudyPaths(id) {
     const file = (SPARK_STUDY_EDGES.has(id) ? id : "book") + ".webp";
     const path = (layer) => "spark/study/" + layer + "/" + file;
-    return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
+    // Subjects uses the panorama at every width. Philosophy and Visual Art have banner-only scenery.
+    const desktop = path("desktop");
+    const banner = id === "phil" ? "spark/philosophy.svg" : id === "art" ? "spark/art.svg" : desktop;
+    return { phone: path("phone"), tablet: path("tablet"), desktop, subject: path("subject"), banner };
   }
-  function sparkStudyId(pile) {
-    // A subdeck belongs to its collection. A folded personal group can contain several.
+  function sparkStudyScenes(pile) {
+    const sceneOf = (c) => c && SPARK_STUDY_EDGES.has(c.id) ? c.id : "book";
+    // Open on the first row with work. A folded personal group can contain several subjects.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
-    return collection && SPARK_STUDY_EDGES.has(collection.id) ? collection.id : "book";
+    const id = sceneOf(collection);
+    // Browse in Home order, including finished subjects. Subdecks share their root's scene.
+    const ids = new Set();
+    for (const { review } of adRows) {
+      if (review && !isGroupId(review)) ids.add(sceneOf(rootCollectionOf(NODE_BY_ID[review])));
+    }
+    ids.add(id);   // keep the library as the starting scene on a quiet day
+    return { id, ids: [...ids] };
   }
   function sparkStudyArt(id) {
     // Let the browser switch scenery on rotation. The subject fits independently
@@ -34317,6 +36465,36 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <img src="${art.desktop}" alt="">
       </picture>
       <img class="study-subject" src="${art.subject}" alt="">`;
+  }
+  function studySceneName(id) {
+    return id === "book" ? "Library" : nodeTitle(NODE_BY_ID[id]);
+  }
+  function wireStudyScenes(banner, step) {
+    // The banner survives a fold, even though its controls are redrawn.
+    let start = null, swiped = false;
+    banner.addEventListener("pointerdown", (e) => {
+      swiped = false;
+      start = banner.hasAttribute("data-own-swipe") && e.isPrimary && e.button === 0 ? e : null;
+    });
+    banner.addEventListener("pointercancel", () => { start = null; });
+    banner.addEventListener("pointerup", (e) => {
+      const down = start;
+      start = null;
+      if (!down || down.pointerId !== e.pointerId) return;
+      const dx = e.clientX - down.clientX, dy = e.clientY - down.clientY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * SWIPE_RATIO) return;
+      swiped = true;
+      step(dx < 0 ? 1 : -1);
+    });
+    banner.addEventListener("click", (e) => {
+      const button = e.target.closest(".study-chevron");
+      if (button && !(swiped && e.detail)) step(button.classList.contains("study-next") ? 1 : -1);
+    });
+    banner.addEventListener("keydown", (e) => {
+      if (!e.target.closest(".study-chevron") || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+      e.preventDefault();
+      step(e.key === "ArrowRight" ? 1 : -1);
+    });
   }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
@@ -34342,18 +36520,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function sparkProgressHTML() {
     const streak = homeStreak(), xp = folioXP(), { level, into, need } = levelFromXP(xp);
     const earned = levelChestCount(), left = need - into;
+    const reward = REWARD_RAYS + chestSVG();
     const hint = earned ? (earned === 1 ? "Chest ready" : earned + " chests ready")
       : left + (left === 1 ? " new card" : " new cards") + " to level " + (level + 1);
     return `<div class="spark-stats" id="sparkStats">
       <details name="spark-progress">
         <summary class="spark-chip spark-streak" aria-label="${streak.n} day streak${streak.owed ? ", chest ready" : ""}">
-          ${streak.owed ? chestSVG() : streak.n}<span>day streak</span>
+          ${streak.owed ? reward : streak.n}<span>day streak</span>
         </summary>
         <div class="spark-bubble">${streakRibbonHTML(streak)}</div>
       </details>
       <details name="spark-progress">
         <summary class="spark-chip spark-level" aria-label="Level ${level}${earned ? ", chest ready" : ""}">
-          ${earned ? chestSVG() : "Level " + level}
+          ${earned ? reward : "Level " + level}
         </summary>
         <div class="spark-bubble">
           ${xpBarMarkup(xp, { chest: true })}
@@ -34376,104 +36555,203 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   document.addEventListener("focusin", dismissSparkProgress);
   document.addEventListener("keydown", dismissSparkProgress);
 
-  PAGES.home = function (root) {
-    // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
-    if (!_homeBootSettled) {
-      root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
-      return;
-    }
-    /* …AND SO DOES A NAVIGATION INTO IT FROM ANOTHER PAGE (Nov 2026, on request: "when clicking the home page while in
-       another page … the load screen is not shown, and the current page simply freezes until the home page loads").
-       The page is built in one synchronous pass that takes a noticeable moment on a tablet, and nothing painted
-       until it was done, so the tap looked ignored. Now the same placard is put up first, one frame is given to
-       paint it, and the page is then built as a quiet repaint (renderInPlace) over it. The placard fades in only
-       after a short delay (`.home-nav-loading`), so a build that is quick never flashes it; it cannot be left
-       standing, since the repaint replaces the whole page, and a reader who has moved on meanwhile is not pulled back. */
-    if (!_renderQuiet && _renderFrom && _renderFrom !== "home") {
-      root.innerHTML = '<div class="data-loading home-nav-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
-      const nav = current;
-      requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
-      return;
-    }
-    /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
-       used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
-       and finally by the About line alone — each of which was brought into line on request, always in the
-       direction of what the phone already showed. Nothing here is built at one width and not the other any
-       more, so there is no `phone` flag to read and no resize listener to rebuild the page on a breakpoint
-       cross (see the foot of this function); what still differs is layout, and the stylesheet answers for
-       that on its own. */
-    const q = reviewQueue();
-    /* Load the day's community-deck cards while the reader is looking at this page. Their content lives per
-       note and is fetched when needed, and the moment it is needed is the moment Start is pressed — so
-       fetching it at idle here is what keeps the study page's loading placard a fallback rather than
-       something seen every day. Costs nothing when nothing is installed, and nothing on a second visit. */
-    if (q.all.length && !uWarmed(q.all)) whenIdle(() => uWarm(q.all));
-    /* The day's pile split Anki's way (Aug 2026, on request): NEW cards never studied, LEARNING cards
-       answered wrong and still working their way out of it, REVIEW cards graduated and due back. The old
-       Due / New pair folded the last two together, which hides the pile a reader most wants to see the size
-       of. Both the banner and each deck row under it read the SAME two sets, so a row can never claim work
-       the banner does not — the sets already exclude suspended and coming-soon cards, and `fresh` is today's
-       allowance rather than the whole unseen backlog. */
-    /* …AND SINCE OCT 2026 (on request) THE BANNER'S THREE PILES ARE THE LIST'S OWN — the sum of the rows
-       under it (listPiles), not the pooled review's capped draw. The banner starts nothing now, so what it
-       states is what the list still holds for today, and `pile.ids` is the cards behind the figures, for
-       the estimate and the preview. A LEARNING card counts from the moment it is answered wrong until it
-       graduates, whether or not its step has come round — entryPiles has always read it that way.
-       …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
-       has built the list and seeded its fold — see the line after that build. */
-    const activeIds = activeEntryIds();
-    /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
-       "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
-       should turn green and have a checkmark in the right of the deck background, in the same way as a
-       completed minigame, and gold if the review cards were completed perfectly").
+  // Adding a subject is the explicit hand-off from practice to a real study session.
+  function startSubject(id) {
+    if (addActive(id)) route("study", { scope: entryScope(id), startNow: true });
+  }
 
-       DONE IS THE ROW'S OWN THREE COUNTS AT ZERO, and nothing else. The reader's words define it — no
-       new or review cards remaining — and taking the test from `entryPiles`, which is what DRAWS those
-       three numbers, is what makes the mark and the numbers beside it arithmetically incapable of
-       disagreeing. So a deck whose day was spent goes green, and so does one that simply has nothing due
-       today; both are the row saying *there is nothing here for you now*, which is what a reader reads a
-       list of decks to find out. A SKIPPED deck is deliberately NOT green: `entryPiles` already returns
-       three zeroes for one sitting the day out, and green would tell a reader they had finished work they
-       have only postponed. A row claiming no cards at all is not green either, for the same reason a
-       chevron is not drawn on a leaf: nothing was completed.
+  // The example and the ten-card previews share a read-only view of the scheduler.
+  // Never call grade() here. No cards, XP or reviews are earned in a preview.
+  function practiceRatings() {
+    const choices = [
+      ["Again", "I didn’t know"], ["Hard", "I struggled"],
+      ["Good", "I remembered"], ["Easy", "I knew instantly"],
+    ];
+    return `<strong>How well did you know the answer?</strong>
+      <div class="welcome-grades">${choices.map(([name, hint]) =>
+        `<button type="button" data-demo="${name.toLowerCase()}">${name}<span>${hint}</span></button>`).join("")}</div>`;
+  }
+  function practiceInterval(id, action) {
+    const days = preview(id)[action];
+    const unit = days >= 1 ? "day" : days >= 1 / 24 ? "hour" : "minute";
+    const amount = Math.max(1, Math.round(days * (unit === "day" ? 1 : unit === "hour" ? 24 : 1440)));
+    return `In daily study, you’d see this card again in ${amount} ${unit}${amount === 1 ? "" : "s"}.`;
+  }
 
-       GOLD IS THE BANNER'S OWN READING OF "PERFECTLY", not a narrower one. `reviewDayRec()` counts every
-       card's FIRST attempt today, new and review alike, and the banner directly above these rows turns
-       gold when none of them was missed — so a row using a different rule would be a second answer to the
-       same question on the same screen. It is measured per deck out of `S.revlog`, since that is the only
-       record that says WHICH cards were answered; the two Sets are built ONCE for the whole list rather
-       than per row, and built BACKWARDS so the walk can stop at the first row that is not today's.
-       KNOWN LIMIT, STATED RATHER THAN PAPERED OVER: `revlog` is not in the synced blob (it has a table of
-       its own), so a deck finished perfectly on the phone shows GREEN rather than gold on a laptop that
-       has not pulled the log. That is an understatement rather than a false claim, which is the right way
-       round for a flourish. */
-    const _today = todayStr();
-    const dayAnswered = new Set(), dayMissed = new Set();
-    (function () {
-      const log = S.revlog || [];
-      for (let i = log.length - 1; i >= 0; i--) {
-        const r = revRead(log[i]);
-        if (!r || !r.id) continue;
-        if (dayKey(r.t) !== _today) break;   // chronological, so everything before this is older still
-        /* walking backwards, the LAST thing written for a card is its EARLIEST row today — which is the
-           first attempt, the only one that can decide "right first try" (see logReviewDay) */
-        dayAnswered.add(r.id);
-        if (r.correct) dayMissed.delete(r.id); else dayMissed.add(r.id);
+  function firstHome(root, intro) {
+    try { localStorage.setItem(HOME_SEEN_KEY, "1"); } catch (e) { /* private browsing */ }
+    root.classList.add("welcome");
+    const subjects = [
+      ["col-8", "From pharaohs to empires"],
+      ["geo-world", "Countries and their capitals"],
+      ["astro", "Planets, moons and stars"],
+    ].map(([id, description]) => {
+      const node = NODE_BY_ID[id];
+      if (!node || isComingSoon(node) || !nodeCardCount(id)) return "";
+      const art = sparkStudyPaths(id);
+      const title = esc(nodeTitle(node));
+      return `<article class="welcome-subject" data-subject="${id}">
+        <div class="welcome-scene"><img src="${art.phone}" alt=""><img src="${art.subject}" alt=""></div>
+        <div class="welcome-caption"><b>${title}</b><span>${description}</span>
+          <button type="button" class="welcome-action" data-start="${id}" aria-label="Start learning ${title}">Start learning <span aria-hidden="true">→</span></button>
+          <button type="button" class="welcome-link" data-sample="${id}" aria-label="Preview 10 cards from ${title}">Preview 10 cards</button>
+        </div>
+      </article>`;
+    }).join("");
+    const guest = guestNow();
+    const icon = (path) => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+    // The introductory example asks about the Nile. Give it three other rivers from World Geography.
+    const rivers = shuffle(["Nile", "Danube", "Ganges", "Euphrates"]);
+    const question = `<strong class="welcome-label">Try your first flashcard</strong><h2>Which river gave ancient Egypt the rich soil it needed for farming?</h2>
+      <div class="welcome-grades welcome-options">${rivers.map((river) =>
+        `<button type="button" data-demo="show" data-river="${river}">${river}</button>`).join("")}</div>`;
+    root.innerHTML = `
+      <div class="welcome-phone welcome-wrap">${homeBrandHTML()}
+        ${guest ? '<span>No account needed</span>' : ""}
+      </div>
+      <section class="welcome-hero${intro ? "" : " welcome-short"}"><div class="welcome-wrap">
+        ${intro ? `<div class="welcome-copy">
+          <div class="welcome-label">${icon("M10 4Q10 12 2 13Q10 14 10 22Q11 14 18 13Q11 12 10 4ZM19 2V8M16 5H22")} Daily flashcards</div>
+          <h1>Learn a little.<br><span>Remember more.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffc933" d="M1 12Q126 -8 294 7Q302 10 294 13Q151 5 5 17Q-1 18 1 12Z"/></svg></span></h1>
+          <p>Learn history, geography and more with daily flashcards. Folio brings tricky cards back more often.</p>
+          <button type="button" class="welcome-link" data-subjects>Explore subjects <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="welcome-stack">
+          <img class="welcome-friend" src="spark/book.webp" alt="">
+          <div class="welcome-card">
+            <div class="welcome-desert"><span class="welcome-label">${icon("M2 9V7L12 2L22 7V9ZM5 12V17M10 12V17M15 12V17M20 12V17M2 21H22")} Ancient Egypt</span></div>
+            <div class="welcome-demo" aria-live="polite">${question}</div>
+          </div>
+        </div>
+        ` : `<div class="welcome-copy"><h1>Welcome back!</h1>
+          <p>Pick a subject to start learning with daily flashcards.</p>
+          <button class="welcome-link" type="button" data-example>Try an example card <span aria-hidden="true">→</span></button>
+        </div>`}
+      </div></section>
+      <section class="welcome-wrap welcome-subjects">
+        <div class="welcome-row"><h2 tabindex="-1">Choose a subject</h2>
+          <a class="welcome-link" id="b-addfirst" href="#decks">Browse all subjects <span aria-hidden="true">→</span></a>
+        </div>
+        <p>Choose <b>Start learning</b> to add a subject to Daily study. You’ll get a few new cards each day.</p>
+        ${guest ? '<p class="welcome-save">Your progress is saved in this browser without an account. <a href="#account">Sign in to sync across devices.</a></p>' : ""}
+        <div class="welcome-grid">${subjects}</div>
+      </section>
+      <section class="welcome-more"><div class="welcome-wrap"><div class="games-top">
+        <h2>More ways to learn</h2><button class="welcome-link" type="button" id="welcome-games">All daily games <span aria-hidden="true">→</span></button>
+      </div>
+        <div class="welcome-grid">
+          <a href="#findit">${ICON.findit}<span><b>Play Find it</b>Locate places in a daily map game.</span></a>
+          <a href="#map">${icon("M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2C6 7 6 17 12 22C18 17 18 7 12 2")}<span><b>Explore the Atlas</b>See how borders changed over time.</span></a>
+          <a href="#library">${ICON.review}<span><b>Visit the Library</b>Read or listen to classic books.</span></a>
+        </div>
+      </div></section>
+      <footer class="home-foot welcome-wrap">
+        <a class="home-about" href="#mission" id="b-about">About Folio</a>
+        <button class="home-about" type="button" id="welcome-dashboard">Daily dashboard</button>
+        <button class="home-about" id="welcome-tour" type="button">Walkthrough</button>
+        <a class="home-about" href="#settings">Settings</a>
+        <a class="home-about" href="#credits" id="b-credits">Credits</a>
+        ${versionLineHTML()}
+      </footer>`;
+
+    const demo = root.querySelector(".welcome-demo");
+    function chooseSubject() {
+      const heading = root.querySelector(".welcome-subjects h2");
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    }
+    root.querySelector("[data-subjects]")?.addEventListener("click", chooseSubject);
+    root.querySelector("[data-example]")?.addEventListener("click", () => {
+      firstHome(root, true);
+      root.querySelector('[data-demo="show"]').focus();
+    });
+    root.querySelectorAll("[data-start]").forEach((btn) => {
+      btn.addEventListener("click", () => startSubject(btn.dataset.start));
+    });
+    root.querySelectorAll("[data-sample]").forEach((btn) => {
+      btn.addEventListener("click", () => route("sample", { id: btn.dataset.sample }));
+    });
+    root.querySelector("#welcome-games").addEventListener("click", () => {
+      current.params.dashboard = true;
+      renderInPlace();
+      const heading = document.querySelector(".games-sec .games-head");
+      heading?.focus({ preventScroll: true });
+      heading?.scrollIntoView({ block: "center" });
+    });
+    root.querySelector("#welcome-dashboard").addEventListener("click", () => {
+      // Keep games and reading accessible even without a flashcard subject.
+      current.params.dashboard = true;
+      renderInPlace();
+      window.scrollTo(0, 0);
+    });
+    root.querySelector("#welcome-tour").addEventListener("click", () => {
+      // The optional walkthrough highlights controls on the regular dashboard.
+      tourStart(0);
+      renderInPlace();
+      window.scrollTo(0, 0);
+    });
+    if (!demo) return;
+    demo.addEventListener("click", (e) => {
+      const button = e.target.closest("[data-demo]");
+      if (!button) return;
+      const action = button.dataset.demo;
+      if (action === "subjects") return chooseSubject();
+      if (action === "reset") {
+        demo.innerHTML = question;
+      } else if (action === "show") {
+        const correct = button.dataset.river === "Nile";
+        demo.innerHTML = `<h2 class="welcome-answer">${correct ? "Correct!" : "Not quite."} It’s the Nile.</h2><p>Its floods left rich silt on the fields.</p>
+          ${practiceRatings()}
+          <small>In daily study, your rating sets the next review. This is just practice.</small>`;
+      } else {
+        demo.innerHTML = `<h2>${practiceInterval("eg-002", action)}</h2>
+          <p>This example won’t affect your progress.</p>
+          <button class="welcome-action" type="button" data-demo="subjects">Choose a subject</button>
+          <button class="welcome-link" type="button" data-demo="reset">Try again</button>`;
       }
-    })();
-    /* …AND GOLD NOW MEANS THE WHOLE DECK IS LEARNED, NOT A PERFECT DAY (Sep 2026, on request: "decks
-       should not turn gold when all review cards in a day were correctly answered, but only when the whole
-       deck has been completed, i.e. every card in it studied 3 days with the dots"). A perfect day is a
-       small thing that happens most days on a short deck, and spending the site's achievement gold on it
-       left nothing to say when a deck was genuinely finished. The test is `atCriterion` over every card
-       the row claims — the same three separate days the dots on each card count — so the row goes gold on
-       exactly the day the last card's third dot fills, and it stays gold whatever the day's piles say. The
-       green mark for a day's work finished is unchanged. `dayAnswered` / `dayMissed` above are no longer
-       read by the row and are kept for nothing else; they are left because the walk is cheap and the
-       banner's own reading of "perfectly" is the same rule, stated in one place.
-       (`adDay`, `adCounts` and the row's other drawing helpers now sit at MODULE level, just above
-       PAGES.home, so the completion screen can draw the next row exactly as this list does — see
-       adRowBannerHTML. Oct 2026.) */
+      demo.querySelector("button").focus({ preventScroll: true });
+      demo.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  function wireDeckFolds(adList, onFold) {
+    adList.querySelectorAll(".dk-chev").forEach((chev) => {
+      const row = chev.closest(".active-deck");
+      // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
+      // collection does — a group has no node behind it and would otherwise carry a chevron that does nothing
+      const id = row && row.dataset.drag;
+      if (!id) return;
+      chev.addEventListener("pointerdown", (e) => e.stopPropagation());
+      /* …and the KEYBOARD needs the same treatment, which the pointer half does not make obvious.
+         `wireHoldMenu` also binds Enter/Space on the row, and a native <button> activated from the
+         keyboard fires a keydown that bubbles BEFORE the click it synthesises — so without this the
+         chevron folded the row and then the row's own handler carried the reader off into a study
+         session. Stopping the key here leaves the button's own default alone, so the click still
+         arrives and the fold still happens. */
+      chev.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); });
+      chev.addEventListener("click", (e) => {
+        e.stopPropagation();
+        e.preventDefault();
+        const open = !adOpen.has(id);
+        if (open) adOpen.add(id); else adOpen.delete(id);
+        adFoldSet(id, open);   // the reader's own answer, and the one thing a reload must not undo
+        const before = new Set([...adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)")]);
+        adSyncFold(adList);
+        onFold();
+        if (open) {
+          adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)").forEach((el) => {
+            if (before.has(el)) return;
+            el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+          });
+        }
+      });
+    });
+  }
+
+  // Home and Continue with share ordering, fold memory and the row templates.
+  // Only Home offers deck management. Completion offers today's remaining work.
+  function activeDeckRowsHTML(activeIds, afterId) {
     /* THE HANDLE a row is dragged by (Aug 2026, on request — see setupDeckDrag for the gesture). It is a
        real <button>, not a decorative span: the grip is the only way to reorder, and a control reachable
        by pointer alone is one a keyboard reader is simply shut out of — so it takes a tab stop and answers
@@ -34490,7 +36768,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>';
     const gripHTML = (name) =>
       `<button class="dk-grip" type="button" aria-label="Reorder ${esc(name)}" title="Drag to reorder">${GRIP_SVG}</button>`;
-    const activeHTML = (function () {
+    return (function () {
       const activeSet = new Set(activeIds);
       const show = new Set();
       activeIds.forEach((id) => { let n = NODE_BY_ID[id]; while (n) { show.add(n.id); n = n.parentId ? NODE_BY_ID[n.parentId] : null; } });
@@ -34748,8 +37026,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .map((id, i) => ({ id, i, r: secRank(secOf(id)) }))
         .sort((a, b) => a.r - b.r || a.i - b.i)
         .forEach(({ id }) => { const at = rows.length; emit(id, 0, "", ""); if (rows[at]) rows[at].sec = secOf(id); });
-      const secHeads = new Set(rows.filter((r) => r.sec).map((r) => r.sec)).size > 1;
-      let lastSec = "";
+
       /* Which rows have something to fold, and which start folded. A chevron is drawn "where appropriate" —
          that is, only where a row genuinely has children IN THIS LIST, so a leaf deck and an added deck whose
          subdecks are all empty carry none. The default is seeded once per row (see adSeeded): an ADDED row
@@ -34767,7 +37044,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          level still has somewhere to go, and without a handle there is no way to take it there. So it is
          drawn wherever the LIST holds more than one row, which is the honest reading of "has somewhere to
          go" now, and still nowhere on a list of one. */
-      const canDrag = rows.length > 1;
+      const canDrag = !afterId && rows.length > 1;
       /* What starts OPEN is a row lying entirely ABOVE everything the reader added — nothing on the path
          from it down to their choice is in S.active. Those are the pure signposts, and folding one hides
          the reader's own deck behind a row they cannot even tap.
@@ -34805,6 +37082,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the container chain each row hangs from, for the fold — the same reading adSyncFold takes off the DOM
       const parentOf = new Map();
       rows.forEach((r) => parentOf.set(r.drag, r.parent || ""));
+      const entries = afterId ? nextStudyRows(rows, afterId, reviewIdOf) : rows;
+      const secHeads = new Set(entries.filter((r) => r.sec).map((r) => r.sec)).size > 1;
+      let lastSec = "";
+      if (afterId) {
+        hasKids.clear();
+        entries.forEach((r) => { if (r.parent) hasKids.add(r.parent); });
+      }
       /* EVERY COLLECTION ROW OFFERS ONE BUTTON FOR WHAT IS WAITING UNDER IT (Nov 2026, on request: "if an
          active collection has any decks inside it that need updating or downloading, the collection's own
          banner should include a single Download (or Update) button that installs all of them at once"). It
@@ -34816,7 +37100,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const dlUnder = new Map();
       const isCollRow = (r) => !!(r.langhead || r.group || r.coll || (r.node && !r.node.parentId));
       const rowByDrag = new Map(rows.map((r) => [r.drag, r]));
-      rows.forEach((r) => {
+      if (!afterId) rows.forEach((r) => {
         const dl = r.pending && !r.shared && langCatalogById(r.pending) ? r.pending : "";
         const sh = r.pending && r.shared ? r.shared : "";
         const up = r.update || "";
@@ -34844,10 +37128,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          expression — the drag handle's label and the row's own title. A reader's rename beats everything
          (see `adOwnTitle`), then whatever the build put on the row, then the node's title; a group's
          `r.title` is already `groupTitle(id)`, which reads the same override, so the two agree by
-         construction rather than by coincidence. (The completion screen's "continue with" order used to be
-         recorded here too; since Oct 2026 `adSyncFold` reads it off the rows actually on screen.) */
+         construction rather than by coincidence. */
       const rowTitle = (r) => adOwnTitle(r.drag) || r.title || (r.node ? nodeTitle(r.node) : r.drag);
-      return rows
+      return entries
         .map((r) => {
           /* The indent that carries the hierarchy, plus whatever column the drag handle is currently
              taking. That second part is a CSS VARIABLE rather than a number, because it changes with the
@@ -34885,9 +37168,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const nodeAttr = r.node ? ` data-node="${esc(r.node.id)}"` : "";
           /* The row's three piles AND its day state, from ONE walk of the entry (see adDay). A `pending`
              row has no cards on this device and a `context` row claims none, so neither asks. */
-          const day = r.pending || (!r.langhead && !r.group && !r.flat && !r.active)
-            ? { counts: "", cls: "", mark: "" }
-            : adDay(r.active ? r.node.id : r.drag);
+          const review = reviewIdOf(r);
+          const day = r.day || (review && !afterId ? adDay(review) : { counts: "", cls: "", mark: "" });
+          const contextOnly = afterId && !day.ready;
           /* A LANGUAGE HEADER (Aug 2026, on a bug report: "the languages collection headers in the active
              decks section looks greyed out and lacks the colored numbers on the left"). It used to fall
              through to the quiet `context` template at the foot of this list, which paints `--paper-2`
@@ -34909,7 +37192,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              opens the options. Its own `data-langhead` walk went with the change — two walks binding one
              row would have opened the sheet twice. (The earlier fix that walk was written for still
              stands: holding it must do something, and now it does what holding every other row does.) */
-          if (r.langhead) {
+          if (r.langhead && !contextOnly) {
             return secHead + `<div class="active-deck dk-langhead${shut}${open}${day.cls}"${nodeAttr} data-review="${esc(r.drag)}" role="button" tabindex="0" title="Study everything in ${esc(title)}" data-langhead="${esc(r.drag)}" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -34931,7 +37214,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              reader is, which is what every other row on the list says, so a header and its decks no longer
              answer the same question two different ways. What still marks it as a header is the wash and the
              deeper indent of the rows beneath it. */
-          if (r.group) {
+          if (r.group && !contextOnly) {
             return secHead + `<div class="active-deck deck-group${shut}${open}${day.cls}" data-review="${esc(r.drag)}"${nodeAttr} data-group="${esc(r.drag)}" role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Study everything in ${esc(title)}">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -34969,11 +37252,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           }
           // one of the reader's own decks, or the Card-of-the-day list: nothing of the tree under it, but an
           // ordinary row of the list in every other way — this one included
-          if (r.flat) {
+          if (r.flat && !contextOnly) {
             /* The row keeps its counts, its bar and its tap: a stale deck is perfectly studiable and
                taking that away to advertise an update would be the worse trade. The button stops its own
                press, like Download's, or holding it would open the options sheet over the fetch. */
-            const up = r.update ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}" title="A newer copy of this deck has been published. Updating keeps your progress.">Update</button>` : "";
+            const up = r.update && !afterId ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}" title="A newer copy of this deck has been published. Updating keeps your progress.">Update</button>` : "";
             return secHead + `<div class="active-deck${r.coll ? " dk-coll" : ""}${shut}${open}${day.cls}" data-review="${esc(r.drag)}" role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Review just ${esc(title)}">
               ${grip}${day.mark}
               ${adIcon(r.drag, r.parent)}
@@ -34986,7 +37269,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               ${chev}
             </div>`;
           }
-          if (r.active) {
+          if (r.active && !contextOnly) {
             return secHead + `<div class="active-deck${shut}${open}${day.cls}" data-review="${esc(r.node.id)}"${nodeAttr} role="button" tabindex="0" data-depth="${r.depth}"${drag}${hueStyle(r.hue)}padding-left:calc(${pad}px + var(--dk-grip-w))" title="Review just ${esc(r.node.title)}">
               ${grip}${day.mark}
               ${adIcon(r.node.id, r.parent)}
@@ -35007,6 +37290,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              at least one of them. It goes gold only when every one of them is gold. A skipped or still-open
              deck keeps it plain, exactly as it keeps that deck's own row plain (adDay). */
           const ctx = (function () {
+            if (contextOnly) return { cls: "", mark: "" };
             const below = rows.filter((x) => x !== r && (function () {
               for (let p = parentOf.get(x.drag); p; p = parentOf.get(p)) if (p === r.drag) return true;
               return false;
@@ -35037,6 +37321,110 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         })
         .join("");
     })();
+  }
+
+  PAGES.home = function (root) {
+    // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
+    if (!_homeBootSettled) {
+      root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
+      return;
+    }
+    /* …AND SO DOES A NAVIGATION INTO IT FROM ANOTHER PAGE (Nov 2026, on request: "when clicking the home page while in
+       another page … the load screen is not shown, and the current page simply freezes until the home page loads").
+       The page is built in one synchronous pass that takes a noticeable moment on a tablet, and nothing painted
+       until it was done, so the tap looked ignored. Now the same placard is put up first, one frame is given to
+       paint it, and the page is then built as a quiet repaint (renderInPlace) over it. The placard fades in only
+       after a short delay (`.home-nav-loading`), so a build that is quick never flashes it; it cannot be left
+       standing, since the repaint replaces the whole page, and a reader who has moved on meanwhile is not pulled back. */
+    if (!_renderQuiet && _renderFrom && _renderFrom !== "home") {
+      root.innerHTML = '<div class="data-loading home-nav-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading your decks…</strong></div>';
+      const nav = current;
+      requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
+      return;
+    }
+    // Resetting progress must leave the deck list visible. A pending language
+    // deck needs its Download button even before it supplies any cards.
+    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
+      !(S.active || []).some((id) => entryPending(id));
+    if (fresh && !tourRunning() && !current.params.dashboard) return firstHome(root, firstVisit && guestNow());
+    firstVisit = false;
+    /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
+       used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
+       and finally by the About line alone — each of which was brought into line on request, always in the
+       direction of what the phone already showed. Nothing here is built at one width and not the other any
+       more, so there is no `phone` flag to read and no resize listener to rebuild the page on a breakpoint
+       cross (see the foot of this function); what still differs is layout, and the stylesheet answers for
+       that on its own. */
+    const q = reviewQueue();
+    /* Load the day's community-deck cards while the reader is looking at this page. Their content lives per
+       note and is fetched when needed, and the moment it is needed is the moment Start is pressed — so
+       fetching it at idle here is what keeps the study page's loading placard a fallback rather than
+       something seen every day. Costs nothing when nothing is installed, and nothing on a second visit. */
+    if (q.all.length && !uWarmed(q.all)) whenIdle(() => uWarm(q.all));
+    /* The day's pile split Anki's way (Aug 2026, on request): NEW cards never studied, LEARNING cards
+       answered wrong and still working their way out of it, REVIEW cards graduated and due back. The old
+       Due / New pair folded the last two together, which hides the pile a reader most wants to see the size
+       of. Both the banner and each deck row under it read the SAME two sets, so a row can never claim work
+       the banner does not — the sets already exclude suspended and coming-soon cards, and `fresh` is today's
+       allowance rather than the whole unseen backlog. */
+    /* …AND SINCE OCT 2026 (on request) THE BANNER'S THREE PILES ARE THE LIST'S OWN — the sum of the rows
+       under it (listPiles), not the pooled review's capped draw. The banner starts nothing now, so what it
+       states is what the list still holds for today, and `pile.ids` is the cards behind the figures, for
+       the estimate and the preview. A LEARNING card counts from the moment it is answered wrong until it
+       graduates, whether or not its step has come round — entryPiles has always read it that way.
+       …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
+       has built the list and seeded its fold — see the line after that build. */
+    const activeIds = activeEntryIds();
+    /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
+       "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
+       should turn green and have a checkmark in the right of the deck background, in the same way as a
+       completed minigame, and gold if the review cards were completed perfectly").
+
+       DONE IS THE ROW'S OWN THREE COUNTS AT ZERO, and nothing else. The reader's words define it — no
+       new or review cards remaining — and taking the test from `entryPiles`, which is what DRAWS those
+       three numbers, is what makes the mark and the numbers beside it arithmetically incapable of
+       disagreeing. So a deck whose day was spent goes green, and so does one that simply has nothing due
+       today; both are the row saying *there is nothing here for you now*, which is what a reader reads a
+       list of decks to find out. A SKIPPED deck is deliberately NOT green: `entryPiles` already returns
+       three zeroes for one sitting the day out, and green would tell a reader they had finished work they
+       have only postponed. A row claiming no cards at all is not green either, for the same reason a
+       chevron is not drawn on a leaf: nothing was completed.
+
+       GOLD IS THE BANNER'S OWN READING OF "PERFECTLY", not a narrower one. `reviewDayRec()` counts every
+       card's FIRST attempt today, new and review alike, and the banner directly above these rows turns
+       gold when none of them was missed — so a row using a different rule would be a second answer to the
+       same question on the same screen. It is measured per deck out of `S.revlog`, since that is the only
+       record that says WHICH cards were answered; the two Sets are built ONCE for the whole list rather
+       than per row, and built BACKWARDS so the walk can stop at the first row that is not today's.
+       KNOWN LIMIT, STATED RATHER THAN PAPERED OVER: `revlog` is not in the synced blob (it has a table of
+       its own), so a deck finished perfectly on the phone shows GREEN rather than gold on a laptop that
+       has not pulled the log. That is an understatement rather than a false claim, which is the right way
+       round for a flourish. */
+    const _today = todayStr();
+    const dayAnswered = new Set(), dayMissed = new Set();
+    (function () {
+      const log = S.revlog || [];
+      for (let i = log.length - 1; i >= 0; i--) {
+        const r = revRead(log[i]);
+        if (!r || !r.id) continue;
+        if (dayKey(r.t) !== _today) break;   // chronological, so everything before this is older still
+        /* walking backwards, the LAST thing written for a card is its EARLIEST row today — which is the
+           first attempt, the only one that can decide "right first try" (see logReviewDay) */
+        dayAnswered.add(r.id);
+        if (r.correct) dayMissed.delete(r.id); else dayMissed.add(r.id);
+      }
+    })();
+    /* …AND GOLD NOW MEANS THE WHOLE DECK IS LEARNED, NOT A PERFECT DAY (Sep 2026, on request: "decks
+       should not turn gold when all review cards in a day were correctly answered, but only when the whole
+       deck has been completed, i.e. every card in it studied 3 days with the dots"). A perfect day is a
+       small thing that happens most days on a short deck, and spending the site's achievement gold on it
+       left nothing to say when a deck was genuinely finished. The test is `atCriterion` over every card
+       the row claims — the same three separate days the dots on each card count — so the row goes gold on
+       exactly the day the last card's third dot fills, and it stays gold whatever the day's piles say. The
+       green mark for a day's work finished is unchanged. `dayAnswered` / `dayMissed` above are no longer
+       read by the row and are kept for nothing else; they are left because the walk is cheap and the
+       banner's own reading of "perfectly" is the same rule, stated in one place. */
+    const activeHTML = activeDeckRowsHTML(activeIds);
     // the banner's three piles, read now that the list above has been built and its fold seeded (see listPiles)
     const pile = listPiles();
     const pileN = pile.nw + pile.lr + pile.rv;
@@ -35081,11 +37469,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const tile = (o) => gameDormant(o.key) ? "" :   // a dormant game has no tile (see DORMANT_GAMES)
       `<button class="game-tile ${o.cls || ""}${o.done ? " done" : ""}${o.won ? " won" : ""}" id="${o.id}" data-game="${esc(o.key || "")}" style="--tile:${o.color}">
         <span class="gt-face">
-        ${doneMarkHTML(o.done, o.won)}
+        ${doneMarkHTML(o.done, o.won, GAME_DAY_LABELS)}
         <span class="gt-glyph${/^\s*<svg/.test(o.glyph) ? " gt-glyph-svg" : ""}">${o.glyph}</span>
         <div class="gt-body">
           ${o.eyebrow ? `<span class="gt-eyebrow">${o.eyebrow}</span>` : ""}
           <span class="gt-title">${o.title}</span>
+          ${o.done ? `<span class="gt-result" aria-hidden="true">${o.won ? "Perfect" : "Played"}</span>` : ""}
           ${o.sub ? `<span class="gt-sub">${o.sub}</span>` : ""}
         </div>
         </span>
@@ -35166,27 +37555,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ${tile({ id: "g-whoisthis", key: "whoisthis", cls: "g-whoisthis", color: GAME_HUE.whoisthis, glyph: ICON.whoisthis, title: "Who is this?", sub: gameSub("whoisthis"), done: playedWhoIsThisToday, won: wonToday.whoisthis })}
     </div>`;
 
-    /* A FIRST-TIME VISITOR IS ONE WITH NO HISTORY *AND* NOTHING TO STUDY (Aug 2026, on a bug report: a
-       reader who used Settings → Reset progress was handed the first-run hero and lost the list of decks
-       under it). `fresh` was `S.cards` being empty, which is true of a genuine first-timer and equally true
-       of someone who has been here for months and has just cleared their schedule on purpose — and it does
-       not merely change the wording, it HIDES the deck list below (see reviewGroup), so the one thing that
-       reader wanted back was the one thing taken away.
-       Adding `!activeCardIds().length` distinguishes them without a new flag, because a first-timer's
-       shipped `S.active` is a single deck of the coming-soon China collection, which `activeCardIds`
-       filters out through `availableCardIdSet` — so they still get the hero, exactly as before. Anyone with
-       a studiable deck in their daily review gets the ordinary banner and their decks, whether they arrived
-       there by resetting or by adding a collection before turning a single card over. That second case is
-       an improvement rather than a side effect: someone who has just pressed "+ Add decks" is better served
-       by their own pile and a Start button than by being told again what Folio is for. */
-    /* …AND A DECK THAT IS ADDED BUT NOT YET DOWNLOADED COUNTS AS "not fresh" TOO (Aug 2026, added with
-       the Add/Download split). Such an entry yields no cards — that is the whole point of it — so
-       `activeCardIds()` is legitimately empty and a reader whose only choice so far is a pending language
-       deck would meet the first-run hero, which HIDES the deck list and with it the Download button: the
-       one control that can turn that entry into cards. Being unable to reach it is the same failure the
-       clause above was written for, one step further along. */
-    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
-      !(S.active || []).some((id) => entryPending(id));
     /* THE DISCOVERY ROW IS GONE — the card of the day, the gloss of the day and the Atlas teaser with it
        (Aug 2026, on request). It went from the phone first, on the grounds that a phone's home page is the
        day's work; the request a fortnight later was to bring the desktop into line with the phone rather
@@ -35250,7 +37618,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const reviewDone = rvState(pile).done;
     const reviewWon = rvState(pile).won;
     // first-run hero: one sentence of purpose and a single way in — the normal banner takes over after the first card
-    const studyId = fresh ? null : sparkStudyId(pile);
+    let scenes = fresh ? null : sparkStudyScenes(pile);
     const bannerHTML = fresh
       ? `<button class="banner rv-banner hero" id="b-review" style="--tile:${esc(reviewHue())}">
           <div class="body">
@@ -35276,7 +37644,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(studyId)}">${rvBannerInner(pile, studyId)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(scenes.id)}">${rvBannerInner(pile)}</div>`;
+    async function stepStudyScene(dir) {
+      const { ids } = scenes;
+      const id = ids[(ids.indexOf(scenes.id) + dir + ids.length) % ids.length];
+      scenes.id = id;
+      const banner = root.querySelector("#b-review");
+      const currentArt = banner.querySelector(".study-art");
+      // Keep the current picture until both layers are ready, even on a slow connection.
+      const next = document.createElement("div");
+      next.className = "study-art";
+      next.innerHTML = sparkStudyArt(id);
+      try { await Promise.all([...next.querySelectorAll("img")].map((img) => img.decode())); }
+      catch { return; }
+      if (scenes.id !== id || !currentArt.isConnected) return;
+      banner.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
+      banner.querySelector(".study-scene-name").textContent = studySceneName(id);
+      currentArt.before(next);
+      if (prefersReducedMotion() || !currentArt.animate) currentArt.remove();
+      else currentArt.animate({ opacity: [1, 0] }, 180).onfinish = () => currentArt.remove();
+    }
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35286,16 +37673,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      const id = sparkStudyId(p);
-      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
-      rb.innerHTML = rvBannerInner(p, id);
+      scenes = sparkStudyScenes(p);
+      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(scenes.id));
+      rb.innerHTML = rvBannerInner(p);
+      rb.toggleAttribute("data-own-swipe", scenes.ids.length > 1);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
       if (rg) { rg.classList.toggle("rv-done", st.done); rg.classList.toggle("rv-won", st.won); }
     }
-    function rvBannerInner(pile, id) {
+    function rvBannerInner(pile) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${sparkStudyArt(id)}${doneMarkHTML(st.done, st.won)}
+      return `<div class="study-art">${sparkStudyArt(scenes.id)}</div>${doneMarkHTML(st.done, st.won)}
+          ${scenes.ids.length > 1 ? `<button class="study-chevron study-prev" type="button" aria-label="Previous subject illustration"></button>
+            <span class="vh study-scene-name" role="status">${esc(studySceneName(scenes.id))}</span>
+            <button class="study-chevron study-next" type="button" aria-label="Next subject illustration"></button>` : ""}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is
@@ -35425,7 +37816,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        header"). `editActs` is built above, beside `collectionsBtn`, and `.rv-foot` is no longer drawn: the
        timer it held is a section of the This week box now, and the row had nothing else to hold.
        THE "SHORT ON TIME?" CHIPS THAT FOLLOWED THE ROW ARE GONE TOO (Oct 2026, on request, a day after
-       they arrived). The study bar's own Time button still opens the same box once a session has begun. */
+       they arrived). */
     const collectionRows = activeIds.length
         ? `<div class="active-decks">${activeHTML}</div>`
         : `<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div>
@@ -35449,7 +37840,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Keep keyboard navigation in the same order as the Spark home page.
     const chestSlot = `<div id="chestSlot">${chestBannerHTML()}</div>`;
     const gamesSection = `<section class="games-sec">
-      <div class="games-top"><h2 class="games-head">Daily games</h2></div>
+      <div class="games-top"><h2 class="games-head" tabindex="-1">Daily games</h2>
+        ${gamesProgressHTML()}
+      </div>
       ${gameGrid}
       ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
       ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
@@ -35491,6 +37884,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${isAdmin() ? '<div class="home-admin-row"><button class="home-refresh" id="b-refresh" type="button" title="Refresh to the latest version" aria-label="Refresh to the latest version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><polyline points="20 4 20 11 13 11"/></svg></button></div>' : ""}
       </div>`;
 
+    const adList = root.querySelector(".active-decks");
+    prepareHomeProgress(adList);
+
     /* ONE WALK OVER THE TILES, rather than nine `querySelector` lines that a tenth game would have to be
        added to twice (Aug 2026, when the tiles gained a hold gesture). The key is on the element, so the
        tap and the hold both read it from there and a game added to `gameGrid` is wired by that alone.
@@ -35518,8 +37914,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         route(key);
       });
     });
-    /* THE ORDINARY BANNER TAKES NO CLICK (Oct 2026, on request) — see its markup. Only the first-run hero
-       is wired, and it goes to the collections. */
+    // The ordinary banner only changes illustrations. The first-run hero starts the tutorial.
+    if (!fresh) {
+      const banner = root.querySelector("#b-review");
+      banner.toggleAttribute("data-own-swipe", scenes.ids.length > 1);
+      wireStudyScenes(banner, stepStudyScene);
+    }
     if (fresh) root.querySelector("#b-review").addEventListener("click", () => {
       /* The chest chip and the "+ New group" span both used to be targets INSIDE this button and were
          deferred to here. Both have left it (Aug 2026, on request) — the chest to `#chestSlot` above the
@@ -35747,7 +38147,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        It repaints IN PLACE rather than through render(): the list is a tree the reader has just posed by
        hand, and rebuilding the page would re-run every row's entrance animation and take the scroll
        position with it. Revealed rows re-run their own pageIn, which is what the Library's expander does. */
-    const adList = root.querySelector(".active-decks");
     if (adList) {
       adSyncFold(adList);
       // …and the rows can be dragged into the reader's own order (see setupDeckDrag). The list is repainted
@@ -35758,43 +38157,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         adRows = Array.from(adList.querySelectorAll(".active-deck[data-drag]"), (el) => byDrag.get(el.dataset.drag));
         refreshReviewBanner();
       });
-      adList.querySelectorAll(".dk-chev").forEach((chev) => {
-        const row = chev.closest(".active-deck");
-        // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
-        // collection does — a group has no node behind it and would otherwise carry a chevron that does nothing
-        const id = row && row.dataset.drag;
-        if (!id) return;
-        chev.addEventListener("pointerdown", (e) => e.stopPropagation());
-        /* …and the KEYBOARD needs the same treatment, which the pointer half does not make obvious.
-           `wireHoldMenu` also binds Enter/Space on the row, and a native <button> activated from the
-           keyboard fires a keydown that bubbles BEFORE the click it synthesises — so without this the
-           chevron folded the row and then the row's own handler carried the reader off into a study
-           session. Stopping the key here leaves the button's own default alone, so the click still
-           arrives and the fold still happens. */
-        chev.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); });
-        chev.addEventListener("click", (e) => {
-          e.stopPropagation();
-          e.preventDefault();
-          const open = !adOpen.has(id);
-          if (open) adOpen.add(id); else adOpen.delete(id);
-          adFoldSet(id, open);   // the reader's own answer, and the one thing a reload must not undo
-          const before = new Set([...adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)")]);
-          adSyncFold(adList);
-          refreshReviewBanner();   // the figures on screen have changed, so the banner's sum has
-          if (open) {
-            adList.querySelectorAll(".active-deck[data-node]:not(.dk-shut)").forEach((el) => {
-              if (before.has(el)) return;
-              el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
-            });
-          }
-        });
-      });
+      wireDeckFolds(adList, refreshReviewBanner);
     }
     // the editor mode's wiring (Edit / Undo / Revert / Done, the Icons switch, the injected crosses and the
     // click-to-rename titles) stood here until Oct 2026 — see the note where `adOwnTitle` is defined
     // the banner above them held open the review's OWN options sheet (wireHoldMenu → openReviewMenu) until
     // Oct 2026, on request: "the daily study banner should have no long press menu" — see its markup
     animateProgs(root);
+    revealTileAwards(root);
   };
 
   /* ============================================================
@@ -36334,35 +38704,43 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const ids = node ? sampleIds(nodeId) : [];
     if (!node || !ids.length) {
       root.innerHTML = `
-        <div class="page-head"><span class="eyebrow">Try ten cards</span><h1>${esc(node ? nodeTitle(node) : "Not found")}</h1>
-        <p>${node ? "There are no unstudied cards here to sample \u2014 you have met them all." : "There is no collection at that address."}</p></div>
-        <div class="cardpg-acts"><button type="button" class="btn" id="smpBack">Back to collections</button></div>`;
+        <div class="page-head"><span class="eyebrow">Preview flashcards</span><h1>${esc(node ? nodeTitle(node) : "Not found")}</h1>
+        <p>${node ? "You’ve already studied all the cards in this subject." : "There is no subject at that address."}</p></div>
+        <div class="cardpg-acts"><button type="button" class="btn" id="smpBack">Browse subjects</button></div>`;
       const b = root.querySelector("#smpBack"); if (b) b.addEventListener("click", () => route("decks"));
       return;
     }
     let i = (params && Number.isInteger(params.i) && params.i >= 0 && params.i < ids.length) ? params.i : 0;
     const title = nodeTitle(node);
+    const start = () => startSubject(nodeId);
+    root.classList.add("sample-page");
     function draw() {
       const id = ids[i];
       if (!cardExtraLoaded(id)) {
-        root.innerHTML = '<div class="page-head"><span class="eyebrow">Try ten cards</span><h1>' + esc(title) + "</h1></div>";
-        ensureCardExtra(ids).then(() => { if (current && current.name === "sample") draw(); });
+        root.innerHTML = '<div class="page-head"><span class="eyebrow">Preview flashcards</span><h1>' + esc(title) + "</h1></div>";
+        ensureCardExtra(ids).then(() => { if (root.isConnected && current.name === "sample") draw(); });
         return;
       }
-      const c = cardLocalized(cardById(id));
+      const { c, choices, front } = studyPrompt(cardLocalized(cardById(id)), node, hashStr(ids.join("/") + "/" + i));
+      const writing = !choices && front.includes('class="blank"');
       root.innerHTML = `
-        <div class="page-head"><span class="eyebrow">${esc(title)} \u00b7 a taste</span><h1>Card ${i + 1} of ${ids.length}</h1>
-        <p class="smp-note">Nothing here is scheduled, counted or remembered \u2014 it is a look at the deck, not a study session.</p></div>
+        <div class="page-head"><span class="eyebrow">${esc(title)} · Preview</span><h1 tabindex="-1">Card ${i + 1} of ${ids.length}</h1>
+          <p>${choices ? "Choose an answer." : writing ? "Write your answer, then reveal it." : "Answer in your head, then reveal the answer."} Preview ratings won’t change your progress.</p></div>
         <div class="study-card cardpg-card">
           <span class="label">Question${ttsPlayHTML("question", true, c)}</span>
-          <div class="question">${cardFrontHTML(c) || ""}</div>
-          <div class="reveal" id="smpReveal"><div class="reveal-inner" id="smpBack"></div></div>
+          ${front}
+          <div id="smpBack"></div>
         </div>
-        <div class="cardpg-acts smp-acts">
-          <button type="button" class="btn" id="smpShow">Show the answer</button>
-          <button type="button" class="btn ghost" id="smpPrev"${i === 0 ? " disabled" : ""}>Previous</button>
-          <button type="button" class="btn ghost" id="smpNext">${i + 1 === ids.length ? "Finish" : "Next card"}</button>
+        <div class="smp-acts">
+          <button type="button" class="btn" id="smpShow">Show answer</button>
+          <div class="smp-nav">
+            <button type="button" class="btn ghost" id="smpPrev"${i === 0 ? " disabled" : ""}>Previous</button>
+            <button type="button" class="btn ghost" id="smpNext">${i + 1 === ids.length ? "Finish" : "Next card"}</button>
+            <button type="button" class="btn ghost" id="smpStart">Start learning</button>
+          </div>
         </div>`;
+      if (writing) setupCloze(root.querySelector(".question"));
+      root.querySelector("#smpStart").addEventListener("click", start);
       /* AND THE QUESTION'S OWN GLOBE, for `PAGES.card`'s reason one page over: a map card's map is the
          QUESTION, so it is emitted by `cardFrontHTML` OUTSIDE `#smpBack` and `mountCardBack` cannot reach
          it — this page drew every geography card as a dead grey box until Sep 2026. Unlike that page it
@@ -36370,36 +38748,75 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          it away, so `cardMapReveal` waits for `show()` exactly as the study page's does. */
       mountCardMaps(root);
       wireTTS(root, c);   // the Question button; the Answer and Background ones are wired by mountCardBack in show()
-      const show = () => {
+      ttsAutoRead("question", c, root.querySelector(".study-card"));
+      const show = (picked) => {
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
+        if (choices) revealStudyChoices(root, c, choices, picked);
+        if (writing) gradeCloze(root.querySelector(".question"), c.answer);
         inner.innerHTML = buildBack(c);
-        mountCardBack(inner, c, { expand: true, elab: true });
-        cardMapReveal(root);   // the map may now name what it was shading — the shape and its name together
-        root.querySelector("#smpReveal").classList.add("show");
-        const sb = root.querySelector("#smpShow");
-        if (sb) sb.remove();
+        // Keep the answer itself in view. The complete, wired back remains
+        // available on request, without changing the learner’s fold preferences.
+        const answer = inner.querySelector(":scope > .answer");
+        if (answer) {
+          const more = document.createElement("details");
+          more.className = "smp-more";
+          more.innerHTML = "<summary>More details and sources</summary>";
+          answer.remove();
+          more.append(...inner.childNodes);
+          inner.append(answer, more);
+        }
+        mountCardBack(inner, c, { expand: true, shutSources: true, elab: true });
+        ttsAutoRead("answer", c, inner);
+        cardMapReveal(root);
+        const ratings = document.createElement("div");
+        ratings.className = "smp-ratings";
+        ratings.setAttribute("aria-live", "polite");
+        ratings.innerHTML = practiceRatings();
+        if (answer) answer.after(ratings);
+        else inner.prepend(ratings);
+        ratings.addEventListener("click", (e) => {
+          const rating = e.target.closest("[data-demo]");
+          if (!rating) return;
+          ratings.textContent = practiceInterval(id, rating.dataset.demo);
+          root.querySelector("#smpNext").focus({ preventScroll: true });
+        });
+        root.querySelector("#smpShow").remove();
+        root.querySelector("#smpNext").classList.remove("ghost");
+        ratings.querySelector("button").focus({ preventScroll: true });
+        // Account for the pinned controls when revealing a long answer.
+        const panel = root.querySelector(".smp-acts");
+        const overlap = ratings.getBoundingClientRect().bottom + 8 - panel.getBoundingClientRect().top;
+        if (overlap > 0) window.scrollBy({ top: overlap, behavior: "instant" });
       };
-      const sh = root.querySelector("#smpShow"); if (sh) sh.addEventListener("click", show);
-      root.querySelector("#smpPrev").addEventListener("click", () => { if (i > 0) { i--; draw(); } });
-      root.querySelector("#smpNext").addEventListener("click", () => {
-        if (i + 1 < ids.length) { i++; draw(); } else done();
+      root.querySelector("#smpShow").addEventListener("click", () => show());
+      if (choices) wireStudyChoices(root, choices, show);
+      attachKeys((e) => {
+        if (choices && root.querySelector("#smpShow") && !overlayOpen()) studyChoiceKey(root, e);
       });
+      const move = (step) => {
+        ttsStop();
+        i += step;
+        if (i < ids.length) draw();
+        else done();
+        window.scrollTo({ top: 0, behavior: "instant" });
+        root.querySelector("h1, h2")?.focus({ preventScroll: true });
+      };
+      root.querySelector("#smpPrev").addEventListener("click", () => move(-1));
+      root.querySelector("#smpNext").addEventListener("click", () => move(1));
     }
     function done() {
-      const added = activeEntryIds().indexOf(nodeId) >= 0;
       root.innerHTML = `
         <div class="placard">
-          <div class="big">\u2713</div>
-          <h2>That is ${esc(title)}</h2>
-          <p>Ten of its cards, and none of them scheduled. Adding the collection puts it in your daily study, a few new cards a day, with everything you have just read waiting to be learned properly.</p>
+          <div class="big">✓</div>
+          <h2 tabindex="-1">${esc(title)} preview complete</h2>
+          <p>Your practice ratings weren’t saved. Start learning to study this subject a few cards a day.</p>
           <div class="row">
-            ${added ? "" : '<button class="btn" id="smpAdd">Add ' + esc(title) + "</button>"}
-            <button class="btn ghost" id="smpMore">Back to collections</button>
+            <button class="btn" id="smpStart">Start learning ${esc(title)}</button>
+            <button class="btn ghost" id="smpMore">Browse all subjects</button>
           </div>
         </div>`;
-      const a = root.querySelector("#smpAdd");
-      if (a) a.addEventListener("click", () => { addActive(nodeId); toast(title + " added to your daily study."); route("home"); });
+      root.querySelector("#smpStart").addEventListener("click", start);
       root.querySelector("#smpMore").addEventListener("click", () => route("decks"));
     }
     draw();
@@ -37042,8 +39459,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               titled Collections, is how a reader ends up on the wrong one; this page is the Collections
               page now, top to bottom. */""}
         <span class="eyebrow">Study</span>
-        <h1>Collections</h1>
-        <p>Browse flashcards or <button type="button" class="sa-link coll-own" id="collOwn">create your own deck.</button></p>
+        <h1>Subjects</h1>
+        <p>Use + to add a subject to Daily study, or <button type="button" class="sa-link coll-own" id="collOwn">create your own deck.</button></p>
         ${/* The `.lib-cap` line stating how many decks the reader's level allowed is gone with the cap
               itself (Aug 2026, on request) — there is no limit left to state. */""}
       </div>
@@ -38431,6 +40848,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   async function offlineSave(c, onStep) {
     const ids = subtreeCardIds(c).filter((id) => !isCommunityCard(id));
     const extras = [...new Set(ids.map(cardExtraPrefix).filter(Boolean))].map((p) => offlineUrl("data-extra/" + p + ".js"));
+    if (ids.some(id => hasDetailClues(CARD_BY_ID[id]) || worldDateRows(CARD_BY_ID[id]).length)) {
+      extras.push(offlineUrl("derivative-clues.js"));
+    }
     const st = { done: 0, total: 0, bytes: 0 };
     _offlineBusy.set(c.id, st);
     onStep();
@@ -38589,6 +41009,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const collEl = document.createElement("div");
     collEl.className = "collection" + (soon ? " placeholder" : "");
+    if (!soon) collEl.style.setProperty("--collection-scene", `url("${sparkStudyPaths(d.id).banner}")`);
     collEl.innerHTML = `
         <div class="collection-row" tabindex="${hasSubs ? 0 : -1}" role="button" data-libitem="${esc(d.id)}" data-libkind="col" style="--w:${total ? ((studied / total) * 100).toFixed(1) : 0}%">
           <div class="collection-deco" aria-hidden="true"></div>
@@ -38624,7 +41045,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${/* TRY TEN CARDS (see PAGES.sample), offered only where there is something to sample and only
                   to a reader who has NOT added the collection — once it is in the daily study, sampling it
                   is what studying it does. It sits before the +, since it is the question the + answers. */""}
-            ${!soon && total && !isActive(d.id) ? `<button class="collection-try" data-try="${esc(d.id)}" type="button" title="Read ten of its cards without adding it">Try ten</button>` : ""}
+            ${!soon && total && !isActive(d.id) ? `<button class="collection-try" data-try="${esc(d.id)}" type="button" title="Preview 10 cards without adding this subject">Preview</button>` : ""}
             ${!soon ? `<button class="collection-add${isActive(d.id) ? " added" : ""}" data-id="${d.id}" aria-label="${isActive(d.id) ? "Remove from review" : "Add to review"}">${addIcon(isActive(d.id))}</button>` : ""}
             ${hasSubs ? `<button class="chev" aria-label="Expand children"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>` : ""}
           </div>
@@ -38689,6 +41110,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     return out;
   }
+  // A third recall can open a derivative question during a session. Offer it at the end,
+  // after intervening cards, without exceeding the day's new-card allowance.
+  function updateDerivativeQueue(queue, scope, id, wasLearned) {
+    const named = scope.type === "card" && id === scope.id;
+    if (wasLearned === atCriterion(id) && !named) return queue;
+    const source = derivativeSource(id);
+    const collection = derivativeCollection(source);
+    if (!collection) return queue;
+    const rows = unlockedDerivatives(source);
+    if (!atCriterion(id)) {
+      // A missed prerequisite pauses its successors without losing their progress.
+      return queue.filter((q) => q === source || derivativeSource(q) !== source || rows.some((r) => r.id === q));
+    }
+    if (!named && !["deck", "group", "review", "cotd"].includes(scope.type)) return queue;
+    const next = rows.find((r) => !atCriterion(r.id));
+    if (!next || queue.includes(next.id) || isSuspended(next.id) || isBuried(next.id)) return queue;
+    if (named) {
+      if (!isSeen(next.id) || isDueNow(next.id)) queue.push(next.id);
+      return queue;
+    }
+    if (isSeen(next.id)) return queue;
+    const entry = scope.type === "cotd" ? COTD_ENTRY : scopeEntryId(scope);
+    if (scope.type === "review") {
+      // The pooled draw also observes the contributing deck's own allowance.
+      if (!reviewQueue().fresh.includes(next.id)) return queue;
+    }
+    const remaining = deckNewRemaining(entry);
+    if (!remaining) return queue;
+    if (queue.filter((q) => !isSeen(q)).length >= remaining) {
+      // Only defer a still-unseen subject in this collection, never a review,
+      // a follow-up already earned, or another deck's share of a pooled session.
+      if (scope.type === "review") return queue;
+      const slot = queue.findLastIndex((q) => !isSeen(q) && rootCollectionOf(CARD_TO_NODE[q]) === collection);
+      if (slot < 0) return queue;
+      queue.splice(slot, 1);
+    }
+    queue.push(next.id);
+    return queue;
+  }
+
   function buildSession(scope) {
     let queue, where, total;
     if (scope.type === "review") {
@@ -38728,7 +41189,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       where = scope.where || "Selected cards";
       total = queue.length;
     } else if (scope.type === "cotd") {
-      const ids = cotdIds().filter((id) => !isSuspended(id) && !isBuried(id));
+      const ids = studyEntryIds(COTD_ENTRY);
       const due = ids.filter((id) => isDueNow(id)).sort(byDue);
       queue = mixPiles(due, ids.filter((id) => !isSeen(id)));   // every card here was added BY being studied, so unseen is rare
       // this list's own Random-order switch. It has a row on the home page, so its sheet can be held open,
@@ -38746,10 +41207,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // a language is synthesised rather than stored, so there is no record to look for — its name comes
       // from the reader's own rename first and the catalogue second, which is `entryInfo`'s own order
       where = gLang ? entryInfo(scope.id).title : groupTitle(scope.id);
-      const availG = availableCardIdSet();
-      // …and not a card buried by a sibling answered elsewhere: a group is another route to the same
-      // cards, so leaving it out here would let a buried card come back through one
-      const gIds = studyOrder(scope.id, entryCardIds(scope.id).filter((id) => !isSuspended(id) && !isBuried(id) && availG.has(id)));
+      const gIds = studyOrder(scope.id, studyEntryIds(scope.id));
       const gDue = capReviews(gIds.filter((id) => isDueNow(id)).sort(byDue), deckReviewRemaining(scope.id)).take;
       // a language still learning its alphabet deals only alphabet cards as new — see langAlphabetPending
       const gHeld = gLang && langAlphabetPending(scope.id);
@@ -38793,10 +41251,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const sd = NODE_BY_ID[scope.id];
       if (!sd) return null;
       where = nodeWhere(sd);
-      const availDeck = availableCardIdSet();   // a coming-soon collection's cards are set aside, even via a deep link
       // entryCardIds rather than subtreeCardIds, so tapping a row studies exactly what that row promised:
       // a branch dragged into a group is studied there, and a guest dragged in here is studied here
-      const ids = studyOrder(sd.id, entryCardIds(sd.id).filter((id) => !isSuspended(id) && !isBuried(id) && availDeck.has(id)));
+      const ids = studyOrder(sd.id, studyEntryIds(sd.id));
       // due cards in this deck first, then new, then any unseen if you want to push on — both piles bounded
       // by THIS deck's own daily limits (long-press its row in the review to change them), so a deck the
       // pooled review only took a couple of new cards from still has the rest of its share here
@@ -38933,10 +41390,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!scope) return activeCardIds();
     if (scope.type === "review") return activeCardIds();
     if (scope.type === "card") return [scope.id];
-    if (scope.type === "cotd") return cotdIds();
-    if (scope.type === "ids") return (scope.ids || []).slice();
+    if (scope.type === "cotd") return entryCardIds(COTD_ENTRY);
+    if (scope.type === "ids") return (scope.ids || []).filter((id) => derivativeSource(id) === id || cardById(id));
     const avail = availableCardIdSet();
-    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(id));
+    return entryCardIds(scopeEntryId(scope)).filter((id) => avail.has(derivativeSource(id)));
   }
 
   /* ============================================================
@@ -39129,7 +41586,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* <gloss-date-rule> */
   function glossTermStart(d) {
     let s = String(d || "").replace(/(\d),(\d{3})/g, "$1$2");
-    if (/\b(?:Mya|kya|BP)\b|years ago/.test(s)) return -1000000;
+    if (/\b(?:Bya|Gya|Mya|kya|BP)\b|years ago/i.test(s)) return -1000000;
     if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(s)) {
       const y = /\b(\d{3,4})\b/.exec(s);                       // "7 December 1941": the year, not the day
       return y ? (/\bBCE\b/.test(s) ? -y[1] : +y[1]) : null;
@@ -40385,8 +42842,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          It stands ABOVE the tools (Dec 2026, on request: the search and the sort sit directly over the list
          they act on) and no longer steps aside while a search is typed — the answer is under the box already,
          and hiding the desk above it would pull the box out from under the caret. */
+      const inProgress = () => BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
       const deskHTML = () => {
-        const on = BOOKS.filter((b) => bookState(b) === "on").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
+        const on = inProgress();
         const done = BOOKS.filter((b) => bookState(b) === "done").sort((a, b) => readAt(b) - readAt(a) || a.title.localeCompare(b.title));
         const b = on[0];
         let hero = "";
@@ -40412,15 +42870,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <span class="ld-a">${starBtn(b)}${shareBtn(b)}<button type="button" class="ld-go" data-go="${esc(b.id)}">Continue reading${BOOK_GO}</button></span></div>
           </article>`;
         }
-        const others = on.slice(1), SHOW = 4, DONE = 6;
+        // Hide only the saved visits the reader cleared. A newer place synced from another device brings a book back.
+        const hidden = S.settings.bookDeskHidden || {};
+        const others = on.slice(1).filter((x) => hidden[x.id] !== readAt(x)), SHOW = 4, DONE = 6;
         const alsoRow = (x) => `<button type="button" class="ld-row bk-tint" data-go="${esc(x.id)}" style="--tile:${bookColor(x)}">
             <span class="ld-row-a"><span class="ld-au">${esc(bookWho(x))}</span><span class="ld-row-t">${esc(x.title)}</span></span>
             <span class="ld-row-b">${bookBarHTML(x)}<small>${esc(bookWhere(x))}</small></span></button>`;
         const doneLine = done.length
           ? `<div class="ld-done"><span>${BOOK_CHECK}Finished</span>${done.slice(0, DONE).map((x) => `<button type="button" data-go="${esc(x.id)}">${esc(x.title)}</button>`).join("")}${done.length > DONE ? `<em>and ${done.length - DONE} more</em>` : ""}</div>`
           : "";
+        const alsoHead = others.length
+          ? `<div class="ld-also-head"><h2>Also on your desk</h2><button type="button" class="ld-clear" title="Clear this list and keep your reading progress">Clear desk</button></div>`
+          : "<h2>Finished</h2>";
         const also = others.length || done.length
-          ? `<section class="ld-also"><h2>${others.length ? "Also on your desk" : "Finished"}</h2>${others.slice(0, SHOW).map(alsoRow).join("")}` +
+          ? `<section class="ld-also">${alsoHead}${others.slice(0, SHOW).map(alsoRow).join("")}` +
             (others.length > SHOW ? `<p class="ld-more">and ${others.length - SHOW} more in progress, on the shelf below</p>` : "") + doneLine + `</section>`
           : "";
         const figs = `<section class="ld-figs" aria-label="The shelf in figures">
@@ -40455,6 +42918,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         wireShelf();
       };
       desk.addEventListener("click", (e) => {
+        if (e.target.closest(".ld-clear")) {
+          // Include the books beyond the four visible rows. Leave the current book and the shelf alone.
+          S.settings.bookDeskHidden = Object.fromEntries(inProgress().slice(1).map((b) => [b.id, readAt(b)]));
+          save();
+          desk.innerHTML = deskHTML();
+          const resume = desk.querySelector(".ld-go");
+          if (resume) resume.focus({ preventScroll: true });
+          toast("Desk cleared. Reading progress unchanged.");
+          return;
+        }
         const go = e.target.closest("[data-go]"), star = e.target.closest("[data-star]"), share = e.target.closest("[data-share]");
         if (star) { starToggle(star.dataset.star); repaint(); const s2 = desk.querySelector(".lb-star"); if (s2) s2.focus(); return; }
         if (share) { const b = bookOf(share.dataset.share); if (b) shareBook(b); return; }
@@ -40701,6 +43174,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     // the text is here and the reader page is coming up: one opening, at most once an hour (see bookOpenCount)
     try { bookOpenCount(b.id); } catch (e) {}
+    // Opening a cleared book puts it back on the desk even if the reader stays on the same line.
+    if (S.settings.bookDeskHidden && S.settings.bookDeskHidden[b.id] != null) {
+      delete S.settings.bookDeskHidden[b.id];
+      save();
+    }
     const pos = readingPos(b.id);
     /* AN ADDRESSED SECTION BEATS THE REMEMBERED PLACE, and it beats it the way a deliberate move to
        another chapter already does: at the TOP of that chapter, never at a saved depth (see the reading
@@ -40780,7 +43258,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* LISTEN (Dec 2026): the read-aloud player (listen/listen.js, lazy). Drawn wherever the Speech API exists; a
               device with the API and no voice is told why on the press (ttsSilentNote) rather than shown nothing. */""}
         ${ttsSupported() ? `<button class="bk-nav bk-listen-btn" type="button" id="bkListen" aria-pressed="false" aria-label="Listen: read the book aloud" title="Listen (read aloud)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span class="bk-listen-lbl">Listen</span></button>` : ""}
+          ${TTS_HEADPHONES_SVG}<span class="bk-listen-lbl">Listen</span></button>` : ""}
         <button class="bk-nav bk-help-btn" type="button" id="bkHelp" aria-label="How to read a book here" title="How to read a book here">?</button>
       </div>
       <div class="bk-toc" id="bkTocPanel" hidden></div>
@@ -44405,7 +46883,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let eraCap = "";
     if (era) {
       const top = era.bins.filter((b) => !b.before && !b.after).sort((a, b) => b.n - a.n)[0];
-      eraCap = fmt(st.years.length) + " cards whose data section gives a year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
+      eraCap = fmt(st.years.length) + " cards with a recorded year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
         (era.size === 100 && top ? " — the " + oiOrdinal(top.from < 0 ? -top.from / 100 : top.from / 100 + 1) + " century " + (top.from < 0 ? "BCE" : "CE") + " is the busiest" : "");
     }
     const sect = (title, cap, body, cls) => '<section class="oi-panel' + (cls ? " " + cls : "") + '"><h3 class="oi-h">' + esc(title) + "</h3>" + (cap ? '<p class="oi-cap">' + cap + "</p>" : "") + body + "</section>";
@@ -44492,9 +46970,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      "HOW FOLIO STUDIES YOU" — SAYING WHY IT IS HARD ON PURPOSE (Sep 2026)
      ==========================================================================================
      Half of what this site does to help a reader learn makes studying FEEL worse: spacing a card until
-     they have nearly forgotten it, mixing decks so nothing can be answered from its neighbours, holding
-     back the Reveal button, and putting the background behind an attempt. Every one of those is a
-     DESIRABLE DIFFICULTY — it lowers today's score and raises next month's — and the measured finding
+     they have nearly forgotten it and mixing decks so nothing can be answered from its neighbours.
+     Each is a DESIRABLE DIFFICULTY — it lowers today's score and raises next month's — and the measured finding
      about them is that learners will not choose them, and will switch them off, unless somebody explains
      why. Refutation plus a metacognitive prompt measurably raises adoption; silence lowers it.
 
@@ -44509,12 +46986,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       h: "Rereading feels the most effective. It is close to the least.",
       p: "Reading a paragraph again makes it easier to read, and the ease is mistaken for knowing it — this is well enough established to have a name, the fluency illusion. Highlighting and rereading are rated LOW utility in the standard review of study techniques, below almost everything else on the list, and the reason they survive is that they feel wonderful while you do them.",
-      w: "So Folio puts the answer behind an attempt, and a card's background behind its question, rather than opening on the prose.",
+      w: "Folio shows you the question first. Reveal the answer when you’re ready to check what you remembered.",
     },
     {
       h: "Being tested is not the exam. It is the studying.",
       p: "Retrieving something from memory changes the memory; reading it again mostly does not. Across hundreds of experiments the effect is medium-to-large, it holds in real classrooms as well as laboratories, and it grows the longer you wait before the real test — which is exactly the case a study tool is built for. Trying and failing still helps, provided you are then told the answer.",
-      w: "So the blank on every card is typed into rather than looked at, and “Answer before revealing” exists.",
+      w: "Try to recall the answer before you reveal it. You can choose an option, type in the blank or answer in your head.",
     },
     {
       h: "The day a card feels hardest is the day the review is worth most.",
@@ -44543,6 +47020,303 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (b) b.addEventListener("click", () => route("settings"));
   };
 
+  // A candidate's own cloze gives us evidence about how the term is used. Cache only
+  // front-side fields so a reveal or a late data bundle never changes a deal.
+  function studyChoiceTraits(c) {
+    if (_choiceTraits.has(c)) return _choiceTraits.get(c);
+    const question = stripHtml(c.question), answer = stripHtml(c.answer);
+    const [before, after = ""] = question.split(/_{2,}/);
+    const article = before.match(/\b(the|an?)\s*$/i)?.[1].toLowerCase() || "";
+    const kind = c.tags?.[0] || answerType(c);
+    const person = /^(person|ruler|deity)$/.test(kind);
+    const pair = person && /\band\b/i.test(answer) && !answer.includes(",");
+    // Prefer explicit agreement over spelling (e.g. Socrates, or the Edicts of Ashoka).
+    const head = answer.split(/\s+(?:of|in|on|at|for|from|under|to)\s+/i)[0].split(/\s+/).pop().toLowerCase();
+    const verb = /\b(?:of|in|from|at|with|by|for|on|to)\s+(?:the\s+)?$/i.test(before) ? "" : after.trimStart();
+    const plural = /^(are|were|have|do)\b/i.test(verb) || (person && /\band\b/i.test(answer)) ? true
+      : /^(is|was|has|does)\b/i.test(verb) || /^an?$/.test(article) || person || kind === "text" ? false
+      : kind === "people" || /^(people|men|women|children|teeth|feet|bacteria)$/.test(head) ||
+        (/s$/.test(head) && !/(ss|us|is|ics|ness|ous|news|species|series|bias)$/.test(head));
+    // Use the author's article where available. English "a/an" follows sound.
+    const an = /^an?$/.test(article) ? article === "an"
+      : /^[A-Z](?:[A-Z]|\.)/.test(answer) ? /^[AEFHILMNORSX]/.test(answer)
+      : /^(honest|honou?r|hour|heir|[aeiou])/i.test(answer) && !/^(eu|uni(vers|on|t|form|que)|use|one\b)/i.test(answer);
+    const female = person && /\b(she|her(?=\s+\w)|herself|queen|empress|goddess|princess|priestess|woman)\b/i.test(question);
+    const male = person && /\b(he|him|his|himself|king|emperor|god|prince|man)\b/i.test(question);
+    const gender = female === male ? "" : female ? "f" : "m";
+    const feature = c.map?.dot ? "city" : c.locator?.ask
+      ? question.match(/^The (.+?) (?:traced|marked|shown) on the map/i)?.[1] || c.locator.kind
+      : c.category === "Geography" && c.tags?.includes("mountain") ? "mountain range" : "";
+    const map = feature ? "feature" : c.map?.layer || "";
+    const type = feature || (pair ? "pair" : kind);
+    const family = (feature ? CHOICE_LANDFORMS : CHOICE_FAMILIES).find((group) => group.includes(type)) || type;
+    const prompt = " " + normAnswer(question) + " ", label = normAnswer(answer);
+    const era = person || /^(era|event|battle|war|dynasty|empire)$/.test(kind) ? witEra(c) : "";
+    const traits = { kind, family, article, plural, an, gender, feature, map, head, prompt, era, pair,
+      countable: /^an?$/.test(article) || /\ban? \w+\s*$/i.test(before),
+      proper: /^\p{Lu}/u.test(answer), length: answer.split(/\s+/).length,
+      term: cardAnswerNorm(c), label, first: label.split(" ", 1)[0], keywords: new Set(prompt.match(/[a-z]{6,}/g)) };
+    _choiceTraits.set(c, traits);
+    return traits;
+  }
+
+  const CHOICE_FAMILIES = [
+    ["person", "ruler"], ["state", "empire", "dynasty", "territory"],
+    ["battle", "war", "event"], ["place", "city", "region", "river"],
+    ["text", "book", "document", "manuscript", "law", "treaty"],
+    ["institution", "party", "group", "society", "government"],
+    ["concept", "theory", "school of thought", "movement", "policy"],
+    ["building", "monument", "architecture"], ["object", "technology", "artefact", "material"],
+    ["practice", "technique", "craft"], ["animal", "plant", "hominin", "fossil"],
+  ];
+
+  // A rare feature can borrow a related landform, e.g. a reservoir can draw
+  // lake names. Cities stay in their own pool, separate from shaded regions.
+  const CHOICE_LANDFORMS = [
+    ["valley", "canyon or gorge", "basin", "depression", "crater"],
+    ["mountain range", "mountains", "hills", "upland", "plateau", "plain"],
+    ["landscape", "karst landscape", "karst feature", "rock formation", "cave"],
+    ["island", "spit"], ["desert", "dunes"], ["river", "waterway"],
+    ["lake", "reservoir", "wetland", "body of water"],
+  ];
+
+  // Rule out direct giveaways first. Then rank topic, usage and the words in
+  // the two questions, so a broad tag like "concept" cannot decide the deal alone.
+  function studyChoiceScore(a, b, score) {
+    if (a.map !== b.map || a.prompt.includes(" " + b.label + " ") || a.prompt.includes(" " + b.term + " ")) return -1;
+    if (a.map) {
+      // The leading tag "place" covers everything from capitals to rivers.
+      if (a.feature && a.family !== b.family) return -1;
+      if (a.feature === b.feature) score += 40;
+      if (a.prompt === b.prompt) score += 8;
+      return score;
+    }
+    if (a.plural !== b.plural || (a.gender && b.gender && a.gender !== b.gender)) return -1;
+    if (/^an?$/.test(a.article) && (a.article === "an") !== b.an) return -1;
+    if (a.pair !== b.pair) return -1;
+    if (a.family === b.family) score += 24;
+    if (a.era && a.era === b.era) score += 6;
+    if (a.article === b.article) score += 14;
+    if (a.gender && a.gender === b.gender) score += 18;
+    if (a.proper === b.proper) score += 3;
+    if (a.countable !== b.countable) score -= 6;
+    if (a.head === b.head) score += 14;
+    if (a.first === b.first && a.first.length > 2) score += 5;
+    let shared = 0;
+    for (const word of a.keywords) if (b.keywords.has(word)) shared++;
+    score += Math.min(8, shared * 2);
+    if (Math.abs(a.length - b.length) <= 1) score += 2;
+    return score;
+  }
+
+  // Dates have no spelling near misses. A single digit can change the event.
+  function worldDateKey(s) {
+    return eraText(historyDateText(s).trim().toUpperCase().replace(/\bTO\b/g, "-").replace(/^C\.?\s*/, "").replace(/,/g, ""))
+      .replace(_SY_DASH, "-").replace(/\s+/g, "");
+  }
+
+  // Draw alternatives from dated rows, never from the pool of subject names.
+  // Similar precision matters: a lone range among three years gives itself away.
+  function worldDateChoices(card, rng) {
+    const shape = (s) => s.replace(/\d[\d,.]*/g, "#").replace(/\b[A-Z][a-z]+\b/g, "M");
+    const useRange = ww2FromDate(card.derivativeSource, card.question);
+    const pattern = shape(useRange ? card.derivative.answer : card.answer);
+    const local = [], pool = [], fallback = [];
+    const seen = new Set([worldDateKey(card.answer)]);
+    for (const id of subtreeCardIds(derivativeCollection(card.derivativeSource.id))) {
+      if (id === card.derivativeSource.id) continue;
+      const source = CARD_BY_ID[id];
+      for (const r of worldDateRows(source)) {
+        const key = worldDateKey(r.answer);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (shape(r.answer) !== pattern) fallback.push(r);
+        else if (source.category === card.derivativeSource.category) local.push(r);
+        else pool.push(r);
+      }
+    }
+    const others = [];
+    for (const group of [local, pool, fallback]) {
+      if (others.length === 3) break;
+      others.push(...seededShuffle(group, rng).slice(0, 3 - others.length));
+    }
+    const choices = others.map(r => ({ ...r, answer: historyDateText(useRange ? ww2Range(r.answer) : r.answer) }));
+    return choices.length ? seededShuffle([card, ...choices], rng) : null;
+  }
+
+  // Preserve signs, decimals and units. The date key would, for example,
+  // treat "China" and "Hina" alike by stripping the leading C.
+  function factKey(text) {
+    return eraText(String(text).trim().toUpperCase()).normalize("NFD").replace(/\p{M}/gu, "")
+      .replace(/^C\.?\s*(?=\d)/, "").replace(/(\d),(?=\d{3}\b)/g, "$1")
+      .replace(/²/g, "2").replace(/³/g, "3").replace(_SY_DASH, "-").replace(/’/g, "'").replace(/\s+/g, "");
+  }
+
+  // Prefer answers for the same field on other cards. A flag never
+  // borrows a country statistic, even in a pooled review.
+  function factChoices(card, rng) {
+    const source = card.derivativeSource, target = card.derivative;
+    const groups = [[], [], [], []];
+    const shape = text => text.replace(/[\d,.]+/g, "#").replace(/\b[A-Z][a-z]+/g, "A");
+    const pattern = shape(target.answer), numeric = /\d/.test(target.answer);
+    for (const id of subtreeCardIds(derivativeCollection(source.id))) {
+      const other = CARD_BY_ID[id];
+      if (!other || other.answer === source.answer) continue;
+      for (const row of derivativeRows(other)) {
+        if (row.kind !== target.kind || row.colour !== target.colour || /\d/.test(row.answer) !== numeric) continue;
+        const same = row.label === target.label;
+        const group = (same ? 0 : 2) + (shape(row.answer) === pattern ? 0 : 1);
+        groups[group].push(row);
+      }
+    }
+    const seen = new Set([factKey(spellText(card.answer, spellSystem() === "en-US"))]);
+    const options = [card];
+    for (const pool of groups) {
+      for (const row of seededShuffle(pool, rng)) {
+        const answer = factText(row.answer);
+        const key = factKey(spellText(answer, spellSystem() === "en-US"));
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        options.push({ id: row.id, answer });
+        if (options.length === 4) return seededShuffle(options, rng);
+      }
+    }
+    return options.length > 1 ? seededShuffle(options, rng) : null;
+  }
+
+  // Only widen the search for sparse groups, e.g. a collection with two canyons.
+  // Keep the subject, and prefer matching terms from the reader's own collection.
+  function studyChoices(card, scopeNode, seed) {
+    if (isCommunityCard(card.id) || card.artwork) return null;
+    const leaves = cardLeaves(card.id);
+    const leaf = (scopeNode && leaves.length > 1 && leaves.find((n) => entryChain(n.id).includes(scopeNode.id))) || leaves[0];
+    if (!leaf || deckAnswerMode(leaf.id) !== "choice") return null;
+    const rng = mulberry32(seed);
+    if (card.derivative) return card.derivative.kind ? factChoices(card, rng) : worldDateChoices(card, rng);
+    const local = new Set(leaf.cardIds);
+    const flags = !!cardDrawSpec(card);
+    const root = rootCollectionOf(leaf), target = studyChoiceTraits(card);
+    const ranked = [], close = new Set();
+    const pool = subtreeCardIds(root);
+    function rank(c, home) {
+      const match = studyChoiceTraits(c);
+      const same = target.feature ? target.feature === match.feature : target.family === match.family;
+      if (!home && target.family !== match.family) return;
+      const topic = cardKinship(card, c) * 2 + (local.has(c.id) ? 6 : 0);
+      const score = flags || card.flagCard ? topic : studyChoiceScore(target, match, topic);
+      if (score < 0 || match.term === target.term || match.label === target.label) return;
+      if (same) close.add(match.term);
+      ranked.push({ c, score: score + (home ? 8 : 0) });
+    }
+    function consider(collection) {
+      for (const id of collection === root ? pool : subtreeCardIds(collection)) {
+        const c = CARD_BY_ID[id];
+        if (!c || id === card.id || !c.answer || !!c.drawCard !== flags || !!c.flagCard !== !!card.flagCard) continue;
+        if (collection !== root && (target.pair ? !/\band\b/i.test(c.answer) : c.tags?.[0] !== target.kind)) continue;
+        rank(c, collection === root);
+      }
+    }
+    consider(root);
+    // Sparse plural prompts can use a count noun from the same collection if
+    // its plural actually occurs in the collection's questions. Keep its card ID.
+    if (close.size < 3 && target.plural && !target.map) {
+      const prompts = pool.map((id) => CARD_BY_ID[id]).filter(Boolean).map((c) => studyChoiceTraits(c).prompt).join(" ");
+      for (const id of pool) {
+        const c = CARD_BY_ID[id];
+        if (!c || id === card.id || !/^[a-z][a-z -]*$/.test(c.answer)) continue;
+        const t = studyChoiceTraits(c);
+        if (t.family !== target.family || !/^an?$/.test(t.article)) continue;
+        const answer = c.answer.replace(/([^aeiou])y$/, "$1ie") + "s";
+        if (prompts.includes(" " + answer + " ")) rank({ ...c, answer, question: "" }, true);
+      }
+    }
+    if (close.size < 3 && !flags && !card.flagCard) {
+      for (const collection of TREE.collections) {
+        if (collection !== root && sectionOf(collection.id) === sectionOf(root.id)) consider(collection);
+      }
+    }
+    const options = [card];
+    const key = (c) => flags ? cardDrawSpec(c)?.src : normAnswer(spellText(c.answer, spellSystem() === "en-US"));
+    const seen = new Set([key(card), cardAnswerNorm(card)]);
+    for (const { c } of seededShuffle(ranked, rng).sort((a, b) => b.score - a.score)) {
+      const option = cardLocalized(c);
+      const label = key(option), term = cardAnswerNorm(option);
+      if (!label || seen.has(label) || seen.has(term)) continue;
+      options.push(option);
+      seen.add(label);
+      seen.add(term);
+      if (options.length === 4) break;
+    }
+    return options.length > 1 ? seededShuffle(options, rng) : null;
+  }
+
+  const STUDY_CHOICE_KEYS = "ABCD";
+  function studyPrompt(card, scopeNode, seed) {
+    const choices = studyChoices(card, scopeNode, seed);
+    const flags = choices && !!cardDrawSpec(card);
+    const c = flags ? Object.assign({}, card, { question: "Which flag belongs to " + esc(card.answer) + "?" }) : card;
+    const front = '<div class="question">' + (flags ? c.question : cardFrontHTML(c)) + '</div>' +
+      (choices ? studyChoicesHTML(choices, flags) : "");
+    return { c, choices, front };
+  }
+
+  function studyChoicesHTML(options, flags) {
+    const derivative = options.some((c) => c.derivative);
+    return '<div class="opts study-choices' + (flags ? " flag-choices" : "") + '" role="group" aria-label="Choose an answer">' +
+      options.map((c, i) => {
+        const flag = flags && cardDrawSpec(c);
+        const label = stripHtml(c.answer);
+        const content = flag ? '<img src="' + esc(flag.src) + '" alt="' + esc(flag.alt) + '" draggable="false">'
+          : '<span>' + esc(derivative || /^[a-z][A-Z]/.test(label) ? label : gameCapFirst(label)) + '</span>';
+        return '<button type="button" class="opt" aria-keyshortcuts="' + STUDY_CHOICE_KEYS[i] + '">' + content + '</button>';
+      }).join("") + '</div><span class="vh choice-feedback" role="status"></span>';
+  }
+
+  function studyChoiceKey(root, e) {
+    if (e.ctrlKey || e.metaKey || e.altKey || !/^[a-d]$/i.test(e.key) ||
+        document.activeElement?.matches("input, textarea, select, [contenteditable=true]")) return;
+    e.preventDefault();
+    root.querySelectorAll(".study-choices .opt")[STUDY_CHOICE_KEYS.indexOf(e.key.toUpperCase())]?.click();
+  }
+
+  function wireStudyChoices(root, options, choose) {
+    // Authored descriptions still distinguish the four flags if their images are unavailable.
+    root.querySelectorAll(".flag-choices img").forEach((img) => {
+      img.addEventListener("error", () => img.replaceWith(img.alt), { once: true });
+    });
+    root.querySelectorAll(".study-choices .opt").forEach((button, i) => {
+      button.onclick = () => choose(options[i].id, button);
+    });
+  }
+
+  function revealStudyChoices(root, card, options, picked) {
+    const answer = spellText(stripHtml(card.answer), spellSystem() === "en-US");
+    root.querySelectorAll(".question .blank").forEach((blank) => {
+      blank.className = "blank-graded choice-answer";
+      blank.textContent = answer;
+    });
+    const correct = options.findIndex((c) => c.id === card.id);
+    const group = root.querySelector(".study-choices");
+    group.classList.add("answered");
+    group.querySelectorAll(".opt").forEach((button, i) => {
+      button.removeAttribute("aria-keyshortcuts");
+      // Only after reveal can a flag open in the viewer, where its credit can give away the country.
+      const flag = cardDrawSpec(options[i]);
+      if (flag && button.querySelector("img")) {
+        button.title = "Enlarge the flag of " + options[i].answer;
+        button.onclick = () => openImageViewer(flag);
+      } else button.disabled = true;
+      button.classList.remove("picked");
+      if (i === correct || options[i].id === picked) {
+        button.classList.add(i === correct ? "correct" : "wrong");
+        button.insertAdjacentHTML("afterbegin", '<span class="key" aria-hidden="true">' + (i === correct ? "✓" : "✕") + '</span>');
+      }
+    });
+    root.querySelector(".choice-feedback").textContent =
+      (picked ? (picked === card.id ? "Correct. " : "Incorrect. ") : "") +
+      "The answer is " + answer + ".";
+  }
+
   PAGES.study = function (root, params) {
     /* THE THINK-IT-THROUGH SECTION IS ON EVERY CARD (Sep 2026, on request: the three questions and answers
        should be "always visible on the card, not just when first seen"). There was a budget here of ONE
@@ -44557,14 +47331,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* A CRAM (see startCram): its own queue, carried on the params so a repaint through render() picks the
        run up where it was rather than dealing it again. Nothing about it is scheduled or stored. */
     const cram = !resume && params.cram && Array.isArray(params.cram.queue) ? params.cram : null;
-    /* THE SESSION SUMMARY'S TALLIES (Nov 2026, on request) — what renderComplete reports: answers given, how
-       many were Again, the active time spent on the cards answered, and the Agains per card. In memory only,
-       never in `S` or the synced blob; carried on the params for the cram queue's reason, so a repaint
-       mid-session does not zero them. A reload starts a fresh tally (its params are new). */
-    const tally = params._tally || (params._tally = { n: 0, again: 0, ms: 0, cards: {}, misses: {} });
-    // Keep the studied scope and its deck order across repaints. Cram schedules nothing.
-    const prog0 = cram ? null : (params._prog0 || (params._prog0 = (() => {
-      const e = scopeEntryId(params.scope), deck = uDeckIdOf(e);
+    // A cram has no scheduled answers. Its summary lives only as long as this run.
+    const cramTally = cram && (params._tally ||= { n: 0, again: 0, ms: 0, cards: new Set(), misses: {} });
+    const entry = params.scope.type === "cotd" ? COTD_ENTRY : scopeEntryId(params.scope);
+    // A single card and an explicit drill have no subject bar of their own.
+    const targeted = params.scope.type === "card" || params.scope.type === "ids";
+    const prog0 = cram || targeted ? null : (params._prog0 || (params._prog0 = (() => {
+      const e = entry, deck = uDeckIdOf(e);
       // The immediate decks in the same order as Home, including decks moved into this collection.
       let children = nodeChildren(NODE_BY_ID[e]).map((n) => n.id);
       if (isLangCtxId(e)) children = langCtxEntries(e);
@@ -44585,7 +47358,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!sess) {
       root.innerHTML = params.scope.type === "card"
         ? emptyPlacard("Card not found", "—", "We couldn't find that card.", () => route("home"), "Back home")
-        : emptyPlacard("Deck not found", "—", "We couldn't find that deck.", () => route("decks"), "Back to collections");
+        : emptyPlacard("Deck not found", "—", "We couldn't find that deck.", () => route("decks"), "Browse subjects");
       return;
     }
     /* A community deck's cards are stored per note and loaded when they are needed, so this session's own
@@ -44616,7 +47389,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         sd.hanzi || initialOf(sd.title),
         "This deck is coming soon. The cards are still being written — check back shortly.",
         () => route("decks"),
-        "Back to collections"
+        "Browse subjects"
       );
       return;
     }
@@ -44650,41 +47423,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        for no reason a reader can see. It rides in the STUDY_KEY record so a reload keeps it. */
     let boxMs = 0, boxFrom = 0;
     const BOX_CHOICES = [5, 10, 15, 20, 30, 45];
-    function boxLeftMs() { return boxMs ? Math.max(0, boxMs - (Date.now() - boxFrom)) : 0; }
-    function boxLeftLabel() {
-      const left = boxLeftMs();
-      if (left >= 60000) return Math.ceil(left / 60000) + "m";
-      return Math.ceil(left / 1000) + "s";
-    }
     /* THE BOX IS SPENT AT THE END OF A CARD, NEVER MID-ANSWER. Checked in doGrade rather than on the tick
        for exactly that reason: a session that closed itself while the reader was reading an answer would
        be a feature that takes work away, and the whole promise here is "ten minutes and then stop". */
     function boxSpent() { return boxMs > 0 && Date.now() - boxFrom >= boxMs; }
-    function setTimeBox(min) {
-      boxMs = min > 0 ? min * 60000 : 0;
-      boxFrom = boxMs ? Date.now() : 0;
-      persistStudy();
-      renderCard();
-      toast(boxMs ? "Studying for " + min + " minutes — the session ends after the card you are on." : "No time limit.");
-    }
-    function openTimeBox(btn, ev) {
-      const r = btn.getBoundingClientRect();
-      const items = BOX_CHOICES.map((m) => ({ label: m + " minutes", act: () => setTimeBox(m) }));
-      if (boxMs) items.push({ label: "No limit", act: () => setTimeBox(0) });
-      showCtxMenu(ev && ev.clientX ? ev.clientX : r.left, r.bottom + 4, items);
-    }
-    /* One interval per RENDER, self-stopping on root.isConnected — the shape startTimeTicker uses, and for
-       its reason: render() replaces #view without telling anybody and there is no teardown hook. It only
-       ever writes the label; ending the session is the grade's business. */
-    function startBoxTick(pageRoot) {
-      if (pageRoot._boxTick) clearInterval(pageRoot._boxTick);
-      pageRoot._boxTick = setInterval(() => {
-        if (!pageRoot.isConnected) { clearInterval(pageRoot._boxTick); pageRoot._boxTick = 0; return; }
-        const lbl = pageRoot.querySelector("#boxLbl");
-        if (!lbl) return;
-        lbl.textContent = boxMs ? boxLeftLabel() : "Time";
-      }, 1000);
-    }
     /* Which of the card's phrasings is being asked. null means "not chosen yet" — renderCard picks one and
        every move to another card sets it back to null, so a phrasing belongs to the card that is on screen
        and never leaks onto the next one. A resumed session gets its saved index back, which is the half of
@@ -44703,15 +47445,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (Number.isFinite(resume.studied)) studiedThisSession = resume.studied;
       }
     }
-    /* A SESSION STARTED FROM THE HOME PAGE'S TIME CHIPS (Oct 2026) arrives with `box` in minutes — the
-       same time box the study bar's own Time button sets, started at the moment the session opens. A
-       resumed session keeps the box it was saved with and ignores this, so a reload never restarts the
-       clock. */
     if (!resume && params && params.box > 0 && BOX_CHOICES.includes(params.box)) { boxMs = params.box * 60000; boxFrom = Date.now(); }
+    // Keep the order and the reader's pick through reloads without saving answers in progress.
+    const choiceSeed = resume?.choiceSeed ?? Math.floor(Math.random() * 0x100000000);
+    let picked = resume?.picked;
     function persistStudy() {
       // a cram keeps its place on the params only: no reload record
       if (cram) { cram.queue = queue.slice(); return; }
       const rec ={ scope: params.scope, queue: queue.slice(), id: queue[0] || null, qi: qIdx, rev: revealed, studied: studiedThisSession, box: boxMs, boxFrom: boxFrom };
+      rec.choiceSeed = choiceSeed;
+      if (picked) rec.picked = picked;
       writeStudySession(rec);
       S.handoff = null;   // the "Carry on" banner is gone (2026-12-22): drop the queue an older version synced
     }
@@ -44782,8 +47525,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         intro: S.intro ? Object.assign({}, S.intro) : null,
         streak: S.streak ? Object.assign({}, S.streak) : null,
         studied: studiedThisSession,
-        // …and the summary's tallies, so an undone answer is not counted in it either
-        tally: JSON.parse(JSON.stringify(tally)),
         /* WHICH PHRASING WAS ON SCREEN. A card carries up to three ways of asking the same thing and
            `renderCard` picks one at random when `qIdx` is null, so an undo that did not record it would
            bring the card back asking something else — which reads as the undo having fetched a different
@@ -44837,7 +47578,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (s.streak) S.streak = s.streak;
       queue = s.queue;
       studiedThisSession = s.studied;
-      if (s.tally) Object.assign(tally, s.tally);
       save();
       /* IT COMES BACK AT ITS QUESTION, NOT AT ITS ANSWER (Aug 2026, on request). It used to be restored
          REVEALED, on the grade row it was mis-answered on, which is the fastest way to re-grade and the
@@ -44873,8 +47613,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          is what fixes the figure too — there was never a second bug there. */
       const cramEntry = scopeEntryId(params.scope);
       const remainingUnseen = (sd || ud)
-        ? studyOrder(cramEntry, entryCardIds(cramEntry).filter((id) =>
-            availStudy.has(id) && !isSeen(id) && !isSuspended(id) && !isBuried(id)))
+        ? studyOrder(cramEntry, studyEntryIds(cramEntry).filter((id) => !isSeen(id)))
         : [];
       if ((sd || ud) && remainingUnseen.length) {
         root.innerHTML = emptyPlacard(
@@ -44893,7 +47632,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         row.className = "row";
         row.innerHTML =
           '<button class="btn" id="cram">Study ' + remainingUnseen.length + " ahead</button>" +
-          '<button class="btn ghost" id="back">Back to collections</button>';
+          '<button class="btn ghost" id="back">Browse subjects</button>';
         card.appendChild(row);
         row.querySelector("#cram").addEventListener("click", () => {
           /* WARM THE PILE FIRST, exactly as the session warms its own queue above. A community deck's cards
@@ -44939,7 +47678,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .filter((id) => {
           const c = S.cards[id];
           return c && schedIsLearning(c.status) && !isDueNow(id) &&
-            availStudy.has(id) && !isSuspended(id) && !isBuried(id);
+            availStudy.has(derivativeSource(id)) && !isSuspended(id) && !isBuried(id);
         })
         .sort((a, b) => S.cards[a].due - S.cards[b].due);
       if (waitIds.length) {
@@ -45010,6 +47749,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          that tops up the queue after Suspend, the "Study N now" learning pile — and a community card
          that was never warmed is a stub with no fields, so it painted blank under a working grade bar.
          Checked here, at the one place every card passes, rather than at each place that adds one. */
+      // A derivative question can draw its clue from the same background as its
+      // answer. Wait on a cold first draw so the prompt never changes mid-recall.
+      const parent = derivativeSource(id);
+      if (parent !== id) {
+        const needsClues = id.startsWith(parent + "-date-") || hasDetailClues(CARD_BY_ID[parent]);
+        if (!cardExtraLoaded(id) || (needsClues && !dataReady("derivativeClues"))) {
+          root.innerHTML = '<div class="data-loading">' + t("Loading these cards…") + "</div>";
+          // Do not show a guessed sentence if the authored clues failed to load.
+          Promise.all([ensureCardExtra(id), needsClues ? ensureData("derivativeClues") : true]).then(([, ok]) => {
+            if (!root.isConnected || current?.name !== "study" || queue[0] !== id) return;
+            if (ok) return renderCard();
+            root.innerHTML = '<div class="data-loading dl-fail" role="alert">This question could not load.' +
+              '<button class="btn" data-retry-question>Try again</button></div>';
+            root.querySelector("[data-retry-question]").addEventListener("click", renderCard);
+          });
+          return;
+        }
+      }
       if (!uWarmed(queue)) {
         root.innerHTML = '<div class="page-head"><span class="eyebrow">' + t("Study") + '</span><h1>' + esc(sess.where || "") + "</h1></div>" +
           '<div class="data-loading">' + t("Loading these cards…") + "</div>";
@@ -45030,7 +47787,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!Number.isInteger(qIdx) || qIdx < 0 || qIdx >= pool.length) {
         qIdx = pool.length <= 1 ? 0 : (codPick ? codPick(pool.length) : Math.floor(Math.random() * pool.length));
       }
-      const c = pool.length > 1 ? Object.assign({}, base, { question: pool[qIdx] || base.question }) : base;
+      const card = pool.length > 1 ? Object.assign({}, base, { question: pool[qIdx] || base.question }) : base;
+      const { c, choices, front } = studyPrompt(card, sd, hashStr(choiceSeed + "/" + id + "/" + studiedThisSession));
+      if (!choices || studyRevealId !== id || !choices.some((o) => o.id === picked)) picked = null;
       const rc = remainingCounts();
       /* WHERE THE SUCCESSIVE-RELEARNING ROW GOES (Sep 2026, on request: "on mobile, put the three days
          dots and label instead on the same line as the three colored dots and numbers above the card").
@@ -45052,9 +47811,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <button class="backbtn" id="exit"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg> ${cram ? "End cram" : "Home"}</button>
               ${canUndo() ? '<button class="backbtn undobtn" id="undoGrade" title="${esc(undoLabel())} (Ctrl+Z)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg> Undo</button>' : ""}
               <button class="backbtn infobtn" id="cardInfo" type="button" title="Why is this card due now? Its state and review history (I)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.6"/></svg> Info</button>
-              <button class="backbtn flagbtn${cardFlag(id) ? " on" : ""}" id="flagBtn" type="button"${cardFlag(id) ? ' data-flag="' + cardFlag(id) + '"' : ""} title="Flag this card to find it later (Ctrl+1 to Ctrl+7)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4.5"/><path d="M5 5h11l-2.2 3.4L16 12H5z"/></svg> ${cardFlag(id) ? esc(FLAG_NAME(cardFlag(id))) : "Flag"}</button>
               ${cram ? "" : '<button class="backbtn suspendbtn" id="suspendBtn" type="button" aria-label="Suspend this card so it won\'t appear again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>Suspend</button>'}
-              <button class="backbtn boxbtn${boxMs ? " on" : ""}" id="timeBox" type="button" title="Study for a set length of time"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.5V13l2.2 1.6"/><path d="M9 2.5h6"/></svg> <span id="boxLbl">${boxMs ? esc(boxLeftLabel()) : "Time"}</span></button>
             </div>
             ${cram ? '<span class="cram-badge" title="Grades here change no schedule, streak or study time">Cram — not scheduled</span>' : ""}
             ${/* The pooled review names the card's OWN deck; every other scope already named itself when
@@ -45082,7 +47839,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               ${critInBar ? "" : critHTML}
               ${cardStarsHTML(c)}
               </div>
-              <div class="question">${cardFrontHTML(c)}</div>
+              ${front}
               ${/* THE WRITING BAND (Sep 2026, on request). Empty, ruled and drawn only while the pen is
                     down (`body.wb-down`, set by applyWBState) — so a reader who never picks the marker up
                     sees exactly the card they saw before. It sits BETWEEN the question and the reveal
@@ -45098,16 +47855,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         </div>`;
 
       const cardRoot = root.querySelector(".study-card");
-      /* Re-checks whether the reader has attempted the blank, under the "Answer before revealing" policy.
-         It is declared HERE, above the phrasing cycler, and assigned further down where the policy is
-         read: the cycler replaces the question element and with it every `.blank-input`, so a card whose
-         phrasing is stepped needs the state re-derived rather than a listener that no longer has an
-         element under it. `null` while the policy is off, which is most cards. */
-      let syncAttempt = null;
       shownAt = Date.now();   // the question is on screen — the per-review log times from here (see the declaration)
       cardActiveMs = 0; cardTickAt = shownAt;
       openLinks(cardRoot);
-      setupCloze(cardRoot.querySelector(".question"));
+      if (!choices) setupCloze(cardRoot.querySelector(".question"));
       mountCardMaps(cardRoot);   // a map card's question is a canvas — see the MAP CARDS block
       fitFlagShots(cardRoot);   // a cached flag can finish loading before the delegated listener sees it
       /* Stepping through the card's phrasings. It swaps the question IN PLACE rather than re-rendering the
@@ -45122,11 +47873,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // writing only the words would wipe the very clue being asked about. (No map card carries a pool
         // today, so this is insurance rather than a fix — and it is one line either way.)
         qEl.innerHTML = cardFrontHTML(c);
-        setupCloze(qEl);
+        if (!choices) setupCloze(qEl);
         mountCardMaps(qEl);
         fitFlagShots(qEl);
         if (revealed) gradeCloze(qEl, c.answer);   // the blank stays filled in — reveal is not undone by this
-        if (syncAttempt) syncAttempt();               // a fresh blank is an unattempted one (see deckAttempt)
         const n = cardRoot.querySelector("#qcN"); if (n) n.textContent = (qIdx + 1) + " / " + pool.length;
         persistStudy();
       };
@@ -45140,7 +47890,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       setupWhiteboard({ fixed: true });
       showWBTools();
       mountDrawCard(cardRoot, c);   // a draw card puts the pen down and pins the marker to its pad
-      showAdminEditBtn(id);
+      showAdminEditBtn(derivativeSource(id));
       showOwnEditBtn(id);   // …and an author's way from a card of their own to its editor
       // read-aloud: mute toggle (persisted — stays muted for future cards/decks until unmuted) + the Question play control
       const muteBtn = cardRoot.querySelector("#ttsMute");
@@ -45153,20 +47903,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         muteBtn.setAttribute("aria-label", S.settings.ttsMuted ? "Unmute read-aloud" : "Mute read-aloud");
       });
       wireTTS(cardRoot, c);
-      if (ttsActive()) ttsSay(ttsPartsFor("question", c));   // the slow male voice reads the question ("blank" for the ____)
       root.querySelector("#exit").addEventListener("click", () =>
         route("home")
       );
       { const ub = root.querySelector("#undoGrade"); if (ub) ub.addEventListener("click", undoGrade); }
       { const ib = root.querySelector("#cardInfo"); if (ib) ib.addEventListener("click", () => openCardInfo(id, () => renderCard())); }
-      /* The flag button repaints the CARD rather than the page: `render()` would rebuild the study page from
-         the stored session and, on a card already revealed, take the answer away — flagging a card is not a
-         reason to un-reveal it. renderCard() re-runs this same function, which redraws the bar with the new
-         colour on it and calls showAnswer() again for a card that was open. */
-      { const fb = root.querySelector("#flagBtn"); if (fb) fb.addEventListener("click", () => openFlagSheet([id], () => renderCard())); }
       root.querySelector("#suspendBtn")?.addEventListener("click", suspendCurrent);
-      { const tb = root.querySelector("#timeBox"); if (tb) tb.addEventListener("click", (e) => openTimeBox(tb, e)); }
-      startBoxTick(root);
       /* ---------- A SUSPENDED NEW CARD IS REPLACED (Aug 2026, on a bug report) ----------
          Suspending costs the reader one of the day's new cards. Not the ALLOWANCE — that is derived from
          `c.first`, the day a card was first graded, so a card set aside without ever being answered spends
@@ -45181,7 +47923,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       function refillAfterSuspend(oldId) {
         if (isSeen(oldId)) return;                       // a card already studied: the new-card count is untouched
         const inQ = new Set(queue), avail = availableCardIdSet();
-        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(x));
+        const pick = (ids) => ids.find((x) => x !== oldId && !inQ.has(x) && !isSeen(x) && !isSuspended(x) && !isBuried(x) && avail.has(derivativeSource(x)));
         let rep = null;
         if (params.scope.type === "review") {
           const entries = activeEntryIds();
@@ -45211,20 +47953,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         renderCard();
       }
 
-      /* ANSWER BEFORE REVEALING (see deckAttempt). With the policy on, Reveal is held back until the
-         reader has put something in the blank or said they don't know — the point being to stop the
-         ACCIDENTAL reveal, which is a rereading trial, without ever making the deliberate one hard.
-         The field is NOT focused by this: `setupCloze` deliberately leaves a touch reader's keyboard
-         down until they tap the blank, and a policy about effort has no business overriding that. */
-      /* ATTEMPT_SEL is both kinds of typed answer: a cloze card's blanks, and an artwork card's own
-         fields (see the ARTWORK CARDS block). One selector rather than two branches, so a policy about
-         effort cannot come to mean two different things on two formats. */
-      const ATTEMPT_SEL = ".question .blank-input, .question .art-input";
-      const attemptOn = deckAttempt(cardEntryId(id)) && !!cardRoot.querySelector(ATTEMPT_SEL);
-      /* RECALL IN FULL (see deckRecall). The box sits between the question and the Reveal button, which is
-         where the reader's attention already is; it is a plain textarea for cardNoteHTML's reason (nothing
-         to sanitize, and the units and spelling passes cannot reach a field's value). It is NOT required
-         before revealing — that is `attempt`'s job, and stacking two gates would make a habit into a lock. */
+      // Recall in full adds an optional text box for comparison with the answer.
       const recallOn = deckRecall(cardEntryId(id));
       let recallEl = null;
       if (recallOn) {
@@ -45236,29 +47965,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (rv) cardRoot.insertBefore(box, rv); else cardRoot.appendChild(box);
         recallEl = box.querySelector(".fr-ta");
       }
-      let saidDunno = false;
+      if (choices) wireStudyChoices(cardRoot, choices, (optionId, button) => {
+        if (revealed || picked) return;
+        picked = optionId;
+        button.classList.add("picked");
+        showAnswer(true);
+      });
       const actions = root.querySelector("#actions");
-      actions.innerHTML = '<div class="reveal-cta">' +
-        '<button class="btn" id="reveal-btn"' + (attemptOn ? " disabled" : "") + ">" + (recallOn ? "Reveal and compare" : "Reveal answer") + "</button>" +
-        (attemptOn ? '<button class="btn ghost" id="dunno-btn" type="button">I don’t know</button>' +
-                     '<span class="reveal-hint" id="revealHint">Type your answer, or say you don’t know</span>' : "") +
-        "</div>";
-      const revealBtn = root.querySelector("#reveal-btn");
-      revealBtn.addEventListener("click", () => showAnswer(true));
-      if (attemptOn) {
-        const hint = root.querySelector("#revealHint");
-        // any typed character is enough: this asks for an ATTEMPT, not for the right answer
-        const sync = () => {
-          const any = [...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim());
-          revealBtn.disabled = !any;
-          if (hint) hint.hidden = any;
-        };
-        syncAttempt = sync;
-        // DELEGATED, so a blank replaced by the phrasing cycler is still watched — `input` bubbles, and a
-        // per-field listener would be lost the moment `setupCloze` ran again on a new element
-        cardRoot.addEventListener("input", sync);
-        root.querySelector("#dunno-btn").addEventListener("click", () => { saidDunno = true; showAnswer(true); });
-      }
+      actions.innerHTML = '<div class="reveal-cta"><button class="btn" id="reveal-btn">' +
+        (recallOn ? "Reveal and compare" : "Reveal answer") + "</button></div>";
+      actions.querySelector("#reveal-btn").addEventListener("click", () => showAnswer(true));
 
       /* `fromReader` is true only when a person asked for the answer — the button, Enter, Space. It is what
          the automatic read-aloud below keys on, because showAnswer also runs from the restore line at the
@@ -45281,18 +47997,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (rb) { rb.classList.add("waiting"); rb.setAttribute("aria-busy", "true"); }
           ensureCardExtra(id).then(() => {
             if (rb) { rb.classList.remove("waiting"); rb.removeAttribute("aria-busy"); }
-            if (!revealed) showAnswer(fromReader);
+            if (!revealed && cardRoot.isConnected) showAnswer(fromReader);
           });
-          return;
-        }
-        /* THE ONE GUARD, and it is here rather than on the button because Space and Enter reveal too and
-           three copies of a rule is two too many. `fromReader` is exactly the right test: the restore
-           line at the foot of `renderCard` re-opens an already-revealed card after a reload, a language
-           switch or an undo, and that call must never be refused. */
-        if (attemptOn && fromReader && !saidDunno &&
-            ![...cardRoot.querySelectorAll(ATTEMPT_SEL)].some((f) => f.value.trim())) {
-          const f = cardRoot.querySelector(ATTEMPT_SEL);
-          if (f) { try { f.focus({ preventScroll: true }); } catch (e2) { f.focus(); } }
           return;
         }
         revealed = true;
@@ -45302,20 +48008,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            is marked against its own kind of answer (see gradeArtFields). It hands back the TITLE alone,
            which is what the two readers below are about. */
         const qElNow = cardRoot.querySelector(".question");
-        const typedVals = cardArtSpec(c) ? gradeArtFields(qElNow, c) : gradeCloze(qElNow, c.answer);
+        const typedVals = choices ? [] : cardArtSpec(c) ? gradeArtFields(qElNow, c) : gradeCloze(qElNow, c.answer);
+        if (choices) revealStudyChoices(cardRoot, c, choices, picked);
         /* WHAT THEY TYPED, READ TWICE (see the block above gradeCloze). Once to decide whether this card
            was MISSED — which earns it the background's own defining sentence rather than the bare term —
            and once to see whether the guess was some other card's answer, which is a confusion rather
-           than a slip. Saying "I don't know" counts as a miss: it is the reader telling us so. */
-        const attempted = saidDunno || typedVals.some((v) => String(v || "").trim());
-        const missed = attempted && !typedVals.some((v) => answerNear(v, c));
-        if (fromReader) sfx(attempted && !missed && !saidDunno ? "reveal-right" : "reveal");
-        if (typedVals.length) noteConfusion(id, typedVals);
+           than a slip. */
+        const attempted = !!picked || typedVals.some((v) => String(v || "").trim());
+        const missed = picked ? picked !== id : attempted && !typedVals.some((v) => answerNear(v, c));
+        if (fromReader) sfx(attempted && !missed ? "reveal-right" : "reveal");
+        if (!c.derivativeSource) {
+          if (fromReader && !cram && picked && missed) recordConfusion(id, picked);
+          if (typedVals.length) noteConfusion(id, typedVals);
+        }
         cardMapReveal(cardRoot);   // the map may now name what it was shading — the shape and its name together
         cardArtReveal(cardRoot, c);   // …and an artwork may now be titled, credited and enlarged
         cardFlagReveal(cardRoot, c);  // …and a flag may now be credited and enlarged (see cardFlagReveal)
         cardDrawReveal(cardRoot, c);  // …and a draw card's flag EXISTS for the first time (see cardDrawReveal)
         const inner = root.querySelector("#revealInner");
+        const back = c.derivativeSource || c;
         inner.innerHTML = buildBack(c);
         /* WHAT THEY WROTE, PUT BESIDE THE ANSWER (see deckRecall). It goes at the TOP of the reveal, above
            the answer box, so the comparison is one glance rather than a scroll; the box it was typed into
@@ -45368,12 +48079,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         inner.querySelectorAll(".lt-go").forEach((b) =>
           b.addEventListener("click", () => openCardPeek(b.dataset.lt)));
         {
-          const eh = elabPromptHTML(c);
+          const eh = elabPromptHTML(back);
           const head = inner.querySelector(".bg-head");
           if (eh && head) { head.insertAdjacentHTML("beforebegin", eh); wireElabPrompt(inner); }
         }
         openLinks(inner);
-        processAbstract(inner, c);
+        processAbstract(inner, back);
         setupTooltips(inner);
         wireFootnotes(inner);   // number the in-prose markers and join them to the source list below
         wireSpeakControls(inner);   // a card type's read-aloud spans become real, focusable controls
@@ -45383,7 +48094,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            It goes HERE, after `buildBack`, and not beside `cardMapReveal` above: the locator window is
            part of the card's BACK, so up there the chip does not exist yet and the call found nothing —
            silently, since a card with no atlas window is the ordinary case and returns early too. */
-        cardAtlasDiscover(cardLocatorFront(c) ? cardRoot : inner, c);
+        cardAtlasDiscover(cardLocatorFront(back) ? cardRoot : inner, back);
         /* …and, if this deck's sheet asked for it, say the first of them without being pressed. The FIRST
            only: a type that marks several runs is asking for a control on each, not for a recital.
            An EXAMPLE sentence's speaker (`.uc-exsay`) is never the one: a vocabulary card whose headword
@@ -45408,14 +48119,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         inner.querySelectorAll(".tr-play").forEach((btn) =>
           btn.addEventListener("click", () => speak(btn.dataset.say, btn))
         );
-        wireTTS(inner, c);                                      // the Answer / Background section play buttons
+        wireTTS(inner, c);                                         // the Answer / Background section play buttons
         wireReadAloudMenu(inner.querySelector(".abstract"));    // select text in the background -> right-click -> Copy / Read aloud
         root.querySelector("#reveal").classList.add("show");
-        // auto read-aloud on reveal: the answer title (male EN) -> the Chinese (female ZH) -> the background (male EN)
-        if (ttsActive()) {
-          const seq = ttsPartsFor("answer", c).concat(ttsPartsFor("background", c, inner));
-          ttsSay(seq);
-        }
+        if (fromReader) ttsAutoRead("answer", c, inner);
 
         /* In a cram the intervals would be a promise the grade does not keep — nothing is scheduled — so each
            button says what it does to THIS run instead (see startCram). */
@@ -45430,41 +48137,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <button class="grade good" data-g="good"><span class="gl">Good</span><span class="gi">${gi("good")}</span><span class="gk">3</span></button>
               <button class="grade easy" data-g="easy"><span class="gl">Easy</span><span class="gi">${gi("easy")}</span><span class="gk">4</span></button>
             </div>
-            ${/* the phone's copy of Undo: the study bar is a scroll above a card that runs several screens,
-                  so on a phone the one way back from a misclicked grade was off screen at the moment it was
-                  wanted. CSS shows this only below 640px and hides the study bar's copy while the grade bar
-                  is up, so no card ever carries two. */""}
-            ${canUndo() ? '<button class="gb-undo" id="undoGradeBar" type="button" title="' + esc(undoLabel()) + ' (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg>Undo</button>' : ""}
           </div>`,
           (g) => doGrade(g)
         );
-        /* …and a reader who SAID they didn't know is shown which button that is. It is a suggestion and
-           not a submission: they may well recognise the answer the moment they see it, and grading for
-           them would be answering a question they were about to answer themselves. */
-        if (saidDunno) {
+        // Suggest Again only for a wrong choice. The reader still decides the grade.
+        if (picked && missed) {
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
-        const undoBarBtn = document.getElementById("undoGradeBar");
-        if (undoBarBtn) undoBarBtn.addEventListener("click", undoGrade);
         tourNotify("reveal");   // the walkthrough's "Your first card" step waits for exactly this
       }
 
-      // the summary's tallies for one answer (see `tally`) — the active time is the card's, as logReview counts it
-      function tallyGrade(g) {
-        tally.n++;
-        tally.ms += cardActiveNow();
-        // Keep the state before the first grade, even if an Again brings the card back.
-        // A newly learned card counts even when another lost its learned status.
-        if (!tally.cards[id]) tally.cards[id] = !isSeen(id) ? "new" : atCriterion(id) ? "learned" : "learning";
-        if (g === "again") { tally.again++; tally.misses[id] = (tally.misses[id] || 0) + 1; }
-      }
       function doGrade(g) {
         /* A CRAM GRADE WRITES NOTHING (see startCram). It returns before the undo snapshot, before grade()
            and before the Card of the day, so the only things that move are this closure's queue and the
            summary's in-memory tallies. Again goes to the back of the run; anything else takes the card out. */
         if (cram) {
-          tallyGrade(g);
+          cramTally.n++;
+          cramTally.ms += cardActiveNow();
+          cramTally.cards.add(id);
+          if (g === "again") {
+            cramTally.again++;
+            cramTally.misses[id] = (cramTally.misses[id] || 0) + 1;
+          }
           studiedThisSession++;
           queue.shift();
           if (g === "again") queue.push(id);
@@ -45478,10 +48173,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // snapshot BEFORE anything is written, and before the queue is shifted — the queue is half of what
         // an undo has to restore, since a learning step is requeued and a graduated card is not
         const snap = undoSnapshot(id);
+        const wasLearned = atCriterion(id);
         undoStack.push(snap);
         if (undoStack.length > UNDO_CAP) undoStack.shift();
-        tallyGrade(g);   // after the snapshot, so an undo takes this answer out of the summary too
-        const wasSeen = isSeen(id);
         /* How long this card took, measured from the moment its question was painted (`shownAt`). It is the
            reader's own thinking time, so a card revealed and left for lunch is CAPPED rather than counted —
            the cap lives in logReviewEntry, which is where the figure is stored and where the reason is. The
@@ -45492,8 +48186,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // …and the grade itself, so undoGrade can take it back out of the community pool without reading
         // the review row — which the log is allowed not to have (an old save, a pruned session)
         snap.g = g;
-        if (!wasSeen) studiedThisSession++;
-        else studiedThisSession++; // count every review as a study event for the session tally
+        studiedThisSession++;
         // grading the Card of the day is what adds it to the reader's daily review — reading it and walking
         // away does not, which is why this sits here and not in the tile's button
         if (params.scope.addTo === "cotd") cotdAdd(id);
@@ -45516,6 +48209,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               : "Its other " + res.buried + " cards are put off until tomorrow.");
           }
         }
+        queue = updateDerivativeQueue(queue, params.scope, id, wasLearned);
         studyRevealId = null;   // moving on: the next card (or a requeued step) opens at its question, unrevealed
         qIdx = null;            // …and picks a phrasing of its own rather than inheriting this card's
         // …and the time box, asked HERE rather than on a tick, so a session never closes mid-answer
@@ -45555,7 +48249,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const n = +e.key;
           const got = setCardFlag(id, n === 0 ? 0 : (cardFlag(id) === n ? 0 : n));
           toast(got ? FLAG_NAME(got) + " flag" : "Flag removed");
-          renderCard();   // repaints the bar with the colour on it; render() would un-reveal a revealed card
           return;
         }
         /* A CONTROL ON THE CARD OWNS ITS OWN Enter/Space (Aug 2026, found by test-a11y.js). Pressing Enter
@@ -45570,6 +48263,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const focusOwnsKey = !!(ae && ae !== document.body && !ae.classList.contains("blank-input") &&
           ae.matches && ae.matches('button, a[href], select, textarea, summary, [role="button"], [role="switch"], [contenteditable=""], [contenteditable="true"]'));
         if ((e.key === "Enter" || e.key === " ") && focusOwnsKey) return;
+        if (!revealed && choices) studyChoiceKey(cardRoot, e);
         /* `I` opens Card info — Anki's own key. It must come BEFORE the grade keys but after the typing
            guard: the cloze box takes focus as every card opens, so an unguarded letter key would open a
            panel instead of typing the letter, which is exactly the trap Ctrl+Z avoids one line up. */
@@ -45601,28 +48295,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // its source list stay visible in the new language rather than snapping back to the question — and the
       // same line is what brings a reloaded session back to a card that was already revealed
       if (studyRevealId === id) showAnswer();
+      else ttsAutoRead("question", c, cardRoot);
     }
 
-    /* THE SESSION SUMMARY (Nov 2026, on request), on the completion screen of every session and every cram:
-       the cards answered, the share NOT answered Again, the active time on them, and up to three cards with
-       the most Agains, each a link to its own read-only page. Drawn from `tally` alone, so nothing is
-       stored; a session that answered nothing (every card suspended, say) gets no summary. */
-    function sessionSummaryHTML() {
+    // Read the subject afresh at completion. A card counts once, but every
+    // attempt contributes to time, accuracy and the hardest cards.
+    function subjectToday() {
+      const today = todayStr();
+      const ids = targeted ? scopeAllIds(params.scope) : entryCardIds(entry);
+      const tally = { today, n: 0, again: 0, ms: 0, cards: new Set(), misses: {} };
+      for (const id of ids) {
+        const c = S.cards[id];
+        if (!c?.last || dayKey(c.last) !== today || tally.cards.has(id)) continue;
+        const [answers, misses, ms] = cardDayStats(id, c, today);
+        if (!answers) continue;
+        tally.cards.add(id);
+        tally.n += answers;
+        tally.again += misses;
+        tally.ms += ms;
+        if (misses) tally.misses[id] = misses;
+      }
+      return tally;
+    }
+
+    function sessionSummaryHTML(tally) {
       if (!tally.n) return "";
-      const cards = Object.keys(tally.cards).length;
+      const cards = tally.cards.size;
       const acc = Math.round(100 * (tally.n - tally.again) / tally.n);
       const hard = Object.keys(tally.misses)
         .sort((a, b) => tally.misses[b] - tally.misses[a])
         .slice(0, 3);
       const stat = (v, k) => '<div class="ss-stat"><b>' + esc(String(v)) + "</b><span>" + esc(k) + "</span></div>";
-      return '<div class="session-summary" aria-label="Session summary">' +
+      return '<div class="session-summary" aria-label="' + (cram ? "Cram summary" : "Today’s summary") + '">' +
         '<div class="ss-stats">' +
           stat(cards, cards === 1 ? "card reviewed" : "cards reviewed") +
           stat(acc + "%", "accuracy") +
           stat(fmtStudyTime(tally.ms), "time spent") +
         "</div>" +
         (hard.length
-          ? '<div class="ss-hard"><span class="ss-hard-label">Hardest this session</span><ol>' +
+          ? '<div class="ss-hard"><span class="ss-hard-label">' + (cram ? "Hardest this session" : "Hardest today") + '</span><ol>' +
               hard.map((cid) => '<li><a href="#card/' + encodeURIComponent(cid) + '" data-card="' + esc(cid) + '">' +
                 esc(cardTitle(cid, 60) || cid) + '</a><span class="ss-miss">' + tally.misses[cid] + " × Again</span></li>").join("") +
             "</ol></div>"
@@ -45630,54 +48341,73 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "</div>";
     }
 
-    function sessionProgHTML() {
+    function sessionProgHTML(tally) {
       if (!prog0) return "";
-      const summary = progressRow(prog0.e, false);
+      const summary = progressRow(prog0.e, false, tally);
       if (!summary) return "";
-      const decks = prog0.decks.map((id) => progressRow(id, true)).join("");
+      const decks = prog0.decks.map((id) => progressRow(id, true, tally)).join("");
       return '<div class="sc-progress">' + summary +
-        (decks ? '<div class="sc-decks" role="group" aria-label="Decks with progress this session">' + decks + '</div>' : "") +
+        (decks ? '<div class="sc-decks" role="group" aria-label="Decks studied today">' + decks + '</div>' : "") +
         '</div>';
     }
 
-    function progressRow(e, isDeck) {
+    function progressRow(e, isDeck, tally) {
       const ids = entryCardIds(e), total = ids.length;
       if (!total) return "";
-      let learned = 0, learning = 0, first = 0, newlyLearned = 0;
+      let studied = 0, learned = 0, first = 0, newlyLearned = 0, reviewed = 0;
       for (const id of ids) {
-        if (!isSeen(id)) continue;
-        const start = tally.cards[id];
+        const c = S.cards[id];
+        if (!c) continue;
+        studied++;
+        if (tally.cards.has(id)) reviewed++;
         if (atCriterion(id)) {
-          if (start && start !== "learned") newlyLearned++;
-          else learned++;
-        } else if (start === "new") first++;
-        else learning++;
+          learned++;
+          if (critDays(c).includes(tally.today)) newlyLearned++;
+        } else if (c.first === tally.today) first++;
       }
-      if (isDeck && !first && !newlyLearned) return "";
-      const studied = learned + newlyLearned + learning + first;
-      const title = adOwnTitle(e) || entryInfo(e).title;
-      const gain = [first ? "+" + first + " studied" : "", newlyLearned ? "+" + newlyLearned + " learned" : ""].filter(Boolean).join(" · ");
-      const parts = [
-        ["learn", "Previously learned", learned],
-        ["learn-new", "Learned this session", newlyLearned],
-        ["seen", "Still learning", learning],
-        ["seen-new", "First studied this session", first],
-        ["unseen", "Not yet studied", total - studied],
-      ].filter(([, , count]) => count);
-      // A single card can be narrower than a pixel. The key opens the same
-      // count without widening any segment of the bar.
-      const button = ([kind, label, count], inKey) => {
-        const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
-        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
-          esc(text) + '">' + (inKey ? label : "") + '</button>';
-      };
-      const segments = parts.map((part) => button(part, false)).join("");
-      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
-      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
-        '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
-          (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
-        '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
+      if (isDeck && !reviewed && !first && !newlyLearned) return "";
+
+      // Both the ring and the deck tracks measure coverage. Keep the breakdown
+      // on tap so even a one-card change has a full-sized target.
+      const fmt = (n) => n.toLocaleString("en-GB");
+      const title = esc(adOwnTitle(e) || entryInfo(e).title);
+      const share = 100 * studied / total;
+      const info = (text) => 'data-info="progress" aria-expanded="false" aria-description="' + esc(text) + '"';
+      const details = info(fmt(learned) + " learned · " + fmt(studied - learned) + " still learning · " + fmt(total - studied) + " not yet studied");
+      if (!isDeck) {
+        const percent = share > 0 && share < 1 ? "&lt;1%" : share > 99 && share < 100 ? "&gt;99%" : Math.round(share) + "%";
+        return `
+          <div class="sc-today">Today</div>
+          <div class="sc-metrics">
+            <button type="button" class="sc-new" ${info("Cards you studied for the first time today.")}>
+              <b>${fmt(first)}</b>New cards
+            </button>
+            <button type="button" class="sc-learned" ${info("A card counts as learned on the third separate day you recall it correctly without a miss.")}>
+              <b>${fmt(newlyLearned)}</b>Learned
+            </button>
+          </div>
+          <button type="button" class="sc-subject" ${details}>
+            <span class="sc-ring">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="36"/>
+                ${studied ? '<circle cx="40" cy="40" r="36" pathLength="100" stroke-dasharray="' + share + ' 100"/>' : ""}
+              </svg>
+              ${percent}
+            </span>
+            <span class="sc-coverage"><b>${title}</b><strong>${fmt(studied)}</strong> of ${fmt(total)} studied</span>
+          </button>`;
+      }
+
+      const gains = [
+        first ? '<span class="sc-new">' + plural(first, "new card", "new cards") + '</span>' : "",
+        newlyLearned ? '<span class="sc-learned">' + plural(newlyLearned, "card learned", "cards learned") + '</span>' : "",
+        !first && !newlyLearned ? '<span>' + plural(reviewed, "card reviewed", "cards reviewed") + '</span>' : "",
+      ].join("");
+      return `<button type="button" class="sc-prog" ${details}>
+        <span class="sc-prog-h"><span class="sc-prog-t">${title}</span><span class="sc-prog-n">${fmt(studied)} of ${fmt(total)}</span></span>
+        <span class="sc-prog-track" aria-hidden="true"><span style="width:${share}%"></span></span>
+        <span class="sc-prog-gain">${gains}</span>
+      </button>`;
     }
 
     function renderComplete(how) {
@@ -45691,73 +48421,71 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       hideWBTools();
       root.innerHTML = "";
       const card = document.createElement("div");
+      const tally = cramTally || subjectToday();
+      const count = tally.cards.size;
+      const title = targeted ? sess.where : adOwnTitle(entry) || entryInfo(entry).title;
+      const message = cram
+        ? "You reviewed " + plural(count, "card", "cards") + ". Nothing was scheduled — your reviews are where they were."
+        : "You reviewed " + plural(count, "card", "cards") + " in " + title + " today. Your progress is saved.";
       card.className = "placard";
       card.innerHTML = `
         <div class="big">${how && how.timeUp ? "⏱" : "✓"}</div>
         <h2>${how && how.timeUp ? "Time's up" : cram ? "Cram complete" : "Session complete"}</h2>
-        <p>You worked through ${studiedThisSession} card${studiedThisSession === 1 ? "" : "s"}${how && how.timeUp ? " in " + Math.round(boxMs / 60000) + " minutes" : ""}.${cram ? " Nothing was scheduled — your reviews are where they were." : " Your progress is saved."}</p>
-        ${sessionSummaryHTML()}
-        ${sessionProgHTML()}
+        <p>${esc(message)}</p>
+        ${sessionSummaryHTML(tally)}
+        ${sessionProgHTML(tally)}
         ${/* THREE EQUAL BUTTONS ON ONE LINE (Oct 2026, on request: "these three should be formatted more
               neatly"). They were a wrapping flex row, which on most widths put two on one line and the
               third alone under them. `.sc-actions` is a grid of equal columns, however many of the three
               are drawn, stacking to one column on a phone. */""}
         <div class="row sc-actions">
           <button class="btn" id="more">${cram ? "Cram again" : "Keep studying"}</button>
-          ${canUndo() ? '<button class="btn ghost" id="undoLast" title="${esc(undoLabel())}">Undo the last card</button>' : ""}
+          ${canUndo() ? `<button class="btn ghost" id="undoLast" title="${esc(undoLabel())}">Undo the last card</button>` : ""}
           <button class="btn ghost" id="home">Back home</button>
         </div>`;
-      /* …AND THE NEXT ROW DOWN THE LIST (Aug 2026, on request). A reader working through their active
-         decks in order had to go back to the home page between every one of them, which for four decks is
-         four round trips through a page they have already read. It sits BELOW the three above rather than
-         among them, as asked. It was a button naming the deck — "Continue with Spanish A1" — and is now
-         THE ROW ITSELF (Oct 2026, on request: "a banner of the next collection or deck displayed in the
-         active collections list"), drawn by adRowBannerHTML exactly as the home list draws it, under a
-         small "Continue with" label. It is drawn only when there is somewhere to go: see nextStudyRows,
-         which walks the rows the home page is showing and skips anything folded away, finished for the
-         day, or with no work left in it. EVERY SUCH ROW IS DRAWN, not the next alone (Oct 2026, on
-         request), stacked in the list's order from the row after this one. */
-      const nextRows = cram ? [] : nextStudyRows(scopeEntryId(params.scope));   // a cram is a detour, not a step down the list
-      if (nextRows.length) {
-        const nx = document.createElement("div");
-        nx.className = "sc-next";
-        nx.innerHTML = '<span class="sc-next-label">' + esc(t("Continue with")) + '</span>'
-          + '<div class="review-group sc-next-list"><div class="active-decks">' + nextRows.map(adRowBannerHTML).join("") + "</div></div>";
-        card.appendChild(nx);
-        /* …with its progress painted (Oct 2026, on a bug report: the row came out uncoloured). The fills are
-           sized by animateProgs after the home page renders, and this copy of the row never got that pass. */
-        animateProgs(nx);
-      }
       root.appendChild(card);
-      card.querySelector("#home").addEventListener("click", () =>
-        route("home")
-      );
+      const more = card.querySelector("#more"), home = card.querySelector("#home");
+      home.addEventListener("click", () => route("home"));
       // the last card of a session is exactly where a misclick is hardest to live with — the queue is empty
       // and there is no card left to press Undo on, so the way back sits here too
       { const ul = card.querySelector("#undoLast"); if (ul) ul.addEventListener("click", undoGrade); }
-      /* Keep studying after a spent box would otherwise end on the very first card, the clock having run
-         out before the button was pressed: the box is dropped rather than restarted, since a reader who
-         asked for ten minutes and then asked for more has plainly stopped counting. */
-      // (a fresh object without `_tally`, so the next session is summarised on its own; a cram deals again)
-      card.querySelector("#more").addEventListener("click", () => {
-        boxMs = 0; boxFrom = 0;
-        if (cram) { startCram(cram.entry); return; }
-        const next = Object.assign({}, params, { box: 0 });
-        delete next._tally; delete next._prog0;
-        route("study", next);
-      });
+      if (cram) more.addEventListener("click", () => startCram(cram.entry));
+      else {
+        const rows = activeDeckRowsHTML(activeEntryIds(), entry);
+        const nx = document.createElement("section");
+        nx.className = "banners sc-next";
+        nx.innerHTML = `<div class="review-group has-active sc-next-list">
+          <div class="rv-sec-h"><h2 class="rv-sec-l sc-next-label">Continue with</h2></div>
+          <div class="active-decks">${rows}</div>
+        </div>`;
+        const list = nx.querySelector(".active-decks");
+        const go = (id) => route("study", { scope: entryScope(id) });
+        const updateNext = () => {
+          const id = nextStudyRow(list, entry);
+          more.hidden = !id;
+          more.title = id ? "Continue with " + (adOwnTitle(id) || entryInfo(id).title) : "";
+          home.classList.toggle("ghost", !!id);
+          more.onclick = id ? () => go(id) : null;
+        };
+        if (rows) {
+          root.appendChild(nx);
+          adSyncFold(list);
+          wireDeckFolds(list, updateNext);
+          list.querySelectorAll("[data-review]").forEach((row) => {
+            row.addEventListener("click", () => go(row.dataset.review));
+            row.addEventListener("keydown", (e) => {
+              if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(row.dataset.review); }
+            });
+          });
+          animateProgs(list);
+        }
+        updateNext();
+      }
       // the summary's hardest cards open at their own address, which is read-only (see PAGES.card)
       card.querySelectorAll(".ss-hard a[data-card]").forEach((a) => a.addEventListener("click", (e) => {
         e.preventDefault();
         route("card", { id: a.dataset.card });
       }));
-      // the scope a row is tapped with on the home page, which is the one place that decides what a row
-      // means: a community deck, a subdeck and a direction all ride in on the same entry id
-      card.querySelectorAll(".sc-next [data-review]").forEach((nb) => {
-        const go = () => route("study", { scope: entryScope(nb.dataset.review) });
-        nb.addEventListener("click", go);
-        nb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
-      });
     }
   };
 
@@ -45779,7 +48507,100 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return html;
   }
 
-  // Prepare the rendered Background: bold only the answer term (the first bold), then
+  /* Cards and glossary entries use the same names. Do this before auto-linking so a full
+     name is never broken up by links to its parts. Keep the seen set across a book quote. */
+  function boldBackgroundNames(paragraphs, key, title, scope) {
+    if (!paragraphs.length || !title) return;
+    const first = paragraphs[0].querySelector("b, strong");
+    if (first && !first.classList.contains("ans-term")) {
+      first.classList.add("ans-term");
+      if (paragraphs[0].hasAttribute("data-rich")) first.dataset.autoClass = "1";
+    }
+    const names = new Set([title, title.replace(/\s*\([^)]*\)\s*$/, "").trim()]);
+    if (key) {
+      names.add(glossTitle(key));
+      if (!isDeckGlossKey(key)) names.add(glossKeyTitle(key));
+      const index = glossIndexFor(scope);
+      for (const alias of glossSourcesFor(scope).A[key] || []) {
+        // Some aliases name one member of a pair. Keep that person's own glossary link
+        // (e.g. Gaius Marius on Sulla's card, which also matches Marius_and_Sulla).
+        const owner = index.byAnySurface[alias.toLowerCase()];
+        if (!owner || owner === key || glossKeyTitle(owner).toLowerCase() !== alias.toLowerCase()) names.add(alias);
+      }
+    }
+    // A name introduced directly after the subject need not be a site-wide linking alias
+    // (e.g. two emperors can have the same full Roman name).
+    const opening = paragraphs[0].textContent.trim().replace(/^(?:The|An?) /i, "");
+    const subject = first ? first.textContent : title;
+    if (opening.toLowerCase().startsWith(subject.toLowerCase())) {
+      const extra = /^, (?:in full|born|also called|often called|also known as|better known as|whose full name was) (\p{Lu}[\p{L}\p{M}’'-]*(?: (?:of |the )?\p{Lu}[\p{L}\p{M}’'-]*)*)(?=,| in | on | was | is |\.|$)/u.exec(opening.slice(subject.length));
+      if (extra) names.add(extra[1]);
+    }
+    const seen = new Set();
+    function remember(name) {
+      const lower = name.toLowerCase();
+      seen.add(lower);
+      pluralForms(lower).forEach((p) => seen.add(p));
+      // A repeated surname or a singular/plural variation is not another name.
+      for (const n of names) {
+        const part = n.toLowerCase();
+        if ((" " + lower + " ").includes(" " + part + " ") || pluralForms(part).includes(lower)) seen.add(part);
+      }
+    }
+    if (first) remember(first.textContent.trim());
+    const forms = [...names].filter(Boolean).sort((a, b) => b.length - a.length);
+    if (forms.every((n) => seen.has(n.toLowerCase()))) return;
+    const exact = new Set(forms.filter(isProperCS).map((n) => n.toLowerCase()));
+    const pattern = forms.map((s) => s.replace(/[.*+?^$()|[\]\\{}]/g, "\\$&")).join("|");
+    const rx = new RegExp("(?<![\\p{L}\\p{M}\\p{N}_])(?:" + pattern + ")(?![\\p{L}\\p{M}\\p{N}_])", "giu");
+    for (const p of paragraphs) {
+      const walk = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+      const hits = [];
+      let node;
+      while ((node = walk.nextNode())) {
+        if (node.parentElement.closest("a, .ttip, b, strong, sup, .verbatim, .ans-term")) continue;
+        for (const m of node.data.matchAll(rx)) {
+          const term = m[0];
+          if (seen.has(term.toLowerCase()) || (exact.has(term.toLowerCase()) && !names.has(term))) continue;
+          hits.push({ node, start: m.index, end: m.index + term.length });
+          remember(term);
+        }
+      }
+      // Work backwards so splitting a text node leaves the earlier offsets valid.
+      for (const hit of hits.reverse()) {
+        const range = document.createRange();
+        range.setStart(hit.node, hit.start);
+        range.setEnd(hit.node, hit.end);
+        const b = document.createElement("b");
+        b.className = "ans-term";
+        if (p.hasAttribute("data-rich")) b.dataset.auto = "1";
+        range.surroundContents(b);
+      }
+    }
+  }
+
+  // The reader and the live editor must mark the same names before looking up glossary links.
+  function formatBackground(absAll, card, scope, off) {
+    const absTaken = off ? off.slice() : [];
+    const G = glossSourcesFor(scope).G;
+    absAll.forEach((abs) => {
+      abs.querySelectorAll(".ttip").forEach((el) => {
+        const k = el.getAttribute("data-k");
+        // The eager glossary carries empty values until its definitions load.
+        if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(...el.childNodes);
+      });
+      abs.normalize();
+    });
+    const answer = card && (card.answerText || card.answer);
+    const key = answer && glossIndexFor(scope).byAnySurface[answer.trim().toLowerCase()];
+    boldBackgroundNames(absAll, key, answer, scope);
+    absAll.forEach((abs) => {
+      autoLinkGlossary(abs, answer, absTaken, scope, card && card.id);
+      abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
+    });
+  }
+
+  // Prepare the rendered Background: mark the answer and its other names, then
   // auto-link glossary terms (first occurrence each; never the answer term). Auto-generated
   // links (data-auto) are unwrapped so they can be re-derived; hand-added links the editor
   // placed (no data-auto) are kept, except any pointing at a term that no longer exists.
@@ -45794,23 +48615,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        still linked at its FIRST occurrence across both: what the first paragraph linked is passed on to
        the second as already taken. The quotation itself is left alone (it is verbatim). */
     const absAll = Array.from(container.querySelectorAll(".abstract"));
-    const absTaken = off ? off.slice() : [];
-    absAll.forEach((abs, i) => {
-      if (i === 0) {
-        const first = abs.querySelector("b, strong");
-        if (first) first.classList.add("ans-term");
-      }
-      const G = glossSourcesFor(scope).G;
-      abs.querySelectorAll(".ttip").forEach((el) => {
-        const k = el.getAttribute("data-k");
-        // `k in G`, never `G[k]`: the eager glossary.js carries every key with an EMPTY text until the lazy
-        // glossary-extra.js lands, so a truthiness test unwrapped every hand-added link (docs/eager-path.md)
-        if (el.hasAttribute("data-auto") || !k || !(k in G)) el.replaceWith(document.createTextNode(el.textContent));
-      });
-      abs.normalize();
-      autoLinkGlossary(abs, card && card.answer, absTaken, scope, card && card.id);
-      abs.querySelectorAll(".ttip[data-k]").forEach((sp) => absTaken.push(sp.getAttribute("data-k")));
-    });
+    formatBackground(absAll, card, scope, off);
     /* THE "THINK IT THROUGH" ANSWERS LINK THEIR TERMS TOO (Sep 2026, on request: "add gloss links in the
        Think It Through sections"). Those answers are the card's own cited prose written out in a
        sentence or two, so they name exactly the terms the background names — and a reader met one of
@@ -45857,7 +48662,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       input.className = "blank-input";
       input.autocomplete = "off"; input.autocapitalize = "off"; input.spellcheck = false;
       input.setAttribute("autocorrect", "off");
-      input.setAttribute("aria-label", "Type the missing term");
+      input.setAttribute("aria-label", qEl.querySelector(".fact-term") ? "Type the missing fact" :
+        qEl.querySelector(".date-term") ? "Type the missing date" : "Type the missing term");
       const sizer = document.createElement("span");
       sizer.className = "blank-sizer";
       sizer.setAttribute("aria-hidden", "true");
@@ -45898,7 +48704,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       typedOut.push(typed);
       const out = document.createElement("span");
       out.className = "blank-graded";
-      if (!typed) {
+      if (qEl.querySelector(".date-term")) {
+        out.classList.add("choice-answer");
+        if (typed.trim()) {
+          const key = qEl.querySelector(".fact-term") ? factKey : worldDateKey;
+          if (key(typed) === key(ans)) out.classList.add("ch-ok");
+          else {
+            const wrong = document.createElement("del");
+            wrong.className = "ch-bad";
+            wrong.textContent = typed + " ";
+            out.appendChild(wrong);
+          }
+        }
+        out.appendChild(document.createTextNode(ans));
+      } else if (!typed) {
         out.classList.add("empty");
         out.textContent = ans || "—"; // nothing typed: just fill in the correct term
       } else {
@@ -45941,6 +48760,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   };
   const cardAnswerNorm = (c) => normAnswer(c && (c.answerText || c.answer || ""));
   function answerNear(typedVal, c) {
+    if (c?.derivative?.kind) return factKey(typedVal) === factKey(spellText(c.answer, spellSystem() === "en-US"));
+    if (c?.derivative) return worldDateKey(typedVal) === worldDateKey(c.answer);
     const a = normAnswer(typedVal); if (!a) return false;
     const b = cardAnswerNorm(c); if (!b) return false;
     return a === b || (b.length >= 6 && nearMiss(a, b));
@@ -45968,17 +48789,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (answerNear(v, me)) return;                 // they were right: nothing to record
       const other = idx.get(k);
       if (!other || other === id) return;            // not another card's answer: an ordinary miss
-      if (cardCollectionRoot(id) !== cardCollectionRoot(other)) return;   // two subjects, not one confusion
-      if (!S.confused) S.confused = {};
-      const key = id < other ? id + "|" + other : other + "|" + id;
-      S.confused[key] = (S.confused[key] || 0) + 1;
-      // bounded: keep the pairs that have actually happened most, drop the long tail of one-offs
-      const keys = Object.keys(S.confused);
-      if (keys.length > CONFUSE_CAP) {
-        keys.sort((a, b) => S.confused[a] - S.confused[b]);
-        keys.slice(0, keys.length - CONFUSE_CAP).forEach((k2) => { delete S.confused[k2]; });
-      }
+      recordConfusion(id, other);
     });
+  }
+  // A selected option already identifies the other card, even when two terms differ by one letter.
+  function recordConfusion(id, other) {
+    if (cardCollectionRoot(id) !== cardCollectionRoot(other)) return;
+    if (!S.confused) S.confused = {};
+    const key = id < other ? id + "|" + other : other + "|" + id;
+    S.confused[key] = (S.confused[key] || 0) + 1;
+    // bounded: keep the pairs that have actually happened most, drop the long tail of one-offs
+    const keys = Object.keys(S.confused);
+    if (keys.length > CONFUSE_CAP) {
+      keys.sort((a, b) => S.confused[a] - S.confused[b]);
+      keys.slice(0, keys.length - CONFUSE_CAP).forEach((k2) => { delete S.confused[k2]; });
+    }
   }
   // the pairs worth drilling, most-confused first — used by the home page's row and the deck stats
   const CONFUSE_MIN = 2;
@@ -46069,16 +48894,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = c && typeof c.difficulty === "number" ? c.difficulty : 0;
     return SRC_TARGET_BY_DIFFICULTY[n] || SRC_TARGET;
   }
-  /* The same bar for a curated GLOSSARY term, and lower for a reason: a description is three sentences
-     where a card's abstract is ten, so two works behind it is a full apparatus rather than a token one.
-     Read out of here by .claude/gloss-source-audit.js and .claude/add-sources.js, exactly as SRC_TARGET
-     is, so this file and the scripts can never disagree about what the bar is. docs/glossary-citation-plan.md
-     is the work of bringing the 333 terms up to it. */
-  const GLOSS_SRC_TARGET = 2;
-  /* And the same bar for an ARTEFACT (Aug 2026, on request: "all artefacts use at least three source
-     citations for their info paragraphs"). Three sits between the glossary's two and a card's five for the
-     reason those two numbers differ from each other — a description of five sentences is longer than a
-     term's three and shorter than a card's ten. Read out of here by .claude/add-artefacts.js and
+  // Shared by the glossary editor, statistics and the offline authoring and review tools.
+  const GLOSS_SRC_TARGET = 3;
+  /* Artefacts have their own minimum. Read out of here by .claude/add-artefacts.js and
      .claude/add-artefact-sources.js by slicing this file, exactly as the other two are, so a bar can never
      be raised in one place and left standing in another. Unlike SRC_TARGET this one is a REFUSAL rather
      than a target the editor reports against: the artefact pool was cited in one pass rather than backfilled
@@ -46323,6 +49141,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       a.target = "_blank"; a.rel = "noopener noreferrer";
       return a;
     }, true);
+    // Mark editorial expansions in quoted titles. Keep the original citations and URLs intact.
+    replaceInSrcText(li, /\b(\d+(?:\.\d+)?)\s*([bgmk]ya)\b/gi, ([, n, unit]) => {
+      const scale = DEEP_MAG[unit.toLowerCase()];
+      return document.createTextNode(scale === 1e3 ? "[" + yearsAgo(Math.round(+n * scale)) + "]"
+        : n + (scale === 1e6 ? " [million years ago]" : " [billion years ago]"));
+    }, true);
     replaceInSrcText(li, SRC_ACCESS_RX, (m) => {
       const meta = SRC_ACCESS[m[1]];
       const el = document.createElement("span");
@@ -46398,7 +49222,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     const cs = getComputedStyle(document.documentElement);
     const bar = (v) => parseFloat(cs.getPropertyValue(v)) || 0;
-    const top = bar("--bar-h"), bottom = window.innerHeight - bar("--tabbar-h");
+    const previewBar = item.closest(".sample-page")?.querySelector(".smp-acts");
+    const top = bar("--bar-h"), bottom = window.innerHeight - bar("--tabbar-h") - (previewBar?.offsetHeight || 0);
     if (r.top >= top + pad && r.bottom <= bottom - pad) return;
     const band = bottom - top;
     const want = r.height > band - pad * 2
@@ -46408,6 +49233,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function openFootnote(note, item) {
     if (!item) return;
+    // Answer citations in a preview also need the outer details panel open.
+    const details = item.closest(".smp-more");
+    if (details) details.open = true;
     /* Expand the fold WITHOUT its animation before measuring anything. `.src-collapse` opens over .38s
        (grid-template-rows 0fr → 1fr), so a scroll issued in the same tick — as this did — is computed
        against a list that is still zero pixels tall, and stops short by however tall the list was about
@@ -47075,7 +49903,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : spec.dot
       ? "An interactive globe with one " + what + " shaded and a dot marking a " + dotWhat + " in it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + dotWhat + " is it?"
       : "An interactive globe with one " + what + " shaded. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?";
-    return '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
+    const clue = spec.def.past ? "The shading shows the state at its greatest extent."
+      : spec.dot ? "The marker shows the " + dotWhat + " to identify. The shading shows its " + what + "."
+      : "The shading outlines the " + what + " to identify.";
+    return mapCaptionHTML(clue) + '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
       (spec.dot ? ' data-map-dot="' + esc(spec.dot) + '"' : "") +
       (spec.zoom ? ' data-map-zoom="' + spec.zoom + '"' : "") +
       // the card, so its window can draw the collection's studied places (locatorSiblings) — NOT `data-map-card`, which makes a window a locator
@@ -47224,7 +50055,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { get S() { return S; }, study: atlas2StudyHost(), sanitizeHTML, PAGES, CARDS, CARD_BY_ID, CARD_MAP_LAYERS, CMAP_ANCHOR, CMAP_DEG, CMAP_HIRES, CMAP_LAYER_HIRES, CMAP_SEG, CMAP_SUBDIV, CMAP_ZLOC, CMAP_ZMAX, CMAP_ZMIN, DATA_BUNDLES, TINT_SEL, TINT_LATE, TINT_THIRD, TINT_AREA1, TINT_AREA2, GAME_MAX_DIFFICULTY,
       cardCollectionRoot, cardLocator, cardMapSpec, cardMapKeys, cardSpanYears, cardWar, cardWarYears, ensureData, gameCapFirst, locatorSiblings, paintSwords, ringsBBox, sectionOf, wrapLon,
       availableCardIdSet, cardDifficulty, cardDifficultyRank, checkAchievements, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, save, seededShuffle, sfx, unitSystem, gameProgress, setGameProgress,
-      todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
+      lightMode, todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine, dailyRun, gamePlayedToday, dailyNextHTML, dailyAchievements };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
   }
   PAGES.findit2 = function (root) {
     root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five places</strong></div>';
@@ -47268,30 +50099,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return cardDrawSpec(c) ? q + cardDrawHTML() : q;
   }
 
-  /* ---------- the figures box (Aug 2026, with map cards) ----------
-     `facts: [[label, value], …]` — the numbers worth having beside the answer term: a state's capital, its
-     population, its area, when it joined the Union. It sits under the date line, inside the answer block.
-
-     IT IS NOT THE DATE LINE, and reusing that field was tried and is wrong twice over: `isDateList` holds
-     it to four rows and demands a number in every labelled one, so "Capital · Sacramento" cannot go in it
-     at all — and a date line is dates, which is a different question from figures. So the two are separate
-     and both render: dates in `.dt`, figures here.
-
-     The values are PLAIN TEXT and escaped. Nothing in a figures box wants markup, and escaping is what
-     lets the box be filled from a statistical source without thinking about it. Metric first with the
-     imperial in brackets, like all Folio prose — `unitizeTree` walks these text nodes with the rest, so a
-     reader who has chosen imperial gets it here too, free. */
-  const CARD_FACTS_MAX = 8;
+  // The authored figures feed derivative questions and the artwork
+  // answer fields. No display limit should drop a question.
   function cardFacts(c) {
     const f = c && c.facts;
     if (!Array.isArray(f)) return [];
-    return f.filter((r) => Array.isArray(r) && String(r[0] || "").trim() && String(r[1] || "").trim()).slice(0, CARD_FACTS_MAX);
-  }
-  function cardFactsHTML(c) {
-    const rows = cardFacts(c);
-    if (!rows.length) return "";
-    return '<div class="card-facts">' + rows.map((r) =>
-      '<div class="cf-tile"><span class="cf-k">' + esc(r[0]) + '</span><span class="cf-v">' + esc(r[1]) + "</span></div>").join("") + "</div>";
+    return f.filter((r) => Array.isArray(r) && String(r[0] || "").trim() && String(r[1] || "").trim());
   }
 
   /* ---------- ARTWORK CARDS: the picture is the whole question (Sep 2026, on request) ----------
@@ -47302,10 +50115,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the card, its own metadata held back, and typed answers graded separately. See
      docs/art-card-plan.md, which specifies it in full.
 
-     THE ASKED FIELDS ARE THREE, AND WHERE THE WORK IS NOW IS THE FOURTH THING THE CARD SAYS RATHER THAN
-     ASKS — "remove the 'where is it now' from the question but ensure it's mentioned on the answer side"
-     (Sep 2026, on request). It is still required of every card and still printed, in the figures grid on
-     the reveal; what it no longer has is a box to type it into. See ART_FIELDS.
+     The artwork itself asks for title, artist and date. Location and
+     other recorded facts are available as derivative questions.
 
      `artwork: true` says THE PICTURE IS THIS CARD'S OWN SUBJECT, which is the whole of what the flag
      means and is why it is a flag rather than an inference from `image`: an ordinary card's picture
@@ -47353,17 +50164,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      would go on accepting the Louvre, and nothing on the page could say so. Derived, the grid and the
      grading are arithmetically incapable of disagreeing.
 
-     WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED (Sep 2026, on request). It was the fourth field and is
-     now none: `location` is still derived here, still REQUIRED by `add-card.js`, and still printed on
-     the answer side by `cardFactsHTML` — which reads `facts` directly, so the row a reader sees is the
-     row this function is matching. What changed is only that there is no longer a box to type it into.
-     So it stays out of `ART_FIELDS` and nothing else moves; asking for it again is one line back.
-
      WHAT MAKES READING THE GRID SAFE IS THAT THE LABELS ARE DECLARED AND CHECKED. Reading a row out of a
      free-text grid by matching its label is brittle exactly where the label is a matter of taste, so the
      accepted labels are these two tables and nothing else, and `add-card.js` REFUSES an artwork card
      whose grid has no row matching each — so a card cannot ship with an unaskable Artist or an unstated
-     location and look perfectly finished. Extra rows (Medium, Size) are furniture and are not asked for.
+     location and look perfectly finished. Extra rows (Medium, Size) are practised separately.
 
      THE DATE COMES OFF THE DATE LINE, which is the field that already carries it AND that `cardStartYear`
      reads to file the card in the collection's chronological running order. A `Date` row in the grid
@@ -47904,8 +50709,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      THE PROMPT NAMES THE COUNTRY AND CARRIES NO CLOZE BLANK, which is the one place this format departs
      from every other card on the site. There is nothing to type: the answer is a drawing, and the reader
      grades it themselves on the four buttons the grade bar already has — which is what self-assessment on
-     this site has always been, so the format needs no marking of its own. `ATTEMPT_SEL` finds no field,
-     so the "Answer before revealing" policy correctly stands down rather than locking the card shut.
+     this site has always been, so the format needs no marking of its own.
 
      THE `src` IS INJECTED AT THE REVEAL AND IS NOT IN THE MARKUP BEFORE IT. Two reasons, and the second
      is the bigger one: a picture present and hidden is a picture the browser may still fetch, so 229
@@ -48474,7 +51278,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      claim about it — that this is where the thing is, when the thing is a line or an area.
 
      So a locator declares its KIND, and the kind decides the mark:
-       point   (default) the gold dot, unchanged — a site, a building, a city, a cave
+       point   (default) a red dot — a site, a building, a city, a cave
        battle  crossed swords, because a battle happened at a place rather than being one
        river   the river itself, traced out of `rivers.js` and drawn in the answer's gold
        range   small black triangles walked along `spine`, which is how a map has always drawn mountains
@@ -48584,11 +51388,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        drawn as a named dot beside the card's own — for a card that is about two sites at once. The coordinates are fetched like `at`, never typed. */
     const also = Array.isArray(l.also) ? l.also.map((a) => {
       const p = a && Array.isArray(a.at) ? [Number(a.at[0]), Number(a.at[1])] : null;
-      /* `role` (2026-11-18, on request: "all cards about specific individuals should have at least two locations highlighted: their birth location and death location … the state they
-         ruled … including its capital with a square icon"): "birth" | "death" | "capital" draws the place in the card's own gold — a capital as the square; an entry with no role keeps the
-         red sibling dot it always had. `label: true` (eg-004's Two Lands) is a region's NAME alone, italic, with no mark. */
-      /* …and "site" (2026-12-12, on request, wh-001: "ensure the Lomekwi dot is golden highlighted rather than just red"): a place of the card's own
-         subject that is neither a person's nor a ruler's — a find site — drawn as the gold dot a birth place is. */
+      /* A role gives the place a larger red mark and a caption. A capital uses a square.
+         `label: true` (eg-004's Two Lands) draws just the region's italic name. */
       const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
       /* `peak: true` (2026-12-17, on request, rm-327: "red dots (or a triangle for Vesuvius)"): a mountain among the card's places, drawn as the
          siblings' red peak triangle instead of the red dot (atlas-windows.js reads it where it sorts the `also` places). */
@@ -48682,7 +51483,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* ---------- THE MEMBERS OF AN ORGANISATION OF STATES (`card.members`; Oct 2026, on request) ----------
      `members: { name, note, keys: [...], at: [lon, lat], atName }` — the League of Nations' window shades
      every country that was ever in the League. Its window is the locator's (`cardLocatorHTML`), with the
-     member countries as `data-map-key` targets in the selection gold and a gold dot at the seat (`at`).
+     member countries as `data-map-key` targets in the selection gold and a red marker at the seat (`at`).
      THE KEYS ARE PRESENT-DAY COUNTRIES of the window's `world` layer, because the window draws today's map:
      a former member is shaded as the countries that now hold its land (Czechoslovakia as Czechia and
      Slovakia), and the key under the map says so in words (`note`). A key the layer does not carry makes
@@ -48936,13 +51737,76 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const l = cardLocator(c);
     return l && l.ask && !cardWar(c) && !cardMembers(c) ? l : null;
   }
+  // Captions live outside the canvas so they survive a slow or unavailable map. On a
+  // question the caption describes the clue without naming the answer.
+  function mapCaptionHTML(text) {
+    return '<div class="mc-caption">' + esc(text) + '</div>';
+  }
+
+  // An authored note can explain a whole set of sites together. Otherwise use the
+  // places' roles and the card's own facts. Never assume a person's first pin is
+  // their birthplace, or that a find spot is where an object was made.
+  function locatorCaptionHTML(c, l, m) {
+    if (!l) {
+      if (m && m.atName) return mapCaptionHTML(m.atName + (m.label ? " marks a seat of government." : " marks the organisation’s headquarters."));
+      return "";   // The existing group or war key explains the shading.
+    }
+    const swatch = l.area ? cardWarSwatch(TINT_SEL) : "";
+    const body = l.note ? sanitizeHTML(l.note) : locatorFacts(c, l);
+    return '<div class="mc-caption loc-key">' + swatch + body + '</div>';
+  }
+
+  function locatorFacts(c, l) {
+    const subject = stripHtml(c.answerText || c.answer);
+    const kind = (c.tags || [])[0];
+    const roles = { birth: "birthplace", death: "place of death", capital: "capital", site: "site" };
+    const rows = dateLineRows(c);
+    const words = (s) => " " + searchNorm(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+    const marked = (name, why) => "<b>" + esc(name) + "</b> (" + esc(why) + ")";
+    const describe = (p) => {
+      if (p.role) return marked(p.name, roles[p.role]);
+      if (p !== l && p.label) return marked(p.name, "surrounding region");
+      if (p.peak) return marked(p.name, "nearby summit");
+      if (p.kind === "battle" || (p === l && kind === "battle")) return marked(p.name, "battle site");
+      if (p.kind === "region" && p.area) return marked(p.name, "approximate extent");
+      if (p.kind === "wall") return marked(p.name, "course of the wall");
+      if (p.kind === "river") return marked(p.name, "river course");
+      if (p.kind === "range") return marked(p.name, "mountain range");
+      if (p.kind === "route") return marked(p.name, "route");
+
+      // Keep qualifications such as “near”, alternative birthplaces and disputed
+      // dates intact. Never use a partial word (Ur in Uruk) as evidence.
+      const name = words(p.name);
+      const matches = (text) => words(text).includes(name);
+      const row = name !== words(subject) && rows.find((r) => matches(r.value));
+      if (row) {
+        const role = roles[row.label.toLowerCase()];
+        if (role && role !== "site" && !/\b(near|or|possibly|probably|unknown|uncertain|disputed|perhaps)\b|\?/i.test(row.value)) return marked(p.name, role);
+        return "<b>" + esc(row.label) + "</b> — " + esc(row.value);
+      }
+      // A brief sentence can explain a connection that has no structured role.
+      const prose = String(c.abstract || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/\s+/g, " ");
+      const line = prose.split(/(?<=[.!?])\s+(?=\p{Lu})/u).find((s) =>
+        s.length <= 180 && /[.!?]$/.test(s) && matches(s));
+      if (line) return esc(line);
+      if (p.within) return marked(p.name, "in " + p.within);
+      if (name === words(subject)) return "The map shows the location of <b>" + esc(p.name) + "</b>.";
+      if (kind === "fossil" || kind === "hominin") return marked(p.name, "find site");
+      if (kind === "city" || kind === "building" || kind === "monument") return marked(p.name, "site of " + subject);
+      if (kind === "war") return marked(p.name, "theatre of fighting");
+      return marked(p.name, "setting for " + subject);
+    };
+    return [l, ...l.also].filter((p) => p.name).map(describe).join(" · ");
+  }
+
   const LOC_ASK_WHAT = { river: "river", range: "mountain range" };
   function cardLocatorHTML(c, front) {
     if (!front && cardLocatorFront(c)) return "";   // its window is the question (cardFrontHTML)
     if (front) {
       const lf = cardLocatorFront(c); if (!lf) return "";
       const what = LOC_ASK_WHAT[lf.kind] || "place";
-      return cardLocatorWindowHTML(c, lf, null, null, "map-front",
+      return mapCaptionHTML("The highlighted " + what + " is the one to identify.") +
+        cardLocatorWindowHTML(c, lf, null, null, "map-front",
         "An interactive globe with one " + what + " marked on it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?", false);
     }
     /* `members.overWar` (2026-11-26, on request, gr-521: "Remove the atlas map, I dislike the way it looks. Then rebuild it in our
@@ -48972,7 +51836,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
       cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) + (!w && !m && l && l.modern ? '<div class="war-key members-key"><span class="wk-side wk-note wk-borders"><span class="wk-role">Present-day borders</span></span></div>' : "") +
-      (!w && !m && l && l.note ? '<div class="war-key members-key loc-key"><span class="wk-side wk-sel">' + (l.area ? cardWarSwatch(TINT_SEL) : "") + '<span class="wk-role">' + sanitizeHTML(l.note) + "</span></span></div>" : "") +   // a shaded locator's line opens on the gold swatch the other legends use (2026-12-12, on request)
+      locatorCaptionHTML(c, l, m) +
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
   }
@@ -49212,16 +52076,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return o ? Object.assign({}, r, { nums: o.filter((x) => x >= 1 && x <= n), how: "set" }) : r;
     });
   }
-  // the date line as the card back prints it: each row's value closed by its markers (wireFootnotes numbers them)
-  function dateLineCitedHTML(c) {
-    const html = String((c && c.answerDate) || "");
-    if (!html || html.indexOf('<sup class="fn"') >= 0) return html;
-    const cites = dateLineRowCites(c, html);
-    let i = 0;
-    return html.replace(/(<span class="dt-k">[^<]*<\/span>\s*<span class="dt-v">[\s\S]*?)(<\/span>)/g, (all, head, close) => {
-      const r = cites[i++];
-      return r && r.nums.length ? head + r.nums.map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("") + close : all;
-    });
+  // Keep the tested fact's own source links on the derivative answer.
+  // Figures and design clues have no date-line citations.
+  function derivativeCitesHTML(c, question) {
+    if (question?.citeIndex == null) return "";
+    const row = dateLineRowCites(c, c.answerDate)[question.citeIndex];
+    return row ? row.nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("") : "";
   }
   /* ---------- END DATE LINE CITATIONS ---------- */
   /* The card's KIND for the answer box's ledger: the first tag where it is a kind, or the second where it narrows
@@ -49250,7 +52110,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ANS_KIND_ICONS[k] + "</svg>";
   }
   function buildBack(c) {
-    c = cardFillExtra(c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
+    // Derivative questions keep the original notes, citations and background.
+    const question = c.derivative, derivativeAnswer = question ? c.answer : "";
+    c = cardFillExtra(c.derivativeSource || c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
     // a community card can carry citations and the fold is not the template's to reinvent
     const typed = cardTypeSideHTML(c, "back");
@@ -49261,52 +52123,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (typed != null) return typed + sourcesHTML(cardSourcesShown(c)) + cardReportHTML(c);
     let html = "";
     if (c.answer) {
-      /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
-         header over the figures). The right of the box was empty on most cards, so it becomes the number
-         section's own panel behind a hairline, and beside the ANSWER label the card's KIND (read off its tags,
-         see answerKindOf). A card with no data section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
-         owns the right, and the date line stays under its term. */
-      const factsHTML = cardFactsHTML(c);
-      const kind = answerKindOf(c);
-      const dated = !!String(c.answerDate || "").trim();
-      /* The data section never names the kind or counts the sources (2026-12-14, on request): the panel is
-         the date line's alone, so a card with none has no panel and its term takes the whole box. */
-      const ledger = !factsHTML && dated;
-      /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
-         request), whether or not the card has a data section. */
-      const kindHTML = !factsHTML && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
+      // Keep the source data in the catalogue and editor. Both the
+      // original and derivative cards reveal just the answer being studied.
+      const kind = !question && answerKindOf(c);
+      const kindHTML = kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
       const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
-      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
+      html += '<div class="answer"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
-      const flagHTML = answerFlagHTML(c);
+      const flagHTML = question && derivativeCollection(c.id)?.id !== "flags" ? "" : answerFlagHTML(c);
       /* …EXCEPT WHERE THE LOWER-CASE FIRST LETTER IS THE TERM ITSELF (Sep 2026, with the pH card).
          The ::first-letter rule above renders `pH` as `PH`, which is not a capitalised term but a
          different string — the p is what the name means. The test is the SHAPE rather than a new card
          field: a lower-case letter followed immediately by a capital is `pH`, `mRNA`, `tRNA`, `iPSC`,
          and no ordinary word, so it says all this class has to say. */
-      const noCap = /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
+      const noCap = derivativeAnswer || /^[a-z][A-Z]/.test(c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "")) ? " nocap" : "";
       /* The Chinese name's translate icon follows the term (see answerNameHTML), so a card that has one
          gets the `.av-term` row too, flag or not. A card with neither keeps its byte-identical markup. */
-      const cnHTML = answerNameHTML(c);
+      const cnHTML = derivativeAnswer ? "" : answerNameHTML(c);
+      const termHTML = derivativeAnswer ? esc(derivativeAnswer) : workAnswerHTML(c);
       html += '<div class="answer-av">' +
-        (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
-                            : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
-      if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
-      else html += "</div>";
-      // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
-      // the study card's header row now — see critPipsHTML)
-      html += "</div>";
-      /* The figures sit BESIDE the answer, not under it (Aug 2026, on request) — a sibling of .answer-main
-         inside the coloured box, which is the slot `.answer-tr` already occupies on a Chinese card. That is
-         what lets them be a GRID: given the whole right-hand side they pair up two to a row, where under
-         the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
-         They cannot be inside .answer-av and be on the right of it. */
-      if (ledger) {
-        html += '<div class="ans-side"><div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";
-      }
-      html += factsHTML;
-      html += "</div>";
+        (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + termHTML + "</span>" + cnHTML + flagHTML + "</div>"
+                            : '<span class="val' + noCap + '">' + termHTML + "</span>");
+      html += derivativeCitesHTML(c, question) + "</div></div></div>";
     }
     /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
        "make it so the notes section is always right below the answer box"). */
@@ -49315,12 +52154,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        (2026-12-15, on request: "move the family tree section back to near the top, to just below the notes section"; from
        2026-12-13 it sat just above the Sources, and before that between the Overview and the Background) */
     html += cardFamilyHTML(c);
+    html += cardLanguageTreeHTML(c);
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
     const hasVid = !hasImg && !!(c.video && c.video.src && videoSource(c.video.src));
-    if (c.abstract || hasImg || hasVid) {
+    const exampleHTML = cardExampleHTML(c);
+    if (c.abstract || hasImg || hasVid || exampleHTML) {
       const bgCol = !!S.settings.bgCollapsed;
       html +=
         '<button class="bg-head" type="button" aria-expanded="' + (bgCol ? "false" : "true") + '" aria-label="Show or hide background">' +
@@ -49356,25 +52197,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           html += '<p class="abstract">' + ab + "</p>" + qh;
         }
       }
-      html += "</div></div>";
+      html += exampleHTML + "</div></div>";
     }
     html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
-    /* Where the place is, at the foot of the card and OUTSIDE the Background fold: it is not prose, so it
-       does not belong under that heading, and a reader who has shut the fold to see only the answer has not
-       asked to lose it. The citations still come last, being the one thing checked after everything else. */
-    /* WHAT CAME OF THIS — the causal strip (see cardLeadsTo). OUTSIDE the Background fold and above the
-       locator, for the reason the locator is outside it: this is not prose, it is a set of links, and a
-       reader who has shut the fold to see only the answer has not asked to lose it. */
-    /* THE ATLAS WINDOW COMES FIRST, directly under the Background (Oct 2026, on request: "put the atlas sections of cards right below the background section, so above the timeline and nearby and sources sections"). */
-    /* A WORKED EXAMPLE (2026-11-20, on request: phi-049's truth table "between the background section and
-       sources section") — directly under the Background fold, above the Atlas box. See cardExampleHTML. */
-    html += cardExampleHTML(c);
-    html += cardLocatorHTML(c);
-    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the Atlas box
-       (2026-12-15, on request: "move the timeline section to just below the Atlas section"; from 2026-12-13 it sat
-       below the note), so above the causal strip; on a card with no Atlas box it follows the worked example. */
-    html += cardTimelineHTML(c);
+    // Keep the causal links immediately above the Atlas and the timeline immediately below it.
+    // All three sections are optional and stay visible with the Background closed.
     html += cardLeadsToHTML(c);
+    html += cardLocatorHTML(c);
+    html += cardTimelineHTML(c);
     /* …and the cards nearest this one, which is the same slot's other half (see relatedCardsHTML).
        Only for a CURATED card: a community deck has no tags to rank on and no collection to stay
        inside. Suppressed inside a game round, where a rail of other cards is a distraction from the
@@ -50030,6 +52860,420 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       try { if (document.fonts && document.fonts.status !== "loaded" && document.fonts.ready) document.fonts.ready.then(() => { if (el.isConnected) tlLayout(el); }); } catch (e) {}
     });
   }
+  /* Language subjects share a tree across collections. Match the whole answer, never the broad
+     "language" tag (also used for scripts and literature). Branches name the relationship where
+     we show periods, registers or dialects alongside genetic groupings. Leaves are examples. */
+  const LANGUAGE_TREES = [
+    { subjects: ["Gaulish language"], root: "Indo-European › Celtic", branches: {
+      "Continental Celtic": ["Gaulish"],
+      "Insular Celtic": ["Irish", "Welsh", "Breton"]
+    } },
+    { subjects: ["Sumerian language"], root: "Language isolate", branches: {
+      Sumerian: "No family relationship with another known language has been established."
+    }},
+    { subjects: ["Akkadian"], root: "Afroasiatic › Semitic › East Semitic", branches: {
+      Akkadian: ["Assyrian", "Babylonian"]
+    }},
+    { subjects: ["Latin", "Old Latin", "Oscan"], root: "Indo-European › Italic", branches: {
+      "Latino-Faliscan": {
+        Latin: {
+          "Historical forms": ["Old Latin", "Classical Latin", "Late Latin"],
+          "Local varieties": ["Roman Latin", "Latin of Praeneste"],
+          "Romance descendants of Vulgar Latin": ["Italian", "French", "Spanish", "Portuguese", "Romanian"]
+        },
+        Faliscan: null
+      },
+      Sabellic: ["Oscan", "Umbrian"]
+    }},
+    { subjects: ["Etruscan language"], root: "Tyrsenian", branches: {
+      Etruscan: ["Northern Etruscan", "Southern Etruscan"], Raetic: null, Lemnian: null
+    }},
+    { subjects: ["Eteocretan"], root: "Unclassified", branches: {
+      Eteocretan: "No relatives or dialect divisions have been securely identified."
+    }},
+    { subjects: ["Greek dialects", "Mycenaean Greek", "Arcadocypriot"], root: "Indo-European › Hellenic", branches: {
+      "Earliest written Greek": ["Mycenaean Greek"],
+      "Greek dialects": {
+        Arcadocypriot: ["Arcadian", "Cypriot"],
+        "Attic-Ionic": ["Attic", "Ionic"],
+        Aeolic: ["Lesbian", "Boeotian", "Thessalian"],
+        "West Greek": ["Doric", "Northwest Greek"]
+      }
+    }},
+    { subjects: ["Indo-European languages"], root: "Proto-Indo-European", branches: {
+      "Indo-European languages": {
+        Italic: ["Latin", "Oscan"], Hellenic: ["Greek"], "Indo-Iranian": ["Sanskrit", "Persian"],
+        "Balto-Slavic": ["Lithuanian", "Russian"], Germanic: ["English", "German"], Celtic: ["Irish", "Welsh"],
+        "Other branches": ["Anatolian", "Tocharian", "Armenian", "Albanian"]
+      }
+    }},
+    { subjects: ["Proto-Slavic", "Old East Slavic", "Church Slavonic"], root: "Indo-European › Balto-Slavic", branches: {
+      "Proto-Slavic": {
+        "East Slavic": { "Old East Slavic": ["Belarusian", "Russian", "Ukrainian"] },
+        "South Slavic": { "Old Church Slavonic": { "Church Slavonic": ["Russian recension", "Serbian recension"] },
+          "Modern languages": ["Bulgarian", "Serbian", "Slovene"] },
+        "West Slavic": ["Polish", "Czech", "Slovak"]
+      }
+    }},
+    { subjects: ["Afroasiatic languages", "Egyptian language", "Middle Egyptian", "Late Egyptian", "Demotic", "Coptic language"],
+      root: "Afroasiatic languages", branches: {
+        Egyptian: {
+          "Earlier stages": ["Old Egyptian", "Middle Egyptian"],
+          "Later stages": ["Late Egyptian", "Demotic", "Coptic"],
+          "Coptic dialects": ["Sahidic", "Bohairic", "Akhmimic", "Fayyumic"]
+        },
+        "Other branches": ["Semitic", "Berber", "Cushitic", "Chadic"]
+      }},
+    { subjects: ["Aramaic"], root: "Afroasiatic › Semitic › Northwest Semitic", branches: {
+      Aramaic: {
+        "Western varieties": ["Jewish Palestinian Aramaic", "Western Neo-Aramaic"],
+        "Eastern varieties": ["Syriac", "Mandaic", "Jewish Babylonian Aramaic"]
+      },
+      Canaanite: ["Hebrew", "Phoenician"]
+    }},
+    { subjects: ["Indo-Aryan languages", "Sanskrit", "Vedic Sanskrit", "Prakrit", "Pali", "Apabhramsha"],
+      root: "Indo-European › Indo-Iranian", branches: {
+        "Indo-Aryan languages": {
+          "Old Indo-Aryan": { Sanskrit: ["Vedic Sanskrit", "Classical Sanskrit"] },
+          "Middle Indo-Aryan": { Prakrit: ["Maharashtri", "Shauraseni", "Magadhi"], Pali: null, Apabhramsha: null },
+          "Modern Indo-Aryan": ["Hindi", "Urdu", "Bengali", "Marathi", "Punjabi"]
+        },
+        Iranian: ["Persian", "Avestan"]
+      }},
+    { subjects: ["Urdu", "Hindi", "Braj Bhasha", "Dakhini"], root: "Indo-European › Indo-Iranian › Indo-Aryan", branches: {
+      "Western Hindi": { Hindustani: { "Standard forms": ["Hindi", "Urdu"], "Deccan variety": ["Dakhini"] },
+        "Braj Bhasha": null, "Kannauji": null },
+      "Other Indo-Aryan languages": ["Marathi", "Punjabi", "Bengali"]
+    }},
+    { subjects: ["Persian language in the Indian subcontinent", "Old Persian"], root: "Indo-European › Indo-Iranian › Iranian", focus: "Persian", branches: {
+      Persian: { "Historical stages": ["Old Persian", "Middle Persian", "New Persian"],
+        "Modern varieties": ["Iranian Persian", "Dari", "Tajik"] },
+      "Other Iranian languages": ["Kurdish", "Pashto"]
+    }},
+    { subjects: ["Dravidian languages", "Tamil"], root: "Dravidian languages", branches: {
+      "South Dravidian": { Tamil: ["Indian Tamil", "Sri Lankan Tamil"], Malayalam: null, Kannada: null },
+      "South-Central Dravidian": ["Telugu", "Gondi"], "Central Dravidian": ["Kolami"], "North Dravidian": ["Brahui", "Kurukh"]
+    }},
+    { subjects: ["Munda languages"], root: "Austroasiatic", branches: {
+      "Munda languages": { "North Munda": ["Santali", "Mundari", "Ho", "Korku"], "South Munda": ["Sora", "Gutob"] },
+      "Other Austroasiatic languages": ["Khmer", "Vietnamese"]
+    }},
+    { subjects: ["Classical Chinese"], root: "Sino-Tibetan › Sinitic", branches: {
+      "Old Chinese": { "Classical Chinese": "Written language of the ancient classics" },
+      "Modern spoken groups": ["Mandarin", "Wu", "Yue", "Min", "Hakka"]
+    }},
+    { subjects: ["Koreanic", "Korean language", "Korean dialects"], root: "Koreanic", branches: {
+      Korean: { "Historical stages": ["Old Korean", "Middle Korean"], "Regional varieties": ["Seoul", "Gyeongsang", "Hamgyong"] },
+      Jeju: null
+    }},
+    { subjects: ["Japanese language", "classical Japanese", "Japanese dialects", "Ryukyuan languages", "Okinawan language"],
+      root: "Japonic", branches: {
+        Japanese: { "Literary tradition": ["Classical Japanese"], "Japanese dialects": ["Tokyo", "Kansai", "Kagoshima"] },
+        "Ryukyuan languages": { "Northern Ryukyuan": ["Amami", "Kunigami", "Okinawan"], "Southern Ryukyuan": ["Miyako", "Yaeyama", "Yonaguni"] }
+      }},
+    { subjects: ["Ainu language"], root: "Ainu", branches: {
+      "Regional varieties": ["Hokkaido Ainu", "Sakhalin Ainu", "Kuril Ainu"],
+      "External relatives": "No relationship to another language family has been established."
+    }}
+  ];
+  // Name each sense explicitly. The site-wide index resolves e.g. French to France,
+  // Tokyo to the city, and Sakhalin Ainu to the people. For a name covered within a
+  // wider article, keep its own heading and show its place in the tree above that article.
+  const LANGUAGE_GLOSSES = new Map();
+  // Reading the note for French should not turn every Romance language purple.
+  // Keep the notes visited in this session separate from the article discovery count.
+  const visitedLanguageNames = new Set();
+  function languageGlosses(key, names, details = {}) {
+    for (const name of names) LANGUAGE_GLOSSES.set(name, { key });
+    for (const [name, detail] of Object.entries(details)) LANGUAGE_GLOSSES.set(name, { key, detail });
+  }
+  languageGlosses("Indo-European_languages", ["Indo-European", "Indo-European languages"], {
+    Italic: "Branch of Indo-European that includes Latino-Faliscan and Sabellic, both attested in ancient Italy.",
+    "Indo-Iranian": "Branch of Indo-European that includes the Indo-Aryan and Iranian languages, among them Sanskrit and Persian.",
+    "Balto-Slavic": "Branch of Indo-European that groups the Baltic languages, such as Lithuanian, with the Slavic languages, such as Russian.",
+    Germanic: "Branch of Indo-European that includes English and German in the west and the Scandinavian languages in the north.",
+    German: "West Germanic language whose standard written form developed from High German varieties.",
+    Celtic: "Branch of Indo-European that includes Irish in the Goidelic group and Welsh in the Brittonic group.",
+    Irish: "Goidelic Celtic language of Ireland, closely related to Scottish Gaelic and Manx.",
+    Welsh: "Brittonic Celtic language of Wales, closely related to Cornish and Breton.",
+    Armenian: "Indo-European language with Eastern and Western varieties, forming a branch of its own.",
+    Albanian: "Indo-European language with two major dialect groups, Gheg in the north and Tosk in the south.",
+  });
+  languageGlosses("Indo-European", [], {
+    "Proto-Indo-European": "Reconstructed ancestor of the Indo-European languages, known through comparisons of their words and grammar.",
+    Anatolian: "Extinct branch of Indo-European that includes Hittite and Luwian, recorded in ancient Anatolia.",
+    Tocharian: "Extinct Indo-European branch known chiefly from texts in Tocharian A and B in the Tarim Basin.",
+  });
+  languageGlosses("Gaulish_language", ["Gaulish"], {
+    "Continental Celtic": "Group of ancient Celtic languages spoken on the European mainland, including Gaulish.",
+    "Insular Celtic": "Group of Celtic languages from Britain and Ireland, including Breton, which speakers from Britain brought to Brittany.",
+    Breton: "Brittonic Celtic language spoken in Brittany in north-western France, closely related to Cornish and Welsh.",
+  });
+  languageGlosses("Latin", ["Latin"], {
+    "Latino-Faliscan": "Italic group comprising Latin and its close relative Faliscan.",
+    Faliscan: "Ancient Italic language closely related to Latin, known from inscriptions around Falerii, north of Rome.",
+    "Classical Latin": "Literary form of Latin used by Roman writers such as Cicero and Virgil.",
+    "Late Latin": "Written Latin of late antiquity, the period between Classical Latin and Medieval Latin.",
+    "Roman Latin": "Local variety of Latin spoken at Rome, the basis of the classical literary standard.",
+    Romance: "Group of languages descended from the spoken Latin of the Roman Empire, including Italian, French and Romanian.",
+    "Vulgar Latin": "Name for the everyday spoken varieties of Latin from which the Romance languages developed.",
+    Italian: "Romance language whose written standard developed from the Tuscan speech of Florence.",
+    French: "Romance language that developed from the varieties of northern France known as the langues d’oïl.",
+    Spanish: "Romance language also called Castilian, after the region of Castile in the Iberian Peninsula.",
+    Portuguese: "Romance language that developed alongside Galician in the north-west of the Iberian Peninsula.",
+    Romanian: "Eastern Romance language spoken chiefly in Romania and Moldova.",
+  });
+  languageGlosses("Old_Latin", ["Old Latin"], {
+    "Latin of Praeneste": "Local variety of early Latin recorded at Praeneste, modern Palestrina, east of Rome.",
+  });
+  languageGlosses("Sabellic", ["Sabellic"]);
+  languageGlosses("Oscan", ["Oscan"]);
+  languageGlosses("Umbrian_language", ["Umbrian"]);
+  languageGlosses("Etruscan_language", ["Etruscan"], {
+    Tyrsenian: "Proposed language family grouping Etruscan with Raetic in the Alps and Lemnian in the Aegean.",
+    "Northern Etruscan": "Regional variety of Etruscan known from inscriptions in northern Etruria.",
+    "Southern Etruscan": "Regional variety of Etruscan known from inscriptions in southern Etruria.",
+    Raetic: "Ancient language of the central Alps, known from inscriptions and closely related to Etruscan.",
+    Lemnian: "Ancient language recorded on the Aegean island of Lemnos, notably on the stone stele from Kaminia.",
+  });
+  languageGlosses("Eteocretan", ["Eteocretan"]);
+  languageGlosses("Ancient_Greek", [], {
+    Hellenic: "Branch of Indo-European that includes the Greek language from its Mycenaean records to its modern varieties.",
+    Greek: "Language of the Hellenic branch of Indo-European, first recorded in the Linear B tablets of the Mycenaean period.",
+  });
+  languageGlosses("Mycenaean_Greek", ["Mycenaean Greek"]);
+  languageGlosses("Ancient_Greek_dialects", ["Greek dialects"], {
+    "Attic-Ionic": "Group of ancient Greek dialects that includes Attic, the speech of Athens, and Ionic.",
+    Attic: "Ancient Greek dialect of Athens and the surrounding region of Attica, the main basis of Koine Greek.",
+    Ionic: "Ancient Greek dialect of Ionia, Euboea and many Aegean islands, used in the histories of Herodotus.",
+    Aeolic: "Traditional grouping of the ancient Greek dialects of Lesbos, Boeotia and Thessaly.",
+    Lesbian: "Aeolic Greek dialect of the island of Lesbos, known from the poetry of Sappho and Alcaeus.",
+    Boeotian: "Ancient Greek dialect of Boeotia in central Greece, traditionally grouped with Aeolic.",
+    Thessalian: "Ancient Greek dialect of Thessaly, traditionally grouped with Aeolic.",
+    "West Greek": "Grouping of ancient Greek dialects that includes Doric and Northwest Greek.",
+    Doric: "West Greek dialect group spoken in Sparta, on Crete and in many Greek settlements overseas.",
+    "Northwest Greek": "West Greek dialect group that includes the speech of ancient Aetolia and Locris.",
+  });
+  languageGlosses("Arcadocypriot", ["Arcadocypriot"], {
+    Arcadian: "Ancient Greek dialect of Arcadia in the central Peloponnese, closely related to Cypriot.",
+    Cypriot: "Ancient Greek dialect of Cyprus, written in the Cypriot syllabary and closely related to Arcadian.",
+  });
+  languageGlosses("Baltic_languages", [], { Lithuanian: "East Baltic language of Lithuania, closely related to Latvian." });
+  languageGlosses("English_language", ["English"]);
+  languageGlosses("Proto-Slavic", ["Proto-Slavic"]);
+  languageGlosses("Old_East_Slavic", ["Old East Slavic"], {
+    Belarusian: "East Slavic language of Belarus, related to Russian and Ukrainian.",
+  });
+  languageGlosses("Russian_language", ["Russian"]);
+  languageGlosses("Ukrainian_language", ["Ukrainian"]);
+  languageGlosses("Slavic_languages", [], {
+    "East Slavic": "Branch of Slavic that includes Belarusian, Russian and Ukrainian.",
+    "South Slavic": "Branch of Slavic that includes Bulgarian in the east and Serbian and Slovene in the west.",
+    "West Slavic": "Branch of Slavic that includes Polish, Czech, Slovak and the Sorbian languages.",
+    Bulgarian: "South Slavic language of Bulgaria, closely related to Macedonian.",
+    Serbian: "South Slavic language written in both the Cyrillic and Latin alphabets.",
+    Slovene: "South Slavic language of Slovenia, also called Slovenian.",
+    Polish: "West Slavic language of Poland, part of the Lechitic group.",
+    Czech: "West Slavic language of Bohemia and Moravia, closely related to Slovak.",
+    Slovak: "West Slavic language of Slovakia, closely related to Czech.",
+  });
+  languageGlosses("Church_Slavonic", ["Church Slavonic"], {
+    "Old Church Slavonic": "Earliest recorded Slavic literary language, used for translations of Christian texts in the ninth century.",
+    "Russian recension": "Regional form of Church Slavonic shaped by the copying and use of liturgical books in Russia.",
+    "Serbian recension": "Regional form of Church Slavonic shaped by the copying and use of liturgical books in Serbian lands.",
+  });
+  languageGlosses("Afroasiatic_languages", ["Afroasiatic", "Afroasiatic languages"], {
+    Cushitic: "Branch of Afroasiatic spoken mainly in the Horn of Africa, including Somali and Oromo.",
+  });
+  languageGlosses("Egyptian_language", ["Egyptian"]);
+  languageGlosses("Old_Egyptian", ["Old Egyptian"]);
+  languageGlosses("Middle_Egyptian", ["Middle Egyptian"]);
+  languageGlosses("Late_Egyptian", ["Late Egyptian"]);
+  languageGlosses("Demotic", ["Demotic"]);
+  languageGlosses("Coptic_language", ["Coptic"], {
+    "Coptic dialects": "Regional forms of the last stage of Egyptian, including Sahidic in Upper Egypt and Bohairic in the Nile Delta.",
+    Sahidic: "Coptic dialect of Upper Egypt that became a major literary language of early Egyptian Christianity.",
+    Bohairic: "Coptic dialect of the Nile Delta used in the liturgy of the Coptic Orthodox Church.",
+    Akhmimic: "Coptic dialect named after the town of Akhmim in Upper Egypt.",
+    Fayyumic: "Coptic dialect associated with the Fayyum oasis west of the Nile.",
+  });
+  languageGlosses("Berber_languages", ["Berber"]);
+  languageGlosses("Chadic_languages", ["Chadic"]);
+  languageGlosses("Semitic_languages", ["Semitic"], {
+    "Northwest Semitic": "Group of Semitic languages of the ancient Levant that includes Aramaic and the Canaanite languages.",
+    Canaanite: "Northwest Semitic group that includes Hebrew and Phoenician.",
+    Phoenician: "Canaanite language of the ancient Levantine coast, carried west by settlers who spoke its Punic variety.",
+  });
+  languageGlosses("Language_isolate", ["Language isolate"]);
+  languageGlosses("Sumerian_language", ["Sumerian"]);
+  languageGlosses("Akkadian_language", ["Akkadian"], {
+    "East Semitic": "Branch of the Semitic language family that includes Akkadian.",
+    Assyrian: "The northern dialect of Akkadian, used in the cities of Assyria.",
+    Babylonian: "The southern dialect of Akkadian, used in the cities of Babylonia."
+  });
+  languageGlosses("Aramaic", ["Aramaic"], {
+    "Jewish Palestinian Aramaic": "Western Aramaic variety used in Jewish communities of Roman and Byzantine Palestine.",
+    "Western Neo-Aramaic": "Modern representative of Western Aramaic, traditionally spoken in villages north-east of Damascus.",
+    Mandaic: "Eastern Aramaic variety used in the religious literature of the Mandaeans of southern Iraq and Iran.",
+    "Jewish Babylonian Aramaic": "Eastern Aramaic variety used by the Jewish communities of Babylonia, notably in the Babylonian Talmud.",
+  });
+  languageGlosses("Syriac_language", ["Syriac"]);
+  languageGlosses("Hebrew_language", ["Hebrew"]);
+  languageGlosses("Indo-Aryan_languages", ["Indo-Aryan", "Indo-Aryan languages"], {
+    "Modern Indo-Aryan": "Most recent stage of Indo-Aryan, represented by languages such as Hindi, Urdu, Bengali, Marathi and Punjabi.",
+    Punjabi: "Indo-Aryan language of the Punjab, written mainly in Gurmukhi in India and Shahmukhi in Pakistan.",
+  });
+  languageGlosses("Old_Indo-Aryan", ["Old Indo-Aryan"]);
+  languageGlosses("Sanskrit", ["Sanskrit"], {
+    "Classical Sanskrit": "Literary form of Old Indo-Aryan whose grammar was codified by Panini.",
+  });
+  languageGlosses("Vedic_Sanskrit", ["Vedic Sanskrit"]);
+  languageGlosses("Prakrit", ["Prakrit"], {
+    "Middle Indo-Aryan": "Stage of Indo-Aryan between Old Indo-Aryan and the modern languages, including the Prakrits and Pali.",
+    Maharashtri: "Literary Prakrit associated with Maharashtra and widely used in lyric poetry.",
+    Shauraseni: "Prakrit associated with the region of Mathura, often used for dialogue in Sanskrit drama.",
+    Magadhi: "Eastern Prakrit associated with ancient Magadha in the region of modern Bihar.",
+  });
+  languageGlosses("Pali", ["Pali"]);
+  languageGlosses("Apabhraṃśa", ["Apabhramsha"]);
+  languageGlosses("Hindi", ["Hindi"], {
+    "Western Hindi": "Group of Indo-Aryan varieties that includes Hindustani, Braj Bhasha and Kannauji.",
+    Hindustani: "Indo-Aryan language of northern India whose two main standard forms are Hindi and Urdu.",
+    Kannauji: "Western Hindi variety named after the city of Kannauj in Uttar Pradesh.",
+  });
+  languageGlosses("Urdu", ["Urdu"]);
+  languageGlosses("Bengali_language", ["Bengali"]);
+  languageGlosses("Marathi_language", ["Marathi"]);
+  languageGlosses("Deccani_language", ["Dakhini"]);
+  languageGlosses("Braj_Bhasha", ["Braj Bhasha"]);
+  languageGlosses("Avestan", ["Avestan"]);
+  languageGlosses("Old_Persian", ["Old Persian"]);
+  languageGlosses("Persian_language", ["Persian"], {
+    Iranian: "Branch of Indo-Iranian that includes Persian, Kurdish, Pashto and the ancient language Avestan.",
+    "Middle Persian": "Stage of Persian between Old and New Persian, used in the Sasanian Empire.",
+    "New Persian": "Stage of Persian that emerged in the early Islamic period and includes the modern varieties of Iran, Afghanistan and Tajikistan.",
+    "Iranian Persian": "Modern Persian of Iran, also called Farsi, written in a modified Arabic script.",
+    Dari: "Name for the standard variety of Persian used in Afghanistan.",
+    Tajik: "Variety of Persian spoken chiefly in Tajikistan, where the modern standard uses Cyrillic.",
+    Kurdish: "Group of western Iranian varieties that includes Kurmanji and Sorani.",
+    Pashto: "Eastern Iranian language of the Pashtuns, spoken chiefly in Afghanistan and Pakistan.",
+  });
+  languageGlosses("Dravidian_languages", ["Dravidian languages"], {
+    "South Dravidian": "Southern branch of the Dravidian family that includes Tamil, Malayalam and Kannada.",
+    "South-Central Dravidian": "Branch of the Dravidian family that includes Telugu and the Gondi varieties.",
+    "Central Dravidian": "Branch of the Dravidian family that includes Kolami and Parji.",
+    "North Dravidian": "Branch of the Dravidian family that includes Brahui and Kurukh.",
+    Malayalam: "South Dravidian language of Kerala on the south-west coast of India, closely related to Tamil.",
+    Kannada: "South Dravidian language spoken chiefly in Karnataka in southern India.",
+    Gondi: "Group of closely related South-Central Dravidian varieties spoken by Gond communities in central India.",
+    Kolami: "Central Dravidian language spoken in parts of Maharashtra and Telangana.",
+    Brahui: "North Dravidian language spoken mainly in Balochistan in western Pakistan.",
+    Kurukh: "North Dravidian language of the Oraon people, spoken in eastern and central India.",
+  });
+  languageGlosses("Tamil_language", ["Tamil"], {
+    "Indian Tamil": "Varieties of Tamil spoken in India, especially in the southern state of Tamil Nadu.",
+    "Sri Lankan Tamil": "Regional varieties of Tamil traditionally spoken in northern and eastern Sri Lanka.",
+  });
+  languageGlosses("Telugu_language", ["Telugu"]);
+  languageGlosses("Munda_languages", ["Munda languages"], {
+    Austroasiatic: "Language family of South and Southeast Asia that includes the Munda languages, Khmer and Vietnamese.",
+    "North Munda": "Northern grouping of the Munda languages that includes Santali, Mundari, Ho and Korku.",
+    "South Munda": "Traditional southern grouping of the Munda languages that includes Sora and Gutob.",
+    Santali: "North Munda language of the Santal people, often written in the Ol Chiki script.",
+    Mundari: "North Munda language of the Munda people, spoken chiefly on the Chota Nagpur Plateau.",
+    Ho: "North Munda language of eastern India, closely related to Mundari and Santali.",
+    Korku: "North Munda language of the Satpura hills in central India.",
+    Sora: "Munda language spoken in parts of Odisha and Andhra Pradesh, also called Savara.",
+    Gutob: "Munda language of eastern India, also called Bodo Gadaba.",
+    Khmer: "Austroasiatic language of Cambodia, also called Cambodian.",
+    Vietnamese: "Austroasiatic language of the Vietic branch and the national language of Vietnam.",
+  });
+  languageGlosses("Chinese_language", ["Sinitic"], {
+    "Sino-Tibetan": "Language family that includes the Sinitic languages as well as Tibetan and Burmese.",
+    "Old Chinese": "Early stage of Chinese recorded in inscriptions and the earliest works of Chinese literature.",
+    Mandarin: "Group of Sinitic varieties that includes the Beijing speech on which the pronunciation of Standard Chinese is based.",
+    Wu: "Group of Sinitic varieties spoken around the lower Yangtze, including Shanghainese.",
+    Yue: "Group of Sinitic varieties spoken in southern China, including Cantonese.",
+    Min: "Group of Sinitic varieties originating in Fujian, including Hokkien.",
+    Hakka: "Group of Sinitic varieties spoken by Hakka communities in southern China, Taiwan and overseas.",
+  });
+  languageGlosses("Classical_Chinese", ["Classical Chinese"]);
+  languageGlosses("Koreanic_languages", ["Koreanic"], {
+    Jeju: "Koreanic speech of Jeju Island, also called Jejueo, distinct from mainland Korean.",
+  });
+  languageGlosses("Korean_language", ["Korean"], {
+    "Old Korean": "Early stage of Korean known in part from poems and inscriptions of the kingdom of Silla.",
+    "Middle Korean": "Historical stage of Korean documented in detail after the introduction of Hangul in the 15th century.",
+  });
+  languageGlosses("Korean_dialects", ["Korean dialects"], {
+    Seoul: "Central Korean dialect of the capital, the basis of the South Korean standard.",
+    Gyeongsang: "Group of Korean dialects of the south-east of the peninsula, including the speech of Busan.",
+    Hamgyong: "Group of Korean dialects of the north-east of the peninsula.",
+  });
+  languageGlosses("Japanese_language", ["Japanese"], {
+    Japonic: "Language family comprising Japanese and the Ryukyuan languages of the island chain between Kyushu and Taiwan.",
+  });
+  languageGlosses("Classical_Japanese", ["Classical Japanese"]);
+  languageGlosses("Japanese_dialects", ["Japanese dialects"], {
+    Tokyo: "Eastern Japanese dialect of Tokyo, the main basis of modern standard Japanese.",
+    Kansai: "Western Japanese dialect group that includes the speech of Osaka and Kyoto.",
+    Kagoshima: "Japanese dialect of southern Kyushu, part of the Satsuma dialect group.",
+  });
+  languageGlosses("Ryukyuan_languages", ["Ryukyuan languages"], {
+    "Northern Ryukyuan": "Branch of Ryukyuan that includes the languages of the Amami and Okinawa island groups.",
+    "Southern Ryukyuan": "Branch of Ryukyuan that includes Miyako, Yaeyama and Yonaguni in the Sakishima Islands.",
+    Amami: "Northern Ryukyuan varieties spoken in the Amami Islands between Kyushu and Okinawa.",
+    Kunigami: "Northern Ryukyuan language of northern Okinawa and nearby islands.",
+    Miyako: "Southern Ryukyuan language of the Miyako Islands, east of the Yaeyama Islands.",
+    Yaeyama: "Southern Ryukyuan language spoken on Ishigaki, Iriomote and neighbouring islands.",
+    Yonaguni: "Southern Ryukyuan language of Yonaguni, the westernmost inhabited island of Japan.",
+  });
+  languageGlosses("Okinawan_language", ["Okinawan"]);
+  languageGlosses("Ainu_language", ["Ainu"], {
+    "Hokkaido Ainu": "Varieties of Ainu traditionally spoken on Hokkaido, Japan’s northernmost main island.",
+    "Sakhalin Ainu": "Variety of Ainu traditionally spoken on the island of Sakhalin, north of Hokkaido.",
+    "Kuril Ainu": "Variety of Ainu once spoken in the Kuril Islands between Hokkaido and Kamchatka.",
+  });
+
+  // The window, reload and mobile Back history distinguish names even when they
+  // share an article. Only the real glossary key is used for discovery and editing.
+  function languageGlossView(view) {
+    if (typeof view !== "string" || !view.startsWith("lang:")) return null;
+    const name = view.slice(5), entry = LANGUAGE_GLOSSES.get(name);
+    return entry?.detail ? { name, ...entry } : null;
+  }
+
+  function cardLanguageTreeHTML(c) {
+    const subject = (c.answerText || "").trim();
+    const tree = LANGUAGE_TREES.find((t) => t.subjects.includes(subject));
+    if (!tree || isCommunityCard(c.id)) return "";
+    const focus = (subject === "Old Persian" ? subject : tree.focus || subject.replace(/ language$/, "")).toLowerCase();
+    function name(s) {
+      const term = LANGUAGE_GLOSSES.get(s);
+      const text = s.toLowerCase() === focus ? '<strong class="lang-focus">' + esc(s) + "</strong>" : esc(s);
+      if (!term || !(term.key in window.GLOSSARY)) return text;
+      const context = term.detail ? ' data-lang-term="' + esc(s) + '"' : "";
+      return '<span class="ttip" data-k="' + esc(term.key) + '"' + context + '>' + text + "</span>";
+    }
+    function heading(label) {
+      if (label === "Romance descendants of Vulgar Latin") return name("Romance") + " descendants of " + name("Vulgar Latin");
+      if (label === "Earliest written Greek") return "Earliest written " + name("Greek");
+      if (label === "Other Indo-Aryan languages") return "Other " + name("Indo-Aryan languages");
+      if (label === "Other Iranian languages") return "Other " + name("Iranian") + " languages";
+      if (label === "Other Austroasiatic languages") return "Other " + name("Austroasiatic") + " languages";
+      return name(label);
+    }
+    function branch(children) {
+      if (!children) return "";
+      if (typeof children === "string") return '<span class="lang-examples">' + esc(children) + "</span>";
+      if (Array.isArray(children)) return '<span class="lang-examples">' + children.map(name).join(" · ") + "</span>";
+      return "<ul>" + Object.entries(children).map(([label, group]) =>
+        "<li>" + heading(label) + branch(group) + "</li>").join("") + "</ul>";
+    }
+    return '<section class="card-langtree" aria-label="Language tree"><span class="label">Language tree</span>' +
+      '<div class="lang-root">' + tree.root.split(" › ").map(name).join(" › ") + "</div>" + branch(tree.branches) + "</section>";
+  }
+
   /* THE EXAMPLE SECTION (2026-11-20, on request). An optional HEAVY field (CARD_EXTRA_FIELDS) for a card whose
      subject is best shown worked through — a truth table for "truth table". It is DATA, not markup:
        example: { intro?: "<sentence, b/i/sup allowed>", table: { head: ["p", "q", …], rows: [["T", "F", …], …] }, note?: "…" }
@@ -50093,50 +53337,186 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
   }
   document.addEventListener("click", langPromoClick);
-  // Every curated card has a table. For a card without an authored breakdown, compare
-  // neighbours in its own deck. Read their live data rows so edits never go stale.
-  function cardComparisonHTML(c) {
-    if (!c || !c.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
-    const ids = new Set(cardLeaves(c.id).flatMap((leaf) => leaf.cardIds || []));
-    if (ids.size < 3) relatedCards(c.id, 4).forEach((r) => ids.add(r.id));
-    const peers = Array.from(ids, cardById).filter((o) => o && o.id !== c.id);
-    const text = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
-    const name = (o) => text(o.answerText || o.answer);
-    const bg = text(c.abstract).toLowerCase();
-    const ranked = peers.map((o) => {
-      const term = name(o).toLowerCase();
-      const mentioned = term.length >= 4 && bg.includes(term);
-      return { o, score: cardKinship(c, o) + (mentioned ? 10 : 0), distance: Math.abs(c.num - o.num) };
-    }).sort((a, b) => b.score - a.score || a.distance - b.distance);
-    const group = [c, ...ranked.slice(0, 3).map((r) => r.o)];
-    const entries = group.map((o) => {
-      const rows = dateLineRows(o).filter((r) => r.label);
-      if (!rows.length && Array.isArray(o.facts)) {
-        for (const f of o.facts) if (Array.isArray(f)) rows.push({ label: f[0], value: f[1] });
-      }
-      return rows;
-    });
-    const shared = entries[0].filter((r) => entries.every((rows) => rows.some((v) => v.label === r.label))).slice(0, 2);
-    const cell = (r) => '<b>' + esc(text(r.label)) + '</b><br>' + esc(text(r.value));
-    const byTerm = group.length > 1;
-    const heads = byTerm ? ["Term", ...(shared.length === 2 ? shared.map((r) => r.label) : ["Key facts"])] : ["Feature", "Detail"];
-    const body = byTerm ? group.map((o, i) => {
-      const title = i ? '<button type="button" class="compare-link" data-kin="' + esc(o.id) + '">' + esc(name(o)) + '</button>' : esc(name(o));
-      const rows = entries[i];
-      const facts = shared.length === 2 ? shared.map((r) => esc(text(rows.find((v) => v.label === r.label).value)))
-        : [rows.length ? rows.slice(0, 2).map(cell).join("<br>") : esc(text(o.category || (o.tags || []).join(", ")))];
-      return '<tr><th scope="row">' + title + '</th><td>' + facts.join("</td><td>") + '</td></tr>';
-    }).join("") : entries[0].map((r) => '<tr><th scope="row">' + esc(text(r.label)) + '</th><td>' + esc(text(r.value)) + '</td></tr>').join("");
-    if (!body) return "";
-    return '<div class="card-example card-compare"><span class="label">' + (byTerm ? "Compare related terms" : "Key facts") +
-      '</span><div class="ex-scroll"><table class="ex-table"><thead><tr>' +
-      heads.map((h) => '<th scope="col">' + esc(text(h)) + '</th>').join("") + '</tr></thead><tbody>' + body + '</tbody></table></div></div>';
+  // A chronology belongs to one card. Keep a complete claim and its footnotes
+  // together, including qualifications and competing dates in the same sentence.
+  function historyDate(text) {
+    for (const match of text.matchAll(WORLD_DATE_RX)) {
+      let raw = match[0];
+      const before = text.slice(0, match.index), after = text.slice(match.index + raw.length);
+      // The practice matcher also sees prose here. A measurement, catalogue
+      // number or fraction of a larger figure is not a historical milestone.
+      if (/\b(?:NGC|IC|BD|HD|Kepler|Messier|ISO|Route|Highway|Flight|Catalogue|number|model|Series|Form|Act No\.|Resolution|Order|Code|Pulsar|J|Article)[- ]$/i.test(before)
+        || /\d[.,:]$/.test(before) || /^(?:[.,]\d|%|\s*(?:km|kg|miles?|metres?|feet|kilometres?|light[- ]years?|tonnes?|people|men|soldiers|ships|years?|million|billion|times|degrees|square|hectares)\b)/i.test(after)) continue;
+      // If an era is shared across two periods, take it from the second.
+      // An unqualified prehistoric millennium cannot be sorted as a future year.
+      if (raw.endsWith("millennium") && /^ and [^.]{0,50}millennium BCE/.test(after)) raw += " BCE";
+      const era = /\bBCE\b/.test(raw);
+      const century = /^\D*?(\d{1,2})(?:st|nd|rd|th).*?\b(centur\w+|millennium)/.exec(raw);
+      const factor = century && century[2] === "millennium" ? 1000 : 100;
+      const years = cardYears({ answerDate: raw.replace(/(\d)s\b/g, "$1").replace(/\b(and|or|to)\b/g, "–") });
+      const year = century ? (era ? -Number(century[1]) : Number(century[1]) - 1) * factor
+        : years.length ? years[0] : null;
+      if (!Number.isFinite(year) || year > new Date().getFullYear()) continue;
+      const calendarYear = year + (/years? ago$/.test(raw) ? new Date().getFullYear() : /BP$/.test(raw) ? 1950 : 0);
+      const month = TL_MONTHS.indexOf(raw.match(/[A-Z][a-z]+(?= \d)/)?.[0]) + 1;
+      const day = month ? Number(/^(\d{1,2})[ –—-]/.exec(raw)?.[1] || 0) : 0;
+      const qualifier = before.match(/\b(about|around|roughly|approximately|at least|more than|nearly|before|after|by|until|since) $/i);
+      const date = (qualifier ? qualifier[0] : "") + raw;
+      return { date: date.startsWith("c. ") ? date : date[0].toUpperCase() + date.slice(1), year, order: calendarYear * 10000 + month * 100 + day };
+    }
+    return null;
   }
+
+  function cardHistoryRows(c) {
+    const plain = s => s.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ")
+      .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
+    const sources = cardSources(c);
+    const claims = [];
+    for (const [, body, marks] of (c.abstract || "").matchAll(/([\s\S]*?)((?:<sup class="fn" data-fn="\d+"><\/sup>\s*)+)/g)) {
+      const text = plain(body);
+      const nums = Array.from(marks.matchAll(/data-fn="(\d+)"/g), m => +m[1]).filter(n => n > 0 && n <= sources.length);
+      if (!text || !nums.length) continue;
+      // A footnote may be attached to a clause in the middle of a sentence.
+      const prev = claims.at(-1);
+      if (prev && /^[,;:]|^[a-z]/.test(text)) {
+        prev.text += (/^[,;:]/.test(text) ? "" : " ") + text;
+        prev.nums = [...new Set([...prev.nums, ...nums])];
+        if (!prev.date) Object.assign(prev, historyDate(text));
+      } else claims.push({ text, nums, ...historyDate(text) });
+    }
+    const rows = claims.filter(r => r.date);
+    // Keep distinct full dates in the same year. Prefer the actual event
+    // over a bare year and an abbreviated label from the data section.
+    if (rows.length < 5 && c.answerDate) {
+      for (const r of dateLineRowCites(c, c.answerDate)) {
+        if (!r.nums.length) continue;
+        const value = plain(r.value), label = plain(r.label), when = historyDate(value);
+        if (!when || rows.some(row => row.order === when.order || (row.year === when.year && when.order === when.year * 10000))) continue;
+        // A date line with an explicit era can identify an otherwise
+        // ambiguous short year in the cited account (e.g. "in 882").
+        const event = when.year > 0 && when.year < 1000 && / CE$/.test(when.date) &&
+          claims.find(rec => !rec.date && rec.nums.some(n => r.nums.includes(n)) &&
+            new RegExp("\\b(?:in|by|of|from|until|after|before) " + when.year + "\\b").test(rec.text));
+        if (event) {
+          Object.assign(event, when);
+          rows.push(event);
+          continue;
+        }
+        if (/^(date|period|year|when|time|gregorian|julian)$/i.test(label)) {
+          // A full date often repeats the year of the opening sentence.
+          const same = rows.find(row => row.year === when.year && /^(?:\d+)(?: B?CE)?$/.test(row.date));
+          if (same && when.order !== same.order && !/[–—]/.test(when.date)) {
+            Object.assign(same, when, { nums: [...new Set([...same.nums, ...r.nums])] });
+          }
+          continue;
+        }
+        const rest = value.toLowerCase().startsWith(when.date.toLowerCase()) ? value.slice(when.date.length).replace(/^[, ]+/, "") : value;
+        if (label && !rows.some(row => row.year === when.year && row.date.includes(when.date))) {
+          rows.push({ ...when, text: label + (rest ? " — " + rest : ""), nums: r.nums });
+        }
+      }
+    }
+    const unique = rows.filter((row, i) => rows.findIndex(r => r.order === row.order) === i).sort((a, b) => a.order - b.order);
+    if (unique.length >= 2) {
+      // Cover the beginning, middle and end even on cards with many dates.
+      return unique.length <= 5 ? unique : [0, 1, 2, 3, 4].map(i => unique[Math.round(i * (unique.length - 1) / 4)]);
+    }
+    const stages = historyStages(claims, unique[0]);
+    if (stages.length >= 2) return stages;
+    const research = researchHistory(claims, sources);
+    if (!unique.length) return research.length > 1 ? research : stages;
+    // A single event can have a dated account, excavation or study much
+    // later. Explicitly identify it as a publication, keeping its citation.
+    const dated = unique[0];
+    const records = research.filter(r => r.order > Math.floor(dated.order / 10000) && r.text !== dated.text);
+    if (records.length) return [dated, ...records.slice(-2).map(r => ({ ...r, date: "Published in " + r.date }))];
+    return stages;
+  }
+  // Some subjects have only one calendar date, or none at all. Look for
+  // explicit stages in the account, without assigning an inferred year.
+  const HISTORY_STAGES = [
+    ["Background", /^(?:It|This|The \w+) followed |\b(?:in the run-up|in the years before|the year before|the previous year|on the eve of|sowed the seeds|set the stage|led up to|precursor|forerunner)\b/i],
+    ["Origins", /\b(?:origins?|originated|descended from|emerged from|began as|traced? (?:it )?back|grew out of|originally|at first|initially|inherited from|formed (?:in|when|as|from|by|out)|took shape|began in|was born|came into being|was established|was founded)\b/i],
+    ["Early evidence", /\b(?:earliest|oldest|first (?:known|recorded|appeared|attested|mentioned|evidence|traces|accounts?|examples?|written|described))\b/i],
+    ["Early accounts", /\b(?:Aristotle|Plato|Herodotus|Homer|Thucydides|ancient (?:Greeks|writers|sources|tradition|accounts)|early (?:texts|writers|records|sources))\b/],
+    ["Earlier views", /\b(?:once (?:believed|thought|held|regarded|supposed|considered|pictured)|long (?:believed|thought|held|assumed)|used to (?:think|believe)|formerly|traditional (?:account|view|explanation|interpretation))\b/i],
+    ["Fighting", /\b(?:attacked|ambushed|opened fire|struck the column|stormed the|assaulted|launched (?:an?|the) attack|counterattacked|chariots struck)\b/i],
+    ["The next day", /\bthe (?:next|following) day\b/i],
+    ["Outcome", /\b(?:surrendered|capitulated|forced to retreat|forced to withdraw|routed|was defeated|were defeated|freed the .*prisoners|signed (?:an? |the )?(?:peace|treaty)|accepted the terms|relief efforts defeated)\b/i],
+    ["Aftermath", /\b(?:aftermath|within (?:weeks|months|days|years)|resulted in|after the (?:war|battle|defeat)|as a result of the (?:war|battle|defeat))\b/i],
+    ["Development", /\b(?:evolved|became|changed|developed|grew into|changed from|gave rise to|gave way to|took over|spread (?:across|through|from)|gradually|expanded|introduced|was built|was adopted)\b/i],
+    ["Discovery", /\b(?:discovered|uncovered|excavated|identified as|first (?:detected|observed|found|seen|recognised)|came to light|was found)\b/i],
+    ["Later accounts", /\b(?:spoke|wrote|writing|recorded|related|recounted)\b.{0,50}\b(?:years|decades|centuries) later\b/i],
+    ["New evidence", /\b(?:(?:recent|newer|later) (?:work|research|studies|excavations?|evidence|study|finds|observations?|analysis|surveys?)|key evidence|that view has been given up)\b/i],
+    ["Later developments", /\b(?:later|afterwards|subsequently|eventually|over time|soon after|in the following|the next (?:morning|year)|replaced|declined|disappeared|came to an end|outlived)\b/i],
+    ["Legacy", /\b(?:legacy|remembered|commemorated|memorial|influenced|remained|survived|long after|preserved in|lasted until)\b/i],
+    ["Present day", /\b(?:today|now|nowadays|present-day|modern (?:research|scholars|historians|scientists|astronomers|studies|practice|understanding|usage)|at present|to this day)\b/i]
+  ];
+
+  function historyStages(claims, dated) {
+    const rows = new Map();
+    for (const claim of claims) {
+      if (claim.date) continue;
+      const stage = HISTORY_STAGES.findIndex(([, re]) => re.test(claim.text));
+      if (stage < 0 || rows.has(HISTORY_STAGES[stage][0])) continue;
+      const date = HISTORY_STAGES[stage][0];
+      rows.set(date, { ...claim, date, mode: "stage", order: stage });
+    }
+    const selected = [...rows.values()].sort((a, b) => a.order - b.order);
+    if (dated) {
+      const prior = selected.filter(r => r.date === "Background" || r.date === "Origins");
+      const later = selected.filter(r => !prior.includes(r));
+      return [...prior.slice(0, 1), dated, ...later.slice(0, 2)];
+    }
+    return selected.length > 4 ? [...selected.slice(0, 3), selected.at(-1)] : selected;
+  }
+
+  // Publication dates describe the record of research, not the age of a
+  // phenomenon. Use only a work cited for that exact point, never its URL,
+  // access date, page, or a year in its title.
+  function researchHistory(claims, sources) {
+    const rows = [];
+    sources.forEach((source, i) => {
+      const citation = source.split(/https?:|accessed/i)[0].replace(/“[^”]*”|"[^"]*"|<i>.*?<\/i>/g, "");
+      const year = citation.match(/(?:\(|, |\b(?:January|February|March|April|May|June|July|August|September|October|November|December) )((?:1[5-9]|20)\d\d)(?=\)|,|\.|$)/)?.[1];
+      if (!year || rows.some(r => r.date === year)) return;
+      const claim = claims.find(r => r.nums.includes(i + 1) && !rows.some(x => x.text === r.text));
+      if (!claim) return;
+      const title = source.match(/“([^”]+)”/)?.[1] || source.match(/<i>([^<]+)<\/i>/)?.[1];
+      const work = (title || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/[,.]$/, "");
+      const nums = [i + 1, ...claim.nums.filter(n => n !== i + 1)];
+      rows.push({ date: year, text: claim.text, work, nums, order: +year, mode: "research" });
+    });
+    return rows.sort((a, b) => a.order - b.order).slice(0, 4);
+  }
+
+  function cardHistoryHTML(c) {
+    if (!c?.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
+    const history = cardHistoryRows(c);
+    if (!history.length) return "";
+    const research = history.every(row => row.mode === "research");
+    return cardExampleSectionHTML({
+      label: research ? "History of research" : "History",
+      table: {
+        head: research ? ["Published", "What the source documents"] : ["Date or period", "Development"],
+        rows: history.map(({ date, text, nums, work }) => {
+          const title = work && work.length <= 120 && !/\b(?:[bmgk]ya)\b/i.test(work) ? "<i>" + work + "</i><br>" : "";
+          const marks = nums.map(n => '<sup class="fn" data-fn="' + n + '"></sup>').join("");
+          return [date, title + text + marks];
+        })
+      }
+    });
+  }
+
   function cardExampleHTML(c) {
     const ex = c && c.example;
-    if (!ex || typeof ex !== "object") return cardComparisonHTML(c);
+    if (!ex || typeof ex !== "object") return cardHistoryHTML(c);
+    if (ex.table?.rows?.length) return cardExampleSectionHTML(ex);
+    return (ex.intro ? cardExampleSectionHTML(ex) : "") + cardHistoryHTML(c);
+  }
+
+  function cardExampleSectionHTML(ex) {
     const t = ex.table && Array.isArray(ex.table.rows) ? ex.table : null;
-    if (!t && !ex.intro) return cardComparisonHTML(c);
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
@@ -50149,17 +53529,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
       /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
       .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
-    let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
+    const history = (label === "History" || label === "History of research") && t?.head?.length === 2;
+    let h = '<div class="card-example' + (history ? ' card-history' : '') + '"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
-      h += '<div class="ex-scroll"><table class="ex-table">';
+      h += '<div class="ex-scroll"><table class="ex-table"' + (history ? ' aria-label="' + label + '"' : '') + '>';
       if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + cell(x) + "</th>").join("") + "</tr></thead>";
       /* a truth value's cell is coloured (2026-11-26, on request, phi-049: "T cells should have a green filling, F cells red") */
       const tv = (x) => { const v = String(x == null ? "" : x).trim(); return v === "T" ? ' class="ex-t"' : v === "F" ? ' class="ex-f"' : ""; };
-      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+      const bodyCell = (x, i) => history && i === 0 ? '<th scope="row">' + cell(x) + '</th>' : "<td" + tv(x) + ">" + cell(x) + "</td>";
+      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map(bodyCell).join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
-    return h + "</div>" + (t && t.rows.length ? "" : cardComparisonHTML(c));
+    return h + "</div>";
   }
   /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
      main answer box and the background section, add an 'Overview' section. On the left side it should show one side
@@ -50329,12 +53711,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          and there is no "Open card" chip (2026-12-15, on request: removed) */
       const said = [p.note ? '<span class="fx-pnote">' + esc(p.note) + "</span>" : "", rel ? esc(rel) : ""].filter(Boolean).join(" · ");
       if (said) head += '<p class="fx-info">' + said + "</p>";
+      const unnamed = (cls, pos = "") => '<span class="fx-n fx-still' + cls + '"' + pos + '><span class="fx-nm">other parent not named</span></span>';
       // parents
       const ps = parentsOf(x);
       let pr = "";
       if (ps.length) {
         const bio = ps.filter((e) => e.t !== "adopt"), adop = ps.filter((e) => e.t === "adopt");
         bio.forEach((e, i) => { if (i) pr += '<span class="fx-link' + (i === 1 && union(bio[0].a, e.a) && union(bio[0].a, e.a).kind === "married" ? " fx-wed" : "") + '"></span>'; pr += btn(e.a, e.t === "doubt" ? "fx-doubt" : "", e.t === "doubt" ? "in some accounts" : ""); });
+        if (bio.length === 1) pr += '<span class="fx-link"></span>' + unnamed("");
         adop.forEach((e) => { pr += '<span class="fx-gap"></span>' + btn(e.a, "fx-adopt", "adoptive"); });
       } else pr = '<span class="fx-empty">' + (P[x].grandparents ? "parents not named" : "no parents recorded") + "</span>";
       /* A NORMAL FAMILY TREE (2026-12-19, on request): one row holds the siblings on the LEFT, the focus, and its partners on the RIGHT;
@@ -50360,16 +53744,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (!(key in gi)) { gi[key] = groups.length; groups.push({ co, kids: [] }); }
         groups[gi[key]].kids.push(e);
       });
-      // the partners, right of the focus: each named other parent, then a married partner with no child together
-      const partners = groups.filter((gr) => gr.co.length === 1).map((gr) => ({ id: gr.co[0], kids: gr.kids }));
+      // Keep an unnamed co-parent on the same row, without inventing a person to navigate to.
+      const partners = groups.filter((gr) => gr.co.length <= 1).map((gr) => ({ id: gr.co[0], kids: gr.kids }));
       Object.keys(g.unions).forEach((k) => { const [a, b] = k.split("|"); if (a === x && !partners.some((q) => q.id === b)) partners.push({ id: b, kids: [] }); });
-      const own = groups.filter((gr) => gr.co.length !== 1);   // children with no other parent named, or with two
+      const own = groups.filter((gr) => gr.co.length > 1);   // two other parents
       const kidBtn = (e) => {
         const n2 = childrenOf(e.b).length + farOf(e.b).length;
         const sub = e.t === "adopt" ? "adopted" : (P[e.b].note || "");
         return btn(e.b, e.t === "adopt" ? "fx-adopt" : e.t === "doubt" ? "fx-doubt" : "", sub, { more: n2 ? n2 + (n2 > 1 ? " children" : " child") : "" });
       };
-      let ownHTML = own.map((gr) => '<div class="fx-g"><span class="fx-n fx-chip fx-still"><span class="fx-nm">' + esc(gr.co.length ? "with " + gr.co.map(nm).join(" and ") : "other parent not named") + '</span></span><div class="fx-kids">' + gr.kids.map(kidBtn).join("") + "</div></div>").join("");
+      let ownHTML = own.map((gr) => '<div class="fx-g"><span class="fx-n fx-chip fx-still"><span class="fx-nm">' + esc("with " + gr.co.map(nm).join(" and ")) + '</span></span><div class="fx-kids">' + gr.kids.map(kidBtn).join("") + "</div></div>").join("");
       const far = farOf(x);
       if (far.length) ownHTML += '<div class="fx-g fx-far"><span class="fx-n fx-chip fx-still"><span class="fx-nm">grandchildren, parents not named</span></span><div class="fx-kids">' + far.map((e) => btn(e.b, "fx-doubt", P[e.b].note || "")).join("") + "</div></div>";
       if (!ownHTML && !partners.some((q) => q.kids.length)) ownHTML = '<span class="fx-empty">no children recorded</span>';
@@ -50383,8 +53767,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the line it hangs from — under the partner, the focus, or left of it — not kept in its partner's column */
       let kidRow = ownHTML.indexOf("fx-empty") > 0 ? "" : ownHTML;
       partners.forEach((q, j) => {
-        const u = union(x, q.id);
-        grid += btn(q.id, "fx-sp" + (u && u.kind === "married" ? " fx-wed" : ""), u && u.note ? u.note : "", null).replace("<button ", "<button" + at(fc + 1 + j, 2) + " ");
+        const u = q.id && union(x, q.id);
+        grid += !q.id ? unnamed(" fx-sp", at(fc + 1 + j, 2)) : btn(q.id, "fx-sp" + (u && u.kind === "married" ? " fx-wed" : ""), u && u.note ? u.note : "", null).replace("<button ", "<button" + at(fc + 1 + j, 2) + " ");
         if (q.kids.length) kidRow += '<div class="fx-g fx-pg" data-of="' + j + '"><div class="fx-kids">' + q.kids.map(kidBtn).join("") + "</div></div>";
       });
       if (kidRow) grid += '<div class="fx-cell fx-kidrow"' + at(1, 3, fc + partners.length) + ">" + kidRow + "</div>";
@@ -50687,8 +54071,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   /* A LOOK AT ANOTHER CARD WITHOUT LEAVING THIS SESSION. The causal strip has to lead somewhere, and the
      obvious somewhere — routing to a one-card study session — would END the session the reader is in and
-     spend that card's schedule on a click they meant as a glance. So it opens a sheet: the term, its
-     dates, its defining sentence, and a way to study it deliberately if that is what they wanted. */
+     spend that card's schedule on a click they meant as a glance. So it opens a sheet with the term,
+     its defining sentence, and a way to study it deliberately if that is what they wanted. */
   function openCardPeek(id) {
     const c0 = cardById(id);
     if (!c0) return;
@@ -50697,7 +54081,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const c = cardLocalized(c0);
     const term = c.answerText || String(c.answer || "").replace(/<[^>]*>/g, "");
     deckSheet("Card", '<div class="dm-head"><span class="dm-title">' + esc(term) + "</span></div>" +
-      (c.answerDate ? '<div class="cp-dates">' + c.answerDate + "</div>" : "") +
       '<p class="cp-lead">' + cardFirstSentence(c) + "</p>" +
       '<div class="dm-actions"><button type="button" class="btn" data-act="study">Study this card</button>' +
       '<button type="button" class="btn ghost" data-act="close">Close</button></div>',
@@ -51058,6 +54441,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   let _imgViewer = null;
   function closeImageViewer() {
     if (!_imgViewer) return;
+    if (_imgViewer.tagName === "DIALOG") _imgViewer.close();
     _imgViewer.remove(); _imgViewer = null;
     document.removeEventListener("keydown", _ivKey, true);
   }
@@ -51087,7 +54471,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function openMediaViewer(img, vsrc) {
     closeImageViewer();
-    const ov = document.createElement("div");
+    // Keep an inline diagram vector-sharp and in the current theme at every zoom level.
+    const diagram = img.diagram instanceof SVGSVGElement ? img.diagram.cloneNode(true) : null;
+    const ov = document.createElement(diagram ? "dialog" : "div");
     ov.className = "img-viewer" + (vsrc ? " vid-viewer" : "");
     const credit = (img.credit || "").trim();
     const creditHTML = mediaCreditHTML(credit);
@@ -51116,9 +54502,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ov.innerHTML =
       (vsrc
         ? '<div class="iv-stage iv-vidstage">' + videoPlayerHTML(vsrc, img.title, "iv-vid", true) + metaHTML + "</div>"
-        : '<div class="iv-stage"><img class="iv-img' + (img.viewClass ? " " + esc(img.viewClass) : "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || "") + '" draggable="false">' + metaHTML + "</div>") +
+        : '<div class="iv-stage">' + (diagram ? "" : '<img class="iv-img' + (img.viewClass ? " " + esc(img.viewClass) : "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || img.title || "") + '" draggable="false">') + metaHTML + "</div>") +
       '<button class="iv-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>';
     document.body.appendChild(ov);
+    if (diagram) {
+      diagram.classList.add("iv-img", "iv-curve");
+      diagram.removeAttribute("aria-hidden");
+      diagram.setAttribute("role", "img");
+      diagram.setAttribute("aria-label", img.alt);
+      ov.querySelector(".iv-stage").prepend(diagram);
+      ov.setAttribute("aria-label", img.label);
+      ov.addEventListener("cancel", closeImageViewer);
+      ov.showModal();
+    }
     _imgViewer = ov;
     document.addEventListener("keydown", _ivKey, true);
     // a video owns every pointer gesture inside its own frame (scrub, volume, fullscreen), so the
@@ -51169,7 +54565,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            centre of the image — which is how "a click on the image closes it" came to be reported: the tap
            toggle could not fire and the close-on-backdrop branch took every press. A pointerdown's own
            target is resolved BEFORE the capture it sets, so it is the honest one. */
-        drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false, onImg: e.target === im };
+        drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false, onImg: im.contains(e.target) };
       }
     });
     stage.addEventListener("pointermove", (e) => {
@@ -51219,6 +54615,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      `opts.expand` opens the Background fold, which is what a PREVIEW wants and a reader does not. */
   function mountCardBack(inner, c, opts) {
     if (!inner) return;
+    const answerCard = c;
+    c = c.derivativeSource || c;
     opts = opts || {};
     openLinks(inner);
     /* the "nearby in this collection" rail — a PEEK rather than a route, because a card back is
@@ -51260,7 +54658,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     inner.querySelectorAll(".tr-play").forEach((btn) => btn.addEventListener("click", () => speak(btn.dataset.say, btn)));
     wireAnswerSay(inner);
-    wireTTS(inner, c);
+    wireTTS(inner, answerCard);
     /* …AND `opts.noLocator` TAKES THE LOCATOR SECTION OFF ALTOGETHER (Sep 2026, on request: card popups
        on the personal atlas "should not display their Location (atlas window) section"). That panel IS a
        globe with the place already marked on it, so a second globe inside the popup answers a question
@@ -51269,7 +54667,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        IT IS REMOVED RATHER THAN HIDDEN, and that is the point of doing it here rather than in the
        stylesheet: `display:none` would still have built the canvas and started the globe. It runs BEFORE
        `mountCardMaps`, which is what would start it. */
-    if (opts.noLocator) inner.querySelectorAll(".card-loc").forEach((el) => { el.querySelectorAll(".war-key").forEach((k) => el.parentNode.insertBefore(k, el)); el.remove(); });   // the legend (above the window since 2026-11-18) is kept
+    if (opts.noLocator) inner.querySelectorAll(".card-loc").forEach((el) => { el.querySelectorAll(".war-key, .loc-key").forEach((k) => el.parentNode.insertBefore(k, el)); el.remove(); });   // the legend (above the window since 2026-11-18) is kept
     // a locator's globe, already naming its place: the answer is on screen, so there is nothing to hold back
     mountCardMaps(inner); cardMapReveal(inner); mountCardTimelines(inner);
   }
@@ -51419,7 +54817,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     howfar: ["How far?", ICON.howfar], pie: ["What share?", ICON.pie], whatlang: ["What language?", ICON.whatlang],
     whoisthis: ["Who is this?", ICON.whoisthis],
   };
-  const GAME_SET_WORD = { chrono: "puzzle", thread: "puzzle", findit: "five places", crossword: "grid", whatyear: "five years", howfar: "five distances", pie: "five questions", whatlang: "five passages", whoisthis: "five portraits" };
+  const GAME_SET_WORD = { chrono: "puzzle", thread: "puzzle", findit: "set of places", crossword: "grid", whatyear: "five years", howfar: "set of routes", pie: "set of questions", whatlang: "five passages", whoisthis: "five portraits" };
   /* AN ANSWER TERM IS SHOWN CAPITALISED (Aug 2026, on request, for Multiple Choice). A card's answer is
      stored without an article and in the case the prose uses it in — `polis`, `cist grave` — because that
      is what the glossary is keyed by, what the cloze box is typed against and what read-aloud says. In a
@@ -51443,7 +54841,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      still that reader's run: leaving the page and coming back must resume it rather than deal the same
      questions again with the answers now known. The record rides in `S.games[key]` — the row that already
      holds today's date, score and lock, is already a PROGRESS_FIELD and so already syncs — as `prog`, an
-     array of booleans, one per round answered. Three things follow.
+     array of booleans, one per round answered. Find it keeps its share marks (first try, second
+     try or missed) and optionally one unfinished guess, so a reload cannot buy a third try.
      · **THE DATE ON THE ROW IS WHAT SCOPES IT.** `markGamePlayed` already replaces the row when the day
        turns, so a stale `prog` from yesterday can never be read as today's — and `gameProgress` checks
        the date itself, for the reader who leaves a game open across their own day boundary.
@@ -51456,17 +54855,62 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (GAME_DAY) return null;   // an archived run always starts afresh and is never resumed
     const g = (S.games && S.games[key]) || null;
     if (!g || g.date !== todayStr() || !Array.isArray(g.prog)) return null;
-    return g.prog.map((x) => !!x);
+    return key === "findit" ? g.prog.slice() : g.prog.map((x) => !!x);
   }
-  function setGameProgress(key, results) {
+  // A bounded snapshot beside today's outcomes. The final score clears prog but keeps
+  // the snapshot for review. Archived puzzles never read or write a reader's run.
+  function dailyRun(key) {
+    const g = !GAME_DAY && S.games && S.games[key];
+    return g && g.date === todayStr() ? g.run : null;
+  }
+  function setGameProgress(key, results, run) {
     if (GAME_DAY) return;   // the archive writes nothing
     if (!S.games) S.games = {};
     const t = todayStr();
     let g = S.games[key];
     if (!g || g.date !== t) g = { date: t, played: false, won: false };
-    if (results && results.length) g.prog = results.map((x) => !!x); else delete g.prog;
+    if (results && results.length) g.prog = key === "findit" ? results.slice() : results.map((x) => !!x);
+    else delete g.prog;
+    if (run) g.run = run;
     S.games[key] = g;
     save();
+  }
+  // Award immediately, let the reader choose when to open a badge over the result.
+  function dailyAchievements(root) {
+    if (GAME_DAY) return;
+    const earned = checkAchievements(true);
+    if (!earned.length) return;
+    const target = root.querySelector(".mg-feedback, .th-msg, .daily-stat") || root;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn ghost daily-award";
+    button.textContent = "Badge earned · " + earned.map((a) => a.name).join(", ");
+    button.addEventListener("click", () => { button.remove(); openAchPop(earned); });
+    target.after(button);
+  }
+  function dailyNextHTML() {
+    if (GAME_DAY) return "";
+    const next = DAILY_GAMES.find((k) => !gamePlayedToday(k));
+    if (next) return `<a class="btn daily-next" href="#${next}">Play ${esc(GAME_NAMES[next][0])} →</a>`;
+    return playChestReady() ? '<button type="button" class="btn daily-next daily-chest">All games finished · Open daily chest</button>'
+      : '<span class="daily-complete">All daily games finished · Chest claimed</span>';
+  }
+  document.addEventListener("click", (e) => {
+    const button = e.target.closest?.(".daily-chest");
+    if (!button || GAME_DAY || !claimPlayChest()) return;
+    button.outerHTML = dailyNextHTML();
+    openChestPop({ src: "play" });
+  });
+  // Keep the normal lock as the landing page. Review requires a completed run.
+  function dailyLocked(root, key, params) {
+    if (params?.review === true && gamePlayedToday(key) && dailyRun(key)) return false;
+    if (!gameLockedToday(root, key)) return false;
+    const actions = document.createElement("div");
+    actions.className = "daily-links";
+    actions.innerHTML = (dailyRun(key) ? '<button type="button" class="btn ghost daily-review">Review today’s game</button>' : "") + dailyNextHTML();
+    actions.querySelector(".daily-review")?.addEventListener("click", () => PAGES[key](root, { review: true }));
+    root.appendChild(actions);
+    return true;
   }
   function gameLockedToday(root, key, opts) {
     if (GAME_DAY) return false;   // an archived day is never locked: it is not today's set
@@ -51729,7 +55173,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the place's own panel, Timeline reveals every date — those two named the answer and moved on.
 
      THE EXPLANATION IS THE ANSWER TERM'S GLOSSARY ENTRY, and reaching for that rather than writing a new
-     field is the whole of the design. It is three sentences, impartial, self-contained and written to be
+     field is the whole of the design. It is at most five sentences, impartial, self-contained and written to be
      read on its own away from any card — which is exactly the brief here — it is already cited at the
      bar, it is what a reader would meet by tapping the term anywhere else on the site, and, because of
      the card→glossary pairing rule, a card ships with one for its own answer. So there is nothing to
@@ -51738,7 +55182,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      roughly 300 words — a wall of prose between a guess and the next round — so it would have to be cut
      to its first sentence, and splitting a sentence off English prose is the thing `split-abstract.js`
      exists for and needed a dozen guards to get right (initials, `c. 2600 BCE`, abbreviated binomials, a
-     sentence closing on a quotation). A three-sentence field that needs no splitting beats a 300-word one
+     sentence closing on a quotation). A short field that needs no splitting beats a 300-word one
      that does.
      WHERE THERE IS NO TERM, NOTHING IS SHOWN — never a manufactured sentence. `fallbackSentence` would
      happily produce "X is a person, place, or concept referenced in this card's background", which
@@ -53103,7 +56547,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        candidate order is reshuffled and the seating run again, up to THREAD_TRIES times, and the first
        complete grid wins. Every attempt draws from the SAME day-seeded stream, so the day still decides the
        puzzle entirely — a reload cannot deal a different one. Measured after: 0 blank days in 730. */
-    const rng = mulberry32(hashStr("thread-" + gameDayStr()));
+    // Avoid recent whole rows, while allowing familiar terms to change groups.
+    // Replay a short window, including replacement rows. A week of warm-up
+    // keeps the result independent of a reader's history or the order of visits.
+    const recent = new Map(), today = Date.parse(gameDayStr());
+    for (let i = 14; i >= 0; i--) {
+      const day = new Date(today - i * 86400000).toISOString().slice(0, 10);
+      for (const [key, ago] of recent) if (ago - i > 7) recent.delete(key);
+      const rows = seatThread(byTag, cand, day, recent) || seatThread(byTag, cand, day);
+      if (!i) return rows;
+      for (const row of rows || []) recent.set(threadRowKey(row.tag, row.terms), i);
+    }
+  }
+  function threadRowKey(tag, terms) { return JSON.stringify([tag, ...terms.map((t) => t.key).sort()]); }
+  function seatThread(byTag, cand, day, recent) {
+    const rng = mulberry32(hashStr("thread-" + day));
     for (let attempt = 0; attempt < THREAD_TRIES; attempt++) {
       const groups = [], fams = new Set(), stems = new Set();
       for (const tag of seededShuffle(cand, rng)) {
@@ -53126,7 +56584,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (it.stems.some((s) => picked.some((p) => p.stems.includes(s)))) continue;   // …and within the row
           picked.push(it);
         }
-        if (picked.length < THREAD_ROWS) continue;
+        if (picked.length < THREAD_ROWS || recent?.has(threadRowKey(tag, picked))) continue;
         if (fam) fams.add(fam);
         picked.forEach((p) => p.stems.forEach((s) => stems.add(s)));
         groups.push({ tag: tag, label: threadLabel(tag), terms: picked });
@@ -53150,27 +56608,46 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function threadLabel(tag) {
     return THREAD_LABELS[tag] || tag.replace(/\b[a-z]/g, (c) => c.toUpperCase());
   }
-  PAGES.thread = function (root) {
+  PAGES.thread = function (root, params) {
     detachKeys();
-    if (gameLockedToday(root, "thread")) return;
+    if (dailyLocked(root, "thread", params)) return;
     const puzzle = dailyThreadPuzzle();
     if (!puzzle) { root.innerHTML = emptyPlacard("Coming soon", "紐", "Not enough glossary terms to make today's puzzle yet.", () => route("home"), "Back home"); return; }
-    const N = THREAD_ROWS * THREAD_ROWS;
+    const review = !GAME_DAY && gamePlayedToday("thread");
+    let practice = false;
     const rng = mulberry32(hashStr("thread-grid-" + gameDayStr()));
-    // The grid order is seeded too, so a reload cannot reshuffle a puzzle the reader is half way through
-    // reasoning about — the same guarantee the other five daily games make about their rounds.
+    // The initial order is shared. A reader's own shuffle survives a reload.
     let tiles = seededShuffle(puzzle.flatMap((g, gi) => g.terms.map((it) => ({ ...it, gi: gi }))), rng);
-    const solved = [];          // group indexes, in the order they were found
+    const day = gameDayStr(), boardId = hashStr(JSON.stringify(tiles.map((t) => [t.key, t.gi])));
+    const held = dailyRun("thread");
+    if (review && held?.boardId !== boardId) {
+      gameLockedToday(root, "thread");
+      root.insertAdjacentHTML("beforeend", '<p class="daily-stat">The puzzle has changed since you played.</p>');
+      return;
+    }
+    const state = held && held.boardId === boardId ? held : {};
+    const solved = (state.solved || []).slice();
+    if (Array.isArray(state.order) && new Set(state.order).size === tiles.length && state.order.length === tiles.length && tiles.every((t) => state.order.includes(t.key))) {
+      const byKey = new Map(tiles.map((t) => [t.key, t]));
+      tiles = state.order.map((k) => byKey.get(k));
+    }
     /* …AND WHICH OF THEM THE READER ACTUALLY FOUND (Sep 2026, on request: when the answers are revealed
        "it should be made clearer which answers were guessed correctly and which were not"). `finish`
        pushes every unsolved group into `solved` to show the answer, so at the end all four rendered as
        identical coloured bands and a reader who had found one of four was shown a grid that looks exactly
        like a reader who found all four. This is the record that tells them apart, and it is a SET rather
        than a length because `solved` is also the display order. */
-    const mine = new Set();
-    let sel = [], mistakes = 0, over = false;
+    const mine = new Set(solved), failed = new Set(state.failed || []);
+    let sel = (state.sel || []).slice(), mistakes = failed.size, over = false;
+    let hint = state.hint || "";
+    function checkpoint() {
+      if (practice || review || day !== gameDayStr() || gamePlayedToday("thread")) return;
+      setGameProgress("thread", null, { boardId, order: tiles.map((t) => t.key), solved: [...mine],
+        sel: sel.slice(), failed: [...failed], hint });
+    }
 
-    renderAll();
+    if (review) finish(solved.length === THREAD_ROWS);
+    else renderAll();
 
     function groupOf(gi) { return puzzle[gi]; }
     function remaining() { return tiles.filter((x) => !solved.includes(x.gi)); }
@@ -53178,10 +56655,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="dc-shell">
           <div class="page-head" style="margin-bottom:14px">
-            <span class="eyebrow">Common Thread</span>
+            <span class="eyebrow">${practice ? "Practice · Unscored" : "Common Thread"}</span>
             <h1 style="font-size:28px">Find the four groups</h1>
           </div>
           <div class="th-lives" id="thLives"></div>
+          <p class="th-instruction" id="thHint" role="status"></p>
           <div class="th-board" id="thBoard"></div>
           <div class="th-actions" id="thActions"></div>
         </div>`;
@@ -53189,6 +56667,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     function paint() {
       const board = root.querySelector("#thBoard");
+      const last = !over && solved.length === THREAD_ROWS - 1;
+      board.classList.toggle("th-final", last);
       board.innerHTML =
         solved.map((gi) => {
           const g = groupOf(gi);
@@ -53204,17 +56684,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             : "";
           return `<div class="th-solved th-g${gi}${over ? (got ? " th-got" : " th-missed") : ""}">` +
             `<span class="th-solved-name">${esc(g.label)}${verdict}</span>` +
-            `<span class="th-solved-terms">${g.terms.map((it) => `<button type="button" class="th-term" data-k="${esc(it.key)}">${esc(it.title)}</button>`).join("")}</span></div>`;
+            `<span class="th-solved-terms">${g.terms.map((it) => `<button type="button" class="th-term" data-k="${esc(it.key)}">${esc(it.title)}</button>`).join("")}</span>` +
+            (over ? `<details class="th-note" data-group="${gi}"><summary>Explore the connection</summary><p></p></details>` : "") + "</div>";
         }).join("") +
         remaining().map((it, i) =>
-          `<button type="button" class="th-tile${sel.includes(it.key) ? " on" : ""}" data-k="${esc(it.key)}" ${over ? "disabled" : ""}>` +
+          `<button type="button" class="th-tile${sel.includes(it.key) ? " on" : ""}" aria-pressed="${sel.includes(it.key)}" data-k="${esc(it.key)}" ${over || last ? "disabled" : ""}>` +
           `<span>${esc(it.title)}</span></button>`
         ).join("");
 
       root.querySelector("#thLives").innerHTML = over
         ? ""
         : `<span class="th-lives-label">Mistakes remaining</span>` +
-          `<span class="th-dots">${Array.from({ length: THREAD_LIVES }, (_, i) => `<span class="th-dot${i < mistakes ? " gone" : ""}"></span>`).join("")}</span>`;
+          `<span class="th-dots" role="img" aria-label="${THREAD_LIVES - mistakes}">${Array.from({ length: THREAD_LIVES }, (_, i) => `<span class="th-dot${i < mistakes ? " gone" : ""}"></span>`).join("")}</span>`;
 
       const acts = root.querySelector("#thActions");
       acts.innerHTML = over
@@ -53229,49 +56710,110 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // been shown a word they may not know, and the definition is the point of playing on the glossary.
       board.querySelectorAll(".th-tile").forEach((b) => b.addEventListener("click", () => toggle(b.dataset.k)));
       board.querySelectorAll(".th-term").forEach((b) => b.addEventListener("click", () => openGlossWin(b.dataset.k, b)));
-      if (over) { root.querySelector("#th-home").addEventListener("click", () => route("home")); return; }
-      root.querySelector("#th-shuffle").addEventListener("click", () => { tiles = pick(tiles); paint(); });
-      root.querySelector("#th-clear").addEventListener("click", () => { sel = []; paint(); });
+      if (over) {
+        root.querySelector("#th-home").addEventListener("click", () => route("home"));
+        board.querySelectorAll(".th-note").forEach((note) => note.addEventListener("toggle", async () => {
+          if (!note.open) return;
+          const line = note.querySelector("p");
+          line.textContent = "Loading the glossary…";
+          await ensureData("glossExtra");
+          // Prefer the term with several plausible associations, and a sentence
+          // mentioning the group itself. Use the existing glossary wording only.
+          const g = groupOf(Number(note.dataset.group));
+          let fallback = "";
+          for (const t of g.terms.slice().sort((a, b) => b.tags.length - a.tags.length)) {
+            const d = document.createElement("div");
+            d.innerHTML = sanitizeHTML(glossText(t.key));
+            d.querySelectorAll("sup").forEach((x) => x.remove());
+            const text = d.textContent.replace(/\s+/g, " ").trim();
+            if (!text) continue;
+            const sentences = typeof Intl.Segmenter === "function" ?
+              [...new Intl.Segmenter("en", { granularity: "sentence" }).segment(text)].map((s) => s.segment) : [text];
+            fallback ||= sentences[0];
+            const match = sentences.find((s) => s.toLowerCase().includes(g.label.toLowerCase()));
+            if (match) { line.textContent = match; return; }
+          }
+          line.textContent = fallback || "Tap a term to see its glossary entry.";
+        }));
+        return;
+      }
+      if (last) {
+        root.querySelector("#thHint").textContent = "What connects the last four tiles?";
+        acts.innerHTML = '<button type="button" class="btn" id="th-last">Reveal last group</button>';
+        acts.querySelector("#th-last").addEventListener("click", () => {
+          const gi = remaining()[0].gi;
+          solved.push(gi); mine.add(gi);
+          finish(true);
+        }, { once: true });
+        return;
+      }
+      root.querySelector("#th-shuffle").addEventListener("click", () => { tiles = pick(tiles); checkpoint(); paint(); root.querySelector("#th-shuffle").focus(); });
+      root.querySelector("#th-clear").addEventListener("click", () => { sel = []; hint = ""; updateSelection(); board.querySelector(".th-tile")?.focus(); });
       root.querySelector("#th-submit").addEventListener("click", submit);
+      updateSelection(false);
+    }
+    function signature() { return JSON.stringify(sel.slice().sort()); }
+    // Keep the focused button in the document. Rebuilding the grid on every keypress
+    // previously sent a keyboard player back to the first tile.
+    function updateSelection(write = true) {
+      root.querySelectorAll(".th-tile").forEach((b) => {
+        const on = sel.includes(b.dataset.k);
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", String(on));
+        b.classList.remove("shake");
+      });
+      root.querySelectorAll(".th-dot").forEach((dot, i) => dot.classList.toggle("gone", i < mistakes));
+      root.querySelector(".th-dots").setAttribute("aria-label", String(THREAD_LIVES - mistakes));
+      const duplicate = failed.has(signature());
+      root.querySelector("#th-clear").disabled = !sel.length;
+      root.querySelector("#th-submit").disabled = sel.length !== THREAD_ROWS || duplicate;
+      root.querySelector("#thHint").textContent = hint || (duplicate ? "Already tried. Swap a tile." : "Choose four related tiles.");
+      if (write) checkpoint();
     }
     function toggle(k) {
       const i = sel.indexOf(k);
       if (i >= 0) sel.splice(i, 1);
       else if (sel.length < THREAD_ROWS) sel.push(k);
-      else return;   // four is the whole guess — silently ignoring a fifth beats clearing what they picked
-      paint();
+      else return;
+      hint = "";
+      updateSelection();
     }
     function submit() {
+      if (over || failed.has(signature())) return;
       const chosen = sel.map((k) => tiles.find((x) => x.key === k)).filter(Boolean);
       if (chosen.length !== THREAD_ROWS) return;
       const gi = chosen[0].gi;
       if (chosen.every((x) => x.gi === gi)) {
         solved.push(gi); mine.add(gi); sel = []; sfx("good");
+        hint = "";
         if (solved.length === THREAD_ROWS) return finish(true);
+        checkpoint();
         paint();
+        root.querySelector("#th-last, .th-tile:enabled")?.focus({ preventScroll: true });
         return;
       }
-      mistakes++; sfx("bad");
+      failed.add(signature());
+      mistakes = failed.size; sfx("bad");
       // "One away" — the near miss is the whole texture of a grouping puzzle, and without it a wrong guess
       // teaches nothing. Counted over the four, so it can only ever report a genuine 3-of-4.
       const counts = {};
       chosen.forEach((x) => { counts[x.gi] = (counts[x.gi] || 0) + 1; });
       const near = Object.values(counts).some((n) => n === THREAD_ROWS - 1);
-      paint();
-      const board = root.querySelector("#thBoard");
-      board.querySelectorAll(".th-tile.on").forEach((b) => b.classList.add("shake"));
-      toast(near ? "One away" : "Not a group");
-      setTimeout(() => {
-        board.querySelectorAll(".th-tile.shake").forEach((b) => b.classList.remove("shake"));
-        if (mistakes >= THREAD_LIVES) finish(false); else { sel = []; paint(); }
-      }, 620);
+      if (mistakes >= THREAD_LIVES) return finish(false);
+      hint = near ? "One away. Swap one tile." : "Not a group. Try a different combination.";
+      updateSelection();
+      root.querySelectorAll(".th-tile.on").forEach((b) => b.classList.add("shake"));
+      root.querySelector(".th-tile.on")?.focus({ preventScroll: true });
     }
     function finish(win) {
       over = true;
       // A perfect run is one with no mistakes at all — the same bar the other five games set for the gold
       // tile. `score` is groups found, which is what the tile's tagline reads back.
-      const found = solved.length;
-      markGamePlayed("thread", win && mistakes === 0, found, THREAD_ROWS); save(); checkAchievements();
+      const found = mine.size;
+      if (!review && !practice && day === gameDayStr()) {
+        checkpoint();
+        markGamePlayed("thread", win && mistakes === 0, found, THREAD_ROWS); save();
+      }
       const shareHTML = gameShareHTML("thread", found, THREAD_ROWS, "1".repeat(found) + "-".repeat(Math.max(0, THREAD_ROWS - found)),
         mistakes === 0 ? "No mistakes" : mistakes + (mistakes === 1 ? " mistake" : " mistakes"));
       if (!win) puzzle.forEach((_, gi) => { if (!solved.includes(gi)) solved.push(gi); });   // show the answer
@@ -53289,7 +56831,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the marks on the bands are what say which is which, so the line points at them rather than repeating them
       p.textContent = msg + (win ? "" : " The ones you missed are greyed out.") + " Tap a term to read it.";
       shell.insertBefore(p, root.querySelector("#thBoard"));
-      p.insertAdjacentHTML("afterend", shareHTML);
+      if (!practice) p.insertAdjacentHTML("afterend", shareHTML);
+      if (!practice && !review && day === gameDayStr()) dailyAchievements(shell);
+      const acts = root.querySelector("#thActions");
+      acts.classList.add("daily-links");
+      if (GAME_DAY) return;
+      acts.insertAdjacentHTML("afterbegin", dailyNextHTML() + (practice ? '<button class="btn ghost" id="th-done">Back to results</button>' :
+        '<button class="btn ghost" id="th-retry">Practise board</button>'));
+      acts.querySelector("#th-done")?.addEventListener("click", () => PAGES.thread(root, { review: true }));
+      acts.querySelector("#th-retry")?.addEventListener("click", () => {
+        practice = true;
+        over = false; hint = ""; sel = []; mistakes = 0;
+        solved.length = 0; mine.clear(); failed.clear();
+        tiles = pick(tiles);
+        renderAll();
+        root.querySelector(".th-tile").focus();
+      });
     }
   };
 
@@ -54675,14 +58232,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         <p class="cred-foot">Generated ${when(C.generated)} from ${C.filesRead || 0} data files. The rest of Folio’s credits — the texts, the fonts, the schedulers — are on the <a href="#mission">About page</a>.</p>
       </div>`;
   };
-  PAGES.findit = function (root) {
-    if (gameLockedToday(root, "findit")) return;
+  PAGES.findit = function (root, params) {
+    if (dailyLocked(root, "findit", params)) return;
     PAGES.findit2(root);
   };
   /* HOW FAR? (2026-10-30, on request): five pairs of places joined by a straight line on the globe; a guess within 10 % of the distance wins the round. The game is
      `howFar` in atlas/atlas-windows.js (it plays on the card windows' engine, as Find it does); docs/minigames.md "How far?" has the rules. */
-  PAGES.howfar = function (root) {
-    if (gameLockedToday(root, "howfar")) return;
+  PAGES.howfar = function (root, params) {
+    if (dailyLocked(root, "howfar", params)) return;
     root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five distances</strong></div>';
     ensureData("atlas2embed").then((ok) => {
       if (!root.isConnected) return;
@@ -54713,14 +58270,32 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const a = (p / 100) * Math.PI * 2, x = C + R * Math.sin(a), y = C - R * Math.cos(a);
     return "M" + C + " " + C + "L" + C + " " + (C - R) + "A" + R + " " + R + " 0 " + (p > 50 ? 1 : 0) + " 1 " + x.toFixed(2) + " " + y.toFixed(2) + "Z";
   }
-  PAGES.pie = function (root) {
+  // Shuffle once per cycle in separate blocks. A question can move at most
+  // width - 1 places earlier between cycles, leaving 40 draws (eight days)
+  // between appearances, even when today's five straddle the join.
+  function dailyPieIndices(size) {
+    const day = Date.parse(gameDayStr() + "T00:00:00Z") / 86400000;
+    const ring = seededShuffle(Array.from({ length: size }, (_, i) => i), mulberry32(hashStr("pie-ring")));
+    const width = Math.max(1, Math.min(Math.ceil(size / 2), size - 8 * PIE_ROUNDS + 1));
+    const picks = [];
+    for (let k = day * PIE_ROUNDS; picks.length < PIE_ROUNDS;) {
+      const cycle = Math.floor(k / size), offset = k - cycle * size;
+      const start = Math.floor(offset / width) * width;
+      const block = seededShuffle(ring.slice(start, start + width), mulberry32(hashStr("pie-" + cycle + "-" + start)));
+      const part = block.slice(offset - start, offset - start + PIE_ROUNDS - picks.length);
+      picks.push(...part);
+      k += part.length;
+    }
+    return dayPick("pie", picks, PIE_ROUNDS);
+  }
+  PAGES.pie = function (root, params) {
     detachKeys();
-    if (gameLockedToday(root, "pie")) return;
+    if (dailyLocked(root, "pie", params)) return;
     if (!dataReady("pie")) {
       root.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Setting up today’s five questions</strong></div>';
       ensureData("pie").then((ok) => {
         if (!root.isConnected || !gameRouteIs("pie")) return;
-        if (ok) { PAGES.pie(root); return; }
+        if (ok) { PAGES.pie(root, params); return; }
         root.innerHTML = '<div class="data-loading dl-fail" role="alert"><strong>What share? could not be set up</strong><span class="dl-note">Its questions did not load. Check your connection and try again.</span><button class="btn" type="button" id="pieReload">Reload</button></div>';
         const b = root.querySelector("#pieReload"); if (b) b.addEventListener("click", () => location.reload());
       });
@@ -54728,12 +58303,24 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     const POOL = piePool();
     if (POOL.length < PIE_ROUNDS) { root.innerHTML = emptyPlacard("Coming soon", ICON.pie, "Not enough questions to play yet.", () => route("home"), "Back home"); return; }
-    const picks = dayPick("pie", POOL.map((_, i) => i), PIE_ROUNDS).map((i) => POOL[i]);
-    const results = gameProgress("pie") || [];   // a round answered stays answered: a run left half way resumes at the next round
-    const guesses = [];                          // this visit's guesses, for the summary (a resumed round's guess is not kept)
+    const day = gameDayStr(), saved = dailyRun("pie");
+    const reviewing = !GAME_DAY && gamePlayedToday("pie");
+    const results = reviewing ? saved.results.slice() : gameProgress("pie") || [];
+    // Preserve the five prompts across edits and the previous version's mid-game saves.
+    const questionId = (it) => hashStr(JSON.stringify([it.q, it.a]));
+    const poolById = new Map(POOL.map((it) => [questionId(it), it]));
+    const indices = results.length && !saved ? dayPick("pie", POOL.map((_, i) => i), PIE_ROUNDS) : dailyPieIndices(POOL.length);
+    const picks = indices.map((i, k) => saved?.questions ? poolById.get(saved.questions[k]) : POOL[i]);
+    // Never pair an old guess with a different prompt if a question was withdrawn.
+    const spares = POOL.filter((it) => !picks.includes(it));
+    for (let k = results.length; k < picks.length; k++) if (!picks[k]) picks[k] = spares.shift();
+    const questions = picks.map((it) => it ? questionId(it) : null);
+    const prompt = (it) => it.q.replace(/\b([wW])hat percentage of\b/, "$1hat share of");
+    const guesses = saved ? saved.guesses.slice() : [];
+    let practice = false;
     let r = Math.min(results.length, PIE_ROUNDS), val = 50, answered = false;
     const C = 100, R = 90;
-    root._pieApi = { answers: () => picks.map((x) => x.a) };   // for .claude/test-pie.js: the day's answers, which the page never shows before a guess
+    root._pieApi = { answers: () => picks.map((x) => x?.a) };   // for .claude/test-pie.js: the day's answers, which the page never shows before a guess
     if (r >= PIE_ROUNDS) return finish();
     renderRound();
 
@@ -54745,13 +58332,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       root.innerHTML = `
         <div class="dc-shell pie-game">
           <div class="page-head" style="margin-bottom:14px">
-            <span class="eyebrow">What share?</span>
+            <span class="eyebrow">${practice ? "Practice · Unscored" : "What share?"}</span>
             <h1 style="font-size:28px">Round ${r + 1} <span style="color:var(--ink-faint)">/ ${PIE_ROUNDS}</span></h1>
           </div>
-          ${pips()}
+          ${practice ? "" : pips()}
           <div class="dc-q">
             <div class="dc-meta"><span>${esc(it.cat || "")}</span><span>Within ${PIE_MARGIN} points to win</span></div>
-            <p class="qtext" style="font-size:21px">${esc(it.q)}</p>
+            <p class="qtext" style="font-size:21px">${esc(prompt(it))}</p>
             <div class="pie-wrap">
               <svg class="pie-chart" id="pieChart" viewBox="0 0 200 200" role="slider" tabindex="0" aria-label="Your answer, in per cent" aria-valuemin="0" aria-valuemax="100">
                 <circle class="pie-base" cx="${C}" cy="${C}" r="${R}"/>
@@ -54783,7 +58370,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const a = (val / 100) * Math.PI * 2, x = C + R * Math.sin(a), y = C - R * Math.cos(a);
       const edge = root.querySelector("#pieEdge"); edge.setAttribute("x2", x.toFixed(2)); edge.setAttribute("y2", y.toFixed(2));
       const knob = root.querySelector("#pieKnob"); knob.setAttribute("cx", x.toFixed(2)); knob.setAttribute("cy", y.toFixed(2));
-      root.querySelector("#pieRead").textContent = val + "%";
+      root.querySelector("#pieRead").textContent = answered ? picks[r].a + "%" : val + "%";
       svg.setAttribute("aria-valuenow", String(val));
       svg.setAttribute("aria-valuetext", val + " per cent");
       svg.classList.toggle("locked", answered);
@@ -54838,43 +58425,64 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (answered) return;
       answered = true;
       const it = picks[r], off = Math.abs(val - it.a), ok = off <= PIE_MARGIN;
-      results[r] = ok; guesses[r] = val;
+      if (!practice) {
+        results[r] = ok; guesses[r] = val;
+        if (day === gameDayStr()) setGameProgress("pie", results, { questions, results: results.slice(), guesses: guesses.slice() });
+      }
       sfx(ok ? "good" : "bad");
-      setGameProgress("pie", results.slice(0, r + 1));
       paint();
       root.querySelector("#pieAnswer").setAttribute("d", pieSlicePath(it.a, C, R));
       root.querySelector("#pieChart").classList.add(ok ? "ok" : "no");
-      root.querySelector("#pieHint").innerHTML = `<span class="pie-key pie-key-you"></span>Your slice <span class="pie-key pie-key-ans"></span>The answer`;
+      const wrap = root.querySelector(".pie-wrap");
+      wrap.classList.add("answered");
+      root.querySelector("#pieRead").removeAttribute("aria-hidden");
+      root.querySelector("#pieHint").innerHTML = `<span class="pie-key pie-key-ans"></span>Answer <span class="pie-key pie-key-you"></span>Your guess <span class="pie-guess ${ok ? "ok" : "no"}">${val}%</span>`;
+      if (wrap.getBoundingClientRect().bottom > window.innerHeight - 80) wrap.scrollIntoView({ block: "center" });
       root.querySelector("#pieActions").innerHTML = "";
       const rev = root.querySelector("#pieReveal"); rev.hidden = false;
       rev.innerHTML = `
-        <div class="tf-verdict ${ok ? "ok" : "no"}">${ok ? "Within the margin" : "Not quite"} — it's <b>${it.a}%</b>. You said <span class="pie-guess ${ok ? "ok" : "no"}">${val}%</span>${off ? ", " + off + " point" + (off === 1 ? "" : "s") + " " + (val > it.a ? "over" : "under") : ", exactly"}.</div>
+        <div class="tf-verdict ${ok ? "ok" : "no"}" role="status">${!off ? "Exact hit!" : ok ? "Within the margin" : "Not quite"}${off ? " · " + off + " point" + (off === 1 ? "" : "s") + " " + (val > it.a ? "over" : "under") : ""}<span class="vh">. Answer ${it.a}%. Your guess ${val}%.</span></div>
         <p class="tf-why">${tfWhyHTML(it)}</p>
         ${sourcesHTML(it.src, { shut: true })}
-        <button class="btn" id="pieNextRound" type="button">${r + 1 < PIE_ROUNDS ? "Next question" : "See results"}</button>`;
+        <button class="btn" id="pieNextRound" type="button">${practice ? "Back to results" : r + 1 < PIE_ROUNDS ? "Next question" : "See results"}</button>`;
       tfWireWhy(rev);
-      rev.querySelector("#pieNextRound").addEventListener("click", () => { r++; if (r < PIE_ROUNDS) renderRound(); else finish(); });
+      rev.querySelector("#pieNextRound").addEventListener("click", () => {
+        if (practice || ++r >= PIE_ROUNDS) finish();
+        else renderRound();
+        root.querySelector(".pie-game").scrollIntoView({ block: "start" });
+      });
     }
     function finish() {
       const score = results.filter(Boolean).length;
-      markGamePlayed("pie", score === PIE_ROUNDS, score, PIE_ROUNDS);
-      setGameProgress("pie", null);
-      save(); checkAchievements();
+      if (!practice && !reviewing && day === gameDayStr()) {
+        markGamePlayed("pie", score === PIE_ROUNDS, score, PIE_ROUNDS);
+        setGameProgress("pie", null);
+      }
+      const errors = picks.flatMap((it, i) => it && Number.isFinite(guesses[i]) ? [Math.abs(it.a - guesses[i])] : []);
+      const average = errors.length ? (errors.reduce((a, b) => a + b, 0) / errors.length).toFixed(1) : "";
       const msg = score === 5 ? "Five out of five — a sharp eye for proportion." : score >= 4 ? "Excellent — nearly every slice right." : score >= 3 ? "Solid — most of your slices were close." : score >= 2 ? "Some of those shares are surprising." : "The world’s proportions are full of surprises.";
       root.innerHTML = `
         <div class="dc-shell pie-game">
           <div class="page-head"><span class="eyebrow">What share?</span><h1>You scored ${score} <span style="color:var(--ink-faint)">/ ${PIE_ROUNDS}</span></h1></div>
           <p style="color:var(--ink-soft); margin:-4px 0 18px; font-family:var(--serif)">${msg}</p>
-          <div class="tf-summary">${picks.map((it, k) => `
+          ${average ? `<p class="daily-stat">Average error <b>${average} percentage points</b> · ${errors.filter((e) => !e).length} exact</p>` : ""}
+          <div class="tf-summary">${picks.map((it, k) => !it ? '<p class="tf-sum-q">This question is no longer available.</p>' : `
             <div class="tf-sum-row">
               <span class="tf-sum-mark ${results[k] ? "ok" : "no"}">${results[k] ? "✓" : "✗"}</span>
-              <div><p class="tf-sum-q">${esc(it.q)}</p><p class="tf-sum-a"><b>${it.a}%</b>${typeof guesses[k] === "number" ? ` (you said <span class="pie-guess ${results[k] ? "ok" : "no"}">${guesses[k]}%</span>)` : ""}. ${tfWhyHTML(it)}</p>${sourcesHTML(it.src, { compact: true })}</div>
+              <div><p class="tf-sum-q">${esc(prompt(it))}</p><p class="tf-sum-a"><b>${it.a}%</b>${typeof guesses[k] === "number" ? ` (you said <span class="pie-guess ${results[k] ? "ok" : "no"}">${guesses[k]}%</span>)` : ""}. ${tfWhyHTML(it)}</p>${sourcesHTML(it.src, { compact: true })}${results[k] ? "" : `<button class="btn ghost" type="button" data-pie-retry="${k}">Practise this question</button>`}</div>
             </div>`).join("")}</div>
           ${gameShareHTML("pie", score, PIE_ROUNDS, results.slice(0, PIE_ROUNDS).map((x) => (x ? "1" : "0")).join(""))}
           <p class="tf-tomorrow">${gameNextLine("Five fresh questions arrive tomorrow.")}</p>
-          <div class="tf-actions"><button class="btn ghost" id="pie-home" type="button">Home</button></div>
+          <div class="tf-actions daily-links">${dailyNextHTML()}<button class="btn ghost" id="pie-home" type="button">Home</button></div>
         </div>`;
       tfWireWhy(root.querySelector(".tf-summary"));
+      root.querySelectorAll("[data-pie-retry]").forEach((btn) => btn.addEventListener("click", () => {
+        practice = true;
+        r = Number(btn.dataset.pieRetry);
+        renderRound();
+        root.querySelector(".pie-game").scrollIntoView({ block: "start" });
+      }));
+      if (!practice && !reviewing && day === gameDayStr()) dailyAchievements(root.querySelector(".pie-game"));
       root.querySelector("#pie-home").addEventListener("click", () => route("home"));
     }
   };
@@ -56568,9 +60176,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* ---------- THE SIGNED-IN PAGE, IN FOUR TABS (Nov 2026, out of the page audit) ----------
      It was one column ten screens long on a laptop and fifteen on a phone, in an order that put what a
      reader studies WITH — their cards, their review statistics — five thousand pixels down, under the
-     friends list, fifty badges and every collection on the site. It is now a hero, one row of figures and
+     friends list, fifty badges and every collection on the site. It is now a hero, the showcase, one row of figures and
      four tabs:
-       Overview    the three ways into your cards, the showcase, the collections you have started
+       Overview    the three ways into your cards, the collections you have started
        Statistics  review statistics, deck statistics, beyond the cards, suspended cards
        Badges      what you have earned and the few you are nearest to
        Friends     the friends list (the tab carries a count while a request is waiting)
@@ -56683,15 +60291,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           <button class="auth-btn sm danger" id="delSave" type="button">Delete my account</button>
         </div>
       </div>
+      <div id="showcase"></div>
       ${acctTilesHTML(S, true)}
       <div class="acct-tabs" role="tablist" aria-label="Account sections">${ACCT_TABS.map(tabBtn).join("")}</div>
       ${panel("overview", `
         <div class="section-label">Your cards</div>
         ${acctLinksHTML()}
-        ${/* THE RELIQUARY (Aug 2026, on request). The showcase is part of the profile — the four artefacts
-              a reader has chosen to be seen holding — and its "See Reliquary" button is the one way to the
-              whole collection from here (the inventory section this page once carried as well is gone). */""}
-        <div id="showcase"></div>
         <div class="section-label">Collection progress</div>
         <div class="coll-levels" id="collLevels"></div>`)}
       ${panel("stats", acctStatsHTML())}
@@ -57154,7 +60759,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function serializeGlossaryI18n(lang) {
     const G = window.GLOSSARY_I18N || {}, flat = {};
     Object.keys(G).forEach((k) => { if (G[k] && G[k][lang]) flat[k] = G[k][lang]; });
-    return "/* Glossary descriptions translated into " + lang + " (slug -> text; same three-sentence rules as the English in\n" +
+    return "/* Glossary descriptions translated into " + lang + " (slug -> text; same five-sentence maximum as the English in\n" +
       "   glossary.js). Lazy: fetched by the `glossI18n:" + lang + "` data bundle only when the site language is " + lang + ".\n" +
       "   The bundle's `after` hook in app.js drains window.GLOSSARY_I18N_IN into the shipped baseline\n" +
       "   (PRISTINE_GLOSS_I18N) and layers any admin edits on top, producing window.GLOSSARY_I18N[slug][lang] —\n" +
@@ -57359,6 +60964,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 'childish. Use BCE and CE, never BC or AD. Give measurements in metric first\n' +
 'with the imperial in brackets. Write numbers above twenty as numerals. Do\n' +
 'not use parentheses for asides.\n' +
+'Spell out prehistoric dates throughout the card. Write 4.5 billion years ago,\n' +
+'2.6 million years ago or 625.000 years ago.\n' +
 '\n' +
 'Do not invent anything. If you are unsure of a date, a name or a figure,\n' +
 'leave the claim out and tell me about it after the file.\n' +
@@ -57507,7 +61114,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       "</div>").join("");
     // the forgetting curve, drawn in theme colours: memory fading without help (dashed), and the same
     // memory lifted by reviews timed just before the fall — each hop longer than the last
-    const curveSVG = forgettingCurveFigureHTML();
+    const curveSVG = forgettingCurveFigureHTML(true);
     const step = (n, b, s) => `<li><span class="hi-num">${n}</span><div class="ms-body"><b>${b}</b><span>${s}</span></div></li>`;
     // …and the same wrapper the changelog body needed, for the same reason: the answer's own padding was
     // keeping a shut question ~18px tall and letting a clipped line of the answer show through it.
@@ -57538,9 +61145,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   and has been since the deck page was renamed Collections; two pages called Library is how a
                   reader ends up on the wrong one. The collections are reached from the Collections tab,
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
-            ${step(1, "Pick a subject", "Open <b>Collections</b> from the bar and choose a collection. Its cards join your daily review.")}
+            ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
-            ${step(3, "Try to remember", "Every card is a sentence with a blank. Say the answer to yourself first — really try — then press <b>Reveal answer</b>. The trying is what builds the memory.")}
+            ${step(3, "Try to remember", "Write your answer, then reveal it. Press and hold a collection or deck on Home to change <b>Answer mode</b> or turn <b>Derivative questions</b> on or off.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}
             ${step(5, "Come back tomorrow", "Cards you know well wait for weeks. Cards you miss return within minutes. A few minutes a day is all it takes.")}
           </ol>
@@ -57649,6 +61256,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           </ul>
         </div>
       </div>`;
+    const curve = root.querySelector(".msn-curve-open");
+    curve.addEventListener("click", () => openImageViewer({
+      diagram: curve.querySelector("svg"), label: "Memory curve",
+      alt: curve.closest("figure").querySelector("figcaption").textContent
+    }));
     root.querySelectorAll(".clog-head").forEach((b) => b.addEventListener("click", () => {
       const day = b.closest(".clog-day");
       const open = day.classList.toggle("open");
@@ -57841,7 +61453,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (tail ? tail[1] + '<span class="set-tail">' + tail[2] + " " + btn + "</span>" : short + (btn ? " " + btn : "")) + "</p>" +
         (more ? '<p class="set-extra" id="' + id + '" hidden>' + more + "</p>" : "") + (sub || "") + "</div>";
     };
-    const ttsRowsOn = () => ttsSupported() && S.settings.ttsButtons !== false;
+    const ttsRowsOn = () => ttsSupported() && (S.settings.ttsButtons !== false || S.settings.ttsAutoRead === true);
     // Chrome's Data Saver: lightMode() is on whatever the switch says, so the switch is drawn as the readout it is
     const browserSaver = !!(navigator.connection && navigator.connection.saveData === true);
     const setHead = (accent, svg, title) => `<div class="set-head" style="--msn-accent:${accent}"><span class="msn-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${svg}</svg></span><h2>${title}</h2></div>`;
@@ -57879,7 +61491,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               is formatted poorly and has big empty spaces"). Auto-placement pairs cards by ROW, so a one-row card sat
               beside the ten-row Study card with ~1900px of nothing under it. Each column is its own stack, grouped so
               the two come out about level (Nov 2026, re-measured after the descriptions went behind "More"): Study
-              and Data on the left; Accessibility, Reading, Audio and Atlas on the right. On a phone the columns
+              with Data and Atlas on the left, Accessibility with Reading and Audio on the right. On a phone the columns
               simply stack in this order. See .settings / .set-col in styles.css. */""}
         <div class="set-col">
         <div class="set-card">
@@ -57963,16 +61575,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><button class="btn ghost" id="schedOpen" type="button" aria-describedby="schedOpenWhat">${schedModeOf(null) === "fsrs" ? "FSRS \u00b7 " + Math.round(deckSchedCfg(null).retention * 100) + "%" : "SM-2"}</button><span id="schedOpenWhat" hidden>The scheduler in force. Opens the scheduling options.</span></div>
           </div>
           <div class="set-row">
-            ${/* ANSWER BEFORE REVEALING (Sep 2026) — the one switch for every deck (a per-deck override stood
-                  beside it until Oct 2026, on request). It is off by default because it makes studying harder on purpose, which is a thing to be
-                  opted into rather than done to somebody — the same line the site-wide read-aloud switch
-                  draws. The copy states the finding rather than the mechanism, since the mechanism ("the
-                  Reveal button is disabled") is visible on the card and the reason is not. */""}
-            ${info("Answer before revealing", "Reveal waits until you type an answer or press “I don’t know”.", "Trying to remember and failing teaches you more than reading the answer does — reading it feels like studying and is closer to rereading.")}
-            <div class="ctl"><div class="switch ${S.settings.attemptFirst ? "on" : ""}" id="sw-attempt" role="switch" aria-label="Answer before revealing" tabindex="0" aria-checked="${!!S.settings.attemptFirst}"></div></div>
-          </div>
-          <div class="set-row">
-            ${/* RECALL IN FULL — see deckRecall. Off by default, on the same reasoning: it makes studying
+            ${/* RECALL IN FULL — see deckRecall. Off by default because it makes studying
                   harder on purpose. The copy says what the reader will be asked to DO, since the point is
                   a habit rather than a setting. */""}
             ${info("Recall in full", "Asks you to write all you remember before the answer shows.", "Not just the missing word: everything you can remember about the term. What you wrote is put beside the answer so you can mark it yourself, and then thrown away. Nobody sees it and nothing is stored.")}
@@ -58010,6 +61613,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   rows about one file. The two buttons stand under the prose, so neither squeezes it. */""}
             ${info("Back up and restore", "Download your progress as one file, or restore from one.", "The file holds every card's schedule, your streak, badges, artefacts and settings. Restoring replaces the progress on this device with the file's; your settings are merged, and nothing else on this device is touched.", `<p class="set-sub" id="backupWhen">${backupLastAt() ? "Last downloaded on this device " + esc(new Date(backupLastAt()).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })) + "." : "No backup has been downloaded on this device yet."}</p>`)}
             <div class="ctl set-ctl-line"><button class="btn ghost" id="export" type="button" aria-label="Export a backup file">Export</button><button class="btn ghost" id="importBtn" type="button" aria-label="Import\u2026 restore from a backup file">Import…</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
+          </div>
+        </div>
+        <div class="set-card">
+          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
+          <div class="set-row set-row-stack">
+            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
+            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
+            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
           </div>
         </div>
         </div>
@@ -58106,20 +61717,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${info("Sound effects", "Soft clicks and chimes for buttons, card reveals, grades and level-ups.")}
             <div class="ctl"><div class="switch ${S.settings.sfx !== false ? "on" : ""}" id="sw-sfx" role="switch" aria-label="Sound effects" tabindex="0" aria-checked="${S.settings.sfx !== false}"></div></div>
           </div>
-          ${/* READ ALOUD (Oct 2026, on request). The play triangles beside Question, Answer and Background on history,
-                science and special cards — see ttsSectionOk. The voice list arrives asynchronously, so the select
-                is re-filled by `_ttsVoicesHook` rather than read once; it is never hidden on an empty list, which
-                is what the device reports before its voices load. */""}
-          ${/* THE VOICE AND THE SPEED BELONG TO THE SWITCH (Nov 2026, out of the page audit): both rows are `.tts-dep`
-                and are in the page only while the buttons are on and the browser can speak — they stayed live with
-                the switch off, which is three controls for a feature that is not there. "Play sample" stands beside
-                the voice it plays, where it was a row of its own. */""}
+          ${/* Both reading modes use the same voice and speed. */""}
           <div class="set-row">
             ${ttsSupported()
-              ? info("Read-aloud buttons", "A play button beside Question, Answer and Background reads it aloud.", "On history, science and special cards, in an English voice.")
-              : info("Read-aloud buttons", "This browser has no speech engine, so the play buttons are not shown.")}
+              ? info("Read-aloud buttons", "Tap the headphones beside Question, Answer or Background to listen.", "Pause, resume or drag the slider to skip ahead or go back. Times are estimates. The player closes when the section ends.")
+              : info("Read-aloud buttons", "This browser has no speech engine, so the headphones are hidden.")}
             <div class="ctl"><div class="switch ${S.settings.ttsButtons !== false ? "on" : ""}" id="sw-tts" role="switch" aria-label="Read-aloud buttons" tabindex="0" aria-checked="${S.settings.ttsButtons !== false}"></div></div>
           </div>
+          ${ttsSupported() ? `<div class="set-row">
+            ${info("Read cards automatically", "Hear the question first, then the answer and Background on reveal.", "Folio reads the main answer term and the Background text, even when collapsed. It skips tables. Language decks keep their own audio settings.")}
+            <div class="ctl"><div class="switch ${S.settings.ttsAutoRead === true ? "on" : ""}" id="sw-tts-auto" role="switch" aria-label="Read cards automatically" tabindex="0" aria-checked="${S.settings.ttsAutoRead === true}"></div></div>
+          </div>` : ""}
           <div class="set-row set-row-stack tts-dep"${ttsRowsOn() ? "" : " hidden"}>
             <div class="info"><h3>Voice</h3><p id="ttsVoiceNote">Automatic picks the most natural English voice your device has.</p></div>
             <div class="ctl set-ctl-line"><select class="set-sel" id="ttsVoiceSel" aria-label="Read-aloud voice"></select><button type="button" class="btn ghost" id="ttsTry">Play sample</button></div>
@@ -58129,14 +61737,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="ctl"><div class="fs-pick units-pick" id="ttsRatePick" role="group" aria-label="Reading speed">${
               [["slow", "Slow"], ["normal", "Normal"], ["fast", "Fast"]].map((r) => { const on = (TTS_RATES[S.settings.ttsRate] ? S.settings.ttsRate : "normal") === r[0]; return `<button type="button" data-ttsrate="${r[0]}" class="${on ? "on" : ""}" aria-pressed="${on}">${r[1]}</button>`; }).join("")
             }</div></div>
-          </div>
-        </div>
-        <div class="set-card">
-          ${setHead("var(--geo)", '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/>', "Atlas")}
-          <div class="set-row set-row-stack">
-            ${/* stacked: at the column's ~350px the country select beside the prose wrapped "Home location" to two lines */""}
-            <div class="info"><h3>Home location</h3><p>The Atlas globe opens centred on this place.</p></div>
-            <div class="ctl"><select class="set-sel" id="homeSel" aria-label="Atlas home location">${homeOpts}</select></div>
           </div>
         </div>
         </div>
@@ -58225,17 +61825,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     if (swSfx) { swSfx.addEventListener("click", toggleSfx); swSfx.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleSfx(); } }); }
 
-    // read-aloud: the buttons switch, the voice list, the speed and a sample
-    const swTts = root.querySelector("#sw-tts");
-    const toggleTts = () => {
-      S.settings.ttsButtons = S.settings.ttsButtons === false;   // flip: false -> true, anything else -> false
-      save();
-      swTts.classList.toggle("on", S.settings.ttsButtons !== false);
-      swTts.setAttribute("aria-checked", String(S.settings.ttsButtons !== false));
-      if (S.settings.ttsButtons === false) ttsStop();
-      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !ttsRowsOn(); });   // the voice and the speed go with the switch
-    };
-    if (swTts) { swTts.addEventListener("click", toggleTts); swTts.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleTts(); } }); }
+    // The device can deliver its voice list asynchronously.
     const ttsSel = root.querySelector("#ttsVoiceSel");
     const fillTtsVoices = () => {
       if (!ttsSel || !ttsSel.isConnected) return;
@@ -58295,6 +61885,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.addEventListener("click", flip);
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
     };
+    const updateTtsRows = () => {
+      const on = ttsRowsOn();
+      if (!on) ttsStop();
+      root.querySelectorAll(".tts-dep").forEach((r) => { r.hidden = !on; });
+    };
+    wireSwitch("#sw-tts", () => S.settings.ttsButtons !== false, (v) => { S.settings.ttsButtons = v; updateTtsRows(); });
+    wireSwitch("#sw-tts-auto", () => S.settings.ttsAutoRead === true, (v) => { S.settings.ttsAutoRead = v; updateTtsRows(); });
     wireSwitch("#sw-anim", () => S.settings.animations !== false, (v) => { S.settings.animations = v; });
     wireSwitch("#sw-contrast", () => !!S.settings.contrast, (v) => { S.settings.contrast = v; });
     /* Load balancing. It goes through the same wireSwitch as the two above — the extra call is
@@ -58305,7 +61902,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        Settings page is not one of the three that mount it, so nothing would repaint it away by itself, and a
        panel still floating over the page a switch has just disabled reads as a switch that did nothing. */
     { const sb = root.querySelector("#schedOpen"); if (sb) sb.addEventListener("click", openSchedSheet); }
-    wireSwitch("#sw-attempt", () => !!S.settings.attemptFirst, (v) => { S.settings.attemptFirst = v; });
     wireSwitch("#sw-recall", () => !!S.settings.recallFirst, (v) => { S.settings.recallFirst = v; });
     wireSwitch("#sw-lightdata", () => lightMode(), (v) => {
       S.settings.saveData = v;
@@ -58524,7 +62120,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the CARD variant is pressed from inside a session, so the record is taken before route() clears it;
       // the plain one is pressed from the home page and has nothing to hold
       studyHold = cardId ? readStudySession() : null;
-      route("admin", cardId ? { card: cardId, tab: "cards" } : { tab: "cards" });
+      route("admin", cardId ? { card: cardId } : undefined);
     });
     document.body.appendChild(b);
   }
@@ -58544,7 +62140,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      `.claude/mark-sources-blocked.js`) so the list can say WHY rather than merely that.
      A flagged card that later reaches the bar reads as met — the count is the truth, the flag is a note. */
   function cardSourceState(id) {
-    const c = CARD_BY_ID[id]; if (!c) return null;
+    const c = CARD_BY_ID[id]; if (!c || (BASE_CARD_IDS.has(id) && !_cardExtraIn.has(cardExtraPrefix(id)))) return null;
     const n = cardSources(c).length, bar = srcTargetFor(c);
     if (n >= bar) return { n, bar, cls: "ok", why: "" };
     return { n, bar, cls: typeof c.sourcesBlocked === "string" && c.sourcesBlocked.trim() ? "blocked" : "short", why: String(c.sourcesBlocked || "").trim() };
@@ -58554,13 +62150,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ? "Sources: " + s.n + " of " + s.bar + " — researched, no further qualifying source found. " + s.why
       : "Sources: " + s.n + " of " + s.bar + " — needs " + (s.bar - s.n) + " more.";
   }
-  /* The same chip on a curated glossary term, against the lower GLOSS_SRC_TARGET bar. Two states, not the
-     cards' three: there is no `sourcesBlocked` on a term, because five qualifying works for one card is a
-     research finding worth recording on the card and two for a three-sentence description is not — a term
-     that genuinely cannot reach the bar belongs in the batch log, in prose. Deck terms are skipped: the
-     bar is Folio's editorial standard for its own glossary, and a stranger's deck is not held to it. */
+  // Only curated terms use the coverage chip. Record outstanding research in the audit.
   function glossSourceChip(k) {
-    if (uGlossParse(k)) return "";
+    if (uGlossParse(k) || !dataReady("glossExtra")) return "";
     const n = glossSources(k).length;
     if (n >= GLOSS_SRC_TARGET) return "";
     return '<span class="acr-src short" title="' + esc("Sources: " + n + " of " + GLOSS_SRC_TARGET + " — needs " + (GLOSS_SRC_TARGET - n) + " more.") + '">' + n + "/" + GLOSS_SRC_TARGET + "</span>";
@@ -58573,36 +62165,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     else if (mode === "modified") arr.sort((a, b) => cardModifiedAt(b) - cardModifiedAt(a));
     else if (mode === "chronological") arr.sort((a, b) => cardStartYear(CARD_BY_ID[a]) - cardStartYear(CARD_BY_ID[b]));
     // fewest sources first, so the citation pass can be worked straight down the list
-    else if (mode === "sources") arr.sort((a, b) => { const x = cardSourceState(a), y = cardSourceState(b); return (x ? x.n : 0) - (y ? y.n : 0) || a.localeCompare(b); });
+    else if (mode === "sources") arr.sort((a, b) => { const x = cardSourceState(a), y = cardSourceState(b); return (x ? x.n : Infinity) - (y ? y.n : Infinity) || a.localeCompare(b); });
     return arr; // "order" keeps natural order of appearance
   }
 
-  // tab: the Dashboard is where the editor OPENS (Aug 2026, on request) — a fresh session lands on the
-  // whole-site figures rather than in the middle of a deck. A session that was interrupted mid-edit still
-  // comes back to the card it was on; see restoreAdminUI, which exists because auto-save can live-reload
-  // the page between keystrokes.
+  // A cold load of #admin starts here. Later visits enter through route().
   const adminState = { tab: "dashboard", node: null, card: null, search: "", treeCollapsed: false, glossKey: null, glossTag: null, expanded: {}, selected: new Set(), sort: "order", glossSort: "az", lastSelId: null, preview: false };
   const CARD_I18N_LANGS = ["es", "fr", "de", "it", "nl", "ru", "ar", "zh", "ja"];   // the 9 site languages a card can carry (en = the base fields)
   const CARD_I18N_FIELDS = { question: 1, answer: 1, answerDate: 1, abstract: 1, answerText: 1 };   // translated per language; everything else is shared
-  // Remember where the editor was (open card / deck / tab / search / scroll) across FULL page reloads. Auto-save-to-files can make a
-  // file-watching dev server live-reload the page after every edit; without this you'd land back at the top of the deck each time.
+  // Keep the editor's working context without letting a previous section override the dashboard.
   const ADMIN_UI_KEY = "folio_admin_ui_v1";
   function loadAdminUI() { try { return JSON.parse(localStorage.getItem(ADMIN_UI_KEY)); } catch (e) { return null; } }
   let _adminUIT = 0;
   function saveAdminUINow() {
     const s = adminState, li = document.getElementById("adminListItems");
-    if (li) s._scroll = li.scrollTop;   // keep the latest admin scroll cached, so a save fired from another page still has it
-    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ tab: s.tab, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, preview: !!s.preview, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
+    if (li && li.clientHeight) s._scroll = li.scrollTop;   // keep the latest admin scroll cached, so a save fired from another page still has it
+    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ pane: s.pane, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
   }
   function saveAdminUI() { clearTimeout(_adminUIT); _adminUIT = setTimeout(saveAdminUINow, 200); }   // debounced; also flushed on pagehide below
   (function restoreAdminUI() {   // seed adminState from the last session (card/node validity is re-checked at render, once the tree is built)
     const u = loadAdminUI(); if (!u || typeof u !== "object") return;
-    // "accounts" is a retired tab (replaced by Feedback) — a session saved before that lands on Cards
-    if (typeof u.tab === "string" && u.tab !== "accounts") adminState.tab = u.tab;
+    if (u.pane === "list" || u.pane === "editor") adminState.pane = u.pane;
     if (typeof u.search === "string") adminState.search = u.search;
     if (typeof u.sort === "string") adminState.sort = u.sort;
     if (typeof u.glossSort === "string") adminState.glossSort = u.glossSort;
-    if (typeof u.preview === "boolean") adminState.preview = u.preview;
     if (u.expanded && typeof u.expanded === "object") adminState.expanded = u.expanded;
     adminState.node = u.node != null ? u.node : null;
     adminState.card = u.card || null;
@@ -58676,9 +62262,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function fieldVal(el) {
     if (!el || !el.dataset || !el.dataset.rich) return el ? el.value : "";
     if (!el.textContent.trim() && !el.querySelector("img,hr")) return "";   // a field cleared to just a stray <br>/whitespace stores as truly empty
-    if (el.querySelector('.ttip[data-auto]')) {   // strip the display-only auto gloss links so the saved source stays clean (hand-added links keep their span)
+    if (el.querySelector("[data-auto], [data-auto-class]")) {
       const clone = el.cloneNode(true);
-      clone.querySelectorAll('.ttip[data-auto]').forEach((sp) => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); p.removeChild(sp); });
+      // Discard generated links and bold, retaining authored markup. Turning Bold off leaves
+      // a plain span.ans-term, which keeps the name plain the next time it is rendered.
+      clone.querySelectorAll(".ttip[data-auto], b.ans-term[data-auto]").forEach(sp => sp.replaceWith(...sp.childNodes));
+      clone.querySelectorAll("[data-auto-class]").forEach(sp => {
+        sp.removeAttribute("data-auto-class");
+        sp.classList.remove("ans-term");
+        if (!sp.className) sp.removeAttribute("class");
+      });
+      clone.querySelectorAll("span.ans-term[data-auto]").forEach(sp => sp.removeAttribute("data-auto"));
       clone.normalize();
       return plainSpaces(clone.innerHTML);
     }
@@ -58842,7 +62436,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function richSelfKey(el) { return el && el.dataset.field === "glossdesc" ? adminState.glossKey : null; }   // a glossary description must not link to its own term
   function richAutoLink(el) {   // show the auto gloss links inside a gloss-aware field (skipping the field's own term + removed ones)
     const f = el.dataset.field;
-    if (f === "abstract") autoLinkGlossary(el, (CARD_BY_ID[adminState.card] || {}).answer, glossOffList(adminState.card), undefined, adminState.card);
+    if (f === "abstract") formatBackground([el], CARD_BY_ID[adminState.card], GLOSS_SCOPE_SITE, glossOffList(adminState.card));
     else if (f === "glossdesc") autoLinkGlossary(el, "", [adminState.glossKey].concat(glossOffList(adminState.glossKey)));
   }
   // render a glossary description into el: its HTML (styling + hand-added links) + auto-linked other terms (never itself / removed ones). Caller wires tooltips.
@@ -58852,8 +62446,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function glossScopeForKey(k) { const u = uGlossParse(k); return u ? "deck:" + u.deckId : GLOSS_SCOPE_SITE; }
   function renderGlossDesc(el, key, descText) {
     el.innerHTML = descText || "";
-    autoLinkGlossary(el, "", [key].concat(glossOffList(key)), glossScopeForKey(key));
-    boldFirstTerm(el, glossTitle(key));
+    const scope = glossScopeForKey(key), title = glossTitle(key);
+    // Reapply an authored title in reading order. An earlier unmarked mention wins, and a
+    // longer form containing the title must be matched before the short one (Granodiorite).
+    const marked = el.querySelector("b, strong");
+    if (marked && marked.textContent.trim().toLowerCase() === title.toLowerCase()) {
+      marked.replaceWith(...marked.childNodes);
+      el.normalize();
+    }
+    boldBackgroundNames([el], key, title, scope);
+    autoLinkGlossary(el, "", [key].concat(glossOffList(key)), scope, null, key);
   }
   // a term's illustration OR its video, floated to the top-right of its popup — one frame, like a card's.
   // Both reuse .card-img, so the delegated listener that opens the fullscreen viewer from any card image
@@ -58864,33 +62466,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const vid = im ? null : glossVideo(key);
     el.innerHTML = im ? cardImageHTML(im) : vid ? cardVideoHTML(vid) : "";
     el.hidden = !im && !vid;
-  }
-  /* Bold the term's FIRST mention in its own gloss description, and ONLY that one (like the answer term
-     opening a card background). Fixed 2026-11-13, on a report (Granodiorite): about 1,500 descriptions
-     carry an authored `<b>` already, and the old walk SKIPPED bold text — so it passed the authored
-     "<b>granodiorite</b>" and bolded "Half Dome Granodiorite" as well, and where the authored bold sat on a
-     later mention the first one stayed plain. Now one walk in document order: the authored bold is kept
-     when it comes first; a plain mention that comes earlier is bolded instead and the authored bold is
-     unwrapped. A title's trailing "(qualifier)" is matched without it ("Mencius (book)" → "Mencius"). */
-  function boldFirstTerm(el, title) {
-    if (!el || !title) return;
-    const q = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const bare = String(title).replace(/\s*\([^)]*\)\s*$/, "").trim();
-    const alts = [q(title)].concat(bare && bare !== title ? [q(bare)] : []);
-    const rx = new RegExp("(?:^|\\W)(" + alts.join("|") + ")(?:\\W|$)", "i");
-    const authored = el.querySelector("b, strong");
-    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
-    let node;
-    while ((node = walk.nextNode())) {
-      if (authored && authored.contains(node)) return;                      // the authored bold comes first: keep it alone
-      if (node.parentElement && node.parentElement.closest("a, .ttip")) continue;   // skip linked text
-      const m = rx.exec(node.nodeValue); if (!m) continue;
-      const start = m.index + m[0].indexOf(m[1]);
-      const range = document.createRange(); range.setStart(node, start); range.setEnd(node, start + m[1].length);
-      const b = document.createElement("b"); try { range.surroundContents(b); } catch (e) { return; }
-      if (authored) authored.replaceWith(...authored.childNodes);           // an earlier plain mention wins: unbold the later one
-      return;
-    }
   }
   // ---- click a gloss word in a rich field → bubble to view / change / remove its glossary link ----
   function closeGlossBubble() {
@@ -59054,7 +62629,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     clearTimeout(adminFlashSaved._t); adminFlashSaved._t = setTimeout(() => s.classList.remove("show"), 1000);
   }
   function adminUpdateCount() { const el = document.getElementById("adminEditCount"); if (el) { const n = adminEditCount(); el.textContent = n ? n + (n === 1 ? " edit" : " edits") : "No edits"; } }
-  function adminSetListCount(n, noun) { const el = document.getElementById("adminListCount"); if (el) el.textContent = n + " " + noun + (n === 1 ? "" : "s"); }
+  function adminSetListCount(n, noun) { const el = document.getElementById("adminListCount"); if (el) el.textContent = n.toLocaleString("en") + " " + noun + (n === 1 ? "" : "s"); }
   // serialize the live (delta-applied) in-memory data back into data.js / glossary.js source text
   function serializeCardData() {
     const cards = CARDS.map((c) => { const o = { id: c.id }; CARD_FIELDS.forEach((f) => { o[f] = c[f] == null ? "" : c[f]; }); if (Array.isArray(c.questions) && c.questions.length) o.questions = c.questions; if (Array.isArray(c.tags) && c.tags.length) o.tags = c.tags; if (Array.isArray(c.sources) && c.sources.length) o.sources = c.sources; if (cardDifficulty(c)) o.difficulty = cardDifficulty(c); if (cardUndatable(c)) o.undatable = true; if (cardTimelineField(c)) o.timeline = cardTimelineField(c); if (dateCitesOf(c) && dateCitesOf(c).some((x) => Array.isArray(x))) o.dateCites = c.dateCites; if (typeof c.sourcesBlocked === "string" && c.sourcesBlocked.trim()) o.sourcesBlocked = c.sourcesBlocked; if (cardMapSpec(c)) o.map = c.map; if (c.artwork === true) o.artwork = true; if (c.flagCard === true) o.flagCard = true; if (c.drawCard === true) o.drawCard = true; if (cardFacts(c).length) o.facts = c.facts; if (answerFlag(c)) o.answerFlag = c.answerFlag; if (cardLocator(c)) o.locator = c.locator; if (cardWar(c)) o.war = c.war; if (cardMembers(c)) o.members = c.members; if (cardQuote(c)) o.quote = c.quote; if (cardWhy(c).length) o.why = c.why; if (cardLeadsTo(c).length) o.leadsTo = c.leadsTo; if (c.example && typeof c.example === "object") o.example = c.example; if (c.i18n) o.i18n = c.i18n; if (c.image && c.image.src) o.image = c.image; else if (c.video && c.video.src) o.video = c.video; return o; });   // extra question phrasings, categorising tags, source footnotes + i18n translations ride along untouched; the card's ONE frame is its image or its video
@@ -59380,7 +62955,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       h += '<span class="an-twisty-spacer"></span>';
     }
     h += '<button class="admin-node ' + (isBranch ? "branch" : "leaf") + (active ? " active" : "") + (nodeIsEdited(node.id) ? " node-edited" : "") + '" type="button" draggable="true" data-node="' + esc(node.id) + '" data-drag="' + esc(node.id) + '"><span class="an-label">' + esc(node.title) + '</span><span class="an-count">' + count + '</span></button>';
-    h += '<span class="node-actions">';
+    h += '<button type="button" class="node-more" aria-label="Actions for ' + esc(node.title) + '" aria-expanded="false">' + adminIcon("more") + '</button><span class="node-actions">';
     if (canAddChild) h += '<button class="na-btn" type="button" data-addchild="' + esc(node.id) + '" title="Add a subdeck inside this">' + ICON_ADD + '</button>';
     h += '<button class="na-btn' + (nodeDateOverride(node.id) != null ? " on" : "") + '" type="button" data-datenode="' + esc(node.id) + '" title="Set the dates shown behind the title">' + ICON_DATE + '</button>';
     h += '<button class="na-btn" type="button" data-rename="' + esc(node.id) + '" title="Rename">' + ICON_REN + '</button>';
@@ -59388,6 +62963,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     h += '</span></div>';
     if (isBranch && expanded) nodeChildren(node).forEach((ch) => { h += adminTreeNodeHtml(ch, depth + 1); });
     return h;
+  }
+  // Narrow screens show one of the same three panes. Keep the others mounted so that
+  // switching back preserves the list position, checks, filters and open disclosure panels.
+  function adminPane(pane) {
+    const el = document.querySelector(".admin");
+    if (!el) return;
+    el.dataset.pane = pane;
+    adminState.pane = pane;
+    saveAdminUI();
   }
   function adminRenderTree() {
     const host = document.getElementById("adminTree"); if (!host) return;
@@ -59400,7 +62984,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const tags = Object.keys(counts).sort((a, b) => a.localeCompare(b));
       const untagged = allKeys.filter((k) => !glossTags(k).length).length;
       if (adminState.glossTag && adminState.glossTag !== "__untagged__" && !counts[adminState.glossTag]) adminState.glossTag = null;   // stale filter (tag no longer exists)
-      let h = '<div class="admin-tree-note">You are editing the <b>glossary</b> — pick a term from the list, or narrow it by tag.</div>';
+      let h = "";
       h += '<div class="admin-tag-list">';
       h += '<button class="admin-node admin-tag' + (!adminState.glossTag ? " active" : "") + '" type="button" data-gtag=""><span class="an-label">All terms</span><span class="an-count">' + allKeys.length + '</span></button>';
       tags.forEach((t) => { h += '<button class="admin-node admin-tag' + (adminState.glossTag === t ? " active" : "") + '" type="button" data-gtag="' + esc(t) + '"><span class="an-label">' + esc(t) + '</span><span class="an-count">' + counts[t] + '</span></button>'; });
@@ -59409,6 +62993,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       host.innerHTML = h;
       host.querySelectorAll("[data-gtag]").forEach((el) => el.addEventListener("click", () => {
         adminState.glossTag = el.dataset.gtag || null;
+        adminPane("list");
         adminRenderTree(); adminRenderList();
       }));
       return;
@@ -59418,6 +63003,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     TREE.collections.forEach((col) => { html += adminTreeNodeHtml(col, 0); });
     html += '<button class="admin-newcol" id="adminNewCol" type="button">+ New collection</button>';
     host.innerHTML = html;
+    host.querySelectorAll(".node-more").forEach((b) => b.addEventListener("click", () => {
+      b.setAttribute("aria-expanded", String(b.getAttribute("aria-expanded") !== "true"));
+    }));
     host.querySelectorAll("[data-twisty]").forEach((el) => el.addEventListener("click", (e) => {
       e.stopPropagation();
       const id = el.dataset.twisty; adminState.expanded[id] = !adminState.expanded[id]; adminRenderTree();
@@ -59425,6 +63013,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     host.querySelectorAll("[data-node]").forEach((el) => el.addEventListener("click", () => {
       const nid = el.dataset.node || null;
       adminState.node = nid;
+      adminPane("list");
       if (nid) { const node = NODE_BY_ID[nid]; if (node && nodeIsBranch(node)) adminState.expanded[nid] = true; }
       adminRenderTree(); adminRenderList();
     }));
@@ -59556,7 +63145,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Up/Down arrow keys browse the admin edit list (cards or glossary) when not typing in a field
   function adminListKeyNav(e) {
     if ((e.key !== "ArrowDown" && e.key !== "ArrowUp") || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (!document.querySelector(".admin")) return;                                              // admin page only
+    if (!document.querySelector(".admin.split-mode:not(.menu-open)")) return;
+    if (adminState.pane === "tree" && !document.getElementById("adminListItems").clientHeight) return;
     const ae = document.activeElement;
     if (ae && (ae.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName))) return;   // let focused fields keep their arrow keys
     if (document.querySelector(".gloss-picker,.rt-colormenu,.admin-colormenu,.gloss-bubble")) return; // a menu/picker owns the keys
@@ -59567,9 +63157,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let i = rows.findIndex((r) => r.dataset[key] === cur);
     i = i < 0 ? (dir > 0 ? 0 : rows.length - 1) : Math.max(0, Math.min(rows.length - 1, i + dir));
     e.preventDefault();
-    if (gloss) { adminState.glossKey = rows[i].dataset.gkey; adminRenderList(); adminRenderEditor(); }
-    else { adminState.card = rows[i].dataset.open; adminRenderList(); if (adminState.preview) previewCard(adminState.card); else adminRenderEditor(); }
-    const active = document.querySelector("#adminListItems .admin-card-row.active"); if (active) active.scrollIntoView({ block: "nearest" });
+    rows[i].click();
+    rows[i].scrollIntoView({ block: "nearest" });
   }
   document.addEventListener("keydown", adminListKeyNav);
 
@@ -59577,6 +63166,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const host = document.getElementById("adminListItems"); if (!host) return;
     saveAdminUI();
     const al = document.querySelector(".admin-list"); if (al) al.classList.toggle("gloss-cols", adminState.tab === "glossary");   // two-column glossary rows only on the glossary tab
+    const scope = document.querySelector("#adminScope span"), selected = document.querySelector("#adminTree .active .an-label");
+    if (scope) scope.textContent = selected ? selected.textContent : (adminState.tab === "cards" ? "All cards" : "All terms");
+    function openRow(el) {
+      // Only the highlight changes. Rebuilding thousands of buttons on every tap loses the scroll anchor.
+      const prev = host.querySelector(".admin-card-row.active");
+      if (prev) prev.classList.remove("active");
+      el.closest(".admin-card-row").classList.add("active");
+      document.getElementById("adminEditor").scrollTop = 0;
+      adminPane("editor");
+      if (adminState.preview && adminState.tab === "cards") previewCard(adminState.card);
+      else adminRenderEditor();
+    }
     const raw = adminState.search.trim();
     const q = raw.toLowerCase();
     if (adminState.tab === "glossary") {
@@ -59594,7 +63195,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const gcol = glossColor(k), colHex = COLOR_HEX[gcol] || "";
         return '<button class="admin-card-row gloss-row' + (adminState.glossKey === k ? " active" : "") + (glossIsEdited(k) ? " edited" : "") + (colHex ? " colored" : "") + '" type="button" data-gkey="' + esc(k) + '"' + (colHex ? ' style="--acr-col:' + colHex + '"' : '') + '>' + (colHex ? '<span class="acr-colortag" title="' + esc(gColorCount[gcol] + "/" + keys.length + " terms marked " + gcol) + '"></span>' : '') + '<span class="acr-title">' + esc(glossTitle(k)) + '</span><span class="acr-sub acr-tags">' + glossSourceChip(k) + esc(glossTags(k).join(", ")) + '</span></button>';
       }).join("") : '<div class="admin-empty">No glossary terms match “' + esc(raw) + '”.</div>';
-      host.querySelectorAll("[data-gkey]").forEach((el) => el.addEventListener("click", () => { adminState.glossKey = el.dataset.gkey; adminRenderList(); adminRenderEditor(); }));
+      host.querySelectorAll("[data-gkey]").forEach((el) => el.addEventListener("click", () => { adminState.glossKey = el.dataset.gkey; openRow(el); }));
       // right-click a glossary term → pick one of six admin-only colour marks (or clear)
       host.querySelectorAll("[data-gkey]").forEach((el) => el.addEventListener("contextmenu", (e) => {
         e.preventDefault(); const gk = el.dataset.gkey;
@@ -59616,26 +63217,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // drag-reorder is only meaningful on a single deck shown in "Card order", unfiltered (otherwise the order is ambiguous)
     const reorderable = !!(leafNode && !nodeIsBranch(leafNode) && adminState.sort === "order" && !q);
     const colorCount = {}; ids.forEach((id) => { const cc = cardColor(id); if (cc) colorCount[cc] = (colorCount[cc] || 0) + 1; });
+    let checked = 0, under = 0, blocked = 0;
     host.innerHTML = ids.length ? ids.map((id) => {
       const c = CARD_BY_ID[id];
       const sel = adminState.selected.has(id);
       const col = cardColor(id), colHex = col ? COLOR_HEX[col] : "";
       const ss = cardSourceState(id);
+      if (ss) {
+        checked++;
+        if (ss.cls !== "ok") under++;
+        if (ss.cls === "blocked") blocked++;
+      }
       // the source chip rides on the id line, which is short and has room — never at the row's right edge,
       // where the "edited" dot and the drag grip already sit (and move about between row states)
       const srcChip = ss && ss.cls !== "ok" ? '<span class="acr-src ' + ss.cls + '" title="' + esc(srcChipTitle(ss)) + '">' + ss.n + "/" + ss.bar + '</span>' : "";
       return '<div class="admin-card-row' + (adminState.card === id ? " active" : "") + (cardIsEdited(id) ? " edited" : "") + (sel ? " selected" : "") + (reorderable ? " reorderable" : "") + (colHex ? " colored" : "") + '" data-card="' + esc(id) + '"' + (colHex ? ' style="--acr-col:' + colHex + '"' : '') + '>' +
         (colHex ? '<span class="acr-colortag" title="' + esc(colorCount[col] + "/" + ids.length + " cards marked " + col) + '"></span>' : '') +
-        '<label class="acr-check" title="Select card"><input type="checkbox" data-check="' + esc(id) + '"' + (sel ? " checked" : "") + ' /><span class="acr-box"></span></label>' +
+        '<label class="acr-check" title="Select card"><input type="checkbox" aria-label="Select ' + esc(id) + '" data-check="' + esc(id) + '"' + (sel ? " checked" : "") + ' /><span class="acr-box"></span></label>' +
         '<button class="acr-open" type="button" data-open="' + esc(id) + '"><span class="acr-id">' + esc(id) + (srcChip ? ' ' + srcChip : '') + '</span><span class="acr-title">' + esc(c.answer || "(untitled)") + '</span><span class="acr-sub">' + esc(fmtYear(c)) + '</span></button>' +
         (reorderable ? '<span class="acr-grip acr-grip-r" draggable="true" title="Drag to reorder cards in this deck (the home “Chrono” order)" aria-hidden="true">⠿</span>' : '') +
         '</div>';
     }).join("") : '<div class="admin-empty">No cards match “' + esc(raw) + '”.</div>';
     host.querySelectorAll("[data-open]").forEach((el) => el.addEventListener("click", () => {
       adminState.card = el.dataset.open;
-      adminRenderList();
-      // stay in preview mode when one is open, so picking another card previews it too
-      if (adminState.preview) previewCard(adminState.card); else adminRenderEditor();
+      openRow(el);
     }));
     // right-click a card row → pick one of six admin-only colour marks (or clear)
     host.querySelectorAll(".admin-card-row").forEach((row) => row.addEventListener("contextmenu", (e) => {
@@ -59645,9 +63250,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Handle selection on the LABEL (not the hidden input): a browser's forwarded click to a
     // label's control drops the Shift modifier, so Shift-range only works if we read the real click.
     host.querySelectorAll(".acr-check").forEach((label) => label.addEventListener("click", (e) => {
-      e.preventDefault();   // we own the checkbox state (re-render reflects adminState.selected)
-      e.stopPropagation();
       const input = label.querySelector("input[data-check]"); if (!input) return;
+      if (e.target !== input) e.preventDefault();   // suppress the forwarded click, keep keyboard activation
+      e.stopPropagation();
       const cid = input.dataset.check;
       const idx = ids.indexOf(cid);
       const lastIdx = adminState.lastSelId != null ? ids.indexOf(adminState.lastSelId) : -1;
@@ -59659,7 +63264,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (adminState.selected.has(cid)) adminState.selected.delete(cid); else adminState.selected.add(cid);
         adminState.lastSelId = cid; // a plain click (re)sets the anchor
       }
-      adminRenderList();
+      adminSyncChecks(e.shiftKey ? null : [input]);
     }));
     if (reorderable) {
       let dragId = null;
@@ -59702,10 +63307,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const act = host.querySelector(".admin-card-row.active"); if (act) act.scrollIntoView({ block: "nearest" });
     adminSetListCount(ids.length, "card");
     // how much of the visible list is still under the citation bar — the one number the pass is tracked by
-    const under = ids.filter((id) => { const s = cardSourceState(id); return s && s.cls !== "ok"; }).length;
-    const blocked = ids.filter((id) => { const s = cardSourceState(id); return s && s.cls === "blocked"; }).length;
     const cntEl = document.getElementById("adminListCount");
-    if (cntEl && under) cntEl.innerHTML = esc(cntEl.textContent) + ' <span class="alc-src" title="' + esc(under + " of these " + ids.length + " cards carry fewer sources than their difficulty's bar" + (blocked ? "; " + blocked + " of them have been researched and could not be brought to the bar" : "")) + '">· ' + under + " under-cited" + (blocked ? ", " + blocked + " blocked" : "") + "</span>";
+    if (cntEl && under) cntEl.innerHTML = esc(cntEl.textContent) + ' <span class="alc-src" title="' + esc(under + " of " + checked + " checked cards carry fewer sources than their difficulty's bar" + (blocked ? "; " + blocked + " of them have been researched and could not be brought to the bar" : "")) + '">· ' + under + " under-cited" + (checked < ids.length ? " of " + checked + " checked" : "") + (blocked ? ", " + blocked + " blocked" : "") + "</span>";
+    adminRenderSelectionBar();
+  }
+
+  // Checking a row should not rebuild thousands of rows or jump back to the last card edited.
+  function adminSyncChecks(changed) {
+    const checks = document.querySelectorAll("#adminListItems [data-check]");
+    (changed || checks).forEach((input) => {
+      input.checked = adminState.selected.has(input.dataset.check);
+      input.closest(".admin-card-row").classList.toggle("selected", input.checked);
+    });
+    const all = checks.length && adminState.selected.size >= checks.length && [...checks].every((c) => c.checked);
+    document.getElementById("adminSelectAll").textContent = all ? "Deselect all" : "Select all";
     adminRenderSelectionBar();
   }
 
@@ -59724,7 +63339,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<button class="asb-btn danger" id="adminDelBtn" type="button">Delete</button>' +
         '<button class="asb-btn ghost" id="adminClearSel" type="button">Clear</button>' +
       '</div>';
-    bar.querySelector("#adminClearSel").addEventListener("click", () => { adminState.selected.clear(); adminRenderList(); });
+    bar.querySelector("#adminClearSel").addEventListener("click", () => { adminState.selected.clear(); adminSyncChecks(); });
     bar.querySelector("#adminMoveBtn").addEventListener("click", () => {
       const target = bar.querySelector("#adminMoveTarget").value;
       if (!target) { toast("Pick a deck to move into"); return; }
@@ -59865,7 +63480,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const el = host.querySelector('[data-field="' + f + '"]');
       if (!el) return;
       el.innerHTML = o.getField(f);
-      if (o.isEn && f === "abstract") autoLinkGlossary(el, c.answer, o.glossOff || [], o.glossScope, c.id);
+      if (o.isEn && f === "abstract") formatBackground([el], c, o.glossScope, o.glossOff);
       syncEmpty(el);
     });
     // double-click enters editing; blur leaves it (each keystroke saves either way)
@@ -59876,14 +63491,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     host.querySelectorAll(".ces-field").forEach((el) => {
       el.addEventListener("dblclick", () => { enterEdit(el); });
+      if (!o.tapEdit && host.id === "adminEditor") {
+        // A touch user can edit in place without double-tapping. Keep links and footnotes
+        // working, and keep the Studio's separate single-line Enter behaviour below.
+        el.tabIndex = 0;
+        el.title = "Tap or double-click to edit";
+        el.dataset.ph = el.dataset.ph.replace("Double-click to ", "Tap or double-click to ");
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" && e.target === el && !el.isContentEditable) { e.preventDefault(); enterEdit(el); }
+        });
+        el.addEventListener("click", (e) => {
+          if (!matchMedia("(max-width: 960px), (pointer: coarse)").matches || e.target.closest(".ttip,a,sup.fn")) return;
+          if (enterEdit(el)) placeCaret(el, e);
+        });
+      }
       el.addEventListener("blur", () => { el.contentEditable = "false"; el.classList.remove("editing"); });
     });
     /* ONE TAP EDITS (the Studio's `tapEdit`, Nov 2026). Double-click was the only way in: a phone does not
        reliably fire one (see the pointer-event note on the study card's double-tap), and with no tabindex
        a keyboard could not reach the fields at all. So here a click enters editing with the caret where
        the click was, the fields are tab stops that open when focus lands on them, and Enter walks
-       question → answer → the next field instead of adding blank lines to a one-line answer. The admin's
-       editor keeps double-click: its fields hold glossary links that a single click must still open. */
+       question → answer → the next field instead of adding blank lines to a one-line answer. */
+    function placeCaret(el, e) {
+      const cur = window.getSelection();
+      if (cur && !cur.isCollapsed && el.contains(cur.anchorNode)) return;   // a swept selection stands
+      let rg = null;
+      try {
+        if (document.caretRangeFromPoint) rg = document.caretRangeFromPoint(e.clientX, e.clientY);
+        else if (document.caretPositionFromPoint) {
+          const cp = document.caretPositionFromPoint(e.clientX, e.clientY);
+          if (cp) { rg = document.createRange(); rg.setStart(cp.offsetNode, cp.offset); rg.collapse(true); }
+        }
+      } catch (err) { rg = null; }
+      if (rg && el.contains(rg.startContainer)) { const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(rg); }
+      else caretToEnd(el);
+    }
     if (o.tapEdit) {
       const fields = () => [...host.querySelectorAll(".ces-field")].filter((x) => x.offsetParent !== null);
       host.querySelectorAll(".ces-field").forEach((el) => {
@@ -59894,18 +63536,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const entered = enterEdit(el) || fresh;
           fresh = false;
           if (!entered) return;
-          const cur = window.getSelection();
-          if (cur && !cur.isCollapsed && el.contains(cur.anchorNode)) return;   // a swept selection stands
-          let rg = null;
-          try {
-            if (document.caretRangeFromPoint) rg = document.caretRangeFromPoint(e.clientX, e.clientY);
-            else if (document.caretPositionFromPoint) {
-              const cp = document.caretPositionFromPoint(e.clientX, e.clientY);
-              if (cp) { rg = document.createRange(); rg.setStart(cp.offsetNode, cp.offset); rg.collapse(true); }
-            }
-          } catch (err) { rg = null; }
-          if (rg && el.contains(rg.startContainer)) { const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(rg); }
-          else caretToEnd(el);
+          placeCaret(el, e);
         });
         el.addEventListener("focus", () => { if (enterEdit(el)) { fresh = true; caretToEnd(el); } });
         el.addEventListener("keydown", (e) => {
@@ -60312,7 +63943,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const el = host.querySelector('[data-field="' + f + '"]');
           if (el && fieldVal(el) !== val) {
             el.innerHTML = val;
-            if (o.isEn && f === "abstract") autoLinkGlossary(el, c.answer, o.glossOff || [], o.glossScope, c.id);
+            if (o.isEn && f === "abstract") formatBackground([el], c, o.glossScope, o.glossOff);
             el.dispatchEvent(new Event("input", { bubbles: true }));
             syncEmpty(el);
           }
@@ -60332,8 +63963,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { syncSrc: syncSrc, renderMediaSlot: renderMediaSlot, focusField: focusField };
   }
 
+  // The saved value is expanded immediately. Wait for blur to update the visible
+  // field so writing "625 kya" in the middle of a sentence never moves the caret.
+  function wireAdminAges(host) {
+    const fields = ".ces-field, #cesAnswerText, #cesSrcTa, #adminGlossField, #adminGlossTitle, #adminGlossDates, [data-src-for=glossdesc]";
+    const media = "[data-mediafield]:not([data-mediafield=src]), [data-gimgfield]:not([data-gimgfield=src]), [data-gvidfield]:not([data-gvidfield=src])";
+    host.querySelectorAll(fields + ", " + media).forEach(el => {
+      el.addEventListener("blur", () => {
+        const prop = el.dataset.rich ? "innerHTML" : "value";
+        const expanded = window.FolioCardLines.expandDeepTime(el[prop]);
+        if (expanded === el[prop]) return;
+        el[prop] = expanded;
+        el.dispatchEvent(new Event("input", { bubbles: true }));
+      });
+    });
+  }
+  function adminMediaText(field, value) {
+    return field === "src" ? value : window.FolioCardLines.expandDeepTime(value);
+  }
   function adminRenderEditor() {
     const host = document.getElementById("adminEditor"); if (!host) return;
+    // Both editors autosave, including new cards and glossary terms that never go
+    // through the file-save endpoint. Load the shared age formatter before typing.
+    const tab = adminState.tab;
+    if (((tab === "cards" && adminState.card) || (tab === "glossary" && adminState.glossKey)) && !dataReady("cardLines")) {
+      host.innerHTML = '<div class="admin-editor-empty">Loading the editor…</div>';
+      ensureData("cardLines").then(ok => {
+        if (!host.isConnected || adminState.tab !== tab) return;
+        if (ok) adminRenderEditor();
+        else host.innerHTML = '<div class="admin-editor-empty">The editor could not be loaded. Please try again.</div>';
+      });
+      return;
+    }
     /* THE CARD'S HEAVY HALF HAS TO BE HERE BEFORE THE FORM IS DRAWN (see CARD_EXTRA_FIELDS).
        The editor's fields are populated FROM the card, so drawing it before the lazy half lands gives
        an empty background box and an empty citation list — and the editor saves on every keystroke,
@@ -60341,7 +64002,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        is the one surface where rendering early is not merely wrong to look at but destructive. */
     if (adminState.tab === "cards" && adminState.card && !cardExtraLoaded(adminState.card)) {
       host.innerHTML = '<div class="admin-editor-empty">Loading this card…</div>';
-      ensureCardExtra(adminState.card).then(() => { if (current && current.name === "admin") adminRenderEditor(); });
+      const id = adminState.card;
+      ensureCardExtra(id).then(() => {
+        if (host.isConnected && adminState.tab === "cards" && adminState.card === id) adminRenderEditor();
+      });
       return;
     }
     /* …AND A TERM'S TEXT, for the same reason (Oct 2026): the definitions are lazy, the description box
@@ -60350,11 +64014,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        `ok` guard is what keeps a file that will not load from looping render → fetch → render. */
     if (adminState.tab === "glossary" && adminState.glossKey && !isDeckGlossKey(adminState.glossKey) && !dataReady("glossExtra")) {
       host.innerHTML = '<div class="admin-editor-empty">Loading this term…</div>';
+      const key = adminState.glossKey;
       ensureData("glossExtra").then((ok) => {
-        if (!(current && current.name === "admin")) return;
+        if (!host.isConnected || adminState.tab !== "glossary" || adminState.glossKey !== key) return;
         if (ok) adminRenderEditor(); else host.innerHTML = '<div class="admin-editor-empty">The glossary file could not be loaded — reload to try again.</div>';
       });
       return;
+    }
+    function emptyEditor(message) {
+      if (adminState.pane === "editor") adminPane("list");
+      host.innerHTML = '<div class="admin-editor-empty">' + adminIcon(adminState.tab) + '<span>' + esc(message) + '</span></div>';
     }
     saveAdminUI();   // remember the open card/deck/tab across reloads
     closeGlossPicker();   // a term picker from a previous field can't outlive the editor it was opened from
@@ -60362,7 +64031,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     adminState.preview = false; // rendering the edit form always leaves preview mode
     if (adminState.tab === "glossary") {
       const k = adminState.glossKey;
-      if (!k || !window.GLOSSARY || !(k in window.GLOSSARY)) { host.innerHTML = '<div class="admin-editor-empty">Select a glossary term from the list to edit it.</div>'; return; }
+      if (!k || !window.GLOSSARY || !(k in window.GLOSSARY)) return emptyEditor("Select a glossary term to edit its definition and preview the popup.");
       const closeSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>';
       // the editing language IS the site language (top-right switcher): EN edits the base description,
       // any other language edits that language's translation (i18n/gloss-<lang>.js); title/dates/aliases/tags are shared
@@ -60382,14 +64051,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 // a TEXTAREA, not an input: the date line may run to several lines (see glossDatesHTML),
                 // and a single-line box has no way to type the break that says so
                 '<div class="admin-field"><span class="af-label">dates</span><textarea class="af-input af-glossdates" id="adminGlossDates" rows="2" spellcheck="false" placeholder="e.g. c. 145–86 BCE"></textarea></div>' +
-                '<div class="admin-field-note">Optional. Shown under the title; leave blank for no date line. Press Enter for a second line.</div>'
+                '<div class="admin-field-note">Give the most precise date or period the sources support below the title. Name the event or phase if needed. Leave blank when no date fits. Press Enter for a second line.</div>'
               : "") +
             '<div class="admin-field"><span class="af-label">description' + (gEn ? "" : " (" + gLang + ")") + '</span>' +
               '<div class="af-input af-rich af-rich-glossdesc" contenteditable="true" id="adminGlossField" data-field="glossdesc" data-rich="1" spellcheck="true"' + gDir + '></div>' +
               '<button type="button" class="af-src-toggle" data-src-toggle="glossdesc"><span class="afs-chev">&#9656;</span> HTML source</button>' +
               '<textarea class="af-src" data-src-for="glossdesc" spellcheck="false" hidden></textarea></div>' +
             (gEn
-              ? '<div class="admin-field-note">Appears in the popup. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
+              ? '<div class="admin-field-note">Use 3–5 sentences and 100–120 words. Cite each sentence and use at least three distinct works, mostly open access. Other terms become clickable automatically — click a blue word to change or remove its link, or select text and use “Link term”.</div>' +
                 '<label class="admin-field"><span class="af-label">aliases</span><input class="af-input" id="adminGlossAliases" type="text" spellcheck="false" placeholder="e.g. culture heroes, divine ancestors" /></label>' +
                 '<div class="admin-field-note">Comma-separated alternative spellings in card backgrounds that open this same popup. Plural forms (e.g. dragons for dragon) are linked automatically.</div>' +
                 '<label class="admin-field"><span class="af-label">tags</span><input class="af-input" id="adminGlossTags" type="text" spellcheck="false" placeholder="e.g. person, ruler, han dynasty" /></label>' +
@@ -60435,9 +64104,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (tagsI) tagsI.value = glossTags(k).join(", ");
       if (srcI) srcI.value = glossSources(k).join("\n");
       function renderPreview() {
-        const dates = (datesI ? datesI.value : ((window.GLOSSARY_DATES || {})[k] || "")).trim();
-        let desc = fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
-        pvTitle.textContent = (titleI ? titleI.value.trim() : ((window.GLOSSARY_TITLES || {})[k] || "")) || glossKeyTitle(k);
+        const dates = (window.GLOSSARY_DATES[k] || "").trim();
+        let desc = gEn ? window.GLOSSARY[k] : fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
+        pvTitle.textContent = glossTitle(k);
         pvDates.innerHTML = glossDatesHTML(dates); pvDates.style.display = dates ? "" : "none";
         renderGlossDesc(pvDesc, k, desc);
         setupTooltips(pvDesc);   // wire the linked terms so clicking one opens its own glossary popup
@@ -60468,14 +64137,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const gImgGate = gImgPanel ? wireMediaSource({
         panel: gImgPanel, attr: "gimgfield", kind: "image",
         get: () => (window.GLOSSARY_IMAGES || {})[k],
-        set: (f, v) => setGlossImageEdit(k, f, v),
+        set: (f, v) => setGlossImageEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("image"); },
       }) : null;
       const gVidGate = gVidPanel ? wireMediaSource({
         panel: gVidPanel, attr: "gvidfield", kind: "video",
         get: () => (window.GLOSSARY_VIDEOS || {})[k],
-        set: (f, v) => setGlossVideoEdit(k, f, v),
+        set: (f, v) => setGlossVideoEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("video"); },
       }) : null;
@@ -60502,6 +64171,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       syncGImgMeta(); syncGVid();
       renderPreview();
       wireRichEditor(host);
+      if (gEn) wireAdminAges(host);
       if (rev) rev.addEventListener("click", () => { revertGloss(k); adminUpdateCount(); adminRenderEditor(); adminRenderList(); });
       const gdel = host.querySelector("#adminGlossDelete");
       if (gdel) gdel.addEventListener("click", () => {
@@ -60514,7 +64184,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return;
     }
     const id = adminState.card;
-    if (!id || !CARD_BY_ID[id]) { host.innerHTML = '<div class="admin-editor-empty">Select a card from the list to edit its fields, or create a new one.</div>'; return; }
+    if (!id || !CARD_BY_ID[id]) return emptyEditor("Select a card to edit or preview it, or create a new card.");
     const c = CARD_BY_ID[id];
     const node = CARD_TO_NODE[id];
     const memberLeaves = new Set(cardLeaves(id).map((l) => l.id));
@@ -60556,9 +64226,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // ---- single-surface editor: the card preview IS the editor; double-click a section to edit it in place ----
     const fieldOf = (f) => (isEnLang ? (c[f] == null ? "" : String(c[f])) : ((c.i18n && c.i18n[cardLang] && c.i18n[cardLang][f]) || ""));
     const metaRow = isEnLang
-      ? '<div class="ces-meta">' +
+      ? '<details class="admin-details"' + (matchMedia("(max-width: 960px)").matches ? "" : " open") + '><summary>Card details <span>Difficulty, dates and answer text</span></summary><div class="ces-meta">' +
           '<label class="ces-m"><span>id</span><input class="af-input af-readonly" type="text" value="' + esc(id) + '" readonly /></label>' +
-          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — overrides the date for ordering, e.g. 200 BCE, 618, 12 kya, 3.3 Mya, 2.5 million BCE, 780,000 years ago. Blank = automatic; type none for no year." /></label>' +
+          '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — examples include 200 BCE, 618, 625.000 years ago, 3.3 million years ago and 4.5 billion years ago. Leave blank for automatic ordering or type none for no year." /></label>' +
           /* How obscure the ANSWER TERM is, 1–5 (see cardDifficulty). The select offers the five ratings and
              no "unrated" row: every curated card carries one, add-card.js refuses a new card without one,
              and an editor able to take it away would be a control whose only use is to drop a card out of
@@ -60584,7 +64254,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<label class="ces-m" id="adminTlAtRow"><span>date</span><input class="af-input" id="adminTlAt" type="text" spellcheck="false" placeholder="1919-06-28" title="YYYY, YYYY-MM or YYYY-MM-DD; a leading - for BCE (-0218). The precision is kept: 1925 runs to the end of 1925." /></label>' +
           '<label class="ces-m" id="adminTlToRow"><span>to</span><input class="af-input" id="adminTlTo" type="text" spellcheck="false" placeholder="1945-09-02" title="The period\'s last date, in the same form." /></label>' +
           '<label class="ces-m ces-m-wide"><span>answer text — plain, used by the games</span><input class="af-input" id="cesAnswerText" type="text" spellcheck="false" /></label>' +
-        '</div>' +
+        '</div></details>' +
         '<div class="ces-decks"><button class="ces-decks-head" id="cesDecksHead" type="button" aria-expanded="false"><span class="afs-chev">&#9656;</span> Deck: <b id="cesDeckName">' + esc(node ? node.title : "not in a deck") + '</b></button><div class="ces-decks-body" id="cesDecksBody" hidden>' + deckHtml + '</div></div>'
       : trNote + '<div class="ces-meta"><label class="ces-m ces-m-wide"><span>answer text (' + cardLang + ') — plain, used by the games</span><input class="af-input" id="cesAnswerText" type="text"' + dirAttr + ' /></label></div>';
     const whereTxt = node ? nodeWhere(node) : (memberLeaves.size ? "" : "no deck");
@@ -60630,9 +64300,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       getDateCites: isEnLang ? () => dateCitesOf(c) : null,
       setDateCites: isEnLang ? (v) => setCardDateCitesEdit(id, v) : null,
       getImage: () => c.image || null,
-      setImage: (f, v) => setCardImageEdit(id, f, v),
+      setImage: (f, v) => setCardImageEdit(id, f, adminMediaText(f, v)),
       getVideo: () => c.video || null,
-      setVideo: (f, v) => setCardVideoEdit(id, f, v),
+      setVideo: (f, v) => setCardVideoEdit(id, f, adminMediaText(f, v)),
       afterEdit: (f) => {
         adminFlashSaved(); adminUpdateCount();
         if (isEnLang && f === "answer") {
@@ -60647,6 +64317,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       afterImage: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
       afterVideo: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
     });
+    if (isEnLang) wireAdminAges(host);
     const chronoI = host.querySelector("#adminChrono");
     if (chronoI) {
       const ov = (ADMIN_EDITS.chrono && id in ADMIN_EDITS.chrono) ? ADMIN_EDITS.chrono[id] : null;
@@ -60806,6 +64477,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
 
+  const ADMIN_SECTIONS = [
+    ["dashboard", "Dashboard"], ["cards", "Cards", "Content"], ["glossary", "Glossary"],
+    ["quotes", "Quotes"], ["artefacts", "Artefacts"], ["truefalse", "True or False", "Games"],
+    ["whosaid", "Who said it?"], ["games", "Minigames"], ["feedback", "Feedback", "Community"]
+  ];
+  function adminIcon(name) {
+    const paths = {
+      admin: "M12 2 3.5 5.5V11c0 5 3.3 8.7 8.5 11 5.2-2.3 8.5-6 8.5-11V5.5Z M8.5 11.5l2.4 2.4 4.8-5",
+      dashboard: "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
+      cards: "M3 10h16v11H3z M6 6h15v11 M9 2h10",
+      glossary: "M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15",
+      quotes: "M4 6h6v7q0 5-6 6l-1-3q3-1 3-3H3V7z M15 6h6v7q0 5-6 6l-1-3q3-1 3-3h-3V7z",
+      artefacts: "M3 8h18L12 3z M5 11v7m5-7v7m4-7v7m5-7v7M3 21h18",
+      truefalse: "m2 8 3 3 5-6m4 8 7 7m0-7-7 7M4 20 20 4",
+      whosaid: "M20 14a9 9 0 1 0-15 3l-1 4 5-1a9 9 0 0 0 11-6ZM9 9a3 3 0 1 1 5 2l-2 2m0 3h.01",
+      games: "M8 6h8c4 0 5 4 6 11 0 3-3 3-6-1H8c-3 4-6 4-6 1C3 10 4 6 8 6ZM6 11h4m-2-2v4m7-1h.1m2.8-2h.1",
+      feedback: "M3 4h18v13H9l-6 4z M7 9h10M7 13h6",
+      back: "m14 5-7 7 7 7", next: "m9 5 7 7-7 7", down: "m5 9 7 7 7-7",
+      folder: "M3 5h7l2 3h9v12H3z", search: "M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6",
+      menu: "M3 6h18M3 12h18M3 18h18", more: "M5 12h.2M12 12h.2M19 12h.2"
+    };
+    return '<svg class="admin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + (name === "more" ? 4 : 1.9) + '" stroke-linecap="round" stroke-linejoin="round"><path d="' + paths[name] + '"/></svg>';
+  }
+
   PAGES.admin = function (root, params) {
     if (params && params.card && CARD_BY_ID[params.card]) {
       adminState.tab = "cards";
@@ -60822,28 +64517,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (adminState.node && adminState.node !== DECKLESS_ID && !NODE_BY_ID[adminState.node]) adminState.node = null;
     if (adminState.glossKey && window.GLOSSARY && !(adminState.glossKey in window.GLOSSARY)) adminState.glossKey = null;
 
+    if (!ADMIN_SECTIONS.some(([key]) => key === adminState.tab)) adminState.tab = "dashboard";
+    const tabs = ADMIN_SECTIONS.map(([key, title, group]) =>
+      (group ? '<div class="admin-group">' + group + '</div>' : "") +
+      '<button class="admin-tab" type="button" data-atab="' + key + '" title="' + title + '">' +
+        adminIcon(key) + '<span>' + title + '</span>' +
+        (key === "feedback" ? '<span class="admin-tab-badge" id="fbTabBadge" hidden></span>' : "") +
+      '</button>').join("");
     root.innerHTML =
       '<div class="admin">' +
-        '<aside class="admin-side' + (adminState.treeCollapsed ? " collapsed" : "") + '" id="adminSide">' +
-          '<div class="admin-tabs">' +
-            '<button class="admin-tab" type="button" data-atab="dashboard">Dashboard</button>' +
-            '<button class="admin-tab" type="button" data-atab="cards">Cards</button>' +
-            '<button class="admin-tab" type="button" data-atab="glossary">Glossary</button>' +
-            '<button class="admin-tab" type="button" data-atab="quotes">Quotes</button>' +
-            '<button class="admin-tab" type="button" data-atab="truefalse">True or False</button>' +
-            '<button class="admin-tab" type="button" data-atab="whosaid">Who said it?</button>' +
-            '<button class="admin-tab" type="button" data-atab="games">Minigames</button>' +
-            '<button class="admin-tab" type="button" data-atab="artefacts">Artefacts</button>' +
-            '<button class="admin-tab" type="button" data-atab="feedback">Feedback<span class="admin-tab-badge" id="fbTabBadge" hidden></span></button>' +
+        '<nav class="admin-nav" aria-label="Admin">' +
+          '<div class="admin-bar">' +
+            '<button type="button" id="adminBack">' + adminIcon("back") + '<span></span></button>' +
+            '<div class="admin-brand">' + adminIcon("admin") + '<span>Admin</span></div>' +
+            '<button type="button" id="adminMenu" aria-expanded="false" aria-controls="adminTabs">' + adminIcon("menu") + 'Sections</button>' +
           '</div>' +
+          '<div class="admin-tabs" id="adminTabs">' + tabs + '</div>' +
+        '</nav>' +
+        '<aside class="admin-side' + (adminState.treeCollapsed ? " collapsed" : "") + '" id="adminSide">' +
+          '<h2 class="admin-tree-title"></h2>' +
           '<div class="admin-tree" id="adminTree"></div>' +
           '<div class="admin-side-foot"><span class="admin-edit-count" id="adminEditCount"></span><button class="admin-autosave" id="adminAutosave" type="button" title="Automatically write every edit into the project files (Chrome, served over http://localhost). Click to turn on / off.">Auto-save: off</button><button class="admin-export" id="adminExport" type="button" title="Write data.js + glossary.js in the project folder">Save to project</button></div>' +
         '</aside>' +
         '<button class="admin-collapse" id="adminCollapse" type="button" aria-label="Collapse the sidebar"></button>' +
         '<div class="admin-resizer" data-rs="side" title="Drag to resize the decks panel"></div>' +
         '<section class="admin-list">' +
-          '<div class="admin-search"><svg class="as-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="adminSearch" type="search" autocomplete="off" /></div>' +
+          '<button type="button" id="adminScope" aria-controls="adminSide">' + adminIcon("folder") + '<span></span>' + adminIcon("down") + '</button>' +
+          '<div class="admin-search">' + adminIcon("search") + '<input id="adminSearch" type="search" autocomplete="off" /></div>' +
           '<div class="admin-list-tools">' +
+            '<h1 class="admin-section-title"></h1>' +
             '<div class="admin-list-count" id="adminListCount"></div>' +
             '<div class="alt-right">' +
               '<button class="admin-new ghost" id="adminSelectAll" type="button" title="Select every card in the list (Shift-click a checkbox to select a range)">Select all</button>' +
@@ -60887,6 +64589,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     // ---- draggable dividers: resize the side / list panels and the glossary title column (persisted) ----
     const adminEl = root.querySelector(".admin");
+    const menu = root.querySelector("#adminMenu"), back = root.querySelector("#adminBack");
+    const items = root.querySelector("#adminListItems");
+    const setMenu = (open) => {
+      adminEl.classList.toggle("menu-open", open);
+      menu.setAttribute("aria-expanded", String(open));
+    };
+    menu.addEventListener("click", () => setMenu(!adminEl.classList.contains("menu-open")));
+    adminEl.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && adminEl.classList.contains("menu-open")) { setMenu(false); menu.focus(); }
+    });
+    adminEl.addEventListener("focusin", (e) => { if (!e.target.closest(".admin-nav")) setMenu(false); });
+    adminEl.addEventListener("click", (e) => { if (!e.target.closest(".admin-nav")) setMenu(false); });
+    back.addEventListener("click", () => {
+      setMenu(false);
+      if (adminState.preview) { detachKeys(); adminState.preview = false; adminRenderEditor(); }
+      adminPane("list");
+      const row = items.querySelector(".active [data-open], .active[data-gkey]");
+      if (row) { row.scrollIntoView({ block: "nearest" }); row.focus({ preventScroll: true }); }
+    });
+    root.querySelector("#adminScope").addEventListener("click", () => {
+      adminPane("tree");
+      const active = root.querySelector("#adminTree .active");
+      if (active) active.scrollIntoView({ block: "nearest" });
+    });
+    const direct = params && (params.card || params.gloss);
+    const selection = adminState.tab === "cards" ? adminState.card : adminState.tab === "glossary" && adminState.glossKey;
+    adminPane(selection && (direct || adminState.pane !== "list") ? "editor" : "list");
     const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
     const lay = loadAdminLayout();
     if (lay.side) adminEl.style.setProperty("--side-w", lay.side + "px");
@@ -60936,24 +64665,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!checks.length) return;
       const allSel = checks.every((c) => adminState.selected.has(c.dataset.check));
       checks.forEach((c) => { if (allSel) adminState.selected.delete(c.dataset.check); else adminState.selected.add(c.dataset.check); });
-      adminRenderList();
+      adminSyncChecks(checks);
     });
     const newBtn = root.querySelector("#adminNew");
     if (newBtn) newBtn.addEventListener("click", () => {
       const into = adminState.node && NODE_BY_ID[adminState.node] && !nodeIsBranch(NODE_BY_ID[adminState.node]) ? adminState.node : null;
       const id = createCard(into);
+      adminPane("editor");
       adminState.card = id; adminState.sort = "order"; if (sortSel) sortSel.value = "order";
       adminUpdateCount(); adminRenderTree(); adminRenderList(); adminRenderEditor();
       const fld = root.querySelector('#adminEditor [data-field="answer"]'); if (fld) fld.focus();
       toast("New card created" + (into ? " in " + nodeWhere(NODE_BY_ID[into]) : ""));
     });
 
-    root.querySelectorAll(".admin-tab").forEach((t) => t.addEventListener("click", () => {
-      if (adminState.tab === t.dataset.atab) return;
-      adminState.tab = t.dataset.atab;
-      adminState.search = ""; search.value = "";
+    function openSection(tab, query, id) {
+      setMenu(false);
+      if (adminState.tab === tab && !id) return;
+      if (adminState.preview) { detachKeys(); adminState.preview = false; }
+      adminState.tab = tab;
+      poolFilter = "";
+      adminState.search = search.value = query || "";
+      if (id && tab === "cards") { adminState.node = null; adminState.card = id; }
+      if (id && tab === "glossary") { adminState.glossTag = null; adminState.glossKey = id; }
+      adminPane(id ? "editor" : "list");
+      items.scrollTop = 0;
+      root.querySelector("#adminEditor").scrollTop = 0;
       adminRefresh();
-    }));
+    }
+    root.querySelectorAll(".admin-tab").forEach((t) => t.addEventListener("click", () => openSection(t.dataset.atab)));
 
     /* ---- Feedback: the readers' messages, and the one decision each one needs ----
        The queue replaced the old Accounts tab, which managed the legacy device-local accounts and has had
@@ -60983,7 +64722,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        and none is invented; the panel says so rather than leaving a reader to assume the number is zero.
        Counts come from PostgREST's `Prefer: count=exact`, which returns the total in a header, so none of
        this downloads the rows it is counting. */
-    let _dashRemote = null, _dashErr = "", _dashLoading = false;
+    let _dashRemote = null, _dashErr = "", _dashLoading = false, detailsLoading = false;
     function dashContentStats() {
       const cards = CARDS.slice();
       const leaves = LEAF_NODES.slice();
@@ -60993,17 +64732,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const gKeys = Object.keys(G);
       const words = (s) => String(s || "").replace(/<[^>]*>/g, " ").trim().split(/\s+/).filter(Boolean).length;
 
+      const levels = [0, 0, 0, 0, 0, 0];
+      let loaded = 0;
       let srcCards = 0, srcAtBar = 0, srcBlocked = 0, srcTotal = 0, media = 0, phrasings = 0, abstractWords = 0, tagged = 0;
       cards.forEach((c) => {
+        levels[cardDifficulty(c)]++;
+        if ((c.tags || []).length) tagged++;
+        phrasings += cardQuestions(c).length;
+        if (BASE_CARD_IDS.has(c.id) && !_cardExtraIn.has(cardExtraPrefix(c.id))) return;
+        loaded++;
         const n = (c.sources || []).length;
         srcTotal += n;
         if (n) srcCards++;
         if (n >= srcTargetFor(c)) srcAtBar++;
         if (c.sourcesBlocked) srcBlocked++;
         if ((c.image && c.image.src) || (c.video && c.video.src)) media++;
-        phrasings += cardQuestions(c).length;
         abstractWords += words(c.abstract);
-        if ((c.tags || []).length) tagged++;
       });
       let gAtBar = 0, gSrcTotal = 0, gMedia = 0, gTagged = 0, gDated = 0;
       gKeys.forEach((k) => {
@@ -61026,9 +64770,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         decks: leaves.length, cards: cards.length,
         cardsPerDeck: leaves.length ? Math.round((cards.length / leaves.length) * 10) / 10 : 0,
         srcCards, srcAtBar, srcBlocked, srcTotal, media, phrasings, tagged,
-        abstractWords, avgAbstract: cards.length ? Math.round(abstractWords / cards.length) : 0,
+        levels, loaded, abstractWords, avgAbstract: loaded ? Math.round(abstractWords / loaded) : 0,
         gloss: gKeys.length, gAtBar, gSrcTotal, gMedia, gTagged, gDated,
-        places: Object.keys(window.COUNTRY_INFO || {}).length,
+        places: window.COUNTRY_INFO ? Object.keys(window.COUNTRY_INFO).length : null,
         tfPool: truefalsePool().length, quotePool: whoSaidPool().length,
         localDecks: Object.keys(UDECKS || {}).length,
         overlay: adminEditCount(),
@@ -61117,16 +64861,63 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (n >= 1024) return Math.round(n / 1024) + " KB";
       return n + " B";
     }
+    // Search only the light fields. The selected editor waits for its own full record as usual.
+    function dashSearch(wrap) {
+      const field = wrap.querySelector("#dashSearch"), results = wrap.querySelector(".dsh-results");
+      const entries = [
+        ...CARDS.map((c) => ["cards", c.id, c.answer || "(untitled)"]),
+        ...Object.keys(window.GLOSSARY || {}).map((k) => ["glossary", k, glossTitle(k)])
+      ];
+      const find = () => {
+        const q = field.value.trim().toLowerCase();
+        if (!q) { results.innerHTML = ""; return; }
+        const groups = [[], [], []]; // exact, starts with, contains
+        for (const [tab, id, label] of entries) {
+          const key = id.toLowerCase(), text = label.toLowerCase();
+          if (!text.includes(q) && !key.includes(q)) continue;
+          const rank = text === q || key === q ? 0 : text.startsWith(q) || key.startsWith(q) ? 1 : 2;
+          groups[rank].push([tab, id, label]);
+        }
+        // Reserve room for both kinds when a broad query matches many cards.
+        let cards = 0, terms = 0;
+        const hits = groups.flat().filter(([tab]) => tab === "cards" ? ++cards <= 4 : ++terms <= 4);
+        results.innerHTML = hits.map(([tab, id, label]) =>
+          '<button type="button" data-result="' + esc(id) + '" data-section="' + tab + '">' + adminIcon(tab) +
+            '<span>' + esc(label) + '</span><small>' + (tab === "cards" ? esc(id) : "Glossary") + '</small></button>'
+        ).join("") || '<p role="status">No cards or terms found.</p>';
+      };
+      // Keep focus in the search through the click, including browsers that don't focus buttons.
+      results.addEventListener("mousedown", (e) => e.preventDefault());
+      field.addEventListener("input", find);
+      field.addEventListener("focus", find);
+      wrap.querySelector(".dsh-search").addEventListener("keydown", (e) => {
+        if (e.key === "Escape") { field.focus(); results.innerHTML = ""; return; }
+        if (e.key === "Enter" && e.target === field) {
+          const first = results.querySelector("button");
+          if (first) first.click();
+        }
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          const buttons = [field, ...results.querySelectorAll("button")];
+          const next = buttons[buttons.indexOf(e.target) + (e.key === "ArrowDown" ? 1 : -1)];
+          if (next) { e.preventDefault(); next.focus(); }
+        }
+      });
+      wrap.addEventListener("click", (e) => {
+        const b = e.target.closest("button[data-section]");
+        if (b) openSection(b.dataset.section, b.dataset.result ? field.value.trim() : "", b.dataset.result);
+      });
+    }
+
     function adminRenderDashboard() {
-      const items = root.querySelector("#adminListItems"), countEl = root.querySelector("#adminListCount");
       const s = dashContentStats(), d = dashDelivery();
-      if (countEl) countEl.textContent = s.cards + " cards · " + s.gloss + " glossary terms";
-      const tile = (v, label, hint) => '<div class="dsh-tile"' + (hint ? ' title="' + esc(hint) + '"' : "") + "><b>" + esc(String(v)) + "</b><span>" + esc(label) + "</span></div>";
-      const bar = (n, total, label, note) => {
-        const pct = total ? Math.min(100, Math.round((n / total) * 100)) : 0;
-        return '<div class="dsh-bar"><div class="dsh-bar-head"><span>' + esc(label) + "</span><b>" + n + " / " + total + " · " + pct + "%</b></div>" +
-          '<div class="ds-bar"><i style="width:' + pct + '%"></i></div>' +
-          (note ? '<small>' + esc(note) + "</small>" : "") + "</div>";
+      const fmt = (n) => typeof n === "number" ? n.toLocaleString("en") : String(n);
+      const tile = (v, label, hint) => '<div class="dsh-tile"' + (hint ? ' title="' + esc(hint) + '"' : "") + "><b>" + esc(fmt(v)) + "</b><span>" + esc(label) + "</span></div>";
+      const shortcut = (tab, n, label) => '<button type="button" class="dsh-shortcut" data-section="' + tab + '">' +
+        adminIcon(tab) + '<span><b>' + fmt(n) + '</b>' + label + '</span>' + adminIcon("next") + '</button>';
+      const bar = (n, total, label, colour) => {
+        const pct = total ? Math.min(100, n / total * 100) : 0;
+        return '<div class="dsh-bar"><div class="dsh-bar-head"><span>' + esc(label) + "</span><b>" + fmt(n) + " <small> · " + fmt(Math.floor(pct * 10) / 10) + "%</small></b></div>" +
+          '<div class="ds-bar"><i style="width:' + pct + '%;background:' + colour + '"></i></div></div>';
       };
       const card = (title, sub, body) => '<section class="dsh-card"><div class="dsh-head"><h3>' + esc(title) + "</h3>" +
         (sub ? '<span class="dsh-sub">' + esc(sub) + "</span>" : "") + "</div>" + body + "</section>";
@@ -61150,7 +64941,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             tile(num(r.feedback), "Messages received", "Everything in the Feedback queue, all time") +
             tile(num(r.reports), "Decks reported", "Moderation reports filed") +
           "</div>" +
-          '<div class="dsh-note">A reader\'s study progress is readable only by that reader and their accepted friends — the row-level security is what makes an account private, and it applies to an editor too. There is no site-wide figure for cards studied, and none is guessed at here.</div>';
+          '<div class="dsh-note">Study progress is readable only by that reader and their accepted friends. A site-wide study count is unavailable.</div>';
       }
       if (_dashRemote === null && !_dashErr && !_dashLoading) {
         _dashLoading = true;
@@ -61161,44 +64952,68 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         });
       }
 
-      items.innerHTML =
-        '<div class="dsh-wrap">' +
-          '<div class="dsh-lede">Everything Folio ships, and everything the account database will say. The content figures are read from the data files and the live overlay, so they are exact and need no network.</div>' +
+      // Keep the search and its focus intact while account and pool requests complete.
+      if (!items.querySelector(".dsh-wrap")) {
+        items.innerHTML = '<div class="dsh-wrap">' +
+          '<header class="dsh-hero"><h1>Dashboard</h1><p>' + s.live + ' live collections <span>·</span> ' + s.soon + ' coming soon</p>' +
+            '<div class="dsh-search">' + adminIcon("search") +
+              '<input type="search" autocomplete="off" id="dashSearch" placeholder="Search cards and terms" aria-label="Find a card or glossary term" />' +
+              '<div class="dsh-results"></div></div></header>' +
+          '<div class="dsh-stats"></div></div>';
+        dashSearch(items.querySelector(".dsh-wrap"));
+      }
+      const colours = ["#8798af", "#3b82f6", "#14b8a6", "#f7b938", "#fb7d62", "#9164df"];
+      let end = 0;
+      const arcs = [], legend = [];
+      [1, 2, 3, 4, 5, 0].forEach((level) => {
+        const n = s.levels[level];
+        if (!n && !level) return;
+        const start = end;
+        end += s.cards ? n / s.cards * 100 : 0;
+        arcs.push(colours[level] + " " + start + "% " + end + "%");
+        legend.push('<li><i style="background:' + colours[level] + '"></i><span>' +
+          esc(CARD_DIFFICULTY_LABELS[level] || "Unrated") + '</span><b>' + fmt(n) + '</b></li>');
+      });
+      const termsReady = dataReady("glossExtra");
+      const complete = s.loaded === s.cards && termsReady && s.places !== null;
+      const more = complete ? "" : '<button type="button" class="mini-btn" id="dshLoad"' +
+        (detailsLoading ? ' disabled>Loading…' : '>Load full statistics') + '</button>';
+      items.querySelector(".dsh-stats").innerHTML =
+          '<div class="dsh-shortcuts">' + shortcut("cards", s.cards, "Cards") + shortcut("glossary", s.gloss, "Glossary terms") +
+            shortcut("quotes", QUOTES.length, "Daily quotes") + shortcut("artefacts", ARTEFACTS.length, "Artefacts") + '</div>' +
           '<div class="dsh-grid">' +
-            card("Content", s.live + " live · " + s.soon + " coming soon",
+            card("Content", "Cards by difficulty",
+              '<div class="dsh-breakdown"><div class="dsh-ring" style="background:conic-gradient(' + arcs.join(",") + ')">' +
+                '<div class="dsh-tile"><b>' + fmt(s.cards) + '</b><span>Cards</span></div></div>' +
+                '<ul>' + legend.join("") + '</ul></div>' +
+              '<div class="dsh-tiles">' + tile(s.collections, "Collections") + tile(s.decks, "Decks") + tile(s.cardsPerDeck, "Cards per deck") + '</div>') +
+            card("Glossary", fmt(s.gloss) + " terms",
+              bar(s.gTagged, s.gloss, "Tagged", colours[1]) +
+              bar(s.gDated, s.gloss, "With dates", colours[2]) +
+              (termsReady ? bar(s.gMedia, s.gloss, "With an image or video", colours[3]) +
+                bar(s.gAtBar, s.gloss, "With at least " + GLOSS_SRC_TARGET + " sources", colours[5]) +
+                '<div class="dsh-note">' + fmt(s.gSrcTotal) + ' citations across all terms</div>'
+                : '<div class="dsh-note">Load full statistics for media and source counts.</div>')) +
+            card("Citations", fmt(s.loaded) + " of " + fmt(s.cards) + " cards loaded",
+              (s.loaded ? bar(s.srcAtBar, s.loaded, "Meeting the source target", colours[2]) +
+                '<div class="dsh-note">' + fmt(s.srcTotal) + ' citations on ' + fmt(s.srcCards) + ' loaded cards' +
+                (s.srcBlocked ? ' · ' + fmt(s.srcBlocked) + ' blocked' : '') + '</div>' +
+                '<div class="dsh-tiles">' + tile(s.media, "With media") + tile(s.abstractWords, "Background words") + tile(s.avgAbstract, "Words per card") + '</div>'
+                : '<div class="dsh-note">Load card backgrounds and sources to check citation coverage.</div>') + more) +
+            card("Atlas & games", "",
               '<div class="dsh-tiles">' +
-                tile(s.cards, "Cards", "Every card in the collection tree") +
-                tile(s.decks, "Decks", "Leaf decks that can hold cards") +
-                tile(s.collections, "Collections") +
-                tile(s.cardsPerDeck, "Cards per deck", "Average across every leaf deck") +
-                tile(s.phrasings, "Question phrasings", "Every way a card can be asked") +
-                tile(s.abstractWords.toLocaleString(), "Words of background", "Across every card's abstract") +
-                tile(s.avgAbstract, "Words per card", "The house target is about 300") +
-                tile(s.media, "Cards with a picture or clip") +
+                tile(s.places === null ? "—" : s.places, "Places described") +
+                tile(dataReady("truefalse") ? s.tfPool : "—", "True or False") +
+                tile(dataReady("quotegame") ? s.quotePool : "—", "Who said it?") +
+                tile(s.phrasings, "Questions") +
+              "</div>" + bar(s.tagged, s.cards, "Cards with tags", colours[1])) +
+            card("People & sharing", "Account database", remoteBody) +
+            card("This device", "",
+              '<div class="dsh-tiles">' +
+                tile(s.overlay, "Local edits") + tile(s.localDecks, "Community decks") +
+                tile(d.tz || "—", "Time zone") + tile(d.locale || "—", "Browser language") +
               "</div>") +
-            card("Glossary", s.gloss + " terms",
-              '<div class="dsh-tiles">' +
-                tile(s.gloss, "Terms") +
-                tile(s.gDated, "With a date line") +
-                tile(s.gTagged, "Tagged") +
-                tile(s.gMedia, "With a picture or clip") +
-              "</div>" +
-              bar(s.gAtBar, s.gloss, "Terms at the " + GLOSS_SRC_TARGET + "-source bar", s.gSrcTotal + " citations in all")) +
-            card("Citations", s.srcTotal + " on cards, " + s.gSrcTotal + " on terms",
-              bar(s.srcAtBar, s.cards, "Cards at their source bar (5–9, by difficulty)",
-                s.srcCards + " cards carry at least one source" + (s.srcBlocked ? " · " + s.srcBlocked + " marked blocked" : "")) +
-              bar(s.tagged, s.cards, "Cards with categorising tags", "Tags are what Multiple Choice draws its wrong answers from")) +
-            card("Atlas & games", s.places + " places described",
-              '<div class="dsh-tiles">' +
-                tile(s.places, "Places described", "Entries in countries.js — present-day and historical") +
-                tile(s.tfPool, "True-or-False statements") +
-                tile(s.quotePool, "Quotations") +
-              "</div>") +
-            card("Translations", MULTILANG ? "Live" : "Held — the site ships in English",
-              '<div class="dsh-langs">' + langRows + "</div>" +
-              '<div class="dsh-note">Counted against ' + s.cards + " cards and " + s.gloss + " terms. Everything written since the English-only gate went up is English alone, so the nine move together and none is behind the others.</div>") +
-            card("People & sharing", "From the account database", remoteBody) +
-            card("Delivery", d.entries + " files fetched on this page",
+            card("Delivery", d.entries + (d.entries === 1 ? " file" : " files") + " requested",
               '<div class="dsh-tiles">' +
                 tile(fmtBytes(d.encoded), "Sent over the wire", "Compressed size of everything this page asked for") +
                 tile(fmtBytes(d.transfer), "Actually transferred", "0 for a file the browser or the service worker already had") +
@@ -61212,16 +65027,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 '<span class="df-b">' + esc(fmtBytes(f.b)) + "</span>" +
                 '<span class="df-t">' + (f.t ? esc(fmtBytes(f.t)) : "cached") + "</span>" +
                 '<span class="df-ms">' + f.ms + " ms</span></div>").join("") + "</div>" : "") +
-              '<div class="dsh-note">Measured on this page load through the browser\'s own Resource Timing, so it is what a reader on this machine really paid rather than what the files weigh on disk. A row reading <b>cached</b> cost nothing this time. Where readers connect FROM is deliberately not collected and is not guessed at.</div>') +
-            card("This device", s.overlay + " edits not yet in the files",
-              '<div class="dsh-tiles">' +
-                tile(s.overlay, "Live edits", "Card, glossary and tree changes readers already see, but not yet baked into the data files") +
-                tile(s.localDecks, "Community decks here", "Decks written or installed on this device") +
-                tile(d.tz || "—", "This machine's time zone", "Used for the day boundary; never sent anywhere") +
-                tile(d.locale || "—", "Browser language") +
-              "</div>") +
-          "</div>" +
-        "</div>";
+              '<div class="dsh-note">Measured by this browser. Cached files required no transfer.</div>') +
+            card("Translations", MULTILANG ? "Live" : "English only", '<div class="dsh-langs">' + langRows + "</div>") +
+          "</div>";
+      const load = items.querySelector("#dshLoad");
+      if (load) load.addEventListener("click", async () => {
+        detailsLoading = load.disabled = true;
+        load.textContent = "Loading…";
+        const ok = await Promise.all([ensureCardExtra([...BASE_CARD_IDS]), ensureData("glossExtra"), ensureData("atlas2prose")]);
+        detailsLoading = false;
+        if (!root.isConnected || adminState.tab !== "dashboard") return;
+        adminRenderDashboard();
+        if (!ok.every(Boolean)) toast("Some statistics are unavailable. Try again when online.");
+      });
       const retry = items.querySelector("#dshRetry");
       if (retry) retry.addEventListener("click", () => { _dashErr = ""; adminRenderDashboard(); });
     }
@@ -61385,6 +65203,44 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       saveAdminEdits();
       return null;
     }
+    // Keep filters through each pool's edit/revert redraws. The filter only hides rows,
+    // leaving their original keys, order, counts and in-progress forms intact.
+    let poolFilter = "";
+    function adminPoolTools(items, label, help) {
+      const list = items.querySelector(".q-list");
+      if (!list) return;
+      const intro = items.querySelector(".tl-intro");
+      const details = document.createElement("details");
+      details.className = "pool-help";
+      details.innerHTML = "<summary>" + esc(help) + "</summary>";
+      intro.replaceWith(details);
+      details.appendChild(intro);
+      const filter = document.createElement("div");
+      filter.className = "admin-search pool-search";
+      filter.innerHTML = adminIcon("search") + '<input type="search" autocomplete="off" aria-label="Search ' + label + '" placeholder="Search ' + label + '">';
+      const field = filter.querySelector("input");
+      const empty = document.createElement("p");
+      empty.className = "admin-empty";
+      empty.setAttribute("role", "status");
+      list.before(filter, empty);
+      const rows = [...list.querySelectorAll(".q-row, .a-row")];
+      function apply() {
+        poolFilter = field.value;
+        const q = poolFilter.trim().toLowerCase();
+        let count = 0;
+        rows.forEach((row) => {
+          row.hidden = !!q && !row.querySelector(".q-main, .a-main").textContent.toLowerCase().includes(q);
+          if (!row.hidden) count++;
+        });
+        empty.hidden = !q || count > 0 || !!list.querySelector(".q-form");
+        empty.textContent = empty.hidden ? "" : "No matching " + label + ".";
+      }
+      field.value = poolFilter;
+      field.addEventListener("input", apply);
+      apply();
+      const form = items.querySelector("#qForm, #aForm");
+      if (form) form.scrollIntoView({ block: "start" });
+    }
     function whoSaidAdminHTML() {
       const all = window.QUOTEGAME || [], off = (ADMIN_EDITS && ADMIN_EDITS.whosaidOff) || {}, ed = (ADMIN_EDITS && ADMIN_EDITS.whosaid) || {};
       const live = all.filter((x) => !off[x.q]).length;
@@ -61413,6 +65269,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (countEl) countEl.textContent = n + (n === 1 ? " quotation" : " quotations") + " in play";
       if (!items) return;
       items.innerHTML = '<div class="q-page">' + whoSaidAdminHTML() + "</div>";
+      adminPoolTools(items, "quotations", "How the game uses these quotations");
       items.querySelectorAll("[data-wsoff]").forEach((b) => b.addEventListener("click", () => {
         const q = b.dataset.wsoff, off = ADMIN_EDITS.whosaidOff || (ADMIN_EDITS.whosaidOff = {});
         if (off[q]) delete off[q]; else off[q] = true;
@@ -61501,6 +65358,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (countEl) countEl.textContent = n + (n === 1 ? " statement" : " statements") + " in play";
       if (!items) return;
       items.innerHTML = '<div class="q-page">' + tfAdminHTML() + "</div>";
+      adminPoolTools(items, "statements", "How the game uses these statements");
       wireTfAdmin(items);
     }
     /* ADMIN → MINIGAMES (2026-11-28, on request: "each minigame's questions and answers should be editable in the Admin edit
@@ -61577,7 +65435,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const keys = Object.keys(GAME_NAMES);
       if (keys.indexOf(_gmPick) < 0) _gmPick = keys[0];
       const g = _gmPick, spec = GAME_EDIT_SPECS[g], name = GAME_NAMES[g][0];
-      const picker = '<div class="gm-pick" role="tablist" aria-label="Choose a minigame">' + keys.map((k) =>
+      const picker = '<select class="gm-select af-input af-sel" aria-label="Choose a minigame">' + keys.map((k) =>
+        '<option value="' + k + '"' + (k === g ? " selected" : "") + '>' + esc(GAME_NAMES[k][0]) + (gameDormant(k) ? " (dormant)" : "") + '</option>'
+      ).join("") + '</select><div class="gm-pick" role="group" aria-label="Choose a minigame">' + keys.map((k) =>
         '<button type="button" class="mini-btn gm-pick-btn' + (k === g ? " on" : "") + '" data-gmpick="' + k + '" aria-pressed="' + (k === g) + '">' +
           esc(GAME_NAMES[k][0]) + (gameDormant(k) ? ' <span class="q-pill q-noorig">dormant</span>' : "") + "</button>").join("") + "</div>";
       let body;
@@ -61613,8 +65473,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           }).join("") + "</div>";
       }
       items.innerHTML = '<div class="q-page"><div class="ws-admin gm-admin">' + picker + body + "</div></div>";
-      items.querySelectorAll("[data-gmpick]").forEach((b) => b.addEventListener("click", () => { _gmPick = b.dataset.gmpick; _gmEditing = null; adminRenderGames(); }));
-      items.querySelectorAll("[data-gmgo]").forEach((b) => b.addEventListener("click", () => { adminState.tab = b.dataset.gmgo; saveAdminUI(); adminRefresh(); }));
+      const pick = (key) => { _gmPick = key; _gmEditing = null; poolFilter = ""; adminRenderGames(); };
+      items.querySelector(".gm-select").addEventListener("change", (e) => pick(e.target.value));
+      items.querySelectorAll("[data-gmpick]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.gmpick)));
+      adminPoolTools(items, "questions or answers", "How changes affect this game");
+      items.querySelectorAll("[data-gmgo]").forEach((b) => b.addEventListener("click", () => { openSection(b.dataset.gmgo); }));
       if (!spec) return;
       items.querySelectorAll("[data-gmadd]").forEach((b) => b.addEventListener("click", () => { _gmEditing = "+new"; adminRenderGames(); }));
       items.querySelectorAll("[data-gmedit]").forEach((b) => b.addEventListener("click", () => {
@@ -61708,7 +65571,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           field("qT", "the quote", q.t) +
           field("qA", "who said it", q.a) +
           field("qS", "where it comes from", q.s, "— the work and its book, chapter or letter") +
-          '<div class="q-form-sub">The original, as its writer set it down. Clicking the quote on the home page turns it over to this. ' +
+          '<div class="q-form-sub">The original, as its writer set it down. ' +
             'Leave the language blank where the exact original cannot be verified — a plausible-looking reconstruction is worse than no original at all.</div>' +
           field("qOL", "original language", o.lang || "", "— a BCP-47 tag: la, grc, lzh, sa, fro…") +
           field("qOT", "the original words", o.t || "") +
@@ -61732,6 +65595,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="q-list">' + (rows.length ? rows.map(row).join("") : '<div class="tl-empty">No quotes in the pool.</div>') + "</div>" +
         "</div>";
 
+      adminPoolTools(items, "quotes or authors", "How daily quotes are scheduled");
       items.querySelectorAll("[data-qopen]").forEach((b) => b.addEventListener("click", () => {
         _qEditing = _qEditing === b.dataset.qopen ? null : b.dataset.qopen;
         adminRenderQuotes();
@@ -61905,6 +65769,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="q-list a-list">' + (rows.length ? rows.map(row).join("") : '<div class="tl-empty">No artefacts yet — a chest will say so rather than opening on nothing.</div>') + "</div>" +
         "</div>";
 
+      adminPoolTools(items, "artefacts", "How chests award artefacts");
       items.querySelectorAll("[data-aopen]").forEach((b) => b.addEventListener("click", () => {
         _aEditing = _aEditing === b.dataset.aopen ? null : b.dataset.aopen;
         adminRenderArtefacts();
@@ -62013,9 +65878,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
 
     function adminRefresh() {
-      root.querySelectorAll(".admin-tab").forEach((t) => t.classList.toggle("active", t.dataset.atab === adminState.tab));
+      root.querySelectorAll(".admin-tab").forEach((t) => {
+        const active = t.dataset.atab === adminState.tab;
+        t.classList.toggle("active", active);
+        if (active) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current");
+      });
+      const title = root.querySelector(".admin-tab.active").title;
+      root.querySelector(".admin-section-title").textContent = title;
+      root.querySelector(".admin-brand span").textContent = adminState.tab === "dashboard" ? "Admin" : title;
+      back.querySelector("span").textContent = title;
+      adminEl.dataset.section = adminState.tab;
+      adminEl.classList.toggle("split-mode", adminState.tab === "cards" || adminState.tab === "glossary");
+      root.querySelector(".admin-tree-title").textContent = adminState.tab === "cards" ? "Decks" : "Tags";
+      if (adminState.tab !== "cards") { adminState.selected.clear(); adminRenderSelectionBar(); }
+      saveAdminUI();
       const feedback = adminState.tab === "feedback", cards = adminState.tab === "cards", dash = adminState.tab === "dashboard", tfTab = adminState.tab === "truefalse", wsTab = adminState.tab === "whosaid", gmTab = adminState.tab === "games", quotes = adminState.tab === "quotes" || tfTab || wsTab || gmTab, artefacts = adminState.tab === "artefacts";
-      const admEl = root.querySelector(".admin"); if (admEl) { admEl.classList.toggle("feedback-mode", feedback); admEl.classList.toggle("dash-mode", dash); admEl.classList.toggle("quotes-mode", quotes); admEl.classList.toggle("artefacts-mode", artefacts); }
+      adminEl.classList.toggle("feedback-mode", feedback);
+      adminEl.classList.toggle("dash-mode", dash);
+      adminEl.classList.toggle("quotes-mode", quotes);
+      adminEl.classList.toggle("artefacts-mode", artefacts);
       // the feedback branch returns before adminRenderList(), which owns this class — clear it here or the
       // glossary tab's column divider lingers as a stray vertical line over those pages
       { const al = root.querySelector(".admin-list"); if (al) al.classList.toggle("gloss-cols", adminState.tab === "glossary"); }
@@ -62026,24 +65907,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (r.every(Boolean) && root.isConnected && current.name === "admin" && ["dashboard", "truefalse", "whosaid"].includes(adminState.tab)) adminRefresh();
         });
         if (tfTab || wsTab) {
-          adminState.selected.clear();
           const li = root.querySelector("#adminListItems"), ce = root.querySelector("#adminListCount");
           if (ce) ce.textContent = "";
           if (li) li.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading the pool</strong></div>';
           return;
         }
       }
-      if (dash) { adminState.selected.clear(); adminRenderDashboard(); return; }
-      if (tfTab) { adminState.selected.clear(); adminRenderTrueFalse(); return; }
-      if (wsTab) { adminState.selected.clear(); adminRenderWhoSaid(); return; }
-      if (gmTab) { adminState.selected.clear(); adminRenderGames(); return; }
-      if (quotes) { adminState.selected.clear(); adminRenderQuotes(); return; }
-      if (artefacts) { adminState.selected.clear(); adminRenderArtefacts(); return; }
-      if (feedback) { adminState.selected.clear(); adminRenderFeedback(); return; }
-      search.placeholder = cards ? "Search cards by title, id, hanzi…" : "Search glossary terms…";
+      if (dash) { adminRenderDashboard(); return; }
+      if (tfTab) { adminRenderTrueFalse(); return; }
+      if (wsTab) { adminRenderWhoSaid(); return; }
+      if (gmTab) { adminRenderGames(); return; }
+      if (quotes) { adminRenderQuotes(); return; }
+      if (artefacts) { adminRenderArtefacts(); return; }
+      if (feedback) { adminRenderFeedback(); return; }
+      search.placeholder = cards ? "Search cards or IDs" : "Search glossary terms";
+      search.setAttribute("aria-label", search.placeholder);
       const tools = root.querySelector(".alt-right:not(.alt-right-gloss)"); if (tools) tools.style.display = cards ? "" : "none";
       const gtools = root.querySelector(".alt-right-gloss"); if (gtools) gtools.style.display = adminState.tab === "glossary" ? "" : "none";
-      if (!cards) adminState.selected.clear();
       adminUpdateCount();
       adminRenderTree();
       adminRenderList();
@@ -62056,11 +65936,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const b = root.querySelector("#fbTabBadge");
       if (b && n) { b.textContent = String(n); b.hidden = false; }
     });
-    // after a reload, restore the list scroll and bring the previously-open card / term back into view (so you don't have to
-    // re-browse to the card you were editing), and keep the saved scroll fresh as you browse.
+    // A previous list position belongs to the editor. Always show the dashboard from the top.
     requestAnimationFrame(() => {
       const li = root.querySelector("#adminListItems");
-      if (li && adminState._scroll) li.scrollTop = adminState._scroll;
+      if (li && adminState.tab !== "dashboard" && adminState._scroll) li.scrollTop = adminState._scroll;
       const esc2 = (v) => (window.CSS && CSS.escape ? CSS.escape(v) : String(v).replace(/["\\]/g, "\\$&"));
       const activeRow = root.querySelector(".admin-card-row.active") || (adminState.glossKey ? root.querySelector('[data-gkey="' + esc2(adminState.glossKey) + '"]') : null);
       if (activeRow) activeRow.scrollIntoView({ block: "center" });
@@ -62341,7 +66220,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     home: [{ rows: [["← →", "On the reading box: switch between your book and a suggestion"],
                     ["↑ ↓", "On a deck’s grip: move the deck up or down your list"],
                     ["Shift + F10", "On a deck row: its options (the Menu key too)"]] }],
-    study: [{ rows: [["Space", "Reveal the answer"], ["Enter", "Reveal the answer, then grade it Good"],
+    study: [{ rows: [["A – D", "Choose an answer on a multiple-choice card"],
+                     ["Space", "Reveal the answer"], ["Enter", "Reveal the answer, then grade it Good"],
                      ["1 – 4", "Again, Hard, Good, Easy"], ["I", "This card’s history and actions"],
                      ["Ctrl + Z", "Take the last grade back"], ["Ctrl + 1 – 7", "Flag this card (again to remove)"],
                      ["Ctrl + 0", "Remove the flag"]] },
@@ -62494,7 +66374,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   render();
   applyLang();   // localize the freshly rendered page + static chrome, set dir/lang, install the i18n observer
   applyUnits();  // …and put every measurement into the one system this reader has chosen, popups included
-  applyEra();   // BC / AD for a reader who chose it; nothing at all for BCE / CE
+  applyEra();   // Apply BC / AD labels when enabled.
   applySpelling();   // …and every spelling likewise; a British reader pays neither a pass nor an observer
   // A non-English reader paints in English for the moment it takes the lazy translation tables to
   // arrive, then repaints translated. English readers never fetch them, and never pay a second render.
@@ -62510,21 +66390,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // …and the pooled card counters behind the community difficulty rating, at idle: nothing on the first
   // paint depends on them, and a card without them simply shows the editorial rating it always did
   whenIdle(() => { cardStatsLoad(); });
-  /* …and the glossary's citations + illustrations (glossary-extra.js, 1.29 MB), which used to sit on
-     the EAGER path inside glossary.js and be downloaded by every visitor before they could flip a card.
-     Warmed at idle rather than fetched on the first popup, because popups are COMMON — the goal is to
-     stop it blocking first paint, not to make a reader wait for a definition. A reader who beats the
-     warm still gets both: openGlossWin re-fills its picture and Sources slots when the file lands.
-     Skipped under Save-Data, like the mini globe was. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) { ensureData("glossExtra"); ensureData("glossWiki"); } });
-  /* The card windows and Find-it run on the engine, so the engine is warmed at idle — its code bundle, the card-faces join, and topology.bin (3 MB, into the HTTP
-     cache, so the first window does not wait on the network) — and never awaited. Light mode (the reader's "use less data" or the browser's save-data hint) skips the warm, exactly as it skips the other
-     warms: the first window then pays for the engine when it is shown. */
+  // The glossary alone is over 28 MB before parsing. On small screens and in games,
+  // let the popup, card or game request its own files instead of warming unrelated data.
+  function shouldWarmExtras() {
+    return !smallScreenMQ.matches && !lightMode() && !onCellular() && !playingGame();
+  }
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) { ensureData("glossExtra"); ensureData("glossWiki"); } });
+  // Only warm a spare Atlas engine on larger screens. The Atlas page has its own controller.
   whenIdle(() => {
-    /* Phase 4b: the preview's engine is warmed at idle — the bytes (as before) AND the hub itself (the worker parses topology.bin and builds the coarse levels while the reader reads), so the first
-       window the reader meets is a draw and not a parse. Not under lightMode() (the reader asked for less data); the hub is disposed again after a minute with no window. */
-    if (lightMode() || onCellular() || current.name === "map") return;   // nor on a cellular connection (Stage B, item 2), nor on the Atlas page itself, which has a controller of its own
-    Promise.all([ensureData("atlas2"), ensureData("atlas2embed")]).then((ok) => { if (ok.every(Boolean) && window.AtlasEmbed && window.AtlasEmbed.warm && !lightMode() && !onCellular() && current.name !== "map") window.AtlasEmbed.warm({ host: {} }, 60000); });
+    if (!shouldWarmExtras() || current.name === "map") return;
+    Promise.all([ensureData("atlas2"), ensureData("atlas2embed")]).then((ok) => {
+      if (ok.every(Boolean) && window.AtlasEmbed && window.AtlasEmbed.warm && shouldWarmExtras() && current.name !== "map") window.AtlasEmbed.warm({ host: {} }, 60000);
+    });
     ensureData("atlas2cards");
   });
   /* …and two tables a few KB each, always: the glossary popup's pin needs to know at once whether a term has a place, and the countries meter, two badges and the Settings picker read the country list (which also runs the one
@@ -62536,21 +66413,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      — see CARD_EXTRA_FIELDS. A reader who opens a card before the warm lands simply waits for
      that one file; showAnswer handles it. */
   warmActiveCardExtra();
-  /* …and the ARTWORK collection's prose unconditionally, which is the one collection whose lazy half a
-     reader needs without having studied it: the picture round draws from the artwork cards and the
-     artefacts together, and an artwork card's background IS that round's reveal. It is 0.04 MB across
-     ten cards — the whole collection — so warming it for everybody costs less than the branch that
-     would avoid it. The artefacts' own half is warmed on the line above for the same reason. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) ensureCardExtra("art-000"); });
-  /* …and the artefact pool's descriptions, citations and pictures (artefacts-extra.js), which used to
-     sit on the EAGER path inside artefacts.js and were 94% of it. Same bargain as the line above: a
-     chest arrives unasked, in the middle of a study session, and the reader should not watch a spinner
-     at the one moment the site is congratulating them — but it has no business blocking first paint
-     either. The four surfaces that render an artefact's prose or picture await the bundle for the
-     reader who beats the warm. Skipped under Save-Data. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) ensureData("artefactExtra"); });
-  // the daily games' pools (Nov 2026): off the eager path, warmed here so a tile opens on a ready game; the game pages wait on them otherwise
-  whenIdleAfterGlobe(() => { if (!lightMode()) [["truefalse", "truefalse"], ["quotegame", "whosaid"], ["crossword", "crossword"], ["whatyear", "whatyear"]].forEach((b) => { if (!gameDormant(b[1])) ensureData(b[0]); }); });   // a dormant game's pool is not warmed (see DORMANT_GAMES)
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) ensureCardExtra("art-000"); });
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) ensureData("artefactExtra"); });
+  // Dormant games have no tile to warm.
+  whenIdleAfterGlobe(() => { if (shouldWarmExtras()) [["truefalse", "truefalse"], ["quotegame", "whosaid"], ["crossword", "crossword"], ["whatyear", "whatyear"]].forEach((b) => { if (!gameDormant(b[1])) ensureData(b[0]); }); });
 
   /* THE OLD ADDRESS SENDS READERS TO THE NEW ONE (Oct 2026, on request — Folio moved to folio.study).
      A strip, not an automatic redirect, because browser storage belongs to one hostname: a reader who

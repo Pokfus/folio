@@ -1,0 +1,25 @@
+build,view,drawn,laid,budget,ms,p95
+original,globe,670,672,(≤ 1300),1.50,3.30
+original,Europe,118,297,(≤ 220),0.40,3.30
+original,Aegean,25,55,(≤ 80),0.10,3.30
+original,Aegean at the cap,1,1,(≤ 3),0.10,3.30
+original,"Mediterranean, 1 CE",303,328,(≤ 600),0.70,3.30
+original,"Europe, 1500",73,219,(≤ 150),0.30,3.30
+original,"Europe, 1900",74,219,(≤ 150),0.10,3.10
+original,"Steppe, 450 CE",141,321,(≤ 300),0.30,3.10
+original,"Black Sea, 450 BCE",106,227,(≤ 260),0.50,3.10
+original,"Steppe, 660 CE",123,316,(≤ 300),3.10,3.10
+original,"Western Europe, June 1944 (no front line)",79,224,(≤ 140),0.40,3.10
+original,"Mediterranean, 216 BCE (no war tint)",283,306,(≤ 600),0.50,3.10
+installed,globe,670,672,(≤ 1300),1.20,3.40
+installed,Europe,118,297,(≤ 220),0.70,3.40
+installed,Aegean,25,55,(≤ 80),1.90,3.40
+installed,Aegean at the cap,1,1,(≤ 3),0.00,3.40
+installed,"Mediterranean, 1 CE",303,328,(≤ 600),0.50,3.40
+installed,"Europe, 1500",73,219,(≤ 150),0.30,3.40
+installed,"Europe, 1900",74,219,(≤ 150),0.20,3.40
+installed,"Steppe, 450 CE",141,321,(≤ 300),0.60,3.40
+installed,"Black Sea, 450 BCE",106,227,(≤ 260),0.10,3.40
+installed,"Steppe, 660 CE",123,316,(≤ 300),3.30,3.40
+installed,"Western Europe, June 1944 (no front line)",79,224,(≤ 140),0.40,3.40
+installed,"Mediterranean, 216 BCE (no war tint)",283,306,(≤ 600),0.70,3.40

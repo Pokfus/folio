@@ -304,7 +304,8 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-764 Book of the Dead → Papyrus of Ani (wh-215) — **decided Dec 2026: rewritten to the Book of the Dead** (this line names it; eg-465 keeps the Greenfield Papyrus, its own subject; `docs/full-audits/eg-401-500.md`)
 - eg-791, eg-825 pharaoh → prenomen, netjer nefer (wh-209) — one of — **decided Dec 2026: eg-791 rewritten to pharaoh**; eg-825 keeps netjer nefer (`docs/full-audits/eg-701-800.md`)
 - eg-801–eg-900 (not on the first list): 53 lines steered to a narrow example — **rewritten to the plain term, Dec 2026**; every line, before and now, is in the table of `docs/full-audits/eg-801-900.md`
-- eg-901 papyrus → Prisse Papyrus (wh-208)
+- eg-901 papyrus → Prisse Papyrus (wh-208) — **decided Dec 2026: keeps the Prisse Papyrus**, a famous roll, because eg-881 *Cyperus papyrus* and eg-926 *papyrus roll* teach the material and the book
+- eg-902–eg-1000 (not on the first list): 31 lines steered to a narrow example — **rewritten to the plain term, Dec 2026**; every line, before and now, is in the table of `docs/full-audits/eg-901-1000.md`
 
 ## C — unclear (reason undocumented, the line broad, or the cause mixed)
 

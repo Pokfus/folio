@@ -1,0 +1,161 @@
+trial,i,series,name,start,end,reused,pool
+counties,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+counties,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+g1,4068,trial_4068,Principality of Hungary,990,999,False,unlinked
+g1,4088,kingdom_of_hungary,Kingdom of Hungary,1000,1002,True,unlinked
+g10,4054,trial_4054,Buyid Dynasty,990,999,False,unlinked
+g10,4076,trial_4054,Buyid Dynasty,1000,1027,False,unlinked
+g10,3972,trial_3972,Ghaznavid Empire,980,999,False,unlinked
+g10,4097,trial_3972,Ghaznavid Empire,1000,1014,False,unlinked
+g10,4093,trial_4093,Kara-Khanids,1000,1009,False,unlinked
+g10,3220,trial_3220,Ziyadid dynasty,950,1039,False,unlinked
+g10,3968,trial_3968,Qarmatians,980,1065,False,unlinked
+g11,4014,pala_dynasty,Pala Empire,990,999,True,linked
+g11,4083,pala_dynasty,Pala Empire,1000,1055,True,linked
+g11,4070,western_chalukyas,Western Chalukya Empire,990,999,True,linked
+g11,4086,western_chalukyas,Western Chalukya Empire,1000,1009,True,linked
+g11,3995,paramara_dynasty,Paramara Dynasty,980,1055,True,linked
+g11,3820,trial_3820,Chandra Dynasty,950,1045,False,unlinked
+g12,4027,liao_dynasty,Liao Dynasty,990,1039,True,linked
+g12,3931,kingdom_of_dali,Kingdom of Dali,970,1055,True,linked
+g12,3464,trial_3464,Qocho Kingdom,950,1009,False,unlinked
+g12,4071,trial_4071,Ganzhou Kingdom,990,1033,False,unlinked
+g13,2745,trial_2745,Mataram Kingdom,950,1002,False,unlinked
+g13,3507,sunda_kingdom,Sunda Kingdom,950,1027,True,unlinked
+g13,3492,trial_3492,Galuh Kingdom,950,1009,False,unlinked
+g13,3669,trial_3669,Early Balinese Kingdoms,950,1009,False,unlinked
+g13,3028,trial_3028,Lavo Kingdom,950,1002,False,unlinked
+g14,3164,trial_3164,Puebloans - Chaco Regional System,950,1039,False,unlinked
+g14,3587,trial_3587,Toltec,950,1067,False,unlinked
+g14,3879,trial_3879,Later Mayan City-States,960,1067,False,unlinked
+g14,3637,trial_3637,Chimor,950,1067,False,unlinked
+g2,4030,kingdom_of_poland,Kingdom of Poland,990,1002,True,linked
+g2,4016,trial_4016,Duchy of Bohemia,990,999,False,unlinked
+g2,4073,trial_4016,Duchy of Bohemia,1000,1002,False,unlinked
+g3,4017,holy_roman_empire,Holy Roman Empire,990,1002,True,linked
+g3,3876,trial_3876,Emirate of Sicily,960,1065,False,unlinked
+g3,3866,trial_3866,Republic of Amalfi,960,1027,False,unlinked
+g3,4061,trial_4061,Duchy of Naples,990,1027,False,unlinked
+g3,4056,trial_4056,Principality of Salerno,990,1045,False,unlinked
+g3,4046,trial_4046,Principality of Capua,990,1009,False,unlinked
+g3,4019,trial_4019,Duchy of Benevento,990,1009,False,unlinked
+g4,3986,trial_3986,Kingdom of Alba,980,1033,False,unlinked
+g4,3971,trial_3971,Strathclyde,980,1027,False,unlinked
+g5,4053,kingdom_of_norway,Old Kingdom of Norway,990,1002,True,unlinked
+g5,4048,trial_4048,Kingdom of Denmark,990,1002,False,unlinked
+g5,4011,trial_4011,Kingdom of Sweden,980,999,False,unlinked
+g5,4092,trial_4011,Kingdom of Sweden,1000,1002,False,unlinked
+g6,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+g6,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+g6,4040,county_of_flanders,County of Flanders,990,1009,True,unlinked
+g6,4023,kingdom_of_leon,Kingdom of León,990,1009,True,unlinked
+g6,4045,trial_4045,Caliphate of Córdoba,990,1009,False,unlinked
+g6,4028,trial_4028,Kingdom of Arles,990,1009,False,unlinked
+g6,4058,trial_4058,County of Anjou,990,1045,False,unlinked
+g6,4022,trial_4022,Duchy of Gascony,990,1017,False,unlinked
+g6,4059,trial_4059,Duchy of Aquitaine,990,1002,False,unlinked
+g6,4057,county_of_champagne,County of Champagne,990,1002,True,unlinked
+g6,4078,trial_4078,County of Barcelona,1000,1002,False,unlinked
+g6,4055,trial_4078,County of Barcelona,990,999,False,unlinked
+g7,2987,trial_2987,Barghawata Conference,950,1014,False,unlinked
+g7,3984,trial_3984,Emirate of Nekor,980,1014,False,unlinked
+g8,4066,trial_4066,Kingdom of Croatia,990,999,False,unlinked
+g8,4090,trial_4066,Kingdom of Croatia,1000,1017,False,unlinked
+g9,3793,trial_3793,Bagratid Armenia,950,999,False,unlinked
+g9,4094,trial_3793,Bagratid Armenia,1000,1009,False,unlinked
+g9,4072,trial_4072,Kingdom of Vaspurakan,990,1017,False,unlinked
+g9,4006,shirvan,Shirvan,980,1009,True,unlinked
+leon,4023,kingdom_of_leon,Kingdom of León,990,1009,True,unlinked
+package,4017,holy_roman_empire,Holy Roman Empire,990,1002,True,linked
+package,4030,kingdom_of_poland,Kingdom of Poland,990,1002,True,linked
+package,4016,trial_4016,Duchy of Bohemia,990,999,False,unlinked
+package,4073,trial_4016,Duchy of Bohemia,1000,1002,False,unlinked
+package,4027,liao_dynasty,Liao Dynasty,990,1039,True,linked
+package,4023,kingdom_of_leon,Kingdom of León,990,1009,True,unlinked
+package,4045,trial_4045,Caliphate of Córdoba,990,1009,False,unlinked
+package,4070,western_chalukyas,Western Chalukya Empire,990,999,True,linked
+package,4086,western_chalukyas,Western Chalukya Empire,1000,1009,True,linked
+package,4014,pala_dynasty,Pala Empire,990,999,True,linked
+package,4083,pala_dynasty,Pala Empire,1000,1055,True,linked
+package,3972,trial_3972,Ghaznavid Empire,980,999,False,unlinked
+package,4097,trial_3972,Ghaznavid Empire,1000,1014,False,unlinked
+package,4093,trial_4093,Kara-Khanids,1000,1009,False,unlinked
+package,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+package,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+package,4040,county_of_flanders,County of Flanders,990,1009,True,unlinked
+protect,4016,trial_4016,Duchy of Bohemia,990,999,False,unlinked
+protect,4073,trial_4016,Duchy of Bohemia,1000,1002,False,unlinked
+protect,4023,kingdom_of_leon,Kingdom of León,990,1009,True,unlinked
+protect,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+protect,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+reduced,4027,liao_dynasty,Liao Dynasty,990,1039,True,linked
+reduced,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+reduced,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+reduced,4040,county_of_flanders,County of Flanders,990,1009,True,unlinked
+stress,2745,trial_2745,Mataram Kingdom,950,1002,False,unlinked
+stress,2987,trial_2987,Barghawata Conference,950,1014,False,unlinked
+stress,3028,trial_3028,Lavo Kingdom,950,1002,False,unlinked
+stress,3164,trial_3164,Puebloans - Chaco Regional System,950,1039,False,unlinked
+stress,3220,trial_3220,Ziyadid dynasty,950,1039,False,unlinked
+stress,3464,trial_3464,Qocho Kingdom,950,1009,False,unlinked
+stress,3492,trial_3492,Galuh Kingdom,950,1009,False,unlinked
+stress,3507,sunda_kingdom,Sunda Kingdom,950,1027,True,unlinked
+stress,3587,trial_3587,Toltec,950,1067,False,unlinked
+stress,3637,trial_3637,Chimor,950,1067,False,unlinked
+stress,3669,trial_3669,Early Balinese Kingdoms,950,1009,False,unlinked
+stress,3793,trial_3793,Bagratid Armenia,950,999,False,unlinked
+stress,3820,trial_3820,Chandra Dynasty,950,1045,False,unlinked
+stress,3866,trial_3866,Republic of Amalfi,960,1027,False,unlinked
+stress,3876,trial_3876,Emirate of Sicily,960,1065,False,unlinked
+stress,3879,trial_3879,Later Mayan City-States,960,1067,False,unlinked
+stress,3931,kingdom_of_dali,Kingdom of Dali,970,1055,True,linked
+stress,3968,trial_3968,Qarmatians,980,1065,False,unlinked
+stress,3971,trial_3971,Strathclyde,980,1027,False,unlinked
+stress,3972,trial_3972,Ghaznavid Empire,980,999,False,unlinked
+stress,3984,trial_3984,Emirate of Nekor,980,1014,False,unlinked
+stress,3986,trial_3986,Kingdom of Alba,980,1033,False,unlinked
+stress,3995,paramara_dynasty,Paramara Dynasty,980,1055,True,linked
+stress,4006,shirvan,Shirvan,980,1009,True,unlinked
+stress,4011,trial_4011,Kingdom of Sweden,980,999,False,unlinked
+stress,4014,pala_dynasty,Pala Empire,990,999,True,linked
+stress,4016,trial_4016,Duchy of Bohemia,990,999,False,unlinked
+stress,4017,holy_roman_empire,Holy Roman Empire,990,1002,True,linked
+stress,4019,trial_4019,Duchy of Benevento,990,1009,False,unlinked
+stress,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+stress,4022,trial_4022,Duchy of Gascony,990,1017,False,unlinked
+stress,4023,kingdom_of_leon,Kingdom of León,990,1009,True,unlinked
+stress,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+stress,4027,liao_dynasty,Liao Dynasty,990,1039,True,linked
+stress,4028,trial_4028,Kingdom of Arles,990,1009,False,unlinked
+stress,4030,kingdom_of_poland,Kingdom of Poland,990,1002,True,linked
+stress,4040,county_of_flanders,County of Flanders,990,1009,True,unlinked
+stress,4045,trial_4045,Caliphate of Córdoba,990,1009,False,unlinked
+stress,4046,trial_4046,Principality of Capua,990,1009,False,unlinked
+stress,4048,trial_4048,Kingdom of Denmark,990,1002,False,unlinked
+stress,4053,kingdom_of_norway,Old Kingdom of Norway,990,1002,True,unlinked
+stress,4054,trial_4054,Buyid Dynasty,990,999,False,unlinked
+stress,4055,trial_4055,County of Barcelona,990,999,False,unlinked
+stress,4056,trial_4056,Principality of Salerno,990,1045,False,unlinked
+stress,4057,county_of_champagne,County of Champagne,990,1002,True,unlinked
+stress,4058,trial_4058,County of Anjou,990,1045,False,unlinked
+stress,4059,trial_4059,Duchy of Aquitaine,990,1002,False,unlinked
+stress,4061,trial_4061,Duchy of Naples,990,1027,False,unlinked
+stress,4066,trial_4066,Kingdom of Croatia,990,999,False,unlinked
+stress,4068,trial_4068,Principality of Hungary,990,999,False,unlinked
+stress,4070,western_chalukyas,Western Chalukya Empire,990,999,True,linked
+stress,4071,trial_4071,Ganzhou Kingdom,990,1033,False,unlinked
+stress,4072,trial_4072,Kingdom of Vaspurakan,990,1017,False,unlinked
+stress,4073,trial_4016,Duchy of Bohemia,1000,1002,False,unlinked
+stress,4076,trial_4054,Buyid Dynasty,1000,1027,False,unlinked
+stress,4078,trial_4055,County of Barcelona,1000,1002,False,unlinked
+stress,4083,pala_dynasty,Pala Empire,1000,1055,True,linked
+stress,4086,western_chalukyas,Western Chalukya Empire,1000,1009,True,linked
+stress,4088,kingdom_of_hungary,Kingdom of Hungary,1000,1002,True,unlinked
+stress,4090,trial_4066,Kingdom of Croatia,1000,1017,False,unlinked
+stress,4092,trial_4011,Kingdom of Sweden,1000,1002,False,unlinked
+stress,4093,trial_4093,Kara-Khanids,1000,1009,False,unlinked
+stress,4094,trial_3793,Bagratid Armenia,1000,1009,False,unlinked
+stress,4097,trial_3972,Ghaznavid Empire,1000,1014,False,unlinked
+west,4020,county_of_toulouse,County of Toulouse,990,1027,True,unlinked
+west,4024,county_of_blois,County of Blôis,990,1027,True,unlinked
+west,4023,kingdom_of_leon,Kingdom of León,990,1009,True,unlinked

@@ -1,0 +1,311 @@
+target,kind,year,mode,active,attempt,lon,lat,km_px,px,py,ground,stack,hits,selected,card,title,direct,direct_selection,direct_card,direct_title
+cap:pol:byzantium:Constantinople,Constantinople,1300,full,False,1,28.976,41.0122,0.21,637,435,pol:byzantium,pol:byzantium,[],pl:q16869,pl:q16869,Constantinople,True,cap:pol:byzantium:Constantinople,cap:pol:byzantium:Constantinople,Constantinople
+cap:pol:byzantium:Constantinople,Constantinople,1300,map,False,1,28.976,41.0122,0.21,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,True,cap:pol:byzantium:Constantinople,cap:pol:byzantium:Constantinople,Constantinople
+cap:pol:delhi_sultanate:Delhi,Delhi,1300,full,False,1,77.21669999999995,28.6667,0.21,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,cap:pol:delhi_sultanate:Delhi,cap:pol:delhi_sultanate:Delhi,Delhi
+cap:pol:delhi_sultanate:Delhi,Delhi,1300,map,False,1,77.21669999999995,28.6667,0.21,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,cap:pol:delhi_sultanate:Delhi,cap:pol:delhi_sultanate:Delhi,Delhi
+cap:pol:georgia:Tbilisi,Tbilisi,1300,full,False,1,44.79250000000002,41.7225,0.21,637,435,,,[],,,,True,cap:pol:georgia:Tbilisi,cap:pol:georgia:Tbilisi,Tbilisi
+cap:pol:georgia:Tbilisi,Tbilisi,1300,map,False,1,44.79250000000002,41.7225,0.21,637,435,,,[],,,,True,cap:pol:georgia:Tbilisi,cap:pol:georgia:Tbilisi,Tbilisi
+cap:pol:kamakura:Kamakura,Kamakura,1300,full,False,1,139.55189999999993,35.3188,0.21,637,435,pol:kamakura,pol:kamakura,[],pl:q200267,pl:q200267,Kamakura,True,cap:pol:kamakura:Kamakura,cap:pol:kamakura:Kamakura,Kamakura
+cap:pol:kamakura:Kamakura,Kamakura,1300,map,False,1,139.55189999999993,35.3188,0.21,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,True,cap:pol:kamakura:Kamakura,cap:pol:kamakura:Kamakura,Kamakura
+cap:pol:khmer:Yasodharapura,Yasodharapura,1300,full,False,1,103.86670000000004,13.4125,0.21,637,435,pol:khmer,pol:khmer,[],pol:khmer,pol:khmer,Khmer Empire,True,cap:pol:khmer:Yasodharapura,cap:pol:khmer:Yasodharapura,Yasodharapura
+cap:pol:khmer:Yasodharapura,Yasodharapura,1300,map,False,1,103.86670000000004,13.4125,0.21,637,435,pol:khmer,pol:khmer,[],pol:khmer,pol:khmer,Khmer Empire,True,cap:pol:khmer:Yasodharapura,cap:pol:khmer:Yasodharapura,Yasodharapura
+cap:pol:majapahit:Trowulan,Trowulan,1300,full,False,1,112.36670000000004,-7.55,0.21,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,True,cap:pol:majapahit:Trowulan,cap:pol:majapahit:Trowulan,Trowulan
+cap:pol:majapahit:Trowulan,Trowulan,1300,map,False,1,112.36670000000004,-7.55,0.21,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,True,cap:pol:majapahit:Trowulan,cap:pol:majapahit:Trowulan,Trowulan
+cap:pol:makuria:Old Dongola,Old Dongola,1300,full,False,1,30.74389999999994,18.2231,0.21,637,435,,river:1159121589,[],river:1159121589,river:1159121589,Nile,True,cap:pol:makuria:Old Dongola,cap:pol:makuria:Old Dongola,Old Dongola
+cap:pol:makuria:Old Dongola,Old Dongola,1300,map,False,1,30.74389999999994,18.2231,0.21,637,435,,river:1159121589,[],river:1159121589,river:1159121589,Nile,True,cap:pol:makuria:Old Dongola,cap:pol:makuria:Old Dongola,Old Dongola
+cap:pol:malacca:Malacca,Malacca,1300,full,False,1,102.25109999999995,2.1889,0.21,637,435,,,[],,,,True,cap:pol:malacca:Malacca,cap:pol:malacca:Malacca,Malacca
+cap:pol:malacca:Malacca,Malacca,1300,map,False,1,102.25109999999995,2.1889,0.21,637,435,,,[],,,,True,cap:pol:malacca:Malacca,cap:pol:malacca:Malacca,Malacca
+cap:pol:mali:Kangaba,Kangaba,1300,full,False,1,-8.416699999999992,11.9333,0.21,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,True,cap:pol:mali:Kangaba,cap:pol:mali:Kangaba,Kangaba
+cap:pol:mali:Kangaba,Kangaba,1300,map,False,1,-8.416699999999992,11.9333,0.21,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,True,cap:pol:mali:Kangaba,cap:pol:mali:Kangaba,Kangaba
+cap:pol:mamluk_egypt:Cairo,Cairo,1300,full,False,1,31.23580000000004,30.0444,0.21,637,435,pol:mamluk_egypt,river:1159121589|pol:mamluk_egypt,[],river:1159121589,river:1159121589,Nile,True,cap:pol:mamluk_egypt:Cairo,cap:pol:mamluk_egypt:Cairo,Cairo
+cap:pol:mamluk_egypt:Cairo,Cairo,1300,map,False,1,31.23580000000004,30.0444,0.21,637,435,pol:mamluk_egypt,river:1159121589|pol:mamluk_egypt,[],river:1159121589,river:1159121589,Nile,True,cap:pol:mamluk_egypt:Cairo,cap:pol:mamluk_egypt:Cairo,Cairo
+cap:pol:novgorod:Veliky Novgorod,Veliky Novgorod,1300,full,False,1,31.275800000000004,58.521,0.21,637,435,pol:novgorod,pol:novgorod,[],pol:novgorod,pol:novgorod,Novgorod Republic,True,cap:pol:novgorod:Veliky Novgorod,cap:pol:novgorod:Veliky Novgorod,Veliky Novgorod
+cap:pol:novgorod:Veliky Novgorod,Veliky Novgorod,1300,map,False,1,31.275800000000004,58.521,0.21,637,435,pol:novgorod,pol:novgorod,[],pol:novgorod,pol:novgorod,Novgorod Republic,True,cap:pol:novgorod:Veliky Novgorod,cap:pol:novgorod:Veliky Novgorod,Veliky Novgorod
+cap:pol:yuan:Khanbaliq,Khanbaliq,1300,full,False,1,116.39999999999998,39.9333,0.21,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,cap:pol:yuan:Khanbaliq,cap:pol:yuan:Khanbaliq,Khanbaliq
+cap:pol:yuan:Khanbaliq,Khanbaliq,1300,map,False,1,116.39999999999998,39.9333,0.21,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,cap:pol:yuan:Khanbaliq,cap:pol:yuan:Khanbaliq,Khanbaliq
+city:1159129631,Kaesong,1300,full,False,1,126.56399999999996,37.964,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,city:1159129631,city:1159129631,Kaesong
+city:1159129631,Kaesong,1300,map,False,1,126.56399999999996,37.964,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,city:1159129631,city:1159129631,Kaesong
+city:1159134449,Phra Nakhon Si Ayutthaya,1300,full,False,1,100.56799999999998,14.359,0.22,637,435,,,[],,,,True,city:1159134449,city:1159134449,Phra Nakhon Si Ayutthaya
+city:1159134449,Phra Nakhon Si Ayutthaya,1300,map,False,1,100.56799999999998,14.359,0.22,637,435,,,[],,,,True,city:1159134449,city:1159134449,Phra Nakhon Si Ayutthaya
+city:1159136105,Granada,1300,full,False,1,-85.94999999999999,11.934,0.22,637,435,,,[],,,,True,city:1159136105,city:1159136105,Granada
+city:1159136105,Granada,1300,map,False,1,-85.94999999999999,11.934,0.22,637,435,,,[],,,,True,city:1159136105,city:1159136105,Granada
+city:1159144553,Bruges,1300,full,False,1,3.230000000000018,51.22,0.22,637,435,,,[],,,,True,city:1159144553,city:1159144553,Bruges
+city:1159144553,Bruges,1300,map,False,1,3.230000000000018,51.22,0.22,637,435,,,[],,,,True,city:1159144553,city:1159144553,Bruges
+city:1159146365,Edinburgh,1300,full,False,1,-3.219000000000051,55.948,0.22,637,435,,,[],,,,True,city:1159146365,city:1159146365,Edinburgh
+city:1159146365,Edinburgh,1300,map,False,1,-3.219000000000051,55.948,0.22,637,435,,,[],,,,True,city:1159146365,city:1159146365,Edinburgh
+city:1159147871,Homs,1300,full,False,1,36.718000000000075,34.732,0.22,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pl:q2548027,pl:q2548027,Emesa,True,city:1159147871,city:1159147871,Homs
+city:1159147871,Homs,1300,map,False,1,36.718000000000075,34.732,0.22,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,city:1159147871,city:1159147871,Homs
+city:1159148319,Melaka City,1300,full,False,1,102.24599999999998,2.206,0.22,637,435,,,[],,,,True,city:1159148319,city:1159148319,Melaka City
+city:1159148319,Melaka City,1300,map,False,1,102.24599999999998,2.206,0.22,637,435,,,[],,,,True,city:1159148319,city:1159148319,Melaka City
+city:1159149373,Bursa,1300,full,False,1,29.067999999999984,40.202,0.22,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,True,city:1159149373,city:1159149373,Bursa
+city:1159149373,Bursa,1300,map,False,1,29.067999999999984,40.202,0.22,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,True,city:1159149373,city:1159149373,Bursa
+city:1159149407,Chiang Mai,1300,full,False,1,98.98000000000002,18.8,0.22,637,435,,,[],,,,True,city:1159149407,city:1159149407,Chiang Mai
+city:1159149407,Chiang Mai,1300,map,False,1,98.98000000000002,18.8,0.22,637,435,,,[],,,,True,city:1159149407,city:1159149407,Chiang Mai
+city:1159149709,Kraków,1300,full,False,1,19.95799999999997,50.062,0.22,637,435,,,[],,,,True,city:1159149709,city:1159149709,Kraków
+city:1159149709,Kraków,1300,map,False,1,19.95799999999997,50.062,0.22,637,435,,,[],,,,True,city:1159149709,city:1159149709,Kraków
+city:1159149751,Florence,1300,full,False,1,11.25,43.78,0.22,637,435,pol:florence,pol:florence,[],pol:florence,pol:florence,Florence,True,city:1159149751,city:1159149751,Florence
+city:1159149751,Florence,1300,map,False,1,11.25,43.78,0.22,637,435,pol:florence,pol:florence,[],pol:florence,pol:florence,Florence,True,city:1159149751,city:1159149751,Florence
+city:1159149967,Kyoto,1300,full,False,1,135.74800000000005,35.032,0.22,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,True,city:1159149967,city:1159149967,Kyoto
+city:1159149967,Kyoto,1300,map,False,1,135.74800000000005,35.032,0.22,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,True,city:1159149967,city:1159149967,Kyoto
+city:1159150035,Bordeaux,1300,full,False,1,-0.59699999999998,44.852,0.22,637,435,pol:england,pol:england,[],pol:england,pol:england,England,True,city:1159150035,city:1159150035,Bordeaux
+city:1159150035,Bordeaux,1300,map,False,1,-0.59699999999998,44.852,0.22,637,435,pol:england,pol:england,[],pol:england,pol:england,England,True,city:1159150035,city:1159150035,Bordeaux
+city:1159150043,Gao,1300,full,False,1,-0.049999999999954525,16.267,0.22,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,True,city:1159150043,city:1159150043,Gao
+city:1159150043,Gao,1300,map,False,1,-0.049999999999954525,16.267,0.22,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,True,city:1159150043,city:1159150043,Gao
+city:1159150135,Tabriz,1300,full,False,1,46.29899999999998,38.088,0.22,637,435,,,[],,,,True,city:1159150135,city:1159150135,Tabriz
+city:1159150135,Tabriz,1300,map,False,1,46.29899999999998,38.088,0.22,637,435,,,[],,,,True,city:1159150135,city:1159150135,Tabriz
+city:1159150277,Venice,1300,full,False,1,12.335000000000036,45.439,0.22,637,435,,,[],,,,True,city:1159150277,city:1159150277,Venice
+city:1159150277,Venice,1300,map,False,1,12.335000000000036,45.439,0.22,637,435,,,[],,,,True,city:1159150277,city:1159150277,Venice
+city:1159150569,Samarkand,1300,full,False,1,66.94499999999994,39.67,0.22,637,435,,,[],,,,True,city:1159150569,city:1159150569,Samarkand
+city:1159150569,Samarkand,1300,map,False,1,66.94499999999994,39.67,0.22,637,435,,,[],,,,True,city:1159150569,city:1159150569,Samarkand
+city:1159150611,Cuzco,1300,full,False,1,-71.97199999999998,-13.525,0.22,637,435,,,[],,,,True,city:1159150611,city:1159150611,Cuzco
+city:1159150611,Cuzco,1300,map,False,1,-71.97199999999998,-13.525,0.22,637,435,,,[],,,,True,city:1159150611,city:1159150611,Cuzco
+city:1159150805,Palermo,1300,full,False,1,13.347999999999956,38.127,0.22,637,435,,,[],,,,True,city:1159150805,city:1159150805,Palermo
+city:1159150805,Palermo,1300,map,False,1,13.347999999999956,38.127,0.22,637,435,,,[],,,,True,city:1159150805,city:1159150805,Palermo
+city:1159150987,Madurai,1300,full,False,1,78.11799999999994,9.922,0.22,637,435,,,[],,,,True,city:1159150987,city:1159150987,Madurai
+city:1159150987,Madurai,1300,map,False,1,78.11799999999994,9.922,0.22,637,435,,,[],,,,True,city:1159150987,city:1159150987,Madurai
+city:1159151065,Quebec City,1300,full,False,1,-71.24599999999998,46.84,0.22,637,435,,,[],,,,True,city:1159151065,city:1159151065,Quebec City
+city:1159151065,Quebec City,1300,map,False,1,-71.24599999999998,46.84,0.22,637,435,,,[],,,,True,city:1159151065,city:1159151065,Quebec City
+city:1159151243,Philadelphia,1300,full,False,1,-75.17200000000003,40.002,0.22,637,435,,,[],,,,True,city:1159151243,city:1159151243,Philadelphia
+city:1159151243,Philadelphia,1300,map,False,1,-75.17200000000003,40.002,0.22,637,435,,,[],,,,True,city:1159151243,city:1159151243,Philadelphia
+city:1159151251,Hanoi,1300,full,False,1,105.84799999999996,21.035,0.22,637,435,pol:dai_viet,pol:dai_viet,[],pol:dai_viet,pol:dai_viet,Dai Viet,True,city:1159151251,city:1159151251,Hanoi
+city:1159151251,Hanoi,1300,map,False,1,105.84799999999996,21.035,0.22,637,435,pol:dai_viet,pol:dai_viet,[],pol:dai_viet,pol:dai_viet,Dai Viet,True,city:1159151251,city:1159151251,Hanoi
+city:1159151257,Budapest,1300,full,False,1,19.081000000000017,47.502,0.22,637,435,,,[],,,,True,city:1159151257,city:1159151257,Budapest
+city:1159151257,Budapest,1300,map,False,1,19.081000000000017,47.502,0.22,637,435,,,[],,,,True,city:1159151257,city:1159151257,Budapest
+city:1159151269,Damascus,1300,full,False,1,36.298,33.502,0.22,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,city:1159151269,city:1159151269,Damascus
+city:1159151269,Damascus,1300,map,False,1,36.298,33.502,0.22,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,city:1159151269,city:1159151269,Damascus
+city:1159151273,Lisbon,1300,full,False,1,-9.146999999999935,38.725,0.22,637,435,,,[],,,,True,city:1159151273,city:1159151273,Lisbon
+city:1159151273,Lisbon,1300,map,False,1,-9.146999999999935,38.725,0.22,637,435,,,[],,,,True,city:1159151273,city:1159151273,Lisbon
+city:1159151291,Saint Petersburg,1300,full,False,1,30.313999999999965,59.941,0.22,637,435,pol:novgorod,river:1159113025|pol:novgorod,[],river:1159113025,river:1159113025,Neva,True,city:1159151291,city:1159151291,Saint Petersburg
+city:1159151291,Saint Petersburg,1300,map,False,1,30.313999999999965,59.941,0.22,637,435,pol:novgorod,river:1159113025|pol:novgorod,[],river:1159113025,river:1159113025,Neva,True,city:1159151291,city:1159151291,Saint Petersburg
+city:1159151309,Dublin,1300,full,False,1,-6.250999999999976,53.335,0.22,637,435,pol:england,pol:england,[],pol:england,pol:england,England,True,city:1159151309,city:1159151309,Dublin
+city:1159151309,Dublin,1300,map,False,1,-6.250999999999976,53.335,0.22,637,435,pol:england,pol:england,[],pol:england,pol:england,England,True,city:1159151309,city:1159151309,Dublin
+city:1159151313,Naples,1300,full,False,1,14.242999999999938,40.842,0.22,637,435,,,[],,,,True,city:1159151313,city:1159151313,Naples
+city:1159151313,Naples,1300,map,False,1,14.242999999999938,40.842,0.22,637,435,,,[],,,,True,city:1159151313,city:1159151313,Naples
+city:1159151315,Milan,1300,full,False,1,9.202999999999975,45.472,0.22,637,435,,,[],pl:q729978,pl:q729978,Mediolanum,True,city:1159151315,city:1159151315,Milan
+city:1159151315,Milan,1300,map,False,1,9.202999999999975,45.472,0.22,637,435,,,[],,,,True,city:1159151315,city:1159151315,Milan
+city:1159151359,Prague,1300,full,False,1,14.463999999999942,50.085,0.22,637,435,,,[],,,,True,city:1159151359,city:1159151359,Prague
+city:1159151359,Prague,1300,map,False,1,14.463999999999942,50.085,0.22,637,435,,,[],,,,True,city:1159151359,city:1159151359,Prague
+city:1159151405,Delhi,1300,full,False,1,77.22800000000007,28.672,0.22,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,city:1159151405,city:1159151405,Delhi
+city:1159151405,Delhi,1300,map,False,1,77.22800000000007,28.672,0.22,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,city:1159151405,city:1159151405,Delhi
+city:1159151431,Chennai,1300,full,False,1,80.27800000000002,13.092,0.22,637,435,,,[],,,,True,city:1159151431,city:1159151431,Chennai
+city:1159151431,Chennai,1300,map,False,1,80.27800000000002,13.092,0.22,637,435,,,[],,,,True,city:1159151431,city:1159151431,Chennai
+city:1159151453,Salvador,1300,full,False,1,-38.48199999999997,-12.968,0.22,637,435,,,[],,,,True,city:1159151453,city:1159151453,Salvador
+city:1159151453,Salvador,1300,map,False,1,-38.48199999999997,-12.968,0.22,637,435,,,[],,,,True,city:1159151453,city:1159151453,Salvador
+city:1159151519,Amsterdam,1300,full,False,1,4.914999999999964,52.352,0.22,637,435,,,[],,,,True,city:1159151519,city:1159151519,Amsterdam
+city:1159151519,Amsterdam,1300,map,False,1,4.914999999999964,52.352,0.22,637,435,,,[],,,,True,city:1159151519,city:1159151519,Amsterdam
+city:1159151523,Seoul,1300,full,False,1,126.99800000000005,37.568,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,city:1159151523,city:1159151523,Seoul
+city:1159151523,Seoul,1300,map,False,1,126.99800000000005,37.568,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,city:1159151523,city:1159151523,Seoul
+city:1159151525,Manila,1300,full,False,1,120.98000000000002,14.606,0.22,637,435,,,[],,,,True,city:1159151525,city:1159151525,Manila
+city:1159151525,Manila,1300,map,False,1,120.98000000000002,14.606,0.22,637,435,,,[],,,,True,city:1159151525,city:1159151525,Manila
+city:1159151541,New Delhi,1300,full,False,1,77.20000000000005,28.6,0.22,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,city:1159151541,city:1159151541,New Delhi
+city:1159151541,New Delhi,1300,map,False,1,77.20000000000005,28.6,0.22,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,city:1159151541,city:1159151541,New Delhi
+city:1159151547,Baghdad,1300,full,False,1,44.39200000000005,33.341,0.22,637,435,,,[],,,,True,city:1159151547,city:1159151547,Baghdad
+city:1159151547,Baghdad,1300,map,False,1,44.39200000000005,33.341,0.22,637,435,,,[],,,,True,city:1159151547,city:1159151547,Baghdad
+city:1159151559,Buenos Aires,1300,full,False,1,-58.399,-34.601,0.22,637,435,,,[],,,,True,city:1159151559,city:1159151559,Buenos Aires
+city:1159151559,Buenos Aires,1300,map,False,1,-58.399,-34.601,0.22,637,435,,,[],,,,True,city:1159151559,city:1159151559,Buenos Aires
+city:1159151575,New York City,1300,full,False,1,-73.98199999999997,40.752,0.22,637,435,,,[],,,,True,city:1159151575,city:1159151575,New York City
+city:1159151575,New York City,1300,map,False,1,-73.98199999999997,40.752,0.22,637,435,,,[],,,,True,city:1159151575,city:1159151575,New York City
+city:1159151577,London,1300,full,False,1,-0.1190000000000282,51.502,0.22,637,435,pol:england,pol:england,[],pl:q189960,pl:q189960,London — 2 places,True,city:1159151577,city:1159151577,London
+city:1159151577,London,1300,map,False,1,-0.1190000000000282,51.502,0.22,637,435,pol:england,pol:england,[],pol:england,pol:england,England,True,city:1159151577,city:1159151577,London
+city:1159151579,Istanbul,1300,full,False,1,29.008000000000038,41.107,0.22,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,True,city:1159151579,city:1159151579,Istanbul
+city:1159151579,Istanbul,1300,map,False,1,29.008000000000038,41.107,0.22,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,True,city:1159151579,city:1159151579,Istanbul
+city:1159151583,Cape Town,1300,full,False,1,18.432999999999993,-33.918,0.22,637,435,,,[],,,,True,city:1159151583,city:1159151583,Cape Town
+city:1159151583,Cape Town,1300,map,False,1,18.432999999999993,-33.918,0.22,637,435,,,[],,,,True,city:1159151583,city:1159151583,Cape Town
+city:1159151585,Moscow,1300,full,False,1,37.61400000000003,55.754,0.22,637,435,,,[],,,,True,city:1159151585,city:1159151585,Moscow
+city:1159151585,Moscow,1300,map,False,1,37.61400000000003,55.754,0.22,637,435,,,[],,,,True,city:1159151585,city:1159151585,Moscow
+city:1159151587,Mexico City,1300,full,False,1,-99.13299999999998,19.444,0.22,637,435,,,[],,,,True,city:1159151587,city:1159151587,Mexico City
+city:1159151587,Mexico City,1300,map,False,1,-99.13299999999998,19.444,0.22,637,435,,,[],,,,True,city:1159151587,city:1159151587,Mexico City
+city:1159151593,Rome,1300,full,False,1,12.480999999999995,41.898,0.22,637,435,pol:papal_states,river:1159120541|pol:papal_states,[],pl:q1232473,pl:q1232473,Rome — 14 places,True,city:1159151593,city:1159151593,Rome
+city:1159151593,Rome,1300,map,False,1,12.480999999999995,41.898,0.22,637,435,pol:papal_states,river:1159120541|pol:papal_states,[],river:1159120541,river:1159120541,Tiber,True,city:1159151593,city:1159151593,Rome
+city:1159151595,Beijing,1300,full,False,1,116.38599999999997,39.931,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,city:1159151595,city:1159151595,Beijing
+city:1159151595,Beijing,1300,map,False,1,116.38599999999997,39.931,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,city:1159151595,city:1159151595,Beijing
+city:1159151599,Jakarta,1300,full,False,1,106.827,-6.172,0.22,637,435,,,[],,,,True,city:1159151599,city:1159151599,Jakarta
+city:1159151599,Jakarta,1300,map,False,1,106.827,-6.172,0.22,637,435,,,[],,,,True,city:1159151599,city:1159151599,Jakarta
+city:1159151603,Cairo,1300,full,False,1,31.248000000000047,30.052,0.22,637,435,pol:mamluk_egypt,river:1159121589|pol:mamluk_egypt,[],river:1159121589,river:1159121589,Nile,True,city:1159151603,city:1159151603,Cairo
+city:1159151603,Cairo,1300,map,False,1,31.248000000000047,30.052,0.22,637,435,pol:mamluk_egypt,river:1159121589|pol:mamluk_egypt,[],river:1159121589,river:1159121589,Nile,True,city:1159151603,city:1159151603,Cairo
+city:1159151609,Tokyo,1300,full,False,1,139.74900000000002,35.687,0.22,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,True,city:1159151609,city:1159151609,Tokyo
+city:1159151609,Tokyo,1300,map,False,1,139.74900000000002,35.687,0.22,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,True,city:1159151609,city:1159151609,Tokyo
+city:1159151611,Mumbai,1300,full,False,1,72.85500000000002,19.019,0.22,637,435,,,[],,,,True,city:1159151611,city:1159151611,Mumbai
+city:1159151611,Mumbai,1300,map,False,1,72.85500000000002,19.019,0.22,637,435,,,[],,,,True,city:1159151611,city:1159151611,Mumbai
+city:1159151613,Paris,1300,full,False,1,2.3310000000000173,48.869,0.22,637,435,pol:france,pol:france,[],pl:q270273,pl:q270273,Lutetia,True,city:1159151613,city:1159151613,Paris
+city:1159151613,Paris,1300,map,False,1,2.3310000000000173,48.869,0.22,637,435,pol:france,pol:france,[],pol:france,pol:france,France,True,city:1159151613,city:1159151613,Paris
+city:1159151617,Kolkata,1300,full,False,1,88.32299999999998,22.497,0.22,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,city:1159151617,city:1159151617,Kolkata
+city:1159151617,Kolkata,1300,map,False,1,88.32299999999998,22.497,0.22,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,True,city:1159151617,city:1159151617,Kolkata
+city:1159151619,Rio de Janeiro,1300,full,False,1,-43.226999999999975,-22.923,0.22,637,435,,,[],,,,True,city:1159151619,city:1159151619,Rio de Janeiro
+city:1159151619,Rio de Janeiro,1300,map,False,1,-43.226999999999975,-22.923,0.22,637,435,,,[],,,,True,city:1159151619,city:1159151619,Rio de Janeiro
+city:1159151623,Sydney,1300,full,False,1,151.183,-33.918,0.22,637,435,,,[],,,,True,city:1159151623,city:1159151623,Sydney
+city:1159151623,Sydney,1300,map,False,1,151.183,-33.918,0.22,637,435,,,[],,,,True,city:1159151623,city:1159151623,Sydney
+pl:q13695,Tenochtitlan,1300,full,False,1,-99.13139999999999,19.435,0.22,637,435,,,[],,,,True,pl:q13695,pl:q13695,Tenochtitlan
+pl:q13695,Tenochtitlan,1300,map,False,1,-99.13139999999999,19.435,0.22,637,435,,,[],,,,True,pl:q13695,pl:q13695,Tenochtitlan
+pl:q14657,Vyborg,1300,full,False,1,28.74969999999996,60.7106,0.22,637,435,,,[],pl:q14657,pl:q14657,Vyborg,True,pl:q14657,pl:q14657,Vyborg
+pl:q14657,Vyborg,1300,map,False,1,28.74969999999996,60.7106,0.22,637,435,,,[],,,,True,pl:q14657,pl:q14657,Vyborg
+pl:q16869,Constantinople,1300,full,False,1,28.976,41.0122,0.22,637,435,pol:byzantium,pol:byzantium,[],pl:q16869,pl:q16869,Constantinople,True,pl:q16869,pl:q16869,Constantinople
+pl:q16869,Constantinople,1300,map,False,1,28.976,41.0122,0.22,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,True,pl:q16869,pl:q16869,Constantinople
+pl:q176761,Ostashkov,1300,full,False,1,33.10000000000002,57.15,0.22,637,435,,,[],,,,True,pl:q176761,pl:q176761,Ostashkov
+pl:q176761,Ostashkov,1300,map,False,1,33.10000000000002,57.15,0.22,637,435,,,[],,,,True,pl:q176761,pl:q176761,Ostashkov
+pl:q200267,Kamakura,1300,full,False,1,139.54719999999998,35.3192,0.22,637,435,pol:kamakura,pol:kamakura,[],pl:q200267,pl:q200267,Kamakura,True,pl:q200267,pl:q200267,Kamakura
+pl:q200267,Kamakura,1300,map,False,1,139.54719999999998,35.3192,0.22,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,True,pl:q200267,pl:q200267,Kamakura
+pl:q223308,New Amsterdam,1300,full,False,1,-74.01240000000001,40.7037,0.22,637,435,,,[],,,,True,pl:q223308,pl:q223308,New Amsterdam
+pl:q223308,New Amsterdam,1300,map,False,1,-74.01240000000001,40.7037,0.22,637,435,,,[],,,,True,pl:q223308,pl:q223308,New Amsterdam
+pl:q2548027,Emesa,1300,full,False,1,36.714500000000044,34.7232,0.22,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pl:q2548027,pl:q2548027,Emesa,True,pl:q2548027,pl:q2548027,Emesa
+pl:q2548027,Emesa,1300,map,False,1,36.714500000000044,34.7232,0.22,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,True,pl:q2548027,pl:q2548027,Emesa
+pl:q28729,Kozhikode,1300,full,False,1,75.78030000000001,11.2478,0.22,637,435,,,[],pl:q28729,pl:q28729,Kozhikode,True,pl:q28729,pl:q28729,Kozhikode
+pl:q28729,Kozhikode,1300,map,False,1,75.78030000000001,11.2478,0.22,637,435,,,[],,,,True,pl:q28729,pl:q28729,Kozhikode
+pl:q30970,"Jamestown, Saint Helena",1300,full,False,1,-5.717899999999986,-15.9251,0.22,637,435,,,[],,,,True,pl:q30970,pl:q30970,"Jamestown, Saint Helena"
+pl:q30970,"Jamestown, Saint Helena",1300,map,False,1,-5.717899999999986,-15.9251,0.22,637,435,,,[],,,,True,pl:q30970,pl:q30970,"Jamestown, Saint Helena"
+pl:q323813,Jamestown,1300,full,False,1,-76.77750000000003,37.2092,0.22,637,435,,,[],,,,True,pl:q323813,pl:q323813,Jamestown
+pl:q323813,Jamestown,1300,map,False,1,-76.77750000000003,37.2092,0.22,637,435,,,[],,,,True,pl:q323813,pl:q323813,Jamestown
+pl:q471765,Shangdu,1300,full,False,1,116.18520000000001,42.358,0.22,637,435,pol:yuan,pol:yuan,[],pl:q471765,pl:q471765,Shangdu,True,pl:q471765,pl:q471765,Shangdu
+pl:q471765,Shangdu,1300,map,False,1,116.18520000000001,42.358,0.22,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,True,pl:q471765,pl:q471765,Shangdu
+pl:q907052,Shuri Castle,1300,full,False,1,127.71949999999993,26.217,0.22,637,435,,,[],pl:q907052,pl:q907052,Shuri Castle,True,pl:q907052,pl:q907052,Shuri Castle
+pl:q907052,Shuri Castle,1300,map,False,1,127.71949999999993,26.217,0.22,637,435,,,[],,,,True,pl:q907052,pl:q907052,Shuri Castle
+point:Acre (IL),Acre (IL),1300,full,False,1,35.07646999999997,32.92814,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Acre (IL),Acre (IL),1300,map,False,1,35.07646999999997,32.92814,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Alanya (TR),Alanya (TR),1300,full,False,1,31.99982,36.54375,0.18,637,435,,,[],,,,False,,,
+point:Alanya (TR),Alanya (TR),1300,map,False,1,31.99982,36.54375,0.18,637,435,,,[],,,,False,,,
+point:Alicante (ES),Alicante (ES),1300,full,False,1,-0.48149000000000797,38.34517,0.18,637,435,,,[],,,,False,,,
+point:Alicante (ES),Alicante (ES),1300,map,False,1,-0.48149000000000797,38.34517,0.18,637,435,,,[],,,,False,,,
+point:Angkor Thom,Angkor Thom,1300,full,False,1,103.85861,13.44111,0.18,637,435,pol:khmer,pol:khmer,[],pol:khmer,pol:khmer,Khmer Empire,False,,,
+point:Angkor Thom,Angkor Thom,1300,map,False,1,103.85861,13.44111,0.18,637,435,pol:khmer,pol:khmer,[],pol:khmer,pol:khmer,Khmer Empire,False,,,
+point:Arwad (SY),Arwad (SY),1300,full,False,1,35.85853999999995,34.85604,0.18,637,435,,,[],,,,False,,,
+point:Arwad (SY),Arwad (SY),1300,map,False,1,35.85853999999995,34.85604,0.18,637,435,,,[],,,,False,,,
+point:Athens (GR),Athens (GR),1300,full,False,1,23.727840000000015,37.98376,0.18,637,435,,,[],pl:q1235930,pl:q1235930,Athens — 5 places,False,,,
+point:Athens (GR),Athens (GR),1300,map,False,1,23.727840000000015,37.98376,0.18,637,435,,,[],,,,False,,,
+point:Avignon (FR),Avignon (FR),1300,full,False,1,4.808919999999944,43.94834,0.18,637,435,,,[],,,,False,,,
+point:Avignon (FR),Avignon (FR),1300,map,False,1,4.808919999999944,43.94834,0.18,637,435,,,[],,,,False,,,
+point:Bagan,Bagan,1300,full,False,1,94.86000000000001,21.1725,0.18,637,435,,,[],,,,False,,,
+point:Bagan,Bagan,1300,map,False,1,94.86000000000001,21.1725,0.18,637,435,,,[],,,,False,,,
+point:Bayonne (FR),Bayonne (FR),1300,full,False,1,-1.4729999999999563,43.49316,0.18,637,435,pol:england,pol:england,[],pol:england,pol:england,England,False,,,
+point:Bayonne (FR),Bayonne (FR),1300,map,False,1,-1.4729999999999563,43.49316,0.18,637,435,pol:england,pol:england,[],pol:england,pol:england,England,False,,,
+point:Berwick-upon-Tweed (GB),Berwick-upon-Tweed (GB),1300,full,False,1,-2.005369999999971,55.76868,0.18,637,435,,,[],,,,False,,,
+point:Berwick-upon-Tweed (GB),Berwick-upon-Tweed (GB),1300,map,False,1,-2.005369999999971,55.76868,0.18,637,435,,,[],,,,False,,,
+point:Berwick-upon-Tweed,Berwick-upon-Tweed,1300,full,False,1,-2.0025000000000546,55.76917,0.18,637,435,,,[],,,,False,,,
+point:Berwick-upon-Tweed,Berwick-upon-Tweed,1300,map,False,1,-2.0025000000000546,55.76917,0.18,637,435,,,[],,,,False,,,
+point:Bordeaux (FR),Bordeaux (FR),1300,full,False,1,-0.5804600000000164,44.84124,0.18,637,435,pol:england,pol:england,[],pol:england,pol:england,England,False,,,
+point:Bordeaux (FR),Bordeaux (FR),1300,map,False,1,-0.5804600000000164,44.84124,0.18,637,435,pol:england,pol:england,[],pol:england,pol:england,England,False,,,
+point:Bruges (BE),Bruges (BE),1300,full,False,1,3.224240000000009,51.20892,0.18,637,435,,,[],,,,False,,,
+point:Bruges (BE),Bruges (BE),1300,map,False,1,3.224240000000009,51.20892,0.18,637,435,,,[],,,,False,,,
+point:Bursa (TR),Bursa (TR),1300,full,False,1,29.060130000000072,40.19559,0.18,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,False,,,
+point:Bursa (TR),Bursa (TR),1300,map,False,1,29.060130000000072,40.19559,0.18,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,False,,,
+point:Caerlaverock Castle,Caerlaverock Castle,1300,full,False,1,-3.523953399999982,54.9756408,0.18,637,435,,,[],,,,False,,,
+point:Caerlaverock Castle,Caerlaverock Castle,1300,map,False,1,-3.523953399999982,54.9756408,0.18,637,435,,,[],,,,False,,,
+point:Ceuta (ES),Ceuta (ES),1300,full,False,1,-5.320420000000013,35.88919,0.18,637,435,,,[],,,,False,,,
+point:Ceuta (ES),Ceuta (ES),1300,map,False,1,-5.320420000000013,35.88919,0.18,637,435,,,[],,,,False,,,
+point:Chittor Fort,Chittor Fort,1300,full,False,1,74.64699999999993,24.8863,0.18,637,435,,,[],,,,False,,,
+point:Chittor Fort,Chittor Fort,1300,map,False,1,74.64699999999993,24.8863,0.18,637,435,,,[],,,,False,,,
+point:Cork (IE),Cork (IE),1300,full,False,1,-8.470609999999965,51.89797,0.18,637,435,pol:england,pol:england,[],pol:england,pol:england,England,False,,,
+point:Cork (IE),Cork (IE),1300,map,False,1,-8.470609999999965,51.89797,0.18,637,435,pol:england,pol:england,[],pol:england,pol:england,England,False,,,
+point:Damascus (SY),Damascus (SY),1300,full,False,1,36.29128000000003,33.5102,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Damascus (SY),Damascus (SY),1300,map,False,1,36.29128000000003,33.5102,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Devagiri Fort,Devagiri Fort,1300,full,False,1,75.213164,19.942724,0.18,637,435,,,[],,,,False,,,
+point:Devagiri Fort,Devagiri Fort,1300,map,False,1,75.213164,19.942724,0.18,637,435,,,[],,,,False,,,
+point:Famagusta (CY),Famagusta (CY),1300,full,False,1,33.94135000000006,35.12489,0.18,637,435,,,[],,,,False,,,
+point:Famagusta (CY),Famagusta (CY),1300,map,False,1,33.94135000000006,35.12489,0.18,637,435,,,[],,,,False,,,
+point:Gao (ML),Gao (ML),1300,full,False,1,-0.044719999999983884,16.27167,0.18,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,False,,,
+point:Gao (ML),Gao (ML),1300,map,False,1,-0.044719999999983884,16.27167,0.18,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,False,,,
+point:Gao,Gao,1300,full,False,1,-0.049999999999954525,16.267,0.18,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,False,,,
+point:Gao,Gao,1300,map,False,1,-0.049999999999954525,16.267,0.18,637,435,pol:mali,pol:mali,[],pol:mali,pol:mali,Mali Empire,False,,,
+point:Gaza (PS),Gaza (PS),1300,full,False,1,34.46672000000001,31.50161,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Gaza (PS),Gaza (PS),1300,map,False,1,34.46672000000001,31.50161,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,"[""pol:mamluk_egypt""]",pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Gibraltar (GI),Gibraltar (GI),1300,full,False,1,-5.352570000000014,36.14474,0.18,637,435,,,[],,,,False,,,
+point:Gibraltar (GI),Gibraltar (GI),1300,map,False,1,-5.352570000000014,36.14474,0.18,637,435,,,[],,,,False,,,
+point:Glasgow (GB),Glasgow (GB),1300,full,False,1,-4.257630000000063,55.86515,0.18,637,435,,,[],,,,False,,,
+point:Glasgow (GB),Glasgow (GB),1300,map,False,1,-4.257630000000063,55.86515,0.18,637,435,,,[],,,,False,,,
+point:Gniezno (PL),Gniezno (PL),1300,full,False,1,17.582589999999982,52.53481,0.18,637,435,,,[],,,,False,,,
+point:Gniezno (PL),Gniezno (PL),1300,map,False,1,17.582589999999982,52.53481,0.18,637,435,,,[],,,,False,,,
+point:Heian-kyō,Heian-kyō,1300,full,False,1,135.74006940000004,35.0179611,0.18,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,False,,,
+point:Heian-kyō,Heian-kyō,1300,map,False,1,135.74006940000004,35.0179611,0.18,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,False,,,
+point:Homs (SY),Homs (SY),1300,full,False,1,36.72559000000001,34.72405,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pl:q2548027,pl:q2548027,Emesa,False,,,
+point:Homs (SY),Homs (SY),1300,map,False,1,36.72559000000001,34.72405,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Isle of Man,Isle of Man,1300,full,False,1,-4.524999999999977,54.235,0.18,637,435,,,[],,,,False,,,
+point:Isle of Man,Isle of Man,1300,map,False,1,-4.524999999999977,54.235,0.18,637,435,,,[],,,,False,,,
+point:Jambi (ID),Jambi (ID),1300,full,False,1,103.61667,-1.6,0.18,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,False,,,
+point:Jambi (ID),Jambi (ID),1300,map,False,1,103.61667,-1.6,0.18,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,False,,,
+point:Jerusalem,Jerusalem,1300,full,False,1,35.22555999999997,31.77889,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Jerusalem,Jerusalem,1300,map,False,1,35.22555999999997,31.77889,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Kaesong (KP),Kaesong (KP),1300,full,False,1,126.55444,37.97083,0.18,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,False,,,
+point:Kaesong (KP),Kaesong (KP),1300,map,False,1,126.55444,37.97083,0.18,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,False,,,
+point:Kaesong,Kaesong,1300,full,False,1,126.55279999999993,37.9717,0.18,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,False,,,
+point:Kaesong,Kaesong,1300,map,False,1,126.55279999999993,37.9717,0.18,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,False,,,
+point:Kediri (ID),Kediri (ID),1300,full,False,1,112.01666999999998,-7.81667,0.18,637,435,pol:majapahit,pol:majapahit,[],pl:q11443,pl:q11443,Kediri (city),False,,,
+point:Kediri (ID),Kediri (ID),1300,map,False,1,112.01666999999998,-7.81667,0.18,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,False,,,
+point:Konya (TR),Konya (TR),1300,full,False,1,32.48464000000001,37.87135,0.18,637,435,,,[],,,,False,,,
+point:Konya (TR),Konya (TR),1300,map,False,1,32.48464000000001,37.87135,0.18,637,435,,,[],,,,False,,,
+point:Kotor (ME),Kotor (ME),1300,full,False,1,18.768249999999966,42.42067,0.18,637,435,,,[],,,,False,,,
+point:Kotor (ME),Kotor (ME),1300,map,False,1,18.768249999999966,42.42067,0.18,637,435,,,[],,,,False,,,
+point:Krakow (PL),Krakow (PL),1300,full,False,1,19.93658000000005,50.06143,0.18,637,435,,,[],,,,False,,,
+point:Krakow (PL),Krakow (PL),1300,map,False,1,19.93658000000005,50.06143,0.18,637,435,,,[],,,,False,,,
+point:Kyoto (JP),Kyoto (JP),1300,full,False,1,135.75385000000006,35.02107,0.18,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,False,,,
+point:Kyoto (JP),Kyoto (JP),1300,map,False,1,135.75385000000006,35.02107,0.18,637,435,pol:kamakura,pol:kamakura,[],pol:kamakura,pol:kamakura,Kamakura shogunate,False,,,
+point:Lille (FR),Lille (FR),1300,full,False,1,3.055119999999988,50.63391,0.18,637,435,,,[],,,,False,,,
+point:Lille (FR),Lille (FR),1300,map,False,1,3.055119999999988,50.63391,0.18,637,435,,,[],,,,False,,,
+point:Lisbon (PT),Lisbon (PT),1300,full,False,1,-9.149800000000027,38.72509,0.18,637,435,,,[],,,,False,,,
+point:Lisbon (PT),Lisbon (PT),1300,map,False,1,-9.149800000000027,38.72509,0.18,637,435,,,[],,,,False,,,
+point:Malacca test,Malacca test,1300,full,False,1,102.25109999999995,2.1889,0.18,637,435,,,[],,,,False,,,
+point:Malacca test,Malacca test,1300,map,False,1,102.25109999999995,2.1889,0.18,637,435,,,[],,,,False,,,
+point:Manisa (TR),Manisa (TR),1300,full,False,1,27.426469999999995,38.61202,0.18,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,False,,,
+point:Manisa (TR),Manisa (TR),1300,map,False,1,27.426469999999995,38.61202,0.18,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,False,,,
+point:Mdina (MT),Mdina (MT),1300,full,False,1,14.403119999999944,35.88636,0.18,637,435,,,[],,,,False,,,
+point:Mdina (MT),Mdina (MT),1300,map,False,1,14.403119999999944,35.88636,0.18,637,435,,,[],,,,False,,,
+point:Methoni (GR),Methoni (GR),1300,full,False,1,21.704860000000053,36.81973,0.18,637,435,,,[],,,,False,,,
+point:Methoni (GR),Methoni (GR),1300,map,False,1,21.704860000000053,36.81973,0.18,637,435,,,[],,,,False,,,
+point:Moscow (RU),Moscow (RU),1300,full,False,1,37.61780999999996,55.75204,0.18,637,435,,,[],,,,False,,,
+point:Moscow (RU),Moscow (RU),1300,map,False,1,37.61780999999996,55.75204,0.18,637,435,,,[],,,,False,,,
+point:Mottama,Mottama,1300,full,False,1,97.60221999999999,16.53,0.18,637,435,,,[],,,,False,,,
+point:Mottama,Mottama,1300,map,False,1,97.60221999999999,16.53,0.18,637,435,,,[],,,,False,,,
+point:Murcia (ES),Murcia (ES),1300,full,False,1,-1.1300400000000081,37.98704,0.18,637,435,,,[],,,,False,,,
+point:Murcia (ES),Murcia (ES),1300,map,False,1,-1.1300400000000081,37.98704,0.18,637,435,,,[],,,,False,,,
+point:Myinsaing,Myinsaing,1300,full,False,1,96.20000000000005,21.6,0.18,637,435,,,[],,,,False,,,
+point:Myinsaing,Myinsaing,1300,map,False,1,96.20000000000005,21.6,0.18,637,435,,,[],,,,False,,,
+point:Naples (IT),Naples (IT),1300,full,False,1,14.268109999999979,40.85216,0.18,637,435,,,[],,,,False,,,
+point:Naples (IT),Naples (IT),1300,map,False,1,14.268109999999979,40.85216,0.18,637,435,,,[],,,,False,,,
+point:Nicosia (CY),Nicosia (CY),1300,full,False,1,33.353970000000004,35.17284,0.18,637,435,,,[],,,,False,,,
+point:Nicosia (CY),Nicosia (CY),1300,map,False,1,33.353970000000004,35.17284,0.18,637,435,,,[],,,,False,,,
+point:Nyenschantz,Nyenschantz,1300,full,False,1,30.40694445439999,59.9441666767,0.18,637,435,pol:novgorod,river:1159113025|pol:novgorod,[],river:1159113025,river:1159113025,Neva,False,,,
+point:Nyenschantz,Nyenschantz,1300,map,False,1,30.40694445439999,59.9441666767,0.18,637,435,pol:novgorod,river:1159113025|pol:novgorod,[],river:1159113025,river:1159113025,Neva,False,,,
+point:Paphos (CY),Paphos (CY),1300,full,False,1,32.424510000000055,34.77679,0.18,637,435,,,[],,,,False,,,
+point:Paphos (CY),Paphos (CY),1300,map,False,1,32.424510000000055,34.77679,0.18,637,435,,,[],,,,False,,,
+point:Perpignan (FR),Perpignan (FR),1300,full,False,1,2.89540999999997,42.69764,0.18,637,435,,,[],,,,False,,,
+point:Perpignan (FR),Perpignan (FR),1300,map,False,1,2.89540999999997,42.69764,0.18,637,435,,,[],,,,False,,,
+point:Pskov (RU),Pskov (RU),1300,full,False,1,28.33181000000002,57.81922,0.18,637,435,,,[],,,,False,,,
+point:Pskov (RU),Pskov (RU),1300,map,False,1,28.33181000000002,57.81922,0.18,637,435,,,[],,,,False,,,
+point:Ranthambore Fort,Ranthambore Fort,1300,full,False,1,76.45499999999993,26.02028,0.18,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,False,,,
+point:Ranthambore Fort,Ranthambore Fort,1300,map,False,1,76.45499999999993,26.02028,0.18,637,435,pol:delhi_sultanate,pol:delhi_sultanate,[],pol:delhi_sultanate,pol:delhi_sultanate,Delhi Sultanate,False,,,
+point:Roxburgh Castle,Roxburgh Castle,1300,full,False,1,-2.456670000000031,55.59639,0.18,637,435,,,[],,,,False,,,
+point:Roxburgh Castle,Roxburgh Castle,1300,map,False,1,-2.456670000000031,55.59639,0.18,637,435,,,[],,,,False,,,
+point:Sarai (city) alternative,Sarai (city) alternative,1300,full,False,1,45.343494400000054,48.6827442,0.18,637,435,pol:golden_horde,pol:golden_horde,[],pol:golden_horde,pol:golden_horde,Golden Horde,False,,,
+point:Sarai (city) alternative,Sarai (city) alternative,1300,map,False,1,45.343494400000054,48.6827442,0.18,637,435,pol:golden_horde,pol:golden_horde,[],pol:golden_horde,pol:golden_horde,Golden Horde,False,,,
+point:Sarai (city),Sarai (city),1300,full,False,1,47.43454459999998,47.1814,0.18,637,435,pol:golden_horde,pol:golden_horde,[],pol:golden_horde,pol:golden_horde,Golden Horde,False,,,
+point:Sarai (city),Sarai (city),1300,map,False,1,47.43454459999998,47.1814,0.18,637,435,pol:golden_horde,pol:golden_horde,[],pol:golden_horde,pol:golden_horde,Golden Horde,False,,,
+point:Shangdu,Shangdu,1300,full,False,1,116.18516,42.35802,0.18,637,435,pol:yuan,pol:yuan,[],pl:q471765,pl:q471765,Shangdu,False,,,
+point:Shangdu,Shangdu,1300,map,False,1,116.18516,42.35802,0.18,637,435,pol:yuan,pol:yuan,[],pol:yuan,pol:yuan,Yuan dynasty,False,,,
+point:Soba (city),Soba (city),1300,full,False,1,32.680830000000014,15.52389,0.18,637,435,pol:alodia,pol:alodia,[],pol:alodia,pol:alodia,Alodia,False,,,
+point:Soba (city),Soba (city),1300,map,False,1,32.680830000000014,15.52389,0.18,637,435,pol:alodia,pol:alodia,[],pol:alodia,pol:alodia,Alodia,False,,,
+point:Sogut (TR),Sogut (TR),1300,full,False,1,30.18486000000007,40.0143,0.18,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,False,,,
+point:Sogut (TR),Sogut (TR),1300,map,False,1,30.18486000000007,40.0143,0.18,637,435,pol:byzantium,pol:byzantium,[],pol:byzantium,pol:byzantium,Byzantine Empire,False,,,
+point:Stirling (GB),Stirling (GB),1300,full,False,1,-3.9368200000000115,56.11903,0.18,637,435,,,[],,,,False,,,
+point:Stirling (GB),Stirling (GB),1300,map,False,1,-3.9368200000000115,56.11903,0.18,637,435,,,[],,,,False,,,
+point:Stirling Castle,Stirling Castle,1300,full,False,1,-3.947779999999966,56.12389,0.18,637,435,,,[],,,,False,,,
+point:Stirling Castle,Stirling Castle,1300,map,False,1,-3.947779999999966,56.12389,0.18,637,435,,,[],,,,False,,,
+point:Tartus (SY),Tartus (SY),1300,full,False,1,35.88659000000007,34.88902,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Tartus (SY),Tartus (SY),1300,map,False,1,35.88659000000007,34.88902,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Tartus,Tartus,1300,full,False,1,35.88300000000004,34.883,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Tartus,Tartus,1300,map,False,1,35.88300000000004,34.883,0.18,637,435,pol:mamluk_egypt,pol:mamluk_egypt,[],pol:mamluk_egypt,pol:mamluk_egypt,Mamluk Sultanate,False,,,
+point:Ternate (ID),Ternate (ID),1300,full,False,1,127.38423999999998,0.79065,0.18,637,435,,,[],,,,False,,,
+point:Ternate (ID),Ternate (ID),1300,map,False,1,127.38423999999998,0.79065,0.18,637,435,,,[],,,,False,,,
+point:Ternate,Ternate,1300,full,False,1,127.38193999999999,0.78,0.18,637,435,,,[],,,,False,,,
+point:Ternate,Ternate,1300,map,False,1,127.38193999999999,0.78,0.18,637,435,,,[],,,,False,,,
+point:Tlemcen (DZ),Tlemcen (DZ),1300,full,False,1,-1.3150000000000546,34.87833,0.18,637,435,,,[],,,,False,,,
+point:Tlemcen (DZ),Tlemcen (DZ),1300,map,False,1,-1.3150000000000546,34.87833,0.18,637,435,,,[],,,,False,,,
+point:Trowulan,Trowulan,1300,full,False,1,112.39098330000002,-7.5418889,0.18,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,False,,,
+point:Trowulan,Trowulan,1300,map,False,1,112.39098330000002,-7.5418889,0.18,637,435,pol:majapahit,pol:majapahit,[],pol:majapahit,pol:majapahit,Majapahit,False,,,
+point:Tunis (TN),Tunis (TN),1300,full,False,1,10.165790000000015,36.81897,0.18,637,435,,,[],,,,False,,,
+point:Tunis (TN),Tunis (TN),1300,map,False,1,10.165790000000015,36.81897,0.18,637,435,,,[],,,,False,,,
+point:Tver (RU),Tver (RU),1300,full,False,1,35.900570000000016,56.85836,0.18,637,435,pol:novgorod,pol:novgorod,[],pol:novgorod,pol:novgorod,Novgorod Republic,False,,,
+point:Tver (RU),Tver (RU),1300,map,False,1,35.900570000000016,56.85836,0.18,637,435,pol:novgorod,pol:novgorod,[],pol:novgorod,pol:novgorod,Novgorod Republic,False,,,
+point:Urasoe (JP),Urasoe (JP),1300,full,False,1,127.73011999999994,26.25902,0.18,637,435,,,[],,,,False,,,
+point:Urasoe (JP),Urasoe (JP),1300,map,False,1,127.73011999999994,26.25902,0.18,637,435,,,[],,,,False,,,
+point:Valladolid (ES),Valladolid (ES),1300,full,False,1,-4.7235299999999825,41.65541,0.18,637,435,,,[],,,,False,,,
+point:Valladolid (ES),Valladolid (ES),1300,map,False,1,-4.7235299999999825,41.65541,0.18,637,435,,,[],,,,False,,,
+point:Wairau Bar,Wairau Bar,1300,full,False,1,174.05027999999993,-41.49833,0.18,637,435,,,[],,,,False,,,
+point:Wairau Bar,Wairau Bar,1300,map,False,1,174.05027999999993,-41.49833,0.18,637,435,,,[],,,,False,,,

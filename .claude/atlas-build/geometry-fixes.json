@@ -19248,6 +19248,6226 @@
     "minInsideM": 13000,
     "maxAreaChange": 0.001
    }
+  },
+  {
+   "id": "ireland-before-union",
+   "series": "ireland_1800",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-24",
+   "what": "Kingdom of Ireland, 1799–1800. Use the complete polygon containing Dublin from the Great Britain row.",
+   "evidence": [
+    "Wikidata CC0, Q161885 and Q215530 end on 1801-01-01. Q174193 starts on that day. SPARQL checked 2026-12-24."
+   ],
+   "parts": "only",
+   "rows": {
+    "1800..1819": "16186693a9d2a66b83175d59de0dfe55727edf3da289af0a1796f94f788cace1",
+    "1799..1799": "590ab5472f9e86b8f85442dea7ddc3ec6c2e97cbccaefc249d4c1c3024b66867"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 1000
+   },
+   "years": [
+    1799,
+    1800
+   ]
+  },
+  {
+   "id": "britain-before-union",
+   "series": "great_britain",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-24",
+   "what": "Kingdom of Great Britain, 1799–1800. Leave the Irish polygon to the Kingdom of Ireland until the Union.",
+   "evidence": [
+    "Wikidata CC0, Q161885 and Q215530 end on 1801-01-01. Q174193 starts on that day. SPARQL checked 2026-12-24."
+   ],
+   "parts": "except",
+   "rows": {
+    "1800..1819": "16186693a9d2a66b83175d59de0dfe55727edf3da289af0a1796f94f788cace1",
+    "1799..1799": "590ab5472f9e86b8f85442dea7ddc3ec6c2e97cbccaefc249d4c1c3024b66867"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 1000
+   },
+   "years": [
+    1799,
+    1800
+   ]
+  },
+  {
+   "id": "dutch-indies-1800",
+   "series": "dutch_indies_1800",
+   "name": "Dutch East Indies",
+   "date": "2026-12-24",
+   "what": "Dutch East Indies, 1800–1802. The colonial row takes precedence where the Batavian Republic also holds its land.",
+   "evidence": [
+    "Cliopatria v0.2.0 CC BY 4.0, overlapping component rows at 1800. See the 1800 audit."
+   ],
+   "parts": "all",
+   "rows": {
+    "1800..1802": "ee799ee8bf9cb64ed083a50935e76853127e19cbcbe2381da42c9771f0d2e0d9"
+   },
+   "over": [
+    "batavian_republic"
+   ],
+   "check": {
+    "name": "Batavia",
+    "point": [
+     106.82,
+     -6.18
+    ],
+    "minInsideM": 1000
+   }
+  },
+  {
+   "id": "french-india-1800",
+   "series": "french_india",
+   "name": "French India",
+   "date": "2026-12-24",
+   "what": "French India, 1800–1802. The colonial row takes precedence where the Consulate repeats its islands.",
+   "evidence": [
+    "Cliopatria v0.2.0 CC BY 4.0, overlapping component rows at 1800. See the 1800 audit."
+   ],
+   "parts": "all",
+   "rows": {
+    "1741..1814": "02ae40c9b68ea5ae0d933a0dae088d64e0468d0b3f0e5444e401d08a56450f54"
+   },
+   "over": [
+    "french_republic"
+   ],
+   "check": {
+    "name": "Réunion",
+    "point": [
+     55.53,
+     -21.12
+    ],
+    "minInsideM": 1000
+   },
+   "years": [
+    1800,
+    1802
+   ]
+  },
+  {
+   "id": "russia-kartli-1801",
+   "series": "russia_1800",
+   "name": "Russian Empire",
+   "years": [
+    1801,
+    1802
+   ],
+   "date": "2026-12-24",
+   "what": "Russian Empire, 1801–1802. Add the entire eastern Georgian polygon of 1800–1802 after annexation.",
+   "evidence": [
+    "Cliopatria v0.2.0 CC BY 4.0, Kingdom of Georgia 1800–1802. Wikidata CC0 Q282475 ends in 1801, SPARQL checked 2026-12-24."
+   ],
+   "derive": {
+    "row": {
+     "name": "Kingdom of Georgia",
+     "from": 1800,
+     "to": 1802
+    },
+    "box": [
+     42,
+     40,
+     48,
+     44
+    ],
+    "rowSha": "0c589e9792d854d452baff1ba71cc6c05c44e3930f24327abd26885755fa227c"
+   },
+   "check": {
+    "name": "Tbilisi",
+    "point": [
+     44.7925,
+     41.7225
+    ],
+    "minInsideM": 1000,
+    "minAddKm2": 50000,
+    "maxAddKm2": 60000
+   },
+   "add": [
+    [
+     42.86325,
+     41.58688
+    ],
+    [
+     43.19265,
+     41.19769
+    ],
+    [
+     43.57847,
+     41.13284
+    ],
+    [
+     43.55565,
+     41.00319
+    ],
+    [
+     43.87315,
+     41.00319
+    ],
+    [
+     43.99747,
+     40.80877
+    ],
+    [
+     44.23536,
+     40.80877
+    ],
+    [
+     44.29167,
+     40.67919
+    ],
+    [
+     44.62021,
+     40.74397
+    ],
+    [
+     44.75553,
+     40.61441
+    ],
+    [
+     45.60324,
+     40.48487
+    ],
+    [
+     45.99196,
+     40.87357
+    ],
+    [
+     46.48021,
+     40.93837
+    ],
+    [
+     46.7809,
+     41.26253
+    ],
+    [
+     47.11161,
+     41.32738
+    ],
+    [
+     47.21682,
+     41.45712
+    ],
+    [
+     47.22973,
+     41.522
+    ],
+    [
+     46.81643,
+     41.84651
+    ],
+    [
+     46.43057,
+     41.91144
+    ],
+    [
+     46.44343,
+     41.97638
+    ],
+    [
+     46.22971,
+     42.10628
+    ],
+    [
+     45.68342,
+     42.17124
+    ],
+    [
+     45.6802,
+     42.56119
+    ],
+    [
+     45.44003,
+     42.56119
+    ],
+    [
+     45.15796,
+     42.75629
+    ],
+    [
+     44.74463,
+     42.69125
+    ],
+    [
+     44.60952,
+     42.82134
+    ],
+    [
+     44.52935,
+     42.82134
+    ],
+    [
+     44.09137,
+     42.62621
+    ],
+    [
+     43.78325,
+     42.69125
+    ],
+    [
+     43.67878,
+     42.56119
+    ],
+    [
+     43.69836,
+     42.23621
+    ],
+    [
+     43.47917,
+     41.91144
+    ],
+    [
+     43.22817,
+     41.84651
+    ],
+    [
+     43.2049,
+     41.71668
+    ],
+    [
+     42.88617,
+     41.71668
+    ]
+   ],
+   "addKm2": 54638.2,
+   "rows": {
+    "1799..1802": "083910650006757bda06894ec3384a243aa4feb1460d94375d0fe8703f205b5b"
+   },
+   "pins": {}
+  },
+  {
+   "id": "england-1691",
+   "series": "england",
+   "name": "Kingdom of England",
+   "date": "2026-12-25",
+   "what": "Remove the separately selected Irish component from England through 1706.",
+   "years": [
+    1691,
+    1706
+   ],
+   "parts": "except",
+   "rows": {
+    "1691..1705": "d5dd5296528c676149e70fa7e376674b5cba0745a255a03706281d50702b4c3f",
+    "1706..1708": "dff7b19b44a8437dc54c1dc7689f266875d7e16f71cb62790c1a35e639642d63"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "ireland-1691",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "date": "2026-12-25",
+   "what": "Select Ireland from the England rows before and after the Anglo-Scottish union.",
+   "years": [
+    1691,
+    1708
+   ],
+   "parts": "only",
+   "rows": {
+    "1691..1705": "d5dd5296528c676149e70fa7e376674b5cba0745a255a03706281d50702b4c3f",
+    "1706..1708": "dff7b19b44a8437dc54c1dc7689f266875d7e16f71cb62790c1a35e639642d63"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "britain-1707",
+   "series": "great_britain",
+   "name": "Kingdom of England",
+   "date": "2026-12-25",
+   "what": "Use the British mainland and islands excluding Ireland from the union of 1707.",
+   "years": [
+    1707,
+    1708
+   ],
+   "parts": "except",
+   "rows": {
+    "1706..1708": "dff7b19b44a8437dc54c1dc7689f266875d7e16f71cb62790c1a35e639642d63"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "ireland-1709",
+   "series": "ireland_1800",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-25",
+   "what": "Separate the Irish component from Great Britain on the 1709–56 row (only Ireland).",
+   "years": [
+    1709,
+    1756
+   ],
+   "parts": "only",
+   "rows": {
+    "1709..1756": "20ec4dd234b5c5d2a735fc3af5e1fb0e6383a7a46ae4193912832117e6e60ff5"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "britain-1709",
+   "series": "great_britain",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-25",
+   "what": "Separate the Irish component from Great Britain on the 1709–56 row (except Ireland).",
+   "years": [
+    1709,
+    1756
+   ],
+   "parts": "except",
+   "rows": {
+    "1709..1756": "20ec4dd234b5c5d2a735fc3af5e1fb0e6383a7a46ae4193912832117e6e60ff5"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "scotland-1691",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "date": "2026-12-25",
+   "what": "Use the 1608 Scottish boundary through 1706 without its Ulster component. The generalised border misplaces Berwick.",
+   "years": [
+    1691,
+    1706
+   ],
+   "parts": "except",
+   "rows": {
+    "1602..1608": "6a0e701bb04d7da0b69a68a32698b1c5b3e2be92b3b6ea396dfc4e3313184172"
+   },
+   "over": [
+    "england"
+   ],
+   "check": {
+    "name": "Belfast",
+    "point": [
+     -5.93,
+     54.6
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "brandenburg_electorate-1700",
+   "series": "brandenburg_electorate",
+   "name": "Brandenburg-Prussia",
+   "date": "2026-12-25",
+   "what": "Berlin and the electoral possessions remain distinct from the duchy. The title change at Königsberg did not annex Brandenburg.",
+   "years": [
+    1700,
+    1717
+   ],
+   "parts": "except",
+   "rows": {
+    "1700..1717": "bd275f6818464822d8747216bb92df45032efd7122b784553e8c8f6fa870a49e"
+   },
+   "over": [],
+   "check": {
+    "name": "Königsberg",
+    "point": [
+     20.5,
+     54.71
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "ducal_prussia-1700",
+   "series": "ducal_prussia",
+   "name": "Brandenburg-Prussia",
+   "date": "2026-12-25",
+   "what": "The Königsberg component is the Duchy of Prussia. The royal title from 1701 is a dated override on the same component.",
+   "years": [
+    1700,
+    1717
+   ],
+   "parts": "only",
+   "rows": {
+    "1700..1717": "bd275f6818464822d8747216bb92df45032efd7122b784553e8c8f6fa870a49e"
+   },
+   "over": [],
+   "check": {
+    "name": "Königsberg",
+    "point": [
+     20.5,
+     54.71
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "saxony-1700",
+   "series": "saxony_1800",
+   "name": "Polish-Lithuanian Commonwealth",
+   "date": "2026-12-25",
+   "what": "Separate the Dresden polygon, identical to the Saxon electorate in 1699 (only Saxony).",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "only",
+   "rows": {
+    "1700..1701": "3410a0df8cc28a5c6e5dad02764607c491670a8707a7012e4153b2755961339e"
+   },
+   "over": [],
+   "check": {
+    "name": "Dresden",
+    "point": [
+     13.73,
+     51.05
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "commonwealth-1700",
+   "series": "polish_lithuanian_commonwealth",
+   "name": "Polish-Lithuanian Commonwealth",
+   "date": "2026-12-25",
+   "what": "Separate the Dresden polygon, identical to the Saxon electorate in 1699 (except Saxony).",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "except",
+   "rows": {
+    "1700..1701": "3410a0df8cc28a5c6e5dad02764607c491670a8707a7012e4153b2755961339e"
+   },
+   "over": [],
+   "check": {
+    "name": "Dresden",
+    "point": [
+     13.73,
+     51.05
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "portugal-1700",
+   "series": "portugal_1800",
+   "name": "Kingdom of Portugal",
+   "date": "2026-12-25",
+   "what": "Remove the duplicate Muscat component wholly in the Yarubid row. Portuguese rule ended in 1650.",
+   "years": [
+    1700,
+    1705
+   ],
+   "parts": "except",
+   "rows": {
+    "1640..1705": "910322155df40952fd03046e2e740ad3692249c710620a24ba02e6fe0adc1613"
+   },
+   "over": [],
+   "check": {
+    "name": "Muscat component",
+    "point": [
+     58.73,
+     23.32
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "dutch_cape-1700",
+   "series": "dutch_cape",
+   "name": "Dutch Cape Coast",
+   "date": "2026-12-25",
+   "what": "Only the Cape Town polygon belongs to the VOC Cape Colony. The West African holdings were administered separately.",
+   "years": [
+    1700,
+    1720
+   ],
+   "parts": "only",
+   "rows": {
+    "1700..1720": "996175188c724b58ef2240dfdef2f94f932d371509a8dbb0c0d3e824a879504a"
+   },
+   "over": [],
+   "check": {
+    "name": "Cape Town",
+    "point": [
+     18.5,
+     -33.95
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "dutch_gold_coast-1700",
+   "series": "dutch_gold_coast",
+   "name": "Dutch Cape Coast",
+   "date": "2026-12-25",
+   "what": "The West African remainder covers the WIC Gold Coast, including Elmina. Cape Coast Castle itself was English.",
+   "years": [
+    1700,
+    1720
+   ],
+   "parts": "except",
+   "rows": {
+    "1700..1720": "996175188c724b58ef2240dfdef2f94f932d371509a8dbb0c0d3e824a879504a"
+   },
+   "over": [],
+   "check": {
+    "name": "Cape Town",
+    "point": [
+     18.5,
+     -33.95
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "lorraine-1700",
+   "series": "lorraine",
+   "name": "Duchy of Lorraine",
+   "date": "2026-12-25",
+   "what": "Retain restored Lorraine over the overlapping French claim.",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "all",
+   "rows": {
+    "1700..1701": "b3f61fc6ec4b072400c1d52d1c911b09719251291aae739f0c9033fb1e55efe9"
+   },
+   "over": [
+    "france"
+   ],
+   "check": {
+    "name": "Nancy",
+    "point": [
+     6.21,
+     48.69
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "comtat-1700",
+   "series": "comtat_venaissin",
+   "name": "Comtat Venaissin",
+   "date": "2026-12-25",
+   "what": "Give the papal Comtat precedence over the overlapping French claim.",
+   "years": [
+    1700,
+    1701
+   ],
+   "parts": "all",
+   "rows": {
+    "1677..1701": "7af05dc992136683ad861ac771a5aac4b1878a42a36cb6dc05cb0f18b6e72431"
+   },
+   "over": [
+    "france"
+   ],
+   "check": {
+    "name": "Carpentras",
+    "point": [
+     5,
+     44.07
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-comtat_venaissin-7544-0",
+   "series": "comtat_venaissin",
+   "name": "Comtat Venaissin",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "all",
+   "date": "2026-12-26",
+   "what": "Prefer papal Comtat over France in 1600–01.",
+   "rows": {
+    "1482..1672": "7af05dc992136683ad861ac771a5aac4b1878a42a36cb6dc05cb0f18b6e72431"
+   },
+   "over": [
+    "france"
+   ],
+   "check": {
+    "name": "Cliopatria 7544, component 0",
+    "point": [
+     5.1065877,
+     44.1569424
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-dutch_republic-8516-2",
+   "series": "dutch_republic",
+   "name": "Dutch Republic",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Select only the European home component for 1600–01.",
+   "rows": {
+    "1600..1608": "6d4c719a95d42501fc69c2b01660aaefe709d38357fd84c1f33c6460cac2fd56"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8516, component 2",
+    "point": [
+     5.6017618,
+     52.3511505
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ottoman-8504-6",
+   "series": "ottoman",
+   "name": "Ottoman Empire",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "all",
+   "date": "2026-12-26",
+   "what": "Give Chios to the Ottoman Empire in 1600–01.",
+   "rows": {
+    "1600..1601": "f97724705b8bc743dcf74042f8ac797347b16090fdc12a2a73e1b134851509ff"
+   },
+   "over": [
+    "genoa"
+   ],
+   "check": {
+    "name": "Chios",
+    "point": [
+     26.02,
+     38.32
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8503-0",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 0",
+    "point": [
+     123.8175957,
+     24.3291931
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8503-1",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 1",
+    "point": [
+     125.3425605,
+     24.8435173
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8503-2",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 2",
+    "point": [
+     127.8902847,
+     26.4508295
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8503-3",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 3",
+    "point": [
+     129.477119,
+     28.347393
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8550-0",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1602
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 0",
+    "point": [
+     123.8175957,
+     24.3291931
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8550-1",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1602
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 1",
+    "point": [
+     125.3425605,
+     24.8435173
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8550-2",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1602
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 2",
+    "point": [
+     127.8902847,
+     26.4508295
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-japan_transition-8550-3",
+   "series": "japan_transition",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1602
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1600–02.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 3",
+    "point": [
+     129.477119,
+     28.347393
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-tokugawa-8550-0",
+   "series": "tokugawa",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1603,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1603–08.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 0",
+    "point": [
+     123.8175957,
+     24.3291931
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-tokugawa-8550-1",
+   "series": "tokugawa",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1603,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1603–08.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 1",
+    "point": [
+     125.3425605,
+     24.8435173
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-tokugawa-8550-2",
+   "series": "tokugawa",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1603,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1603–08.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 2",
+    "point": [
+     127.8902847,
+     26.4508295
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-tokugawa-8550-3",
+   "series": "tokugawa",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1603,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate the four southern island components as Ryukyu in 1603–08.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 3",
+    "point": [
+     129.477119,
+     28.347393
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-4",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 4",
+    "point": [
+     130.5263342,
+     30.3400288
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-5",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 5",
+    "point": [
+     130.9687579,
+     30.597106
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-6",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 6",
+    "point": [
+     130.6080242,
+     32.3002434
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-7",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 7",
+    "point": [
+     130.2115575,
+     32.4609337
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-8",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 8",
+    "point": [
+     131.4409981,
+     32.71805
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-9",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 9",
+    "point": [
+     132.5931726,
+     33.0716133
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-10",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 10",
+    "point": [
+     133.7464172,
+     33.9396172
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-11",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 11",
+    "point": [
+     135.3200375,
+     35.5479755
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-12",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 12",
+    "point": [
+     139.3643905,
+     36.4494114
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-13",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 13",
+    "point": [
+     136.9725999,
+     37.3515816
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8503-14",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1600..1601": "7b59249236f2299b422b8bca3b86fbd98032910096562b9fea058be9394bfd96"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8503, component 14",
+    "point": [
+     141.0270116,
+     39.6759357
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-4",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 4",
+    "point": [
+     128.7362971,
+     32.6859093
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-5",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 5",
+    "point": [
+     129.7547684,
+     33.7788525
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-6",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 6",
+    "point": [
+     129.2519302,
+     34.2290192
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-7",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 7",
+    "point": [
+     129.3533211,
+     34.4863014
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-8",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 8",
+    "point": [
+     130.5263342,
+     30.3400288
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-9",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 9",
+    "point": [
+     130.9687579,
+     30.597106
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-10",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 10",
+    "point": [
+     130.2115575,
+     32.4609337
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-11",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 11",
+    "point": [
+     133.2831897,
+     36.2883911
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-12",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 12",
+    "point": [
+     138.4184215,
+     36.3205967
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-13",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 13",
+    "point": [
+     138.3685344,
+     38.0287895
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ryukyu-8550-14",
+   "series": "ryukyu",
+   "name": "Tokugawa Shogunate",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Select the same four Ryukyu components in the two Japanese source rows.",
+   "rows": {
+    "1602..1608": "23d70f2dc8b6bb4507726a2ca95494ba5b301a4c5b042a340b3a9178041529d3"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8550, component 14",
+    "point": [
+     140.4637186,
+     41.8140526
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-scotland-8358-0",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "years": [
+    1595,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Use the Scottish components without the detached Irish part in 1595–1608.",
+   "rows": {
+    "1579..1601": "359655073e33e0208f7915ea85450e4ccb2282873cae46830e550d6d3b0acb38"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8358, component 0",
+    "point": [
+     -5.8102606,
+     54.6471806
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-scotland-8548-0",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Use the Scottish components without the detached Irish part in 1595–1608.",
+   "rows": {
+    "1602..1608": "6a0e701bb04d7da0b69a68a32698b1c5b3e2be92b3b6ea396dfc4e3313184172"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8548, component 0",
+    "point": [
+     -5.8102606,
+     54.6471806
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-england-8481-1",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1595,
+    1599
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Exclude the two Irish components from each English step in 1595–1608.",
+   "rows": {
+    "1595..1599": "c871d8ba3bedd8c1d9901eacc57db5ddd4ce3cf14cd3c5bc12c396814d91de11"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8481, component 1",
+    "point": [
+     -7.7803748,
+     53.023737
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ireland_1800-8481-1",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1595,
+    1599
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1595..1599": "c871d8ba3bedd8c1d9901eacc57db5ddd4ce3cf14cd3c5bc12c396814d91de11"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8481, component 1",
+    "point": [
+     -7.7803748,
+     53.023737
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-england-8481-3",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1595,
+    1599
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Exclude the two Irish components from each English step in 1595–1608.",
+   "rows": {
+    "1595..1599": "c871d8ba3bedd8c1d9901eacc57db5ddd4ce3cf14cd3c5bc12c396814d91de11"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8481, component 3",
+    "point": [
+     -5.8501499,
+     54.851059
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ireland_1800-8481-from-8481-3",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1595,
+    1599
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1595..1599": "c871d8ba3bedd8c1d9901eacc57db5ddd4ce3cf14cd3c5bc12c396814d91de11"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "Detached east Antrim component",
+    "point": [
+     -5.8501499,
+     54.851059
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 261.4064225151925,
+    "maxAddKm2": 288.9228880431075
+   },
+   "derive": {
+    "box": [
+     -6,
+     54.73,
+     -5.71,
+     54.97
+    ],
+    "row": {
+     "name": "Kingdom of England",
+     "from": 1595,
+     "to": 1599
+    },
+    "rowSha": "c871d8ba3bedd8c1d9901eacc57db5ddd4ce3cf14cd3c5bc12c396814d91de11"
+   },
+   "add": [
+    [
+     -5.98882,
+     54.74908
+    ],
+    [
+     -5.72791,
+     54.74908
+    ],
+    [
+     -5.73686,
+     54.81705
+    ],
+    [
+     -5.74583,
+     54.88506
+    ],
+    [
+     -5.8329,
+     54.88506
+    ],
+    [
+     -5.84195,
+     54.95309
+    ],
+    [
+     -5.92907,
+     54.95309
+    ]
+   ],
+   "addKm2": 273.8
+  },
+  {
+   "id": "audit-1600-ireland_1800-8481-from-8358-0",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1595,
+    1599
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1595..1599": "c871d8ba3bedd8c1d9901eacc57db5ddd4ce3cf14cd3c5bc12c396814d91de11"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "North-east Ireland",
+    "point": [
+     -5.8102606,
+     54.6471806
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 3340.448905006458,
+    "maxAddKm2": 3692.0751055334536
+   },
+   "derive": {
+    "box": [
+     -6.51,
+     54.12,
+     -5.41,
+     55.31
+    ],
+    "row": {
+     "name": "Kingdom of Scotland",
+     "from": 1579,
+     "to": 1601
+    },
+    "rowSha": "359655073e33e0208f7915ea85450e4ccb2282873cae46830e550d6d3b0acb38"
+   },
+   "add": [
+    [
+     -6.49914,
+     55.29362
+    ],
+    [
+     -6.346,
+     54.81705
+    ],
+    [
+     -5.96166,
+     54.54528
+    ],
+    [
+     -5.94368,
+     54.40955
+    ],
+    [
+     -5.93473,
+     54.34171
+    ],
+    [
+     -6.02141,
+     54.34171
+    ],
+    [
+     -5.99454,
+     54.13836
+    ],
+    [
+     -5.82147,
+     54.13836
+    ],
+    [
+     -5.67469,
+     54.34171
+    ],
+    [
+     -5.42332,
+     54.40955
+    ],
+    [
+     -5.55396,
+     54.74908
+    ],
+    [
+     -5.98882,
+     54.74908
+    ],
+    [
+     -5.92907,
+     54.95309
+    ],
+    [
+     -5.9382,
+     55.02115
+    ],
+    [
+     -6.14967,
+     55.29362
+    ]
+   ],
+   "addKm2": 3511
+  },
+  {
+   "id": "audit-1600-england-8525-0",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Exclude the two Irish components from each English step in 1595–1608.",
+   "rows": {
+    "1600..1601": "bbe2dbb1f5e78d118c4009d0bde249006341183e31430997b0150944e7dad1e6"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8525, component 0",
+    "point": [
+     -7.9039595,
+     52.7880764
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ireland_1800-8525-0",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1600..1601": "bbe2dbb1f5e78d118c4009d0bde249006341183e31430997b0150944e7dad1e6"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8525, component 0",
+    "point": [
+     -7.9039595,
+     52.7880764
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-england-8525-3",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Exclude the two Irish components from each English step in 1595–1608.",
+   "rows": {
+    "1600..1601": "bbe2dbb1f5e78d118c4009d0bde249006341183e31430997b0150944e7dad1e6"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8525, component 3",
+    "point": [
+     -5.8501499,
+     54.851059
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ireland_1800-8525-from-8525-3",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1600,
+    1601
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1600..1601": "bbe2dbb1f5e78d118c4009d0bde249006341183e31430997b0150944e7dad1e6"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "Detached east Antrim component",
+    "point": [
+     -5.8501499,
+     54.851059
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 261.4064225151925,
+    "maxAddKm2": 288.9228880431075
+   },
+   "derive": {
+    "box": [
+     -6,
+     54.73,
+     -5.71,
+     54.97
+    ],
+    "row": {
+     "name": "Kingdom of England",
+     "from": 1600,
+     "to": 1601
+    },
+    "rowSha": "bbe2dbb1f5e78d118c4009d0bde249006341183e31430997b0150944e7dad1e6"
+   },
+   "add": [
+    [
+     -5.98882,
+     54.74908
+    ],
+    [
+     -5.72791,
+     54.74908
+    ],
+    [
+     -5.73686,
+     54.81705
+    ],
+    [
+     -5.74583,
+     54.88506
+    ],
+    [
+     -5.8329,
+     54.88506
+    ],
+    [
+     -5.84195,
+     54.95309
+    ],
+    [
+     -5.92907,
+     54.95309
+    ]
+   ],
+   "addKm2": 273.8
+  },
+  {
+   "id": "audit-1600-ireland_1800-8525-from-8358-0",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1600,
+    1601
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1600..1601": "bbe2dbb1f5e78d118c4009d0bde249006341183e31430997b0150944e7dad1e6"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "North-east Ireland",
+    "point": [
+     -5.8102606,
+     54.6471806
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 3340.448905006458,
+    "maxAddKm2": 3692.0751055334536
+   },
+   "derive": {
+    "box": [
+     -6.51,
+     54.12,
+     -5.41,
+     55.31
+    ],
+    "row": {
+     "name": "Kingdom of Scotland",
+     "from": 1579,
+     "to": 1601
+    },
+    "rowSha": "359655073e33e0208f7915ea85450e4ccb2282873cae46830e550d6d3b0acb38"
+   },
+   "add": [
+    [
+     -6.49914,
+     55.29362
+    ],
+    [
+     -6.346,
+     54.81705
+    ],
+    [
+     -5.96166,
+     54.54528
+    ],
+    [
+     -5.94368,
+     54.40955
+    ],
+    [
+     -5.93473,
+     54.34171
+    ],
+    [
+     -6.02141,
+     54.34171
+    ],
+    [
+     -5.99454,
+     54.13836
+    ],
+    [
+     -5.82147,
+     54.13836
+    ],
+    [
+     -5.67469,
+     54.34171
+    ],
+    [
+     -5.42332,
+     54.40955
+    ],
+    [
+     -5.55396,
+     54.74908
+    ],
+    [
+     -5.98882,
+     54.74908
+    ],
+    [
+     -5.92907,
+     54.95309
+    ],
+    [
+     -5.9382,
+     55.02115
+    ],
+    [
+     -6.14967,
+     55.29362
+    ]
+   ],
+   "addKm2": 3511
+  },
+  {
+   "id": "audit-1600-england-8542-0",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Exclude the two Irish components from each English step in 1595–1608.",
+   "rows": {
+    "1602..1608": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8542, component 0",
+    "point": [
+     -7.7937729,
+     53.023737
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ireland_1800-8542-0",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1602..1608": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8542, component 0",
+    "point": [
+     -7.7937729,
+     53.023737
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-england-8542-3",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Exclude the two Irish components from each English step in 1595–1608.",
+   "rows": {
+    "1602..1608": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8542, component 3",
+    "point": [
+     -5.8501499,
+     54.851059
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-ireland_1800-8542-from-8542-3",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1602,
+    1608
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1602..1608": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "Detached east Antrim component",
+    "point": [
+     -5.8501499,
+     54.851059
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 261.4064225151925,
+    "maxAddKm2": 288.9228880431075
+   },
+   "derive": {
+    "box": [
+     -6,
+     54.73,
+     -5.71,
+     54.97
+    ],
+    "row": {
+     "name": "Kingdom of England",
+     "from": 1602,
+     "to": 1608
+    },
+    "rowSha": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "add": [
+    [
+     -5.98882,
+     54.74908
+    ],
+    [
+     -5.72791,
+     54.74908
+    ],
+    [
+     -5.73686,
+     54.81705
+    ],
+    [
+     -5.74583,
+     54.88506
+    ],
+    [
+     -5.8329,
+     54.88506
+    ],
+    [
+     -5.84195,
+     54.95309
+    ],
+    [
+     -5.92907,
+     54.95309
+    ]
+   ],
+   "addKm2": 273.8
+  },
+  {
+   "id": "audit-1600-ireland_1800-8542-from-8548-0",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1602,
+    1608
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1602..1608": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "North-east Ireland",
+    "point": [
+     -5.8102606,
+     54.6471806
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 3340.558957714514,
+    "maxAddKm2": 3692.1967427370946
+   },
+   "derive": {
+    "box": [
+     -6.51,
+     54.12,
+     -5.41,
+     55.31
+    ],
+    "row": {
+     "name": "Kingdom of Scotland",
+     "from": 1602,
+     "to": 1608
+    },
+    "rowSha": "6a0e701bb04d7da0b69a68a32698b1c5b3e2be92b3b6ea396dfc4e3313184172"
+   },
+   "add": [
+    [
+     -6.49914,
+     55.29362
+    ],
+    [
+     -6.346,
+     54.81705
+    ],
+    [
+     -5.96166,
+     54.54528
+    ],
+    [
+     -5.94368,
+     54.40955
+    ],
+    [
+     -5.93473,
+     54.34171
+    ],
+    [
+     -6.02141,
+     54.34171
+    ],
+    [
+     -5.99454,
+     54.13836
+    ],
+    [
+     -5.82147,
+     54.13836
+    ],
+    [
+     -5.67469,
+     54.34171
+    ],
+    [
+     -5.42332,
+     54.40955
+    ],
+    [
+     -5.55396,
+     54.74908
+    ],
+    [
+     -5.98882,
+     54.74908
+    ],
+    [
+     -5.92907,
+     54.95309
+    ],
+    [
+     -5.9382,
+     55.02115
+    ],
+    [
+     -6.14967,
+     55.29362
+    ]
+   ],
+   "addKm2": 3511
+  },
+  {
+   "id": "audit-1600-ireland_1800-8542-from-8547-10",
+   "series": "ireland_1800",
+   "name": "Kingdom of England",
+   "years": [
+    1602,
+    1608
+   ],
+   "date": "2026-12-26",
+   "what": "Separate Irish components in 1595–1608, including the 1602–08 Cork patch.",
+   "rows": {
+    "1602..1608": "3adb6911bbd5f22ec94fb7d392b6ff93c3b5188205fab1e6ac77fc8bd951dcde"
+   },
+   "pins": {},
+   "over": [],
+   "check": {
+    "name": "Cork",
+    "point": [
+     -8.5968885,
+     51.8146343
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 975.1342205810066,
+    "maxAddKm2": 1077.7799280105864
+   },
+   "derive": {
+    "box": [
+     -8.86,
+     51.63,
+     -8.32,
+     52
+    ],
+    "row": {
+     "name": "Iberian Union",
+     "from": 1602,
+     "to": 1608
+    },
+    "rowSha": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "add": [
+    [
+     -8.84954,
+     51.84813
+    ],
+    [
+     -8.82052,
+     51.64724
+    ],
+    [
+     -8.48108,
+     51.64724
+    ],
+    [
+     -8.49056,
+     51.71418
+    ],
+    [
+     -8.40565,
+     51.71418
+    ],
+    [
+     -8.41511,
+     51.78114
+    ],
+    [
+     -8.33017,
+     51.78114
+    ],
+    [
+     -8.44365,
+     51.98215
+    ],
+    [
+     -8.69888,
+     51.98215
+    ]
+   ],
+   "addKm2": 1022.8
+  },
+  {
+   "id": "audit-1600-portugal_1800-8253-2-1600",
+   "series": "portugal_1800",
+   "name": "Kingdom of Portugal",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Use the Portuguese mainland and matching island and Gulf components of 1564–81.",
+   "rows": {
+    "1564..1581": "e1cb7ea9a6070abb75cad38e4bf60745d896bdcde597d42a35302ab0e2b4caa4"
+   },
+   "over": [
+    "spain_1800"
+   ],
+   "check": {
+    "name": "Cliopatria 8253, component 2",
+    "point": [
+     49.9925223,
+     26.5151224
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-0",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 0",
+    "point": [
+     -16.9357014,
+     32.7823315
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-1",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 1",
+    "point": [
+     -25.4867466,
+     37.835247
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-2",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 2",
+    "point": [
+     -28.4953089,
+     38.5128517
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-3",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 3",
+    "point": [
+     -28.0677947,
+     38.6742764
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-4",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 4",
+    "point": [
+     -27.2158603,
+     38.7711525
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-10",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 10",
+    "point": [
+     58.6786858,
+     23.332716
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-11",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 11",
+    "point": [
+     50.5574598,
+     26.0972176
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8540-19",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 19",
+    "point": [
+     3.4748863,
+     50.4789524
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-southern_netherlands-8540-19",
+   "series": "southern_netherlands",
+   "name": "Iberian Union",
+   "years": [
+    1600,
+    1601
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Select the southern Netherlands in 1600–08.",
+   "rows": {
+    "1600..1601": "f5a21f51f74aa85e6e72bd6b0e80ca252dc079f20c3981d39b04f4fd7b1d89f7"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8540, component 19",
+    "point": [
+     3.4748863,
+     50.4789524
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portugal_1800-8253-2-1602",
+   "series": "portugal_1800",
+   "name": "Kingdom of Portugal",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Use the Portuguese mainland and matching island and Gulf components of 1564–81.",
+   "rows": {
+    "1564..1581": "e1cb7ea9a6070abb75cad38e4bf60745d896bdcde597d42a35302ab0e2b4caa4"
+   },
+   "over": [
+    "spain_1800"
+   ],
+   "check": {
+    "name": "Cliopatria 8253, component 2",
+    "point": [
+     49.9925223,
+     26.5151224
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portugal_1800-8253-1",
+   "series": "portugal_1800",
+   "name": "Kingdom of Portugal",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Use the Portuguese mainland and matching island and Gulf components of 1564–81.",
+   "rows": {
+    "1564..1581": "e1cb7ea9a6070abb75cad38e4bf60745d896bdcde597d42a35302ab0e2b4caa4"
+   },
+   "over": [
+    "spain_1800"
+   ],
+   "check": {
+    "name": "Cliopatria 8253, component 1",
+    "point": [
+     50.5574598,
+     26.0972176
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-0",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 0",
+    "point": [
+     -16.9357014,
+     32.7823315
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-1",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 1",
+    "point": [
+     -25.4867466,
+     37.835247
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-2",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 2",
+    "point": [
+     -28.4953089,
+     38.5128517
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-3",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 3",
+    "point": [
+     -28.0677947,
+     38.6742764
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-4",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 4",
+    "point": [
+     -27.2158603,
+     38.7711525
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-10",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 10",
+    "point": [
+     -8.5968885,
+     51.8146343
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-11",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 11",
+    "point": [
+     58.6786858,
+     23.332716
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-12",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 12",
+    "point": [
+     50.5574598,
+     26.0972176
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spain_1800-8547-20",
+   "series": "spain_1800",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portugal, the southern Netherlands and the Cork patch from the Union.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 20",
+    "point": [
+     3.4610188,
+     50.5455551
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-southern_netherlands-8547-20",
+   "series": "southern_netherlands",
+   "name": "Iberian Union",
+   "years": [
+    1602,
+    1608
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Select the southern Netherlands in 1600–08.",
+   "rows": {
+    "1602..1608": "4798091f8f8a7a7b3ba2332e73f9ad7a694994b4c0e66609005dda4c374961d8"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8547, component 20",
+    "point": [
+     3.4610188,
+     50.5455551
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_ceylon-8535-59",
+   "series": "portuguese_ceylon",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "only",
+   "date": "2026-12-26",
+   "what": "Separate the southwest coast of Ceylon for 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 59",
+    "point": [
+     79.983543,
+     7.2287252
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-0",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 0",
+    "point": [
+     -73.8445206,
+     -42.5035248
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-1",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 1",
+    "point": [
+     -73.2951572,
+     -39.8126011
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-2",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 2",
+    "point": [
+     -75.3052387,
+     -10.803946
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-3",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 3",
+    "point": [
+     -79.4574013,
+     -5.4680769
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-4",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 4",
+    "point": [
+     -76.2612686,
+     1.2821201
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-5",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 5",
+    "point": [
+     -81.7984838,
+     7.5501633
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-6",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 6",
+    "point": [
+     -78.9026642,
+     8.3859019
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-7",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 7",
+    "point": [
+     -63.9030172,
+     11.0538344
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-8",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 8",
+    "point": [
+     -70.0015354,
+     11.8574286
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-9",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 9",
+    "point": [
+     -69.0255814,
+     12.2752967
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-10",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 10",
+    "point": [
+     -68.2466106,
+     12.1467223
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-11",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 11",
+    "point": [
+     -69.9101989,
+     12.5003037
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-12",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 12",
+    "point": [
+     -77.0574241,
+     18.0290537
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-13",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 13",
+    "point": [
+     -66.3710823,
+     18.2862043
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-14",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 14",
+    "point": [
+     -70.5035451,
+     18.8005047
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-15",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 15",
+    "point": [
+     -72.9099183,
+     18.7683611
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-16",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 16",
+    "point": [
+     -86.8512732,
+     20.4076738
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-17",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 17",
+    "point": [
+     -77.7775096,
+     21.5326824
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-18",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 18",
+    "point": [
+     -82.7500668,
+     21.5969687
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-19",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 19",
+    "point": [
+     -78.3611711,
+     22.4648361
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-20",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 20",
+    "point": [
+     -81.6784998,
+     30.2757587
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-21",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 21",
+    "point": [
+     -106.3240108,
+     36.0952034
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-22",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 22",
+    "point": [
+     -39.533453,
+     -15.0147853
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-23",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 23",
+    "point": [
+     -2.43169,
+     5.010802
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-24",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 24",
+    "point": [
+     -1.5430101,
+     5.0750897
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-25",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 25",
+    "point": [
+     -61.2266075,
+     10.4752469
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-26",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 26",
+    "point": [
+     -16.2734587,
+     12.2752967
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-27",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 27",
+    "point": [
+     -24.3334427,
+     14.9110918
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-28",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 28",
+    "point": [
+     -23.59756,
+     15.0718112
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-29",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 29",
+    "point": [
+     -23.1366129,
+     15.2325311
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-30",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 30",
+    "point": [
+     -22.7441155,
+     16.1325626
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-31",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 31",
+    "point": [
+     -24.2240682,
+     16.5825787
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-32",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 32",
+    "point": [
+     -22.9053264,
+     16.7432985
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-33",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 33",
+    "point": [
+     -25.1091301,
+     16.9683065
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-34",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 34",
+    "point": [
+     -17.949665,
+     27.7366581
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-35",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 35",
+    "point": [
+     -15.5618392,
+     27.9295244
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-36",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 36",
+    "point": [
+     -17.1893204,
+     28.1223888
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-37",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 37",
+    "point": [
+     -16.5557999,
+     28.2831059
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-38",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 38",
+    "point": [
+     -13.9347367,
+     28.5402479
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-39",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 39",
+    "point": [
+     -17.8430515,
+     28.7331018
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-40",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 40",
+    "point": [
+     -13.6595,
+     28.9902344
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-41",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 41",
+    "point": [
+     -8.731846,
+     32.9108963
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-42",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 42",
+    "point": [
+     -2.9116106,
+     35.3870716
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-43",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 43",
+    "point": [
+     -0.6898608,
+     35.6123428
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-44",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 44",
+    "point": [
+     -5.5944856,
+     35.6123428
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-45",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 45",
+    "point": [
+     35.1950635,
+     -23.9507179
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-46",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 46",
+    "point": [
+     34.5033581,
+     -20.0292168
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-47",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 47",
+    "point": [
+     37.4514373,
+     -17.5220146
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-48",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 48",
+    "point": [
+     40.4880176,
+     -15.1433611
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-49",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 49",
+    "point": [
+     13.2247375,
+     -12.7325716
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-50",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 50",
+    "point": [
+     13.2237696,
+     -9.0038953
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-51",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 51",
+    "point": [
+     39.6706975,
+     -7.846719
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-52",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 52",
+    "point": [
+     39.2746227,
+     -6.1752408
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-53",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 53",
+    "point": [
+     39.6381772,
+     -5.275214
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-54",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 54",
+    "point": [
+     39.4382432,
+     -4.0858927
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-55",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 55",
+    "point": [
+     6.4913422,
+     0.2213755
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-56",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 56",
+    "point": [
+     7.2859792,
+     1.6035579
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-57",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 57",
+    "point": [
+     102.2370973,
+     2.6321596
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-58",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 58",
+    "point": [
+     8.6756594,
+     3.5321863
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-59",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 59",
+    "point": [
+     79.983543,
+     7.2287252
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-59",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 59",
+    "point": [
+     79.983543,
+     7.2287252
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-60",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 60",
+    "point": [
+     76.4670084,
+     9.7037969
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-61",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 61",
+    "point": [
+     79.861043,
+     10.7923874
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-62",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 62",
+    "point": [
+     75.8343,
+     11.1824093
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-63",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 63",
+    "point": [
+     75.2820206,
+     12.1467218
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-64",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 64",
+    "point": [
+     120.2017784,
+     13.786056
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-65",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 65",
+    "point": [
+     74.2792439,
+     14.9753795
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-66",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 66",
+    "point": [
+     113.5636678,
+     22.2398329
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-67",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 67",
+    "point": [
+     55.9079505,
+     26.8044386
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-68",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 68",
+    "point": [
+     124.1167046,
+     -9.2931895
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-69",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 69",
+    "point": [
+     125.4395245,
+     -8.7146015
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-70",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 70",
+    "point": [
+     122.6597741,
+     -8.3931632
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-spanish_overseas-8535-71",
+   "series": "spanish_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Retain Spanish possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 71",
+    "point": [
+     128.024018,
+     -3.6358793
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-72",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 72",
+    "point": [
+     124.7071056,
+     9.1573529
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-73",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 73",
+    "point": [
+     123.6097751,
+     9.1894965
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-74",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 74",
+    "point": [
+     126.0342699,
+     9.928803
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-75",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 75",
+    "point": [
+     124.1926266,
+     9.8966594
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-76",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 76",
+    "point": [
+     122.9124057,
+     10.0573783
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-77",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 77",
+    "point": [
+     125.5955105,
+     10.1538095
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-78",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 78",
+    "point": [
+     123.7733722,
+     10.3788157
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-79",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 79",
+    "point": [
+     123.7092604,
+     11.1181216
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-80",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 80",
+    "point": [
+     122.5609406,
+     11.3109846
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-81",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 81",
+    "point": [
+     124.9577059,
+     11.3109846
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-82",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 82",
+    "point": [
+     123.5482845,
+     12.2110095
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-83",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 83",
+    "point": [
+     121.9994068,
+     12.2752967
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-84",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 84",
+    "point": [
+     122.5712128,
+     12.403872
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-85",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 85",
+    "point": [
+     122.1176453,
+     12.6288786
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-86",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 86",
+    "point": [
+     121.1238853,
+     12.9181728
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-87",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 87",
+    "point": [
+     121.9875805,
+     13.3038983
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-88",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 88",
+    "point": [
+     124.2827036,
+     13.8503437
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-89",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 89",
+    "point": [
+     121.9648828,
+     14.7825155
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1600-portuguese_overseas-8535-90",
+   "series": "portuguese_overseas",
+   "name": "Spanish Empire",
+   "years": [
+    1600,
+    1608
+   ],
+   "parts": "except",
+   "date": "2026-12-26",
+   "what": "Separate Portuguese possessions from the shared overseas row in 1600–08.",
+   "rows": {
+    "1600..1608": "08a5503e120b2e7dc214324a0d0a4abeb286a41dfb0a7c568b3d4ea0ccd7f3cd"
+   },
+   "over": [],
+   "check": {
+    "name": "Cliopatria 8535, component 90",
+    "point": [
+     120.7306831,
+     15.6825466
+    ],
+    "minInsideM": 100
+   }
+  },
+  {
+   "id": "audit-1400-scotland-man",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Remove Man, held separately under the English crown. Cliopatria 6168.0. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1314..1474": "7383f67ca815ee21c855343a1653afbec7783502884866a459c2192c54a1f792"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6168.0",
+    "point": [
+     -4.586157704821221,
+     54.24001502990723
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-england-2",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Exclude the returned Breton territory and separate the Irish Pale. Cliopatria 6795.2. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "e823d1641cbb58aaad539d983ab2ab2fa8115ed68894a8b127bce26432635003"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6795.2",
+    "point": [
+     -4.237010065261726,
+     48.224761962890625
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-england-5",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Exclude the returned Breton territory and separate the Irish Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "e823d1641cbb58aaad539d983ab2ab2fa8115ed68894a8b127bce26432635003"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6795.5",
+    "point": [
+     -6.531616062906213,
+     53.630924224853516
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-english_pale-5",
+   "series": "english_pale",
+   "name": "Kingdom of England",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Only the eastern Irish part represents the English Pale. Cliopatria 6795.5. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "e823d1641cbb58aaad539d983ab2ab2fa8115ed68894a8b127bce26432635003"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6795.5",
+    "point": [
+     -6.531616062906213,
+     53.630924224853516
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-crown_of_aragon-1",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.1. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.1",
+    "point": [
+     14.147656198126821,
+     37.54501533508301
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-crown_of_aragon-0",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Separate Sicily and Malta from the Aragonese possessions. Cliopatria 6744.0. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.0",
+    "point": [
+     14.453970412830797,
+     35.902034759521484
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-2",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.2. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.2",
+    "point": [
+     1.3918376713643597,
+     38.90033531188965
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-3",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.3. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.3",
+    "point": [
+     9.217973470687866,
+     39.28802490234375
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-4",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.4. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.4",
+    "point": [
+     2.965127223638264,
+     39.708274841308594
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-5",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.5. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.5",
+    "point": [
+     4.015915959932028,
+     39.99938774108887
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-6",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.6. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.6",
+    "point": [
+     8.437763492791454,
+     40.452497482299805
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-kingdom_of_sicily-7",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Keep Sicily and Malta together under Maria and Martin by excluding each other component. Cliopatria 6744.7. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1395..1401": "078d83193030e1409c59e3bcd141727bc21d63866ef83f2d61fdf495ad303eef"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6744.7",
+    "point": [
+     -0.46906851392976984,
+     40.84117317199707
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1400-cyprus",
+   "series": "kingdom_of_cyprus",
+   "name": "Kingdom of Cyprus",
+   "years": [
+    1399,
+    1401
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Exclude Antalya after 1373. Retain the island and the Corycus component. Cliopatria 6531.2. See docs/atlas-year-audits/1400.md.",
+   "rows": {
+    "1363..1486": "2aab9d0774f052c9bb29735d23ab6e8670699fac1bb976b4713cc62cf9400bb1"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6531.2",
+    "point": [
+     30.474643902236075,
+     36.835960388183594
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-scotland-0",
+   "series": "scotland",
+   "name": "Kingdom of Scotland",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Kingdom of Scotland 5996.0 scotland 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "7383f67ca815ee21c855343a1653afbec7783502884866a459c2192c54a1f792"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5996.0",
+    "point": [
+     -4.5861577,
+     54.24001503
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-england-4",
+   "series": "england",
+   "name": "Kingdom of England",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Kingdom of England 5990.4 england 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "825044c4bb224222f6241f0a0aff5e78f281943b6ffcf767d285c88a1e4671d9"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5990.4",
+    "point": [
+     -7.03300304,
+     53.36082649
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-lordship_of_ireland-4",
+   "series": "lordship_of_ireland",
+   "name": "Kingdom of England",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Kingdom of England 5990.4 lordship_of_ireland 1300–1300, keep only component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "825044c4bb224222f6241f0a0aff5e78f281943b6ffcf767d285c88a1e4671d9"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5990.4",
+    "point": [
+     -7.03300304,
+     53.36082649
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-0",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.0 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.0",
+    "point": [
+     14.45397041,
+     35.90203476
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-1",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.1 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.1",
+    "point": [
+     14.1476562,
+     37.54501534
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-2",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.2 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.2",
+    "point": [
+     1.39183767,
+     38.90033531
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-3",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.3 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.3",
+    "point": [
+     2.96512722,
+     39.70827484
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-crown_of_aragon-4",
+   "series": "crown_of_aragon",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.4 crown_of_aragon 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.4",
+    "point": [
+     4.01591596,
+     39.99938774
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-2",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.2 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.2",
+    "point": [
+     1.39183767,
+     38.90033531
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-3",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.3 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.3",
+    "point": [
+     2.96512722,
+     39.70827484
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-4",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.4 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.4",
+    "point": [
+     4.01591596,
+     39.99938774
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_sicily-5",
+   "series": "kingdom_of_sicily",
+   "name": "Crown of Aragon",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Crown of Aragon 6041.5 kingdom_of_sicily 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6041.5",
+    "point": [
+     -0.48735589,
+     40.64679909
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-empire_of_trebizond-1",
+   "series": "empire_of_trebizond",
+   "name": "Empire of Trebizond",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Empire of Trebizond 6008.1 empire_of_trebizond 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "ea7ae3621cd93e4d841b3a0d5583af0d5fbf83e2a71067676292d4b0589d6db3"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6008.1",
+    "point": [
+     33.83341828,
+     44.61395264
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-kingdom_of_bohemia-2",
+   "series": "kingdom_of_bohemia",
+   "name": "Kingdom of Bohemia",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Kingdom of Bohemia 5981.2 kingdom_of_bohemia 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1294..1304": "b05a2aed19b6d81bb3a19b53893d5edf38fe472596702979fec47da1c0e566c3"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5981.2",
+    "point": [
+     20.34469306,
+     50.11296844
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-majapahit-0",
+   "series": "majapahit",
+   "name": "Majapahit",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Majapahit 6000.0 majapahit 1300–1300, keep only component. Atlas 1300.",
+   "rows": {
+    "1294..1343": "6f684d2c39b03029ad6f78659225b29a5b2ebc972619b3efad738e13200ef1d6"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 6000.0",
+    "point": [
+     111.41747279,
+     -7.62171245
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-genoa-0",
+   "series": "genoa",
+   "name": "Republic of Genoa",
+   "years": [
+    1300,
+    1300
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Republic of Genoa 5935.0 genoa 1300–1300, exclude component. Atlas 1300.",
+   "rows": {
+    "1285..1304": "68a32a3affea8d8df00c33adbbfd04d9c67e7c4db57d50516d4af196b7521f21"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5935.0",
+    "point": [
+     26.02159469,
+     38.31920624
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1300-transfer-6041",
+   "series": "kingdom_of_majorca",
+   "name": "Kingdom of Majorca",
+   "years": [
+    1300,
+    1300
+   ],
+   "date": "2026-12-28",
+   "what": "Transfer Menorca, the complete part 6041.4, in 1300.",
+   "derive": {
+    "box": [
+     3.731102,
+     39.827635,
+     4.31245,
+     40.106447
+    ],
+    "row": {
+     "name": "Crown of Aragon",
+     "from": 1294,
+     "to": 1304
+    },
+    "rowSha": "e52319be9031f012d4b87d0f5cf5dc45801eb063389c7d48a3431ffcc045e744"
+   },
+   "over": [],
+   "check": {
+    "name": "Menorca",
+    "point": [
+     4.01591596,
+     39.99938774
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 963,
+    "maxAddKm2": 1022
+   },
+   "add": [
+    [
+     3.7411,
+     40.09645
+    ],
+    [
+     3.82683,
+     39.90233
+    ],
+    [
+     4.30245,
+     39.83764
+    ],
+    [
+     4.21512,
+     40.09645
+    ]
+   ],
+   "addKm2": 992.2,
+   "rows": {
+    "1279..1304": "7cf33b86645685ad93980849154ea8ec25068371aa41bd0b8477ddf32503edb1"
+   },
+   "pins": {}
+  },
+  {
+   "id": "audit-1300-transfer-5935",
+   "series": "byzantium",
+   "name": "Byzantine Empire",
+   "years": [
+    1300,
+    1300
+   ],
+   "date": "2026-12-28",
+   "what": "Transfer Chios, the complete part 5935.0, in 1300.",
+   "derive": {
+    "box": [
+     25.810757,
+     38.147841,
+     26.227344,
+     38.684274
+    ],
+    "row": {
+     "name": "Republic of Genoa",
+     "from": 1285,
+     "to": 1304
+    },
+    "rowSha": "68a32a3affea8d8df00c33adbbfd04d9c67e7c4db57d50516d4af196b7521f21"
+   },
+   "over": [],
+   "check": {
+    "name": "Chios",
+    "point": [
+     26.02159469,
+     38.31920624
+    ],
+    "minInsideM": 100,
+    "minAddKm2": 1308,
+    "maxAddKm2": 1388
+   },
+   "add": [
+    [
+     25.82076,
+     38.48057
+    ],
+    [
+     25.89914,
+     38.48057
+    ],
+    [
+     25.87641,
+     38.15784
+    ],
+    [
+     26.11119,
+     38.15784
+    ],
+    [
+     26.21734,
+     38.54513
+    ],
+    [
+     25.99143,
+     38.67427
+    ],
+    [
+     25.91298,
+     38.67427
+    ]
+   ],
+   "addKm2": 1346.9,
+   "rows": {
+    "1294..1304": "c3f72f702b702bff0099f934df867b2bd5260d68e20256f95347cf90bcf28fbe"
+   },
+   "pins": {}
+  },
+  {
+   "id": "audit-1200-england",
+   "series": "england",
+   "name": "Angevin Empire",
+   "years": [
+    1200,
+    1200
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5200.1. Keep the English mainland component of the Angevin possessions.",
+   "rows": {
+    "1192..1201": "6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5200.1",
+    "point": [
+     -1.5668935953281196,
+     52.95635986328125
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1200-lordship_of_ireland",
+   "series": "lordship_of_ireland",
+   "name": "Angevin Empire",
+   "years": [
+    1200,
+    1200
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5200.2. Keep the Irish component of the Angevin possessions for the lordship.",
+   "rows": {
+    "1192..1201": "6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5200.2",
+    "point": [
+     -7.033003044193631,
+     53.36082649230957
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1200-angevin_lands",
+   "series": "angevin_lands",
+   "name": "Angevin Empire",
+   "years": [
+    1200,
+    1200
+   ],
+   "parts": "only",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5200.0. Keep the continental fiefs as a group under John.",
+   "rows": {
+    "1192..1201": "6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5200.0",
+    "point": [
+     1.1709674288106395,
+     46.48019981384277
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1200-kingdom_of_norway",
+   "series": "kingdom_of_norway",
+   "name": "Old Kingdom of Norway",
+   "years": [
+    1199,
+    1201
+   ],
+   "parts": "except",
+   "date": "2026-12-28",
+   "what": "Atlas 1200, Cliopatria 5167.0. Exclude the northern Scottish mainland from Norway while retaining its island components.",
+   "rows": {
+    "1188..1271": "772fe7b51ea6f15dc9d91796bfc78bd9a1cfdd8668089ae4cde5b08ad0ffad80"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 5167.0",
+    "point": [
+     -4.389266178600811,
+     58.25038146972656
+    ],
+    "minInsideM": 10
+   }
+  },
+  {
+   "id": "audit-1100-england",
+   "series": "england",
+   "name": "Norman England",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4744.1 for Henry I after the death of William II.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §4"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1146": "ec6b4a43895e02dd368b12a47297e71b3ea9cc11364d7f9708d9c42bc1d85e32"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4744.1",
+    "point": [
+     -1.566879936289435,
+     52.95635986328125
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1100,
+    1105
+   ]
+  },
+  {
+   "id": "audit-1100-normandy",
+   "series": "normandy",
+   "name": "Norman England",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4744.0 for Robert Curthose after his return from crusade.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §4"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1146": "ec6b4a43895e02dd368b12a47297e71b3ea9cc11364d7f9708d9c42bc1d85e32"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4744.0",
+    "point": [
+     0.04191838831766104,
+     49.11751174926758
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1100,
+    1105
+   ]
+  },
+  {
+   "id": "audit-1100-leon-castile",
+   "series": "leon_castile",
+   "name": "Kingdom of Castile",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4727.1 for Alfonso VI outside the lordship of Valencia.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §5"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1110": "6006d1c6dfaed98f1314a4160a4a3e026c83c1ef3500571384516116e9822f59"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4727.1",
+    "point": [
+     -5.401756795354349,
+     41.65179443359375
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1099,
+    1101
+   ]
+  },
+  {
+   "id": "audit-1100-valencia",
+   "series": "valencia",
+   "name": "Kingdom of Castile",
+   "date": "2026-12-29",
+   "what": "Keep only Cliopatria 4727.0 for the lordship of Rodrigo Díaz and Jimena before the evacuation.",
+   "evidence": [
+    "Cliopatria 0.2.0, docs/atlas-year-audits/1100/decisions.md §5"
+   ],
+   "parts": "only",
+   "rows": {
+    "1099..1110": "6006d1c6dfaed98f1314a4160a4a3e026c83c1ef3500571384516116e9822f59"
+   },
+   "over": [],
+   "check": {
+    "name": "Interior of 4727.0",
+    "point": [
+     -0.7242601299493404,
+     39.8699893951416
+    ],
+    "minInsideM": 10
+   },
+   "years": [
+    1099,
+    1101
+   ]
   }
  ]
 }

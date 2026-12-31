@@ -93,41 +93,95 @@ const CARD = () => {
     p.on("console", (m) => { const t = m.text(); if (m.type() === "error" && !isNoise(t)) errs.push("console: " + t.slice(0, 300)); });
   };
 
-  /* ================= 1. the first-run hero starts it ================= */
-  /* (2026-12-18, on request) the "New here?" offer is gone: the first-run hero's own button starts the tutorial, and
-     the empty list under it is a dotted "add your first collection" box that goes to the Collections page. */
-  console.log("\n1. The first-run hero starts the walkthrough");
-  {
-    const page = await browser.newPage({ viewport: DESKTOP });
+  console.log("\n1. A first visit starts with an unscheduled practice card");
+  for (const viewport of [DESKTOP, PHONE]) {
+    const page = await browser.newPage({ viewport, reducedMotion: "reduce" });
     watch(page);
-    await page.goto(base, { waitUntil: "load" });
-    await page.waitForTimeout(900);
-    const o = await page.evaluate(() => ({
-      offer: !!document.querySelector(".tour-offer"),
-      hero: !!document.querySelector("#b-review.hero"),
-      cta: (document.querySelector("#b-review.hero .cta") || {}).textContent || "",
-      add: (() => { const a = document.querySelector("#b-addfirst"); return a && a.checkVisibility() ? a.textContent.replace(/\s+/g, " ").trim() : ""; })(),
-      overlay: !!document.querySelector(".folio-tour, .page-help"),
+    await page.goto(base);
+    await page.waitForSelector(".welcome-demo");
+    const start = await page.evaluate(() => ({
+      blocked: !!document.querySelector(".tour-offer, .folio-tour, .page-help, .guest-notice"),
+      dashboard: !!document.querySelector(".spark-head, .daily-quote, .games-sec, .review-group"),
+      fits: document.documentElement.scrollWidth <= innerWidth &&
+        document.querySelector('[data-demo="show"]').getBoundingClientRect().bottom <= innerHeight,
+      subjects: [...document.querySelectorAll(".welcome-subject")].map(b => b.dataset.subject),
+      version: !!document.querySelector(".home-foot .site-ver")
     }));
-    check("a first-time reader sees no separate tour banner", !o.offer);
-    check("...the hero's button names the tutorial", o.hero && /tutorial/i.test(o.cta), o.cta);
-    check("...the empty list is the dotted add-a-collection box", /collections/i.test(o.add), o.add);
-    check("...and nothing covers the first paint", !o.overlay);
-    // …and is NOT yet told they are signed out (Oct 2026, on request): the notice waits for the first studied card
-    check("...and meets no signed-out notice before studying a card",
-      await page.evaluate(() => !document.querySelector(".guest-notice")));
-    check("...and the version line sits in the page's foot",
-      await page.evaluate(() => { const v = document.querySelector(".site-ver"); return !!v && !!v.closest(".home-foot"); }));
-    await page.click("#b-review");
-    await page.waitForTimeout(600);
-    check("the hero's button opens the walkthrough", await page.evaluate(() => !!document.querySelector(".folio-tour")));
-    await page.keyboard.press("Escape");
-    await page.waitForTimeout(400);
+    check("first paint shows the card without overlays or dashboard at " + viewport.width, !start.blocked && !start.dashboard && start.fits);
+    check("three live subjects and a version in the footer", start.subjects.join() === "col-8,geo-world,astro" && start.version);
+    check("the introductory example offers four rivers", await page.locator(".welcome-options [data-river]").count() === 4);
+    check("the four rivers use plain buttons", await page.locator(".welcome-options [data-river]").evaluateAll((buttons) => buttons.every((b) =>
+      getComputedStyle(b).backgroundColor === getComputedStyle(b.closest(".welcome-card")).backgroundColor &&
+      getComputedStyle(b, "::before").content === "none")));
+    for (const grade of ["again", "hard", "good", "easy"]) {
+      const correct = grade === "good" || grade === "easy";
+      await page.locator(correct ? '[data-river="Nile"]' : '[data-river]:not([data-river="Nile"])').first().click();
+      check("the example marks the chosen river", (await page.innerText(".welcome-answer")).startsWith(correct ? "Correct" : "Not quite"));
+      check("the answer and four ratings are visible", await page.isVisible(".welcome-answer") &&
+        await page.locator(".welcome-grades button:visible").count() === 4);
+      await page.click('[data-demo="' + grade + '"]');
+      check(grade + " previews an interval", /In daily study, you’d see this card again in [0-9]/.test(await page.innerText(".welcome-demo")));
+      await page.click('[data-demo="reset"]');
+    }
+    check("no study record created", await page.evaluate(() =>
+      !Object.keys(JSON.parse(localStorage.folio_v1 || "{}").cards || {}).length));
+    check("every subject offers a start and a separate preview", await page.locator(".welcome-subject:has([data-start]):has([data-sample])").count() === 3);
+    const tabs = () => page.locator(".tab:visible .tab-label").allTextContents();
+    const before = await tabs();
+    await page.click('[data-sample="col-8"]');
+    await page.waitForSelector("#smpShow");
+    check("the subject opens the real ten-card preview", await page.evaluate(() => location.hash === "#sample/col-8"));
+    check("the navigation stays consistent", before.includes("Subjects") && before.join() === (await tabs()).join());
+    check("a new reader starts with writing in the preview", await page.locator(".blank-input").count() === 1 && !await page.$(".study-choices"));
+    await page.fill(".blank-input", "Prehistory");
+    await page.click("#smpShow");
+    check("the preview keeps the typed answer on reveal", await page.locator(".blank-graded").textContent() === "Prehistory");
+    check("preview ratings explain each choice and details start folded", await page.locator(".smp-ratings button span:visible").count() === 4 &&
+      await page.isVisible(".smp-more:not([open]) summary"));
+    await page.click(".smp-more summary");
+    await page.evaluate(() => window.scrollBy(0, 900));
+    check("the controls stay visible above the phone bar", await page.evaluate(() => {
+      const bottom = document.querySelector(".tabbar").getBoundingClientRect().top || innerHeight;
+      return ["#smpNext","#smpStart"].every(sel => {
+        const r = document.querySelector(sel).getBoundingClientRect();
+        return r.top >= 0 && r.bottom <= bottom + 1 && r.right <= innerWidth;
+      });
+    }));
+    await page.click('.smp-ratings [data-demo="good"]');
+    check("a preview rating explains the interval without adding the subject or recording a grade", await page.evaluate(() => {
+      const state = JSON.parse(localStorage.folio_v1 || "{}");
+      return /In daily study/.test(document.querySelector(".smp-ratings").textContent) &&
+        !(state.active || []).includes("col-8") && !Object.keys(state.cards || {}).length;
+    }));
+    await page.click("#smpNext");
+    await page.waitForSelector("#smpShow");
+    check("the next card starts at the top", await page.evaluate(() => window.scrollY < 2 && document.querySelector(".page-head h1").textContent === "Card 2 of 10"));
+    await page.goBack();
+    await page.waitForSelector(".welcome-demo");
     await page.click("#b-addfirst");
-    await page.waitForTimeout(600);
-    check("the dotted box goes to the Collections page", await page.evaluate(() => location.hash === "#decks"), await page.evaluate(() => location.hash));
-    check("...the tour is still reachable from Settings",
-      await page.evaluate(async () => { location.hash = "settings"; await new Promise((r) => setTimeout(r, 500)); return !!document.querySelector("#replayTour"); }));
+    await page.waitForSelector(".collection-list");
+    check("Browse all subjects opens Subjects", await page.evaluate(() => location.hash === "#decks" && document.querySelector(".page-head h1").textContent === "Subjects"));
+    await page.goBack();
+    await page.waitForSelector(".welcome-demo");
+    await page.reload();
+    await page.waitForSelector(".welcome-short");
+    check("returning before studying leads to the subject choices", !await page.locator(".welcome-demo").count() && await page.isVisible("[data-start]"));
+    await page.click("[data-example]");
+    await page.waitForSelector(".welcome-demo");
+    const id = viewport === PHONE ? "astro" : "geo-world";
+    if (viewport === PHONE) {
+      await page.click('[data-sample="' + id + '"]');
+      await page.click("#smpStart");
+    } else await page.click('[data-start="' + id + '"]');
+    await page.waitForSelector("#reveal-btn");
+    check("Start learning adds the chosen subject and deals a real card", await page.evaluate(id =>
+      location.hash === "#study" && JSON.parse(localStorage.folio_v1).active.includes(id), id));
+    await page.evaluate(() => { location.hash = "home"; });
+    await page.waitForSelector(".spark-head");
+    check("the dashboard returns immediately after starting", !await page.locator(".welcome").count());
+    await page.evaluate(() => { location.hash = "settings"; });
+    await page.waitForSelector("#replayTour", { state: "attached" });
+    check("the walkthrough is reachable from Settings", !!(await page.$("#replayTour")));
     await page.close();
   }
 
@@ -138,7 +192,7 @@ const CARD = () => {
     watch(page);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    await page.click("#b-review");
+    await page.click("#welcome-tour");
     await page.waitForTimeout(700);
 
     /* THE WALK IS DONE, NOT DESCRIBED (Sep 2026, on request): six steps wait for the reader to DO the thing
@@ -277,7 +331,7 @@ const CARD = () => {
     watch(page);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    await page.click("#b-review");
+    await page.click("#welcome-tour");
     await page.waitForTimeout(600);
     // a stray tap on a dimmed page must NOT lose the tour — the backdrop deliberately does not dismiss
     await page.mouse.click(40, 40);
@@ -313,8 +367,8 @@ const CARD = () => {
     });
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    check("a reader with study history is not offered a beginners' tour",
-      await page.evaluate(() => !document.querySelector(".tour-offer")));
+    check("a reader with study history keeps the dashboard",
+      await page.evaluate(() => !!document.querySelector(".spark-head") && !document.querySelector(".tour-offer, .welcome")));
     await page.close();
   }
 
@@ -416,23 +470,21 @@ const CARD = () => {
     await page.close();
   }
 
-  /* ================= 5b. where the first-run hero sends a reader ================= */
-  /* Aug 2026, on request: the hero used to pick the first live collection, add it on the reader's behalf
-     and deal them a card; it takes them to the collections to choose their own. Both ends are asserted
-     because they fail in opposite directions and either alone looks deliberate — a hero that still deals
-     a card bypasses the page, and one that never deals a card strands a reader who has just added a
-     collection on the page they came from. */
-  console.log("\n5b. The first-run hero and the dotted box under it");
+  console.log("\n5b. Returning with no study history");
   {
     const page = await browser.newPage({ viewport: DESKTOP });
     watch(page);
+    await page.addInitScript(() => localStorage.setItem("folio_v1", "{}"));
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.waitForTimeout(1300);
+    check("an empty save gets the shorter invitation", await page.isVisible(".welcome-short"));
+    await page.click("#welcome-dashboard");
+    await page.waitForSelector(".spark-head");
     const hero = await page.evaluate(() => {
       const b = document.querySelector(".banner.hero");
       return b ? (b.querySelector(".cta .btn") || {}).textContent : null;
     });
-    check("a first-time reader meets the hero", !!hero, String(hero));
+    check("a reader without decks can still open the full dashboard", !!hero, String(hero));
     // Oct 2026, on request: no "Not sure yet? Try ten cards" line under the hero, and the reading box is a Suggested reading box
     check("...with no \"Not sure yet? Try ten cards\" line under it", await page.evaluate(() => !document.querySelector(".hero-sample") && !document.querySelector("#heroSample")));
     const sug = await page.evaluate(() => { const b = document.querySelector("#b-reading"); return b ? { k: (b.querySelector(".hb-k") || {}).textContent, book: b.dataset.book, suggest: b.dataset.suggest, title: (b.querySelector(".hb-body b") || {}).textContent, empty: !!b.querySelector(".hb-empty") } : null; });
@@ -498,7 +550,7 @@ const CARD = () => {
     await page.waitForTimeout(800);
     const w0 = await page.evaluate(() => document.documentElement.scrollWidth);
     check("the offer does not widen the page", w0 <= 390, w0 + "px");
-    await page.click("#b-review");
+    await page.click("#welcome-tour");
     await page.waitForTimeout(700);
     let off = 0, wide = 0, floating = 0, ringOff = 0, ringHidden = 0, rings = 0;
     for (let i = 0; i < 10; i++) {

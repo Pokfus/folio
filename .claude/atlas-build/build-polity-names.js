@@ -58,9 +58,26 @@ function tableOf(overrides, rowNames, H, places) {
   for (const o of (places || []).slice().sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : a.from - b.from))) { (names[o.id] = names[o.id] || []).push([o.from, o.to, o.name, o.qid]); evidence[o.qid] = o.evidence; }
   for (const o of overrides.slice().sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : a.from - b.from))) { (names[o.id] = names[o.id] || []).push([o.from, o.to, o.name, o.qid]); evidence[o.qid] = o.evidence; }
   const have = new Map(H.entities.map((e) => [e.id, e]));
-  for (const [id, runs] of Object.entries(rowNames.entities)) {
+  // A rowsAt component can have several geometry sources but no change of
+  // authored title (e.g. Sweden). A donor's title can even name a different
+  // state. Record the existing default for an otherwise undated period of
+  // continuous coverage. Leave any partially dated period alone: e.g. the Nguyễn lords
+  // item ends on 1 January 1802. Its 1800–01 run must never include 1802.
+  const runsById = { ...rowNames.entities };
+  for (const [i, e] of H.entities.entries()) {
+    if ((e.sourceNames || []).length < 2 || runsById[e.id]) continue;
+    const runs = [];
+    for (const [entity, a, b] of H.steps) {
+      if (entity !== i) continue;
+      const prev = runs[runs.length - 1];
+      if (prev && a === prev[1] + 1) prev[1] = b;
+      else runs.push([a, b, e.name]);
+    }
+    runsById[e.id] = runs.filter(([a, b]) => !(names[e.id] || []).some(([x, y]) => a <= y && x <= b));
+  }
+  for (const [id, runs] of Object.entries(runsById)) {
     const e = have.get(id); if (!e) throw new Error("polity-row-names.json names " + id + ", which history.bin does not hold: re-run --rows");
-    const known = new Set(e.sourceNames || []); for (const r of runs) if (!known.has(r[2])) throw new Error(`${id}: the row name "${r[2]}" is not one of history.bin's source names (${[...known].join(" | ")}): re-run --rows`);
+    const known = new Set(e.sourceNames || []); for (const r of runs) if (rowNames.entities[id] && !known.has(r[2])) throw new Error(`${id}: the row name "${r[2]}" is not one of history.bin's source names (${[...known].join(" | ")}): re-run --rows`);
     let pieces = runs.map((r) => [r[0], r[1], r[2]]);
     for (const o of overrides.filter((x) => x.id === id)) pieces = pieces.flatMap((p) => (p[1] < o.from || p[0] > o.to ? [p] : [p[0] < o.from ? [p[0], o.from - 1, p[2]] : null, p[1] > o.to ? [o.to + 1, p[1], p[2]] : null].filter(Boolean)));
     names[id] = (names[id] || []).concat(pieces).sort((a, b) => a[0] - b[0]);

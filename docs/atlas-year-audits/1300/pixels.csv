@@ -1,0 +1,977 @@
+frame,semantic_changes,pixels,unequal,max_channel_delta_gt10,maximum,box_ltrb
+Europe-desktop-day-map-1299,,1024000,0,0,0,
+Europe-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Europe-desktop-day-map-1300,labels|steps,1024000,132564,53095,255,137 74 1279 799
+Europe-desktop-day-full-1300,labels|steps,1024000,114882,24377,255,100 76 1279 799
+Europe-desktop-day-personal-1300,,1024000,7332,6667,244,265 206 978 682
+Europe-desktop-day-map-1301,,1024000,0,0,0,
+Europe-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Borders-desktop-day-map-1298,,1024000,78,0,1,160 743 323 778
+Borders-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Borders-desktop-day-map-1299,,1024000,0,0,0,
+Borders-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Borders-desktop-day-map-1300,labels|steps,1024000,105106,10232,255,250 74 761 700
+Borders-desktop-day-full-1300,labels|steps,1024000,105908,10199,255,154 74 761 700
+Borders-desktop-day-personal-1300,,1024000,28952,28143,255,11 361 761 799
+Borders-desktop-day-map-1301,,1024000,0,0,0,
+Borders-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Borders-desktop-day-map-1302,,1024000,0,0,0,
+Borders-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Borders-desktop-day-map-1303,,1024000,0,0,0,
+Borders-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+WalesIreland-desktop-day-map-1299,,1024000,0,0,0,
+WalesIreland-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+WalesIreland-desktop-day-map-1300,labels|steps,1024000,32673,5850,223,473 74 885 513
+WalesIreland-desktop-day-full-1300,labels|steps,1024000,34367,7081,230,154 74 914 492
+WalesIreland-desktop-day-map-1301,,1024000,0,0,0,
+WalesIreland-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Iberia-desktop-day-map-1299,,1024000,0,0,0,
+Iberia-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Iberia-desktop-day-map-1300,labels|pick|stack|steps,1024000,211818,21891,243,388 133 1279 799
+Iberia-desktop-day-full-1300,labels|pick|stack|steps,1024000,214436,18987,238,154 142 1279 799
+Iberia-desktop-day-map-1301,,1024000,0,0,0,
+Iberia-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Atlantic-desktop-day-map-1299,,1024000,0,0,0,
+Atlantic-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Atlantic-desktop-day-map-1300,labels|steps,1024000,25301,7550,255,861 74 1279 240
+Atlantic-desktop-day-full-1300,labels|steps,1024000,25243,7144,230,154 74 1279 240
+Atlantic-desktop-day-map-1301,,1024000,0,0,0,
+Atlantic-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Gascony-desktop-day-map-1298,,1024000,78,0,1,160 743 323 778
+Gascony-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Gascony-desktop-day-map-1299,,1024000,0,0,0,
+Gascony-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Gascony-desktop-day-map-1300,labels|steps,1024000,32294,5171,255,0 118 1087 799
+Gascony-desktop-day-full-1300,steps,1024000,32123,3291,255,0 118 1087 799
+Gascony-desktop-day-map-1301,,1024000,0,0,0,
+Gascony-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Gascony-desktop-day-map-1302,,1024000,0,0,0,
+Gascony-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Gascony-desktop-day-map-1303,,1024000,0,0,0,
+Gascony-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Channel-desktop-day-map-1299,,1024000,0,0,0,
+Channel-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Channel-desktop-day-map-1300,steps,1024000,0,0,0,
+Channel-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Channel-desktop-day-map-1301,,1024000,0,0,0,
+Channel-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Empire-desktop-day-map-1299,,1024000,0,0,0,
+Empire-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Empire-desktop-day-map-1300,labels|steps,1024000,48665,17686,253,0 74 1187 799
+Empire-desktop-day-full-1300,labels|steps,1024000,44473,11564,255,0 74 1187 799
+Empire-desktop-day-map-1301,,1024000,0,0,0,
+Empire-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Lombardy-desktop-day-map-1299,,1024000,0,0,0,
+Lombardy-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Lombardy-desktop-day-map-1300,steps,1024000,4145,1674,249,743 534 1004 799
+Lombardy-desktop-day-full-1300,steps,1024000,4186,1540,230,154 189 1004 799
+Lombardy-desktop-day-map-1301,,1024000,0,0,0,
+Lombardy-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Rome-desktop-day-map-1299,,1024000,0,0,0,
+Rome-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Rome-desktop-day-map-1300,labels|steps,1024000,194631,6159,240,669 78 1279 799
+Rome-desktop-day-full-1300,labels|steps,1024000,194914,4781,230,154 78 1279 799
+Rome-desktop-day-map-1301,,1024000,0,0,0,
+Rome-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Sicily-desktop-day-map-1298,,1024000,0,0,0,
+Sicily-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Sicily-desktop-day-map-1299,,1024000,0,0,0,
+Sicily-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Sicily-desktop-day-map-1300,labels|steps,1024000,117697,6007,237,0 74 925 799
+Sicily-desktop-day-full-1300,labels|steps,1024000,118311,5466,230,0 74 925 799
+Sicily-desktop-day-map-1301,,1024000,0,0,0,
+Sicily-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Sicily-desktop-day-map-1302,,1024000,0,0,0,
+Sicily-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Sicily-desktop-day-map-1303,,1024000,0,0,0,
+Sicily-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Aegean-desktop-day-map-1299,,1024000,0,0,0,
+Aegean-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Aegean-desktop-day-map-1300,labels|steps,1024000,160088,10306,255,0 74 1279 697
+Aegean-desktop-day-full-1300,labels|stack|steps,1024000,159737,12880,255,0 74 1279 697
+Aegean-desktop-day-personal-1300,,1024000,2545,2289,255,675 267 902 554
+Aegean-desktop-day-map-1301,,1024000,0,0,0,
+Aegean-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Crimea-desktop-day-map-1299,,1024000,0,0,0,
+Crimea-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Crimea-desktop-day-map-1300,steps,1024000,1930,10,13,564 779 1279 799
+Crimea-desktop-day-full-1300,steps,1024000,2067,130,230,154 189 1279 799
+Crimea-desktop-day-map-1301,,1024000,0,0,0,
+Crimea-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Baltic-desktop-day-map-1299,,1024000,78,0,1,160 743 323 778
+Baltic-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Baltic-desktop-day-map-1300,labels|steps,1024000,45304,22050,255,1 183 1171 799
+Baltic-desktop-day-full-1300,labels|steps,1024000,42736,17240,255,1 111 1268 799
+Baltic-desktop-day-map-1301,,1024000,0,0,0,
+Baltic-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Crowns-desktop-day-map-1298,,1024000,0,0,0,
+Crowns-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Crowns-desktop-day-map-1299,,1024000,0,0,0,
+Crowns-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Crowns-desktop-day-map-1300,labels|pick|stack|steps,1024000,53775,10725,255,335 74 965 530
+Crowns-desktop-day-full-1300,labels|pick|stack|steps,1024000,54390,9697,230,154 74 965 555
+Crowns-desktop-day-map-1301,,1024000,0,0,0,
+Crowns-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Crowns-desktop-day-map-1302,,1024000,0,0,0,
+Crowns-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Crowns-desktop-day-map-1303,,1024000,0,0,0,
+Crowns-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Rus-desktop-day-map-1299,,1024000,0,0,0,
+Rus-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Rus-desktop-day-map-1300,labels|steps,1024000,47070,15849,252,33 120 937 697
+Rus-desktop-day-full-1300,labels|steps,1024000,49320,15807,230,33 189 1111 697
+Rus-desktop-day-map-1301,,1024000,0,0,0,
+Rus-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Steppe-desktop-day-map-1298,,1024000,0,0,0,
+Steppe-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Steppe-desktop-day-map-1299,,1024000,0,0,0,
+Steppe-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Steppe-desktop-day-map-1300,labels|steps,1024000,180401,39356,255,0 80 1279 799
+Steppe-desktop-day-full-1300,labels|steps,1024000,170005,23170,230,0 76 1279 799
+Steppe-desktop-day-map-1301,,1024000,0,0,0,
+Steppe-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Steppe-desktop-day-map-1302,,1024000,0,0,0,
+Steppe-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Steppe-desktop-day-map-1303,,1024000,0,0,0,
+Steppe-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Bithynia-desktop-day-map-1298,,1024000,0,0,0,
+Bithynia-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Bithynia-desktop-day-map-1299,,1024000,0,0,0,
+Bithynia-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Bithynia-desktop-day-map-1300,labels|steps,1024000,243357,5904,183,378 74 1279 799
+Bithynia-desktop-day-full-1300,labels|steps,1024000,243494,5850,230,154 74 1279 799
+Bithynia-desktop-day-personal-1300,,1024000,4965,4605,183,0 527 502 799
+Bithynia-desktop-day-map-1301,,1024000,0,0,0,
+Bithynia-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Bithynia-desktop-day-map-1302,,1024000,0,0,0,
+Bithynia-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Bithynia-desktop-day-map-1303,,1024000,0,0,0,
+Bithynia-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Cilicia-desktop-day-map-1299,,1024000,0,0,0,
+Cilicia-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Cilicia-desktop-day-map-1300,labels|pick|stack|steps,1024000,550610,13218,246,0 74 1279 799
+Cilicia-desktop-day-full-1300,labels|pick|stack|steps,1024000,539498,12782,230,0 74 1279 799
+Cilicia-desktop-day-map-1301,,1024000,0,0,0,
+Cilicia-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Homs-desktop-day-map-1299,,1024000,0,0,0,
+Homs-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Homs-desktop-day-map-1300,labels|steps,1024000,134118,9606,228,0 74 1279 542
+Homs-desktop-day-full-1300,labels|steps,1024000,135444,9203,230,0 74 1279 530
+Homs-desktop-day-map-1301,,1024000,0,0,0,
+Homs-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Damascus-desktop-day-map-1298,,1024000,0,0,0,
+Damascus-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Damascus-desktop-day-map-1299,,1024000,0,0,0,
+Damascus-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Damascus-desktop-day-map-1300,steps,1024000,0,0,0,
+Damascus-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Damascus-desktop-day-map-1301,,1024000,0,0,0,
+Damascus-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Damascus-desktop-day-map-1302,,1024000,0,0,0,
+Damascus-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Damascus-desktop-day-map-1303,,1024000,0,0,0,
+Damascus-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+AcreRuad-desktop-day-map-1299,,1024000,0,0,0,
+AcreRuad-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+AcreRuad-desktop-day-map-1300,labels|steps,1024000,27412,2471,242,101 75 494 305
+AcreRuad-desktop-day-full-1300,steps,1024000,18672,425,230,108 75 494 305
+AcreRuad-desktop-day-map-1301,,1024000,0,0,0,
+AcreRuad-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Ruad-desktop-day-map-1298,,1024000,0,0,0,
+Ruad-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Ruad-desktop-day-map-1299,,1024000,0,0,0,
+Ruad-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Ruad-desktop-day-map-1300,steps,1024000,0,0,0,
+Ruad-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Ruad-desktop-day-map-1301,,1024000,0,0,0,
+Ruad-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Ruad-desktop-day-map-1302,,1024000,0,0,0,
+Ruad-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Ruad-desktop-day-map-1303,,1024000,0,0,0,
+Ruad-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Cyprus-desktop-day-map-1299,,1024000,0,0,0,
+Cyprus-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Cyprus-desktop-day-map-1300,labels|pick|stack|steps,1024000,76599,6959,252,0 74 892 542
+Cyprus-desktop-day-full-1300,labels|pick|stack|steps,1024000,77390,6510,230,0 74 892 542
+Cyprus-desktop-day-map-1301,,1024000,0,0,0,
+Cyprus-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Caucasus-desktop-day-map-1299,,1024000,0,0,0,
+Caucasus-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Caucasus-desktop-day-map-1300,labels|pick|stack|steps,1024000,410154,29840,255,0 135 1279 799
+Caucasus-desktop-day-full-1300,labels|pick|stack|steps,1024000,408926,19824,254,0 135 1279 799
+Caucasus-desktop-day-map-1301,,1024000,0,0,0,
+Caucasus-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Samarkand-desktop-day-map-1299,,1024000,0,0,0,
+Samarkand-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Samarkand-desktop-day-map-1300,labels|pick|stack|steps,1024000,605136,31651,255,0 74 1279 799
+Samarkand-desktop-day-full-1300,labels|pick|stack|steps,1024000,616163,31901,230,0 74 1279 799
+Samarkand-desktop-day-map-1301,,1024000,0,0,0,
+Samarkand-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Delhi-desktop-day-map-1298,,1024000,0,0,0,
+Delhi-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Delhi-desktop-day-map-1299,,1024000,0,0,0,
+Delhi-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Delhi-desktop-day-map-1300,labels|steps,1024000,99975,6294,249,0 74 1273 799
+Delhi-desktop-day-full-1300,labels|steps,1024000,88726,6253,249,0 74 1273 799
+Delhi-desktop-day-personal-1300,,1024000,4313,3884,249,140 85 1237 545
+Delhi-desktop-day-map-1301,,1024000,0,0,0,
+Delhi-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Delhi-desktop-day-map-1302,,1024000,0,0,0,
+Delhi-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Delhi-desktop-day-map-1303,,1024000,0,0,0,
+Delhi-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Gujarat-desktop-day-map-1299,,1024000,0,0,0,
+Gujarat-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Gujarat-desktop-day-map-1300,labels|steps,1024000,101048,3217,212,0 74 1279 799
+Gujarat-desktop-day-full-1300,labels|steps,1024000,98390,3113,230,0 74 1279 799
+Gujarat-desktop-day-map-1301,,1024000,0,0,0,
+Gujarat-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Deccan-desktop-day-map-1299,,1024000,0,0,0,
+Deccan-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Deccan-desktop-day-map-1300,labels|pick|stack|steps,1024000,331787,19619,227,386 74 1221 799
+Deccan-desktop-day-full-1300,labels|pick|stack|steps,1024000,336173,18860,230,154 74 1221 799
+Deccan-desktop-day-map-1301,,1024000,0,0,0,
+Deccan-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Tamil-desktop-day-map-1299,,1024000,0,0,0,
+Tamil-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Tamil-desktop-day-map-1300,labels|pick|stack|steps,1024000,283067,8525,233,241 74 910 705
+Tamil-desktop-day-full-1300,labels|pick|stack|steps,1024000,283409,8122,230,154 74 910 705
+Tamil-desktop-day-map-1301,,1024000,0,0,0,
+Tamil-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Malabar-desktop-day-map-1299,,1024000,0,0,0,
+Malabar-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Malabar-desktop-day-map-1300,labels|pick|stack|steps,1024000,323936,6519,212,469 74 1195 799
+Malabar-desktop-day-full-1300,labels|pick|stack|steps,1024000,326515,6351,230,154 74 1195 799
+Malabar-desktop-day-map-1301,,1024000,0,0,0,
+Malabar-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Lanka-desktop-day-map-1299,,1024000,0,0,0,
+Lanka-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Lanka-desktop-day-map-1300,labels|steps,1024000,59500,1810,211,0 74 466 378
+Lanka-desktop-day-full-1300,steps,1024000,47356,226,230,0 74 466 378
+Lanka-desktop-day-map-1301,,1024000,0,0,0,
+Lanka-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Malacca-desktop-day-map-1299,,1024000,78,0,1,160 743 323 778
+Malacca-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Malacca-desktop-day-map-1300,labels|steps,1024000,144356,2364,177,168 318 931 799
+Malacca-desktop-day-full-1300,labels|steps,1024000,144493,2391,230,154 189 931 799
+Malacca-desktop-day-personal-1300,,1024000,0,0,0,
+Malacca-desktop-day-map-1301,,1024000,0,0,0,
+Malacca-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Myinsaing-desktop-day-map-1298,,1024000,0,0,0,
+Myinsaing-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Myinsaing-desktop-day-map-1299,,1024000,0,0,0,
+Myinsaing-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Myinsaing-desktop-day-map-1300,labels|pick|stack|steps,1024000,255280,13995,252,449 155 1279 799
+Myinsaing-desktop-day-full-1300,labels|pick|stack|steps,1024000,257353,13859,230,154 155 1279 799
+Myinsaing-desktop-day-map-1301,,1024000,0,0,0,
+Myinsaing-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Myinsaing-desktop-day-map-1302,,1024000,0,0,0,
+Myinsaing-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Myinsaing-desktop-day-map-1303,,1024000,0,0,0,
+Myinsaing-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Indochina-desktop-day-map-1299,,1024000,0,0,0,
+Indochina-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Indochina-desktop-day-map-1300,labels|steps,1024000,94110,17378,255,0 125 1004 705
+Indochina-desktop-day-full-1300,labels|steps,1024000,92994,16583,255,0 135 946 705
+Indochina-desktop-day-map-1301,,1024000,0,0,0,
+Indochina-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Indies-desktop-day-map-1299,,1024000,78,0,1,160 743 323 778
+Indies-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Indies-desktop-day-map-1300,labels|steps,1024000,27845,3675,255,136 74 522 580
+Indies-desktop-day-full-1300,labels|steps,1024000,28196,3472,230,136 74 570 580
+Indies-desktop-day-map-1301,,1024000,0,0,0,
+Indies-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Goryeo-desktop-day-map-1298,,1024000,78,0,1,160 743 323 778
+Goryeo-desktop-day-full-1298,,1024000,137,120,230,154 189 171 200
+Goryeo-desktop-day-map-1299,,1024000,0,0,0,
+Goryeo-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Goryeo-desktop-day-map-1300,steps,1024000,0,0,0,
+Goryeo-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Goryeo-desktop-day-personal-1300,,1024000,0,0,0,
+Goryeo-desktop-day-map-1301,,1024000,0,0,0,
+Goryeo-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Goryeo-desktop-day-map-1302,,1024000,0,0,0,
+Goryeo-desktop-day-full-1302,,1024000,137,120,230,154 189 171 200
+Goryeo-desktop-day-map-1303,,1024000,0,0,0,
+Goryeo-desktop-day-full-1303,,1024000,137,120,230,154 189 171 200
+Japan-desktop-day-map-1299,,1024000,0,0,0,
+Japan-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Japan-desktop-day-map-1300,steps,1024000,0,0,0,
+Japan-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Japan-desktop-day-map-1301,,1024000,0,0,0,
+Japan-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Okinawa-desktop-day-map-1299,,1024000,0,0,0,
+Okinawa-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Okinawa-desktop-day-map-1300,steps,1024000,0,0,0,
+Okinawa-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Okinawa-desktop-day-map-1301,,1024000,0,0,0,
+Okinawa-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Caribbean-desktop-day-map-1299,,1024000,0,0,0,
+Caribbean-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Caribbean-desktop-day-map-1300,steps,1024000,13084,12862,175,12 670 1260 778
+Caribbean-desktop-day-full-1300,steps,1024000,13221,12982,230,12 189 1260 778
+Caribbean-desktop-day-map-1301,,1024000,0,0,0,
+Caribbean-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Mexico-desktop-day-map-1299,,1024000,0,0,0,
+Mexico-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Mexico-desktop-day-map-1300,steps,1024000,0,0,0,
+Mexico-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Mexico-desktop-day-map-1301,,1024000,0,0,0,
+Mexico-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Andes-desktop-day-map-1299,,1024000,0,0,0,
+Andes-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Andes-desktop-day-map-1300,labels|steps,1024000,15410,14694,163,12 271 1260 778
+Andes-desktop-day-full-1300,labels|steps,1024000,15526,14651,230,12 189 1260 778
+Andes-desktop-day-map-1301,,1024000,0,0,0,
+Andes-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Brazil-desktop-day-map-1299,,1024000,18,0,1,1266 713 1267 780
+Brazil-desktop-day-full-1299,,1024000,155,120,230,154 189 1267 780
+Brazil-desktop-day-map-1300,steps,1024000,18,0,1,1266 713 1267 780
+Brazil-desktop-day-full-1300,steps,1024000,155,120,230,154 189 1267 780
+Brazil-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Brazil-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Sahel-desktop-day-map-1299,,1024000,17,0,1,1266 713 1267 780
+Sahel-desktop-day-full-1299,,1024000,154,120,230,154 189 1267 780
+Sahel-desktop-day-map-1300,steps,1024000,17,0,1,1266 713 1267 780
+Sahel-desktop-day-full-1300,steps,1024000,154,120,230,154 189 1267 780
+Sahel-desktop-day-map-1301,,1024000,17,0,1,1266 713 1267 780
+Sahel-desktop-day-full-1301,,1024000,154,120,230,154 189 1267 780
+Tlemcen-desktop-day-map-1299,,1024000,17,0,1,1266 713 1267 780
+Tlemcen-desktop-day-full-1299,,1024000,154,120,230,154 189 1267 780
+Tlemcen-desktop-day-map-1300,labels|pick|stack|steps,1024000,235182,7119,254,0 74 1279 780
+Tlemcen-desktop-day-full-1300,labels|pick|stack|steps,1024000,230280,5498,230,0 74 1279 780
+Tlemcen-desktop-day-map-1301,,1024000,17,0,1,1266 713 1267 780
+Tlemcen-desktop-day-full-1301,,1024000,154,120,230,154 189 1267 780
+Nile-desktop-day-map-1299,,1024000,18,0,1,1266 713 1267 780
+Nile-desktop-day-full-1299,,1024000,155,120,230,154 189 1267 780
+Nile-desktop-day-map-1300,labels|steps,1024000,17180,2709,255,419 74 1279 780
+Nile-desktop-day-full-1300,labels|steps,1024000,17891,2706,230,154 74 1279 780
+Nile-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Nile-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Swahili-desktop-day-map-1299,,1024000,18,0,1,1266 713 1267 780
+Swahili-desktop-day-full-1299,,1024000,155,120,230,154 189 1267 780
+Swahili-desktop-day-map-1300,steps,1024000,18,0,1,1266 713 1267 780
+Swahili-desktop-day-full-1300,steps,1024000,155,120,230,154 189 1267 780
+Swahili-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Swahili-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Cape-desktop-day-map-1299,,1024000,0,0,0,
+Cape-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Cape-desktop-day-map-1300,steps,1024000,0,0,0,
+Cape-desktop-day-full-1300,steps,1024000,137,120,230,154 189 171 200
+Cape-desktop-day-map-1301,,1024000,0,0,0,
+Cape-desktop-day-full-1301,,1024000,137,120,230,154 189 171 200
+Greenland-desktop-day-map-1299,,1024000,78,0,1,160 743 323 778
+Greenland-desktop-day-full-1299,,1024000,137,120,230,154 189 171 200
+Greenland-desktop-day-map-1300,labels|steps,1024000,15927,15472,245,12 605 1260 778
+Greenland-desktop-day-full-1300,labels|steps,1024000,16026,15326,230,12 189 1260 778
+Greenland-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Greenland-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Pacific-desktop-day-map-1299,,1024000,18,0,1,1266 713 1267 780
+Pacific-desktop-day-full-1299,,1024000,155,120,230,154 189 1267 780
+Pacific-desktop-day-map-1300,steps,1024000,18,0,1,1266 713 1267 780
+Pacific-desktop-day-full-1300,steps,1024000,155,120,230,154 189 1267 780
+Pacific-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Pacific-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Dadu-desktop-day-map-1299,,1024000,94,0,1,160 713 1267 780
+Dadu-desktop-day-full-1299,,1024000,153,120,230,154 189 1267 780
+Dadu-desktop-day-map-1300,steps,1024000,16,0,1,1266 713 1267 780
+Dadu-desktop-day-full-1300,steps,1024000,153,120,230,154 189 1267 780
+Dadu-desktop-day-map-1301,,1024000,16,0,1,1266 713 1267 780
+Dadu-desktop-day-full-1301,,1024000,153,120,230,154 189 1267 780
+Tartary-desktop-day-map-1299,,1024000,535,326,194,160 686 1267 780
+Tartary-desktop-day-full-1299,,1024000,233,120,230,154 189 1267 780
+Tartary-desktop-day-map-1300,labels|pick|stack|steps,1024000,228628,19625,255,0 283 1267 799
+Tartary-desktop-day-full-1300,labels|pick|stack|steps,1024000,234596,19671,230,0 189 1267 799
+Tartary-desktop-day-map-1301,,1024000,457,326,194,353 686 1267 780
+Tartary-desktop-day-full-1301,,1024000,233,120,230,154 189 1267 780
+Acre-desktop-day-map-1299,,1024000,16,0,1,1266 713 1267 780
+Acre-desktop-day-full-1299,,1024000,153,120,230,154 189 1267 780
+Acre-desktop-day-map-1300,steps,1024000,16,0,1,1266 713 1267 780
+Acre-desktop-day-full-1300,steps,1024000,153,120,230,154 189 1267 780
+Acre-desktop-day-map-1301,,1024000,16,0,1,1266 713 1267 780
+Acre-desktop-day-full-1301,,1024000,153,120,230,154 189 1267 780
+Baghdad-desktop-day-map-1299,,1024000,96,0,1,160 713 1267 780
+Baghdad-desktop-day-full-1299,,1024000,155,120,230,154 189 1267 780
+Baghdad-desktop-day-map-1300,labels|pick|stack|steps,1024000,467545,13180,255,0 74 1279 799
+Baghdad-desktop-day-full-1300,labels|pick|stack|steps,1024000,464779,7709,230,0 74 1279 799
+Baghdad-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Baghdad-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Norway-desktop-day-map-1299,,1024000,94,0,1,160 713 1267 780
+Norway-desktop-day-full-1299,,1024000,153,120,230,154 189 1267 780
+Norway-desktop-day-map-1300,labels|steps,1024000,21194,4754,253,303 561 1267 780
+Norway-desktop-day-full-1300,labels|steps,1024000,22143,4626,230,154 189 1267 780
+Norway-desktop-day-map-1301,,1024000,16,0,1,1266 713 1267 780
+Norway-desktop-day-full-1301,,1024000,153,120,230,154 189 1267 780
+Philippines-desktop-day-map-1299,,1024000,18,0,1,1266 713 1267 780
+Philippines-desktop-day-full-1299,,1024000,155,120,230,154 189 1267 780
+Philippines-desktop-day-map-1300,steps,1024000,18,0,1,1266 713 1267 780
+Philippines-desktop-day-full-1300,steps,1024000,155,120,230,154 189 1267 780
+Philippines-desktop-day-map-1301,,1024000,18,0,1,1266 713 1267 780
+Philippines-desktop-day-full-1301,,1024000,155,120,230,154 189 1267 780
+Bengal-desktop-day-map-1299,,1024000,95,0,1,160 713 1267 780
+Bengal-desktop-day-full-1299,,1024000,154,120,230,154 189 1267 780
+Bengal-desktop-day-map-1300,labels|steps,1024000,169536,11009,244,0 195 1279 799
+Bengal-desktop-day-full-1300,labels|steps,1024000,171246,10771,230,0 189 1279 799
+Bengal-desktop-day-map-1301,,1024000,17,0,1,1266 713 1267 780
+Bengal-desktop-day-full-1301,,1024000,154,120,230,154 189 1267 780
+Bursa-desktop-day-map-1299,,1024000,15,0,1,1266 713 1267 780
+Bursa-desktop-day-full-1299,,1024000,152,120,230,154 189 1267 780
+Bursa-desktop-day-map-1300,labels|steps,1024000,20074,1043,187,1027 519 1279 799
+Bursa-desktop-day-full-1300,labels|steps,1024000,20211,1093,230,154 189 1279 799
+Bursa-desktop-day-map-1301,,1024000,15,0,1,1266 713 1267 780
+Bursa-desktop-day-full-1301,,1024000,152,120,230,154 189 1267 780
+Flanders-desktop-day-map-1298,,1024000,17,0,1,1266 713 1267 780
+Flanders-desktop-day-full-1298,,1024000,154,120,230,154 189 1267 780
+Flanders-desktop-day-map-1299,,1024000,17,0,1,1266 713 1267 780
+Flanders-desktop-day-full-1299,,1024000,154,120,230,154 189 1267 780
+Flanders-desktop-day-map-1300,steps,1024000,17,0,1,1266 713 1267 780
+Flanders-desktop-day-full-1300,steps,1024000,154,120,230,154 189 1267 780
+Flanders-desktop-day-map-1301,,1024000,17,0,1,1266 713 1267 780
+Flanders-desktop-day-full-1301,,1024000,154,120,230,154 189 1267 780
+Flanders-desktop-day-map-1302,,1024000,17,0,1,1266 713 1267 780
+Flanders-desktop-day-full-1302,,1024000,154,120,230,154 189 1267 780
+Flanders-desktop-day-map-1303,,1024000,17,0,1,1266 713 1267 780
+Flanders-desktop-day-full-1303,,1024000,154,120,230,154 189 1267 780
+Buda-desktop-day-map-1298,,1024000,17,0,1,1266 713 1267 780
+Buda-desktop-day-full-1298,,1024000,154,120,230,154 189 1267 780
+Buda-desktop-day-map-1299,,1024000,17,0,1,1266 713 1267 780
+Buda-desktop-day-full-1299,,1024000,154,120,230,154 189 1267 780
+Buda-desktop-day-map-1300,labels|steps,1024000,39878,3598,189,0 74 1267 780
+Buda-desktop-day-full-1300,labels|steps,1024000,35951,3013,230,0 74 1267 780
+Buda-desktop-day-map-1301,,1024000,17,0,1,1266 713 1267 780
+Buda-desktop-day-full-1301,,1024000,154,120,230,154 189 1267 780
+Buda-desktop-day-map-1302,,1024000,17,0,1,1266 713 1267 780
+Buda-desktop-day-full-1302,,1024000,154,120,230,154 189 1267 780
+Buda-desktop-day-map-1303,,1024000,17,0,1,1266 713 1267 780
+Buda-desktop-day-full-1303,,1024000,154,120,230,154 189 1267 780
+Aegean-desktop-dark-map-1300,labels|steps,1024000,160549,156240,232,0 74 1279 697
+Aegean-desktop-dark-full-1300,labels|stack|steps,1024000,160815,156228,232,0 74 1279 697
+Europe-phone-day-map-1299,,329160,0,0,0,
+Europe-phone-day-full-1299,,329160,0,0,0,
+Europe-phone-day-map-1300,labels|steps,329160,21507,8779,255,0 142 389 785
+Europe-phone-day-full-1300,labels|steps,329160,15801,2400,97,0 142 389 785
+Europe-phone-day-personal-1300,,329160,10,0,1,330 763 362 764
+Europe-phone-day-map-1301,,329160,10,0,1,330 763 362 764
+Europe-phone-day-full-1301,,329160,0,0,0,
+Borders-phone-day-map-1299,,329160,0,0,0,
+Borders-phone-day-full-1299,,329160,0,0,0,
+Borders-phone-day-map-1300,labels|steps,329160,95938,7690,255,0 0 293 654
+Borders-phone-day-full-1300,labels|steps,329160,96633,7656,255,0 0 293 654
+Borders-phone-day-personal-1300,,329160,2019,1897,255,87 317 258 654
+Borders-phone-day-map-1301,,329160,0,0,0,
+Borders-phone-day-full-1301,,329160,0,0,0,
+WalesIreland-phone-day-map-1299,,329160,0,0,0,
+WalesIreland-phone-day-full-1299,,329160,0,0,0,
+WalesIreland-phone-day-map-1300,labels|steps,329160,36428,8241,255,58 0 389 501
+WalesIreland-phone-day-full-1300,labels|steps,329160,33758,5447,238,58 0 389 491
+WalesIreland-phone-day-map-1301,,329160,0,0,0,
+WalesIreland-phone-day-full-1301,,329160,0,0,0,
+Iberia-phone-day-map-1299,,329160,0,0,0,
+Iberia-phone-day-full-1299,,329160,10,0,1,330 763 362 764
+Iberia-phone-day-map-1300,labels|pick|stack|steps,329160,145017,14919,248,0 8 389 764
+Iberia-phone-day-full-1300,labels|pick|stack|steps,329160,147514,12760,196,0 8 389 764
+Iberia-phone-day-map-1301,,329160,0,0,0,
+Iberia-phone-day-full-1301,,329160,0,0,0,
+Atlantic-phone-day-map-1299,,329160,0,0,0,
+Atlantic-phone-day-full-1299,,329160,0,0,0,
+Atlantic-phone-day-map-1300,steps,329160,0,0,0,
+Atlantic-phone-day-full-1300,steps,329160,0,0,0,
+Atlantic-phone-day-map-1301,,329160,0,0,0,
+Atlantic-phone-day-full-1301,,329160,0,0,0,
+Gascony-phone-day-map-1299,,329160,0,0,0,
+Gascony-phone-day-full-1299,,329160,0,0,0,
+Gascony-phone-day-map-1300,labels|steps,329160,10947,6034,182,0 165 389 785
+Gascony-phone-day-full-1300,labels|steps,329160,9737,4811,182,0 165 389 785
+Gascony-phone-day-map-1301,,329160,0,0,0,
+Gascony-phone-day-full-1301,,329160,0,0,0,
+Channel-phone-day-map-1299,,329160,0,0,0,
+Channel-phone-day-full-1299,,329160,0,0,0,
+Channel-phone-day-map-1300,steps,329160,0,0,0,
+Channel-phone-day-full-1300,steps,329160,0,0,0,
+Channel-phone-day-map-1301,,329160,0,0,0,
+Channel-phone-day-full-1301,,329160,0,0,0,
+Empire-phone-day-map-1299,,329160,0,0,0,
+Empire-phone-day-full-1299,,329160,0,0,0,
+Empire-phone-day-map-1300,labels|steps,329160,14417,4767,222,217 209 389 785
+Empire-phone-day-full-1300,labels|steps,329160,12758,2176,90,258 209 389 785
+Empire-phone-day-map-1301,,329160,0,0,0,
+Empire-phone-day-full-1301,,329160,0,0,0,
+Lombardy-phone-day-map-1299,,329160,0,0,0,
+Lombardy-phone-day-full-1299,,329160,0,0,0,
+Lombardy-phone-day-map-1300,steps,329160,3466,2355,183,333 558 389 760
+Lombardy-phone-day-full-1300,labels|steps,329160,2049,974,58,301 552 389 760
+Lombardy-phone-day-map-1301,,329160,0,0,0,
+Lombardy-phone-day-full-1301,,329160,0,0,0,
+Rome-phone-day-map-1299,,329160,0,0,0,
+Rome-phone-day-full-1299,,329160,0,0,0,
+Rome-phone-day-map-1300,labels|steps,329160,21461,4711,228,140 124 389 376
+Rome-phone-day-full-1300,labels|steps,329160,20796,3961,100,154 124 389 363
+Rome-phone-day-map-1301,,329160,0,0,0,
+Rome-phone-day-full-1301,,329160,0,0,0,
+Sicily-phone-day-map-1299,,329160,0,0,0,
+Sicily-phone-day-full-1299,,329160,0,0,0,
+Sicily-phone-day-map-1300,labels|steps,329160,83932,5417,212,0 0 389 621
+Sicily-phone-day-full-1300,labels|steps,329160,83006,3205,63,0 0 389 621
+Sicily-phone-day-map-1301,,329160,0,0,0,
+Sicily-phone-day-full-1301,,329160,0,0,0,
+Aegean-phone-day-map-1299,,329160,0,0,0,
+Aegean-phone-day-full-1299,,329160,0,0,0,
+Aegean-phone-day-map-1300,steps,329160,2710,2136,255,123 92 389 510
+Aegean-phone-day-full-1300,labels|stack|steps,329160,4246,3446,255,123 92 389 510
+Aegean-phone-day-personal-1300,,329160,2857,2562,255,123 92 385 510
+Aegean-phone-day-map-1301,,329160,0,0,0,
+Aegean-phone-day-full-1301,,329160,0,0,0,
+Crimea-phone-day-map-1299,,329160,0,0,0,
+Crimea-phone-day-full-1299,,329160,0,0,0,
+Crimea-phone-day-map-1300,steps,329160,2630,5,14,109 774 372 785
+Crimea-phone-day-full-1300,steps,329160,2630,5,14,109 774 372 785
+Crimea-phone-day-map-1301,,329160,0,0,0,
+Crimea-phone-day-full-1301,,329160,0,0,0,
+Baltic-phone-day-map-1299,,329160,0,0,0,
+Baltic-phone-day-full-1299,,329160,0,0,0,
+Baltic-phone-day-map-1300,labels|steps,329160,15643,4023,250,84 448 389 780
+Baltic-phone-day-full-1300,labels|steps,329160,16099,4291,87,84 428 389 780
+Baltic-phone-day-map-1301,,329160,0,0,0,
+Baltic-phone-day-full-1301,,329160,0,0,0,
+Crowns-phone-day-map-1299,,329160,0,0,0,
+Crowns-phone-day-full-1299,,329160,0,0,0,
+Crowns-phone-day-map-1300,labels|pick|stack|steps,329160,29652,3053,235,0 0 389 486
+Crowns-phone-day-full-1300,labels|pick|stack|steps,329160,29968,3092,95,0 0 389 486
+Crowns-phone-day-map-1301,,329160,0,0,0,
+Crowns-phone-day-full-1301,,329160,0,0,0,
+Rus-phone-day-map-1299,,329160,0,0,0,
+Rus-phone-day-full-1299,,329160,0,0,0,
+Rus-phone-day-map-1300,labels|steps,329160,18865,13217,255,0 61 389 576
+Rus-phone-day-full-1300,labels|steps,329160,16585,10492,98,0 179 389 576
+Rus-phone-day-map-1301,,329160,0,0,0,
+Rus-phone-day-full-1301,,329160,0,0,0,
+Steppe-phone-day-map-1299,,329160,86,0,1,138 721 318 764
+Steppe-phone-day-full-1299,,329160,0,0,0,
+Steppe-phone-day-map-1300,labels|steps,329160,36563,6043,253,0 83 389 785
+Steppe-phone-day-full-1300,labels|steps,329160,34447,4016,97,0 82 389 785
+Steppe-phone-day-map-1301,,329160,0,0,0,
+Steppe-phone-day-full-1301,,329160,0,0,0,
+Bithynia-phone-day-map-1299,,329160,0,0,0,
+Bithynia-phone-day-full-1299,,329160,0,0,0,
+Bithynia-phone-day-map-1300,labels|steps,329160,46366,3123,246,125 300 389 785
+Bithynia-phone-day-full-1300,labels|steps,329160,46456,3259,255,171 278 389 785
+Bithynia-phone-day-personal-1300,,329160,2245,1847,246,125 300 256 368
+Bithynia-phone-day-map-1301,,329160,0,0,0,
+Bithynia-phone-day-full-1301,,329160,0,0,0,
+Cilicia-phone-day-map-1299,,329160,0,0,0,
+Cilicia-phone-day-full-1299,,329160,0,0,0,
+Cilicia-phone-day-map-1300,labels|pick|stack|steps,329160,173390,6872,248,0 0 389 732
+Cilicia-phone-day-full-1300,labels|pick|stack|steps,329160,173379,6491,64,0 0 389 732
+Cilicia-phone-day-map-1301,,329160,0,0,0,
+Cilicia-phone-day-full-1301,,329160,0,0,0,
+Homs-phone-day-map-1299,,329160,0,0,0,
+Homs-phone-day-full-1299,,329160,0,0,0,
+Homs-phone-day-map-1300,labels|steps,329160,14986,5855,255,0 0 389 458
+Homs-phone-day-full-1300,labels|steps,329160,16391,5381,65,0 0 389 458
+Homs-phone-day-map-1301,,329160,0,0,0,
+Homs-phone-day-full-1301,,329160,0,0,0,
+Damascus-phone-day-map-1299,,329160,0,0,0,
+Damascus-phone-day-full-1299,,329160,0,0,0,
+Damascus-phone-day-map-1300,steps,329160,0,0,0,
+Damascus-phone-day-full-1300,steps,329160,0,0,0,
+Damascus-phone-day-map-1301,,329160,0,0,0,
+Damascus-phone-day-full-1301,,329160,0,0,0,
+AcreRuad-phone-day-map-1299,,329160,0,0,0,
+AcreRuad-phone-day-full-1299,,329160,0,0,0,
+AcreRuad-phone-day-map-1300,labels|steps,329160,1886,1479,248,0 45 68 89
+AcreRuad-phone-day-full-1300,labels|steps,329160,1874,1366,64,0 45 68 89
+AcreRuad-phone-day-map-1301,,329160,0,0,0,
+AcreRuad-phone-day-full-1301,,329160,0,0,0,
+Ruad-phone-day-map-1299,,329160,0,0,0,
+Ruad-phone-day-full-1299,,329160,0,0,0,
+Ruad-phone-day-map-1300,steps,329160,0,0,0,
+Ruad-phone-day-full-1300,steps,329160,0,0,0,
+Ruad-phone-day-map-1301,,329160,0,0,0,
+Ruad-phone-day-full-1301,,329160,0,0,0,
+Cyprus-phone-day-map-1299,,329160,0,0,0,
+Cyprus-phone-day-full-1299,,329160,0,0,0,
+Cyprus-phone-day-map-1300,labels|pick|stack|steps,329160,81522,6739,251,0 0 389 498
+Cyprus-phone-day-full-1300,labels|pick|stack|steps,329160,81799,6302,65,0 0 389 498
+Cyprus-phone-day-map-1301,,329160,0,0,0,
+Cyprus-phone-day-full-1301,,329160,0,0,0,
+Caucasus-phone-day-map-1299,,329160,0,0,0,
+Caucasus-phone-day-full-1299,,329160,0,0,0,
+Caucasus-phone-day-map-1300,labels|pick|stack|steps,329160,136921,4173,247,0 26 389 785
+Caucasus-phone-day-full-1300,labels|pick|stack|steps,329160,137633,3889,88,0 26 389 785
+Caucasus-phone-day-map-1301,,329160,0,0,0,
+Caucasus-phone-day-full-1301,,329160,0,0,0,
+Samarkand-phone-day-map-1299,,329160,0,0,0,
+Samarkand-phone-day-full-1299,,329160,0,0,0,
+Samarkand-phone-day-map-1300,labels|pick|stack|steps,329160,214988,8607,249,0 0 389 785
+Samarkand-phone-day-full-1300,labels|pick|stack|steps,329160,217699,8060,94,0 0 389 785
+Samarkand-phone-day-map-1301,,329160,0,0,0,
+Samarkand-phone-day-full-1301,,329160,0,0,0,
+Delhi-phone-day-map-1299,,329160,0,0,0,
+Delhi-phone-day-full-1299,,329160,0,0,0,
+Delhi-phone-day-map-1300,steps,329160,2154,91,54,8 0 389 785
+Delhi-phone-day-full-1300,steps,329160,2151,91,54,8 0 389 785
+Delhi-phone-day-personal-1300,,329160,24,0,1,13 5 357 350
+Delhi-phone-day-map-1301,,329160,0,0,0,
+Delhi-phone-day-full-1301,,329160,0,0,0,
+Gujarat-phone-day-map-1299,,329160,0,0,0,
+Gujarat-phone-day-full-1299,,329160,0,0,0,
+Gujarat-phone-day-map-1300,labels|steps,329160,17608,1451,188,247 535 389 785
+Gujarat-phone-day-full-1300,labels|steps,329160,17608,1377,97,247 535 389 785
+Gujarat-phone-day-map-1301,,329160,0,0,0,
+Gujarat-phone-day-full-1301,,329160,0,0,0,
+Deccan-phone-day-map-1299,,329160,0,0,0,
+Deccan-phone-day-full-1299,,329160,0,0,0,
+Deccan-phone-day-map-1300,labels|pick|stack|steps,329160,211974,14866,239,0 0 389 785
+Deccan-phone-day-full-1300,labels|pick|stack|steps,329160,214049,14230,101,0 0 389 785
+Deccan-phone-day-map-1301,,329160,0,0,0,
+Deccan-phone-day-full-1301,,329160,0,0,0,
+Tamil-phone-day-map-1299,,329160,0,0,0,
+Tamil-phone-day-full-1299,,329160,0,0,0,
+Tamil-phone-day-map-1300,labels|pick|stack|steps,329160,217944,4958,196,0 0 389 675
+Tamil-phone-day-full-1300,labels|pick|stack|steps,329160,219669,4717,82,0 0 389 675
+Tamil-phone-day-map-1301,,329160,0,0,0,
+Tamil-phone-day-full-1301,,329160,0,0,0,
+Malabar-phone-day-map-1299,,329160,0,0,0,
+Malabar-phone-day-full-1299,,329160,0,0,0,
+Malabar-phone-day-map-1300,labels|pick|stack|steps,329160,158163,4188,211,16 0 389 761
+Malabar-phone-day-full-1300,labels|pick|stack|steps,329160,160233,5296,67,16 0 389 761
+Malabar-phone-day-map-1301,,329160,0,0,0,
+Malabar-phone-day-full-1301,,329160,0,0,0,
+Lanka-phone-day-map-1299,,329160,0,0,0,
+Lanka-phone-day-full-1299,,329160,0,0,0,
+Lanka-phone-day-map-1300,steps,329160,729,47,17,0 0 89 172
+Lanka-phone-day-full-1300,steps,329160,729,47,17,0 0 89 172
+Lanka-phone-day-map-1301,,329160,0,0,0,
+Lanka-phone-day-full-1301,,329160,0,0,0,
+Malacca-phone-day-map-1299,,329160,0,0,0,
+Malacca-phone-day-full-1299,,329160,0,0,0,
+Malacca-phone-day-map-1300,labels|steps,329160,65514,1336,251,0 366 364 785
+Malacca-phone-day-full-1300,labels|steps,329160,65509,1271,64,0 366 364 785
+Malacca-phone-day-personal-1300,,329160,0,0,0,
+Malacca-phone-day-map-1301,,329160,0,0,0,
+Malacca-phone-day-full-1301,,329160,0,0,0,
+Myinsaing-phone-day-map-1299,,329160,0,0,0,
+Myinsaing-phone-day-full-1299,,329160,0,0,0,
+Myinsaing-phone-day-map-1300,labels|pick|stack|steps,329160,172374,6527,248,4 111 389 785
+Myinsaing-phone-day-full-1300,labels|pick|stack|steps,329160,173526,6375,71,4 111 389 785
+Myinsaing-phone-day-map-1301,,329160,0,0,0,
+Myinsaing-phone-day-full-1301,,329160,0,0,0,
+Indochina-phone-day-map-1299,,329160,0,0,0,
+Indochina-phone-day-full-1299,,329160,0,0,0,
+Indochina-phone-day-map-1300,labels|steps,329160,62544,15438,254,0 62 314 676
+Indochina-phone-day-full-1300,labels|steps,329160,63237,14399,254,0 62 314 676
+Indochina-phone-day-map-1301,,329160,0,0,0,
+Indochina-phone-day-full-1301,,329160,0,0,0,
+Indies-phone-day-map-1299,,329160,0,0,0,
+Indies-phone-day-full-1299,,329160,0,0,0,
+Indies-phone-day-map-1300,labels|steps,329160,3678,3168,253,0 498 159 551
+Indies-phone-day-full-1300,steps,329160,3580,2902,65,0 486 159 551
+Indies-phone-day-map-1301,,329160,0,0,0,
+Indies-phone-day-full-1301,,329160,0,0,0,
+Goryeo-phone-day-map-1299,,329160,0,0,0,
+Goryeo-phone-day-full-1299,,329160,0,0,0,
+Goryeo-phone-day-map-1300,steps,329160,0,0,0,
+Goryeo-phone-day-full-1300,steps,329160,0,0,0,
+Goryeo-phone-day-personal-1300,,329160,0,0,0,
+Goryeo-phone-day-map-1301,,329160,0,0,0,
+Goryeo-phone-day-full-1301,,329160,0,0,0,
+Japan-phone-day-map-1299,,329160,0,0,0,
+Japan-phone-day-full-1299,,329160,0,0,0,
+Japan-phone-day-map-1300,steps,329160,0,0,0,
+Japan-phone-day-full-1300,steps,329160,0,0,0,
+Japan-phone-day-map-1301,,329160,0,0,0,
+Japan-phone-day-full-1301,,329160,0,0,0,
+Okinawa-phone-day-map-1299,,329160,0,0,0,
+Okinawa-phone-day-full-1299,,329160,0,0,0,
+Okinawa-phone-day-map-1300,steps,329160,0,0,0,
+Okinawa-phone-day-full-1300,steps,329160,0,0,0,
+Okinawa-phone-day-map-1301,,329160,0,0,0,
+Okinawa-phone-day-full-1301,,329160,0,0,0,
+Caribbean-phone-day-map-1299,,329160,0,0,0,
+Caribbean-phone-day-full-1299,,329160,0,0,0,
+Caribbean-phone-day-map-1300,steps,329160,48,4,16,23 677 349 764
+Caribbean-phone-day-full-1300,steps,329160,48,4,16,23 677 349 764
+Caribbean-phone-day-map-1301,,329160,48,4,16,23 677 349 764
+Caribbean-phone-day-full-1301,,329160,48,4,16,23 677 349 764
+Mexico-phone-day-map-1299,,329160,0,0,0,
+Mexico-phone-day-full-1299,,329160,0,0,0,
+Mexico-phone-day-map-1300,steps,329160,0,0,0,
+Mexico-phone-day-full-1300,steps,329160,0,0,0,
+Mexico-phone-day-map-1301,,329160,0,0,0,
+Mexico-phone-day-full-1301,,329160,0,0,0,
+Andes-phone-day-map-1299,,329160,0,0,0,
+Andes-phone-day-full-1299,,329160,0,0,0,
+Andes-phone-day-map-1300,steps,329160,10648,10234,156,7 227 370 764
+Andes-phone-day-full-1300,steps,329160,10648,10234,156,7 227 370 764
+Andes-phone-day-map-1301,,329160,49,4,16,23 676 349 764
+Andes-phone-day-full-1301,,329160,49,4,16,23 676 349 764
+Brazil-phone-day-map-1299,,329160,0,0,0,
+Brazil-phone-day-full-1299,,329160,0,0,0,
+Brazil-phone-day-map-1300,steps,329160,0,0,0,
+Brazil-phone-day-full-1300,steps,329160,0,0,0,
+Brazil-phone-day-map-1301,,329160,0,0,0,
+Brazil-phone-day-full-1301,,329160,0,0,0,
+Sahel-phone-day-map-1299,,329160,0,0,0,
+Sahel-phone-day-full-1299,,329160,0,0,0,
+Sahel-phone-day-map-1300,steps,329160,0,0,0,
+Sahel-phone-day-full-1300,steps,329160,0,0,0,
+Sahel-phone-day-map-1301,,329160,0,0,0,
+Sahel-phone-day-full-1301,,329160,0,0,0,
+Tlemcen-phone-day-map-1299,,329160,0,0,0,
+Tlemcen-phone-day-full-1299,,329160,0,0,0,
+Tlemcen-phone-day-map-1300,labels|pick|stack|steps,329160,77521,5786,231,0 0 389 609
+Tlemcen-phone-day-full-1300,labels|pick|stack|steps,329160,77521,5464,61,0 0 389 609
+Tlemcen-phone-day-map-1301,,329160,0,0,0,
+Tlemcen-phone-day-full-1301,,329160,0,0,0,
+Nile-phone-day-map-1299,,329160,0,0,0,
+Nile-phone-day-full-1299,,329160,0,0,0,
+Nile-phone-day-map-1300,labels|steps,329160,1567,1210,212,17 60 389 622
+Nile-phone-day-full-1300,labels|steps,329160,1543,1147,109,17 60 389 622
+Nile-phone-day-map-1301,,329160,0,0,0,
+Nile-phone-day-full-1301,,329160,0,0,0,
+Swahili-phone-day-map-1299,,329160,0,0,0,
+Swahili-phone-day-full-1299,,329160,0,0,0,
+Swahili-phone-day-map-1300,labels|steps,329160,10078,10052,216,12 643 370 677
+Swahili-phone-day-full-1300,labels|steps,329160,10078,10057,216,12 643 370 677
+Swahili-phone-day-map-1301,,329160,0,0,0,
+Swahili-phone-day-full-1301,,329160,0,0,0,
+Cape-phone-day-map-1299,,329160,0,0,0,
+Cape-phone-day-full-1299,,329160,0,0,0,
+Cape-phone-day-map-1300,steps,329160,0,0,0,
+Cape-phone-day-full-1300,steps,329160,0,0,0,
+Cape-phone-day-map-1301,,329160,0,0,0,
+Cape-phone-day-full-1301,,329160,0,0,0,
+Greenland-phone-day-map-1299,,329160,0,0,0,
+Greenland-phone-day-full-1299,,329160,0,0,0,
+Greenland-phone-day-map-1300,steps,329160,0,0,0,
+Greenland-phone-day-full-1300,steps,329160,0,0,0,
+Greenland-phone-day-map-1301,,329160,0,0,0,
+Greenland-phone-day-full-1301,,329160,0,0,0,
+Pacific-phone-day-map-1299,,329160,0,0,0,
+Pacific-phone-day-full-1299,,329160,0,0,0,
+Pacific-phone-day-map-1300,steps,329160,0,0,0,
+Pacific-phone-day-full-1300,steps,329160,0,0,0,
+Pacific-phone-day-map-1301,,329160,0,0,0,
+Pacific-phone-day-full-1301,,329160,0,0,0,
+Dadu-phone-day-map-1299,,329160,0,0,0,
+Dadu-phone-day-full-1299,,329160,0,0,0,
+Dadu-phone-day-map-1300,steps,329160,0,0,0,
+Dadu-phone-day-full-1300,steps,329160,0,0,0,
+Dadu-phone-day-map-1301,,329160,0,0,0,
+Dadu-phone-day-full-1301,,329160,0,0,0,
+Tartary-phone-day-map-1299,,329160,0,0,0,
+Tartary-phone-day-full-1299,,329160,0,0,0,
+Tartary-phone-day-map-1300,labels|pick|stack|steps,329160,81926,7084,255,0 117 351 784
+Tartary-phone-day-full-1300,labels|pick|stack|steps,329160,82947,6560,217,0 117 351 784
+Tartary-phone-day-map-1301,,329160,0,0,0,
+Tartary-phone-day-full-1301,,329160,86,0,1,138 721 318 764
+Acre-phone-day-map-1299,,329160,0,0,0,
+Acre-phone-day-full-1299,,329160,0,0,0,
+Acre-phone-day-map-1300,steps,329160,0,0,0,
+Acre-phone-day-full-1300,steps,329160,0,0,0,
+Acre-phone-day-map-1301,,329160,0,0,0,
+Acre-phone-day-full-1301,,329160,0,0,0,
+Baghdad-phone-day-map-1299,,329160,0,0,0,
+Baghdad-phone-day-full-1299,,329160,0,0,0,
+Baghdad-phone-day-map-1300,labels|pick|stack|steps,329160,184173,2629,212,0 0 389 655
+Baghdad-phone-day-full-1300,labels|pick|stack|steps,329160,186127,2542,79,0 0 389 655
+Baghdad-phone-day-map-1301,,329160,0,0,0,
+Baghdad-phone-day-full-1301,,329160,0,0,0,
+Norway-phone-day-map-1299,,329160,86,0,1,138 721 318 764
+Norway-phone-day-full-1299,,329160,0,0,0,
+Norway-phone-day-map-1300,steps,329160,374,0,9,0 566 15 648
+Norway-phone-day-full-1300,steps,329160,374,0,9,0 566 15 648
+Norway-phone-day-map-1301,,329160,0,0,0,
+Norway-phone-day-full-1301,,329160,0,0,0,
+Philippines-phone-day-map-1299,,329160,0,0,0,
+Philippines-phone-day-full-1299,,329160,0,0,0,
+Philippines-phone-day-map-1300,steps,329160,0,0,0,
+Philippines-phone-day-full-1300,steps,329160,0,0,0,
+Philippines-phone-day-map-1301,,329160,0,0,0,
+Philippines-phone-day-full-1301,,329160,0,0,0,
+Bengal-phone-day-map-1299,,329160,0,0,0,
+Bengal-phone-day-full-1299,,329160,0,0,0,
+Bengal-phone-day-map-1300,labels|steps,329160,10302,2020,252,0 242 158 666
+Bengal-phone-day-full-1300,labels|steps,329160,10283,1943,89,0 242 158 666
+Bengal-phone-day-map-1301,,329160,0,0,0,
+Bengal-phone-day-full-1301,,329160,0,0,0,
+Bursa-phone-day-map-1299,,329160,0,0,0,
+Bursa-phone-day-full-1299,,329160,0,0,0,
+Bursa-phone-day-map-1300,steps,329160,0,0,0,
+Bursa-phone-day-full-1300,steps,329160,0,0,0,
+Bursa-phone-day-map-1301,,329160,0,0,0,
+Bursa-phone-day-full-1301,,329160,0,0,0,
+Flanders-phone-day-map-1299,,329160,0,0,0,
+Flanders-phone-day-full-1299,,329160,0,0,0,
+Flanders-phone-day-map-1300,steps,329160,0,0,0,
+Flanders-phone-day-full-1300,steps,329160,0,0,0,
+Flanders-phone-day-map-1301,,329160,0,0,0,
+Flanders-phone-day-full-1301,,329160,0,0,0,
+Buda-phone-day-map-1299,,329160,0,0,0,
+Buda-phone-day-full-1299,,329160,0,0,0,
+Buda-phone-day-map-1300,labels|steps,329160,15022,3463,212,0 0 255 148
+Buda-phone-day-full-1300,labels|steps,329160,14993,3164,68,0 0 255 148
+Buda-phone-day-map-1301,,329160,0,0,0,
+Buda-phone-day-full-1301,,329160,0,0,0,
+Aegean-phone-dark-map-1300,steps,329160,2868,2490,230,123 92 389 510
+Aegean-phone-dark-full-1300,labels|stack|steps,329160,4533,3914,230,123 92 389 510
+Amsterdam-desktop-day-map-1299,,1024000,58,0,1,1239 91 1267 247
+Amsterdam-desktop-day-full-1299,,1024000,195,120,230,154 91 1267 247
+Amsterdam-desktop-day-map-1300,steps,1024000,58,0,1,1239 91 1267 247
+Amsterdam-desktop-day-full-1300,steps,1024000,195,120,230,154 91 1267 247
+Amsterdam-desktop-day-map-1301,,1024000,58,0,1,1239 91 1267 247
+Amsterdam-desktop-day-full-1301,,1024000,195,120,230,154 91 1267 247
+Ostashkov-desktop-day-map-1299,,1024000,56,0,1,1239 91 1267 247
+Ostashkov-desktop-day-full-1299,,1024000,193,120,230,154 91 1267 247
+Ostashkov-desktop-day-map-1300,steps,1024000,56,0,1,1239 91 1267 247
+Ostashkov-desktop-day-full-1300,steps,1024000,193,120,230,154 91 1267 247
+Ostashkov-desktop-day-map-1301,,1024000,56,0,1,1239 91 1267 247
+Ostashkov-desktop-day-full-1301,,1024000,193,120,230,154 91 1267 247
+Ostashkov-desktop-day-map-1370,,1024000,61,0,1,1239 91 1267 247
+Ostashkov-desktop-day-full-1370,,1024000,198,120,230,154 91 1267 247
+Ostashkov-desktop-day-map-1371,,1024000,61,0,1,1239 91 1267 247
+Ostashkov-desktop-day-full-1371,,1024000,198,120,230,154 91 1267 247
+Ostashkov-desktop-day-map-1380,,1024000,61,0,1,1239 91 1267 247
+Ostashkov-desktop-day-full-1380,,1024000,198,120,230,154 91 1267 247
+Vyborg-desktop-day-map-1292,,1024000,54,0,1,1239 91 1267 247
+Vyborg-desktop-day-full-1292,,1024000,191,120,230,154 91 1267 247
+Vyborg-desktop-day-map-1293,,1024000,54,0,1,1239 91 1267 247
+Vyborg-desktop-day-full-1293,,1024000,191,120,230,154 91 1267 247
+Vyborg-desktop-day-map-1299,,1024000,54,0,1,1239 91 1267 247
+Vyborg-desktop-day-full-1299,,1024000,191,120,230,154 91 1267 247
+Vyborg-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+Vyborg-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+Vyborg-desktop-day-map-1301,,1024000,54,0,1,1239 91 1267 247
+Vyborg-desktop-day-full-1301,,1024000,191,120,230,154 91 1267 247
+WestAtlantic-desktop-day-map-1299,,1024000,53,0,1,1239 91 1267 247
+WestAtlantic-desktop-day-full-1299,,1024000,190,120,230,154 91 1267 247
+WestAtlantic-desktop-day-map-1300,steps,1024000,521,0,9,1239 74 1279 247
+WestAtlantic-desktop-day-full-1300,steps,1024000,658,120,230,154 74 1279 247
+WestAtlantic-desktop-day-map-1301,,1024000,53,0,1,1239 91 1267 247
+WestAtlantic-desktop-day-full-1301,,1024000,190,120,230,154 91 1267 247
+MidAtlantic-desktop-day-map-1299,,1024000,55,0,1,1239 91 1267 247
+MidAtlantic-desktop-day-full-1299,,1024000,192,120,230,154 91 1267 247
+MidAtlantic-desktop-day-map-1300,labels|steps,1024000,20761,2450,255,1076 89 1279 318
+MidAtlantic-desktop-day-full-1300,labels|steps,1024000,20585,2395,230,154 89 1279 318
+MidAtlantic-desktop-day-map-1301,,1024000,55,0,1,1239 91 1267 247
+MidAtlantic-desktop-day-full-1301,,1024000,192,120,230,154 91 1267 247
+Iceland-desktop-day-map-1300,labels|steps,1024000,4061,1769,250,160 91 1267 799
+Iceland-desktop-day-full-1300,labels|steps,1024000,4108,1712,230,154 91 1267 799
+Hawaii-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+Hawaii-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+Wairau-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+Wairau-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+Samoa-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+Samoa-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+RapaNui-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+RapaNui-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+Sydney-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+Sydney-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+DelhiSite-desktop-day-map-1300,steps,1024000,68,0,1,1046 91 1267 262
+DelhiSite-desktop-day-full-1300,steps,1024000,205,120,230,154 91 1267 262
+Bordeaux-desktop-day-map-1300,steps,1024000,58,0,1,1239 91 1267 247
+Bordeaux-desktop-day-full-1300,steps,1024000,195,120,230,154 91 1267 247
+Tver-desktop-day-map-1300,labels|pick|stack|steps,1024000,161671,14457,254,210 74 1267 513
+Tver-desktop-day-full-1300,labels|pick|stack|steps,1024000,162118,13499,230,154 74 1267 513
+SamarkandSite-desktop-day-map-1300,pick|stack|steps,1024000,790805,3539,13,0 74 1279 799
+SamarkandSite-desktop-day-full-1300,pick|stack|steps,1024000,777445,3659,230,0 74 1279 799
+AcreSite-desktop-day-map-1300,steps,1024000,61,0,1,1239 91 1267 247
+AcreSite-desktop-day-full-1300,steps,1024000,198,120,230,154 91 1267 247
+MalaccaSite-desktop-day-map-1300,labels|steps,1024000,56198,4101,180,0 91 1267 799
+MalaccaSite-desktop-day-full-1300,labels|steps,1024000,56335,4178,230,0 91 1267 799
+MalaccaSite-desktop-day-map-1459,,1024000,64,0,1,1239 91 1267 247
+MalaccaSite-desktop-day-full-1459,,1024000,201,120,230,154 91 1267 247
+MalaccaSite-desktop-day-map-1485,,1024000,63,0,1,1239 91 1267 247
+MalaccaSite-desktop-day-full-1485,,1024000,200,120,230,154 91 1267 247
+MalaccaSite-desktop-day-map-1511,,1024000,63,0,1,1239 91 1267 247
+MalaccaSite-desktop-day-full-1511,,1024000,200,120,230,154 91 1267 247
+Shuri-desktop-day-map-1300,steps,1024000,54,0,1,1239 91 1267 247
+Shuri-desktop-day-full-1300,steps,1024000,191,120,230,154 91 1267 247
+Famagusta-desktop-day-map-1300,labels|pick|stack|steps,1024000,201697,8189,190,0 91 1267 705
+Famagusta-desktop-day-full-1300,labels|pick|stack|steps,1024000,202104,8145,230,0 91 1267 705
+Calicut-desktop-day-map-1300,labels|pick|stack|steps,1024000,436325,3774,238,376 74 1279 799
+Calicut-desktop-day-full-1300,labels|pick|stack|steps,1024000,436526,3744,230,154 74 1279 799
+Cusco-desktop-day-map-1300,steps,1024000,63,0,1,1239 91 1267 247
+Cusco-desktop-day-full-1300,steps,1024000,200,120,230,154 91 1267 247
+Tenochtitlan-desktop-day-map-1300,steps,1024000,59,0,1,1239 91 1267 247
+Tenochtitlan-desktop-day-full-1300,steps,1024000,196,120,230,154 91 1267 247
+Amsterdam-phone-day-map-1299,,329160,0,0,0,
+Amsterdam-phone-day-full-1299,,329160,0,0,0,
+Amsterdam-phone-day-map-1300,steps,329160,0,0,0,
+Amsterdam-phone-day-full-1300,steps,329160,0,0,0,
+Amsterdam-phone-day-map-1301,,329160,0,0,0,
+Amsterdam-phone-day-full-1301,,329160,0,0,0,
+Ostashkov-phone-day-map-1299,,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-full-1299,,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-map-1300,steps,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-full-1300,steps,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-map-1301,,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-full-1301,,329160,0,0,0,
+Ostashkov-phone-day-map-1370,,329160,0,0,0,
+Ostashkov-phone-day-full-1370,,329160,0,0,0,
+Ostashkov-phone-day-map-1371,,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-full-1371,,329160,0,0,0,
+Ostashkov-phone-day-map-1380,,329160,10,0,1,330 763 362 764
+Ostashkov-phone-day-full-1380,,329160,0,0,0,
+Vyborg-phone-day-map-1292,,329160,0,0,0,
+Vyborg-phone-day-full-1292,,329160,10,0,1,330 763 362 764
+Vyborg-phone-day-map-1293,,329160,0,0,0,
+Vyborg-phone-day-full-1293,,329160,10,0,1,330 763 362 764
+Vyborg-phone-day-map-1299,,329160,0,0,0,
+Vyborg-phone-day-full-1299,,329160,0,0,0,
+Vyborg-phone-day-map-1300,steps,329160,10,0,1,330 763 362 764
+Vyborg-phone-day-full-1300,steps,329160,0,0,0,
+Vyborg-phone-day-map-1301,,329160,0,0,0,
+Vyborg-phone-day-full-1301,,329160,10,0,1,330 763 362 764
+WestAtlantic-phone-day-map-1299,,329160,0,0,0,
+WestAtlantic-phone-day-full-1299,,329160,0,0,0,
+WestAtlantic-phone-day-map-1300,steps,329160,49,4,16,23 676 349 764
+WestAtlantic-phone-day-full-1300,steps,329160,49,4,16,23 676 349 764
+WestAtlantic-phone-day-map-1301,,329160,49,4,16,23 676 349 764
+WestAtlantic-phone-day-full-1301,,329160,49,4,16,23 676 349 764
+MidAtlantic-phone-day-map-1299,,329160,0,0,0,
+MidAtlantic-phone-day-full-1299,,329160,0,0,0,
+MidAtlantic-phone-day-map-1300,steps,329160,0,0,0,
+MidAtlantic-phone-day-full-1300,steps,329160,0,0,0,
+MidAtlantic-phone-day-map-1301,,329160,0,0,0,
+MidAtlantic-phone-day-full-1301,,329160,0,0,0,
+Iceland-phone-day-map-1300,steps,329160,0,0,0,
+Iceland-phone-day-full-1300,steps,329160,0,0,0,
+Hawaii-phone-day-map-1300,steps,329160,0,0,0,
+Hawaii-phone-day-full-1300,steps,329160,0,0,0,
+Wairau-phone-day-map-1300,steps,329160,0,0,0,
+Wairau-phone-day-full-1300,steps,329160,0,0,0,
+Samoa-phone-day-map-1300,steps,329160,0,0,0,
+Samoa-phone-day-full-1300,steps,329160,0,0,0,
+RapaNui-phone-day-map-1300,steps,329160,0,0,0,
+RapaNui-phone-day-full-1300,steps,329160,0,0,0,
+Sydney-phone-day-map-1300,steps,329160,0,0,0,
+Sydney-phone-day-full-1300,steps,329160,0,0,0,
+DelhiSite-phone-day-map-1300,steps,329160,0,0,0,
+DelhiSite-phone-day-full-1300,steps,329160,0,0,0,
+Bordeaux-phone-day-map-1300,steps,329160,0,0,0,
+Bordeaux-phone-day-full-1300,steps,329160,0,0,0,
+Tver-phone-day-map-1300,labels|pick|stack|steps,329160,65889,12307,251,123 29 389 528
+Tver-phone-day-full-1300,labels|pick|stack|steps,329160,65813,11392,76,123 29 389 528
+SamarkandSite-phone-day-map-1300,pick|stack|steps,329160,263476,0,9,0 0 389 785
+SamarkandSite-phone-day-full-1300,pick|stack|steps,329160,263476,0,9,0 0 389 785
+AcreSite-phone-day-map-1300,steps,329160,0,0,0,
+AcreSite-phone-day-full-1300,steps,329160,0,0,0,
+MalaccaSite-phone-day-map-1300,steps,329160,584,181,31,31 776 101 785
+MalaccaSite-phone-day-full-1300,steps,329160,584,181,31,31 776 101 785
+MalaccaSite-phone-day-map-1459,,329160,0,0,0,
+MalaccaSite-phone-day-full-1459,,329160,0,0,0,
+MalaccaSite-phone-day-map-1485,,329160,0,0,0,
+MalaccaSite-phone-day-full-1485,,329160,0,0,0,
+MalaccaSite-phone-day-map-1511,,329160,0,0,0,
+MalaccaSite-phone-day-full-1511,,329160,0,0,0,
+Shuri-phone-day-map-1300,steps,329160,0,0,0,
+Shuri-phone-day-full-1300,steps,329160,0,0,0,
+Famagusta-phone-day-map-1300,labels|pick|stack|steps,329160,61464,4520,190,0 117 389 574
+Famagusta-phone-day-full-1300,labels|pick|stack|steps,329160,61464,4370,49,0 117 389 574
+Calicut-phone-day-map-1300,labels|pick|stack|steps,329160,160009,3402,189,0 0 389 785
+Calicut-phone-day-full-1300,labels|pick|stack|steps,329160,160006,3323,78,0 0 389 785
+Cusco-phone-day-map-1300,steps,329160,0,0,0,
+Cusco-phone-day-full-1300,steps,329160,0,0,0,
+Tenochtitlan-phone-day-map-1300,steps,329160,0,0,0,
+Tenochtitlan-phone-day-full-1300,steps,329160,0,0,0,

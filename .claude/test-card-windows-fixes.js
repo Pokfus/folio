@@ -8,8 +8,7 @@
      2  A WAR WINDOW'S LABELS STAND ON THEIR OWN GROUND: for every war card in the pinned set, each side's label point lies inside a face of that side; rm-209 "Rome" is on green, "Carthage" on red.
      3  A LOCATOR WINDOW'S NAMES DO NOT COLLIDE: no two drawn names or marks overlap in a window with many siblings (rm-003), at desktop and at 390 px.
      4  A WAR WINDOW HAS ONE LEGEND: the plain-text one below the window; nothing is drawn over the bottom of the map; the two sides' names are still on it.
-     5  TAPS NEVER NAVIGATE: a tap, a double tap, a mouse click and a drag end on a map card (revealed and not), a locator and a war window change nothing in the address and open no Atlas; the window's own
-        globe button still does (and Back returns to the same card with its reveal state).
+     5  TAPS NEVER NAVIGATE: gestures on a map card (revealed and not), a locator and a war window stay on the card. The zoom buttons work by mouse and touch.
      6  No console or page errors. */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -287,7 +286,7 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
 
   /* ---------------- 5) taps never navigate ---------------- */
   if (want(5)) {
-    sect("5) nothing a reader does to the map itself opens the Atlas; only the window's own globe button does");
+    sect("5) map gestures stay on the card and the zoom buttons work by mouse and touch");
     const mapStill = (page) => page.evaluate(() => ({ hash: location.hash, atlas: !!document.querySelector(".atlas2-back"), win: !!document.querySelector(".map-card") }));   /* the Atlas PAGE has its Back button; the hub's hidden controls (the engine, held for the windows) are also `.atlas2` */
     const cases = [["a map card, not revealed", "geo-002", ".map-card", { session: sessionFor("geo-002", false), start: "#study" }], ["a map card, revealed", "geo-002", ".map-card", { session: sessionFor("geo-002", true), start: "#study" }], ["a locator", "rm-003", ".card-loc .map-card", { start: "#card/rm-003" }], ["a war window", "rm-209", ".map-card.map-war", { start: "#card/rm-209" }]];
     for (const [label, id, sel, o] of cases) {
@@ -298,6 +297,14 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
         await windowUp(page, sel);
         const h0 = await page.evaluate(() => location.hash);
         await page.locator(sel + " .mc-canvas").scrollIntoViewIfNeeded(); await sleep(300);
+        const map = page.locator(sel);
+        const zoom = () => map.evaluate((h) => h._folioMap.view().zoom);
+        const press = (action) => map.locator('[data-mc="' + action + '"]')[touch ? "tap" : "click"]();
+        const initial = await zoom();
+        await press("in");
+        const closer = await zoom();
+        await press("out");
+        check(label + (touch ? " (touch)" : " (mouse)") + ": + zooms in and − restores the original zoom", closer > initial && Math.abs(await zoom() - initial) < 1e-6);
         const b = await boxOf(page, sel + " .mc-canvas"), cx = b.x + b.w / 2, cy = Math.min(b.y + b.h / 2, 560);   // in the viewport: a click below the fold hits nothing
         const did = [];
         const settle = async (what) => { await sleep(900); const st = await mapStill(page); did.push(what + (st.hash === h0 && !st.atlas && st.win ? "" : " [OPENED " + st.hash + "]")); };
@@ -313,9 +320,7 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
           await touchGesture(page, cdp, [{ x: cx - 25, y: cy, id: 1 }, { x: cx + 25, y: cy, id: 2 }], (i) => [{ x: cx - 25 - 4 * i, y: cy, id: 1 }, { x: cx + 25 + 4 * i, y: cy, id: 2 }], 8, 40, null); await touchEnd(cdp); await settle("pinch, then release");
         }
         check(label + ", " + (touch ? "touch" : "mouse") + ": " + did.length + " ways of touching the map change nothing — the address stays " + h0 + ", no Atlas opens", did.every((d) => !/OPENED/.test(d)), did.join("; "));
-        // CHANGED 2026-12-15 (on request): no window has a globe button any more. CHANGED 2026-12-16: its zoom buttons are back above 640 px, hidden on a phone
         check(label + ": has no globe button", (await page.$(sel + ' [data-mc="go"]')) === null);
-        check(label + ": its zoom buttons show above 640 px and are hidden on a phone", (await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, sel + ' [data-mc="in"], ' + sel + ' [data-mc="out"]')));
         await ctx.close();
       }
     }

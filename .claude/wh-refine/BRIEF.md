@@ -82,8 +82,8 @@ name, figure, quote, DOI, URL, page number or author first name (read names off 
 - **undatable**: required (true/false) when difficulty ≤ 2 and tag 1 is concept/practice/object/people/
   technology/place/animal/…: say whether the term is located at a time.
 - **glossary**: the entry in cur/<id>.json must agree with the new card (dates, figures, claims). If it
-  contradicts the card or carries an unsourced claim, draft a corrected entry: description EXACTLY 3
-  sentences, 90–110 words, each ending in an explicit marker, impartial, self-contained, never mentioning
+  contradicts the card or carries an unsourced claim, draft a corrected entry: description up to five
+  sentences, 100–120 words, each ending in an explicit marker, impartial, self-contained, never mentioning
   a card or a sibling term; ≥ 2 sources (same rules; may reuse card sources); keep slug, tags, aliases,
   image unless wrong. If it is fine, `"glossary": null`.
 
@@ -116,7 +116,7 @@ old→new, the main correction). Keep your final reply under 150 words.
 ## Current audit standard
 
 **Card creation and audits at all difficulties (2026-12-23).** Apply these rules to every collection, including administrator-edited cards. Earlier protection lists and image pauses are historical. The combined audit in `docs/combined-audit.md` governs conflicts with older instructions.
-- Include a table at every level. Prefer a cited, subject-specific `example.table`. Cards without one automatically compare live facts from related cards.
+- Include a table at every level. Prefer a cited, subject-specific `example.table`. Cards without one show a history of their topic. Check the sequence and write a cited history table if the card lacks enough evidence for the automatic one.
 - Use the strongest identifying clues, including non-date facts in the data section. Keep all dates out of questions.
 - Reconcile dates with other collections, glossary, background, timelines and chronology pins. Use day, month and year whenever supported. Check the previous version before shortening any date. Retain uncertainty and name differing scopes or conventions.
 - For service until death, show accession or the start of service and a single death row. Keep the full period on the timeline. Put age in parentheses after a date and place in a dim continuation row.

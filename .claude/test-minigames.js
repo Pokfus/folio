@@ -421,6 +421,7 @@ function crosswordForPage(cells) {
        RULE and not on a stale copy of it. */
     const [ctx, page] = await fresh();
     watch(page, "[home]");
+    await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"] })));  // returning dashboard
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1400);
     const home = await page.evaluate(() => ({
@@ -432,6 +433,10 @@ function crosswordForPage(cells) {
       docW: document.documentElement.scrollWidth, winW: innerWidth,
     }));
     const titles = home.tiles.map((t) => t.title);
+    check("[home] unplayed games including What share? have white titles", await page.evaluate(() =>
+      [...document.querySelectorAll(".game-tile .gt-title")].every((t) => getComputedStyle(t).color === "rgb(255, 255, 255)")));
+    check("[home] a locked chest follows the daily games goal",
+      await page.isVisible(".games-count #gamesChest:disabled .lock-svg") && await page.isVisible("#gamesChest .chest-svg"));
     NEW_GAMES.forEach((g) => check("[home] a tile for " + g.title, titles.indexOf(g.title) >= 0, titles.join(" | ")));
     check("[home] the sweep names every game on the grid",
       home.tiles.length === r.daily.length && home.tiles.every((t) => r.daily.indexOf(t.id.replace(/^g-/, "")) >= 0),
@@ -443,32 +448,30 @@ function crosswordForPage(cells) {
     // one colour per tile: two games washing the same hue read as one game the reader has already played
     const cols = home.tiles.map((t) => t.colour.toLowerCase());
     check("[home] …and no two tiles share a colour", new Set(cols).size === cols.length, cols.join(","));
-    /* ---- A PLAYED TILE WEARS ITS STATE (Sep 2026, on request: design 8 of eight) ----
-       Every part of this fails SILENTLY. A tile whose accent has stopped switching is a perfectly good
-       tile in the game's own colour; a watermark that has stopped being drawn leaves a tile that looks
-       merely unplayed; and the mark that CARRIES THE STATE IN WORDS is now clipped to 1px, so losing it
-       altogether would take the fact off the page for a screen reader while changing nothing anyone can
-       see. All three are asserted on the computed style of the real tiles. */
+    // A played tile earns a green check. A perfect run earns a gold star.
+    // Check both the visible artwork and the accessible name on the real tiles.
     {
       const [c2, p2] = await fresh();
       watch(p2, "[home]");
       await p2.addInitScript(() => {
         const d = new Date();
         const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-        localStorage.setItem("folio_v1", JSON.stringify({ games: { thread: { date: t, played: true, won: false }, pie: { date: t, played: true, won: true } } }));
+        localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"], games: { thread: { date: t, played: true, won: false }, pie: { date: t, played: true, won: true } } }));
       });
       await p2.goto(base, { waitUntil: "load" });
       await p2.waitForTimeout(1400);
+      check("[home] the chest stays locked after some games are finished", await p2.isVisible("#gamesChest:disabled .lock-svg"));
       const st = await p2.evaluate(() => {
         const read = (id) => {
           const el = document.getElementById(id); if (!el) return null;
-          const cs = getComputedStyle(el), af = getComputedStyle(el.querySelector(".gt-face"), "::after");
+          const cs = getComputedStyle(el);
           const mark = el.querySelector(".gt-check, .gt-seal");
           return {
             accent: cs.getPropertyValue("--gt-accent").trim(),
             tile: cs.getPropertyValue("--tile").trim(),
             bar: cs.borderLeftColor,
-            tick: parseFloat(af.width) || 0,
+            symbol: mark && mark.querySelector("use")?.getAttribute("href"),
+            visible: mark && getComputedStyle(mark).clipPath === "none" && mark.querySelector("svg")?.getBoundingClientRect().width >= 18,
             named: mark ? (mark.getAttribute("aria-label") || "") : "",
             markW: mark ? mark.getBoundingClientRect().width : -1,
             glyph: getComputedStyle(el.querySelector(".gt-glyph")).display,
@@ -483,15 +486,21 @@ function crosswordForPage(cells) {
       // the left bar is painted FROM that property — the half of the request that is not the wash
       check("[home] …and the left bar is painted from it", st.played.bar !== st.idle.bar && st.perfect.bar !== st.played.bar,
         [st.idle.bar, st.played.bar, st.perfect.bar].join(" / "));
-      /* THE MARK IS A REAL TICK AT THE RIGHT OF THE LIST-TILE (Oct 2026 redesign): the watermark went with
-         the letterbox tile, and an untouched tile carries an empty ring there instead. */
-      check("[home] the tick is drawn on both", st.played.markW >= 18 && st.perfect.markW >= 18, st.played.markW + " / " + st.perfect.markW);
+      check("[home] the check and star are visible on the completed games",
+        st.played.visible && st.played.symbol === "#spark-check" && st.perfect.visible && st.perfect.symbol === "#spark-star",
+        JSON.stringify(st));
       check("[home] …and not on an untouched tile", st.idle.markW === -1, String(st.idle.markW));
       check("[home] the icon disc stays on a played tile", st.played.glyph !== "none" && st.idle.glyph !== "none", st.played.glyph + " / " + st.idle.glyph);
-      /* CLIPPED, NOT REMOVED: the tick is decoration and says nothing to a screen reader, so the state
-         has to keep the one element that names it. */
       check("[home] the state is still stated in words", /played/i.test(st.played.named) && /perfect/i.test(st.perfect.named),
         st.played.named + " / " + st.perfect.named);
+      // A taller completed tile stretches its unplayed neighbour too, so compare across modes.
+      const heights = () => p2.locator(".game-tile.done").evaluateAll(tiles => tiles.map(t => t.offsetHeight));
+      const light = await heights();
+      await p2.emulateMedia({ colorScheme: "dark" });
+      await p2.waitForSelector("body.night");
+      const night = await heights();
+      check("[home] played and perfect tiles keep their height in night mode on a phone",
+        light.length === 2 && light.every((h, i) => h === night[i]), JSON.stringify({ light, night }));
       await c2.close();
     }
     for (const g of NEW_GAMES) {
@@ -735,7 +744,7 @@ function crosswordForPage(cells) {
       /* THE RAIL MUST NOT SPAN THE WHOLE OF HISTORY. Both ends in the same era is the readable form of
          "the span is capped at about the answer's own age", and a BCE puzzle whose rail reaches into CE
          would also be offering a tick reading "0 CE", a year the calendar has not got. */
-      const era = (s) => (/BCE/.test(s) ? "BCE" : /Mya|kya|Gya/.test(s) ? "deep" : "CE");
+      const era = (s) => (/BCE/.test(s) ? "BCE" : /years ago/.test(s) ? "deep" : "CE");
       check("[wy] …ruled in one era rather than across the whole of history", era(start.lo) === era(start.hi),
         start.lo + " → " + start.hi);
 
@@ -768,7 +777,7 @@ function crosswordForPage(cells) {
         return { first: first, next: true, second: h1(), fresh: !!document.querySelector("#wy-guess") && !document.querySelector(".wy-answer") };
       });
       check("[wy] …a round of five, and the next round follows", /Round 1\s*\/\s*5/.test(r2.first) && r2.next && /Round 2\s*\/\s*5/.test(r2.second) && r2.fresh, JSON.stringify(r2));
-      wyYear = (/It was ([^A-Z]*[\d.,]+\s*(?:BCE|CE|kya|Mya|Gya))/.exec(end.res) || [])[1];
+      wyYear = (/It was ([^A-Z]*[\d.,]+\s*(?:BCE|CE|(?:million |billion )?years ago))/.exec(end.res) || [])[1];
       wyRail = { lo: start.lo, hi: start.hi, max: start.max };
       check("[wy] …and the answer is a readable year", !!wyYear, String(wyYear));
     }
@@ -821,7 +830,7 @@ function crosswordForPage(cells) {
       await page.goto(base + hash, { waitUntil: "load" });
       await page.reload({ waitUntil: "load" });
       await page.waitForTimeout(900);
-      const at2 = await page.evaluate((s) => ({ hash: location.hash, game: !!document.querySelector(s), home: !!document.querySelector(".game-grid") }), sel);
+      const at2 = await page.evaluate((s) => ({ hash: location.hash, game: !!document.querySelector(s), home: !!document.querySelector(".welcome-subjects, .game-grid") }), sel);
       check("[dormant] a " + hash + " link at boot lands on home", !at2.game && at2.home, JSON.stringify(at2));
       await ctx.close();
     }
@@ -832,7 +841,7 @@ function crosswordForPage(cells) {
       const d = new Date();
       const t = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
       const games = {}; keys.forEach((k) => { games[k] = { date: t, played: true, won: false }; });
-      localStorage.setItem("folio_v1", JSON.stringify({ games: games }));
+      localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"], games: games }));
     }, r.daily);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1400);
@@ -841,8 +850,18 @@ function crosswordForPage(cells) {
       ready: !!document.querySelector("#chestSlot #cbOpen")
     }));
     check("[dormant] completing the active games unlocks the daily chest", sw.played === r.daily.length && sw.ready, JSON.stringify(sw));
-    await page.click("#cbOpen");
-    check("[dormant] the banner claims the play reward", await page.evaluate(() => !!JSON.parse(localStorage.folio_v1).playChest));
+    check("[home] finishing every game removes the padlock and enables the chest",
+      await page.isVisible(".games-count #gamesChest:enabled .chest-svg") && !await page.$("#gamesChest .lock-svg"));
+    for (const button of ["#gamesChest", "#cbOpen"]) {
+      if (button === "#cbOpen") await page.reload();   // the init script restores the same four finishes
+      await page.click(button);
+      await page.waitForSelector("#chestBtn");
+      check("[home] " + button + " claims one daily chest and disables the icon", await page.evaluate(() => {
+        const state = JSON.parse(localStorage.folio_v1);
+        return state.playChest && state.chestSrc.play === 1 && !!document.querySelector("#gamesChest.claimed:disabled")
+          && !document.querySelector("#gamesChest .lock-svg");
+      }));
+    }
     await ctx.close();
   }
 
@@ -1106,6 +1125,13 @@ function crosswordForPage(cells) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     watch(page);
+    // Inspect the dealt rows only in this test, so the near miss stays valid on any day.
+    await page.route(/\/app\.js(?:\?|$)/, async (route) => {
+      const response = await route.fetch();
+      const body = (await response.text()).replace("const puzzle = dailyThreadPuzzle();",
+        "const puzzle = dailyThreadPuzzle(); window.dealtRows = puzzle?.map(g => g.terms.map(t => t.key));");
+      await route.fulfill({ response, body });
+    });
     await page.goto(base + "#thread", { waitUntil: "load" });
     await page.waitForTimeout(1100);
     const th = await page.evaluate(() => ({
@@ -1151,6 +1177,53 @@ function crosswordForPage(cells) {
       return { lives: document.querySelectorAll(".th-dot").length, mentions: /mistakes remaining/i.test(t) };
     });
     check("[ct] …and four mistakes to spare", groups.lives === 4 && groups.mentions, JSON.stringify(groups));
+
+    const rows = await page.evaluate(() => window.dealtRows);
+    const select = (keys) => page.evaluate((ks) => {
+      const tiles = [...document.querySelectorAll(".th-tile")];
+      for (const k of ks) tiles.find((b) => b.dataset.k === k).click();
+    }, keys);
+    const first = page.locator(".th-tile").first();
+    await first.focus();
+    await page.keyboard.press("Space");
+    check("[ct] keyboard focus and pressed state stay on the selected tile",
+      await first.evaluate((b) => document.activeElement === b && b.getAttribute("aria-pressed") === "true"));
+    await page.keyboard.press("Space");
+    const wrong = rows[0].slice(0, 3).concat(rows[1][0]);
+    await select(wrong);
+    await page.dblclick("#th-submit");
+    check("[ct] a double click costs one life and keeps the near miss",
+      await page.locator(".th-dot.gone").count() === 1 && await page.locator(".th-tile.on").count() === 4 &&
+      /One away/.test(await page.textContent("#thHint")));
+    await page.reload();
+    await page.waitForSelector(".th-tile");
+    check("[ct] a miss survives a reload", await page.locator(".th-dot.gone").count() === 1 &&
+      await page.locator(".th-tile.on").count() === 4);
+    await page.click("#th-clear");
+    await select([...wrong].reverse());
+    check("[ct] the same four in a different order cannot be resubmitted", await page.isDisabled("#th-submit"));
+    await select([wrong[3], rows[0][3]]);
+    await page.click("#th-submit");
+    await page.click("#th-shuffle");
+    const order = () => page.locator(".th-tile").evaluateAll((bs) => bs.map((b) => b.dataset.k).join("|"));
+    const shuffled = await order();
+    await page.reload();
+    await page.waitForSelector(".th-tile");
+    check("[ct] shuffled order and solved group persist", await order() === shuffled && await page.locator(".th-solved").count() === 1);
+    for (const keys of rows.slice(1, 3)) {
+      await select(keys);
+      await page.click("#th-submit");
+    }
+    await page.click("#th-last");
+    const record = () => page.evaluate(() => JSON.parse(localStorage.folio_v1).games.thread);
+    const result = await record();
+    check("[ct] reveal finishes the board without a perfect score", result.s === 4 && !result.won && await page.locator(".th-note").count() === 4);
+    await page.reload();
+    await page.click(".daily-review");
+    await page.click("#th-retry");
+    await select(wrong);
+    await page.click("#th-submit");
+    check("[ct] practice leaves the scored board alone", JSON.stringify(await record()) === JSON.stringify(result));
 
     /* A TERM MAY ONLY STAND FOR A GROUP IT WOULD BE FILED UNDER (Sep 2026, on request: "genealogy should
        not be in the 'asia' category, and 'water' should not be in biology"). Two rules do that — a KIND

@@ -278,6 +278,7 @@ async function open(browser, base, viewport, opts) {
       return {
         room: !!document.querySelector(".lib-room"), desk: !!document.querySelector(".lib-desk"),
         hero: rect(document.querySelector(".ld-hero")), also: rect(document.querySelector(".ld-also")), figsBox: rect(document.querySelector(".ld-figs")),
+        heading: rect(document.querySelector(".ld-also h2")), clear: rect(document.querySelector(".ld-clear")),
         tools: rect(document.querySelector(".lib-tools")), shelf: rect(document.querySelector("#bkShelf")),
         k: (document.querySelector(".ld-k") || {}).textContent || "", title: (document.querySelector(".ld-hero h2") || {}).textContent || "",
         big: (document.querySelector(".ld-big") || {}).textContent.replace(/\s+/g, " ").trim(), strip: document.querySelectorAll(".ld-strip i").length,
@@ -298,6 +299,8 @@ async function open(browser, base, viewport, opts) {
     check("[" + label + "] ...and as one segment to a chapter, eight behind and the ninth under way", d.strip === 24 && d.filled === 8 && d.here === 1, JSON.stringify({ n: d.strip, f: d.filled, h: d.here }));
     check("[" + label + "] ...the place in words, and the one button back into it", /Book 9 of 24/.test(d.w) && /^Continue reading$/.test(d.go), d.w + " / " + d.go);
     check("[" + label + "] Also on your desk: the others in progress, most recent first", d.alsoHead === "Also on your desk" && d.alsoRows === "plato-republic,herodotus-histories", d.alsoHead + ": " + d.alsoRows);
+    check("[" + label + "] Clear desk sits to the right of the heading", d.clear && d.clear.l >= d.heading.r && d.clear.r <= d.also.r &&
+      Math.abs((d.clear.t + d.clear.b) - (d.heading.t + d.heading.b)) <= 2, JSON.stringify([d.heading, d.clear]));
     check("[" + label + "] ...and the finished one named under them", /Finished/.test(d.done) && /Meditations/.test(d.done), d.done);
     check("[" + label + "] four figures about the shelf", d.figs.length === 4 && d.figs[0] === TOTAL + " texts on the shelf" && /with the original beside the English$/.test(d.figs[1]) && /^11 traditions$/.test(d.figs[2]) && d.figs[3] === "3 of your books in progress", JSON.stringify(d.figs));
     if (label === "phone") {
@@ -344,9 +347,28 @@ async function open(browser, base, viewport, opts) {
     await wait(page, 500);
     const hero2 = await page.evaluate(() => document.querySelector(".ld-hero").dataset.book);
     check("[" + label + "] ...and the text just read is now the one on the desk", hero2 === "plato-republic", hero2);
+    const reading = () => page.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem("folio_v1")).reading));
+    const beforeClear = await reading();
+    await page.getByRole("button", { name: "Clear desk" }).tap();
+    check("[" + label + "] clearing hides recent books but keeps the current book, finished titles and count", await page.evaluate(() =>
+      !document.querySelector(".ld-row, .ld-more, .ld-clear") && document.querySelector(".ld-hero").dataset.book === "plato-republic" &&
+      /Meditations/.test(document.querySelector(".ld-done").textContent) && document.querySelector(".ld-figs div:last-child b").textContent === "3"));
+    // Keep the first-visit reading guide from covering the Back button on the resumed book.
+    await page.evaluate(() => localStorage.setItem("folio_book_tour_v1", "1"));
+    await page.reload();
+    await page.waitForSelector(".ld-go");
+    check("[" + label + "] the desk stays clear across reload and every reading record is unchanged", await reading() === beforeClear && await page.locator(".ld-row").count() === 0);
     await page.click(".ld-go");
     await wait(page, 900);
     check("[" + label + "] Continue reading opens it", (await page.evaluate(() => location.hash)) === "#book/plato-republic", await page.evaluate(() => location.hash));
+    await page.click("#bkBack");
+    await page.click('.book-tile[data-book="homer-iliad"]');
+    await page.waitForSelector(".bk-prose");
+    check("[" + label + "] a cleared book still opens to the saved chapter", await page.locator('.bk-tab.on[data-ch="9"]').count() > 0);
+    await page.click("#bkBack");
+    await page.waitForSelector(".ld-hero");
+    check("[" + label + "] reopening brings back only that book", await page.locator(".ld-row").count() === 1 &&
+      await page.locator('.ld-top [data-go="homer-iliad"]').count() === 1 && await page.locator('.ld-top [data-go="herodotus-histories"]').count() === 0);
     check("[" + label + "] no script error on the way", errors.length === 0, errors.join(" | "));
     await ctx.close();
   }

@@ -7,7 +7,7 @@
         reads as its biome — the Sahara sand (red above blue), the Congo green (green above red) — where the same view with the switch off is the plain land.
      2  zoomed in (the Alps, 2 km/px) the 10° tiles arrive (biomeTilesResident > 0); with the relief on too the tint stays, and the hillshade with it.
      3  the switch: off in the Legend → no tint, saved in the Atlas's layers (biomes: false), and it survives a reload; on again → the tint.
-     4  a dark theme takes the night palette (the Sahara darker than by day).
+     4  the night palette keeps forests visible and sand darker than by day.
      5  a window (the glossary's Tanzania, on wh-016): the biome button is shown and pressed, the spec asks for the tint; a click turns it off in the
         window (and the device-local preference), the canvas changes, and the Atlas page's own switch is untouched.
      6  no console or page errors. */
@@ -31,10 +31,11 @@ const watch = (page) => {
   page.on("console", (m) => { if (m.type() === "error" && !isNoise(m.text()) && !/GL_INVALID|WebGL|GPU stall/.test(m.text())) errors.push("console: " + m.text().slice(0, 300)); });
 };
 const settle = (page) => page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.tilesSettled() && c.waterSettled(); }, null, { timeout: 120000 }).then(() => true, () => false);
-async function openAtlas(browser, night) {
+async function openAtlas(browser, night, brokenIndex = false) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
   await ctx.addInitScript(TOURS + (night ? `if (!localStorage.getItem("folio_v1")) localStorage.setItem("folio_v1", JSON.stringify({ cards: {}, settings: { night: true, themeAuto: false, theme: "folio" } }));` : ""));
   const page = await ctx.newPage(); watch(page);
+  if (brokenIndex) await page.route("**/vegetation/vegetation.json*", route => route.fulfill({ json: {} }));
   await page.goto(base + "#map", { waitUntil: "load" });
   await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 180000 });
   await A(page, (c) => { c.setLayers({ rivers: false, lakes: false, countries: false, places: false, physical: false, cities: false, borders: false, provinces: false }); if (c.study && c.study.setMode) c.study.setMode("map"); });
@@ -96,9 +97,49 @@ const shot = async (page, name) => { if (SHOTS) { fs.mkdirSync(SHOTS, { recursiv
     const st2 = await A(page, (c) => { const s = c.statsNow(); return { biome: s.biome, patches: s.reliefPatches }; });
     check("with the relief on the tint stays", st2.biome === true, JSON.stringify(st2));
     await shot(page, "page-alps-biomes-relief");
-    await A(page, (c) => c.setLayers({ relief: false }));
+    await A(page, (c) => { c.setLayers({ relief: false, cover: true }); c.setView(7.5, 46.14, .15); });
+    await settle(page); await sleep(500);
+    const grid = () => A(page, (c) => c.statsNow().biomeGrid);
+    check("modern cover draws at the cap in the Rhône valley", await grid() === 3);
+    await shot(page, "page-alps-2021");
+    await A(page, (c) => c.setYear(1800)); await settle(page); await sleep(500);
+    check("a past year hides even cached satellite cover", await grid() === 5 && await page.isDisabled('.atlas2 input[data-layer="cover"]'));
+    await A(page, (c) => c.setYear(2026)); await settle(page); await sleep(500);
+    check("returning to today restores the cover preference", await grid() === 3);
+    await A(page, (c) => c.setView(7.5, 46.14, 2)); await settle(page); await sleep(500);
+    check("the regional survey replaces close observations when zooming out", await grid() === 15);
+    await A(page, (c) => c.setView(18, 12, 12)); await settle(page); await sleep(500);
+    const observed = () => A(page, (c) => c.statsNow().observed);
+    check("the whole globe uses the 2021 overview", await observed() && await grid() === 0);
+    await shot(page, "page-africa-2021");
+    await A(page, (c) => c.setYear(1800)); await settle(page); await sleep(500);
+    check("a past globe returns to potential vegetation", !await observed() && await A(page, (c) => c.statsNow().biome));
+    await A(page, (c) => { c.setYear(2026); c.setView(170.14, -43.6, .15); });
+    await settle(page); await sleep(500);
+    check("the Southern Alps receive close observations", await observed() && await grid() === 3);
+    await A(page, (c) => c.setLayers({ relief: true })); await settle(page); await sleep(500);
+    check("modern tint and fine relief draw together in New Zealand", await A(page, (c) => {
+      const s = c.statsNow();
+      return s.reliefFine > 0 && s.observed && c.view.biome.tiles.every(k => c.renderer.biomeTileLoaded(k)) && !c.renderer.gl.getError();
+    }));
+    await shot(page, "page-nz-2021-relief");
+    await A(page, (c) => { c.setLayers({ relief: false }); c.setView(12, -75, .15); }); await settle(page); await sleep(500);
+    check("WorldCover marks missing polar observations", await observed() && await grid() === 0 &&
+      await page.locator(".atlas2-cover-note").innerText() === "(no data here)");
+    await A(page, (c) => c.setLayers({ cover: false }));
   }
   await ctx.close();
+
+  sect("3) an unreadable tile index leaves the right overview in each era");
+  {
+    const o = await openAtlas(browser, false, true);
+    await A(o.page, (c) => { c.setYear(2026); c.setLayers({ cover: true }); c.setView(7.5, 46.14, .15); });
+    await o.page.waitForFunction(() => document.querySelector(".atlas2-cover-note")?.textContent === "(overview only)");
+    check("modern cover settles on the overview", await settle(o.page) && await A(o.page, c => c.renderer.biomeB0Loaded(true)));
+    await A(o.page, c => c.setYear(1800));
+    check("the past still settles and replaces the satellite overview", await settle(o.page) && await A(o.page, c => c.renderer.biomeB0Loaded(false)));
+    await o.ctx.close();
+  }
 
   sect("4) a dark theme takes the night palette");
   {
@@ -106,6 +147,8 @@ const shot = async (page, name) => { if (SHOTS) { fs.mkdirSync(SHOTS, { recursiv
     const o = await openAtlas(browser, true);
     await A(o.page, (c) => { c.setView(18, 12, 12); c.setYear(2026); }); await settle(o.page); await sleep(500);
     const night = await colourAt(o.page, 15, 23);
+    const forest = await colourAt(o.page, 22, 0);
+    check("night keeps the Congo forest green and its midtones visible", forest[1] >= 100 && forest[1] > forest[0] + 5, forest.join(","));
     check("the Sahara is darker at night than by day, and still sand", night[0] + night[1] + night[2] < day[0] + day[1] + day[2] - 150 && night[0] > night[2], night.join(",") + " vs " + day.join(","));
     await shot(o.page, "page-africa-biomes-dark");
     await o.ctx.close();

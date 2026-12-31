@@ -59,8 +59,7 @@ having existed; a king earns his by what changed under him. *Shalmaneser III rul
 
 ## Making the collection
 
-**The collection does not exist yet and this plan creates it** — the node, its tree, its `COLL_THEME`
-hue and its `COLLECTION_ICON` row all ship with the file.
+The collection node, deck tree, `COLL_THEME` hue and `COLLECTION_ICON` row shipped with this plan.
 
 **The id is `mesopotamia` and the card prefix is `me-`**, free of every existing prefix and no prefix
 of any of them. The deck ids are also `me-…`.

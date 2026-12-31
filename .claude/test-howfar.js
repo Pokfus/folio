@@ -82,8 +82,11 @@ function serve() {
       check("[reveal] the guess is green on a win (--good)", !!c && c.cls === "hf-guess ok" && c.col === hex(c.good), JSON.stringify(c)); }
     await shot(page, "howfar-desktop-reveal");
     await page.click("#hfNext"); await page.waitForTimeout(150);
+    check("[reference] the actual distance carries forward on the same scale",
+      await page.locator("#hfCue meter").evaluate((el, km) => el.value === km && el.max === 12500, rounds[0].km));
     st = await guess(page, Math.round(rounds[1].km * 1.25));
-    check("[judge] 25 % over loses", /round lost/.test(st.fb) && /25% over/.test(st.fb) && st.score === "1 won", st.fb);
+    const loss = "Outside the margin. Round lost.";
+    check("[judge] 25 % over loses", st.fb.includes(loss) && /25% over/.test(st.fb) && st.score === "1 won", st.fb);
     { const c = await page.evaluate(() => { const g = document.querySelector("#hfFb .hf-guess"), cs = getComputedStyle(document.body); return g && { cls: g.className, col: getComputedStyle(g).color, good: cs.getPropertyValue("--good").trim(), zh: cs.getPropertyValue("--zh").trim() }; });
       const hex = (h) => { const n = parseInt(h.replace("#", ""), 16); return "rgb(" + ((n >> 16) & 255) + ", " + ((n >> 8) & 255) + ", " + (n & 255) + ")"; };
       check("[reveal] the guess is red on a loss (--zh)", !!c && c.cls === "hf-guess no" && c.col === hex(c.zh), JSON.stringify(c)); }
@@ -97,7 +100,7 @@ function serve() {
     check("[judge] 9.5 % over is inside the margin", /round won/.test(st.fb), st.fb);
     await page.click("#hfNext"); await page.waitForTimeout(150);
     st = await guess(page, Math.round(rounds[3].km * 0.89));
-    check("[judge] 11 % under is outside it", /round lost/.test(st.fb) && /under/.test(st.fb), st.fb);
+    check("[judge] 11 % under is outside it", st.fb.includes(loss) && /under/.test(st.fb), st.fb);
     await page.click("#hfNext"); await page.waitForTimeout(150);
     st = await guess(page, Math.round(rounds[4].km));
     check("[judge] the last round", /round won/.test(st.fb) && st.next === "See your score", st.fb);
@@ -105,11 +108,25 @@ function serve() {
     await page.click("#hfNext"); await page.waitForTimeout(300);
     st = await state(page);
     check("[end] 3 / 5 within 10%", /3 \/ 5/.test(st.q) && st.next === "Back to Home", st.q);
+    const marks = await page.locator(".map-recap .hf-mark").evaluateAll((els) => els.map((el) => {
+      const [r, g, b] = getComputedStyle(el).color.match(/\d+/g).map(Number);
+      return { symbol: el.textContent, green: g > Math.max(r, b), red: r > Math.max(g, b) };
+    }));
+    check("[end] green ticks and red crosses", marks.map((m) => m.symbol).join("") === "✓✗✓✗✓" &&
+      marks.every((m) => m.symbol === "✓" ? m.green : m.red), JSON.stringify(marks));
     const g = await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1") || "{}").games || {});
     check("[end] S.games.howfar records the run and drops the progress", g.howfar && g.howfar.played === true && g.howfar.s === 3 && g.howfar.n === 5 && !g.howfar.prog && g.howfar.won === false, JSON.stringify(g.howfar));
     await page.reload({ waitUntil: "load" }); await page.waitForTimeout(1200);
     const locked = await page.evaluate(() => document.body.innerText);
     check("[end] one play a day: the placard", /Played today/.test(locked) && /How far\?/.test(locked), "");
+    await page.click(".daily-review");
+    await page.waitForSelector("[data-hf-retry]");
+    check("[review] five routes and the closest estimate", await page.locator(".map-recap li").count() === 5 && /Closest/.test(await page.textContent(".map-recap")));
+    await page.click("[data-hf-retry]");
+    await guess(page, Math.round(rounds[1].km));
+    await page.click("#hfNext");
+    const after = await page.evaluate(() => JSON.parse(localStorage.folio_v1));
+    check("[practice] one scored play, unchanged result", after.gameLog.howfar.plays === 1 && after.games.howfar.s === 3 && !after.games.howfar.prog);
     await ctx.close();
 
     // ---- 4. imperial ----
@@ -126,6 +143,8 @@ function serve() {
     // ---- 5. the home tile, and the phone ----
     const [c3, p3] = await open({ width: 390, height: 844 });
     await p3.goto(base, { waitUntil: "load" }); await p3.waitForTimeout(1400);
+    await p3.click("#welcome-games");
+    await p3.waitForSelector("#g-howfar");
     const tile = await p3.evaluate(() => { const t = document.getElementById("g-howfar"); return t ? (t.querySelector(".gt-title") || {}).textContent : null; });
     check("[home] a How far? tile", tile === "How far?", String(tile));
     await p3.goto(base + "#howfar", { waitUntil: "load" }); await p3.reload({ waitUntil: "load" });
@@ -133,6 +152,28 @@ function serve() {
     const lay = await p3.evaluate(() => { const c = document.querySelector("#hfGame").getBoundingClientRect(), b = document.querySelector("#hfBoard").getBoundingClientRect(); return { docW: document.documentElement.scrollWidth, winW: innerWidth, inside: c.left >= b.left - 1 && c.right <= b.right + 1 && c.bottom <= b.bottom + 1 }; });
     check("[phone] the card inside the board, no horizontal scroll", lay.inside && lay.docW <= lay.winW, JSON.stringify(lay));
     await shot(p3, "howfar-phone-round");
+    async function stackedFeedback(result) {
+      const [actual, guess, outcome] = (await p3.innerText("#hfFb")).split("\n", 3);
+      return actual.startsWith("It is ") && guess?.startsWith("You guessed ") && outcome === result;
+    }
+    const distance = await api(p3, "a.rounds()[0].km");
+    const edge = await guess(p3, distance * 1.1002);
+    check("[phone] a narrow loss does not print a winning margin", /just over 10% high/.test(edge.fb) && edge.fb.includes(loss), edge.fb);
+    check("[phone] the distance, guess and loss each have their own line", await stackedFeedback(loss));
+    check("[phone] Next round fills the width of the feedback", await p3.evaluate(() =>
+      document.querySelector("#hfNext").offsetWidth === document.querySelector("#hfFb").offsetWidth));
+    await shot(p3, "howfar-phone-loss");
+    check("[phone] the reveal compares distances on the same scale", await p3.evaluate(() => {
+      const bars = [...document.querySelectorAll(".hf-bar meter")];
+      return bars.length === 2 && bars[0].max === bars[1].max && bars[0].value < bars[1].value;
+    }));
+    await p3.click("#hfNext");
+    const lower = await guess(p3, await api(p3, "a.rounds()[1].km * 0.8998"));
+    check("[phone] a narrow loss below the margin", /just over 10% low/.test(lower.fb) && lower.fb.includes(loss), lower.fb);
+    await p3.click("#hfNext");
+    const inclusive = await guess(p3, await api(p3, "a.rounds()[2].km * 1.1"));
+    check("[judge] exactly 10% high wins", /round won/.test(inclusive.fb), inclusive.fb);
+    check("[phone] the distance, guess and win each have their own line", await stackedFeedback("Within 10% — round won!"));
     await c3.close();
 
     check("[page] no page errors", errors.length === 0, errors.slice(0, 3).join(" | "));

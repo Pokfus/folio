@@ -4,7 +4,7 @@
    daily quotes have gloss links"). `wireDailyQuote` used to return for a quote with no `o` block BEFORE the
    caption was linked, so 23 of 52 quotes (Bacon, Newton, Tolkien…) linked nothing.
 
-   Walks the whole running order (a fake clock advances the quote a minute at a time) and asserts, per quote:
+   Walks the whole running order (a fake clock advances the quote 30 seconds at a time) and asserts, per quote:
      A  the author line carries a glossary link (unless listed in NO_AUTHOR_TERM, with the reason)
      B  the source line carries a link (unless listed in NO_SOURCE_TERM, with the reason)
      C  no caption links a known wrong term (a word of a title matching a different term)
@@ -56,10 +56,13 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   const browser = await chromium.launch(LAUNCH);
   const page = await browser.newPage({ viewport: { width: 1000, height: 900 } });
   await page.clock.install();
+  await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({ active: ["egypt"] })));  // returning dashboard
   await page.goto("http://localhost:" + PORT + "/index.html#home");
   await page.clock.runFor(3000);
   await page.waitForSelector(".daily-quote figcaption");
   const quote = page.locator(".daily-quote blockquote .dq-live");
+  check("the quote countdown lasts 30 seconds", await page.locator(".daily-quote figcaption").evaluate(
+    (caption) => getComputedStyle(caption, "::before").animationDuration === "30s"));
   const heights = new Set();
   const seen = new Map();
   for (let i = 0; i < SHIPPED.length + 10 && seen.size < SHIPPED.length; i++) {
@@ -68,21 +71,38 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
       const author = c.querySelector(":scope > .dq-live"), src = c.querySelector(".dq-src");
       const keys = (el) => el ? [...el.querySelectorAll(".ttip[data-k]")].map((e) => e.dataset.k) : [];
       return { q: document.querySelector(".daily-quote blockquote .dq-live").textContent, a: author ? author.textContent : "",
+        alternate: !!document.querySelector(".daily-quote:is(.dq-flip), .daily-quote .dq-translate, .daily-quote .dq-orig"),
         s: src ? (src.querySelector(".dq-live") || src).textContent : "", ak: keys(author), sk: keys(src),
         bad: [...c.querySelectorAll(".ttip[data-k]")].map((e) => e.dataset.k).filter((k) => !(k in (window.GLOSSARY || {}))) };
     });
     heights.add(await page.locator(".daily-quote").evaluate((el) => el.offsetHeight));
     if (r) seen.set(r.q, r);
-    // Sample once per minute. An extra second per step eventually skips a quote as the pool grows.
-    await page.clock.runFor(60000);
+    // Sample once per quote. An extra second per step eventually skips a quote as the pool grows.
+    await page.clock.runFor(30000);
   }
   check("the running order showed every shipped quote", seen.size === SHIPPED.length, seen.size + " of " + SHIPPED.length);
+  check("every quote shows only its English text, author and source, without a translation control", SHIPPED.every((q) => {
+    const r = seen.get(q.t);
+    return r && !r.alternate && r.a === q.a && r.s === (q.s || "");
+  }));
   check("every quote occupies the same height", heights.size === 1);
   const order = [...seen.keys()];
   const i = order.indexOf(await quote.textContent());
   await page.locator(".daily-quote blockquote").dblclick();
   await page.clock.runFor(750);
-  check("a double tap advances exactly one quote", await quote.textContent() === order[(i + 1) % order.length]);
+  check("double-clicking the text leaves the quote alone", await quote.textContent() === order[i]);
+  await page.getByRole("button", { name: "Next quote", exact: true }).click();
+  await page.clock.runFor(750);
+  check("one click on the quotation marks advances exactly one quote", await quote.textContent() === order[(i + 1) % order.length]);
+  const fig = page.locator(".daily-quote");
+  const english = await quote.textContent();
+  await fig.locator("blockquote").click();
+  await page.clock.runFor(750);
+  check("a single tap on the quote leaves it alone", await quote.isVisible() && await quote.textContent() === english);
+  await fig.press("ArrowRight");
+  await page.clock.runFor(500);
+  check("the right arrow advances one quote and keeps focus", await quote.textContent() === order[(i + 2) % order.length] &&
+    await fig.evaluate((el) => el === document.activeElement));
   const noA = [], noS = [], wrong = [], unknown = [];
   for (const r of seen.values()) {
     if (!r.ak.length && !NO_AUTHOR_TERM[r.a]) noA.push(r.a);

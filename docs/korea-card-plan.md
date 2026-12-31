@@ -1,8 +1,7 @@
 # Korea — a 1000-card running order
 
-The plan for `korea`, a new collection: every card's number, topic and deck, fixed in advance so the
-collection can be grown one card at a time over many sessions without anyone having to remember what
-was intended.
+All 1,000 planned cards in `korea` are written. This running order records each card’s number, topic
+and deck, with the answer after a dash where the wording differs.
 
 It is the sixteenth of these and the eleventh history collection. Read `docs/greece-card-plan.md` first
 if this is the first plan you have met; the mechanics are identical and are not repeated here.
@@ -202,7 +201,7 @@ either invent detail about the one or throw it away about the other.
 
 **And a modern deck is not the same as a modern bias.** What this plan refuses is not the weighting but
 the direction of reading: the earlier decks are not a run-up. `ko-291 Goryeo` is not there to explain
-`ko-887 Hangul`, and Silla's bone-rank system is not carded because it prefigures anything. Each period
+`ko-424 Hangul`, and Silla's bone-rank system is not carded because it prefigures anything. Each period
 is written as a place people lived in.
 
 The one deck whose size is arithmetic rather than judgement is **The Three Kingdoms at 125**, the
@@ -983,13 +982,59 @@ Gyeongbokgung, Taejo of Joseon, Sadae, Jurchen people, Cheugugi, Ōei Invasion (
 Toyotomi Hideyoshi, Imjin War, Siege of Busanjin and Veritable Records of Sejong. `Six_Garrisons` is the Northern
 Wei towns, so Joseon's took `Six_Garrisons_of_Joseon`. Only Gyeongbokgung's Atlas place was added.
 
+## What the fifty-first to sixtieth tens found (Dec 2026)
+
+`ko-501`–`ko-600` finish the Imjin War, cover the Manchu invasions, court factions and Silhak,
+and open the society and economy deck. Of the 100 answer terms, 97 are
+new to the glossary. Yi Sun-sin and the Battle of Noryang share entries with `jp-400` and `jp-401`.
+The embassies to the Qing in `ko-532` use `Joseon_missions_to_China`, which already has the alias
+*yeonhaengsa* for `cnh-797`. Use *Prince Sado* in the prose since *sado* also means the Japanese
+tea ceremony. An Jeong-bok joins An Hyang and An Gyeon in `ARTICLE_IS_NAME`.
+
+`ko-601`–`ko-700` finish the society and economy deck, cover the opening of Korea, the Korean
+Empire and colonial rule, and begin the resistance deck. These cards
+add 79 glossary terms, revise 16 and share five unchanged entries. The Imo Incident in `ko-625`
+is the soldiers’ revolt of 1882. The death of Crown Prince Sado in 1762 retains the separate
+entry *Imo tragedy*. The Righteous Army movement in `ko-651` covers the years from 1895 to 1910,
+while *righteous armies* also covers volunteers who fought during the Imjin War.
+
+`ko-701`–`ko-800` finish the resistance deck, cover colonial society, division and the Korean War,
+and open the North Korea deck. The 100 answers add 90 glossary terms and
+update ten shared entries. The Manchurian guerrilla faction uses the existing `Guerrilla_faction` entry,
+which also covers the name *partisan faction*.
+
+The three changes of control in Seoul in `ko-757`, `ko-761` and `ko-766` have separate entries. For
+September 1950 the date of the recapture follows the end of street fighting on 28 September.
+The handover to the civilian government took place the following day. The estimates in `ko-776`
+distinguish civilian deaths from total deaths. The Sinchon figure in `ko-779` is the North Korean
+government’s claim. Accounts differ on responsibility for the killings.
+
+`ko-801`–`ko-900` finish the North Korea deck, cover South Korea and inter-Korean relations,
+and begin the language and Hangul deck. The 100 answers add 82 glossary terms and update
+18 shared entries.
+
+`ko-804` covers the famine and `ko-805` explains why estimates of excess deaths vary.
+`ko-838` covers the Gwangju Uprising and `ko-839` the killing of civilians during its suppression.
+`ko-882` examines the disputed Altaic hypothesis alongside the Koreanic family in `ko-015`.
+`ko-887` explains the names of the alphabet in both states. Its invention is in `ko-424`
+and the book explaining the letters is in `ko-425`.
+
+`ko-901`–`ko-1000` finish the language and Hangul deck and fill the last four decks on religion,
+art, literature and performance, and daily life. Each answer adds a glossary entry.
+
+`ko-909` uses *gut ritual* to distinguish the ceremony from the anatomical term. The holiday
+offerings in `ko-914` are a particular form of the ancestral rites in `ko-464`. The two ceramics
+cards `ko-928` and `ko-929` explain how glazes and slips work, building on celadon, inlay and
+buncheong in `ko-350`, `ko-351` and `ko-494`. The final card traces the migration and settlement
+of the Korean diaspora. Its independence activism appears in `ko-708`.
+
 ## Living beside the other collections
 
 **Six card titles are shared with collections already planned, and every one of them is deliberate.**
 Three with Japan — `ko-646`/`jp-648` *The Japanese protectorate over Korea*, `ko-664`/`jp-716`
 *Industrialisation in colonial Korea*, `ko-686`/`jp-721` *The Korean independence movement* — one with
 the Second World War (`ko-856`/`ww2-957` *The division of Korea*), and two with World History
-(`ko-291`/`wh-540` *Goryeo*, `ko-887`/`wh-725` *Hangul*).
+(`ko-291`/`wh-540` *Goryeo*, `ko-424`/`wh-725` *Hangul*).
 
 **Write the pair deliberately, from the side the collection is about.** Japan's `jp-716` is a card about
 what the Japanese empire built and why; Korea's `ko-664` is a card about what it did to the country it
@@ -1609,288 +1654,288 @@ where its findings go.
     ko-500  The fall of Seoul and Pyongyang — Seonjo
     ko-501  Yi Sun-sin
     ko-502  The turtle ship
-    ko-503  The naval campaign of 1592
+    ko-503  The naval campaign of 1592 — Yi Sun-sin’s first naval campaign
     ko-504  The Battle of Hansan Island
     ko-505  The righteous armies
-    ko-506  Monk-soldiers in the Imjin War
-    ko-507  The Ming intervention
+    ko-506  Monk-soldiers in the Imjin War — Joseon monk soldiers
+    ko-507  The Ming intervention — Ming intervention in Korea
     ko-508  The Battle of Pyongyang
     ko-509  The siege of Jinju
     ko-510  The Imjin War peace negotiations
-    ko-511  The second invasion of 1597
-    ko-512  Yi Sun-sin's dismissal and return
+    ko-511  The second invasion of 1597 — Jeongyu War
+    ko-512  Yi Sun-sin's dismissal and return — Yi Sun-sin’s reinstatement
     ko-513  The Battle of Myeongnyang
     ko-514  The Battle of Noryang
-    ko-515  The end of the Imjin War
-    ko-516  The Imjin War's cost to Korea
-    ko-517  Korean captives taken to Japan
+    ko-515  The end of the Imjin War — Japanese withdrawal from Korea
+    ko-516  The Imjin War's cost to Korea — human cost of the Imjin War
+    ko-517  Korean captives taken to Japan — Korean captives in Japan
     ko-518  Korean potters in Japan
-    ko-519  The Imjin War's effect on Japan and Ming China
-    ko-520  The Imjin War in Korean memory
+    ko-519  The Imjin War's effect on Japan and Ming China — East Asian aftermath of the Imjin War
+    ko-520  The Imjin War in Korean memory — Nanjung ilgi
 
 ## Later Joseon
 
 ### Recovery and the Manchu invasions — `ko-manchu`
 
-    ko-521  Joseon after the Imjin War
-    ko-522  Rebuilding the country
+    ko-521  Joseon after the Imjin War — postwar Joseon
+    ko-522  Rebuilding the country — Changdeokgung
     ko-523  Gwanghaegun
     ko-524  Gwanghaegun's foreign policy
-    ko-525  The deposition of Gwanghaegun
+    ko-525  The deposition of Gwanghaegun — Injo Restoration
     ko-526  King Injo
-    ko-527  The first Manchu invasion
-    ko-528  The second Manchu invasion
+    ko-527  The first Manchu invasion — First Manchu invasion of Korea
+    ko-528  The second Manchu invasion — Second Manchu invasion of Korea
     ko-529  The siege of Namhansanseong
-    ko-530  Joseon's surrender to the Qing
-    ko-531  The hostage princes
-    ko-532  Joseon and the Qing after 1637
+    ko-530  Joseon's surrender to the Qing — surrender at Samjeondo
+    ko-531  The hostage princes — Joseon hostage princes
+    ko-532  Joseon and the Qing after 1637 — yeonhaengsa
     ko-533  The northern expedition plan
-    ko-534  Loyalty to the fallen Ming
-    ko-535  Joseon's sense of itself after the invasions
-    ko-536  Population and economy after the wars
-    ko-537  The land survey and tax reform
+    ko-534  Loyalty to the fallen Ming — Daebodan
+    ko-535  Joseon's sense of itself after the invasions — Little China
+    ko-536  Population and economy after the wars — Gyeongsin famine
+    ko-537  The land survey and tax reform — yangjeon
     ko-538  The Daedongbeop
-    ko-539  Military reorganisation in later Joseon
-    ko-540  Seventeenth-century Joseon society
+    ko-539  Military reorganisation in later Joseon — Five Military Commands
+    ko-540  Seventeenth-century Joseon society — jongbeop
 
 ### Factional politics and the late Joseon court — `ko-factions`
 
-    ko-541  Factionalism in Joseon
-    ko-542  The origins of the Joseon factions
+    ko-541  Factionalism in Joseon — bungdang politics
+    ko-542  The origins of the Joseon factions — dispute over the personnel secretaryship
     ko-543  The Easterners and Westerners
     ko-544  The Southerners and Northerners
     ko-545  The Noron and Soron
-    ko-546  The rites controversies
-    ko-547  Factional purges
-    ko-548  The literati purges of the sixteenth century
+    ko-546  The rites controversies — Yesong controversies
+    ko-547  Factional purges — Gisa reversal
+    ko-548  The literati purges of the sixteenth century — literati purges
     ko-549  Jo Gwang-jo
     ko-550  King Sukjong
-    ko-551  Sukjong's court and its reversals
+    ko-551  Sukjong's court and its reversals — hwanguk
     ko-552  Jang Huibin
     ko-553  King Yeongjo
-    ko-554  The policy of impartiality
-    ko-555  Prince Sado
-    ko-556  The death of Prince Sado
+    ko-554  The policy of impartiality — Tangpyeong policy
+    ko-555  Prince Sado — Crown Prince Sado
+    ko-556  The death of Prince Sado — Imo tragedy
     ko-557  King Jeongjo
-    ko-558  Jeongjo's reforms
+    ko-558  Jeongjo's reforms — Jangyongyeong
     ko-559  Hwaseong Fortress
     ko-560  The Kyujanggak
-    ko-561  Jeongjo's death and its aftermath
-    ko-562  In-law politics
+    ko-561  Jeongjo's death and its aftermath — Sunjo
+    ko-562  In-law politics — sedo politics
     ko-563  The Andong Kim clan
-    ko-564  The weakening of the monarchy
-    ko-565  Court politics and the Joseon state's capacity
+    ko-564  The weakening of the monarchy — Heonjong
+    ko-565  Court politics and the Joseon state's capacity — Border Defence Council
 
 ### Silhak and new learning — `ko-silhak`
 
     ko-566  Silhak
-    ko-567  The origins of practical learning
+    ko-567  The origins of practical learning — Yi Su-gwang
     ko-568  Yu Hyeongwon
     ko-569  Yi Ik
-    ko-570  Land reform proposals in later Joseon
-    ko-571  The Northern Learning school
+    ko-570  Land reform proposals in later Joseon — yeojeon system
+    ko-571  The Northern Learning school — Northern Learning
     ko-572  Bak Jiwon
     ko-573  Bak Jega
     ko-574  Hong Daeyong
     ko-575  Jeong Yagyong
-    ko-576  Jeong Yagyong's exile and writings
+    ko-576  Jeong Yagyong's exile and writings — Dasan Chodang
     ko-577  Mongmin simseo
-    ko-578  Silhak and statecraft
-    ko-579  Silhak geography and history
-    ko-580  Kim Jeongho and the Daedongyeojido
-    ko-581  Western learning in Joseon
-    ko-582  Catholicism enters Korea
-    ko-583  The Korean Catholic community
-    ko-584  The persecution of Catholics in Joseon
-    ko-585  Silhak's limits and legacy
+    ko-578  Silhak and statecraft — Gyeongse yupyo
+    ko-579  Silhak geography and history — An Jeong-bok
+    ko-580  Kim Jeongho and the Daedongyeojido — Daedongyeojido
+    ko-581  Western learning in Joseon — Seohak
+    ko-582  Catholicism enters Korea — Yi Seung-hun
+    ko-583  The Korean Catholic community — Myeongnyebang community
+    ko-584  The persecution of Catholics in Joseon — Sinyu Persecution
+    ko-585  Silhak's limits and legacy — Yeoyudang jeonseo
 
 ### Society and economy in later Joseon — `ko-lateeconomy`
 
-    ko-586  The later Joseon economy
-    ko-587  Commercial agriculture in Joseon
-    ko-588  New crops in Joseon
-    ko-589  Rural markets
-    ko-590  Joseon merchants
+    ko-586  The later Joseon economy — Sinhae tonggong
+    ko-587  Commercial agriculture in Joseon — red ginseng
+    ko-588  New crops in Joseon — sweet potato
+    ko-589  Rural markets — jangsi
+    ko-590  Joseon merchants — Kaesong merchants
     ko-591  The gongin
-    ko-592  Mining in later Joseon
-    ko-593  Handicraft production in Joseon
-    ko-594  Money in later Joseon
-    ko-595  The decline of slavery in Joseon
-    ko-596  The abolition of public slavery
-    ko-597  Social mobility in later Joseon
-    ko-598  The purchase of yangban status
+    ko-592  Mining in later Joseon — silver mining in Joseon
+    ko-593  Handicraft production in Joseon — brass casting in Joseon
+    ko-594  Money in later Joseon — Sangpyeong Tongbo
+    ko-595  The decline of slavery in Joseon — nobi jongmobeop
+    ko-596  The abolition of public slavery — emancipation of the gongnobi
+    ko-597  Social mobility in later Joseon — surname adoption in Joseon
+    ko-598  The purchase of yangban status — gongmyeongcheop
     ko-599  Population growth in later Joseon
-    ko-600  Village society in Joseon
-    ko-601  Popular culture in later Joseon
+    ko-600  Village society in Joseon — hyangyak
+    ko-601  Popular culture in later Joseon — Namsadang nori
     ko-602  Pansori
-    ko-603  Talchum and mask dance
-    ko-604  Genre painting
+    ko-603  Talchum and mask dance — talchum
+    ko-604  Genre painting — pungsokhwa
     ko-605  Kim Hongdo
     ko-606  Sin Yunbok
-    ko-607  Vernacular fiction in Joseon
+    ko-607  Vernacular fiction in Joseon — Tale of Hong Gildong
     ko-608  The Tale of Chunhyang
-    ko-609  Women's writing in Joseon
-    ko-610  Joseon's shifting social order
+    ko-609  Women's writing in Joseon — Hanjungnok
+    ko-610  Joseon's shifting social order — Yangbanjeon
 
 ### Crisis and opening — `ko-opening`
 
-    ko-611  The nineteenth-century crisis in Joseon
-    ko-612  Peasant unrest in nineteenth-century Korea
+    ko-611  The nineteenth-century crisis in Joseon — samjeong
+    ko-612  Peasant unrest in nineteenth-century Korea — minran
     ko-613  The Hong Gyeongnae rebellion
-    ko-614  The 1862 peasant uprisings
+    ko-614  The 1862 peasant uprisings — Imsul uprisings
     ko-615  Donghak
     ko-616  Choe Jeu
-    ko-617  The Daewongun
-    ko-618  The Daewongun's reforms
-    ko-619  The persecution of 1866
+    ko-617  The Daewongun — Heungseon Daewongun
+    ko-618  The Daewongun's reforms — suppression of the seowon
+    ko-619  The persecution of 1866 — Byeongin persecution
     ko-620  The French and American expeditions to Korea
-    ko-621  Joseon's isolation policy
+    ko-621  Joseon's isolation policy — cheokhwabi
     ko-622  Queen Min
     ko-623  The Treaty of Ganghwa
-    ko-624  The opening of Korea
+    ko-624  The opening of Korea — Korea–United States Treaty of 1882
     ko-625  The Imo Incident
     ko-626  The Gapsin Coup
     ko-627  Kim Ok-gyun and the enlightenment party
-    ko-628  Chinese and Japanese rivalry in Korea
+    ko-628  Chinese and Japanese rivalry in Korea — Convention of Tientsin
     ko-629  The Donghak Peasant Revolution
-    ko-630  The First Sino-Japanese War and Korea
+    ko-630  The First Sino-Japanese War and Korea — First Sino-Japanese War
 
 ## Empire, Colony and Division
 
 ### The Korean Empire and annexation — `ko-empire`
 
     ko-631  The Gabo Reforms
-    ko-632  The assassination of Queen Min
-    ko-633  The king's flight to the Russian legation
+    ko-632  The assassination of Queen Min — Eulmi Incident
+    ko-633  The king's flight to the Russian legation — Agwan Pacheon
     ko-634  The Korean Empire
-    ko-635  Emperor Gojong
+    ko-635  Emperor Gojong — Gojong of Korea
     ko-636  The Gwangmu Reforms
-    ko-637  Modernisation under the Korean Empire
+    ko-637  Modernisation under the Korean Empire — Gyeongin Line
     ko-638  The Independence Club
     ko-639  Seo Jaepil
     ko-640  The Independent newspaper
-    ko-641  Korea between Russia and Japan
+    ko-641  Korea between Russia and Japan — Nishi–Rosen Agreement
     ko-642  The Russo-Japanese War and Korea
     ko-643  The 1904 protocol
     ko-644  The Taft-Katsura memorandum
     ko-645  The Eulsa Treaty of 1905
     ko-646  The Japanese protectorate over Korea
-    ko-647  Ito Hirobumi as resident-general
+    ko-647  Ito Hirobumi as resident-general — Itō Hirobumi
     ko-648  The Hague Secret Emissary Affair
     ko-649  The abdication of Gojong
     ko-650  The disbanding of the Korean army
     ko-651  The Righteous Army movement
-    ko-652  An Junggeun
+    ko-652  An Junggeun — Ahn Jung-geun
     ko-653  The assassination of Ito Hirobumi
-    ko-654  The annexation of 1910
-    ko-655  How the annexation was justified and contested
+    ko-654  The annexation of 1910 — Japan–Korea Treaty of 1910
+    ko-655  How the annexation was justified and contested — legality of the annexation of Korea
 
 ### Colonial rule — `ko-colonialrule`
 
     ko-656  Japanese colonial rule in Korea
     ko-657  The Government-General of Korea
-    ko-658  The military police period
-    ko-659  The land survey of 1910 to 1918
-    ko-660  Colonial land ownership
+    ko-658  The military police period — military rule in colonial Korea
+    ko-659  The land survey of 1910 to 1918 — Land Survey Project
+    ko-660  Colonial land ownership — tenant farming in colonial Korea
     ko-661  The Oriental Development Company
-    ko-662  Colonial economic policy in Korea
-    ko-663  The rice export policy
-    ko-664  Industrialisation in colonial Korea
-    ko-665  Colonial infrastructure in Korea
-    ko-666  Colonial education policy
-    ko-667  The Japanese language in Korean schools
-    ko-668  Colonial law and policing
-    ko-669  The colonial press in Korea
+    ko-662  Colonial economic policy in Korea — Company Ordinance
+    ko-663  The rice export policy — Rice Production Increase Plan
+    ko-664  Industrialisation in colonial Korea — Chōsen Nitrogen Fertiliser Company
+    ko-665  Colonial infrastructure in Korea — Gyeongbu Line
+    ko-666  Colonial education policy — Korean Education Ordinance
+    ko-667  The Japanese language in Korean schools — common schools in colonial Korea
+    ko-668  Colonial law and policing — police summary judgement in Korea
+    ko-669  The colonial press in Korea — Dong-A Ilbo
     ko-670  The cultural rule period
-    ko-671  Korean business under colonial rule
-    ko-672  Korean labour under colonial rule
-    ko-673  Migration out of colonial Korea
-    ko-674  Koreans in Japan
-    ko-675  Koreans in Manchuria
-    ko-676  The wartime mobilisation of Korea
-    ko-677  Forced labour
-    ko-678  The name-change policy
+    ko-671  Korean business under colonial rule — Gyeongseong Spinning and Weaving Company
+    ko-672  Korean labour under colonial rule — Wonsan general strike
+    ko-673  Migration out of colonial Korea — emigration from colonial Korea
+    ko-674  Koreans in Japan — Zainichi Koreans
+    ko-675  Koreans in Manchuria — Gando
+    ko-676  The wartime mobilisation of Korea — National Mobilization Law
+    ko-677  Forced labour — Korean forced labour
+    ko-678  The name-change policy — Sōshi-kaimei
     ko-679  Shinto shrine worship in Korea
-    ko-680  Conscription of Koreans
+    ko-680  Conscription of Koreans — conscription of Koreans into the Japanese military
     ko-681  The comfort women system
-    ko-682  The historical record of the comfort women
-    ko-683  Colonial collaboration
-    ko-684  The debate over colonial modernity
-    ko-685  What the colonial period did to Korea
+    ko-682  The historical record of the comfort women — Kim Hak-sun
+    ko-683  Colonial collaboration — chinilpa
+    ko-684  The debate over colonial modernity — colonial modernisation theory
+    ko-685  What the colonial period did to Korea — colonial legacy in Korea
 
 ### Resistance and the independence movement — `ko-resistance`
 
     ko-686  The Korean independence movement
     ko-687  The March First Movement
-    ko-688  The Declaration of Independence of 1919
-    ko-689  The suppression of the March First Movement
-    ko-690  The Provisional Government in Shanghai
+    ko-688  The Declaration of Independence of 1919 — Korean Declaration of Independence
+    ko-689  The suppression of the March First Movement — Jeamni massacre
+    ko-690  The Provisional Government in Shanghai — Provisional Government of the Republic of Korea
     ko-691  Syngman Rhee and the Provisional Government
     ko-692  Kim Ku
-    ko-693  Armed resistance in Manchuria
+    ko-693  Armed resistance in Manchuria — Battle of Bongo-dong
     ko-694  The Battle of Cheongsanri
     ko-695  The Korean Liberation Army
-    ko-696  Communist resistance in Korea
-    ko-697  Kim Il-sung's guerrilla activity
-    ko-698  The historical record of Kim Il-sung's activity
-    ko-699  Student movements in colonial Korea
+    ko-696  Communist resistance in Korea — Communist Party of Korea
+    ko-697  Kim Il-sung's guerrilla activity — Battle of Pochonbo
+    ko-698  The historical record of Kim Il-sung's activity — Northeast Anti-Japanese United Army
+    ko-699  Student movements in colonial Korea — June Tenth Movement
     ko-700  The Gwangju Student Movement of 1929
-    ko-701  Cultural nationalism
+    ko-701  Cultural nationalism — cultural nationalism in Korea
     ko-702  The Korean Language Society
-    ko-703  Sin Chaeho and nationalist history
-    ko-704  Religion and resistance in colonial Korea
+    ko-703  Sin Chaeho and nationalist history — Sin Chaeho
+    ko-704  Religion and resistance in colonial Korea — religious resistance in colonial Korea
     ko-705  Christianity in colonial Korea
-    ko-706  Women in the independence movement
+    ko-706  Women in the independence movement — women in the Korean independence movement
     ko-707  Yu Gwan-sun
-    ko-708  Diaspora activism
-    ko-709  The independence movement's divisions
-    ko-710  What the independence movement achieved
+    ko-708  Diaspora activism — Korean diaspora activism
+    ko-709  The independence movement's divisions — divisions in the Korean independence movement
+    ko-710  What the independence movement achieved — achievements of the Korean independence movement
 
 ### Colonial society and its legacies — `ko-colonialsociety`
 
     ko-711  Colonial cities in Korea
-    ko-712  Colonial Seoul
-    ko-713  Everyday life under colonial rule
+    ko-712  Colonial Seoul — Gyeongseong
+    ko-713  Everyday life under colonial rule — everyday life in colonial Korea
     ko-714  Modern culture in colonial Korea
-    ko-715  Cinema and popular culture in colonial Korea
+    ko-715  Cinema and popular culture in colonial Korea — cinema in colonial Korea
     ko-716  Modern Korean literature
     ko-717  Yi Kwang-su
     ko-718  The new woman in Korea
-    ko-719  Education and the colonial elite
-    ko-720  Health and population under colonial rule
-    ko-721  Famine and hardship in colonial Korea
-    ko-722  Korean identity under colonial rule
+    ko-719  Education and the colonial elite — education in colonial Korea
+    ko-720  Health and population under colonial rule — population growth in colonial Korea
+    ko-721  Famine and hardship in colonial Korea — food shortages in colonial Korea
+    ko-722  Korean identity under colonial rule — Korean identity under Japanese rule
     ko-723  The colonial legacy in South Korea
     ko-724  The colonial legacy in North Korea
-    ko-725  Collaborators and the reckoning that did not happen
-    ko-726  Colonial-era historiography
-    ko-727  The Japanese colonial view of Korean history
-    ko-728  Postcolonial revision of that history
-    ko-729  Japan-Korea disputes over the colonial period
-    ko-730  Apologies, treaties and unfinished business
+    ko-725  Collaborators and the reckoning that did not happen — Banmin Teugwi
+    ko-726  Colonial-era historiography — Korean historiography under Japanese rule
+    ko-727  The Japanese colonial view of Korean history — colonial view of Korean history
+    ko-728  Postcolonial revision of that history — internal development theory
+    ko-729  Japan-Korea disputes over the colonial period — Japan–South Korea claims agreement
+    ko-730  Apologies, treaties and unfinished business — Kim–Obuchi Joint Declaration
 
 ### Liberation and division — `ko-division`
 
-    ko-731  The liberation of Korea in 1945
+    ko-731  The liberation of Korea in 1945 — Liberation Day in Korea
     ko-732  The Japanese surrender in Korea
     ko-733  The 38th parallel
-    ko-734  Who drew the 38th parallel
-    ko-735  The Soviet occupation of the north
-    ko-736  The American occupation of the south
-    ko-737  The People's Republic of Korea and its suppression
-    ko-738  The Moscow agreement and trusteeship
-    ko-739  The trusteeship controversy
-    ko-740  The US-Soviet Joint Commission
-    ko-741  Political violence in the south before 1950
+    ko-734  Who drew the 38th parallel — Dean Rusk and Charles Bonesteel
+    ko-735  The Soviet occupation of the north — Soviet occupation of northern Korea
+    ko-736  The American occupation of the south — United States Army Military Government in Korea
+    ko-737  The People's Republic of Korea and its suppression — People’s Republic of Korea
+    ko-738  The Moscow agreement and trusteeship — Moscow agreement on Korea
+    ko-739  The trusteeship controversy — anti-trusteeship movement in Korea
+    ko-740  The US-Soviet Joint Commission — American–Soviet Joint Commission on Korea
+    ko-741  Political violence in the south before 1950 — political violence in southern Korea
     ko-742  The Jeju Uprising
     ko-743  The Yeosu-Suncheon rebellion
-    ko-744  The rise of Syngman Rhee
-    ko-745  The rise of Kim Il-sung
-    ko-746  The 1948 elections in the south
-    ko-747  The founding of the Republic of Korea
-    ko-748  The founding of the Democratic People's Republic of Korea
-    ko-749  Land reform north and south
-    ko-750  How Korea came to be divided
+    ko-744  The rise of Syngman Rhee — Jeongeup speech
+    ko-745  The rise of Kim Il-sung — Kim Il-sung
+    ko-746  The 1948 elections in the south — South Korean Constituent Assembly election
+    ko-747  The founding of the Republic of Korea — inauguration of the Republic of Korea
+    ko-748  The founding of the Democratic People's Republic of Korea — proclamation of the Democratic People’s Republic of Korea
+    ko-749  Land reform north and south — land reform in Korea
+    ko-750  How Korea came to be divided — separate governments in Korea
 
 ## The Korean War and the Two Koreas
 
@@ -1898,224 +1943,224 @@ where its findings go.
 
     ko-751  The Korean War
     ko-752  The origins of the Korean War
-    ko-753  Border clashes before June 1950
-    ko-754  The decision to invade
-    ko-755  The Soviet and Chinese role in the decision
-    ko-756  The invasion of 25 June 1950
-    ko-757  The fall of Seoul in 1950
-    ko-758  The United Nations response
+    ko-753  Border clashes before June 1950 — 38th parallel clashes
+    ko-754  The decision to invade — Kim Il-sung’s invasion plan
+    ko-755  The Soviet and Chinese role in the decision — Stalin’s telegram to Mao
+    ko-756  The invasion of 25 June 1950 — North Korean invasion of South Korea
+    ko-757  The fall of Seoul in 1950 — first fall of Seoul
+    ko-758  The United Nations response — United Nations Command
     ko-759  The Pusan Perimeter
     ko-760  The Incheon landing
     ko-761  The recapture of Seoul
     ko-762  The advance to the Yalu
-    ko-763  The Chinese intervention
-    ko-764  The retreat from the north
-    ko-765  The Chosin Reservoir
+    ko-763  The Chinese intervention — Chinese intervention in the Korean War
+    ko-764  The retreat from the north — United Nations retreat from North Korea
+    ko-765  The Chosin Reservoir — Battle of the Chosin Reservoir
     ko-766  The second fall of Seoul
-    ko-767  The war of attrition
+    ko-767  The war of attrition — war of attrition in Korea
     ko-768  The air war over Korea
     ko-769  The bombing of North Korea
-    ko-770  Prisoners of war in Korea
-    ko-771  The POW repatriation dispute
-    ko-772  The armistice negotiations
+    ko-770  Prisoners of war in Korea — Korean War prisoners
+    ko-771  The POW repatriation dispute — voluntary repatriation
+    ko-772  The armistice negotiations — Korean armistice negotiations
     ko-773  The Korean Armistice Agreement
-    ko-774  Why there was no peace treaty
-    ko-775  The Demilitarized Zone
-    ko-776  Civilian casualties in the Korean War
-    ko-777  The No Gun Ri killings
+    ko-774  Why there was no peace treaty — Geneva Conference on Korea
+    ko-775  The Demilitarized Zone — Korean Demilitarized Zone
+    ko-776  Civilian casualties in the Korean War — civilian casualties of the Korean War
+    ko-777  The No Gun Ri killings — No Gun Ri massacre
     ko-778  The Bodo League massacre
-    ko-779  Atrocities in the north
-    ko-780  Refugees and displacement in the Korean War
-    ko-781  The Korean War's cost to Korea
-    ko-782  Foreign forces in the Korean War
-    ko-783  The Korean War and the Cold War
-    ko-784  The Korean War in Korean memory
-    ko-785  The Korean War as the forgotten war
+    ko-779  Atrocities in the north — Sinchon massacre
+    ko-780  Refugees and displacement in the Korean War — Hungnam evacuation
+    ko-781  The Korean War's cost to Korea — economic cost of the Korean War
+    ko-782  Foreign forces in the Korean War — 1st Commonwealth Division
+    ko-783  The Korean War and the Cold War — NSC-68
+    ko-784  The Korean War in Korean memory — South Korea’s Truth and Reconciliation Commission
+    ko-785  The Korean War as the forgotten war — Korean War Veterans Memorial
 
 ### North Korea — `ko-dprk`
 
-    ko-786  The Democratic People's Republic of Korea
-    ko-787  Kim Il-sung's consolidation of power
-    ko-788  The purges of the 1950s
+    ko-786  The Democratic People's Republic of Korea — North Korea
+    ko-787  Kim Il-sung's consolidation of power — Manchurian guerrilla faction
+    ko-788  The purges of the 1950s — purge of the domestic faction
     ko-789  The August Faction Incident
-    ko-790  North Korea between Moscow and Beijing
+    ko-790  North Korea between Moscow and Beijing — North Korea’s twin alliances
     ko-791  Juche
-    ko-792  What Juche means in practice
-    ko-793  The North Korean state
+    ko-792  What Juche means in practice — on-the-spot guidance
+    ko-793  The North Korean state — Supreme People’s Assembly
     ko-794  The Workers' Party of Korea
-    ko-795  The songbun system
-    ko-796  The North Korean economy
+    ko-795  The songbun system — songbun
+    ko-796  The North Korean economy — North Korea’s planned economy
     ko-797  The Chollima movement
-    ko-798  North Korea's early industrial growth
-    ko-799  The economic divergence between north and south
-    ko-800  Agriculture and collectivisation in North Korea
-    ko-801  The cult of personality
-    ko-802  The Kim family succession
+    ko-798  North Korea's early industrial growth — Three-Year Reconstruction Plan
+    ko-799  The economic divergence between north and south — economic divergence of the two Koreas
+    ko-800  Agriculture and collectivisation in North Korea — collectivisation of agriculture in North Korea
+    ko-801  The cult of personality — North Korean cult of personality
+    ko-802  The Kim family succession — Kim dynasty
     ko-803  Kim Jong-il
-    ko-804  The Arduous March famine
-    ko-805  The scale of the famine
-    ko-806  The rise of markets in North Korea
+    ko-804  The Arduous March famine — Arduous March
+    ko-805  The scale of the famine — North Korean famine mortality
+    ko-806  The rise of markets in North Korea — jangmadang
     ko-807  Kim Jong-un
-    ko-808  North Korea's military
+    ko-808  North Korea's military — Korean People’s Army
     ko-809  The North Korean nuclear programme
-    ko-810  The nuclear crises and negotiations
-    ko-811  North Korea's foreign relations
+    ko-810  The nuclear crises and negotiations — Agreed Framework
+    ko-811  North Korea's foreign relations — North Korean foreign relations
     ko-812  Human rights in North Korea
     ko-813  The evidence about North Korea
-    ko-814  Defectors as sources
+    ko-814  Defectors as sources — North Korean defector testimony
     ko-815  Information control in North Korea
-    ko-816  North Korean society
-    ko-817  Daily life in North Korea
-    ko-818  North Korean culture and art
+    ko-816  North Korean society — social stratification in North Korea
+    ko-817  Daily life in North Korea — inminban
+    ko-818  North Korean culture and art — North Korean revolutionary art
     ko-819  North Korean historiography
-    ko-820  Reading North Korean sources
+    ko-820  Reading North Korean sources — Rodong Sinmun
 
 ### South Korea — `ko-rok`
 
     ko-821  The Republic of Korea
-    ko-822  Syngman Rhee's presidency
-    ko-823  Authoritarian rule under Rhee
-    ko-824  The April Revolution of 1960
-    ko-825  The Second Republic
-    ko-826  Park Chung-hee's coup
+    ko-822  Syngman Rhee's presidency — First Republic of South Korea
+    ko-823  Authoritarian rule under Rhee — authoritarian rule under Syngman Rhee
+    ko-824  The April Revolution of 1960 — April Revolution
+    ko-825  The Second Republic — Second Republic of South Korea
+    ko-826  Park Chung-hee's coup — May 16 coup
     ko-827  The Park Chung-hee era
-    ko-828  Export-led industrialisation
-    ko-829  The five-year plans
+    ko-828  Export-led industrialisation — Miracle on the Han River
+    ko-829  The five-year plans — South Korea’s five-year plans
     ko-830  The chaebol
     ko-831  The Saemaul Undong
-    ko-832  Normalisation with Japan in 1965
-    ko-833  Korean troops in Vietnam
+    ko-832  Normalisation with Japan in 1965 — Treaty on Basic Relations between Japan and South Korea
+    ko-833  Korean troops in Vietnam — South Korean intervention in Vietnam
     ko-834  The Yushin Constitution
-    ko-835  Repression under Yushin
+    ko-835  Repression under Yushin — Yushin emergency decrees
     ko-836  The assassination of Park Chung-hee
-    ko-837  Chun Doo-hwan's coup
+    ko-837  Chun Doo-hwan's coup — December 12 coup
     ko-838  The Gwangju Uprising
-    ko-839  The suppression of Gwangju
-    ko-840  The democracy movement in South Korea
-    ko-841  The June Struggle of 1987
-    ko-842  Democratisation
-    ko-843  The 1988 Seoul Olympics
+    ko-839  The suppression of Gwangju — Gwangju massacre
+    ko-840  The democracy movement in South Korea — South Korean democracy movement
+    ko-841  The June Struggle of 1987 — June Democratic Struggle
+    ko-842  Democratisation — Sixth Republic of South Korea
+    ko-843  The 1988 Seoul Olympics — Seoul Olympics
     ko-844  The South Korean labour movement
-    ko-845  Kim Young-sam and civilian government
-    ko-846  The 1997 financial crisis
+    ko-845  Kim Young-sam and civilian government — Kim Young-sam’s civilian government
+    ko-846  The 1997 financial crisis — South Korean financial crisis of 1997
     ko-847  Kim Dae-jung
     ko-848  The Sunshine Policy
-    ko-849  South Korean politics since 2000
-    ko-850  Presidential impeachments
-    ko-851  South Korea's economy today
-    ko-852  Inequality and social change in South Korea
-    ko-853  Demographic change and the birth rate
-    ko-854  South Korea's global position
+    ko-849  South Korean politics since 2000 — party alternation in South Korea
+    ko-850  Presidential impeachments — presidential impeachment in South Korea
+    ko-851  South Korea's economy today — South Korean economy
+    ko-852  Inequality and social change in South Korea — labour market dualism in South Korea
+    ko-853  Demographic change and the birth rate — South Korea’s fertility decline
+    ko-854  South Korea's global position — South Korea as a middle power
     ko-855  South Korean civil society
 
 ### Division, diplomacy and reunification — `ko-reunification`
 
     ko-856  The division of Korea
-    ko-857  The two states' claims to legitimacy
+    ko-857  The two states' claims to legitimacy — rival claims to represent Korea
     ko-858  Inter-Korean relations
-    ko-859  Incidents at the DMZ
-    ko-860  The 1972 joint communique
-    ko-861  The 1991 Basic Agreement
-    ko-862  The 2000 inter-Korean summit
-    ko-863  Later inter-Korean summits
+    ko-859  Incidents at the DMZ — Korean axe murder incident
+    ko-860  The 1972 joint communique — July 4 South–North Joint Communiqué
+    ko-861  The 1991 Basic Agreement — Inter-Korean Basic Agreement
+    ko-862  The 2000 inter-Korean summit — first inter-Korean summit
+    ko-863  Later inter-Korean summits — inter-Korean summits of 2007 and 2018
     ko-864  The Kaesong Industrial Complex
-    ko-865  Family reunions
+    ko-865  Family reunions — inter-Korean family reunions
     ko-866  The six-party talks
-    ko-867  North Korea and the United States
-    ko-868  North Korea and China
-    ko-869  North Korea and Russia
-    ko-870  South Korea and the United States
-    ko-871  South Korea and Japan
-    ko-872  Korea and China today
-    ko-873  Separated families
-    ko-874  North Korean defectors in the south
-    ko-875  Reunification policy in the south
-    ko-876  Reunification in North Korean policy
-    ko-877  The German comparison
-    ko-878  The costs of reunification
-    ko-879  Public opinion on reunification
-    ko-880  Korea's unfinished division
+    ko-867  North Korea and the United States — North Korea–United States relations
+    ko-868  North Korea and China — China–North Korea relations
+    ko-869  North Korea and Russia — North Korea–Russia relations
+    ko-870  South Korea and the United States — South Korea–United States alliance
+    ko-871  South Korea and Japan — Japan–South Korea relations
+    ko-872  Korea and China today — China–South Korea relations
+    ko-873  Separated families — Korea’s separated families
+    ko-874  North Korean defectors in the south — North Korean defectors in South Korea
+    ko-875  Reunification policy in the south — South Korea’s reunification policy
+    ko-876  Reunification in North Korean policy — North Korea’s reunification policy
+    ko-877  The German comparison — German reunification as a precedent for Korea
+    ko-878  The costs of reunification — costs of Korean reunification
+    ko-879  Public opinion on reunification — South Korean public opinion on reunification
+    ko-880  Korea's unfinished division — continuing division of Korea
 
 ## Korean Culture and Society
 
 ### The Korean language and Hangul — `ko-language`
 
     ko-881  The Korean language
-    ko-882  Korean's linguistic classification
+    ko-882  Korean's linguistic classification — Altaic hypothesis
     ko-883  Korean grammar
     ko-884  Korean honorifics
     ko-885  Korean dialects
-    ko-886  North and South Korean language difference
-    ko-887  Hangul
-    ko-888  The Hangul alphabet's structure
+    ko-886  North and South Korean language difference — differences between North and South Korean
+    ko-887  Hangul — names of the Korean alphabet
+    ko-888  The Hangul alphabet's structure — design of the Hangul alphabet
     ko-889  Hangul syllable blocks
     ko-890  Hangul and literacy
     ko-891  The spread of Hangul
-    ko-892  Hangul's official adoption
+    ko-892  Hangul's official adoption — official adoption of Hangul
     ko-893  Hangul Day
     ko-894  Hanja
-    ko-895  The role of Chinese characters in Korean
-    ko-896  Idu and early Korean writing
+    ko-895  The role of Chinese characters in Korean — Korean mixed script
+    ko-896  Idu and early Korean writing — idu
     ko-897  Sino-Korean vocabulary
     ko-898  Loanwords in Korean
     ko-899  Romanisation of Korean
-    ko-900  Revised Romanization and McCune-Reischauer
+    ko-900  Revised Romanization and McCune-Reischauer — Revised Romanization and McCune–Reischauer
     ko-901  Korean names
-    ko-902  Korean surnames and clans
-    ko-903  Korean personal names
-    ko-904  Korean typography and calligraphy
-    ko-905  Korean language policy today
+    ko-902  Korean surnames and clans — bon-gwan
+    ko-903  Korean personal names — Korean given names
+    ko-904  Korean typography and calligraphy — Hangul typography
+    ko-905  Korean language policy today — South Korean language policy
 
 ### Religion and belief — `ko-religion`
 
     ko-906  Religion in Korea
     ko-907  Korean shamanism
     ko-908  The mudang
-    ko-909  Gut rituals
-    ko-910  Buddhism in Korea today
+    ko-909  Gut rituals — gut ritual
+    ko-910  Buddhism in Korea today — Buddhism in Korea
     ko-911  The Jogye Order
     ko-912  Korean temple life
-    ko-913  Confucianism as a living tradition
-    ko-914  Ancestral rites today
+    ko-913  Confucianism as a living tradition — Korean Confucianism
+    ko-914  Ancestral rites today — charye
     ko-915  Christianity in Korea
-    ko-916  The growth of Korean Protestantism
-    ko-917  Korean Catholicism
+    ko-916  The growth of Korean Protestantism — Protestantism in Korea
+    ko-917  Korean Catholicism — Catholic Church in Korea
     ko-918  Korean new religions
     ko-919  Cheondogyo
     ko-920  Won Buddhism
     ko-921  Religion in North Korea
-    ko-922  Religion and politics in South Korea
+    ko-922  Religion and politics in South Korea — Christian activism in South Korea
     ko-923  Korean funerals
-    ko-924  Geomancy and pungsu
-    ko-925  Belief and everyday life in Korea
+    ko-924  Geomancy and pungsu — pungsu
+    ko-925  Belief and everyday life in Korea — Korean folk beliefs
 
 ### Art, architecture and craft — `ko-art`
 
     ko-926  Korean art
     ko-927  Korean ceramics
-    ko-928  Celadon and its technique
-    ko-929  Buncheong ware
+    ko-928  Celadon and its technique — celadon glaze
+    ko-929  Buncheong ware — buncheong slip decoration
     ko-930  Joseon white porcelain
     ko-931  The moon jar
     ko-932  Korean painting
     ko-933  Korean landscape painting
-    ko-934  Jeong Seon and true-view landscape
-    ko-935  Korean folk painting
+    ko-934  Jeong Seon and true-view landscape — true-view landscape painting
+    ko-935  Korean folk painting — minhwa
     ko-936  Korean calligraphy
     ko-937  Korean Buddhist art
     ko-938  Korean sculpture
     ko-939  Korean metalwork
-    ko-940  Korean textiles and embroidery
+    ko-940  Korean textiles and embroidery — bojagi
     ko-941  Hanbok
     ko-942  Korean furniture
     ko-943  Korean architecture
     ko-944  The hanok
-    ko-945  Ondol heating
-    ko-946  Korean palaces
+    ko-945  Ondol heating — ondol
+    ko-946  Korean palaces — Joseon royal palaces
     ko-947  Korean fortresses
     ko-948  Korean gardens
-    ko-949  Korea's UNESCO World Heritage sites
-    ko-950  Korean art in the twentieth century
+    ko-949  Korea's UNESCO World Heritage sites — World Heritage Sites in South Korea
+    ko-950  Korean art in the twentieth century — Korean video art
 
 ### Literature, music and performance — `ko-literature`
 
@@ -2125,50 +2170,50 @@ where its findings go.
     ko-954  Sijo
     ko-955  Gasa
     ko-956  Classical Korean prose
-    ko-957  The Nine Cloud Dream
+    ko-957  The Nine Cloud Dream — Guunmong
     ko-958  Korean vernacular novels
-    ko-959  Modern Korean literature after 1945
-    ko-960  Korean poetry in the twentieth century
-    ko-961  Korean literature since division
+    ko-959  Modern Korean literature after 1945 — South Korean literature
+    ko-960  Korean poetry in the twentieth century — modern Korean poetry
+    ko-961  Korean literature since division — Korean division literature
     ko-962  North Korean literature
-    ko-963  Korean traditional music
+    ko-963  Korean traditional music — gugak
     ko-964  Korean court music
-    ko-965  Folk music and minyo
+    ko-965  Folk music and minyo — minyo
     ko-966  Samulnori
-    ko-967  Korean traditional instruments
-    ko-968  Pansori as performance
+    ko-967  Korean traditional instruments — traditional Korean instruments
+    ko-968  Pansori as performance — pansori performance
     ko-969  Korean dance
-    ko-970  Korean theatre
+    ko-970  Korean theatre — Korean mask theatre
     ko-971  Korean cinema
-    ko-972  Korean cinema's international rise
+    ko-972  Korean cinema's international rise — Parasite
     ko-973  Korean television drama
     ko-974  K-pop
     ko-975  The Korean Wave
 
 ### Food, family and daily life — `ko-daily`
 
-    ko-976  Korean food
-    ko-977  Rice in Korean life
+    ko-976  Korean food — Korean cuisine
+    ko-977  Rice in Korean life — rice in Korean cuisine
     ko-978  Kimchi
     ko-979  Kimjang
-    ko-980  Korean fermentation
-    ko-981  Jang and Korean sauces
+    ko-980  Korean fermentation — fermentation in Korean cuisine
+    ko-981  Jang and Korean sauces — jang
     ko-982  Korean soups and stews
     ko-983  Korean barbecue
     ko-984  Korean street food
     ko-985  Korean temple food
-    ko-986  Royal court cuisine
-    ko-987  Korean drinks
+    ko-986  Royal court cuisine — Korean royal court cuisine
+    ko-987  Korean drinks — traditional Korean drinks
     ko-988  Korean tea culture
     ko-989  The Korean family
-    ko-990  Kinship and lineage today
+    ko-990  Kinship and lineage today — Korean lineages
     ko-991  Marriage in Korea
-    ko-992  Education and the exam in South Korea
-    ko-993  Hagwon and private education
-    ko-994  Work and company life in Korea
-    ko-995  Korean cities today
-    ko-996  Housing in Korea
-    ko-997  Korean sport
+    ko-992  Education and the exam in South Korea — College Scholastic Ability Test
+    ko-993  Hagwon and private education — hagwon
+    ko-994  Work and company life in Korea — South Korean workplace culture
+    ko-995  Korean cities today — Seoul Capital Area
+    ko-996  Housing in Korea — South Korean apartment complexes
+    ko-997  Korean sport — sport in South Korea
     ko-998  Korean festivals
     ko-999  Seollal and Chuseok
     ko-1000  The Korean diaspora

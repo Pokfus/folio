@@ -1,0 +1,148 @@
+fid,name,raw_qid,label,P31,P571,P576,P625,installed
+2212,Alodia,Q449639,"[""Alodia""]","[""archaeological site"",""historical country""]","[""0600-01-01T00:00:00Z""]","[""1504-01-01T00:00:00Z""]","[""Point(33.983333 17.65)""]","[""Q449639""]"
+2655,Classic Veracruz Culture,Q2379418,"[""Classic Veracruz culture""]","[""archaeological culture""]",[],[],[],"[""Q2379418""]"
+3144,Makuria,Q829356,"[""Kingdom of Makuria""]","[""historical country"",""kingdom""]","[""0500-01-01T00:00:00Z""]","[""1518-01-01T00:00:00Z""]","[""Point(30.7425 18.224444444)""]","[""Q829356""]"
+3153,Yenisei Kyrgyz,Q83142,"[""Yenisei Kirghiz""]","[""ethnic group""]",[],[],[],"[""Q83142""]"
+3198,Srivijaya,Q234197,"[""Srivijaya""]","[""historical country""]","[""0650-01-01T00:00:00Z""]","[""1377-01-01T00:00:00Z""]","[""Point(102.0 0.0)""]","[""Q234197""]"
+3587,Toltec,Q187897,"[""Tolteca""]","[""indigenous people""]",[],[],[],[]
+3637,Chimor,Q581741,"[""Chimor""]","[""historical country""]","[""0850-01-01T00:00:00Z""]","[""1470-01-01T00:00:00Z""]",[],[]
+3750,Tamna,Q28057,"[""Tamna""]","[""historical country"",""realm""]","[""-2336-01-01T00:00:00Z""]","[""1404-01-01T00:00:00Z""]",[],"[""Q28057""]"
+3755,Icelandic Commonwealth,Q62389,"[""Icelandic Commonwealth""]","[""historical country""]","[""0930-01-01T00:00:00Z""]","[""1262-01-01T00:00:00Z""]","[""Point(-18.0 65.0)""]",[]
+3787,Goryeo,Q28208,"[""Goryeo""]","[""dynasty"",""historical country""]","[""0918-01-01T00:00:00Z""]","[""1392-08-13T00:00:00Z""]","[""Point(126.55 37.966666666)""]","[""Q28208""]"
+3807,Zagwe dynasty,Q140446,"[""Zagwe dynasty""]","[""dynasty"",""historical country""]","[""0900-01-01T00:00:00Z""]","[""1270-01-01T00:00:00Z""]",[],"[""Q140446""]"
+3879,Later Mayan City-States,Q28567,"[""Maya civilization""]","[""ancient civilization"",""civilization"",""group"",""pre-Columbian era""]","[""-2000-01-01T00:00:00Z""]","[""1521-01-01T00:00:00Z""]",[],[]
+3889,Chaulukya Dynasty,Q18211496,"[""Chaulukya dynasty""]","[""dynasty""]","[""0940-01-01T00:00:00Z""]","[""1244-01-01T00:00:00Z""]",[],[]
+4063,Duchy of Brittany,Q71747,"[""Duchy of Brittany""]","[""duchy"",""historical country""]","[""0939-01-01T00:00:00Z""]","[""1547-01-01T00:00:00Z""]",[],[]
+4153,County of Flanders,Q157070,"[""County of Flanders""]","[""countship"",""historical country""]","[""0866-01-01T00:00:00Z""]","[""1797-10-17T00:00:00Z""]","[""Point(3.72 51.06)""]",[]
+4205,Jaemtland,Q211661,"[""Jämtland""]","[""provinces of Sweden""]",[],[],"[""Point(14.5 63.5)""]",[]
+4213,Giudicato of Cagliari,Q2297073,"[""Giudicato of Cagliari""]","[""Sardinian medieval kingdoms"",""historical country""]","[""1000-01-01T00:00:00Z""]","[""1258-01-01T00:00:00Z""]",[],[]
+4218,Giudicato of Gallura,Q2723760,"[""Giudicato of Gallura""]","[""Sardinian medieval kingdoms"",""historical country""]","[""0800-01-01T00:00:00Z""]","[""1296-01-01T00:00:00Z""]",[],[]
+4257,Viking settlements,Q12567,"[""Vikings""]","[""culture"",""historical ethnic group"",""historical period"",""style""]",[],[],[],[]
+4287,Sunda Kingdom,Q1469742,"[""Sunda Kingdom""]","[""historical country""]","[""0669-01-01T00:00:00Z""]","[""1579-01-01T00:00:00Z""]",[],[]
+4295,Duchy of Naples,Q1051600,"[""Duchy of Naples""]","[""duchy""]",[],"[""1137-01-01T00:00:00Z""]",[],[]
+4353,Western Xia,Q7427,"[""Western Xia""]","[""historical Chinese state""]","[""1038-01-01T00:00:00Z""]","[""1227-01-01T00:00:00Z""]","[""Point(106.2241 38.4181)""]",[]
+4355,Puebloans - Chaco Regional System,Q478805,"[""Ancestral Puebloans""]","[""archaeological culture"",""civilization"",""historical ethnic group""]",[],[],[],[]
+4366,County of Pallars Jussà,Q12723,"[""Pallars Jussà""]","[""comarca of Catalonia""]",[],[],"[""Point(0.930277777 42.278888888)""]",[]
+4368,County of Pallars Sobirà,Q12719,"[""Pallars Sobirà""]","[""comarca of Catalonia""]",[],[],"[""Point(1.188333333 42.521666666)""]",[]
+4376,Kievan Rus',Q1108445,"[""Kievan Rus'""]","[""historical country""]","[""0882-01-01T00:00:00Z""]","[""1240-01-01T00:00:00Z""]","[""Point(30.525 50.45)""]","[""Q1108445""]"
+4380,Qocho Kingdom,Q2662180,"[""Qocho""]","[""historical country""]",[],"[""1335-01-01T00:00:00Z""]",[],[]
+4387,Liao Dynasty,Q4958,"[""Liao dynasty""]","[""Chinese dynasty"",""historical Chinese state""]","[""0916-01-01T00:00:00Z""]","[""1125-01-01T00:00:00Z""]",[],[]
+4389,County of Ampuria,Q1541699,"[""County of Empúries""]","[""condado"",""historical country""]","[""0812-01-01T00:00:00Z""]","[""1402-01-01T00:00:00Z""]",[],[]
+4393,Republic of Venice,Q4948,"[""Republic of Venice""]","[""historical country""]","[""0697-01-01T00:00:00Z""]","[""1797-05-12T00:00:00Z""]","[""Point(12.683 45.583)""]","[""Q4948""]"
+4395,Kingdom of Janggala,Q13093931,"[""Janggala""]","[""historical country"",""realm""]","[""1100-01-01T00:00:00Z""]","[""1200-01-01T00:00:00Z""]",[],[]
+4399,Early Balinese Kingdoms,Q12491027,"[""Bali Kingdom""]","[""historical country"",""realm""]","[""0914-01-01T00:00:00Z""]","[""1908-01-01T00:00:00Z""]","[""Point(115.079 -8.4262)""]",[]
+4442,Kingdom of Denmark,Q756617,"[""Kingdom of Denmark""]","[""colonial power"",""constitutional monarchy"",""country"",""kingdom"",""realm"",""sovereign state"",""transcontinental country"",""unitary state""]","[""0965-01-01T00:00:00Z""]",[],"[""Point(10.0 56.0)""]",[]
+4444,Kediri Kingdom,Q756895,"[""Kediri""]","[""historical country""]","[""1045-01-01T00:00:00Z""]","[""1221-01-01T00:00:00Z""]",[],[]
+4454,Kashmir,Q43100,"[""Kashmir""]","[""disputed territory""]",[],[],"[""Point(76.0 34.5)""]",[]
+4455,Principality of Volhynia,Q680472,"[""Principality of Volhynia""]","[""historical country""]","[""0987-01-01T00:00:00Z""]","[""1452-01-01T00:00:00Z""]",[],[]
+4459,(Kingdom of Denmark),Q756617,"[""Kingdom of Denmark""]","[""colonial power"",""constitutional monarchy"",""country"",""kingdom"",""realm"",""sovereign state"",""transcontinental country"",""unitary state""]","[""0965-01-01T00:00:00Z""]",[],"[""Point(10.0 56.0)""]",[]
+4462,Khmer Empire,Q201705,"[""Khmer Empire""]","[""historical country"",""historical period""]","[""0802-01-01T00:00:00Z""]","[""1431-01-01T00:00:00Z""]","[""Point(103.833333333 13.433333333)""]","[""Q201705""]"
+4467,Takrur,Q2272880,"[""Takrur""]","[""historical country""]",[],"[""1285-01-01T00:00:00Z""]","[""Point(-14.583888888 16.583611111)""]",[]
+4470,Tibetans,Q187985,"[""Tibetan people""]","[""ethnic group"",""ethnic minorities in China""]",[],[],[],[]
+4471,Chauhan Dynasty,Q1068371,"[""Chauhan""]","[""dynasty""]",[],[],[],[]
+4474,County of Nevers,Q2070440,"[""County of Nevers""]","[""countship""]","[""0801-01-01T00:00:00Z""]","[""1789-01-01T00:00:00Z""]","[""Point(3.16 46.99)""]",[]
+4475,Kingdom of Poland,Q577867,"[""Kingdom of Poland""]","[""historical country""]","[""1025-04-24T00:00:00Z""]","[""1385-08-14T00:00:00Z""]",[],[]
+4491,(Kingdom of Poland),Q577867,"[""Kingdom of Poland""]","[""historical country""]","[""1025-04-24T00:00:00Z""]","[""1385-08-14T00:00:00Z""]",[],[]
+4497,Kingdom of Dali,Q26472,"[""Dali Kingdom""]","[""historical country""]","[""0937-01-01T00:00:00Z""]","[""1253-01-01T00:00:00Z""]",[],[]
+4508,Eastern Ganga Kingdom,Q250515,"[""Eastern Ganga dynasty""]","[""dynasty"",""historical country""]","[""1078-01-01T00:00:00Z""]","[""1434-01-01T00:00:00Z""]",[],[]
+4510,Paramara Dynasty,Q7135130,"[""Paramara dynasty""]","[""dynasty""]",[],"[""1305-01-01T00:00:00Z""]",[],[]
+4512,Kingdom of Sweden,Q34,"[""Sweden""]","[""constitutional monarchy"",""country"",""country bordering the Baltic Sea"",""sovereign state"",""unitary state""]","[""0900-01-01T00:00:00Z""]",[],"[""Point(15.0 61.0)""]",[]
+4514,Sind-Habbari Dynasty,Q5636647,"[""Habbari dynasty""]","[""dynasty""]",[],[],[],[]
+4518,Southern Song,Q7462,"[""Song dynasty""]","[""Chinese dynasty"",""historical Chinese state""]","[""0960-01-01T00:00:00Z""]","[""1279-01-01T00:00:00Z""]",[],"[""Q7462""]"
+4522,Kingdom of Arles,Q3271735,"[""Kingdom of Arles""]","[""former administrative territorial entity"",""historical country"",""realm""]","[""0933-01-01T00:00:00Z""]","[""1378-01-01T00:00:00Z""]","[""Point(4.628611 43.676944)""]",[]
+4530,County of Toulouse,Q1334322,"[""County of Toulouse""]","[""countship""]","[""0778-01-01T00:00:00Z""]","[""1271-01-01T00:00:00Z""]",[],[]
+4532,Taifa of Dénia,Q252323,"[""Taifa of Dénia""]","[""historical country"",""taifa""]","[""1010-01-01T00:00:00Z""]","[""1227-01-01T00:00:00Z""]","[""Point(-0.166666666 38.75)""]",[]
+4537,Old Kingdom of Norway,Q202266,"[""Margaret I of Denmark""]","[""human""]",[],[],[],[]
+4547,Lavo Kingdom,Q1332305,"[""Lavo Kingdom""]","[""historical country"",""realm""]","[""0700-01-01T00:00:00Z""]","[""1388-01-01T00:00:00Z""]",[],[]
+4558,County of Maine,Q732738,"[""Maine""]","[""countship"",""former administrative territorial entity"",""historical province of France""]",[],"[""1790-01-01T00:00:00Z""]","[""Point(0.2 48.0)""]",[]
+4559,Hamdanid Emirates,Q837187,"[""Hamdanid dynasty""]","[""dynasty"",""historical country""]","[""0890-01-01T00:00:00Z""]","[""1004-01-01T00:00:00Z""]",[],[]
+4560,Pagan Kingdom,Q888574,"[""Pagan kingdom""]","[""historical country""]","[""0849-12-27T00:00:00Z""]","[""1297-12-24T00:00:00Z""]","[""Point(94.860278 21.172222)""]","[""Q888574""]"
+4569,County of Rosellón,Q13522657,"[""Roussillon""]","[""historical province of France""]","[""1659-01-01T00:00:00Z""]","[""1790-02-09T00:00:00Z""]","[""Point(2.75 42.5)""]",[]
+4580,Zirid dynasty,Q205718,"[""Zirid Dynasty""]","[""dynasty"",""family"",""historical country""]","[""0972-01-01T00:00:00Z""]","[""1148-01-01T00:00:00Z""]",[],[]
+4582,Lohara Dynasty,Q1315339,"[""Lohara Dynasty""]","[""dynasty"",""historical country""]","[""1003-01-01T00:00:00Z""]","[""1320-01-01T00:00:00Z""]",[],[]
+4585,Haripuñjaya,Q255931,"[""Haripuñjaya""]","[""historical country""]","[""0661-01-01T00:00:00Z""]","[""1292-01-01T00:00:00Z""]",[],[]
+4587,County of Anjou,Q2991084,"[""county of Anjou""]","[""countship"",""historical country""]","[""0930-01-01T00:00:00Z""]","[""1360-01-01T00:00:00Z""]",[],[]
+4595,Uyunid Emirate,Q1448688,"[""Uyunid dynasty""]","[""dynasty""]","[""1076-01-01T00:00:00Z""]","[""1238-01-01T00:00:00Z""]",[],[]
+4599,Kingdom of Polonnaruwa,Q3167772,"[""Kingdom of Polonnaruwa""]","[""historical country""]","[""1017-01-01T00:00:00Z""]","[""1236-01-01T00:00:00Z""]","[""Point(81.0 7.933333)""]",[]
+4600,Giudicato of Arborea,Q1241847,"[""Judicate of Arborea""]","[""Sardinian medieval kingdoms"",""historical country""]","[""0800-01-01T00:00:00Z""]","[""1420-01-01T00:00:00Z""]",[],[]
+4601,Chámpa,Q216786,"[""Champa""]","[""historical region""]","[""0192-01-01T00:00:00Z""]","[""1832-01-01T00:00:00Z""]","[""Point(108.0 14.0)""]","[""Q216786""]"
+4606,Principality of Pereyaslavl,Q1261908,"[""Principality of Pereyaslavl""]","[""appanage principality""]","[""0900-01-01T00:00:00Z""]","[""1239-01-01T00:00:00Z""]","[""Point(31.442222222 50.066111111)""]",[]
+4609,Hammadid Dynasty,Q588672,"[""Hammadid dynasty""]","[""dynasty"",""historical country""]","[""1014-01-01T00:00:00Z""]","[""1152-01-01T00:00:00Z""]",[],[]
+4612,Volga Bulgaria,Q185488,"[""Volga Bulgaria""]","[""historical country""]","[""0601-01-01T00:00:00Z""]","[""1240-01-01T00:00:00Z""]","[""Point(49.033333333 54.966666666)""]","[""Q185488""]"
+4619,Empire of Kanem,Q1139762,"[""Kanem-Bornu Empire""]","[""historical country""]","[""1100-01-01T00:00:00Z""]","[""1900-04-22T00:00:00Z""]","[""Point(14.533 13.099)""]","[""Q1139762""]"
+4623,Ngô Dynasty,Q703919,"[""Ngô dynasty""]","[""dynasty"",""historical period"",""kingdom""]","[""0939-01-01T00:00:00Z""]","[""0965-01-01T00:00:00Z""]",[],"[""Q703919""]"
+4627,Norse Greenland,Q582948,"[""Norse colonization of North America""]","[""historical period""]",[],[],[],[]
+4633,Kamarupa Kingdom,Q1194765,"[""Kamarupa""]","[""historical country""]","[""0350-01-01T00:00:00Z""]","[""1140-01-01T00:00:00Z""]","[""Point(91.0 26.0)""]","[""Q1194765""]"
+4635,Giudicato of Logudoro,Q1761381,"[""Giudicato of Logudoro""]","[""Sardinian medieval kingdoms"",""historical country"",""judicial district""]","[""0800-01-01T00:00:00Z""]","[""1259-01-01T00:00:00Z""]",[],[]
+4638,Principality of Smolensk,Q1483495,"[""Principality of Smolensk""]","[""historical country""]","[""1010-01-01T00:00:00Z""]","[""1508-01-01T00:00:00Z""]",[],[]
+4640,Papal States,Q170174,"[""Papal States""]","[""historic state of Italy"",""historical country""]","[""0754-01-01T00:00:00Z""]","[""1870-09-20T00:00:00Z""]","[""Point(12.4875 41.9)""]","[""Q170174""]"
+4641,Gahadavala Dynasty,Q1147823,"[""Gahadavala""]","[""dynasty"",""historical country""]","[""1089-01-01T00:00:00Z""]","[""1197-01-01T00:00:00Z""]",[],[]
+4643,Kingdom of France,Q207162,"[""Bourbon Restoration in France""]","[""historical country"",""regime""]","[""1815-01-01T00:00:00Z""]","[""1830-08-09T00:00:00Z""]",[],"[""Q70972""]"
+4645,Novgorod Republic,Q151536,"[""Novgorod Republic""]","[""historical country""]","[""1136-01-01T00:00:00Z""]","[""1478-01-01T00:00:00Z""]","[""Point(31.275277777 58.521388888)""]",[]
+4646,Ghana Empire,Q206789,"[""Ghana Empire""]","[""historical country""]","[""0100-01-01T00:00:00Z""]","[""1200-01-01T00:00:00Z""]","[""Point(-8.0 15.66666667)""]","[""Q206789""]"
+4648,Principality of Polotsky,Q200797,"[""Polatsak""]","[""city of raion subordinance""]","[""0780-01-01T00:00:00Z""]",[],"[""Point(28.8 55.483333333)""]","[""Q517333""]"
+4651,Republic of Pisa,Q1365493,"[""Republic of Pisa""]","[""client state"",""historical country"",""maritime republics""]","[""1000-01-01T00:00:00Z""]","[""1406-01-01T00:00:00Z""]",[],"[""Q1365493""]"
+4655,Principality of Peremyshl,Q4350658,"[""Principality of Peremyshl""]","[""Period of Appanages"",""historical country""]","[""1031-01-01T00:00:00Z""]","[""1124-01-01T00:00:00Z""]",[],[]
+4659,Ziyadid dynasty,Q207017,"[""Ziyadid dynasty""]","[""dynasty""]",[],[],[],[]
+4660,Zurayid dynasty,Q230385,"[""Zurayids""]","[""dynasty""]",[],[],[],[]
+4672,County of Blôis,Q19336869,"[""County of Blois""]","[""countship"",""historical country""]","[""0500-01-01T00:00:00Z""]","[""1660-01-01T00:00:00Z""]",[],[]
+4674,Chandela Kingdom,Q2039087,"[""Chandelas of Jejakabhukti""]","[""dynasty"",""historical country""]","[""0831-01-01T00:00:00Z""]","[""1311-01-01T00:00:00Z""]",[],[]
+4678,(Allegiance of Duchy of Aquitaine to Kingdom of France),Q7703611,"[""Duchy of Aquitaine""]","[""historical country""]","[""0841-01-01T00:00:00Z""]","[""1449-01-01T00:00:00Z""]",[],[]
+4680,Duchy of Aquitaine,Q7703611,"[""Duchy of Aquitaine""]","[""historical country""]","[""0841-01-01T00:00:00Z""]","[""1449-01-01T00:00:00Z""]",[],[]
+4681,Pala Empire,Q668412,"[""Pala Empire""]","[""historical country""]","[""0750-01-01T00:00:00Z""]","[""1174-01-01T00:00:00Z""]",[],[]
+4684,County of Vermandois,Q26385,"[""Vermandois""]","[""countship""]",[],[],"[""Point(3.28333333 49.85)""]",[]
+4686,(Kingdom of France),Q207162,"[""Bourbon Restoration in France""]","[""historical country"",""regime""]","[""1815-01-01T00:00:00Z""]","[""1830-08-09T00:00:00Z""]",[],[]
+4691,Principality of Kiev,Q1483430,"[""Principality of Kyiv""]","[""historical country""]","[""0500-01-01T00:00:00Z""]","[""1471-01-01T00:00:00Z""]",[],[]
+4693,Kimek-Kipchak confederation,Q2477776,"[""Kimek Khanate""]","[""historical country""]","[""0743-01-01T00:00:00Z""]","[""1220-01-01T00:00:00Z""]",[],[]
+4694,Principality of Terebovlia,Q680530,"[""Principality of Terebovlia""]","[""historical country""]","[""1048-01-01T00:00:00Z""]","[""1141-01-01T00:00:00Z""]",[],[]
+4695,Halych-Volhynia occupation,Q239502,"[""Principality of Galicia–Volhynia""]","[""principality""]","[""1199-01-01T00:00:00Z""]","[""1349-01-01T00:00:00Z""]","[""Point(24.960939 49.90525)""]",[]
+4699,Principality of Chernigov,Q1322662,"[""Principality of Chernigov""]","[""historical country""]","[""0988-01-01T00:00:00Z""]","[""1402-01-01T00:00:00Z""]","[""Point(32.0 51.5)""]","[""Q1322662""]"
+4700,Principality of Rostov-Suzdal,Q83546,"[""Grand Principality of Vladimir""]","[""historical country"",""vassal state""]","[""1125-01-01T00:00:00Z""]","[""1389-01-01T00:00:00Z""]","[""Point(40.4058 56.1286)""]","[""Q83546""]"
+4701,Kingdom of Duklja,Q1252942,"[""Duklja""]","[""administrative territorial entity"",""historical country""]","[""0854-01-01T00:00:00Z""]","[""1252-01-01T00:00:00Z""]",[],[]
+4703,Norman Italy,Q74011,"[""Norman conquest of southern Italy""]","[""conquest""]",[],[],"[""Point(16.5128 41.0086)""]",[]
+4706,Khwarezmid Dynasty,Q486918,"[""Anushtegin dynasty""]","[""dynasty""]","[""1077-01-01T00:00:00Z""]","[""1231-01-01T00:00:00Z""]",[],[]
+4711,Heian Japan,Q193292,"[""Heian period""]","[""historical period""]",[],[],[],[]
+4712,Kingdom of the Isles,Q459188,"[""Kingdom of the Isles""]","[""historical country"",""kingdom""]","[""0900-01-01T00:00:00Z""]","[""1266-01-01T00:00:00Z""]",[],[]
+4715,Eastern Kara-Khanids,Q494354,"[""Karakhanid Khanate""]","[""family"",""historical country"",""khanate"",""nomadic confederacy""]","[""0840-01-01T00:00:00Z""]","[""1212-01-01T00:00:00Z""]",[],[]
+4720,Northern Fujiwara,Q1050942,"[""Northern Fujiwara""]","[""cadet branch"",""noble family"",""uji""]",[],[],[],[]
+4721,Grand Principality of Serbia,Q1311990,"[""Grand Principality of Serbia""]","[""principality""]","[""1084-01-01T00:00:00Z""]","[""1217-01-01T00:00:00Z""]",[],[]
+4724,Ghaznavid Empire,Q12844800,"[""Ghaznavids""]","[""dynasty""]","[""0962-01-01T00:00:00Z""]","[""1186-01-01T00:00:00Z""]",[],[]
+4726,County of Champagne,Q546266,"[""County of Champagne""]","[""comté (France)"",""historical country""]","[""0967-01-01T00:00:00Z""]","[""1314-01-01T00:00:00Z""]","[""Point(4.0716 48.2956)""]",[]
+4727,Kingdom of Castile,Q179293,"[""Kingdom of Castile""]","[""historical country""]","[""1065-01-01T00:00:00Z""]","[""1833-11-30T00:00:00Z""]",[],[]
+4728,County of Edessa,Q232806,"[""County of Edessa""]","[""countship"",""historical country""]","[""1098-01-01T00:00:00Z""]","[""1150-01-01T00:00:00Z""]",[],[]
+4729,(Holy Roman Empire),Q12548,"[""Holy Roman Empire""]","[""historical country""]","[""0962-02-07T00:00:00Z""]","[""1806-08-06T00:00:00Z""]","[""Point(10.0 50.0)""]",[]
+4730,Kingdom of Gwynedd,Q816814,"[""Kingdom of Gwynedd""]","[""historical country"",""kingdom""]","[""0401-01-01T00:00:00Z""]","[""1216-01-01T00:00:00Z""]","[""Point(-3.916667 52.833333)""]","[""Q816814""]"
+4731,Taifa of Zaragoza,Q33061,"[""Taifa of Zaragoza""]","[""historical country""]","[""1018-01-01T00:00:00Z""]","[""1110-01-01T00:00:00Z""]",[],[]
+4732,Sultanate of Rum,Q975405,"[""Sultanate of Rum""]","[""historical country""]","[""1077-01-01T00:00:00Z""]","[""1307-01-01T00:00:00Z""]",[],[]
+4733,Kingdom of Alba,Q1991742,"[""Kingdom of Alba""]","[""historical country""]","[""0900-01-01T00:00:00Z""]","[""1286-01-01T00:00:00Z""]","[""Point(-3.0 57.0)""]",[]
+4734,Danishmendids,Q846670,"[""Danishmendid dynasty""]","[""Anatolian beyliks"",""dynasty"",""historical country""]","[""1071-01-01T00:00:00Z""]","[""1178-01-01T00:00:00Z""]",[],[]
+4735,Taifa of Tortosa,Q605930,"[""Taifa of Tortosa""]","[""historical country"",""taifa""]","[""1010-01-01T00:00:00Z""]","[""1099-01-01T00:00:00Z""]","[""Point(0.519167 40.8128)""]",[]
+4736,Almoravid Dynasty,Q75613,"[""Almoravid dynasty""]","[""dynasty"",""historical country""]","[""1040-01-01T00:00:00Z""]","[""1147-01-01T00:00:00Z""]",[],[]
+4737,Taifa of Albarracín,Q2060937,"[""Taifa of Albarracín""]","[""historical country"",""taifa""]","[""1012-01-01T00:00:00Z""]","[""1104-01-01T00:00:00Z""]","[""Point(-1.45 40.4)""]",[]
+4738,Great Seljuk Empire,Q3708094,"[""Seljuk Empire""]","[""historical country""]","[""1037-01-01T00:00:00Z""]","[""1194-03-26T00:00:00Z""]","[""Point(58.8 36.2)""]","[""Q3708094""]"
+4739,Armenian Kingdom of Cilicia,Q335088,"[""Armenian Kingdom of Cilicia""]","[""historical country""]","[""1080-01-01T00:00:00Z""]","[""1375-01-01T00:00:00Z""]","[""Point(35.5 37.0)""]",[]
+4740,County of Barcelona,Q7038,"[""Girona""]","[""municipality of Catalonia""]",[],[],"[""Point(2.816666666 41.983333333)""]",[]
+4741,Republic of Genoa,Q174306,"[""Republic of Genoa""]","[""historical country""]","[""1005-01-01T00:00:00Z""]","[""1797-06-14T00:00:00Z""]","[""Point(8.933333333 44.4075)""]","[""Q174306""]"
+4742,Kingdom of Hungary,Q171150,"[""Kingdom of Hungary""]","[""historical country""]","[""1000-01-01T00:00:00Z""]","[""1946-02-01T00:00:00Z""]","[""Point(19.0 47.0)""]",[]
+4743,Fatimid Caliphate,Q160307,"[""Fatimid Caliphate""]","[""Islamic state"",""caliphate"",""historical country"",""transcontinental country""]","[""0909-01-01T00:00:00Z""]","[""1171-01-01T00:00:00Z""]",[],"[""Q160307""]"
+4744,Norman England,Q200485,"[""Norman conquest of England""]","[""conquest""]",[],[],"[""Point(-1.3167 52.0667)""]",[]
+4745,County of Osona,Q1541779,"[""County of Osona""]","[""condado"",""historical country""]","[""0798-01-01T00:00:00Z""]","[""1364-01-01T00:00:00Z""]",[],[]
+4746,County of Berga,Q15487,"[""Berga""]","[""municipality of Catalonia""]",[],[],"[""Point(1.845555555 42.1)""]",[]
+4747,(Brythonic Kingdoms),Q849967,"[""Celtic Britons""]","[""historical ethnic group""]",[],[],[],[]
+4748,Kingdom of Aragon,Q199442,"[""Kingdom of Aragon""]","[""historical country""]","[""1035-01-01T00:00:00Z""]","[""1707-06-29T00:00:00Z""]","[""Point(-0.9 41.65)""]",[]
+4749,(Kingdom of England),Q179876,"[""Kingdom of England""]","[""historical country""]","[""0927-01-01T00:00:00Z""]","[""1707-05-11T00:00:00Z""]","[""Point(-1.316666666 52.066666666)""]",[]
+4750,Western Chalukya Empire,Q14624218,"[""Western Chalukya Empire""]","[""historical country""]","[""0973-01-01T00:00:00Z""]","[""1189-01-01T00:00:00Z""]","[""Point(76.949 17.872)""]",[]
+4751,Kingdom of Jerusalem,Q55502,"[""Kingdom of Jerusalem""]","[""Crusader states"",""historical country""]","[""1099-07-21T00:00:00Z""]","[""1291-05-25T00:00:00Z""]",[],[]
+4752,Holy Roman Empire,Q12548,"[""Holy Roman Empire""]","[""historical country""]","[""0962-02-07T00:00:00Z""]","[""1806-08-06T00:00:00Z""]","[""Point(10.0 50.0)""]",[]
+4753,Kingdom of Powys,Q769782,"[""Kingdom of Powys""]","[""historical country"",""petty kingdom""]","[""0500-01-01T00:00:00Z""]","[""1160-01-01T00:00:00Z""]","[""Point(-4.01666667 53.23333333)""]","[""Q769782""]"
+4754,(Taifas of Iberia),Q217177,"[""taifa""]","[""first-order class""]",[],[],[],[]
+4755,County of Urgell,Q1514510,"[""County of Urgell""]","[""condado"",""historical country""]","[""0785-01-01T00:00:00Z""]","[""1413-01-01T00:00:00Z""]",[],[]
+4756,Kingdom of Georgia,Q154667,"[""Kingdom of Georgia""]","[""historical country"",""kingdom""]","[""1008-01-01T00:00:00Z""]","[""1466-01-01T00:00:00Z""]",[],"[""Q154667""]"
+4757,Brythons,Q849967,"[""Celtic Britons""]","[""historical ethnic group""]",[],[],[],"[""Q849967""]"
+4758,Chola Empire,Q6806806,"[""Chola Empire""]","[""historical country""]","[""0848-01-01T00:00:00Z""]","[""1279-01-01T00:00:00Z""]",[],"[""Q6806806""]"
+4759,Taifa of Alpuente,Q2670895,"[""Taifa of Alpuente""]","[""historical country"",""taifa""]","[""1009-01-01T00:00:00Z""]","[""1106-01-01T00:00:00Z""]","[""Point(-1.01389 39.8778)""]",[]
+4760,Byzantine Empire,Q112039853,"[""Foreign relations of the Byzantine Empire""]","[""foreign relations""]",[],[],[],"[""Q12544""]"
+4761,Najahid Dynasty,Q1411866,"[""Najahids""]","[""dynasty""]",[],"[""1158-01-01T00:00:00Z""]",[],[]
+4762,Principality of Ryazan,Q269109,"[""Principality of Ryazan""]","[""historical country"",""principality"",""realm""]","[""1097-01-01T00:00:00Z""]","[""1521-01-01T00:00:00Z""]",[],[]
+4763,Sena Dynasty,Q2428714,"[""Sena dynasty""]","[""dynasty"",""historical country""]",[],[],[],[]
+4764,Principality of Antioch,Q235030,"[""Principality of Antioch""]","[""historical country""]","[""1098-01-01T00:00:00Z""]","[""1268-01-01T00:00:00Z""]","[""Point(36.15 36.2)""]",[]

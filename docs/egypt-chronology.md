@@ -232,7 +232,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Naqada culture (the usual dates; newer radiocarbon work starts it near 3800 BCE) / its expansion (Naqada IIC–D) | c. 4000 – 3100 BCE / c. 3450 – 3325 BCE | the Ministry of Antiquities; Stevenson 2016 (`eg-028`) |
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 | Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
-| black-topped pottery made / ended (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
+| black-topped pottery common / rare by (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
 | the Gebelein bodies, collective radiocarbon (68.2%) / the tattooed pair (95.4%) | c. 3932 – 3030 BCE / c. 3351 – 3017 BCE | Friedman and others 2018 (`eg-035`) |
 | Hierakonpolis inhabited / at its height | c. 4500 BCE / c. 3800 – 3500 BCE | Friedman 2011 (`eg-036`) |
 | Cemetery U in use (the German excavators' figure) | c. 3700 – 3050 BCE | Dreyer in *Before the Pyramids* (`eg-039`) |
@@ -285,6 +285,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
 | funerary texts first and last attested | c. 2350 BCE, c. 200 – 300 CE | the Oriental Institute's timeline, after Shaw (`eg-155`) |
 | the Coffin Texts, main age (the Middle Kingdom); when they began is debated | c. 2055 – 1650 BCE | the span after Shaw; Dorman; Smith (`eg-156`) |
+| Ramesseum papyri, copying / burial / excavation | about a century, possibly as long as c. 1860 – 1650 BCE / c. 1700 BCE / 1895–1896 | Parkinson §3.6.2.3 dates the burial approximately. Miniaci discusses the longer span as a possibility and documents the excavation season (`eg-930`). |
 | Khakheperraseneb's earliest copies (the Second Intermediate Period) / the London board (the Eighteenth Dynasty) | c. 1650 – 1550 BCE / c. 1550 – 1295 BCE | Hagen 2019; the British Museum; spans after Shaw (`eg-159`) |
 | the Admonitions copied (the Leiden museum's Nineteenth Dynasty) | c. 1307 – 1196 BCE | the Rijksmuseum van Oudheden (`eg-160`) |
 | the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
@@ -314,6 +315,8 @@ Every year before 664 BCE takes `c.`. The list spells the names its own way; the
 that turns on them says that the order is disputed. (2) Many now make Takelot II a king of the Theban line beside the 22nd Dynasty, not one of its kings.
 (3) The rulers and seat of the 23rd Dynasty are disputed. (4) Piye's campaign in Egypt is c. 727 BCE on the house's figures (`eg-488`, `eg-489`).
 (5) The Assyrian sack of Thebes is c. 663 BCE; 664 and 661 are also printed.
+
+The Banishment Stela (`eg-470`) opens on day 29 of the third month of summer in Year 25, possibly of Smendes. The year of the oracle is lost. For the proposed attribution to Amenemnisu, UCL gives 1044/43 to 1040/39 BCE. The house dates use c. 1043 – 1039 BCE and the Metropolitan Museum gives c. 1044 – 1040 BCE. The Louvre leaves the reign open and dates the discovery to February 1860. See Ritner no. 28 and Louvre E 7822.
 
 ## The 26th Dynasty to the Ptolemies, king by king
 
@@ -373,56 +376,19 @@ Roman section runs from 30 BCE to 395 CE); the joint rules are from Livius's pag
 the Roman army left, and the Arabs took possession, in September 642 (`gr-802`, `wh-335`, `wh-463`). A card says which it means. The burning of the
 Library by the Arabs is a tale of the 13th century, not believed today.
 
+### Benben and the Pyramid Texts
+
+The range c. 2375 – 2181 BCE on `eg-713` spans the reign of Unas through the end of the 6th Dynasty. The years c. 2345 – 2184 BCE on `eg-127` describe uninterrupted use from the end of Unas’s reign through Pepi II. Spell 600 is attested for Merenre and Pepi II. The glossary identifies the latter witness using Hays’s chronology, c. 2278 – 2184 BCE. The Metropolitan Museum gives c. 2246 – 2152 BCE for the same reign. Neither dates the origin of the cult. Iufaa’s pyramidion belongs to the much later 26th Dynasty.
+
+See Hays, *The Organization of the Pyramid Texts*, chronology and PT 600, and the Metropolitan Museum’s *List of Rulers of Ancient Egypt and Nubia* and object 21.2.66, linked on `eg-713`.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
 figure that is on the date line is pinned. Keep each pin aligned with the verified card, including a card edited by an administrator.
 
 ```chronology-pins
-eg-051: 3111; 3045
-eg-058: 3111; 3045
-eg-059: 3073; 3036
-eg-060: 2928; 2911
-eg-061: 2950; 2946; 2916
-eg-062: 2989; 2941
-eg-068: 2700
-eg-093: 2686; 2667
-eg-095: 2686; 2667
-eg-097: 2648
-eg-099: 2613; 2589
-eg-103: 2589; 2566
-eg-104: 2589; 2566
-eg-107: 2566; 2558
-eg-108: 2558; 2532
-eg-109: 2558; 2532
-eg-110: 2613; 2494
-eg-111: 2532
-eg-119: 2494; 2487
-eg-120: 2494; 2345
-eg-122: 2487; 2475
-eg-125: 2445; 2421
-eg-126: 2375; 2345
-eg-129: 2345; 2323
-eg-130: 2321; 2287
-eg-131: 2278; 2184
-eg-141: 2160; 2055
-eg-144: 2160; 2025
-eg-148: 2108; 2059
-eg-150: 2100
-eg-168: 2055; 2004
-eg-171: 2055; 1650
-eg-172: 2000; 1981; 1975
-eg-173: 2051; 2030
-eg-174: 1988; 1981
-eg-176: 1985; 1956
-eg-180: 1956; 1911
-eg-183: 1911; 1877
-eg-184: 1877; 1870
-eg-188: 1870; 1831
-eg-189: 1877; 1831
-eg-190: 1911; 1831
-eg-196: 1831; 1786
-eg-199: 1777; 1773
+eg-006: 5400
 eg-010: 14,500; 5,000; 3550
 eg-012: 55,000
 eg-013: 38,000; 33,000
@@ -446,6 +412,7 @@ eg-031: 3200; 3000
 eg-033: 4400; 3300; 3200; 3100
 eg-035: 3932; 3030; 3351; 3017
 eg-036: 4500; 3800; 3500
+eg-037: 3498; 3413
 eg-039: 3700; 3050
 eg-041: 3900; 3400; 3700; 3500
 eg-042: 3300; 3000
@@ -455,21 +422,30 @@ eg-046: 3320; 394; 1822
 eg-047: 3085; 2867
 eg-049: 3200; 3100
 eg-050: 3150; 3000
+eg-051: 3111; 3045
 eg-052: 3100
 eg-053: 3200; 3050; 3111; 3045
 eg-054: 1279; 1213
 eg-055: 282; 246; 255; 240
 eg-056: 3000; 2686
 eg-057: 3111; 3045; 3000; 2890; 2906; 2886
+eg-058: 3111; 3045
+eg-059: 3073; 3036
+eg-060: 2928; 2911
+eg-061: 2950; 2946; 2916
+eg-062: 2989; 2941
 eg-063: 3900; 2700
 eg-064: 3111; 3045; 2906; 2886
 eg-065: 3200; 3100
 eg-067: 2890; 2686; 2800; 2670
+eg-068: 2700
 eg-069: 2700; 2680; 1070
 eg-070: 3100; 2100
 eg-072: 2950
 eg-073: 3200; 3050
 eg-074: 3200; 3050
+eg-075: 2950
+eg-076: 3000; 2890
 eg-078: 3500; 3300
 eg-080: 4000; 3800
 eg-081: 3700; 2600; 3600; 3500
@@ -480,40 +456,73 @@ eg-087: 2950; 2775
 eg-088: 3000; 400
 eg-091: 2686; 2160
 eg-092: 2686; 2613; 2670; 2600
+eg-093: 2686; 2667
 eg-094: 2686; 2667
+eg-095: 2686; 2667
 eg-096: 2686; 2667
+eg-097: 2648
 eg-098: 2613; 2494
+eg-099: 2613; 2589
 eg-100: 2613; 2589
+eg-103: 2589; 2566
+eg-104: 2589; 2566
 eg-105: 2589; 2504
 eg-106: 2566; 1954
+eg-107: 2566; 2558
+eg-108: 2558; 2532
+eg-109: 2558; 2532
+eg-110: 2613; 2494
+eg-111: 2532
+eg-113: 2558; 2503
 eg-118: 2494; 2345
+eg-119: 2494; 2487
+eg-120: 2494; 2345
 eg-121: 1645; 1550
+eg-122: 2487; 2475
+eg-125: 2445; 2421
+eg-126: 2375; 2345
+eg-127: 2345; 2184
 eg-128: 2345; 2181
+eg-129: 2345; 2323
+eg-130: 2321; 2287
+eg-131: 2278; 2184
 eg-139: 2200
+eg-141: 2160; 2055
 eg-142: 2181; 2160
 eg-143: 2181; 2160; 2150; 2120
+eg-144: 2160; 2025
 eg-145: 2160; 2025
 eg-147: 2125; 1985; 2055
+eg-148: 2108; 2059
+eg-150: 2100
 eg-155: 2350; 200; 300
 eg-156: 2055; 1650
+eg-158: 1961; 1917
 eg-159: 1650; 1550; 1295
 eg-160: 1307; 1196
 eg-161: 1853; 1806
 eg-163: 1976; 1794
+eg-168: 2055; 2004
+eg-171: 2055; 1650
+eg-172: 2000; 1981; 1975
+eg-173: 2051; 2030
+eg-174: 1988; 1981
 eg-175: 1985; 1773
+eg-176: 1985; 1956
 eg-178: 1543; 1080
 eg-179: 1500; 550
+eg-180: 1956; 1911
 eg-181: 1807; 1798
-eg-194: 1860
-eg-200: 1773; 1650
-eg-006: 5400
-eg-037: 3498; 3413
-eg-075: 2950
-eg-076: 3000; 2890
-eg-113: 2558; 2503
-eg-127: 2345; 2184
-eg-158: 1961; 1917
 eg-182: 1956; 1911
+eg-183: 1911; 1877
+eg-184: 1877; 1870
+eg-188: 1870; 1831
+eg-189: 1877; 1831
+eg-190: 1911; 1831
+eg-194: 1860
+eg-196: 1831; 1786
+eg-199: 1777; 1773
+eg-200: 1773; 1650
 eg-201: 1831; 1786
 eg-202: 2000; 1900
 eg-203: 2100; 1450
@@ -600,6 +609,11 @@ eg-307: 1352; 1336; 1912
 eg-308: 1338; 1336
 eg-309: 1352; 1336
 eg-310: 1352; 1336
+eg-312: 1352; 1336
+eg-314: 1352; 1336
+eg-316: 1347; 1332
+eg-317: 1352; 1336
+eg-319: 1338; 1336
 eg-321: 1336; 1327
 eg-322: 1336; 1327
 eg-324: 1327
@@ -608,13 +622,6 @@ eg-326: 1327
 eg-327: 1327
 eg-328: 1327
 eg-329: 1327; 1323
-eg-341: 1294; 1279
-eg-343: 1279; 1213
-eg-344: 1274
-eg-346: 1279; 1213
-eg-348: 1294; 1279; 1213
-eg-349: 1264; 1968
-eg-350: 1279; 1213
 eg-331: 1323; 1295
 eg-332: 1323; 1295
 eg-333: 1352; 1336
@@ -624,21 +631,13 @@ eg-337: 1295; 1294
 eg-338: 1294; 1279
 eg-339: 1294; 1279
 eg-340: 1294; 1279
-eg-314: 1352; 1336
-eg-316: 1347; 1332
-eg-317: 1352; 1336
-eg-319: 1338; 1336
-eg-312: 1352; 1336
-eg-391: 1550; 1069
-eg-392: 2112; 2063; 1294; 1279
-eg-393: 2112; 2063
-eg-394: 1294; 1213
-eg-395: 1400; 1390; 357
-eg-396: 1479; 1425
-eg-397: 1479; 1425
-eg-398: 1390; 1352; 1279; 1213
-eg-399: 1473; 1458
-eg-400: 1473; 1458; 380; 362
+eg-341: 1294; 1279
+eg-343: 1279; 1213
+eg-344: 1274
+eg-346: 1279; 1213
+eg-348: 1294; 1279; 1213
+eg-349: 1264; 1968
+eg-350: 1279; 1213
 eg-351: 1279
 eg-352: 1279; 1213
 eg-353: 1279; 1213
@@ -658,11 +657,11 @@ eg-369: 1153
 eg-370: 1143; 1136
 eg-371: 1177
 eg-373: 1126; 1108
+eg-374: 1099; 1069
 eg-376: 1099; 1069
 eg-377: 1099; 1069
 eg-379: 1279; 1213; 1200; 1194
 eg-380: 1200
-eg-374: 1099; 1069
 eg-381: 1295; 1069
 eg-382: 1099; 1069
 eg-383: 1240
@@ -673,6 +672,16 @@ eg-387: 1153
 eg-388: 1279; 1213
 eg-389: 1150
 eg-390: 1279; 1213
+eg-391: 1550; 1069
+eg-392: 2112; 2063; 1294; 1279
+eg-393: 2112; 2063
+eg-394: 1294; 1213
+eg-395: 1400; 1390; 357
+eg-396: 1479; 1425
+eg-397: 1479; 1425
+eg-398: 1390; 1352; 1279; 1213
+eg-399: 1473; 1458
+eg-400: 1473; 1458; 380; 362
 eg-401: 1479; 1425
 eg-403: 1504; 1069
 eg-404: 1504; 1069
@@ -692,15 +701,6 @@ eg-417: 1410; 1370
 eg-418: 1479; 1473
 eg-419: 1504; 1492; 1069
 eg-420: 1300; 1069
-eg-441: 1069; 664
-eg-442: 1069; 945
-eg-443: 1069
-eg-444: 1069; 1043
-eg-445: 1069; 945
-eg-447: 1039; 991
-eg-448: 1039; 991
-eg-449: 1039; 991
-eg-450: 984; 978
 eg-421: 1279; 1213; 1886
 eg-422: 1550; 1069
 eg-423: 1427; 1352
@@ -713,6 +713,15 @@ eg-430: 959; 945; 1881
 eg-431: 1427; 1400; 1069; 945
 eg-434: 2055; 2004
 eg-435: 1184; 1153
+eg-441: 1069; 664
+eg-442: 1069; 945
+eg-443: 1069
+eg-444: 1069; 1043
+eg-445: 1069; 945
+eg-447: 1039; 991
+eg-448: 1039; 991
+eg-449: 1039; 991
+eg-450: 984; 978
 eg-451: 1294; 1279; 945; 715
 eg-452: 945; 715
 eg-453: 945; 924
@@ -730,6 +739,8 @@ eg-467: 722
 eg-468: 924; 889
 eg-469: 853
 eg-470: 1069; 1043; 1039
+eg-471: 945
+eg-480: 2500; 1450
 eg-481: 1294; 1279
 eg-482: 1390; 1327
 eg-483: 900
@@ -740,8 +751,6 @@ eg-487: 770; 747
 eg-488: 747; 716; 727
 eg-489: 727
 eg-490: 720; 715
-eg-471: 945
-eg-480: 2500; 1450
 eg-491: 747; 656
 eg-492: 716; 702
 eg-493: 716; 702
@@ -797,6 +806,12 @@ eg-556: 360; 343
 eg-562: 356; 332; 331; 323
 eg-565: 367; 323; 305; 285; 283; 282
 eg-570: 297; 302; 391; 392
+eg-574: 203; 202
+eg-575: 217; 118
+eg-576: 120; 111; 112
+eg-577: 259
+eg-579: 257
+eg-580: 263; 229
 eg-581: 217
 eg-582: 285; 246; 259; 258
 eg-583: 316; 300; 270; 268
@@ -872,7 +887,6 @@ eg-657: 280; 452; 453
 eg-658: 395; 451; 619; 629; 641; 642
 eg-659: 639; 641; 642
 eg-660: 1505
-eg-661: 2350; 535; 537
 eg-662: 3300
 eg-663: 2494; 2345
 eg-664: 2112; 2063
@@ -898,18 +912,12 @@ eg-697: 2686; 2613; 1390; 1352
 eg-698: 2686; 2160; 2055; 1650
 eg-699: 2150; 1650
 eg-700: 2487; 2475
-eg-574: 203; 202
-eg-575: 217; 118
-eg-576: 120; 111; 112
-eg-577: 259
-eg-579: 257
-eg-580: 263; 229
 eg-701: 1550; 1295
 eg-702: 1279; 1213
 eg-704: 1800
 eg-709: 1427; 1400
 eg-711: 2375; 2181
-eg-713: 2375; 2181
+eg-713: 2375; 2181; 2278; 2184; 2246; 2152
 eg-714: 2375; 2181
 eg-716: 716; 702
 eg-719: 2375; 2345
@@ -949,12 +957,6 @@ eg-767: 2125; 1985; 1580; 1550
 eg-768: 2613; 2494; 2487; 2475
 eg-769: 2558; 2532; 2300; 1504; 1069
 eg-770: 2381; 2323
-eg-781: 2345; 2181; 1126; 1108
-eg-782: 1069; 945; 332; 30
-eg-784: 3500; 2650; 1069; 945
-eg-795: 3320
-eg-798: 1479; 1425; 1295; 1069
-eg-800: 1773; 1650
 eg-771: 3000; 2055; 1650; 1069; 664
 eg-772: 1956; 1911
 eg-774: 2686; 2160; 1069
@@ -964,7 +966,10 @@ eg-777: 2350; 1850
 eg-778: 3660; 3640
 eg-779: 1950; 1750
 eg-780: 3000
+eg-781: 2345; 2181; 1126; 1108
+eg-782: 1069; 945; 332; 30
 eg-783: 1186; 1069
+eg-784: 3500; 2650; 1069; 945
 eg-785: 2686; 2160
 eg-786: 2345; 2181
 eg-787: 1985; 1773; 1550; 1069
@@ -974,9 +979,12 @@ eg-791: 3000; 30; 1479; 1425
 eg-792: 1352; 1336; 1323; 1295; 1184; 1153
 eg-793: 2890
 eg-794: 2613; 2589
+eg-795: 3320
 eg-796: 3150; 3000
 eg-797: 3000; 2890
+eg-798: 1479; 1425; 1295; 1069
 eg-799: 3150; 3000; 98; 117
+eg-800: 1773; 1650
 eg-801: 1777; 1773; 1473; 1458; 51; 30
 eg-802: 1295; 1153
 eg-803: 1473; 1458; 30
@@ -1017,7 +1025,7 @@ eg-837: 664; 525
 eg-838: 1347; 1332
 eg-839: 1850
 eg-840: 2667; 2648; 1327
-eg-841: 2890; 2686
+eg-841: 1350
 eg-842: 2686; 2160; 1850; 1650
 eg-843: 3764; 3537; 3000
 eg-844: 3482; 3102; 1400
@@ -1075,48 +1083,83 @@ eg-898: 1450; 600
 eg-899: 1799; 1822; 1824
 eg-900: 1907; 1550
 eg-901: 1800
-eg-906: 1280; 1160
-eg-908: 1800
-eg-910: 600; 400
+eg-906: 1800; 1550; 1069
+eg-907: 30
+eg-908: 2414; 2375; 1800
+eg-909: 1550; 1069; 715
+eg-910: 1295; 1069; 650
 eg-911: 1479; 1425
+eg-912: 1550; 1069
 eg-913: 1473; 1458
-eg-915: 1870; 1831
-eg-917: 1550; 1069
-eg-918: 305
-eg-919: 1279; 1213
-eg-924: 237; 122
-eg-927: 670
-eg-934: 2494; 2345
-eg-935: 2613; 2494; 1550; 1069
+eg-914: 1800
+eg-916: 2055; 1650; 1550
+eg-917: 1295; 1069
+eg-918: 332; 30
+eg-919: 2494; 2181
+eg-920: 1550; 1069
+eg-921: 1099; 1069; 70
+eg-922: 1550; 1069; 1225
+eg-923: 1800; 1750; 1100
+eg-924: 2686; 2613
+eg-925: 1985; 1773
+eg-926: 3000
+eg-927: 200 CE
+eg-930: 1700; 1895; 1896
+eg-931: 3000; 2686
+eg-934: 2445; 2421
 eg-936: 2613; 2589
-eg-937: 3300; 3200
+eg-937: 3100
 eg-938: 2613; 2589
-eg-939: 2321; 2287
-eg-940: 2686; 2125
-eg-941: 1831; 1786
-eg-943: 1473; 1458
-eg-945: 1887; 1813
-eg-946: 1600; 1300; 1080
-eg-947: 1961; 1878
-eg-948: 1390; 1352
-eg-949: 1352; 1336
-eg-957: 2430; 1950
-eg-959: 1279; 1213
-eg-960: 589; 570
+eg-940: 2558; 2487
+eg-941: 2055; 1650
+eg-943: 1550; 1069
+eg-944: 1900; 1800
+eg-945: 3200
+eg-946: 1479; 1425
+eg-947: 1961; 1878; 1910
+eg-948: 3000; 2890; 1390; 1352
+eg-950: 1773; 1650
+eg-951: 2667; 2648
+eg-954: 2667; 2648
+eg-955: 2000
+eg-956: 2375; 2181
+eg-957: 2345; 2323; 1956; 1911
+eg-958: 1336; 1327; 380; 362
+eg-959: 1831; 1786; 1264
+eg-960: 1390; 1352; 589; 570
 eg-961: 1870; 1831
-eg-962: 2055; 2004; 1473; 1458
-eg-964: 664; 525
+eg-962: 2667; 2648; 1473; 1458
+eg-963: 2487; 2475
+eg-964: 1336; 1327; 664; 525
+eg-965: 2613; 2589
+eg-966: 4000; 3000
 eg-967: 1352; 1336
-eg-974: 1581; 1541
-eg-979: 1473; 1458; 700; 525
-eg-981: 238
-eg-983: 1525; 1504; 1390; 1352
-eg-984: 1300
-eg-986: 2494; 2345
-eg-987: 1700; 1600
-eg-988: 1550
-eg-993: 1981; 1975
-eg-994: 3100; 2650
-eg-996: 1870; 1831
-eg-997: 1386; 1347
+eg-968: 98; 117; 1977; 1979
+eg-969: 18; 12
+eg-970: 1798; 1808; 1922
+eg-971: 1850; 1550
+eg-972: 3320
+eg-973: 1650; 1550
+eg-974: 1650; 1550
+eg-975: 1850
+eg-976: 1650; 1550
+eg-979: 2100; 1473; 1458
+eg-980: 2500; 238
+eg-981: 238 BCE; 139 CE
+eg-982: 2100; 332; 30
+eg-983: 1390; 1352; 100
+eg-984: 1479; 1425; 1390; 1352
+eg-985: 2445; 2421; 1550; 1500
+eg-987: 1600
+eg-988: 1550; 1500
+eg-991: 2667; 2648; 332; 30
+eg-992: 1550; 1295; 1300; 1000
+eg-993: 2494; 2345; 1425; 1353
+eg-994: 3000; 2890; 1425; 1353
+eg-995: 3000; 2890; 2589; 2566
+eg-996: 2950; 2775; 2566
+eg-997: 1479; 1425; 1352; 1336
+eg-998: 1900; 1840; 1473; 1458
+eg-999: 54; 68
+eg-1000: 332; 30
 ```

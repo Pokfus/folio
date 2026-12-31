@@ -124,7 +124,7 @@ On request ("active collection settings like daily limits or deck-specific limit
 A deck's own limits were already synced (`deckOpts` is a PROGRESS_FIELD); the DEFAULTS every deck follows lived only in
 `S.settings`, a device record. `progressBlob()` now adds ONE derived field, `studySettings`, picked from `S.settings` by
 `SYNCED_SETTINGS` (newPerDay, maxReviewsPerDay, limitsCustom, reviewRandom, reviewOrder, questionVariety, loadBalance,
-easyDays, attemptFirst, recallFirst, dayEnd, sched, retention, fsrsParams), and `applyProgress` writes the keys it carries
+easyDays, recallFirst, dayEnd, sched, retention, fsrsParams), and `applyProgress` writes the keys it carries
 back (`applyStudySettings`). `PROGRESS_FIELDS` itself is unchanged (`test-progress-registers.js` pins it); the boot
 reconcile's per-field merge includes `studySettings`. A row without the field (older, or a fresh account) leaves this
 device's settings alone. Theme, text size, sound and the other device preferences stay local.
@@ -133,8 +133,9 @@ device's settings alone. Theme, text size, sound and the other device preference
 
 Out of an audit of the page: signed in it was ten screens on a laptop and fifteen on a phone.
 
-- **Four tabs** (`ACCT_TABS`, `_acctTab`, `acctSelfView`): Overview (the three ways into your cards, the
-  showcase, the collections you have STARTED), Statistics, Badges, Friends. Every panel is in the document
+- **Four tabs** (`ACCT_TABS`, `_acctTab`, `acctSelfView`): Overview (the three ways into your cards and the
+  collections you have STARTED), Statistics, Badges, Friends. The four artefact slots sit in one row above
+  the six account figures, so the showcase stays visible on every tab. Every panel is in the document
   and one is shown, so nothing that looks an element up by id has to know the tab; the exception is the
   Statistics panel's CONTENT, drawn by `wireAcctStats` the first time that tab is opened (a suite that
   reads a statistic presses the tab first). `_acctTab` survives a re-render. The Friends tab carries a

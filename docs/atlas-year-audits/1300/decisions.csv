@@ -1,0 +1,157 @@
+fid,source,installed,motion,trial,key,item,visibility,label,parts,disposition
+2212,Alodia,alodia,10,retain,alodia,Q449639,linked,Alodia,existing,Inherited extent subject to regional caveats.
+4257,Viking settlements,,4,defer,,,,,all,Settlement distribution crosses crowns. Reject a single Viking state.
+4600,Giudicato of Arborea,,5,defer,,,,,all,Arborea distinct from investiture. Defer Giudicato pending Sardinian partitions.
+4619,Empire of Kanem,kanem_bornu,10,retain,kanem_bornu,Q1139762,linked,Empire of Kanem,existing,Inherited extent subject to regional caveats.
+5119,Shunten Dynasty,,8,defer,,,,,all,Shunten chronology incompatible. No backdated division into three kingdoms.
+5182,Kingdom of Cyprus,,2,E,kingdom_of_cyprus,Q213638,unlinked,Kingdom of Cyprus,all,"trial only, 1300. See decision memo."
+5194,Kamakura Shogunate,kamakura,8,retain,kamakura,Q736839,linked,Kamakura shogunate,existing,Inherited extent subject to regional caveats.
+5211,Kathmandu,,7,defer,,,,,all,Kathmandu geography does not independently establish a Malla interval.
+5218,Texcoco,,10,defer,,,,,all,A centre or archaeological distribution cannot establish the indicated state-wide extent.
+5245,Chimu Empire,,10,A,chimu,Q581741,unlinked,Chimú,all,"trial only, 1300. See decision memo."
+5265,Namayan,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+5359,Duchy of the Archipelago,,3,defer,,,,,all,Positive overlap with Byzantium. No independent division of the islands established.
+5454,Chámpa,champa,8,retain,champa,Q216786,linked,Champa,existing,Inherited extent subject to regional caveats.
+5563,Rasulid Dynasty,,2,defer,,,,,all,Rasulid rule attested. Defer the whole outline pending Hijaz and Oman limits.
+5645,Mali Empire,mali,10,retain,mali,Q184536,linked,Mali Empire,existing,Inherited extent subject to regional caveats.
+5654,Khmer Empire,khmer,9,retain,khmer,Q201705,linked,Khmer Empire,existing,Inherited extent subject to regional caveats.
+5658,County of Artois,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5664,Lavo Kingdom,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+5722,Duchy of Aquitaine,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5724,Kingdom of Portugal,,5,I,portugal_1800,Q45670,linked,Kingdom of Portugal,all,"trial only, 1300. See decision memo."
+5757,County of Holland,,4,defer,,,,,all,Holland and Brabant cannot be inferred from imperial or French group membership.
+5760,Mahdids,,2,defer,,,,,all,Defunct Yemeni house placed on the Oman coast. Reject even as a regional title.
+5770,Pandya Empire,,7,D,pandya,Q844910,linked,Pandya dynasty,all,"trial only, 1300. See decision memo."
+5777,County of Savoy,savoy,5,retain,savoy,Q1232887,linked,Savoy,existing,Inherited extent subject to regional caveats.
+5791,Later Mayan City-States,,10,defer,,,,,all,A centre or archaeological distribution cannot establish the indicated state-wide extent.
+5796,Bahrani Dynasty,,2,defer,,,,,all,Bahrain or eastern Arabia. A dynastic label alone cannot identify its limits.
+5797,Kakatiya Dynasty,,7,D,kakatiya_dynasty,Q2086556,linked,Kakatiya dynasty,all,"trial only, 1300. See decision memo."
+5804,Yadava Dynasty,,7,D,seuna_dynasty,Q5790,linked,Seuna dynasty,all,"trial only, 1300. See decision memo."
+5808,Republic of Pisa,pisa,5,retain,pisa,Q1365493,linked,Pisa,existing,Inherited extent subject to regional caveats.
+5822,County of Touraine,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5826,Duchy of Styria,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+5827,Margraviate of Brandenburg,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+5829,Thessaly,,3,defer,,,,,all,"Separate Greek or Latin lordships, disputed edges in this source. Withhold collective assignment."
+5830,Teutonic Order,,6,B,teutonic_state,Q156020,linked,State of the Teutonic Order,all,"optional, no current change"
+5834,Samudera Pasai Sultanate,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+5836,County of Flanders,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5841,Dauphiné,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5849,County of Auvergne,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5850,Old Kingdom of Norway,,6,B,old_kingdom_of_norway,Q2196956,unlinked,Kingdom of Norway,except 4|6|8,"optional, no current change"
+5860,Principality of Orange,,5,defer,,,,,all,Separate Orange and Comtat from Avignon. Overlap unresolved.
+5863,Comtat Venaissin,,5,defer,,,,,all,Separate Orange and Comtat from Avignon. Overlap unresolved.
+5865,House of Ascania,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+5866,Capetian House of Anjou,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5872,County of Périgord,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5876,Republic of Florence,florence,5,retain,florence,Q148540,linked,Florence,existing,Inherited extent subject to regional caveats.
+5883,Duchy of Głogów,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+5884,Duchy of Masovia,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+5887,Kingdom of Majorca,,5,I,kingdom_of_majorca,Q836676,unlinked,Kingdom of Majorca,all plus 6041.4,"trial only, 1300. See decision memo."
+5894,County of Ampuria,,5,defer,,,,,all,Catalan counties require independent status and boundary decisions. Defer.
+5895,Duchy of Athens,,3,defer,,,,,all,"Separate Greek or Latin lordships, disputed edges in this source. Withhold collective assignment."
+5896,County of Urgell,,5,defer,,,,,all,Catalan counties require independent status and boundary decisions. Defer.
+5899,Duchy of Jawor,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+5901,Duchy of Legnica,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+5914,County of Armagnac,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5917,Hoysala Kingdom,,7,D,hoysala_empire,Q466581,linked,Hoysala Empire,all,"trial only, 1300. See decision memo."
+5919,Kampili Kingdom,,7,defer,,,,,all,Kampili date and Kakatiya overlap are unresolved.
+5920,Pskov Republic,,6,defer,,,,,all,"Pskov has institutions, independent-republic interpretation before 1348 uncertain."
+5924,Almohad Caliphate,,10,defer,,,,,all,Expired Almohad identity. Do not automatically rename as Marinid Morocco.
+5925,Kingdom of Denmark,,6,B,kingdom_of_denmark,Q756617,unlinked,Kingdom of Denmark,all,"optional, no current change"
+5926,(Kingdom of Denmark),,6,defer,,,,,all,Use 5925 only if the optional northern package is accepted.
+5928,Banate of Bosnia,,3,defer,,,,,all,Do not fuse overlapping Balkan rulers or extend an Angevin label from Naples. Serbia item points to 1882.
+5935,Republic of Genoa,genoa,3,H,genoa,Q174306,linked,Genoa,except 0,"trial only, 1300. See decision memo."
+5938,Republic of Venice,venice,3,retain,venice,Q4948,linked,Venice,existing,Inherited extent subject to regional caveats.
+5940,Ethiopian Empire,,10,defer,,,,,all,Solomonic court attested. Defer footprint against Ifat and provincial controls.
+5941,Ifat Sultanate,,10,A,ifat_sultanate,Q157727,unlinked,Ifat Sultanate,all,"trial only, 1300. See decision memo."
+5943,County of Nevers,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5944,Zayyanid dynasty,,10,A,kingdom_of_tlemcen,Q17030701,unlinked,Kingdom of Tlemcen,all,"trial only, 1300. See decision memo."
+5947,Early Balinese Kingdoms,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+5954,Papal States,papal_states,5,retain,papal_states,Q170174,linked,Papal States,existing,Inherited extent subject to regional caveats.
+5959,Kingdom of Arles,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5961,Kingdom of Naples,,5,I,kingdom_of_naples,Q173065,linked,Kingdom of Naples,all,"trial only, 1300. See decision memo."
+5968,Patriarchate of Aquileia,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+5969,Cuzco,,10,defer,,,,,all,A centre or archaeological distribution cannot establish the indicated state-wide extent.
+5970,Holy Roman Empire Minor States,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+5971,Puebloans - Aztec Regional System,,10,defer,,,,,all,A centre or archaeological distribution cannot establish the indicated state-wide extent.
+5972,(Allegiance of Golden Horde to Yuan Dynasty),,1,defer,,,,,all,Allegiance composite. Never add to named successor governments.
+5973,Novgorod Republic,novgorod,6,retain,novgorod,Q151536,linked,Novgorod Republic,existing,Inherited extent subject to regional caveats.
+5974,Duchy of Brittany,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+5975,Despotate of Epirus,,3,defer,,,,,all,"Separate Greek or Latin lordships, disputed edges in this source. Withhold collective assignment."
+5976,(Duchies of Poland),,6,defer,,,,,all,Testament item and composite are unsuitable as one Polish government.
+5977,Malaya,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+5978,Nizhny Novgorod,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+5979,Duchy of Bavaria,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+5980,Duchy of Silesia,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+5981,Kingdom of Bohemia,,6,R,kingdom_of_bohemia,Q42585,linked,Kingdom of Bohemia,except 2,"trial only, 1300. See decision memo."
+5982,Duchy of Bytom,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+5983,Byzantine Empire,byzantium,3,H,byzantium,Q12544,linked,Byzantine Empire,all plus 5935.0,"trial only, 1300. See decision memo."
+5984,Kingdom of Sweden,,6,B,kingdom_of_sweden,Q34,unlinked,Kingdom of Sweden,all,"optional, no current change"
+5985,Principality of Smolensk,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+5986,Eastern Ganga Kingdom,,7,D,eastern_ganga_dynasty,Q250515,linked,Eastern Ganga dynasty,all,"trial only, 1300. See decision memo."
+5987,Grand Duchy of Lithuania,,6,R,grand_duchy_of_lithuania,Q49683,linked,Grand Duchy of Lithuania,all,"trial only, 1300. See decision memo."
+5988,Emirate of Granada,,5,I,emirate_of_granada,Q238445,linked,Emirate of Granada,all,"trial only, 1300. See decision memo."
+5989,Yuan Dynasty,yuan,8,retain,yuan,Q7313,linked,Yuan dynasty,existing,Inherited extent subject to regional caveats.
+5990,Kingdom of England,england,4,W,england,Q179876,linked,England,except 4,"trial only, 1300. See decision memo."
+5990,Kingdom of England,england,4,W,lordship_of_ireland,Q844250,unlinked,Lordship of Ireland,only 4,"trial only, 1300. See decision memo."
+5991,Kingdom of France,france,4,retain,france,Q70972,linked,France,existing,Inherited extent subject to regional caveats.
+5992,Khalji Dynasty,,7,defer,,,,,all,Khalji child already represented as Delhi by 6011.
+5993,Principality of Achaea,,3,defer,,,,,all,"Separate Greek or Latin lordships, disputed edges in this source. Withhold collective assignment."
+5994,Grand Principality of Moscow,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+5995,Crown of Castile,,5,I,crown_of_castile,Q217196,linked,Crown of Castile,all,"trial only, 1300. See decision memo."
+5996,Kingdom of Scotland,,4,W,scotland,Q230791,linked,Kingdom of Scotland,except 0,"trial only, 1300. See decision memo."
+5997,Kingdom of Hungary,,6,C,kingdom_of_hungary,Q171150,unlinked,Kingdom of Hungary,all,Optional only. Displaces Venetian islands.
+5998,Principality of Pinsk,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+5999,Sukhothai Kingdom,,9,F,sukhothai_kingdom,Q863279,unlinked,Sukhothai Kingdom,all,"trial only, 1300. See decision memo."
+6000,Majapahit,majapahit,9,J,majapahit,Q49326,linked,Majapahit,only 0,"trial only, 1300. See decision memo."
+6001,Principality of Vladimir-Suzdal,vladimir_suzdal,6,retain,vladimir_suzdal,Q83546,linked,Principality of Vladimir-Suzdal,existing,Inherited extent subject to regional caveats.
+6002,Ceylon,,7,defer,,,,,all,Ceylon groups competing courts and claims. Leave unassigned.
+6003,Makuria,makuria,10,retain,makuria,Q829356,linked,Makuria,existing,Inherited extent subject to regional caveats.
+6004,Duchy of Opole,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+6005,Shan States,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+6006,Ilkhanate,,1,M,ilkhanate,Q178084,linked,Ilkhanate,all,"trial only, 1300. See decision memo."
+6007,Duchy of Racibórz,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+6008,Empire of Trebizond,,2,E,empire_of_trebizond,Q178913,linked,Empire of Trebizond,except 1,"trial only, 1300. See decision memo."
+6009,(Kingdom of England),,4,defer,,,,,all,Single-child composite. Use 5990 only.
+6010,House of Habsburg,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+6011,(Delhi Sultanate),delhi_sultanate,7,retain,delhi_sultanate,Q229411,linked,Delhi Sultanate,existing,Inherited extent subject to regional caveats.
+6012,Hafsid Dynasty,,10,A,hafsid_ifriqiya,Q752662,unlinked,Hafsid Ifriqiya,all,"trial only, 1300. See decision memo."
+6013,County of Brabant,,4,defer,,,,,all,Holland and Brabant cannot be inferred from imperial or French group membership.
+6014,House of Wittelsbach,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+6015,Hanthawaddy Kingdom,,9,F,hanthawaddy_kingdom,Q1572529,unlinked,Hanthawaddy Kingdom,all,"trial only, 1300. See decision memo."
+6016,Swiss Confederation,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+6017,Kingdom of Serbia,,3,defer,,,,,all,Do not fuse overlapping Balkan rulers or extend an Angevin label from Naples. Serbia item points to 1882.
+6018,Armenian Kingdom of Cilicia,,2,E,armenian_kingdom_of_cilicia,Q335088,unlinked,Armenian Kingdom of Cilicia,all,"trial only, 1300. See decision memo."
+6019,Phayao Kingdom,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+6020,(Allegiance of Ilkhanate to Yuan Dynasty),,1,defer,,,,,all,Allegiance composite. Never add to named successor governments.
+6021,County of Blôis,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+6022,Myinsaing Kingdom,,9,F,myinsaing_kingdom,Q3446205,unlinked,Myinsaing Kingdom,all,"trial only, 1300. See decision memo."
+6023,Second Bulgarian Empire,,3,defer,,,,,all,Do not fuse overlapping Balkan rulers or extend an Angevin label from Naples. Serbia item points to 1882.
+6024,Sunda Kingdom,,9,F,sunda_kingdom,Q1469742,unlinked,Sunda Kingdom,all,"trial only, 1300. See decision memo."
+6025,Chandela Kingdom,,7,defer,,,,,all,Local rule possible. No verified polity selection or limits from the place or dynasty title alone.
+6026,Lan Na Kingdom,,9,F,lan_na,Q1059707,unlinked,Lan Na,all,"trial only, 1300. See decision memo."
+6027,Ngô Dynasty,dai_viet,8,retain,dai_viet,Q703919,linked,Dai Viet,existing,Inherited extent subject to regional caveats.
+6028,Duchies of Poland,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+6029,Principality of Beloozero,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+6030,Duchy of Greater Poland,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+6031,(Kingdom of France),,4,defer,,,,,all,"France composite overlaps appanages. Keep 5991 only, no parent."
+6032,Kingdom of Syrmia,,3,defer,,,,,all,Do not fuse overlapping Balkan rulers or extend an Angevin label from Naples. Serbia item points to 1882.
+6033,Principality of Minsk,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+6034,(Holy Roman Empire),,5,defer,,,,,all,"Nested composite. Do not obscure elected kingship, imperial cities, principalities and direct holdings."
+6035,Duchy of Sandomierz,,6,defer,,,,,all,Polish or Silesian components. A 1300 coronation does not establish uniform Přemyslid administration.
+6036,County of Foix,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+6037,Kashmir,,7,defer,,,,,all,Local rule possible. No verified polity selection or limits from the place or dynasty title alone.
+6038,Sultanate of Kedah,,9,defer,,,,,all,"Port, loose political group or local centre. No automatic transfer to a larger state. Date and extent unresolved."
+6039,Chagatai Khanate,,1,M,chagatai_khanate,Q487829,linked,Chagatai Khanate,all,"trial only, 1300. See decision memo."
+6040,House of Luxembourg,,5,defer,,,,,all,"Leave outside the selection. Mixed houses, fiefs, pact or imperial remainder with overlapping claims."
+6041,Crown of Aragon,,5,I,crown_of_aragon,Q204920,linked,Crown of Aragon,except 0|1|2|3|4,"trial only, 1300. See decision memo."
+6041,Crown of Aragon,,5,I,kingdom_of_sicily,Q188586,unlinked,Kingdom of Sicily,except 2|3|4|5,"trial only, 1300. See decision memo."
+6042,Golden Horde,golden_horde,1,retain,golden_horde,Q79965,linked,Golden Horde,existing,Inherited extent subject to regional caveats.
+6043,Galicia-Volhynia,galicia_volhynia,6,retain,galicia_volhynia,Q239502,linked,Galicia-Volhynia,existing,Inherited extent subject to regional caveats.
+6044,County of Anjou,,4,defer,,,,,all,French component outside 5991. Do not equate feudal attachment with royal demesne. Examine 5836/5943 and 5866/6044 overlaps.
+6045,Principality of Turov,,6,defer,,,,,all,No union from tribute or succession. Do not backdate the Moscow grand-principality label. Turov and Pinsk share one item.
+6046,(Allegiance of Chagatai Khanate to Yuan Dynasty),,1,defer,,,,,all,Allegiance composite. Never add to named successor governments.
+6047,Mamluk Sultanate,mamluk_egypt,2,retain,mamluk_egypt,Q282428,linked,Mamluk Sultanate,existing,Inherited extent subject to regional caveats.
+6048,House of Anjou-Sicily,,3,defer,,,,,all,Do not fuse overlapping Balkan rulers or extend an Angevin label from Naples. Serbia item points to 1882.
+6049,(Kingdom of Bohemia),,6,defer,,,,,all,Bohemia single-child aggregate. Use 5981 only.
+6050,Tver,,6,R,principality_of_tver,Q163268,linked,Principality of Tver,all,"trial only, 1300. See decision memo."

@@ -206,7 +206,10 @@ console.log("\n6) search across years: only years the data holds\n");
   const Bp = require("./atlas-build/build-polity-index.js");
   const ix = Bp.indexOf({ entities: [{ id: "pol:a", name: "A", kind: "polity", span: [0, 30], sourceNames: ["A", "Ancient A"] }, { id: "pol:b", name: "B", kind: "contested", span: [0, 5] }], steps: [[0, 0, 9, 1], [0, 10, 19, 2], [0, 25, 30, 3], [0, 12, 14, 4]], cities: [{ entity: "pol:a", name: "Aville", lon: 1, lat: 2, from: 0, to: 30 }, { entity: "pol:b", name: "Bville", lon: 1, lat: 2, from: 0, to: 5 }] });
   check("the index joins consecutive and overlapping steps, keeps a real gap, and lists only polities (and their capitals)", JSON.stringify(ix.polities) === JSON.stringify([["pol:a", "A", ["Ancient A"], 0, 30, [[0, 19], [25, 30]], ""]]) && ix.capitals.length === 1, JSON.stringify(ix.polities));
-  check("atlas/data/polity-index.js is exactly what history.bin's header builds", Bp.build({ check: true, log: () => {} }).ok);
+  const builtIndex = Bp.build({ check: true, log: () => {} });
+  check("atlas/data/polity-index.js is exactly what history.bin's header builds", builtIndex.ok);
+  check("the compact search index restores every range, name and capital from the history header",
+    JSON.stringify(PX.ATLAS_POLITY_INDEX) === JSON.stringify(builtIndex.index));
   /* 40,000 bytes until the year audit of 1900 CE (2026-12-19): its 72 new polities took the index from 39,959 to 46,041 bytes, and the owner has more
      states to come ("we'll add many more maps and states"), so the cap is 60,000 — still about 1 % of history.bin, which a keystroke never fetches. */
   check("…and is small (the history file is not fetched by a keystroke)", fs.statSync(Bp.TARGET).size < 60000, fs.statSync(Bp.TARGET).size + " bytes");
@@ -248,6 +251,31 @@ console.log("\n9) the glossary's \"show on the Atlas\" table\n");
   const rows = new Map([["adm0:fra", { id: "adm0:fra", kind: "country" }], ["pl:q1", { id: "pl:q1", kind: "site" }]]);
   const reg = { rows, byName: new Map([["france", [rows.get("adm0:fra")]], ["twin", [{ id: "adm0:a", kind: "country" }, { id: "adm0:b", kind: "country" }]]]) };
   const fold = (x) => String(x).toLowerCase();
+  const terms = { Tomb: { tags: ["site"] }, Palace: { tags: ["building"] }, Town: { tags: ["city"] } };
+  const locator = { name: "Town", at: [1, 2] };
+  const joinInput = { terms, reg: { rows: new Map([["pl:q1", { kind: "site", name: "Palace" }]]) }, fold,
+    cards: [{ answer: "Tomb", locator }, { answer: "Palace", locator, places: ["pl:q1"] }],
+    noCardCoordinates: { Tomb: "town only", Palace: "town only" } };
+  const joins = G.joinCards(joinInput);
+  const withheld = G.joinCards({ ...joinInput, noCardLocations: { Palace: "wrong site" } });
+  check("a rejected site supplies neither a named pin nor a fallback window", !withheld.ids.Palace &&
+    !withheld.coords.Palace && withheld.left.some(l => l.slug === "Palace" && l.why === "wrong site"));
+  check("a reviewed exclusion skips only the town fallback and records why", !joins.coords.Tomb &&
+    joins.left.some(l => l.slug === "Tomb" && l.why === "town only") && joins.coords.Town?.join() === "1,2");
+  check("a named site still wins over an excluded card coordinate", joins.ids.Palace === "pl:q1");
+  const cited = {}, source = "https://example.org/plan", at = [1.123456, 2.123456];
+  const applyPoint = (target, point, kind, note) =>
+    G.addCitedWindows(target, { Cave: { at: point, source } }, { Cave: [kind] }, { Cave: [note] });
+  const note = source + ". [Open access]";
+  applyPoint(cited, at, "place", note);
+  check("a site's own citation can supply a precise coordinate window without a pin",
+    cited.Cave.join() === "1.123456,2.123456,coord,0,0,0");
+  for (const [reason, args] of [["missing reference", [{}, at, "place", "other"]], ["not a place", [{}, at, "object", note]],
+    ["bad coordinates", [{}, [2, 91], "place", note]], ["existing join", [cited, at, "place", note]]]) {
+    let rejected = false;
+    try { applyPoint(...args); } catch (e) { rejected = /cited|citation/.test(e.message); }
+    check("a cited window refuses a " + reason, rejected);
+  }
   const T = G.tableOf({ points: { Lascaux: [1, 2], Alaska: [3, 4], Gone: [5, 6] }, countries: { France: "France", Twin: "Twin", Nowhere: "Nowhere" }, resolved: { Lascaux: "pl:q1", Gone: "pl:q999" }, reg, fold });
   check("a point resolves through the spec, a country through its one gazetteer row", T.ids.Lascaux === "pl:q1" && T.ids.France === "adm0:fra");
   check("an unresolved point, a stale id, a two-row name and an unknown country are left out and say why — nothing guessed", !T.ids.Alaska && !T.ids.Gone && !T.ids.Twin && !T.ids.Nowhere && T.left.length === 4 && T.left.every((l) => l.why), T.left.map((l) => l.slug).join(","));

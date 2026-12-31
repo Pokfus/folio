@@ -1,0 +1,677 @@
+{
+ "status": "All 18 recommendations approved and installed on work. Integrated release 1.2382.",
+ "baseline": "c9ff708301700e4d3d24aba0676f082703d48498",
+ "history": "140acd56fa73c2e7aeb201ed69322b4589b06d93784a0a06422f55c841af1d2d",
+ "protected_sha256": "579ea841581f4f1e1ae1f685d27634daa89ba10db1bf7fa809d56323904e959b",
+ "protected_files": 5692,
+ "years": {
+  "1199": {
+   "raw": {
+    "year": "1199",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "28",
+    "unlinked": "4",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "35",
+    "steps": "35",
+    "declared_members": "22"
+   },
+   "covered_controls": {
+    "original": 537,
+    "zero": 537,
+    "recommended": 814
+   },
+   "changed_old_owners": {
+    "pol:seljuk -> blank": 23
+   },
+   "limited": {
+    "variant": "recommended",
+    "year": "1199",
+    "linked": "42",
+    "unlinked": "22",
+    "nested": "1",
+    "disputed": "2",
+    "faces": "67",
+    "unique": "67",
+    "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   },
+   "installed": {
+    "year": "1199",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "42",
+    "unlinked": "22",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "67",
+    "steps": "67",
+    "declared_members": "22"
+   }
+  },
+  "1200": {
+   "raw": {
+    "year": "1200",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "28",
+    "unlinked": "4",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "35",
+    "steps": "35",
+    "declared_members": "22"
+   },
+   "covered_controls": {
+    "original": 537,
+    "zero": 537,
+    "recommended": 1225
+   },
+   "changed_old_owners": {
+    "pol:seljuk -> blank": 22,
+    "pol:seljuk -> pol:ghurid_realms": 1,
+    "pol:venice -> blank": 2,
+    "pol:venice -> pol:grand_principality_of_serbia": 1
+   },
+   "limited": {
+    "variant": "recommended",
+    "year": "1200",
+    "linked": "54",
+    "unlinked": "34",
+    "nested": "1",
+    "disputed": "2",
+    "faces": "91",
+    "unique": "91",
+    "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   },
+   "installed": {
+    "year": "1200",
+    "live": "141",
+    "starts": "0",
+    "ends": "0",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "54",
+    "unlinked": "34",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "91",
+    "steps": "91",
+    "declared_members": "22"
+   }
+  },
+  "1201": {
+   "raw": {
+    "year": "1201",
+    "live": "141",
+    "starts": "0",
+    "ends": "57",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "28",
+    "unlinked": "4",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "35",
+    "steps": "35",
+    "declared_members": "22"
+   },
+   "covered_controls": {
+    "original": 537,
+    "zero": 537,
+    "recommended": 910
+   },
+   "changed_old_owners": {
+    "pol:seljuk -> blank": 23
+   },
+   "limited": {
+    "variant": "recommended",
+    "year": "1201",
+    "linked": "44",
+    "unlinked": "23",
+    "nested": "1",
+    "disputed": "2",
+    "faces": "70",
+    "unique": "70",
+    "seats": "[\"pol:byzantium\",\"pol:chernigov\",\"pol:chola\",\"pol:georgia\",\"pol:ghana_empire\",\"pol:khmer\",\"pol:makuria\",\"pol:novgorod\",\"pol:pagan\",\"pol:rus\",\"pol:srivijaya\",\"pol:zagwe\",\"pol:kamakura\"]"
+   },
+   "installed": {
+    "year": "1201",
+    "live": "141",
+    "starts": "0",
+    "ends": "57",
+    "bracket": "9",
+    "member_only": "26",
+    "linked": "44",
+    "unlinked": "23",
+    "disputed": "2",
+    "nested": "1",
+    "presences": "0",
+    "extents": "0",
+    "entities": "70",
+    "steps": "70",
+    "declared_members": "22"
+   }
+  }
+ },
+ "original": {
+  "expected": 1742,
+  "verified": 1742,
+  "cameras": 93,
+  "frames": {
+   "map": 832,
+   "full": 832,
+   "personal": 78
+  },
+  "box_pairs": 1054,
+  "text_rect_pairs": 0,
+  "clip": 0,
+  "centres": {
+   "polity": {
+    "own": 1947,
+    "water": 115,
+    "blank land": 146,
+    "other": 8
+   },
+   "seat": {
+    "water": 64,
+    "own": 441,
+    "blank land": 60,
+    "other": 11
+   }
+  },
+  "matched_year_pairs": 1340,
+  "nonzero_pixels": 1340,
+  "annual_changes": {
+   "live": 224,
+   "labels": 76,
+   "positions": 91,
+   "marks": 0,
+   "stack": 27,
+   "selection": 0
+  },
+  "reader_attempts": {
+   "interactions": 324,
+   "planclicks": 171,
+   "adjustedclicks": 12,
+   "finalclicks": 45
+  },
+  "title_attempts": 135,
+  "title_same_box": 135,
+  "registry_attempts": 109,
+  "hub_attempts": 95
+ },
+ "trial": {
+  "band": [
+   1179,
+   1227
+  ],
+  "no_WWII": true,
+  "identity_mismatches": 0,
+  "interval_entities": {
+   "same": 571,
+   "changed": 30,
+   "lost": 4,
+   "added": 126,
+   "renoded": 3
+  },
+  "prices": {
+   "conservative": {
+    "bytes": 487500,
+    "delta": 180564,
+    "projected_history": 12476004,
+    "index_projected": 61150,
+    "extended_projected": 56527
+   },
+   "recommended": {
+    "bytes": 518788,
+    "delta": 211852,
+    "projected_history": 12507292,
+    "index_projected": 61467,
+    "extended_projected": 56787
+   },
+   "zero": {
+    "bytes": 306936,
+    "delta": 0,
+    "projected_history": 12295440,
+    "index_projected": 58735,
+    "extended_projected": 54303
+   }
+  },
+  "transport_equivalent": {
+   "true": 268
+  }
+ },
+ "installed_after": {
+  "release": "2026-12-28T22:39Z",
+  "history": "3735449cc088ad237108df799f67f51fa98c5ab6ed53f28b73ed129ac060a10b",
+  "bytes": {
+   "history": 12367268,
+   "combined_twins": 11099202,
+   "index": 56837,
+   "card_places": 109373,
+   "war": 2453696,
+   "wwii": 4783580
+  },
+  "unlinked_series": 287,
+  "links_added": 110,
+  "cards_affected": 93,
+  "intervals": 5483,
+  "all_changes_within": [
+   1194,
+   1201
+  ],
+  "band_matches": 426,
+  "preserved_older_point_years": 36777,
+  "prior_changes": 0,
+  "island_samples": 2925,
+  "island_disagreements": 0,
+  "screens": {
+   "all": {
+    "frames": 1742,
+    "pixel_change": 1408,
+    "pixels": 124220101,
+    "alive": 1394,
+    "visible": 1059,
+    "labels": 778,
+    "positions": 805,
+    "marks": 48,
+    "capitals": 20,
+    "members": 0,
+    "stack": 346,
+    "selection": 0,
+    "keys": 765,
+    "card": 0,
+    "study": 1742
+   },
+   "1199-map": {
+    "frames": 188,
+    "pixel_change": 128,
+    "pixels": 13446517,
+    "alive": 188,
+    "visible": 154,
+    "labels": 103,
+    "positions": 105,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 34,
+    "selection": 0,
+    "keys": 102,
+    "card": 0,
+    "study": 188
+   },
+   "1199-full": {
+    "frames": 188,
+    "pixel_change": 188,
+    "pixels": 12759402,
+    "alive": 188,
+    "visible": 154,
+    "labels": 100,
+    "positions": 103,
+    "marks": 9,
+    "capitals": 4,
+    "members": 0,
+    "stack": 34,
+    "selection": 0,
+    "keys": 97,
+    "card": 0,
+    "study": 188
+   },
+   "1199-personal": {
+    "frames": 26,
+    "pixel_change": 26,
+    "pixels": 743863,
+    "alive": 26,
+    "visible": 9,
+    "labels": 7,
+    "positions": 8,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 2,
+    "selection": 0,
+    "keys": 7,
+    "card": 0,
+    "study": 26
+   },
+   "1200-map": {
+    "frames": 188,
+    "pixel_change": 162,
+    "pixels": 29284464,
+    "alive": 188,
+    "visible": 168,
+    "labels": 139,
+    "positions": 141,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 86,
+    "selection": 0,
+    "keys": 139,
+    "card": 0,
+    "study": 188
+   },
+   "1200-full": {
+    "frames": 188,
+    "pixel_change": 188,
+    "pixels": 27692492,
+    "alive": 188,
+    "visible": 168,
+    "labels": 137,
+    "positions": 141,
+    "marks": 9,
+    "capitals": 4,
+    "members": 0,
+    "stack": 86,
+    "selection": 0,
+    "keys": 137,
+    "card": 0,
+    "study": 188
+   },
+   "1200-personal": {
+    "frames": 26,
+    "pixel_change": 26,
+    "pixels": 759988,
+    "alive": 26,
+    "visible": 9,
+    "labels": 7,
+    "positions": 13,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 2,
+    "selection": 0,
+    "keys": 7,
+    "card": 0,
+    "study": 26
+   },
+   "1201-map": {
+    "frames": 188,
+    "pixel_change": 150,
+    "pixels": 18287278,
+    "alive": 188,
+    "visible": 167,
+    "labels": 121,
+    "positions": 123,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 46,
+    "selection": 0,
+    "keys": 120,
+    "card": 0,
+    "study": 188
+   },
+   "1201-full": {
+    "frames": 188,
+    "pixel_change": 188,
+    "pixels": 17452327,
+    "alive": 188,
+    "visible": 167,
+    "labels": 116,
+    "positions": 120,
+    "marks": 9,
+    "capitals": 4,
+    "members": 0,
+    "stack": 46,
+    "selection": 0,
+    "keys": 113,
+    "card": 0,
+    "study": 188
+   },
+   "1201-personal": {
+    "frames": 26,
+    "pixel_change": 26,
+    "pixels": 743883,
+    "alive": 26,
+    "visible": 9,
+    "labels": 7,
+    "positions": 8,
+    "marks": 0,
+    "capitals": 0,
+    "members": 0,
+    "stack": 2,
+    "selection": 0,
+    "keys": 7,
+    "card": 0,
+    "study": 26
+   }
+  },
+  "reader": [
+   {
+    "cohort": "installed-1199-map",
+    "states": "64",
+    "neutral": "22",
+    "expect_tappable": "64",
+    "reported_tappable": "64",
+    "centre": "62",
+    "own_click": "63",
+    "any_click": "64"
+   },
+   {
+    "cohort": "installed-1199-full",
+    "states": "64",
+    "neutral": "22",
+    "expect_tappable": "64",
+    "reported_tappable": "64",
+    "centre": "59",
+    "own_click": "63",
+    "any_click": "64"
+   },
+   {
+    "cohort": "installed-1199-personal",
+    "states": "64",
+    "neutral": "22",
+    "expect_tappable": "7",
+    "reported_tappable": "7",
+    "centre": "7",
+    "own_click": "7",
+    "any_click": "7"
+   },
+   {
+    "cohort": "installed-1200-map",
+    "states": "88",
+    "neutral": "34",
+    "expect_tappable": "88",
+    "reported_tappable": "88",
+    "centre": "85",
+    "own_click": "87",
+    "any_click": "88"
+   },
+   {
+    "cohort": "installed-1200-full",
+    "states": "88",
+    "neutral": "34",
+    "expect_tappable": "88",
+    "reported_tappable": "88",
+    "centre": "78",
+    "own_click": "87",
+    "any_click": "88"
+   },
+   {
+    "cohort": "installed-1200-personal",
+    "states": "88",
+    "neutral": "34",
+    "expect_tappable": "7",
+    "reported_tappable": "7",
+    "centre": "7",
+    "own_click": "7",
+    "any_click": "7"
+   },
+   {
+    "cohort": "installed-1201-map",
+    "states": "67",
+    "neutral": "23",
+    "expect_tappable": "67",
+    "reported_tappable": "67",
+    "centre": "65",
+    "own_click": "66",
+    "any_click": "67"
+   },
+   {
+    "cohort": "installed-1201-full",
+    "states": "67",
+    "neutral": "23",
+    "expect_tappable": "67",
+    "reported_tappable": "67",
+    "centre": "62",
+    "own_click": "66",
+    "any_click": "67"
+   },
+   {
+    "cohort": "installed-1201-personal",
+    "states": "67",
+    "neutral": "23",
+    "expect_tappable": "7",
+    "reported_tappable": "7",
+    "centre": "7",
+    "own_click": "7",
+    "any_click": "7"
+   }
+  ],
+  "hub": {
+   "attempts": 111,
+   "settled_exact": 20,
+   "expected": 20
+  },
+  "protected_match": true,
+  "paired_clicks": 1475,
+  "original_targets_lost": {
+   "seljuk": 6,
+   "karakorum": 1,
+   "shangdu": 1
+  },
+  "title_pairs": 490,
+  "current_title_checks": {
+   "polity": 312,
+   "polity_hit": 312,
+   "seat": 43,
+   "seat_to_parent": 7,
+   "seat_to_rus": 11,
+   "seat_blank": 25
+  },
+  "verified_views": [
+   "atlas1200-views.zip",
+   3511,
+   3484,
+   337510712,
+   "293c82fb8caed9a988568187062f34550d2fb1630a039b8d562cdd6779c8ca36"
+  ]
+ },
+ "paired_performance": {
+  "order": [
+   "installed",
+   "original_history_only"
+  ],
+  "runs_per_history": 1,
+  "baseline_failures": 5,
+  "installed_failures": 5,
+  "common_pass": 150,
+  "common_fail": 4,
+  "added": [
+   "relief off pinch: 0/400 to 3/397 over 100 ms"
+  ],
+  "cleared": [
+   "Full gestures: 0.57% to 0.19% over 100 ms"
+  ],
+  "per_view_counts_equal": 24,
+  "viewport_px": [
+   802,
+   637
+  ],
+  "heap_MB": [
+   58,
+   58
+  ],
+  "logs_sha256": {
+   "installed": "48e4ad2c3da5b52d61d369c9ad8d650628f775202cfa30811523fcdfda1c7c1c",
+   "original": "67c3ecc8e64a851b31929c998f96862642f41fcf6cc65f82106764c7980a821e"
+  },
+  "restored": true
+ },
+ "CI": {
+  "base_run": 52362344222,
+  "distribution": "The accompanying atlas1200-ci.zip records the push SHA, run attempts, jobs, exceptions and assertion comparison. It is generated after the commit.",
+  "first_integration_run": 52420903507,
+  "first_head": {
+   "sha": "07528d6b6685b75a9ecdb018d682b8a57a56d928",
+   "cancelled_push": 52425475768,
+   "pr_run": 52425481146,
+   "common": 193,
+   "new": 1,
+   "cleared": 3,
+   "targeted_retry": 162197344443,
+   "new_after_retry": 0
+  },
+  "second_main_run": 52431529806,
+  "second_head": {
+   "sha": "c0a59686572f8da71d741832121ca3a9cc0bc20b",
+   "cancelled_push": 52436971453,
+   "pr_run": 52436981169,
+   "common": 196,
+   "new": 0,
+   "cleared": 5
+  },
+  "integrated_main_run": 52442100297
+ },
+ "first_integration": {
+  "main": "d8e7260803a8a3b1e79a630072de90186efc549c",
+  "work": "f32be90cb0cbe62245a5dd839ed568b5e23450d6",
+  "version": "1.2375",
+  "released": "2026-12-29T01:11Z",
+  "history_unchanged": true,
+  "existing_pr": 1267,
+  "frames": 150,
+  "different_pixels": 531,
+  "different_label_or_mark_frames": 0,
+  "diagnostic_range_difference_frames": 20,
+  "hubs_exact": 20
+ },
+ "second_integration": {
+  "main": "215b6f6f66571727afa3cc7fe405308a93498a48",
+  "version": "1.2379",
+  "released": "2026-12-29T02:18Z",
+  "cards": 14082,
+  "glossary_terms": 17023,
+  "stale_reviews": 60,
+  "existing_pr": 1267,
+  "history_unchanged": true,
+  "atlas_data_unchanged": true
+ },
+ "integrated": {
+  "main": "22d709a91331a7f60721aff459a29e5390375255",
+  "version": "1.2382",
+  "released": "2026-12-29T03:58Z",
+  "cards": 14182,
+  "glossary_terms": 17102,
+  "stale_reviews": 60,
+  "existing_pr": 1267,
+  "history_unchanged": true,
+  "glossary_places": {
+   "bytes": 213721,
+   "windows": 2899,
+   "digest": "368aeae8cab55f16"
+  }
+ }
+}

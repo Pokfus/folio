@@ -226,6 +226,27 @@ const YEARS = [-483, 2025];
     check("Personal, a reader with " + p1.studied + " studied cards: the Parthian Empire is not named, not drawn (no face under the same point) and not tappable", p1.studied > 0 && !LP.some((p) => p.id === UNL) && !p1.tappable && !!p1.stack && p1.stack.length === 0, JSON.stringify(p1));
     if (clear) { await tap(clear[0], clear[1]); const s2 = await A(page, (c) => ({ id: c.selectedId(), card: c.card().open })); check("…and the same tap there does nothing: no selection, no popup", s2.id === null && !s2.card, JSON.stringify(s2)); }
     await shot(page, "unlinked-personal");
+
+    // Unlinked selections on the Continent, in Ireland and Japan.
+    for (const [y, duchy, lon, lat] of [[1200, "pol:angevin_lands", 1.171, 46.48], [1200, "pol:lordship_of_ireland", -7.033, 53.36],
+      [1300, "pol:lordship_of_ireland", -7.033, 53.36], [1600, "pol:japan_west", 135.5, 34.69], [1700, "pol:lorraine", 6.2, 48.69]]) {
+      let point;
+      for (const m of ["map", "full"]) {
+        await mode(page, m); await year(page, y); await view(page, lon, lat, 0.6); await histOK(); await settle(page);
+        point = await findClear(duchy);
+        check(m + " " + duchy + " has its own face in " + y, !!point && await A(page, (c, v) => c.year() === v.y && c.study.tappable(v.duchy), { y, duchy }));
+        if (!point) continue;
+        await tap(...point);
+        const pick = await A(page, (c) => ({ id: c.selectedId(), card: c.card() }));
+        check(m + " selects " + duchy + " with no card rows", pick.id === duchy && pick.card.open && pick.card.id === duchy &&
+          await page.locator(".atlas2-card .atlas2-study-card").count() === 0, JSON.stringify(pick));
+        await A(page, (c) => c.clearSelection()); await settle(page);
+      }
+      await mode(page, "personal"); await histOK(); await settle(page);
+      check("Personal excludes " + duchy + " in " + y, !!point && !(await labels(page)).some((p) => p.id === duchy) &&
+        await A(page, (c, v) => !c.study.tappable(v.id) && !c.stackAt(...v.point).includes(v.id), { id: duchy, point }));
+    }
+
     allErrors.push(...errors); await ctx.close();
   }
   console.log("\n\x1b[1m7) no console error\x1b[0m\n");

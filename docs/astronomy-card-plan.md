@@ -1235,7 +1235,7 @@ political spectrum and of autism, so check the corpus before claiming the bare n
     astro-668  Galaxy mergers
     astro-669  Major and minor mergers
     astro-670  Interacting galaxies
-    astro-671  The coming collision with Andromeda
+    astro-671  The future encounter with Andromeda
     astro-672  Ram-pressure stripping
     astro-673  Quenching of star formation
     astro-674  Cosmic star-formation history

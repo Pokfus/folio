@@ -1,0 +1,14 @@
+place,lon,lat,raw_1500,before_1499,before_1500,before_1501,trial_1500
+Genoa,8.93,44.41,,contested:genoa+milan,contested:genoa+milan,contested:genoa+milan,genoa
+Inland Genoa,8.94,44.48,7270|7646,contested:genoa+milan,contested:genoa+milan,contested:genoa+milan,genoa
+Caffa,35.38,45.03,,contested:genoa+ottoman,contested:genoa+ottoman,contested:genoa+ottoman,ottoman
+Chios,26.13,38.37,7270,genoa,genoa,genoa,genoa
+Cephalonia,20.58,38.17,7629,ottoman,ottoman,ottoman,ottoman
+Cremona,10.02,45.13,7646,milan,milan,milan,milan
+Dublin,-6.26,53.35,7561|7570,england,england,england,pale
+Lisbon,-9.14,38.71,7644,,,,portugal_1800
+Calicut,75.78,11.25,7599|7668,vijayanagara,vijayanagara,vijayanagara,vijayanagara
+Samarkand,66.97,39.65,7664,,,,
+Malacca seat,102.2511,2.1889,,,,,
+Kyoto,135.77,35.01,7403,,,,ashikaga
+Edo,139.77,35.68,7669,,,,sengoku

@@ -1,0 +1,1123 @@
+id,name,kind,bounds,first,labels,marks,members
+river:1159119517,Mekong,river,,Angkor-1400-desktop-full-light,20,0,0
+lake:153,Tonle Sap,lake,,Angkor-1400-desktop-full-light,1,0,0
+reg:1159103577,Dângrêk Mountains,range,,Angkor-1400-desktop-full-light,1,0,0
+river:1159124051,Chao Phraya,river,,Angkor-1400-desktop-full-light,1,0,0
+river:1159122251,Kong,river,,Angkor-1400-desktop-full-light,3,0,0
+river:1159121271,Sreng,river,,Angkor-1400-desktop-full-light,1,0,0
+river:1159123475,Srepok,river,,Angkor-1400-desktop-full-light,1,0,0
+pl:q665,Lugdunum,site,"[-43, None]",Avignon-1400-desktop-full-light,10,14,0
+pl:q729978,Mediolanum,site,,Avignon-1400-desktop-full-light,12,15,0
+pl:q11938382,Narbo Martius,site,"[-118, None]",Avignon-1400-desktop-full-light,10,12,0
+pl:q1256,Liguria,region,,Avignon-1400-desktop-full-light,11,0,0
+pl:q238386,Vallon-Pont-d'Arc,town,,Avignon-1400-desktop-full-light,9,14,0
+pl:q3078607,Forum Iulii,site,"[-330, None]",Avignon-1400-desktop-full-light,9,13,0
+pl:q379644,Vers-Pont-du-Gard,town,,Avignon-1400-desktop-full-light,8,14,0
+pl:q42807,Nîmes,city,"[-550, None]",Avignon-1400-desktop-full-light,8,13,0
+reg:1159103941,Pyrenees,range,,Avignon-1400-desktop-full-light,6,0,0
+sea:1159116571,Gulf of Lion,gulf,,Avignon-1400-desktop-full-light,6,0,0
+sea:1159118439,Ligurian Sea,sea,,Avignon-1400-desktop-full-light,12,0,0
+reg:1159103327,French Riviera,region,,Avignon-1400-desktop-full-light,5,0,0
+reg:1159103243,Massif Central,region,,Avignon-1400-desktop-full-light,10,0,0
+river:1159129677,Loire,river,,Avignon-1400-desktop-full-light,39,0,0
+river:1159129239,Garonne,river,,Avignon-1400-desktop-full-light,10,0,0
+river:1159129663,Po,river,,Avignon-1400-desktop-full-light,35,0,0
+river:1159115107,Rhône,river,,Avignon-1400-desktop-full-light,33,0,0
+pl:q183360,Lake Toba,lake,,Ayer Keroh-1400-desktop-full-light,5,0,0
+sea:1159116861,Singapore Strait,strait,,Ayer Keroh-1400-desktop-full-light,10,0,0
+river:1159122439,Pahang,river,,Ayer Keroh-1400-desktop-full-light,6,0,0
+pl:q13695,Tenochtitlan,city,"[1325, 1521]",Azcapotzalco-1400-desktop-full-light,5,5,0
+pl:q1353133,"Tula de Allende, Hidalgo",town,,Azcapotzalco-1400-desktop-full-light,4,5,0
+pl:q17487868,Dolores Hidalgo,town,,Azcapotzalco-1400-desktop-full-light,5,5,0
+pl:q60130,Veracruz,region,,Azcapotzalco-1400-desktop-full-light,4,0,0
+pl:q643026,Xochimilco,region,,Azcapotzalco-1400-desktop-full-light,4,0,0
+reg:1159103945,Sierra Madre del Sur,range,,Azcapotzalco-1400-desktop-full-light,6,0,0
+river:1159119113,Balsas,river,,Azcapotzalco-1400-desktop-full-light,10,0,0
+river:1159123195,Papaloapan,river,,Azcapotzalco-1400-desktop-full-light,2,0,0
+pl:q5684,Babylon,site,"[-1894, None]",Baghdad-1400-desktop-full-light,4,5,0
+pl:q1136681,Seleucia,site,"[-305, None]",Baghdad-1400-desktop-full-light,4,5,0
+pl:q622719,Dur-Kurigalzu,site,"[-2000, None]",Baghdad-1400-desktop-full-light,4,5,0
+pl:q740141,Bisotun,town,,Baghdad-1400-desktop-full-light,5,5,0
+lake:144,Buhayrat ath Tharthar,lake,,Baghdad-1400-desktop-full-light,1,0,0
+lake:146,Razazah,lake,,Baghdad-1400-desktop-full-light,1,0,0
+river:1159123947,Euphrates,river,,Baghdad-1400-desktop-full-light,32,0,0
+river:1159112275,Tigris,river,,Baghdad-1400-desktop-full-light,20,0,0
+pl:q120314,Mount Wutai,mountain,,Beijing-1400-desktop-full-light,3,3,0
+pl:q499552,Zhoukoudian Peking Man Site,site,,Beijing-1400-desktop-full-light,3,3,0
+pl:q58675,Chengde,city,,Beijing-1400-desktop-full-light,3,3,0
+pl:q6192085,Ji (Beijing),town,,Beijing-1400-desktop-full-light,3,3,0
+pl:q1197322,Ying County,region,,Beijing-1400-desktop-full-light,2,0,0
+pl:q308805,Yungang Grottoes,site,,Beijing-1400-desktop-full-light,2,3,0
+pl:q75336,"Chaoyang, Liaoning",city,,Beijing-1400-desktop-full-light,3,3,0
+sea:1159117171,Bohai Sea,sea,,Beijing-1400-desktop-full-light,8,0,0
+river:1159123967,Hai,river,,Beijing-1400-desktop-full-light,1,0,0
+river:1159120007,Sanggan,river,,Beijing-1400-desktop-full-light,2,0,0
+river:1159123489,Yongding,river,,Beijing-1400-desktop-full-light,1,0,0
+pl:q83973,Tiananmen,site,,Beijing-1400-desktop-full-light,0,3,0
+pl:q1025625,Khuldabad,city,,Bombay-1400-desktop-full-light,3,3,0
+pl:q2238564,Mahad,town,,Bombay-1400-desktop-full-light,4,4,0
+sea:1159117827,Gulf of Khambhāt,gulf,,Bombay-1400-desktop-full-light,3,0,0
+river:1159113319,Godavari River,river,,Bombay-1400-desktop-full-light,6,0,0
+river:1159122219,Bhima,river,,Bombay-1400-desktop-full-light,7,0,0
+pl:q189848,Guernica,town,"[1366, None]",Bordeaux-1400-desktop-full-light,7,9,0
+pl:q244712,La Brède,town,,Bordeaux-1400-desktop-full-light,8,8,0
+pl:q35733005,Montignac,town,,Bordeaux-1400-desktop-full-light,7,10,0
+pl:q493817,Santillana del Mar,town,,Bordeaux-1400-desktop-full-light,6,8,0
+pl:q57506528,Les Eyzies,town,,Bordeaux-1400-desktop-full-light,1,9,0
+sea:1159115749,Bay of Biscay,gulf,,Bordeaux-1400-desktop-full-light,14,0,0
+sea:1159116535,English Channel,strait,,Brest Castle-1400-desktop-full-light,15,0,0
+reg:1159103347,Brittany,region,,Brest Castle-1400-desktop-full-light,9,0,0
+reg:1159103345,Normandy,region,,Brest Castle-1400-desktop-full-light,6,0,0
+pl:q508815,Carnuntum,site,"[-30, None]",Buda-1400-desktop-full-light,8,8,0
+pl:q697119,Kahlenberg,mountain,,Buda-1400-desktop-full-light,5,10,0
+river:1159115307,Danube,river,,Buda-1400-desktop-full-light,51,0,0
+reg:1159103085,Tatra Mountains,range,,Buda-1400-desktop-full-light,5,0,0
+reg:1159103307,Great Hungarian Plain,region,,Buda-1400-desktop-full-light,1,0,0
+river:1159113895,Mur,river,,Buda-1400-desktop-full-light,23,0,0
+river:1159117275,Tisza,river,,Buda-1400-desktop-full-light,7,0,0
+river:1159129685,Drava,river,,Buda-1400-desktop-full-light,15,0,0
+river:1159121461,Sava,river,,Buda-1400-desktop-full-light,12,0,0
+river:1159123377,Sió,river,,Buda-1400-desktop-full-light,1,0,0
+pl:q16869,Constantinople,city,"[330, 1922]",Bursa-1400-desktop-full-light,9,10,0
+pl:q18986,Pergamon,site,"[-900, None]",Bursa-1400-desktop-full-light,6,7,0
+pl:q739037,Nicaea,site,"[-550, None]",Bursa-1400-desktop-full-light,9,10,0
+pl:q189059,Mytilene,city,,Bursa-1400-desktop-full-light,5,7,0
+pl:q203175,Samothrace,island,,Bursa-1400-desktop-full-light,9,0,0
+pl:q2732880,Ipsus,site,,Bursa-1400-desktop-full-light,5,6,0
+pl:q336446,Abydos (Hellespont),site,"[-750, None]",Bursa-1400-desktop-full-light,6,10,0
+pl:q337381,Chalcedon,site,"[-680, None]",Bursa-1400-desktop-full-light,7,10,0
+pl:q615449,Cyzicus,site,"[-750, None]",Bursa-1400-desktop-full-light,9,11,0
+pl:q1127771,Mount Ida (Turkey),range,,Bursa-1400-desktop-full-light,8,0,0
+pl:q134960293,Lysimacheia,site,,Bursa-1400-desktop-full-light,6,10,0
+pl:q192483,Lemnos,island,,Bursa-1400-desktop-full-light,9,0,0
+pl:q192860,Gallipoli,region,,Bursa-1400-desktop-full-light,4,0,0
+pl:q23822737,Arginusae,island-group,,Bursa-1400-desktop-full-light,5,0,0
+pl:q404513,Aegospotami,site,"[-550, None]",Bursa-1400-desktop-full-light,6,10,0
+pl:q542854,Gordion,site,"[-750, None]",Bursa-1400-desktop-full-light,9,9,0
+pl:q950952,Dardanus (city),site,"[-750, None]",Bursa-1400-desktop-full-light,5,10,0
+pl:q965581,Cardia (Thrace),site,"[-550, None]",Bursa-1400-desktop-full-light,6,10,0
+sea:1159117123,Aegean Sea,sea,,Bursa-1400-desktop-full-light,6,0,0
+lake:1319,Iznik,lake,,Bursa-1400-desktop-full-light,9,0,0
+sea:1159119181,Sea of Marmara,sea,,Bursa-1400-desktop-full-light,9,0,0
+pl:q3515347,Chrysopolis (Bithynia),site,"[-550, None]",Bursa-1400-desktop-full-light,0,10,0
+pl:q638445,Chersonesus,site,"[-600, None]",Caffa-1400-desktop-full-light,8,8,0
+sea:1159115171,Black Sea,sea,,Caffa-1400-desktop-full-light,12,0,0
+reg:1159103999,Crimean Peninsula,region,,Caffa-1400-desktop-full-light,6,0,0
+lake:1259,Molochnoye,lake,,Caffa-1400-desktop-full-light,1,0,0
+sea:1159116409,Sea of Azov,sea,,Caffa-1400-desktop-full-light,5,0,0
+river:1159122595,Kuban,river,,Caffa-1400-desktop-full-light,7,0,0
+stk:city:1159151577:0,London,,,Calais-1400-desktop-full-light,9,0,0
+pl:q180871,Compiègne,town,,Calais-1400-desktop-full-light,7,12,0
+pl:q532466,Vetera,site,"[-30, None]",Calais-1400-desktop-full-light,11,11,0
+pl:q630604,Camulodunum,site,"[-30, None]",Calais-1400-desktop-full-light,14,16,0
+pl:q1027253,Calleva Atrebatum,site,"[-20, None]",Calais-1400-desktop-full-light,5,14,0
+pl:q1138308,Doggerland,region,,Calais-1400-desktop-full-light,7,0,0
+pl:q123219,Spitalfields,town,,Calais-1400-desktop-full-light,10,15,0
+pl:q172157,Winchester,city,,Calais-1400-desktop-full-light,5,13,0
+pl:q22640,Thionville,town,,Calais-1400-desktop-full-light,7,12,0
+pl:q29245,Hastings,town,,Calais-1400-desktop-full-light,11,14,0
+pl:q30940,"Albert, Somme",town,,Calais-1400-desktop-full-light,10,13,0
+pl:q3138,Trier,city,"[-16, None]",Calais-1400-desktop-full-light,7,12,0
+pl:q34217,Oxford,city,"[901, None]",Calais-1400-desktop-full-light,9,13,0
+pl:q39671,Stonehenge,site,"[-3100, None]",Calais-1400-desktop-full-light,12,12,0
+pl:q489451,Noyelles-sur-Mer,town,,Calais-1400-desktop-full-light,11,14,0
+pl:q656999,"Raynham, Norfolk",town,,Calais-1400-desktop-full-light,14,15,0
+reg:1159103101,Ardennes,range,,Calais-1400-desktop-full-light,11,0,0
+lake:117,Ijsselmeer,lake,,Calais-1400-desktop-full-light,1,0,0
+river:1159111907,IJssel,river,,Calais-1400-desktop-full-light,1,0,0
+river:1159112387,Lek,river,,Calais-1400-desktop-full-light,6,0,0
+river:1159112519,Rhine,river,,Calais-1400-desktop-full-light,36,0,0
+river:1159112531,Waal,river,,Calais-1400-desktop-full-light,2,0,0
+river:1159122203,Moselle,river,,Calais-1400-desktop-full-light,9,0,0
+stk:city:1159151577:0,,,,Calais-1400-desktop-full-light,0,9,0
+pl:q137975214,"Euston, London",town,,Calais-1400-desktop-full-light,0,0,14
+pl:q189960,Westminster,town,,Calais-1400-desktop-full-light,0,0,14
+pl:q927198,Londinium,site,"[50, None]",Calais-1400-desktop-full-light,0,0,14
+pl:q3346548,Palashi,town,,Calcutta-1400-desktop-full-light,3,3,0
+pl:q709298,Barrackpore,town,,Calcutta-1400-desktop-full-light,3,3,0
+river:1159122643,Ganges,river,,Calcutta-1400-desktop-full-light,25,0,0
+river:1159121927,Brahmaputra,river,,Calcutta-1400-desktop-full-light,5,0,0
+reg:1159103515,Ganges Delta,region,,Calcutta-1400-desktop-full-light,1,0,0
+pl:q28729,Kozhikode,city,,Calicut-1400-desktop-full-light,5,5,0
+pl:q2974112,Muziris,site,,Calicut-1400-desktop-full-light,3,3,0
+reg:1159103915,Western Ghats,range,,Calicut-1400-desktop-full-light,1,0,0
+reg:1730072703,Western Ghats,range,,Calicut-1400-desktop-full-light,5,0,0
+river:1159119283,Kaveri,river,,Calicut-1400-desktop-full-light,15,0,0
+pl:q4092,Cape of Good Hope,cape,,Cape Town-1400-desktop-full-light,3,3,0
+pl:q884971,Blombos Cave,site,,Cape Town-1400-desktop-full-light,3,3,0
+reg:1730071943,Great Karoo,region,,Cape Town-1400-desktop-full-light,5,0,0
+river:1159121365,Gamka,river,,Cape Town-1400-desktop-full-light,1,0,0
+pl:q7101665,Orestias,site,"[-1750, None]",Constantinople-1400-desktop-full-light,1,10,0
+river:1159111139,Ucayali,river,,Cusco-1400-desktop-full-light,8,0,0
+river:1159116415,Madre de Dios,river,,Cusco-1400-desktop-full-light,4,0,0
+pl:q3991738,Tyre,site,"[-10000, None]",Damascus-1400-desktop-full-light,8,8,0
+pl:q2548027,Emesa,site,"[-20, None]",Damascus-1400-desktop-full-light,10,13,0
+pl:q5747,Palmyra,site,"[-1600, None]",Damascus-1400-desktop-full-light,10,10,0
+pl:q127429784,Bostra,site,"[-1344, None]",Damascus-1400-desktop-full-light,6,7,0
+pl:q15982250,Tell al-Nabi Mando,town,,Damascus-1400-desktop-full-light,13,13,0
+pl:q2121357,Qafzeh Cave,site,,Damascus-1400-desktop-full-light,6,7,0
+reg:1730071649,Mount Lebanon Range,range,,Damascus-1400-desktop-full-light,4,0,0
+river:1159114369,Jordan,river,,Damascus-1400-desktop-full-light,9,0,0
+pl:q614890,Kannauj,town,,Delhi-1400-desktop-full-light,3,3,0
+river:1159116803,Yamuna,river,,Delhi-1400-desktop-full-light,7,0,0
+pl:q213679,Pella,site,"[-750, None]",Edirne-1400-desktop-full-light,7,8,0
+pl:q80344,Mount Olympus,mountain,,Edirne-1400-desktop-full-light,5,7,0
+pl:q217414,Amphipolis,site,"[-437, None]",Edirne-1400-desktop-full-light,4,9,0
+pl:q379652,Philippi,site,"[-550, None]",Edirne-1400-desktop-full-light,6,8,0
+pl:q81248,Cassandreia,site,,Edirne-1400-desktop-full-light,6,8,0
+pl:q1268859,Eion,site,"[-550, None]",Edirne-1400-desktop-full-light,3,9,0
+pl:q331488,Abritus,site,"[-330, None]",Edirne-1400-desktop-full-light,4,5,0
+pl:q431280,Marcianopolis,site,"[-30, None]",Edirne-1400-desktop-full-light,5,7,0
+pl:q974205,Xerxes Canal,river,,Edirne-1400-desktop-full-light,2,0,0
+reg:1159103605,Balkan Mountains,range,,Edirne-1400-desktop-full-light,5,0,0
+river:1159120523,Maritsa,river,,Edirne-1400-desktop-full-light,10,0,0
+pl:q200267,Kamakura,city,,Edo Castle-1400-desktop-full-light,3,4,0
+pl:q267258,Odawara,city,,Edo Castle-1400-desktop-full-light,5,5,0
+pl:q17173672,Asuka,town,,Edo Castle-1400-desktop-full-light,6,6,0
+lake:1381,Biwa,lake,,Edo Castle-1400-desktop-full-light,3,0,0
+pl:q9427,Timbuktu,city,"[1100, None]",Gao-1400-desktop-full-light,3,3,0
+river:1159123305,Niger,river,,Gao-1400-desktop-full-light,15,0,0
+pl:q2028,Verona,city,"[-550, None]",Genoa-1400-desktop-full-light,7,12,0
+pl:q6247,Mantua,town,,Genoa-1400-desktop-full-light,6,12,0
+pl:q683244,Sentinum,site,"[-550, None]",Genoa-1400-desktop-full-light,9,13,0
+pl:q99950,Predappio,town,,Genoa-1400-desktop-full-light,7,12,0
+pl:q1130478,Perusia,site,"[-750, None]",Genoa-1400-desktop-full-light,2,13,0
+pl:q11786862,Mutina,site,,Genoa-1400-desktop-full-light,9,12,0
+pl:q1280,Umbria,region,,Genoa-1400-desktop-full-light,8,0,0
+pl:q13142,Fano,town,"[-330, None]",Genoa-1400-desktop-full-light,11,12,0
+pl:q13373,Lucca,city,"[-330, None]",Genoa-1400-desktop-full-light,9,13,0
+pl:q17051264,Mevania,site,"[-330, None]",Genoa-1400-desktop-full-light,5,11,0
+pl:q2511513,Veleia,town,,Genoa-1400-desktop-full-light,13,14,0
+pl:q30031896,Vinci,town,,Genoa-1400-desktop-full-light,9,12,0
+pl:q34638,Arquà Petrarca,town,,Genoa-1400-desktop-full-light,2,12,0
+pl:q3645134,Brixellum,site,"[-30, None]",Genoa-1400-desktop-full-light,6,12,0
+pl:q3792526,Ikuvium,site,,Genoa-1400-desktop-full-light,5,11,0
+pl:q53216,Aquileia,town,,Genoa-1400-desktop-full-light,9,11,0
+pl:q617,Padua,city,"[-1183, None]",Genoa-1400-desktop-full-light,9,12,0
+pl:q6231,Cremona,city,"[-400, None]",Genoa-1400-desktop-full-light,6,14,0
+pl:q843729,Clusium,city,"[-750, None]",Genoa-1400-desktop-full-light,9,13,0
+pl:q99956,Sarsina,town,"[-550, None]",Genoa-1400-desktop-full-light,6,12,0
+pl:q24826,Liverpool,city,"[1207, None]",Glyndyfrdwy-1400-desktop-full-light,7,11,0
+pl:q1617033,Worsley,town,,Glyndyfrdwy-1400-desktop-full-light,7,11,0
+pl:q201970,Shrewsbury,town,"[1189, None]",Glyndyfrdwy-1400-desktop-full-light,9,12,0
+pl:q2034500,"Malpas, Cheshire",town,,Glyndyfrdwy-1400-desktop-full-light,8,12,0
+pl:q2297905,"Soho, West Midlands",town,,Glyndyfrdwy-1400-desktop-full-light,8,11,0
+pl:q339503,Newgrange,site,"[-3200, None]",Glyndyfrdwy-1400-desktop-full-light,9,10,0
+pl:q41262,Nottingham,city,"[600, None]",Glyndyfrdwy-1400-desktop-full-light,5,12,0
+pl:q958954,Eboracum,site,"[-30, None]",Glyndyfrdwy-1400-desktop-full-light,10,10,0
+sea:1159115935,Irish Sea,sea,,Glyndyfrdwy-1400-desktop-full-light,12,0,0
+reg:1159103107,Cambrian Mountains,range,,Glyndyfrdwy-1400-desktop-full-light,7,0,0
+pl:q2429969,Rainhill,town,,Glyndyfrdwy-1400-desktop-full-light,1,11,0
+pl:q210887,Sanlúcar de Barrameda,town,,Granada-1400-desktop-full-light,5,6,0
+pl:q2727884,Carthago Nova,site,"[-227, None]",Granada-1400-desktop-full-light,6,6,0
+pl:q622030,Palos de la Frontera,town,"[1322, None]",Granada-1400-desktop-full-light,4,7,0
+reg:1159103613,Sierra Morena,range,,Granada-1400-desktop-full-light,4,0,0
+reg:1159103611,Sierra Nevada,range,,Granada-1400-desktop-full-light,3,0,0
+sea:1159118457,Alboran Sea,sea,,Granada-1400-desktop-full-light,1,0,0
+river:1159118963,Guadiana,river,,Granada-1400-desktop-full-light,9,0,0
+river:1159116095,Krishna,river,,Gulbarga-1400-desktop-full-light,9,0,0
+pl:q1123749,Coele-Syria,region,,Hama-1400-desktop-full-light,9,0,0
+pl:q1360503,Issus (Cilicia),site,"[-550, None]",Hama-1400-desktop-full-light,8,8,0
+pl:q170526,Fertile Crescent,region,,Hama-1400-desktop-full-light,5,0,0
+reg:1159103411,Cyprus,island,,Hama-1400-desktop-full-light,10,0,0
+lake:1365,Assad,lake,,Hama-1400-desktop-full-light,2,0,0
+reg:1730072159,Levant,region,,Hama-1400-desktop-full-light,8,0,0
+river:1159122683,Penner,river,,Hampi-1400-desktop-full-light,16,0,0
+pl:q31094,Chungju,city,,Hanyang-1400-desktop-full-light,6,6,0
+pl:q482485,Gyeongbokgung,site,"[1395, None]",Hanyang-1400-desktop-full-light,6,6,0
+pl:q562098,Taebaek Mountains,range,,Hanyang-1400-desktop-full-light,6,0,0
+pl:q705583,Baekdu-daegan,range,,Hanyang-1400-desktop-full-light,6,0,0
+reg:1159103669,Korean Peninsula,region,,Hanyang-1400-desktop-full-light,8,0,0
+sea:1159118247,East Korea Bay,gulf,,Hanyang-1400-desktop-full-light,4,0,0
+river:1159122563,Namhan,river,,Hanyang-1400-desktop-full-light,2,0,0
+pl:q22988494,Palaepaphos,city,,Homs-1400-desktop-full-light,6,7,0
+sea:1159117043,Chesapeake Bay,gulf,,"Jamestown, Virginia-1400-desktop-full-light",1,0,0
+sea:1159119313,Albemarle Sound,gulf,,"Jamestown, Virginia-1400-desktop-full-light",1,0,0
+sea:1159119271,Delaware Bay,gulf,,"Jamestown, Virginia-1400-desktop-full-light",2,0,0
+river:1159121229,Haw,river,,"Jamestown, Virginia-1400-desktop-full-light",1,0,0
+river:1159120045,Roanoke,river,,"Jamestown, Virginia-1400-desktop-full-light",2,0,0
+pl:q7342,Oświęcim,city,"[1101, None]",Kraków-1400-desktop-full-light,8,8,0
+pl:q105084,Gliwice,city,,Kraków-1400-desktop-full-light,8,8,0
+river:1159112201,Oder,river,,Kraków-1400-desktop-full-light,15,0,0
+reg:1159103095,Sudetes,range,,Kraków-1400-desktop-full-light,5,0,0
+river:1159112751,Elbe,river,,Kraków-1400-desktop-full-light,32,0,0
+river:1159112951,Vistula,river,,Kraków-1400-desktop-full-light,8,0,0
+river:1159114451,Dniester,river,,Kraków-1400-desktop-full-light,15,0,0
+river:1159122545,Prut,river,,Kraków-1400-desktop-full-light,5,0,0
+pl:q696362,Izumo-taisha,site,,Kyoto-1400-desktop-full-light,4,6,0
+reg:1159103797,Shikoku,island,,Kyoto-1400-desktop-full-light,5,0,0
+sea:1159116927,Seto Inland Sea,sea,,Kyoto-1400-desktop-full-light,4,0,0
+pl:q31918813,Mérida,city,,Lisbon-1400-desktop-full-light,5,6,0
+river:1159112927,Tagus,river,,Lisbon-1400-desktop-full-light,7,0,0
+pl:q35710384,Lagos,city,,Lisbon-1400-desktop-full-light,2,6,0
+sea:1159115891,Bristol Channel,strait,,London-1400-desktop-full-light,12,0,0
+sea:1159120353,Tayabas Bay,gulf,,Manila-1400-desktop-full-light,1,0,0
+sea:1159120315,Ragay Gulf,gulf,,Manila-1400-desktop-full-light,1,0,0
+pl:q233733,Ferney-Voltaire,city,,Milan-1400-desktop-full-light,10,12,0
+pl:q697937,Similaun,mountain,,Milan-1400-desktop-full-light,13,13,0
+reg:1159104297,Alps,range,,Milan-1400-desktop-full-light,15,0,0
+lake:1249,Neuchatel,lake,,Milan-1400-desktop-full-light,1,0,0
+pl:q762099,"Bogolyubovo, Vladimir Oblast",town,"[1158, None]",Moscow-1400-desktop-full-light,4,5,0
+pl:q162677,Murom,city,"[862, None]",Moscow-1400-desktop-full-light,3,5,0
+pl:q193342,Rostov Veliky,town,,Moscow-1400-desktop-full-light,4,5,0
+pl:q196678,Torzhok,town,"[801, None]",Moscow-1400-desktop-full-light,4,5,0
+pl:q4217543,Katyn Forest,region,,Moscow-1400-desktop-full-light,6,0,0
+river:1159125629,Volga,river,,Moscow-1400-desktop-full-light,24,0,0
+river:1159112001,Dnieper,river,,Moscow-1400-desktop-full-light,17,0,0
+river:1159120941,Desna,river,,Moscow-1400-desktop-full-light,6,0,0
+river:1159120925,Oka,river,,Moscow-1400-desktop-full-light,13,0,0
+river:1159109417,Irrawaddy,river,,Mrauk U-1400-desktop-full-light,7,0,0
+reg:1159103581,Arakan Mountains,range,,Mrauk U-1400-desktop-full-light,1,0,0
+reg:1159103557,Chin Hills,range,,Mrauk U-1400-desktop-full-light,3,0,0
+river:1159120751,Chindwin,river,,Mrauk U-1400-desktop-full-light,1,0,0
+river:1159122425,Sittong,river,,Mrauk U-1400-desktop-full-light,6,0,0
+pl:q1031547,Marine Corps Air Station Futenma,site,,Nakijin Castle-1400-desktop-full-light,5,5,0
+pl:q2591805,Kumemura,town,"[1393, None]",Nakijin Castle-1400-desktop-full-light,5,5,0
+reg:1159103485,Amami Ōshima,island-group,,Nakijin Castle-1400-desktop-full-light,1,0,0
+reg:1730072495,Okinawa Island,island-group,,Nakijin Castle-1400-desktop-full-light,7,0,0
+pl:q907052,Shuri Castle,site,,Nakijin Castle-1400-desktop-full-light,0,5,0
+pl:q57906,Yangzhou,city,,Nanjing-1400-desktop-full-light,1,4,0
+pl:q10566197,Ying Prefecture (Anhui),region,"[528, 1735]",Nanjing-1400-desktop-full-light,3,0,0
+pl:q109412796,Gaixia Site,site,,Nanjing-1400-desktop-full-light,5,5,0
+pl:q114045,Chuzhou,city,,Nanjing-1400-desktop-full-light,2,4,0
+pl:q1152195,"Jing County, Anhui",region,,Nanjing-1400-desktop-full-light,3,0,0
+pl:q1154914,Hongze Lake,lake,,Nanjing-1400-desktop-full-light,4,0,0
+pl:q1159662,Dangtu County,region,,Nanjing-1400-desktop-full-light,2,0,0
+pl:q1349884,Shou County,region,,Nanjing-1400-desktop-full-light,1,0,0
+pl:q197124,Zhabei,region,,Nanjing-1400-desktop-full-light,3,0,0
+pl:q57958,Zhenjiang,city,,Nanjing-1400-desktop-full-light,1,4,0
+pl:q7361660,Xuanwu Lake,lake,,Nanjing-1400-desktop-full-light,2,0,0
+pl:q8044256,"Xiaogang, Anhui",town,,Nanjing-1400-desktop-full-light,4,4,0
+pl:q99785,Huangpu River,river,,Nanjing-1400-desktop-full-light,2,0,0
+lake:148,Tai,lake,,Nanjing-1400-desktop-full-light,1,0,0
+river:1159120817,Huai,river,,Nanjing-1400-desktop-full-light,3,0,0
+river:1159113509,Yangtze,river,,Nanjing-1400-desktop-full-light,7,0,0
+reg:1159103911,Dabie Mountains,range,,Nanjing-1400-desktop-full-light,1,0,0
+lake:1416,Kaoyu,lake,,Nanjing-1400-desktop-full-light,1,0,0
+sea:1159118783,Hangzhouwan,gulf,,Nanjing-1400-desktop-full-light,1,0,0
+river:1159119875,Hudi,river,,Nanjing-1400-desktop-full-light,5,0,0
+stk:pl:q290097:2,Baiae,,,Naples-1400-desktop-full-light,2,0,0
+pl:q43332,Pompeii,site,"[-700, None]",Naples-1400-desktop-full-light,2,6,0
+pl:q13498,Taranto,city,"[-706, None]",Naples-1400-desktop-full-light,4,6,0
+pl:q16010710,Antium,site,"[-750, None]",Naples-1400-desktop-full-light,2,7,0
+pl:q52327,Policoro,town,,Naples-1400-desktop-full-light,3,6,0
+pl:q568611,Cannae,site,"[-750, None]",Naples-1400-desktop-full-light,6,8,0
+pl:q58477,Capua,town,,Naples-1400-desktop-full-light,2,8,0
+pl:q13396,Rieti,town,"[-550, None]",Naples-1400-desktop-full-light,4,8,0
+pl:q369581,Allia,river,,Naples-1400-desktop-full-light,2,0,0
+pl:q72288,Nola,town,"[-750, None]",Naples-1400-desktop-full-light,2,6,0
+pl:q103155084,Brundisium,site,"[-750, None]",Naples-1400-desktop-full-light,3,6,0
+pl:q105706880,Beneventum,site,"[-330, None]",Naples-1400-desktop-full-light,3,7,0
+pl:q1129380,Alban Hills,range,,Naples-1400-desktop-full-light,2,0,0
+pl:q117211,Roccasecca,town,,Naples-1400-desktop-full-light,3,7,0
+pl:q11909916,Bovianum,site,,Naples-1400-desktop-full-light,5,7,0
+pl:q119240047,Suessa Aurunca,site,"[-750, None]",Naples-1400-desktop-full-light,3,7,0
+pl:q1285,Apennine Mountains,range,,Naples-1400-desktop-full-light,9,0,0
+pl:q1349926,Sinuessa,site,"[-296, None]",Naples-1400-desktop-full-light,2,7,0
+pl:q1352586,Lavinium,site,"[-750, None]",Naples-1400-desktop-full-light,2,6,0
+pl:q1438,Campania,region,,Naples-1400-desktop-full-light,4,0,0
+pl:q145694,Italian Peninsula,region,,Naples-1400-desktop-full-light,5,0,0
+pl:q173292,Capri,island,,Naples-1400-desktop-full-light,6,0,0
+pl:q20108952,Sulmo,site,"[-750, None]",Naples-1400-desktop-full-light,4,9,0
+pl:q2026618,Norba,site,"[-750, None]",Naples-1400-desktop-full-light,2,6,0
+pl:q2037271,Portus,site,"[46, None]",Naples-1400-desktop-full-light,2,9,0
+pl:q2428630,Corfinium,site,,Naples-1400-desktop-full-light,4,9,0
+pl:q2513101,Venusia,site,"[-330, None]",Naples-1400-desktop-full-light,5,7,0
+pl:q383071,Aquae Cutiliae,site,"[-30, None]",Naples-1400-desktop-full-light,3,8,0
+pl:q463459,Samnium,region,,Naples-1400-desktop-full-light,2,0,0
+pl:q602564,Thurii,city,"[-750, None]",Naples-1400-desktop-full-light,3,6,0
+pl:q614510,Gabii,site,"[-750, None]",Naples-1400-desktop-full-light,2,6,0
+pl:q735628,Messapia,region,,Naples-1400-desktop-full-light,2,0,0
+river:1159120541,Tiber,river,,Naples-1400-desktop-full-light,1,0,0
+sea:1159116607,Adriatic Sea,sea,,Naples-1400-desktop-full-light,11,0,0
+sea:1159116377,Tyrrhenian Sea,sea,,Naples-1400-desktop-full-light,3,0,0
+reg:1159103089,Calabria,range,,Naples-1400-desktop-full-light,4,0,0
+pl:q19900818,Misenum,site,,Naples-1400-desktop-full-light,0,6,0
+pl:q1012797,Ostia Antica,site,"[-800, None]",Naples-1400-desktop-full-light,0,7,0
+pl:q2914373,Caere,site,,Naples-1400-desktop-full-light,0,10,0
+pl:q1108919,Collatia,site,"[-750, None]",Naples-1400-desktop-full-light,0,6,0
+pl:q1228725,Saticula,site,"[-750, None]",Naples-1400-desktop-full-light,0,7,0
+pl:q1724661,Pyrgi,site,"[-750, None]",Naples-1400-desktop-full-light,3,10,0
+pl:q2137162,Satricum,site,"[-750, None]",Naples-1400-desktop-full-light,0,6,0
+pl:q4735811,Alsium,site,"[-750, None]",Naples-1400-desktop-full-light,0,8,0
+pl:q524,Mount Vesuvius,mountain,,Naples-1400-desktop-full-light,0,6,0
+pl:q1729630,Monte Cavo,mountain,,Naples-1400-desktop-full-light,0,2,4
+pl:q1053000,Vatican Hill,hill,,Naples-1400-desktop-full-light,0,9,0
+pl:q1760467,Prima Porta,town,"[-330, None]",Naples-1400-desktop-full-light,0,11,0
+stk:city:1159151593:1,,,,Naples-1400-desktop-full-light,0,3,0
+pl:q1232473,Ludus Magnus,site,"[81, None]",Naples-1400-desktop-full-light,0,0,6
+pl:q180212,Roman Forum,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q192784,Trajan's Column,site,"[113, None]",Naples-1400-desktop-full-light,0,0,6
+pl:q194103,Aventine Hill,hill,,Naples-1400-desktop-full-light,0,0,6
+pl:q200642,Palatine Hill,hill,,Naples-1400-desktop-full-light,0,0,6
+pl:q2031943,Palazzo della Cancelleria,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q207808,Circus Maximus,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q211295,Trajan's Forum,site,"[112, None]",Naples-1400-desktop-full-light,0,0,6
+pl:q333906,Capitoline Museums,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q34925,Capitoline Hill,hill,,Naples-1400-desktop-full-light,0,0,6
+pl:q380530,Temple of Castor and Pollux,site,"[-484, None]",Naples-1400-desktop-full-light,0,0,6
+pl:q550215,Pincian Hill,hill,,Naples-1400-desktop-full-light,0,0,6
+pl:q677935,Veii,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q836108,Baths of Diocletian,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q99309,"Pantheon, Rome",site,,Naples-1400-desktop-full-light,0,0,6
+stk:pl:q290097:2,,,,Naples-1400-desktop-full-light,0,3,0
+pl:q290097,Baiae,city,"[-330, None]",Naples-1400-desktop-full-light,0,0,6
+pl:q811456,Bauli,site,,Naples-1400-desktop-full-light,0,0,6
+pl:q14657,Vyborg,town,"[1293, None]",Neva delta-1400-desktop-full-light,6,6,0
+pl:q209010,Karelian Isthmus,region,,Neva delta-1400-desktop-full-light,3,0,0
+pl:q216794,Staraya Ladoga,town,"[753, None]",Neva delta-1400-desktop-full-light,5,5,0
+lake:10,Ladoga,lake,,Neva delta-1400-desktop-full-light,1,0,0
+lake:100,Onega,lake,,Neva delta-1400-desktop-full-light,1,0,0
+lake:103,Peipsi,lake,,Neva delta-1400-desktop-full-light,1,0,0
+sea:1159116517,Gulf of Finland,gulf,,Neva delta-1400-desktop-full-light,1,0,0
+reg:1730072149,North-Estonian Coastal Plain,region,,Neva delta-1400-desktop-full-light,1,0,0
+river:1159113225,Svir,river,,Neva delta-1400-desktop-full-light,1,0,0
+river:1159115145,Vuoksa,river,,Neva delta-1400-desktop-full-light,1,0,0
+river:1159119839,Narva,river,,Neva delta-1400-desktop-full-light,1,0,0
+river:1159119579,Suda,river,,Neva delta-1400-desktop-full-light,1,0,0
+pl:q4359567,Peryn,site,,Neva delta-1400-desktop-full-light,1,5,0
+pl:q143762,Delaware River,river,,New York-1400-desktop-full-light,2,0,0
+river:1159117183,Hudson,river,,New York-1400-desktop-full-light,1,0,0
+sea:1159119293,Long Island Sound,gulf,,New York-1400-desktop-full-light,2,0,0
+reg:1159102859,Long Island,island,,New York-1400-desktop-full-light,2,0,0
+sea:1159119247,Massachusetts Bay,gulf,,New York-1400-desktop-full-light,1,0,0
+river:1159120455,Susquehanna,river,,New York-1400-desktop-full-light,3,0,0
+pl:q1107569,Kerma,site,"[-2500, None]",Old Dongola-1400-desktop-full-light,1,4,0
+pl:q1341882,"Kawa, Sudan",town,"[-1370, None]",Old Dongola-1400-desktop-full-light,3,4,0
+river:1159121589,Nile,river,,Old Dongola-1400-desktop-full-light,12,0,0
+pl:q71551737,Western Deffufa,site,,Old Dongola-1400-desktop-full-light,0,4,0
+river:1159112449,Salween,river,,Pegu-1400-desktop-full-light,3,0,0
+sea:1159118975,Gulf of Martaban,gulf,,Pegu-1400-desktop-full-light,1,0,0
+river:1159119933,Ping,river,,Pegu-1400-desktop-full-light,12,0,0
+river:1159117169,Potomac,river,,Philadelphia-1400-desktop-full-light,2,0,0
+pl:q6837,Wittenberg,city,,Prague-1400-desktop-full-light,12,12,0
+pl:q2079,Leipzig,city,,Prague-1400-desktop-full-light,10,12,0
+pl:q384544,Karlovy Vary,city,"[1350, None]",Prague-1400-desktop-full-light,7,11,0
+reg:1159103081,Böhmerwald,range,,Prague-1400-desktop-full-light,11,0,0
+reg:1159103099,Ore Mountains,range,,Prague-1400-desktop-full-light,3,0,0
+pl:q3869982,Naissus,city,"[-30, None]",Ragusa-1400-desktop-full-light,7,7,0
+reg:1159103939,Appennino Ligure,range,,Ragusa-1400-desktop-full-light,3,0,0
+reg:1730072751,Dinaric Alps,range,,Ragusa-1400-desktop-full-light,10,0,0
+reg:1730072855,Dalmatia,region,,Ragusa-1400-desktop-full-light,12,0,0
+lake:1303,Scutari,lake,,Ragusa-1400-desktop-full-light,3,0,0
+reg:1159104117,Sri Lanka,island,,Raigama-1400-desktop-full-light,5,0,0
+sea:1159117135,Gulf of Mannar,gulf,,Raigama-1400-desktop-full-light,7,0,0
+reg:1159103531,Serra da Mantiquiera,range,,Rio de Janeiro-1400-desktop-full-light,1,0,0
+river:1159112895,Grande,river,,Rio de Janeiro-1400-desktop-full-light,5,0,0
+river:1159116437,Paraiba,river,,Rio de Janeiro-1400-desktop-full-light,7,0,0
+stk:pl:q179999:0,Tarquinia,,,Rome-1400-desktop-full-light,3,0,0
+pl:q2830434,Alalia,site,"[-750, None]",Rome-1400-desktop-full-light,9,11,0
+pl:q931172,Vulci,site,,Rome-1400-desktop-full-light,5,8,0
+reg:1159103805,Sardinia,island,,Rome-1400-desktop-full-light,5,0,0
+stk:pl:q179999:0,,,,Rome-1400-desktop-full-light,0,5,0
+pl:q179999,Tarquinia,town,,Rome-1400-desktop-full-light,0,0,8
+pl:q3515797,Tarquinia,site,,Rome-1400-desktop-full-light,0,0,8
+river:1159118169,Paraná River,river,,Río de la Plata-1400-desktop-full-light,6,0,0
+sea:1159116815,Río de la Plata,gulf,,Río de la Plata-1400-desktop-full-light,1,0,0
+river:1159118751,Negro,river,,Río de la Plata-1400-desktop-full-light,1,0,0
+river:1159121939,Salado River,river,,Río de la Plata-1400-desktop-full-light,1,0,0
+lake:138,Aydar,lake,,Samarkand-1400-desktop-full-light,1,0,0
+lake:1307,Chardarinskoye,lake,,Samarkand-1400-desktop-full-light,1,0,0
+river:1159113673,Amu Darya,river,,Samarkand-1400-desktop-full-light,8,0,0
+river:1159113129,Naryn,river,,Samarkand-1400-desktop-full-light,7,0,0
+river:1159113607,Panj,river,,Samarkand-1400-desktop-full-light,3,0,0
+river:1159113097,Syr Dar,river,,Samarkand-1400-desktop-full-light,7,0,0
+pl:q8777773,Scotussa,site,"[-750, None]",Samothrace-1400-desktop-full-light,2,6,0
+pl:q1150349,Demetrias,site,"[-294, None]",Samothrace-1400-desktop-full-light,5,7,0
+pl:q192980,Lamia (city),city,"[-550, None]",Samothrace-1400-desktop-full-light,3,6,0
+pl:q208566,Skyros,island,,Samothrace-1400-desktop-full-light,5,0,0
+pl:q2625955,Pallene (Chalcidice),region,,Samothrace-1400-desktop-full-light,3,0,0
+pl:q56427665,Cranon,site,"[-750, None]",Samothrace-1400-desktop-full-light,4,6,0
+pl:q194450,Thermopylae,site,"[-550, None]",Samothrace-1400-desktop-full-light,2,7,0
+pl:q848800,Boğazkale,town,,Sivas-1400-desktop-full-light,7,7,0
+lake:140,Tuz,lake,,Sivas-1400-desktop-full-light,1,0,0
+reg:1159103599,Pontic Mountains,range,,Sivas-1400-desktop-full-light,4,0,0
+river:1159121239,Kızılırmak,river,,Sivas-1400-desktop-full-light,13,0,0
+river:1159113381,Daugava,river,,Smolensk-1400-desktop-full-light,7,0,0
+river:1159121037,Neris,river,,Smolensk-1400-desktop-full-light,12,0,0
+river:1159113335,White Nile,river,,Soba (city)-1400-desktop-full-light,3,0,0
+river:1159126701,Blue Nile,river,,Soba (city)-1400-desktop-full-light,7,0,0
+river:1159115347,Atbarah,river,,Soba (city)-1400-desktop-full-light,2,0,0
+pl:q182428,Silistra,city,"[300, None]",Sofia-1400-desktop-full-light,5,6,0
+pl:q1858056,Katahdin,mountain,,Stadacona-1400-desktop-full-light,2,2,0
+lake:59,Saint-Jean,lake,,Stadacona-1400-desktop-full-light,1,0,0
+lake:744,St. Peter,lake,,Stadacona-1400-desktop-full-light,1,0,0
+river:1159113867,Ottawa,river,,Stadacona-1400-desktop-full-light,1,0,0
+river:1159117217,Saint John,river,,Stadacona-1400-desktop-full-light,2,0,0
+pl:q42798,Borobudur,site,"[701, None]",Sunda Kelapa-1400-desktop-full-light,2,4,0
+sea:1159115959,Java Sea,sea,,Sunda Kelapa-1400-desktop-full-light,3,0,0
+reg:1159103787,Java,island,,Sunda Kelapa-1400-desktop-full-light,2,0,0
+pl:q1756937,Sydney Cove,gulf,,Sydney-1400-desktop-full-light,2,0,0
+river:1159121149,Lachlan,river,,Sydney-1400-desktop-full-light,1,0,0
+river:1159125133,Macquarie,river,,Sydney-1400-desktop-full-light,1,0,0
+reg:1159103017,Blue Mountains,range,,Sydney-1400-desktop-full-light,1,0,0
+pl:q59227,Chaozhou,city,,Taiwan-1400-desktop-full-light,2,3,0
+pl:q918799,Penghu,island-group,,Taiwan-1400-desktop-full-light,2,0,0
+reg:1159103793,Taiwan,island,,Taiwan-1400-desktop-full-light,2,0,0
+sea:1159116947,Taiwan Strait,strait,,Taiwan-1400-desktop-full-light,1,0,0
+pl:q983252,Ban Gioc–Detian Falls,region,,Thăng Long-1400-desktop-full-light,5,0,0
+sea:1159116787,Gulf of Tonkin,gulf,,Thăng Long-1400-desktop-full-light,6,0,0
+river:1159116785,Red,river,,Thăng Long-1400-desktop-full-light,14,0,0
+river:1159121319,Nam Ou,river,,Thăng Long-1400-desktop-full-light,2,0,0
+river:1159123817,Yu,river,,Thăng Long-1400-desktop-full-light,3,0,0
+pl:q19658174,Sambia,region,,Vilnius-1400-desktop-full-light,7,0,0
+pl:q497115,Frombork,city,,Vilnius-1400-desktop-full-light,7,7,0
+river:1159123553,Neman,river,,Vilnius-1400-desktop-full-light,3,0,0
+sea:1159120003,Kaliningrad,gulf,,Vilnius-1400-desktop-full-light,1,0,0
+sea:1159115831,Baltic Sea,sea,,Visby-1400-desktop-full-light,7,0,0
+lake:104,Vattern,lake,,Visby-1400-desktop-full-light,1,0,0
+sea:1159118365,Gulf of Riga,gulf,,Visby-1400-desktop-full-light,1,0,0
+reg:1159102793,Gotland,island,,Visby-1400-desktop-full-light,1,0,0
+reg:1159102787,Saaremaa,island,,Visby-1400-desktop-full-light,1,0,0
+pl:q4163154,Dnieper rapids,river,,Vorskla-1400-desktop-full-light,7,0,0
+river:1159115995,Don,river,,Vorskla-1400-desktop-full-light,15,0,0
+lake:125,Kremenchuk Reservoir,lake,,Vorskla-1400-desktop-full-light,1,0,0
+reg:1159103237,Dnieper Upland,region,,Vorskla-1400-desktop-full-light,3,0,0
+river:1159120913,Donets,river,,Vorskla-1400-desktop-full-light,8,0,0
+pl:q38888,"Olympia, Greece",site,,Aegean-1400-desktop-full-light,4,6,0
+pl:q13670,"Syracuse, Sicily",city,"[-733, None]",Aegean-1400-desktop-full-light,3,5,0
+pl:q156882,Samos,island,,Aegean-1400-desktop-full-light,3,0,0
+pl:q232615,Sardis,site,"[-1750, None]",Aegean-1400-desktop-full-light,4,5,0
+pl:q47611,Ephesus,site,"[-1100, None]",Aegean-1400-desktop-full-light,2,5,0
+pl:q187471,Ithaca (island),island,,Aegean-1400-desktop-full-light,2,0,0
+pl:q107557833,Sinope,site,"[-1750, None]",Aegean-1400-desktop-full-light,7,7,0
+pl:q129296,Santorini,island,,Aegean-1400-desktop-full-light,4,0,0
+pl:q188731,Rhodes (city),town,,Aegean-1400-desktop-full-light,4,6,0
+pl:q5843680,Halicarnassus,site,"[-1100, None]",Aegean-1400-desktop-full-light,3,5,0
+pl:q1163924,Celaenae,city,,Aegean-1400-desktop-full-light,5,5,0
+pl:q13526919,Kroton,site,"[-750, None]",Aegean-1400-desktop-full-light,5,5,0
+pl:q16990,Mount Etna,mountain,,Aegean-1400-desktop-full-light,3,5,0
+pl:q216551,Actium,site,"[-750, None]",Aegean-1400-desktop-full-light,2,5,0
+pl:q3429952,Rhegion,site,"[-723, None]",Aegean-1400-desktop-full-light,3,5,0
+pl:q368628,Sicyon,site,"[-750, None]",Aegean-1400-desktop-full-light,1,7,0
+pl:q661559,Ambracia,site,"[-750, None]",Aegean-1400-desktop-full-light,2,5,0
+pl:q781463,Phoenice,site,"[-750, None]",Aegean-1400-desktop-full-light,2,4,0
+pl:q1063649,Elis,region,,Aegean-1400-desktop-full-light,3,0,0
+pl:q114571906,Cythera (ancient town),site,,Aegean-1400-desktop-full-light,5,7,0
+pl:q11723836,Laconia,region,,Aegean-1400-desktop-full-light,3,0,0
+pl:q1303524,Sphacteria,island,,Aegean-1400-desktop-full-light,2,0,0
+pl:q140345,Zagora,site,,Aegean-1400-desktop-full-light,3,7,0
+pl:q1443132,Kalaureia,island,,Aegean-1400-desktop-full-light,4,0,0
+pl:q173148,Delos,island,,Aegean-1400-desktop-full-light,5,0,0
+pl:q1738167,Kelenderis,site,"[-750, None]",Aegean-1400-desktop-full-light,5,6,0
+pl:q188527,Naxos,island,,Aegean-1400-desktop-full-light,4,0,0
+pl:q213730,Antikythera,island,,Aegean-1400-desktop-full-light,6,0,0
+pl:q217214,Serifos,island,,Aegean-1400-desktop-full-light,4,0,0
+pl:q25094151,Mochlos,island,,Aegean-1400-desktop-full-light,4,0,0
+pl:q464936,Xanthos,site,"[-550, None]",Aegean-1400-desktop-full-light,3,5,0
+pl:q546109,Keros,island,,Aegean-1400-desktop-full-light,3,0,0
+pl:q618495,Aphrodisias,site,"[-550, None]",Aegean-1400-desktop-full-light,2,5,0
+pl:q719815,Perga,site,"[-1000, None]",Aegean-1400-desktop-full-light,6,6,0
+reg:1159102803,Rhodes,island,,Aegean-1400-desktop-full-light,2,0,0
+sea:1159115321,Mediterranean Sea,sea,,Aegean-1400-desktop-full-light,8,0,0
+reg:1159104259,Anatolia,region,,Aegean-1400-desktop-full-light,12,0,0
+reg:1159104241,Balkans,region,,Aegean-1400-desktop-full-light,8,0,0
+sea:1159116697,Ionian Sea,sea,,Aegean-1400-desktop-full-light,4,0,0
+pl:q5690,Sparta,site,"[-910, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q75459,Delphi,site,,Aegean-1400-desktop-full-light,0,6,0
+pl:q1363688,Corinth,site,"[-900, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q169460,Miletus,site,"[-1200, 1500]",Aegean-1400-desktop-full-light,0,5,0
+pl:q11225429,Thebes,site,"[-2100, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q173527,Knossos,site,"[-7000, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q132564,Mycenae,site,,Aegean-1400-desktop-full-light,0,7,0
+pl:q11918833,Eleusis,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q1160195,Mantinea,site,"[-750, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q233576,Epidaurus,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q111565756,Cenchreae,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q13533353,Argos,site,"[-1500, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q217379,Tiryns,site,"[-2000, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q23069794,Menelaion,site,,Aegean-1400-desktop-full-light,0,6,0
+pl:q249707,Phaistos,site,"[-3100, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q36024972,Megalopolis,site,"[-371, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q634655,Lefkandi,site,"[-2100, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q645234,Tegea,site,"[-750, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q748108,Nemea,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q936920,Ascra,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q1001533,Lyktos,site,"[-750, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q11924352,Glisas,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q11942554,Praesus,site,"[-750, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q1226902,Diolkos,site,"[-700, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q1236078,Lerna,site,"[-2000, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q1310950,Panionium,site,"[-750, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q1457477,Megara Hyblaea,site,"[-728, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q1540236,Gournia,site,"[-2000, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q15940498,Therapne,site,"[-750, None]",Aegean-1400-desktop-full-light,1,6,0
+pl:q1595514,Nichoria,site,"[-2000, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q17276497,Marathon tumuli,site,"[-550, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q1887316,Malia (archaeological site),site,"[-2000, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q2047396,Palace of Nestor,site,"[-1300, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q2070087,Heraion of Perachora,site,,Aegean-1400-desktop-full-light,0,7,0
+pl:q2449559,Naulochus,site,"[-330, None]",Aegean-1400-desktop-full-light,2,5,0
+pl:q3036391,Thyrea (Greece),site,"[-750, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q3443476,Roussolakkos,site,,Aegean-1400-desktop-full-light,1,5,0
+pl:q3901049,Petras,site,"[-3100, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q502897,Midea (Argolid),site,"[-2000, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q5306985,Dreros,site,,Aegean-1400-desktop-full-light,0,5,0
+pl:q60218,Zakros,site,"[-2000, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q60790078,Aegium,site,"[-750, None]",Aegean-1400-desktop-full-light,0,6,0
+pl:q636506,Gla,site,"[-1300, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q742538,Plataea,site,"[-750, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q841207,Heraion of Samos,site,,Aegean-1400-desktop-full-light,0,5,0
+pl:q935991,Cave of Zeus,site,,Aegean-1400-desktop-full-light,0,6,0
+pl:q105261,Mount Parnassus,mountain,,Aegean-1400-desktop-full-light,0,6,0
+pl:q215516,Mount Helicon,mountain,,Aegean-1400-desktop-full-light,0,7,0
+pl:q7263152,Pylos,city,,Aegean-1400-desktop-full-light,0,6,0
+pl:q13666,Messina,city,"[-900, None]",Aegean-1400-desktop-full-light,0,5,0
+pl:q212150,"Marathon, Greece",town,"[-550, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q782278,Nafpaktos,city,,Aegean-1400-desktop-full-light,0,6,0
+pl:q15709786,Sellasia,town,,Aegean-1400-desktop-full-light,0,6,0
+pl:q200133,Chalcis,city,,Aegean-1400-desktop-full-light,0,7,0
+pl:q576319,Acharnae,town,"[-550, None]",Aegean-1400-desktop-full-light,0,7,0
+pl:q663353,Oropos,town,,Aegean-1400-desktop-full-light,0,7,0
+stk:city:1159151545:0,,,,Aegean-1400-desktop-full-light,0,7,0
+pl:q1235930,Colonus (Attica),town,"[-550, None]",Aegean-1400-desktop-full-light,0,0,7
+pl:q19283711,"Akadimia, Athens",town,"[-387, None]",Aegean-1400-desktop-full-light,0,0,7
+pl:q202487,Areopagus,hill,,Aegean-1400-desktop-full-light,0,0,7
+pl:q2336187,Acropolis (neighbourhood),town,,Aegean-1400-desktop-full-light,0,0,7
+pl:q630974,Kerameikos,site,,Aegean-1400-desktop-full-light,0,0,7
+stk:pl:q58976:1,,,,Aegean-1400-desktop-full-light,0,7,0
+pl:q1611219,Munichia,hill,,Aegean-1400-desktop-full-light,0,0,7
+pl:q58976,Piraeus,city,"[-750, None]",Aegean-1400-desktop-full-light,0,0,7
+sea:1159118425,Sea of Crete,sea,,Aegean-1400-desktop-map-light,3,0,0
+reg:1159103087,Pindus,range,,Aegean-1400-desktop-map-light,3,0,0
+reg:1159103077,Taurus Mountains,range,,Aegean-1400-desktop-map-light,4,0,0
+reg:1159102805,Crete,island,,Aegean-1400-desktop-map-light,3,0,0
+reg:1730071111,Peloponnese,island,,Aegean-1400-desktop-map-light,3,0,0
+reg:1159102965,Cyclades,island-group,,Aegean-1400-desktop-map-light,3,0,0
+pl:q214944,Göbekli Tepe,site,"[-10000, None]",Aleppo-1400-desktop-full-light,5,5,0
+reg:1159104115,Mesopotamia,region,,Aleppo-1400-desktop-full-light,5,0,0
+lake:141,Van,lake,,Aleppo-1400-desktop-full-light,2,0,0
+pl:q43105,Mount Elbrus,mountain,,Anatolia-1400-desktop-full-light,5,5,0
+pl:q141633315,Dmanisi archaeological site,site,,Anatolia-1400-desktop-full-light,5,5,0
+pl:q378091,Phasis (town),site,"[-550, None]",Anatolia-1400-desktop-full-light,5,5,0
+lake:142,Urmia,lake,,Anatolia-1400-desktop-full-light,2,0,0
+reg:1159103597,Lesser Caucasus,range,,Anatolia-1400-desktop-full-light,6,0,0
+reg:1159104305,Caucasus Mountains,range,,Anatolia-1400-desktop-map-light,5,0,0
+pl:q61750,Tiwanaku,site,"[180, None]",Andes-1400-desktop-full-light,3,3,0
+reg:1159104309,Andes,range,,Andes-1400-desktop-full-light,4,0,0
+reg:1159104325,Amazon basin,region,,Andes-1400-desktop-full-light,4,0,0
+river:1159116655,Amazon,river,,Andes-1400-desktop-full-light,11,0,0
+reg:1159104235,Mato Grosso Plateau,region,,Andes-1400-desktop-full-light,2,0,0
+reg:1730074073,Selva,region,,Andes-1400-desktop-full-light,5,0,0
+reg:1159103963,Cordillera Real,range,,Andes-1400-desktop-full-light,2,0,0
+reg:1159104045,Altiplano,region,,Andes-1400-desktop-full-light,2,0,0
+reg:1730073675,Chaco Boreal,region,,Andes-1400-desktop-full-light,2,0,0
+reg:1159104099,Yungas,region,,Andes-1400-desktop-full-light,4,0,0
+river:1159128533,Guaporé,river,,Andes-1400-desktop-full-light,4,0,0
+river:1159128601,Madeira,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159127465,Negro,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159109637,Araguaia,river,,Andes-1400-desktop-full-light,6,0,0
+river:1159113415,Japurá,river,,Andes-1400-desktop-full-light,8,0,0
+river:1159113527,Juruena,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159113397,Marañón,river,,Andes-1400-desktop-full-light,4,0,0
+river:1159113723,Tapajós,river,,Andes-1400-desktop-full-light,4,0,0
+river:1159116319,Branco,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159116331,Purus River,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159121109,Beni,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159121779,Iriri,river,,Andes-1400-desktop-full-light,2,0,0
+river:1159120389,Jurua,river,,Andes-1400-desktop-full-light,4,0,0
+river:1159120371,Napo,river,,Andes-1400-desktop-full-light,4,0,0
+river:1159121879,Putumayo,river,,Andes-1400-desktop-full-light,2,0,0
+pl:q100707898,Osca,site,"[-330, None]",Atlantic-1400-desktop-full-light,4,4,0
+pl:q1309744,Lambaesis,site,"[-30, None]",Atlantic-1400-desktop-full-light,4,5,0
+pl:q186513,Hispania,region,,Atlantic-1400-desktop-full-light,5,0,0
+pl:q286004,Tordesillas,town,,Atlantic-1400-desktop-full-light,5,5,0
+pl:q459629,Timgad,site,"[100, None]",Atlantic-1400-desktop-full-light,5,5,0
+pl:q49364942,Sagres,town,,Atlantic-1400-desktop-full-light,4,5,0
+pl:q696803,Las Médulas,site,"[-30, None]",Atlantic-1400-desktop-full-light,5,5,0
+pl:q93335904,Emporion,site,"[-575, None]",Atlantic-1400-desktop-full-light,7,7,0
+reg:1159104189,Atlas Mountains,range,,Atlantic-1400-desktop-full-light,6,0,0
+reg:1159103879,High Atlas,range,,Atlantic-1400-desktop-full-light,2,0,0
+reg:1730073279,Balearic Islands,island-group,,Atlantic-1400-desktop-full-light,8,0,0
+river:1159112595,Ebro,river,,Atlantic-1400-desktop-full-light,9,0,0
+reg:1159104343,Iberian Peninsula,region,,Atlantic-1400-desktop-map-light,5,0,0
+river:1159116751,Douro,river,,Atlantic-1400-desktop-map-light,7,0,0
+pl:q571790,Mogontiacum,site,,Baltic-1400-desktop-full-light,8,11,0
+pl:q1004257,Vyshhorod,city,,Baltic-1400-desktop-full-light,4,4,0
+pl:q1068190,Sarkel,site,"[834, None]",Baltic-1400-desktop-full-light,6,6,0
+pl:q76561,Liubech,town,"[882, None]",Baltic-1400-desktop-full-light,4,4,0
+pl:q1135534,Izborsk,town,,Baltic-1400-desktop-full-light,5,5,0
+pl:q158904,Korosten,city,,Baltic-1400-desktop-full-light,5,5,0
+pl:q189153,Saint-Cloud,town,,Baltic-1400-desktop-full-light,6,10,0
+pl:q23079,Northumberland,region,,Baltic-1400-desktop-full-light,5,0,0
+pl:q2309575,Inchtuthil,site,"[-30, None]",Baltic-1400-desktop-full-light,5,5,0
+pl:q2843,Lübeck,city,,Baltic-1400-desktop-full-light,9,9,0
+pl:q3117935,Palmiry,town,,Baltic-1400-desktop-full-light,6,6,0
+pl:q4406882,Samosdelka,site,,Baltic-1400-desktop-full-light,5,5,0
+pl:q517081,Westerplatte,region,,Baltic-1400-desktop-full-light,4,0,0
+pl:q60176450,Kalkriese,town,"[-30, None]",Baltic-1400-desktop-full-light,10,11,0
+pl:q6829,Speyer,city,"[150, None]",Baltic-1400-desktop-full-light,7,11,0
+pl:q743108,New Lanark,town,,Baltic-1400-desktop-full-light,7,7,0
+pl:q957273,"Kalinovka, Khomutovsky District, Kursk Oblast",town,,Baltic-1400-desktop-full-light,4,4,0
+reg:1159104301,Ural Mountains,range,,Baltic-1400-desktop-full-light,6,0,0
+reg:1159104329,Scandinavia,region,,Baltic-1400-desktop-full-light,8,0,0
+sea:1159115675,Norwegian Sea,sea,,Baltic-1400-desktop-full-light,2,0,0
+reg:1730074069,Bolshezemelskaya Tundra,region,,Baltic-1400-desktop-full-light,2,0,0
+river:1159114911,Ob,river,,Baltic-1400-desktop-full-light,2,0,0
+reg:1159104001,Kola,region,,Baltic-1400-desktop-full-light,2,0,0
+sea:1159116589,Gulf of Bothnia,gulf,,Baltic-1400-desktop-full-light,4,0,0
+reg:1159103739,Lapland,region,,Baltic-1400-desktop-full-light,2,0,0
+river:1159111461,Ural,river,,Baltic-1400-desktop-full-light,6,0,0
+river:1159125917,Kama,river,,Baltic-1400-desktop-full-light,6,0,0
+river:1159120999,Khopyor,river,,Baltic-1400-desktop-full-light,2,0,0
+river:1159120249,Prypiat,river,,Baltic-1400-desktop-full-light,4,0,0
+pl:q270273,Lutetia,site,"[-330, None]",Baltic-1400-desktop-full-light,0,10,0
+pl:q147758,Novhorod-Siverskyi,city,"[989, None]",Baltic-1400-desktop-full-light,0,4,0
+pl:q154748,Verdun,town,"[-30, None]",Baltic-1400-desktop-full-light,3,10,0
+pl:q160506,Saint-Denis,town,,Baltic-1400-desktop-full-light,0,10,0
+pl:q176761,Ostashkov,town,"[1301, None]",Baltic-1400-desktop-full-light,2,4,0
+pl:q207620,Meaux,town,,Baltic-1400-desktop-full-light,5,10,0
+pl:q250485,Sochaczew,city,"[1368, None]",Baltic-1400-desktop-full-light,2,6,0
+pl:q2742,Münster,city,,Baltic-1400-desktop-full-light,5,11,0
+pl:q2749,Augsburg,city,"[-15, None]",Baltic-1400-desktop-full-light,11,14,0
+pl:q320210,Caesar's Rhine bridges,site,,Baltic-1400-desktop-full-light,5,10,0
+stk:city:1159151577:2,,,,Baltic-1400-desktop-full-light,0,1,0
+reg:1159104317,North European Plain,region,,Baltic-1400-desktop-map-light,3,0,0
+reg:1159104601,British Isles,island-group,,Baltic-1400-desktop-map-light,3,0,0
+sea:1159115879,North Sea,sea,,Baltic-1400-desktop-map-light,9,0,0
+reg:1159104131,Ireland,island,,Baltic-1400-desktop-map-light,10,0,0
+river:1159122705,Weser,river,,Baltic-1400-desktop-map-light,6,0,0
+pl:q131128,Braunau am Inn,city,"[810, None]",Baltic-1400-phone-full-light,7,10,0
+sea:1159115057,Atlantic Ocean,ocean,,Brazil-1400-desktop-full-light,2,0,0
+reg:1159104251,Caatinga,region,,Brazil-1400-desktop-full-light,2,0,0
+reg:1159104217,Gran Chaco,region,,Brazil-1400-desktop-full-light,2,0,0
+reg:1159104049,Brazilian Highlands,region,,Brazil-1400-desktop-full-light,2,0,0
+reg:1159104047,Guiana Highlands,region,,Brazil-1400-desktop-full-light,2,0,0
+river:1159127321,Grande,river,,Brazil-1400-desktop-full-light,2,0,0
+river:1159129199,Paraná,river,,Brazil-1400-desktop-full-light,4,0,0
+river:1159110245,São Francisco,river,,Brazil-1400-desktop-full-light,4,0,0
+river:1159111967,Tocantins,river,,Brazil-1400-desktop-full-light,4,0,0
+river:1159113639,Xingu,river,,Brazil-1400-desktop-full-light,4,0,0
+river:1159116289,Salado,river,,Brazil-1400-desktop-full-light,2,0,0
+river:1159116455,Uruguay,river,,Brazil-1400-desktop-full-light,2,0,0
+lake:105,Vanern,lake,,Britain-1400-desktop-full-light,2,0,0
+sea:1159115921,Sea of the Hebrides,sea,,Britain-1400-desktop-full-light,2,0,0
+reg:1159104641,Jutland,region,,Britain-1400-desktop-full-light,6,0,0
+sea:1159117819,Kattegat,sea,,Britain-1400-desktop-full-light,2,0,0
+reg:1159102987,Hardangervidda,range,,Britain-1400-desktop-full-light,2,0,0
+reg:1159103091,Harz,range,,Britain-1400-desktop-full-light,10,0,0
+sea:1159117723,Skagerrak,gulf,,Britain-1400-desktop-full-light,2,0,0
+reg:1159102957,Outer Hebrides,island-group,,Britain-1400-desktop-full-light,4,0,0
+river:1159115961,Vorma,river,,Britain-1400-desktop-full-light,2,0,0
+river:1159116709,Thames,river,,Britain-1400-phone-map-light,2,0,0
+pl:q396547,Agri Decumates,region,,Burgundy-1400-desktop-full-light,9,0,0
+river:1159112177,Seine,river,,Burgundy-1400-desktop-full-light,8,0,0
+reg:1159103103,Jura Mountains,range,,Burgundy-1400-desktop-full-light,6,0,0
+reg:1159103093,Vosges Mountains,range,,Burgundy-1400-desktop-map-light,5,0,0
+pl:q2096879,Taung,town,,Cape-1400-desktop-full-light,1,1,0
+pl:q2543042,Wonderwerk Cave,site,,Cape-1400-desktop-full-light,1,1,0
+reg:1159103881,Drakensberg,range,,Cape-1400-desktop-full-light,2,0,0
+river:1159129067,Orange,river,,Cape-1400-desktop-full-light,6,0,0
+river:1159109781,Vaal,river,,Cape-1400-desktop-full-light,4,0,0
+reg:1159102995,Karas Mountains,range,,Cape-1400-desktop-full-light,4,0,0
+reg:1159103251,Karoo,region,,Cape-1400-desktop-full-light,4,0,0
+river:1159122611,Caledon,river,,Cape-1400-desktop-full-light,2,0,0
+pl:q181172,Tikal,site,"[-500, None]",Caribbean-1400-desktop-full-light,2,2,0
+pl:q193401,Cape Canaveral,cape,,Caribbean-1400-desktop-full-light,1,1,0
+pl:q265115,Port Maria,city,,Caribbean-1400-desktop-full-light,2,2,0
+pl:q597281,Everglades,region,,Caribbean-1400-desktop-full-light,1,0,0
+sea:1159115379,Caribbean Sea,sea,,Caribbean-1400-desktop-full-light,2,0,0
+reg:1159104347,Central America,region,,Caribbean-1400-desktop-full-light,4,0,0
+reg:1159104147,West Indies,island-group,,Caribbean-1400-desktop-full-light,4,0,0
+sea:1159120667,Sargasso Sea,sea,,Caribbean-1400-desktop-full-light,2,0,0
+reg:1159104011,Florida,region,,Caribbean-1400-desktop-full-light,2,0,0
+reg:1159104007,Yucatán Peninsula,region,,Caribbean-1400-desktop-full-light,4,0,0
+reg:1159103427,Hispaniola,island,,Caribbean-1400-desktop-full-light,2,0,0
+river:1159112711,San Juan,river,,Caribbean-1400-desktop-full-light,2,0,0
+river:1159117081,Coco,river,,Caribbean-1400-desktop-full-light,2,0,0
+reg:1159103415,Jamaica,island,,Caribbean-1400-desktop-map-light,1,0,0
+sea:1159116143,Laccadive Sea,sea,,Ceylon-1400-desktop-full-light,2,0,0
+reg:1730072563,Malabar Coast,region,,Ceylon-1400-desktop-full-light,4,0,0
+stk:city:1159151577:3,London,,,Channel-1400-desktop-full-light,1,0,0
+stk:city:1159151577:3,,,,Channel-1400-desktop-full-light,0,3,0
+reg:1159103609,Cantabrian Mountains,range,,Channel-1400-desktop-map-light,5,0,0
+sea:1159119155,Dardanelles,strait,,Constantinople-1400-desktop-map-light,1,0,0
+reg:1730072015,Azov Upland,region,,Crimea-1400-desktop-full-light,2,0,0
+reg:1730071999,Stavropol Upland,region,,Crimea-1400-desktop-full-light,2,0,0
+pl:q331603,Bhimbetka rock shelters,site,,Deccan-1400-desktop-full-light,4,4,0
+pl:q9443,Lothal,site,"[-2400, None]",Deccan-1400-desktop-full-light,2,2,0
+pl:q9468,Dholavira,site,"[-3000, None]",Deccan-1400-desktop-full-light,3,3,0
+pl:q11864,Junagadh,city,,Deccan-1400-desktop-full-light,1,1,0
+sea:1159115253,Bay of Bengal,gulf,,Deccan-1400-desktop-full-light,4,0,0
+reg:1159104233,Deccan Plateau,region,,Deccan-1400-desktop-full-light,4,0,0
+reg:1159103917,Eastern Ghats,range,,Deccan-1400-desktop-full-light,4,0,0
+reg:1159103919,Vindhya Range,range,,Deccan-1400-desktop-full-light,8,0,0
+reg:1159103587,Satpura Range,range,,Deccan-1400-desktop-full-light,6,0,0
+reg:1159103231,Chota Nagpur Plateau,region,,Deccan-1400-desktop-full-light,4,0,0
+river:1159115803,Mahanadi,river,,Deccan-1400-desktop-full-light,3,0,0
+river:1159116821,Narmada,river,,Deccan-1400-desktop-full-light,7,0,0
+river:1159122473,Mahi,river,,Deccan-1400-desktop-full-light,8,0,0
+river:1159122493,Tapti,river,,Deccan-1400-desktop-full-light,4,0,0
+reg:1159103679,Kathiawar,region,,Deccan-1400-desktop-map-light,1,0,0
+pl:q5725,Mohenjo-daro,site,"[-3000, None]",Delhi-1400-desktop-full-light,2,2,0
+pl:q1069204,Sagala,site,"[-330, None]",Delhi-1400-desktop-full-light,4,4,0
+pl:q1779576,Pokhran,town,,Delhi-1400-desktop-full-light,2,2,0
+pl:q43512,K2,mountain,,Delhi-1400-desktop-full-light,4,4,0
+pl:q513,Mount Everest,mountain,,Delhi-1400-desktop-full-light,1,1,0
+pl:q10904104,Jallianwala Bagh,site,,Delhi-1400-desktop-full-light,4,4,0
+pl:q2036966,Shivpuri,town,,Delhi-1400-desktop-full-light,2,2,0
+pl:q2088176,Kargil,city,,Delhi-1400-desktop-full-light,4,4,0
+pl:q229107,Mount Kailash,mountain,,Delhi-1400-desktop-full-light,3,3,0
+pl:q2600301,Chauri Chaura,town,,Delhi-1400-desktop-full-light,1,1,0
+pl:q48723573,Champaran,region,,Delhi-1400-desktop-full-light,1,0,0
+pl:q491993,Banbhore,site,,Delhi-1400-desktop-full-light,2,2,0
+lake:149,Nam,lake,,Delhi-1400-desktop-full-light,1,0,0
+reg:1159104183,Hindu Kush,range,,Delhi-1400-desktop-full-light,8,0,0
+reg:1159104307,Himalayas,range,,Delhi-1400-desktop-full-light,2,0,0
+reg:1159104345,Tibetan Plateau,region,,Delhi-1400-desktop-full-light,2,0,0
+river:1159120261,Yarlung,river,,Delhi-1400-desktop-full-light,2,0,0
+reg:1159104179,Siwalik Hills,range,,Delhi-1400-desktop-full-light,2,0,0
+reg:1159104223,Indo-Gangetic Plain,region,,Delhi-1400-desktop-full-light,2,0,0
+river:1159117059,Maquan,river,,Delhi-1400-desktop-full-light,2,0,0
+river:1159122839,Indus,river,,Delhi-1400-desktop-full-light,16,0,0
+reg:1730072715,Salt Range,range,,Delhi-1400-desktop-full-light,4,0,0
+reg:1159103737,Balochistan,region,,Delhi-1400-desktop-full-light,4,0,0
+sea:1159117185,Gulf of Kutch,gulf,,Delhi-1400-desktop-full-light,2,0,0
+reg:1730071631,Aravalli Range,range,,Delhi-1400-desktop-full-light,2,0,0
+river:1159116961,Chenab,river,,Delhi-1400-desktop-full-light,6,0,0
+river:1159116765,Helmand,river,,Delhi-1400-desktop-full-light,8,0,0
+river:1159115241,Sutlej,river,,Delhi-1400-desktop-full-light,8,0,0
+river:1159119319,Chambal,river,,Delhi-1400-desktop-full-light,4,0,0
+river:1159118227,Jhelum,river,,Delhi-1400-desktop-full-light,2,0,0
+river:1159121303,Manas,river,,Delhi-1400-desktop-full-light,2,0,0
+river:1159120977,Sapt,river,,Delhi-1400-desktop-full-light,2,0,0
+river:1159122239,Teesta,river,,Delhi-1400-desktop-full-light,2,0,0
+pl:q186040,Ayodhya,city,,Delhi-1400-desktop-full-light,0,1,0
+reg:1159104185,Karakoram,range,,Delhi-1400-desktop-map-light,4,0,0
+reg:1159104073,Thar Desert,region,,Delhi-1400-desktop-map-light,2,0,0
+reg:1159103059,Sulaiman Mountains,range,,Delhi-1400-desktop-map-light,3,0,0
+reg:1159103285,Dasht-e Margo,region,,Delhi-1400-desktop-map-light,1,0,0
+pl:q833060,Sirmium,site,"[-30, None]",Empire-1400-desktop-full-light,4,4,0
+pl:q1231824,Viminacium,site,,Empire-1400-desktop-full-light,4,4,0
+pl:q739802,Sarmizegetusa Regia,site,"[-330, None]",Empire-1400-desktop-full-light,3,4,0
+reg:1159103937,Carpathian Mountains,range,,Empire-1400-desktop-full-light,2,0,0
+pl:q12725121,Sarmizegetusa,town,"[-30, None]",Empire-1400-desktop-full-light,0,4,0
+pl:q7684406,Tapae,town,,Empire-1400-desktop-full-light,0,4,0
+reg:1730071679,Southern Carpathians,range,,Empire-1400-desktop-map-light,1,0,0
+stk:pl:q290097:4,Baiae,,,Europe-1400-desktop-full-light,2,0,0
+pl:q6343,Carthage,site,"[-900, None]",Europe-1400-desktop-full-light,3,3,0
+pl:q168518,Uruk,site,"[-3200, None]",Europe-1400-desktop-full-light,3,3,0
+pl:q2292234,Asinaro,river,,Europe-1400-desktop-full-light,4,0,0
+pl:q858024,Hippo Regius,site,"[-330, None]",Europe-1400-desktop-full-light,4,4,0
+sea:1159115461,Caspian Sea,sea,,Europe-1400-desktop-full-light,8,0,0
+pl:q27102003,Utica,site,,Europe-1400-desktop-full-light,1,3,0
+pl:q39971,Gela,town,"[-689, None]",Europe-1400-desktop-full-light,2,4,0
+pl:q481514,Marsala,town,,Europe-1400-desktop-full-light,2,4,0
+pl:q56208,Piazza Armerina,town,,Europe-1400-desktop-full-light,2,4,0
+stk:city:1159151593:3,,,,Europe-1400-desktop-full-light,0,3,0
+stk:city:1159151577:5,,,,Europe-1400-desktop-full-light,0,1,0
+stk:pl:q179999:2,,,,Europe-1400-desktop-full-light,0,3,0
+stk:pl:q290097:4,,,,Europe-1400-desktop-full-light,0,3,0
+river:1159110571,Sukhona,river,,Europe-1400-desktop-map-light,1,0,0
+reg:1159104135,Iceland,island,,Greenland-1400-desktop-full-light,4,0,0
+sea:1159115419,Labrador Sea,sea,,Greenland-1400-desktop-full-light,5,0,0
+sea:1159115483,Baffin Bay,gulf,,Greenland-1400-desktop-full-light,2,0,0
+reg:1159104263,Greenland,island,,Greenland-1400-desktop-full-light,4,0,0
+sea:1159116205,Davis Strait,strait,,Greenland-1400-desktop-full-light,2,0,0
+sea:1159116501,Hudson Strait,strait,,Greenland-1400-desktop-full-light,2,0,0
+reg:1159103779,Baffin Island,island,,Greenland-1400-desktop-full-light,2,0,0
+reg:1159103775,Labrador,island,,Greenland-1400-desktop-full-light,2,0,0
+reg:1730072875,Ungava Peninsula,region,,Greenland-1400-desktop-full-light,2,0,0
+sea:1159117265,Ungava Bay,gulf,,Greenland-1400-desktop-full-light,2,0,0
+river:1159111069,La Grande,river,,Greenland-1400-desktop-full-light,2,0,0
+reg:1730072243,King Christian IX Land,region,,Greenland-1400-desktop-full-light,2,0,0
+sea:1159117615,Cumberland Sound,gulf,,Greenland-1400-desktop-full-light,2,0,0
+river:1159118891,Caniapiscau,river,,Greenland-1400-desktop-full-light,2,0,0
+river:1159122153,George,river,,Greenland-1400-desktop-full-light,2,0,0
+river:1159122941,Mlzes,river,,Greenland-1400-desktop-full-light,2,0,0
+sea:1159118111,Foxe Basin,gulf,,Greenland-1400-desktop-map-light,1,0,0
+reg:1159102869,Southampton Island,island,,Greenland-1400-desktop-map-light,1,0,0
+pl:q59164,Zhaoqing,city,,Ho-1400-desktop-full-light,2,2,0
+river:1159128943,Xi,river,,Ho-1400-desktop-full-light,3,0,0
+reg:1159104029,Khorat Plateau,region,,Ho-1400-desktop-full-light,6,0,0
+reg:1159103373,Hainan Island,island,,Ho-1400-desktop-full-light,4,0,0
+river:1159112165,Nanpan,river,,Ho-1400-desktop-full-light,5,0,0
+river:1159112491,Xunjiang,river,,Ho-1400-desktop-full-light,2,0,0
+river:1159122517,Bei,river,,Ho-1400-desktop-full-light,2,0,0
+river:1159118679,Yom,river,,Ho-1400-desktop-full-light,6,0,0
+river:1159123279,Yong,river,,Ho-1400-desktop-full-light,2,0,0
+river:1159122459,You,river,,Ho-1400-desktop-full-light,4,0,0
+pl:q278988,Hierakonpolis,site,"[-4500, None]",Horn-1400-desktop-full-light,3,4,0
+pl:q1479250,Wadi Hammamat,site,,Horn-1400-desktop-full-light,3,4,0
+pl:q1535226,Nabta Playa,site,,Horn-1400-desktop-full-light,3,3,0
+pl:q1496830,Gebelein,site,"[-6000, None]",Horn-1400-desktop-full-light,2,4,0
+pl:q1518125,Qubbet el-Hawa,mountain,,Horn-1400-desktop-full-light,3,3,0
+pl:q1567353,"Hadar, Ethiopia",site,,Horn-1400-desktop-full-light,2,2,0
+pl:q207590,Lalibela,town,,Horn-1400-desktop-full-light,2,2,0
+pl:q380096,Adwa,city,,Horn-1400-desktop-full-light,2,2,0
+pl:q428570,Kharga Oasis,region,,Horn-1400-desktop-full-light,2,0,0
+pl:q548283,Qaw el-Kebir,town,"[-2010, None]",Horn-1400-desktop-full-light,2,4,0
+pl:q79883,Strait of Hormuz,strait,,Horn-1400-desktop-full-light,2,0,0
+pl:q798844,Badarian culture,site,,Horn-1400-desktop-full-light,1,4,0
+reg:1159104337,Sahara,region,,Horn-1400-desktop-full-light,4,0,0
+sea:1159115521,Red Sea,sea,,Horn-1400-desktop-full-light,4,0,0
+reg:1159104333,Arabian Peninsula,region,,Horn-1400-desktop-full-light,2,0,0
+sea:1159115597,Persian Gulf,gulf,,Horn-1400-desktop-full-light,6,0,0
+reg:1159104165,Ethiopian Highlands,range,,Horn-1400-desktop-full-light,4,0,0
+reg:1159104239,Horn of Africa,region,,Horn-1400-desktop-full-light,4,0,0
+reg:1159104247,Rub' al Khali,region,,Horn-1400-desktop-full-light,2,0,0
+reg:1159104207,Sahel,region,,Horn-1400-desktop-full-light,6,0,0
+reg:1159104067,Libyan Desert,region,,Horn-1400-desktop-full-light,4,0,0
+reg:1159104111,Sudd,region,,Horn-1400-desktop-full-light,6,0,0
+sea:1159116333,Gulf of Aden,gulf,,Horn-1400-desktop-full-light,2,0,0
+river:1159128035,Uele,river,,Horn-1400-desktop-full-light,4,0,0
+river:1159114243,Chari,river,,Horn-1400-desktop-full-light,4,0,0
+river:1159116533,Omo,river,,Horn-1400-desktop-full-light,4,0,0
+river:1159117935,Sanaga,river,,Horn-1400-desktop-full-light,2,0,0
+river:1159121351,Kotto,river,,Horn-1400-desktop-full-light,2,0,0
+river:1159120579,Mbomou,river,,Horn-1400-desktop-full-light,2,0,0
+pl:q101583,"Thebes, Egypt",site,"[-3200, None]",Horn-1400-desktop-full-light,0,4,0
+pl:q133423,Valley of the Kings,site,"[-1548, None]",Horn-1400-desktop-full-light,0,4,0
+pl:q373909,Deir el-Bahari,site,,Horn-1400-desktop-full-light,0,4,0
+pl:q192268,"Abydos, Egypt",site,,Horn-1400-desktop-full-light,1,4,0
+pl:q853955,Umm El Qa'ab,site,"[-4500, None]",Horn-1400-desktop-full-light,0,4,0
+pl:q29019,Dendera,site,,Horn-1400-desktop-full-light,0,4,0
+pl:q959859,Naqada,site,,Horn-1400-desktop-full-light,0,4,0
+pl:q124281,Antinoöpolis,site,"[130, None]",Horn-1400-desktop-full-light,0,4,0
+pl:q1002656,Buhen,site,,Horn-1400-desktop-full-light,1,4,0
+pl:q1157646,Deir El Bersha,site,,Horn-1400-desktop-full-light,0,4,0
+pl:q1485667,Semna (Nubia),site,,Horn-1400-desktop-full-light,0,3,0
+pl:q626031,Esna,site,"[-2600000, None]",Horn-1400-desktop-full-light,0,4,0
+pl:q926195,Kumma,site,"[-1870, None]",Horn-1400-desktop-full-light,0,3,0
+pl:q935454,Qift,site,,Horn-1400-desktop-full-light,0,4,0
+pl:q522862,Karnak,site,,Horn-1400-desktop-full-light,0,4,0
+pl:q319841,Luxor Temple,site,,Horn-1400-desktop-full-light,0,4,0
+reg:1159103991,Great Rift Valley,region,,Horn-1400-desktop-map-light,1,0,0
+reg:1159104061,Western Desert,region,,Horn-1400-desktop-map-light,2,0,0
+reg:1159103265,Eastern Desert,region,,Horn-1400-phone-full-light,1,0,0
+river:1159120715,Akobo,river,,Horn-1400-phone-full-light,2,0,0
+pl:q48782131,Atapuerca Mountains,region,,Iberia-1400-desktop-full-light,2,0,0
+reg:1730073315,Saharan Atlas,range,,Iberia-1400-desktop-full-light,2,0,0
+sea:1159117105,Balearic Sea,sea,,Iberia-1400-desktop-full-light,2,0,0
+reg:1730071533,Tell Atlas,range,,Iberia-1400-desktop-full-light,2,0,0
+reg:1159103807,Corsica,island,,Iberia-1400-desktop-map-light,1,0,0
+pl:q1165562,Kuk Swamp,site,,Indies-1400-desktop-full-light,2,2,0
+pl:q739411,Banda Islands,island-group,,Indies-1400-desktop-full-light,2,0,0
+reg:1159103785,Sulawesi,island,,Indies-1400-desktop-full-light,2,0,0
+sea:1159115273,South China Sea,sea,,Indies-1400-desktop-full-light,7,0,0
+sea:1159115197,Philippine Sea,sea,,Indies-1400-desktop-full-light,2,0,0
+sea:1159116081,Arafura Sea,sea,,Indies-1400-desktop-full-light,2,0,0
+sea:1159115717,Banda Sea,sea,,Indies-1400-desktop-full-light,2,0,0
+sea:1159115635,Celebes Sea,sea,,Indies-1400-desktop-full-light,2,0,0
+sea:1159115655,Sulu Sea,sea,,Indies-1400-desktop-full-light,4,0,0
+sea:1159116101,Timor Sea,sea,,Indies-1400-desktop-full-light,2,0,0
+reg:1159104157,Malay Peninsula,region,,Indies-1400-desktop-full-light,6,0,0
+reg:1159104125,Borneo,island,,Indies-1400-desktop-full-light,2,0,0
+reg:1159104121,New Guinea,island,,Indies-1400-desktop-full-light,3,0,0
+pl:q11443,Kediri (city),city,"[879, None]",Indies-1400-desktop-full-light,0,3,0
+sea:1159115987,Andaman Sea,sea,,Indies-1400-desktop-map-light,3,0,0
+sea:1159116123,Gulf of Thailand,gulf,,Indies-1400-desktop-map-light,5,0,0
+river:1159116891,Kapuas,river,,Indies-1400-phone-full-light,2,0,0
+pl:q2008735,Siwa Oasis,region,,Iran-1400-desktop-full-light,2,0,0
+pl:q2696558,Pharos,island,,Iran-1400-desktop-full-light,2,0,0
+pl:q132646,Bactria,region,,Iran-1400-desktop-full-light,3,0,0
+pl:q1548813,Wadi Maghareh,site,,Iran-1400-desktop-full-light,1,2,0
+pl:q186312,Masada,site,"[-330, None]",Iran-1400-desktop-full-light,2,2,0
+pl:q2369687,Susiana,region,,Iran-1400-desktop-full-light,3,0,0
+pl:q26156285,Kerkeosiris,town,,Iran-1400-desktop-full-light,1,2,0
+pl:q335278,Abu Rawash,site,,Iran-1400-desktop-full-light,1,2,0
+pl:q521646,Serapeum of Alexandria,site,,Iran-1400-desktop-full-light,1,2,0
+pl:q630579,Muztagh Ata,mountain,,Iran-1400-desktop-full-light,2,2,0
+pl:q648705,Naqsh-e Rostam,site,"[-750, None]",Iran-1400-desktop-full-light,2,3,0
+pl:q857845,Ai-Khanoum,site,"[-281, None]",Iran-1400-desktop-full-light,3,3,0
+river:1159119969,Ili,river,,Iran-1400-desktop-full-light,4,0,0
+reg:1159104167,Zagros Mountains,range,,Iran-1400-desktop-full-light,4,0,0
+reg:1159104243,Betpak-Dala,region,,Iran-1400-desktop-full-light,4,0,0
+reg:1159104205,Turan Depression,region,,Iran-1400-desktop-full-light,4,0,0
+reg:1159104079,Kyzyl Kum,region,,Iran-1400-desktop-full-light,6,0,0
+reg:1159103653,Dasht-e Lut,region,,Iran-1400-desktop-full-light,4,0,0
+river:1159121397,Atrek,river,,Iran-1400-desktop-full-light,6,0,0
+pl:q192134,Saqqara,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q5715,"Memphis, Egypt",site,"[-3100, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q685414,Dahshur,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q336098,Abusir,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q56924,El Lahun,site,"[-2010, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q137721,Naucratis,site,"[-615, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q210598,Tanis,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q26237,Hawara,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q1145715,Pelusium,site,"[-2670, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q287779,Lisht,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q739278,Buto,site,"[-4500, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q1145180,"Canopus, Egypt",site,"[-750, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q135678492,Tell el-Farkha,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q2038886,Abu Gorab,site,,Iran-1400-desktop-full-light,0,2,0
+pl:q637954,Betar (ancient city),site,"[-330, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q7697545,Tell es-Sakan,site,"[-4000, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q243699,Rashid,town,,Iran-1400-desktop-full-light,0,2,0
+pl:q5776,Bethlehem,city,"[-30, None]",Iran-1400-desktop-full-light,0,2,0
+pl:q589934,Maadi,town,,Iran-1400-desktop-full-light,0,2,0
+reg:1159104181,Pamir Mountains,range,,Iran-1400-desktop-map-light,4,0,0
+reg:1159104245,Punjab,region,,Iran-1400-desktop-map-light,1,0,0
+reg:1159104109,Caspian Depression,region,,Iran-1400-desktop-map-light,4,0,0
+reg:1159104075,Syrian desert,region,,Iran-1400-desktop-map-light,1,0,0
+pl:q502371,West Lake,lake,,Japan-1400-desktop-full-light,2,0,0
+pl:q216059,Mount Tai,mountain,,Japan-1400-desktop-full-light,4,4,0
+pl:q203308,Shimonoseki,city,"[869, None]",Japan-1400-desktop-full-light,4,4,0
+pl:q11378977,Isedōtai Site,site,,Japan-1400-desktop-full-light,2,2,0
+pl:q11437550,Ōyu Stone Circles,site,,Japan-1400-desktop-full-light,1,2,0
+pl:q1198076,Ju County,region,,Japan-1400-desktop-full-light,4,0,0
+pl:q12582656,Gameunsa,site,"[682, None]",Japan-1400-desktop-full-light,4,4,0
+pl:q2344806,Hakata Bay,gulf,,Japan-1400-desktop-full-light,3,0,0
+pl:q29151,Jeju Island,island,,Japan-1400-desktop-full-light,4,0,0
+pl:q339822,"Temple of Confucius, Qufu",site,,Japan-1400-desktop-full-light,1,4,0
+pl:q3650380,Saru River,river,,Japan-1400-desktop-full-light,1,0,0
+pl:q42666,Shaoxing,city,,Japan-1400-desktop-full-light,1,2,0
+pl:q714023,Heaven Lake,lake,,Japan-1400-desktop-full-light,4,0,0
+pl:q842587,Liugong Island,island,,Japan-1400-desktop-full-light,4,0,0
+reg:1159102529,Kunashir Island,island,,Japan-1400-desktop-full-light,1,0,0
+reg:1159103801,Hokkaido,island,,Japan-1400-desktop-full-light,2,0,0
+river:1159118587,Fuchun,river,,Japan-1400-desktop-full-light,1,0,0
+sea:1159115999,Yellow Sea,sea,,Japan-1400-desktop-full-light,6,0,0
+sea:1159116027,East China Sea,sea,,Japan-1400-desktop-full-light,2,0,0
+river:1159124959,Yellow,river,,Japan-1400-desktop-full-light,15,0,0
+sea:1159115305,Sea of Japan,sea,,Japan-1400-desktop-full-light,8,0,0
+reg:1159104129,Honshu,island,,Japan-1400-desktop-full-light,4,0,0
+sea:1159116907,Korea Strait,strait,,Japan-1400-desktop-full-light,8,0,0
+river:1159123537,Ussuri,river,,Japan-1400-desktop-full-light,2,0,0
+reg:1159103795,Kyushu,island,,Japan-1400-desktop-map-light,2,0,0
+reg:1159103545,Hamgyong Mountains,range,,Japan-1400-desktop-map-light,5,0,0
+pl:q75203,Liaoyang,city,,Joseon-1400-desktop-full-light,2,2,0
+pl:q842950,Hetu Ala,town,,Joseon-1400-desktop-full-light,3,3,0
+river:1159114785,Liao,river,,Joseon-1400-desktop-full-light,4,0,0
+reg:1159103677,Liaodong Peninsula,region,,Joseon-1400-desktop-full-light,2,0,0
+reg:1159104017,Shandong Peninsula,region,,Joseon-1400-desktop-map-light,1,0,0
+reg:1159104127,Sumatra,island,,Malacca-1400-desktop-full-light,6,0,0
+reg:1159102783,Nias,island,,Malacca-1400-desktop-full-light,2,0,0
+sea:1159115399,Gulf of Mexico,gulf,,Mexico-1400-desktop-full-light,2,0,0
+sea:1159116059,Bay of Campeche,gulf,,Mexico-1400-desktop-full-light,2,0,0
+sea:1159118133,Gulf of Tehuantepec,gulf,,Mexico-1400-desktop-full-light,2,0,0
+river:1159113579,Chixoy,river,,Mexico-1400-desktop-full-light,2,0,0
+river:1159112671,Usumacinta,river,,Mexico-1400-desktop-full-light,2,0,0
+river:1159117149,Verde,river,,Mexico-1400-desktop-full-light,4,0,0
+river:1159129235,Ariège,river,,Milan-1400-desktop-full-light,4,0,0
+pl:q208471,Kaifeng,city,,Ming-1400-desktop-full-light,2,2,0
+pl:q515388,Yan'an,city,"[1089, None]",Ming-1400-desktop-full-light,1,1,0
+pl:q1204909,Liangzhu culture,region,,Ming-1400-desktop-full-light,1,0,0
+pl:q404529,Xuchang,city,,Ming-1400-desktop-full-light,2,2,0
+pl:q10939259,Xiaozhai Tiankeng,region,,Ming-1400-desktop-full-light,1,0,0
+pl:q112568,Mount Hua,range,,Ming-1400-desktop-full-light,1,0,0
+pl:q113491323,Dingtao County,region,,Ming-1400-desktop-full-light,2,0,0
+pl:q1159699,Dangyang,town,,Ming-1400-desktop-full-light,1,2,0
+pl:q1363661,Gaoping,town,,Ming-1400-desktop-full-light,1,2,0
+pl:q1537157,Mount Gongga,mountain,,Ming-1400-desktop-full-light,1,1,0
+pl:q273834,Longmen Grottoes,site,,Ming-1400-desktop-full-light,1,2,0
+pl:q4034,Wudang Mountains,range,,Ming-1400-desktop-full-light,1,0,0
+pl:q471765,Shangdu,site,,Ming-1400-desktop-full-light,2,2,0
+pl:q515573,Hanzhong,city,,Ming-1400-desktop-full-light,1,1,0
+pl:q58576,Xingtai,city,,Ming-1400-desktop-full-light,2,2,0
+pl:q602973,Hukou Waterfalls,region,,Ming-1400-desktop-full-light,1,0,0
+pl:q607961,Guanghan,town,,Ming-1400-desktop-full-light,1,1,0
+pl:q614916,Famen Temple,site,"[201, None]",Ming-1400-desktop-full-light,1,1,0
+reg:1159103573,Qinling,range,,Ming-1400-desktop-full-light,2,0,0
+reg:1730072653,Yin Mountains,range,,Ming-1400-desktop-full-light,2,0,0
+river:1159122263,Jialing,river,,Ming-1400-desktop-full-light,2,0,0
+reg:1159103569,Taihang Mountains,range,,Ming-1400-desktop-full-light,2,0,0
+river:1159116839,Dadu,river,,Ming-1400-desktop-full-light,2,0,0
+river:1159115755,Han,river,,Ming-1400-desktop-full-light,4,0,0
+river:1159116877,Xar Moron,river,,Ming-1400-desktop-full-light,4,0,0
+river:1159118017,Xiliao,river,,Ming-1400-desktop-full-light,2,0,0
+pl:q1274372,Ye (Hebei),site,,Ming-1400-desktop-full-light,0,2,0
+pl:q806929,Banpo,site,"[-4800, None]",Ming-1400-desktop-full-light,0,1,0
+pl:q950653,Qianling Mausoleum,site,,Ming-1400-desktop-full-light,0,1,0
+pl:q1140980,Mount Song,mountain,,Ming-1400-desktop-full-light,0,2,0
+pl:q1201091,Xingping,town,,Ming-1400-desktop-full-light,0,1,0
+pl:q1360089,Xingyang,town,,Ming-1400-desktop-full-light,0,2,0
+pl:q4567858,"Huayuankou, Henan",town,,Ming-1400-desktop-full-light,0,2,0
+pl:q6501000,Chang'an,site,,Ming-1400-desktop-full-light,0,1,0
+pl:q1047061,Giant Wild Goose Pagoda,site,"[652, None]",Ming-1400-desktop-full-light,0,1,0
+stk:pl:q324293:0,,,,Ming-1400-desktop-full-light,0,2,0
+pl:q324293,Anyang,city,,Ming-1400-desktop-full-light,0,0,2
+pl:q464904,Yinxu,site,,Ming-1400-desktop-full-light,0,0,2
+reg:1159104091,Sichuan Basin,region,,Ming-1400-desktop-map-light,1,0,0
+reg:1159103571,Lüliang Mountains,range,,Ming-1400-desktop-map-light,1,0,0
+reg:1159103717,Loess Plateau,region,,Ming-1400-desktop-map-light,1,0,0
+reg:1159104313,North China Plain,region,,Ming-1400-phone-map-light,1,0,0
+pl:q189113,L'Anse aux Meadows,site,,NAtlantic-1400-desktop-full-light,1,1,0
+reg:1159103783,Newfoundland,island,,NAtlantic-1400-desktop-full-light,2,0,0
+reg:1159103769,Nova Scotia,island,,NAtlantic-1400-desktop-full-light,2,0,0
+reg:1730072927,Laurentides,region,,NAtlantic-1400-desktop-map-light,1,0,0
+reg:1159103809,Sicily,island,,Naples-1400-desktop-full-light,4,0,0
+reg:1159103831,Tahiti,island-group,,Pacific-1400-desktop-full-light,1,0,0
+sea:1159115079,Pacific Ocean,ocean,,Pacific-1400-desktop-full-light,2,0,0
+sea:1159115219,Coral Sea,sea,,Pacific-1400-desktop-full-light,2,0,0
+sea:1159115233,Tasman Sea,sea,,Pacific-1400-desktop-full-light,2,0,0
+reg:1159104631,New Zealand,island-group,,Pacific-1400-desktop-full-light,4,0,0
+pl:q622616,Mount Lu,mountain,,Pacific-1400-desktop-full-light,0,1,0
+pl:q34405,Jingdezhen,city,,Pacific-1400-desktop-full-light,0,1,0
+pl:q216077,Jiujiang,city,,Pacific-1400-desktop-full-light,0,1,0
+reg:1730073981,Pontic-Caspian steppe,region,,Poland-1400-desktop-full-light,2,0,0
+river:1159120669,Irtysh,river,,Poland-1400-desktop-full-light,2,0,0
+reg:1159103351,Finnish Lakeland,region,,Poland-1400-desktop-full-light,2,0,0
+reg:1159103235,Volga Upland,region,,Poland-1400-desktop-full-light,2,0,0
+river:1159113351,Tobol,river,,Poland-1400-desktop-full-light,2,0,0
+river:1159113877,Kem,river,,Poland-1400-desktop-full-light,4,0,0
+reg:1159104133,Great Britain,island,,Poland-1400-desktop-map-light,1,0,0
+pl:q1025459,Ruijin,town,,SEAsia-1400-desktop-full-light,1,1,0
+pl:q28994,Zunyi,city,,SEAsia-1400-desktop-full-light,2,2,0
+pl:q1165197,Mount Danxia,range,,SEAsia-1400-desktop-full-light,1,0,0
+pl:q1460797,Tiger Leaping Gorge,region,,SEAsia-1400-desktop-full-light,2,0,0
+pl:q2735583,Stone Forest,region,,SEAsia-1400-desktop-full-light,2,0,0
+pl:q334225,Li River,river,,SEAsia-1400-desktop-full-light,1,0,0
+pl:q371818,Thirteen Factories,town,,SEAsia-1400-desktop-full-light,1,1,0
+pl:q38432,Huangguoshu Waterfall,region,,SEAsia-1400-desktop-full-light,1,0,0
+pl:q477137,Humen,strait,,SEAsia-1400-desktop-full-light,1,0,0
+pl:q644965,Mount Heng (Hunan),mountain,,SEAsia-1400-desktop-full-light,1,1,0
+pl:q83628,Erhai Lake,lake,,SEAsia-1400-desktop-full-light,1,0,0
+reg:1730073913,Annamite Range,range,,SEAsia-1400-desktop-full-light,2,0,0
+reg:1159104031,Shan Plateau,region,,SEAsia-1400-desktop-full-light,2,0,0
+reg:1159103791,Luzon,island,,SEAsia-1400-desktop-full-light,2,0,0
+reg:1159103579,Naga Hills,range,,SEAsia-1400-desktop-full-light,2,0,0
+river:1159112463,Hongshui,river,,SEAsia-1400-desktop-full-light,2,0,0
+river:1159114821,Yuan,river,,SEAsia-1400-desktop-full-light,2,0,0
+river:1159121077,Min,river,,SEAsia-1400-desktop-full-light,2,0,0
+pl:q7306648,Reed Flute Cave,site,,SEAsia-1400-desktop-full-light,0,1,0
+pl:q855228,Dali City,town,,SEAsia-1400-desktop-full-light,1,2,0
+reg:1159104027,Yunnan-Guizhou Plateau,region,,SEAsia-1400-desktop-map-light,1,0,0
+reg:1159103575,Dalou Mountains,range,,SEAsia-1400-desktop-map-light,1,0,0
+pl:q621247,Kawagarbo,mountain,,SEAsia-1400-phone-full-light,1,1,0
+river:1159112733,Jinsha,river,,SEAsia-1400-phone-map-light,1,0,0
+pl:q44112,"Cyrene, Libya",site,"[-630, None]",Sahel-1400-desktop-full-light,1,1,0
+pl:q189685,Abomey,city,,Sahel-1400-desktop-full-light,2,2,0
+pl:q526822,Murzuk,city,,Sahel-1400-desktop-full-light,1,1,0
+pl:q968662,Elmina,town,,Sahel-1400-desktop-full-light,2,2,0
+reg:1159104323,Congo Basin,region,,Sahel-1400-desktop-full-light,2,0,0
+sea:1159115791,Gulf of Guinea,gulf,,Sahel-1400-desktop-full-light,2,0,0
+river:1159120849,Congo,river,,Sahel-1400-desktop-full-light,3,0,0
+reg:1159103887,Ahag,range,,Sahel-1400-desktop-full-light,2,0,0
+river:1159112033,Benue,river,,Sahel-1400-desktop-full-light,2,0,0
+pl:q217043,Olduvai Gorge,site,,Sahel-1400-desktop-full-light,0,3,0
+pl:q672146,Laetoli,site,,Sahel-1400-desktop-full-light,0,3,0
+pl:q284780,Turpan Depression,region,,Samarkand-1400-desktop-full-light,1,0,0
+reg:1159103651,Taklamakan,region,,Samarkand-1400-desktop-full-light,1,0,0
+reg:1159104187,Kunlun Mountains,range,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1159104299,Tian Shan,range,,Samarkand-1400-desktop-full-light,2,0,0
+river:1159117631,Tarim,river,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1159103923,Tarbagatai Mountains,range,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1730072971,Kazakh Uplands,region,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1159103055,Karatau Mountains,range,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1159103069,Kopet Dag,range,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1159103287,Dasht-e Kavir,region,,Samarkand-1400-desktop-full-light,2,0,0
+river:1159114691,Yarkand,river,,Samarkand-1400-desktop-full-light,2,0,0
+reg:1159104093,Tarim Basin,region,,Samarkand-1400-desktop-map-light,1,0,0
+reg:1730072723,Alataw Mountains,range,,Samarkand-1400-desktop-map-light,1,0,0
+pl:q1741475,Kilwa Kisiwani,island,,Swahili-1400-desktop-full-light,2,0,0
+pl:q7296,Mount Kilimanjaro,mountain,,Swahili-1400-desktop-full-light,2,2,0
+lake:18,Malawi,lake,,Swahili-1400-desktop-full-light,4,0,0
+lake:17,Tanganyika,lake,,Swahili-1400-desktop-full-light,2,0,0
+lake:16,Victoria,lake,,Swahili-1400-desktop-full-light,2,0,0
+lake:166,Rukwa,lake,,Swahili-1400-desktop-full-light,2,0,0
+river:1159120477,Lualaba,river,,Swahili-1400-desktop-full-light,2,0,0
+reg:1159104019,Katanga plateau,region,,Swahili-1400-desktop-full-light,2,0,0
+river:1159127863,Kasai,river,,Swahili-1400-desktop-full-light,2,0,0
+reg:1159103263,Chalbi Desert,region,,Swahili-1400-desktop-full-light,2,0,0
+reg:1730072123,Maasai Steppe,region,,Swahili-1400-desktop-full-light,2,0,0
+reg:1159103293,Serengeti,region,,Swahili-1400-desktop-full-light,2,0,0
+river:1159116689,Ruvuma,river,,Swahili-1400-desktop-full-light,4,0,0
+river:1159116515,Tshuapa,river,,Swahili-1400-desktop-full-light,2,0,0
+river:1159121613,Lomami,river,,Swahili-1400-desktop-full-light,2,0,0
+river:1159122903,Rufiji,river,,Swahili-1400-desktop-full-light,4,0,0
+river:1159119211,Tana,river,,Swahili-1400-desktop-full-light,4,0,0
+river:1159114175,Semliki,river,,Swahili-1400-desktop-map-light,1,0,0
+river:1159123429,Aruwimi,river,,Swahili-1400-desktop-map-light,1,0,0
+river:1159121167,Ituri,river,,Swahili-1400-desktop-map-light,1,0,0
+river:1159119385,Pangani,river,,Swahili-1400-phone-full-light,2,0,0

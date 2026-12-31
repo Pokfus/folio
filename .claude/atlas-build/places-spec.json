@@ -1886,6 +1886,27 @@
    },
    "cards": 1
   },
+  "pl:q1147286": {
+   "name": "Tell Sabi Abyad",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q1147286",
+   "at": [
+    39.093,
+    36.504
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Tell Sabi Abyad",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Tell Sabi Abyad. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1147780": {
    "name": "Cithaeron",
    "kind": "range",
@@ -2772,6 +2793,29 @@
    },
    "cards": 2
   },
+  "pl:q12122293": {
+   "name": "Mezhyrich",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q12122293",
+   "at": [
+    31.427,
+    49.6326
+   ],
+   "within": "",
+   "aliases": [
+    "Mezhyrich Archaeoligical Site"
+   ],
+   "wiki": "",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Mezhyrich. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q4443227"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1217726": {
    "name": "Ngorongoro Conservation Area",
    "kind": "region",
@@ -3307,6 +3351,30 @@
     "km": 14.1
    },
    "cards": 1
+  },
+  "pl:q12582656": {
+   "name": "Gameunsa",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q12582656",
+   "at": [
+    129.4769,
+    35.7483
+   ],
+   "within": "",
+   "aliases": [
+    "Kamŭnsa"
+   ],
+   "wiki": "Kamŭnsa",
+   "manual": true,
+   "reason": "Gameunsa Temple Site for ko-228. KHS Historic Site 31 locates the temple at 129.47679 E 35.74820 N and National Treasure 112 locates its pagodas at 129.47701 E 35.74814 N.",
+   "evidence": {
+    "classes": [
+     "Q210272",
+     "Q1566035"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q12612": {
    "name": "Western United States",
@@ -5058,6 +5126,29 @@
     "via": "add-place"
    }
   },
+  "pl:q141633315": {
+   "name": "Dmanisi archaeological site",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q141633315",
+   "at": [
+    44.3449,
+    41.3372
+   ],
+   "within": "",
+   "aliases": [
+    "Dmanisi Paleolithic site"
+   ],
+   "wiki": "Dmanisi Paleolithic site",
+   "manual": true,
+   "reason": "The excavation areas on the promontory in Ferring et al., figure 1 (PMC3127884), lie about 12 km east of the town identified by Q261243. Use the site for wh-023 and its glossary entry.",
+   "evidence": {
+    "classes": [
+     "Q1081138"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1422037": {
    "name": "Middle Egypt",
    "kind": "region",
@@ -5829,6 +5920,30 @@
    "evidence": {
     "classes": [
      "Q46831"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q155726": {
+   "name": "Battle of Narva (1700)",
+   "kind": "site",
+   "sub": "battle",
+   "qid": "Q155726",
+   "at": [
+    28.18,
+    59.375
+   ],
+   "within": "",
+   "aliases": [
+    "Narva",
+    "Battle of Narva"
+   ],
+   "wiki": "Battle of Narva (1700)",
+   "manual": true,
+   "reason": "Battle of Narva in 1700 (ru-288), Wikidata Q155726 dated 30 November 1700",
+   "evidence": {
+    "classes": [
+     "Q178561"
     ],
     "via": "add-place"
    }
@@ -10072,6 +10187,28 @@
     "via": "add-place"
    }
   },
+  "pl:q2037692": {
+   "name": "Shivta",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2037692",
+   "at": [
+    34.63,
+    30.88
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Shivta",
+   "manual": true,
+   "reason": "The glossary term Shivta in the Negev.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q1814183"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2038886": {
    "name": "Abu Gorab",
    "kind": "site",
@@ -10137,6 +10274,52 @@
     ],
     "via": "add-place"
    }
+  },
+  "pl:q2047396": {
+   "name": "Palace of Nestor",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2047396",
+   "at": [
+    21.695,
+    37.0272
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Palace of Nestor",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q16560"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
+  "pl:q2070087": {
+   "name": "Heraion of Perachora",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2070087",
+   "at": [
+    22.8525,
+    38.0278
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Heraion of Perachora",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q1057440",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
   },
   "pl:q207118": {
    "name": "Roman Syria",
@@ -12004,6 +12187,48 @@
     "km": 0
    },
    "cards": 1
+  },
+  "pl:q234188": {
+   "name": "Battle of Sekigahara",
+   "kind": "site",
+   "sub": "battle",
+   "qid": "Q234188",
+   "at": [
+    136.4616,
+    35.3705
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Battle of Sekigahara",
+   "manual": true,
+   "reason": "Battle of Sekigahara, 21 October 1600. The battle card jp-406 needs a dated site for its Atlas mark.",
+   "evidence": {
+    "classes": [
+     "Q178561"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q2342280": {
+   "name": "Stellmoor",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2342280",
+   "at": [
+    10.2061,
+    53.643
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Stellmoor. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q2344806": {
    "name": "Hakata Bay",
@@ -14626,6 +14851,30 @@
     "via": "add-place"
    }
   },
+  "pl:q3117102": {
+   "name": "Grotte Mandrin",
+   "kind": "site",
+   "sub": "cave",
+   "qid": "Q3117102",
+   "at": [
+    4.7714,
+    44.4696
+   ],
+   "within": "",
+   "aliases": [
+    "Mandrin cave"
+   ],
+   "wiki": "Mandrin Cave",
+   "manual": true,
+   "reason": "The glossary term Grotte Mandrin.",
+   "evidence": {
+    "classes": [
+     "Q35509",
+     "Q1149405"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q3117121": {
    "name": "Bruniquel Cave",
    "kind": "site",
@@ -15627,6 +15876,28 @@
    },
    "cards": 2
   },
+  "pl:q3443476": {
+   "name": "Roussolakkos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q3443476",
+   "at": [
+    26.2756,
+    35.1953
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Roussolakkos",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q34638": {
    "name": "Arquà Petrarca",
    "kind": "town",
@@ -16112,6 +16383,29 @@
    },
    "cards": 1
   },
+  "pl:q3708916": {
+   "name": "Dipylon Gate",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q3708916",
+   "at": [
+    23.719,
+    37.9786
+   ],
+   "within": "",
+   "aliases": [
+    "Dipylon"
+   ],
+   "wiki": "Dipylon",
+   "manual": true,
+   "reason": "The glossary term Dipylon Gate in the Kerameikos, Athens.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q371818": {
    "name": "Thirteen Factories",
    "kind": "town",
@@ -16516,6 +16810,27 @@
    "evidence": {
     "classes": [
      "Q35509"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q3820171": {
+   "name": "Choga Mami",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q3820171",
+   "at": [
+    45.45,
+    33.8833
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Choga Mami",
+   "manual": true,
+   "reason": "The glossary term Choga Mami.",
+   "evidence": {
+    "classes": [
+     "Q839954"
     ],
     "via": "add-place"
    }
@@ -17291,6 +17606,30 @@
     "via": "add-place"
    }
   },
+  "pl:q4241204": {
+   "name": "Krisa",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q4241204",
+   "at": [
+    22.4639,
+    38.466
+   ],
+   "within": "",
+   "aliases": [
+    "Crisa"
+   ],
+   "wiki": "Crissa",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Krisa. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q15661340"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q42462": {
    "name": "York",
    "kind": "city",
@@ -17475,31 +17814,6 @@
     ],
     "via": "add-place"
    }
-  },
-  "pl:q430309": {
-   "name": "Đại Việt",
-   "kind": "region",
-   "sub": "",
-   "qid": "Q430309",
-   "at": [
-    105.84,
-    21.0375
-   ],
-   "within": "",
-   "aliases": [
-    "Dai Viet"
-   ],
-   "wiki": "Đại Việt",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q417175",
-     "Q3024240"
-    ],
-    "via": "label",
-    "km": 4.3
-   },
-   "cards": 1
   },
   "pl:q43105": {
    "name": "Mount Elbrus",
@@ -18725,6 +19039,27 @@
     "via": "add-place"
    }
   },
+  "pl:q492822": {
+   "name": "Hantan River",
+   "kind": "river",
+   "sub": "",
+   "qid": "Q492822",
+   "at": [
+    127.0108,
+    38.0047
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Hantan River",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Hantan River. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q4022"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q49364942": {
    "name": "Sagres",
    "kind": "town",
@@ -18778,6 +19113,27 @@
     "km": 1.7
    },
    "cards": 1
+  },
+  "pl:q495534": {
+   "name": "Imjin River",
+   "kind": "river",
+   "sub": "",
+   "qid": "Q495534",
+   "at": [
+    126.66,
+    37.79
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Imjin River",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Imjin River. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q4022"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q49693597": {
    "name": "Mesa Verde",
@@ -18848,6 +19204,29 @@
     "km": 0.6
    },
    "cards": 1
+  },
+  "pl:q499552": {
+   "name": "Zhoukoudian Peking Man Site",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q499552",
+   "at": [
+    115.9248,
+    39.689
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Zhoukoudian Peking Man Site",
+   "manual": true,
+   "reason": "wh-025 and wh-026 refer to the fossil site at Dragon Bone Hill, not the town Q13659137.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q10300916",
+     "Q12137573"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q501661": {
    "name": "Schleswig, Schleswig-Holstein",
@@ -19675,6 +20054,29 @@
     "via": "add-place"
    }
   },
+  "pl:q5597783": {
+   "name": "Grave Circle A",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q5597783",
+   "at": [
+    22.7564,
+    37.7306
+   ],
+   "within": "",
+   "aliases": [
+    "Grave Circle A, Mycenae"
+   ],
+   "wiki": "Grave Circle A, Mycenae",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Grave Circle A. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q173387"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q559801": {
    "name": "San Cristóbal, Cuba",
    "kind": "city",
@@ -20188,6 +20590,31 @@
     "km": 3.9
    },
    "cards": 1
+  },
+  "pl:q5849431": {
+   "name": "Daisenryō Kofun",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q5849431",
+   "at": [
+    135.4873,
+    34.5639
+   ],
+   "within": "",
+   "aliases": [
+    "Daisen Kofun"
+   ],
+   "wiki": "Daisen Kofun",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Daisenryō Kofun. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q1141225",
+     "Q11268718",
+     "Q17218816"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q58576": {
    "name": "Xingtai",
@@ -21022,6 +21449,28 @@
    },
    "cards": 1
   },
+  "pl:q619970": {
+   "name": "Ljubljana Marshes",
+   "kind": "region",
+   "sub": "",
+   "qid": "Q619970",
+   "at": [
+    14.4575,
+    46.0006
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Ljubljana Marsh",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Ljubljana Marshes. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q166735",
+     "Q473972"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q620864": {
    "name": "Cilicia",
    "kind": "region",
@@ -21284,6 +21733,27 @@
     "km": 0
    },
    "cards": 1
+  },
+  "pl:q6259": {
+   "name": "Pavia",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q6259",
+   "at": [
+    9.155,
+    45.1853
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Pavia",
+   "manual": true,
+   "reason": "Pavia in the glossary for wh-495",
+   "evidence": {
+    "classes": [
+     "Q747074"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q626031": {
    "name": "Esna",
@@ -21582,6 +22052,27 @@
    },
    "cards": 1
   },
+  "pl:q638763": {
+   "name": "Preseli Hills",
+   "kind": "range",
+   "sub": "",
+   "qid": "Q638763",
+   "at": [
+    -4.7736,
+    51.9467
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Preseli Mountains",
+   "manual": true,
+   "reason": "The glossary term Preseli Hills in Pembrokeshire.",
+   "evidence": {
+    "classes": [
+     "Q46831"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q6414": {
    "name": "Lake Garda",
    "kind": "lake",
@@ -21599,6 +22090,28 @@
    "evidence": {
     "classes": [
      "Q23397"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q64156": {
+   "name": "Arbon",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q64156",
+   "at": [
+    9.4333,
+    47.5167
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Arbon",
+   "manual": true,
+   "reason": "Arbon glossary term on Lake Constance, Swiss municipality and city (docs/glossary-atlas-windows.md)",
+   "evidence": {
+    "classes": [
+     "Q70208",
+     "Q54935504"
     ],
     "via": "add-place"
    }
@@ -21948,6 +22461,27 @@
     "via": "add-place"
    }
   },
+  "pl:q667920": {
+   "name": "Pavlov",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q667920",
+   "at": [
+    16.6723,
+    48.8742
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Pavlov (Břeclav District)",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Pavlov. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q5153359"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q670003": {
    "name": "Saint-Acheul",
    "kind": "town",
@@ -22110,6 +22644,29 @@
     "km": 1
    },
    "cards": 3
+  },
+  "pl:q68136": {
+   "name": "Sion",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q68136",
+   "at": [
+    7.3661,
+    46.2305
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Sion, Switzerland",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Sion. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q70208",
+     "Q14770218",
+     "Q54935504"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q6829": {
    "name": "Speyer",
@@ -23743,6 +24300,27 @@
    },
    "cards": 0
   },
+  "pl:q788080": {
+   "name": "Kommos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q788080",
+   "at": [
+    24.7608,
+    35.0133
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Kommos (Crete)",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Kommos. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q788556": {
    "name": "Ryurikovo Gorodishche",
    "kind": "site",
@@ -24410,6 +24988,29 @@
    },
    "cards": 1
   },
+  "pl:q841207": {
+   "name": "Heraion of Samos",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q841207",
+   "at": [
+    26.8856,
+    37.6719
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Heraion of Samos",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q1057440",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q841337": {
    "name": "Japanese archipelago",
    "kind": "island-group",
@@ -25032,6 +25633,28 @@
      "Q8502",
      "Q1640361",
      "Q2459045"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q926195": {
+   "name": "Kumma",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q926195",
+   "at": [
+    30.9667,
+    21.4667
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Kumma (Nubia)",
+   "manual": true,
+   "reason": "Glossary archaeology-001, Kumma. Identification and checks in .claude/gloss-reviews.json.",
+   "evidence": {
+    "classes": [
+     "Q57821",
+     "Q839954"
     ],
     "via": "add-place"
    }
@@ -26150,6 +26773,10 @@
   "pl:q751907": {
    "into": "city:1159149967",
    "reason": "Heian-kyō is the Heian-period name of Kyoto: one place, one set of cards (owner's decision e, 2026-10-17)"
+  },
+  "pl:q430309": {
+   "into": "pol:dai_viet_1800",
+   "reason": "The former region and the linked polity both identify Đại Việt (Q430309). Keep one registry entry for the same item, 1800 audit."
   }
  },
  "glossary": {
@@ -26159,28 +26786,20 @@
   "Blombos_Cave": "pl:q884971",
   "Cave_of_Altamira": "pl:q133575",
   "Chauvet_Cave": "pl:q374096",
-  "Dmanisi": "pl:q261243",
   "Doggerland": "pl:q1138308",
   "Fennoscandia": "pl:q604496",
   "Fertile_Crescent": "pl:q170526",
-  "Gona,_Ethiopia": "pl:q12314119",
   "Great_Britain": "reg:1159104133",
   "Hadar,_Ethiopia": "pl:q1567353",
   "Johannesburg": "city:1159151515",
   "Lake_Turkana": "pl:q182719",
-  "Lascaux": "pl:q172125",
   "Le_Moustier": "pl:q602572",
-  "Lomekwi": "pl:q19833854",
   "Near_East": "pl:q48214",
   "Olduvai_Gorge": "pl:q217043",
-  "Qafzeh_Cave": "pl:q2121357",
   "Sahara": "reg:1159104337",
-  "Saint-Acheul": "pl:q670003",
   "Siberia": "reg:1159104351",
   "Sicily": "pl:q1460",
-  "Skhul_Cave": "pl:q287341",
   "Sulawesi": "reg:1159103785",
-  "Sungir": "pl:q1779534",
   "Swabian_Jura": "pl:q159589",
   "Taung": "pl:q2096879"
  }

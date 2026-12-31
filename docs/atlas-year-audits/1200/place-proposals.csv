@@ -1,0 +1,9 @@
+id,name,kind,from,to,proposed_name,qid,source
+city:1159151595,Beijing,label,1199,1201,Zhongdu,Q956,"History_of_Beijing paragraph 35, Zhongdu for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393573036 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+city:1159151387,Hangzhou,label,1199,1201,Lin’an,Q4970,"Hangzhou paragraph 12, Lin’an for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393055524 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+city:1159151251,Hanoi,label,1199,1201,Thăng Long,Q1858,"Hanoi paragraph 2, Thăng Long for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393678179 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+city:1159146377,Trabzon,label,1199,1201,Trebizond,Q45301,"Trabzon paragraph 1, Trebizond for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1393670942 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+pl:q471765,Shangdu,label,1256,1263,Kaiping,Q471765,"Shangdu paragraph 3, Kaiping for the audited interval. https://en.wikipedia.org/w/index.php?oldid=1383773379 (Wikipedia contributors, CC BY-SA 4.0, checked 2026-12-28)."
+pl:q471765,Shangdu,date,1256,,,Q471765,"Shangdu p3, later bound of 1252–56 establishment range"
+pl:q62677,Karakorum,date,1220,,,Q62677,"Karakorum p5, traditional town start, not capital year"
+city:1159151561,Kabul,date,977,,,Q5838,"Kabul p19, already present by c. 977. Conservative display anchor"

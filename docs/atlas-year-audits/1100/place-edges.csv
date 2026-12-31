@@ -1,0 +1,4 @@
+id,name,kind,sub,at,qid,wiki,aliases,from,to,overrides,focal,source_code
+pl:q7342,Oświęcim,city,0,"[19.2214,50.0381]",7342,1,"[""Auschwitz"",""Auschwitz concentration camp""]",1101,,,[1101],
+pl:q9427,Timbuktu,city,0,"[-2.9994,16.7733]",9427,1,0,1100,,,"[1100,1101]",c
+city:1159149553,Ryazan,town,,"[39.72,54.62]",2746,1,0,1095,,,"[1099,1100,1101]",

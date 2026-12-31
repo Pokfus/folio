@@ -142,6 +142,44 @@ const PRESENT = new Date().getUTCFullYear();
       check(`${pk.name}: ${PRESENT}, it is marked`, shown(s));
     }
 
+    // Atlas 1200 and 1400. A stack must not bring a future site back into a medieval view.
+    for (const [id, start] of [["pl:q62677", 1220], ["pl:q471765", 1256],
+      ["pl:q1031547", 1945], ["pl:q83973", 1420], ["pl:q137975214", 1837], ["pl:q17487868", 1568]]) {
+      const row = prow.get(id);
+      check(id + " has its documented start", row?.years?.[0] === start);
+      for (const year of [start < 1400 ? 1200 : 1400, start - 1, start]) {
+        const scene = await view(page, year, row.at, 0.3);
+        const shown = scene.marks.some((m) => m.id === id || (m.members || []).includes(id)) ||
+          scene.labels.some((l) => l.id === id) || scene.keys.some((k) => k.id === id);
+        check(id + " in " + year + " follows the start even in a stack", scene.year === year && shown === (year >= start));
+      }
+    }
+
+    const lalibela = prow.get("pl:q207590");
+    const town = await view(page, 1699, lalibela.at, 0.3);
+    check("Lalibela is visible before the spurious 1700 start", town.year === 1699 &&
+      town.marks.some((m) => m.id === lalibela.id) && town.labels.some((l) => l.id === lalibela.id && l.text === "Lalibela"));
+
+    const seki = battles.find((b) => b.card === "jp-406");
+    check("Sekigahara has one 1600 site and neither company charter is a battle",
+      seki && seki.place === "pl:q234188" && seki.y0 === 1600 && seki.y1 === 1600 &&
+      !battles.some((b) => ["wh-676", "wh-677", "in-501"].includes(b.card)));
+    for (const y of [1599, 1600, 1601]) {
+      const scene = await view(page, y, [136.46, 35.37], 0.6);
+      const mark = scene.marks.find((m) => m.id === "btl:pl:q234188:1600");
+      check(y + " at Sekigahara, a saltire in 1600 only", scene.year === y && (y === 1600 ? mark && mark.shape === "cross" : !mark));
+    }
+    const ny = await view(page, 1600, [-74.01, 40.7], 0.34);
+    check("no New Amsterdam mark or name in 1600", !ny.marks.some((m) => m.id === "pl:q223308") &&
+      !ny.labels.some((l) => l.text === "New Amsterdam"));
+    const narva = battles.find((b) => b.card === "ru-288");
+    check("Narva resolves to the 1700 battle site", narva && narva.place === "pl:q155726" && narva.y0 === 1700 && narva.y1 === 1700);
+    for (const y of [1699, 1700, 1701]) {
+      const scene = await view(page, y, [28.18, 59.375], 0.6);
+      const mark = scene.marks.find((m) => m.id === "btl:pl:q155726:1700");
+      check(y + " at Narva, a saltire in 1700 only", scene.year === y && (y === 1700 ? mark && mark.shape === "cross" : !mark));
+    }
+
     console.log("\n\x1b[1m3  a battle in its year: " + PICK.name + ", " + PICK.y0 + "\x1b[0m");
     const Y = PICK.y0, bid = "btl:" + PICK.place + ":" + Y;
     s = await view(page, Y, BAT.at, 2);
@@ -191,6 +229,89 @@ const PRESENT = new Date().getUTCFullYear();
       }
     }
     check("no registry battle row is marked or named in a year that is not its own", !stray.length, regB.length + " rows × 3 years" + (stray.length ? ": " + stray.join("; ") : ""));
+
+    // The 1100 audit. Check the real history and dated name table, then the settled page.
+    const H = require("../atlas/atlas-format").read(fs.readFileSync(path.join(ROOT, "atlas/data/history.bin"))).header;
+    const active = (year, id) => H.steps.some(([e, a, z]) => H.entities[e].id === "pol:" + id && a <= year && year <= z);
+    for (const [id, first, last] of [
+      ["england", 1100, 1105], ["normandy", 1100, 1105], ["county_of_edessa", 1099, 1103],
+      ["valencia", 1099, 1101], ["leon_castile", 1099, 1101], ["liao_dynasty", 1094, 1110],
+      ["kingdom_of_dali", 1096, 1107], ["kingdom_of_polonnaruwa", 1094, 1109]
+    ]) {
+      check(id + " covers its 1100 interval and respects both gaps", active(first, id) && active(last, id) && !active(first - 1, id) && !active(last + 1, id));
+    }
+    const julianDay = (month, day, gregorian, year = 1100) => {
+      const a = Math.floor((14 - month) / 12), m = month + 12 * a - 3, y = year + 4800 - a;
+      return day + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) +
+        (gregorian ? -Math.floor(y / 100) + Math.floor(y / 400) - 32045 : -32083);
+    };
+    check("Julian leap day in 1100 precedes the seven-day offset", julianDay(1, 1, false) === julianDay(1, 7, true) &&
+      julianDay(2, 29, false) === julianDay(3, 7, true) && julianDay(3, 1, false) === julianDay(3, 8, true));
+    const cutoff = julianDay(12, 31, true);
+    check("Monday ends the Gregorian year before Christmas in the Julian calendar", cutoff % 7 === 0 &&
+      cutoff === julianDay(12, 24, false) && cutoff + 1 === julianDay(12, 25, false));
+    const seats = H.cities.filter((v) => v.from <= 1100 && v.to >= 1100);
+    check("Cairo remains a Fatimid seat and the Kaifeng place has no added seat", seats.some((v) => v.name === "Cairo" && v.entity === "pol:fatimid") &&
+      !seats.some((v) => v.entity === "pol:song" || v.entity === "pol:county_of_edessa"));
+    const nw = {};
+    new Function("window", fs.readFileSync(path.join(ROOT, "atlas/data/polity-names.js"), "utf8"))(nw);
+    const song = (y) => nw.ATLAS_POLITY_NAMES.names["pol:song"].find(([a, z]) => a <= y && y <= z)[2];
+    check("the Song name respects both dated transitions", song(1027) === "Northern Song" && song(1028) === "Northern Song dynasty" &&
+      song(1126) === "Northern Song dynasty" && song(1127) === "Southern Song");
+    await A(page, (c) => c.study.setMode("map"));
+    for (const [site, at, owner] of [
+      ["London", [-0.12574, 51.50853], "pol:england"], ["Rouen", [1.09932, 49.44313], "pol:normandy"],
+      ["Edessa", [38.79392, 37.16708], "pol:county_of_edessa"], ["Jerusalem", [35.21633, 31.76904], null],
+      ["Antioch", [36.15722, 36.20655], null], ["Valencia", [-0.72426, 39.86999], "pol:valencia"]
+    ]) {
+      await view(page, 1100, at, 0.6);
+      const result = await A(page, (c) => { const [w, h] = c.frame(); return c.probeAt(w / 2, h / 2); });
+      check(site + " ground in 1100", result.land && (result.state || null) === owner, JSON.stringify(result));
+    }
+    const canvas = await page.locator(".atlas2-canvas").boundingBox();
+    await page.mouse.click(canvas.x + canvas.width / 2, canvas.y + canvas.height / 2);
+    await page.waitForFunction(() => document.querySelector(".atlas2").__atlas2.card().open, null, { timeout: 5000 }).catch(() => {});
+    check("Valencia opens by pointer in Standard", await A(page, (c) => c.selectedId() === "pol:valencia" && c.card().id === "pol:valencia" && c.card().open));
+    await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
+    await view(page, 1100, [-0.72426, 39.86999], 0.6);
+    check("Valencia stays out of Personal", await A(page, (c) => !c.alive().some((v) => v.entity === "pol:valencia") && !c.study.tappable("pol:valencia")));
+
+    // The 1000 audit. The 990 source step returns on the same neutral series in 1199.
+    const leon = "pol:kingdom_of_leon", kingdom = H.entities.find((e) => e.id === leon);
+    const intervals = H.steps.filter(([e]) => H.entities[e].id === leon).map(([, a, b]) => [a, b]);
+    check("León has two disjoint runs, with the three later steps intact",
+      JSON.stringify(intervals) === JSON.stringify([[990, 1009], [1199, 1199], [1200, 1200], [1201, 1201]]), JSON.stringify(intervals));
+    check("León reuses the neutral item without a study link or a seat",
+      kingdom && kingdom.unlinked && !kingdom.cards.length && kingdom.qid === "Q175276" && !H.cities.some((v) => v.entity === leon));
+    check("León and Castile is a different state in 1100", active(1100, "leon_castile") && !active(1100, "kingdom_of_leon"));
+    const j = (m, d) => julianDay(m, d, false, 1000), g = (m, d) => julianDay(m, d, true, 1000);
+    check("1000 has a Julian leap day and the offset changes from five to six days",
+      j(1, 1) === g(1, 6) && j(2, 29) === g(3, 6) && j(3, 1) === g(3, 7) && j(12, 25) === g(12, 31));
+    await A(page, (c) => c.study.setMode("map"));
+    for (const year of [989, 990, 1009, 1010, 1000]) {
+      await view(page, year, [-5.57032, 42.60003], 1.15);
+      const here = await A(page, (c) => { const [w, h] = c.frame(); return c.probeAt(w / 2, h / 2); });
+      check("León ground at the source edge in " + year, here.land && (here.state || null) ===
+        (year >= 990 && year <= 1009 ? leon : null), JSON.stringify(here));
+    }
+    const input = page.locator(".atlas2-rail-year");
+    for (const value of ["0999", "1000", "1001", "999", "1000"]) {
+      await input.fill(value);
+      await input.press("Enter");
+      await page.waitForFunction((y) => document.querySelector(".atlas2").__atlas2.year() === y, Number(value), { timeout: 5000 }).catch(() => {});
+      check("the year rail accepts " + value, await A(page, (c) => c.year()) === Number(value));
+    }
+    await input.blur();
+    await view(page, 1000, [-5.57032, 42.60003], 1.15);
+    check("León has a title in Standard", await A(page, (c, id) => c.labelsLive().some((l) => l.p.id === id), leon));
+    const box = await page.locator(".atlas2-canvas").boundingBox();
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    await page.waitForFunction(() => document.querySelector(".atlas2").__atlas2.card().open, null, { timeout: 5000 }).catch(() => {});
+    check("León opens a named popup without a study card", await A(page, (c, id) => c.selectedId() === id && c.card().open &&
+      c.card().id === id && c.card().title === "Kingdom of León" && !document.querySelector(".atlas2-card .atlas2-study-card"), leon));
+    await A(page, (c) => { c.clearSelection(); c.study.setMode("personal"); });
+    await view(page, 1000, [-5.57032, 42.60003], 1.15);
+    check("León is absent in Personal", await A(page, (c, id) => !c.alive().some((v) => v.entity === id) && !c.study.tappable(id), leon));
 
     console.log("\n\x1b[1m6  the Personal Atlas, nothing studied\x1b[0m");
     await A(page, (c) => c.study.setMode("personal")); s = await view(page, Y, BAT.at, 2);

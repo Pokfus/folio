@@ -20,9 +20,9 @@ card whose date line does not carry its pinned figures.
 | a year under 1000 | `301 CE`, `c. 668 – 631 BCE` | `301`, `668–631 BC` | `cardYears` reads a bare first-millennium number only through the era |
 | an approximate range | `c. 1750 – 1470 BCE` | `c. 1750 – c. 1470 BCE` | a `c.` inside a range breaks the era's leftward carry |
 | a century | `c. 700 – 600 BCE` | `7th century BCE` | a century alone yields no sort year |
-| millions of years | `c. 3.2 Mya`, `c. 4.2 – 2 Mya` | `3,200,000 years ago` on the line | the compact notation `cardYears` parses; the unit is written once and carries left |
-| thousands of years | `c. 300,000 years ago` or `c. 45,000 BP` (calibrated) | `45 ka`, `45 kyr` | one form per card; `BP` means before 1950 and is used only where the source gives it |
-| a span across the BCE line | `c. 2.6 Mya – 9700 BCE` | | parsed, and reads as the period it is |
+| millions or billions of years | `c. 4.2 – 2 million years ago`, `c. 4.5 billion years ago` | `Mya`, `Bya`, `Gya` | the unit applies to both ends of a range |
+| thousands of years | `c. 300.000 years ago` or `c. 45,000 BP` (calibrated) | `45 kya` | `BP` means before 1950 and is used only where the source gives it |
+| a span across the BCE line | `c. 2.6 million years ago – 9700 BCE` | | each end carries its own unit |
 | a radiocarbon date | the calibrated figure the source gives, as BP or BCE | an uncalibrated figure as if calendar years | say "radiocarbon years" in prose if a source gives only uncalibrated |
 | a disputed date | two rows (`Dated` / `Also dated`), or in prose "X puts it…; Y puts it…" (X and Y an ancient writer, a museum, a method — never a modern scholar) | one figure chosen silently | the Greece rule |
 | a discovery | a `Found` row only on a fossil, site or find card, after the dates of the thing itself | a discovery year as the card's only date | a discovery year sorts the card into the 20th century |
@@ -226,7 +226,7 @@ Filled batch by batch, from the source each row names.
 | unification of Egypt: the process / the usual date | c. 3350 – 3050 BCE / c. 3100 BCE | Campagno; Egyptian Ministry (`wh-205`) |
 | hieroglyphs: Tomb U-j / last inscription / deciphered | c. 3320 BCE (itself the calibrated radiocarbon date; other scholars prefer c. 3200) / 394 CE / 1822 | Visible Language; Dreyer 2011 (`wh-206`) |
 | Rosetta Stone: decree / found | 27 March 196 BCE / July 1799 | Bevan 1927; Leclant 1999 (`wh-207`) |
-| papyrus: Hemaka roll / Merer's logbook | c. 2900 BCE, reign of Den, or up to two centuries earlier (corrected Dec 2026 from c. 3200, a passing remark in a pigment study) / c. 2600 BCE | Fournet 2021; Bausch et al. 2022; Tallet 2017 (`wh-208`) |
+| papyrus: Hemaka roll / Merer's logbook | c. 2900 BCE, reign of Den, or up to two centuries earlier (corrected Dec 2026 from c. 3200, a passing remark in a pigment study) / c. 2600 BCE, probably the year after Khufu’s 13th census | Kamrin 2015 on the blank roll, Fournet 2021 and Bausch et al. 2022 for the earlier estimate. Panegyres 2026 gives the approximate year for the logs and Tallet 2017 the relative date (`wh-208`). |
 | Step Pyramid of Djoser built | c. 2686 – 2667 BCE (Djoser's reign) | Egyptian Ministry (`wh-211`) |
 | Great Pyramid built | c. 2589 – 2566 BCE (Khufu's reign; other starts 2554 and later) | Egyptian Ministry (`wh-212`) |
 | Great Sphinx carved / Dream Stela | c. 2613 – 2494 BCE (Fourth Dynasty; usually given to Khafre, c. 2558 – 2532) / c. 1400 – 1390 BCE | Egyptian Ministry (`wh-213`) |
@@ -250,6 +250,7 @@ Filled batch by batch, from the source each row names.
 | Mohenjo-daro excavated | 1922 – 1931 | Marshall 1931 (`wh-233`) |
 | Indus script, first seal found | 1872 – 1873 | Farmer, Sproat and Witzel (`wh-234`) |
 | Dholavira occupied / excavated | c. 3000 – 1500 BCE (one account ends it c. 1700) / 1989 – 2005 | Prasad and Prabhakar (`wh-236`) |
+| Lothal excavated | 1955 – 1962. The survey was in 1954. Rao records the first trench in February 1955. | Rao, [Lothal I](https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/38), title page and pp. 21–22 (`wh-237`) |
 | Lothal founded / main town ends / late settlement | c. 2450 (excavator's estimate) / c. 1900 / c. 1900 – 1700 BCE, by pottery matched to radiocarbon-dated neighbours; Rao's own scheme of c. 2500 – 1000 BCE is superseded | Kanungo et al. 2025 (`wh-237`) |
 | Late Harappan phase | c. 1900 – 1300 BCE | Robbins Schug et al. (`wh-238`) |
 | steppe ancestry: in Central Asia / in South Asia | c. 2100 – 1700 / c. 2000 – 1500 BCE | Narasimhan et al. 2019 (`wh-239`) |
@@ -608,7 +609,7 @@ Filled batch by batch, from the source each row names.
 | Chaco Canyon: great houses built / regional centre / largely empty | c. 850 – 1150 / by c. 1050 / c. 1150 CE | Pinotti et al.; National Park Service; Lentz et al. (`wh-620`) |
 | Renaissance (by a common dating; both limits disputed) | c. 1300 – c. 1600 CE | Duke; Cox (`wh-621`) |
 | Italian city-states: communes form / Peace of Lodi / French invasion | from c. 1100 / 9 April 1454 / 1494 CE | Wickham; Zenobi; Shaw (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
-| Florence: florin / guild priors / Ciompi / republic ended | 1252 / from 1282 / summer 1378 / 1530 (siege), April 1532 (duchy) CE | Einaudi; Machiavelli; Fochesato and Bettarini; Byatt (`wh-623`) |
+| Florence: commune / first known consuls / florin / guild priors / Ciompi / republic ended | after Matilda’s death in 1115 / 1138 / 1252 / from June 1282 / summer 1378 / 1530 (siege), April 1532 (duchy) CE | Epstein, Treccani, Einaudi, Litchfield and Molho, Fochesato and Bettarini, Byatt (`wh-623`) |
 | House of Medici: bank / dominance and rule / Pazzi plot / dukes / Siena / grand duchy | 1397 – 1494 / 29 September 1434 – 1737 (broken 1494 – 1512, 1527 – 1530) / 26 April 1478 / from April 1532 / 17 April 1555 / from 1569 CE | Cassandro; Litchfield and Molho; Byatt; Giannini and Baratta; van Veen (`wh-624`) |
 | Renaissance humanism (usual dating) / Chrysoloras in Florence / school at Mantua | c. 1300 – c. 1600 / 1397 – 1400 / 1423 CE | Duke; Gazzini; Vittorino da Feltre entry (`wh-625`) |
 | Petrarch: lived / left the law / crowned / Ventoux letter | 20 July 1304 – 18 or 19 July 1374 / 1326 / 8 April 1341 / dated 26 April, read as 1336, written up in the 1350s CE | Università di Bologna; Robinson; Marcozzi; Mann; Silvano (`wh-626`) |
@@ -1229,7 +1230,7 @@ wh-233: 2600; 1900; 1922; 1931
 wh-234: 2600; 1900
 wh-235: 2600; 1900
 wh-236: 3000; 1500; 1989; 2005
-wh-237: 2450; 1700; 1954; 1962
+wh-237: 2450; 1700; 1955; 1962
 wh-238: 1900; 1300
 wh-239: 2100; 1700; 2000; 1500
 wh-240: 1500; 500; 1200
@@ -1608,7 +1609,7 @@ wh-619: 300; 850; 1150; 1180; 1280; 1300
 wh-620: 850; 1050; 1150; 650; 800
 wh-621: 1300; 1455; 1600
 wh-622: 1100; 1200; 1454; 1494
-wh-623: 1252; 1282; 1378; 1532
+wh-623: 1115; 1138; 1252; 1282; 1532
 wh-624: 1397; 1434; 1478; 1737
 wh-625: 1300; 1397; 1400; 1423; 1600
 wh-626: 1304; 1326; 1341; 1374

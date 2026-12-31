@@ -670,6 +670,29 @@ async function openGlossEditor(page, base) {
   check("...with the transform transition off while the fingers are on it", liveMid);
   check("...and lifting the fingers neither closes it nor undoes the zoom", (await ivOpen()) && (await ivScale()) === pinchScale, "scale " + (await ivScale()));
   check("the × is the way out", await vp.evaluate(() => { document.querySelector(".iv-close").click(); return !document.querySelector(".img-viewer"); }));
+
+  // About uses the same pan and zoom controls for the inline memory curve.
+  await vp.goto(base + "#mission");
+  const graph = vp.getByRole("button", { name: "Enlarge memory curve" });
+  await graph.click();
+  const curve = vp.locator("dialog.img-viewer .iv-curve");
+  await curve.waitFor();
+  const fit = await curve.evaluate((svg) => {
+    const viewer = svg.closest("dialog"), r = viewer.getBoundingClientRect();
+    const close = viewer.querySelector(".iv-close").getBoundingClientRect();
+    return r.width === innerWidth && r.height === innerHeight && close.top < 24 && close.right > innerWidth - 24 &&
+      svg.getBoundingClientRect().width > document.querySelector(".msn-curve svg").getBoundingClientRect().width;
+  });
+  check("the memory curve fills the viewer with Close at top right", fit);
+  await curve.tap();
+  await vp.waitForTimeout(300);
+  check("the enlarged curve zooms on a tap", await ivScale() > 1);
+  await vp.locator(".iv-close").click();
+  check("Close returns focus to the graph", !await ivOpen() && await graph.evaluate((b) => document.activeElement === b));
+  await graph.press("Enter");
+  await curve.waitFor();
+  await vp.keyboard.press("Escape");
+  check("the graph opens and closes from the keyboard", !await ivOpen());
   await touchCtx.close();
 
   /* ---------- 8. no console errors anywhere in the above ---------- */

@@ -165,6 +165,7 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     labels: [...document.querySelectorAll('[data-apanel="stats"] .section-label')].map((l) => l.textContent.trim()).join("|"),
   }));
   check("Statistics shows its panel and draws it", t1.shown === "stats" && t1.sel === "true" && t1.heat, JSON.stringify(t1));
+  check("the empty showcase stays visible on Statistics", await page.locator("#showcase [data-arslot]:visible").count() === 4);
   check("…with Progress by deck and Suspended cards folded shut, each under one name", /^Progress by deck \(\d+\):false\|Suspended cards \(\d+\):false$/.test(t1.folds) && !/progress by deck|suspended/i.test(t1.labels), JSON.stringify(t1));
   // …and the glossary meter is a link on your OWN record
   check("the glossary meter links to the discovered list", await page.evaluate(() => !!document.querySelector('[data-exgo="glossary"]')));
@@ -210,16 +211,51 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     const s = JSON.parse(localStorage.getItem("folio_v1"));
     const ids = (window.ARTEFACTS || []).slice(0, 2).map((a) => a.id);
     s.artefacts = {}; ids.forEach((id, i) => { s.artefacts[id] = Date.now() - i * 1000; });
+    s.showcase = ids.slice(0, 1);
     localStorage.setItem("folio_v1", JSON.stringify(s));
+    history.replaceState(null, "", "#home");
     return ids;
   });
-  await page.reload({ waitUntil: "load" });
-  await page.waitForTimeout(2200);
+  // On phones the app skips idle preloading. Let the account render before the picture data arrives.
+  await page.setViewportSize({ width: 390, height: 844 });
+  let release;
+  const held = new Promise((resolve) => { release = resolve; });
+  await page.route((url) => url.pathname === "/artefacts-extra.js", async (route) => { await held; await route.continue(); });
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForTimeout(2200);   // finish sign-in on Home so it cannot redraw the account
+  await page.evaluate(() => { location.hash = "account"; });
+  await page.waitForSelector("#showcase [data-artefact] .ar-noimg");
+  check("the showcase omits the pinning note", !await page.locator("#showcase .ar-note").count());
+  release();
+  const picture = page.locator("#showcase [data-artefact] img.ar-img");
+  check("a pinned picture loads without reopening the account", await picture.evaluate(async (img, id) => {
+    await img.decode();
+    return img.naturalWidth > 0 && img.getAttribute("src") === "artefacts/" + id + ".webp";
+  }, owned[0], { timeout: 5000 }).catch(() => false));
   /* The button reads "See Reliquary" since Aug 2026 and the COUNT moved into its title — the label names
      the place it opens, which a reader can act on, where a bare figure named only a quantity. So the count
      is read off the title; asserting it in the text would be pinning the label the button no longer has. */
   const all = (await page.evaluate(() => { const b = document.querySelector("#showcase [data-arall]"); return b && { text: b.textContent.trim(), title: b.getAttribute("title") || "" }; })) || {};
   check("…and a collection of two carries one", /\b2 artefacts\b/.test(all.title || ""), JSON.stringify(all) + " (" + owned.join(", ") + ")");
+  for (const width of [320, 390, 1440]) {
+    await page.setViewportSize({ width, height: 950 });
+    const row = await page.evaluate(() => {
+      const slots = [...document.querySelectorAll("#showcase .ar-tile")];
+      const stats = document.querySelector("#showcase + .ph-stats");
+      return stats && document.querySelector("#showcase").getBoundingClientRect().bottom <= stats.getBoundingClientRect().top && slots.length === 4 &&
+        slots.every((s) => s.offsetWidth && s.offsetTop === slots[0].offsetTop && s.scrollWidth <= s.clientWidth + 1);
+    });
+    check("four showcase slots fit in one row above the six figures at " + width + "px", row);
+    const labels = await page.locator("#showcase .ar-tname, #showcase .ar-trar").evaluateAll((els) => els.map((el) => getComputedStyle(el).textAlign));
+    check("the pinned artefact's title and rarity are centred at " + width + "px", labels.length === 2 && labels.every((align) => align === "center"));
+  }
+  await page.locator("#showcase [data-artefact]").click();
+  const pin = page.locator("#arPin");
+  await pin.click();
+  check("removing an artefact restores Display on profile", await pin.textContent() === "Display on profile" && await page.locator("#showcase [data-arslot]").count() === 4);
+  await pin.click();
+  check("displaying it again fills a slot", await pin.textContent() === "Remove from profile" && await page.locator("#showcase [data-artefact]").count() === 1);
+  await page.locator(".artefact-pop .ar-close").click();
   await page.evaluate(() => document.querySelector("#showcase [data-arall]").click());
   await page.waitForTimeout(400);
   /* IT ROUTES NOW RATHER THAN RAISING AN OVERLAY (Aug 2026, on request: "the Reliquary should be its own
@@ -236,6 +272,9 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
   }));
   check("…which goes to the Reliquary's own page", coll.hash === "#reliquary" && coll.tiles === 2, JSON.stringify(coll));
   check("…headed as such, with no overlay left over it", /reliquary/i.test(coll.head) && !coll.overlay, JSON.stringify(coll));
+  await page.locator('#rqGrid [data-artefact="' + owned[1] + '"]').click();
+  check("an undisplayed artefact offers Display on profile", await pin.textContent() === "Display on profile");
+  await page.locator(".artefact-pop .ar-close").click();
   await page.evaluate(() => { location.hash = "account"; });
   await page.waitForTimeout(600);
   check("…and going back leaves nothing behind", await page.evaluate(() => !document.querySelector(".ar-collwin") && !!document.querySelector("#showcase")));

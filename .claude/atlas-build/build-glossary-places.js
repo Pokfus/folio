@@ -36,6 +36,8 @@
     (2026-11-28) The input's `reviewed` table — slug → registry id — gives a pin and a window to a term tagged a place whose title or alias names a registry row, each pair read by hand
    (docs/glossary-atlas-windows.md §0 "The reviewed table"); it still obeys THE RULE (a term whose tags stop making it a location is left out and listed).
    A term the cards place by a locator COORDINATE only (no registry row; every such card within 25 km) gets a window at that coordinate, kind "coord", and no pin.
+   A point supported by a specific citation in the term itself (citedWindows) can supply a coordinate window when no pin
+   or card locator fits. It cannot change a registry row or create a pin. As with a card locator, attribution is in the reader.
    NOTHING IS GUESSED: a term whose cards disagree (two rows named for it farther than 25 km apart, or coordinates that disagree) is left out and listed.
 
    A pure function of glossary.js (keys, tags, aliases), the cards (data.js + data-extra/, through card-io.js: answers, locators, places), the input file, places-spec.json, the registry, card-faces.js and history.bin —
@@ -95,11 +97,12 @@ function tableOf({ points, countries, resolved, reg, fold, isDeckKey }) {
 
 /* pure: the cards' joins (2026-10-23). For every term that is a location: the registry row named for it on a card it answers (or whose locator it names), else those cards' one locator coordinate.
    `terms` is { slug: { tags, aliases } }; `cards` the merged light+heavy cards; returns { ids: slug → registry id (never an entity for a place term), coords: slug → [lon, lat], left: [{ slug, via, why }] } */
-function joinCards({ terms, cards, reg, fold, pinned }) {
+function joinCards({ terms, cards, reg, fold, pinned, noCardCoordinates = {}, noCardLocations = {} }) {
   const ids = {}, coords = {}, left = [];
   const byAnswer = new Map(), byLoc = new Map();
   for (const c of cards || []) {
-    const a = fold(strip(c.answerText || c.answer || "")); if (a) { if (!byAnswer.has(a)) byAnswer.set(a, []); byAnswer.get(a).push(c); }
+    // A nearby landmark (e.g. Thebes for Nebamun's lost tomb) locates only itself.
+    const a = fold(strip(c.answerText || c.answer || "")); if (a && !c.locator?.contextOnly) { if (!byAnswer.has(a)) byAnswer.set(a, []); byAnswer.get(a).push(c); }
     if (c.locator && c.locator.name) { const n = fold(c.locator.name); if (!byLoc.has(n)) byLoc.set(n, []); byLoc.get(n).push(c); }
   }
   for (const slug of Object.keys(terms).sort()) {
@@ -108,6 +111,11 @@ function joinCards({ terms, cards, reg, fold, pinned }) {
     const surfaces = new Set([slugTitle(slug)].concat(terms[slug].aliases || []).map(fold).filter(Boolean));
     const cs = new Set(); for (const s of surfaces) { for (const c of byAnswer.get(s) || []) cs.add(c); for (const c of byLoc.get(s) || []) cs.add(c); }
     if (!cs.size) continue;
+    // A card can also name a registry row for the wrong site. Explicit pins still win.
+    if (Object.hasOwn(noCardLocations, slug)) {
+      left.push({ slug, via: "cards", why: noCardLocations[slug] });
+      continue;
+    }
     const named = new Map();
     for (const c of cs) for (const id of c.places || []) {
       const r = reg.rows.get(id); if (!r) continue;
@@ -131,6 +139,12 @@ function joinCards({ terms, cards, reg, fold, pinned }) {
     if (cls !== "place") continue;   // a state or a people with no face gets no window
     const locs = []; for (const c of cs) if (c.locator && Array.isArray(c.locator.at) && c.locator.at.length === 2) locs.push(c.locator.at);
     if (!locs.length) continue;
+    // A card can locate the surrounding town even when the site itself is uncertain.
+    // Reviewed exclusions apply only to this fallback, after named registry matches.
+    if (Object.hasOwn(noCardCoordinates, slug)) {
+      left.push({ slug, via: "cards", why: noCardCoordinates[slug] });
+      continue;
+    }
     if (locs.every((p) => km(p, locs[0]) < NEAR_KM)) coords[slug] = [locs[0][0], locs[0][1]];
     else left.push({ slug, via: "cards", why: "the cards' locators disagree by more than " + NEAR_KM + " km" });
   }
@@ -199,6 +213,20 @@ function windowsOf({ ids, coords, reg, faces, extent }) {
   return { windows: out, left };
 }
 
+/* Individual site coordinates from the glossary's own notes. Keep the published precision for small sites.
+   Fail on a lost reference, a conflicting pin or a new card join rather than silently moving the window. */
+function addCitedWindows(windows, entries, tags, sources) {
+  for (const [slug, { at, source }] of Object.entries(entries || {})) {
+    if (Object.hasOwn(windows, slug) || locationClass(tags[slug]) !== "place")
+      throw new Error("Conflicting or ineligible cited window: " + slug);
+    if (!Array.isArray(at) || at.length !== 2 || !at.every(Number.isFinite) || Math.abs(at[0]) > 180 || Math.abs(at[1]) > 90)
+      throw new Error("Invalid cited coordinates: " + slug);
+    if (!/^https:\/\//.test(source) || !(sources[slug] || []).some(note => note.includes(source + ". ")))
+      throw new Error("Missing glossary citation for window: " + slug);
+    windows[slug] = [...at, "coord", 0, 0, 0];
+  }
+}
+
 function render(ids, windows) {
   windows = windows || {};
   const digest = crypto.createHash("sha256").update(JSON.stringify([ids, windows])).digest("hex").slice(0, 16);
@@ -210,10 +238,10 @@ function render(ids, windows) {
     "/* atlas/data/glossary-places.js — GENERATED by .claude/atlas-build/build-glossary-places.js (docs/atlas-v2-design.md §2.8, §7\n" +
     "   \"Phase 3c — as built\"; docs/glossary-atlas-windows.md). Do not edit. `ids`: which glossary terms the popup's \"show on the Atlas\" button can open\n" +
     "   on #map (term slug → registry id). `windows` (format 2, 2026-10-23): the popup's own Atlas window per term — [lon, lat, kind, face, year, zoom]: the\n" +
-    "   centre, the registry kind (\"coord\" for a card locator's coordinate), the face to tint (a country's or province's registry id, or a history.bin entity),\n" +
+    "   centre, the registry kind (\"coord\" for a cited point or card locator), the face to tint (a country's or province's registry id, or a history.bin entity),\n" +
     "   the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],\n" +
     "   which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas\n" +
-    "   (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */\n" +
+    "   (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */\n" +
     "window.ATLAS_GLOSSARY_PLACES = " + head.slice(0, -1) + ",\"ids\":{\n" + keys.map((k) => JSON.stringify(k) + ":" + JSON.stringify(ids[k])).join(",\n") + "\n},\"windows\":{\n" +
     wkeys.map((k) => JSON.stringify(k) + ":" + JSON.stringify(windows[k])).join(",\n") + "\n}};\n";
 }
@@ -238,7 +266,8 @@ function build(opts) {
     else if (!locationClass(terms[slug].tags)) T.left.push({ slug, via: "reviewed", why: "its tags no longer make it a location" });
     else V[slug] = id;
   }
-  const J = joinCards({ terms, cards: Array.isArray(cards) ? cards : cards.cards || [], reg, fold: R.fold, pinned: Object.assign({}, V, T.ids) });
+  const J = joinCards({ terms, cards: Array.isArray(cards) ? cards : cards.cards || [], reg, fold: R.fold,
+    pinned: Object.assign({}, V, T.ids), noCardCoordinates: w.noCardCoordinates, noCardLocations: w.noCardLocations });
   const ids = Object.assign({}, T.ids);
   for (const k of Object.keys(J.ids)) if (!ENTITY_KINDS.includes(reg.rows.get(J.ids[k]).kind)) ids[k] = J.ids[k];   // a polity is a window, never a pin
   for (const k of Object.keys(V)) if (!ids[k] && !ENTITY_KINDS.includes(reg.rows.get(V[k]).kind)) ids[k] = V[k];
@@ -249,6 +278,7 @@ function build(opts) {
   const HT = F.read(new Uint8Array(fs.readFileSync(path.join(ROOT, "atlas", "data", "history.bin"))));
   const cache = new Map(); const extent = (id) => { if (!cache.has(id)) cache.set(id, entityExtent(HT, id)); return cache.get(id); };
   const Wn = windowsOf({ ids: allIds, coords: J.coords, reg, faces: cfw.ATLAS_CARD_FACES && cfw.ATLAS_CARD_FACES.layers, extent });
+  addCitedWindows(Wn.windows, w.citedWindows, GW.GLOSSARY_TAGS, GW.GLOSSARY_SOURCES);
   const body = render(ids, Wn.windows);
   const left = T.left.concat(J.left, Wn.left);
   const wk = Object.keys(Wn.windows);
@@ -264,7 +294,7 @@ function build(opts) {
   }
   return { ok: true, table, body };
 }
-module.exports = { build, tableOf, joinCards, entityExtent, windowsOf, locationClass, render, TARGET, PLACE_TAGS, GROUP_TAGS, EXCLUDE_TAGS };
+module.exports = { build, tableOf, addCitedWindows, joinCards, entityExtent, windowsOf, locationClass, render, TARGET, PLACE_TAGS, GROUP_TAGS, EXCLUDE_TAGS };
 if (require.main === module) {
   const argv = process.argv.slice(2);
   try {

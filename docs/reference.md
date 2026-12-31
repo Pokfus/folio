@@ -417,15 +417,10 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `check-claims.js` measures figures, and this was prose. **So the answer is a command rather than a
   sentence: `node .claude/check-reach.js`.**
 - `docs/glossary-citation-plan.md` — the batch plan for **citing the glossary**, the sibling of
-  the card plan above. The bar is **at least 2 citations per term** (a description is three sentences, where
-  a card's abstract is ten), and the acceptable sources are academic, museum, government or reputable
-  NGO/IGO — **plus, since 2026-08-03 and on request, an encyclopedia that cites its own sources**, tested
-  per article rather than per publisher (see N9's finding in that file: most do not).
-  **THE GLOSSARY CITATION PASS IS COMPLETE: EVERY term is cited and at the bar**, with in-text markers
-  (batches G1–G11, P1–P7, C0–C12, D1–D3, N1–N10). **Run `node .claude/gloss-source-audit.js` for the
-  count rather than quoting one here** — it was 401 when the pass closed and the glossary is now more
-  than four times that, and the claim still holds because a NEW term ships cited rather than joining a
-  backlog. That is the rule doing the work, not the pass.
+  the card plan above. The current bar is **three or more distinct verified works per term**, a majority open.
+  A description has three to five sentences, each cited. Use academic, museum, government or reputable
+  NGO/IGO sources, or an encyclopedia article with its own references. The original pass used a lower
+  minimum. See `docs/glossary-audit.md` for current reviews and period checks.
   **📖 `docs/glossary-citation-plan.md` — READ BEFORE OPENING A CITATION BATCH ON THE GLOSSARY, AND
   BEFORE ASSUMING A HOST IS SHUT.** The batch account of G1–G11, P1–P7, C0–C12, D1–D3 and N1–N10 — the
   Phase 3 two-fetch recipe, what each batch corrected and why, and every measured host reachability
@@ -452,9 +447,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   as for a card, and `gloss-source-audit.js` reports both standing. The marker-parity warning
   `add-lang.js` used to give is moot — there are no translations left to differ.) It also records which
   scholarly and official hosts were **reachable from this sandbox on 2026-08-01**, measured rather than
-  assumed. **Batch G0 (tooling) has shipped**: `GLOSS_SRC_TARGET = 2` sits beside `SRC_TARGET` in app.js and
+  assumed. **Batch G0 (tooling) has shipped**: `GLOSS_SRC_TARGET = 3` sits beside `SRC_TARGET` in app.js and
   is sliced out of it by text by `.claude/gloss-source-audit.js` (the mirror of `source-audit.js`, plus a
-  `--tag=` filter and two checks a two-source list makes easy to fail — not-majority-open, and a citation
+  `--tag=` filter and two checks a short list makes easy to fail — not-majority-open, and a citation
   with no access label) and by `add-sources.js`, which now warns a short term and reports glossary coverage
   against the bar. The **admin glossary list carries a coverage chip** like the card list, in two states
   rather than three (no `sourcesBlocked` on a term) and never on a deck term. Not part of the site.
@@ -1028,10 +1023,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Greece. **The plan's claim that NOT ONE matched was wrong by one, and the exception is the useful
   half**: `Seoul` was already a cited term, so `ko-010` reuses it — **the pairing rule is satisfied by a
   term that already exists, and `add-glossary.js` overwrites in silence, so CHECK before running it.**
-  The next card to write is the lowest `ko-NNN` not yet in `data.js`; the index table under "THE SIXTEEN
-  PLANNED COLLECTIONS" is the lookup. **`ko-001` to `ko-100` have shipped** (Sep 2026) — the whole of
-  `ko-early`, and the opening of `ko-tk` — so the collection is live and its 38 empty decks are
-  coming-soon automatically, `isComingSoon` being true for a node holding no card.
+  **All 1,000 planned Korea cards are written** (Dec 2026). The 43 leaf decks end with religion,
+  art, literature and performance, and daily life.
   **📖 `docs/korea-card-plan.md` — READ BEFORE WRITING A `ko-` CARD.** Besides the plan itself it carries
   the batch account of `ko-001`–`ko-100`: which sources carried each batch, the open hosts found and the
   ones that are shut, the four distinct routes to a wrong sort year, and the content decisions — the
@@ -2975,22 +2968,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
 - `docs/card-glossary-pairing.md` — the rule that **a new card ships with a glossary entry for its own answer term**,
   and the backfill plan for the 77 of 119 shipped cards that have none. Its P9/P10 (the ten Ancient Greece terms) come
   first. Not part of the site.
-- `docs/glossary-length-plan.md` — **every glossary description at 100 words (±10%)**, on request (Aug 2026): the
-  bar, the measured baseline, the eleven batches, the per-term workflow and the batch log. **L0 (the tooling)
-  L1–L10 and the L-audit have ALL SHIPPED — **THE PASS IS COMPLETE: EVERY term is inside the bar, and
-  every kind of term is 0 outside it.** It closed at 477 of 477, over the 197 countries, L5's caves,
-  type sites, continents, oceans and regions, L6's people (the 45 US presidents plus nine antiquarians,
-  archaeologists and a poet), L7's periods and stone industries, L8's taxa, fossils and animals, L9's
-  tools, artworks, cultures and peoples, and L10's concepts with the four singleton kinds.
+- `docs/glossary-length-plan.md` — **100–120 rendered words per glossary description**. The first
+  length pass closed at 477 terms under the previous range. See `docs/glossary-audit.md` for current coverage.
   **`node .claude/gloss-length.js` is the measure and the place to read the figures** — the count, the
   mean and the range — rather than quoting any of them here, with `--over` / `--under` / `--tag=<kind>`
-  / `--list`. **What keeps it true is the rule, not the
-  measure**: a new term ships at 90–110 words, three sentences, cited at the bar, exactly as it ships with its
-  citations — so **re-run `gloss-length.js` after `add-sources.js` and after `add-glossary.js`**, since both
-  write prose and neither measures it. Three things the bar does not
-  change and which the pass must not quietly relax: still exactly three sentences, still impartial and
-  self-contained, and **still no claim past what the citations carry** — a term padded to length is the one way
-  this pass can do real damage. Two rules L1 established and the later batches should just apply:
+  / `--list`. Keep each entry impartial, self-contained and supported throughout, with three to five
+  sentences. Re-run the measure after editing prose through `add-sources.js` or `add-glossary.js`.
+  Two rules from the original pass still apply. In counting the prose,
   **an imperial conversion does not count** (`gloss-length.js` strips it, exactly as `add-card.js` does — the
   measure counted them at first, which held the glossary to a tighter prose budget than the cards for no reason
   but its subject matter), and **the border list is the first thing to cut** on a country term, worth 9–13 words
@@ -4655,8 +4639,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     for meeting something they had earned, and the exploration meter counted it twice over.
   · **THE DAILY QUOTE'S AUTHOR AND WORK ARE GLOSSARY TERMS** (`wireDailyQuote`). Auto-linked on the
     figcaption's own `.dq-live` spans after the flip has settled, English only (`uiLang() === "en"`,
-    the surfaces being English), and the flip handler returns early on a press that landed inside a
-    `.ttip` — without that, reaching for the definition turns the quotation into Greek.
+    the surfaces being English). The translate button sits beside the author so a tap on a
+    `.ttip` opens the definition and leaves the language unchanged.
     **EVERY QUOTE, NOT ONLY A FLIPPING ONE** (Dec 2026, on request): the linking block sat after
     `wireDailyQuote`'s no-flip return, so the 23 quotes with no `o` linked nothing; it now runs first. A quote's
     `g` may write `"src:<surface>"` to hand-link the surface's first appearance in the SOURCE line (Zhuangzi |
@@ -4776,13 +4760,12 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     round-robin, each subdeck a day behind the last**, so a two-way deck asks the reverse the NEXT day rather
     than a second later. **Except Ordered on Folio's own collections (Oct 2026, on request), which is FRONT TO
     BACK** — one subdeck finished before the next; community and language decks keep the robin under every order.
-  · **THE COMPLETION SCREEN'S "CONTINUE WITH" IS THE NEXT ROW ON SCREEN, DRAWN AS THAT ROW** (Oct 2026, on
-    request; `adRowOrder` is rewritten by `adSyncFold` from the rows not folded away, `nextStudyRows` skips the
-    row just left, skipped rows, rows with no work and rows `adDay` marks done — and returns EVERY row left,
-    all of which the completion screen stacks (Oct 2026, on request; `nextStudyRow` is its head) — and `adRowBannerHTML` draws
-    each with the home list's own helpers — `adCounts`, `adDay`, `adIcon`, `adProg`, `hueStyle`, now at
-    module level above `PAGES.home`). A deck inside a folded collection is never offered; unfold it on the home
-    page and it is. The three buttons above it are an equal-column grid (`.sc-actions`).
+  · **The completion screen** shares Home's `activeDeckRowsHTML` and `wireDeckFolds` for Continue with.
+    `nextStudyRows` filters the list to unfinished rows. Keep studying opens the next visible row after
+    the subject just studied (`nextStudyRow`, wrapping once). `subjectToday` totals the subject's answers
+    across visits using each card's `dayStats` for the day of `last`. `sessionProgHTML` and `progressRow`
+    draw today's gains, the subject ring and one bar per deck studied. See `docs/daily-study.md` and
+    `.claude/test-review-decks.js` section 22.
   · **AN UNFOLDED COLLECTION IS ONE TIGHT BLOCK AT EVERY WIDTH** (Oct 2026, on request — a phone first, then
     "this should also be the case on desktop and tablet"): `adSyncFold` marks visible rows `dk-att` (depth > 0,
     joined to the row above) and `dk-cont` (the block continues below); the CSS is by `.review-group
@@ -5005,12 +4988,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     COLLECTIONS PAGE HAS TO PRESS THROUGH THIS** — `#opSkip`, guarded so it is a no-op if the page stops
     asking — **and a check that counts what it found should assert that it found ANY**, one suite having
     reported "checked 0 links" as a pass.
-  · **`deckAttempt` — ANSWER BEFORE REVEALING.** A policy (in `DECK_OPT_INHERIT`) with a global default in
-    Settings, **off by default**. **ONE guard, in `showAnswer`, keyed on `fromReader`** — the button, Enter
-    and Space all go through it, and the restore path that re-opens an already-revealed card after a reload
-    must never be refused. **The escape hatch is not optional**: "I don't know" reveals and rings Again
-    without submitting it. It never focuses the blank. `syncAttempt` is declared ABOVE the phrasing cycler
-    and assigned below it, the cycler replacing the question element and every `.blank-input` in it.
+  · **Revealing cards** always works without a guess. A wrong choice highlights Again
+    and leaves the grade to the reader. Older settings cannot block `showAnswer`.
   · **`elabPromptHTML` — THE THINK-IT-THROUGH SECTION, ON EVERY CARD: THREE QUESTIONS WITH THEIR ANSWERS
     BEHIND CHEVRONS** — elaborative interrogation (`card.why`) and nothing else. **The one-per-session
     budget is GONE (Sep 2026, on request: "always visible on the card, not just when first seen")** — a
@@ -5087,7 +5066,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     difficulty is just a worse website.
   · **Guarded by `.claude/test-learning.js`** (sections 1–5 need no browser). **Re-run after touching
     `CRIT_DAYS` / `critMark` / `critDays` / `critPipsHTML` / `critLearnedCount` / `byDue` / `warmUpFirst` /
-    `WARMUP_N` / `robinOrder` / `studyOrder` / `DECK_ORDERS` / `deckAttempt` / `PAGES.order` /
+    `WARMUP_N` / `robinOrder` / `studyOrder` / `DECK_ORDERS` / `PAGES.order` /
     `orderAskEntry` / `setOrderPicked` /
     `nearMiss` / `editDistanceLE1` / `sortByDifficulty` / `elabPromptHTML` /
     `wireElabPrompt` / `cardWhy` / `cardFirstSentence` / `openCardPeek` / `cardLeadsTo` /
@@ -5132,8 +5111,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     **It is checked at the GRADE, never on the tick**: a session that closed itself while the reader was
     reading an answer would be a feature that takes work away. Session-scoped and not in `S`, and it rides
     in the `STUDY_KEY` record so a reload keeps it.
-  · **RECALL IN FULL** (`deckRecall` / `setDeckRecall` / `.freerecall` / `.fr-said`), a POLICY beside
-    `deckAttempt` in `DECK_OPT_INHERIT`, off by default. **WHAT IS WRITTEN IS SHOWN BESIDE THE ANSWER AND
+  · **RECALL IN FULL** (`deckRecall` / `.freerecall` / `.fr-said`) is an optional site-wide setting.
+    It defaults to off. **WHAT IS WRITTEN IS SHOWN BESIDE THE ANSWER AND
     THEN THROWN AWAY** — a matcher over free prose would mark a right answer wrong, which is the one
     failure that would stop a reader writing — and **the box is removed at the reveal**, since leaving an
     editable copy invites improving a recall after seeing the answer.
@@ -5261,14 +5240,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   from 206px to 150px to match.
 - **Suspend sits beside Flag in the study bar** before and after reveal, except during cram. The grade bar has no help button or fold control. See
   `docs/study-page.md`. **📖 `docs/study-page.md` — READ BEFORE CHANGING THE GRADE BAR, THE UNDO OR THE GLOSS POPUP.**
-- **Undo is repeated INSIDE the grade bar on a phone** (`#undoGradeBar`, `.gb-undo` — Aug 2026, on request).
-  The study bar's `#undoGrade` sits at the top of a card that runs several screens, so on a phone the one way
-  back from a misclicked grade was scrolled off screen at exactly the moment it was wanted. The grade bar's copy
-  spans the row beneath the grades. Both copies are needed because the grade
-  bar only exists once the answer is revealed, and the study bar's copy still has to be there before that;
-  `body.grading .study-shell .undobtn{display:none}` is what keeps a revealed card from showing two, and
-  `.grade-wrap .gb-undo{display:none}` keeps the desktop on the study bar's single copy. Both halves are
-  asserted by `test-layout.js` — a duplicate and a disappearance look identical in a screenshot of one state.
+- **Undo stays in the study bar** (`#undoGrade`) before and after reveal on every screen size.
+  The phone grade bar used to carry a second copy and hide the original. `test-layout.js` guards both states.
 - **FLAGS, SET DUE DATE, FORGET, AND THE CARD BROWSER (Aug 2026, on request).** Folio records a great deal
   about every card — a state, an interval, an ease or a stability, a lapse count, tags, and since Aug 2026
   every individual review — and gave a reader no way to look at any of it except one card at a time. These
@@ -5394,12 +5367,12 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   once and carries leftwards), consuming each match so the BCE/CE rules can't re-read its
   digits (before this the prehistory deck sorted on the *discovery* years in the prose — `1925`, `2011` —
   because `\b(1\d{3}|20\d{2})\b` was the only rule that matched); the BCE rules also accept comma grouping
-  now, or `"around 10,000 BCE"` parsed as the year 0. **`yearLabel(y)`** is the single formatter — `Gya` /
-  `Mya` / `kya` above 10,000 years, `BCE`/`CE` below — used by `chronoLabel` and `fmtYearSpan`.
-  **`parseChronoYear`** (the editor's chronology field) accepts everything `yearLabel` emits, so the field
-  **round-trips**; keep that true if you touch either. In a range like `"3.3 to 2.6 million years ago"` the
-  unit carries leftwards only when the first number is small and ungrouped — `"700,000 and 1.5 million
-  years ago"` is not two millions.
+  now, or `"around 10,000 BCE"` parsed as the year 0. **`yearLabel(y)`** supplies `chronoLabel` and
+  `fmtYearSpan`. At 10,000 years and above it prints full counts like `625.000 years ago` or spells
+  out millions and billions. **`parseChronoYear`** accepts both formats and the older abbreviations.
+  Keep the editor's chronology field round-tripping. A dot groups thousands in an individual year
+  count but marks decimals in `4.568 billion years ago`. Both ends of `4,567 – 4,031 million years ago`
+  use millions. In `700,000 and 1.5 million years ago` the first number already counts years.
 - **CARDS CARRY CATEGORISING TAGS** (`card.tags`, Aug 2026, on request) — the card-side sibling of the glossary's
   `GLOSSARY_TAGS`, in the SAME vocabulary: tag 1 is the KIND (`era`, `hominin`, `place`, `industry`, `object`,
   `practice`, `concept`, `fossil`, `culture`, `event`, `people`, `person`, `animal`, `building`, `theory`), then
@@ -5584,14 +5557,20 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   and needs nothing written down per card. Note also that `buildGlossIndex` **skips any surface under three
   characters**, so the paired glossary term `pH` can never auto-link on its bare name and carries the alias
   `pH scale` to be reachable at all — ask that of any two-letter answer term.
-- **The answer box's ledger** (2026-12-14, on request: design 1 of six mock-ups, "without the deck name and the 'in
-  numbers' section header"). `buildBack` gives `.answer` the class `.ans-ledger` — a two-column grid: `.answer-main` (term,
-  flag, Chinese name; `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
-  rule and an icon from `answerKindIcon`, stands at its TOP RIGHT in `.ans-head`, centred on the ANSWER label's line — 2026-12-14, on request) and `.ans-side`, the data section's panel behind a hairline. The data section
-  NEVER names the kind or counts the sources (2026-12-14, on request): a card with no date line is NOT a ledger — no
-  panel, its term takes the box and `.ans-kind` still stands top right. Nor is a card with a figures grid (`cardFactsHTML`,
-  map and artwork cards — the grid already owns the right; no `.ans-kind` there). Below 640px the panel stacks under the term. The literal
-  `'<div class="av-row">' + dateLineCitedHTML(c)` must stay in `buildBack` (`test-date-cites.js` greps it).
+- **Derivative questions and the answer box** (2026-12-31). `buildBack` shows the answer, its
+  name or flag where applicable, and the original notes, background and sources. The data rows
+  (`answerDate`) and figure boxes (`facts`) stay in the catalogue for editing and practice.
+  `derivativeRows` gives each populated value a question, including continuation lines and details
+  such as the place alongside a date. History and Science keep their original date IDs first.
+  Flag cards use the design description and flag events only. Language decks have no derivatives.
+  Study loads the authored date clues and detail questions from `derivative-clues.js` on
+  demand. Keep the labels in `REVIEWED_DETAILS` aligned with the source rows and include the
+  affected cards in `hasDetailClues` for study and offline saves. Scheduling and progress
+  use the original rows in `app.js` and work before the text loads.
+  After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
+  Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
+  profiles keep their defaults and the per-deck `dataQuestions` key. Run `test-world-dates.js` after
+  changes to fields, prompts, inheritance, the queue or the reveal.
 - **Source footnotes** — the `SOURCE FOOTNOTES` block in app.js, just above `buildBack`. Four surfaces say
   things about the past — a card's background, a glossary description, an artefact's plate and an Atlas place
   panel — and each names the scholarship behind them: a **`sources` list of Chicago note-form citations**
@@ -5657,7 +5636,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     **foreign script must CARRY a title rather than appear in it** ("Divided Power and Εὐνομία" is
     English). The chip takes `--geo`: green already means open access and amber paywalled on the same
     line, so a third chip in either would read as a third verdict about access.
-  · **BARS AND STORAGE**: `SRC_TARGET` 5 per card, `GLOSS_SRC_TARGET` 2 per term, `ARTEFACT_SRC_TARGET` 3.
+  · **BARS AND STORAGE**: `SRC_TARGET` 5 per card, `GLOSS_SRC_TARGET` 3 per term, `ARTEFACT_SRC_TARGET` 3.
     Deltas are `sources` / `ADMIN_EDITS.glossarySources`; community decks get `uCardSetSources` /
     `uGlossSet`, sanitized on ingest. `sup` + `class="fn"` + `data-fn` are in the sanitizer allowlists.
   · **Guarded by `test-sources.js`** (81 assertions, including a deliberately UNWIRED surface).
@@ -5691,7 +5670,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   'Polish Corridor'"):** the LIGHT field `card.timeline` — `{ at: "1919-06-28" }` an event, `{ from: "1937-07-07",
   to: "1945-09-02" }` a period; YYYY, YYYY-MM or YYYY-MM-DD, a leading "-" for BCE, the precision kept ("1925" runs
   to the end of 1925). It is the ONE switch: a card that carries it gets the Timeline section on its answer side
-  (`cardTimelineHTML`, emitted by `buildBack` above the causal strip) AND is a candidate neighbour on every card of
+  (`cardTimelineHTML`, emitted by `buildBack` after the Atlas) AND is a candidate neighbour on every card of
   its collection; a card without it is neither. NOTHING IS INFERRED FROM THE DATE LINE: its rows describe several
   dated things (a treaty's signing and its coming into force, a war's two beginnings and its end) and no rule tells
   a period from an event among them — the first draft tried "the basis row holds a range" and called the Second
@@ -5719,7 +5698,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `touch-action:pan-y`, which a browser may or may not exempt a nested scroller from; now `.tl-scroll.can-scroll` is
   `touch-action:pan-y pinch-zoom` itself and `tlDrag` moves it for every pointer (finger, pen, mouse), with a glide after a
   flick; a drag that starts vertical is the page's, one past 5 px swallows its click. **MOVED AGAIN 2026-12-15, on request** ("move the timeline section to just below the Atlas section"): emitted
-  directly after `cardLocatorHTML` in `buildBack`, above the causal strip; a card with no Atlas box has it after the Background / worked example. Re-run after touching: `test-card-timeline.js`
+  directly after `cardLocatorHTML` in `buildBack`, with “What came of this” immediately before the Atlas. Without an Atlas box the timeline follows those links when present. Re-run after touching: `test-card-timeline.js`
   (its §4b drives a real touch through CDP). THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
   an event / a period, with the date boxes that follow it) writes the delta `ADMIN_EDITS.cardTimeline[id]` —
   "none" takes a shipped card off every timeline, an object sets its dates, no key means as shipped — which
@@ -5737,6 +5716,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **delegated** document click/keydown listener opens it from any `.card-img` — and, since Sep 2026, from
   a geography card's `.av-flag` — via the figure's `data-img-*` attributes; the pair is `IMG_OPEN_SEL`,
   and there is no per-render wiring.
+  · The About page opens the memory curve as an inline SVG in the fullscreen viewer.
+    The dialog keeps the graph's theme colours, zoom and pan. The tutorial uses the same
+    figure without an enlarge button. `test-video.js` checks both ways to close the viewer.
   · **THE VIEWER'S TITLE OPENS ON A CAPITAL**, done at DRAW time through `gameCapFirst` as every other
     label on the site is, so it covers a community deck's picture and anything added later with no pass
     over the data; a numeral or a Han character passes through untouched.
@@ -5978,15 +5960,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   ownership/location in the answer box"*). A **built-in format like the map card and for the map card's
   own reason** — a community card type is templates plus scoped CSS and cannot run code, and this needs a
   picture promoted to the front, its metadata withheld, and typed answers graded separately.
-  · **WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED** (Sep 2026, on request: *"remove the 'where is it
-    now' from the question but ensure it's mentioned on the answer side"*). It was the fourth field and
-    is now none of them: `location` is still derived by `cardArtAnswers`, still REQUIRED of every card by
-    `add-card.js`, and still printed on the answer side by `cardFactsHTML` — which reads `facts`
-    directly, so the row the reader sees is the row the label table is matching. **What changed is one
-    entry in `ART_FIELDS` and nothing else**, so asking for it again is one line back. Both halves fail
-    silently and in opposite directions — a fourth input returning is a question the format no longer
-    asks, and a grid that stops drawing the row is a fact the reader simply never gets — so
-    `test-artwork-cards.js` asserts both.
+  · **Location** is a derivative question. The artwork prompt has three inputs for title, artist and date.
+    `cardArtAnswers` still reads the required location from `facts`. See `test-artwork-cards.js`.
   · **THE FRONT DRAWS NO PROSE AT ALL.** `question` is stored `""` and `questions` is `[]`;
     `cardFrontHTML` returns the picture and the fields and never `q`; `add-card.js` REFUSES an
     artwork card that stores anything else, and `check-questions.js` skips the format outright. A
@@ -6065,8 +6040,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   Guarded by `.claude/test-artwork-cards.js`. **Re-run after touching `cardArtSpec` / `cardArtAnswers` /
   `cardArtHTML` / `artMatch` / `artYearBand` / `gradeArtFields` / `cardArtReveal` / `ART_FIELDS` /
   `ART_ARTIST_LABELS` / `ART_PLACE_LABELS` / `ART_YEAR_NEAR` / `ART_YEAR_NEAR_FRAC` /
-  `cardFrontHTML`'s artwork branch / `showAnswer`'s grading, reveal and duplicate-slot drop / the
-  `ATTEMPT_SEL` pair / `setupCloze`'s focus / `IMG_OPEN_SEL` / the delegated media `error` listener /
+  `cardFrontHTML`'s artwork branch / `showAnswer`'s grading, reveal and duplicate-slot drop /
+  `setupCloze`'s focus / `IMG_OPEN_SEL` / the delegated media `error` listener /
   `picturePool` / `gameCardIdSet` / `serializeCardData` / `revertCard` / the `.art-shot` and `.art-ask`
   styles, or after adding an artwork card.**
 - **WAR CARDS — who fought, and who won** (`card.war`; `cardWar` / `cardWarYears` / `warSide` /
@@ -6630,19 +6605,22 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   discover, played by ONE delegated **capture-phase** click listener so a `stopPropagation` cannot swallow
   the tick. Gated by **Settings → Audio → Sound effects**; the shared `AudioContext` is created inside the
   gesture. **Volumes are deliberately tiny — keep them subtle.**
-- **Read-aloud TTS — SET ASIDE (July 2026)**: the whole system is disabled site-wide (`ttsEnabled()`
-  returns `false` unconditionally), which hides every play control, the card mute button, auto-read and
-  the selection menu; the Settings "Audio" card was removed. The machinery and the baked `audio/` files
+- **Card read-aloud** uses the device's English voice. The legacy site-wide reader (`ttsEnabled()`),
+  including the glossary speaker, card mute and selection menu, and the baked `audio/` files
   stay dormant for a later revival — Web Speech plus four Piper-baked narrators, all **CC BY 4.0**, and
   **`hfc_male`/`ryan`/`lessac` are CC BY-NC and must not be used.** See `docs/reader-settings.md`.
-  · **THE SECTION PLAY BUTTONS ARE ALSO LIVE (Oct 2026, on request)** — the small triangle beside Question,
+  · **THE SECTION PLAY BUTTONS ARE ALSO LIVE (Oct 2026, on request)** — the headphones beside Question,
     Answer and Background, on every card that has a collection ROOT (`ttsSectionOk(c)`, via `cardCollectionRoot`;
     History, Geography, Science, Philosophy, The Arts and Special — first History, Science and Special only, widened
     later the same month; language and community decks have no root and get none). They bypass `ttsEnabled()` like `.uc-tts` (a reader presses them),
     go through `ttsSectionClick` (a second press stops; a silent press toasts `ttsSilentNote`; the Chinese
     part of an Answer is dropped — English voice only) and need only the API (`ttsSupported()`), never a voice
     list. Baked `audio/` stays dormant, so it is always the device's English voice. Guarded by `test-speak.js` §4.
-    **Settings → Audio** carries their three controls: `S.settings.ttsButtons` (default on; `ttsSectionOk` reads it),
+    **Read cards automatically** (`S.settings.ttsAutoRead`, default off) reads new questions in Study and
+    subject previews. Only a reader's reveal starts the main term. Its player carries the continuation into
+    Background so pause and seek preserve it, and stopping or changing cards cancels it. `ttsPartsFor` takes
+    only paragraphs and quotation text from Background, even when folded. See `test-speak.js` §7.
+    **Settings → Audio** also offers `S.settings.ttsButtons` (default on, independent of automatic reading),
     `ttsVoiceEn` (the select, re-filled by `_ttsVoicesHook` because voices arrive async; a stored voice the device
     lacks stays selectable) and `ttsRate` (`slow`/`normal`/`fast` → `TTS_RATES`, read by `ttsRateEn()`), plus a
     "Play sample". **With the marker down** `.tts-play` is asked about FIRST in `controlUnder` (before `CTL_SEL`):
@@ -6653,11 +6631,18 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     engines pick the voice from `lang` and ignore `voice` when they disagree, so a fixed `en-US` made every
     voice in Settings sound like the default one. Choosing a voice or a speed plays the sample at once
     (`ttsSample`; the speed only where `ttsCanSpeak()`). Guarded by `test-speak.js` §6.
-    **PAUSE**: `ttsPlayHTML` emits a `.tts-pause` right after each `.tts-play`, shown by CSS only while that
-    play button has `.tts-playing`; `ttsPauseToggle` calls `speechSynthesis.pause()`/`resume()` (`_ttsPaused`,
-    mirrored by `ttsPausedMarks`), a press on the play button while paused resumes, and `ttsStop` resumes the
-    queue after `cancel()` (Chrome keeps a cancelled-while-paused queue paused). It is in `controlUnder` too.
-    Some mobile engines ignore `pause()`; nothing detects that. Guarded by `test-speak.js` §4b.
+    **Answer audio** uses the main answer term from `ttsPartsFor` and skips native pronunciations and citations.
+    **Pause and resume** live in the bottom player. `ttsPlayHTML` draws only the headphones.
+    Some device voices ignore native pause or resume. `ttsCancelSpeech` invalidates old callbacks before
+    cancelling speech, leaving the player and its position intact. Resume from either the player or the
+    headphones queues the text again from the current word. Guarded by `test-speak.js` §4b.
+    **Section player** (Dec 2026). `ttsOpenDock` uses the Library's player styles for a compact bar above
+    the tabs or grades. Web Speech supplies no duration. The slider estimates time at 15 characters per
+    second adjusted for speed, correcting its position on word and chunk starts. Dragging previews the
+    new time. Releasing resumes at a word boundary unless the reader paused before dragging.
+    `ttsReadSection` calls `ttsStop` after the final utterance and returns focus to the headphones if the
+    player held it. Closing, switching sections and navigating away also remove the bar. The Settings
+    sample and individual word pronunciations keep their own controls. Guarded by `test-speak.js` §4c.
   · **A COMMUNITY CARD TYPE'S `.uc-tts` IS NOT PART OF THAT AND IS LIVE** — it deliberately bypasses
     `ttsEnabled()`, being a control a reader presses rather than something Folio does to them. So
     "read-aloud does nothing" reported on a LANGUAGE DECK is never the site-wide switch, and answering it
@@ -6794,9 +6779,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **About Folio** line. That is the whole page. The operational half:
   · **THE DAILY QUOTE** comes from `SHIPPED_QUOTES` + `ADMIN_EDITS.quotes` through `quotesMerged`, **keyed by
     a quote's shipped English text, never its index** — an index moves the moment one is inserted above it.
-    Clicking one **flips it to the original language** where the entry has an `o` block, crossfading and
-    holding the figure at the taller of the two languages; the words are selectable and the flip is
-    classified in JS (a live selection or a press that MOVED is not a flip). The day's quote follows
+    A **translate button beside the author** switches languages when the entry has an `o` block.
+    The figure keeps its height during the crossfade. Readers can select the words, tap the quotation marks to
+    advance or wait for the next quote after 30 seconds. The day's quote follows
     **`QUOTE_ORDER`**, not the array: no author two days running and none more than twice in seven, solved on
     a circle so the rule holds for ever, rebuilt at load — so **adding quotes needs no thought, but the pool
     must stay solvable** (`test-daily-quote.js`).
@@ -8168,11 +8153,11 @@ small place within the city, but the city zoomed out, as a skyline or aerial vie
 request).** Not afterwards and not in a later batch: a card's answer is exactly the word its siblings will
 use in their own backgrounds, and a term with no entry auto-links to nothing. Write it **cited, at the
 `GLOSS_SRC_TARGET` bar**, while the card's research is still open — that is how the glossary pass stayed at
-401/401 through sixty-eight new terms — and to the GLOSSARY's rules rather than the card's: three sentences,
+401/401 through sixty-eight new terms — and to the GLOSSARY's rules rather than the card's: three to five sentences,
 impartial, deck-agnostic, self-contained, never written as a companion to the card that prompted it. Where
 the answer is a phrase the glossary would never head, give the entry the head noun and add the card's exact
 answer as an **alias**. **THE BACKFILL IS COMPLETE: every shipped card has such an entry** (42 of 119 did when the rule was written),
-and the glossary stands at **477 terms, every one at the bar**. `docs/card-glossary-pairing.md` holds the
+and the glossary then had **477 terms under the former source target**. `docs/card-glossary-pairing.md` holds the
 record of the ten batches and what each turned up — the rule itself is what remains in force. Worth knowing
 before writing the next one: give the NARROWER thing its own key and let the broader one take the short
 alias (`Clovis_point` as a key, `Clovis` as an alias of `Clovis_culture`), since `buildGlossIndex` sorts
@@ -8394,9 +8379,9 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   `.claude/set-template-dates.js`, inventoried by `.claude/template-cards.js`; a casualty or population
   figure groups its thousands with commas because `cardYears` would read a bare "1500" as a year, a label of at most 16
   characters, a value of at most 64 characters and 10 words, a number in every labelled row, and no
-  sentence. **Deep spans are written in the compact notation** — `115,000 – 11,700 BP`, `c. 4.2 – 2 Mya`,
-  `c. 2.6 Mya – 9700 BCE` — all of which `cardYears` parses, which is what keeps the deck in
-  chronological order (see the "Deep time" bullet).
+  sentence. Spell out deep time as `c. 4.2 – 2 million years ago` or `c. 2.6 million years ago – 9700 BCE`.
+  The length check counts “million years ago” and “billion years ago” as single units. Keep explicit
+  BP ranges such as `115,000 – 11,700 BP` (see the "Deep time" bullet).
   **A CENTURY IS NOT A DATE `cardYears` CAN READ**, and a date line whose ONLY dates are centuries
   therefore yields no sort year at all — the card falls to 0, "timeless", which on a deck running in
   BCE puts it after every other card. Write the span the century MEANS — `c. 700 – 600 BCE` — which
@@ -8439,8 +8424,8 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   reads a sentence ending on a LONE CAPITAL as an initial (the deliberate `V. Gordon Childe` guard),
   which is how `gr-639`'s "the letters A and N." counted as one sentence — **reword so the stop follows
   a word** rather than reaching for the splitter. `node .claude/card-length.js` reports the whole corpus's
-  shapes at the foot of its output. Information-heavy and precise, at the 17-year-old register set out above. **The only `<b>` bold is the answer term, at its first mention
-  opening the background**; use `<i>` for titles (and foreign terms). **No parenthetical asides** —
+  shapes at the foot of its output. Information-heavy and precise, at the 17-year-old register set out above. **The only authored `<b>` bold is the answer term, at its first mention
+  opening the background**. `boldBackgroundNames` adds emphasis to alternate and full names when rendering cards and glosses. Use `<i>` for titles (and foreign terms). **No parenthetical asides** —
   never put information between parentheses. **No glossary links** — plain text only (`cnh-001`
   still uses the old `ttip`/`data-k` links and bolded facts; new cards omit both).
   **COVER THE WHOLE ANSWER TERM, not the part the sources talk about most** (Aug 2026, on request).
@@ -8591,7 +8576,7 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   single-question shape, `{ "q": …, "at": 1|2 }`, is refused by both tools; app.js still renders one, for
   a live cloud overlay's sake.)
 - `leadsTo` — **OPTIONAL: at most three `{ id, how }` edges to cards this one led to** — the causal strip
-  at the foot of the answer (see the same bullet). **Four rules, all enforced by `.claude/card-links.js`
+  immediately above the Atlas window, outside the Background fold. **Four rules, all enforced by `.claude/card-links.js`
   and none of them visible to an author when broken**: the target must exist (a dangling edge draws
   nothing at all), must be in the SAME collection, must be LATER by `cardStartYear` (which catches an edge
   written the wrong way round — it renders perfectly while asserting that the later thing caused the
@@ -8723,20 +8708,18 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   language matches (`cardLocalized()` in app.js); English is the fallback. With `REQUIRE_TRANSLATIONS`
   back on, `add-card.js` refuses a new card with a missing language/field.
 
-**Add a glossary term** — write `{ "slug": "Wikipedia_Article_Slug", "description": "<3 sentences>",
+**Add a glossary term** — write `{ "slug": "Wikipedia_Article_Slug", "description": "<up to 5 sentences>",
 "date": "<optional>", "tags": ["<kind>", "<subject>", "<specific>"],
 "sources": ["<Chicago note-form citation>", …],
-"translations": { "es": "<3 sentences>", "fr": …, "de": …, "it": …, "nl": …, "ru": …, "ar": …, "zh": …, "ja": … } }`
-(translations OPTIONAL while the site is English-only, and required again when it isn't — the description
-in all 9 site languages, same three-sentence, impartial, self-contained rules; they land in
-`i18n/gloss-<lang>.js` → `window.GLOSSARY_I18N`) to a temp `.json` file, then run:
+"aliases": ["<optional alternative>"] }`
+to a temp `.json` file, then run:
 
 ```
 node .claude/add-glossary.js <entry.json>
 ```
 
 The key is the Wikipedia article slug (spaces → underscores, keep diacritics, e.g. `Nüwa`). The
-description is **exactly three sentences**, and must stay **impartial and deck-agnostic** — a gloss
+description is **three to five sentences**, and must stay **impartial and deck-agnostic** — a gloss
 popup is shared across every deck, so define the term on its own terms the way a neutral encyclopedia
 would, never within the context of a particular deck, card, or example. A term that is not *inherently*
 Chinese (a general concept like *culture hero*, *creation myth*, or *dynasty*, or a comparative one
@@ -8758,7 +8741,7 @@ that is banned, not every mention. Include `date` only when relevant (a
 lifespan, dynasty, or dated event), e.g. `"c. 145–86 BCE"` or `"1644–1912"` — it lands in
 `window.GLOSSARY_DATES`.
 
-**Every new term carries `"sources"`** — Chicago note-form citations for its three sentences, in the same
+**Every new term carries `"sources"`** — Chicago note-form citations for every sentence, in the same
 form and under the same rules as a card's (see the `sources` bullet under "Add a card": real scholarship,
 never Wikipedia, never an invented page number). They land in `window.GLOSSARY_SOURCES` and show as a
 numbered fold at the foot of the popup. **Markers are REQUIRED, exactly as on a card** (they were optional
@@ -8769,9 +8752,7 @@ written while the site is English-only is none — since a language that loses t
 in-text links and a language that carries a different set points at the wrong work.
 `add-sources.js` refuses a term with no marker, a marker past the end of the list, or a source nothing
 points at, and `node .claude/gloss-source-audit.js` reports both over the whole glossary. (The
-per-language marker-parity warning went with the translations in Sep 2026.) **`split-abstract.js` exports `pieces()` and `mark()`** for exactly this: split
-each language into its three sentences and apply one sentence-index → source-number map to all ten at once,
-after checking that every language really does split into three. The citations themselves are not
+per-language marker-parity warning went with the translations in Sep 2026.) Use `.claude/gloss-prose.js` to check boundaries and marker coverage. The citations themselves are not
 translated (a citation names an edition that exists in one language). Escape hatch: `"skipSources": true`,
 only for a maintenance edit of an older term.
 
@@ -8876,7 +8857,7 @@ and its sources, and were fact-checked rather than referenced. A batched pass is
 **every shipped card carries sources and meets the 5-source bar** (`docs/citation-plan.md`; `add-sources.js`
 reports both on every run, `node .claude/source-audit.js` reports them per card, and the Edit page's card list
 shows each card's coverage as an amber or red chip) — and **a second pass has started on the glossary**, batched
-through `docs/glossary-citation-plan.md` at a bar of **2 citations per term** (`GLOSS_SRC_TARGET`), with
+through `docs/glossary-citation-plan.md` at the former bar of **2 citations per term** (`GLOSS_SRC_TARGET`), with
 `node .claude/gloss-source-audit.js` and the glossary list's own coverage chip reporting it; **all 401 terms are cited — THE GLOSSARY PASS IS COMPLETE** (batches G1–G11, which complete Phase 1;
 P1–P7, which complete Phase 2 — all 45 US presidents; C0–C12, which take Phase 3 through every region;
 D1–D3, which clear the European and Asian deferral lists and the last four terms; and **N1–N10,
@@ -9784,10 +9765,11 @@ division-capital city tier are inert dead code.
 On request (phi-049: "between the background section and sources section, add an Example section showcasing a truth
 table"), a card may carry the optional HEAVY field `example` — `{ intro?, table: { head: [...], rows: [[...]] }, note? }` —
 listed in `CARD_EXTRA_FIELDS` (app.js) and `EXTRA_FIELDS` (`.claude/card-io.js`), which `split-cards.js --check` keeps
-equal. `cardExampleHTML` draws it as `.card-example` directly under the Background fold and above the Atlas box; the
-cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
+equal. `buildBack` puts the output of `cardExampleHTML` at the end of the collapsible Background section.
+Both authored examples and history tables close and reopen with the prose. The Atlas and Sources stay outside.
+Cells are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card file.
 A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
-file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
+`serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
 **2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 60 characters, 40 until 2026-12-22), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
@@ -9795,15 +9777,22 @@ and the card's empty footnote markers — restored after escaping, so nothing el
 Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the
 Background already linked is linked again in its row (wh-004's hominins); `test-card-page-extras.js` §7.
 
+**History tables (2026-12-31).** Curated cards without a filled `example.table` use `cardHistoryHTML` in the
+same position. `cardHistoryRows` selects up to five dated claims from the card’s own cited background and
+date line. It keeps the source numbers with each claim and uses the existing date matcher and year parser.
+For sparse dates it uses documented stages or dates of cited publications, explicitly marked as such.
+An authored table takes precedence. An intro without a table still appears above the history. Community
+cards keep their own content. The separate Timeline and related-card links are independent of this table.
+Both kinds of table use `cardExampleSectionHTML` and its cell escaping. On phones `.card-history` stacks
+each date above the event. Run `node .claude/test-card-standards.js` for corpus coverage and
+`node .claude/test-card-example.js` for layout, headings and footnotes.
+
 ### Date line citations (2026-12-03)
 
-On request ("ensure the dating sections on all cards have source citation"), every row of a card's date line closes
-with footnote markers into the card's own source list. **The markers are derived at render time and never stored in
-`answerDate`**: `dateLineCites` (the `DATE LINE CITATIONS` block above `buildBack` in app.js) reads the background,
-whose sentences already carry their markers, and `dateLineCitedHTML` puts them inside each row's `.dt-v` on the card
-back only, where `wireFootnotes` numbers them like any other marker. Stored markers would print as bare numbers on
-every other surface that shows the date line (Timeline, the place panel, the editor, exports) and would break the
-parsers of the field (`dateLineRows`, `cardYears`). Three tiers, strictest first: the background sentence sharing the
+A derivative answer can link to the sources for its data row. `dateLineCites` reads the background,
+`dateLineRowCites` applies any editor overrides, and `derivativeCitesHTML` emits the markers for the
+tested row only. `wireFootnotes` numbers them. Keep these markers out of `answerDate` so its
+parsers, including `dateLineRows` and `cardYears`, can still read the field. Three tiers, strictest first: the background sentence sharing the
 most of the row's years (a tie goes to the one naming more of the row's words); a source whose TITLE or address
 states every year of the row (a constitution, a charter — never a publication year); and, for a row with no figure
 at all (Result, Location), the sentence naming the row's own words. **A row none of them reaches stays uncited** —

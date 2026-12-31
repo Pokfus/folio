@@ -1,0 +1,1006 @@
+year,region,lon,lat,km2,assigned_before,installed_before,assigned_after,installed_after
+1599,Atlantic,-24.786,16.77725,35.31,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Atlantic,-24.744,14.8335,62.788,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,British Isles,-10.2375,53.9815,148.843,pol:england,pol:england,pol:ireland_1800,pol:ireland_1800
+1599,British Isles,-9.6695,53.129,31.561,pol:england,pol:england,pol:ireland_1800,pol:ireland_1800
+1599,British Isles,-6.96975,56.46225,78.264,,,pol:scotland,pol:scotland
+1599,British Isles,-6.686,56.57175,73.063,,,pol:scotland,pol:scotland
+1599,British Isles,-6.443,57.0055,106.273,,,pol:scotland,pol:scotland
+1599,British Isles,-6.1485,56.12125,41.618,,,pol:scotland,pol:scotland
+1599,British Isles,-6.1405,56.89225,30.261,,,pol:scotland,pol:scotland
+1599,British Isles,-6.07875,57.3615,62.083,,,pol:scotland,pol:scotland
+1599,British Isles,-5.20175,55.88825,121.711,,,pol:scotland,pol:scotland
+1599,British Isles,-2.99575,59.1335,47.501,,,pol:scotland,pol:scotland
+1599,British Isles,-2.89175,59.2755,47.757,,,pol:scotland,pol:scotland
+1599,British Isles,-2.239,49.1815,119.91,pol:france,pol:france,pol:france,pol:france
+1599,Caribbean,-87.96275,17.9735,111.931,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-82.32625,9.40625,62.347,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-82.1985,9.34525,49.376,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-82.1555,9.162,50.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-80.91,23.24,40.243,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-80.31925,23.12375,79.89,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-79.613,22.79725,88.399,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-79.09875,8.28025,43.965,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-78.31325,22.40225,296.027,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-73.70425,18.1045,46.245,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-71.52075,17.58675,41.197,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-68.772,18.16925,108.728,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-65.5585,18.08675,134.194,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-63.993,10.7815,54.976,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-62.33925,9.84575,47.234,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-62.30075,9.9645,51.962,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Caribbean,-60.68975,9.12625,45.732,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Ceylon,79.70775,9.5085,47.437,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire
+1599,Ceylon,79.8505,9.67475,65.666,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire
+1599,East Indies,116.024,-3.7,2098.092,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar
+1599,East Indies,123.018,-8.4,507.796,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,East Indies,123.251,-8.508,1254.308,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,East Indies,125.51,-8.27475,140.86,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,East Indies,128.41,-3.627,175.012,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Mediterranean,1.393,38.64825,80.185,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Mediterranean,8.21925,40.99225,51.219,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Mediterranean,8.2255,39.14625,51.315,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Mediterranean,10.74825,33.72125,512.535,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,11.07025,34.64925,47.893,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,11.134,34.67325,100.946,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,13.8905,40.722,46.274,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Mediterranean,14.66825,44.7845,86.308,pol:venice,pol:venice,pol:venice,pol:venice
+1599,Mediterranean,14.9495,38.4765,37.196,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Mediterranean,14.99675,44.0775,111.505,pol:venice,pol:venice,pol:venice,pol:venice
+1599,Mediterranean,15.311,43.81425,32.204,pol:venice,pol:venice,pol:venice,pol:venice
+1599,Mediterranean,16.21275,43.387,56.441,pol:venice,pol:venice,pol:venice,pol:venice
+1599,Mediterranean,16.439,43.3165,395.039,pol:venice,pol:venice,pol:venice,pol:venice
+1599,Mediterranean,23.3345,40.1065,352.14,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,23.41225,37.8975,93.987,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,23.42775,37.7555,82.426,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,23.43175,39.147,47.968,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,23.60175,39.20225,95.754,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,24.36975,37.31075,99.098,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,25.0185,39.51975,41.575,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,25.055,36.969,34.757,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,25.11025,37.008,197.19,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,25.265,36.72725,108.613,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,25.4655,40.459,181.11,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,25.76275,36.77825,121.196,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,26.0215,39.8395,37.404,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,26.5975,37.69175,477.408,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,26.89175,37.0705,109.947,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,27.1775,36.59125,41.01,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,27.302,36.42175,61.448,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,27.53825,40.6035,114.664,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Mediterranean,27.774,36.597,56.974,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,Philippines,120.86775,13.65325,32.719,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,121.0395,12.2345,74.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,121.28775,18.85225,95.946,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,121.3505,12.091,76.533,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,122.10475,14.822,92.731,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,122.3145,14.67925,51.408,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,123.61875,13.915,31.619,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,123.84575,13.3465,68.174,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,123.92025,13.268,89.446,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,124.06825,13.20625,63.886,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,124.28025,10.59375,97.068,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Philippines,124.38825,11.63175,499.352,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,Ryukyu,122.056,29.71475,118.665,pol:ming,pol:ming,pol:ming,pol:ming
+1599,Ryukyu,122.27425,29.824,40.442,pol:ming,pol:ming,pol:ming,pol:ming
+1599,Ryukyu,122.33025,29.93525,68.178,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,-108.32725,25.10775,83.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-105.7335,22.5,149.369,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-91.83275,18.63975,115.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-81.245,7.48925,77.2,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-80.055,-2.8805,33.143,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.93875,-38.3545,47.623,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.73,-42.63025,96.405,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.642,-42.39425,129.319,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.5855,-42.9335,78.222,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.53875,-36.999,31.531,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.3835,-42.17025,31.302,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.10725,-41.807,68.526,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-73.0765,-42.29725,41.387,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-72.91425,-41.68175,38.524,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-48.23925,-25.45775,160.374,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-48.021,-25.17175,130.507,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-48.0005,-25.056,80.058,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-47.88775,-25.029,193.185,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-45.446,-23.922,338.697,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-44.3605,-23.166,178.299,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-39.04,-13.463,225.051,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-38.99175,-13.59125,79.429,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,-3.2505,47.34025,87.648,pol:france,pol:france,pol:france,pol:france
+1599,other,-2.2975,47.02075,50.804,pol:france,pol:france,pol:france,pol:france
+1599,other,-1.54325,46.222,85.128,pol:france,pol:france,pol:france,pol:france
+1599,other,-1.397,46.033,174.905,pol:france,pol:france,pol:france,pol:france
+1599,other,32.961,46.0155,42.515,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate
+1599,other,33.99475,27.493,41.149,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,other,34.5025,27.96925,62.059,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,other,42.54225,15.29975,109.964,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,other,48.37875,29.40675,46.232,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,other,49.16975,38.98575,30.106,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1599,other,53.17075,26.8305,78.325,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1599,other,53.90825,26.5295,90.058,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1599,other,56.3485,26.8565,47.797,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1599,other,88.04975,21.677,231.46,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,88.44875,21.63525,33.685,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,88.551,21.7595,33.153,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,88.55275,21.59825,40.125,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,88.63475,21.823,38.141,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,89.26425,21.727,38.057,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,90.36625,21.9105,139.628,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,90.48775,22.047,127.184,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,90.51425,21.90125,66.466,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,90.6195,21.8985,50.725,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1599,other,107.847,21.34425,37.25,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,109.30025,12.216,34.763,pol:champa,pol:champa,pol:champa,pol:champa
+1599,other,110.44125,21.17475,131.891,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,110.598,20.86925,49.855,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,112.53,21.5965,83.01,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,112.715,21.68725,138.415,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,116.954,23.42275,108.396,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,117.33025,23.5835,224.495,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,118.291,24.41275,136.481,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,118.4315,38.96575,147.15,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,119.4755,25.25025,46.844,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,120.85875,27.96975,83.888,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.10975,27.9545,34.041,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.18325,27.8635,31.857,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.8045,29.134,43.876,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.81,31.33025,165.124,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.842,29.9945,83.501,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.8745,29.14325,91.091,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,121.935,31.193,66.641,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,122.06025,30.296,109.213,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,122.28425,30.42475,63.569,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,122.3135,30.25225,39.861,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,122.9995,39.5205,31.248,pol:ming,pol:ming,pol:ming,pol:ming
+1599,other,124.187,39.8175,67.451,pol:ming,pol:ming,pol:ming,pol:ming
+1600,Atlantic,-24.786,16.77725,35.31,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,Atlantic,-24.744,14.8335,62.788,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,Baltic,10.224,54.96075,86.294,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,10.391,59.1905,43.629,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,10.76125,64.85825,84.849,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,10.8565,64.846,57.276,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,10.8935,57.25075,113.548,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,11.02375,54.46025,180.839,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,11.04625,59.05575,30.578,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,11.07525,64.85875,75.295,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,11.29825,64.8585,56.064,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,11.763,65.6105,110.887,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,12.135,54.89,217.63,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,12.522,55.5845,99.573,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,17.9485,62.63775,41.409,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,18.0065,62.689,53.5,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,18.116,58.99325,31.505,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,19.05675,57.91025,113.799,,,pol:denmark_norway,pol:denmark_norway
+1600,Baltic,19.52425,60.175,88.8,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,19.99075,60.08325,92.288,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,20.242,60.1095,33.373,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,21.1075,63.2905,162.256,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,21.29625,60.55325,33.086,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,21.322,60.6295,31.294,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,21.343,63.32175,45.384,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,21.705,60.13125,71.655,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,21.8395,60.3875,107.186,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,22.05025,60.18225,38.793,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,22.10125,60.28775,74.265,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,22.249,60.22625,37.781,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,23.13425,59.0085,92.79,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,24.5875,65.0095,201.433,,,pol:sweden_1800,pol:sweden_1800
+1600,Baltic,28.5655,60.311,47.105,,,pol:sweden_1800,pol:sweden_1800
+1600,British Isles,-9.6695,53.129,31.561,pol:england,pol:england,pol:ireland_1800,pol:ireland_1800
+1600,British Isles,-6.96975,56.46225,78.264,,,pol:scotland,pol:scotland
+1600,British Isles,-6.93125,61.904,111.011,,,pol:denmark_norway,pol:denmark_norway
+1600,British Isles,-6.686,56.57175,73.063,,,pol:scotland,pol:scotland
+1600,British Isles,-6.443,57.0055,106.273,,,pol:scotland,pol:scotland
+1600,British Isles,-6.1485,56.12125,41.618,,,pol:scotland,pol:scotland
+1600,British Isles,-6.1405,56.89225,30.261,,,pol:scotland,pol:scotland
+1600,British Isles,-6.07875,57.3615,62.083,,,pol:scotland,pol:scotland
+1600,British Isles,-5.20175,55.88825,121.711,,,pol:scotland,pol:scotland
+1600,British Isles,-2.99575,59.1335,47.501,,,pol:scotland,pol:scotland
+1600,British Isles,-2.89175,59.2755,47.757,,,pol:scotland,pol:scotland
+1600,British Isles,-2.239,49.1815,119.91,pol:france,pol:france,pol:france,pol:france
+1600,Caribbean,-87.96275,17.9735,111.931,pol:spanish_empire,pol:spanish_empire,,
+1600,Caribbean,-82.32625,9.40625,62.347,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-82.1985,9.34525,49.376,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-82.1555,9.162,50.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-80.91,23.24,40.243,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-80.31925,23.12375,79.89,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-79.613,22.79725,88.399,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-79.09875,8.28025,43.965,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-78.31325,22.40225,296.027,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-73.70425,18.1045,46.245,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-71.52075,17.58675,41.197,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-68.772,18.16925,108.728,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-65.5585,18.08675,134.194,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-63.993,10.7815,54.976,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-62.33925,9.84575,47.234,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-62.30075,9.9645,51.962,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Caribbean,-60.68975,9.12625,45.732,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Ceylon,79.70775,9.5085,47.437,pol:portuguese_empire,pol:portuguese_empire,pol:ceylon_interior,pol:ceylon_interior
+1600,Ceylon,79.8505,9.67475,65.666,pol:portuguese_empire,pol:portuguese_empire,pol:ceylon_interior,pol:ceylon_interior
+1600,East Indies,95.01975,5.73125,59.226,,,pol:sultanate_of_aceh,pol:sultanate_of_aceh
+1600,East Indies,95.2255,5.882,121.899,,,pol:sultanate_of_aceh,pol:sultanate_of_aceh
+1600,East Indies,103.148,0.53775,307.957,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,103.319,1.0535,127.187,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,103.35425,0.74875,314.801,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,103.44575,0.85775,45.263,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,103.4535,0.86825,45.088,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,103.72475,0.86075,92.536,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,103.815,0.8935,56.238,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.08975,0.95,157.032,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.17975,0.76775,84.641,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.25925,0.67475,32.147,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.38525,0.116,71.016,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.49125,0.23325,137.609,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.50975,-1.9555,160.411,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,104.52825,-1.725,36.878,,,pol:sultanate_of_johor,pol:sultanate_of_johor
+1600,East Indies,105.1105,-6.6105,123.179,,,pol:sultanate_of_banten,pol:sultanate_of_banten
+1600,East Indies,112.763,-7.1315,4492.932,,,pol:blambangan,pol:blambangan
+1600,East Indies,113.274,-8.49775,79.61,,,pol:blambangan,pol:blambangan
+1600,East Indies,115.458,-8.7365,196.545,,,pol:bali_kingdom,pol:bali_kingdom
+1600,East Indies,116.024,-3.7,2098.092,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar
+1600,East Indies,117.599,4.046,236.408,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,East Indies,117.6455,4.2205,438.424,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,East Indies,118.64975,4.42075,52.548,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,East Indies,123.018,-8.4,507.809,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,East Indies,125.51,-8.27475,140.86,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,East Indies,128.41,-3.627,175.012,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,Japan,129.00525,32.9685,165.157,,,pol:japan_west,pol:japan_west
+1600,Japan,129.0105,32.876,31.491,,,pol:japan_west,pol:japan_west
+1600,Japan,129.36225,33.18425,163.161,,,pol:japan_west,pol:japan_west
+1600,Japan,129.90025,31.8305,44.893,,,pol:japan_west,pol:japan_west
+1600,Japan,130.0985,32.1855,91.266,pol:tokugawa,pol:tokugawa,,
+1600,Japan,130.199,30.47075,36.064,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1600,Japan,130.44075,32.61225,30.711,pol:tokugawa,pol:tokugawa,,
+1600,Japan,132.1915,33.892,129.719,pol:tokugawa,pol:tokugawa,,
+1600,Japan,132.38025,34.2575,91.784,,,pol:japan_west,pol:japan_west
+1600,Japan,132.45575,34.10225,69.037,pol:tokugawa,pol:tokugawa,,
+1600,Japan,132.871,34.236,38.847,pol:tokugawa,pol:tokugawa,,
+1600,Japan,132.949,34.2115,64.322,pol:tokugawa,pol:tokugawa,,
+1600,Japan,133.07025,34.158,41.409,pol:tokugawa,pol:tokugawa,,
+1600,Japan,133.07275,36.096,31.62,,,pol:japan_west,pol:japan_west
+1600,Japan,137.03825,37.15,48.002,pol:tokugawa,pol:tokugawa,,
+1600,Japan,139.3555,34.71575,91.15,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1600,Mediterranean,1.393,38.64825,80.185,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1600,Mediterranean,8.21925,40.99225,51.219,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1600,Mediterranean,8.2255,39.14625,51.315,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1600,Mediterranean,10.74825,33.72125,512.535,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,11.07025,34.64925,47.893,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,11.134,34.67325,100.946,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,13.8905,40.722,46.274,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1600,Mediterranean,14.66825,44.7845,86.308,pol:venice,pol:venice,,
+1600,Mediterranean,14.9495,38.4765,37.196,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1600,Mediterranean,14.99675,44.0775,111.505,pol:venice,pol:venice,pol:venice,pol:venice
+1600,Mediterranean,15.311,43.81425,32.204,pol:venice,pol:venice,pol:venice,pol:venice
+1600,Mediterranean,16.21275,43.387,56.441,pol:venice,pol:venice,pol:venice,pol:venice
+1600,Mediterranean,16.439,43.3165,395.039,pol:venice,pol:venice,pol:venice,pol:venice
+1600,Mediterranean,23.3345,40.1065,352.14,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,23.41225,37.8975,93.987,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,23.42775,37.7555,82.426,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,23.43175,39.147,47.968,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,23.60175,39.20225,95.754,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,24.36975,37.31075,99.098,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.0185,39.51975,41.575,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.055,36.969,34.757,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.11025,37.008,197.19,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.265,36.72725,108.613,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.4655,40.459,181.11,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.56975,38.58625,38.36,,,pol:ottoman,pol:ottoman
+1600,Mediterranean,25.76275,36.77825,121.196,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,26.0215,39.8395,37.404,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,26.5975,37.69175,477.408,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,26.89175,37.0705,109.947,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,27.1775,36.59125,41.01,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,27.302,36.42175,61.448,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,27.53825,40.6035,114.664,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Mediterranean,27.774,36.597,56.974,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,Philippines,116.885,7.2445,102.622,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,Philippines,116.939,7.923,303.86,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,Philippines,117.269,8.20525,121.837,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,Philippines,117.3,7.03925,37.43,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,Philippines,117.337,6.66225,168.902,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,Philippines,119.591,11.0635,42.151,,,pol:sultanate_of_brunei,pol:sultanate_of_brunei
+1600,Philippines,119.837,4.91075,38.957,,,pol:sultanate_of_sulu,pol:sultanate_of_sulu
+1600,Philippines,120.28175,5.21325,30.882,,,pol:sultanate_of_sulu,pol:sultanate_of_sulu
+1600,Philippines,120.85075,5.676,36.319,,,pol:sultanate_of_sulu,pol:sultanate_of_sulu
+1600,Philippines,120.86775,13.65325,32.719,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,120.9065,5.72925,32.099,,,pol:sultanate_of_sulu,pol:sultanate_of_sulu
+1600,Philippines,121.0395,12.2345,74.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,121.1645,5.81425,44.987,,,pol:sultanate_of_sulu,pol:sultanate_of_sulu
+1600,Philippines,121.28775,18.85225,95.946,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,121.3505,12.091,76.533,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,122.10475,14.822,92.731,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,122.3145,14.67925,51.408,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,123.61875,13.915,31.619,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,123.84575,13.3465,68.174,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,123.92025,13.268,89.446,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,124.06825,13.20625,63.886,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,124.28025,10.59375,97.068,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,124.40325,10.632,96.387,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,124.5245,10.75,33.518,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,124.7335,11.66775,94.704,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,125.1275,10.08325,203.124,pol:spanish_empire,pol:spanish_empire,,
+1600,Philippines,125.33475,5.3875,53.636,,,pol:sultanate_of_maguindanao,pol:sultanate_of_maguindanao
+1600,Philippines,125.46925,5.39975,34.83,,,pol:sultanate_of_maguindanao,pol:sultanate_of_maguindanao
+1600,Philippines,125.65725,9.8375,46.285,pol:spanish_empire,pol:spanish_empire,,
+1600,Philippines,125.669,10.76425,103.813,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,Philippines,125.6725,7.103,252,,,pol:sultanate_of_maguindanao,pol:sultanate_of_maguindanao
+1600,Ryukyu,122.056,29.71475,118.665,pol:ming,pol:ming,pol:ming,pol:ming
+1600,Ryukyu,122.27425,29.824,40.442,pol:ming,pol:ming,pol:ming,pol:ming
+1600,Ryukyu,122.33025,29.93525,68.178,pol:ming,pol:ming,pol:ming,pol:ming
+1600,Ryukyu,124.08675,24.453,225.568,pol:tokugawa,pol:tokugawa,pol:ryukyu,pol:ryukyu
+1600,Ryukyu,129.9215,28.294,57.443,pol:tokugawa,pol:tokugawa,pol:ryukyu,pol:ryukyu
+1600,other,-108.32725,25.10775,83.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-105.7335,22.5,149.369,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-91.83275,18.63975,115.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-81.245,7.48925,77.2,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-80.055,-2.8805,33.143,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-73.73,-42.63025,96.405,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-73.642,-42.39425,129.319,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-73.5855,-42.9335,78.222,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-73.53875,-36.999,31.531,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1600,other,-48.23925,-25.45775,160.374,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-48.021,-25.17175,130.507,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-48.0005,-25.056,80.058,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-47.88775,-25.029,193.185,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-45.446,-23.922,338.697,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-44.3605,-23.166,178.299,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-39.04,-13.463,225.051,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-38.99175,-13.59125,79.429,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,-6.69,62.32325,170.501,,,pol:denmark_norway,pol:denmark_norway
+1600,other,-3.2505,47.34025,87.648,pol:france,pol:france,pol:france,pol:france
+1600,other,-2.2975,47.02075,50.804,pol:france,pol:france,pol:france,pol:france
+1600,other,-1.54325,46.222,85.128,pol:france,pol:france,pol:france,pol:france
+1600,other,-1.397,46.033,174.905,pol:france,pol:france,pol:france,pol:france
+1600,other,4.70925,61.0205,31.726,,,pol:denmark_norway,pol:denmark_norway
+1600,other,4.8285,61.05525,116.706,,,pol:denmark_norway,pol:denmark_norway
+1600,other,4.8455,61.85075,153.725,,,pol:denmark_norway,pol:denmark_norway
+1600,other,4.9565,53.26825,37.088,,,pol:dutch_republic,pol:dutch_republic
+1600,other,4.9645,60.60875,89.61,,,pol:denmark_norway,pol:denmark_norway
+1600,other,4.99425,62,61.88,,,pol:denmark_norway,pol:denmark_norway
+1600,other,4.995,60.89225,31.897,,,pol:denmark_norway,pol:denmark_norway
+1600,other,5.0205,61.36125,37.831,,,pol:denmark_norway,pol:denmark_norway
+1600,other,5.15725,59.6485,68.171,,,pol:denmark_norway,pol:denmark_norway
+1600,other,5.1755,53.3525,83.908,,,pol:dutch_republic,pol:dutch_republic
+1600,other,5.2685,60.027,49.489,,,pol:denmark_norway,pol:denmark_norway
+1600,other,5.395,59.192,31.205,,,pol:denmark_norway,pol:denmark_norway
+1600,other,5.585,59.12375,40.441,,,pol:denmark_norway,pol:denmark_norway
+1600,other,5.63525,53.43325,56.717,,,pol:dutch_republic,pol:dutch_republic
+1600,other,5.93275,59.2385,57.367,,,pol:denmark_norway,pol:denmark_norway
+1600,other,6.133,53.479,43.119,,,pol:dutch_republic,pol:dutch_republic
+1600,other,8.33675,55.44725,59.881,,,pol:denmark_norway,pol:denmark_norway
+1600,other,8.40925,54.7035,80.858,,,pol:denmark_norway,pol:denmark_norway
+1600,other,8.61,54.50625,36.407,,,pol:denmark_norway,pol:denmark_norway
+1600,other,8.81075,58.4625,30.201,,,pol:denmark_norway,pol:denmark_norway
+1600,other,13.185,68.0305,109.303,,,pol:denmark_norway,pol:denmark_norway
+1600,other,14.237,67.376,30.251,,,pol:denmark_norway,pol:denmark_norway
+1600,other,14.826,68.25325,35.315,,,pol:denmark_norway,pol:denmark_norway
+1600,other,16.2765,68.957,106.458,,,pol:denmark_norway,pol:denmark_norway
+1600,other,16.85,68.7345,106.098,,,pol:denmark_norway,pol:denmark_norway
+1600,other,19.43575,70.12625,43.058,,,pol:denmark_norway,pol:denmark_norway
+1600,other,20.83025,70.12625,34.551,,,pol:denmark_norway,pol:denmark_norway
+1600,other,24.8085,71.09625,39.62,,,pol:denmark_norway,pol:denmark_norway
+1600,other,32.961,46.0155,42.515,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate
+1600,other,33.0955,66.56225,68.78,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,33.99475,27.493,41.149,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,other,34.5025,27.96925,62.059,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,other,34.85675,64.71475,30.758,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,35.9225,64.363,35.288,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,39.95425,15.7455,634.563,,,pol:ethiopian_empire,pol:ethiopian_empire
+1600,other,40.25175,15.1315,41.017,,,pol:ethiopian_empire,pol:ethiopian_empire
+1600,other,40.295,14.992,46.76,,,pol:ethiopian_empire,pol:ethiopian_empire
+1600,other,42.44725,66.73975,77.74,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,42.54225,15.29975,109.964,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,other,47.64775,43.945,112.002,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,47.85975,45.35625,47.665,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,47.9365,45.5375,146.027,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,48.01025,45.17575,30.302,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,48.37875,29.40675,46.232,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,other,49.16975,38.98575,30.106,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1600,other,50.01775,44.9475,66.816,,,pol:kazakh_khanate,pol:kazakh_khanate
+1600,other,50.243,45.02625,105.758,,,pol:kazakh_khanate,pol:kazakh_khanate
+1600,other,53.17075,26.8305,78.325,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1600,other,53.90825,26.5295,90.058,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1600,other,53.925,68.3195,39.597,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,56.3485,26.8565,47.797,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1600,other,58.7695,69.35125,82.056,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,66.96575,69.43025,54.725,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,67.05225,69.479,144.155,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,67.202,68.8165,31.803,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,70.05425,73.02875,1686.211,,,pol:tsardom_russia,pol:tsardom_russia
+1600,other,88.04975,21.677,231.46,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,88.44875,21.63525,33.685,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,88.551,21.7595,33.153,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,88.55275,21.59825,40.125,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,88.63475,21.823,38.141,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,89.26425,21.727,38.057,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,90.36625,21.9105,139.628,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,90.48775,22.047,127.184,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,90.51425,21.90125,66.466,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,90.6195,21.8985,50.725,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1600,other,91.28575,22.682,97.164,,,pol:mrauk_u,pol:mrauk_u
+1600,other,91.3335,22.5595,37.48,,,pol:mrauk_u,pol:mrauk_u
+1600,other,91.40325,22.3725,30.752,,,pol:mrauk_u,pol:mrauk_u
+1600,other,91.8395,21.75875,63.047,,,pol:mrauk_u,pol:mrauk_u
+1600,other,92.77175,20.1995,154.72,,,pol:mrauk_u,pol:mrauk_u
+1600,other,93.40175,19.95175,148.624,,,pol:mrauk_u,pol:mrauk_u
+1600,other,93.49275,19.6945,31.684,,,pol:mrauk_u,pol:mrauk_u
+1600,other,93.64975,19.504,103.304,,,pol:mrauk_u,pol:mrauk_u
+1600,other,98.09275,10.89575,187.918,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.12675,9.911,180.388,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.17,11.4505,254.9,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.21225,10.159,44.268,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.23925,13.199,96.231,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.30525,12.33575,463.77,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.3765,11.68125,418.987,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.464,12.3615,35.203,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.467,12.414,50.141,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.47375,10.988,64.672,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.495,10.7975,57.997,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.5415,8.06775,88.121,,,pol:ayutthaya,pol:ayutthaya
+1600,other,98.59625,8.12625,37.355,,,pol:ayutthaya,pol:ayutthaya
+1600,other,99.03,7.6175,78.035,,,pol:ayutthaya,pol:ayutthaya
+1600,other,99.39575,7.23375,32.951,,,pol:ayutthaya,pol:ayutthaya
+1600,other,99.926,9.4895,236.86,,,pol:ayutthaya,pol:ayutthaya
+1600,other,102.97475,11.38825,103.474,,,pol:post_angkor,pol:post_angkor
+1600,other,103.19,10.739,78.02,,,pol:post_angkor,pol:post_angkor
+1600,other,103.7755,10.47475,39.299,,,pol:post_angkor,pol:post_angkor
+1600,other,106.92075,20.827,167.298,,,pol:trinh_lords,pol:trinh_lords
+1600,other,107.40425,20.90275,72.064,,,pol:trinh_lords,pol:trinh_lords
+1600,other,107.847,21.34425,37.25,pol:ming,pol:ming,,
+1600,other,109.30025,12.216,34.763,pol:champa,pol:champa,pol:champa,pol:champa
+1600,other,110.44125,21.17475,131.891,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,110.598,20.86925,49.855,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,112.53,21.5965,83.01,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,112.715,21.68725,138.415,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,116.954,23.42275,108.396,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,117.33025,23.5835,224.495,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,118.291,24.41275,136.481,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,118.4315,38.96575,147.15,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,119.4755,25.25025,46.844,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,120.85875,27.96975,83.888,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.10975,27.9545,34.041,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.18325,27.8635,31.857,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.8045,29.134,43.876,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.81,31.33025,165.124,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.842,29.9945,83.501,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.8745,29.14325,91.091,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,121.935,31.193,66.641,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,122.06025,30.296,109.213,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,122.28425,30.42475,63.569,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,122.3135,30.25225,39.861,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,122.9995,39.5205,31.248,pol:ming,pol:ming,pol:ming,pol:ming
+1600,other,124.187,39.8175,67.451,pol:ming,pol:ming,,
+1600,other,124.6185,37.96275,53.129,,,pol:joseon,pol:joseon
+1600,other,124.845,38.5485,32.15,,,pol:joseon,pol:joseon
+1600,other,125.926,34.70975,43.655,,,pol:joseon,pol:joseon
+1600,other,125.9815,34.76375,48.171,,,pol:joseon,pol:joseon
+1600,other,125.98575,34.873,53.466,,,pol:joseon,pol:joseon
+1600,other,126.043,34.53475,32.611,,,pol:joseon,pol:joseon
+1600,other,126.0655,35.07375,40.307,,,pol:joseon,pol:joseon
+1600,other,126.09625,34.7365,48.969,,,pol:joseon,pol:joseon
+1600,other,126.133,34.84175,36.847,,,pol:joseon,pol:joseon
+1600,other,126.304,37.77275,48.685,,,pol:joseon,pol:joseon
+1600,other,126.32025,36.57225,120.603,,,pol:joseon,pol:joseon
+1600,other,126.36975,37.4565,113.262,,,pol:joseon,pol:joseon
+1600,other,126.5715,34.15475,34.237,,,pol:joseon,pol:joseon
+1600,other,126.88275,34.18575,32.97,,,pol:joseon,pol:joseon
+1600,other,126.88975,34.33575,30.999,,,pol:joseon,pol:joseon
+1600,other,127.105,34.4625,64.881,,,pol:joseon,pol:joseon
+1600,other,127.72875,34.613,72.239,,,pol:joseon,pol:joseon
+1602,Atlantic,-24.786,16.77725,35.31,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,Atlantic,-24.744,14.8335,62.788,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,British Isles,-10.2375,53.9815,148.863,pol:england,pol:england,pol:ireland_1800,pol:ireland_1800
+1602,British Isles,-9.6695,53.129,31.561,pol:england,pol:england,pol:ireland_1800,pol:ireland_1800
+1602,British Isles,-6.96975,56.46225,78.264,,,pol:scotland,pol:scotland
+1602,British Isles,-6.686,56.57175,73.063,,,pol:scotland,pol:scotland
+1602,British Isles,-6.443,57.0055,106.273,,,pol:scotland,pol:scotland
+1602,British Isles,-6.1485,56.12125,41.618,,,pol:scotland,pol:scotland
+1602,British Isles,-6.1405,56.89225,30.261,,,pol:scotland,pol:scotland
+1602,British Isles,-6.07875,57.3615,62.083,,,pol:scotland,pol:scotland
+1602,British Isles,-5.20175,55.88825,121.711,,,pol:scotland,pol:scotland
+1602,British Isles,-2.99575,59.1335,47.501,,,pol:scotland,pol:scotland
+1602,British Isles,-2.89175,59.2755,47.757,,,pol:scotland,pol:scotland
+1602,British Isles,-2.239,49.1815,119.91,pol:france,pol:france,pol:france,pol:france
+1602,Caribbean,-87.96275,17.9735,111.931,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-82.32625,9.40625,62.347,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-82.1985,9.34525,49.376,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-82.1555,9.162,50.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-80.91,23.24,40.243,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-80.31925,23.12375,79.89,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-79.613,22.79725,88.399,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-79.09875,8.28025,43.965,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-78.31325,22.40225,296.027,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-73.70425,18.1045,46.245,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-71.52075,17.58675,41.197,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-68.772,18.16925,108.728,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-65.5585,18.08675,134.194,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-63.993,10.7815,54.976,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-62.33925,9.84575,47.234,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-62.30075,9.9645,51.962,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Caribbean,-60.68975,9.12625,45.732,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Ceylon,79.70775,9.5085,47.437,pol:portuguese_empire,pol:portuguese_empire,pol:ceylon_interior,pol:ceylon_interior
+1602,Ceylon,79.8505,9.67475,65.666,pol:portuguese_empire,pol:portuguese_empire,pol:ceylon_interior,pol:ceylon_interior
+1602,East Indies,116.024,-3.7,2098.092,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar
+1602,East Indies,123.018,-8.4,507.809,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,East Indies,125.51,-8.27475,140.86,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,East Indies,128.41,-3.627,175.012,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,Japan,129.00525,32.9685,165.157,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,129.0105,32.876,31.491,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,129.36225,33.18425,163.161,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,129.90025,31.8305,44.893,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,130.0985,32.1855,91.272,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,130.199,30.47075,36.064,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,130.44075,32.61225,30.711,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,132.1915,33.892,129.721,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,132.38025,34.2575,91.789,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,132.45575,34.10225,69.037,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,132.871,34.236,38.847,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,132.949,34.2115,64.337,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,133.07025,34.158,41.409,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,133.07275,36.096,31.62,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,133.09325,34.29,30.671,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Japan,139.3555,34.71575,91.15,pol:tokugawa,pol:tokugawa,pol:japan_transition,pol:japan_transition
+1602,Mediterranean,1.393,38.64825,80.185,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1602,Mediterranean,8.21925,40.99225,51.219,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1602,Mediterranean,8.2255,39.14625,51.315,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1602,Mediterranean,10.74825,33.72125,512.535,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,11.07025,34.64925,47.893,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,11.134,34.67325,100.946,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,13.8905,40.722,46.274,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1602,Mediterranean,14.66825,44.7845,86.308,pol:venice,pol:venice,pol:venice,pol:venice
+1602,Mediterranean,14.9495,38.4765,37.196,pol:spanish_empire,pol:spanish_empire,pol:spain_1800,pol:spain_1800
+1602,Mediterranean,14.99675,44.0775,111.505,pol:venice,pol:venice,pol:venice,pol:venice
+1602,Mediterranean,15.311,43.81425,32.204,pol:venice,pol:venice,pol:venice,pol:venice
+1602,Mediterranean,16.21275,43.387,56.441,pol:venice,pol:venice,pol:venice,pol:venice
+1602,Mediterranean,16.439,43.3165,395.039,pol:venice,pol:venice,pol:venice,pol:venice
+1602,Mediterranean,23.3345,40.1065,352.14,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,23.41225,37.8975,93.987,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,23.42775,37.7555,82.426,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,23.43175,39.147,47.968,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,23.60175,39.20225,95.754,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,24.36975,37.31075,99.098,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,25.0185,39.51975,41.575,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,25.055,36.969,34.757,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,25.11025,37.008,197.19,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,25.265,36.72725,108.613,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,25.4655,40.459,181.11,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,25.76275,36.77825,121.196,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,26.0215,39.8395,37.404,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,26.5975,37.69175,477.408,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,26.89175,37.0705,109.947,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,27.1775,36.59125,41.01,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,27.302,36.42175,61.448,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,27.53825,40.6035,114.664,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Mediterranean,27.774,36.597,56.974,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,Philippines,120.86775,13.65325,32.719,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,121.0395,12.2345,74.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,121.28775,18.85225,95.946,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,121.3505,12.091,76.533,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,122.10475,14.822,92.731,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,122.3145,14.67925,51.408,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,123.61875,13.915,31.619,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,123.84575,13.3465,68.174,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,123.92025,13.268,89.446,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,124.06825,13.20625,63.886,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,124.28025,10.59375,97.068,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,124.40325,10.632,96.387,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,124.5245,10.75,33.518,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,124.7335,11.66775,94.704,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,125.1275,10.08325,203.124,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,125.65725,9.8375,46.285,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Philippines,125.669,10.76425,103.813,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,Ryukyu,122.056,29.71475,118.665,pol:ming,pol:ming,pol:ming,pol:ming
+1602,Ryukyu,122.27425,29.824,40.442,pol:ming,pol:ming,pol:ming,pol:ming
+1602,Ryukyu,122.33025,29.93525,68.178,pol:ming,pol:ming,pol:ming,pol:ming
+1602,Ryukyu,124.08675,24.453,225.568,pol:tokugawa,pol:tokugawa,pol:ryukyu,pol:ryukyu
+1602,Ryukyu,129.9215,28.294,57.443,pol:tokugawa,pol:tokugawa,pol:ryukyu,pol:ryukyu
+1602,other,-108.32725,25.10775,83.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-105.7335,22.5,149.369,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-91.83275,18.63975,115.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-81.245,7.48925,77.2,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-80.055,-2.8805,33.143,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-73.73,-42.63025,96.405,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-73.642,-42.39425,129.319,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-73.5855,-42.9335,78.222,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-73.53875,-36.999,31.531,pol:spanish_empire,pol:spanish_empire,pol:spanish_overseas,pol:spanish_overseas
+1602,other,-48.23925,-25.45775,160.374,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-48.021,-25.17175,130.507,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-48.0005,-25.056,80.058,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-47.88775,-25.029,193.185,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-45.446,-23.922,338.697,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-44.3605,-23.166,178.299,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-39.04,-13.463,225.051,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-38.99175,-13.59125,79.429,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,-3.2505,47.34025,87.648,pol:france,pol:france,pol:france,pol:france
+1602,other,-2.2975,47.02075,50.804,pol:france,pol:france,pol:france,pol:france
+1602,other,-1.54325,46.222,85.128,pol:france,pol:france,pol:france,pol:france
+1602,other,-1.397,46.033,174.905,pol:france,pol:france,pol:france,pol:france
+1602,other,32.961,46.0155,42.515,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate
+1602,other,33.99475,27.493,41.149,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,other,34.5025,27.96925,62.059,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,other,42.54225,15.29975,109.964,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,other,48.37875,29.40675,46.232,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,other,49.16975,38.98575,30.106,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1602,other,50.77175,25.6905,46.022,,,pol:ottoman,pol:ottoman
+1602,other,53.17075,26.8305,78.325,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1602,other,53.90825,26.5295,90.058,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1602,other,56.3485,26.8565,47.797,pol:spanish_empire,pol:spanish_empire,pol:portuguese_overseas,pol:portuguese_overseas
+1602,other,88.04975,21.677,231.46,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,88.44875,21.63525,33.685,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,88.551,21.7595,33.153,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,88.55275,21.59825,40.125,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,88.63475,21.823,38.141,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,89.26425,21.727,38.057,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,90.36625,21.9105,139.628,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,90.48775,22.047,127.184,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,90.51425,21.90125,66.466,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,90.6195,21.8985,50.725,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1602,other,107.847,21.34425,37.25,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,109.30025,12.216,34.763,pol:champa,pol:champa,pol:champa,pol:champa
+1602,other,110.44125,21.17475,131.891,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,110.598,20.86925,49.855,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,112.53,21.5965,83.01,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,112.715,21.68725,138.415,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,116.954,23.42275,108.396,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,117.33025,23.5835,224.495,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,118.291,24.41275,136.481,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,118.4315,38.96575,147.15,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,119.4755,25.25025,46.844,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,120.85875,27.96975,83.888,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.10975,27.9545,34.041,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.18325,27.8635,31.857,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.8045,29.134,43.876,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.81,31.33025,165.124,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.842,29.9945,83.501,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.8745,29.14325,91.091,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,121.935,31.193,66.641,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,122.06025,30.296,109.213,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,122.28425,30.42475,63.569,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,122.3135,30.25225,39.861,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,122.9995,39.5205,31.248,pol:ming,pol:ming,pol:ming,pol:ming
+1602,other,124.187,39.8175,67.451,pol:ming,pol:ming,pol:ming,pol:ming
+1603,Atlantic,-24.786,16.77725,35.31,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,Atlantic,-24.744,14.8335,62.788,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,British Isles,-10.2375,53.9815,148.863,,,pol:ireland_1800,pol:ireland_1800
+1603,British Isles,-9.6695,53.129,31.561,,,pol:ireland_1800,pol:ireland_1800
+1603,British Isles,-6.96975,56.46225,78.264,,,pol:scotland,pol:scotland
+1603,British Isles,-6.686,56.57175,73.063,,,pol:scotland,pol:scotland
+1603,British Isles,-6.443,57.0055,106.273,,,pol:scotland,pol:scotland
+1603,British Isles,-6.1485,56.12125,41.618,,,pol:scotland,pol:scotland
+1603,British Isles,-6.1405,56.89225,30.261,,,pol:scotland,pol:scotland
+1603,British Isles,-6.07875,57.3615,62.083,,,pol:scotland,pol:scotland
+1603,British Isles,-5.20175,55.88825,121.711,,,pol:scotland,pol:scotland
+1603,British Isles,-2.99575,59.1335,47.501,,,pol:scotland,pol:scotland
+1603,British Isles,-2.89175,59.2755,47.757,,,pol:scotland,pol:scotland
+1603,British Isles,-2.239,49.1815,119.91,,,pol:france,pol:france
+1603,Caribbean,-87.96275,17.9735,111.931,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-82.32625,9.40625,62.347,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-82.1985,9.34525,49.376,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-82.1555,9.162,50.898,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-80.91,23.24,40.243,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-80.31925,23.12375,79.89,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-79.613,22.79725,88.399,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-79.09875,8.28025,43.965,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-78.31325,22.40225,296.027,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-73.70425,18.1045,46.245,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-71.52075,17.58675,41.197,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-68.772,18.16925,108.728,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-65.5585,18.08675,134.194,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-63.993,10.7815,54.976,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-62.33925,9.84575,47.234,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-62.30075,9.9645,51.962,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Caribbean,-60.68975,9.12625,45.732,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Ceylon,79.70775,9.5085,47.437,,,pol:ceylon_interior,pol:ceylon_interior
+1603,Ceylon,79.8505,9.67475,65.666,,,pol:ceylon_interior,pol:ceylon_interior
+1603,East Indies,116.024,-3.7,2098.092,,,pol:sultanate_of_banjar,pol:sultanate_of_banjar
+1603,East Indies,123.018,-8.4,507.809,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,East Indies,125.51,-8.27475,140.86,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,East Indies,128.41,-3.627,175.012,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,Japan,129.00525,32.9685,165.157,,,pol:tokugawa,pol:tokugawa
+1603,Japan,129.0105,32.876,31.491,,,pol:tokugawa,pol:tokugawa
+1603,Japan,129.36225,33.18425,163.161,,,pol:tokugawa,pol:tokugawa
+1603,Japan,129.90025,31.8305,44.893,,,pol:tokugawa,pol:tokugawa
+1603,Japan,130.0985,32.1855,91.272,,,pol:tokugawa,pol:tokugawa
+1603,Japan,130.199,30.47075,36.064,,,pol:tokugawa,pol:tokugawa
+1603,Japan,130.44075,32.61225,30.711,,,pol:tokugawa,pol:tokugawa
+1603,Japan,132.1915,33.892,129.721,,,pol:tokugawa,pol:tokugawa
+1603,Japan,132.38025,34.2575,91.789,,,pol:tokugawa,pol:tokugawa
+1603,Japan,132.45575,34.10225,69.037,,,pol:tokugawa,pol:tokugawa
+1603,Japan,132.871,34.236,38.847,,,pol:tokugawa,pol:tokugawa
+1603,Japan,132.949,34.2115,64.337,,,pol:tokugawa,pol:tokugawa
+1603,Japan,133.07025,34.158,41.409,,,pol:tokugawa,pol:tokugawa
+1603,Japan,133.07275,36.096,31.62,,,pol:tokugawa,pol:tokugawa
+1603,Japan,133.09325,34.29,30.671,,,pol:tokugawa,pol:tokugawa
+1603,Japan,139.3555,34.71575,91.15,,,pol:tokugawa,pol:tokugawa
+1603,Mediterranean,1.393,38.64825,80.185,,,pol:spain_1800,pol:spain_1800
+1603,Mediterranean,8.21925,40.99225,51.219,,,pol:spain_1800,pol:spain_1800
+1603,Mediterranean,8.2255,39.14625,51.315,,,pol:spain_1800,pol:spain_1800
+1603,Mediterranean,10.74825,33.72125,512.535,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,11.07025,34.64925,47.893,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,11.134,34.67325,100.946,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,13.8905,40.722,46.274,,,pol:spain_1800,pol:spain_1800
+1603,Mediterranean,14.66825,44.7845,86.308,,,pol:venice,pol:venice
+1603,Mediterranean,14.9495,38.4765,37.196,,,pol:spain_1800,pol:spain_1800
+1603,Mediterranean,14.99675,44.0775,111.505,,,pol:venice,pol:venice
+1603,Mediterranean,15.311,43.81425,32.204,,,pol:venice,pol:venice
+1603,Mediterranean,16.21275,43.387,56.441,,,pol:venice,pol:venice
+1603,Mediterranean,16.439,43.3165,395.039,,,pol:venice,pol:venice
+1603,Mediterranean,23.3345,40.1065,352.14,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,23.41225,37.8975,93.987,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,23.42775,37.7555,82.426,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,23.43175,39.147,47.968,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,23.60175,39.20225,95.754,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,24.36975,37.31075,99.098,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,25.0185,39.51975,41.575,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,25.055,36.969,34.757,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,25.11025,37.008,197.19,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,25.265,36.72725,108.613,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,25.4655,40.459,181.11,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,25.76275,36.77825,121.196,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,26.0215,39.8395,37.404,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,26.5975,37.69175,477.408,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,26.89175,37.0705,109.947,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,27.1775,36.59125,41.01,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,27.302,36.42175,61.448,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,27.53825,40.6035,114.664,,,pol:ottoman,pol:ottoman
+1603,Mediterranean,27.774,36.597,56.974,,,pol:ottoman,pol:ottoman
+1603,Philippines,120.86775,13.65325,32.719,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,121.0395,12.2345,74.567,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,121.28775,18.85225,95.946,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,121.3505,12.091,76.533,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,122.10475,14.822,92.731,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,122.3145,14.67925,51.408,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,123.61875,13.915,31.619,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,123.84575,13.3465,68.174,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,123.92025,13.268,89.446,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,124.06825,13.20625,63.886,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,124.28025,10.59375,97.068,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,124.40325,10.632,96.387,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,124.5245,10.75,33.518,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,124.7335,11.66775,94.704,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,125.1275,10.08325,203.124,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,125.65725,9.8375,46.285,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Philippines,125.669,10.76425,103.813,,,pol:spanish_overseas,pol:spanish_overseas
+1603,Ryukyu,122.056,29.71475,118.665,,,pol:ming,pol:ming
+1603,Ryukyu,122.27425,29.824,40.442,,,pol:ming,pol:ming
+1603,Ryukyu,122.33025,29.93525,68.178,,,pol:ming,pol:ming
+1603,Ryukyu,124.08675,24.453,225.568,,,pol:ryukyu,pol:ryukyu
+1603,Ryukyu,129.9215,28.294,57.443,,,pol:ryukyu,pol:ryukyu
+1603,other,-108.32725,25.10775,83.898,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-105.7335,22.5,149.369,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-91.83275,18.63975,115.567,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-81.245,7.48925,77.2,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-80.055,-2.8805,33.143,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-73.73,-42.63025,96.405,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-73.642,-42.39425,129.319,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-73.5855,-42.9335,78.222,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-73.53875,-36.999,31.531,,,pol:spanish_overseas,pol:spanish_overseas
+1603,other,-48.23925,-25.45775,160.374,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-48.021,-25.17175,130.507,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-48.0005,-25.056,80.058,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-47.88775,-25.029,193.185,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-45.446,-23.922,338.697,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-44.3605,-23.166,178.299,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-39.04,-13.463,225.051,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-38.99175,-13.59125,79.429,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,-3.2505,47.34025,87.648,,,pol:france,pol:france
+1603,other,-2.2975,47.02075,50.804,,,pol:france,pol:france
+1603,other,-1.54325,46.222,85.128,,,pol:france,pol:france
+1603,other,-1.397,46.033,174.905,,,pol:france,pol:france
+1603,other,32.961,46.0155,42.515,,,pol:crimean_khanate,pol:crimean_khanate
+1603,other,33.99475,27.493,41.149,,,pol:ottoman,pol:ottoman
+1603,other,34.5025,27.96925,62.059,,,pol:ottoman,pol:ottoman
+1603,other,42.54225,15.29975,109.964,,,pol:ottoman,pol:ottoman
+1603,other,48.37875,29.40675,46.232,,,pol:ottoman,pol:ottoman
+1603,other,49.16975,38.98575,30.106,,,pol:ottoman,pol:ottoman
+1603,other,50.77175,25.6905,46.022,,,pol:ottoman,pol:ottoman
+1603,other,53.17075,26.8305,78.325,,,pol:safavid,pol:safavid
+1603,other,53.90825,26.5295,90.058,,,pol:safavid,pol:safavid
+1603,other,56.3485,26.8565,47.797,,,pol:portuguese_overseas,pol:portuguese_overseas
+1603,other,88.04975,21.677,231.46,,,pol:mughal,pol:mughal
+1603,other,88.44875,21.63525,33.685,,,pol:mughal,pol:mughal
+1603,other,88.551,21.7595,33.153,,,pol:mughal,pol:mughal
+1603,other,88.55275,21.59825,40.125,,,pol:mughal,pol:mughal
+1603,other,88.63475,21.823,38.141,,,pol:mughal,pol:mughal
+1603,other,89.26425,21.727,38.057,,,pol:mughal,pol:mughal
+1603,other,90.36625,21.9105,139.628,,,pol:mughal,pol:mughal
+1603,other,90.48775,22.047,127.184,,,pol:mughal,pol:mughal
+1603,other,90.51425,21.90125,66.466,,,pol:mughal,pol:mughal
+1603,other,90.6195,21.8985,50.725,,,pol:mughal,pol:mughal
+1603,other,107.847,21.34425,37.25,,,pol:ming,pol:ming
+1603,other,109.30025,12.216,34.763,,,pol:champa,pol:champa
+1603,other,110.44125,21.17475,131.891,,,pol:ming,pol:ming
+1603,other,110.598,20.86925,49.855,,,pol:ming,pol:ming
+1603,other,112.53,21.5965,83.01,,,pol:ming,pol:ming
+1603,other,112.715,21.68725,138.415,,,pol:ming,pol:ming
+1603,other,116.954,23.42275,108.396,,,pol:ming,pol:ming
+1603,other,117.33025,23.5835,224.495,,,pol:ming,pol:ming
+1603,other,118.291,24.41275,136.481,,,pol:ming,pol:ming
+1603,other,118.4315,38.96575,147.15,,,pol:ming,pol:ming
+1603,other,119.4755,25.25025,46.844,,,pol:ming,pol:ming
+1603,other,120.85875,27.96975,83.888,,,pol:ming,pol:ming
+1603,other,121.10975,27.9545,34.041,,,pol:ming,pol:ming
+1603,other,121.18325,27.8635,31.857,,,pol:ming,pol:ming
+1603,other,121.8045,29.134,43.876,,,pol:ming,pol:ming
+1603,other,121.81,31.33025,165.124,,,pol:ming,pol:ming
+1603,other,121.842,29.9945,83.501,,,pol:ming,pol:ming
+1603,other,121.8745,29.14325,91.091,,,pol:ming,pol:ming
+1603,other,121.935,31.193,66.641,,,pol:ming,pol:ming
+1603,other,122.06025,30.296,109.213,,,pol:ming,pol:ming
+1603,other,122.28425,30.42475,63.569,,,pol:ming,pol:ming
+1603,other,122.3135,30.25225,39.861,,,pol:ming,pol:ming
+1603,other,122.9995,39.5205,31.248,,,pol:ming,pol:ming
+1603,other,124.187,39.8175,67.451,,,pol:ming,pol:ming
+1609,Atlantic,-24.786,16.77725,35.31,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Atlantic,-24.744,14.8335,62.788,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,British Isles,-10.2375,53.9815,148.863,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-9.6695,53.129,31.561,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-6.96975,56.46225,78.264,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-6.686,56.57175,73.063,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-6.443,57.0055,106.273,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-6.1485,56.12125,41.618,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-6.1405,56.89225,30.261,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-6.07875,57.3615,62.083,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-5.20175,55.88825,121.711,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-2.99575,59.1335,47.501,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-2.89175,59.2755,47.757,pol:england,pol:england,pol:england,pol:england
+1609,British Isles,-2.239,49.1815,119.91,pol:france,pol:france,pol:france,pol:france
+1609,Caribbean,-87.96275,17.9735,111.931,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-82.32625,9.40625,62.347,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-82.1985,9.34525,49.376,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-82.1555,9.162,50.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-80.91,23.24,40.243,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-80.31925,23.12375,79.89,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-79.613,22.79725,88.399,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-79.09875,8.28025,43.965,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-78.31325,22.40225,296.027,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-73.70425,18.1045,46.245,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-71.52075,17.58675,41.197,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-68.772,18.16925,108.728,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-65.5585,18.08675,134.194,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-63.993,10.7815,54.976,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-62.33925,9.84575,47.234,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-62.30075,9.9645,51.962,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Caribbean,-60.68975,9.12625,45.732,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Ceylon,79.70775,9.5085,47.437,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire
+1609,Ceylon,79.8505,9.67475,65.666,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire,pol:portuguese_empire
+1609,East Indies,116.024,-3.7,2098.092,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar,pol:sultanate_of_banjar
+1609,East Indies,123.018,-8.4,507.809,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,East Indies,125.51,-8.27475,140.86,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Japan,129.00525,32.9685,165.157,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,129.0105,32.876,31.491,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,129.36225,33.18425,163.161,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,129.90025,31.8305,44.893,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,130.0985,32.1855,91.272,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,130.199,30.47075,36.064,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,130.44075,32.61225,30.711,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,132.1915,33.892,129.721,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,132.38025,34.2575,91.789,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,132.45575,34.10225,69.037,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,132.871,34.236,38.847,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,132.949,34.2115,64.337,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,133.07025,34.158,41.409,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,133.07275,36.096,31.62,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,133.09325,34.29,30.671,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Japan,139.3555,34.71575,91.15,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Mediterranean,1.393,38.64825,80.185,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Mediterranean,8.21925,40.99225,51.219,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Mediterranean,8.2255,39.14625,51.315,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Mediterranean,10.74825,33.72125,512.535,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,11.07025,34.64925,47.893,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,11.134,34.67325,100.946,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,13.8905,40.722,46.274,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Mediterranean,14.66825,44.7845,86.308,pol:venice,pol:venice,pol:venice,pol:venice
+1609,Mediterranean,14.9495,38.4765,37.196,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Mediterranean,14.99675,44.0775,111.505,pol:venice,pol:venice,pol:venice,pol:venice
+1609,Mediterranean,15.311,43.81425,32.204,pol:venice,pol:venice,pol:venice,pol:venice
+1609,Mediterranean,16.21275,43.387,56.441,pol:venice,pol:venice,pol:venice,pol:venice
+1609,Mediterranean,16.439,43.3165,395.039,pol:venice,pol:venice,pol:venice,pol:venice
+1609,Mediterranean,23.3345,40.1065,352.14,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,23.41225,37.8975,93.987,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,23.42775,37.7555,82.426,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,23.43175,39.147,47.968,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,23.60175,39.20225,95.754,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,24.36975,37.31075,99.098,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,25.0185,39.51975,41.575,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,25.055,36.969,34.757,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,25.11025,37.008,197.19,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,25.265,36.72725,108.613,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,25.4655,40.459,181.11,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,25.76275,36.77825,121.196,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,26.0215,39.8395,37.404,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,26.5975,37.69175,477.408,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,26.89175,37.0705,109.947,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,27.1775,36.59125,41.01,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,27.302,36.42175,61.448,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,27.53825,40.6035,114.664,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Mediterranean,27.774,36.597,56.974,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,Philippines,120.86775,13.65325,32.719,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,121.0395,12.2345,74.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,121.28775,18.85225,95.946,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,121.3505,12.091,76.533,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,122.10475,14.822,92.731,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,122.3145,14.67925,51.408,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,123.61875,13.915,31.619,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,123.84575,13.3465,68.174,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,123.92025,13.268,89.446,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,124.06825,13.20625,63.886,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,124.28025,10.59375,97.068,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,124.40325,10.632,96.387,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,124.5245,10.75,33.518,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,124.7335,11.66775,94.704,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,125.1275,10.08325,203.124,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,125.33475,5.3875,53.636,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,125.46925,5.39975,34.83,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,125.65725,9.8375,46.285,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,125.669,10.76425,103.813,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Philippines,125.6725,7.103,252,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,Ryukyu,122.056,29.71475,118.665,pol:ming,pol:ming,pol:ming,pol:ming
+1609,Ryukyu,122.27425,29.824,40.442,pol:ming,pol:ming,pol:ming,pol:ming
+1609,Ryukyu,122.33025,29.93525,68.178,pol:ming,pol:ming,pol:ming,pol:ming
+1609,Ryukyu,124.08675,24.453,225.568,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,Ryukyu,129.9215,28.294,57.443,pol:tokugawa,pol:tokugawa,pol:tokugawa,pol:tokugawa
+1609,other,-108.32725,25.10775,83.898,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-105.7335,22.5,149.369,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-91.83275,18.63975,115.567,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-81.245,7.48925,77.2,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-80.055,-2.8805,33.143,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-73.73,-42.63025,96.405,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-73.642,-42.39425,129.319,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-73.5855,-42.9335,78.222,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-73.53875,-36.999,31.531,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-48.23925,-25.45775,160.374,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-48.021,-25.17175,130.507,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-48.0005,-25.056,80.058,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-47.88775,-25.029,193.185,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-45.446,-23.922,338.697,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-44.3605,-23.166,178.299,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-39.04,-13.463,225.051,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-38.99175,-13.59125,79.429,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire,pol:spanish_empire
+1609,other,-3.2505,47.34025,87.648,pol:france,pol:france,pol:france,pol:france
+1609,other,-2.2975,47.02075,50.804,pol:france,pol:france,pol:france,pol:france
+1609,other,-1.54325,46.222,85.128,pol:france,pol:france,pol:france,pol:france
+1609,other,-1.397,46.033,174.905,pol:france,pol:france,pol:france,pol:france
+1609,other,32.961,46.0155,42.515,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate,pol:crimean_khanate
+1609,other,33.99475,27.493,41.149,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,other,34.5025,27.96925,62.059,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,other,42.54225,15.29975,109.964,pol:ottoman,pol:ottoman,pol:ottoman,pol:ottoman
+1609,other,53.17075,26.8305,78.325,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1609,other,53.90825,26.5295,90.058,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1609,other,55.86625,26.64125,33.38,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1609,other,56.3485,26.8565,47.797,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1609,other,56.46025,27.0615,41.04,pol:safavid,pol:safavid,pol:safavid,pol:safavid
+1609,other,88.04975,21.677,231.46,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,88.44875,21.63525,33.685,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,88.551,21.7595,33.153,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,88.55275,21.59825,40.125,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,88.63475,21.823,38.141,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,89.26425,21.727,38.057,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,90.36625,21.9105,139.628,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,90.48775,22.047,127.184,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,90.51425,21.90125,66.466,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,90.6195,21.8985,50.725,pol:mughal,pol:mughal,pol:mughal,pol:mughal
+1609,other,107.847,21.34425,37.25,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,109.30025,12.216,34.763,pol:champa,pol:champa,pol:champa,pol:champa
+1609,other,110.44125,21.17475,131.891,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,110.598,20.86925,49.855,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,112.53,21.5965,83.01,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,112.715,21.68725,138.415,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,116.954,23.42275,108.396,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,117.33025,23.5835,224.495,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,118.291,24.41275,136.481,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,118.4315,38.96575,147.15,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,119.4755,25.25025,46.844,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,120.85875,27.96975,83.888,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.10975,27.9545,34.041,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.18325,27.8635,31.857,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.8045,29.134,43.876,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.81,31.33025,165.124,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.842,29.9945,83.501,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.8745,29.14325,91.091,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,121.935,31.193,66.641,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,122.06025,30.296,109.213,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,122.28425,30.42475,63.569,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,122.3135,30.25225,39.861,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,122.9995,39.5205,31.248,pol:ming,pol:ming,pol:ming,pol:ming
+1609,other,124.187,39.8175,67.451,pol:ming,pol:ming,pol:ming,pol:ming

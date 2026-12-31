@@ -76,11 +76,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**292 seats** (117 capital statements, 175 card-place years) over the card-linked polities; **115 (polity, seat, step) rows fail**, which is **47 entries over 39 polities** once steps are merged into year intervals.
+**725 seats** (129 capital statements, 596 card-place years) over the card-linked polities; **130 (polity, seat, step) rows fail**, which is **54 entries over 46 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
-| source | 46 | 111 |
+| source | 53 | 126 |
 | clip | 0 | 0 |
 | snap | 0 | 0 |
 | other | 1 | 4 |
@@ -88,9 +88,11 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | polity | seat (source, card) | years | built km from the face | raw km from the row | cause | note |
 |---|---|---|---|---|---|---|
 | abbasid | Baghdad (capital, wh-469) | 947 CE–969 CE | 186.1 | 186.1 | source | the raw row leaves it 186.1 km outside |
+| ahmadnagar | Aurangabad (card, in-378) | 1600 CE | 3.8 | 3.9 | source | the raw row leaves it 3.9 km outside; the point lies in mughal |
 | aztec | Tenochtitlan (capital, wh-605) | 1429 CE–1439 CE | 6.4 | 6.4 | source | the raw row leaves it 6.4 km outside |
 | baekje | Wiryeseong (capital, jp-054) | 476 CE–660 CE | 63.4 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in goguryeo_kingdom, silla_kingdom |
 | byzantium | Constantinople (capital, wh-436) | 674 CE–681 CE, 1206 CE–1226 CE | 2.6–435.7 | 6.2 | source | the raw row leaves it 6.2 km outside; **the build adds 7.1 km** |
+| champa | Nanjing (card, cnh-506) | 1380 CE, 1390 CE, 1393 CE | 2040.8 | 2033.3 | source | the raw row leaves it 2033.3 km outside; the point lies in ming; **the build adds 7.5 km** |
 | chola | Puhar (capital, wh-547) | 850 CE–897 CE, 1241 CE–1259 CE | 15.2–291.7 | 2.8 | source | the raw row leaves it 79.7 km outside; **the build adds 12.4 km** |
 | fatimid | Cairo (capital, wh-478) | 1169 CE–1171 CE | 856.5 | 857.6 | source | the raw row leaves it 857.6 km outside |
 | georgia | Kutaisi (capital, wh-454) | 1085 CE–1098 CE | 27.2 | 27.1 | source | the raw row leaves it 27.1 km outside; the point lies in seljuk |
@@ -99,19 +101,24 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | han | Chang'an (capital, cnh-213) | 6 CE–9 CE | 763.8 | 763.8 | source | the raw row leaves it 763.8 km outside; the point lies in xin |
 | inca | Cusco (capital, wh-612) | 1440 CE–1449 CE, 1540 CE–1571 CE | 7.2–121.8 | 7.2 | source | the raw row leaves it 7.2 km outside; the point lies in spanish_empire |
 | indo_greeks | Alexandria on the Caucasus (capital, gr-784) | 111 BCE–79 BCE, 51 BCE–13 CE | 166.0–443.4 | 166.0 | source | the raw row leaves it 166.0 km outside |
+| japan_transition | Battle of Sekigahara (card, jp-406) | 1600 CE | 40.3 | 40.3 | source | the raw row leaves it 40.3 km outside; the point lies in japan_west |
+| joseon | Beijing (card, cnh-797) | 1645 CE | 675.4 | 671.9 | source | the raw row leaves it 671.9 km outside; the point lies in qing; **the build adds 3.5 km** |
 | kanem_bornu | Kanem-Bornu (card, wh-573) | 1075 CE, 1382 CE, 1846 CE | 3.1–312.5 | 3.1 | source | the raw row leaves it 312.5 km outside |
+| liao_dynasty | Kaesong (card, ko-339) | 1097 CE, 1101 CE | 158.5 | 158.3 | source | the raw row leaves it 158.3 km outside; the point lies in goryeo |
 | makuria | Old Dongola (capital, wh-585) | 347 CE–1278 CE, 1294 CE–1414 CE | 38.0 | 38.0 | source | the raw row leaves it 38.0 km outside |
 | malacca | Malacca (capital, wh-565) | 1459 CE–1511 CE | 108.0 | 102.2 | source | the raw row leaves it 102.2 km outside; **the build adds 5.8 km** |
 | mamluk_egypt | Cairo (capital, wh-485) | 1241 CE–1249 CE | 345.9 | 348.7 | source | the raw row leaves it 348.7 km outside |
-| maratha | Maratha Empire (card, wh-707) | 1719 CE | 66.3 | 66.3 | source | the raw row leaves it 66.3 km outside; the point lies in mughal |
+| moghulistan | Saray-Jük (card, ru-124) | 1399 CE | 1476.1 | 1476.1 | source | the raw row leaves it 1476.1 km outside; the point lies in golden_horde |
 | mughal | Agra (capital, wh-699) | 1540 CE | 440.8 | 440.8 | source | the raw row leaves it 440.8 km outside |
 | mughal | Old Delhi (capital, wh-699) | 1741 CE–1743 CE | 30.0 | 29.9 | source | the raw row leaves it 29.9 km outside |
+| nepal_1800 | Beijing (card, wh-718) | 1796 CE, 1799 CE | 2757.6 | 2757.6 | source | the raw row leaves it 2757.6 km outside; the point lies in qing |
 | northern_wei | Pingcheng (capital, cnh-330) | 402 CE–533 CE | 48.7 | 48.7 | source | the raw row leaves it 48.7 km outside |
 | ottoman | Constantinople (capital, wh-687) | 1919 CE–1922 CE | 27.6–40.8 | 27.4 | source | the raw row leaves it 27.4 km outside; the point lies in uk_1920 |
 | ottoman | Didymoteicho (capital, wh-687) | 1361 CE–1363 CE | 67.6–107.4 | 67.6 | source | the raw row leaves it 111.5 km outside; the point lies in byzantium |
 | ottoman | Edirne (capital, wh-687) | 1365 CE–1374 CE | 98.8 | 98.8 | source | the raw row leaves it 98.8 km outside; the point lies in byzantium |
+| oyo_empire | Abomey (card, wh-737) | 1724 CE, 1727 CE | 91.0 | 90.9 | source | the raw row leaves it 90.9 km outside |
 | pagan | Bagan (capital, wh-558) | 850 CE–859 CE | 6.1 | 6.1 | source | the raw row leaves it 6.1 km outside; the point lies in pyu_city_states |
-| portuguese_empire | Lisbon (capital, wh-675) | 1582 CE–1639 CE | 5529.0–7410.8 | 5526.5 | source | the raw row leaves it 7403.8 km outside; the point lies in spanish_empire; **the build adds 2.5 km** |
+| portuguese_empire | Lisbon (capital, wh-675) | 1582 CE–1599 CE, 1609 CE–1639 CE | 5529.0–7410.8 | 5526.5 | source | the raw row leaves it 7403.8 km outside; the point lies in spanish_empire; **the build adds 2.5 km** |
 | ptolemaic | Alexandria (capital, gr-767) | 171 BCE–166 BCE | 6.3 | 14.0 | source | the raw row leaves it 14.0 km outside; the point lies in seleucid |
 | qin | Xianyang (capital, cnh-191) | 751 BCE–352 BCE | 11.8–51.5 | 11.4 | other | the Xianyang row of the Qin-dynasty card (cnh-191) has no start or end qualifier and is read across the whole series (750 BCE on), while the dated Wikidata statement for the Qin state (cnh-155) reads 350–221 BCE: before 350 BCE the registry itself does not say Xianyang was Qin's seat |
 | qin | Xianyang (capital, cnh-191) | 351 BCE–317 BCE | 51.5 | 51.5 | source | the raw row leaves it 51.5 km outside |
@@ -121,14 +128,14 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | rome | Rome (capital, rm-091) | 481 BCE–339 BCE, 407 CE–413 CE, 455 CE–457 CE | 2.8–23.6 | 2.8 | source | the raw row leaves it 2.8 km outside |
 | rus | Kyiv (capital, ru-036) | 1236 CE–1240 CE | 711.8 | 711.1 | source | the raw row leaves it 711.1 km outside |
 | safavid | Safavid Empire (card, wh-695) | 1736 CE | 758.4 | 758.4 | source | the raw row leaves it 758.4 km outside |
-| sasanian | Sasanian Empire (card, rm-553) | 224 CE, 226 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
+| sasanian | Sasanian Empire (card, rm-553) | 224 CE | 347.8 | 347.7 | source | the raw row leaves it 347.7 km outside; the point lies in parthia |
 | seleucid | Antioch (capital, gr-769) | 240 BCE–220 BCE | 25.2 | 25.2 | source | the raw row leaves it 25.2 km outside; the point lies in ptolemaic |
+| sena_dynasty | Odantapuri (card, in-811) | 1200 CE | 148.4 | 148.4 | source | the raw row leaves it 148.4 km outside |
 | song_state | Song (card, cnh-157) | 639 BCE, 547 BCE, 287 BCE | 4.0 | 4.0 | source | the raw row leaves it 4.0 km outside; the point lies in chu |
-| songhai | Gao (capital, wh-572) | 1595 CE–1608 CE | 387.8–388.7 | 387.8 | source | the raw row leaves it 388.7 km outside |
 | spanish_empire | Madrid (capital, wh-674) | 1809 CE–1811 CE | 78.6–83.2 | 78.6 | source | the raw row leaves it 83.2 km outside |
 | sui | Chang'an (capital, wh-521) | 623 CE–627 CE | 176.6–392.2 | 176.6 | source | the raw row leaves it 176.6 km outside; the point lies in tang |
 | sumer | Sumer (card, wh-172) | 2005 BCE | 109.9 | 110.0 | source | the raw row leaves it 110.0 km outside |
-| visigoths | Visigothic Kingdom (card, rm-626) | 711 CE | 63.8 | 63.8 | source | the raw row leaves it 63.8 km outside |
+| visigoths | Visigothic Kingdom (card, rm-626) | 589 CE, 711 CE | 63.5–63.8 | 63.5 | source | the raw row leaves it 63.5 km outside; the point lies in franks |
 | vladimir_suzdal | Vladimir-Suzdal (card, ru-079) | 1200 CE | 10.3 | 10.3 | source | the raw row leaves it 10.3 km outside; the point lies in rus |
 | western_jin | Jin dynasty (card, cnh-293) | 311 CE, 316 CE–317 CE | 125.5 | 125.9 | source | the raw row leaves it 125.9 km outside; the point lies in han_zhao |
 | yan | Yan (card, ko-056) | 301 BCE | 46.4 | 46.4 | source | the raw row leaves it 46.4 km outside |
@@ -477,6 +484,328 @@ bytes; `check-history.js`'s coarse-crossings base 1,148 → 2,433 (`docs/atlas-y
 
 The same audit added 72 series (3 linked: the Congo Free State, the British Raj, Qajar Iran; 69 unlinked) and raised `build-history.js`'s stop rule
 from 12 to 24 MB (`HIST_STOP_BYTES`, the owner). `history.bin` 11,296,500 → 11,623,512 bytes (`docs/atlas-year-audits/1900.md`).
+
+### 8.5 Ireland before the Union (1799–1800)
+
+In the [1800 audit](atlas-year-audits/1800.md) the owner chose the existing Irish polygon. Cliopatria v0.2.0 (CC BY 4.0)
+includes it in both Kingdom of Great Britain rows, 1799 and 1800–19. `ireland-before-union` selects the **one whole component**
+containing Dublin (6.26° W, 53.35° N) for `ireland_1800`. The two original coordinate arrays have separate SHA-256 pins.
+The build rejects a changed source, a point in a hole, a second match or an edge within 1 km. The only new line on the map is
+the existing coastline. The ordinary island rule still applies offshore.
+
+### 8.6 Great Britain before the Union (1799–1800)
+
+`britain-before-union` uses the complement of §8.5 on exactly the same two rows, with the same hashes and Dublin check.
+Malta stays with the 1800 row. From 1801 `uk_1801` uses the full source through 1819. Wikidata (CC0, SPARQL checked
+2026-12-24) dates the ends of Q161885 and Q215530 and the start of Q174193 to 1 January 1801. The Atlas shows 31 December.
+The row dates alone would miss this change entirely.
+
+### 8.7 Dutch East Indies (1800–02)
+
+`dutch-indies-1800` keeps all the Dutch East Indies components. The checked point is Batavia (106.82° E, 6.18° S).
+Where the Batavian Republic also holds a piece, the colonial row prevails. The Netherlands remains separately selectable.
+At 1800 the build resolves 164 pieces covering 188,920.38 km² after snapping to the coast. This precedence does not extend to
+the Sultanate of Bima. As in §8.5, the check pins the source array and requires a unique containing polygon and a 1 km margin.
+
+### 8.8 French India (1800–02)
+
+`french-india-1800` uses the same whole-row check on Réunion (55.53° E, 21.12° S), one of the islands Cliopatria
+puts in French India. That row prevails over the French Consulate on three pieces (4,379.84 km² at 1800).
+The two rules in §§8.7–8.8 assign duplicate land once, leaving the other neighbours' claims untouched. Both retain the
+source's grouping of possessions under a single name. Neither resolves the history of occupation within that group.
+
+### 8.9 Kartli-Kakheti (1801–02)
+
+`russia-kartli-1801` uses `derive.row` on Cliopatria's Kingdom of Georgia of 1800–02. The box 42–48° E, 40–44° N selects
+one complete ring, 36 vertices and 54,638.2 km². No box edge becomes a border. Tbilisi is 89.2 km inside. The Russian
+Empire's source row spans 1799–1802, so the build pins that entire row and checks applicability against each of its two
+steps. Only the second gains the ring (+54,616.2 km² before snapping). The Georgian series ends with 1800.
+Wikidata Q282475 (CC0) supplies the dated name from 1762 through 1800. The annexation year is 1801
+([Kingdom of Kartli-Kakheti](https://en.wikipedia.org/wiki/Kingdom_of_Kartli-Kakheti), English Wikipedia contributors,
+CC BY-SA 4.0, checked 2026-12-24). The owner approved this transfer. The western Georgian rows keep their own borders.
+
+### 8.10 England excluding Ireland (1691–1706)
+
+The [1700 audit](atlas-year-audits/1700.md) uses the owner-approved component selections below. All geometries come from
+Seshat's Cliopatria v0.2.0 (CC BY 4.0). [Component checks](atlas-year-audits/1700/components.csv) give the feature indices,
+coordinate hashes, inside and outside probes and distances to the nearest edge for §§8.10–8.24. Each rule requires a unique
+containing polygon and at least 100 m clearance. The closest probe is over 4 km inside. Areas here precede the coast snap.
+A rule's optional `years` constrains the displayed step, including when a series borrows a different year's row. A straddling
+step fails the build. The rules in §§8.5, 8.6 and 8.8 are now explicitly restricted to their original windows.
+
+`england-1691` excludes the whole 90,604 km² component containing Dublin from England's 1691–1705 row and the 1706
+step of the 1706–08 row. Cardiff stays with London. Scotland takes precedence as described in §8.15.
+
+### 8.11 Ireland from the England rows (1691–1708)
+
+`ireland-1691` selects only the Dublin polygon from the two rows in §8.10. Belfast lies on the same component. The separate
+Irish crown continues through the change of mainland sovereign title in 1707. The earlier England row still groups the islands.
+
+### 8.12 Great Britain before the source changes its name (1707–08)
+
+`britain-1707` takes the complement of §8.11 on the last England row. Great Britain starts at the 1707 snapshot after the
+union on 1 May. Edinburgh and London now share this selection. The Irish selection remains distinct.
+
+### 8.13 Ireland on the first Great Britain row (1709–56)
+
+`ireland-1709` takes the one 90,622 km² component containing Dublin. The 1709 row edge changes the source title and geometry,
+not the date of the union. This window ends with the row. The later 1799–1800 window remains governed by §8.5.
+
+### 8.14 Great Britain on its first named row (1709–56)
+
+`britain-1709` uses the complement of §8.13. The Dublin check and pin must agree with the Irish selection. Neither series
+extends automatically into the 1757 row. See §8.6 for the later handover to the United Kingdom.
+
+### 8.15 Scotland before the union (1691–1706)
+
+`scotland-1691` borrows the final Scottish row (1602–08, feature 8548) in `rowsAt`. It removes the 3,518 km² component
+containing Belfast and gives the rest precedence over England. This supplies the missing land boundary and avoids a second
+claim in Ulster. The generalisation puts Berwick in Scotland in error. No modern line or hand-drawn correction was used.
+
+### 8.16 Brandenburg and its dependencies (1700–17)
+
+`brandenburg_electorate-1700` keeps the complement of the Königsberg component of Brandenburg-Prussia. The remainder includes
+Berlin, western possessions and a Gold Coast outlier. The 1702 royal row overlaps 122,601 km² of this source composite.
+Selecting both would duplicate Berlin. Neither this rule nor §8.17 uses that row.
+
+### 8.17 Prussia from the composite (1700–17)
+
+`ducal_prussia-1700` selects the 38,668 km² polygon containing Königsberg (20.50° E, 54.71° N). The 1701 royal title is
+a dated label on that component. It does not change the electoral lands. The source's next composite row in 1718 contains
+only an African remnant and is excluded.
+
+### 8.18 Electoral Saxony (1700–01)
+
+`saxony-1700` selects the 32,669.81 km² Dresden polygon. It equals the separate Saxon row of 1699. The fourth field of
+this `rowsAt` step specifies the Commonwealth source for these years alone. Adding the name to the series as a whole would
+also select the Commonwealth in 1791–93, overlapping the existing Saxon steps.
+
+### 8.19 Polish–Lithuanian Commonwealth (1700–01)
+
+`commonwealth-1700` takes the complement of §8.18. Warsaw remains in the Commonwealth. A shared ruler does not make
+Dresden part of that state. The source continues the grouping at the next row edge.
+
+### 8.20 Portugal excluding the Muscat duplicate (1700–05)
+
+`portugal-1700` removes the detached 4,585.99 km² component containing the land probe at 58.73° E, 23.32° N. It lies
+entirely in the Yarubid row. The Portuguese aggregate omits it too. Lisbon remains the home capital throughout this
+component window. At the 1706 source edge the earlier aggregate series resumes.
+
+### 8.21 Dutch Cape Colony (1700–20)
+
+`dutch_cape-1700` takes the 25,721 km² polygon around Cape Town from the six components named Dutch Cape Coast.
+The VOC settlement in southern Africa is distinct from the WIC holdings in §8.22.
+
+### 8.22 Dutch Gold Coast (1700–20)
+
+`dutch_gold_coast-1700` uses the complement of §8.21. Inland Elmina is a control. The West African remainder still
+encloses English Cape Coast Castle. There is no separate castle polygon to remove through this selector.
+
+### 8.23 Lorraine (1700–01)
+
+`lorraine-1700` checks the component at Nancy and gives the complete ducal row precedence over France. The raw overlap is
+13,631 km². The selection reflects restoration in 1697 and carries no change to other French neighbours.
+
+### 8.24 Comtat Venaissin (1700–01)
+
+`comtat-1700` checks the Carpentras area and retains the complete papal territory over the French claim (2,319 km²).
+The 1677–1701 source interval is split before 1700 so the new precedence can apply only in the two approved years.
+
+### 8.25 Papal Comtat Venaissin (1600–01)
+
+For this and §§8.26–39 see the [1600 review and dated sources](atlas-year-audits/1600.md). The [rule ledger](atlas-year-audits/1600/rules.csv) identifies **every** component check by its exact geometry-fixes ID, source index, dates, SHA-256, interior point, minimum distance, action and precedence. [Dependencies](atlas-year-audits/1600/dependencies.csv) includes retained components, their areas and comparison with neighbouring outlines. All are adaptations of Cliopatria v0.2.0, CC BY 4.0. No guessed line. Indices start at zero.
+
+Keep 7544 whole over France 8480, which covers all 2,320.898 km². The county was papal. The competing Dutch fragment at Orange is outside the home selection. This rule expires before the separate §8.24 interval.
+
+### 8.26 Dutch Republic (1600–01)
+
+Only 8516.2. Keep the 35,402 km² home area including Amsterdam and Ostend. Component 0 near Pulicat anticipates a Dutch holding. Component 1 is Orange, the stadholder's separate principality. No Orange border is supplied independently.
+
+### 8.27 Ottoman Chios (1600–01)
+
+8504 takes precedence over Genoa where the two overlap on Chios (26.02 E, 38.32 N). The island capitulated in 1566. Genoese row 8241 spans that change. Outside this interval the disputed face remains.
+
+### 8.28 Japan before the shogunate (1600–02)
+
+Exclude components 0–3 from both 8503 and 8550. The remaining land goes to the transition series. In 1600–01, 8523 remains independently selectable with normal handling of the six intersections. In 1602 only 8550 supplies Japan. No rule equates the two polygons to the armies at Sekigahara.
+
+### 8.29 Tokugawa shogunate (1603–08)
+
+Continue the four component exclusions on 8550 after the change of government. Ieyasu's appointment and Edo seat begin in 1603. No edit to 1609 or the Osaka campaign years.
+
+### 8.30 Ryukyu (1600–08)
+
+Use the complement of the Japanese selections in §§8.28–29. The four polygons have identical counterparts in both sources. Their approximate areas from south to north are 405, 431, 2,184 and 1,372 km². Shuri belongs here. Stop at the next source change in 1609.
+
+### 8.31 Scotland (1595–1608)
+
+In 8358 and 8548 exclude only component 0 in north-east Ireland. Its area is 3,516.262 km² and its geometry is identical across the two steps. The restriction ends before any later borrowing of 8548.
+
+### 8.32 England and Wales (1595–1608)
+
+Remove parts 1 and 3 of 8481 and parts 0 and 3 of 8525 and 8542 from England. Keep Wales and the source's Man component. The accession of James VI in England in 1603 does not cause a merger.
+
+### 8.33 Kingdom of Ireland (1595–1608)
+
+Start with the three main Irish parts from §8.32 in their own years. Seven checked `derive.row` additions restore detached Antrim and the north-east from §8.31 in each step, plus 8547.10 (1,026.457 km² around Cork) in 1602–08. The Kinsale expedition conferred no province. Dungannon, Armagh and Baltimore still lack land coverage here. No reconstructed wartime frontier. Earlier and later runs remain separate.
+
+### 8.34 Kingdom of Portugal (1600–08)
+
+Use 8253 at its last year, 1581, with priority over the shared peninsula. Its mainland is exactly reproduced in 8206 and 8862. Preserve 222.73 km² outside the union mainland at the coast. Madeira and the Azores match the Portuguese aggregates on both sides. Retain the Muscat group, omit the 68,798 km² Arabian interior component 2 and remove Bahrain component 1 from 1602. The point at Lisbon is unchanged.
+
+### 8.35 Spain (1600–08)
+
+Use the remainder of 8540 and 8547 after Portuguese precedence. Exclude components 0–4, 10–11 and 19 in 8540 and 0–4, 10–12 and 20 in 8547. Those parts cover the Portuguese island and Gulf groups, the southern Netherlands and, on the second row, Cork. Neither a shared ruler nor an occupation elsewhere in Europe joins this selection to the Austrian Habsburgs.
+
+### 8.36 Spanish Netherlands (1600–08)
+
+Use 8540.19 and 8547.20 as the distinct southern group under Albert and Isabella. Brussels and Antwerp select it. No border transfer after Nieuwpoort or at the start of the siege of Ostend.
+
+### 8.37 Portuguese Ceylon (1600–08)
+
+Only 8535.59, containing Colombo and Galle. Its 19,015.394 km² are disjoint from 8509. That interior wrongly titled Portuguese Ceylon in the source is inseparable into Kandy and Jaffna. Keep one geographic selection there.
+
+### 8.38 Other Portuguese possessions (1600–08)
+
+From 8535 retain 22–24, 26–33, 41, 44–58, 60–63 and 65–71. Separate geographic components include the Brazilian coast, Atlantic islands, African and Indian Ocean holdings, Malacca and Macao. Keep the two 8511 components in their own series. Flags on reach and timing, especially Goa, Ambon and Timor, are in A3 of the audit.
+
+### 8.39 Spanish overseas possessions (1600–08)
+
+Keep the other 52 parts of 8535, excluding every part in §§8.37–38. These include the American mainland group, the Caribbean, Canaries and Philippines. The union of the three complementary sets recovers all 91 original parts exactly. The parent series resumes in 1609.
+
+### 8.40 Scotland (1399–1401)
+
+Exclude Man (6168.0, 766.41 km²) from the five parts of the Kingdom of Scotland, 1314–1474. Its lordship under the English crown does not justify drawing Scotland there. Leave the local gap. Retain the other four parts. The rule and those in §§8.41–45 pin the source hashes and select whole parts by an interior point with a 10 m minimum clearance. All use the same three display years and zero-based part numbers. See [1400, A3–A5](atlas-year-audits/1400.md), [part bounds and WGS84 areas](atlas-year-audits/1400/components.csv) and [ownership on both sides of the window](atlas-year-audits/1400/probes.csv).
+
+### 8.41 England (1399–1401)
+
+Exclude 6795.2 (Brest area, 7,123.34 km²) after its return in 1397 and 6795.5 (eastern Ireland, 3,839.05 km²) for separate selection. Keep the four remaining parts of the 1395–1401 source row including Calais and the English possessions in Gascony. Removing a returned enclave leaves a gap where the Breton outline does not cover it.
+
+### 8.42 English Pale (1399–1401)
+
+Select only 6795.5. Dublin is in this component. The item refers to the Lordship of Ireland, the geometry only to its eastern core. Preserve the surrounding gaps and the unmodified English source step outside the window. No all-Ireland outline is available here.
+
+### 8.43 Crown of Aragon (1399–1401)
+
+Exclude 6744.0 (Malta) and 6744.1 (Sicily) from the eight parts of the 1395–1401 row. Keep 6744.2–7 including Iberian, Balearic and Sardinian land. The Sardinian parts represent the inherited extent alongside Arborea.
+
+### 8.44 Kingdom of Sicily (1399–1401)
+
+Exclude each of 6744.2–7 by a checked point. This leaves 6744.0 (474.63 km²) and 6744.1 (22,421.28 km²) under Maria and Martin. Palermo and Mdina test the two surviving parts. Together the complementary selectors account for all eight source parts exactly once. Naples remains a separate selection.
+
+### 8.45 Kingdom of Cyprus (1399–1401)
+
+Remove the Antalya part 6531.2 (793.18 km²) after its surrender in 1373. Keep the island and Corycus components of the 1363–1486 row. The raw inclusion of the coastal enclave does not guarantee that the mapped town falls inside the final coast. Do not extend the enclave to force that result.
+
+For §§8.46–8.63 see the [1300 decisions](atlas-year-audits/1300/decisions.md) and [component measurements](atlas-year-audits/1300/components.csv). Each edit covers only 1300. The source positions and component numbers start at zero. Areas are WGS84 before fitting the coast. Checked interior points and source hashes are in `geometry-fixes.json`. Selections revert to the pre-existing series rules on both sides.
+
+### 8.46 Scotland (5996.0, 1300)
+
+Keep 5996.1 and the other island components. Exclude Man during English intervention. The Scottish selection does not settle the allegiance of individual castles. The checked component measures 766.41 km².
+
+### 8.47 England (5990.4, 1300)
+
+Keep the British and Gascon portions, including the disputed continental holdings. Remove the Irish component from England so it can have its own selection. The checked component measures 37,337.20 km².
+
+### 8.48 Lordship of Ireland (5990.4, 1300)
+
+Select only this component for the lordship. It approximates the extent of the lordship, including liberties, without claiming effective English government across Ireland. Dublin tests the selection. The checked component measures 37,337.20 km².
+
+### 8.49 Crown of Aragon (6041.0, 1300)
+
+Exclude Malta here. Include it with Frederick's Sicily. The checked component measures 474.63 km².
+
+### 8.50 Crown of Aragon (6041.1, 1300)
+
+Exclude Sicily here. The crown's dynastic connection did not make Frederick's government a mainland province. The checked component measures 22,421.28 km².
+
+### 8.51 Crown of Aragon (6041.2, 1300)
+
+Exclude the Ibiza component here. Use Majorca's own outline, avoiding duplicate coverage. The checked component measures 1,122.82 km².
+
+### 8.52 Crown of Aragon (6041.3, 1300)
+
+Exclude the Mallorca component here. Use the separate kingdom's row 5887. The checked component measures 4,810.15 km².
+
+### 8.53 Crown of Aragon (6041.4, 1300)
+
+Exclude Menorca here. The transfer in §8.62 gives the island to the restored kingdom. Keep 6041.5 for Aragon. The checked component measures 992.97 km².
+
+### 8.54 Kingdom of Sicily (6041.2, 1300)
+
+Remove Ibiza from the Sicilian selection. The island belongs to the Majorca group. The checked component measures 1,122.82 km².
+
+### 8.55 Kingdom of Sicily (6041.3, 1300)
+
+Remove Mallorca from the Sicilian selection. Row 5887 supplies it independently. The checked component measures 4,810.15 km².
+
+### 8.56 Kingdom of Sicily (6041.4, 1300)
+
+Remove Menorca from the Sicilian selection, with a separate donor check in §8.62. The checked component measures 992.97 km².
+
+### 8.57 Kingdom of Sicily (6041.5, 1300)
+
+Remove Iberia from this selection. The two remaining parts are Sicily and Malta. Palermo and Mdina test them. The Angevin mainland uses row 5961. The checked component measures 92,504.86 km².
+
+### 8.58 Empire of Trebizond (6008.1, 1300)
+
+Exclude the Crimean part. A title to the Perateia gives insufficient support for this extent. Keep the Black Sea coast around Trebizond. The checked component measures 1,331.13 km².
+
+### 8.59 Kingdom of Bohemia (5981.2, 1300)
+
+Exclude the detached Polish component. Wenceslaus's coronation does not establish Bohemian administration throughout it. Retain the two other parts and leave Kraków unassigned. The checked component measures 26,610.86 km².
+
+### 8.60 Majapahit (6000.0, 1300)
+
+Select only eastern Java. Do not extend an early government to Sumatra and adjacent islands on the strength of the later literary list. Six other components are excluded. The checked component measures 78,236.53 km².
+
+### 8.61 Genoa (5935.0, 1300)
+
+Remove Chios before the Zaccaria occupation. The remaining six parts keep their inherited treatment, including the contested land with Pisa. The checked component measures 1,348.46 km².
+
+### 8.62 Kingdom of Majorca (6041.4, 1300)
+
+Add the complete Menorca polygon to the three components of Majorca. The other five donor components are outside the extraction box. Keep the donor exclusions in §§8.53 and 8.56. The checked donor measures 992.97 km².
+
+### 8.63 Byzantium (5935.0, 1300)
+
+Add the complete Chios polygon to Byzantium before the Zaccaria acquisition. The six other Genoese parts lie outside the box. Genoa excludes this part under §8.61. The checked donor measures 1,348.46 km².
+
+### 8.64 England (5200.1, 1200)
+
+Keep only the British component of the Angevin row (148,823.04 km²). London is inside, Dublin and Rouen outside. No extra division of the March is drawn. The checked interior point is (-1.5668936, 52.9563599). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.65 Lordship of Ireland (5200.2, 1200)
+
+Keep the separate Irish polygon (30,998.86 km²) for the lordship. It includes Dublin. It cannot resolve the limits of local government, and neither the later 1300 outline nor the Pale supplies land. The checked interior point is (-7.0330030, 53.3608265). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.66 Angevin lands (5200.0, 1200)
+
+Keep the whole continental polygon (243,319.44 km²), including Rouen and Bordeaux. John’s French fiefs get a descriptive selection. These three mutually exclusive selectors exhaust the source once. The checked interior point is (1.1709674, 46.4801998). The row hash is `6dfa95120a9d949bd9fb773d4293c4e9a840a66e720a4c06c9a8f99e37a32fc2`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.67 Kingdom of Norway (5167.0, 1199–1201)
+
+Exclude the northern Scottish mainland polygon (9,979.36 km²). Retain the distinct islands, including Orkney and Shetland. The exclusion does not assign that land to Scotland. The checked interior point is (-4.3892662, 58.2503815). The row hash is `772fe7b51ea6f15dc9d91796bfc78bd9a1cfdd8668089ae4cde5b08ad0ffad80`. See the [1200 component inventory](atlas-year-audits/1200/components.csv) and [decision 4](atlas-year-audits/1200/decisions.md).
+
+### 8.68 England (4744.1, 1100–1105)
+
+Keep the British part of Norman England (148,864.24 km² before conflation). Henry took the English throne in 1100. The Channel separates this land from Robert's after his return. The checked point is (−1.5668799, 52.9563599). Marcher authority and the Scottish frontier remain approximate. The 1099–1146 donor has hash `ec6b4a43895e02dd368b12a47297e71b3ea9cc11364d7f9708d9c42bc1d85e32`. See [decision 4](atlas-year-audits/1100/decisions.md) and [components](atlas-year-audits/1100/components.csv).
+
+### 8.69 Normandy (4744.0, 1100–1105)
+
+Use only the continental part of the same pinned row as §8.68 (37,909.95 km²). Robert Curthose resumed government. The 1101 invasion and Alton agreement leave the two selections separate. Stop before Tinchebray. The checked point is (0.0419184, 49.1175117). No extra territory for claims in Maine. See [decision 4](atlas-year-audits/1100/decisions.md).
+
+### 8.70 León and Castile (4727.1, 1099–1101)
+
+Retain the western component (245,201.92 km²) for Alfonso VI. The source combines governments and does not resolve counties within this polygon. The checked point is (−5.4017568, 41.6517944). The 1099–1110 donor has hash `6006d1c6dfaed98f1314a4160a4a3e026c83c1ef3500571384516116e9822f59`. See [decision 5](atlas-year-audits/1100/decisions.md) and [components](atlas-year-audits/1100/components.csv).
+
+### 8.71 Valencia (4727.0, 1099–1101)
+
+Keep the separate eastern component (11,946.49 km²) of §8.70 for Jimena following Rodrigo's death. Stop before the 1102 evacuation. The checked point is (−0.7242601, 39.8699894). Support from Alfonso does not settle local administration. The extent is approximate. See [decision 5](atlas-year-audits/1100/decisions.md) and [donor checks](atlas-year-audits/1100/donors.csv).
+
+### 8.72 Kingdom of León (4023.0, 990–1009)
+
+Use the whole source component on the existing neutral series. This is a dated selection in `unlinked-series.json`, with no clipping rule in `geometry-fixes.json`. The point at (−5.57032, 42.60003) lies inside. The extent represents a composite realm across the 999 succession. Portuguese county autonomy, raids at Astorga and Compostela and uncertain recovery dates limit what the fill can show. The two endpoints follow the source row. Keep the 1199–1201 return separate and leave §8.70 on its own series. See [decision 6](atlas-year-audits/1000/decisions.md#6-france-low-countries-burgundies-and-iberia) and the [coast comparison](atlas-year-audits/1000/donor-area-leon.csv).
 
 ## 9. Islands with no owner (2026-12-06)
 

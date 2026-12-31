@@ -192,7 +192,7 @@ function staticChecks() {
   // a state card must NOT carry one: the shape is the whole question there, and a dot would answer it
   ok(maps.filter((c) => !c.map.dot).length > 0, "…and at least one card whose question is the shape alone");
   const withFacts = cards.filter((c) => c.facts && c.facts.length);
-  ok(withFacts.length > 0, "map cards carry a facts box", withFacts.length);
+  ok(withFacts.length > 0, "map cards carry facts for derivative questions", withFacts.length);
   withFacts.forEach((c) => {
     ok(c.facts.every((f) => Array.isArray(f) && f.length === 2 && typeof f[0] === "string" && typeof f[1] === "string"), c.id + ": facts are [label, value] string pairs");
     ok(c.facts.every((f) => !/[<>]/.test(f[0] + f[1])), c.id + ": facts are plain text");
@@ -244,6 +244,10 @@ function staticChecks() {
     const said = String(l.note || "").replace(/<[^>]*>/g, "").trim(), drawn = [].concat(l.also || [], l.area || [], l.routes || []);
     ok(String(l.name || "").trim().length > 0 || (said.length > 20 && drawn.length > 0 && (l.also || []).every((a) => String(a.name || "").trim())),
       c.id + ": …and names the place it marks (or, with no one place, its several places and a legend note)", JSON.stringify({ name: l.name, note: said.slice(0, 60), drawn: drawn.length }));
+    if (!l.ask && l.also && l.also.length) {
+      ok(said || l.also.every((a) => /^(birth|death|capital|site)$/.test(a.role)),
+        c.id + ": additional places have roles or an explanatory map note");
+    }
   });
   ok(/o\.locator\s*=\s*c\.locator/.test(ser), "serializeCardData carries `locator` through");
   ok(/\.locator\s*=\s*p\.locator/.test(rev), "revertCard restores `locator`");
@@ -337,6 +341,8 @@ async function browserChecks(page) {
      are gone. The fit of all 51 states is swept through the real windows by test-atlas-windows.js section 6 (the engine's actual zoom and card-faces box, the drawn outline measured). */
   sect("4. the map is a map: it turns, it zooms, and it selects nothing");
   await study("geo-004");   // Rhode Island — the deepest ordinary zoom in the deck
+  const clue = await page.locator(".map-card").first().evaluate((h) => h.previousElementSibling.innerText);
+  ok(/shad.*state/i.test(clue) && !/Rhode Island/i.test(clue), "the caption above the question explains the shading without naming the state", clue);
   const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
   ok(v0.zoom > 20, "Rhode Island opens zoomed in on itself", Math.round(v0.zoom));
   ok(Math.abs(v0.lon + 71.5) < 1 && Math.abs(v0.lat - 41.6) < 1, "…and centred on it", v0.lon + " " + v0.lat);
@@ -351,8 +357,7 @@ async function browserChecks(page) {
   ok(v1.lon !== v0.lon || v1.lat !== v0.lat, "dragging turns the globe", JSON.stringify(v1));
   ok(Math.abs(v1.zoom - v0.zoom) < 1e-6, "…and does not zoom it");
 
-  // CHANGED 2026-12-16 (on request): the zoom buttons are back above 640 px (gone everywhere 2026-12-15); a phone pinches
-  ok((await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, '.map-card .mc-btn[data-mc="in"], .map-card .mc-btn[data-mc="out"]')), "the window's zoom buttons show above 640 px and are hidden on a phone");
+  ok(await page.locator('.map-card [data-mc="in"]').isVisible() && await page.locator('.map-card [data-mc="out"]').isVisible(), "both zoom buttons are visible");
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.wheel(0, -240);
   await page.waitForTimeout(150);
@@ -471,8 +476,7 @@ async function browserChecks(page) {
   const back = await page.evaluate(() => ({
     answer: (document.querySelector(".answer .val") || {}).textContent,
     mapKept: !!document.querySelector(".map-card"),
-    facts: [...document.querySelectorAll(".cf-tile")].map((t) => t.querySelector(".cf-k").textContent),
-    factVals: [...document.querySelectorAll(".cf-tile")].map((t) => t.querySelector(".cf-v").textContent),
+    data: !!document.querySelector(".answer .dt, .card-facts"),
     sources: document.querySelectorAll(".src-item").length,
     markers: [...document.querySelectorAll("sup.fn")].map((s) => s.textContent),
     canvas: document.querySelector(".map-card canvas").toDataURL().length,
@@ -480,8 +484,7 @@ async function browserChecks(page) {
   ok(/Rhode Island/i.test(back.answer || ""), "the answer names the state", back.answer);
   ok(back.mapKept, "the map stays on the back of the card");
   ok(back.canvas !== before, "revealing repaints the map (it names what it was shading)");
-  ok(back.facts.length >= 3, "the facts box has tiles", back.facts.join(" / "));
-  ok(back.factVals.every((v) => v && v.trim()), "every fact tile has a value");
+  ok(!back.data, "the map answer has no data rows or figure tiles");
   ok(back.sources >= 5, "the card meets the five-source bar", back.sources);
   ok(back.markers.length >= 5, "the abstract carries footnote markers", back.markers.length);
   ok(back.markers.every((m) => /^\d+$/.test(m)), "every marker was numbered by wireFootnotes", back.markers.join(","));
@@ -514,7 +517,7 @@ async function browserChecks(page) {
   /* 7. A CAPITAL IS A DOT. Shading Rhode Island and asking for Providence says only which state, which is
      what was reported — and the failure is silent twice over: a dot that never resolves leaves a card that
      is a perfectly good STATE card under a city's question, and a dot drawn but never named on the reveal
-     leaves the reader looking at a gold speck nobody accounted for. So both ends are asserted, and the
+     leaves the reader looking at a red speck nobody accounted for. So both ends are asserted, and the
      resolution is asserted as `mc-failed` NOT being set, since a missing capital table is exactly what
      would take the dot away without a word. */
   sect("7. a capital card puts a dot on its city");
@@ -528,13 +531,11 @@ async function browserChecks(page) {
   ok(dotState.attr === "Providence", "the card carries its city", dotState.attr);
   ok(/providence/i.test(dotState.said) === false && /city|capital/i.test(dotState.said), "the canvas asks about a city without naming it", dotState.said);
 
-  /* The dot is the Atlas's focus mark: the gold at FULL strength, where the shape around it is a tint. So
-     the pure triple appearing in a small, round quantity is the dot and nothing else on the card — the
-     outline is `TINT_SEL.line`, a different colour, and the fill is a blend of this one. */
-  const dotPx = await page.evaluate((rgb) => {
+  // The capital's red square must remain distinct from the area tint.
+  const dotPx = await page.evaluate(() => {
     const cv = document.querySelector(".mc-canvas"), g = cv.getContext("2d");
     const d = g.getImageData(0, 0, cv.width, cv.height).data;
-    const want = rgb.split(",").map(Number);
+    const want = [200, 69, 60];
     let n = 0, minx = 1e9, maxx = -1e9, miny = 1e9, maxy = -1e9;
     for (let i = 0; i < d.length; i += 4) {
       if (d[i] === want[0] && d[i + 1] === want[1] && d[i + 2] === want[2]) {
@@ -543,7 +544,7 @@ async function browserChecks(page) {
       }
     }
     return { n: n, w: maxx - minx, h: maxy - miny, dpr: cv.width / cv.getBoundingClientRect().width };
-  }, /const TINT_SEL = \{\s*rgb:\s*"([\d,]+)"/.exec(APP)[1]);
+  });
   ok(dotPx.n > 30, "the city is painted on the globe at full strength", dotPx.n);
   ok(dotPx.w > 0 && dotPx.w <= Math.ceil(14 * dotPx.dpr) && dotPx.h <= Math.ceil(14 * dotPx.dpr), "…as a dot rather than a region", dotPx.w + "×" + dotPx.h);
 
@@ -613,7 +614,7 @@ async function browserChecks(page) {
        dispatches on exactly these names, so a rename here is a control that silently does nothing. */
     /* Two more since: the window's own Relief button (Oct 2026, on request; `folio_window_relief_v1`) and its Biomes leaf button (2026-12-05, docs/atlas.md §2
        "Biomes": "a leaf button in every window's top-right column"). Still pinned by name, all six. */
-    // CHANGED 2026-12-15 (on request): no atlas button; the full-screen button and its X (no data-mc) came the same day. CHANGED 2026-12-16: the zoom buttons are back (hidden by CSS on a phone)
+    // The full-screen button and its X (no data-mc) replaced the atlas button.
     ok(loc.mcKinds === "biome,full,home,in,,out,relief" || loc.mcKinds === "biome,home,in,out,relief", "it carries the zoom, recentre, relief and biome buttons (and full screen) — no atlas button", loc.mcKinds);
     /* A locator is an ANNOTATION on a card whose answer is already showing, so unlike a map card's window
        it NAMES the place from the start — holding it back would be asking a question nobody was asked. */

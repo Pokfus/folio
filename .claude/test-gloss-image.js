@@ -103,33 +103,67 @@ async function openGlossEditor(page, base, key) {
      term look as though it ships no picture. */
   await page.goto(base + "#admin", { waitUntil: "load" });
   await page.reload({ waitUntil: "load" });
-  await page.waitForFunction(() => !!window.GLOSSARY);
-  await page.waitForTimeout(700);
-  await page.evaluate(() => {
-    const b = [...document.querySelectorAll("button")].find((x) => /^glossary$/i.test(x.textContent.trim()));
-    if (b) b.click();
-  });
-  await page.waitForTimeout(400);
+  const tab = page.locator('button[data-atab="glossary"]');
+  await tab.waitFor({ state: "attached", timeout: 120000 });
+  await tab.evaluate((b) => b.click());
+  await page.waitForFunction(() => !!document.querySelector("[data-gkey]"), null, { timeout: 120000 });
   /* A TERM THAT SHIPS NO PICTURE, deliberately.  Section 4 ends by asserting that clearing the URL
      drops the overlay delta ENTIRELY — which is what happens on a term with nothing shipped.  On a
      term that HAS a shipped picture the same gesture correctly writes a null tombstone instead (see
      `setGlossImageEdit`), so opening the first row in the list made the test's meaning depend on
      whether that row happened to have been illustrated yet. */
+  // On a cold load the eager keys arrive before the picture table. Opening a row requests
+  // glossExtra even when the idle preload has yet to start. An empty table cannot guide selection.
+  if (!key) {
+    await page.evaluate(() => {
+      if (!Object.keys(window.GLOSSARY_IMAGES || {}).length) document.querySelector("[data-gkey]").click();
+    });
+    await page.waitForFunction(() => Object.keys(window.GLOSSARY_IMAGES || {}).length > 0, null, { timeout: 120000 });
+  }
   await page.evaluate((want) => {
     const rows = [...document.querySelectorAll("[data-gkey]")];
     /* Reopening a NAMED term matters on the second call: by then the first call's edit is in
        GLOSSARY_IMAGES, so "the first term with no picture" is a different term. */
     const pick = want ? rows.find((r) => r.getAttribute("data-gkey") === want)
       : rows.find((r) => !(window.GLOSSARY_IMAGES || {})[r.getAttribute("data-gkey")]);
-    (pick || rows[0]).click();
+    if (!pick) throw new Error(want ? "Missing glossary row: " + want : "No unillustrated glossary row");
+    pick.click();
   }, key || null);
-  await page.waitForTimeout(400);
+  await page.locator('[data-gimgfield="src"]').waitFor({ state: "attached", timeout: 120000 });
 }
 
 (async () => {
   await new Promise((r) => server.listen(0, r));
   const base = "http://127.0.0.1:" + server.address().port + "/";
   const browser = await chromium.launch(LAUNCH);
+  // Hold the first definition back on a phone. An empty popup should still show progress.
+  const phone = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  let release;
+  const pending = new Promise(resolve => { release = resolve; });
+  await phone.route("**/glossary-extra.js", async route => { await pending; await route.continue(); });
+  await phone.goto(base + "#card/ru-505", { waitUntil: "domcontentloaded" });
+  const term = phone.locator(".abstract .ttip").first();
+  await term.waitFor();
+  check("the full name is bold before definitions arrive", (await phone.locator(".abstract b").allTextContents()).includes("Vladimir Ilyich Ulyanov"));
+  check("the answer shows no data rows while definitions load", !await phone.locator(".answer .dt, .card-facts").count());
+  await term.click();
+  check("a pending definition has a visible loading icon", await phone.locator(".gloss-win [role=status] .dl-globe").isVisible());
+  release();
+  await phone.waitForFunction(() => document.querySelector(".gloss-desc")?.textContent);
+  check("the definition replaces the loading icon", !await phone.locator(".gloss-loading").count());
+  await closeGloss(phone);
+  // Inspect the wait in the click's own turn, then let the image fail.
+  await phone.route(HTTP_IMG, route => route.abort());
+  const waiting = await term.evaluate((el, src) => {
+    window.GLOSSARY_IMAGES[el.dataset.k] = { src, title: "Test plate" };
+    el.click();
+    return !!document.querySelector(".gloss-win[data-imgwait] > .gloss-loading .dl-globe");
+  }, HTTP_IMG);
+  check("the image wait shows the icon outside the hidden body", waiting);
+  await phone.locator(".gloss-loading").waitFor({ state: "detached" });
+  check("the image wait ends with the definition visible", !await phone.locator(".gloss-win[data-imgwait]").count());
+  await phone.close();
+
   const page = await browser.newPage();
   const errs = [];
   page.on("pageerror", (e) => errs.push("pageerror: " + e));

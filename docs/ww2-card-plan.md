@@ -579,7 +579,7 @@ Three traps. **A term whose surface is an ordinary English word** — `Resistanc
 narrower head word, and this collection has a great many of them because operation code names were
 chosen to be ordinary words. **Operation names need their full form as the head word** (`Operation
 Barbarossa`, not `Barbarossa`) for the same reason. And **the Holocaust terms need particular care in a
-three-sentence description**: a glossary entry is the shortest thing on the site and the least room in
+short description**: a glossary entry is the shortest thing on the site and the least room in
 which to be careless, so those descriptions should be drafted from the museum and memorial-institution
 definitions, which exist precisely because the wording matters.
 

@@ -3,19 +3,10 @@
    Keys: `<card> <victors|losers> <place> <in|out>`. A fixed one must be removed (test-war-sides.js fails on a listed key that now holds). */
 "use strict";
 module.exports = {
- /* cnh-205's war was re-dated to 221/220 – 214 BCE by the China audit of 2026-12-22 (b19d37f5); it was 215 – 214 when history.bin was built. In 220 Cliopatria still draws Qi at Linzi, and the
-    card's own Yue extent begins in 215: the next rebuild of history.bin takes the new span, and these four then hold and must be removed */
+ /* The 1800 audit's history rebuild picked up the 2026-12-22 change to cnh-205's dates.
+    The Yue extent now holds Panyu, Hanoi and Hepu. At 220 BCE Linzi still lies in Qi. */
  "cnh-205 victors Linzi in": {
   "cause": "cliopatria-excludes"
- },
- "cnh-205 losers Panyu in": {
-  "cause": "member-not-drawn"
- },
- "cnh-205 losers Hanoi in": {
-  "cause": "member-not-drawn"
- },
- "cnh-205 losers Hepu in": {
-  "cause": "member-not-drawn"
  },
  "gr-561 victors Olympia in": {
   "cause": "table-neutral"

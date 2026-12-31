@@ -31,6 +31,7 @@ const check=(name,ok,extra)=>{console.log((ok?"ok    ":"FAIL  ")+name+(extra?"  
 
 // 1) admin editor: open a card, confirm the live fields + auto-linked abstract render
 await p.goto("http://127.0.0.1:5603/#admin",{waitUntil:"load"});await p.waitForTimeout(1200);
+check("a fresh Admin visit opens the dashboard", await p.isVisible(".dsh-wrap"));
 // the editor opens on the Dashboard tab now — ask for Cards, as a reader would
 await p.evaluate(()=>{const t=document.querySelector('.admin-tab[data-atab="cards"]'); if(t) t.click();});
 await p.waitForTimeout(600);
@@ -58,6 +59,16 @@ const edited = await p.evaluate(()=>{
 });
 check("typing saves to the admin overlay", edited.saved, JSON.stringify(edited));
 check("edit marks the card as edited", edited.rowEdited && edited.revertShown, JSON.stringify(edited));
+const ageField = p.locator('.ces-field[data-field="answerDate"]');
+await ageField.dblclick();
+await ageField.evaluate(el => {
+  el.querySelector(".dt-v").textContent = "625–500 kya";
+  el.dispatchEvent(new Event("input", { bubbles:true }));
+});
+await ageField.blur();
+await p.waitForFunction(()=>localStorage.getItem("folio_admin_v1").includes("625.000–500.000 years ago"));
+check("the card and its saved edit expand both ends of a range",
+  await ageField.locator(".dt-v").first().textContent() === "625.000–500.000 years ago");
 // undo it so the overlay is left clean
 await p.evaluate(()=>{const b=document.querySelector("#adminRevert"); if(b) b.click();});
 await p.waitForTimeout(400);
@@ -68,6 +79,33 @@ await p.waitForTimeout(300);
 check("HTML source box opens and fills", await p.evaluate(()=>{
   const ta=document.querySelector("#cesSrcTa"); return !!ta && !ta.hidden && /<!-- QUESTION -->/.test(ta.value) && /<!-- ABSTRACT -->/.test(ta.value);
 }));
+
+// The same alternate names are bold on the card and in its editable background.
+const bg = p.locator('.ces-field[data-field="abstract"]');
+await p.fill("#adminSearch","eg-093");
+await p.click('[data-open="eg-093"]');
+await bg.filter({hasText:"Netjerikhet"}).waitFor();
+const names = () => bg.locator("b, strong").allTextContents();
+check("alternate names show up in the editor", (await names()).join() === "Djoser,Netjerikhet,Tosorthros");
+await p.click("#cesSrcToggle");
+const source = p.locator("#cesSrcTa");
+check("generated formatting stays out of the source", !/ans-term|data-auto|<b>Netjerikhet/.test(await source.inputValue()));
+await source.fill((await source.inputValue()).replace("<b>Djoser</b> was", "<b>Djoser</b> was also"));
+check("source changes reapply the same formatting", (await bg.textContent()).includes("was also") && (await names()).includes("Netjerikhet"));
+await bg.evaluate(el => {
+  el.dispatchEvent(new MouseEvent("dblclick", {bubbles:true}));
+  const text = [...el.querySelectorAll("b")].find(b => b.textContent === "Netjerikhet").firstChild;
+  getSelection().setBaseAndExtent(text, 0, text, text.length);
+  document.execCommand("bold");
+});
+check("turning off a generated bold name records a plain name", (await source.inputValue()).includes('<span class="ans-term">Netjerikhet</span>'));
+await p.goto("http://127.0.0.1:5603/#card/eg-093");
+await p.waitForSelector("#cpgBack .abstract");
+check("the card respects the edit and keeps the remaining name bold",
+  (await p.locator("#cpgBack .abstract b").allTextContents()).join() === "Djoser,Tosorthros");
+await p.goto("http://127.0.0.1:5603/#card/wh-208");
+await p.waitForSelector("#cpgBack .abstract");
+check("papyri is a plural, not an alternate name", (await p.locator("#cpgBack .abstract b").allTextContents()).join() === "Papyrus");
 
 // 2) glossary popup from a study card: click a .ttip and confirm the window opens with nested links
 await p.goto("http://127.0.0.1:5603/#decks",{waitUntil:"load"});await p.waitForTimeout(700);
@@ -91,31 +129,54 @@ const g=await p.evaluate(()=>{const w=document.querySelector(".gloss-win");retur
 check("popup has title + description", !!g && g.title && g.desc>20, g?JSON.stringify(g):"");
 check("popup nests further gloss links", !!g && g.nested>0, g?"nested="+g.nested:"");
 
-// 3) admin glossary tab: edit an alias, which must invalidate the scoped index without throwing
+// 3) Open an actual term and wait for the lazy fields.
 await p.goto("http://127.0.0.1:5603/#admin",{waitUntil:"load"});await p.waitForTimeout(1000);
-const gt=await p.evaluate(()=>{const t=[...document.querySelectorAll(".admin-tab,[data-tab]")].find(x=>/gloss/i.test(x.textContent||x.dataset.tab||""));if(gt=t){t.click();return true;}return false;});
-await p.waitForTimeout(700);
-const term=await p.evaluate(()=>{const r=document.querySelector(".admin-card-row .acr-open,[data-gloss]");if(r){r.click();return true;}return false;});
-await p.waitForTimeout(600);
-check("glossary tab reachable", gt||term);
+check("returning to Admin leaves the previous Cards section", await p.isVisible(".dsh-wrap"));
+await p.click('[data-atab="glossary"]');
+await p.locator(".gloss-row[data-gkey]").first().click();
+await p.waitForSelector("#adminGlossTitle",{timeout:60000});
+check("glossary tab opens a term editor", await p.isVisible("#adminGlossTitle"));
+const glossAge = await p.evaluate(()=>{
+  const date = document.querySelector("#adminGlossDates"), desc = document.querySelector("#adminGlossField");
+  date.focus(); date.value = "4.5 Bya"; date.dispatchEvent(new Event("input", { bubbles:true }));
+  desc.focus(); desc.textContent = "Fossils date to 2.6 Mya and 625 kya.";
+  desc.dispatchEvent(new Event("input", { bubbles:true })); desc.blur();
+  return [date.value, desc.textContent, document.querySelector("#adminGlossPreview").textContent];
+});
+check("glossary headings and descriptions expand on edit", glossAge[0] === "4.5 billion years ago"
+  && glossAge[1] === "Fossils date to 2.6 million years ago and 625.000 years ago."
+  && glossAge[2].includes("625.000 years ago"));
+await p.evaluate(()=>document.querySelector("#adminRevert").click());
+// Isolate the editor's chronological sort from future revisions to the actual heading dates.
+const byDate=await p.evaluate(()=>{
+  const dates=window.GLOSSARY_DATES, saved=Object.keys(dates).slice(0,5), original=saved.map(k=>dates[k]);
+  const examples=["c. 780,000 – 33,500 years ago","c. 54,000 years ago","500 BCE","1610s, traditionally 1616","1612"];
+  const picker=document.querySelector("#adminGlossSort");
+  try {
+    saved.forEach((k,i)=>{dates[k]=examples[i];});
+    picker.value="date";picker.dispatchEvent(new Event("change",{bubbles:true}));
+    return [...document.querySelectorAll(".gloss-row[data-gkey]")].map(e=>saved.indexOf(e.dataset.gkey)).filter(i=>i>=0);
+  } finally { saved.forEach((k,i)=>{dates[k]=original[i];}); }
+});
+check("editor sorts ages, ranges and decades by their earliest date", byDate.join()==="0,1,2,3,4", byDate.join());
 
 /* 4) the DASHBOARD is the tab the editor opens on (Aug 2026, on request), and its content figures are
       derived from the shipped files — exact, instant, no network. The People panel needs the account
       database and is covered where a session can be mocked; what is asserted here is that the panel exists
       and says plainly what row-level security will not let it count. */
-// A FRESH session: the remembered position has to be cleared in an init script, not by evaluate — the
-// editor flushes its live position over that key on pagehide, so a clear before the reload is undone by
-// the reload itself. And a reload, not a goto: a goto differing only in the #fragment is a same-document
-// navigation and the editor would keep whatever tab it is already on in memory (CLAUDE.md, Testing).
-await p.addInitScript(()=>{try{localStorage.removeItem("folio_admin_ui_v1");}catch(e){}});
+// Older versions saved the last tab and scroll offset on pagehide. Simulate that record on reload.
+await p.addInitScript(()=>localStorage.setItem("folio_admin_ui_v1",JSON.stringify({
+  tab:"glossary",pane:"editor",glossKey:"Archaeology",scroll:800
+})));
 await p.reload({waitUntil:"load"});await p.waitForTimeout(1600);
 const dash=await p.evaluate(()=>({
   first:(document.querySelector(".admin-tab")||{}).dataset.atab,
   active:(document.querySelector(".admin-tab.active")||{}).dataset.atab,
   wrap:!!document.querySelector(".dsh-wrap"),
+  scroll:document.querySelector("#adminListItems").scrollTop,
   cards:[...document.querySelectorAll(".dsh-card h3")].map(h=>h.textContent),
   cardCount:(document.querySelector(".dsh-tile b")||{}).textContent,
-  real:String((window.CARD_DATA||[]).length),
+  real:(window.CARD_DATA||[]).length.toLocaleString("en"),
   /* Signed out there is nothing in the account database this may read, and the panel must never
      invent one: no figures at all until the request has actually answered. (What it shows when it
      DOES answer is covered by test-account-page.js, which mocks a session.) */
@@ -124,10 +185,47 @@ const dash=await p.evaluate(()=>({
     .map(c=>c.querySelectorAll(".dsh-tile").length)[0],
 }));
 check("Dashboard is the first tab", dash.first==="dashboard", dash.first);
-check("...and a fresh session opens on it", dash.active==="dashboard"&&dash.wrap, JSON.stringify(dash.active));
+check("...and a reload opens it at the top even with a saved editor", dash.active==="dashboard"&&dash.wrap&&dash.scroll===0, JSON.stringify([dash.active,dash.scroll]));
 check("...carrying the content panels", dash.cards.includes("Content")&&dash.cards.includes("Glossary")&&dash.cards.includes("Citations"), JSON.stringify(dash.cards));
 check("...counted from the real data", dash.cardCount===dash.real, dash.cardCount+" vs "+dash.real);
 check("...and inventing no figures before the database has answered", dash.peopleFigures===0, String(dash.peopleFigures));
+
+// 4b) On phones the same panes open one at a time. Search, edit and go back without losing the list.
+const desktop=p.viewportSize();
+await p.setViewportSize({width:390,height:844});
+await p.fill("#dashSearch","wh-001");
+await p.click('[data-result="wh-001"]');
+await p.waitForSelector(".ces-field",{timeout:60000});
+check("a dashboard result opens just the mobile editor", await p.isHidden(".admin-list") && await p.isHidden(".admin-side"));
+await p.click('.ces-field[data-field="question"]');
+check("one tap starts editing on a phone", await p.isVisible(".ces-field.editing"));
+await p.click(".admin-details summary");
+check("card metadata is accessible on a phone", await p.isVisible(".ces-meta"));
+await p.click("#adminBack");
+check("back preserves the query and selection", await p.inputValue("#adminSearch")==="wh-001" && await p.isVisible('.active [data-open="wh-001"]'));
+await p.locator(".acr-check").first().click();
+check("a checked card offers bulk actions", await p.isVisible("#adminMoveBtn") && await p.isChecked('[data-check="wh-001"]'));
+await p.click("#adminClearSel");
+check("clearing selection unchecks the card", !await p.isChecked('[data-check="wh-001"]'));
+await p.click("#adminScope");
+await p.locator(".node-more").first().click();
+check("deck actions work without hover", await p.isVisible(".node-more[aria-expanded=true] + .node-actions"));
+await p.click("#adminBack");
+await p.click("#adminMenu");
+await p.click('[data-atab="quotes"]');
+await p.fill(".pool-search input","ZZNOMATCHZZ");
+check("the phone menu opens a filterable quote list", await p.isHidden(".q-row") && await p.isVisible(".admin-empty"));
+await p.fill(".pool-search input","");
+await p.locator("[data-qopen]").first().click();
+check("the quote form fits the mobile pane", await p.isVisible("#qForm") && await p.locator("#adminListItems").evaluate(el=>el.scrollWidth<=el.clientWidth));
+await p.click("#qCancel");
+await p.click('.tabbar [data-route="home"]');
+// A fresh profile can land on the welcome screen before the daily dashboard.
+await p.waitForSelector("#welcome-dashboard, #admin-edit-fab");
+if (await p.isVisible("#welcome-dashboard")) await p.click("#welcome-dashboard");
+await p.click("#admin-edit-fab");
+check("the phone's Admin button opens the dashboard after visiting Quotes", await p.isVisible(".dsh-wrap"));
+await p.setViewportSize(desktop);
 
 /* 5) ONE DECK PER CARD. The picker was checkboxes and a card could be cross-listed into any number of
       decks; it is radios now, and choosing one MOVES the card rather than adding it. A checkbox creeping

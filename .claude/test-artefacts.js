@@ -194,6 +194,12 @@ function syntheticPool() {
     await spark.goto(base + "#home", { waitUntil: "domcontentloaded" });
     await spark.waitForSelector(".spark-chip");
     check("Spark shows a chest on each chip when both rewards are ready", await spark.locator(".spark-chip .chest-svg:visible").count() === 2);
+    const halos = spark.locator(".spark-chip .reward-rays");
+    const turning = () => halos.evaluateAll((els) => els.filter((el) => getComputedStyle(el, "::before").animationName !== "none").length);
+    check("both chips glow without turning under reduced motion", await halos.count() === 2 && await turning() === 0);
+    await spark.emulateMedia({ reducedMotion: "no-preference" });
+    check("both chips turn their rays with motion on", await turning() === 2);
+    await spark.emulateMedia({ reducedMotion: "reduce" });
     check("Spark puts daily games directly under the quote and keeps progress in the chips",
       await spark.locator(".daily-quote + .banners > .games-sec:first-child").count() === 1 && await spark.locator(".streak-ribbon, #b-review .xp").count() === 0);
     check("Spark keeps one chest slot below the greeting and no meter in Daily games",
@@ -211,7 +217,59 @@ function syntheticPool() {
       const state = JSON.parse(localStorage.folio_v1);
       return state.streakChest === 0 && state.levelChests === 1;
     }));
+    await spark.click(".spark-level");
+    await spark.click("#lvlChest");
+    check("collecting the level chest leaves only the streak glowing",
+      await halos.count() === 1 && await spark.locator(".spark-streak .reward-rays").count() === 1);
+    await spark.click("#chestBtn");
+    await spark.waitForSelector("#chestReveal .chest-name");
+    check("the find shows its rarity and set progress without a moving reveal", await spark.evaluate(() => {
+      const rev = document.querySelector("#chestReveal");
+      return rev.querySelector(".ar-chip").textContent.toLowerCase() === rev.dataset.rar &&
+        rev.querySelector(".chest-meter i").getBoundingClientRect().width > 0 &&
+        !rev.getAnimations({ subtree: true }).length && !document.querySelector(".chest-conf");
+    }));
+    await spark.getByRole("button", { name: "Read about it" }).click();
+    check("the first-chest badge waits for the reader to finish the story",
+      await spark.isVisible(".artefact-pop") && !await spark.isVisible(".ach-pop"));
+    await spark.click(".ar-close");
+    await spark.click('.ach-pop [data-act="later"]');
+    await spark.click(".spark-streak");
+    await spark.click("#streakChest");
+    check("collecting the streak chest clears the last glow even with banner chests waiting", await halos.count() === 0);
+    await spark.getByRole("button", { name: /^Open all/ }).click();
+    await spark.waitForSelector(".chest-batch");
+    check("opening the rest keeps every find and the close control available on a phone",
+      await spark.locator(".cb-find").count() > 1 && await spark.isVisible(".chest-close"));
+    await spark.click(".chest-close");
     await spark.close();
+  }
+
+  // Hold back the descriptions and pictures until after the chest has rolled its only possible find.
+  {
+    const cold = await browser.newPage({ viewport: { width: 820, height: 1180 }, reducedMotion: "reduce" });
+    const id = "great-isaiah-scroll";
+    const owned = require("./artefact-io.js").loadArtefacts().filter((a) => a.id !== id).map((a) => a.id);
+    await cold.addInitScript((ids) => {
+      localStorage.folio_v1 = JSON.stringify({ active: ["egypt"], chests: 1, artefacts: Object.fromEntries(ids.map((k) => [k, 1])) });
+    }, owned);
+    let release;
+    const held = new Promise((resolve) => { release = resolve; });
+    await cold.route((u) => !u.href.startsWith(base), (r) => r.abort());
+    await cold.route((u) => u.pathname === "/artefacts-extra.js", async (r) => { await held; await r.continue(); });
+    await cold.goto(base + "#home", { waitUntil: "domcontentloaded" });
+    await cold.click("#cbOpen");
+    await cold.click("#chestBtn");
+    check("a cold chest waits for the artefact details", await cold.isHidden("#chestReveal"));
+    release();
+    await cold.waitForSelector("#chestReveal .chest-name");
+    check("the first chest shows the selected artefact's illustration and description", await cold.evaluate(async (id) => {
+      const img = document.querySelector("#chestReveal .chest-art img");
+      if (!img || img.getAttribute("src") !== "artefacts/" + id + ".webp") return false;
+      await img.decode();
+      return img.naturalWidth > 0 && !!document.querySelector("#chestReveal .chest-lede")?.textContent;
+    }, id));
+    await cold.close();
   }
 
   // The cover and reference photo have different sources, credits and zoom targets.

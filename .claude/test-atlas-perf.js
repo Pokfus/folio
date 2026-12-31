@@ -107,7 +107,9 @@ const RELIEF_FACTOR = 2.0;      // relief on: v2 pooled p90 ≤ this × v2's own
    1280 × 800 window gave while the page had its margins. f8f43ec3 (2026-12-10) made the page full-bleed at every width, so the same window drew 1274 × 736,
    1.8 times the pixels, and 45 checks failed at once with no change to the engine. The window is now the one that gives the page its reference frame again
    (still over the 640 px where the phone layout starts); `the frame` below fails if a later layout change moves it, instead of 45 budgets doing so. */
-const VIEWPORT = { width: 802, height: 711 }, REF_FRAME = [796, 647];
+// 2026-12-29: the full-width canvas now starts below 74 px of page chrome.
+// The previous 802 × 711 window produced 802 × 637 locally and in CI.
+const VIEWPORT = { width: 796, height: 721 }, REF_FRAME = [796, 647];
 const REPEATS = 3;              // every gesture runs this many times; the relative gates read the pooled p90 (see the header)
 /* HEAP_BUDGET_MB: the JS heap after the gestures and a forced collection, absolute. CI read 30 MB (run 3567, frame-gate job, 2026-10-15); × 1.25 = 37.5 → 38. What the page holds at that point is the Atlas's own state
    AND the idle-loaded prose (glossary citations, artefacts, card extras: about 38 MB of heap on the sandbox's Chromium, 49 MB → 87 MB); it is the sum a reader's tab carries, so the budget is for both. */

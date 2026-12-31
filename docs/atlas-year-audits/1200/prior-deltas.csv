@@ -1,0 +1,39 @@
+audit,point,lon,lat,year,earlier,current,now_name
+1300,Argostoli (GR),20.48903,38.18109,1299,,pol:venice,Venice
+1300,Argostoli (GR),20.48903,38.18109,1300,,pol:venice,Venice
+1300,Argostoli (GR),20.48903,38.18109,1301,,pol:venice,Venice
+1300,5863.0 x 5991.2,5.19522832,44.38538933,1299,,pol:france,France
+1300,5863.0 x 5991.2,5.19522832,44.38538933,1300,,pol:france,France
+1300,5863.0 x 5991.2,5.19522832,44.38538933,1301,,pol:france,France
+1800,Tbilisi,44.7925,41.7225,1799,Kingdom of Kartli-Kakheti,pol:georgia,Kingdom of Georgia
+1800,Tbilisi,44.7925,41.7225,1800,Kingdom of Kartli-Kakheti,pol:georgia,Kingdom of Georgia
+1800,Beijing,116.39,39.91,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,Beijing,116.39,39.91,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,Beijing,116.39,39.91,1801,Qing Dynasty,pol:qing,Qing dynasty
+1800,Lhasa,91.12,29.65,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,Lhasa,91.12,29.65,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,Lhasa,91.12,29.65,1801,Qing Dynasty,pol:qing,Qing dynasty
+1800,Kashgar,75.99,39.47,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,Kashgar,75.99,39.47,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,Kashgar,75.99,39.47,1801,Qing Dynasty,pol:qing,Qing dynasty
+1800,Mukden,123.42,41.79,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,Mukden,123.42,41.79,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,Mukden,123.42,41.79,1801,Qing Dynasty,pol:qing,Qing dynasty
+1800,She County (Anhui),118.422,29.8697,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,She County (Anhui),118.422,29.8697,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,She County (Anhui),118.422,29.8697,1801,Qing Dynasty,pol:qing,Qing dynasty
+1800,Changzhou,119.968,31.782,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,Changzhou,119.968,31.782,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,Changzhou,119.968,31.782,1801,Qing Dynasty,pol:qing,Qing dynasty
+1800,Beijing (card point),116.386,39.931,1799,Qing Dynasty,pol:qing,Qing dynasty
+1800,Beijing (card point),116.386,39.931,1800,Qing Dynasty,pol:qing,Qing dynasty
+1800,Beijing (card point),116.386,39.931,1801,Qing Dynasty,pol:qing,Qing dynasty
+1300,Lemnos,25.21525,39.92425,1467,,contested:byzantium+genoa,Eastern Roman Empire and Genoa
+1300,Lemnos,25.21525,39.92425,1468,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1469,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1470,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1471,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1472,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1473,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1474,,nested:byzantium+genoa,Eastern Roman Empire
+1300,Lemnos,25.21525,39.92425,1475,,contested:genoa+venice,Genoa and Venice
