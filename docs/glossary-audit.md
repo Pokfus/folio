@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2499 · ongoing.** 18,805 terms, 646 complete, 405 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2500 · ongoing.** 18,805 terms, 646 complete, 405 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -1468,3 +1468,9 @@ Four definitions cite 19 open references. Verified both paired cards and the eig
 Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 screened only. Objects have 529 complete, 289 in research and 208 screened only. Restored 366 approvals with 531 reassessments left, including 126 blocked. Next in object-012 (7 complete, 32 in research and 1 screened only) are Mustard gas, Mōko Shūrai Ekotoba and Nanhai One.
 
 **31 December 2026 · 1.2499 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Derivative questions.** Integrated #1315 at `96fed4e64`. Keep authoring the full date and detail rows and their explicit citations. The new reader asks about their contents individually. Check the citation numbers on the corresponding derivative answers as well as running the inference audit. The 39 reviewed entries of object-011 are complete. Comet nucleus remains screened only. Resume object-012 at Mustard gas, followed by Mōko Shūrai Ekotoba and Nanhai One.
+
+**31 December 2026 · 1.2500 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Source links on follow-up questions.** After #1315, checked the questions generated from every revised row on desktop and phone. Two mask dates produced a separate question asking only for ‘onwards’, and one Mars Ultor question asked only for ‘Possibly’. Moved the time qualifier before both ranges and used ‘Perhaps’ for the competing Mars dates. No dates, cited works, source numbers, illustrations or approval decisions changed. Appended both previous records to their histories.
+
+The five groups from Mars through Mummy mask cite 80 open glossary references across 20 terms. All 42 data rows on the 18 paired cards have both explicit and inferred support. The corresponding 45 derivative answers retain their own source markers. On unchanged main 96fed4e64 there are 2,409 inferred gaps against a ceiling of 1,553. This branch has 2,375 inferred gaps and 1,868 after explicit citations. The units, Psychology flag and missing portrait game tile failures also occurred on unchanged main 9315da7f9. The units check finds four unrecognised brackets here and seven there.
+
+Of 18,805 entries, 646 are complete, 405 in research, 194 blocked and 17,560 screened only. Objects have 529 complete, 289 in research and 208 screened only. Restored 366 approvals with 531 reassessments left, including 126 blocked. Next in object-012 (7 complete, 32 in research and 1 screened only) are Mustard gas, Mōko Shūrai Ekotoba and Nanhai One.

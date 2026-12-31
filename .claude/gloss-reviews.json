@@ -22300,7 +22300,7 @@
   "Mars_(planet)": {
     "reviewedOn": "2026-12-31",
     "digest": "6af492875bb5f9c6a588",
-    "cardDigest": "45873bed8f3bf408b7cc",
+    "cardDigest": "463422fdf27fcce9aeae",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -22319,7 +22319,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Checked the Mars24 sidereal and solar periods, Williams’s distances and gravity, NASA and ESA on seasons, the InSight landing and the revised core models. The EXI image is Gill’s three-filter processing. A planet needs no heading date or Earth window. The answer also pairs rm-908. Kept the god separate, checked the calendar, statue, Satricum inscription and competing days for Mars Ultor. Confirmed the nine additional family references after the ten card sources.",
+    "notes": "Checked the Mars24 sidereal and solar periods, Williams’s distances and gravity, NASA and ESA on seasons, the InSight landing and the revised core models. The EXI image is Gill’s three-filter processing. A planet needs no heading date or Earth window. The answer also pairs rm-908. Kept the god separate, checked the calendar, statue, Satricum inscription and competing days for Mars Ultor. Confirmed the nine additional family references after the ten card sources. The Mars Ultor dates still express uncertainty. Used the qualifier ‘Perhaps’ so the derivative reader tests the alternatives without asking for the qualifier alone.",
     "issues": [],
     "history": [
       {
@@ -22345,6 +22345,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "NASA separates rotation from solar day. The case-folded register pairs both astro-130 and rm-908. Used the astronomy card’s Hope image and a Rome-only redirect for mentions of the god. Retained both homonyms. No Earth window.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-31",
+        "digest": "6af492875bb5f9c6a588",
+        "cardDigest": "45873bed8f3bf408b7cc",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "na",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Checked the Mars24 sidereal and solar periods, Williams’s distances and gravity, NASA and ESA on seasons, the InSight landing and the revised core models. The EXI image is Gill’s three-filter processing. A planet needs no heading date or Earth window. The answer also pairs rm-908. Kept the god separate, checked the calendar, statue, Satricum inscription and competing days for Mars Ultor. Confirmed the nine additional family references after the ten card sources.",
         "issues": []
       }
     ]
@@ -23397,7 +23422,7 @@
   "Mummy_mask": {
     "reviewedOn": "2026-12-31",
     "digest": "5eca4a75ef67b3b38bfd",
-    "cardDigest": "5abd4061fab1db6f1545",
+    "cardDigest": "2b406763e447d5809403",
     "status": "complete",
     "action": "improved",
     "description": "improved",
@@ -23416,7 +23441,7 @@
     "aliases": "ok",
     "cards": "improved",
     "related": "ok",
-    "notes": "Compared Roehrig 197 and the Australian Museum with the Alexandrina chronology. Both dates for the start of the First Intermediate Period are supported, and the heading uses the common end date as a bound for separate masks. Verified the Cleveland record for Senbi and its CC0 image, Wah’s gold foil, Barbash and Ritner on the mask spell and each example row on eg-763. Suppressed the country link in the Australian Museum name. No dedicated article.",
+    "notes": "Compared Roehrig 197 and the Australian Museum with the Alexandrina chronology. Both dates for the start of the First Intermediate Period are supported, and the heading uses the common end date as a bound for separate masks. Verified the Cleveland record for Senbi and its CC0 image, Wah’s gold foil, Barbash and Ritner on the mask spell and each example row on eg-763. Suppressed the country link in the Australian Museum name. No dedicated article. Kept both starting chronologies for separate masks. Moving ‘From’ before the ranges prevents two questions that asked for ‘onwards’ alone.",
     "issues": [],
     "history": [
       {
@@ -23442,6 +23467,31 @@
         "cards": "ok",
         "related": "ok",
         "notes": "Checked Roehrig 197 against eg-763, the Australian Museum on the material and Cleveland 1914.731 on Senbi. Distinguished masks from boards and full casings. Kept the nonspecific article suppressed.",
+        "issues": []
+      },
+      {
+        "reviewedOn": "2026-12-31",
+        "digest": "5eca4a75ef67b3b38bfd",
+        "cardDigest": "5abd4061fab1db6f1545",
+        "status": "complete",
+        "action": "improved",
+        "description": "improved",
+        "facts": "improved",
+        "citations": "improved",
+        "links": "improved",
+        "wiki": "ok",
+        "image": "improved",
+        "imageCheck": "ok",
+        "imageChange": "metadata",
+        "atlas": "ok",
+        "window": "na",
+        "windowChange": "na",
+        "date": "improved",
+        "tags": "ok",
+        "aliases": "ok",
+        "cards": "improved",
+        "related": "ok",
+        "notes": "Compared Roehrig 197 and the Australian Museum with the Alexandrina chronology. Both dates for the start of the First Intermediate Period are supported, and the heading uses the common end date as a bound for separate masks. Verified the Cleveland record for Senbi and its CC0 image, Wah’s gold foil, Barbash and Ritner on the mask spell and each example row on eg-763. Suppressed the country link in the Australian Museum name. No dedicated article.",
         "issues": []
       }
     ]
