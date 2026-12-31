@@ -25620,7 +25620,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chandragupta_II": "reigned c. 375 or 380 – 415 CE",
 "Major_Pillar_Edicts": "c. 243 – 242 BCE",
 "Decipherment_of_Brahmi": "1837–1838",
-"Brahmi_script": "c. 350 BCE–450 CE",
+"Brahmi_script": "from the 3rd century BCE",
 "Kharosthi": "c. 400 BCE–400 CE",
 "Tosali": "c. 261 BCE",
 "Lumbini_pillar_inscription": "c. 249 BCE",
