@@ -19259,7 +19259,8 @@ window.GLOSSARY = {
 "Sack_of_Vijayanagara": "",
 "Humayun's_exile_and_return": "",
 "Akbar's_conquests": "",
-"Akbar's_Rajput_policy": ""
+"Akbar's_Rajput_policy": "",
+"Administration_of_Akbar": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21352,7 +21353,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shah_Jahan": "1592 – 1666 CE",
 "Taj_Mahal": "Built 1632 – 1653",
 "Aurangzeb": "Reigned 1658 – 1707",
-"Mansabdar": "Graded 1573 – 1574",
+"Mansabdar": "Horse branding ordered 1574",
 "Sikhism": "Nanak lived 1469 – 1539",
 "Maratha_Empire": "1674 – 1818",
 "Military_revolution": "Debated, 1500 – 1800",
@@ -28593,7 +28594,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sack_of_Vijayanagara": "1565",
 "Humayun's_exile_and_return": "1540–1555",
 "Akbar's_conquests": "1561–1601",
-"Akbar's_Rajput_policy": "from 1562"
+"Akbar's_Rajput_policy": "from 1562",
+"Administration_of_Akbar": "1556–1605",
+"Subah": "from c. 1580",
+"Din-i_Ilahi": "from c. 1582",
+"Ibadat_Khana": "1575–1576",
+"Sulh-i-kul": "from c. 1587"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37777,12 +37783,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sur_Empire": ["Sur dynasty","Suri dynasty","Sur Empire"],
 "Maharana_Pratap": ["Pratap Singh","Rana Pratap","Rana Kika","Partap Singh"],
 "Jizya": ["Jiziya","Jizyah","Jezia","Abolition of the jizya"],
-"Zabt": ["Zabti","Zabt system"],
+"Zabt": ["Zabti","Zabt system","Zabti system","Dahsala"],
 "Todar_Mal": ["Raja Todar Mal","Todar Mall","Todarmal"],
-"Subah": ["Suba","Subah of the Mughal Empire","Subahdar"],
-"Din-i_Ilahi": ["Din-i-Ilahi","Din-e Ilahi","Divine Faith","Tauhid-i Ilahi"],
-"Ibadat_Khana": ["Ibadat-Khana","Ibadatkhana","House of Worship"],
-"Sulh-i-kul": ["Sulh-i kul","Sulh-e-kul","Sulh-i-Kul","Peace with all"],
+"Subah": ["Suba","subahs","Subah of the Mughal Empire"],
+"Din-i_Ilahi": ["Din-i Ilahi","Din-i-Ilahi","Din-e Ilahi","Din-i-Illahi","Divine Faith","Tauhid-i Ilahi"],
+"Ibadat_Khana": ["Ibadat Khana","Ibadat-Khana","Ibadatkhana","House of Worship"],
+"Sulh-i-kul": ["Sulh-i kul","Sulh-i kull","Sulh-i-Kul","Sulh-e-kul","Peace with all"],
 "Abul_Fazl": ["Abu’l-Fazl","Abu'l-Fazl","Abu’l Fazl","Abu'l Fazl","Abul Fazl ibn Mubarak","Abu-l-Fazl","Abu’l-Fazl Allami","Abu'l-Fazl Allami"],
 "Akbarnama": ["Akbar-nama","Akbarnamah","Akbar Nama","Book of Akbar"],
 "Ain-i-Akbari": ["Ain-i Akbari","Ain i Akbari","Ayeen-i-Akbari","Institutes of Akbar"],
@@ -42120,7 +42126,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sack_of_Vijayanagara": ["Fall of Vijayanagara"],
 "Humayun's_exile_and_return": ["Humayun’s exile and return","Humayun's exile and return","Humayun's exile","exile of Humayun"],
 "Akbar's_conquests": ["Akbar’s conquests","Akbar's conquests","conquests of Akbar"],
-"Akbar's_Rajput_policy": ["Akbar’s Rajput policy","Akbar's Rajput policy","Rajput policy of Akbar"]
+"Akbar's_Rajput_policy": ["Akbar’s Rajput policy","Akbar's Rajput policy","Rajput policy of Akbar"],
+"Mansabdar": ["Mansabdars","Mansabdari","Mansabdari system","Mansab"],
+"Administration_of_Akbar": ["administration of Akbar","Akbar’s administration","Akbar's administration"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -46437,7 +46445,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Shah_Jahan": ["person","ruler","history","india","architecture"],
 "Taj_Mahal": ["building","architecture","history","india","art"],
 "Aurangzeb": ["person","ruler","history","india","warfare"],
-"Mansabdar": ["title","institution","history","india","warfare"],
+"Mansabdar": ["title","history","government","mughal empire","india"],
 "Sikhism": ["concept","religion","history","india","practice"],
 "Maratha_Empire": ["state","empire","history","india","warfare"],
 "Military_revolution": ["theory","history","warfare","technology","science"],
@@ -56264,14 +56272,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sher_Shah_Suri": ["ruler","person","history","sur empire","india"],
 "Siege_of_Chittorgarh_(1567–1568)": ["history","battle","india","mughal empire"],
 "Sur_Empire": ["empire","state","history","sur empire","india"],
-"Maharana_Pratap": ["ruler","politics","warfare","rajputs","india"],
-"Jizya": ["concept","religion","politics","law","india"],
-"Zabt": ["institution","economics","politics","india"],
-"Todar_Mal": ["person","politics","economics","india"],
-"Subah": ["institution","politics","geography","india"],
-"Din-i_Ilahi": ["religion","philosophy","politics","india"],
-"Ibadat_Khana": ["building","religion","philosophy","india"],
-"Sulh-i-kul": ["concept","philosophy","religion","india"],
+"Maharana_Pratap": ["ruler","person","history","rajputs","india"],
+"Jizya": ["concept","history","law","religion","india"],
+"Zabt": ["concept","history","taxation","mughal empire","india"],
+"Todar_Mal": ["person","history","government","mughal empire","india"],
+"Subah": ["institution","politics","history","india","mughal empire"],
+"Din-i_Ilahi": ["religion","concept","history","india","mughal empire"],
+"Ibadat_Khana": ["building","religion","history","india","mughal empire"],
+"Sulh-i-kul": ["concept","religion","politics","history","india","mughal empire"],
 "Abul_Fazl": ["person","history","literature","politics","india"],
 "Akbarnama": ["text","history","literature","india"],
 "Ain-i-Akbari": ["text","history","politics","india"],
@@ -61757,7 +61765,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sack_of_Vijayanagara": ["event","warfare","history","india"],
 "Humayun's_exile_and_return": ["event","history","mughal empire","politics","india"],
 "Akbar's_conquests": ["history","war","india","mughal empire"],
-"Akbar's_Rajput_policy": ["history","concept","india","mughal empire"]
+"Akbar's_Rajput_policy": ["history","concept","india","mughal empire"],
+"Administration_of_Akbar": ["institution","politics","history","india","mughal empire"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
