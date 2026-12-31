@@ -2801,6 +2801,22 @@
     "ru-089": ["Battle_of_Dyrrhachium"], "ru-093": ["Rashid"], "ru-094": ["Yaroslav_the_Wise"], "ru-096": ["Rashid", "Historiē"],
     "ru-097": ["Yaroslav_the_Wise", "Chōnin"], "ru-098": ["Rashid"], "ru-100": ["Chōnin"],
   };
+  /* …and Japan's jp-001 to jp-100 (2026-12-31, docs/full-audits/jp-001-100.md): surnames and cities that share a name with a province, a prince or a
+     site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
+  const GLOSS_OFF_CARD_JP = {
+    "jp-003": ["Irish_elk"], "jp-006": ["Taste"], "jp-008": ["Wood"], "jp-011": ["Wood"], "jp-014": ["Thought"], "jp-016": ["Thought"],
+    "jp-017": ["Thought"], "jp-022": ["Thought", "Firm_(economics)"], "jp-024": ["Somatosensory_system"], "jp-029": ["Musashino,_Tokyo", "Sound"],
+    "jp-031": ["Historiē"], "jp-032": ["Ear", "Joint"], "jp-033": ["Yamaguchi_(city)"], "jp-034": ["Takatsuki"], "jp-035": ["Iwakura_Tomomi"],
+    "jp-036": ["Mold", "Iwakura_Tomomi"], "jp-038": ["Thought"], "jp-040": ["Tell_(archaeology)"], "jp-041": ["Historiē"],
+    "jp-042": ["Historiē", "Tell_(archaeology)"], "jp-043": ["Tell_(archaeology)"], "jp-050": ["Thought"],
+    "jp-051": ["Thought", "Tell_(archaeology)"], "jp-052": ["Spoke", "Thought"], "jp-053": ["Thought"], "jp-056": ["Tell_(archaeology)"],
+    "jp-057": ["Thought", "Burakumin", "Historiē"], "jp-058": ["Tell_(archaeology)"], "jp-059": ["Thought"], "jp-062": ["Tell_(archaeology)"],
+    "jp-064": ["Ishikawa_Prefecture"], "jp-065": ["Blood", "Tell_(archaeology)", "Spoke"], "jp-068": ["Human_eye"],
+    "jp-069": ["Talent_(measurement)"], "jp-071": ["Historiē"], "jp-073": ["Ise_Grand_Shrine", "Tell_(archaeology)"], "jp-076": ["Pain"],
+    "jp-077": ["Koku"], "jp-082": ["Ōtsu"], "jp-086": ["Leaf"], "jp-088": ["Greek_altar"], "jp-090": ["Thought"], "jp-092": ["Root"],
+    "jp-094": ["Thought"], "jp-097": ["Heart", "Greek_altar"], "jp-098": ["Heart", "Tree", "Tell_(archaeology)"], "jp-099": ["Historiē"],
+    "jp-100": ["Historiē"],
+  };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
      languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet). */
   const GLOSS_OFF_CARD_IN = {
@@ -3231,7 +3247,7 @@
   });
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || GLOSS_OFF_CARD_RU[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || GLOSS_OFF_CARD_IN[id] || GLOSS_OFF_CARD_RU[id] || GLOSS_OFF_CARD_JP[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
