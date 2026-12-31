@@ -27821,7 +27821,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mokkan": "Examples from the 7th and 8th centuries CE",
 "Mummy_board": "Examples from c. 1000–945 BCE",
 "Mummy_mask": "Separate masks by c. 2055 BCE",
-"Mustard_gas": "First used in war on 12 July 1917"
+"Mustard_gas": "First used in war on 12 July 1917",
+"Navicert": "Introduced 11 March 1916, revived 1 December 1939",
+"Nazi_gold": "Second World War, 1939–1945"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

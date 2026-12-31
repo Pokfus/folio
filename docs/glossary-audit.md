@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2502 · ongoing.** 18,805 terms, 650 complete, 401 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2503 · ongoing.** 18,805 terms, 653 complete, 398 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
 
@@ -126,7 +126,7 @@ The eight new terms for wh-206 and wh-466 entered the screening queue. Barada ha
 
 ## Resume here
 
-**Reassess prior reviews before adding any new ones.** Resume object-012 at Natron, Navicert and Nazi gold. Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
+**Reassess prior reviews before adding any new ones.** Resume object-012 at Neptune (planet), Nestor's Cup and New Orleans (steamboat). Check every open `reassessment` in the permanent reviews, including those on blocked entries. The old approvals and evidence survive. Do not mark an entry complete until all issues are resolved. Preserve the two independent survey blocks on Fa-Hien Lena and Yuchanyan Cave. The next untouched animal remains African wild ass, then American bison.
 
 Run from the root with Node 22 or later. The report is local working material. Keep it outside the site.
 
@@ -1482,3 +1482,9 @@ Sixteen open glossary references. Tested all four popups and the Japanese card i
 Of 18,805 entries, 650 are complete, 401 in research, 194 blocked and 17,560 screened only. Objects have 533 complete, 285 in research and 208 screened only. Restored 370 approvals with 527 reassessments left, including 126 blocked. Next in object-012 (11 complete, 28 in research and 1 screened only) are Natron, Navicert and Nazi gold.
 
 **31 December 2026 · 1.2502 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · History questions.** Integrated #1316 at `0bd843e7b`. The specific questions now distinguish the German Workers’ Party from the Nazi Party and the September Dow high from the October crash. The mobile test waits for the long-press guard. Kept all 1,245 reviews and the glossary branch’s register, cards, maps and image records unchanged. Resume object-012 at Natron, then Navicert and Nazi gold.
+
+**31 December 2026 · 1.2503 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Egyptian salts and two wartime records.** Distinguished the typical 35–40 days of drying in natron from 70 days of ritual and the different account in Herodotus. Matched the quotation to Book 2.87. The circular inviting American merchants to seek letters of assurance is dated 4 March 1916. The system started on 11 March and resumed on 1 December 1939. Separated the 30 July 1940 announcement from the order on 31 July. The Swiss National Bank’s purchases and the 1946 settlement measure different things. Dated the opening of the Merkers vault to 8 April 1945 and retained the wider war period for Nazi gold.
+
+Eleven open glossary references. All 12 detail and date rows across three cards passed both citation checks. The reader displayed the same markers on 12 follow-up answers at both widths. Removed the link from the minister’s surname to a unit of mass. No other register changes.
+
+Of 18,805 entries, 653 are complete, 398 in research, 194 blocked and 17,560 screened only. Objects have 536 complete, 282 in research and 208 screened only. Restored 373 approvals with 524 reassessments left, including 126 blocked. Next in object-012 (14 complete, 25 in research and 1 screened only) are Neptune (planet), Nestor's Cup and New Orleans (steamboat).
