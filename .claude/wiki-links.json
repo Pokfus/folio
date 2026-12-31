@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T03:22Z",
+ "generated": "2026-12-31T15:05Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12091,
-  "redirect-broader": 1167,
-  "redirect-variant": 659,
-  "section-redirect": 327,
+  "ok": 12102,
+  "redirect-broader": 1165,
+  "redirect-variant": 655,
+  "section-redirect": 326,
   "none": 1861,
-  "disambig-resolved": 119,
-  "disambiguation": 124,
+  "disambig-resolved": 118,
+  "disambiguation": 121,
   "list-page": 11,
   "undefined": 2,
   "search-match": 16,
@@ -19289,12 +19289,11 @@
   },
   "jp-012": {
    "answer": "shell midden",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Shell midden",
-   "target": "Midden#Shells"
+   "title": "Midden",
+   "url": "https://en.wikipedia.org/wiki/Midden",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-013": {
    "answer": "arboriculture",
@@ -19340,11 +19339,18 @@
    "status": "ok"
   },
   "jp-019": {
-   "answer": "secondary burial",
-   "title": "Secondary burial",
-   "url": "https://en.wikipedia.org/wiki/Secondary_burial",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Jōmon burial",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Kiusu Earthwork Burial Circles",
+    "Jōmon Venus",
+    "Jōmon people",
+    "Jōmon period",
+    "Tsukumo Shell Mound"
+   ]
   },
   "jp-020": {
    "answer": "Late Jōmon",
@@ -19415,17 +19421,17 @@
    ]
   },
   "jp-026": {
-   "answer": "Kamegaoka",
+   "answer": "Kamegaoka culture",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Kamegaoka Stone Age Site",
     "Magatama",
+    "Kamegaoka Stone Age Site",
     "Dogū",
-    "Aomori Prefecture",
-    "Jōmon Prehistoric Sites in Northern Japan"
+    "Jōmon period",
+    "Jōmon people"
    ]
   },
   "jp-027": {
@@ -19477,18 +19483,11 @@
    "from": "Wet-rice agriculture"
   },
   "jp-033": {
-   "answer": "Mumun pottery culture",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Mumun pottery period",
-    "Jeulmun pottery period",
-    "Prehistoric Korea",
-    "Yayoi period",
-    "Korean pottery and porcelain"
-   ]
+   "answer": "Yayoi people",
+   "title": "Yayoi people",
+   "url": "https://en.wikipedia.org/wiki/Yayoi_people",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-034": {
    "answer": "Yayoi pottery",
@@ -19527,11 +19526,11 @@
   },
   "jp-038": {
    "answer": "Yoshinogari",
-   "title": "Yoshinogari, Saga",
-   "url": "https://en.wikipedia.org/wiki/Yoshinogari,_Saga",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Yoshinogari"
+   "title": "Yoshinogari site",
+   "url": "https://en.wikipedia.org/wiki/Yoshinogari_site",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-039": {
    "answer": "Yayoi chiefdom",
@@ -19570,12 +19569,11 @@
    "from": "Wa (Japan)"
   },
   "jp-042": {
-   "answer": "Hou Han shu",
+   "answer": "Book of the Later Han",
    "title": "Book of the Later Han",
    "url": "https://en.wikipedia.org/wiki/Book_of_the_Later_Han",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Hou Han shu"
+   "status": "ok"
   },
   "jp-043": {
    "answer": "Wajinden",
@@ -19707,18 +19705,11 @@
    "from": "Inariyama sword"
   },
   "jp-058": {
-   "answer": "Kofun aristocracy",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Kofun",
-    "Kofun period",
-    "Japan",
-    "Tatara clan (Japan)",
-    "Hata clan"
-   ]
+   "answer": "kabane",
+   "title": "Kabane",
+   "url": "https://en.wikipedia.org/wiki/Kabane",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-059": {
    "answer": "Terminal Kofun period",
@@ -19749,11 +19740,12 @@
    "status": "ok"
   },
   "jp-062": {
-   "answer": "Asukadera",
-   "title": "Asuka-dera",
-   "url": "https://en.wikipedia.org/wiki/Asuka-dera",
-   "via": "search",
-   "status": "ok"
+   "answer": "introduction of Buddhism to Japan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   },
   "jp-063": {
    "answer": "Mononobe clan",
@@ -19791,20 +19783,18 @@
    "status": "ok"
   },
   "jp-068": {
-   "answer": "kenzuishi",
-   "title": "Japanese missions to Imperial China",
-   "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Imperial_China",
+   "answer": "Japanese missions to Sui China",
+   "title": "Japanese missions to Sui China",
+   "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Sui_China",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kenzuishi"
+   "status": "ok"
   },
   "jp-069": {
-   "answer": "Suiko",
+   "answer": "Empress Suiko",
    "title": "Empress Suiko",
    "url": "https://en.wikipedia.org/wiki/Empress_Suiko",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Suiko"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-070": {
    "answer": "Taika Reform",
@@ -19821,15 +19811,11 @@
    "status": "ok"
   },
   "jp-072": {
-   "answer": "Tenji",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Tenji",
-   "suggestions": [
-    "Emperor Tenji"
-   ]
+   "answer": "Emperor Tenji",
+   "title": "Emperor Tenji",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Tenji",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-073": {
    "answer": "Jinshin War",
@@ -19839,19 +19825,19 @@
    "status": "ok"
   },
   "jp-074": {
-   "answer": "Tenmu",
+   "answer": "Emperor Tenmu",
    "title": "Emperor Tenmu",
    "url": "https://en.wikipedia.org/wiki/Emperor_Tenmu",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Tenmu"
-  },
-  "jp-075": {
-   "answer": "ritsuryō",
-   "title": "Ritsuryō",
-   "url": "https://en.wikipedia.org/wiki/Ritsury%C5%8D",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-075": {
+   "answer": "ritsuryō system",
+   "title": "Ritsuryō",
+   "url": "https://en.wikipedia.org/wiki/Ritsury%C5%8D",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-076": {
    "answer": "Taihō Code",
@@ -19895,48 +19881,40 @@
   },
   "jp-081": {
    "answer": "Hakusukinoe",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Battle of Baekgang",
-    "Kaneda Castle",
-    "Naval history of Japan",
-    "Hakata Bay",
-    "List of Historic Sites of Japan (Fukuoka Prefecture)"
-   ]
+   "title": "Battle of Baekgang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Baekgang",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-082": {
-   "answer": "Jito",
-   "title": "Jitō",
-   "url": "https://en.wikipedia.org/wiki/Jit%C5%8D",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Jito"
+   "answer": "Empress Jitō",
+   "title": "Empress Jitō",
+   "url": "https://en.wikipedia.org/wiki/Empress_Jit%C5%8D",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-083": {
    "answer": "sojo",
-   "title": "Sojo",
-   "url": "https://en.wikipedia.org/wiki/Sojo",
-   "via": "answer",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "jp-084": {
-   "answer": "Kuratsukuri no Tori",
+   "answer": "Tori Busshi",
    "title": "Tori Busshi",
    "url": "https://en.wikipedia.org/wiki/Tori_Busshi",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kuratsukuri no Tori"
+   "status": "ok"
   },
   "jp-085": {
-   "answer": "kentoshi",
+   "answer": "Japanese missions to Tang China",
    "title": "Japanese missions to Tang China",
    "url": "https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China",
    "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kentōshi"
+   "status": "ok"
   },
   "jp-086": {
    "answer": "Nara period",
@@ -19960,12 +19938,11 @@
    "status": "ok"
   },
   "jp-089": {
-   "answer": "Shomu",
+   "answer": "Emperor Shōmu",
    "title": "Emperor Shōmu",
    "url": "https://en.wikipedia.org/wiki/Emperor_Sh%C5%8Dmu",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Shomu"
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-090": {
    "answer": "Todai-ji",
@@ -19975,11 +19952,12 @@
    "status": "ok"
   },
   "jp-091": {
-   "answer": "Vairocana",
-   "title": "Vairocana",
-   "url": "https://en.wikipedia.org/wiki/Vairocana",
+   "answer": "Great Buddha of Nara",
+   "title": "Tōdai-ji",
+   "url": "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-broader",
+   "from": "Great Buddha of Nara"
   },
   "jp-092": {
    "answer": "Kegon",
@@ -19992,19 +19970,11 @@
   },
   "jp-093": {
    "answer": "kokubunji",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kokubunji",
-   "suggestions": [
-    "Kokubunji, Tokyo",
-    "Kokubunji, Kagawa",
-    "Kokubunji, Tochigi",
-    "87271 Kokubunji",
-    "Seibu Kokubunji Line",
-    "Kokubunji Station"
-   ]
+   "title": "Provincial temple",
+   "url": "https://en.wikipedia.org/wiki/Provincial_temple",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-094": {
    "answer": "Gyoki",
@@ -20029,17 +19999,17 @@
    "status": "ok"
   },
   "jp-097": {
-   "answer": "Shosoin medicines",
+   "answer": "Shōsōin treasures",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Kampo",
-    "Japanese units of measurement",
-    "List of National Treasures of Japan (temples)",
-    "Kombu",
-    "Korean influence on Japanese culture"
+    "Shōsōin",
+    "National Treasure (Japan)",
+    "List of national treasures of Japan (crafts: swords)",
+    "List of national treasures of Japan (temples)",
+    "Treasure house"
    ]
   },
   "jp-098": {
@@ -20057,15 +20027,12 @@
    "status": "ok"
   },
   "jp-100": {
-   "answer": "Jinmu",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Jinmu",
-   "suggestions": [
-    "Jinmu Cape"
-   ]
+   "answer": "Emperor Jinmu",
+   "title": "Emperor Jimmu",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Jimmu",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Emperor Jinmu"
   },
   "cnh-042": {
    "answer": "Peiligang culture",

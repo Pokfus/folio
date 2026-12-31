@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 12091 | the title is the article |
-| `redirect-variant` | 659 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 119 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 12102 | the title is the article |
+| `redirect-variant` | 655 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 16 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 1167 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 1165 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 11 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 327 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 124 | only a disambiguation page; no link could be chosen |
+| `section-redirect` | 326 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 121 | only a disambiguation page; no link could be chosen |
 | `none` | 1861 | nothing matched; no link |
 
-**14062 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
+**14061 of 16387 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (1167)
+## Redirected to a differently named article — check each (1165)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -536,14 +536,12 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-023` **Final Jōmon** → [Jōmon period](https://en.wikipedia.org/wiki/J%C5%8Dmon_period) (from `Final Jōmon`)
 - `jp-027` **Koropokkuru** → [Korpokkur](https://en.wikipedia.org/wiki/Korpokkur) (from `Koropokkuru`)
 - `jp-032` **wet-rice agriculture** → [Paddy field](https://en.wikipedia.org/wiki/Paddy_field) (from `Wet-rice agriculture`)
-- `jp-042` **Hou Han shu** → [Book of the Later Han](https://en.wikipedia.org/wiki/Book_of_the_Later_Han) (from `Hou Han shu`)
 - `jp-051` **Yamato polity** → [Yamato Kingship](https://en.wikipedia.org/wiki/Yamato_Kingship) (from `Yamato polity`)
 - `jp-054` **Baekje** → [Paekche](https://en.wikipedia.org/wiki/Paekche) (from `Baekje`)
-- `jp-068` **kenzuishi** → [Japanese missions to Imperial China](https://en.wikipedia.org/wiki/Japanese_missions_to_Imperial_China) (from `Kenzuishi`)
 - `jp-080` **tennō** → [Emperor of Japan](https://en.wikipedia.org/wiki/Emperor_of_Japan) (from `Tennō`)
-- `jp-084` **Kuratsukuri no Tori** → [Tori Busshi](https://en.wikipedia.org/wiki/Tori_Busshi) (from `Kuratsukuri no Tori`)
-- `jp-085` **kentoshi** → [Japanese missions to Tang China](https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China) (from `Kentōshi`)
+- `jp-091` **Great Buddha of Nara** → [Tōdai-ji](https://en.wikipedia.org/wiki/T%C5%8Ddai-ji) (from `Great Buddha of Nara`)
 - `jp-095` **Ganjin** → [Jianzhen](https://en.wikipedia.org/wiki/Jianzhen) (from `Ganjin`)
+- `jp-100` **Emperor Jinmu** → [Emperor Jimmu](https://en.wikipedia.org/wiki/Emperor_Jimmu) (from `Emperor Jinmu`)
 - `jp-131` **kentoshi** → [Japanese missions to Tang China](https://en.wikipedia.org/wiki/Japanese_missions_to_Tang_China) (from `Kentōshi`)
 - `jp-151` **nikki bungaku** → [Poetic diary](https://en.wikipedia.org/wiki/Poetic_diary) (from `Nikki bungaku`)
 - `jp-187` **Later Three-Year War** → [Gosannen War](https://en.wikipedia.org/wiki/Gosannen_War) (from `Later Three-Year War`)
@@ -1212,7 +1210,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (119)
+## Settled from a disambiguation page (118)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1279,7 +1277,6 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gw-710` **Philipsburg** → [Philipsburg, Sint Maarten](https://en.wikipedia.org/wiki/Philipsburg,_Sint_Maarten) (via the disambiguation page `Philipsburg`)
 - `in-229` **Battles of Tarain** → [Second Battle of Tarain](https://en.wikipedia.org/wiki/Second_Battle_of_Tarain) (via the disambiguation page `Battle of Tarain`)
 - `in-929` **Tamil** → [Tamil language](https://en.wikipedia.org/wiki/Tamil_language) (via the disambiguation page `Tamil`)
-- `jp-038` **Yoshinogari** → [Yoshinogari, Saga](https://en.wikipedia.org/wiki/Yoshinogari,_Saga) (via the disambiguation page `Yoshinogari`)
 - `jp-348` **tanegashima** → [Tanegashima (gun)](https://en.wikipedia.org/wiki/Tanegashima_(gun)) (via the disambiguation page `Tanegashima`)
 - `ko-116` **Mohe** → [Mohe people](https://en.wikipedia.org/wiki/Mohe_people) (via the disambiguation page `Mohe`)
 - `ko-239` **Sinmun** → [Sinmun of Silla](https://en.wikipedia.org/wiki/Sinmun_of_Silla) (via the disambiguation page `Sinmun`)
@@ -1357,7 +1354,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (124)
+## Disambiguation pages that could not be settled (121)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1436,9 +1433,6 @@ Pick the right article by hand, or leave the card without a link.
 - `in-755` **Ashrama** — `Ashram (disambiguation)` is a disambiguation page; its links: `Ashrama, California`, `Ashrama (stage)`
 - `in-828` **Mappila** — `Mappila` is a disambiguation page; its links: `Juda Mappila`, `Mappila Malayalam`, `Nasrani Mappila`, `Mappila songs`
 - `in-859` **Communalism** — `Communalism` is a disambiguation page; its links: `African communalism`, `Communalism (Bookchin)`, `Communalism (disambiguation)`, `Communalism (historiography)`, `Medieval communalism`, `Communalism (South Asia)`
-- `jp-072` **Tenji** — `Tenji` is a disambiguation page; its links: `Emperor Tenji`
-- `jp-093` **kokubunji** — `Kokubunji` is a disambiguation page; its links: `Kokubunji, Tokyo`, `Kokubunji, Kagawa`, `Kokubunji, Tochigi`, `87271 Kokubunji`, `Seibu Kokubunji Line`, `Kokubunji Station`
-- `jp-100` **Jinmu** — `Jinmu` is a disambiguation page; its links: `Jinmu Cape`
 - `jp-216` **soryo** — `Soryo` is a disambiguation page; its links: `Fuyumi Soryo`, `Sōryō, Hiroshima`, `Soryo, Republic of Karelia`
 - `jp-269` **wako** — `Wako` is a disambiguation page; its links: `Amos Wako`, `Haruo Wakō`, `Naoki Wako`, `WAKO (AM)`, `Wako (retailer)`, `Wako Matsumoto`
 - `jp-271` **ikki** — `Ikki` is a disambiguation page; its links: `Iga ikki`, `Ikki Twins`, `Kaga ikki`, `Kōka ikki`, `Monthly Ikki`, `Saika Ikki`
@@ -1470,7 +1464,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ru-013` **Avars** — `Avar` is a disambiguation page; its links: `Avar()`, `Avars (Caucasus)`, `Avar language`, `Avar Khanate`, `Pannonian Avars`, `Avar Khaganate`
 - `ru-018` **Itil** — `Itil` is a disambiguation page; its links: `ITIL`, `Itil (river)`
 - `ru-027` **Merya** — `Merya` is a disambiguation page; its links: `Merya people`, `Merya language`, `Merya (Tanzanian ward)`
-- `ru-043` **Rus'–Byzantine Treaty** — `Rus'–Byzantine Treaty` is a disambiguation page; its links: `Rus'–Byzantine Treaty (907)`, `Rus'–Byzantine Treaty (911)`, `Rus'–Byzantine Treaty (945)`
+- `ru-043` **Rus'–Byzantine treaties** — `Rus'–Byzantine Treaty` is a disambiguation page; its links: `Rus'–Byzantine Treaty (907)`, `Rus'–Byzantine Treaty (911)`, `Rus'–Byzantine Treaty (945)`
 - `ru-132` **Metropolitan Peter** — `Metropolitan Peter` is a disambiguation page
 - `ru-794` **Chuvash** — `Chuvash` is a disambiguation page; its links: `Chuvash language`, `Chuvash people`, `Chuvash Autonomous Soviet Socialist Republic`, `Chuvash Autonomous Oblast`
 - `ru-881` **Yuri's Day** — `Yuri's Day` is a disambiguation page; its links: `Yuri's Day in Autumn`, `Yuri's Day in Spring`, `Yuri's Day (film)`
@@ -1502,7 +1496,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (327)
+## Section redirects — no dedicated page (326)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1676,7 +1670,6 @@ Wikipedia treats these as part of another article. No link.
 - `in-308` **Chihalgani** — `Chihalgani` only redirects into `Mamluk dynasty (Delhi)#Sultans`
 - `in-679` **Mountbatten Plan** — `Mountbatten Plan` only redirects into `Partition of India#Mountbatten Plan`
 - `in-800` **First Buddhist council** — `First Buddhist council` only redirects into `Buddhist councils#First Buddhist council`
-- `jp-012` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
 - `jp-092` **Kegon** — `Kegon` only redirects into `Huayan#Japanese Kegon`
 - `jp-106` **Thirty-Eight Years' War** — `Thirty-Eight Years' War` only redirects into `Emishi#Thirty-Eight Years' War`
 - `jp-218` **Kamakura Buddhism** — `Kamakura Buddhism` only redirects into `Buddhism in Japan#Kamakura Buddhism (1185–1333) - new schools of Buddhism`
@@ -2702,24 +2695,24 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-007` **Odai Yamamoto I** — search suggests `Ōdai Yamamoto I Site`, `List of Japanese actors`, `Japanese Paleolithic`, `Jōmon pottery`, `Index of Japan-related articles (Y–Z)`
 - `jp-008` **Incipient Jōmon** — search suggests `Jōmon pottery`, `Jōmon period`, `Jōmon people`, `Japanese lacquerware`, `Japanese Paleolithic`
 - `jp-011` **Jōmon subsistence** — search suggests `Jōmon period`, `Zoku-Jōmon period`, `Ainu people`, `Satsumon culture`, `Road transport in Japan`
+- `jp-019` **Jōmon burial** — search suggests `Kiusu Earthwork Burial Circles`, `Jōmon Venus`, `Jōmon people`, `Jōmon period`, `Tsukumo Shell Mound`
 - `jp-021` **Epi-Jōmon** — search suggests `Zoku-Jōmon period`, `Jōmon people`, `Jōmon period`, `Ainu people`, `Origins of the Ainu`
 - `jp-022` **Noguni shell middens** — search suggests `Chatan, Okinawa`
 - `jp-024` **Funadomari** — search suggests `Rebun Island`, `Genetic and anthropometric studies on Japanese people`, `Rebun, Hokkaido`, `Jōmon people`, `Origins of the Ainu`
 - `jp-025` **Jōmon ancestry** — search suggests `Jōmon people`, `Jōmon period`, `Genetic and anthropometric studies on Japanese people`, `Ryukyuans`, `Yayoi people`
-- `jp-026` **Kamegaoka** — search suggests `Kamegaoka Stone Age Site`, `Magatama`, `Dogū`, `Aomori Prefecture`, `Jōmon Prehistoric Sites in Northern Japan`
+- `jp-026` **Kamegaoka culture** — search suggests `Magatama`, `Kamegaoka Stone Age Site`, `Dogū`, `Jōmon period`, `Jōmon people`
 - `jp-029` **Tachikawa Loam** — search suggests `Musashino Plateau`, `Nerima`
-- `jp-033` **Mumun pottery culture** — search suggests `Mumun pottery period`, `Jeulmun pottery period`, `Prehistoric Korea`, `Yayoi period`, `Korean pottery and porcelain`
 - `jp-035` **Yayoi metalwork** — search suggests `Japanese art`, `Chinese influence on Japanese culture`, `Early Japanese iron-working techniques`, `Japanese sword`, `Empire of Japan`
 - `jp-039` **Yayoi chiefdom** — search suggests `Origins of the Yamato Kingship`, `Himiko`, `Yamatai`, `Emperor Seimu`, `Civil War of Wa`
 - `jp-040` **Yayoi warfare** — search suggests `History of religion in Japan`, `Japan`, `History of Japan`, `Japanese art`, `Himiko`
 - `jp-046` **Yamatai debate** — search suggests `Yamatai`, `Japan`, `Himiko`, `Origins of the Yamato Kingship`, `Capital punishment in Japan`
 - `jp-049` **Daisenryō Kofun** — search suggests `Mozu Kofun Group`, `Kofun period`, `History of Japan`, `Japanese architecture`, `Ryōgūzan Kofun`
 - `jp-053` **horse-rider theory** — search suggests `Jinba ittai`, `Horse symbolism`, `Mounted archery`, `Horse stance`, `Mongolian horse`
-- `jp-058` **Kofun aristocracy** — search suggests `Kofun`, `Kofun period`, `Japan`, `Tatara clan (Japan)`, `Hata clan`
 - `jp-059` **Terminal Kofun period** — search suggests `Japanese art`, `Ebetsu Kofun Cluster`, `Itami`, `Hayama, Kanagawa`, `Kanda, Fukuoka`
+- `jp-062` **introduction of Buddhism to Japan**
 - `jp-077` **kokugunri system** — search suggests `Hizen Province`, `Ritsuryō`
-- `jp-081` **Hakusukinoe** — search suggests `Battle of Baekgang`, `Kaneda Castle`, `Naval history of Japan`, `Hakata Bay`, `List of Historic Sites of Japan (Fukuoka Prefecture)`
-- `jp-097` **Shosoin medicines** — search suggests `Kampo`, `Japanese units of measurement`, `List of National Treasures of Japan (temples)`, `Kombu`, `Korean influence on Japanese culture`
+- `jp-083` **sojo**
+- `jp-097` **Shōsōin treasures** — search suggests `Shōsōin`, `National Treasure (Japan)`, `List of national treasures of Japan (crafts: swords)`, `List of national treasures of Japan (temples)`, `Treasure house`
 - `jp-103` **soyocho** — search suggests `Land Tax Reform`, `Zu Yong Diao`, `Fukushima (city)`, `Ministry of Popular Affairs`, `Corvée`
 - `jp-104` **Konden Einen Shizai Ho** — search suggests `Shōen`
 - `jp-118` **Fujiwara no Shoshi** — search suggests `Empress Shōshi`, `Fujiwara no Michinaga`, `Fujiwara no Teishi`, `Fujiwara no Hiroko`, `Fujiwara no Kenshi (994–1027)`

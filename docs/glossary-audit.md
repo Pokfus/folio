@@ -217,6 +217,10 @@ The first ten reviewed entries were below 100 words. Each has been revised again
 
 ## Review log
 
+### Japan 001–100 · 1.2471
+
+The combined audit of `jp-001`–`jp-100` rewrote 98 paired entries to three to five sentences and 100–120 words, each with at least three works. Ten slugs are new (*Book of the Later Han*, *Great Buddha of Nara*, *Introduction of Buddhism to Japan*, the *Japanese missions* to Sui and to Tang China, *Jōmon burial*, *Kabane*, *Shōsōin treasures*, *Tori Busshi*, *Yayoi people*) and six are retired, because their cards now answer to those names. The register was regenerated after its list of changes had been inspected. All of the entries stay screened only, because no individual entry review was done; the older reviews of the rewritten entries are stale for that reason. The card records are in `docs/full-audits/jp-001-100.md`.
+
 ### World History 901–1000 · 1.2468
 
 The combined audit of `wh-901`–`wh-1000` rewrote 74 paired entries to three to five sentences and 100–120 words, each with at least three works, and gave a date to those that could carry one. The register was regenerated after its list of changes had been inspected: only entries paired with these cards. All of them stay screened only, because no individual entry review was done. The stale review of *Jupiter (planet)* was there on main before. The card records are in `docs/full-audits/wh-901-1000.md`.
