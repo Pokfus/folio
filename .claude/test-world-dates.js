@@ -10,6 +10,7 @@ const root = path.resolve(__dirname, "..");
 const host = "http://127.0.0.1:39841";
 const probe = `
   window.datesTest = { S, ACHIEVEMENTS, CARDS, CARD_BY_ID, worldDateRows, worldDateQuestion, dateLineRowCites, derivativeRows, factQuestion, factText, factKey, deckAnswerMode, deckDerivativeQuestions,
+    holdReleased: () => Date.now() > _holdUntil,
     applyProgress, progressBlob, emptyProgress, buildBack, studyChoices, historyDateText, WORLD_DATE_RX, cardById,
     buildSession, entryPiles, entryCardIds, gameCardIdSet, reviewQueue, deckDoneToday, ensureCardExtra,
     grade, route, atCriterion, resetEntryProgress, applyEra, worldDateKey, updateDerivativeQueue, NODE_BY_ID,
@@ -633,6 +634,9 @@ const probe = `
     assert.equal(await page.locator('[data-act="answer"] .dm-cyval').textContent(), "Write");
     if (process.env.DERIVATIVE_MENU) await page.locator(".dm-box").screenshot({ path: process.env.DERIVATIVE_MENU });
     await page.keyboard.press("Escape");
+    // The menu suppresses the click from a long press. Let that guard
+    // expire before the next test clicks Reveal on a different screen.
+    await page.waitForFunction(() => datesTest.holdReleased());
     for (const [id, label, expected] of [["gw-001", "Capital", "New Delhi"], ["fd-001", "Design", "saffron"]]) {
       await page.evaluate(({ id, label }) => {
         const { S, route, derivativeRows, CARD_BY_ID, cardLeaves } = datesTest;
