@@ -2839,6 +2839,11 @@
     "ru-268": ["Commonwealth_of_Nations", "Chōnin"], "ru-269": ["Commonwealth_of_Nations"], "ru-271": ["Council"], "ru-272": ["Turkey", "Root"],
     "ru-273": ["Maya_civilisation", "Root"], "ru-275": ["Starets", "Thought", "Council"], "ru-276": ["Turkey", "Council", "Sangmin"],
     "ru-277": ["Firm_(economics)"], "ru-278": ["Anger", "Joint"], "ru-279": ["Water"], "ru-280": ["Joint", "Personal_rule", "Starets"],
+    "ru-282": ["Turkey"], "ru-283": ["Embassy", "Expert", "Augustus"], "ru-285": ["Chōnin", "Anger"], "ru-286": ["Augustus", "Republic_of_Karelia"],
+    "ru-287": ["Augustus"], "ru-289": ["Council"], "ru-290": ["Water"], "ru-291": ["Water"], "ru-292": ["Augustus"],
+    "ru-294": ["Vizier_(Ancient_Egypt)", "Water"], "ru-295": ["Republic_of_Karelia"], "ru-296": ["Republic_of_Karelia"],
+    "ru-297": ["Sangmin", "Lieutenant_general_(United_States)", "Procurator_(ancient_Rome)"], "ru-298": ["Alexander_Pushkin", "Leo_Tolstoy"],
+    "ru-299": ["Council", "Procurator_(ancient_Rome)", "State_Council_of_Joseon"], "ru-300": ["Council"],
   };
   /* …and Japan's jp-001 to jp-100 (2026-12-31, docs/full-audits/jp-001-100.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
