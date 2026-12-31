@@ -19272,7 +19272,8 @@ window.GLOSSARY = {
 "Satnami_revolt": "",
 "Umara": "",
 "Death_of_Aurangzeb": "",
-"Later_Mughals": ""
+"Later_Mughals": "",
+"Maratha_Confederacy": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21367,7 +21368,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aurangzeb": "1618–1707",
 "Mansabdar": "Horse branding ordered 1574",
 "Sikhism": "Nanak lived 1469 – 1539",
-"Maratha_Empire": "1674 – 1818",
+"Maratha_Empire": "1674–1818",
 "Military_revolution": "Debated, 1500 – 1800",
 "Crimean_Khanate": "1441–1783",
 "Ming_dynasty": "1368 – 1644",
@@ -28627,7 +28628,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Death_of_Aurangzeb": "3 March 1707",
 "Decline_of_the_Mughal_Empire": "1707–1858",
 "Later_Mughals": "1707–1858",
-"Jagirdari_crisis": "1681–1719"
+"Jagirdari_crisis": "1681–1719",
+"Third_Battle_of_Panipat": "1761",
+"Maratha_Confederacy": "18th century–1818",
+"Nizam_of_Hyderabad": "1724–1948",
+"Nawab_of_Bengal": "1717–1880",
+"Murshid_Quli_Khan": "died 1727"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42172,7 +42178,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Umara": ["umara","omrahs","Mughal nobles","Mughal nobility"],
 "Death_of_Aurangzeb": ["Death of Aurangzeb","death of Aurangzeb","Aurangzeb’s death"],
 "Later_Mughals": ["Later Mughal","later Mughals","later Mughal emperors"],
-"Battle_of_Karnal": ["battle of Karnal"]
+"Battle_of_Karnal": ["battle of Karnal"],
+"Maratha_Confederacy": ["Maratha confederacy","Mahratta Confederacy","Maratha houses"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -56364,9 +56371,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Peshwa": ["title","history","politics","india"],
 "Baji_Rao_I": ["person","history","warfare","india"],
 "Chauth": ["practice","history","economy","india"],
-"Nizam_of_Hyderabad": ["title","history","politics","india"],
-"Nawab_of_Bengal": ["title","history","politics","india"],
-"Murshid_Quli_Khan": ["person","history","politics","india"],
+"Nizam_of_Hyderabad": ["title","history","politics","deccan","india"],
+"Nawab_of_Bengal": ["title","history","politics","bengal","india"],
+"Murshid_Quli_Khan": ["ruler","history","politics","bengal","india"],
 "Awadh": ["state","history","politics","india"],
 "Rohilla": ["people","history","warfare","india"],
 "Hyder_Ali": ["person","history","warfare","india"],
@@ -61822,7 +61829,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Satnami_revolt": ["event","history","rebellion","india"],
 "Umara": ["title","history","government","nobility","mughal empire","india"],
 "Death_of_Aurangzeb": ["event","history","politics","mughal empire","india"],
-"Later_Mughals": ["dynasty","history","mughal empire","delhi","india"]
+"Later_Mughals": ["dynasty","history","mughal empire","delhi","india"],
+"Maratha_Confederacy": ["state","history","politics","marathas","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
