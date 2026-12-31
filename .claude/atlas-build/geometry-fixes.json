@@ -25468,6 +25468,261 @@
     1099,
     1101
    ]
+  },
+  {
+   "id": "timeline-united_states-1947",
+   "series": "united_states",
+   "name": "United States of America",
+   "date": "2026-12-31",
+   "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+   "evidence": [
+    "Cliopatria v0.2.0, United States of America 1947–1966. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    24,
+    25,
+    26,
+    28,
+    29,
+    33,
+    38,
+    39,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "rows": {
+    "1947..1966": "c246ea8f1a86bd12e847340d12b0173b45e201ca3ac103035db67d0c067689ae"
+   },
+   "over": [],
+   "check": {
+    "name": "Washington",
+    "point": [
+     -77.04,
+     38.9
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1947,
+    1966
+   ]
+  },
+  {
+   "id": "timeline-united_states-1967",
+   "series": "united_states",
+   "name": "United States of America",
+   "date": "2026-12-31",
+   "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+   "evidence": [
+    "Cliopatria v0.2.0, United States of America 1967–2005. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    43,
+    49
+   ],
+   "rows": {
+    "1967..2005": "70061060dce5aa69610b8744e14816c8812fe771382bba50be96ad2853e407a5"
+   },
+   "over": [],
+   "check": {
+    "name": "Washington",
+    "point": [
+     -77.04,
+     38.9
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1967,
+    2005
+   ]
+  },
+  {
+   "id": "timeline-united_states-2006",
+   "series": "united_states",
+   "name": "United States of America",
+   "date": "2026-12-31",
+   "what": "United States, 1947–2021. Omit the separate components for foreign occupation zones, military deployments and trust territories from the map of states.",
+   "evidence": [
+    "Cliopatria v0.2.0, United States of America 2006–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    31
+   ],
+   "rows": {
+    "2006..2023": "3ffcde1744d5bf04ffa42f13d9e487da0a2400b921e54998df01b1f1359b1072"
+   },
+   "over": [],
+   "check": {
+    "name": "Washington",
+    "point": [
+     -77.04,
+     38.9
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    2006,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-uk_modern-1969",
+   "series": "uk_modern",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-31",
+   "what": "United Kingdom, 1969–2021. Omit the separate Gulf protectorates, Oman and Berlin occupation sector from the UK state outline.",
+   "evidence": [
+    "Cliopatria v0.2.0, Kingdom of Great Britain 1969–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "rows": {
+    "1969..2023": "389988f856e738b1bf7303357f38ec0c5ad6dc100e5871508f24f2a65580435e"
+   },
+   "over": [],
+   "check": {
+    "name": "London",
+    "point": [
+     -0.125,
+     51.51
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1969,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-france_fifth_republic-1961",
+   "series": "france_fifth_republic",
+   "name": "French Fifth Republic",
+   "date": "2026-12-31",
+   "what": "France, 1963–2021. Omit Algeria, the Berlin and Rhine occupation areas, Djibouti and outlying Comoros components from the French state outline.",
+   "evidence": [
+    "Cliopatria v0.2.0, French Fifth Republic 1961–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    1,
+    4,
+    8,
+    9,
+    15,
+    16,
+    18
+   ],
+   "rows": {
+    "1961..2023": "c91d34ca6f55952e05ffb8d894654f7954d91e61d52134f59de851e1b3efaf57"
+   },
+   "over": [],
+   "check": {
+    "name": "Paris",
+    "point": [
+     2.35,
+     48.85
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1963,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-portugal_republic-1976",
+   "series": "portugal_republic",
+   "name": "Portugal",
+   "date": "2026-12-31",
+   "what": "Portugal from 2000. Omit Macau after the 1999 handover.",
+   "evidence": [
+    "Cliopatria v0.2.0, Portugal 1976–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    0
+   ],
+   "rows": {
+    "1976..2023": "4d919305d0a46162dc05e0b1f8a31088d0d9b0116591604aaf01ce5b23c04a90"
+   },
+   "over": [],
+   "check": {
+    "name": "Lisbon",
+    "point": [
+     -9.14,
+     38.72
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    2000,
+    2021
+   ]
+  },
+  {
+   "id": "timeline-australia-1946",
+   "series": "australia",
+   "name": "Commonwealth of Australia",
+   "date": "2026-12-31",
+   "what": "Australia from 1975. Omit the islands of Papua New Guinea and the component at the northern tip of New Zealand.",
+   "evidence": [
+    "Cliopatria v0.2.0, Commonwealth of Australia 1946–2023. Whole components by zero-based index in this source row."
+   ],
+   "parts": "omit",
+   "indices": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "rows": {
+    "1946..2023": "7f35a3266da14a67f6f58f00ca7943602e467804935bb7f3094f0f72cff7e58c"
+   },
+   "over": [],
+   "check": {
+    "name": "Canberra",
+    "point": [
+     149.13,
+     -35.28
+    ],
+    "minInsideM": 500
+   },
+   "years": [
+    1975,
+    2021
+   ]
   }
  ]
 }
