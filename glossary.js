@@ -19209,7 +19209,16 @@ window.GLOSSARY = {
 "Lexical_lists": "",
 "Uruk_expansion": "",
 "Hacınebi": "",
-"Habuba_Kabira": ""
+"Habuba_Kabira": "",
+"World-systems_theory": "",
+"Uruk_collapse": "",
+"Jemdet_Nasr_period": "",
+"Tell_Brak": "",
+"Urbanism": "",
+"Water_transport": "",
+"Water_management": "",
+"Small-scale_irrigation": "",
+"Agricultural_surplus": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28446,7 +28455,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Uruk_IV_tablets": "c. 3350 – 3200 BCE",
 "Kushim_(Uruk_period)": "c. 3200 – 3000 BCE",
 "Uruk_expansion": "c. 3600 – 3000 BCE",
-"Habuba_Kabira": "c. 3500 – 3000 BCE"
+"Habuba_Kabira": "c. 3500 – 3000 BCE",
+"Uruk_collapse": "c. 3100 BCE",
+"Jemdet_Nasr_period": "c. 3100 – 2900 BCE",
+"Tell_Brak": "c. 6500 BCE – c. 224 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -41919,7 +41931,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Lexical_lists": ["lexical list","cuneiform lexical lists","word lists"],
 "Uruk_expansion": ["Uruk Expansion","Uruk phenomenon","Uruk colonies"],
 "Hacınebi": ["Hacinebi","Hacınebi Tepe","Hacinebi Tepe"],
-"Habuba_Kabira": ["Habuba Kabira South","Habuba Kabira-Süd","Habuba Kebira"]
+"Habuba_Kabira": ["Habuba Kabira South","Habuba Kabira-Süd","Habuba Kebira"],
+"World-systems_theory": ["world-systems theory","world-systems analysis","world-system"],
+"Uruk_collapse": ["Uruk collapse","collapse of the Uruk system","end of the Uruk expansion"],
+"Jemdet_Nasr_period": ["Jemdet Nasr period","Jemdet Nasr","Jamdat Nasr","Jamdat Nasr period"],
+"Tell_Brak": ["Tell Brak","Nagar"],
+"Urbanism": ["urbanism","urban life"],
+"Water_transport": ["water transport","river transport","transport by water"],
+"Water_management": ["water management","water control"],
+"Small-scale_irrigation": ["small-scale irrigation","local irrigation"],
+"Agricultural_surplus": ["agricultural surplus","food surplus","surplus food"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -61506,7 +61527,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Lexical_lists": ["text","writing","education","cuneiform"],
 "Uruk_expansion": ["event","trade","colonies","uruk"],
 "Hacınebi": ["place","archaeological site","anatolia","uruk"],
-"Habuba_Kabira": ["city","archaeological site","syria","uruk"]
+"Habuba_Kabira": ["city","archaeological site","syria","uruk"],
+"World-systems_theory": ["theory","history","trade","economics"],
+"Uruk_collapse": ["event","mesopotamia","uruk","history"],
+"Jemdet_Nasr_period": ["era","mesopotamia","history","writing"],
+"Tell_Brak": ["city","mesopotamia","syria","archaeology"],
+"Urbanism": ["concept","cities","history","archaeology"],
+"Water_transport": ["technology","trade","transport","history"],
+"Water_management": ["practice","farming","technology","history"],
+"Small-scale_irrigation": ["practice","agriculture","irrigation","water"],
+"Agricultural_surplus": ["concept","agriculture","economy","food"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
