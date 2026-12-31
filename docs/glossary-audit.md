@@ -1,6 +1,10 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2491 · ongoing.** 18,793 terms, 630 complete, 421 in research, 194 blocked, 17,548 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2492 · ongoing.** 18,805 terms, 630 complete, 421 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+
+World History card `wh-495` adds 12 terms to screening. Its 13 requested links include the existing Old Saint Peter’s Basilica. The links for Pippin, Carloman and Louis identify Charlemagne’s father, brother and son on this card only. The Verden entry attributes the disputed figure of 4,500 to the Frankish annals.
+
+Pavia uses the town Q6259, Verden uses the GeoNames town point on the Aller and Aachen uses the existing card location. The Franks, Lombards and Saxons remain outside the glossary map registry. The card’s Atlas window uses the first year of Cliopatria’s largest Frankish territory during Charlemagne’s reign, 806–813 CE.
 
 Astronomy cards `astro-601`–`astro-700` each have one unambiguous glossary match. They add 98 terms, classify *Galaxy* as an astronomical object and reuse *Andromeda Galaxy*. The Andromeda Galaxy popup and its matching card, `astro-610`, were checked at phone and desktop widths. The stellar and galaxy luminosity functions retain separate definitions and share a reference article.
 
@@ -1430,3 +1434,5 @@ For the Nineveh head, retained c. 2300–2159 BCE alongside the narrower c. 2250
 Four definitions cite fifteen open references. Verified seven date and detail rows on the five paired cards both ways and checked both reader widths and themes, family citations, controls, links and images.
 
 Of 18,793 entries, 630 are complete, 421 in research, 194 blocked and 17,548 screened only. Objects have 513 complete, 305 in research and 208 screened only. Restored 350 approvals with 547 reassessments left, including 126 blocked. Next in object-011 (23 complete, 16 in research and 1 screened only) are Membrane protein, Menkaure and His Queen and Mercury (planet).
+
+**31 December 2026 · 1.2492 · [PR #1285](https://github.com/Pokfus/folio/pull/1285) · Main through fe36bd460.** Preserved all eight outgoing glossary dates and the twelve new terms from #1312. Independently compared the 15,981 unchanged cards, wh-495, Wikipedia decisions and 18,805 terms to the relevant parent. The 1,245 reviews match c42836886. All twelve new popups passed at both widths with twelve dates and 95 markers each. The 493 batches have zero drift. The 350 restored approvals leave 547 prior reviews in the queue, starting with Membrane protein. Main has 2,409 inferred gaps and 1,903 reader gaps against 2,379 and 1,872 here.

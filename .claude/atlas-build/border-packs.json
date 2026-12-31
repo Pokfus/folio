@@ -17,6 +17,11 @@
         "byeonhan": { "label": "Byeonhan", "cliopatria": ["Byeonhan"], "years": [370], "cards": ["ko-136"], "why": "ko-136: the Byeonhan confederacy, the later Gaya lands, beside Baekje in 370" }
       }
     },
+    "carolingian-empire": {
+      "states": {
+        "carolingian_empire": { "label": "Carolingian Empire", "cliopatria": ["Kingdom of the Franks"], "years": [806], "cards": ["wh-495"], "why": "The largest Frankish row during Charlemagne’s reign spans 806–813. The general Franks series is unlinked and unavailable to card windows." }
+      }
+    },
     "egypt-dyn17": {
       "states": {
         "egypt_dyn17": { "label": "Seventeenth Dynasty", "cliopatria": ["Seventeenth Dynasty of Egypt"], "years": [-1580], "cards": ["eg-221"], "why": "eg-221's window: the Theban kingdom of the Seventeenth Dynasty" }
