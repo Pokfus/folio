@@ -368,11 +368,7 @@ function scrimCheck() {
   }
 
 
-  /* ================= 5b. Undo, in the grade bar on a phone =================
-     The study bar sits above a card that runs several screens, so on a phone the one way back from a
-     misclicked grade was scrolled off the top at exactly the moment it was wanted. It is repeated in the
-     grade bar, and the study bar's copy steps aside while it is there, so
-     a card never shows two. Both halves have to hold, or a reader gets a duplicate or nothing at all. */
+  /* ================= 5b. Undo stays above the card through reveal ================= */
   for (const vp of [PHONE, DESKTOP]) {
     const page = await browser.newPage({ viewport: vp });
     await watch(page);
@@ -383,27 +379,16 @@ function scrimCheck() {
     });
     check("[" + vp.width + "px] the study buttons fit one row with Undo and Suspend",
       actions.length === 4 && actions.every(b => b.top === actions[0].top && b.fits), JSON.stringify(actions));
-    await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
-    await page.waitForTimeout(700);
-    const u = await page.evaluate(() => {
-      const gbU = document.querySelector("#undoGradeBar"), sbU = document.querySelector("#undoGrade");
-      const r = (e) => { const b = e.getBoundingClientRect(); return { l: Math.round(b.left), t: Math.round(b.top), w: Math.round(b.width) }; };
-      return {
-        inBar: !!gbU && gbU.checkVisibility(), inStudyBar: !!sbU && sbU.checkVisibility(),
-        pos: gbU && gbU.checkVisibility() ? r(gbU) : null,
-        grades: r(document.querySelector(".grades")),
-      };
-    });
-    const tag = vp.width + "px";
-    if (vp === PHONE) {
-      check("[" + tag + "] Undo is in the grade bar", u.inBar);
-      check("[" + tag + "] Undo spans the row below the grades",
-        !!u.pos && u.pos.t > u.grades.t && Math.abs(u.pos.l - u.grades.l) <= 1 && Math.abs(u.pos.w - u.grades.w) <= 1, JSON.stringify(u));
-      check("[" + tag + "] ...and the study bar's copy has stepped aside", !u.inStudyBar);
-    } else {
-      check("[" + tag + "] the grade bar carries no second Undo", !u.inBar);
-      check("[" + tag + "] ...the study bar keeps the only one", u.inStudyBar);
-    }
+    if (await page.locator(".ach-pop").count()) await page.keyboard.press("Escape");
+    const undo = page.locator(".study-bar #undoGrade");
+    const before = await undo.boundingBox();
+    await page.locator("#reveal-btn").click();
+    await page.waitForSelector("#gradebar .grade.easy");
+    const after = await undo.boundingBox();
+    check("[" + vp.width + "px] Undo stays in place above the card after reveal",
+      before && after && near(before.x, after.x) && near(before.y, after.y), JSON.stringify({ before, after }));
+    check("[" + vp.width + "px] the grade bar has no second Undo",
+      await page.locator("#gradebar").getByRole("button", { name: /undo/i }).count() === 0);
     await page.close();
   }
 
