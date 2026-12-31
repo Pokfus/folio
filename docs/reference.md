@@ -5367,12 +5367,12 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   once and carries leftwards), consuming each match so the BCE/CE rules can't re-read its
   digits (before this the prehistory deck sorted on the *discovery* years in the prose — `1925`, `2011` —
   because `\b(1\d{3}|20\d{2})\b` was the only rule that matched); the BCE rules also accept comma grouping
-  now, or `"around 10,000 BCE"` parsed as the year 0. **`yearLabel(y)`** is the single formatter — `Gya` /
-  `Mya` / `kya` above 10,000 years, `BCE`/`CE` below — used by `chronoLabel` and `fmtYearSpan`.
-  **`parseChronoYear`** (the editor's chronology field) accepts everything `yearLabel` emits, so the field
-  **round-trips**; keep that true if you touch either. In a range like `"3.3 to 2.6 million years ago"` the
-  unit carries leftwards only when the first number is small and ungrouped — `"700,000 and 1.5 million
-  years ago"` is not two millions.
+  now, or `"around 10,000 BCE"` parsed as the year 0. **`yearLabel(y)`** supplies `chronoLabel` and
+  `fmtYearSpan`. At 10,000 years and above it prints full counts like `625.000 years ago` or spells
+  out millions and billions. **`parseChronoYear`** accepts both formats and the older abbreviations.
+  Keep the editor's chronology field round-tripping. A dot groups thousands in an individual year
+  count but marks decimals in `4.568 billion years ago`. Both ends of `4,567 – 4,031 million years ago`
+  use millions. In `700,000 and 1.5 million years ago` the first number already counts years.
 - **CARDS CARRY CATEGORISING TAGS** (`card.tags`, Aug 2026, on request) — the card-side sibling of the glossary's
   `GLOSSARY_TAGS`, in the SAME vocabulary: tag 1 is the KIND (`era`, `hominin`, `place`, `industry`, `object`,
   `practice`, `concept`, `fossil`, `culture`, `event`, `people`, `person`, `animal`, `building`, `theory`), then
@@ -5557,14 +5557,16 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   and needs nothing written down per card. Note also that `buildGlossIndex` **skips any surface under three
   characters**, so the paired glossary term `pH` can never auto-link on its bare name and carries the alias
   `pH scale` to be reachable at all — ask that of any two-letter answer term.
-- **The answer box's ledger** (2026-12-14, on request: design 1 of six mock-ups, "without the deck name and the 'in
-  numbers' section header"). `buildBack` gives `.answer` the class `.ans-ledger` — a two-column grid: `.answer-main` (term,
-  flag, Chinese name; `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
-  rule and an icon from `answerKindIcon`, stands at its TOP RIGHT in `.ans-head`, centred on the ANSWER label's line — 2026-12-14, on request) and `.ans-side`, the data section's panel behind a hairline. The data section
-  NEVER names the kind or counts the sources (2026-12-14, on request): a card with no date line is NOT a ledger — no
-  panel, its term takes the box and `.ans-kind` still stands top right. Nor is a card with a figures grid (`cardFactsHTML`,
-  map and artwork cards — the grid already owns the right; no `.ans-kind` there). Below 640px the panel stacks under the term. The literal
-  `'<div class="av-row">' + dateLineCitedHTML(c)` must stay in `buildBack` (`test-date-cites.js` greps it).
+- **Derivative questions and the answer box** (2026-12-31). `buildBack` shows the answer, its
+  name or flag where applicable, and the original notes, background and sources. The data rows
+  (`answerDate`) and figure boxes (`facts`) stay in the catalogue for editing and practice.
+  `derivativeRows` gives each populated value a question, including continuation lines and details
+  such as the place alongside a date. History and Science keep their original date IDs first.
+  Flag cards use the design description and flag events only. Language decks have no derivatives.
+  After correct recall on three separate days, `unlockedDerivatives` releases one question at a time.
+  Each keeps a schedule. New readers start with Write and Derivative questions enabled. Existing
+  profiles keep their defaults and the per-deck `dataQuestions` key. Run `test-world-dates.js` after
+  changes to fields, prompts, inheritance, the queue or the reveal.
 - **Source footnotes** — the `SOURCE FOOTNOTES` block in app.js, just above `buildBack`. Four surfaces say
   things about the past — a card's background, a glossary description, an artefact's plate and an Atlas place
   panel — and each names the scholarship behind them: a **`sources` list of Chicago note-form citations**
@@ -5954,15 +5956,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   ownership/location in the answer box"*). A **built-in format like the map card and for the map card's
   own reason** — a community card type is templates plus scoped CSS and cannot run code, and this needs a
   picture promoted to the front, its metadata withheld, and typed answers graded separately.
-  · **WHERE THE WORK IS NOW IS SHOWN AND NOT ASKED** (Sep 2026, on request: *"remove the 'where is it
-    now' from the question but ensure it's mentioned on the answer side"*). It was the fourth field and
-    is now none of them: `location` is still derived by `cardArtAnswers`, still REQUIRED of every card by
-    `add-card.js`, and still printed on the answer side by `cardFactsHTML` — which reads `facts`
-    directly, so the row the reader sees is the row the label table is matching. **What changed is one
-    entry in `ART_FIELDS` and nothing else**, so asking for it again is one line back. Both halves fail
-    silently and in opposite directions — a fourth input returning is a question the format no longer
-    asks, and a grid that stops drawing the row is a fact the reader simply never gets — so
-    `test-artwork-cards.js` asserts both.
+  · **Location** is a derivative question. The artwork prompt has three inputs for title, artist and date.
+    `cardArtAnswers` still reads the required location from `facts`. See `test-artwork-cards.js`.
   · **THE FRONT DRAWS NO PROSE AT ALL.** `question` is stored `""` and `questions` is `[]`;
     `cardFrontHTML` returns the picture and the fields and never `q`; `add-card.js` REFUSES an
     artwork card that stores anything else, and `check-questions.js` skips the format outright. A
@@ -6606,9 +6601,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   discover, played by ONE delegated **capture-phase** click listener so a `stopPropagation` cannot swallow
   the tick. Gated by **Settings → Audio → Sound effects**; the shared `AudioContext` is created inside the
   gesture. **Volumes are deliberately tiny — keep them subtle.**
-- **Read-aloud TTS — SET ASIDE (July 2026)**: the whole system is disabled site-wide (`ttsEnabled()`
-  returns `false` unconditionally), which hides every play control, the card mute button, auto-read and
-  the selection menu; the Settings "Audio" card was removed. The machinery and the baked `audio/` files
+- **Card read-aloud** uses the device's English voice. The legacy site-wide reader (`ttsEnabled()`),
+  including the glossary speaker, card mute and selection menu, and the baked `audio/` files
   stay dormant for a later revival — Web Speech plus four Piper-baked narrators, all **CC BY 4.0**, and
   **`hfc_male`/`ryan`/`lessac` are CC BY-NC and must not be used.** See `docs/reader-settings.md`.
   · **THE SECTION PLAY BUTTONS ARE ALSO LIVE (Oct 2026, on request)** — the headphones beside Question,
@@ -6618,7 +6612,11 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     go through `ttsSectionClick` (a second press stops; a silent press toasts `ttsSilentNote`; the Chinese
     part of an Answer is dropped — English voice only) and need only the API (`ttsSupported()`), never a voice
     list. Baked `audio/` stays dormant, so it is always the device's English voice. Guarded by `test-speak.js` §4.
-    **Settings → Audio** carries their three controls: `S.settings.ttsButtons` (default on; `ttsSectionOk` reads it),
+    **Read cards automatically** (`S.settings.ttsAutoRead`, default off) reads new questions in Study and
+    subject previews. Only a reader's reveal starts the main term. Its player carries the continuation into
+    Background so pause and seek preserve it, and stopping or changing cards cancels it. `ttsPartsFor` takes
+    only paragraphs and quotation text from Background, even when folded. See `test-speak.js` §7.
+    **Settings → Audio** also offers `S.settings.ttsButtons` (default on, independent of automatic reading),
     `ttsVoiceEn` (the select, re-filled by `_ttsVoicesHook` because voices arrive async; a stored voice the device
     lacks stays selectable) and `ttsRate` (`slow`/`normal`/`fast` → `TTS_RATES`, read by `ttsRateEn()`), plus a
     "Play sample". **With the marker down** `.tts-play` is asked about FIRST in `controlUnder` (before `CTL_SEL`):
@@ -6629,8 +6627,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     engines pick the voice from `lang` and ignore `voice` when they disagree, so a fixed `en-US` made every
     voice in Settings sound like the default one. Choosing a voice or a speed plays the sample at once
     (`ttsSample`; the speed only where `ttsCanSpeak()`). Guarded by `test-speak.js` §6.
-    **Answer audio** uses `ttsAnswerText` to read the answer and the displayed data rows in order.
-    It keeps sublines and the reader's era labels and omits the citation numbers.
+    **Answer audio** uses the main answer term from `ttsPartsFor` and skips native pronunciations and citations.
     **Pause and resume** live in the bottom player. `ttsPlayHTML` draws only the headphones.
     Some device voices ignore native pause or resume. `ttsCancelSpeech` invalidates old callbacks before
     cancelling speech, leaving the player and its position intact. Resume from either the player or the
@@ -8378,9 +8375,9 @@ This stays cheap as `data.js` grows (it never re-Edits the whole file). Content 
   `.claude/set-template-dates.js`, inventoried by `.claude/template-cards.js`; a casualty or population
   figure groups its thousands with commas because `cardYears` would read a bare "1500" as a year, a label of at most 16
   characters, a value of at most 64 characters and 10 words, a number in every labelled row, and no
-  sentence. **Deep spans are written in the compact notation** — `115,000 – 11,700 BP`, `c. 4.2 – 2 Mya`,
-  `c. 2.6 Mya – 9700 BCE` — all of which `cardYears` parses, which is what keeps the deck in
-  chronological order (see the "Deep time" bullet).
+  sentence. Spell out deep time as `c. 4.2 – 2 million years ago` or `c. 2.6 million years ago – 9700 BCE`.
+  The length check counts “million years ago” and “billion years ago” as single units. Keep explicit
+  BP ranges such as `115,000 – 11,700 BP` (see the "Deep time" bullet).
   **A CENTURY IS NOT A DATE `cardYears` CAN READ**, and a date line whose ONLY dates are centuries
   therefore yields no sort year at all — the card falls to 0, "timeless", which on a deck running in
   BCE puts it after every other card. Write the span the century MEANS — `c. 700 – 600 BCE` — which
@@ -9764,10 +9761,11 @@ division-capital city tier are inert dead code.
 On request (phi-049: "between the background section and sources section, add an Example section showcasing a truth
 table"), a card may carry the optional HEAVY field `example` — `{ intro?, table: { head: [...], rows: [[...]] }, note? }` —
 listed in `CARD_EXTRA_FIELDS` (app.js) and `EXTRA_FIELDS` (`.claude/card-io.js`), which `split-cards.js --check` keeps
-equal. `cardExampleHTML` draws it as `.card-example` directly under the Background fold and above the Atlas box; the
-cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
+equal. `buildBack` puts the output of `cardExampleHTML` at the end of the collapsible Background section.
+Both authored examples and history tables close and reopen with the prose. The Atlas and Sources stay outside.
+Cells are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card file.
 A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
-file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
+`serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
 **2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 60 characters, 40 until 2026-12-22), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
@@ -9775,15 +9773,22 @@ and the card's empty footnote markers — restored after escaping, so nothing el
 Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the
 Background already linked is linked again in its row (wh-004's hominins); `test-card-page-extras.js` §7.
 
+**History tables (2026-12-31).** Curated cards without a filled `example.table` use `cardHistoryHTML` in the
+same position. `cardHistoryRows` selects up to five dated claims from the card’s own cited background and
+date line. It keeps the source numbers with each claim and uses the existing date matcher and year parser.
+For sparse dates it uses documented stages or dates of cited publications, explicitly marked as such.
+An authored table takes precedence. An intro without a table still appears above the history. Community
+cards keep their own content. The separate Timeline and related-card links are independent of this table.
+Both kinds of table use `cardExampleSectionHTML` and its cell escaping. On phones `.card-history` stacks
+each date above the event. Run `node .claude/test-card-standards.js` for corpus coverage and
+`node .claude/test-card-example.js` for layout, headings and footnotes.
+
 ### Date line citations (2026-12-03)
 
-On request ("ensure the dating sections on all cards have source citation"), every row of a card's date line closes
-with footnote markers into the card's own source list. **The markers are derived at render time and never stored in
-`answerDate`**: `dateLineCites` (the `DATE LINE CITATIONS` block above `buildBack` in app.js) reads the background,
-whose sentences already carry their markers, and `dateLineCitedHTML` puts them inside each row's `.dt-v` on the card
-back only, where `wireFootnotes` numbers them like any other marker. Stored markers would print as bare numbers on
-every other surface that shows the date line (Timeline, the place panel, the editor, exports) and would break the
-parsers of the field (`dateLineRows`, `cardYears`). Three tiers, strictest first: the background sentence sharing the
+A derivative answer can link to the sources for its data row. `dateLineCites` reads the background,
+`dateLineRowCites` applies any editor overrides, and `derivativeCitesHTML` emits the markers for the
+tested row only. `wireFootnotes` numbers them. Keep these markers out of `answerDate` so its
+parsers, including `dateLineRows` and `cardYears`, can still read the field. Three tiers, strictest first: the background sentence sharing the
 most of the row's years (a tie goes to the one naming more of the row's words); a source whose TITLE or address
 states every year of the row (a constitution, a charter — never a publication year); and, for a row with no figure
 at all (Result, Location), the sentence naming the row's own words. **A row none of them reaches stays uncited** —

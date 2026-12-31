@@ -92,7 +92,7 @@ const srv = http.createServer((rq, rs) => {
       fns: ex ? [...ex.querySelectorAll("td sup.fn")].map((x) => x.textContent.trim()) : [],
       escaped: ex ? /&lt;|<b>|<sup/.test(ex.textContent) : true,
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
-      bronze: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /3300/.test(x)) || "",
+      data: !!document.querySelector("#cpgBack .dt, #cpgBack .card-facts"),
     };
   });
   check("wh-003's table is labelled by its own label, not 'Example'", t.label === "Two ways to divide it", t.label);
@@ -100,8 +100,8 @@ const srv = http.createServer((rq, rs) => {
   check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
-  const endDate = await page.evaluate(() => window.FolioEraText("3300 BCE, region by region"));
-  check("wh-003's Ended row cites source 13 only (dateCites)", t.bronze.trim().replace(/\s*13$/, "13").endsWith(endDate + "13"), t.bronze);
+  // test-date-cites exercises the manual citation overrides on the actual derivative answers.
+  check("wh-003's answer omits the data section", !t.data);
   /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the data section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
@@ -111,13 +111,12 @@ const srv = http.createServer((rq, rs) => {
       label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
       fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
       nsrc: document.querySelectorAll("#cpgBack .sources li, #cpgBack .src-list li").length,
-      all, sp: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /300,000/.test(x)) || "",
+      all,
     };
   });
   check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
   check("…every footnote in it resolves to one of the card's own sources", h.fns.length > 20 && await inList("wh-004", h.fns), JSON.stringify(h.fns));
   check("wh-004 links Skull (now a general entry, 2026-12-12), Omo_remains, Lactase_persistence, Hominini and Chimpanzee", ["Skull", "Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
-  check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
   /* 7. A TABLE'S CELLS ARE GLOSSARY-LINKED, one pass each (2026-12-12): every hominin of wh-004's table, even those the Background linked */
   const cells = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .card-example td .ttip")].map((s) => s.dataset.k));
   check("wh-004's table links each hominin in its own cell", ["Sahelanthropus", "Ardipithecus", "Australopithecus", "Paranthropus", "Homo_habilis", "Homo_erectus", "Neanderthal", "Homo_sapiens"].every((k) => cells.includes(k)), JSON.stringify(cells));
@@ -164,14 +163,14 @@ const srv = http.createServer((rq, rs) => {
       fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
       all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
-      dt: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).join(" | "),
+      dt: window.CARD_DATA.find(c => c.id === "wh-051").answerDate,
     };
   });
   check("wh-051's window: the ice sheets as shaded shelf rings", ia.area >= 8 && ia.kind === "shelf", JSON.stringify(ia).slice(0, 200));
   check("wh-051's table: Earth's ice ages, six rows, every footnote one of its own sources", ia.label === "Earth's great ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && await inList("wh-051", ia.fns), JSON.stringify(ia.fns));
   check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
   check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
-  check("wh-051's data section writes deep time in the compact notation, c. 34 Mya (docs/date-lines.md; spelt out until the December 2026 audit)", /c\. 34 Mya/.test(ia.dt) && !/million years ago/.test(ia.dt), ia.dt);
+  check("wh-051 spells out both ages in the data section", /c\. 34 million years ago/.test(ia.dt) && /c\. 2\.4 billion years ago/.test(ia.dt), ia.dt);
   /* 11. wh-054 (2026-12-12): how foragers lived, Lucretius on life before the plough, the foragers' map, the new terms, the Pacific coast's own link */
   await open("wh-054");
   const hg = await page.evaluate(() => {

@@ -68,7 +68,8 @@ card in another collection on the same subject. Then:
    `check-citations.js --card=<id>`. Replace dead links. Never Wikipedia.
 8. **Difficulty and tags.** Correct a clear misrating or a wrong tag. A new difficulty moves the source bar.
 9. **Example table.** Every difficulty gets a table. Write a cited `example.table` for a useful sequence,
-   comparison or breakdown. Verify existing tables and check the automatic comparison where it supplies the table.
+   comparison or breakdown. Verify existing tables. On cards without one, check the automatic history for
+   chronology, relevant milestones and accurate citations. Write the history by hand when needed.
 10. **Picture.** Look at the image itself. It must show the answer term, under PD, CC0, CC BY or CC BY-SA, on no other
     card, with a caption that says exactly what is shown and names no source. Replace a wrong one and add a missing one.
     Run `node .claude/review-card-images.js gr-001:gr-100` for the actual range and rerun with the ids of

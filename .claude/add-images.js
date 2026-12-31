@@ -54,6 +54,8 @@ function loadWindow(file) {
 function check(where, img) {
   const bad = [];
   if (!img || typeof img !== "object") return [where + ": not an object"];
+  const dateError = require("../admin/card-lines").deepTimeError(img, where);
+  if (dateError) bad.push(dateError);
   const extra = Object.keys(img).filter((k) => !FIELDS.includes(k));
   if (extra.length) bad.push(`${where}: unknown field(s) ${extra.join(", ")}`);
   if (!/^https:\/\//.test(img.src || "")) bad.push(`${where}: src must be an https URL`);
