@@ -67,6 +67,10 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   "about 18", "13 letters" — never "forty"; `quote.cite` is "Histories 1.32", never "…, trans. A. D. Godley". Enforced by
   `.claude/house-numbers.js` in `add-card.js`'s gate and in CI (`--check`, a ledger of the old backlog that only goes down);
   fix the words on any card you touch. Its header says why the rule kept slipping (check-style.js exits 0; the old rule allowed round words).
+- **Spell out prehistoric dates on every new or revised card and glossary entry.** This includes data sections,
+  tables, headings and prose. Write `4.5 billion years ago` for `4.5 Bya` or `4.5 Gya`, `2.6 million years ago`
+  for `2.6 Mya` and `625.000 years ago` for `625 kya`. Expand both ends of a range. Keep BP dates in BP
+  and preserve original source titles. The writers and `node .claude/test-date-line.js` check this rule.
 - **One question per card, about the whole term** (2026-12-11, on request): no second or third phrasings, no
   question variety — the `questions` extras were deleted from every card, `CARD_MAX_QUESTIONS` is 1 and `add-card.js`
   refuses any (`add-questions.js` is retired). The one question covers the answer term in general — its main

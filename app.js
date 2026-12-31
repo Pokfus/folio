@@ -3350,6 +3350,7 @@
 
   function setCardEdit(id, field, value) {
     const c = CARD_BY_ID[id]; if (!c) return;
+    if (typeof value === "string") value = window.FolioCardLines.expandDeepTime(value);
     c[field] = value; // study pages read CARD_BY_ID, so the change is live immediately
     if (isCreatedCard(id)) {
       ADMIN_EDITS.created[id][field] = value;
@@ -3792,6 +3793,7 @@
 
   function setGlossEdit(key, value) {
     if (!window.GLOSSARY) return;
+    value = window.FolioCardLines.expandDeepTime(value);
     window.GLOSSARY[key] = value;
     if (value === PRISTINE_GLOSS[key]) delete ADMIN_EDITS.glossary[key];
     else ADMIN_EDITS.glossary[key] = value;
@@ -3824,14 +3826,14 @@
     queueAdminSave();
   }
   function setGlossDateEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_DATES[key] = v; else delete window.GLOSSARY_DATES[key];
     if (v === (PRISTINE_GLOSS_DATES[key] || "")) delete ADMIN_EDITS.glossaryDates[key];
     else ADMIN_EDITS.glossaryDates[key] = v;
     queueAdminSave();
   }
   function setGlossTitleEdit(key, value) {
-    const v = (value || "").trim();
+    const v = window.FolioCardLines.expandDeepTime((value || "").trim());
     if (v) window.GLOSSARY_TITLES[key] = v; else delete window.GLOSSARY_TITLES[key];
     if (v === (PRISTINE_GLOSS_TITLES[key] || "")) delete ADMIN_EDITS.glossaryTitles[key];
     else ADMIN_EDITS.glossaryTitles[key] = v;
@@ -60747,6 +60749,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 'childish. Use BCE and CE, never BC or AD. Give measurements in metric first\n' +
 'with the imperial in brackets. Write numbers above twenty as numerals. Do\n' +
 'not use parentheses for asides.\n' +
+'Spell out prehistoric dates throughout the card. Write 4.5 billion years ago,\n' +
+'2.6 million years ago or 625.000 years ago.\n' +
 '\n' +
 'Do not invent anything. If you are unsure of a date, a name or a figure,\n' +
 'leave the claim out and tell me about it after the file.\n' +
@@ -63750,8 +63754,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return { syncSrc: syncSrc, renderMediaSlot: renderMediaSlot, focusField: focusField };
   }
 
+  // The saved value is expanded immediately. Wait for blur to update the visible
+  // field so writing "625 kya" in the middle of a sentence never moves the caret.
+  function wireAdminAges(host) {
+    const fields = ".ces-field, #cesAnswerText, #cesSrcTa, #adminGlossField, #adminGlossTitle, #adminGlossDates, [data-src-for=glossdesc]";
+    const media = "[data-mediafield]:not([data-mediafield=src]), [data-gimgfield]:not([data-gimgfield=src]), [data-gvidfield]:not([data-gvidfield=src])";
+    host.querySelectorAll(fields + ", " + media).forEach(el => {
+      el.addEventListener("blur", () => {
+        const prop = el.dataset.rich ? "innerHTML" : "value";
+        const expanded = window.FolioCardLines.expandDeepTime(el[prop]);
+        if (expanded === el[prop]) return;
+        el[prop] = expanded;
+        el.dispatchEvent(new Event("input", { bubbles: true }));
+      });
+    });
+  }
+  function adminMediaText(field, value) {
+    return field === "src" ? value : window.FolioCardLines.expandDeepTime(value);
+  }
   function adminRenderEditor() {
     const host = document.getElementById("adminEditor"); if (!host) return;
+    // Both editors autosave, including new cards and glossary terms that never go
+    // through the file-save endpoint. Load the shared age formatter before typing.
+    const tab = adminState.tab;
+    if (((tab === "cards" && adminState.card) || (tab === "glossary" && adminState.glossKey)) && !dataReady("cardLines")) {
+      host.innerHTML = '<div class="admin-editor-empty">Loading the editor…</div>';
+      ensureData("cardLines").then(ok => {
+        if (!host.isConnected || adminState.tab !== tab) return;
+        if (ok) adminRenderEditor();
+        else host.innerHTML = '<div class="admin-editor-empty">The editor could not be loaded. Please try again.</div>';
+      });
+      return;
+    }
     /* THE CARD'S HEAVY HALF HAS TO BE HERE BEFORE THE FORM IS DRAWN (see CARD_EXTRA_FIELDS).
        The editor's fields are populated FROM the card, so drawing it before the lazy half lands gives
        an empty background box and an empty citation list — and the editor saves on every keystroke,
@@ -63861,9 +63895,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (tagsI) tagsI.value = glossTags(k).join(", ");
       if (srcI) srcI.value = glossSources(k).join("\n");
       function renderPreview() {
-        const dates = (datesI ? datesI.value : ((window.GLOSSARY_DATES || {})[k] || "")).trim();
-        let desc = fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
-        pvTitle.textContent = (titleI ? titleI.value.trim() : ((window.GLOSSARY_TITLES || {})[k] || "")) || glossKeyTitle(k);
+        const dates = (window.GLOSSARY_DATES[k] || "").trim();
+        let desc = gEn ? window.GLOSSARY[k] : fieldVal(ta); if (dates) desc = stripDupDates(desc, glossDatesFlat(dates));
+        pvTitle.textContent = glossTitle(k);
         pvDates.innerHTML = glossDatesHTML(dates); pvDates.style.display = dates ? "" : "none";
         renderGlossDesc(pvDesc, k, desc);
         setupTooltips(pvDesc);   // wire the linked terms so clicking one opens its own glossary popup
@@ -63894,14 +63928,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const gImgGate = gImgPanel ? wireMediaSource({
         panel: gImgPanel, attr: "gimgfield", kind: "image",
         get: () => (window.GLOSSARY_IMAGES || {})[k],
-        set: (f, v) => setGlossImageEdit(k, f, v),
+        set: (f, v) => setGlossImageEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("image"); },
       }) : null;
       const gVidGate = gVidPanel ? wireMediaSource({
         panel: gVidPanel, attr: "gvidfield", kind: "video",
         get: () => (window.GLOSSARY_VIDEOS || {})[k],
-        set: (f, v) => setGlossVideoEdit(k, f, v),
+        set: (f, v) => setGlossVideoEdit(k, f, adminMediaText(f, v)),
         after: () => afterEdit(),
         onChange: (f) => { if (f === "src" || f === "credit") syncGMedia("video"); },
       }) : null;
@@ -63928,6 +63962,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       syncGImgMeta(); syncGVid();
       renderPreview();
       wireRichEditor(host);
+      if (gEn) wireAdminAges(host);
       if (rev) rev.addEventListener("click", () => { revertGloss(k); adminUpdateCount(); adminRenderEditor(); adminRenderList(); });
       const gdel = host.querySelector("#adminGlossDelete");
       if (gdel) gdel.addEventListener("click", () => {
@@ -64056,9 +64091,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       getDateCites: isEnLang ? () => dateCitesOf(c) : null,
       setDateCites: isEnLang ? (v) => setCardDateCitesEdit(id, v) : null,
       getImage: () => c.image || null,
-      setImage: (f, v) => setCardImageEdit(id, f, v),
+      setImage: (f, v) => setCardImageEdit(id, f, adminMediaText(f, v)),
       getVideo: () => c.video || null,
-      setVideo: (f, v) => setCardVideoEdit(id, f, v),
+      setVideo: (f, v) => setCardVideoEdit(id, f, adminMediaText(f, v)),
       afterEdit: (f) => {
         adminFlashSaved(); adminUpdateCount();
         if (isEnLang && f === "answer") {
@@ -64073,6 +64108,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       afterImage: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
       afterVideo: () => { adminFlashSaved(); adminUpdateCount(); editedFx(); },
     });
+    if (isEnLang) wireAdminAges(host);
     const chronoI = host.querySelector("#adminChrono");
     if (chronoI) {
       const ov = (ADMIN_EDITS.chrono && id in ADMIN_EDITS.chrono) ? ADMIN_EDITS.chrono[id] : null;

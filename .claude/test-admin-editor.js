@@ -59,6 +59,16 @@ const edited = await p.evaluate(()=>{
 });
 check("typing saves to the admin overlay", edited.saved, JSON.stringify(edited));
 check("edit marks the card as edited", edited.rowEdited && edited.revertShown, JSON.stringify(edited));
+const ageField = p.locator('.ces-field[data-field="answerDate"]');
+await ageField.dblclick();
+await ageField.evaluate(el => {
+  el.querySelector(".dt-v").textContent = "625–500 kya";
+  el.dispatchEvent(new Event("input", { bubbles:true }));
+});
+await ageField.blur();
+await p.waitForFunction(()=>localStorage.getItem("folio_admin_v1").includes("625.000–500.000 years ago"));
+check("the card and its saved edit expand both ends of a range",
+  await ageField.locator(".dt-v").first().textContent() === "625.000–500.000 years ago");
 // undo it so the overlay is left clean
 await p.evaluate(()=>{const b=document.querySelector("#adminRevert"); if(b) b.click();});
 await p.waitForTimeout(400);
@@ -126,6 +136,17 @@ await p.click('[data-atab="glossary"]');
 await p.locator(".gloss-row[data-gkey]").first().click();
 await p.waitForSelector("#adminGlossTitle",{timeout:60000});
 check("glossary tab opens a term editor", await p.isVisible("#adminGlossTitle"));
+const glossAge = await p.evaluate(()=>{
+  const date = document.querySelector("#adminGlossDates"), desc = document.querySelector("#adminGlossField");
+  date.focus(); date.value = "4.5 Bya"; date.dispatchEvent(new Event("input", { bubbles:true }));
+  desc.focus(); desc.textContent = "Fossils date to 2.6 Mya and 625 kya.";
+  desc.dispatchEvent(new Event("input", { bubbles:true })); desc.blur();
+  return [date.value, desc.textContent, document.querySelector("#adminGlossPreview").textContent];
+});
+check("glossary headings and descriptions expand on edit", glossAge[0] === "4.5 billion years ago"
+  && glossAge[1] === "Fossils date to 2.6 million years ago and 625.000 years ago."
+  && glossAge[2].includes("625.000 years ago"));
+await p.evaluate(()=>document.querySelector("#adminRevert").click());
 // Isolate the editor's chronological sort from future revisions to the actual heading dates.
 const byDate=await p.evaluate(()=>{
   const dates=window.GLOSSARY_DATES, saved=Object.keys(dates).slice(0,5), original=saved.map(k=>dates[k]);

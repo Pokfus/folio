@@ -19,8 +19,8 @@
 //     the parser could see. A card whose date line states dates and yet yields NO year, or yields only
 //     a recent one on a deep-time card, is the same failure returning.
 //
-//  3. The compact notation the date line is written in — `115,000 – 11,700 BP`, `c. 4.2 – 2 Mya` — has
-//     to keep parsing. A range writes its unit ONCE, so a regex that only reads the closing number
+//  3. Both old and new date formats must parse, even though new writing must use full units.
+//     A range writes its unit ONCE, so a regex that only reads the closing number
 //     silently sorts a card from the wrong end of its own era, and BP is not read at all by the rules
 //     that predate it.
 //
@@ -47,9 +47,8 @@ const { cardYears, cardSpanYears, yearLabel, parseChronoYear } = new Function(
   src.slice(a, b) + "\n" + src.slice(sp, spEnd) + "\n" + chrono +
   "\nreturn { cardYears, cardSpanYears, yearLabel, parseChronoYear };")();
 
-global.window = {};
-require(path.join(ROOT, "data.js"));
-const CARDS = global.window.CARD_DATA;
+const { cards: CARDS } = require("./card-io").loadCards();
+const { deepTimeError, expandDeepTime } = require("../admin/card-lines");
 
 let pass = 0, fail = 0;
 function ok(cond, what, detail) {
@@ -63,9 +62,29 @@ console.log("-- the shape --");
 const notLists = CARDS.filter((c) => !isDateList(c.answerDate));
 ok(!notLists.length, "every card's date line is a list of dates, not a paragraph",
   notLists.length ? notLists.slice(0, 6).map((c) => c.id).join(", ") + (notLists.length > 6 ? " …+" + (notLists.length - 6) : "") : CARDS.length + " cards");
-const shortAge = /\d\s*[bgmk]ya\b/i;
-const abbreviated = CARDS.filter(c => shortAge.test(c.answerDate) || shortAge.test(JSON.stringify(c.example?.table)));
-ok(!abbreviated.length, "data sections and tables spell out deep time", abbreviated.map(c => c.id).join(", "));
+const abbreviated = CARDS.map(c => deepTimeError(c, c.id)).filter(Boolean);
+ok(!abbreviated.length, "all card fields spell out deep time", abbreviated.slice(0, 6).join("\n"));
+const { GLOSSARY, GLOSSARY_TITLES, GLOSSARY_DATES, GLOSSARY_IMAGES, GLOSSARY_VIDEOS } = require("./gloss-io").loadGlossary();
+const glossErrors = Object.keys(GLOSSARY).map(k => deepTimeError({
+  title: GLOSSARY_TITLES[k] || k.replace(/_/g, " "), date: GLOSSARY_DATES[k], description: GLOSSARY[k],
+  image: GLOSSARY_IMAGES[k], video: GLOSSARY_VIDEOS?.[k]
+}, k)).filter(Boolean);
+ok(!glossErrors.length, "glossary dates and definitions spell out deep time",
+  glossErrors.length ? glossErrors.slice(0, 6).join("\n") : Object.keys(GLOSSARY).length + " terms");
+for (const [draft, expected] of [
+  [{ date: "4.5 Bya" }, "4.5 billion years ago"],
+  [{ description: "About 4.568GYA." }, "4.568 billion years ago"],
+  [{ abstract: "Dated to 2.6&nbsp;<i>Mya</i>." }, "2.6 million years ago"],
+  [{ example: { table: [["Age", "625 kya"]] } }, "625.000 years ago"],
+  [{ answerDate: '<span class="dt-k">Lived</span><span class="dt-v">12 – 10.5 KYA</span>' }, "12.000 – 10.500 years ago"]
+]) ok(deepTimeError(draft, "draft").includes(expected), "writer suggests " + expected);
+const richAges = '<a href="https://example.org/3mya">4.5 Bya</a>, <i>2.6</i> Mya, 625–500 kya';
+const expanded = '<a href="https://example.org/3mya">4.5 billion years ago</a>, <i>2.6</i> million years ago, 625.000–500.000 years ago';
+ok(expandDeepTime(richAges) === expanded && expandDeepTime(expanded) === expanded,
+  "editor expands multiple ages once, preserving links and formatting");
+ok(!deepTimeError({ answerDate: "625.000 years ago", abstract: "4.2 – 2 million years ago, 4.5 billion years ago, 10,500 BP",
+  description: "Libya, the syllable kya and https://example.org/3mya", sources: ["Original title (625 kya)"] }, "draft"),
+  "full ages, BP, names, URLs and original citation titles are allowed");
 
 // the limits, restated here so a change to date-line.js that loosens them fails LOUDLY rather than
 // letting the field creep back to a paragraph a few characters at a time

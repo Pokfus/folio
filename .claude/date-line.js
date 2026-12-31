@@ -6,6 +6,14 @@
   term and nothing else. It grew into a paragraph once, one card at a time, and nothing was checking —
   these numbers are the check.
 */
+const { deepTimeError } = require("../admin/card-lines.js");
+function checkDeepTime(value, field, fail) {
+  const error = deepTimeError(value, field);
+  if (!error) return;
+  if (fail) return fail(error);
+  console.error("ERROR: " + error);
+  process.exit(1);
+}
 const MAX_ROWS = 4;        // labelled rows, excluding place continuations
 /* THE PERSON TEMPLATE (Nov 2026, on request) — a card about one individual carries
      Birth  <date>  / <place>   (the place a continuation line, drawn at lowered opacity)
@@ -57,6 +65,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 function buildDateLine(id, rows, fail) {
   if (!Array.isArray(rows)) fail(id + ": value must be an array of [label, value] rows (or [] for no date line)");
   if (!rows.length) return "";
+  checkDeepTime(rows, id + ".answerDate", fail);
   const maxRows = maxRowsFor(Array.isArray(rows[0]) ? rows[0][0] : "");
   if (rows.filter(r => Array.isArray(r) && r[0]).length > maxRows) fail(id + ": " + rows.length + " rows — at most " + maxRows + ". Keep the dates worth memorising and drop the rest.");
   let html = '<div class="dt">';
@@ -97,4 +106,4 @@ function isDateList(html) {
   return (html.match(/class="dt-k"/g) || []).length <= maxRowsFor(first) && vals.every((v) => v.length <= VALUE_MAX && v.split(/\s+/).length <= VALUE_MAX_WORDS);
 }
 
-module.exports = { MAX_ROWS, PERSON_MAX_ROWS, PERSON_FIRST, TEMPLATES, templateOf, maxRowsFor, LABEL_MAX, VALUE_MAX, VALUE_MAX_WORDS, buildDateLine, isDateList };
+module.exports = { MAX_ROWS, PERSON_MAX_ROWS, PERSON_FIRST, TEMPLATES, templateOf, maxRowsFor, LABEL_MAX, VALUE_MAX, VALUE_MAX_WORDS, buildDateLine, isDateList, checkDeepTime };
