@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2470 · ongoing.** 19,143 terms, 461 complete, 590 in research, 194 blocked, 17,898 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2472 · ongoing.** 19,147 terms, 461 complete, 590 in research, 194 blocked, 17,902 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Ancient Mesopotamia cards `me-001`–`me-100` each match one glossary entry. The batch adds 73 terms to screening, revises 14 descriptions and retains 13 others. Each of the 400 derivative questions has an explicit citation. The new pairings for Anatolia and the Fertile Crescent preserve both existing reviews. Twenty-two headings carry dates. The remaining subjects cover regions, materials, methods and other topics without a single defining date. Their cards date specific examples, such as a survey of Lagash.
 
@@ -216,6 +216,10 @@ The word standard is **100–120 rendered words inclusive**. The former five-sen
 The first ten reviewed entries were below 100 words. Each has been revised against the cited passages, including the comparison of moving clocks, the full set of rules in the Discourse, the 29.5-day lunar phase cycle and the sample of 39 cattle teeth at Arbon. The two writing helpers warn on out-of-range prose. The audit requires a term to be in range for sign-off. Source-only and metadata edits can still proceed without rewriting unrelated prose.
 
 ## Review log
+
+### Japan 001–100 · 1.2471
+
+The combined audit of `jp-001`–`jp-100` rewrote 98 paired entries to three to five sentences and 100–120 words, each with at least three works. Ten slugs are new (*Book of the Later Han*, *Great Buddha of Nara*, *Introduction of Buddhism to Japan*, the *Japanese missions* to Sui and to Tang China, *Jōmon burial*, *Kabane*, *Shōsōin treasures*, *Tori Busshi*, *Yayoi people*) and six are retired, because their cards now answer to those names. The register was regenerated after its list of changes had been inspected. All of the entries stay screened only, because no individual entry review was done; the older reviews of the rewritten entries are stale for that reason. The card records are in `docs/full-audits/jp-001-100.md`.
 
 ### World History 901–1000 · 1.2468
 
@@ -977,3 +981,7 @@ The combined audit of the second hundred Russia cards rewrote or added the 100 e
 ### Russia `ru-001`–`ru-100` · 31 December 2026
 
 The combined audit of the first hundred Russia cards rewrote or added the 88 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Animal style and Grivna gained their third work and are complete again. Staraya Ladoga now gives its settlement by 753 CE. Izborsk keeps its pin through a reviewed row. Windows that rested on a card's old locator are gone for Cross-in-square, Detinets, Pereyaslavets and Yugra. The stale review of Jupiter (planet) was already on main.
+
+### India `in-101`–`in-200` · 31 December 2026
+
+The combined audit of the second hundred India cards rewrote 99 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Eight that had been signed off earlier are reopened as `research` until their popups are seen again: Allahabad Pillar, Didarganj Yakshi, Gupta coinage, Indo-Greek coinage, Iron pillar of Delhi, Kumhrar, Lion Capital of Ashoka and Pillars of Ashoka. Lumbini and Nalanda gain the pins of their cards. *Ajivika* and *Ājīvika* are two entries for one sect and should be merged. The stale review of Jupiter (planet) was already on main.

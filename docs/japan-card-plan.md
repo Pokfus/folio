@@ -449,7 +449,7 @@ that comes to hand.
     jp-055  Continental immigrants and their skills
     jp-056  The introduction of writing to Japan
     jp-057  The earliest inscriptions found in Japan
-    jp-058  The Kofun aristocracy
+    jp-058  The Kofun aristocracy and its titles (kabane)
     jp-059  The end of the Kofun age
     jp-060  Japan in East Asia by 550
 
