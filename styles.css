@@ -11414,6 +11414,7 @@ body.grading .tts-dock{bottom:calc(var(--tts-grade-h, 108px) + 8px);}
 .tts-dock .ls-play svg{fill:currentColor;}
 .tts-dock .ls-play:disabled{opacity:.6; cursor:wait;}
 body.tts-listening .stage, body.tts-listening .wb-tools{margin-bottom:104px;}
+body.tts-listening .smp-acts{bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 104px);}
 @media (max-width:480px){
   .tts-dock .ls-row{grid-template-columns:minmax(0,1fr) auto auto;}
 }
