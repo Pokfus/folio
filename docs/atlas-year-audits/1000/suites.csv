@@ -1,0 +1,20 @@
+phase,check,outcome,evidence
+before,app.js syntax,pass,logs/app-check
+before,check-history,61 ok and zero failed,logs/check-history
+before,check-docs,8 passed and zero failed,logs/check-docs
+before,test-card-plans,580 passed and zero failed,logs/card-plans
+before,sha256sum on all atlas/data,11594 matched,original/files.sha256
+before,git diff --cached --check,clean,logs/whitespace
+before,daily and invalid dates,1826 Julian and 1825 Gregorian plus 16 boundary cases,calendar.csv
+before,headless Chromium camera plan,1508 accepted and zero missing,frames.csv
+before,linked and neutral selections,70 dual mode selections in 1000,selection.csv
+before,actual study opens,23 linked choices reached study routes,study-open.csv
+before,prior page pixels,39 selected ID differences retained,prior-pointer.csv
+before,annual counts against prior report,no 1065 to 1127 discrepancies,legacy.csv
+trial,limited name checks,band omissions fail all checks,trials.csv
+trial,projected name checks,see per-run fields and causes,trial-issues.csv
+trial,index expansion,22 of 22 exact in both protocols,trials.csv
+trial,León,matched UI on both viewport classes,leon-ui.csv
+reserved,full history and generated installation,awaiting approval,decisions.md
+reserved,local test-atlas-perf,zero of two executions used,decisions.md
+reserved,branch push and exact head CI,awaiting publication authority,decisions.md

@@ -1,0 +1,6 @@
+id,title,kind,sub,lnglat,start,end,method,traditional,999,1000,1001,overrides
+city:1159150705,Kazan,city,,"[49.124,55.752]",1005,,,False,False,False,False,
+city:1159149707,Gdańsk,town,,"[18.64,54.36]",997,,,False,True,True,True,
+city:1159148121,Vladimir,town,,"[40.41,56.13]",990,,,False,True,True,True,
+city:1159140675,Potsdam,town,,"[13.07,52.4]",993,,w,False,True,True,True,
+city:1159140613,Saarbrücken,town,,"[6.97,49.25]",999,,w,False,True,True,True,

@@ -803,6 +803,10 @@ Retain the western component (245,201.92 km²) for Alfonso VI. The source combin
 
 Keep the separate eastern component (11,946.49 km²) of §8.70 for Jimena following Rodrigo's death. Stop before the 1102 evacuation. The checked point is (−0.7242601, 39.8699894). Support from Alfonso does not settle local administration. The extent is approximate. See [decision 5](atlas-year-audits/1100/decisions.md) and [donor checks](atlas-year-audits/1100/donors.csv).
 
+### 8.72 Kingdom of León (4023.0, 990–1009)
+
+Use the whole source component on the existing neutral series. This is a dated selection in `unlinked-series.json`, with no clipping rule in `geometry-fixes.json`. The point at (−5.57032, 42.60003) lies inside. The extent represents a composite realm across the 999 succession. Portuguese county autonomy, raids at Astorga and Compostela and uncertain recovery dates limit what the fill can show. The two endpoints follow the source row. Keep the 1199–1201 return separate and leave §8.70 on its own series. See [decision 6](atlas-year-audits/1000/decisions.md#6-france-low-countries-burgundies-and-iberia) and the [coast comparison](atlas-year-audits/1000/donor-area-leon.csv).
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's

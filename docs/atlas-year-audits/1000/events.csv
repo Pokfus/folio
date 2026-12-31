@@ -1,0 +1,19 @@
+card,answer,first,timeline,links,places,battle
+gr-112,Submycenaean period,era,"{""from"":""-1070"",""to"":""-1000""}",[],[],False
+jp-020,Late Jōmon,era,"{""from"":""-2000"",""to"":""-1000""}",[],[],False
+jp-023,Final Jōmon,era,"{""from"":""-1000"",""to"":""-0400""}",[],[],False
+cnh-132,King Mu,ruler,"{""from"":""-0976"",""to"":""-0922""}",[],[],False
+us-009,Archaic period,era,"{""from"":""-8500"",""to"":""-1000""}",[],[],False
+wh-602,Classic Maya collapse,event,"{""from"":""0750"",""to"":""1000""}",[],[],False
+ru-048,Sviatoslav I,person,"{""from"":""945"",""to"":""972""}",[],"[""pl:q4163154""]",False
+ru-051,Vladimir the Great,person,"{""from"":""980"",""to"":""1015""}",[],"[""city:1159151495""]",False
+ru-053,Christianisation of Kievan Rus',event,"{""from"":""0988"",""to"":""0989""}",[],"[""city:1159151495""]",False
+cnh-397,Five Dynasties and Ten Kingdoms,era,"{""from"":""0907"",""to"":""0979""}",[],[],False
+cnh-407,Li Yu,person,"{""from"":""961"",""to"":""976""}",[],"[""city:1159151385""]",False
+cnh-416,Battle of Gaoliang River,battle,"{""at"":""0979""}","[""pol:liao_dynasty""]","[""pl:q6192085"",""pol:liao_dynasty""]",True
+cnh-417,Chanyuan Treaty,event,"{""at"":""1005-01""}","[""pol:liao_dynasty"",""pol:western_xia""]","[""pol:liao_dynasty"",""pol:western_xia""]",False
+cnh-422,Emperor Taizu of Song,person,"{""from"":""0960-02-04"",""to"":""0976-11-14""}",[],"[""pl:q208471""]",False
+cnh-424,Emperor Renzong of Song,person,"{""from"":""1022-03-24"",""to"":""1063-04-30""}","[""pol:western_xia""]","[""pl:q208471"",""pol:western_xia""]",False
+in-062,Later Vedic period,era,"{""from"":""-1000"",""to"":""-0500""}",[],[],False
+eg-447,Psusennes I,ruler,"{""from"":""-1039"",""to"":""-991""}",[],[],False
+eg-450,Osorkon the Elder,ruler,"{""from"":""-984"",""to"":""-978""}",[],[],False

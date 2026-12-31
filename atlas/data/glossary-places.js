@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c). Registry and history files carry their own sources. Authored points are cited on the card or glossary entry. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4cddbae689ac21e4","counts":{"terms":1820,"points":1584,"countries":236,"windows":2903,"faces":463,"years":151},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d1cf61a92561096e","counts":{"terms":1821,"points":1585,"countries":236,"windows":2906,"faces":463,"years":151},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1226,6 +1226,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4cddbae689ac21e4","counts":
 "Paramaribo":"city:1159150597",
 "Paris":"city:1159151613",
 "Patna":"city:1159151429",
+"Pavia":"pl:q6259",
 "Pavlov_(Břeclav_District)":"pl:q667920",
 "Pei_County":"pl:q1361247",
 "Pella":"pl:q213679",
@@ -1830,6 +1831,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4cddbae689ac21e4","counts":
 },"windows":{
 "'Ain_Ghazal":[35.976,31.988,"coord",0,0,0],
 "ALSIB":[-147.723,64.844,"coord",0,0,0],
+"Aachen":[6.084,50.776,"coord",0,0,0],
 "Abae":[22.917,38.587,"site",0,0,0],
 "Abbasid_Caliphate":[50.462,30.073,"polity","pol:abbasid",778,1.07,1.042,12.618,73.8,43.668],
 "Abidjan":[-4.042,5.322,"capital",0,0,0],
@@ -3773,6 +3775,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4cddbae689ac21e4","counts":
 "Pataliputra":[85.128,25.613,"coord",0,0,0],
 "Patna":[85.128,25.627,"city",0,0,0],
 "Pattadakal":[75.815,15.951,"coord",0,0,0],
+"Pavia":[9.155,45.185,"town",0,0,0],
 "Pavlov_(Břeclav_District)":[16.672,48.874,"town",0,0,0],
 "Pearl_Harbor":[-157.977,21.368,"coord",0,0,0],
 "Pearl_River":[113.633,22.767,"coord",0,0,0],
@@ -4544,6 +4547,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4cddbae689ac21e4","counts":
 "Velitrae":[12.777,41.687,"site",0,0,0],
 "Venezuela":[-64.6,7.18,"country","adm0:ven",0,5.08,-73.39,0.65,-59.82,12.2],
 "Venice":[12.335,45.439,"town",0,0,0],
+"Verden,_Aller":[9.23804,52.92334,"coord",0,0,0],
 "Vermont":[-72.732,44.089,"admin1","adm1:usa:us-vt",0,29.98,-73.439,42.729,-71.506,45.014],
 "Vesuvius":[14.429,40.823,"mountain",0,0,0],
 "Via_Aemilia":[11.343,44.495,"coord",0,0,0],

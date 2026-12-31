@@ -492,6 +492,8 @@ const srv = http.createServer((rq, rs) => {
     ["wh-466", ["Barada", "Ancient_Egypt", "Arameans", "Hazael", "Ancient_Greece", "Ancient_Rome",
       "Paul_the_Apostle", "Muslims", "Muawiya_I", "Umayyad_Caliphate", "Caliphate", "Abbasid_Caliphate",
       "Al-Walid_I", "Umayyad_Mosque", "John_the_Baptist", "Jupiter_(god)", "Samarkand"]],
+    ["wh-495", ["Franks", "Einhard", "Pepin_the_Short", "Carloman_I", "Pavia", "Lombards", "Saxons",
+      "Verden,_Aller", "Christmas", "Pope_Leo_III", "Old_St._Peter's_Basilica", "Louis_the_Pious", "Aachen"]],
     ["wh-206", ["Ancient_Greek", "Ancient_Greece"]],
     ["wh-208", ["Pith"]],
   ]) {
