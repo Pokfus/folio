@@ -2818,6 +2818,27 @@
     "ru-191": ["Starets", "Jerome", "Council"], "ru-192": ["Starets", "Iron", "Council"], "ru-194": ["Roman_emperor"], "ru-195": ["Roman_emperor"],
     "ru-196": ["Council", "Chōnin", "Water"], "ru-197": ["Council"], "ru-198": ["Council", "Starets"], "ru-199": ["Council", "Starets", "Thought"],
     "ru-200": ["Joint", "Jerusalem"],
+    /* ru-201 to ru-300 (2026-12-31, docs/full-audits/ru-201-300.md): Poland–Lithuania is not the Commonwealth of Nations, Sigismund
+       Augustus not the Roman emperor, elder brothers, church and state councils, a Maya river, a St Anthony of the north. */
+    "ru-201": ["Thought", "Impressment"], "ru-202": ["Chōnin", "Water"], "ru-203": ["Indirect_rule"], "ru-204": ["Embassy"],
+    "ru-206": ["Greek_altar"], "ru-207": ["Augustus", "Commonwealth_of_Nations"], "ru-208": ["Sōhei", "Augustus"],
+    "ru-209": ["Commonwealth_of_Nations"], "ru-210": ["Commonwealth_of_Nations", "Augustus"], "ru-211": ["Chōnin"],
+    "ru-212": ["Landed_gentry_in_China"], "ru-213": ["Augustus", "Chōnin", "Thought", "Jerome", "Impossible_object"], "ru-214": ["Council"],
+    "ru-215": ["Landed_gentry_in_China", "Thought", "Jerome"], "ru-216": ["Augustus"], "ru-217": ["Wooden_wall_oracle", "Leaf"],
+    "ru-218": ["Landed_gentry_in_China"], "ru-219": ["Starets", "Taste", "Anthony_the_Great", "Blood", "Jerome"], "ru-220": ["Augustus", "Expert"],
+    "ru-222": ["Joint"], "ru-225": ["Leaf", "Byzantium"], "ru-227": ["Starets"], "ru-229": ["Council"], "ru-230": ["Prince_Nagaya", "Thought"],
+    "ru-233": ["Council"], "ru-234": ["Commonwealth_of_Nations"], "ru-235": ["Republic_of_Karelia"],
+    "ru-236": ["Turkey", "Landed_gentry_in_China", "Chōnin", "Heart"], "ru-238": ["Landed_gentry_in_China"], "ru-239": ["Republic_of_Karelia"],
+    "ru-240": ["Wood"], "ru-241": ["Council"], "ru-242": ["Commonwealth_of_Nations"], "ru-243": ["Thought"], "ru-244": ["Chōnin", "Council"],
+    "ru-245": ["Starets", "Chōnin", "Council"], "ru-246": ["Commonwealth_of_Nations"],
+    "ru-247": ["Landed_gentry_in_China", "Chōnin", "Historiē", "Turkey"], "ru-248": ["Chōnin"], "ru-249": ["Commonwealth_of_Nations", "Chōnin"],
+    "ru-251": ["Blood"], "ru-252": ["Commonwealth_of_Nations"], "ru-253": ["Joint"], "ru-254": ["Commonwealth_of_Nations"], "ru-255": ["Council"],
+    "ru-256": ["Chōnin"], "ru-257": ["Chōnin", "Landed_gentry_in_China"], "ru-258": ["Landed_gentry_in_China"], "ru-259": ["Commonwealth_of_Nations"],
+    "ru-260": ["Council", "Jerusalem"], "ru-261": ["Council", "Greek_altar"], "ru-262": ["Firm_(economics)", "Council", "Leaf"],
+    "ru-264": ["Chōnin", "Council"], "ru-265": ["Council"], "ru-266": ["Commonwealth_of_Nations", "Anger"], "ru-267": ["Council", "Chōnin", "Turkey"],
+    "ru-268": ["Commonwealth_of_Nations", "Chōnin"], "ru-269": ["Commonwealth_of_Nations"], "ru-271": ["Council"], "ru-272": ["Turkey", "Root"],
+    "ru-273": ["Maya_civilisation", "Root"], "ru-275": ["Starets", "Thought", "Council"], "ru-276": ["Turkey", "Council", "Sangmin"],
+    "ru-277": ["Firm_(economics)"], "ru-278": ["Anger", "Joint"], "ru-279": ["Water"], "ru-280": ["Joint", "Personal_rule", "Starets"],
   };
   /* …and Japan's jp-001 to jp-100 (2026-12-31, docs/full-audits/jp-001-100.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
