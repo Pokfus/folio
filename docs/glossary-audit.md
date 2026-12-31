@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2451 · ongoing.** 18,805 terms, 461 complete, 590 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2453 · ongoing.** 18,805 terms, 461 complete, 590 in research, 194 blocked, 17,560 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews.
 

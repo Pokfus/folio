@@ -379,7 +379,7 @@ const probe = `
     if (process.env.DATE_SHOT) await page.screenshot({ path: process.env.DATE_SHOT });
     await grade();
     await page.waitForSelector(".session-summary");
-    assert.equal(await page.locator(".sc-progress > .sc-prog .sc-prog-gain").textContent(), "+1 studied · +1 learned");
+    assert.deepEqual(await page.locator(".sc-metrics b").allTextContents(), ["1", "1"]);
     const result = await page.evaluate(() => {
       const { S, dates, scope, grade, prior, atCriterion, buildSession, cardById, entryPiles, entryCardIds,
         gameCardIdSet, deckDoneToday, reviewQueue, route, updateWorldDateQueue } = datesTest;
