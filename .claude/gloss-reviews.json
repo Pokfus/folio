@@ -12148,9 +12148,9 @@
   },
   "Chola_bronzes": {
     "reviewedOn": "2026-12-29",
-    "digest": "571378bcef22b6ef08f9",
-    "cardDigest": "7bc48468abc93463b9e8",
-    "status": "complete",
+    "digest": "de5d046cb7df99d2a218",
+    "cardDigest": "1f1b5a4f89dec305db97",
+    "status": "research",
     "action": "improved",
     "description": "improved",
     "facts": "improved",
@@ -12169,7 +12169,9 @@
     "cards": "improved",
     "related": "ok",
     "notes": "Matched the period on in-280 to the Cleveland catalogues, separating it from the date of the Tanjore gift before the 29th year of Rajaraja I. Checked Hultzsch inscription 39 and Sastri pp. 729–30 on solid and hollow images. Removed the outdated Pallava denial after reading Britannica. Verified the Met dancer and Cleveland 1961.94 and 1980.26, including the lotus, posture, John L. Severance Fund and the museum’s independent open image permission. Added the verified Hanuman to in-280. Retained art and religion tags, singular aliases, the broader card article and no dedicated popup tile. No single site represents these portable works. Checked the popup, sources, links and illustration on desktop and phone.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the definition and paired card were rewritten in the combined audit of in-201 to in-300 and read a second time. The popup, picture and links still need a fresh check."
+    ],
     "history": [
       {
         "reviewedOn": "2026-12-26",
@@ -12196,7 +12198,14 @@
         "notes": "Compared in-280 with Cleveland 1961.94 and 1980.26. Used two catalogued groups in place of unsupported generalisations from a catalogue-only scan. The public domain Hanuman has a bowed head and lotus base. Chola art and architecture is the wider destination. Processional figures do not locate the temple.",
         "issues": []
       }
-    ]
+    ],
+    "reassessment": {
+      "opened": "2026-12-31",
+      "previousStatus": "complete",
+      "needs": [
+        "popup check"
+      ]
+    }
   },
   "Cholesterol": {
     "reviewedOn": "2026-12-26",
@@ -15657,7 +15666,7 @@
   "Gommateshwara_statue": {
     "reviewedOn": "2026-12-26",
     "digest": "cfb8cb7ed23ba7c3ac0b",
-    "cardDigest": "2035e4f9c2286a2f736b",
+    "cardDigest": "79803245e47373208b50",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -15677,7 +15686,9 @@
     "cards": "ok",
     "related": "ok",
     "notes": "Gazetteer pp. 96–97 gives 57 feet. Rice discusses the inscription and 983, Karnataka Tourism gives 981 and 58 feet. Use the approximate period shared with in-823. The hill is the location. Removed links from Rice to the grain and Ganga to the river. The object of the entry is the sculpted figure. Kuldeep S’s CC BY-SA 4.0 photograph shows the vines.",
-    "issues": [],
+    "issues": [
+      "2026-12-31: the paired card in-823 now dates the statue c. 981 – 983 CE. The entry itself is unchanged."
+    ],
     "reassessment": {
       "opened": "2026-12-27",
       "previousStatus": "complete",

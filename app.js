@@ -2837,7 +2837,7 @@
   };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
      languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet); in-101 to in-200 (2026-12-31, docs/full-audits/in-101-200.md: the monk Yijing → the I Ching,
-     the sage Nara → the Japanese city, the Manus of the Puranas → the hand). */
+     the sage Nara → the Japanese city, the Manus of the Puranas → the hand); in-201 to in-300 (2026-12-31, docs/full-audits/in-201-300.md). */
   const GLOSS_OFF_CARD_IN = {
     "in-004": ["Millet_(Ottoman_Empire)"], "in-012": ["Greek_altar"], "in-014": ["Greek_altar"], "in-024": ["Millet_(Ottoman_Empire)"],
     "in-026": ["Shu_(Egyptian_god)"], "in-027": ["Greek_altar"], "in-028": ["Princely_state", "Council"], "in-030": ["Millet_(Ottoman_Empire)"],
@@ -2857,6 +2857,20 @@
     "in-182": ["Council"], "in-184": ["Thought", "Chanakya"], "in-186": ["Nara_(city)"], "in-187": ["Cell_(biology)"], "in-189": ["Nymph"],
     "in-192": ["Thought"], "in-193": ["I_Ching"], "in-194": ["Manus_(anatomy)"], "in-196": ["Mountain_fortress"], "in-197": ["Thought", "Leaf"],
     "in-199": ["Leaf"],
+    "in-201": ["Merchant_guild_(Russian_Empire)", "Heart", "Turkey"], "in-202": ["Krishna", "Indra"], "in-203": ["Firm_(economics)"],
+    "in-204": ["Thought"], "in-205": ["Cell_(biology)", "Thought"], "in-206": ["Cell_(biology)", "Turkey"], "in-207": ["Krishna", "Indra", "Ganges"],
+    "in-208": ["Tree"], "in-209": ["Muhammad"], "in-210": ["Muhammad"], "in-213": ["Mountain_fortress"], "in-217": ["Harsha", "Thought"],
+    "in-218": ["Turkey"], "in-219": ["Ganges", "Firm_(economics)", "Tree"], "in-224": ["Srivijaya"], "in-225": ["Turkey"],
+    "in-226": ["Princely_state"], "in-228": ["Historiē", "Muhammad"], "in-229": ["Muhammad"], "in-230": ["Obshchina"], "in-231": ["Root"],
+    "in-233": ["Vedic_Sanskrit"], "in-234": ["Maurya_Empire", "Khusrau_Mirza"], "in-235": ["Firm_(economics)"], "in-236": ["Thought"],
+    "in-237": ["Srivijaya", "Indra", "Krishna"], "in-238": ["Krishna", "Ganges"], "in-240": ["Indra", "Sabha"], "in-241": ["Maurya_Empire"],
+    "in-242": ["Krishna"], "in-243": ["Rama", "Chalukya_dynasty"], "in-244": ["Chalukya_dynasty", "Ganesha", "Balban"], "in-245": ["Ganesha"],
+    "in-246": ["Heart", "Ganesha"], "in-248": ["Soma_(drink)"], "in-251": ["Thought"], "in-252": ["Vedic_Sanskrit"], "in-253": ["Ganesha"],
+    "in-254": ["Ganges"], "in-255": ["Rama"], "in-264": ["Raga"], "in-268": ["Heart"], "in-270": ["Ant"], "in-276": ["Mahinda_(Buddhist_monk)"],
+    "in-284": ["Vedic_Sanskrit"], "in-285": ["Sawonjeon"], "in-286": ["East_Asia"], "in-287": ["Chōnin"],
+    "in-288": ["Merchant_guild_(Russian_Empire)"], "in-289": ["Mahinda_(Buddhist_monk)"], "in-290": ["East_Asia"], "in-292": ["Love"],
+    "in-296": ["Yamuna"], "in-297": ["Tirtha_(Hinduism)"], "in-298": ["Princely_state", "Love", "Firm_(economics)"], "in-299": ["Heart"],
+    "in-300": ["Joint"],
   };
   // Per-entry exclusions for ambiguous museum, species, monument and ship names.
   Object.assign(GLOSS_OFF_CARD, {
