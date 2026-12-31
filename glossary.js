@@ -28240,9 +28240,19 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maukharis_of_Kannauj": "c. 550 – 605 CE",
 "Early_medieval_India": "c. 600 – 1200 CE",
 "Tripartite_Struggle": "c. 790 – 916 CE",
-"Pratihara_dynasty": "c. 730 – 1027 CE",
+"Pratihara_dynasty": "c. 730 – early 11th century CE",
 "Pala_Empire": "c. 750 – 1161 CE",
-"Somapura_Mahavihara": "Built c. 770 – 821 CE"
+"Somapura_Mahavihara": "Built c. 770 – 821 CE",
+"Chandela_Empire": "c. 800 – 1309 CE",
+"Khajuraho_Group_of_Monuments": "c. 950 – 1050 CE",
+"Paramara_dynasty": "c. 800 – 1305 CE",
+"Chaulukya_dynasty": "c. 941 – 1244 CE",
+"Dilwara_Temples": "c. 1032 CE onwards",
+"Karkota_dynasty": "c. 627 – 856 CE",
+"Rajatarangini": "1148 – 1150 CE",
+"Sena_dynasty": "c. 1095 – 1245 CE",
+"Eastern_Ganga_dynasty": "c. 496 – 1435 CE",
+"Konark_Sun_Temple": "c. 1238 – 1264 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37196,7 +37206,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Karkota_dynasty": ["Karkotas","Karkota","Karkota Naga dynasty","Karkotaka dynasty"],
 "Rajatarangini": ["Rājataraṅgiṇī","Rajataringini","Raja Tarangini","River of Kings"],
 "Sena_dynasty": ["Senas","Sena kings","Sena dynasty of Bengal"],
-"Eastern_Ganga_dynasty": ["Eastern Gangas","Eastern Ganga","Eastern Ganga dynasty","Ganga dynasty of Orissa","Imperial Gangas"],
+"Eastern_Ganga_dynasty": ["Eastern Gangas","Eastern Ganga","Ganga dynasty of Orissa","Imperial Gangas"],
 "Konark_Sun_Temple": ["Konark","Konarak","Black Pagoda","Konark Sun temple","Sun Temple at Konark"],
 "Elephanta_Caves": ["Elephanta","Gharapuri"],
 "Western_Chalukya_Empire": ["Chalukyas of Kalyani","Kalyani Chalukyas","Later Chalukyas"],
@@ -55452,7 +55462,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Khajuraho_Group_of_Monuments": ["building","religion","architecture","madhya pradesh","india"],
 "Paramara_dynasty": ["dynasty","history","politics","malwa","india"],
 "Chaulukya_dynasty": ["dynasty","history","politics","gujarat","india"],
-"Dilwara_Temples": ["building","religion","jainism","architecture","rajasthan","india"],
+"Dilwara_Temples": ["building","religion","jainism","rajasthan","india"],
 "Karkota_dynasty": ["dynasty","history","politics","kashmir","india"],
 "Rajatarangini": ["text","history","literature","kashmir","india"],
 "Sena_dynasty": ["dynasty","history","politics","bengal","india"],
