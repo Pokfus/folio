@@ -25614,7 +25614,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mahavira": "599–527 BCE, by tradition",
 "Hindush": "from c. 518 BCE",
 "Kanishka": "c. 127 – 150 CE",
-"Gautamiputra_Satakarni": "c. 106–130 CE",
+"Gautamiputra_Satakarni": "reigned c. 60–90 or c. 106–130 CE",
 "Chandragupta_I": "reigned c. 319 – 335 CE",
 "Samudragupta": "reigned c. 335 – 375 CE",
 "Chandragupta_II": "reigned c. 375 or 380 – 415 CE",
@@ -28210,7 +28210,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indo-Greek_coinage": "c. 190 BCE – 10 CE",
 "Indo-Scythians": "1st century BCE – c. 400 CE",
 "Indo-Parthian_Kingdom": "1st century CE",
-"Fourth_Buddhist_council": "traditionally 2nd century CE"
+"Fourth_Buddhist_council": "traditionally 2nd century CE",
+"Art_of_Mathura": "c. 150 BCE – 600 CE",
+"Satavahana_dynasty": "c. 231 BCE or c. 50 BCE – c. 225 CE",
+"Sangam_period": "c. 300 BCE – 300 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
