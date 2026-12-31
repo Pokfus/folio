@@ -236,9 +236,10 @@ const PRESENT = new Date().getUTCFullYear();
     for (const [id, first, last] of [
       ["england", 1100, 1105], ["normandy", 1100, 1105], ["county_of_edessa", 1099, 1103],
       ["valencia", 1099, 1101], ["leon_castile", 1099, 1101], ["liao_dynasty", 1094, 1110],
-      ["kingdom_of_dali", 1096, 1107], ["kingdom_of_polonnaruwa", 1094, 1109]
+      ["kingdom_of_dali", 1096, 1107], ["kingdom_of_polonnaruwa", 1072, 1214]
     ]) {
-      check(id + " covers its 1100 interval and respects both gaps", active(first, id) && active(last, id) && !active(first - 1, id) && !active(last + 1, id));
+      const continuous = Array.from({ length: last - first + 1 }, (_, i) => first + i).every((y) => active(y, id));
+      check(id + " covers its 1100 interval and respects both gaps", continuous && !active(first - 1, id) && !active(last + 1, id));
     }
     const julianDay = (month, day, gregorian, year = 1100) => {
       const a = Math.floor((14 - month) / 12), m = month + 12 * a - 3, y = year + 4800 - a;

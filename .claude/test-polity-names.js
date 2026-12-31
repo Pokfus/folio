@@ -45,6 +45,11 @@ check("no two dated names of one entity overlap", overlap === 0);
 const components = multi.filter((e) => !ROWS[e.id]);
 const defaults = components.flatMap((e) => (N[e.id] || []).filter((r) => !r[3]).map((r) => [e.id, ...r]));
 const expectedDefaults = [
+  // Successive source rows keep the short display name. The 1920
+  // selections have their own ids. Egypt has a gap between republics.
+  ["pol:argentina", 1834, 1919, "Argentina"], ["pol:argentina", 1921, 2021, "Argentina"],
+  ["pol:brazil", 1890, 1919, "Brazil"], ["pol:brazil", 1921, 2021, "Brazil"],
+  ["pol:egypt", 1953, 1957, "Egypt"], ["pol:egypt", 1973, 2021, "Egypt"],
   // 1100. Norman England supplies a different part to each state. Normandy also needs its earlier run.
   ["pol:england", 1100, 1105, "England"], ["pol:normandy", 922, 1071, "Normandy"],
   ["pol:normandy", 1100, 1105, "Normandy"], ["pol:scotland", 1099, 1106, "Kingdom of Scotland"],

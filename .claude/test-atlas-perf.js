@@ -202,7 +202,10 @@ function ruleSelfTest() {
    relief) redraws every land face — the land is counted twice, the geometry unchanged: globe 85,358 (2 × 42,679), Europe 266,506
    (2 × 133,253), the Aegean 51,482, the cap 40,760, each rounded up by a quarter. The frame gate was green on that build (this suite alone,
    2026-12-10). A PAST year's land is still drawn once (its states are history faces, not base faces), so those rows keep the single budget. */
-const HIST_BUDGET_1500 = [36000, 1400], HIST_BUDGET_1900 = [565000, 9900];   /* 2026-12-22: the year audit of 1900 CE (901594c1, 2026-12-19) draws the 72 states of 1900 that no card links, whole empires with their
+/* 2026-12-31. The added states bring Europe in 1500 to 54 faces (74,353 fill triangles and 1,548 border segments)
+   and Western Europe in 1944 to 54 (205,158 and 5,091). In 216 BCE the Mediterranean now has 1,383 segments.
+   Both relief settings gave the same counts at 1280×800. Round these counts up by a quarter as above. */
+const HIST_BUDGET_1500 = [93000, 1950], HIST_BUDGET_1900 = [565000, 9900];   /* 2026-12-22: the year audit of 1900 CE (901594c1, 2026-12-19) draws the 72 states of 1900 that no card links, whole empires with their
    coasts at the view's level — CI run 51018974094: 451,682 fill triangles, 7,893 border segments, x 1.25 (were 32000 / 1500) */ //   // measured 2026-10-10 on the 2b file at 1280×800, 3 km/px, with the on-screen faces' meshes and borders: 28,783 fill triangles and 1,078 border segments in 1500 (14 of 27 alive faces on screen), 25,547 and 1,131 in 1900, each rounded up by a quarter
 const VIEWS = [
   { name: "globe", marks: 1300, lon: 10, lat: 20, kmpp: 24.0, tri: 107000, seg: 25000, river: 3400, lakeSeg: 3800, lakeTri: 3300 },
@@ -227,8 +230,8 @@ const VIEWS = [
      standing: four front faces drawn as event faces — they count in the HISTORICAL counters, not the presence counter, which is the peoples' and extents' — 88,752 fill triangles in
      10 faces (6 states and 4 fronts; Europe in 1900 is 25,449 in 9) and 1,525 border segments); the Mediterranean in 216 BCE at 6 km/px with the Second Punic War chosen from its card
      (6,268 fill triangles in 14 faces, 1,020 segments, and 76 presence triangles in the 1 authored extent drawn: the tint is a colour, not geometry). */
-  { name: "Western Europe, June 1944 (no front line)", marks: 140, lon: 10, lat: 50, kmpp: 3.0, year: 1944, tri: 167000, seg: 127000, river: 27700, lakeSeg: 69900, lakeTri: 63600, histTri: 111000, histSeg: 1950 },
-  { name: "Mediterranean, 216 BCE (no war tint)", marks: 600, lon: 15, lat: 38, kmpp: 6.0, year: -216, tri: 90000, seg: 60000, river: 13000, lakeSeg: 30000, lakeTri: 27000, histTri: 7900, histSeg: 1300 },
+  { name: "Western Europe, June 1944 (no front line)", marks: 140, lon: 10, lat: 50, kmpp: 3.0, year: 1944, tri: 167000, seg: 127000, river: 27700, lakeSeg: 69900, lakeTri: 63600, histTri: 257000, histSeg: 6400 },
+  { name: "Mediterranean, 216 BCE (no war tint)", marks: 600, lon: 15, lat: 38, kmpp: 6.0, year: -216, tri: 90000, seg: 60000, river: 13000, lakeSeg: 30000, lakeTri: 27000, histTri: 7900, histSeg: 1750 },
 ];
 const PORT = 5612;
 
