@@ -19162,7 +19162,8 @@ window.GLOSSARY = {
 "Vitthala_Temple,_Hampi": "",
 "Mahanavami": "",
 "Nayankara_system": "",
-"Amaranayaka": ""
+"Amaranayaka": "",
+"Vijayanagara_horse_trade": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -25764,13 +25765,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ibrahim_Lodi": "r. 1517 – 1526",
 "Sangama_dynasty": "mid 14th century – 1485 CE",
 "Vijayanagara_architecture": "14th–16th century",
-"Deva_Raya_II": "1423–1446",
-"Krishnadevaraya": "1471–1529",
+"Deva_Raya_II": "reigned 1422 – 1446 CE",
+"Krishnadevaraya": "reigned 1509 – 1529 CE",
 "Amuktamalyada": "early 16th century",
 "Niccolò_de'_Conti": "c. 1395–1469",
 "Domingo_Paes": "fl. c. 1520",
 "Battle_of_Talikota": "1565",
-"Vijayanagara_Army": "14th–17th centuries",
+"Vijayanagara_Army": "14th – 16th century CE",
 "Aravidu_dynasty": "1570–c. 1652",
 "Thanjavur_Nayak_kingdom": "1532–1673",
 "Madurai_Nayak_dynasty": "c. 1529–1736",
@@ -25784,8 +25785,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bijapur_Sultanate": "1490–1686",
 "Gol_Gumbaz": "c. 1656",
 "Golconda_Sultanate": "early 16th century–1687",
-"Charminar": "c. 1591",
-"Chand_Bibi": "1550–1600",
+"Charminar": "c. 1591 – 1592",
+"Chand_Bibi": "died July 1600",
 "Malik_Ambar": "c. 1548–1626",
 "Rana_Kumbha": "1433–1468",
 "Rana_Sanga": "1508–1528",
@@ -28397,7 +28398,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Vitthala_Temple,_Hampi": "first dated inscription 1513 CE; great hall 1554 CE",
 "Mahanavami": "royal festival of Vijayanagara, 15th – 16th century CE",
 "Nayankara_system": "late 15th – early 17th century CE",
-"Amaranayaka": "16th – 17th century CE"
+"Amaranayaka": "16th – 17th century CE",
+"Vijayanagara_horse_trade": "14th – 16th century CE",
+"Deccan_painting": "c. 1565 – 18th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -61357,7 +61360,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Vitthala_Temple,_Hampi": ["temple","building","religion","karnataka","india"],
 "Mahanavami": ["festival","religion","hinduism","south india","india"],
 "Nayankara_system": ["institution","politics","land tenure","south india","india"],
-"Amaranayaka": ["title","politics","military","south india","india"]
+"Amaranayaka": ["title","politics","military","south india","india"],
+"Vijayanagara_horse_trade": ["trade","economy","warfare","vijayanagara","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
