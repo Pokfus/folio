@@ -23,9 +23,9 @@ say, `gw-audit.js`'s four rules, the date line), and 📖 **`docs/russia-geograp
 recent collection built on both and the closest model — **read the sections each deck below points at before
 writing a card**. This file records only the running orders and the decisions particular to India.
 
-**Written by 31 December 2026 — 71 cards.** The first two decks are complete with 36 state and union
-territory cards and 34 capital cards. Other great cities has Ahmedabad (`gin-701`). Water and mountains
-have no cards yet. The next planned card is **`gin-702` Surat**.
+**Written by 31 December 2026 — 110 cards.** The first three decks are complete with 36 state and
+union territory cards, 34 capital cards and 40 other great cities. Water and mountains have no cards
+yet. The next planned card is **`gin-801` Ganges**.
 
     node .claude/next-cards.js gin- 5
 
@@ -246,6 +246,17 @@ the same care.
 
 ## As written
 
+**31 December 2026 — `gin-702`–`gin-740`.** These 39 cards join Ahmedabad to complete Other great
+cities. Each question marks one city. The tables compare census populations in 1991, 2001 and 2011
+on 2011 boundaries, using the Census of India series compiled by City Population. The captions
+identify counts that include adjoining outgrowths. Dhanbad took in neighbouring settlements in 2006.
+Its area of 355 km² comes from *Encyclopaedia Britannica* and covers the enlarged city.
+
+The table captions for Chhatrapati Sambhajinagar and Prayagraj use the census names Aurangabad and
+Allahabad. Amravati in Maharashtra has its own entry, distinct from Amaravati in Andhra Pradesh.
+Kota and Salem link to the articles for the cities in Rajasthan and Tamil Nadu. The sources for
+Amritsar give different founding years in the 1570s, so the card gives the decade.
+
 **31 December 2026 — `gin-509`–`gin-510`, `gin-520`–`gin-530` and `gin-532`–`gin-536`.** These 18 cards
 finish The capitals. Prakash M. Apte’s account and reporting by *The Indian Express* document the planning
 of Gandhinagar. Andhra Pradesh’s order of 9 June 2015 defines the capital area of Amaravati. Its table
@@ -395,7 +406,7 @@ All 34 cards are complete. Each is numbered 500 above its unit. The plan leaves 
 
 ## Other great cities — `geo-india-cities`
 
-Forty cards, by 2011 census city population; locator map questions, writable now.
+All 40 locator map questions are complete, in the order of the 2011 census list used for the plan.
 
   gin-701  Ahmedabad  [Gujarat]
   gin-702  Surat  [Gujarat]

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-31T03:34Z",
+ "generated": "2026-12-31T04:16Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 12125,
-  "redirect-broader": 1168,
+  "ok": 12163,
+  "redirect-broader": 1169,
   "redirect-variant": 659,
   "section-redirect": 327,
   "none": 1861,
@@ -130372,6 +130372,280 @@
    "answer": "Kavaratti",
    "title": "Kavaratti",
    "url": "https://en.wikipedia.org/wiki/Kavaratti",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-702": {
+   "answer": "Surat",
+   "title": "Surat",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-703": {
+   "answer": "Pune",
+   "title": "Pune",
+   "url": "https://en.wikipedia.org/wiki/Pune",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-704": {
+   "answer": "Kanpur",
+   "title": "Kanpur",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-705": {
+   "answer": "Nagpur",
+   "title": "Nagpur",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-706": {
+   "answer": "Indore",
+   "title": "Indore",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-707": {
+   "answer": "Visakhapatnam",
+   "title": "Visakhapatnam",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-708": {
+   "answer": "Vadodara",
+   "title": "Vadodara",
+   "url": "https://en.wikipedia.org/wiki/Vadodara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-709": {
+   "answer": "Ludhiana",
+   "title": "Ludhiana",
+   "url": "https://en.wikipedia.org/wiki/Ludhiana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-710": {
+   "answer": "Agra",
+   "title": "Agra",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-711": {
+   "answer": "Nashik",
+   "title": "Nashik",
+   "url": "https://en.wikipedia.org/wiki/Nashik",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-712": {
+   "answer": "Meerut",
+   "title": "Meerut",
+   "url": "https://en.wikipedia.org/wiki/Meerut",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-713": {
+   "answer": "Rajkot",
+   "title": "Rajkot",
+   "url": "https://en.wikipedia.org/wiki/Rajkot",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-714": {
+   "answer": "Varanasi",
+   "title": "Varanasi",
+   "url": "https://en.wikipedia.org/wiki/Varanasi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-715": {
+   "answer": "Chhatrapati Sambhajinagar",
+   "title": "Aurangabad",
+   "url": "https://en.wikipedia.org/wiki/Aurangabad",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Chhatrapati Sambhajinagar"
+  },
+  "gin-716": {
+   "answer": "Dhanbad",
+   "title": "Dhanbad",
+   "url": "https://en.wikipedia.org/wiki/Dhanbad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-718": {
+   "answer": "Prayagraj",
+   "title": "Prayagraj",
+   "url": "https://en.wikipedia.org/wiki/Prayagraj",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-719": {
+   "answer": "Jabalpur",
+   "title": "Jabalpur",
+   "url": "https://en.wikipedia.org/wiki/Jabalpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-720": {
+   "answer": "Gwalior",
+   "title": "Gwalior",
+   "url": "https://en.wikipedia.org/wiki/Gwalior",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-721": {
+   "answer": "Coimbatore",
+   "title": "Coimbatore",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-722": {
+   "answer": "Vijayawada",
+   "title": "Vijayawada",
+   "url": "https://en.wikipedia.org/wiki/Vijayawada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-723": {
+   "answer": "Jodhpur",
+   "title": "Jodhpur",
+   "url": "https://en.wikipedia.org/wiki/Jodhpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-725": {
+   "answer": "Kota",
+   "title": "Kota, Rajasthan",
+   "url": "https://en.wikipedia.org/wiki/Kota,_Rajasthan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-726": {
+   "answer": "Solapur",
+   "title": "Solapur",
+   "url": "https://en.wikipedia.org/wiki/Solapur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-727": {
+   "answer": "Hubli–Dharwad",
+   "title": "Hubli–Dharwad",
+   "url": "https://en.wikipedia.org/wiki/Hubli%E2%80%93Dharwad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-728": {
+   "answer": "Bareilly",
+   "title": "Bareilly",
+   "url": "https://en.wikipedia.org/wiki/Bareilly",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-730": {
+   "answer": "Moradabad",
+   "title": "Moradabad",
+   "url": "https://en.wikipedia.org/wiki/Moradabad",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-731": {
+   "answer": "Aligarh",
+   "title": "Aligarh",
+   "url": "https://en.wikipedia.org/wiki/Aligarh",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-717": {
+   "answer": "Amritsar",
+   "title": "Amritsar",
+   "url": "https://en.wikipedia.org/wiki/Amritsar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-724": {
+   "answer": "Madurai",
+   "title": "Madurai",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-729": {
+   "answer": "Mysore",
+   "title": "Mysore",
+   "url": "https://en.wikipedia.org/wiki/Mysore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-732": {
+   "answer": "Jalandhar",
+   "title": "Jalandhar",
+   "url": "https://en.wikipedia.org/wiki/Jalandhar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-733": {
+   "answer": "Tiruchirappalli",
+   "title": "Tiruchirappalli",
+   "url": "https://en.wikipedia.org/wiki/Tiruchirappalli",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-734": {
+   "answer": "Salem",
+   "title": "Salem, Tamil Nadu",
+   "url": "https://en.wikipedia.org/wiki/Salem,_Tamil_Nadu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-735": {
+   "answer": "Saharanpur",
+   "title": "Saharanpur",
+   "url": "https://en.wikipedia.org/wiki/Saharanpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-736": {
+   "answer": "Gorakhpur",
+   "title": "Gorakhpur",
+   "url": "https://en.wikipedia.org/wiki/Gorakhpur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-737": {
+   "answer": "Guntur",
+   "title": "Guntur",
+   "url": "https://en.wikipedia.org/wiki/Guntur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-738": {
+   "answer": "Amravati",
+   "title": "Amravati",
+   "url": "https://en.wikipedia.org/wiki/Amravati",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-739": {
+   "answer": "Bikaner",
+   "title": "Bikaner",
+   "url": "https://en.wikipedia.org/wiki/Bikaner",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gin-740": {
+   "answer": "Jamshedpur",
+   "title": "Jamshedpur",
+   "url": "https://en.wikipedia.org/wiki/Jamshedpur",
    "via": "glossary",
    "status": "ok"
   }

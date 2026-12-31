@@ -153,7 +153,7 @@ argument before writing for that collection — getting it wrong makes a claim w
 | `geography-card-plan.md` | Geography (`geo-us`) — **not** a 1000-card plan | `geo-` |
 | `world-geography-card-plan.md` | World Geography (`geo-world`) — 571 cards: countries and capitals by population, plus the water, mountains and largest-islands decks | `gw-` |
 | `china-geography-card-plan.md` | China (`geo-china`) — 58 cards, sorted by population | `gc-` |
-| `india-geography-card-plan.md` | India (`geo-india`) — 190 planned: states and union territories (complete), capitals (complete), other great cities, water, mountains | `gin-` |
+| `india-geography-card-plan.md` | India (`geo-india`) — 190 planned: states and union territories (complete), capitals (complete), other great cities (complete), water, mountains | `gin-` |
 | `japan-geography-card-plan.md` | Japan (`geo-japan`) — 274 planned (2026-12-10; 1 card, Tokyo): the 47 prefectures and 47 capitals on the `japan-prefectures` layer of the lazy admin-1 file, 100 other cities, water, mountains | `gjp-` |
 | `europe-geography-card-plan.md` | Europe (`geo-europe`) — 308 planned (2026-12-19, no cards): 55 countries and 53 capitals, twins of World Geography's (UN M49 regions), 100 non-capital cities by UN WUP 2025, 50 water, 50 mountains | `geu-` |
 | `asia-geography-card-plan.md` | Asia (`geo-asia`) — 303 planned (2026-12-19, no cards): 52 countries and 51 capitals, twins of World Geography's (UN M49 regions), 100 non-capital cities by UN WUP 2025, 50 water, 50 mountains | `gas-` |

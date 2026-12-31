@@ -129,6 +129,7 @@ window.GLOSSARY_WIKI = {
 "Chemoreception": "Chemoreceptor",
 "Cheokhwabi": "Anti-appeasement steles",
 "Cheugugi": "Ch'ŭgugi",
+"Chhatrapati_Sambhajinagar": "Aurangabad",
 "Child_Marriage_Restraint_Act": "Child Marriage Restraint Act, 1929",
 "Chinese_intervention_in_the_Korean_War": "China in the Korean War",
 "Chinilpa": "Korean collaborators with the Empire of Japan",
