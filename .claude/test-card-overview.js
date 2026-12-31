@@ -34,10 +34,10 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     await page.reload({ waitUntil: "load" });
     await page.waitForFunction(() => document.querySelector(".abstract"), null, { timeout: 15000 }).catch(() => {});
     await page.waitForTimeout(300);
-    return page.evaluate(() => {
+    return page.evaluate(id => {
       const ov = document.querySelector(".card-overview");
       const before = (a, b) => !!(a && b) && !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
-      const troopsRow = [...document.querySelectorAll(".answer .dt-k")].some((k) => /^(Troops|Forces)$/.test(k.textContent.trim()));
+      const troopsRow = /class="dt-k">(?:Troops|Forces)</.test(window.CARD_DATA.find(c => c.id === id).answerDate);
       if (!ov) return { has: false, troopsRow };
       const L = [...ov.querySelectorAll(".ov-cell.ov-l")], R = [...ov.querySelectorAll(".ov-cell.ov-r")];
       const tops = L.map((l, i) => Math.abs(l.getBoundingClientRect().top - (R[i] ? R[i].getBoundingClientRect().top : -999)));
@@ -74,7 +74,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
         fullWide: full.length > 0 && full.every((f) => f.getBoundingClientRect().width >= box.width * 0.85),
         afterAnswer: before(document.querySelector(".answer"), ov), beforeBg: before(ov, document.querySelector(".bg-head")),
         pageFits: document.documentElement.scrollWidth <= window.innerWidth + 1 };
-    });
+    }, id);
   };
   for (const vp of [{ name: "desktop", width: 1200, height: 900 }, { name: "phone", width: 390, height: 844 }]) {
     console.log("\n" + vp.name);

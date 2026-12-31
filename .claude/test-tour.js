@@ -132,8 +132,10 @@ const CARD = () => {
     await page.waitForSelector("#smpShow");
     check("the subject opens the real ten-card preview", await page.evaluate(() => location.hash === "#sample/col-8"));
     check("the navigation stays consistent", before.includes("Subjects") && before.join() === (await tabs()).join());
-    check("preview cards also offer four choices", await page.locator(".study-choices .opt").count() === 4);
-    await page.locator(".study-choices .opt").first().click();
+    check("a new reader starts with writing in the preview", await page.locator(".blank-input").count() === 1 && !await page.$(".study-choices"));
+    await page.fill(".blank-input", "Prehistory");
+    await page.click("#smpShow");
+    check("the preview keeps the typed answer on reveal", await page.locator(".blank-graded").textContent() === "Prehistory");
     check("preview ratings explain each choice and details start folded", await page.locator(".smp-ratings button span:visible").count() === 4 &&
       await page.isVisible(".smp-more:not([open]) summary"));
     await page.click(".smp-more summary");

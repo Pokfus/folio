@@ -35,18 +35,28 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2453", released: "2026-12-31T03:01Z" };
+window.FOLIO_VERSION = { v: "1.2462", released: "2026-12-31T03:15Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-31",
-    t: "Ancient Mesopotamia, World History and daily study updates",
+    t: "Ancient Mesopotamia, Astronomy, Biology and derivative questions",
     items: [
-      "<b>Ancient Mesopotamia</b> opens with 100 cards, 100 follow-up date questions and 73 new glossary entries.",
+      "<b>Ancient Mesopotamia</b> opens with 100 cards, 400 derivative questions and 73 new glossary entries.",
+      "<b>Astronomy</b> gains 100 cards with 403 derivative questions, 98 new glossary entries and two revised definitions.",
+      "<b>Historical States</b> gains five classical world cards and <b>Biology</b> gains 100 Animal Form and Function cards, 79 new glossary entries and 19 revised definitions.",
+      "Cards that compared related terms now show a short, cited history of the topic.",
+      "Dates now spell out millions and billions of years ago and show thousands in full, as in 625.000 years ago.",
+      "The card and glossary editors now expand abbreviated prehistoric dates as you write.",
+      "History questions now name the German Workers’ Party and distinguish the Dow’s September high from the October crash.",
+      "You can now practise the facts that used to appear in the data section as <b>Derivative questions</b> after three days of correct recall.",
+      "New readers start in <b>Write</b> mode with derivative questions on in every subject except languages.",
       "One <b>World History</b> card now links to 12 new glossary entries and shows the empire at its greatest extent.",
       "On phones, Undo now stays above the study card when you reveal the answer.",
       "Session summaries now cover the whole day in each subject, <b>Keep studying</b> opens the next unfinished subject and <b>Continue with</b> uses the same list as Home.",
-      "The progress ring and subject name sit together in the centre below today’s <b>New cards</b> and <b>Learned</b> totals, with one bar per deck."
+      "The progress ring and subject name sit together in the centre below today’s <b>New cards</b> and <b>Learned</b> totals, with one bar per deck.",
+      "The table on each card now closes and reopens with the <b>Background</b> section.",
+      "Turn on <b>Read cards automatically</b> in Settings to hear each question, then the answer and Background without the table."
     ]
   },
   {

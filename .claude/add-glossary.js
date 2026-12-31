@@ -36,6 +36,7 @@ const entryFile = process.argv[2];
 if (!entryFile) { console.error("usage: node .claude/add-glossary.js <entry.json>"); process.exit(1); }
 const e = JSON.parse(fs.readFileSync(entryFile, "utf8"));
 if (!e.slug) { console.error("ERROR: entry needs `slug`"); process.exit(1); }
+if (!e.delete) require("./date-line").checkDeepTime(e, e.slug);
 
 // glossary.js is TWO files now — the citations and illustrations live in the lazy
 // glossary-extra.js — so it is loaded through the shared helper. Reading glossary.js

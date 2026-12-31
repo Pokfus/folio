@@ -145,7 +145,7 @@ async function openGlossEditor(page, base, key) {
   const term = phone.locator(".abstract .ttip").first();
   await term.waitFor();
   check("the full name is bold before definitions arrive", (await phone.locator(".abstract b").allTextContents()).includes("Vladimir Ilyich Ulyanov"));
-  check("the data section cites Lenin’s death date", await phone.locator(".dt-v").filter({ hasText: "21 January 1924 (age 53)" }).locator(".fn").count() > 0);
+  check("the answer shows no data rows while definitions load", !await phone.locator(".answer .dt, .card-facts").count());
   await term.click();
   check("a pending definition has a visible loading icon", await phone.locator(".gloss-win [role=status] .dl-globe").isVisible());
   release();
