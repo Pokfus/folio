@@ -21056,7 +21056,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ai-Khanoum": "c. 281 – c. 145 BCE",
 "Greco-Bactrian_Kingdom": "c. 250/235 – c. 145/130 BCE",
 "Menander_I": "reigned c. 165 – 130 BCE",
-"Milinda_Panha": "c. 100 BCE – 200 CE (oldest part); later sections before c. 430 CE",
+"Milinda_Panha": "c. 100 BCE – 200 CE (oldest part); later sections added afterwards",
 "Gallic_invasion_of_the_Balkans": "280 – 278 BCE",
 "Galatians": "in Asia Minor from 278 BCE; Roman province from 25 BCE",
 "Attalid_dynasty": "282 – 133 BCE",
@@ -28206,7 +28206,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mauryan_art": "c. 321 – 184 BCE",
 "Didarganj_Yakshi": "c. 300 – 200 BCE, or c. 1 – 200 CE",
 "Dharmarajika_Stupa": "c. 250 – 50 BCE",
-"Sanchi_Stupa": "c. 300 BCE – 1200 CE"
+"Sanchi_Stupa": "c. 300 BCE – 1200 CE",
+"Indo-Greek_coinage": "c. 190 BCE – 10 CE",
+"Indo-Scythians": "1st century BCE – c. 400 CE",
+"Indo-Parthian_Kingdom": "1st century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
