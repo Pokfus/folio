@@ -40,9 +40,10 @@ window.FOLIO_VERSION = { v: "1.2460", released: "2026-12-31T02:41Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-31",
-    t: "Astronomy, card histories, derivative questions and prehistoric dates",
+    t: "Astronomy, Biology, card histories and derivative questions",
     items: [
       "<b>Astronomy</b> gains 100 cards with 403 derivative questions, 98 new glossary entries and two revised definitions.",
+      "<b>Biology</b> gains 100 cards in <b>Animal Form and Function</b>, 79 new glossary entries and 19 revised definitions.",
       "Cards that compared related terms now show a short, cited history of the topic.",
       "Dates now spell out millions and billions of years ago and show thousands in full, as in 625.000 years ago.",
       "The card and glossary editors now expand abbreviated prehistoric dates as you write.",

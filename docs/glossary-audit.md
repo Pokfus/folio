@@ -1,12 +1,18 @@
 # Glossary audit and handover
 
-**31 December 2026 · Folio 1.2459 · ongoing.** 18,903 terms, 461 complete, 590 in research, 194 blocked, 17,658 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
+**31 December 2026 · Folio 1.2460 · ongoing.** 18,982 terms, 461 complete, 590 in research, 194 blocked, 17,737 screened only. [Reassessment after #1254](#reassessment-after-1254) supersedes earlier queue instructions.
 
 Astronomy cards `astro-701`–`astro-800` each have one unambiguous glossary match. They add 98 terms and revise the descriptions and sources for *Big Bang* and *Cosmic microwave background*. All 100 remain at screening. The card and glossary links for *Quintessence* open the physics article.
 
 Fourteen headings give a cosmic period or date a proposal, a result or a measurement. The three period labels flagged by the date check are deliberate. Nucleosynthesis took place over the first few minutes, the cosmic dark ages lasted from recombination to the first stars, and cosmic dawn began gradually as those stars and galaxies formed. The other 86 entries describe physical concepts, methods, open problems or hypothetical regimes with no single established date.
 
 The cards and their entries share 21 illustrations. The remaining 79 have no verified illustration after two searches and a check of files on the linked articles. The open numbers are 701–705, 707–715, 718–719, 721–722, 726–730, 732, 735–744, 746–747, 749–762, 765–766, 768–770, 772–784, 786–791, 793–796 and 799. Forty-two answers lack a dedicated reference article.
+
+Biology cards `bio-701`–`bio-800` each have one unambiguous glossary match. They add 79 terms to screening, revise 19 definitions and reuse *Hormone* and *Autonomic nervous system* unchanged. The phrase *resting membrane potential* now opens *Resting potential* on `bio-743`. *Muscle* and *Muscle tissue* distinguish the organ from the tissue and share a reference article.
+
+The heading for *Sliding filament theory* dates the two papers published on 22 May 1954. The other 99 subjects have no single defining date. All 400 data rows have explicit citations. Fourteen subjects lack a dedicated article link. A second reader checked 20 randomly selected cards and entries against their sources.
+
+Eighty-three cards share an illustration with the corresponding entry. Repeat searches and checks of open textbooks left 17 without a suitable image because of search limits, licensing, resolution or subject mismatches. The open numbers are 737–739, 745, 749, 751, 765, 770, 777–778, 780–782, 785–786 and 788–789.
 
 Spelled out the units in 91 geological and prehistoric headings. All 91 sort years matched the earlier values. The wording change in headings and matching cards preserves the decisions and evidence in 13 existing reviews.
 
