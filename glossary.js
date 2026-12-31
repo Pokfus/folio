@@ -19269,7 +19269,10 @@ window.GLOSSARY = {
 "Reimposition_of_the_jizya": "",
 "Coronation_of_Shivaji": "",
 "Maratha_War_of_Independence": "",
-"Satnami_revolt": ""
+"Satnami_revolt": "",
+"Umara": "",
+"Death_of_Aurangzeb": "",
+"Later_Mughals": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -28620,7 +28623,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Reimposition_of_the_jizya": "1679",
 "Coronation_of_Shivaji": "6 June 1674",
 "Maratha_War_of_Independence": "1689–1707",
-"Satnami_revolt": "1672"
+"Satnami_revolt": "1672",
+"Death_of_Aurangzeb": "3 March 1707",
+"Decline_of_the_Mughal_Empire": "1707–1858",
+"Later_Mughals": "1707–1858",
+"Jagirdari_crisis": "1681–1719"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37838,12 +37845,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Miri_Piri": ["Miri piri","miri-piri"],
 "Guru_Tegh_Bahadur": ["Tegh Bahadur","Execution of Guru Tegh Bahadur"],
 "Guru_Gobind_Singh": ["Gobind Singh","Guru Gobind Rai"],
-"Jagirdari_crisis": ["Jagirdari crisis","jagirdari crisis"],
-"Economy_of_the_Mughal_Empire": ["Mughal economy"],
-"Decline_of_the_Mughal_Empire": ["Mughal decline","decline of the Mughals"],
-"Battle_of_Jajau": ["Jajau"],
-"Sayyid_brothers": ["Sayyid Brothers"],
-"Nader_Shah's_invasion_of_India": ["Nader Shah's sack of Delhi","Nadir Shah's invasion of India"],
+"Jagirdari_crisis": ["Jagirdari crisis","jagirdari crisis","jagir crisis","crisis of the jagirdari system"],
+"Economy_of_the_Mughal_Empire": ["Mughal economy","economy of the Mughal Empire"],
+"Decline_of_the_Mughal_Empire": ["Mughal decline","decline of the Mughals","decline of the Mughal Empire","fall of the Mughal Empire"],
+"Battle_of_Jajau": ["Jajau","battle of Jajau"],
+"Sayyid_brothers": ["Sayyid Brothers","Syed brothers","Saiyid brothers"],
+"Nader_Shah's_invasion_of_India": ["Nader Shah's sack of Delhi","Nader Shah’s sack of Delhi","Nadir Shah's invasion of India","sack of Delhi in 1739"],
 "Ahmad_Shah_Durrani": ["Ahmad Shah Abdali","Ahmad Khan Abdali","Ahmad Shah Durrani"],
 "Third_Battle_of_Panipat": ["Third Battle of Panipat","Battle of Panipat (1761)","Panipat 1761"],
 "Peshwa": ["Peshwas","Peshwa","Peishwa","Mukhya Pradhan"],
@@ -42161,7 +42168,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Reimposition_of_the_jizya": ["Reimposition of the jizya","Reimposition of the jizya (1679)","Restoration of the jizya"],
 "Coronation_of_Shivaji": ["Coronation of Shivaji","coronation of Shivaji","Shivaji’s coronation"],
 "Maratha_War_of_Independence": ["Maratha War of Independence"],
-"Satnami_revolt": ["Satnami revolt","Satnami rebellion"]
+"Satnami_revolt": ["Satnami revolt","Satnami rebellion"],
+"Umara": ["umara","omrahs","Mughal nobles","Mughal nobility"],
+"Death_of_Aurangzeb": ["Death of Aurangzeb","death of Aurangzeb","Aurangzeb’s death"],
+"Later_Mughals": ["Later Mughal","later Mughals","later Mughal emperors"],
+"Battle_of_Karnal": ["battle of Karnal"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -56341,13 +56352,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Miri_Piri": ["concept","religion","sikhism","india"],
 "Guru_Tegh_Bahadur": ["person","religion","sikhism","history","india"],
 "Guru_Gobind_Singh": ["person","religion","sikhism","history","india"],
-"Jagirdari_crisis": ["concept","history","india","mughals","revenue"],
-"Economy_of_the_Mughal_Empire": ["concept","economy","history","india","mughals"],
-"Decline_of_the_Mughal_Empire": ["concept","history","india","mughals","decline"],
-"Battle_of_Jajau": ["battle","history","india","mughals","succession"],
-"Sayyid_brothers": ["person","history","india","mughals","nobility"],
-"Battle_of_Karnal": ["battle","history","india","persia","mughals"],
-"Nader_Shah's_invasion_of_India": ["war","history","india","persia","mughals"],
+"Jagirdari_crisis": ["event","history","economy","government","mughal empire","india"],
+"Economy_of_the_Mughal_Empire": ["concept","history","economy","trade","mughal empire","india"],
+"Decline_of_the_Mughal_Empire": ["era","history","politics","mughal empire","india"],
+"Battle_of_Jajau": ["battle","history","mughal empire","succession","india"],
+"Sayyid_brothers": ["person","history","mughal empire","nobility","india"],
+"Battle_of_Karnal": ["battle","history","iran","mughal empire","india"],
+"Nader_Shah's_invasion_of_India": ["war","history","iran","mughal empire","india"],
 "Ahmad_Shah_Durrani": ["ruler","history","afghanistan","india"],
 "Third_Battle_of_Panipat": ["battle","history","warfare","india"],
 "Peshwa": ["title","history","politics","india"],
@@ -61808,7 +61819,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Reimposition_of_the_jizya": ["event","religion","history","india","mughal empire"],
 "Coronation_of_Shivaji": ["event","history","india"],
 "Maratha_War_of_Independence": ["war","history","india","marathas"],
-"Satnami_revolt": ["event","history","rebellion","india"]
+"Satnami_revolt": ["event","history","rebellion","india"],
+"Umara": ["title","history","government","nobility","mughal empire","india"],
+"Death_of_Aurangzeb": ["event","history","politics","mughal empire","india"],
+"Later_Mughals": ["dynasty","history","mughal empire","delhi","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
