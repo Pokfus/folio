@@ -98,6 +98,11 @@ const UNSUPPORTED_DAYS = {
   "in-309": { death: "13 January 1287" },  // Dec 2026: only wikis print the day; Jackson, The Delhi Sultanate, p. 53 gives 685 AH / 1287
   "in-378": { death: "14 May 1626" },  // Dec 2026: sources give both 11 and 14 May 1626; the History and Culture of the Indian People 7, p. 443 has May
   "jp-065": { birth: "7 February 574 CE" },  // Dec 2026: only wikis print a day, and they disagree on it; the opened sources give 574 at most
+  "jp-202": { birth: "9 May 1147" },  // Dec 2026: only lists print the day; the opened sources give 1147
+  "jp-225": { birth: "27 May 1141" },  // Dec 2026: only wikis print the day; the opened sources give 1141
+  "jp-252": { birth: "26 November 1288" },  // Dec 2026: the day (Shōō 1/11/2) is printed only by lists and wikis; the opened sources give 1288
+  "jp-253": { birth: "18 August 1305" },  // Dec 2026: likewise (Kagen 3/7/27); the opened sources give 1305
+  "jp-285": { birth: "19 November 1464" },  // Dec 2026: likewise (Kanshō 5/10/20); the opened sources give 1464
   "jp-089": { birth: "22 September 701 CE" },  // Dec 2026: the Shoku Nihongi says only "this year"; no opened source prints a day
   "ru-260": { birth: "7 May 1605" },  // Dec 2026: only wikis print the 7th, church lives give 24 May or 3 June; the opened biography says May 1605
   "ru-265": { "timeline from": "1668-06-22" },  // Dec 2026: no opened source prints the day, and they differ (autumn 1668; troops on the island only in July 1669)

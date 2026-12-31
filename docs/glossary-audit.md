@@ -1005,3 +1005,7 @@ The combined audit of the third hundred India cards rewrote the 100 entries that
 ### India `in-301`–`in-400` · 31 December 2026
 
 The combined audit of the fourth hundred India cards rewrote or added the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Hampi was already reopened as `research` and stays so. Portuguese India is a new entry, split from the Portuguese Empire; it has no map, since the borders available show the whole empire. The aliases Deva Raya and Goa Velha were taken off entries they did not fit.
+
+### Japan `jp-201`–`jp-300` · 31 December 2026
+
+The combined audit of the third hundred Japan cards rewrote the 100 entries that go with them. Each has 100–120 words and at least three works. They are screened only. Mōko Shūrai Ekotoba, Takashima Kōzaki Site and Yongle Tongbao now have the works and dates they lacked, and stay open until their popups are seen again. Wokou, Tōdai-ji and Great Buddha of Nara were corrected with them. The other stale reviews of Japanese entries were already on main.

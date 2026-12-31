@@ -2845,7 +2845,7 @@
     "ru-297": ["Sangmin", "Lieutenant_general_(United_States)", "Procurator_(ancient_Rome)"], "ru-298": ["Alexander_Pushkin", "Leo_Tolstoy"],
     "ru-299": ["Council", "Procurator_(ancient_Rome)", "State_Council_of_Joseon"], "ru-300": ["Council"],
   };
-  /* …and Japan's jp-001 to jp-200 (2026-12-31, docs/full-audits/jp-001-100.md and jp-101-200.md): surnames and cities that share a name with a province, a prince or a
+  /* …and Japan's jp-001 to jp-300 (2026-12-31, docs/full-audits/jp-001-100.md, jp-101-200.md and jp-201-300.md): surnames and cities that share a name with a province, a prince or a
      site, a vessel called takatsuki, and everyday words (“tells”, “thought”, “ears of rice”, the histories that are not Herodotus's). */
   const GLOSS_OFF_CARD_JP = {
     "jp-003": ["Irish_elk"], "jp-006": ["Taste"], "jp-008": ["Wood"], "jp-011": ["Wood"], "jp-014": ["Thought"], "jp-016": ["Thought"],
@@ -2877,6 +2877,23 @@
     "jp-181": ["Ise_Grand_Shrine", "Chiba_(city)"], "jp-183": ["Ajatashatru"], "jp-187": ["Numa_Pompilius", "Kanazawa", "Akita_(city)"],
     "jp-188": ["Tree"], "jp-189": ["Thought", "Gautama_Buddha"], "jp-190": ["Gautama_Buddha", "Leaf", "Greek_altar", "Thought"],
     "jp-191": ["Starets", "Emperor_Shirakawa"], "jp-198": ["Somatosensory_system"], "jp-199": ["Sound"], "jp-200": ["Starets", "Tell_(archaeology)"],
+    "jp-201": ["Mongol_conquests", "Balance_of_power_(international_relations)"], "jp-203": ["Tell_(archaeology)"], "jp-208": ["Starets", "Kugyō"],
+    "jp-209": ["Mongol_conquests"], "jp-210": ["Council", "Joint"], "jp-211": ["Tell_(archaeology)", "Council", "Anger", "Love"],
+    "jp-212": ["Council", "Japanese_tea_ceremony"], "jp-214": ["Council", "Language"], "jp-216": ["Mongol_conquests", "Spoke"],
+    "jp-218": ["Firm_(economics)", "Sense"], "jp-219": ["Gautama_Buddha", "Sangmin", "Thought"], "jp-220": ["Gautama_Buddha"],
+    "jp-221": ["Gautama_Buddha"], "jp-222": ["Gautama_Buddha"], "jp-223": ["Japanese_tea_ceremony", "Gautama_Buddha"], "jp-224": ["Gautama_Buddha"],
+    "jp-227": ["Pilgrims_(Plymouth_Colony)"], "jp-229": ["Blood"], "jp-230": ["Gautama_Buddha"], "jp-231": ["Gautama_Buddha", "Thought", "Ring_shout"],
+    "jp-233": ["Tell_(archaeology)", "Love", "Leaf", "Attachment_in_children"], "jp-234": ["Council", "Nagasaki"],
+    "jp-237": ["Mongol_conquests", "Council", "Embassy"], "jp-238": ["Seogyeong", "Water"], "jp-239": ["Embassy", "Sound"], "jp-241": ["Thought"],
+    "jp-243": ["Gautama_Buddha", "Memory"], "jp-244": ["Kamikaze"], "jp-245": ["Mongol_conquests", "Tell_(archaeology)", "Spoke"],
+    "jp-248": ["Thought"], "jp-250": ["Natsume_Sōseki"], "jp-252": ["Memory"], "jp-254": ["Root"],
+    "jp-259": ["Sense", "Silver", "Taste", "Warring_States_period"], "jp-260": ["Flower"], "jp-261": ["Starets"], "jp-262": ["Leaf"],
+    "jp-263": ["Yuan_dynasty"], "jp-265": ["Starets", "Flower"], "jp-266": ["Leaf", "Greek_altar"], "jp-267": ["Council"],
+    "jp-271": ["Gautama_Buddha"], "jp-272": ["Gautama_Buddha"], "jp-273": ["Council"], "jp-278": ["Warring_States_period"],
+    "jp-280": ["Warring_States_period"], "jp-284": ["Matsuyama"], "jp-285": ["Heart"], "jp-286": ["Gautama_Buddha", "Expert"],
+    "jp-287": ["Sense", "Taste", "Expert"], "jp-289": ["Tell_(archaeology)", "Joint", "Root"], "jp-290": ["Japanese_tea_ceremony", "Flower"],
+    "jp-291": ["Thought", "Language"], "jp-293": ["Tell_(archaeology)"], "jp-294": ["Thought", "Sound", "Taste", "Heart", "Sabi_(Korea)", "Pain"],
+    "jp-295": ["Root"], "jp-296": ["Natsume_Sōseki", "Human_eye"], "jp-298": ["Heart"], "jp-299": ["Thought"], "jp-300": ["Leaf"],
   };
   /* …and India's in-001 to in-100 (2026-12-25, docs/full-audits/in-001-100.md): names that share a spelling with something else (the Munda
      languages → Caesar's battle, King Sudas → a Byzantine lexicon, millet the grain → the Ottoman millet); in-101 to in-200 (2026-12-31, docs/full-audits/in-101-200.md: the monk Yijing → the I Ching,

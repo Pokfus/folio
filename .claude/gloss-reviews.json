@@ -19742,8 +19742,8 @@
   },
   "Mōko_Shūrai_Ekotoba": {
     "reviewedOn": "2026-12-26",
-    "digest": "3ac0e68a1aff01927f5f",
-    "cardDigest": "85d56144e7b0b39e9ac4",
+    "digest": "f394af61c0ba5e000862",
+    "cardDigest": "6eef788da67140da7707",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -19768,7 +19768,7 @@
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work"
+        "popup check"
       ]
     }
   },
@@ -26915,8 +26915,8 @@
   },
   "Yongle_Tongbao": {
     "reviewedOn": "2026-12-26",
-    "digest": "d62d691b06984912891d",
-    "cardDigest": "7e73cfe381cd2492649e",
+    "digest": "7551c159c6ca4c8964b0",
+    "cardDigest": "ab0b2e5f1376133720b8",
     "status": "research",
     "action": "improved",
     "description": "improved",
@@ -26941,8 +26941,7 @@
       "opened": "2026-12-27",
       "previousStatus": "complete",
       "needs": [
-        "third work",
-        "date or period"
+        "popup check"
       ]
     }
   },
@@ -49205,8 +49204,8 @@
   },
   "Takashima_Kōzaki_Site": {
     "reviewedOn": "2026-12-27",
-    "digest": "f45945fa4ee7001c50fd",
-    "cardDigest": "41e7a76597896a99ec47",
+    "digest": "94632e845c12b0959d5d",
+    "cardDigest": "237008607fb10b2b9af2",
     "status": "blocked",
     "action": "improved",
     "description": "improved",
@@ -49233,7 +49232,7 @@
       "opened": "2026-12-27",
       "previousStatus": "blocked",
       "needs": [
-        "date or period"
+        "popup check"
       ]
     }
   },
