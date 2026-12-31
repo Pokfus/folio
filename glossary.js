@@ -20332,7 +20332,6 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nihon_Shoki": "720 CE",
 "Shōsōin": "8th century CE",
 "Shōsōin_medicines": "deposited 756 CE",
-"Vairocana": "image vowed 743 CE",
 "Peiligang_culture": "c. 7000 – 5000 BCE",
 "Shang_royal_women": "c. 1250 – 1046 BCE",
 "Di_Xin": "reigned to c. 1046 BCE",
