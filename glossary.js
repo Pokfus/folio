@@ -19256,7 +19256,13 @@ window.GLOSSARY = {
 "Nayankara_system": "",
 "Amaranayaka": "",
 "Vijayanagara_horse_trade": "",
-"Sack_of_Vijayanagara": ""
+"Sack_of_Vijayanagara": "",
+"Abolition_of_the_Moscow_Patriarchate": "",
+"Recruit_levy": "",
+"Petrine_nobility": "",
+"Petrine_industry": "",
+"Cost_of_the_Petrine_reforms": "",
+"Image_of_Peter_the_Great": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23991,23 +23997,23 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Grigory_Potemkin": "1739–1791",
 "Russo-Turkish_War_(1768–1774)": "1768–1774",
 "Spiritual_Regulation": "1721",
-"Soul_tax": "1724–1887",
+"Soul_tax": "1724 – 1887",
 "Decree_on_Single_Inheritance": "1714–1731",
 "Nikita_Demidov": "1656–1725",
 "Petrine_assemblies": "1718",
 "Civil_script": "1708–1710",
 "Russian_Academy_of_Sciences": "1724",
 "Kunstkamera": "1714",
-"Alexei_Petrovich,_Tsarevich_of_Russia": "1690–1718",
-"Law_of_succession_of_1722": "1722–1797",
-"Russo-Persian_War_(1722–1723)": "1722–1723",
+"Alexei_Petrovich,_Tsarevich_of_Russia": "18 February 1690 – 26 June 1718",
+"Law_of_succession_of_1722": "5 February 1722 – 5 April 1797",
+"Russo-Persian_War_(1722–1723)": "18 July 1722 – 12 September 1723",
 "Household_census_of_1710": "1710",
 "Bronze_Horseman": "1782",
-"Era_of_palace_revolutions": "1725–1762",
-"Catherine_I_of_Russia": "c. 1684–1727",
-"Supreme_Privy_Council": "1726–1730",
-"Peter_II_of_Russia": "1715–1730",
-"Anna_of_Russia": "1693–1740",
+"Era_of_palace_revolutions": "28 January 1725 – 28 June 1762",
+"Catherine_I_of_Russia": "c. 1684 – 6 May 1727",
+"Supreme_Privy_Council": "8 February 1726 – 4 March 1730",
+"Peter_II_of_Russia": "12 October 1715 – 18 January 1730",
+"Anna_of_Russia": "28 January 1693 – 17 October 1740",
 "Treaty_of_Georgievsk": "1783",
 "Russian_colonization_of_North_America": "1741–1867",
 "Russian-American_Company": "1799–1867",
@@ -28587,7 +28593,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Deccan_painting": "c. 1565 – 18th century",
 "Cartaz": "from 1502",
 "Portuguese_India": "1505 – 1961",
-"Sack_of_Vijayanagara": "1565"
+"Sack_of_Vijayanagara": "1565",
+"Abolition_of_the_Moscow_Patriarchate": "25 January 1721",
+"Recruit_levy": "1699 – 1874",
+"Petrine_nobility": "early 18th century",
+"Petrine_industry": "early 18th century",
+"Cost_of_the_Petrine_reforms": "1700–1725"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34776,7 +34787,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Grigory_Potemkin": ["Potemkin","Grigory Potemkin-Tavrichesky"],
 "Russo-Turkish_War_(1768–1774)": ["Russo-Turkish War of 1768–1774"],
 "Conscription_in_the_Russian_Empire": ["recruit levy"],
-"Alexei_Petrovich,_Tsarevich_of_Russia": ["Tsarevich Alexei","Alexei Petrovich","Tsarevich Alexius"],
+"Alexei_Petrovich,_Tsarevich_of_Russia": ["Tsarevich Alexei","Tsarevich Alexei Petrovich","Alexei Petrovich","Tsarevich Alexius"],
 "Law_of_succession_of_1722": ["law of succession of 1722","succession law of 1722","decree on succession of 1722"],
 "Russo-Persian_War_(1722–1723)": ["Russo-Persian War of 1722–1723","Persian campaign of Peter the Great"],
 "Household_census_of_1710": ["household census of 1710","census of 1710"],
@@ -42111,7 +42122,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vitthala_Temple,_Hampi": ["Vittala Temple","Vitthala Temple"],
 "Nayankara_system": ["nayankara","nayamkara"],
 "Amaranayaka": ["amara-nayaka"],
-"Sack_of_Vijayanagara": ["Fall of Vijayanagara"]
+"Sack_of_Vijayanagara": ["Fall of Vijayanagara"],
+"Abolition_of_the_Moscow_Patriarchate": ["abolition of the patriarchate"],
+"Recruit_levy": ["recruit levies"],
+"Petrine_nobility": ["shlyakhetstvo"],
+"Cost_of_the_Petrine_reforms": ["cost of the Petrine reforms","cost of Peter the Great's reforms"],
+"Image_of_Peter_the_Great": ["image of Peter the Great","Peter the Great in Russian memory"],
+"Supreme_Privy_Council": ["Supreme Privy Council"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52142,7 +52159,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Grigory_Potemkin": ["person","politics","warfare","history","russia"],
 "Russo-Turkish_War_(1768–1774)": ["war","warfare","history","russia","ottoman empire"],
 "Spiritual_Regulation": ["text","religion","history","russia"],
-"Soul_tax": ["practice","economics","history","russia"],
+"Soul_tax": ["institution","taxation","economy","history","russia"],
 "Conscription_in_the_Russian_Empire": ["institution","warfare","history","russia"],
 "Decree_on_Single_Inheritance": ["text","law","history","russia"],
 "Possessional_peasants": ["institution","economics","society","russia"],
@@ -61745,7 +61762,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Nayankara_system": ["institution","politics","land tenure","south india","india"],
 "Amaranayaka": ["title","politics","military","south india","india"],
 "Vijayanagara_horse_trade": ["trade","economy","warfare","vijayanagara","india"],
-"Sack_of_Vijayanagara": ["event","warfare","history","india"]
+"Sack_of_Vijayanagara": ["event","warfare","history","india"],
+"Abolition_of_the_Moscow_Patriarchate": ["event","religion","orthodoxy","history","russia"],
+"Recruit_levy": ["institution","warfare","serfdom","history","russia"],
+"Petrine_nobility": ["people","nobility","society","history","russia"],
+"Petrine_industry": ["industry","economy","serfdom","history","russia"],
+"Cost_of_the_Petrine_reforms": ["concept","society","history","russia","taxation"],
+"Image_of_Peter_the_Great": ["concept","memory","history","russia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
