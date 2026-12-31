@@ -1982,6 +1982,6 @@ wh-995: 11 September 2001; 2,977; 90; 19; 7 October 2001
 wh-996: 20 September 2001; 7 October 2001; 20 March 2003; 30 August 2021; 940,000
 wh-997: 17 December 2010; 14 January 2011; 11 February 2011; 8 December 2024
 wh-998: 12 December 2015
-wh-999: 30 January 2020; 11 March 2020; 5 May 2023; 14.9 million; 7 million
+wh-999: 30 January 2020; 11 March 2020; 5 May 2023; 22.1 million; 7 million
 wh-1000: 1952; 2000; 4 March 2024; 12 votes to 4
 ```
